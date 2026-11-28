@@ -1,0 +1,141 @@
+{
+ "terms": {
+  "codes": [
+   "B1927",
+   "B1977",
+   "B1978",
+   "B1979",
+   "B1980",
+   "B1992",
+   "B1993",
+   "P-629",
+   "P-845",
+   "P-882"
+  ],
+  "words": [
+   "bifurcation",
+   "chords",
+   "coleman-weinberg",
+   "complete",
+   "degeneracy",
+   "dynamical"
+  ],
+  "words_left_out": [
+   "exact",
+   "fiber",
+   "galois",
+   "inversion",
+   "lifting",
+   "orbifold-to-cusp",
+   "order-",
+   "partition",
+   "phase"
+  ]
+ },
+ "producer_sweep": "git grep across origin/main (be47862d1) finds SM-C24 (P-845/P-860, enumerating 12 asymptotic classes without |a|-fiber or C_4 Galois characterization) and A2-P629-VEFF-MODULUS (P-629, democratic all-288 sum only); no arc on main identifies the 12 chords with J_12 |a|-fibers, proves their C_4 Galois orbit decomposition and T-invariance vs S-breaking, computes the per-chord 1-loop CW spectrum across canonical vacua, or discovers the 3 + 7 + 2 cusp-pulled vs orbifold-locked vs boundary-pinned phase bifurcation and j = 1 dynamical selection at c_F = 70",
+ "topic": {
+  "regex": "B1927|B1977|B1978|B1979|B1980|B1992|B1993|P\\-629|P\\-845|P\\-882|bifurcation|chords|coleman\\-weinberg|complete|degeneracy|dynamical",
+  "verdict": "VERDICT topic-sweep /B1927|B1977|B1978|B1979|B1980|B1992|B1993|P\\-629|P\\-845|P\\-882|bifurcation|chords|coleman\\-weinberg|complete|degeneracy|dynamical/: 175 of 1760 arcs on main match (NEGATIVE 32, OPEN 14, PROVED 128, RETRACTED 1); 87 register rows match (DECLINED 4, DONE 43, LEAD 1, QUEUED 39)",
+  "matches": [
+   "B1724",
+   "B1788",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1959",
+   "B1977",
+   "B1978",
+   "B1979",
+   "B1980",
+   "B1982",
+   "B1992",
+   "B1993",
+   "B869",
+   "B880",
+   "B9",
+   "B904",
+   "B907",
+   "B908",
+   "B926",
+   "B935",
+   "B940",
+   "B944",
+   "B945",
+   "B950",
+   "B951",
+   "B959",
+   "B96",
+   "B960",
+   "B962",
+   "B967",
+   "B968",
+   "B971",
+   "B978",
+   "B984",
+   "B988",
+   "B994",
+   "B997",
+   "P-720",
+   "P-776",
+   "P-781",
+   "P-796",
+   "P-810",
+   "P-814",
+   "P-817",
+   "P-825",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-854",
+   "P-855",
+   "P-859",
+   "P-860",
+   "P-864",
+   "P-865",
+   "P-868",
+   "P-870",
+   "P-873",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "L149 ANSWERED -- THE ENDPOINT DISCRIMINATES AT THE WORD'S OWN CONDUCTOR, AND THE SIBLINGS HAVE NO DOOR. Sealed ce6b0329 with no confident prior (a weak DIVERGES lean, stated as a lean); outcome DIVERG",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "4342a52e921aae846005537db287de77e6f98702",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 244.8,
+  "output_sha256": "97296b02a8d4e350",
+  "decisive": {
+   "lines": 4,
+   "sha256": "61b33ed8ff067b9d"
+  },
+  "control_exit": 1
+ }
+}
