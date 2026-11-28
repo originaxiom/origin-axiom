@@ -134,12 +134,12 @@
   "ok": false,
   "grade": null,
   "reasons": [
-   "the peer's run: the decisive lines are 4 with hash 4e14975bd306b4b4; the card says 4 with 2c5bd441d77fa518"
+   "the peer's run: the decisive lines are 4 with hash 90b05bf68384c0ec; the card says 4 with 2c5bd441d77fa518"
   ],
   "rerun": {
    "status": "RETURNED_AT_INTAKE",
    "reasons": [
-    "the decisive lines are 4 with hash 4e14975bd306b4b4; the card says 4 with 2c5bd441d77fa518"
+    "the decisive lines are 4 with hash 90b05bf68384c0ec; the card says 4 with 2c5bd441d77fa518"
    ],
    "commit": "58a411a8979ea042aeaff6a12d38273a3c9e26ba",
    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
@@ -152,11 +152,11 @@
     "python-flint": "0.9.0"
    },
    "pins_differ": [],
-   "seconds": 39.7,
-   "output_sha256": "5669e50eb7802ef8",
+   "seconds": 28.5,
+   "output_sha256": "49394730a77c5c29",
    "decisive": {
     "lines": 4,
-    "sha256": "4e14975bd306b4b4"
+    "sha256": "90b05bf68384c0ec"
    }
   },
   "other_family": null,
