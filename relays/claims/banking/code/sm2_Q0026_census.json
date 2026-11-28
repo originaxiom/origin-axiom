@@ -1,0 +1,17121 @@
+{
+"note": "sm2 (fam1-v1-unset-05): my own extraction with SnapPy 3.3.2 of the presentations and the peripheral curves (meridian, longitude of the one cusp, as words in the generators) of every orientable one-cusped census manifold with at most 6 tetrahedra in census order, and of m000. Lower case a generator, upper case its inverse.",
+"manifolds": [
+{
+"name": "m003",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAAbabbb"
+],
+"periph": [
+"ABABB",
+"ABAbab"
+]
+},
+{
+"name": "m004",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabABBAb"
+],
+"periph": [
+"ab",
+"aBAbABab"
+]
+},
+{
+"name": "m006",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbAAbb"
+],
+"periph": [
+"Abb",
+"AAbA"
+]
+},
+{
+"name": "m007",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbAAbb"
+],
+"periph": [
+"BaB",
+"baBaBab"
+]
+},
+{
+"name": "m009",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabABaaBAb"
+],
+"periph": [
+"ab",
+"ABaaaBAb"
+]
+},
+{
+"name": "m010",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaBaaBab"
+],
+"periph": [
+"AbAA",
+"babA"
+]
+},
+{
+"name": "m011",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbbbAb"
+],
+"periph": [
+"bAbbA",
+"baa"
+]
+},
+{
+"name": "m015",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbAAbbaBBB"
+],
+"periph": [
+"bA",
+"abbAAAbb"
+]
+},
+{
+"name": "m016",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbAbb"
+],
+"periph": [
+"BBAAB",
+"Baaa"
+]
+},
+{
+"name": "m017",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaaabb"
+],
+"periph": [
+"aabbaab",
+"Ab"
+]
+},
+{
+"name": "m019",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabAbbAb"
+],
+"periph": [
+"baabAbA",
+"aBaa"
+]
+},
+{
+"name": "m022",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabAAb"
+],
+"periph": [
+"Ba",
+"AAbabA"
+]
+},
+{
+"name": "m023",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBAbbABabbb"
+],
+"periph": [
+"bab",
+"bbaBABabb"
+]
+},
+{
+"name": "m026",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAbAbb"
+],
+"periph": [
+"bbAb",
+"AAAAB"
+]
+},
+{
+"name": "m027",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaBaaaB"
+],
+"periph": [
+"aBaaB",
+"abbb"
+]
+},
+{
+"name": "m029",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbbAAbbb"
+],
+"periph": [
+"abb",
+"bAAAbbb"
+]
+},
+{
+"name": "m030",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbbAAbbb"
+],
+"periph": [
+"aBBB",
+"bbbaBBa"
+]
+},
+{
+"name": "m032",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBAbbbbbABB"
+],
+"periph": [
+"BBBa",
+"bbAAAbba"
+]
+},
+{
+"name": "m033",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAbbbbbAbb"
+],
+"periph": [
+"abb",
+"BBaBBBa"
+]
+},
+{
+"name": "m034",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbABAbb"
+],
+"periph": [
+"bbaa",
+"AAABBBA"
+]
+},
+{
+"name": "m035",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBabbbAAbbb"
+],
+"periph": [
+"ab",
+"abbbAAAbbb"
+]
+},
+{
+"name": "m036",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAbbaaB"
+],
+"periph": [
+"bba",
+"aBBBaa"
+]
+},
+{
+"name": "m037",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaaaBBaaab"
+],
+"periph": [
+"aabaaa",
+"Abaaab"
+]
+},
+{
+"name": "m038",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBAbbbAB"
+],
+"periph": [
+"bAA",
+"baBABa"
+]
+},
+{
+"name": "m043",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbAbb"
+],
+"periph": [
+"bbaaab",
+"bAAAA"
+]
+},
+{
+"name": "m044",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabAbbAb"
+],
+"periph": [
+"BaBAAAA",
+"bAAAA"
+]
+},
+{
+"name": "m045",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaBAAAAB"
+],
+"periph": [
+"AB",
+"bAAABBBAAA"
+]
+},
+{
+"name": "m046",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbbAbbb"
+],
+"periph": [
+"ABBB",
+"aBaBBB"
+]
+},
+{
+"name": "m052",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaabbabb"
+],
+"periph": [
+"aabba",
+"aBBBBB"
+]
+},
+{
+"name": "m053",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abABabbbaBAbaBAbaabAB"
+],
+"periph": [
+"BAB",
+"baBAbaBAbaBABABabABabABab"
+]
+},
+{
+"name": "m054",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabbbAAbbb"
+],
+"periph": [
+"aBBB",
+"ABBABBB"
+]
+},
+{
+"name": "m055",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBaBBabbbaabbb"
+],
+"periph": [
+"abbbbb",
+"ABBBAbbbbb"
+]
+},
+{
+"name": "m060",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbabbbaaBB"
+],
+"periph": [
+"aab",
+"BBBaBB"
+]
+},
+{
+"name": "m064",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaBBaaBBabbb"
+],
+"periph": [
+"abbbaBBaBB",
+"BBBaBB"
+]
+},
+{
+"name": "m069",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAbbbAbb"
+],
+"periph": [
+"BBBaBB",
+"BaBBa"
+]
+},
+{
+"name": "m070",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaaabbabbb"
+],
+"periph": [
+"BABBA",
+"BBBABB"
+]
+},
+{
+"name": "m081",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaBaaaaB"
+],
+"periph": [
+"bba",
+"BaaaBa"
+]
+},
+{
+"name": "m082",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbAbbb"
+],
+"periph": [
+"bbbaabb",
+"aaaB"
+]
+},
+{
+"name": "m100",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbaab"
+],
+"periph": [
+"baabbb",
+"BBaaa"
+]
+},
+{
+"name": "m116",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabAbAbaabb"
+],
+"periph": [
+"abaa",
+"ABaB"
+]
+},
+{
+"name": "m117",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbABAbb"
+],
+"periph": [
+"bA",
+"BAAABA"
+]
+},
+{
+"name": "m118",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaabbbaabb"
+],
+"periph": [
+"baabbaa",
+"BBAABBB"
+]
+},
+{
+"name": "m119",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaabbaaabb"
+],
+"periph": [
+"aaB",
+"aabbabb"
+]
+},
+{
+"name": "m130",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbaaabbb"
+],
+"periph": [
+"Ab",
+"bbaaabbb"
+]
+},
+{
+"name": "m135",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bccABA",
+"aacbcB"
+],
+"periph": [
+"ABC",
+"CBaaa"
+]
+},
+{
+"name": "m136",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBAbcc",
+"aaCbcB"
+],
+"periph": [
+"CCB",
+"caCA"
+]
+},
+{
+"name": "m137",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbABBBAbb"
+],
+"periph": [
+"bbaa",
+"bbABBBBBA"
+]
+},
+{
+"name": "m141",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbabbbaaaabbb"
+],
+"periph": [
+"bbabbb",
+"ABBBAb"
+]
+},
+{
+"name": "m142",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBabbaBaaaaB"
+],
+"periph": [
+"BA",
+"bAAAbA"
+]
+},
+{
+"name": "m145",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaabb"
+],
+"periph": [
+"BBAAABBB",
+"bAA"
+]
+},
+{
+"name": "m146",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbaaBAB"
+],
+"periph": [
+"baa",
+"BABABB"
+]
+},
+{
+"name": "m147",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaBaBaabb"
+],
+"periph": [
+"AABBAAb",
+"BaBaaBa"
+]
+},
+{
+"name": "m148",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBAbaaaabAB"
+],
+"periph": [
+"AAAB",
+"bABabABAbaBA"
+]
+},
+{
+"name": "m149",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaBabb"
+],
+"periph": [
+"ABBAA",
+"BaBA"
+]
+},
+{
+"name": "m154",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbAbb"
+],
+"periph": [
+"BAAA",
+"bAbb"
+]
+},
+{
+"name": "m159",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaab"
+],
+"periph": [
+"baaabbb",
+"BBaa"
+]
+},
+{
+"name": "m160",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAbaabbaabAb"
+],
+"periph": [
+"BBAAB",
+"aBaBAAB"
+]
+},
+{
+"name": "m170",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbbAbbAbaab"
+],
+"periph": [
+"aaBa",
+"BAABaBa"
+]
+},
+{
+"name": "m178",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbbaabbaaabbaabb"
+],
+"periph": [
+"Ba",
+"aabbaab"
+]
+},
+{
+"name": "m180",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbaaabbbbb"
+],
+"periph": [
+"AABBAAA",
+"abbb"
+]
+},
+{
+"name": "m185",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbaaabbaaabb"
+],
+"periph": [
+"BBABABBAAA",
+"BBAAAABBAAA"
+]
+},
+{
+"name": "m206",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaCbAcb",
+"aBBcbaC"
+],
+"periph": [
+"cba",
+"baBA"
+]
+},
+{
+"name": "m207",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBaacbC",
+"acbAccB"
+],
+"periph": [
+"AAbC",
+"cacb"
+]
+},
+{
+"name": "m039",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabABaaaaBAb"
+],
+"periph": [
+"AB",
+"abABAbaaba"
+]
+},
+{
+"name": "m040",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbabAAb"
+],
+"periph": [
+"BBBBABBB",
+"BBBABABB"
+]
+},
+{
+"name": "m047",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbAbAbb"
+],
+"periph": [
+"BaBB",
+"baaaaa"
+]
+},
+{
+"name": "m049",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAbbbAb"
+],
+"periph": [
+"bAbbA",
+"baaaa"
+]
+},
+{
+"name": "m058",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabaaBaaaaaB"
+],
+"periph": [
+"AAAbAAAA",
+"AbbAA"
+]
+},
+{
+"name": "m059",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBAbbbbbABBabb"
+],
+"periph": [
+"a",
+"BBAbbabbABBA"
+]
+},
+{
+"name": "m061",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbAbAbbbb"
+],
+"periph": [
+"bbbbAb",
+"AbbbbABBB"
+]
+},
+{
+"name": "m062",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbABAbbbb"
+],
+"periph": [
+"bbbA",
+"bbbbaBBBBab"
+]
+},
+{
+"name": "m066",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbAAbbbbabbb"
+],
+"periph": [
+"BBBABBBB",
+"abbbbaB"
+]
+},
+{
+"name": "m067",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBBaaaabAAAb"
+],
+"periph": [
+"AAAAb",
+"bAAAABAAAAbb"
+]
+},
+{
+"name": "m071",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaabbAbb"
+],
+"periph": [
+"aaabb",
+"aaaaBa"
+]
+},
+{
+"name": "m072",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaabAbbAb"
+],
+"periph": [
+"AbAbaaaab",
+"aaaaBa"
+]
+},
+{
+"name": "m073",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaaaaaabaaaBB"
+],
+"periph": [
+"Baaa",
+"AAABAAAAB"
+]
+},
+{
+"name": "m074",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaBBBAbbbABBB"
+],
+"periph": [
+"AB",
+"bbbbaBBBBBBabbb"
+]
+},
+{
+"name": "m076",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbAbbbbbAbbbb"
+],
+"periph": [
+"BBBAB",
+"bAbAbbb"
+]
+},
+{
+"name": "m077",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabABBAbaabbbaabbb"
+],
+"periph": [
+"BA",
+"BabbabbaBA"
+]
+},
+{
+"name": "m078",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBABaabbbb"
+],
+"periph": [
+"Ba",
+"BABaaBA"
+]
+},
+{
+"name": "m079",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaaaaBaaabaab"
+],
+"periph": [
+"aabaaa",
+"BaaaBa"
+]
+},
+{
+"name": "m080",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBAbbbbbbbbABBB"
+],
+"periph": [
+"Abbb",
+"AAbbbabbbA"
+]
+},
+{
+"name": "m083",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbAAbAAbb"
+],
+"periph": [
+"bbAAb",
+"AAAAAAAB"
+]
+},
+{
+"name": "m084",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBaaBaaaaabb"
+],
+"periph": [
+"aaabaa",
+"aaaBAAABaa"
+]
+},
+{
+"name": "m085",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaaBAAB"
+],
+"periph": [
+"aaBa",
+"AAABBBAAAAAbAA"
+]
+},
+{
+"name": "m087",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabAAbbbAAb"
+],
+"periph": [
+"aaBBaaB",
+"AAAAAB"
+]
+},
+{
+"name": "m089",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaabaaaaaBB"
+],
+"periph": [
+"aaabaaaaa",
+"AAbaaaaab"
+]
+},
+{
+"name": "m090",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbABBBAbbbbb"
+],
+"periph": [
+"BBa",
+"BBaBBBBBAAABBB"
+]
+},
+{
+"name": "m093",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbAbbbbbbbAbbbb"
+],
+"periph": [
+"ABBBB",
+"aBBBaBBBB"
+]
+},
+{
+"name": "m094",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBabbbbABBBAbbbb"
+],
+"periph": [
+"a",
+"BBBBabbbbbbbaBBBB"
+]
+},
+{
+"name": "m095",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbabbbaaBBBB"
+],
+"periph": [
+"ABBBAA",
+"bbbbbbbA"
+]
+},
+{
+"name": "m096",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBaBBBabbbbaabbbb"
+],
+"periph": [
+"ABBBBAbbbbbbb",
+"BBBBBBBA"
+]
+},
+{
+"name": "m098",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbabbbbaaBBB"
+],
+"periph": [
+"aabbbba",
+"bbbbbbbA"
+]
+},
+{
+"name": "m099",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBBBabbbbaaabbbb"
+],
+"periph": [
+"aBBB",
+"BBBBAABBBBA"
+]
+},
+{
+"name": "m102",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbAAAAAbb"
+],
+"periph": [
+"BBAAAB",
+"AAAAAAAAb"
+]
+},
+{
+"name": "m103",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbabbbbbaaBB"
+],
+"periph": [
+"aabbb",
+"bbAbbbbb"
+]
+},
+{
+"name": "m104",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbAbbbbbbbAbbbbb"
+],
+"periph": [
+"bbbbba",
+"bbbbbAbbA"
+]
+},
+{
+"name": "m105",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBBaaaaabAAAAAAAb"
+],
+"periph": [
+"aaB",
+"baaaaaBBBaaaaa"
+]
+},
+{
+"name": "m106",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabAAAbAAAb"
+],
+"periph": [
+"aaabaaaaa",
+"AAAAABAAAAABaaaB"
+]
+},
+{
+"name": "m108",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabAAbbAAb"
+],
+"periph": [
+"AAbAAbaaaaab",
+"aaaaaBaa"
+]
+},
+{
+"name": "m110",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaaBaaaaaaaaB"
+],
+"periph": [
+"aaaaab",
+"bAAAbAAAAA"
+]
+},
+{
+"name": "m111",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbABBBAbbbbbaBBBBB"
+],
+"periph": [
+"A",
+"BBBBBabbbbbbbbaBBBBB"
+]
+},
+{
+"name": "m112",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabbAAAbb"
+],
+"periph": [
+"bbaa",
+"aaaBaaaaa"
+]
+},
+{
+"name": "m113",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabAAAbbAAAb"
+],
+"periph": [
+"AAAbAAAbaaaaab",
+"aaaaaBaaa"
+]
+},
+{
+"name": "m115",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAbbaaBBB"
+],
+"periph": [
+"abb",
+"AbbbbbAA"
+]
+},
+{
+"name": "m120",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBAbbbbAB"
+],
+"periph": [
+"AAb",
+"AAAbabA"
+]
+},
+{
+"name": "m121",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabbbAbbb"
+],
+"periph": [
+"aabb",
+"bAAAbbb"
+]
+},
+{
+"name": "m122",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabaaab"
+],
+"periph": [
+"baaba",
+"aabaaa"
+]
+},
+{
+"name": "m123",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbAbbbAbb"
+],
+"periph": [
+"BBBaBB",
+"BaBBa"
+]
+},
+{
+"name": "m139",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbabaaaab"
+],
+"periph": [
+"bbbbba",
+"baaaba"
+]
+},
+{
+"name": "m140",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbabbaBAAAB"
+],
+"periph": [
+"baa",
+"abbbaB"
+]
+},
+{
+"name": "m143",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbaaBB"
+],
+"periph": [
+"BBBA",
+"aaBBBBBa"
+]
+},
+{
+"name": "m144",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBaaaabbaaabb"
+],
+"periph": [
+"AAAAB",
+"BaBB"
+]
+},
+{
+"name": "m150",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaaaBaaaabb"
+],
+"periph": [
+"abbaaaa",
+"AAAbbb"
+]
+},
+{
+"name": "m151",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbAbAbbb"
+],
+"periph": [
+"bAbbb",
+"BBAAAA"
+]
+},
+{
+"name": "m155",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaBaaaaaB"
+],
+"periph": [
+"ABB",
+"AbAAAAb"
+]
+},
+{
+"name": "m157",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaBaaabbb"
+],
+"periph": [
+"aaBaaa",
+"ABBBB"
+]
+},
+{
+"name": "m161",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabAbbbbAb"
+],
+"periph": [
+"BAAA",
+"BaBBBa"
+]
+},
+{
+"name": "m162",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBABaaabbb"
+],
+"periph": [
+"aaabb",
+"BBBAAAAB"
+]
+},
+{
+"name": "m163",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaabbbbbbb"
+],
+"periph": [
+"ABBBABBBA",
+"ABBBBBBBBBBA"
+]
+},
+{
+"name": "m164",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaabbbbaaabbbb"
+],
+"periph": [
+"bbbaabbbbaa",
+"bbbA"
+]
+},
+{
+"name": "m165",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaabbbaabb"
+],
+"periph": [
+"BAABBAA",
+"BBBAABB"
+]
+},
+{
+"name": "m166",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbAAbbbAAbb"
+],
+"periph": [
+"bbbAAbb",
+"bAAbbAA"
+]
+},
+{
+"name": "m167",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbbbAbbbbb"
+],
+"periph": [
+"BBBBBA",
+"aaBBa"
+]
+},
+{
+"name": "m168",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabAbAb"
+],
+"periph": [
+"BBAABB",
+"baaab"
+]
+},
+{
+"name": "m169",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbAbbbbbaabb"
+],
+"periph": [
+"BBBBAABBB",
+"BBaaaB"
+]
+},
+{
+"name": "m171",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAbbbbbAbb"
+],
+"periph": [
+"BBBBaBBB",
+"BBaBBaB"
+]
+},
+{
+"name": "m172",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbbaabbbaaabbb"
+],
+"periph": [
+"ABBBAABBB",
+"AAABBBAA"
+]
+},
+{
+"name": "m173",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaaBBBBB"
+],
+"periph": [
+"AAABBBAA",
+"ABBBAABBB"
+]
+},
+{
+"name": "m175",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBAABaaabbb"
+],
+"periph": [
+"BBAAA",
+"baaaaabbb"
+]
+},
+{
+"name": "m179",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaaabbbabbbb"
+],
+"periph": [
+"BBBBABBB",
+"BABBBA"
+]
+},
+{
+"name": "m181",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbaabAbAb"
+],
+"periph": [
+"abaa",
+"ABaB"
+]
+},
+{
+"name": "m182",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaaBaaabbb"
+],
+"periph": [
+"AABBA",
+"AAbAbA"
+]
+},
+{
+"name": "m183",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbABAbb"
+],
+"periph": [
+"Ab",
+"baaaba"
+]
+},
+{
+"name": "m184",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbbaaaaabbb"
+],
+"periph": [
+"babbb",
+"aaaabb"
+]
+},
+{
+"name": "m186",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaaaaabaabbbb"
+],
+"periph": [
+"baaaaaaa",
+"AABBBAAB"
+]
+},
+{
+"name": "m188",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabAbbbAb"
+],
+"periph": [
+"bAbbb",
+"AAABaB"
+]
+},
+{
+"name": "m189",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabbAbbAbb"
+],
+"periph": [
+"bbAbba",
+"aBBBaa"
+]
+},
+{
+"name": "m190",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaabaaabbbbb"
+],
+"periph": [
+"AAABAA",
+"ABBBB"
+]
+},
+{
+"name": "m191",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaabaaaabbbb"
+],
+"periph": [
+"BBBBAAAAB",
+"aBAAAAB"
+]
+},
+{
+"name": "m192",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBAAbbbAAB"
+],
+"periph": [
+"AAbA",
+"AAAAbaabAAA"
+]
+},
+{
+"name": "m193",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaabbaaabbaaabbbaaabb"
+],
+"periph": [
+"baaabbaaabbaaa",
+"bA"
+]
+},
+{
+"name": "m194",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbAbbb"
+],
+"periph": [
+"BBBAAABB",
+"AAAAb"
+]
+},
+{
+"name": "m195",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaBABaabbb"
+],
+"periph": [
+"Ab",
+"AABBBBA"
+]
+},
+{
+"name": "m196",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabAbbbAbbbAb"
+],
+"periph": [
+"AAAB",
+"bAbbA"
+]
+},
+{
+"name": "m197",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabaaabbAAbb"
+],
+"periph": [
+"AAbAAA",
+"BBA"
+]
+},
+{
+"name": "m198",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbAbbb"
+],
+"periph": [
+"baaabbb",
+"BBaaaa"
+]
+},
+{
+"name": "m199",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBAAABaabbbb"
+],
+"periph": [
+"ab",
+"aaabAAbaa"
+]
+},
+{
+"name": "m200",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbaabAbbbbAb"
+],
+"periph": [
+"ba",
+"aBBBaB"
+]
+},
+{
+"name": "m201",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aacBCbAb",
+"aacAcBCb"
+],
+"periph": [
+"B",
+"CaBAAA"
+]
+},
+{
+"name": "m208",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbabbAAAbb"
+],
+"periph": [
+"BBABA",
+"BBaa"
+]
+},
+{
+"name": "m209",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAAbbbbAAb"
+],
+"periph": [
+"bbbbAAb",
+"aaBaaBBB"
+]
+},
+{
+"name": "m210",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAAAbaabbbbb"
+],
+"periph": [
+"aB",
+"baabbbbaa"
+]
+},
+{
+"name": "m211",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbABAbbaabbb"
+],
+"periph": [
+"abb",
+"ABABAA"
+]
+},
+{
+"name": "m212",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbabbbbaaabbb"
+],
+"periph": [
+"aaabbbba",
+"aaB"
+]
+},
+{
+"name": "m213",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbAAAbbb"
+],
+"periph": [
+"baabbb",
+"BBaaaaa"
+]
+},
+{
+"name": "m214",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbAAAbbb"
+],
+"periph": [
+"bbaabbb",
+"Baaaaa"
+]
+},
+{
+"name": "m215",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaBaBaBaabb"
+],
+"periph": [
+"BBABBAB",
+"BAA"
+]
+},
+{
+"name": "m216",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaabbaabbaabb"
+],
+"periph": [
+"baaa",
+"BaBB"
+]
+},
+{
+"name": "m217",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaabaaaaabbbb"
+],
+"periph": [
+"aaaaabaa",
+"aaaBAAAAAB"
+]
+},
+{
+"name": "m218",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbabbbaaaabb"
+],
+"periph": [
+"bbbaaaabb",
+"aaaB"
+]
+},
+{
+"name": "m219",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAbAbbaaabb"
+],
+"periph": [
+"BAAAA",
+"bAbb"
+]
+},
+{
+"name": "m220",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAAAbbaaBBB"
+],
+"periph": [
+"aaB",
+"bbbAAAAAbb"
+]
+},
+{
+"name": "m221",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBAbabbbabAB"
+],
+"periph": [
+"Ba",
+"aBABBABab"
+]
+},
+{
+"name": "m222",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBAbABBabbaabb"
+],
+"periph": [
+"ABBAA",
+"abbaBBBabb"
+]
+},
+{
+"name": "m223",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaabbaabb"
+],
+"periph": [
+"ab",
+"aaabbaabbaa"
+]
+},
+{
+"name": "m224",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBAbbABaaaBAbbABAbbAB"
+],
+"periph": [
+"bA",
+"abAAAAb"
+]
+},
+{
+"name": "m225",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaabaaaaabbbb"
+],
+"periph": [
+"AAAAABAAA",
+"BAAAAABaa"
+]
+},
+{
+"name": "m227",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbbaaaaabAAb"
+],
+"periph": [
+"AABA",
+"abaaaaabbbaaaa"
+]
+},
+{
+"name": "m228",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabAAAAAb"
+],
+"periph": [
+"BAAABBBB",
+"AAABAAABBB"
+]
+},
+{
+"name": "m229",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbbAbaabAbaab"
+],
+"periph": [
+"AAABaBAABaB",
+"Baaa"
+]
+},
+{
+"name": "m230",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaabbbabbb"
+],
+"periph": [
+"baaaabbb",
+"AAAbb"
+]
+},
+{
+"name": "m231",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaaBBaaabbb"
+],
+"periph": [
+"AAAB",
+"bbbAbb"
+]
+},
+{
+"name": "m232",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBabbbaaaaabbb"
+],
+"periph": [
+"ab",
+"bbaaaabbbab"
+]
+},
+{
+"name": "m233",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaaBB"
+],
+"periph": [
+"AAAB",
+"bbbAAbb"
+]
+},
+{
+"name": "m234",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaCBcB",
+"aCabbc"
+],
+"periph": [
+"CBA",
+"BcA"
+]
+},
+{
+"name": "m235",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbbCAc",
+"aBAbcc"
+],
+"periph": [
+"cca",
+"BcbC"
+]
+},
+{
+"name": "m236",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabbcc",
+"aacbcBB"
+],
+"periph": [
+"bC",
+"Baaaaa"
+]
+},
+{
+"name": "m238",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabaabbbAbbb"
+],
+"periph": [
+"bbba",
+"AAbbA"
+]
+},
+{
+"name": "m239",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbabbaabbaaB"
+],
+"periph": [
+"AABBAABBA",
+"Abbb"
+]
+},
+{
+"name": "m240",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaBaBaabbabb"
+],
+"periph": [
+"bAbAbAA",
+"BAA"
+]
+},
+{
+"name": "m241",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaabbaaabbbbb"
+],
+"periph": [
+"AAABBAAAA",
+"BBAAABBA"
+]
+},
+{
+"name": "m242",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabAbaabbaabAbaabbaabAbAb"
+],
+"periph": [
+"BAAA",
+"BBAAB"
+]
+},
+{
+"name": "m243",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbAbbaabb"
+],
+"periph": [
+"BAAA",
+"bAbb"
+]
+},
+{
+"name": "m244",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAAAbbbaabbbb"
+],
+"periph": [
+"BBBa",
+"BBBAABAA"
+]
+},
+{
+"name": "m246",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabAAbAAbaaabb"
+],
+"periph": [
+"aaaaab",
+"aaabAAbaaab"
+]
+},
+{
+"name": "m247",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbaBaaBabb"
+],
+"periph": [
+"aBabbaB",
+"AbAA"
+]
+},
+{
+"name": "m248",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaaabbbaaaaabb"
+],
+"periph": [
+"aaabbbaaaaa",
+"AAb"
+]
+},
+{
+"name": "m249",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abaacBC",
+"aabcbCbc"
+],
+"periph": [
+"AABCB",
+"bcaccaa"
+]
+},
+{
+"name": "m250",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaaaaaabbb"
+],
+"periph": [
+"bbbaaabb",
+"AAAAB"
+]
+},
+{
+"name": "m251",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbAAAbb"
+],
+"periph": [
+"aabaaa",
+"BBa"
+]
+},
+{
+"name": "m252",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbbaabbaaabbaabbaaabbaabb"
+],
+"periph": [
+"Ab",
+"aabbaab"
+]
+},
+{
+"name": "m253",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabAbbAbbbAbbAb"
+],
+"periph": [
+"aBaBBaBB",
+"aBabAbbAb"
+]
+},
+{
+"name": "m255",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaabbbaaaaabb"
+],
+"periph": [
+"BBAAAAABBB",
+"aaaB"
+]
+},
+{
+"name": "m256",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbaaaaaaabbb"
+],
+"periph": [
+"BBAABBB",
+"baaaaa"
+]
+},
+{
+"name": "m257",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbbaabbaabbaabbAbb"
+],
+"periph": [
+"abbaabbaabbaaba",
+"BBAABBAABBA"
+]
+},
+{
+"name": "m258",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabbbaaabbb"
+],
+"periph": [
+"aaabbbaaaaa",
+"AAbb"
+]
+},
+{
+"name": "m259",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaaaabbaabbbbb"
+],
+"periph": [
+"AAAAABBAA",
+"AAABBAABB"
+]
+},
+{
+"name": "m260",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabABabAAbaBAb"
+],
+"periph": [
+"AAB",
+"bABabABAbaBA"
+]
+},
+{
+"name": "m261",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acbbbaCBB",
+"aacbbCBB"
+],
+"periph": [
+"bbc",
+"Abbac"
+]
+},
+{
+"name": "m262",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAbabbabAbabAbbAb"
+],
+"periph": [
+"BaBABaBABA",
+"BaBABaBB"
+]
+},
+{
+"name": "m263",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbAAbbb"
+],
+"periph": [
+"BBBA",
+"AABAAA"
+]
+},
+{
+"name": "m266",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaabbbaaaaab"
+],
+"periph": [
+"BAAAAABBB",
+"aaaBB"
+]
+},
+{
+"name": "m267",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBabbaabbaabbaBBB"
+],
+"periph": [
+"BBABBB",
+"aBBBabbabb"
+]
+},
+{
+"name": "m269",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbabbbaaabbbaaabbbaaabbb"
+],
+"periph": [
+"bbbabb",
+"AAB"
+]
+},
+{
+"name": "m270",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabaabbAAAbbaab"
+],
+"periph": [
+"bAAAAA",
+"BAABB"
+]
+},
+{
+"name": "m271",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAAbAAbbaaabb"
+],
+"periph": [
+"aaaaab",
+"BBaaB"
+]
+},
+{
+"name": "m272",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaaaabbaaabbaaabbb"
+],
+"periph": [
+"baaabbaaabbaaa",
+"bAA"
+]
+},
+{
+"name": "m273",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaaaaaaabbb"
+],
+"periph": [
+"bbaaabbb",
+"aaaaab"
+]
+},
+{
+"name": "m275",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbaabAbaabbb"
+],
+"periph": [
+"baabbb",
+"BBAAA"
+]
+},
+{
+"name": "m276",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaabbbbbaabbb"
+],
+"periph": [
+"BBBAABBBBB",
+"AABBBAABB"
+]
+},
+{
+"name": "m277",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbAAbbAAbb"
+],
+"periph": [
+"Baaaaa",
+"BBAAAB"
+]
+},
+{
+"name": "m278",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbbbabbbaaabbb"
+],
+"periph": [
+"ABBBBBBBB",
+"ABBBAABBB"
+]
+},
+{
+"name": "m279",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaabbbaaabbaaaabbaaabb"
+],
+"periph": [
+"Ba",
+"aaabbaaab"
+]
+},
+{
+"name": "m280",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabaaabaabbb"
+],
+"periph": [
+"AAABAA",
+"aabaabb"
+]
+},
+{
+"name": "m281",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaaaaabbaabbaabbb"
+],
+"periph": [
+"BAABBAABBAA",
+"BBBAABBAABB"
+]
+},
+{
+"name": "m282",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbaaaaabb"
+],
+"periph": [
+"aaaB",
+"AABBAAB"
+]
+},
+{
+"name": "m284",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbCC",
+"aaaccbcb"
+],
+"periph": [
+"ccbCAA",
+"ABAA"
+]
+},
+{
+"name": "m285",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaBabbaabAb"
+],
+"periph": [
+"aabba",
+"BabaBA"
+]
+},
+{
+"name": "m286",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaBAbaaabAB"
+],
+"periph": [
+"bab",
+"baBAbaBabABab"
+]
+},
+{
+"name": "m287",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaaabbbaaabbbbb"
+],
+"periph": [
+"BBBBBBAAABB",
+"BAABBBAAABB"
+]
+},
+{
+"name": "m288",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbaBabbb"
+],
+"periph": [
+"bbbaabbba",
+"Abab"
+]
+},
+{
+"name": "m289",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbbaabbaBAABBAAB"
+],
+"periph": [
+"ABBAABB",
+"Abaabbaabaabbaab"
+]
+},
+{
+"name": "m290",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaBaBaabbb"
+],
+"periph": [
+"AABB",
+"AAbAbAb"
+]
+},
+{
+"name": "m291",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbbbAbb"
+],
+"periph": [
+"BBBaBB",
+"AAAb"
+]
+},
+{
+"name": "m293",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBabaaaabaaaab"
+],
+"periph": [
+"BBa",
+"ABAAAB"
+]
+},
+{
+"name": "m294",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaabbbaBabbaB"
+],
+"periph": [
+"BaBabbba",
+"abAb"
+]
+},
+{
+"name": "m296",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabAAAAAbaabbaabbb"
+],
+"periph": [
+"baabbaabbaa",
+"aaaB"
+]
+},
+{
+"name": "m297",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaaabbbaaaabbbaB"
+],
+"periph": [
+"BBA",
+"baaabbb"
+]
+},
+{
+"name": "m299",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaabbaaaaabbbbb"
+],
+"periph": [
+"AAAAABBAAA",
+"BBAAAAABBaa"
+]
+},
+{
+"name": "m300",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBaabbaaabb"
+],
+"periph": [
+"AAABBAA",
+"bbba"
+]
+},
+{
+"name": "m302",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbAAbbbaBBabaBB"
+],
+"periph": [
+"Abbb",
+"BBBAbbAbbA"
+]
+},
+{
+"name": "m303",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabbAbbbAbb"
+],
+"periph": [
+"abb",
+"aaBaaBa"
+]
+},
+{
+"name": "m304",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaBBAABBabbbaBB"
+],
+"periph": [
+"ABBabbbaBB",
+"AABBBBBA"
+]
+},
+{
+"name": "m305",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aacbCB",
+"abAcbcc"
+],
+"periph": [
+"b",
+"CBACa"
+]
+},
+{
+"name": "m306",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBAccb",
+"aaacabCb"
+],
+"periph": [
+"baaa",
+"cabaCbaB"
+]
+},
+{
+"name": "m307",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bccbAA",
+"aaaCabcB"
+],
+"periph": [
+"abcc",
+"aaaCBC"
+]
+},
+{
+"name": "m310",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBAbabABaaBAbbbbAB"
+],
+"periph": [
+"bA",
+"baBAbbbABa"
+]
+},
+{
+"name": "m312",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbAbAbbb"
+],
+"periph": [
+"BaBBB",
+"AAABB"
+]
+},
+{
+"name": "m316",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaaaabbaaabbaaaaabb"
+],
+"periph": [
+"aaB",
+"baaabbaaa"
+]
+},
+{
+"name": "m318",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabbAAbb"
+],
+"periph": [
+"AAABAAABBAAABB",
+"ABBAAABB"
+]
+},
+{
+"name": "m319",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabABabABabbbbaBAbaBAb"
+],
+"periph": [
+"BABB",
+"bbaBAbaBAbaBABabABabABab"
+]
+},
+{
+"name": "m320",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaBabbaabbaabbb"
+],
+"periph": [
+"abbaabbaabb",
+"aBAABBAABBAAB"
+]
+},
+{
+"name": "m322",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbaaabbaBab"
+],
+"periph": [
+"baBaba",
+"AbABBAb"
+]
+},
+{
+"name": "m326",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaaabbaaaabb"
+],
+"periph": [
+"aB",
+"BBAAABBA"
+]
+},
+{
+"name": "m335",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbaabbbaaabb"
+],
+"periph": [
+"aB",
+"BBAAABBB"
+]
+},
+{
+"name": "m336",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbaabbbaaab"
+],
+"periph": [
+"aBB",
+"BAAABBB"
+]
+},
+{
+"name": "m337",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbABAbbbaabbbb"
+],
+"periph": [
+"ABBB",
+"bbbABABA"
+]
+},
+{
+"name": "m338",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbAbAbbb"
+],
+"periph": [
+"abbb",
+"BBBaBaBa"
+]
+},
+{
+"name": "m339",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbAbbbaabbb"
+],
+"periph": [
+"bbbAbb",
+"baaa"
+]
+},
+{
+"name": "m340",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbaaBAAABBAAAB"
+],
+"periph": [
+"ab",
+"AABBAAABBBAAABBAAABABA"
+]
+},
+{
+"name": "m342",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaabbaBBBabb"
+],
+"periph": [
+"bA",
+"BBAAABBA"
+]
+},
+{
+"name": "m343",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbabbbaaBBaBB"
+],
+"periph": [
+"aaBBaabbb",
+"abbbbbabbb"
+]
+},
+{
+"name": "m345",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabABBAb"
+],
+"periph": [
+"aBAAAB",
+"abbaaaabb"
+]
+},
+{
+"name": "m346",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaabbbaabbAbb"
+],
+"periph": [
+"BBAABBB",
+"baaa"
+]
+},
+{
+"name": "m349",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBabbbaBBabbbaaaabbb"
+],
+"periph": [
+"ab",
+"bbaaabbb"
+]
+},
+{
+"name": "m350",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbAbbAbbb"
+],
+"periph": [
+"bbba",
+"AABAABA"
+]
+},
+{
+"name": "m351",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbaaaabbaaaabb"
+],
+"periph": [
+"BBABBB",
+"aaaB"
+]
+},
+{
+"name": "m352",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaabbbbbaaabbbbb"
+],
+"periph": [
+"BBAA",
+"aaabbba"
+]
+},
+{
+"name": "m356",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abaBabbaabbaabbaB"
+],
+"periph": [
+"babA",
+"BAbABA"
+]
+},
+{
+"name": "m358",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaabbbaaabbbaabbbb"
+],
+"periph": [
+"bA",
+"AABBBAAA"
+]
+},
+{
+"name": "m360",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbabbbaaab"
+],
+"periph": [
+"aaBB",
+"BAAABBB"
+]
+},
+{
+"name": "m361",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbaabbbaabbaabbaaabbaabbaabb"
+],
+"periph": [
+"baabbaabbaa",
+"bA"
+]
+},
+{
+"name": "m363",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbabbabbbaaaabbb"
+],
+"periph": [
+"bbbabb",
+"AAAB"
+]
+},
+{
+"name": "m364",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBabbabbabbaB"
+],
+"periph": [
+"BBaB",
+"abbabbab"
+]
+},
+{
+"name": "m368",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBabbaBBBabbaaaabb"
+],
+"periph": [
+"aB",
+"BBAAABBA"
+]
+},
+{
+"name": "m369",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaCbcB",
+"aCAbbbbc"
+],
+"periph": [
+"bbcbb",
+"bcAAbAbb"
+]
+},
+{
+"name": "m370",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaabcbC",
+"aCacbbb"
+],
+"periph": [
+"BCa",
+"BAba"
+]
+},
+{
+"name": "m371",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbABAcc",
+"aacBcbb"
+],
+"periph": [
+"BBCa",
+"ACAAB"
+]
+},
+{
+"name": "m372",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acAcabb",
+"acabcbcb"
+],
+"periph": [
+"bcbaa",
+"CAbaca"
+]
+},
+{
+"name": "m373",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbCbAc",
+"aCaBabc"
+],
+"periph": [
+"aBCaB",
+"cABA"
+]
+},
+{
+"name": "m374",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbabbbaaabb"
+],
+"periph": [
+"aaB",
+"BBAAABBB"
+]
+},
+{
+"name": "m376",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaabAb"
+],
+"periph": [
+"AABBBAAB",
+"bABBA"
+]
+},
+{
+"name": "m378",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaBabbaBabb"
+],
+"periph": [
+"abbaabb",
+"babA"
+]
+},
+{
+"name": "m385",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaabbbaaabbbbaaabbb"
+],
+"periph": [
+"aaabbbaaabbba",
+"aab"
+]
+},
+{
+"name": "m389",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaBBAABBabbb"
+],
+"periph": [
+"BBabbba",
+"aabbbbbaabb"
+]
+},
+{
+"name": "m390",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBacBcb",
+"abaCAbc"
+],
+"periph": [
+"cabaaba",
+"BBacba"
+]
+},
+{
+"name": "m392",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbAbbbaabbbaabbbb"
+],
+"periph": [
+"abbbaabbb",
+"abbbaabbbaaba"
+]
+},
+{
+"name": "m393",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbbbbaabbbbbaabb"
+],
+"periph": [
+"aBBB",
+"AABBAAA"
+]
+},
+{
+"name": "m395",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbaabbbaaabbbaabbb"
+],
+"periph": [
+"abb",
+"AABBBAAA"
+]
+},
+{
+"name": "m397",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaabaaabbbabbbaaabbb"
+],
+"periph": [
+"AAABBBA",
+"BBaa"
+]
+},
+{
+"name": "m400",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabCbbCbcc",
+"abCbAbcc"
+],
+"periph": [
+"BcBAbC",
+"cccB"
+]
+},
+{
+"name": "m401",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbbAbaaabAbbAbbbAbbAb"
+],
+"periph": [
+"AAABaBBaBAAABaBBaBA",
+"AAB"
+]
+},
+{
+"name": "m402",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbbbaabbbaaabbbaabbb"
+],
+"periph": [
+"Abb",
+"AAABBBAA"
+]
+},
+{
+"name": "m403",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"accbcccbAb",
+"accaBBB"
+],
+"periph": [
+"bAbc",
+"ABaB"
+]
+},
+{
+"name": "m410",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBCbcAbc",
+"aBcAcb"
+],
+"periph": [
+"CB",
+"aaBAc"
+]
+},
+{
+"name": "s000",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaBAbbAB"
+],
+"periph": [
+"bA",
+"BabaBB"
+]
+},
+{
+"name": "s001",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBaaaaaaaB"
+],
+"periph": [
+"AB",
+"BaaaaaaBa"
+]
+},
+{
+"name": "s002",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaBaabbbbb"
+],
+"periph": [
+"bbbaab",
+"bbbbabb"
+]
+},
+{
+"name": "s003",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbaBaaaB"
+],
+"periph": [
+"AbAAb",
+"ABBBBB"
+]
+},
+{
+"name": "s004",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaaaBaabaaaaab"
+],
+"periph": [
+"aaaaBaa",
+"aaBAAAB"
+]
+},
+{
+"name": "s005",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaBBAbbbbbABB"
+],
+"periph": [
+"BBA",
+"bbaBBBBBBBabbbb"
+]
+},
+{
+"name": "s006",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbbbbAAbbbbb"
+],
+"periph": [
+"bbabbbb",
+"BBBabbbbbaB"
+]
+},
+{
+"name": "s007",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaaBAB"
+],
+"periph": [
+"bAAAA",
+"ABaaaaaBAAAAA"
+]
+},
+{
+"name": "s008",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaabaaaaaBB"
+],
+"periph": [
+"bAAAAA",
+"BaBAAAAA"
+]
+},
+{
+"name": "s009",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaaBAAAAB"
+],
+"periph": [
+"aaaaab",
+"baaaaaBaaaaabb"
+]
+},
+{
+"name": "s010",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAbbaabbbaabbbaabbbaabbb"
+],
+"periph": [
+"BBA",
+"aaba"
+]
+},
+{
+"name": "s011",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBaaaBabbaBabbaBabbaBabbaB"
+],
+"periph": [
+"ab",
+"aBaaB"
+]
+},
+{
+"name": "s012",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbaBBBAbbbABBB"
+],
+"periph": [
+"ABBBB",
+"BBBAbbbAbbbABBBa"
+]
+},
+{
+"name": "s013",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbabbbbbAAbbbbb"
+],
+"periph": [
+"bbbbbA",
+"ABABBBBB"
+]
+},
+{
+"name": "s014",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBAAAAAABaaaaabb"
+],
+"periph": [
+"AAAAAB",
+"bbaaaaaBaaaaab"
+]
+},
+{
+"name": "s015",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaBaaaaaaBaaab"
+],
+"periph": [
+"aaaabaaa",
+"abAAAb"
+]
+},
+{
+"name": "s016",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaBBBBAbbbbbABBBB"
+],
+"periph": [
+"A",
+"BBBBAbbbbbbbbbABBBB"
+]
+},
+{
+"name": "s017",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbAbbbbbbbbbAbbbb"
+],
+"periph": [
+"bbbba",
+"aBBBBBaBBBB"
+]
+},
+{
+"name": "s018",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBAAAbaaaaaabAAAB"
+],
+"periph": [
+"Baa",
+"aaaBAAAAAAAAABaaaaa"
+]
+},
+{
+"name": "s019",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabbbAbbbbbbAbbb"
+],
+"periph": [
+"BBBBBBaBBB",
+"ABBAbbb"
+]
+},
+{
+"name": "s020",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbAAbAAbb"
+],
+"periph": [
+"ABBAAAA",
+"aaaaaabaaa"
+]
+},
+{
+"name": "s021",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBabbbbbbbbbaBB"
+],
+"periph": [
+"AAbbAbb",
+"AAAbbA"
+]
+},
+{
+"name": "s022",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbaabbbaabbaabbaabbaabbaaabb"
+],
+"periph": [
+"BAABBAABBAABBAABBAA",
+"Ba"
+]
+},
+{
+"name": "s023",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBabbaBAABabbaBAABabbaBAABabbaBAAB"
+],
+"periph": [
+"AB",
+"BAAABa"
+]
+},
+{
+"name": "s024",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBaaaaaaaaaaaBaaaabb"
+],
+"periph": [
+"baaaa",
+"bbaaaaBaaaab"
+]
+},
+{
+"name": "s025",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBAAAAbaaaaaaabAAAAB"
+],
+"periph": [
+"b",
+"aaaaBAAAAbAAAABaaaaB"
+]
+},
+{
+"name": "s026",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBBBaabbbbabbbb"
+],
+"periph": [
+"ABBBBAA",
+"bbbbbbbbbA"
+]
+},
+{
+"name": "s027",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbbbaBBBBaaaBBBB"
+],
+"periph": [
+"aBBBBaaa",
+"AAbbbbAbbbb"
+]
+},
+{
+"name": "s028",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaBaaBaaaaaaabb"
+],
+"periph": [
+"BAAAAAAA",
+"baaaaabAAAAAAA"
+]
+},
+{
+"name": "s029",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaaaaaaaBAAB"
+],
+"periph": [
+"aaaaaaab",
+"BBAAAAAAAbAAAAAAAB"
+]
+},
+{
+"name": "s030",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaBaaaBaaaaaaabb"
+],
+"periph": [
+"aaaaaaab",
+"aaaaaaaBAAAAB"
+]
+},
+{
+"name": "s031",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaaaaaaaBAAAB"
+],
+"periph": [
+"AbAAA",
+"aaaBaaaaaaabbbaaaa"
+]
+},
+{
+"name": "s032",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbabbbbbaaBBBB"
+],
+"periph": [
+"ABBBBBAA",
+"aBBBBBBBBB"
+]
+},
+{
+"name": "s033",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbAAbbbbbbbabbbb"
+],
+"periph": [
+"BBBBBBBABBBB",
+"ABBBBBBBAbbb"
+]
+},
+{
+"name": "s034",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbABBBBAbbbbbbb"
+],
+"periph": [
+"BBBa",
+"BBBBBBBAAABBBBBBBa"
+]
+},
+{
+"name": "s035",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAAAAAAAAAbaaaaabbb"
+],
+"periph": [
+"bAAAA",
+"AAAAABBAAAAAB"
+]
+},
+{
+"name": "s036",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaaBBBaBBB"
+],
+"periph": [
+"BAABBB",
+"bbbbbbabbbb"
+]
+},
+{
+"name": "s037",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBBabbbbbbbbbbaBBB"
+],
+"periph": [
+"BBBaaBBBa",
+"ABBBBBBB"
+]
+},
+{
+"name": "s038",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaaaaBBaaaaaaab"
+],
+"periph": [
+"aaaaaaaB",
+"aaaaaaabAAb"
+]
+},
+{
+"name": "s039",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaaaaaaaBAAAAAB"
+],
+"periph": [
+"AAb",
+"aaaaabbbaaaaaaaBaa"
+]
+},
+{
+"name": "s040",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbbbbbbabbbbbAAbbbbb"
+],
+"periph": [
+"Abbbbb",
+"BBBBBABBBBBBBA"
+]
+},
+{
+"name": "s041",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaBBBBBAbbbbbbbABBBBB"
+],
+"periph": [
+"a",
+"BBBBBAbbbbbabbbbbABBBBBA"
+]
+},
+{
+"name": "s042",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabaaaaaaabbAAbb"
+],
+"periph": [
+"bbaaaaa",
+"AAAAAAAbAA"
+]
+},
+{
+"name": "s043",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaBBBaabbbbbbbb"
+],
+"periph": [
+"aaBBBa",
+"BBBBBBBBBBBA"
+]
+},
+{
+"name": "s044",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbbaaaaaaabAAAAAAAAAb"
+],
+"periph": [
+"Baa",
+"aaaaaaabbaaaaaaab"
+]
+},
+{
+"name": "s045",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbbbbbaBBBaaaBBB"
+],
+"periph": [
+"AbbbAAbbb",
+"ABBBBBBBB"
+]
+},
+{
+"name": "s046",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbbAbbbAbbbbbbbb"
+],
+"periph": [
+"aBBBBBBBBBBB",
+"bbbbbbbbaaabbbbbbbbA"
+]
+},
+{
+"name": "s047",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabbbccb",
+"aaaaaBCCBc"
+],
+"periph": [
+"CB",
+"cbbbcB"
+]
+},
+{
+"name": "s048",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaaBAAAAAbaaaaabAAAAAB"
+],
+"periph": [
+"b",
+"BAAAAABaaaaabaaaaaBAAAAA"
+]
+},
+{
+"name": "s049",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaaabaaaaaaaaaabaaaaaB"
+],
+"periph": [
+"aaaBaaaaa",
+"AABAAAAAB"
+]
+},
+{
+"name": "s050",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaabbAAAAAAAbb"
+],
+"periph": [
+"AAAbb",
+"aaaaBaaaaaaa"
+]
+},
+{
+"name": "s051",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaaaCCBB",
+"aacaabbbcc"
+],
+"periph": [
+"BBAAC",
+"cB"
+]
+},
+{
+"name": "s052",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBBBBBabbbbbbbAAbbbbbbb"
+],
+"periph": [
+"bbA",
+"BBBBBBBaaaBBBBBBBA"
+]
+},
+{
+"name": "s053",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaaaaabAAAAbbbAAAAb"
+],
+"periph": [
+"BaaaaBBaaaa",
+"aaaaaaab"
+]
+},
+{
+"name": "s054",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabbbbbbbbAAbbbbbbbb"
+],
+"periph": [
+"BBBBBBBBa",
+"BBBBBBBBAbbbA"
+]
+},
+{
+"name": "s055",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaabbaaaaaaaaBAAAAAB"
+],
+"periph": [
+"baaaaaaaa",
+"bbaaaaaaaaBaaaaaaaab"
+]
+},
+{
+"name": "s056",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbabbaaabbbaaabbabbaaabbbaaabbbaaabbabbaaabbb"
+],
+"periph": [
+"BAA",
+"aaabba"
+]
+},
+{
+"name": "s057",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabAAACbcc",
+"aaaaCbcB"
+],
+"periph": [
+"CB",
+"aaabCBBBAAAC"
+]
+},
+{
+"name": "s058",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabaaaaaaabbAAAbb"
+],
+"periph": [
+"AAABBA",
+"aaaaBaaaaaa"
+]
+},
+{
+"name": "s059",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbbbAbaabAbaabAbaabAbbbAbaabAbaabAbbbAbaabAb"
+],
+"periph": [
+"AB",
+"bAbbA"
+]
+},
+{
+"name": "s060",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaBaaaaaaaaaaaBaaaaaaabb"
+],
+"periph": [
+"aaaaaaaBBaaaaBaaaaaaabb",
+"BBAAAAAAAbAAAABAAA"
+]
+},
+{
+"name": "s061",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabAAAAAAAbaaaaaaaBAAAAB"
+],
+"periph": [
+"AAAb",
+"BAAAABaaaaaaabaaaaaaaBAAAA"
+]
+},
+{
+"name": "s062",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbabbbbbaaBBBBBBB"
+],
+"periph": [
+"bAAb",
+"BBBBBBaBBBBBB"
+]
+},
+{
+"name": "s063",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabaaaaaaabbAAAAbb"
+],
+"periph": [
+"bbaaa",
+"AAAAAAAbAAAA"
+]
+},
+{
+"name": "s064",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaBaaaaaaaaaaaaBaaaaaaabb"
+],
+"periph": [
+"AAAAAAAB",
+"BaaaaaBaaaaaaa"
+]
+},
+{
+"name": "s065",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBabbbbbbbABBBBBBBAbbbbbbb"
+],
+"periph": [
+"abb",
+"BBBBBBBabbbbbbbbbbbbbbaBBBBB"
+]
+},
+{
+"name": "s066",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbbbbbbaBBBBBaaaBBBBB"
+],
+"periph": [
+"bbbbbAAbbbbbA",
+"abbbbbbb"
+]
+},
+{
+"name": "s067",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbbbAbaabAbbbAbaabAbaabAbbbAbaabAbaabAbbbAb"
+],
+"periph": [
+"AB",
+"bAbbA"
+]
+},
+{
+"name": "s068",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbbaaBBBaabbbbbbbb"
+],
+"periph": [
+"abbbbbbbbaa",
+"BBBBBBBBBBBa"
+]
+},
+{
+"name": "s069",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbbbAbaabAbaabAbaabAbbbAbaabAbaabAbaabAbbbAb"
+],
+"periph": [
+"BA",
+"BaBBa"
+]
+},
+{
+"name": "s070",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbbAbbbbbbbbbbbAbbbbbbbb"
+],
+"periph": [
+"BBBaBBBBBBBBBBBBBBBB",
+"bbbbbabbbAbbbbbbbbaa"
+]
+},
+{
+"name": "s071",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacAAABcbb",
+"aaaaaBcbC"
+],
+"periph": [
+"cb",
+"cbcbaaacBCAAAB"
+]
+},
+{
+"name": "s072",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbabbbbbbbaaBBBBB"
+],
+"periph": [
+"aabbbbbbba",
+"bbbbbbbbbbbbA"
+]
+},
+{
+"name": "s073",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaaBBBBBBBBaabbbbb"
+],
+"periph": [
+"aabbbbba",
+"aBBBBBBBBBBBBB"
+]
+},
+{
+"name": "s074",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbaaabbbbbbbaBBBBBBBBBBBB"
+],
+"periph": [
+"bbbbbA",
+"abbbbbbbaabbbbbbb"
+]
+},
+{
+"name": "s075",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbbbAbaaabAbbbAbaabAbbbAbaaabAbbbAbaabAbbbAb"
+],
+"periph": [
+"AbAbb",
+"bAbbb"
+]
+},
+{
+"name": "s076",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbbbbbbbabbbbbbbbAAbbbbbbbb"
+],
+"periph": [
+"BBBBBBBBa",
+"BBBBBBBBABBBBBA"
+]
+},
+{
+"name": "s077",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBabbbbbbbbABBBBBBBBAbbbbbbbb"
+],
+"periph": [
+"a",
+"bbbbbbbbaBBBBBaBBBBBabbbbbbbbA"
+]
+},
+{
+"name": "s078",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbAbbaabbAbbaabbbaabbAbbaabbAbbaabbbaabbAbb"
+],
+"periph": [
+"BBA",
+"ABAA"
+]
+},
+{
+"name": "s079",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbbbAbaabAbbbAbaabAbaabAbbbAbaabAbbbAbaabAbaabAbbbAb"
+],
+"periph": [
+"BA",
+"AbbAb"
+]
+},
+{
+"name": "s080",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaaBAB"
+],
+"periph": [
+"Ba",
+"BABaaBA"
+]
+},
+{
+"name": "s081",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbAABAAbb"
+],
+"periph": [
+"AAb",
+"BBAAAAAAAB"
+]
+},
+{
+"name": "s082",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaaBaabbbbb"
+],
+"periph": [
+"AAAbAA",
+"AbAAb"
+]
+},
+{
+"name": "s083",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbaabaaab"
+],
+"periph": [
+"ABAAB",
+"AAABAA"
+]
+},
+{
+"name": "s084",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbAbbaaaaB"
+],
+"periph": [
+"aabba",
+"aaaBBBaa"
+]
+},
+{
+"name": "s085",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaabbAAAAbb"
+],
+"periph": [
+"Abb",
+"AAAAbbbAAA"
+]
+},
+{
+"name": "s086",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaaaBaaaaabb"
+],
+"periph": [
+"AAAAAB",
+"BaBB"
+]
+},
+{
+"name": "s087",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbaaBBBBB"
+],
+"periph": [
+"abbb",
+"AbbbbbbbbAA"
+]
+},
+{
+"name": "s088",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaaaaBaaaaabb"
+],
+"periph": [
+"AAAAAB",
+"bbAAAAb"
+]
+},
+{
+"name": "s089",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbAAAbbaaaaB"
+],
+"periph": [
+"AAAAB",
+"bbAAAAAAAb"
+]
+},
+{
+"name": "s090",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBAbbbAB"
+],
+"periph": [
+"BBa",
+"bABAbbb"
+]
+},
+{
+"name": "s091",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaaabbbbbaabbbbbbbbb"
+],
+"periph": [
+"BBBBAABBBBBAA",
+"BBBBa"
+]
+},
+{
+"name": "s092",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaaabbbbaabbbbbbbbb"
+],
+"periph": [
+"BBBBAABBBBA",
+"aaabbbbaa"
+]
+},
+{
+"name": "s093",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBaaaaabbAAbb"
+],
+"periph": [
+"AAABB",
+"AAAAAbbbAA"
+]
+},
+{
+"name": "s094",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbAAbbbAAbb"
+],
+"periph": [
+"AAAAABB",
+"aaBaaBB"
+]
+},
+{
+"name": "s095",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaaaaaaaaabb"
+],
+"periph": [
+"baabbaa",
+"BBAABBB"
+]
+},
+{
+"name": "s096",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabaaaab"
+],
+"periph": [
+"bbbbbba",
+"baaaba"
+]
+},
+{
+"name": "s097",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbAbbbbbaaBBB"
+],
+"periph": [
+"BBAA",
+"BBBBBaaaBBB"
+]
+},
+{
+"name": "s098",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbbbbAbbbbbbb"
+],
+"periph": [
+"BBBBBBBAABBBBB",
+"BBaaa"
+]
+},
+{
+"name": "s099",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaaaaaBaaaaaaabb"
+],
+"periph": [
+"aaaabbaaaaaaa",
+"AAAbbb"
+]
+},
+{
+"name": "s100",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaaaaaaaabbaaabbb"
+],
+"periph": [
+"BBAAABBAAAAAAA",
+"BBAAABBB"
+]
+},
+{
+"name": "s101",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbAAAbbbAAAbb"
+],
+"periph": [
+"BBAAAA",
+"BBaaaBaaa"
+]
+},
+{
+"name": "s102",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaaabbaaaaaaaB"
+],
+"periph": [
+"aaaaaaab",
+"bAAAAbb"
+]
+},
+{
+"name": "s103",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaBaaaaaaabbaabb"
+],
+"periph": [
+"AAABBAAAAAA",
+"AbbbAAAA"
+]
+},
+{
+"name": "s104",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaaaaaaaaabbaaaabbb"
+],
+"periph": [
+"AAAABBAAAAB",
+"bbbaaaabb"
+]
+},
+{
+"name": "s105",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbaaaabbAAAAAAAbb"
+],
+"periph": [
+"AAAbb",
+"aaaabaaaabb"
+]
+},
+{
+"name": "s106",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbbbbbbbbbaabbb"
+],
+"periph": [
+"abbbaabbb",
+"aaabbbaa"
+]
+},
+{
+"name": "s107",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaaaBBBaabbbbbbbb"
+],
+"periph": [
+"AABBBBB",
+"BBBaBBBaa"
+]
+},
+{
+"name": "s108",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbbbbbbAb"
+],
+"periph": [
+"aba",
+"AABaBAA"
+]
+},
+{
+"name": "s109",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaabbaaaaabbaaaaaaaaB"
+],
+"periph": [
+"aaaaabbaaaaaaaa",
+"BBBaaa"
+]
+},
+{
+"name": "s110",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaabbaaabbaaaaaaaaB"
+],
+"periph": [
+"aaaaaaaab",
+"BBaaaaaB"
+]
+},
+{
+"name": "s111",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaaabbbbbbbaabbbbbbbbbbbb"
+],
+"periph": [
+"bbbbbbbaabbbbbbba",
+"BBBBBa"
+]
+},
+{
+"name": "s112",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbAAbbcc",
+"aabcccccBB"
+],
+"periph": [
+"cccccab",
+"BAAA"
+]
+},
+{
+"name": "s113",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAbbaabbAbbbAbbaabbAbbbAbbaabbAbbaabbAbbbAbb"
+],
+"periph": [
+"BBA",
+"BBaBa"
+]
+},
+{
+"name": "s114",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbbbbbbbaabbbbbaaabbbbb"
+],
+"periph": [
+"AABBBBBABBBBB",
+"AABBBBBBBBBBBBBBBBBB"
+]
+},
+{
+"name": "s115",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAbbbbAb"
+],
+"periph": [
+"bbbbAb",
+"aBaBBB"
+]
+},
+{
+"name": "s116",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbAbAbbbb"
+],
+"periph": [
+"BBaBBB",
+"bbaBBBBab"
+]
+},
+{
+"name": "s117",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbAbAbbb"
+],
+"periph": [
+"aBBBB",
+"aBaBBBaB"
+]
+},
+{
+"name": "s118",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBAbbbbAB"
+],
+"periph": [
+"bAbb",
+"bbABAbbb"
+]
+},
+{
+"name": "s119",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaBABAB"
+],
+"periph": [
+"BABa",
+"AABBBBA"
+]
+},
+{
+"name": "s120",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbaaaaBAB"
+],
+"periph": [
+"BBAAAA",
+"aaaaBAAAAAB"
+]
+},
+{
+"name": "s121",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaabbbaaaaB"
+],
+"periph": [
+"aaaBaaaa",
+"bAAAAba"
+]
+},
+{
+"name": "s122",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbAbbAbbb"
+],
+"periph": [
+"aBBBBB",
+"aBBaBBBaBB"
+]
+},
+{
+"name": "s123",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbaabbaabbaabbaabbaB"
+],
+"periph": [
+"BBBA",
+"ABBABaBabbaabb"
+]
+},
+{
+"name": "s124",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAbbbbbbbAbb"
+],
+"periph": [
+"BBAA",
+"AbbbbbAbb"
+]
+},
+{
+"name": "s125",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbaabbABAbb"
+],
+"periph": [
+"bbaaabaBBAABBA",
+"ababaa"
+]
+},
+{
+"name": "s126",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaaaabbbbabbbbb"
+],
+"periph": [
+"BBBBBABBBB",
+"BABBBBA"
+]
+},
+{
+"name": "s127",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbABBBAbbbb"
+],
+"periph": [
+"aabbbb",
+"BBBBabbbbbbba"
+]
+},
+{
+"name": "s128",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbAbbbbbAbbbb"
+],
+"periph": [
+"aabbbb",
+"BBBBaBa"
+]
+},
+{
+"name": "s129",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbABAbbb"
+],
+"periph": [
+"bAb",
+"BBAAAAABB"
+]
+},
+{
+"name": "s130",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbbaaaaaabbb"
+],
+"periph": [
+"babbb",
+"aaaaabb"
+]
+},
+{
+"name": "s131",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabAbbbbbAb"
+],
+"periph": [
+"aaab",
+"AbbbbAb"
+]
+},
+{
+"name": "s132",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbaabbaabAbaabAbaabAbAb"
+],
+"periph": [
+"AAAbaabAbaabAbaab",
+"AAAB"
+]
+},
+{
+"name": "s133",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbabbbbbaaaabbbbb"
+],
+"periph": [
+"BBBBBBBBBA",
+"BBBBBAAABBBBBA"
+]
+},
+{
+"name": "s134",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBAbbbbbbbABB"
+],
+"periph": [
+"aaBB",
+"AbbabbAAA"
+]
+},
+{
+"name": "s135",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbabbbbbbbabb"
+],
+"periph": [
+"aaaabba",
+"ABBABBBBB"
+]
+},
+{
+"name": "s136",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbAbbAbbbbb"
+],
+"periph": [
+"AABBBBB",
+"abbbaBBBBB"
+]
+},
+{
+"name": "s137",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaaabbbbbbaaab"
+],
+"periph": [
+"aabaaa",
+"bbbbba"
+]
+},
+{
+"name": "s138",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaaabbbaaaaaB"
+],
+"periph": [
+"aaaaaBaaa",
+"BaaaaaBAA"
+]
+},
+{
+"name": "s139",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbabbbaaaabbb"
+],
+"periph": [
+"abbbaaaa",
+"BBBBABBBA"
+]
+},
+{
+"name": "s140",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabbbAAAbbb"
+],
+"periph": [
+"BBAA",
+"BBBaaaaaB"
+]
+},
+{
+"name": "s141",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbbaaaabAAAAAb"
+],
+"periph": [
+"bA",
+"baaaabbbaaaa"
+]
+},
+{
+"name": "s142",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbAbbbbbAbb"
+],
+"periph": [
+"aaabb",
+"BBaBBBa"
+]
+},
+{
+"name": "s143",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaBaaaaaaaaB"
+],
+"periph": [
+"aaabb",
+"aaaBaaaaaB"
+]
+},
+{
+"name": "s144",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbABBAbbbbb"
+],
+"periph": [
+"AABBBBB",
+"bbbbbABBBBBBBA"
+]
+},
+{
+"name": "s145",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbaaaaBAAAAAB"
+],
+"periph": [
+"ab",
+"AAAABBBBAAAAb"
+]
+},
+{
+"name": "s146",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbAbbbbbbbAbbbb"
+],
+"periph": [
+"aabbbb",
+"AbbbAbbbb"
+]
+},
+{
+"name": "s147",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbABAbbaabbbaabbbaabbb"
+],
+"periph": [
+"BBAABBBAABBBAABBa",
+"ABAAAB"
+]
+},
+{
+"name": "s148",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaabbbAbbb"
+],
+"periph": [
+"AABBB",
+"AAAbbbbA"
+]
+},
+{
+"name": "s149",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaBaaaBaaaB"
+],
+"periph": [
+"bbbba",
+"AbAAb"
+]
+},
+{
+"name": "s150",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabAAbbbbAAb"
+],
+"periph": [
+"BaaBBBB",
+"aaBaaBBB"
+]
+},
+{
+"name": "s151",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaBAAAbbbAAAB"
+],
+"periph": [
+"AAAbb",
+"BBBaaabaaaB"
+]
+},
+{
+"name": "s152",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbabbbbaaaabbbb"
+],
+"periph": [
+"abbbbaaaa",
+"abbbbabbb"
+]
+},
+{
+"name": "s153",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaaaaaBAAAB"
+],
+"periph": [
+"aaaaabb",
+"aaaaaBAAAAAAAAB"
+]
+},
+{
+"name": "s154",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaaabaaabbbbb"
+],
+"periph": [
+"bbbbbaaab",
+"abaaab"
+]
+},
+{
+"name": "s155",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbaabbbbbb"
+],
+"periph": [
+"BA",
+"ABBBBBAA"
+]
+},
+{
+"name": "s156",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaaBaaabbbb"
+],
+"periph": [
+"AAABBB",
+"AAAbAb"
+]
+},
+{
+"name": "s157",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaabbbAbbb"
+],
+"periph": [
+"BBBAAA",
+"aaaaBa"
+]
+},
+{
+"name": "s158",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaaabbbabbbbbbbb"
+],
+"periph": [
+"abbbaaaa",
+"abbbabbbbb"
+]
+},
+{
+"name": "s159",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabAAAbbbbAAAb"
+],
+"periph": [
+"bbbbAAAb",
+"aaaBaaaBBB"
+]
+},
+{
+"name": "s160",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaaabbbbaaabbbbb"
+],
+"periph": [
+"aaabbbbba",
+"aaB"
+]
+},
+{
+"name": "s161",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbaaBAB"
+],
+"periph": [
+"Ba",
+"AABBBBBA"
+]
+},
+{
+"name": "s162",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbabbbbbaaaabbbbb"
+],
+"periph": [
+"AAAABBBBBA",
+"abbbbbabb"
+]
+},
+{
+"name": "s163",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbaaaabbbbbbbabb"
+],
+"periph": [
+"BBBABBBBBB",
+"BabbbbbbbaBBBB"
+]
+},
+{
+"name": "s164",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaaaaaBaaaaaaaB"
+],
+"periph": [
+"bbaaaaa",
+"BaaBaaaaa"
+]
+},
+{
+"name": "s165",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabbaaaaabb"
+],
+"periph": [
+"aaaabbaa",
+"aaabbabba"
+]
+},
+{
+"name": "s166",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBBAbbbbbbbbABBB"
+],
+"periph": [
+"AbbbA",
+"AAbbbabbbAA"
+]
+},
+{
+"name": "s167",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abaaaaababbbabbb"
+],
+"periph": [
+"bbabbbabb",
+"BABAB"
+]
+},
+{
+"name": "s168",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbbbbbaaaabbbbbbb"
+],
+"periph": [
+"BBBBBBABBBB",
+"BBBabbbbbbbaB"
+]
+},
+{
+"name": "s169",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbabbbbaaaB"
+],
+"periph": [
+"AAABBB",
+"bbbbAAb"
+]
+},
+{
+"name": "s170",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBAAAAAAABaaaabbb"
+],
+"periph": [
+"baaa",
+"bAAAABBBBAAAA"
+]
+},
+{
+"name": "s171",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbabbbbbbbaaaabbbbbbb"
+],
+"periph": [
+"bbbbabbbbbbb",
+"BBBabbbbbbba"
+]
+},
+{
+"name": "s172",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaaabbaabbbaabbbaabbb"
+],
+"periph": [
+"ABBAABaabbbaabAA",
+"aaBAABBAbaabbbaabba"
+]
+},
+{
+"name": "s173",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBAbbbbAB"
+],
+"periph": [
+"bbbA",
+"abAAAb"
+]
+},
+{
+"name": "s174",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbABAbbaabbaabbaabbABAbbaabb"
+],
+"periph": [
+"bA",
+"BAAABA"
+]
+},
+{
+"name": "s175",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbABBBAbb"
+],
+"periph": [
+"bbaaaa",
+"abbbbbaBB"
+]
+},
+{
+"name": "s176",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBaaaaaaaaBaaaaabbb"
+],
+"periph": [
+"BBAAAAA",
+"aaaaaBaaaB"
+]
+},
+{
+"name": "s177",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaaaabbbbaBBBBBBB"
+],
+"periph": [
+"bbbA",
+"abbbbaaabbbb"
+]
+},
+{
+"name": "s178",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbaaabAbaaabAbaaabAbbbAb"
+],
+"periph": [
+"aabAbaaabAbbbbAbaaabAba",
+"ABaBAAABaBAAAABaBAAABaBAA"
+]
+},
+{
+"name": "s179",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbbabbbbbaaaabbbbb"
+],
+"periph": [
+"aaaabbbbba",
+"ABBBBBABBB"
+]
+},
+{
+"name": "s180",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabaaaaabAAbbAAb"
+],
+"periph": [
+"aaaaaaaB",
+"aaaaaaabAAb"
+]
+},
+{
+"name": "s181",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBaaaaBBBabbbbbbbb"
+],
+"periph": [
+"BBBBBA",
+"aBBBaaaBBB"
+]
+},
+{
+"name": "s182",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBabbbbbbbaaaabbbbbbb"
+],
+"periph": [
+"babbb",
+"BBBABBBBBBBAAABBBB"
+]
+},
+{
+"name": "s183",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBaabbbAAAbbb"
+],
+"periph": [
+"AAB",
+"bbbAAAAAbb"
+]
+},
+{
+"name": "s184",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbaabAAAb"
+],
+"periph": [
+"aB",
+"AAbaabAAA"
+]
+},
+{
+"name": "s185",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaabAbAbaaabb"
+],
+"periph": [
+"baaabbaaabABAAABaBa",
+"BAAABBAAABBBAAAB"
+]
+},
+{
+"name": "s186",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbbbbbbaaaabbbbbbbb"
+],
+"periph": [
+"BBBABBBBBBBB",
+"bbbbbABBBBBBBBA"
+]
+},
+{
+"name": "s187",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbABAbbaabbbaabbABAbbaabbABAbb"
+],
+"periph": [
+"BBA",
+"ABABAA"
+]
+},
+{
+"name": "s188",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbABBBBBBBAbbbbb"
+],
+"periph": [
+"AABBBBB",
+"AAABBBBBaBBBBBA"
+]
+},
+{
+"name": "s189",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBBBabbbbbaaaabbbbb"
+],
+"periph": [
+"aaabbbbbaa",
+"ABBBBBABBBBBAA"
+]
+},
+{
+"name": "s190",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaaaabaaaaabbb"
+],
+"periph": [
+"BAAAAABBB",
+"bbAAAA"
+]
+},
+{
+"name": "s191",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abacccbAAb",
+"aaBcccccB"
+],
+"periph": [
+"AAAb",
+"cccb"
+]
+},
+{
+"name": "s192",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbAAbAAbbb"
+],
+"periph": [
+"bbbAAb",
+"AAAAAAABB"
+]
+},
+{
+"name": "s193",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bCbAAcc",
+"aaaaaccBB"
+],
+"periph": [
+"aaB",
+"cccBBAA"
+]
+},
+{
+"name": "s194",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbABBBBBBBBAbbbbb"
+],
+"periph": [
+"ABBBBBA",
+"aabbbbbAbbbbbaa"
+]
+},
+{
+"name": "s195",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbABAbbaabbABAbbaabbaabbABAbbaabb"
+],
+"periph": [
+"Ba",
+"baaaba"
+]
+},
+{
+"name": "s196",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbbaaaaabAAAAAAAAb"
+],
+"periph": [
+"bAAA",
+"baaaaabbbaaaaa"
+]
+},
+{
+"name": "s197",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbAAbbAAbbb"
+],
+"periph": [
+"bbbAAbb",
+"AAAAAAAB"
+]
+},
+{
+"name": "s198",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abaababbAbAbAbb"
+],
+"periph": [
+"bbaba",
+"ABAABABA"
+]
+},
+{
+"name": "s199",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaabbbAAbbb"
+],
+"periph": [
+"bbaaa",
+"BaaaaaBBB"
+]
+},
+{
+"name": "s200",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbbAbbbb"
+],
+"periph": [
+"AABBBB",
+"AAAbA"
+]
+},
+{
+"name": "s201",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBBBaaabbbaabbb"
+],
+"periph": [
+"bAAA",
+"BBBaBBBB"
+]
+},
+{
+"name": "s202",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacbcBB",
+"aaaaabbcc"
+],
+"periph": [
+"bC",
+"bbccAAAb"
+]
+},
+{
+"name": "s203",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbAAAAbbb"
+],
+"periph": [
+"aBBB",
+"AAAbbAAAA"
+]
+},
+{
+"name": "s204",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbAbbbAbbbAbb"
+],
+"periph": [
+"AbAAAA",
+"BBaBa"
+]
+},
+{
+"name": "s205",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbAbbbbbAbbb"
+],
+"periph": [
+"baaabb",
+"bAbbAbb"
+]
+},
+{
+"name": "s206",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbbaaBAB"
+],
+"periph": [
+"Ab",
+"abbbbab"
+]
+},
+{
+"name": "s207",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaaabbbbbaaaab"
+],
+"periph": [
+"AAAABAAA",
+"Abaaaab"
+]
+},
+{
+"name": "s208",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaaaabbbabbbbb"
+],
+"periph": [
+"ABBBAAAAA",
+"ABBBABB"
+]
+},
+{
+"name": "s209",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabAbaabbaabAbaabbaabAbaabbaabAbAb"
+],
+"periph": [
+"aBAABBAABabaabAbaabbaa",
+"aBAABBAABAAbaabbaabAbaabbaa"
+]
+},
+{
+"name": "s210",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbaabbaabbaabb"
+],
+"periph": [
+"abbb",
+"BaabbbAbAABBAA"
+]
+},
+{
+"name": "s211",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaabbbbaaaBBB"
+],
+"periph": [
+"aabbbbaaa",
+"Abbbbbbb"
+]
+},
+{
+"name": "s212",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbbAbbbb"
+],
+"periph": [
+"BBAAABBB",
+"bbAAAAb"
+]
+},
+{
+"name": "s213",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbAABAAbb"
+],
+"periph": [
+"aaB",
+"BAAAAABB"
+]
+},
+{
+"name": "s214",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBBaaabbbbabbbb"
+],
+"periph": [
+"aabbbbaa",
+"AbbbbbbbA"
+]
+},
+{
+"name": "s215",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbabbaaabbbbbbbbb"
+],
+"periph": [
+"AAABBA",
+"AABBBBBBB"
+]
+},
+{
+"name": "s216",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBaaaabbaaabbaaabb"
+],
+"periph": [
+"BAAAA",
+"BBaB"
+]
+},
+{
+"name": "s217",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbbaabbaaabbaabbaaabbaabbaaabbaabb"
+],
+"periph": [
+"aB",
+"baabbaa"
+]
+},
+{
+"name": "s218",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaabbbbaaabbbbbbbbb"
+],
+"periph": [
+"aabbbbaaa",
+"ABBBBB"
+]
+},
+{
+"name": "s219",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabaabbAbbaabaabbbaabaabbbaab"
+],
+"periph": [
+"abaabaa",
+"ABB"
+]
+},
+{
+"name": "s220",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbAAAAAbbb"
+],
+"periph": [
+"bbaaabb",
+"BaaaaaaaaB"
+]
+},
+{
+"name": "s221",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbbAAAbbbb"
+],
+"periph": [
+"BBAABBB",
+"bbAAAAAb"
+]
+},
+{
+"name": "s222",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaaBBBBBaaabbb"
+],
+"periph": [
+"aaabbbaa",
+"bbbbbbbbA"
+]
+},
+{
+"name": "s223",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbbbbbbbbaaabb"
+],
+"periph": [
+"AAABBAA",
+"ABBBBBBB"
+]
+},
+{
+"name": "s224",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbaaBaaB"
+],
+"periph": [
+"AAbAABB",
+"BaaaBBB"
+]
+},
+{
+"name": "s225",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBBBaaaabbaaabb"
+],
+"periph": [
+"aaabbaaaa",
+"BBBBBa"
+]
+},
+{
+"name": "s226",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaabbbbbaaaBB"
+],
+"periph": [
+"BBBAAA",
+"BBBBBaBB"
+]
+},
+{
+"name": "s227",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbABAbbABAbb"
+],
+"periph": [
+"Ab",
+"baaaaaba"
+]
+},
+{
+"name": "s228",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbaBBaaaBBaaaBB"
+],
+"periph": [
+"abbbbb",
+"bbAAbbA"
+]
+},
+{
+"name": "s229",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBBBabbbaaabbbaaabbb"
+],
+"periph": [
+"bbbbA",
+"BBBAABBBA"
+]
+},
+{
+"name": "s230",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbaBBBaBBBabbbb"
+],
+"periph": [
+"abbbbbbb",
+"abbbbaBBBabbbb"
+]
+},
+{
+"name": "s231",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBaabbabbabbabbaaB"
+],
+"periph": [
+"bAbAbAA",
+"aab"
+]
+},
+{
+"name": "s232",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBAAbbbbAAB"
+],
+"periph": [
+"aaBBB",
+"BaabaaBBBB"
+]
+},
+{
+"name": "s233",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabbbAAbbb"
+],
+"periph": [
+"AAABBB",
+"AAAAAbbAA"
+]
+},
+{
+"name": "s234",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbaaabAbbbAbaaabAbbbAbaaabAbbbAb"
+],
+"periph": [
+"AAB",
+"bAbbA"
+]
+},
+{
+"name": "s235",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbbaaabbbaB"
+],
+"periph": [
+"AABBBAA",
+"ABBBBA"
+]
+},
+{
+"name": "s236",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbbaaaaabbbaaaaaaab"
+],
+"periph": [
+"baaaaaaabbb",
+"AAbb"
+]
+},
+{
+"name": "s237",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbAbbaabbaabb"
+],
+"periph": [
+"aaba",
+"ABBAABBaBaaabb"
+]
+},
+{
+"name": "s238",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAAAAbabbbabbbabbb"
+],
+"periph": [
+"aaaB",
+"ABBAB"
+]
+},
+{
+"name": "s239",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbAABBBAAbb"
+],
+"periph": [
+"bbaaa",
+"bbAABBBBBAA"
+]
+},
+{
+"name": "s240",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabaaaaaaabbbaaaabbb"
+],
+"periph": [
+"bbbaaaaaaab",
+"aaaBB"
+]
+},
+{
+"name": "s241",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbaaabbbbbbbbbb"
+],
+"periph": [
+"aabbbaaa",
+"ABBBBBBB"
+]
+},
+{
+"name": "s242",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaaabbbbbaaabbbbbaBBBBBBB"
+],
+"periph": [
+"Abb",
+"bbbbbaabbbbba"
+]
+},
+{
+"name": "s243",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabbbAAAbbb"
+],
+"periph": [
+"BBBAAAAABB",
+"Baaaaaaaa"
+]
+},
+{
+"name": "s244",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabAbAb"
+],
+"periph": [
+"bAba",
+"AABBBA"
+]
+},
+{
+"name": "s245",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbbaaabbbaaaaaaab"
+],
+"periph": [
+"baaaaaaabbb",
+"AAAAbb"
+]
+},
+{
+"name": "s246",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbabbbbbbbabbaaabb"
+],
+"periph": [
+"AABBAAABBAA",
+"abbabba"
+]
+},
+{
+"name": "s247",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbabbbbbaaaBBB"
+],
+"periph": [
+"AAABBBBBA",
+"AAbbbbbbbb"
+]
+},
+{
+"name": "s248",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaBaBabbaabbaBaBabbaabbaBaBabbaabbaBabb"
+],
+"periph": [
+"BBBA",
+"aabba"
+]
+},
+{
+"name": "s249",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaabbAAAbb"
+],
+"periph": [
+"Abb",
+"BBAABBBBBAA"
+]
+},
+{
+"name": "s250",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbaabAbbbbbAb"
+],
+"periph": [
+"ab",
+"AbbbbAb"
+]
+},
+{
+"name": "s251",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbbbabbbbbbbaaabbbbbbbbb"
+],
+"periph": [
+"ABBBBBBBAAA",
+"aabb"
+]
+},
+{
+"name": "s252",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBAAAABaaabbbb"
+],
+"periph": [
+"BA",
+"AAABaaaBAAAA"
+]
+},
+{
+"name": "s253",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBaaabbbAAbbb"
+],
+"periph": [
+"BBBA",
+"aaaBBBBBaa"
+]
+},
+{
+"name": "s254",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbaBAAAB"
+],
+"periph": [
+"BBABBBA",
+"BBBAbAB"
+]
+},
+{
+"name": "s255",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaaabbaaaabbbbb"
+],
+"periph": [
+"BBBBBAAAABB",
+"bbaaaabba"
+]
+},
+{
+"name": "s256",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabAbbbbAb"
+],
+"periph": [
+"baaba",
+"AAbbbA"
+]
+},
+{
+"name": "s257",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaabbbbbbbbbbb"
+],
+"periph": [
+"AAABBBA",
+"AABBBBBBBB"
+]
+},
+{
+"name": "s258",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabaaaaaaabbbaabbb"
+],
+"periph": [
+"AAABBBAAAAAA",
+"AbbAAAA"
+]
+},
+{
+"name": "s259",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAbbAbbbAbbAb"
+],
+"periph": [
+"aBBaBBaB",
+"AAAAB"
+]
+},
+{
+"name": "s260",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAAbbbbbAAb"
+],
+"periph": [
+"aaab",
+"AAbbbbAAb"
+]
+},
+{
+"name": "s261",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBBBBabbbaaabbbaaabbb"
+],
+"periph": [
+"bbbbbA",
+"abbbaabbb"
+]
+},
+{
+"name": "s262",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaabbbbaaabbbbbbbbbbb"
+],
+"periph": [
+"aabbbbaaa",
+"bbbbbbba"
+]
+},
+{
+"name": "s263",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaabbAAAbAAAbb"
+],
+"periph": [
+"aaaaaaab",
+"BBaaaB"
+]
+},
+{
+"name": "s264",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbaaabaaabbAAAAbb"
+],
+"periph": [
+"aaaaBaaa",
+"aBBAAABAAABB"
+]
+},
+{
+"name": "s265",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbbbbbbbbbaaabbb"
+],
+"periph": [
+"AAABBBAA",
+"ABBBBBBBB"
+]
+},
+{
+"name": "s266",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaaabbbbbaaabbbbbaBBBBBBBB"
+],
+"periph": [
+"BBBa",
+"bbbbbaabbbbba"
+]
+},
+{
+"name": "s267",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaaabbaaaaBBB"
+],
+"periph": [
+"AAAABBAAAAA",
+"BBAAAABBA"
+]
+},
+{
+"name": "s268",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaabbbaaaaabbbaaaaaaaab"
+],
+"periph": [
+"baaaaaaaabbb",
+"AAAbb"
+]
+},
+{
+"name": "s269",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabAAbbAAbbAAb"
+],
+"periph": [
+"AAAAAAAb",
+"AAbaaaaabAAb"
+]
+},
+{
+"name": "s270",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbaaabbaabbbaabbaaabbaabbbaabbaaabbaabbbaabb"
+],
+"periph": [
+"bA",
+"baabbaa"
+]
+},
+{
+"name": "s271",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabAbaaaabAbaaaabAbbbAb"
+],
+"periph": [
+"baaa",
+"bAbbA"
+]
+},
+{
+"name": "s272",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaabbaaabbaaaabbbaaaabbaaabbaaaabb"
+],
+"periph": [
+"aaabbaaaabbABBAAABBAAAAB",
+"BBAAAABBAAABBAAAABBaBBAAAABBAAA"
+]
+},
+{
+"name": "s273",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaabbaaaabaaaabbAAAbb"
+],
+"periph": [
+"aaaaaaaB",
+"BAAAABB"
+]
+},
+{
+"name": "s274",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbbaBaaBabbbaBabbbabbb"
+],
+"periph": [
+"baBabbbaBabbb",
+"BBBaB"
+]
+},
+{
+"name": "s275",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBBaabbbAAAbbb"
+],
+"periph": [
+"BBBa",
+"aaBBBBBBBaaa"
+]
+},
+{
+"name": "s276",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaabbbaaabbbaaaaaaaab"
+],
+"periph": [
+"BAAAAAAAABBB",
+"bbAAAAA"
+]
+},
+{
+"name": "s277",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaabbbbbaaabbbbbbbbbbbb"
+],
+"periph": [
+"AAABBBBBAA",
+"bbbbbbba"
+]
+},
+{
+"name": "s278",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBaaBBaabbbAbbb"
+],
+"periph": [
+"BBBA",
+"aaBBBBBa"
+]
+},
+{
+"name": "s279",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbAAbbbbbAAbb"
+],
+"periph": [
+"aaabb",
+"BBaaBBBaa"
+]
+},
+{
+"name": "s280",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabbAAbbAAbb"
+],
+"periph": [
+"Baaaaaaa",
+"BBAAAAAB"
+]
+},
+{
+"name": "s281",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaabAbaabAbaabAb"
+],
+"periph": [
+"ba",
+"abAbaaBBBBaBAABaB"
+]
+},
+{
+"name": "s282",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaBBBBBaabbbabbbaabbb"
+],
+"periph": [
+"bbbbbAbbb",
+"aabbbabbbaaBB"
+]
+},
+{
+"name": "s283",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbabbbbbaaaaabbbbb"
+],
+"periph": [
+"bbabbbbb",
+"ABBBBBAbbb"
+]
+},
+{
+"name": "s284",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbAAAbAAAbbaaaaabb"
+],
+"periph": [
+"baaaaaaaa",
+"bbAAAb"
+]
+},
+{
+"name": "s285",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBabbbbbabbbbbaBBBaaBBB"
+],
+"periph": [
+"aBBBBBBBB",
+"aBBBabbbbbaBBB"
+]
+},
+{
+"name": "s286",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbbbabbbbbaaabbbbbaaabbbbb"
+],
+"periph": [
+"BBBBBBBBBBBBA",
+"BBBBBAABBBBBA"
+]
+},
+{
+"name": "s287",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbaBaaaB"
+],
+"periph": [
+"babbbab",
+"bbaBabb"
+]
+},
+{
+"name": "s288",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaabbbaaabbbbbbb"
+],
+"periph": [
+"aaabbbaaaa",
+"bbbaaabbba"
+]
+},
+{
+"name": "s289",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbaBabbaBaaBabbaBabbaBabbabb"
+],
+"periph": [
+"BaBabbaBabbaBabba",
+"BaBB"
+]
+},
+{
+"name": "s290",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbaabaabaab"
+],
+"periph": [
+"bbba",
+"AAbbA"
+]
+},
+{
+"name": "s291",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBBaaaabbbaaabbb"
+],
+"periph": [
+"baaaa",
+"BBaBBB"
+]
+},
+{
+"name": "s292",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbbbaaabbaaaabb"
+],
+"periph": [
+"aaaabbaaa",
+"abbaaabb"
+]
+},
+{
+"name": "s293",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaabbbaaaabbaaaabAAAAAb"
+],
+"periph": [
+"BAAAABBAAAABBAAAA",
+"Ab"
+]
+},
+{
+"name": "s294",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabaaabbaaabbAbb"
+],
+"periph": [
+"aabbaaabb",
+"aaaBa"
+]
+},
+{
+"name": "s295",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaabbbbbaaabbbbbbbbbbbbb"
+],
+"periph": [
+"AAABBBBBAA",
+"bbbbbbbba"
+]
+},
+{
+"name": "s296",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbabABaaBAb"
+],
+"periph": [
+"aB",
+"baBAbabABa"
+]
+},
+{
+"name": "s297",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbaaBaabb"
+],
+"periph": [
+"abbaa",
+"AbAAb"
+]
+},
+{
+"name": "s298",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"accccBAb",
+"aaCbcB"
+],
+"periph": [
+"CCCbC",
+"cBcACaccc"
+]
+},
+{
+"name": "s299",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bAccccBA",
+"aacbcB"
+],
+"periph": [
+"cBCAccc",
+"cBAcc"
+]
+},
+{
+"name": "s300",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbAAbbbbAAbbb"
+],
+"periph": [
+"BBBAAA",
+"BBBaaBaa"
+]
+},
+{
+"name": "s301",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbbbAbbbbb"
+],
+"periph": [
+"BBBBBAA",
+"aaaBBa"
+]
+},
+{
+"name": "s302",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaabbbaaaBBBB"
+],
+"periph": [
+"aaaB",
+"bbbbabbb"
+]
+},
+{
+"name": "s303",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbbbaaaaabbbbb"
+],
+"periph": [
+"BBBABBBBB",
+"bbABBBBBA"
+]
+},
+{
+"name": "s304",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbbAAbbbb"
+],
+"periph": [
+"BBAAABBB",
+"bbAAAAAb"
+]
+},
+{
+"name": "s305",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaaabbaabbaaabbaabbbaabbaaabbaabbbaabbaaabbaabbaaabb"
+],
+"periph": [
+"aB",
+"baabbaa"
+]
+},
+{
+"name": "s306",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbaaBBBBaabbb"
+],
+"periph": [
+"bbbbabbb",
+"bAA"
+]
+},
+{
+"name": "s307",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbAAAbbaaaaabaaaaabbaaaaab"
+],
+"periph": [
+"Baaaaaaaa",
+"baaaaabb"
+]
+},
+{
+"name": "s308",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbbbAbbbbb"
+],
+"periph": [
+"BBBBBAA",
+"AbbbAAA"
+]
+},
+{
+"name": "s309",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaaaabaaaabbbb"
+],
+"periph": [
+"BAAAABBBB",
+"bbbAAA"
+]
+},
+{
+"name": "s310",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbbaabbAAAbb"
+],
+"periph": [
+"aaaBBAABaabbbaab",
+"bbaabbbaabbbbbaab"
+]
+},
+{
+"name": "s311",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaBaBaabbabbabb"
+],
+"periph": [
+"aBaBaBaBa",
+"ABA"
+]
+},
+{
+"name": "s312",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaaBAAAAAB"
+],
+"periph": [
+"aaabbb",
+"baaaBaaabbbb"
+]
+},
+{
+"name": "s313",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbAAbbabaaab"
+],
+"periph": [
+"ababb",
+"AAbAAbb"
+]
+},
+{
+"name": "s314",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaaabbbbaaaBBB"
+],
+"periph": [
+"baaa",
+"BBBABBBB"
+]
+},
+{
+"name": "s315",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBabbbaaaaabbb"
+],
+"periph": [
+"Abb",
+"bbbaaaabbba"
+]
+},
+{
+"name": "s316",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbbaaBaB"
+],
+"periph": [
+"abbbb",
+"AbAA"
+]
+},
+{
+"name": "s317",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaabbaaaaabb"
+],
+"periph": [
+"bbbbbbaabbb",
+"bbbbaabbaab"
+]
+},
+{
+"name": "s318",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaaaaaabbbaaBB"
+],
+"periph": [
+"AAB",
+"BBaabbbaaBBB"
+]
+},
+{
+"name": "s319",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAAAAAbbaaaBBB"
+],
+"periph": [
+"bAAA",
+"bbbAAABBAAAbb"
+]
+},
+{
+"name": "s320",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbAAAAAbbaabbb"
+],
+"periph": [
+"aaaaaaab",
+"BAABBAA"
+]
+},
+{
+"name": "s321",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabaabbaabbAAAbb"
+],
+"periph": [
+"BBAABBAAB",
+"AAAAAb"
+]
+},
+{
+"name": "s322",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbbbAAAbbbbb"
+],
+"periph": [
+"BBBBBa",
+"AAAbbbAA"
+]
+},
+{
+"name": "s323",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbbaabbbaabbbbaaabbbbaabbbaabbbb"
+],
+"periph": [
+"ba",
+"BBBAABBBBAB"
+]
+},
+{
+"name": "s324",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbAAAbbbbbaabbb"
+],
+"periph": [
+"aBBBBB",
+"aaaBBaa"
+]
+},
+{
+"name": "s325",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabbbaaaaabbaaaaabbaaaaabAAbaaaaabb"
+],
+"periph": [
+"AABAAAAABBAAAAABBAAAAABBAAA",
+"AABA"
+]
+},
+{
+"name": "s326",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbbAAbbbb"
+],
+"periph": [
+"BBBBA",
+"aaabaa"
+]
+},
+{
+"name": "s327",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbbbaaaaabAAb"
+],
+"periph": [
+"AABA",
+"AAAAbaaaaabAAA"
+]
+},
+{
+"name": "s328",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbbaabbbAAAbbb"
+],
+"periph": [
+"bbbA",
+"bbbaabbbbbaa"
+]
+},
+{
+"name": "s329",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaabbaaaaabbaaabbaaabbaaabbb"
+],
+"periph": [
+"AAABBAAABBAAABBAAAB",
+"aaB"
+]
+},
+{
+"name": "s330",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaaaabbbaaBBBBB"
+],
+"periph": [
+"AAAAABBBAA",
+"AAABBBAABBB"
+]
+},
+{
+"name": "s331",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbAAbbbaaaaabbbb"
+],
+"periph": [
+"aaabbb",
+"aaaaabaa"
+]
+},
+{
+"name": "s332",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaaabbbaaabbbbaaabbb"
+],
+"periph": [
+"BBBBAAABBB",
+"aaabbbaaab"
+]
+},
+{
+"name": "s333",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaabbaaaaabbaaaabbbaaaabb"
+],
+"periph": [
+"bA",
+"AAAABBAAAAB"
+]
+},
+{
+"name": "s334",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbAAAAAbbb"
+],
+"periph": [
+"BBBBAAABBB",
+"BAAAAAAAA"
+]
+},
+{
+"name": "s335",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbbbbAbbbbb"
+],
+"periph": [
+"BBBBBA",
+"AbbbAA"
+]
+},
+{
+"name": "s336",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbaabbaabbAbbaabbaabb"
+],
+"periph": [
+"BBAABBAABBA",
+"AbAABBAABBAABBA"
+]
+},
+{
+"name": "s337",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbbaabbbbbbbaabbbb"
+],
+"periph": [
+"BBBBAABBBBBBB",
+"bbbaabbbbaa"
+]
+},
+{
+"name": "s338",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaaabbbbaabbbbaaBaabbbb"
+],
+"periph": [
+"BBBAABBBBAABBBBAB",
+"aabbbbaabbb"
+]
+},
+{
+"name": "s339",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabbbcc",
+"aaCCbcb"
+],
+"periph": [
+"abbcc",
+"aaaCaa"
+]
+},
+{
+"name": "s340",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAAAAAbbaaabbbaaabbb"
+],
+"periph": [
+"aaaaabaaa",
+"bbaaabaaa"
+]
+},
+{
+"name": "s341",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabaaabbaaabbAAbb"
+],
+"periph": [
+"BAAABBAAABB",
+"bAAAAA"
+]
+},
+{
+"name": "s342",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaaabbbaabbbbbbb"
+],
+"periph": [
+"BBBBa",
+"bbbaabbba"
+]
+},
+{
+"name": "s343",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaccBBB",
+"bbbbAcAcc"
+],
+"periph": [
+"aaca",
+"accb"
+]
+},
+{
+"name": "s344",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaabbbbbbbaabb"
+],
+"periph": [
+"BBBBBa",
+"ABBAABB"
+]
+},
+{
+"name": "s345",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabaBabbAAAbb"
+],
+"periph": [
+"BBaa",
+"aBaBaaa"
+]
+},
+{
+"name": "s346",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbbaaaaabbbAAAbbb"
+],
+"periph": [
+"bbbaa",
+"aaabaaaaa"
+]
+},
+{
+"name": "s347",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaCCbb",
+"acabbbbbcc"
+],
+"periph": [
+"BcaB",
+"baacab"
+]
+},
+{
+"name": "s348",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abababbbAAAbbb"
+],
+"periph": [
+"BABABBB",
+"bbAAAA"
+]
+},
+{
+"name": "s349",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBaaabbbaaaB"
+],
+"periph": [
+"aaabb",
+"babbb"
+]
+},
+{
+"name": "s350",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBAbaaaaaabAB"
+],
+"periph": [
+"BAAAAA",
+"ABabABAbaBAb"
+]
+},
+{
+"name": "s351",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaaaaaabbaaabbbbb"
+],
+"periph": [
+"bbbbbaaabb",
+"AAABBAAABBB"
+]
+},
+{
+"name": "s352",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaaaaaaabAAAAAbaaaaaaabbaaaaaaabbb"
+],
+"periph": [
+"AAAAAAABBAAAAAAABBAAAAAAAB",
+"AAB"
+]
+},
+{
+"name": "s353",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaBBaBBabbbaabbb"
+],
+"periph": [
+"ABBBBB",
+"ABBBAbbABBB"
+]
+},
+{
+"name": "s354",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaabbbbbAAAbbbbb"
+],
+"periph": [
+"aBBBBB",
+"AABBAABBBBB"
+]
+},
+{
+"name": "s355",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbAbaaabbaaabAbaaabbaaabAbaaabb"
+],
+"periph": [
+"aaaab",
+"baaabb"
+]
+},
+{
+"name": "s356",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaabbbbaabbbbbbbaabbbbaabbbb"
+],
+"periph": [
+"ABBBBAABBBBAABBBB",
+"Abbb"
+]
+},
+{
+"name": "s357",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabbbaaaaabbaaaaabbaaaaaaabb"
+],
+"periph": [
+"AAAAABBAAAAABBAAAAAB",
+"aaB"
+]
+},
+{
+"name": "s358",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbbaabAAAAAb"
+],
+"periph": [
+"bAAA",
+"baabbaa"
+]
+},
+{
+"name": "s359",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAAAbbaaBaaB"
+],
+"periph": [
+"bbA",
+"AAbbbAAA"
+]
+},
+{
+"name": "s360",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbaabbaabAAAAAAAb"
+],
+"periph": [
+"AABBAABBAAB",
+"aaaaaB"
+]
+},
+{
+"name": "s361",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabAAAAAAAb"
+],
+"periph": [
+"BAAABBAAABBAAA",
+"AAAAb"
+]
+},
+{
+"name": "s362",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbbaabbbbbAAAbbbbb"
+],
+"periph": [
+"aBBBBB",
+"bbbbbaabbbaa"
+]
+},
+{
+"name": "s363",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbbbaaabbaaaaabb"
+],
+"periph": [
+"aaaaabbaaa",
+"aabbaaabb"
+]
+},
+{
+"name": "s364",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaabbbbaBBBBBBBabbbbaabbbb"
+],
+"periph": [
+"bbbbaabbbbaabbbba",
+"BBBa"
+]
+},
+{
+"name": "s365",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBabbbaaabbbaaabbbaaabbb"
+],
+"periph": [
+"aBB",
+"BBBAABBBA"
+]
+},
+{
+"name": "s366",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaaabbbaabbbbbbbb"
+],
+"periph": [
+"BBBBBa",
+"ABBBAABBB"
+]
+},
+{
+"name": "s367",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaaaaabbaabbaabbaabbbaabb"
+],
+"periph": [
+"BBAABAABBAABBAA",
+"aabbaabbaaaaaaabb"
+]
+},
+{
+"name": "s368",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbbCC",
+"acaccbbbbb"
+],
+"periph": [
+"BBBCacc",
+"bbAcc"
+]
+},
+{
+"name": "s369",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbbaaabbbbbaaabbb"
+],
+"periph": [
+"BBBAAABBBBB",
+"bbaaabbbaaa"
+]
+},
+{
+"name": "s370",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaabAAAAbaaabbaaabbaaabbb"
+],
+"periph": [
+"BAAABBAAABBAAABBAAA",
+"BAAABBAAABBAAABBAAABa"
+]
+},
+{
+"name": "s371",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbbbaabbbaabbbb"
+],
+"periph": [
+"BBBAABBBB",
+"baaaaa"
+]
+},
+{
+"name": "s372",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaaaaabbaaaaabbbbb"
+],
+"periph": [
+"bbbbbaaaaabb",
+"BBAAAAABBAAA"
+]
+},
+{
+"name": "s373",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbAAbbbaaabbbbbbbb"
+],
+"periph": [
+"abbb",
+"aaabbbbbaa"
+]
+},
+{
+"name": "s374",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbAAbbbbbaaabbb"
+],
+"periph": [
+"BBBBBA",
+"aaaBBaa"
+]
+},
+{
+"name": "s375",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaaaaaabbaaabbaaabbb"
+],
+"periph": [
+"AAABBAAABBAAAB",
+"bAAAA"
+]
+},
+{
+"name": "s376",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabbbaaaaabbaaaaabAAAAAAAb"
+],
+"periph": [
+"AAAAABBAAAAABBAAAAAB",
+"bAA"
+]
+},
+{
+"name": "s377",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbAbAbaabbb"
+],
+"periph": [
+"BBBAAB",
+"aaabb"
+]
+},
+{
+"name": "s378",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbbbAAbbbbb"
+],
+"periph": [
+"BBBBBA",
+"AAbbbAAA"
+]
+},
+{
+"name": "s379",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbbbabbbbbaaaabbb"
+],
+"periph": [
+"ABBBBBAAAA",
+"aaaBB"
+]
+},
+{
+"name": "s380",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbAbbAbbAbb"
+],
+"periph": [
+"Baaaa",
+"baaabb"
+]
+},
+{
+"name": "s381",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBabbabbabbaB"
+],
+"periph": [
+"aaaBa",
+"bbbAA"
+]
+},
+{
+"name": "s382",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbbbaaabbbbaaaaabbbb"
+],
+"periph": [
+"aabbbbaaaaaa",
+"aabbbbaaabbba"
+]
+},
+{
+"name": "s383",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaaaaabaaaaabbbb"
+],
+"periph": [
+"BBBBAAAAAB",
+"BBBaaa"
+]
+},
+{
+"name": "s384",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbaabbaabbaabbb"
+],
+"periph": [
+"ab",
+"AABBBAAA"
+]
+},
+{
+"name": "s385",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbaaBAAAB"
+],
+"periph": [
+"ab",
+"aaabbbaa"
+]
+},
+{
+"name": "s386",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBccAAb",
+"aaacBCb"
+],
+"periph": [
+"B",
+"CaaCbAA"
+]
+},
+{
+"name": "s387",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abaccbcc",
+"aCCCabb"
+],
+"periph": [
+"acc",
+"abaCab"
+]
+},
+{
+"name": "s388",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAbbaaabbaaabbaaabbbaaabbaaabb"
+],
+"periph": [
+"abaaabbaaabbaaabbaa",
+"AABBAAABBAAABB"
+]
+},
+{
+"name": "s389",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabAAAAAAAAb"
+],
+"periph": [
+"BAAABBAAABBAAA",
+"Baaaaa"
+]
+},
+{
+"name": "s390",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabbbaaaaabbaaaaabAAAAAAAAb"
+],
+"periph": [
+"BAAAAABBAAAAABBAAAAA",
+"AAAb"
+]
+},
+{
+"name": "s391",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaabbbaBBaBB"
+],
+"periph": [
+"AbbAB",
+"bbbaabb"
+]
+},
+{
+"name": "s392",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaabbaabbbaabbaabb"
+],
+"periph": [
+"baabbaabbaa",
+"bbbaabbaabb"
+]
+},
+{
+"name": "s393",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbbaaabbbbbaabbbbbaabbbbbbbb"
+],
+"periph": [
+"bbbaabbbbbaabbbbbaa",
+"aBBB"
+]
+},
+{
+"name": "s394",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbABBBBBAbb"
+],
+"periph": [
+"ABBAABB",
+"abbbbbbbaa"
+]
+},
+{
+"name": "s395",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBaBBBabbaabbaabbaabb"
+],
+"periph": [
+"bbabbb",
+"AbbbABBABB"
+]
+},
+{
+"name": "s396",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBabbbabbbaBB"
+],
+"periph": [
+"aBBaaa",
+"aBBabbbbb"
+]
+},
+{
+"name": "s397",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaaaabbbbbaaabbbbbbb"
+],
+"periph": [
+"BBBBBBAAABBBBBB",
+"baaabbbbbaaab"
+]
+},
+{
+"name": "s398",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbbbaaabbbbbAAbbbbb"
+],
+"periph": [
+"bbbbbaaabbbbbbb",
+"BBAAAAA"
+]
+},
+{
+"name": "s399",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaaaaaabbbaaabbbbb"
+],
+"periph": [
+"BBBAAAAAAAAAAA",
+"BBBAAABBAAA"
+]
+},
+{
+"name": "s400",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbABBBBAbbb"
+],
+"periph": [
+"ABBBAABBB",
+"abbbbbbbaa"
+]
+},
+{
+"name": "s401",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaabbbaabbbaabbbaabb"
+],
+"periph": [
+"AAAb",
+"aabbaab"
+]
+},
+{
+"name": "s402",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaaabbbaaabbbaabbbbb"
+],
+"periph": [
+"BBa",
+"ABBBAABBB"
+]
+},
+{
+"name": "s403",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbABBaaBBAbb"
+],
+"periph": [
+"BBAB",
+"BabbABBAbba"
+]
+},
+{
+"name": "s404",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbaaabbbaaaabbbbbbbb"
+],
+"periph": [
+"aaaabbbaaa",
+"abbbbb"
+]
+},
+{
+"name": "s405",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaaaaabaabbbaabbbaabbb"
+],
+"periph": [
+"bbaabaaaaaBBAABaab",
+"BAABBAA"
+]
+},
+{
+"name": "s406",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaBBaBBaabbbaabbb"
+],
+"periph": [
+"bbbbba",
+"AAbbA"
+]
+},
+{
+"name": "s407",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaaaaaabbaaabbaaabbbaaabb"
+],
+"periph": [
+"BAAABBAAABBAAA",
+"Baaaaa"
+]
+},
+{
+"name": "s408",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaabbAbAbb"
+],
+"periph": [
+"AAABB",
+"aBaBaBB"
+]
+},
+{
+"name": "s409",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbAAbbbbbaaabbbbbbbb"
+],
+"periph": [
+"BBBBBA",
+"aaabbbaa"
+]
+},
+{
+"name": "s410",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaaabbbaabbbaaBBBB"
+],
+"periph": [
+"ABBBAABBBAABBB",
+"AAABBBAABBBAA"
+]
+},
+{
+"name": "s411",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaaaabbbbbaaabbbbbbbb"
+],
+"periph": [
+"AAABBBBBAAAAA",
+"bbbaaabbbbbaaa"
+]
+},
+{
+"name": "s412",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBAbaBAbaaaabABabABabABBAb"
+],
+"periph": [
+"ab",
+"abaBAbaBAbaBAbABabABabABab"
+]
+},
+{
+"name": "s413",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAbabAbabAAbabAbabAbabbbb"
+],
+"periph": [
+"BaBABaBABaBABBBA",
+"BaBABaBABa"
+]
+},
+{
+"name": "s414",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaaabbbaaaabbaaaabbAAAbb"
+],
+"periph": [
+"bbaaaabbaaaabaaaa",
+"bbaaaabba"
+]
+},
+{
+"name": "s415",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAAAAAbbaabbaabbb"
+],
+"periph": [
+"AABBAABBAAB",
+"BBAABBAABBB"
+]
+},
+{
+"name": "s416",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaaBBaabbbbbaabbbbbaaabbbbb"
+],
+"periph": [
+"BBBABBBBBAABBBBBAABB",
+"BBBABBBB"
+]
+},
+{
+"name": "s417",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbaaaabbaaabbaaabb"
+],
+"periph": [
+"ab",
+"bbaaaabbb"
+]
+},
+{
+"name": "s418",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbAAbbAAbbAAbb"
+],
+"periph": [
+"bAAAAA",
+"bbaaab"
+]
+},
+{
+"name": "s419",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbaaabbbaaabaaaaab"
+],
+"periph": [
+"BAAAAAAAA",
+"BAAABBAAA"
+]
+},
+{
+"name": "s420",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbAbbbaaB"
+],
+"periph": [
+"bbaa",
+"bbbAAAb"
+]
+},
+{
+"name": "s421",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaBBBBBaabbbaabbbaaabbb"
+],
+"periph": [
+"bbbaabbbaabbba",
+"AAABBBAABBBAA"
+]
+},
+{
+"name": "s422",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabbbaaaaabbaaaaabbAAAbb"
+],
+"periph": [
+"AAAAABAAAAABBAAAAABB",
+"AAAAABAAA"
+]
+},
+{
+"name": "s423",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbAbbbbAbbbbAbbb"
+],
+"periph": [
+"bbbaa",
+"AAAbA"
+]
+},
+{
+"name": "s424",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbaBabbbb"
+],
+"periph": [
+"bbbbaabbbba",
+"Abab"
+]
+},
+{
+"name": "s425",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbbbbaabbaabbbbb"
+],
+"periph": [
+"bbaabbbbb",
+"aaaaabbb"
+]
+},
+{
+"name": "s426",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acccbcaB",
+"acACbbb"
+],
+"periph": [
+"accc",
+"aCAbCACB"
+]
+},
+{
+"name": "s427",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaCbcb",
+"acacacBBcc"
+],
+"periph": [
+"cba",
+"ABBcb"
+]
+},
+{
+"name": "s428",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbABAbbbb"
+],
+"periph": [
+"bbAb",
+"bbbaaabb"
+]
+},
+{
+"name": "s429",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabAAbaaabbaaabAAbaaabbaaabAAbAAb"
+],
+"periph": [
+"AAAAAB",
+"bbaaab"
+]
+},
+{
+"name": "s430",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaaaaaaabbbbbaabbb"
+],
+"periph": [
+"bbbaabbbbb",
+"BBaabbbbbaa"
+]
+},
+{
+"name": "s431",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaaaaabbbbbaaabbbbb"
+],
+"periph": [
+"bbbbbaaaaabbb",
+"aaBB"
+]
+},
+{
+"name": "s432",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbaaaabbaaaabAb"
+],
+"periph": [
+"ABAAAABaBAAA",
+"ABAb"
+]
+},
+{
+"name": "s433",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaabAAAAAbaaabbaaabbaaabbb"
+],
+"periph": [
+"AAABBAAABBAAABBAAAB",
+"aaBAAABBAAABBAAABBAAAB"
+]
+},
+{
+"name": "s434",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaaaabbaaaaabbbbb"
+],
+"periph": [
+"AAABBBBBAAAAA",
+"bbbAA"
+]
+},
+{
+"name": "s435",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBBBCbbbc",
+"acACbb"
+],
+"periph": [
+"AAC",
+"BBBAbbbAC"
+]
+},
+{
+"name": "s436",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabccaaaB",
+"bcBAAc"
+],
+"periph": [
+"bcaaaaa",
+"bCBBaaa"
+]
+},
+{
+"name": "s437",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaBaaaaaBaaaaaB"
+],
+"periph": [
+"aabb",
+"aaBaaaB"
+]
+},
+{
+"name": "s438",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBAAAAABaaabbaaabb"
+],
+"periph": [
+"AAABBAAAB",
+"BAAAAAAAABB"
+]
+},
+{
+"name": "s439",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaaaaabbaaaaabbbbb"
+],
+"periph": [
+"BBBBBAAAAABB",
+"BBBaaa"
+]
+},
+{
+"name": "s440",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBaaBabbbabbabbb"
+],
+"periph": [
+"aBabbbaB",
+"aaBa"
+]
+},
+{
+"name": "s442",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabAAAbabbbbb"
+],
+"periph": [
+"AAb",
+"abbbbab"
+]
+},
+{
+"name": "s444",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbbbbbAbb"
+],
+"periph": [
+"bbaabba",
+"AAbbbA"
+]
+},
+{
+"name": "s445",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaaabbabAAAb"
+],
+"periph": [
+"BABBA",
+"AAABAAAb"
+]
+},
+{
+"name": "s446",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBaBaaaabbaaaabb"
+],
+"periph": [
+"AbAAAA",
+"BBBAAA"
+]
+},
+{
+"name": "s447",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbABBBAbbbb"
+],
+"periph": [
+"Ba",
+"bbbaaabbbb"
+]
+},
+{
+"name": "s448",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaBABaabbb"
+],
+"periph": [
+"bAABBBAA",
+"babbbba"
+]
+},
+{
+"name": "s449",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaabbbaaabbaaaaabbaaabbaaaaabbaaabb"
+],
+"periph": [
+"aaB",
+"baaabbaaa"
+]
+},
+{
+"name": "s450",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabAbAb"
+],
+"periph": [
+"bAba",
+"abbaa"
+]
+},
+{
+"name": "s451",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaaBAAAB"
+],
+"periph": [
+"aabbbaabb",
+"BBBAAAAAB"
+]
+},
+{
+"name": "s452",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBaabbbaabbbaabbbaaabbbaabbbaabbb"
+],
+"periph": [
+"bbabbbaabbbaabbbaab",
+"BAABBBAABBBAA"
+]
+},
+{
+"name": "s453",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbaabbaabbbaabbaabbaabbaB"
+],
+"periph": [
+"ABBAABBAABBAABB",
+"BAABBAABBAABBAABa"
+]
+},
+{
+"name": "s454",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abABabABabbaBAbaBAbaBAbaaaabAB"
+],
+"periph": [
+"baaa",
+"bABabABabABabABABAbaBAbaBAbaBA"
+]
+},
+{
+"name": "s455",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaabbbbbaabbbaBB"
+],
+"periph": [
+"ABBBAA",
+"BBaBBA"
+]
+},
+{
+"name": "s456",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abaBabaBabbaBabaBabaBabbaBabaBabaBaaaB"
+],
+"periph": [
+"BabaBabaBabaBaa",
+"aBabaBabaBabbAAbABAbABAbABBAbAb"
+]
+},
+{
+"name": "s457",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbAbbbaaabbaaabb"
+],
+"periph": [
+"baabb",
+"aaabbbAbAAABBAAAB"
+]
+},
+{
+"name": "s458",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAAbaaabbaaabAAb"
+],
+"periph": [
+"aaabaaabAAb",
+"ababAAb"
+]
+},
+{
+"name": "s459",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaBaaabaabbaab"
+],
+"periph": [
+"BAABAAA",
+"aaaBAABAAB"
+]
+},
+{
+"name": "s460",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbbbAbaaBBaaBB"
+],
+"periph": [
+"ba",
+"aBBBaBBBaB"
+]
+},
+{
+"name": "s461",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaabbbaaaaabbbbbbbb"
+],
+"periph": [
+"aaabbbaaaa",
+"abbbbbaa"
+]
+},
+{
+"name": "s462",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaaaaaaabbbbbaaabbb"
+],
+"periph": [
+"bbbbbaaabbb",
+"bbaaaaa"
+]
+},
+{
+"name": "s463",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacBcb",
+"bABAccc"
+],
+"periph": [
+"AcB",
+"cAB"
+]
+},
+{
+"name": "s464",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacBCb",
+"aBAcccb"
+],
+"periph": [
+"b",
+"CAca"
+]
+},
+{
+"name": "s465",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbbcccAA",
+"abbaaccbb"
+],
+"periph": [
+"BBBBBa",
+"ccbb"
+]
+},
+{
+"name": "s466",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaccBB",
+"aabbcccaab"
+],
+"periph": [
+"CCBaabb",
+"BBaC"
+]
+},
+{
+"name": "s467",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabAbbbbAbbbbAb"
+],
+"periph": [
+"baaa",
+"bAbbbA"
+]
+},
+{
+"name": "s468",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBaBaabbbabbbaaB"
+],
+"periph": [
+"bbabbbabb",
+"baab"
+]
+},
+{
+"name": "s469",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBAAbaaaabAABaabAAAb"
+],
+"periph": [
+"baa",
+"bAABaabAAAAAbaaBAA"
+]
+},
+{
+"name": "s470",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaaabbbaaabbbbaaabbbaaabbbaaabbb"
+],
+"periph": [
+"ab",
+"aaabbbaaabbbaaabbbaa"
+]
+},
+{
+"name": "s471",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaBBABABBabbaaabb"
+],
+"periph": [
+"aabbaaaabba",
+"ABBAbbaBAABBAbbababb"
+]
+},
+{
+"name": "s472",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBabaBaaaBabaBabbaBabaBabbaBabaB"
+],
+"periph": [
+"BaaBabaBaba",
+"AbAAb"
+]
+},
+{
+"name": "s473",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbAbbbAbbbb"
+],
+"periph": [
+"bbbAbbbb",
+"aaab"
+]
+},
+{
+"name": "s474",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabbaaaaabbaaB"
+],
+"periph": [
+"baaBaa",
+"bbaaab"
+]
+},
+{
+"name": "s475",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaccBB",
+"aaabbcccbccc"
+],
+"periph": [
+"CCCBaa",
+"CBBA"
+]
+},
+{
+"name": "s476",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaaaaabbbbbaaaaaaaabbbbb"
+],
+"periph": [
+"bbbaaaaabbbbb",
+"BBAAA"
+]
+},
+{
+"name": "s477",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbAAAbbbabbbbbabbbbb"
+],
+"periph": [
+"aaBBB",
+"ABBABBB"
+]
+},
+{
+"name": "s478",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbabbaBAbaaabAB"
+],
+"periph": [
+"babab",
+"BAbaBAbABabAB"
+]
+},
+{
+"name": "s479",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbabAABBAAb"
+],
+"periph": [
+"Ba",
+"abbaabaabbaa"
+]
+},
+{
+"name": "s480",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabAbaabbaBAB"
+],
+"periph": [
+"baabb",
+"aBAABBAABab"
+]
+},
+{
+"name": "s481",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbaBaaaBabbaBabbb"
+],
+"periph": [
+"aBabbaBabAb",
+"AAbAb"
+]
+},
+{
+"name": "s482",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbbABAbbb"
+],
+"periph": [
+"aBB",
+"BAAABBB"
+]
+},
+{
+"name": "s483",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaaBBaBBaabbbbb"
+],
+"periph": [
+"ABBBA",
+"AbbAbbAbbA"
+]
+},
+{
+"name": "s484",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbbAAAbbb"
+],
+"periph": [
+"Abbb",
+"AAAbAA"
+]
+},
+{
+"name": "s485",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaaaBaaabbaaabb"
+],
+"periph": [
+"AAAbAAAAA",
+"aaBBB"
+]
+},
+{
+"name": "s486",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacAbbcBB",
+"aCAcbbb"
+],
+"periph": [
+"C",
+"cBBabbbbba"
+]
+},
+{
+"name": "s487",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbccAAA",
+"aabaabbcBc"
+],
+"periph": [
+"AAC",
+"AACCBcB"
+]
+},
+{
+"name": "s488",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abaBabaaaaabaBabaBB"
+],
+"periph": [
+"AABAbABAbABAA",
+"aaabaBabaaa"
+]
+},
+{
+"name": "s489",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abABabbbaBAbaBAbbAB"
+],
+"periph": [
+"BBA",
+"baBAbaBABabABabA"
+]
+},
+{
+"name": "s490",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaabbbaaBAB"
+],
+"periph": [
+"aB",
+"ABBBAABBBAA"
+]
+},
+{
+"name": "s491",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaaaBaaacbC",
+"bbcAAc"
+],
+"periph": [
+"aaac",
+"CBaaaaaB"
+]
+},
+{
+"name": "s492",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBAccb",
+"aacccccbCCCb"
+],
+"periph": [
+"b",
+"CCCCCABccca"
+]
+},
+{
+"name": "s493",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBAbbbABabaaab"
+],
+"periph": [
+"BBa",
+"bABAABAba"
+]
+},
+{
+"name": "s494",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBabbbbbAAbbbbbaBBabbb"
+],
+"periph": [
+"bbbbbA",
+"AbbAbbABBBBB"
+]
+},
+{
+"name": "s495",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbabbaabbAbAbb"
+],
+"periph": [
+"bAbb",
+"BAABBAA"
+]
+},
+{
+"name": "s496",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaaabbbbaabbbbbaabbbbb"
+],
+"periph": [
+"aB",
+"AABBBBAAB"
+]
+},
+{
+"name": "s497",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbababbbaBBaaBB"
+],
+"periph": [
+"bbbaBBabbba",
+"babbbaba"
+]
+},
+{
+"name": "s498",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbabbbaaaB"
+],
+"periph": [
+"bbaaa",
+"BaaBBB"
+]
+},
+{
+"name": "s499",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbbbbaabbaBBB"
+],
+"periph": [
+"ABBAABB",
+"BBBABBBa"
+]
+},
+{
+"name": "s500",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbaaaBAB"
+],
+"periph": [
+"AAb",
+"abbbbaaa"
+]
+},
+{
+"name": "s501",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbABBBAbbbbbaabbbbb"
+],
+"periph": [
+"BBa",
+"BBBBBAAABBB"
+]
+},
+{
+"name": "s502",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBaBabbaBaBabbaaabb"
+],
+"periph": [
+"AbAB",
+"BAABB"
+]
+},
+{
+"name": "s504",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbaabbbaaabbbbaaabbbb"
+],
+"periph": [
+"AABBBAAABaaabbbbaaab",
+"BAAABBBaaabbbbaaabbbaa"
+]
+},
+{
+"name": "s505",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbbaaabbbbaaabAAb"
+],
+"periph": [
+"BA",
+"aaabbbaa"
+]
+},
+{
+"name": "s507",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaabbaabbaabbb"
+],
+"periph": [
+"BAAA",
+"aaaaabbbaa"
+]
+},
+{
+"name": "s508",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abaBabbaBabbaBabbaBabaBaaaB"
+],
+"periph": [
+"BaaBa",
+"AbaBabaBab"
+]
+},
+{
+"name": "s509",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabaabbbAAAbbb"
+],
+"periph": [
+"bbbaabaab",
+"aaaaaBB"
+]
+},
+{
+"name": "s510",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabaaaaabbAAAbAAAbb"
+],
+"periph": [
+"bbaa",
+"aaaBaaaBaaaBB"
+]
+},
+{
+"name": "s511",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabaBabbaBabaBabaBaaaBabaBabaBabb"
+],
+"periph": [
+"BAbABAbABAbABa",
+"AbAAb"
+]
+},
+{
+"name": "s512",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbAAbbbaBBabaBBabaBB"
+],
+"periph": [
+"aBBabbbAAbbAbbABBBab",
+"BAbbAbbABB"
+]
+},
+{
+"name": "s513",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbaaBaBaabbb"
+],
+"periph": [
+"bAAbAbA",
+"bbbbAbA"
+]
+},
+{
+"name": "s514",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAAbaaabAAbaaabAABBAAb"
+],
+"periph": [
+"BA",
+"aaabbbaa"
+]
+},
+{
+"name": "s515",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaabbbaaabbbaabbbaaabbbaabb"
+],
+"periph": [
+"ba",
+"aabbbaaa"
+]
+},
+{
+"name": "s516",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaBaaBaaaaabbaaaaabb"
+],
+"periph": [
+"baaaaabbaaaaa",
+"BAAABB"
+]
+},
+{
+"name": "s517",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabaaabbbaabbbaabbb"
+],
+"periph": [
+"aBB",
+"BAAABBB"
+]
+},
+{
+"name": "s518",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaBaBaaabbb"
+],
+"periph": [
+"aaaBa",
+"aabbbb"
+]
+},
+{
+"name": "s519",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBAbaabABabbaBAbABabbaBAbABabb"
+],
+"periph": [
+"AB",
+"BAbaaabABaba"
+]
+},
+{
+"name": "s520",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaabbAbbbbbAbb"
+],
+"periph": [
+"BBA",
+"AbbbAAbbbAA"
+]
+},
+{
+"name": "s521",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAAbaaaaabAABBAAb"
+],
+"periph": [
+"aaab",
+"AABBBAAAAA"
+]
+},
+{
+"name": "s522",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaaaBBaaabbb"
+],
+"periph": [
+"AAAB",
+"bbbAbb"
+]
+},
+{
+"name": "s523",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBAbbbaabbbABBBabb"
+],
+"periph": [
+"abbb",
+"ABBBabbbAbbbaBBBAbbb"
+]
+},
+{
+"name": "s524",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbbAbbbAbbbbb"
+],
+"periph": [
+"bbbbbAbbb",
+"AAABB"
+]
+},
+{
+"name": "s525",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabAbaaabaaabbbb"
+],
+"periph": [
+"AABAAAB",
+"aBAAABAAABaaa"
+]
+},
+{
+"name": "s526",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbABBBabbbaBBBAbbbaBB"
+],
+"periph": [
+"A",
+"bbbaBBBAbbbbbABBBabbbA"
+]
+},
+{
+"name": "s527",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbbaabbaaB"
+],
+"periph": [
+"bbaabba",
+"ABBAABBAAbbbA"
+]
+},
+{
+"name": "s528",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abABaaaBAbaBAbbbAB"
+],
+"periph": [
+"bAb",
+"bABabABabaBAbaBAb"
+]
+},
+{
+"name": "s529",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbaaabbaaabbaaabb"
+],
+"periph": [
+"Ab",
+"AAABBBAA"
+]
+},
+{
+"name": "s530",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaCbbC",
+"acacacabbb"
+],
+"periph": [
+"cAAA",
+"cb"
+]
+},
+{
+"name": "s531",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaababaaabbbbaaabbbb"
+],
+"periph": [
+"ABAAA",
+"aabbb"
+]
+},
+{
+"name": "s532",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbaabAbAbAb"
+],
+"periph": [
+"AABA",
+"bAbAba"
+]
+},
+{
+"name": "s533",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBaaBaababbab"
+],
+"periph": [
+"baaa",
+"ABBABBAB"
+]
+},
+{
+"name": "s534",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabAAAbaabaabbbb"
+],
+"periph": [
+"BAABa",
+"BAABAABBBAA"
+]
+},
+{
+"name": "s535",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbAbbbaabbbaabb"
+],
+"periph": [
+"BBBAABBBAABB",
+"Baabbbaabbbaa"
+]
+},
+{
+"name": "s536",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaaabbbbbaabbbaabbb"
+],
+"periph": [
+"BBA",
+"aaabbbbbaa"
+]
+},
+{
+"name": "s537",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBAbbbaabbbABBBab"
+],
+"periph": [
+"bbA",
+"bbAbbbaBBBAbbbABBBab"
+]
+},
+{
+"name": "s538",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaaaabbbaaabb"
+],
+"periph": [
+"BAA",
+"AAABBBAAAAA"
+]
+},
+{
+"name": "s539",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBaBaabbbaabbbaaB"
+],
+"periph": [
+"bbbba",
+"AAbAbA"
+]
+},
+{
+"name": "s540",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbbAbAbbb"
+],
+"periph": [
+"BaBBB",
+"AAABB"
+]
+},
+{
+"name": "s541",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaababaaabbaaabbbaaabb"
+],
+"periph": [
+"BBAAABBAAABAAA",
+"aaaba"
+]
+},
+{
+"name": "s542",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbbAbbbbAbbbb"
+],
+"periph": [
+"baabbbb",
+"AAAbbb"
+]
+},
+{
+"name": "s543",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbbaabbAAAbb"
+],
+"periph": [
+"bbbaabbbbbbbaabb",
+"BBAABBaaaaaBBAABBB"
+]
+},
+{
+"name": "s544",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAAAbbbaabbbbaabbbb"
+],
+"periph": [
+"BBBa",
+"AAABAA"
+]
+},
+{
+"name": "s545",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAbbaabbaabbbaabbaabbbaabbaabbbaabb"
+],
+"periph": [
+"AAAB",
+"baabbaabbaa"
+]
+},
+{
+"name": "s546",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbaabbbbaabAAAb"
+],
+"periph": [
+"baabbbaaaBAABBBBAA",
+"aabaabbb"
+]
+},
+{
+"name": "s547",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbbaBabbbaaaaabbb"
+],
+"periph": [
+"bba",
+"BAAAABBB"
+]
+},
+{
+"name": "s550",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbbAbbbAbbbb"
+],
+"periph": [
+"ABBBB",
+"abaabaa"
+]
+},
+{
+"name": "s551",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaaabbbaBBabbbaBBabbbaBB"
+],
+"periph": [
+"ab",
+"bbaaabbb"
+]
+},
+{
+"name": "s552",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabAbAbAbAb"
+],
+"periph": [
+"AAAB",
+"BAABBAABB"
+]
+},
+{
+"name": "s553",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaabbaaaaabbaaaB"
+],
+"periph": [
+"baaaBaaa",
+"bbaab"
+]
+},
+{
+"name": "s554",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabccb",
+"abaCbC"
+],
+"periph": [
+"AAC",
+"bCBA"
+]
+},
+{
+"name": "s555",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaabbbaaaabbbaaaBB"
+],
+"periph": [
+"AAAB",
+"BBABBB"
+]
+},
+{
+"name": "s556",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbccbABBA",
+"aaabbcccb"
+],
+"periph": [
+"baBCC",
+"Cbb"
+]
+},
+{
+"name": "s557",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBabbbaBabbbaBabbbaB"
+],
+"periph": [
+"abb",
+"aBaaaB"
+]
+},
+{
+"name": "s558",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBaabAAAbbAAAbbAAAbaaBBaaaBB"
+],
+"periph": [
+"Ba",
+"BaaaBBaaaBBaaaBBBaaaBBaaaBBaaaBa"
+]
+},
+{
+"name": "s559",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaBBabbbaaabbbabbb"
+],
+"periph": [
+"AABBBAA",
+"ABBBBBA"
+]
+},
+{
+"name": "s560",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaabbaaaabbaaaBAB"
+],
+"periph": [
+"AAAB",
+"AAAbabab"
+]
+},
+{
+"name": "s561",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbAbAbAbbb"
+],
+"periph": [
+"bbba",
+"abbaabbaa"
+]
+},
+{
+"name": "s562",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbAAbbbaaab"
+],
+"periph": [
+"ABBB",
+"aaBBaaa"
+]
+},
+{
+"name": "s563",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabAAccb",
+"aabbccc"
+],
+"periph": [
+"ccb",
+"cccccbAA"
+]
+},
+{
+"name": "s564",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBaabbbAbbbbbAbbb"
+],
+"periph": [
+"bbba",
+"AAbbAAbbA"
+]
+},
+{
+"name": "s565",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaabbbabbbaaabbbbbaaabbbabbb"
+],
+"periph": [
+"aabb",
+"ABBBAAA"
+]
+},
+{
+"name": "s566",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAbaabbbbaabAb"
+],
+"periph": [
+"BBAABBB",
+"bbaBab"
+]
+},
+{
+"name": "s567",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbAbbAbbb"
+],
+"periph": [
+"bbbAbb",
+"AAAAB"
+]
+},
+{
+"name": "s570",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacbAbbcB",
+"aabbccb"
+],
+"periph": [
+"CBB",
+"CBaaaBBaaa"
+]
+},
+{
+"name": "s571",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbAbAbbaabb"
+],
+"periph": [
+"abaa",
+"bbaabbaabbaabaa"
+]
+},
+{
+"name": "s572",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaababbAbbab"
+],
+"periph": [
+"BABAA",
+"bAbbAbbab"
+]
+},
+{
+"name": "s573",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabCCAAb",
+"aacccbbb"
+],
+"periph": [
+"ba",
+"bcAA"
+]
+},
+{
+"name": "s574",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbAbaabAbaabbaabAbaabb"
+],
+"periph": [
+"aaba",
+"aabaabAbaabAb"
+]
+},
+{
+"name": "s575",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaBBaaaBBaabbb"
+],
+"periph": [
+"Abbbbb",
+"AAAbbAA"
+]
+},
+{
+"name": "s580",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAAAbaabAAAbaaBBB"
+],
+"periph": [
+"bbAABaaaBAA",
+"bbbAAAAAb"
+]
+},
+{
+"name": "s581",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acaaBcb",
+"aCAbbbc"
+],
+"periph": [
+"C",
+"baBca"
+]
+},
+{
+"name": "s582",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbAbbbaabbaabb"
+],
+"periph": [
+"babb",
+"aabbbAbAbAABBAbb"
+]
+},
+{
+"name": "s583",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbAbbaabbaabbaabbbaabbaabbaabbb"
+],
+"periph": [
+"BBAABBAABBAABAA",
+"ABAA"
+]
+},
+{
+"name": "s584",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabAAbaaabaaabbbb"
+],
+"periph": [
+"BAAABA",
+"abaaabaaabbbaa"
+]
+},
+{
+"name": "s585",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAbaabAbaabAbabAbbbAbabAbaabAbabAbbbAb"
+],
+"periph": [
+"AbbAb",
+"BabAbabAba"
+]
+},
+{
+"name": "s586",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAAAAAbaabbbbaabbbb"
+],
+"periph": [
+"AAAb",
+"aabbbaab"
+]
+},
+{
+"name": "s587",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabaabaabbAbbAbb"
+],
+"periph": [
+"Baaa",
+"AAABAABAABAAB"
+]
+},
+{
+"name": "s588",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbbaaabbbaabbbaaabbbbaaabbbaabbb"
+],
+"periph": [
+"BA",
+"aaabbbaa"
+]
+},
+{
+"name": "s589",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbcccbb",
+"aaaaabccb"
+],
+"periph": [
+"CB",
+"bbaaBCC"
+]
+},
+{
+"name": "s590",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaBBBabbaabbaabbaaabbaabbaabbaaabbaabb"
+],
+"periph": [
+"BBAABBAABBAABBA",
+"aB"
+]
+},
+{
+"name": "s591",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaBBaBBaBBaabbb"
+],
+"periph": [
+"bbabbbabbb",
+"aab"
+]
+},
+{
+"name": "s592",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabaaaabaaaabbbabbb"
+],
+"periph": [
+"abbbaaaa",
+"AAAbb"
+]
+},
+{
+"name": "s593",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbaabbbAbbbaabbb"
+],
+"periph": [
+"bbbaabbba",
+"bbbaabbbaaBBaa"
+]
+},
+{
+"name": "s594",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bAbcAc",
+"accabb"
+],
+"periph": [
+"acaC",
+"aCAb"
+]
+},
+{
+"name": "s595",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBcbC",
+"acbbbABc"
+],
+"periph": [
+"bC",
+"acbbAB"
+]
+},
+{
+"name": "s597",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBaabbAbbbAbb"
+],
+"periph": [
+"bba",
+"AAbAAbAAbA"
+]
+},
+{
+"name": "s598",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbbaaaaabAAbaaaaabbbb"
+],
+"periph": [
+"BAAA",
+"aaaaabbbaa"
+]
+},
+{
+"name": "s599",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabAbbbAbbbAb"
+],
+"periph": [
+"abaab",
+"aaBBa"
+]
+},
+{
+"name": "s600",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbaabbaabbbaabbaabbbaabbaabAAAb"
+],
+"periph": [
+"AABBAABBAAB",
+"bA"
+]
+},
+{
+"name": "s603",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabbAbbabbAbbabbAbb"
+],
+"periph": [
+"aab",
+"BBaBBaB"
+]
+},
+{
+"name": "s604",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaabbaaaabbaaabbaaabbbaaabb"
+],
+"periph": [
+"BAAABBAAABBAAA",
+"Ba"
+]
+},
+{
+"name": "s605",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbaaabaaabAbAbAb"
+],
+"periph": [
+"ABAAABAAA",
+"AbaaabaaabAAA"
+]
+},
+{
+"name": "s606",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbbbAbbbAbbbbb"
+],
+"periph": [
+"ABBBBB",
+"AABBAABBA"
+]
+},
+{
+"name": "s607",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCCBBaccc",
+"aabbbbbcc"
+],
+"periph": [
+"ca",
+"CCbbba"
+]
+},
+{
+"name": "s608",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbabbbbbabbaaaabb"
+],
+"periph": [
+"BBABBBBB",
+"aaabbabb"
+]
+},
+{
+"name": "s609",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaaBaaaB"
+],
+"periph": [
+"BAAAbAAAB",
+"bbAAbb"
+]
+},
+{
+"name": "s610",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbbaabbbABBAbbb"
+],
+"periph": [
+"bbab",
+"BabbabbaBB"
+]
+},
+{
+"name": "s611",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaaabbaaaaabbaaaBBB"
+],
+"periph": [
+"bAAA",
+"BBAABBB"
+]
+},
+{
+"name": "s612",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBaBBaabbbabbbabbb"
+],
+"periph": [
+"bbbbAbbAb",
+"BaBBaBBaaB"
+]
+},
+{
+"name": "s613",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaBabaBabbaabbaabb"
+],
+"periph": [
+"BABa",
+"baBaba"
+]
+},
+{
+"name": "s614",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabaaabbbbabbbb"
+],
+"periph": [
+"ABBBBAAA",
+"bbbAA"
+]
+},
+{
+"name": "s615",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBaaaBabbbAAbbb"
+],
+"periph": [
+"AbABBB",
+"AbAAAbAbAA"
+]
+},
+{
+"name": "s616",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbbaabbbaabbbaaaaabbb"
+],
+"periph": [
+"BAABBBAABBBAA",
+"BBBBAABBBAABBB"
+]
+},
+{
+"name": "s617",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbbbaaabbbabbbaaabbbbbaaabbbabbb"
+],
+"periph": [
+"bbaa",
+"AAABBBA"
+]
+},
+{
+"name": "s618",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbAbbAbbAbbb"
+],
+"periph": [
+"abbb",
+"aabaaba"
+]
+},
+{
+"name": "s619",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBcccB",
+"ababaccccc"
+],
+"periph": [
+"aaaB",
+"bcc"
+]
+},
+{
+"name": "s620",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbbbaabbbbbaabbbbb"
+],
+"periph": [
+"aBB",
+"BBBAAABBBBB"
+]
+},
+{
+"name": "s623",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaabbbbbbbaabbbbaaabbbb"
+],
+"periph": [
+"Abbb",
+"AAABBBBAA"
+]
+},
+{
+"name": "s624",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaaabbbaBBBBabbbaBBBB"
+],
+"periph": [
+"aB",
+"abbbaaabbb"
+]
+},
+{
+"name": "s625",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBBBabbbaaaabbbaaaabbb"
+],
+"periph": [
+"bbA",
+"abbbaaabbb"
+]
+},
+{
+"name": "s626",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abccAB",
+"aaabCbccc"
+],
+"periph": [
+"b",
+"cccACA"
+]
+},
+{
+"name": "s627",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAAAbbbaabbbAAAbbbaabb"
+],
+"periph": [
+"BBBa",
+"aaBaaa"
+]
+},
+{
+"name": "s628",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbbbAbbbbbAbbbbb"
+],
+"periph": [
+"bbbbbaabbb",
+"aaaBB"
+]
+},
+{
+"name": "s629",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbaaabbbaabbbaaabbbaabbbaaabb"
+],
+"periph": [
+"bbbaaabbbaabAAABBBAABBBA",
+"aaabbbaa"
+]
+},
+{
+"name": "s630",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBaabbbabbbabbb"
+],
+"periph": [
+"BaBBB",
+"BaBaaBaa"
+]
+},
+{
+"name": "s631",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBCCCbcbb",
+"aaabcccb"
+],
+"periph": [
+"Bcc",
+"baaaBBC"
+]
+},
+{
+"name": "s632",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaBBBBBaabbabbaaabb"
+],
+"periph": [
+"AABBABBABB",
+"BBBBBABBABB"
+]
+},
+{
+"name": "s633",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabAbAbbAbAbaabaab"
+],
+"periph": [
+"BaBaaa",
+"bAbAbaaa"
+]
+},
+{
+"name": "s634",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacbbc",
+"aaCaaCaabbb"
+],
+"periph": [
+"bbcAA",
+"Cb"
+]
+},
+{
+"name": "s635",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbaabbaabbAbbaabbaabbAbbaabbaabbAbb"
+],
+"periph": [
+"AAAB",
+"AABBAABBAAB"
+]
+},
+{
+"name": "s636",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBaaBaaBabbabbabb"
+],
+"periph": [
+"aBBB",
+"aaBaaBa"
+]
+},
+{
+"name": "s639",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acAbbbbbC",
+"aBcccAb"
+],
+"periph": [
+"Accc",
+"CCbCBa"
+]
+},
+{
+"name": "s640",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acAbbbbbc",
+"acccbAb"
+],
+"periph": [
+"AbC",
+"ACb"
+]
+},
+{
+"name": "s641",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbAbbbAbbbaab"
+],
+"periph": [
+"BBBAAB",
+"BBaaa"
+]
+},
+{
+"name": "s642",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbaabaaabaabbbb"
+],
+"periph": [
+"AABAAA",
+"bbbA"
+]
+},
+{
+"name": "s643",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabaaabbbaaabbbabbb"
+],
+"periph": [
+"BBBAAABBBAAAA",
+"BBBAAABBBAAAbbAAA"
+]
+},
+{
+"name": "s644",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aacBBcAbb",
+"acAbbbbbC"
+],
+"periph": [
+"Ca",
+"BBBaBBa"
+]
+},
+{
+"name": "s645",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbababAbaabbb"
+],
+"periph": [
+"bAbababa",
+"AABBAABaB"
+]
+},
+{
+"name": "s646",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaBaabbAbbAbb"
+],
+"periph": [
+"baaBaa",
+"AAbAAbAAAb"
+]
+},
+{
+"name": "s648",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBAbbaabbABBabbABBBAbb"
+],
+"periph": [
+"ab",
+"aBBAbbaBBAbbABBabbABB"
+]
+},
+{
+"name": "s649",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaabaabbaabbbaabbaaabb"
+],
+"periph": [
+"bbaabba",
+"bbaabbbaabbaab"
+]
+},
+{
+"name": "s650",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbAbbaaBBBaabbAbb"
+],
+"periph": [
+"AAb",
+"BBBaBBaBB"
+]
+},
+{
+"name": "s651",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabbbaaaabbbaaaabbb"
+],
+"periph": [
+"BBBABBBBB",
+"bbAAA"
+]
+},
+{
+"name": "s652",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBaaabAAbbbAAb"
+],
+"periph": [
+"aabAAba",
+"aaBBaaaaaBBa"
+]
+},
+{
+"name": "s653",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaabbbbaabbbbaabbb"
+],
+"periph": [
+"aaaB",
+"aaaaabbbaa"
+]
+},
+{
+"name": "s654",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbbAAcc",
+"aaaCBBCbbb"
+],
+"periph": [
+"Bc",
+"bbcaa"
+]
+},
+{
+"name": "s655",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabbbaaabbaaabAAAAb"
+],
+"periph": [
+"baaabbaaabbaaa",
+"bA"
+]
+},
+{
+"name": "s656",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbaaaBBaBB"
+],
+"periph": [
+"AAbbAA",
+"ABBBBBA"
+]
+},
+{
+"name": "s657",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"ababbbaaabbaaabbb"
+],
+"periph": [
+"AAAABBB",
+"bbbababa"
+]
+},
+{
+"name": "s658",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbAbaabbaabbaabAbaabbaabbaabAbaabbaabb"
+],
+"periph": [
+"aaab",
+"baabbaabb"
+]
+},
+{
+"name": "s659",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbaBabbaBabbaBabb"
+],
+"periph": [
+"bbaabba",
+"Abab"
+]
+},
+{
+"name": "s662",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaaabbaabbaabbbaabbaabbaaabbaabbaabbaaabb"
+],
+"periph": [
+"bbaabbaabbaaabbaabbaabbabbaabbaabbaaa",
+"AAABBAABBAABBAbbaaabbaabbaab"
+]
+},
+{
+"name": "s663",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbaBaBABaB"
+],
+"periph": [
+"baBa",
+"bbabAbab"
+]
+},
+{
+"name": "s664",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbbbaabbbbbbbaabbaaabb"
+],
+"periph": [
+"BBBBBa",
+"AAABBAA"
+]
+},
+{
+"name": "s665",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbbcAAccc",
+"aaaccBB"
+],
+"periph": [
+"ACCC",
+"aaCaaa"
+]
+},
+{
+"name": "s666",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaabbaaabbaaaabbaaaB"
+],
+"periph": [
+"aaabbaaaa",
+"ABBB"
+]
+},
+{
+"name": "s667",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaabaabbbaBAAB"
+],
+"periph": [
+"ABB",
+"Abaababaab"
+]
+},
+{
+"name": "s668",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAAbaaaBBBaaabAAb"
+],
+"periph": [
+"bbAAABaaBAAA",
+"bbbAAAAAb"
+]
+},
+{
+"name": "s669",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaaabbbaaabbbaaabbbbb"
+],
+"periph": [
+"bbAA",
+"ABBBBBAAA"
+]
+},
+{
+"name": "s670",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbbbabbbabbbbbaaaabbbbb"
+],
+"periph": [
+"bbbbbabbb",
+"AAABB"
+]
+},
+{
+"name": "s671",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabaabAbbAbbAbbAb"
+],
+"periph": [
+"AbAA",
+"BAABAABA"
+]
+},
+{
+"name": "s672",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaBBaBBaBBabbbaabbb"
+],
+"periph": [
+"ABBBBB",
+"abbbaabbbaa"
+]
+},
+{
+"name": "s673",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abaaaCBc",
+"bbbccAA"
+],
+"periph": [
+"aaaC",
+"BCBc"
+]
+},
+{
+"name": "s674",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"cBBcccAA",
+"aaabbbcc"
+],
+"periph": [
+"CCCB",
+"bbbCbb"
+]
+},
+{
+"name": "s675",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacccBcB",
+"bbAAccc"
+],
+"periph": [
+"aaaB",
+"AAcB"
+]
+},
+{
+"name": "s676",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAAAbaabAAAbaabbbbb"
+],
+"periph": [
+"bA",
+"aaabbbbaa"
+]
+},
+{
+"name": "s677",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbcACAc",
+"aaacbCbc"
+],
+"periph": [
+"CBCa",
+"Ba"
+]
+},
+{
+"name": "s678",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBaBabbabbaabbabbaBaB"
+],
+"periph": [
+"BBBABBA",
+"BBBabbabba"
+]
+},
+{
+"name": "s679",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabaabbbAbbAbbb"
+],
+"periph": [
+"bbba",
+"AABAABAABA"
+]
+},
+{
+"name": "s680",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaBBBBBaabbbabbbaaabbb"
+],
+"periph": [
+"abbbabbbaabbb",
+"BBBBBBBBABBBA"
+]
+},
+{
+"name": "s681",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaaBBBaabbabbabb"
+],
+"periph": [
+"BBaBBB",
+"BBABBABBABBB"
+]
+},
+{
+"name": "s682",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbaabbbaabbaB"
+],
+"periph": [
+"AABBA",
+"bbbaabbba"
+]
+},
+{
+"name": "s683",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabAAbaaaaabAAbbbbAAb"
+],
+"periph": [
+"baaa",
+"bAAbbbAA"
+]
+},
+{
+"name": "s684",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbaabbaaabbaaBBB"
+],
+"periph": [
+"aabbaaa",
+"ABBBBB"
+]
+},
+{
+"name": "s685",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbaaabbbbbaaabbbaaaabbb"
+],
+"periph": [
+"BBa",
+"BBBBBAAABBB"
+]
+},
+{
+"name": "s686",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBababaBBabbbAAbbb"
+],
+"periph": [
+"aBBB",
+"bbbaBBabaBBa"
+]
+},
+{
+"name": "s687",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbbbaabbaabbaaaaabb"
+],
+"periph": [
+"bbaabbaabbbaa",
+"AAAAAAABBAABB"
+]
+},
+{
+"name": "s688",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abABabAAbaBAbaBAbaaabAB"
+],
+"periph": [
+"BAA",
+"ABabABabABAbaBAbaBAb"
+]
+},
+{
+"name": "s689",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbabbaaabbAABAAbb"
+],
+"periph": [
+"abbaaabbabb",
+"aaabbbaaabb"
+]
+},
+{
+"name": "s690",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aababaabAbbAbbAb"
+],
+"periph": [
+"BaBBaBB",
+"bAbaabA"
+]
+},
+{
+"name": "s691",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbbaabAbaabbb"
+],
+"periph": [
+"AABBBA",
+"bABBAba"
+]
+},
+{
+"name": "s692",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbAbbbbaabaabbbbaab"
+],
+"periph": [
+"BBBBAAB",
+"BBBaaa"
+]
+},
+{
+"name": "s693",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBBaabbbbbabbbbbaaabbbbbabbbbb"
+],
+"periph": [
+"BBABBBBBABBBBBAABBB",
+"BBABBBBBABBBBBB"
+]
+},
+{
+"name": "s694",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbAAbbbAAbbb"
+],
+"periph": [
+"baaabbb",
+"BBaaaaa"
+]
+},
+{
+"name": "s695",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbaaaabbbaaabbbbaaabbb"
+],
+"periph": [
+"bA",
+"bbbbaaabbb"
+]
+},
+{
+"name": "s696",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBCCCbccbb",
+"aaabcccb"
+],
+"periph": [
+"Bc",
+"baaaBBCC"
+]
+},
+{
+"name": "s697",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabcbcbbb",
+"aaBBcc"
+],
+"periph": [
+"Cbbb",
+"cAAA"
+]
+},
+{
+"name": "s698",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbbaaabbbaaabAAb"
+],
+"periph": [
+"ba",
+"ABAAABBBAAABBBAA"
+]
+},
+{
+"name": "s699",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaBaabb"
+],
+"periph": [
+"aaabbaa",
+"abAAb"
+]
+},
+{
+"name": "s700",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaabbbbbabbbbb"
+],
+"periph": [
+"BBBaa",
+"AAABBBBBA"
+]
+},
+{
+"name": "s701",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabaabAbaabAbaabaabAbaabAbbAb"
+],
+"periph": [
+"aBaBAABaBAAB",
+"AABaBAABaBAABAAbAbaabAbaabaabA"
+]
+},
+{
+"name": "s702",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bCbcAA",
+"aCbbacac"
+],
+"periph": [
+"Bac",
+"acaBc"
+]
+},
+{
+"name": "s703",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAABaBAAbaabbbaabbb"
+],
+"periph": [
+"AB",
+"aBAABBAABaa"
+]
+},
+{
+"name": "s704",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBCAAbbc",
+"aaccbAb"
+],
+"periph": [
+"CA",
+"AAbbbc"
+]
+},
+{
+"name": "s705",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbAbAbbaBBaaaaBB"
+],
+"periph": [
+"BaBB",
+"AbbAAAbbAB"
+]
+},
+{
+"name": "s706",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBabbbabbbabbbaBBaaBB"
+],
+"periph": [
+"bbbbbA",
+"AbbAAbbAA"
+]
+},
+{
+"name": "s707",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbacc",
+"abAbaCBC"
+],
+"periph": [
+"aC",
+"abcccb"
+]
+},
+{
+"name": "s708",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabacBCCC",
+"abccAB"
+],
+"periph": [
+"b",
+"abCAccc"
+]
+},
+{
+"name": "s709",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbabbaBabbbAAbbb"
+],
+"periph": [
+"aBBB",
+"AbABBAbABBB"
+]
+},
+{
+"name": "s710",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbbAbbbaabbbaabbbaabbbb"
+],
+"periph": [
+"bbbaabbbaabbba",
+"abaabbbaabbbaabbba"
+]
+},
+{
+"name": "s711",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaaabbbaaabbbaaabbbbb"
+],
+"periph": [
+"bbA",
+"AABBBBBAAA"
+]
+},
+{
+"name": "s712",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBabbbbbaBBBaaaaBBBabbbbb"
+],
+"periph": [
+"bba",
+"AbbbAAAbbb"
+]
+},
+{
+"name": "s713",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBaabbbaaabbbaabbbaaabbb"
+],
+"periph": [
+"AAABBBAA",
+"ABBBBB"
+]
+},
+{
+"name": "s714",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaaaabaaaaabaaaaabbb"
+],
+"periph": [
+"aaaaabbbaa",
+"aaaBB"
+]
+},
+{
+"name": "s715",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbabbbabbbaaBBaaBB"
+],
+"periph": [
+"BBBBBa",
+"AbbAAbbAAbb"
+]
+},
+{
+"name": "s716",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbabbbbbabbbbbaaabbb"
+],
+"periph": [
+"BBBAAABBBBB",
+"bbAA"
+]
+},
+{
+"name": "s717",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabbaaaabbaaabbaaabbaaaabb"
+],
+"periph": [
+"baaabbaaabbaaa",
+"bA"
+]
+},
+{
+"name": "s718",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBaaBBabbbAAbbAAbbb"
+],
+"periph": [
+"BA",
+"aBBaaBBaaaBBaaBB"
+]
+},
+{
+"name": "s719",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaBBaaaaBAbbAAAAbbAB"
+],
+"periph": [
+"Baaa",
+"BAbbAAAAbbAbbAAAAbbA"
+]
+},
+{
+"name": "s720",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbaabbaaabbaaBaabbaaabb"
+],
+"periph": [
+"aabbaaa",
+"ABBB"
+]
+},
+{
+"name": "s721",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabbaabbaBabbaabb"
+],
+"periph": [
+"aaabbaabb",
+"aabABAbaabbaabb"
+]
+},
+{
+"name": "s722",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBAbaBAbaaabABabABabbb"
+],
+"periph": [
+"aab",
+"BabABabABabbaBAbaBAba"
+]
+},
+{
+"name": "s723",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabAbaabaabAbbbAb"
+],
+"periph": [
+"baaba",
+"aBBaa"
+]
+},
+{
+"name": "s724",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabAAAbaabbaabbbaabbaabAAAbaabbaabAAAb"
+],
+"periph": [
+"aaaBAABBAABaaaBAABAAAbaabbaabb",
+"aaaBAABBAABaaaBAABAAAbaabbaabbaaaBAABBAABaabaaBAABBAABaaaBAABBAAB"
+]
+},
+{
+"name": "s725",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabaaBBaabaaBaabaaaaab"
+],
+"periph": [
+"aaBaabaaB",
+"aabAABAAbAABAAb"
+]
+},
+{
+"name": "s726",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBAbbaBBAbbbABBabbABBabb"
+],
+"periph": [
+"aB",
+"abbABBabbABBaBBAbbaBBAbb"
+]
+},
+{
+"name": "s727",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbabbaaaabbabbaaaabb"
+],
+"periph": [
+"aaabbaa",
+"aaBBBa"
+]
+},
+{
+"name": "s728",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbAAbbAAbbb"
+],
+"periph": [
+"BBBaaBB",
+"BAAAAA"
+]
+},
+{
+"name": "s729",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbbCAC",
+"acBAbbcc"
+],
+"periph": [
+"BBAca",
+"BBaba"
+]
+},
+{
+"name": "s730",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbABBabaBBAbb"
+],
+"periph": [
+"Ab",
+"BBAbbaBBabbAB"
+]
+},
+{
+"name": "s731",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbabbaabbaabbabbaabbaaB"
+],
+"periph": [
+"abbaabbaa",
+"BBBa"
+]
+},
+{
+"name": "s732",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"accbbABc",
+"acbbACbbb"
+],
+"periph": [
+"acbbc",
+"ABc"
+]
+},
+{
+"name": "s733",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aacbACb",
+"aBBCbacBCbac"
+],
+"periph": [
+"cb",
+"cbAbaB"
+]
+},
+{
+"name": "s734",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCbcccaaB",
+"aaCbbAAc"
+],
+"periph": [
+"Ca",
+"aBcBc"
+]
+},
+{
+"name": "s735",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbaabbbbAbbbbaabbbbaabbbbbbb"
+],
+"periph": [
+"ABBBBAABBBB",
+"ABBBBAABBBBAABBBA"
+]
+},
+{
+"name": "s736",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaaaabbaaabbbaaabbaaabbbaaabb"
+],
+"periph": [
+"BBAAABBB",
+"aaaaB"
+]
+},
+{
+"name": "s737",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaaaaabbaaabbaaabbbbb"
+],
+"periph": [
+"baaabbaaabbaaabb",
+"bbbaaabbaaabbbb"
+]
+},
+{
+"name": "s738",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBBaaabbabbaaabbabb"
+],
+"periph": [
+"AABBAA",
+"AbbbbbA"
+]
+},
+{
+"name": "s739",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbbbaaabbbaaaabbb"
+],
+"periph": [
+"Abb",
+"AAAABBBAAA"
+]
+},
+{
+"name": "s740",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaaabbaaabbbbbaaabbbbb"
+],
+"periph": [
+"AAAABBAAA",
+"Abbb"
+]
+},
+{
+"name": "s741",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaabbbaabbbaaabb"
+],
+"periph": [
+"BBBAAABB",
+"Babba"
+]
+},
+{
+"name": "s742",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbabbbaaabbbabbbaaabbbbbbbb"
+],
+"periph": [
+"aaabbba",
+"aabbbbb"
+]
+},
+{
+"name": "s743",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbaabaabbbaabaabbbaab"
+],
+"periph": [
+"baabbb",
+"AAAbb"
+]
+},
+{
+"name": "s744",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBBaabbbAbbbaaBBaab"
+],
+"periph": [
+"ABBB",
+"aBBaaBBaa"
+]
+},
+{
+"name": "s745",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaBBAbbbABBabb"
+],
+"periph": [
+"Ba",
+"bbABBAABBAbba"
+]
+},
+{
+"name": "s746",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abAccBac",
+"acbbAC"
+],
+"periph": [
+"Acc",
+"cbACb"
+]
+},
+{
+"name": "s747",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaabbbabbbaaabaaabbbabbbaaabbb"
+],
+"periph": [
+"aaBB",
+"aaabbba"
+]
+},
+{
+"name": "s748",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabcaaabcaaab",
+"abcBBcAAc"
+],
+"periph": [
+"bC",
+"cAAb"
+]
+},
+{
+"name": "s749",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbaaaaabbaabbaaaaabbaaaaabbaabbaaaaabbaaaaabbb"
+],
+"periph": [
+"BAAA",
+"aaaaabbaaaaabbaaaaab"
+]
+},
+{
+"name": "s750",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaabbaaabAbaaabbaaabb"
+],
+"periph": [
+"AAABBAAABBAAAB",
+"abaB"
+]
+},
+{
+"name": "s751",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBaBBaaabAbbAb"
+],
+"periph": [
+"baa",
+"aBBaBBBaBBaB"
+]
+},
+{
+"name": "s752",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbaabbaaabbaabbbbbbb"
+],
+"periph": [
+"aaabbaa",
+"aBBBBB"
+]
+},
+{
+"name": "s753",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaaaBaabbbAbbb"
+],
+"periph": [
+"aabb",
+"bAbbbAbbb"
+]
+},
+{
+"name": "s754",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbaaabbcc",
+"aaBBBccc"
+],
+"periph": [
+"Caabb",
+"BBAAAAA"
+]
+},
+{
+"name": "s755",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBababaBabbAAAbb"
+],
+"periph": [
+"aaBB",
+"AbABAbABB"
+]
+},
+{
+"name": "s756",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaabbbAbbbaaabb"
+],
+"periph": [
+"bbaaabbb",
+"AAAAb"
+]
+},
+{
+"name": "s757",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabaBabbaabbaBabbaabbaBabbaabb"
+],
+"periph": [
+"ABaB",
+"AABBA"
+]
+},
+{
+"name": "s758",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbbaaabbaaabAbaaabb"
+],
+"periph": [
+"baa",
+"aBAAABBAAABaaa"
+]
+},
+{
+"name": "s759",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbaaabaaabbbbaaabaaabbbb"
+],
+"periph": [
+"BAAABBBB",
+"bbbAA"
+]
+},
+{
+"name": "s760",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAbbAbaaabAbbAbaaabAbbAbbbAbbAb"
+],
+"periph": [
+"BaBBaBBa",
+"aab"
+]
+},
+{
+"name": "s761",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaabbbaBBBAbABBB"
+],
+"periph": [
+"bba",
+"bbbABBBAABBBAb"
+]
+},
+{
+"name": "s762",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbbaabbbbbaabbaaabb"
+],
+"periph": [
+"BBBa",
+"AAABBAA"
+]
+},
+{
+"name": "s763",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbAbAbbAbAbb"
+],
+"periph": [
+"AAbAbA",
+"AABAABA"
+]
+},
+{
+"name": "s764",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abaBabbAAbbAAbbaB"
+],
+"periph": [
+"abaBab",
+"bAAAbA"
+]
+},
+{
+"name": "s765",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbcAAAcc",
+"aaaacbCb"
+],
+"periph": [
+"acb",
+"accbbaaa"
+]
+},
+{
+"name": "s766",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabbbaaabbaaabbaaaaabb"
+],
+"periph": [
+"AAABBAAABBAAAB",
+"aaB"
+]
+},
+{
+"name": "s767",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbaaabaaabbbAAbbb"
+],
+"periph": [
+"BAAABBB",
+"bbAAAAA"
+]
+},
+{
+"name": "s768",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabaabAbaabAbbAbaabAbbAb"
+],
+"periph": [
+"AbAA",
+"AbAbaabAbaab"
+]
+},
+{
+"name": "s769",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaaaabbaaaaabbaabbbbb"
+],
+"periph": [
+"BBBBBAABB",
+"BBBaaa"
+]
+},
+{
+"name": "s770",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaabbbaBBBBBabbbaabbbaaabbbaabbb"
+],
+"periph": [
+"bbbaabbbaabbba",
+"BBa"
+]
+},
+{
+"name": "s771",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbbbbaaabbaabbaaabbaabbaaabb"
+],
+"periph": [
+"BBBA",
+"AABBAAA"
+]
+},
+{
+"name": "s772",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaabbbaabbbaabb"
+],
+"periph": [
+"aB",
+"aaabbaaabbaa"
+]
+},
+{
+"name": "s773",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bbcbcABA",
+"aabbCC"
+],
+"periph": [
+"BAcB",
+"BAABAbCB"
+]
+},
+{
+"name": "s775",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCbbacc",
+"aabCCbc"
+],
+"periph": [
+"AcBAAC",
+"abCAB"
+]
+},
+{
+"name": "s777",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabAbaaBAABaabAb"
+],
+"periph": [
+"aabAbaab",
+"baabAAAbaabb"
+]
+},
+{
+"name": "s778",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBabaBBabaaabaBabaaab"
+],
+"periph": [
+"ABAAB",
+"ABabaBBabaB"
+]
+},
+{
+"name": "s779",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abaBBcc",
+"aacBcbb"
+],
+"periph": [
+"BcbA",
+"BAAABA"
+]
+},
+{
+"name": "s781",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacbabc",
+"aCAACabb"
+],
+"periph": [
+"baCa",
+"caCa"
+]
+},
+{
+"name": "s783",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaBAbABabbaBAbaaabAB"
+],
+"periph": [
+"AB",
+"BAbaaaabABaba"
+]
+},
+{
+"name": "s784",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBcAbcc",
+"acbbACb"
+],
+"periph": [
+"CBC",
+"AbAAbc"
+]
+},
+{
+"name": "s786",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaaCbcB",
+"abccccAB"
+],
+"periph": [
+"CCBCC",
+"CBaaaCaCC"
+]
+},
+{
+"name": "s787",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaabcBc",
+"aBabcccc"
+],
+"periph": [
+"caB",
+"caCA"
+]
+},
+{
+"name": "s788",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abccbAcbAcb",
+"aabcBaC"
+],
+"periph": [
+"aba",
+"AcACB"
+]
+},
+{
+"name": "s789",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aacBCbAc",
+"aaacbAcB"
+],
+"periph": [
+"BC",
+"AAACaCaB"
+]
+},
+{
+"name": "s790",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbbbaaabbaaabbbbbabbbbbaaabbbbb"
+],
+"periph": [
+"aaabbbbba",
+"aaBBB"
+]
+},
+{
+"name": "s791",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbcbbbbbcAc",
+"aabbCC"
+],
+"periph": [
+"cAca",
+"BBBBBA"
+]
+},
+{
+"name": "s792",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaabbbaaabbbaabbbbbbbb"
+],
+"periph": [
+"AAABBBAA",
+"BBBBBa"
+]
+},
+{
+"name": "s793",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbaaabbaabbaBaB"
+],
+"periph": [
+"bABBAABBAABBA",
+"bABA"
+]
+},
+{
+"name": "s794",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBBccaBBcccbb",
+"aabbbCCbb"
+],
+"periph": [
+"BBa",
+"BBcbbaaa"
+]
+},
+{
+"name": "s795",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbaabbaabbbaabbaabbaaaaabb"
+],
+"periph": [
+"baabbaabbaa",
+"bAAA"
+]
+},
+{
+"name": "s796",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaaaabbbaabbbbbaabbbbb"
+],
+"periph": [
+"aabbbaaaaa",
+"AAAbb"
+]
+},
+{
+"name": "s797",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbbCCb",
+"aabaaacccb"
+],
+"periph": [
+"AAAAAB",
+"baaaCC"
+]
+},
+{
+"name": "s798",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabbAbbAbb"
+],
+"periph": [
+"ABAA",
+"BBaBBA"
+]
+},
+{
+"name": "s799",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbbbbbaaabbaaabbaabb"
+],
+"periph": [
+"AAABBAAABBAA",
+"Abbaaabbaaabb"
+]
+},
+{
+"name": "s800",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaabbaaabbaabbaaaBBB"
+],
+"periph": [
+"AABBAAA",
+"bbbbbA"
+]
+},
+{
+"name": "s801",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbABBabbABAbbaBBAbb"
+],
+"periph": [
+"abb",
+"ABBabbABBaBBAbbaBBAbb"
+]
+},
+{
+"name": "s802",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbAbbabbAAbbabbAbbab"
+],
+"periph": [
+"babbAbbabb",
+"BabbAbbabbAbba"
+]
+},
+{
+"name": "s803",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbaaabbaaaabbbbbaaaabbaaabb"
+],
+"periph": [
+"AAABBAAAA",
+"abbb"
+]
+},
+{
+"name": "s804",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaaabbaabbaaabbbbbbbaaabb"
+],
+"periph": [
+"aabbaaa",
+"ABBBBB"
+]
+},
+{
+"name": "s805",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaCACbcacab",
+"abccAABc"
+],
+"periph": [
+"AAcA",
+"ABcac"
+]
+},
+{
+"name": "s806",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acbcbcabCCb",
+"abacbAbc"
+],
+"periph": [
+"cbcaa",
+"ABCbacb"
+]
+},
+{
+"name": "s807",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbbbaaabbbaabbbaaabbbbbaaabbbaabbb"
+],
+"periph": [
+"bba",
+"AAABBBAA"
+]
+},
+{
+"name": "s808",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbaabbaabbAAAbbaabbaabbb"
+],
+"periph": [
+"baabbaabbaa",
+"baaaaa"
+]
+},
+{
+"name": "s809",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbbaabbbaabbbAAAbbb"
+],
+"periph": [
+"BBBBAABBBAABBB",
+"aabbbaabbbaab"
+]
+},
+{
+"name": "s810",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbbCC",
+"aBabbcccccB"
+],
+"periph": [
+"abAb",
+"AbCC"
+]
+},
+{
+"name": "s811",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaaaabbbaabbbbaabbbaabbbb"
+],
+"periph": [
+"bbbaabbbb",
+"AAAb"
+]
+},
+{
+"name": "s812",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbaaaaabbbaaaaabbb"
+],
+"periph": [
+"BBBBBAABBB",
+"AAAbb"
+]
+},
+{
+"name": "s813",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaBaBaabbabbaabb"
+],
+"periph": [
+"babbabb",
+"BBaBaB"
+]
+},
+{
+"name": "s814",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaabbbaaabbbaaaabbbaaabbbaaaabbbbb"
+],
+"periph": [
+"BBA",
+"aaaabbbaaa"
+]
+},
+{
+"name": "s815",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaaaaabbbaabbbaaBB"
+],
+"periph": [
+"bbbaabbbaaaaaaa",
+"AAbbbbbAABBBAABBB"
+]
+},
+{
+"name": "s816",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaabbbaaaaabbbaaabbaaabbbaaaaabbbaaabb"
+],
+"periph": [
+"baa",
+"bbbaaabb"
+]
+},
+{
+"name": "s817",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabbcc",
+"aabCabbCB"
+],
+"periph": [
+"abbbcaa",
+"AACBAABAABA"
+]
+},
+{
+"name": "s818",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBAbccc",
+"abbbccAbc"
+],
+"periph": [
+"BBBA",
+"ccaCCB"
+]
+},
+{
+"name": "s819",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBcAAbbbC",
+"aaaBcBC"
+],
+"periph": [
+"AAc",
+"bAABc"
+]
+},
+{
+"name": "s820",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abAbabAbaabbbaabAb"
+],
+"periph": [
+"bbbaab",
+"AbABB"
+]
+},
+{
+"name": "s821",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaabbAAbbbAAbb"
+],
+"periph": [
+"abb",
+"aaaBaaaBaa"
+]
+},
+{
+"name": "s822",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaaabbbaaaaabbbaaabbbbb"
+],
+"periph": [
+"BBaa",
+"BBBBBAAABBB"
+]
+},
+{
+"name": "s823",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAAAAbbAAAAbaaaBBaaaaBB"
+],
+"periph": [
+"bAAA",
+"bbAAAAbbAAAAbAAAAbbAAAAb"
+]
+},
+{
+"name": "s824",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"bAAccbCbcbC",
+"aaaccbb"
+],
+"periph": [
+"BCbC",
+"bAA"
+]
+},
+{
+"name": "s825",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaaabbbbbbbbaaabbbaaabbb"
+],
+"periph": [
+"aaabbbaaabbbaa",
+"aaabbbaaabbbaaabbbbb"
+]
+},
+{
+"name": "s826",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbAbbaaaBaaabaaaB"
+],
+"periph": [
+"AABB",
+"aBaaaBaaa"
+]
+},
+{
+"name": "s827",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbbaabbbbaabbbbaabbb"
+],
+"periph": [
+"ABBBAA",
+"abAb"
+]
+},
+{
+"name": "s828",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbaaabbbaaabbbbaaabbbaaaaabbb"
+],
+"periph": [
+"aaB",
+"aaaaabbbaaabbbbaaabbbaaa"
+]
+},
+{
+"name": "s829",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabbbAAbbb"
+],
+"periph": [
+"BBAAABBB",
+"bAAAAA"
+]
+},
+{
+"name": "s830",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbAAbbbaaabbbaaabbbbaaabbb"
+],
+"periph": [
+"BABBBAAABB",
+"bbaaabbbaaabaaab"
+]
+},
+{
+"name": "s832",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbABAbbaabbaabbbaabb"
+],
+"periph": [
+"ABBAABB",
+"AABABA"
+]
+},
+{
+"name": "s833",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbbbbbbaaabbbaabbbaaabbb"
+],
+"periph": [
+"aaabbbaa",
+"abbbbb"
+]
+},
+{
+"name": "s834",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBBBacc",
+"abbbbbcAc"
+],
+"periph": [
+"BBBacAca",
+"bbca"
+]
+},
+{
+"name": "s835",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaaBaabbaabbaaB"
+],
+"periph": [
+"bbAb",
+"AABBAAB"
+]
+},
+{
+"name": "s836",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBAbbABBBabbbaaabbb"
+],
+"periph": [
+"AABBBAA",
+"abbbaBBBABBBabbba"
+]
+},
+{
+"name": "s837",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acABAbbC",
+"aacABCbbb"
+],
+"periph": [
+"cAB",
+"cAbbABBBa"
+]
+},
+{
+"name": "s838",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbbcbbaC",
+"aCAcbbbbb"
+],
+"periph": [
+"C",
+"ABBBabbbc"
+]
+},
+{
+"name": "s839",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbAbAbbb"
+],
+"periph": [
+"bbaab",
+"BaBaBaBB"
+]
+},
+{
+"name": "s840",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaBaabbAbbAbbaabbAbbAbb"
+],
+"periph": [
+"bbAbba",
+"aBBBaBBaBB"
+]
+},
+{
+"name": "s841",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBAABBBabbbbaaabbbb"
+],
+"periph": [
+"AB",
+"bbbbaabbbaabbb"
+]
+},
+{
+"name": "s842",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbabbaaabbaaabbbbbbb"
+],
+"periph": [
+"abbaaabbaaa",
+"BBAAABBAAABBaa"
+]
+},
+{
+"name": "s844",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbaaabbaaabbaabbaBBB"
+],
+"periph": [
+"Ba",
+"ABBabbaabbaBB"
+]
+},
+{
+"name": "s845",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBaaabaaaBaaabbAAbb"
+],
+"periph": [
+"abb",
+"aaaBaaaBaa"
+]
+},
+{
+"name": "s846",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbAbAbAbbb"
+],
+"periph": [
+"BaBaBBB",
+"bbaaa"
+]
+},
+{
+"name": "s847",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCbacaB",
+"aBcbacAbc"
+],
+"periph": [
+"aCbAC",
+"cb"
+]
+},
+{
+"name": "s848",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaaBBaabbbaabbbaaBBaBB"
+],
+"periph": [
+"bbbabb",
+"bbbabbbaabbbaa"
+]
+},
+{
+"name": "s849",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabAAbaaabbaaabbbaaabbb"
+],
+"periph": [
+"AB",
+"AAAbaaabbaaabAA"
+]
+},
+{
+"name": "s850",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBabbaabAbaabbaBabb"
+],
+"periph": [
+"bbaab",
+"AbabAB"
+]
+},
+{
+"name": "s851",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbaabbaaabbbbbaaabbaabbaaabbbbb"
+],
+"periph": [
+"bbba",
+"AAABBAA"
+]
+},
+{
+"name": "s852",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBBaBBBabbaabbaabbaBBBabbaabbaabb"
+],
+"periph": [
+"bbbbba",
+"abbaabbaa"
+]
+},
+{
+"name": "s853",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaaabbaaabbaaaaabbaaabbaaabbaaaaabb"
+],
+"periph": [
+"baaabbaaabbaaa",
+"bAA"
+]
+},
+{
+"name": "s854",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBcbaBccAb",
+"aCAbbc"
+],
+"periph": [
+"bbA",
+"acABcAb"
+]
+},
+{
+"name": "s855",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbaabAbAbaabAbaabbb"
+],
+"periph": [
+"BAABaBAABaaa",
+"bbbaabAbaab"
+]
+},
+{
+"name": "s856",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbbbaabbbbbaaaaabbbbbaabbbbbaabb"
+],
+"periph": [
+"AABBBBBAABBBBBAAABBBBB",
+"bbbbbbbaabbbbbaa"
+]
+},
+{
+"name": "s857",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbbbabbbbbaaabbbbbaaabbbbbbbb"
+],
+"periph": [
+"AAABBBBBAAABBBBBA",
+"bbbaabbbaaabbbbbaaabbbbbaBBB"
+]
+},
+{
+"name": "s858",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbAbbAbbb"
+],
+"periph": [
+"baabb",
+"bAbbAbbAbb"
+]
+},
+{
+"name": "s860",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBAABBabbbbbaaabbbbb"
+],
+"periph": [
+"BBabbbbba",
+"BBAABBBBBBBAA"
+]
+},
+{
+"name": "s861",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbaBabaBabb"
+],
+"periph": [
+"aaabbaaabba",
+"BaBAA"
+]
+},
+{
+"name": "s862",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabAAbaaabAABaaBAAABaaBAAb"
+],
+"periph": [
+"B",
+"bAAbaaabAAbaaaaabAAbaaabAA"
+]
+},
+{
+"name": "s863",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaaBBcBBcb",
+"aaccbbb"
+],
+"periph": [
+"aBB",
+"BCCC"
+]
+},
+{
+"name": "s865",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaaabbbbaaabbbaB"
+],
+"periph": [
+"BaBAAABBBAbABB",
+"BAABa"
+]
+},
+{
+"name": "s866",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbaaabbbbbaaabbbbbaaaaabbbbb"
+],
+"periph": [
+"bbAAABBBBBAAABBBBBAAA",
+"bbbbbaaabbbbbaaabbb"
+]
+},
+{
+"name": "s867",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaaBBaaabbbaaabbbaaaaabbb"
+],
+"periph": [
+"AAAAAAABBBAAABBBA",
+"abbbaaabbbaaaBBBBBaa"
+]
+},
+{
+"name": "s868",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaaabbbbbaaaaabbbbbaaabbbbbaaabb"
+],
+"periph": [
+"aaabbbbbaaabbbbbaaaBBB",
+"bbbbbaaabbbbbaaabb"
+]
+},
+{
+"name": "s869",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abCACaBcb",
+"acBCbABccc"
+],
+"periph": [
+"ACCCb",
+"BcbaCbCAC"
+]
+},
+{
+"name": "s870",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbaBAABBAABabbaabbaBAABBAABabbaabbaB"
+],
+"periph": [
+"BA",
+"BBAABBAAABBAABBA"
+]
+},
+{
+"name": "s871",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbabAbbbbAbabAbaabAb"
+],
+"periph": [
+"bAbabAbaBa",
+"AbAbbb"
+]
+},
+{
+"name": "s872",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbAbbAbbAbbb"
+],
+"periph": [
+"BBBaBBaBB",
+"BAAA"
+]
+},
+{
+"name": "s873",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaaabbbaaabbbaabAb"
+],
+"periph": [
+"BBBAAB",
+"aBabb"
+]
+},
+{
+"name": "s874",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aBBABBabbaaabbaBabbaaabb"
+],
+"periph": [
+"AAABBA",
+"AABBABABB"
+]
+},
+{
+"name": "s875",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbbbaBBBAABBBabbbbb"
+],
+"periph": [
+"ABB",
+"BBBAABBBAABBBBB"
+]
+},
+{
+"name": "s877",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaCbaccacAAbC",
+"accBcAAb"
+],
+"periph": [
+"cAAcaccBaaCAB",
+"cAAcaCAB"
+]
+},
+{
+"name": "s878",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabcbAccb",
+"abcaCaB"
+],
+"periph": [
+"CBC",
+"acabca"
+]
+},
+{
+"name": "s879",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abaaccBC",
+"aCabABc"
+],
+"periph": [
+"Cab",
+"BACAcba"
+]
+},
+{
+"name": "s881",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbaabaaabaabbbaabbbaab"
+],
+"periph": [
+"bbbaabbbaab",
+"bbA"
+]
+},
+{
+"name": "s882",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acAbACb",
+"acBabcBc"
+],
+"periph": [
+"AAb",
+"ACbcac"
+]
+},
+{
+"name": "s884",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaBabbbaabbbaBabbbaabbbb"
+],
+"periph": [
+"aabbba",
+"BaBA"
+]
+},
+{
+"name": "s885",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aacacbcBB",
+"bcAbbAc"
+],
+"periph": [
+"BBaaB",
+"Cb"
+]
+},
+{
+"name": "s886",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabAbabAbbbbAbabAbaabAbabAb"
+],
+"periph": [
+"AABaBABaBAbABaBABaB",
+"bAbabAbbaabAbabAbbb"
+]
+},
+{
+"name": "s888",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaBBccc",
+"accaCbbab"
+],
+"periph": [
+"AACb",
+"babb"
+]
+},
+{
+"name": "s889",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbAbbaabbaabaabbaabbAbb"
+],
+"periph": [
+"ABBAABB",
+"AAbA"
+]
+},
+{
+"name": "s890",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBAbcacc",
+"aabccbC"
+],
+"periph": [
+"B",
+"AbCAcB"
+]
+},
+{
+"name": "s891",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBBcaabC",
+"aababaabCbc"
+],
+"periph": [
+"abc",
+"aaBcaab"
+]
+},
+{
+"name": "s892",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabCAbbc",
+"aababaabCBc"
+],
+"periph": [
+"aca",
+"abAB"
+]
+},
+{
+"name": "s893",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAAAbbaabbbaabbbbbaabbb"
+],
+"periph": [
+"Abb",
+"aabbbaabbbaabb"
+]
+},
+{
+"name": "s894",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabaabbbAbbbAbbb"
+],
+"periph": [
+"BAABAABBB",
+"bbAAA"
+]
+},
+{
+"name": "s896",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"accabcb",
+"aBBacAc"
+],
+"periph": [
+"acab",
+"BCAC"
+]
+},
+{
+"name": "s897",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acAAbCb",
+"acccBaCbb"
+],
+"periph": [
+"cA",
+"bcBaBa"
+]
+},
+{
+"name": "s899",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabcccAAB",
+"aaaCCbccB"
+],
+"periph": [
+"b",
+"ccAbcAA"
+]
+},
+{
+"name": "s900",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acbACbC",
+"acBcBcbAbb"
+],
+"periph": [
+"BaBC",
+"AbbcBcB"
+]
+},
+{
+"name": "s901",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acAbbbAc",
+"aCacbbc"
+],
+"periph": [
+"Ba",
+"Acaac"
+]
+},
+{
+"name": "s902",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaBBaBBaaabbbaabbb"
+],
+"periph": [
+"aaab",
+"bbAbbAbbb"
+]
+},
+{
+"name": "s903",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abCCAAbcb",
+"abcbaccBCB"
+],
+"periph": [
+"cbCCA",
+"BCCC"
+]
+},
+{
+"name": "s904",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbaabbbAbbbAbbb"
+],
+"periph": [
+"AAbA",
+"bbbAbbba"
+]
+},
+{
+"name": "s905",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBAcbaccc",
+"abbaacc"
+],
+"periph": [
+"cA",
+"ABaBA"
+]
+},
+{
+"name": "s907",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCbbAbC",
+"acBaacAcb"
+],
+"periph": [
+"BAA",
+"BCaB"
+]
+},
+{
+"name": "s908",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abccAAbCb",
+"aacAAbabcB"
+],
+"periph": [
+"abCBAB",
+"BAAA"
+]
+},
+{
+"name": "s909",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaCbbCC",
+"accaccbcaccbc"
+],
+"periph": [
+"cBCCAc",
+"AAAc"
+]
+},
+{
+"name": "s911",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbaabbbaabbbaaabb"
+],
+"periph": [
+"Ab",
+"AAABBBAABBBAA"
+]
+},
+{
+"name": "s912",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbaabABBBAbaabbbaBAAB"
+],
+"periph": [
+"ABB",
+"BAABabbbaBABabbbaBAABa"
+]
+},
+{
+"name": "s915",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCbcabcBCb",
+"abccACb"
+],
+"periph": [
+"bCBAC",
+"aCbcB"
+]
+},
+{
+"name": "s916",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabAcBc",
+"abbcacaCC"
+],
+"periph": [
+"bbCa",
+"bbcabCCab"
+]
+},
+{
+"name": "s917",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBcBabccb",
+"aabCbAccb"
+],
+"periph": [
+"CBAAB",
+"CCbC"
+]
+},
+{
+"name": "s918",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCCbbAcc",
+"aaBAcbcc"
+],
+"periph": [
+"cA",
+"CCaBccaBA"
+]
+},
+{
+"name": "s919",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaabbaBabbaaabb"
+],
+"periph": [
+"aabbaaabbaa",
+"abAba"
+]
+},
+{
+"name": "s921",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acbaaCBc",
+"abcbABc"
+],
+"periph": [
+"AABc",
+"CaBA"
+]
+},
+{
+"name": "s922",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbAbbbaabbbaabbbbbaabbbaabbbbb"
+],
+"periph": [
+"abbbaabbb",
+"abbbaabbbaabba"
+]
+},
+{
+"name": "s923",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaabaacbAc",
+"aacAcBCb"
+],
+"periph": [
+"baacbCa",
+"bAcbaaa"
+]
+},
+{
+"name": "s924",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBaCbCAcbc",
+"acBAcb"
+],
+"periph": [
+"aC",
+"bAbABC"
+]
+},
+{
+"name": "s925",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbaabbbAbbbaabbbaabbbAbAbbb"
+],
+"periph": [
+"abbbaabbb",
+"aabba"
+]
+},
+{
+"name": "s926",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbAbbbaaabbaaabbbbbaaabb"
+],
+"periph": [
+"bbaab",
+"bbaaabbaaabbaaab"
+]
+},
+{
+"name": "s927",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbbAbbbacc",
+"abbbbbacABBBAc"
+],
+"periph": [
+"ACABB",
+"AAABB"
+]
+},
+{
+"name": "s928",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"acAbcABC",
+"aacbbcB"
+],
+"periph": [
+"CAA",
+"AbABB"
+]
+},
+{
+"name": "s929",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbbabbbaaabbaaabbaaabbb"
+],
+"periph": [
+"AAb",
+"BBBAAABBAAABB"
+]
+},
+{
+"name": "s931",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaBabbaabbaabbbaabbaabbbaabb"
+],
+"periph": [
+"AABBAABBA",
+"ABaB"
+]
+},
+{
+"name": "s932",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaabbaabbaBabaBabaB"
+],
+"periph": [
+"BaBA",
+"ABBAABBAA"
+]
+},
+{
+"name": "s933",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabaaabbbabbbabbbaaab"
+],
+"periph": [
+"bbAA",
+"bbbaaabaaab"
+]
+},
+{
+"name": "s934",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAAAbbbaabbaabbbbbaabb"
+],
+"periph": [
+"bbAb",
+"bbaabbaabbaab"
+]
+},
+{
+"name": "s935",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbbAbbbAbbbaabbbAbbbAbbbaab"
+],
+"periph": [
+"bbbAbbba",
+"AAbbA"
+]
+},
+{
+"name": "s936",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbaabbbAbbbAbbbaabbbAbbbAbbb"
+],
+"periph": [
+"ABBBaBBB",
+"AAbA"
+]
+},
+{
+"name": "s938",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abCCaccbb",
+"acBAbaC"
+],
+"periph": [
+"bbba",
+"bCCabcbbba"
+]
+},
+{
+"name": "s939",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCbABac",
+"accACCbbb"
+],
+"periph": [
+"A",
+"aCCBcAb"
+]
+},
+{
+"name": "s942",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aBCbacAc",
+"abcAbC"
+],
+"periph": [
+"aCAB",
+"bCaCAcBC"
+]
+},
+{
+"name": "s943",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacAAAbbC",
+"aacAcBCb"
+],
+"periph": [
+"bCb",
+"BaaabCAA"
+]
+},
+{
+"name": "s944",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabAccb",
+"acaBcBCb"
+],
+"periph": [
+"b",
+"CbACbACa"
+]
+},
+{
+"name": "s946",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbbaaabbaaabbbaaabbbaaabbaaabbbaaabbbaaaaabbb"
+],
+"periph": [
+"baa",
+"AABBBAAABBBAAABBB"
+]
+},
+{
+"name": "s947",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabaabbbaabbbaaaaabbbaabbbaabaabbbaabbb"
+],
+"periph": [
+"aaaBAABBBAABBBAAA",
+"baabbbaabbbaaabb"
+]
+},
+{
+"name": "s949",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aCbacaB",
+"abcbcbACb"
+],
+"periph": [
+"aC",
+"bCbab"
+]
+},
+{
+"name": "s950",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaabbaaabbbbbaaabbaaabbbAAbbb"
+],
+"periph": [
+"bbab",
+"bbaaabbaaabbaaab"
+]
+},
+{
+"name": "s951",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aabbbAbbbcc",
+"aabbCAbbbc"
+],
+"periph": [
+"ca",
+"AbAA"
+]
+},
+{
+"name": "s952",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbbabbbcACb",
+"aacbbc"
+],
+"periph": [
+"bC",
+"caCa"
+]
+},
+{
+"name": "s953",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"abbaaabbaaabbbbbaaabbaaabbbbbaaabbaaabb"
+],
+"periph": [
+"ABBAAABBAAA",
+"aabbb"
+]
+},
+{
+"name": "s954",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaacaabcBcaabcBc",
+"aabbCC"
+],
+"periph": [
+"aaab",
+"bcBc"
+]
+},
+{
+"name": "s955",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aaaaabbbaabbbaabbaabbbaabbbaaaaabbbaabbb"
+],
+"periph": [
+"BBBAABBBBBAA",
+"BBBAABBBAAABBBAA"
+]
+},
+{
+"name": "s956",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aaccabbbabbb",
+"aCAbbC"
+],
+"periph": [
+"cba",
+"cACA"
+]
+},
+{
+"name": "s957",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abccAABcAc",
+"abaaCCaaCbc"
+],
+"periph": [
+"CAcA",
+"ABcAAcA"
+]
+},
+{
+"name": "s958",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abcaaBBC",
+"aacBacbbc"
+],
+"periph": [
+"bbAA",
+"bCAAc"
+]
+},
+{
+"name": "s960",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"aacabbabCB",
+"abbCAAbAbc"
+],
+"periph": [
+"ABab",
+"ABBABBAC"
+]
+},
+{
+"name": "s961",
+"gens": [
+"a",
+"b",
+"c"
+],
+"rels": [
+"abbabCbAAc",
+"abbCaaBaBc"
+],
+"periph": [
+"aaBc",
+"abAB"
+]
+},
+{
+"name": "m000",
+"gens": [
+"a",
+"b"
+],
+"rels": [
+"aabbAB"
+],
+"periph": [
+"bbabABBa",
+"aa"
+]
+}
+]
+}

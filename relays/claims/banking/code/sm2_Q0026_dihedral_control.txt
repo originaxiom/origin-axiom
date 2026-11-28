@@ -1,0 +1,6 @@
+   census 1199 orientable + m000
+DECISIVE: onto D_5 431; onto BD_5 431; D_5 but not BD_5 0, of which with even torsion in H_1 0
+DECISIVE: BD_5 with peripheral image cyclic of order 4: 0 (0 two-generator, 0 three-generator); m004 (True, True, False)
+DECISIVE: m003 (D_5, BD_5) = (False, False), m000 (D_5, BD_5) = (False, False)
+NOT COMPUTED: the parabolic SL(2, F_25) representations, F_25 gluing and the 128- and 248-locks (57, 38, 19, 10, 6); the universal classification over the 480 bases and 160 pairs
+RESULT: the D_5 / BD_5 census does not come out as the card says; the card is not decidable as filed
