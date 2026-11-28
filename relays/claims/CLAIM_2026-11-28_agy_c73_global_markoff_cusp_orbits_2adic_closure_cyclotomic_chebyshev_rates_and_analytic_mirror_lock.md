@@ -23,7 +23,7 @@
   10^6) at p = 7), and proves via Deck(O_625 / O_125) ~= (Z / 5 Z)^2 (order 25) over sp.ZZ that B1996's unidentified mod-625 eigenvalue
   lies in (1989420 / 10^6, 1989421 / 10^6) as the largest real root of the irreducible degree-40 polynomial P_{5,4}(x) satisfying x^2 +
   4/x^2 = 1 + 4 cos(pi / 25) over twenty-fifth roots of unity Q(cos(2 pi / 25)) while all 5 remaining cyclic lines of (Z / 5 Z)^2 obey
-  exact integer Gelfand bound |lambda| < 19 / 10; and proves for B2008 Open #2 and Open #1 on X_omega that [tau*, W_6*] = 0 and tau* o
+  exact integer Gelfand spectral-radius bound < 19 / 10; and proves for B2008 Open #2 and Open #1 on X_omega that [tau*, W_6*] = 0 and tau* o
   Pi_1 = Pi_2 o tau* hold identically on the coordinate ring R_coord = Q(omega)[x, y, z] / (x^2 + y^2 + z^2 - x y z) (locking
   filtered charged dimensions dim R_{q=1}^{(<= D)} = dim R_{q=2}^{(<= D)} = D(D + 1)/2 for D = 1..4), whereas the canonical holomorphic
   Goldman-Poincare two-form Omega_{X_omega} = (dx ^ dy)/(2 z - x y) pulls back with +1 under L, R, C, sigma and with -1 under tau)
