@@ -404,7 +404,7 @@ def prove_e1_and_e2_mod243_curved_bundles_and_clifford():
     rho3 = {id3: 0}
     dq_r = deque([id3])
     rho_well_defined = True
-    gen_rho_steps = ((P3["L"], 5), (P3["R"], 5), (P3["Linv"], 1), (P3["Rinv"], 1))
+    gen_rho_steps = ((P3["L"], 1), (P3["R"], 5), (P3["Linv"], 5), (P3["Rinv"], 1))
     while dq_r:
         u3 = dq_r.popleft()
         ru = rho3[u3]
