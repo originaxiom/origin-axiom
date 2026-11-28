@@ -1,0 +1,17 @@
+{
+ "card": "Q0042",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "peer_code": "fam3-v1-high-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/claims/peer/peer_q0042/verify_q0042.py",
+  "sha256": "ac30b1f2c6c7edd9",
+  "run_as": "python3 relays/claims/peer/peer_q0042/verify_q0042.py",
+  "control": "python3 relays/claims/peer/peer_q0042/control_q0042.py"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "974ea5d8dc47c572"
+ },
+ "note": "Independent pure-stdlib zero-shared-code re-derivation over exact Fractions of the 266 lines of order <= 12 in (Q/Z)^2/{+-1} (36 of order 10). Confirms K={(2/5, odd/10)} has size 5, contains both carriers (2/5,1/10) and (2/5,1/2), and is one single <T,-I> cusp orbit under T(a,b)=(a,b-a); proves unit multiplication by u=3 in (Z/10Z)^x swaps K bijectively onto the disjoint Galois twin K'={(1/5, odd/10)} giving unit closure of size 10; confirms the least multiple of 5 separating (-3,6) from (1,2) direct or transposed is 10; confirms Pi selects exactly K while Pi_inv selects K union K' (size 10); and extends the unit-invariance check to 14 distinct unit-invariant predicates over all 266 lines, confirming 0 select K. Control applies u=3 to K and exits 1 upon finding 5/5 mismatches with K."
+}

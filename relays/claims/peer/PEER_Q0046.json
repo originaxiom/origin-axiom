@@ -1,0 +1,17 @@
+{
+ "card": "Q0046",
+ "card_commit": "957ed2cb78dd8481a75610ffaeeb770200cddf45",
+ "peer_code": "fam3-v1-high-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/claims/peer/peer_q0046/verify_q0046.py",
+  "sha256": "bf18f8ffbc5cf728",
+  "run_as": "python3 relays/claims/peer/peer_q0046/verify_q0046.py",
+  "control": "python3 relays/claims/peer/peer_q0046/control_q0046.py"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "912f0315a9810adb"
+ },
+ "note": "Independent zero-shared-code re-derivation of the N=2..420 sector-tie arithmetic and Frame C spectral tie check using a clean self-contained 48-digit mp.jtheta + mp.svd_c engine. Confirms whole-level ties (self-ties swapped only) occur exclusively at N in {2,3,4,5,6,7,9,15}, prime-power tie primes are {2,3,5,7} giving P1=210, multiplet 6Y charge-difference primes are {2,3,5} giving P2=30, and the least tie-free multiple of 5 is P3=10, so the three principles disagree and do not single out level 30. Extends the spectral test across all five nontrivial whole-level tie levels N in {5,6,7,9,15} (two points each at tau=0.13+6i): normalized singular-value spectra agree to 2.04e-49, while the untied order-30 (down, lep) control splits by 1.72e-2. Control corrupts lepton 6Y to (-3,5), shifting tie levels to include 8,11,13,16,17 and exiting 1."
+}

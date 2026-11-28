@@ -1,0 +1,17 @@
+{
+ "card": "Q0033",
+ "card_commit": "522837e8c9e076753ce7e45a348a2780a1415d13",
+ "peer_code": "fam3-v1-high-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/claims/peer/peer_q0033/verify_q0033.py",
+  "sha256": "b105ca1854975883",
+  "run_as": "python3 relays/claims/peer/peer_q0033/verify_q0033.py",
+  "control": "python3 relays/claims/peer/peer_q0033/control_q0033.py"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "c2e42f77279040f1"
+ },
+ "note": "Independent zero-shared-code symbolic re-derivation of the carrier-puncture uniqueness theorem over F2=F(a,b) and compact surfaces. Directly verifies in the free group F2 that sigma(a)=ab, sigma(b)=a sends [a,b] to a*[a,b]^{-1}*a^{-1} and sigma^2 sends [a,b] to ab*[a,b]*(ab)^{-1} with abelianization [[2,1],[1,1]]; proves via the characteristic polynomial t^2-t-1 and Lucas numbers that det(M^k +- I) is nonzero for all k>=1 so no power of M fixes any nonzero H1=Z^2 class up to sign; classifies all closed surfaces (0 with pi1=F2) and all four compact bounded surfaces of chi=-1 (S(1,1), S(0,3), N(1,2), N(2,1)), confirming S(1,1) is the unique surface whose nonzero peripheral H1 classes are empty and therefore the unique surface realizing sigma or sigma^2 by a homeomorphism. Control swaps (a,b) -> (b,a), where det(M^2 - I)=0 violates uniqueness and exits 1."
+}
