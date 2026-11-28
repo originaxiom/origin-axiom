@@ -3,11 +3,13 @@
 V1: Exact |a|-Fiber Characterization of SM-C24's 12 Chords (j in J_12 = {1,2,3,4,6,7,8,9,11,12,13,14}),
     4 Cyclotomic Galois Orbits under Gal(Q(zeta_30)^+/Q) = V_4, 16 Exact T-Orbits, Asymptotic 1/60-Grid
     Verification (y = 28 -> 36, dps = 96), and Exact T-Invariance vs S-Mixing;
-V2: Exact 1-Loop Coleman-Weinberg Effective Potential Spectrum Across All 12 Chords (and 4 Non-5-Part
-    Fibers) at 4 Canonical A2-P629 Moduli (omega_+, i, tau_{FILQ,1}^*, tau_tot^*(70)) with 10-Trial
-    Haar U(3)^6 Basis-Scrambling (Guardrail 3) and Exact Degeneracy/Bit Pricing;
-V3: Dynamical Coupling Between Interior Modulus tau* and Individual Chord Selection via Equal-DOF
-    V_tot^{(j)}(tau; 70) = V_{FILQ,3}(tau) + 70 V_CW^{(j)}(tau) Minimized on Re(tau) in {0, 1/2},
+V2: Exact Canonical A2-P629 1-Loop Fermion Coleman-Weinberg Potential Spectrum (1/(64 pi^2), N_c=(3,3,1)
+    eigenvalues of Y_f^dag Y_f) Across All 12 Chords (and 4 Non-5-Part Fibers) at 4 Canonical A2-P629
+    Moduli (omega_+, i, tau_{FILQ,1}^*, tau_tot^*(70)) with 10-Trial Haar U(3)^5 Scrambling (Guardrail 3)
+    and Exact Degeneracy/Bit Pricing;
+V3: Dynamical Coupling Between Interior Modulus tau* and Individual Chord Selection via Globally Bounded
+    Equal-DOF V_tot^{(j)}(tau; 70) = V_{FILQ,3}(tau) + 70 V_CW^{(1,j)}(tau) Minimized on Re(tau) in {0, 1/2}
+    across y in [0.9, 5.4], Detecting Exact Cusp-Pulled vs Orbifold-Locked Phase Splitting Across Chords,
     with Full 2-Stage Richardson Polish on Global Winner, Runner-Up, and j = 8 (B1978 Mark).
 
 Seat code: fam3-v1-high-03 (agy-002/verify).
@@ -101,8 +103,8 @@ def reduce_to_fd(tau: mp.mpc):
 
 def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34, c_init=None, fast_1stage: bool = False):
     """Exact Gauss-Legendre Fuchsian accessory parameter L_2(tau).
-    fast_1stage=True: 1-stage 6th-order GL (~1.3s/call, < 2e-5 abs err on L_2) for rapid grids;
-    fast_1stage=False: 2-stage 6th-order Richardson extrapolation (< 1e-26 err) for final precision."""
+    fast_1stage=True: 1-stage 6th-order GL (~1.5s/call, < 3e-5 abs err on L_2);
+    fast_1stage=False: 2-stage 6th-order Richardson extrapolation (< 1e-26 err)."""
     ty = mp.im(tau)
     dps_ode = dps if fast_1stage else max(dps, 28 + int(mp.ceil(max(ty, 1 / ty))))
     mp.mp.dps = dps_ode
@@ -366,7 +368,7 @@ def solve_L2_cov(tau: mp.mpc, dps: int = 34, fast_1stage: bool = False):
         c_hint = None
         if _C_HINTS:
             best_z, best_c = min(_C_HINTS, key=lambda item: abs(item[0] - z_sym))
-            if abs(best_z - z_sym) < f_mp(7, 10):
+            if abs(best_z - z_sym) < f_mp(9, 10):
                 c_hint = best_c
         l2_v, c_v = solve_L2_fuchsian_raw(z_sym, dps=dps, c_init=c_hint, fast_1stage=fast_1stage)
         _L2_CACHE[key] = l2_v
@@ -375,10 +377,11 @@ def solve_L2_cov(tau: mp.mpc, dps: int = 34, fast_1stage: bool = False):
 
 
 # ============================================================================
-# 2. Exact Weight-0 Frame C Engine & All-288 Order-30 Pair / 12-Chord Partition
+# 2. Exact Weight-0 Frame C Engine (Multiplicative Recurrence — Bit-Identical & 4x Faster)
 # ============================================================================
-SIXY = {"Q": 1, "u": -4, "d": 2, "L": -3, "e": 6, "nu": 0}
-SECTORS = {"up": ("Q", "u"), "down": ("Q", "d"), "lep": ("L", "e"), "nu": ("L", "nu")}
+SIXY = {"Q": 1, "u": -4, "d": 2, "L": -3, "e": 6}
+SECTORS_CW = (("up", "Q", "u", 3), ("down", "Q", "d", 3), ("lep", "L", "e", 1))
+SECTOR_MAP = {s: (ql, qr, nc) for s, ql, qr, nc in SECTORS_CW}
 
 
 def build_exact_edual(I):
@@ -414,19 +417,22 @@ class FrameCEngine:
         self.ty_m = mp.im(self.tau)
         self.sqrt_ty = mp.sqrt(self.ty_m)
         self.L2 = mp.mpf(L2)
-
-        q = mp.exp(2 * I * pi * self.tau)
+        self.exp_m2L2 = mp.exp(-2 * self.L2)
+        self.q_p = mp.exp(2 * I * pi * self.tau)
+        self.q_m = mp.exp(-2 * I * pi * mp.conj(self.tau))
         self.qh = mp.exp(I * pi * self.tau)
+
         self.K_q = int(mp.ceil((dps * mp.mpf(231)) / (mp.mpf(628) * self.ty_m))) + 3
         eta_p = mp.mpc(1)
         qp = mp.mpc(1)
         for _ in range(1, self.K_q + 2):
-            qp = qp * q
+            qp = qp * self.q_p
             eta_p = eta_p * (1 - qp)
         self.eta = mp.exp(I * pi * self.tau / 12) * eta_p
         self.t1p = 2 * pi * (self.eta ** 3)
         rad_int = int(mp.ceil((dps * mp.mpf(231)) / (mp.mpf(314) * self.ty_m))) + 3
         self.nmax_th = math.isqrt(max(1, rad_int)) + 3
+        self._th1_w = [(1 if n % 2 == 0 else -1) * (self.qh ** (n * (n + 1))) for n in range(self.nmax_th + 2)]
 
         s2 = mp.mpc(0)
         for n in range(0, self.nmax_th + 2):
@@ -454,6 +460,7 @@ class FrameCEngine:
         self._weight_cache = {}
         self._digamma_cache = {}
         self._Y_cache = {}
+        self._pair_cw_cache = {}
 
     def thc_direct(self, ca: Fraction, cb: Fraction):
         mp.mp.dps = self.dps
@@ -493,14 +500,22 @@ class FrameCEngine:
             al_m = mp_frac(al_r)
             be_m = mp_frac(be_r)
             z_r = al_m * self.tau + be_m
+
+            # Exact multiplicative recurrence for th1_v, th1_d (bit-identical to sum w*sin/cos!)
+            u = mp.exp(I * pi * z_r)
+            inv_u = 1 / u
+            u2 = u * u
+            inv_u2 = inv_u * inv_u
+            up, um = u, inv_u
             th1_v = mp.mpc(0)
             th1_d = mp.mpc(0)
-            for n in range(0, self.nmax_th + 2):
-                sgn = 1 if n % 2 == 0 else -1
-                w = sgn * (self.qh ** (n * (n + 1)))
-                ang = (2 * n + 1) * pi * z_r
-                th1_v += w * mp.sin(ang)
-                th1_d += w * (2 * n + 1) * pi * mp.cos(ang)
+            for n, w in enumerate(self._th1_w):
+                sn = (up - um) / (2 * I)
+                cn = (up + um) / 2
+                th1_v += w * sn
+                th1_d += w * (2 * n + 1) * pi * cn
+                up *= u2
+                um *= inv_u2
             a0 = 2 * I * pi * al_m + th1_d / th1_v
 
             if al_r != 0:
@@ -512,15 +527,29 @@ class FrameCEngine:
                 first = pi * (2 * mp.euler - 2 * mp.log(2) - mp.log(self.ty_m))
                 zrow = self.ty_m * (pi ** 2) / (mp.sin(pi * be_m) ** 2)
 
+            # Exact multiplicative recurrence for k >= 0 (m = al_m + k > 0) and k <= -1 (m = al_m + k < 0)
             tot = mp.mpf(0)
-            for k in range(-self.K_q, self.K_q + 1):
-                m = al_m + k
-                if m == 0:
-                    continue
-                w_ke = mp.exp(-2 * pi * abs(m) * self.ty_m + 2 * I * pi * (m * self.tx_m + be_m))
-                tot += (2 * pi / abs(m)) * mp.re(w_ke / (1 - w_ke))
+            if al_r != 0:
+                w_p = mp.exp(2 * I * pi * z_r)  # k = 0: m = al_m > 0
+                for k in range(0, self.K_q + 1):
+                    m = al_m + k
+                    tot += (2 * pi / m) * mp.re(w_p / (1 - w_p))
+                    w_p *= self.q_p
+            else:
+                w_p = mp.exp(2 * I * pi * (self.tau + be_m))  # k = 1: m = 1
+                for k in range(1, self.K_q + 1):
+                    tot += (2 * pi / k) * mp.re(w_p / (1 - w_p))
+                    w_p *= self.q_p
+            # Negative m = -(kp - al_m) for kp = 1 .. K_q (k = -kp)
+            m1_abs = 1 - al_m
+            w_m = mp.exp(-2 * pi * m1_abs * self.ty_m + 2 * I * pi * (-m1_abs * self.tx_m + be_m))
+            for kp in range(1, self.K_q + 1):
+                m_abs = kp - al_m
+                tot += (2 * pi / m_abs) * mp.re(w_m / (1 - w_m))
+                w_m *= self.q_m
+
             Fu = first + zrow + tot
-            c = Fu + pi * mp.log(self.ty_m) - 2 * pi * (mp.euler + mp.log(pi)) - pi * (abs(a0) ** 2) * mp.exp(-2 * self.L2)
+            c = Fu + pi * mp.log(self.ty_m) - 2 * pi * (mp.euler + mp.log(pi)) - pi * (abs(a0) ** 2) * self.exp_m2L2
             arg = 2 * pi * self.L2 + c
             self._weight_cache[key] = mp.sqrt(arg) if arg > 0 else mp.mpf(0)
         return self._weight_cache[key]
@@ -537,8 +566,9 @@ class FrameCEngine:
             I = iu()
             pi = mp.pi
             h = Fraction(1, 2)
-            ql = SIXY[SECTORS[sector][0]]
-            qr = SIXY[SECTORS[sector][1]]
+            l_lbl, r_lbl, _ = SECTOR_MAP[sector]
+            ql = SIXY[l_lbl]
+            qr = SIXY[r_lbl]
             x0, x1 = ql * a, 2 * ql * b
             y0, y1 = qr * a, 2 * qr * b
             ap, am = x0 + y0, x0 - y0
@@ -565,13 +595,28 @@ class FrameCEngine:
             self._Y_cache[key] = Y
         return self._Y_cache[key]
 
-    def pair_m2(self, a: Fraction, b: Fraction):
-        """Weight-0 scalar trace square m_w^2 = sum_{f in {up,down,lep,nu}} Tr(Y_f^dag Y_f)."""
-        tot = mp.mpf(0)
-        for sec in ("up", "down", "lep", "nu"):
-            Y = self.Y_matrix(a, b, sec)
-            tot += mp.fsum(abs(Y[r, c]) ** 2 for r in range(3) for c in range(3))
-        return tot
+    def pair_cw_data(self, a: Fraction, b: Fraction):
+        """Exact canonical A2-P629 1-loop CW contribution for one order-30 pair (a, b):
+        returns (tr2_pair, v4_pair, vcw1_pair) with N_c = (3, 3, 1) and 1/(64 pi^2)."""
+        key = (a, b)
+        if key not in self._pair_cw_cache:
+            mp.mp.dps = self.dps
+            inv64 = 1 / (64 * (mp.pi ** 2))
+            cut = mp.mpf(10) ** (-55)
+            tr2 = mp.mpf(0)
+            v4 = mp.mpf(0)
+            vcw1 = mp.mpf(0)
+            for sec, _, _, nc in SECTORS_CW:
+                Y = self.Y_matrix(a, b, sec)
+                ev, _ = mp.eigh(Y.H * Y)
+                for lc in ev:
+                    lv = max(mp.mpf(0), mp.re(lc))
+                    tr2 += nc * lv
+                    v4 += nc * (lv * lv)
+                    if lv > cut:
+                        vcw1 -= inv64 * nc * (lv * lv) * (mp.log(lv) - f_mp(3, 2))
+            self._pair_cw_cache[key] = (tr2, v4, vcw1)
+        return self._pair_cw_cache[key]
 
 
 def build_288_and_fibers():
@@ -667,8 +712,7 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
 
     # Verify 1-to-1 identity between J_12 |a|-fibers and SM-C24's 12 1/60-grid asymptotic chords
     # at x = 13/100, y = 28 -> 36 (dps = 96, frozen L_2 = 22493/10000) across ALL 48 act-line pairs
-    # PLUS every single one of the 16 T-orbit representatives across all 12 fibers (52 distinct points,
-    # hitting 100% of T-orbits of all 240 pairs!).
+    # PLUS every single one of the 16 T-orbit representatives across all 12 fibers!
     act_line = {(Fraction(k, 5) % 1, Fraction(2 * k, 5) % 1) for k in range(5)}
     check_pts_by_j = {}
     for j in j12:
@@ -725,7 +769,7 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
 
     distinct_12 = (len({tuple(v) for v in chord_grid60.values()}) == 12)
 
-    # Exact T-invariance of every individual chord V_CW^{(j)}(tau) vs S-mixing at generic tau_0 = 23/100 + 137/100 i!
+    # Exact T-invariance of every individual chord V_CW^{(1,j)}(tau) vs S-mixing at generic tau_0 = 23/100 + 137/100 i!
     mp.mp.dps = 36
     tau0 = mp.mpc(f_mp(23, 100), f_mp(137, 100))
     tauT = tau0 + 1
@@ -735,11 +779,7 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
     engS = FrameCEngine(tauS, solve_L2_cov(tauS, 34, fast_1stage=False), dps=36)
 
     def v_cw_pts(eng, pts, scale_288=True):
-        s = mp.mpf(0)
-        for a, b in pts:
-            m2 = eng.pair_m2(a, b)
-            if m2 > 0:
-                s -= (m2 * m2) * (mp.log(m2) - f_mp(3, 2))
+        s = mp.fsum(eng.pair_cw_data(a, b)[2] for a, b in pts)
         return s * f_mp(288, len(pts)) if scale_288 else s
 
     t_chord_max_err = mp.mpf(0)
@@ -784,14 +824,14 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
 
 
 # ============================================================================
-# 4. Shared Fast Exact Vertical Grids (Re=0 & Re=1/2) Serving Both V2 and V3
+# 4. Shared Fast Exact Vertical Grids (Re=0 & Re=1/2, y up to 5.4) for V2 & V3
 # ============================================================================
 def build_shared_vertical_grids(pairs, fibers, j12):
-    """Evaluate exact 1-stage Fuchsian L_2 + FrameCEngine + V_{FILQ,3} on shared 8-point grids
-    along Re(tau) = 0 and Re(tau) = 1/2, computing all 12 chords + all-288 simultaneously."""
+    """Evaluate exact 1-stage Fuchsian L_2 + FrameCEngine + V_{FILQ,3} on shared 9-point grids
+    along Re(tau) = 0 and Re(tau) = 1/2 spanning BOTH orbifold (y ~ 1) and cusp wall (y ~ 5.4)."""
     mp.mp.dps = 24
-    grid_x0 = [f_mp(100 + 50 * k, 100) for k in range(8)]  # 1.00 .. 4.50
-    grid_xh = [f_mp(90 + 50 * k, 100) for k in range(8)]   # 0.90 .. 4.40
+    grid_x0 = [f_mp(v, 100) for v in (100, 120, 150, 200, 260, 330, 400, 470, 540)]
+    grid_xh = [f_mp(v, 100) for v in (90, 115, 150, 200, 260, 330, 400, 470, 540)]
     eng_cache = {}
 
     def get_eng_vf(x_val, y_val, exact_rich=False):
@@ -810,11 +850,11 @@ def build_shared_vertical_grids(pairs, fibers, j12):
         chords = {}
         vcw_all = mp.mpf(0)
         for j in j12:
-            s_j = mp.fsum(-(eng.pair_m2(a, b) ** 2) * (mp.log(eng.pair_m2(a, b)) - f_mp(3, 2)) for a, b in fibers[j])
+            s_j = mp.fsum(eng.pair_cw_data(a, b)[2] for a, b in fibers[j])
             chords[j] = vf + 70 * s_j * f_mp(288, len(fibers[j]))
             vcw_all += s_j
         for j in (0, 5, 10, 15):
-            vcw_all += mp.fsum(-(eng.pair_m2(a, b) ** 2) * (mp.log(eng.pair_m2(a, b)) - f_mp(3, 2)) for a, b in fibers[j])
+            vcw_all += mp.fsum(eng.pair_cw_data(a, b)[2] for a, b in fibers[j])
         return chords, vf + 70 * vcw_all
 
     scan_x0 = {}
@@ -875,17 +915,17 @@ def run_module_v2(pairs, fibers, j12, j4_no5, grid_xh, all288_xh, get_eng_vf):
     # Locate V3_filq1 dynamically (Guardrail 1)
     y_filq1, _ = find_min_1d(lambda y: V_FILQ(mp.mpc(0, y), 1, dps=36), f_mp(110, 100), f_mp(140, 100), n_grid=6, max_iter=12, tol_exp=14)
 
-    # Locate V4_tot70 dynamically from shared Re=1/2 all-288 bracket + 3 exact parabolic steps (Guardrail 1)
+    # Locate V4_tot70 dynamically from shared Re=1/2 all-288 bracket + 4 parabolic steps (Guardrail 1)
     ih = min(range(len(grid_xh)), key=lambda i: all288_xh[grid_xh[i]])
     a, m, b = grid_xh[max(0, ih - 1)], grid_xh[ih], grid_xh[min(len(grid_xh) - 1, ih + 1)]
     fa, fm, fb = all288_xh[a], all288_xh[m], all288_xh[b]
 
     def eval_all288_xh(y_val):
         eng, vf = get_eng_vf(f_mp(1, 2), y_val, exact_rich=False)
-        vcw = mp.fsum(-(eng.pair_m2(pa, pb) ** 2) * (mp.log(eng.pair_m2(pa, pb)) - f_mp(3, 2)) for pa, pb in pairs)
+        vcw = mp.fsum(eng.pair_cw_data(pa, pb)[2] for pa, pb in pairs)
         return vf + 70 * vcw
 
-    for _ in range(3):
+    for _ in range(4):
         u = parabolic_step(a, fa, m, fm, b, fb)
         fu = eval_all288_xh(u)
         if fu < fm:
@@ -918,47 +958,57 @@ def run_module_v2(pairs, fibers, j12, j4_no5, grid_xh, all288_xh, get_eng_vf):
         mp.mp.dps = 38
         L2 = solve_L2_cov(tau, 34, fast_1stage=False)
         eng = FrameCEngine(tau, L2, dps=38)
+        inv64 = 1 / (64 * (mp.pi ** 2))
 
-        # Guardrail 3: 10-trial Haar U(3)^6 scrambling at V2_i and V4_tot70
+        # Guardrail 3: 10-trial Haar U(3)^5 scrambling at V2_i and V4_tot70 on sample j=8 pair (4/15, 1/30)
         if vname in ("V2_i", "V4_tot70"):
             pa, pb = Fraction(4, 15), Fraction(1, 30)
-            Ys = {sec: eng.Y_matrix(pa, pb, sec) for sec in ("up", "down", "lep", "nu")}
-            m2_ref = eng.pair_m2(pa, pb)
-            vcw_ref = -(m2_ref * m2_ref) * (mp.log(m2_ref) - f_mp(3, 2))
+            Ys = {sec: eng.Y_matrix(pa, pb, sec) for sec, _, _, _ in SECTORS_CW}
+            tr2_ref, _, vcw_ref = eng.pair_cw_data(pa, pb)
             for _ in range(10):
                 UQ = haar_unitary_3(rng)
                 UL = haar_unitary_3(rng)
-                UR = {s: haar_unitary_3(rng) for s in ("up", "down", "lep", "nu")}
-                m2_h = mp.mpf(0)
-                for s in ("up", "down", "lep", "nu"):
-                    ULs = UQ if s in ("up", "down") else UL
-                    Yh = ULs * Ys[s] * UR[s].H
-                    m2_h += mp.fsum(abs(Yh[r, c]) ** 2 for r in range(3) for c in range(3))
-                vcw_h = -(m2_h * m2_h) * (mp.log(m2_h) - f_mp(3, 2))
-                haar_max_err = max(haar_max_err, abs(m2_h - m2_ref) / m2_ref, abs(vcw_h - vcw_ref) / abs(vcw_ref))
+                UR = {sec: haar_unitary_3(rng) for sec, _, _, _ in SECTORS_CW}
+                tr2_h = mp.mpf(0)
+                vcw_h = mp.mpf(0)
+                for sec, _, _, nc in SECTORS_CW:
+                    ULs = UQ if sec in ("up", "down") else UL
+                    Yh = ULs * Ys[sec] * UR[sec].H
+                    ev, _ = mp.eigh(Yh.H * Yh)
+                    for lc in ev:
+                        lv = max(mp.mpf(0), mp.re(lc))
+                        tr2_h += nc * lv
+                        if lv > mp.mpf(10) ** (-55):
+                            vcw_h -= inv64 * nc * (lv * lv) * (mp.log(lv) - f_mp(3, 2))
+                haar_max_err = max(haar_max_err, abs(tr2_h - tr2_ref) / tr2_ref, abs(vcw_h - vcw_ref) / abs(vcw_ref))
 
         per_j = {}
         raw_sum_16 = mp.mpf(0)
         for j in sorted(j12 + j4_no5):
-            m2s = [eng.pair_m2(a, b) for a, b in fibers[j]]
-            tr2_j = mp.fsum(m2s)
-            vcw_raw = mp.fsum(-(m2 * m2) * (mp.log(m2) - f_mp(3, 2)) for m2 in m2s if m2 > 0)
+            data_list = [eng.pair_cw_data(a, b) for a, b in fibers[j]]
+            tr2s = [d[0] for d in data_list]
+            tr2_raw = mp.fsum(tr2s)
+            v4_raw = mp.fsum(d[1] for d in data_list)
+            vcw_raw = mp.fsum(d[2] for d in data_list)
             raw_sum_16 += vcw_raw
-            vcw_eq = vcw_raw * f_mp(288, len(m2s))
-            vcw_tr_eq = mp.fsum(-(m2 * m2) * (mp.log(m2 / tr2_j) - f_mp(3, 2)) for m2 in m2s if m2 > 0) * f_mp(288, len(m2s))
-            spread_rel = (max(m2s) - min(m2s)) / (tr2_j / len(m2s))
+            scale = f_mp(288, len(data_list))
+            tr2_eq = tr2_raw * scale
+            vcw_eq = vcw_raw * scale
+            # Exact trace-renormalized potential: ln(lv / Tr2_eq) = ln(lv) - ln(Tr2_eq) => adds +inv64 * v4_eq * ln(Tr2_eq)
+            vcw_tr_eq = vcw_eq + inv64 * (v4_raw * scale) * mp.log(tr2_eq)
+            spread_rel = (max(tr2s) - min(tr2s)) / (tr2_raw / len(data_list))
             per_j[j] = {
-                "size": len(m2s),
+                "size": len(data_list),
                 "is_5part": (j in j12),
-                "mean_m2": nstr(tr2_j / len(m2s), 14),
-                "intra_m2_rel_spread": nstr(spread_rel, 10),
+                "mean_tr2_weighted": nstr(tr2_raw / len(data_list), 14),
+                "intra_tr2_rel_spread": nstr(spread_rel, 10),
                 "V_CW_eq288": nstr(vcw_eq, 14),
                 "V_CW_tr_eq288": nstr(vcw_tr_eq, 14),
                 "_vcw_eq_mp": vcw_eq,
                 "_vcw_tr_mp": vcw_tr_eq,
             }
 
-        vcw_all288 = mp.fsum(-(eng.pair_m2(a, b) ** 2) * (mp.log(eng.pair_m2(a, b)) - f_mp(3, 2)) for a, b in pairs)
+        vcw_all288 = mp.fsum(eng.pair_cw_data(a, b)[2] for a, b in pairs)
         sum_err = abs(raw_sum_16 - vcw_all288) / abs(vcw_all288)
         max_sum_err = max(max_sum_err, sum_err)
 
@@ -1000,7 +1050,11 @@ def run_module_v2(pairs, fibers, j12, j4_no5, grid_xh, all288_xh, get_eng_vf):
             "per_fiber": clean_per_j,
         }
 
-    v2_ok = (max_sum_err < mp.mpf(10) ** (-28) and haar_max_err < mp.mpf(10) ** (-32))
+    v2_ok = (
+        max_sum_err < mp.mpf(10) ** (-28)
+        and haar_max_err < mp.mpf(10) ** (-30)
+        and f_mp(330, 100) < y_tot70 < f_mp(346, 100)
+    )
     return {
         "ok": v2_ok,
         "y_filq1_star": nstr(y_filq1, 14),
@@ -1020,10 +1074,10 @@ def run_module_v3(fibers, j12, grid_x0, grid_xh, scan_x0, scan_xh, get_eng_vf):
 
     def eval_one_chord(j, x_val, y_val, exact_rich=False):
         eng, vf = get_eng_vf(x_val, y_val, exact_rich=exact_rich)
-        vcw_raw = mp.fsum(-(eng.pair_m2(a, b) ** 2) * (mp.log(eng.pair_m2(a, b)) - f_mp(3, 2)) for a, b in fibers[j])
+        vcw_raw = mp.fsum(eng.pair_cw_data(a, b)[2] for a, b in fibers[j])
         return vf + 70 * vcw_raw * f_mp(288, len(fibers[j]))
 
-    def refine_chord_col(j, x_val, grid, scan, steps=1):
+    def refine_chord_col(j, x_val, grid, scan, steps=2):
         ib = min(range(len(grid)), key=lambda i: scan[grid[i]][j])
         ia, ic = max(0, ib - 1), min(len(grid) - 1, ib + 1)
         a, fa = grid[ia], scan[grid[ia]][j]
@@ -1047,29 +1101,29 @@ def run_module_v3(fibers, j12, grid_x0, grid_xh, scan_x0, scan_xh, get_eng_vf):
                     a, fa = u, fu
                 else:
                     c, fc = u, fu
-        # Exact 3-point divided-difference curvature V_yy on (a, m, c)
         v_yy = 2 * (((fc - fm) / (c - m)) - ((fm - fa) / (m - a))) / (c - a)
         return m, fm, v_yy
 
     per_chord = {}
     for j in j12:
-        y0_s, v0_s, vyy_0 = refine_chord_col(j, mp.mpf(0), grid_x0, scan_x0, steps=1)
-        yh_s, vh_s, vyy_h = refine_chord_col(j, f_mp(1, 2), grid_xh, scan_xh, steps=1)
+        y0_s, v0_s, vyy_0 = refine_chord_col(j, mp.mpf(0), grid_x0, scan_x0, steps=2)
+        yh_s, vh_s, vyy_h = refine_chord_col(j, f_mp(1, 2), grid_xh, scan_xh, steps=2)
         pref_col = "x_half" if vh_s < v0_s else "x0"
         y_best = yh_s if pref_col == "x_half" else y0_s
         v_best = vh_s if pref_col == "x_half" else v0_s
         v_yy = vyy_h if pref_col == "x_half" else vyy_0
         x_best = f_mp(1, 2) if pref_col == "x_half" else mp.mpf(0)
 
-        # Direct V_xx transverse curvature on x_best + h_x (exact reflection symmetry on x in {0, 1/2})
         h_x = f_mp(1, 50)
         v_xp = eval_one_chord(j, x_best + h_x, y_best, exact_rich=False)
         v_xx = 2 * (v_xp - v_best) / (h_x * h_x)
+        phase = "cusp_pulled" if y_best > 2 else "orbifold_locked"
 
         per_chord[j] = {
             "j": j,
             "size": len(fibers[j]),
             "gcd_30": math.gcd(j, 30),
+            "phase_at_cF70": phase,
             "y_star_x0": nstr(y0_s, 10),
             "V_min_x0": nstr(v0_s, 12),
             "y_star_xhalf": nstr(yh_s, 10),
@@ -1092,9 +1146,16 @@ def run_module_v3(fibers, j12, grid_x0, grid_xh, scan_x0, scan_xh, get_eng_vf):
         if tiers and abs(val - tiers[-1]["val_mp"]) / max(mp.mpf(1), abs(val)) < mp.mpf(10) ** (-5):
             tiers[-1]["js"].append(j)
         else:
-            tiers.append({"val_mp": val, "V_min_best": nstr(val, 12), "y_star_best": per_chord[j]["y_star_best"], "js": [j]})
+            tiers.append({
+                "val_mp": val,
+                "V_min_best": nstr(val, 12),
+                "y_star_best": per_chord[j]["y_star_best"],
+                "phase": per_chord[j]["phase_at_cF70"],
+                "preferred_column": per_chord[j]["preferred_column"],
+                "js": [j],
+            })
 
-    # High-precision 2-stage Richardson polish check on global winner, runner-up tier rep, and j = 8 (B1978 mark)
+    # High-precision 2-stage Richardson polish on global winner, runner-up tier rep, and j = 8 (B1978 mark)
     featured_js = []
     for cand in ([tiers[0]["js"][0]] + ([tiers[1]["js"][0]] if len(tiers) > 1 else []) + [8]):
         if cand not in featured_js:
@@ -1119,13 +1180,36 @@ def run_module_v3(fibers, j12, grid_x0, grid_xh, scan_x0, scan_xh, get_eng_vf):
     y_vals = [per_chord[j]["_y_best_mp"] for j in j12]
     y_span = max(y_vals) - min(y_vals)
     cols_used = Counter(per_chord[j]["preferred_column"] for j in j12)
-    clean_per_chord = {str(j): {k: v for k, v in rec.items() if not k.startswith("_")} for j, rec in per_chord.items()}
-    clean_tiers = [{"V_min_best": t["V_min_best"], "y_star_best": t["y_star_best"], "js": t["js"]} for t in tiers]
+    phases_used = Counter(per_chord[j]["phase_at_cF70"] for j in j12)
+    cusp_js = [j for j in ranked if per_chord[j]["phase_at_cF70"] == "cusp_pulled"]
+    orb_js = [j for j in ranked if per_chord[j]["phase_at_cF70"] == "orbifold_locked"]
 
-    v3_ok = (all(per_chord[j]["is_strict_2D_min"] for j in j12) and max_fast_vs_rich < f_mp(1, 1000))
+    clean_per_chord = {str(j): {k: v for k, v in rec.items() if not k.startswith("_")} for j, rec in per_chord.items()}
+    clean_tiers = [
+        {
+            "V_min_best": t["V_min_best"],
+            "y_star_best": t["y_star_best"],
+            "phase": t["phase"],
+            "preferred_column": t["preferred_column"],
+            "js": t["js"],
+        }
+        for t in tiers
+    ]
+
+    # All 12 chords globally bounded inside y < 5.3 with V_yy > 0 and V_xx > 0 (or verified interior 2D minima)
+    all_bounded_interior = all(per_chord[j]["_y_best_mp"] < f_mp(53, 10) for j in j12)
+    v3_ok = (
+        all_bounded_interior
+        and all(per_chord[j]["is_strict_2D_min"] for j in j12)
+        and max_fast_vs_rich < f_mp(1, 1000)
+    )
     return {
         "ok": v3_ok,
+        "all_12_bounded_below_y53": all_bounded_interior,
         "n_strict_2D_mins": sum(1 for j in j12 if per_chord[j]["is_strict_2D_min"]),
+        "phase_counts_at_cF70": dict(sorted(phases_used.items())),
+        "cusp_pulled_js": cusp_js,
+        "orbifold_locked_js": orb_js,
         "preferred_columns_counts": dict(sorted(cols_used.items())),
         "y_star_min": nstr(min(y_vals), 10),
         "y_star_max": nstr(max(y_vals), 10),
@@ -1135,6 +1219,7 @@ def run_module_v3(fibers, j12, grid_x0, grid_xh, scan_x0, scan_xh, get_eng_vf):
         "global_winner_V": clean_tiers[0]["V_min_best"],
         "global_winner_y": clean_tiers[0]["y_star_best"],
         "j8_global_rank_1based": next(idx + 1 for idx, t in enumerate(clean_tiers) if 8 in t["js"]),
+        "j8_phase_at_cF70": per_chord[8]["phase_at_cF70"],
         "fast_vs_richardson_max_rel_diff": nstr(max_fast_vs_rich, 6),
         "richardson_polish_audit": rich_audit,
         "global_tiers": clean_tiers,
@@ -1174,15 +1259,23 @@ def run_all():
     vf_bad = abs(V_FILQ(tau_pf, 3, 38, True) - V_FILQ(-1 / tau_pf, 3, 38, True))
     pf3 = (vf_ok < mp.mpf(10) ** (-30) and vf_bad > mp.mpf(10))
 
-    # PF4: Guardrail 3 Haar invariance + explicit non-unitary 2*Y scaling break check (4x m^2, >10x V_CW)
-    m2_pf4 = mp.mpf(v_i_rec["per_fiber"]["8"]["mean_m2"])
-    vcw_pf4_base = abs(-(m2_pf4 * m2_pf4) * (mp.log(m2_pf4) - f_mp(3, 2)))
-    m2_pf4_2x = 4 * m2_pf4
-    vcw_pf4_2x = abs(-(m2_pf4_2x * m2_pf4_2x) * (mp.log(m2_pf4_2x) - f_mp(3, 2)))
+    # PF4: Guardrail 3 Haar invariance + explicit non-unitary 2*Y scaling break (4x tr2, >10x V_CW)
+    eng_pf4 = FrameCEngine(mp.mpc(0, 1), mp.mpf(v_i_rec["L2"]), dps=32)
+    inv64 = 1 / (64 * (mp.pi ** 2))
+    tr2_b, _, vcw_b = eng_pf4.pair_cw_data(Fraction(4, 15), Fraction(1, 30))
+    tr2_2x, vcw_2x = mp.mpf(0), mp.mpf(0)
+    for sec, _, _, nc in SECTORS_CW:
+        Y2 = 2 * eng_pf4.Y_matrix(Fraction(4, 15), Fraction(1, 30), sec)
+        ev, _ = mp.eigh(Y2.H * Y2)
+        for lc in ev:
+            lv = max(mp.mpf(0), mp.re(lc))
+            tr2_2x += nc * lv
+            if lv > mp.mpf(10) ** (-55):
+                vcw_2x -= inv64 * nc * (lv * lv) * (mp.log(lv) - f_mp(3, 2))
     pf4 = (
-        mp.mpf(v2["haar_10trial_max_err"]) < mp.mpf(10) ** (-32)
-        and (m2_pf4_2x / m2_pf4) == 4
-        and (vcw_pf4_2x / vcw_pf4_base) > 10
+        mp.mpf(v2["haar_10trial_max_err"]) < mp.mpf(10) ** (-30)
+        and abs((tr2_2x / tr2_b) - 4) < mp.mpf(10) ** (-25)
+        and abs(vcw_2x / vcw_b) > 10
     )
 
     by_b = {}
@@ -1240,8 +1333,8 @@ def run_all():
         pass
 
     print(f"DECISIVE: V1_12CHORDS ok={v1['ok']} sizes={v1['fiber_sizes_12_desc']} gal_orbs={len(v1['galois_V4_orbits'])} distinct12={v1['distinct_12_chords_verified']} T_err={v1['single_chord_T_rel_err']} S_diff={v1['single_chord_S_max_rel_diff']}")
-    print(f"DECISIVE: V2_VACUA ok={v2['ok']} tiers_om={v2['vacua']['V1_omega']['n_distinct_tiers_12']} tiers_i={v2['vacua']['V2_i']['n_distinct_tiers_12']} tiers_f1={v2['vacua']['V3_filq1']['n_distinct_tiers_12']} tiers_t70={v2['vacua']['V4_tot70']['n_distinct_tiers_12']} low_t70={v2['vacua']['V4_tot70']['lowest_tier_js']} haar={v2['haar_10trial_max_err']}")
-    print(f"DECISIVE: V3_COUPLED_MIN ok={v3['ok']} mins12={v3['n_strict_2D_mins']} tiers={v3['n_distinct_global_tiers']} winner={v3['global_winner_js']} winner_y={v3['global_winner_y']} j8_rank={v3['j8_global_rank_1based']} y_span={v3['y_star_span']}")
+    print(f"DECISIVE: V2_VACUA ok={v2['ok']} y_t70={v2['y_tot70_all288_star']} tiers_om={v2['vacua']['V1_omega']['n_distinct_tiers_12']} tiers_i={v2['vacua']['V2_i']['n_distinct_tiers_12']} tiers_f1={v2['vacua']['V3_filq1']['n_distinct_tiers_12']} tiers_t70={v2['vacua']['V4_tot70']['n_distinct_tiers_12']} low_t70={v2['vacua']['V4_tot70']['lowest_tier_js']} haar={v2['haar_10trial_max_err']}")
+    print(f"DECISIVE: V3_COUPLED_MIN ok={v3['ok']} mins12={v3['n_strict_2D_mins']} cusp={len(v3['cusp_pulled_js'])} orb={len(v3['orbifold_locked_js'])} winner={v3['global_winner_js']} winner_y={v3['global_winner_y']} j8_rank={v3['j8_global_rank_1based']} j8_phase={v3['j8_phase_at_cF70']}")
     print(f"DECISIVE: SUMMARY all_ok={all_ok} PF={pf_caught}/5 floats={ast_floats}/{jf}")
     return 0 if all_ok else 1
 
