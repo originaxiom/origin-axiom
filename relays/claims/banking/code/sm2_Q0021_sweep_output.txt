@@ -1,0 +1,6 @@
+DECISIVE: |G_T| = 96; scalars ['1+0i', '-0+1i', '-1+0i', '0-1i'] (mu_4: True); det rho_T = chi_eta^9 on t and s: True
+   SU(3)^2-free 16/64; SU(2)^2-free 0/64 (values [6, 12, 18]); gravity-free given SU(3)-free 4/16 (without nu^c 0); F_c-free 8/64; cubic-free 4/64
+   I-31: n_SU3 = 12; K_W mod 4 in [2]; F_c-free True; cubic A = 16
+DECISIVE: sweep 16/64, 0/64 [6, 12, 18], 4/16 (0), F_c 8/64, cubic 4/64, I-31 (12, K_W = 2, F_c-free, A = 16): True; whole units m = 24n admissible for an allowed twist: 0
+NOT COMPUTED: rho_H (Halphen-Serre, by reference); SM-R610's rho(S), rho(T) (P and L not defined); the B1641 pieces (Q_I, Q_J not defined); the W134 index, C8's 3n and the 17/24 floor; the E_8 root branching (alpha_G not given)
+RESULT: the computable part holds; the card is not decidable as filed

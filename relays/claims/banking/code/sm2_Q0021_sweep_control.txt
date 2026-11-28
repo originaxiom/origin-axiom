@@ -1,0 +1,2 @@
+DECISIVE: |G_T| = 144; scalars ['1+0i', '0+1i', '-0+1i', '-1-0i', '-0-1i', '0-1i'] (mu_4: False); det rho_T = chi_eta^9 on t and s: False
+RESULT: the control fails, as it must
