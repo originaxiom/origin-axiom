@@ -1,0 +1,6 @@
+DECISIVE: nu^c and N under eta: -5 and -5 (equal: True)
+DECISIVE: exp(2 pi i eta/5) equals an SM element (omega^a, (-1)^b, e^(2 pi i y Y)) on all 27: True [(0, 0, '18/5'), (0, 1, '3/5')]
+DECISIVE: the residual modulo the SM after a nu^c or N vev has order 1
+DECISIVE: matter parity in SM x U1-eta fixing the vev: False (L and H_d have the same SM x eta charges: True)
+NOT COMPUTED: the Spin(10) and SU(5) stabilisers in the 78 and the E5 census (not among the card's failure conditions)
+RESULT: none of the card's failure conditions occurs
