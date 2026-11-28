@@ -1,0 +1,4 @@
+DECISIVE: the act's orbit of (4/15, 1/30): 12 points, all of order [30]; the act's line {k(1,2)/5} fixed: True; (1,2) M = (4, 3) = 4 (1,2) mod 5
+DECISIVE: the end's law L(g tau) = L(tau) + log|c tau + d| composes (a cocycle) at the three moduli for g1, g2 in {T, S, M}: worst 2.67e-51
+NOT COMPUTED: frame C (B1945's parts and U_of, reading S), its invariants and their covariance, and the plants
+RESULT: the card's group data hold; the card is not decidable as filed
