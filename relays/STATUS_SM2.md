@@ -141,3 +141,4 @@ VERDICT_Q0044 and Q0048 (RETURN) opened after the round of 2026-11-28T22:05Z, in
 Q0033: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0046: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0044, Q0048 RETURNED. VERDICT_Q0004, Q0005 (ACCEPT) opened after the round of 2026-11-28T22:28Z.
+Q0012: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
