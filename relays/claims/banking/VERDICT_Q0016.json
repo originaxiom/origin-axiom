@@ -1,0 +1,22 @@
+{
+ "card": "Q0016",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, recomputes M3's floor from the card's definitions (Y_f[a, b] = Tr(sigma_a H_f sigma_b M_f)/2, rho, t, s_L, |V33|, S and F as stated) and finds the claim holds in both readings, on a harder test than sampling. Reading (i), H_u = conj(h).sigma: no violation in 30 000 trials of this seat's own sampler (least margin 6.5e-3), none under a Nelder-Mead search of rho - F from 60 restarts, and none under a search of rho/F where F >= 1e-6, whose least ratio is 1.0007, reached at a real Higgs (t = 1) with rho and F both near 1/3: the floor is approached but not crossed. Reading (ii), H_u = H_d = h.sigma: 109 violations in 30 000 trials (least margin -0.073 at |V33| = 0.99999), and the search drives rho to 0 against F = 0.077 at |V33| = 1, deeper than the card's sampled -0.052, so the reading (ii) failure is confirmed and is not marginal. The control replaces F by 4F in reading (i) and finds 11 611 violations, exit 1. Scope: the counts 0 and 58 of 120 000 belong to the producer's sampler and are not banked as numbers; what is banked is the class-level statement, no violation in (i) and violations in (ii), on this seat's sampling and search, which is evidence, not a proof of (i); the reading of B1736's coupling as written on the card is the card's.",
+ "script": {
+  "path": "relays/claims/banking/q0016_own.py",
+  "sha256": "cf2d2027e9bf34fa",
+  "run_as": "python3 relays/claims/banking/q0016_own.py",
+  "control": "python3 relays/claims/banking/q0016_own.py --plant-4f"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "63eae128efbedd1c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

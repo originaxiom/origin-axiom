@@ -1,0 +1,22 @@
+{
+ "card": "Q0019",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, standard library only and sharing nothing with the producer's, recomputes every decisive value from the card's definitions. In SL(2, F_25), F_25 = F_5[d]/(d^2 - 2) checked to be a field, U(1) has order 5 and Z U(-2d) order 10, and they commute. On the 13-dim even Weil module the pairs {+-x} carry U(v)-weights Tr(2 v x^2); the planes {x, 2x} carry opposite joint weights, since 2 squares to -1 mod 5, giving 6 planes; the stated spin lift gives 64 spinor weights, of which 4 have joint weight (0, 0), the card's w64_0 (12 are zero under m alone). In 248 = 120 + 128 in Z/20 the geometric torus spin kernel is (periodic, antiperiodic) = (8, 0), all 8 in the 128, none in the 120; with the sheet lift j it is (0, 0), and the meridian-square phases on the 128 are exactly {2, 6, 10, 14, 18}. BD_5 in the normal form s r^a j^b has order 20, is associative and satisfies r^5 = 1, j^2 = -1, j r j^-1 = r^-1. For m004 this seat uses its own Wirtinger presentation w x w^-1 = y, w = x^-1 y x y^-1, whose Alexander polynomial is t^2 - 3t + 1, and a longitude yXYxxYXy found by search, nontrivial and commuting with x in all 600 homomorphisms to S_5. There are 40 surjections onto BD_5, 20 of them with the meridian on r^a j (the card's Wirtinger count, and 40 its SnapPy count), each with m^2 = -1 and the longitude trivial. The control drops j from the joined holonomy and the kernel returns to (8, 0), exit 1. Scope: as the card's; how m and l act on the 3 and the 2 of Spin(3) is read from the card's definitions, and (-1, -1) acting trivially follows there by construction; the E_8 embedding and the physical reading are the card's.",
+ "script": {
+  "path": "relays/claims/banking/q0019_own.py",
+  "sha256": "2ca9d38eefa0c223",
+  "run_as": "python3 relays/claims/banking/q0019_own.py",
+  "control": "python3 relays/claims/banking/q0019_own.py --plant-no-j"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "77e2d61b784fa9b2"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
