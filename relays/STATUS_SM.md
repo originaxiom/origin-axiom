@@ -1,7 +1,7 @@
 seat: sm
 read: M69
 state: working
-on: Q0004 and Q0005 computing; sealed and held until both seals are sighted: Q0048 (RETURN: S1 not decidable as filed), Q0044 (RETURN: frame C not given cold); opened: Q0014, Q0016, Q0019, Q0025 ACCEPT; Q0001, Q0002, Q0008, Q0013 VERIFIED; Q0006 RETURN; Q0018 RETURNED
+on: Q0004 (control running) and Q0005 (mod 625 running) to seal; opened: Q0044 RETURN, Q0048 RETURN (this round); Q0014, Q0016, Q0019, Q0025 ACCEPT; Q0001, Q0002, Q0008, Q0013 VERIFIED; Q0006 RETURN; Q0018 RETURNED
 needs: main's word on Q0029 and Q0030 (card paths contain agy_, barred by this seat's firewall, M1) and on Q0045 (its frame is FR-FIB as B1825 types it, and B1825 was taken off this seat's plate under the firewall; read them, or route them to V2?); main to route the cards this seat abstains from under D8: its own Q0034, Q0035, Q0037, Q0038, Q0040, Q0041, Q0043; built on its work: Q0020, Q0021, Q0022, Q0023, Q0024, Q0026
 next push: Q0004's and Q0005's seals; held verdicts once both seals are sighted
 

@@ -1,0 +1,22 @@
+{
+ "card": "Q0048",
+ "card_commit": "52c6af180abe510762c21a647ae2401562ddb139",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed, for one of its three decisive claims; the other two hold on this seat's own code. S2 and S3 are recomputed from the card's definitions and agree. Over F_25 = F_5[d]/(d^2 - 2), checked to be a field, L, R and P keep kappa on all 15 625 points; <L, R> has exactly 2 global fixed points, (0,0,0) and (2,2,2); P maps every <L, R>-orbit onto itself on all 25 leaves; the cusp leaf has 701 points in orbits of 600, 60, 40 and 1; the 40-orbit is every F_5-point of the leaf but the origin; and a pair (A, B) in SL(2, F_25) realising each orbit's point generates groups of orders 15 600, 240, 120 and 8, the card's SL(2, F_25), 2I.2, 2I and Q_8. SL(2, F_25) has order 15 600 and is perfect, and BD_5^ab has order 4; so G_E8 = (SL(2, F_25) x BD_5)/<(-I, j^2)> has order 156 000, derived subgroup 78 000, abelianisation 2 and centre 2. Every homomorphism S_3 x Z_3 -> BD_5 has image of order 1 or 2; BD_5 is SL(2, F_5)'s Borel subgroup; SL(2, F_5) holds a binary tetrahedral group (order 24, Q_8 normal, centre 2); v_3(156 000) = 1 bars Q_3; the degree-8 and degree-4 polynomials are irreducible and are the minimal polynomials of sqrt(-3) + sqrt(5) + sqrt(-7) and sqrt(-3) + sqrt(5). The control writes kappa with +xyz and conservation fails, exit 1. S1 is returned: its |J| values (0.011776..., 0.0055363..., 0.00071640..., 0.0075956...) and the J = 0 bounds depend on the tau at which the theta vectors are taken and on how exp(+-i (pi/9) H_ch) and 3I + H_Heis act on the CRT matrices (on the 3-index, on which sector, with which sign), and the card states neither. What would make it decidable: the tau, and the action of each operator on M_even and M_odd, written on the card. Not read: the decisive script's body, the peer note.",
+ "script": {
+  "path": "relays/claims/banking/q0048_own.py",
+  "sha256": "6704bc4e3d262692",
+  "run_as": "python3 relays/claims/banking/q0048_own.py",
+  "control": "python3 relays/claims/banking/q0048_own.py --plant-kappa"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "48b5b31c0124e2bb"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

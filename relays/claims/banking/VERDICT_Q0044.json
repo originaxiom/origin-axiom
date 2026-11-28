@@ -1,0 +1,21 @@
+{
+ "card": "Q0044",
+ "card_commit": "957ed2cb78dd8481a75610ffaeeb770200cddf45",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card lies beyond what this seat can check cold, and is returned. What decides it is frame C's output at 16 of B1977's order-30 points, the nine rates and the least diagonal; the card's second assembly is not free of main's frame, since it takes F_u (B1919's closed form), the canonical end's table (B1927), the triplet's q-series and the charges from main's code, and the card defines none of the four. A banking recomputation would need frame C rebuilt from definitions by code sharing nothing with main's frame; the card gives no such definitions, and the premises it names spread frame C over nine arcs (B1940 to B1667) on a line main has put on hold. This is the same gap as Q0018's. What this seat did check is the record, not the computation, with its own reading of B1977's rates30_run.json: the 16 points the card names are all in the table; they are exactly its every-eighth rows (12) together with the five it marks slow, which are the table's five rows of least V23 rate; and the recorded least diagonals equal the table's to the six decimals printed. The control counts every eighth row from row 1 and the points no longer match, exit 1. What would make the card decidable: frame C's four borrowed pieces stated on the card, or in one pinned premise, in a form a seat can rebuild without main's code; or the card scoped as a reproduction of B1977 through main's frame, which the intake's rerun already checks.",
+ "script": {
+  "path": "relays/claims/banking/q0044_own.py",
+  "sha256": "8cb66336b0e26979",
+  "run_as": "python3 relays/claims/banking/q0044_own.py",
+  "control": "python3 relays/claims/banking/q0044_own.py --plant-shift"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "61985a0882ec9837"
+ },
+ "labels": [
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
