@@ -1,0 +1,10 @@
+   2T: order 24
+   2O: order 48
+   2I: order 120
+   census: 1199 manifolds (1041 two-generator); m004 classes (2T, 2O, 2I) = (2, 0, 0)
+DECISIVE: onto 2T 245/1199, with exactly 2 classes 194, onto 2O 272, onto 2I 303; m004 (2T, 2O, 2I) = (2, 0, 0)
+DECISIVE: 2T classes against B993's on its 400 manifolds (the first 400 in census order): disagreements 196 ['m003', 'm007', 'm022', 'm023', 'm026']
+   the first 400 two-generator manifolds: onto 2T 78 (19.5 %; B993's rate as the card quotes it, 37.2 %)
+DECISIVE: plants: pi_1 ->> Z/3 with count 3^d - 1 on 1199/1199; (Z/2)^3 on 0 of 1041 two-generator presentations
+DECISIVE: post-E_6: kernel of order 6 with element orders [1, 2, 3, 3, 6, 6]; traceless commutant of dimension 1, diag(2,2,2,-3,-3): True; Tr(T_3^2)/Tr(Q^2) = 3/8
+RESULT: the card's claim does not come out

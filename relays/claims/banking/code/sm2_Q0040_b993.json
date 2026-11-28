@@ -1,0 +1,1605 @@
+{
+"note": "sm2: the per-manifold 2T class counts of B993 (frontier/B993_cornerstone_verified/verification/sl23_baserate.json on main at 99ae74fe04110f3efc8a6b5153de2f21db6b4eeb), frozen as a control; name and classes only",
+"rows": [
+{
+"name": "m003",
+"classes": 2
+},
+{
+"name": "m004",
+"classes": 2
+},
+{
+"name": "m006",
+"classes": 0
+},
+{
+"name": "m007",
+"classes": 2
+},
+{
+"name": "m009",
+"classes": 0
+},
+{
+"name": "m010",
+"classes": 0
+},
+{
+"name": "m011",
+"classes": 0
+},
+{
+"name": "m015",
+"classes": 0
+},
+{
+"name": "m016",
+"classes": 0
+},
+{
+"name": "m017",
+"classes": 0
+},
+{
+"name": "m019",
+"classes": 0
+},
+{
+"name": "m022",
+"classes": 2
+},
+{
+"name": "m023",
+"classes": 4
+},
+{
+"name": "m026",
+"classes": 2
+},
+{
+"name": "m027",
+"classes": 2
+},
+{
+"name": "m029",
+"classes": 2
+},
+{
+"name": "m030",
+"classes": 2
+},
+{
+"name": "m032",
+"classes": 0
+},
+{
+"name": "m033",
+"classes": 2
+},
+{
+"name": "m034",
+"classes": 2
+},
+{
+"name": "m035",
+"classes": 0
+},
+{
+"name": "m036",
+"classes": 2
+},
+{
+"name": "m037",
+"classes": 0
+},
+{
+"name": "m038",
+"classes": 0
+},
+{
+"name": "m039",
+"classes": 0
+},
+{
+"name": "m040",
+"classes": 0
+},
+{
+"name": "m043",
+"classes": 0
+},
+{
+"name": "m044",
+"classes": 0
+},
+{
+"name": "m045",
+"classes": 0
+},
+{
+"name": "m046",
+"classes": 0
+},
+{
+"name": "m047",
+"classes": 2
+},
+{
+"name": "m049",
+"classes": 2
+},
+{
+"name": "m052",
+"classes": 2
+},
+{
+"name": "m053",
+"classes": 2
+},
+{
+"name": "m054",
+"classes": 2
+},
+{
+"name": "m055",
+"classes": 2
+},
+{
+"name": "m058",
+"classes": 0
+},
+{
+"name": "m059",
+"classes": 2
+},
+{
+"name": "m060",
+"classes": 0
+},
+{
+"name": "m061",
+"classes": 2
+},
+{
+"name": "m062",
+"classes": 0
+},
+{
+"name": "m064",
+"classes": 0
+},
+{
+"name": "m066",
+"classes": 0
+},
+{
+"name": "m067",
+"classes": 0
+},
+{
+"name": "m069",
+"classes": 0
+},
+{
+"name": "m070",
+"classes": 0
+},
+{
+"name": "m071",
+"classes": 2
+},
+{
+"name": "m072",
+"classes": 2
+},
+{
+"name": "m073",
+"classes": 2
+},
+{
+"name": "m074",
+"classes": 2
+},
+{
+"name": "m076",
+"classes": 0
+},
+{
+"name": "m077",
+"classes": 2
+},
+{
+"name": "m078",
+"classes": 0
+},
+{
+"name": "m079",
+"classes": 0
+},
+{
+"name": "m080",
+"classes": 0
+},
+{
+"name": "m081",
+"classes": 2
+},
+{
+"name": "m082",
+"classes": 0
+},
+{
+"name": "m083",
+"classes": 2
+},
+{
+"name": "m084",
+"classes": 0
+},
+{
+"name": "m085",
+"classes": 0
+},
+{
+"name": "m087",
+"classes": 2
+},
+{
+"name": "m089",
+"classes": 2
+},
+{
+"name": "m090",
+"classes": 2
+},
+{
+"name": "m093",
+"classes": 2
+},
+{
+"name": "m094",
+"classes": 0
+},
+{
+"name": "m095",
+"classes": 0
+},
+{
+"name": "m096",
+"classes": 0
+},
+{
+"name": "m098",
+"classes": 2
+},
+{
+"name": "m099",
+"classes": 2
+},
+{
+"name": "m100",
+"classes": 2
+},
+{
+"name": "m102",
+"classes": 0
+},
+{
+"name": "m103",
+"classes": 2
+},
+{
+"name": "m104",
+"classes": 2
+},
+{
+"name": "m105",
+"classes": 4
+},
+{
+"name": "m106",
+"classes": 0
+},
+{
+"name": "m108",
+"classes": 2
+},
+{
+"name": "m110",
+"classes": 0
+},
+{
+"name": "m111",
+"classes": 0
+},
+{
+"name": "m112",
+"classes": 2
+},
+{
+"name": "m113",
+"classes": 2
+},
+{
+"name": "m115",
+"classes": 0
+},
+{
+"name": "m116",
+"classes": 2
+},
+{
+"name": "m117",
+"classes": 2
+},
+{
+"name": "m118",
+"classes": 0
+},
+{
+"name": "m119",
+"classes": 0
+},
+{
+"name": "m120",
+"classes": 2
+},
+{
+"name": "m121",
+"classes": 2
+},
+{
+"name": "m122",
+"classes": 2
+},
+{
+"name": "m123",
+"classes": 2
+},
+{
+"name": "m130",
+"classes": 0
+},
+{
+"name": "m135",
+"classes": 0
+},
+{
+"name": "m136",
+"classes": 0
+},
+{
+"name": "m137",
+"classes": 0
+},
+{
+"name": "m139",
+"classes": 0
+},
+{
+"name": "m140",
+"classes": 0
+},
+{
+"name": "m141",
+"classes": 0
+},
+{
+"name": "m142",
+"classes": 0
+},
+{
+"name": "m143",
+"classes": 0
+},
+{
+"name": "m144",
+"classes": 0
+},
+{
+"name": "m145",
+"classes": 0
+},
+{
+"name": "m146",
+"classes": 0
+},
+{
+"name": "m147",
+"classes": 0
+},
+{
+"name": "m148",
+"classes": 0
+},
+{
+"name": "m149",
+"classes": 0
+},
+{
+"name": "m150",
+"classes": 2
+},
+{
+"name": "m151",
+"classes": 0
+},
+{
+"name": "m154",
+"classes": 0
+},
+{
+"name": "m155",
+"classes": 2
+},
+{
+"name": "m157",
+"classes": 0
+},
+{
+"name": "m159",
+"classes": 0
+},
+{
+"name": "m160",
+"classes": 6
+},
+{
+"name": "m161",
+"classes": 0
+},
+{
+"name": "m162",
+"classes": 0
+},
+{
+"name": "m163",
+"classes": 0
+},
+{
+"name": "m164",
+"classes": 0
+},
+{
+"name": "m165",
+"classes": 2
+},
+{
+"name": "m166",
+"classes": 2
+},
+{
+"name": "m167",
+"classes": 2
+},
+{
+"name": "m168",
+"classes": 0
+},
+{
+"name": "m169",
+"classes": 2
+},
+{
+"name": "m170",
+"classes": 2
+},
+{
+"name": "m171",
+"classes": 2
+},
+{
+"name": "m172",
+"classes": 0
+},
+{
+"name": "m173",
+"classes": 0
+},
+{
+"name": "m175",
+"classes": 0
+},
+{
+"name": "m178",
+"classes": 0
+},
+{
+"name": "m179",
+"classes": 0
+},
+{
+"name": "m180",
+"classes": 0
+},
+{
+"name": "m181",
+"classes": 2
+},
+{
+"name": "m182",
+"classes": 0
+},
+{
+"name": "m183",
+"classes": 0
+},
+{
+"name": "m184",
+"classes": 0
+},
+{
+"name": "m185",
+"classes": 0
+},
+{
+"name": "m186",
+"classes": 2
+},
+{
+"name": "m188",
+"classes": 0
+},
+{
+"name": "m189",
+"classes": 2
+},
+{
+"name": "m190",
+"classes": 0
+},
+{
+"name": "m191",
+"classes": 0
+},
+{
+"name": "m192",
+"classes": 2
+},
+{
+"name": "m193",
+"classes": 0
+},
+{
+"name": "m194",
+"classes": 0
+},
+{
+"name": "m195",
+"classes": 0
+},
+{
+"name": "m196",
+"classes": 0
+},
+{
+"name": "m197",
+"classes": 2
+},
+{
+"name": "m198",
+"classes": 0
+},
+{
+"name": "m199",
+"classes": 2
+},
+{
+"name": "m200",
+"classes": 0
+},
+{
+"name": "m201",
+"classes": 0
+},
+{
+"name": "m206",
+"classes": 2
+},
+{
+"name": "m207",
+"classes": 10
+},
+{
+"name": "m208",
+"classes": 0
+},
+{
+"name": "m209",
+"classes": 0
+},
+{
+"name": "m210",
+"classes": 2
+},
+{
+"name": "m211",
+"classes": 0
+},
+{
+"name": "m212",
+"classes": 0
+},
+{
+"name": "m213",
+"classes": 0
+},
+{
+"name": "m214",
+"classes": 0
+},
+{
+"name": "m215",
+"classes": 0
+},
+{
+"name": "m216",
+"classes": 0
+},
+{
+"name": "m217",
+"classes": 0
+},
+{
+"name": "m218",
+"classes": 0
+},
+{
+"name": "m219",
+"classes": 0
+},
+{
+"name": "m220",
+"classes": 0
+},
+{
+"name": "m221",
+"classes": 0
+},
+{
+"name": "m222",
+"classes": 2
+},
+{
+"name": "m223",
+"classes": 2
+},
+{
+"name": "m224",
+"classes": 0
+},
+{
+"name": "m225",
+"classes": 2
+},
+{
+"name": "m227",
+"classes": 0
+},
+{
+"name": "m228",
+"classes": 2
+},
+{
+"name": "m229",
+"classes": 0
+},
+{
+"name": "m230",
+"classes": 2
+},
+{
+"name": "m231",
+"classes": 0
+},
+{
+"name": "m232",
+"classes": 0
+},
+{
+"name": "m233",
+"classes": 0
+},
+{
+"name": "m234",
+"classes": 0
+},
+{
+"name": "m235",
+"classes": 0
+},
+{
+"name": "m236",
+"classes": 2
+},
+{
+"name": "m238",
+"classes": 0
+},
+{
+"name": "m239",
+"classes": 0
+},
+{
+"name": "m240",
+"classes": 0
+},
+{
+"name": "m241",
+"classes": 0
+},
+{
+"name": "m242",
+"classes": 0
+},
+{
+"name": "m243",
+"classes": 0
+},
+{
+"name": "m244",
+"classes": 0
+},
+{
+"name": "m246",
+"classes": 0
+},
+{
+"name": "m247",
+"classes": 6
+},
+{
+"name": "m248",
+"classes": 0
+},
+{
+"name": "m249",
+"classes": 4
+},
+{
+"name": "m250",
+"classes": 0
+},
+{
+"name": "m251",
+"classes": 0
+},
+{
+"name": "m252",
+"classes": 2
+},
+{
+"name": "m253",
+"classes": 2
+},
+{
+"name": "m255",
+"classes": 0
+},
+{
+"name": "m256",
+"classes": 0
+},
+{
+"name": "m257",
+"classes": 0
+},
+{
+"name": "m258",
+"classes": 0
+},
+{
+"name": "m259",
+"classes": 2
+},
+{
+"name": "m260",
+"classes": 0
+},
+{
+"name": "m261",
+"classes": 0
+},
+{
+"name": "m262",
+"classes": 0
+},
+{
+"name": "m263",
+"classes": 0
+},
+{
+"name": "m266",
+"classes": 2
+},
+{
+"name": "m267",
+"classes": 0
+},
+{
+"name": "m269",
+"classes": 0
+},
+{
+"name": "m270",
+"classes": 0
+},
+{
+"name": "m271",
+"classes": 0
+},
+{
+"name": "m272",
+"classes": 0
+},
+{
+"name": "m273",
+"classes": 0
+},
+{
+"name": "m275",
+"classes": 0
+},
+{
+"name": "m276",
+"classes": 2
+},
+{
+"name": "m277",
+"classes": 2
+},
+{
+"name": "m278",
+"classes": 0
+},
+{
+"name": "m279",
+"classes": 2
+},
+{
+"name": "m280",
+"classes": 0
+},
+{
+"name": "m281",
+"classes": 0
+},
+{
+"name": "m282",
+"classes": 0
+},
+{
+"name": "m284",
+"classes": 0
+},
+{
+"name": "m285",
+"classes": 0
+},
+{
+"name": "m286",
+"classes": 6
+},
+{
+"name": "m287",
+"classes": 0
+},
+{
+"name": "m288",
+"classes": 6
+},
+{
+"name": "m289",
+"classes": 0
+},
+{
+"name": "m290",
+"classes": 0
+},
+{
+"name": "m291",
+"classes": 2
+},
+{
+"name": "m293",
+"classes": 0
+},
+{
+"name": "m294",
+"classes": 4
+},
+{
+"name": "m296",
+"classes": 2
+},
+{
+"name": "m297",
+"classes": 0
+},
+{
+"name": "m299",
+"classes": 2
+},
+{
+"name": "m300",
+"classes": 0
+},
+{
+"name": "m302",
+"classes": 0
+},
+{
+"name": "m303",
+"classes": 0
+},
+{
+"name": "m304",
+"classes": 0
+},
+{
+"name": "m305",
+"classes": 0
+},
+{
+"name": "m306",
+"classes": 0
+},
+{
+"name": "m307",
+"classes": 0
+},
+{
+"name": "m310",
+"classes": 0
+},
+{
+"name": "m312",
+"classes": 0
+},
+{
+"name": "m316",
+"classes": 2
+},
+{
+"name": "m318",
+"classes": 0
+},
+{
+"name": "m319",
+"classes": 0
+},
+{
+"name": "m320",
+"classes": 0
+},
+{
+"name": "m322",
+"classes": 0
+},
+{
+"name": "m326",
+"classes": 2
+},
+{
+"name": "m335",
+"classes": 0
+},
+{
+"name": "m336",
+"classes": 0
+},
+{
+"name": "m337",
+"classes": 0
+},
+{
+"name": "m338",
+"classes": 0
+},
+{
+"name": "m339",
+"classes": 0
+},
+{
+"name": "m340",
+"classes": 2
+},
+{
+"name": "m342",
+"classes": 2
+},
+{
+"name": "m343",
+"classes": 0
+},
+{
+"name": "m345",
+"classes": 0
+},
+{
+"name": "m346",
+"classes": 0
+},
+{
+"name": "m349",
+"classes": 0
+},
+{
+"name": "m350",
+"classes": 0
+},
+{
+"name": "m351",
+"classes": 2
+},
+{
+"name": "m352",
+"classes": 0
+},
+{
+"name": "m356",
+"classes": 0
+},
+{
+"name": "m358",
+"classes": 4
+},
+{
+"name": "m360",
+"classes": 0
+},
+{
+"name": "m361",
+"classes": 0
+},
+{
+"name": "m363",
+"classes": 0
+},
+{
+"name": "m364",
+"classes": 0
+},
+{
+"name": "m368",
+"classes": 4
+},
+{
+"name": "m369",
+"classes": 4
+},
+{
+"name": "m370",
+"classes": 0
+},
+{
+"name": "m371",
+"classes": 4
+},
+{
+"name": "m372",
+"classes": 0
+},
+{
+"name": "m373",
+"classes": 12
+},
+{
+"name": "m374",
+"classes": 0
+},
+{
+"name": "m376",
+"classes": 0
+},
+{
+"name": "m378",
+"classes": 0
+},
+{
+"name": "m385",
+"classes": 0
+},
+{
+"name": "m389",
+"classes": 2
+},
+{
+"name": "m390",
+"classes": 10
+},
+{
+"name": "m392",
+"classes": 0
+},
+{
+"name": "m393",
+"classes": 0
+},
+{
+"name": "m395",
+"classes": 0
+},
+{
+"name": "m397",
+"classes": 0
+},
+{
+"name": "m400",
+"classes": 0
+},
+{
+"name": "m401",
+"classes": 0
+},
+{
+"name": "m402",
+"classes": 0
+},
+{
+"name": "m403",
+"classes": 2
+},
+{
+"name": "m410",
+"classes": 0
+},
+{
+"name": "s000",
+"classes": 2
+},
+{
+"name": "s001",
+"classes": 4
+},
+{
+"name": "s002",
+"classes": 0
+},
+{
+"name": "s003",
+"classes": 0
+},
+{
+"name": "s004",
+"classes": 0
+},
+{
+"name": "s005",
+"classes": 0
+},
+{
+"name": "s006",
+"classes": 2
+},
+{
+"name": "s007",
+"classes": 4
+},
+{
+"name": "s008",
+"classes": 0
+},
+{
+"name": "s009",
+"classes": 0
+},
+{
+"name": "s010",
+"classes": 0
+},
+{
+"name": "s011",
+"classes": 0
+},
+{
+"name": "s012",
+"classes": 0
+},
+{
+"name": "s013",
+"classes": 0
+},
+{
+"name": "s014",
+"classes": 0
+},
+{
+"name": "s015",
+"classes": 0
+},
+{
+"name": "s016",
+"classes": 0
+},
+{
+"name": "s017",
+"classes": 0
+},
+{
+"name": "s018",
+"classes": 2
+},
+{
+"name": "s019",
+"classes": 2
+},
+{
+"name": "s020",
+"classes": 0
+},
+{
+"name": "s021",
+"classes": 0
+},
+{
+"name": "s022",
+"classes": 2
+},
+{
+"name": "s023",
+"classes": 2
+},
+{
+"name": "s024",
+"classes": 0
+},
+{
+"name": "s025",
+"classes": 2
+},
+{
+"name": "s026",
+"classes": 0
+},
+{
+"name": "s027",
+"classes": 0
+},
+{
+"name": "s028",
+"classes": 0
+},
+{
+"name": "s029",
+"classes": 0
+},
+{
+"name": "s030",
+"classes": 2
+},
+{
+"name": "s031",
+"classes": 2
+},
+{
+"name": "s032",
+"classes": 0
+},
+{
+"name": "s033",
+"classes": 0
+},
+{
+"name": "s034",
+"classes": 0
+},
+{
+"name": "s035",
+"classes": 0
+},
+{
+"name": "s036",
+"classes": 0
+},
+{
+"name": "s037",
+"classes": 0
+},
+{
+"name": "s038",
+"classes": 2
+},
+{
+"name": "s039",
+"classes": 4
+},
+{
+"name": "s040",
+"classes": 0
+},
+{
+"name": "s041",
+"classes": 0
+},
+{
+"name": "s042",
+"classes": 0
+},
+{
+"name": "s043",
+"classes": 0
+},
+{
+"name": "s044",
+"classes": 0
+},
+{
+"name": "s045",
+"classes": 0
+},
+{
+"name": "s046",
+"classes": 0
+},
+{
+"name": "s047",
+"classes": 0
+},
+{
+"name": "s048",
+"classes": 4
+},
+{
+"name": "s049",
+"classes": 2
+},
+{
+"name": "s050",
+"classes": 2
+},
+{
+"name": "s051",
+"classes": 2
+},
+{
+"name": "s052",
+"classes": 2
+},
+{
+"name": "s053",
+"classes": 2
+},
+{
+"name": "s054",
+"classes": 2
+},
+{
+"name": "s055",
+"classes": 0
+},
+{
+"name": "s056",
+"classes": 0
+},
+{
+"name": "s057",
+"classes": 0
+},
+{
+"name": "s058",
+"classes": 2
+},
+{
+"name": "s059",
+"classes": 2
+},
+{
+"name": "s060",
+"classes": 2
+},
+{
+"name": "s061",
+"classes": 4
+},
+{
+"name": "s062",
+"classes": 0
+},
+{
+"name": "s063",
+"classes": 2
+},
+{
+"name": "s064",
+"classes": 0
+},
+{
+"name": "s065",
+"classes": 0
+},
+{
+"name": "s066",
+"classes": 0
+},
+{
+"name": "s067",
+"classes": 2
+},
+{
+"name": "s068",
+"classes": 2
+},
+{
+"name": "s069",
+"classes": 2
+},
+{
+"name": "s070",
+"classes": 2
+},
+{
+"name": "s071",
+"classes": 0
+},
+{
+"name": "s072",
+"classes": 0
+},
+{
+"name": "s073",
+"classes": 2
+},
+{
+"name": "s074",
+"classes": 0
+},
+{
+"name": "s075",
+"classes": 2
+},
+{
+"name": "s076",
+"classes": 0
+},
+{
+"name": "s077",
+"classes": 2
+},
+{
+"name": "s078",
+"classes": 2
+},
+{
+"name": "s079",
+"classes": 2
+},
+{
+"name": "s080",
+"classes": 4
+},
+{
+"name": "s081",
+"classes": 0
+},
+{
+"name": "s082",
+"classes": 0
+},
+{
+"name": "s083",
+"classes": 0
+},
+{
+"name": "s084",
+"classes": 0
+},
+{
+"name": "s085",
+"classes": 0
+},
+{
+"name": "s086",
+"classes": 0
+},
+{
+"name": "s087",
+"classes": 2
+},
+{
+"name": "s088",
+"classes": 2
+},
+{
+"name": "s089",
+"classes": 0
+},
+{
+"name": "s090",
+"classes": 2
+},
+{
+"name": "s091",
+"classes": 0
+},
+{
+"name": "s092",
+"classes": 0
+},
+{
+"name": "s093",
+"classes": 0
+},
+{
+"name": "s094",
+"classes": 0
+},
+{
+"name": "s095",
+"classes": 0
+},
+{
+"name": "s096",
+"classes": 2
+},
+{
+"name": "s097",
+"classes": 2
+},
+{
+"name": "s098",
+"classes": 2
+},
+{
+"name": "s099",
+"classes": 2
+},
+{
+"name": "s100",
+"classes": 0
+},
+{
+"name": "s101",
+"classes": 0
+},
+{
+"name": "s102",
+"classes": 2
+},
+{
+"name": "s103",
+"classes": 0
+},
+{
+"name": "s104",
+"classes": 2
+},
+{
+"name": "s105",
+"classes": 2
+},
+{
+"name": "s106",
+"classes": 0
+},
+{
+"name": "s107",
+"classes": 0
+},
+{
+"name": "s108",
+"classes": 0
+},
+{
+"name": "s109",
+"classes": 2
+},
+{
+"name": "s110",
+"classes": 0
+},
+{
+"name": "s111",
+"classes": 0
+},
+{
+"name": "s112",
+"classes": 0
+},
+{
+"name": "s113",
+"classes": 2
+}
+]
+}
