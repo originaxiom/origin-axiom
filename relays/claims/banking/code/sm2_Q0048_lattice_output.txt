@@ -1,0 +1,6 @@
+   the card's Gram [[2,1],[1,4]]: Q = 1 u^2 + 1 uv + 2 v^2, discriminant -7, det 7, dual of e_2: (-1/7, 2/7)
+   Gram [[2,1],[1,8]]: Q = 1 u^2 + 1 uv + 4 v^2, discriminant -15, det 15, dual of e_2: (-1/15, 2/15)
+DECISIVE: the card's Q = u^2 + uv + 4v^2 and cosets j (8/15, -1/15) match Gram [[2,1],[1,8]]: True, True; the card's Gram [[2,1],[1,4]] gives Q = u^2 + uv + 2v^2 (discriminant -7)
+DECISIVE: reduced primitive forms of discriminant -15: [(1, 1, 4), (2, 1, 2)] (h(-15) = 2); L'_15's Gram [[4,1],[1,4]] gives 2 u^2 + 1 uv + 2 v^2
+NOT COMPUTED: the CRT Weil-theta matrices and J, the SL(2, F_3) and Heisenberg operators, the E_8 group of order 156 000, the F_25 Markoff variety and the B704 Galois seam
+RESULT: the lattice data agree with Gram [[2,1],[1,8]] and not with the card's [[2,1],[1,4]]; the card is not decidable as filed

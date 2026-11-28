@@ -1,0 +1,3 @@
+DECISIVE: rows sampled 3328 (8 distinct lines x 2 values of tau x 208); ten outputs of rank 2 leave 8 relations
+NOT COMPUTED: FR-FIB's branches and the gradients of the ten outputs (main's frame code, B1825, B1691, B1667), so f(d) = 2 on the rows
+RESULT: the card's arithmetic holds; the card is not decidable as filed

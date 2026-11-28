@@ -1,0 +1,3 @@
+DECISIVE: order-30 points with the 5-part on the act's line {k(1,2)/5}: 480; every eighth of them: 60; with five slow points: 65, so the card's 16 needs 49 of the slow points among the every-eighth
+NOT COMPUTED: frame C and the second assembly (B1940's frame_mp, B1919's F_u, B1927's end, the triplet's q-series), so the rates and least diagonals at the 16 points
+RESULT: the card's counting does not come out; the card is not decidable as filed
