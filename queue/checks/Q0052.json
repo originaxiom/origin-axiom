@@ -122,8 +122,6 @@
   "phrases": []
  },
  "deciding": true,
- "waits_on": [
-  "Q0004"
- ],
+ "waits_on": [],
  "firewall": []
 }

@@ -5,7 +5,7 @@
  "commit": "32708a3c34522853649024a21cf6e3cae8485832",
  "card_path": "relays/claims/CLAIM_2026-11-28_agy_six_move_rate_depends_on_the_prime_only.md",
  "title": "on every p-tower the six-move slow rate depends on the prime only: from p^3 on it is 2 sqrt(5 + 4 cos(pi/p)), checked at mod 27, 125 and 343",
- "status": "FILED",
+ "status": "RETURNED_AT_INTAKE",
  "deciding": null,
  "heavy": false,
  "refiles": [],
@@ -15,6 +15,12 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch"
+  },
+  {
+   "at": "2026-11-28T23:40:56Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the rerun: the decisive lines are 4 with hash 167561b6c205afb7; the card says 4 with 50c295ffc1fa1f9c"
   }
  ]
 }

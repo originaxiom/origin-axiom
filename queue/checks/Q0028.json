@@ -145,7 +145,6 @@
  "deciding": true,
  "waits_on": [
   "Q0003",
-  "Q0004",
   "Q0007"
  ],
  "firewall": []
