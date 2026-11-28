@@ -1,0 +1,2 @@
+DECISIVE: reading (i) with the floor 4F: violations 2006 of 6000
+RESULT: the control fails, as it must

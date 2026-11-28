@@ -1,0 +1,15 @@
+   reading (i), generic: violations 0 of 50000
+   reading (i), null   : violations 0 of 50000
+   reading (i), real   : violations 0 of 50000
+   reading (i), rank1  : violations 0 of 50000
+   reading (i), equal  : violations 0 of 50000
+   reading (i), orth   : violations 0 of 50000
+DECISIVE: reading (i): violations 0 of 300000; closest case rho = 0.0040 against F = 0.0000 at |V33| = 0.3825
+   reading (ii), generic: violations 0 of 50000
+   reading (ii), null   : violations 5 of 50000
+   reading (ii), real   : violations 0 of 50000
+   reading (ii), rank1  : violations 76 of 50000
+   reading (ii), equal  : violations 14 of 50000
+   reading (ii), orth   : violations 0 of 50000
+DECISIVE: reading (ii): violations 95 of 300000; closest case rho = 0.0036 against F = 0.0683 at |V33| = 0.9973
+RESULT: the card's claim holds
