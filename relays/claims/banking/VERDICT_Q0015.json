@@ -1,0 +1,22 @@
+{
+ "card": "Q0015",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, in double precision and sharing nothing with the producer's, recomputes Mayer's operator by another discretisation and agrees. The operator is a Nystrom matrix on Gauss-Legendre nodes, with the terms n <= 400 summed through barycentric interpolation and the tail taken from the interpolant's Taylor terms at 0 by Hurwitz zeta values, the card using 60-digit Chebyshev collocation. At s = 1, lambda_1 - 1 = -4.4e-16 and lambda_2 = -0.3036630028987, within 5.6e-16 of the Gauss-Kuzmin-Wirsing constant, with 40 and 48 nodes agreeing to 4.4e-16. d log lambda_1 / ds at s = 1 is -2.3731382444 by a central difference, within 2.4e-8 of -pi^2/(6 log 2), inside the card's 1e-6. On s = 0.80, ..., 1.20 the signs are + + + + at 0.80 to 0.95 and - - - - at 1.05 to 1.20, as recorded, with one change; bisection puts s* = 1 to 2.2e-16, so c* = 6 pi s* = 18.8495559215. One point of form: at s = 1.00 the grid sits on the root, where lambda_1 = 1 exactly (the Gauss measure), and lambda_1 - 1 is zero to rounding; this seat gets -4.4e-16 there, the card prints +, and neither sign means anything; it changes no conclusion. The control uses the weight (x + n)^(-3s); lambda_1 - 1 stays negative on the grid with no sign change, exit 1. Scope: between grid points the crossing rests on lambda_1 decreasing in s, standard and not computed here; reading c as a weight per unit length under the geometric clock is the card's identification, and banks only the computation under it.",
+ "script": {
+  "path": "relays/claims/banking/q0015_own.py",
+  "sha256": "41be7ec837b81fe4",
+  "run_as": "python3 relays/claims/banking/q0015_own.py",
+  "control": "python3 relays/claims/banking/q0015_own.py --plant-three"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "a85f9f4fd4aae177"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

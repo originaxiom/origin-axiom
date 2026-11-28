@@ -1,0 +1,22 @@
+{
+ "card": "Q0046",
+ "card_commit": "957ed2cb78dd8481a75610ffaeeb770200cddf45",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, standard library only and sharing nothing with the producer's, recomputes the card's arithmetic from its definitions and agrees with every value. With frame C's 6Y pairs up (1, -4), down (1, 2), lep (-3, 6) and the unit rule as restated, a sector against itself only swapped, the whole-level ties for N = 2 to 420 fall at 2, 3, 4, 5, 6, 7, 9, 15 and the pointwise ties at 2 to 7 and 9. The primes with a tie at some power are 2, 3, 5, 7, as are the primes of the tie levels. The multiplets' charge differences are 1, 4, 5, 6, 9, 10 with primes 2, 3, 5, so P1 = 210, P2 = 30, P3 = 10, which disagree (R2), and the least tie-free level is 8. The rule finds (k, swapped) = (1, True) at N = 5 for lep against down, (1, False) at 6 for down against up, (6, True) at 7 for lep against up and (11, True) at 15 for up against itself, as recorded. The control makes the lepton pair (-3, 5) and the ties fall at 2 to 9, 11, 13, 15, 16, 17, as the card says they should, exit 1. Scope: this verdict banks the tie arithmetic and the three principles' disagreement. It does not bank that the four tested ties' normalised spectra agree on frame C, nor the negative control at order 30: both need frame C's coupling, which the card takes from main's frame code and does not define, so a cold seat cannot rebuild it, the gap named in this seat's verdict on Q0044. The card also says its reading was not blind (the seat's hand arithmetic had anticipated the table), and the arithmetic does not depend on it.",
+ "script": {
+  "path": "relays/claims/banking/q0046_own.py",
+  "sha256": "9783b373b4019ba4",
+  "run_as": "python3 relays/claims/banking/q0046_own.py",
+  "control": "python3 relays/claims/banking/q0046_own.py --plant-lep"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "b3e3c861be8a3d0c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

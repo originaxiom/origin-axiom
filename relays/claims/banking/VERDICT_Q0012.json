@@ -1,0 +1,22 @@
+{
+ "card": "Q0012",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, recomputes the card's decisive values and agrees with each it recomputes. C1, exactly with sympy: for m = 1 to 8, T_m preserves I = x^2 + y^2 + z^2 - 2xyz - 1 symbolically, fixes (1, 1, 1), and there its Jacobian's eigenvalues give y = ln|mu| / ln lambda_m = -2, 0, 2, integral to 1e-20. C5/C6, in exact rationals from B1788's closed form e(m2/m3) = 1/2 - (||2 q_L a|| + ||2 q_R a||)/2 on the 41 distinct slopes of B1785's census: the positive exponents are all equal on 5 lines and odd multiples of their gcd on 14, so no one unit serves all 41. Part A, on this seat's own golden chain (a periodic Fibonacci-anyon ring, H = -sum P_i, momentum zero by orbit representatives, 1 860 498 states and 62 075 representatives at N = 30) with the card's fit over N = 12 to 30: h = 0.0999 for the first excited level, the card's 1/10, and 0.5086 for the second, the card's 0.509, not 3/5, as the card itself reports. The control changes the down charges to (1, 1) and the sign in T_m's third entry; C1 fails and the counts move to 3 and 10, exit 1. Scope: the m1/m3 counts (0 of 41) are not recomputed, since that set has no closed form on the card; adding exponents to a line can only remove it from either count, so the m2/m3 result already settles 'no one unit'. C2, the six-cycle, is not defined on the card and is not recomputed. The card's verdict criteria were set after its sealed output, as it says; this verdict banks the recomputed values, not those criteria. No measured value was read: B1785's section 3 was not opened.",
+ "script": {
+  "path": "relays/claims/banking/q0012_own.py",
+  "sha256": "bf5cd69931a1b0e1",
+  "run_as": "python3 relays/claims/banking/q0012_own.py",
+  "control": "python3 relays/claims/banking/q0012_own.py --plant-charge"
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "9ab8e58a6f21c8ee"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
