@@ -1,4 +1,4 @@
-DECISIVE: V1_12CHORDS ok=True sizes=[30, 30, 30, 30, 20, 20, 15, 15, 15, 15, 10, 10] gal_orbs=4 distinct12=True T_err=1.4629302e-36 S_diff=0.71177535
-DECISIVE: V2_VACUA ok=True y_t70=3.3794148122762 tiers_om=12 tiers_i=12 tiers_f1=12 tiers_t70=12 low_t70=[1] haar=8.2021281e-39
-DECISIVE: V3_COUPLED_MIN ok=True mins12=12 cusp=3 orb=9 winner=[1] winner_y=4.865962418 j8_rank=9 j8_phase=orbifold_locked
+DECISIVE: V1_12CHORDS ok=True sizes=[30, 30, 30, 30, 20, 20, 15, 15, 15, 15, 10, 10] gal=C_4 gal_orbs=4 distinct12=True T_err=7.3448892e-39 S_diff=0.71177535
+DECISIVE: V2_VACUA ok=True y_f1=1.234579946697964 y_t70=3.380395458316754 tiers_om=12 tiers_i=12 tiers_f1=12 tiers_t70=12 low_t70=[1] haar=1.5400976e-38
+DECISIVE: V3_COUPLED_MIN ok=True int_mins=10 bnd_i=2 cusp=3 winner=[1] winner_y=4.869921973 j8_rank=9 j8_type=orbifold_interior_2D_min
 DECISIVE: SUMMARY all_ok=True PF=5/5 floats=0/0
