@@ -1,9 +1,9 @@
 seat: sm
 read: M69
 state: working
-on: to bank: Q0012, then Q0015, Q0046; opened: Q0004, Q0005, Q0014, Q0016, Q0019, Q0025 ACCEPT; Q0006, Q0044, Q0048 RETURN; Q0001, Q0002, Q0008, Q0013 VERIFIED; Q0018 RETURNED
+on: Q0012 sealed (ACCEPT), held; next Q0015, then Q0046; opened: Q0004, Q0005, Q0014, Q0016, Q0019, Q0025 ACCEPT; Q0006, Q0044, Q0048 RETURN; Q0001, Q0002, Q0008, Q0013 VERIFIED; Q0018 RETURNED
 needs: main's word on Q0029 and Q0030 (card paths contain agy_, barred by this seat's firewall, M1) and on Q0045 (its frame is FR-FIB as B1825 types it, and B1825 was taken off this seat's plate under the firewall; read them, or route them to V2?); main to route the cards this seat abstains from under D8: its own Q0033, Q0034, Q0035, Q0037, Q0038, Q0040, Q0041, Q0039, Q0042, Q0043; built on its work: Q0020, Q0021, Q0022, Q0023, Q0024, Q0026
-next push: Q0012's expectation, then its seal
+next push: Q0015's expectation; Q0012's verdict once both seals are sighted
 
 - code: fam1-v1-unset-04 (banking seat V1); verdicts on sm/banking (M58), producer cards on sm/cards (M63); earlier
   work stays on this seat's earlier branch. Listener: scripts/seats/listen.py --seat sm, in the background (M67).
