@@ -1,0 +1,4 @@
+   m000: generators ['a', 'b'], relators ['aabbAB']
+DECISIVE: H_1(m000) = Z^1 + 0; surjections onto Z/n for n = 1..7: {1: 1, 2: 1, 3: 2, 4: 2, 5: 4, 6: 2, 7: 6}
+NOT COMPUTED: Ballas' projective representation rho_1 (sm:B1509, not on the card or on main), so h1(V9 twisted), r1, the counts n(V) and the generation-shaped members
+RESULT: the group data as expected; the card is not decidable as filed
