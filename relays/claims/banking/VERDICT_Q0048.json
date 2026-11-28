@@ -1,0 +1,21 @@
+{
+ "card": "Q0048",
+ "card_commit": "52c6af180abe510762c21a647ae2401562ddb139",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card bundles statements of many kinds and cannot be decided as filed; and its own definitions contain an inconsistency. It defines L_15 by 'Gram [[2, 1], [1, 4]], Q(u, v) = u^2 + u v + 4 v^2, cosets j*(8/15, -1/15)'. With my own code: the Gram matrix [[2, 1], [1, 4]] gives Q = u^2 + uv + 2v^2, of discriminant -7 and determinant 7, with dual vectors in (1/7)Z; the card's Q = u^2 + uv + 4v^2 (discriminant -15) and its coset vector (8/15, -1/15) belong to Gram [[2, 1], [1, 8]] (determinant 15, inverse (1/15)[[8, -1], [-1, 2]]), which is also Q0025's L_15. So the Gram matrix as written is a slip, or the card means another lattice; a refiled card should say which. The rest of the lattice data hold: the reduced primitive forms of discriminant -15 are (1, 1, 4) and (2, 1, 2), h(-15) = 2, and L'_15's Gram [[4, 1], [1, 4]] gives 2u^2 + uv + 2v^2. Not recomputed: the CRT Weil-theta matrices and J, the SL(2, F_3) and Heisenberg operators, the coupled E_8 group of order 156 000 and its abelianisation, the F_25 Markoff variety, and the prime-2/3/5 Galois seam: each a computation of its own. What would make it decidable: the card split, one statement each, the Gram matrix corrected. Labels (K9): kind 'theorem' for numerical evaluations (|J| > 1e-35 and the like) is larger than the evidence.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0048_lattice.py",
+  "sha256": "dadc6000519c5878",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0048_lattice.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0048_lattice.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "09bb244547986e62"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

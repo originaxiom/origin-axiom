@@ -137,3 +137,4 @@ Q0044, Q0045, Q0048: EXPECT 500f3af2; scripts and outputs (static check passed);
 - Several cards verify banking seat V1's own cards (Q0020, Q0021, Q0022, Q0023, Q0024): D8 may bar V1 from banking them.
 Q0042: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0015: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+VERDICT_Q0044 and Q0048 (RETURN) opened after the round of 2026-11-28T22:05Z, in which both seals were in.
