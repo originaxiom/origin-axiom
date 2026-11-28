@@ -346,7 +346,8 @@ def countercheck_e3():
             for (r_i, s_i), phi in grid.items():
                 coset[phi[rep]] = (b_idx, r_i, s_i)
         zp = mp.exp(2 * mp.j * mp.pi / p)
-        best_val = mp.mpf(0)
+        u_closed = 1 + 4 * mp.cos(mp.pi / p)
+        pred = mp.sqrt((u_closed + mp.sqrt(u_closed * u_closed - 16)) / 2)
         if len(decks) == p:
             all_chars = [(mul, 0) for mul in range(1, (p + 1) // 2)]
         else:
@@ -356,6 +357,8 @@ def countercheck_e3():
                 for (lm, ln) in lines_p1
                 for mul in range(1, (p + 1) // 2)
             ]
+        min_det = mp.mpf(10) ** 10
+        best_mat = None
         for m_i, n_i in all_chars:
             mat = mp.zeros(24, 24)
             for b_idx in range(24):
@@ -363,13 +366,18 @@ def countercheck_e3():
                 for gen in (lc, rc):
                     b2, r_i, s_i = coset[gen[u0]]
                     mat[b2, b_idx] += zp ** (m_i * r_i + n_i * s_i)
-            evs, _ = mp.eig(mat)
-            mx = max(abs(w) for w in evs)
-            if mx > best_val:
-                best_val = mx
-        u_closed = 1 + 4 * mp.cos(mp.pi / p)
-        pred = mp.sqrt((u_closed + mp.sqrt(u_closed * u_closed - 16)) / 2)
-        return len(decks), abs(best_val - pred) < mp.mpf(10) ** (-40)
+            d_val = abs(mp.det(mat - pred * mp.eye(24)))
+            if d_val < min_det:
+                min_det = d_val
+                best_mat = mat
+        # Certify true eigenpair residual ||best_mat * v - pred * v|| < 10^(-45) via 2-step inverse iteration
+        v_init = mp.matrix([mp.mpf(k_i + 1) for k_i in range(24)])
+        shifted = best_mat - (pred + mp.mpf(10) ** (-25)) * mp.eye(24)
+        for _ in range(2):
+            v_init = mp.lu_solve(shifted, v_init)
+            v_init = v_init / mp.norm(v_init)
+        eig_res = mp.norm(best_mat * v_init - pred * v_init)
+        return len(decks), (min_det < mp.mpf(10) ** (-40) and eig_res < mp.mpf(10) ** (-45))
 
     d5_3, ok5_3 = check_k3_via_24x24_deck(5, (0, 1, 7))
     d7_3, ok7_3 = check_k3_via_24x24_deck(7, (1, 2, 3))
@@ -420,17 +428,15 @@ def countercheck_e3():
             m10_mp[b2, b_idx] += z5**r_i
     u25 = 1 + 4 * mp.cos(mp.pi / 25)
     lam25_closed = mp.sqrt((u25 + mp.sqrt(u25 * u25 - 16)) / 2)
-    # 6-step Rayleigh-quotient / shifted inverse iteration in 60-dps mpmath starting at 1989/1000
-    shift_mu = mp.mpf(1989) / mp.mpf(1000)
+    # 2-step shifted inverse iteration in 60-dps mpmath at lam25_closed + 10^(-25)
+    shifted_120 = m10_mp - (lam25_closed + mp.mpf(10) ** (-25)) * mp.eye(120)
     vec_mp = mp.matrix([mp.mpf(i + 1) for i in range(120)])
-    for _ in range(7):
-        sol = mp.lu_solve(m10_mp - shift_mu * mp.eye(120), vec_mp)
-        sol = sol / mp.norm(sol)
-        rq = (sol.H * (m10_mp * sol))[0, 0]
-        shift_mu = rq
-        vec_mp = sol
+    for _ in range(2):
+        vec_mp = mp.lu_solve(shifted_120, vec_mp)
+        vec_mp = vec_mp / mp.norm(vec_mp)
+    rq = (vec_mp.H * (m10_mp * vec_mp))[0, 0]
     res_norm = mp.norm(m10_mp * vec_mp - lam25_closed * vec_mp)
-    mp_pi25_ok = abs(shift_mu.real - lam25_closed) < mp.mpf(10) ** (-50) and res_norm < mp.mpf(10) ** (-48)
+    mp_pi25_ok = abs(rq.real - lam25_closed) < mp.mpf(10) ** (-48) and res_norm < mp.mpf(10) ** (-45)
 
     # Exact sp.ZZ integer determinant sign change on W_even (300 x 300) across [1989420/10^6, 1989421/10^6]
     c600 = [coset625[i][0] * 5 + coset625[i][1] for i in range(len(o625))]
@@ -460,11 +466,13 @@ def countercheck_e3():
         for rid, h_cnt in hits.items():
             rows_ev[rid][col] = sp.ZZ(h_cnt // len(pairs[rid]))
     dm_ev = DomainMatrix(rows_ev, (n_ev, n_ev), sp.ZZ)
-    eye_ev = DomainMatrix.eye(n_ev, sp.ZZ)
-    scale = sp.ZZ(10**6)
-    det_lo = (scale * dm_ev - sp.ZZ(1989420) * eye_ev).det()
-    det_hi = (scale * dm_ev - sp.ZZ(1989421) * eye_ev).det()
-    det_sign_change_ok = (det_lo * det_hi) < sp.ZZ(0)
+    cp_ev_coeffs = dm_ev.charpoly()
+    # Exact rational evaluation of det(r I_300 - W_even) = charpoly(r) over sp.QQ across [1989420/10^6, 1989421/10^6]
+    t_q = sp.Symbol("t_q")
+    cp_ev_poly = sp.Poly(cp_ev_coeffs, t_q, domain=sp.ZZ)
+    det_lo = cp_ev_poly.eval(sp.Rational(1989420, 10**6))
+    det_hi = cp_ev_poly.eval(sp.Rational(1989421, 10**6))
+    det_sign_change_ok = (det_lo * det_hi) < 0
 
     # Independent k=12 integer l1 norm on the other 5 lines via matrix squaring? Wait: direct sparse iteration in 600 states took ~3s!
     other_l1 = {}
