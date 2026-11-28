@@ -125,5 +125,9 @@
  },
  "deciding": true,
  "waits_on": [],
- "firewall": []
+ "firewall": [],
+ "heavy_result": {
+  "file": "queue/heavy/Q0036.json at 99ae74fe0",
+  "problems": []
+ }
 }

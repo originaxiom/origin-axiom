@@ -5,8 +5,8 @@
  "commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
  "card_path": "relays/claims/CLAIM_2026-11-27_count_the_image_refiled.md",
  "title": "frame A's map to the six descends through none of its five named choices; joint image dimension 5",
- "status": "FILED",
- "deciding": null,
+ "status": "OFFERED",
+ "deciding": true,
  "heavy": true,
  "refiles": [],
  "history": [
@@ -15,6 +15,18 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch"
+  },
+  {
+   "at": "2026-11-28T19:33:31Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the author's heavy rerun, queue/heavy/Q0036.json at 99ae74fe0: 47 decisive lines, hash dfca11fd69493eb2; the control exited 1; guard: none: the author's machine, by the author's choice"
+  },
+  {
+   "at": "2026-11-28T19:33:31Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json)"
   }
  ]
 }

@@ -1,0 +1,20 @@
+{
+ "id": "Q0052",
+ "seat_code": "fam1-v1-unset-01",
+ "branch": "main",
+ "commit": "99ae74fe04110f3efc8a6b5153de2f21db6b4eeb",
+ "card_path": "relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md",
+ "title": "the whole is chirally blind outside one marker: on each native bundle over omega's orbit mod 27 and 81, the six-move sum's charged sectors are alike but for an exceptional triple of modes sitting in the sector of the bundle's own charge",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-28T19:33:31Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ]
+}
