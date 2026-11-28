@@ -5,7 +5,7 @@
  "commit": "8675b26a0608001a342ed077582b47b6d47a45cb",
  "card_path": "relays/claims/CLAIM_2026-11-27_agy_c68_exact_cyclotomic_weil_unfolding_markoff_jacobian_cubic_and_p775_resultant_ptolemy_proof.md",
  "title": "Exact cyclotomic non-commutative two-counts Weil unfolding (mod-4 mirror dichotomy and all-3^k chiral index +2), universal Markoff tree Jacobian cubic, and resultant/Ptolemy proof of P-775 across metallic grounds (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T18:20:33Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 637d3787e: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T18:20:33Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
