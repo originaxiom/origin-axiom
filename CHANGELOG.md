@@ -1,5 +1,18 @@
 # Changelog
 
+## S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)
+
+- **`scripts/checks/relay_debt.py`:** a relay that delivers claim cards (it names `relays/claims/CLAIM_*.md`) is answered,
+  with no row, when the queue's branch holds a record for every card it delivers. A relay that delivers no card (a
+  status, a question to main, a review) still needs its row.
+- **`scripts/checks/harvest_debt.py`:**
+  - a seat's claim card changed past the pin is an item of its own, registered when the queue holds a record for its
+    branch and path, or a row of the seat names it; otherwise it is NEW unrowed and aged like any item;
+  - a relay on the seat's branch whose delivered cards the queue holds, on that branch, needs no RELAY_LEDGER row.
+- **On today's record:** agy-002's four card-delivery relays, unrowed, are answered by the queue.
+- **Tests** in `tests/test_queue_receipt.py`: every card held, one missing, another branch, a relay with no card, a card
+  not on the branch, a row's registration, and the live run calling both readings; each rule, taken out, fails a test.
+
 ## S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)
 
 - **`scripts/seats/listen.py --seat <name>`** also fetches the queue's branch and wakes, printing the card ids and what

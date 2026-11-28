@@ -20919,3 +20919,12 @@ waiting for that seat's check or its banking. Now each seat's own listener reads
 with the cards and what is asked of it, once each, so main is free for the frontier.
 
 0 of 19.
+
+## 2026-11-28 — The queue's record stands as the receipt (S306p)
+
+**What happened.** For every card a seat filed, main used to write two lines by hand, one in the record of what each seat
+has sent and one in the record of messages answered. The intake's own record already says that each card was found and
+filed. The automatic checks now accept that record as the receipt, so main writes by hand only what the intake cannot
+see: a seat's status, a question, a review.
+
+0 of 19.
