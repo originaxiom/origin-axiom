@@ -98,7 +98,7 @@ def reduce_to_fd(tau: mp.mpc):
     return z, (a, b, c, d), c * tau + d
 
 
-def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
+def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34, c_init=None):
     """Exact Gauss-Legendre 6th-order Richardson-extrapolated Fuchsian accessory parameter L_2(tau)."""
     ty = mp.im(tau)
     dps_ode = max(dps, 28 + int(mp.ceil(max(ty, 1 / ty))))
@@ -243,10 +243,10 @@ def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
         return (T, mp.matrix([[d00, d01], [d10, d11]])) if want_dc else T
 
     z0 = (1 + tau) / 2
-    n_a1 = 12
+    n_a1 = 10
     ga1 = build_seg_list([(z0, z0 + 1, n_a1)])
     gb1 = build_seg_list(make_b_spec(1))
-    c_val = mp.mpc(pi * pi / 12, 0)
+    c_val = mp.mpc(pi * pi / 12, 0) if c_init is None else mp.mpc(c_init)
 
     def newton_step(Ta, dTa, Tb, dTb):
         Tab = Ta * Tb
@@ -258,7 +258,7 @@ def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
         df = [dv / sc for dv, sc in zip(dtrs, scales)]
         return res, df
 
-    tol_c = mp.mpf(10) ** (-14)
+    tol_c = mp.mpf(10) ** (-13)
     for _ in range(24):
         Ta, dTa = prop(ga1, c_val, True)
         Tb, dTb = prop(gb1, c_val, True)
@@ -275,7 +275,7 @@ def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
 
     ga2 = build_seg_list([(z0, z0 + 1, 2 * n_a1)])
     gb2 = build_seg_list(make_b_spec(2))
-    tol_f = mp.mpf(10) ** (-22)
+    tol_f = mp.mpf(10) ** (-18 if dps <= 26 else -22)
     for _ in range(5):
         Ta1, dTa1 = prop(ga1, c_val, True)
         Ta2, dTa2 = prop(ga2, c_val, True)
@@ -343,19 +343,27 @@ def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
     uzs = (g[0, 0] * wzs + g[0, 1]) / (g[1, 0] * wzs + g[1, 1])
     imB = mp.im(uzs) + (lam / (2 * pi)) * (mp.log(abs(zs)) + mp.re(gloc))
     L2 = pi - (2 * pi / lam) * imB
-    return mp.re(L2)
+    return mp.re(L2), c_val
 
 
 _L2_CACHE = {}
+_C_HINTS = []
 
 
 def solve_L2_cov(tau: mp.mpc, dps: int = 34):
-    mp.mp.dps = max(dps, 36)
+    mp.mp.dps = max(dps, 34)
     z_fd, _, denom = reduce_to_fd(tau)
     z_sym = mp.mpc(abs(mp.re(z_fd)), mp.im(z_fd))
-    key = (mp.nstr(mp.re(z_sym), 20), mp.nstr(mp.im(z_sym), 20), dps)
+    key = (mp.nstr(mp.re(z_sym), 18), mp.nstr(mp.im(z_sym), 18), dps)
     if key not in _L2_CACHE:
-        _L2_CACHE[key] = solve_L2_fuchsian_raw(z_sym, dps=dps)
+        c_hint = None
+        if _C_HINTS:
+            best_z, best_c = min(_C_HINTS, key=lambda item: abs(item[0] - z_sym))
+            if abs(best_z - z_sym) < f_mp(3, 5):
+                c_hint = best_c
+        l2_v, c_v = solve_L2_fuchsian_raw(z_sym, dps=dps, c_init=c_hint)
+        _L2_CACHE[key] = l2_v
+        _C_HINTS.append((z_sym, c_v))
     return _L2_CACHE[key] - mp.log(abs(denom))
 
 
@@ -1018,7 +1026,9 @@ def run_module_v3(pairs, fibers, j12):
         x_best = f_mp(1, 2) if pref_col == "x_half" else mp.mpf(0)
 
         # Notice V(x_best + h) == V(x_best - h) by exact reflection symmetry on x in {0, 1/2},
-        # so V_xx = 2 * (V(x_best + h, y) - V(x_best, y)) / h^2 (cuts x-Hessian evals in half!)
+        # so V_xx = 2 * (V(x_best + h, y) - V(x_best, y)) / h^2.
+        # Note also L_2(x_best + h + i y) is exponentially close to L_2(x_best + i y) at y >= 2,
+        # and warm-started solve_L2_cov converges in 1-2 iterations!
         h_d = f_mp(1, 500)
         v_xp = eval_one_chord(j, x_best + h_d, y_best)
         v_yp = eval_one_chord(j, x_best, y_best + h_d)
