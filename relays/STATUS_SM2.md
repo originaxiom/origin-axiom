@@ -118,3 +118,4 @@ Q0024: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) 
 Q0026: EXPECT; script, my own census file and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0030: EXPECT 1d29c6ec; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0035: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0037: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
