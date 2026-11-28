@@ -1,0 +1,21 @@
+{
+ "card": "Q0012",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed; the part of it its definitions fix holds. With my own exact code: each metallic trace map T_m (m = 1 to 8), as the card defines it with the Chebyshev polynomials U_n, preserves I = x^2 + y^2 + z^2 - 2xyz - 1, and the eigenvalues of its Jacobian at the cone point (1, 1, 1) give y = ln|mu| / ln lambda_m = -2, 0, +2 for every m (my control, U_m and U_(m-1) swapped, breaks both). Not recomputable from the card (K4): B1788's exponents on B1785's 41 lines, which the card says are 'copied verbatim into p630_trace.py' and does not state, so the comparison that carries its effect (the exponent set not in the cone points' spectrum, under one unit per line); and part A, the golden chain's h = 1/10 from rings of 12 to 30 sites, a computation of its own. Selection (K7): the card says its verdict's criteria were chosen after the sealed output, whose own cells missed their expectations (C5 5 of 41 against at most 3, C6 14 of 41 against fewer than 10, A2 0.509 against 3/5, the sealed control printing 'the control passes: False'); criteria fixed after the run cannot fail in the sense K7 asks. What would make it decidable: the exponents stated on the card or pinned on main (K10), the criteria fixed before a fresh run, and part A on its own card. The number-theoretic import (ln lambda_m / ln lambda_n rational only within one quadratic field, then a ratio of odd integers) is cited, not derived, and a refiled card would name it as a hypothesis (K4).",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0012_cone.py",
+  "sha256": "02996dbc45024da6",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0012_cone.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0012_cone.py --control"
+ },
+ "decisive": {
+  "lines": 1,
+  "sha256": "fdcf2e044e517093"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

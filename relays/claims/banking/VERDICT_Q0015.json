@@ -1,0 +1,21 @@
+{
+ "card": "Q0015",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation, sharing no file with the card's script or the sealed module it runs, agrees with each of its checks. I discretised Mayer's operator (L_s f)(x) = sum_n (x + n)^(-2s) f(1/(x + n)) by Gauss-Legendre Nystrom collocation (not the card's Chebyshev nodes) at 60 digits, with the sum to n = 40 done directly and the tail n > 40 exactly through the interpolant's monomial coefficients and Hurwitz zeta values. lambda_1(1) = 1 to 1e-38 at 32 nodes and 5e-48 at 40; lambda_2(1) = -0.3036630028987326585974481, the Gauss-Kuzmin-Wirsing constant to 2e-30; d log lambda_1/ds at s = 1 = -2.37313822083125, equal to minus the Gauss map's Lyapunov exponent pi^2/(6 log 2) to 2e-24; and on s = 0.80, 0.85, ..., 1.20, lambda_1 - 1 falls from 0.770 to -0.343, monotone on the grid, with one sign change, its zero at s = 1. Control (K8): the weight (x + n)^(-3s) moves lambda_1(1) away from 1 and the check fails. This is what I derived before running: the Gauss measure's invariance makes lambda_1(1) = 1 exactly. Scope (K9): s* = 1 is what is computed; c* = 6 pi follows from it under the card's reading of P-633's c as a weight exp(-c l/6 pi) per thread under the geometric clock, an identification the card names and I did not check (under B1813's move clock it would differ, as the card says). The crossing between grid points rests on lambda_1 decreasing in s, which holds on the grid and follows from the weights falling in s.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0015_mayer.py",
+  "sha256": "e240c15a106f654c",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0015_mayer.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0015_mayer.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "9dc13ef514906b5c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

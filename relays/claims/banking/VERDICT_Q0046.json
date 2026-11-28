@@ -1,0 +1,21 @@
+{
+ "card": "Q0046",
+ "card_commit": "957ed2cb78dd8481a75610ffaeeb770200cddf45",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card's arithmetic, on which its effect rests, holds exactly under my own code; one of its failure conditions cannot be recomputed from the card. With the card's charge pairs (up (1, -4), down (1, 2), lep (-3, 6)) and its rule as restated (a unit k of Z/N carries one pair to another directly or swapped, a sector against itself only swapped), the tie levels for N = 2 to 420 are exactly 2, 3, 4, 5, 6, 7, 9 and 15; P1 = 210 (the primes 2, 3, 5, 7 with a tie at some power), P2 = 30 (the primes 2, 3, 5 of the multiplets' 6Y differences), P3 = 10 (the least multiple of 5 that is not a tie level): three values, so the principles disagree, as the card says and as I had worked out by hand. My control, the card's own (the lepton pair (-3, 5)), gives ties at 2 to 9, 11, 13, 15, 16 and 17, exactly as the card states. Not recomputable from the card (K4): the statement that the four tested ties agree on frame C's normalised spectra to 1e-12, which runs main's frame C as the card's folder copies it; the card itself notes that its 1e-12 bar does not separate ties from near misses (untied pairs seen at 4e-14), so as an instrument it is weak (K8). What would make it decidable: the arithmetic (the table and P1, P2, P3) filed on its own card, which would bank; the spectra check, if kept, with frame C pinned and a bar that separates ties from near misses. The card's own statement that the reading is not blind (the seat's hand arithmetic anticipated the table) is noted; the arithmetic is exhaustive, so that does not bear on its truth.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0046_ties.py",
+  "sha256": "5b6d52c3037c9314",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0046_ties.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0046_ties.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "91ce677f41b883e3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
