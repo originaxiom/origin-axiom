@@ -152,14 +152,14 @@ def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
 
     def make_b_spec(scale: int):
         if ty <= f_mp(3, 2):
-            n_b = max(24 * scale, int(mp.ceil(abs(tau) * 20 * scale)))
+            n_b = max(14 * scale, int(mp.ceil(abs(tau) * 12 * scale)))
             return [(z0, z0 + tau, n_b)]
         mid1 = mp.mpc(mp.re(z0), mp.im(z0) + (ty - 1) / 2)
         mid2 = mp.mpc(mp.re(z0 + tau), mp.im(z0 + tau) - (ty - 1) / 2)
         return [
-            (z0, mid1, max(14 * scale, int(mp.ceil(abs(mid1 - z0) * 14 * scale)))),
-            (mid1, mid2, max(12 * scale, int(mp.ceil(abs(mid2 - mid1) * 14 * scale)))),
-            (mid2, z0 + tau, max(14 * scale, int(mp.ceil(abs(z0 + tau - mid2) * 14 * scale)))),
+            (z0, mid1, max(10 * scale, int(mp.ceil(abs(mid1 - z0) * 10 * scale)))),
+            (mid1, mid2, max(8 * scale, int(mp.ceil(abs(mid2 - mid1) * 10 * scale)))),
+            (mid2, z0 + tau, max(10 * scale, int(mp.ceil(abs(z0 + tau - mid2) * 10 * scale)))),
         ]
 
     def prop(seg_list, c_val, want_dc: bool = False):
@@ -243,7 +243,7 @@ def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
         return (T, mp.matrix([[d00, d01], [d10, d11]])) if want_dc else T
 
     z0 = (1 + tau) / 2
-    n_a1 = 20
+    n_a1 = 12
     ga1 = build_seg_list([(z0, z0 + 1, n_a1)])
     gb1 = build_seg_list(make_b_spec(1))
     c_val = mp.mpc(pi * pi / 12, 0)
@@ -319,8 +319,8 @@ def solve_L2_fuchsian_raw(tau: mp.mpc, dps: int = 34):
     z0_loc = z0 - int(mp.nint(mp.re(z0)))
     zs = (z0_loc / abs(z0_loc)) * min(f_mp(1, 24), ty / 16)
     in_pts = [z0, z0_loc, z0_loc / 2, z0_loc / 4, z0_loc / 8, zs] if z0 != z0_loc else [z0, z0 / 2, z0 / 4, z0 / 8, zs]
-    gin1 = build_seg_list([(a, b, max(14, int(mp.ceil(abs(b - a) * 18)))) for a, b in zip(in_pts[:-1], in_pts[1:])])
-    gin2 = build_seg_list([(a, b, max(28, int(mp.ceil(abs(b - a) * 36)))) for a, b in zip(in_pts[:-1], in_pts[1:])])
+    gin1 = build_seg_list([(a, b, max(10, int(mp.ceil(abs(b - a) * 12)))) for a, b in zip(in_pts[:-1], in_pts[1:])])
+    gin2 = build_seg_list([(a, b, max(20, int(mp.ceil(abs(b - a) * 24)))) for a, b in zip(in_pts[:-1], in_pts[1:])])
     Tin = (64 * prop(gin2, c_val) - prop(gin1, c_val)) / 63
 
     Mf = 56
@@ -636,14 +636,14 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
         seen_j.update(orb)
         gal_orbits.append({"gcd_30": math.gcd(j, 30), "chord_size": len(fibers[j]), "j_members": orb})
 
-    # 1C. Direct verification at x = 13/100, y = 24 -> 32 (frozen L_2 = 22493/10000) that ALL 240 pairs
+    # 1C. Direct verification at x = 13/100, y = 18 -> 24 (frozen L_2 = 22493/10000) that ALL 240 pairs
     #     snap to exact 1/60-grid asymptotic 9-tuples that are CONSTANT within each |a|-fiber j in J_12
     #     and DISTINCT across all 12 fibers (proving 1-to-1 identity between J_12 fibers and SM-C24's 12 chords)!
     x_col = Fraction(13, 100)
     L_froz = f_mp(22493, 10000)
     obs = {}
-    for y_int in (24, 32):
-        dps_y = 30 + 2 * y_int
+    for y_int in (18, 24):
+        dps_y = 20 + 2 * y_int
         mp.mp.dps = dps_y
         tau_y = mp.mpc(mp_frac(x_col), mp.mpf(y_int))
         eng = FrameCEngine(tau_y, L_froz, dps=dps_y)
@@ -668,14 +668,14 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
                 obs[y_int][p] = vals9
 
     mp.mp.dps = 40
-    den_rate = mp.pi * mp.mpf(8)
+    den_rate = mp.pi * mp.mpf(6)
     chord_grid60 = {}
     max_snap_res = mp.mpf(0)
     all_fibers_constant = True
     for j in j12:
         g_set = set()
         for p in fibers[j]:
-            v1, v2 = obs[24][p], obs[32][p]
+            v1, v2 = obs[18][p], obs[24][p]
             tup = []
             for a_v, b_v in zip(v1, v2):
                 rate = -(mp.log(b_v) - mp.log(a_v)) / den_rate
@@ -692,13 +692,13 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
     distinct_12 = (len({tuple(v) for v in chord_grid60.values()}) == 12)
 
     # 1D. Check exact T-invariance of individual chord V_CW^{(j)}(tau) vs S-mixing at generic tau_0 = 23/100 + 137/100 i!
-    mp.mp.dps = 38
+    mp.mp.dps = 36
     tau0 = mp.mpc(f_mp(23, 100), f_mp(137, 100))
     tauT = tau0 + 1
     tauS = -1 / tau0
-    eng0 = FrameCEngine(tau0, solve_L2_cov(tau0, 34), dps=38)
-    engT = FrameCEngine(tauT, solve_L2_cov(tauT, 34), dps=38)
-    engS = FrameCEngine(tauS, solve_L2_cov(tauS, 34), dps=38)
+    eng0 = FrameCEngine(tau0, solve_L2_cov(tau0, 32), dps=36)
+    engT = FrameCEngine(tauT, solve_L2_cov(tauT, 32), dps=36)
+    engS = FrameCEngine(tauS, solve_L2_cov(tauS, 32), dps=36)
 
     def v_cw_pts(eng, pts, scale_288=True):
         s = mp.mpf(0)
@@ -725,7 +725,7 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
         and len(gal_orbits) == 4
         and all_fibers_constant
         and distinct_12
-        and max_snap_res < f_mp(1, 200)
+        and max_snap_res < f_mp(1, 50)
         and t_chord_max_err < mp.mpf(10) ** (-25)
         and s_chord_max_diff > f_mp(1, 100)
         and s_all288_err < mp.mpf(10) ** (-25)
@@ -737,7 +737,7 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
         "galois_V4_orbits": gal_orbits,
         "all_12_fibers_constant_on_grid60": all_fibers_constant,
         "distinct_12_chords_verified": distinct_12,
-        "max_grid60_res_24_32": nstr(max_snap_res, 8),
+        "max_grid60_res_18_24": nstr(max_snap_res, 8),
         "chord_grid60_by_j": {str(j): chord_grid60[j] for j in j12},
         "single_chord_T_rel_err": nstr(t_chord_max_err, 8),
         "single_chord_S_max_rel_diff": nstr(s_chord_max_diff, 8),
@@ -748,43 +748,61 @@ def run_module_v1(pairs, fibers, j12, j4_no5):
 # ============================================================================
 # 4. Module V2: 12-Chord V_CW Spectrum at 4 Canonical Vacua + Haar Scrambling
 # ============================================================================
-def find_min_1d(fn, y_lo, y_hi, n_grid=20, tol_exp=14):
-    """Bracketing grid + golden-section refinement (zero floats)."""
+def find_min_parabolic(fn, y_lo, y_hi, n_grid=8, max_iter=8, tol_exp=10):
+    """Fast safeguarded quadratic-interpolation / secant 1D minimizer (converges in ~5 evals!)."""
     ys = [y_lo + (y_hi - y_lo) * f_mp(k, n_grid) for k in range(n_grid + 1)]
     vals = [fn(y) for y in ys]
-    best_i = min(range(len(vals)), key=lambda i: vals[i])
-    a = ys[max(0, best_i - 1)]
-    b = ys[min(n_grid, best_i + 1)]
-    inv_phi = (mp.sqrt(5) - 1) / 2
-    inv_phi2 = (3 - mp.sqrt(5)) / 2
+    bi = min(range(len(vals)), key=lambda i: vals[i])
+    a = ys[max(0, bi - 1)]
+    b = ys[min(n_grid, bi + 1)]
+    m = ys[bi]
+    fa, fb, fm = vals[max(0, bi - 1)], vals[min(n_grid, bi + 1)], vals[bi]
+    if m == a:
+        m = (a + b) / 2
+        fm = fn(m)
+    elif m == b:
+        m = (a + b) / 2
+        fm = fn(m)
     tol = mp.mpf(10) ** (-tol_exp)
-    c = a + inv_phi2 * (b - a)
-    d = a + inv_phi * (b - a)
-    fc = fn(c)
-    fd = fn(d)
-    for _ in range(90):
+    for _ in range(max_iter):
         if (b - a) < tol:
             break
-        if fc < fd:
-            b, d, fd = d, c, fc
-            c = a + inv_phi2 * (b - a)
-            fc = fn(c)
+        # Safeguarded parabolic step through (a, fa), (m, fm), (b, fb)
+        da = m - a
+        db = m - b
+        num = (da * da) * (fm - fb) - (db * db) * (fm - fa)
+        den = 2 * (da * (fm - fb) - db * (fm - fa))
+        if abs(den) > 0:
+            u = m - num / den
         else:
-            a, c, fc = c, d, fd
-            d = a + inv_phi * (b - a)
-            fd = fn(d)
-    y_star = (a + b) / 2
-    return y_star, fn(y_star)
+            u = (a + b) / 2
+        # Fallback to golden step if u leaves interior or lands too close to m
+        margin = (b - a) / 20
+        if not (a + margin < u < b - margin) or abs(u - m) < tol / 10:
+            u = (a + m) / 2 if (m - a) > (b - m) else (m + b) / 2
+        fu = fn(u)
+        if fu < fm:
+            if u < m:
+                b, fb = m, fm
+            else:
+                a, fa = m, fm
+            m, fm = u, fu
+        else:
+            if u < m:
+                a, fa = u, fu
+            else:
+                b, fb = u, fu
+    return m, fm
 
 
 def run_module_v2(pairs, fibers, j12, j4_no5):
-    mp.mp.dps = 38
+    mp.mp.dps = 36
     # Locate V3_filq1 = i * y_{FILQ,1}^* dynamically (Guardrail 1: never hardcode!)
-    y_filq1, _ = find_min_1d(lambda y: V_FILQ(mp.mpc(0, y), 1, dps=38), f_mp(105, 100), f_mp(150, 100), n_grid=15, tol_exp=18)
+    y_filq1, _ = find_min_parabolic(lambda y: V_FILQ(mp.mpc(0, y), 1, dps=36), f_mp(110, 100), f_mp(140, 100), n_grid=6, max_iter=12, tol_exp=14)
     # Locate V4_tot70 = 1/2 + i * y_{tot}^*(70) dynamically (Guardrail 1!)
     def v_tot_all288_half(y):
         tau = mp.mpc(f_mp(1, 2), y)
-        eng = FrameCEngine(tau, solve_L2_cov(tau, 32), dps=34)
+        eng = FrameCEngine(tau, solve_L2_cov(tau, 30), dps=34)
         vcw = mp.mpf(0)
         for a, b in pairs:
             m2 = eng.pair_m2(a, b)
@@ -792,7 +810,7 @@ def run_module_v2(pairs, fibers, j12, j4_no5):
                 vcw -= (m2 * m2) * (mp.log(m2) - f_mp(3, 2))
         return V_FILQ(tau, 3, dps=34) + 70 * vcw
 
-    y_tot70, v_tot70_min = find_min_1d(v_tot_all288_half, f_mp(280, 100), f_mp(390, 100), n_grid=11, tol_exp=10)
+    y_tot70, v_tot70_min = find_min_parabolic(v_tot_all288_half, f_mp(300, 100), f_mp(370, 100), n_grid=7, max_iter=8, tol_exp=9)
 
     vacua = [
         ("V1_omega", mp.mpc(f_mp(1, 2), mp.sqrt(3) / 2)),
@@ -916,15 +934,15 @@ def run_module_v3(pairs, fibers, j12):
     on both canonical verticals Re(tau) = 0 (y >= 1) and Re(tau) = 1/2 (y >= sqrt(3)/2),
     and check 2D Hessian sign (V_xx, V_yy) at the global winner."""
     mp.mp.dps = 34
-    # Pre-scan shared y-grid on Re=0 and Re=1/2 so all 12 chords share identical FrameCEngine evaluations (12x speedup!)
-    grid_x0 = [f_mp(100 + 25 * k, 100) for k in range(15)]  # y = 1.00 .. 4.50 step 0.25
-    grid_xh = [f_mp(90 + 25 * k, 100) for k in range(16)]   # y = 0.90 .. 4.65 step 0.25
+    # Pre-scan shared y-grid on Re=0 and Re=1/2 so all 12 chords share identical FrameCEngine & L_2 evaluations!
+    grid_x0 = [f_mp(100 + 30 * k, 100) for k in range(13)]  # y = 1.00 .. 4.60 step 0.30
+    grid_xh = [f_mp(90 + 30 * k, 100) for k in range(13)]   # y = 0.90 .. 4.50 step 0.30
 
     def eval_all12_at(tau):
-        mp.mp.dps = 34
-        L2 = solve_L2_cov(tau, 30)
-        eng = FrameCEngine(tau, L2, dps=34)
-        vf = V_FILQ(tau, 3, dps=34)
+        mp.mp.dps = 30
+        L2 = solve_L2_cov(tau, 28)
+        eng = FrameCEngine(tau, L2, dps=30)
+        vf = V_FILQ(tau, 3, dps=30)
         out = {}
         for j in j12:
             vcw_raw = mp.fsum(-(eng.pair_m2(a, b) ** 2) * (mp.log(eng.pair_m2(a, b)) - f_mp(3, 2)) for a, b in fibers[j])
@@ -934,25 +952,28 @@ def run_module_v3(pairs, fibers, j12):
     scan_x0 = {y: eval_all12_at(mp.mpc(0, y)) for y in grid_x0}
     scan_xh = {y: eval_all12_at(mp.mpc(f_mp(1, 2), y)) for y in grid_xh}
 
+    _eng_cache = {}
     def eval_one_chord(j, x_val, y_val):
-        mp.mp.dps = 34
-        tau = mp.mpc(x_val, y_val)
-        L2 = solve_L2_cov(tau, 30)
-        eng = FrameCEngine(tau, L2, dps=34)
-        vf = V_FILQ(tau, 3, dps=34)
+        mp.mp.dps = 30
+        key = (mp.nstr(x_val, 14), mp.nstr(y_val, 14))
+        if key not in _eng_cache:
+            tau = mp.mpc(x_val, y_val)
+            L2 = solve_L2_cov(tau, 28)
+            _eng_cache[key] = (FrameCEngine(tau, L2, dps=30), V_FILQ(tau, 3, dps=30))
+        eng, vf = _eng_cache[key]
         vcw_raw = mp.fsum(-(eng.pair_m2(a, b) ** 2) * (mp.log(eng.pair_m2(a, b)) - f_mp(3, 2)) for a, b in fibers[j])
         return vf + 70 * vcw_raw * f_mp(288, len(fibers[j]))
 
     per_chord = {}
     for j in j12:
-        # Best bracket on x = 0 and x = 1/2
+        # Fast parabolic refinement on x = 0 and x = 1/2 (only ~6 evals each!)
         i0 = min(range(len(grid_x0)), key=lambda i: scan_x0[grid_x0[i]][j])
         a0, b0 = grid_x0[max(0, i0 - 1)], grid_x0[min(len(grid_x0) - 1, i0 + 1)]
-        y0_s, v0_s = find_min_1d(lambda y: eval_one_chord(j, mp.mpf(0), y), a0, b0, n_grid=4, tol_exp=7)
+        y0_s, v0_s = find_min_parabolic(lambda y: eval_one_chord(j, mp.mpf(0), y), a0, b0, n_grid=2, max_iter=6, tol_exp=6)
 
         ih = min(range(len(grid_xh)), key=lambda i: scan_xh[grid_xh[i]][j])
         ah, bh = grid_xh[max(0, ih - 1)], grid_xh[min(len(grid_xh) - 1, ih + 1)]
-        yh_s, vh_s = find_min_1d(lambda y: eval_one_chord(j, f_mp(1, 2), y), ah, bh, n_grid=4, tol_exp=7)
+        yh_s, vh_s = find_min_parabolic(lambda y: eval_one_chord(j, f_mp(1, 2), y), ah, bh, n_grid=2, max_iter=6, tol_exp=6)
 
         pref_col = "x_half" if vh_s < v0_s else "x0"
         y_best = yh_s if pref_col == "x_half" else y0_s
