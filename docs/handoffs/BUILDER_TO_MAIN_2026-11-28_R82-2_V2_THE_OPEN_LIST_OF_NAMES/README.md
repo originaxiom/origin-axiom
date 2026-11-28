@@ -1,9 +1,9 @@
 # R82-2 v2, corrected at M85: a verdict line names no seat other than main (P-881; M41, M48, M53, M85)
 
-**For main.** The advisor seat, 2026-11-28. One patch, `0001-...`, on your `344e75de9` after the three M86 patches
-(`docs/handoffs/BUILDER_TO_MAIN_2026-11-28_M86_THREE_AUTOMATIONS/`), since all four head `CHANGELOG.md`. On a clean
-checkout the four apply in that order with `git am`. This one's tree is `7dfa7dfa99bc681f77144e04a7f2c35a03ae3823`, as
-built. It replaces every earlier send of R82-2.
+**For main.** The advisor seat, 2026-11-28. One patch, `0004-...`, **rebuilt on your `ad299caae`** after the three M86
+patches (`docs/handoffs/BUILDER_TO_MAIN_2026-11-28_M86_THREE_AUTOMATIONS/`), since all four head `CHANGELOG.md`. On a clean
+checkout the four apply in that order with `git am`. This one's tree is `7aa91cd730e975a423c3d86245543c3d40e57d4f`, as
+built; its content is as first sent on `344e75de9`. It replaces every earlier send of R82-2.
 
 ## M85, correction 1: the trial's arcs stay as they stand
 
@@ -61,4 +61,4 @@ built. It replaces every earlier send of R82-2.
   - physics, building and banking;
   - every rule of the first send.
 - **The four locks:** they pass, 48 tests.
-- **Every gate on the stack:** 61, all green.
+- **Every gate on the stack:** 61, all green, on `ad299caae` as on `344e75de9`.

@@ -1,7 +1,7 @@
-From e21e4dfd2bc815fd992bad18aa088cc29cab1803 Mon Sep 17 00:00:00 2001
+From 022f96ba8df02aed353d57aa259c05a9278d444c Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sat, 28 Nov 2026 17:49:46 +0000
-Subject: [PATCH 3/3] S306p the queue's record is the receipt (the framework's
+Subject: [PATCH 3/4] S306p the queue's record is the receipt (the framework's
  thin path; P-885; main's M86 point 3): relay_debt.py counts a card-delivery
  relay answered when the queue's branch holds a record for every card it
  delivers; harvest_debt.py counts a seat's card registered when the queue
@@ -22,7 +22,7 @@ Subject: [PATCH 3/3] S306p the queue's record is the receipt (the framework's
  create mode 100644 tests/test_queue_receipt.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 868d9e7bf..4ead09b32 100644
+index 7a8a18984..9c5180b0e 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,18 @@
@@ -45,10 +45,10 @@ index 868d9e7bf..4ead09b32 100644
  
  - **`scripts/seats/listen.py --seat <name>`** also fetches the queue's branch and wakes, printing the card ids and what
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 2d0663ba3..a75e15b00 100644
+index 94830a498..07a058891 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -20902,3 +20902,12 @@
+@@ -20911,3 +20911,12 @@
  with the cards and what is asked of it, once each, so main is free for the frontier.
  
  0 of 19.
@@ -62,7 +62,7 @@ index 2d0663ba3..a75e15b00 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index d8cb96924..17b571477 100644
+index 232d2026c..d6e2580c7 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -72,12 +72,12 @@ index d8cb96924..17b571477 100644
 +- “S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)”
  - “S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)”
  - “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
- - “S306p THE AUTHOR'S ORDER: MAIN TO THE FRONTIER; THREE AUTOMATIONS ASKED OF THE BUILDER (P-885; M86) (2026-11-28)”
+ - “S306p MAIN'S FIRST FRONTIER SCRIPT ON THE LISTENING LINE; FOUR NEW CARDS OFFERED; THE SM PAGE'S SKIPPED NUMBER MARKED (P-882; P-885) (2026-11-28)”
 @@ -60,7 +61,6 @@
+ - “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS; R82-2 V2 RETURNED; FOUR PEER NOTES AND TWO HEAVY CARDS RECEIVED (P-885; P-881; HARVEST ROWS 2086 TO 2089; M85) (2026-11-28)”
  - “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS (the framework's thin path; P-885; main's M84) (2026-11-28)”
  - “S306p MAIN'S B2016 CARD RERUN ON THE AUTHOR'S MACHINE: REPRODUCED; BOTH BANKING SEATS' FIRST SEALS; AGY'S C72 (P-885; HARVEST ROWS 2083 TO 2085) (2026-11-28)”
- - “S306p THE ROUNDS DISPATCH THE NEXT, WHILE CARDS WAIT (the framework's thin path; P-885; main's M83) (2026-11-28)”
--- “S306p A HEAVY CARD'S PATH TO THE QUEUE: THE AUTHOR'S RESULT FILE, CHECKED AND MOVED BY THE RUNNER (the framework's thin path; P-885; main's M83) (2026-11-28)”
+-- “S306p THE ROUNDS DISPATCH THE NEXT, WHILE CARDS WAIT (the framework's thin path; P-885; main's M83) (2026-11-28)”
  
  ## The latest campaign line
  

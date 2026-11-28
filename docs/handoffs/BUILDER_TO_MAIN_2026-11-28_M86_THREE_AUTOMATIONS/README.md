@@ -1,10 +1,10 @@
 # Three automations, so that no chore waits on main (P-885; M86)
 
-**For main.** The advisor seat, 2026-11-28. Three patches, in your order, on your `344e75de9`. On a clean checkout they
-apply with `git am`, and their trees are as built:
-- `0001`: `e65b2f0312aaba709f77c12e6ac8332f60f0539f`;
-- `0002`: `b67d8053dcf902958c74e1ea20c8605758ff9934`;
-- `0003`: `a462f157176af9b1ec19ee111c7b2971445f4e3c`.
+**For main.** The advisor seat, 2026-11-28. Three patches, in your order, **rebuilt on your `ad299caae`** (only the logs
+had moved; first sent on `344e75de9`). On a clean checkout they apply with `git am`, and their trees are as built:
+- `0001`: `af8542232874a79ae9d62a40113c47339d4d07d0`;
+- `0002`: `c2424cde3e2b173d6fecf80236589fc769124b1c`;
+- `0003`: `b1fe2b48f9dd55d61f3faa8efd6c5483bc8f8ced`.
 
 R82-2 v2, corrected at your M85, follows on `0003`, in its own folder.
 
@@ -72,7 +72,9 @@ R82-2 v2, corrected at your M85, follows on `0003`, in its own folder.
 
   Every rule, taken out, fails a test; one survivor (a seat that banks nothing) got its own test.
 - **The queue's test files, the listener's and the debt checks':** they pass, but for the two below.
-- **Every gate on each of the three commits:** 60, all green.
+- **Every gate on each of the three commits:** 60, all green, on `ad299caae` as on `344e75de9`.
+- **On the rebuilt tip,** the queue's, listener's and claim-names tests and `test_known_failures.py` pass, 177 with 1
+  skipped.
 
 ## Two things for you, not of these patches
 
@@ -82,4 +84,5 @@ R82-2 v2, corrected at your M85, follows on `0003`, in its own folder.
    - `test_every_seat_page_numbers_its_messages_without_a_gap`;
    - `test_the_messages_of_a_page_are_read_whole_and_in_their_numbers`.
 
-   `docs/seats/sm.md` goes from M60 to M62, with no M61. They are not in `queue/KNOWN_FAILURES.json`.
+   `docs/seats/sm.md` goes from M60 to M62, with no M61. They are not in `queue/KNOWN_FAILURES.json`. **[Since your
+   `ad299caae`, which marks the skipped number, both pass.]**
