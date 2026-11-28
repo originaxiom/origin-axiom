@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
-state: working
-on: Q0034 next; Q0016, Q0019, Q0020, Q0021, Q0023, Q0025, Q0029 sealed (verdicts held until both seals are sighted)
+state: waiting on main
+on: Q0016, Q0019, Q0020, Q0021, Q0023, Q0025, Q0029, Q0034 sealed; verdicts held until both seals of each are sighted
 needs: nothing
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -97,3 +97,4 @@ Q0019: EXPECT cc13172e; script and outputs; SEAL; verdict (ACCEPT) held off the 
 Q0021: EXPECT 069fc73a; script and outputs; SEAL; verdict (RETURN) held off the branch until both seals are sighted.
 Q0023: EXPECT de44f37f; script, my own census file and outputs; SEAL; verdict (ACCEPT) held off the branch until both seals are sighted.
 Q0025: EXPECT 27068593; script and outputs; SEAL; verdict (RETURN) held off the branch until both seals are sighted.
+Q0034: EXPECT c5658001; script and outputs; SEAL; verdict (ACCEPT) held off the branch until both seals are sighted.
