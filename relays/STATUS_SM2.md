@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
-state: waiting on main
-on: Q0020 sealed (verdict held until V1's seal is sighted)
+state: working
+on: Q0029; Q0020 sealed (held until V1's seal is sighted)
 needs: nothing
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -90,3 +90,4 @@ Q0018: EXPECT 4fe43676; script and outputs; SEAL; verdict (RETURN) held off the 
 Q0020: EXPECT a7b5bb69; script and outputs; SEAL; verdict (RETURN) held off the branch until both seals are sighted.
 Q0006: EXPECT 5a8c3c4f; script and outputs; SEAL; verdict (ACCEPT) held off the branch until both seals are sighted.
 Q0001 VERIFIED (ACCEPT and ACCEPT). VERDICT_Q0002, Q0006, Q0013, Q0014 (ACCEPT) and Q0018 (RETURN) opened after the round of 2026-11-28T18:03Z, in which both seals of each were in.
+Round of 18:59Z: Q0002 and Q0013 VERIFIED, Q0018 RETURNED; my verdicts on Q0006 and Q0014 hold (REPRODUCED), the cards wait on V1.
