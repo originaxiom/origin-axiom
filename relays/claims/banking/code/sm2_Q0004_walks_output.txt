@@ -1,0 +1,9 @@
+DECISIVE: [W+, W-] = 0 and C W+ C^-1 = W+ on 24 orbits (mod 27, 81, 243; every orbit mod 7; the cusp's leaf mod 27): failures 0 []
+   the cusp's leaf mod 27: 243 readings, orbits of sizes [1, 6, 8, 12, 72, 72, 72]
+DECISIVE: the cusp's leaf mod 27 has 3 orbits of 72 readings: True; (3,3,3) and (3,3,15) among them: True, True
+DECISIVE: orbit of (3,3,15) mod 27: C's fixed points 0; charged roots 24, paired 24, unpaired 0
+   for comparison, the orbit of (3,3,3) mod 27: C's fixed points 3; charged roots 23, paired 23
+   orbit sizes mod 3^3..3^7: [72, 648, 5832, 52488, 472392]
+DECISIVE: fixed points on the orbit of (3,3,3) of 57 freely reduced words (lengths 1 to 8) unchanged from mod 27 to mod 729, and of 9 of them to mod 2187: True; the counts: [0, 3]
+NOT COMPUTED: the card's 'sector law' (named in its scope, not stated in its definitions); mod 6561
+RESULT: the card's headline holds

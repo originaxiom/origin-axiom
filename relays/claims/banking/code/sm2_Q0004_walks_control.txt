@@ -1,0 +1,2 @@
+DECISIVE: [W+, W-] = 0 and C W+ C^-1 = W+ on 24 orbits (mod 27, 81, 243; every orbit mod 7; the cusp's leaf mod 27): failures 21 [('orbit of (3,3,3) mod 27', 72), ('orbit of (3,3,3) mod 81', 648), ('orbit of (3,3,3) mod 243', 5832)]
+RESULT: the control fails, as it must
