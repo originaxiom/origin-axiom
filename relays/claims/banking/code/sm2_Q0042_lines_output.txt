@@ -1,0 +1,4 @@
+   lines of order <= 12: 266; K: 5 lines
+DECISIVE: K one <T, -I>-cusp: True; its unit closure: 10 lines (equal to K: False), so no unit-invariant rule selects exactly K: True
+DECISIVE: least level (either reading of 'transposed'): 10, 10; Pi selects exactly K: True
+RESULT: none of the card's failure conditions occurs
