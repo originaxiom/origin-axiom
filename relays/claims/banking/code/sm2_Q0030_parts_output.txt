@@ -1,0 +1,7 @@
+DECISIVE: wake = [3, 5, 6, 8, 10, 11]; gaps in 3..9 by the card's definition = [4, 7, 9] (the card's title says 4 and 7)
+   |O_3^k| = {3: 72, 4: 648, 5: 5832} (8 * 3^(2k-4): {3: 72, 4: 648, 5: 5832}); |Fix C| = {3: 3, 4: 3, 5: 3}; |G_k| = {3: 216, 4: 1944, 5: 52488}
+DECISIVE: d_3, d_4, d_5 = [2, 2, 3] (the card: 2, 2, 3)
+DECISIVE: dims on O_3^k (x) Weil(3^m, 1) for all nine (k, m) = (a, a + 3, a - 3), a = 8 * 3^(2k+m-5) (index +6): True; on O_27 (x) Weil(5, 1): [118, 121, 121] (index 0)
+DECISIVE: on O_27 (x) Weil(N, 1), N = 3, 5: [W+(L), W-(R)], [W+(L), W-(L^-1)], [W6H, G]: largest entry {3: '2.0e-15', 5: '1.3e-15'}
+NOT COMPUTED: d_6, d_7, |G_7| and the cubing maps (memory); the Hensel section; the moments; the curved-Moser cancellation for P-775
+RESULT: the recomputed parts hold; gaps by the card's definition are [4, 7, 9]; the card is not decidable as filed
