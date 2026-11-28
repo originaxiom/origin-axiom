@@ -5,7 +5,7 @@
  "commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
  "card_path": "relays/claims/CLAIM_2026-11-27_c11_two_doublets_refiled.md",
  "title": "the two-doublet dictionary fixes neither C11's K nor B1674's k_u + k_d; I-31 stays priced, per frame",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T21:21:26Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 93cc94b40: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T21:21:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

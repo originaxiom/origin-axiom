@@ -5,7 +5,7 @@
  "commit": "957ed2cb78dd8481a75610ffaeeb770200cddf45",
  "card_path": "relays/claims/CLAIM_2026-11-28_b1977_second_computation_in_the_queue_form.md",
  "title": "B1977's order-30 rates at 16 of its points (its five slow points and every eighth), heights 20 and 30, are reproduced exactly in double precision by a second assembly that shares with main's frame only F_u, the canonical end's table, the tr",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T21:21:26Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 93cc94b40: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T21:21:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

@@ -5,7 +5,7 @@
  "commit": "9aa044b5a5636222febe5b10016dc32ad1adb215",
  "card_path": "relays/claims/CLAIM_2026-11-28_p596_fd_rank_in_the_queue_form.md",
  "title": "f(d) = 2 on FR-FIB's 8 sampled lines: on all 3 328 rows sampled (8 lines, 2 values of τ, 208 rows each) two gradients in τ of the ten outputs are not parallel, so the ten obey 8 relations per branch (P-596, P-568's first half; the seat's ca",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T21:21:26Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 93cc94b40: fault, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T21:21:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
