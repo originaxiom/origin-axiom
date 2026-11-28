@@ -1,5 +1,21 @@
 # Changelog
 
+## S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)
+
+- **`scripts/seats/listen.py --seat <name>`** also fetches the queue's branch and wakes, printing the card ids and what
+  is asked, when, for the seat's code:
+  - a card is OFFERED to it (its last note names the code): its peer note is asked;
+  - a card reaches AT_BANKING and the seat is V1 or V2: its expectation and seal are asked; and, once the sighting log
+    holds both banking seats' seals, its verdict may now be pushed (K1);
+  - one of its own cards changes status, or is RETURNED with its reasons.
+
+  It remembers what it showed, as it does for the page. A remote with no queue's branch, or a seat the table does not
+  name, hears its page alone, as before.
+- **`queue/SEAT_CODES.json`** gains the table `seats`: each seat's code by the name of its page, as the page states it.
+- **Tests** in `tests/test_seat_listener_queue.py`: each ask once, another seat's offer not shown, a seat that banks
+  nothing not asked, the page and the queue heard together, `--peek` remembering nothing, the table matching the pages;
+  each rule, taken out, fails a test. `docs/seats/README.md`, § 4, says so.
+
 ## S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)
 
 - **`.github/workflows/intake.yml`:** the trigger `push: branches: [main]`, beside the hourly cron and the manual trigger.

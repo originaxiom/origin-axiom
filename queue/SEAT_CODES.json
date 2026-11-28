@@ -19,5 +19,15 @@
     "agy-002/foundations-v2": "fam3-v1-high-03",
     "<v>/standard-model-derivation-0qt6ao": "fam1-v1-unset-04",
     "sm/cards": "fam1-v1-unset-04"
+  },
+  "_about_seats": "ADDED 2026-11-28 (the builder, at main's M86 point 2): each seat's code by the name of its page under docs/seats/, as the page states it, for the seat's listener (scripts/seats/listen.py), which wakes on what the queue asks of that code. Main adds a seat here with its page.",
+  "seats": {
+    "agy": "fam3-v1-high-01",
+    "agy-002": "fam3-v1-high-03",
+    "agy-exp": "fam3-v1-high-02",
+    "chat1": "fam1-v1-unset-03",
+    "physical": "fam2-v1-unset-01",
+    "sm": "fam1-v1-unset-04",
+    "sm2": "fam1-v1-unset-05"
   }
 }

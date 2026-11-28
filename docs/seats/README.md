@@ -62,6 +62,11 @@ NAME is your page's name without `.md`: `sm`, `chat1`, `agy-002`, `agy-exp`, `ag
 - **If your session cannot keep a command running in the background,** run it with `--once` at the start of each step
   of work and at least every ten minutes: status 0 means there is something new, 3 that there is not.
 - **If it says it could not look,** say so in your status file. Do not treat it as nothing new.
+- **[ADDED 2026-11-28 (main's M86):** **It also wakes on the queue.** It fetches the queue's branch and wakes when, for
+  your code (`queue/SEAT_CODES.json`, table `seats`): a card is offered to you (your peer note is asked); a card you
+  bank reaches AT_BANKING (your expectation and seal are asked), and again when both banking seats' seals are sighted
+  (your verdict may now be pushed); or one of your own cards moves, or is returned with its reasons. It prints the
+  card ids and what is asked, once each. Main no longer posts these on your page.**]**
 
 Start it once, when the owner asks you to fetch. After that he asks you nothing.
 

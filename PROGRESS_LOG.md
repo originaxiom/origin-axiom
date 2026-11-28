@@ -20911,3 +20911,11 @@ for someone to start the intake by hand. Now every push to the main line starts 
 to its own line starts one, so the code a round runs stays main's own.
 
 0 of 19.
+
+## 2026-11-28 — Each seat hears what the queue asks of it (S306p)
+
+**What happened.** After each round of the intake, main used to write on each seat's page, by hand, which cards were
+waiting for that seat's check or its banking. Now each seat's own listener reads the queue directly and wakes the seat
+with the cards and what is asked of it, once each, so main is free for the frontier.
+
+0 of 19.
