@@ -5,7 +5,7 @@
  "commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
  "card_path": "relays/claims/CLAIM_2026-11-28_p633_weaves_switch_in_the_queue_form.md",
  "title": "P-633: Mayer's transfer operator has spectral radius 1 at s = 1 (to 1e-27) with one sign change of λ₁ − 1 on the grid s = 0.80, 0.85, …, 1.20, and the Gauss–Kuzmin–Wirsing constant and the Lyapunov exponent as controls; so, read as a weight",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T22:00:43Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy-002/verify at 3018b4212: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T22:00:43Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

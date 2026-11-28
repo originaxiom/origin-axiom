@@ -5,7 +5,7 @@
  "commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
  "card_path": "relays/claims/CLAIM_2026-11-27_two_fifths_class_one_bit_refiled.md",
  "title": "the line class (2/5, odd/10) is one cusp: b odd/10 is forced; α = 2/5 over 1/5 is one chosen Galois bit",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T22:00:43Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy-002/verify at 3018b4212: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T22:00:43Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
