@@ -1,0 +1,6 @@
+   H^0 = 0; H^1 closed torus 0, boundary free 3, boundary held 0
+DECISIVE: H^1 dimensions 0/3/0 (closed, free, held): True; the lines' restriction to the boundary 0: True
+DECISIVE: the family's three directions span H^1 (rank 3 mod B^1), their restriction to the boundary has rank 3; kappa(0) = -2, its Hessian at 0 [8, 0, 0, 0, 8, 0, 0, 0, 8], positive definite True
+   intertwiners P in SO(3) (signed permutations): 4; dim ker(phi* - 1) on H^1 for each: [1, 1, 1, 1]
+DECISIVE: dim H^1(m004; ad) = dim ker(phi* - 1) = [1]
+RESULT: the card's claim holds
