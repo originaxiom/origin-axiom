@@ -1,0 +1,150 @@
+{
+  "E1_global_markoff_and_spin_parity": {
+    "box_600_mixed_count": 138,
+    "box_600_pos_count": 46,
+    "f3_solutions": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "holds": true,
+    "mixed_cycle_ok": true,
+    "mod2_classes": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "parity_1plus3_ok": true,
+    "pos_identities_ok": true,
+    "prim_even_obstruction_counts": [
+      0,
+      0
+    ],
+    "sign_equivariance_ok": true,
+    "straddle_formula_ok": true,
+    "ties_only_at_root": true
+  },
+  "E2_all_k_2adic_closure": {
+    "group_orders_k3_to_k7": [
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "holds": true,
+    "level_counts_k3_to_k7": [
+      32,
+      64,
+      256,
+      512,
+      2048
+    ],
+    "max_orbits_k3_to_k7": [
+      24,
+      12,
+      24,
+      24,
+      24
+    ],
+    "mod4_obstruction_counts": [
+      0,
+      0
+    ],
+    "sqrt2_q_sqrt_minus7_factors_present": true,
+    "universal_even_group_order": 24,
+    "universal_odd_group_order": 24
+  },
+  "E3_casimir_sheets_and_chebyshev_rates": {
+    "casimir_sheet_invariant_exact": true,
+    "deck_orders_o343_o625": [
+      49,
+      25
+    ],
+    "holds": true,
+    "k3_universal_chebyshev_p3_p5_p7_ok": true,
+    "n125_top_orbits": [
+      25,
+      120
+    ],
+    "n343_top_orbits": [
+      14,
+      1176
+    ],
+    "other_5_lines_k12_max_l1": {
+      "0_1": 3680,
+      "1_1": 3680,
+      "1_2": 3680,
+      "1_3": 3680,
+      "1_4": 3680
+    },
+    "other_5_lines_strictly_below_19_10": true,
+    "other_line10_bounded": true,
+    "p5_3_poly": "x**8 - 4*x**6 + 7*x**4 - 16*x**2 + 16",
+    "p5_4_deg40_in_even_and_bracket_ok": true,
+    "p7_3_poly": "x**12 - 5*x**10 + 11*x**8 - 27*x**6 + 44*x**4 - 80*x**2 + 64"
+  },
+  "E4_analytic_mirror_and_goldman_form": {
+    "coordinate_ring_charge_swap_ok": true,
+    "coordinate_ring_comm_w6_ok": true,
+    "filtered_q1_q2_dims_d1_to_d4": [
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "goldman_poincare_pullback_ratios": {
+      "C": 1,
+      "L": 1,
+      "R": 1,
+      "sigma": 1,
+      "tau": -1
+    },
+    "holds": true
+  },
+  "all_claims_and_controls_hold": true,
+  "card": "AGY-C73",
+  "empirical_inputs_used": 0,
+  "planted_fault_controls": {
+    "caught_count": 5,
+    "caught_flags": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "total_controls": 5
+  }
+}
