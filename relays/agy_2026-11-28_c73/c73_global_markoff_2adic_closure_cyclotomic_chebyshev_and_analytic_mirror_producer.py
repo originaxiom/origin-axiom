@@ -902,6 +902,24 @@ def run_planted_fault_controls():
     }
 
 
+def _plain_json(obj):
+    if isinstance(obj, bool):
+        return obj
+    if isinstance(obj, int):
+        return obj
+    if isinstance(obj, str) or obj is None:
+        return obj
+    if isinstance(obj, sp.logic.boolalg.Boolean):
+        return bool(obj)
+    if isinstance(obj, sp.Integer):
+        return int(obj)
+    if isinstance(obj, (list, tuple)):
+        return [_plain_json(v) for v in obj]
+    if isinstance(obj, dict):
+        return {str(k): _plain_json(v) for k, v in obj.items()}
+    raise TypeError("Unsupported JSON value type: %s" % type(obj).__name__)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--json-out", type=str, default=None)
@@ -913,14 +931,14 @@ def main():
     e4 = prove_e4_analytic_mirror_and_goldman_form()
     pf = run_planted_fault_controls()
 
-    all_hold = (
+    all_hold = bool(
         e1["holds"]
         and e2["holds"]
         and e3["holds"]
         and e4["holds"]
         and pf["caught_count"] == pf["total_controls"]
     )
-    payload = {
+    payload = _plain_json({
         "card": "AGY-C73",
         "empirical_inputs_used": 0,
         "E1_global_markoff_and_spin_parity": e1,
@@ -929,7 +947,7 @@ def main():
         "E4_analytic_mirror_and_goldman_form": e4,
         "planted_fault_controls": pf,
         "all_claims_and_controls_hold": all_hold,
-    }
+    })
     if args.json_out:
         pathlib.Path(args.json_out).write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
