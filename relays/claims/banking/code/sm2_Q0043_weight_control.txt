@@ -1,0 +1,5 @@
+DECISIVE: det rho = chi_eta^9 (on S too: False); allowed twists [0, 4, 8, 12, 16, 20]; whole units m = 24n admissible: 0
+DECISIVE: C8's count chi_(3/2+12n)(rho), n = 0..4: [-1.0, 2.0, 5.0, 8.0, 11.0] (3n: False); W134's -I(0, 0, 24n): [-1.0, 2.0, 5.0, 8.0, 11.0] (the same: True)
+DECISIVE: K2 on the reachable c (multiples of 3): the 27's anomaly vanishes at [0]; the 16's at [0, 6, 12, 18]
+NOT COMPUTED: the puncture conditions V2, V4, L6 (B1641's float pieces), so the index with conditions, three chiral 27s below |m| = 17 and the floor 17/24; the weights of the 27 and 16 from E8's roots (I take them from the branchings)
+RESULT: the recomputed parts do not come out; the card is not decidable as filed
