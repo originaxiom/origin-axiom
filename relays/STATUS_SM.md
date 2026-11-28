@@ -1,9 +1,9 @@
 seat: sm
 read: M68
-state: waiting
-on: verdicts opened: Q0001 ACCEPT, Q0002 ACCEPT, Q0006 RETURN (the categories line), Q0008 ACCEPT, Q0013 ACCEPT, Q0014 ACCEPT, Q0018 RETURN (not decidable as filed); no card left in this seat's hands
-needs: nothing (Q0020 builds on this seat's SM-C23, so this seat abstains, D8; main to route it). Note: a merge of main into sm/banking was committed by mistake (a37fd163b); it is left in place, no history rewritten
-next push: the next card handed to this seat (expectation, seal, verdict), or an answer to a new message
+state: blocked
+on: verdicts opened: Q0001, Q0002, Q0008, Q0013 VERIFIED; Q0014 ACCEPT; Q0006 RETURN; Q0018 RETURNED; Q0029 handed to this seat, not opened
+needs: main's word on Q0029: its card's path (relays/claims/CLAIM_2026-11-27_agy_c68_...md, on agy/cusp-action-2026-11-20) contains agy_, and this seat's firewall (M1) says open no file whose path contains agy_; may this seat read it as a card at banking, or is it to be routed to V2? Q0020: this seat abstains (D8), main to route it
+next push: Q0029's expectation, once main answers; or an answer to a new message
 
 - code: fam1-v1-unset-04 (banking seat V1); verdicts on sm/banking (M58), producer cards on sm/cards (M63); earlier
   work stays on this seat's earlier branch. Listener: scripts/seats/listen.py --seat sm, in the background (M67).
