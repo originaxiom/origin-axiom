@@ -1,0 +1,21 @@
+{
+ "card": "Q0016",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation, from the card's definitions and sharing no file with its script or the sealed module it runs, agrees with what the card claims, with the negative in reading (i) held as NOT FOUND in the trials drawn (K9), as the card's effect words it. I built Y_f[a, b] = Tr(sigma_a H_f sigma_b M_f)/2 with the Pauli matrices, rho, r, t, s_L, |V33|, S and F exactly as defined, and drew with my own sampler and seed in six modes (generic; h nearly null; h nearly real; M nearly rank one; equal and orthogonal top right vectors), 50 000 trials each, 300 000 per reading, 2.5 times the card's. Reading (i), H_u = conj(h).sigma: no violation rho < F - 1e-9 in 300 000. Reading (ii), H_u = H_d = h.sigma: 95 violations (5 with h nearly null, 76 with nearly rank-one channels, 14 with equal top right vectors), the worst at rho = 0.0036 against F = 0.0683 with |V33| = 0.9973, beyond the card's 0.022 against 0.074 at 0.9996. The counts are my sampler's (K7): the card's 58 of 120 000 is its sampler's, and the claim that does not depend on the sampler, none in (i) and some in (ii), comes out. Control (K8): the over-strong floor 4F in reading (i) is violated on 2006 of 6000 fresh trials, so the check can fail. Scope (K9): a sampled search does not prove M3 in reading (i); it finds no counterexample in the modes drawn. The identification of reading (ii) with B1970's and B1977's all-S world, and the coupling of B1736, are premises I did not check.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0016_floor.py",
+  "sha256": "8c066e8714092594",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0016_floor.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0016_floor.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "e8fd02b37f165175"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

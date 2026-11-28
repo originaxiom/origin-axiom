@@ -98,3 +98,4 @@ Q0021: EXPECT 069fc73a; script and outputs; SEAL; verdict (RETURN) held off the 
 Q0023: EXPECT de44f37f; script, my own census file and outputs; SEAL; verdict (ACCEPT) held off the branch until both seals are sighted.
 Q0025: EXPECT 27068593; script and outputs; SEAL; verdict (RETURN) held off the branch until both seals are sighted.
 Q0034: EXPECT c5658001; script and outputs; SEAL; verdict (ACCEPT) held off the branch until both seals are sighted.
+VERDICT_Q0016 (ACCEPT), Q0019 (ACCEPT), Q0025 (RETURN) opened after the round of 2026-11-28T20:27Z, in which both seals of each were in.

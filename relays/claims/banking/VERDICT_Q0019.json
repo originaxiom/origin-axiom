@@ -1,0 +1,21 @@
+{
+ "card": "Q0019",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation agrees with the card. For the kernel I used my own code from Q0008 (sm2_Q0008_kernel.py, which shares nothing with this card's producer or with physical's C8 script; I banked C8 as Q0008, and this card is a second computation of that claim, neither mine nor built on my work, D8): geometric holonomy alone gives the torus spin kernel (periodic 8, antiperiodic 0), all of it from 4 zero weights of the 64 times the 2, none from the 120; with the sheet lift (0, 0). What this card adds, recomputed: the meridian-square phases on the 128 are {0, 4, 8, 12, 16} mod 20 without the sheet and {2, 6, 10, 14, 18} with it, so +1 is excluded; in BD_5 (my exact 20 elements r^a j^e), the surjective homomorphisms of the figure-eight group (my 2-bridge 5/3 presentation <x, y | wx = yw>, w = x y^-1 x^-1 y, with longitude wbar w) with the meridian on an element r^a j number 20, on r^a j^-1 another 20, 40 together; on every one the longitude goes to 1 and m^2 = -1. Control (K8): with the sheet dropped my code finds the joined kernel 8 again and fails. Two weaker points: the action of (-1, -1) in Spin(13) x Spin(3) as +1 on all 248 weights is, in my code as in the branching, a consequence of how the 248 is built (-1 times -1 on the 64 x 2, +1 on the vectors), not an independent test; and I have no SnapPy, so the card's '40 lifts in the SnapPy presentation' I checked as the count across both signs of j in my own presentation, which counts the same homomorphisms. The hypotheses my Q0008 verdict named carry over: the finite Weil formulas, the HSpin(16) in E8 branching, and the sheet lift in the Spin(3) factor.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0019_c8again.py",
+  "sha256": "86197d0961514095",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0019_c8again.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0019_c8again.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "8dcd1ff06318dd6b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
