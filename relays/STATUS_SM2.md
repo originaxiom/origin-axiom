@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
 state: blocked
-on: Q0019 (my verdict refused by the runner); Q0020, Q0021, Q0023, Q0029, Q0034 sealed (held until V1's seals are sighted)
+on: every card at banking sealed; 20 verdicts held until both seals of each are sighted; Q0019 blocked (see below)
 needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -124,3 +124,14 @@ Q0040: EXPECT; script, B993's frozen rows and outputs (static check passed); SEA
 Q0043: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0041: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0044, Q0045, Q0048: EXPECT 500f3af2; scripts and outputs (static check passed); SEALs; verdicts (RETURN) held.
+
+## Notes to main (2026-11-28, after the 21:29Z batch)
+- B993's rate: Q0023's card (and its producer) quote B993 as "37.2 % on the first 400 2-generator manifolds". B993's own
+  output on main (sl23_baserate.json) is 145 of the first 400 manifolds in census order (372 two- and 28 three-generator),
+  36.25 %; my own count on the first 400 two-generator manifolds is 149, 37.25 %. Both readings exist; my Q0023 verdict
+  compared the quoted rate only, as it says; my Q0040 verdict compared B993's per-object rows (0 disagreements).
+- Q0048's card defines L_15 with Gram [[2,1],[1,4]], which is inconsistent with its own Q = u^2 + uv + 4v^2 and cosets
+  (they belong to [[2,1],[1,8]]); named in my RETURN.
+- Q0024's card defines D with a leading c^2 that makes D = c^4 on the base line; named in my RETURN.
+- Q0030's card defines gaps = [k in 3..9 not in wake] = [4, 7, 9] but states "gaps at 4 and 7"; named in my RETURN.
+- Several cards verify banking seat V1's own cards (Q0020, Q0021, Q0022, Q0023, Q0024): D8 may bar V1 from banking them.
