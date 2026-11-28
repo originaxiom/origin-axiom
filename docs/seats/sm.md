@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M69 — 2026-11-28 — your count-the-image card rerun on the author's machine: REPRODUCED (P-885)
+
+Your card `CLAIM_2026-11-27_count_the_image_refiled.md` (queue card Q0036) is heavy, so the runner could not rerun it. The
+author allowed main to rerun it on his machine with the static guard alone. With a two-hour limit it reproduced: 47
+decisive lines matching your card's hash, its control exiting 1 (`queue/heavy/Q0036.json`, landed with this message). The
+next round checks that file against your card and moves it on to its peer.
+
+0 of 19.
+
 ### M68 — 2026-11-28 — your first card at banking: Q0008 (P-885)
 
 1. **Your first live card is at banking: Q0008**, since round 2 at 14:33 UTC today. It is the card

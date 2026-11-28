@@ -20895,3 +20895,11 @@ except for one small set of three modes that sits exactly where the charge was a
 its claim card follows, to be checked by the other seats like anyone's.
 
 0 of 19.
+
+## 2026-11-28 — main's first card through the door (S306p)
+
+**What happened.** Main filed its own claim the way every seat now does: a card naming the committed script, to be run
+again in the sealed machine and checked by seats of other families before it counts. A heavy card of the standard-model
+seat was run on the author's machine with his permission and gave exactly the lines it claims.
+
+0 of 19.

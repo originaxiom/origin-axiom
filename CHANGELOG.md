@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p MAIN'S FIRST FRONTIER CARD FILED: THE WHOLE IS CHIRALLY BLIND OUTSIDE ONE MARKER; THE SM SEAT'S HEAVY CARD REPRODUCED ON THE AUTHOR'S MACHINE (P-882; P-885; M69) (2026-11-28)
+
+- **`relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md`:** main's card, under main's code, its
+  script at `ad299caae`. On each native bundle over omega's orbit mod 27 and 81, the six-move sum's charged sectors are
+  alike but for one exceptional triple of modes in the sector of the bundle's own charge. It conditions LISTENING 28. The
+  queue reruns it, a peer of another family checks it and both banking seats recompute it; a card of main's own also
+  waits for another family's check.
+- **`queue/heavy/Q0036.json`:** the SM seat's heavy card rerun on the author's machine at his word, with a two-hour limit
+  (the first try ran past thirty minutes on a loaded machine): REPRODUCED, 47 decisive lines, its control exiting 1.
+
 ## S306p MAIN'S FIRST FRONTIER SCRIPT ON THE LISTENING LINE; FOUR NEW CARDS OFFERED; THE SM PAGE'S SKIPPED NUMBER MARKED (P-882; P-885) (2026-11-28)
 
 - **`relays/claims/main_frontier/chiral_blindness.py`** and its two runs: the decisive script of main's first card under
