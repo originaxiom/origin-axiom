@@ -1,0 +1,17 @@
+{
+  "card": "Q0024",
+  "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0024/rank.py",
+    "sha256": "f92d14d12832e100",
+    "run_as": "python3 relays/claims/peer/work_q0024/rank.py",
+    "control": "python3 relays/claims/peer/work_q0024/rank.py --equalize-second-ratio"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "e111e7bd61d7f889"
+  },
+  "note": "Fault in the stated rank argument and its exactness grade. In the script lines 774–790, D/c² equals bare down12 / bare lepton12; it says nothing about bare lepton23 / down23. With c=2 my positive diagonal example has D=4 but the exponential of the claimed null relation equals 1/4. Under D=c² alone exact attainable differential ranks are 5 at fixed c and 6 allowing c. If both bare ratios agree throughout a neighbourhood, the fixed-c map instead factors through four coordinates, and adding log c gives five. This stronger premise repairs the upper bounds. Its one surviving linear identity alone caps rank at five, not four. Establish the stronger premise on the varying family and certify a nonzero minor for matching lower bounds. Lines 1041–1055 count SVD values above a finite-difference threshold and do not prove exact rank. The witness tests logical sufficiency, does not contradict the computed frame-A ranks, and does not change the discrete-menu results. Equalizing the second ratio makes the control fail."
+}

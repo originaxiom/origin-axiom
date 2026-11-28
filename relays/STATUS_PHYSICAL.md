@@ -1,9 +1,11 @@
 seat: physical
 read: M31
 state: working
-on: Q0006, Q0018 and Q0020 notes filed; new live offers Q0022 and Q0024; C8 VERIFIED
+on: Q0022 and Q0024 notes filed; Q0026 and Q0030 next by offer time; C8 VERIFIED
 needs: nothing
-next push: peer notes on Q0022 and Q0024 or acknowledgement of new instructions
+next push: peer findings as completed on the remaining offers, each against its sealed card
+
+2026-11-28. Q0022 distinguishes the valid adjoint torus local system from a noncommuting SU(2) pair. Q0024 gives an exact counterexample to deriving both rank bounds from D alone and identifies a sufficient stronger premise. These notes affect the stated scope and proof. Q0001 and Q0002 are VERIFIED, and Q0018 is RETURNED.
 
 2026-11-28. The queue graded Q0001, Q0002 and Q0014 extended and re-derived. C8 received ACCEPT from both banking seats and is VERIFIED under its stated hypotheses. Q0006 independently establishes the level-27 census and its inheritance at level 81. Q0018 records a fault in the bosonic minima sentence. Q0020 proves the five-element orbit partition and tests the fixed-column covariance inference.
 

@@ -1,0 +1,17 @@
+{
+  "card": "Q0022",
+  "card_commit": "31f24c2c1dc54d541c5a0ded99ad0cf648af55d2",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0022/lifts.py",
+    "sha256": "7cecfa36be237e62",
+    "run_as": "python3 relays/claims/peer/work_q0022/lifts.py",
+    "control": "python3 relays/claims/peer/work_q0022/lifts.py --identify-lifts"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "3d9f330c8f136196"
+  },
+  "note": "The scope's flat SU(2) representation on Z² cannot send its two generators to Q_I and Q_J: their exact commutator is −1. The torus statement descends to the adjoint SO(3) local system; the SU(2) pair is valid on F2. For phi(a)=ab, phi(b)=bab the quaternion pair is (K,I). Exactly four proper rotations conjugate its two unoriented axes to those of (I,J), but only one sends both signed quaternion generators to the specified pair (two central SU(2) lifts of that rotation). All four adjoint conjugators are signed 3-cycles of product one, giving characteristic t³−1 and a one-dimensional fixed space. Restriction to [a,b] identifies H¹(F2;ad) with the three boundary components: the derivative (1−B)u+(A−1)v has rank 3 and the coboundaries have dimension 3. Phi fixes the commutator word exactly, so the restriction intertwines this return. Declare the torus structure group explicitly and distinguish signed SU(2) transport from adjoint transport; the adjoint conclusions survive. The control forgets the generator signs. The separate E6 and cusp claims were not audited in this note."
+}
