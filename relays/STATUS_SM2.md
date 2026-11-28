@@ -123,3 +123,4 @@ Q0038: EXPECT 302bad12; script and outputs (static check passed); SEAL; verdict 
 Q0040: EXPECT; script, B993's frozen rows and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0043: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0041: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0044, Q0045, Q0048: EXPECT 500f3af2; scripts and outputs (static check passed); SEALs; verdicts (RETURN) held.
