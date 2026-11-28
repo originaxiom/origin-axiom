@@ -135,3 +135,4 @@ Q0044, Q0045, Q0048: EXPECT 500f3af2; scripts and outputs (static check passed);
 - Q0024's card defines D with a leading c^2 that makes D = c^4 on the base line; named in my RETURN.
 - Q0030's card defines gaps = [k in 3..9 not in wake] = [4, 7, 9] but states "gaps at 4 and 7"; named in my RETURN.
 - Several cards verify banking seat V1's own cards (Q0020, Q0021, Q0022, Q0023, Q0024): D8 may bar V1 from banking them.
+Q0042: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
