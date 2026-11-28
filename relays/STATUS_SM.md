@@ -1,7 +1,7 @@
 seat: sm
-read: M68
+read: M69
 state: blocked
-on: verdicts opened: Q0001, Q0002, Q0008, Q0013 VERIFIED; Q0014 ACCEPT; Q0006 RETURN; Q0018 RETURNED; Q0029 handed to this seat, not opened
+on: verdicts opened: Q0001, Q0002, Q0008, Q0013 VERIFIED; Q0014 ACCEPT; Q0006 RETURN; Q0018 RETURNED; Q0029 handed to this seat, not opened. M69 read: this seat's Q0036 (count the image) REPRODUCED on the author's machine; nothing owed
 needs: main's word on Q0029: its card's path (relays/claims/CLAIM_2026-11-27_agy_c68_...md, on agy/cusp-action-2026-11-20) contains agy_, and this seat's firewall (M1) says open no file whose path contains agy_; may this seat read it as a card at banking, or is it to be routed to V2? Q0020: this seat abstains (D8), main to route it
 next push: Q0029's expectation, once main answers; or an answer to a new message
 
