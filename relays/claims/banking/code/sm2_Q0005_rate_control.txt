@@ -1,0 +1,9 @@
+   mod 27: 243 points over the common point, largest orbit 72; lambda = 5.291502622129, pi/theta = 3.0000000000, M = 4; minimal polynomial of degree 4 does not divide charpoly(W) (exact over Z)
+   mod 81: 2673 points over the common point, largest orbit 648; lambda = 5.919044004953, pi/theta = 9.0000000000, M = 10; minimal polynomial of degree 8 does not divide charpoly(W) (exact over Z)
+   mod 125: 3125 points over the common point, largest orbit 120; lambda = 5.739710089369, pi/theta = 5.0000000000, M = 6; minimal polynomial of degree 4 does not divide charpoly(W) (exact over Z)
+   mod 343: 16807 points over the common point, largest orbit 1176; lambda = 5.866472695448, pi/theta = 7.0000000000, M = 8; minimal polynomial of degree 8 does not divide charpoly(W) (exact over Z)
+   mod 625: 90625 points over the common point, largest orbit 3000; lambda = 5.989477040697, pi/theta = 25.0000000000, M = 26; minimal polynomial of degree 24 does not divide charpoly(W) (modulo 3 primes)
+DECISIVE: M an integer at all five levels: True (M = [3, 9, 5, 7, 25])
+DECISIVE: the minimal polynomial of 2 sqrt(5 + 4 cos(pi/M)) divides charpoly(W) at mod 27, 81, 125, 343, 625: False
+NOT COMPUTED: that M is the same as the four-move formula's (B2011's; not stated on the card)
+RESULT: the card's claim does not come out
