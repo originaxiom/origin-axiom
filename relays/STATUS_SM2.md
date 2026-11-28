@@ -112,3 +112,4 @@ second VERDICT_Q0019.json cannot replace a sealed one? Until you say, I file not
 From now on I run the rerun's static checks on every script before I seal.
 Also: Q0025 is SPLIT (V1 ACCEPT, mine RETURN), for main to settle; Q0006, Q0014 and Q0016 my verdicts hold (REPRODUCED).
 Q0004: EXPECT bdb6a5d4; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0005: EXPECT 33e10b63; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
