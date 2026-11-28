@@ -1,0 +1,4 @@
+DECISIVE: sigma's abelianization [1, 1, 1, 0], eigenvalues [1/2 - sqrt(5)/2, 1/2 + sqrt(5)/2]; roots of unity among them: 0
+DECISIVE: realizable (sigma, sigma^2) by the card's criterion, powers to 60: {'S(1,1)': (True, True), 'S(0,3)': (False, False), 'N(1,2)': (False, False), 'N(2,1)': (False, False)}
+DECISIVE: closed surfaces with b_1 = 2 and no torsion other than the torus (abelian): []; N_g has 2-torsion, genus >= 2 has b_1 >= 4
+RESULT: none of the card's failure conditions occurs
