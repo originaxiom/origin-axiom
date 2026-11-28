@@ -1,0 +1,1 @@
+7efc56ad765850bf86fe00e748c3b6caa4db2bfa0e2dc82feba7584108b8a973  relays/a2_twelve_chords_veff_torsor/referee/referee_a2_twelve_chords_veff_torsor.py
