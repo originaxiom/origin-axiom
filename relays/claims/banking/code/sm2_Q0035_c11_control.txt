@@ -1,0 +1,4 @@
+DECISIVE: |G_T| = 96, scalars in mu_4 (all four): True
+DECISIVE: I-31: QCD exponent 21, K_W mod 4 in [2], phases on Z exponents mod 4 {'SU3': 3, 'SU2': 0, 'grav': 0} (trivial: False), F_S cubic A = 16
+DECISIVE: uniform scalars realised by the SM group: I-31 with nu^c ['0'], without nu^c ['0']; any dictionary with nu^c ['0']
+RESULT: none of the card's failure conditions is absent: one occurs
