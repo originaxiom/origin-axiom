@@ -1,0 +1,10 @@
+1. Weil relations, [W+, W-], [W6, C3], W- = W+^dagger, S^2 = C3 C_omega^-1 at p = 3..23: worst residual 3.3e-15
+DECISIVE: q = 1 and q = 2 iso-spectral on W6 at r = 1 for p in [5, 13, 17]; split for p in [3, 7, 11, 19, 23]
+   N = 3^k, k = 1..5: tr C3 = ['-0.000000+1.732051i', '-0.000000+1.732051i', '-0.000000+1.732051i', '0.000000+1.732051i', '-0.000000+1.732051i']; (d_0, d_1, d_2) = [[1, 2, 0], [3, 4, 2], [9, 10, 8], [27, 28, 26], [81, 82, 80]]
+DECISIVE: Weil: dichotomy True; chiral index +2 with tr C3 = i sqrt(3) at k = 1..5 True; 18 closed forms agree True []
+DECISIVE: Jacobian: det(t - J) identity True, SOS form True; triples to depth 7: 65; repeated eigenvalue at [[3, 3, 3]]
+   Silver LLRR: geometric closed orbits 1; V - 4 Catalan = ['3.11e-61']; shapes (1+i, (1+i)/2, i, (1+i)/2) up to rotation True
+   Golden LR: geometric closed orbits 1; V = ['2.02988321281931'] (the figure-eight knot's 2.0298832128...)
+   Bronze: roots of fac_8 with a fixed point of T_1^3 T_2^3 found 8 of 8; distinct tr - 1 values 4: ['4.63597341891', '(27.6414228442 - 1.78366056032j)', '(27.6414228442 + 1.78366056032j)', '54.0811808926']; all on the quartic True; its real root in (54, 55): ['54.0811808926204']
+DECISIVE: Silver V = 4 Catalan with the card's shapes True; Bronze trace values on the card's quartic True
+RESULT: parts 1 to 4 hold
