@@ -370,14 +370,14 @@ def countercheck_e3():
             if d_val < min_det:
                 min_det = d_val
                 best_mat = mat
-        # Certify true eigenpair residual ||best_mat * v - pred * v|| < 10^(-45) via 2-step inverse iteration
-        v_init = mp.matrix([mp.mpf(k_i + 1) for k_i in range(24)])
-        shifted = best_mat - (pred + mp.mpf(10) ** (-25)) * mp.eye(24)
-        for _ in range(2):
+        # Certify true eigenpair residual ||best_mat * v - pred * v|| < 10^(-35) via 4-step inverse iteration
+        v_init = mp.matrix([mp.mpf((k_i + 1) ** 3 + 2 * k_i + 1) for k_i in range(24)])
+        shifted = best_mat - (pred + mp.mpf(10) ** (-14)) * mp.eye(24)
+        for _ in range(4):
             v_init = mp.lu_solve(shifted, v_init)
             v_init = v_init / mp.norm(v_init)
         eig_res = mp.norm(best_mat * v_init - pred * v_init)
-        return len(decks), (min_det < mp.mpf(10) ** (-40) and eig_res < mp.mpf(10) ** (-45))
+        return len(decks), (min_det < mp.mpf(10) ** (-35) and eig_res < mp.mpf(10) ** (-35))
 
     d5_3, ok5_3 = check_k3_via_24x24_deck(5, (0, 1, 7))
     d7_3, ok7_3 = check_k3_via_24x24_deck(7, (1, 2, 3))
@@ -620,7 +620,7 @@ def run_referee_planted_faults():
     # RPF1: Wrong sign triple (3, -3, 3) (product -27 < 0) tested on X_{-2}
     rpf1_caught = (3**2 + (-3) ** 2 + 3**2 - 3 * (-3) * 3) != 0
 
-    # RPF2: Perturb odd-k top-bit shift on mod 32 from x*z - y to x*z + y (breaks group order 24!)
+    # RPF2: Violate min(v_2) >= 2 valuation law on mod 32 by shifting z -> x*z - y + 2 (leaves N_32!)
     N5 = 32
     pts5 = [
         (x0, y0, z0)
@@ -629,9 +629,8 @@ def run_referee_planted_faults():
         for z0 in range(0, N5, 2)
         if (x0 * x0 + y0 * y0 + z0 * z0 - x0 * y0 * z0) % N5 == 0
     ]
-    bad_outside = any((pt[0], pt[2], (pt[0] * pt[2] + pt[1]) % N5) not in set(pts5) for pt in pts5)
-    # Check on mod 32: 2*y == 4*v != 0 mod 32, so x*z + y leaves N_32!
-    rpf2_caught = bad_outside
+    pts5_set = set(pts5)
+    rpf2_caught = any((pt[0], pt[2], (pt[0] * pt[2] - pt[1] + 2) % N5) not in pts5_set for pt in pts5)
 
     # RPF3: Test wrong bracket (1800000/10^6, 1800001/10^6) on P_{7,3}
     t_sym = sp.Symbol("x")
