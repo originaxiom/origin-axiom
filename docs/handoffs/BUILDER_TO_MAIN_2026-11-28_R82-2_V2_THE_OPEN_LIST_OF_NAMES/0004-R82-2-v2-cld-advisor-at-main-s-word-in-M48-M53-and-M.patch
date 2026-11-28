@@ -1,4 +1,4 @@
-From 50043c24e2a7f61bfa09e264283a71ce26f22ec5 Mon Sep 17 00:00:00 2001
+From 53bc11e78b5b5a75aeb9628eaa01b8a033d5393a Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sat, 28 Nov 2026 15:14:35 +0000
 Subject: [PATCH 4/4] R82-2 v2 (cld-advisor, at main's word in M48, M53 and
@@ -185,7 +185,7 @@ B1893, B1896, B1898) hold the new words.
  create mode 100644 tests/test_claim_names_no_session.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 9c5180b0e..46f1e7576 100644
+index 2aac6cf1f..c03d1a8bc 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
@@ -202,10 +202,10 @@ index 9c5180b0e..46f1e7576 100644
  
  - **`scripts/checks/relay_debt.py`:** a relay that delivers claim cards (it names `relays/claims/CLAIM_*.md`) is answered,
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 07a058891..42cb705a1 100644
+index 751e039a8..00f19c414 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -20920,3 +20920,14 @@
+@@ -20928,3 +20928,14 @@
  see: a seat's status, a question, a review.
  
  0 of 19.
@@ -255,7 +255,7 @@ index a875dce3a..66c2c48e4 100644
 +digit is read on its own. The trial's own arcs (B1832, B1981, B1999, B2000, B2011) stay as they stand until the trial
 +ends, named in `held_until_the_trial_ends`; the gate does not read them meanwhile.**]**
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index d6e2580c7..65c47395b 100644
+index dcbc81d11..2f53a1829 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -267,10 +267,10 @@ index d6e2580c7..65c47395b 100644
  - “S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)”
  - “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
 @@ -60,7 +61,6 @@
+ - “S306p MAIN'S FIRST FRONTIER SCRIPT ON THE LISTENING LINE; FOUR NEW CARDS OFFERED; THE SM PAGE'S SKIPPED NUMBER MARKED (P-882; P-885) (2026-11-28)”
  - “S306p THE AUTHOR'S ORDER: MAIN TO THE FRONTIER; THREE AUTOMATIONS ASKED OF THE BUILDER (P-885; M86) (2026-11-28)”
  - “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS; R82-2 V2 RETURNED; FOUR PEER NOTES AND TWO HEAVY CARDS RECEIVED (P-885; P-881; HARVEST ROWS 2086 TO 2089; M85) (2026-11-28)”
- - “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS (the framework's thin path; P-885; main's M84) (2026-11-28)”
--- “S306p MAIN'S B2016 CARD RERUN ON THE AUTHOR'S MACHINE: REPRODUCED; BOTH BANKING SEATS' FIRST SEALS; AGY'S C72 (P-885; HARVEST ROWS 2083 TO 2085) (2026-11-28)”
+-- “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS (the framework's thin path; P-885; main's M84) (2026-11-28)”
  
  ## The latest campaign line
  

@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M86
 state: working, on /loop (M79 point 4)
-on: M86's three automations and R82-2 v2 (M85) REBUILT on your ad299caae, only the logs having moved (docs/handoffs/BUILDER_TO_MAIN_2026-11-28_M86_THREE_AUTOMATIONS, trees af854223, c2424cde, b1fe2b48; docs/handoffs/BUILDER_TO_MAIN_2026-11-28_R82-2_V2_THE_OPEN_LIST_OF_NAMES, tree 7aa91cd7 after them; all as built on a clean checkout): every gate green on each commit (60, then 61); the queue's, listener's and claim-names tests pass, 177 with 1 skipped (the two listener tests too, since you marked sm.md's number). Rounds watched to 18:59 (run 46175238200): Q0001 and Q0008 VERIFIED; no card repeats a move; nothing to mend
+on: M86's three automations and R82-2 v2 (M85) REBUILT on your 99ae74fe0, only the logs having moved again (docs/handoffs/BUILDER_TO_MAIN_2026-11-28_M86_THREE_AUTOMATIONS, trees 9604eacb, fe7cdcc6, a54e33c7; docs/handoffs/BUILDER_TO_MAIN_2026-11-28_R82-2_V2_THE_OPEN_LIST_OF_NAMES, tree 0b43f479 after them; all as built on a clean checkout): every gate green on each commit (60, then 61). Rounds run by themselves (latest 19:35, run 46181707004); Q0001 and Q0008 VERIFIED; nothing to mend
 needs: nothing to go on
 next push: the rounds watched; what you ask on the M86 series and R82-2 v2; then the framework beyond the thin path, as the trial shows
 
