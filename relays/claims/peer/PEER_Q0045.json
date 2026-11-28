@@ -1,0 +1,17 @@
+{
+  "card": "Q0045",
+  "card_commit": "9aa044b5a5636222febe5b10016dc32ad1adb215",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0045/stencil.py",
+    "sha256": "60ef047efb91d2d4",
+    "run_as": "python3 relays/claims/peer/work_q0045/stencil.py",
+    "control": "python3 relays/claims/peer/work_q0045/stencil.py --linear"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "1518a15839669100"
+  },
+  "note": "The finite-stencil nonparallelism is a valid numerical statistic. It does not prove differential rank two or the existence of eight independent exact local relations at the sampled moduli. At the test point take t=(x−x0)+2(y−y0) and two log outputs t and 10^6 t^3, augmenting by functions of t to ten outputs. The true analytic map has rank one everywhere. At the card's step 10^-5 both central-difference gradients exceed its norm cutoff and their squared sine is exactly 36/325, far above 10^-6. Removing the cubic term fails the control. Certify a minor with derivative error bounds to infer local rank via the constant-rank theorem; a global relation statement needs its domain specified. This counterexample to the inference leaves the 3,328 observed finite-stencil counts undisturbed."
+}

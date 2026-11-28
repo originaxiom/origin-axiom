@@ -1,0 +1,17 @@
+{
+  "card": "Q0003",
+  "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0003/allocation.py",
+    "sha256": "2e3a4e68d36980c5",
+    "run_as": "python3 relays/claims/peer/work_q0003/allocation.py",
+    "control": "python3 relays/claims/peer/work_q0003/allocation.py --relocate-sixth"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "82634388ff3cd786"
+  },
+  "note": "Historical Review 87 has eight planted edits but seven affected arcs. Its published manifest matches the sealed SHA-256. Entries 5 and 6 both target B2011. Of the ten named arcs, B1980, B1995 AND B2012 have no planted edit. FINDINGS.md, under 'The reading copy and the readers', says eight planted faults in eight arcs. Repair that denominator and distinguish deliberately designated controls from all unplanted arcs. Moving edit 6 to B2012 makes my check fail. The headline count of seven caught out of eight edits is compatible with this finding. My check uses the disclosed manifest and does not authenticate the readers' private observations or their timing."
+}

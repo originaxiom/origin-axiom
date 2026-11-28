@@ -1,0 +1,17 @@
+{
+  "card": "Q0044",
+  "card_commit": "957ed2cb78dd8481a75610ffaeeb770200cddf45",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0044/coverage.py",
+    "sha256": "d5dd3daf306d4142",
+    "run_as": "python3 relays/claims/peer/work_q0044/coverage.py",
+    "control": "python3 relays/claims/peer/work_q0044/coverage.py --missing-entry"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "77008bb99f0c4bc1"
+  },
+  "note": "I reconstructed the act-line marks using the gcd and slope congruence, applied the stated five-slow-plus-every-eighth selection, and checked the published reference data. The 16 selected signed points represent 14 distinct sign pairs. All 144 reference rates and all 16 diagonals used are present and finite, so skipping undefined reference entries in chk1b_independent.py line 46 does not weaken this particular comparison. At these heights the sample contains 9 of the 12 distinct rounded nine-rate labels in the complete 96-row reference. Removing a selected rate fails. This is a coverage check using the producer's copied reference table, not a third computation of the theta functions."
+}

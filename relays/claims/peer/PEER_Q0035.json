@@ -1,0 +1,17 @@
+{
+  "card": "Q0035",
+  "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0035/dictionaries.py",
+    "sha256": "e0e1ac00225674da",
+    "run_as": "python3 relays/claims/peer/work_q0035/dictionaries.py",
+    "control": "python3 relays/claims/peer/work_q0035/dictionaries.py --omit-neutrino"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "5c163037e9b873f5"
+  },
+  "note": "Exact enumeration from the stated signs and weights gives four cubic-anomaly-free dictionaries out of 64. All four require k_u+k_d=0 mod 4 under the stated Dedekind condition. The three determinant residues together distinguish the zero/nonzero cubic classes on this finite menu: no single phase triple occurs with both. The all-plus assignment gives A=16 and residue 2. Omitting the singlet neutrino changes the cubic to 15 and fails. These joint restrictions use the given species and weights; they do not choose a dictionary, establish anomaly freedom beyond the stated tests, or remove the frame choice."
+}

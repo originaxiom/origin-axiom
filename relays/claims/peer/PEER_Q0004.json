@@ -1,0 +1,17 @@
+{
+  "card": "Q0004",
+  "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0004/sisters.py",
+    "sha256": "f80a45421f3f9b35",
+    "run_as": "python3 relays/claims/peer/work_q0004/sisters.py",
+    "control": "python3 relays/claims/peer/work_q0004/sisters.py --drop-edge"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "67b27f65a1ff5f73"
+  },
+  "note": "Independently enumerated all three 72-point cusp orbits over zero mod 27. Exact integer characteristic polynomials give the whole-form residual x(x²−9) on both (3,3,3) and (3,3,12), and no residual on (3,3,15). The computational certificate squares the proposed identity and uses the full and neutral polynomials; conjugate charged sectors are isospectral and monicity fixes the sign. A dropped edge fails. Universally H=sum C^j sigma C^-j commutes with C, W+=H C², W−=H C. This explains commutation and gives |W|<=3 on the charged sectors, without comparing H's eigenvalues across sectors. The fixed-point tower samples were not rechecked. Prior public exposure to summaries and findings, no producer implementation used."
+}

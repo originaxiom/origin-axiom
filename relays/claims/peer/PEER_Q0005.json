@@ -1,0 +1,17 @@
+{
+  "card": "Q0005",
+  "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0005/ordering.py",
+    "sha256": "f8fd9bc3005ccaf8",
+    "run_as": "python3 relays/claims/peer/work_q0005/ordering.py",
+    "control": "python3 relays/claims/peer/work_q0005/ordering.py --change-target"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "e6ce051c24559d32"
+  },
+  "note": "Proved exact runner-up ordering on every tied maximal orbit at 27 (3), 81 (3) and 125 (25), including ties checked previously only numerically. Each target has multiplicity two on every one. On charged sectors W=-H has norm <=3. On the neutral integer block, remove x−6 and every copy of the target polynomial. The remaining polynomial shifted by a rational cut immediately below the target has all positive coefficients. Descartes' rule and a sign change between the cut and six isolate the target polynomial's unique root above the cut. This certifies ordering as well as membership using only integer arithmetic. Changing the target polynomial fails. Levels 343 and 625 remain outside this independent certificate. Prior public exposure to summaries and findings; no producer code used."
+}

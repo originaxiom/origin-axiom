@@ -1,0 +1,17 @@
+{
+  "card": "Q0041",
+  "card_commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0041/classes.py",
+    "sha256": "beaa7ed048b8650c",
+    "run_as": "python3 relays/claims/peer/work_q0041/classes.py",
+    "control": "python3 relays/claims/peer/work_q0041/classes.py --change-shear"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "acf7ee14242892db"
+  },
+  "note": "Using the producer's archived 288-row c24_results.json as numerical input (copied byte for byte), my independent grouping gives the fivefold histogram and finds a stronger row-level fact: every one of the 48 T^6-orbits is individually monochromatic on the nine rounded 40–50 rates. Every one of the 240 labels also agrees on the preceding 30–40 window. Thus the histogram is not caused by cancellations between orbits. The changed-shear control loses the partition. This is a new analysis of existing numerical data, not an independent calculation of the underlying matrices or an asymptotic convergence proof. Q0020 supplies the separate algebraic partition and notes why fixed-column equality requires information beyond joint covariance."
+}

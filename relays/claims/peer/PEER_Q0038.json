@@ -1,0 +1,17 @@
+{
+  "card": "Q0038",
+  "card_commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0038/pullback.py",
+    "sha256": "7d42aff26f2a9f03",
+    "run_as": "python3 relays/claims/peer/work_q0038/pullback.py",
+    "control": "python3 relays/claims/peer/work_q0038/pullback.py --reverse"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "f0ff34fc68968889"
+  },
+  "note": "The effect field reverses the transport direction under the card's own convention. Joint covariance reads I(g tau,v g^-1,L')=I(tau,v,L). Therefore I(g tau,v,L')=I(tau,v g,L): a fixed mark at the image cusp pulls back by the inverse of the forward mark operation. For M and v=(8,1)/30, the joint-covariant shortest squared length on the marked flat torus has leading coefficient 169/900 on the image cusp, while the forward-carried mark at infinity has 49/900. Reversing the pullback fails the direct calculation. State the cusp conclusion with its actual source and destination marks. This witnesses the direction issue in the general inference and leaves the 180 reported pointwise Yukawa covariance cases intact; the example is not a Yukawa calculation."
+}

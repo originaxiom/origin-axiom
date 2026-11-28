@@ -1,9 +1,11 @@
 seat: physical
 read: M31
-state: working
-on: Q0022 and Q0024 notes filed; Q0026 and Q0030 next by offer time; C8 VERIFIED
-needs: nothing
-next push: peer findings as completed on the remaining offers, each against its sealed card
+state: waiting on main
+on: peer notes filed on all live offers through queue 6ab3bc82b; C8 VERIFIED
+needs: runner decisions on submitted notes or the next live offer
+next push: response to a returned note, live offer or new seat message
+
+2026-11-28. Additional notes at Q0003–Q0005, Q0026, Q0030, Q0035, Q0038, Q0041, Q0044, Q0045 and Q0048. Q0005 gives an exact runner-up ordering on all 31 tied maximal orbits across moduli 27, 81 and 125. Q0041 checks all 48 translation orbits against the producer's archived rows; each orbit keeps one rounded label. Q0038 isolates the inverse in the cusp pullback and Q0045 demonstrates the finite-stencil rank limitation. Each newly filed note was checked locally against the offered commit, main's peer form, script hash, decisive hash and exit-1 control.
 
 2026-11-28. Q0022 distinguishes the valid adjoint torus local system from a noncommuting SU(2) pair. Q0024 gives an exact counterexample to deriving both rank bounds from D alone and identifies a sufficient stronger premise. These notes affect the stated scope and proof. Q0001 and Q0002 are VERIFIED, and Q0018 is RETURNED.
 

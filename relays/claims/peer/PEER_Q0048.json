@@ -1,0 +1,17 @@
+{
+  "card": "Q0048",
+  "card_commit": "52c6af180abe510762c21a647ae2401562ddb139",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0048/frobenius.py",
+    "sha256": "0341add885dda4fe",
+    "run_as": "python3 relays/claims/peer/work_q0048/frobenius.py",
+    "control": "python3 relays/claims/peer/work_q0048/frobenius.py --pointwise"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "7fd07c0c06d25a96"
+  },
+  "note": "Direct enumeration in the alternative model F5[s]/(s²−3) checks level conservation and swap stability on every orbit of the 15,625 triples. On the cusp, the triples (orbit size, fixed by Frobenius, fixed by swap composed with Frobenius) are (1,1,1), (40,40,4), (60,0,2), (600,0,12). Thus both larger orbits are stable under Frobenius while containing no rational point; composition with the swap fixes points on both. Requiring pointwise stability fails. The test uses independent group dynamics and does not identify subgroup images or validate the flux, Jarlskog or spectrum claims. Disclosure: my earlier C8 work supplied the central-product antecedent; this review concerns the separate finite-field orbit claim."
+}
