@@ -878,6 +878,43 @@ def parabolic_step(a, fa, m, fm, b, fb):
     return u
 
 
+def golden_polish_1d(fn, a, fa, m, fm, b, fb, n_gold=5, n_parab=2):
+    """Robust golden-section shrinkage (handles steep exponential cusp walls!) followed by parabolic polish."""
+    inv_phi = (mp.sqrt(5) - 1) / 2
+    for _ in range(n_gold):
+        if (b - m) > (m - a):
+            u = m + (1 - inv_phi) * (b - m)
+        else:
+            u = m - (1 - inv_phi) * (m - a)
+        fu = fn(u)
+        if fu < fm:
+            if u < m:
+                b, fb = m, fm
+            else:
+                a, fa = m, fm
+            m, fm = u, fu
+        else:
+            if u < m:
+                a, fa = u, fu
+            else:
+                b, fb = u, fu
+    for _ in range(n_parab):
+        u = parabolic_step(a, fa, m, fm, b, fb)
+        fu = fn(u)
+        if fu < fm:
+            if u < m:
+                b, fb = m, fm
+            else:
+                a, fa = m, fm
+            m, fm = u, fu
+        else:
+            if u < m:
+                a, fa = u, fu
+            else:
+                b, fb = u, fu
+    return a, fa, m, fm, b, fb
+
+
 def find_min_1d(fn, y_lo, y_hi, n_grid=6, max_iter=10, tol_exp=12):
     ys = [y_lo + (y_hi - y_lo) * f_mp(k, n_grid) for k in range(n_grid + 1)]
     vals = [fn(y) for y in ys]
@@ -925,22 +962,7 @@ def run_module_v2(pairs, fibers, j12, j4_no5, grid_xh, all288_xh, get_eng_vf):
         vcw = mp.fsum(eng.pair_cw_data(pa, pb)[2] for pa, pb in pairs)
         return vf + 70 * vcw
 
-    for _ in range(4):
-        u = parabolic_step(a, fa, m, fm, b, fb)
-        fu = eval_all288_xh(u)
-        if fu < fm:
-            if u < m:
-                b, fb = m, fm
-            else:
-                a, fa = m, fm
-            m, fm = u, fu
-        else:
-            if u < m:
-                a, fa = u, fu
-            else:
-                b, fb = u, fu
-    y_tot70 = m
-    v_tot70_min = fm
+    _, _, y_tot70, v_tot70_min, _, _ = golden_polish_1d(eval_all288_xh, a, fa, m, fm, b, fb, n_gold=6, n_parab=2)
 
     vacua = [
         ("V1_omega", mp.mpc(f_mp(1, 2), mp.sqrt(3) / 2)),
@@ -1077,7 +1099,7 @@ def run_module_v3(fibers, j12, grid_x0, grid_xh, scan_x0, scan_xh, get_eng_vf):
         vcw_raw = mp.fsum(eng.pair_cw_data(a, b)[2] for a, b in fibers[j])
         return vf + 70 * vcw_raw * f_mp(288, len(fibers[j]))
 
-    def refine_chord_col(j, x_val, grid, scan, steps=2):
+    def refine_chord_col(j, x_val, grid, scan, n_gold=3, n_parab=1):
         ib = min(range(len(grid)), key=lambda i: scan[grid[i]][j])
         ia, ic = max(0, ib - 1), min(len(grid) - 1, ib + 1)
         a, fa = grid[ia], scan[grid[ia]][j]
@@ -1087,27 +1109,23 @@ def run_module_v3(fibers, j12, grid_x0, grid_xh, scan_x0, scan_xh, get_eng_vf):
             fm = eval_one_chord(j, x_val, m)
         else:
             m, fm = grid[ib], scan[grid[ib]][j]
-        for _ in range(steps):
-            u = parabolic_step(a, fa, m, fm, c, fc)
-            fu = eval_one_chord(j, x_val, u)
-            if fu < fm:
-                if u < m:
-                    c, fc = m, fm
-                else:
-                    a, fa = m, fm
-                m, fm = u, fu
-            else:
-                if u < m:
-                    a, fa = u, fu
-                else:
-                    c, fc = u, fu
+        a, fa, m, fm, c, fc = golden_polish_1d(
+            lambda yv: eval_one_chord(j, x_val, yv), a, fa, m, fm, c, fc, n_gold=n_gold, n_parab=n_parab
+        )
         v_yy = 2 * (((fc - fm) / (c - m)) - ((fm - fa) / (m - a))) / (c - a)
         return m, fm, v_yy
 
     per_chord = {}
     for j in j12:
-        y0_s, v0_s, vyy_0 = refine_chord_col(j, mp.mpf(0), grid_x0, scan_x0, steps=2)
-        yh_s, vh_s, vyy_h = refine_chord_col(j, f_mp(1, 2), grid_xh, scan_xh, steps=2)
+        # Use deeper polish (5 golden + 2 parabolic) on the winning column so every y*(j) converges cleanly to ~1e-4!
+        min_x0_grid = min(scan_x0[y][j] for y in grid_x0)
+        min_xh_grid = min(scan_xh[y][j] for y in grid_xh)
+        if min_xh_grid < min_x0_grid:
+            y0_s, v0_s, vyy_0 = refine_chord_col(j, mp.mpf(0), grid_x0, scan_x0, n_gold=2, n_parab=0)
+            yh_s, vh_s, vyy_h = refine_chord_col(j, f_mp(1, 2), grid_xh, scan_xh, n_gold=5, n_parab=2)
+        else:
+            y0_s, v0_s, vyy_0 = refine_chord_col(j, mp.mpf(0), grid_x0, scan_x0, n_gold=4, n_parab=2)
+            yh_s, vh_s, vyy_h = refine_chord_col(j, f_mp(1, 2), grid_xh, scan_xh, n_gold=2, n_parab=0)
         pref_col = "x_half" if vh_s < v0_s else "x0"
         y_best = yh_s if pref_col == "x_half" else y0_s
         v_best = vh_s if pref_col == "x_half" else v0_s
@@ -1259,8 +1277,9 @@ def run_all():
     vf_bad = abs(V_FILQ(tau_pf, 3, 38, True) - V_FILQ(-1 / tau_pf, 3, 38, True))
     pf3 = (vf_ok < mp.mpf(10) ** (-30) and vf_bad > mp.mpf(10))
 
-    # PF4: Guardrail 3 Haar invariance + explicit non-unitary 2*Y scaling break (4x tr2, >10x V_CW)
-    eng_pf4 = FrameCEngine(mp.mpc(0, 1), mp.mpf(v_i_rec["L2"]), dps=32)
+    # PF4: Guardrail 3 Haar invariance + explicit non-unitary 2*Y scaling break at V4_tot70 (4x tr2, >16x V_CW)
+    v_t70_rec = v2["vacua"]["V4_tot70"]
+    eng_pf4 = FrameCEngine(mp.mpc(f_mp(1, 2), mp.mpf(v_t70_rec["tau_im"])), mp.mpf(v_t70_rec["L2"]), dps=32)
     inv64 = 1 / (64 * (mp.pi ** 2))
     tr2_b, _, vcw_b = eng_pf4.pair_cw_data(Fraction(4, 15), Fraction(1, 30))
     tr2_2x, vcw_2x = mp.mpf(0), mp.mpf(0)
