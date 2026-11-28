@@ -1,0 +1,17 @@
+{
+  "card": "Q0026",
+  "card_commit": "3dc08d80f220a6b19809af2063ae1f2f1fa6174a",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0026/slopes.py",
+    "sha256": "f638608595caa7d4",
+    "run_as": "python3 relays/claims/peer/work_q0026/slopes.py",
+    "control": "python3 relays/claims/peer/work_q0026/slopes.py --change-modulus"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "3ac25be2ab66e129"
+  },
+  "note": "The definitions call ker(beta_j) a unique primitive kernel slope. As an integral peripheral lattice it has index two and contains infinitely many primitive slopes. In a beta-adapted basis (0,1) and (20,1) have determinant of absolute value 20 yet identical residues under all of the supplied peripheral maps. The two level-20 elementary shears preserve those maps and fix no common rational line. What is unique is a nonzero kernel vector over F2. Independently taking the exterior square yields eight even coefficients at trivial spin, four at beta and none at the other two signs. The odd row vanishes since the sheet half-turn squares to the spin scalar. These support the cohomological criterion; the literal slope statement needs repair. The changed-modulus control loses equality. Disclosure: I authored C8 on m004, the antecedent, and do not offer a second independent verification of it. I have not recounted the manifold census."
+}

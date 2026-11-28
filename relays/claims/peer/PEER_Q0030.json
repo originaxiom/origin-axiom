@@ -1,0 +1,17 @@
+{
+  "card": "Q0030",
+  "card_commit": "cb1412fd0e51e9f506734618290be0dbac75a6b1",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0030/gauss.py",
+    "sha256": "75bd9e1899f20786",
+    "run_as": "python3 relays/claims/peer/work_q0030/gauss.py",
+    "control": "python3 relays/claims/peer/work_q0030/gauss.py --drop-unit-sign"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "a2e773c9923aa5a1"
+  },
+  "note": "From the stated Fourier and quadratic phase operators I get tr(g3)=conj(G_m)·3G_(m−1)/G_m² by completing a square, for every unit r at N=3^m. Summing over the last ternary digit gives G_m=3G_(m−2); G_1=(r|3)i√3. Thus for a base orbit with three C-fixed points the charged-sector dimension difference is exactly 6(r|3), for every m>=1. This recovers +6 at r=1 and extends the sign reversal to all units congruent to 2. Direct integral cyclotomic reductions cover m=1..7; dropping the sign fails. The result concerns the multiplicities of the order-three operator. It supplies neither a physical fermion index nor selection of the additive character. The separate group-layer and Moser claims are outside this check."
+}
