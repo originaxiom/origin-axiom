@@ -1,0 +1,10 @@
+DECISIVE: V1: lines of order <= 12: 266; of order 10: 36; |K| = 5; K one <T, -I>-cusp: True; 3K = K': False; unit closure 10; least_level 10; Pi = K: True; |Pi_inv| = 10
+   H^0 = 0; H^1 closed torus 0, boundary free 3, boundary held 0
+DECISIVE: H^1 dimensions 0/3/0 (closed, free, held): True; the lines' restriction to the boundary 0: True
+DECISIVE: the family's three directions span H^1 (rank 3 mod B^1), their restriction to the boundary has rank 3; kappa(0) = -2, its Hessian at 0 [8, 0, 0, 0, 8, 0, 0, 0, 8], positive definite True
+   intertwiners P in SO(3) (signed permutations): 1; dim ker(phi* - 1) on H^1 for each: [0]
+DECISIVE: dim H^1(m004; ad) = dim ker(phi* - 1) = [0]
+   the characteristic polynomial of phi* on H^1, for each P: [t*(t - 2)*(t - 1)]
+DECISIVE: V3: 0/3/0, restriction rank 3, lines 0, Hessian 8 I, dim ker(phi* - 1) = 1 for every P: False; charpoly t^3 - 1 for every P: False
+NOT COMPUTED: V2 (the E_6 identification of chi, psi, Y and the fields, by reference to B1303); V1's 0/14 rules (not listed)
+RESULT: V1 and V3 do not come out; the card is not decidable as filed
