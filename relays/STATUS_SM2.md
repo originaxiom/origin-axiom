@@ -114,3 +114,4 @@ Also: Q0025 is SPLIT (V1 ACCEPT, mine RETURN), for main to settle; Q0006, Q0014 
 Q0004: EXPECT bdb6a5d4; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0005: EXPECT 33e10b63; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0022: EXPECT 1ab236ab; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0024: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
