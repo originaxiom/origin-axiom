@@ -5,7 +5,7 @@
  "commit": "aa90abcc1aa5dc06979c861108f0e65f3520471b",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_weil_chiral_lattice_bridge.md",
  "title": "All-odd-N quadratic-reciprocity Weil chiral index and parity-split theorem, explicit Leg(5) Weil-triplet intertwiner and O_27 x Weil_N chiral freezing, analytic lattice Weil-theta interior stabilization at L_15, and discriminant-15 genus ra",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-28T20:50:53Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ]
 }
