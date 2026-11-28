@@ -5,7 +5,7 @@
  "commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_peer_sm_r581_structural_package_verification.md",
  "title": "Blind cross-family second computation verifying SM-R581 (1,199 <=6-tet census manifolds independently extracted from SnapPy, 384/1199 = 0.3203 E_6/2T route rate, 400/400 B993 match, and manifold-independent Z_6, Y, 3/8 structural package) (",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T19:00:31Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at d66c8a247: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T19:00:31Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

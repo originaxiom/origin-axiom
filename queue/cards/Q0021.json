@@ -5,7 +5,7 @@
  "commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_peer_sm_lie2_c11_and_r610_verification.md",
  "title": "Blind cross-family second computation verifying SM-C11 (64 dictionaries, Z = mu_4, F_all/F_c/F_S anomaly pricing of I-31) and SM-R610 (W134 vs C8, E_8 det-1 exclusion of whole units, least three-27 datum 17/24, and K2 from E_8 roots) (0 of ",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-28T19:00:31Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at d66c8a247: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-28T19:00:31Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
