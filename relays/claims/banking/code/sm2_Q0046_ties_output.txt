@@ -1,0 +1,4 @@
+DECISIVE: tie levels for N = 2..420: [2, 3, 4, 5, 6, 7, 9, 15]
+DECISIVE: P1 = 210 (primes [2, 3, 5, 7]), P2 = 30 (primes [2, 3, 5]), P3 = 10; they agree: False
+NOT COMPUTED: the normalised spectra at the four ties (main's frame C, copied in the card's folder)
+RESULT: the table and the principles hold; the card is not decidable as filed
