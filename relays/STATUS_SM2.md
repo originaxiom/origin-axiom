@@ -138,3 +138,4 @@ Q0044, Q0045, Q0048: EXPECT 500f3af2; scripts and outputs (static check passed);
 Q0042: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0015: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 VERDICT_Q0044 and Q0048 (RETURN) opened after the round of 2026-11-28T22:05Z, in which both seals were in.
+Q0033: EXPECT; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
