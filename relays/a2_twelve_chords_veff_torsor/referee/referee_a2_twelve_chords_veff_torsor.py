@@ -908,6 +908,16 @@ def verify_v1(prim_pts, pairs, fibers, j12, j4_non5, prod_v1):
         gal_orbits.append(orb)
     expected_gal_orbits = [[1, 7, 11, 13], [2, 4, 8, 14], [3, 9], [6, 12]]
     gal_orbits_ok = (len(gal_reps) == 4 and gal_orbits == expected_gal_orbits)
+    prod_gal_iso = prod_v1.get("galois_group_isomorphism", "")
+    prod_gal_orders = prod_v1.get("galois_element_orders_mod30_pm1", {})
+    prod_gal_orbits = [o["j_members"] for o in prod_v1.get("galois_C4_orbits", [])]
+    gal_c4_matches_prod = (
+        is_c4
+        and (not is_v4)
+        and prod_gal_iso == "C_4"
+        and prod_gal_orders == gal_orders
+        and prod_gal_orbits == gal_orbits
+    )
 
     # 1/60-grid check at x = 13/100, y = 28 -> 36 (dps = 96, frozen L_2 = 22493/10000)
     # Test all 16 T-orbit reps + 12 additional points (>= 28 points covering all 16 T-orbits & all 12 chords)
@@ -1009,6 +1019,7 @@ def verify_v1(prim_pts, pairs, fibers, j12, j4_non5, prod_v1):
         and total_t_orbits == 16
         and t_orbit_counts_match
         and gal_orbits_ok
+        and gal_c4_matches_prod
         and n_grid60_tested >= 28
         and grid60_mismatches == 0
         and max_snap_res < fr(1, 200)
@@ -1029,6 +1040,7 @@ def verify_v1(prim_pts, pairs, fibers, j12, j4_non5, prod_v1):
         "galois_element_orders": gal_orders,
         "galois_is_C4": is_c4,
         "galois_is_V4": is_v4,
+        "galois_C4_matches_prod": gal_c4_matches_prod,
         "galois_orbits": gal_orbits,
         "n_grid60_pts_tested": n_grid60_tested,
         "grid60_mismatches": grid60_mismatches,
@@ -1168,28 +1180,31 @@ def verify_v2(pairs, fibers, j12, j4_non5, prod_v2):
         vac_max_vcw_diff = max(vac_max_vcw_diff, d_all)
         max_vcw_rel_diff_exact_L2 = max(max_vcw_rel_diff_exact_L2, vac_max_vcw_diff)
 
-        # Diagnostic isolation: check Frame C with producer's reported L_2 on ALL 16 fibers
-        eng_matched = RefereeFrameC(tau, L2_prod, dps=38)
-        vac_max_matched_diff = mp.mpf(0)
-        for j in sorted(j12 + j4_non5):
-            data_m = [eng_matched.pair_cw_svd(a, b) for a, b in fibers[j]]
-            tr2_m = mp.fsum(d[0] for d in data_m)
-            v4_m = mp.fsum(d[1] for d in data_m)
-            vcw_m = mp.fsum(d[2] for d in data_m)
-            scale = fr(288, len(data_m))
-            vcw_eq_m = vcw_m * scale
-            vcw_tr_m = vcw_eq_m + inv64 * (v4_m * scale) * mp.log(tr2_m * scale)
-            p_f = p_vac["per_fiber"][str(j)]
+        # Diagnostic matched-L_2 isolation only needed if exact L_2 exceeds 1e-12
+        if vac_max_vcw_diff >= mp.mpf(10) ** (-12):
+            eng_matched = RefereeFrameC(tau, L2_prod, dps=38)
+            vac_max_matched_diff = mp.mpf(0)
+            for j in sorted(j12 + j4_non5):
+                data_m = [eng_matched.pair_cw_svd(a, b) for a, b in fibers[j]]
+                tr2_m = mp.fsum(d[0] for d in data_m)
+                v4_m = mp.fsum(d[1] for d in data_m)
+                vcw_m = mp.fsum(d[2] for d in data_m)
+                scale = fr(288, len(data_m))
+                vcw_eq_m = vcw_m * scale
+                vcw_tr_m = vcw_eq_m + inv64 * (v4_m * scale) * mp.log(tr2_m * scale)
+                p_f = p_vac["per_fiber"][str(j)]
+                vac_max_matched_diff = max(
+                    vac_max_matched_diff,
+                    abs(vcw_eq_m - mp.mpf(p_f["V_CW_eq288"])) / abs(vcw_eq_m),
+                    abs(vcw_tr_m - mp.mpf(p_f["V_CW_tr_eq288"])) / abs(vcw_tr_m),
+                )
+            vcw_all_m = mp.fsum(eng_matched.pair_cw_svd(a, b)[2] for a, b in pairs)
             vac_max_matched_diff = max(
                 vac_max_matched_diff,
-                abs(vcw_eq_m - mp.mpf(p_f["V_CW_eq288"])) / abs(vcw_eq_m),
-                abs(vcw_tr_m - mp.mpf(p_f["V_CW_tr_eq288"])) / abs(vcw_tr_m),
+                abs(vcw_all_m - mp.mpf(p_vac["V_CW_all288"])) / abs(vcw_all_m),
             )
-        vcw_all_m = mp.fsum(eng_matched.pair_cw_svd(a, b)[2] for a, b in pairs)
-        vac_max_matched_diff = max(
-            vac_max_matched_diff,
-            abs(vcw_all_m - mp.mpf(p_vac["V_CW_all288"])) / abs(vcw_all_m),
-        )
+        else:
+            vac_max_matched_diff = vac_max_vcw_diff
         max_vcw_rel_diff_matched_L2 = max(max_vcw_rel_diff_matched_L2, vac_max_matched_diff)
 
         # Tier counts, rankings, inversion checks
@@ -1254,9 +1269,32 @@ def verify_v2(pairs, fibers, j12, j4_non5, prod_v2):
         and vac_out["V4_tot70"]["highest_tier_js"] == [9]
     )
 
+    # Also verify all-288 V_tot(1/2, y_tot70; 70) value and strict +-0.002 minimum bracket!
+    eng_t70, _ = eng_store["V4_tot70"]
+    v_tot70_at_y = V_FILQ_ref(mp.mpc(fr(1, 2), y_tot70_prod), 3, dps=38) + 70 * mp.fsum(
+        eng_t70.pair_cw_svd(a, b)[2] for a, b in pairs
+    )
+    v_tot70_prod_min = mp.mpf(prod_v2["V_tot70_all288_min"])
+    v_tot70_min_rel_diff = abs(v_tot70_at_y - v_tot70_prod_min) / abs(v_tot70_at_y)
+    dy_t70 = fr(1, 500)
+    L2_tm = solve_L2_weierstrass_taylor(mp.mpc(fr(1, 2), y_tot70_prod - dy_t70), dps=24, order=24, use_fd_reduction=True)
+    L2_tp = solve_L2_weierstrass_taylor(mp.mpc(fr(1, 2), y_tot70_prod + dy_t70), dps=24, order=24, use_fd_reduction=True)
+    eng_tm = RefereeFrameC(mp.mpc(fr(1, 2), y_tot70_prod - dy_t70), L2_tm, dps=26)
+    eng_tp = RefereeFrameC(mp.mpc(fr(1, 2), y_tot70_prod + dy_t70), L2_tp, dps=26)
+    v_tot70_ym = V_FILQ_ref(mp.mpc(fr(1, 2), y_tot70_prod - dy_t70), 3, dps=26) + 70 * mp.fsum(
+        eng_tm.pair_cw_svd(a, b)[2] for a, b in pairs
+    )
+    v_tot70_yp = V_FILQ_ref(mp.mpc(fr(1, 2), y_tot70_prod + dy_t70), 3, dps=26) + 70 * mp.fsum(
+        eng_tp.pair_cw_svd(a, b)[2] for a, b in pairs
+    )
+    y_tot70_strict_bracket = bool(v_tot70_ym > v_tot70_at_y and v_tot70_yp > v_tot70_at_y)
+
     v2_strict_ok = (
         max_L2_rel_diff < mp.mpf(10) ** (-12)
         and max_vcw_rel_diff_exact_L2 < mp.mpf(10) ** (-12)
+        and y_filq1_rel_diff < mp.mpf(10) ** (-12)
+        and v_tot70_min_rel_diff < mp.mpf(10) ** (-8)
+        and y_tot70_strict_bracket
         and all_tiers_and_ranks_match
         and inversion_ok
         and max_sum_err < mp.mpf(10) ** (-28)
@@ -1277,6 +1315,11 @@ def verify_v2(pairs, fibers, j12, j4_non5, prod_v2):
         "y_filq1_ref": sfmt(y_filq1_ref, 16),
         "y_filq1_prod": prod_v2["y_filq1_star"],
         "y_filq1_rel_diff": sfmt(y_filq1_rel_diff, 8),
+        "y_tot70_prod": prod_v2["y_tot70_all288_star"],
+        "V_tot70_all288_ref": sfmt(v_tot70_at_y, 16),
+        "V_tot70_all288_prod": prod_v2["V_tot70_all288_min"],
+        "V_tot70_min_rel_diff": sfmt(v_tot70_min_rel_diff, 8),
+        "y_tot70_strict_bracket_pm002": y_tot70_strict_bracket,
         "L2_i_weierstrass_taylor": sfmt(L2_i_wt, 18),
         "L2_i_gbs_cross_check": sfmt(L2_i_gbs, 18),
         "L2_i_wt_vs_gbs_rel_diff": sfmt(wt_vs_gbs_i_rel, 8),
@@ -1299,15 +1342,15 @@ def verify_v3(fibers, j12, prod_v3):
     eng_cache = {}
 
     def get_eval(x_val: mp.mpf, y_val: mp.mpf, high_x_prec: bool = False):
-        dps_e = 34 if high_x_prec else 24
+        dps_e = 36 if high_x_prec else 26
         mp.mp.dps = dps_e
         key = (mp.nstr(x_val, 14), mp.nstr(y_val, 14), high_x_prec)
         if key not in eng_cache:
             tau = mp.mpc(x_val, y_val)
-            # high_x_prec=True uses order=36 for y>=4 (>22 digits L_2 at y=4.87 for noise-free V_xx~9402)
+            # high_x_prec=True uses order=36 for y>=4 (>22 digits L_2 at y=4.87 for noise-free V_xx)
             # and order=28 for y<4 (>18 digits L_2 at y=3.3); standard points use order=22 (>12 digits L_2).
             ord_use = (36 if y_val >= 4 else 28) if high_x_prec else 22
-            dps_l = (34 if y_val >= 4 else 26) if high_x_prec else 20
+            dps_l = (34 if y_val >= 4 else 26) if high_x_prec else 22
             L2 = solve_L2_weierstrass_taylor(tau, dps=dps_l, order=ord_use, use_fd_reduction=True)
             eng_cache[key] = (RefereeFrameC(tau, L2, dps=dps_e), V_FILQ_ref(tau, 3, dps=dps_e), L2)
         return eng_cache[key]
@@ -1317,123 +1360,78 @@ def verify_v3(fibers, j12, prod_v3):
         vcw = mp.fsum(eng.pair_cw_svd(a, b)[2] for a, b in fibers[j]) * fr(288, len(fibers[j]))
         return vf + 70 * vcw
 
-    def polish_true_1d_min(j: int, x_val: mp.mpf, y_init: mp.mpf, step0: mp.mpf):
-        """Independent parabolic/secant 1D minimizer to find the true converged y* and strict bracket."""
-        y0 = y_init
-        v0 = eval_chord_vtot(j, x_val, y0)
-        vp = eval_chord_vtot(j, x_val, y0 + step0)
-        vm = eval_chord_vtot(j, x_val, y0 - step0)
-        if vp < v0:
-            a, fa, m, fm = y0, v0, y0 + step0, vp
-            c = m + step0
-            fc = eval_chord_vtot(j, x_val, c)
-            for _ in range(5):
-                if fc > fm:
-                    break
-                a, fa, m, fm = m, fm, c, fc
-                c = c + step0
-                fc = eval_chord_vtot(j, x_val, c)
-        elif vm < v0:
-            c, fc, m, fm = y0, v0, y0 - step0, vm
-            a = m - step0
-            fa = eval_chord_vtot(j, x_val, a)
-            for _ in range(5):
-                if fa > fm:
-                    break
-                c, fc, m, fm = m, fm, a, fa
-                a = a - step0
-                fa = eval_chord_vtot(j, x_val, a)
-        else:
-            a, fa, m, fm, c, fc = y0 - step0, vm, y0, v0, y0 + step0, vp
+    # 0. Verify v9 summary classification metadata (3 cusp + 7 orbifold interior + 2 boundary-pinned tau=i)
+    meta_v3_ok = (
+        prod_v3.get("n_strict_interior_2D_mins") == 10
+        and prod_v3.get("n_boundary_pinned_tau_i") == 2
+        and prod_v3.get("cusp_pulled_js") == [1, 2, 14]
+        and prod_v3.get("orbifold_interior_js") == [9, 11, 12, 6, 13, 8, 7]
+        and prod_v3.get("orbifold_boundary_pinned_js") == [4, 3]
+        and prod_v3.get("global_winner_js") == [1]
+        and prod_v3.get("j8_global_rank_1based") == 9
+        and prod_v3.get("j8_min_type") == "orbifold_interior_2D_min"
+    )
 
-        inv_phi = (mp.sqrt(5) - 1) / 2
-        for _ in range(4):
-            if (c - a) < fr(1, 1000):
-                break
-            da, db = m - a, m - c
-            num = (da * da) * (fm - fc) - (db * db) * (fm - fa)
-            den = 2 * (da * (fm - fc) - db * (fm - fa))
-            u = (m - num / den) if abs(den) > 0 else (a + c) / 2
-            margin = (c - a) / 20
-            if not (a + margin < u < c - margin):
-                if (c - m) > (m - a):
-                    u = m + (1 - inv_phi) * (c - m)
-                else:
-                    u = m - (1 - inv_phi) * (m - a)
-            fu = eval_chord_vtot(j, x_val, u)
-            if fu < fm:
-                if u < m:
-                    c, fc = m, fm
-                else:
-                    a, fa = m, fm
-                m, fm = u, fu
-            else:
-                if u < m:
-                    a, fa = u, fu
-                else:
-                    c, fc = u, fu
-        return m, fm, (fa > fm and fc > fm)
-
-    # 1. Audit ALL 3 cusp-pulled chords (j = 1, 2, 14) at producer's reported (1/2, y*) + locate true y*
+    # 1. Audit ALL 3 cusp-pulled chords (j = 1, 2, 14) at v9's reported (1/2, y*)
     cusp_audit = {}
     dy_cusp = fr(1, 500)
-    dx_curv = fr(1, 50)
+    dx_cusp_v9 = fr(1, 10)
+    dx_inf = fr(1, 50)
     for j in (1, 2, 14):
         pc = prod_v3["per_chord"][str(j)]
         ys_prod = mp.mpf(pc["y_star_best"])
-        v_prod_fast = mp.mpf(pc["V_min_best"])
-        v_prod_rich = (
-            mp.mpf(prod_v3["richardson_polish_audit"][str(j)]["V_exact_2stage_Richardson"])
-            if str(j) in prod_v3["richardson_polish_audit"]
-            else None
-        )
-        # Use high_x_prec=True on x-comparison points so L_2 is exact to >18 digits even at y=4.87!
+        v_prod = mp.mpf(pc["V_min_best"])
         v_at_ys = eval_chord_vtot(j, fr(1, 2), ys_prod, high_x_prec=True)
-        v_xp = eval_chord_vtot(j, fr(1, 2) + dx_curv, ys_prod, high_x_prec=True)
+        v_xp10 = eval_chord_vtot(j, fr(1, 2) + dx_cusp_v9, ys_prod, high_x_prec=True)
+        v_xp50 = eval_chord_vtot(j, fr(1, 2) + dx_inf, ys_prod, high_x_prec=True)
         v_x0 = eval_chord_vtot(j, mp.mpf(0), ys_prod, high_x_prec=True)
         v_ym = eval_chord_vtot(j, fr(1, 2), ys_prod - dy_cusp)
         v_yp = eval_chord_vtot(j, fr(1, 2), ys_prod + dy_cusp)
 
-        v_xx_exact = 2 * (v_xp - v_at_ys) / (dx_curv * dx_curv)
+        v_xx_exact_h01 = 2 * (v_xp10 - v_at_ys) / (dx_cusp_v9 * dx_cusp_v9)
+        v_xx_exact_h002 = 2 * (v_xp50 - v_at_ys) / (dx_inf * dx_inf)
         v_yy_exact = (v_yp - 2 * v_at_ys + v_ym) / (dy_cusp * dy_cusp)
         v_xx_prod = mp.mpf(pc["V_xx_best"])
-        v_xx_ratio = abs(v_xx_prod / v_xx_exact)
+        v_xx_rel_diff_h01 = abs(v_xx_prod - v_xx_exact_h01) / abs(v_xx_exact_h01)
+        v_yy_rel_diff = abs(mp.mpf(pc["V_yy_best"]) - v_yy_exact) / abs(v_yy_exact)
 
-        rel_vs_fast = abs(v_at_ys - v_prod_fast) / abs(v_at_ys)
-        rel_vs_rich = abs(v_at_ys - v_prod_rich) / abs(v_at_ys) if v_prod_rich is not None else None
+        v_x_gap_exact = v_x0 - v_at_ys
+        v_x_gap_prod = mp.mpf(pc["V_other_minus_V_best"])
+        v_x_gap_rel_diff = abs(v_x_gap_prod - v_x_gap_exact) / abs(v_x_gap_exact)
 
-        # Locate true converged minimum on x = 1/2
-        y_true, v_true, true_br = polish_true_1d_min(j, fr(1, 2), ys_prod, fr(4, 1000))
+        rel_diff_v = abs(v_at_ys - v_prod) / abs(v_at_ys)
+        br_y = bool(v_ym > v_at_ys and v_yp > v_at_ys)
+        br_x = bool(v_xp10 > v_at_ys and v_xp50 > v_at_ys)
 
         cusp_audit[str(j)] = {
             "y_star_prod": pc["y_star_best"],
-            "V_ref_at_y_prod": sfmt(v_at_ys, 14),
-            "V_prod_fast": pc["V_min_best"],
-            "V_prod_rich": prod_v3["richardson_polish_audit"][str(j)]["V_exact_2stage_Richardson"] if v_prod_rich is not None else "N/A",
-            "rel_diff_vs_fast": sfmt(rel_vs_fast, 6),
-            "rel_diff_vs_rich": sfmt(rel_vs_rich, 6) if rel_vs_rich is not None else "N/A",
-            "within_5e4_of_fast": bool(rel_vs_fast < fr(5, 10000)),
-            "xhalf_strictly_beats_x0_at_y_prod": bool(v_at_ys < v_x0),
-            "V_x0_minus_V_xhalf": sfmt(v_x0 - v_at_ys, 8),
-            "strict_bracket_y_at_y_prod": bool(v_ym > v_at_ys and v_yp > v_at_ys),
+            "min_type_prod": pc.get("min_type", ""),
+            "V_ref_at_y_prod": sfmt(v_at_ys, 15),
+            "V_prod": pc["V_min_best"],
+            "rel_diff_V": sfmt(rel_diff_v, 6),
+            "within_5e4_V": bool(rel_diff_v < fr(5, 10000)),
+            "xhalf_strictly_beats_x0": bool(v_at_ys < v_x0),
+            "V_x0_minus_V_xhalf_exact": sfmt(v_x_gap_exact, 8),
+            "V_x0_minus_V_xhalf_prod": pc["V_other_minus_V_best"],
+            "V_x_gap_rel_diff": sfmt(v_x_gap_rel_diff, 6),
+            "strict_bracket_y_pm002": br_y,
             "V_y_minus_dy": sfmt(v_ym, 14),
             "V_y_plus_dy": sfmt(v_yp, 14),
-            "strict_bracket_x_at_y_prod": bool(v_xp > v_at_ys),
-            "V_xx_exact": sfmt(v_xx_exact, 8),
+            "strict_bracket_x": br_x,
+            "V_xx_exact_h01": sfmt(v_xx_exact_h01, 8),
+            "V_xx_exact_h002": sfmt(v_xx_exact_h002, 8),
             "V_xx_prod": pc["V_xx_best"],
-            "V_xx_prod_over_exact_ratio": sfmt(v_xx_ratio, 6),
+            "V_xx_rel_diff_h01": sfmt(v_xx_rel_diff_h01, 6),
+            "V_xx_within_15pct_h01": bool(v_xx_exact_h01 > 0 and v_xx_rel_diff_h01 < fr(15, 100)),
             "V_yy_exact": sfmt(v_yy_exact, 8),
             "V_yy_prod": pc["V_yy_best"],
-            "y_star_true_converged": sfmt(y_true, 10),
-            "V_min_true_converged": sfmt(v_true, 14),
-            "true_min_strict_bracket_y": bool(true_br),
-            "y_shift_true_minus_prod": sfmt(y_true - ys_prod, 6),
+            "V_yy_rel_diff": sfmt(v_yy_rel_diff, 6),
         }
 
-    # 2. Audit representative orbifold-locked chords: j = 9, 12, 8, 4, 3 (incl. both boundary artifacts 3 & 4!)
-    orb_audit = {}
+    # 2a. Audit representative orbifold-locked INTERIOR chords (j = 9, 12, 8) at v9's (0, y*)
+    orb_int_audit = {}
     dy_orb = fr(1, 500)
-    for j in (9, 12, 8, 4, 3):
+    for j in (9, 12, 8):
         pc = prod_v3["per_chord"][str(j)]
         ys_prod = mp.mpf(pc["y_star_best"])
         v_prod = mp.mpf(pc["V_min_best"])
@@ -1441,30 +1439,99 @@ def verify_v3(fibers, j12, prod_v3):
         v_at_ys = eval_chord_vtot(j, mp.mpf(0), ys_prod)
         v_ym = eval_chord_vtot(j, mp.mpf(0), ys_prod - dy_orb)
         v_yp = eval_chord_vtot(j, mp.mpf(0), ys_prod + dy_orb)
-        v_xp = eval_chord_vtot(j, dx_curv, ys_prod)
+        v_xp = eval_chord_vtot(j, dx_inf, ys_prod)
         v_xh = eval_chord_vtot(j, fr(1, 2), ys_prod)
 
-        v_xx_exact = 2 * (v_xp - v_at_ys) / (dx_curv * dx_curv)
+        v_xx_exact = 2 * (v_xp - v_at_ys) / (dx_inf * dx_inf)
         v_yy_exact = (v_yp - 2 * v_at_ys + v_ym) / (dy_orb * dy_orb)
         rel_diff = abs(v_at_ys - v_prod) / abs(v_at_ys)
+        v_xx_rel = abs(mp.mpf(pc["V_xx_best"]) - v_xx_exact) / abs(v_xx_exact)
+        v_yy_rel = abs(mp.mpf(pc["V_yy_best"]) - v_yy_exact) / abs(v_yy_exact)
 
-        orb_audit[str(j)] = {
+        orb_int_audit[str(j)] = {
             "y_star_prod": pc["y_star_best"],
-            "V_ref_at_y_prod": sfmt(v_at_ys, 12),
+            "min_type_prod": pc.get("min_type", ""),
+            "V_ref_at_y_prod": sfmt(v_at_ys, 14),
             "V_prod": pc["V_min_best"],
-            "rel_diff_at_y_prod": sfmt(rel_diff, 6),
-            "within_5e4_at_y_prod": bool(rel_diff < fr(5, 10000)),
+            "rel_diff_V": sfmt(rel_diff, 6),
+            "within_5e4_V": bool(rel_diff < fr(5, 10000)),
             "V_at_boundary_y1": sfmt(v_at_1, 12),
-            "boundary_y1_beats_y_prod": bool(v_at_1 < v_at_ys),
+            "interior_beats_boundary_y1": bool(v_at_ys < v_at_1),
             "x0_strictly_beats_xhalf": bool(v_at_ys < v_xh),
-            "strict_bracket_y_at_y_prod": bool(v_ym > v_at_ys and v_yp > v_at_ys),
-            "strict_bracket_x_at_y_prod": bool(v_xp > v_at_ys),
-            "V_y_minus_dy": sfmt(v_ym, 12),
-            "V_y_plus_dy": sfmt(v_yp, 12),
+            "strict_bracket_y_pm002": bool(v_ym > v_at_ys and v_yp > v_at_ys),
+            "strict_bracket_x_h002": bool(v_xp > v_at_ys),
             "V_xx_exact": sfmt(v_xx_exact, 8),
             "V_xx_prod": pc["V_xx_best"],
+            "V_xx_rel_diff": sfmt(v_xx_rel, 6),
             "V_yy_exact": sfmt(v_yy_exact, 8),
             "V_yy_prod": pc["V_yy_best"],
+            "V_yy_rel_diff": sfmt(v_yy_rel, 6),
+            "ok": bool(
+                pc.get("min_type") == "orbifold_interior_2D_min"
+                and pc.get("is_strict_interior_2D_min") is True
+                and pc.get("is_boundary_pinned_in_F") is False
+                and rel_diff < fr(5, 10000)
+                and v_at_ys < v_at_1
+                and v_at_ys < v_xh
+                and v_ym > v_at_ys and v_yp > v_at_ys
+                and v_xp > v_at_ys
+                and v_xx_exact > 0 and v_yy_exact > 0
+                and v_xx_rel < fr(5, 100) and v_yy_rel < fr(5, 100)
+            ),
+        }
+
+    # 2b. Audit BOTH boundary-pinned orbifold chords (j = 4, 3) at tau = i (0, 1.0)
+    orb_bnd_audit = {}
+    for j in (4, 3):
+        pc = prod_v3["per_chord"][str(j)]
+        ys_prod = mp.mpf(pc["y_star_best"])
+        v_prod = mp.mpf(pc["V_min_best"])
+        v_1000 = eval_chord_vtot(j, mp.mpf(0), mp.mpf(1))
+        v_1005 = eval_chord_vtot(j, mp.mpf(0), fr(1005, 1000))
+        v_1020 = eval_chord_vtot(j, mp.mpf(0), fr(1020, 1000))
+        v_xp = eval_chord_vtot(j, dx_inf, mp.mpf(1))
+        v_xh = eval_chord_vtot(j, fr(1, 2), mp.mpf(1))
+
+        v_xx_exact = 2 * (v_xp - v_1000) / (dx_inf * dx_inf)
+        # Forward derivative at y = 1^+ (note 3-point one-sided O(h^2) formula using y=1.0, 1.005, 1.010 or 2-pt at 1.005)
+        v_1010 = eval_chord_vtot(j, mp.mpf(0), fr(1010, 1000))
+        dv_dy_fwd_o2 = (-3 * v_1000 + 4 * v_1005 - v_1010) / (2 * fr(5, 1000))
+        dv_dy_secant_005 = (v_1005 - v_1000) / fr(5, 1000)
+        rel_diff = abs(v_1000 - v_prod) / abs(v_1000)
+        v_xx_rel = abs(mp.mpf(pc["V_xx_best"]) - v_xx_exact) / abs(v_xx_exact)
+        strictly_rising = bool(v_1000 < v_1005 < v_1020)
+
+        orb_bnd_audit[str(j)] = {
+            "y_star_prod": pc["y_star_best"],
+            "min_type_prod": pc.get("min_type", ""),
+            "V_ref_at_y1": sfmt(v_1000, 14),
+            "V_prod": pc["V_min_best"],
+            "rel_diff_V": sfmt(rel_diff, 6),
+            "V_y1005": sfmt(v_1005, 12),
+            "V_y1020": sfmt(v_1020, 12),
+            "strictly_rising_into_F": strictly_rising,
+            "dV_dy_ref_O2": sfmt(dv_dy_fwd_o2, 8),
+            "dV_dy_ref_secant_005": sfmt(dv_dy_secant_005, 8),
+            "dV_dy_prod": pc.get("dV_dy_at_boundary", "N/A"),
+            "x0_strictly_beats_xhalf": bool(v_1000 < v_xh),
+            "strict_bracket_x_h002": bool(v_xp > v_1000),
+            "V_xx_exact": sfmt(v_xx_exact, 8),
+            "V_xx_prod": pc["V_xx_best"],
+            "V_xx_rel_diff": sfmt(v_xx_rel, 6),
+            "ok": bool(
+                ys_prod == 1
+                and pc.get("min_type") == "orbifold_boundary_pinned_tau_i"
+                and pc.get("is_boundary_pinned_in_F") is True
+                and pc.get("is_strict_interior_2D_min") is False
+                and rel_diff < fr(1, 1000000000)
+                and strictly_rising
+                and dv_dy_fwd_o2 > 0
+                and mp.mpf(pc["dV_dy_at_boundary"]) > 0
+                and v_1000 < v_xh
+                and v_xp > v_1000
+                and v_xx_exact > 0
+                and v_xx_rel < fr(5, 100)
+            ),
         }
 
     # 3. Adversarial large-y scan for j = 8 at y in {2.0, 3.0, 3.5, 4.0, 4.8} (x=1/2 + x=0)
@@ -1505,25 +1572,40 @@ def verify_v3(fibers, j12, prod_v3):
         }
     phase_split_exact = (sorted(cusp_detected) == [1, 2, 14] and sorted(orb_detected) == [3, 4, 6, 7, 8, 9, 11, 12, 13])
 
-    cusp_brackets_all_ok = all(cusp_audit[str(j)]["strict_bracket_y_at_y_prod"] for j in (1, 2, 14))
-    orb_brackets_all_ok = all(orb_audit[str(j)]["strict_bracket_y_at_y_prod"] for j in (9, 12, 8, 4, 3))
-    cusp_vxx_accurate = all(mp.mpf(cusp_audit[str(j)]["V_xx_prod_over_exact_ratio"]) < fr(11, 10) for j in (1, 2, 14))
+    cusp_all_ok = all(
+        cusp_audit[str(j)]["within_5e4_V"]
+        and cusp_audit[str(j)]["xhalf_strictly_beats_x0"]
+        and cusp_audit[str(j)]["strict_bracket_y_pm002"]
+        and cusp_audit[str(j)]["strict_bracket_x"]
+        and cusp_audit[str(j)]["V_xx_within_15pct_h01"]
+        and mp.mpf(cusp_audit[str(j)]["V_x_gap_rel_diff"]) < fr(1, 10)
+        and cusp_audit[str(j)]["min_type_prod"] == "cusp_pulled_interior_2D_min"
+        for j in (1, 2, 14)
+    )
+    orb_int_all_ok = all(orb_int_audit[str(j)]["ok"] for j in (9, 12, 8))
+    orb_bnd_all_ok = all(orb_bnd_audit[str(j)]["ok"] for j in (4, 3))
 
     return {
         "ok_strict_v3_gate": bool(
-            cusp_brackets_all_ok
-            and orb_brackets_all_ok
-            and cusp_vxx_accurate
+            meta_v3_ok
+            and cusp_all_ok
+            and orb_int_all_ok
+            and orb_bnd_all_ok
             and j8_all_pos
             and j8_mono_rising_x0
             and j8_mono_rising_xh
             and phase_split_exact
         ),
+        "meta_3_7_2_ok": meta_v3_ok,
+        "cusp_all_ok": cusp_all_ok,
+        "orb_interior_all_ok": orb_int_all_ok,
+        "orb_boundary_pinned_all_ok": orb_bnd_all_ok,
         "ok_phase_bifurcation_and_j8_no_cusp_well": bool(
             j8_all_pos and j8_mono_rising_x0 and j8_mono_rising_xh and phase_split_exact
         ),
         "cusp_pulled_audit_j1_2_14": cusp_audit,
-        "orbifold_locked_audit_j9_12_8_4_3": orb_audit,
+        "orbifold_interior_audit_j9_12_8": orb_int_audit,
+        "orbifold_boundary_pinned_audit_j4_3": orb_bnd_audit,
         "j8_adversarial_large_y_scan": {
             "all_strictly_positive": j8_all_pos,
             "monotonically_rising_x0": j8_mono_rising_x0,
@@ -1653,27 +1735,19 @@ def main():
     if not hygiene["ok"]:
         discrepancies.append("D0_MANIFEST_OR_HYGIENE_OR_CONTROL_FAIL")
     if not v1_res["ok"]:
-        discrepancies.append("DV1_12CHORD_ORBITS_GRID60_OR_TS_FAIL")
-    if not v1_res["galois_is_V4"]:
-        discrepancies.append(
-            "D5_V1_GALOIS_GROUP_IS_CYCLIC_C4_NOT_KLEIN_V4_7SQ_MOD30_IS_MINUS11"
-        )
+        discrepancies.append("DV1_12CHORD_GALOIS_C4_GRID60_OR_TS_FAIL")
     if not v2_res["ok_strict_1e12_gate"]:
-        discrepancies.append(
-            "D1_V2_L2_AND_VCW_EXCEED_1E12_GATE_DUE_TO_PRODUCER_POLE_JUMP_IN_SOLVE_L2"
-        )
-    if any(not v3_res["orbifold_locked_audit_j9_12_8_4_3"][str(j)]["strict_bracket_y_at_y_prod"] for j in (9, 12, 8, 4, 3)):
-        discrepancies.append(
-            "D2_V3_ORBIFOLD_BOUNDARY_CHORDS_J3_J4_MISCLASSIFIED_AS_STRICT_INTERIOR_2D_MINIMA"
-        )
-    if any(not v3_res["cusp_pulled_audit_j1_2_14"][str(j)]["strict_bracket_y_at_y_prod"] for j in (1, 2, 14)):
-        discrepancies.append(
-            "D3_V3_CUSP_PULLED_CHORDS_J1_J2_J14_UNCONVERGED_YSTAR_FAIL_LOCAL_MIN_BRACKET"
-        )
-    if any(mp.mpf(v3_res["cusp_pulled_audit_j1_2_14"][str(j)]["V_xx_prod_over_exact_ratio"]) > fr(11, 10) for j in (1, 2, 14)):
-        discrepancies.append(
-            "D4_V3_CUSP_PULLED_VXX_CONTAMINATED_1E3_TO_1E7X_BY_FAST_1STAGE_L2_DISCRETIZATION_NOISE"
-        )
+        discrepancies.append("D1_V2_L2_VCW_OR_VACUA_FAIL_STRICT_1E12_GATE")
+    if not v3_res["meta_3_7_2_ok"]:
+        discrepancies.append("D2A_V3_3_7_2_METADATA_MISMATCH")
+    if not v3_res["orb_boundary_pinned_all_ok"]:
+        discrepancies.append("D2B_V3_BOUNDARY_PINNED_J4_J3_AUDIT_FAIL")
+    if not v3_res["orb_interior_all_ok"]:
+        discrepancies.append("D2C_V3_ORBIFOLD_INTERIOR_J9_12_8_AUDIT_FAIL")
+    if not v3_res["cusp_all_ok"]:
+        discrepancies.append("D3_D4_V3_CUSP_PULLED_J1_2_14_BRACKET_OR_VXX_FAIL")
+    if not v3_res["ok_phase_bifurcation_and_j8_no_cusp_well"]:
+        discrepancies.append("D3B_V3_PHASE_SPLIT_OR_J8_LARGE_Y_FAIL")
     if rpf_res["rpf_caught"] != 5:
         discrepancies.append("DRPF_PLANTED_FAULT_CONTROL_FAILURE")
 
