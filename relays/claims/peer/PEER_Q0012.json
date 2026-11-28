@@ -1,0 +1,17 @@
+{
+ "card": "Q0012",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "peer_code": "fam3-v1-high-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/claims/peer/peer_q0012/verify_q0012.py",
+  "sha256": "0969a9aadf0c27a0",
+  "run_as": "python3 relays/claims/peer/peer_q0012/verify_q0012.py",
+  "control": "python3 relays/claims/peer/peer_q0012/control_q0012.py"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "6b97e9882f95c583"
+ },
+ "note": "Independent zero-shared-code re-derivation of Q0012 (P-630 deviation spectrum at V=0). Symbolically proves for all metallic trace maps T_1..T_8 that I=x^2+y^2+z^2-2xyz-1 is preserved identically and the cone-point Jacobian at (1,1,1) has characteristic polynomial (t+1)(t^2-(m^2+2)t+1), giving exact spectrum y=ln|mu|/ln(lambda_m)={0,-2,+2}; verifies T_1's 6-cycle on I=0 has multiplier charpoly (t-1)(t^2-18t+1) and proves algebraically that lambda_4=lambda_1^3 in Q(sqrt(5)) is the unique shared quadratic field among m=1..8. Re-derives B1788's exact rational tropical exponents across all 41 slopes of B1785 from scratch: exactly 5/41 lines have all positive m2/m3 exponents equal, 14/41 are odd multiples of their gcd, and 0/41 satisfy either condition once m1/m3 is included, confirming no single unit u embeds the exponent set into the T_1..T_8 cone-point spectrum. Independently diagonalizes the k=0 periodic Fibonacci anyon golden chain (N=12..22): h_eps=0.099911 recovers 1/10 while h_eps_prime=0.505986 misses 3/5. Control replaces all exponents by constant 1/2 and exits 1."
+}
