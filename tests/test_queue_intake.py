@@ -209,7 +209,12 @@ def test_the_workflow_reads_only_but_where_it_records_and_runs_no_seat_code_ther
     record = record.split("\n  next:\n", 1)[0]          # main's M83: the third job is read on its own
     on = head.split("\non:\n", 1)[1].split("\n\n", 1)[0]
     triggers = [l.strip().split(":")[0] for l in on.splitlines() if l.startswith("  ") and not l.startswith("    ")]
-    assert triggers == ["schedule", "workflow_dispatch"]                 # no pull-request trigger: no fork's code runs
+    # CHANGED 2026-11-28 (main's M86 point 1): a push to main starts a round. The line as it stood:
+    # assert triggers == ["schedule", "workflow_dispatch"]
+    assert triggers == ["schedule", "push", "workflow_dispatch"]         # no pull-request trigger: no fork's code runs
+    assert "pull_request" not in on                                      # neither pull_request nor pull_request_target
+    push = on.split("\n  push:\n", 1)[1].split("\n  workflow_dispatch:", 1)[0]
+    assert [l.strip() for l in push.splitlines() if l.strip() and not l.strip().startswith("#")] == ["branches: [main]"]
     assert "\npermissions:\n  contents: read" in head
     assert "permissions:" not in round_job and "permissions:" not in record                # read, as the top says
     assert "secrets." not in round_job and record.count("secrets.") == 1               # M73: the record job alone

@@ -85,6 +85,8 @@ or the hourly cron runs it.**]**
      role is not seen: check the list by hand once. A dry `git push` cannot test the rule: a dry run never reaches the
      server's rules.
 5. **Fork pull requests:** the workflow has no pull-request trigger, so no fork's code runs in it. Keep it that way.
+   **[ADDED 2026-11-28 (main's M86):** a push to `main` starts a round (`push: branches: [main]`). Only main pushes to
+   `main` (setting 3), so the code a push runs is main's own; a push to any other branch starts nothing.**]**
 6. **After the first round,** check that the run's log reads "the network guard: sudo unshare -n -m -i -p, as nobody". A round
    that cannot make that sandbox runs no seat code (every rerun is HEAVY); it is never to be given `--allow-static-guard`
    on the workflow.

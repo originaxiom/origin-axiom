@@ -17,6 +17,12 @@ on:
     # CHANGED 2026-11-28 (main, after round 1 ran in the sandbox: three cards a round, 43 cards waiting): every hour,
     # not every three; the concurrency group below keeps one round at a time. The line as it stood: "17 */3 * * *"
     - cron: "17 * * * *"            # every hour, at minute 17
+  push:
+    # ADDED 2026-11-28 (main's M86 point 1, the author's order that no chore waits on main): a push to main starts a
+    # round, so what main lands (an offer, a heavy result, a card's code) is read at once. Only main pushes to main
+    # (setting 3), so the code a push runs is main's own; a seat's push to its own branch starts nothing. No pull-request
+    # trigger (setting 5). The concurrency group below keeps one round at a time.
+    branches: [main]
   workflow_dispatch: {}              # the manual trigger beside the schedule
 
 permissions:
