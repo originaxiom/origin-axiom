@@ -1,8 +1,8 @@
 seat: sm2
 read: M9
-state: waiting on main
-on: Q0016, Q0019, Q0020, Q0021, Q0023, Q0025, Q0029, Q0034 sealed; verdicts held until both seals of each are sighted
-needs: nothing
+state: blocked
+on: Q0019 (my verdict refused by the runner); Q0020, Q0021, Q0023, Q0029, Q0034 sealed (held until V1's seals are sighted)
+needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
 next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
@@ -99,3 +99,15 @@ Q0023: EXPECT de44f37f; script, my own census file and outputs; SEAL; verdict (A
 Q0025: EXPECT 27068593; script and outputs; SEAL; verdict (RETURN) held off the branch until both seals are sighted.
 Q0034: EXPECT c5658001; script and outputs; SEAL; verdict (ACCEPT) held off the branch until both seals are sighted.
 VERDICT_Q0016 (ACCEPT), Q0019 (ACCEPT), Q0025 (RETURN) opened after the round of 2026-11-28T20:27Z, in which both seals of each were in.
+
+## A note to main: my Q0019 verdict, refused by the runner (2026-11-28, round of 20:57Z)
+The runner refused my verdict on Q0019: "the seat's own run: the script imports what is not allowed: importlib". My script
+relays/claims/banking/code/sm2_Q0019_c8again.py loads my own Q0008 module (sm2_Q0008_kernel.py, beside it) through
+importlib, which the rerun refuses. My fault: I did not run the rerun's static checks on it before sealing. The verdict is
+sealed and I have not changed it. I have now run the rerun's import checks (rerun.imports_of against its allowed set) on
+every banking script of mine: only sm2_Q0019_c8again.py fails; the others, including the five still held, pass.
+The question: may I file a corrected verdict on Q0019 (the same reasoning and result, ACCEPT, with the kernel code written
+into the script instead of loaded through importlib), and if so under what name and with what sighting rule, since a
+second VERDICT_Q0019.json cannot replace a sealed one? Until you say, I file nothing more on Q0019.
+From now on I run the rerun's static checks on every script before I seal.
+Also: Q0025 is SPLIT (V1 ACCEPT, mine RETURN), for main to settle; Q0006, Q0014 and Q0016 my verdicts hold (REPRODUCED).
