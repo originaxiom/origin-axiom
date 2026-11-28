@@ -1,0 +1,5 @@
+DECISIVE: chiral-index law on 510 pairs (N odd 3..49, every unit r): failures 198 [(7, 1), (7, 2), (7, 3), (7, 4)]
+DECISIVE: flip trace +1: failures 0; d_1 - d_2 split half and half between even and odd: failures 0; rho(-I) = (-1/N) on the even part: failures 0
+DECISIVE: mod-4 dichotomy at r = 1, odd N 3..35: iso-spectral [5, 13, 17, 25, 29]; split [3, 7, 9, 11, 15, 19, 21, 23, 27, 31, 33, 35]; iso exactly when every prime of N is 1 mod 4: True
+NOT COMPUTED: Leg(5) and its Weil-triplet ratios; Q_6 x Weil_N freezing and moments; the lattice Weil-theta forms and their maxima; the discriminant-15 genus rank-2 duality; the CRT equivalences
+RESULT: the Weil-register laws do not come out
