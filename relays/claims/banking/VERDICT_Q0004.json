@@ -1,0 +1,21 @@
+{
+ "card": "Q0004",
+ "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation, from the card's definitions and sharing no file with its script, agrees with the card's headline. W+ = L + X + R^-1 and W- = R + L^-1 + X^-1 (W- = W+^T, since a push-forward's transpose is its inverse's) commute exactly, and C W+ C^-1 = W+, on 24 orbits: (3,3,3) mod 27, 81 and 243, every orbit of every leaf mod 7, and every orbit of the cusp's leaf mod 27 (checked reading by reading as multisets of images); my control, X^-1 in place of X in W+, breaks the commutator on 21 of them, so the check can fail. The cusp's leaf mod 27 has 243 readings in orbits of sizes 1, 6, 8, 12, 72, 72, 72: three 72-point sisters, (3,3,3) and (3,3,15) among them. On the orbit of (3,3,15) C has no fixed point, and all 24 charged roots are halves of neutral roots (exact characteristic polynomials; CRT for the charged sector): nothing left out. Fixed points up the tower: the card does not list the elements it tried, so I took my own (K7): 57 freely reduced words in L, R and their inverses of lengths 1 to 8; their fixed-point counts on the orbit of (3,3,3) (0 or 3) are the same at mod 27, 81, 243 and 729, and for 9 of them also at 2187 (orbit 472 392). A first version of my test included unreduced words such as L L^-1, the identity, whose fixed points are the whole orbit and grow with it; the card's 'every element tried' cannot mean the identity, and I left such words out. Not checked: mod 6561 (I stopped at 2187), and the 'sector law' that the card's scope names (S2, double precision) but its definitions do not state, so it is not recomputable from the card; the headline does not rest on it.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0004_walks.py",
+  "sha256": "c24f80add9c1096b",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0004_walks.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0004_walks.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "df6dde6eb48a846d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

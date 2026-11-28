@@ -1,0 +1,21 @@
+{
+ "card": "Q0005",
+ "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation, from the card's definitions and sharing no file with its script, agrees with the card at all five levels. The card does not give M ('as the arc's table gives it'), and every lambda in [2, 6) is 2 sqrt(5 + 4 cos theta) for some theta, so I read M off my own eigenvalue as pi/theta and required it to be an integer: on the largest orbit over the common point (cusp's leaf, every coordinate 0 mod p), of 72, 648, 120, 1176 and 3000 readings at mod 27, 81, 125, 343 and 625, the largest eigenvalue of W below 6 gives pi/theta = 3, 9, 5, 7 and 25 to ten digits (M = N/p^2 at every level). Then exactly: the minimal polynomial of 2 sqrt(5 + 4 cos(pi/M)) over Q (degrees 2, 6, 4, 6, 20) divides charpoly(W) over Z at the first four levels and modulo three 62-bit primes at 625. Control (K8): with M + 1 in place of M the divisibility fails, so the test can fail. Not checked: that this M is the same as the four-move formula's, which the card's title asserts but which rests on B2011's formula, not stated on the card; and the multiplicity, which the scope names but the decisive claim does not use. Scope (K9): 'in the levels run', as the card says; five levels do not make a law at every level. At 625 the test is modulo three primes, as the card's hypotheses say.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0005_rate.py",
+  "sha256": "ff5c0d24a1360d64",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0005_rate.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0005_rate.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "16832a8bf57cc60c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
