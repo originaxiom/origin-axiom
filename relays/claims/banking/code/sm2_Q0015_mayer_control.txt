@@ -1,0 +1,6 @@
+DECISIVE: lambda_1(1) - 1 = -0.604 (32 nodes), -0.604 (40 nodes)
+DECISIVE: lambda_2(1) = -0.1427529681440864612407892; against the Gauss-Kuzmin-Wirsing constant: 0.161
+   lambda_1 - 1 on s = 0.80..1.20: ['-0.343069', '-0.427077', '-0.496374', '-0.554392', '-0.603565', '-0.645674', '-0.682047', '-0.713703', '-0.741431']
+DECISIVE: sign changes of lambda_1 - 1 on the grid: 0 (zero at s = 1: False)
+DECISIVE: d log lambda_1/ds at 1 = -2.28977122356352; against -pi^2/(6 log 2): 0.0834
+RESULT: the card's claim does not come out
