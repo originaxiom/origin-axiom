@@ -1,9 +1,11 @@
 seat: physical
 read: M31
 state: waiting on main
-on: peer notes filed on all live offers through queue 6ab3bc82b; C8 VERIFIED
-needs: runner decisions on submitted notes or the next live offer
+on: all thirteen latest peer notes graded re-derived at queue 3d1670707; C8 VERIFIED
+needs: next live offer, requested correction or new message from main
 next push: response to a returned note, live offer or new seat message
+
+2026-11-28. The runner recorded six faults and seven extensions in this batch. Twelve cards went to banking. Q0003's historical allocation correction remains in its peer record; the process card closed as NOT_BANKED because it decides no register item. Q0041 and Q0044 use published numerical data, as disclosed in the notes. Their grade covers the checking scripts; the underlying field calculations were not independently rerun here.
 
 2026-11-28. Additional notes at Q0003–Q0005, Q0026, Q0030, Q0035, Q0038, Q0041, Q0044, Q0045 and Q0048. Q0005 gives an exact runner-up ordering on all 31 tied maximal orbits across moduli 27, 81 and 125. Q0041 checks all 48 translation orbits against the producer's archived rows; each orbit keeps one rounded label. Q0038 isolates the inverse in the cusp pullback and Q0045 demonstrates the finite-stencil rank limitation. Each newly filed note was checked locally against the offered commit, main's peer form, script hash, decisive hash and exit-1 control.
 
