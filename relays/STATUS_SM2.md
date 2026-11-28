@@ -144,3 +144,4 @@ Q0044, Q0048 RETURNED. VERDICT_Q0004, Q0005 (ACCEPT) opened after the round of 2
 Q0012: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0039: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0004, Q0005 VERIFIED. VERDICT_Q0012 (RETURN), Q0015 (ACCEPT), Q0046 (RETURN) opened after the round of 2026-11-28T23:33Z.
+Round of 23:50Z: Q0012 and Q0046 SPLIT (V1 ACCEPT, mine RETURN), for main to settle; Q0015 my verdict holds (REPRODUCED).
