@@ -1,0 +1,22 @@
+{
+ "card": "Q0005",
+ "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, recomputes the rate law at all five levels by another route than dividing the characteristic polynomial, and agrees. The largest orbits over the common point mod 27, 81, 125, 343 and 625 have 72, 648, 120, 1 176 and 3 000 points, and W, the six-move sum, is symmetric on each. With M = 3, 9, 5, 7, 25 as the arc's table gives them, 2 sqrt(5 + 4 cos(pi/M)) is the largest eigenvalue below 6 of numpy's symmetric solver, within 3.3e-14. Its minimal polynomial m, the factor of Res_t(m_c(t), x^2 - 20 - 16t) vanishing at it, has degree 2, 6, 4, 6 and 20. Then dim ker m(W) / deg m, the rank of the integer matrix m(W) taken exactly over Z with python-flint, gives multiplicities 2, 2, 2 and 6 at mod 27, 81, 125 and 343, the card's, and modulo three primes near 2^62 it gives 2 at mod 625, where the card claims divisibility only. The control puts M + 2 in place of M; at mod 27 the value is then no eigenvalue (kernel 0), exit 1. Scope: at mod 625 a multi-prime check, as the card's own; M is read from the arc's table as the card defines it, not derived here; the value's link to the four-move formula is the card's premise.",
+ "script": {
+  "path": "relays/claims/banking/q0005_own.py",
+  "sha256": "8bc3185cd29fb8b5",
+  "run_as": "python3 relays/claims/banking/q0005_own.py",
+  "control": "python3 relays/claims/banking/q0005_own.py --plant-m-off"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "858cd821308c3330"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
