@@ -1,0 +1,11 @@
+   T_1: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+   T_2: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+   T_3: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+   T_4: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+   T_5: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+   T_6: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+   T_7: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+   T_8: preserves I: True; y at (1,1,1) = [-2.0, 0.0, 2.0]
+DECISIVE: the cone point's spectrum is y = 0, -2, +2 for every m = 1..8: True
+NOT COMPUTED: B1788's exponents on B1785's 41 lines and their comparison; part A, the golden chain's h
+RESULT: the spectra hold; the card is not decidable as filed
