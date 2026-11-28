@@ -1,0 +1,17 @@
+{
+  "card": "Q0040",
+  "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0040/verify_q0040.py",
+    "sha256": "7f56a749f0e5c5c5",
+    "run_as": "python3 relays/claims/peer/peer_q0040/verify_q0040.py",
+    "control": "python3 relays/claims/peer/peer_q0040/control_q0040.py"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "4a841282d67dcf14"
+  },
+  "note": "Independently re-derived and extended with zero shared code from a freshly extracted SnapPy 3.3.2 fundamental-group census of rule K (all N = 1199 orientable one-cusped manifolds with <= 6 tetrahedra). Exhaustive homomorphism enumeration onto 2T = SL(2,3), 2O, and 2I = SL(2,5) modulo Aut(G) reproduces 384/1199 reaching 2T, 304/1199 at m004's exact count 2, 362/1199 reaching 2O, 609/1199 reaching 2I, 926/1199 reaching any exceptional label, per-tetrahedron counts (2: 2/2, 3: 1/9, 4: 21/52, 5: 74/223, 6: 286/913), m004 = (2, 0, 0, 1), 400/400 per-object agreement with B993, 1199/1199 Z/3 surjections matching 3^(rk_F3 H1) - 1, 0/1041 (Z/2)^3 surjections on two-generator groups, and the object-independent post-E6 steps (Z6 kernel, 1D su(3)+su(2) commutant proportional to (2,2,2,-3,-3), sin^2 theta_W = 3/8). Extended by proving directly from the exact weight sets of E6 (minuscule 27), E7 (minuscule 56), and E8 (minimal adjoint 248) that -W_56 = W_56 and -W_248 = W_248 (strictly self-conjugate, zero net chirality) whereas -W_27 != W_27, discharging the uncomputed citation explaining why the higher-rate 2I -> E8 (609/1199) and 2O -> E7 (362/1199) routes cannot start a chiral cascade."
+}

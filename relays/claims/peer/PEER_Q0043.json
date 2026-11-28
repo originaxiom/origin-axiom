@@ -1,0 +1,17 @@
+{
+  "card": "Q0043",
+  "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0043/verify_q0043.py",
+    "sha256": "33c1a09c23b918ed",
+    "run_as": "python3 relays/claims/peer/peer_q0043/verify_q0043.py",
+    "control": "python3 relays/claims/peer/peer_q0043/control_q0043.py"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "d99a2e9f133ef0ea"
+  },
+  "note": "Independently re-derived and extended in exact rational and cyclotomic arithmetic with zero shared code or float tolerances. Verified Mp2(Z) relations of rho(S) = zeta_8 P and rho(T) = zeta_8 L^-1, C8's chi_{3/2+12n}(rho) = 3n (n = 0..4), independent Gaussian-rational q^(1/8)-series dimensions (3 and 6 at O(delta) and O(2 delta), plus stable dimension 3 at all four positive-m condition-0 data (4,17), (12,17), (0,21), (8,21)), det(rho (x) chi_eta^a) = chi_eta^(9+3a mod 24) (admissible iff m = 5 - r mod 8, excluding m = 0 and +-24 for every r), k = r + m mod 24 in {5, 13, 21}, and E8 -> (E6 x A2)/Z3 Dynkin indices (6 on 27, 4 on 16, 2 on 10) proving K2's anomaly equivalence. Extended by replacing B1641's floating-point SVD pieces on puncture conditions V2, V4, and L6 with the exact algebraic decomposition L6 = P3 (x) C^2_{2O} = (1_triv (x) C^2_{2O}) (+) (2_std (x) C^2_{2O}) = V2 (+) V4 over Q(zeta_8), proving in pure Fraction arithmetic across both valid (S, T) identifications that |I(r, cond, m)| = 3 holds at exactly W134's 12 data with least |m| = 17."
+}
