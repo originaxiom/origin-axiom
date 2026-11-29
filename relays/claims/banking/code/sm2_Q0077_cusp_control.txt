@@ -1,0 +1,8 @@
+DECISIVE: over Z: R^-1 L = C True, L^-1 R = C^-1 True, tau K_cusp tau = K_cusp^-1 True; Jacobian of K_cusp 1, of tau -1
+DECISIVE: |O_9| = 8, ord(L) there 4; mod 243: [L^4, R^4] = K_cusp^-3 True; K_p = K_cusp^-3 (L^4 R^-4)^9 fixes (3,3,3) True, maps (3,3,6) to (165, 84, 6), has order 3
+DECISIVE: on O_243: [C, W_+] = 0, [C, W_-] = 0, tau W_+ tau - W_- = 0, [W_+, W_-] = 0 (largest entries)
+DECISIVE: on the six curved bundles B_{j,m}: W_norm|_q^2 = 3 Pi_q + Pi_q T_cusp Pi_q to 3.5e+00; J_hat_cusp Hermitian to 1.6e-14
+DECISIVE: T_cusp on B_{0,1}: -3, 0, 3 among its eigenvalues in each sector [False, False, False]
+DECISIVE: Tr_{q=1}(J_hat_cusp) - Tr_{q=2}(J_hat_cusp) on B_{j,m}: {(0, 1): 0, (0, 2): 0, (1, 1): 0, (1, 2): 0, (2, 1): 0, (2, 2): 0}
+NOT COMPUTED: the K_27 summands of B_{j,m} and J_hat_cusp's core, quotients N_0, N_+, N_- and commutator ranks [18, 14, 16] on them; everything at mod 729 (|G_6| = 114791256, H_6 of order 2187 and its commutator 27, A_6 and its duals, the 81 bundles, [34992, 17280, 216], [74, 71, 71] and the [23, 24, 25] staircase): beyond what I can certify within one card
+RESULT: integer holds, words holds, weave holds, bundles fails; the card is not decidable by me in full
