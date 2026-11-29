@@ -5,7 +5,7 @@
  "commit": "4d6a18967d28ea18c925badc93944f26ec52202c",
  "card_path": "relays/claims/CLAIM_2026-11-29_agy_c84_refile_q0028_two_counts_prime5_parabolic_systoles_leg5_golden_walk_and_bloch_sos.md",
  "title": "Two-counts all-prime P^1(F_p) classification, unique p = 5 parabolic (3, 3, 3) systole split and Leg(5) golden walk, diagonal O_27 x Fiber_p bundles, and full-Bloch-sphere PF5 SOS systole selection (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-29T20:32:10Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ]
 }

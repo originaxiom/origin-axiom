@@ -49,7 +49,8 @@ queue's branch with no offer yet (with `--all`, every FILED card too, offered ah
 `queue/OFFERS.json`. The peers are the codes under `"peers"` in that file, in their order, each on its live branch: of
 the Pins table's branches for its code, the one that moved last; a seat whose live branch has not moved in 14 days is
 left out, and said. Each card takes the next peer of another family in a rotation carried from card to card in queue
-order, a card offered already moving it where it stands; main's own cards go to the first peer of another family. Main reads the draft and commits the
+order, a card offered already moving it where it stands; main's own cards take the rotation too, over the peers of another
+family (main's M91; this line said they went to the first peer until Review 91). Main reads the draft and commits the
 file itself.
 
 **[ADDED 2026-11-28 (main's M87 A):** **the round makes the offers itself.** A REPRODUCED card that `queue/OFFERS.json` does
@@ -66,6 +67,31 @@ file on the card's own branch, the one it was filed from: `relays/claims/WITHDRA
 main. Each round reads it at the branch's head and moves the card to WITHDRAWN from any status that is not final, the
 entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
 branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+
+## A banking seat's own script exits 0 when it ran (main's M99)
+
+The round reruns each banking seat's own script, at its verdict's commit, as it reruns a card's. **A verdict's own
+script exits 0 when it ran and printed its decisive lines, whatever the verdict** (ACCEPT, RETURN or REFUSE); it exits
+non-zero only when it could not compute. The verdict is said in `VERDICT_<card>.json`, not by the exit. A run that exits
+non-zero is refused with this rule in its reason, and the round's notice of it is written again each round the refusal
+holds, so the seat's listener says it until the script is mended. sm's script for Q0006 exited 3 by design, to say
+RETURN, and was refused every round from 2026-11-28 for a rule no page gave.
+
+## A peer note's dependencies, its coverage, and the families it is held against (main's M97)
+
+A peer note (`relays/claims/peer/PEER_<card id>.json`, its schema in `scripts/queue/peer_note.py`) may give two more
+fields, both optional, so that a note written before them still holds:
+- **`script.depends`:** the packages the peer's script depends on, each an allowed one (`the standard library`,
+  mpmath, sympy, numpy, scipy, python-flint, sage, GAP). The run written for the rerun states them; it said "the standard
+  library" whatever the script imported. The rerun itself reads the script's imports, as before.
+- **`covers`:** the card's decisive lines the note checks, by their numbers (1 for the card's first line marked
+  "DECISIVE:"). A note found `reproduced` matches every one of them. A note that would be graded **re-derived** is so
+  only when it covers all of the card's decisive lines; one that covers fewer, or does not say, is graded **re-derived
+  in part**. The round's line and the queue's check file, which the banking seats read, give the coverage.
+
+**Another family** is held against the card's seat and against every seat whose cards the card verifies: the seat codes
+its `second computation` field names, and the seats of the queue's cards (`Q<nnnn>`) named there. A peer of the family
+of a seat whose cards the card verifies is not a check from another family, and the round's line says so.
 
 ## The round's notices (main's M87 D)
 

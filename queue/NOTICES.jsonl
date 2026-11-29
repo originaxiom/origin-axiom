@@ -640,3 +640,17 @@
 {"at": "2026-11-29T20:08:50Z", "branch": null, "card": "Q0076", "text": "Q0076 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T20:08:50Z; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T20:08:50Z", "branch": null, "card": "Q0092", "text": "Q0092 at banking: both seals first sighted by 2026-11-29T20:08:50Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T20:08:50Z", "branch": null, "card": "Q0108", "text": "Q0108 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T20:08:50Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0116", "text": "Q0116: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_metaplectic_spin_tower_single_tick.md (found on its branch)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0117", "text": "Q0117: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_weil_chiral_index_laws_refiled_v2.md (found on its branch; refiles Q0115)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0115", "text": "Q0115 is refiled by Q0117, and is not taken further"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0116", "text": "Q0116 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0117", "text": "Q0117 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0116", "text": "Q0116 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0117", "text": "Q0117 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0032", "text": "Q0032 SPLIT (the banking verdicts: REFUSE and RETURN)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0045", "text": "Q0045 at banking: both seals first sighted by 2026-11-29T20:32:10Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0092", "text": "Q0092 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0093", "text": "Q0093 at banking: both seals first sighted by 2026-11-29T20:32:10Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0102", "text": "Q0102 at banking: both seals first sighted by 2026-11-29T20:32:10Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0103", "text": "Q0103 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-29T20:32:10Z", "branch": null, "card": "Q0032", "text": "Q0032 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
