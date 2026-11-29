@@ -1,0 +1,40 @@
+{
+  "all_rpf_pass": true,
+  "card": "AGY-C80-COUNTERCHECK",
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "independent_results": {
+    "box3000_greedy_descent_pos_mix_total": [
+      70,
+      210,
+      280
+    ],
+    "nome_1e6_bracket": [
+      4333,
+      4334
+    ],
+    "sigma2_sigma1_1e6_bracket": [
+      481251,
+      481252
+    ],
+    "sigma3_sigma1_1e6_bracket": [
+      412668,
+      412669
+    ],
+    "systole_1e6_bracket": [
+      145898,
+      145899
+    ],
+    "systole_nome_ratio_bracket": [
+      33,
+      34
+    ]
+  },
+  "rpf_gates": {
+    "RPF1_greedy_descent_box3000_and_nonzero_z_theta_equivariance": true,
+    "RPF2_pentagonal_eta_de_quadrature_432_and_scale_brackets": true,
+    "RPF3_triple_product_abstruse_poisson_p631_and_lambert_E2hat": true,
+    "RPF4_list_convolution_wronskian_cayley_and_5_haar_scramblings": true,
+    "RPF5_zero_discrepancies_against_c80_out_json": true
+  }
+}
