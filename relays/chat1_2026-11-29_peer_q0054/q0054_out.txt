@@ -1,0 +1,5 @@
+DECISIVE: M1 288 primitive pairs, 240 5-part, in fibers [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14] with sizes [30, 15, 20, 15, 10, 30, 15, 20, 30, 10, 30, 15]; 48 elsewhere: True; as the card says: True
+DECISIVE: M2 T keeps every fiber: True; T-orbits per chord [1, 1, 2, 1, 2, 1, 1, 2, 1, 2, 1, 1], 16 in all; as the card says: True
+  non-5-part fibers j = 0, 5, 10, 15: sizes [4, 24, 12, 8], T-orbits [4, 4, 4, 4]
+DECISIVE: M3 (Z/30)^x / {+-1} = [1, 7, 11, 13] with orders {1: 1, 7: 4, 11: 2, 13: 4}, cyclic: True; orbits on J_12 [[1, 7, 11, 13], [2, 4, 8, 14], [3, 9], [6, 12]]; as the card says: True
+DECISIVE: VERDICT: the card holds where this seat checks it (M1-M3): True; failing: []
