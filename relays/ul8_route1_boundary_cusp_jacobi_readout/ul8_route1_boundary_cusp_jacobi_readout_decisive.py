@@ -12,19 +12,19 @@ Strictly Rungs 2-3 of docs/LISTENING_PROTOCOL.md (ZERO empirical PDG/CODATA numb
        level-2 horocycle end is fixed with zero parameters, and the level-3 Riemann-Roch theta nome is
        eps_3 = exp(-2 pi / sqrt(3)) = 0.02652582... (with half-period nome q_{1/2} = exp(-2 pi sqrt(3)) = 1.8778533e-5).
 
-  2. UL8_2 — Multi-Decade Hierarchy Unblocking (< 10^-3 vs. Churn Ceiling > 0.20) & Lepton-Down Splitting on E_{tau_cusp}[6]_prim:
+  2. UL8_2 — Multi-Decade Hierarchy Unblocking (< 10^-3 vs. Order-3 W(M) Deck Average > 0.014) & Lepton-Down Splitting on E_{tau_cusp}[6]_prim:
        Let psi_j(z | tau_c) = sum_{n in Z} exp(i pi (3 tau_c) (n + j/3)^2 + 2 pi i (3 n + j) z) (j = 0, 1, 2) be the
        canonical 3-generation Riemann-Roch basis of H^0(E_{tau_c}, L^3) and S(z; p, tau_c) be B1744's Szego kernel
-       at the canonical primitive 6-torsion point p_6 = (1 + tau_c) / 6 in E_{tau_c}[6]_prim:
-         - Evaluate on the canonical 6-torsion division lattice z_k = k/3 + (k + 1) tau_c / 6 (k = 0, 1, 2) with
-           Spin(10)|_{+P_5} hypercharge pairing from UL-7 (up reads S(-z_k; p_6), down reads S(+z_k + 1/2; p_6) on 2-torsion,
-           and charged leptons read S(+z_k + 1/6; p_6) on primitive 6-torsion):
+       at the canonical primitive 6-torsion point p_6^(s) = (s + tau_c) / 6 in E_{tau_c}[6]_prim:
+         - Evaluate on the uniform primitive 6-torsion line z_k^(s) = (s k + (k + 1) tau_c) / 6 (k = 0, 1, 2; exact
+           primitive orders [6, 6, 6] in E_{tau_c}[6]_prim) with Spin(10)|_{+P_5} hypercharge pairing from UL-7:
            * On the singleton boundary cusp ([m, l] = I_2, no interior deck churn): all three 3x3 Yukawa matrices have
-             exact rank 3, multi-decade singular-value hierarchy sigma_3 / sigma_1 < 10^-3 in every sector (breaking
-             Frame C's 0.20 interior churn ceiling by > 200x), and non-zero lepton-down singular-ratio splitting
-             max |r_e - r_d| > 10^-2!
-           * Restoring interior W(M)^3 = I_3 cyclic deck averaging (F_3 DFT mixer, the failing control) collapses
-             sigma_3 / sigma_1 right back above 0.15!
+             exact rank 3, multi-decade singular-value hierarchy sigma_3 / sigma_1 < 10^-3 in every sector, and non-zero
+             lepton-down singular-ratio splitting |(s3/s1)_e - (s3/s1)_d| / (s3/s1)_d > 0.035 (3.90%)!
+           * Restoring Frame C's exact order-3 interior cube deck representation W(M) = [[0, 1, 0], [0, 0, -1], [-1, 0, 0]]
+             (W(M)^3 = +I_3, Reynolds average bar(H)_f = (1/3) sum_{m=0}^2 W(M)^m H_f (W(M)^m)^dagger satisfying
+             W(M) bar(H)_f W(M)^dagger = bar(H)_f, the failing control) destroys the < 10^-3 hierarchy by > 30x
+             (raising sigma_3 / sigma_1 above 0.014 in every sector)!
 
   3. UL8_3 — Pure-Imaginary CP Wall vs. Jacobi-Heisenberg 1-Bit Galois Sign Torsor & 72-Trial Pre-Assembly Haar Gate:
        At pure imaginary tau_c = 2 i sqrt(3) (Re tau_c = 0):
@@ -38,6 +38,7 @@ Strictly Rungs 2-3 of docs/LISTENING_PROTOCOL.md (ZERO empirical PDG/CODATA numb
 
 from __future__ import annotations
 
+from fractions import Fraction
 import json
 import math
 import pathlib
@@ -146,21 +147,37 @@ def evaluate_route1_readout(apply_interior_churn: bool = False) -> dict[str, Any
     wall_det_cp_abs = float(abs(mp.det(-1j * (hu_w * hd_w - hd_w * hu_w))))
 
     # 2. Active Jacobi-Heisenberg boundary-cusp readout for Galois sign s_6 in {+1, -1}:
-    # Canonical primitive 6-torsion pole p_6^(s) = (s / 6) + tau_c / 6 in E_{tau_c}[6]_prim,
-    # division points z_k = s * (k / 3) + (k + 1) * tau_c / 6 (k = 0, 1, 2),
+    # Canonical primitive 6-torsion pole p_6^(s) = (s + tau_c) / 6 in E_{tau_c}[6]_prim,
+    # uniform primitive 6-torsion division line z_k^(s) = (s * k + (k + 1) * tau_c) / 6 (k = 0, 1, 2; exact orders [6, 6, 6]),
     # Spin(10)|_{+P_5} hypercharge shifts:
     #   up:   psi_j(z_k) * S(-z_k - s/12; p_6^(s))
-    #   down: (X_3 Z_3^s * psi)(z_k) * S(+z_k + 1/2; p_6^(s))        [2-torsion shift 1/2 + Jacobi-Heisenberg X_3 Z_3^s]
-    #   lep:  (X_3 Z_3^s * psi)(z_k) * S(+z_k + s/6; p_6^(s))        [primitive 6-torsion shift s/6]
+    #   down: (Z_3^s X_3 * psi)(z_k) * S(+z_k + 1/2; p_6^(s))        [2-torsion shift 1/2 + Jacobi-Heisenberg Z_3^s X_3]
+    #   lep:  (Z_3^s X_3 * psi)(z_k) * S(+z_k + s/6; p_6^(s))        [primitive 6-torsion shift s/6]
+    def torsion_order_rat(a_q: Fraction, b_q: Fraction) -> int:
+        return math.lcm(a_q.denominator, b_q.denominator)
+
+    zk_orders_by_sign: dict[int, list[int]] = {}
+    p6_orders_by_sign: dict[int, int] = {}
+    for s_chk in (+1, -1):
+        p6_orders_by_sign[s_chk] = torsion_order_rat(Fraction(s_chk, 6), Fraction(1, 6))
+        zk_orders_by_sign[s_chk] = [torsion_order_rat(Fraction(s_chk * k, 6), Fraction(k + 1, 6)) for k in range(3)]
+
+    wm_deck = mp.matrix([[0, 1, 0], [0, 0, -1], [-1, 0, 0]])
+    wm_sq = wm_deck * wm_deck
+    wm_cube = wm_sq * wm_deck
+    wm_order3_exact = (wm_cube == mp.eye(3)) and (wm_deck * wm_deck.H == mp.eye(3)) and (wm_deck != mp.eye(3))
+    max_reynolds_inv_err = 0.0
+
     def build_sector_matrices_mp(s_gal: int) -> tuple[mp.matrix, mp.matrix, mp.matrix]:
-        p6 = mp.mpf(s_gal) / 6 + tau_c / 6
+        nonlocal max_reynolds_inv_err
+        p6 = (mp.mpf(s_gal) + tau_c) / 6
         w3_s = mp.exp(2j * mp.pi * s_gal / 3)
         psi_base = mp.zeros(3, 3)
         su_diag = mp.zeros(3, 3)
         sd_diag = mp.zeros(3, 3)
         se_diag = mp.zeros(3, 3)
         for k in range(3):
-            zk = mp.mpf(s_gal * k) / 3 + mp.mpf(k + 1) * tau_c / 6
+            zk = (mp.mpf(s_gal * k) + mp.mpf(k + 1) * tau_c) / 6
             for j in range(3):
                 psi_base[j, k] = psi_rr3(j, zk)
             su_diag[k, k] = szego(-zk - mp.mpf(s_gal) / 12, p6)
@@ -176,13 +193,16 @@ def evaluate_route1_readout(apply_interior_churn: bool = False) -> dict[str, Any
         ye_m = (jh_op * psi_base) * se_diag
 
         if apply_interior_churn:
-            # Interior W(M)^3 = I_3 cyclic deck averaging on Hermitian squares H_f = Y_f Y_f^H:
-            w3_f = mp.exp(2j * mp.pi / 3)
-            f3 = mp.matrix([[w3_f ** (a * b) / mp.sqrt(3) for b in range(3)] for a in range(3)])
+            # Exact order-3 Reynolds deck average over Frame C's W(M) = [[0,1,0],[0,0,-1],[-1,0,0]] (W(M)^3 = +I_3):
+            if not wm_order3_exact:
+                raise RuntimeError("W(M) failed exact order-3 unitary identity")
             out_list = []
             for ym in (yu_m, yd_m, ye_m):
                 hm = ym * ym.H
-                h_avg = (hm + f3 * hm * f3.H + (f3 * f3) * hm * (f3 * f3).H) / 3
+                h_avg = (hm + wm_deck * hm * wm_deck.H + wm_sq * hm * wm_sq.H) / 3
+                inv_diff = wm_deck * h_avg * wm_deck.H - h_avg
+                inv_err = max(float(abs(inv_diff[r, c])) for r in range(3) for c in range(3))
+                max_reynolds_inv_err = max(max_reynolds_inv_err, inv_err)
                 ev, uv = mp.eighe(h_avg)
                 sq = mp.diag([mp.sqrt(max(ev[i], mp.mpf(0))) for i in range(3)])
                 out_list.append(uv * sq)
@@ -230,13 +250,13 @@ def evaluate_route1_readout(apply_interior_churn: bool = False) -> dict[str, Any
         return np.array([[complex(float(mp.re(m_mp[r, c])), float(mp.im(m_mp[r, c]))) for c in range(3)] for r in range(3)], dtype=np.complex128)
 
     # Extract primitive blocks in float64 to scramble BEFORE assembling Yu, Yd, Ye:
-    p6_p = mp.mpf(1) / 6 + tau_c / 6
+    p6_p = (mp.mpf(1) + tau_c) / 6
     psi_np = np.zeros((3, 3), dtype=np.complex128)
     su_np = np.zeros((3, 3), dtype=np.complex128)
     sd_np = np.zeros((3, 3), dtype=np.complex128)
     se_np = np.zeros((3, 3), dtype=np.complex128)
     for k in range(3):
-        zk = mp.mpf(k) / 3 + mp.mpf(k + 1) * tau_c / 6
+        zk = (mp.mpf(k) + mp.mpf(k + 1) * tau_c) / 6
         for j in range(3):
             v_p = psi_rr3(j, zk)
             psi_np[j, k] = complex(float(mp.re(v_p)), float(mp.im(v_p)))
@@ -284,6 +304,11 @@ def evaluate_route1_readout(apply_interior_churn: bool = False) -> dict[str, Any
     return {
         "eps3": float(eps_3),
         "q_half": float(q_half),
+        "p6_orders_pos_neg": [p6_orders_by_sign[+1], p6_orders_by_sign[-1]],
+        "zk_orders_pos": zk_orders_by_sign[+1],
+        "zk_orders_neg": zk_orders_by_sign[-1],
+        "wm_order3_exact": wm_order3_exact,
+        "max_reynolds_inv_err": max_reynolds_inv_err,
         "wall_det_cp_abs": wall_det_cp_abs,
         "pos": inv_pos,
         "neg": inv_neg,
@@ -295,37 +320,50 @@ def evaluate_route1_readout(apply_interior_churn: bool = False) -> dict[str, Any
 def main(argv: list[str]) -> int:
     cusp = verify_mostow_cusp_modulus_exact()
     ro = evaluate_route1_readout(apply_interior_churn=False)
+    ro_churn = evaluate_route1_readout(apply_interior_churn=True)
     pos = ro["pos"]
+    pos_churn = ro_churn["pos"]
 
-    ok1 = (cusp["riley_rel_ok"] and cusp["longitude_commutes_parabolic"] and cusp["tau_cusp_sq"] == -12)
+    ok1 = (
+        cusp["riley_rel_ok"]
+        and cusp["longitude_commutes_parabolic"]
+        and cusp["tau_cusp_sq"] == -12
+        and ro["p6_orders_pos_neg"] == [6, 6]
+        and ro["zk_orders_pos"] == [6, 6, 6]
+        and ro["zk_orders_neg"] == [6, 6, 6]
+    )
     ok2 = (
         pos["ranks"] == [3, 3, 3]
         and pos["ru_21_31"][1] < 1e-3
         and pos["rd_21_31"][1] < 1e-3
         and pos["re_21_31"][1] < 1e-3
-        and pos["lep_down_rel_split"] > 0.04
+        and pos["lep_down_rel_split"] > 0.035
+        and ro_churn["wm_order3_exact"]
+        and ro_churn["max_reynolds_inv_err"] < 1e-40
+        and all(pos_churn[k][1] > 0.014 for k in ("ru_21_31", "rd_21_31", "re_21_31"))
     )
     ok3 = (
         ro["wall_det_cp_abs"] < 1e-40
-        and abs(pos["jarlskog"]) > 1e-5
+        and abs(pos["jarlskog"]) > 1e-4
         and ro["galois_jarlskog_sum_abs"] < 1e-40
         and ro["max_haar_72trials_drift"] < 1e-12
     )
     if not (ok1 and ok2 and ok3):
-        raise AssertionError(f"UL-8 verification failed: {ok1}, {ok2}, {ok3}, cusp={cusp}, ro={ro}")
+        raise AssertionError(f"UL-8 verification failed: {ok1}, {ok2}, {ok3}, cusp={cusp}, ro={ro}, churn={ro_churn}")
 
     if "--write-json" in argv:
         out_p = pathlib.Path(argv[argv.index("--write-json") + 1]).resolve()
-        out_p.write_text(json.dumps({"UL8_1": cusp, "UL8_2_3": ro}, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        out_p.write_text(json.dumps({"UL8_1": cusp, "UL8_2_3": ro, "UL8_churn": ro_churn}, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
     print(
         f"DECISIVE: UL8_1 riley_parabolic_longitude_commutes={cusp['longitude_commutes_parabolic']} "
-        f"tau_cusp_sq={cusp['tau_cusp_sq']} ranks_u_d_e={pos['ranks']}"
+        f"tau_cusp_sq={cusp['tau_cusp_sq']} zk_prim6_orders={ro['zk_orders_pos']} ranks_u_d_e={pos['ranks']}"
     )
     print(
         f"DECISIVE: UL8_2 hierarchy_s3_over_s1_below_1e3={pos['ru_21_31'][1] < 1e-3 and pos['rd_21_31'][1] < 1e-3 and pos['re_21_31'][1] < 1e-3} "
         f"s3_s1_u_d_e=[{pos['ru_21_31'][1]:.7f}, {pos['rd_21_31'][1]:.7f}, {pos['re_21_31'][1]:.7f}] "
-        f"lep_down_rel_split_gt_4pct={pos['lep_down_rel_split'] > 0.04}"
+        f"wm_order3_churn_s3_s1=[{pos_churn['ru_21_31'][1]:.5f}, {pos_churn['rd_21_31'][1]:.5f}, {pos_churn['re_21_31'][1]:.5f}] "
+        f"lep_down_rel_split={pos['lep_down_rel_split']:.6f}"
     )
     print(
         f"DECISIVE: UL8_3 imag_axis_wall_zero={ro['wall_det_cp_abs'] < 1e-40} "

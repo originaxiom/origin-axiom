@@ -87,13 +87,21 @@ def verify_jacobi_product_readout() -> tuple[list[float], float]:
             acc += mp.exp(-6 * mp.pi * mp.sqrt(3) * (sh * sh) + 2j * mp.pi * (3 * sh) * z_v)
         return acc
 
-    p6 = mp.mpf(1) / 6 + tau_c / 6
+    p6 = (mp.mpf(1) + tau_c) / 6
     psi_m = mp.zeros(3, 3)
     su = mp.zeros(3, 3)
     sd = mp.zeros(3, 3)
     se = mp.zeros(3, 3)
+
+    def is_lattice_pt(w_v: mp.mpc) -> bool:
+        b_coord = mp.im(w_v) / mp.im(tau_c)
+        a_coord = mp.re(w_v)
+        return abs(a_coord - mp.nint(a_coord)) < mp.mpf("1e-35") and abs(b_coord - mp.nint(b_coord)) < mp.mpf("1e-35")
+
     for k in range(3):
-        zk = mp.mpf(k) / 3 + mp.mpf(k + 1) * tau_c / 6
+        zk = (mp.mpf(k) + mp.mpf(k + 1) * tau_c) / 6
+        if not (is_lattice_pt(6 * zk) and all(not is_lattice_pt(d * zk) for d in (1, 2, 3))):
+            raise AssertionError(f"z_{k} is not a primitive order-6 torsion point in E_{{tau_c}}[6]_prim")
         for j in range(3):
             psi_m[j, k] = psi_dual(j, zk)
         su[k, k] = sz(-zk - mp.mpf(1) / 12, p6)
@@ -125,17 +133,31 @@ def verify_jacobi_product_readout() -> tuple[list[float], float]:
     jvs = abs(float(mp.im(vms[0, 0] * vms[1, 1] * mp.conj(vms[0, 1]) * mp.conj(vms[1, 0]))))
     if abs(jv - jvs) > 1e-30:
         raise AssertionError("Cayley unitary invariance failed")
+
+    # Independently check order-3 Frame C W(M) Reynolds average invariance & >30x hierarchy jump:
+    wm = mp.matrix([[0, 1, 0], [0, 0, -1], [-1, 0, 0]])
+    if wm * wm * wm != mp.eye(3):
+        raise AssertionError("W(M)^3 != I_3")
+    for h_sec in (hu, hd, he):
+        h_bar = (h_sec + wm * h_sec * wm.H + (wm * wm) * h_sec * (wm * wm).H) / 3
+        if max(float(abs((wm * h_bar * wm.H - h_bar)[r, c])) for r in range(3) for c in range(3)) > 1e-35:
+            raise AssertionError("W(M) Reynolds average failed W(M)-invariance")
+        ev_b, _ = mp.eighe(h_bar)
+        if float(mp.sqrt(ev_b[0] / ev_b[2])) <= 0.014:
+            raise AssertionError("Order-3 W(M) Reynolds average failed >0.014 churn check")
+
     return s3_s1, jv
 
 
 def main() -> int:
     verify_snappy_m004_cusp_modulus()
     s3_s1, jv = verify_jacobi_product_readout()
-    if not (all(r < 1e-3 for r in s3_s1) and jv > 1e-5):
+    if not (all(r < 1e-3 for r in s3_s1) and jv > 1e-4):
         raise AssertionError(f"Referee UL-8 bounds failed: s3_s1={s3_s1}, |J|={jv}")
     print(
         f"PASS: referee_ul8_route1_boundary_cusp_jacobi_readout independently verified SnapPy m004 tau_cusp^2=-12, "
-        f"s3/s1={[round(x, 7) for x in s3_s1]} (<1e-3), and Cayley-invariant |J|={jv:.8f} (0 discrepancies)."
+        f"primitive [6, 6, 6] torsion locus, s3/s1={[round(x, 7) for x in s3_s1]} (<1e-3 vs >0.014 order-3 W(M) churn), "
+        f"and Cayley-invariant |J|={jv:.8f} (0 discrepancies)."
     )
     return 0
 

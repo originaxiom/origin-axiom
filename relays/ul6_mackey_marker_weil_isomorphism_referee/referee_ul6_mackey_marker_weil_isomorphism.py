@@ -196,9 +196,25 @@ def main() -> int:
                     if m1 == 0 or m1 != m2:
                         raise AssertionError(f"Ninth-root polynomial multiplicity mismatch at j={j_b}: m1={m1}, m2={m2}")
 
+    # Universal Cayley-Hamilton check over Z[a,b,c,d] for ALL SL_2(Z) reversers g M = M^-1 g of M = [[2,1],[1,1]]:
+    a_s, b_s, c_s, d_s = sp.symbols("a b c d")
+    g_sym = sp.Matrix([[a_s, b_s], [c_s, d_s]])
+    m_sym = sp.Matrix([[2, 1], [1, 1]])
+    minv_sym = sp.Matrix([[1, -1], [-1, 2]])
+    sol_lin = sp.solve(list(g_sym * m_sym - minv_sym * g_sym), [c_s, d_s])
+    g_sub = g_sym.subs(sol_lin)
+    if sp.simplify(g_sub.trace()) != 0:
+        raise AssertionError("Expected universal trace(g) == 0 for every reverser of M = [[2,1],[1,1]]")
+    # By Cayley-Hamilton, tr(g) = 0 and det(g) = 1 => g^2 + I_2 = 0 => ord(g) = 4, ord(tau_amph) = 4!
+    det_expr = sp.expand(g_sub.det())
+    g_sq_mod = sp.expand(g_sub * g_sub + det_expr * sp.eye(2))
+    if g_sq_mod != sp.zeros(2):
+        raise AssertionError("Universal g^2 == -det(g) I_2 failed")
+
     print(
         "PASS: referee_ul6_mackey_marker_weil_isomorphism certified exact integer characteristic-polynomial identities "
-        "P_{j,j}(y) == (y^3 - 81 y)^2 P_{j,other}(y) and exact (y^3 - 27 y +- 27) ninth-root multiplicities over Z via flint (0 floats, 0 discrepancies)."
+        "P_{j,j}(y) == (y^3 - 81 y)^2 P_{j,other}(y), exact (y^3 - 27 y +- 27) ninth-root multiplicities over Z via flint, "
+        "and universal order-4 SL_2(Z) reverser law g^2 = -I_2 on m004 (0 floats, 0 discrepancies)."
     )
     return 0
 

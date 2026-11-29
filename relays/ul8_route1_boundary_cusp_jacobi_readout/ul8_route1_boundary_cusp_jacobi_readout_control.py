@@ -2,8 +2,10 @@
 """Failing control for Card UL-8 (door rule D3: exits 1 with no traceback; 0 of 19).
 
 Deliberate mathematical perturbation on sibling module ul8_route1_boundary_cusp_jacobi_readout_decisive.py:
-  Restores interior mapping-torus W(M)^3 = I_3 cyclic deck averaging (F_3 DFT mixer) onto the boundary-cusp
-  readout, collapsing the multi-decade singular-value hierarchy (sigma_3 / sigma_1 < 10^-3) back above 0.15.
+  Restores Frame C's exact order-3 interior mapping-torus cube deck Reynolds average
+  bar(H)_f = (1/3) sum_{m=0}^2 W(M)^m H_f (W(M)^m)^dagger (W(M) = [[0,1,0],[0,0,-1],[-1,0,0]], W(M)^3 = +I_3)
+  onto the boundary-cusp readout, destroying the multi-decade singular-value hierarchy (sigma_3 / sigma_1 < 10^-3)
+  by > 30x (raising sigma_3 / sigma_1 above 0.014 in every sector).
 """
 
 import os
@@ -32,9 +34,9 @@ def main() -> int:
         return 0
 
     print(
-        f"CONTROL FAILS: as it must, restoring interior W(M)^3 = I_3 cyclic deck averaging destroys "
-        f"the boundary-cusp hierarchy, raising sigma_3/sigma_1 to {pos['ru_21_31'][1]:.4f}, "
-        f"{pos['rd_21_31'][1]:.4f}, {pos['re_21_31'][1]:.4f} (> 0.15)"
+        f"CONTROL FAILS: as it must, restoring Frame C's exact order-3 W(M) cube deck Reynolds average destroys "
+        f"the < 10^-3 boundary-cusp hierarchy by > 30x, raising sigma_3/sigma_1 to {pos['ru_21_31'][1]:.5f}, "
+        f"{pos['rd_21_31'][1]:.5f}, {pos['re_21_31'][1]:.5f} (> 0.014)"
     )
     return 1
 

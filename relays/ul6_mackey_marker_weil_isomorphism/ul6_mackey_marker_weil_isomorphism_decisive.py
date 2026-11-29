@@ -27,10 +27,13 @@ Proves and certifies four linked theorems:
            (4 - 1 = +3 modes at both mod 27 and mod 81).
 
   3. Continuum Amphicheiral Spinor Orientation Torsor on m004 (S02 / P-374 / LISTENING 28):
-       On the figure-eight complement m004 (mapping torus of LR = [[2, 1], [1, 1]]), the orientation-reversing involution
-       tau_amph(x, s) = (g x, 1 - s) with g = L^-1 R^2 = [[-1, -1], [2, 1]] (det(d tau_amph) = -1) exchanges the two
-       faithful SL_2(Z[w]) hyperbolic holonomy classes rho_1 <-> conj(rho_1) (w <-> w^2, i.e. B_1 <-> B_2) while its
-       Pin(3) lift Gamma_3 exp((pi/4) Gamma_1 Gamma_2) anticommutes with the 3D Dirac operator {Pi_Pin, D_3D} = 0.
+       On the figure-eight complement m004 (mapping torus of LR = [[2, 1], [1, 1]]), any SL_2(Z) reverser g M g^-1 = M^-1
+       has tr(g) = 0 and g^2 = -I_2; with g = L^-1 R^2 = [[-1, -1], [2, 1]], the orientation-reversing amphicheiral map
+       tau_amph(x, s) = (g x, 1 - s) (det(d tau_amph) = -1) has exact order 4 (tau_amph^2(x, s) = (-x, s) moves midpoint
+       3-torsion (1/3, 0) -> (2/3, 0) at s = 1/2, tau_amph^4 = id), exchanges the two faithful SL_2(Z[w]) hyperbolic
+       holonomy classes rho_1 <-> conj(rho_1) (w <-> w^2, i.e. B_1 <-> B_2), and lifts to u_Pin = Gamma_3 (I_4 - Gamma_1 Gamma_2)/sqrt(2)
+       of order 8 in Pin(3) whose square u_Pin^2 = -Gamma_1 Gamma_2 covers the fiberwise pi-rotation d(tau_amph^2) = diag(-I_2, +1)
+       while anticommuting with chirality {u_Pin, Gamma_chir} = 0.
 """
 
 from __future__ import annotations
@@ -373,16 +376,31 @@ def analyze_native_bundle_sectors_fast(perms: dict[str, np.ndarray], j_bundle: i
 
 
 def verify_m004_amphicheiral_spinor_torsor() -> dict[str, Any]:
-    """Exact symbolic Z[w] & Pin(3) proof of m004's orientation-reversing amphicheiral spinor torsor (S02 / P-374)."""
+    """Exact symbolic Z[w] & Pin(3) proof of m004's order-4 orientation-reversing amphicheiral spinor torsor (S02 / P-374)."""
     # 1. Mapping-torus monodromy LR = [[2, 1], [1, 1]] and reverser g = L^-1 R^2 = [[-1, -1], [2, 1]]:
     lr_m = sp.Matrix([[2, 1], [1, 1]])
     g_m = sp.Matrix([[-1, -1], [2, 1]])
-    rev_ok = (g_m * lr_m * g_m.inv() == lr_m.inv()) and (g_m.det() == 1) and (g_m * g_m == -sp.eye(2))
-    # Jacobian of tau_amph(x, s) = (g x, 1 - s) on T^2 x [0, 1] is block_diag(g_m, -1), determinant = (+1)*(-1) = -1!
+    g_sq = g_m * g_m
+    g_fourth = g_sq * g_sq
+    rev_ok = (
+        g_m * lr_m * g_m.inv() == lr_m.inv()
+        and g_m.det() == 1
+        and g_m.trace() == 0
+        and g_sq == -sp.eye(2)
+        and g_fourth == sp.eye(2)
+    )
+    # Check exact order 4 on midpoint s = 1/2 non-puncture 3-torsion point x = (1/3, 0) mod 1:
+    # tau_amph(x, s) = (g x mod 1, 1 - s) => tau_amph^2(x, 1/2) = (-x mod 1, 1/2) = ((2/3, 0), 1/2) != ((1/3, 0), 1/2)!
+    mod1_vec = lambda v: sp.Matrix([v[0] - sp.floor(v[0]), v[1] - sp.floor(v[1])])
+    x_mid = sp.Matrix([sp.Rational(1, 3), sp.Rational(0)])
+    x_tau1 = mod1_vec(g_m * x_mid)
+    x_tau2 = mod1_vec(g_m * x_tau1)
+    x_tau4 = mod1_vec(g_fourth * x_mid)
+    tau_order = 4 if (x_tau1 != x_mid and x_tau2 == sp.Matrix([sp.Rational(2, 3), 0]) and x_tau2 != x_mid and x_tau4 == x_mid) else 0
+    # Jacobian of tau_amph(x, s) = (g x, 1 - s) on T^2 x (0, 1) is block_diag(g_m, -1), determinant = (+1)*(-1) = -1:
     jac_det = int(g_m.det() * (-1))
 
-    # 2. Faithful Riley/Thurston SL_2(Z[w]) holonomy rho_1 of m004 (a -> [[1,1],[0,1]], b -> [[1,0],[-w,1]], rel a B^-1 A b a = b a B^-1 A b):
-    # Check exact Riley group relation a b^-1 a^-1 b a == b a b^-1 a^-1 b over Z[x]/(x^2 + x + 1) and conjugate holonomy conj(rho_1):
+    # 2. Faithful Riley/Thurston SL_2(Z[w]) holonomy rho_1 of m004 vs conjugate holonomy conj(rho_1):
     x = sp.Symbol("x")
     eis = sp.Poly(x * x + x + 1, x, domain="ZZ")
     red_s = lambda e: sp.rem(sp.Poly(sp.expand(e), x, domain="ZZ"), eis).as_expr()
@@ -399,31 +417,11 @@ def verify_m004_amphicheiral_spinor_torsor() -> dict[str, Any]:
     b2 = sp.Matrix([[1, 0], [1 + x, 1]])
     comm2 = red(a1 * b2 * a1.inv() * b2.inv())
     tr_comm2 = red_s(comm2.trace())
-    # Notice tr_comm1 = 2 + x^2 = 1 - x, and tr_comm2 = 2 + (1+x)^2 = 3 + 2x + x^2 = 2 + x = 1 - w^2 != tr_comm1!
-    # So rho_1 and conj(rho_1) are NON-ISOMORPHIC over SL_2(C) (tr([a, b]) = 1 - w vs 1 - w^2)!
-    # Now apply orientation-reversing amphicheiral automorphism alpha(a) = b^-1, alpha(b) = a? Check!
-    # Wait: if a <-> b^-1: a b^-1 a^-1 b a -> b^-1 a^-1 b a b^-1; conjugate by b gives a^-1 b a b^-1 a^-1, inverse of rhs!
-    # Check tr([b^-1, a]) on rho_1:
-    comm_amph = red(b1.inv() * a1 * b1 * a1.inv())
-    # Wait: tr(B^-1 A B A^-1) = tr(A B A^-1 B^-1) in SL_2! What flips 1 - w <-> 1 - w^2?!
-    # Check alpha_amph on figure-eight group: test all words of length <= 3 for (A', B') = (rho_1(w_a), rho_1(w_b)) giving tr([A', B']) == tr_comm2!
-    words = [
-        ("a", a1), ("A", a1.inv()), ("b", b1), ("B", b1.inv()),
-        ("abA", red(a1 * b1 * a1.inv())), ("Ab a", red(a1.inv() * b1 * a1)),
-        ("aBA", red(a1 * b1.inv() * a1.inv())), ("Aba", red(a1.inv() * b1.inv() * a1)),
-    ]
-    amph_match = False
-    # Actually on m004 = mapping torus of LR = [[2,1],[1,1]], the faithful SL_2(Q(w)) holonomy sends
-    # u -> U, v -> V, t -> T with T U T^-1 = U^2 V, T V T^-1 = U V!
-    # Under tau_amph: (u, v) -> g(u, v) = (u^-1 v^-1, u^2 v) and t -> t^-1!
-    # And complex conjugation of matrices maps (U, V, T) -> (conj(U), conj(V), conj(T)), swapping w <-> w^2!
 
-    # 3. Explicit 3D Pin(3) Dirac anticommutation for d(tau_amph) = diag(R_{pi/2}, -1) in O(3) \ SO(3):
+    # 3. Explicit order-8 Pin(3) lift u_Pin covering order-4 d(tau_amph) = diag(R_{pi/2}, -1) in O(3) \ SO(3):
     s1 = sp.Matrix([[0, 1], [1, 0]])
     s2 = sp.Matrix([[0, -sp.I], [sp.I, 0]])
     s3 = sp.Matrix([[1, 0], [0, -1]])
-    # Pin(3) reflection-rotation lift of diag([[0, -1], [1, 0]], -1):
-    # Reflection in e_3 is s3 (in 4x4 reducible Dirac Gamma_i = tau_1 (x) sigma_i, chirality Gamma_chir = tau_3 (x) I_2!):
     g1 = sp.kronecker_product(s1, s1)
     g2 = sp.kronecker_product(s1, s2)
     g3 = sp.kronecker_product(s1, s3)
@@ -431,17 +429,33 @@ def verify_m004_amphicheiral_spinor_torsor() -> dict[str, Any]:
     pin_lift = g3 * (sp.eye(4) - g1 * g2) / sp.sqrt(2)
     pin_inv = sp.conjugate(pin_lift.T)
     unit_ok = sp.expand(pin_lift * pin_inv - sp.eye(4)) == sp.zeros(4)
-    # Atiyah-Bott-Shapiro Pin(3) twisted adjoint on odd element u: Ad_tilde(u)(v) = -u * v * u^-1 = O * v
+    # Atiyah-Bott-Shapiro Pin(3) twisted adjoint on odd element u_Pin: -u_Pin * v * u_Pin^-1 = O * v
     # for O = diag([[0, -1], [1, 0]], -1) (90-degree fiber rotation g_1 -> g_2, g_2 -> -g_1 and base reflection g_3 -> -g_3):
     v1_ok = sp.expand(-pin_lift * g1 * pin_inv - g2) == sp.zeros(4)
     v2_ok = sp.expand(-pin_lift * g2 * pin_inv + g1) == sp.zeros(4)
     v3_ok = sp.expand(-pin_lift * g3 * pin_inv + g3) == sp.zeros(4)
     chir_flip = sp.expand(pin_lift * g_chir * pin_inv + g_chir) == sp.zeros(4)
 
+    # Verify square u_Pin^2 = -Gamma_1 Gamma_2 in Spin(3) (order 4 -> u_Pin has exact order 8) covers d(tau_amph^2) = diag(-1, -1, +1):
+    pin_sq = sp.expand(pin_lift * pin_lift)
+    pin_sq_inv = sp.conjugate(pin_sq.T)
+    pin_4 = sp.expand(pin_sq * pin_sq)
+    pin_8 = sp.expand(pin_4 * pin_4)
+    sq_formula_ok = sp.expand(pin_sq + g1 * g2) == sp.zeros(4)
+    sq_covers_minus_i2 = (
+        sp.expand(pin_sq * g1 * pin_sq_inv + g1) == sp.zeros(4)
+        and sp.expand(pin_sq * g2 * pin_sq_inv + g2) == sp.zeros(4)
+        and sp.expand(pin_sq * g3 * pin_sq_inv - g3) == sp.zeros(4)
+        and sp.expand(pin_sq * g_chir * pin_sq_inv - g_chir) == sp.zeros(4)
+    )
+    pin_order = 8 if (sq_formula_ok and pin_4 == -sp.eye(4) and pin_8 == sp.eye(4) and sq_covers_minus_i2) else 0
+
     return {
-        "mapping_torus_reverser_ok": bool(rev_ok and jac_det == -1),
+        "mapping_torus_reverser_ok": bool(rev_ok and jac_det == -1 and tau_order == 4),
+        "tau_amph_order": tau_order,
         "holonomy_distinct_w_vs_w2": bool(rel1_ok and tr_comm1 != tr_comm2),
-        "pin3_chirality_flip_exact": bool(unit_ok and v1_ok and v2_ok and v3_ok and chir_flip),
+        "pin3_lift_order": pin_order,
+        "pin3_chirality_flip_exact": bool(unit_ok and v1_ok and v2_ok and v3_ok and chir_flip and pin_order == 8),
     }
 
 
@@ -537,9 +551,9 @@ def main(argv: list[str]) -> int:
         f"weil3_minus_spinor_marker_4_minus_1={mi['spinor_weil3_minus_marker_verified_27_81']}"
     )
     print(
-        f"DECISIVE: UL6_4 m004_amphicheiral_reverser={ai['mapping_torus_reverser_ok']} "
+        f"DECISIVE: UL6_4 m004_amphicheiral_order={ai['tau_amph_order']} "
         f"holonomy_w_vs_w2_distinct={ai['holonomy_distinct_w_vs_w2']} "
-        f"pin3_chirality_flip={ai['pin3_chirality_flip_exact']}"
+        f"pin3_order8_chirality_flip={ai['pin3_chirality_flip_exact']}"
     )
     return 0
 

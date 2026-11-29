@@ -922,19 +922,23 @@ def ref_el_4(z_phi_data: tuple[Any, ...]) -> tuple[dict[str, Any], bool, bool]:
     k_dz.append(-(k_dz[0] + k_dz[1]))
     k_dzb = [mp.conj(x) for x in k_dz]
 
-    n_gl = 28
+    n_gl = 30
     xs, ws = mp.gauss_quadrature(n_gl, "legendre")
-    v_split = rat_mp(9, 4)
+    v_split1 = rat_mp(9, 4)
+    v_split2 = rat_mp(13, 2)
     s_norm = [mp.mpf(0)] * 3
     dp_l2 = [mp.mpf(0)] * 3
     dp_l4 = [mp.mpf(0)] * 3
     dm_l4 = [mp.mpf(0)] * 3
+    z6_r = [mp.exp(IMAG * mp.pi * kc / 3) for kc in range(6)]
 
     def sample_add(xu: mp.mpf, yv: mp.mpf, wt: mp.mpf) -> None:
+        w0 = xu + IMAG * yv
+        z0 = c_sc * i_eta4_f(w0)
+        jc0 = c_sc * eta4_f(w0)
         for kc in range(6):
-            w = (kc + xu) + IMAG * yv
-            z = c_sc * i_eta4_f(w)
-            jc = c_sc * eta4_f(w)
+            z = z6_r[kc] * z0
+            jc = z6_r[kc] * jc0
             tl = mp.im(z) / s3_h
             sl = mp.re(z) - tl / 2
             ph = [2 * mp.pi * sl, 2 * mp.pi * tl, -2 * mp.pi * (sl + tl)]
@@ -954,11 +958,12 @@ def ref_el_4(z_phi_data: tuple[Any, ...]) -> tuple[dict[str, Any], bool, bool]:
         xu = xs[ix] / 2
         wx = ws[ix] / 2
         vb = mp.sqrt(1 - xu * xu)
-        for iv in range(n_gl):
-            yv = vb + (v_split - vb) * (xs[iv] + 1) / 2
-            wy = ws[iv] * (v_split - vb) / (2 * yv * yv)
-            sample_add(xu, yv, wx * wy)
-        tt = 1 / v_split
+        for va_r, vb_r in ((vb, v_split1), (v_split1, v_split2)):
+            for iv in range(n_gl):
+                yv = va_r + (vb_r - va_r) * (xs[iv] + 1) / 2
+                wy = ws[iv] * (vb_r - va_r) / (2 * yv * yv)
+                sample_add(xu, yv, wx * wy)
+        tt = 1 / v_split2
         for it in range(n_gl):
             tv = tt * (xs[it] + 1) / 2
             if tv == 0:

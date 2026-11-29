@@ -767,8 +767,8 @@ def run_el_2(
             all(jk(v) in set_m for v in pts_m)
             and all(jk((v[1], v[2], v[0])) == tau012((jk(v)[1], jk(v)[2], jk(v)[0])) for v in pts_m)
             and all(
-                Counter(jk(gb(ga(v))) for ga in (s1, s2, s3) for gb in (s1, s2, s3))
-                == Counter(gb(ga(jk(v))) for ga in (s1, s2, s3) for gb in (s1, s2, s3))
+                sorted(jk(gb(ga(v))) for ga in (s1, s2, s3) for gb in (s1, s2, s3))
+                == sorted(gb(ga(jk(v))) for ga in (s1, s2, s3) for gb in (s1, s2, s3))
                 for v in pts_m
             )
         )
@@ -784,7 +784,7 @@ def run_el_2(
                 lambda v: ((v[0] * v[2] - v[1]) % 81, v[0], v[2]),
             )
             pc4_w6_commutes_at_81 = all(
-                Counter(jk(g2(g1(v))) for g1 in m6 for g2 in m6) == Counter(g2(g1(jk(v))) for g1 in m6 for g2 in m6)
+                sorted(jk(g2(g1(v))) for g1 in m6 for g2 in m6) == sorted(g2(g1(jk(v))) for g1 in m6 for g2 in m6)
                 for v in pts_m
             )
     assert all(c60_jk_v2_ok.values())
@@ -1329,19 +1329,23 @@ def run_el_4() -> tuple[dict[str, Any], bool, bool]:
         dp_dzb = [sum(omegas_q[(q * a) % 3] * dew_dzb[a] for a in range(3)) * inv_rt3 for q in range(3)]
         return psi_q, dp_dz, dp_dzb
 
-    n_gl = 24
+    n_gl = 28
     xs, ws = mp.gauss_quadrature(n_gl, "legendre")
     n2_scalar = [mp.mpf(0)] * 3
     n2_dp = [mp.mpf(0)] * 3
     q4_dp = [mp.mpf(0)] * 3
     q4_dm = [mp.mpf(0)] * 3
-    v_mid = mp.mpf(2)
+    v_mid1 = mp.mpf(2)
+    v_mid2 = mp.mpf(6)
+    z6_pows = [mp.exp(I_MP * mp.pi * k_c / 3) for k_c in range(6)]
 
     def accum_pt(x_loc: mp.mpf, v_im: mp.mpf, w_da: mp.mpf) -> None:
+        w0 = x_loc + I_MP * v_im
+        z0_pt = c_scale * int_eta4(w0)
+        jac0 = c_scale * eta4_mod(w0)
         for k_cos in range(6):
-            w_pt = (k_cos + x_loc) + I_MP * v_im
-            z_pt = c_scale * int_eta4(w_pt)
-            jac = c_scale * eta4_mod(w_pt)
+            z_pt = z6_pows[k_cos] * z0_pt
+            jac = z6_pows[k_cos] * jac0
             psi_q, dp_dz, dp_dzb = eval_chiral_modes(z_pt)
             for q in range(3):
                 s2 = abs(psi_q[q]) ** 2
@@ -1356,11 +1360,12 @@ def run_el_4() -> tuple[dict[str, Any], bool, bool]:
         x_loc = xs[ix] / 2
         wx = ws[ix] / 2
         v_bot = mp.sqrt(1 - x_loc * x_loc)
-        for iv in range(n_gl):
-            vv = v_bot + (v_mid - v_bot) * (xs[iv] + 1) / 2
-            wv = ws[iv] * (v_mid - v_bot) / (2 * vv * vv)
-            accum_pt(x_loc, vv, wx * wv)
-        t_top = 1 / v_mid
+        for va, vb in ((v_bot, v_mid1), (v_mid1, v_mid2)):
+            for iv in range(n_gl):
+                vv = va + (vb - va) * (xs[iv] + 1) / 2
+                wv = ws[iv] * (vb - va) / (2 * vv * vv)
+                accum_pt(x_loc, vv, wx * wv)
+        t_top = 1 / v_mid2
         for it in range(n_gl):
             tv = t_top * (xs[it] + 1) / 2
             if tv == 0:
@@ -1370,7 +1375,7 @@ def run_el_4() -> tuple[dict[str, Any], bool, bool]:
 
     exact_8pi2_s3 = 8 * (mp.pi ** 2) / mp.sqrt(3)
     conformal_shielding_err = max(abs(x - exact_8pi2_s3) for x in n2_dp)
-    assert conformal_shielding_err < p10_mp(-10)
+    assert conformal_shielding_err < p10_mp(-18)
 
     g4_plus = [q4_dp[q] / (n2_scalar[q] ** 2) for q in range(3)]
     g4_minus = [q4_dm[q] / (n2_scalar[q] ** 2) for q in range(3)]
