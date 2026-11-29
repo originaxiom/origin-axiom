@@ -556,3 +556,10 @@
 {"at": "2026-11-29T15:57:49Z", "branch": null, "card": "Q0106", "text": "Q0106 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-29T15:57:49Z", "branch": null, "card": "Q0107", "text": "Q0107 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T15:57:49Z", "branch": null, "card": "Q0107", "text": "Q0107 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T16:06:23Z", "branch": null, "card": "Q0108", "text": "Q0108: origin/chat1/web-seat relays/claims/CLAIM_2026-11-29_p630a_the_golden_chains_control.md (found on its branch)"}
+{"at": "2026-11-29T16:06:23Z", "branch": null, "card": "Q0109", "text": "Q0109: origin/chat1/web-seat relays/claims/CLAIM_2026-11-29_p630b_the_cone_point_spectrum_refiled.md (found on its branch; refiles Q0012)"}
+{"at": "2026-11-29T16:06:23Z", "branch": null, "card": "Q0012", "text": "Q0012 is refiled by Q0109, and is not taken further"}
+{"at": "2026-11-29T16:06:23Z", "branch": null, "card": "Q0108", "text": "Q0108 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T16:06:23Z", "branch": null, "card": "Q0109", "text": "Q0109 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T16:06:23Z", "branch": null, "card": "Q0108", "text": "Q0108 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-11-29T16:06:23Z", "branch": null, "card": "Q0109", "text": "Q0109 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
