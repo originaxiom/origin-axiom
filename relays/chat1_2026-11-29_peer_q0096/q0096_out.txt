@@ -1,0 +1,18 @@
+  k = 3: |G_k| = 216, |G_(k-1)| = 24, |K_k| = 9 (target 9), generators 2 (orders [3]), abelian True, exponent 3 True, acting fibrewise True
+  k = 4: |G_k| = 1944, |G_(k-1)| = 216, |K_k| = 9 (target 9), generators 2 (orders [3]), abelian True, exponent 3 True, acting fibrewise True
+  k = 5: |G_k| = 52488, |G_(k-1)| = 1944, |K_k| = 27 (target 27), generators 5 (orders [3]), abelian True, exponent 3 True, acting fibrewise True
+DECISIVE: U1 |G_2| = 24; K_3, K_4, K_5 elementary abelian of ranks [2, 2, 3]; the card's prefix sums [2, 4, 7, 14, 21, 28, 40], |G_9| = 24 * 3^40: True
+  mod 27: seed (3, 3, 3) on the surface True, orbit 72 points, symmetric True, top 6.00000000000, below 6 5.29150262213, law at M = 3 5.29150262213: True
+  mod 81: seed (3, 3, 3) on the surface True, orbit 648 points, symmetric True, top 6.00000000000, below 6 5.91904400495, law at M = 9 5.91904400495: True
+  mod 125: seed (0, 5, 35) on the surface True, orbit 120 points, symmetric True, top 6.00000000000, below 6 5.73971008937, law at M = 5 5.73971008937: True
+  mod 625: seed (0, 5, 35) on the surface True, orbit 3000 points, symmetric True, top 6.00000000000, below 6 5.98947704070, law at M = 25 5.98947704070: True
+  mod 343: seed (7, 14, 168) on the surface True, orbit 2352 points, symmetric True, top 6.00000000000, below 6 5.86647269545, law at M = 7 5.86647269545: True
+DECISIVE: U2 on the five seeds' orbits the largest eigenvalue below 6 is 2 sqrt(5 + 4 cos(pi/M)), M = 3, 9, 5, 25, 7: True
+  mod 243: 5832 points, 648 fibres over mod 81, new modes 5184, their top 5.67208641029; 2 sqrt(5 + 4 cos(pi/9)) = 5.91904400495
+DECISIVE: U3 the new modes at mod 243 top at 5.67208641029, below 5.91904400495: True
+  mod 729: 52488 points; C keeps the orbit True, C^3 = 1 True; C-fixed points 3; sectors 17498, 17495
+DECISIVE: U4 at mod 729 the sectors have dimensions 17 498 and 17 495: True
+  |2I| = 120; commutator traces [-2.0, -1.618033989, -1.0, -0.618033989, 0.0, 0.618033989, 1.0, 1.618033989, 2.0]; |S| = 120; chi counts [4920, 4920, 4560]; (information) leaf sizes [1, 6, 6, 40, 16, 6, 72, 40, 74]
+DECISIVE: U5 |2I| = 120, nine commutator traces, |S| = 120, chi counts [4920, 4920, 4560]: True
+DECISIVE: U6 8 pi^2 / sqrt(3) = 45.5857500621, the refile's 45.5857500621 (Q0083's 45.5857500686 was off): True
+DECISIVE: VERDICT: the card holds where this seat checks it (U1-U6): True; failing: []
