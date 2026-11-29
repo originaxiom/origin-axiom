@@ -1,0 +1,259 @@
+{
+  "all_controls_pass": true,
+  "answers_messages": [
+    "M29",
+    "M30"
+  ],
+  "card": "AGY-C79",
+  "control_mode": false,
+  "controls": {
+    "c1_gl2_renamings_and_bare_register_28_runs": true,
+    "c2_bundle_quadratic_9x_law_and_coprime3_controls": true,
+    "c3_c70_s_conjugate_and_mismatched_pairing_diagnostic": true,
+    "c4_explicit_216_JP_Ug_rminus_and_householder_scrambling": true,
+    "c5_g5_normal_mod243_curved_subbundle_holonomy_cancellation": true
+  },
+  "e1_gl2_and_bare_register": {
+    "bare_register_coprime3_zero_verified": true,
+    "bare_register_div3_verified": true,
+    "distinct_sqrt3_XY_picked_coprime3": [
+      0
+    ],
+    "distinct_sqrt3_XY_picked_div3": [
+      -2
+    ],
+    "g_C_ginv_entries": [
+      [
+        -5,
+        -3
+      ],
+      [
+        7,
+        4
+      ]
+    ],
+    "gl2_and_sl2_renamings_verified": true,
+    "levels_coprime3_tested": [
+      5,
+      7,
+      11,
+      13,
+      17,
+      25
+    ],
+    "levels_div3_tested": [
+      3,
+      9,
+      27,
+      81,
+      243,
+      15,
+      21,
+      45
+    ],
+    "picked_rotations_by_tick": {
+      "LR": "C",
+      "LRinv": "Cinv",
+      "RL": "Cinv"
+    }
+  },
+  "e2_diagonal_bundle_quadratic_law": {
+    "base_fixed_point_table_k2_to_k6": {
+      "2": {
+        "fix_C": 2,
+        "fix_LR": 2,
+        "fix_LR_C": 2,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 2,
+        "fix_LRinv_gCginv": 2,
+        "fix_RL_Cinv": 2,
+        "modulus": 9,
+        "orbit_size": 8
+      },
+      "3": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 27,
+        "orbit_size": 72
+      },
+      "4": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 81,
+        "orbit_size": 648
+      },
+      "5": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 243,
+        "orbit_size": 5832
+      },
+      "6": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 729,
+        "orbit_size": 52488
+      }
+    },
+    "base_homomorphism_and_renamings_k2_to_k6_verified": true,
+    "c70_s_conjugate_generator_gives_minus18": true,
+    "coprime3_fiber_controls_5_and_13_zero_verified": true,
+    "m29_linear_3x_holds_unnormalized": false,
+    "m29_quadratic_9x_holds_unnormalized": true,
+    "mismatched_base_fiber_pairing_gives_zero_phase": true,
+    "quadratic_law_k2_to_k6_verified": true,
+    "sqrt3_XY_coprime3_controls_5_and_13": [
+      0
+    ],
+    "sqrt3_XY_per_fixed_point_k3_to_k6": [
+      -6
+    ],
+    "sqrt3_XY_picked_at_k2_mod9": [
+      -8
+    ],
+    "sqrt3_XY_picked_k3_to_k6": [
+      -18
+    ],
+    "sqrt3_XY_unpicked_k3_to_k6": [
+      18
+    ]
+  },
+  "e3_renaming_operators_and_scrambling": {
+    "base_216_X_sqrt3Y_sqrt3XY": [
+      6,
+      -3,
+      -18
+    ],
+    "bundle_216_JP_involution_and_swap_verified": true,
+    "bundle_216_Ug_order4_and_reversal_verified": true,
+    "bundle_216_r_minus_conjugation_verified": true,
+    "bundle_216_renaming_sign_laws_verified": true,
+    "fiber_J_P_Ug_and_conj_verified": true,
+    "householder_216_unitary_scrambling_verified": true,
+    "jp_swapped_216_X_sqrt3Y_sqrt3XY": [
+      -6,
+      3,
+      -18
+    ],
+    "r_minus_216_X_sqrt3Y_sqrt3XY": [
+      -6,
+      3,
+      -18
+    ],
+    "scrambled_216_X_sqrt3Y_sqrt3XY": [
+      6,
+      -3,
+      -18
+    ],
+    "ug_reversed_216_X_sqrt3Y_sqrt3XY": [
+      6,
+      -3,
+      -18
+    ]
+  },
+  "e4_mod243_curved_holonomy_cancellation": {
+    "C_deck_shift_fixed_counts": [
+      3,
+      3,
+      3
+    ],
+    "C_fixed_fiber_cycle_profiles": [
+      {
+        "cycles": {
+          "1": 3,
+          "3": 26
+        },
+        "fiber_index": 1
+      },
+      {
+        "cycles": {
+          "3": 27
+        },
+        "fiber_index": 29
+      },
+      {
+        "cycles": {
+          "3": 27
+        },
+        "fiber_index": 56
+      }
+    ],
+    "K27_G5_normality_all_5832_verified": true,
+    "LRC_commutator_equals_K27_verified": true,
+    "LRC_deck_shift_fixed_counts": [
+      3,
+      3,
+      3
+    ],
+    "LRC_fixed_fiber_cycle_profiles": [
+      {
+        "cycles": {
+          "1": 3,
+          "3": 26
+        },
+        "fiber_index": 3
+      },
+      {
+        "cycles": {
+          "3": 27
+        },
+        "fiber_index": 34
+      },
+      {
+        "cycles": {
+          "3": 27
+        },
+        "fiber_index": 55
+      }
+    ],
+    "all_A243_generators_map_to_central_Z3_verified": true,
+    "curved_subbundle_holonomy_cancellation_verified": true,
+    "order_A243": 243,
+    "order_K27": 27,
+    "quotient_O243_mod_K27_size": 216,
+    "subbundle_traces_C_B0_B1_B2": [
+      3,
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "subbundle_traces_LRC_B0_B1_B2": [
+      3,
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "scoreboard": "0 of 19",
+  "supersedes_unpushed": "AGY-C78"
+}
