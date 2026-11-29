@@ -21081,3 +21081,11 @@ it. From the thirty-fourth landing on, a push to main is now refused until the n
 with the commit its readers start from and the fingerprint of its planted faults. The refusal at forty stays as it was.
 
 0 of 19.
+
+## 2026-11-29 — The five splits settled, on the author's ruling (S306p)
+
+The author ruled that main settles a seat's split card after reading its two opened verdicts. Four of the five are
+returned, each because part of what it claims cannot be rebuilt from the card itself; each return says what refile would
+bank. One, Q0059, is verified: the returning seat had not rebuilt the couplings the card filters, and main recomputed every
+decisive statement. The builder is asked to let such a card land.
+

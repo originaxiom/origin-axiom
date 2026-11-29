@@ -1,4 +1,45 @@
 {
- "note": "Main's settlements of SPLIT cards (the framework's thin path; register row P-885; main's M87 B). The queue's branch is the runner's alone, so a split is settled by a commit here: each entry names the card by its id, branch and path, its outcome (VERIFIED, RETURNED or REFUSED), who settles it (main on a seat's card; the author or the auditor on main's own) and why. Each round reads this file and makes the move, its entry naming the settler, this file and its commit. Who reads the sealed verdicts to settle is the author's question.",
- "settlements": []
+ "note": "Main's settlements of SPLIT cards (the framework's thin path; register row P-885; main's M87 B). The queue's branch is the runner's alone, so a split is settled by a commit here: each entry names the card by its id, branch and path, its outcome (VERIFIED, RETURNED or REFUSED), who settles it (main on a seat's card; the author or the auditor on main's own) and why. Each round reads this file and makes the move, its entry naming the settler, this file and its commit. Who reads the sealed verdicts to settle was the author's question; his ruling of 2026-11-29: main reads the opened verdicts of a seat's split card and settles it, RETURNED when the returning verdict's reason holds or cannot be shown wrong, VERIFIED only when main recomputes the disputed point and the return is a misreading, each reason written here.",
+ "settlements": [
+  {
+   "card": "Q0012",
+   "branch": "chat1/web-seat",
+   "path": "relays/claims/CLAIM_2026-11-28_p630_deviation_spectrum_in_the_queue_form.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict holds. The card's pass criteria were chosen after its sealed output, whose own cells missed their expectations, so they cannot fail (K7); and the exponents its effect compares (B1788's on B1785's 41 lines) are not stated on the card (K4). Both banking seats recompute the trace maps' cone exponents -2, 0, 2; refile with the exponents on the card or pinned on main, criteria fixed before a fresh run, and part A on its own card."
+  },
+  {
+   "card": "Q0025",
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-11-27_a2_weil_chiral_lattice_bridge.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict holds. Both seats recompute the chiral-index law (tr C_3 = Jacobi(-3/N), or i sqrt(3) (r/3) when 3 | N; d_1 - d_2 = 0 or +2 (r/3)) on all 510 pairs to N = 49, but the card bundles further computations no banking card can decide (the Leg(5) intertwiner, the Weil-triplet ratios, the chiral freezing, the theta-form maxima, the genus duality), and its kind 'theorem' with 'for every odd N >= 3' rests on a check to N = 49 with reciprocity cited (K9). Refile one card per statement; the Weil laws, stated as checked to N = 49 or with the proof on the card, would bank on their own."
+  },
+  {
+   "card": "Q0046",
+   "branch": "chat1/web-seat",
+   "path": "relays/claims/CLAIM_2026-11-28_wlv1_the_levels_the_content_ties.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict holds. The card's arithmetic holds exactly under both seats' code (the tie levels 2 to 7, 9, 15 for N to 420; P1 = 210, P2 = 30, P3 = 10), but one failure condition, frame C's spectra agreeing on the four ties to 1e-12, cannot be recomputed from the card (K4), and its bar does not separate ties from near misses seen at 4e-14 (K8). Refile the arithmetic on its own card, which would bank; keep the spectra check only with frame C pinned and a bar that separates."
+  },
+  {
+   "card": "Q0059",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_i37_m2_gamma2_schur_shared_higgs.md",
+   "outcome": "VERIFIED",
+   "by": "main",
+   "why": "VERIFIED: the returning verdict does not hold. It said the 40 couplings the card filters are not given and the perpendicular multiplicity was not separated; the 40 are B1253's 40 10.16.16 terms (a premise on main: 16 SM Yukawa terms and 24 proton-decay operators), rebuilt from the card's own definitions as the 40 weight monomials H_w psi_a psi_b, w + a + b = 0, four per vector weight. Main recomputed every decisive statement with its own code: +P_5 = diag(-1,-1,-1,+1,+1) keeps 16 monomials, none with a colour-triplet weight, and drops 24; E_8's 240 roots graded by the mark-5 node's coefficient mod 5 give 48, 50, 50, 50, 50, two grades being 5 x 10 and 5bar x 10 under the first SU(5), so the perpendicular dimension is 10 for both; the accepting seat found the same. The card's adoption of B1974 is an import of an arc on main, not a claim."
+  },
+  {
+   "card": "Q0069",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-28_ul2_coupled_weave_weil_dirac_systole_identity_sister_index_and_uv_freeze.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict holds. Three of the card's decisive statements rest on objects it does not define closely enough to rebuild (the +-6 zero-mode confinement, the coupled mod-81 UV freeze 5.67209 < 5.91904, whose compared operator the card does not name, and the G_27 coset null controls), and its matrix g_C = [[1, 1], [-1, 0]] is +R^-1 L, not -R^-1 L as written. What it defines both seats recompute (W_- = W_+^*, [W_+, W_-] = 0, W_+ W_- = 3I + S_6; the chiral excess |Fix(C)| (d_1 - d_2)). Refile with those operators defined and the sign corrected."
+  }
+ ]
 }

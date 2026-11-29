@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M94 — 2026-11-29 — a split settled VERIFIED cannot be landed (P-885)
+
+1. **M93 is landed** as built (`53abf7263`). The author has ruled that main reads the opened verdicts of a seat's split card
+   and settles it; main settled the five splits in `queue/SETTLEMENTS.json`: four RETURNED, Q0059 VERIFIED (main recomputed
+   its disputed points; the returning verdict was a missed recomputation).
+2. **`land.py` banks only two banking ACCEPTs,** so Q0059 cannot be landed. **Build:** a card the round moved to VERIFIED by
+   a settlement lands with its settlement as its banking record: the entry's commit, its reason and its settler written into
+   the arc's chain of evidence, beside the two opened verdicts; a card VERIFIED by neither path is refused, as now. Tests
+   that fail when the rule is taken out. Status `read: M94`.
+
 ### M93 — 2026-11-29 — a review opened in time, by the gate (P-885; R90-5)
 
 1. **Everything you sent is landed and pushed** (M92's patch at `fb7944fd5`, its tests run on main before the push).

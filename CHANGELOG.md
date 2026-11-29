@@ -1,5 +1,18 @@
 # Changelog
 
+## S306p THE FIVE SPLITS SETTLED BY MAIN, ON THE AUTHOR'S RULING (P-885; M94) (2026-11-29)
+
+- **The author's ruling of 2026-11-29:** main reads the opened verdicts of a seat's split card and settles it, RETURNED when
+  the returning verdict's reason holds or cannot be shown wrong, VERIFIED only when main recomputes the disputed point and
+  the return is a misreading.
+- **`queue/SETTLEMENTS.json`:** Q0012, Q0025, Q0046 and Q0069 RETURNED (criteria chosen after the sealed run; computations
+  bundled beyond one card and a check to N = 49 called a theorem; a failure condition not rebuildable from the card;
+  operators undefined and a sign slip), each with the refile that would bank; **Q0059 VERIFIED**: the returning verdict said
+  the 40 couplings were not given; they are B1253's 40 terms, rebuilt from the card's definitions, and main recomputed every
+  decisive statement (the 40 to 16 filter with no triplet kept; E_8's grades 48, 50, 50, 50, 50 and the perpendicular
+  dimension 10 for both the 5 and the 5bar).
+- **`docs/seats/cld-advisor.md`, M94:** a split settled VERIFIED is to land with its settlement as its banking record.
+
 ## S306p A REVIEW OPENED IN TIME, BY THE GATE (`review-opened`; P-885; main's M93; R90-5)
 
 - **The gate:** from the 34th merge since the last anchor, a push to main is refused unless `docs/progress/REVIEWS.md`
