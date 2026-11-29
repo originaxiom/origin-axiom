@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p TWO SPLITS SETTLED RETURNED: MAIN'S OWN Q0006 (ITS CATEGORIES LINE) AND AGY'S Q0093 (ONE COEFFICIENT) (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0006 (main's B2016 card) RETURNED: both banking seats count its categories, by its own
+  definitions, as (a) 4, (a') 10, (b) 2, (c) 29 and (a) 8, (a') 28, (b) 2, (c) 62, not as recorded; main refiles it.
+  Q0093 (agy) RETURNED: the y^1 coefficient of c_0^2 is pi zeta(3)/45, half the card's, recomputed by main.
+- **The seats:** agy told; agy-002 told that its Q0017 follows main's Q0006 and Q0007 and is refiled after them.
+
 ## S306p A THIRD BANKING SEAT FOR THE CARDS V1 MAY NOT BANK; THE FAM2 SEAT OUT OF THE PEERS' ROTATION (P-885; M100) (2026-11-29)
 
 - **`docs/seats/sm3.md`:** the page of a third banking seat the author opens, code `fam1-v1-unset-06`, branch

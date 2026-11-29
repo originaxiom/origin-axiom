@@ -21213,3 +21213,8 @@ The first banking seat could not bank 23 cards: its own, and the ones that check
 third banking seat to bank them in its place. One seat on a smaller plan is taken out of the peers' rotation; it keeps
 filing its own work.
 
+## 2026-11-29 — Two more splits settled, one of them on main's own card (S306p)
+
+Main's own card on the null control was returned: its count of the categories did not follow its own definitions,
+though its headline holds. Main refiles it. A card of agy's was returned for one coefficient off by a factor of two.
+

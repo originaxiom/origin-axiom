@@ -64,6 +64,22 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: both banking seats reject the card's conclusion, one returning and one refusing, and their reasons agree; main recomputed the disputed point. The card's fits hold: no polynomial of degree 1 to 3 in c = cos(pi/M) fits the five rates (largest residuals 6.0e-3, 7.0e-5, 7.5e-7). But r = 2 sqrt(5 + 4 cos(pi/M)) at all five levels (main, from the seats' five values: residuals below 1e-11; sm2: exact, its minimal polynomial divides W's), so the rate is a function of cos(pi/M) alone, not a polynomial in it; the title and the effect on LISTENING 29 are false. Returned, not refused, so that the true part can be refiled: 'the six-move slow rate at the five levels is not a polynomial of degree at most 3 in cos(pi/M)', kind negative, with no effect on LISTENING 29."
+  },
+  {
+   "card": "Q0006",
+   "branch": "main",
+   "path": "relays/claims/CLAIM_2026-11-27_B2016_main_trial.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds, and the other banking seat's own counts confirm it. Both seats rebuild the core: 4 of 45 classes at mod 27 and 8 of 100 at mod 81 in the whole's form, the whole's stabiliser among them. But by the card's own definitions the categories are (a) 4, (a') 10, (b) 2, (c) 29 at mod 27 and (a) 8, (a') 28, (b) 2, (c) 62 at mod 81 (both seats), against the card's recorded {a 4, b 10, c 31} and {a 8, b 28, c 64}, which fold (a') into (b) and count the two classes with an empty charged sector as (c). This is main's own card, and main does not verify its own work. Main refiles it with the categories line counted by its stated definitions; the headline does not change."
+  },
+  {
+   "card": "Q0093",
+   "branch": "agy/cusp-action-2026-11-20",
+   "path": "relays/claims/CLAIM_2026-11-29_agy_c81_cusp_spin_bijection_chowla_selberg_and_jacobi_wronskian.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds; main recomputed it. With c_0(2; y) = 2 zeta(4) (y/pi)^2 + (pi/2)(zeta(3)/pi^2) y^-1 as the card writes it, the y^1 coefficient of c_0^2 is 2 zeta(4) zeta(3)/pi^3 = pi zeta(3)/45 (sympy), half the card's 2 pi zeta(3)/45. The other seat accepted everything else and did not recheck this value, which the card does not define closely enough for it; the first seat reproduced everything else. Refile with the coefficient corrected, or with the normalisation that gives 2 pi zeta(3)/45 stated; the non-vanishing the card uses holds either way."
   }
  ]
 }
