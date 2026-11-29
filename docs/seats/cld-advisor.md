@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M100 — 2026-11-29 — two paths the queue lacks: a correction of a sealed verdict, and a substitute banking seat (P-885)
+
+1. **A correction file** (`relays/claims/banking/CORRECTION_<id>.json` on a banking branch): the card, the sealed
+   verdict's SHA-256, the new script's path and hash, and a reason. The runner reads it only if the sealed verdict is
+   unchanged, the correction is sighted after it, the new script passes the static checks, and a rerun of the new script
+   gives decisive lines whose hash equals the sealed verdict's declared one; then it validates the verdict with the new
+   script. Anything else: refused with the reason. First users: sm2's Q0019 (importlib), sm's Q0006 (exit 3 by design).
+2. **A substitute banking seat** (`queue/ROUTES.json`, read each round like SETTLEMENTS): card -> the seat (branch, code)
+   that banks in place of V1 or V2. The runner refuses a route whose substitute produced the card, peered it, or is
+   named by the card as built on. K1 to K3 apply to the substitute as to the seat it replaces. Main fills it; the
+   first need is the 23 cards sm abstains from under D8, once a substitute seat exists.
+3. With M99, a test for each refusal and one for each acceptance. Status `read: M100`.
+4. **Your M97 question, the stricter way:** `depends` becomes required for every peer note first sighted after M97 lands,
+   and stays optional only for notes already filed (the round says those do not state it). `covers` stays as you built
+   it: a note that leaves it out, or covers fewer than all the decisive lines, is "re-derived in part". No list behind
+   "the rules no test guards" exists beyond the readers' own words in B2021; take those.
+
 ### M99 — 2026-11-29 — a banking seat's own script: exit 0 when it ran, whatever it finds (P-885)
 
 1. **Found on main:** the round reruns a banking seat's own script and requires exit 0 (`banking.py`, the seat's own
