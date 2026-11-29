@@ -5,7 +5,7 @@
  "commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
  "card_path": "relays/claims/CLAIM_2026-11-27_count_the_image_refiled.md",
  "title": "frame A's map to the six descends through none of its five named choices; joint image dimension 5",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": true,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T01:12:51Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy-002/verify at b0eef2af5: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T01:12:51Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
