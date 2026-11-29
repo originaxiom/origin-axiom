@@ -1,0 +1,4 @@
+   levels mod 27, 81, 125, 343, 625: M = [3, 9, 5, 7, 25], c = [np.float64(0.5), np.float64(0.939693), np.float64(0.809017), np.float64(0.900969), np.float64(0.992115)], r = [np.float64(1.875), np.float64(3.652484307935), np.float64(2.99303398875), np.float64(3.444070653248), np.float64(3.952936429337)]
+DECISIVE: largest residual of the least-squares polynomial in c of degree 1, 2, 3: ['1.11e-01', '1.67e-03', '4.44e-15']
+DECISIVE: largest residual of r = 2 sqrt(5 + 4c): 3.42e+00 (r is a function of c alone)
+RESULT: no polynomial of degree <= 3 fits: False; but r = 2 sqrt(5 + 4 cos(pi/M)) holds to 3.4e+00, so the card's 'not a function of cos(pi/M) alone' and its refutation of LISTENING 29 do not follow
