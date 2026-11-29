@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M96 — 2026-11-29 — two locks fail only inside the full suite, and every landing is refused on them (P-885)
+
+1. **M94 and M95 are landed** (`5e33d547f`). The author's two rulings of today are in force: main settled the five
+   splits, and main reruns chat1's heavy cards on his machine with the network cut (Q0049's ran at the new limit).
+2. **The C8 landing (Q0008) was refused twice on its fresh clone,** each time with the same two new failures:
+   - `frontier/B1965_the_tradeoff_searched_alignment_needs_a_real_higgs/verification/test_b1965_tradeoff.py::test_a_real_higgs_makes_the_two_readings_one`
+   - `frontier/B1968_frame_cs_channels_never_reach_the_tuned_region_on_a_grid/verification/test_b1968_reach.py::test_the_closed_form_with_extracted_channels_is_the_frames_coupling`
+   Both pass alone, on the clone and on main, and pass after B1945's, B1949's and B1957's tests; neither `scan` nor
+   `reach`, which they import by bare name after putting their folder first on `sys.path`, is imported by name by any
+   other test. So the interaction is somewhere in the full suite's order and is the same each time.
+3. **Build:** find it by bisecting the full suite on a fresh clone (the smallest set of earlier tests that makes either
+   fail), mend the cause where it is (a module left changed, a name shadowed, a global not restored), and add a guard
+   that fails when a verification test imports a bare module name that more than one arc defines, or leaves shared state
+   changed. Until then every landing is refused on these two. Status `read: M96`.
+
 ### M95 — 2026-11-29 — a heavy rerun's time limit (P-885)
 
 1. **The author's word of 2026-11-29 lets main rerun chat1's heavy cards Q0049 and Q0050 on his machine** (with
