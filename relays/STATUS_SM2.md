@@ -227,3 +227,4 @@ every verdict on Q0006 now reads as early. My seal and verdict on Q0006 have not
 unless you say so.
 Q0076: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0108: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0032, Q0103: both seals sighted in the round of 2026-11-29T20:05Z; verdicts opened.

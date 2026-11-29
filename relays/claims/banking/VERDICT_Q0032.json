@@ -1,0 +1,21 @@
+{
+ "card": "Q0032",
+ "card_commit": "32708a3c34522853649024a21cf6e3cae8485832",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "REFUSE",
+ "reason": "REFUSE: the card's fits come out as it says, but its title and its effect do not follow from them, and are false. With my own code (the computation I used for Q0005, B2015's card, which I banked ACCEPT; I did not open this card's script or its copy of B2015's run), the six-move slow rates on the largest orbit over the common point at mod 27, 81, 125, 343 and 625 are 5.291502622129, 5.919044004953, 5.739710089369, 5.866472695448 and 5.989477040697, with M = 3, 9, 5, 7 and 25. Least-squares polynomials in c = cos(pi/M) of degree 1, 2 and 3 leave largest residuals 6.0e-3, 7.0e-5 and 7.5e-7, all above the card's 1e-10, so no polynomial of degree at most 3 fits, as the card computes. But r = 2 sqrt(5 + 4 cos(pi/M)) holds at all five levels to 2.5e-14 here, and exactly (its minimal polynomial divides charpoly(W)) in my Q0005 recomputation: the rate is a function of cos(pi/M) alone, the function 2 sqrt(5 + 4c), which is not a polynomial. A failure to fit polynomials of degree 1 to 3 says 'not within these forms' (K5); it cannot support the title 'is not a function of cos(pi/M) alone', and the effect 'refutes LISTENING 29, as a law in cos(pi/M) alone' refutes a law that holds. Control (K8): rates replaced by the cubic 1 + c + c^2 + c^3 are fitted by degree 3 to 4e-15, so the fit test can succeed where a polynomial is there. What a refiled card could claim: 'the six-move slow rate at the five levels is not a polynomial of degree at most 3 in cos(pi/M)', with kind negative and effect none on LISTENING 29.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0032_form.py",
+  "sha256": "a591b50198092ee1",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0032_form.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0032_form.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "90dc4689a51e158b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

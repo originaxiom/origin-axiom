@@ -1,0 +1,21 @@
+{
+  "card": "Q0103",
+  "card_commit": "4d6a18967d28ea18c925badc93944f26ec52202c",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions. The cusp shears P_1 = L, P_2 = R^-1, P_3 = [[0,1],[-1,2]] fix [1:0], [0:1], [1:1] in P^1(F_p) for every p in {2, ..., 23}; R_p = P^1(F_p) minus the cusp lines is one C_omega-triplet only at p = 5, and only at p = 5 are the three systoles U_1 = LR, U_2, U_3 parabolic mod p with fixed lines exactly R_p; the C-averaged Jacobian of the trace walk at (3,3,3) has eigenvalues 14, 5, 5. On Vecs(p), Rays(p) and P^1(F_p) for p = 2..23, W_{6,omega} has equal charged spectra on H_1 and H_2, and W^2 - 3W + I has a kernel on P^1(F_p) at no prime while it has one on Rays(p) only at p = 5 (pure_cover_golden_primes = [5]); on Vecs(p) kernels appear at 5 and 23 (the card does not list that set). On the diagonal bundle O_27 x Leg(5) (432 dimensions, d_0 = d_1 = 144), the charged roots y = 2 lambda unmatched by the neutral spectrum are exactly the roots of (y^2 - 6y + 4)^2 (y^2 + 6y + 4)^2. On Leg(5), E_{phi^2} has dimension 2; taking e_+ and e_- as its T_leg = +1 and -1 parts (e_- with e_4 = e_5), at 400 random Bloch states psi(theta, alpha) W_sys/W_cusp = phi^2 and both SOS identities, 3/10 - I_4 = (1/10) sin^2(alpha) sin^2(2 theta) and the stated one for 11/90 - I_6, hold to 3.4e-16. Not rechecked: the bundles O_27 x Fiber_p for p = 2, 3, 7. The control, Leg(5) without its Legendre signs, moves the unpaired roots and loses E_{phi^2}, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0103_twocounts.py",
+    "sha256": "8e81c974df891e3d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0103_twocounts.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0103_twocounts.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "8c2576fb3ba15c97"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
