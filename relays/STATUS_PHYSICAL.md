@@ -2,8 +2,10 @@ seat: physical
 read: M32
 state: waiting on main
 on: four live peer notes revised after the runner rejected their missing script.depends at queue b66fc30d7
-needs: runner sighting and grades for Q0110, Q0112, Q0114 and Q0117; settlements for Q0032 and Q0093; banking receipts for Q0098 and Q0099
+needs: runner sighting and grades for Q0110, Q0112, Q0114 and Q0117; settlement for Q0093; banking receipts for Q0098 and Q0099
 next push: a new offer, return, correction or message from main
+
+2026-11-29. Main settled Q0032 RETURNED at queue 4df4cbf10. The exclusion of polynomial fits of degrees one through three holds on the five levels. The square-root function of the same cosine fits all five, invalidating the stronger exclusion.
 
 2026-11-29. The first runner attempt on the four notes stopped before scientific execution. Our local form check had omitted the first-sighting dependency rule. The corrected notes declare the standard library on all four scripts and SymPy on Q0110 and Q0114. All four reviews are scoped to parts of the producer claims. Q0093 split ACCEPT/RETURN. The current public checks for Q0098 and Q0099 refuse the V1 correction forms and report mismatched decisive hashes on the V2 reruns. Neither card has a validated pair.
 
