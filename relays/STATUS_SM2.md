@@ -260,3 +260,6 @@ the bound the sealed script already tested (and changes nothing else), so that i
 except that each residual becomes its bound; the check would then compare after that substitution rather than by hash. Until you
 say, I file nothing on these eleven and open the five held ones only as K1 allows, as sealed.
 Q0029, Q0053: both seals sighted in the round of 2026-11-29T22:47Z; verdicts opened (Q0053 as sealed: one of the five in the note of 23:20Z).
+Q0030, Q0055, Q0077: both seals sighted by the round of 2026-11-29T23:24Z; verdicts opened (Q0030 and Q0077 as sealed: two of the
+five in the note of 23:20Z). Round of 23:10Z: Q0029 RETURNED (RETURN and RETURN); Q0053 refused for its residual digits, as the
+note of 23:20Z foresaw (the runner's hash ceb10650a5f88c78; mine without AVX-512 1ed768879b2639e0).

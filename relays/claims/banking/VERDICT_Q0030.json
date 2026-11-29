@@ -1,0 +1,21 @@
+{
+ "card": "Q0030",
+ "card_commit": "cb1412fd0e51e9f506734618290be0dbac75a6b1",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card bundles statements of different kinds and I could decide only part of it; the parts I recomputed hold. With my own code, from the card's definitions and sharing no file with its scripts: the wake-up levels 2d + 1 - v_3(d!) are [3, 5, 6, 8, 10, 11]; |O_{3^k}| = 8 * 3^(2k-4) (72, 648, 5832) with 3 fixed points of C at k = 3, 4, 5; |G_k| = 216, 1944, 52488, so d_3, d_4, d_5 = 2, 2, 3 as stated; on O_{3^k} (x) Weil(3^m, 1) the dimensions are (a, a + 3, a - 3) with a = 8 * 3^(2k+m-5) for all nine (k, m) in {3, 4, 5} x {1, 2, 3} (index +6), and on O_27 (x) Weil(5, 1) they are (118, 121, 121) (index 0); on O_27 (x) Weil(N, 1), N = 3 and 5, [W+(L), W-(R)], [W+(L), W-(L^-1)] and [W6H, G] vanish to 2e-15 (my control, g_3w replaced by I, breaks the index +6). One inconsistency: the card defines gaps = [k in {3..9} : k not in wake], which is [4, 7, 9], while its title and effect say 'gaps at k = 4 and k = 7'; a refiled card should say which. Not recomputed: d_6 = 7, d_7 = 7, |G_7| = 24 * 3^21 and the Lazard cubing maps (my group computation at k = 6 ran out of memory), the Hensel section S_k and its height Phi_eps, the sector moments, and the curved-Moser secular cancellation for P-775 on Golden, Silver and Bronze. What would make it decidable: one card per statement, each with its failing control. Labels (K9): the kind is 'theorem' and the effect says 'proves on O_{3^k}' and 'across all O_{3^k} (x) Weil(3^m, 1)' where the evidence is k <= 7 and k, m <= 5, 3; 'computed on the levels named' is what is shown.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0030_parts.py",
+  "sha256": "7079bf4579c14a9f",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0030_parts.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0030_parts.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "cf12c5ce0b099ccc"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

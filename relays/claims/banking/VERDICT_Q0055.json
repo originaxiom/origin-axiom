@@ -1,0 +1,21 @@
+{
+  "card": "Q0055",
+  "card_commit": "93c2213faed057e0f71f1717621ab82cd14f2257",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT on everything I could rebuild from the card's definitions with my own code; the A_243 Clifford decomposition (17 C-free and 3 C-fixed orbits, 5616 paired dimensions, the 72-dimensional K_27 block [26, 23, 23] with core 19) and the all-k and all-p proofs are not rechecked. On (3,3,3)'s orbit mod 27, 81, 243: |O| = 72, 648, 5832, |G_k| = |<L, R>| = 216, 1944, 52488, C lies in <L, R>, and |H_k| = 3, 3, 9. At mod 243, ker(G_5 -> G_4) cap H_5 has order 3, its generator with K_p(3,3,6) = (165,84,6) has K_p^-1(3,3,6) = (84,165,6), fixes 972 points, and tau C tau = C^-1, tau K_p tau = K_p^-1; H_5 = <C> x <K_p>. I built each bundle from coset representatives as the card defines, g(e_v) = psi(t_{g v}^-1 g t_v) e_{g v}, and diagonalised W_6 on its three C-sectors with q = 0 halved. At mod 27 and 81 each Ind_<C>(psi_j) has the exceptional triple x(x^2 - 9) in sector q = j and nothing elsewhere. At mod 243 the three uncurved bundles B_{j,0} carry x(x^2 - 9) in sector j; on all six curved bundles B_{j,m}, m = 1, 2, the sectors have dimensions 1946 and 1943, the core has 1939 modes, and the quotients are exactly M_0 = x(x^2 - 3)(x^2 - 6)^2 in sector j, M_+ = x^2(x^2 - 6) in sector j + m and M_- = (x^2 - 3)^2 in sector j - m. The 5-adic cover from (0, 1, 7): |O_3125| = 75000, |O_625| = 3000, |O_125| = 120; Deck(O_3125/O_625) has 25 elements, all of order 5, filling the fibre (regular), and Deck(O_3125/O_125) has 125 elements over a fibre of 625; over its six order-5 subgroups the quotients have 15000 states in fibres of 5 over O_625, and the sorted maximum column l^1 norms of 5 (W_+ Pi_line)^16 are exactly [43376, 46256, 46256, 51104, 51104, 238456], all below 5 (197/100)^16. Hensel: (|S(F_p)|, |S_0(Z/p^3)|) = (24, 600), (48, 2352), (120, 14520) for p = 5, 7, 11, with p^2 lifts over every base point on every sheet (k = 3, and k = 4 for p = 5, 7); 0 primitive mod-4 lifts at p = 2 and 8 primitive mod-3 roots at p = 3. The control, K_p's character conjugated and Pi_line replaced by the identity, swaps M_+ and M_- and lifts every norm to 327680, above the bound, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0055_markers.py",
+    "sha256": "acf20efac86d6eb3",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0055_markers.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0055_markers.py --control"
+  },
+  "decisive": {
+    "lines": 17,
+    "sha256": "2ad04307f0875f7f"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

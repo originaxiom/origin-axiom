@@ -1,0 +1,21 @@
+{
+  "card": "Q0077",
+  "card_commit": "4784ccbad963cdab161e0335f10b9829a68780ae",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card lies partly beyond what I can check, and what I could check holds. Recomputed with my own code from the card's definitions. Over Z: R^-1 L = C and L^-1 R = C^-1; K_cusp = R^-1 L^-1 R L satisfies tau K_cusp tau = K_cusp^-1, has Jacobian +1 where tau has -1, so it preserves the Poincare form that tau reverses. On the orbit mod 9 (8 points) L has order 4; at mod 243, [L^4, R^4] = K_cusp^-3, and K_p = K_cusp^-3 (L^4 R^-4)^9 fixes (3,3,3), has order 3 and maps (3,3,6) to (165,84,6), the generator my Q0055 found. On O_243, W_+^(C) = L + X + R^-1 and W_-^(C) = R + L^-1 + X^-1 commute with C, are swapped by tau and commute with each other. On all six curved bundles B_{j,m} (j = 0, 1, 2, m = 1, 2; built from coset representatives as in my Q0055), the Lichnerowicz-Weitzenbock law W_norm|_q^2 = 3 Pi_q + Pi_q T_cusp Pi_q holds on every sector to 6e-15; J_hat_cusp is Hermitian; T_cusp has -3, 0 and 3 among its eigenvalues in each sector of B_{0,1}; and Tr_{q=1}(J_hat_cusp) - Tr_{q=2}(J_hat_cusp) = -18 on B_{0,1} (and B_{0,2}; +9 on the bundles with j = 1, 2). The control, L in place of K_cusp inside T_cusp, breaks the law by 3.5 and exits 1. Not rechecked, as beyond what I can certify within one card: the K_27 summands with J_hat_cusp's 19-mode core, its quotients N_0, N_+, N_- and the commutator ranks [18, 14, 16]; and the whole mod-729 part (|G_6| = 114791256, H_6 of order 2187 with commutator subgroup 27 and abelianisation [3, 3, 9], A_6 and its 177066 and 81 characters, the 81 bundles' [34992, 17280, 216] and [74, 71, 71], and the [23, 24, 25] staircase over 54 bundles). A banking seat could decide it if those parts came with frozen certificates (the summand bases, the group data at mod 729) that can be checked without rebuilding G_6.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0077_cusp.py",
+    "sha256": "952d9d447aa467cb",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0077_cusp.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0077_cusp.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "6438bb9b1095ce36"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
