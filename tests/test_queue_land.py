@@ -42,15 +42,17 @@ def _banking_tests():
     return BT
 
 
-def _origin(tmp_path, monkeypatch):
+def _origin(tmp_path, monkeypatch, verdicts=None, settle=None):
     """a repository standing for main: a producer's card banked by two sealed ACCEPTs through the runner (T9's own test
     path), its branches kept; `main` with the record's files and the banking seats; `queue` with the runner's folder, and
     three records more: Q0002 at banking, Q0003 with a VERIFIED appended by hand in the runner's words and no verdicts
-    behind it (main's M72), Q0004 with a VERIFIED by main"""
+    behind it (main's M72), Q0004 with a VERIFIED by main.
+    [ADDED 2026-11-29, main's M94] With `verdicts` the two seats' words (a SPLIT), and with `settle` the settlements main
+    commits in queue/SETTLEMENTS.json on main, after which a round reads them and makes the move, as the runner does"""
     bt = _banking_tests()
     (tmp_path / "b").mkdir()
-    rec, att, report = bt._bank(tmp_path / "b", {"V1": "ACCEPT", "V2": "ACCEPT"})
-    assert rec["status"] == "VERIFIED" and rec["id"] == "Q0001", report
+    rec, att, report = bt._bank(tmp_path / "b", verdicts or {"V1": "ACCEPT", "V2": "ACCEPT"})
+    assert rec["status"] == ("SPLIT" if verdicts else "VERIFIED") and rec["id"] == "Q0001", report
     for k, v in ENV.items():
         monkeypatch.setenv(k, v)
     o, q = tmp_path / "b" / "repo", tmp_path / "b" / "queue"
@@ -82,6 +84,16 @@ def _origin(tmp_path, monkeypatch):
         (o / rel).write_text(text, encoding="utf-8")
     _g(o, "add", "-A")
     _g(o, "commit", "-q", "-m", "main")
+    if settle is not None:                          # main's M94: main settles the split, and a round makes the move
+        (o / "queue" / "SETTLEMENTS.json").write_text(json.dumps({"note": "n", "settlements": settle(rec)}), encoding="utf-8")
+        _g(o, "add", "-A")
+        _g(o, "commit", "-q", "-m", "the settlement")
+        refs = [("a", "origin/seat/a")] + [(v, "origin/" + s["branch"]) for v, s in bt.SEATS.items()]
+        out = bt.IN.round_(q, root=o, record_root=o, refs=refs, codes=bt.PT.CODES, at="2026-11-27T09:00:00Z", limit=60,
+                           allow_static=True, seats_file=tmp_path / "b" / "BANKING_SEATS.json",
+                           settlements_file=o / "queue" / "SETTLEMENTS.json")
+        assert out[4] == 0, out[3]
+        bt.IN.write(q, out[0], out[1], out[2])
     _g(o, "checkout", "-q", "--orphan", "queue")
     _g(o, "rm", "-rqf", "--cached", ".")
     _g(o, "clean", "-qfdx")

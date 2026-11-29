@@ -21089,3 +21089,12 @@ returned, each because part of what it claims cannot be rebuilt from the card it
 bank. One, Q0059, is verified: the returning seat had not rebuilt the couplings the card filters, and main recomputed every
 decisive statement. The builder is asked to let such a card land.
 
+## 2026-11-29 — A disputed card that main settled can now be banked (S306p)
+
+**What happened.** When the two checking seats disagree on a card, main now reads both verdicts and settles it, on the
+author's ruling. One such card was settled as verified, but the tool that banks cards accepted only two agreeing
+verdicts, so it could not be banked. The tool now banks a card settled this way too. It first checks the two verdicts
+and main's settlement again, and the banked result carries both verdicts and the settlement, with its reason and who made
+it.
+
+0 of 19.

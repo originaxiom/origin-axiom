@@ -84,8 +84,10 @@ Each round reads the file and makes the move, its entry naming the settler, the 
 queue's rule of who settles stands: main on a seat's card; the author or the auditor on main's own. An entry that does
 not match its card, names another settler, gives no reason, or settles a card twice moves nothing, and the report says
 why; a split with no entry waits, and each round says so. A push to main starts a round, so a settlement is read at
-once. Who reads the sealed verdicts to settle is the author's question; this is the path only. The landing tool still
-banks only a card with two banking ACCEPTs, so a split settled VERIFIED is not landed by it.
+once. Who reads the sealed verdicts to settle is the author's question; this is the path only. **[CHANGED 2026-11-29
+(main's M94):** a split settled VERIFIED is landed by the landing tool, with its settlement as its banking record (below).
+The text as it stood: "The landing tool still banks only a card with two banking ACCEPTs, so a split settled VERIFIED is
+not landed by it."**]**
 
 **The rounds dispatch the next** (main's M83): a round that moved a card or left one for later dispatches the next
 round itself, by a job that holds only the right to dispatch; a round with nothing to do ends the chain, and the hourly
@@ -156,6 +158,17 @@ LATEST lines, and again there when it is written on main as it stands. Without i
 surface and the landing's own representation gate refuses it, so a folder without it is refused. The text as it stood:
 "docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces ... stay main's."**]** The other surfaces a reader forms a picture
 from (BANKING_PROTOCOL Part I C) stay main's.
+
+**[ADDED 2026-11-29 (main's M94):** a card is landed when it was VERIFIED by either of two paths, each derived again on the
+clone: two banking ACCEPTs, the runner's move; or its SPLIT settled VERIFIED in `queue/SETTLEMENTS.json`, the round's move.
+For a settlement, both sealed verdicts must hold their checks and split, and the settlement must stand in the file on main
+as the round read it: the card's entry, its outcome VERIFIED, a settler the queue's rule allows for the card, added by the
+commit the record's entry names, with the same settler and reason. A VERIFIED by neither path is refused. Every landing
+writes the arc's chain of evidence, `BANKING_RECORD.json` in the arc's folder, the tool's write alone: the card, both
+opened verdicts (each seat's code and branch, the verdict file, its commit, its seal, its word and its reason), how the
+card was banked, and for a settlement its file, commit, settler, outcome and reason. The harvest row says which path:
+"two banking ACCEPTs in the queue", or "a SPLIT of ACCEPT and RETURN in the queue, settled by main in
+queue/SETTLEMENTS.json at <commit>".**]**
 
 ## The plant ledger (the thin path's patch T12)
 

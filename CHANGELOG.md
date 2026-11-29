@@ -1,5 +1,22 @@
 # Changelog
 
+## S306p A SPLIT SETTLED VERIFIED IS LANDED, WITH ITS SETTLEMENT AS ITS BANKING RECORD (the framework's thin path; P-885; main's M94) (2026-11-29)
+
+- **The second path:** `land.py` lands a card the round moved to VERIFIED on main's settlement of its SPLIT in
+  `queue/SETTLEMENTS.json`, as well as one banked by two ACCEPTs. Each is derived again on the clone:
+  - **two ACCEPTs:** as before;
+  - **a settlement:** both sealed verdicts hold their checks and split; the file on main holds the card's entry, VERIFIED,
+    by a settler the queue's rule allows; the commit that added it is the one the record's entry names, with the same
+    settler and reason.
+- **Refused:** a VERIFIED by neither path, as before. So is a settlement the file on main does not bear out: the entry
+  taken out or turned, another commit, another settler or another reason in the record, or verdicts that do not split.
+- **The arc's chain of evidence:** every landing writes `BANKING_RECORD.json` in the arc's folder, the tool's write alone.
+  It holds the card, both opened verdicts (code, branch, file, commit, seal, word, reason), how the card was banked, and
+  for a settlement the entry's file, commit, settler, outcome and reason. A prepared arc that holds one is refused.
+- **The harvest row** says which path, and for a settlement the split, the settler and the entry's commit.
+- **The tests:** `tests/test_queue_land_settled.py`, five. The landing fixture of `tests/test_queue_land.py` takes two
+  verdicts and a settlement, which a real round then moves. Each of the fifteen rules, taken out, fails a test.
+
 ## S306p THE FIVE SPLITS SETTLED BY MAIN, ON THE AUTHOR'S RULING (P-885; M94) (2026-11-29)
 
 - **The author's ruling of 2026-11-29:** main reads the opened verdicts of a seat's split card and settles it, RETURNED when

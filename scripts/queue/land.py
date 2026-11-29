@@ -13,12 +13,20 @@ that two banking seats and main are not three writers of arc numbers, ledger row
      verdicts, on their own branches, are checked as T9 checks them (each hashes to its seal; the expectation sighted no
      later than the seal, K3; both verdicts sighted after both seals, K1, by the queue's sighting log; D8; the verdict's
      form, K11; K2's checks that need no run), and the outcome rule must give VERIFIED. The seats' scripts are not rerun
-     here: their reruns are the runner's, and their results stand in the queue's check file;
+     here: their reruns are the runner's, and their results stand in the queue's check file.
+     [ADDED 2026-11-29, main's M94] Or the card was VERIFIED by a settlement: its SPLIT settled VERIFIED in
+     queue/SETTLEMENTS.json, the round's move. Then both verdicts are derived again as above and must give the SPLIT, and
+     the settlement is derived again on the clone, as the round reads it: the card's entry in the file on main, its outcome
+     VERIFIED, a settler the queue's rule allows for this card, and the commit that added the entry the one the record's
+     entry names, with the same settler and reason. A VERIFIED by neither path is refused;
   4. THE NUMBERS, taken at landing on the clone: the arc's (one more than the highest B<n> under frontier/ and in the arcs'
      verdict files) and the harvest row's (one more than the highest row of docs/HARVEST_LEDGER.md);
   5. THE WRITES, and no others: the arc's folder frontier/B<n>_<slug>/ (its FINDINGS.md and arc_verdict.json required,
      Part I A1 and A2), its lock tests/test_b<n>_<slug>.py (A4), the CHANGELOG's entry at the top and the PROGRESS_LOG's
-     at the end (B6, B7), and the harvest row, which the tool writes itself from the queue's record;
+     at the end (B6, B7), and the harvest row, which the tool writes itself from the queue's record. [ADDED 2026-11-29,
+     main's M94] And the arc's chain of evidence, BANKING_RECORD.json in the arc's folder, written by the tool alone: the
+     card, both opened verdicts (each seat's code, branch, verdict file, its commit, its seal, its word and its reason), how
+     the card was banked, and for a settlement the entry's commit, its settler, its outcome and its reason;
   6. THE COMMIT, then the views regenerated (D16) and the commit amended with them;
   7. THE CHECKS on that commit: every gate (D17) and the full suite with `-rfE` (D18), compared with
      queue/KNOWN_FAILURES.json (T10). A failure or a red gate the list does not hold refuses the landing;
@@ -70,6 +78,7 @@ def _load(name, path):
 BL = _load("baseline_for_landing", HERE / "baseline.py")      # T10's list and its comparison
 BK = _load("banking_for_landing", HERE / "banking.py")        # T9's check of a sealed verdict
 D = _load("discover_for_landing", HERE / "discover.py")       # the Pins table's seat names
+IN = _load("intake_for_landing", HERE / "intake.py")          # main's M94: the settlements, read as the round reads them
 
 SUITE = "python3 -B -m pytest -q -rfE -p no:cacheprovider"
 REGENERATE = (                                           # Part I D16, as main runs them; each only where its script stands
@@ -86,6 +95,9 @@ CARD = re.compile(r"Q\d{4,}")
 ARC_DIR = re.compile(r"B(\d+)_")
 ROW_LINE = re.compile(r"\| (\d+) \|")
 PLACEHOLDER = re.compile(r"\{(ARC|ROW|CARD)\}")
+RECORD = "BANKING_RECORD.json"              # main's M94: the arc's chain of evidence, the tool's own write
+SETTLED = re.compile(r"settled in queue/SETTLEMENTS\.json at ([0-9a-f]{4,40}): ")    # the round's note on a settlement
+PAIR = re.compile(r"the banking verdicts: (ACCEPT|RETURN|REFUSE) and (ACCEPT|RETURN|REFUSE)$")
 
 
 class Refused(Exception):
@@ -157,18 +169,40 @@ def card_record(clone, cid, queue_dir=None):
     return json.loads(r.stdout) if r.returncode == 0 else None
 
 
+def verified_by(rec):
+    """(main's M94) how the queue's record says the card was VERIFIED: "verdicts", the runner's move on two ACCEPTs;
+    "settlement", the round's move on main's settlement of its SPLIT (the entry before it the runner's SPLIT on two
+    verdicts that differ, the entry itself by a settler, naming the file and the commit of its entry); None otherwise"""
+    h = rec.get("history") if isinstance(rec, dict) else None
+    if not isinstance(h, list) or not h or not all(isinstance(e, dict) for e in h):
+        return None
+    last = h[-1]
+    note = last.get("note") if isinstance(last.get("note"), str) else ""
+    if last.get("status") != "VERIFIED":
+        return None
+    if last.get("by") == "runner" and "ACCEPT and ACCEPT" in note:
+        return "verdicts"
+    split = h[-2] if len(h) > 1 else {}
+    pair = PAIR.match(split.get("note", "") if isinstance(split.get("note"), str) else "")
+    if (last.get("by") in ("main", "author", "auditor") and SETTLED.match(note) and split.get("status") == "SPLIT"
+            and split.get("by") == "runner" and pair and pair.group(1) != pair.group(2)):
+        return "settlement"
+    return None
+
+
 def card_problems(rec, cid, changelog):
     if rec is None:
         return ["the queue holds no card %s" % cid]
     bad = []
     if rec.get("status") != "VERIFIED":
-        bad.append("the card is %s, not VERIFIED: only two banking ACCEPTs bank a card" % rec.get("status"))
+        bad.append("the card is %s, not VERIFIED: only two banking ACCEPTs, or a split settled VERIFIED, bank a card"
+                   % rec.get("status"))
     elif not isinstance(rec.get("history"), list) or not rec["history"]:       # Review 90: no history is refused
         bad.append("the card's record has no history")
-    else:
-        last = rec["history"][-1]
-        if last.get("status") != "VERIFIED" or last.get("by") != "runner" or "ACCEPT and ACCEPT" not in last.get("note", ""):
-            bad.append("the card's VERIFIED is not the runner's move on two ACCEPTs")
+    elif verified_by(rec) is None:
+        # CHANGED 2026-11-29 (main's M94): a split settled VERIFIED in queue/SETTLEMENTS.json is the second path
+        bad.append("the card's VERIFIED is not the runner's move on two ACCEPTs, nor the round's on a settlement of its "
+                   "SPLIT in queue/SETTLEMENTS.json")
     if "queue card %s)" % cid in changelog:
         bad.append("the card %s is landed already (the CHANGELOG names it)" % cid)
     return bad
@@ -181,9 +215,57 @@ def _show(cwd, spec):
 
 def derived_problems(clone, rec, cid, queue_dir=None):
     """M72 point 1: the problems of a VERIFIED derived on the clone from the sealed verdicts; [] when it holds"""
+    return derive(clone, rec, cid, queue_dir)[0]
+
+
+def _opened(clone, cid, s):
+    """(main's M94) one opened verdict, as the chain of evidence names it"""
+    p = BK.paths(cid)
+    commit, blob = BK._at(clone, "origin/" + s["branch"], p["verdict"])
+    _sc, seal_blob = BK._at(clone, "origin/" + s["branch"], p["seal"])
+    raw = subprocess.run(["git", "cat-file", "blob", blob], cwd=clone, capture_output=True).stdout if blob else b""
+    seal = subprocess.run(["git", "cat-file", "blob", seal_blob], cwd=clone, capture_output=True,
+                          text=True).stdout.strip() if seal_blob else None
+    try:
+        v = json.loads(raw.decode("utf-8"))
+    except ValueError:
+        v = {}
+    return {"code": s["code"], "branch": s["branch"], "file": p["verdict"], "commit": commit, "seal": seal,
+            "verdict": v.get("verdict"), "reason": v.get("reason")}
+
+
+def settlement_problems(clone, rec, cid):
+    """(main's M94) (problems, the settlement as the chain names it): the settlement derived again on the clone, as the
+    round reads it, and held against the record's entry"""
+    last = rec["history"][-1]
+    named = SETTLED.match(last["note"]).group(1)
+    settled, _bad = IN.read_settlements(pathlib.Path(clone, IN.SETTLEMENTS_REL))
+    s = settled.get(cid)
+    if s is None:
+        return ["%s on main holds no settlement of %s that moves it" % (IN.SETTLEMENTS_REL, cid)], None
+    bad = []
+    if s["outcome"] != "VERIFIED":
+        bad.append("%s on main settles %s %s, not VERIFIED" % (IN.SETTLEMENTS_REL, cid, s["outcome"]))
+    bad += IN.settle_problems(rec, cid, s)
+    if s["by"] != last["by"]:
+        bad.append("the record's settler is %s, the file's %s" % (last["by"], s["by"]))
+    full = lambda c: subprocess.run(["git", "rev-parse", "--verify", "-q", c + "^{commit}"], cwd=clone,
+                                    capture_output=True, text=True).stdout.strip()
+    added = full(IN._entry_commit(clone, IN.SETTLEMENTS_REL, cid, s))     # the commit on main that added the entry
+    if full(named) != added:
+        bad.append("the record's entry names %s, but the settlement of %s was added at %s" % (named, cid, added[:9]))
+    elif last["note"] != ("settled in %s at %s: %s" % (IN.SETTLEMENTS_REL, named, s["why"]))[:2000]:
+        bad.append("the record's entry does not give the settlement's reason as the file does")
+    return bad, {"file": IN.SETTLEMENTS_REL, "commit": added or None, "by": s["by"], "outcome": s["outcome"],
+                 "why": s["why"]}
+
+
+def derive(clone, rec, cid, queue_dir=None):
+    """(problems, the arc's chain of evidence): M72 point 1, the VERIFIED derived on the clone from the sealed verdicts;
+    main's M94, or from the sealed verdicts' SPLIT and main's settlement of it"""
     seats = BK.seats(pathlib.Path(clone, "queue", "BANKING_SEATS.json"))
     if not seats:
-        return ["queue/BANKING_SEATS.json on main names no two banking seats"]
+        return ["queue/BANKING_SEATS.json on main names no two banking seats"], None
     if queue_dir:
         f = pathlib.Path(queue_dir, "SIGHTINGS.jsonl")
         log = f.read_text(encoding="utf-8") if f.is_file() else None
@@ -193,13 +275,13 @@ def derived_problems(clone, rec, cid, queue_dir=None):
         log = _show(clone, "origin/queue:queue/SIGHTINGS.jsonl")
         check = _show(clone, "origin/queue:queue/checks/%s.json" % cid)
     if log is None:
-        return ["the queue's sighting log cannot be read"]
+        return ["the queue's sighting log cannot be read"], None
     entries, bad = BK.CU.read_log(log)
     if bad:
-        return ["the queue's sighting log does not hold its form"]
+        return ["the queue's sighting log does not hold its form"], None
     text = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"]))
     if text is None:
-        return ["the card cannot be read at its commit on the clone"]
+        return ["the card cannot be read at its commit on the clone"], None
     seal_at = {}
     for v, s in seats.items():
         _c, b = BK._at(clone, "origin/" + s["branch"], BK.paths(cid)["seal"])
@@ -209,13 +291,31 @@ def derived_problems(clone, rec, cid, queue_dir=None):
            for v, s in sorted(seats.items())}
     bad = ["%s's verdict, derived again: %s" % (v, "; ".join(g["reasons"])) for v, g in sorted(got.items()) if not g["ok"]]
     if bad:
-        return bad
+        return bad, None
     try:
         peer = (json.loads(check) if check else {}).get("peer") or {}
     except ValueError:
         peer = {}
     status, note = BK.outcome(rec, got["V1"]["verdict"], got["V2"]["verdict"], peer.get("other_family"), seats)
-    return [] if status == "VERIFIED" else ["the verdicts, derived again, give %s, not VERIFIED: %s" % (status, note)]
+    path = verified_by(rec)
+    chain = {"card": cid, "seat_code": rec["seat_code"], "branch": rec["branch"], "card_path": rec["card_path"],
+             "card_commit": rec["commit"], "verdicts": {v: _opened(clone, cid, s) for v, s in sorted(seats.items())},
+             "banked_by": "two banking ACCEPTs" if path == "verdicts" else "a SPLIT settled VERIFIED", "settlement": None}
+    if path == "settlement":                      # main's M94: the verdicts split, and main's settlement banks the card
+        if status != "SPLIT":
+            return ["the verdicts, derived again, give %s, not the SPLIT a settlement settles: %s" % (status, note)], None
+        bad, chain["settlement"] = settlement_problems(clone, rec, cid)
+        return (["the settlement, derived again: " + "; ".join(bad)], None) if bad else ([], chain)
+    if status != "VERIFIED":
+        return ["the verdicts, derived again, give %s, not VERIFIED: %s" % (status, note)], None
+    return [], chain
+
+
+def write_record(clone, meta, arc, chain):
+    """(main's M94) the arc's chain of evidence, written by the tool alone; returns its path, relative to the clone"""
+    rel = "frontier/B%d_%s/%s" % (arc, meta["slug"], RECORD)
+    pathlib.Path(clone, rel).write_text(json.dumps(chain, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return rel
 
 
 def seat_name(clone, branch):
@@ -257,6 +357,8 @@ def write_landing(clone, d, meta, rec, arc, row, at):
     if (clone / arc_dir).exists():
         raise Refused("%s exists on the clone" % arc_dir)
     written = []
+    if (d / "arc" / RECORD).exists():                # main's M94: the chain of evidence is the tool's write alone
+        raise Refused("the prepared arc holds %s, which the tool writes itself" % RECORD)
     for f in sorted(p for p in (d / "arc").rglob("*") if p.is_file()):
         rel = "%s/%s" % (arc_dir, f.relative_to(d / "arc").as_posix())
         (clone / rel).parent.mkdir(parents=True, exist_ok=True)
@@ -298,10 +400,15 @@ def write_landing(clone, d, meta, rec, arc, row, at):
     words = head.split()
     quote = '"%s"' % cell(" ".join(words[:25]) + (" ..." if len(words) > 25 else "")) if words else "—"
     # main's M72 point 2: the ledger's eight cells, | # | seat | item | headline | path @ commit | disposition | arc | date |
-    lines.insert(last + 1, "| %d | %s (%s) | %s | %s | %s @ %s | **VERIFIED** (two banking ACCEPTs in the queue, card %s; "
+    how = "two banking ACCEPTs in the queue"
+    if verified_by(rec) == "settlement":            # main's M94: the row says the split and who settled it, and where
+        settled, split = rec["history"][-1], PAIR.match(rec["history"][-2]["note"])
+        how = "a SPLIT of %s and %s in the queue, settled by %s in %s at %s" % (
+            split.group(1), split.group(2), settled["by"], IN.SETTLEMENTS_REL, SETTLED.match(settled["note"]).group(1)[:9])
+    lines.insert(last + 1, "| %d | %s (%s) | %s | %s | %s @ %s | **VERIFIED** (%s, card %s; "
                            "landed by the landing tool) | %s | %s |" % (
                                row, seat_name(clone, rec["branch"]), rec["seat_code"], title, quote, rec["card_path"],
-                               rec["commit"][:9], meta["card"], tag, at))
+                               rec["commit"][:9], how, meta["card"], tag, at))
     hl.write_text("\n".join(lines), encoding="utf-8")
     # main's M89: the LATEST line, at the head of docs/CAMPAIGN_STATUS.md's LATEST lines, as the log pair is written
     cs = clone / STATUS
@@ -365,7 +472,7 @@ REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md", "docs/
 REBASES = 3
 
 
-def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures, rebases=REBASES):
+def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures, rebases=REBASES, *, chain=None):
     """the report's lines: main has not moved; or the landing written again on main as it stands, the gates rerun"""
     out = []
     for _ in range(rebases + 1):
@@ -395,6 +502,8 @@ def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, fai
         if numbers(clone) != (arc, row):
             raise Refused("main as it stands (%s) takes arc B%d or harvest row %d; land again" % (now[:9], arc, row))
         again = write_landing(clone, landing, meta, rec, arc, row, at)
+        if chain is not None:                        # main's M94: the chain of evidence, written again with the rest
+            again.append(write_record(clone, meta, arc, chain))
         differ = [p for p in own if (pathlib.Path(clone) / p).read_bytes() != checked[p]]
         if again != written or differ:
             raise Refused("written again on %s, the landing's own files differ from those checked: %s" % (
@@ -439,13 +548,20 @@ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, 
         bad = card_problems(rec, meta["card"], (clone / "CHANGELOG.md").read_text(encoding="utf-8"))
         if bad:
             raise Refused("; ".join(bad))
-        bad = derived_problems(clone, rec, meta["card"], queue_dir)
+        bad, chain = derive(clone, rec, meta["card"], queue_dir)
         if bad:
             raise Refused("the VERIFIED in the queue's record is not borne out by the sealed verdicts: " + "; ".join(bad))
-        report.append("the VERIFIED derived again from both sealed verdicts (their reruns are the runner's)")
+        if chain["settlement"] is None:
+            report.append("the VERIFIED derived again from both sealed verdicts (their reruns are the runner's)")
+        else:                                       # main's M94
+            report.append("the VERIFIED derived again: both sealed verdicts hold and split (%s and %s), and %s's "
+                          "settlement in %s at %s makes it VERIFIED" % (
+                              chain["verdicts"]["V1"]["verdict"], chain["verdicts"]["V2"]["verdict"],
+                              chain["settlement"]["by"], IN.SETTLEMENTS_REL, (chain["settlement"]["commit"] or "")[:9]))
         arc, row = numbers(clone)
         report.append("the numbers taken at landing: arc B%d, harvest row %d" % (arc, row))
         written = write_landing(clone, landing, meta, rec, arc, row, at)
+        written.append(write_record(clone, meta, arc, chain))       # main's M94: the arc's chain of evidence
         _git(clone, "add", "--", *written)
         _git(clone, "commit", "-q", "-m", "%s\n\nLanded by scripts/queue/land.py: arc B%d, harvest row %d, queue card %s."
              % (_fill(meta["message"], {"ARC": "B%d" % arc, "ROW": str(row), "CARD": meta["card"]}), arc, row, meta["card"]))
@@ -462,7 +578,7 @@ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, 
             report.append("on the known-failures list and passing now, to take off: %s" % g)
         if new:
             raise Refused("new against queue/KNOWN_FAILURES.json: %s" % "; ".join(new))
-        report += onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures)
+        report += onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures, chain=chain)
         report.append("ready: nothing is pushed. To land it: git -C %s push origin HEAD:main" % clone)
         return 0, report, clone
     except Refused as e:
