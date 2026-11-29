@@ -5,7 +5,7 @@ split and Jarlskog J; the F_3-averaged ratios. mpmath and the standard library. 
 theta_1' convention; every quantity decided here is invariant under it.)
 
     python3 relays/claims/banking/code/sm2_Q0089_cusp.py            # the checks
-    python3 relays/claims/banking/code/sm2_Q0089_cusp.py --control  # the Jacobi-Heisenberg phase dropped (J_H the plain shift): J(+1) + J(-1) = 0 must fail
+    python3 relays/claims/banking/code/sm2_Q0089_cusp.py --control  # the Jacobi-Heisenberg phase dropped (J_H the plain shift): the readout values must fail
 """
 import sys
 import mpmath as mp
