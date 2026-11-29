@@ -1,0 +1,144 @@
+{
+  "E1_cusp_commutator_Kp_and_lichnerowicz": {
+    "holds": true,
+    "kp_computed_image_of_3_3_6": [
+      165,
+      84,
+      6
+    ],
+    "kp_word_exponents_ordL_kcusp_l4r4": [
+      4,
+      3,
+      9
+    ],
+    "omega_pullback_signs_kcusp_and_tau": [
+      1,
+      -1
+    ],
+    "rinv_l_eq_c_over_z": true,
+    "tau_inverts_kcusp_over_z": true,
+    "tcusp_eigenvalues_on_M0": [
+      -3,
+      0,
+      3
+    ],
+    "universal_wpc_normal_and_lichnerowicz": true
+  },
+  "E2_jcusp_sign_asymmetric_chirality_and_commutators": {
+    "all_6_curved_bundles_verified": true,
+    "holds": true,
+    "j0_m1_k27_block": {
+      "chiral_quotient_degrees_N0_Np_Nm": [
+        7,
+        4,
+        4
+      ],
+      "chiral_quotient_polys_str": [
+        "x*(x - 6)*(x + 3)*(x**2 - 27)**2",
+        "(x + 3)**2*(x**2 - 27)",
+        "x**2*(x - 6)**2"
+      ],
+      "commutator_ranks_q0_q1_q2": [
+        18,
+        14,
+        16
+      ],
+      "core_degree": 19,
+      "core_poly_str": "(x + 3)*(x**3 - 27*x - 18)**3*(x**3 - 27*x + 36)**3"
+    },
+    "nonchiral_blocks_locked_1_1_1": true,
+    "q216_size": 216,
+    "unquotiented_5832_jcusp_sector_traces_j0_m1": [
+      0,
+      -9,
+      9
+    ],
+    "unquotiented_5832_linear_trace_diff_q1_minus_q2": -18
+  },
+  "E3_mod729_nonabelian_H6_and_A6_cfixed_freezing": {
+    "a6_ab_invariant_factors": [
+      3,
+      3,
+      3,
+      3,
+      9,
+      9,
+      27
+    ],
+    "a6_cfix_coinvariant_factors": [
+      3,
+      3,
+      9
+    ],
+    "a6_comm_order": 3,
+    "a6_dual_cfree_vs_cfixed": [
+      177066,
+      81
+    ],
+    "g3_orbit_breakdown_size_cfix_ord": {
+      "18_3_3": 6,
+      "18_3_9": 18,
+      "1_1_1": 1,
+      "1_1_3": 2,
+      "2_2_3": 3
+    },
+    "g6_order": 114791256,
+    "h6_ab_invariant_factors": [
+      3,
+      3,
+      9
+    ],
+    "h6_order_comm_and_ab_orders": [
+      2187,
+      27,
+      81
+    ],
+    "holds": true,
+    "kp_lifted_order_in_h6": 9,
+    "l6_order": 2187,
+    "o729_size": 52488
+  },
+  "E4_mod729_81bundles_216core_and_ninth_root_staircase": {
+    "cfree_vs_cfixed_bundle_dims": [
+      52272,
+      216
+    ],
+    "holds": true,
+    "j0_cfixed_216_core_dims": [
+      74,
+      71,
+      71
+    ],
+    "j0_full_52488_bundle_dims": [
+      17498,
+      17495,
+      17495
+    ],
+    "ninth_root_72block_sorted_sector_dims": [
+      23,
+      24,
+      25
+    ],
+    "order_9_ninth_root_restrictions_count": 18,
+    "order_le3_restrictions_count": 9,
+    "sample_ord9_rref_sector_dims": [
+      25,
+      23,
+      24
+    ]
+  },
+  "all_claims_and_controls_hold": true,
+  "card": "AGY-C76",
+  "empirical_inputs_used": 0,
+  "planted_fault_controls": {
+    "caught_count": 5,
+    "caught_flags": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "total_controls": 5
+  }
+}
