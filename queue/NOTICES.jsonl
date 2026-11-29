@@ -439,3 +439,9 @@
 {"at": "2026-11-29T13:03:46Z", "branch": null, "card": "Q0080", "text": "Q0080 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0080.json on agy/self-consistent-loop-2026-11-11 at 25fa5c41a)"}
 {"at": "2026-11-29T13:03:46Z", "branch": null, "card": "Q0082", "text": "Q0082 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0082.json on agy/self-consistent-loop-2026-11-11 at 25fa5c41a)"}
 {"at": "2026-11-29T13:03:46Z", "branch": null, "card": "Q0089", "text": "Q0089 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0089.json on agy/self-consistent-loop-2026-11-11 at 25fa5c41a)"}
+{"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0097", "text": "Q0097 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0098", "text": "Q0098 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0099", "text": "Q0099 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0097", "text": "Q0097 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0098", "text": "Q0098 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0099", "text": "Q0099 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
