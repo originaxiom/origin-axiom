@@ -1,0 +1,7 @@
+DECISIVE: box 400: 136 nonzero solutions, |g v| != g |v| 0 times; mixed-sign descents end at [(-3, -3, 3), (-3, 3, -3), (3, -3, -3)], cycled by R^-1 L: True
+DECISIVE: diag(U^dag W_+(3,3,3) U) = [np.float64(4.666666666667), np.float64(1.666666666667), np.float64(1.666666666667)]; eig W_pm(3,3,3) = [np.float64(2.0), np.float64(6.0), np.float64(8.0)]
+DECISIVE: lam_Mark^2 = 1/8; G = 2 I solves G^-1 = I - Sigma(G) at lam^2 = 1/8: True; the S_4 -> S_3 direction bifurcates off the isotropic branch at lam^2 = [1/8]; the broken positive-definite solution at lam^2 = 1/8 has t = b/a = 0.1520597126166 (quintic root 0.1520597126166), g_0/g_2 = 1.537985
+DECISIVE: 2I has 120 elements; |S_-2| = 120; two-body fractions {'-2': '0', '-phi': '0', '-1': '1/15', '-1/phi': '0', '0': '0', '+1/phi': '0', '+1': '2/15', '+phi': '0', '+2': '2/5'}; three-body counts out of 225 ['0', '0', '18', '12', '6', '0', '38', '12', '51']
+DECISIVE: m004 zero mode: |psi|^2 = 2 t^3 K_{-1/2}(2 pi |mu| t)^2 peaks at t = 1.102657791; 2 sqrt 3/pi = 1.102657791
+DECISIVE: X_omega: Omega_LR = 0.57979763348196 + 0.33474631976632i (another base point: difference 5.6e-17); G_ev diagonal ['9.045285622792', '1.762820264298', '1.762820264298'], largest off-diagonal 7.7e-16, |G_ev[1,1] - G_ev[2,2]| = 2.2e-16, G_ev[0,0]/G_ev[1,1] = 5.131145
+RESULT: descent holds, jacobians holds, wick holds, 2I fails, peak holds, X_omega holds
