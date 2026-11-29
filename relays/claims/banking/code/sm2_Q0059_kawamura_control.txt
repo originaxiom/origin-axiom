@@ -1,0 +1,4 @@
+DECISIVE: Spin(10): 40 invariant monomials H psi psi ([4] per vector weight); doublet states 4, triplet states 6; the filter keeps 24 monomials, 24 of them with a colour triplet, and drops 16
+DECISIVE: E_8: node of mark 5 (marks [2, 3, 4, 6, 5, 4, 3, 2]); grade dimensions [48, 50, 50, 50, 50]; the grade-0 diagram splits into [4, 4] nodes; per grade (dimension under the first SU(5), multiplicity): {1: (10, [5]), 2: (5, [10]), 3: (5, [10]), 4: (10, [5])}; perp multiplicities of the 5 and 5bar: [10, 10]
+NOT COMPUTED: B1974's X_0(2) valence proof (adopted by the card, not claimed)
+RESULT: the filter or the grading does not come out
