@@ -20944,3 +20944,12 @@ should check it. The intake now chooses that seat itself, by the same fixed rule
 card. Main writes the list only to change which seats check, or to send a card elsewhere.
 
 0 of 19.
+
+## 2026-11-28 — A disagreement between the two banking seats can now be settled (S306p)
+
+**What happened.** When the two seats that bank a result disagree, the card stops at "split", and until now nothing could
+move it on: the intake's record may only be written by the intake itself. Main can now write a settlement in a file of
+its own, naming the card, the outcome, who settles it and why; the next round reads it and moves the card. Who should
+settle each disagreement is left to the author.
+
+0 of 19.

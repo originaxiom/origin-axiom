@@ -134,6 +134,64 @@ def _hours(a, b):
     return (datetime.datetime.strptime(b, f) - datetime.datetime.strptime(a, f)).total_seconds() / 3600
 
 
+# ADDED 2026-11-28 (main's M87 B): a SPLIT card is settled by a commit on main, never by a hand on the queue's branch. Main
+# writes the settlement in queue/SETTLEMENTS.json; the round reads it, checks it against the card and the queue's rule of
+# who settles (main on a seat's card; the auditor or the author on main's own), and makes the move, its entry naming the
+# settler, the file and its commit. Who reads the sealed verdicts to settle is the author's question; this is the path only.
+SETTLEMENTS = ROOT / "queue" / "SETTLEMENTS.json"
+SETTLEMENTS_REL = "queue/SETTLEMENTS.json"
+SETTLE_KEYS = ("branch", "by", "card", "outcome", "path", "why")
+
+
+def read_settlements(path=SETTLEMENTS):
+    """({card id: entry}, problems): main's queue/SETTLEMENTS.json. Its form:
+    {"note": ..., "settlements": [{"card": <id>, "branch": <the card's branch>, "path": <the card's path>,
+                                   "outcome": VERIFIED | RETURNED | REFUSED, "by": main | author | auditor, "why": <text>}]}"""
+    try:
+        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except OSError:
+        return {}, []
+    except ValueError:
+        return {}, ["%s is not JSON" % SETTLEMENTS_REL]
+    out, bad = {}, []
+    for i, s in enumerate(d.get("settlements", []) if isinstance(d, dict) else [], 1):
+        if not isinstance(s, dict) or tuple(sorted(s)) != SETTLE_KEYS:
+            bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
+            continue
+        problems = []
+        if s["outcome"] not in [m for m in QS.MOVES["SPLIT"] if m != "WITHDRAWN"]:
+            problems.append("its outcome %r is not one a split may take" % (s["outcome"],))
+        if s["by"] not in ("main", "author", "auditor"):
+            problems.append("its settler %r is not main, the author or the auditor" % (s["by"],))
+        if not isinstance(s["why"], str) or len(s["why"].strip()) < 12:
+            problems.append("it says no reason")
+        if s["card"] in out:
+            problems.append("the card is settled twice")
+        if problems:
+            bad.append("settlement %d: %s" % (i, "; ".join(problems)))
+            continue
+        out[s["card"]] = dict(s)
+    return out, bad
+
+
+def settle_problems(rec, cid, s):
+    """why a settlement cannot move the SPLIT card: not the card's branch or path, or a settler the queue's rule does not
+    allow for this card (the round reads settlements for SPLIT cards alone)"""
+    bad = []
+    if (s["branch"], s["path"]) != (rec["branch"], rec["card_path"]):
+        bad.append("it names %s %s, but %s is %s %s" % (s["branch"], s["path"], cid, rec["branch"], rec["card_path"]))
+    may = ("auditor", "author") if rec["seat_code"] == QS.MAIN_CODE else ("main",)
+    if s["by"] not in may:
+        bad.append("a split on %s card is settled by %s, not %s" % (
+            "main's own" if rec["seat_code"] == QS.MAIN_CODE else "a seat's", " or ".join(may), s["by"]))
+    return bad
+
+
+def _file_commit(root, rel):
+    r = subprocess.run(["git", "log", "-1", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
+    return r.stdout.strip() or "(no commit)"
+
+
 def read_offers(path=OFFERS):
     """({(the card's branch, its path): {"code", "branch"} of the peer}, problems): main's queue/OFFERS.json. Its form:
     {"note": ..., "offers": [{"branch": <the card's branch>, "path": <the card's path>,
@@ -287,7 +345,8 @@ def queue_order(cards):
 
 
 def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_LIMIT, max_cards=MAX_CARDS,
-           prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None):
+           prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None,
+           settlements_file=None):
     """one round: (the cards after it, the log after it, {id: attachment}, report lines, exit status). The queue's folder
     is read once, at the start; what the round decides is held in memory and written only after every rerun (main's M62)"""
     at = at or _now()
@@ -540,6 +599,26 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         else:
             report.append("%s at banking: %s" % (cid, "; ".join("%s: %s" % (v, "; ".join(g["reasons"]))
                                                              for v, g in sorted(got.items()) if not g["ok"])))
+    # main's M87 B: a split is settled by main's file on main, the round making the move
+    settled, bad = read_settlements(settlements_file or SETTLEMENTS)
+    report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        if rec["status"] != "SPLIT":
+            continue
+        s = settled.get(cid)
+        if s is None:
+            report.append("%s SPLIT, waits for its settlement: %s on main settles it not yet" % (cid, SETTLEMENTS_REL))
+            continue
+        why = settle_problems(rec, cid, s)
+        if why:
+            report.append("%s: its settlement in %s is refused: %s" % (cid, SETTLEMENTS_REL, "; ".join(why)))
+            continue
+        commit = _file_commit(record_root, SETTLEMENTS_REL)
+        rec["history"].append({"at": at, "status": s["outcome"], "by": s["by"],
+                               "note": ("settled in %s at %s: %s" % (SETTLEMENTS_REL, commit, s["why"]))[:2000]})
+        rec["status"] = s["outcome"]
+        report.append("%s %s (settled by %s in %s at %s)" % (cid, s["outcome"], s["by"], SETTLEMENTS_REL, commit))
     log_after = CU.append(log_text, new_lines)
     problems = QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) + CU.read_log(log_after)[1]
     if problems:

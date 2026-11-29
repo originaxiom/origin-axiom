@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
 - “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
 - “S306p SIXTEEN OF AGY-EXP'S CARDS OFFERED (P-885; the author's order that no seat waits for main) (2026-11-29)”
 - “S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)”

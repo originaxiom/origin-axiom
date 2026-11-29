@@ -1,0 +1,4 @@
+{
+ "note": "Main's settlements of SPLIT cards (the framework's thin path; register row P-885; main's M87 B). The queue's branch is the runner's alone, so a split is settled by a commit here: each entry names the card by its id, branch and path, its outcome (VERIFIED, RETURNED or REFUSED), who settles it (main on a seat's card; the author or the auditor on main's own) and why. Each round reads this file and makes the move, its entry naming the settler, this file and its commit. Who reads the sealed verdicts to settle is the author's question.",
+ "settlements": []
+}

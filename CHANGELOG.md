@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)
+
+- **`queue/SETTLEMENTS.json`** on main, empty: main's settlements of SPLIT cards, each by the card's id, branch and path,
+  its outcome, who settles it, and why.
+- **`scripts/queue/intake.py`:** each round reads the file and moves a SPLIT card it settles, the entry naming the settler,
+  the file and its commit. The queue's rule of who settles is checked (main on a seat's card; the author or the auditor on
+  main's own). An entry that does not match its card, names another settler, gives no reason, or settles a card twice
+  moves nothing, and the report says why; a split with no entry waits, saying so.
+- **Who reads the sealed verdicts to settle** is the author's question; this is the path only. The landing tool still
+  banks only two banking ACCEPTs.
+- **Tests** in `tests/test_queue_settlements.py`; each rule, taken out, fails a test.
+
 ## S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)
 
 - **`scripts/queue/intake.py`:** a REPRODUCED card that `queue/OFFERS.json` does not offer is offered by the round, by the
