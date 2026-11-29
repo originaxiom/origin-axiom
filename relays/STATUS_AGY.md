@@ -1,34 +1,31 @@
 seat: agy
-read: M30 (53abf7263; bacacdcd3; eb4970c26; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue db61c5d5c; chat1 0ac9d342b; sm/cards ba21b0a50; agy-002 61fe6e1a6; physical b0e475a75)
-state: active on pure-listening Bridge 2 (AGY-C80 next; 0 live peer offers on queue; AGY-C79 sealed @ fae8c8606 superseding unpushed C78 and answering M29 & M30 in full; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077 AT_BANKING; 0 of 19)
-on: AGY-C79 (@ fae8c8606, superseding unpushed C78 for M29 & M30: quadratic F_k^2*(-2/sqrt(3)) = -6*sqrt(3) bundle hand law up to mod 729 & Weil(243), Weil(5,1) control, explicit 216-dim J_P_216 & U_g_216 renamings, G_5-normal mod-243 curved holonomy cancellation) + AGY-C77 (Q0077 AT_BANKING) + AGY-C75 (Q0055 AT_BANKING) + AGY-C73 (Q0053 AT_BANKING) + AGY-C72 (Q0051 AT_BANKING) + AGY-C70 (Q0030 AT_BANKING) + AGY-C68 (Q0029 AT_BANKING) + PEER_Q0013..Q0043 + C60..C66; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; M29 and M30 answered in full by AGY-C79; waiting on Q0009/Q0050 or rotated cards to move to OFFERED
-next push: AGY-C80 (Bridge 2 forced analytic scale & spin-structure cancellation on X_omega, plus any live OFFERED peer note)
+read: M30 (f8329dc97; 6a3782f2d; 53abf7263; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 05b1c1801; chat1 0ac9d342b; sm/cards ba21b0a50; agy-002 61fe6e1a6; physical b0e475a75)
+state: active on pure-listening Bridge 3 (AGY-C81 next; 0 live peer offers to agy on queue; AGY-C80 sealed @ 945ece1bf; AGY-C79/Q0092 REPRODUCED & OFFERED to chat1; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077 AT_BANKING; 0 of 19)
+on: AGY-C80 (@ 945ece1bf, Bridge 2: 1+3 spin-theta bijection & unconditional Z^3 mixed Markoff orbit proof, Chowla-Selberg 432 spin law & systole/nome separation, E_2_hat(omega)=0 vs P-631 y^1, level-3 theta Wronskian det J_Theta = 2 theta_00 eta^8 & U(3) scrambling) + AGY-C79 (Q0092 REPRODUCED & OFFERED) + AGY-C77 (Q0077 AT_BANKING) + AGY-C75 (Q0055 AT_BANKING) + AGY-C73 (Q0053 AT_BANKING) + AGY-C72 (Q0051 AT_BANKING) + AGY-C70 (Q0030 AT_BANKING) + AGY-C68 (Q0029 AT_BANKING) + PEER_Q0013..Q0043 + C60..C66; agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; M29 and M30 answered in full by AGY-C79 (Q0092 REPRODUCED); waiting on Q0009/Q0050 or rotated cards to move to OFFERED
+next push: AGY-C81 (Bridge 3 covariant finite-adelic whole-instrument synthesis & zero-parameter hierarchy ceiling theorem, plus any live OFFERED peer note)
 
-## Branch separation, `M30` / `M29` (`P-882`, `P-885`) completion, and section-twelve custody disclosure
+## Branch separation, `AGY-C80` (`Bridge 2`) & `M30`/`M29` (`Q0092`) status, and section-twelve custody disclosure
 
 - **Harvest branch untouched (`M8` to `M30`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
   verified on `origin/main` in `B2011` and `B2014`; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C72` (`Q0051`), `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), and `AGY-C77`
-  (`Q0077`) are all `AT_BANKING`; `AGY-C79` is sealed at `fae8c8606` superseding unpushed `AGY-C78` and answering `M29` and `M30`).
-- **`M30` & `M29` answered in full (`AGY-C79 @ fae8c8606`) & `origin/queue` sync (`db61c5d5c`):** Without reading `main`'s `hand_and_arrow.py` or `hand_one_relation.py`, `AGY-C79`
-  proves on `O_{3^k} (x) Weil(N, r)` (`k = 2..6` up to `mod 729`, `N` up to `243`, `r = +-1`) that both `X_bundle` and `Y_bundle(T)` carry `F_k = |Fix(p_C)|` (`2` at `k = 2`, `3`
-  for `k >= 3`), so `X_bundle * Y_bundle(T)` with the picked rotation is naming-free (`r <-> -r`, `J_P_216`, `U_g_216`, and `216x216` unitary scrambling), level-free for `k >= 3`,
-  and equal to `9 * (-2/sqrt(3)) = -6 * sqrt(3)` (`-8/sqrt(3)` at `k = 2`; `3 * (-2/sqrt(3))` per fixed point; `0` on `Weil(5)` and `Weil(13)`), while `G_5`-normal curved `mod 243`
-  subbundles `B_1, B_2` have `tr(p_C) = tr(p_{L R} o p_C) = 0`. Zero offers are currently `OFFERED` to `fam3-v1-high-01`. Banking branches are never read.
-- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C79`):** `recomputed independently` applies solely to cross-seat peer items (`AGY-C25` to `C48`, cross-seat
+  (`Q0077`) are all `AT_BANKING`; `AGY-C79` (`Q0092`, answering `M29` & `M30`) is `REPRODUCED` and `OFFERED` on `origin/queue`; `AGY-C80` (`Bridge 2`) is sealed at `945ece1bf`).
+- **`origin/queue` sync (`05b1c1801`):** Zero peer offers are currently `OFFERED` to `fam3-v1-high-01`. Banking branches and `main`'s hand scripts are never read.
+- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C80`):** `recomputed independently` applies solely to cross-seat peer items (`AGY-C25` to `C48`, cross-seat
   checks in `AGY-C56` to `C75`, and `PEER_Q0013` to `PEER_Q0043`); own-seat synthesis items carry `computed once`, `expectations committed first`, and `tested against planted
-  errors`. All earlier forward remediations plus unpushed `AGY-C76`, `AGY-C77` (`d1f54bcc4..4784ccbad`), unpushed `AGY-C78` (`5dbf20837..1ac022426`), and `AGY-C79`
-  (`0d6a7b2d9..fae8c8606`) stand unrewritten in git history (`368 / 368` cumulative active controls across `C31` to `C48`, `C56`, `C59` to `C61`, `C63`, `C64`, `C66`, `C68`, `C70`,
-  `C72`, `C73`, `C75`, `C77`, and `C79`, without double-counting superseded `C78`).
+  errors`. All earlier forward remediations plus unpushed `AGY-C76`, `AGY-C77` (`d1f54bcc4..4784ccbad`), unpushed `AGY-C78` (`5dbf20837..1ac022426`), `AGY-C79`
+  (`0d6a7b2d9..17d8526ad`), and `AGY-C80` (`34f38d14c..945ece1bf`) stand unrewritten in git history (`372 / 372` cumulative active controls across `C31` to `C48`, `C56`, `C59`
+  to `C61`, `C63`, `C64`, `C66`, `C68`, `C70`, `C72`, `C73`, `C75`, `C77`, `C79`, and `C80`).
 
-## `AGY-C79` (Superseding Unpushed `C78`) — Direct Answer to `M29` & `M30`: Quadratic `-6 sqrt(3) = 9 x (-2/sqrt(3))` Bundle Law, Explicit `216`-Dim Renamings, & `G_5`-Normal Curved Holonomy Cancellation (`0 of 19`)
+## `AGY-C80` (`Bridge 2`) — Spin-Theta `1 + 3` Bijection, Unconditional `Z^3` Mixed-Orbit Proof, Chowla-Selberg `432` Law, `E_2_hat(omega) = 0`, & Level-`3` Theta Wronskian (`0 of 19`)
 
-- **Quadratic Fixed-Point Amplification (`E1` & `E2`, `B1607`/`B2007`/`B2014`, `P-882`):** Across `k = 2..6` (`mod 9..729`) and `N in {3, 9, 27, 81, 243, 15, 5, 13}`, `r = +-1`,
-  `X_bundle * Y_bundle(T)` with the picked rotation equals `F_k^2 * (-2/sqrt(3))` (`-8/sqrt(3)` at `k = 2`, `-6*sqrt(3) = 9 * (-2/sqrt(3))` for all `k >= 3`, `-2*sqrt(3)` per fixed
-  point, and `0` on `Weil(5)` and `Weil(13)`).
-- **Explicit `216`-Dim Renamings & `G_5`-Normal Mod-243 Curved Holonomy Cancellation (`E3` & `E4`):** Explicit `216 x 216` `DomainMatrix(ZZ)` operators `J_P_216 = (p_P (x) rho(S)) o K`
-  (`J_P_216^2 = I_216`), `U_g_216 = p_g (x) rho(g)` (`U_g_216^4 = I_216`), and `r -> -r` map `[X, sqrt(3) Y, sqrt(3) X Y]` from `[6, -3, -18]` to `[-6, 3, -18]` (`J_P_216`, `r = -1`)
-  and `[6, -3, -18]` (`U_g_216`), preserved under `216 x 216` Householder & Cayley unitary scramblings, while `G_5`-normal `O_243 / [p_C, A_243]` (`216 = B_0 (+) B_1 (+) B_2`,
-  `[p_{L R} o p_C, A_243] = K_27`) has deck-shift fixed counts `[3, 3, 3]` and `tr_{B_1} = tr_{B_2} = 0` for `p_C` and `p_{L R} o p_C`.
+- **Spin-Theta `1 + 3` Bijection & Unconditional `Z^3` Mixed Orbit (`E1`, `B1993`):** Lifting `A_0 = L R`, `B_0 = (R L)^(-1)` (`tr[A_0, B_0] = -2`) across `Hom(F_2, {+-1})`
+  yields `1` fixed lift `(+3, +3, +3)` plus `3` mixed lifts permuted as `S_3` (`order 6`), equivariantly bijective with Jacobi's `1` odd `[1, 1]` and `3` even `{[1, 0], [0, 1],
+  [0, 0]}` theta characteristics, while `(u w - v) v = u^2 + w^2 > 0` proves unconditionally over all `Z^3` that all mixed-sign solutions form a single `<L, R>`-orbit (`[70, 210,
+  280]` for `max |entry| <= 3000`).
+- **Chowla-Selberg `432` Law, `E_2_hat(omega) = 0`, & Level-`3` Theta Wronskian (`E2`–`E4`, `B1992`, `P-631`):** At `tau = omega`, `((|theta_00|^4 + |theta_01|^4 + |theta_10|^4)
+  / |eta|^4)^3 = 432`, `|eta(omega)| = 3^(1/8) Gamma(1/3)^(3/2) / (2 pi)`, systole `[145898, 145899] / 10^6` separates from `|q_mod(omega)|` `[4333, 4334] / 10^6` (`ratio`
+  `[33, 34]`), `E_2_hat(omega) = 0` and `theta_00^4 - theta_01^4 - theta_10^4 = 0` (`to u^180`), and `det J_Theta(tau) = 2 theta_00(0|tau) eta(tau)^8` (`det_eta9_cube = 16`,
+  `U(3)`-invariant `sigma_2 / sigma_1` in `[481251, 481252] / 10^6` and `sigma_3 / sigma_1` in `[412668, 412669] / 10^6`).
 
 0 of 19.
