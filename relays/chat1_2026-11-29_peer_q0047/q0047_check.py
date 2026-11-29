@@ -45,6 +45,9 @@ classes send (meridian, longitude) to orders (3, 3) and (6, 6), at s850 to (1, 3
 class. The card's phrase "asymmetric [6, 3] peripheral 2T orders" fits another reading better: the order of the
 peripheral image subgroup on each class, 6 on one and 3 on the other. That reading is computed now as J2*, labelled
 post hoc and kept out of the verdict; J2 is judged as first written, so the verdict stays false on J2 if J2 fails.
+Because J2 then fails in every run, the control could no longer rest on the verdict: it now exits 1 only when each of
+its three planted errors is caught by its own check (J1, J3 and J4 each false). The second run (q0047_out_run2.txt)
+used the old control rule; its decisive lines are the same as the third run's.
 
 NOT CHECKED HERE: the lock_248 and BD_5 C_4 selections themselves (taken as the card names them), the SL(2, F_25)
 parabolic searches and their hit counts, the mod-5 cusp reflection, kills_128 and kills_248, the 6 geometric 248-locks,
@@ -451,9 +454,11 @@ def main():
         print("  %s: Chern-Simons %s, cusp shape %s" % (n, DATA[n]["chern_simons"], DATA[n]["cusp_shape"]))
     verdict = j1 and j2 and j3 and j4
     failing = [k for k, v in (("J1", j1), ("J2", j2), ("J3", j3), ("J4", j4)) if not v]
-    if CONTROL:
-        print("CONTROL: the checks %s the errors made on purpose" % ("caught" if not verdict else "MISSED"))
-        return 1 if not verdict else 0
+    if CONTROL:   # each planted error must be caught by its own check: J1, J3 and J4 must each fail
+        caught = not j1 and not j3 and not j4
+        print("CONTROL: the checks %s the errors made on purpose (J1, J3, J4 each fail: %s)"
+              % ("caught" if caught else "MISSED", caught))
+        return 1 if caught else 0
     say("VERDICT: the card holds where this seat checks it (J1-J4): %s; failing: %s" % (verdict, failing))
     return 0
 
