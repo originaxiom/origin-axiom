@@ -205,18 +205,19 @@ def _build_base_72_blocks_via_648_torsor():
     b_exp = next(k for k in range(1, 28) if _p_mul(_p_pow(kc243, -a_exp), _p_pow(lr4, k))[p0] == p0)
     kp = _p_mul(_p_pow(kc243, -a_exp), _p_pow(lr4, b_exp))
 
-    # Enumerate full Stiefel pair orbit {(g(p0), g(p1))} on O_243 directly by BFS!
+    # Enumerate full Stiefel pair orbit {(g(p0), g(p1))} on O_243 with BFS word st_word[pr] from (p0, p1):
     stiefel = [(p0, p1)]
-    st_idx = {(p0, p1): 0}
+    st_word = {(p0, p1): ()}
     dq = deque([(p0, p1)])
     gens4 = ("L", "R", "Linv", "Rinv")
     while dq:
         u0, u1 = dq.popleft()
+        wu = st_word[(u0, u1)]
         for gk in gens4:
             gm = G243[gk]
             nxt = (gm[u0], gm[u1])
-            if nxt not in st_idx:
-                st_idx[nxt] = len(stiefel)
+            if nxt not in st_word:
+                st_word[nxt] = wu + (gk,)
                 stiefel.append(nxt)
                 dq.append(nxt)
     # Note |PSL_2(Z/27Z)| = 8748? On O_27, Stiefel orbit has size 216 (since |Aut| = 648, C has order 3? Let's check!).
@@ -283,84 +284,53 @@ def _build_base_72_blocks_via_648_torsor():
                 dq.append(v)
     assert len(K27) == 27
 
-    # Partition Stiefel pairs into K_27-orbits directly (size |stiefel| / 27 = 17496 / 27 = 648 cosets!):
-    pair_to_coset = {}
-    coset_reps = []
-    for pr in stiefel:
-        if pr not in pair_to_coset:
-            cid = len(coset_reps)
-            coset_reps.append(pr)
-            for ke in K27:
-                pair_to_coset[(ke[pr[0]], ke[pr[1]])] = cid
-    n_cosets = len(coset_reps)
-    assert n_cosets % 72 == 0
-
-    # Find second central deck translation g2 outside <kp, K27>:
+    # Find second deck generator g2 in A_243 outside <kp, K27>:
     all_deck = [eval243_perm(w) for w in deck_pairs.values()]
     g2 = next(
         dp for dp in all_deck
         if all(_p_mul(dp, _p_inv(_p_pow(kp, r))) not in K27 for r in range(3))
     )
 
-    # Right/commuting deck actions of kp and g2 on the K_27-cosets:
-    # Since A_243 / K_27 is central in G_243 / K_27 (check!), kp and g2 act on cosets directly from the left!
-    kp_coset = tuple(pair_to_coset[(kp[u0], kp[u1])] for u0, u1 in coset_reps)
-    g2_coset = tuple(pair_to_coset[(g2[u0], g2[u1])] for u0, u1 in coset_reps)
-    # Quotient further by C_base-stabilizer of (p0, p1)? Wait: on O_27, how big is st27?
-    # Check len(st27): on O_27, (3,3,3) is fixed by C, while (3,3,6) has 3 C-images, so |st27| == 216 (3 per base point)!
-    # Identify the unique order-3 right-stabilizer element R_stab fixing base projection proj[u0]:
-    # Even simpler: over each base vertex b in 0..71 of O_27, how many cosets have proj[u0] == b?
-    # If |st27| == 216, there are 9 * 3 = 27 cosets per base vertex; quotienting by the 3-element stabilizer
-    # of p0 in <L, R>_27 (namely C_p0: the conjugate of C at p0, which is C itself since C(p0) == p0!) gives 9x72 = 648!
-    # Check: right-action of C at basepoint (p0, p1): in G_243, C fixes p0 and cycles p1!
-    # Find the exact 3-cycle on cosets commuting with left G-action that fixes proj[u0]:
-    # For each coset c with word w_c from (p0, p1), right-multiplying by C sends w_c(p0, p1) -> w_c(C(p0), C(p1)) = w_c(p0, C(p1))!
-    # Build BFS word w_c in G_243 for each coset!
-    coset_word = {0: ()}
-    dq = deque([0])
+    # Build the 81-element basepoint-fiber subgroup H_81 = K_27 * <C> as pairs {(h(p0), h(p1)) : h in H_81}:
+    h81_pairs = []
+    for ke in K27:
+        for ap in range(3):
+            ca = _p_pow(c243, ap)
+            tot = _p_mul(ke, ca)
+            h81_pairs.append((tot[p0], tot[p1]))
+    assert len(set(h81_pairs)) == 81
+
+    # Partition Stiefel pairs into 648 RIGHT H_81-cosets w * H_81 = {eval243_pair(w, hp) : hp in h81_pairs}:
+    pair_to_rc = {}
+    rc_reps = []
+    for pr in stiefel:
+        if pr not in pair_to_rc:
+            oid = len(rc_reps)
+            rc_reps.append(pr)
+            w = st_word[pr]
+            for hp in h81_pairs:
+                pair_to_rc[eval243_pair(w, hp)] = oid
+    assert len(rc_reps) == 648
+
+    # Right deck actions w -> w * kp and w -> w * g2 on the 648 right cosets (commute with ALL left moves!):
+    kp_pair = (kp[p0], kp[p1])
+    g2_pair = (g2[p0], g2[p1])
+    kp_648 = [pair_to_rc[eval243_pair(st_word[pr], kp_pair)] for pr in rc_reps]
+    g2_648 = [pair_to_rc[eval243_pair(st_word[pr], g2_pair)] for pr in rc_reps]
+
     op_map243 = {
         "L": G243["L"], "R": G243["R"], "Linv": G243["Linv"], "Rinv": G243["Rinv"],
         "X": G243["X"], "Xinv": G243["Xinv"], "C": G243["C"], "Kc": kc243,
     }
-    coset_ops = {k: [0] * n_cosets for k in op_map243}
-    for ok, gm in op_map243.items():
-        for cid, (u0, u1) in enumerate(coset_reps):
-            coset_ops[ok][cid] = pair_to_coset[(gm[u0], gm[u1])]
-    while dq:
-        cid = dq.popleft()
-        w = coset_word[cid]
-        for gk in gens4:
-            nid = coset_ops[gk][cid]
-            if nid not in coset_word:
-                coset_word[nid] = w + (gk,)
-                dq.append(nid)
+    ops_648 = {
+        ok: [pair_to_rc[(gm[u0], gm[u1])] for u0, u1 in rc_reps]
+        for ok, gm in op_map243.items()
+    }
 
-    # Quotient out right-multiplication by C (which fixes p0 = (3,3,3) and commutes with ALL left G-moves!):
-    cp0, cp1 = c243[p0], c243[p1]
-    c2p0, c2p1 = c243[cp0], c243[cp1]
-    rc_orb_id = {}
-    rc_reps = []
-    for cid in range(n_cosets):
-        if cid not in rc_orb_id:
-            w = coset_word[cid]
-            c1 = pair_to_coset[eval243_pair(w, (cp0, cp1))]
-            c2 = pair_to_coset[eval243_pair(w, (c2p0, c2p1))]
-            oid = len(rc_reps)
-            rc_reps.append(cid)
-            for m_c in (cid, c1, c2):
-                rc_orb_id[m_c] = oid
-    assert len(rc_reps) == 648  # 9 * 72!
-
-    # Now on the 648-point space Q_648, kp and g2 generate (Z/3Z)^2 of order 9 acting freely on each 9-point fiber over O_27!
-    kp_648 = [rc_orb_id[kp_coset[cid]] for cid in rc_reps]
-    g2_648 = [rc_orb_id[g2_coset[cid]] for cid in rc_reps]
-    ops_648 = {ok: [rc_orb_id[coset_ops[ok][cid]] for cid in rc_reps] for ok in op_map243}
-
-    # Pick canonical section b -> o_0(b) for b in 0..71 (lowest index in 0..647 projecting to b),
-    # and index each fiber element as kp^bp * g2^dp * o_0(b)!
+    # Pick canonical section b -> o_0(b) for b in 0..71 and index each 9-point fiber as o_0(b) * kp^bp * g2^dp:
     sec_72 = {}
-    for oid, cid in enumerate(rc_reps):
-        b = proj[coset_reps[cid][0]]
+    for oid, (u0, _) in enumerate(rc_reps):
+        b = proj[u0]
         if b not in sec_72:
             sec_72[b] = oid
     assert len(sec_72) == 72
@@ -376,7 +346,6 @@ def _build_base_72_blocks_via_648_torsor():
             cur_b = kp_648[cur_b]
     assert len(oid_coords) == 648
 
-    # Return transition map base_trans[ok][u] = (v, bp, dp) for u in 0..71:
     base_trans = {}
     for ok in op_map243:
         op_l = ops_648[ok]
