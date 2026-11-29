@@ -1,0 +1,7 @@
+DECISIVE: EL1: |G_k| = [24, 216, 1944, 52488] (k = 2..5), <C, S> = <L, R>: True; step ranks at k = 3, 4, 5: [2, 2, 3]
+DECISIVE: EL2: Phi (C -> ((1,2,0), 1), S -> ((1,0,2), 0)) consistent on G_27: True, image of order 18; <[C, L^12], [C, L^4 R^4]> orbit of (3,3,3) in O_81 against its 9-point fibre (size, equal) read as maps (9, True), as a left-to-right word (9, True); [J_k, V^2] = 0 on O^- for k = 4, 5, 6: [True, True, True]; mod 729 dimensions [17498, 17495]
+DECISIVE: EL3: |2I| = 120; the 9 values of tr[A, B] give leaves of sizes [1, 6, 6, 6, 16, 40, 40, 72, 74]; |S_-2| = 120; chi_12 [pos, neg, zero] = [4920, 4920, 4560]
+DECISIVE: EL4: Omega_LR independent of w_0: True; int |D_+ Psi_q|^2 for q = 0, 1, 2: ['1197.5386069604', '20605866.9806670845', '1197.5386069604'] against 8 pi^2/sqrt 3 = 45.5857500621; g_4,+ = ['4478.21707460254', '4400489213260248.00000000000', '30524.70778315096']; g_4,- = ['4478.21707460254', '30524.70778315101', '4400489213260244.50000000000']
+DECISIVE: EL5: g_4,+(2)/g_4,+(0) = 6.81626354298; exp(pi (sqrt 13 - 1)/sqrt 3) = 112.837332582; below 10 and 150: True
+NOT COMPUTED: the step ranks 7, 7, 7, 12 at k = 6..9 and the two non-affine fields at k = 9 (the Hensel-jet recipe), the 2I leaves' halving test
+RESULT: EL1 holds, EL2 holds, EL3 holds, EL45 fails; the card is not decidable by me in full
