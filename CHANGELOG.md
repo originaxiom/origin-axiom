@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)
+
+- **`frontier/B2021_review_91_entered_nine_of_nine_plants_caught_and_the_frameworks_third_landings_read/`**, its sealed
+  plant list (SHA-256 `ae11e927…`) and its lock: three cold readers of the window `a2229a93f` to `c2cedf651` caught nine of
+  nine plants, each checked false under every reading before the seal.
+- **Mended or corrected:** P-882's note on Q0072, never written by main's edit of the day, written; three settlement
+  reasons (Q0025, Q0069, Q0059) corrected in B2021, the outcomes standing and `queue/SETTLEMENTS.json` unchanged; the
+  chiral cards' misquote of LISTENING 28. Held for the trial's ledger: P-882's B2015 note (R91-3).
+- **`docs/progress/REVIEWS.md`:** Review 91's entry, anchor `c2cedf651`; R90-1, R90-2, R90-4, R90-5 met; R90-3 carried;
+  R88-2 moved whole to P-881. The six views refreshed; CAMPAIGN_STATUS's LATEST line.
+- **The seats:** M98 to the builder; agy-exp and agy-002 told of the corrected reasons on their cards.
+
 ## S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)
 
 - **`docs/progress/REVIEWS.md`:** Review 91's opened block, its held head `c2cedf651` and its plants' SHA-256

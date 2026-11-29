@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1717 |
-| … PROVED | 1210 |
+| arcs with a verdict file | 1718 |
+| … PROVED | 1211 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2021 | PROVED | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under eve…” |
 | B2020 | PROVED | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one m…” |
 | B2019 | PROVED | “REVIEW 89 ENTERED (PROVED, a process arc): opened at the 20th landing since Review 88's anchor; the trial's arcs left to the trial again (R88-2 carried to Review 90); three cold readers caught six of eight plants, missi…” |
 | B2018 | PROVED | “REVIEW 88 ENTERED (PROVED, a process arc): opened at the 28th landing (R87-1 met); the window's five arcs are the trial's and are left to its two blind banking seats; three cold readers of the window's process work caug…” |
@@ -42,7 +43,6 @@
 | B2012 | PROVED | “LISTENING 27, THE BLIND RE-LISTEN COMPARED WITH THE RECORD (PROVED for its checks; data-free): of a blind listener's twenty observations four were on the record (B1989's five finite orbits found again independently), si…” |
 | B2011 | PROVED | “LISTENING 26, WHAT THE OTHER LISTENERS HEARD, CHECKED ON MAIN (PROVED for its checks; data-free): agy-exp's law Lambda(M) = sqrt(w + sqrt(w^2 - 4)), w = (1 + 4 cos(pi/M))/2, gives main's slowest decay at mod 27, 81, 125…” |
 | B2010 | PROVED | “LISTENING 25, THE SIX EXCEPTIONS LIVE AT THE BOTTOM OF THE TOWER (PROVED; data-free): at mod 81 and 243 the halving's six exceptional irreducibles are trivial on the kernel of the reduction to mod 27, and every irreduci…” |
-| B2009 | PROVED | “LISTENING 24, THE HALVING DERIVED (PROVED; data-free): with the whole acting on omega's orbit as G_k on G_k/S and rho factoring through G_k, the twist pi -> pi (x) rho maps each irreducible's sigma to minus itself and i…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
 - “S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)”
 - “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
 - “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
@@ -60,11 +61,10 @@
 - “S306p A SPLIT SETTLED VERIFIED IS LANDED, WITH ITS SETTLEMENT AS ITS BANKING RECORD (the framework's thin path; P-885; main's M94) (2026-11-29)”
 - “S306p THE FIVE SPLITS SETTLED BY MAIN, ON THE AUTHOR'S RULING (P-885; M94) (2026-11-29)”
 - “S306p A REVIEW OPENED IN TIME, BY THE GATE (`review-opened`; P-885; main's M93; R90-5)”
-- “S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)”
 
 ## The latest campaign line
 
-“LATEST (2026-11-29, S306p: REVIEW 90 ENTERED (B2020, PROVED, a process arc)).** Opened late, when the gate refused the 41st landing since Review 89's anchor. Three cold readers of the framework's landings (T7b to T12, main's M76 to M87), the law map's ten changed rows and main's two frontier cards caught eight of nine plants; the one missed had a true reading (R90-4). Four real faults mended: main's hand card now checks each product within 1e-9 and names its three ticks; the B1953 row's overstatement; the lane survey's queue branch; the nine-digit pin. Main's card Q0052 asserts less than it claims, said in the open (R90-2); the queue's code findings and a path to withdraw a card go to the b…”
+“LATEST (2026-11-29, S306p: REVIEW 91 ENTERED (B2021, PROVED, a process arc)).** Opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34. Three cold readers of the framework's third landings, main's five settlements and main's two refiled cards caught nine of nine plants, each checked false under every reading before the seal. Main's own faults they found are mended or corrected: P-882's note on Q0072 was never written (written now); three settlement reasons said more than their verdicts (the outcomes stand); the chiral cards misquote LISTENING 28. P-882's note for B2015 is held for the trial's ledger. The queue's code findings go to the builder (M98). A…”
 
 ## Completeness (nothing skipped silently)
 

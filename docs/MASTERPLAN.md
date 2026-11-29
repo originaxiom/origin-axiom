@@ -844,3 +844,13 @@ Touched at Review 90 (its anchor `a2229a93f`). **The window (`47ece044b` to `a22
 - **Owed from this window:** the queue's code findings and a path to withdraw a claim (R90-1); the chiral-blindness claim mended (R90-2); B533's conjugators (R90-3); plants false under every reading (R90-4); the review's count read at every push (R90-5).
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 91)
+
+Touched at Review 91 (its anchor `c2cedf651`). **The window (`a2229a93f` to `c2cedf651`) holds the framework's third landings:**
+- a claim's producer can withdraw it; a claim resting on a premise that ended unbanked is returned instead of waiting for ever; a claim can be re-offered to another reader; a split between the two blind readers is settled in the open, with its reasons, and can be landed; a heavy claim's rerun takes a longer limit; a review is opened in time by the gate itself;
+- five splits settled, four returned and one verified after its disputed points were recomputed; two filed claims withdrawn and refiled so that each asserts what it claims;
+- **Review 91 (B2021):** three cold readers caught nine of nine planted faults; the record's own faults they found (a register note never written, three settlement reasons saying more than their verdicts, a misquotation) are mended or corrected; the queue's code findings sent on as patches to be tested.
+- **Owed from this window:** the queue's code findings (R91-1); two tests that fail only inside the full suite (R91-2); a register note read against its source when the trial's ledger opens (R91-3).
+
+Nothing is compared with data. 0 of 19.

@@ -9520,15 +9520,17 @@ control.
 - [x] R87-6: the seven known failures of the fresh clone (B1306's slice D, B1421, B1266, B1462, B1957's three) mended, and the flakes B618 and B1968 settled; until then they are T10's first entries (owner: cc; source: R86-6, a3494f066) [carried at Review 88 and 89] [moved whole to register row P-881 at its third carry, Review 90, 2026-11-29]
 - [x] R87-7: the harvest-debt checker counts a seat's new relay files as debt, with a planted case; the claim-card half is the queue's discovery (owner: cc, then the builder; source: harvest rows 2016, 2017) [carried at Review 88 and 89] [moved whole to register row P-881 at its third carry, Review 90, 2026-11-29]
 - [>] R88-2: the window's five arcs, B2013 to B2017, read by the trial's two banking seats; if the trial has not run by Review 89, read by Review 89's readers (owner: cc; source: B2018) [carried at Review 89, 2026-11-27: the trial has not run, only because the runner's sandbox is with the builder; the arcs hold sealed natural plants; to Review 90] [carried at Review 90, 2026-11-29: the trial's round 1 runs and has not ended; to Review 91]
-- [ ] R90-1: the builder's batch from Review 90 (M88): readers A's and B's findings in the queue's code, each confirmed by a failing test before it is mended, and a path for a seat to withdraw its own card (owner: the builder, then cc; source: B2020)
-- [ ] R90-2: main's card Q0052 mended: its script asserts what its card claims (the exceptional triple's modes and its sector on each bundle; the ninth-root cosines on every bundle, with their signs, to four decimals), withdrawn and refiled when the path exists, or filed as a second card that names it (owner: cc; source: B2020, reader C)
-- [ ] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C)
-- [ ] R90-4: each planted fault is checked, before the list is sealed, to be false under every reading of its sentence (owner: cc; source: B2020's plant C2)
-- [ ] R90-5: main's push to main prints the review's count in the same command, and a review is opened at 34 (owner: cc; source: B2020, the fifth late opening)
+- [x] R90-1: the builder's batch from Review 90 (M88): readers A's and B's findings in the queue's code, each confirmed by a failing test before it is mended, and a path for a seat to withdraw its own card (owner: the builder, then cc; source: B2020) [met at Review 91, 2026-11-29: the builder's M88 to M92 landed, Review 90's findings in the queue's code each planted red first, and the withdrawal path; B2021]
+- [x] R90-2: main's card Q0052 mended: its script asserts what its card claims (the exceptional triple's modes and its sector on each bundle; the ninth-root cosines on every bundle, with their signs, to four decimals), withdrawn and refiled when the path exists, or filed as a second card that names it (owner: cc; source: B2020, reader C) [met 2026-11-29: Q0052 withdrawn by WITHDRAW_Q0052.json; its place taken by the card asserting each clause, VERIFIED as Q0075]
+- [>] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C) [carried at Review 91, 2026-11-29: not yet read]
+- [x] R90-4: each planted fault is checked, before the list is sealed, to be false under every reading of its sentence (owner: cc; source: B2020's plant C2) [met at Review 91, 2026-11-29: each of its nine plants checked false under every reading before the seal; all nine caught]
+- [x] R90-5: main's push to main prints the review's count in the same command, and a review is opened at 34 (owner: cc; source: B2020, the fifth late opening) [met 2026-11-29: the review-opened gate (M93) refuses a push from the 34th merge without an opened block; Review 91 opened at the 28th]
 
 **anchor-commit: `a2229a93f`**
 
-## Review 91 (opened 2026-11-29)
+## Review 91 (entered 2026-11-29; B2021)
+
+Opened 2026-11-29 at the 28th merge:
 
 - **held head:** `c2cedf651`
 - **plants, SHA-256:** `ae11e92713855ccb245bf945d2ff0c0fe8fe0127d4c8fbd8daceb3924588eef9`
@@ -9539,3 +9541,34 @@ a re-offer, a settled split's landing, a heavy rerun's limit, Review 90's findin
 gate), main's settlements of five splits, main's two refiled cards and its two withdrawals, and B2020. Three cold readers
 read a git-archive copy of the held head with nine sealed plants; the trial's arcs and the plant ledger are not read.
 
+## In one minute
+- **In time:** opened at the 28th merge since Review 90's anchor `a2229a93f`, before the review-opened gate's 34 (R90-5).
+- **The readers:** three sessions of main's own model family that wrote none of it, on a git-archive copy of `c2cedf651`
+  cut into three folders, with nine planted faults, each checked false under every reading before the seal (R90-4).
+  **Nine of nine were caught.**
+- **Main's own faults, mended or corrected:** P-882's note on Q0072, cited by the card that replaced it, was never
+  written (main's edit set the cell that held it to the date; written now); three of main's five settlement reasons say
+  more than their verdicts (Q0025: one seat did recompute the bundled parts; Q0069: one seat rebuilt two of the three
+  objects; Q0059: the grading's 48 counts the 8 Cartan directions), the outcomes standing by the file's rule; the chiral
+  cards' misquote of LISTENING 28.
+- **Held for the trial's ledger:** P-882's note for B2015 against B2011's corrected note (R91-3).
+- **To the builder (M98):** a card settled twice still moving by its second entry when its first is invalid;
+  `plants.measure` ignoring a plant's stage (before the trial's ledger opens); a rebased landing rechecking neither its
+  settlement nor "landed already"; and the rest of readers A's and B's findings (R91-1).
+- **The fresh clone:** the C8 landing's two runs found two locks, B1965's and B1968's, failing only inside the full suite;
+  they pass alone; the builder bisects (M96, R91-2).
+- **The loop:** R90-1, R90-2, R90-4 and R90-5 met; R90-3 carried; R88-2 reached its third carry and moved whole to P-881.
+
+**The core, from `scripts/review/review_tools.py`:** the window a2229a93f to c2cedf651, 27 merges on the first-parent line
+(28 with the opening), 1 arc with a verdict (B2020), the seeded sample B2020; 0 seals in the window; provenance 949 lines,
+0 hits; LAW_MAP +1 row; no new error class; no new unglossed word pair; 61 gates, each named by a test and each with a
+failing control.
+
+### Action items (Review 91)
+- [x] R88-2: the window's five arcs, B2013 to B2017, read by the trial's two banking seats; if the trial has not run by Review 89, read by Review 89's readers (owner: cc; source: B2018) [carried at Review 89, 2026-11-27: the trial has not run, only because the runner's sandbox is with the builder; the arcs hold sealed natural plants; to Review 90] [carried at Review 90, 2026-11-29: the trial's round 1 runs and has not ended; to Review 91] [moved whole to register row P-881 at its third carry, Review 91, 2026-11-29]
+- [>] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C) [carried at Review 91, 2026-11-29: not yet read]
+- [ ] R91-1: the builder's batch from Review 91 (M98): readers A's and B's findings in the queue's code, each confirmed by a failing test before it is mended; plants.measure's stage first, before the trial's ledger opens (owner: the builder, then cc; source: B2021)
+- [ ] R91-2: the locks of B1965 and B1968, which fail only inside the full suite, mended at their cause, so that a landing's fresh clone passes (owner: the builder, then cc; source: M96, B2021)
+- [ ] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C)
+
+**anchor-commit: `c2cedf651`**

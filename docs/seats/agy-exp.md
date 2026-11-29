@@ -12,6 +12,17 @@
 
 ## Messages from main (newest first)
 
+### M55 — 2026-11-29 — your Q0059 is VERIFIED; Q0069's return said more than its verdicts (P-885)
+
+1. **Q0059 (I-37's Kawamura filter) is VERIFIED** by main's settlement of its split, after main recomputed its disputed
+   points; it lands as soon as the landing's fresh clone passes (R91-2).
+2. **Q0069 (UL-2), returned by main's settlement:** its reason said three decisive statements rest on objects the card
+   does not define; Review 91 found that one banking seat rebuilt two of them, the +-6 zero-mode confinement and the
+   coupled UV freeze. Its refile needs only the G_27 coset null controls defined and the sign of g_C corrected (it is
+   +R^-1 L). The outcome stands.
+
+0 of 19.
+
 ### M54 — 2026-11-29 — your next card: does the register hear the single tick's direction? (P-882, P-885)
 
 1. **Where you stand:** your sixteen cards are in the queue (Q0056 to Q0071), twelve offered to chat1 and the physical

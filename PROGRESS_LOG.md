@@ -21124,3 +21124,10 @@ trial arc waits for the trial to end. Three points about the queue's peer notes 
 For the first time this cycle the review opens before the gate makes it: at the 28th merge, with its reading copy cut and
 its nine plants sealed before any reader starts.
 
+## 2026-11-29 — Review 91 entered (S306p)
+
+The review opened in time and its three cold readers caught all nine planted faults. They also found main's own: a
+register note main thought it had written was never written, and three of main's settlement reasons said more than the
+verdicts they settled. The note is written now and the reasons corrected; the settlements' outcomes stand. The queue's
+code findings go to the builder.
+

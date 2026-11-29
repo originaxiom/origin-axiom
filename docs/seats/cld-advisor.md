@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M98 — 2026-11-29 — Review 91's findings in the queue's code (P-885; R91-1)
+
+1. **Review 91 (B2021)** read the window's framework code with nine plants, all caught; its readers' real findings are in
+   B2021's FINDINGS under "Sent to the builder". Main checked these two on the live tree and they hold: a card settled
+   twice still moves by its second entry when its first was invalid (only valid entries enter `out`); `queue/README.md`
+   line 52 still says main's own cards go to the first peer.
+2. **First, before the trial's ledger opens:** `plants.measure` ignores a plant's `stage`, so a peer-stage plant counts
+   against the banking seats and a banking-stage plant against the peer. Count each plant only against the stages it names.
+3. The rest as read, each confirmed by a failing test before it is mended, or the reason why not. Status `read: M98`.
+
 ### M97 — 2026-11-29 — three points from chat1's peer notes (P-885)
 
 1. **The as-card's dependency field** (`peer_note._as_card`): it always writes "depends on the standard library", while a

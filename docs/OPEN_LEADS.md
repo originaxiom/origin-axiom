@@ -4782,3 +4782,13 @@ Touched at Review 90 (its anchor `a2229a93f`). **The window (`47ece044b` to `a22
 - **Owed from this window:** R90-1 to R90-5; R88-2 carried (the trial's round 1 has not ended).
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 91)
+
+Touched at Review 91 (its anchor `c2cedf651`). **The window (`a2229a93f` to `c2cedf651`) holds the framework's third landings and main's settlements:**
+- M88 to M97 landed: a seat withdraws its own card; a card whose premise ended other than VERIFIED is returned; the landing writes its LATEST line; a re-offer; a split settled VERIFIED lands with its settlement as its banking record; a heavy rerun's `--limit`; Review 90's findings in the queue's code; the `review-opened` gate;
+- main settled five splits on the author's ruling (Q0012, Q0025, Q0046, Q0069 RETURNED; Q0059 VERIFIED); withdrew Q0052 and Q0072 and refiled them (Q0075 VERIFIED);
+- **Review 91 (B2021):** nine of nine plants caught; P-882's lost note written; three settlement reasons corrected (outcomes stand); LISTENING 28's misquotation corrected; P-882's B2015 note held for the trial's ledger; the queue's code findings to the builder (M98);
+- **Owed from this window:** R91-1 to R91-3; R90-3 carried; the C8 and Q0059 landings wait on R91-2.
+
+Nothing is compared with data. 0 of 19.
