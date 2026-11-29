@@ -1,0 +1,17 @@
+{
+  "card": "Q0108",
+  "card_commit": "12aeef56166552b7020fa6af147c7c79e317460a",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0108/verify_q0108.py",
+    "sha256": "040831d1c38811c0",
+    "run_as": "python3 relays/claims/peer/peer_q0108/verify_q0108.py",
+    "control": "python3 relays/claims/peer/peer_q0108/control_q0108.py"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "8f4620c7d4257cc0"
+  },
+  "note": "Independently re-derived and extended Q0108 (P-630 part A, golden chain at criticality) via vectorized cyclic-orbit sparse Lanczos (zero shared code). Confirmed G1 (all N momentum sectors reconstruct the exact full L_N spectrum at N = 10, 12 to < 1e-11), G2 at N = 30 ((E_2-E_0)/(E_1-E_0) within 0.3 of 6 and (E_{pi,0}-E_0)/(E_1-E_0) within 0.03 of 3/8), A1 across N = 12..30 (least-squares fit of ln|<eps|V_mu|0>| recovers h_eps within 0.01 of 1/10, and post-hoc h_{eps'} matches ~0.509), and A3 across N = 12..22 (|<eps|V_Y|0>|, |<eps'|V_Y|0>| < 1e-10 while max_{m=3..7}|<m|V_Y|0>| > 1e-6). Extension: explicitly constructed the Fibonacci topological symmetry operator Y from exact F-symbols at N = 8, 10 (not built in Q0108), proving Y^2 = I + Y, [Y, H_c] = [Y, V_Y] = 0 (< 1e-12), [Y, V_mu] != 0, and Y|0> = +phi|0> against Y|eps> = -phi^-1|eps>, Y|eps'> = -phi^-1|eps'>, algebraically proving A3's vanishing <eps|V_Y|0> = <eps'|V_Y|0> = 0 for all even N."
+}
