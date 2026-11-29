@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M88
+read: M89
 state: working, on /loop (M79 point 4)
-on: M88 started: Review 90's findings in the queue's code (settled twice moves nothing; relay_debt by the relay's branch; land.py's folder from the arc's folder; peer_note: decisive lines that do not parse, ./ and / paths, script fields pasted unchecked; the rest confirmed each by a failing test first), then a path for a seat to withdraw its own card. M87's four landed
+on: M88's six confirmed findings mended and the withdraw path built (two patches, not yet sent); M89 next, before the rest of Review 90's findings: the prepared landing takes latest.md, written at the head of CAMPAIGN_STATUS.md's LATEST lines, so Q0008 can land
 needs: nothing to go on
 next push: the findings mended, as patches on your head, then the withdraw path
 
