@@ -1,0 +1,7 @@
+DECISIVE: m003: det A_3, det B_3 = [1, 1]; relator a b a^-2 b a b^3 = I on rho_1 True and rho_2 True; lambda_3, mu_3^-1 on rho_1 = (+[[1, 2w],[0,1]], -[[1,2],[0,1]]) and on rho_2 = (-[[1,2w],[0,1]], -[[1,2],[0,1]]): (True, True, True, True); traces [2, -2, -2, -2]
+DECISIVE: Re(conj(u_i) lambda_j) for u = (u_1, u_2), lambda = (2w, 2): [[1, 0], [0, 1]]; |u_2/2|, |(u_1 - u_2)/2| = [sqrt(3)/6, sqrt(3)/6]
+DECISIVE: m004: l_4 = B_4 A_4^-1 B_4^-1 A_4^2 B_4^-1 A_4^-1 B_4 = -[[1, 2 + 4w], [0, 1]]: True (2 + 4w = 2*sqrt(3)*I); mu ratio 2
+DECISIVE: sister: g_3 conj(A_3) g_3^-1 = B_3 (-A_3) True; g_3 conj(B_3) g_3^-1 = Y_2 True; inverse words give -A_3 True and B_3 True
+DECISIVE: 140 comparisons; closest |lambda_D - sqrt(r^2 + c)| = 0.00648875 at lambda_{D,4}, r_3, c = 0; 1-dp coincidences [4.7, 5.7, 6.0]
+NOT COMPUTED: that the frozen numbers are Dirac and Maass eigenvalues (the two-height Hejhal instrument), the kernel separation and the certified m003 eigenvalues 2.069185484, -3.927871432, 4.431932322, 4.989421412 and their negation on rho_2: the new dip certificates are singular values of the Hejhal collocation matrices, which only the instrument produces
+RESULT: m003 holds, lattice holds, m004 holds, sister holds, comparisons holds; the card is not decidable by me in full

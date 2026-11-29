@@ -1,0 +1,5 @@
+DECISIVE: 576 exact-order-30 points; ord(M mod 30) = 60; least divisor k < 60 of 60 with a fixed point 12, fixing 96 points, equal to P96 as defined: True; orbits 8 of sizes [12]; min(P96) = (1/30, 1/15) (the card says (1/30, 7/30), which is in P96: True)
+DECISIVE: |<W(T), W(S)>| = 48, modulo +-I_3 24; ord W(M) = 3; W(M) in the group: True
+DECISIVE: 8^3_4: the relator a B A b a B a b A B is the identity on (p_a, p_b): True; the group has order 10, transitive; p_l = id: True; cusps (orbits of <p_a, p_l>) of degrees [1, 2, 2]
+NOT COMPUTED: the Frame C readout Y_hat_sec, its SL(2, Z) covariance to 1e-28, the cut-free Floquet values 0.98344 and 0.20276 and the Haar and inversion checks: the card does not define the Green kernel F_u, and the Lame collar L_2 needs an accessory-parameter solve
+RESULT: cover holds, cube holds, cover834 holds; the card is not decidable as filed
