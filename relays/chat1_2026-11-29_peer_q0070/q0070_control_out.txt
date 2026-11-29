@@ -1,0 +1,6 @@
+DECISIVE: N1 |Aut(2T)| = 24; classes onto 2T [2, 2, 0, 0, 2, 2]; as the card says: False
+DECISIVE: N2 the two Fox routes agree: True; monic palindromic: False; degrees [2, 40, 18, 24, 30, 12]; |Delta(-1)| [5, 5, 6, 17, 15, 5]; m004 t^2 - 3t + 1: True, coprime to the others: True; as the card says: False
+  m003: Delta = t**2 + 3*t + 1, |Delta(-1)| = 1
+DECISIVE: N3 figure-eight parabolic: f = [], longitude translation squared = None; as the card says: False
+DECISIVE: N4 distance of SnapPy's Chern-Simons from {0, 1/4} mod 1/2: {'m004': 0.0, 'm266': 0.0664, 's136': 0.1147, 's447': 0.057, 's560': 0.1004, 's850': 0.0}; only m004 unobstructed: False
+CONTROL: the checks caught the errors made on purpose (N1-N4 each fail: True)
