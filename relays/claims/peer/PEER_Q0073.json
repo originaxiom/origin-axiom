@@ -1,0 +1,17 @@
+{
+ "card": "Q0073",
+ "card_commit": "733046983d4206c8e3ef533f97fe59d31f2b5f96",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0073/q0073_check.py",
+  "sha256": "cb988fb153e3d74f",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0073/q0073_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0073/q0073_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "4e811b1018db7970"
+ },
+ "note": "Recomputed in other code. As written here, two of the card's definitions do not give its numbers; the decisive verdict is False (T1 to T3). (1) K_p = L R^-1 L^-1 R L^-1 R, with L = C sigma, R = sigma C in either order, does not fix omega = (3, 3, 3) mod 243 (it gives (6, 21, 87)), nor with C^-1 for C (diagnosed after the run); so H_5 = <C, K_p>, also stated as a result in the effect line, fails as written. Run 1 also skipped the mod-27 and mod-81 bundles, a fault of this script. T4 holds: S^2 = (S T)^3 = -P_flip exactly for rho_{3,2} and rho_{3,1}, P_flip read as e_a -> e_-a (masked here); D_ch spans the odd circulants, eigenvalues -1, 0, 1 (floating). |O| = 72, 648, 5 832, |G_k| = 216, 1 944, 52 488, the stabiliser at mod 243 of order 9. Post hoc, outside the verdict (two scripts, each committed before its run): the stabiliser is Z/3 x Z/3; (2) with X = L^-1 R, W_6 does not commute with C and its vectors have nonzero odd terms, unlike the card's. With H_5 the stabiliser and X = C L C^-1 (declared before run 1) the first script's condition failed, the card's vectors shifted by one in r; K' = C K and r from 0 (masked here) were then chosen to fit. Under them B_1 at mod 27 and 81 and B_{1,0} give [3, 0, 18, 0, 162, 0, 1458], the moments of {-3, 0, 3} (the card's B_1 vector is masked here); B_{1,1} = [3, 0, 18, 0, 90, 0, 486] and B_{1,2} = [3, 0, 18, 0, 126, 0, 810], as printed; the duality holds on all nine; B_{0,1} has no dimension imbalance, Delta_4 = 36, kappa = 1/3, unmatched spectra the roots of x^2(x^2 - 6) and (x^2 - 3)^2. Finding fault: in the definitions (X, K_p), not these numbers. Not checked: sigma^2, C^3 = 1 on the bundles; B_0's neutral excess and doubled sector; the two-point action; the masked vectors and spectra; the Jarlskog values, bridges and locks; theta series, Gram matrices; the Hom dimensions, GF ranks; the card's controls. Disclosed: |G_k| was known from this seat's Q0066 check; every control exits 1, its catch empty where a part fails anyway."
+}
