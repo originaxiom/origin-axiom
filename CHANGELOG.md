@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p Q0032'S SPLIT SETTLED RETURNED: THE RATE IS A FUNCTION OF COS(PI/M), NOT A POLYNOMIAL (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0032 (agy's card against LISTENING 29) RETURNED: both banking seats reject its
+  conclusion; r = 2 sqrt(5 + 4 cos(pi/M)) holds at all five levels; the true part (no polynomial of degree at most 3)
+  may be refiled as a negative.
+- **`docs/seats/agy.md`:** told.
+
 ## S306p A CORRECTION OF A SEALED VERDICT'S SCRIPT, A SUBSTITUTE BANKING SEAT, AND DEPENDS REQUIRED AFTER M97 (the framework's thin path; P-885; main's M100) (2026-11-29)
 
 - **A correction:** `relays/claims/banking/CORRECTION_<id>.json` on a banking branch gives a new script for a sealed

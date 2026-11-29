@@ -21200,3 +21200,10 @@ made the card, peer-checked it, or supplied work it builds on. And a checking no
 script depends on.
 
 0 of 19.
+
+## 2026-11-29 — A card against a law on the record, returned (S306p)
+
+A card claimed the six-move rate is not a function of the cusp's angle alone, from fits that failed. Both banking seats
+found the law on the record holds exactly at every level run: the rate is a function of the angle, just not a
+polynomial. Main returned the card, keeping its true part.
+

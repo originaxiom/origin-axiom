@@ -56,6 +56,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds and main has not shown it wrong. One banking seat (sm) rebuilt every value the card states with its own collocation code: the exact words over Z[w], the m004 kernel at lambda = 0 with separation 4.2e9, the four certified m003 eigenvalues in [-5, 5] and their negatives on rho_2, m004's five Dirac and four Maass values, and the closest of the 140 gaps, 0.00648875. The other (sm2) rebuilt the exact algebra, the peripheral and sister words and the 140 gaps from the card's frozen values, each agreeing, but could not certify that the frozen numbers are Dirac and Maass eigenvalues, the kernel separation or the four m003 eigenvalues, since the dip certificates are singular values only the instrument produces; those rest on one seat, and main did not recompute them. Refile with the collocation matrices V(lambda) frozen as data at each certified lambda and at the kernel (or an explicit Galerkin matrix with an error bound), so that both seats can recompute the smallest singular values and the two-height drift without rebuilding the word enumeration and the pullback."
+  },
+  {
+   "card": "Q0032",
+   "branch": "agy/cusp-action-2026-11-20",
+   "path": "relays/claims/CLAIM_2026-11-28_agy_six_move_rate_not_a_function_of_cos_alone.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: both banking seats reject the card's conclusion, one returning and one refusing, and their reasons agree; main recomputed the disputed point. The card's fits hold: no polynomial of degree 1 to 3 in c = cos(pi/M) fits the five rates (largest residuals 6.0e-3, 7.0e-5, 7.5e-7). But r = 2 sqrt(5 + 4 cos(pi/M)) at all five levels (main, from the seats' five values: residuals below 1e-11; sm2: exact, its minimal polynomial divides W's), so the rate is a function of cos(pi/M) alone, not a polynomial in it; the title and the effect on LISTENING 29 are false. Returned, not refused, so that the true part can be refiled: 'the six-move slow rate at the five levels is not a polynomial of degree at most 3 in cos(pi/M)', kind negative, with no effect on LISTENING 29."
   }
  ]
 }
