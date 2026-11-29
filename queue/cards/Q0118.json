@@ -1,0 +1,22 @@
+{
+ "id": "Q0118",
+ "seat_code": "fam1-v1-unset-03",
+ "branch": "chat1/web-seat",
+ "commit": "a751f6978bfaeb0a7274a9d633026f92ae0eecb0",
+ "card_path": "relays/claims/CLAIM_2026-11-29_p589c_refiled_after_m94.md",
+ "title": "P-589 (c): at B1838's exact horoball norms, B1701's degenerate spectrum (law-map row 315) holds on the nine lines read and B1729's coarser-line negative (row 324) stands on its sample; with the accessory parameter on its uniformising branch",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": true,
+ "refiles": [
+  "Q0049"
+ ],
+ "history": [
+  {
+   "at": "2026-11-29T21:02:49Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0049"
+  }
+ ]
+}

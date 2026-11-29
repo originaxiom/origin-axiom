@@ -176,46 +176,29 @@
    "ok": false,
    "verdict": "RETURN",
    "reasons": [
-    "the seat's own run: the decisive lines are 2 with hash 04f1691bef6f3c12; the card says 2 with 1923e8e365bf6b2d"
+    "the correction relays/claims/banking/CORRECTION_Q0057.json is refused: it holds exactly card, reason, script, verdict_sha256"
    ],
-   "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 2 with hash 04f1691bef6f3c12; the card says 2 with 1923e8e365bf6b2d"
-    ],
-    "commit": "ffb1acfb1b7f8ca0dae7cbcc0aaa18d28864e419",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
-    "versions": {
-     "python": "3.14.4",
-     "mpmath": "1.3.0",
-     "sympy": "1.14.0",
-     "numpy": "2.5.3",
-     "scipy": "1.18.1",
-     "python-flint": "0.9.0"
-    },
-    "pins_differ": [],
-    "seconds": 0.7,
-    "output_sha256": "6f9ff433de00dfe8",
-    "decisive": {
-     "lines": 2,
-     "sha256": "04f1691bef6f3c12"
-    }
-   },
+   "rerun": null,
    "key": [
     "4976e6c4911c7aec842a0d0e9121792f2ac454b0",
     "4ae2302c1ff83017419d400b5a91b7e199aed8f3",
     "83be7161a069d346b59b6bc954665483d9b31a31",
     "2026-11-29T06:36:37Z",
-    "sandbox"
+    "sandbox",
+    "a5747057960290ee87795cc95d1e6809027a8308"
    ]
   },
   "V2": {
-   "ok": true,
+   "ok": false,
    "verdict": "RETURN",
-   "reasons": [],
+   "reasons": [
+    "the seat's own run: the decisive lines are 2 with hash 5617189aa0c163bc; the card says 2 with 228c514fd54f1882"
+   ],
    "rerun": {
-    "status": "REPRODUCED",
-    "reasons": [],
+    "status": "RETURNED_AT_INTAKE",
+    "reasons": [
+     "the decisive lines are 2 with hash 5617189aa0c163bc; the card says 2 with 228c514fd54f1882"
+    ],
     "commit": "64ed9920ba521d1e9e82f1f5e0e9ab2a19747653",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
@@ -227,20 +210,20 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 0.6,
-    "output_sha256": "3286a3c0880f1869",
+    "seconds": 0.8,
+    "output_sha256": "48c0503cb936e834",
     "decisive": {
      "lines": 2,
-     "sha256": "228c514fd54f1882"
-    },
-    "control_exit": 1
+     "sha256": "5617189aa0c163bc"
+    }
    },
    "key": [
     "f9f1039ab649fa9f925e35bd1295ba5a4c6096ef",
     "fbb2df6b5f66197870fdbb80d528c09dafd46199",
     "72476a4ac3818646ca0c68ac30beb77c4ef3469e",
     "2026-11-29T06:36:37Z",
-    "sandbox"
+    "sandbox",
+    null
    ]
   }
  }

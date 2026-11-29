@@ -130,5 +130,18 @@
    "sha256": "c0f01b27b5064f4f"
   },
   "control_exit": 1
+ },
+ "peer": {
+  "ok": false,
+  "grade": null,
+  "reasons": [
+   "the note does not state its script's dependencies (script.depends), required of a note first sighted after M97 landed on main (2026-11-29T19:24:03Z)"
+  ],
+  "rerun": null,
+  "other_family": null,
+  "verified_seats": [],
+  "covers": null,
+  "branch": "audit/physical-bridge-2026-09-05",
+  "commit": "0b1b37ee910bd379bb0f9f40e76e4a9742dc22f2"
  }
 }

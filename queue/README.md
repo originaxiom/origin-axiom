@@ -68,6 +68,43 @@ main. Each round reads it at the branch's head and moves the card to WITHDRAWN f
 entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
 branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
 
+## A correction of a sealed verdict's script, and a substitute banking seat (main's M100)
+
+**A correction.** A sealed verdict cannot change. When its script cannot be run as it stands, as with sm2's Q0019 on
+`importlib` or sm's Q0006 on its exit, the seat files `relays/claims/banking/CORRECTION_<card id>.json` on its banking
+branch, holding exactly:
+
+    {"card": <id>, "verdict_sha256": <the sealed verdict's SHA-256, its seal>,
+     "script": {"path", "sha256" (16 hex), "run_as", "control"}, "reason": <why>}
+
+The round reads it only when:
+- it names the sealed verdict, which still hashes to its seal;
+- it was first sighted in a round after the verdict;
+- its new script, at the correction's commit, is the one it hashes and passes the static checks (K2);
+- rerun, its decisive lines are the sealed verdict's declared ones.
+
+Then the verdict is checked with the new script, and its word, its reason and its decisive lines stay as sealed.
+Anything else is refused with the reason, and the verdict stays refused.
+
+**A substitute banking seat.** Main's `queue/ROUTES.json`, read each round as the settlements are:
+
+    {"note": ..., "routes": [{"card": <id>, "replaces": "V1" | "V2", "code": <the substitute's code>,
+                              "branch": <its banking branch>, "why": <text>}]}
+
+For that card alone, the substitute banks in place of the seat it replaces: its files are read on its branch, and K1 to
+K3 hold for it as for any banking seat. A route is refused, said in the round's report, when its substitute:
+- produced the card;
+- peered it (the card's PEERED entry names its branch);
+- is named by the card as built on (its `premises on main` name the seat, or a card of the seat's);
+- is the other banking seat.
+
+A card routed twice is routed by neither. The landing tool derives a routed card with its substitute, and refuses a
+route the round would refuse. The listener asks the substitute, and not the seat it replaces.
+
+**`depends` required after M97.** A peer note first sighted after M97 landed on main gives `script.depends`, or it is
+refused. When M97 landed is read from main's history: the first-parent commit that brought M97's optional `depends`. A
+note filed before it holds, and the round's line says its dependencies are not stated.
+
 ## A banking seat's own script exits 0 when it ran (main's M99)
 
 The round reruns each banking seat's own script, at its verdict's commit, as it reruns a card's. **A verdict's own

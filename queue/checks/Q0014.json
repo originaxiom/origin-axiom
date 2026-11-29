@@ -181,37 +181,16 @@
    "ok": false,
    "verdict": "ACCEPT",
    "reasons": [
-    "the seat's own run: the decisive lines are 15 with hash 081786d90c64e4cf; the card says 15 with c5e6ba1b9550ae21"
+    "the correction relays/claims/banking/CORRECTION_Q0014.json is refused: it holds exactly card, reason, script, verdict_sha256"
    ],
-   "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 15 with hash 081786d90c64e4cf; the card says 15 with c5e6ba1b9550ae21"
-    ],
-    "commit": "92e4fad4cb51ccaa76eb35b31cda2acf292718a8",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
-    "versions": {
-     "python": "3.14.4",
-     "mpmath": "1.3.0",
-     "sympy": "1.14.0",
-     "numpy": "2.5.3",
-     "scipy": "1.18.1",
-     "python-flint": "0.9.0"
-    },
-    "pins_differ": [],
-    "seconds": 1.7,
-    "output_sha256": "647099f6815e195f",
-    "decisive": {
-     "lines": 15,
-     "sha256": "081786d90c64e4cf"
-    }
-   },
+   "rerun": null,
    "key": [
     "8b0f733afcf125d3cb007e04fcdb16c3fa2a0a7c",
     "333ee546642e582d907de6bed85d40564bbbd690",
     "2db5b4c5e90b63e05704035ee0d7ca117c8c52ab",
     "2026-11-28T17:29:28Z",
-    "sandbox"
+    "sandbox",
+    "7bb4890dddad385971c50a779b39567d7f9a2ace"
    ]
   },
   "V2": {
@@ -232,8 +211,8 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 1.5,
-    "output_sha256": "16500f353789d854",
+    "seconds": 2.0,
+    "output_sha256": "de1dfcfcb9fdbba1",
     "decisive": {
      "lines": 3,
      "sha256": "5fbc49962db6384c"
@@ -245,7 +224,8 @@
     "a05db7844ae0d24cb2aa51e09275f09a4ce8dbf9",
     "49750eeb7541112cd5e88bf15a0d3752496701ff",
     "2026-11-28T18:03:26Z",
-    "sandbox"
+    "sandbox",
+    null
    ]
   }
  }

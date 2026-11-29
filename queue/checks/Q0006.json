@@ -147,7 +147,7 @@
    "ok": false,
    "verdict": "RETURN",
    "reasons": [
-    "the seat's script at the verdict's commit is not the one the verdict hashes"
+    "the correction relays/claims/banking/CORRECTION_Q0006.json is refused: it holds exactly card, reason, script, verdict_sha256"
    ],
    "rerun": null,
    "key": [
@@ -155,7 +155,8 @@
     "8f6a4708c114eb077e0c7cb2f1a5caefcbf52c09",
     "502538d41a8c77f44284f37cee9c3aa057bb3bc1",
     "2026-11-28T18:03:26Z",
-    "sandbox"
+    "sandbox",
+    "0d4cc4bac3c88a2e4a4d4bb08bd1be3194dd4b57"
    ]
   },
   "V2": {
@@ -176,8 +177,8 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 481.7,
-    "output_sha256": "d6e5bf4aeb23084c",
+    "seconds": 627.4,
+    "output_sha256": "a6033338707dab66",
     "decisive": {
      "lines": 2,
      "sha256": "92f9ec4fb3fd6411"
@@ -189,7 +190,8 @@
     "f0833a56eef8bd47fb78deb9c6d230dda444d8e1",
     "372450ade635d0122830591f05a2eae25f5195ba",
     "2026-11-28T18:03:26Z",
-    "sandbox"
+    "sandbox",
+    null
    ]
   }
  }
