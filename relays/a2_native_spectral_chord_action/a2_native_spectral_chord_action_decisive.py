@@ -338,16 +338,22 @@ def compute_m004_twisted_torsions():
         vals["hyp"][j] = abs(tj * tj - 4 * tj + 1)
         vals["Adhyp"][j] = abs((tj - 1) * (tj * tj - 5 * tj + 1))
 
-    # Verify exact golden-ratio values on Ad(2T) directly from computed values
+    # Verify all 4 exact cyclotomic shells of Ad(2T): |t^3 - 1| = 2|sin(pi j / 10)|
+    #   {1, 9, 11}: phi^{-1},  {2, 8, 12}: sqrt((5 - sqrt(5))/2),  {3, 7, 13}: phi,  {4, 6, 14}: sqrt((5 + sqrt(5))/2)
+    s_lo = mp.sqrt((5 - mp.sqrt(5)) / 2)
+    s_hi = mp.sqrt((5 + mp.sqrt(5)) / 2)
     min_ad2t_val = min(vals["Ad2T"].values())
     max_ad2t_val = max(vals["Ad2T"].values())
     ad2t_min_chords = [j for j in J12 if abs(vals["Ad2T"][j] - min_ad2t_val) < mp.mpf(10) ** (-30)]
+    ad2t_phi_chords = [j for j in J12 if abs(vals["Ad2T"][j] - phi) < mp.mpf(10) ** (-30)]
     ad2t_max_chords = [j for j in J12 if abs(vals["Ad2T"][j] - max_ad2t_val) < mp.mpf(10) ** (-30)]
     ad2t_golden_ok = (
         abs(min_ad2t_val - 1 / phi) < mp.mpf(10) ** (-36)
-        and abs(max_ad2t_val - phi) < mp.mpf(10) ** (-36)
+        and abs(max_ad2t_val - s_hi) < mp.mpf(10) ** (-36)
+        and max(abs(vals["Ad2T"][j] - s_lo) for j in (2, 8, 12)) < mp.mpf(10) ** (-36)
         and ad2t_min_chords == [1, 9, 11]
-        and ad2t_max_chords == [3, 7, 13]
+        and ad2t_phi_chords == [3, 7, 13]
+        and ad2t_max_chords == [4, 6, 14]
     )
     ranks = {k: sorted(J12, key=lambda j: vals[k][j]) for k in vals}
     return {
@@ -361,6 +367,7 @@ def compute_m004_twisted_torsions():
         },
         "ad2t_golden_ok": ad2t_golden_ok,
         "ad2t_min_chords": ad2t_min_chords,
+        "ad2t_phi_chords": ad2t_phi_chords,
         "ad2t_max_chords": ad2t_max_chords,
         "rankings_min_to_max": ranks,
         "vals": {k: {str(j): mp.nstr(vals[k][j], 14) for j in J12} for k in vals},
@@ -473,12 +480,22 @@ def main() -> int:
     m004_res = compute_m004_twisted_torsions()
 
     # ---------------- PART N3: 5 Internal Planted Fault Controls (PF1..PF5) ----------------
-    # PF1: Corrupt (1/2 - a) -> a breaks S-invariance of F_RS
+    mp.mp.dps = 50
+    # Exact composite-level sum rule: prod_{d|30} d^{mu(30/d)} = 1 => V_{RS}^{(all-288, q=1)}(tau) == 0 identically!
+    mobius_norm_30 = Fr(30 * 2 * 3 * 5, 15 * 10 * 6 * 1)
+    all288_zero_ok = (
+        mobius_norm_30 == 1
+        and abs(v_288_0) < mp.mpf(10) ** (-48)
+        and abs(v288_om) < mp.mpf(10) ** (-48)
+        and abs(v288_i) < mp.mpf(10) ** (-48)
+    )
+
+    # PF1: Corrupt (1/2 - a, 1/2 - b) -> (a, b) breaks T-covariance (tau -> tau + 1, b -> b - a) by O(1)
     def F_RS_bad_char(a: Fr, b: Fr, tau: mp.mpc):
         am = mp.mpf(a.numerator) / a.denominator
         bm = mp.mpf(b.numerator) / b.denominator
         return -2 * mp.log(abs(th_char(am, bm, tau) / eta_fn(tau)))
-    pf1_err = abs(F_RS_bad_char(a0, b0, tau0) - F_RS_bad_char((-b0) % 1, a0 % 1, -1 / tau0))
+    pf1_err = abs(F_RS_bad_char(a0, b0, tau0) - F_RS_bad_char(a0, (b0 - a0) % 1, tau0 + 1))
     pf1_ok = (pf1_err > mp.mpf(1) / 100)
 
     # PF2: Drop eta(tau) breaks S-invariance by |tau| factor
@@ -509,6 +526,7 @@ def main() -> int:
         and single_S_break > mp.mpf(1) / 10
         and zero_mode_5part_count == 0
         and all288_TS_err < mp.mpf(10) ** (-44)
+        and all288_zero_ok
         and part_err < mp.mpf(10) ** (-44)
         and max_cusp_err < mp.mpf(10) ** (-6)
         and sm15_pos == [1, 2, 3]
@@ -532,11 +550,12 @@ def main() -> int:
             "single_S_breaks": bool(single_S_break > mp.mpf(1) / 10),
             "zero_mode_5part_count": zero_mode_5part_count,
             "all288_TS_lt_1e44": bool(all288_TS_err < mp.mpf(10) ** (-44)),
+            "all288_composite_zero_lt_1e48": all288_zero_ok,
             "part_sum_lt_1e44": bool(part_err < mp.mpf(10) ** (-44)),
             "cusp_y20_lt_1e6": bool(max_cusp_err < mp.mpf(10) ** (-6)),
             "c_all288_fund": str(c_all288),
-            "v288_omega": mp.nstr(v288_om, 16),
-            "v288_i": mp.nstr(v288_i, 16),
+            "v288_omega_lt_1e48": bool(abs(v288_om) < mp.mpf(10) ** (-48)),
+            "v288_i_lt_1e48": bool(abs(v288_i) < mp.mpf(10) ** (-48)),
             "slopes_sm15": {str(j): str(slopes_sm15[j]) for j in J12},
             "slopes_unw5": {str(j): str(slopes_unw5[j]) for j in J12},
             "slopes_fund": {str(j): str(slopes_fund[j]) for j in J12},
@@ -555,9 +574,9 @@ def main() -> int:
     out_path.write_text(json.dumps(out_data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
     # Platform-invariant DECISIVE lines (exact integers, booleans, rationals, rankings!)
-    print(f"DECISIVE: N1_RS_SLOPES sm15_pos={sm15_pos} unw5_pos={unw5_pos} fund_pos={fund_pos} C12_sm15={slopes_sm15[12]} C6_sm15={slopes_sm15[6]} C12_unw5={slopes_unw5[12]} c_all288={c_all288} sl2z_ok={max_sl2z_err < mp.mpf(10)**(-44)} part_ok={part_err < mp.mpf(10)**(-44)}")
+    print(f"DECISIVE: N1_RS_SLOPES sm15_pos={sm15_pos} unw5_pos={unw5_pos} fund_pos={fund_pos} C12_sm15={slopes_sm15[12]} C6_sm15={slopes_sm15[6]} C12_unw5={slopes_unw5[12]} all288_zero={all288_zero_ok} sl2z_ok={max_sl2z_err < mp.mpf(10)**(-44)} part_ok={part_err < mp.mpf(10)**(-44)}")
     print(f"DECISIVE: N1_RS_MINIMA ferm_rank={ferm_rank} ferm_locs={[ferm_minima[j]['loc'] for j in ferm_rank]} bos_rank={bos_rank} bos_locs={[bos_minima[j]['loc'] for j in bos_rank]} mirror_break=({any_mirror_break_ferm},{any_mirror_break_bos})")
-    print(f"DECISIVE: N2_M004_TORSION ad2t_golden={m004_res['ad2t_golden_ok']} min_triv={m004_res['rankings_min_to_max']['triv'][0]} min_2Tp={m004_res['rankings_min_to_max']['2Tp'][0]} min_2Tm={m004_res['rankings_min_to_max']['2Tm'][0]} min_hyp={m004_res['rankings_min_to_max']['hyp'][0]} min_Adhyp={m004_res['rankings_min_to_max']['Adhyp'][0]} min_Ad2T={m004_res['ad2t_min_chords']}")
+    print(f"DECISIVE: N2_M004_TORSION ad2t_4shells={m004_res['ad2t_golden_ok']} min_triv={m004_res['rankings_min_to_max']['triv'][0]} min_2Tp={m004_res['rankings_min_to_max']['2Tp'][0]} min_2Tm={m004_res['rankings_min_to_max']['2Tm'][0]} min_hyp={m004_res['rankings_min_to_max']['hyp'][0]} min_Adhyp={m004_res['rankings_min_to_max']['Adhyp'][0]} min_Ad2T={m004_res['ad2t_min_chords']}")
     print(f"DECISIVE: SUMMARY all_ok={all_ok} pf={pf_passed}/5 ast_floats={ast_floats}")
     return 0 if all_ok else 1
 
