@@ -1,0 +1,4 @@
+   mod 125: largest orbit over the common point 120 readings; the rate 5.739710089368559; 2 sqrt(6 + sqrt 5) = 5.739710089368552
+DECISIVE: |P(rate)| = 1.00e+00; P irreducible over Q: True; 2 sqrt(6 + sqrt 5) = 2 sqrt(5 + 4 cos(pi/5)): True
+DECISIVE: P divides charpoly(W) exactly over Z: False
+RESULT: the card's claim does not come out
