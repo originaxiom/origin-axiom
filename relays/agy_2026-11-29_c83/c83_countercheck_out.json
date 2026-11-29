@@ -1,0 +1,127 @@
+{
+  "all_rpf_pass": true,
+  "card": "AGY-C83-COUNTERCHECK",
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "independent_results": {
+    "active_tr2_m1": [
+      0,
+      55404,
+      43740
+    ],
+    "active_tr3_m1": [
+      0,
+      -839808,
+      308367
+    ],
+    "cond_Y1": [
+      [
+        11299499,
+        11299500
+      ],
+      [
+        4612826,
+        4612827
+      ],
+      [
+        5031022,
+        5031023
+      ]
+    ],
+    "cond_jet": [
+      2423250,
+      2423251
+    ],
+    "curved_24_sector_tr3_m1": [
+      [
+        0,
+        -839808,
+        839808
+      ],
+      [
+        0,
+        104976,
+        -104976
+      ]
+    ],
+    "j_multiplet_net_tr3_m1": [
+      -531441,
+      -531441,
+      1062882
+    ],
+    "nome_inv": [
+      [
+        230,
+        231
+      ],
+      [
+        53252,
+        53253
+      ],
+      [
+        12288743,
+        12288744
+      ]
+    ],
+    "o5_unhalved_deg": 13,
+    "p2_a4_orders": [
+      12,
+      12
+    ],
+    "p2_sizes": [
+      4,
+      4,
+      16,
+      64
+    ],
+    "q_k_core_coeffs": [
+      1,
+      0,
+      -6318,
+      34263,
+      3700404,
+      -30114990,
+      -167935356
+    ],
+    "r_k1_coeffs": [
+      1,
+      0,
+      -8748,
+      177147,
+      0,
+      0
+    ],
+    "r_k2_coeffs": [
+      1,
+      0,
+      -2916,
+      0,
+      2125764,
+      0
+    ],
+    "tensor_dims": [
+      [
+        72,
+        72,
+        72
+      ],
+      [
+        46,
+        49,
+        49
+      ]
+    ],
+    "tot216_tr3_m0_m1_m2": [
+      0,
+      -531441,
+      531441
+    ]
+  },
+  "rpf_gates": {
+    "RPF1_generic_involution_scaled_p2_p5_and_numerical_weil5": true,
+    "RPF2_direct_216_bundle_ranks_and_serialized_polynomials": true,
+    "RPF3_direct_216_cubic_minus_3pow12_j_multiplet_and_full_scrambling": true,
+    "RPF4_rqi_condition_brackets_and_cusp_nome_hierarchy": true,
+    "RPF5_zero_discrepancies_against_c83_out_json": true
+  }
+}
