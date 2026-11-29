@@ -1,0 +1,4 @@
+DECISIVE: N = 15: P_15 = U_S^2 is the parity j + k = 0: True; kernel of u on the parity-even observables [1, 4], quotient of order 4, of exponent 2: True; kernel on the two Weyl-chord traces [1]; Hecke count 40
+DECISIVE: Z[omega]/(15): tr Sym^2(A_4 B_4)^k = tr Sym^2(B_4 A_4)^k for k = 1, 2, 3: [True, True, True]; M_chord has 6 of 9 entries non-zero; F_2-rank of the sign vectors with theta 3 (group of order 8)
+DECISIVE: N = 105: 48 units; F_2-rank of ((u/3), (u/5), (u/7)) 3, of ((u/3), (u/5)(u/7)) 2
+RESULT: the faithful group is (Z/2)^2 on the parity-even moments and (Z/2)^3 with the reversal or at N = 105
