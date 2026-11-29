@@ -21,7 +21,11 @@ that two banking seats and main are not three writers of arc numbers, ledger row
      at the end (B6, B7), and the harvest row, which the tool writes itself from the queue's record;
   6. THE COMMIT, then the views regenerated (D16) and the commit amended with them;
   7. THE CHECKS on that commit: every gate (D17) and the full suite with `-rfE` (D18), compared with
-     queue/KNOWN_FAILURES.json (T10). A failure or a red gate the list does not hold refuses the landing.
+     queue/KNOWN_FAILURES.json (T10). A failure or a red gate the list does not hold refuses the landing;
+  8. [ADDED 2026-11-28, main's M87 C] MAIN AS IT STANDS: if main moved while the checks ran, and none of the files it moved
+     is the landing's own (its arc's folder, its lock), the landing is written again on main as it stands with the same
+     numbers, its own files byte for byte as checked, and the gates (not the suite) rerun on it; it says so. A move of its
+     own files, or its numbers taken, refuses it.
 
 The tool never pushes. A landing that holds ends with the clone's path and the command that pushes it; one that is refused
 leaves its clone to be read, its commit unpushed. docs/CAMPAIGN_STATUS.md's LATEST line (B8) and the surfaces of Part I C
@@ -325,6 +329,64 @@ def suite_failures(clone, suite=SUITE):
     return sorted({BL.test_id(l) for l in lines if l.startswith(("FAILED ", "ERROR "))})
 
 
+# ADDED 2026-11-28 (main's M87 C): a landing no longer freezes main. The suite takes hours; main moves meanwhile. When the
+# checks hold, the landing looks at main again; if main moved, and none of the files it moved is one of the landing's own
+# (its arc's folder, its lock), the landing is written again on main as it stands, with the same numbers, its own files
+# compared byte for byte with those checked, and the gates (not the suite) are rerun on that commit. The log pair, the
+# harvest ledger and the views are written again there, as a landing writes them (entries at their places, the row after
+# the last row, the views regenerated), so main's own edits of them are kept, not merged by hand. A move of the
+# landing's own files, or numbers taken meanwhile, refuses it: land again.
+REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md")
+REBASES = 3
+
+
+def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures, rebases=REBASES):
+    """the report's lines: main has not moved; or the landing written again on main as it stands, the gates rerun"""
+    out = []
+    for _ in range(rebases + 1):
+        base = _git(clone, "rev-parse", "HEAD~1").strip()
+        _git(clone, "fetch", "-q", "origin", "main")
+        now = _git(clone, "rev-parse", "FETCH_HEAD").strip()
+        if now == base:
+            return out or ["main has not moved since the clone was made (%s)" % base[:9]]
+        if len(out) == rebases:
+            raise Refused("main moved %d times while this landing was checked, last to %s: land again" % (rebases + 1, now[:9]))
+        moved = sorted(p for p in _git(clone, "diff", "--name-only", base, now).split() if p)
+        own = [p for p in written if p not in REWRITTEN]
+        folder = own[0].rsplit("/", 1)[0] + "/" if own else None
+        clash = [p for p in moved if p in own or (folder and p.startswith(folder))]
+        if clash:
+            raise Refused("main moved, from %s to %s, file(s) of this landing's own: %s; land again" % (
+                base[:9], now[:9], ", ".join(clash[:5])))
+        checked = {p: _show(clone, "HEAD:%s" % p) for p in own}
+        _git(clone, "checkout", "-q", "--detach", now)
+        if numbers(clone) != (arc, row):
+            raise Refused("main as it stands (%s) takes arc B%d or harvest row %d; land again" % (now[:9], arc, row))
+        again = write_landing(clone, landing, meta, rec, arc, row, at)
+        differ = [p for p in own if (pathlib.Path(clone) / p).read_text(encoding="utf-8") != checked[p]]
+        if again != written or differ:
+            raise Refused("written again on %s, the landing's own files differ from those checked: %s" % (
+                now[:9], ", ".join(differ) or "its writes"))
+        _git(clone, "add", "--", *again)
+        _git(clone, "commit", "-q", "-m", "%s\n\nLanded by scripts/queue/land.py: arc B%d, harvest row %d, queue card %s."
+             % (_fill(meta["message"], {"ARC": "B%d" % arc, "ROW": str(row), "CARD": meta["card"]}), arc, row, meta["card"]))
+        regenerate(clone)
+        if _git(clone, "status", "--porcelain").strip():
+            _git(clone, "add", "-A")
+            _git(clone, "commit", "-q", "--amend", "--no-edit")
+        red = red_gates(clone)
+        new, _ = BL.compare(BL.load(clone), failures, red)
+        if new:
+            raise Refused("written again on main as it stands (%s), new against queue/KNOWN_FAILURES.json: %s" % (
+                now[:9], "; ".join(new)))
+        out.append("main moved from %s to %s while the landing was checked (%d file(s), none of the landing's own: %s); "
+                   "the landing is written again on main as it stands, %s, its log pair, harvest row and views made there; "
+                   "the gates rerun on it: %d red (%s); the suite was not rerun, since only files outside its writes moved"
+                   % (base[:9], now[:9], len(moved), ", ".join(moved[:6]) + (" ..." if len(moved) > 6 else ""),
+                      _git(clone, "rev-parse", "HEAD").strip()[:9], len(red), ", ".join(red) or "none"))
+    return out
+
+
 def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, lock=None):
     """one landing: (exit status, report lines, the clone's path or None)"""
     at = at or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
@@ -368,6 +430,7 @@ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, 
             report.append("on the known-failures list and passing now, to take off: %s" % g)
         if new:
             raise Refused("new against queue/KNOWN_FAILURES.json: %s" % "; ".join(new))
+        report += onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures)
         report.append("ready: nothing is pushed. To land it: git -C %s push origin HEAD:main" % clone)
         return 0, report, clone
     except Refused as e:

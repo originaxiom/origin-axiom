@@ -221,3 +221,58 @@ def test_by_hand(tmp_path, monkeypatch):
                               "--at", "2026-11-27", "--suite", SUITE, "--lock", str(tmp_path / "landing.lock")],
                        capture_output=True, text=True)
     assert r.returncode == 0 and "arc B13, harvest row 8" in r.stdout and "ready: nothing is pushed" in r.stdout, r.stdout
+
+
+def _suite_that_moves_main(o, files, then=SUITE):
+    """a suite that, while it runs, commits to main the given files (standing for main's own work meanwhile), then runs"""
+    code = ("import pathlib, shlex, subprocess, sys\n"
+            "o = pathlib.Path(%r)\n"
+            "for rel, text in %r.items():\n"
+            "    p = o / rel\n"
+            "    p.parent.mkdir(parents=True, exist_ok=True)\n"
+            "    p.write_text((p.read_text() if p.exists() and text.startswith('+') else '') + text.lstrip('+'))\n"
+            "subprocess.run(['git', 'add', '-A'], cwd=o, check=True)\n"
+            "subprocess.run(['git', 'commit', '-q', '-m', 'main moved meanwhile'], cwd=o, check=True)\n"
+            "r = subprocess.run(shlex.split(%r), capture_output=True, text=True)\n"
+            "print(r.stdout); sys.exit(r.returncode)\n") % (str(o), files, then)
+    return "python3 -c %s" % __import__("shlex").quote(code)
+
+
+def test_a_landing_is_written_again_on_main_as_it_stands_when_main_moved_elsewhere_m87(tmp_path, monkeypatch):
+    """main's M87 C: main moved while the suite ran, its own log entries and a file outside the landing's writes; the landing
+    is written again on main as it stands, with the same numbers, its own files byte for byte, the gates rerun and the
+    suite not, and says so"""
+    o = _origin(tmp_path, monkeypatch)
+    log = "+\n## 2026-11-28 — main's own work meanwhile\n\nit moved.\n"
+    suite = _suite_that_moves_main(o, {"docs/OTHER.md": "main's own page\n", "PROGRESS_LOG.md": log})
+    status, report, clone = _land(tmp_path, o, _landing(tmp_path), suite=suite)
+    assert status == 0, report
+    now = _g(o, "rev-parse", "main").strip()
+    assert _g(clone, "rev-parse", "HEAD~1").strip() == now                     # on main as it stands
+    line = [r for r in report if r.startswith("main moved from ")]
+    assert len(line) == 1 and "none of the landing's own: PROGRESS_LOG.md, docs/OTHER.md" in line[0]
+    assert "the gates rerun on it: 0 red" in line[0] and "the suite was not rerun" in line[0]
+    assert "the numbers taken at landing: arc B13, harvest row 8" in report
+    assert (clone / "docs" / "OTHER.md").read_text() == "main's own page\n"     # main's work kept
+    pl = (clone / "PROGRESS_LOG.md").read_text()
+    assert "main's own work meanwhile" in pl and pl.endswith("## 2026-11-27 — the count holds (B13)\n\n"
+                                                             "**What happened.** The count holds.\n")
+    assert (clone / "frontier" / "B13_the_count" / "FINDINGS.md").read_text().startswith("# B13: the count holds")
+    assert _g(clone, "rev-list", "--count", "%s..HEAD" % now).strip() == "1"
+
+
+def test_a_landing_is_refused_when_main_moved_its_own_files_or_took_its_numbers_or_reddens_a_gate_m87(tmp_path, monkeypatch):
+    cases = (({"frontier/B13_the_count/NOTE.md": "main's\n"}, "file(s) of this landing's own: frontier/B13_the_count/NOTE.md"),
+             ({"frontier/B13_other/FINDINGS.md": "another arc\n"}, "takes arc B13 or harvest row 8"),
+             ({"frontier/B0003_a/BAD": "x\n"}, "new against queue/KNOWN_FAILURES.json"))
+    for i, (files, words) in enumerate(cases):
+        (tmp_path / str(i)).mkdir()
+        o = _origin(tmp_path / str(i), monkeypatch)
+        status, report, _ = _land(tmp_path / str(i), o, _landing(tmp_path / str(i)), suite=_suite_that_moves_main(o, files))
+        assert status == 1 and any(r.startswith("REFUSED:") and words in r for r in report), (words, report)
+
+
+def test_a_landing_says_main_has_not_moved_when_it_has_not_m87(tmp_path, monkeypatch):
+    o = _origin(tmp_path, monkeypatch)
+    status, report, clone = _land(tmp_path, o, _landing(tmp_path))
+    assert status == 0 and any(r.startswith("main has not moved since the clone was made") for r in report), report

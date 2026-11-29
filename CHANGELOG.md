@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)
+
+- **`scripts/queue/land.py`:** when the checks hold, the landing looks at main again. If main moved while the suite ran
+  and none of the files it moved is the landing's own (its arc's folder, its lock), the landing is written again on main
+  as it stands, with the same numbers, its own files compared byte for byte with those checked. The gates (not the suite)
+  are rerun on that commit, and the landing says so. The log pair, the harvest ledger and the views are written there as
+  a landing writes them, so main's own edits of them are kept. A move of the landing's own files, its numbers taken, a new
+  red gate, or main moving four times refuses it: land again.
+- **Tests** in `tests/test_queue_land.py`: a suite that moves main while it runs; written again on main as it stands, and
+  refused for each of its own files, its numbers and a new red gate; each rule, taken out, fails a test.
+
 ## S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)
 
 - **`queue/SETTLEMENTS.json`** on main, empty: main's settlements of SPLIT cards, each by the card's id, branch and path,

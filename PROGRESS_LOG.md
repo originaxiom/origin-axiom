@@ -20953,3 +20953,11 @@ its own, naming the card, the outcome, who settles it and why; the next round re
 settle each disagreement is left to the author.
 
 0 of 19.
+
+## 2026-11-28 — Banking a result no longer holds up the main line (S306p)
+
+**What happened.** Banking a verified result runs the whole test suite, which takes hours, and anything main did in the
+meantime made the check stale. Now, if main moved only in places the banking does not touch, the banking is redone on
+top of main as it stands and only the quick checks run again; if main touched its own files, it stops and says so.
+
+0 of 19.
