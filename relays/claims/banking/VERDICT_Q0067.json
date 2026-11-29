@@ -1,0 +1,22 @@
+{
+ "card": "Q0067",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed in full. Its defined parts hold on this seat's own code. MH5: for k in [-60, 130], the leaves with no integer point (z solved exactly over |x|, |y| <= 200) that are locally solvable at every prime dividing 6 k (k - 4) and at 2, 3, 5, 7 are exactly -54, -47, -44, -38, -26, -19, -18, -14, -8, -4, 46, 56, 86, 124, 126. Solvability was decided by Hensel lifting (n >= 2e + 1) with none left undecided; other primes give a smooth surface with points, and the real place always has them. MH3: reading O_{3^k} x O_M as the orbit of (3, 3, 3) mod 27 M and 'unpaired' by the sector definitions of Q0001, banked by this seat, the unpaired charged degrees for M = 1, 2, 4, 8, 16, 5, 7, 11 are 0, 0, 0, 0, 0, 10, 8, 26 at two primes. MH1: the orbit sizes are 8 * 3^(2k - 4) for k = 3 to 6 and 4^(m - 1) from m = 3 to 9 in the 2-tower. The control leaves the prime 3 out of the local tests and 24 more leaves pass, exit 1. Scope: integer emptiness is a search to 200, not a proof here. Returned: MH2's 1-jet group of order 18 432 and its Delta-active count, MH4's 'two equal 2-adic halves' that the frustration bit separates, the set S_k, and the kernels' generation, stated through shift vectors and exponents the card does not define, cannot be rebuilt cold. What would make it decidable: each written on the card.",
+ "script": {
+  "path": "relays/claims/banking/q0067_own.py",
+  "sha256": "265fed4fccf77805",
+  "run_as": "python3 relays/claims/banking/q0067_own.py",
+  "control": "python3 relays/claims/banking/q0067_own.py --plant-skip3"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "378f5698f8ff1776"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

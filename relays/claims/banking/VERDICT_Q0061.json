@@ -1,0 +1,22 @@
+{
+ "card": "Q0061",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed. What its definitions fix holds on this seat's own code, exactly over Z[w] with w^2 = -1 - w: det A_3 = det B_3 = 1, so both lie in SL(2, Z[w]). Their traces are recorded (tr A_3 = -1 - w, tr B_3 = 1 - w), and the sign change of rho_2 flips tr A and tr A B_3 and keeps the commutator's trace, as a spin lift should. The control takes w^2 = 1 + w and det fails, exit 1. Returned: the peripheral traces (+2, -2) and (-2, -2) need peripheral words the card does not give. The cusp lattice 2 Z[w] and the dual-frequency ratio need the cusp's stabiliser. The zero-mode kernel, its 1e11 separation and the certified eigenvalues +2.069185484, -3.927871432, +4.431932322 rest on a Dirac operator whose discretisation and certification the card does not state, and the 140 Dirac-Laplace comparisons on a Laplace spectrum not given. What would make it decidable: the peripheral words, the operator and its discretisation, and the spectra compared, written on the card.",
+ "script": {
+  "path": "relays/claims/banking/q0061_own.py",
+  "sha256": "6719cc4a7db7681d",
+  "run_as": "python3 relays/claims/banking/q0061_own.py",
+  "control": "python3 relays/claims/banking/q0061_own.py --plant-w"
+ },
+ "decisive": {
+  "lines": 1,
+  "sha256": "74160010c7644683"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

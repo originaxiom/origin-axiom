@@ -1,0 +1,22 @@
+{
+ "card": "Q0065",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed. Its defined arithmetic holds on this seat's own code. M = L R = [[2, 1], [1, 1]] has order 60 mod 30. Of the 576 exact-order-30 points of (Z/30)^2, the least k < 60 with M^k fixing one is k = 12, and M^12 fixes 96 of them, the card's P96, in 8 orbits of 12 under <M>. The control uses R L^2 and gets order 6, exit 1. Returned: frame C's W(gamma) and Y_hat are not defined on the card. So the SL(2, Z) covariance to 1e-28, |<W(T), W(S)>| = 48, the projective image S_4 and ord W(M) = 3 cannot be rebuilt cold, nor can the Floquet readouts 0.98344 and 0.20276 along the geodesic over M_12. The cusps [1, 2, 2] have no definition. The identifications of P96 with ker(M^12 - I_2) and of W's image with B1984's S_4 carry no map (K6). What would make it decidable: frame C's W and Y_hat written on the card, or in a pinned premise that defines them.",
+ "script": {
+  "path": "relays/claims/banking/q0065_own.py",
+  "sha256": "286e982c7a2739dc",
+  "run_as": "python3 relays/claims/banking/q0065_own.py",
+  "control": "python3 relays/claims/banking/q0065_own.py --plant-rl"
+ },
+ "decisive": {
+  "lines": 1,
+  "sha256": "be27d0fbf6298555"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

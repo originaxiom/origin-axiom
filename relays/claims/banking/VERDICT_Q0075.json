@@ -1,0 +1,22 @@
+{
+ "card": "Q0075",
+ "card_commit": "3bf54db561a59328fd74cd8d8084626a25a0fd77",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's and built as for its verdict on Q0052, asserts each clause and finds each holds. G = <L, R, C> has order 216 at mod 27 (72 points) and 1 944 at mod 81 (648 points), and the stabiliser of (3, 3, 3) is <C>. On each native bundle B_j = Ind_<C>^G psi_j the six-move sum is Hermitian and commutes with C's induced action. At both levels and on all three bundles the doubled sector is q = 0, its eigenvalues halved before rounding as B2009's halving reads. The exceptional modes are exactly -3, 0, 3, all in the single sector q = j, and they and the doubled sector are the same at mod 27 and 81. At mod 81, on every bundle, the signed ninth-root cosines 1.5321, 0.3473 and -1.8794 lie in both charged sectors with multiplicities (4, 4) each. The control puts an outside phase exp(2 pi i / 9) on W+ and its conjugate on W-, and the exceptional modes leave the single sector, exit 1. Scope: the two levels run, double precision, spectra to four decimals, as the card's.",
+ "script": {
+  "path": "relays/claims/banking/q0075_own.py",
+  "sha256": "502f3a0444cfad57",
+  "run_as": "python3 relays/claims/banking/q0075_own.py",
+  "control": "python3 relays/claims/banking/q0075_own.py --plant-phase"
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "942c526d79ca6e8f"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

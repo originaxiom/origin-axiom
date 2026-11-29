@@ -1,0 +1,22 @@
+{
+ "card": "Q0057",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed. Its two parts that need nothing undefined hold on this seat's own code. U_PMNS = U_e^dagger U_T is invariant, in modulus to 1.4e-15 over 10 random inputs, under Y_e -> U_L Y_e U_R^dagger and M_nu -> U_L^* M_nu U_L^dagger; this seat built the Takagi factorisation itself, residual 3.9e-15. The arithmetic k = 4 - n_16 gives n_16 = 0 on F_4 and -2 on F_6. The control rotates M_nu by U_L instead of U_L^*, and the invariance fails by 0.8, exit 1. Returned: the Gramian diag(1.0702, 0.868397, 1.0614) rests on 'three odd-spin half-forms' and a Liouville weight the card does not give. The PMNS matrix itself rests on frame C's Yukawas and on imported lopsided exponents with M_R = I_3 + W_R_hat, neither defined here. m_h/v = 0.351972, 0.378968, 0.409661 rests on an imported 24-ODE MSSM and 11-ODE Split-SUSY pipeline and a racetrack, and on an identification of a Spin(10) boundary with the MSSM given without a map (K6); as filed it is conditional on those imports (K4). No measured value was read or compared. What would make it decidable: the half-forms, frame C's Yukawas and the RGE system written on the card, and the identification given as a map.",
+ "script": {
+  "path": "relays/claims/banking/q0057_own.py",
+  "sha256": "09c2260cc555f661",
+  "run_as": "python3 relays/claims/banking/q0057_own.py",
+  "control": "python3 relays/claims/banking/q0057_own.py --plant-mixed"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "1923e8e365bf6b2d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

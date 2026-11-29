@@ -1,0 +1,21 @@
+{
+ "card": "Q0063",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed: most of what it proves rests on objects it does not define. The integer part holds on this seat's own code. The 137 integer solutions of x^2 + y^2 + z^2 = xyz with every |coordinate| <= 400 have zero or two negative entries (35 and 102). |g v| = g |v| holds for L, R, L^-1 and R^-1 on all of them. Every mixed-sign solution descends to one of (3, -3, -3), (-3, 3, -3), (-3, -3, 3), 34 each, and R^-1 L cycles those three. The control uses the equation with -xyz and the sign classes change, exit 1. Returned: 'W_+' and 'W_pm' at (3, 3, 3) are not defined. This seat's reading, the six moves' Jacobians there, gives W_+ + W_- the spectrum 14, 5, 5, whose third has the card's C-basis diagonal 14/3, 5/3, 5/3 (B2000's 14 : 5) but under another name, and gives nothing equal to the card's eigenvalues 2, 6, 8. The self-energy Sigma behind lam_bif^2 = 1/8 is not defined. The quintic's real roots (-1.457, 0.152, 2.410) do not give the card's g_0/g_2 = 1.537985 without a map the card does not state. Nor does the card define the 2I two-body and three-body collision channels with their kappa labels, the X_omega shells and G_+-1, or the m004 spinor profile behind t_peak. What would make it decidable: each of these written on the card, operator by operator, with the numbers it is to reproduce.",
+ "script": {
+  "path": "relays/claims/banking/q0063_own.py",
+  "sha256": "72e6a8da0df251cc",
+  "run_as": "python3 relays/claims/banking/q0063_own.py",
+  "control": "python3 relays/claims/banking/q0063_own.py --plant-sign"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "957b4290999338bb"
+ },
+ "labels": [
+  "recomputed independently",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0059",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed for its main claim. Its defined counting holds on this seat's own code. The Kawamura parity diag(-1, -1, -1, +1, +1) on 10_H = 5 + 5bar keeps 4 components under +P_5 (the doublets) and 6 under -P_5 (the triplets). From E_8's own 240 roots, with a simple system by a generic functional and the highest root's marks 2, 2, 3, 3, 4, 4, 5, 6, the grading of the 248 by the mark-5 node's coefficient mod 5 has dimensions 48, 50, 50, 50, 50, with 40 grade-0 roots, A_4 x A_4. The control grades by the mark-3 node and gets 82, 54, 29, 29, 54, exit 1. Returned: the filtering of B1253's 40 Spin(10)-invariant 10_H x 16 x 16 trilinears to 16 SM Yukawa channels, with 0 of 24 triplet couplings kept, needs the basis of those 40 couplings, which the card does not give. The perpendicular multiplicity 10 for 5_H and 5bar_H was not separated here by representation, and the card itself calls the Frame C side open. What would make it decidable: the 40 couplings written out with their SU(5) content.",
+ "script": {
+  "path": "relays/claims/banking/q0059_own.py",
+  "sha256": "c7abc9db0e1ecb00",
+  "run_as": "python3 relays/claims/banking/q0059_own.py",
+  "control": "python3 relays/claims/banking/q0059_own.py --plant-mark"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "8d3fec2cbf817121"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0069",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, recomputes the card's decisive values and agrees. Exactly in SL(2, Z), with the card's matrix g_C = [[1, 1], [-1, 0]], the nine products of W_+ W_- equal those of W_- W_+ and those of 3 I + S_6 as multisets of integer matrices, and the inverses of W_+'s terms are W_-'s; so the identities hold in every unitary representation. On l^2(O) (x) Weil_{N,1} built from the card's definitions, the chiral excess dim H_1 - dim H_2 of C_joint equals |Fix(C)| (d_1 - d_2) on all three mod-27 sisters at N = 3, 5, 9, 15. It is 6, 6, 0 for (3, 3, 3), (3, 3, 12), (3, 3, 15) at N = 3 and 15 (and at 9), and 0 at 5. On O_27 and O_81 (x) Weil_3, W_6 = W_+ + W_- is Hermitian, [W_+, W_-] vanishes to 2.3e-15, no eigenvalue has modulus 6, and the largest squared modulus at mod 27 is 28. On O_243 (x) Weil_3 (dimension 17 496), the complement of the fibre-averaged functions has dimension 15 552, and there W_6's top is 5.67209, below mod 81's 5.91904. The control replaces rho(g_C) by rho(L R^-1) and [W_+, W_-] grows to 2.3, exit 1. Two notes. The card writes g_C = -R^-1 L = [[1, 1], [-1, 0]], but that matrix is R^-1 L itself; the explicit matrix, used here, is what the claims hold for. The 'C-free G_27 coset' controls are not computed on coset spaces; that their excess vanishes follows from the Lefschetz relation verified above when C fixes no point.",
+ "script": {
+  "path": "relays/claims/banking/q0069_own.py",
+  "sha256": "13ddb83d15e36ec1",
+  "run_as": "python3 relays/claims/banking/q0069_own.py",
+  "control": "python3 relays/claims/banking/q0069_own.py --plant-mismatch"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "5038439b66bdb8e4"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
