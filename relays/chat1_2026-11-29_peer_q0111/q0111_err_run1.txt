@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "relays/chat1_2026-11-29_peer_q0111/q0111_check.py", line 657, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "relays/chat1_2026-11-29_peer_q0111/q0111_check.py", line 644, in main
+    u3, u4, u5, _ = bundle_checks(towers, Kseq)
+                    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "relays/chat1_2026-11-29_peer_q0111/q0111_check.py", line 440, in bundle_checks
+    s2, c3, herm = checks_ops(ops, ph)
+                   ~~~~~~~~~~^^^^^^^^^
+  File "relays/chat1_2026-11-29_peer_q0111/q0111_check.py", line 222, in checks_ops
+    s2 = np.all(ts[ts] == p) and np.all((es + es[ts]) % 3 == 0)
+                ~~^^^^
+TypeError: tuple indices must be integers or slices, not tuple

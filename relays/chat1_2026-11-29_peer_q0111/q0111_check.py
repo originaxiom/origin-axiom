@@ -216,14 +216,14 @@ def phases(hix, H, j, m):
 
 
 def checks_ops(ops, ph):
-    (ts, es), (tc, ec) = (ops["s"], ph["s"]), (ops["C"], ph["C"])
+    (ts, es), (tc, ec) = (ops["s"][0], ph["s"]), (ops["C"][0], ph["C"])     # run 1 lacked the [0]: it crashed
     n = len(ts)
     p = np.arange(n)
     s2 = np.all(ts[ts] == p) and np.all((es + es[ts]) % 3 == 0)
     c3 = np.all(tc[tc[tc]] == p) and np.all((ec + ec[tc] + ec[tc[tc]]) % 3 == 0)
     herm = True
     for a, b in (("L", "Li"), ("R", "Ri"), ("X", "Xi")):
-        (ta, ea), (tb, eb) = (ops[a], ph[a]), (ops[b], ph[b])
+        (ta, ea), (tb, eb) = (ops[a][0], ph[a]), (ops[b][0], ph[b])
         herm = herm and np.all(tb[ta] == p) and np.all((eb[ta] + ea) % 3 == 0)
     return bool(s2), bool(c3), bool(herm)
 

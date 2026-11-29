@@ -1,0 +1,10 @@
+  mod 27: |O| = 72, |G| = 216, pair orbit 216, stabiliser order 3
+  mod 81: |O| = 648, |G| = 1944, pair orbit 1944, stabiliser order 3
+  mod 243: |O| = 5832, |G| = 52488, pair orbit 52488, stabiliser order 9
+DECISIVE: U1 |O| = [72, 648, 5832], |G_k| = [216, 1944, 52488], two-point action faithful [True, True, True], stabiliser orders [3, 3, 9], <C> at mod 27 and 81 [True, True]: True
+  K_p: a word of 76 basic maps; K_p(3,3,6) = (165, 84, 6), K_p^2(3,3,6) = (84, 165, 6)
+DECISIVE: U2 K_p exists, fixes omega True, K_p^2(3,3,6) = (84, 165, 6), K_p^3 = 1 True, C K_p = K_p C True, |<C, K_p>| = 9 (all fix omega True): True
+  (information) Q0116's word R^27 L^2 R^3 L^2 R^4 (right to left) gives K_p; it maps (3,3,6) to (165, 84, 6)
+  mod 27: X = C R True, X^-1 = C^-1 L True, moves = the C-conjugates of sigma C and C^-1 sigma True
+  mod 81: X = C R True, X^-1 = C^-1 L True, moves = the C-conjugates of sigma C and C^-1 sigma True
+  mod 243: X = C R True, X^-1 = C^-1 L True, moves = the C-conjugates of sigma C and C^-1 sigma True
