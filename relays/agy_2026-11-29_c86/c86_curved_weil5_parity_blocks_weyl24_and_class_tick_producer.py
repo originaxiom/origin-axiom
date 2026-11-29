@@ -28,6 +28,8 @@ import sys
 
 import flint
 import mpmath as mp
+import numpy as np
+import scipy.linalg as sla
 import sympy as sp
 
 
