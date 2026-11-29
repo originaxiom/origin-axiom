@@ -3,7 +3,7 @@
 their first homology by the cellular chain complex of the cover and Smith normal form, and their cusps. sympy and the standard library.
 
     python3 relays/claims/banking/code/sm2_Q0058_covers.py            # the checks
-    python3 relays/claims/banking/code/sm2_Q0058_covers.py --control  # the relator with one letter dropped: the homology must change
+    python3 relays/claims/banking/code/sm2_Q0058_covers.py --control  # the relator with one letter dropped: the D_5 quotient and the covers must disappear
 """
 import sys
 from sympy import Matrix, ZZ
