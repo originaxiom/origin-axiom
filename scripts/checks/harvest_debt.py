@@ -686,7 +686,10 @@ def card_receipts(cards_new, branch, places, srows):
     """(by the queue, by a row, unregistered): the seat's claim cards changed past its pin, split by what registers each:
     the queue's record for (branch, path), else a ledger row of the seat that names the card's file"""
     by_queue = sorted(p for p in cards_new if (branch, p) in places)
-    by_row = sorted(p for p in cards_new if p not in by_queue and any(pathlib.Path(p).name in r["text"] for r in srows))
+    # CHANGED 2026-11-29 (Review 90): the row names the card's file as a whole name, not inside a longer one. The line as it
+    # stood: ... any(pathlib.Path(p).name in r["text"] for r in srows)
+    named = lambda name, text: re.search(r"(?<![\w.-])%s(?![\w-])" % re.escape(name), text) is not None
+    by_row = sorted(p for p in cards_new if p not in by_queue and any(named(pathlib.Path(p).name, r["text"]) for r in srows))
     return by_queue, by_row, sorted(p for p in cards_new if p not in by_queue and p not in by_row)
 
 

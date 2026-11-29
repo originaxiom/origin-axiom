@@ -150,7 +150,12 @@ def peers_now(root, at, order, codes, banking, moved=None):
 
 
 def main(argv, root=ROOT, moved=None):
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    missing = [k for k in ['--at', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     at = arg("--at") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cards = queue_cards(root, arg("--queue-dir"))
     offers_path = pathlib.Path(root, "queue", "OFFERS.json")

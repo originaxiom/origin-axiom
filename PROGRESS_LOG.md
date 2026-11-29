@@ -21054,3 +21054,12 @@ main's went to the same one. Main's cards now rotate over the checking seats lik
 to another checking seat if the first has not answered yet; the first seat is told it need not.
 
 0 of 19.
+
+## 2026-11-29 — The rest of the ninetieth review's findings in the intake mended (S306p)
+
+**What happened.** The review's readers had listed a further set of small faults in the intake, the banking checks and
+the landing: values that passed by their type alone, names matched inside longer names, a command that crashed when a
+value was left off, and others. Each was first shown failing, then mended. Three items the summary named too briefly to
+locate are asked of main.
+
+0 of 19.

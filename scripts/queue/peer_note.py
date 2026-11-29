@@ -202,8 +202,11 @@ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=R
         out["reasons"].append("the note was never sighted by the runner")
     # CHANGED 2026-11-29 (main's M91): a card can be offered again, to another peer; the note is held to its last offer.
     # The lines as they stood read offered[0], the first offer.
-    elif seen["at"] < offered[-1]:
-        out["reasons"].append("the note was sighted (%s) before the card was offered (%s)" % (seen["at"], offered[-1]))
+    # CHANGED 2026-11-29 (Review 90): a note first sighted at the offer's own time stood on the branch when the offer was
+    # made, so it was written before it; refused. The test as it stood was <.
+    elif seen["at"] <= offered[-1]:
+        out["reasons"].append("the note was sighted (%s) before the card was offered, or at the time it was offered (%s)"
+                              % (seen["at"], offered[-1]))
     s = note["script"]
     p = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (note_commit, s["path"])], cwd=root, capture_output=True)
     if p.returncode != 0 or hashlib.sha256(p.stdout).hexdigest()[:16] != s["sha256"]:

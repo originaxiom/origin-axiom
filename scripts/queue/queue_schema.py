@@ -60,7 +60,10 @@ MOVES = {
     "SPLIT": ("VERIFIED", "RETURNED", "REFUSED", "WITHDRAWN"),
     "RETURNED_AT_INTAKE": (), "VERIFIED": (), "RETURNED": (), "REFUSED": (), "WITHDRAWN": (), "NOT_BANKED": (),
 }
-RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED")
+# CHANGED 2026-11-29 (Review 90): OFFERED, PEERED and AT_BANKING are the runner's moves too (the round makes the offer,
+# reads the peer's note and sends the card to banking); they were held to the runner only by the branch's ruleset. The
+# line as it stood: RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED")
+RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED", "OFFERED", "PEERED", "AT_BANKING")
 BANKING = ("AT_BANKING", "SPLIT", "VERIFIED", "RETURNED", "REFUSED")
 UNDECIDED_ALLOWED = ("FILED", "RETURNED_AT_INTAKE", "WITHDRAWN")
 MAIN_CODE = "fam1-v1-unset-01"        # main's seat code until the author's identity table exists (main's M57)

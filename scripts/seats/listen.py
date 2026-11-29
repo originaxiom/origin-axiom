@@ -289,7 +289,9 @@ def notices_for(notices, cards, code, banking, branches):
     mine = set()
     for cid, rec in cards.items():
         hist = rec.get("history") or []
-        if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and code in str(h.get("note") or "") for h in hist) \
+        # CHANGED 2026-11-29 (Review 90): an offer is the seat's when its note names the seat's whole code after "offered
+        # to"; the line as it stood matched any note holding the code as a substring
+        if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and _offered_code(h.get("note")) == code for h in hist) \
                 or (roles and any(h.get("status") == "AT_BANKING" for h in hist)):
             mine.add(cid)
     out = {}

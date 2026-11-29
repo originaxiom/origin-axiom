@@ -1,5 +1,29 @@
 # Changelog
 
+## S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
+
+- Each planted first as a failing case in `tests/test_queue_review90_rest.py`, each red on main's code, then mended:
+  - **reader A:**
+    - a settlement cites the commit that added its entry;
+    - a heavy result's `control_exit: true` is refused;
+    - a card is registered by a row that names its file whole;
+    - a notice's offer is matched by the seat's whole code;
+    - the rounds walk their cards in queue order;
+    - OFFERED, PEERED and AT_BANKING are the runner's moves in the schema;
+  - **reader B:**
+    - a landing is refused when main as it stands does not descend from its base;
+    - its own files are compared as bytes;
+    - a record with no history is refused, not a crash;
+    - a peer note sighted at the offer's own time is refused;
+    - a seal's round of type bool is refused;
+    - the plants' measure reads a file by the card's whole id;
+    - a nonce two rounds share is refused;
+    - an unhashable known-failure id is reported, not a crash;
+    - two banking seats on one branch bank nothing;
+    - a banking check is kept only for the same mode of run;
+    - a flag given last, with no value, is refused, not a crash.
+- **The fixtures** that offered by hand as main, or moved a card to PEERED as the peer, now move it as the runner does.
+
 ## S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)
 
 - **`scripts/queue/intake.py`:** an OFFERED card that `queue/OFFERS.json` now offers to another peer is offered again,

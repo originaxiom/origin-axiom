@@ -99,8 +99,8 @@ def seats(path=SEATS_FILE):
         if isinstance(s, dict) and isinstance(s.get("code"), str) and not QS.code_problems(s["code"]) \
                 and isinstance(s.get("branch"), str) and s["branch"]:
             out[v] = {"code": s["code"], "branch": s["branch"]}
-    if len(out) == 2 and out["V1"]["code"] == out["V2"]["code"]:
-        return {}
+    if len(out) == 2 and (out["V1"]["code"] == out["V2"]["code"] or out["V1"]["branch"] == out["V2"]["branch"]):
+        return {}                                   # Review 90: two seats on one branch are one seat's files
     return out if len(out) == 2 else {}
 
 
@@ -165,7 +165,9 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
     found = {k: _at(root, ref, path) for k, path in p.items()}
     if not found["verdict"][0]:
         return dict(out, reasons=["no verdict opened yet"])
-    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at]
+    # CHANGED 2026-11-29 (Review 90): the run's mode is part of the key, so a check made with the static guard is not kept
+    # for a round in the sandbox. The line as it stood had no mode.
+    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at, "static" if allow_static else "sandbox"]
     if isinstance(cached, dict) and cached.get("key") == key:
         return cached
     out["key"] = key

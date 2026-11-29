@@ -192,6 +192,21 @@ def settle_problems(rec, cid, s):
     return bad
 
 
+def _entry_commit(root, rel, cid, entry):
+    """(Review 90) the commit that added this card's settlement as it stands: the oldest commit of the file, along its
+    history, whose settlement for the card is this one; the file's last commit if none is found"""
+    r = subprocess.run(["git", "log", "--reverse", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
+    for c in r.stdout.split():
+        s = subprocess.run(["git", "show", "%s:%s" % (c, rel)], cwd=root, capture_output=True, text=True)
+        try:
+            ss = [e for e in json.loads(s.stdout).get("settlements", []) if isinstance(e, dict) and e.get("card") == cid]
+        except (ValueError, AttributeError):
+            continue
+        if ss and ss[-1] == entry:
+            return c
+    return _file_commit(root, rel)
+
+
 def _file_commit(root, rel):
     r = subprocess.run(["git", "log", "-1", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
     return r.stdout.strip() or "(no commit)"
@@ -322,7 +337,7 @@ def heavy_problems(rec, got, card_text):
         bad.append("its decisive lines %s are not the card's %s lines with hash %s" % (got["decisive"], d.group(1), d.group(2)))
     if got["status"] != "REPRODUCED" or got["reasons"]:
         bad.append("the author's rerun did not reproduce it: %s" % ("; ".join(got["reasons"]) or got["status"]))
-    if got["control_exit"] != 1:
+    if type(got["control_exit"]) is not int or got["control_exit"] != 1:   # Review 90: true is not 1
         bad.append("its failing control exited %r, not 1" % got["control_exit"])
     return bad
 
@@ -430,7 +445,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     entries = entries + new_lines
     done = 0
     refiled = {old for r in cards.values() for old in r["refiles"]}
-    for cid in sorted(cards):
+    for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
         rec = cards[cid]
         if rec["status"] != "FILED":
             continue
@@ -559,7 +574,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
               "sighted; its %d hours start again" % (peer["code"], peer["branch"], named[0], named[1], PEER_HOURS), at)
         report.append("%s OFFERED again, to %s on %s (from %s)" % (cid, peer["code"], peer["branch"], named[0]))
     # T8: a card OFFERED to a peer moves to PEERED when the peer's note, on the peer's own branch, holds the runner's check
-    for cid in sorted(cards):
+    for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
         rec = cards[cid]
         if rec["status"] != "OFFERED":
             continue
@@ -699,7 +714,9 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         if why:
             report.append("%s: its settlement in %s is refused: %s" % (cid, SETTLEMENTS_REL, "; ".join(why)))
             continue
-        commit = _file_commit(record_root, SETTLEMENTS_REL)
+        # CHANGED 2026-11-29 (Review 90): the commit that added the entry, not the file's last. The line as it stood:
+        #     commit = _file_commit(record_root, SETTLEMENTS_REL)
+        commit = _entry_commit(record_root, SETTLEMENTS_REL, cid, s)
         rec["history"].append({"at": at, "status": s["outcome"], "by": s["by"],
                                "note": ("settled in %s at %s: %s" % (SETTLEMENTS_REL, commit, s["why"]))[:2000]})
         rec["status"] = s["outcome"]
@@ -787,7 +804,12 @@ def manifest_problems(qdir):
 
 
 def main(argv):
-    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv else d
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else d
+    missing = [k for k in ['--at', '--check-manifest', '--limit', '--max-cards', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     if "--check-manifest" in argv:
         bad = manifest_problems(arg("--check-manifest"))
         for b in bad:

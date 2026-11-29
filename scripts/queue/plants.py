@@ -118,6 +118,21 @@ def ledger_problems(d, n=None):
     return bad
 
 
+def names_card(path, cid):
+    """(Review 90) the file names the card by its whole id: Q0001 in VERDICT_Q0001.json, not in VERDICT_Q00010.json"""
+    return re.search(r"(?<![A-Za-z0-9])%s(?!\d)" % re.escape(cid), path or "") is not None
+
+
+def nonce_problems(nonces):
+    """(Review 90) {round: nonce} of the opened ledgers: a nonce two rounds share is refused (each round's is fresh)"""
+    seen, bad = {}, []
+    for n, x in sorted(nonces.items()):
+        if x in seen:
+            bad.append("rounds %d and %d share a nonce; each round's is fresh" % (seen[x], n))
+        seen.setdefault(x, n)
+    return bad
+
+
 def read_seals(text):
     """([{round, sha256}], problems)"""
     out, bad = [], []
@@ -131,7 +146,7 @@ def read_seals(text):
                 or not HEX64.fullmatch(s["sha256"]):
             bad.append("seal line %d holds exactly round and sha256 (64 hex digits)" % i)
             continue
-        if s["round"] != len(out) + 1:
+        if type(s["round"]) is not int or s["round"] != len(out) + 1:      # Review 90: true is not round 1
             bad.append("seal line %d is for round %s; the rounds go 1, 2, 3, ... in order" % (i, s["round"]))
         out.append(s)
     return out, bad
@@ -185,6 +200,7 @@ def problems(root=ROOT):
                 bad.append("round %d is sealed and round %d's ledger was not opened by then" % (n, n - 1))
     # every opened ledger: its form, its seal, its hash, opened after its seal and never changed
     d = root / LEDGERS
+    nonces = {}
     for led in sorted(d.iterdir()) if d.is_dir() else []:
         m = LEDGER_NAME.fullmatch(led.name)
         rel = "%s/%s" % (LEDGERS, led.name)
@@ -194,7 +210,10 @@ def problems(root=ROOT):
         n = int(m.group(1))
         raw = led.read_bytes()
         try:
-            bad += ["%s: %s" % (rel, p) for p in ledger_problems(json.loads(raw.decode("utf-8")), n)]
+            parsed = json.loads(raw.decode("utf-8"))
+            bad += ["%s: %s" % (rel, p) for p in ledger_problems(parsed, n)]
+            if isinstance(parsed, dict) and isinstance(parsed.get("nonce"), str):
+                nonces[n] = parsed["nonce"]
         except ValueError:
             bad.append("%s is not JSON" % rel)
         if n not in by_round:
@@ -217,6 +236,7 @@ def problems(root=ROOT):
                     break
             if first is not None and raw != first:
                 bad.append("%s in the working tree is not the ledger as opened" % rel)
+    bad += nonce_problems(nonces)                        # Review 90: each round's nonce is fresh
     return bad
 
 
@@ -276,7 +296,9 @@ def measure(qdir, root=ROOT):
                 continue
             cf = qdir / "checks" / ("%s.json" % rec["id"])
             check = json.loads(cf.read_text(encoding="utf-8")) if cf.is_file() else {}
-            seen = sorted(e["at"] for e in entries if e.get("what") in SEAT_CONTENT and rec["id"] in e.get("path", ""))
+            # CHANGED 2026-11-29 (Review 90): the card's whole id; Q0001 is inside Q00010. The test as it stood:
+            #     the card's id taken as any part of the path
+            seen = sorted(e["at"] for e in entries if e.get("what") in SEAT_CONTENT and names_card(e.get("path", ""), rec["id"]))
             if seen and sealed_at.get(d["round"]) and seen[0] < sealed_at[d["round"]]:
                 late.append(row)
                 row["note"] = "sealed late: a seat's content was sighted at %s, before the seal at %s" % (
@@ -311,7 +333,12 @@ def measure(qdir, root=ROOT):
 
 
 def main(argv):
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    missing = [k for k in ['--measure', '--seal'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     if "--check" in argv:
         bad = problems()
         print("\n".join(bad) or "ok")

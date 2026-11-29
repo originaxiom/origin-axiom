@@ -38,7 +38,8 @@ TWIN = {
     "history": [
         {"at": "2026-11-26T10:00:00Z", "status": "FILED", "by": "runner", "note": "found on its branch"},
         {"at": "2026-11-26T10:20:00Z", "status": "REPRODUCED", "by": "runner", "note": "its decisive lines' hash"},
-        {"at": "2026-11-26T10:21:00Z", "status": "OFFERED", "by": "main", "note": "offered by hand (the trial)"},
+        # CHANGED 2026-11-29 (Review 90): OFFERED is the runner's move in the schema; the twin was offered "by hand" by main
+        {"at": "2026-11-26T10:21:00Z", "status": "OFFERED", "by": "runner", "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json)"},
         {"at": "2026-11-29T10:21:00Z", "status": "AT_BANKING", "by": "runner", "note": "no peer check"},
     ],
 }
@@ -165,27 +166,30 @@ def _moved(*moves, seat="fam2-v5.5-high-01", deciding=True):
 
 
 def test_who_may_move_a_card_t1b():
-    """main's M56: a peer's note sends nothing back; WITHDRAWN is the card's own seat's alone; the banking outcomes are the
+    """[CHANGED 2026-11-29 (Review 90): OFFERED is the runner's move in the schema now, so the moves below offer as the
+    runner, and the peer stage is the runner's move too; they offered as main or the author, and the peer moved it.] main's M56: a peer's note sends nothing back; WITHDRAWN is the card's own seat's alone; the banking outcomes are the
     runner's; a split is main's on a seat's card and the auditor's or the author's on main's own; after FILED the card's
     own seat makes no other move; deciding is set past FILED, and true for banking"""
     own, main = "fam2-v5.5-high-01", QS.MAIN_CODE
-    assert _moved(("OFFERED", "main"), ("PEERED", "fam3-v1-max-01"), ("AT_BANKING", "runner"), ("VERIFIED", "runner")) == []
+    assert _moved(("OFFERED", "runner"), ("PEERED", "runner"), ("AT_BANKING", "runner"), ("VERIFIED", "runner")) == []
     assert any("PEERED to RETURNED is not a move" in b for b in
-               _moved(("OFFERED", "main"), ("PEERED", "fam3-v1-max-01"), ("RETURNED", "runner")))
-    assert _moved(("OFFERED", "main"), ("WITHDRAWN", own)) == []
+               _moved(("OFFERED", "runner"), ("PEERED", "runner"), ("RETURNED", "runner")))
+    assert _moved(("OFFERED", "runner"), ("WITHDRAWN", own)) == []
     assert any("WITHDRAWN is made by the card's own seat alone" in b for b in _moved(("WITHDRAWN", "main")))
-    assert any("WITHDRAWN to OFFERED is not a move" in b for b in _moved(("WITHDRAWN", own), ("OFFERED", "main")))
-    assert any("the card's own seat makes no move but WITHDRAWN" in b for b in _moved(("OFFERED", own)))
-    assert any("the banking outcome VERIFIED is the runner's" in b for b in _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("VERIFIED", "main")))
-    assert _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main")) == []
+    assert any("WITHDRAWN to OFFERED is not a move" in b for b in _moved(("WITHDRAWN", own), ("OFFERED", "runner")))
+    # Review 90: an OFFERED by the card's own seat is refused as the runner's move, before the own-seat rule is read
+    assert any("the card's own seat makes no move but WITHDRAWN" in b or "OFFERED is the runner's move" in b
+               for b in _moved(("OFFERED", own)))
+    assert any("the banking outcome VERIFIED is the runner's" in b for b in _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("VERIFIED", "main")))
+    assert _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main")) == []
     assert any("settled by main, not 'author'" in b for b in
-               _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "author")))
-    assert _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("REFUSED", "auditor"), seat=main) == []
+               _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "author")))
+    assert _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("REFUSED", "auditor"), seat=main) == []
     assert any("a split on main's own card is settled by auditor or author" in b for b in
-               _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main"), seat=main))
-    assert any("deciding is null past FILED" in b for b in _moved(("OFFERED", "main"), deciding=None))
-    assert any("went to banking without deciding" in b for b in _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), deciding=False))
-    assert _moved(("OFFERED", "main"), deciding=False) == []
+               _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main"), seat=main))
+    assert any("deciding is null past FILED" in b for b in _moved(("OFFERED", "runner"), deciding=None))
+    assert any("went to banking without deciding" in b for b in _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), deciding=False))
+    assert _moved(("OFFERED", "runner"), deciding=False) == []
 
 
 
@@ -194,16 +198,17 @@ def test_review_88s_rules_on_the_queue_t7b():
     own, main = "fam2-v5.5-high-01", QS.MAIN_CODE
     # 10: no card skips the peer offer; a card that decides nothing ends at NOT_BANKED, by the runner
     assert any("REPRODUCED to AT_BANKING is not a move" in b for b in _moved(("AT_BANKING", "runner")))
-    assert _moved(("OFFERED", "author"), ("NOT_BANKED", "runner"), deciding=False) == []
-    assert _moved(("OFFERED", "author"), ("PEERED", "fam3-v1-max-01"), ("NOT_BANKED", "runner"), deciding=False) == []
+    assert _moved(("OFFERED", "runner"), ("NOT_BANKED", "runner"), deciding=False) == []
+    assert _moved(("OFFERED", "runner"), ("PEERED", "runner"), ("NOT_BANKED", "runner"), deciding=False) == []
     assert any("NOT_BANKED is the end of a card that decides nothing" in b
-               for b in _moved(("OFFERED", "author"), ("NOT_BANKED", "runner"), deciding=True))
-    assert any("NOT_BANKED is the runner's move" in b for b in _moved(("OFFERED", "author"), ("NOT_BANKED", "main"),
+               for b in _moved(("OFFERED", "runner"), ("NOT_BANKED", "runner"), deciding=True))
+    assert any("NOT_BANKED is the runner's move" in b for b in _moved(("OFFERED", "runner"), ("NOT_BANKED", "main"),
                                                                       deciding=False))
     # 9: "main" on main's own card is that card's own seat
-    assert any("makes no move but WITHDRAWN" in b for b in _moved(("OFFERED", "main"), seat=main))
-    assert _moved(("OFFERED", "author"), ("WITHDRAWN", "main"), seat=main) == []
-    assert _moved(("OFFERED", "main"), seat=own) == []
+    assert any("makes no move but WITHDRAWN" in b or "OFFERED is the runner's move, made by 'main'" in b
+               for b in _moved(("OFFERED", "main"), seat=main))           # Review 90: refused as the runner's move
+    assert _moved(("OFFERED", "runner"), ("WITHDRAWN", "main"), seat=main) == []
+    assert _moved(("OFFERED", "runner"), seat=own) == []
     # 20: deciding is true, false or null, never 0 or 1; a branch has no '..' and no leading '-'; a time is a real one
     for value in (0, 1):
         card = copy.deepcopy(TWIN)

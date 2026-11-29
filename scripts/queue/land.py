@@ -163,6 +163,8 @@ def card_problems(rec, cid, changelog):
     bad = []
     if rec.get("status") != "VERIFIED":
         bad.append("the card is %s, not VERIFIED: only two banking ACCEPTs bank a card" % rec.get("status"))
+    elif not isinstance(rec.get("history"), list) or not rec["history"]:       # Review 90: no history is refused
+        bad.append("the card's record has no history")
     else:
         last = rec["history"][-1]
         if last.get("status") != "VERIFIED" or last.get("by") != "runner" or "ACCEPT and ACCEPT" not in last.get("note", ""):
@@ -374,6 +376,9 @@ def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, fai
             return out or ["main has not moved since the clone was made (%s)" % base[:9]]
         if len(out) == rebases:
             raise Refused("main moved %d times while this landing was checked, last to %s: land again" % (rebases + 1, now[:9]))
+        # ADDED 2026-11-29 (Review 90): main as it stands descends from the landing's base, or the landing is refused
+        if subprocess.run(["git", "merge-base", "--is-ancestor", base, now], cwd=clone).returncode != 0:
+            raise Refused("main as it stands (%s) does not descend from the landing's base %s: land again" % (now[:9], base[:9]))
         moved = sorted(p for p in _git(clone, "diff", "--name-only", base, now).split() if p)
         own = [p for p in written if p not in REWRITTEN]
         # CHANGED 2026-11-29 (Review 90, M88): the landing's own folder is the arc's, frontier/B<n>_<slug>/; it was taken
@@ -384,12 +389,13 @@ def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, fai
         if clash:
             raise Refused("main moved, from %s to %s, file(s) of this landing's own: %s; land again" % (
                 base[:9], now[:9], ", ".join(clash[:5])))
-        checked = {p: _show(clone, "HEAD:%s" % p) for p in own}
+        # CHANGED 2026-11-29 (Review 90): byte for byte, as bytes. The line as it stood read each through `_show`, as text
+        checked = {p: subprocess.run(["git", "show", "HEAD:%s" % p], cwd=clone, capture_output=True).stdout for p in own}
         _git(clone, "checkout", "-q", "--detach", now)
         if numbers(clone) != (arc, row):
             raise Refused("main as it stands (%s) takes arc B%d or harvest row %d; land again" % (now[:9], arc, row))
         again = write_landing(clone, landing, meta, rec, arc, row, at)
-        differ = [p for p in own if (pathlib.Path(clone) / p).read_text(encoding="utf-8") != checked[p]]
+        differ = [p for p in own if (pathlib.Path(clone) / p).read_bytes() != checked[p]]
         if again != written or differ:
             raise Refused("written again on %s, the landing's own files differ from those checked: %s" % (
                 now[:9], ", ".join(differ) or "its writes"))
@@ -472,7 +478,12 @@ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, 
 
 
 def main(argv):
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    missing = [k for k in ['--at', '--landing', '--lock', '--queue-dir', '--source', '--suite', '--work'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     if not arg("--landing"):
         print(__doc__)
         return 1

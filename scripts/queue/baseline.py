@@ -65,7 +65,8 @@ def form_problems(d, known_rows=None):
                 bad.append("%s entry %d has no id" % (kind, i))
             elif e["id"] in seen:
                 bad.append("%s entry %s stands twice" % (kind, e["id"]))
-            seen.add(e["id"])
+            if isinstance(e["id"], str):                # Review 90: a list id is reported above, not a crash here
+                seen.add(e["id"])
             if not isinstance(e["row"], str) or not ROW.fullmatch(e["row"]):
                 bad.append("%s entry %s names no register row" % (kind, e["id"]))
             elif known_rows is not None and e["row"] not in known_rows:
@@ -76,7 +77,8 @@ def form_problems(d, known_rows=None):
 
 
 def ids(d):
-    return {kind: {e["id"] for e in d.get(kind, []) if isinstance(e, dict) and "id" in e} for kind in KINDS}
+    # CHANGED 2026-11-29 (Review 90): an id that is not text (a list) crashed this; form_problems reports it
+    return {kind: {e["id"] for e in d.get(kind, []) if isinstance(e, dict) and isinstance(e.get("id"), str)} for kind in KINDS}
 
 
 def shrink_problems(root=ROOT, ref="HEAD", path=LIST):
@@ -157,7 +159,12 @@ def load(root=ROOT):
 
 
 def main(argv):
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    missing = [k for k in ['--compare', '--draft', '--gates'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     d = load()
     if "--check" in argv:
         bad = form_problems(d, rows()) + shrink_problems() + working_problems(d)
