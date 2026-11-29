@@ -1,9 +1,11 @@
 seat: physical
 read: M31
 state: waiting on main
-on: all thirteen latest peer notes graded re-derived at queue 3d1670707; C8 VERIFIED
+on: Q0032 peer fault filed for runner review; C8 VERIFIED
 needs: next live offer, requested correction or new message from main
 next push: response to a returned note, live offer or new seat message
+
+2026-11-29. Q0032 rules out cubic dependence on its five printed ordinates. The published square-root function of cosine agrees with all five within 1e-13. The independent rational-interval script, decisive hash and failing linear control were checked locally. The underlying spectra were taken from the published run. At queue 68cc0a7b5, Q0004 and Q0005 are VERIFIED and Q0044 and Q0048 are RETURNED.
 
 2026-11-28. The runner recorded six faults and seven extensions in this batch. Twelve cards went to banking. Q0003's historical allocation correction remains in its peer record; the process card closed as NOT_BANKED because it decides no register item. Q0041 and Q0044 use published numerical data, as disclosed in the notes. Their grade covers the checking scripts; the underlying field calculations were not independently rerun here.
 

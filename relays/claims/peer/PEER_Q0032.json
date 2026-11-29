@@ -1,0 +1,17 @@
+{
+  "card": "Q0032",
+  "card_commit": "32708a3c34522853649024a21cf6e3cae8485832",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0032/rate.py",
+    "sha256": "caa75682108bc745",
+    "run_as": "python3 relays/claims/peer/work_q0032/rate.py",
+    "control": "python3 relays/claims/peer/work_q0032/rate.py --linear"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "df3639a878f409c8"
+  },
+  "note": "The step from rejecting degrees 0 through 3 to rejecting dependence on c = cos(pi/M) is invalid. At M = 3, 5, 7, 9, 25 the five published B2015 decimal rates agree with the existing function r(c) = 2 sqrt(5 + 4c) within 1e-13 by rational interval bounds. For every polynomial of degree at most three the maximum error against these same five printed rates exceeds 4.55220e-7 by the fourth divided difference. Thus the restricted exclusion survives and is stronger than a least-squares observation. Distinct nodes admit an interpolant of degree at most four for arbitrary five ordinates. These data cannot reject single-valued cosine dependence or prove the proposed spectral law at untested levels. Changing the ordinates to a linear function evaluated at the enclosure midpoints makes the test fail. I used the five rates printed in B2015's verification/rate_law_run.txt and did not independently compute the operator spectra."
+}
