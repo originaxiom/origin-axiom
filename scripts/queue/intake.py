@@ -25,8 +25,10 @@ One round, in this order, for every claim card the queue's branch has not finish
      reported and the card stays OFFERED. The offer is main's, in queue/OFFERS.json on main (main's M79): a REPRODUCED
      card whose offer holds moves to OFFERED, by the runner, its note naming the peer's code and branch; an offer to the
      card's own seat or its own family is refused and reported; a card with no offer stays REPRODUCED, and the report
-     says so. Only the offered peer's note is taken; another seat's is refused;
-  7. the end of the peer stage (T9): after the peer's note, or 72 hours after the offer with no note that holds, a card
+     says so. Only the offered peer's note is taken; another seat's is refused. [CHANGED 2026-11-29 (Review 90; M87 A,
+     M91): a REPRODUCED card the file does not offer, the round offers it itself by the offers tool's rule; and a card the
+     file offers to another peer, whose peer has sighted no note, is offered again (a re-offer), its time starting again];
+  7. the end of the peer stage (T9): after the peer's note, or 72 hours after the last offer with no note that holds, a card
      that decides something goes to AT_BANKING, and a card that decides nothing ends at NOT_BANKED;
   8. banking (T9): the cards AT_BANKING, in queue order (M64 item 13), are checked against the two banking seats'
      sealed verdicts (scripts/queue/banking.py); two verdicts that hold decide the card, as banking.outcome has it.
@@ -160,6 +162,9 @@ def read_settlements(path=SETTLEMENTS):
             bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
             continue
         problems = []
+        if not isinstance(s["card"], str) or not QS.ID.fullmatch(s["card"]):       # Review 90: a list crashed the check
+            bad.append("settlement %d: its card %r is not a card's id" % (i, s["card"]))
+            continue
         if s["outcome"] not in [m for m in QS.MOVES["SPLIT"] if m != "WITHDRAWN"]:
             problems.append("its outcome %r is not one a split may take" % (s["outcome"],))
         if s["by"] not in ("main", "author", "auditor"):
@@ -702,6 +707,9 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     # main's M87 B: a split is settled by main's file on main, the round making the move
     settled, bad = read_settlements(settlements_file or SETTLEMENTS)
     report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]
+    # ADDED 2026-11-29 (Review 90): a settlement for a card the queue does not hold is said, not passed over
+    report += ["%s: it settles %s, and the queue holds no card %s" % (SETTLEMENTS_REL, c, c) for c in sorted(settled)
+               if c not in cards]
     for cid in queue_order(cards):
         rec = cards[cid]
         if rec["status"] != "SPLIT":

@@ -51,6 +51,9 @@ DISCIPLINE ON WHO MAY MARK WHAT
 A seat may seed its own relays as OPEN. **A seat may not mark its own relay BANKED** —
 that is marking your own homework. BANKED is the receiving seat's judgement and its row
 must name the arc that carries the finding, so the claim is checkable by grep.
+[CHANGED 2026-11-29 (Review 90, reader A): who marked a row is not checked by this gate, since a
+row records no marker; the rule stands as practice, and what the gate checks is that a BANKED row
+names an arc. The paragraph as it stood read as if the gate held the rule.]
 """
 from __future__ import annotations
 

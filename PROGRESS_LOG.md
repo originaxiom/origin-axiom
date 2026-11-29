@@ -21063,3 +21063,12 @@ value was left off, and others. Each was first shown failing, then mended. Three
 locate are asked of main.
 
 0 of 19.
+
+## 2026-11-29 — The last of the ninetieth review's findings mended (S306p)
+
+**What happened.** Main sent the readers' own words for the three items the summary had named too briefly: patterns that
+let through characters they should not, three descriptions in the code that no longer matched what it does, and rules no
+test held. Each pattern was shown failing and mended, each description made true, and each rule given a test that fails
+when the rule is taken out.
+
+0 of 19.

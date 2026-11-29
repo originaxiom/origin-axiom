@@ -16,8 +16,10 @@ queue's own branch; the landing tool and the gate `queue-schema` read them. A fi
     refiles     the ids of earlier cards this one refiles (a refiled card keeps its history)
     history     the moves, oldest first, each {at, status, by, note}; append-only
 
-THE MOVES. A card moves only along MOVES. The intake's moves (to FILED, REPRODUCED, RETURNED AT INTAKE) are made by
-the runner alone. A card that is returned is not moved back: the seat refiles it, as a new card that names the old one
+THE MOVES. A card moves only along MOVES. [CHANGED 2026-11-29 (Review 90, reader A): the moves the runner alone makes
+are RUNNER_ONLY's: FILED, REPRODUCED, RETURNED_AT_INTAKE, NOT_BANKED, OFFERED, PEERED and AT_BANKING; the banking outcomes
+are the runner's too, from the sealed verdicts; a split is settled by main or, on main's own card, by the author or the
+auditor; WITHDRAWN is the card's own seat's. The sentence as it stood named the first three alone.] A card that is returned is not moved back: the seat refiles it, as a new card that names the old one
 in `refiles`. A refile is a new id so that the old card's history is never rewritten.
 
 THE SEAT CODE (draft § 8). `fam<n>-v<n>[.<n>]-<effort>-<nn>`: a family's number, a version, the effort the author
@@ -71,10 +73,12 @@ FIELDS = ("id", "seat_code", "branch", "commit", "card_path", "title", "status",
           "history")
 ENTRY_FIELDS = ("at", "status", "by", "note")
 
-ID = re.compile(r"Q\d{4,}")
-SEAT_CODE = re.compile(r"fam\d{1,2}-v\d{1,2}(?:\.\d{1,2})?-(?:low|medium|high|xhigh|max|unset)-\d{2,3}")
+# CHANGED 2026-11-29 (Review 90, reader A; main's M92): ASCII digits only. In a str pattern \d matches any Unicode digit,
+# so an id of Arabic-Indic digits passed ID, SEAT_CODE and AT. The patterns as they stood used \d.
+ID = re.compile(r"Q[0-9]{4,}")
+SEAT_CODE = re.compile(r"fam[0-9]{1,2}-v[0-9]{1,2}(?:\.[0-9]{1,2})?-(?:low|medium|high|xhigh|max|unset)-[0-9]{2,3}")
 BY_OTHER = ("runner", "main", "author", "auditor")
-AT = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ")
+AT = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z")
 
 
 def at_ok(value):
@@ -89,9 +93,10 @@ def at_ok(value):
 
 
 def branch_ok(value):
-    """a branch's name as discovery records it: no '..' part, no leading '-' or '/', no empty part (A23)"""
+    """a branch's name as discovery records it: no '..' anywhere (as git refuses it), no leading '-' or '/', no empty
+    part (A23). CHANGED 2026-11-29 (Review 90, reader A): '..' was refused only as a whole part, and `a..b` passed"""
     return isinstance(value, str) and bool(BRANCH.fullmatch(value)) and not value.startswith(("-", "/")) \
-        and all(part not in ("", ".", "..") for part in value.split("/"))
+        and ".." not in value and all(part not in ("", ".") for part in value.split("/"))
 COMMIT = re.compile(r"[0-9a-f]{40}")
 BRANCH = re.compile(r"[A-Za-z0-9._/-]+")
 CARD_PATH = re.compile(r"relays/claims/CLAIM_[A-Za-z0-9._-]+\.md")
@@ -134,7 +139,9 @@ def card_problems(card, name=None, vendor_re=None):
         bad.append("commit %r is not a full 40-hex commit" % (card["commit"],))
     if not isinstance(card["card_path"], str) or not CARD_PATH.fullmatch(card["card_path"]):
         bad.append("card_path %r is not a claim card under relays/claims/" % (card["card_path"],))
-    if not isinstance(card["title"], str) or not card["title"].strip() or "\n" in card["title"] or len(card["title"]) > 240:
+    # CHANGED 2026-11-29 (Review 90, reader A): a carriage return breaks the line too; the test refused "\n" alone
+    if not isinstance(card["title"], str) or not card["title"].strip() or re.search(r"[\r\n]", card["title"]) \
+            or len(card["title"]) > 240:
         bad.append("title is not one line of 1 to 240 characters")
     if card["status"] not in STATUSES:
         bad.append("status %r is not one of the queue's statuses" % (card["status"],))

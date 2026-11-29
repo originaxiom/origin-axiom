@@ -1,5 +1,25 @@
 # Changelog
 
+## S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)
+
+- **The looser patterns,** each planted first as a failing case in `tests/test_queue_review90_words.py`:
+  - `queue_schema.py`'s `ID`, `SEAT_CODE` and `AT` take ASCII digits only;
+  - a branch with `..` anywhere is refused;
+  - a title with a carriage return is refused.
+- **The stale docstrings, made true:**
+  - the schema's names every move the runner alone makes;
+  - relay-debt's says that who marked a row is not checked by the gate;
+  - the intake's tells the offer by the rule, the re-offer and the last offer's clock.
+- **The settlements' other cases:** a card that is not an id is refused, not a crash; a settlement for a card the queue
+  does not hold is said.
+- **The rules no test guarded, now held, each failing when its rule is taken out:**
+  - `heavy_file`;
+  - the 72-hour peer rule and the NOT_BANKED path;
+  - a banking seat's notices, and the `own:` and `banked:` asks for RETURNED;
+  - a settlement twice reaching the round;
+  - a landing refused after main's fourth move;
+  - the byte-for-byte refusal.
+
 ## S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
 
 - Each planted first as a failing case in `tests/test_queue_review90_rest.py`, each red on main's code, then mended:
