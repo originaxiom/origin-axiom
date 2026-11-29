@@ -1,0 +1,1 @@
+48db9734aebeef3b6863a5b1ae9c113257289a01e8ad914c84363aee21c5f7bb  relays/a2_metaplectic_spin_tower_referee/referee_a2_metaplectic_spin_tower.py
