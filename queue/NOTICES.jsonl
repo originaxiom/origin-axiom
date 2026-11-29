@@ -320,3 +320,9 @@
 {"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0078", "text": "Q0078 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0083", "text": "Q0083 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0083", "text": "Q0083 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T10:02:42Z", "branch": null, "card": "Q0081", "text": "Q0081 PEERED (fault, re-derived)"}
+{"at": "2026-11-29T10:02:42Z", "branch": null, "card": "Q0081", "text": "Q0081 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T10:02:42Z", "branch": null, "card": "Q0078", "text": "Q0078 at banking: both seals first sighted by 2026-11-29T10:02:42Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T10:02:42Z", "branch": null, "card": "Q0081", "text": "Q0081 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T10:02:42Z", "branch": null, "card": "Q0081", "text": "Q0081 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T10:02:42Z", "branch": null, "card": "Q0083", "text": "Q0083 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T10:02:42Z; no verdict may be opened yet (K1)"}
