@@ -1,0 +1,22 @@
+{
+ "card": "Q0064",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed for its headline. Its defined parts hold on this seat's own code. O_81 has 648 points; G_81 = <L, R> on it has order 1 944; <L^2, R^2> is abelian and normal of order 324 with the element orders of (Z/18)^2; and L^18 (3, 3, 3) = (3, -3, -3) mod 81. O_243 has 5 832 points, and its quotient by (LR)^3 = 1, read as the classes under the normal closure of (LR)^3 in <L, R>, has 648, as claimed (under (LR)^3 alone it would be 1 944). V_3 vanishes over Z on (+-1)^3, and (4s + 6)/(s + 6) = 4 - 18/(s + 6) tends to 4. The control uses <L^3, R^3> for the torus and it is not (Z/18)^2, exit 1. Returned: the headline places the ninth-root rate lambda* = 1.915298165 in a 'spin-odd sector' through the determinant of a 6 x 6 'hexagonal Bloch shell' W_+^2(phi_M), and the card defines neither the shell, its matrix nor the sector. This seat finds that (x, -y, -z), the flip the card's L^18 (3, 3, 3) suggests, is not a symmetry of the moves, since it commutes with L but not with R; and that lambda* is not an eigenvalue modulus of W_+ = L + X + R^-1 on O_81, the nearest being 0.036 away, so the rate belongs to an operator the card does not state. The 'new rate' 1.5218737 at mod 243 names no operator, and the closing claim rests on J_L, J_R and a 'C-averaging over Mat_3(R)' that the card does not define. What would make it decidable: the Bloch shell's 6 x 6 matrix and the spin-odd sector written on the card, the operator behind each rate named, and J_L, J_R defined.",
+ "script": {
+  "path": "relays/claims/banking/q0064_own.py",
+  "sha256": "69367937f724093e",
+  "run_as": "python3 relays/claims/banking/q0064_own.py",
+  "control": "python3 relays/claims/banking/q0064_own.py --plant-torus"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "bc378d7bdc138a7f"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

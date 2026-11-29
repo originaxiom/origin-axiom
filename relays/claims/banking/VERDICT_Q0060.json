@@ -1,0 +1,22 @@
+{
+ "card": "Q0060",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed for its r = 3 claims; its scalar and Weil claims hold on this seat's own code, exact over Q(zeta_15). With elements as rational polynomials mod Phi_15 and a in (Z/15)^x acting by zeta -> zeta^a: the Gauss sums have g_3^2 = -3, g_5^2 = 5, g_15^2 = -15, and the kernel of the action on them is {1, 4}, exactly the squares, so the faithful quotient has order 4 and exponent 2, the Klein group V_4. That alone refutes a single Z/2, the card's refutation of P-642's conjecture. With this seat's own Weil representation of SL(2, Z/15) (L = diag(zeta^(8 j^2)), S = G^-1 (zeta^(ac)), U_A = L S L^-1 S^-1 for A = [[2, 1], [1, 1]]; S^2 is -1 times the parity), the kernel on the parity-even traces tr U_A, tr U_A^2, tr(P U_A) and tr(G S) is {1, 4} and on L's entries {1}, as the card states. The control replaces g_5's character by 1, giving kernel {1, 4, 7, 13} and quotient order 2, exit 1. Returned: the rise to (Z/2)^3 rests on word-reversal of Sym^2(A_4 B_4) - Sym^2(B_4 A_4), 'B766's chord', and on N = 105 'orphan' observables; the card defines neither A_4, B_4 nor the observables, and B766 is not among its named premises, so a cold seat cannot rebuild them. What would make it decidable: A_4, B_4 and the N = 105 observables written on the card, or B766 named and pinned. Scope: the Weil level is in this seat's normalisation; B446's may differ by a scalar, which did not move a kernel here.",
+ "script": {
+  "path": "relays/claims/banking/q0060_own.py",
+  "sha256": "42d30901deccf9d3",
+  "run_as": "python3 relays/claims/banking/q0060_own.py",
+  "control": "python3 relays/claims/banking/q0060_own.py --plant-g5-sign"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "ab737ff1ee805a22"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

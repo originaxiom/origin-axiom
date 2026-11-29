@@ -1,0 +1,22 @@
+{
+ "card": "Q0066",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed in full. The parts its definitions fix hold on this seat's own code. O_{3^k} has 8 * 3^(2k - 4) points for k = 3 to 7. By Schreier-Sims, G_k = <L, R> has orders 216, 1 944 and 52 488 for k = 3, 4, 5, so the step kernels have orders 3^2 and 3^3, the card's first ranks 2, 2, 3; |G_6| ran out of the runner's memory, and the ranks 7, 7, 7, 12, |G_9| = 24 * 3^40 and the kernels being elementary abelian are not recomputed. The triality C = R^-1 L on O_729 has 3 fixed points and 17 495 three-cycles, so the C-neutral part has dimension 17 498 and each charged sector 17 495, as claimed. The six-move sum on O_243 keeps the functions pulled back from O_81 (residual 5.6e-17), and on their complement its largest eigenvalue is 5.67208641029, below mod 81's 2 sqrt(5 + 4 cos(pi/9)) = 5.91904400495: the freeze. The control uses C = R L, whose cycles all have length 27, so no charged sector, exit 1. Returned: the X_omega claims (quadratic Dolbeault norms 8 pi^2 / sqrt(3), quartic g_4+ = 8.08975, 50.25502, 55.14185) rest on modes Psi_q and an operator D_+ the card does not define, and the overlap bounds (below 10 and 150) on ratios it does not define; the 'odd-prime cusp cones of half-order M' are not defined either, though the law 2 sqrt(5 + 4 cos(pi/M)) on B2015's orbits is banked in this seat's verdict on Q0005. What would make it decidable: Psi_q, D_+ and the overlap ratios written on the card, the cusp cones defined, and the higher step kernels stated with a method a runner can finish.",
+ "script": {
+  "path": "relays/claims/banking/q0066_own.py",
+  "sha256": "b0dabe73592cb648",
+  "run_as": "python3 relays/claims/banking/q0066_own.py",
+  "control": "python3 relays/claims/banking/q0066_own.py --plant-c"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "c02ce14952426afa"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
