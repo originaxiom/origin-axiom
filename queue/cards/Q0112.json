@@ -5,7 +5,7 @@
  "commit": "af612b14d8b35941f10f8194bf23efc648442078",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_genus15_rank2_duality.md",
  "title": "Discriminant -15 genus rank-2 Weil-theta duality on CRT 3 x 5 matrices for L_15 (A_2 x S_1(2I) exact Q[[q^{1/15}]] rank-2 odd block) vs L'_15 (swap-isometry P_flip^{(3)} rank-2 even block) and Jarlskog J = 0 obstruction (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 8a540208e: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

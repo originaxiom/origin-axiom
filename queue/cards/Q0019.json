@@ -5,7 +5,7 @@
  "commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_peer_phys_c8_two_registers_verification.md",
  "title": "Blind cross-family second computation verifying physical's C8 two-register E_8 theorem (SL(2, F_25) 13+3 in Ss(16) subset E_8 and commuting BD_5 dihedral sheet lift collapse the peripheral adjoint spin kernel from 8 to 0) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ]
 }

@@ -5,7 +5,7 @@
  "commit": "4ba5bf4880523cda82e776b1098f3020c4026ccb",
  "card_path": "relays/claims/CLAIM_2026-11-29_row1_census.md",
  "title": "Row 1's census (A94): under thirteen orderings of descriptions and objects, m004 is first and alone only with restrictions on eleven, \"a knot complement in S^3\" rescuing each of them, applied or built in, and under no subset of the five res",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 8a540208e: extended, graded re-derived in part (covering none stated of the card's 16 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (after the peer's note)"
   }
  ]
 }

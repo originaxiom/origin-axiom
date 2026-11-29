@@ -5,7 +5,7 @@
  "commit": "f13a72e5013b6ae3cac32ebac28c70fbf698267f",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_weil_chiral_index_laws_refiled_v2.md",
  "title": "All-odd-N Weil chiral-index, universal flip-trace, spinor-parity, mod-4 mirror dichotomy, and CRT 15 = 3 x 5 factorization theorem (refiles Q0115 / Q0025 with exact integer DECISIVE formatting and complete algebraic proof on the card, 0 of ",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 8a540208e: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

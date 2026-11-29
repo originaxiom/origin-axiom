@@ -5,7 +5,7 @@
  "commit": "af612b14d8b35941f10f8194bf23efc648442078",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_leg5_weil_intertwiner_and_ratios.md",
  "title": "Explicit PSL(2, F_5) central-sum K_5 unitary intertwiner Leg(5) ~= H_{5,2}^even (+) H_{5,1}^even and exact SL(2, Z)-invariant Weierstrass/Siegel Weil-triplet ratios R_5^wp(omega_+) = 1/4 and R_5^wp(i) = 7/23 (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 8a540208e: fault, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-29T22:12:59Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
