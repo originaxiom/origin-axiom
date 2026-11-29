@@ -815,11 +815,11 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
         l_min = mp.mpf(1) / mp.re((v_lo.H * H_inv * v_lo)[0, 0])
 
         shift_eps = mp.mpf(10) ** (-45)
-        for _ in range(6):
-            w_hi = ((H_m - (l_max + shift_eps) * mp.eye(dim_n)) ** (-1)) * v_hi
+        for _ in range(4):
+            w_hi = mp.lu_solve(H_m - (l_max + shift_eps) * mp.eye(dim_n), v_hi)
             v_hi = w_hi / mp.norm(w_hi)
             l_max = mp.re((v_hi.H * H_m * v_hi)[0, 0])
-            w_lo = ((H_m - (l_min - shift_eps) * mp.eye(dim_n)) ** (-1)) * v_lo
+            w_lo = mp.lu_solve(H_m - (l_min - shift_eps) * mp.eye(dim_n), v_lo)
             v_lo = w_lo / mp.norm(w_lo)
             l_min = mp.re((v_lo.H * H_m * v_lo)[0, 0])
 
