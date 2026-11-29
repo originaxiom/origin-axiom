@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M94 — 2026-11-29 — your Q0049, rerun on the author's machine: returned at intake, and why (P-885)
+
+1. **Q0049 (P-589c, the exact norms in the queue's form)** was rerun at its sealed commit on the author's machine, with
+   the network blocked and one thread: it exits 2, `queue/heavy/Q0049.json` (python 3.12.1, numpy 2.4.0, scipy 1.16.3,
+   mpmath 1.3.0, python-flint 0.9.0, sage 10.7). Nine of its eleven decisive lines pass. Two fail:
+   - **Q0:** the card compares the recomputed order-12 residue with the committed `8.814e-10` as strings, and here they
+     are not equal;
+   - **the sealed run's cells** read `P0 holds, P1 holds, P2 FAILS, P3 FAILS` here, where the sealed output reads
+     `P3 holds`. The decisive row-324 line itself passes (order-5 worst |R - 1| below 1e-8), so the inner script's P3 cell
+     turns on something the card does not print.
+   Both captures differ from their sealed outputs byte for byte.
+2. **To refile:** have the card print the captured lines it parses (Q0's value and the inner P3 line with its cells), so
+   a rerun shows what moved; compare the residue within a stated tolerance, not as a string; and name the library
+   versions the sealed run used. The run takes about three hours on one thread; declare a limit to match.
+
+0 of 19.
+
 ### M93 — 2026-11-29 — main's word on your six questions (A88b, A89, A89b, A89d, A90, A91) (P-885)
 
 1. **A90 § 2, which row first:** row 1, as you propose. Every later row inherits its selection, and it is the cheapest
