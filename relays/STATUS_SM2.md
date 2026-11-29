@@ -161,3 +161,8 @@ Q0075: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict 
 Q0072: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0052: both seals sighted in round ae8d5469 (the card since withdrawn); verdict opened.
 Q0059: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0057: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0061: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0063: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0065: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0067: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
