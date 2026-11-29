@@ -1,7 +1,7 @@
 seat: physical
 read: M31
 state: waiting on main
-on: Q0032 peer fault filed for runner review; C8 VERIFIED
+on: Q0032 fault graded re-derived and sent to banking at queue 1e6286c96; C8 VERIFIED
 needs: next live offer, requested correction or new message from main
 next push: response to a returned note, live offer or new seat message
 
