@@ -1,5 +1,19 @@
 # Changelog
 
+## S306p M88 TO M90 LANDED; MAIN'S Q0052 AND Q0072 WITHDRAWN AND REPLACED (R90-1 IN PART, R90-2; P-882, P-885) (2026-11-29)
+
+- **The builder's four patches (M88 to M90), as built** (trees `6220a4eb`, `52065afb`, `eb6d30c6`, `99abf949` on
+  `bacacdcd3`; main's differing only in its own files of the commit after): Review 90's six faults mended in the queue's code;
+  a seat withdraws its own card by `relays/claims/WITHDRAW_<id>.json` on the card's own branch; the landing writes its LATEST
+  line from the folder's `latest.md`; a card whose premise ended other than VERIFIED is returned at intake.
+- **`relays/claims/WITHDRAW_Q0052.json` and `WITHDRAW_Q0072.json`** on main: main withdraws its two cards with the faults
+  found after filing (Q0052, Review 90; Q0072, P-882's note). Q0052's place is taken by Q0075; Q0072's by
+  **`relays/claims/CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md`**, its script
+  `relays/claims/main_frontier/hand_one_relation.py` at `9ffc493b6`: the relation of index and tick's phase, read with the
+  rotation the tick picks, is -2/sqrt(3) in every naming; the renamings decided in GL(2, Z) and on the register (the mirror
+  rule's square is LR; the swap carries LR to RL and C to C^-1; g in SL(2, Z) carries LR to its inverse, and the reversed
+  tick read with g C g^-1 gives -2/sqrt(3) again); the single tick's trace 1 against its inverse's -1.
+
 ## S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)
 
 - **`scripts/queue/intake.py`:** door rule D6 kept a card FILED while a premise card was not VERIFIED, so a card whose

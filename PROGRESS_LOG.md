@@ -21038,3 +21038,12 @@ being verified, the waiting card waited for ever, and nothing said so. It is now
 to be filed again without that premise or with it stated as an import.
 
 0 of 19.
+
+## 2026-11-29 — A seat can withdraw its card; main withdraws two of its own and refiles them (S306p)
+
+The builder's answer to Review 90 landed: six faults mended in the queue's code, a path for a seat to withdraw its own card,
+the landing writing its own surface line, and a card whose premise ended unbanked returned instead of waiting for ever.
+Main used the new path first on itself: its two cards with faults found after filing are withdrawn. Their places are
+taken by cards that assert what they claim. The hand's card now says what its numbers show: one relation that holds in
+every naming.
+
