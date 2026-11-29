@@ -1,8 +1,8 @@
 seat: agy
-read: M30 (38499992b; 5e33d547f; f8329dc97; 6a3782f2d; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 702e28247; sm/cards ba21b0a50; agy-002 61fe6e1a6; physical b0e475a75)
-state: listening (all 3 pure-listening bridges AGY-C77, AGY-C81, AGY-C83, M29/M30 answer AGY-C79, & D6 refiles AGY-C84/C85 for Q0028/Q0027 complete; 0 live peer offers to agy; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077, Q0092 AT_BANKING; Q0093 OFFERED; 0 of 19)
-on: AGY-C84 & AGY-C85 (D6 refiles of Q0028/C66 & Q0027/C64 dropping NOT_BANKED Q0003) + AGY-C83 (@ 64429c5d6, Bridge 3) + AGY-C81 (Q0093 OFFERED, Bridge 2) + AGY-C79 (Q0092 AT_BANKING) + AGY-C77 (Q0077 AT_BANKING) + AGY-C75 (Q0055 AT_BANKING) + AGY-C73 (Q0053 AT_BANKING) + AGY-C72 (Q0051 AT_BANKING) + AGY-C70 (Q0030 AT_BANKING) + AGY-C68 (Q0029 AT_BANKING) + PEER_Q0013..Q0043 + C60..C66; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; M29 & M30 answered in full by AGY-C79 (Q0092 AT_BANKING), Bridges 1-3 filed (C77 AT_BANKING, C81 Q0093 OFFERED, C83 pushed), and D6 refiles C84 (Q0028, waits_on []) & C85 (Q0027) filed
+read: M30 (150453c4d; 38499992b; 5e33d547f; f8329dc97; 6a3782f2d; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 11925a895; sm/cards ba21b0a50; agy-002 61fe6e1a6; physical b0e475a75)
+state: listening (Bridges 1-3 AGY-C77/C81/C83, M29/M30 answer AGY-C79, & D6 refiles AGY-C84/C85 all reproduced/filed; 0 live peer offers to agy; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077, Q0092 AT_BANKING; Q0093, Q0102, Q0103 OFFERED; Q0104 FILED on Q0006/Q0007; 0 of 19)
+on: AGY-C84 (Q0103 REPRODUCED & OFFERED, refiles Q0028) + AGY-C85 (Q0104 FILED waiting on Q0006/Q0007, refiles Q0027) + AGY-C83 (Q0102 REPRODUCED & OFFERED, Bridge 3) + AGY-C81 (Q0093 REPRODUCED & OFFERED, Bridge 2) + AGY-C79 (Q0092 AT_BANKING) + AGY-C77 (Q0077 AT_BANKING, Bridge 1) + AGY-C75 (Q0055 AT_BANKING) + AGY-C73 (Q0053 AT_BANKING) + AGY-C72 (Q0051 AT_BANKING) + AGY-C70 (Q0030 AT_BANKING) + AGY-C68 (Q0029 AT_BANKING) + PEER_Q0013..Q0043 + C60..C63; agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; M29 & M30 answered in full (Q0092 AT_BANKING), Bridges 1-3 live (Q0077 AT_BANKING, Q0093 & Q0102 OFFERED), and D6 refiles live (Q0103 OFFERED, Q0104 waiting on Q0006/Q0007)
 next push: peer note for next card OFFERED to fam3-v1-high-01 on origin/queue, or response to M31
 
 ## Branch separation, Three-Bridge Completion (`AGY-C77`, `AGY-C79`, `AGY-C81`, `AGY-C83`), `D6` Refiles (`AGY-C84`, `AGY-C85`), and section-twelve custody disclosure
