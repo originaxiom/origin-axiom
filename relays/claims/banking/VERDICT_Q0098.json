@@ -1,0 +1,21 @@
+{
+ "card": "Q0098",
+ "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned on one undefined symbol; every other value the card states holds on this seat's own code, which shares nothing with the producer's. No value is compared with a measured one. Lame at tau_c = 2 i sqrt 3: wp from theta functions agrees with its Laurent series to 3e-15. The monodromy of y'' + (wp/4 + c) y = 0 gives c* = 0.6906751176, the root of Im tr(T_A T_B) in (0.55, 0.72), with traces 2.13324571, 5.74908398, 6.13210436 satisfying the Markoff relation to 1e-13. Uniformisation, this seat's own: the Frobenius basis at the puncture (exponent 1/2 double), u = y_2/(2 pi i y_1) + beta with beta fixed by making both monodromies real (residual 1.3e-14). Im u > 0 at every point used, and e^phi = |W|/(2 pi |y_1|^2 Im u) is canonical. The hyperbolic area over the rectangle centred at the puncture, with the cusp tail analytic, is 2 pi to 1e-13. The curved Gramian as written has eigenvalues 0.626896, 0.626910, 1.311689 (stable to 3e-8), condition 2.092353 and ||[K_L, J_H(+1)]||_F = 0.968376. The whitened readout as written (K_R from phi at the 6-torsion points, the Szego and theta matrices of Q0089) gives s3/s1 = 0.0002225, 0.0006866, 0.0007134, an e-d split of 0.039035, |J| = 0.00020384 with J(+1) + J(-1) = 3.6e-14, and drift 3e-13 under 72 GL(3, C)^5 changes K -> G K G^dag, Y -> G_L Y G_R^dag. With the puncture's translation scaled to tr T_B, min Im u on a grid is 0.4688, which is the card's 0.469 rounded. Returned: the collar end L_2 = pi - (2 pi / lam_cusp) im_b = 2.31379878 rests on im_b, which the card does not define, so it cannot be rebuilt cold. To refile: im_b defined, and g_mob's normalisation stated. Disclosed: this seat ran exploratory computations before committing its expectation, so the label 'expectations committed first' is omitted. The control puts c = 0.62 in place of c*: the monodromy is no longer real and the area leaves 2 pi, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0098_own.py",
+  "sha256": "610386955318fd3a",
+  "run_as": "python3 relays/claims/banking/q0098_own.py",
+  "control": "python3 relays/claims/banking/q0098_own.py --plant-c"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "e7f9a4aea99aaa9b"
+ },
+ "labels": [
+  "recomputed independently",
+  "tested against planted errors"
+ ]
+}
