@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-25_ninth_roots_honeycomb_markoff_flow_and_chirality.md",
  "title": "Exact (Z/18Z)^2 |x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting",
- "status": "REPRODUCED",
+ "status": "OFFERED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -21,6 +21,12 @@
    "status": "REPRODUCED",
    "by": "runner",
    "note": "the rerun at the sealed commit: 4 decisive lines, hash e09f3ab48d4066a7; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-11-29T02:51:51Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
   }
  ]
 }
