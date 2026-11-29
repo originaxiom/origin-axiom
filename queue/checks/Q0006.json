@@ -144,20 +144,49 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the correction relays/claims/banking/CORRECTION_Q0006.json is refused: it holds exactly card, reason, script, verdict_sha256"
-   ],
-   "rerun": null,
+   "reasons": [],
+   "rerun": {
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "97726b71128661d166f063590994a097048a8d7e",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 42.7,
+    "output_sha256": "f85c60d1414db5ac",
+    "decisive": {
+     "lines": 12,
+     "sha256": "f85c60d1414db5ac"
+    },
+    "control_exit": 1
+   },
    "key": [
     "6d4a69c78122eee8c5d9a6be65f6a92ac74cb586",
     "8f6a4708c114eb077e0c7cb2f1a5caefcbf52c09",
     "502538d41a8c77f44284f37cee9c3aa057bb3bc1",
     "2026-11-28T18:03:26Z",
     "sandbox",
-    "0d4cc4bac3c88a2e4a4d4bb08bd1be3194dd4b57"
-   ]
+    "e3e79b722009eb59cb59b44125d92d644e213f4c"
+   ],
+   "corrected": {
+    "commit": "97726b71128661d166f063590994a097048a8d7e",
+    "script": {
+     "path": "relays/claims/banking/q0006_own.py",
+     "sha256": "c57938c804444eb0",
+     "run_as": "python3 relays/claims/banking/q0006_own.py",
+     "control": "python3 relays/claims/banking/q0006_own.py --plant-no-x"
+    },
+    "reason": "only the script's exit changed: it exits 0 whenever it ran (main's M70, M71)"
+   }
   },
   "V2": {
    "ok": true,
