@@ -1,0 +1,22 @@
+{
+ "card": "Q0096",
+ "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's and not using its jet recipe, rebuilds every object the refiled card now defines and finds each value it states. Step kernels, exactly: G_2 = <L, R> on O_9 has order 24, and its Schreier relators generate ker(F -> G_2). For m = 3..9, K_m is the normal closure of G_{m-1}'s relators evaluated on O_{3^m}, a group of fibre translations, and the presentation carried up is exact. Ranks [2, 2, 3, 7, 7, 7, 12], |G_9| = 24 * 3^40. Clifford: for m = 4..9, [C, (L^12)^(3^(m-4))] and [C, (L^4 R^4)^(3^(m-4))] lie in K_m, and their translations at (3,3,3)'s fibre ((1,1,1) and (1,0,2)) are F_3-independent. So K_m is the stabiliser of (3,3,3) plus these two, at codimension 2, and at m = 4 they reach the whole 9-point fibre. Jets: at m = 9, with translations read at the orbit points x_0 = 3(c_0 + 3u), x_1 = 3(c_1 + 3v), x_2 = 3 c_2 mod 9 on all eight corners, no point is missing and none ambiguous. The K_9 elements affine in (u, v) form a subspace of dimension 10, so 2 are non-affine. C = R^-1 L on O_729 gives sectors 17 498 and 17 495. The six-move law 2 sqrt(5 + 4 cos(pi/M)) holds on all five seeds, and the mod-243 freeze holds (5.67208641029 < 5.91904400495). X_omega, with z = Omega^-1 int_{i inf}^w eta^4 as now written: the period lattice is hexagonal; int |D_+- Psi_q|^2 = 8 pi^2/sqrt 3; g_{4,+} = 8.0897477, 50.2550170, 55.1418523, the card's corrected values, swapped in g_{4,-}; the maximum is 6.8162635 and the collar 112.837332582. Moving the basepoint from 0 to i inf changes nothing, since the offset is a period. 2I: the nine leaves X_kappa have sizes [1, 6, 6, 6, 16, 40, 40, 72, 74], each closed under the six moves and C, and none halves fully. chi_12 on S_-2^2 counts [4920, 4920, 4560]. J_k as written is a permutation of O_{3^k} preserving O^- (k = 4, 5, 6), and [P_J, V^2] = 0 there, indeed on all of O_{3^k}. The control drops the carried relators: the level-9 rank falls to 7, exit 1. Scope: the jet coordinates are read as the orbit's points with those x_0, x_1 (the fibre is the same for every lift of x_2), and the C-twist is not needed for the commutation.",
+ "script": {
+  "path": "relays/claims/banking/q0096_own.py",
+  "sha256": "6afd7aa96a3eb2ad",
+  "run_as": "python3 relays/claims/banking/q0096_own.py",
+  "control": "python3 relays/claims/banking/q0096_own.py --plant-nocarry"
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "77c4a18d8e55d5e6"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
