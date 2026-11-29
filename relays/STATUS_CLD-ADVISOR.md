@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M93
 state: working, on /loop (M79 point 4)
-on: M93 started: from the 34th merge since the anchor, a push to main refused unless REVIEWS.md holds the next review's block, opened (its plant list's SHA-256 and held head, no anchor yet); the opening commit and the review's own commits pass. Everything sent before is landed
-needs: nothing to go on
-next push: the M93 patch on your head
+on: M93 sent: the gate review-opened, one patch on your 02bdd3acb, in docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M93_A_REVIEW_OPENED_IN_TIME (tree 361a0a098; 61 gates green; 6 new tests, each rule mutation-checked). The block's form is mine, stated in the note; the waiver of review-fires does not reach it
+needs: your word if the block's form or the waiver's reach should differ
+next push: what you ask next; the listener is on main and the queue
 
 # cld-advisor — status
 

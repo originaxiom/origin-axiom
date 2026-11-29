@@ -1,0 +1,334 @@
+From 5ecf51ef4600de3d7543f3bf65d04d100a89249c Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 08:29:14 +0000
+Subject: [PATCH] S306p a review opened in time, by the gate: from the 34th
+ merge since the last anchor, a push to main is refused unless REVIEWS.md
+ holds the next review's opened block (review-opened; R90-5; P-885; main's
+ M93)
+
+Five reviews were opened late, each at review-fires' refusal of the 40th landing. From the 34th merge on main's
+first-parent line since the last anchor, review-opened refuses a push unless REVIEWS.md holds, after that anchor,
+"## Review <n> (opened YYYY-MM-DD)" with its held head (an ancestor of the push) and the SHA-256 of its plant list,
+and no anchor after it. The opening commit passes, as do the review's own commits until its entry. The 40 stays.
+Registered in GATES, READS_HISTORY and GATE_CONTROLS; its section in PRACTICES; six tests, each failing when its
+rule is taken out.
+---
+ CHANGELOG.md                   | 19 +++++++++
+ PROGRESS_LOG.md                |  9 ++++
+ docs/PRACTICES.md              | 21 ++++++++++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ docs/views/THE_SPINE.md        |  3 +-
+ scripts/gates/gates.py         | 69 +++++++++++++++++++++++++++++-
+ tests/GATE_CONTROLS.json       |  1 +
+ tests/test_review_opened.py    | 77 ++++++++++++++++++++++++++++++++++
+ 8 files changed, 198 insertions(+), 3 deletions(-)
+ create mode 100644 tests/test_review_opened.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index fcb9daf84..652134d50 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,24 @@
+ # Changelog
+ 
++## S306p A REVIEW OPENED IN TIME, BY THE GATE (`review-opened`; P-885; main's M93; R90-5)
++
++- **The gate:** from the 34th merge since the last anchor, a push to main is refused unless `docs/progress/REVIEWS.md`
++  holds the next review's block after that anchor, opened, with its held head and the SHA-256 of its plant list:
++  - `## Review <n> (opened YYYY-MM-DD)`, `<n>` one more than the last review entered;
++  - a **held head** line naming a commit the pushed one descends from;
++  - a **plants, SHA-256** line naming the 64 hex digits of the sealed plant list.
++- **What passes:** the opening commit, since the block is in its own tree; the review's own commits until its entry
++  writes the anchor. A block followed by its anchor is a review entered, not one open.
++- **The 40 stays:** `review-fires` is unchanged.
++- **Registered** in `GATES`, among the gates that read history, and in `tests/GATE_CONTROLS.json`, with its section in
++  `docs/PRACTICES.md`.
++- **The tests** are in `tests/test_review_opened.py`, six of them, each failing when its rule is taken out:
++  - a push at 34 with no opened block is refused, and at 33 passes;
++  - one with the block passes, at 34 and through the review's own commits;
++  - the opening commit passes, its held head an ancestor;
++  - a block with an anchor does not count as open;
++  - a block without its held head or its SHA-256, or for the wrong review, is refused.
++
+ ## S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)
+ 
+ - **The looser patterns,** each planted first as a failing case in `tests/test_queue_review90_words.py`:
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 8e310cdac..abeef4f9b 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21072,3 +21072,12 @@
+ when the rule is taken out.
+ 
+ 0 of 19.
++
++## 2026-11-29 — A review is opened in time, or main cannot push (S306p)
++
++**What happened.** The last five reviews were opened late, each only when the push at the fortieth landing was refused,
++though a review is to be opened by the thirty-fourth. The count was printed at every push, and nothing made anyone read
++it. From the thirty-fourth landing on, a push to main is now refused until the next review is written down as opened,
++with the commit its readers start from and the fingerprint of its planted faults. The refusal at forty stays as it was.
++
++0 of 19.
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index a875dce3a..68ba8fedf 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -1046,6 +1046,27 @@
+ printed "DUE" through every push in between. A report nobody must act on is not a gate (the owner, 2026-09-18;
+ R58-1, approved 2026-10-02).
+ 
++## A review is opened by the 34th merge — GATED (`review-opened`)
++
++**The rule.** From the 34th merge on main's first-parent line since the last review's anchor, a push to main is refused
++unless `docs/progress/REVIEWS.md`, after that anchor, holds the next review's block, opened:
++
++```
++## Review <n> (opened YYYY-MM-DD)
++
++- **held head:** `<the commit the readers' copy is cut at>`
++- **plants, SHA-256:** `<the SHA-256 of the sealed plant list>`
++```
++
++`<n>` is one more than the last review entered. The held head is a commit the pushed one descends from. A block followed
++by its anchor-commit is a review entered, not one open. The commit that writes the block passes, since the block is in
++its own tree, and so do the review's own commits until its entry writes the anchor. The 40 of `review-fires` stands as
++it is.
++
++**Why it exists.** Reviews 81, 84, 85, 87 and 90 were opened late, each at `review-fires`' refusal at the 40th or 41st
++landing since the anchor, though a review is to open by the 34th. The count was printed at each push, and no push had to
++read it (R90-5, main's M93, 2026-11-29).
++
+ ## Carried action items age — GATED (`carry-age`)
+ 
+ **The rule.** At its third carry an action item is resolved (`[x]`), declined with its reason on its line, or waived
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index a728342b7..7d4a4116e 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A REVIEW OPENED IN TIME, BY THE GATE (`review-opened`; P-885; main's M93; R90-5)”
+ - “S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)”
+ - “S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)”
+@@ -60,7 +61,6 @@
+ - “S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)”
+ - “S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)”
+ - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
+-- “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 9b66a4663..b93660283 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1581 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1582 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1972,3 +1972,4 @@
+ - — `test_queue_review90_words.py` 
+ - — `test_queue_settlements.py` 
+ - — `test_queue_withdraw.py` 
++- — `test_review_opened.py` 
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index a1d01c92e..a1e0c6e1f 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -2727,6 +2727,72 @@
+     return True, f"{n} merges since the last review (fires at {REVIEW_HARD})"
+ 
+ 
++# ADDED 2026-11-29 (main's M93; R90-5): a review opened in time, by the gate. Reviews 81, 84, 85, 87 and 90 were opened
++# late, each at the gate's refusal of the 40th or 41st landing since the anchor, though a review is to open by the 34th;
++# the count was printed and not read. From the 34th merge on main's first-parent line since the last anchor, a push is
++# refused unless docs/progress/REVIEWS.md, after that anchor, holds the next review's block, opened:
++#     ## Review <n> (opened YYYY-MM-DD)
++#     - held head: `<the commit the readers' copy is cut at>`
++#     - plants, SHA-256: `<the SHA-256 of the sealed plant list>`
++# with no anchor-commit after it (a block with its anchor is a review entered, not one open). The commit that writes the
++# block passes, since the block is in its tree, and so do the review's own commits until its entry writes its anchor.
++# The 40 of review-fires stands as it is.
++REVIEW_OPEN = 34
++_OPENED = re.compile(r"^## Review ([0-9]+) \(opened ([0-9]{4}-[0-9]{2}-[0-9]{2})\)[ \t]*$", re.M)
++_HELD = re.compile(r"held head:\**\s*`([0-9a-f]{7,40})`")
++_PLANTS = re.compile(r"plants, SHA-256:\**\s*`([0-9a-f]{64})`")
++
++
++def review_opened(text, is_commit=None):
++    """(the open review's number, problems): the next review's opened block after the last anchor-commit of REVIEWS.md's
++    text, or (None, why not). `is_commit(sha)` says whether the held head is a commit HEAD descends from"""
++    text = text or ""
++    last = None
++    for m in re.finditer(r"anchor-commit: `?([0-9a-f]{7,40})`?", text):
++        last = m
++    after = text[last.end():] if last else text
++    entered = [int(n) for n in re.findall(r"^## Review ([0-9]+) \(entered", text[:last.end()] if last else "", re.M)]
++    want = (max(entered) + 1) if entered else None
++    blocks = list(_OPENED.finditer(after))
++    if not blocks:
++        return None, ["REVIEWS.md holds no opened block after the last anchor (## Review <n> (opened YYYY-MM-DD))"]
++    b = blocks[-1]
++    n = int(b.group(1))
++    body = after[b.end():]
++    nxt = re.search(r"^## ", body, re.M)
++    body = body[:nxt.start()] if nxt else body
++    bad = []
++    if want is not None and n != want:
++        bad.append("the opened block is for Review %d, not the next one, Review %d" % (n, want))
++    held, plants = _HELD.search(body), _PLANTS.search(body)
++    if not held:
++        bad.append("Review %d's opened block names no held head (held head: `<commit>`)" % n)
++    elif is_commit is not None and not is_commit(held.group(1)):
++        bad.append("Review %d's held head %s is not a commit this one descends from" % (n, held.group(1)))
++    if not plants:
++        bad.append("Review %d's opened block names no SHA-256 of its plant list (plants, SHA-256: `<64 hex>`)" % n)
++    return (None if bad else n), bad
++
++
++def gate_review_opened():
++    """M93 (R90-5): from REVIEW_OPEN merges since the last anchor, a review is open in REVIEWS.md, or the push fails.
++    OA_REVIEW_MERGES overrides the count for the failing-path test, as review-fires reads it"""
++    n, _due = review_status()
++    if os.environ.get("OA_REVIEW_MERGES"):
++        n = int(os.environ["OA_REVIEW_MERGES"])
++    if n is None:
++        return True, "no review anchor yet"
++    if n < REVIEW_OPEN:
++        return True, f"{n} merges since the last review (a review is opened by {REVIEW_OPEN})"
++    text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
++    is_commit = lambda sha: _git("merge-base", "--is-ancestor", sha, "HEAD")[0] == 0
++    num, bad = review_opened(text, is_commit)
++    if bad:
++        return False, (f"{n} merges since the last review (>= {REVIEW_OPEN}): open the review before this push -- "
++                       + "; ".join(bad))
++    return True, f"{n} merges since the last review; Review {num} is open"
++
++
+ CARRY_LIMIT = 3                 # at its third carry an item is resolved, declined with its reason, or waived by the owner
+ CARRY_BASELINE_REVIEW = 58      # the items already past the limit when the rule was switched on (B1461); due at Review 59
+ CARRY_BASELINE = frozenset(("R55-1", "R55-2", "R55-4", "R55-6", "R55-7", "R55-9", "R55-12", "R55-13", "R55-14", "R55-15",
+@@ -3708,6 +3774,7 @@
+     "atlas-lexicon-current": gate_atlas_lexicon_current,
+     "supersession-backlinks": gate_supersession_backlinks,
+     "review-fires": gate_review_fires,
++    "review-opened": gate_review_opened,             # M93 (R90-5): a review opened by the 34th merge
+     "carry-age": gate_carry_age,
+     "gate-controls": gate_gate_controls,
+     "review-core": gate_review_core,
+@@ -3737,7 +3804,7 @@
+     "arrival-phrases", "tracked-deps", "tracked-forbidden"})
+ READS_HISTORY = frozenset({                       # reads commits before HEAD, or other seats' branches
+     "append-only", "artifact-hashes", "attribution", "closure-generated", "harvest-debt", "lead-debt",
+-    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "seal-immutable", "seal-order-unshown", "views-fresh",
++    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "seal-immutable", "seal-order-unshown", "views-fresh",
+     "views-generated",                            # the four debt gates: the commit's day, and that time has not run backwards
+     "chain-locks", "identification-register", "law-map-provenance", "retraction-sweep", "test-vacuity",      # nothing leaves a ledger: what a page has held since NOTHING_LEAVES_FROM
+     "gate-controls",                              # the same rule for the register of controls (series 3, PV16)
+diff --git a/tests/GATE_CONTROLS.json b/tests/GATE_CONTROLS.json
+index 4bd9829dd..d8a96ac0c 100644
+--- a/tests/GATE_CONTROLS.json
++++ b/tests/GATE_CONTROLS.json
+@@ -35,6 +35,7 @@
+  "review-actions": "tests/test_b844_review_gate.py::test_the_gate_passes_and_can_still_fail",
+  "review-core": "tests/test_b1461_governance_delta.py::test_review_core_fails_on_an_entry_without_its_three_lines",
+  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
++ "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
+  "seal-digests": "tests/test_gate_failing_paths.py::test_seal_digests_fails_on_a_digest_that_does_not_recompute",
+  "seal-ledger-current": "tests/test_seal_immutable.py::test_pv6_a_ledger_row_changed_by_hand_is_refused",
+  "seal-provenance": "tests/test_gate_failing_paths.py::test_seal_provenance_fails_on_a_new_seal_without_the_two_halves",
+diff --git a/tests/test_review_opened.py b/tests/test_review_opened.py
+new file mode 100644
+index 000000000..2bf25afa5
+--- /dev/null
++++ b/tests/test_review_opened.py
+@@ -0,0 +1,77 @@
++"""M93 (R90-5; P-885) -- a review opened in time, by the gate: from the 34th merge on main's first-parent line since the
++last anchor, a push is refused unless docs/progress/REVIEWS.md holds the next review's block, opened, after that anchor."""
++import os, subprocess, sys
++ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++sys.path.insert(0, os.path.join(ROOT, "scripts", "gates"))
++import gates
++
++HEAD7 = "abcdef1"
++PLANTS = "0" * 63 + "f"
++BEFORE = "## Review 90 (entered 2026-11-29; B2020)\n\n- [ ] R90-5: x\n\n**anchor-commit: `a2229a93f`**\n"
++OPENED = ("\n## Review 91 (opened 2026-12-01)\n\n- **held head:** `%s`\n- **plants, SHA-256:** `%s`\n" % (HEAD7, PLANTS))
++
++
++def _gate(monkeypatch, merges, text):
++    monkeypatch.setenv("OA_REVIEW_MERGES", str(merges))
++    real = gates._read
++    monkeypatch.setattr(gates, "_read", lambda rel: text if rel == gates.REVIEWS else real(rel))
++    git = gates._git    # the held head of these texts is no commit of this clone: merge-base answers yes
++    monkeypatch.setattr(gates, "_git", lambda *a: (0, "") if a[:1] == ("merge-base",) else git(*a))
++    return gates.gate_review_opened()
++
++
++def test_registered_reads_history_and_green_on_the_record():
++    assert gates.GATES["review-opened"] is gates.gate_review_opened
++    assert "review-opened" in gates.READS_HISTORY
++    assert gates.REVIEW_OPEN == 34 and gates.REVIEW_HARD == 40      # the 40 stays as it is
++    ok, why = gates.gate_review_opened(); assert ok, why
++
++
++def test_a_push_at_34_without_an_opened_block_is_refused(monkeypatch):
++    ok, why = _gate(monkeypatch, 34, BEFORE)
++    assert ok is False and "open the review" in why and "no opened block" in why
++    assert _gate(monkeypatch, 33, BEFORE)[0] is True                  # below 34 the gate passes, as it did
++
++
++def test_a_push_at_34_with_the_block_passes_and_so_do_the_reviews_own_commits(monkeypatch):
++    for n in (34, 35, 39, 40, 52):
++        ok, why = _gate(monkeypatch, n, BEFORE + OPENED); assert ok is True and "Review 91 is open" in why, (n, why)
++
++
++def test_a_block_with_its_anchor_does_not_count_as_open(monkeypatch):
++    entered = BEFORE + OPENED + "\n- [ ] R91-1: y\n\n**anchor-commit: `1234567`**\n"
++    ok, why = _gate(monkeypatch, 34, entered); assert ok is False and "no opened block" in why
++    # the anchor-commit of the entered review is the last anchor: the block before it is read as entered, not open
++    assert gates.review_opened(entered)[0] is None
++
++
++def test_the_block_must_be_whole_and_for_the_next_review(monkeypatch):
++    assert gates.review_opened(BEFORE + OPENED) == (91, [])
++    no_head = BEFORE + OPENED.replace("- **held head:** `%s`\n" % HEAD7, "")
++    no_plants = BEFORE + OPENED.replace(PLANTS, "f" * 12)
++    wrong_n = BEFORE + OPENED.replace("Review 91 (opened", "Review 92 (opened")
++    for text, word in ((no_head, "no held head"), (no_plants, "no SHA-256"), (wrong_n, "not the next one, Review 91")):
++        ok, why = _gate(monkeypatch, 34, text); assert ok is False and word in why, why
++    assert gates.review_opened(BEFORE + OPENED, lambda sha: False)[1][0].endswith("is not a commit this one descends from")
++
++
++def _repo(tmp_path):
++    def git(*a):
++        return subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@t", *a],
++                              capture_output=True, text=True, check=True).stdout.strip()
++    git("init", "-q")
++    (tmp_path / "REVIEWS.md").write_text(BEFORE); git("add", "-A"); git("commit", "-qm", "held head")
++    return git
++
++
++def test_the_opening_commit_passes_its_held_head_an_ancestor(tmp_path):
++    git = _repo(tmp_path)
++    held = git("rev-parse", "HEAD")
++    is_commit = lambda sha: subprocess.run(["git", "-C", str(tmp_path), "merge-base", "--is-ancestor", sha, "HEAD"],
++                                           capture_output=True).returncode == 0
++    # the opening commit writes the block in its own tree, naming the commit before it as the held head
++    (tmp_path / "REVIEWS.md").write_text(BEFORE + OPENED.replace(HEAD7, held)); git("add", "-A"); git("commit", "-qm", "open")
++    assert gates.review_opened((tmp_path / "REVIEWS.md").read_text(), is_commit) == (91, [])
++    # a held head that is no commit of this line is refused
++    bad = BEFORE + OPENED.replace(HEAD7, "f" * 40)
++    assert "is not a commit" in gates.review_opened(bad, is_commit)[1][0]
+-- 
+2.43.0
+
