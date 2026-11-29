@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""P-630, part B, refiled (Q0012's settlement): the metallic trace maps' cone-point spectrum at V = 0, against
-B1788's exponents on B1785's 41 lines. Data-free: B1788's exponents are the record's own tropical prediction.
+"""P-630, part B, refiled (Q0012's settlement): the metallic trace maps' cone-point spectrum at V = 0 and the six-cycle,
+with B1788's exponents on B1785's 41 slopes pinned on main. Data-free: B1788's exponents are the record's own
+tropical prediction, and nothing here reads a measured value.
 
     python3 relays/chat1_2026-11-29_p630_refile/p630b_check.py            # decisive: exit 0 when the claim holds
     python3 relays/chat1_2026-11-29_p630_refile/p630b_check.py --control  # one input made wrong per part; exits 1
@@ -12,37 +13,38 @@ script's cell_C1 and cell_C2 with a control switch; main carries this script's c
 
 THE EXPONENTS, PINNED ON MAIN. B1788's tropical prediction is the block below, verbatim from main's
 frontier/B1788_the_closed_form_of_the_exponents/verification/tropical.py at 88a1e94745efd703a4768d8e8324651774cfce56
-(file SHA-256 82a0da54bb122908), lines 11-52. B1785's 41 lines are the 41 distinct values of "alpha" in main's
+(file SHA-256 82a0da54bb122908), lines 11-52. B1785's 41 slopes are the 41 distinct values of "alpha" in main's
 frontier/B1785_the_slope_sets_the_exponents/verification/exponents.json at the same commit (file SHA-256
-541552c89269f6bc), listed in ALPHAS below. On each line, the exponents are the leading exponents of m2/m3 and of m1/m3
-in the up, down and lepton sectors, each in the readings S and S~: six m2/m3 and six m1/m3 exponents a line. The script
-prints them all, line by line, and a DECISIVE line carries the SHA-256 of that table.
+541552c89269f6bc; 662 lines (alpha, b)), listed in ALPHAS below. On each slope this is B1788's general-case
+prediction: the leading exponents of m2/m3 and of m1/m3 in the up, down and lepton sectors, each in the readings S and
+S~, six of each a slope. B1788's degenerate lines (classify.py: m2/m3 = 1/2 exactly, m1 = 0) and the lines its
+domain.py excludes are not treated here. The script prints the table and a DECISIVE line carries its SHA-256.
 
 THE OBJECTS. T_m(x, y, z) = (y, U_{m-1}(y) z - U_{m-2}(y) x, U_m(y) z - U_{m-1}(y) x), U_n the Chebyshev polynomials of
 the second kind, preserves I = x^2 + y^2 + z^2 - 2xyz - 1 (B471's metallic family on B181's surfaces I = V; V = 0 is
 the free chain's end). At a periodic point, y = ln|mu| / ln(lambda_m) per step for an eigenvalue mu of the Jacobian,
-lambda_m = (m + sqrt(m^2 + 4))/2. A set of exponents "lies in the spectrum" if every positive exponent is u y for one
-unit u > 0 and some y of the spectrum. At V = 0 the spectrum of T_m is {0, -2, +2} (B1), so a line's set lies in one
-direction's spectrum iff its positive exponents are all equal; and in the cone-point spectrum of T_1 to T_8 together
-iff each is an odd multiple of their greatest common divisor (ln lambda_m / ln lambda_n is rational only within one
-quadratic field, where it is a ratio of odd integers: the import of the old card, not re-derived).
+lambda_m = (m + sqrt(m^2 + 4))/2. In the common unit ln|mu| per step, T_m's positive cone-point exponent is
+2 ln(lambda_m).
 
-THE CONDITION, written before this script's run. This seat knows the sealed outputs of 2026-11-25 (and its returned
-card's counts); these criteria are the claim's own content, not those outputs. The claim holds iff all of:
+THE CONDITION. B1 to B3 are the sealed cells C1, C2 and C4 of 2026-11-25, written before that sealed run, which they
+passed; the claim holds iff all three hold again:
   B1. For m = 1 to 8, T_m preserves I, fixes (1, 1, 1), and its Jacobian there has the characteristic polynomial
       (mu + 1)(mu^2 - (m^2 + 2) mu + 1), so the spectrum is y = 0, -2, +2 exactly.
   B2. The six-cycle's Jacobian (T_1^6 at (0, 0, sqrt(1 + V))) has the eigenvalue 1, its multiplier at V = 0 is phi^6
       within 1e-12, and the multiplier increases with V on [0, 10] (201 points).
-  B3. The pinned m2/m3 exponents equal B1788's closed form 1/2 - (||2 q_L alpha|| + ||2 q_R alpha||)/2 in all 246 cases.
-  B4. With one unit for every line: the positive exponents over all 41 lines are not all odd multiples of one common
-      divisor, for the m2/m3 set and for the m2/m3 and m1/m3 sets together. So no one unit puts B1788's exponents in
-      the V = 0 cone-point spectrum of T_1 to T_8.
-  B5. No line's m2/m3 and m1/m3 positive exponents together lie in one direction's spectrum (all equal): 0 of 41.
-Information lines, outside the verdict: the per-line table; the counts of lines whose sets lie in a spectrum one line
-at a time (the returned card's C5 and C6 counts).
+  B3. The pinned m2/m3 exponents equal B1788's closed form 1/2 - (||2 q_L alpha|| + ||2 q_R alpha||)/2 in all 246
+      cases (the m1/m3 exponents rest on the verbatim block alone).
+POST HOC, INFORMATION ONLY, OUTSIDE THE VERDICT. Whether B1788's exponents lie in that spectrum: the counts of slopes
+whose m2/m3 set (and whose m2/m3 and m1/m3 sets together) are all equal, or odd multiples of their greatest common
+divisor, slope by slope; and the same tests over all 41 slopes with one unit. Their values were printed by the sealed
+run of 2026-11-25, and its expectations for them failed there (C5, at most 3 of 41, gave 5; C6, fewer than 10, gave
+14). A first version of this script (committed at 5ac10bbb5) put the all-slopes test and the together-count in its
+verdict, as B4 and B5; a cold referee read showed both were the returned card's own conditions with outcomes already
+in the sealed output, so they cannot fail on a rerun of the same code, and this version prints them as information.
 
-NOT CLAIMED: anything inside the surfaces (V > 0), where the multiplier takes every value in a range once, so any one
-ratio is matched by one V; any line taken alone; data of any kind.
+NOT CLAIMED: whether B1788's exponents lie in the spectrum (post hoc, above); anything inside the surfaces (V > 0),
+where the multiplier takes every value in a range once, so any one ratio is matched by one V; B1788's degenerate or
+excluded lines.
 """
 import hashlib
 import math
@@ -243,10 +245,7 @@ def main():
     sets, sanity = exponent_sets()
     r["B3"] = bool(sanity)
     say("B3 the pinned m2/m3 exponents equal B1788's closed form in all %d cases: %s" % (len(ALPHAS) * 6, sanity))
-    if CONTROL:
-        sets = {al: ([Fr(1, 2)] * 6, [Fr(1, 2)] * 6) for al in ALPHAS}   # wrong on purpose (B4, B5): every exponent 1/2
     lines, c5, c6 = [], {"m2/m3": 0, "both": 0}, {"m2/m3": 0, "both": 0}
-    both_equal = 0
     for al in ALPHAS:
         e2, e3 = sets[al]
         row = "%s | %s | %s" % (al, " ".join(str(x) for x in e2), " ".join(str(x) for x in e3))
@@ -256,27 +255,21 @@ def main():
         c5["both"] += all_equal(e2 + e3)
         c6["m2/m3"] += odd_multiples(e2)
         c6["both"] += odd_multiples(e2 + e3)
-        both_equal += all_equal(e2 + e3)
     table = "\n".join(lines)
-    say("the exponent table (41 lines: alpha | six m2/m3 | six m1/m3) has SHA-256 %s"
+    say("the exponent table (41 slopes: alpha | six m2/m3 | six m1/m3) has SHA-256 %s"
         % hashlib.sha256(table.encode()).hexdigest()[:16])
     allpos2 = [x for al in ALPHAS for x in sets[al][0] if x > 0]
     allpos = [x for al in ALPHAS for s_ in sets[al] for x in s_ if x > 0]
-    g2, g = odd_multiples(allpos2), odd_multiples(allpos)
-    r["B4"] = (not g2) and (not g)
-    say("B4 with one unit for every line, all 41 lines odd multiples of one divisor: m2/m3 %s, with m1/m3 %s; "
-        "so not in the cone-point spectrum: %s" % (g2, g, r["B4"]))
-    r["B5"] = both_equal == 0
-    say("B5 lines whose m2/m3 and m1/m3 sets together lie in one direction's spectrum: %d of 41; none: %s"
-        % (both_equal, r["B5"]))
-    print("  (information) one line at a time: all equal m2/m3 %d, both %d; odd multiples m2/m3 %d, both %d (of 41)"
-          % (c5["m2/m3"], c5["both"], c6["m2/m3"], c6["both"]), flush=True)
+    print("  (information, post hoc) slope by slope, of 41: all equal, m2/m3 %d, with m1/m3 %d; odd multiples of "
+          "their gcd, m2/m3 %d, with m1/m3 %d" % (c5["m2/m3"], c5["both"], c6["m2/m3"], c6["both"]), flush=True)
+    print("  (information, post hoc) one unit for all 41 slopes, odd multiples of one divisor: m2/m3 %s, with m1/m3 %s"
+          % (odd_multiples(allpos2), odd_multiples(allpos)), flush=True)
     if CONTROL:
         caught = not any(r.values())
-        print("CONTROL: the checks %s the errors made on purpose (B1-B5 each fail: %s)"
+        print("CONTROL: the checks %s the errors made on purpose (B1-B3 each fail: %s)"
               % ("caught" if caught else "MISSED", caught))
         return 1 if caught else 0
-    say("VERDICT: the claim holds (B1-B5): %s; failing: %s" % (all(r.values()), [k for k, v in r.items() if not v]))
+    say("VERDICT: the claim holds (B1-B3): %s; failing: %s" % (all(r.values()), [k for k, v in r.items() if not v]))
     return 0 if all(r.values()) else 1
 
 
