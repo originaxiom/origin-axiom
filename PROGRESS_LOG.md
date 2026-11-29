@@ -20961,3 +20961,11 @@ meantime made the check stale. Now, if main moved only in places the banking doe
 top of main as it stands and only the quick checks run again; if main touched its own files, it stops and says so.
 
 0 of 19.
+
+## 2026-11-28 — Each seat hears its own notices without main (S306p)
+
+**What happened.** After each round of the intake, main used to tell each seat by hand what concerned it: a check refused,
+a card not filed, a disagreement at banking. The intake now keeps these notices with its own record, and each seat's
+listener shows the ones that concern that seat, once each.
+
+0 of 19.

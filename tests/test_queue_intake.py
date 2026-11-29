@@ -348,3 +348,31 @@ def test_the_chain_goes_on_after_a_wait_while_a_card_waits_on_a_seat_m84(tmp_pat
     wait, dispatch = steps.split("      - name: Dispatch the next round\n", 1)
     assert "if: ${{ needs.round.outputs.again != 'true' && needs.round.outputs.wait == 'true' }}" in wait
     assert "run: sleep 1200" in wait and "gh workflow run intake.yml --ref main" in dispatch
+
+
+def test_the_round_s_notices_are_kept_once_each_on_the_queue_s_branch_m87(tmp_path):
+    """main's M87 D: each report line that names a card, or a seat's card file, is kept in queue/NOTICES.jsonl once; a
+    quiet round adds nothing; the file is written inside the round's manifest"""
+    report = ["the network guard: unshare, as nobody", "Q0001 REPRODUCED (deciding: True)",
+              "origin/seat/a relays/claims/CLAIM_x.md: not filed, its seat code '' is not a seat code; to be told to its seat",
+              "the next round: needed (...)"]
+    one = IN.notices_after("", report, "2026-11-28T20:00:00Z")
+    got = [json.loads(l) for l in one.splitlines()]
+    assert [(e["card"], e["branch"]) for e in got] == [("Q0001", None), (None, "seat/a")]
+    assert got[0] == {"at": "2026-11-28T20:00:00Z", "card": "Q0001", "branch": None, "text": "Q0001 REPRODUCED (deciding: True)"}
+    assert IN.notices_after(one, report, "2026-11-28T21:00:00Z") == one          # a quiet round adds nothing
+    two = IN.notices_after(one, report + ["Q0001 OFFERED to fam1-v1-unset-03 on chat1/web-seat"], "2026-11-28T21:00:00Z")
+    assert two.startswith(one) and len(two.splitlines()) == 3
+    q = tmp_path / "q"
+    assert IN.write(q, {}, "", {}, notices=two) == [] and (q / IN.NOTICES).read_text() == two
+    assert IN.manifest_problems(q) == []
+
+
+
+def test_the_round_s_command_writes_its_notices_m87():
+    """the command's own path: the notices are made from the round's report and written with the round (a change that
+    drops them is caught here)"""
+    src = (ROOT / "scripts" / "queue" / "intake.py").read_text(encoding="utf-8")
+    body = src[src.index("def main(argv):"):]
+    assert "notices = notices_after(old.read_text(encoding=\"utf-8\") if old.is_file() else \"\", report, at)" in body
+    assert "bad = write(qdir, cards, log_text, attached, before, notices=notices)" in body

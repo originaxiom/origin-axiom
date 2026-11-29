@@ -254,8 +254,36 @@ def queue_asks(cards, log_entries, code, banking):
                                          "(it is refused if it was sighted before both seals were in, K1)" % cid
         if rec.get("seat_code") == code and n > 1:
             word = "RETURNED, with its reasons" if status in RETURNED else "now %s" % status
+            if status == "SPLIT":
+                word = "SPLIT: the banking seats differ, and it waits for its settlement in queue/SETTLEMENTS.json on main"
             asks["own:%s:%d" % (cid, n)] = "%s (your card %s) is %s: %s" % (cid, rec.get("card_path"), word, note)
+        # ADDED 2026-11-28 (main's M87 D): a banking seat is told how a card it banked ended
+        if roles and status in BANKED and any(h.get("status") == "AT_BANKING" for h in hist):
+            asks["banked:%s:%s" % (cid, status)] = "%s, which you bank as %s, is now %s: %s" % (
+                cid, " and ".join(roles), status, note)
     return asks
+
+
+BANKED = ("VERIFIED", "RETURNED", "REFUSED", "SPLIT")
+
+
+def notices_for(notices, cards, code, banking, branches):
+    """{key: line}: the round's notices (queue/NOTICES.jsonl) that concern the seat (main's M87 D): those of its own cards,
+    of the cards ever offered to it, of the cards it banks, and of the card files on its branches"""
+    roles = any(isinstance(s, dict) and s.get("code") == code for s in (banking or {}).values())
+    mine = set()
+    for cid, rec in cards.items():
+        hist = rec.get("history") or []
+        if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and code in str(h.get("note") or "") for h in hist) \
+                or (roles and any(h.get("status") == "AT_BANKING" for h in hist)):
+            mine.add(cid)
+    out = {}
+    for e in notices:
+        if (e.get("card") in mine) or (e.get("branch") in branches):
+            import hashlib
+            out["notice:%s" % hashlib.sha256(str(e.get("text")).encode("utf-8")).hexdigest()[:16]] = \
+                "notice of the round of %s: %s" % (e.get("at"), e.get("text"))
+    return out
 
 
 def look_queue(seat, cwd, remote, peek):
@@ -297,6 +325,19 @@ def look_queue(seat, cwd, remote, peek):
     except ValueError:
         banking = {}
     asks = queue_asks(cards, entries, code, banking)
+    # main's M87 D: the round's notices that concern the seat
+    rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
+    notices = []
+    for line in (nt.splitlines() if rc == 0 else []):
+        try:
+            notices.append(json.loads(line))
+        except ValueError:
+            pass
+    try:
+        branches = {b for b, c in (json.loads(codes_text).get("codes") or {}).items() if c == code}
+    except ValueError:
+        branches = set()
+    asks.update(notices_for(notices, cards, code, banking, branches))
     mem = memory(cwd)
     state_file = mem / ("%s.queue.json" % seat)
     state, why = recall(state_file, {"shown": []})

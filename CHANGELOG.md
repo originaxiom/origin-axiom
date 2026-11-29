@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)
+
+- **`scripts/queue/intake.py`:** each line of the round's report that names a card, or a card file on a seat's branch, is
+  kept in `queue/NOTICES.jsonl` on the queue's branch, once, with the round's time; a quiet round adds nothing.
+- **`scripts/seats/listen.py`:** a seat's listener shows the notices that concern it (its own cards, the cards offered to
+  it or banked by it, the card files on its branches), each once. A banking seat is told how each card it banks ends,
+  and a producer that its card is split and waits for main's settlement. Its offers and returns were already told (M86).
+- **Tests** in `tests/test_queue_intake.py` and `tests/test_seat_listener_queue.py`; each rule, taken out, fails a test.
+
 ## S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)
 
 - **`scripts/queue/land.py`:** when the checks hold, the landing looks at main again. If main moved while the suite ran

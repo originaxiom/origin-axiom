@@ -155,3 +155,47 @@ def test_a_seat_that_banks_nothing_is_not_asked_for_a_seal():
     assert set(L.queue_asks({"Q0005": card}, seals, ME, BANKING)) == {"banking:Q0005", "seals:Q0005"}
     assert L.queue_asks({"Q0005": card}, seals, "fam3-v1-high-01", BANKING) == {}
     assert set(L.queue_asks({"Q0005": card}, seals, V2, BANKING)) == {"banking:Q0005", "seals:Q0005"}
+
+
+def _write_notices(origin, notices):
+    _git(origin, "checkout", "-q", "queue")
+    (origin / "queue").mkdir(exist_ok=True)
+    (origin / "queue" / "NOTICES.jsonl").write_text("".join(json.dumps(n) + "\n" for n in notices), encoding="utf-8")
+    _git(origin, "add", "-A")
+    _git(origin, "commit", "-q", "-m", "notices")
+    _git(origin, "checkout", "-q", "main")
+
+
+def test_a_seat_hears_the_round_s_notices_of_its_own_cards_offers_and_branches_and_no_others_m87(tmp_path):
+    """main's M87 D: no notice waits for main to write a page. The round's notices (queue/NOTICES.jsonl) reach the seat they
+    concern: its own card's, a card offered to it, a card on its branch not filed; another seat's do not"""
+    origin, clone = _setup(tmp_path)
+    _listen(clone)
+    cards = {"Q0001": _card("Q0001", "OFFERED", OTHER, [("FILED", ""), ("OFFERED", "offered to `%s` on audit/x" % ME)]),
+             "Q0002": _card("Q0002", "REPRODUCED", ME, [("FILED", ""), ("REPRODUCED", "the rerun")]),
+             "Q0009": _card("Q0009", "OFFERED", OTHER, [("FILED", ""), ("OFFERED", "offered to `%s` on agy/x" % V2)])}
+    _write_queue(origin, cards)
+    _listen(clone)                                                     # the asks of the cards, read once
+    _write_notices(origin, [
+        {"at": "t1", "card": "Q0001", "branch": None, "text": "Q0001: the peer note on origin/audit/x is refused: its hash"},
+        {"at": "t1", "card": "Q0002", "branch": None, "text": "Q0002 left for the next round (3 cards rerun in this one)"},
+        {"at": "t1", "card": "Q0009", "branch": None, "text": "Q0009: the peer note on origin/agy/x is refused: not yours"},
+        {"at": "t1", "card": None, "branch": "s/a", "text": "origin/s/a relays/claims/CLAIM_x.md: not filed, its seat code"},
+        {"at": "t1", "card": None, "branch": "o/b", "text": "origin/o/b relays/claims/CLAIM_y.md: not filed, another's"}])
+    r = _listen(clone)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "notice of the round of t1: Q0001: the peer note on origin/audit/x is refused" in r.stdout
+    assert "Q0002 left for the next round" in r.stdout and "CLAIM_x.md: not filed" in r.stdout
+    assert "Q0009" not in r.stdout and "CLAIM_y.md" not in r.stdout
+    assert _listen(clone).returncode == 3                              # each notice once
+
+
+def test_a_banking_seat_is_told_how_a_card_it_banks_ends_and_a_producer_of_its_split_m87():
+    hist = [("FILED", ""), ("AT_BANKING", "to banking"), ("SPLIT", "the banking verdicts: ACCEPT and RETURN")]
+    card = _card("Q0007", "SPLIT", OTHER, hist)
+    asks = L.queue_asks({"Q0007": card}, [], ME, BANKING)
+    assert asks == {"banked:Q0007:SPLIT": "Q0007, which you bank as V1, is now SPLIT: the banking verdicts: ACCEPT and RETURN"}
+    assert L.queue_asks({"Q0007": card}, [], "fam3-v1-high-01", BANKING) == {}
+    own = L.queue_asks({"Q0007": card}, [], OTHER, BANKING)
+    assert own["own:Q0007:3"].startswith("Q0007 (your card relays/claims/CLAIM_Q0007.md) is SPLIT: the banking seats differ, "
+                                         "and it waits for its settlement in queue/SETTLEMENTS.json on main")

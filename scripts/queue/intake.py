@@ -633,9 +633,36 @@ def _script_path(root, rec):
 
 
 MANIFEST = ".round_manifest.json"
+# ADDED 2026-11-28 (main's M87 D, the author's order that no notice waits for main to write a page): the round's notices,
+# kept on the queue's branch. Each line of the round's report that names a card, or a card file on a seat's branch, is
+# appended once (a line already there is not again), so a quiet round adds nothing; each seat's listener shows the notices
+# of its own cards, of the cards offered to it or banked by it, and of its branches (scripts/seats/listen.py).
+NOTICES = "NOTICES.jsonl"
+NOTICE_CARD = re.compile(r"^(Q\d{4,})\b")
+NOTICE_BRANCH = re.compile(r"^origin/(\S+) (relays/claims/\S+): ")
 
 
-def write(qdir, cards, log_text, attached, before=None):
+def notices_after(old_text, report, at):
+    """the notices' file after this round: the old one, then each report line that names a card or a seat's card file and
+    is not there already, as {at, card, branch, text}"""
+    seen = set()
+    for line in (old_text or "").splitlines():
+        try:
+            seen.add(json.loads(line)["text"])
+        except (ValueError, KeyError, TypeError):
+            continue
+    new = []
+    for r in report:
+        c, b = NOTICE_CARD.match(r), NOTICE_BRANCH.match(r)
+        text = r[:2000]
+        if not (c or b) or text in seen:
+            continue
+        seen.add(text)
+        new.append({"at": at, "card": c.group(1) if c else None, "branch": b.group(1) if b else None, "text": text})
+    return (old_text or "") + "".join(json.dumps(e, sort_keys=True, ensure_ascii=False) + "\n" for e in new)
+
+
+def write(qdir, cards, log_text, attached, before=None, notices=None):
     """write the round's queue: refused when the folder changed while the round ran (`before`, its snapshot at the start),
     and closed by a manifest of what the round wrote, which the record job checks (main's M62). -> problems, [] when done"""
     qdir = pathlib.Path(qdir)
@@ -652,6 +679,8 @@ def write(qdir, cards, log_text, attached, before=None):
         (qdir / "checks" / ("%s.json" % cid)).write_text(json.dumps(check, indent=1, ensure_ascii=False) + "\n",
                                                         encoding="utf-8")
     (qdir / "SIGHTINGS.jsonl").write_text(log_text, encoding="utf-8")
+    if notices is not None:                                  # main's M87 D
+        (qdir / NOTICES).write_text(notices, encoding="utf-8")
     written = {k: v for k, v in snapshot(qdir).items() if k != MANIFEST}
     (qdir / MANIFEST).write_text(json.dumps(written, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     return []
@@ -685,13 +714,16 @@ def main(argv):
         print(__doc__)
         return 1
     before = snapshot(qdir)
+    at = arg("--at") or _now()
     cards, log_text, attached, report, status = round_(
-        qdir, at=arg("--at"), limit=int(arg("--limit", RR.TIME_LIMIT)), max_cards=int(arg("--max-cards", MAX_CARDS)),
+        qdir, at=at, limit=int(arg("--limit", RR.TIME_LIMIT)), max_cards=int(arg("--max-cards", MAX_CARDS)),
         allow_static="--allow-static-guard" in argv)
     for line in report:
         print(line)
     if status == 0 and "--write" in argv:
-        bad = write(qdir, cards, log_text, attached, before)
+        old = pathlib.Path(qdir, NOTICES)
+        notices = notices_after(old.read_text(encoding="utf-8") if old.is_file() else "", report, at)
+        bad = write(qdir, cards, log_text, attached, before, notices=notices)
         for b in bad:
             print(b)
         if bad:

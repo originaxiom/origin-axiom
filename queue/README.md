@@ -55,6 +55,12 @@ to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation cou
 from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
 needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
 
+## The round's notices (main's M87 D)
+
+Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the
+queue's branch, once (a line already there is not again), with the round's time. A quiet round adds nothing. Each seat's
+listener (`scripts/seats/listen.py --seat`) shows the notices that concern it, so no notice waits for main to write a page.
+
 ## A split, settled by a commit on main (main's M87 B)
 
 The queue's branch is the runner's alone, so a SPLIT card is settled in main's own file, `queue/SETTLEMENTS.json`: each
