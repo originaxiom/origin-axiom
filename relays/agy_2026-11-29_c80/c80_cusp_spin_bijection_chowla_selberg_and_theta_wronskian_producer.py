@@ -210,34 +210,27 @@ def run_e2_e3_chowla_selberg_432_and_spin_cancellation(flip_spin_sign_control=Fa
     # 1. Symbolic proof over Q(omega) at j(lam) = 0 (lam^2 - lam + 1 = 0):
     lam = sp.Symbol("lam")
     j_num = 256 * ((lam ** 2 - lam + 1) ** 3)
-    w = sp.exp(2 * sp.pi * sp.I / 3)
-    # Roots of lam^2 - lam + 1 = 0 are -w and -w^2!
+    w = sp.Rational(-1, 2) + sp.I * sp.sqrt(3) / 2
+    w_conj = sp.Rational(-1, 2) - sp.I * sp.sqrt(3) / 2
     lam_root = -w
-    j_vanishes = (sp.simplify(j_num.subs(lam, lam_root)) == 0)
-    # |lam_root|^2 = (-w)*(-w^2) = 1, |1 - lam_root|^2 = (1 + w)*(1 + w^2) = (-w^2)*(-w) = 1!
-    abs_lam_eq_1 = (sp.simplify(lam_root * (-w ** 2) - 1) == 0 and sp.simplify((1 - lam_root) * (1 + w ** 2) - 1) == 0)
-    # With |th10|^4 = |lam| |th00|^4 = |th00|^4 and |th01|^4 = |1 - lam| |th00|^4 = |th00|^4,
-    # and |th00|^4 |th01|^4 |th10|^4 = 16 |eta|^12 => |th00|^12 = 16 |eta|^12,
-    # ((|th00|^4 + |th01|^4 + |th10|^4)/|eta|^4)^3 = (3 |th00|^4 / |eta|^4)^3 = 27 * (|th00|^12 / |eta|^12) = 27 * 16 = 432!
+    j_vanishes = (sp.simplify(sp.expand(j_num.subs(lam, lam_root))) == 0)
+    abs_lam_eq_1 = (
+        sp.simplify(sp.expand(lam_root * (-w_conj) - 1)) == 0
+        and sp.simplify(sp.expand((1 - lam_root) * (1 + w_conj) - 1)) == 0
+    )
     sym_cube_432 = 27 * 16
 
-    # 2. Symbolic P-631 bosonic y^1 cusp constant vs weight-2 C-symmetry E_2_hat(omega) = 0:
-    # From Q0013 / P-631: in E_{2,lat}(tau) = 2*zeta(2)*y^2 + (pi/3)*y + ..., wait: normalized E_2(s=2) on T^2 has
-    # constant Fourier mode a_0(y) = (pi/3)*y + (zeta(3)/y)? Specifically: E_2^*(tau) = sum' |m*tau + n|^(-4) * y^2 / pi^2
-    # = (pi^2 / 45)*y^2 + (zeta(3) / pi)*y^(-1) => product with weight-1 E_1 or square?
-    # Recall Q0013 Cell K3 exact formula: E_2^{norm}(tau) = (pi/3)*y^(-1)? Wait: in P-631,
-    # E_s(tau) = sum_{(m,n)!=0} (y / |m*tau + n|^2)^s has constant mode c_0(s; y) = 2*zeta(2s)*y^s + 2*sqrt(pi)*(Gamma(s-1/2)/Gamma(s))*zeta(2s-1)*y^(1-s)!
-    # Evaluate c_0(2; y) symbolically in SymPy and square its constant mode c_0(2; y)^2!
+    # 2. Symbolic P-631 bosonic y^1 cusp constant (with P-631's pi^(-s) normalization E_s = sum' (y/(pi|m*tau+n|^2))^s)
+    #    vs weight-2 C-symmetry E_2_hat(omega) = 0:
     y_sym = sp.Symbol("y", positive=True)
-    c0_s2 = 2 * sp.zeta(4) * (y_sym ** 2) + 2 * sp.sqrt(sp.pi) * (sp.gamma(sp.Rational(3, 2)) / sp.gamma(2)) * sp.zeta(3) * (y_sym ** (-1))
+    c0_s2 = 2 * sp.zeta(4) * ((y_sym / sp.pi) ** 2) + 2 * sp.sqrt(sp.pi) * (sp.gamma(sp.Rational(3, 2)) / sp.gamma(2)) * (sp.zeta(3) / (sp.pi ** 2)) * (y_sym ** (-1))
     c0_s2_sq = sp.expand(c0_s2 ** 2)
     y1_coeff = sp.simplify(c0_s2_sq.coeff(y_sym, 1))
     expected_p631_y1 = sp.Rational(2, 45) * sp.pi * sp.zeta(3)
     p631_y1_ok = (sp.simplify(y1_coeff - expected_p631_y1) == 0 and y1_coeff != 0)
 
-    # Weight-2 C-symmetry at tau = omega: C(tau) = -1 / (tau + 1) fixes omega with (omega + 1)^2 = (-w^2)^2 = w != 1!
-    c_fixes_omega = (sp.simplify(-1 / (w + 1) - w) == 0)
-    aut_factor_w2 = sp.simplify((w + 1) ** 2 - w) == 0 and sp.simplify(w - 1) != 0
+    c_fixes_omega = (sp.simplify(sp.expand((-1) - w * (w + 1))) == 0)
+    aut_factor_w2 = (sp.simplify(sp.expand((w + 1) ** 2 - w)) == 0 and sp.simplify(w - 1) != 0)
 
     # 3. Exact integer q-series proof through u^180 (q_mod^30) of Jacobi's abstruse spin cancellation:
     # Let p = u^3 = exp(pi i tau): th00(p)^4 - th01(p)^4 - th10(p)^4 == 0 (in u = exp(pi i tau / 3), th10^4 has powers of p)!
