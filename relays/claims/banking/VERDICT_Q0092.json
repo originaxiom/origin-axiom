@@ -1,0 +1,22 @@
+{
+ "card": "Q0092",
+ "card_commit": "17d8526ad0fb529ea80204fc0d8b8acf86d97f1c",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, reading the claim card alone as M71 allows, in double precision where the card is exact, with every integer read off shown within 1e-8 of it. E1: C = S^-1 L^-1 = -L R^-1 has order 3; sigma = L P = P R, (P R)^2 = L R, traces +1 and -1; P (L R) P = R L, P C P = C^-1; g = L^-1 R^2 has g^4 = I, g (L R) g^-1 = (L R)^-1, g C g^-1 = [[-5, -3], [7, 4]]; the picks are L R -> C, (L R)^-1 -> C^-1, R L -> C^-1 (tr T K = -1 for the pick, -2 for the other). On Weil(N, r) as written (C_3^3 = I, |G|^2 = N), sqrt(3) X_reg Y_reg = -2 for r = +-1 at N = 3, 9, 27, 81, 243, 15, 21, 45 and 0 at N = 5, 7, 11, 13, 17, 25 (this seat's fourteen levels). E2: |O_{3^k}| = 8, 72, 648, 5832, 52488 for k = 2..6; F_k = 2, 3, 3, 3, 3; |Fix p_{LR} p_C| = F_k and |Fix p_{LR} p_C^-1| = 0. With each bundle trace the base fixed count times the fibre trace, sqrt(3) X_b Y_b on O_{3^k} (x) Weil(N, +-1) for N = 3, 9, 27, 81, 243, 15 is -8 at k = 2 and -18 for k = 3..6 with the picked K, +8 and +18 with the unpicked, X_b = +-4 and +-6; it is 0 at N = 5 and 13. So the product is -2 F_k^2: quadratic in F_k, as the card states. E3: on O_27 (x) Weil(3, +-1) J_P^2 = I, J_P L J_P^-1 = R, J_P C J_P^-1 = C^dag, U_g^4 = I and U_g T U_g^dag = T^-1. [X, sqrt(3) Y, sqrt(3) X Y] = [6, -3, -18] at r = +1, [-6, 3, -18] after J_P and at r = -1, and [6, -3, -18] after U_g and after a random unitary. (Conjugation by a unitary leaves every trace fixed, so the last two hold by construction.) E4: on O_243 the kernel A_243 of the action on O_27 has order 243; K_27 = <[p_C, a]> has order 27 and is normal in <p_L, p_R>; it has 216 orbits; A_243 acts on them as a group of order 3 that is central and free (the deck shift z_3); the fixed counts of p_C z_3^j and p_{LR} p_C z_3^j are [3, 3, 3], so tr on (B_0, B_1, B_2) is (3, 0, 0) for both. Scope: this seat's register levels are its own fourteen, not necessarily the card's, and it reproduces E2 by the factorised trace, not by building the bundle. Premises: B1607, among the card's premises, holds the SM seat's W26 (sigma and its mirror rule); main's M71 directs banking all the same. The control replaces g by L R^2: g^4 = I and g (L R) g^-1 = (L R)^-1 fail, and U_g^4 and U_g T U_g^dag are off by 1 and 0.6, exit 1. Deviation from the committed expectation: there the control was also to break the picked -18, but in this code that value does not involve g, so it stays -18.",
+ "script": {
+  "path": "relays/claims/banking/q0092_own.py",
+  "sha256": "d1cd704dc4b2058e",
+  "run_as": "python3 relays/claims/banking/q0092_own.py",
+  "control": "python3 relays/claims/banking/q0092_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "d2d98e84777e61db"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

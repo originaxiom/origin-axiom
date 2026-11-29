@@ -1,0 +1,22 @@
+{
+ "card": "Q0103",
+ "card_commit": "4d6a18967d28ea18c925badc93944f26ec52202c",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, reading the claim card alone as M71 allows, recomputes every stated outcome. S: P_2 = C_omega L C_omega^-1 = R^-1 and P_3 = [[0, 1], [-1, 2]]; each shear fixes only its own line of T_cusp at every p in 2..23; the systoles are as written; R_p is one C_omega-orbit of size 3 only at p = 5; U_1, U_2, U_3 are all parabolic only at p = 5, where each fixes one line and the three lines are R_p (exact-match primes [5]); the Jacobian of W_{6,tr} at (3, 3, 3) has eigenvalues 14, 5, 5 (sympy, exact). P: on Vecs(p), Rays(p) and P^1(F_p) for all nine primes W_{6,omega} commutes with C_{3,omega}, and tau W tau = W with tau C_3 tau = C_3^2 as exact integer identities, so tau intertwines H_1 and H_2 and the charged charpolys are equal (the mirror pairing). dim ker_Q(W^2 - 3W + I) by exact integer rank: golden on Vecs and Rays at p = 5 and 23, on P^1 at p = 23 only; so the pure-cover golden primes are [5] (dims 4, 4, 0 at p = 5). B: O_27 has 72 points; C_tr = R_tr^-1 L_tr; S^2 = -I and S^2 R^-1 L = -C_0; the signed-line action on Leg(5) agrees with the ray action; g_{C_3} has order 3 and commutes with W_{6,diag}; d_0 = d_1 = 144; after matching the doubled charged spectrum against the neutral one, the unpaired part has degree 8 with roots +-3 +- sqrt(5), each twice, the roots of (y^2 - 6y + 4)^2 (y^2 + 6y + 4)^2 (to 1e-6, numerically). E: E_{phi^2} is 2-dimensional in Leg(5); Leg(5) is invariant under W, tau and C_3; the T_leg basis is as written; on a 241 x 241 (theta, alpha) grid W_sys / W_cusp = phi^2 and both SOS identities for 3/10 - I_4 and 11/90 - I_6 hold to machine precision; the C_3-orbit of e_+ stays in E_{phi^2} at theta = 0, 60, 120 degrees, real, with I_6 = 11/90 at each, the 3-element orbit. Scope: the B check is O_27 x Leg(5) only, not the other fibres for p in {2, 3, 5, 7}; the unpaired roots are numerical, not a factorisation in Z[y]. The control replaces R by R^T = L in W_{6,omega}: the golden kernel is lost at p = 5 (dims 0, 0, 0) and the pure-cover list becomes empty, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0103_own.py",
+  "sha256": "2d8b89d169a7d8ef",
+  "run_as": "python3 relays/claims/banking/q0103_own.py",
+  "control": "python3 relays/claims/banking/q0103_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "340efb287e70cfac"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

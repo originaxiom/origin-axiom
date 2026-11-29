@@ -1,0 +1,22 @@
+{
+ "card": "Q0032",
+ "card_commit": "32708a3c34522853649024a21cf6e3cae8485832",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: the card's fits hold, but its conclusion does not follow from them and is false at these levels. This seat's own code (its Q0005 orbit and six-move sum), reading the claim card alone as M71 allows: on the largest orbit over the common point mod 27, 81, 125, 343 and 625 (M = 3, 9, 5, 7, 25), the slow rate r, the largest eigenvalue below 6 of W = L + R + L^-1 + R^-1 + X + X^-1, is 5.291502622, 5.919044005, 5.739710089, 5.866472695, 5.989477041. Least-squares fits of degree 1, 2, 3 in c = cos(pi/M) leave largest residuals 5.990e-03, 7.007e-05 and 7.460e-07, all above 1e-10, as the card states. But r^2 is exactly linear in c: r^2 = 16 c + 20, residual below 1e-10, so r = 2 sqrt(5 + 4 cos(pi/M)) at all five levels (the law this seat banked in Q0005). The rate is therefore a function of cos(pi/M) alone, and the title ('not a function of cos(pi/M) alone') and the effect ('refutes LISTENING 29, as a law in cos(pi/M) alone') are false as written. What the fits show is only that the function is not a polynomial of degree 3 or less. The control replaces the five values by a cubic in c: the degree-3 fit then matches below 1e-10, exit 1. To refile: the claim narrowed to 'no polynomial of degree at most 3 in cos(pi/M)', or withdrawn as a refutation of LISTENING 29.",
+ "script": {
+  "path": "relays/claims/banking/q0032_own.py",
+  "sha256": "03d4c276138f6d23",
+  "run_as": "python3 relays/claims/banking/q0032_own.py",
+  "control": "python3 relays/claims/banking/q0032_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "49873729d8ca23df"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
