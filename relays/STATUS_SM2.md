@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
 state: blocked
-on: every card at banking sealed; 20 verdicts held until both seals of each are sighted; Q0019 blocked (see below)
+on: 2026-11-29T04:44Z, sealed Q0060, Q0064, Q0066
 needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -152,3 +152,4 @@ Q0036: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) 
 Q0047: EXPECT c537b4bd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0051, Q0054: EXPECT b4805c71; scripts and outputs (static check passed); SEALs; verdicts (RETURN) held.
 Q0070: EXPECT; script, SnapPy's frozen answers and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0060, Q0064, Q0066: EXPECT 6aff3afd; scripts and outputs 4295e363 (static check passed); SEALs; verdicts (RETURN) held.
