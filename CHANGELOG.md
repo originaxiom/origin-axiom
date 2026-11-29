@@ -1,5 +1,19 @@
 # Changelog
 
+## S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)
+
+- **`frontier/B2020_review_90_entered_eight_of_nine_plants_caught_and_the_frameworks_landings_read/`**, with its sealed plant list
+  (SHA-256 `ffe5493a…`) and its lock: three cold readers of the window `47ece044b` to `a2229a93f` (the framework's landings,
+  the law map's ten changed rows, main's two frontier cards, B2019) caught eight of nine plants; the missed one, C2, had a
+  true reading (R90-4).
+- **Mended:** main's hand card checks each product within 1e-9 (`relays/claims/main_frontier/hand_and_arrow.py` at
+  `cfde962bf`) and names its three ticks in the title; the LAW_MAP row of B1953 ("every test fails"); B1426's lane survey
+  (the queue's branch recorded, not counted); B1457's test (a nine-digit pin).
+- **Held and owed:** main's card Q0052 asserts less than it claims (R90-2). **To the builder (M88):** the queue's code
+  findings and a path to withdraw a card (R90-1).
+- **`docs/progress/REVIEWS.md`:** Review 90's entry, anchor `a2229a93f`; R89-4 met; R88-2 carried; R87-3, R87-6 and R87-7
+  moved whole to P-881. The six views refreshed; the atlas data rebuilt.
+
 ## S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)
 
 - **`relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md`**, its decisive script

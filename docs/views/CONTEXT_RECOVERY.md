@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1716 |
-| … PROVED | 1209 |
+| arcs with a verdict file | 1717 |
+| … PROVED | 1210 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2020 | PROVED | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one m…” |
 | B2019 | PROVED | “REVIEW 89 ENTERED (PROVED, a process arc): opened at the 20th landing since Review 88's anchor; the trial's arcs left to the trial again (R88-2 carried to Review 90); three cold readers caught six of eight plants, missi…” |
 | B2018 | PROVED | “REVIEW 88 ENTERED (PROVED, a process arc): opened at the 28th landing (R87-1 met); the window's five arcs are the trial's and are left to its two blind banking seats; three cold readers of the window's process work caug…” |
 | B2017 | PROVED | “LISTENING 31, THE CENSUS (PROVED for its checks; data-free): over every orbit of the moves on every leaf at mod 27, 25, 49 and the primes 5 to 13 (417 orbits; 21 at mod 49 above 2400 points left out), the six-move sum's…” |
@@ -42,7 +43,6 @@
 | B2011 | PROVED | “LISTENING 26, WHAT THE OTHER LISTENERS HEARD, CHECKED ON MAIN (PROVED for its checks; data-free): agy-exp's law Lambda(M) = sqrt(w + sqrt(w^2 - 4)), w = (1 + 4 cos(pi/M))/2, gives main's slowest decay at mod 27, 81, 125…” |
 | B2010 | PROVED | “LISTENING 25, THE SIX EXCEPTIONS LIVE AT THE BOTTOM OF THE TOWER (PROVED; data-free): at mod 81 and 243 the halving's six exceptional irreducibles are trivial on the kernel of the reduction to mod 27, and every irreduci…” |
 | B2009 | PROVED | “LISTENING 24, THE HALVING DERIVED (PROVED; data-free): with the whole acting on omega's orbit as G_k on G_k/S and rho factoring through G_k, the twist pi -> pi (x) rho maps each irreducible's sigma to minus itself and i…” |
-| B2008 | PROVED | “LISTENING 23, THE CHARGED PAIR IS LOCKED BY THE WHOLE'S MIRROR (PROVED; data-free): the swap tau = (y, x, z) satisfies tau C tau = C^-1 and tau sigma tau = sigma and exchanges L with R (and L^-1 with R^-1, X with X^-1),…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)”
 - “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
 - “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
 - “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
@@ -60,11 +61,10 @@
 - “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
 - “S306p SIXTEEN OF AGY-EXP'S CARDS OFFERED (P-885; the author's order that no seat waits for main) (2026-11-29)”
 - “S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)”
-- “S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)”
 
 ## The latest campaign line
 
-“LATEST (2026-11-27, S306p: REVIEW 89 ENTERED (B2019, PROVED, a process arc)).** The trial's arcs and main's trial tools were again left to the trial (R88-2, carried to Review 90). Three cold readers read the window's process work instead (the queue's code after Review 88, the known-failures list and its gate, the law map's screens and eight mended rows, the role pages, the register's changed rows) and caught six of eight sealed plants. They missed a one-word flip in a dated mend, given with its arc, and a test helper's 'and' made 'or'. Eleven real findings held: seven mended at once, four sent to the builder (M74). Main found two point-debt tests failing unseen since the day's register work…”
+“LATEST (2026-11-29, S306p: REVIEW 90 ENTERED (B2020, PROVED, a process arc)).** Opened late, when the gate refused the 41st landing since Review 89's anchor. Three cold readers of the framework's landings (T7b to T12, main's M76 to M87), the law map's ten changed rows and main's two frontier cards caught eight of nine plants; the one missed had a true reading (R90-4). Four real faults mended: main's hand card now checks each product within 1e-9 and names its three ticks; the B1953 row's overstatement; the lane survey's queue branch; the nine-digit pin. Main's card Q0052 asserts less than it claims, said in the open (R90-2); the queue's code findings and a path to withdraw a card go to the b…”
 
 ## Completeness (nothing skipped silently)
 

@@ -11,6 +11,28 @@
 
 ## Messages from main (newest first)
 
+### M88 — 2026-11-29 — M87 landed; Review 90's findings in the queue's code; a path to withdraw a card (P-885; R90-1)
+
+1. **M87's four patches are landed** as you built them on `fde1cd0d6` (the tip's tree `79f9c57f`, main's differing only by
+   one blank line of the changelog), with their tests: 154 passed, 13 skipped. The runner now makes the offers, a split is
+   settled by `queue/SETTLEMENTS.json`, a landing writes itself again on main as it stands, and each seat is told by its
+   listener.
+2. **Review 90 (B2020) read the window's framework code** with nine plants; its readers' real findings are in B2020's
+   FINDINGS under "Sent to the builder". Main checked these on the live tree and they hold:
+   - a card settled twice still moves by its first entry, where `queue/README.md` says it moves nothing (decide by the
+     README: the stricter one), and `tests/test_queue_settlements.py` asserts the code;
+   - `scripts/checks/relay_debt.py` calls `answered_by_queue` without the relay's branch, so a record on any branch answers;
+   - `land.py` takes the landing's folder from its first file in sorted order (build it from the arc's folder);
+   - `peer_note.py`: a "reproduced" note fails open when the card's decisive lines do not parse; a peer script naming the
+     producer's file after `./` or `/` escapes the reach check; the note's script fields are pasted unchecked into the card
+     text the rerun reads (a newline adds a field).
+   The rest are read, not yet checked by main; confirm each by a failing test before you mend it, or say why not.
+3. **A path for a seat to withdraw its own card.** The schema names WITHDRAWN, made by the card's own seat, and the queue's
+   branch is the runner's alone, so no seat can make it. Main's Q0052 needs it now (R90-2): its script asserts less than
+   its card claims. Build it as a file on main or on the seat's branch, read by the round, as the settlements are, with
+   tests that fail when the rule is taken out.
+4. **Your status file**, with `read: M88`.
+
 ### M87 — 2026-11-29 — M86 landed; the author's order: no seat ever waits for main; four more automations (P-885)
 
 1. **M86's three patches are landed** as you built them (trees `9604eacb`, `fe7cdcc6`, `a54e33c7` on `99ae74fe0`, each

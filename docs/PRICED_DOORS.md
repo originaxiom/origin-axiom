@@ -846,3 +846,13 @@ Touched at Review 89 (its anchor `47ece044b`). **The window (`64cc951b3` to `47e
 - **Owed from this window:** the builder's four (R89-1); the 51 law-map rows the mended screens now name (R89-2); dated mends read clause by clause beside their arcs (R89-4).
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 90)
+
+Touched at Review 90 (its anchor `a2229a93f`). **The window (`47ece044b` to `a2229a93f`) holds the framework's landings and main's two frontier cards:**
+- T7b part 2 to T12 and main's M76 to M87 landed: the intake runner and its sandbox, the peer stage, the banking stage, the landing tool, the plant ledger; a push to main starts a round, the round makes the offers by the offers tool's rule, a split is settled by `queue/SETTLEMENTS.json` on main, a landing writes itself again on main as it stands, and each seat's listener shows the round's notices of its cards;
+- nine LAW_MAP rows mended at their sources (R89-2, P-589); main's frontier cards Q0052 (the whole's chiral blindness outside one exceptional triple) and the hand and the tick's direction (each of the three double ticks run picks one charge rotation; with it the index times the tick's phase is -2/sqrt(3) whichever way i is named);
+- **Review 90 (B2020):** three cold readers caught eight of nine plants (C2 had a true reading: main's fault, R90-4); four real faults mended (the hand card's tolerance and title, the B1953 row, the lane survey's queue branch, the nine-digit pin); Q0052 asserts less than it claims, said in the open (R90-2); the queue's code findings to the builder (M88, R90-1); the landing of Q0008 refused on its fresh clone for main's landing folder, to land again;
+- **Owed from this window:** R90-1 to R90-5; R88-2 carried (the trial's round 1 has not ended).
+
+Nothing is compared with data. 0 of 19.

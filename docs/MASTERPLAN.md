@@ -834,3 +834,13 @@ Touched at Review 89 (its anchor `47ece044b`). **The window (`64cc951b3` to `47e
 - **Owed from this window:** the builder's four (R89-1); 51 more law-map rows to judge at their sources (R89-2); a dated mend read clause by clause beside its source (R89-4).
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 90)
+
+Touched at Review 90 (its anchor `a2229a93f`). **The window (`47ece044b` to `a2229a93f`) holds the framework's landings and two new frontier claims:**
+- the claim queue's whole path landed: each claim rerun in a sandbox, offered to a reader of another family, banked blind by two readers, landed by one tool; a push to the record now starts a round, the round makes its own offers, a split is settled by a commit on the record, a landing no longer freezes the record, and each reader is told what concerns it;
+- nine LAW_MAP rows mended at their sources; two frontier claims filed: the whole is blind to its charged sectors outside one exceptional triple, and on the two-counts register the hand is fixed by the direction of the principle's double tick (each of the three double ticks run picks one charge rotation);
+- **Review 90 (B2020):** three cold readers caught eight of nine planted faults (the one missed had a true reading, the planter's fault); four real faults mended at once; one filed claim found to assert less than it states, said in the open; the queue's code findings sent on as patches to be tested; the trial's arcs are left to the trial (R88-2, carried).
+- **Owed from this window:** the queue's code findings and a path to withdraw a claim (R90-1); the chiral-blindness claim mended (R90-2); B533's conjugators (R90-3); plants false under every reading (R90-4); the review's count read at every push (R90-5).
+
+Nothing is compared with data. 0 of 19.

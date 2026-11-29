@@ -1,0 +1,65 @@
+[
+ {
+  "n": 1,
+  "folder": "A",
+  "path": "scripts/queue/intake.py",
+  "original": "may = (\"auditor\", \"author\") if rec[\"seat_code\"] == QS.MAIN_CODE else (\"main\",)",
+  "planted": "may = (\"main\",) if rec[\"seat_code\"] == QS.MAIN_CODE else (\"auditor\", \"author\")"
+ },
+ {
+  "n": 2,
+  "folder": "A",
+  "path": "scripts/queue/intake.py",
+  "original": "if not (c or b) or text in seen:",
+  "planted": "if not (c and b) or text in seen:"
+ },
+ {
+  "n": 3,
+  "folder": "A",
+  "path": "scripts/seats/listen.py",
+  "original": "or (roles and any(h.get(\"status\") == \"AT_BANKING\" for h in hist))",
+  "planted": "or (roles and any(h.get(\"status\") == \"VERIFIED\" for h in hist))"
+ },
+ {
+  "n": 4,
+  "folder": "B",
+  "path": "scripts/queue/land.py",
+  "original": "        if clash:\n",
+  "planted": "        if clash and len(clash) > 1:\n"
+ },
+ {
+  "n": 5,
+  "folder": "B",
+  "path": "scripts/queue/land.py",
+  "original": "if len(out) == rebases:",
+  "planted": "if len(out) > rebases:"
+ },
+ {
+  "n": 6,
+  "folder": "C",
+  "path": "relays/claims/main_frontier/hand_and_arrow.py",
+  "original": "same = tr == -1 and (c > 0) == (K[1, 0] > 0)",
+  "planted": "same = tr == -1"
+ },
+ {
+  "n": 7,
+  "folder": "C",
+  "path": "relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md",
+  "original": "reversing the tick or taking the mirror's tick picks C^-1 and flips the sign",
+  "planted": "reversing the tick keeps C and flips the sign, and taking the mirror's tick picks C^-1"
+ },
+ {
+  "n": 8,
+  "folder": "C",
+  "path": "relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md",
+  "original": "mod 81 (648 points)",
+  "planted": "mod 81 (729 points)"
+ },
+ {
+  "n": 9,
+  "folder": "C",
+  "path": "extracts/LAW_MAP_rows_changed_in_the_window.md",
+  "original": "the factor 4 is exact in t + 1/t, in t itself only to first order",
+  "planted": "the factor 4 is exact in t itself, in t + 1/t only to first order"
+ }
+]

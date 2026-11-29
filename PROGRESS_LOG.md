@@ -20978,3 +20978,11 @@ SL(2, Z), so at every level at once. With the picked rotation, the index times t
 way i is named. The forward tick picks the record's C; reversing the tick or taking the mirror's picks C^-1. A first
 draft said "fixed by the tick's direction" without the charge rotation's part, and was mended before it was pushed.
 Filed as a card for the seats to verify; it decides nothing on its own.
+
+## 2026-11-29 — Review 90 entered (S306p)
+
+The review opened late, when the gate refused the 41st landing since Review 89. Three cold readers of the framework's
+landings and of two new frontier cards caught eight of nine planted faults. The one missed was a plant of main's with a
+true reading. Four real faults are mended. One of main's filed cards, Q0052, is found to decide less than it states; this
+is said in the open, and its mending waits for a way to withdraw a card. The queue's code findings go to the builder.
+

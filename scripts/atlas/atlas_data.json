@@ -19007,6 +19007,23 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2020": {
+   "slug": "review 90 entered eight of nine plants caught and the frameworks landings read",
+   "motifs": [
+    "coupling",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B533"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B202": {
    "slug": "silver avariety",
    "motifs": [

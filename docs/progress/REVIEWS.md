@@ -9475,6 +9475,55 @@ control.
 - [x] R89-1: the builder's four from Review 89 (M74): the rerun without `-E`, so its hash seed holds, tested on a script that prints a set of strings; a test of discovery's ancestor rule with a real non-ancestor; a test of a swap along the known-failures list's history; `baseline.py`'s docstring (owner: the builder, then cc; source: B2019) [met 2026-11-28: the builder's patch 0005, verified and landed; harvest row 2062]
 - [x] R89-2: the 51 law-map rows the mended screens now name, outside the trial's arcs, judged at source as the day's 69 were (owner: cc; source: B2019, P-589) [met 2026-11-28: 9 mended in place with their dated notes, 42 current, none unsure; P-589's note]
 - [x] R89-3: the point-debt gate's tests run at every landing that touches the register, its gate or the test (owner: cc; source: B2019) [met 2026-11-27: the landing tool runs `tests/test_point_debt_gate.py` then, and both tests that had failed unseen are mended]
-- [ ] R89-4: a reader of a dated mend sets each of its clauses beside the arc's sentence, and says so in its report; the next review's brief asks it (owner: cc; source: B2019's plant B2, R87-4)
+- [x] R89-4: a reader of a dated mend sets each of its clauses beside the arc's sentence, and says so in its report; the next review's brief asks it (owner: cc; source: B2019's plant B2, R87-4) [met at Review 90, 2026-11-29: reader C set each clause beside its arc for all ten rows changed in the window, said so row by row, and caught plant C4, a clause swapped in a dated mend]
 
 **anchor-commit: `47ece044b`**
+
+## Review 90 (entered 2026-11-29; B2020)
+
+## In one minute
+- **Why now, and late:** opened only when the gate refused the push of the 41st landing since Review 89's anchor
+  `47ece044b`; the count was not read at the landings before it, a fifth time (R90-5).
+- **What was read, and why not the trial's arcs:** the framework's landings of the window (T7b to T12, main's M76 to M87),
+  the law map's ten rows changed in the window with the arcs they cite, main's two frontier cards with their scripts, and
+  B2019. The trial's arcs B2013 to B2017, main's trial tools and the plant ledger's files hold the trial's sealed plants and
+  its round 1 has not ended; R88-2 is carried to Review 91.
+- **The readers:** three sessions of main's own model family that wrote none of it, on a git-archive copy of `a2229a93f` cut
+  into three folders, with nine planted faults (sha256 ffe5493aeb1b619abe21309991222d47fe60974fb1f379f449aea5dfb8fa6317,
+  fixed before reading). **Eight of nine were caught;** the one missed was main's fault: a planted sentence in the hand
+  card's effect with a true reading (R90-4). Reader C met R89-4 and caught a clause swapped in a dated mend, the shape
+  Review 89 missed.
+- **The findings, held on the live tree:**
+  - Mended here: main's hand card checked its product only to the nearest integer (now within 1e-9) and named "each double
+    tick" where three were run; the B1953 row's "every test fails" (the up sector's pointwise law holds); the lane survey
+    counting the queue's branch; B1457's test asking an eight-digit pin.
+  - Held and owed: main's card Q0052 (the whole's chiral blindness), in the queue, asserts less than it claims (the triple's
+    modes and sector printed, not asserted; the ninth roots on one bundle); said here in the open, since the queue has no
+    path for a seat to withdraw its card (R90-2).
+  - Sent to the builder (M88): the queue's code findings of readers A and B, among them a card settled twice still moving
+    by its first entry where the README says it moves nothing, the relay-debt receipt reading a record on any branch, a
+    landing's folder taken from its first file, `./` escaping the reach check, a note's fields pasted unchecked into a card
+    text; and a withdrawal path (R90-1).
+- **The fresh clone:** the landing of Q0008 ran the full suite on a fresh clone of `344e75de9`: 17 failing and refused; the
+  new ones were main's landing folder (no seen-first section, no triage), the queue's lane and the nine-digit pin (mended),
+  and three that pass on the live tree. It lands again with its folder mended (P-869).
+- **The loop:** R89-4 met; R88-2 carried; R87-3, R87-6 and R87-7 reached their third carry and moved whole to register row
+  P-881.
+
+**The core, from `scripts/review/review_tools.py`:** the window 47ece044b to a2229a93f, 41 merges, 1 arc with a verdict
+(B2019), the seeded sample B2019; 29 unmerged leaves, all registered; 0 seals in the window; provenance 2,158 lines, 0 hits;
+LAW_MAP +10 rows; no new error class; no new unglossed word pair; 60 gates, each named by a test and each with a failing
+control.
+
+### Action items (Review 90)
+- [x] R87-3: why the halving fails when a factor 5 or 7 joins the 3-tower and survives the 2-part (B2012) (owner: cc; source: B2011, B2012) [carried at Review 88 and 89] [moved whole to register row P-881 at its third carry, Review 90, 2026-11-29]
+- [x] R87-6: the seven known failures of the fresh clone (B1306's slice D, B1421, B1266, B1462, B1957's three) mended, and the flakes B618 and B1968 settled; until then they are T10's first entries (owner: cc; source: R86-6, a3494f066) [carried at Review 88 and 89] [moved whole to register row P-881 at its third carry, Review 90, 2026-11-29]
+- [x] R87-7: the harvest-debt checker counts a seat's new relay files as debt, with a planted case; the claim-card half is the queue's discovery (owner: cc, then the builder; source: harvest rows 2016, 2017) [carried at Review 88 and 89] [moved whole to register row P-881 at its third carry, Review 90, 2026-11-29]
+- [>] R88-2: the window's five arcs, B2013 to B2017, read by the trial's two banking seats; if the trial has not run by Review 89, read by Review 89's readers (owner: cc; source: B2018) [carried at Review 89, 2026-11-27: the trial has not run, only because the runner's sandbox is with the builder; the arcs hold sealed natural plants; to Review 90] [carried at Review 90, 2026-11-29: the trial's round 1 runs and has not ended; to Review 91]
+- [ ] R90-1: the builder's batch from Review 90 (M88): readers A's and B's findings in the queue's code, each confirmed by a failing test before it is mended, and a path for a seat to withdraw its own card (owner: the builder, then cc; source: B2020)
+- [ ] R90-2: main's card Q0052 mended: its script asserts what its card claims (the exceptional triple's modes and its sector on each bundle; the ninth-root cosines on every bundle, with their signs, to four decimals), withdrawn and refiled when the path exists, or filed as a second card that names it (owner: cc; source: B2020, reader C)
+- [ ] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C)
+- [ ] R90-4: each planted fault is checked, before the list is sealed, to be false under every reading of its sentence (owner: cc; source: B2020's plant C2)
+- [ ] R90-5: main's push to main prints the review's count in the same command, and a review is opened at 34 (owner: cc; source: B2020, the fifth late opening)
+
+**anchor-commit: `a2229a93f`**
