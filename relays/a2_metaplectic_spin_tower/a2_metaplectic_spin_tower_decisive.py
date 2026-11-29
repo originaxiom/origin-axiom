@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Authoritative Producer v1 for Card A2-METAPLECTIC-SPIN-TOWER-SINGLE-TICK (fam3-v1-high-03, 0 of 19).
+r"""Authoritative Producer v2 for Card A2-METAPLECTIC-SPIN-TOWER-SINGLE-TICK (fam3-v1-high-03, 0 of 19).
 
 Proves the Metaplectic Single-Tick Spinorial Tower Theorem (S1-S5) on the canonical non-split
 central Z/2 double cover \tilde{G}_k = G_k x_{S_4} 2O of the pure 3-adic Markoff tower (mod 27, 81, 243):
@@ -113,7 +113,7 @@ def M_pt(v):
 
 
 def build_spin_tower(N: int):
-    """Build exact \tilde{G}_k = G_k x_{S_4} 2O on ((3,3,3), (3,3,6), Q_ONE) mod N."""
+    r"""Build exact \tilde{G}_k = G_k x_{S_4} 2O on ((3,3,3), (3,3,6), Q_ONE) mod N."""
     v0 = (3 % N, 3 % N, 3 % N)
     u0 = (3 % N, 3 % N, 6 % N)
     start = (v0, u0, Q_ONE)
@@ -228,7 +228,7 @@ def build_spin_tower(N: int):
 
 
 def check_hom_mod27_dual_prime(b27):
-    """Exact dual-prime GF(1009) & GF(1033) verification of Hom_{SL(2,Z)}(H_3^{+/-}, \tilde{B}_j) = [0, 0, 0]
+    r"""Exact dual-prime GF(1009) & GF(1033) verification of Hom_{SL(2,Z)}(H_3^{+/-}, \tilde{B}_j) = [0, 0, 0]
     for both L_15 (rho_{3,2}) and L'_15 (rho_{3,1}), plus 2O spinor multiplicities via exact Frobenius reciprocity."""
     def gf_hom(p: int, sign_s: int, sign_e: int, pow_t: int, s_par: int):
         g = sp.primitive_root(p)
@@ -333,7 +333,7 @@ def check_hom_mod27_dual_prime(b27):
 
 
 def exact_ds_traces_and_gamma_index(bdata, j: int, m: int, s_par: int = 1, max_half: int = 3):
-    """Exact Z[omega] traces Tr_q(\tilde{D}_\sigma^r) (r = 0..2*max_half) AND exact McKean-Singer index Tr_q(\Gamma)."""
+    r"""Exact Z[omega] traces Tr_q(\tilde{D}_\sigma^r) (r = 0..2*max_half) AND exact McKean-Singer index Tr_q(\Gamma)."""
     n = bdata["O"]
     C_act, S_act, sgn = bdata["C_act"], bdata["S_act"], bdata["sgn"]
     exp_c = (2 * j + 3 * s_par) % 6
@@ -521,8 +521,8 @@ def verify_mod27_operator_algebra_and_haar(b27):
             float(np.linalg.norm(Wp - (-I_unit * Ds) @ C)),
             float(np.linalg.norm(W6 @ Wch - Wch @ W6)),
             float(np.linalg.norm(Pi[0] @ W6 @ Pi[0])),
-            float(np.linalg.norm(Pi[1] @ W6 @ Pi[1] - sq3 * (Pi[1] @ Ds @ Pi[1]))),
-            float(np.linalg.norm(Pi[2] @ W6 @ Pi[2] + sq3 * (Pi[2] @ Ds @ Pi[2]))),
+            float(np.linalg.norm(Pi[1] @ W6 @ Pi[1] + sq3 * (Pi[1] @ Ds @ Pi[1]))),
+            float(np.linalg.norm(Pi[2] @ W6 @ Pi[2] - sq3 * (Pi[2] @ Ds @ Pi[2]))),
             float(np.linalg.norm(Pi[0] @ Wch @ Pi[0] - 2 * (Pi[0] @ Ds @ Pi[0]))),
             float(np.linalg.norm(Pi[1] @ Wch @ Pi[1] + (Pi[1] @ Ds @ Pi[1]))),
             float(np.linalg.norm(Pi[2] @ Wch @ Pi[2] + (Pi[2] @ Ds @ Pi[2]))),
@@ -869,9 +869,9 @@ def main() -> int:
     )
 
     # 5 Internal Planted Fault Controls
-    # PF1: bosonic W_6 does NOT vanish on q=0 (doubles instead!)
+    # PF1: bosonic W_6 does NOT vanish on q=0 (doubles instead: Tr(W_6^2|_0) = 4 * Tr(Ds^2|_0) = 336 != 0!)
     _, _, tr_bos0 = exact_ds_traces_and_gamma_index(b27, 0, 0, s_par=0, max_half=2)
-    pf1 = (4 * tr_bos0[0][2] > 500)
+    pf1 = (4 * tr_bos0[0][2] == 336)
     # PF2: naive quartic (u-6)(u-2) vs (u^2-8u+3) fails at r=10 by 720
     pf2 = ((-35280) != s5_res["exact_diff_moms"][5])
     # PF3: Kramers T^2 = -I hypothesis fails on induced bundle tilde_B_0 (actual T^2 = +I!)

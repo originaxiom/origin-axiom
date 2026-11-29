@@ -12,7 +12,7 @@
 
 2. **`S2` (Single-Tick Factorization, `90`-Degree Walk Swap, & Spinorial Lichnerowicz–Weitzenbock Identity):**
    - For the `\tilde{C}`-commuting Hermitian single-tick spinorial Dirac operator `\tilde{D}_\sigma = i sum_{a=0}^2 \tilde{C}^a \tilde{\sigma} \tilde{C}^{-a}`, verify identically on all `\tilde{B}_j` (`mod 27`):
-     `\tilde{W}_+ = (-i \tilde{D}_\sigma) \tilde{C}`, `[\tilde{W}_6, \tilde{W}_ch] = 0`, `\tilde{W}_6|_{q=0} == 0`, `\tilde{W}_6|_{q=1,2} = +-sqrt(3) \tilde{D}_\sigma`, `\tilde{W}_ch|_{q=0} = +2 \tilde{D}_\sigma`, `\tilde{W}_ch|_{q=1,2} = -\tilde{D}_\sigma`,
+     `\tilde{W}_+ = (-i \tilde{D}_\sigma) \tilde{C}`, `[\tilde{W}_6, \tilde{W}_ch] = 0`, `\tilde{W}_6|_{q=0} == 0`, `\tilde{W}_6|_{q=1} = -sqrt(3) \tilde{D}_\sigma`, `\tilde{W}_6|_{q=2} = +sqrt(3) \tilde{D}_\sigma`, `\tilde{W}_ch|_{q=0} = +2 \tilde{D}_\sigma`, `\tilde{W}_ch|_{q=1,2} = -\tilde{D}_\sigma`,
      `\tilde{D}_\sigma^2 = 3 I + \tilde{T}_cat` (`M_gold = -\tilde{\sigma} \tilde{C} \tilde{\sigma} \tilde{C}^{-1}`), and `\tilde{W}_6^2 + \tilde{W}_ch^2 = 4 \tilde{D}_\sigma^2 = 12 I + 4 \tilde{T}_cat` (all `< 1e-12`), plus exact `2O` spinor spectra `\tilde{D}_\sigma|_{2_s} = {+-sqrt(6)}` (`q = 1, 2`) and `\tilde{D}_\sigma|_{4_s} = {+-sqrt(3)}_{q=0} (+) {0}_{q=1} (+) {0}_{q=2}`.
 
 3. **`S3` (Bipartite Chiral Grading `\Gamma`, All-`k` McKean–Singer Index, & Anti-Unitary Mirror `\tilde{T}^2 = +I`):**
