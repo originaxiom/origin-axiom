@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
 state: blocked
-on: 2026-11-29T06:08Z, sealed Q0052, Q0053, Q0055
+on: 2026-11-29T06:13Z, sealed Q0072, Q0075; eight more of the 05:47 round in progress
 needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -158,3 +158,4 @@ Q0052: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict 
 Q0053: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0055: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0075: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0072: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
