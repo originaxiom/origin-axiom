@@ -197,10 +197,11 @@ def report(members, key, equal, m004_of, rel_tol=None):
     dense = i + 1
     comp = 1 + sum(len(c) for c in cl[:i])
     alone = i == 0 and all(m004_of(m) for m in cl[0])
-    near = [str(key(cl[j][0]))[:16] if 0 <= j < len(cl) else None for j in (i - 1, i, i + 1)]
+    near = [key(cl[i - 1][-1]) if i > 0 else None, key(cl[i][0]), key(cl[i + 1][0]) if i + 1 < len(cl) else None]
     return {"present": True, "size": len(members), "dense": dense, "competition": comp, "tie": len(cl[i]),
             "tie_labels": [m["label"] for m in cl[i]][:8], "first": [m["label"] for m in cl[0]][:8],
             "first_size": len(cl[0]), "first_objects": sorted({NAME(m.get("obj")) for m in cl[0]})[:8],
+            "first_objects_n": len({NAME(m.get("obj")) for m in cl[0]}),
             "first_alone": alone, "near": near}
 
 
@@ -463,7 +464,8 @@ k4 = all(pred(r, m, o) for o, m in mine for r in RESTR)
 checks["K4"] = k4
 k5 = bool(dates.get("arc") and dates.get("code")) and all(r in dates["patterns"] for r in RESTR)
 if CONTROL:
-    k5 = bool(dates.get("arc") and None) and k5                         # planted (K5): the code proxy dropped
+    dates = dict(dates, code=None)                                     # planted (K5): the code proxy dropped
+    k5 = bool(dates.get("arc") and dates.get("code")) and all(r in dates["patterns"] for r in RESTR)
 checks["K5"] = k5
 
 # ---------------------------------------------------------------- dates (A94 § 5)
@@ -503,7 +505,8 @@ print("the deciding commit for 'm004 taken in hand': %s (%s), %s; root %s; posit
          decide.get("is_root"), decide.get("position_by_date"), dates.get("commits"),
          decide.get("arcs_sharing_commit"), decide.get("m004_arcs_sharing_commit")))
 print("  the arc proxy: %s at %s; the code proxy: %s at %s; roots %s"
-      % (dates["arc"]["commit"][:12], dates["arc"]["date"], dates["code"]["commit"][:12], dates["code"]["date"],
+      % (dates["arc"]["commit"][:12], dates["arc"]["date"], (dates.get("code") or {}).get("commit", "none")[:12],
+         (dates.get("code") or {}).get("date"),
          [r[:12] for r in dates["roots"]]))
 for r in RESTR:
     f = first[r]
@@ -517,12 +520,18 @@ for o, res in results.items():
             print("  %-45s m004 absent; size %s" % (lab, r["size"]))
             continue
         lb = " (a lower bound)" if o == "D2" and not S else ""
-        print("  %-45s dense %s, competition %s%s of %s; tie %s %s; first %s of %s, standing for %s"
+        print("  %-45s dense %s, competition %s%s of %s; tie %s (up to 4 shown) %s; first %s of %s, standing for %s"
+              " (%s of %s objects shown)"
               % (lab, r["dense"], r["competition"], lb, r["size"], r["tie"], r["tie_labels"][:4],
-                 "m004 alone" if r["first_alone"] else r["first"][:4], r["first_size"], r["first_objects"]))
+                 "m004 alone" if r["first_alone"] else r["first"][:4], r["first_size"], r["first_objects"],
+                 len(r["first_objects"]), r["first_objects_n"]))
         if o in ("D3", "M2", "M3"):
-            print("  %-45s values: the class above %s, m004's %s, the class below %s"
-                  % ("", r["near"][0], r["near"][1], r["near"][2]))
+            fmt = ".15g" if o == "D3" else ".12g"
+            a, v, b = r["near"]
+            gap = lambda x, y: format(abs(x - y) / max(abs(x), abs(y)), ".3g") if x is not None else "-"
+            print("  %-45s values: the nearest member above %s (relative gap %s), m004's %s, the class below %s "
+                  "(relative gap %s)" % ("", format(a, fmt) if a is not None else "-", gap(a, v), format(v, fmt),
+                                         format(b, fmt) if b is not None else "-", gap(b, v)))
     sets = ["{%s}" % ", ".join("%s (%s)" % (x, mark[x]) for x in (list(S) + res["built"])) for S in res["minimal"]]
     say("%s: %s%s" % (o, res["outcome"], (" by " + " or ".join(sets)) if res["outcome"] == "rescued" else
                       (" (built-ins: %s)" % ", ".join("%s %s" % (x, mark[x]) for x in res["built"])
