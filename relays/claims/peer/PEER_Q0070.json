@@ -1,0 +1,17 @@
+{
+ "card": "Q0070",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0070/q0070_check.py",
+  "sha256": "9e1b2985869512ab",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0070/q0070_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0070/q0070_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "08a83a7647539f20"
+ },
+ "note": "Recomputed in other code from this seat's own SnapPy 3.3.2 presentations (the same program as the card, so presentation errors would be shared); exact arithmetic for N1-N3, while N4 compares SnapPy's floating values with a 0.01 margin. N1: each of the six has exactly 2 classes of surjection onto 2T, with 2T as the Hurwitz units and |Aut(2T)| = 24. N2: the Alexander polynomial by the card's route (dR/da), and for the five where w(a) is not 0 also from dR/db, which agrees, as Fox's fundamental formula forces (a check on this code); monic and palindromic for all six; degrees 2, 40, 24, 18, 30, 12 and |Delta(-1)| = 5, 5, 5, 15, 15, 5; m004's is t^2 - 3t + 1, coprime to the other five. The degrees alone rule out a genus-1 fiber for the other five. N3: from the figure-eight's 2-bridge presentation (m004 being the figure-eight, and w w* its longitude, are standard facts used, not computed), the parabolic representations are cut out by x^2 - x + 1 and the longitude is -[[1, c], [0, 1]] with c^2 = -12 exactly. N4: SnapPy's Chern-Simons values (mod 1/2): amphicheirality needs CS in {0, 1/4} mod 1/2; m004's is 0 and the other five lie 0.048 to 0.115 away, so only m004 is unobstructed. Not checked: that m004 is amphicheiral (N4 is a necessary condition only); the PSL(2, F_p) primes [17, 17, 13, 13, 11] and the Bezout slope rule; the Groebner derivation; the D_5 to BD_5 lifting; m004's fiberedness beyond its monic polynomial; the card's controls and float count. Disclosed: the CS values were on disk, in this seat's own extraction, before the condition was written; the first run stopped with a traceback in N3 (this script handed a library function the wrong type), fixed, the condition unchanged; the control plants one wrong input per part."
+}
