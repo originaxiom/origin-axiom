@@ -59,7 +59,8 @@ Each was planted first as a failing case in `tests/test_queue_review90.py`, ran 
   with its result as a stated import", and the round has a line for it.
 - **The producer's listener** is told, as of any return (M86, M87 D).
 - **A premise not yet final** keeps the card waiting.
-- **On today's queue,** agy's Q0027 and Q0028 are returned this way, on Q0003.
+- **On today's queue,** agy's Q0027 and Q0028 wait on Q0003, which ended NOT_BANKED. The first round after this
+  lands will return them this way.
 
 ## Next
 
