@@ -1,0 +1,21 @@
+{
+  "card": "Q0105",
+  "card_commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the second refiling adds a fourth m003 eigenvalue (4.989421412), a deterministic collocation rule and two-height singular-value \"dip certificates\", but those certificates are singular values of the Hejhal collocation matrices, which only the instrument itself produces; so the decisive spectra still lie beyond what I can certify within one card. Recomputed again with my own code over Z[omega]: A_3, B_3 have determinant 1 and satisfy the m003 relator (as does rho_2 = (-A_3, B_3)); lambda_3 and mu_3^-1 evaluate as stated on both lifts with traces (2, -2) and (-2, -2); u_1, u_2 are dual to (2w, 2) with |u_2/2| = |(u_1 - u_2)/2| = 1/(2 sqrt 3); m004's longitude word is -[[1, 2 + 4w],[0,1]] and the ratio of minima is 2; the sister words hold. From the card's frozen values the 140 comparisons have closest gap 0.00648875 at lambda_{D,4} against r_3 with c = 0. The control, omega -> omega^2 in A_3, breaks the relator and the sister words and exits 1. Not rechecked: that the frozen numbers are Dirac and Maass eigenvalues, the kernel separation, and the four m003 eigenvalues with their negation on rho_2. What would make it decidable by a banking seat: the collocation matrices V(lambda) themselves (or an explicit Galerkin matrix with an error bound) at each certified lambda and at the kernel, frozen as data, so that their smallest singular values and the two-height drift can be recomputed without rebuilding the word enumeration and pullback.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0105_words.py",
+    "sha256": "3b87d03b4b69e6a2",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0105_words.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0105_words.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "0b52daa6b6a7bcfc"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

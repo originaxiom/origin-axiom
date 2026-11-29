@@ -208,3 +208,4 @@ Q0058: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict 
 Q0058: seal replaced before any sighting: my first reason misdescribed the control (it removes the D_5 quotient, it does not change the homology); script docstring corrected, outputs rerun, new SEAL.
 Q0056: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0062: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0099, Q0105, Q0106, Q0107: both seals sighted in round af99faac; verdicts opened.

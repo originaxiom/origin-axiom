@@ -1,0 +1,21 @@
+{
+  "card": "Q0107",
+  "card_commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the second refiling corrects every point I returned on Q0084 and defines what was missing, and all of it now holds when recomputed with my own code. MH1: S_k as now defined (a^2 + b^2 + c^2 - 3abc = 0 mod 3^(k-1)) has 72, 648, 5832 points and equals O_{3^k} for k = 3, 4, 5 (the sisters (3,3,12), (3,3,15) now fall outside); the 3-tower powers L^(12*3^(k-4)), R^(12*3^(k-4)) are trivial mod 3^(k-1), simply transitive on every 9-point fibre and shift (3,3,3) as stated; |O_{2^m}| = 4, 4, 16, 64, 256, 1024; in the 2-tower, for m = 4, 5, 6, L^e and R^e (e = 6*2^(m-4)) fix v mod 2^(m-1) exactly when the pivot coordinate is 3 mod 4, shift (3,3,3) by 2^(m-1)(0,1,1) and 2^(m-1)(1,0,1) and generate its whole 4-point Hensel fibre, while e = 12*2^(m-4) is trivial mod 2^(m-1) everywhere; the Chebyshev identities hold, and |O_{p^2}| = p^2 |O_p| = p^3(p + 3(-1/p)) for 5 <= p <= 23. MH2: O_4 = {(2,3,3), (3,2,3), (3,3,2), (3,3,3)}; the 1-jet group (point map, chain-rule Jacobians, S_3 part, Z_3 charge) has order 18432 with 4096 active elements, each fixing one point with det(I_2 - dg|T_v) = 1 mod 2. MH3: with the four B_6 generator tuples and the compressed M_0 and M_12 as defined, the unpaired charged degrees for M = 1, 2, 4, 8, 16, 5, 7, 11 are 0, 0, 0, 0, 0, 10, 8, 26 (det(x - M_12) is a perfect square each time). MH4: for a = 3..7 and every k = 5 mod 8 tested, X_k(Z/2^a) splits into two orbits of 9*2^(2a-3) separated by eps_a. MH5: the local criterion agrees with solvability mod 2^7 and 3^5 on [-100, 200]; my Vieta-descent decision gives exactly the 15 stated Hasse values in [-60, 130] and 24 in [-100, 200]; the five finite orbits have R-cycle lcm 12, 24, 60, 60, 60, and the three witness words evaluate to +I mod 12, 24, 60 while moving 12, 28, 32, 32 and 72 points of their orbits. Not rechecked: orbits_1215_1701 and direct_zz_54_108. The control, the descent cut to |x| <= 1, inflates the Hasse list and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0107_towers.py",
+    "sha256": "85b61a2eeedca672",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0107_towers.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0107_towers.py --control"
+  },
+  "decisive": {
+    "lines": 11,
+    "sha256": "3ad47a36a6a3fb77"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

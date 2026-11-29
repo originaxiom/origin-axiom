@@ -1,0 +1,21 @@
+{
+  "card": "Q0099",
+  "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions. SL_2(F_5) has order 120 and equals its commutator subgroup (SL_2(F_3) does not: 24 against 8; SL_2(F_7) is perfect). T_r and S_r as defined generate a unitary group of exactly 120 matrices for r = 1 and 2, each of determinant 1 to 2.5e-14, and P = S^2 sends e_x to e_-x, splitting C^5 into 3 + 2. With 6Y = (I - 5P)/2 (eigenvalues -2 thrice, +3 twice), Ext^0 + Ext^2 + Ext^4 carries 6Y = 0 once, -4 thrice, 1 six times, 6 once, 2 thrice, -3 twice, with Tr 6Y = Tr (6Y)^3 = 0, and none of the 1000 linear trilinears on (5 + 5*)^(x)3 conserves 6Y. The contractions C_up (eps_5 on Ext^2 x Ext^2 x Ext^1) and C_down (the iota products on Ext^2 x Ext^4 x Ext^4) are invariant under all 240 elements of Weil_5(1) and Weil_5(2) to 5e-14; restricted to the hypercharge subspaces in the P-eigenbasis (my reading of the card's multiplet Gramians: u^c in Q u^c H, d^c in Q d^c Hbar, L in e^c L Hbar), their ranks along u^c, d^c and L are 3, 3 and 2. Among 2 <= N <= 120 the levels with three points of E[2]^*, an odd prime 3 (Weil_3, SL_2(F_3) not perfect) and an odd prime 5 (perfect, (3, 2)) are 30, 60, 90, 120, so N = 30 is minimal, and |SL_2(Z/30)| = 17280. The control, C_up built from |eps_5| without its sign, loses the invariance and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0099_weil5.py",
+    "sha256": "c404e445a76dcfe6",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0099_weil5.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0099_weil5.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "75816dcc3fb2c1fb"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

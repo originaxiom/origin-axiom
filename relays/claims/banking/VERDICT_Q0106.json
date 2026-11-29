@@ -1,0 +1,21 @@
+{
+  "card": "Q0106",
+  "card_commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the refiling replaces the cusp-0 base point with the i infinity primitive I(w), and the one part I could not decide on Q0080, the X_omega reflection lock, now recomputes; everything else holds as before. Recomputed with my own code: in the box |x|, |y|, |z| <= 400 the 136 nonzero solutions satisfy |g v| = g |v| and the mixed-sign ones descend to the three points cycled by R^-1 L; at (3,3,3) the ambient Jacobians give diag(U^dag W_+ U) = [14/3, 5/3, 5/3] and eig W_pm = [2, 6, 8]; lam_Mark^2 = 1/8; the Wick self-energy has the S_4 -> S_3 degeneracy at lam^2 = 1/8 and the broken root t = 0.1520597126166 with g_0/g_2 = 1.537985; the 2I two-body fractions are exactly as stated with -phi, -1, +1/phi absent, and the three-body counts out of 225 are 18, 12, 6, 41, 38, 12, 51, 41, 6; the m004 zero mode peaks at 2 sqrt 3/pi. On X_omega, with I(w) summed from i infinity, Omega_LR = 0.57979763348196 + 0.33474631976632i (independent of the base point to 6e-17), and Gauss-Legendre quadrature on the six tiles gives the even-shell Gram matrix diag(9.045285622792, 1.762820264298, 1.762820264298), off-diagonal entries below 1e-15 and G_ev[1,1] = G_ev[2,2] to 2e-16, so the ratio is 5.131145; my diagonal agrees with the card's to 4e-11, within its stated quadrature error. The control, the collision kappa shifted by +1, moves the 2I channels and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0106_natural.py",
+    "sha256": "a0a1d1f56cf67d80",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0106_natural.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0106_natural.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "3880424ec2cac64d"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
