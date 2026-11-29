@@ -767,9 +767,9 @@ def ref_m49_3_and_4_spectral(prod: dict[str, Any]) -> dict[str, Any]:
     yc = q_np(17, 25)  # 0.68 (disjoint from Producer's 0.72 and 0.62)
     yd = q_np(29, 50)  # 0.58
 
-    r3_r1_c = build_referee_spin_collocation(a3, b3, v1_3, v2_3, 1, -1, yc, q_np(5), 100, 6, q_np(5, 2))
-    r3_r1_d = build_referee_spin_collocation(a3, b3, v1_3, v2_3, 1, -1, yd, q_np(5), 500, 6, q_np(5, 2))
-    r3_r2_c = build_referee_spin_collocation(-a3, b3, v1_3, v2_3, -1, -1, yc, q_np(5), 200, 6, q_np(5, 2))
+    r3_r1_c = build_referee_spin_collocation(a3, b3, v1_3, v2_3, 1, -1, yc, q_np(26, 5), 100, 6, q_np(5, 2))
+    r3_r1_d = build_referee_spin_collocation(a3, b3, v1_3, v2_3, 1, -1, yd, q_np(26, 5), 500, 6, q_np(5, 2))
+    r3_r2_c = build_referee_spin_collocation(-a3, b3, v1_3, v2_3, -1, -1, yc, q_np(26, 5), 200, 6, q_np(5, 2))
 
     r4_r1_c = build_referee_spin_collocation(a4, b4, v1_4, v2_4, 1, -1, yc, q_np(13, 2), 300, 5, q_np(11, 5))
     r4_r1_d = build_referee_spin_collocation(a4, b4, v1_4, v2_4, 1, -1, yd, q_np(13, 2), 700, 5, q_np(11, 5))
@@ -781,12 +781,14 @@ def ref_m49_3_and_4_spectral(prod: dict[str, Any]) -> dict[str, Any]:
     assert sv0_3[0] > q_np(1, 5) and sv0_3_r2[0] > q_np(1, 5)
     assert sv0_4[1] < p10_np(-11) and sv0_4[2] > q_np(1, 10)
 
-    # 2. Refine all 3 m003 eigenvalues from rational brackets & compare to Producer JSON (< 1e-9)
+    # 2. Refine all 4 m003 eigenvalues in [-5, 5] from rational brackets & compare to Producer JSON (< 1e-9)
     prod_m003 = prod["M49_3_p649_m003_dirac_control_and_O4"]["m003_certified_eigenvalues_abs_le_5"]
+    assert len(prod_m003) == 4
     brackets_3 = [
         (q_np(205, 100), q_np(209, 100)),
         (q_np(-395, 100), q_np(-390, 100)),
         (q_np(441, 100), q_np(445, 100)),
+        (q_np(497, 100), q_np(501, 100)),
     ]
     max_prod_ref_diff_m003 = q_mp(0)
     max_ref_two_y_m003 = NP_ZERO

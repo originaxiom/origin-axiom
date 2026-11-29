@@ -20,12 +20,12 @@
     "r_pc_2_wrong_t_exponent_gap": "1.0"
   },
   "R_M49_3_and_4_halton_simpson_spectral": {
-    "max_producer_referee_diff_m003": "3.125e-12",
-    "max_producer_referee_diff_m004": "1.615e-10",
-    "max_referee_spin_swap_err_m003": "4.6469e-12",
-    "max_referee_two_Y_diff_m003": "5.4117e-12",
+    "max_producer_referee_diff_m003": "4.21e-12",
+    "max_producer_referee_diff_m004": "1.624e-10",
+    "max_referee_spin_swap_err_m003": "4.7438e-12",
+    "max_referee_two_Y_diff_m003": "6.6747e-12",
     "r_pc_3_caught": true,
-    "r_pc_3_negated_root2_sigma_on_m003_rho1": "0.295496",
+    "r_pc_3_negated_root2_sigma_on_m003_rho1": "0.295094",
     "r_pc_4_caught": true,
     "r_pc_4_dirac_sigma_evaluated_at_maass_r3": "0.012247",
     "ref_gap_lambda_D4_minus_r3": "6.488752e-03",
@@ -34,7 +34,7 @@
       "1.1882e-12",
       "1.1883e-12"
     ],
-    "ref_lam0_sigma1_m003_rho1": "0.37892579"
+    "ref_lam0_sigma1_m003_rho1": "0.37193481"
   },
   "ast_hygiene": {
     "binary64_casts": 0,
@@ -44,11 +44,11 @@
   },
   "card": "AGY-EXP_M49-P642-P649",
   "checked_producer_json": "verify_m49_p642_p649_out.json",
-  "checked_producer_json_sha256": "37bc035d1ffe64432b9d8b85ea6d6edb484baa61e6482a2b9a16a259f3342d29",
+  "checked_producer_json_sha256": "f1094a002820ab012d5bc9dc189c6c7409200254f59bb0a36ac456e4d3cf3f56",
   "firewall": "0 of 19 (pure mathematics: F_61 modular Weil algebra, Z[omega] arithmetic, Halton+Simpson Hejhal)",
   "role": "disjoint_cold_room_referee",
   "script": "referee_m49_p642_p649.py",
-  "script_sha256": "c351f1bb76c5ca5d733e7f2136ac9e1239a3785692f51902bc3d624a08268359",
+  "script_sha256": "b4c76e30cb68d688292ddbbd3b95344c44b6e902e2aa0ae32d63228747d5d7f0",
   "summary_checks": {
     "all_assertions_held": true,
     "total_referee_modules": 4,

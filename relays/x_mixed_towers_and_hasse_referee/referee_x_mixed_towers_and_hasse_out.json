@@ -2,7 +2,8 @@
   "MH1_referee": {
     "cheb_2_u5_u6_u7_ok": true,
     "cheb_3a_ok": true,
-    "exact_match_mh1": true
+    "exact_match_mh1": true,
+    "sk_and_2tower_fib4_ok": true
   },
   "MH2_referee": {
     "active_elements_fix1_on_o8": true,
@@ -47,7 +48,7 @@
   "empirical_anchors": "0 of 19",
   "json_float_count": 0,
   "max_abs_diff": 0,
-  "producer_output_sha256_audited": "2713ab05cf897ecf11fb4c09cbf5c5dc6865978d945a63cf84b9422fcfa44b7e",
+  "producer_output_sha256_audited": "f38aa9a6c1c6c8d852b319a24cdde2b465bd7aa710d031dd8931104cfa65f070",
   "referee_planted_controls": {
     "RPC_MH_1_cheb_neg_u5_one_mod8_nine_mod16": true,
     "RPC_MH_2_corrupted_noninvolutive_walk_breaks_mod54_halving": true,
@@ -58,5 +59,5 @@
     "RPC_MH_7_scrambling_invariance_holds_zero_diff": true,
     "RPC_MH_8_direct_mod216_135_189_match_base6_law": true
   },
-  "referee_script_sha256": "645cbc32d56626fa96d9c55571223d776b84e397767b7bd5ce2effacf42fd240"
+  "referee_script_sha256": "72019ea9f0925bedeaad785fd22a21fdc2e186ca94252a12a47806d87f99db6c"
 }

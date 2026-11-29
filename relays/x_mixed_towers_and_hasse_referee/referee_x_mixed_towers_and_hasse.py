@@ -324,9 +324,51 @@ def referee_check_mh1(prod_mh1):
         cusp_lifts[str(p)] = {"orbit_p": sp_sz, "orbit_p2": sp2_sz, "whole_lift": (sp2_sz == p * p * sp_sz)}
     assert cusp_lifts == prod_mh1["cusp_p2_lifts_p5_to_p23"]
 
+    # Independently verify S_k == O_{3^k} for k = 3, 4, 5 and 2-tower pivot/4-point Hensel fibre law
+    for k_chk in (3, 4, 5):
+        m_sub = 3 ** (k_chk - 1)
+        sk_ref = {
+            (3 * a, 3 * b, 3 * c)
+            for a in range(m_sub)
+            for b in range(m_sub)
+            for c in range(m_sub)
+            if (a % 3, b % 3, c % 3) != (0, 0, 0) and (a * a + b * b + c * c - 3 * a * b * c) % m_sub == 0
+        }
+        assert sk_ref == set(build_orbit_deque(3 ** k_chk))
+    assert build_orbit_deque(4) == [(2, 3, 3), (3, 2, 3), (3, 3, 2), (3, 3, 3)]
+    for m_chk in (4, 5, 6, 7):
+        mod_m = 1 << m_chk
+        half_m = 1 << (m_chk - 1)
+        exp6 = 6 * (1 << (m_chk - 4))
+        exp12 = 12 * (1 << (m_chk - 4))
+        om_pts = build_orbit_deque(mod_m)
+        assert all(
+            tuple(c % half_m for c in cheb_l_pow(v, exp12, mod_m)) == tuple(c % half_m for c in v)
+            and tuple(c % half_m for c in cheb_r_pow(v, exp12, mod_m)) == tuple(c % half_m for c in v)
+            for v in om_pts
+        )
+        for v in om_pts:
+            fix_l = tuple(c % half_m for c in cheb_l_pow(v, exp6, mod_m)) == tuple(c % half_m for c in v)
+            fix_r = tuple(c % half_m for c in cheb_r_pow(v, exp6, mod_m)) == tuple(c % half_m for c in v)
+            assert fix_l == (v[0] % 4 == 3) and fix_r == (v[1] % 4 == 3)
+        fib_x0 = {
+            (x, y, z)
+            for x in (3, 3 + half_m)
+            for y in (3, 3 + half_m)
+            for z in (3, 3 + half_m)
+            if (x * x + y * y + z * z - x * y * z) % mod_m == 0
+        }
+        fib_gen = {
+            cheb_r_pow(cheb_l_pow((3, 3, 3), i * exp6, mod_m), j * exp6, mod_m)
+            for i in (0, 1)
+            for j in (0, 1)
+        }
+        assert len(fib_x0) == 4 and fib_x0 == fib_gen
+
     return {
         "cheb_3a_ok": cheb_3a_ok,
         "cheb_2_u5_u6_u7_ok": cheb_2_ok,
+        "sk_and_2tower_fib4_ok": True,
         "exact_match_mh1": True,
     }
 

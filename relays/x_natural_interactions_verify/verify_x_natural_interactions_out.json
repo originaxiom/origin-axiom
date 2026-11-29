@@ -178,6 +178,8 @@
   },
   "NI_4_frame_free_X_omega_overlaps": {
     "L2_omega": "2.78647514288310037",
+    "Omega_LR_im": "0.33474631976631999715",
+    "Omega_LR_re": "0.57979763348196418288",
     "P_reflection_tie_q1_minus_q2_err": "0.0",
     "even_ratio_neutral_over_charged": "5.13114456756992",
     "even_shell_gram_diag": [
@@ -194,6 +196,7 @@
       "2.32531328641889"
     ],
     "pc_ni_4_P_broken_q1_q2_split": "0.66238032",
+    "quadrature_18_vs_22_max_diff": "3.5888092e-11",
     "rho2_interior_Z3_fixed_point": "3.5415636411062588",
     "trilinear_overlap_0_plus_minus": "-0.395144341300945"
   },
@@ -221,5 +224,5 @@
     "PC_NI_3_single_cube_misses_cross_cube_sector_fusion": true,
     "PC_NI_4_P_breaking_perturbation_splits_conjugate_charges": true
   },
-  "script_sha256": "f6586c83aa31be7d53a68047acf7bb524e76e7bc15d77d0efeef6e5d383a6c67"
+  "script_sha256": "2cbf7498c9844fee549553cdc34a5afb745a28a32960769793ea8c392bc2e63c"
 }

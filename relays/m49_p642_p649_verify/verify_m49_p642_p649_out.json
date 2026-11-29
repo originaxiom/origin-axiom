@@ -75,78 +75,98 @@
   },
   "M49_3_p649_m003_dirac_control_and_O4": {
     "b933_O4_resolved_minus2_minus2_is_non_lie_discrete": true,
-    "lam0_kernel_separation_ratio_m003_over_m004": "4.9187e+11",
+    "lam0_kernel_separation_ratio_m003_over_m004": "4.6889e+11",
     "lam0_sigma123_m003_rho1_YA": [
-      "0.59547469",
-      "0.61858936",
-      "0.63176032"
+      "0.56747220",
+      "0.57120383",
+      "0.60859042"
     ],
     "lam0_sigma123_m003_rho2_YA": [
-      "0.62152670",
-      "0.63043747",
-      "0.63748315"
+      "0.59737750",
+      "0.61396759",
+      "0.63213549"
     ],
     "lam0_sigma123_m004_rho1_YA": [
-      "1.2106e-12",
-      "1.2106e-12",
-      "0.60029709"
+      "1.2102e-12",
+      "1.2102e-12",
+      "0.55372074"
     ],
     "m003_certified_eigenvalues_abs_le_5": [
       {
-        "rho1_lambda_YA": "2.0691854837984",
-        "rho1_lambda_YB": "2.0691854837984",
+        "rho1_flank_pm0p05_min_YA": "3.6291e-02",
+        "rho1_lambda_YA": "2.0691854837985",
+        "rho1_lambda_YB": "2.0691854837983",
         "rho1_sigma12_YA": [
-          "5.8975e-12",
-          "5.8975e-12"
+          "5.1483e-12",
+          "5.1484e-12"
         ],
-        "rho1_two_Y_diff": "2.6201e-14",
+        "rho1_sigma1_YB": "4.9429e-12",
+        "rho1_two_Y_diff": "1.9851e-13",
         "rho2_lambda_YA": "-2.0691854837984",
-        "rho2_two_Y_diff": "3.5172e-13",
-        "spin_swap_sum_err": "4.3521e-14"
+        "rho2_two_Y_diff": "1.2390e-13",
+        "spin_swap_sum_err": "1.4788e-13"
       },
       {
-        "rho1_lambda_YA": "-3.9278714324003",
-        "rho1_lambda_YB": "-3.9278714324007",
+        "rho1_flank_pm0p05_min_YA": "6.1105e-02",
+        "rho1_lambda_YA": "-3.9278714324008",
+        "rho1_lambda_YB": "-3.9278714323996",
         "rho1_sigma12_YA": [
-          "3.7009e-11",
-          "3.7009e-11"
+          "3.4169e-11",
+          "3.4169e-11"
         ],
-        "rho1_two_Y_diff": "3.9124e-13",
-        "rho2_lambda_YA": "3.9278714324003",
-        "rho2_two_Y_diff": "1.0139e-12",
-        "spin_swap_sum_err": "4.4409e-14"
+        "rho1_sigma1_YB": "4.0449e-11",
+        "rho1_two_Y_diff": "1.2284e-12",
+        "rho2_lambda_YA": "3.9278714324017",
+        "rho2_two_Y_diff": "5.7288e-13",
+        "spin_swap_sum_err": "8.8818e-13"
       },
       {
-        "rho1_lambda_YA": "4.4319323215653",
-        "rho1_lambda_YB": "4.4319323215658",
+        "rho1_flank_pm0p05_min_YA": "4.8920e-02",
+        "rho1_lambda_YA": "4.4319323215673",
+        "rho1_lambda_YB": "4.4319323215644",
         "rho1_sigma12_YA": [
-          "8.9831e-11",
-          "8.9831e-11"
+          "6.4571e-11",
+          "6.4571e-11"
         ],
-        "rho1_two_Y_diff": "4.7962e-13",
-        "rho2_lambda_YA": "-4.4319323215661",
-        "rho2_two_Y_diff": "8.5443e-13",
-        "spin_swap_sum_err": "7.8781e-13"
+        "rho1_sigma1_YB": "5.7361e-11",
+        "rho1_two_Y_diff": "2.8262e-12",
+        "rho2_lambda_YA": "-4.4319323215672",
+        "rho2_two_Y_diff": "3.7303e-14",
+        "spin_swap_sum_err": "1.1369e-13"
+      },
+      {
+        "rho1_flank_pm0p05_min_YA": "4.6793e-02",
+        "rho1_lambda_YA": "4.9894214116520",
+        "rho1_lambda_YB": "4.9894214116598",
+        "rho1_sigma12_YA": [
+          "1.3221e-10",
+          "1.3221e-10"
+        ],
+        "rho1_sigma1_YB": "1.3988e-10",
+        "rho1_two_Y_diff": "7.8764e-12",
+        "rho2_lambda_YA": "-4.9894214116536",
+        "rho2_two_Y_diff": "1.3189e-12",
+        "spin_swap_sum_err": "1.6565e-12"
       }
     ],
-    "m003_max_spin_swap_sum_err": "7.8781e-13",
-    "m003_max_two_Y_diff": "4.7962e-13",
+    "m003_max_spin_swap_sum_err": "1.6565e-12",
+    "m003_max_two_Y_diff": "7.8764e-12",
     "m003_rho1_modes_pts_YA": [
-      446,
+      450,
       361
     ],
     "m003_rho1_modes_pts_YB": [
-      600,
-      484
+      608,
+      506
     ],
     "p330_instrument_validated_no_cusp_artifact": true,
-    "pc_m49_3_barren_bracket_sigma": "0.433937",
+    "pc_m49_3_barren_bracket_sigma": "0.423802",
     "pc_m49_3_caught": true,
-    "pc_m49_3_neg_lam1_sigma_on_rho1": "0.596075"
+    "pc_m49_3_neg_lam1_sigma_on_rho1": "0.573048"
   },
   "M49_4_p649_m004_dirac_laplace_check": {
     "dirac_laplace_coincidence_refuted": true,
-    "exclusion_multiple_over_joint_bar": "1.1387e+08",
+    "exclusion_multiple_over_joint_bar": "3.4954e+08",
     "gap_lambda_D4_minus_r3": "6.488752e-03",
     "gap_lambda_D5_minus_sqrt_1_plus_r4_sq": "8.280290e-03",
     "global_closest_pair_over_140_comparisons": {
@@ -154,7 +174,7 @@
       "dirac_index": "4",
       "lambda_D": "5.677208785924",
       "maass_index": "3",
-      "mapped_maass": "5.670720034312",
+      "mapped_maass": "5.670720034308",
       "transform": "r"
     },
     "m004_positive_dirac_eigenvalues_le_6p5": [
@@ -162,36 +182,36 @@
         "k": 1,
         "lambda_D_YA": "2.9745505801730",
         "lambda_D_YB": "2.9745505801724",
-        "sigma1_YA": "7.2103e-12",
-        "two_Y_diff": "5.8353e-13"
+        "sigma1_YA": "7.3255e-12",
+        "two_Y_diff": "6.6658e-13"
       },
       {
         "k": 2,
-        "lambda_D_YA": "4.3278224241368",
-        "lambda_D_YB": "4.3278224241368",
-        "sigma1_YA": "1.1452e-11",
-        "two_Y_diff": "3.5527e-15"
+        "lambda_D_YA": "4.3278224241367",
+        "lambda_D_YB": "4.3278224241366",
+        "sigma1_YA": "1.1534e-11",
+        "two_Y_diff": "1.6165e-13"
       },
       {
         "k": 3,
-        "lambda_D_YA": "4.7290495547912",
-        "lambda_D_YB": "4.7290495547912",
-        "sigma1_YA": "1.2494e-11",
-        "two_Y_diff": "8.8818e-16"
+        "lambda_D_YA": "4.7290495547914",
+        "lambda_D_YB": "4.7290495547907",
+        "sigma1_YA": "1.2535e-11",
+        "two_Y_diff": "6.9988e-13"
       },
       {
         "k": 4,
-        "lambda_D_YA": "5.6772087859244",
-        "lambda_D_YB": "5.6772087859238",
-        "sigma1_YA": "8.6268e-11",
-        "two_Y_diff": "5.9952e-13"
+        "lambda_D_YA": "5.6772087859238",
+        "lambda_D_YB": "5.6772087859225",
+        "sigma1_YA": "8.4191e-11",
+        "two_Y_diff": "1.3127e-12"
       },
       {
         "k": 5,
-        "lambda_D_YA": "6.0051626372746",
-        "lambda_D_YB": "6.0051626372739",
-        "sigma1_YA": "5.1796e-11",
-        "two_Y_diff": "7.6916e-13"
+        "lambda_D_YA": "6.0051626372737",
+        "lambda_D_YB": "6.0051626372719",
+        "sigma1_YA": "5.1156e-11",
+        "two_Y_diff": "1.8288e-12"
       }
     ],
     "m004_scalar_maass_eigenvalues_le_6p3": [
@@ -201,35 +221,35 @@
         "r_YA": "3.938916864285",
         "r_YB": "3.938916864283",
         "sqrt_1_plus_r2": "4.063873283427",
-        "two_Y_diff": "2.0393e-12"
+        "two_Y_diff": "2.6321e-12"
       },
       {
         "multiplicity": 1,
         "n": 2,
-        "r_YA": "4.900085373067",
-        "r_YB": "4.900085373065",
-        "sqrt_1_plus_r2": "5.001083548927",
-        "two_Y_diff": "1.9034e-12"
+        "r_YA": "4.900085373065",
+        "r_YB": "4.900085373064",
+        "sqrt_1_plus_r2": "5.001083548925",
+        "two_Y_diff": "7.9758e-13"
       },
       {
         "multiplicity": 2,
         "n": 3,
-        "r_YA": "5.670720034312",
-        "r_YB": "5.670720034303",
-        "sqrt_1_plus_r2": "5.758217233445",
-        "two_Y_diff": "9.0790e-12"
+        "r_YA": "5.670720034308",
+        "r_YB": "5.670720034305",
+        "sqrt_1_plus_r2": "5.758217233442",
+        "two_Y_diff": "3.2419e-12"
       },
       {
         "multiplicity": 1,
         "n": 4,
-        "r_YA": "5.912917882353",
-        "r_YB": "5.912917882296",
-        "sqrt_1_plus_r2": "5.996882346974",
-        "two_Y_diff": "5.6215e-11"
+        "r_YA": "5.912917882352",
+        "r_YB": "5.912917882369",
+        "sqrt_1_plus_r2": "5.996882346973",
+        "two_Y_diff": "1.6735e-11"
       }
     ],
-    "max_dirac_two_Y_bar": "7.6916e-13",
-    "max_maass_two_Y_bar": "5.6215e-11",
+    "max_dirac_two_Y_bar": "1.8288e-12",
+    "max_maass_two_Y_bar": "1.6735e-11",
     "pc_m49_4_coarse_1dp_false_coincidence_caught": true
   },
   "ast_hygiene": {
@@ -241,7 +261,7 @@
   "card": "AGY-EXP_M49-P642-P649",
   "firewall": "0 of 19 (pure mathematics: finite cyclotomic/Weil algebra and H^3 spectral geometry)",
   "script": "verify_m49_p642_p649.py",
-  "script_sha256": "ad42405e98a36e79563c19e63802927e450055e3ac747fbc542013991bc3b5f0",
+  "script_sha256": "d6fc6a1bc7e0b81dae2b4b3c995fb6a7626764d2d08f7002a9b1236c6444cf74",
   "summary_checks": {
     "all_assertions_held": true,
     "total_modules": 4,

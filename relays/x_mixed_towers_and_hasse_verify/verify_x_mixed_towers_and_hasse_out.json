@@ -199,7 +199,9 @@
       "4": 64,
       "5": 256,
       "6": 1024
-    }
+    },
+    "sk_eq_o3k_k3_to_k5": true,
+    "two_tower_pivot_and_fib4_ok": true
   },
   "MH2_all_3k_2m_halving": {
     "all_delta_active_hensel_unique_fix1": true,
@@ -1958,5 +1960,5 @@
     "PC_MH_7_local_admits_15_hasse_while_k13_has_Z_point": true,
     "PC_MH_8_torsion_d4_is_congruence_vs_5_exceptional_noncongruence": true
   },
-  "producer_script_sha256": "d6071c1da73c861ee83702e7531d503cf365386f0ef75f3784c932d7637c6fcd"
+  "producer_script_sha256": "f545823986aa347ef3a920b8d0412408d6f66ac1b316b254e3c38523c9157ac4"
 }

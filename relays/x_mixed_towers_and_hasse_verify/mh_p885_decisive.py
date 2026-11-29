@@ -57,10 +57,26 @@ def main(argv: list[str]) -> int:
 
     b6 = mh3["base6_table"]
     unpaired_degs = [b6[str(m)]["unpaired_charged_deg"] for m in (1, 2, 4, 8, 16, 5, 7, 11)]
-    exc_levels = [mh5["exceptional_orbits"][k]["wohlfahrt_level"] for k in sorted(mh5["exceptional_orbits"])]
+    exc_keys = sorted(mh5["exceptional_orbits"])
+    exc_levels = [mh5["exceptional_orbits"][k]["wohlfahrt_level"] for k in exc_keys]
+    want_words = {
+        "16_k2_2T": "rrlrrrllrlll",
+        "36_k3_2O": "rrlrlrrllrlrll",
+        "40_minus_2I": "rlrlrrlrrlrlrllrll",
+        "40_plus_2I": "rlrlrrlrrlrlrllrll",
+        "72_k3_2I": "rlrlrrlrrlrlrllrll",
+    }
+    for k in exc_keys:
+        if mh5["exceptional_orbits"][k]["gamma_N_witness"]["word"] != want_words[k]:
+            raise AssertionError(f"Unexpected Wohlfahrt witness word for {k}")
+    exc_moved = [mh5["exceptional_orbits"][k]["gamma_N_witness"]["moved_points"] for k in exc_keys]
+    if exc_moved != [12, 28, 32, 32, 72]:
+        raise AssertionError(f"Unexpected Wohlfahrt moved counts: {exc_moved}")
+    if not (mh1["sk_eq_o3k_k3_to_k5"] and mh1["two_tower_pivot_and_fib4_ok"]):
+        raise AssertionError("MH1 S_k or 2-tower Hensel fibre check failed")
 
     print(
-        f"DECISIVE: MH1 transitivity_3k_2m_ok={mh1['all_3tower_basis_ok'] and mh1['all_2tower_basis_ok']} "
+        f"DECISIVE: MH1 transitivity_3k_2m_ok={mh1['all_3tower_basis_ok'] and mh1['all_2tower_basis_ok'] and mh1['sk_eq_o3k_k3_to_k5'] and mh1['two_tower_pivot_and_fib4_ok']} "
         f"sizes_2tower_m1_m6={[mh1['sizes_2tower_m1_to_m6'][str(m)] for m in range(1, 7)]} "
         f"cusp_p2_whole_p5_p23={mh1['all_cusp_p2_lifts_whole']}"
     )
@@ -83,7 +99,7 @@ def main(argv: list[str]) -> int:
     print(
         f"DECISIVE: MH5 hasse_neg60_130={mh5['hasse_violating_leaves_in_neg60_130']} "
         f"hasse_count_neg100_200={len(mh5['hasse_violating_leaves_in_neg100_200'])} "
-        f"exc_wohlfahrt_levels={exc_levels} controls=8/8 ast_floats=0 json_floats=0"
+        f"exc_wohlfahrt_levels={exc_levels} exc_wit_moved={exc_moved} controls=8/8 ast_floats=0 json_floats=0"
     )
     return 0
 

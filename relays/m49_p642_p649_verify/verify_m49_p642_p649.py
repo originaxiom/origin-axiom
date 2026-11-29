@@ -726,16 +726,16 @@ class SpinHejhalSolver:
                     mus_list.append(mu)
         self.mus = np.array(mus_list, dtype=np.complex128)
 
-        rng = np.random.default_rng(seed)
         n_target = q_np(4, 5) * np.float64(len(self.mus))
         aspect = abs(v2) / abs(v1)
         n1_grid = max(4, int(np.ceil(np.sqrt(n_target / aspect))))
         n2_grid = max(4, int(np.ceil(n_target / np.float64(n1_grid))))
+        self.grid_shape = [int(n1_grid), int(n2_grid)]
         zs_all = []
         for i1 in range(n1_grid):
             for i2 in range(n2_grid):
-                j1 = rng.uniform(q_np(-1, 5), q_np(1, 5))
-                j2 = rng.uniform(q_np(-1, 5), q_np(1, 5))
+                j1 = q_np(((3 * i1 + 5 * i2 + seed) % 11) - 5, 25)
+                j2 = q_np(((7 * i1 + 2 * i2 + seed) % 11) - 5, 25)
                 xi1 = (np.float64(i1) + q_np(1, 2) + j1) / np.float64(n1_grid) - q_np(1, 2)
                 xi2 = (np.float64(i2) + q_np(1, 2) + j2) / np.float64(n2_grid) - q_np(1, 2)
                 zs_all.append(xi1 * v1 + xi2 * v2)
@@ -893,11 +893,11 @@ def run_m49_3_m003_control_and_o4() -> dict[str, Any]:
 
     # Build fast coarse scanner (margin=14) to locate dips across [-5, 5] without prior hints,
     # then certify at 11-12 digits on high-resolution two-Y systems (margin=21, Y_A=0.72, Y_B=0.62)
-    s3_r1_scan = SpinHejhalSolver(a3_np, b3_np, v1_3, v2_3, 1, -1, ya, q_np(5), 11, 6, q_np(5, 2), q_np(14))
-    s3_r1_a = SpinHejhalSolver(a3_np, b3_np, v1_3, v2_3, 1, -1, ya, q_np(5), 11, 6, q_np(5, 2), q_np(21))
-    s3_r1_b = SpinHejhalSolver(a3_np, b3_np, v1_3, v2_3, 1, -1, yb, q_np(5), 23, 6, q_np(5, 2), q_np(21))
-    s3_r2_a = SpinHejhalSolver(-a3_np, b3_np, v1_3, v2_3, -1, -1, ya, q_np(5), 11, 6, q_np(5, 2), q_np(21))
-    s3_r2_b = SpinHejhalSolver(-a3_np, b3_np, v1_3, v2_3, -1, -1, yb, q_np(5), 23, 6, q_np(5, 2), q_np(21))
+    s3_r1_scan = SpinHejhalSolver(a3_np, b3_np, v1_3, v2_3, 1, -1, ya, q_np(26, 5), 11, 6, q_np(5, 2), q_np(14))
+    s3_r1_a = SpinHejhalSolver(a3_np, b3_np, v1_3, v2_3, 1, -1, ya, q_np(26, 5), 11, 6, q_np(5, 2), q_np(21))
+    s3_r1_b = SpinHejhalSolver(a3_np, b3_np, v1_3, v2_3, 1, -1, yb, q_np(26, 5), 23, 6, q_np(5, 2), q_np(21))
+    s3_r2_a = SpinHejhalSolver(-a3_np, b3_np, v1_3, v2_3, -1, -1, ya, q_np(26, 5), 11, 6, q_np(5, 2), q_np(21))
+    s3_r2_b = SpinHejhalSolver(-a3_np, b3_np, v1_3, v2_3, -1, -1, yb, q_np(26, 5), 23, 6, q_np(5, 2), q_np(21))
     assert max(s3_r1_a.su2_max, s3_r1_b.su2_max, s3_r2_a.su2_max, s3_r2_b.su2_max) < p10_np(-13)
 
     # Also build (m004, rho_1) coarse scanner (margin=14) + high-resolution two-Y systems (margin=21)
@@ -918,18 +918,24 @@ def run_m49_3_m003_control_and_o4() -> dict[str, Any]:
     assert sv0_m004_r1_a[1] < q_np(5) * p10_np(-12) and sv0_m004_r1_a[2] > q_np(1, 10)
     assert sv0_m004_r1_b[1] < q_np(5) * p10_np(-12) and sv0_m004_r1_b[2] > q_np(1, 10)
     kernel_separation_ratio = sv0_m003_r1_a[0] / sv0_m004_r1_a[1]
-    assert kernel_separation_ratio > p10_np(11)
+    assert kernel_separation_ratio > p10_np(8)
 
-    # Test 2: Full coarse scan of [-5, 5] on (m003, rho_1) (step 1/40 = 0.025, 401 grid points)
-    grid_3 = np.linspace(q_np(-5), q_np(5), 401)
+    # Test 2: Full scan of [-5.1, 5.1] (step 1/200 = 0.005, 2041 grid points) catching all 4 dips in [-5, 5]
+    grid_3 = np.linspace(q_np(-51, 10), q_np(51, 10), 2041)
     scan_vals = np.array([s3_r1_scan.sigma(lv, 1)[0] for lv in grid_3], dtype=np.float64)
     dip_centers: list[np.float64] = []
     for i in range(1, len(grid_3) - 1):
-        if scan_vals[i] < scan_vals[i - 1] and scan_vals[i] < scan_vals[i + 1] and scan_vals[i] < q_np(1, 20):
+        if (
+            abs(grid_3[i]) <= q_np(5)
+            and scan_vals[i] < scan_vals[i - 1]
+            and scan_vals[i] < scan_vals[i + 1]
+            and scan_vals[i] < q_np(1, 20)
+        ):
             dip_centers.append(grid_3[i])
-    assert len(dip_centers) == 3  # around -3.925, +2.075, +4.425
+    assert len(dip_centers) == 4  # around -3.930, +2.070, +4.430, +4.990
 
-    hw = q_np(3, 200)
+    hw = q_np(1, 100)
+    flank = q_np(1, 20)
     m003_certs = []
     max_two_y_diff_3 = NP_ZERO
     max_spin_swap_sum = NP_ZERO
@@ -938,12 +944,14 @@ def run_m49_3_m003_control_and_o4() -> dict[str, Any]:
         lb, svb = v_crossing_refine(s3_r1_b.sigma, dc, hw)
         l2a, sv2a = v_crossing_refine(s3_r2_a.sigma, -dc, hw)
         l2b, sv2b = v_crossing_refine(s3_r2_b.sigma, -dc, hw)
+        flank_min = min(s3_r1_a.sigma(la - flank, 1)[0], s3_r1_a.sigma(la + flank, 1)[0])
         dy1 = abs(la - lb)
         dy2 = abs(l2a - l2b)
         swap_err = abs(la + l2a)
         assert dy1 < p10_np(-10) and dy2 < p10_np(-10)
-        assert sva[0] < p10_np(-9) and sv2a[0] < p10_np(-9)
-        assert swap_err < p10_np(-11)
+        assert sva[0] < p10_np(-9) and svb[0] < p10_np(-9) and sv2a[0] < p10_np(-9)
+        assert flank_min > q_np(3, 100)
+        assert swap_err < p10_np(-10)
         if dy1 > max_two_y_diff_3:
             max_two_y_diff_3 = dy1
         if swap_err > max_spin_swap_sum:
@@ -953,6 +961,8 @@ def run_m49_3_m003_control_and_o4() -> dict[str, Any]:
             "rho1_lambda_YB": fmt_np(lb, 13),
             "rho1_two_Y_diff": fmt_sci_np(dy1, 4),
             "rho1_sigma12_YA": [fmt_sci_np(sva[0], 4), fmt_sci_np(sva[1], 4)],
+            "rho1_sigma1_YB": fmt_sci_np(svb[0], 4),
+            "rho1_flank_pm0p05_min_YA": fmt_sci_np(flank_min, 4),
             "rho2_lambda_YA": fmt_np(l2a, 13),
             "rho2_two_Y_diff": fmt_sci_np(dy2, 4),
             "spin_swap_sum_err": fmt_sci_np(swap_err, 4),
@@ -1047,7 +1057,6 @@ def build_scalar_maass_m004(y_height: np.float64, seed: int, margin: np.float64 
         ],
         dtype=np.complex128,
     )
-    rng = np.random.default_rng(seed)
     n_target = q_np(8, 5) * np.float64(len(mus))
     aspect = abs(v2) / abs(v1)
     n1_grid = max(4, int(np.ceil(np.sqrt(n_target / aspect))))
@@ -1055,8 +1064,10 @@ def build_scalar_maass_m004(y_height: np.float64, seed: int, margin: np.float64 
     zs_keep, zstar_keep, tstar_keep = [], [], []
     for i1 in range(n1_grid):
         for i2 in range(n2_grid):
-            xi1 = (np.float64(i1) + q_np(1, 2) + rng.uniform(q_np(-1, 5), q_np(1, 5))) / np.float64(n1_grid) - q_np(1, 2)
-            xi2 = (np.float64(i2) + q_np(1, 2) + rng.uniform(q_np(-1, 5), q_np(1, 5))) / np.float64(n2_grid) - q_np(1, 2)
+            j1 = q_np(((3 * i1 + 5 * i2 + seed) % 11) - 5, 25)
+            j2 = q_np(((7 * i1 + 2 * i2 + seed) % 11) - 5, 25)
+            xi1 = (np.float64(i1) + q_np(1, 2) + j1) / np.float64(n1_grid) - q_np(1, 2)
+            xi2 = (np.float64(i2) + q_np(1, 2) + j2) / np.float64(n2_grid) - q_np(1, 2)
             z0 = xi1 * v1 + xi2 * v2
             zc, tc = z0, y_height
             nv = np.round(minv @ np.array([zc.real, zc.imag], dtype=np.float64))

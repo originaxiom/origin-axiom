@@ -159,7 +159,23 @@ def prove_mh1_prime_tower_transitivity():
     # Verify explicit shifts L^(12*3^(k-4)) and R^(12*3^(k-4)) across k = 4..8 on all 72 base points of O_27
     pts27 = orbit_of_mod(27, (3, 3, 3))
     pts81 = orbit_of_mod(81, (3, 3, 3))
-    assert len(pts27) == 72 and len(pts81) == 648
+    pts243 = orbit_of_mod(243, (3, 3, 3))
+    assert len(pts27) == 72 and len(pts81) == 648 and len(pts243) == 5832
+
+    # Explicitly verify deflated sister locus S_k == O_{3^k} for k = 3, 4, 5
+    sk_eq_o3k = True
+    for k_chk, orb_pts in ((3, pts27), (4, pts81), (5, pts243)):
+        m_sub = 3 ** (k_chk - 1)
+        sk_pts = {
+            (3 * a, 3 * b, 3 * c)
+            for a in range(m_sub)
+            for b in range(m_sub)
+            for c in range(m_sub)
+            if (a % 3, b % 3, c % 3) != (0, 0, 0) and (a * a + b * b + c * c - 3 * a * b * c) % m_sub == 0
+        }
+        if sk_pts != set(orb_pts):
+            sk_eq_o3k = False
+    assert sk_eq_o3k
 
     # Control PC_MH_1: L^4 fails to act trivially on O_27
     moved_by_l4_on_27 = sum(1 for v in pts27 if apply_l_pow_mod(v, 4, 27) != v)
@@ -217,6 +233,40 @@ def prove_mh1_prime_tower_transitivity():
         if sh_l != (0, 1, 1) or sh_r != (1, 0, 1):
             all_2tower_basis_ok = False
 
+    two_tower_pivot_and_fib4_ok = True
+    for m_chk in (4, 5, 6, 7):
+        mod_m = 1 << m_chk
+        half_m = 1 << (m_chk - 1)
+        exp6 = 6 * (1 << (m_chk - 4))
+        exp12 = 12 * (1 << (m_chk - 4))
+        om_pts = orbit_of_mod(mod_m, (3, 3, 3))
+        if not all(
+            tuple(c % half_m for c in apply_l_pow_mod(v, exp12, mod_m)) == tuple(c % half_m for c in v)
+            and tuple(c % half_m for c in apply_r_pow_mod(v, exp12, mod_m)) == tuple(c % half_m for c in v)
+            for v in om_pts
+        ):
+            two_tower_pivot_and_fib4_ok = False
+        for v in om_pts:
+            fix_l = tuple(c % half_m for c in apply_l_pow_mod(v, exp6, mod_m)) == tuple(c % half_m for c in v)
+            fix_r = tuple(c % half_m for c in apply_r_pow_mod(v, exp6, mod_m)) == tuple(c % half_m for c in v)
+            if fix_l != (v[0] % 4 == 3) or fix_r != (v[1] % 4 == 3):
+                two_tower_pivot_and_fib4_ok = False
+        fib_x0 = {
+            (x, y, z)
+            for x in (3, 3 + half_m)
+            for y in (3, 3 + half_m)
+            for z in (3, 3 + half_m)
+            if (x * x + y * y + z * z - x * y * z) % mod_m == 0
+        }
+        fib_gen = {
+            apply_r_pow_mod(apply_l_pow_mod((3, 3, 3), i * exp6, mod_m), j * exp6, mod_m)
+            for i in (0, 1)
+            for j in (0, 1)
+        }
+        if len(fib_x0) != 4 or fib_x0 != fib_gen:
+            two_tower_pivot_and_fib4_ok = False
+    assert two_tower_pivot_and_fib4_ok
+
     # B2012 B14: whole p -> p^2 cusp orbit lifts for all primes 5 <= p <= 23
     cusp_p2_lifts = {}
     all_p2_whole = True
@@ -235,11 +285,13 @@ def prove_mh1_prime_tower_transitivity():
         "b_mat_mod3_matches_formula": b_mod3_ok,
         "l12_r12_trivial_on_o27": l12_trivial_on_27,
         "moved_by_l4_on_o27": moved_by_l4_on_27,
+        "sk_eq_o3k_k3_to_k5": sk_eq_o3k,
         "shifts_3tower_k4_to_k8": shifts_3tower,
         "all_3tower_basis_ok": all_3tower_basis_ok,
         "m3_6_exact_matrix_ok": m3_6_exact_ok,
         "sizes_2tower_m1_to_m6": sizes_2tower,
         "shifts_2tower_m4_to_m9": shifts_2tower,
+        "two_tower_pivot_and_fib4_ok": two_tower_pivot_and_fib4_ok,
         "all_2tower_basis_ok": all_2tower_basis_ok,
         "cusp_p2_lifts_p5_to_p23": cusp_p2_lifts,
         "all_cusp_p2_lifts_whole": all_p2_whole,
@@ -252,7 +304,7 @@ def prove_mh1_prime_tower_transitivity():
 
 def prove_mh2_all_3k_2m_halving():
     pts4 = orbit_of_mod(4, (3, 3, 3))
-    assert len(pts4) == 4
+    assert pts4 == [(2, 3, 3), (3, 2, 3), (3, 3, 2), (3, 3, 3)]
     idx4 = {v: i for i, v in enumerate(pts4)}
     l4, r4, _, _, _, _ = moves_mod(4)
 

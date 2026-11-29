@@ -95,7 +95,7 @@
   "claim_id": "CLAIM_2026-11-25_natural_interactions_omega_criticality_and_fusion",
   "firewall": "strictly_0_of_19_zero_SM_scaffolding",
   "max_producer_referee_diff": "3.0025e-10",
-  "producer_output_sha256_checked": "51edd4cf44f7f62e876e6191fd19cfd7c7a98decc83a85ee02512d8136e4cafc",
+  "producer_output_sha256_checked": "5d0bfeecc796e41c80d425904736ef57c565d91c689dc6bdd58a8b9af4de6a3f",
   "producer_referee_diffs": {
     "L2_omega_diff": "3.0e-17",
     "W_plus_eig0_diff": "0.0",

@@ -573,6 +573,8 @@ def run_ni_4() -> tuple[dict[str, Any], bool]:
 
     w_base = q_mp(31, 100) + I_MP * q_mp(93, 100)
     om_lr = int_eta4((2 * w_base + 1) / (w_base + 1)) - int_eta4(w_base)
+    om_lr_i = int_eta4((2 * I_MP + 1) / (I_MP + 1)) - int_eta4(I_MP)
+    assert abs(om_lr - om_lr_i) < p10_mp(-28)
     c_scale = 1 / om_lr
     l2_omega = mp.pi - mp.log(3 / (mp.pi * abs(om_lr)))
     rho2_fp = 1 / ((abs(c_scale) ** 2) * (abs(eta4_mod(omega6)) ** 2) * (q_mp(3, 4)))
@@ -660,11 +662,50 @@ def run_ni_4() -> tuple[dict[str, Any], bool]:
     p_lock_err = max(abs(mp.re(g_ev[1, 1] - g_ev[2, 2])), abs(mp.re(g_od[1, 1] - g_od[2, 2])))
     assert offdiag_max < p10_mp(-28) and p_lock_err < p10_mp(-28)
 
+    # Verify quadrature error bound < 10^-10 (10+ digits on 7-digit 5.131145) against 22-node Gauss-Legendre grid:
+    xs22, ws22 = mp.gauss_quadrature(22, "legendre")
+    g_ev22_diag = [mp.mpf(0), mp.mpf(0), mp.mpf(0)]
+    s3_2 = mp.sqrt(3) / 2
+    for ix in range(22):
+        x_loc = xs22[ix] / 2
+        wx = ws22[ix] / 2
+        v_bot = mp.sqrt(1 - x_loc * x_loc)
+        for iv in range(22):
+            vv = v_bot + (v_mid - v_bot) * (xs22[iv] + 1) / 2
+            wv = ws22[iv] * (v_mid - v_bot) / (2 * vv * vv)
+            for k_cos in range(6):
+                z_pt = c_scale * int_eta4((k_cos + x_loc) + I_MP * vv)
+                t_lat = mp.im(z_pt) / s3_2
+                s_lat = mp.re(z_pt) - t_lat / 2
+                ev3 = [mp.cos(2 * mp.pi * s_lat), mp.cos(2 * mp.pi * t_lat), mp.cos(-2 * mp.pi * (s_lat + t_lat))]
+                for q in range(3):
+                    evq = sum(omegas_q[(q * a) % 3] * ev3[a] for a in range(3)) / mp.sqrt(3)
+                    g_ev22_diag[q] += (abs(evq) ** 2) * wx * wv
+        t_top = 1 / v_mid
+        for it in range(22):
+            tv = t_top * (xs22[it] + 1) / 2
+            if tv == 0:
+                continue
+            wt = ws22[it] * t_top / 2
+            for k_cos in range(6):
+                z_pt = c_scale * int_eta4((k_cos + x_loc) + I_MP / tv)
+                t_lat = mp.im(z_pt) / s3_2
+                s_lat = mp.re(z_pt) - t_lat / 2
+                ev3 = [mp.cos(2 * mp.pi * s_lat), mp.cos(2 * mp.pi * t_lat), mp.cos(-2 * mp.pi * (s_lat + t_lat))]
+                for q in range(3):
+                    evq = sum(omegas_q[(q * a) % 3] * ev3[a] for a in range(3)) / mp.sqrt(3)
+                    g_ev22_diag[q] += (abs(evq) ** 2) * wx * wt
+    quad_diff = max(abs(mp.re(g_ev[q, q]) - g_ev22_diag[q]) for q in range(3))
+    assert quad_diff < p10_mp(-10)
+
     # Planted control PC_NI_4: Breaking reflection P (z -> conj(z)) while keeping Z_3 splits q = +1 from q = -1!
     pc4_split = abs(mp.re(g_p_broken[1, 1] - g_p_broken[2, 2]))
     pc4_ok = bool(pc4_split > q_mp(1, 20) and p_lock_err < p10_mp(-28))
 
     return {
+        "Omega_LR_re": mp.nstr(mp.re(om_lr), 20),
+        "Omega_LR_im": mp.nstr(mp.im(om_lr), 20),
+        "quadrature_18_vs_22_max_diff": mp.nstr(quad_diff, 8),
         "L2_omega": mp.nstr(l2_omega, 18),
         "rho2_interior_Z3_fixed_point": mp.nstr(rho2_fp, 18),
         "gauss_bonnet_area_err": mp.nstr(area_err, 8),
