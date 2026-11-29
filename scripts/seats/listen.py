@@ -298,7 +298,9 @@ def notices_for(notices, cards, code, banking, branches):
     for e in notices:
         if (e.get("card") in mine) or (e.get("branch") in branches):
             import hashlib
-            out["notice:%s" % hashlib.sha256(str(e.get("text")).encode("utf-8")).hexdigest()[:16]] = \
+            # CHANGED 2026-11-29 (main's M99): a repeating notice is heard each round it is written, its round in the key
+            key = ("%s %s" % (e.get("at"), e.get("text"))) if e.get("repeat") else str(e.get("text"))
+            out["notice:%s" % hashlib.sha256(key.encode("utf-8")).hexdigest()[:16]] = \
                 "notice of the round of %s: %s" % (e.get("at"), e.get("text"))
     return out
 

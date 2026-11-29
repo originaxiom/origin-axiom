@@ -68,6 +68,15 @@ main. Each round reads it at the branch's head and moves the card to WITHDRAWN f
 entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
 branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
 
+## A banking seat's own script exits 0 when it ran (main's M99)
+
+The round reruns each banking seat's own script, at its verdict's commit, as it reruns a card's. **A verdict's own
+script exits 0 when it ran and printed its decisive lines, whatever the verdict** (ACCEPT, RETURN or REFUSE); it exits
+non-zero only when it could not compute. The verdict is said in `VERDICT_<card>.json`, not by the exit. A run that exits
+non-zero is refused with this rule in its reason, and the round's notice of it is written again each round the refusal
+holds, so the seat's listener says it until the script is mended. sm's script for Q0006 exited 3 by design, to say
+RETURN, and was refused every round from 2026-11-28 for a rule no page gave.
+
 ## A peer note's dependencies, its coverage, and the families it is held against (main's M97)
 
 A peer note (`relays/claims/peer/PEER_<card id>.json`, its schema in `scripts/queue/peer_note.py`) may give two more

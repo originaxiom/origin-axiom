@@ -1,5 +1,28 @@
 # Changelog
 
+## S306p A BANKING SEAT'S OWN SCRIPT EXITS 0 WHEN IT RAN, WHATEVER IT FINDS (the framework's thin path; P-885; main's M99) (2026-11-29)
+
+- **The rule the round held and no page gave:** the round reruns a banking seat's own script and requires exit 0. sm's
+  script for Q0006 exits 3 by design, to say RETURN, so its verdict was refused every round. Q0006, Q0007 and Q0017 have
+  waited since 2026-11-28.
+- **Written where the seats read it:**
+  - `queue/README.md`;
+  - the verdict's form in `scripts/queue/banking.py`;
+  - `docs/roles/BANKING.md`, with a dated note.
+
+  A verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict; non-zero only when it
+  could not compute. The verdict is said in the verdict file, not by the exit.
+- **The refusal says the rule:** "the seat's own run exited 3: ...", with the rule's text.
+- **Its notice repeats:** it is written to `NOTICES.jsonl` each round the refusal holds, marked `repeat`, and the
+  listener hears it each time. Other notices are written once, as before.
+- **The tests:** `tests/test_queue_banking_exit.py`, four:
+  - a RETURN whose script exits 0 is accepted;
+  - one that exits 3 is refused with the rule's text;
+  - the notice is written and heard each round;
+  - the rule stands in the three pages.
+
+  Each rule, taken out, fails one.
+
 ## S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
 
 - **Each planted first as a failing case** in `tests/test_queue_review91.py`, each red on main's code, then mended.

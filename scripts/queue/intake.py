@@ -788,10 +788,14 @@ def notices_after(old_text, report, at):
     for r in report:
         c, b = NOTICE_CARD.match(r), NOTICE_BRANCH.match(r)
         text = r[:2000]
-        if not (c or b) or text in seen:
+        # ADDED 2026-11-29 (main's M99): a verdict refused for its script's exit is noticed each round it holds, not once,
+        # so that the seat hears the rule until it mends the script
+        repeat = BK.EXIT_RULE in text
+        if not (c or b) or (text in seen and not repeat):
             continue
         seen.add(text)
-        new.append({"at": at, "card": c.group(1) if c else None, "branch": b.group(1) if b else None, "text": text})
+        new.append(dict({"at": at, "card": c.group(1) if c else None, "branch": b.group(1) if b else None, "text": text},
+                        **({"repeat": True} if repeat else {})))
     return (old_text or "") + "".join(json.dumps(e, sort_keys=True, ensure_ascii=False) + "\n" for e in new)
 
 

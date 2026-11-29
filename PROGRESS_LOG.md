@@ -21180,3 +21180,12 @@ script used only the standard library when the note says otherwise.
 Each was first shown failing, then mended.
 
 0 of 19.
+
+## 2026-11-29 — A checking seat's result is no longer refused for how its script ends (S306p)
+
+**What happened.** A checking seat's script ended with a failure code to signal its verdict. The automatic rerun read
+any failure code as "could not run", so the verdict was refused every round, and three cards waited for a day. The
+rule is now written down: the script ends normally whenever it ran, and the verdict goes in the verdict file. A refusal
+for this says the rule, and the seat is told each round until the script is mended.
+
+0 of 19.

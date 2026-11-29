@@ -15,7 +15,9 @@ does not hold. This page has the most rules because your independence depends on
 One verdict file per card, on your own branch:
 - **ACCEPT**, **RETURN** or **REFUSE**, with the reason in one paragraph. RETURN: the card might hold, but not as filed, or
   cannot be decided as filed; say what would make it hold or decidable. REFUSE: it does not hold;
-- your own code, sharing nothing with the producer's script, and its output;
+- your own code, sharing nothing with the producer's script, and its output. [ADDED 2026-11-29, main's M99] Your
+  script exits 0 when it ran and printed its decisive lines, whatever the verdict; non-zero only when it could not
+  compute. Say the verdict in the verdict file, never by the exit: the round refuses a run that exits non-zero;
 - your expectation, committed before you run;
 - the hash of the verdict, committed before either banking verdict on that card is opened.
 

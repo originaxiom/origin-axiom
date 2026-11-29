@@ -13,6 +13,9 @@ THE FILES, on each banking seat's own branch, under `relays/claims/banking/`:
                        and the labels of docs/seats/README.md section 12 for its evidence (main's M60). The three words
                        name results, not rulings: ACCEPT, that the seat's own recomputation agrees with the card's
                        decisive lines; REFUSE, that it does not; RETURN, that the card could not be decided as filed.
+                       [ADDED 2026-11-29, main's M99] The seat's own script exits 0 when it ran and printed its decisive
+                       lines, whatever the verdict; non-zero only when it could not compute. The verdict is said here,
+                       not by the script's exit: the round refuses a run that exits non-zero.
 
 THE RUNNER'S CHECK of one verdict:
   - the verdict hashes to its seal, and is the seat's (its code and the card's id and commit);
@@ -73,6 +76,12 @@ PN = _load("peer_note_for_banking", HERE / "peer_note.py")
 DIR = "relays/claims/banking/"
 SEATS_FILE = ROOT / "queue" / "BANKING_SEATS.json"
 VERDICTS = ("ACCEPT", "RETURN", "REFUSE")
+# ADDED 2026-11-29 (main's M99): the rule the round's rerun of a seat's own script always held, now written. sm's script
+# for Q0006 exited 3 by design, to say RETURN, and was refused every round for a rule no page gave
+EXIT_RULE = ("a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, "
+             "RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, "
+             "not by the exit (queue/README.md)")
+EXITED = re.compile(r"the decisive script exited with (-?[0-9]+)")
 FIELDS = ("card", "card_commit", "seat", "verdict", "reason", "script", "decisive", "labels")
 # docs/seats/README.md section 12 (main's M60): a verdict names a result, not a ruling, and gives the labels of its evidence
 LABELS = ("computed once", "reproduced", "recomputed independently", "recomputed on another family of model",
@@ -213,6 +222,10 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
                    allow_static=allow_static)
     out["rerun"] = res
     if res["status"] != "REPRODUCED":
+        # CHANGED 2026-11-29 (main's M99): a run that exited non-zero is refused with the rule it broke, said
+        e = next((EXITED.search(r) for r in res["reasons"] if EXITED.search(r)), None)
+        if e:
+            return dict(out, reasons=["the seat's own run exited %s: %s" % (e.group(1), EXIT_RULE)])
         return dict(out, reasons=["the seat's own run: %s" % ("; ".join(res["reasons"]) or res["status"])])
     out["ok"] = True
     return out
