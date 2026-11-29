@@ -1,0 +1,22 @@
+{
+ "card": "Q0083",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "The card cannot be decided as filed in full; every part its definitions now fix holds on this seat's own code, which does not use the card's jet recipe. Step kernels, exactly: G_2 = <L, R> on O_9 has order 24; its Schreier relators generate ker(F -> G_2); for m = 3..9 the kernel K_m of G_m -> G_{m-1} is the normal closure of G_{m-1}'s relators evaluated on O_{3^m}, each a translation of every fibre over O_{3^(m-1)} (checked at a second point on every fibre to m = 8, every 27th at m = 9, and forced by a first-order Taylor argument), so K_m is elementary abelian of rank the F_3-dimension of their conjugation-closed span; carrying b^3, [b, b'], s b = P s and each old relator up gives an exact presentation, |F / <<R_m>>| <= |G_{m-1}| 3^rank = |G_m|. Ranks [2, 2, 3, 7, 7, 7, 12], |G_9| = 24 * 3^40, orbits 8 * 3^(2m - 4), as the card states. C = R^-1 L on O_729: 3 fixed points and 17 495 three-cycles, sectors 17 498 and 17 495. The six-move sum's largest eigenvalue below 6 is 2 sqrt(5 + 4 cos(pi/M)) on all five seeds (mod 625 read with the mod-125 seed (0, 5, 35)); the mod-243 freeze holds, 5.67208641029 < 5.91904400495. X_omega, from the card's definitions with z = Omega_LR^-1 int_0^w eta^4 by the q-series: the RL period is e^(-i pi/3) times LR's, a hexagonal torus; hyperbolic area 2 pi; int |D_+- Psi_q|^2 = 8 pi^2 / sqrt(3) for every q; g_{4,+} = 8.0897477, 50.2550170, 55.1418523, three values, swapped in g_{4,-}; the single-surface maximum 6.8162635 < 10, and with exp(pi (sqrt 13 - 1) / sqrt 3) = 112.837332582 below 150. The card's quartic digits (8.08975049689, 50.2550205917, 55.1418456777) and its 112.837333528 differ from these at the sixth or seventh digit; this seat's quadrature moves by 2e-11 between two resolutions and the exponential is exact to 30 digits, so the card's twelve digits are not reproduced, though its inequalities and the 1 + 1 + 1 split are. The control drops the carried relators: the level-9 kernel falls to rank 7, exit 1. Returned: the Clifford certificate rests on Phi, H_m, L_m, b_4 and y_3, which the card does not define, so the all-3^k halving is not decidable beyond mod 729; the 2I leaves (the 9 leaves, non_cusp_halving, chi_12 = tr(A_1 B_2 - B_1 A_2)) and quad_wake_k9 ('non-affine' fields, no coordinates given) are not defined either. What would make it decidable: those objects written on the card, and the quartic digits corrected or their method stated.",
+ "script": {
+  "path": "relays/claims/banking/q0083_own.py",
+  "sha256": "f677f70fe321af91",
+  "run_as": "python3 relays/claims/banking/q0083_own.py",
+  "control": "python3 relays/claims/banking/q0083_own.py --plant-nocarry"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "439b0e8a2f260005"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
