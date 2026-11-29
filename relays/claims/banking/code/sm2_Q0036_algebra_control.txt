@@ -1,0 +1,5 @@
+DECISIVE: (ln(m1/m2)_e - ln(m1/m2)_d) + 2 (ln(m2/m3)_e - ln(m2/m3)_d) on the base line = 2*log(c)
+DECISIVE: D on the base line: as the card writes it, c^2 (ratio)(ratio) = c**2; the two ratios alone = 1
+DECISIVE: the menu of lines: 99, unsigned pairs 51
+NOT COMPUTED: frame A (B1838's channel norms, B1726's coupling, B1840's L_2, B1842's instrument), so the five image counts [5, 10, 51, 7, 3], the Jacobian ranks and the plants
+RESULT: the algebra and the counting do not come out; D = c^2 only without the leading c^2 of the card's definition; the card is not decidable as filed
