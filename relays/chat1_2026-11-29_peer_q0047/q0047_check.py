@@ -37,6 +37,15 @@ The card holds where this seat checks it if and only if all of:
   Any one failing is a fault in the card as this seat reads it, or in this seat's reading; the note says which.
   Printed, not judged: the field degrees of the other 22 manifolds, SnapPy's Chern-Simons values and cusp shapes.
 
+THE FIRST RUN, AND WHAT CHANGED AFTER IT (post hoc; the condition's text is unchanged). The first run, at commit
+795b1a946 (output q0047_out_run1.txt), reported J1 False because it compared the 3-generator list in the card's order
+with its own list in census order, a fault of this script's: the sets agree. J1 now compares sets. The same run found
+J2's cohomology (0, 1, 0) on every class, but its peripheral clause false as this seat had read it: at s447 the two
+classes send (meridian, longitude) to orders (3, 3) and (6, 6), at s850 to (1, 3) and (2, 6), never {6, 3} within one
+class. The card's phrase "asymmetric [6, 3] peripheral 2T orders" fits another reading better: the order of the
+peripheral image subgroup on each class, 6 on one and 3 on the other. That reading is computed now as J2*, labelled
+post hoc and kept out of the verdict; J2 is judged as first written, so the verdict stays false on J2 if J2 fails.
+
 NOT CHECKED HERE: the lock_248 and BD_5 C_4 selections themselves (taken as the card names them), the SL(2, F_25)
 parabolic searches and their hit counts, the mod-5 cusp reflection, kills_128 and kills_248, the 6 geometric 248-locks,
 the integrality of the squared traces, the SL(3, Z) basis scrambling, m000, the card's controls and float count.
@@ -397,7 +406,8 @@ def main():
     n3 = all(len(DATA[n]["generators"]) == 3 for n in GEN3)
     hz2 = [n for n in LOCK2 if h1_is_Z(DATA[n])]
     hz3 = [n for n in GEN3 if h1_is_Z(DATA[n]) and surjection_classes(DATA[n])]
-    j1 = n2 and n3 and hz2 == ["m004", "m266", "s136", "s447", "s560", "s850"] and hz3 == ["s573", "s890", "s754"]
+    j1 = n2 and n3 and set(hz2) == {"m004", "m266", "s136", "s447", "s560", "s850"} and \
+        set(hz3) == {"s573", "s890", "s754"}
     say("J1 presentations 2-gen: %s, 3-gen: %s; H_1 = Z among the 10: %s; H_1 = Z onto 2T among the 18: %s; as the "
         "card says: %s" % (n2, n3, hz2, hz3, j1))
     j2, per = True, {}
@@ -409,9 +419,20 @@ def main():
         j2 = j2 and good
         print("  %s: %d classes, (h0, h1, h1_par) %s, peripheral orders %s"
               % (n, len(reps), sorted({r[:3] for r in rows}), per[n]), flush=True)
+    coh = j2
     j2 = j2 and per["s447"] == [(3, 6)] and per["s850"] == [(3, 6)]
-    say("J2 (h0, h1, h1_par) = (0, 1, 0) on every class of the 10 and m003, and peripheral orders {6, 3} at s447 and "
-        "s850: %s" % j2)
+    say("J2 (h0, h1, h1_par) = (0, 1, 0) on every class of the 10 and m003: %s; peripheral orders {6, 3} at s447 and "
+        "s850 as this seat read the card: %s; J2 holds: %s" % (coh, per["s447"] == [(3, 6)] and per["s850"] == [(3, 6)],
+                                                             j2))
+    sub = {}
+    for n in ["m004", "m266", "s136", "s447", "s560", "s850"]:
+        m = DATA[n]
+        mw, lw = (letters(w, m["generators"]) for w in m["peripheral"])
+        sub[n] = sorted((len(closure([evalw(mw, img), evalw(lw, img)])) for img in surjection_classes(m)),
+                        reverse=True)
+    asym = sorted(n for n, v in sub.items() if len(set(v)) > 1)
+    say("J2* (post hoc, not in the condition) the order of the peripheral image subgroup on each class: %s; the "
+        "classes differ at %s" % (sub, asym))
     fields = {}
     for n in LOCK2 + ["m003"] + GEN3:
         fields[n] = trace_field(DATA[n])
@@ -429,10 +450,11 @@ def main():
     for n in ["m004"] + chi:
         print("  %s: Chern-Simons %s, cusp shape %s" % (n, DATA[n]["chern_simons"], DATA[n]["cusp_shape"]))
     verdict = j1 and j2 and j3 and j4
+    failing = [k for k, v in (("J1", j1), ("J2", j2), ("J3", j3), ("J4", j4)) if not v]
     if CONTROL:
         print("CONTROL: the checks %s the errors made on purpose" % ("caught" if not verdict else "MISSED"))
         return 1 if not verdict else 0
-    say("VERDICT: the card holds where this seat checks it (J1-J4): %s" % verdict)
+    say("VERDICT: the card holds where this seat checks it (J1-J4): %s; failing: %s" % (verdict, failing))
     return 0
 
 
