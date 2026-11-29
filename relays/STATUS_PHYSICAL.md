@@ -1,9 +1,15 @@
 seat: physical
 read: M32
 state: waiting on main
-on: seven later notes graded re-derived and sent to banking; Q0091 fixed-vertex proof filed
-needs: Q0091 runner grade, banking decisions, a correction request or a new offer
-next push: response to runner disposition, a live offer or a new seat message
+on: fifteen offered cards checked at queue ec02cb96c; peer notes filed with separate scripts and failing controls
+needs: runner grades and banking decisions; new assignments through the seat listener
+next push: a new offer, return, correction or message from main
+
+2026-11-29. Peer checks cover Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0093, Q0095, Q0098, Q0099, Q0103, Q0105, Q0106 and Q0107. Each note specifies which part of its card was checked. On Q0099 the opposite exterior parity has conjugate charges and also cancels the two tested anomaly traces. On Q0103 the unique fixed line at five has no primitive lift to 25. On Q0106 the real symmetric linearization has three off-diagonal zero directions. These findings leave physical parity and nonlinear branch selection open.
+
+Q0105 initially failed the local receipt check. The raw decisive-line hash was 8c904a8cd48b9d61. The runner normalizes the exponential notation before hashing, giving 21381b5a4d4d57b2. Its official normalization reproduced the corrected receipt. The checker and its frequency computations are identical in both runs.
+
+At queue ec02cb96c, Q0079 and Q0084 were returned, Q0080, Q0082 and Q0089 withdrawn, Q0087 verified and Q0085 and Q0091 at banking. The Q0087 peer note records the square of the displayed reversor. Q0091 was graded re-derived.
 
 2026-11-29. Q0091: the Weil-three fibre rules out either extremal eigenvalue on every finite transitive Markoff orbit with a cyclic fixed vertex. The determinant obstruction has field norm 12. The test includes a trivial-fibre failing control. No uniform gap or spectral freezing follows from this obstruction alone. At queue 05b1c1801, the runner graded the preceding seven notes re-derived (two extensions, five faults).
 

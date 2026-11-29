@@ -1,0 +1,17 @@
+{
+  "card": "Q0095",
+  "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0095/check.py",
+    "sha256": "24fe05ee04905049",
+    "run_as": "python3 relays/claims/peer/work_q0095/check.py",
+    "control": "python3 relays/claims/peer/work_q0095/check.py --same-orbit"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "3ea40ea4fbc246b6"
+  },
+  "note": "On the primitive mod-30 points inversion permutes the eight short cycles in four disjoint pairs. An internal inversion would need exponent 2 mod 4 on the nonzero mod-3 component and odd exponent on the shortest mod-5 component, where M acts by -1. The script enumerates the cycles without identifying opposite points. This extends the short-cycle count only."
+}

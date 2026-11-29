@@ -1,0 +1,17 @@
+{
+  "card": "Q0107",
+  "card_commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0107/check.py",
+    "sha256": "4c6db312bfe08115",
+    "run_as": "python3 relays/claims/peer/work_q0107/check.py",
+    "control": "python3 relays/claims/peer/work_q0107/check.py --dependent"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "8458bbb2dd74efe0"
+  },
+  "note": "With g=a^2+b^2+c^2-3abc in scaled coordinates, on unit triples the twelfth power of the L shear is I+9aJ mod 27, with J(b,c)=(c,-b); R interchanges the fixed coordinates. Cubing lifts the leading digit by one power of 3 with the same residue. The induced directions (0,ac,-ab) and (bc,0,-ab) are independent mod 3 and tangent to every fixed g sheet. Thus they span each nine-point lift fibre above a given unit point starting at precision 9. I checked 216 unit representatives at each of mod 27 and 81. Global connectivity between distinct seed orbits, the 2-adic and Hasse claims are separate."
+}
