@@ -1,0 +1,42 @@
+{
+  "card": "Q0120",
+  "card_commit": "7f4f9dab790d62b352b01a9c0c1ebd80f4656ad2",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0120/verify_q0120.py",
+    "sha256": "7f37d43383d89505",
+    "run_as": "python3 relays/claims/peer/peer_q0120/verify_q0120.py",
+    "control": "python3 relays/claims/peer/peer_q0120/verify_q0120.py --control",
+    "depends": [
+      "the standard library",
+      "mpmath",
+      "sympy"
+    ]
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "91428bb069c7a49b"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "note": "Independent re-derivation from main's B181, B471, B1785 (exponents.json SHA-256 541552c89269f6bc, 662 lines hash 388810db7649c422) and B1788 definitions, sharing zero files with the card's scripts. Reproduces every periodic-point cutoff (max_p = [6,6,6,5,4,4,3,3] under the 3000-point bound; distinct compact counts [32,306,1796,1754,862,1670,408,594]), 45-digit periodicity and analytical Jacobian spectra (y in {0,+-1} with grad(I) left-eigenvector eigenvalue 1 at non-cone points, y in {0,+-2} at the 4 cone points across all 89 checked cone/edge/interior orbits), B1788 domain partition (66 degenerate line-sectors on 54 lines: 48 single-deg, 6 triple-deg; 16 excluded on 8 lines; 1904 tropical with 0 closed-form mismatches), all per-line and no-domain pass counts (207/358/46/96 on domain; 207/358/41/96 no-domain; 148 odd-power cutoff-free; 6 single-exponent passing lines; exact 96 passing lines = 41 at alpha=0, 32 at alpha=1/4, 23 at alpha=1/2; global_one_unit=False), confirming P-630's lead fails at V=0. Extension inside the decisive script: exact SymPy Laurent proof for m=1..8 of T_m o phi = phi o M_m, I(phi)=0, all three 2x2 minors of Dphi proving rank(Dphi)=2 off the 4 cone points with grad(I).Dphi=0, exact symbolic cone-orbit product Jacobian charpoly(DT_m^q) = Sym^2(M_m^q), and all four non-compact hyperbolic sheet identities, upgrading the finite-period check to an all-periods (p >= 1) theorem on real I=0. All 3 planted-fault controls fail cleanly with exit 1 and zero stderr."
+}
