@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-25_im_tau_epsilon_selection_classification.md",
  "title": "Six-part interior no-go theorem and three-route price-tag classification for principles fixing Im tau and epsilon = exp(-pi Im tau) at Order 30",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -33,6 +33,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json) again: re-offered from fam1-v1-unset-03 on chat1/web-seat, whose note was not sighted; its 72 hours start again"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 7985212fa: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

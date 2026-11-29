@@ -5,7 +5,7 @@
  "commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
  "card_path": "relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md",
  "title": "12-digit m003 spinor-Hejhal control validates P-330's instrument (0 kernel, 4 certified [-5, 5] eigenvalues, P-540 sister spin-swap) and refutes m004 Dirac-Laplace coincidences at 6.49e-3",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 7985212fa: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

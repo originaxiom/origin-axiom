@@ -5,7 +5,7 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul10_curved_cusp_liouville_kahler_metric_and_gl3_whitened_readout.md",
  "title": "Zero-parameter curved Liouville Kahler metric at Mostow cusp tau_cusp = 2 i sqrt(3) removes H = I_3, preserving < 10^-3 hierarchy, 3.90% lepton-down split, and GL(3, C)^5 basis invariance across 72 trials (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -33,6 +33,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json) again: re-offered from fam1-v1-unset-03 on chat1/web-seat, whose note was not sighted; its 72 hours start again"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 7985212fa: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

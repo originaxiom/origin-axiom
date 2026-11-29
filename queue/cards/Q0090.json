@@ -5,7 +5,7 @@
  "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul9_countermodel_certified_torsor_independence_matrix_and_joint_ledger.md",
  "title": "Explicit operator countermodels certify the 5x5 identity response matrix R = I_5 (F_2-rank 5, det 1) across the five structural switches (S02 orientation, C04 hypercharge reading, +P_5 doublet parity, P_M matter parity, and boundary cusp lo",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -33,6 +33,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json) again: re-offered from fam1-v1-unset-03 on chat1/web-seat, whose note was not sighted; its 72 hours start again"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 7985212fa: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T15:57:49Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
