@@ -1,0 +1,3 @@
+DECISIVE: baseline invariants I(0) = [1, 1, 1, 1, 1] (r_u = 0.000373079, r_d = 0.000517462)
+DECISIVE: response matrix R = [[1, 1, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 1]]; F_2-rank 5, F_2-determinant 1
+RESULT: R is not I_5
