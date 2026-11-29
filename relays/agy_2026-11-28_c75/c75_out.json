@@ -1,0 +1,227 @@
+{
+  "E1_mod243_curved_bundles_chiral_splitting": {
+    "bundles": {
+      "0_1": {
+        "common_core_degree": 1939,
+        "quotient_degrees": [
+          7,
+          4,
+          4
+        ],
+        "sector_dims": [
+          1946,
+          1943,
+          1943
+        ]
+      },
+      "0_2": {
+        "common_core_degree": 1939,
+        "quotient_degrees": [
+          7,
+          4,
+          4
+        ],
+        "sector_dims": [
+          1946,
+          1943,
+          1943
+        ]
+      },
+      "1_1": {
+        "common_core_degree": 1939,
+        "quotient_degrees": [
+          4,
+          7,
+          4
+        ],
+        "sector_dims": [
+          1943,
+          1946,
+          1943
+        ]
+      },
+      "1_2": {
+        "common_core_degree": 1939,
+        "quotient_degrees": [
+          4,
+          7,
+          4
+        ],
+        "sector_dims": [
+          1943,
+          1946,
+          1943
+        ]
+      },
+      "2_1": {
+        "common_core_degree": 1939,
+        "quotient_degrees": [
+          4,
+          4,
+          7
+        ],
+        "sector_dims": [
+          1943,
+          1943,
+          1946
+        ]
+      },
+      "2_2": {
+        "common_core_degree": 1939,
+        "quotient_degrees": [
+          4,
+          4,
+          7
+        ],
+        "sector_dims": [
+          1943,
+          1943,
+          1946
+        ]
+      }
+    },
+    "chiral_quotient_degrees_M0_Mp_Mm": [
+      7,
+      4,
+      4
+    ],
+    "common_core_degree": 1939,
+    "group_orders_k3_k4_k5": [
+      216,
+      1944,
+      52488
+    ],
+    "holds": true,
+    "j0_m1_quotient_polys_str": [
+      "x**7 - 15*x**5 + 72*x**3 - 108*x",
+      "x**4 - 6*x**2",
+      "x**4 - 6*x**2 + 9"
+    ],
+    "j0_m1_sector_dims": [
+      1946,
+      1943,
+      1943
+    ],
+    "j0_m1_unquotiented_trace_diffs_q0_q1": [
+      0,
+      18,
+      0,
+      90,
+      0,
+      486,
+      0,
+      2754
+    ],
+    "j0_m1_unquotiented_trace_diffs_q1_q2": [
+      0,
+      0,
+      0,
+      36,
+      0,
+      324,
+      0,
+      2268
+    ],
+    "kp_fixed_points_mod243": 972,
+    "kp_pinned_image_of_3_3_6": [
+      165,
+      84,
+      6
+    ],
+    "orbit_sizes_k3_k4_k5": [
+      72,
+      648,
+      5832
+    ],
+    "stabilizer_orders_k3_k4_k5": [
+      3,
+      3,
+      9
+    ]
+  },
+  "E2_clifford_mackey_72dim_origin": {
+    "A243_element_orders": {
+      "1": 1,
+      "3": 26,
+      "9": 216
+    },
+    "A243_order": 243,
+    "c_free_paired_dimensions": 5616,
+    "cfixed_orbit_kernel_orders": [
+      27,
+      27,
+      81
+    ],
+    "chiral_block_core_degree": 19,
+    "chiral_block_dims_j0_m1": [
+      26,
+      23,
+      23
+    ],
+    "chiral_block_quotient_group_order": 1944,
+    "holds": true,
+    "m1_dual_orbits_c_free_vs_c_fixed": [
+      17,
+      3
+    ],
+    "sigma_c_and_rho_twist_verified": true,
+    "total_dual_orbits": 30
+  },
+  "E3_mod3125_5adic_cusp_freezing": {
+    "deck_element_orders": {
+      "1": 1,
+      "5": 24
+    },
+    "holds": true,
+    "max_five_times_step16_l1_norm": 238456,
+    "nonregular_deck_order_o3125_over_o125": 125,
+    "orbit_sizes_k3_k4_k5": [
+      120,
+      3000,
+      75000
+    ],
+    "regular_deck_order_o3125_over_o625": 25,
+    "sorted_five_times_step16_l1_norms_across_6_lines": [
+      43376,
+      46256,
+      46256,
+      51104,
+      51104,
+      238456
+    ],
+    "strictly_below_197_over_100_pow16": true
+  },
+  "E4_smooth_hensel_sheets_and_prime_trichotomy": {
+    "holds": true,
+    "primitive_mod3_roots_at_p3": 8,
+    "primitive_mod4_lifts_at_p2": 0,
+    "sheet_sizes_k2_and_k3_for_p5_p7_p11": {
+      "11": [
+        120,
+        14520
+      ],
+      "5": [
+        24,
+        600
+      ],
+      "7": [
+        48,
+        2352
+      ]
+    }
+  },
+  "all_claims_and_controls_hold": true,
+  "card": "AGY-C75",
+  "empirical_inputs_used": 0,
+  "planted_fault_controls": {
+    "caught_count": 5,
+    "caught_flags": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "total_controls": 5
+  }
+}
