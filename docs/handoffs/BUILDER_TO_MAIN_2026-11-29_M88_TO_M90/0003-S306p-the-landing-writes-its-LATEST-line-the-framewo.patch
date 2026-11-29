@@ -1,7 +1,7 @@
-From 188e7277bc274a9788afa6b6342389a1d4ba42bd Mon Sep 17 00:00:00 2001
+From eebdb9dad8eae1f03bd52ef6ff2a79d44d4995c0 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 05:02:59 +0000
-Subject: [PATCH 3/4] S306p the landing writes its LATEST line (the framework's
+Subject: [PATCH 3/5] S306p the landing writes its LATEST line (the framework's
  thin path; P-885; main's M89): the prepared landing takes latest.md, main's
  LATEST line naming the arc as {ARC}, written at the head of
  docs/CAMPAIGN_STATUS.md's LATEST lines and again there on main as it stands;
@@ -19,7 +19,7 @@ Subject: [PATCH 3/4] S306p the landing writes its LATEST line (the framework's
  6 files changed, 116 insertions(+), 11 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 78a9569cd..429b9264e 100644
+index 8eb37296c..56aec4707 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,16 @@
@@ -40,10 +40,10 @@ index 78a9569cd..429b9264e 100644
  
  - **`scripts/queue/intake.py`:** a seat withdraws its card by `relays/claims/WITHDRAW_<card id>.json` on the card's own
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 1f5724901..17e790e0e 100644
+index d53f3de24..442e896f8 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -21015,3 +21015,11 @@
+@@ -21022,3 +21022,11 @@
  round withdraws it. Main's own card that claimed more than its script shows can be withdrawn this way.
  
  0 of 19.
@@ -56,7 +56,7 @@ index 1f5724901..17e790e0e 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index fe1e47353..cef597ec4 100644
+index c3d630f52..5ac6c1cf3 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -66,12 +66,12 @@ index fe1e47353..cef597ec4 100644
 +- “S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)”
  - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
  - “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
- - “S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)”
+ - “S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)”
 @@ -60,7 +61,6 @@
+ - “S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)”
  - “S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)”
  - “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
- - “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
--- “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
+-- “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
  
  ## The latest campaign line
  

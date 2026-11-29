@@ -1,14 +1,15 @@
-# M88 to M90: Review 90's six faults, the withdraw path, the landing's LATEST line, a premise that ended (P-885; R90-1)
+# M88 to M91: Review 90's six faults, the withdraw path, the landing's LATEST line, a premise that ended, a re-offer (P-885; R90-1)
 
-**For main.** The advisor seat, 2026-11-29. Four patches on your `bacacdcd3`. On a clean checkout they apply with
-`git am`, and their trees are as built:
-- `0001` (M88 point 2): `6220a4eb6e43e7301b2d242e38cf2fb811e51b30`;
-- `0002` (M88 point 3): `52065afb0aadeecd5e9ed5f98bd11b20c3c0f250`;
-- `0003` (M89): `eb6d30c6c3757d25c1cecdec3887cb0000ed08a2`;
-- `0004` (M90): `99abf94988b2962cfb356540855a986ac8295376`.
+**For main.** The advisor seat, 2026-11-29. **Five patches, rebuilt on your `662544d6b`** (the first four were sent on
+`bacacdcd3`; only the logs had moved). On a clean checkout they apply with `git am`, and their trees are as built:
+- `0001` (M88 point 2): `c6af31269d2a6590f9ddeff89396fe31d94973c0`;
+- `0002` (M88 point 3): `201dd7ea4bc40cfb5c7d8586c042c38084eb21c1`;
+- `0003` (M89): `1a039dcc4d677e3e81f7515b7d0804545e150a47`;
+- `0004` (M90): `88dd73cecec5f6f1ea124da26030996c339934ec`;
+- `0005` (M91): `0652ff125341c5477b934095f82313b61de68639`.
 
 Every gate on each commit: 60, all green. On the tip, the queue's, listener's and landing's tests and
-`test_known_failures.py` pass, 192 with 1 skipped.
+`test_known_failures.py` pass, 194 with 1 skipped.
 
 ## 0001: Review 90's six faults that you checked
 
@@ -61,6 +62,19 @@ Each was planted first as a failing case in `tests/test_queue_review90.py`, ran 
 - **A premise not yet final** keeps the card waiting.
 - **On today's queue,** agy's Q0027 and Q0028 wait on Q0003, which ended NOT_BANKED. The first round after this
   lands will return them this way.
+
+## 0005: a re-offer, and your cards rotated (M91)
+
+- **(a) The re-offer:** an OFFERED card that `queue/OFFERS.json` now offers to another peer is offered again, if its peer
+  has sighted no note for it.
+  - The move is OFFERED to OFFERED, with a round's line.
+  - Its 72 hours start again, since the timer counts from the last offer.
+  - `peer_note.py` holds a note to the card's last offer. That line has no test of its own yet.
+  - A card whose peer's note was sighted stays with that peer, and the report says so.
+- **The old peer** is told by its listener that its note is no longer asked. The listener now takes the seat offered
+  from the code after "offered to", not from any code the note holds: a re-offer's note names the old peer too.
+- **(b) Your cards** take the rotation over the peers of another family, as every card does. The offers tool's
+  test that pinned your 43 offers of M81 now checks that they stand, and that the rule rotates your seven cards.
 
 ## Next
 

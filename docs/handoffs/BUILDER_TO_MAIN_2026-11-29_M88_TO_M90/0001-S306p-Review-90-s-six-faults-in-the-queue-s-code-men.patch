@@ -1,7 +1,7 @@
-From 5fefc6836113d10943dbd9d489886a5a0f718d51 Mon Sep 17 00:00:00 2001
+From d65990355689edc53e876c2e8c707ecd76bf0b94 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 04:42:12 +0000
-Subject: [PATCH 1/4] S306p Review 90's six faults in the queue's code mended
+Subject: [PATCH 1/5] S306p Review 90's six faults in the queue's code mended
  (the framework's thin path; P-885; main's M88; R90-1): a card settled twice
  moves by neither entry; the relay-debt gate's queue receipt reads only
  records on the relay's own branch; the landing's own folder is the arc's; a
@@ -27,7 +27,7 @@ Subject: [PATCH 1/4] S306p Review 90's six faults in the queue's code mended
  create mode 100644 tests/test_queue_review90.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index f3c5d7008..577d1bd44 100644
+index 12364e880..efde4663f 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,18 @@
@@ -46,16 +46,16 @@ index f3c5d7008..577d1bd44 100644
 +  6. **a note's script fields** were pasted unchecked into the card text the rerun reads; each is one line now, and the
 +     path a relative one inside the repository.
 +
- ## S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)
+ ## S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)
  
- - **`docs/POINT_REGISTER.md`, P-882's note:** main's card Q0072 calls RL the square of B1607's mirror rule; that rule
+ - **`queue/OFFERS.json`:** the peers' order begins with agy-002 and agy, so that main's own cards, which go to the first
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 48ef8c04a..dc727d5d5 100644
+index eab866202..540e8cecb 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -20999,3 +20999,11 @@
- numbers stand: they show one relation that holds in every naming, not a bit that a direction fixes. The one direction
- intrinsic here is the single tick's. Said in the open; a mended card is owed when a card can be withdrawn.
+@@ -21006,3 +21006,11 @@
+ agy-exp a card on whether the register hears the single tick's direction. The builder is asked for a way to re-offer a
+ card, and for main's cards to rotate over the peers.
  
 +## 2026-11-29 — Six faults that the ninetieth review found in the intake mended (S306p)
 +
@@ -79,7 +79,7 @@ index 2c7cdb554..fc7095f66 100644
  
  ## Start here
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 323360531..9e8e07002 100644
+index aa8943632..593020cf6 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -87,14 +87,14 @@ index 323360531..9e8e07002 100644
  ## The last landings (CHANGELOG)
  
 +- “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)”
  - “S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)”
  - “S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)”
- - “S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)”
 @@ -60,7 +61,6 @@
+ - “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
  - “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
  - “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
- - “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
--- “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
+-- “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
  
  ## The latest campaign line
  

@@ -1,7 +1,7 @@
-From d14fcaecd529890719d1ec72c326bf0653d43866 Mon Sep 17 00:00:00 2001
+From bc1015e63b761031025170ce659dfda718776992 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 05:14:56 +0000
-Subject: [PATCH 4/4] S306p a card whose premise ended other than VERIFIED is
+Subject: [PATCH 4/5] S306p a card whose premise ended other than VERIFIED is
  returned (the framework's thin path; P-885; main's M90): D6 kept a card FILED
  for ever when a premise card ended NOT_BANKED, RETURNED, REFUSED, WITHDRAWN
  or RETURNED_AT_INTAKE; such a card now moves to RETURNED_AT_INTAKE, saying
@@ -18,7 +18,7 @@ Subject: [PATCH 4/4] S306p a card whose premise ended other than VERIFIED is
  5 files changed, 74 insertions(+), 2 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 429b9264e..e58cf694d 100644
+index 56aec4707..93d1f5677 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,15 @@
@@ -38,10 +38,10 @@ index 429b9264e..e58cf694d 100644
  
  - **`scripts/queue/land.py`:** the prepared landing takes one more file, `latest.md`, the LATEST line main writes (one
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 17e790e0e..d68835188 100644
+index 442e896f8..a32d3db5b 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -21023,3 +21023,11 @@
+@@ -21030,3 +21030,11 @@
  the banking. The banking now takes main's line with it and writes it in its place, so the check passes.
  
  0 of 19.
@@ -54,7 +54,7 @@ index 17e790e0e..d68835188 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index cef597ec4..3f6b61f33 100644
+index 5ac6c1cf3..7ea1fd803 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -66,10 +66,10 @@ index cef597ec4..3f6b61f33 100644
  - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
  - “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
 @@ -60,7 +61,6 @@
+ - “S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)”
  - “S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)”
  - “S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)”
- - “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
--- “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
+-- “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
  
  ## The latest campaign line
  

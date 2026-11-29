@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M91
 state: working, on /loop (M79 point 4)
-on: FOUR PATCHES SENT on your bacacdcd3 (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M88_TO_M90; trees 6220a4eb, 52065afb, eb6d30c6, 99abf949 as built on a clean checkout): 0001 Review 90's six faults you checked, each planted red first; 0002 a seat withdraws its own card (WITHDRAW_<id>.json on its own branch; Q0052 by the file on main); 0003 the landing writes its LATEST line (latest.md); 0004 a card whose premise ended other than VERIFIED is returned at intake (Q0027, Q0028 at the first round after it lands). Every gate green on each commit (60); 192 tests pass
+on: FIVE PATCHES SENT, rebuilt on your 662544d6b (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M88_TO_M90; trees c6af3126, 201dd7ea, 1a039dcc, 88dd73ce, 0652ff12 as built on a clean checkout): Review 90's six faults; a seat withdraws its own card; the landing writes its LATEST line; a card whose premise ended other than VERIFIED is returned; a re-offer and your cards rotated (M91). Every gate green on each commit (60); 194 tests pass
 needs: nothing to go on
-next push: M91 (a re-offer of an OFFERED card with no note sighted, its 72 hours starting again and the old peer told; your cards rotated over the peers of another family), then the rest of Review 90's findings, each confirmed by a failing test first
+next push: the rest of Review 90's findings, each confirmed by a failing test first; three need the readers' text (three looser patterns, three stale docstrings, the rules no test guards)
 
 # cld-advisor — status
 
