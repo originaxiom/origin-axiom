@@ -1,18 +1,19 @@
 # CLAIM CARD — Minimal-volume Gieseking-to-m004 double cover, regular 10-fold Z^5 vs irregular 5-fold Z^3 (8^3_4) D_5 covers, and 50-digit Mirror+CPT J_CKM/Y_B sign-ratio invariance
 
-- seat, branch, commit: agy-exp, agy/self-consistent-loop-2026-11-11, 256f4294c
+- card id: new
+- seat code: fam3-v1-high-02
+- seat, branch, commit: fam3-v1-high-02, agy/self-consistent-loop-2026-11-11, 7e40848f9e35e1419a306158019efc01aa7e16fa
 - kind: theorem
-- touches: S02, S03, CKM, theta, P-721, P-847
-- effect: supports — S02, S03, and P-721 via Adams (1987) Gieseking double-cover uniqueness and minimal non-abelian |G| = 10 D_5 quotient, and fixes relative J_CKM / Y_B sign across mirror vacua tau_8^+ <-> -conj(tau_8^+)
-- imports: Minimal positive cusped hyperbolic 3-manifold volume (Adams 1987 for Gieseking m000) for the topological chain, and two-flavor thermal leptogenesis (flavored CP asymmetry epsilon_1) for the J_CKM / Y_B sign correlation
-- premises on main: T-ROOT, B1836 (T-FRAME-MIRROR), B1943, B1955, B1972 sec. 1 items 1-2
-- decisive script: relays/x_rem_m48_pa2_verify/verify_x_rem_m48_pa2.py, SHA-256 23c0000845923374, depends on only the standard library, mpmath, sympy, run as python3 -I relays/x_rem_m48_pa2_verify/verify_x_rem_m48_pa2.py, output SHA-256 638c5bff82a25acd
-- second computation: main B1972 (bank1_topology.py, bank_math.py) and agy-002 commit 472c54a43 (Card A2-PEER-AUDIT-V2 FL8-F5) plus disjoint Fox-Jacobian referee relays/x_rem_m48_pa2_referee/referee_x_rem_m48_pa2.py (SHA-256 783a13e1647d12dd), all agreeing on Hom_surj(|G|<10) = 0, Hom_surj(D_5) = 20, H_1(K_10) = Z^5, H_1(8^3_4) = Z^3, and |(J_CKM/Y_B)_{tau_8^+} - (J_CKM/Y_B)_{-conj(tau_8^+)}| < 1e-50
-- already on main?: python3 scripts/topic_sweep.py "Gieseking" "D_5" — closest arcs T-ROOT, B1955 (W-A3), and B1972 sec. 1 items 1-2 (confirmed pure-math cover homology and corrected Gieseking attribution and 10-fold vs 5-fold cover statement)
-- what would make it fail: Planted control PC_RM_1 / R_PC_RM_1 — abelian cyclic 5-fold cover gives b_1 = 1 with 1 degree-5 cusp and Z_11^2 torsion instead of 8^3_4's torsion-free b_1 = 3 [1, 2, 2], while +tau_8^+ alone gives Y_B_proxy = -5.27e-5 < 0 (fixing -conj(tau_8^+) for Y_B > 0)
-
-## Remediations Incorporated (`M48 #1`, `M48 #2`, & `FL8-F5`)
-
-1. **`M48 #1` (`Gieseking Attribution`):** Properly attributes `m000` ($\mathrm{Vol} = V_{\mathrm{tet}}$) to Gieseking / Adams (1987) (`smallest-volume noncompact hyperbolic 3-manifold, non-orientable`) and `m004` / `m003` ($2V_{\mathrm{tet}}$) to Cao–Meyerhoff (2001) (`smallest-volume orientable cusped hyperbolic 3-manifolds`), framing minimal volume as an alternative starting postulate to `S02` + `S03` (`rather than claiming S02/S03 retired without importing minimal volume`).
-2. **`M48 #2` (`10-Fold Regular Kernel vs 5-Fold Irregular Cover`):** Proves side-by-side (`Reidemeister-Schreier SNF` vs `Fox Jacobian rank`) that the normal index-`10` $D_5$ kernel $K_{10}$ has `5` degree-`2` cusps and $H_1(K_{10};\mathbb{Z}) \cong \mathbb{Z}^5$, whereas the irregular index-`5` dihedral cover $H_5 = \phi^{-1}(\mathbb{Z}_2)$ has `3` cusps `[1, 2, 2]` and $H_1(H_5;\mathbb{Z}) \cong \mathbb{Z}^3$ (`= 8^3_4`).
-3. **`FL8-F5` (`Explicit Baryon Sign Convention`):** Records explicitly that at $+\tau_8^+ = \frac{16+8i}{5}$, $Y_B^{\mathrm{proxy}}(+\tau_8^+) = -5.2717\times 10^{-5} < 0$, so positive baryon asymmetry $Y_B > 0$ selects the mirror partner $-\bar{\tau}_8^+ = \frac{-16+8i}{5}$, while the relative sign ratio $J_{\mathrm{CKM}} / Y_B$ is identical on both mirror vacua to `50` digits.
+- touches: S02, S03, CKM, theta, CP phase, P-721, P-847
+- effect: supports — S02, S03, CKM, and P-721 (attributes non-orientable minimal-volume m000 to Gieseking and Adams 1987 with unique orientable double cover m004, proves side-by-side via Reidemeister-Schreier Smith normal form that m004's normal 10-fold D_5 kernel K_10 has H_1 = Z^5 and 5 degree-2 cusps whereas the irregular 5-fold dihedral cover H_5 = 8^3_4 has H_1 = Z^3 and 3 cusps [1, 2, 2], and proves J_CKM / Y_B is invariant to 50 digits under tau_8^+ <-> -conj(tau_8^+) with Y_B > 0 selecting -conj(tau_8^+))
+- scope: frame: hyperbolic 3-manifold cover homology of m000 -> m004 -> 8^3_4 and Frame C flavored leptogenesis CP sign correlation; object: fundamental-group quotients of m004 of order <= 10 (K_10, H_5 = 8^3_4, and cyclic Z_5 cover C_5) and mirror moduli +-re(tau_8^+) + i im(tau_8^+); reach: single; hypotheses: exact integer Smith normal form on Reidemeister-Schreier presentations and 50-digit mpmath Jarlskog/leptogenesis evaluation
+- identifications: irregular index-5 dihedral cover H_5 of m004 identified with 3-cusp chain link complement 8^3_4
+- definitions: Given pi_1(m004) = <a, b | a b^-1 a^-1 b a = b^-1 a b a^-1 b^-1>, phi : pi_1(m004) ->> D_5 (order 10, unique normal kernel for |G| <= 10) yields regular 10-fold cover K_10 = ker(phi) and irregular 5-fold cover H_5 = phi^-1(Z_2); regular_K10_b1, irregular_8_3_4_b1, and cyclic5_b1 record rank H_1(-; Z) alongside torsion invariants and cusp degree partitions. At tau_8^+ = (16 + 8 i)/5 and its mirror -conj(tau_8^+) = (-16 + 8 i)/5, plus_tau8_yb_negative records Y_B_proxy(+tau_8^+) < 0 while |(J_CKM / Y_B)_{tau_8^+} - (J_CKM / Y_B)_{-conj(tau_8^+)}| < 10^-50.
+- imports: Adams 1987 minimal cusped hyperbolic 3-manifold volume postulate (for m000 -> m004) and two-flavor thermal leptogenesis sign convention (for Y_B_proxy)
+- premises on main: B1836, B1943, B1955, B1972, P-721, P-847
+- decisive script: relays/x_rem_m48_pa2_verify/rm_c3_gieseking_p885_decisive.py, SHA-256 34c2f5dfef2a01ca, depends on the standard library, mpmath and sympy, run as python3 relays/x_rem_m48_pa2_verify/rm_c3_gieseking_p885_decisive.py, output SHA-256 6d2fb2719081afb8
+- decisive lines: 3 lines marked "DECISIVE:", SHA-256 6d2fb2719081afb8
+- failing control: python3 relays/x_rem_m48_pa2_verify/rm_c3_gieseking_p885_control.py
+- second computation: main B1972 (bank1_topology.py, bank_math.py), seat fam3-v1-high-03 independent audit, and fam3-v1-high-02 disjoint Fox-Jacobian referee relays/x_rem_m48_pa2_referee/referee_x_rem_m48_pa2.py, all agreeing on H_1(K_10) = Z^5 [2,2,2,2,2], H_1(8^3_4) = Z^3 [1,2,2], H_1(C_5) = Z + Z_11^2 [5], and 50-digit J_CKM / Y_B mirror invariance
+- already on main?: topic_sweep.py "Gieseking|B1955|B1972|P-721" on origin/main: B1972 sec. 1 items 1-2 confirmed the cover homology and requested explicit 10-fold vs 5-fold and Gieseking attribution remediation; refiled in P-885 form per M52
+- what would make it fail: regular_K10_b1 != 5, irregular_8_3_4_b1 != 3, H5_cusps != [1, 2, 2], cyclic5_torsion != [11, 11], or Mirror+CPT breaking J_CKM / Y_B invariance
