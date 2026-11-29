@@ -215,3 +215,5 @@
 {"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0073", "text": "Q0073 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0052", "text": "Q0052 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0052.json on main at 646b79e71)"}
 {"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0072", "text": "Q0072 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0072.json on main at 646b79e71)"}
+{"at": "2026-11-29T06:13:04Z", "branch": null, "card": "Q0055", "text": "Q0055 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T06:13:04Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T06:13:04Z", "branch": null, "card": "Q0075", "text": "Q0075 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T06:13:04Z; no verdict may be opened yet (K1)"}
