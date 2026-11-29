@@ -563,49 +563,60 @@ def main() -> int:
     assert (b81["group_order"], b81["orb_size"], b81["stab_order"]) == (1944, 648, 3)
     assert (b243["group_order"], b243["orb_size"], b243["stab_order"]) == (52488, 5832, 9)
 
-    # Check B_0, B_1, B_2 at mod 27 & mod 81
+    # Check all 3 native bundles B_0, B_1, B_2 at mod 27 & mod 81:
+    # - Sector q = 0 is ALWAYS the doubled sector (2 * core); for B_0, q = 0 carries {-6, 0, +6}
+    #   and charged sectors q = 1, 2 are identical (Tr_1 - Tr_2 == 0).
+    # - For B_1 and B_2, q = 0 is pure 2 * core (no excess!), while the unique {-3, 0, +3} marker
+    #   sits directly in charged sector q = j, giving level-independent charged asymmetry
+    #   Tr_{q=1}(W^r) - Tr_{q=2}(W^r) == +-[3, 0, 18, 0, 162, 0, 1458]!
     all_s2_id = True
     all_bj_zero_asym = True
     all_bj_marker_ok = True
+    triple_3 = [3, 0, 18, 0, 162, 0, 1458]
+    triple_6 = [3, 0, 72, 0, 2592, 0, 93312]
     for bd in (b27, b81):
         for j in range(3):
             s2_ok, c3_ok, tr = verify_bundle_relations_and_traces(bd, j, 0)
             all_s2_id = all_s2_id and s2_ok and c3_ok
-            q1 = (j + 1) % 3
-            q2 = (j + 2) % 3
-            # Check exact Delta_r(B_j) = Tr_{q1}(W^r) - Tr_{q2}(W^r) == 0 for r = 0..6
-            if any(tr[q1][r] != tr[q2][r] for r in range(7)):
-                all_bj_zero_asym = False
-            # Check doubled sector q = j minus 2*core(q1) matches exact {-3, 0, +3} marker:
-            # Wait: for r=0..6, 2*(tr[q1][r] scaled by 2^r) vs tr[j][r]:
-            # By B2002/Q0052 halving: on q=j, eigenvalues are 2*(core) union {-6, 0, +6} (or {-3, 0, +3} halved!),
-            # i.e. tr[j][r] - (2**r) * tr[q1][r] == (-6)^r + 0^r + (+6)^r = 2 * 6^r for even r >= 2, 0 for odd r, and 3 for r=0!
-            # Wait: check whether doubled sector has dim 24+2=26? At mod 27: 72 = 26 + 23 + 23 -> dim(q=j) - dim(q1) = 3!
-            # So tr[j][r] - (2**r)*tr[q1][r] = 3 (r=0), 0 (odd r), 2 * 6^r (even r >= 2) -> halved eigenvalues {-3, 0, +3}!
-            for r in range(7):
-                excess = tr[j][r] - (2 ** r) * tr[q1][r]
-                want = 3 if r == 0 else (0 if r % 2 == 1 else 2 * (6 ** r))
-                if excess != want:
+            d12 = [tr[1][r] - tr[2][r] for r in range(7)]
+            if j == 0:
+                if d12 != [0] * 7:
+                    all_bj_zero_asym = False
+                excess0 = [tr[0][r] - (2 ** r) * tr[1][r] for r in range(7)]
+                if excess0 != triple_6:
+                    all_bj_marker_ok = False
+            elif j == 1:
+                if d12 != triple_3:
+                    all_bj_marker_ok = False
+                if any(tr[0][r] != (2 ** r) * tr[2][r] for r in range(7)):
+                    all_bj_marker_ok = False
+            else:
+                if d12 != [-x for x in triple_3]:
+                    all_bj_marker_ok = False
+                if any(tr[0][r] != (2 ** r) * tr[1][r] for r in range(7)):
                     all_bj_marker_ok = False
 
-    # Check curved bundles B_{j, m} at mod 243 for j = 0, m in {0, 1, 2} and j = 1, m = 1
+    # Check ALL 9 curved bundles B_{j, m} at mod 243 (j, m in {0, 1, 2}), measuring exact charged asymmetry Tr(q=1) - Tr(q=2)!
     curved_deltas = {}
-    for j, m in ((0, 0), (0, 1), (0, 2), (1, 1), (2, 2)):
-        s2_ok, c3_ok, tr = verify_bundle_relations_and_traces(b243, j, m)
-        all_s2_id = all_s2_id and s2_ok and c3_ok
-        qp = (j + 1) % 3
-        qm = (j + 2) % 3
-        deltas = [tr[qp][r] - tr[qm][r] for r in range(7)]
-        curved_deltas[f"B_{j}_{m}"] = deltas
+    for j in range(3):
+        for m in range(3):
+            s2_ok, c3_ok, tr = verify_bundle_relations_and_traces(b243, j, m)
+            all_s2_id = all_s2_id and s2_ok and c3_ok
+            curved_deltas[f"B_{j}_{m}"] = [tr[1][r] - tr[2][r] for r in range(7)]
 
-    # Exact zero-outside-phase mod 243 chiral moments:
-    # m=0: [0,0,0,0,0,0,0]; m=1: [0,0,0,0,+36,0,+324]; m=2: [0,0,0,0,-36,0,-324]!
+    # Verify exact zero-outside-phase mod 243 chiral moments across all 9 bundles & exact conjugation duality Delta(B_{-j,-m}) == -Delta(B_{j,m})!
+    conj_duality_ok = all(
+        curved_deltas[f"B_{(-j) % 3}_{(-m) % 3}"] == [-x for x in curved_deltas[f"B_{j}_{m}"]]
+        for j in range(3) for m in range(3)
+    )
     mod243_ok = (
-        curved_deltas["B_0_0"] == [0, 0, 0, 0, 0, 0, 0]
+        conj_duality_ok
+        and curved_deltas["B_0_0"] == [0, 0, 0, 0, 0, 0, 0]
         and curved_deltas["B_0_1"] == [0, 0, 0, 0, 36, 0, 324]
         and curved_deltas["B_0_2"] == [0, 0, 0, 0, -36, 0, -324]
-        and curved_deltas["B_1_1"] == [0, 0, 0, 0, 36, 0, 324]
-        and curved_deltas["B_2_2"] == [0, 0, 0, 0, -36, 0, -324]
+        and curved_deltas["B_1_0"] == triple_3
+        and curved_deltas["B_1_1"] == [3, 0, 18, 0, 90, 0, 486]
+        and curved_deltas["B_1_2"] == [3, 0, 18, 0, 126, 0, 810]
     )
     # Exact rational chiral bias kappa_ch = Delta_4 / (72 + 36) = 36 / 108 = 1/3 (zero external phase!)
     kappa_m1 = Fr(curved_deltas["B_0_1"][4], 72 + 36)
@@ -814,7 +825,7 @@ def main() -> int:
     out_path.write_text(json.dumps(out_data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
     # Platform-invariant DECISIVE lines (exact integers, booleans, and 10-sig-fig mpmath physical invariants!)
-    print(f"DECISIVE: M1_TOWER_BUNDLES G=[216,1944,52488] s2_id={all_s2_id} bj_zero_asym={all_bj_zero_asym} bj_marker_3={all_bj_marker_ok} mod243_D4={curved_deltas['B_0_1'][4]} mod243_D6={curved_deltas['B_0_1'][6]} hom_Hplus={hom_info['hom_Hplus_B_mod27']} hom_Hminus={hom_info['hom_Hminus_B_mod27']} hom_Hplus_Lp15={hom_info['hom_Hplus_Lp15_B_mod27']}")
+    print(f"DECISIVE: M1_TOWER_BUNDLES G=[216,1944,52488] s2_id={all_s2_id} b0_zero_asym={all_bj_zero_asym} bj_marker_3={all_bj_marker_ok} mod243_9dual={conj_duality_ok} mod243_D4={curved_deltas['B_0_1'][4]} mod243_D6={curved_deltas['B_0_1'][6]} hom_Hplus={hom_info['hom_Hplus_B_mod27']} hom_Hminus={hom_info['hom_Hminus_B_mod27']} hom_Hminus_Lp15={hom_info['hom_Hminus_Lp15_B_mod27']}")
     print(f"DECISIVE: M2_S2_PARITY_WALL dch_eq_heis={dch_heis_err < mp.mpf(10)**(-42)} anticomm_Pflip={anticomm_err < mp.mpf(10)**(-42)} t3_gamma3_ok={t3_comm_err < mp.mpf(10)**(-42)} J_S2_even_zero={m2_j_zero}")
     print(f"DECISIVE: M3_THREE_LOCK_CP kappa=1/3 J_K_m1={mp.nstr(J_K_m1, 10)} J_U_m1={mp.nstr(J_U_m1, 10)} lock1_req={pf1_ok} lock2_req={pf2_ok} lock3_req={pf3_ok} parity_mirror_ok={pf4_ok} haar10_ok={max_haar_err < mp.mpf(10)**(-38)}")
     print(f"DECISIVE: SUMMARY all_ok={all_ok} pf={pf_passed}/5 ast_floats={ast_floats}")
