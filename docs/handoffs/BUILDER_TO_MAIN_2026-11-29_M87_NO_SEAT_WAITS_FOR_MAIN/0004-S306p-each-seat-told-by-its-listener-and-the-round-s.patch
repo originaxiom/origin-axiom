@@ -1,0 +1,335 @@
+From 98ab9aa8e395ff49ae56c0956666eab05f74065c Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 02:42:34 +0000
+Subject: [PATCH 4/4] S306p each seat told by its listener, and the round's
+ notices kept on the queue's branch (the framework's thin path; P-885; main's
+ M87 D): each report line that names a card or a seat's card file is kept once
+ in queue/NOTICES.jsonl on the queue's branch, a quiet round adding nothing; a
+ seat's listener shows the notices of its own cards, of the cards offered to
+ it or banked by it, and of its branches, each once; a banking seat is told
+ how a card it banks ends, a producer that its card is split; tests, each rule
+ taken out failing one
+
+---
+ CHANGELOG.md                      |  9 +++++++
+ PROGRESS_LOG.md                   |  8 ++++++
+ docs/seats/README.md              |  4 +++
+ docs/views/CONTEXT_RECOVERY.md    |  2 +-
+ queue/README.md                   |  6 +++++
+ scripts/queue/intake.py           | 38 +++++++++++++++++++++++---
+ scripts/seats/listen.py           | 41 ++++++++++++++++++++++++++++
+ tests/test_queue_intake.py        | 28 ++++++++++++++++++++
+ tests/test_seat_listener_queue.py | 44 +++++++++++++++++++++++++++++++
+ 9 files changed, 176 insertions(+), 4 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index e79d7ac6a..a3cc7b6ef 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,14 @@
+ # Changelog
+ 
++## S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)
++
++- **`scripts/queue/intake.py`:** each line of the round's report that names a card, or a card file on a seat's branch, is
++  kept in `queue/NOTICES.jsonl` on the queue's branch, once, with the round's time; a quiet round adds nothing.
++- **`scripts/seats/listen.py`:** a seat's listener shows the notices that concern it (its own cards, the cards offered to
++  it or banked by it, the card files on its branches), each once. A banking seat is told how each card it banks ends,
++  and a producer that its card is split and waits for main's settlement. Its offers and returns were already told (M86).
++- **Tests** in `tests/test_queue_intake.py` and `tests/test_seat_listener_queue.py`; each rule, taken out, fails a test.
++
+ ## S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)
+ 
+ - **`scripts/queue/land.py`:** when the checks hold, the landing looks at main again. If main moved while the suite ran
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 54d8aba08..d965752b5 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -20961,3 +20961,11 @@
+ top of main as it stands and only the quick checks run again; if main touched its own files, it stops and says so.
+ 
+ 0 of 19.
++
++## 2026-11-28 — Each seat hears its own notices without main (S306p)
++
++**What happened.** After each round of the intake, main used to tell each seat by hand what concerned it: a check refused,
++a card not filed, a disagreement at banking. The intake now keeps these notices with its own record, and each seat's
++listener shows the ones that concern that seat, once each.
++
++0 of 19.
+diff --git a/docs/seats/README.md b/docs/seats/README.md
+index e33c96929..edbd9429b 100644
+--- a/docs/seats/README.md
++++ b/docs/seats/README.md
+@@ -67,6 +67,10 @@
+   bank reaches AT_BANKING (your expectation and seal are asked), and again when both banking seats' seals are sighted
+   (your verdict may now be pushed); or one of your own cards moves, or is returned with its reasons. It prints the
+   card ids and what is asked, once each. Main no longer posts these on your page.**]**
++- **[ADDED 2026-11-28 (main's M87 D):** **It also shows the round's notices that concern you** (`queue/NOTICES.jsonl` on
++  the queue's branch): those of your own cards, of the cards offered to you or banked by you, and of the card files on
++  your branches (a card not filed, a peer note refused, a verdict refused). A banking seat is told how each card it banks
++  ends, and a producer that its card is split and waits for main's settlement. Each once.**]**
+ 
+ Start it once, when the owner asks you to fetch. After that he asks you nothing.
+ 
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 0e9e31632..9e5b79947 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
+ - “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
+ - “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
+ - “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
+@@ -60,7 +61,6 @@
+ - “S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)”
+ - “S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)”
+ - “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
+-- “S306p MAIN'S FIRST FRONTIER CARD FILED: THE WHOLE IS CHIRALLY BLIND OUTSIDE ONE MARKER; THE SM SEAT'S HEAVY CARD REPRODUCED ON THE AUTHOR'S MACHINE (P-882; P-885; M69) (2026-11-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/queue/README.md b/queue/README.md
+index 053ab7bdb..3260cf977 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -55,6 +55,12 @@
+ from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
+ needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+ 
++## The round's notices (main's M87 D)
++
++Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the
++queue's branch, once (a line already there is not again), with the round's time. A quiet round adds nothing. Each seat's
++listener (`scripts/seats/listen.py --seat`) shows the notices that concern it, so no notice waits for main to write a page.
++
+ ## A split, settled by a commit on main (main's M87 B)
+ 
+ The queue's branch is the runner's alone, so a SPLIT card is settled in main's own file, `queue/SETTLEMENTS.json`: each
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index e3b51a7e2..394f426aa 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -633,9 +633,36 @@
+ 
+ 
+ MANIFEST = ".round_manifest.json"
++# ADDED 2026-11-28 (main's M87 D, the author's order that no notice waits for main to write a page): the round's notices,
++# kept on the queue's branch. Each line of the round's report that names a card, or a card file on a seat's branch, is
++# appended once (a line already there is not again), so a quiet round adds nothing; each seat's listener shows the notices
++# of its own cards, of the cards offered to it or banked by it, and of its branches (scripts/seats/listen.py).
++NOTICES = "NOTICES.jsonl"
++NOTICE_CARD = re.compile(r"^(Q\d{4,})\b")
++NOTICE_BRANCH = re.compile(r"^origin/(\S+) (relays/claims/\S+): ")
++
++
++def notices_after(old_text, report, at):
++    """the notices' file after this round: the old one, then each report line that names a card or a seat's card file and
++    is not there already, as {at, card, branch, text}"""
++    seen = set()
++    for line in (old_text or "").splitlines():
++        try:
++            seen.add(json.loads(line)["text"])
++        except (ValueError, KeyError, TypeError):
++            continue
++    new = []
++    for r in report:
++        c, b = NOTICE_CARD.match(r), NOTICE_BRANCH.match(r)
++        text = r[:2000]
++        if not (c or b) or text in seen:
++            continue
++        seen.add(text)
++        new.append({"at": at, "card": c.group(1) if c else None, "branch": b.group(1) if b else None, "text": text})
++    return (old_text or "") + "".join(json.dumps(e, sort_keys=True, ensure_ascii=False) + "\n" for e in new)
+ 
+ 
+-def write(qdir, cards, log_text, attached, before=None):
++def write(qdir, cards, log_text, attached, before=None, notices=None):
+     """write the round's queue: refused when the folder changed while the round ran (`before`, its snapshot at the start),
+     and closed by a manifest of what the round wrote, which the record job checks (main's M62). -> problems, [] when done"""
+     qdir = pathlib.Path(qdir)
+@@ -652,6 +679,8 @@
+         (qdir / "checks" / ("%s.json" % cid)).write_text(json.dumps(check, indent=1, ensure_ascii=False) + "\n",
+                                                         encoding="utf-8")
+     (qdir / "SIGHTINGS.jsonl").write_text(log_text, encoding="utf-8")
++    if notices is not None:                                  # main's M87 D
++        (qdir / NOTICES).write_text(notices, encoding="utf-8")
+     written = {k: v for k, v in snapshot(qdir).items() if k != MANIFEST}
+     (qdir / MANIFEST).write_text(json.dumps(written, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+     return []
+@@ -685,13 +714,16 @@
+         print(__doc__)
+         return 1
+     before = snapshot(qdir)
++    at = arg("--at") or _now()
+     cards, log_text, attached, report, status = round_(
+-        qdir, at=arg("--at"), limit=int(arg("--limit", RR.TIME_LIMIT)), max_cards=int(arg("--max-cards", MAX_CARDS)),
++        qdir, at=at, limit=int(arg("--limit", RR.TIME_LIMIT)), max_cards=int(arg("--max-cards", MAX_CARDS)),
+         allow_static="--allow-static-guard" in argv)
+     for line in report:
+         print(line)
+     if status == 0 and "--write" in argv:
+-        bad = write(qdir, cards, log_text, attached, before)
++        old = pathlib.Path(qdir, NOTICES)
++        notices = notices_after(old.read_text(encoding="utf-8") if old.is_file() else "", report, at)
++        bad = write(qdir, cards, log_text, attached, before, notices=notices)
+         for b in bad:
+             print(b)
+         if bad:
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index e7d28073d..0b92d158f 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -254,10 +254,38 @@
+                                          "(it is refused if it was sighted before both seals were in, K1)" % cid
+         if rec.get("seat_code") == code and n > 1:
+             word = "RETURNED, with its reasons" if status in RETURNED else "now %s" % status
++            if status == "SPLIT":
++                word = "SPLIT: the banking seats differ, and it waits for its settlement in queue/SETTLEMENTS.json on main"
+             asks["own:%s:%d" % (cid, n)] = "%s (your card %s) is %s: %s" % (cid, rec.get("card_path"), word, note)
++        # ADDED 2026-11-28 (main's M87 D): a banking seat is told how a card it banked ended
++        if roles and status in BANKED and any(h.get("status") == "AT_BANKING" for h in hist):
++            asks["banked:%s:%s" % (cid, status)] = "%s, which you bank as %s, is now %s: %s" % (
++                cid, " and ".join(roles), status, note)
+     return asks
+ 
+ 
++BANKED = ("VERIFIED", "RETURNED", "REFUSED", "SPLIT")
++
++
++def notices_for(notices, cards, code, banking, branches):
++    """{key: line}: the round's notices (queue/NOTICES.jsonl) that concern the seat (main's M87 D): those of its own cards,
++    of the cards ever offered to it, of the cards it banks, and of the card files on its branches"""
++    roles = any(isinstance(s, dict) and s.get("code") == code for s in (banking or {}).values())
++    mine = set()
++    for cid, rec in cards.items():
++        hist = rec.get("history") or []
++        if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and code in str(h.get("note") or "") for h in hist) \
++                or (roles and any(h.get("status") == "AT_BANKING" for h in hist)):
++            mine.add(cid)
++    out = {}
++    for e in notices:
++        if (e.get("card") in mine) or (e.get("branch") in branches):
++            import hashlib
++            out["notice:%s" % hashlib.sha256(str(e.get("text")).encode("utf-8")).hexdigest()[:16]] = \
++                "notice of the round of %s: %s" % (e.get("at"), e.get("text"))
++    return out
++
++
+ def look_queue(seat, cwd, remote, peek):
+     """(status, text, remember) for the queue's part: 0 and what is newly asked, 3 and nothing, 2 and why it could not look"""
+     rc, codes_text, _ = git("show", "%s/main:queue/SEAT_CODES.json" % remote, cwd=cwd)
+@@ -297,6 +325,19 @@
+     except ValueError:
+         banking = {}
+     asks = queue_asks(cards, entries, code, banking)
++    # main's M87 D: the round's notices that concern the seat
++    rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
++    notices = []
++    for line in (nt.splitlines() if rc == 0 else []):
++        try:
++            notices.append(json.loads(line))
++        except ValueError:
++            pass
++    try:
++        branches = {b for b, c in (json.loads(codes_text).get("codes") or {}).items() if c == code}
++    except ValueError:
++        branches = set()
++    asks.update(notices_for(notices, cards, code, banking, branches))
+     mem = memory(cwd)
+     state_file = mem / ("%s.queue.json" % seat)
+     state, why = recall(state_file, {"shown": []})
+diff --git a/tests/test_queue_intake.py b/tests/test_queue_intake.py
+index ff095b1fd..d006b7ca6 100644
+--- a/tests/test_queue_intake.py
++++ b/tests/test_queue_intake.py
+@@ -348,3 +348,31 @@
+     wait, dispatch = steps.split("      - name: Dispatch the next round\n", 1)
+     assert "if: ${{ needs.round.outputs.again != 'true' && needs.round.outputs.wait == 'true' }}" in wait
+     assert "run: sleep 1200" in wait and "gh workflow run intake.yml --ref main" in dispatch
++
++
++def test_the_round_s_notices_are_kept_once_each_on_the_queue_s_branch_m87(tmp_path):
++    """main's M87 D: each report line that names a card, or a seat's card file, is kept in queue/NOTICES.jsonl once; a
++    quiet round adds nothing; the file is written inside the round's manifest"""
++    report = ["the network guard: unshare, as nobody", "Q0001 REPRODUCED (deciding: True)",
++              "origin/seat/a relays/claims/CLAIM_x.md: not filed, its seat code '' is not a seat code; to be told to its seat",
++              "the next round: needed (...)"]
++    one = IN.notices_after("", report, "2026-11-28T20:00:00Z")
++    got = [json.loads(l) for l in one.splitlines()]
++    assert [(e["card"], e["branch"]) for e in got] == [("Q0001", None), (None, "seat/a")]
++    assert got[0] == {"at": "2026-11-28T20:00:00Z", "card": "Q0001", "branch": None, "text": "Q0001 REPRODUCED (deciding: True)"}
++    assert IN.notices_after(one, report, "2026-11-28T21:00:00Z") == one          # a quiet round adds nothing
++    two = IN.notices_after(one, report + ["Q0001 OFFERED to fam1-v1-unset-03 on chat1/web-seat"], "2026-11-28T21:00:00Z")
++    assert two.startswith(one) and len(two.splitlines()) == 3
++    q = tmp_path / "q"
++    assert IN.write(q, {}, "", {}, notices=two) == [] and (q / IN.NOTICES).read_text() == two
++    assert IN.manifest_problems(q) == []
++
++
++
++def test_the_round_s_command_writes_its_notices_m87():
++    """the command's own path: the notices are made from the round's report and written with the round (a change that
++    drops them is caught here)"""
++    src = (ROOT / "scripts" / "queue" / "intake.py").read_text(encoding="utf-8")
++    body = src[src.index("def main(argv):"):]
++    assert "notices = notices_after(old.read_text(encoding=\"utf-8\") if old.is_file() else \"\", report, at)" in body
++    assert "bad = write(qdir, cards, log_text, attached, before, notices=notices)" in body
+diff --git a/tests/test_seat_listener_queue.py b/tests/test_seat_listener_queue.py
+index 435105500..2e21b15a0 100644
+--- a/tests/test_seat_listener_queue.py
++++ b/tests/test_seat_listener_queue.py
+@@ -155,3 +155,47 @@
+     assert set(L.queue_asks({"Q0005": card}, seals, ME, BANKING)) == {"banking:Q0005", "seals:Q0005"}
+     assert L.queue_asks({"Q0005": card}, seals, "fam3-v1-high-01", BANKING) == {}
+     assert set(L.queue_asks({"Q0005": card}, seals, V2, BANKING)) == {"banking:Q0005", "seals:Q0005"}
++
++
++def _write_notices(origin, notices):
++    _git(origin, "checkout", "-q", "queue")
++    (origin / "queue").mkdir(exist_ok=True)
++    (origin / "queue" / "NOTICES.jsonl").write_text("".join(json.dumps(n) + "\n" for n in notices), encoding="utf-8")
++    _git(origin, "add", "-A")
++    _git(origin, "commit", "-q", "-m", "notices")
++    _git(origin, "checkout", "-q", "main")
++
++
++def test_a_seat_hears_the_round_s_notices_of_its_own_cards_offers_and_branches_and_no_others_m87(tmp_path):
++    """main's M87 D: no notice waits for main to write a page. The round's notices (queue/NOTICES.jsonl) reach the seat they
++    concern: its own card's, a card offered to it, a card on its branch not filed; another seat's do not"""
++    origin, clone = _setup(tmp_path)
++    _listen(clone)
++    cards = {"Q0001": _card("Q0001", "OFFERED", OTHER, [("FILED", ""), ("OFFERED", "offered to `%s` on audit/x" % ME)]),
++             "Q0002": _card("Q0002", "REPRODUCED", ME, [("FILED", ""), ("REPRODUCED", "the rerun")]),
++             "Q0009": _card("Q0009", "OFFERED", OTHER, [("FILED", ""), ("OFFERED", "offered to `%s` on agy/x" % V2)])}
++    _write_queue(origin, cards)
++    _listen(clone)                                                     # the asks of the cards, read once
++    _write_notices(origin, [
++        {"at": "t1", "card": "Q0001", "branch": None, "text": "Q0001: the peer note on origin/audit/x is refused: its hash"},
++        {"at": "t1", "card": "Q0002", "branch": None, "text": "Q0002 left for the next round (3 cards rerun in this one)"},
++        {"at": "t1", "card": "Q0009", "branch": None, "text": "Q0009: the peer note on origin/agy/x is refused: not yours"},
++        {"at": "t1", "card": None, "branch": "s/a", "text": "origin/s/a relays/claims/CLAIM_x.md: not filed, its seat code"},
++        {"at": "t1", "card": None, "branch": "o/b", "text": "origin/o/b relays/claims/CLAIM_y.md: not filed, another's"}])
++    r = _listen(clone)
++    assert r.returncode == 0, r.stdout + r.stderr
++    assert "notice of the round of t1: Q0001: the peer note on origin/audit/x is refused" in r.stdout
++    assert "Q0002 left for the next round" in r.stdout and "CLAIM_x.md: not filed" in r.stdout
++    assert "Q0009" not in r.stdout and "CLAIM_y.md" not in r.stdout
++    assert _listen(clone).returncode == 3                              # each notice once
++
++
++def test_a_banking_seat_is_told_how_a_card_it_banks_ends_and_a_producer_of_its_split_m87():
++    hist = [("FILED", ""), ("AT_BANKING", "to banking"), ("SPLIT", "the banking verdicts: ACCEPT and RETURN")]
++    card = _card("Q0007", "SPLIT", OTHER, hist)
++    asks = L.queue_asks({"Q0007": card}, [], ME, BANKING)
++    assert asks == {"banked:Q0007:SPLIT": "Q0007, which you bank as V1, is now SPLIT: the banking verdicts: ACCEPT and RETURN"}
++    assert L.queue_asks({"Q0007": card}, [], "fam3-v1-high-01", BANKING) == {}
++    own = L.queue_asks({"Q0007": card}, [], OTHER, BANKING)
++    assert own["own:Q0007:3"].startswith("Q0007 (your card relays/claims/CLAIM_Q0007.md) is SPLIT: the banking seats differ, "
++                                         "and it waits for its settlement in queue/SETTLEMENTS.json on main")
+-- 
+2.43.0
+

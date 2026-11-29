@@ -1,0 +1,363 @@
+From 4595f01e1e0b6ab2dc1d35dd91022a8b63bf8913 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 02:21:23 +0000
+Subject: [PATCH 2/4] S306p a split settled by a commit on main (the
+ framework's thin path; P-885; main's M87 B): queue/SETTLEMENTS.json on main,
+ which each round reads, moving a SPLIT card it settles with an entry naming
+ the settler, the file and its commit; the queue's rule of who settles checked
+ (main on a seat's card, the author or the auditor on main's own); an entry
+ that does not match its card, its form or the rule moves nothing, the report
+ saying why; a split with no entry waits, saying so; who settles is the
+ author's question, this the path only; tests, each rule taken out failing one
+
+---
+ CHANGELOG.md                    |  12 ++++
+ PROGRESS_LOG.md                 |   9 +++
+ docs/views/CONTEXT_RECOVERY.md  |   2 +-
+ docs/views/THE_SPINE.md         |   6 +-
+ queue/README.md                 |  11 ++++
+ queue/SETTLEMENTS.json          |   4 ++
+ scripts/queue/intake.py         |  81 ++++++++++++++++++++++-
+ tests/test_queue_settlements.py | 111 ++++++++++++++++++++++++++++++++
+ 8 files changed, 233 insertions(+), 3 deletions(-)
+ create mode 100644 queue/SETTLEMENTS.json
+ create mode 100644 tests/test_queue_settlements.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 65813f2c6..f32fa9179 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,17 @@
+ # Changelog
+ 
++## S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)
++
++- **`queue/SETTLEMENTS.json`** on main, empty: main's settlements of SPLIT cards, each by the card's id, branch and path,
++  its outcome, who settles it, and why.
++- **`scripts/queue/intake.py`:** each round reads the file and moves a SPLIT card it settles, the entry naming the settler,
++  the file and its commit. The queue's rule of who settles is checked (main on a seat's card; the author or the auditor on
++  main's own). An entry that does not match its card, names another settler, gives no reason, or settles a card twice
++  moves nothing, and the report says why; a split with no entry waits, saying so.
++- **Who reads the sealed verdicts to settle** is the author's question; this is the path only. The landing tool still
++  banks only two banking ACCEPTs.
++- **Tests** in `tests/test_queue_settlements.py`; each rule, taken out, fails a test.
++
+ ## S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)
+ 
+ - **`scripts/queue/intake.py`:** a REPRODUCED card that `queue/OFFERS.json` does not offer is offered by the round, by the
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 35d2ec4a3..0892a7bab 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -20944,3 +20944,12 @@
+ card. Main writes the list only to change which seats check, or to send a card elsewhere.
+ 
+ 0 of 19.
++
++## 2026-11-28 — A disagreement between the two banking seats can now be settled (S306p)
++
++**What happened.** When the two seats that bank a result disagree, the card stops at "split", and until now nothing could
++move it on: the intake's record may only be written by the intake itself. Main can now write a settlement in a file of
++its own, naming the card, the outcome, who settles it and why; the next round reads it and moves the card. Who should
++settle each disagreement is left to the author.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 154f75786..bd97ddd7b 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
+ - “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
+ - “S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)”
+ - “S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)”
+@@ -60,7 +61,6 @@
+ - “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
+ - “S306p MAIN'S FIRST FRONTIER CARD FILED: THE WHOLE IS CHIRALLY BLIND OUTSIDE ONE MARKER; THE SM SEAT'S HEAVY CARD REPRODUCED ON THE AUTHOR'S MACHINE (P-882; P-885; M69) (2026-11-28)”
+ - “S306p MAIN'S FIRST FRONTIER SCRIPT ON THE LISTENING LINE; FOUR NEW CARDS OFFERED; THE SM PAGE'S SKIPPED NUMBER MARKED (P-882; P-885) (2026-11-28)”
+-- “S306p THE AUTHOR'S ORDER: MAIN TO THE FRONTIER; THREE AUTOMATIONS ASKED OF THE BUILDER (P-885; M86) (2026-11-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index cd718b531..e876aef9e 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1576 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1577 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1964,3 +1964,7 @@
+ - — `test_queue_plants.py` 
+ - — `test_queue_receipt.py` 
+ - — `test_seat_listener_queue.py` 
++
++## 2026-11-29
++
++- — `test_queue_settlements.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 602984bd6..053ab7bdb 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -55,6 +55,17 @@
+ from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
+ needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+ 
++## A split, settled by a commit on main (main's M87 B)
++
++The queue's branch is the runner's alone, so a SPLIT card is settled in main's own file, `queue/SETTLEMENTS.json`: each
++entry names the card by its id, branch and path, its outcome (VERIFIED, RETURNED or REFUSED), who settles it, and why.
++Each round reads the file and makes the move, its entry naming the settler, the file and the commit that holds it. The
++queue's rule of who settles stands: main on a seat's card; the author or the auditor on main's own. An entry that does
++not match its card, names another settler, gives no reason, or settles a card twice moves nothing, and the report says
++why; a split with no entry waits, and each round says so. A push to main starts a round, so a settlement is read at
++once. Who reads the sealed verdicts to settle is the author's question; this is the path only. The landing tool still
++banks only a card with two banking ACCEPTs, so a split settled VERIFIED is not landed by it.
++
+ **The rounds dispatch the next** (main's M83): a round that moved a card or left one for later dispatches the next
+ round itself, by a job that holds only the right to dispatch; a round with nothing to do ends the chain, and the hourly
+ cron stays as the fallback.
+diff --git a/queue/SETTLEMENTS.json b/queue/SETTLEMENTS.json
+new file mode 100644
+index 000000000..f5ac163c8
+--- /dev/null
++++ b/queue/SETTLEMENTS.json
+@@ -0,0 +1,4 @@
++{
++ "note": "Main's settlements of SPLIT cards (the framework's thin path; register row P-885; main's M87 B). The queue's branch is the runner's alone, so a split is settled by a commit here: each entry names the card by its id, branch and path, its outcome (VERIFIED, RETURNED or REFUSED), who settles it (main on a seat's card; the author or the auditor on main's own) and why. Each round reads this file and makes the move, its entry naming the settler, this file and its commit. Who reads the sealed verdicts to settle is the author's question.",
++ "settlements": []
++}
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 065561880..e3b51a7e2 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -134,6 +134,64 @@
+     return (datetime.datetime.strptime(b, f) - datetime.datetime.strptime(a, f)).total_seconds() / 3600
+ 
+ 
++# ADDED 2026-11-28 (main's M87 B): a SPLIT card is settled by a commit on main, never by a hand on the queue's branch. Main
++# writes the settlement in queue/SETTLEMENTS.json; the round reads it, checks it against the card and the queue's rule of
++# who settles (main on a seat's card; the auditor or the author on main's own), and makes the move, its entry naming the
++# settler, the file and its commit. Who reads the sealed verdicts to settle is the author's question; this is the path only.
++SETTLEMENTS = ROOT / "queue" / "SETTLEMENTS.json"
++SETTLEMENTS_REL = "queue/SETTLEMENTS.json"
++SETTLE_KEYS = ("branch", "by", "card", "outcome", "path", "why")
++
++
++def read_settlements(path=SETTLEMENTS):
++    """({card id: entry}, problems): main's queue/SETTLEMENTS.json. Its form:
++    {"note": ..., "settlements": [{"card": <id>, "branch": <the card's branch>, "path": <the card's path>,
++                                   "outcome": VERIFIED | RETURNED | REFUSED, "by": main | author | auditor, "why": <text>}]}"""
++    try:
++        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
++    except OSError:
++        return {}, []
++    except ValueError:
++        return {}, ["%s is not JSON" % SETTLEMENTS_REL]
++    out, bad = {}, []
++    for i, s in enumerate(d.get("settlements", []) if isinstance(d, dict) else [], 1):
++        if not isinstance(s, dict) or tuple(sorted(s)) != SETTLE_KEYS:
++            bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
++            continue
++        problems = []
++        if s["outcome"] not in [m for m in QS.MOVES["SPLIT"] if m != "WITHDRAWN"]:
++            problems.append("its outcome %r is not one a split may take" % (s["outcome"],))
++        if s["by"] not in ("main", "author", "auditor"):
++            problems.append("its settler %r is not main, the author or the auditor" % (s["by"],))
++        if not isinstance(s["why"], str) or len(s["why"].strip()) < 12:
++            problems.append("it says no reason")
++        if s["card"] in out:
++            problems.append("the card is settled twice")
++        if problems:
++            bad.append("settlement %d: %s" % (i, "; ".join(problems)))
++            continue
++        out[s["card"]] = dict(s)
++    return out, bad
++
++
++def settle_problems(rec, cid, s):
++    """why a settlement cannot move the SPLIT card: not the card's branch or path, or a settler the queue's rule does not
++    allow for this card (the round reads settlements for SPLIT cards alone)"""
++    bad = []
++    if (s["branch"], s["path"]) != (rec["branch"], rec["card_path"]):
++        bad.append("it names %s %s, but %s is %s %s" % (s["branch"], s["path"], cid, rec["branch"], rec["card_path"]))
++    may = ("auditor", "author") if rec["seat_code"] == QS.MAIN_CODE else ("main",)
++    if s["by"] not in may:
++        bad.append("a split on %s card is settled by %s, not %s" % (
++            "main's own" if rec["seat_code"] == QS.MAIN_CODE else "a seat's", " or ".join(may), s["by"]))
++    return bad
++
++
++def _file_commit(root, rel):
++    r = subprocess.run(["git", "log", "-1", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
++    return r.stdout.strip() or "(no commit)"
++
++
+ def read_offers(path=OFFERS):
+     """({(the card's branch, its path): {"code", "branch"} of the peer}, problems): main's queue/OFFERS.json. Its form:
+     {"note": ..., "offers": [{"branch": <the card's branch>, "path": <the card's path>,
+@@ -287,7 +345,8 @@
+ 
+ 
+ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_LIMIT, max_cards=MAX_CARDS,
+-           prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None):
++           prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None,
++           settlements_file=None):
+     """one round: (the cards after it, the log after it, {id: attachment}, report lines, exit status). The queue's folder
+     is read once, at the start; what the round decides is held in memory and written only after every rerun (main's M62)"""
+     at = at or _now()
+@@ -540,6 +599,26 @@
+         else:
+             report.append("%s at banking: %s" % (cid, "; ".join("%s: %s" % (v, "; ".join(g["reasons"]))
+                                                              for v, g in sorted(got.items()) if not g["ok"])))
++    # main's M87 B: a split is settled by main's file on main, the round making the move
++    settled, bad = read_settlements(settlements_file or SETTLEMENTS)
++    report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]
++    for cid in queue_order(cards):
++        rec = cards[cid]
++        if rec["status"] != "SPLIT":
++            continue
++        s = settled.get(cid)
++        if s is None:
++            report.append("%s SPLIT, waits for its settlement: %s on main settles it not yet" % (cid, SETTLEMENTS_REL))
++            continue
++        why = settle_problems(rec, cid, s)
++        if why:
++            report.append("%s: its settlement in %s is refused: %s" % (cid, SETTLEMENTS_REL, "; ".join(why)))
++            continue
++        commit = _file_commit(record_root, SETTLEMENTS_REL)
++        rec["history"].append({"at": at, "status": s["outcome"], "by": s["by"],
++                               "note": ("settled in %s at %s: %s" % (SETTLEMENTS_REL, commit, s["why"]))[:2000]})
++        rec["status"] = s["outcome"]
++        report.append("%s %s (settled by %s in %s at %s)" % (cid, s["outcome"], s["by"], SETTLEMENTS_REL, commit))
+     log_after = CU.append(log_text, new_lines)
+     problems = QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) + CU.read_log(log_after)[1]
+     if problems:
+diff --git a/tests/test_queue_settlements.py b/tests/test_queue_settlements.py
+new file mode 100644
+index 000000000..ba6a5c9a7
+--- /dev/null
++++ b/tests/test_queue_settlements.py
+@@ -0,0 +1,111 @@
++"""2026-11-28 (the framework's thin path; register row P-885; main's M87 B): a split settled without main's hand on the
++queue's branch.
++
++A SPLIT card had no path to an outcome: the queue's branch is the runner's alone, and nothing on main recorded a
++settlement. Main now writes queue/SETTLEMENTS.json on main; each round reads it and makes the move, the entry naming the
++settler, the file and its commit. What could fail: a split that waits forever; a settlement that moves another card, or a
++card not split; a settler the queue's rule does not allow (main on a seat's card; the author or the auditor on main's
++own); a settlement with no reason; the record not holding the schema after the move."""
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("intake_for_the_settlements", ROOT / "scripts" / "queue" / "intake.py")
++IN = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(IN)
++
++SEAT = "fam2-v5-high-01"
++PATH = "relays/claims/CLAIM_split.md"
++
++
++def _card(cid, code=SEAT, status="SPLIT"):
++    moves = ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING", "SPLIT"]
++    moves = moves[:moves.index(status) + 1] if status in moves else moves
++    hist = [{"at": "2026-11-28T1%d:00:00Z" % i, "status": s, "by": "runner", "note": "n"} for i, s in enumerate(moves)]
++    return {"id": cid, "seat_code": code, "branch": "seat/a", "commit": "a" * 40, "card_path": PATH, "title": "t",
++            "status": hist[-1]["status"], "deciding": True, "heavy": False, "refiles": [], "history": hist}
++
++
++def _setup(tmp_path, cards, settlements):
++    main = tmp_path / "main"
++    (main / "queue").mkdir(parents=True)
++    g = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=main, capture_output=True,
++                                  text=True, check=True).stdout
++    g("init", "-q", "-b", "main")
++    f = main / "queue" / "SETTLEMENTS.json"
++    f.write_text(json.dumps({"note": "n", "settlements": settlements}), encoding="utf-8")
++    g("add", "-A")
++    g("commit", "-q", "-m", "a settlement")
++    q = tmp_path / "q"
++    (q / "cards").mkdir(parents=True)
++    for cid, rec in cards.items():
++        (q / "cards" / ("%s.json" % cid)).write_text(json.dumps(rec), encoding="utf-8")
++    return main, q, f, g("rev-parse", "--short", "HEAD").strip()
++
++
++def _round(main, q, f):
++    return IN.round_(q, root=main, record_root=main, refs=[], codes={"seat/a": SEAT}, at="2026-11-28T20:00:00Z", limit=60,
++                     allow_static=True, settlements_file=f, offers_file=main / "queue" / "OFFERS.json")
++
++
++def _s(cid="Q0001", **kw):
++    return dict({"card": cid, "branch": "seat/a", "path": PATH, "outcome": "RETURNED", "by": "main",
++                 "why": "the second seat's return holds: its recomputation differs at the third line"}, **kw)
++
++
++def test_a_split_waits_saying_so_then_moves_on_main_s_settlement_m87(tmp_path):
++    main, q, f, commit = _setup(tmp_path / "none", {"Q0001": _card("Q0001")}, [])
++    cards, _, _, report, status = _round(main, q, f)
++    assert status == 0 and cards["Q0001"]["status"] == "SPLIT"
++    assert "Q0001 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet" in report
++    main, q, f, commit = _setup(tmp_path / "one", {"Q0001": _card("Q0001")}, [_s()])
++    cards, _, _, report, status = _round(main, q, f)
++    rec = cards["Q0001"]
++    assert status == 0 and rec["status"] == "RETURNED", report
++    last = rec["history"][-1]
++    assert last["by"] == "main" and last["note"].startswith("settled in queue/SETTLEMENTS.json at %s: " % commit)
++    assert "Q0001 RETURNED (settled by main in queue/SETTLEMENTS.json at %s)" % commit in report
++    assert IN.QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) == []
++
++
++def test_main_s_own_card_is_settled_by_the_author_or_the_auditor_and_never_by_main_m87(tmp_path):
++    own = {"Q0001": _card("Q0001", code=IN.QS.MAIN_CODE)}
++    main, q, f, _ = _setup(tmp_path / "main", own, [_s()])
++    cards, _, _, report, _ = _round(main, q, f)
++    assert cards["Q0001"]["status"] == "SPLIT"
++    assert any("its settlement in queue/SETTLEMENTS.json is refused: a split on main's own card is settled by auditor or "
++               "author, not main" in r for r in report), report
++    main, q, f, _ = _setup(tmp_path / "author", own, [_s(by="author", outcome="VERIFIED")])
++    cards, _, _, report, _ = _round(main, q, f)
++    assert cards["Q0001"]["status"] == "VERIFIED" and cards["Q0001"]["history"][-1]["by"] == "author"
++    main, q, f, _ = _setup(tmp_path / "seat", {"Q0001": _card("Q0001")}, [_s(by="author")])
++    cards, _, _, report, _ = _round(main, q, f)
++    assert cards["Q0001"]["status"] == "SPLIT" and any("settled by main, not author" in r for r in report)
++
++
++def test_a_settlement_that_does_not_match_its_card_or_its_form_moves_nothing_m87(tmp_path):
++    for bad, words in ((_s(path="relays/claims/CLAIM_other.md"), "but Q0001 is"),
++                       (_s(outcome="WITHDRAWN"), "is not one a split may take"), (_s(outcome="SPLIT"), "is not one a split"),
++                       (_s(by="runner"), "is not main, the author or the auditor"), (_s(why="ok"), "it says no reason"),
++                       (dict(_s(), extra=1), "holds exactly")):
++        main, q, f, _ = _setup(tmp_path / str(abs(hash(words))), {"Q0001": _card("Q0001")}, [bad])
++        cards, _, _, report, _ = _round(main, q, f)
++        assert cards["Q0001"]["status"] == "SPLIT" and any(words in r for r in report), (words, report)
++    # a card that is not split is not moved, however the file names it
++    main, q, f, _ = _setup(tmp_path / "banking", {"Q0001": _card("Q0001", status="AT_BANKING")}, [_s()])
++    cards, _, _, report, _ = _round(main, q, f)
++    assert cards["Q0001"]["status"] == "AT_BANKING"
++    # twice in the file: refused
++    main, q, f, _ = _setup(tmp_path / "twice", {"Q0001": _card("Q0001")}, [_s(), _s(outcome="REFUSED")])
++    got, problems = IN.read_settlements(f)
++    assert any("settled twice" in p for p in problems) and got["Q0001"]["outcome"] == "RETURNED"
++
++
++def test_main_s_file_is_on_main_in_its_form():
++    d = json.loads((ROOT / "queue" / "SETTLEMENTS.json").read_text(encoding="utf-8"))
++    assert isinstance(d["note"], str) and d["settlements"] == [] or all(tuple(sorted(s)) == IN.SETTLE_KEYS for s in d["settlements"])
++    assert IN.read_settlements(ROOT / "queue" / "SETTLEMENTS.json")[1] == []
+-- 
+2.43.0
+

@@ -1,0 +1,234 @@
+From 177bceb93a6b1b12d0108ccd153ae01c1c4c32eb Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 02:33:24 +0000
+Subject: [PATCH 3/4] S306p a landing that does not freeze main (the
+ framework's thin path; P-885; main's M87 C): when its checks hold, a landing
+ looks at main again; if main moved and none of the files it moved is the
+ landing's own, the landing is written again on main as it stands with the
+ same numbers, its own files byte for byte as checked, and the gates (not the
+ suite) are rerun on that commit, the landing saying so; a move of its own
+ files, its numbers taken, a new red gate, or main moving four times refuses
+ it; tests with a suite that moves main while it runs, each rule taken out
+ failing one
+
+---
+ CHANGELOG.md                   | 11 ++++++
+ PROGRESS_LOG.md                |  8 +++++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ scripts/queue/land.py          | 65 +++++++++++++++++++++++++++++++++-
+ tests/test_queue_land.py       | 55 ++++++++++++++++++++++++++++
+ 5 files changed, 139 insertions(+), 2 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index f32fa9179..e79d7ac6a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,16 @@
+ # Changelog
+ 
++## S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)
++
++- **`scripts/queue/land.py`:** when the checks hold, the landing looks at main again. If main moved while the suite ran
++  and none of the files it moved is the landing's own (its arc's folder, its lock), the landing is written again on main
++  as it stands, with the same numbers, its own files compared byte for byte with those checked. The gates (not the suite)
++  are rerun on that commit, and the landing says so. The log pair, the harvest ledger and the views are written there as
++  a landing writes them, so main's own edits of them are kept. A move of the landing's own files, its numbers taken, a new
++  red gate, or main moving four times refuses it: land again.
++- **Tests** in `tests/test_queue_land.py`: a suite that moves main while it runs; written again on main as it stands, and
++  refused for each of its own files, its numbers and a new red gate; each rule, taken out, fails a test.
++
+ ## S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)
+ 
+ - **`queue/SETTLEMENTS.json`** on main, empty: main's settlements of SPLIT cards, each by the card's id, branch and path,
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 0892a7bab..54d8aba08 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -20953,3 +20953,11 @@
+ settle each disagreement is left to the author.
+ 
+ 0 of 19.
++
++## 2026-11-28 — Banking a result no longer holds up the main line (S306p)
++
++**What happened.** Banking a verified result runs the whole test suite, which takes hours, and anything main did in the
++meantime made the check stale. Now, if main moved only in places the banking does not touch, the banking is redone on
++top of main as it stands and only the quick checks run again; if main touched its own files, it stops and says so.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index bd97ddd7b..0e9e31632 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
+ - “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
+ - “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
+ - “S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)”
+ - “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
+ - “S306p MAIN'S FIRST FRONTIER CARD FILED: THE WHOLE IS CHIRALLY BLIND OUTSIDE ONE MARKER; THE SM SEAT'S HEAVY CARD REPRODUCED ON THE AUTHOR'S MACHINE (P-882; P-885; M69) (2026-11-28)”
+-- “S306p MAIN'S FIRST FRONTIER SCRIPT ON THE LISTENING LINE; FOUR NEW CARDS OFFERED; THE SM PAGE'S SKIPPED NUMBER MARKED (P-882; P-885) (2026-11-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index 678460f8e..e64402618 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -21,7 +21,11 @@
+      at the end (B6, B7), and the harvest row, which the tool writes itself from the queue's record;
+   6. THE COMMIT, then the views regenerated (D16) and the commit amended with them;
+   7. THE CHECKS on that commit: every gate (D17) and the full suite with `-rfE` (D18), compared with
+-     queue/KNOWN_FAILURES.json (T10). A failure or a red gate the list does not hold refuses the landing.
++     queue/KNOWN_FAILURES.json (T10). A failure or a red gate the list does not hold refuses the landing;
++  8. [ADDED 2026-11-28, main's M87 C] MAIN AS IT STANDS: if main moved while the checks ran, and none of the files it moved
++     is the landing's own (its arc's folder, its lock), the landing is written again on main as it stands with the same
++     numbers, its own files byte for byte as checked, and the gates (not the suite) rerun on it; it says so. A move of its
++     own files, or its numbers taken, refuses it.
+ 
+ The tool never pushes. A landing that holds ends with the clone's path and the command that pushes it; one that is refused
+ leaves its clone to be read, its commit unpushed. docs/CAMPAIGN_STATUS.md's LATEST line (B8) and the surfaces of Part I C
+@@ -325,6 +329,64 @@
+     return sorted({BL.test_id(l) for l in lines if l.startswith(("FAILED ", "ERROR "))})
+ 
+ 
++# ADDED 2026-11-28 (main's M87 C): a landing no longer freezes main. The suite takes hours; main moves meanwhile. When the
++# checks hold, the landing looks at main again; if main moved, and none of the files it moved is one of the landing's own
++# (its arc's folder, its lock), the landing is written again on main as it stands, with the same numbers, its own files
++# compared byte for byte with those checked, and the gates (not the suite) are rerun on that commit. The log pair, the
++# harvest ledger and the views are written again there, as a landing writes them (entries at their places, the row after
++# the last row, the views regenerated), so main's own edits of them are kept, not merged by hand. A move of the
++# landing's own files, or numbers taken meanwhile, refuses it: land again.
++REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md")
++REBASES = 3
++
++
++def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures, rebases=REBASES):
++    """the report's lines: main has not moved; or the landing written again on main as it stands, the gates rerun"""
++    out = []
++    for _ in range(rebases + 1):
++        base = _git(clone, "rev-parse", "HEAD~1").strip()
++        _git(clone, "fetch", "-q", "origin", "main")
++        now = _git(clone, "rev-parse", "FETCH_HEAD").strip()
++        if now == base:
++            return out or ["main has not moved since the clone was made (%s)" % base[:9]]
++        if len(out) == rebases:
++            raise Refused("main moved %d times while this landing was checked, last to %s: land again" % (rebases + 1, now[:9]))
++        moved = sorted(p for p in _git(clone, "diff", "--name-only", base, now).split() if p)
++        own = [p for p in written if p not in REWRITTEN]
++        folder = own[0].rsplit("/", 1)[0] + "/" if own else None
++        clash = [p for p in moved if p in own or (folder and p.startswith(folder))]
++        if clash:
++            raise Refused("main moved, from %s to %s, file(s) of this landing's own: %s; land again" % (
++                base[:9], now[:9], ", ".join(clash[:5])))
++        checked = {p: _show(clone, "HEAD:%s" % p) for p in own}
++        _git(clone, "checkout", "-q", "--detach", now)
++        if numbers(clone) != (arc, row):
++            raise Refused("main as it stands (%s) takes arc B%d or harvest row %d; land again" % (now[:9], arc, row))
++        again = write_landing(clone, landing, meta, rec, arc, row, at)
++        differ = [p for p in own if (pathlib.Path(clone) / p).read_text(encoding="utf-8") != checked[p]]
++        if again != written or differ:
++            raise Refused("written again on %s, the landing's own files differ from those checked: %s" % (
++                now[:9], ", ".join(differ) or "its writes"))
++        _git(clone, "add", "--", *again)
++        _git(clone, "commit", "-q", "-m", "%s\n\nLanded by scripts/queue/land.py: arc B%d, harvest row %d, queue card %s."
++             % (_fill(meta["message"], {"ARC": "B%d" % arc, "ROW": str(row), "CARD": meta["card"]}), arc, row, meta["card"]))
++        regenerate(clone)
++        if _git(clone, "status", "--porcelain").strip():
++            _git(clone, "add", "-A")
++            _git(clone, "commit", "-q", "--amend", "--no-edit")
++        red = red_gates(clone)
++        new, _ = BL.compare(BL.load(clone), failures, red)
++        if new:
++            raise Refused("written again on main as it stands (%s), new against queue/KNOWN_FAILURES.json: %s" % (
++                now[:9], "; ".join(new)))
++        out.append("main moved from %s to %s while the landing was checked (%d file(s), none of the landing's own: %s); "
++                   "the landing is written again on main as it stands, %s, its log pair, harvest row and views made there; "
++                   "the gates rerun on it: %d red (%s); the suite was not rerun, since only files outside its writes moved"
++                   % (base[:9], now[:9], len(moved), ", ".join(moved[:6]) + (" ..." if len(moved) > 6 else ""),
++                      _git(clone, "rev-parse", "HEAD").strip()[:9], len(red), ", ".join(red) or "none"))
++    return out
++
++
+ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, lock=None):
+     """one landing: (exit status, report lines, the clone's path or None)"""
+     at = at or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+@@ -368,6 +430,7 @@
+             report.append("on the known-failures list and passing now, to take off: %s" % g)
+         if new:
+             raise Refused("new against queue/KNOWN_FAILURES.json: %s" % "; ".join(new))
++        report += onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures)
+         report.append("ready: nothing is pushed. To land it: git -C %s push origin HEAD:main" % clone)
+         return 0, report, clone
+     except Refused as e:
+diff --git a/tests/test_queue_land.py b/tests/test_queue_land.py
+index 254fdf94e..8c1165db1 100644
+--- a/tests/test_queue_land.py
++++ b/tests/test_queue_land.py
+@@ -221,3 +221,58 @@
+                               "--at", "2026-11-27", "--suite", SUITE, "--lock", str(tmp_path / "landing.lock")],
+                        capture_output=True, text=True)
+     assert r.returncode == 0 and "arc B13, harvest row 8" in r.stdout and "ready: nothing is pushed" in r.stdout, r.stdout
++
++
++def _suite_that_moves_main(o, files, then=SUITE):
++    """a suite that, while it runs, commits to main the given files (standing for main's own work meanwhile), then runs"""
++    code = ("import pathlib, shlex, subprocess, sys\n"
++            "o = pathlib.Path(%r)\n"
++            "for rel, text in %r.items():\n"
++            "    p = o / rel\n"
++            "    p.parent.mkdir(parents=True, exist_ok=True)\n"
++            "    p.write_text((p.read_text() if p.exists() and text.startswith('+') else '') + text.lstrip('+'))\n"
++            "subprocess.run(['git', 'add', '-A'], cwd=o, check=True)\n"
++            "subprocess.run(['git', 'commit', '-q', '-m', 'main moved meanwhile'], cwd=o, check=True)\n"
++            "r = subprocess.run(shlex.split(%r), capture_output=True, text=True)\n"
++            "print(r.stdout); sys.exit(r.returncode)\n") % (str(o), files, then)
++    return "python3 -c %s" % __import__("shlex").quote(code)
++
++
++def test_a_landing_is_written_again_on_main_as_it_stands_when_main_moved_elsewhere_m87(tmp_path, monkeypatch):
++    """main's M87 C: main moved while the suite ran, its own log entries and a file outside the landing's writes; the landing
++    is written again on main as it stands, with the same numbers, its own files byte for byte, the gates rerun and the
++    suite not, and says so"""
++    o = _origin(tmp_path, monkeypatch)
++    log = "+\n## 2026-11-28 — main's own work meanwhile\n\nit moved.\n"
++    suite = _suite_that_moves_main(o, {"docs/OTHER.md": "main's own page\n", "PROGRESS_LOG.md": log})
++    status, report, clone = _land(tmp_path, o, _landing(tmp_path), suite=suite)
++    assert status == 0, report
++    now = _g(o, "rev-parse", "main").strip()
++    assert _g(clone, "rev-parse", "HEAD~1").strip() == now                     # on main as it stands
++    line = [r for r in report if r.startswith("main moved from ")]
++    assert len(line) == 1 and "none of the landing's own: PROGRESS_LOG.md, docs/OTHER.md" in line[0]
++    assert "the gates rerun on it: 0 red" in line[0] and "the suite was not rerun" in line[0]
++    assert "the numbers taken at landing: arc B13, harvest row 8" in report
++    assert (clone / "docs" / "OTHER.md").read_text() == "main's own page\n"     # main's work kept
++    pl = (clone / "PROGRESS_LOG.md").read_text()
++    assert "main's own work meanwhile" in pl and pl.endswith("## 2026-11-27 — the count holds (B13)\n\n"
++                                                             "**What happened.** The count holds.\n")
++    assert (clone / "frontier" / "B13_the_count" / "FINDINGS.md").read_text().startswith("# B13: the count holds")
++    assert _g(clone, "rev-list", "--count", "%s..HEAD" % now).strip() == "1"
++
++
++def test_a_landing_is_refused_when_main_moved_its_own_files_or_took_its_numbers_or_reddens_a_gate_m87(tmp_path, monkeypatch):
++    cases = (({"frontier/B13_the_count/NOTE.md": "main's\n"}, "file(s) of this landing's own: frontier/B13_the_count/NOTE.md"),
++             ({"frontier/B13_other/FINDINGS.md": "another arc\n"}, "takes arc B13 or harvest row 8"),
++             ({"frontier/B0003_a/BAD": "x\n"}, "new against queue/KNOWN_FAILURES.json"))
++    for i, (files, words) in enumerate(cases):
++        (tmp_path / str(i)).mkdir()
++        o = _origin(tmp_path / str(i), monkeypatch)
++        status, report, _ = _land(tmp_path / str(i), o, _landing(tmp_path / str(i)), suite=_suite_that_moves_main(o, files))
++        assert status == 1 and any(r.startswith("REFUSED:") and words in r for r in report), (words, report)
++
++
++def test_a_landing_says_main_has_not_moved_when_it_has_not_m87(tmp_path, monkeypatch):
++    o = _origin(tmp_path, monkeypatch)
++    status, report, clone = _land(tmp_path, o, _landing(tmp_path))
++    assert status == 0 and any(r.startswith("main has not moved since the clone was made") for r in report), report
+-- 
+2.43.0
+
