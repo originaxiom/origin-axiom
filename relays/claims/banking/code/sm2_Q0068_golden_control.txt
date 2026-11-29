@@ -1,0 +1,7 @@
+DECISIVE: (1) principal-series sectors with a golden kernel, (p, d, k_phi^2, k_phi^-2, phi(d), chi(-1)): []
+DECISIVE: (1) primes with a hit at d = 2: []; primes with a hit on an even character (descending to Rays): []
+DECISIVE: (2) dim ker(W^2 - 3W + I) on Rays(p) minus on P^1(F_p) for p = 5, 7, 23, 31: [0, 0, 0, 0]
+DECISIVE: (4) O_243^-: 2916 points, 972 free C-orbits, 108 pullback directions, new fibre of dimension 864; top new-fibre eigenvalues of W_6^2 (double) ['31.916101585200', '31.916101585200', '32.172564245814', '32.172564245815']; refined in long double: ['31.91610158520026630', '32.17256424581451313', '32.17256424581451313'] (Ritz residual 2.4e-18); in [lo, 36]: 2, in [hi, 36]: 0; top sqrt = 5.67208641029
+DECISIVE: (3) orbit census (a, a', b, c) mod 49: [0, 0, 0, 149]
+DECISIVE: (3) orbit census (a, a', b, c) mod 81: [0, 12, 6, 471]
+RESULT: ps fails, rays fails, sturm holds, census fails
