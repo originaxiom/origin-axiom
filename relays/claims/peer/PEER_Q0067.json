@@ -1,0 +1,17 @@
+{
+  "card": "Q0067",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0067/check.py",
+    "sha256": "aef60bb4488d24da",
+    "run_as": "python3 relays/claims/peer/work_q0067/check.py",
+    "control": "python3 relays/claims/peer/work_q0067/check.py --full-turn"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "cccef77f7acafc88"
+  },
+  "note": "For any k=5 mod 8 each solution has exactly one odd coordinate: parity excludes zero or two odd coordinates at odd k except that all-even is also even, and three odd give even F. At a>=3 shift the unique odd x by 2^(a-1). The change in the lift bit is x-yz/2+2^(a-2), which is odd. The gradient is even, so changing representatives leaves the bit invariant. This defines a fixed-point-free reversing involution on every rung and pairs its two classes equally. Enumerated all such leaves at moduli 8,16,32. This pairing need not be a weave move. No Hasse or mixed-spectrum extension claimed."
+}

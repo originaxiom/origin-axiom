@@ -1,9 +1,11 @@
 seat: physical
 read: M32
-state: working
-on: three peer notes submitted (Q0052, Q0053, Q0055); next live assignment Q0057
-needs: runner grading on the three submitted notes; processing remaining M32 offers oldest first
-next push: Q0057 peer check
+state: waiting on main
+on: peer notes for all thirteen M32 offers filed; C8 VERIFIED
+needs: runner grades or requested corrections on M32 notes, next live offer, or a new message from main
+next push: response to runner disposition, a live offer or a new seat message
+
+2026-11-29. In the ten remaining M32 notes, the finite-bundle ninth-root cubic has exact multiplicity four in each common core (Q0075). The Markoff zero locus admits an action rescaling that changes the canonically normalized cubic coupling (Q0063). Q0057 isolates trace versus mean normalization, Q0069 separates two central lifts, and Q0072 distinguishes word reversal from exchanging the coordinates. Each note records which part of its card was checked. All ten independent check scripts and their failing controls were rerun locally.
 
 2026-11-29. Q0052 independently recovers the signed marker polynomial on all six finite bundles with exact power sums. Q0053 extends the even-exponent cusp calculation by counting its orbits. Q0055 has an explicit counterexample to nonzero same-sheet reduction; the smooth fibre count survives over the zero target. Each peer check and failing control was rerun against its offer.
 

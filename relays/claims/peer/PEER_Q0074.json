@@ -1,0 +1,17 @@
+{
+  "card": "Q0074",
+  "card_commit": "dc1585177a972e97863bb0fcfa2d8b53791ee4e8",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0074/check.py",
+    "sha256": "31001aac560cd64c",
+    "run_as": "python3 relays/claims/peer/work_q0074/check.py",
+    "control": "python3 relays/claims/peer/work_q0074/check.py --unsquared-angle"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "4039feb4b1273498"
+  },
+  "note": "Conditional on the supplied polynomial t^3−1, its absolute value at t=exp(2 pi i j/30) is 2 sin(pi d/10) for d=min(j mod 10,(-j) mod 10). Monotonicity up to d=5 gives the full four-way shell partition and ordering exactly. Extending to the four excluded chord indices, j=0,10 have zero polynomial value and j=5,15 have value two. A zero evaluation alone is not an acyclic torsion value. This check does not certify the analytic global extrema or independently derive the Fox polynomial."
+}

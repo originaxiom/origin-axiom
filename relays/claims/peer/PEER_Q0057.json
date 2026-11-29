@@ -1,0 +1,17 @@
+{
+  "card": "Q0057",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0057/check.py",
+    "sha256": "6c0f7aa6a55c4f7f",
+    "run_as": "python3 relays/claims/peer/work_q0057/check.py",
+    "control": "python3 relays/claims/peer/work_q0057/check.py --mean"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "9501591eed1c6021"
+  },
+  "note": "The stated unit trace is incompatible with all three printed Gramian entries even after allowing the rounding of each entry. Their sum is consistent with three, which is exactly what compute_dirac_s12_taylor_gl enforces via 3*x/tot. It is unit mean. If unit trace is intended, divide the metric by three; canonical inverse-square-root legs then scale by sqrt(3). Uniform rescaling preserves ratios within a matrix but absolute normalizations need propagation. This tests the convention, not the quadrature, PMNS or running."
+}

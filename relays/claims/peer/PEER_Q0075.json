@@ -1,0 +1,17 @@
+{
+  "card": "Q0075",
+  "card_commit": "3bf54db561a59328fd74cd8d8084626a25a0fd77",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0075/check.py",
+    "sha256": "ce03fd5bbe05ebaa",
+    "run_as": "python3 relays/claims/peer/work_q0075/check.py",
+    "control": "python3 relays/claims/peer/work_q0075/check.py --shift"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "21df55f48b0705f2"
+  },
+  "note": "Exact extension of the signed ninth-root test to its full multiplicity. Reusing our bilateral regular-representation construction from Q0052, I computed power sums through the largest projected dimension, with sector zero halved. Newton identities followed by repeated integer polynomial division give exponent FOUR for x³−3x+1 in each of the three common cores at modulus 81. The marker x(x²−9) is coprime to that cubic, so all three signed cosines each have multiplicity four in every charge sector on every bundle. The degree-23 and degree-215 common cores and the single extra marker in sector q=j are also checked at both levels. This shares our earlier method; it is independent of the producer's numerical script."
+}
