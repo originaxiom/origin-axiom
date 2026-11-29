@@ -237,3 +237,18 @@
 {"at": "2026-11-29T06:40:13Z", "branch": null, "card": "Q0069", "text": "Q0069 at banking: V1: no verdict opened yet"}
 {"at": "2026-11-29T06:40:13Z", "branch": null, "card": "Q0074", "text": "Q0074 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T06:40:13Z; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T06:40:13Z", "branch": null, "card": "Q0075", "text": "Q0075 at banking: V1: no verdict opened yet"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0077", "text": "Q0077 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0077", "text": "Q0077 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0057", "text": "Q0057 at banking: V1: the seat's own run: the decisive lines are 2 with hash 04f1691bef6f3c12; the card says 2 with 1923e8e365bf6b2d"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0059", "text": "Q0059 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0061", "text": "Q0061 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0063", "text": "Q0063 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0065", "text": "Q0065 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0067", "text": "Q0067 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0069", "text": "Q0069 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0073", "text": "Q0073 at banking: both seals first sighted by 2026-11-29T07:08:15Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0075", "text": "Q0075 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0077", "text": "Q0077 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0077", "text": "Q0077 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0059", "text": "Q0059 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0069", "text": "Q0069 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}

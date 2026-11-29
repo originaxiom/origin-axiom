@@ -5,7 +5,7 @@
  "commit": "4784ccbad963cdab161e0335f10b9829a68780ae",
  "card_path": "relays/claims/CLAIM_2026-11-29_agy_c77_cusp_lichnerowicz_jcusp_chirality_and_mod729_staircase.md",
  "title": "Punctured-torus cusp-commutator K_p formula and Lichnerowicz-Weitzenbock law (B2008/B2009/B2010), sign-asymmetric J_hat_cusp chirality and non-commuting curvature on K_27 (B2008/B2010), mod-729 non-abelian H_6 curvature and C-coinvariant fr",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T07:08:15Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 5557f2e42: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T07:08:15Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
