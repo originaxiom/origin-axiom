@@ -1,0 +1,4 @@
+DECISIVE: N1_RS_SLOPES sm15_pos=[1, 2, 3] unw5_pos=[1, 2, 14] fund_pos=[1, 2, 3, 4, 6] C12_sm15=-7/10 C6_sm15=-3/10 C12_unw5=-31/150 all288_zero=True sl2z_ok=True part_ok=True
+DECISIVE: N1_RS_MINIMA ferm_rank=[3, 2, 1] ferm_locs=['corner_omega', 'corner_omega', 'corner_omega'] bos_rank=[8, 7, 4, 14, 9, 6, 13, 11, 12] bos_locs=['corner_omega', 'corner_omega', 'corner_omega', 'corner_omega', 'corner_omega', 'corner_omega', 'corner_omega', 'corner_omega', 'corner_omega'] mirror_break=(False,False)
+DECISIVE: N2_M004_TORSION ad2t_4shells=True min_triv=1 min_2Tp=1 min_2Tm=14 min_hyp=1 min_Adhyp=1 min_Ad2T=[1, 9, 11]
+DECISIVE: SUMMARY all_ok=True pf=5/5 ast_floats=0
