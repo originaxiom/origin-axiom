@@ -1,0 +1,6 @@
+DECISIVE: shears and C_omega relations True, each shear fixes its cusp line for p in 2..23 True; one C_omega-triplet R_p at p in [5]; parabolic systoles matching R_p exactly at p in [5]; Jacobian eigenvalues of W_{6,tr} at (3,3,3) [np.float64(14.0), np.float64(5.0), np.float64(5.0)]
+DECISIVE: mirror charged pairing on Vecs, Rays, P^1 for p in 2..23: True; golden primes (kernel of W^2 - 3W + I on Vecs) [5, 23]; pure-cover golden primes (zero on P^1, nonzero on Rays) [5]
+DECISIVE: O_27 x Leg(5): dims (d_0, d_1) = (144, 144); unpaired roots of P_2,chg against P_neu: [np.float64(-5.236068), np.float64(-5.236068), np.float64(-0.763932), np.float64(-0.763932), np.float64(0.763932), np.float64(0.763932), np.float64(5.236068), np.float64(5.236068)]; equal to the roots of (y^2 - 6y + 4)^2 (y^2 + 6y + 4)^2: True
+DECISIVE: E_{phi^2} in Leg(5) has dimension 2, e_+ and e_- in it True, e_- with e_4 = e_5: True; over 400 random Bloch states the two SOS identities hold to 3.4e-16; W_sys/W_cusp = phi^2 at every state: True
+NOT COMPUTED: the bundles O_27 x Fiber_p for p = 2, 3, 7 and their categories (only Leg(5)'s unpaired factor is decisive)
+RESULT: shears holds, golden holds, bundle holds, sos holds
