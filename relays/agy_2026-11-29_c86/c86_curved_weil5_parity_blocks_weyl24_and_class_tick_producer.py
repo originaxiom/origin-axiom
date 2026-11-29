@@ -392,8 +392,8 @@ def build_weil5_ops(r_val):
         return sp.Matrix(5, 5, lambda i, j: red(sum(A[i, k] * B[k, j] for k in range(5))))
 
     # L5 = rho_r([[1, 1], [0, 1]]), S5_s = 5 * rho_r([[0, 1], [-1, 0]]), Sinv5_s = 5 * rho_r([[0, -1], [1, 0]])
-    L5 = sp.diag(*[z ** ((3 * r_val * j * j) % 5) for j in range(5)])
-    Linv5 = sp.diag(*[z ** ((-3 * r_val * j * j) % 5) for j in range(5)])
+    L5 = sp.diag(*[red(z ** ((3 * r_val * j * j) % 5)) for j in range(5)])
+    Linv5 = sp.diag(*[red(z ** ((-3 * r_val * j * j) % 5)) for j in range(5)])
     S5_s = sp.Matrix(5, 5, lambda a, c: red(G_r * (z ** ((r_val * a * c) % 5))))
     Sinv5_s = sp.Matrix(5, 5, lambda a, c: red(G_r * (z ** ((-r_val * a * c) % 5))))
     P_inv = mat_mul_5(S5_s, S5_s) / 25  # exact integer permutation j -> -j mod 5
