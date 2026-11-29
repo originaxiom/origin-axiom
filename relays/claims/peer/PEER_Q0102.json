@@ -1,0 +1,17 @@
+{
+ "card": "Q0102",
+ "card_commit": "64429c5d679ff385f6c81d97f19466e27508e14b",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0102/q0102_check.py",
+  "sha256": "caa806a13e517c7e",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0102/q0102_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0102/q0102_check.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "d56bd4569624435f"
+ },
+ "note": "Recomputed in other code from the card's visible definitions. 28 of 94 lines are masked in this seat's copy, so five parts are checked, and no code of the trial arcs B2013-B2017 was read. V1 holds exactly in the group ring of Z/3 * Z/2 over Q(w): the inverses; W_6 + sum_r C^r sigma C^-r = (1 + C + C^2) sigma (1 + C + C^2); the Pi_q are orthogonal idempotents summing to 1; W_norm|_0 = 3 Pi_0 sigma Pi_0; W_norm|_q = -3 Pi_q sigma Pi_q (q = 1, 2); Pi_0 W_+ Pi_0 = 3 Pi_0 sigma Pi_0 = Pi_0 W_- Pi_0 (the masked projector read as Pi_0). V2, consistency only: Q_K(x) and Q_K(-x) are irreducible over Q; R_K1, read as the custody line's x^2 (x - 81)(x^2 + 81x - 2187) (its own line is masked), has x^3 coefficient -8748 and cube sum -3^12; Q_K^3 R_K1 gives rank 21 and cubic trace -839808; Q_K(-x)^3 x(x^2 - a)^2 gives rank 22 and 308367 for any a != 0; the total -3^12 follows; j_mult's printed entries sum to 0 (arithmetic only). Y_a, H_a and K_skew are not built (masked), so their ranks and polynomials are not checked. V3: exp(n pi sqrt3) = 230.76, 53252.30, 12288743.98, in the brackets. V4, exact over Q[z]/<Phi_5>: G_5^2 = 5, S_5^2 = P_inv (trace 1), C_5^3 = I, [C_5, S_5^2] = 0; C_5's charges (60-digit numerics) are [1, 1, 1] and [0, 1, 1] on the +1 and -1 eigenspaces, so [26, 23, 23] gives E1's tensor dims [72, 72, 72] and [46, 49, 49]. V5, at 60 digits: kappa(J_Theta(w)) = 2.42325009611 with k over all integers, in [2.423250, 2.423251]; with k >= 0 it is 30.06, so k's range belongs on the card. Information: if the masked moduli are 2, 4, 8, 16, the orbit sizes are [4, 4, 16, 64], E1's p2_orbits. Not checked: the orbits in the verdict, the m = 0 block, the curved traces, j_mult at j = 1, 2, A_4, O5_unhalved, K_27, Q_216, the 216-dim total, scrambling, the Sturm brackets of kappa(Y_a|_q), the producer's control and countercheck. Disclosed: V1, V2's Newton sums and the tensor convolution were worked by hand first; the condition preceded the one run; each part's plant was caught."
+}
