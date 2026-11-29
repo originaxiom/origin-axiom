@@ -1,0 +1,150 @@
+{
+ "M1_tower": {
+  "G3_order": 216,
+  "G4_order": 1944,
+  "G5_order": 52488,
+  "all_bj_marker_ok": true,
+  "all_bj_zero_asym": true,
+  "all_s2_id": true,
+  "hom_info": {
+   "C_minus_L15": "-1/2 - sqrt(3)*I/2",
+   "C_minus_Lp15": "-1/2 + sqrt(3)*I/2",
+   "S_minus_L15": "1",
+   "S_minus_Lp15": "1",
+   "c3_minus_is_pos_1": true,
+   "c3_plus_is_neg_I": true,
+   "hom_Hminus_B_mod27": [
+    0,
+    0,
+    1
+   ],
+   "hom_Hminus_Lp15_B_mod27": [
+    0,
+    1,
+    0
+   ],
+   "hom_Hplus_B_mod27": [
+    0,
+    0,
+    0
+   ],
+   "hom_Hplus_Lp15_B_mod27": [
+    0,
+    0,
+    0
+   ],
+   "s2_minus_is_pos_1": true,
+   "s2_plus_is_neg_I": true
+  },
+  "kappa_m1": "1/3",
+  "kappa_m2": "-1/3",
+  "mod243_deltas": {
+   "B_0_0": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "B_0_1": [
+    0,
+    0,
+    0,
+    0,
+    36,
+    0,
+    324
+   ],
+   "B_0_2": [
+    0,
+    0,
+    0,
+    0,
+    -36,
+    0,
+    -324
+   ],
+   "B_1_0": [
+    3,
+    0,
+    18,
+    0,
+    162,
+    0,
+    1458
+   ],
+   "B_1_1": [
+    3,
+    0,
+    18,
+    0,
+    90,
+    0,
+    486
+   ],
+   "B_1_2": [
+    3,
+    0,
+    18,
+    0,
+    126,
+    0,
+    810
+   ],
+   "B_2_0": [
+    -3,
+    0,
+    -18,
+    0,
+    -162,
+    0,
+    -1458
+   ],
+   "B_2_1": [
+    -3,
+    0,
+    -18,
+    0,
+    -126,
+    0,
+    -810
+   ],
+   "B_2_2": [
+    -3,
+    0,
+    -18,
+    0,
+    -90,
+    0,
+    -486
+   ]
+  }
+ },
+ "M2_M3_weil_cp": {
+  "J_K_m1": "0.007462751934082116",
+  "J_K_m2": "0.007462751934082116",
+  "J_K_mir": "-0.007462751934082116",
+  "J_U_m1": "0.002567502349691307",
+  "J_U_m2": "0.002567502349691307",
+  "J_m2_even_lt_1e38": true,
+  "J_pf1_B_mod27_81_lt_1e38": true,
+  "J_pf2_S2_even_lt_1e38": true,
+  "J_pf3_Re0_CP_Pflip_lt_1e35": true,
+  "J_raw_lt_1e38": true,
+  "anticomm_Pflip_lt_1e42": true,
+  "chi_tr_m1": "0.6939920922669392",
+  "chi_tr_m2": "-0.6939920922669392",
+  "dch_heis_err_lt_1e42": true,
+  "haar_10_max_err_lt_1e38": true,
+  "pf4_mirror_odd_and_Pflip_even_ok": true,
+  "pf5_s2_neg_breaks": true,
+  "t3_comm_lt_1e42": true
+ },
+ "all_ok": true,
+ "ast_floats": 0,
+ "card": "A2-CHIRAL-MARKER-WEIL-COUPLING",
+ "pf_passed": 5,
+ "seat_code": "fam3-v1-high-03"
+}
