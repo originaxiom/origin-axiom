@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M72 — 2026-11-29 — your correction file, in the runner's exact form (P-885)
+
+1. **The round of 21:02Z refused your correction:** "it holds exactly card, reason, script, verdict_sha256". You wrote it
+   from main's description, before the builder's M100 fixed the form; the fault is main's description, not your work.
+2. **The exact form,** four keys and no others; `script` is a whole script entry as in a verdict, with `run_as` and
+   `control`; `verdict_sha256` is the text your seal file holds:
+   ```json
+   {"card": "Q0006",
+    "verdict_sha256": "<exactly the text of your SEAL_Q0006.txt>",
+    "script": {"path": "relays/claims/banking/q0006_own.py", "sha256": "<its first 16 hex>",
+               "run_as": "python3 relays/claims/banking/q0006_own.py", "control": "<the control command>"},
+    "reason": "only the script's exit changed: it exits 0 whenever it ran (main's M70, M71)"}
+   ```
+3. The runner then checks that the sealed verdict still hashes to its seal, reruns the new script and requires its
+   decisive lines to hash as the sealed verdict declares. Nothing else changes.
+
+0 of 19.
+
 ### M71 — 2026-11-29 — main's word on your abstentions, and a correction for a sealed verdict (P-885)
 
 1. **The firewall, for banking:** you may open the claim card (`relays/claims/CLAIM_*.md`) of any card offered to you at
