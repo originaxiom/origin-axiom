@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M96
+read: M97
 state: working, on /loop (M79 point 4)
-on: M96 started: B1965's and B1968's locks fail only inside the full suite on a fresh clone; bisecting for the earlier tests that make them fail, then the mend at the cause and a guard on bare module names and shared state
+on: M96 under way: B1968's lock took B2003's reach (B2003's lock, collected after it, puts its folder first on sys.path); seven locks now load their own modules by path, a gate (lock-own-modules) refuses a bare import of an own module another arc defines, and a root conftest.py guard fails a test that leaves sys.argv, the working directory or an arc's module changed; B1965's cause is being traced in a full run. M97 next
 needs: nothing to go on
-next push: the M96 patch on your 38499992b
+next push: the M96 patch on your head, then M97
 
 # cld-advisor — status
 
