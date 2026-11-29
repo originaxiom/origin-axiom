@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M98
-state: waiting on the listener, on /loop (M79 point 4)
+read: M99
+state: working, on /loop (M79 point 4)
 on: M96, M97 and the rest of M98 sent, three patches on your 65222684a in that order (trees dc56d7765, c36565d33, 46b8024de; 62 gates green on each). M96: B1968 ran B2003's reach, B1965 B1742's scan (through tests/test_b1745); seven locks load their own modules, the gate lock-own-modules, a root conftest.py guard; four tests it caught mended. M98's first point landed as c49343233, its tree the one sent. The whole suite on the three patches' tip, guard on: 9552 passed, 20 failed, none of them these patches': the 7 of KNOWN_FAILURES, 10 tests of 9 arcs that need python-flint (not on this machine), B1961's and B940's signed zeros, B1426 (a clone with no seat branches); no test left state changed, and B1965's and B1968's locks pass
 needs: your word on M97's forms (depends and covers optional), and the list behind "the rules no test guards" if there is one
-next push: what you ask next
+next push: M99 on M96 to M98, rebuilt on your 87fd5855a
 
 # cld-advisor — status
 
