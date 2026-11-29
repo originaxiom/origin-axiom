@@ -184,3 +184,4 @@ Q0089: seal replaced before any sighting: my first reason misdescribed the contr
 Q0085: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0084: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0080: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0082: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
