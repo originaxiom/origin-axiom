@@ -1,0 +1,124 @@
+{
+  "all_rpf_pass": true,
+  "card": "AGY-C78-COUNTERCHECK",
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "independent_results": {
+    "bare_register_sqrt3_XY_coprime3": [
+      0
+    ],
+    "bare_register_sqrt3_XY_div3": [
+      -2
+    ],
+    "bundle_sqrt3_XY_k2": [
+      -8
+    ],
+    "bundle_sqrt3_XY_k3_to_k6_per_fix": [
+      -6
+    ],
+    "bundle_sqrt3_XY_k3_to_k6_picked": [
+      -18
+    ],
+    "bundle_sqrt3_XY_k3_to_k6_unpicked": [
+      18
+    ],
+    "cayley_216_scrambled_X_sqrt3Y_sqrt3XY": [
+      6,
+      -3,
+      -18
+    ],
+    "hensel_base_fixed_point_table_k2_to_k6": {
+      "2": {
+        "fix_C": 2,
+        "fix_LR": 2,
+        "fix_LR_C": 2,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 2,
+        "fix_LRinv_gCginv": 2,
+        "fix_RL_Cinv": 2,
+        "modulus": 9,
+        "orbit_size": 8
+      },
+      "3": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 27,
+        "orbit_size": 72
+      },
+      "4": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 81,
+        "orbit_size": 648
+      },
+      "5": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 243,
+        "orbit_size": 5832
+      },
+      "6": {
+        "fix_C": 3,
+        "fix_LR": 0,
+        "fix_LR_C": 3,
+        "fix_LR_Cinv": 0,
+        "fix_LRinv_Cinv": 3,
+        "fix_LRinv_gCginv": 3,
+        "fix_RL_Cinv": 3,
+        "modulus": 729,
+        "orbit_size": 52488
+      }
+    },
+    "mod243_orders_A243_K27_quot": [
+      243,
+      27,
+      216
+    ],
+    "mod243_subbundle_traces_C_LRC": [
+      [
+        3,
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        3,
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "rpf_gates": {
+    "RPF1_gl2_prime_radical_and_crt_weil_28_runs": true,
+    "RPF2_hensel_o3k_quadratic_9x_law_and_controls": true,
+    "RPF3_cayley_216_unitary_scrambling_and_JP_Ug": true,
+    "RPF4_normal_closure_mod243_holonomy_cancellation": true,
+    "RPF5_zero_discrepancies_against_c78_out_json": true
+  }
+}
