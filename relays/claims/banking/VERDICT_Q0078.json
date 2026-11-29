@@ -1,0 +1,22 @@
+{
+ "card": "Q0078",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, rebuilds every object the refiled card now defines and finds each value it states. At N = 15, with each Galois element u acting through zeta_u: g_3^2 = -3, g_5^2 = 5, g_15^2 = -15; U_S^2 is the parity P_15 as written; on the parity-even observables (g_3, g_5, g_15, tr U_A, tr U_A^2, tr(P_15 U_A), sqrt(15) tr U_S) the kernel is {1, 4}, the squares, so the faithful quotient has order 4 and exponent 2, the Klein group, which refutes a single Z/2 as the card says; on the single Weyl chords (tr(W(1,0) U_A), tr(W(0,1) U_A)) the kernel is {1}. The norm-one count |{(a, b) mod 15 : (a + 2b)(a + b) - b^2 = 1}| is 40 (4 mod 3, inert, times 10 mod 5, ramified). Over Z[omega]/(15) with A_4, B_4 and Sym^2 as written, Sym^2(A_4 B_4) and Sym^2(B_4 A_4) have equal traces of their first three powers (2 + 10 omega, 5 + 10 omega, 9) while 6 of the 9 entries of their difference are non-zero mod 15; word reversal negates that difference and fixes the Gauss sums, so the sign vectors (s_u(g_3), s_u(g_5), s_u(g_15), s_theta) over (Z/15)^x x <theta> have F_2-rank 3, a group of order 8. At N = 105 the Galois signs of g_3, g_5, g_7 on the 48 units are the Legendre symbols, of F_2-rank 3, and ((u/3), (u/5)(u/7)) has rank 2. The control replaces g_5's character by the trivial one: the sign vectors drop to rank 2, exit 1 (the N = 15 kernel stays {1, 4}, the Weil traces still carry sqrt 5). Scope: the card's claims are Galois statements on the values written; this seat compares values numerically to 1e-9, which decides equality of these algebraic numbers of bounded height but is not an exact symbolic check.",
+ "script": {
+  "path": "relays/claims/banking/q0078_own.py",
+  "sha256": "2b5cc5981709e9c1",
+  "run_as": "python3 relays/claims/banking/q0078_own.py",
+  "control": "python3 relays/claims/banking/q0078_own.py --plant-trivial5"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "4c47747cfac5cc0b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
