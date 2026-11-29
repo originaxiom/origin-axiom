@@ -1,0 +1,297 @@
+From 928f8d39669a16ae94188c454f509fa3d0e542ff Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 19:02:00 +0000
+Subject: [PATCH 4/4] S306p a banking seat's own script exits 0 when it ran,
+ whatever it finds (the framework's thin path; P-885; main's M99)
+
+The round reruns a banking seat's own script and requires exit 0, but no page said so; sm's script for Q0006 exits 3
+by design to say RETURN, so Q0006, Q0007 and Q0017 waited from 2026-11-28. The rule is written in queue/README.md, the
+verdict's form in banking.py and docs/roles/BANKING.md: the script exits 0 when it ran and printed its decisive lines,
+whatever the verdict; non-zero only when it could not compute. The refusal says the rule, and its notice is written
+each round it holds and heard each time. Four tests; each rule, taken out, fails one.
+---
+ CHANGELOG.md                     | 23 ++++++++++++
+ PROGRESS_LOG.md                  |  9 +++++
+ docs/roles/BANKING.md            |  4 +-
+ docs/views/CONTEXT_RECOVERY.md   |  2 +-
+ docs/views/THE_SPINE.md          |  3 +-
+ queue/README.md                  |  9 +++++
+ scripts/queue/banking.py         | 13 +++++++
+ scripts/queue/intake.py          |  8 +++-
+ scripts/seats/listen.py          |  4 +-
+ tests/test_queue_banking_exit.py | 63 ++++++++++++++++++++++++++++++++
+ 10 files changed, 132 insertions(+), 6 deletions(-)
+ create mode 100644 tests/test_queue_banking_exit.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 56ccd6592..89b3d4b0c 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,28 @@
+ # Changelog
+ 
++## S306p A BANKING SEAT'S OWN SCRIPT EXITS 0 WHEN IT RAN, WHATEVER IT FINDS (the framework's thin path; P-885; main's M99) (2026-11-29)
++
++- **The rule the round held and no page gave:** the round reruns a banking seat's own script and requires exit 0. sm's
++  script for Q0006 exits 3 by design, to say RETURN, so its verdict was refused every round. Q0006, Q0007 and Q0017 have
++  waited since 2026-11-28.
++- **Written where the seats read it:**
++  - `queue/README.md`;
++  - the verdict's form in `scripts/queue/banking.py`;
++  - `docs/roles/BANKING.md`, with a dated note.
++
++  A verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict; non-zero only when it
++  could not compute. The verdict is said in the verdict file, not by the exit.
++- **The refusal says the rule:** "the seat's own run exited 3: ...", with the rule's text.
++- **Its notice repeats:** it is written to `NOTICES.jsonl` each round the refusal holds, marked `repeat`, and the
++  listener hears it each time. Other notices are written once, as before.
++- **The tests:** `tests/test_queue_banking_exit.py`, four:
++  - a RETURN whose script exits 0 is accepted;
++  - one that exits 3 is refused with the rule's text;
++  - the notice is written and heard each round;
++  - the rule stands in the three pages.
++
++  Each rule, taken out, fails one.
++
+ ## S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
+ 
+ - **Each planted first as a failing case** in `tests/test_queue_review91.py`, each red on main's code, then mended.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 15683ffd7..c3a97b668 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21180,3 +21180,12 @@
+ Each was first shown failing, then mended.
+ 
+ 0 of 19.
++
++## 2026-11-29 — A checking seat's result is no longer refused for how its script ends (S306p)
++
++**What happened.** A checking seat's script ended with a failure code to signal its verdict. The automatic rerun read
++any failure code as "could not run", so the verdict was refused every round, and three cards waited for a day. The
++rule is now written down: the script ends normally whenever it ran, and the verdict goes in the verdict file. A refusal
++for this says the rule, and the seat is told each round until the script is mended.
++
++0 of 19.
+diff --git a/docs/roles/BANKING.md b/docs/roles/BANKING.md
+index 29c79a3a4..64a48f9c7 100644
+--- a/docs/roles/BANKING.md
++++ b/docs/roles/BANKING.md
+@@ -15,7 +15,9 @@
+ One verdict file per card, on your own branch:
+ - **ACCEPT**, **RETURN** or **REFUSE**, with the reason in one paragraph. RETURN: the card might hold, but not as filed, or
+   cannot be decided as filed; say what would make it hold or decidable. REFUSE: it does not hold;
+-- your own code, sharing nothing with the producer's script, and its output;
++- your own code, sharing nothing with the producer's script, and its output. [ADDED 2026-11-29, main's M99] Your
++  script exits 0 when it ran and printed its decisive lines, whatever the verdict; non-zero only when it could not
++  compute. Say the verdict in the verdict file, never by the exit: the round refuses a run that exits non-zero;
+ - your expectation, committed before you run;
+ - the hash of the verdict, committed before either banking verdict on that card is opened.
+ 
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 4464429e5..4fda08b1f 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A BANKING SEAT'S OWN SCRIPT EXITS 0 WHEN IT RAN, WHATEVER IT FINDS (the framework's thin path; P-885; main's M99) (2026-11-29)”
+ - “S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
+ - “S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)”
+ - “S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
+ - “S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
+ - “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
+-- “S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index a12cd87c4..f131b54dc 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1587 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1588 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1968,6 +1968,7 @@
+ ## 2026-11-29
+ 
+ - — `test_lock_own_modules.py` 
++- — `test_queue_banking_exit.py` 
+ - — `test_queue_heavy_limit.py` 
+ - — `test_queue_land_settled.py` 
+ - — `test_queue_peer_m97.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 0f89ab55e..efc399400 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -68,6 +68,15 @@
+ entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+ branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+ 
++## A banking seat's own script exits 0 when it ran (main's M99)
++
++The round reruns each banking seat's own script, at its verdict's commit, as it reruns a card's. **A verdict's own
++script exits 0 when it ran and printed its decisive lines, whatever the verdict** (ACCEPT, RETURN or REFUSE); it exits
++non-zero only when it could not compute. The verdict is said in `VERDICT_<card>.json`, not by the exit. A run that exits
++non-zero is refused with this rule in its reason, and the round's notice of it is written again each round the refusal
++holds, so the seat's listener says it until the script is mended. sm's script for Q0006 exited 3 by design, to say
++RETURN, and was refused every round from 2026-11-28 for a rule no page gave.
++
+ ## A peer note's dependencies, its coverage, and the families it is held against (main's M97)
+ 
+ A peer note (`relays/claims/peer/PEER_<card id>.json`, its schema in `scripts/queue/peer_note.py`) may give two more
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index 524b822ff..f6afb6088 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -13,6 +13,9 @@
+                        and the labels of docs/seats/README.md section 12 for its evidence (main's M60). The three words
+                        name results, not rulings: ACCEPT, that the seat's own recomputation agrees with the card's
+                        decisive lines; REFUSE, that it does not; RETURN, that the card could not be decided as filed.
++                       [ADDED 2026-11-29, main's M99] The seat's own script exits 0 when it ran and printed its decisive
++                       lines, whatever the verdict; non-zero only when it could not compute. The verdict is said here,
++                       not by the script's exit: the round refuses a run that exits non-zero.
+ 
+ THE RUNNER'S CHECK of one verdict:
+   - the verdict hashes to its seal, and is the seat's (its code and the card's id and commit);
+@@ -73,6 +76,12 @@
+ DIR = "relays/claims/banking/"
+ SEATS_FILE = ROOT / "queue" / "BANKING_SEATS.json"
+ VERDICTS = ("ACCEPT", "RETURN", "REFUSE")
++# ADDED 2026-11-29 (main's M99): the rule the round's rerun of a seat's own script always held, now written. sm's script
++# for Q0006 exited 3 by design, to say RETURN, and was refused every round for a rule no page gave
++EXIT_RULE = ("a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, "
++             "RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, "
++             "not by the exit (queue/README.md)")
++EXITED = re.compile(r"the decisive script exited with (-?[0-9]+)")
+ FIELDS = ("card", "card_commit", "seat", "verdict", "reason", "script", "decisive", "labels")
+ # docs/seats/README.md section 12 (main's M60): a verdict names a result, not a ruling, and gives the labels of its evidence
+ LABELS = ("computed once", "reproduced", "recomputed independently", "recomputed on another family of model",
+@@ -213,6 +222,10 @@
+                    allow_static=allow_static)
+     out["rerun"] = res
+     if res["status"] != "REPRODUCED":
++        # CHANGED 2026-11-29 (main's M99): a run that exited non-zero is refused with the rule it broke, said
++        e = next((EXITED.search(r) for r in res["reasons"] if EXITED.search(r)), None)
++        if e:
++            return dict(out, reasons=["the seat's own run exited %s: %s" % (e.group(1), EXIT_RULE)])
+         return dict(out, reasons=["the seat's own run: %s" % ("; ".join(res["reasons"]) or res["status"])])
+     out["ok"] = True
+     return out
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 8ce8b4cfd..6a5fa6fec 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -788,10 +788,14 @@
+     for r in report:
+         c, b = NOTICE_CARD.match(r), NOTICE_BRANCH.match(r)
+         text = r[:2000]
+-        if not (c or b) or text in seen:
++        # ADDED 2026-11-29 (main's M99): a verdict refused for its script's exit is noticed each round it holds, not once,
++        # so that the seat hears the rule until it mends the script
++        repeat = BK.EXIT_RULE in text
++        if not (c or b) or (text in seen and not repeat):
+             continue
+         seen.add(text)
+-        new.append({"at": at, "card": c.group(1) if c else None, "branch": b.group(1) if b else None, "text": text})
++        new.append(dict({"at": at, "card": c.group(1) if c else None, "branch": b.group(1) if b else None, "text": text},
++                        **({"repeat": True} if repeat else {})))
+     return (old_text or "") + "".join(json.dumps(e, sort_keys=True, ensure_ascii=False) + "\n" for e in new)
+ 
+ 
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index 1ea4d57fc..b6845a0d0 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -298,7 +298,9 @@
+     for e in notices:
+         if (e.get("card") in mine) or (e.get("branch") in branches):
+             import hashlib
+-            out["notice:%s" % hashlib.sha256(str(e.get("text")).encode("utf-8")).hexdigest()[:16]] = \
++            # CHANGED 2026-11-29 (main's M99): a repeating notice is heard each round it is written, its round in the key
++            key = ("%s %s" % (e.get("at"), e.get("text"))) if e.get("repeat") else str(e.get("text"))
++            out["notice:%s" % hashlib.sha256(key.encode("utf-8")).hexdigest()[:16]] = \
+                 "notice of the round of %s: %s" % (e.get("at"), e.get("text"))
+     return out
+ 
+diff --git a/tests/test_queue_banking_exit.py b/tests/test_queue_banking_exit.py
+new file mode 100644
+index 000000000..f0554383f
+--- /dev/null
++++ b/tests/test_queue_banking_exit.py
+@@ -0,0 +1,63 @@
++"""2026-11-29 (main's M99; the framework's thin path; register row P-885): a banking seat's own script exits 0 when it ran.
++
++The round reruns a banking seat's own script and requires exit 0, but no rule said so. sm's script for Q0006 exits 3 by
++design, to encode its RETURN, so its verdict was refused every round, and three cards waited from 2026-11-28. The rule is
++now written (queue/README.md, the verdict's form in banking.py, docs/roles/BANKING.md): a verdict's own script exits 0
++when it ran and printed its decisive lines, whatever the verdict; non-zero only when it could not compute. The refusal
++says the rule, and its notice is written each round it holds, not once."""
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++BT = _load("banking_tests_for_m99", "tests/test_queue_banking.py")
++IN, BK = BT.IN, BT.IN.BK
++LS = _load("listen_for_m99", "scripts/seats/listen.py")
++EXITS_3 = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\n"
++           "n = len([k for k in range(12)])\nprint('DECISIVE: good =', n)\nraise SystemExit(3)      # 'RETURN', by design\n")
++
++
++def test_a_return_verdict_whose_script_exits_0_is_accepted(tmp_path):
++    rec, att, report = BT._bank(tmp_path, {"V1": "RETURN", "V2": "ACCEPT"})
++    assert att["banking"]["V1"]["ok"] is True and att["banking"]["V1"]["verdict"] == "RETURN", report
++    assert rec["status"] == "SPLIT", report
++
++
++def test_a_return_verdict_whose_script_exits_3_is_refused_with_the_rule(tmp_path):
++    rec, att, report = BT._bank(tmp_path, {"V1": "RETURN", "V2": "ACCEPT"}, scripts={"V1": EXITS_3})
++    g = att["banking"]["V1"]
++    assert g["ok"] is False and rec["status"] == "AT_BANKING", report
++    why = "; ".join(g["reasons"])
++    assert "exited 3" in why and BK.EXIT_RULE in why, why
++    assert any(BK.EXIT_RULE in r for r in report), report
++
++
++def test_the_rules_notice_is_written_each_round_it_holds_and_heard_each_time():
++    line = "Q0006 at banking: V1: the seat's own run exited 3: %s" % BK.EXIT_RULE
++    once = IN.notices_after("", [line], "2026-11-29T10:00:00Z")
++    twice = IN.notices_after(once, [line], "2026-11-29T13:00:00Z")
++    rows = [json.loads(l) for l in twice.splitlines()]
++    assert [r["at"] for r in rows] == ["2026-11-29T10:00:00Z", "2026-11-29T13:00:00Z"] and all(r["repeat"] for r in rows)
++    other = "Q0007 PEERED (reproduced, re-derived)"                # any other line is still written once
++    assert IN.notices_after(IN.notices_after("", [other], "a"), [other], "b").count(other) == 1
++    cards = {"Q0006": {"seat_code": "fam2-v1-high-01", "history": [{"status": "AT_BANKING", "note": "x"}]}}
++    banking = {"V1": {"code": "fam1-v1-unset-04", "branch": "sm/banking"}}
++    heard = LS.notices_for(rows, cards, "fam1-v1-unset-04", banking, set())
++    assert len(heard) == 2 and all("exits 0 when it ran" in t for t in heard.values()), heard
++
++
++def test_the_rule_is_written_where_the_seats_read_it():
++    for rel in ("queue/README.md", "scripts/queue/banking.py", "docs/roles/BANKING.md"):
++        text = (ROOT / rel).read_text(encoding="utf-8")
++        assert "exits 0 when it ran and printed its decisive lines" in text, rel
+-- 
+2.43.0
+

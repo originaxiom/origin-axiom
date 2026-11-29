@@ -1,7 +1,7 @@
-From 571845e88542c70072c83cb8297743181077f71f Mon Sep 17 00:00:00 2001
+From 667864179ef7ebb930fc074824f38c008730239b Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 16:17:18 +0000
-Subject: [PATCH 3/3] S306p the rest of Review 91's findings in the queue's
+Subject: [PATCH 3/4] S306p the rest of Review 91's findings in the queue's
  code mended (the framework's thin path; P-885; main's M98; R91-1)
 
 Each planted first as a failing case in tests/test_queue_review91.py, red on main's code, then mended. Reader A: a card
@@ -31,7 +31,7 @@ Each rule, taken out, fails a test.
  15 files changed, 330 insertions(+), 24 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index a8931ceb3..4b54f520f 100644
+index 45c6cd107..56ccd6592 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,30 @@
@@ -66,10 +66,10 @@ index a8931ceb3..4b54f520f 100644
  
  - **The as-card's dependencies:** the run written for the rerun from a note said "depends on the standard library"
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 7b92099ae..37e2b25f5 100644
+index 4e0694c10..15683ffd7 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -21163,3 +21163,15 @@
+@@ -21168,3 +21168,15 @@
  script used only the standard library when the note says otherwise.
  
  0 of 19.
@@ -102,7 +102,7 @@ index 5ff43a410..380c59e3f 100644
  counter stays as the due notice.
  
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 688fce435..26e74a1c1 100644
+index 7f2281ee2..4464429e5 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -112,12 +112,12 @@ index 688fce435..26e74a1c1 100644
 +- “S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
  - “S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)”
  - “S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)”
- - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
+ - “S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)”
 @@ -60,7 +61,6 @@
+ - “S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
  - “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
  - “S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)”
- - “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
--- “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
+-- “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
  
  ## The latest campaign line
  

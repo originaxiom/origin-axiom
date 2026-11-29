@@ -1,7 +1,7 @@
-From 392797429cfb92ef5bc8727b603f408983082b83 Mon Sep 17 00:00:00 2001
+From 8dadecf5e4ba6a400fc9d15df1b902b9710304e9 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 16:41:47 +0000
-Subject: [PATCH 1/3] S306p a lock's own module is its own: B1965 and B1968
+Subject: [PATCH 1/4] S306p a lock's own module is its own: B1965 and B1968
  pass in the full suite (lock-own-modules; P-885; main's M96)
 
 Traced in a full run on a fresh clone. B1968's lock imported reach bare inside its test, and B2003's lock, collected
@@ -40,7 +40,7 @@ B1462). Each rule, taken out, fails a test.
  create mode 100644 tests/test_lock_own_modules.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 0ac9d5c9b..a266ecee0 100644
+index c38573152..2eeec5769 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,26 @@
@@ -67,16 +67,16 @@ index 0ac9d5c9b..a266ecee0 100644
 +  - B1422 reloaded a bare `verdict`, swapping B291's file into B1027's module; it now loads B291's by its path.
 +- **The tests:** `tests/test_lock_own_modules.py`. Each rule of the checker and of the guard, taken out, fails one.
 +
- ## S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)
+ ## S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)
  
- - **`queue/SETTLEMENTS.json`:** Q0096 (agy-exp's pro-3 tower card) RETURNED: one banking seat rebuilt every value, the
+ - **`queue/SETTLEMENTS.json`:** Q0105 (agy-exp's m003 spinor-Hejhal control) RETURNED: one banking seat rebuilt every
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 37419ec12..b1d172d0d 100644
+index 835f3edc9..64b4417eb 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -21145,3 +21145,12 @@
- A card of agy-exp's split at banking: one seat rebuilt everything, the other could not reach its largest groups. Main
- returned it, asking for certificates that would let either seat check those ranks.
+@@ -21150,3 +21150,12 @@
+ A second card of agy-exp's split the same way: one seat rebuilt its numbers, the other could check them only from data
+ the instrument alone produces. Main returned it, asking for the instrument's matrices frozen as data.
  
 +## 2026-11-29 — Two checks that failed only in the full run are mended at their cause (S306p)
 +
@@ -180,7 +180,7 @@ index 68ba8fedf..5ff43a410 100644
  
  **The rule.** At its third carry an action item is resolved (`[x]`), declined with its reason on its line, or waived
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 66452dba7..30c9151df 100644
+index ffb85972b..ca96772b0 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -188,14 +188,14 @@ index 66452dba7..30c9151df 100644
  ## The last landings (CHANGELOG)
  
 +- “S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)”
+ - “S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)”
  - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
  - “S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
- - “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
 @@ -60,7 +61,6 @@
+ - “S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)”
  - “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
  - “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
- - “S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)”
--- “S306p A SPLIT SETTLED VERIFIED IS LANDED, WITH ITS SETTLEMENT AS ITS BANKING RECORD (the framework's thin path; P-885; main's M94) (2026-11-29)”
+-- “S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)”
  
  ## The latest campaign line
  

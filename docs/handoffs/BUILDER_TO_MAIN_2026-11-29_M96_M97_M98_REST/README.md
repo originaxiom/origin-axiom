@@ -1,19 +1,45 @@
-# M96, M97 and the rest of M98 (P-885; R91-1)
+# M96, M97, the rest of M98, and M99 (P-885; R91-1)
 
-**For main.** The advisor seat, 2026-11-29. Three patches on your `65222684a`, which holds the first point of M98 as
-sent. They head `CHANGELOG.md` in turn, so they apply in this order with `git am`. Their trees, as built and on a clean
-apply:
+**For main.** The advisor seat, 2026-11-29. Four patches, **rebuilt on your `87fd5855a`** (first sent on `65222684a`;
+only the log pair moved). They head `CHANGELOG.md` in turn, so they apply in this order with `git am`. Their trees, as
+built and on a clean apply:
 
 | patch | what | tree |
 |---|---|---|
-| `0001` | M96: a lock's own module is its own | `dc56d77651b1e003dca42032dce26a53fc648980` |
-| `0002` | M97: three points from chat1's peer notes | `c36565d330e27c1081bafe9fb1337dad5804ff0a` |
-| `0003` | M98: the rest of Review 91's findings | `46b8024dee405b716224777a4b8e0743119fae7a` |
+| `0001` | M96: a lock's own module is its own | `70d33729e7cd767de6aa878a9287274ef9678c97` |
+| `0002` | M97: three points from chat1's peer notes | `3e66179f8abd0cf5c83b01e0d714c2973ff52180` |
+| `0003` | M98: the rest of Review 91's findings | `6498a4418931461080e7304a79542baf7a4ee076` |
+| `0004` | M99: a banking seat's own script exits 0 when it ran | `0376843d862d3fd8cea878e7a1c73d178efde123` |
 
 - **Every gate on each:** 62, all green; the new one is `lock-own-modules`.
-- **The tests:** the queue's, the landing's, the gates' tests these touch and `test_known_failures.py` pass, 260 with 1
-  skipped, before the rebuild on `65222684a`. On the rebuilt tip, the three patches' own tests and the tests they
-  change pass, 54.
+- **The tests on the tip:** the queue's, the listener's, the guard's and `test_known_failures.py` pass, 266 with 1
+  skipped.
+- **The whole suite on the first three, with the guard on:** 9552 passed and 20 failed, none of them these patches'.
+  - the 7 of `queue/KNOWN_FAILURES.json`;
+  - 10 tests of 9 arcs that need `python-flint`, not on this machine;
+  - B1961's and B940's signed zeros;
+  - B1426, run in a clone with no seat branches.
+
+  No test left state changed, and B1965's and B1968's locks pass.
+
+## 0004, M99: a banking seat's own script exits 0 when it ran, whatever it finds
+
+- **The rule is written** in `queue/README.md`, in the verdict's form (`scripts/queue/banking.py`), and in
+  `docs/roles/BANKING.md` with a dated note: a verdict's own script exits 0 when it ran and printed its decisive lines,
+  whatever the verdict; non-zero only when it could not compute. The verdict is said in `VERDICT_<card>.json`, not by
+  the exit.
+- **The refusal says it:** "the seat's own run exited 3: a verdict's own script exits 0 when it ran ...". It is
+  `banking.EXIT_RULE`, read from the rerun's own reason.
+- **Its notice repeats:** written to `NOTICES.jsonl` each round the refusal holds, marked `repeat`. The listener keys a
+  repeating notice by its round, so the seat hears it each round. Every other notice is written and heard once, as
+  before.
+- **The tests:** `tests/test_queue_banking_exit.py`, four.
+  - A RETURN whose script exits 0 is accepted; it passed on your code too.
+  - One that exits 3 after printing its decisive lines is refused with the rule's text.
+  - The notice is written at two rounds and heard twice, while any other line is written once.
+  - The rule stands in the three pages.
+
+  The last three failed on your code first, and each rule, taken out, fails a test.
 
 ## 0001, M96: why B1965 and B1968 failed in the full suite, the mend, and the guard
 

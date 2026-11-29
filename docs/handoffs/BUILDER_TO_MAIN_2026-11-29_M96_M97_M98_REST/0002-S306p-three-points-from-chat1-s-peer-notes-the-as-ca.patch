@@ -1,7 +1,7 @@
-From ec7d14e21b0c57de9170e1cf29de7a7f78fa1729 Mon Sep 17 00:00:00 2001
+From 45eb8791efb5cbe59cab90e413c287be364a28d8 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 16:45:32 +0000
-Subject: [PATCH 2/3] S306p three points from chat1's peer notes: the as-card's
+Subject: [PATCH 2/4] S306p three points from chat1's peer notes: the as-card's
  dependencies, another family seen through, a note's coverage (the framework's
  thin path; P-885; main's M97)
 
@@ -24,7 +24,7 @@ line and the check file give the coverage. Seven tests; each of fourteen rules, 
  create mode 100644 tests/test_queue_peer_m97.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index a266ecee0..a8931ceb3 100644
+index 2eeec5769..45c6cd107 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,22 @@
@@ -51,10 +51,10 @@ index a266ecee0..a8931ceb3 100644
  
  - **The cause, traced in a full run on a fresh clone, by a probe that recorded who put each folder on `sys.path`:**
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index b1d172d0d..7b92099ae 100644
+index 64b4417eb..4e0694c10 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -21154,3 +21154,12 @@
+@@ -21159,3 +21159,12 @@
  settings changed.
  
  0 of 19.
@@ -68,7 +68,7 @@ index b1d172d0d..7b92099ae 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 30c9151df..688fce435 100644
+index ca96772b0..7f2281ee2 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -77,13 +77,13 @@ index 30c9151df..688fce435 100644
  
 +- “S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)”
  - “S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)”
+ - “S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)”
  - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
- - “S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
 @@ -60,7 +61,6 @@
+ - “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
  - “S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)”
  - “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
- - “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
--- “S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)”
+-- “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
  
  ## The latest campaign line
  
