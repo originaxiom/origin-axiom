@@ -1,0 +1,20 @@
+{
+ "id": "Q0070",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "card_path": "relays/claims/CLAIM_2026-11-28_ul3_six_e8_census_survivors_fox_divisibility_f2_fiber_and_amphicheirality.md",
+ "title": "Exact Fox-determinant 5-divisibility, punctured-torus F_2 fiber uniqueness, and finite-field PSL(2,F_p) amphicheirality classification across all six H_1 = Z, 2T = 2 E_8 survivors (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-29T02:06:42Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ]
+}

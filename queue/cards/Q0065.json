@@ -1,0 +1,20 @@
+{
+ "id": "Q0065",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "card_path": "relays/claims/CLAIM_2026-11-25_whole_instrument_m12_covariance_and_cube_churn.md",
+ "title": "M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-29T02:06:42Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ]
+}

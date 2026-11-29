@@ -1,0 +1,143 @@
+{
+ "terms": {
+  "codes": [
+   "A08",
+   "B1667",
+   "B1822",
+   "B1971",
+   "B1972",
+   "P-531",
+   "P-571",
+   "S01"
+  ],
+  "words": [
+   "bi-large",
+   "curved",
+   "gramian",
+   "hyperbolic",
+   "index",
+   "kahler"
+  ],
+  "words_left_out": [
+   "l-invariant",
+   "ledger",
+   "liouville",
+   "remediation",
+   "sadov",
+   "spin-",
+   "split-susy",
+   "unbundled"
+  ]
+ },
+ "producer_sweep": "topic_sweep.py \"B1822|B1971|B1972|P-531|P-571\" on origin/main: B1822 left flat H = I chosen and B1972 sec. 1-2 requested the unbundled Split-SUSY ledger; refiled in P-885 form per M52",
+ "topic": {
+  "regex": "A08|B1667|B1822|B1971|B1972|P\\-531|P\\-571|S01|bi\\-large|curved|gramian|hyperbolic|index|kahler",
+  "verdict": "VERDICT topic-sweep /A08|B1667|B1822|B1971|B1972|P\\-531|P\\-571|S01|bi\\-large|curved|gramian|hyperbolic|index|kahler/ (aliases: the cusp's unit): 263 of 1760 arcs on main match (NEGATIVE 42, OPEN 16, PROVED 204, RETRACTED 1); 165 register rows match (DECLINED 1, DONE 92, LEAD 2, QUEUED 70)",
+  "matches": [
+   "B1641",
+   "B1667",
+   "B1724",
+   "B1822",
+   "B1823",
+   "B1825",
+   "B1868",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1952",
+   "B1959",
+   "B1965",
+   "B1967",
+   "B1971",
+   "B1972",
+   "B1982",
+   "B891",
+   "B893",
+   "B900",
+   "B909",
+   "B917",
+   "B92",
+   "B922",
+   "B925",
+   "B929",
+   "B933",
+   "B935",
+   "B937",
+   "B940",
+   "B942",
+   "B943",
+   "B951",
+   "B955",
+   "B958",
+   "B961",
+   "B980",
+   "B981",
+   "B983",
+   "B993",
+   "P-316",
+   "P-720",
+   "P-776",
+   "P-802",
+   "P-810",
+   "P-823",
+   "P-825",
+   "P-826",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-849",
+   "P-852",
+   "P-854",
+   "P-860",
+   "P-865",
+   "P-866",
+   "P-868",
+   "P-872",
+   "P-874",
+   "P-879",
+   "P-881",
+   "P-882",
+   "P-883"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "B997-S OWED CHECK DISCHARGED: THE CONDUCTOR IDENTIFICATION IS RIGHT, AND CONDUCTOR NAMES TWO THINGS. B997 proved the golden is the UNIQUE metallic grammar whose own-conductor shadow group is a McKay g",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 10.8,
+  "output_sha256": "ee7878142c075893",
+  "decisive": {
+   "lines": 3,
+   "sha256": "0a2c4ce68abc49df"
+  },
+  "control_exit": 1
+ }
+}

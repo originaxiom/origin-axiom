@@ -1,0 +1,104 @@
+{
+ "terms": {
+  "codes": [
+   "A01",
+   "A03",
+   "B1989",
+   "B2011",
+   "B2012",
+   "P-882"
+  ],
+  "words": [
+   "adelic",
+   "all-k",
+   "base-",
+   "chebyshev",
+   "frustration",
+   "halving"
+  ],
+  "words_left_out": [
+   "hasse",
+   "mordell-markoff",
+   "proof",
+   "single-orbit",
+   "transitivity",
+   "universal"
+  ]
+ },
+ "producer_sweep": "topic_sweep.py \"B2011|B2012|B1989|Hasse|Wohlfahrt\" on origin/main: closes B2011's all-k sketch and B2012's Open #1-#3, refiled in-place here on the P-885 thin path per seat note M52",
+ "topic": {
+  "regex": "A01|A03|B1989|B2011|B2012|P\\-882|adelic|all\\-k|base\\-|chebyshev|frustration|halving",
+  "verdict": "VERDICT topic-sweep /A01|A03|B1989|B2011|B2012|P\\-882|adelic|all\\-k|base\\-|chebyshev|frustration|halving/: 51 of 1760 arcs on main match (NEGATIVE 8, OPEN 9, PROVED 33, RETRACTED 1); 13 register rows match (DONE 5, QUEUED 8)",
+  "matches": [
+   "B1726",
+   "B1753",
+   "B1755",
+   "B1832",
+   "B1833",
+   "B1841",
+   "B1844",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1945",
+   "B1982",
+   "B1989",
+   "B1999",
+   "B2007",
+   "B2009",
+   "B2010",
+   "B2011",
+   "B2012",
+   "B2013",
+   "B2014",
+   "B2015",
+   "B2016",
+   "B2017",
+   "B205",
+   "B686",
+   "B687",
+   "B700",
+   "B713",
+   "B724",
+   "B752",
+   "B780",
+   "B942",
+   "B944",
+   "B957",
+   "B985",
+   "B997",
+   "P-294",
+   "P-453",
+   "P-629",
+   "P-630",
+   "P-659",
+   "P-669",
+   "P-707",
+   "P-714",
+   "P-720",
+   "P-747",
+   "P-755",
+   "P-776",
+   "P-845",
+   "P-860",
+   "P-882",
+   "P-884",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "The W0 construction ATTEMPT (owner: 'can we specialize ourselves and do the missing archimedean W'; WF W0-construct, 7 agents). SEAL = PARTIAL: no W0 constructed, but all three routes CONVERGE on ONE ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "firewall": []
+}

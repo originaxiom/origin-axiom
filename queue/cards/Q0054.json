@@ -5,7 +5,7 @@
  "commit": "4342a52e921aae846005537db287de77e6f98702",
  "card_path": "relays/claims/CLAIM_2026-11-28_a2_twelve_chords_veff_torsor.md",
  "title": "Exact |a|-fiber C_4 Galois partition of SM-C24's 12 order-30 chords, complete 12-tier 1-loop Coleman-Weinberg degeneracy lifting and orbifold-to-cusp inversion, and 3+7+2 dynamical phase bifurcation of V_{FILQ,3} + 70 V_CW^{(1,j)} (0 of 19)",
- "status": "REPRODUCED",
+ "status": "OFFERED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -21,6 +21,12 @@
    "status": "REPRODUCED",
    "by": "runner",
    "note": "the rerun at the sealed commit: 4 decisive lines, hash 61b33ed8ff067b9d; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-11-29T02:06:42Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
   }
  ]
 }

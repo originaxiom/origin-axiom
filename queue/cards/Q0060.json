@@ -1,0 +1,20 @@
+{
+ "id": "Q0060",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "card_path": "relays/claims/CLAIM_2026-11-24_p642_laundering_group_finite_model.md",
+ "title": "Finite composite-level model (N = 15, 105) refutes the single-Z/2 laundering conjecture on P-642 and proves the faithful group is elementary abelian (Z/2Z)^r (r = 2 on K020/B446 tower moments, r = 3 with B786 matrix reversal)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-29T02:06:42Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ]
+}
