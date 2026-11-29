@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M92
 state: working, on /loop (M79 point 4)
-on: M92 started: Review 90's three items in the readers' words (the looser patterns: ASCII digits, '..' anywhere in a branch, \r in a title; three stale docstrings; the rules no test guards), each planted and mended. All sent through the remaining findings is landed
+on: M92 SENT, one patch on your b38f81390 (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M92_THE_READERS_WORDS, tree ebd073bf as built on a clean checkout): reader A's three looser patterns and three stale docstrings, each planted red first and mended; the settlements' other cases; the rules no test guarded, each now held (checked by mutation). 60 gates green; 238 tests pass; the queue's 77 cards hold
 needs: nothing to go on
-next push: the M92 patch on your head
+next push: what you ask on the patch; the rounds watched
 
 # cld-advisor — status
 

@@ -1,0 +1,406 @@
+From 9a836bbf10af96f28e034e037769e8aad95a2f99 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 07:41:22 +0000
+Subject: [PATCH] S306p Review 90's three items in its readers' words (the
+ framework's thin path; P-885; main's M92; R90-1): the schema's ids, codes and
+ times in ASCII digits, '..' anywhere refused in a branch, a carriage return
+ in a title; three docstrings made true; a settlement's card that is not an id
+ refused and one the queue does not hold said; and the rules no test guarded
+ held (heavy_file; the 72-hour peer rule and NOT_BANKED; a banking seat's
+ notices and the own and banked asks for RETURNED; main's fourth move; the
+ byte-for-byte refusal), each failing when its rule is taken out
+
+---
+ CHANGELOG.md                       |  20 ++++
+ PROGRESS_LOG.md                    |   9 ++
+ docs/views/CONTEXT_RECOVERY.md     |   2 +-
+ docs/views/THE_SPINE.md            |   3 +-
+ scripts/checks/relay_debt.py       |   3 +
+ scripts/queue/intake.py            |  12 +-
+ scripts/queue/queue_schema.py      |  23 ++--
+ tests/test_queue_review90_words.py | 178 +++++++++++++++++++++++++++++
+ 8 files changed, 238 insertions(+), 12 deletions(-)
+ create mode 100644 tests/test_queue_review90_words.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a07f20b4c..fcb9daf84 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,25 @@
+ # Changelog
+ 
++## S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)
++
++- **The looser patterns,** each planted first as a failing case in `tests/test_queue_review90_words.py`:
++  - `queue_schema.py`'s `ID`, `SEAT_CODE` and `AT` take ASCII digits only;
++  - a branch with `..` anywhere is refused;
++  - a title with a carriage return is refused.
++- **The stale docstrings, made true:**
++  - the schema's names every move the runner alone makes;
++  - relay-debt's says that who marked a row is not checked by the gate;
++  - the intake's tells the offer by the rule, the re-offer and the last offer's clock.
++- **The settlements' other cases:** a card that is not an id is refused, not a crash; a settlement for a card the queue
++  does not hold is said.
++- **The rules no test guarded, now held, each failing when its rule is taken out:**
++  - `heavy_file`;
++  - the 72-hour peer rule and the NOT_BANKED path;
++  - a banking seat's notices, and the `own:` and `banked:` asks for RETURNED;
++  - a settlement twice reaching the round;
++  - a landing refused after main's fourth move;
++  - the byte-for-byte refusal.
++
+ ## S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
+ 
+ - Each planted first as a failing case in `tests/test_queue_review90_rest.py`, each red on main's code, then mended:
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index d6ccc5a3a..8e310cdac 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21063,3 +21063,12 @@
+ locate are asked of main.
+ 
+ 0 of 19.
++
++## 2026-11-29 — The last of the ninetieth review's findings mended (S306p)
++
++**What happened.** Main sent the readers' own words for the three items the summary had named too briefly: patterns that
++let through characters they should not, three descriptions in the code that no longer matched what it does, and rules no
++test held. Each pattern was shown failing and mended, each description made true, and each rule given a test that fails
++when the rule is taken out.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 2bc06afd5..a728342b7 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)”
+ - “S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)”
+ - “S306p M88 TO M90 LANDED; MAIN'S Q0052 AND Q0072 WITHDRAWN AND REPLACED (R90-1 IN PART, R90-2; P-882, P-885) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)”
+ - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+-- “S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 1f0e48fbf..9b66a4663 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1580 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1581 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1969,5 +1969,6 @@
+ 
+ - — `test_queue_review90.py` 
+ - — `test_queue_review90_rest.py` 
++- — `test_queue_review90_words.py` 
+ - — `test_queue_settlements.py` 
+ - — `test_queue_withdraw.py` 
+diff --git a/scripts/checks/relay_debt.py b/scripts/checks/relay_debt.py
+index ac9635794..19c05d626 100644
+--- a/scripts/checks/relay_debt.py
++++ b/scripts/checks/relay_debt.py
+@@ -51,6 +51,9 @@
+ A seat may seed its own relays as OPEN. **A seat may not mark its own relay BANKED** —
+ that is marking your own homework. BANKED is the receiving seat's judgement and its row
+ must name the arc that carries the finding, so the claim is checkable by grep.
++[CHANGED 2026-11-29 (Review 90, reader A): who marked a row is not checked by this gate, since a
++row records no marker; the rule stands as practice, and what the gate checks is that a BANKED row
++names an arc. The paragraph as it stood read as if the gate held the rule.]
+ """
+ from __future__ import annotations
+ 
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 9725d5755..5fd92bdd1 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -25,8 +25,10 @@
+      reported and the card stays OFFERED. The offer is main's, in queue/OFFERS.json on main (main's M79): a REPRODUCED
+      card whose offer holds moves to OFFERED, by the runner, its note naming the peer's code and branch; an offer to the
+      card's own seat or its own family is refused and reported; a card with no offer stays REPRODUCED, and the report
+-     says so. Only the offered peer's note is taken; another seat's is refused;
+-  7. the end of the peer stage (T9): after the peer's note, or 72 hours after the offer with no note that holds, a card
++     says so. Only the offered peer's note is taken; another seat's is refused. [CHANGED 2026-11-29 (Review 90; M87 A,
++     M91): a REPRODUCED card the file does not offer, the round offers it itself by the offers tool's rule; and a card the
++     file offers to another peer, whose peer has sighted no note, is offered again (a re-offer), its time starting again];
++  7. the end of the peer stage (T9): after the peer's note, or 72 hours after the last offer with no note that holds, a card
+      that decides something goes to AT_BANKING, and a card that decides nothing ends at NOT_BANKED;
+   8. banking (T9): the cards AT_BANKING, in queue order (M64 item 13), are checked against the two banking seats'
+      sealed verdicts (scripts/queue/banking.py); two verdicts that hold decide the card, as banking.outcome has it.
+@@ -160,6 +162,9 @@
+             bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
+             continue
+         problems = []
++        if not isinstance(s["card"], str) or not QS.ID.fullmatch(s["card"]):       # Review 90: a list crashed the check
++            bad.append("settlement %d: its card %r is not a card's id" % (i, s["card"]))
++            continue
+         if s["outcome"] not in [m for m in QS.MOVES["SPLIT"] if m != "WITHDRAWN"]:
+             problems.append("its outcome %r is not one a split may take" % (s["outcome"],))
+         if s["by"] not in ("main", "author", "auditor"):
+@@ -702,6 +707,9 @@
+     # main's M87 B: a split is settled by main's file on main, the round making the move
+     settled, bad = read_settlements(settlements_file or SETTLEMENTS)
+     report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]
++    # ADDED 2026-11-29 (Review 90): a settlement for a card the queue does not hold is said, not passed over
++    report += ["%s: it settles %s, and the queue holds no card %s" % (SETTLEMENTS_REL, c, c) for c in sorted(settled)
++               if c not in cards]
+     for cid in queue_order(cards):
+         rec = cards[cid]
+         if rec["status"] != "SPLIT":
+diff --git a/scripts/queue/queue_schema.py b/scripts/queue/queue_schema.py
+index e38767485..19cd4ecd2 100644
+--- a/scripts/queue/queue_schema.py
++++ b/scripts/queue/queue_schema.py
+@@ -16,8 +16,10 @@
+     refiles     the ids of earlier cards this one refiles (a refiled card keeps its history)
+     history     the moves, oldest first, each {at, status, by, note}; append-only
+ 
+-THE MOVES. A card moves only along MOVES. The intake's moves (to FILED, REPRODUCED, RETURNED AT INTAKE) are made by
+-the runner alone. A card that is returned is not moved back: the seat refiles it, as a new card that names the old one
++THE MOVES. A card moves only along MOVES. [CHANGED 2026-11-29 (Review 90, reader A): the moves the runner alone makes
++are RUNNER_ONLY's: FILED, REPRODUCED, RETURNED_AT_INTAKE, NOT_BANKED, OFFERED, PEERED and AT_BANKING; the banking outcomes
++are the runner's too, from the sealed verdicts; a split is settled by main or, on main's own card, by the author or the
++auditor; WITHDRAWN is the card's own seat's. The sentence as it stood named the first three alone.] A card that is returned is not moved back: the seat refiles it, as a new card that names the old one
+ in `refiles`. A refile is a new id so that the old card's history is never rewritten.
+ 
+ THE SEAT CODE (draft § 8). `fam<n>-v<n>[.<n>]-<effort>-<nn>`: a family's number, a version, the effort the author
+@@ -71,10 +73,12 @@
+           "history")
+ ENTRY_FIELDS = ("at", "status", "by", "note")
+ 
+-ID = re.compile(r"Q\d{4,}")
+-SEAT_CODE = re.compile(r"fam\d{1,2}-v\d{1,2}(?:\.\d{1,2})?-(?:low|medium|high|xhigh|max|unset)-\d{2,3}")
++# CHANGED 2026-11-29 (Review 90, reader A; main's M92): ASCII digits only. In a str pattern \d matches any Unicode digit,
++# so an id of Arabic-Indic digits passed ID, SEAT_CODE and AT. The patterns as they stood used \d.
++ID = re.compile(r"Q[0-9]{4,}")
++SEAT_CODE = re.compile(r"fam[0-9]{1,2}-v[0-9]{1,2}(?:\.[0-9]{1,2})?-(?:low|medium|high|xhigh|max|unset)-[0-9]{2,3}")
+ BY_OTHER = ("runner", "main", "author", "auditor")
+-AT = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ")
++AT = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z")
+ 
+ 
+ def at_ok(value):
+@@ -89,9 +93,10 @@
+ 
+ 
+ def branch_ok(value):
+-    """a branch's name as discovery records it: no '..' part, no leading '-' or '/', no empty part (A23)"""
++    """a branch's name as discovery records it: no '..' anywhere (as git refuses it), no leading '-' or '/', no empty
++    part (A23). CHANGED 2026-11-29 (Review 90, reader A): '..' was refused only as a whole part, and `a..b` passed"""
+     return isinstance(value, str) and bool(BRANCH.fullmatch(value)) and not value.startswith(("-", "/")) \
+-        and all(part not in ("", ".", "..") for part in value.split("/"))
++        and ".." not in value and all(part not in ("", ".") for part in value.split("/"))
+ COMMIT = re.compile(r"[0-9a-f]{40}")
+ BRANCH = re.compile(r"[A-Za-z0-9._/-]+")
+ CARD_PATH = re.compile(r"relays/claims/CLAIM_[A-Za-z0-9._-]+\.md")
+@@ -134,7 +139,9 @@
+         bad.append("commit %r is not a full 40-hex commit" % (card["commit"],))
+     if not isinstance(card["card_path"], str) or not CARD_PATH.fullmatch(card["card_path"]):
+         bad.append("card_path %r is not a claim card under relays/claims/" % (card["card_path"],))
+-    if not isinstance(card["title"], str) or not card["title"].strip() or "\n" in card["title"] or len(card["title"]) > 240:
++    # CHANGED 2026-11-29 (Review 90, reader A): a carriage return breaks the line too; the test refused "\n" alone
++    if not isinstance(card["title"], str) or not card["title"].strip() or re.search(r"[\r\n]", card["title"]) \
++            or len(card["title"]) > 240:
+         bad.append("title is not one line of 1 to 240 characters")
+     if card["status"] not in STATUSES:
+         bad.append("status %r is not one of the queue's statuses" % (card["status"],))
+diff --git a/tests/test_queue_review90_words.py b/tests/test_queue_review90_words.py
+new file mode 100644
+index 000000000..bad628109
+--- /dev/null
++++ b/tests/test_queue_review90_words.py
+@@ -0,0 +1,178 @@
++"""2026-11-29 (the framework's thin path; register row P-885; main's M92; R90-1): Review 90's three items in its readers'
++own words. The looser patterns and the stale docstrings are planted first as failing cases; the rules no test guarded are
++held here, each test failing when its rule is taken out."""
++import copy
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++T = _load("intake_tests_for_r90_words", "tests/test_queue_intake.py")
++IN = T.IN
++QS = IN.QS
++ARABIC = "٠٠٠١"          # 0001 in Arabic-Indic digits
++
++
++# ---- reader A's three looser patterns
++def test_the_schema_s_numbers_are_ascii_digits_r90():
++    assert QS.ID.fullmatch("Q0001") and not QS.ID.fullmatch("Q" + ARABIC)
++    assert QS.SEAT_CODE.fullmatch("fam1-v1-unset-01") and not QS.SEAT_CODE.fullmatch("fam١-v1-unset-01")
++    assert QS.at_ok("2026-11-29T05:00:00Z") and not QS.at_ok("٢٠٢٦-11-29T05:00:00Z")
++
++
++def test_a_branch_with_dot_dot_anywhere_is_refused_r90():
++    assert QS.branch_ok("seat/a.b") and not QS.branch_ok("seat/a..b") and not QS.branch_ok("a../b")
++
++
++def test_a_title_with_a_carriage_return_is_refused_r90():
++    S = _load("schema_tests_for_r90_words", "tests/test_queue_schema.py")
++    card = copy.deepcopy(S.TWIN)
++    assert QS.card_problems(card, "Q0007", None) == []
++    card["title"] = "one line\rand another"
++    assert any("title is not one line" in p for p in QS.card_problems(card, "Q0007", None))
++
++
++# ---- reader A's three stale docstrings
++def test_the_schema_s_docstring_names_every_move_that_is_the_runner_s_alone_r90():
++    doc = QS.__doc__
++    moves = doc[doc.index("THE MOVES."):doc.index("THE MOVES.") + 600]
++    for status in QS.RUNNER_ONLY:
++        assert status.replace("_", " ") in moves or status in moves, status
++
++
++def test_relay_debt_s_docstring_says_what_the_gate_does_not_check_r90():
++    RD = _load("relay_debt_for_r90_words", "scripts/checks/relay_debt.py")
++    i = RD.__doc__.index("A seat may not mark its own relay BANKED")
++    assert "not checked by this gate" in RD.__doc__[i:i + 500]
++
++
++def test_the_intake_s_docstring_tells_the_offer_by_the_rule_the_re_offer_and_the_last_offer_s_clock_r90():
++    doc = IN.__doc__
++    assert "the round offers it itself by the offers tool's rule" in doc and "re-offer" in doc
++    assert "72 hours after the last offer" in doc
++
++
++# ---- the rules no test guarded
++def test_heavy_file_reads_the_author_s_result_as_landed_on_main_with_its_commit_r90(tmp_path):
++    g = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=tmp_path, check=True,
++                                  capture_output=True, text=True).stdout
++    g("init", "-q", "-b", "main")
++    got, where = IN.heavy_file(tmp_path, "Q0001")
++    assert got is None and where == "queue/heavy/Q0001.json"
++    (tmp_path / "queue" / "heavy").mkdir(parents=True)
++    (tmp_path / "queue" / "heavy" / "Q0001.json").write_text(json.dumps({"card": "Q0001"}))
++    g("add", "-A")
++    g("commit", "-q", "-m", "a result")
++    got, where = IN.heavy_file(tmp_path, "Q0001")
++    assert got == {"card": "Q0001"} and where == "queue/heavy/Q0001.json at %s" % g("rev-parse", "--short", "HEAD").strip()
++    (tmp_path / "queue" / "heavy" / "Q0001.json").write_text("{not json")
++    assert IN.heavy_file(tmp_path, "Q0001")[0] == {}                      # a result that is not JSON holds nothing
++
++
++def _offered(deciding, hours_ago_offer):
++    import datetime
++    at = datetime.datetime(2026, 11, 29, 12, 0, 0)
++    off = (at - datetime.timedelta(hours=hours_ago_offer)).strftime("%Y-%m-%dT%H:%M:%SZ")
++    hist = [{"at": "2026-11-20T10:00:00Z", "status": "FILED", "by": "runner", "note": "n"},
++            {"at": "2026-11-20T11:00:00Z", "status": "REPRODUCED", "by": "runner", "note": "n"},
++            {"at": off, "status": "OFFERED", "by": "runner", "note": "offered to fam3-v1-high-01 on agy/x (queue/OFFERS.json)"}]
++    return {"id": "Q0001", "seat_code": "fam2-v5-high-01", "branch": "seat/a", "commit": "a" * 40,
++            "card_path": "relays/claims/CLAIM_x.md", "title": "t", "status": "OFFERED", "deciding": deciding, "heavy": False,
++            "refiles": [], "history": hist}, at.strftime("%Y-%m-%dT%H:%M:%SZ")
++
++
++def _peer_stage(tmp_path, rec, at):
++    q = tmp_path / "q"
++    (q / "cards").mkdir(parents=True)
++    (q / "cards" / "Q0001.json").write_text(json.dumps(rec))
++    repo = tmp_path / "repo"
++    repo.mkdir()
++    subprocess.run(["git", "init", "-q", "-b", "main"], cwd=repo, check=True)
++    subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "--allow-empty", "-m", "m"], cwd=repo,
++                   check=True)
++    out = IN.round_(q, root=repo, record_root=repo, refs=[], codes={"seat/a": "fam2-v5-high-01"}, at=at, limit=60,
++                    allow_static=True, offers_file=repo / "none", settlements_file=repo / "none")
++    return out[0]["Q0001"], out[3]
++
++
++def test_the_peer_stage_ends_72_hours_after_the_last_offer_at_banking_or_not_banked_r90(tmp_path):
++    assert IN.PEER_HOURS == 72
++    rec, at = _offered(True, 71)
++    assert _peer_stage(tmp_path / "a", rec, at)[0]["status"] == "OFFERED"
++    rec, at = _offered(True, 72)
++    got, report = _peer_stage(tmp_path / "b", rec, at)
++    assert got["status"] == "AT_BANKING" and "no peer check: no note held within 72 hours of the offer" in got["history"][-1]["note"]
++    rec, at = _offered(False, 72)
++    got, report = _peer_stage(tmp_path / "c", rec, at)
++    assert got["status"] == "NOT_BANKED", report
++
++
++def test_a_banking_seat_s_notices_and_the_own_and_banked_asks_for_returned_r90():
++    L = _load("listen_for_r90_words", "scripts/seats/listen.py")
++    V1, P = "fam1-v1-unset-04", "fam2-v5-high-01"
++    banking = {"V1": {"code": V1, "branch": "sm/banking"}, "V2": {"code": "fam1-v1-unset-05", "branch": "sm2/banking"}}
++    hist = [{"status": "FILED", "note": ""}, {"status": "AT_BANKING", "note": "to banking"},
++            {"status": "RETURNED", "note": "the banking verdicts: RETURN and RETURN"}]
++    card = {"seat_code": P, "status": "RETURNED", "card_path": "relays/claims/CLAIM_x.md", "history": hist}
++    notices = [{"card": "Q0001", "at": "t", "text": "Q0001 at banking: both seals first sighted"}]
++    assert list(L.notices_for(notices, {"Q0001": card}, V1, banking, set()).values()) == [
++        "notice of the round of t: Q0001 at banking: both seals first sighted"]
++    assert L.notices_for(notices, {"Q0001": card}, "fam3-v1-high-01", banking, set()) == {}
++    asks = L.queue_asks({"Q0001": card}, [], P, banking)
++    assert asks["own:Q0001:3"].startswith("Q0001 (your card relays/claims/CLAIM_x.md) is RETURNED, with its reasons")
++    assert L.queue_asks({"Q0001": card}, [], V1, banking) == {
++        "banked:Q0001:RETURNED": "Q0001, which you bank as V1, is now RETURNED: the banking verdicts: RETURN and RETURN"}
++
++
++def test_the_settlements_file_s_other_cases_r90(tmp_path):
++    ST = _load("settlements_for_r90_words", "tests/test_queue_settlements.py")
++    main, q, f, _ = ST._setup(tmp_path / "list", {"Q0001": ST._card("Q0001")}, [ST._s(card=["Q0001"])])
++    got, problems = IN.read_settlements(f)                                # a card that is not an id: refused, no crash
++    assert got == {} and any("is not a card's id" in p for p in problems), problems
++    main, q, f, _ = ST._setup(tmp_path / "unknown", {"Q0001": ST._card("Q0001")}, [ST._s(card="Q0099")])
++    cards, _, _, report, _ = ST._round(main, q, f)
++    assert any("Q0099" in r and "the queue holds no card" in r for r in report), report     # said, not passed over
++    main, q, f, _ = ST._setup(tmp_path / "twice", {"Q0001": ST._card("Q0001")}, [ST._s(), ST._s(outcome="REFUSED")])
++    cards, _, _, report, _ = ST._round(main, q, f)
++    assert cards["Q0001"]["status"] == "SPLIT" and any("settled twice" in r for r in report)
++
++
++def test_a_landing_is_refused_when_main_moves_more_than_rebases_times_r90(tmp_path, monkeypatch):
++    LT = _load("land_tests_for_r90_words", "tests/test_queue_land.py")
++    o = LT._origin(tmp_path, monkeypatch)
++    monkeypatch.setattr(LT.L, "REBASES", 0)
++    monkeypatch.setattr(LT.L.onto_main_as_it_stands, "__defaults__", (0,))
++    suite = LT._suite_that_moves_main(o, {"docs/OTHER.md": "main's\n"})
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path), suite=suite)
++    assert status == 1 and any("main moved 1 times while this landing was checked" in r for r in report), report
++
++
++def test_a_landing_whose_own_file_differs_when_written_again_is_refused_r90(tmp_path, monkeypatch):
++    LT = _load("land_tests_for_r90_words_b", "tests/test_queue_land.py")
++    o = LT._origin(tmp_path, monkeypatch)
++    real, calls = LT.L.write_landing, []
++
++    def write_then_change(clone, d, meta, rec, arc, row, at):
++        written = real(clone, d, meta, rec, arc, row, at)
++        calls.append(1)
++        if len(calls) == 2:                                               # written again on main as it stands
++            p = pathlib.Path(clone) / "frontier" / ("B%d_%s" % (arc, meta["slug"])) / "FINDINGS.md"
++            p.write_bytes(p.read_bytes() + b" ")
++        return written
++
++    monkeypatch.setattr(LT.L, "write_landing", write_then_change)
++    suite = LT._suite_that_moves_main(o, {"docs/OTHER.md": "main's\n"})
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path), suite=suite)
++    assert status == 1 and any("the landing's own files differ from those checked" in r for r in report), report
+-- 
+2.43.0
+
