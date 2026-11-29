@@ -1,0 +1,16 @@
+  phi(15) = 8, element orders [1, 2, 2, 2, 4, 4, 4, 4]; g_3^2 = -3, g_5^2 = 5, g_15^2 = -15: True; Hecke count 40, centraliser 40
+DECISIVE: P1 phi(15) = 8, (Z/15)^x = Z/2 x Z/4, the three Gauss squares, Hecke commutant order 40 (both counts): True
+  g_3             orbit size 2 under (Z/15)^x, value 0.0000000000 +1.7320508076i
+  g_5             orbit size 2 under (Z/15)^x, value 2.2360679775 -0.0000000000i
+  g_15            orbit size 2 under (Z/15)^x, value 0.0000000000 +3.8729833462i
+  tr U_A          orbit size 2 under (Z/15)^x, value 0.0000000000 +1.0000000000i
+  tr U_A^2        orbit size 2 under (Z/15)^x, value -2.2360679775 +0.0000000000i
+  tr(P_15 U_A)    orbit size 2 under (Z/15)^x, value -0.0000000000 -2.2360679775i
+  tr(sqrt15 U_S)  orbit size 2 under (Z/15)^x, value -0.0000000000 +3.8729833462i
+  P_15 = U_S^2 is the parity: True; sum_x zeta_15^(x^2) = g_3 g_5: True; exact moments agree with B446's floating matrices to 1e-9: True
+  convention 1: kernel [1, 4], quotient order 4, exponent 2: True
+  convention 2 (information): kernel in (Z/60)^x [1, 49], quotient order 8, exponent 2: True
+DECISIVE: P2 convention 1: the seven moments' Galois kernel is {1, 4}, the quotient (Z/2)^2 (order 4, exponent 2): True
+  N = 105: {g_3, g_35} quotient order 4, exponent 2 True; {g_3, g_5, g_7} quotient order 8, exponent 2 True
+DECISIVE: P3 N = 105: {g_3, g_35} has F_2-rank 2 and {g_3, g_5, g_7} F_2-rank 3: True
+DECISIVE: VERDICT: the card's definitions line holds where this seat checks it (P1-P3): True; failing: []
