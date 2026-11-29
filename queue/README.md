@@ -55,6 +55,15 @@ to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation cou
 from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
 needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
 
+## A seat withdraws its own card (main's M88, R90-1)
+
+WITHDRAWN is the card's own seat's move alone, and the queue's branch is the runner's, so a seat withdraws its card by a
+file on the card's own branch, the one it was filed from: `relays/claims/WITHDRAW_<card id>.json`, holding exactly
+`{"card": <id>, "path": <the card's path>, "why": <the reason>}`. A card of main's own is withdrawn by that file on
+main. Each round reads it at the branch's head and moves the card to WITHDRAWN from any status that is not final, the
+entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+
 ## The round's notices (main's M87 D)
 
 Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the
@@ -132,10 +141,15 @@ takes the arc's number and the harvest row's at landing, writes them, commits, r
 and the full suite with `-rfE` against `queue/KNOWN_FAILURES.json`. It never pushes: a landing that holds ends with the
 command that pushes it.
 
-    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md
+    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md,
+                                                       # latest.md
 
-docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces a reader forms a picture from (BANKING_PROTOCOL Part I C) stay
-main's.
+**[CHANGED 2026-11-29 (main's M89):** docs/CAMPAIGN_STATUS.md's LATEST line is main's words, given in the prepared landing
+as `latest.md` (one paragraph opening "**LATEST (", naming the arc as `{ARC}`); the landing writes it at the head of the
+LATEST lines, and again there when it is written on main as it stands. Without it a substantial arc is cited on no
+surface and the landing's own representation gate refuses it, so a folder without it is refused. The text as it stood:
+"docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces ... stay main's."**]** The other surfaces a reader forms a picture
+from (BANKING_PROTOCOL Part I C) stay main's.
 
 ## The plant ledger (the thin path's patch T12)
 

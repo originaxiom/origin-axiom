@@ -202,3 +202,16 @@
 {"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0075", "text": "Q0075 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0075", "text": "Q0075 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-29T05:45:56Z", "branch": null, "card": "Q0052", "text": "Q0052 at banking: seals sighted: V1 at 2026-11-29T05:45:56Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0076", "text": "Q0076: origin/main relays/claims/CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md (found on its branch)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0027", "text": "Q0027 RETURNED_AT_INTAKE (D6: its premise Q0003 ended NOT_BANKED)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0028", "text": "Q0028 RETURNED_AT_INTAKE (D6: its premise Q0003 ended NOT_BANKED)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0076", "text": "Q0076 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0076", "text": "Q0076 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0073", "text": "Q0073 PEERED (fault, re-derived)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0073", "text": "Q0073 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0052", "text": "Q0052 at banking: both seals first sighted by 2026-11-29T06:08:56Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0053", "text": "Q0053 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T06:08:56Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0073", "text": "Q0073 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0073", "text": "Q0073 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0052", "text": "Q0052 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0052.json on main at 646b79e71)"}
+{"at": "2026-11-29T06:08:56Z", "branch": null, "card": "Q0072", "text": "Q0072 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0072.json on main at 646b79e71)"}

@@ -5,7 +5,7 @@
  "commit": "99ae74fe04110f3efc8a6b5153de2f21db6b4eeb",
  "card_path": "relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md",
  "title": "the whole is chirally blind outside one marker: on each native bundle over omega's orbit mod 27 and 81, the six-move sum's charged sectors are alike but for an exceptional triple of modes sitting in the sector of the bundle's own charge",
- "status": "AT_BANKING",
+ "status": "WITHDRAWN",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-29T06:08:56Z",
+   "status": "WITHDRAWN",
+   "by": "fam1-v1-unset-01",
+   "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0052.json on main at 646b79e71: its script asserts less than its card claims (Review 90, B2020, reader C; R90-2); replaced by Q0075, CLAIM_2026-11-29_main_chiral_blindness_asserted.md, which asserts each clause"
   }
  ]
 }

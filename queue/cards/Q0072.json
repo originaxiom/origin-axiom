@@ -5,7 +5,7 @@
  "commit": "1242f56c90da0b6900a6cd91e0079aaef047cdab",
  "card_path": "relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md",
  "title": "the hand is fixed by the tick's direction: each of the three double ticks run (LR, its inverse, the mirror's RL) picks one charge rotation, the one with which it composes to a rotation of order 3 of the same sense (in SL(2, Z), at every lev",
- "status": "AT_BANKING",
+ "status": "WITHDRAWN",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-29T06:08:56Z",
+   "status": "WITHDRAWN",
+   "by": "fam1-v1-unset-01",
+   "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0072.json on main at 646b79e71: its words misname RL as the square of B1607's mirror rule and read its relation as a bit fixed by the tick's direction (P-882's note); replaced by CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md"
   }
  ]
 }
