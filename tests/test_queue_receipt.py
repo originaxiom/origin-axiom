@@ -31,6 +31,7 @@ def test_relay_debt_lets_the_queue_answer_a_card_delivery_and_nothing_else(monke
     name = "SEAT_TO_MAIN_2026-11-28_two_cards.md"
     monkeypatch.setattr(RD, "tracked_relays", lambda: {name})
     monkeypatch.setattr(RD, "_read_tracked", lambda n: RELAY)
+    monkeypatch.setattr(RD, "relay_branches", lambda n: {"s/x"})        # Review 90, M88: the relay's own branch
     monkeypatch.setattr(RD, "queue_places", lambda: {("s/x", A)})
     fails, _, counts = RD.check()
     assert any(name in f and "INVISIBLE WORK" in f for f in fails) and counts["QUEUE"] == 0

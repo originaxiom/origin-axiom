@@ -353,8 +353,11 @@ def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, fai
             raise Refused("main moved %d times while this landing was checked, last to %s: land again" % (rebases + 1, now[:9]))
         moved = sorted(p for p in _git(clone, "diff", "--name-only", base, now).split() if p)
         own = [p for p in written if p not in REWRITTEN]
-        folder = own[0].rsplit("/", 1)[0] + "/" if own else None
-        clash = [p for p in moved if p in own or (folder and p.startswith(folder))]
+        # CHANGED 2026-11-29 (Review 90, M88): the landing's own folder is the arc's, frontier/B<n>_<slug>/; it was taken
+        # from the first file written, in sorted order, which may lie in a subfolder of it. The line as it stood:
+        #     folder = own[0].rsplit("/", 1)[0] + "/" if own else None
+        folder = "frontier/B%d_%s/" % (arc, meta["slug"])
+        clash = [p for p in moved if p in own or p.startswith(folder)]
         if clash:
             raise Refused("main moved, from %s to %s, file(s) of this landing's own: %s; land again" % (
                 base[:9], now[:9], ", ".join(clash[:5])))

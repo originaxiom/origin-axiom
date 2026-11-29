@@ -21006,3 +21006,11 @@ peer. Main put the agy family first, so its next cards go there. The physical se
 agy-exp a card on whether the register hears the single tick's direction. The builder is asked for a way to re-offer a
 card, and for main's cards to rotate over the peers.
 
+## 2026-11-29 — Six faults that the ninetieth review found in the intake mended (S306p)
+
+**What happened.** The ninetieth review read the intake's code and found six places where a check could pass when it
+should not: a settlement written twice still counted, a receipt from the wrong seat was accepted, a peer's check could
+pass against a card whose numbers could not be read, and three more of the kind. Each was first shown failing, then
+mended.
+
+0 of 19.

@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
+
+- Each was planted first as a failing case in `tests/test_queue_review90.py`, then mended:
+  1. **a card settled twice** moved by its first entry; it now moves by neither, as `queue/README.md` says;
+  2. **the relay-debt gate's queue receipt** read a record on any branch; a relay is now answered only by records on
+     its own branch (a seat branch whose `relays/` holds it), and a relay that no branch holds needs its row;
+  3. **the landing tool** took its own folder from its first file in sorted order; it is now the arc's folder;
+  4. **a "reproduced" note** passed when the card's decisive lines, or its script, could not be read; it is refused,
+     closed;
+  5. **a peer script naming the producer's file after `./` or `/`** escaped the reach check; it is read as naming it;
+  6. **a note's script fields** were pasted unchecked into the card text the rerun reads; each is one line now, and the
+     path a relative one inside the repository.
 ## S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)
 
 - **`queue/OFFERS.json`:** the peers' order begins with agy-002 and agy, so that main's own cards, which go to the first

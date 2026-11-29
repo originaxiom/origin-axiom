@@ -102,7 +102,9 @@ def test_a_settlement_that_does_not_match_its_card_or_its_form_moves_nothing_m87
     # twice in the file: refused
     main, q, f, _ = _setup(tmp_path / "twice", {"Q0001": _card("Q0001")}, [_s(), _s(outcome="REFUSED")])
     got, problems = IN.read_settlements(f)
-    assert any("settled twice" in p for p in problems) and got["Q0001"]["outcome"] == "RETURNED"
+    # CHANGED 2026-11-29 (Review 90, M88): settled twice, the card moves by neither entry, as queue/README.md says. The
+    # line as it stood: assert any("settled twice" in p for p in problems) and got["Q0001"]["outcome"] == "RETURNED"
+    assert any("settled twice" in p for p in problems) and "Q0001" not in got
 
 
 def test_main_s_file_is_on_main_in_its_form():

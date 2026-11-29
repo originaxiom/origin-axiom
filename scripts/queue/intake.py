@@ -153,7 +153,7 @@ def read_settlements(path=SETTLEMENTS):
         return {}, []
     except ValueError:
         return {}, ["%s is not JSON" % SETTLEMENTS_REL]
-    out, bad = {}, []
+    out, bad, twice = {}, [], set()
     for i, s in enumerate(d.get("settlements", []) if isinstance(d, dict) else [], 1):
         if not isinstance(s, dict) or tuple(sorted(s)) != SETTLE_KEYS:
             bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
@@ -165,8 +165,12 @@ def read_settlements(path=SETTLEMENTS):
             problems.append("its settler %r is not main, the author or the auditor" % (s["by"],))
         if not isinstance(s["why"], str) or len(s["why"].strip()) < 12:
             problems.append("it says no reason")
-        if s["card"] in out:
-            problems.append("the card is settled twice")
+        if s["card"] in out or s["card"] in twice:
+            # CHANGED 2026-11-29 (Review 90, M88): a card settled twice moves by neither entry, as queue/README.md says;
+            # it moved by its first. The line as it stood: problems.append("the card is settled twice")
+            out.pop(s["card"], None)
+            twice.add(s["card"])
+            problems.append("%s is settled twice, so neither entry moves it" % s["card"])
         if problems:
             bad.append("settlement %d: %s" % (i, "; ".join(problems)))
             continue

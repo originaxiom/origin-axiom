@@ -89,6 +89,12 @@ def form_problems(note, rec=None):
     if not isinstance(s, dict) or sorted(s) != ["control", "path", "run_as", "sha256"] \
             or not isinstance(s.get("sha256"), str) or not HEX16.fullmatch(s["sha256"]):
         bad.append("script is not {path, sha256 (16 hex), run_as, control}")
+    # ADDED 2026-11-29 (Review 90, M88): the script's fields are written into the card text the rerun reads, so each is one
+    # line (a newline added a field), and its path a relative one inside the repository
+    elif any(not isinstance(s[k], str) or not s[k].strip() or re.search(r"[\r\n]", s[k]) for k in ("path", "run_as", "control")):
+        bad.append("script's path, run_as and control are each one line of text")
+    elif s["path"].startswith("/") or ".." in pathlib.PurePosixPath(s["path"]).parts:
+        bad.append("script's path is not a relative path inside the repository")
     d = note["decisive"]
     if not isinstance(d, dict) or sorted(d) != ["lines", "sha256"] or not isinstance(d.get("lines"), int) \
             or d["lines"] < 1 or not isinstance(d.get("sha256"), str) or not HEX16.fullmatch(d["sha256"]):
@@ -151,7 +157,9 @@ def producer_reach(root, producer_commit, producer_script, commit, script):
                 text = f.read_text(encoding="utf-8")
             except (OSError, UnicodeDecodeError):
                 continue
-            hit = sorted(n for n in names if n and re.search(r"(?<![\w./-])%s(?![\w-])" % re.escape(n), text))
+            # CHANGED 2026-11-29 (Review 90, M88): a name after "./" or "/" escaped this (a path that ends in the name is
+            # read as naming it). The pattern as it stood: r"(?<![\w./-])%s(?![\w-])"
+            hit = sorted(n for n in names if n and re.search(r"(?<![\w.-])%s(?![\w-])" % re.escape(n), text))
             if hit:
                 bad.append("%s names the producer's %s" % (f.relative_to(b), ", ".join(hit)))
         mine = pathlib.PurePosixPath(script).parent.as_posix()
@@ -207,7 +215,13 @@ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=R
         return out
     m = CF.SCRIPT.match(CF.read(card_text)[1].get("decisive script", ""))
     d = CF.DECISIVE.fullmatch(CF.read(card_text)[1].get("decisive lines", ""))
-    if note["finding"] == "reproduced" and d and (note["decisive"]["lines"], note["decisive"]["sha256"]) != \
+    # ADDED 2026-11-29 (Review 90, M88): a card whose decisive lines or script cannot be read gives nothing to hold a note
+    # against; "reproduced" passed unchecked, and the grade came out re-derived against an empty set. Refused, closed.
+    if d is None or m is None:
+        out["reasons"].append("the card's decisive %s cannot be read, so the note cannot be held to it" % (
+            "lines" if d is None else "script"))
+        return out
+    if note["finding"] == "reproduced" and (note["decisive"]["lines"], note["decisive"]["sha256"]) != \
             (int(d.group(1)), d.group(2)):
         out["reasons"].append("the note says reproduced, and its decisive lines are not the card's")
         return out

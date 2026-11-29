@@ -199,11 +199,34 @@ def check() -> tuple[list[str], list[str], dict]:
     places = queue_places() if unrowed else set()
     counts["QUEUE"] = 0
     for name in unrowed:
-        if places and answered_by_queue(_read_tracked(name), places):
+        # CHANGED 2026-11-29 (Review 90, M88): the relay's cards are held on the relay's own branch (a seat branch whose
+        # relays/ holds the relay); a record on any other branch answers nothing. The line as it stood:
+        #     if places and answered_by_queue(_read_tracked(name), places):
+        if places and any(answered_by_queue(_read_tracked(name), places, b) for b in sorted(relay_branches(name))):
             counts["QUEUE"] += 1
             continue
         fails.append(f"{name}: INVISIBLE WORK — relay present with no ledger row")
     return fails, stale, counts
+
+
+def relay_branches(name: str, root: pathlib.Path = ROOT) -> set:
+    """the seat branches (queue/SEAT_CODES.json's, as origin/ refs) whose relays/ folder holds a file of this name: where
+    the relay was written, so where the cards it delivers are filed"""
+    import json
+    import subprocess
+    try:
+        codes = json.loads((root / "queue" / "SEAT_CODES.json").read_text(encoding="utf-8")).get("codes", {})
+    except (OSError, ValueError):
+        return set()
+    out = set()
+    for b in codes:
+        if b.startswith("<v>/"):
+            continue
+        r = subprocess.run(["git", "-C", str(root), "ls-tree", "-r", "--name-only", "origin/%s" % b, "--", "relays/"],
+                           capture_output=True, text=True, timeout=60)
+        if r.returncode == 0 and any(p.rsplit("/", 1)[-1] == name for p in r.stdout.split()):
+            out.add(b)
+    return out
 
 
 def _read_tracked(name: str) -> str:
