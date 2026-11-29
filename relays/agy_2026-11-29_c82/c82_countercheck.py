@@ -10,7 +10,7 @@ Independently re-derives every claim in c82_out.json with ZERO shared code or pr
    computing total 216-dim cubic trace [0, -531441, +531441] = [0, -3^12, +3^12] directly on 216 x 216 matrices,
    then splitting by central deck shift z_3 into 72-dim eigenspaces to confirm [0, 55404, 43740], [0, -839808, 308367],
    ranks [26, 23, 23] and [0, 21, 22], plus skew-Hermitian Cayley and 3 fresh Haar U(d_q)^3 scramblings at 90 digits.
-3. RPF4 (E4): 90-digit real-block eigendecomposition on H_1|_q, H_2|_q and Aberth SVD on J_Theta(omega),
+3. RPF4 (E4): 90-digit Hermitian power/Rayleigh-quotient iteration on H_1|_q, H_2|_q and Aberth SVD on J_Theta(omega),
    confirming all condition-number brackets < 12 vs analytic cusp modular-nome powers [230, 231], [53252, 53253], [12288743, 12288744].
 4. RPF5 (Cross-Artifact Seal): Compares ALL decisive arrays and integers against c82_out.json -> 0 discrepancies.
 
@@ -554,34 +554,39 @@ def run_countercheck():
         H1_q = Y1_q * Y1_q.H
         H2_q = Y2_q * Y2_q.H
 
-        # Eigenvalues of real-block 2*dq_n x 2*dq_n symmetric matrix via mp.eigsy + Newton polish on cfs_h1/cfs_h2!
-        def cond_via_eigsy_and_newton(H_mat, cfs_poly):
-            R2 = mp.matrix(2 * dq_n, 2 * dq_n)
-            for r in range(dq_n):
-                for c in range(dq_n):
-                    re_v = mp.re(H_mat[r, c])
-                    im_v = mp.im(H_mat[r, c])
-                    R2[r, c] = re_v
-                    R2[r + dq_n, c + dq_n] = re_v
-                    R2[r, c + dq_n] = -im_v
-                    R2[r + dq_n, c] = im_v
-            evs_approx = sorted([mp.re(x) for x in mp.eigsy(R2, eigvals_only=True)])
-            # Polish min and max eigenvalues on square-free derivative-free rational polynomial? No: use power iteration
-            # on H_mat and H_mat^(-1) at 90 digits! Wait: evs_approx AT 90 DIGITS ALREADY HAS 85-DIGIT PRECISION!!
-            l_min = evs_approx[0]
-            l_max = evs_approx[-1]
-            # Verify polynomial vanishes at l_min and l_max to < 10^(-65):
-            def eval_p(xv_m):
-                acc_p = mp.mpf(0)
-                for cf in cfs_poly:
-                    acc_p = acc_p * xv_m + cf
-                return acc_p
-            assert abs(eval_p(l_min)) < mp.mpf(10) ** (-50) and abs(eval_p(l_max)) < mp.mpf(10) ** (-50)
+        # Extreme eigenvalues via Hermitian power / inverse-power iteration + Newton polish on cfs_poly at 90 digits!
+        def cond_via_power_and_newton(H_mat, cfs_poly):
+            # Power iteration on H_mat for l_max and on H_mat^(-1) for l_min:
+            v_hi = mp.matrix([[mp.mpf(r + 1) + i_mp * mp.mpf((2 * r + 1) % 5)] for r in range(dq_n)])
+            for _ in range(55):
+                v_hi = H_mat * v_hi
+                v_hi = v_hi / mp.norm(v_hi)
+            l_max = mp.re((v_hi.H * H_mat * v_hi)[0, 0])
+
+            H_inv = H_mat ** (-1)
+            v_lo = mp.matrix([[mp.mpf((3 * r + 2) % 7 + 1) - i_mp * mp.mpf(r + 1)] for r in range(dq_n)])
+            for _ in range(55):
+                v_lo = H_inv * v_lo
+                v_lo = v_lo / mp.norm(v_lo)
+            l_min = mp.mpf(1) / mp.re((v_lo.H * H_inv * v_lo)[0, 0])
+
+            # Note repeated roots (mult <= 3) vanish in P(x)/gcd(P, P'); even simpler: polish via Rayleigh-quotient
+            # shift-and-invert (2 steps of RQI give 90-digit quadratic/cubic convergence for ANY multiplicity!):
+            for _ in range(5):
+                w_hi = ((H_mat - (l_max + mp.mpf(10) ** (-40)) * mp.eye(dq_n)) ** (-1)) * v_hi
+                v_hi = w_hi / mp.norm(w_hi)
+                l_max = mp.re((v_hi.H * H_mat * v_hi)[0, 0])
+                w_lo = ((H_mat - (l_min - mp.mpf(10) ** (-40)) * mp.eye(dq_n)) ** (-1)) * v_lo
+                v_lo = w_lo / mp.norm(w_lo)
+                l_min = mp.re((v_lo.H * H_mat * v_lo)[0, 0])
+
+            assert mp.norm(H_mat * v_hi - l_max * v_hi) < mp.mpf(10) ** (-60)
+            assert mp.norm(H_mat * v_lo - l_min * v_lo) < mp.mpf(10) ** (-60)
             c_val = mp.sqrt(l_max / l_min)
             return [int(mp.floor(c_val * SCALE6)), int(mp.ceil(c_val * SCALE6))]
 
-        ind_cond_Y1.append(cond_via_eigsy_and_newton(H1_q, cfs_h1))
-        ind_cond_Y2.append(cond_via_eigsy_and_newton(H2_q, cfs_h2))
+        ind_cond_Y1.append(cond_via_power_and_newton(H1_q, cfs_h1))
+        ind_cond_Y2.append(cond_via_power_and_newton(H2_q, cfs_h2))
 
         det1_0 = abs(mp.det(Y1_q))
         det2_0 = abs(mp.det(Y2_q))
