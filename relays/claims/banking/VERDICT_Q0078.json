@@ -1,0 +1,21 @@
+{
+  "card": "Q0078",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed in full with my own code from the card's definitions, which now make the refiled Q0060 decidable. At N = 15, with each unit u acting through zeta_u = exp(2 pi i u/15): U_T = diag(zeta_u^(8 j^2)), U_S and U_S^-1 the normalised Fourier matrices, U_L = U_S^-1 U_T^-1 U_S, U_A = U_T U_L and P_15 = U_S^2 (which is the parity j + k = 0, as stated). On the parity-even observables g_3, g_5, g_15, tr U_A, tr U_A^2, tr(P_15 U_A) and sqrt 15 tr U_S the pointwise kernel is {1, 4}, the faithful quotient has order 4 and exponent 2, so it is V_4 = (Z/2)^2; on the two single Weyl-chord traces tr(W(1,0) U_A), tr(W(0,1) U_A) the kernel is {1}. The Hecke count of (a_0, b_0) with (a_0 + 2 b_0)(a_0 + b_0) - b_0^2 = 1 mod 15 is 40. Over Z[omega]/(15), with A_4 = [[1,1],[0,1]], B_4 = [[1,0],[-omega,1]] and the card's Sym^2, tr Sym^2(A_4 B_4)^k = tr Sym^2(B_4 A_4)^k for k = 1, 2, 3 while M_chord has 6 of its 9 entries non-zero mod 15; the sign vectors (s_u(g_3), s_u(g_5), s_u(g_15), s_theta) with the word-reversal theta have F_2-rank 3, a group of order 8. At N = 105 the 48 units give Legendre sign vectors ((u/3), (u/5), (u/7)) of F_2-rank 3 and ((u/3), (u/5)(u/7)) of rank 2. So the single-Z/2 conjecture fails and the faithful group is elementary abelian, of rank 2 on the parity-even moments and 3 with the reversal or the third prime. The control, a Weyl-chord trace added to the parity-even set, shrinks the kernel to {1} and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0078_galois.py",
+    "sha256": "d68df810101526f7",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0078_galois.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0078_galois.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "c8829a31426e7840"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
