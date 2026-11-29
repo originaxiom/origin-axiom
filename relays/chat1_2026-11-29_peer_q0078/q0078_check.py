@@ -4,7 +4,7 @@
 Q0078 refiles Q0060 with its definitions written out: the Weil matrices built from U_T and U_S, the Galois action as
 the substitution zeta -> zeta_u, the Weyl chords, A_4, B_4 and Sym^2 over Z[omega]/(15), and the N = 105 Legendre
 signs. This script checks its definitions line in exact cyclotomic arithmetic, using this seat's own field code from
-its Q0060 check (relays/chat1_2026-11-29_peer_q0060/q0060_check.py, imported unchanged). It imports nothing of the
+its Q0060 check (relays/chat1_2026-11-29_peer_q0060/q0060_check.py, copied in unchanged). It imports nothing of the
 producer's and reads no file of theirs.
 
 THE DEFINITIONS USED (the card's definitions line). N = 15, zeta = e^(2 pi i/15), inv2 = 8. U_T = diag(zeta^(8 j^2)),
@@ -40,7 +40,9 @@ THE CONTROL, AND WHAT CHANGED AFTER THE FIRST RUN (the condition is unchanged). 
 ed35c283b's successor 30d2b7e84, q0078_control_out_run1.txt) missed R2's planted input: with g_5 made rational
 (weights (b^2/5) = 1), the kernel stays {1, 4}, since tr U_A^2 and tr(P_15 U_A) carry the same character mod 5. R2's
 planted input is now the quartic sum sum_x zeta_5^(x^4), which no quadratic character can match; the check itself is
-unchanged, and the decisive run was repeated with this script.
+unchanged, and the decisive run was repeated with this script (run 2). Main's sandboxed rerun then returned
+run 2 at intake, since the script changed sys.path to import this seat's Q0060 code; that code is now copied in
+unchanged, nothing else changed, and the run was repeated again (run 3).
 
 NOT CHECKED HERE: the masked effect and scope lines; P-642's conjecture, and how S02, S03, CKM and theta are
 conditioned; the second computation in F_61; the card's controls.
@@ -50,16 +52,146 @@ conditioned; the second computation in F_61; the card's controls.
 """
 import cmath
 import math
-import pathlib
 import sys
 from fractions import Fraction
 
-HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "chat1_2026-11-29_peer_q0060"))
-from q0060_check import Z, units, kernel, quotient, orbit_size, weil_exponents  # noqa: E402  (this seat's own)
 
 CONTROL = "--control" in sys.argv
 N = 15
+
+
+# ---------------------------------------------------------------- this seat's field code, copied unchanged from its
+# Q0060 check (relays/chat1_2026-11-29_peer_q0060/q0060_check.py): exact arithmetic in Q(zeta_n)
+def pmul(p, q):
+    r = [0] * (len(p) + len(q) - 1)
+    for i, x in enumerate(p):
+        if x:
+            for j, y in enumerate(q):
+                r[i + j] += x * y
+    return r
+
+
+def pdivexact(p, q):
+    """p / q for integer polynomials (lowest degree first), q monic, exact division asserted."""
+    p = list(p)
+    out = [0] * (len(p) - len(q) + 1)
+    for i in range(len(out) - 1, -1, -1):
+        c = p[i + len(q) - 1]
+        out[i] = c
+        for j, y in enumerate(q):
+            p[i + j] -= c * y
+    assert all(x == 0 for x in p), "inexact division"
+    return out
+
+
+CYC = {}
+
+
+def cyclo(n):
+    if n not in CYC:
+        p = [-1] + [0] * (n - 1) + [1]
+        for d in range(1, n):
+            if n % d == 0:
+                p = pdivexact(p, cyclo(d))
+        CYC[n] = p
+    return CYC[n]
+
+
+class Z:
+    """An element of Q(zeta_n), kept as a vector over the powers zeta_n^0 .. zeta_n^(n-1) with Fraction entries."""
+
+    def __init__(self, n, v=None):
+        self.n = n
+        self.v = v if v is not None else [Fraction(0)] * n
+
+    @staticmethod
+    def powers(n, exps, coeff=1):
+        z = Z(n)
+        for e in exps:
+            z.v[e % n] += coeff
+        return z
+
+    def __add__(self, o):
+        return Z(self.n, [x + y for x, y in zip(self.v, o.v)])
+
+    def __sub__(self, o):
+        return Z(self.n, [x - y for x, y in zip(self.v, o.v)])
+
+    def __mul__(self, o):
+        if isinstance(o, (int, Fraction)):
+            return Z(self.n, [x * o for x in self.v])
+        r = [Fraction(0)] * self.n
+        for i, x in enumerate(self.v):
+            if x:
+                for j, y in enumerate(o.v):
+                    if y:
+                        r[(i + j) % self.n] += x * y
+        return Z(self.n, r)
+
+    def sigma(self, a):
+        r = [Fraction(0)] * self.n
+        for k, x in enumerate(self.v):
+            r[(a * k) % self.n] += x
+        return Z(self.n, r)
+
+    def embed(self, m):
+        """the same element in Q(zeta_m), n | m (zeta_n = zeta_m^(m/n))."""
+        s = m // self.n
+        r = [Fraction(0)] * m
+        for k, x in enumerate(self.v):
+            r[(s * k) % m] += x
+        return Z(m, r)
+
+    def canon(self):
+        """the reduction modulo Phi_n: a canonical vector of length phi(n)."""
+        q = cyclo(self.n)
+        p = list(self.v)
+        deg = len(q) - 1
+        for i in range(len(p) - 1, deg - 1, -1):
+            c = p[i]
+            if c:
+                for j, y in enumerate(q):
+                    p[i - deg + j] -= c * y
+        return tuple(p[:deg])
+
+    def __eq__(self, o):
+        return self.canon() == (o.canon() if isinstance(o, Z) else Z.const(self.n, o).canon())
+
+    @staticmethod
+    def const(n, c):
+        z = Z(n)
+        z.v[0] = Fraction(c)
+        return z
+
+    def value(self):
+        return sum(complex(x) * cmath.exp(2j * math.pi * k / self.n) for k, x in enumerate(self.v))
+
+
+def units(n):
+    return [a for a in range(1, n) if math.gcd(a, n) == 1]
+
+
+def kernel(moments, n):
+    return [a for a in units(n) if all(m.sigma(a) == m for m in moments)]
+
+
+def quotient(K, n):
+    """order and exponent-2 test of (Z/n)^x / K."""
+    U = units(n)
+    order = len(U) // len(K)
+    exp2 = all((a * a) % n in K for a in U)
+    return order, exp2
+
+
+def orbit_size(m, n):
+    return len({m.sigma(a).canon() for a in units(n)})
+
+
+def weil_exponents(B, N):
+    (a, b), (c, d) = B
+    assert math.gcd(b % N, N) == 1
+    ib2 = pow(2 * b % N, -1, N)
+    return [[(ib2 * (a * k * k - 2 * j * k + d * j * j)) % N for k in range(N)] for j in range(N)]
 
 
 def say(text):
