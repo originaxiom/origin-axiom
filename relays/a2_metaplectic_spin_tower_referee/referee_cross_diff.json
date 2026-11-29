@@ -1,0 +1,669 @@
+{
+  "card_id": "A2-METAPLECTIC-SPIN-TOWER-SINGLE-TICK",
+  "seat": "agy-002",
+  "branch": "agy-002/verify",
+  "producer_results_sha256": "acf048ef4dd3f53f05f748b9c139283a841f22effa4f39a64e8afc749d418e49",
+  "referee_blind_results_sha256": "48e1cd52c44cc9ace3740c4b5c4682d6c79d65f0e57f91716b40271d0473583d",
+  "cross_diff_script_zero_ast_floats": true,
+  "fields_compared": 50,
+  "fields_matched": 50,
+  "discrepancies_count": 0,
+  "verdict": "PASS",
+  "discrepancies": [],
+  "comparisons": [
+    {
+      "field": "card",
+      "producer": "A2-METAPLECTIC-SPIN-TOWER-SINGLE-TICK",
+      "referee": "A2-METAPLECTIC-SPIN-TOWER-SINGLE-TICK",
+      "match": true
+    },
+    {
+      "field": "ast_floats_zero",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "producer_json_zero_floats",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "referee_json_zero_floats",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "pf_passed_count",
+      "producer": 5,
+      "referee": 5,
+      "match": true
+    },
+    {
+      "field": "all_ok",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S1.orders",
+      "producer": [
+        432,
+        3888,
+        104976
+      ],
+      "referee": [
+        432,
+        3888,
+        104976
+      ],
+      "match": true
+    },
+    {
+      "field": "S1.ker_2o",
+      "producer": [
+        9,
+        81,
+        2187
+      ],
+      "referee": [
+        9,
+        81,
+        2187
+      ],
+      "match": true
+    },
+    {
+      "field": "S1.stab_orders",
+      "producer": [
+        6,
+        6,
+        18
+      ],
+      "referee": [
+        6,
+        6,
+        18
+      ],
+      "match": true
+    },
+    {
+      "field": "S1.hom_L15_Hplus",
+      "producer": [
+        0,
+        0,
+        0
+      ],
+      "referee": [
+        0,
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "field": "S1.hom_Lp15_Hplus",
+      "producer": [
+        0,
+        0,
+        0
+      ],
+      "referee": [
+        0,
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "field": "S1.hom_2s",
+      "producer": [
+        0,
+        1,
+        1
+      ],
+      "referee": [
+        0,
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "field": "S1.hom_4s",
+      "producer": [
+        2,
+        1,
+        1
+      ],
+      "referee": [
+        2,
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "field": "S1.s1_ok",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S2_S3.alg_err_lt_1e12",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S2_S3.all_gamma_idx_ok",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S2_S3.haar10_lt_1e12",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S2_S3.mir_T2_plus_I_lt_1e12",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S2_S3.ker_mod27.tilde_B_0.ker_dim",
+      "producer": [
+        2,
+        3,
+        3
+      ],
+      "referee": [
+        2,
+        3,
+        3
+      ],
+      "match": true
+    },
+    {
+      "field": "S2_S3.ker_mod27.tilde_B_0.ker_idx",
+      "producer": [
+        2,
+        -1,
+        -1
+      ],
+      "referee": [
+        2,
+        -1,
+        -1
+      ],
+      "match": true
+    },
+    {
+      "field": "S2_S3.ker_mod27.tilde_B_1.ker_dim",
+      "producer": [
+        3,
+        2,
+        3
+      ],
+      "referee": [
+        3,
+        2,
+        3
+      ],
+      "match": true
+    },
+    {
+      "field": "S2_S3.ker_mod27.tilde_B_1.ker_idx",
+      "producer": [
+        -1,
+        2,
+        -1
+      ],
+      "referee": [
+        -1,
+        2,
+        -1
+      ],
+      "match": true
+    },
+    {
+      "field": "S2_S3.ker_mod27.tilde_B_2.ker_dim",
+      "producer": [
+        3,
+        3,
+        2
+      ],
+      "referee": [
+        3,
+        3,
+        2
+      ],
+      "match": true
+    },
+    {
+      "field": "S2_S3.ker_mod27.tilde_B_2.ker_idx",
+      "producer": [
+        -1,
+        -1,
+        2
+      ],
+      "referee": [
+        -1,
+        -1,
+        2
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.m_spin",
+      "producer": [
+        3,
+        0,
+        18,
+        0,
+        90,
+        0,
+        486
+      ],
+      "referee": [
+        3,
+        0,
+        18,
+        0,
+        90,
+        0,
+        486
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.m_spin_mod81_check",
+      "producer": [
+        3,
+        0,
+        18,
+        0,
+        90,
+        0,
+        486
+      ],
+      "referee": [
+        3,
+        0,
+        18,
+        0,
+        90,
+        0,
+        486
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.c_spin_even_r0_10",
+      "producer": [
+        0,
+        0,
+        36,
+        432,
+        4068,
+        34560
+      ],
+      "referee": [
+        0,
+        0,
+        36,
+        432,
+        4068,
+        34560
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.conj_dual_ok",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S4.z3_flow_ok",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_0_0",
+      "producer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "referee": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_0_1",
+      "producer": [
+        0,
+        0,
+        0,
+        0,
+        -36,
+        0,
+        -432
+      ],
+      "referee": [
+        0,
+        0,
+        0,
+        0,
+        -36,
+        0,
+        -432
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_0_2",
+      "producer": [
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        432
+      ],
+      "referee": [
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        432
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_1_0",
+      "producer": [
+        3,
+        0,
+        18,
+        0,
+        90,
+        0,
+        486
+      ],
+      "referee": [
+        3,
+        0,
+        18,
+        0,
+        90,
+        0,
+        486
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_1_1",
+      "producer": [
+        3,
+        0,
+        18,
+        0,
+        162,
+        0,
+        1350
+      ],
+      "referee": [
+        3,
+        0,
+        18,
+        0,
+        162,
+        0,
+        1350
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_1_2",
+      "producer": [
+        3,
+        0,
+        18,
+        0,
+        126,
+        0,
+        918
+      ],
+      "referee": [
+        3,
+        0,
+        18,
+        0,
+        126,
+        0,
+        918
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_2_0",
+      "producer": [
+        -3,
+        0,
+        -18,
+        0,
+        -90,
+        0,
+        -486
+      ],
+      "referee": [
+        -3,
+        0,
+        -18,
+        0,
+        -90,
+        0,
+        -486
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_2_1",
+      "producer": [
+        -3,
+        0,
+        -18,
+        0,
+        -126,
+        0,
+        -918
+      ],
+      "referee": [
+        -3,
+        0,
+        -18,
+        0,
+        -126,
+        0,
+        -918
+      ],
+      "match": true
+    },
+    {
+      "field": "S4.mod243_d12.tilde_B_2_2",
+      "producer": [
+        -3,
+        0,
+        -18,
+        0,
+        -162,
+        0,
+        -1350
+      ],
+      "referee": [
+        -3,
+        0,
+        -18,
+        0,
+        -162,
+        0,
+        -1350
+      ],
+      "match": true
+    },
+    {
+      "field": "S5.dim_q",
+      "producer": 1943,
+      "referee": 1943,
+      "match": true
+    },
+    {
+      "field": "S5.matched_count",
+      "producer": 1935,
+      "referee": 1935,
+      "match": true
+    },
+    {
+      "field": "S5.unmatched_count",
+      "producer": [
+        8,
+        8
+      ],
+      "referee": [
+        8,
+        8
+      ],
+      "match": true
+    },
+    {
+      "field": "S5.zero_counts_q1_q2",
+      "producer": [
+        7,
+        9
+      ],
+      "referee": [
+        7,
+        9
+      ],
+      "match": true
+    },
+    {
+      "field": "S5.zero_gap_diff",
+      "producer": 2,
+      "referee": 2,
+      "match": true
+    },
+    {
+      "field": "S5.zero_idx_q1_q2",
+      "producer": [
+        -1,
+        -1
+      ],
+      "referee": [
+        -1,
+        -1
+      ],
+      "match": true
+    },
+    {
+      "field": "S5.poly_diff_eq_9_u_minus_2_sq",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S5.spec_fit_err_lt_1e9",
+      "producer": true,
+      "referee": true,
+      "match": true
+    },
+    {
+      "field": "S5.exact_diff_moms",
+      "producer": [
+        0,
+        0,
+        -36,
+        -432,
+        -4068,
+        -34560
+      ],
+      "referee": [
+        0,
+        0,
+        -36,
+        -432,
+        -4068,
+        -34560
+      ],
+      "match": true
+    },
+    {
+      "field": "S5.exact_moms_q1",
+      "producer": [
+        8,
+        24,
+        96,
+        432,
+        2016,
+        9504
+      ],
+      "referee": [
+        8,
+        24,
+        96,
+        432,
+        2016,
+        9504
+      ],
+      "match": true
+    },
+    {
+      "field": "S5.exact_moms_q2",
+      "producer": [
+        8,
+        24,
+        132,
+        864,
+        6084,
+        44064
+      ],
+      "referee": [
+        8,
+        24,
+        132,
+        864,
+        6084,
+        44064
+      ],
+      "match": true
+    },
+    {
+      "field": "S5.kappa_spin",
+      "producer": "-3/19",
+      "referee": "-3/19",
+      "match": true
+    }
+  ]
+}
