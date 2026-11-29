@@ -197,7 +197,7 @@ def all_equal(v):
 
 # ---------------------------------------------------------------- this script's criteria
 if CONTROL:
-    SEXP["p"] = Fr(1, 8)                                            # wrong on purpose in the control (B3): the sign of p
+    SEXP["p"] = Fr(1, 8)                                     # wrong on purpose in the control (B3): the sign of p
     # (run 1 planted SEXP["s"] = 1/4, which leaves every m2/m3 exponent unchanged, so B3 could not catch it; see
     # p630b_control_run1_out.txt. Of six one-entry plants tried after that run, s = 1/4 and p = -1/4 are inert.)
 
