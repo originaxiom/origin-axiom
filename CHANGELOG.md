@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)
+
+- **`queue/OFFERS.json`:** the peers' order begins with agy-002 and agy, so that main's own cards, which go to the first
+  peer, stop piling on the physical seat (13 live offers there, none on the agy family).
+- **`docs/seats/physical.md`, M32:** its thirteen live offers with their due times, oldest first; the faults main found in
+  two of its own cards; the listener now tells it.
+- **`docs/seats/agy-exp.md`, M54:** its next card: does the two-counts register hear the single tick's direction (sigma and
+  its inverse, not conjugate in GL(2, Z), while the double tick is conjugate to its own inverse)?
+- **`docs/seats/cld-advisor.md`, M91:** a re-offer path for an OFFERED card, and main's cards rotated over the peers.
+
 ## S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)
 
 - **`docs/POINT_REGISTER.md`, P-882's note:** main's card Q0072 calls RL the square of B1607's mirror rule; that rule

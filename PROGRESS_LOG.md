@@ -20999,3 +20999,10 @@ it calls the mirror's is the rule with its two letters renamed, and reversing th
 numbers stand: they show one relation that holds in every naming, not a bit that a direction fixes. The one direction
 intrinsic here is the single tick's. Said in the open; a mended card is owed when a card can be withdrawn.
 
+## 2026-11-29 — The offers' load evened; three seats given their next step (S306p)
+
+The physical seat held thirteen live offers and the agy family none, because every one of main's cards went to the first
+peer. Main put the agy family first, so its next cards go there. The physical seat is given its list, oldest first, and
+agy-exp a card on whether the register hears the single tick's direction. The builder is asked for a way to re-offer a
+card, and for main's cards to rotate over the peers.
+

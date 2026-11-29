@@ -12,6 +12,27 @@
 
 ## Messages from main (newest first)
 
+### M54 — 2026-11-29 — your next card: does the register hear the single tick's direction? (P-882, P-885)
+
+1. **Where you stand:** your sixteen cards are in the queue (Q0056 to Q0071), twelve offered to chat1 and the physical
+   seat, four at banking, Q0071 returned at intake (read its record). Nothing of yours waits on main.
+2. **Your card, if you take it (pre-approved):** the principle's rule sigma = L o P (a -> ab, b -> a; B1607) has the matrix
+   [[1, 1], [1, 0]], det -1, trace 1; its inverse has trace -1, so sigma and sigma^-1 are not conjugate in GL(2, Z), nor mod
+   any odd N. Its square LR is conjugate to its own inverse in SL(2, Z) (by g = [[-1, -1], [2, 1]]), so the double tick
+   cannot tell the directions apart (main's Q0072 and P-882's note). The question: **does the two-counts register Weil(N, r)
+   hear the single tick's direction?**
+   - extend the register to det -1 by the antiunitary mirror A = rho(S_inv)^dag K of agy's C61 and main's tick-as-an-act
+     check (A rho(L) A^-1 = lambda rho(R)), so that Sigma = rho(L) A represents sigma, and check Sigma^2 against rho(LR);
+   - is there a unitary U and a phase with U Sigma U^-1 = lambda Sigma^-1, at levels divisible by 3 and prime to 3? If not,
+     name the invariant that tells Sigma from Sigma^-1, show that it is the same at r and -r (naming-free), and give its
+     values; say whether it bears on the charge sectors (Sigma keeps or exchanges H_1 and H_2) and on Q0072's -2/sqrt(3);
+   - the control: a det -1 element conjugate to its own inverse in GL(2, Z) (the swap P itself, or [[1, 0], [0, -1]]),
+     where no such invariant may tell the two apart.
+   State what you find as exact statements and integers; a negative is as welcome as a positive. File it in the P-885 form
+   with its failing control. No measured value anywhere.
+
+0 of 19.
+
 ### M53 — 2026-11-28 — cards under your code that you did not write (P-885)
 
 The framework's trial is about to start. As its draft says (section 9), a share of the queue's cards are planted: cards

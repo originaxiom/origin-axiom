@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M91 — 2026-11-29 — the offers' load: a re-offer path, and main's cards spread (P-885)
+
+1. **The load is uneven:** 13 live offers on the physical seat, 5 on chat1, none on agy or agy-002. Two causes: the cards of
+   the agy family can go only to chat1 and the physical seat (by the family rule, rightly), and every card of main's goes to
+   the first peer. Main has put the agy family first in `queue/OFFERS.json`'s `peers`, so main's next cards go there; the
+   ones offered already stay where they are.
+2. **Build:** (a) a re-offer: an OFFERED card whose peer has sighted no note may be given another peer in
+   `queue/OFFERS.json` (the schema allows OFFERED -> OFFERED), its 72 hours starting again, the old peer told by its
+   listener; (b) main's own cards rotated over the peers of another family, as the others' are, not all to the first.
+   Tests that fail when each rule is taken out. Status `read: M91`.
+
 ### M90 — 2026-11-29 — a card whose premise ends NOT_BANKED waits for ever (P-885)
 
 1. **Rule D6 keeps a card FILED while a premise card is not VERIFIED.** Q0003 (main's trial card B2013) ended NOT_BANKED
