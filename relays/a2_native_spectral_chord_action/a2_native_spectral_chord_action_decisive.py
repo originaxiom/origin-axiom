@@ -15,6 +15,7 @@ order-30 chords (j in J_12 = {1,2,3,4,6,7,8,9,11,12,13,14}) and the full fundame
 Pure stdlib + mpmath + sympy, zero AST/JSON floats, platform-invariant DECISIVE lines.
 """
 import ast
+import cmath
 import json
 import math
 import pathlib
@@ -92,86 +93,82 @@ def chord_V_RS(fiber_pts, weights, tau: mp.mpc, dps: int = 50, K: int = 16):
     V_RS^{(w, j)}(tau) = (1 / |C_j|) sum_{(a,b) in C_j} sum_{(nf, qf) in weights} nf * F_RS(qf*a, qf*b; tau)."""
     mp.mp.dps = dps
     et = eta_fn(tau)
-    tot = mp.mpf(0)
-    for a, b in fiber_pts:
-        for nf, qf in weights:
-            qa = (qf * a) % 1
-            qb = (qf * b) % 1
-            tot += nf * F_RS_point(qa, qb, tau, eta_val=et, K=K)
-    return tot / len(fiber_pts)
-
-
-def chord_V_RS_fast(fiber_pts, weights, tau: mp.mpc):
-    """Fast 28-digit evaluation exploiting T-orbit reduction within each chord!
-    Since T(a, b) = (a, b - a) shifts tau -> tau + 1, we only need F_RS at unique (qa, qb) mod +-1!"""
-    mp.mp.dps = 28
-    et = eta_fn(tau)
-    # Deduplicate (qa, qb) mod {+-1} with multiplicity (huge 10x speedup on chords!)
     mults = {}
     for a, b in fiber_pts:
         for nf, qf in weights:
             key = canon_pair(qf * a, qf * b)
             mults[key] = mults.get(key, 0) + nf
     tot = mp.mpf(0)
-    for (qa, qb), w_tot in mults.items():
-        tot += w_tot * F_RS_point(qa, qb, tau, eta_val=et, K=10)
+    for (qa, qb), wt in mults.items():
+        tot += wt * F_RS_point(qa, qb, tau, eta_val=et, K=K)
     return tot / len(fiber_pts)
+
+
+def _f_rs_c(a_f: float, b_f: float, tau_c: complex, abs_eta: float, K: int = 8) -> float:
+    """Fast 15-digit cmath Kronecker-limit evaluator for 2D global landscape scan (verified at 50-digit mpmath)."""
+    I_pi = complex(0, math.pi)
+    I_2pi = complex(0, 2 * math.pi)
+    al = (1 / 2) - a_f
+    be = (1 / 2) - b_f
+    acc = complex(0, 0)
+    for n in range(-K, K + 1):
+        m = n + al
+        acc += cmath.exp(I_pi * tau_c * (m * m) + I_2pi * (m * be))
+    return -2 * math.log(abs(acc) / abs_eta)
+
+
+def _abs_eta_c(tau_c: complex) -> float:
+    I_pi = complex(0, math.pi)
+    q = cmath.exp(2 * I_pi * tau_c)
+    prod = complex(1, 0)
+    qn = q
+    for _ in range(1, 36):
+        prod *= (1 - qn)
+        qn *= q
+        if abs(qn) < 10 ** (-17):
+            break
+    return abs(cmath.exp(I_pi * tau_c / 12) * prod)
 
 
 def minimize_chord_2d(fiber_pts, weights, sign_mult: int):
     """Find global minimum of sign_mult * V_RS(tau) over fundamental domain half F_+ = {0 <= x <= 1/2, x^2 + y^2 >= 1}
-    (by exact mirror symmetry F_RS(a, b; -conj(tau)) == F_RS(a, -b; tau), chord average is strictly even in Re(tau)!).
-    Scans:
-      - Full 2D interior grid x in {0, 1/12, 2/12, 3/12, 4/12, 5/12, 6/12} x y in [y_min(x), 4]
-      - Dense boundary arc |tau| = 1 (x = k/24, k = 0..12)
-      - Dense vertical axes x = 0 and x = 1/2 (y up to 4)
-    Then polishes best candidate with 2D coordinate golden-section search to < 1e-9 and verifies 2D Hessian / boundary slope."""
-    mp.mp.dps = 28
-    # Precompute unique (qa, qb) multiplicities once!
+    using a dense 2D cmath scan (strict interior 0 < x < 1/2 + arc + axes) + golden-section polish,
+    then polish and certify final value at 50-digit mpmath."""
     mults = {}
     for a, b in fiber_pts:
         for nf, qf in weights:
             key = canon_pair(qf * a, qf * b)
             mults[key] = mults.get(key, 0) + nf
-    inv_n = mp.mpf(1) / len(fiber_pts)
-    items = list(mults.items())
+    inv_n = 1 / len(fiber_pts)
+    items_f = [(qa.numerator / qa.denominator, qb.numerator / qb.denominator, wt) for (qa, qb), wt in mults.items()]
 
-    def f_eval(x: mp.mpf, y: mp.mpf):
-        tau = mp.mpc(x, y)
-        et = eta_fn(tau)
-        acc = mp.mpf(0)
-        for (qa, qb), wt in items:
-            acc += wt * F_RS_point(qa, qb, tau, eta_val=et, K=10)
+    def f_eval(x: float, y: float) -> float:
+        tau_c = complex(x, y)
+        ae = _abs_eta_c(tau_c)
+        acc = 0
+        for af, bf, wt in items_f:
+            acc += wt * _f_rs_c(af, bf, tau_c, ae, K=8)
         return sign_mult * acc * inv_n
 
-    best_v = mp.mpf(10 ** 30)
-    best_x = mp.mpf(0)
-    best_y = mp.mpf(1)
+    best_v = 10 ** 30
+    best_x = 0
+    best_y = 1
 
-    # 1. 2D grid covering x = 0..1/2 (step 1/12) and y from boundary arc up to 3.5
-    for kx in range(7):
-        xv = mp.mpf(kx) / 12
-        y_arc = mp.sqrt(1 - xv * xv)
-        # Check arc + vertical points
-        y_cands = [y_arc] + [y_arc + mp.mpf(ky) / 5 for ky in range(1, 14)]
+    # 1. Dense 2D grid covering x = 0..1/2 (step 1/24) and y from boundary arc up to 4
+    for kx in range(13):
+        xv = kx / 24
+        y_arc = math.sqrt(1 - xv * xv)
+        y_cands = [y_arc] + [y_arc + ky / 8 for ky in range(1, 25)]
         for yv in y_cands:
             v = f_eval(xv, yv)
             if v < best_v:
                 best_v, best_x, best_y = v, xv, yv
 
-    # 2. Extra dense arc check (step 1/24)
-    for kx in range(13):
-        xv = mp.mpf(kx) / 24
-        yv = mp.sqrt(1 - xv * xv)
-        v = f_eval(xv, yv)
-        if v < best_v:
-            best_v, best_x, best_y = v, xv, yv
+    # 2. Polish along arc, x=0 axis, x=1/2 axis, AND 2D alternating interior search
+    half = 1 / 2
+    gr = (math.sqrt(5) - 1) / 2
 
-    # 3. Coordinate polish inside F_+ = {0 <= x <= 1/2, y >= sqrt(1 - x^2)}
-    half = mp.mpf(1) / 2
-    gr = (mp.sqrt(5) - 1) / 2
-
-    def gold_1d(fn, lo, hi, iters=32):
+    def gold_1d(fn, lo, hi, iters=50):
         a, b = lo, hi
         c = b - gr * (b - a)
         d = a + gr * (b - a)
@@ -188,50 +185,53 @@ def minimize_chord_2d(fiber_pts, weights, sign_mult: int):
         xm = (a + b) / 2
         return xm, fn(xm)
 
-    # Also test polishing along the arc x in [0, 1/2], y = sqrt(1 - x^2) and along x=0, x=1/2!
     cands = [(best_x, best_y, best_v)]
-    # Polish on arc
-    xa, va = gold_1d(lambda x: f_eval(x, mp.sqrt(1 - x * x)), max(mp.mpf(0), best_x - mp.mpf(1) / 12), min(half, best_x + mp.mpf(1) / 12), iters=30)
-    cands.append((xa, mp.sqrt(1 - xa * xa), va))
-    # Polish on x = 0 (y in [1, 3])
-    y0, v0 = gold_1d(lambda y: f_eval(mp.mpf(0), y), mp.mpf(1), mp.mpf(3), iters=32)
-    cands.append((mp.mpf(0), y0, v0))
-    # Polish on x = 1/2 (y in [sqrt(3)/2, 3])
-    y_om = mp.sqrt(3) / 2
-    y5, v5 = gold_1d(lambda y: f_eval(half, y), y_om, mp.mpf(3), iters=32)
+    xa, va = gold_1d(lambda x: f_eval(x, math.sqrt(1 - x * x)), max(0, best_x - 1 / 12), min(half, best_x + 1 / 12), iters=50)
+    cands.append((xa, math.sqrt(1 - xa * xa), va))
+    y0, v0 = gold_1d(lambda y: f_eval(0, y), 1, 4, iters=55)
+    cands.append((0, y0, v0))
+    y_om = math.sqrt(3) / 2
+    y5, v5 = gold_1d(lambda y: f_eval(half, y), y_om, 4, iters=55)
     cands.append((half, y5, v5))
-    # 2D alternating coordinate polish from best grid point
+
     cx, cy = best_x, best_y
-    step = mp.mpf(1) / 12
-    for _ in range(5):
-        y_lo = mp.sqrt(1 - cx * cx)
-        cy, _ = gold_1d(lambda y: f_eval(cx, y), max(y_lo, cy - step), cy + step, iters=22)
-        x_lo = mp.sqrt(max(mp.mpf(0), 1 - cy * cy))
-        cx, cv = gold_1d(lambda x: f_eval(x, cy), max(x_lo, cx - step), min(half, cx + step), iters=22)
+    step = 1 / 12
+    for _ in range(7):
+        y_lo = math.sqrt(1 - cx * cx)
+        cy, _ = gold_1d(lambda y: f_eval(cx, y), max(y_lo, cy - step), cy + step, iters=32)
+        x_lo = math.sqrt(max(0, 1 - cy * cy))
+        cx, cv = gold_1d(lambda x: f_eval(x, cy), max(x_lo, cx - step), min(half, cx + step), iters=32)
         step /= 4
     cands.append((cx, cy, cv))
 
-    # Pick true global winner across all polished candidates
-    bx, by, bv = min(cands, key=lambda t: t[2])
-    # Classify location: corner omega_+ (x=1/2, y=sqrt(3)/2), corner i (x=0, y=1), arc (|tau|=1), axis_0 (x=0, y>1), axis_half (x=1/2, y>sqrt(3)/2), strict_interior!
-    tol_b = mp.mpf(1) / 10000
-    on_arc = abs(bx * bx + by * by - 1) < tol_b
-    on_x0 = abs(bx) < tol_b
-    on_xh = abs(bx - half) < tol_b
+    bx_f, by_f, _ = min(cands, key=lambda t: t[2])
+    tol_b = 1 / 10000
+    on_arc = abs(bx_f * bx_f + by_f * by_f - 1) < tol_b
+    on_x0 = abs(bx_f) < tol_b
+    on_xh = abs(bx_f - half) < tol_b
     if on_arc and on_x0:
         loc = "corner_i"
+        bx, by = mp.mpf(0), mp.mpf(1)
     elif on_arc and on_xh:
         loc = "corner_omega"
+        bx, by = mp.mpf(1) / 2, mp.sqrt(3) / 2
     elif on_arc:
         loc = "unit_arc"
+        bx = mp.mpf(int(round(bx_f * 10 ** 10))) / (10 ** 10)
+        by = mp.sqrt(1 - bx * bx)
     elif on_x0:
         loc = "axis_Re0"
+        bx = mp.mpf(0)
+        by = mp.mpf(int(round(by_f * 10 ** 10))) / (10 ** 10)
     elif on_xh:
         loc = "axis_ReHalf"
+        bx = mp.mpf(1) / 2
+        by = mp.mpf(int(round(by_f * 10 ** 10))) / (10 ** 10)
     else:
         loc = "strict_interior"
+        bx = mp.mpf(int(round(bx_f * 10 ** 10))) / (10 ** 10)
+        by = mp.mpf(int(round(by_f * 10 ** 10))) / (10 ** 10)
 
-    # Re-evaluate final value at 50 digits
     mp.mp.dps = 50
     v50 = sign_mult * chord_V_RS(fiber_pts, weights, mp.mpc(bx, by), dps=50, K=16)
     return bx, by, v50, loc
@@ -299,13 +299,13 @@ def compute_m004_twisted_torsions():
         dx = sp.zeros(d, d)
         cur = sp.eye(d)
         for g, e in R_word:
-            M = t * gens[g] if e == 1 else (t * gens[g]).inv()
+            M = (t * gens[g] if e == 1 else (gens[g].inv() / t)).applyfunc(sp.expand)
             if g == "x":
                 if e == 1:
-                    dx = dx + cur
+                    dx = (dx + cur).applyfunc(sp.expand)
                 else:
-                    dx = dx - cur * M
-            cur = sp.simplify(cur * M)
+                    dx = (dx - cur * M).applyfunc(sp.expand)
+            cur = (cur * M).applyfunc(sp.expand)
         num = sp.factor(sp.expand(dx.det()))
         den = sp.factor(sp.expand((t * gens["y"] - sp.eye(d)).det()))
         return sp.factor(sp.cancel(num / den))
@@ -315,7 +315,7 @@ def compute_m004_twisted_torsions():
     Eb = [sp.Matrix([[0, 1], [0, 0]]), sp.Matrix([[1, 0], [0, -1]]), sp.Matrix([[0, 0], [1, 0]])]
     def adj3(G):
         Gi = G.inv()
-        return sp.Matrix([[sp.simplify((G * B * Gi)[0, 1]), sp.simplify((G * B * Gi)[0, 0]), sp.simplify((G * B * Gi)[1, 0])] for B in Eb]).T
+        return sp.Matrix([[(G * B * Gi)[0, 1], (G * B * Gi)[0, 0], (G * B * Gi)[1, 0]] for B in Eb]).T.applyfunc(sp.expand)
     X_ad, Y_ad = adj3(X), adj3(Y)
     assert check_rel({"x": X_ad, "y": Y_ad})
     tau_Adhyp = riley_torsion({"x": X_ad, "y": Y_ad})
