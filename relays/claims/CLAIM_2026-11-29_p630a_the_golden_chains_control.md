@@ -35,8 +35,8 @@
 - failing control: python3 relays/chat1_2026-11-29_p630_refile/p630a_check.py --control
 - second computation: none that shares no code. The chain is built here from B220's rule, not from main's code. The
   per-size table prints the amplitudes' absolute values, so the output does not depend on the eigensolver's signs;
-  its full hash still differed in this seat's sandboxed rerun (7351df5c37a72335), in floating digits of information
-  lines, while the decisive lines were the same
+  its full hash still differed in this seat's sandboxed rerun (7351df5c37a72335), while the decisive lines were the
+  same
 - already on main?: topic_sweep.py at 150453c4d: "deviation spectrum|deviation direction", no arc and P-630's own
   row. B220 and B222 hold the chain's c and content, not a deviation read-out
 - what would make it fail: momentum sectors that do not make the full spectrum (G1); levels other than the ones named
