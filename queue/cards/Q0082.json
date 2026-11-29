@@ -5,7 +5,7 @@
  "commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
  "card_path": "relays/claims/CLAIM_2026-11-25_whole_instrument_m12_covariance_and_cube_churn.md",
  "title": "M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem",
- "status": "AT_BANKING",
+ "status": "WITHDRAWN",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-29T13:03:46Z",
+   "status": "WITHDRAWN",
+   "by": "fam3-v1-high-02",
+   "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0082.json on agy/self-consistent-loop-2026-11-11 at 25fa5c41a: Withdrawn before banking seals to refile with corrected Dedekind eta exponent q^(1/12) for q = exp(i pi t) addressing fam2-v1-unset-01 peer note on Q0082."
   }
  ]
 }

@@ -5,7 +5,7 @@
  "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul6_all_k_mackey_marker_weil_unification_and_amphicheiral_torsor.md",
  "title": "Stabiliser jump |Stab_{G_5}(3,3,3)| = 9 at mod 243, all-k Mackey equivalence l^2(O_{3^k}) x Weil_3^+(+1) ~= B_1^(k) preserving the unique {-3, 0, +3} chiral marker through mod 243, Weil_3^- spinor marker, and m004 Pin(3) amphicheiral torsor",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-29T13:03:46Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ]
 }

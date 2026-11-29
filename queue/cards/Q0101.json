@@ -1,0 +1,22 @@
+{
+ "id": "Q0101",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+ "card_path": "relays/claims/CLAIM_2026-11-29_ul8_route1_mostow_boundary_cusp_jacobi_hierarchy_and_torsor_readout.md",
+ "title": "Zero-parameter Route I readout at Mostow cusp tau_cusp = 2 i sqrt(3) on primitive [6, 6, 6] torsion unblocks < 10^-3 hierarchy (vs > 0.014 order-3 W(M) churn), 3.90% lepton-down split, and 1-bit Jarlskog torsor (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0089"
+ ],
+ "history": [
+  {
+   "at": "2026-11-29T13:03:46Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0089"
+  }
+ ]
+}

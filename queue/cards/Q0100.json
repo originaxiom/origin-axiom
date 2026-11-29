@@ -1,0 +1,22 @@
+{
+ "id": "Q0100",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+ "card_path": "relays/claims/CLAIM_2026-11-29_ul6_all_k_mackey_marker_weil_unification_and_amphicheiral_torsor.md",
+ "title": "Stabiliser jump |Stab_{G_5}(3,3,3)| = 9 at mod 243, all-k Mackey equivalence l^2(O_{3^k}) x Weil_3^+(+1) ~= B_1^(k) preserving {-3, 0, +3}, Weil_3^- spinor marker, and order-4 m004 Pin(3) amphicheiral torsor (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0087"
+ ],
+ "history": [
+  {
+   "at": "2026-11-29T13:03:46Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0087"
+  }
+ ]
+}

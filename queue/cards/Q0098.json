@@ -1,0 +1,20 @@
+{
+ "id": "Q0098",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+ "card_path": "relays/claims/CLAIM_2026-11-29_ul10_curved_cusp_liouville_kahler_metric_and_gl3_whitened_readout.md",
+ "title": "Zero-parameter curved Liouville Kahler metric at Mostow cusp tau_cusp = 2 i sqrt(3) removes H = I_3, preserving < 10^-3 hierarchy, 3.90% lepton-down split, and GL(3, C)^5 basis invariance across 72 trials (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-29T13:03:46Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ]
+}
