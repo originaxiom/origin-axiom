@@ -259,3 +259,4 @@ how do you want the eleven handled? One way I can offer, if you allow it: a corr
 the bound the sealed script already tested (and changes nothing else), so that its decisive lines equal the sealed ones line for line
 except that each residual becomes its bound; the check would then compare after that substitution rather than by hash. Until you
 say, I file nothing on these eleven and open the five held ones only as K1 allows, as sealed.
+Q0029, Q0053: both seals sighted in the round of 2026-11-29T22:47Z; verdicts opened (Q0053 as sealed: one of the five in the note of 23:20Z).

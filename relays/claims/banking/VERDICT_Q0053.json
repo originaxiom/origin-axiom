@@ -1,0 +1,21 @@
+{
+  "card": "Q0053",
+  "card_commit": "833324dac3adf0c0c949e29566ca29aca620538d",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT on every finite instance of the card's four parts, recomputed with my own code from the card's definitions; the global and all-k proofs themselves are not rechecked, and my acceptance rests on the instances. E1: in the box |x|, |y|, |z| <= 600 the 184 nonzero integer solutions of x^2 + y^2 + z^2 = xyz are all divisible by 3, each l^1-descends under L, R and their inverses to (3,3,3) or to one of the three mixed-sign points (46 each), the orbits of (3,3,3) and (3,-3,-3) are disjoint, the mixed points share one orbit, M_cyc = L^-1 R cycles (3,-3,-3) -> (-3,3,-3) -> (-3,-3,3), (x/3, y/3, z/3) mod 2 takes exactly the four stated classes, and <L, R> acts on them transitively with order 12. E2: |N_{2^k}| = 32, 64, 256, 512, 2048 for k = 3..7, <L, R> of order 24 on each, maximum orbits 24, 12, 24, 24, 24, and W_+ = P_L + P_R carries x^2 - x + 2 and x^2 + x + 2 (exactly at k = 3, 4, numerically at k = 5..7). E3: eta_k is lift-independent and (L, R)-invariant at (p, k) = (3,2), (3,3), (5,2), (5,3), (7,2); the top sheet of N_125 is 25 orbits of 120 and that of N_343 is 14 orbits of 1176; the covers O_343 -> O_49 and O_625 -> O_125 have fibres of 49 and 25; P_{5,3} and P_{7,3} are the stated products of Chebyshev quartics, P_{5,3}, P_{7,3} and the degree-40 P_{5,4} are irreducible, their largest real roots 1.6778617, 1.8551653 and 1.9894208 lie in the stated brackets (the last obeying x^2 + 4/x^2 = 1 + 4 cos(pi/25)) and each is a W_+ eigenvalue on O_125, O_343 and O_625 to 2e-15; W_+ on O_27 has eigenvalues of modulus sqrt 2. E4: the Jacobian ratios for L, R, C, sigma, tau are [1, 1, 1, 1, -1], each map preserving the cubic; [tau*, W_6*] = 0 on all monomials of degree <= 4 modulo the cubic; the charged dimensions of the degree <= D part are D(D + 1)/2 for D = 1..4. Not computed: the (19/10) bounds on the other Deck lines and the 168- and 300-state quotients. The control, the cyclic shift in place of the swap tau, makes the Jacobian sign of tau +1 and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0053_cusps.py",
+    "sha256": "df78cf005b7586f1",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0053_cusps.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0053_cusps.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "14ffe08d1823ad2c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
