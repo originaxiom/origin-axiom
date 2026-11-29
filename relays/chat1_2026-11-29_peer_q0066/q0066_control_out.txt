@@ -1,0 +1,14 @@
+  G_2: 8 points, order 4
+  G_3: 72 points, order 12
+  G_4: 648 points, order 36
+  G_5: 5832 points, order 108
+DECISIVE: Q1 |G_2| = 4; d_3, d_4, d_5 = [1, 1, 1]; the seven ranks sum to 40; as the card says: False
+  mod 27: object 72 points, top 5.000000000, rate 4.425902265, law at M = 3 5.291502622, symmetric False: False
+  mod 125: object 120 points, top 5.000000000, rate 4.788701920, law at M = 5 5.739710089, symmetric False: False
+  mod 343: object 1176 points, top 5.000000000, rate 4.891556943, law at M = 7 5.866472695, symmetric False: False
+  mod 1331: object 2904 points, top 5.000000000, rate 4.955925845, law at M = 11 5.945745334, symmetric False: False
+  mod 2197: object 4056 points, top 5.000000000, rate 4.968421972, law at M = 13 5.961129849, symmetric False: False
+  mod 81: object 648 points, top 5.000000000, rate 4.934240640, law at M = 9 5.919044005, symmetric False: False
+  mod 625: object 3000 points, top 5.000000000, rate 4.991450385, law at M = 25 5.989477041, symmetric False: False
+DECISIVE: Q2 the rate equals 2 sqrt(5 + 4 cos(pi/M)) at M = 3, 5, 7, 11, 13, 9, 25 within 1e-9: False
+CONTROL: the checks caught the errors made on purpose (Q1 and Q2 each fail: True)

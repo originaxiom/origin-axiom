@@ -1,0 +1,14 @@
+  G_2: 8 points, order 24
+  G_3: 72 points, order 216
+  G_4: 648 points, order 1944
+  G_5: 5832 points, order 52488
+DECISIVE: Q1 |G_2| = 24; d_3, d_4, d_5 = [2, 2, 3]; the seven ranks sum to 40; as the card says: True
+  mod 27: object 72 points, top 6.000000000, rate 5.291502622, law at M = 3 5.291502622, symmetric True: True
+  mod 125: object 120 points, top 6.000000000, rate 5.739710089, law at M = 5 5.739710089, symmetric True: True
+  mod 343: object 1176 points, top 6.000000000, rate 5.866472695, law at M = 7 5.866472695, symmetric True: True
+  mod 1331: object 2904 points, top 6.000000000, rate 5.945745334, law at M = 11 5.945745334, symmetric True: True
+  mod 2197: object 4056 points, top 6.000000000, rate 5.961129849, law at M = 13 5.961129849, symmetric True: True
+  mod 81: object 648 points, top 6.000000000, rate 5.919044005, law at M = 9 5.919044005, symmetric True: True
+  mod 625: object 3000 points, top 6.000000000, rate 5.989477041, law at M = 25 5.989477041, symmetric True: True
+DECISIVE: Q2 the rate equals 2 sqrt(5 + 4 cos(pi/M)) at M = 3, 5, 7, 11, 13, 9, 25 within 1e-9: True
+DECISIVE: VERDICT: the card holds where this seat checks it (Q1-Q2): True; failing: []
