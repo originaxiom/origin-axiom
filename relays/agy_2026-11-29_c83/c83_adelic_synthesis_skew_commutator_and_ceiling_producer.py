@@ -688,9 +688,9 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
     tol60 = mp.mpf(10) ** (-60)
     w_mp = (-mp.mpf(1) + i_mp * mp.sqrt(3)) / mp.mpf(2)
     SCALE6 = 10 ** 6
-    eps_sturm = sp.Rational(1, 10 ** 70)
+    eps_sturm = sp.Rational(1, 10 ** 25)
 
-    def sturm_cond_and_exact_mp(P_h):
+    def sturm_cond_and_distinct_sigs_mp(P_h):
         sqf_expr = sp.Integer(1)
         for fac_p, _ in sp.factor_list(P_h.as_expr())[1]:
             sqf_expr *= fac_p
@@ -705,18 +705,38 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
         c_hi = mp.sqrt((mp.mpf(max_hi.p) / mp.mpf(max_hi.q)) / (mp.mpf(min_lo.p) / mp.mpf(min_lo.q)))
         b_lo = int(mp.floor(c_lo * SCALE6))
         b_hi = int(mp.ceil(c_hi * SCALE6))
-        assert b_hi - b_lo == 1 and abs(c_hi - c_lo) < mp.mpf(10) ** (-65)
-        return [b_lo, b_hi], (c_lo + c_hi) / mp.mpf(2)
+        assert b_hi - b_lo == 1
+        # Polish all distinct roots of sqf_poly to 80 digits via 6 scalar Newton steps from Sturm midpoints:
+        cfs_sqf = [mp.mpf(c.p) / mp.mpf(c.q) for c in sqf_poly.all_coeffs()]
+        deg_s = len(cfs_sqf) - 1
+        polished_sigs = []
+        for (r_lo, r_hi), _ in ivs:
+            xr = (mp.mpf(r_lo.p) / mp.mpf(r_lo.q) + mp.mpf(r_hi.p) / mp.mpf(r_hi.q)) / mp.mpf(2)
+            for _ in range(6):
+                pv = mp.mpf(0)
+                dpv = mp.mpf(0)
+                for idx_c, cf in enumerate(cfs_sqf):
+                    pv = pv * xr + cf
+                    if idx_c < deg_s:
+                        dpv = dpv * xr + mp.mpf(deg_s - idx_c) * cf
+                xr = xr - pv / dpv
+            polished_sigs.append(mp.sqrt(xr))
+        polished_sigs.sort(reverse=True)
+        return [b_lo, b_hi], polished_sigs, polished_sigs[0] / polished_sigs[-1]
 
     cond_Y1_q = []
     cond_Y2_q = []
+    dist_sigs_Y1 = []
+    dist_sigs_Y2 = []
     exact_kappa_Y1 = []
     exact_kappa_Y2 = []
     for q in (0, 1, 2):
-        b1, k1_mp = sturm_cond_and_exact_mp(p_H1_list[q])
-        b2, k2_mp = sturm_cond_and_exact_mp(p_H2_list[q])
+        b1, ds1, k1_mp = sturm_cond_and_distinct_sigs_mp(p_H1_list[q])
+        b2, ds2, k2_mp = sturm_cond_and_distinct_sigs_mp(p_H2_list[q])
         cond_Y1_q.append(b1)
         cond_Y2_q.append(b2)
+        dist_sigs_Y1.append(ds1)
+        dist_sigs_Y2.append(ds2)
         exact_kappa_Y1.append(k1_mp)
         exact_kappa_Y2.append(k2_mp)
 
@@ -799,32 +819,34 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
         H4 = H2 * H2
         return [mp.re(mp_tr(H_m)), mp.re(mp_tr(H2)), mp.re(mp_tr(H3)), mp.re(mp_tr(H4))]
 
-    def mp_cond_via_rqi(H_m, dim_n):
-        # Independent non-privileged seed vectors for Hermitian power + Rayleigh-quotient iteration:
-        v_hi = mp.matrix([[mp.mpf(r + 1) + i_mp * mp.mpf((2 * r + 1) % 5)] for r in range(dim_n)])
-        for _ in range(75):
-            v_hi = H_m * v_hi
-            v_hi = v_hi / mp.norm(v_hi)
-        l_max = mp.re((v_hi.H * H_m * v_hi)[0, 0])
-
-        H_inv = H_m ** (-1)
-        v_lo = mp.matrix([[mp.mpf((3 * r + 2) % 7 + 1) - i_mp * mp.mpf(r + 1)] for r in range(dim_n)])
-        for _ in range(75):
-            v_lo = H_inv * v_lo
-            v_lo = v_lo / mp.norm(v_lo)
-        l_min = mp.mpf(1) / mp.re((v_lo.H * H_inv * v_lo)[0, 0])
-
-        shift_eps = mp.mpf(10) ** (-45)
-        for _ in range(4):
-            w_hi = mp.lu_solve(H_m - (l_max + shift_eps) * mp.eye(dim_n), v_hi)
-            v_hi = w_hi / mp.norm(w_hi)
-            l_max = mp.re((v_hi.H * H_m * v_hi)[0, 0])
-            w_lo = mp.lu_solve(H_m - (l_min - shift_eps) * mp.eye(dim_n), v_lo)
-            v_lo = w_lo / mp.norm(w_lo)
-            l_min = mp.re((v_lo.H * H_m * v_lo)[0, 0])
-
-        res_ok = (mp.norm(H_m * v_hi - l_max * v_hi) < tol60 and mp.norm(H_m * v_lo - l_min * v_lo) < tol60)
-        return mp.sqrt(l_max / l_min), res_ok
+    def mp_distinct_sigs_lanczos(H_m, dim_n):
+        # Hermitian Lanczos with twice-reorthogonalized Gram-Schmidt: terminates exactly at minimal-polynomial degree <= 11!
+        v0 = mp.matrix([[mp.mpf((k * 5 + 3) % 11 + 1) + i_mp * mp.mpf((k * 7 + 1) % 13 - 6)] for k in range(dim_n)])
+        v0 = v0 / mp.norm(v0)
+        Q_l = [v0]
+        alphas = []
+        betas = []
+        for j_l in range(dim_n):
+            w_l = H_m * Q_l[j_l]
+            aj = mp.re((Q_l[j_l].H * w_l)[0, 0])
+            alphas.append(aj)
+            for _ in range(2):
+                for qk in Q_l:
+                    w_l = w_l - ((qk.H * w_l)[0, 0]) * qk
+            bj = mp.norm(w_l)
+            if bj < mp.mpf(10) ** (-45):
+                break
+            betas.append(bj)
+            Q_l.append(w_l / bj)
+        m_l = len(alphas)
+        T_l = mp.matrix(m_l, m_l)
+        for j_l in range(m_l):
+            T_l[j_l, j_l] = alphas[j_l]
+            if j_l + 1 < m_l:
+                T_l[j_l, j_l + 1] = betas[j_l]
+                T_l[j_l + 1, j_l] = betas[j_l]
+        sigs = sorted([mp.sqrt(mp.re(r)) for r in mp.eigsy(T_l, eigvals_only=True)], reverse=True)
+        return sigs, sigs[0] / sigs[-1]
 
     scrambling_ok = True
     haar_count_per_sector = 5
@@ -854,8 +876,8 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
             H2_s = Y2_s * Y2_s.H
             ps1_s = mp_power_sums_4(H1_s)
             ps2_s = mp_power_sums_4(H2_s)
-            kap1_s, r1_ok = mp_cond_via_rqi(H1_s, dq_n)
-            kap2_s, r2_ok = mp_cond_via_rqi(H2_s, dq_n)
+            ds1_s, kap1_s = mp_distinct_sigs_lanczos(H1_s, dq_n)
+            ds2_s, kap2_s = mp_distinct_sigs_lanczos(H2_s, dq_n)
             K_s = i_mp * mp.sqrt(3) * (H1_s * H2_s - H2_s * H1_s)
             K2_s = K_s * K_s
             K3_s = K2_s * K_s
@@ -870,7 +892,10 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
                 and abs(abs(mp.det(Y2_s)) - det2_abs) < tol60
                 and all(abs(ps1_s[i] - ps1_base[i]) < tol60 for i in range(4))
                 and all(abs(ps2_s[i] - ps2_base[i]) < tol60 for i in range(4))
-                and r1_ok and r2_ok
+                and len(ds1_s) == len(dist_sigs_Y1[q])
+                and len(ds2_s) == len(dist_sigs_Y2[q])
+                and all(abs(ds1_s[i] - dist_sigs_Y1[q][i]) < tol60 for i in range(len(ds1_s)))
+                and all(abs(ds2_s[i] - dist_sigs_Y2[q][i]) < tol60 for i in range(len(ds2_s)))
                 and abs(kap1_s - exact_kappa_Y1[q]) < tol60
                 and abs(kap2_s - exact_kappa_Y2[q]) < tol60
                 and abs(mp.re(mp_tr(K2_s)) - mp.mpf(act_rec["tr2"][q])) < tol60
