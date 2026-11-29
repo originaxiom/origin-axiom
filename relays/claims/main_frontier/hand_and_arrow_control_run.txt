@@ -1,0 +1,77 @@
+DECISIVE: SL(2, Z): LR C = [[1, -3], [1, -2]], trace -1, lower-left +1: a rotation of order 3 turning with C
+DECISIVE: SL(2, Z): LR C^-1 = [[-3, 2], [-2, 1]], trace -2, lower-left -2: parabolic
+DECISIVE: SL(2, Z): (LR)^-1 C = [[-1, 0], [2, -1]], trace -2, lower-left +2: parabolic
+DECISIVE: SL(2, Z): (LR)^-1 C^-1 = [[0, 1], [-1, -1]], trace -1, lower-left -1: a rotation of order 3 turning with C^-1
+DECISIVE: SL(2, Z): RL C = [[1, -2], [2, -3]], trace -2, lower-left +2: parabolic
+DECISIVE: SL(2, Z): RL C^-1 = [[-2, 1], [-3, 1]], trace -1, lower-left -3: a rotation of order 3 turning with C^-1
+DECISIVE: N = 9: dims (H_0, H_1, H_2) with C at r = 1 (3, 4, 2), at r = -1 (3, 2, 4); index X = +2, -2
+DECISIVE: N = 9: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 9: X * Y forward with C 0.000000000, 0.000000000
+DECISIVE: N = 9, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = +1
+INFO: N = 9, r = 1: the three traces 1.000000000-0.000000000i, 0.000000000+1.732050808i, 1.000000000+0.000000000i
+DECISIVE: N = 15: dims (H_0, H_1, H_2) with C at r = 1 (5, 6, 4), at r = -1 (5, 4, 6); index X = +2, -2
+DECISIVE: N = 15: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 15: X * Y forward with C -0.000000000, 0.000000000
+DECISIVE: N = 15, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = -1
+INFO: N = 15, r = 1: the three traces 1.000000000+0.000000000i, -0.000000000+1.732050808i, -1.000000000+0.000000000i
+DECISIVE: N = 21: dims (H_0, H_1, H_2) with C at r = 1 (7, 8, 6), at r = -1 (7, 6, 8); index X = +2, -2
+DECISIVE: N = 21: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 21: X * Y forward with C 0.000000000, 0.000000000
+DECISIVE: N = 21, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = +1
+INFO: N = 21, r = 1: the three traces 1.000000000+0.000000000i, 0.000000000+1.732050808i, 1.000000000-0.000000000i
+DECISIVE: N = 27: dims (H_0, H_1, H_2) with C at r = 1 (9, 10, 8), at r = -1 (9, 8, 10); index X = +2, -2
+DECISIVE: N = 27: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 27: X * Y forward with C 0.000000000, -0.000000000
+DECISIVE: N = 27, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = -1
+INFO: N = 27, r = 1: the three traces 1.000000000+0.000000000i, 0.000000000+1.732050808i, -1.000000000+0.000000000i
+DECISIVE: N = 33: dims (H_0, H_1, H_2) with C at r = 1 (11, 12, 10), at r = -1 (11, 10, 12); index X = +2, -2
+DECISIVE: N = 33: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 33: X * Y forward with C -0.000000000, -0.000000000
+DECISIVE: N = 33, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = +1
+INFO: N = 33, r = 1: the three traces 1.000000000-0.000000000i, -0.000000000+1.732050808i, 1.000000000+0.000000000i
+DECISIVE: N = 45: dims (H_0, H_1, H_2) with C at r = 1 (15, 16, 14), at r = -1 (15, 14, 16); index X = +2, -2
+DECISIVE: N = 45: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 45: X * Y forward with C -0.000000000, -0.000000000
+DECISIVE: N = 45, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = +1
+INFO: N = 45, r = 1: the three traces 1.000000000-0.000000000i, 0.000000000+1.732050808i, 1.000000000+0.000000000i
+DECISIVE: N = 63: dims (H_0, H_1, H_2) with C at r = 1 (21, 22, 20), at r = -1 (21, 20, 22); index X = +2, -2
+DECISIVE: N = 63: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 63: X * Y forward with C 0.000000000, 0.000000000
+DECISIVE: N = 63, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = -1
+INFO: N = 63, r = 1: the three traces 1.000000000+0.000000000i, -0.000000000+1.732050808i, -1.000000000+0.000000000i
+DECISIVE: N = 81: dims (H_0, H_1, H_2) with C at r = 1 (27, 28, 26), at r = -1 (27, 26, 28); index X = +2, -2
+DECISIVE: N = 81: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 81: X * Y forward with C 0.000000000, 0.000000000
+DECISIVE: N = 81, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = +1
+INFO: N = 81, r = 1: the three traces 1.000000000+0.000000000i, 0.000000000+1.732050808i, 1.000000000+0.000000000i
+DECISIVE: N = 99: dims (H_0, H_1, H_2) with C at r = 1 (33, 34, 32), at r = -1 (33, 32, 34); index X = +2, -2
+DECISIVE: N = 99: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 99: X * Y forward with C -0.000000000, 0.000000000
+DECISIVE: N = 99, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = -1
+INFO: N = 99, r = 1: the three traces 1.000000000+0.000000000i, -0.000000000+1.732050808i, -1.000000000-0.000000000i
+DECISIVE: N = 135: dims (H_0, H_1, H_2) with C at r = 1 (45, 46, 44), at r = -1 (45, 44, 46); index X = +2, -2
+DECISIVE: N = 135: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 135: X * Y forward with C -0.000000000, -0.000000000
+DECISIVE: N = 135, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = -1
+INFO: N = 135, r = 1: the three traces 1.000000000+0.000000000i, 0.000000000+1.732050808i, -1.000000000+0.000000000i
+DECISIVE: N = 189: dims (H_0, H_1, H_2) with C at r = 1 (63, 64, 62), at r = -1 (63, 62, 64); index X = +2, -2
+DECISIVE: N = 189: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 189: X * Y forward with C 0.000000000, 0.000000000
+DECISIVE: N = 189, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = +1
+INFO: N = 189, r = 1: the three traces 1.000000000+0.000000000i, 0.000000000+1.732050808i, 1.000000000-0.000000000i
+DECISIVE: N = 243: dims (H_0, H_1, H_2) with C at r = 1 (81, 82, 80), at r = -1 (81, 80, 82); index X = +2, -2
+DECISIVE: N = 243: X * Y in units of 2/sqrt(3), (tick, charge rotation): LR with C +0, +0; LR with C^-1 +0, +0; (LR)^-1 with C +1, +1; (LR)^-1 with C^-1 -1, -1; RL with C +1, +1; RL with C^-1 -1, -1
+INFO: N = 243: X * Y forward with C 0.000000000, -0.000000000
+DECISIVE: N = 243, r = 1: tr rho(LR) = +1; tr rho(LR C3) = +1 i sqrt(3); tr rho(LR C3^2) = -1
+INFO: N = 243, r = 1: the three traces 1.000000000+0.000000000i, -0.000000000+1.732050808i, -1.000000000-0.000000000i
+DECISIVE: N = 7: dims with C at r = 1 (3, 2, 2); index and every tick's phase zero: True
+DECISIVE: N = 11: dims with C at r = 1 (3, 4, 4); index and every tick's phase zero: True
+DECISIVE: N = 13: dims with C at r = 1 (5, 4, 4); index and every tick's phase zero: True
+DECISIVE: N = 17: dims with C at r = 1 (5, 6, 6); index and every tick's phase zero: True
+DECISIVE: N = 19: dims with C at r = 1 (7, 6, 6); index and every tick's phase zero: True
+DECISIVE: N = 23: dims with C at r = 1 (7, 8, 8); index and every tick's phase zero: True
+DECISIVE: N = 25: dims with C at r = 1 (9, 8, 8); index and every tick's phase zero: True
+DECISIVE: N = 29: dims with C at r = 1 (9, 10, 10); index and every tick's phase zero: True
+DECISIVE: N = 31: dims with C at r = 1 (11, 10, 10); index and every tick's phase zero: True
+DECISIVE: N = 43: dims with C at r = 1 (15, 14, 14); index and every tick's phase zero: True
+the claim fails: N = 9: LR with C at r = 1 gives +0, not -1; N = 9: LR with C^-1 at r = 1 gives +0, not +1; N = 9: LR with C at r = -1 gives +0, not -1; N = 9: LR with C^-1 at r = -1 gives +0, not +1; N = 15: LR with C at r = 1 gives +0, not -1; N = 15: LR with C^-1 at r = 1 gives +0, not +1; N = 15: LR with C at r = -1 gives +0, not -1; N = 15: LR with C^-1 at r = -1 gives +0, not +1; N = 21: LR with C at r = 1 gives +0, not -1; N = 21: LR with C^-1 at r = 1 gives +0, not +1; N = 21: LR with C at r = -1 gives +0, not -1; N = 21: LR with C^-1 at r = -1 gives +0, not +1; N = 27: LR with C at r = 1 gives +0, not -1; N = 27: LR with C^-1 at r = 1 gives +0, not +1; N = 27: LR with C at r = -1 gives +0, not -1; N = 27: LR with C^-1 at r = -1 gives +0, not +1; N = 33: LR with C at r = 1 gives +0, not -1; N = 33: LR with C^-1 at r = 1 gives +0, not +1; N = 33: LR with C at r = -1 gives +0, not -1; N = 33: LR with C^-1 at r = -1 gives +0, not +1; N = 45: LR with C at r = 1 gives +0, not -1; N = 45: LR with C^-1 at r = 1 gives +0, not +1; N = 45: LR with C at r = -1 gives +0, not -1; N = 45: LR with C^-1 at r = -1 gives +0, not +1; N = 63: LR with C at r = 1 gives +0, not -1; N = 63: LR with C^-1 at r = 1 gives +0, not +1; N = 63: LR with C at r = -1 gives +0, not -1; N = 63: LR with C^-1 at r = -1 gives +0, not +1; N = 81: LR with C at r = 1 gives +0, not -1; N = 81: LR with C^-1 at r = 1 gives +0, not +1; N = 81: LR with C at r = -1 gives +0, not -1; N = 81: LR with C^-1 at r = -1 gives +0, not +1; N = 99: LR with C at r = 1 gives +0, not -1; N = 99: LR with C^-1 at r = 1 gives +0, not +1; N = 99: LR with C at r = -1 gives +0, not -1; N = 99: LR with C^-1 at r = -1 gives +0, not +1; N = 135: LR with C at r = 1 gives +0, not -1; N = 135: LR with C^-1 at r = 1 gives +0, not +1; N = 135: LR with C at r = -1 gives +0, not -1; N = 135: LR with C^-1 at r = -1 gives +0, not +1; N = 189: LR with C at r = 1 gives +0, not -1; N = 189: LR with C^-1 at r = 1 gives +0, not +1; N = 189: LR with C at r = -1 gives +0, not -1; N = 189: LR with C^-1 at r = -1 gives +0, not +1; N = 243: LR with C at r = 1 gives +0, not -1; N = 243: LR with C^-1 at r = 1 gives +0, not +1; N = 243: LR with C at r = -1 gives +0, not -1; N = 243: LR with C^-1 at r = -1 gives +0, not +1
