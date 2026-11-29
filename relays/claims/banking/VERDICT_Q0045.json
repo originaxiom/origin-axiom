@@ -1,0 +1,22 @@
+{
+ "card": "Q0045",
+ "card_commit": "9aa044b5a5636222febe5b10016dc32ad1adb215",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Main's M71 asked this seat to bank the card if its decisive lines compare nothing with a measured value. They do not: they report only the rank measure of the outputs' gradients, and this seat's lines print no output's value. This seat's own code rebuilds FR-FIB's row from main's named premises: B1821's cm_zero_line row (13 directions, 2 radii, 8 readings, per sector (m1/m3, m2/m3), |V_us|, |V_cb|, |V_ub|, J; it reads no measured number), B1691's sections and four-channel coupling, and B1667's radii column at Re tau = 1/4. The sections R, DR, D^2R are evaluated analytically (thetas and Eisenstein series in mpmath, Serre derivatives by numerical differentiation), not from truncated q-series. Cross-check against main's own modules: at two (line, tau) points, all 416 rows agree with main's evaluator to the last bit. Neither B1825's census code nor its calibration files were opened, and nor was the producer's script, output or relay. Result: on the card's 8 lines at tau = 0.13 + 2.2i and 0.31 + 3.1i, all 3328 rows are defined (208 per line and tau), and all 3328 have the largest |sin| between two kept unit gradients above 1e-3. So f(d) = 2 on every sampled row, leaving 10 - 2 = 8 relations per branch. The gradients were taken by central differences at step 1e-5, with a log of a value below 1e-6 dropped and a gradient below 1e-8 dropped. The least largest |sin| is 0.043, on line (1/12, 0) at 0.13 + 2.2i, and 26 rows lie below 0.1, all on lines (1/12, 0) and (5/12, 1/4); every other (line, tau) has its least value at or above 0.11. Scope: this seat cannot compare those counts with the card's sealed output (K1); its lines state its own. The card's reach is the sampled rows, and so is this verdict's. The control freezes Re tau: every row then has rank one (3328 of 3328, largest |sin| 0), exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0045_own.py",
+  "sha256": "6697f900986d48d0",
+  "run_as": "python3 relays/claims/banking/q0045_own.py",
+  "control": "python3 relays/claims/banking/q0045_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "0140b135620b6cfc"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0102",
+ "card_commit": "64429c5d679ff385f6c81d97f19466e27508e14b",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: E2, E3 and part of E4 rest on objects the card names but does not define. This seat's own code, reading the claim card alone as M71 allows, recomputes what it defines. Undefined: the nine 72-dim Clifford-Mackey summands over Q_216, indexed by (m, c_2). The card does not say what m and c_2 index, how a 216-point quotient carries nine 72-dim summands (648 dims), or which holonomy W_+-^(C) and K_cusp^(C) carry on them. Nor is the active block B_{0,1}^act with charges [26, 23, 23] constructed. So the ranks of H_1, H_2, rk K_skew = [0, 21, 22], the sector traces, the j-multiplet sums, the 216-dim total [-3^12, +3^12] and kappa(Y_a|_q) cannot be recomputed from the card. To refile: the construction of the summands and of the operators on them, stated so that a reader can build them. Reproduced. E1: in the group ring of <C, sigma | C^3, sigma^2>, on reduced words C^a sigma C^b, W_+^(C) + W_-^(C) with the inverses as written equals 9 Pi_0 sigma Pi_0 - sum_r C^r sigma C^-r exactly. W_norm is +3, -3, -3 times Pi_q sigma Pi_q on q = 0, 1, 2, and Pi_0 W_+- Pi_0 = 3 Pi_0 sigma Pi_0. |O_M| = 4, 4, 16, 64 for M = 2, 4, 8, 16, with |Fix C| = 1 on each. <v_L, v_R> is transitive of order 12 by even permutations on O_2 and O_4: A_4. With C = (y, z, x) and sigma = R C^-1, L = sigma C^2 and R = sigma C hold as maps on O_5. |O_5| = 40 with charges [14, 13, 13], and all 13 charged eigenvalues of W_norm lie off the neutral spectrum (numerically, to 1e-6). One observation: the group v_L, v_R generate on O_5 has order 2853804441600, not A_5; the card's 'simple A_5' can only be PSL_2(F_5) as a matrix group, and the card should say which. Weil(5, 1) as written: G_5^2 = 5, S_5^2 = P_inv with trace +1, C_5^3 = I_5; Pi_+ carries charges [1, 1, 1] and Pi_- [0, 1, 1]; with [26, 23, 23] the tensor dims are [72, 72, 72] and [46, 49, 49] (arithmetic only, the block being undefined). E2 (the stated polynomials only): R_{K,1} = [1, 0, -8748, 177147, 0, 0] and R_{K,2} = [1, 0, -2916, 0, 2125764, 0], with cubic root sums -531441 = -3^12 and 0. Q_K is irreducible over Q, and the cubic sums of Q_K(x)^3 and Q_K(-x)^3 are -308367 and +308367, total 0. This checks the arithmetic the card reports, not that these are K_skew's characteristic factors. E4: kappa(J_Theta(omega)) lies in [2423250, 2423251] / 10^6, below 3; exp(n pi sqrt 3) lies in [230, 231], [53252, 53253], [12288743, 12288744] for n = 1, 2, 3. Premises: B1607, among the card's premises, holds the SM seat's W26; main's M71 directs banking all the same. The control puts C^2 sigma C for X in W_6: the identity fails and the sector values become 3, 0, 0, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0102_own.py",
+  "sha256": "1d47da272249936a",
+  "run_as": "python3 relays/claims/banking/q0102_own.py",
+  "control": "python3 relays/claims/banking/q0102_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "7b905da096693d9b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
