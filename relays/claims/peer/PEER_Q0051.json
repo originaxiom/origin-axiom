@@ -1,0 +1,17 @@
+{
+ "card": "Q0051",
+ "card_commit": "f1e7f307c40c38ba430ee29ce1cccb2b73c8964e",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0051/q0051_check.py",
+  "sha256": "3ed3f97f8f3b74fd",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0051/q0051_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0051/q0051_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "05aa1a2c7e852236"
+ },
+ "note": "Recomputed in other code (exact integer, rational and polynomial arithmetic, permutation groups; three nullities by singular values, cross-checked exactly) on six groups K1-K6 of the card's items; all hold. K1: the conic identity, its masked digits read as (2z - xy)^2 - (x^2 - 4)(y^2 - 4) - 4(kappa - 2) = 4(x^2 + y^2 + z^2 - xyz - (kappa + 2)), the only filling that fits X_kappa; the branchless law at every kappa for every odd prime up to 101 by direct count; #X_-2(F_3) = 1. K2: |O_15| = |O_5| = 40, |O_45| = 320, |O_63| = 224 = 8 |O_7|, |O_189| = 2016 = 72 |O_7|; |Gamma_p / Gamma_p'| = 2 at 5 and 7. K3: tau keeps the orbits, commutes with W and inverts C; O_63 pairs 8 with gcd (x^2 - 1)^2 (x^2 - 2x - 1)(x^2 + 2x - 1); O_189 pairs 663 of 671, by exact characteristic polynomials. K4: |N_3| = 12, Q_6 of 6 points with 3 fixed by C; unpaired 10 on Q_6 x O_5 and 8 on Q_6 x O_7 (moves on both factors at once), the latter's factor equal to O_189's. K5: |G_2| = 24 and d_3, d_4, d_5 = 2, 2, 3 by group orders. K6: on O_81, K_4 = (Z/9)^2; 19 dual orbits, 3 inversion-closed of size 6 and order 9; the degree-12 product as a resultant; dim ker Q_r(W_+) = 8 at r = 1, 2, 4 on all 648 dimensions, 24 exactly for the product. The masked orbit start is read as (3, 3, 3), fixed by the card's unmasked 2016 vertices mod 189 and basepoint (3, 3, 3) mod 9. Not checked: the law for p > 101, Kempner and Hall, d_6 to d_11, the all-k arguments, the 2-jet, fixed-point counts, K_4's regular action on fibers, q_hits on the Fourier blocks as such, the Mackey count, the card's controls. Disclosed: before the run the sector code was tried on O_11 and O_13 and the tower code at k = 2 (|G_2| = 24); the control's K3 error is caught by the tau check only, and K2 and K5 carry no planted error."
+}
