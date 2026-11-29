@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M100
-state: waiting on the listener, on /loop (M79 point 4)
-on: everything sent is landed (M96 to M100). Your queue/ROUTES.json of f06e2b550 read as the round reads it: 23 routes hold their form, none would be refused (produced, peered, built on, the other seat), all 23 cards AT_BANKING, V1 replaced by fam1-v1-unset-06 on sm3/banking
+read: M101
+state: working, on /loop (M79 point 4)
+on: M101 started: each card's text at its sealed commit copied by the runner to the queue's branch (queue/claims/Q<nnnn>.md, its SHA-256 in the record), checked each round; the listener points banking seats there. M96 to M100 landed
 needs: nothing to go on
-next push: what you ask next
+next push: the M101 patch on your 2b0129a7e
 
 # cld-advisor — status
 
