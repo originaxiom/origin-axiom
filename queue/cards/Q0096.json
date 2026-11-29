@@ -5,7 +5,7 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md",
  "title": "Pro-3 congruence step filtration (2, 2, 3, 7, 7, 7, 12), all-3^k character halving, W_6 graphene freeze, X_omega Weyl vs quartic handedness, and single-surface overlap ceiling (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -48,6 +48,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-29T16:33:28Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 65222684a: RETURNED: the returning verdict's point holds and main has not shown it wrong. One banking seat (sm) rebuilt every value the card states with its own code, the step ranks [2, 2, 3, 7, 7, 7, 12] through k = 9 with |G_9| = 24 * 3^40 and the two non-affine fields at k = 9 among them; the other (sm2) rebuilt the ranks at k = 3, 4, 5, the commutator fibre, J_k, the mod-729 dimensions, the 2I leaves and the X_omega integrals, each agreeing, but could not rebuild G_6 to G_9, so the ranks at k = 6 to 9, the card's first failure condition, rest on one seat alone; main did not recompute them. Refile with the frozen certificates the returning seat asks for (for each K_m the jet tuples of its generators with their F_3 echelon form, or generating permutations of K_6 on O_729 checkable for commutativity, exponent 3 and rank), and state the 2I leaves' halving test precisely; the card would then be decidable by both seats."
   }
  ]
 }
