@@ -1,0 +1,1 @@
+48e1cd52c44cc9ace3740c4b5c4682d6c79d65f0e57f91716b40271d0473583d  relays/a2_metaplectic_spin_tower_referee/referee_blind_results.json
