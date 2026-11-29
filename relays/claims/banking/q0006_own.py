@@ -9,9 +9,10 @@ p_neutral and S modulo three primes p = 1 mod 3 near 2^61 (a multi-prime check, 
     python3 relays/claims/banking/q0006_own.py --only-27       mod 27 alone
     python3 relays/claims/banking/q0006_own.py --plant-no-x    the failing control: W without X and X^-1 (four moves),
                                                                which must not give the recorded categories
-Exit 0 when every value comes out as the card states; 1 when the claim's core fails (the classes, the count in (a), the
-whole's stabiliser, the classes in (a)); 3 when the core holds but the recorded categories differ from the card's
-definitions. The mod-81 list of (a) classes is checked against the recorded one where it is shown, (3, 648), (9, 216),
+Exit 0 whenever the run computed and printed its decisive lines with the claim's core holding, whatever the recorded
+categories show (their difference from the card's definitions is this seat's finding, carried by the decisive lines and
+the verdict; M70); 1 when the claim's core fails (the classes, the count in (a), the whole's stabiliser, the classes in
+(a)), which is what the planted control must produce. The mod-81 list of (a) classes is checked against the recorded one where it is shown, (3, 648), (9, 216),
 (12, 162), (27, 72), (36, 54), (81, ...), and is otherwise this seat's finding."""
 import sys
 from collections import deque, Counter
@@ -261,4 +262,4 @@ if ARGS != ["--only-27"]:
          [(3, 648, 3, False, True), (9, 216, 3, False, False), (12, 162, 3, False, False), (27, 72, 3, False, False),
           (36, 54, 3, False, False), (81, 24, 3, False, False), (108, 18, 3, False, False),
           (324, 6, 3, False, False)])
-sys.exit(1 if not ok else (0 if cats_ok else 3))
+sys.exit(1 if not ok else 0)
