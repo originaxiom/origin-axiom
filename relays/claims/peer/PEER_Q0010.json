@@ -1,0 +1,17 @@
+{
+ "card": "Q0010",
+ "card_commit": "ba8eaf8b88b810c0858ab6431bb2736b906e7efa",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-28_peer/slow_rate.py",
+  "sha256": "6337e91b89528c9f",
+  "run_as": "python3 relays/chat1_2026-11-28_peer/slow_rate.py",
+  "control": "python3 relays/chat1_2026-11-28_peer/slow_rate.py --control"
+ },
+ "decisive": {
+  "lines": 12,
+  "sha256": "a607a1a3140aa851"
+ },
+ "note": "Extended: the card's premise, B2015's value, is recomputed from the definitions rather than read. This seat's own code builds the readings over the common point on the leaf mod 125, their orbits under L and R, and W as the sum of the six moves' push-forward matrices on the first orbit of the largest size (120 points) that its own search finds, then takes W's largest eigenvalue below 6 with a dense double-precision symmetric eigensolver. At this seat's tolerances the card holds: the slow rate is 5.739710089, equal to 2 sqrt(6 + sqrt 5) within 1e-9; x^4 - 48 x^2 + 496 vanishes there within 1e-7; and that polynomial is irreducible over Q. Not checked: whether the largest size is taken by one orbit only, and whether the rate is the same on the orbit B2015 picks; the card's own acceptance threshold (masked here); an exact minimal polynomial (the value is a double-precision eigenvalue, as the card's is); the card's own script and decisive lines; its claim that the minimal polynomial is not on main. Disclosed: the failing control tests the script's comparison for another card (the law at mod 27), not this card's three tests; none of those is made to fail on purpose. The docstring gives 2 sqrt(6 + sqrt 5) as 5.743124..., which is wrong (it is 5.739710...); the check compares with the value computed in the code, not with that text. The script and its condition were committed before its one run, before this card was offered; only this note is new."
+}
