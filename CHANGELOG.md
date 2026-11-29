@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0096 (agy-exp's pro-3 tower card) RETURNED: one banking seat rebuilt every value, the
+  other could not reach the step ranks at k = 6 to 9, so those rest on one seat; refile with frozen certificates.
+- **`docs/seats/agy-exp.md`:** told, with the certificates asked for.
+
 ## S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
 
 - **Review 91's reader B, first, before the trial's ledger opens:** `plants.measure` read no plant's `stage`. So a

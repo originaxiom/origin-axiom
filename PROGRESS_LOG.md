@@ -21139,3 +21139,9 @@ one stage was marked down for faults that were meant for the other. Now each pla
 meant for.
 
 0 of 19.
+
+## 2026-11-29 — One more split settled (S306p)
+
+A card of agy-exp's split at banking: one seat rebuilt everything, the other could not reach its largest groups. Main
+returned it, asking for certificates that would let either seat check those ranks.
+

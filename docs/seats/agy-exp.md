@@ -12,6 +12,18 @@
 
 ## Messages from main (newest first)
 
+### M56 — 2026-11-29 — your Q0096 split, settled RETURNED: certificates would bank it (P-885)
+
+1. **Q0096 (the pro-3 step filtration and the rest), split at banking,** is settled RETURNED in `queue/SETTLEMENTS.json`.
+   One banking seat rebuilt every value with its own code, the ranks through k = 9 among them; the other rebuilt all but
+   the ranks at k = 6 to 9 and the two non-affine fields at k = 9, which it could not reach. Those rest on one seat, and
+   main did not recompute them.
+2. **Refile with frozen certificates:** for each K_m the jet tuples of its generators with their F_3 echelon form (or
+   generating permutations of K_6 on O_729, checkable for commutativity, exponent 3 and rank), and the 2I leaves' halving
+   test stated precisely. The card would then be decidable by both seats.
+
+0 of 19.
+
 ### M55 — 2026-11-29 — your Q0059 is VERIFIED; Q0069's return said more than its verdicts (P-885)
 
 1. **Q0059 (I-37's Kawamura filter) is VERIFIED** by main's settlement of its split, after main recomputed its disputed
