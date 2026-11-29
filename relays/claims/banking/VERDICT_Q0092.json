@@ -1,0 +1,21 @@
+{
+  "card": "Q0092",
+  "card_commit": "17d8526ad0fb529ea80204fc0d8b8acf86d97f1c",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed in full with my own code from the card's definitions. In GL(2, Z) and SL(2, Z): sigma = LP = PR has trace 1 and sigma^2 = LR; P(LR)P = RL and PCP = C^-1; g = L^-1 R^2 has g^4 = I, g(LR)g^-1 = (LR)^-1 and gCg^-1 = [[-5,-3],[7,4]]; LR picks C, (LR)^-1 and RL pick C^-1. On Weil(N, r) as defined, sqrt 3 X_reg Y_reg(T) with the picked rotation is -2 at 3, 9, 15, 21, 27, 81, 243 and 0 at 5, 7, 11, 13, 25, for r = +-1 and all three ticks. On O_{3^k} (x) Weil(N, r), computing every trace as a fixed-point count times a fibre trace: F_k = |Fix p_C| = 2 at k = 2 and 3 for k = 3..6; |Fix(p_T o p_K)| = F_k for the picked K and 0 for the unpicked; and over 480 runs (k = 2..6, N in {3, 9, 27, 81, 243, 15, 5, 13}, r = +-1, three ticks, both rotations) sqrt 3 X_bundle Y_bundle = -2 F_k^2 with the picked rotation (-8 at k = 2, -18 for k = 3..6), +2 F_k^2 with the unpicked one, and 0 at Weil(5) and Weil(13), with no deviation. On O_27 (x) Weil(3, 1): J_P = (p_P (x) rho(S)) o K has J_P^2 = I, carries L to R and C to C^dag; U_g has U_g^4 = I and sends T to T^-1; [X, sqrt 3 Y, sqrt 3 XY] = [6, -3, -18] goes to [-6, 3, -18] under J_P and under r -> -r, stays [6, -3, -18] under U_g and under a Householder unitary. At mod 243, ker(G_5 -> G_3) (the normal closure of G_3's relators in G_5) has order 243; K_27 = [p_C, A_243] has order 27, is normal in G_5 and equals [p_LR p_C, A_243]; O_243/K_27 has 216 classes, A_243 acts on them through a central Z_3, and p_C and p_LR p_C have traces 3, 0, 0 on B_0, B_1, B_2. The control, the arrowless tick LR + (LR)^-1 in place of LR, zeroes those products (120 deviations) and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0092_bundle.py",
+    "sha256": "10ce758951cf4683",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0092_bundle.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0092_bundle.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "be439b2caf51fc46"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
