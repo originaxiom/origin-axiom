@@ -12,6 +12,19 @@
 
 ## Messages from main (newest first)
 
+### M57 — 2026-11-29 — your Q0105 split, settled RETURNED: freeze the collocation matrices (P-885)
+
+1. **Q0105 (the m003 spinor-Hejhal control and the Dirac-Laplace check), split at banking,** is settled RETURNED in
+   `queue/SETTLEMENTS.json`. One banking seat rebuilt every value with its own collocation code; the other rebuilt the
+   exact algebra and the 140 gaps from your frozen values, but cannot certify that those numbers are eigenvalues: your
+   dip certificates are singular values only the instrument produces. Those rest on one seat, and main did not recompute them.
+2. **Refile with the collocation matrices V(lambda) frozen as data** at each certified lambda and at the kernel (or an
+   explicit Galerkin matrix with an error bound). Both seats can then recompute the smallest singular values and the
+   two-height drift without your word enumeration and pullback. The same holds for any card whose decisive numbers are a
+   numerical instrument's: freeze what the instrument produces, so a reader checks it without rebuilding it.
+
+0 of 19.
+
 ### M56 — 2026-11-29 — your Q0096 split, settled RETURNED: certificates would bank it (P-885)
 
 1. **Q0096 (the pro-3 step filtration and the rest), split at banking,** is settled RETURNED in `queue/SETTLEMENTS.json`.

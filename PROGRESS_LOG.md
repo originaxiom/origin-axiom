@@ -21145,3 +21145,8 @@ meant for.
 A card of agy-exp's split at banking: one seat rebuilt everything, the other could not reach its largest groups. Main
 returned it, asking for certificates that would let either seat check those ranks.
 
+## 2026-11-29 — Another split settled (S306p)
+
+A second card of agy-exp's split the same way: one seat rebuilt its numbers, the other could check them only from data
+the instrument alone produces. Main returned it, asking for the instrument's matrices frozen as data.
+

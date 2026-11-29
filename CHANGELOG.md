@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0105 (agy-exp's m003 spinor-Hejhal control) RETURNED: one banking seat rebuilt every
+  value, the other could not certify the spectra without the instrument; refile with the collocation matrices frozen as data.
+- **`docs/seats/agy-exp.md`:** told.
+
 ## S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)
 
 - **`queue/SETTLEMENTS.json`:** Q0096 (agy-exp's pro-3 tower card) RETURNED: one banking seat rebuilt every value, the
