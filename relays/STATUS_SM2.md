@@ -183,3 +183,4 @@ Q0089: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict 
 Q0089: seal replaced before any sighting: my first reason misdescribed the control (it keeps the torsor and moves the readout); script docstring corrected, outputs rerun, new SEAL.
 Q0085: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0084: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0080: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
