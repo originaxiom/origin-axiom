@@ -1,0 +1,7 @@
+CONTROL: plants ['U1']; each planted check fails: True (results {'U1': False, 'U2': True, 'U3': True, 'U4': True, 'U5': True, 'U6': True, 'U7': True})
+CONTROL: plants ['U2']; each planted check fails: True (results {'U1': True, 'U2': False, 'U3': True, 'U4': True, 'U5': False, 'U6': True, 'U7': True})
+CONTROL: plants ['U3']; each planted check fails: True (results {'U1': True, 'U2': True, 'U3': False, 'U4': False, 'U5': False, 'U6': True, 'U7': True})
+CONTROL: plants ['U4']; each planted check fails: True (results {'U1': True, 'U2': True, 'U3': True, 'U4': False, 'U5': True, 'U6': True, 'U7': True})
+CONTROL: plants ['U5']; each planted check fails: True (results {'U1': True, 'U2': True, 'U3': True, 'U4': False, 'U5': False, 'U6': True, 'U7': True})
+CONTROL: plants ['U6']; each planted check fails: True (results {'U1': True, 'U2': True, 'U3': True, 'U4': True, 'U5': True, 'U6': False, 'U7': True})
+CONTROL: plants ['U7']; each planted check fails: True (results {'U1': True, 'U2': True, 'U3': True, 'U4': True, 'U5': True, 'U6': True, 'U7': False})
