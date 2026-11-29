@@ -1,0 +1,21 @@
+{
+  "card": "Q0052",
+  "card_commit": "99ae74fe04110f3efc8a6b5153de2f21db6b4eeb",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions alone. I built G = <L, R, C> on omega's orbit of (3,3,3) mod 27 (72 points, |G| = 216) and mod 81 (648 points, |G| = 1944), checked that the stabiliser of (3,3,3) has order 3, realised each native bundle B_j = Ind_<C>^G(psi_j) as the psi_j-eigenspace of right multiplication by C in the regular representation, took the C-charge sectors as the eigenspaces of left multiplication by C, and diagonalised the six-move sum s = L + R + L^-1 + R^-1 + X + X^-1 on each. Comparing to four decimals with the doubled sector halved: on all three bundles at both levels the doubled sector is q = 0, the core has 23 modes at mod 27 and 215 at mod 81, the two sectors other than the doubled one differ in 0 modes (B_0) or 3 modes (B_1, B_2), and the only exceptional modes are one triple {-3, 0, 3}, lying in the sector q = j of the bundle's own charge; the doubled sector and the triple are the same at both levels. At mod 81 every charged sector of every bundle carries 18 distinct eigenvalues that are roots of cyclic cubics of conductor 9, the ninth-root cosines (for example -1.532089 = -2 cos(2 pi/9) and -1.879385 = -2 cos(pi/9)). The control, an outside phase 2 pi/9 between W+ = L + X + R^-1 and W- = R + L^-1 + X^-1, leaves a core of one mode and makes the charged sectors differ in 44 to 407 modes, as the card says, and exits 1. Nothing the card states as a failure condition occurs.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0052_bundles.py",
+    "sha256": "6892b4d34fa293c6",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0052_bundles.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0052_bundles.py --control"
+  },
+  "decisive": {
+    "lines": 8,
+    "sha256": "738659ae4407ea2d"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
