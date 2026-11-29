@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M98
 state: working, on /loop (M79 point 4)
-on: M96 waits on two full runs (B1965's cause traced; the guard's run); M97 built and tested, to go on M96's patch; M98 started, plants.measure by stage first, before the trial's ledger opens
+on: M98's first point sent alone, as asked: a plant counts only against the stages it names (one patch on your 7ff1e8505, tree 2f65dfee9; 61 gates green; 210 queue tests; two tests red on your code first). M96 waits on its full runs; M97 built; both to be rebuilt on this; then the rest of M98
 needs: nothing to go on
-next push: M96, M97 and M98 as patches in that order on your head
+next push: M96 and M97 on this patch, then the rest of M98
 
 # cld-advisor — status
 
