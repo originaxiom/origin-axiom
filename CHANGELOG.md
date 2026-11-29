@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)
+
+- **`relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md`**, its decisive script
+  `relays/claims/main_frontier/hand_and_arrow.py` at `0bf889f68` with its runs. In SL(2, Z), each double tick picks one
+  charge rotation, the one with which it composes to a rotation of order 3 of the same sense: LR picks the record's C (LR C
+  has trace -1 and turns with C; LR C^-1 is parabolic), (LR)^-1 and RL pick C^-1. On the two-counts register Weil(N, r), at
+  the twelve levels divisible by 3 run (9 to 243), the charge index (+-2) times the tick's phase on the charged states is
+  -2/sqrt(3) with the picked rotation and +2/sqrt(3) with the other, whichever way i is named; at the ten levels prime to 3
+  run both are zero. The failing control, the arrowless tick, gives zero. The card enters the queue at the next round, a
+  main card to the first peer.
+
 ## S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)
 
 - **`scripts/queue/intake.py`:** each line of the round's report that names a card, or a card file on a seat's branch, is

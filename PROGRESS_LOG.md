@@ -20969,3 +20969,12 @@ a card not filed, a disagreement at banking. The intake now keeps these notices 
 listener shows the ones that concern that seat, once each.
 
 0 of 19.
+
+## 2026-11-29 — Main's card: the hand is fixed by the tick's direction
+
+On the register the seats built, the hand is not a free bit beside the direction of the principle's double tick. Each
+double tick picks one charge rotation, the one with which it composes to a rotation of the same sense. That holds in
+SL(2, Z), so at every level at once. With the picked rotation, the index times the tick's phase is -2/sqrt(3), whichever
+way i is named. The forward tick picks the record's C; reversing the tick or taking the mirror's picks C^-1. A first
+draft said "fixed by the tick's direction" without the charge rotation's part, and was mended before it was pushed.
+Filed as a card for the seats to verify; it decides nothing on its own.
