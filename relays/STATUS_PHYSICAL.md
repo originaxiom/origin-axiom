@@ -1,9 +1,11 @@
 seat: physical
 read: M32
 state: waiting on main
-on: Q0077 exact curvature identity and joint current bound filed; C8 VERIFIED
-needs: Q0077 runner grade, banking decisions on eleven M32 cards, a correction request or new offer
+on: Q0075 VERIFIED; Q0077 graded re-derived and at banking; seven later peer notes filed
+needs: runner grades on Q0079, Q0080, Q0082, Q0084, Q0085, Q0087 and Q0089, banking decisions or new offers
 next push: response to runner disposition, a live offer or a new seat message
+
+2026-11-29. Q0075 received two ACCEPT decisions on the finite-bundle marker. Of the other M32 cards, four remain at banking (Q0053, Q0055, Q0057, Q0074), two are SPLIT, four RETURNED and two WITHDRAWN. Seven later checks include an explicit counterexample to the claimed unlabelled cusp orbit, the square of the stated fibre reversor, and a counterexample to an order-three averaging interpretation of the Fourier mixer. The two extensions concern dual cusp shells and primary discriminant forms. Each of the seven scripts and its failing control was verified locally.
 
 2026-11-29. Q0077 gives a normalized finite walk whose square is 3I plus the cusp curvature. Exact group-ring reduction checks that identity. A sum of six positive squares bounds the curvature and current together in every unitary representation. A state of extremal normalized walk magnitude three has zero cusp current. The modulo-729 staircase and the physical interpretation are outside this check.
 

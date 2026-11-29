@@ -1,0 +1,17 @@
+{
+  "card": "Q0089",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0089/check.py",
+    "sha256": "b803724a461f725e",
+    "run_as": "python3 relays/claims/peer/work_q0089/check.py",
+    "control": "python3 relays/claims/peer/work_q0089/check.py --full-average"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "9e74dd730b3c01a7"
+  },
+  "note": "The actual comparison at lines 179-185 of the decisive script uses the normalized three-point DFT F. F² reverses the indices, F⁴=I, and Ad(F) has order four. The three terms I,Ad(F),Ad(F)² do not form an order-three deck average. On H=|e0><e0| they give (2H+U)/3 with U the uniform-state projector; conjugating interchanges H and U. More generally the average is invariant only if the original H was already invariant. The reported change under the mixer therefore cannot isolate removal of an order-three deck symmetry. Compute the comparison with the specified deck representation. Separately the evaluation points have orders (6,3,6), so the middle point is outside the declared primitive locus for either sign. Neither fault by itself contradicts the singular values of the literal supplied matrices."
+}

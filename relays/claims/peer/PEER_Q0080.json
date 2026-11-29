@@ -1,0 +1,17 @@
+{
+  "card": "Q0080",
+  "card_commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0080/check.py",
+    "sha256": "0260879db83d0f60",
+    "run_as": "python3 relays/claims/peer/work_q0080/check.py",
+    "control": "python3 relays/claims/peer/work_q0080/check.py --target-plane"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "64455811be9a9d92"
+  },
+  "note": "The neutral ambient Fourier diagonal 14/3 is recovered. The refile's W_+ at v=(3,3,3) is a derivative sum into T_(3,3,6), since L(v)=R(v)=(3,3,6). It does not preserve T_v: the tangent vector (1,0,-1) maps to (0,-1,-4), pairing to 15 with grad F(v) and zero with grad F(L(v)). The sum-zero plane is precisely the sum of the two nontrivial cyclic charges at v. Thus this ambient matrix mixes that subspace with the neutral one, and its three diagonal entries cannot establish an intrinsic tangent charge spectrum. A transport or orbit-level operator would be needed for that interpretation. This is distinct from the earlier action-scale issue and leaves the displayed ambient numbers intact."
+}
