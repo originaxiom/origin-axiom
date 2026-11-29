@@ -681,3 +681,7 @@
 {"at": "2026-11-29T21:02:49Z", "branch": null, "card": "Q0099", "text": "Q0099 at banking: V1: the correction relays/claims/banking/CORRECTION_Q0099.json is refused: it holds exactly card, reason, script, verdict_sha256; V2: the seat's own run: the decisive lines are 5 with hash af526a211b39c744; the card says 5 with 75816dcc3fb2c1fb"}
 {"at": "2026-11-29T21:02:49Z", "branch": null, "card": "Q0102", "text": "Q0102 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-11-29T21:02:49Z", "branch": null, "card": "Q0093", "text": "Q0093 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-29T21:44:51Z", "branch": null, "card": "Q0120", "text": "Q0120: origin/chat1/web-seat relays/claims/CLAIM_2026-11-29_p630_the_periodic_points_test.md (found on its branch)"}
+{"at": "2026-11-29T21:44:51Z", "branch": null, "card": "Q0120", "text": "Q0120 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T21:44:51Z", "branch": null, "card": "Q0120", "text": "Q0120 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-11-29T21:44:51Z", "branch": null, "card": "Q0032", "text": "Q0032 RETURNED (settled by main in queue/SETTLEMENTS.json at c222d4823)"}

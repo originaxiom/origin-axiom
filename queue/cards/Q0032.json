@@ -5,7 +5,7 @@
  "commit": "32708a3c34522853649024a21cf6e3cae8485832",
  "card_path": "relays/claims/CLAIM_2026-11-28_agy_six_move_rate_not_a_function_of_cos_alone.md",
  "title": "the six-move slow rate is not a function of cos(pi/M) alone: at the five levels of B2015 it fits no polynomial in cos(pi/M) of degree 1 to 3",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: REFUSE and RETURN"
+  },
+  {
+   "at": "2026-11-29T21:44:51Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at c222d4823: RETURNED: both banking seats reject the card's conclusion, one returning and one refusing, and their reasons agree; main recomputed the disputed point. The card's fits hold: no polynomial of degree 1 to 3 in c = cos(pi/M) fits the five rates (largest residuals 6.0e-3, 7.0e-5, 7.5e-7). But r = 2 sqrt(5 + 4 cos(pi/M)) at all five levels (main, from the seats' five values: residuals below 1e-11; sm2: exact, its minimal polynomial divides W's), so the rate is a function of cos(pi/M) alone, not a polynomial in it; the title and the effect on LISTENING 29 are false. Returned, not refused, so that the true part can be refiled: 'the six-move slow rate at the five levels is not a polynomial of degree at most 3 in cos(pi/M)', kind negative, with no effect on LISTENING 29."
   }
  ]
 }
