@@ -1,0 +1,21 @@
+{
+  "card": "Q0084",
+  "card_commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: much of the refiled card now holds, but three of its stated definitions or claims fail as written and one part is still undefined. Recomputed with my own code. What holds: the 2-tower sizes |O_{2^m}| = 4, 4, 16, 64, 256, 1024 for m = 1..6; M_{3a}^12 = I + 9[[0,a],[-a,0]] mod 27 and M_3^6 = I + 8[[-7,18],[-18,47]]; at k = 4, 5 the group of L^(12 * 3^(k-4)), R^(12 * 3^(k-4)) is trivial mod 3^(k-1), simply transitive on every 9-point fibre and shifts (3,3,3) by 3^(k-1)(0,1,2) and 3^(k-1)(1,0,2); |O_{p^2}| = p^2 |O_p| = p^3 (p + 3(-1/p)) for 5 <= p <= 23; the 1-jet group has order 18432 with 4096 active elements, each fixing one point with det(I_2 - dg|T_v) = 1 mod 2 (on the true O_4, reading an element as point map, Jacobians, S_3 part and Z_3 charge composed in order); for a = 3..7 and every k = 5 mod 8 tested, X_k(Z/2^a) has 9 * 2^(2a-2) points in two orbits of 9 * 2^(2a-3) separated by eps_a and swapped by the odd-coordinate shift; the local criterion agrees with solvability mod 2^7 and 3^5 on [-100, 200], and an exhaustive Vieta-descent decision (bound stated in my script) gives exactly the card's 15 Hasse values in [-60, 130] and 24 in [-100, 200]; the five finite orbits have sizes 16, 36, 40, 40, 72 and R-cycle lcm 12, 24, 60, 60, 60. What fails as written: (1) S_k as defined has 3 * 8 * 3^(2k-4) points (216, 1944, 17496 at k = 3, 4, 5), the union of the orbits of (3,3,3), (3,3,12) and (3,3,15), so O_{3^k} = S_k is false; S_k should be restricted to one sister. (2) O_4 is {(3,3,3), (3,3,2), (3,2,3), (2,3,3)}; the card's (3,3,1) has x^2 + y^2 + z^2 - xyz = 2 mod 4. (3) In the 2-tower, L^(6 * 2^(m-4)) and R^(6 * 2^(m-4)) shift (3,3,3) as stated but are not trivial mod 2^(m-1) (L^6 moves 16 of the 64 points of O_16 mod 8), while 12 * 2^(m-4) is trivial but fixes (3,3,3), so the 2-tower fibre mechanism needs restating. Undefined: MH3, since the card gives the S_3 and Z_3 parts of L and R but not of C and S. The control, the descent cut to |x| <= 1, inflates the Hasse list and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0084_towers.py",
+    "sha256": "2005cc40e46d874b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0084_towers.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0084_towers.py --control"
+  },
+  "decisive": {
+    "lines": 9,
+    "sha256": "c90641f1675577c1"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

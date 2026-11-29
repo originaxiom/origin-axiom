@@ -188,3 +188,4 @@ Q0082: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict 
 Q0079: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0091: EXPECT 35aa35c8; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0091: both seals sighted in round 36f8eaaf; verdict opened.
+Q0080, Q0081, Q0084, Q0085: both seals sighted in round e61086d1; verdicts opened.

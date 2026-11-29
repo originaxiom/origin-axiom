@@ -1,0 +1,21 @@
+{
+  "card": "Q0080",
+  "card_commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the refiled card now defines almost everything, and everything I rebuilt holds; one decisive part, the X_omega reflection lock, I could not decide within this card. Recomputed with my own code: in the box |x|, |y|, |z| <= 400 the 136 nonzero solutions satisfy |g v| = g |v| for L, R and their inverses without exception, and the mixed-sign ones descend to (3,-3,-3), (-3,3,-3), (-3,-3,3), which R^-1 L permutes cyclically. At (3,3,3) the stated Jacobians give diag(U^dag W_+ U) = [14/3, 5/3, 5/3] and eig W_pm = [2, 6, 8]. lam_Mark^2 = 1/8. With the Wick self-energy as defined, G = 2 I solves G^-1 = I - Sigma(G) at lam^2 = 1/8, where the S_4 -> S_3 direction of the ansatz G = a I + b (J - I) becomes degenerate (the b-derivative of the off-diagonal equation vanishes there and not at nearby lam^2), and the broken positive-definite solution at lam^2 = 1/8 has t = b/a = 0.1520597126166, the root in (0, 1) of 3t^5 + t^4 - 13t^3 - 15t^2 - 4t + 1, with g_0/g_2 = 1.537985. In 2I (120 elements) S_-2 has 120 pairs; the two-body channels are exactly -2: 1/15, -1/phi: 2/15, 0: 2/15, +1: 2/5, +phi: 2/15, +2: 2/15 with -phi, -1 and +1/phi absent, and the three-body counts out of 225 are 18, 12, 6, 41, 38, 12, 51, 41, 6, all positive. The m004 zero mode |psi|^2 = 2 t^3 K_{-1/2}(2 pi |mu| t)^2 peaks at t = 2 sqrt 3/pi = 1.102658. The control, the collision kappa shifted by +1, moves the channels and exits 1. Not decided: the X_omega even shells, whose Gram matrix carries the card's reflection lock G_ev[1,1] = G_ev[2,2] and ratio 5.131145; they need the Abel-Jacobi map z(w) from the cusp 0, its period Omega_LR and integrals over six fundamental domains. Frozen values of z(w) on a quadrature grid, or of Omega_LR and the shell integrals with their error bounds, would let a banking seat decide that part.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0080_natural.py",
+    "sha256": "369a38ab40f7b371",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0080_natural.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0080_natural.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "d961df23a876e641"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

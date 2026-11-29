@@ -1,0 +1,21 @@
+{
+  "card": "Q0085",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions, at 50 digits. The two forms of discriminant -15 have q(e^*) = 4/15 and q(e'^*) = 2/15; no unit u mod 15 has 2u^2 = 4 (at 23 the solutions are 5 and 18), so the level-15 Weil indices are not isometric; the reduced-form counts for -3, -7, -11, -19, -15, -23 are 1, 1, 1, 1, 2, 3. M_p2^T G M_p2 = [[8,2],[2,8]] = 2 G' and M_p2^-1 e^* = e'^*. At tau(p_2) = (1 + i sqrt 15)/4 the 3 x 5 CRT theta matrices give rank 3 for E_p2 + O_p2 (L_15) and rank 2 for L'_15. The homogeneous pair Y_1 = E + C_3 O, Y_2 = E - C_3^dag O (L_5 R_5) has [P_flip, H_k] = 0 (to 1e-50) and det(-i [H_1, H_2]) = 0. The Jacobi-Heisenberg pair gives det_CP = -0.006211197 and J = 0.002428374, both unchanged under (X_3, Z_3, X_5) -> (X_3^T, conj Z_3, X_5^T); at tau(bar p_2) = (-1 + i sqrt 15)/4 with conj Z_3, J = -0.002428374, so J(p_2) + J(bar p_2) = 0. Under 10 Haar trials, which I took as a common U(3) on the left and an independent U(5) on the right of each Y_k (the card does not place them), J and det_CP move by at most 1.3e-17. E_8 = D_8 (112 roots) + S_16^+ (128); so(16) splits as so(13) + so(3) + (13,3) = 78 + 3 + 39, with Casimirs of magnitude 78/4, 3/4 and 39/4 on S_16^+, and 128 x 28 = 3584 pairs of S_16^+ weights summing to a D_8 root. The control, X_3 in place of C_3 in the homogeneous pair, breaks [P_flip, H_k] = 0, gives |det_CP| = 0.00876, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0085_genus.py",
+    "sha256": "6dedcf21c59b41f1",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0085_genus.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0085_genus.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "e57f9f00993644fa"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

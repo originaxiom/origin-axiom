@@ -1,0 +1,21 @@
+{
+  "card": "Q0081",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed in full with my own code from the card's explicit definitions, which now make the refiled Q0064 decidable. On O_81 (648 points) |G_81| = 1944 and <L^2, R^2> is abelian of order 324 with L^18 (3,3,3) = (3,-3,-3); the map (par, a, b) -> L^2a R^2b r_par from {0,1} x (Z/18)^2 is a bijection onto O_81 and all four stated transition rules for L and R hold. The 6 x 6 Bloch product W_+^2(phi) = M_01(phi) M_10 built as the card says has det(mu - W_+^2) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2 at phi = pi/M for M = 3, 9, 5, 25, 7 and at two other angles (coefficients to 3e-13), and at M = 9 max sqrt|mu| = 1.915298165 = sqrt(w_9 + sqrt(w_9^2 - 4)). V_3 vanishes mod 3 on {1,2}^3; O_243 (5832 points) has exactly 648 orbits under the normal closure of <(LR)^3, (R^-1 L)^3> in G_243. The dilation v -> 28 v has order 3 on O_243, commutes with L and R and has 1944 classes; on its omega-twisted sector L + R has spectral radius 1.5218737 (its top singular value is 2), below 1.9152982. S_cov averaged over the rotations of a Markoff node gives neutral-to-charged ratio 14/5 at (3,3,3) and (4s + 6)/(s + 6) to 4e-16 along the L-ray, tending to 4. C-averages of real 3 x 3 matrices have equal q = 1, 2 moduli (to 9e-16 over 20 random matrices), while H_chiral at (3,3,3) has sector eigenvalues 66 and 30 +- 7 sqrt 3. The control, the weight exp(+i phi q_1) in M_01, breaks the determinant law and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0081_honeycomb.py",
+    "sha256": "c4437dfd116504b6",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0081_honeycomb.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0081_honeycomb.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "3dc553083a5e26c1"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
