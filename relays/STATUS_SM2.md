@@ -193,3 +193,4 @@ Q0092: EXPECT 659c5e90; script and outputs (static check passed); SEAL; verdict 
 Q0087, Q0089: both seals sighted in round 9ff01198 (Q0089's sighted seal is the corrected one, 9f7b5266); verdicts opened.
 Q0079: both seals sighted in round 0216a68b; verdict opened.
 Q0096: EXPECT 24611cff; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0096: both seals sighted in round 11925a89; verdict opened.

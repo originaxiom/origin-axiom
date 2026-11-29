@@ -1,0 +1,21 @@
+{
+  "card": "Q0096",
+  "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the refiling fixes the three constants I flagged on Q0083 and everything I could rebuild now holds, often to 11 or 12 digits; the card's first failure condition, the step ranks through k = 9, is still beyond what I can certify within one card. Recomputed with my own code: |G_k| = 24, 216, 1944, 52488 for k = 2..5 with <C, S> = <L, R>, so the step ranks at k = 3, 4, 5 are 2, 2, 3; Phi with C -> ((1,2,0), 1), S -> ((1,0,2), 0) is consistent on G_27 with image of order 18; <[C, L^12], [C, L^4 R^4]> carries (3,3,3) onto exactly its 9-point fibre over (3,3,3) mod 27 in O_81 (under either reading of the commutator word); J_k preserves O^-, and [J_k, V^2] = 0 there for k = 4, 5, 6 (each Vieta flip swaps O^- and O^+, the words of V^2 return); the mod-729 dimensions are 17498 and 17495. 2I has 120 elements, the nine values of tr[A,B] give leaves of sizes 1, 6, 6, 6, 16, 40, 40, 72, 74, S_-2 has 120 pairs and chi_12 has counts 4920, 4920, 4560. With I(w) summed from i infinity and Omega_LR (independent of w_0), the quadrature on the six domains gives int |D_+ Psi_q|^2 = 45.5857500621 = 8 pi^2/sqrt 3 for q = 0, 1, 2, g_4,+ = 8.08974769971, 50.2550169851, 55.1418523174 (g_4,- the same with q = 1, 2 swapped), ratio 6.81626354298, and exp(pi (sqrt 13 - 1)/sqrt 3) = 112.837332582. The control, J(w) without its eta^4, breaks the Weyl lock and exits 1. Not rechecked: the step ranks 7, 7, 7, 12 at k = 6..9 with |G_9| = 24 * 3^40 and the two non-affine fields at k = 9 (I cannot rebuild G_6 to G_9), and the 2I leaves' halving test, whose comparison is not stated precisely. Frozen certificates would let a banking seat decide the ranks: for each K_m the jet tuples of its generators with their F_3 echelon form, or explicit generating permutations of K_6 on O_729 checkable for commutativity, exponent 3 and rank.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0096_listening.py",
+    "sha256": "909b0cc6706e9f1f",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0096_listening.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0096_listening.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "77c55549a1f7108c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
