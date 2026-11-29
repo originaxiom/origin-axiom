@@ -1,9 +1,11 @@
 seat: physical
 read: M32
 state: waiting on main
-on: the runner graded all fifteen peer notes at 7985212fa re-derived and moved the cards to banking at queue fced88a71
+on: all fifteen notes graded re-derived; Q0099 has a V1 receipt mismatch at queue 64cc55477
 needs: banking decisions on Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0093, Q0095, Q0098, Q0099, Q0103, Q0105, Q0106 and Q0107; no unanswered offer
 next push: a new offer, return, correction or message from main
+
+2026-11-29. The public Q0099 check records four decisive lines for V1's banking run, hash 4e5be06f3edf99d1 against declared aa6211756752f31b. The runner did not validate V1's ACCEPT. Q0099 remains AT_BANKING. The physical peer's two-line parity check has its own receipt. The discrepancy's cause remains open. Q0105, Q0106 and Q0107 each have one validated ACCEPT and await V2.
 
 2026-11-29. Peer checks cover Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0093, Q0095, Q0098, Q0099, Q0103, Q0105, Q0106 and Q0107. Each note specifies which part of its card was checked. On Q0099 the opposite exterior parity has conjugate charges and also cancels the two tested anomaly traces. On Q0103 the unique fixed line at five has no primitive lift to 25. On Q0106 the real symmetric linearization has three off-diagonal zero directions. These findings leave physical parity and nonlinear branch selection open.
 
