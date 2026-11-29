@@ -1,0 +1,17 @@
+{
+  "card": "Q0091",
+  "card_commit": "f581dbef8b596f5df40a7b1d9da2e777c7823f15",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0091/extremes.py",
+    "sha256": "3e0180abfa57caa4",
+    "run_as": "python3 relays/claims/peer/work_q0091/extremes.py",
+    "control": "python3 relays/claims/peer/work_q0091/extremes.py --trivial-fibre"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "9ec0c047605d5c2f"
+  },
+  "note": "The refile corrects the central sign found on Q0069. Its extremal-eigenvalue exclusion extends to every finite transitive Markoff orbit containing a C-fixed vertex, for the specified Weil-three fibre. If the six-unitary walk sends a state to ±6 times itself, equality in the real-part norm bound for each summand forces G_L and G_R to act by the same sign. Thus G_R^*G_L fixes the state. At the cyclic fixed vertex this requires its fibre value to lie in ker(I-rho(R)^*rho(L)). Computing over Q(omega), the field norm of that determinant is exactly 12, so the value vanishes. Transitivity and the two generator equations propagate zero everywhere. This applies to every finite level of the (3,3,3) tower; finite diagonalizations are unnecessary for this exclusion. Making the fibre trivial restores the kernel and fails the control. This proof supplies neither a level-independent gap below 6 nor the claimed freezing of the largest new eigenvalue, and it does not compute physical fermionic zero modes."
+}

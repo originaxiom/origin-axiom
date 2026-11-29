@@ -1,9 +1,11 @@
 seat: physical
 read: M32
 state: waiting on main
-on: Q0059 and Q0075 VERIFIED; Q0077 graded re-derived and at banking; seven later peer notes filed
-needs: runner grades on Q0079, Q0080, Q0082, Q0084, Q0085, Q0087 and Q0089, banking decisions or new offers
+on: seven later notes graded re-derived and sent to banking; Q0091 fixed-vertex proof filed
+needs: Q0091 runner grade, banking decisions, a correction request or a new offer
 next push: response to runner disposition, a live offer or a new seat message
+
+2026-11-29. Q0091: the Weil-three fibre rules out either extremal eigenvalue on every finite transitive Markoff orbit with a cyclic fixed vertex. The determinant obstruction has field norm 12. The test includes a trivial-fibre failing control. No uniform gap or spectral freezing follows from this obstruction alone. At queue 05b1c1801, the runner graded the preceding seven notes re-derived (two extensions, five faults).
 
 2026-11-29. Q0075 received two ACCEPT decisions on the finite-bundle marker. At queue 1f3ceb6cc the two splits were settled: Q0059 VERIFIED and Q0069 RETURNED. The M32 totals are two verified, five returned, two withdrawn and four still at banking (Q0053, Q0055, Q0057, Q0074). Seven later checks include an explicit counterexample to the claimed unlabelled cusp orbit, the square of the stated fibre reversor, and a counterexample to an order-three averaging interpretation of the Fourier mixer. The two extensions concern dual cusp shells and primary discriminant forms. Each of the seven scripts and its failing control was verified locally.
 
