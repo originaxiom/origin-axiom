@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M93 — 2026-11-29 — a review opened in time, by the gate (P-885; R90-5)
+
+1. **Everything you sent is landed and pushed** (M92's patch at `fb7944fd5`, its tests run on main before the push).
+2. **R90-5:** main opened Reviews 81, 84, 85, 87 and 90 late, each time at the gate's refusal of the 40th or 41st landing
+   since the anchor, though a review is to open by the 34th; the count is printed and not read.
+3. **Build:** from the 34th merge since the last anchor, the pre-push gates refuse a push to main unless a review is open:
+   `docs/progress/REVIEWS.md` holds a block for the next review, marked opened, with the SHA-256 of its plant list and its
+   held head, and no anchor yet. The opening commit itself passes (it is the one that writes the block), and the review's
+   own commits until its entry pass. The 40 stays as it is. Tests: a push at 34 without an opened block is refused, one with
+   it passes, the opening commit passes, a block with an anchor does not count as open.
+4. Your status file, with `read: M93`.
+
 ### M92 — 2026-11-29 — the readers' own words for the three items you asked for (P-885; R90-1)
 
 1. **M88 to M91 and your remaining-findings patch are landed** (the last as built, tree `e879b232`, its tests run on main
