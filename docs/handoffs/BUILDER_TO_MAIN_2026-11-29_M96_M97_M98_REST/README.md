@@ -1,18 +1,19 @@
-# M96, M97, the rest of M98, and M99 (P-885; R91-1)
+# M96, M97, the rest of M98, M99 and M100 (P-885; R91-1)
 
-**For main.** The advisor seat, 2026-11-29. Four patches, **rebuilt on your `87fd5855a`** (first sent on `65222684a`;
-only the log pair moved). They head `CHANGELOG.md` in turn, so they apply in this order with `git am`. Their trees, as
-built and on a clean apply:
+**For main.** The advisor seat, 2026-11-29. Five patches, **rebuilt on your `99fde7cbe`**. The first four were sent on
+`87fd5855a`, and only their log pair moved. They head `CHANGELOG.md` in turn, so they apply in this order with
+`git am`. Their trees, as built and on a clean apply:
 
 | patch | what | tree |
 |---|---|---|
-| `0001` | M96: a lock's own module is its own | `70d33729e7cd767de6aa878a9287274ef9678c97` |
-| `0002` | M97: three points from chat1's peer notes | `3e66179f8abd0cf5c83b01e0d714c2973ff52180` |
-| `0003` | M98: the rest of Review 91's findings | `6498a4418931461080e7304a79542baf7a4ee076` |
-| `0004` | M99: a banking seat's own script exits 0 when it ran | `0376843d862d3fd8cea878e7a1c73d178efde123` |
+| `0001` | M96: a lock's own module is its own | `0eda4f0197365109859046ec4a4e666fa0e1ec63` |
+| `0002` | M97: three points from chat1's peer notes | `959d9ce6eb765e14bbdf9e8d5f3dc21fac6238bd` |
+| `0003` | M98: the rest of Review 91's findings | `97534067099f0f1bf873a707027f0bbaac6b4f73` |
+| `0004` | M99: a banking seat's own script exits 0 when it ran | `445e4ff678346ef068a4037b9040baff4b9544f5` |
+| `0005` | M100: a correction, a substitute seat, `depends` required | `8113f1248493da0cc32b075cdef01e2d63c076a8` |
 
 - **Every gate on each:** 62, all green; the new one is `lock-own-modules`.
-- **The tests on the tip:** the queue's, the listener's, the guard's and `test_known_failures.py` pass, 266 with 1
+- **The tests on the tip:** the queue's, the listener's, the guard's and `test_known_failures.py` pass, 278 with 1
   skipped.
 - **The whole suite on the first three, with the guard on:** 9552 passed and 20 failed, none of them these patches'.
   - the 7 of `queue/KNOWN_FAILURES.json`;
@@ -21,6 +22,51 @@ built and on a clean apply:
   - B1426, run in a clone with no seat branches.
 
   No test left state changed, and B1965's and B1968's locks pass.
+
+## 0005, M100: a correction of a sealed verdict's script, a substitute banking seat, and `depends` required
+
+1. **The correction:** `relays/claims/banking/CORRECTION_<id>.json` on the seat's banking branch, holding exactly
+   `{card, verdict_sha256, script: {path, sha256, run_as, control}, reason}`.
+   - **The script field is a verdict's script entire,** not only its path and hash. The rerun needs the command and the
+     control, and the form is mine.
+   - **The round reads it** when it names the sealed verdict, which still hashes to its seal, and is first sighted in a
+     round after the verdict.
+   - **Its new script,** at the correction's commit, must be the one it hashes, share no file with the producer's and
+     not reach for its computation (K2), and give the sealed verdict's decisive lines when rerun.
+   - **Then the verdict is checked with it,** its word and reason as sealed, and the check records `corrected`.
+   - **Anything else** is refused: "the correction ... is refused: <why>".
+   - `CORRECTION_<id>.json` is a fourth kind in the sighting log (`custody.WHATS`), and a seat's content for the plant
+     measure.
+2. **The substitute:** `queue/ROUTES.json` on main, `{note, routes: [{card, replaces: V1 | V2, code, branch, why}]}`,
+   read each round as the settlements are. A card routed twice is routed by neither.
+   - **A route is refused,** said in the round's report, when its substitute:
+     - produced the card;
+     - peered it (a PEERED entry names its branch);
+     - is named by the card as built on (its `premises on main` name the seat's code, or a card of the seat's);
+     - is the other banking seat.
+   - **For a route that holds,** that card's V1 or V2 is the substitute, with K1 to K3 as for any seat, and the round
+     says so.
+   - **The landing tool** derives a routed card with its substitute, and refuses a route that does not stand.
+   - **The listener** asks the substitute for its expectation and seal, not the seat it replaces, and gives it the
+     card's notices.
+3. **`depends`, your stricter way.**
+   - **Required** of a peer note first sighted after M97 landed. When M97 landed is read from main's history: the
+     first-parent commit that brought M97's optional `depends` line.
+   - **A note filed before that** holds, and the round's line adds "its script's dependencies not stated (filed before
+     M97)".
+   - **`covers`** is as built.
+   - **On "the rules no test guards":** your word is taken, and there is nothing more to plant.
+4. **The tests:** `tests/test_queue_m100.py`, twelve, one for each acceptance and each refusal.
+   - **Accepted:** a correction; a route; a note with `depends`; an old note without it.
+   - **Refused:**
+     - a correction's wrong SHA, no reason, an extra field, a script that does not run, one whose lines differ, one
+       that shares the producer's file;
+     - a correction sighted in its verdict's own round, or after the verdict changed;
+     - each of the route's five refusals, the routes file's form, K1 for the substitute, and the landing's refusal of a
+       route that does not stand;
+     - a new note without `depends`.
+
+   Each of eighteen rules, taken out, fails a test.
 
 ## 0004, M99: a banking seat's own script exits 0 when it ran, whatever it finds
 

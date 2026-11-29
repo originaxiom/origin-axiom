@@ -1,0 +1,883 @@
+From e2e9cf0822a37979f19225090dfa2616b83a0712 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 20:01:22 +0000
+Subject: [PATCH 5/5] S306p a correction of a sealed verdict's script, a
+ substitute banking seat, and depends required after M97 (the framework's thin
+ path; P-885; main's M100)
+
+A correction file on a banking branch gives a new script for a sealed verdict: read only when it names the verdict by
+its SHA-256, is sighted after it, passes the static checks and gives the sealed decisive lines when rerun; then the
+verdict is checked with it, and anything else is refused with the reason. Main's queue/ROUTES.json names a substitute
+seat for a card in place of V1 or V2: refused when it produced the card, peered it, is named by it as built on, or is
+the other seat; K1 to K3 hold for it; the landing derives a routed card with it and the listener asks it. depends is
+required of a peer note first sighted after M97 landed, read from main's history. Twelve tests; each of eighteen rules,
+taken out, fails one.
+---
+ CHANGELOG.md                   |  17 +++
+ PROGRESS_LOG.md                |  11 ++
+ docs/views/CONTEXT_RECOVERY.md |   2 +-
+ docs/views/THE_SPINE.md        |   3 +-
+ queue/README.md                |  37 +++++
+ scripts/queue/banking.py       | 135 +++++++++++++++++-
+ scripts/queue/custody.py       |   3 +-
+ scripts/queue/intake.py        |  25 +++-
+ scripts/queue/land.py          |  29 ++++
+ scripts/queue/peer_note.py     |  26 +++-
+ scripts/queue/plants.py        |   2 +-
+ scripts/seats/listen.py        |  27 +++-
+ tests/test_queue_m100.py       | 253 +++++++++++++++++++++++++++++++++
+ 13 files changed, 549 insertions(+), 21 deletions(-)
+ create mode 100644 tests/test_queue_m100.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 89b3d4b0c..0f5b28231 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,22 @@
+ # Changelog
+ 
++## S306p A CORRECTION OF A SEALED VERDICT'S SCRIPT, A SUBSTITUTE BANKING SEAT, AND DEPENDS REQUIRED AFTER M97 (the framework's thin path; P-885; main's M100) (2026-11-29)
++
++- **A correction:** `relays/claims/banking/CORRECTION_<id>.json` on a banking branch gives a new script for a sealed
++  verdict. It must name the verdict by its SHA-256, be sighted after it, pass the static checks, and give the sealed
++  decisive lines when rerun. Then the verdict is checked with it; anything else is refused with the reason. First uses:
++  sm2's Q0019 and sm's Q0006.
++- **A substitute seat:** main's `queue/ROUTES.json` names, for a card, the seat that banks in place of V1 or V2.
++  - K1 to K3 hold for the substitute.
++  - A route is refused when its substitute produced the card, peered it, is named by it as built on, or is the other
++    seat.
++  - The round says a refused route; the landing tool derives a routed card with its substitute; the listener asks the
++    substitute.
++- **`depends`** is required of a peer note first sighted after M97 landed (read from main's history). An older note
++  holds, and the round says it does not state them.
++- **The tests:** `tests/test_queue_m100.py`, twelve, one for each acceptance and each refusal. Each rule, taken out,
++  fails one.
++
+ ## S306p A BANKING SEAT'S OWN SCRIPT EXITS 0 WHEN IT RAN, WHATEVER IT FINDS (the framework's thin path; P-885; main's M99) (2026-11-29)
+ 
+ - **The rule the round held and no page gave:** the round reruns a banking seat's own script and requires exit 0. sm's
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index c3a97b668..7867c93ed 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21189,3 +21189,14 @@
+ for this says the rule, and the seat is told each round until the script is mended.
+ 
+ 0 of 19.
++
++## 2026-11-29 — A checking seat can correct its script, and another seat can stand in for it (S306p)
++
++**What happened.** A checking seat's verdict is sealed before it is opened and cannot change. When the script behind it
++could not be rerun as it stood, the verdict waited for ever. A seat can now file a corrected script for its sealed
++verdict. It counts only if it reproduces the verdict's own sealed results, and the verdict itself stays as sealed.
++Main can also name another seat to check a card in place of one that must stand aside. That seat may not be one that
++made the card, peer-checked it, or supplied work it builds on. And a checking note filed from now on must say what its
++script depends on.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 690c818b4..171731e4c 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A CORRECTION OF A SEALED VERDICT'S SCRIPT, A SUBSTITUTE BANKING SEAT, AND DEPENDS REQUIRED AFTER M97 (the framework's thin path; P-885; main's M100) (2026-11-29)”
+ - “S306p A BANKING SEAT'S OWN SCRIPT EXITS 0 WHEN IT RAN, WHATEVER IT FINDS (the framework's thin path; P-885; main's M99) (2026-11-29)”
+ - “S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
+ - “S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)”
+ - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
+ - “S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
+-- “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index f131b54dc..4e73876b1 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1588 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1589 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1971,6 +1971,7 @@
+ - — `test_queue_banking_exit.py` 
+ - — `test_queue_heavy_limit.py` 
+ - — `test_queue_land_settled.py` 
++- — `test_queue_m100.py` 
+ - — `test_queue_peer_m97.py` 
+ - — `test_queue_review90.py` 
+ - — `test_queue_review90_rest.py` 
+diff --git a/queue/README.md b/queue/README.md
+index efc399400..952ed76c8 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -68,6 +68,43 @@
+ entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+ branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+ 
++## A correction of a sealed verdict's script, and a substitute banking seat (main's M100)
++
++**A correction.** A sealed verdict cannot change. When its script cannot be run as it stands, as with sm2's Q0019 on
++`importlib` or sm's Q0006 on its exit, the seat files `relays/claims/banking/CORRECTION_<card id>.json` on its banking
++branch, holding exactly:
++
++    {"card": <id>, "verdict_sha256": <the sealed verdict's SHA-256, its seal>,
++     "script": {"path", "sha256" (16 hex), "run_as", "control"}, "reason": <why>}
++
++The round reads it only when:
++- it names the sealed verdict, which still hashes to its seal;
++- it was first sighted in a round after the verdict;
++- its new script, at the correction's commit, is the one it hashes and passes the static checks (K2);
++- rerun, its decisive lines are the sealed verdict's declared ones.
++
++Then the verdict is checked with the new script, and its word, its reason and its decisive lines stay as sealed.
++Anything else is refused with the reason, and the verdict stays refused.
++
++**A substitute banking seat.** Main's `queue/ROUTES.json`, read each round as the settlements are:
++
++    {"note": ..., "routes": [{"card": <id>, "replaces": "V1" | "V2", "code": <the substitute's code>,
++                              "branch": <its banking branch>, "why": <text>}]}
++
++For that card alone, the substitute banks in place of the seat it replaces: its files are read on its branch, and K1 to
++K3 hold for it as for any banking seat. A route is refused, said in the round's report, when its substitute:
++- produced the card;
++- peered it (the card's PEERED entry names its branch);
++- is named by the card as built on (its `premises on main` name the seat, or a card of the seat's);
++- is the other banking seat.
++
++A card routed twice is routed by neither. The landing tool derives a routed card with its substitute, and refuses a
++route the round would refuse. The listener asks the substitute, and not the seat it replaces.
++
++**`depends` required after M97.** A peer note first sighted after M97 landed on main gives `script.depends`, or it is
++refused. When M97 landed is read from main's history: the first-parent commit that brought M97's optional `depends`. A
++note filed before it holds, and the round's line says its dependencies are not stated.
++
+ ## A banking seat's own script exits 0 when it ran (main's M99)
+ 
+ The round reruns each banking seat's own script, at its verdict's commit, as it reruns a card's. **A verdict's own
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index f6afb6088..9551c886a 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -16,6 +16,9 @@
+                        [ADDED 2026-11-29, main's M99] The seat's own script exits 0 when it ran and printed its decisive
+                        lines, whatever the verdict; non-zero only when it could not compute. The verdict is said here,
+                        not by the script's exit: the round refuses a run that exits non-zero.
++  CORRECTION_<card>.json [ADDED 2026-11-29, main's M100] {card, verdict_sha256, script, reason}: a new script for the
++                       sealed verdict, read when it names the sealed verdict, is sighted after it, passes the static
++                       checks and, rerun, gives the sealed decisive lines; queue/README.md gives the rule.
+ 
+ THE RUNNER'S CHECK of one verdict:
+   - the verdict hashes to its seal, and is the seat's (its code and the card's id and commit);
+@@ -92,8 +95,33 @@
+ 
+ 
+ def paths(cid):
++    # CHANGED 2026-11-29 (main's M100): the correction of a sealed verdict's script, a fourth file of the seat's
+     return {"expect": "%sEXPECT_%s.md" % (DIR, cid), "seal": "%sSEAL_%s.txt" % (DIR, cid),
+-            "verdict": "%sVERDICT_%s.json" % (DIR, cid)}
++            "verdict": "%sVERDICT_%s.json" % (DIR, cid), "correction": "%sCORRECTION_%s.json" % (DIR, cid)}
++
++
++# ADDED 2026-11-29 (main's M100 point 1): a correction of a sealed verdict, the seat's own, on its banking branch. A sealed
++# verdict cannot change, and a verdict whose script cannot be run as it stands (sm2's Q0019 on importlib, sm's Q0006 on its
++# exit) waited for ever. The correction names the sealed verdict by its SHA-256 and gives a new script for it; the verdict,
++# its decisive lines and its word stay as sealed.
++CORRECTION_KEYS = ("card", "reason", "script", "verdict_sha256")
++
++
++def correction_problems(c, cid, seal_text):
++    """the correction's form, held to the card and the sealed verdict: [] when it holds"""
++    if not isinstance(c, dict) or tuple(sorted(c)) != CORRECTION_KEYS:
++        return ["it holds exactly %s" % ", ".join(CORRECTION_KEYS)]
++    bad = []
++    if c["card"] != cid:
++        bad.append("it is for %r, not %s" % (c["card"], cid))
++    if not isinstance(c["verdict_sha256"], str) or c["verdict_sha256"] != seal_text:
++        bad.append("it names the verdict %r, and the sealed verdict is %s" % (c["verdict_sha256"], seal_text))
++    if not isinstance(c["reason"], str) or len(c["reason"].strip()) < 12:
++        bad.append("it says no reason")
++    note_like = {"card": cid, "card_commit": "0" * 40, "peer_code": "fam1-v1-unset-01", "finding": "reproduced",
++                 "script": c["script"], "decisive": {"lines": 1, "sha256": "0" * 16}, "note": "x"}
++    bad += ["its " + b for b in PN.form_problems(note_like) if b.startswith("script")]
++    return bad
+ 
+ 
+ def seats(path=SEATS_FILE):
+@@ -113,6 +141,79 @@
+     return out if len(out) == 2 else {}
+ 
+ 
++# ADDED 2026-11-29 (main's M100 point 2): a substitute banking seat for one card, named by main in queue/ROUTES.json and
++# read each round as the settlements are: the card's V1 or V2 is replaced by the seat the route names, for that card alone.
++ROUTES_FILE = ROOT / "queue" / "ROUTES.json"
++ROUTES_REL = "queue/ROUTES.json"
++ROUTE_KEYS = ("branch", "card", "code", "replaces", "why")
++
++
++def read_routes(path=ROUTES_FILE):
++    """({card id: route}, problems): main's queue/ROUTES.json, its form
++    {"note": ..., "routes": [{"card": <id>, "replaces": "V1" | "V2", "code": <the substitute's code>,
++                              "branch": <its banking branch>, "why": <text>}]}. A card routed twice is routed by neither"""
++    try:
++        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
++    except OSError:
++        return {}, []
++    except ValueError:
++        return {}, ["%s is not JSON" % ROUTES_REL]
++    entries = d.get("routes", []) if isinstance(d, dict) else []
++    named = [r.get("card") for r in entries if isinstance(r, dict)]
++    out, bad = {}, []
++    for i, r in enumerate(entries, 1):
++        if not isinstance(r, dict) or tuple(sorted(r)) != ROUTE_KEYS:
++            bad.append("route %d holds exactly %s" % (i, ", ".join(ROUTE_KEYS)))
++            continue
++        problems = []
++        if not isinstance(r["card"], str) or not QS.ID.fullmatch(r["card"]):
++            problems.append("its card %r is not a card's id" % (r["card"],))
++        elif named.count(r["card"]) > 1:
++            problems.append("%s is routed twice, so neither route holds" % r["card"])
++        if r["replaces"] not in ("V1", "V2"):
++            problems.append("it replaces %r, not V1 or V2" % (r["replaces"],))
++        problems += QS.code_problems(r["code"], "its code")
++        if not isinstance(r["branch"], str) or not QS.branch_ok(r["branch"]):
++            problems.append("its branch %r is not a branch's name" % (r["branch"],))
++        if not isinstance(r["why"], str) or len(r["why"].strip()) < 12:
++            problems.append("it says no reason")
++        if problems:
++            bad.append("route %d: %s" % (i, "; ".join(problems)))
++            continue
++        out[r["card"]] = dict(r)
++    return out, bad
++
++
++def route_problems(rec, route, card_text, cards, the_seats):
++    """why a route cannot stand for this card: its substitute produced the card, peered it, or is named by the card as
++    built on (its premises on main name the seat, or a card of the seat's), or is the other banking seat"""
++    bad = []
++    code, branch = route["code"], route["branch"]
++    if code == rec["seat_code"]:
++        bad.append("its substitute %s produced the card" % code)
++    for e in rec.get("history") or []:
++        if e.get("status") == "PEERED" and ("on %s at " % branch) in (e.get("note") or ""):
++            bad.append("its substitute peered the card (%s)" % branch)
++            break
++    premises = CF.read(card_text or "")[1].get("premises on main", "") or ""
++    built = set(QS.SEAT_CODE.findall(premises)) | {
++        (cards.get(q) or {}).get("seat_code") for q in re.findall(r"\bQ[0-9]{4,}\b", premises)}
++    if code in built:
++        bad.append("the card is built on its substitute's work (its premises on main name %s or a card of its)" % code)
++    other = the_seats.get("V2" if route["replaces"] == "V1" else "V1") or {}
++    if code == other.get("code") or branch == other.get("branch"):
++        bad.append("its substitute is the other banking seat")
++    return bad
++
++
++def seats_for(the_seats, route):
++    """the two banking seats of one card: the seats of queue/BANKING_SEATS.json, with a route's substitute in its place"""
++    out = {v: dict(s) for v, s in the_seats.items()}
++    if route and the_seats:
++        out[route["replaces"]] = {"code": route["code"], "branch": route["branch"]}
++    return out
++
++
+ def form_problems(v, rec=None, code=None):
+     if not isinstance(v, dict):
+         return ["the verdict is not a table"]
+@@ -176,7 +277,8 @@
+         return dict(out, reasons=["no verdict opened yet"])
+     # CHANGED 2026-11-29 (Review 90): the run's mode is part of the key, so a check made with the static guard is not kept
+     # for a round in the sandbox. The line as it stood had no mode.
+-    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at, "static" if allow_static else "sandbox"]
++    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at, "static" if allow_static else "sandbox",
++           found["correction"][1]]                # main's M100: a correction is part of what the check was made on
+     if isinstance(cached, dict) and cached.get("key") == key:
+         return cached
+     out["key"] = key
+@@ -204,21 +306,40 @@
+     out["reasons"] += form_problems(v, rec, s["code"])
+     if out["reasons"]:
+         return out
+-    blob = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (found["verdict"][0], v["script"]["path"])], cwd=root,
++    # ADDED 2026-11-29 (main's M100 point 1): a correction, when the seat filed one, gives the script the verdict is
++    # checked with, at the correction's commit; the verdict, its decisive lines and its word are the sealed ones
++    script_commit, where = found["verdict"][0], "the verdict's commit"
++    if found["correction"][0]:
++        cname = "%sCORRECTION_%s.json" % (DIR, cid)
++        try:
++            corr = json.loads(subprocess.run(["git", "cat-file", "blob", found["correction"][1]], cwd=root,
++                                             capture_output=True).stdout.decode("utf-8"))
++        except (ValueError, UnicodeDecodeError):
++            corr = None
++        why = correction_problems(corr, cid, seal_text)
++        if not why and (seen.get("correction") is None or seen["correction"]["at"] <= seen["verdict"]["at"]):
++            why.append("it was not sighted after the verdict it corrects")
++        if why:
++            return dict(out, reasons=["the correction %s is refused: %s" % (cname, "; ".join(why))])
++        v = dict(v, script=corr["script"])
++        script_commit, where = found["correction"][0], "the correction's commit"
++        out["corrected"] = {"commit": script_commit, "script": corr["script"], "reason": corr["reason"]}
++    blob = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (script_commit, v["script"]["path"])], cwd=root,
+                           capture_output=True)
+     if blob.returncode != 0 or hashlib.sha256(blob.stdout).hexdigest()[:16] != v["script"]["sha256"]:
+-        return dict(out, reasons=["the seat's script at the verdict's commit is not the one the verdict hashes"])
++        return dict(out, reasons=["the seat's script at %s is not the one the %s hashes" % (
++            where, "correction" if out.get("corrected") else "verdict")])
+     m = CF.SCRIPT.match(CF.read(card_text)[1].get("decisive script", ""))
+     producer = PN._files(root, rec["commit"], m.group(1)) if m else set()
+-    if PN._files(root, found["verdict"][0], v["script"]["path"]) & producer:
++    if PN._files(root, script_commit, v["script"]["path"]) & producer:
+         return dict(out, reasons=["the seat's script shares a file with the producer's (K2)"])
+-    reach = PN.producer_reach(root, rec["commit"], m.group(1), found["verdict"][0], v["script"]["path"]) if m else []
++    reach = PN.producer_reach(root, rec["commit"], m.group(1), script_commit, v["script"]["path"]) if m else []
+     if reach:                                     # main's M71 point 1: a rerun passing as a recomputation
+         return dict(out, reasons=["the seat's script reaches for the producer's computation (K2): %s" % "; ".join(reach)])
+     if not run:                                   # the landing's check (T11, main's M72): the reruns are the runner's
+         return dict(out, ok=True, rerun="left to the runner")
+     note_like = {"script": v["script"], "decisive": v["decisive"]}
+-    res = RR.rerun(root, found["verdict"][0], PN._as_card(note_like), limit=limit, prefix=prefix,
++    res = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix,
+                    allow_static=allow_static)
+     out["rerun"] = res
+     if res["status"] != "REPRODUCED":
+diff --git a/scripts/queue/custody.py b/scripts/queue/custody.py
+index 94fce4f78..955d4176c 100644
+--- a/scripts/queue/custody.py
++++ b/scripts/queue/custody.py
+@@ -50,7 +50,8 @@
+ CF = _load("card_form_for_custody", HERE / "card_form.py")
+ LOG = "queue/SIGHTINGS.jsonl"
+ LINE_FIELDS = ("at", "branch", "commit", "path", "blob", "what")
+-WHATS = ("card", "script", "peer", "expect", "seal", "verdict")   # T8: a peer note; T9: the banking files
++WHATS = ("card", "script", "peer", "expect", "seal", "verdict", "correction")   # T8: a peer note; T9: the banking files;
++# M100: a correction of a sealed verdict's script
+ FIXED = ("id", "seat_code", "branch", "commit", "card_path", "refiles")
+ 
+ 
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 6a5fa6fec..60f63c441 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -416,7 +416,7 @@
+ 
+ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_LIMIT, max_cards=MAX_CARDS,
+            prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None,
+-           settlements_file=None):
++           settlements_file=None, routes_file=None):
+     """one round: (the cards after it, the log after it, {id: attachment}, report lines, exit status). The queue's folder
+     is read once, at the start; what the round decides is held in memory and written only after every rerun (main's M62)"""
+     at = at or _now()
+@@ -590,6 +590,7 @@
+         _move(rec, "OFFERED", "offered to %s on %s (queue/OFFERS.json) again: re-offered from %s on %s, whose note was not "
+               "sighted; its %d hours start again" % (peer["code"], peer["branch"], named[0], named[1], PEER_HOURS), at)
+         report.append("%s OFFERED again, to %s on %s (from %s)" % (cid, peer["code"], peer["branch"], named[0]))
++    depends_from = PN.depends_required_from(record_root)   # main's M100 point 4: when M97 landed on main
+     # T8: a card OFFERED to a peer moves to PEERED when the peer's note, on the peer's own branch, holds the runner's check
+     for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
+         rec = cards[cid]
+@@ -626,7 +627,7 @@
+                     new_lines.append(e)
+                     entries = entries + [e]
+             res = PN.check(root, note, commit, branch, rec, text or "", entries, limit=limit, prefix=prefix,
+-                           allow_static=allow_static, cards=cards)
++                           allow_static=allow_static, cards=cards, depends_from=depends_from)
+             if named and res["ok"] and note.get("peer_code") != named[0]:
+                 res = dict(res, ok=False, reasons=["the note's peer %s is not the offered peer %s" % (
+                     note.get("peer_code"), named[0])])
+@@ -644,6 +645,8 @@
+                     ("; not a check from another family: the peer is of %s, as the card's seat or %s, whose cards it "
+                      "verifies, is" % (PN.family(note["peer_code"]), ", ".join(seen)))) if seen else (
+                     "; a check from another family" if res["other_family"] else "")
++                # main's M100 point 4: a note filed before M97 that does not state its dependencies is said so
++                fam += "; its script's dependencies not stated (filed before M97)" if res.get("depends_unstated") else ""
+                 _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s%s" % (
+                     branch, commit[:9], note["finding"], res["grade"], part, fam), at)
+                 report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
+@@ -670,6 +673,12 @@
+             _move(rec, "NOT_BANKED", "it decides nothing; its peer stage is over (%s)" % why, at)
+             report.append("%s NOT_BANKED (it decides nothing; %s)" % (cid, why))
+     the_seats = BK.seats(seats_file) if seats_file else BK.seats()
++    # ADDED 2026-11-29 (main's M100 point 2): main's queue/ROUTES.json names a substitute banking seat for a card
++    routes, bad_routes = BK.read_routes(routes_file or BK.ROUTES_FILE)
++    report += ["%s: %s" % (BK.ROUTES_REL, b) for b in bad_routes]
++    report += ["%s: it routes %s, and the queue holds no card %s" % (BK.ROUTES_REL, c, c) for c in sorted(routes)
++               if c not in cards]
++    all_seats = the_seats
+     waiting = [cid for cid in order if cards[cid]["status"] == "AT_BANKING"]
+     if waiting:
+         report.append("the banking queue, in queue order (M64 item 13): " + ", ".join(waiting))
+@@ -677,9 +686,19 @@
+         rec = cards[cid]
+         if rec["status"] != "AT_BANKING":
+             continue
+-        if not the_seats:
++        if not all_seats:
+             report.append("%s waits at banking: queue/BANKING_SEATS.json names no two seats yet" % cid)
+             continue
++        the_seats = all_seats
++        route = routes.get(cid)
++        if route:
++            why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
++            if why:
++                report.append("%s: its route in %s is refused: %s" % (cid, BK.ROUTES_REL, "; ".join(why)))
++            else:
++                the_seats = BK.seats_for(all_seats, route)
++                report.append("%s at banking: %s is %s on %s in place of the seat of queue/BANKING_SEATS.json (%s)"
++                              % (cid, route["replaces"], route["code"], route["branch"], BK.ROUTES_REL))
+         for e in BK.sightings(root, entries, cid, the_seats, at):
+             new_lines.append(e)
+             entries = entries + [e]
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index 6f6c62885..492817e83 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -270,12 +270,41 @@
+                  "why": s["why"]}
+ 
+ 
++def _queue_cards(clone, queue_dir=None):
++    """(main's M100) {id: record} of the queue, from a queue folder given or the queue's branch as the clone fetched it"""
++    out = {}
++    if queue_dir:
++        for f in sorted(pathlib.Path(queue_dir, "cards").glob("Q*.json")):
++            try:
++                out[f.stem] = json.loads(f.read_text(encoding="utf-8"))
++            except ValueError:
++                continue
++        return out
++    names = subprocess.run(["git", "ls-tree", "--name-only", "origin/queue:queue/cards"], cwd=clone, capture_output=True,
++                           text=True).stdout.split()
++    for n in names:
++        try:
++            out[n[:-5]] = json.loads(_show(clone, "origin/queue:queue/cards/%s" % n) or "")
++        except ValueError:
++            continue
++    return out
++
++
+ def derive(clone, rec, cid, queue_dir=None):
+     """(problems, the arc's chain of evidence): M72 point 1, the VERIFIED derived on the clone from the sealed verdicts;
+     main's M94, or from the sealed verdicts' SPLIT and main's settlement of it"""
+     seats = BK.seats(pathlib.Path(clone, "queue", "BANKING_SEATS.json"))
+     if not seats:
+         return ["queue/BANKING_SEATS.json on main names no two banking seats"], None
++    # ADDED 2026-11-29 (main's M100 point 2): a card routed to a substitute banking seat is derived with that seat, as the
++    # round banked it; a route the round would refuse is refused here too
++    route = BK.read_routes(pathlib.Path(clone, BK.ROUTES_REL))[0].get(cid)
++    if route:
++        text0 = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"])) or ""
++        why = BK.route_problems(rec, route, text0, _queue_cards(clone, queue_dir), seats)
++        if why:
++            return ["its route in %s does not stand: %s" % (BK.ROUTES_REL, "; ".join(why))], None
++        seats = BK.seats_for(seats, route)
+     if queue_dir:
+         f = pathlib.Path(queue_dir, "SIGHTINGS.jsonl")
+         log = f.read_text(encoding="utf-8") if f.is_file() else None
+diff --git a/scripts/queue/peer_note.py b/scripts/queue/peer_note.py
+index 7e2841df9..a37379ae2 100644
+--- a/scripts/queue/peer_note.py
++++ b/scripts/queue/peer_note.py
+@@ -217,6 +217,23 @@
+             % (s["path"], s["sha256"], depends, s["run_as"], "0" * 16, d["lines"], d["sha256"], s["control"]))
+ 
+ 
++# ADDED 2026-11-29 (main's M100 point 4): `depends` is required of every note first sighted after M97 landed on main, and
++# optional only for notes already filed; when M97 landed is read from main's own history, the first-parent commit that
++# brought M97's optional `depends` (its line below), so the runner needs no date written by hand
++M97_LINE = 'SCRIPT_OPTIONAL = ("depends",)'
++
++
++def depends_required_from(record_root):
++    """the time, in the sighting log's form, at which M97 landed on main's first-parent line, or None if it has not"""
++    r = subprocess.run(["git", "log", "--first-parent", "--reverse", "--format=%ct", "-S", M97_LINE, "HEAD", "--",
++                        "scripts/queue/peer_note.py"], cwd=record_root, capture_output=True, text=True)
++    first = (r.stdout.split() or [None])[0] if r.returncode == 0 else None
++    if not first:
++        return None
++    import datetime
++    return datetime.datetime.fromtimestamp(int(first), datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
++
++
+ def verified_seats(card_text, rec, cards=None):
+     """(main's M97 point 2) the seats whose cards this card verifies: the seat codes its `second computation` field names,
+     and the seats of the queue's cards (Q<nnnn>) named there; the card's own seat is not among them"""
+@@ -234,7 +251,7 @@
+ 
+ 
+ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=RR.TIME_LIMIT, prefix=None,
+-          allow_static=False, cards=None):
++          allow_static=False, cards=None, depends_from=None):
+     """{ok, grade, reasons, rerun, other_family, verified_seats, covers}: the runner's check of one note"""
+     out = {"ok": False, "grade": None, "reasons": form_problems(note, rec), "rerun": None, "other_family": None,
+            "verified_seats": [], "covers": None}
+@@ -256,6 +273,13 @@
+     elif seen["at"] <= offered[-1]:
+         out["reasons"].append("the note was sighted (%s) before the card was offered, or at the time it was offered (%s)"
+                               % (seen["at"], offered[-1]))
++    # ADDED 2026-11-29 (main's M100 point 4): a note first sighted after M97 landed states its script's dependencies
++    if "depends" not in note["script"]:
++        if seen is not None and depends_from and seen["at"] > depends_from:
++            out["reasons"].append("the note does not state its script's dependencies (script.depends), required of a "
++                                  "note first sighted after M97 landed on main (%s)" % depends_from)
++        else:
++            out["depends_unstated"] = True
+     s = note["script"]
+     p = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (note_commit, s["path"])], cwd=root, capture_output=True)
+     if p.returncode != 0 or hashlib.sha256(p.stdout).hexdigest()[:16] != s["sha256"]:
+diff --git a/scripts/queue/plants.py b/scripts/queue/plants.py
+index 7bd03f524..2241833b6 100644
+--- a/scripts/queue/plants.py
++++ b/scripts/queue/plants.py
+@@ -71,7 +71,7 @@
+ SOURCES = ("main", "auditor", "calibration")
+ CATCHES = ("REFUSE", "RETURN")
+ HEX64 = re.compile(r"[0-9a-f]{64}")
+-SEAT_CONTENT = ("verdict", "peer", "expect")          # what a seat files about a card, as the sighting log names it (M76)
++SEAT_CONTENT = ("verdict", "peer", "expect", "correction")   # M100: a correction is a seat's content too          # what a seat files about a card, as the sighting log names it (M76)
+ PLANT_KEYS = ("branch", "path", "shape", "stage", "source", "fault", "caught_by")
+ 
+ 
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index b6845a0d0..da407f8b8 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -229,14 +229,21 @@
+ RETURNED = ("RETURNED_AT_INTAKE", "RETURNED")
+ 
+ 
+-def queue_asks(cards, log_entries, code, banking):
++def queue_asks(cards, log_entries, code, banking, routes=None):
+     """{key: line}: what the queue asks of the seat whose code is `code` (main's M86 point 2). `cards` is {id: record} of the
+     queue's branch, `log_entries` its sighting log, `banking` queue/BANKING_SEATS.json. A key names one event, so that each
+     is shown once: an offer, a card at banking, both seals in, a status of one of the seat's own cards"""
+     asks = {}
+-    roles = sorted(v for v, s in (banking or {}).items() if isinstance(s, dict) and s.get("code") == code)
++    all_banking = banking
+     for cid in sorted(cards):
+         rec = cards[cid]
++        # CHANGED 2026-11-29 (main's M100 point 2): a card's banking seats are queue/BANKING_SEATS.json's with a route's
++        # substitute in its place (queue/ROUTES.json); the seat replaced is not asked for that card, the substitute is
++        r = (routes or {}).get(cid)
++        banking = dict(all_banking or {})
++        if isinstance(r, dict) and r.get("replaces") in ("V1", "V2") and r.get("code") and r.get("branch"):
++            banking[r["replaces"]] = {"code": r["code"], "branch": r["branch"]}
++        roles = sorted(v for v, s in banking.items() if isinstance(s, dict) and s.get("code") == code)
+         hist = rec.get("history") or [{}]
+         last, status, n = hist[-1], rec.get("status"), len(hist)
+         note = str(last.get("note") or "")
+@@ -282,7 +289,7 @@
+     return m.group(1) if m else None
+ 
+ 
+-def notices_for(notices, cards, code, banking, branches):
++def notices_for(notices, cards, code, banking, branches, routes=None):
+     """{key: line}: the round's notices (queue/NOTICES.jsonl) that concern the seat (main's M87 D): those of its own cards,
+     of the cards ever offered to it, of the cards it banks, and of the card files on its branches"""
+     roles = any(isinstance(s, dict) and s.get("code") == code for s in (banking or {}).values())
+@@ -291,8 +298,9 @@
+         hist = rec.get("history") or []
+         # CHANGED 2026-11-29 (Review 90): an offer is the seat's when its note names the seat's whole code after "offered
+         # to"; the line as it stood matched any note holding the code as a substring
++        routed = isinstance((routes or {}).get(cid), dict) and (routes or {})[cid].get("code") == code   # main's M100
+         if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and _offered_code(h.get("note")) == code for h in hist) \
+-                or (roles and any(h.get("status") == "AT_BANKING" for h in hist)):
++                or ((roles or routed) and any(h.get("status") == "AT_BANKING" for h in hist)):
+             mine.add(cid)
+     out = {}
+     for e in notices:
+@@ -343,7 +351,14 @@
+         banking = json.loads(bk) if rc == 0 else {}
+     except ValueError:
+         banking = {}
+-    asks = queue_asks(cards, entries, code, banking)
++    # ADDED 2026-11-29 (main's M100 point 2): main's routes to a substitute banking seat
++    rc, rt, _ = git("show", "%s/main:queue/ROUTES.json" % remote, cwd=cwd)
++    try:
++        routes = {r["card"]: r for r in (json.loads(rt).get("routes") or []) if isinstance(r, dict)
++                  and isinstance(r.get("card"), str)} if rc == 0 else {}
++    except (ValueError, AttributeError):
++        routes = {}
++    asks = queue_asks(cards, entries, code, banking, routes)
+     # main's M87 D: the round's notices that concern the seat
+     rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
+     notices = []
+@@ -356,7 +371,7 @@
+         branches = {b for b, c in (json.loads(codes_text).get("codes") or {}).items() if c == code}
+     except ValueError:
+         branches = set()
+-    asks.update(notices_for(notices, cards, code, banking, branches))
++    asks.update(notices_for(notices, cards, code, banking, branches, routes))
+     mem = memory(cwd)
+     state_file = mem / ("%s.queue.json" % seat)
+     state, why = recall(state_file, {"shown": []})
+diff --git a/tests/test_queue_m100.py b/tests/test_queue_m100.py
+new file mode 100644
+index 000000000..752cc4eeb
+--- /dev/null
++++ b/tests/test_queue_m100.py
+@@ -0,0 +1,253 @@
++"""2026-11-29 (main's M100; the framework's thin path; register row P-885): two paths the queue lacked, and `depends`.
++
++1. A correction of a sealed verdict's script (relays/claims/banking/CORRECTION_<id>.json on the banking seat's branch):
++   read only when it names the sealed verdict by its SHA-256, is sighted after the verdict, and its new script passes the
++   static checks and, rerun, gives the sealed verdict's own decisive lines. Then the verdict is checked with the new
++   script; anything else is refused with the reason.
++2. A substitute banking seat (queue/ROUTES.json on main): card -> the seat that banks in place of V1 or V2, refused when
++   the substitute produced the card, peered it, is named by the card as built on, or is the other seat. K1 to K3 hold for
++   it as for the seat it replaces.
++4. `depends` is required of a peer note first sighted after M97 landed; a note filed before it holds, said so."""
++import hashlib
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++BT = _load("banking_tests_for_m100", "tests/test_queue_banking.py")
++EX = _load("exit_tests_for_m100", "tests/test_queue_banking_exit.py")
++IN, BK, PT, T = BT.IN, BT.IN.BK, BT.PT, BT.T
++PN = IN.PN
++LS = _load("listen_for_m100", "scripts/seats/listen.py")
++
++
++def _paths(tmp_path):
++    return tmp_path / "repo", tmp_path / "queue", tmp_path / "BANKING_SEATS.json", PT._g(tmp_path / "repo")
++
++
++def _correct(tmp_path, at="2026-11-26T21:00:00Z", script=None, sha=None, extra=None, reason="the script exited 3 to say "
++             "RETURN; this one exits 0 and prints the same decisive lines"):
++    """V1's correction on seat/v1: a new script (OWN unless given) for the sealed verdict, then a round"""
++    repo, q, seats, g = _paths(tmp_path)
++    cid = sorted(IN.read_queue_dir(q)[0])[0]
++    script = BT.OWN if script is None else script
++    g("checkout", "-q", "seat/v1")
++    sealed = (repo / BK.paths(cid)["seal"]).read_text().strip()
++    corr = {"card": cid, "verdict_sha256": sha or sealed, "reason": reason,
++            "script": {"path": "bank/fixed.py", "sha256": hashlib.sha256(script.encode()).hexdigest()[:16],
++                       "run_as": "python3 bank/fixed.py", "control": "python3 bank/fixed.py --plant"}}
++    corr.update(extra or {})
++    BT._put(repo, g, "seat/v1", {BK.paths(cid)["correction"]: json.dumps(corr), "bank/fixed.py": script})
++    cards, _, att, report, status = BT._round(repo, q, seats, at)
++    assert status == 0, report
++    return cards[cid], att.get(cid, {}), report
++
++
++def _refused_then(tmp_path):
++    rec, att, report = BT._bank(tmp_path, {"V1": "RETURN", "V2": "ACCEPT"}, scripts={"V1": EX.EXITS_3})
++    assert att["banking"]["V1"]["ok"] is False and BK.EXIT_RULE in att["banking"]["V1"]["reasons"][0]
++    return rec
++
++
++# ---- 1. the correction
++
++
++def test_a_correction_with_a_script_that_gives_the_sealed_lines_validates_the_verdict(tmp_path):
++    _refused_then(tmp_path)
++    rec, att, report = _correct(tmp_path)
++    g = att["banking"]["V1"]
++    assert g["ok"] is True and g["verdict"] == "RETURN" and g["corrected"]["script"]["path"] == "bank/fixed.py", report
++    assert rec["status"] == "SPLIT", report                     # the sealed RETURN beside V2's ACCEPT
++
++
++def test_a_correction_is_refused_unless_every_condition_holds(tmp_path):
++    for i, (kw, words) in enumerate((
++            (dict(sha="0" * 64), "it names the verdict"),
++            (dict(reason="x"), "it says no reason"),
++            (dict(extra={"other": 1}), "it holds exactly"),
++            (dict(script=EX.EXITS_3), "the seat's own run exited 3"),                       # the new script must run
++            (dict(script=BT.OWN.replace("12", "13")), "the seat's own run"),                # its lines must be the sealed ones
++            (dict(script=T._script("good")), "shares a file with the producer's (K2)"))):   # the static checks hold for it
++        _refused_then(tmp_path / str(i))
++        rec, att, report = _correct(tmp_path / str(i), **kw)
++        why = "; ".join(att["banking"]["V1"]["reasons"])
++        assert att["banking"]["V1"]["ok"] is False and words in why and rec["status"] == "AT_BANKING", (kw, why)
++
++
++def test_a_correction_sighted_in_the_verdicts_own_round_is_refused(tmp_path):
++    _refused_then(tmp_path)                      # the verdict first sighted in the round of 18:00
++    rec, att, report = _correct(tmp_path, at="2026-11-26T18:00:00Z")
++    why = "; ".join(att["banking"]["V1"]["reasons"])
++    assert att["banking"]["V1"]["ok"] is False and "not sighted after the verdict it corrects" in why, why
++
++
++def test_a_correction_after_the_verdict_changed_is_not_read(tmp_path):
++    _refused_then(tmp_path)
++    repo, q, seats, g = _paths(tmp_path)
++    cid = sorted(IN.read_queue_dir(q)[0])[0]
++    BT._put(repo, g, "seat/v1", {BK.paths(cid)["verdict"]: BT._verdict(cid, IN.read_queue_dir(q)[0][cid]["commit"],
++                                                                         BT.SEATS["V1"]["code"], "ACCEPT")})
++    rec, att, report = _correct(tmp_path)
++    why = "; ".join(att["banking"]["V1"]["reasons"])
++    assert att["banking"]["V1"]["ok"] is False and "does not hash to its seal" in why, why
++
++
++# ---- 2. the substitute banking seat
++
++SUB = {"code": "fam6-v1-high-01", "branch": "seat/v3"}
++
++
++def _routed(tmp_path, route_extra=None, verdicts=None, sub=SUB):
++    """a card at banking, V1 replaced by the substitute SUB through queue/ROUTES.json; SUB and V2 seal, then open"""
++    repo, q, cid, g, seats = BT._at_banking(tmp_path)
++    commit = IN.read_queue_dir(q)[0][cid]["commit"]
++    route = dict({"card": cid, "replaces": "V1", "code": sub["code"], "branch": sub["branch"],
++                  "why": "V1 abstains from this card under D8"}, **(route_extra or {}))
++    routes = tmp_path / "ROUTES.json"
++    routes.write_text(json.dumps({"note": "n", "routes": [route]}))
++    banks = {"V1": sub, "V2": BT.SEATS["V2"]}
++    files = {}
++    for v, s in banks.items():
++        data = BT._verdict(cid, commit, s["code"], (verdicts or {}).get(v, "ACCEPT"))
++        files[v] = data
++        BT._put(repo, g, s["branch"], {BK.paths(cid)["seal"]: hashlib.sha256(data).hexdigest() + "\n", "bank/own.py": BT.OWN,
++                                       BK.paths(cid)["expect"]: "I expect twelve classes.\n"})
++    refs = [("a", "origin/seat/a")] + [(v, "origin/" + s["branch"]) for v, s in list(banks.items()) + [("V1o", BT.SEATS["V1"])]]
++
++    def rnd(at):
++        out = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at=at, limit=60, allow_static=True, seats_file=seats,
++                        routes_file=routes)
++        IN.write(q, out[0], out[1], out[2])
++        return out
++    rnd("2026-11-26T15:00:00Z")
++    for v, s in banks.items():
++        BT._put(repo, g, s["branch"], {BK.paths(cid)["verdict"]: files[v]})
++    cards, _, att, report, status = rnd("2026-11-26T18:00:00Z")
++    assert status == 0, report
++    return cards[cid], att.get(cid, {}), report
++
++
++def test_a_substitute_banks_in_place_of_the_seat_it_replaces(tmp_path):
++    rec, att, report = _routed(tmp_path)
++    assert rec["status"] == "VERIFIED", report
++    assert any("V1 is fam6-v1-high-01 on seat/v3 in place of" in r for r in report), report
++    assert att["banking"]["V1"]["ok"] is True
++
++
++def test_k1_to_k3_hold_for_the_substitute(tmp_path):
++    repo, q, cid, g, seats = BT._at_banking(tmp_path)
++    route = {"card": cid, "replaces": "V1", "code": SUB["code"], "branch": SUB["branch"], "why": "V1 abstains under D8"}
++    (tmp_path / "ROUTES.json").write_text(json.dumps({"note": "n", "routes": [route]}))
++    commit = IN.read_queue_dir(q)[0][cid]["commit"]
++    # the substitute pushes seal and verdict together: opened before both seals were in (K1)
++    data = BT._verdict(cid, commit, SUB["code"], "ACCEPT")
++    BT._put(repo, g, SUB["branch"], {BK.paths(cid)["seal"]: hashlib.sha256(data).hexdigest() + "\n", "bank/own.py": BT.OWN,
++                                     BK.paths(cid)["expect"]: "x\n", BK.paths(cid)["verdict"]: data})
++    refs = [("a", "origin/seat/a"), ("V1", "origin/" + SUB["branch"]), ("V2", "origin/seat/v2")]
++    out = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at="2026-11-26T15:00:00Z", limit=60, allow_static=True,
++                    seats_file=seats, routes_file=tmp_path / "ROUTES.json")
++    assert any("before both seals were in (K1)" in r for r in out[3]), out[3]
++
++
++def test_a_route_is_refused_for_each_tie_to_the_card(tmp_path):
++    card = T._card("x", "good", premises="B335, and fam7-v1-high-01's Q0009")
++    rec = {"id": "Q0001", "seat_code": "fam2-v5-high-01",
++           "history": [{"status": "PEERED", "by": "runner", "note": "the peer note on seat/p at abcdef123: reproduced"}]}
++    cards = {"Q0009": {"seat_code": "fam8-v1-high-01"}}
++    base = {"card": "Q0001", "replaces": "V1", "why": "V1 abstains under D8"}
++    for code, branch, words in (("fam2-v5-high-01", "seat/x", "produced the card"),
++                                ("fam6-v1-high-01", "seat/p", "peered the card"),
++                                ("fam7-v1-high-01", "seat/y", "built on its substitute's work"),
++                                ("fam8-v1-high-01", "seat/z", "built on its substitute's work"),
++                                (BT.SEATS["V2"]["code"], "seat/w", "the other banking seat")):
++        why = BK.route_problems(rec, dict(base, code=code, branch=branch), card, cards, BT.SEATS)
++        assert any(words in w for w in why), (code, why)
++    assert BK.route_problems(rec, dict(base, **SUB), card, cards, BT.SEATS) == []
++    # through a round: the route refused, said, and the card banked by the seats of BANKING_SEATS.json
++    rec, att, report = _routed(tmp_path, sub={"code": "fam2-v5-high-01", "branch": "seat/v3"})
++    assert any("its route in queue/ROUTES.json is refused: its substitute fam2-v5-high-01 produced the card" in r
++               for r in report), report
++
++
++def test_the_routes_file_holds_its_form(tmp_path):
++    good = {"card": "Q0001", "replaces": "V1", "code": SUB["code"], "branch": SUB["branch"], "why": "V1 abstains under D8"}
++    f = tmp_path / "ROUTES.json"
++    for routes, words in (([dict(good, replaces="V3")], "not V1 or V2"), ([dict(good, code="sm")], "its code"),
++                          ([dict(good, branch="a..b")], "not a branch's name"), ([dict(good, why="x")], "no reason"),
++                          ([dict(good, extra=1)], "holds exactly"), ([good, dict(good, why="another reason, given")],
++                                                                     "routed twice")):
++        f.write_text(json.dumps({"note": "n", "routes": routes}))
++        got, bad = BK.read_routes(f)
++        assert "Q0001" not in got and any(words in b for b in bad), (routes, bad)
++    f.write_text(json.dumps({"note": "n", "routes": [good]}))
++    assert BK.read_routes(f) == ({"Q0001": good}, [])
++    assert BK.seats_for(BT.SEATS, good) == {"V1": SUB, "V2": BT.SEATS["V2"]}
++
++
++def test_the_substitute_is_asked_and_the_seat_it_replaces_is_not():
++    cards = {"Q0001": {"status": "AT_BANKING", "history": [{"status": "AT_BANKING", "note": "x"}], "seat_code": "fam2-v5-high-01"}}
++    routes = {"Q0001": {"card": "Q0001", "replaces": "V1", "code": SUB["code"], "branch": SUB["branch"], "why": "w"}}
++    assert any(k.startswith("banking:Q0001") for k in LS.queue_asks(cards, [], SUB["code"], BT.SEATS, routes))
++    assert not any(k.startswith("banking:Q0001") for k in LS.queue_asks(cards, [], BT.SEATS["V1"]["code"], BT.SEATS, routes))
++    assert any(k.startswith("banking:Q0001") for k in LS.queue_asks(cards, [], BT.SEATS["V1"]["code"], BT.SEATS))
++
++
++# ---- 4. depends required after M97
++
++
++def _peered(tmp_path, depends_from, depends=None):
++    tmp_path.mkdir(parents=True, exist_ok=True)
++    repo, q, cid, g = PT._setup(tmp_path)
++    rec = IN.read_queue_dir(q)[0][cid]
++    n = PT._note(cid, rec["commit"])
++    if depends is not None:
++        n["script"]["depends"] = depends
++    PT._file_note(repo, g, n)
++    real = PT.IN.PN.depends_required_from          # the peer tests' round reads its own copy of the intake
++    PT.IN.PN.depends_required_from = lambda root: depends_from
++    try:
++        cards, _, att, report, _ = PT._round(repo, q)
++    finally:
++        PT.IN.PN.depends_required_from = real
++    return cards[cid], att[cid]["peer"], report
++
++
++def test_depends_is_required_of_a_note_sighted_after_m97_landed(tmp_path):
++    rec, peer, report = _peered(tmp_path / "after", "2026-11-26T13:30:00Z")
++    assert peer["ok"] is False and any("does not state its script's dependencies" in r for r in peer["reasons"]), peer
++    rec, peer, report = _peered(tmp_path / "with", "2026-11-26T13:30:00Z", depends=["the standard library"])
++    assert peer["ok"] is True and not peer.get("depends_unstated")
++    rec, peer, report = _peered(tmp_path / "before", "2026-11-27T00:00:00Z")
++    assert peer["ok"] is True and peer["depends_unstated"] is True
++    assert "its script's dependencies not stated (filed before M97)" in [e for e in rec["history"] if e["status"] == "PEERED"][0]["note"]
++    rec, peer, report = _peered(tmp_path / "none", None)                # M97 not landed: not required
++    assert peer["ok"] is True
++
++
++def test_the_time_m97_landed_is_read_from_mains_history():
++    t = PN.depends_required_from(ROOT)
++    assert t is None or IN.QS.AT.fullmatch(t)
++
++
++def test_the_landing_derives_a_routed_card_with_its_substitute_and_refuses_a_route_that_does_not_stand(tmp_path, monkeypatch):
++    LT = _load("land_tests_for_m100", "tests/test_queue_land.py")
++    o = LT._origin(tmp_path, monkeypatch)
++    rec = json.loads(LT._g(o, "show", "queue:queue/cards/Q0001.json"))
++    (o / "queue" / "ROUTES.json").write_text(json.dumps({"note": "n", "routes": [
++        {"card": "Q0001", "replaces": "V1", "code": rec["seat_code"], "branch": "seat/x", "why": "a route that cannot stand"}]}))
++    LT._g(o, "add", "-A")
++    LT._g(o, "commit", "-q", "-m", "a route")
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path))
++    assert status == 1 and any("its route in queue/ROUTES.json does not stand: its substitute" in r and "produced the card" in r
++                               for r in report), report
+-- 
+2.43.0
+

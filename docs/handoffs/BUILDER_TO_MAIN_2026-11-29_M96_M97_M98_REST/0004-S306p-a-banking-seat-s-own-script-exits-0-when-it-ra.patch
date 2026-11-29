@@ -1,7 +1,7 @@
-From 928f8d39669a16ae94188c454f509fa3d0e542ff Mon Sep 17 00:00:00 2001
+From a000d7fa4d4754470296ba80a58ddf5bb68b62fc Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 19:02:00 +0000
-Subject: [PATCH 4/4] S306p a banking seat's own script exits 0 when it ran,
+Subject: [PATCH 4/5] S306p a banking seat's own script exits 0 when it ran,
  whatever it finds (the framework's thin path; P-885; main's M99)
 
 The round reruns a banking seat's own script and requires exit 0, but no page said so; sm's script for Q0006 exits 3
@@ -89,7 +89,7 @@ index 29c79a3a4..64a48f9c7 100644
  - the hash of the verdict, committed before either banking verdict on that card is opened.
  
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 4464429e5..4fda08b1f 100644
+index 3203212f8..690c818b4 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@

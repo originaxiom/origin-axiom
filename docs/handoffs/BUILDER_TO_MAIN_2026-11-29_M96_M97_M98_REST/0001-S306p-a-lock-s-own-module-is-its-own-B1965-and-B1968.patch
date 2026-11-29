@@ -1,7 +1,7 @@
-From 8dadecf5e4ba6a400fc9d15df1b902b9710304e9 Mon Sep 17 00:00:00 2001
+From 66faa1370eb4c0657d1f0b9ad45c05600f2a9956 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 16:41:47 +0000
-Subject: [PATCH 1/4] S306p a lock's own module is its own: B1965 and B1968
+Subject: [PATCH 1/5] S306p a lock's own module is its own: B1965 and B1968
  pass in the full suite (lock-own-modules; P-885; main's M96)
 
 Traced in a full run on a fresh clone. B1968's lock imported reach bare inside its test, and B2003's lock, collected
@@ -180,7 +180,7 @@ index 68ba8fedf..5ff43a410 100644
  
  **The rule.** At its third carry an action item is resolved (`[x]`), declined with its reason on its line, or waived
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index ffb85972b..ca96772b0 100644
+index a56d45c2a..ae98758fa 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@

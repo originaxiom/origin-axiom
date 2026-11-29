@@ -1,7 +1,7 @@
-From 667864179ef7ebb930fc074824f38c008730239b Mon Sep 17 00:00:00 2001
+From 3d5684098d7d1754a67366037db153676e1a4e57 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 16:17:18 +0000
-Subject: [PATCH 3/4] S306p the rest of Review 91's findings in the queue's
+Subject: [PATCH 3/5] S306p the rest of Review 91's findings in the queue's
  code mended (the framework's thin path; P-885; main's M98; R91-1)
 
 Each planted first as a failing case in tests/test_queue_review91.py, red on main's code, then mended. Reader A: a card
@@ -102,7 +102,7 @@ index 5ff43a410..380c59e3f 100644
  counter stays as the due notice.
  
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 7f2281ee2..4464429e5 100644
+index 9f043962e..3203212f8 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@

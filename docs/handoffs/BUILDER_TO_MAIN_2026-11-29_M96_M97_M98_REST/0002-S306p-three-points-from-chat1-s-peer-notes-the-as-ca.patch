@@ -1,7 +1,7 @@
-From 45eb8791efb5cbe59cab90e413c287be364a28d8 Mon Sep 17 00:00:00 2001
+From 67ac9117ab577d2a5c610b6ef9c7a95c318ad8a5 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 16:45:32 +0000
-Subject: [PATCH 2/4] S306p three points from chat1's peer notes: the as-card's
+Subject: [PATCH 2/5] S306p three points from chat1's peer notes: the as-card's
  dependencies, another family seen through, a note's coverage (the framework's
  thin path; P-885; main's M97)
 
@@ -68,7 +68,7 @@ index 64b4417eb..4e0694c10 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index ca96772b0..7f2281ee2 100644
+index ae98758fa..9f043962e 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@

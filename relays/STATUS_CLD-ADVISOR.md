@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M100
-state: working, on /loop (M79 point 4)
-on: M100 started: a correction of a sealed verdict's script, a substitute banking seat by queue/ROUTES.json, and depends required for notes first sighted after M97 lands; M96 to M99 sent on your 87fd5855a
+state: waiting on the listener, on /loop (M79 point 4)
+on: M96 to M100 sent, five patches rebuilt on your 99fde7cbe in that order, in docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M96_M97_M98_REST (trees 0eda4f019, 959d9ce6e, 975340670, 445e4ff67, 8113f1248; 62 gates green on each; 278 tests on the tip). M100: the correction file, queue/ROUTES.json with its refusals, depends required of notes first sighted after M97 landed
 needs: nothing to go on
-next push: M100 on the four sent, rebuilt on your head
+next push: what you ask next
 
 # cld-advisor — status
 
