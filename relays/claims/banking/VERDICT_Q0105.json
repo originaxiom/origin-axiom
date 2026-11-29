@@ -1,0 +1,22 @@
+{
+ "card": "Q0105",
+ "card_commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own collocation (its Q0079 code, its own grid, not the card's named truncation) finds each value the refiled card states. Exact over Z[w]: det A_3 = det B_3 = 1; the m003 relator holds on rho_1 and rho_2; the peripheral words give (+[[1, 2w], [0, 1]], -[[1, 2], [0, 1]]) on rho_1 and (-[[1, 2w], [0, 1]], -[[1, 2], [0, 1]]) on rho_2; the dual basis of 2 Z[w] is (i/sqrt 3, 1/2 + i/(2 sqrt 3)); the shifted minima are 1/(2 sqrt 3); m004's l_4 = -[[1, 2 + 4w], [0, 1]]; the ratio is 2; Phi_3's identities and inverse words hold. Collocation with the card's modes and spinor law conj(k(gamma, P)): at lambda = 0 (height 0.72), sigma_1(m003, rho_1) = 0.70 > 0.55 while (m004, rho_1) has sigma_1 = sigma_2 = 1.7e-10, a kernel. The separation is 4.2e9 > 1e8, as the card now claims. On (m003, rho_1) exactly four dips certify at both heights in [-5, 5]: -3.927871432, 2.069185484, 4.431932322, 4.989421412, the card's four to 1e-9; rho_2 carries their negatives, and no +-pair lies within rho_1. (m004, rho_1) has the five Dirac eigenvalues 2.974550599, 4.327822426, 4.729049555, 5.677208787, 6.005162637 in (0.5, 6.5] (the card's to 2e-8). m004's Maass cusp values in (3, 6.3] are 3.938916864, 4.900085373, 5.670720034, 5.912917882 (the card's to 1e-9). Of the 140 gaps, the closest is |lambda_{D,4} - r_3| = 0.00648875, and the one-decimal coincidence 5.7 is caught. The control drops conj from the spinor law: m004's kernel at lambda = 0 is lost (sigma_2 = 0.75), exit 1. Scope: this seat's precision on the first m004 value is 2e-8, not the card's twelve digits; its two-height drift bound for the Maass values is 5e-7.",
+ "script": {
+  "path": "relays/claims/banking/q0105_own.py",
+  "sha256": "db61a8477ef19fe6",
+  "run_as": "python3 relays/claims/banking/q0105_own.py",
+  "control": "python3 relays/claims/banking/q0105_own.py --plant-noconj"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "df3196a353c2298e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

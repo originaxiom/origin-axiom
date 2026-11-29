@@ -1,0 +1,22 @@
+{
+ "card": "Q0099",
+ "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, rebuilds every object the card defines and finds each value it states; no value is compared with a measured one. SL_2(F_5) has 120 elements and equals its commutator subgroup, while SL_2(F_3) (24) does not. T_r and S_r as written generate a 120-element group of 5 x 5 matrices for r = 1, 2, with det = 1 on every element (to 4e-15), and S_r^2 = rho(-I) is the flip e_x -> e_-x. 6Y = (I - 5P)/2 has eigenvalues -2, -2, -2, 3, 3. On Lambda^0 + Lambda^2 + Lambda^4 the hypercharges are {0: 1, -4: 3, 1: 6, 6: 1, 2: 3, -3: 2} with Tr = Tr^3 = 0. Of the 1 000 linear (5 + 5*)^3 triples none conserves 6Y. C_up = eps_5 on Lambda^2 x Lambda^2 x Lambda^1 and C_down from the interior map on Lambda^2 x Lambda^4 x Lambda^4 are invariant under Lambda^k rho of all 120 elements for r = 1, 2, to 7.5e-15. Taking the multiplets as 6Y-eigenspaces (u^c: Lambda^2 at -4, Q: Lambda^2 at +1, e^c: Lambda^2 at +6, d^c: Lambda^4 at +2, L and bar H_4: Lambda^4 at -3, H: V_- at +3; sizes 3, 6, 1, 3, 2, 2), the flattenings of C_up onto u^c, of C_down onto d^c and of C_down onto L have ranks 3, 3, 2. The level scan over 2 <= N <= 120 with the three conditions as written gives [30, 60, 90, 120], least 30, and |SL_2(Z/30)| = 17 280 by count. Only p = 3 can meet (ii) and only q = 5 can meet (iii), and the perfectness of those two is computed here. The control replaces P by rho(T): 6Y and its hypercharges change, exit 1. Scope: the card names 'multiplet Gramian ranks' without the Gramians; this seat's reading is the flattening rank onto each multiplet, which is the rank of its Gramian.",
+ "script": {
+  "path": "relays/claims/banking/q0099_own.py",
+  "sha256": "4c610f4f529962d0",
+  "run_as": "python3 relays/claims/banking/q0099_own.py",
+  "control": "python3 relays/claims/banking/q0099_own.py --plant-chi"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "aa6211756752f31b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

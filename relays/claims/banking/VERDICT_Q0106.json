@@ -1,0 +1,22 @@
+{
+ "card": "Q0106",
+ "card_commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code (its Q0080 computation, with the refile's changes) rebuilds every object the card defines and finds each value it states. Integer part, over all Z^3: a reduced point of x^2 + y^2 + z^2 = xyz has its two smaller |coordinates| X <= Y with X^2 >= (X - 2) Y^2 or x = y = 0, and a finite search gives the reduced points (0,0,0) and (3,3,3) up to an even number of signs. So every solution descends to those; the mixed-sign ones end at (3,-3,-3), (-3,3,-3), (-3,-3,3), cycled by R^-1 L, and |g v| = g |v| holds throughout. At (3,3,3), with the ambient R^3 Jacobians as written: the cyclic-Fourier diagonal of W_+ = dL + dR is 14/3, 5/3, 5/3, and W_pm has eigenvalues 2, 6, 8, exactly. lam_Mark^2 = 1/8. The Wick self-energy on G = a I + b (J - I) gives G_iso = 2 I at lam^2 = 1/8 and the bifurcation there, and the only positive-definite b != 0 solution has t_* = 0.1520597126167 (the quintic's root) and g_0/g_2 = 1.537985. 2I: 120 elements, |S_-2| = 120, the two-body fractions exactly the card's (-phi, -1, +1/phi forbidden), and the three-body counts {18, 12, 6, 41, 38, 12, 51, 41, 6}/225. On X_omega with z = Omega_LR^-1 int_{i inf}^w eta^4 as now written (Omega_LR = 0.579797633482 + 0.334746319766 i), the even shells' Gram matrix is diagonal to 2e-15 with diagonal 9.045285622792, 1.762820264298, 1.762820264298, the card's, so G[1,1] = G[2,2] and the ratio is 5.131145. The quadrature is stable to 1.6e-14. The m004 spinor's coordinate amplitude peaks at 2 sqrt(3)/pi = 1.102658, and the norm density is monotone, as the card now says. The control drops the distinct-index constraint on one side of the self-energy: the bifurcation moves to 16/125, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0106_own.py",
+  "sha256": "d02c67d916b35932",
+  "run_as": "python3 relays/claims/banking/q0106_own.py",
+  "control": "python3 relays/claims/banking/q0106_own.py --plant-oneside"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "89b69e70dc97016e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
