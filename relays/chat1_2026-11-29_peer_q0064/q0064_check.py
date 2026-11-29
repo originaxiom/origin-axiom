@@ -25,6 +25,14 @@ THE CONDITION, written before any of this was run. The card holds where this sea
       1.9152982.
   Any one failing is a fault in the card as this seat reads it, or in this seat's reading; the note says which.
 
+THE FIRST RUN, AND WHAT CHANGED AFTER IT (post hoc; the condition is unchanged). The first run, at commit 62453c170
+(output q0064_out_run1.txt), found P1 and P3 true and P2 false: L^18 is not central in G_81 (it fails to commute with
+R), so this seat's reading of the odd-spin sector does not give an invariant subspace, and the largest modulus there
+came out 1.6092232339. It then stopped in P4: the iterative eigensolver did not converge on the non-normal operator, a
+fault of this script's. P4 now builds an orthonormal basis of the new modes, fiber by fiber, and takes the eigenvalues
+of W_+ there densely; its condition is unchanged. P2 is judged as first written. A line P2* is added, post hoc and
+outside the verdict: whether 1.9152981647 occurs at all as an eigenvalue modulus of W_+ on l^2(O_81).
+
 NOT CHECKED HERE: the hexagonal Bloch determinant identity for all phi (its 6 x 6 operator is not defined in this
 seat's copy) and its unification over five moduli; the honeycomb bijection; the Euler collapse of the (LR)^k quotients
 and the growth at p = 5, 7; the Markoff flow (4s + 6)/(s + 6); the real circulant locking and the (P, T) splitting;
@@ -133,6 +141,9 @@ def p1_p2():
     c = 1 + 4 * math.cos(math.pi / 9)
     mu = (c + math.sqrt(c * c - 16)) / 2
     ok2 = central and abs(lam - 1.915298165) < 1e-8 and abs(lam - math.sqrt(mu)) < 1e-8
+    hits = int(np.sum(np.abs(full - math.sqrt(mu)) < 1e-8))
+    say("P2* (post hoc, not in the condition) on all of l^2(O_81): largest eigenvalue modulus of W_+ %.10f; moduli "
+        "within 1e-8 of 1.9152981647: %d" % (max(full), hits))
     say("P2 the flip is central: %s; largest eigenvalue modulus on the odd-spin sector %.10f (dimension %d), "
         "sqrt(mu_+(pi/9)) = %.10f; as the card says: %s" % (central, lam, len(basis), math.sqrt(mu), ok2))
     return ok1, ok2
@@ -162,18 +173,26 @@ def p4():
     cols = np.concatenate([np.array(Lp), np.array(Rp)])
     W = sps.csr_matrix((np.ones(2 * n), (rows, cols)), shape=(n, n))
 
-    def new_part(f):
-        avg = np.bincount(fib, weights=f, minlength=len(low)) / sizes
-        return f - avg[fib]
-
-    def mv(f):
-        f = np.asarray(f).ravel()
-        g = new_part(f.real) + 1j * new_part(f.imag) if np.iscomplexobj(f) else new_part(f)
-        return W @ g
-    from scipy.sparse.linalg import LinearOperator
-    A = LinearOperator((n, n), matvec=mv, dtype=float)
-    ev = eigs(A, k=12, which="LM", tol=1e-12, return_eigenvectors=False,
-              v0=np.cos(np.arange(n) * 0.7) + 0.1)
+    # an orthonormal basis of the new modes, fiber by fiber (contrasts), and W in it, densely
+    cols_b, vals_b, rows_b, col = [], [], [], 0
+    members = {}
+    for i, fb in enumerate(fib):
+        members.setdefault(fb, []).append(i)
+    for fb, mem in members.items():
+        m = len(mem)
+        for t in range(1, m):                          # Helmert contrast t: the first t points against point t
+            w = 1 / math.sqrt(t * (t + 1))
+            for u in mem[:t]:
+                rows_b.append(u)
+                cols_b.append(col)
+                vals_b.append(w)
+            rows_b.append(mem[t])
+            cols_b.append(col)
+            vals_b.append(-t * w)
+            col += 1
+    B = sps.csr_matrix((vals_b, (rows_b, cols_b)), shape=(n, col))
+    A = (B.T @ (W @ B)).toarray()
+    ev = np.linalg.eigvals(A)
     lam = max(abs(ev))
     ok = abs(lam - 1.5218737) < 1e-6 and lam < 1.9152982
     say("P4 O_243: %d points over %d; largest eigenvalue modulus on the new modes %.8f; below 1.9152982: %s; as the "

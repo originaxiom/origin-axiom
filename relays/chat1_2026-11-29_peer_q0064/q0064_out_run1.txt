@@ -1,0 +1,3 @@
+DECISIVE: P1 648 points, |G_81| = 1944; torus abelian True, normal True, order 324, generators of orders 18, 18 meeting in 1; L^18 (3, 3, 3) = (3, 78, 78); as the card says: True
+DECISIVE: P2 the flip is central: False; largest eigenvalue modulus on the odd-spin sector 1.6092232339 (dimension 324), sqrt(mu_+(pi/9)) = 1.9152981647; as the card says: False
+DECISIVE: P3 V_3 vanishes at all eight points of (+-1)^3: True
