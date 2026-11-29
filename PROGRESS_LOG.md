@@ -21106,3 +21106,10 @@ not have. That check always stopped after half an hour, whatever time was asked 
 runs for the time asked, and its result says how long it was allowed.
 
 0 of 19.
+
+## 2026-11-29 — Eight offers moved from chat1 to the physical seat (S306p)
+
+chat1 could not check eight cards offered to it, because its masked copy does not show them. The physical seat, which had
+no live offer, takes them by the new re-offer path. chat1 is told its heavy cards' state and that its open questions are
+answered next.
+

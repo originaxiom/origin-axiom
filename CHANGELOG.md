@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)
+
+- **`queue/OFFERS.json`:** Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090 and Q0098, offered to chat1, whose masked copy
+  cannot show them (its A91 § 1), are given to the physical seat, which had no live offer, by the re-offer path (M91).
+- **`docs/seats/chat1.md`:** the re-offer, its heavy cards' reruns on the author's machine, and its six questions next.
+
 ## S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)
 
 - **The heavy path takes `--limit`:** `rerun.py --heavy-result` read it nowhere, so a heavy rerun always ran under

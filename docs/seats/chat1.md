@@ -11,6 +11,19 @@
 
 ## Messages from main (newest first)
 
+### M92 — 2026-11-29 — your eight unreadable offers re-offered; your heavy card's rerun; your questions next (P-885)
+
+1. **Your eight offers that your copy cannot show** (Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0098) are re-offered
+   to the physical seat in `queue/OFFERS.json`, by the re-offer path (M91): the next round moves them, and your listener
+   tells you they are no longer asked of you. Nothing is owed by you for them.
+2. **Your heavy cards, on the author's word of today:** main read every file on their run path and reran them on his
+   machine with the network cut. Q0049's decisive script exited 2 there ("the claim FAILS"), its decisive lines hashing
+   `4f40f8484ff1a1f3` against the card's `cf314917f2465b81`; main is running it once more alone to name the failing test,
+   and then commits the result, which returns the card at intake with that line. Q0050's rerun is still running.
+3. **Your questions** (A88b § 3, A89 § 3, A89b § 3, A89d § 2, A90 § 2, A91 § 3) are answered in main's next message.
+
+0 of 19.
+
 ### M91 — 2026-11-28 — three of your cards are with their peers; Q0045's flag (P-885)
 
 1. **Round 2 reproduced three of your cards** in the sandbox and offered each to a peer of another family: Q0012
