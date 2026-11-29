@@ -1,0 +1,34 @@
+  mod 27: |tilde_G| = 432, quaternions 48, |K| = 9, |tilde_H| = 6, z in True, sigma^2 = z True, C^3 = z True, tilde_H = {C^a K_p^b} True
+  mod 81: |tilde_G| = 3888, quaternions 48, |K| = 81, |tilde_H| = 6, z in True, sigma^2 = z True, C^3 = z True, tilde_H = {C^a K_p^b} True
+  mod 243: |tilde_G| = 104976, quaternions 48, |K| = 2187, |tilde_H| = 18, z in True, sigma^2 = z True, C^3 = z True, tilde_H = {C^a K_p^b} True
+DECISIVE: M1 2O of order 48 with the stated relations True; |tilde_G_k|, |K_k|, |tilde_H_k| = [(432, 9, 6), (3888, 81, 6), (104976, 2187, 18)]; K_p(3,3,6) = (165, 84, 6), (K_p, +1) in tilde_G_5 True: True
+  onto A_4: [0, 0, 0]; onto S_4: [24, 24, 24] (pairs (C, sigma) extending, at mod 27, 81, 243); character norms {'2_s': 0.9999999999999996, "2_s'": 0.9999999999999996, '4_s': 0.9999999999999997}; Hom vectors {'3 2_s m=0': [0, 1, 1], "3 2_s' m=0": [0, 1, 1], '3 4_s m=0': [2, 1, 1], '4 2_s m=0': [0, 1, 1], "4 2_s' m=0": [0, 1, 1], '4 4_s m=0': [2, 1, 1], '5 2_s m=0': [0, 1, 1], '5 2_s m=1': [0, 0, 0], '5 2_s m=2': [0, 0, 0], "5 2_s' m=0": [0, 1, 1], "5 2_s' m=1": [0, 0, 0], "5 2_s' m=2": [0, 0, 0], '5 4_s m=0': [2, 1, 1], '5 4_s m=1': [0, 0, 0], '5 4_s m=2': [0, 0, 0]}
+DECISIVE: M2 no G_k -> A_4 onto at k = 3, 4, 5 True, G_k -> S_4 onto True, 2_s, 2_s', 4_s irreducible True, Hom vectors [0,1,1], [0,1,1], [2,1,1] at m = 0 and 0 at m != 0 True: True
+  bipartite (consistent, even, odd): [(True, 36, 36), (True, 324, 324), (True, 2916, 2916)]
+  spinors: D on 2_s [np.float64(-2.449489743), np.float64(2.449489743)]; on 4_s by sector {0: [np.float64(-1.732050808), np.float64(1.732050808)], 1: [np.float64(-0.0)], 2: [np.float64(0.0)]}
+  mod 27: chi_1 defined True
+  mod 81: chi_1 defined True
+  mod 243: chi_1 defined True, chi_1(tilde_K_p) = w^0
+  mod 27 tilde_B_{0,0}: identities True; Gamma True; Tr_q(Gamma) [2, -1, -1]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; ind(D|_q) [2, -1, -1]; Delta(D) [0, 0, 0, 0, 0, 0, 0]
+  mod 27 tilde_B_{1,0}: identities True; Gamma True; Tr_q(Gamma) [-1, 2, -1]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; ind(D|_q) [-1, 2, -1]; Delta(D) [3, 0, 18, 0, 90, 0, 486]; Delta(W_6) [3, 0, 54, 0, 810, 0, 13122]
+  mod 27 tilde_B_{2,0}: identities True; Gamma True; Tr_q(Gamma) [-1, -1, 2]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; ind(D|_q) [-1, -1, 2]; Delta(D) [-3, 0, -18, 0, -90, 0, -486]
+  mod 81 tilde_B_{0,0}: identities True; Gamma True; Tr_q(Gamma) [2, -1, -1]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; ind(D|_q) [2, -1, -1]; Delta(D) [0, 0, 0, 0, 0, 0, 0]
+  mod 81 tilde_B_{1,0}: identities True; Gamma True; Tr_q(Gamma) [-1, 2, -1]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; ind(D|_q) [-1, 2, -1]; Delta(D) [3, 0, 18, 0, 90, 0, 486]; Delta(W_6) [3, 0, 54, 0, 810, 0, 13122]
+  mod 81 tilde_B_{2,0}: identities True; Gamma True; Tr_q(Gamma) [-1, -1, 2]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; ind(D|_q) [-1, -1, 2]; Delta(D) [-3, 0, -18, 0, -90, 0, -486]
+  mod 243 tilde_B_{0,0}: identities True; Gamma True; Tr_q(Gamma) [2, -1, -1]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; Delta(D) [0, 0, 0, 0, 0, 0, 0]
+  mod 243 tilde_B_{0,1}: identities True; Gamma True; Tr_q(Gamma) [2, -1, -1]; Delta(D) [0, 0, 0, 0, -36, 0, -432, 0, -4068, 0, -34560]
+  mod 243 tilde_B_{0,2}: identities True; Gamma True; Tr_q(Gamma) [2, -1, -1]; Delta(D) [0, 0, 0, 0, 36, 0, 432, 0, 4068, 0, 34560]
+  mod 243 tilde_B_{1,0}: identities True; Gamma True; Tr_q(Gamma) [-1, 2, -1]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; Delta(D) [3, 0, 18, 0, 90, 0, 486]; Delta(W_6) [3, 0, 54, 0, 810, 0, 13122]
+  mod 243 tilde_B_{1,1}: identities True; Gamma True; Tr_q(Gamma) [-1, 2, -1]; Delta(D) [3, 0, 18, 0, 162, 0, 1350]
+  mod 243 tilde_B_{1,2}: identities True; Gamma True; Tr_q(Gamma) [-1, 2, -1]; Delta(D) [3, 0, 18, 0, 126, 0, 918]
+  mod 243 tilde_B_{2,0}: identities True; Gamma True; Tr_q(Gamma) [-1, -1, 2]; T^2 = +I True, [T, D] = 0 True, T keeps sectors True; Delta(D) [-3, 0, -18, 0, -90, 0, -486]
+  mod 243 tilde_B_{2,1}: identities True; Gamma True; Tr_q(Gamma) [-1, -1, 2]; Delta(D) [-3, 0, -18, 0, -126, 0, -918]
+  mod 243 tilde_B_{2,2}: identities True; Gamma True; Tr_q(Gamma) [-1, -1, 2]; Delta(D) [-3, 0, -18, 0, -162, 0, -1350]
+  mirror: M K_p M (3,3,6) = (84, 165, 6), K_p^2 (3,3,6) = (84, 165, 6); phi(tilde_C) = tilde_C^-1 True, phi(tilde_sigma) = z tilde_sigma True
+DECISIVE: M3 the single-tick identities on all fifteen bundles and the spinor spectra (+-sqrt6 on 2_s; +-sqrt3, 0, 0 on 4_s): True
+DECISIVE: M4 bipartite [(36, 36), (324, 324), (2916, 2916)]; Gamma graded; Tr_q(Gamma) = [2, -1, -1] at q = j; ind = Tr_q(Gamma) at 27, 81; the mirror T^2 = +I, [T, D] = 0, sectors kept: True
+  (information) Delta(D) on tilde_B_0: ['[0, 0, 0, 0, 0, 0, 0]', '[0, 0, 0, 0, 0, 0, 0]', '[0, 0, 0, 0, 0, 0, 0]']; C_spin read as Delta(tilde_B_{0,2}), r = 0..10: [0, 0, 0, 0, 36, 0, 432, 0, 4068, 0, 34560]
+DECISIVE: M5 chi_1 exists with chi_1(tilde_K_p) = 1 and the Z_3 flow holds on Tr_q(D^r) True; the marker, W_6's, the duality, the three printed vectors and C_spin to r = 10: True
+  (information) tilde_B_{0,1}: zero modes q = 1: 7, q = 2: 9
+DECISIVE: M6 tilde_B_{0,1}: sectors 1943, 1943; unmatched 8 vs 8, the two polynomials' roots True; moments 96.000000, 132.000000; kappa_spin = -3/19: True
+DECISIVE: VERDICT: the card holds where this seat checks it (M1-M6): True; {'M1': True, 'M2': True, 'M3': True, 'M4': True, 'M5': True, 'M6': True}

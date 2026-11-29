@@ -1,0 +1,6 @@
+CONTROL: plants ['M1']; each planted check fails: True (results {'M1': False, 'M2': True, 'M3': True, 'M4': True, 'M5': True, 'M6': True})
+CONTROL: plants ['M2']; each planted check fails: True (results {'M1': True, 'M2': False, 'M3': True, 'M4': True, 'M5': True, 'M6': True})
+CONTROL: plants ['M3']; each planted check fails: True (results {'M1': True, 'M2': True, 'M3': False, 'M4': False, 'M5': True, 'M6': False})
+CONTROL: plants ['M4']; each planted check fails: True (results {'M1': True, 'M2': True, 'M3': True, 'M4': False, 'M5': True, 'M6': True})
+CONTROL: plants ['M5']; each planted check fails: True (results {'M1': True, 'M2': True, 'M3': True, 'M4': True, 'M5': False, 'M6': True})
+CONTROL: plants ['M6']; each planted check fails: True (results {'M1': True, 'M2': True, 'M3': True, 'M4': True, 'M5': True, 'M6': False})
