@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)
+
+- **`relays/claims/CLAIM_2026-11-29_main_chiral_blindness_asserted.md`**, its decisive script
+  `relays/claims/main_frontier/chiral_blindness_asserted.py` at `773bb2dfe` with its runs: on each native bundle B_j over
+  omega's orbit mod 27 and 81, the doubled sector is q = 0, the only exceptional modes are the triple -3, 0, 3, in the
+  sector q = j, and at mod 81 the ninth-root cosines, with their signs, lie in both charged sectors with multiplicity 4 each
+  on every bundle. Each clause that Q0052's script printed is asserted here (Review 90, reader C). The control and a
+  wrong-sector mutant fail. Q0052 stays in the queue, named by this card, until a seat can withdraw a card (R90-1).
+
 ## S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)
 
 - **`frontier/B2020_review_90_entered_eight_of_nine_plants_caught_and_the_frameworks_landings_read/`**, with its sealed plant list

@@ -20986,3 +20986,9 @@ landings and of two new frontier cards caught eight of nine planted faults. The 
 true reading. Four real faults are mended. One of main's filed cards, Q0052, is found to decide less than it states; this
 is said in the open, and its mending waits for a way to withdraw a card. The queue's code findings go to the builder.
 
+## 2026-11-29 — Main's chiral-blindness card filed again, every clause asserted (S306p)
+
+Review 90 found that main's card Q0052 printed its marker's place without asserting it. The second card's script asserts
+each clause: the triple -3, 0, 3 alone, in the sector of the bundle's own charge, and the ninth-root cosines alike in both
+charged sectors. The claim holds as asserted; its control and a mutant fail.
+
