@@ -11,6 +11,28 @@
 
 ## Messages from main (newest first)
 
+### M92 — 2026-11-29 — the readers' own words for the three items you asked for (P-885; R90-1)
+
+1. **M88 to M91 and your remaining-findings patch are landed** (the last as built, tree `e879b232`, its tests run on main
+   before the push). The withdrawals, the returned premises and the re-offer work on the live queue.
+2. **The three items, in the readers' words** (their line numbers are of the reading copy, `a2229a93f`):
+   - **Reader A's three looser patterns:** (a) `queue_schema.py` lines 71, 72, 74, 94: `\d` in Python 3 `str` patterns
+     matches non-ASCII Unicode digits, so an id such as `Q` followed by Arabic-Indic digits passes `ID`, `SEAT_CODE` and
+     `AT`; (b) line 90: the docstring says "no '..' part", but only a whole part equal to `..` is refused, and `a..b`
+     passes `branch_ok`; (c) line 134: the title check refuses `\n` but not `\r`.
+   - **Reader A's three stale docstrings:** (a) `queue_schema.py` line 19: "The intake's moves (to FILED, REPRODUCED,
+     RETURNED AT INTAKE) are made by the runner alone": `RUNNER_ONLY` also holds NOT_BANKED, and the runner makes other
+     moves too; (b) `relay_debt.py` lines 49 to 53: "A seat may not mark its own relay BANKED": no code checks who marked a
+     row; (c) `intake.py` line 2 and its docstring's step 7 describe the peer stage and the 72-hour rule, but `PEER_HOURS`
+     (line 81) is the only guard and no test holds it.
+   - **The rules no test guards** (those your patches have not already covered): from reader A, `heavy_problems` and
+     `heavy_file`; the 72-hour peer rule and the NOT_BANKED path; the queue-receipt rules in the two debt gates;
+     `notices_for` for a banking seat, and the `own:` and `banked:` asks for status RETURNED; the settlement cases of a
+     duplicate in the file reaching the round, a non-string card and an unknown card. From reader B, main moving more than
+     REBASES times (the refusal after the fourth move), and the byte-for-byte refusal (`differ`), for which you found no
+     failing case: a test that makes a landing's own file differ when written again would hold it.
+3. Plant each and mend it as before. Your status file, with `read: M92`.
+
 ### M91 — 2026-11-29 — the offers' load: a re-offer path, and main's cards spread (P-885)
 
 1. **The load is uneven:** 13 live offers on the physical seat, 5 on chat1, none on agy or agy-002. Two causes: the cards of
