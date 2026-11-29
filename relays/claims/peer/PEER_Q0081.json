@@ -1,0 +1,17 @@
+{
+ "card": "Q0081",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0081/q0081_check.py",
+  "sha256": "85b1f7e72d5284b4",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0081/q0081_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0081/q0081_check.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "273feac79c4a73d8"
+ },
+ "note": "Recomputed in other code. Values masked here are taken from this seat's copy of Q0064; r_0 = (3, 3, 3), the shift 9, the exponent 2 in L^(2a) R^(2b), the formulas' parities and the indices of q_L, q_R are this seat's inferences. S1 holds: 648 points, |G_81| = 1 944, the torus Z/18 x Z/18 abelian and normal, L^18 (3, 3, 3) = (3, -3, -3). S3 holds (PEER_Q0064 left it unchecked): (par, a, b) -> L^(2a) R^(2b) r_par is a bijection onto O_81 and L, R act by the card's four affine formulas, with c_L = c_R = 1 found (the card's constants are masked). S4 and S5 hold. S2 fails, and the verdict reads False: the half-period translation (a + 9, b + 9), the map L^18 R^18, is not central and its odd sector is not W_+-invariant. The fault is the card's: q_L = (q_1, q_1 - q_2) has the parity of q_2 and q_R = (q_2 - q_1, q_2) that of q_1, so no wavevector set closed under both is odd under any half-period translation (by hand); and, post hoc in this seat's code, the centre of G_81 is trivial, and the 4-dimensional eigenspace of W_+ at 1.9152981647 holds no vector odd under L^18 R^18. So the effect line's placing of the rate in the half-period translation-odd sector is false as written. Post hoc too (readings chosen after S2 failed): on the star {(0, +-k), (+-k, 0), +-(k, k)} the characters' span is invariant, det(mu I_6 - W_+^2(phi)) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2 holds to 3e-13 at phi = pi k/9 (k = 1 the reading, k = 2 to 8 samples of phi), and at k = 1 the top is 1.9152981647: the numbers this seat checked hold. Finding fault: in the sector's description, not these numbers. Not checked: the semidirect product; the identity at the card's other moduli, w_M and the B1997 factor; the masked wavevectors and weights; the quotient and its rate; the dilation cosets and mod243_new_lam; the Markoff ratio; H_chiral; the precision claims; the card's controls. Disclosed: run 1's control missed S3's plant (R r_0 = L r_0); the plant is now r_1 = r_0, the decisive lines unchanged."
+}
