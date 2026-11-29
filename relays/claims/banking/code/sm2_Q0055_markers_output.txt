@@ -1,0 +1,30 @@
+   k = 3: |O| = 72, |G_k| = 216, C in <L, R>: True, |H_k| = 3
+   k = 4: |O| = 648, |G_k| = 1944, C in <L, R>: True, |H_k| = 3
+   k = 5: |O| = 5832, |G_k| = 52488, C in <L, R>: True, |H_k| = 9
+DECISIVE: |O_{3^k}| = [72, 648, 5832], |G_k| = [216, 1944, 52488], |H_k| = [3, 3, 9] for k = 3, 4, 5; C in <L, R> at each: True
+DECISIVE: k = 3, Ind_<C>(psi_j): exceptional modes by sector {0: [[-3.0, 0.0, 3.0], [], []], 1: [[], [-3.0, 0.0, 3.0], []], 2: [[], [], [-3.0, 0.0, 3.0]]}
+DECISIVE: k = 4, Ind_<C>(psi_j): exceptional modes by sector {0: [[-3.0, 0.0, 3.0], [], []], 1: [[], [-3.0, 0.0, 3.0], []], 2: [[], [], [-3.0, 0.0, 3.0]]}
+DECISIVE: k = 5: |H_5| = 9, |ker(G_5 -> G_4) cap H_5| = 3, K_p(3,3,6) = (165,84,6) found: True, K_p^-1(3,3,6) = (84, 165, 6), K_p fixes 972 points, tau C tau = C^-1 and tau K_p tau = K_p^-1: (True, True)
+DECISIVE: k = 5, B_{0,0}: sector dims [1946, 1943, 1943], core 1943, exceptional modes by sector [[-3.0, 0.0, 3.0], [], []], as the card orders them: True
+DECISIVE: k = 5, B_{0,1}: sector dims [1946, 1943, 1943], core 1939, exceptional modes by sector [[-2.44949, -2.44949, -1.732051, 0.0, 1.732051, 2.44949, 2.44949], [-2.44949, 0.0, 0.0, 2.44949], [-1.732051, -1.732051, 1.732051, 1.732051]], as the card orders them: True
+DECISIVE: k = 5, B_{0,2}: sector dims [1946, 1943, 1943], core 1939, exceptional modes by sector [[-2.44949, -2.44949, -1.732051, 0.0, 1.732051, 2.44949, 2.44949], [-1.732051, -1.732051, 1.732051, 1.732051], [-2.44949, 0.0, 0.0, 2.44949]], as the card orders them: True
+DECISIVE: k = 5, B_{1,0}: sector dims [1943, 1946, 1943], core 1943, exceptional modes by sector [[], [-3.0, 0.0, 3.0], []], as the card orders them: True
+DECISIVE: k = 5, B_{1,1}: sector dims [1943, 1946, 1943], core 1939, exceptional modes by sector [[-1.732051, -1.732051, 1.732051, 1.732051], [-2.44949, -2.44949, -1.732051, 0.0, 1.732051, 2.44949, 2.44949], [-2.44949, 0.0, 0.0, 2.44949]], as the card orders them: True
+DECISIVE: k = 5, B_{1,2}: sector dims [1943, 1946, 1943], core 1939, exceptional modes by sector [[-2.44949, 0.0, 0.0, 2.44949], [-2.44949, -2.44949, -1.732051, 0.0, 1.732051, 2.44949, 2.44949], [-1.732051, -1.732051, 1.732051, 1.732051]], as the card orders them: True
+DECISIVE: k = 5, B_{2,0}: sector dims [1943, 1943, 1946], core 1943, exceptional modes by sector [[], [], [-3.0, 0.0, 3.0]], as the card orders them: True
+DECISIVE: k = 5, B_{2,1}: sector dims [1943, 1943, 1946], core 1939, exceptional modes by sector [[-2.44949, 0.0, 0.0, 2.44949], [-1.732051, -1.732051, 1.732051, 1.732051], [-2.44949, -2.44949, -1.732051, 0.0, 1.732051, 2.44949, 2.44949]], as the card orders them: True
+DECISIVE: k = 5, B_{2,2}: sector dims [1943, 1943, 1946], core 1939, exceptional modes by sector [[-1.732051, -1.732051, 1.732051, 1.732051], [-2.44949, 0.0, 0.0, 2.44949], [-2.44949, -2.44949, -1.732051, 0.0, 1.732051, 2.44949, 2.44949]], as the card orders them: True
+   |O_3125| = 75000, |O_625| = 3000, |O_125| = 120
+DECISIVE: |Deck(O_3125/O_625)| = 25 of a fibre of 25 (regular: True), |Deck(O_3125/O_125)| = 125 of a fibre of 625
+   element orders in Deck(O_3125/O_625): [5]; order-5 subgroups: 6
+   subgroup through (0, 40): quotient 15000 states, fibres over O_625 of {5}, max column l^1 norm of 5 (W_+ Pi)^16 = 43376
+   subgroup through (0, 15000): quotient 15000 states, fibres over O_625 of {5}, max column l^1 norm of 5 (W_+ Pi)^16 = 238456
+   subgroup through (0, 15040): quotient 15000 states, fibres over O_625 of {5}, max column l^1 norm of 5 (W_+ Pi)^16 = 51104
+   subgroup through (0, 15081): quotient 15000 states, fibres over O_625 of {5}, max column l^1 norm of 5 (W_+ Pi)^16 = 46256
+   subgroup through (0, 15120): quotient 15000 states, fibres over O_625 of {5}, max column l^1 norm of 5 (W_+ Pi)^16 = 46256
+   subgroup through (0, 15161): quotient 15000 states, fibres over O_625 of {5}, max column l^1 norm of 5 (W_+ Pi)^16 = 51104
+DECISIVE: sorted 16-step norms [43376, 46256, 46256, 51104, 51104, 238456]; all below 5 (197/100)^16 = 257294.0: True; below 5 (1989420/10^6)^16: True
+DECISIVE: Hensel: (|S(F_p)|, |S_0(Z/p^3)|) = [[24, 600], [48, 2352], [120, 14520]]; lift counts per base point and sheet (k = 3; k = 4 for p = 5, 7): {5: ({25}, 600, {25}), 7: ({49}, 2352, {49}), 11: ({121},)}
+DECISIVE: primitive mod-4 lifts at p = 2: 0; primitive mod-3 roots at p = 3: 8
+NOT COMPUTED: the A_243 Clifford decomposition (17 C-free and 3 C-fixed orbits, 5616 dimensions, the K_27 block [26, 23, 23] with core 19), the all-k and all-p proofs (only the instances above)
+RESULT: groups holds, k3 holds, k4 holds, Kp holds, curved holds, deck holds, norms holds, hensel holds
