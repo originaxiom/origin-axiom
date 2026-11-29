@@ -1,0 +1,14 @@
+  V1: inverses True; W_6 + sum C^r s C^-r = (1 + C + C^2) s (1 + C + C^2) False; Pi_q orthogonal idempotents summing to 1 True; W_norm|_0 = 3 Pi_0 s Pi_0 True; W_norm|_q = -3 Pi_q s Pi_q False; Pi_0 W_+- Pi_0 = 3 Pi_0 s Pi_0 True
+DECISIVE: V1 the group-ring identity W_6 = 9 Pi_0 sigma Pi_0 - sum C^r sigma C^-r and its projections hold exactly: False
+  V2: Q_K(x), Q_K(-x) irreducible True; R_K1's x^3 coefficient -8748 True; p_3(R_K1) = -3^12 True; q = 1 sector (degree 23, rank 21, p_3 = -839808) False; q = 2 sector (rank 22, p_3 = 308367, any a) False; 72-dim total -3^12 False; j-multiplet sums to 0 True; p_3(Q_K) = -102792
+DECISIVE: V2 the visible polynomials, ranks and cubic traces agree with each other: False
+  V3: |q|^-n for n = 1, 2, 3: 53252.2952221049, 2835806946.42221, 151013228703771.0
+DECISIVE: V3 |q_mod(w)|^-n = exp(n pi sqrt3) lies in [230, 231], [53252, 53253], [12288743, 12288744]: False
+  V4: G_5^2 = 5 True; S_5^2 = P_inv with trace 1 True; C_5^3 = I False; [C_5, S_5^2] = 0 True; charges +1: [1, 1, 1], -1: [1, 1, 1] (near integers False); tensor dims [[72, 72, 72], [72, 72, 72]]
+  (information) C_5's eigenvalues: (-0.5 + 0.8660254j), (0.5 + 0.8660254j), (-0.5 - 0.8660254j), (1.0 - 5.4526207e-62j), (0.5 - 0.8660254j)
+DECISIVE: V4 Weil(5, 1): G_5^2 = 5, S_5^2 = P_inv, C_5^3 = I, charges [1, 1, 1] and [0, 1, 1], tensor dims [[72, 72, 72], [46, 49, 49]]: False
+  V5: kappa(J_Theta) with k over all integers = 2.57057663153604
+  (information) with k >= 0: 30.060159892; with k >= 1: 4642.69721343
+DECISIVE: V5 kappa(J_Theta(w)) lies in [2.423250, 2.423251], k over all integers: False
+  (information) under the reading O_2, O_4, O_8, O_16: <v_L, v_R>-orbit sizes of (3, 3, 3): [4, 4, 16, 64]
+CONTROL: the checks caught the errors made on purpose (V1-V5 each fail: True)
