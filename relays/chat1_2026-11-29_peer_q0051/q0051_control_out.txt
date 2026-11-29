@@ -1,0 +1,13 @@
+DECISIVE: K1 conic identity: True; branchless law at every kappa for every odd prime <= 101: False; #X_-2(F_3) = 1; as the card says: False
+DECISIVE: K2 orbit sizes {5: 40, 7: 28, 15: 40, 45: 320, 63: 224, 189: 2016}; |Gamma_p / Gamma_p'| at 5, 7: 2, 2; as the card says: True
+  O_63: 224 points, C and tau act and tau commutes: False; deg p_1 74, paired 8
+  O_189: 2016 points, C and tau act and tau commutes: False; deg p_1 671, paired 663
+DECISIVE: K3 tau acts and commutes: False, False; O_63 paired 8 with the card's factorization: True; O_189: 2016 points, deg p_1 671, paired 663; as the card says: False
+  G_2: 8 points, order 24
+  G_3: 72 points, order 216
+  G_4: 648 points, order 1944
+  G_5: 5832 points, order 52488
+DECISIVE: K5 |G_2| = 24; d_3, d_4, d_5 = [2, 2, 3]; as the card says: True
+DECISIVE: K4 |G_3| = 216 on 72 points; |N_3| = 9; Q_6 has 12 points, 5 fixed by C, moves well defined: False; unpaired on Q_6 x O_5, Q_6 x O_7: None, None; the same unpaired factor as O_189: False; as the card says: False
+DECISIVE: K6 648 points: True; |G_4| = 1944; K_4 = (Z/9)^2: True; dual orbits 19, inversion-closed order-9 size-6 orbits 3; degree-12 product as a resultant: True; dim ker Q_r for r = 1, 2, 4: [4, 4, 4]; exact nullity of the product: 12; as the card says: False
+CONTROL: the checks caught the errors made on purpose (K1, K2-K3, K4-K5 and K6 each fail: True)
