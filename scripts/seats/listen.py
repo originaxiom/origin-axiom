@@ -240,7 +240,10 @@ def queue_asks(cards, log_entries, code, banking):
         hist = rec.get("history") or [{}]
         last, status, n = hist[-1], rec.get("status"), len(hist)
         note = str(last.get("note") or "")
-        if status == "OFFERED" and code in note:
+        # CHANGED 2026-11-29 (main's M91; Review 90): the seat offered is the one the note names after "offered to", not any
+        # code the note holds (a re-offer's note names the old peer too). The line as it stood: if status == "OFFERED" and
+        # code in note:
+        if status == "OFFERED" and _offered_code(note) == code:
             asks["offered:%s:%d" % (cid, n)] = "%s OFFERED to you (%s): your peer note is asked; the card is %s on %s" % (
                 cid, note, rec.get("card_path"), rec.get("branch"))
         if status == "AT_BANKING" and roles:
@@ -252,6 +255,11 @@ def queue_asks(cards, log_entries, code, banking):
             if len(branches) == 2 and branches <= sealed:
                 asks["seals:%s" % cid] = "%s at banking: both banking seats' seals are sighted: your verdict may now be pushed " \
                                          "(it is refused if it was sighted before both seals were in, K1)" % cid
+        # ADDED 2026-11-29 (main's M91): the old peer of a re-offer is told its note is no longer asked
+        offers_made = [h for h in hist if h.get("status") == "OFFERED"]
+        if status == "OFFERED" and _offered_code(note) != code and any(_offered_code(h.get("note")) == code
+                                                                       for h in offers_made[:-1]):
+            asks["reoffered:%s:%d" % (cid, n)] = "%s is no longer offered to you: %s; your note is not asked" % (cid, note)
         if rec.get("seat_code") == code and n > 1:
             word = "RETURNED, with its reasons" if status in RETURNED else "now %s" % status
             if status == "SPLIT":
@@ -265,6 +273,13 @@ def queue_asks(cards, log_entries, code, banking):
 
 
 BANKED = ("VERIFIED", "RETURNED", "REFUSED", "SPLIT")
+OFFERED_CODE = re.compile(r"^offered to `?([A-Za-z0-9-]+)`?(?=[\s(]|$)")
+
+
+def _offered_code(note):
+    """the seat code an offer's note names after "offered to", or None"""
+    m = OFFERED_CODE.match(str(note or ""))
+    return m.group(1) if m else None
 
 
 def notices_for(notices, cards, code, banking, branches):

@@ -17,9 +17,9 @@ and a draft offer for each. The same rule drafts every card's offer, so that no 
   THE ROTATION, carried from card to card in queue order: each card takes the next peer, going round, whose family (the
     code's first part) is not the card's own, and the next card starts after it. A card offered already moves the
     rotation past its own peer, where it stands in queue order, so the draft hangs neither on the file's order nor on
-    when each card was offered. A card of main's own takes the first peer of another family and does not move the rotation: main's
-    cards are one batch, offered to one peer (main's M24, for the trial). A card for which no peer of another family is
-    live is listed with no draft, and said.
+    when each card was offered. [CHANGED 2026-11-29, main's M91: a card of main's own takes the rotation as every card does;
+    it took the first peer of another family, not moving the rotation (main's M24, for the trial), and one seat took them
+    all.] A card for which no peer of another family is live is listed with no draft, and said.
 
 The draft is a whole `queue/OFFERS.json`: the offers already there, then the new ones. Nothing is written: main reads
 it, and commits the file itself. Every drafted offer is one the runner's own check (`intake.offer_problems`) accepts.
@@ -115,21 +115,24 @@ def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",)):
         have = offers.get((rec["branch"], rec["card_path"]))
         if have is not None:
             idx = [i for i, p in enumerate(the_peers) if p[0] == have.get("code")]
-            if rec["seat_code"] != QS.MAIN_CODE and idx:
+            # CHANGED 2026-11-29 (main's M91): main's cards are rotated as the others' are, so an offer made for one moves
+            # the rotation too. The line as it stood: if rec["seat_code"] != QS.MAIN_CODE and idx:
+            if idx:
                 start = (idx[0] + 1) % len(the_peers)
             continue
         if rec.get("status") not in statuses:
             continue
         unoffered.append({"id": cid, "branch": rec["branch"], "path": rec["card_path"], "seat_code": rec["seat_code"]})
-        mains = rec["seat_code"] == QS.MAIN_CODE
+        # CHANGED 2026-11-29 (main's M91): every card of main's went to the first peer of another family, so one seat
+        # took them all; main's cards now take the rotation over the peers of another family, as every seat's do. The
+        # lines as they stood: i = (k if mains else start + k) % len(the_peers); and the rotation moved only if not mains
         got = None
         for k in range(len(the_peers)):
-            i = (k if mains else start + k) % len(the_peers)
+            i = (start + k) % len(the_peers)
             peer = {"code": the_peers[i][0], "branch": the_peers[i][1]}
             if not IN.offer_problems(rec, peer, codes):
                 got = peer
-                if not mains:
-                    start = (i + 1) % len(the_peers)
+                start = (i + 1) % len(the_peers)
                 break
         drafts.append({"card": cid, "peer": got, "why": None if got else "no live peer of another family"})
     new = [{"branch": cards[d["card"]]["branch"], "path": cards[d["card"]]["card_path"], "peer": d["peer"]}

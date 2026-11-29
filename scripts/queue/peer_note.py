@@ -200,8 +200,10 @@ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=R
     seen = CU.first_sighting(entries, peer_branch, note_path(rec["id"]), rc.stdout.strip()) if rc.returncode == 0 else None
     if seen is None:
         out["reasons"].append("the note was never sighted by the runner")
-    elif seen["at"] < offered[0]:
-        out["reasons"].append("the note was sighted (%s) before the card was offered (%s)" % (seen["at"], offered[0]))
+    # CHANGED 2026-11-29 (main's M91): a card can be offered again, to another peer; the note is held to its last offer.
+    # The lines as they stood read offered[0], the first offer.
+    elif seen["at"] < offered[-1]:
+        out["reasons"].append("the note was sighted (%s) before the card was offered (%s)" % (seen["at"], offered[-1]))
     s = note["script"]
     p = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (note_commit, s["path"])], cwd=root, capture_output=True)
     if p.returncode != 0 or hashlib.sha256(p.stdout).hexdigest()[:16] != s["sha256"]:

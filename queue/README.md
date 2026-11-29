@@ -70,6 +70,12 @@ Each line of the round's report that names a card, or a card file on a seat's br
 queue's branch, once (a line already there is not again), with the round's time. A quiet round adds nothing. Each seat's
 listener (`scripts/seats/listen.py --seat`) shows the notices that concern it, so no notice waits for main to write a page.
 
+**[ADDED 2026-11-29 (main's M91):** **a re-offer.** An OFFERED card that `queue/OFFERS.json` now offers to another
+peer is offered again, if the peer it is offered to has sighted no note for it: OFFERED to OFFERED, its 72 hours
+starting again, a peer note held to that last offer, and the old peer told by its listener that its note is no longer
+asked. A card whose peer's note was sighted stays with that peer, and the report says so. **Main's own cards** take
+the rotation over the peers of another family, as every card does; they all went to the first peer.**]**
+
 ## A split, settled by a commit on main (main's M87 B)
 
 The queue's branch is the runner's alone, so a SPLIT card is settled in main's own file, `queue/SETTLEMENTS.json`: each

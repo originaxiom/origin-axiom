@@ -2,7 +2,8 @@
 
 The peers are main's list, each on its live branch: of the Pins table's branches for its code, the one that moved last,
 left out when it has not moved in 14 days. Each card takes the next peer of another family in a rotation carried from
-card to card, going on from the file's last offer; main's own cards go to the first peer of another family. Run on today's
+card to card, going on from the file's last offer; main's own cards take the rotation too (main's M91; they went to
+the first peer of another family). Run on today's
 queue with main's peers, the draft gives main's own 43 offers of 2026-11-28 (M81). Every drafted offer passes the
 runner's own check."""
 import importlib.util
@@ -62,37 +63,36 @@ def test_each_seat_is_offered_on_its_live_branch_and_a_stale_one_is_left_out_m81
     assert C not in live and any(w.startswith(C + ": no branch of it in the Pins table") for w in why)
 
 
-def test_on_todays_queue_the_draft_gives_mains_own_43_offers_m81():
+def test_on_todays_queue_main_s_own_43_offers_stand_and_the_rule_rotates_every_card_m81_m91():
+    """M81: the draft gave back main's own 43 offers of 2026-11-28. CHANGED 2026-11-29 (main's M91): main's cards now take
+    the rotation as every card does (they all went to the first peer, so one seat took them all); the 43 offers made stand
+    where they are, and the rule drafts nothing for them"""
     live, _ = O.live_branches(CODES, BANKING, PINS, MOVED, AT)
     the_peers = O.peers(MAINS_PEERS, live)
     assert the_peers == [(P, "audit/physical-bridge-2026-09-05"), (A2, "agy-002/verify"), (A, "agy/cusp-action-2026-11-20"),
                          (C, "chat1/web-seat")]
     cards = _todays_queue()
+    made = {(cards["Q%04d" % (i + 1)]["branch"], cards["Q%04d" % (i + 1)]["card_path"]):
+            {"code": SHORT[s], "branch": dict(the_peers)[SHORT[s]]} for i, s in enumerate(MAINS_43)}
+    assert O.draft(cards, made, the_peers, CODES, statuses=("FILED", "REPRODUCED"))[1] == []      # the 43 stand
     unoffered, drafts, new = O.draft(cards, {}, the_peers, CODES, statuses=("FILED", "REPRODUCED"))
-    assert [d["peer"]["code"] for d in drafts] == [SHORT[s] for s in MAINS_43]
+    got = [d["peer"]["code"] for d in drafts]
+    assert got[:7] == [P, A2, A, P, A2, A, P]               # main's seven, rotated; chat1 is main's own family
+    assert got[:7] != [P] * 7                                # as M81's rule gave them (MAINS_43[:7])
     for d in drafts:
         assert not O.IN.offer_problems(cards[d["card"]], d["peer"], CODES)
     # filled halfway, or with every other card, the cards offered already move the rotation where they stand
     half = {(o["branch"], o["path"]): o["peer"] for o in new[:20]}
     _, drafts2, _ = O.draft(cards, half, the_peers, CODES, statuses=("FILED", "REPRODUCED"))
-    assert [d["peer"]["code"] for d in drafts2] == [SHORT[s] for s in MAINS_43[20:]]
+    assert [d["peer"]["code"] for d in drafts2] == got[20:]
     odd = {(o["branch"], o["path"]): o["peer"] for o in new[::2]}
     _, drafts4, _ = O.draft(cards, odd, the_peers, CODES, statuses=("FILED", "REPRODUCED"))
-    assert [d["peer"]["code"] for d in drafts4] == [SHORT[s] for s in MAINS_43[1::2]]
-    # a card of main's own filed later goes to the first peer of another family, wherever the rotation stands
-    later = {k: v for k, v in cards.items() if int(k[1:]) <= 41}
-    later["Q0044"] = dict(cards["Q0001"], id="Q0044", card_path="relays/claims/CLAIM_Q0044.md")
-    done = {(o["branch"], o["path"]): o["peer"] for o in new[:41]}
-    _, drafts3, _ = O.draft(later, done, the_peers, CODES, statuses=("FILED",))
-    assert [d["card"] for d in drafts3] == ["Q0044"] and drafts3[0]["peer"]["code"] == P     # the rotation stood at agy-002
-    # an offer already made for a card of main's own does not move the rotation
-    some = {k: v for k, v in cards.items() if int(k[1:]) <= 9}
-    some["Q0044"] = dict(cards["Q0001"], id="Q0044", card_path="relays/claims/CLAIM_Q0044.md")
-    some["Q0045"] = dict(cards["Q0033"], id="Q0045", card_path="relays/claims/CLAIM_Q0045.md")
-    made = {(o["branch"], o["path"]): o["peer"] for o in new[:9]}
-    made[("main", "relays/claims/CLAIM_Q0044.md")] = {"code": P, "branch": "audit/physical-bridge-2026-09-05"}
-    _, drafts5, _ = O.draft(some, made, the_peers, CODES, statuses=("FILED",))
-    assert [(d["card"], d["peer"]["code"]) for d in drafts5] == [("Q0045", P)]      # after agy, chat1 is its own family
+    assert [d["peer"]["code"] for d in drafts4] == got[1::2]
+    # an offer already made for a card of main's own moves the rotation, as any offer does (M91)
+    some = {k: v for k, v in cards.items() if int(k[1:]) <= 2}
+    one = {(cards["Q0001"]["branch"], cards["Q0001"]["card_path"]): {"code": A, "branch": "agy/cusp-action-2026-11-20"}}
+    _, drafts5, _ = O.draft(some, one, the_peers, CODES, statuses=("FILED",))
+    assert [(d["card"], d["peer"]["code"]) for d in drafts5] == [("Q0002", P)]     # after agy: chat1 is main's family
     # REPRODUCED cards only, by default
     assert O.draft(cards, {}, the_peers, CODES)[0] == []
 
@@ -121,7 +121,10 @@ def test_the_command_by_hand_prints_a_draft_the_runner_reads(tmp_path, capsys):
     out = capsys.readouterr().out
     assert "43 FILED or REPRODUCED card(s) with no offer:" in out and "  left out: fam3-v1-high-02" not in out
     d = json.loads(out.split("the draft of queue/OFFERS.json:\n", 1)[1])
-    assert d["peers"] == MAINS_PEERS and [o["peer"]["code"] for o in d["offers"]] == [SHORT[s] for s in MAINS_43]
+    live, _ = O.live_branches(CODES, BANKING, PINS, MOVED, AT)
+    want = [x["peer"]["code"] for x in O.draft(_todays_queue(), {}, O.peers(MAINS_PEERS, live), CODES,
+                                               statuses=("FILED", "REPRODUCED"))[1]]
+    assert d["peers"] == MAINS_PEERS and [o["peer"]["code"] for o in d["offers"]] == want
     (tmp_path / "draft.json").write_text(json.dumps(d))
     offers, bad = O.IN.read_offers(tmp_path / "draft.json")
     assert bad == [] and len(offers) == 43

@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)
+
+- **`scripts/queue/intake.py`:** an OFFERED card that `queue/OFFERS.json` now offers to another peer is offered again,
+  if its peer has sighted no note for it: OFFERED to OFFERED, its 72 hours starting again (they count from the last
+  offer), with a round's line. A card whose peer's note was sighted stays with that peer, the report saying so.
+  `peer_note.py` holds a note to the card's last offer.
+- **`scripts/queue/offers.py`:** main's own cards take the rotation over the peers of another family, as every card does;
+  they all went to the first peer, so one seat took them all. Main's offers already made stand.
+- **`scripts/seats/listen.py`:** the seat offered is the one a note names after "offered to", not any code the note
+  holds; the old peer of a re-offer is told its note is no longer asked.
+- **Tests** in `tests/test_queue_offers.py` and `tests/test_queue_offers_tool.py`; each rule, taken out, fails a test.
+
 ## S306p M88 TO M90 LANDED; MAIN'S Q0052 AND Q0072 WITHDRAWN AND REPLACED (R90-1 IN PART, R90-2; P-882, P-885) (2026-11-29)
 
 - **The builder's four patches (M88 to M90), as built** (trees `6220a4eb`, `52065afb`, `eb6d30c6`, `99abf949` on

@@ -21047,3 +21047,10 @@ Main used the new path first on itself: its two cards with faults found after fi
 taken by cards that assert what they claim. The hand's card now says what its numbers show: one relation that holds in
 every naming.
 
+## 2026-11-29 — Checks spread more evenly across the seats (S306p)
+
+**What happened.** Most cards waiting for another seat's check had piled onto two seats, partly because every card of
+main's went to the same one. Main's cards now rotate over the checking seats like everyone's, and main can move a card
+to another checking seat if the first has not answered yet; the first seat is told it need not.
+
+0 of 19.

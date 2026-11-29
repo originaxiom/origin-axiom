@@ -197,3 +197,49 @@ def test_the_rule_s_rotation_counts_the_offers_the_round_made_before_m87(tmp_pat
     auto, _ = IN.by_the_rule({"Q0001": one, "Q0002": two}, {}, CODES, repo, "2026-11-26T12:00:00Z", offers)
     assert auto == {"Q0002": {"code": PT.PEER, "branch": "seat/p"}}
     assert IN.offered_to(one) == (OTHER, "seat/x")
+
+
+def _dir(p):
+    p.mkdir(parents=True, exist_ok=True)
+    return p
+
+
+def test_an_offered_card_with_no_note_sighted_is_offered_again_to_the_file_s_new_peer_m91(tmp_path):
+    """main's M91 (a): an OFFERED card whose peer has sighted no note is offered again when queue/OFFERS.json names another
+    peer; OFFERED to OFFERED, its 72 hours starting again, the old peer told by its listener; once the old peer's note
+    was sighted, the card stays with it"""
+    repo, q, g = _reproduced(tmp_path / "again")
+    cards, _, _, report, _ = _round(repo, q, _offers(tmp_path / "again", ("seat/a", PT.PEER, "seat/p")))
+    (cid, rec), = cards.items()
+    assert rec["status"] == "OFFERED" and IN.offered_to(rec) == (PT.PEER, "seat/p")
+    cards, _, _, report, _ = _round(repo, q, _offers(_dir(tmp_path / "again2"), ("seat/a", OTHER, "seat/x")),
+                                    at="2026-11-29T12:00:00Z")
+    rec = cards[cid]
+    assert rec["status"] == "OFFERED" and IN.offered_to(rec) == (OTHER, "seat/x"), report
+    last = rec["history"][-1]
+    assert last["by"] == "runner" and last["at"] == "2026-11-29T12:00:00Z" and "re-offered from %s on seat/p" % PT.PEER in last["note"]
+    assert "%s OFFERED again, to %s on seat/x (from %s)" % (cid, OTHER, PT.PEER) in report
+    assert IN.QS.queue_problems({k: __import__("json").dumps(v) for k, v in cards.items()}) == []
+    # the 72 hours count from the re-offer: 71 hours after it, the card is still offered
+    cards, _, _, report, _ = _round(repo, q, _offers(_dir(tmp_path / "again3"), ("seat/a", OTHER, "seat/x")),
+                                    at="2026-12-02T11:00:00Z")
+    assert cards[cid]["status"] == "OFFERED", report
+    # the listener: the old peer is told its note is no longer asked, the new one that it is
+    L = _load("listen_for_the_reoffer", "scripts/seats/listen.py")
+    old = L.queue_asks(cards, [], PT.PEER, {})
+    assert any(k.startswith("reoffered:%s:" % cid) for k in old) and not any(k.startswith("offered:") for k in old)
+    assert any(k.startswith("offered:%s:" % cid) for k in L.queue_asks(cards, [], OTHER, {}))
+
+
+def test_a_card_whose_peer_s_note_was_sighted_is_not_offered_again_m91(tmp_path):
+    repo, q, g = _reproduced(tmp_path / "seen")
+    cards, _, _, _, _ = _round(repo, q, _offers(tmp_path / "seen", ("seat/a", PT.PEER, "seat/p")))
+    (cid, rec), = cards.items()
+    PT._file_note(repo, g, PT._note(cid, rec["commit"], lines="DECISIVE: good = 13\n"))     # sighted, and refused
+    cards, _, _, report, _ = _round(repo, q, _offers(_dir(tmp_path / "seen2"), ("seat/a", PT.PEER, "seat/p")),
+                                    at="2026-11-26T15:00:00Z")
+    assert cards[cid]["status"] == "OFFERED" and any("peer note" in r and "refused" in r for r in report), report
+    cards, _, _, report, _ = _round(repo, q, _offers(_dir(tmp_path / "seen3"), ("seat/a", OTHER, "seat/x")),
+                                    at="2026-11-26T16:00:00Z")
+    assert IN.offered_to(cards[cid]) == (PT.PEER, "seat/p")
+    assert "%s: its re-offer to %s is refused: %s's note on seat/p was sighted" % (cid, OTHER, PT.PEER) in report

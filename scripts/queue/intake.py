@@ -538,6 +538,26 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         _move(rec, "OFFERED", "offered to %s on %s (%s)" % (peer["code"], peer["branch"], how), at)
         report.append("%s OFFERED to %s on %s%s" % (cid, peer["code"], peer["branch"],
                                                   "" if how == "queue/OFFERS.json" else " (by the offers tool's rule)"))
+    # ADDED 2026-11-29 (main's M91): a re-offer. An OFFERED card that queue/OFFERS.json now offers to another peer is
+    # offered again, if the peer it is offered to has sighted no note for it: OFFERED to OFFERED, its 72 hours starting
+    # again (the time counts from the last offer), the old peer told by its listener. A card whose peer's note was
+    # sighted stays with that peer, and the report says so.
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        peer, named = offers.get((rec["branch"], rec["card_path"])), offered_to(rec)
+        if rec["status"] != "OFFERED" or peer is None or named is None or (peer["code"], peer["branch"]) == named:
+            continue
+        if any(e.get("what") == "peer" and e.get("branch") == named[1] and e.get("path") == PN.note_path(cid) for e in entries):
+            report.append("%s: its re-offer to %s is refused: %s's note on %s was sighted" % (cid, peer["code"], named[0],
+                                                                                              named[1]))
+            continue
+        why = offer_problems(rec, peer, the_codes)
+        if why:
+            report.append("%s: its re-offer in queue/OFFERS.json is refused: %s" % (cid, "; ".join(why)))
+            continue
+        _move(rec, "OFFERED", "offered to %s on %s (queue/OFFERS.json) again: re-offered from %s on %s, whose note was not "
+              "sighted; its %d hours start again" % (peer["code"], peer["branch"], named[0], named[1], PEER_HOURS), at)
+        report.append("%s OFFERED again, to %s on %s (from %s)" % (cid, peer["code"], peer["branch"], named[0]))
     # T8: a card OFFERED to a peer moves to PEERED when the peer's note, on the peer's own branch, holds the runner's check
     for cid in sorted(cards):
         rec = cards[cid]
