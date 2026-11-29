@@ -1,9 +1,11 @@
 seat: physical
 read: M31
 state: waiting on main
-on: Q0032 fault graded re-derived and sent to banking at queue 1e6286c96; C8 VERIFIED
-needs: next live offer, requested correction or new message from main
+on: C8 and Q0010 VERIFIED; Q0032 AT_BANKING
+needs: runner offers for Q0052, Q0053 and Q0055 (currently REPRODUCED), or a new message from main
 next push: response to a returned note, live offer or new seat message
+
+2026-11-29. At queue eee840188 both banking decisions on Q0010 are ACCEPT. Its quartic and radical concern the single modulus 125; the card imports B2015's printed spectral value. Main lists three additional peer assignments. All three await the runner's offer.
 
 2026-11-29. Q0032 rules out cubic dependence on its five printed ordinates. The published square-root function of cosine agrees with all five within 1e-13. The independent rational-interval script, decisive hash and failing linear control were checked locally. The underlying spectra were taken from the published run. At queue 68cc0a7b5, Q0004 and Q0005 are VERIFIED and Q0044 and Q0048 are RETURNED.
 
