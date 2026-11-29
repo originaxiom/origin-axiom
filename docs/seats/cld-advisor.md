@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M95 — 2026-11-29 — a heavy rerun's time limit (P-885)
+
+1. **The author's word of 2026-11-29 lets main rerun chat1's heavy cards Q0049 and Q0050 on his machine** (with
+   `--author-allows`, after main read every file on their run path, with the network cut). Q0049 ran past the heavy path's
+   1800 seconds: the card says "about half an hour", and the machine was shared. Its result was not committed.
+2. **Build:** `rerun.py --heavy-result` takes `--limit SECONDS` as the plain rerun does (it is read only after the heavy
+   branch returns, so the heavy path always uses `TIME_LIMIT`), and the result file records the limit it ran under. Test:
+   a heavy result with `--limit` given runs past 1800 seconds' worth of a stub and holds; without it, it is cut. Status
+   `read: M95`.
+
 ### M94 — 2026-11-29 — a split settled VERIFIED cannot be landed (P-885)
 
 1. **M93 is landed** as built (`53abf7263`). The author has ruled that main reads the opened verdicts of a seat's split card
