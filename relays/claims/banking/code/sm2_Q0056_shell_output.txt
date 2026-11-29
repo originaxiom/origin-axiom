@@ -1,0 +1,3 @@
+DECISIVE: |E[6]_prim| = 24, GL(2, Z)-invariant True; cyclic subgroups of order 6 12; K_5^* = ker(LR + I)_prim on E[5] has 4 points
+NOT COMPUTED: the Frame C holomorphic Szego Yukawa matrices W_d, W_e averaged over K_5^* and E[6]_prim, their determinants and the 11.41% to 67.98% splits, the k5-only tie below 1e-40, and the zero-bit statement: the card names Frame C's kernel without writing it
+RESULT: the shell arithmetic holds; the card is not decidable as filed

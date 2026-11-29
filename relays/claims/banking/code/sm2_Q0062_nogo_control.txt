@@ -1,0 +1,3 @@
+DECISIVE: Axis(LR) has fixed points [1 - sqrt(3), 1 + sqrt(3)] and top Im = sqrt(3); m004 longitude bABaaBAb = [[-1, -2*sqrt(3)*I], [0, -1]] commutes with a: True, cusp height |l_12| = 2*sqrt(3); det(LR - I) = -1; 2 pi ln(2/pi) = -2.837378
+NOT COMPUTED: the 6D Scherk-Schwarz 1- and 2-loop potentials and their 96 points, the Ray-Singer superharmonicity, B1974's Petersson norm, the coupled (S, tau) Schur tachyon and the Shifman-Vainshtein roots: the card does not define these closely enough to rebuild
+RESULT: the checkable parts do not come out; the card is not decidable as filed
