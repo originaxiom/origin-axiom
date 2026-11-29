@@ -1,0 +1,21 @@
+{
+  "card": "Q0091",
+  "card_commit": "f581dbef8b596f5df40a7b1d9da2e777c7823f15",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed in full with my own code from the card's definitions, which now settle the two points I returned in Q0069. In Z[SL(2, Z)], g_C = [[-1,-1],[1,0]] equals -R^-1 L and has cube +I; as formal sums W_- = W_+^*, [W_+, W_-] = 0 and W_+ W_- = 3I + S_6, whose six summands all have trace 3. Weil_{N,1} as defined (G_{N,1} = sum z^(-inv2 b^2)) has rho(g_C)^3 = I and (d_0, d_1, d_2) = (1, 2, 0) at N = 3. On l^2(O_27) (x) Weil_{N,1} the coupled W_{+,cpl}, W_{-,cpl} commute for N = 3, 5, 9, 15 (Frobenius norm at most 8e-13). For the sisters (3,3,3), (3,3,12), (3,3,15) mod 27, dim H_1 - dim H_2 = [6, 6, 0] at N = 3 and at N = 15, and at N = 3 the spectra on H_1 and H_2 differ for (3,3,3) and coincide for (3,3,15). Coupled to Weil_3: no eigenvalue has modulus 6 at mod 27 or 81, (max |ev|)^2 = 28 at mod 27, max |ev| = 5.919044 at mod 81, J_pull (1/3 on each 9-point fibre) satisfies J_pull J_pull^dag = I and intertwines W^(243) with W^(81), and the top of W_{6,cpl}^(243) on ker J_pull (17496 dimensions, by a sparse eigensolver) is 5.67209, below 5.919044 - 0.24. G_27 has order 216 and C = R^-1 L acting on G_27/H for H = 1, <L>, <LR>, <C> gives dim H_1 - dim H_2 = [0, 0, 0, 6], equal to 2 |Fix(C)| each time. The control, the mismatched rho(-L R^-1) in place of rho(g_C), opens the commutator to between 58.8 and 133 (above the card's 50) and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0091_coupled.py",
+    "sha256": "bad7bd36a14ceb00",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0091_coupled.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0091_coupled.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "49278ebd4d4eb79a"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
