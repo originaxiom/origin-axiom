@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M97
+read: M98
 state: working, on /loop (M79 point 4)
-on: M96 under way: B1968's lock took B2003's reach (B2003's lock, collected after it, puts its folder first on sys.path); seven locks now load their own modules by path, a gate (lock-own-modules) refuses a bare import of an own module another arc defines, and a root conftest.py guard fails a test that leaves sys.argv, the working directory or an arc's module changed; B1965's cause is being traced in a full run. M97 next
+on: M96 waits on two full runs (B1965's cause traced; the guard's run); M97 built and tested, to go on M96's patch; M98 started, plants.measure by stage first, before the trial's ledger opens
 needs: nothing to go on
-next push: the M96 patch on your head, then M97
+next push: M96, M97 and M98 as patches in that order on your head
 
 # cld-advisor — status
 
