@@ -1,0 +1,22 @@
+{
+ "card": "Q0089",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, rebuilds every object the card defines and finds each value it states; no value is compared with a measured one. Over Z[w], exactly: Riley's relation a b^-1 a^-1 b a = b a b^-1 a^-1 b holds, the longitude b a^-1 b^-1 a^2 b^-1 a^-1 b is [[-1, -2 - 4w], [0, -1]] and commutes with a, and tau_c = 2 + 4w = 2 i sqrt 3 with tau_c^2 = -12. At 50 digits, reading theta_1(z|tau) with period 1 in z (constants cancel in every ratio and in J), psi_j and the Szego kernel as written give the following. On the imaginary-axis points, det(-i[H_u, H_d]) = 0 to all 50 digits, the wall. With the 6-torsion pole and J_H^(s): ranks [3, 3, 3], s3/s1 = 0.0002679526, 0.0004928653, 0.0005131717 for (u, d, e) at s = +1 and s = -1 alike, |(s3/s1)_e - (s3/s1)_d| / (s3/s1)_d = 0.041201 > 0.04, |J(+1)| = 0.011455556 (ascending eigenbases), and |J(+1) + J(-1)| = 4.5e-50, the one-bit torsor. Seventy-two Haar scramblings Y_u -> U_Q Y_u V_u, Y_d -> U_Q Y_d V_d, Y_e -> U_L Y_e V_e (five U(3) factors) move the ratios and J by at most 3.5e-13. Averaging H_f over {I, F_3, F_3^2} gives sqrt(lambda_min / lambda_max) = 0.2013, 0.1102, 0.1102, the card's values, so its 's3/s1' there is the square root of the eigenvalue ratio, as for Y. The control builds J_H at s = -1 with the opposite phase: the torsor sum is no longer zero, exit 1. Scope: 'pre-assembly U(3)^5' is read as the five unitaries above, and the theta convention as stated; with these every number the card gives is reproduced.",
+ "script": {
+  "path": "relays/claims/banking/q0089_own.py",
+  "sha256": "66bbd6103fef827d",
+  "run_as": "python3 relays/claims/banking/q0089_own.py",
+  "control": "python3 relays/claims/banking/q0089_own.py --plant-jh"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "460229a89ad2bc52"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
