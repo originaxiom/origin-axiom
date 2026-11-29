@@ -1,0 +1,7 @@
+DECISIVE: G1 (states, states over the momentum sectors, same spectrum): N = 10: (123, 123, True), N = 12: (322, 322, True)
+DECISIVE: G2 at N = 30 (k = 0 sector 62075 states, k = pi 61981): (E_2 - E_0)/(E_1 - E_0) = 5.969750, (E_pi,0 - E_0)/(E_1 - E_0) = 0.376650
+DECISIVE: A1 h from |<1|V_mu|0>| on N = 12..30 (fit b + s ln N + c/N + d/N^2, h = (1 - s)/2): 0.09993 (|h - 1/10| = 0.00007)
+   per size |<1|V_mu|0>|: {12: '2.12559251', 14: '2.40468348', 16: '2.67583350', 18: '2.94023953', 20: '3.19880269', 22: '3.45222434', 24: '3.70106488', 26: '3.94578167', 28: '4.18675450', 30: '4.42430346'}
+   information: h from |<2|V_mu|0>| by the same fit: 0.50860 (3/5 = 0.6)
+DECISIVE: A3 (largest |<n|V_Y|0>| on n = 1, 2; largest on n = 3..7): {12: ('below 1e-10', '0.187'), 14: ('below 1e-10', '0.149'), 16: ('below 1e-10', '0.12'), 18: ('below 1e-10', '0.0981'), 20: ('below 1e-10', '0.0813'), 22: ('below 1e-10', '0.0683')}
+RESULT: G1 holds, G2 holds, A1 holds, A3 holds

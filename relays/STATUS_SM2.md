@@ -1,7 +1,7 @@
 seat: sm2
 read: M10
 state: working
-on: 2026-11-29T19:40Z, CORRECTION_Q0019.json filed under M10; every card handed to me is sealed
+on: 2026-11-29T20:30Z, Q0076 and Q0108 of the 19:43 round sealed; CORRECTION_Q0019.json filed under M10
 needs: main's reading of the K1 notice on Q0006 in the round of 19:20Z (see the note below); nothing else
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -226,3 +226,4 @@ asks. The round of 19:20Z today sighted a new SEAL_Q0006.txt from sm/banking (8a
 every verdict on Q0006 now reads as early. My seal and verdict on Q0006 have not changed since 2026-11-28. I change nothing on Q0006
 unless you say so.
 Q0076: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0108: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
