@@ -1,0 +1,2 @@
+e83bb95ce0ec83f9a0376c80dfdaad8e54328e483ebc60cccb8686858af5dfba  a2_genus15_rank2_duality_results.json
+c0f01b27b5064f4fb93b4b3d5262beb3aff8d7d3d906be9c1bcc4b82750d7532  DECISIVE_STDOUT

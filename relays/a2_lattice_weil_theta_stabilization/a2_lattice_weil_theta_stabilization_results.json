@@ -1,0 +1,15 @@
+{
+ "L15_prime_boundary_peak_ok": true,
+ "L7_boundary_peak_ok": true,
+ "V_star_L15": "0.104362607592",
+ "all_ok": true,
+ "ast_floats": 0,
+ "card": "A2-LATTICE-WEIL-THETA-STABILIZATION",
+ "equiv_ok": true,
+ "pf_passed": 5,
+ "seat_code": "fam3-v1-high-03",
+ "stab_all_ok": true,
+ "y_star_L11": "1.51099473872",
+ "y_star_L15": "2.26778966174",
+ "y_star_L19": "2.91007610117"
+}

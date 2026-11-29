@@ -1,0 +1,17 @@
+{
+ "R5_siegel_i": "0.0142848218748",
+ "R5_siegel_omega_plus": "0.00342329961674",
+ "R5_siegel_tau_gen": "0.049119443411",
+ "R5_wp_i": "7/23",
+ "R5_wp_omega_plus": "1/4",
+ "R5_wp_tau_gen": "0.407542172138",
+ "all_ok": true,
+ "ast_floats": 0,
+ "card": "A2-LEG5-WEIL-INTERTWINER",
+ "class_L_size": 12,
+ "intertwiner_ok": true,
+ "pf_passed": 5,
+ "psl2_f5_order": 60,
+ "ratios_ok": true,
+ "seat_code": "fam3-v1-high-03"
+}

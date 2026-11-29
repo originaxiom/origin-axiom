@@ -1,0 +1,38 @@
+{
+ "all_ok": true,
+ "ast_floats": 0,
+ "card": "A2-GENUS15-RANK2-DUALITY",
+ "inv_ok": true,
+ "pf_passed": 5,
+ "qseries_KMAX_over_15": 60,
+ "qseries_ok": true,
+ "rank_duality_ok": true,
+ "ratios": {
+  "L_15": {
+   "re": [
+    "1.0",
+    "0.6312073205",
+    "0.5684718084"
+   ],
+   "ro": [
+    "1.0",
+    "0.9203197141",
+    "0.0"
+   ]
+  },
+  "L_15_prime": {
+   "re": [
+    "1.0",
+    "0.6085020649",
+    "6.950682771e-24"
+   ],
+   "ro": [
+    "1.0",
+    "0.7516663813",
+    "0.5971020071"
+   ]
+  }
+ },
+ "seat_code": "fam3-v1-high-03",
+ "swap_coset_ok": true
+}
