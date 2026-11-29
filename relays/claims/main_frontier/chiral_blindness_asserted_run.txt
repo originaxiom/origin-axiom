@@ -1,0 +1,10 @@
+DECISIVE: mod 27 (72 points, |G| = 216), bundle j = 0: doubled sector q = 0; sectors holding exceptional modes [0]; exceptional modes by sector [[-3.0, 0.0, 3.0], [], []]
+DECISIVE: mod 27 (72 points, |G| = 216), bundle j = 1: doubled sector q = 0; sectors holding exceptional modes [1]; exceptional modes by sector [[], [-3.0, 0.0, 3.0], []]
+DECISIVE: mod 27 (72 points, |G| = 216), bundle j = 2: doubled sector q = 0; sectors holding exceptional modes [2]; exceptional modes by sector [[], [], [-3.0, 0.0, 3.0]]
+DECISIVE: mod 81 (648 points, |G| = 1944), bundle j = 0: doubled sector q = 0; sectors holding exceptional modes [0]; exceptional modes by sector [[-3.0, 0.0, 3.0], [], []]
+DECISIVE: mod 81, j = 0: the ninth-root cosines [1.5321, 0.3473, -1.8794], with their signs, in the charged sectors q = 1, 2 with multiplicities [(4, 4), (4, 4), (4, 4)]: True
+DECISIVE: mod 81 (648 points, |G| = 1944), bundle j = 1: doubled sector q = 0; sectors holding exceptional modes [1]; exceptional modes by sector [[], [-3.0, 0.0, 3.0], []]
+DECISIVE: mod 81, j = 1: the ninth-root cosines [1.5321, 0.3473, -1.8794], with their signs, in the charged sectors q = 1, 2 with multiplicities [(4, 4), (4, 4), (4, 4)]: True
+DECISIVE: mod 81 (648 points, |G| = 1944), bundle j = 2: doubled sector q = 0; sectors holding exceptional modes [2]; exceptional modes by sector [[], [], [-3.0, 0.0, 3.0]]
+DECISIVE: mod 81, j = 2: the ninth-root cosines [1.5321, 0.3473, -1.8794], with their signs, in the charged sectors q = 1, 2 with multiplicities [(4, 4), (4, 4), (4, 4)]: True
+DECISIVE: on every native bundle at mod 27 and 81 the doubled sector is q = 0 and the only exceptional modes are the triple -3, 0, 3, in the sector of the bundle's own charge: the whole tells its charged sectors apart only through it
