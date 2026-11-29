@@ -1,0 +1,17 @@
+{
+ "card": "Q0116",
+ "card_commit": "e53d0303ad97f8ebfbaf3bae6cc7904dde23ac7e",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0116/q0116_check.py",
+  "sha256": "32153d9a9815759d",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0116/q0116_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0116/q0116_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "ebc7e27a1f203848"
+ },
+ "note": "Recomputed in other code (right to left; 2O as unit quaternions; traces exact in Q(w, i)). Known before, from this seat's Q0073 and Q0111 checks of the bosonic bundles: |G_k|, the two-point faithfulness, K_p's word. All six parts hold. M1: 2O of order 48 with the stated relations; |tilde_G_k| = 432, 3 888, 104 976 over all of 2O; z = tilde_sigma^2 = tilde_C^3; |K_k| = 9, 81, 2 187; |tilde_H_k| = 6, 6, 18, = {tilde_C^a tilde_K_p^b}. M2: no G_k -> A_4 onto, G_k -> S_4 onto, at k = 3, 4, 5 (the premise of the card's Hom(H_3) argument, not that Hom itself); by Frobenius Hom(2_s), Hom(2_s'), Hom(4_s) = [0,1,1], [0,1,1], [2,1,1] at m = 0, 0 at m != 0. M3: on all fifteen bundles W_+ = (-i D) C, [W_6, W_ch] = 0, the six sector identities, D^2 = 3 + T_cat, W_6^2 + W_ch^2 = 4 D^2 (< 1e-9); D on 2_s +-sqrt6, on 4_s +-sqrt3, 0, 0. M4: O bipartite 36+36, 324+324, 2916+2916; Gamma graded; Tr_q(Gamma) = [2,-1,-1] with the 2 at q = j (tested at m = 0), the kernel index at 27 and 81; on the m = 0 bundles T^2 = +I, [T, D] = 0, sectors kept. M5: chi_1 exists, chi_1(tilde_K_p) = 1, the Z_3 flow on Tr_q(D^r) for r = 0..6; the marker and W_6's tower on tilde_B_1, tilde_B_{1,0}; the duality; the three printed vectors; C_spin to r = 10. M6: tilde_B_{0,1}: sectors 1943, 1943, 8 vs 8 unmatched on the two polynomials, moments 96, 132, kappa = -3/19; zero modes 7 and 9 (information). Readings of masked items: the marker's j = 1; the +2 at q = j; C_spin = Delta(tilde_B_{0,2}); [T, D] = 0 for the card's [T, D_sigma] = #. Two promised information lines (the kernels' Gamma splits; the index at m != 0) were not printed. Not checked: the all-k argument, the index at 243, the zero-mode chiralities, the masked r ranges of the towers, GF ranks, Haar, the card's controls."
+}

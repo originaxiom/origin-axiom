@@ -1,0 +1,17 @@
+{
+ "card": "Q0113",
+ "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0113/q0113_check.py",
+  "sha256": "6f6be198fbbd3038",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0113/q0113_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0113/q0113_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "2fb78086c24770d4"
+ },
+ "note": "Recomputed in other code (float64, analytic derivatives). All four parts hold. Known before: this seat's Q0025 note (the card this one was split from) saw these forms' claimed values and listed them as not checked; its Q0111 check computed L_15's and L'_15's even theta series. The odd forms and V_odd were new here. Readings of masked items, declared before the run: j = 0..N-1 and |.|^2; L'_15 as Gram [[4, 1], [1, 4]], cosets (4j/15, -j/15), beta = (1 + i sqrt15)/4; L_3 the vanishing lattice; L_7 and L'_15 the boundary ones; omega_+ = 1/2 + i sqrt3/2. Q1: on all six lattices Th_j(tau + 1) = e(Q(j e*)) Th_j(tau), and Th(-1/tau) = kappa tau^k N^(-1/2) e(B) Th(tau) within 1e-10 at three points, kappa = -i (even), +i (odd; L_3's odd form is zero): kappa fitted among powers of i, not compared with the card's masked generators. Q2: the odd form vanishes (< 1e-12) on L_3 only; there the order-3 rotation maps each coset to itself and fixes no nonzero vector, so every linear weight vanishes. Q3: L_7 and L'_15: V(omega_+) > V(i) > V(6i/5), and the maximum over F (y <= 6; grid of step 0.01, refined) is at omega_+. Q4: L_11, L_15, L_19: interior maxima on Re tau = 0 at y* = 1.5109947387, 2.2677896617, 2.9100761012 (the card's nine decimals), V*(L_15) = 0.10436260759, V_yy, V_xx < 0 (V_xx(L_19) about -2.4e-7), each the maximum over F (y <= 6); on Re tau = 1/2 a critical point with V_yy < 0 < V_xx. Disclosed: run 1's Q2 plant (L_3's alpha) was inert, for Q2's reason; replaced by a wrong c, decisive code unchanged, run 2's decisive lines identical; the verdict line prints numpy 2's np.True_. Not checked: the masked locking at omega_+, its q values and leak bounds, the second evaluation point, the card's generators, |dV/dy| < 1e-18 (here 1e-10), the 45-digit sums, the card's controls."
+}
