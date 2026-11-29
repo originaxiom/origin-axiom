@@ -1,0 +1,5 @@
+DECISIVE: d_3, d_4, d_5 = [2, 2, 3]
+DECISIVE: top non-trivial W_6 eigenvalue against 2 sqrt(5 + 4 cos(pi/M)), M = 3, 9, 5, 25, 7: worst difference 2.5e-14
+DECISIVE: k = 6: orbit 52488, fixed points of C 3, C-neutral and C-charged (each) dimensions [17498, 17495]
+NOT COMPUTED: d_6..d_9, the Clifford commutators, X_omega's norms and quartics, the overlap ceilings
+RESULT: the checkable parts hold; the card is not decidable as filed

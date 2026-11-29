@@ -1,0 +1,4 @@
+DECISIVE: g_3^2 = -3, g_5^2 = 5, g_15^2 = -15: True; Galois kernel on (g_3, g_5, g_15) = [1, 4], quotient of order 4
+DECISIVE: F_2-rank of the quadratic characters mod 3, 5, 7 on (Z/105)^x: 3
+NOT COMPUTED: B446's cat map U_15 and its moments, the Hecke commutant, the word-reversal theta
+RESULT: the Galois arithmetic holds; the card is not decidable as filed

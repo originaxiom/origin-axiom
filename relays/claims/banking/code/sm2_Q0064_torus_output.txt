@@ -1,0 +1,5 @@
+   orbit 648 readings; |G_81| = 1944
+DECISIVE: <L^2, R^2>: order 324, abelian True, normal True, element orders [1, 2, 3, 6, 9, 18]; L^18 (3,3,3) = (3, 78, 78)
+DECISIVE: (4s + 6)/(s + 6) along the L-ray from (3,3,3): last value 4.000000000000, approaching 4: True
+NOT COMPUTED: W_+^2(phi_M) on the hexagonal Bloch shell, the mod-243 eigenvalue, the real-circulant splitting, H_chiral
+RESULT: the group data hold; the card is not decidable as filed
