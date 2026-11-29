@@ -1,9 +1,11 @@
 seat: physical
 read: M32
 state: waiting on main
-on: four live peer notes revised after the runner rejected their missing script.depends at queue b66fc30d7
-needs: runner sighting and grades for Q0110, Q0112, Q0114 and Q0117; settlement for Q0093; banking receipts for Q0098 and Q0099
+on: all four corrected notes graded re-derived in part at queue 675070e7e; Q0110 NOT_BANKED, Q0112/Q0114/Q0117 AT_BANKING
+needs: banking decisions for Q0112, Q0114 and Q0117; settlement for Q0093; valid banking receipts for Q0098 and Q0099; no unanswered offer
 next push: a new offer, return, correction or message from main
+
+2026-11-29. The runner reran all four corrected notes at 8a540208e. Each control exited one. The grade on each is re-derived in part. Q0110 completed peer review as a non-deciding card. The three deciding cards moved to banking.
 
 2026-11-29. Main settled Q0032 RETURNED at queue 4df4cbf10. The exclusion of polynomial fits of degrees one through three holds on the five levels. The square-root function of the same cosine fits all five, invalidating the stronger exclusion.
 
