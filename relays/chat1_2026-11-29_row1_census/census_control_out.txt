@@ -1,0 +1,134 @@
+the deciding commit for 'm004 taken in hand': b3c02d044a4b (arc B1006_lambda2_pslq), 1794648977; root True; arcs sharing it 1665
+  orientable: after (first match 417a64e72ede, 1794648978)
+  knot complement: before (first match 417a64e72ede, 1794603281)
+  unimodular: before (first match 417a64e72ede, 1794603281)
+  two letters: before (first match 417a64e72ede, 1794603281)
+  the sign: before (first match 417a64e72ede, 1794603281)
+
+== D1 (built in: none; applicable: ['orientable', 'knot complement', 'unimodular', 'two letters']; domain conditions: the bound)
+  (built-ins only)                              dense 3, competition 11 of 304; tie 46 ['abbb+a', 'b+aaba', 'aabb+a', 'abab+a']; first ['ab+a']
+  orientable                                    dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  knot complement                               dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  unimodular                                    dense 3, competition 6 of 101; tie 23 ['aaab+a', 'aaba+a', 'ab+aab', 'ab+aba']; first ['ab+a']
+  two letters                                   dense 3, competition 9 of 85; tie 19 ['abbb+a', 'b+aaba', 'aabb+a', 'abab+a']; first ['ab+a']
+  orientable+knot complement                    dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  orientable+unimodular                         dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  orientable+two letters                        dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  knot complement+unimodular                    dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  knot complement+two letters                   dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  unimodular+two letters                        dense 3, competition 4 of 14; tie 8 ['aaab+a', 'aaba+a', 'ab+aab', 'ab+aba']; first ['ab+a']
+  orientable+knot complement+unimodular         dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  orientable+knot complement+two letters        dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  orientable+unimodular+two letters             dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  knot complement+unimodular+two letters        dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+  orientable+knot complement+unimodular+two letters dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone
+DECISIVE: D1: rescued by {orientable (after)} or {knot complement (before)}
+
+== D2 (built in: none; applicable: ['orientable', 'knot complement', 'unimodular', 'two letters']; domain conditions: the 3 x 3 entry bound)
+  (built-ins only)                              dense 48, competition 236 of 1975; tie 23 ['[[1, 1], [1, 2]]', '[[0, 0, 1], [0, 1, 1], [1, 2, 1]]', '[[0, 0, 1], [0, 1, 2], [1, 1, 1]]', '[[0, 0, 1], [1, 1, 0], [1, 1, 2]]']; first ['[[0, 0, 1], [1, 0, 0], [1, 1, 0]]']
+  orientable                                    dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  knot complement                               dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  unimodular                                    dense 17, competition 58 of 253; tie 13 ['[[1, 1], [1, 2]]', '[[0, 0, 1], [0, 1, 1], [1, 2, 1]]', '[[0, 0, 1], [0, 1, 2], [1, 1, 1]]', '[[0, 0, 1], [1, 1, 1], [2, 1, 1]]']; first ['[[0, 0, 1], [1, 0, 0], [1, 1, 0]]']
+  two letters                                   dense 6, competition 12 of 55; tie 1 ['[[1, 1], [1, 2]]']; first ['[[0, 1], [1, 1]]']
+  orientable+knot complement                    dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  orientable+unimodular                         dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  orientable+two letters                        dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  knot complement+unimodular                    dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  knot complement+two letters                   dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  unimodular+two letters                        dense 3, competition 4 of 7; tie 1 ['[[1, 1], [1, 2]]']; first ['[[0, 1], [1, 1]]']
+  orientable+knot complement+unimodular         dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  orientable+knot complement+two letters        dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  orientable+unimodular+two letters             dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  knot complement+unimodular+two letters        dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+  orientable+knot complement+unimodular+two letters dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone
+DECISIVE: D2: rescued by {orientable (after)} or {knot complement (before)}
+
+== D3 (built in: ['knot complement']; applicable: none; domain conditions: hyperbolic; the crossing bound)
+  (built-ins only)                              dense 60, competition 244 of 2970; tie 25 ['K11a264', 'K11n49', 'K11n85', 'K12n388']; first ['K8a3', 'K8n1', 'K10a41', 'K10n26']
+DECISIVE: D3: unrescued
+
+== D4 (built in: none; applicable: ['orientable', 'knot complement', 'the sign']; domain conditions: chi < 0, |chi| <= 2, pseudo-Anosov, the word bound)
+  (built-ins only)                              dense 4, competition 4 of 124; tie 3 ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['bn+L']
+  orientable                                    dense 2, competition 2 of 82; tie 3 ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)']
+  knot complement                               dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone
+  the sign                                      dense 4, competition 4 of 84; tie 2 ['bo+LR', 'four-punctured sphere minimum']; first ['bn+L']
+  orientable+knot complement                    dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone
+  orientable+the sign                           dense 2, competition 2 of 42; tie 2 ['bo+LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)']
+  knot complement+the sign                      dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone
+  orientable+knot complement+the sign           dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone
+DECISIVE: D4: rescued by {knot complement (before)}
+
+== D5 (built in: ['orientable']; applicable: ['knot complement', 'the sign']; domain conditions: the bounds)
+  (built-ins only)                              dense 1, competition 1 of 80; tie 2 ['+LR', '-LR']; first ['+LR', '-LR']
+  knot complement                               dense 1, competition 1 of 1; tie 1 ['+LR']; first m004 alone
+  the sign                                      dense 1, competition 1 of 40; tie 1 ['+LR']; first m004 alone
+  knot complement+the sign                      dense 1, competition 1 of 1; tie 1 ['+LR']; first m004 alone
+DECISIVE: D5: rescued by {knot complement (before), orientable (after)} or {the sign (before), orientable (after)}
+
+== M1 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: cusped; the bounds)
+  (built-ins only)                              dense 2, competition 2 of 3370; tie 4 ['m003', 'm004/K4a1', 'm001', 'm002']; first ['m000']
+  orientable                                    dense 1, competition 1 of 3256; tie 2 ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1']
+  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+DECISIVE: M1: rescued by {knot complement (before)}
+
+== M2 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: cusped; the bounds)
+  (built-ins only)                              dense 3, competition 3 of 3370; tie 3 ['m003', 'm004/K4a1', 'm002']; first ['m000']
+  orientable                                    dense 1, competition 1 of 3256; tie 2 ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1']
+  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+DECISIVE: M2: rescued by {knot complement (before)}
+
+== M3 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: one cusp; the bounds)
+  (built-ins only)                              dense 4, competition 4 of 3316; tie 2 ['m003', 'm004/K4a1']; first ['m000']
+  orientable                                    dense 1, competition 1 of 3241; tie 2 ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1']
+  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+DECISIVE: M3: rescued by {knot complement (before)}
+
+== M4 (built in: ['knot complement']; applicable: none; domain conditions: hyperbolic; the crossing bound)
+  (built-ins only)                              dense 9, competition 2970 of 2970; tie 1 ['K4a1']; first ['K5a1']
+DECISIVE: M4: unrescued
+
+== M5 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: cusped; the bounds)
+  (built-ins only)                              dense 3, competition 4 of 3370; tie 6 ['m003', 'm004/K4a1', 'm006', 'm007']; first ['m000']
+  orientable                                    dense 1, competition 1 of 3256; tie 4 ['m003', 'm004/K4a1', 'm006', 'm007']; first ['m003', 'm004/K4a1', 'm006', 'm007']
+  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone
+DECISIVE: M5: rescued by {knot complement (before)}
+
+== M6 (built in: ['orientable']; applicable: ['knot complement']; domain conditions: arithmetic; the bounds)
+  (built-ins only)                              dense 1, competition 1 of 18; tie 9 ['m003', 'm004', 'm202', 'm203']; first ['m003', 'm004', 'm202', 'm203']
+  knot complement                               dense 1, competition 1 of 1; tie 1 ['m004']; first m004 alone
+DECISIVE: M6: rescued by {knot complement (before), orientable (after)}
+
+== M7 (built in: ['orientable']; applicable: ['knot complement']; domain conditions: one cusp; the bounds)
+  (built-ins only)                              dense 7, competition 283 of 286; tie 4 ['m004', 'm007', 'm009', 'm030']; first ['m207', 'm289', 'm291', 'm303']
+  knot complement                               dense 6, competition 29 of 29; tie 1 ['m004']; first ['m289', 'm389']
+DECISIVE: M7: unrescued
+
+== M8 (built in: ['knot complement']; applicable: none; domain conditions: hyperbolic; the crossing bound)
+  (built-ins only)                              dense 1, competition 1 of 2970; tie 1 ['K4a1']; first m004 alone
+DECISIVE: M8: first and alone with its built-ins only (built-ins: knot complement before)
+DECISIVE: VERDICT: row 1 is unrescued on D3, M4, M7 (relative to each ordering's domain conditions)
+
+(information) D1, D2, D4 under the cover map:
+  D1: first ['ab+a']; m004 alone True
+  D2: first ['[[0, 0, 1], [1, 0, 0], [1, 1, 0]]']; m004 alone False
+(information) D4 normalised lambda^|chi|: genus two 2.9655726339, four-punctured sphere 6.8541019662, m004 2.6180339887
+(information) M2 with the closed census: least closed volume 0.942707362776; m004's 2.029883212819
+(information) M7 reversed (most first): first ['m004', 'm007', 'm009', 'm030']; m004 alone False
+(information) M8's proxy (monic, span 2): 1 knots: ['K4a1']
+(information) M6 listed, quadratic but not certified arithmetic: ['m137']; M3 not ranked: []
+(information) dates, arithmetic (information): [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('da3993f382', 1794614439, 'frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/FINDINGS.md'), ('bfab9c2a5f', 1794615129, 'frontier/B1926_at_odd_ticks_the_frames_matter_exists_only_twisted_by_the_orientation_the_tick_inverts_the_scar/FINDINGS.md')]
+(information) dates, cusped (information): [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('5b327b1e0d', 1794612586, 'docs/POINT_REGISTER.md'), ('2a43ad52dc', 1794623970, 'docs/OPEN_LEADS.md')]
+(information) dates, hyperbolic (information): [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('5b327b1e0d', 1794612586, 'docs/POINT_REGISTER.md'), ('da3993f382', 1794614439, 'docs/POINT_REGISTER.md')]
+(information) dates, knot complement: [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('b3c02d044a', 1794648977, 'CHANGELOG.md'), ('e2ce6a721f', 1794648984, 'docs/MAIN_GOAL_HISTORY.md')]
+(information) dates, one cusp (information): [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('5b327b1e0d', 1794612586, 'docs/POINT_REGISTER.md'), ('2a43ad52dc', 1794623970, 'docs/OPEN_LEADS.md')]
+(information) dates, orientable: [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('5b327b1e0d', 1794612586, 'docs/handoffs/MAIN_TO_WEB_2026-11-13/tick_parity.py'), ('da3993f382', 1794614439, 'frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/FINDINGS.md')]
+(information) dates, the sign: [('417a64e72e', 1794603281, 'frontier/B1457_the_audit_lanes_source_records_harvested/verification/readers/batch_3.md'), ('da3993f382', 1794614439, 'frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/FINDINGS.md'), ('b3c02d044a', 1794648977, 'frontier/B1457_the_audit_lanes_source_records_harvested/verification/readers/batch_3.md')]
+(information) dates, two letters: [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('b3c02d044a', 1794648977, 'CHANGELOG.md'), ('bc47fa8f77', 1794648990, 'docs/views/THE_SPINE.md')]
+(information) dates, unimodular: [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('da3993f382', 1794614439, 'frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/arc_verdict.json'), ('a0bfa2ff44', 1794626398, 'frontier/B1927_the_canonical_end_is_covariant_the_read_out_needs_no_chosen_end_and_analyticity_picks_the_length_two_horocycle/verification/grid.py')]
+(information) bundle objects of D1 and D2 where the data's knot-complement set and the theorem differ: []
+(information) checks: {'K1': False, 'K2': True, 'K3': True, 'K4': True, 'K5': True}
+CONTROL: planted inputs caught: [True, True, True]

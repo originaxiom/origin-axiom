@@ -51,7 +51,7 @@ DECISIVE: D3: unrescued
   (built-ins only)                              dense 4, competition 4 of 124; tie 3 ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['bn+L']
   orientable                                    dense 2, competition 2 of 82; tie 3 ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)']
   knot complement                               dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone
-  the sign                                      dense 2, competition 2 of 42; tie 2 ['bo+LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)']
+  the sign                                      dense 4, competition 4 of 84; tie 2 ['bo+LR', 'four-punctured sphere minimum']; first ['bn+L']
   orientable+knot complement                    dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone
   orientable+the sign                           dense 2, competition 2 of 42; tie 2 ['bo+LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)']
   knot complement+the sign                      dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone
@@ -130,5 +130,5 @@ DECISIVE: VERDICT: row 1 is unrescued on D3, M7 (relative to each ordering's dom
 (information) dates, two letters: [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('b3c02d044a', 1794648977, 'CHANGELOG.md'), ('bc47fa8f77', 1794648990, 'docs/views/THE_SPINE.md')]
 (information) dates, unimodular: [('417a64e72e', 1794603281, 'CHANGELOG.md'), ('da3993f382', 1794614439, 'frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/arc_verdict.json'), ('a0bfa2ff44', 1794626398, 'frontier/B1927_the_canonical_end_is_covariant_the_read_out_needs_no_chosen_end_and_analyticity_picks_the_length_two_horocycle/verification/grid.py')]
 (information) bundle objects of D1 and D2 where the data's knot-complement set and the theorem differ: []
-(information) checks: {'K1': True, 'K2': False, 'K3': True, 'K4': True, 'K5': True}
-DECISIVE: CHECKS: K1 True, K2 False, K3 True, K4 True, K5 True
+(information) checks: {'K1': True, 'K2': True, 'K3': True, 'K4': True, 'K5': True}
+DECISIVE: CHECKS: K1 True, K2 True, K3 True, K4 True, K5 True
