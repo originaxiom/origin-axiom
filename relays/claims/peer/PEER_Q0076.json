@@ -1,0 +1,17 @@
+{
+  "card": "Q0076",
+  "card_commit": "646b79e71a13c4575bf70c362088d57dfb939b3a",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0076/verify_q0076.py",
+    "sha256": "6439f7836d5fef69",
+    "run_as": "python3 relays/claims/peer/peer_q0076/verify_q0076.py",
+    "control": "python3 relays/claims/peer/peer_q0076/control_q0076.py"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "e25de39a87cf138b"
+  },
+  "note": "Independently re-derived and extended Q0076 using pure Python stdlib + cmath (zero numpy, zero shared code). Confirmed all GL(2,Z)/SL(2,Z) identities (L P = P R, (P R)^2 = L R, tr = +1/-1, P L R P = R L, P C P = C^-1, g = L^-1 R^2 of order 4, g C g^-1 outside {C, C^-1}, exact pick rule LR->C, LR^-1->C^-1, RL->C^-1) and all 22 claimed odd levels (3|N: 9..243; 3 nmid N: 7..43) plus g C g^-1 at N = 9, 27, 81 to < 1e-9. Extension: proved the exact 3-step SL(2,Z) conjugacy law L^-1 (LR C) L = C, g (LR) g^-1 = (LR)^-1, and R^-1 (LR C^-1) R = -L^-2 showing Im tr(rho(LR)) = Im tr(rho(LR C^-1)) = 0 identically for every odd N >= 3 and r in (Z/NZ)^x, forcing X*Y(T) = -(2/(3 sqrt(3))) (Im tr C3)^2 = -2/sqrt(3) if 3|N else 0; verified across 32 odd levels (adding N = 3, 5, 51, 55, 75, 85, 99, 105) and full (Z/NZ)^x multipliers on N = 9, 15, 21, 25, 27, 35."
+}
