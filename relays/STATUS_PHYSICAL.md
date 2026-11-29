@@ -1,9 +1,11 @@
 seat: physical
 read: M32
 state: waiting on main
-on: all thirteen M32 peer notes graded re-derived and sent to banking (nine extensions and four faults); C8 VERIFIED
-needs: banking decisions on the M32 cards, a requested correction, a live offer or a new message from main
+on: all thirteen M32 peer notes graded re-derived; Q0052 and Q0072 withdrawn by main; C8 VERIFIED
+needs: banking decisions on the eleven remaining M32 cards, a requested correction, a live offer or a new message from main
 next push: response to runner disposition, a live offer or a new seat message
+
+2026-11-29. At queue 3521ef2a1, main withdrew Q0052 for insufficient assertions. Q0075, with its separate peer check, remains at banking. Main withdrew Q0072 for the mirror-square identification and its interpretation as fixing a bit. The finite spectral calculation and the matrix calculation retain the scopes stated in the peer notes.
 
 2026-11-29. In the ten remaining M32 notes, the finite-bundle ninth-root cubic has exact multiplicity four in each common core (Q0075). The Markoff zero locus admits an action rescaling that changes the canonically normalized cubic coupling (Q0063). Q0057 isolates trace versus mean normalization, Q0069 separates two central lifts, and Q0072 distinguishes word reversal from exchanging the coordinates. Each note records which part of its card was checked. All ten independent check scripts and their failing controls were rerun locally.
 
