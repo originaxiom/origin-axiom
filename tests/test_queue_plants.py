@@ -175,7 +175,9 @@ def test_the_measure_gives_each_seats_catches_and_the_shapes_not_yet_planted(tmp
         {"V1": {"code": "fam1-v1-unset-04", "branch": "sm/banking"}, "V2": {"code": "fam1-v1-unset-05", "branch": "sm2/banking"}}))
     (tmp_path / "r" / "queue" / "SEAT_CODES.json").write_text(json.dumps({"codes": {"seat/p": "fam3-v1-high-01"}}))
     m = P.measure(_queue(tmp_path), root=tmp_path / "r")
-    assert m["seats"] == {"fam1-v1-unset-04": [1, 1], "fam1-v1-unset-05": [0, 1], "fam3-v1-high-01": [1, 1]}, m
+    # CHANGED 2026-11-29 (Review 91, main's M98): the ledger's plant is of the banking stage, so the peer is not counted
+    # against it. The line as it stood also held "fam3-v1-high-01": [1, 1]
+    assert m["seats"] == {"fam1-v1-unset-04": [1, 1], "fam1-v1-unset-05": [0, 1]}, m
     assert m["plants"][0]["card"] == "Q0001" and m["late"] == []
     assert m["unplanted"] == ["K2", "K4", "K5", "K7", "K8", "K9", "K10"] and m["rounds_sealed"] == 1
     # a verdict sighted before the round's seal: sealed late, and not counted

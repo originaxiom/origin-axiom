@@ -21131,3 +21131,11 @@ register note main thought it had written was never written, and three of main's
 verdicts they settled. The note is written now and the reasons corrected; the settlements' outcomes stand. The queue's
 code findings go to the builder.
 
+## 2026-11-29 — A planted fault is scored only against the checkers it was meant for (S306p)
+
+**What happened.** Some cards carry a fault planted on purpose, to see whether the checkers catch it. Each plant is
+meant for one stage of checking, or both. The scoring counted every plant against every checker that saw the card, so
+one stage was marked down for faults that were meant for the other. Now each plant counts only against the stage it was
+meant for.
+
+0 of 19.

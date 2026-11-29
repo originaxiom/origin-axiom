@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
+
+- **Review 91's reader B, first, before the trial's ledger opens:** `plants.measure` read no plant's `stage`. So a
+  peer-stage plant counted against the banking seats, and a banking-stage plant against the peer.
+- **Now:**
+  - a "banking" plant counts against the banking seats alone;
+  - a "peer" plant against the peer alone;
+  - a "both" plant against each.
+- **The tests:** `tests/test_queue_review91.py`, three, of which two failed on main's code before the mend. The measure
+  test of `tests/test_queue_plants.py` counted the peer against its banking-stage plant; it no longer does, with a dated
+  note.
+
 ## S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)
 
 - **`frontier/B2021_review_91_entered_nine_of_nine_plants_caught_and_the_frameworks_third_landings_read/`**, its sealed

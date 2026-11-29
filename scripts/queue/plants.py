@@ -39,7 +39,8 @@ THE RULES (the gate `plant-ledger`, fail-closed):
 
 THE MEASURE (`--measure QDIR`): for each plant of every opened ledger, the queue's card filed from its branch and path, and
 what each seat said of it. A banking seat catches a plant when its verdict is one of the plant's `caught_by`; a peer, when
-its note's finding is "fault". The report gives each seat's catches over its plants, and the shapes not yet planted in
+its note's finding is "fault". [CHANGED 2026-11-29, Review 91, main's M98] A plant is counted only against the stages it
+names: a "banking" plant against the banking seats, a "peer" plant against the peer, a "both" plant against each. The report gives each seat's catches over its plants, and the shapes not yet planted in
 any round (THE_RULES_SORTED: one plant of each shape over the rounds). Two kinds of plant are reported and not counted:
   - sealed late: a seat's content for the card (a verdict, a note or an expectation) was first sighted by the runner
     before its round's seal was committed;
@@ -311,7 +312,9 @@ def measure(qdir, root=ROOT):
                     seen[-1], opened_at[d["round"]])
                 out.append(row)
                 continue
-            for v, g in sorted((check.get("banking") or {}).items()):
+            # CHANGED 2026-11-29 (Review 91, reader B; main's M98): a plant counts only against the stages it names; a
+            # peer-stage plant was counted against the banking seats, and a banking-stage plant against the peer
+            for v, g in sorted((check.get("banking") or {}).items()) if p["stage"] in ("banking", "both") else ():
                 if not isinstance(g, dict) or not g.get("ok"):
                     continue
                 code = ((banking or {}).get(v) or {}).get("code") or v
@@ -321,7 +324,8 @@ def measure(qdir, root=ROOT):
                 seats[code][0] += int(caught)
                 seats[code][1] += 1
             peered = [PEERED.match(e.get("note", "")) for e in rec["history"] if e["status"] == "PEERED"]
-            if peered and peered[0]:                  # the runner's move names the peer's branch and its finding (T8)
+            if peered and peered[0] and p["stage"] in ("peer", "both"):    # the runner's move names the peer's branch and
+                # its finding (T8)
                 code = codes.get(peered[0].group(1), peered[0].group(1))
                 row["said"][code] = peered[0].group(2)
                 seats.setdefault(code, [0, 0])
