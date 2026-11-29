@@ -1,0 +1,17 @@
+{
+  "card": "Q0109",
+  "card_commit": "055b4b557e216e0d45a151c8b5bce67c40ffc48a",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0109/verify_q0109.py",
+    "sha256": "c0b34b5b36a60f6d",
+    "run_as": "python3 relays/claims/peer/peer_q0109/verify_q0109.py",
+    "control": "python3 relays/claims/peer/peer_q0109/control_q0109.py"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "b1351ec61b5333e6"
+  },
+  "note": "Independently re-derived B1, B2, and B3 from scratch in exact integer, rational (Fraction), and symbolic (SymPy) arithmetic with zero shared code and zero float or complex literals, and proved three symbolic extensions discharging the card's finite-grid, tolerance, and single-route limitations: (E1) proved symbolically in Z[m, mu] for ALL integers m >= 1 (not merely m = 1..8, and cross-checked explicitly through m = 20) via Cassini division U_{m-1}(y)^2 - 2 y U_{m-1}(y) U_{m-2}(y) + U_{m-2}(y)^2 == 1 and U'_k(1) - U'_{k-1}(1) = k(k + 1) that T_m preserves I(x, y, z), fixes (1, 1, 1), and has cone-point Jacobian [[0, 1, 0], [1 - m, m(m - 1), m], [-m, m(m + 1), m + 1]] with characteristic polynomial (mu + 1)(mu^2 - (m^2 + 2) mu + 1) = (mu + 1)(mu - lambda_m^2)(mu - lambda_m^(-2)), locking step exponents y = 0, -2, +2 for every m >= 1; (E2) proved symbolically in Z[V, mu] that T_1^6 fixes (0, 0, sqrt(1 + V)) with exact Jacobian characteristic polynomial (mu - 1)(mu^2 - (16(V + 1)^2 + 2) mu + 1), locking trace tau(0) = 18 = phi^6 + phi^(-6) so mu(0) = 9 + 4 sqrt(5) = phi^6 in Q(sqrt(5)) with zero tolerance and d(tau)/dV = 32(V + 1) > 0 across ALL V > -1 (replacing the 201-point [0, 10] float grid); and (E3) proved from 2x2 quaternion units that det(Y_S) = 4(m00 m11 - m01 m10)(p r + s^2)(-m00 r + m01 s + m10 s + m11 p) (and r <-> p with sign -4 for St) expands into 16 non-cancelling monomials, giving an exact closed form for BOTH m2/m3 and m1/m3 (e1 = min(M_ij) - 1/8, e123 = M00 + M11 + 1/4 + min_lin) that supplies B3's missing zero-shared-code second route across all 246 cases and reproduces the 41-slope table SHA-256 9c5c923a8c04d8ea and all post-hoc counts (5 and 0 all-equal; 14 and 0 odd-gcd multiples; False and False single-unit)."
+}
