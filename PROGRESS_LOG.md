@@ -21150,3 +21150,12 @@ returned it, asking for certificates that would let either seat check those rank
 A second card of agy-exp's split the same way: one seat rebuilt its numbers, the other could check them only from data
 the instrument alone produces. Main returned it, asking for the instrument's matrices frozen as data.
 
+## 2026-11-29 — Two checks that failed only in the full run are mended at their cause (S306p)
+
+**What happened.** Two arcs' checks passed alone and failed whenever the whole set of checks ran, so every banking of a
+result was refused. Each had loaded a helper by a short name that another arc also uses for a helper of its own, and
+in the full run the other arc's helper was found first. Both now load their own helper by its place. A new check
+refuses any such short name where another arc uses it too. A guard around every test fails one that leaves shared
+settings changed.
+
+0 of 19.

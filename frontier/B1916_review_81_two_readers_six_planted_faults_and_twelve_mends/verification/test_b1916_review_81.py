@@ -4,6 +4,23 @@ import hashlib, pathlib, subprocess, sys, re
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
+def _own(name):
+    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
+    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
+    one of the same name; in the full suite that one stood in for this one."""
+    import importlib.util
+    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
+    if key not in sys.modules:
+        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[key] = mod
+        try:
+            spec.loader.exec_module(mod)
+        except BaseException:
+            del sys.modules[key]
+            raise
+    return sys.modules[key]
+
 
 
 def show(rev, path):
@@ -18,7 +35,7 @@ def test_the_plants_file_is_the_one_published_at_the_opening():
 
 
 def test_each_plant_is_in_the_reading_commit_and_not_in_the_window_head():
-    import plants as P
+    P = _own("plants")      # CHANGED 2026-11-29 (main's M96); it read: import plants as P
     assert len(P.PLANTS) == 6
     for key, kind, path, old, new in P.PLANTS:
         read, head = show("7d7ab1dfa", path), show("0e637ea9e", path)

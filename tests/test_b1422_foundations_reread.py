@@ -27,10 +27,15 @@ def test_the_two_orders_are_conjugate_which_is_why_it_hid():
 
 
 def test_b291_asserts_the_corrected_reading():
-    sys.path.insert(0, str(ROOT / "frontier" / "B291_scale_extremal"))
-    import importlib
-    b291 = importlib.import_module("verdict")
-    importlib.reload(b291)
+    # CHANGED 2026-11-29 (main's M96): B291's verdict.py loaded by its path under its arc's name. A bare "verdict" took the
+    # module of that name already imported (B1027's) and the reload swapped B291's file into it, under that name, for
+    # every later test. The lines as they stood:
+    #     sys.path.insert(0, str(ROOT / "frontier" / "B291_scale_extremal")); import importlib
+    #     b291 = importlib.import_module("verdict"); importlib.reload(b291)
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("b291__verdict", ROOT / "frontier" / "B291_scale_extremal" / "verdict.py")
+    b291 = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(b291)
     assert b291.SCALE_AXIS_COINCIDES_WITH_ARITHMETIC is True      # the Meyerhoff manifold IS arithmetic
     assert b291.SCALE_AXIS_KEEPS_THE_OBJECTS_FIELD is False       # and keeps none of Q(sqrt-3)
     assert not hasattr(b291, "min_volume_is_arithmetic")          # the misnamed predicate is gone

@@ -4,9 +4,26 @@ mended the plant, which could not fail). It writes nothing."""
 import sys, json, math, pathlib, io, contextlib, warnings
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+def _own(name):
+    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
+    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
+    one of the same name; in the full suite that one stood in for this one."""
+    import importlib.util
+    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
+    if key not in sys.modules:
+        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[key] = mod
+        try:
+            spec.loader.exec_module(mod)
+        except BaseException:
+            del sys.modules[key]
+            raise
+    return sys.modules[key]
+
 warnings.simplefilter("ignore")
 import hecke_value as V
-import hecke_s2 as H
+H = _own("hecke_s2")      # CHANGED 2026-11-29 (main's M96); it read: import hecke_s2 as H
 
 
 def test_the_value_on_the_golden_level_recomputed():

@@ -1067,6 +1067,23 @@ it is.
 landing since the anchor, though a review is to open by the 34th. The count was printed at each push, and no push had to
 read it (R90-5, main's M93, 2026-11-29).
 
+## A lock's own module is its own, and a test leaves shared state as it found it — GATED (`lock-own-modules`) and GUARDED (`conftest.py`)
+
+**The rule.** An arc's lock imports no module of its own folder by bare name when another arc defines a module of that
+name. It loads it by its path, under its arc's name (the `_own` of the seven locks mended at M96). A name only one arc
+defines may still be imported bare. And no test leaves `sys.argv`, the working directory, or an arc's module in
+`sys.modules` changed: the root `conftest.py` fails a test that does, after restoring them for the next. It restores
+mpmath's precision after every test, as `tests/conftest.py` does for the tests under it.
+
+**Why it exists.** In the full suite on a fresh clone the locks of B1965 and B1968 failed, and every landing was refused
+on them (main's M96). Both passed alone.
+- **B1968:** its `import reach` found B2003's `reach.py`, whose folder B2003's lock, collected after it, had put first on
+  `sys.path`.
+- **B1965:** its `import scan` found B1742's `scan`, already in `sys.modules`. `tests/test_b1745_the_frame_locks_on_main.py`
+  loads B1745's `frame_locks.py`, which imports B1742's `scan`.
+
+46 module names are defined by more than one arc. Eight locks imported such a name bare from their own folder.
+
 ## Carried action items age — GATED (`carry-age`)
 
 **The rule.** At its third carry an action item is resolved (`[x]`), declined with its reason on its line, or waived

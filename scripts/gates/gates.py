@@ -2793,6 +2793,23 @@ def gate_review_opened():
     return True, f"{n} merges since the last review; Review {num} is open"
 
 
+def gate_lock_own_modules():
+    """main's M96 (P-885): no arc's lock imports, by bare name, a module of its own folder that another arc also defines.
+    In the full suite such an import took the other arc's module: B1968's `import reach` ran B2003's reach, and every
+    landing was refused. The lock loads its own module by its path, under its arc's name
+    (scripts/checks/bare_imports.py)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("bare_imports_for_gate", os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "checks", "bare_imports.py"))   # read at ROOT
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    found = m.collisions(ROOT)
+    if found:
+        return False, "; ".join("%s:%d imports %s bare, which %s define(s) too" % (lock, line, name, ", ".join(o[:2]))
+                                for lock, line, name, o in found[:4]) + (" (+%d)" % (len(found) - 4) if len(found) > 4 else "")
+    return True, "no lock imports its own module bare where another arc defines one of its name"
+
+
 CARRY_LIMIT = 3                 # at its third carry an item is resolved, declined with its reason, or waived by the owner
 CARRY_BASELINE_REVIEW = 58      # the items already past the limit when the rule was switched on (B1461); due at Review 59
 CARRY_BASELINE = frozenset(("R55-1", "R55-2", "R55-4", "R55-6", "R55-7", "R55-9", "R55-12", "R55-13", "R55-14", "R55-15",
@@ -3774,7 +3791,8 @@ GATES = {
     "atlas-lexicon-current": gate_atlas_lexicon_current,
     "supersession-backlinks": gate_supersession_backlinks,
     "review-fires": gate_review_fires,
-    "review-opened": gate_review_opened,             # M93 (R90-5): a review opened by the 34th merge
+    "review-opened": gate_review_opened,
+    "lock-own-modules": gate_lock_own_modules,       # M96: a lock's own module, never another arc's of its name             # M93 (R90-5): a review opened by the 34th merge
     "carry-age": gate_carry_age,
     "gate-controls": gate_gate_controls,
     "review-core": gate_review_core,

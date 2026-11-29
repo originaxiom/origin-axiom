@@ -1,5 +1,26 @@
 # Changelog
 
+## S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)
+
+- **The cause, traced in a full run on a fresh clone, by a probe that recorded who put each folder on `sys.path`:**
+  - **B1968's lock** imported `reach` bare inside its test. B2003 defines a `reach` too, and its lock, collected after
+    B1968's, put its folder first on `sys.path`. So B1968's lock ran B2003's `reach`.
+  - **B1965's lock** imported `scan` bare. `tests/test_b1745_the_frame_locks_on_main.py` had loaded B1745's
+    `frame_locks.py`, which imports B1742's `scan`, so `sys.modules` held B1742's.
+- **The mend at the cause:** the seven locks that imported, by bare name, a module of their own folder that another arc
+  defines (B1916, B1917, B1918, B1919, B1921, B1965, B1968) load it by its path under their arc's name, each with a dated
+  note.
+- **The guard, static:** the gate `lock-own-modules` (`scripts/checks/bare_imports.py`) refuses any such bare import.
+  It found the eight before the mend, and none after.
+- **The guard, at run time:** a root `conftest.py`, the first that reaches the arcs' locks. Around every test it:
+  - restores mpmath's precision;
+  - fails a test that leaves `sys.argv` or the working directory changed, restoring them first;
+  - fails a test that replaces an arc's module under its name in `sys.modules`.
+- **What the guard caught, in a full run:** four tests of `tests/` that left state changed, now mended:
+  - B1456, B1459 and B1462 set `sys.argv` for good; they now set it with `monkeypatch`;
+  - B1422 reloaded a bare `verdict`, swapping B291's file into B1027's module; it now loads B291's by its path.
+- **The tests:** `tests/test_lock_own_modules.py`. Each rule of the checker and of the guard, taken out, fails one.
+
 ## S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)
 
 - **`queue/SETTLEMENTS.json`:** Q0105 (agy-exp's m003 spinor-Hejhal control) RETURNED: one banking seat rebuilt every

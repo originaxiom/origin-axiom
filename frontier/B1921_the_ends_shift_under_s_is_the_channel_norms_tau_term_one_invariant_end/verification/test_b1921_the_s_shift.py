@@ -2,8 +2,25 @@
 import sys, math, json, pathlib, warnings
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+def _own(name):
+    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
+    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
+    one of the same name; in the full suite that one stood in for this one."""
+    import importlib.util
+    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
+    if key not in sys.modules:
+        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[key] = mod
+        try:
+            spec.loader.exec_module(mod)
+        except BaseException:
+            del sys.modules[key]
+            raise
+    return sys.modules[key]
+
 warnings.simplefilter("ignore")
-import step3_norm as S
+S = _own("step3_norm")      # CHANGED 2026-11-29 (main's M96); it read: import step3_norm as S
 
 
 def test_the_shift_recomputed_and_the_plant_fails():
