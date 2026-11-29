@@ -1,0 +1,1 @@
+DECISIVE: P1 648 points, |G_81| = 1944; torus abelian True, normal True, order 324, generators of orders 18, 18 meeting in 1; L^18 (3, 3, 3) = (3, 78, 78); as the card says: True

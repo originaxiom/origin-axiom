@@ -31,7 +31,9 @@ R), so this seat's reading of the odd-spin sector does not give an invariant sub
 came out 1.6092232339. It then stopped in P4: the iterative eigensolver did not converge on the non-normal operator, a
 fault of this script's. P4 now builds an orthonormal basis of the new modes, fiber by fiber, and takes the eigenvalues
 of W_+ there densely; its condition is unchanged. P2 is judged as first written. A line P2* is added, post hoc and
-outside the verdict: whether 1.9152981647 occurs at all as an eigenvalue modulus of W_+ on l^2(O_81).
+outside the verdict: whether 1.9152981647 occurs at all as an eigenvalue modulus of W_+ on l^2(O_81). The second run,
+at commit 3ecc3883f (q0064_out_run2.txt), stopped with a NameError in that added line, a fault of this script's (the
+array it read was never assigned); it is assigned now.
 
 NOT CHECKED HERE: the hexagonal Bloch determinant identity for all phi (its 6 x 6 operator is not defined in this
 seat's copy) and its unification over five moduli; the honeycomb bijection; the Euler collapse of the (LR)^k quotients
@@ -141,6 +143,7 @@ def p1_p2():
     c = 1 + 4 * math.cos(math.pi / 9)
     mu = (c + math.sqrt(c * c - 16)) / 2
     ok2 = central and abs(lam - 1.915298165) < 1e-8 and abs(lam - math.sqrt(mu)) < 1e-8
+    full = np.abs(np.linalg.eigvals(W))
     hits = int(np.sum(np.abs(full - math.sqrt(mu)) < 1e-8))
     say("P2* (post hoc, not in the condition) on all of l^2(O_81): largest eigenvalue modulus of W_+ %.10f; moduli "
         "within 1e-8 of 1.9152981647: %d" % (max(full), hits))
