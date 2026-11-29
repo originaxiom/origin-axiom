@@ -18,7 +18,8 @@ script. The script exits 0 if and only if every consistency check A94 names hold
       T(3,4), T(2,9), T(3,5), T(2,11) in that order; every other knot has an Alexander polynomial and a signature;
   K2. the bundle checks (A94 § 3 D4): every bundle's orientability agrees with its name, its H_1 torsion is
       |det(A - I)|, and every orientable name's class is recovered from its matrix; the names of one isometry class
-      share trace and determinant;
+      share trace and determinant [corrected after run 2: share |trace| and determinant, and the trace's sign for
+      determinant +1; for determinant -1 a class holds A and A^-1, of opposite traces, and "the sign" keeps it];
   K3. completeness (A94 § 3 D1, D4, D5): D1's bound 6 exceeds m004's best D1 value; the least lambda among D4's words
       of length 8 exceeds phi^2; no D5 class outside D4's domain has a value at or below m004's;
   K4. m004, and every description standing for m004, meets every predicate defined for it (A94 § 4.4);
@@ -259,8 +260,13 @@ for b in bundles:
 d4 = []
 for sig, c in cls.items():
     tds = {(t, d) for t, d in c["td"]}
-    k2 = k2 and len({(abs(t), d) for t, d in tds}) == 1 and len({t > 0 for t, d in tds}) == 1
+    # corrected after run 2 (K2 failed as first written): a bundle's monodromy is defined up to inverse, and for
+    # determinant -1, tr(A^-1) = -tr(A), so a class holds both signs there; the sign is shared only for determinant +1
+    k2 = k2 and len({(abs(t), d) for t, d in tds}) == 1 and (len({t > 0 for t, d in tds}) == 1 or
+                                                            {d for t, d in tds} == {-1})
     t, d = sorted(tds)[0]
+    if d == -1:
+        t = abs(t)          # a monodromy of positive trace exists, so "the sign" keeps the class
     d4.append({"label": min(c["names"], key=lambda n: (len(n), n)), "value": lam_dec(t, d),
                "poly": (1, -abs(t), d), "obj": sig, "orientable": c["orientable"], "kc": sig == M004, "trace": t,
                "det": d, "chi": 1})

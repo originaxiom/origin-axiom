@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/home/claude/origin-axiom/relays/chat1_2026-11-29_row1_census/census.py", line 227, in <module>
-    obj = (r["object"] or {}).get("signature") if r["object"] else None
-                                                  ~^^^^^^^^^^
-KeyError: 'object'
