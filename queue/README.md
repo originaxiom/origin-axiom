@@ -49,6 +49,29 @@ left out, and said. Each card takes the next peer of another family in a rotatio
 order, a card offered already moving it where it stands; main's own cards go to the first peer of another family. Main reads the draft and commits the
 file itself.
 
+**[ADDED 2026-11-28 (main's M87 A):** **the round makes the offers itself.** A REPRODUCED card that `queue/OFFERS.json` does
+not offer is offered by the round, by the same rule (the offers tool's `draft` and `peers_now`), its note reading "offered
+to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation counts the round's own earlier offers, read
+from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
+needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+
+## The round's notices (main's M87 D)
+
+Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the
+queue's branch, once (a line already there is not again), with the round's time. A quiet round adds nothing. Each seat's
+listener (`scripts/seats/listen.py --seat`) shows the notices that concern it, so no notice waits for main to write a page.
+
+## A split, settled by a commit on main (main's M87 B)
+
+The queue's branch is the runner's alone, so a SPLIT card is settled in main's own file, `queue/SETTLEMENTS.json`: each
+entry names the card by its id, branch and path, its outcome (VERIFIED, RETURNED or REFUSED), who settles it, and why.
+Each round reads the file and makes the move, its entry naming the settler, the file and the commit that holds it. The
+queue's rule of who settles stands: main on a seat's card; the author or the auditor on main's own. An entry that does
+not match its card, names another settler, gives no reason, or settles a card twice moves nothing, and the report says
+why; a split with no entry waits, and each round says so. A push to main starts a round, so a settlement is read at
+once. Who reads the sealed verdicts to settle is the author's question; this is the path only. The landing tool still
+banks only a card with two banking ACCEPTs, so a split settled VERIFIED is not landed by it.
+
 **The rounds dispatch the next** (main's M83): a round that moved a card or left one for later dispatches the next
 round itself, by a job that holds only the right to dispatch; a round with nothing to do ends the chain, and the hourly
 cron stays as the fallback.

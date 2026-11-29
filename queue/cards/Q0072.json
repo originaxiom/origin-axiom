@@ -1,0 +1,32 @@
+{
+ "id": "Q0072",
+ "seat_code": "fam1-v1-unset-01",
+ "branch": "main",
+ "commit": "1242f56c90da0b6900a6cd91e0079aaef047cdab",
+ "card_path": "relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md",
+ "title": "the hand is fixed by the tick's direction: each of the three double ticks run (LR, its inverse, the mirror's RL) picks one charge rotation, the one with which it composes to a rotation of order 3 of the same sense (in SL(2, Z), at every lev",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-29T04:32:16Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-11-29T04:32:16Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 53 decisive lines, hash feae672dc518b4e4; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/usr/local/share/vcpkg\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/share\", \"/usr/lib/jvm\", \"/var/crash\", \"/var/tmp\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/tmp\", \"/opt\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\", \"/dev/mqueue\", \"/dev/shm\"]"
+  },
+  {
+   "at": "2026-11-29T04:32:16Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  }
+ ]
+}

@@ -44,7 +44,7 @@
  "producer_sweep": "topic_sweep.py \"P-845|B1983|B1993|B2000|P\\\\^1\\\\(F_5\\\\)|Leg\\\\(5\\\\)\" on origin/main (1ac86a821): closest arcs B1983 (notes level 5 divides t^2 - 4 at t = 3 while scalar cusp leaf connects at p >= 5), B1989 and B2000 (2I bound states and 14 : 5 split at (3, 3, 3)), and B2011/B2017 (scalar trace mod 5 and mod 135 fail pairing/halving; two-counts W_{6,omega} Leg(5) golden emergence, O_27 x Fiber_p diagonal bundles, and full-CP^1 E_{phi^2} I_4/I_6 SOS hierarchy unrun)",
  "topic": {
   "regex": "A01|A03|B1983|B1989|B1993|B1994|B1995|B1998|B2000|B2002|B2004|B2009|B2011|B2012|B2013|B2014|B2017|P\\-374|P\\-630|P\\-845|P\\-882|all\\-prime|bundles|classification|diagonal|fiber|full\\-bloch\\-sphere",
-  "verdict": "VERDICT topic-sweep /A01|A03|B1983|B1989|B1993|B1994|B1995|B1998|B2000|B2002|B2004|B2009|B2011|B2012|B2013|B2014|B2017|P\\-374|P\\-630|P\\-845|P\\-882|all\\-prime|bundles|classification|diagonal|fiber|full\\-bloch\\-sphere/ (aliases: the lowest geodesic): 165 of 1760 arcs on main match (NEGATIVE 25, OPEN 6, PROVED 134); 61 register rows match (DONE 27, QUEUED 34)",
+  "verdict": "VERDICT topic-sweep /A01|A03|B1983|B1989|B1993|B1994|B1995|B1998|B2000|B2002|B2004|B2009|B2011|B2012|B2013|B2014|B2017|P\\-374|P\\-630|P\\-845|P\\-882|all\\-prime|bundles|classification|diagonal|fiber|full\\-bloch\\-sphere/ (aliases: the lowest geodesic): 165 of 1761 arcs on main match (NEGATIVE 25, OPEN 6, PROVED 134); 61 register rows match (DONE 27, QUEUED 34)",
   "matches": [
    "B1",
    "B1237",

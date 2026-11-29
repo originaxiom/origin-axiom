@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-25_ninth_roots_honeycomb_markoff_flow_and_chirality.md",
  "title": "Exact (Z/18Z)^2 |x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T04:32:16Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 440fa4e62: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T04:32:16Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
