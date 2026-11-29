@@ -1,0 +1,22 @@
+{
+ "card": "Q0053",
+ "card_commit": "833324dac3adf0c0c949e29566ca29aca620538d",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, reading the claim card alone as M71 allows. E1: #X_{-2}(F_3) = 1, and b(ac - b) = a^2 + c^2 and its cyclic analogues hold modulo the surface. On all 232 non-zero solutions in [-1500, 1500]^3 (brute force): the signs lie in V_4, |g(v)| = g(|v|) for L, R, L^-1, R^-1, and the moves cut them into exactly two components, those of (3, 3, 3) and (3, -3, -3). With (0, 0, 0) that makes three orbits. M_cyc = L^-1 R cycles (3, -3, -3) -> (-3, 3, -3) -> (-3, -3, 3) -> (3, -3, -3). The mod-2 classes of v/3 are [0,1,1], [1,0,1], [1,1,0], [1,1,1], splitting 1 + 3 under C. There are no primitive mod-4 solutions for r = 1 or 2, and <L, R> acts on the four classes as a group of order 12 by even permutations, A_4. E2: |N_{2^k}| = 32, 64, 256, 512, 2048 for k = 3..7; |<L, R>| = 24 on each; the largest orbits are 24, 12, 24, 24, 24. The irreducible factors of W_+ = P_L + P_R, orbit by orbit, are x +- 1, x +- 2, x^2 - x + 2 and x^2 + x + 2. E3: the Markoff form is invariant under the four moves, and eta_k is lift-independent (symbolically for k >= 3, exhaustively for p = 3, 5, 7 at k = 2). N_125's top sheet has 25 orbits of 120, and N_343's has 14 orbits of 1176. The covers O_343 -> O_49 and O_625 -> O_125 are regular, with 49 and 25 deck maps, one per fibre point; O_125 is taken as the orbit O_625 covers, since not every sheet of N_125 lifts. P_{5,3} and P_{7,3} equal their cosine products, and all three of P_{5,3}, P_{7,3}, P_{5,4} are irreducible over Q. Their largest real roots lie in [1677861, 1677862], [1855165, 1855166] and [1989420, 1989421] / 10^6, and P_{5,4}'s satisfies x^2 + 4/x^2 = 1 + 4 cos(pi/25). Each root is an eigenvalue of W_+ on O_125, O_343 and O_625 respectively (to 1e-9). On O_625 the largest real eigenvalues below 2 are 1.989421, 1.95702 and 1.900407, so the next one is under the card's 197/100. Scope: this seat checked that the roots are in W_+'s whole spectrum, not the card's deck-quotient blocks or its 12-step Gelfand bound. E4: on polynomials of degree <= 4 modulo the surface (Groebner normal forms), [tau*, W_6*] = 0 and tau* C* tau* = (C^-1)*, hence tau* Pi_1 = Pi_2 tau*. The filtered charged dimensions are 1, 3, 6, 10 = D(D + 1)/2 for D = 1..4, in both q = 1 and q = 2. Omega pulls back with ratios +1, +1, +1, +1, -1 under L, R, C, sigma, tau. The control replaces tau by the identity: the last sign becomes +1, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0053_own.py",
+  "sha256": "1065a65c056f1119",
+  "run_as": "python3 relays/claims/banking/q0053_own.py",
+  "control": "python3 relays/claims/banking/q0053_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "3155a8b1847369ab"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

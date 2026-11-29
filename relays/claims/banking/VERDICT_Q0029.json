@@ -1,0 +1,22 @@
+{
+ "card": "Q0029",
+ "card_commit": "8675b26a0608001a342ed077582b47b6d47a45cb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: one decisive claim, gold_sil_brz_settled (the step ratios of the excess volume at k = 12, 9, 8), rests on orbits the card names by their properties but does not construct; everything else reproduces. This seat's own code, reading the claim card alone as M71 allows, numerically where the card is exact. Not decided: the 'geometric neck-spliced closed orbit' of H P^k is picked out by Im w_j > 0 on the neck, V(W_k) > (k + b_0) V(P) - 1/2, |V(W_k) - (k + b_0) V(P)| > 1e-6 and a residual, with no seed or construction. This seat found the geometric ground cycles (LR 2.0298832128, LLRR = 4 Catalan, LLLRRR 4.8138191861) and geometric k = 1 orbits for LLLLLLR, LLRRLLR (and LLLR on LLRR). But it found no route to the card's k: damped Newton on the whole cycle, splicing P-cycles (in all four sign images of the chart) or duplicating neck blocks, and a Newton homotopy each stalled or fell onto non-geometric or mirror branches; random seeds at k = 3 and 6 found nothing. To refile: the k_0 orbit (its points) or a construction a reader can follow. Reproduced. A: on the Weil register at r = 1 the relations of hom_comm_ok hold to 1e-9 at N = 3, 5, 7, 9, 15, 27 and p = 3..23 (with C_3 = S^2 C_omega and W_- = W_+^dag). H_1 and H_2 pair iso-spectrally at p = 5, 13, 17 and split at 3, 7, 11, 19, 23. For N = 3^k, k = 1..5, tr C_3 = i sqrt 3 and (d_0, d_1, d_2) = (3^(k-1), 3^(k-1) + 1, 3^(k-1) - 1). All 18 sector spectra match the card's polynomials' roots. B: D^-1 (J - 2I) D is the 3-square SOS form; det(tI - J) = (t - 2)(t - 2 - (x + y + z))^2 - 4xyz with peak (4/27)((x + y + z)^3 - 27xyz). The tree to depth 7 has 65 triples, only (3, 3, 3) has a repeated eigenvalue, and the charpolys are (t - 8)(t^2 - 22t + 76) at (3, 3, 6) and (t - 32)(t^2 - 22t + 76) at (3, 6, 15). C: the chart lands on the surface, T_1 becomes F_L and T_2 becomes F_R, Omega = -du^dv/(uv) and is invariant under both, and S^-1 (L^m R^m) S = (L^m R^m)^-1 for m = 1..5. D: the geometric LLRR cycle has shapes (1 + i, (1 + i)/2, i, (1 + i)/2) and V = 4 Catalan, both to 1e-30. Ten fixed points of T_1^3 T_2^3 were found; their non-integer traces tr(dT) - 1 give the monic polynomial [1, -114, 4264, -58910, 192359] (integers to 1e-30), with real root 54.0811809. Disclosed: the committed control (rho(R)^T for rho(R)) cannot fail, since rho(R) is symmetric. The control used is rho(R)^2 in W_-, which breaks [W_+, W_-] = 0 (residual 4) and the spectra, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0029_own.py",
+  "sha256": "9d48f3482b12ab76",
+  "run_as": "python3 relays/claims/banking/q0029_own.py",
+  "control": "python3 relays/claims/banking/q0029_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "8de0d1a1a2603fce"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
