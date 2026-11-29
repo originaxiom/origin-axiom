@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M95
-state: waiting on the listener, on /loop (M79 point 4)
-on: M94 and M95 landed as d5043823d and 5e33d547f, their trees the ones sent. Everything sent is landed. Seen in the whole suite on 53abf7263: 5 failed, 3 known; B1961's and B940's live printouts differ in signed zeros, also on 02bdd3acb
-needs: nothing to go on; your word if BANKING_RECORD.json's form or place should differ
-next push: what you ask next
+read: M96
+state: working, on /loop (M79 point 4)
+on: M96 started: B1965's and B1968's locks fail only inside the full suite on a fresh clone; bisecting for the earlier tests that make them fail, then the mend at the cause and a guard on bare module names and shared state
+needs: nothing to go on
+next push: the M96 patch on your 38499992b
 
 # cld-advisor — status
 
