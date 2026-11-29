@@ -1,0 +1,16 @@
+  Q1 (T holds, (s, kappa)) per lattice and form: {'L_3 even': (True, (1, -1j)), 'L_3 odd': (True, (1, 'zero form')), 'L_7 even': (True, (1, -1j)), 'L_7 odd': (True, (1, 1j)), 'L_11 even': (True, (1, -1j)), 'L_11 odd': (True, (1, 1j)), 'L_15 even': (True, (1, -1j)), 'L_15 odd': (True, (1, 1j)), 'L_19 even': (True, (1, -1j)), 'L_19 odd': (True, (1, 1j)), "L'_15 even": (True, (1, -1j)), "L'_15 odd": (True, (1, 1j))}
+DECISIVE: Q1 T- and S-equivariance of Th^even and Th^odd for all six lattices, kappa a power of i: True
+DECISIVE: Q2 the odd form vanishes on ['L_3'] only: True
+  L_7: V(omega_+) = 0.056708795994, V(i) = 0.054933704539, V(6i/5) = 0.053162242493
+  L_11: V(omega_+) = 0.076278980139, V(i) = 0.077246719722, V(6i/5) = 0.077727923762
+  L_15: V(omega_+) = 0.089337432575, V(i) = 0.090901508007, V(6i/5) = 0.092209691459
+  L_19: V(omega_+) = 0.100556864984, V(i) = 0.102353471898, V(6i/5) = 0.103939937875
+  L'_15: V(omega_+) = 0.072912842193, V(i) = 0.070761562078, V(6i/5) = 0.068600841792
+  L_7: grid maximum 0.056708795994 at (0.500000, 0.866025); V(omega_+) 0.056708795994
+  L'_15: grid maximum 0.072912842193 at (0.500000, 0.866025); V(omega_+) 0.072912842193
+DECISIVE: Q3 L_7 and L'_15 peak at omega_+ on F, V(omega_+) > V(i) > V(6i/5): True
+  L_11: x = 0: y* = 1.5109947387, V* = 0.07857041305, V_yy -0.02485, V_xx -0.0008572; x = 1/2: y = 1.5208410891, V = 0.07852821425, V_yy -0.02675, V_xx 0.0008101; grid maximum 0.07857041305 at (0.000000, 1.510995)
+  L_15: x = 0: y* = 2.2677896617, V* = 0.10436260759, V_yy -0.0287, V_xx -1.064e-05; x = 1/2: y = 2.2679073764, V = 0.10436206868, V_yy -0.02873, V_xx 1.063e-05; grid maximum 0.10436260759 at (0.000000, 2.267790)
+  L_19: x = 0: y* = 2.9100761012, V* = 0.13176499600, V_yy -0.02424, V_xx -2.383e-07; x = 1/2: y = 2.9100792290, V = 0.13176498393, V_yy -0.02424, V_xx 2.383e-07; grid maximum 0.13176499600 at (0.000000, 2.910076)
+DECISIVE: Q4 L_11, L_15, L_19: interior maxima on Re tau = 0 at y* = {'L_11': 1.510994739, 'L_15': 2.267789662, 'L_19': 2.910076101} (V*(L_15) = 0.1043626076), saddles on Re tau = 1/2, global on F: True
+DECISIVE: VERDICT: the card holds where this seat checks it (Q1-Q4): True; {'Q1': True, 'Q2': True, 'Q3': np.True_, 'Q4': np.True_}

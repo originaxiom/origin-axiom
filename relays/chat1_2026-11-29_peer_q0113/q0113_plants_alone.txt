@@ -1,0 +1,4 @@
+CONTROL: plants ['Q1']; each planted check fails: True (results {'Q1': False, 'Q2': True, 'Q3': np.True_, 'Q4': np.True_})
+CONTROL: plants ['Q2']; each planted check fails: True (results {'Q1': False, 'Q2': False, 'Q3': np.True_, 'Q4': np.True_})
+CONTROL: plants ['Q3']; each planted check fails: True (results {'Q1': True, 'Q2': True, 'Q3': np.False_, 'Q4': np.True_})
+CONTROL: plants ['Q4']; each planted check fails: True (results {'Q1': False, 'Q2': True, 'Q3': np.True_, 'Q4': False})

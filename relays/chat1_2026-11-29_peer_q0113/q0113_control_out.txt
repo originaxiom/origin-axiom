@@ -1,0 +1,16 @@
+  Q1 (T holds, (s, kappa)) per lattice and form: {'L_3 even': (False, None), 'L_3 odd': (False, None), 'L_7 even': (True, None), 'L_7 odd': (True, None), 'L_11 even': (True, None), 'L_11 odd': (True, None), 'L_15 even': (False, None), 'L_15 odd': (False, None), 'L_19 even': (True, None), 'L_19 odd': (True, None), "L'_15 even": (True, None), "L'_15 odd": (True, None)}
+DECISIVE: Q1 T- and S-equivariance of Th^even and Th^odd for all six lattices, kappa a power of i: False
+DECISIVE: Q2 the odd form vanishes on [] only: False
+  L_7: V(omega_+) = 0.056675524831, V(i) = 0.054933704539, V(6i/5) = 0.053162242493
+  L_11: V(omega_+) = 0.076295197558, V(i) = 0.077246719722, V(6i/5) = 0.077727923762
+  L_15: V(omega_+) = 0.096459070188, V(i) = 0.088100359976, V(6i/5) = 0.087276738282
+  L_19: V(omega_+) = 0.100588933789, V(i) = 0.102353471898, V(6i/5) = 0.103939937875
+  L'_15: V(omega_+) = 0.072872504449, V(i) = 0.070761562078, V(6i/5) = 0.068600841792
+  L_7: grid maximum 0.056708795994 at (0.500000, 0.866025); V(omega_+) 0.056675524831
+  L'_15: grid maximum 0.072912842193 at (0.500000, 0.866025); V(omega_+) 0.072872504449
+DECISIVE: Q3 L_7 and L'_15 peak at omega_+ on F, V(omega_+) > V(i) > V(6i/5): False
+  L_11: x = 0: y* = 1.5109947387, V* = 0.07857041305, V_yy -0.02485, V_xx -0.0008572; x = 1/2: y = 1.5208410891, V = 0.07852821425, V_yy -0.02675, V_xx 0.0008101; grid maximum 0.07857041305 at (0.000000, 1.510995)
+  L_15: no interior maximum on a line ((1.0687532015437977, (np.float64(0.08841339698811361), np.float64(-5.551115123125783e-17), np.float64(-0.13366690015149324), np.float64(0.07965930116172686))), None)
+  L_19: x = 0: y* = 2.9100761012, V* = 0.13176499600, V_yy -0.02424, V_xx -2.383e-07; x = 1/2: y = 2.9100792290, V = 0.13176498393, V_yy -0.02424, V_xx 2.383e-07; grid maximum 0.13176499600 at (0.000000, 2.910076)
+DECISIVE: Q4 L_11, L_15, L_19: interior maxima on Re tau = 0 at y* = {'L_11': 1.510994739, 'L_19': 2.910076101} (V*(L_15) = 0), saddles on Re tau = 1/2, global on F: False
+CONTROL: plants ['Q1', 'Q2', 'Q3', 'Q4']; each planted check fails: True (results {'Q1': False, 'Q2': False, 'Q3': np.False_, 'Q4': False})
