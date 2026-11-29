@@ -1,0 +1,3 @@
+DECISIVE: a D_5 quotient found: False; (b_1, torsion, cusp degrees = cycle type of the meridian) for the irregular 5-fold, regular 10-fold and cyclic 5-fold covers: {'cyclic_5': (None, None, [5])}
+NOT COMPUTED: the Mirror+CPT invariance of J_CKM / Y_B and Y_B's sign at tau_8^+ (the Frame C leptogenesis pipeline, imported and not defined in the card); the Adams-1987 attribution of m000
+RESULT: the covers do not come out; the card is not decidable as filed
