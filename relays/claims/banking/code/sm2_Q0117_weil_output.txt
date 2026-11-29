@@ -1,0 +1,6 @@
+DECISIVE: 510 coprime (N, r), N odd from 3 to 49; failures of C^3 = I, tr C = i sqrt3 (r/3) (3 | N) or (-3/N) (3 not dividing N), d_1 - d_2 = 2 (r/3) or 0, tr(P_flip C) = 1, G_r^2/N = (-1/N), S_inv^2 = (-1/N) P_flip, index split half and half: {'C^3': 0, 'trC': 0, 'index': 0, 'flip': 0, 'G_r^2/N': 0, 'S^2': 0, 'split': 0}
+DECISIVE: G_{N,3a} = 3 G_{N/3,a} failures over the 114 pairs with 3 | N: 0; G_{3^t,u} = 3 G_{3^(t-2),u} (t = 2, 3, 4) failures: 0; G_{3,u} = i sqrt3 (u/3) failures: 0; (-3/m)(m/3) = 1 failures for odd m <= 99 prime to 3: 0
+DECISIVE: odd N from 3 to 35: W_hat_6 iso-spectral on the two charged sectors at r = 1: [5, 13, 17, 25, 29]; at every r: [5, 13, 17, 25, 29]; N with a^2 = -1 mod N: [5, 13, 17, 25, 29]; mirror M_a = U_a K failing to commute with L, S_inv, C, W_hat_6, to swap Pi_1 and Pi_2 or to find G_r real: []
+DECISIVE: N = 15: P_crt (rho_{3,2} (x) rho_{5,2}) P_crt^T = rho_{15,1} on L, S_inv, C: [True, True, True]; U_2 rho_{15,1} U_2^T = rho_{15,4} on L, S_inv, C: [True, True, True] (with U_2^T ... U_2: [True, True, True])
+NOT COMPUTED: the "min split chiral moment 6", which the card does not define
+RESULT: all-N laws holds, lemmas holds, mirror holds, CRT holds
