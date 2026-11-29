@@ -26,10 +26,9 @@ import pathlib
 import random
 import sys
 
+import flint
 import mpmath as mp
 import sympy as sp
-from sympy.polys.domains import QQ, ZZ
-from sympy.polys.matrices import DomainMatrix
 
 
 Z3_EIS = ((1, 0), (0, 1), (-1, -1))
@@ -243,19 +242,22 @@ def build_q216_holonomy_table():
 
 
 # ---------------------------------------------------------------------------
-# Exact Q(omega, zeta_5) = Z[omega, zeta_5] / denom DomainMatrix(ZZ) Algebra
+# Exact Q(omega, zeta_5) = Z[omega, zeta_5] / denom flint.fmpz_mat Algebra
 # Element = (A, B) representing A + omega*B, where A, B are 4-tuples of
-# DomainMatrix(ZZ) representing M_0 + z*M_1 + z^2*M_2 + z^3*M_3 (z^4 = -1-z-z^2-z^3).
+# flint.fmpz_mat representing M_0 + z*M_1 + z^2*M_2 + z^3*M_3 (z^4 = -1-z-z^2-z^3).
 # ---------------------------------------------------------------------------
 
 def z5_zero(n):
-    z0 = DomainMatrix.zeros((n, n), ZZ)
+    z0 = flint.fmpz_mat(n, n)
     return (z0, z0, z0, z0)
 
 
 def z5_eye(n):
-    z0 = DomainMatrix.zeros((n, n), ZZ)
-    return (DomainMatrix.eye(n, ZZ), z0, z0, z0)
+    z0 = flint.fmpz_mat(n, n)
+    eye = flint.fmpz_mat(n, n)
+    for i in range(n):
+        eye[i, i] = 1
+    return (eye, z0, z0, z0)
 
 
 def z5_add(X, Y):
@@ -271,8 +273,8 @@ def z5_neg(X):
 
 
 def z5_scale(X, s):
-    sz = ZZ(s)
-    return (sz * X[0], sz * X[1], sz * X[2], sz * X[3])
+    si = int(s)
+    return (X[0] * si, X[1] * si, X[2] * si, X[3] * si)
 
 
 def z5_mul(X, Y):
@@ -325,8 +327,6 @@ def q15_mul_i_sqrt3(X):
 
 
 def q15_mul(X, Y):
-    # Karatsuba on {1, omega} with omega^2 = -1 - omega:
-    # (A + w B)(C + w D) = (AC - BD) + w ((A + B)(C + D) - AC - 2 BD)
     ac = z5_mul(X[0], Y[0])
     bd = z5_mul(X[1], Y[1])
     abcd = z5_mul(z5_add(X[0], X[1]), z5_add(Y[0], Y[1]))
@@ -341,25 +341,30 @@ def q15_conj_T(X):
     return (z5_sub(at, bt), z5_neg(bt))
 
 
+def q15_div_exact(M, d_int):
+    di = int(d_int)
+
+    def d_part(part):
+        out = []
+        for fm in part:
+            q_fm = fm // di
+            assert q_fm * di == fm
+            out.append(q_fm)
+        return tuple(out)
+
+    return (d_part(M[0]), d_part(M[1]))
+
+
 def q15_trace(X, n):
     """Return 8-tuple (a0, a1, a2, a3, b0, b1, b2, b3) in Z^8 of tr(X)."""
     out = []
     for part in (X[0], X[1]):
         for comp in part:
-            ml = comp.to_list()
-            out.append(sum(int(ml[i][i]) for i in range(n)))
+            out.append(sum(int(comp[i, i]) for i in range(n)))
     return tuple(out)
 
 
 def z5_tuple_to_qsqrt5(tup4, denom):
-    """Convert (a0, a1, a2, a3) / denom in Q(zeta_5) to exact (u, v) in Q(sqrt(5)) = u + v*sqrt(5)
-    when invariant under z -> z^(-1) (i.e. a1 == a4_implicit => a2 == a3).
-    Note: 1 + z + z^2 + z^3 + z^4 = 0, z + z^4 = (-1 + sqrt(5))/2, z^2 + z^3 = (-1 - sqrt(5))/2.
-    For general a0 + a1*z + a2*z^2 + a3*z^3: real-subfield condition is a1 == 0 and a2 == a3:
-    Wait: z + z^4 = z + (-1 - z - z^2 - z^3) = -1 - z^2 - z^3!
-    So ANY element of Q(sqrt(5)) = Q(z^2 + z^3) has a1 == 0 and a2 == a3!
-    Specifically: a0 + c*(z^2 + z^3) = (a0 - c/2) - (c/2)*sqrt(5)!
-    """
     a0, a1, a2, a3 = tup4
     if a1 != 0 or a2 != a3:
         return None
@@ -369,11 +374,11 @@ def z5_tuple_to_qsqrt5(tup4, denom):
 
 
 # ---------------------------------------------------------------------------
-# Build Weil(5, r) Matrices Scaled by 5 in Z[zeta_5]^(5x5) & Parity Split
+# Build Weil(5, r) Matrices Scaled by 5 in Z[zeta_5]^(5x5) & Spinorial Lift
 # ---------------------------------------------------------------------------
 
 def build_weil5_ops(r_val):
-    """Return exact SymPy matrices over Q[z]/<Phi_5> AND 5-scaled integer 4-tuples for Weil(5, r)."""
+    """Return exact SymPy matrices over Q[z]/<Phi_5> AND 5-scaled C-equivariant SL(2, Z) lift for Weil(5, r)."""
     z = sp.Symbol("z")
     phi5 = 1 + z + z ** 2 + z ** 3 + z ** 4
     G_r = sum(z ** ((-3 * r_val * b * b) % 5) for b in range(5))
@@ -386,35 +391,38 @@ def build_weil5_ops(r_val):
     def mat_mul_5(A, B):
         return sp.Matrix(5, 5, lambda i, j: red(sum(A[i, k] * B[k, j] for k in range(5))))
 
-    # Scaled by 5: L5_s = 5 * rho_r(L), S5_s = 5 * rho_r(S) = G_r * (z^(r a c))
+    # L5 = rho_r([[1, 1], [0, 1]]), S5_s = 5 * rho_r([[0, 1], [-1, 0]]), Sinv5_s = 5 * rho_r([[0, -1], [1, 0]])
     L5 = sp.diag(*[z ** ((3 * r_val * j * j) % 5) for j in range(5)])
     Linv5 = sp.diag(*[z ** ((-3 * r_val * j * j) % 5) for j in range(5)])
     S5_s = sp.Matrix(5, 5, lambda a, c: red(G_r * (z ** ((r_val * a * c) % 5))))
     Sinv5_s = sp.Matrix(5, 5, lambda a, c: red(G_r * (z ** ((-r_val * a * c) % 5))))
     P_inv = mat_mul_5(S5_s, S5_s) / 25  # exact integer permutation j -> -j mod 5
 
-    # C_{5, r} = rho_r(S)^(-1) rho_r(L)^(-1), scaled by 5:
-    C5_s = mat_mul_5(Sinv5_s, Linv5)
+    # Exact C-equivariant unipotent SL(2, Z) lift:
+    # L_fib = [[1, 1], [0, 1]], R_fib = [[1, 0], [1, 1]], C_fib = L_fib^(-1) * S = [[-1, -1], [1, 0]] (C_fib^3 = +I_5)
+    # X_fib = C_fib * L_fib * C_fib^(-1) = [[2, 1], [-1, 0]], satisfying C_fib*(L, X, R^(-1))*C_fib^(-1) == (X, R^(-1), L)
+    # AND spinorial 2I cocycle X_fib * R_fib^(-1) == P_inv * C_fib (+C_fib on W_+^(3), -C_fib on W_-^(2))!
+    C5_s = mat_mul_5(Linv5, Sinv5_s)
     C5_sq_s = mat_mul_5(C5_s, C5_s) / 5
     C5_cu = mat_mul_5(C5_sq_s, C5_s) / 25
     assert C5_cu == sp.eye(5)
 
-    # Free-product SL(2, Z) dictionary matching base p_sigma, p_C:
-    # sigma_f = rho_r(S) (sigma_f^2 = P_inv), C_f = C_{5, r} (C_f^3 = I_5)
-    # R_f = sigma_f * C_f, L_f = sigma_f * C_f^2, X_f = C_f * sigma_f * C_f
-    # Rinv_f = C_f^2 * sigma_f * P_inv, Linv_f = C_f * sigma_f * P_inv, Xinv_f = C_f^2 * sigma_f * C_f^2 * P_inv
-    R_f_s = mat_mul_5(S5_s, C5_s) / 5
-    L_f_s = mat_mul_5(S5_s, C5_sq_s) / 5
-    X_f_s = mat_mul_5(C5_s, mat_mul_5(S5_s, C5_s)) / 25
-    Rinv_f_s = mat_mul_5(C5_sq_s, mat_mul_5(S5_s, P_inv)) / 5
-    Linv_f_s = mat_mul_5(C5_s, mat_mul_5(S5_s, P_inv)) / 5
-    Xinv_f_s = mat_mul_5(C5_sq_s, mat_mul_5(S5_s, mat_mul_5(C5_sq_s, P_inv))) / 25
+    L_f_s = 5 * L5
+    Linv_f_s = 5 * Linv5
+    R_f_s = mat_mul_5(S5_s, mat_mul_5(Linv5, Sinv5_s)) / 5
+    Rinv_f_s = mat_mul_5(S5_s, mat_mul_5(L5, Sinv5_s)) / 5
+    X_f_s = mat_mul_5(C5_s, mat_mul_5(L_f_s, C5_sq_s)) / 25
+    Xinv_f_s = mat_mul_5(C5_s, mat_mul_5(Linv_f_s, C5_sq_s)) / 25
     Kc_f_s = mat_mul_5(Rinv_f_s, mat_mul_5(Linv_f_s, mat_mul_5(R_f_s, L_f_s))) / 125
 
-    # Verify R_f * Rinv_f == I_5, L_f * Linv_f == I_5, X_f * Xinv_f == I_5, and all entries of *_s in Z[z]!
     assert mat_mul_5(R_f_s, Rinv_f_s) / 25 == sp.eye(5)
     assert mat_mul_5(L_f_s, Linv_f_s) / 25 == sp.eye(5)
     assert mat_mul_5(X_f_s, Xinv_f_s) / 25 == sp.eye(5)
+    # Verify exact sign-free C-conjugation on all of C^5:
+    assert mat_mul_5(C5_s, mat_mul_5(X_f_s, C5_sq_s)) / 25 == Rinv_f_s
+    assert mat_mul_5(C5_s, mat_mul_5(Rinv_f_s, C5_sq_s)) / 25 == L_f_s
+    # Verify spinorial 2I cocycle X_fib * R_fib^(-1) == P_inv * C_fib:
+    assert mat_mul_5(X_f_s, Rinv_f_s) / 5 == mat_mul_5(P_inv, C5_s)
 
     fib_5s = {
         "L": L_f_s, "R": R_f_s, "Linv": Linv_f_s, "Rinv": Rinv_f_s,
@@ -436,57 +444,88 @@ def poly_z_to_coeffs4(expr, z):
     return tuple(int(p.nth(k)) for k in range(4))
 
 
+def verify_sl2_f5_spinorial_cocycle_obstruction():
+    """Verify over all 120 elements of SL(2, F_5) that every C-equivariant triple with X*R^(-1) == +C
+    generates a subgroup of order <= 6, whereas faithful |<L, R>| == 120 lifts satisfy X*R^(-1) == -C."""
+    f5 = range(5)
+    sl2 = [(a, b, c, d) for a in f5 for b in f5 for c in f5 for d in f5 if (a * d - b * c) % 5 == 1]
+
+    def mm2(A, B):
+        return (
+            (A[0] * B[0] + A[1] * B[2]) % 5,
+            (A[0] * B[1] + A[1] * B[3]) % 5,
+            (A[2] * B[0] + A[3] * B[2]) % 5,
+            (A[2] * B[1] + A[3] * B[3]) % 5,
+        )
+
+    def inv2(A):
+        return (A[3] % 5, (-A[1]) % 5, (-A[2]) % 5, A[0] % 5)
+
+    i2 = (1, 0, 0, 1)
+    mi2 = (4, 0, 0, 4)
+    c_cands = [g for g in sl2 if g != i2 and mm2(g, mm2(g, g)) == i2]
+    max_ord_plus = 0
+    faithful_minus_count = 0
+    for lm in sl2:
+        if lm in (i2, mi2):
+            continue
+        for cm in c_cands:
+            cmi = inv2(cm)
+            xm = mm2(cm, mm2(lm, cmi))
+            rinvm = mm2(cm, mm2(xm, cmi))
+            if mm2(cm, mm2(rinvm, cmi)) != lm:
+                continue
+            rm = inv2(rinvm)
+            xr = mm2(xm, rinvm)
+            if xr not in (cm, mm2(mi2, cm)):
+                continue
+            sub = {i2}
+            dq = deque([i2])
+            while dq:
+                u = dq.popleft()
+                for g in (lm, rm, inv2(lm), rinvm):
+                    v = mm2(g, u)
+                    if v not in sub:
+                        sub.add(v)
+                        dq.append(v)
+            if xr == cm:
+                max_ord_plus = max(max_ord_plus, len(sub))
+            elif len(sub) == 120:
+                faithful_minus_count += 1
+    return {
+        "sl2_f5_order": len(sl2),
+        "max_subgroup_order_for_bosonic_XRinv_eq_plus_C": max_ord_plus,
+        "faithful_120_lifts_with_spinorial_XRinv_eq_minus_C": faithful_minus_count,
+        "spinorial_2I_cocycle_obstruction_ok": bool(len(sl2) == 120 and max_ord_plus == 6 and faithful_minus_count > 0),
+    }
+
+
 # ---------------------------------------------------------------------------
 # E1: Parity-Block Halving & Skew-Commutator Split on B_{0, 1}^act x Weil(5, r)
 # ---------------------------------------------------------------------------
 
 def build_parity_bundle_ops(hol_72, m_val, c2_val, r_val, parity_sign):
-    """Build 5-scaled Q(omega, zeta_5) operators on 216-dim (parity +1) or 144-dim (parity -1) block.
-    Basis on W_+^(3) (+1): e_0 = |0>, e_1 = |1>+|4>, e_2 = |2>+|3>, Gram G_+ = diag(1, 2, 2).
-    Basis on W_-^(2) (-1): f_0 = |1>-|4>, f_1 = |2>-|3>, Gram G_- = diag(2, 2) = 2*I_2.
-    Note: for any unitary/operator M on C^5 commuting with P_inv, its restriction M_B satisfies
-    B * M_B = M * B, so M_B = (B^T B)^(-1) B^T M B, and Hilbert-space adjoint is G_B^(-1) M_B^dag G_B!
-    Notice on W_+^(3), (B^T B)^(-1) has 1/2, EXCEPT every M commuting with P_inv preserves span{|0>} and
-    maps |1>+|4> to c_0 |0> + c_1(|1>+|4>) + c_2(|2>+|3>) WITH INTEGER COEFFICIENTS when 2*M_B is taken,
-    OR even cleaner: in orthonormal basis we avoid 1/2 entirely on W_-^(2), and on W_+^(3) 2*5 = 10 scales
-    BOTH M_B and M_B^* = G_+^(-1) M_B^dag G_+ to pure integers in Z[zeta_5]!
-    Let's scale BOTH blocks uniformly by S_FAC = 10 so every matrix and its Hilbert adjoint is 100% in Z[w, z_5]!
-    """
+    """Build 10-scaled Q(omega, zeta_5) operators on 216-dim (parity +1) or 144-dim (parity -1) block."""
     z, _, _, _, _, _, fib_5s = build_weil5_ops(r_val)
     if parity_sign == 1:
-        # Columns of B_+: |0>, |1>+|4>, |2>+|3>
-        B = sp.Matrix([
-            [1, 0, 0],
-            [0, 1, 0],
-            [0, 0, 1],
-            [0, 0, 1],
-            [0, 1, 0],
-        ])
+        B = sp.Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 0, 1], [0, 1, 0]])
         G_inv = sp.diag(1, sp.Rational(1, 2), sp.Rational(1, 2))
         d_fib = 3
     else:
-        # Columns of B_-: |1>-|4>, |2>-|3>
-        B = sp.Matrix([
-            [0, 0],
-            [1, 0],
-            [0, 1],
-            [0, -1],
-            [-1, 0],
-        ])
+        B = sp.Matrix([[0, 0], [1, 0], [0, 1], [0, -1], [-1, 0]])
         G_inv = sp.diag(sp.Rational(1, 2), sp.Rational(1, 2))
         d_fib = 2
 
     dim_tot = 72 * d_fib
 
     def restrict_10s(mat_5s):
-        # 5*M restricted to B is G_inv * B^T * mat_5s * B; multiplying by 2 gives 10*M_B in Z[z]^(d_fib x d_fib)!
         m_10 = 2 * G_inv * B.T * mat_5s * B
         return [[poly_z_to_coeffs4(m_10[a, b], z) for b in range(d_fib)] for a in range(d_fib)]
 
     def tensor_op_10s(ok):
         f_10 = restrict_10s(fib_5s[ok])
-        re_rows = [[[0] * dim_tot for _ in range(dim_tot)] for _ in range(4)]
-        im_rows = [[[0] * dim_tot for _ in range(dim_tot)] for _ in range(4)]
+        re_fm = [flint.fmpz_mat(dim_tot, dim_tot) for _ in range(4)]
+        im_fm = [flint.fmpz_mat(dim_tot, dim_tot) for _ in range(4)]
         for uc, (vr, ap, bp, dp) in enumerate(hol_72[ok]):
             u0, u1 = Z3_EIS[(m_val * bp + c2_val * dp) % 3]
             r_base = vr * d_fib
@@ -497,43 +536,38 @@ def build_parity_bundle_ops(hol_72, m_val, c2_val, r_val, parity_sign):
                     cb = c_base + b
                     c0, c1, c2, c3 = f_10[a][b]
                     if u0:
-                        if c0: re_rows[0][ra][cb] = u0 * c0
-                        if c1: re_rows[1][ra][cb] = u0 * c1
-                        if c2: re_rows[2][ra][cb] = u0 * c2
-                        if c3: re_rows[3][ra][cb] = u0 * c3
+                        if c0: re_fm[0][ra, cb] = u0 * c0
+                        if c1: re_fm[1][ra, cb] = u0 * c1
+                        if c2: re_fm[2][ra, cb] = u0 * c2
+                        if c3: re_fm[3][ra, cb] = u0 * c3
                     if u1:
-                        if c0: im_rows[0][ra][cb] = u1 * c0
-                        if c1: im_rows[1][ra][cb] = u1 * c1
-                        if c2: im_rows[2][ra][cb] = u1 * c2
-                        if c3: im_rows[3][ra][cb] = u1 * c3
-        re_dm = tuple(DomainMatrix([[ZZ(v) for v in row] for row in re_rows[k]], (dim_tot, dim_tot), ZZ) for k in range(4))
-        im_dm = tuple(DomainMatrix([[ZZ(v) for v in row] for row in im_rows[k]], (dim_tot, dim_tot), ZZ) for k in range(4))
-        return (re_dm, im_dm)
+                        if c0: im_fm[0][ra, cb] = u1 * c0
+                        if c1: im_fm[1][ra, cb] = u1 * c1
+                        if c2: im_fm[2][ra, cb] = u1 * c2
+                        if c3: im_fm[3][ra, cb] = u1 * c3
+        return (tuple(re_fm), tuple(im_fm))
 
     def hilbert_adj_10s(X):
-        """True Hilbert-space adjoint G_tot^(-1) X^dag G_tot (exact integer for 10-scaled operators!)."""
+        """True Hilbert-space adjoint G_tot^(-1) X^dag G_tot (exact integer for 10-scaled operators)."""
         xd = q15_conj_T(X)
         if parity_sign == -1:
-            return xd  # G_- = 2*I_2 is scalar!
-        # On W_+^(3), G_+ = diag(1, 2, 2): row 0 of G_+^(-1) X^dag G_+ multiplies col 1,2 by 2; rows 1,2 divide col 0 by 2!
-        def fix_z5(part):
-            fixed = []
-            for dm in part:
-                ll = dm.to_list()
-                for uc in range(72):
-                    r0 = 3 * uc
-                    for vc in range(72):
-                        c0 = 3 * vc
-                        ll[r0][c0 + 1] = ll[r0][c0 + 1] * ZZ(2)
-                        ll[r0][c0 + 2] = ll[r0][c0 + 2] * ZZ(2)
-                        q1, rem1 = divmod(int(ll[r0 + 1][c0]), 2)
-                        q2, rem2 = divmod(int(ll[r0 + 2][c0]), 2)
-                        assert rem1 == 0 and rem2 == 0
-                        ll[r0 + 1][c0] = ZZ(q1)
-                        ll[r0 + 2][c0] = ZZ(q2)
-                fixed.append(DomainMatrix(ll, (dim_tot, dim_tot), ZZ))
-            return tuple(fixed)
-        return (fix_z5(xd[0]), fix_z5(xd[1]))
+            return xd
+        d_left = flint.fmpz_mat(dim_tot, dim_tot)
+        d_right = flint.fmpz_mat(dim_tot, dim_tot)
+        for uc in range(72):
+            r0 = 3 * uc
+            d_left[r0, r0] = 2
+            d_left[r0 + 1, r0 + 1] = 1
+            d_left[r0 + 2, r0 + 2] = 1
+            d_right[r0, r0] = 1
+            d_right[r0 + 1, r0 + 1] = 2
+            d_right[r0 + 2, r0 + 2] = 2
+        # D_left * X^dag * D_right == 2 * G_+^(-1) * X^dag * G_+ -> divide exact by 2!
+        scaled = (
+            tuple(d_left * fm * d_right for fm in xd[0]),
+            tuple(d_left * fm * d_right for fm in xd[1]),
+        )
+        return q15_div_exact(scaled, 2)
 
     L_t = tensor_op_10s("L")
     R_t = tensor_op_10s("R")
@@ -541,32 +575,13 @@ def build_parity_bundle_ops(hol_72, m_val, c2_val, r_val, parity_sign):
     Ri_t = tensor_op_10s("Rinv")
     X_t = tensor_op_10s("X")
     Xi_t = tensor_op_10s("Xinv")
-    C_t = tensor_op_10s("C")  # 10 * C_tot
+    C_t = tensor_op_10s("C")
     Kc_t = tensor_op_10s("Kc")
 
-    # Exact unscaled C_tot^2 = (10*C_tot)^2 / 100 -> scale to 10*C_tot^2 by dividing by 10!
-    def div_exact(M, d_int):
-        def d_part(part):
-            out = []
-            for dm in part:
-                ll = dm.to_list()
-                for i in range(dim_tot):
-                    row_i = ll[i]
-                    for j in range(dim_tot):
-                        v = int(row_i[j])
-                        if v:
-                            qv, rv = divmod(v, d_int)
-                            assert rv == 0
-                            row_i[j] = ZZ(qv)
-                out.append(DomainMatrix(ll, (dim_tot, dim_tot), ZZ))
-            return tuple(out)
-        return (d_part(M[0]), d_part(M[1]))
-
-    C2_t = div_exact(q15_mul(C_t, C_t), 10)  # 10 * C_tot^2
+    C2_t = q15_div_exact(q15_mul(C_t, C_t), 10)
     I_10 = q15_scale(q15_eye(dim_tot), 10)
-    # 30 * Pi_q = 10*I + w^(-q)*(10*C_tot) + w^(-2q)*(10*C_tot^2) -> divide by 2 gives 15 * Pi_q in Z[w, z_5]!
     Pi15_list = [
-        div_exact(q15_add(I_10, q15_add(q15_scale_w(C_t, -q), q15_scale_w(C2_t, -2 * q))), 2)
+        q15_div_exact(q15_add(I_10, q15_add(q15_scale_w(C_t, -q), q15_scale_w(C2_t, -2 * q))), 2)
         for q in (0, 1, 2)
     ]
 
@@ -574,21 +589,22 @@ def build_parity_bundle_ops(hol_72, m_val, c2_val, r_val, parity_sign):
     Wm_10 = q15_add(R_t, q15_add(Li_t, Xi_t))
     W6_10 = q15_add(Wp_10, Wm_10)
 
-    # 10 * Kc^(C) = 10 * (Kc + C Kc C^2 + C^2 Kc C) = Kc_t + (C_t * Kc_t * C2_t + C2_t * Kc_t * C_t) / 100
     KcC_10 = q15_add(
         Kc_t,
-        div_exact(q15_add(q15_mul(C_t, q15_mul(Kc_t, C2_t)), q15_mul(C2_t, q15_mul(Kc_t, C_t))), 100),
+        q15_div_exact(q15_add(q15_mul(C_t, q15_mul(Kc_t, C2_t)), q15_mul(C2_t, q15_mul(Kc_t, C_t))), 100),
     )
-    Y1_10 = q15_add(Wp_10, KcC_10)  # 10 * Y_1
-    Y2_10 = q15_add(Wm_10, KcC_10)  # 10 * Y_2
-    # H_a = Y_a * Y_a^* -> scale 10 * H_a = (10*Y_a)*(10*Y_a^*) / 10 (or 100 * H_a directly! Check if / 10 or / 4 is integer):
-    # Wait: Y1 = Wp + Kc^(C) is a sum of 6 unitary operators, so H1 = Y1 * Y1^* is a sum of 36 unitary operators,
-    # hence 10 * H_a = div_exact((10*Y_a)*(10*Y_a^*), 10) IS GUARANTEED INTEGER IN Z[w, z_5]!!
-    H1_10 = div_exact(q15_mul(Y1_10, hilbert_adj_10s(Y1_10)), 10)
-    H2_10 = div_exact(q15_mul(Y2_10, hilbert_adj_10s(Y2_10)), 10)
-    # 100 * K_skew = (2w + 1) * [(10*H1), (10*H2)] -> divide by 10? Wait: H1*H2 is a sum of 1296 unitaries, so 5*H1*H2 is in Z,
-    # hence div_exact(..., 10) gives 10 * K_skew in Z[w, z_5]!!
-    Ksk_10 = div_exact(q15_mul_i_sqrt3(q15_sub(q15_mul(H1_10, H2_10), q15_mul(H2_10, H1_10))), 10)
+    Y1_10 = q15_add(Wp_10, KcC_10)
+    Y2_10 = q15_add(Wm_10, KcC_10)
+
+    # Verify exact C_tot-commutation [Y_a, C_tot] == 0 on BOTH even and odd parity blocks!
+    z0_mat = flint.fmpz_mat(dim_tot, dim_tot)
+    zero_q15 = ((z0_mat, z0_mat, z0_mat, z0_mat), (z0_mat, z0_mat, z0_mat, z0_mat))
+    assert q15_sub(q15_mul(Y1_10, C_t), q15_mul(C_t, Y1_10)) == zero_q15
+    assert q15_sub(q15_mul(Y2_10, C_t), q15_mul(C_t, Y2_10)) == zero_q15
+
+    H1_10 = q15_div_exact(q15_mul(Y1_10, hilbert_adj_10s(Y1_10)), 10)
+    H2_10 = q15_div_exact(q15_mul(Y2_10, hilbert_adj_10s(Y2_10)), 10)
+    Ksk_10 = q15_div_exact(q15_mul_i_sqrt3(q15_sub(q15_mul(H1_10, H2_10), q15_mul(H2_10, H1_10))), 10)
 
     dims = []
     for q in (0, 1, 2):
@@ -613,36 +629,16 @@ def sector_power_traces(bundle, op_key, max_pow):
     """Compute exact Q(sqrt(5)) sector power traces tr(Pi_q * Op^k) for k = 1..max_pow."""
     dim_tot = bundle["dim_tot"]
     Op_10 = bundle[op_key]
-
-    def div_exact_10(M):
-        def d_part(part):
-            out = []
-            for dm in part:
-                ll = dm.to_list()
-                for i in range(dim_tot):
-                    row_i = ll[i]
-                    for j in range(dim_tot):
-                        v = int(row_i[j])
-                        if v:
-                            qv, rv = divmod(v, 10)
-                            assert rv == 0
-                            row_i[j] = ZZ(qv)
-                out.append(DomainMatrix(ll, (dim_tot, dim_tot), ZZ))
-            return tuple(out)
-        return (d_part(M[0]), d_part(M[1]))
-
     res = []
     for q in (0, 1, 2):
         Pi15 = bundle["Pi15_list"][q]
-        # M1 = div_exact((15*Pi_q) * (10*Op), 10) = 15 * (Pi_q * Op) in Z[w, z_5]
-        M1 = div_exact_10(q15_mul(Pi15, Op_10))
+        M1 = q15_div_exact(q15_mul(Pi15, Op_10), 10)
         cur = M1
         q_pows = []
         for k in range(1, max_pow + 1):
             if k > 1:
                 cur = q15_mul(cur, M1)
             tr8 = q15_trace(cur, dim_tot)
-            # Hermitian operator has real trace -> omega part tr8[4:8] must vanish identically!
             assert tr8[4:] == (0, 0, 0, 0), f"Non-real trace on {op_key}: {tr8}"
             uv = z5_tuple_to_qsqrt5(tr8[:4], 15 ** k)
             assert uv is not None, f"Trace outside Q(sqrt(5)): {tr8[:4]}"
@@ -651,20 +647,68 @@ def sector_power_traces(bundle, op_key, max_pow):
     return res
 
 
+def verify_unentangled_factors_commute(hol_72):
+    """Verify [H_1, H_2] == 0 on BOTH unentangled factors: O_27 (x) 1_triv AND 1_pt (x) Weil(5, 1)."""
+    # Factor 1: O_27 (x) 1_triv (72 x 72)
+    def perm_fm(ok):
+        m = flint.fmpz_mat(72, 72)
+        for uc, (vr, _, _, _) in enumerate(hol_72[ok]):
+            m[vr, uc] = 1
+        return m
+
+    Wp_b = perm_fm("L") + perm_fm("X") + perm_fm("Rinv")
+    Wm_b = perm_fm("R") + perm_fm("Linv") + perm_fm("Xinv")
+    C_b = perm_fm("C")
+    C2_b = C_b * C_b
+    Kc_b = perm_fm("Kc")
+    KcC_b = Kc_b + C_b * Kc_b * C2_b + C2_b * Kc_b * C_b
+    Y1_b = Wp_b + KcC_b
+    Y2_b = Wm_b + KcC_b
+    H1_b = Y1_b * Y1_b.transpose()
+    H2_b = Y2_b * Y2_b.transpose()
+    base_zero = (H1_b * H2_b == H2_b * H1_b)
+
+    # Factor 2: 1_pt (x) Weil(5, 1) (5 x 5 over Q(zeta_5))
+    z, phi5, _, _, _, _, fib_5s = build_weil5_ops(1)
+
+    def red(e):
+        return sp.rem(sp.expand(e), phi5, z)
+
+    def mm5(A, B):
+        return sp.Matrix(5, 5, lambda i, j: red(sum(A[i, k] * B[k, j] for k in range(5))))
+
+    def conj_T_5(A):
+        return sp.Matrix(5, 5, lambda i, j: red(A[j, i].subs(z, z ** 4)))
+
+    C5 = fib_5s["C"]
+    C52 = mm5(C5, C5) / 5
+    Kc5 = fib_5s["Kc"]
+    KcC5 = Kc5 + mm5(C5, mm5(Kc5, C52)) / 25 + mm5(C52, mm5(Kc5, C5)) / 25
+    Y1_f = (fib_5s["L"] + fib_5s["X"] + fib_5s["Rinv"] + KcC5) / 5
+    Y2_f = (fib_5s["R"] + fib_5s["Linv"] + fib_5s["Xinv"] + KcC5) / 5
+    H1_f = mm5(Y1_f, conj_T_5(Y1_f))
+    H2_f = mm5(Y2_f, conj_T_5(Y2_f))
+    fib_zero = (mm5(H1_f, H2_f) == mm5(H2_f, H1_f))
+    return bool(base_zero and fib_zero)
+
+
 def run_e1_parity_blocks(hol_72):
+    cocycle_obs = verify_sl2_f5_spinorial_cocycle_obstruction()
+    unentangled_zero_ok = verify_unentangled_factors_commute(hol_72)
+
     act_c2 = next(
         c2 for c2 in (0, 1, 2)
         if build_parity_bundle_ops(hol_72, 1, c2, 1, 1)["dims"] == [72, 72, 72]
         and build_parity_bundle_ops(hol_72, 1, c2, 1, -1)["dims"] == [46, 49, 49]
     )
 
-    # Flat m = 0 controls on both parity blocks (r = 1)
+    # Flat m = 0 tensor bundles O_27 (x) Weil(5, 1) on both parity blocks:
     flat_pos = build_parity_bundle_ops(hol_72, 0, 0, 1, 1)
     flat_neg = build_parity_bundle_ops(hol_72, 0, 0, 1, -1)
     flat_pos_ksk = sector_power_traces(flat_pos, "Ksk_10", 3)
     flat_neg_ksk = sector_power_traces(flat_neg, "Ksk_10", 3)
-    flat_zero_ok = all(
-        pair == ["0", "0"]
+    flat_entangled_nonzero_ok = any(
+        pair != ["0", "0"]
         for blk in (flat_pos_ksk, flat_neg_ksk)
         for q_list in blk
         for pair in q_list
@@ -679,8 +723,8 @@ def run_e1_parity_blocks(hol_72):
     w6_pos_r1 = sector_power_traces(curv_pos_r1, "W6_10", 6)
     w6_neg_r1 = sector_power_traces(curv_neg_r1, "W6_10", 6)
     w6_flat_pos = sector_power_traces(flat_pos, "W6_10", 6)
+    w6_flat_neg = sector_power_traces(flat_neg, "W6_10", 6)
 
-    # Check whether W_{6, tot} halves on flat_pos vs curved_pos vs curved_neg (power sums p_k(W_6|_0 / 2) == p_k(W_6|_1) == p_k(W_6|_2)):
     def check_halving_pows(w6_pows):
         ok_01 = True
         ok_12 = True
@@ -696,6 +740,7 @@ def run_e1_parity_blocks(hol_72):
         return ok_01, ok_12
 
     flat_pos_halv_01, flat_pos_halv_12 = check_halving_pows(w6_flat_pos)
+    flat_neg_halv_01, flat_neg_halv_12 = check_halving_pows(w6_flat_neg)
     curv_pos_halv_01, curv_pos_halv_12 = check_halving_pows(w6_pos_r1)
     curv_neg_halv_01, curv_neg_halv_12 = check_halving_pows(w6_neg_r1)
 
@@ -709,7 +754,13 @@ def run_e1_parity_blocks(hol_72):
     ksk_pos_r2 = sector_power_traces(curv_pos_r2, "Ksk_10", 3)
     ksk_neg_r2 = sector_power_traces(curv_neg_r2, "Ksk_10", 3)
 
-    # Check Galois conjugation (u, v) -> (u, -v) between r = 1 and r = 2!
+    # Every commutator sector trace tr(Pi_q K_skew) (k=1) MUST vanish identically on BOTH parity blocks!
+    ksk_tr1_zero_ok = all(
+        blk[q][0] == ["0", "0"]
+        for blk in (ksk_pos_r1, ksk_neg_r1, ksk_pos_r2, ksk_neg_r2, flat_pos_ksk, flat_neg_ksk)
+        for q in range(3)
+    )
+
     galois_conj_ok = True
     for blk1, blk2 in ((ksk_pos_r1, ksk_pos_r2), (ksk_neg_r1, ksk_neg_r2)):
         for q in range(3):
@@ -728,22 +779,31 @@ def run_e1_parity_blocks(hol_72):
         "active_c2_index": act_c2,
         "even_block_dims": curv_pos_r1["dims"],
         "odd_block_dims": curv_neg_r1["dims"],
-        "flat_m0_kskew_zero_ok": bool(flat_zero_ok),
+        "spinorial_2I_cocycle": cocycle_obs,
+        "unentangled_factors_kskew_zero_ok": bool(unentangled_zero_ok),
+        "flat_m0_entangled_kskew_nonzero_ok": bool(flat_entangled_nonzero_ok),
+        "kskew_linear_sector_traces_all_zero_ok": bool(ksk_tr1_zero_ok),
         "w6_halving_flags": {
             "flat_even_01_and_12": [bool(flat_pos_halv_01), bool(flat_pos_halv_12)],
+            "flat_odd_01_and_12": [bool(flat_neg_halv_01), bool(flat_neg_halv_12)],
             "curved_even_01_and_12": [bool(curv_pos_halv_01), bool(curv_pos_halv_12)],
             "curved_odd_01_and_12": [bool(curv_neg_halv_01), bool(curv_neg_halv_12)],
         },
+        "w6_flat_even_pows_1_to_6": w6_flat_pos,
         "w6_curved_even_pows_1_to_6": w6_pos_r1,
         "w6_curved_odd_pows_1_to_6": w6_neg_r1,
         "h1_curved_even_pows_1_to_3": h1_pos_r1,
         "h2_curved_even_pows_1_to_3": h2_pos_r1,
         "h1_curved_odd_pows_1_to_3": h1_neg_r1,
         "h2_curved_odd_pows_1_to_3": h2_neg_r1,
+        "kskew_flat_even_r1_pows_1_to_3": flat_pos_ksk,
+        "kskew_flat_odd_r1_pows_1_to_3": flat_neg_ksk,
         "kskew_curved_even_r1_pows_1_to_3": ksk_pos_r1,
         "kskew_curved_odd_r1_pows_1_to_3": ksk_neg_r1,
         "kskew_curved_even_r2_pows_1_to_3": ksk_pos_r2,
         "kskew_curved_odd_r2_pows_1_to_3": ksk_neg_r2,
+        "kskew_net_tr3_flat_even_r1": net_tr3(flat_pos_ksk),
+        "kskew_net_tr3_flat_odd_r1": net_tr3(flat_neg_ksk),
         "kskew_net_tr3_even_r1": net_tr3(ksk_pos_r1),
         "kskew_net_tr3_odd_r1": net_tr3(ksk_neg_r1),
         "galois_sqrt5_conjugacy_r1_vs_r2_ok": bool(galois_conj_ok),
@@ -967,9 +1027,24 @@ def _ll_conj_T(M):
     return [[c_fn(M[r][c]) for r in range(len(M))] for c in range(len(M[0]))]
 
 
-def _ll_mul(A, B):
-    B_T = list(zip(*B))
-    return [[sum(a * b for a, b in zip(row_a, col_b)) for col_b in B_T] for row_a in A]
+def _ll_mul(A, B, shift_bits=260):
+    m = len(A)
+    k = len(A[0])
+    n = len(B[0])
+    ld = mp.ldexp
+    ni = mp.nint
+    Ar = flint.fmpz_mat(m, k, [int(ni(ld(x.real, shift_bits))) for row in A for x in row])
+    Ai = flint.fmpz_mat(m, k, [int(ni(ld(x.imag, shift_bits))) for row in A for x in row])
+    Br = flint.fmpz_mat(k, n, [int(ni(ld(x.real, shift_bits))) for row in B for x in row])
+    Bi = flint.fmpz_mat(k, n, [int(ni(ld(x.imag, shift_bits))) for row in B for x in row])
+    P1 = Ar * Br
+    P2 = Ai * Bi
+    P3 = (Ar + Ai) * (Br + Bi)
+    Cr = P1 - P2
+    Ci = P3 - P1 - P2
+    s2 = -2 * shift_bits
+    j = mp.j
+    return [[ld(int(Cr[r, c]), s2) + j * ld(int(Ci[r, c]), s2) for c in range(n)] for r in range(m)]
 
 
 def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
@@ -988,8 +1063,6 @@ def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
 
     def to_sparse_rows(M_10, scale_div):
         r_part, i_part = M_10
-        r_lists = [dm.to_list() for dm in r_part]
-        i_lists = [dm.to_list() for dm in i_part]
         inv_sc = mp.mpf(1) / mp.mpf(scale_div)
         sp_rows = [[] for _ in range(dim_tot)]
         for r in range(dim_tot):
@@ -999,8 +1072,8 @@ def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
                 re_v = mp.mpf(0)
                 im_v = mp.mpf(0)
                 for k in range(4):
-                    vr = int(r_lists[k][r][c])
-                    vi = int(i_lists[k][r][c])
+                    vr = int(r_part[k][r, c])
+                    vi = int(i_part[k][r, c])
                     if vr:
                         re_v += vr * z_pows[k]
                     if vi:
@@ -1127,7 +1200,7 @@ def krylov_distinct_sigs(H_ll, d):
         if i + 1 < m:
             T[i, i + 1] = betas[i]
             T[i + 1, i] = betas[i]
-    eigs, _ = mp.eigsy(T)
+    eigs = mp.eigsy(T, eigvals_only=True)
     sigs = sorted(mp.sqrt(max(mp.mpf(0), ev)) for ev in eigs)
     dedup = []
     for s in sigs:
@@ -1216,7 +1289,10 @@ def main():
     e4 = run_e4_scrambling(curv_pos_r1, curv_neg_r1)
 
     controls_ok = (
-        e1["flat_m0_kskew_zero_ok"]
+        e1["spinorial_2I_cocycle"]["spinorial_2I_cocycle_obstruction_ok"]
+        and e1["unentangled_factors_kskew_zero_ok"]
+        and e1["flat_m0_entangled_kskew_nonzero_ok"]
+        and e1["kskew_linear_sector_traces_all_zero_ok"]
         and e1["galois_sqrt5_conjugacy_r1_vs_r2_ok"]
         and e2["sl5_weyl24_traceless_and_parity_ok"]
         and e2["clifford_phase_free_permutation_ok"]
@@ -1243,8 +1319,8 @@ def main():
 
     print(
         f"DECISIVE: E1 Q_216 x Weil(5) parity blocks: dims_even={e1['even_block_dims']} "
-        f"dims_odd={e1['odd_block_dims']} halv={e1['w6_halving_flags']['curved_even_01_and_12']}/"
-        f"{e1['w6_halving_flags']['curved_odd_01_and_12']} net_tr3_even={e1['kskew_net_tr3_even_r1']} "
+        f"dims_odd={e1['odd_block_dims']} halv_flat_curv=[{e1['w6_halving_flags']['flat_even_01_and_12']}, "
+        f"{e1['w6_halving_flags']['curved_even_01_and_12']}] net_tr3_even={e1['kskew_net_tr3_even_r1']} "
         f"net_tr3_odd={e1['kskew_net_tr3_odd_r1']}"
     )
     print(

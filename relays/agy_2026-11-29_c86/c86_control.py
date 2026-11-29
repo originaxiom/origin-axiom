@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Standalone failing control for Card AGY-C86 (exits 1 with zero stderr; 0 of 19).
 
-Evaluates the joint SL(2, Z) walk-holonomy pair (Y_1, Y_2) and Hermitian skew-commutator
-K_skew = (2 omega + 1)[H_1, H_2] on the FLAT mod-27 cusp orbit O_27 (m = 0) tensored with
-Weil(5, 1) = W_+^(3) (+) W_-^(2), verifying that without mod-243 curvature K_skew vanishes
-identically across all sectors of both parity blocks (cubic trace 0), failing the curved
-non-commutativity criterion and exiting 1 cleanly.
+Evaluates the walk-holonomy pair (Y_1, Y_2) and Hermitian skew-commutator
+K_skew = (2 omega + 1)[H_1, H_2] on the unentangled flat mod-27 cusp orbit O_27 (x) 1_triv
+(and on the standalone 5-dim Weil(5, 1) fiber 1_pt (x) Weil(5, 1)), verifying that without
+tensor-bundle coupling or mod-243 curvature [H_1, H_2] vanishes identically (cubic trace 0),
+failing the composite non-commutativity criterion and exiting 1 cleanly.
 """
 
 from collections import deque
