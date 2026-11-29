@@ -445,3 +445,9 @@
 {"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0097", "text": "Q0097 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
 {"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0098", "text": "Q0098 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-11-29T13:27:29Z", "branch": null, "card": "Q0099", "text": "Q0099 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
+{"at": "2026-11-29T13:32:33Z", "branch": null, "card": "Q0100", "text": "Q0100 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T13:32:33Z", "branch": null, "card": "Q0101", "text": "Q0101 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T13:32:33Z", "branch": null, "card": "Q0100", "text": "Q0100 REPRODUCED, and queue/OFFERS.json offers it to no peer yet"}
+{"at": "2026-11-29T13:32:33Z", "branch": null, "card": "Q0100", "text": "Q0100: the offers tool's rule finds no live peer of another family"}
+{"at": "2026-11-29T13:32:33Z", "branch": null, "card": "Q0101", "text": "Q0101 REPRODUCED, and queue/OFFERS.json offers it to no peer yet"}
+{"at": "2026-11-29T13:32:33Z", "branch": null, "card": "Q0101", "text": "Q0101: the offers tool's rule finds no live peer of another family"}

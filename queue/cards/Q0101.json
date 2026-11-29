@@ -5,8 +5,8 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul8_route1_mostow_boundary_cusp_jacobi_hierarchy_and_torsor_readout.md",
  "title": "Zero-parameter Route I readout at Mostow cusp tau_cusp = 2 i sqrt(3) on primitive [6, 6, 6] torsion unblocks < 10^-3 hierarchy (vs > 0.014 order-3 W(M) churn), 3.90% lepton-down split, and 1-bit Jarlskog torsor (0 of 19)",
- "status": "FILED",
- "deciding": null,
+ "status": "REPRODUCED",
+ "deciding": true,
  "heavy": false,
  "refiles": [
   "Q0089"
@@ -17,6 +17,12 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0089"
+  },
+  {
+   "at": "2026-11-29T13:32:33Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 3 decisive lines, hash 19fa7165b4f223ec; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
   }
  ]
 }
