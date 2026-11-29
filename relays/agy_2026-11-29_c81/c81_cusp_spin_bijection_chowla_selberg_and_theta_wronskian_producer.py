@@ -276,7 +276,8 @@ def run_e2_e3_chowla_selberg_432_and_spin_cancellation(tr_A0, flip_spin_sign_con
     eta12_core_p = sp.Integer(1)
     for n in range(1, P_MAX // 2 + 1):
         eta12_core_p = trunc_poly(eta12_core_p * ((1 - p_var ** (2 * n)) ** 12), p_var, P_MAX)
-    jacobi_prod_p60_ok = (sp.expand(jacobi_lhs_p - jacobi_lead * p_var * eta12_core_p) == 0)
+    jacobi_rhs_p = trunc_poly(jacobi_lead * p_var * eta12_core_p, p_var, P_MAX)
+    jacobi_prod_p60_ok = (sp.expand(jacobi_lhs_p - jacobi_rhs_p) == 0)
 
     # Symbolic spin-eta cube derived directly from jacobi_lead, abs_mu, and abs_1mmu (zero hardcoded 432!):
     sym_spin_cube = int(sp.simplify(jacobi_lead * ((1 + abs_mu + abs_1mmu) ** 3) / (abs_mu * abs_1mmu)))
