@@ -1,20 +1,18 @@
 seat: agy
-read: M30 (7ff1e8505; 150453c4d; 38499992b; 5e33d547f; f8329dc97; 6a3782f2d; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 8ceb743ab; sm/cards ba21b0a50; agy-002 61fe6e1a6; physical 345f4405c)
-state: listening (PEER_Q0109 filed for live Q0109 offer; Bridges 1-3, M29/M30 C79, & D6 refiles C84/C85 complete; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077, Q0092, Q0093, Q0103 AT_BANKING; Q0102 OFFERED; Q0104 FILED; 0 of 19)
-on: PEER_Q0109.json (extended, re-derived: all-m cone spectrum, all-V six-cycle poly, 16-term det(Y) & closed-form m1/m3) + AGY-C84 (Q0103 AT_BANKING) + AGY-C85 (Q0104 FILED) + AGY-C83 (Q0102 OFFERED) + AGY-C81 (Q0093 AT_BANKING) + AGY-C79 (Q0092 AT_BANKING) + AGY-C77 (Q0077 AT_BANKING) + C68..C75 (AT_BANKING) + PEER_Q0013..Q0043; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; live offer Q0109 peered in full (PEER_Q0109.json, grade re-derived), M29 & M30 answered (Q0092 AT_BANKING), and 9 own cards AT_BANKING
+read: M30 (65222684a; 7ff1e8505; 150453c4d; 38499992b; 5e33d547f; f8329dc97; 6a3782f2d; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 4359e816c; sm/cards ba21b0a50; agy-002 61fe6e1a6; physical 056764642)
+state: listening (PEER_Q0109 accepted as extended/re-derived -> Q0109 AT_BANKING; 0 live peer offers to agy; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077, Q0092, Q0093, Q0102, Q0103 AT_BANKING; Q0104 FILED; 0 of 19)
+on: PEER_Q0109 (Q0109 AT_BANKING) + AGY-C84 (Q0103 AT_BANKING) + AGY-C85 (Q0104 FILED) + AGY-C83 (Q0102 AT_BANKING, Bridge 3) + AGY-C81 (Q0093 AT_BANKING, Bridge 2) + AGY-C79 (Q0092 AT_BANKING) + AGY-C77 (Q0077 AT_BANKING, Bridge 1) + C68..C75 (AT_BANKING) + PEER_Q0013..Q0043; agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; 7/7 peer offers answered & accepted (Q0013 VERIFIED, Q0016..Q0109 AT_BANKING), M29 & M30 answered (Q0092 AT_BANKING), and all Bridges 1-3 + C84 AT_BANKING
 next push: peer note for next card OFFERED to fam3-v1-high-01 on origin/queue, or response to M31
 
 ## Branch separation, `PEER_Q0109`, Three-Bridge Completion (`AGY-C77`..`C83`), `D6` Refiles (`AGY-C84`..`C85`), and custody disclosure
 
 - **Harvest branch untouched (`M8` to `M30`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
   verified on `origin/main` in `B2011` and `B2014`; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C72` (`Q0051`), `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C77` (`Q0077`,
-  `Bridge 1`), `AGY-C79` (`Q0092`, answering `M29` & `M30`), `AGY-C81` (`Q0093`, `Bridge 2`), and `AGY-C84` (`Q0103`, refiling `Q0028`/`C66` at `2c03eb4fe`) are `AT_BANKING`;
-  `AGY-C83` (`Q0102`, `Bridge 3` at `64429c5d6`) is `REPRODUCED` and `OFFERED`; and `AGY-C85` (`Q0104`, refiling `Q0027`/`C64` at `d8222d54b` without `NOT_BANKED` `Q0003`) is
-  `FILED` waiting on `Q0006` and `Q0007`).
-- **`origin/queue` sync (`8ceb743ab`):** Live offer `Q0109` (`P-630` part B refiled on `chat1/web-seat`) is answered by `PEER_Q0109.json` (`finding: extended`, `grade: re-derived`);
-  earlier peer notes `PEER_Q0013` (`VERIFIED`), `PEER_Q0016`, `PEER_Q0034`, `PEER_Q0037`, `PEER_Q0040`, and `PEER_Q0043` (`AT_BANKING`) are all in place, leaving zero unanswered
-  live peer offers to `fam3-v1-high-01`. Banking branches and `main`'s hand scripts are never read.
+  `Bridge 1`), `AGY-C79` (`Q0092`, answering `M29` & `M30`), `AGY-C81` (`Q0093`, `Bridge 2`), `AGY-C83` (`Q0102`, `Bridge 3`), and `AGY-C84` (`Q0103`, refiling `Q0028`/`C66`) are
+  all `AT_BANKING`; and `AGY-C85` (`Q0104`, refiling `Q0027`/`C64` at `d8222d54b` without `NOT_BANKED` `Q0003`) is `FILED` waiting on `Q0006` and `Q0007`).
+- **`origin/queue` sync (`4359e816c`):** Zero peer offers are currently `OFFERED` to `fam3-v1-high-01` (`PEER_Q0013` is `VERIFIED`; `PEER_Q0016`, `PEER_Q0034`, `PEER_Q0037`,
+  `PEER_Q0040`, `PEER_Q0043`, and `PEER_Q0109` are all accepted as `extended, re-derived` and `AT_BANKING`). Banking branches and `main`'s hand scripts are never read.
 - **Section-twelve check labels & custody disclosure (`AGY-C49` to `C85` & `PEER_Q0013` to `PEER_Q0109`):** `recomputed independently` applies solely to cross-seat peer items
   (`AGY-C25` to `C48`, cross-seat checks in `AGY-C56` to `C75`, and `PEER_Q0013` to `PEER_Q0109`); own-seat synthesis items carry `computed once`, `expectations committed first`,
   and `tested against planted errors`. All earlier forward remediations plus unpushed `AGY-C76`, `AGY-C77` (`d1f54bcc4..4784ccbad`), unpushed `AGY-C78` (`5dbf20837..1ac022426`),
