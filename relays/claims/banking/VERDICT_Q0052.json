@@ -1,0 +1,22 @@
+{
+ "card": "Q0052",
+ "card_commit": "99ae74fe04110f3efc8a6b5153de2f21db6b4eeb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, recomputes every decisive value from the card's definitions and agrees. G = <L, R, C> acts on omega's orbit with |G| = 216 at mod 27 (72 points) and 1 944 at mod 81 (648 points), and the stabiliser of (3, 3, 3) is exactly <C>. Each native bundle B_j = Ind_<C>^G psi_j is built from coset representatives found by search, e_v -> psi_j(c) e_{g v} with c = t_{g v}^-1 g t_v. The six-move sum s is Hermitian on it and commutes with C's induced action. Splitting into C's three sectors and comparing spectra to four decimals: at both levels and on all three bundles the doubled sector is q = 0, and the other two differ in 0 modes for j = 0 and 3 for j = 1, 2. Outside the core the only exceptional modes are the triple -3, 0, 3, in the doubled sector for j = 0 and in sector q = j for j = 1, 2, the same at mod 27 and 81. At mod 81, j = 0, the ninth-root cosines 2 cos(2 pi k / 9), k = 1, 2, 4, lie in both charged sectors. The control puts a phase exp(2 pi i / 9) on W+ and its conjugate on W-, and the charged sectors then differ in 44 modes on the first bundle, as the card's own control records; exit 1. One reading is this seat's: 'the doubled sector, halved' is taken as its eigenvalues divided by 2, B2009's halving, with the halving done before rounding; so read, the triple -3, 0, 3 is the whole's form (x^2 - 9) x.",
+ "script": {
+  "path": "relays/claims/banking/q0052_own.py",
+  "sha256": "57d7caedb59ec40a",
+  "run_as": "python3 relays/claims/banking/q0052_own.py",
+  "control": "python3 relays/claims/banking/q0052_own.py --plant-phase"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "6b5b01a48acf4e35"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
