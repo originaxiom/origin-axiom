@@ -1,0 +1,20 @@
+{
+ "id": "Q0086",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "card_path": "relays/claims/CLAIM_2026-11-29_ul5_single_tick_direction_on_antiunitary_weil_register.md",
+ "title": "On antiunitary Weil(N, r) across 24 odd levels, bare U(N) equates Sigma and Sigma^-1 via Wigner-Youla congruence whereas the two-counts Weyl algebra and charge rotation C_3 separate them naming-freely (+1 vs -1 mod N and (N, 1) vs (1, N)), ",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-29T07:39:09Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ]
+}

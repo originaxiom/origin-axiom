@@ -1,0 +1,142 @@
+{
+ "terms": {
+  "codes": [
+   "B797",
+   "B933",
+   "B940",
+   "P-289",
+   "P-330",
+   "P-540",
+   "P-631",
+   "P-646",
+   "P-649",
+   "P-705",
+   "S02",
+   "S03"
+  ],
+  "words": [
+   "coincidences",
+   "control",
+   "digit",
+   "dirac-laplace",
+   "instrument",
+   "kernel"
+  ],
+  "words_left_out": [
+   "refutes",
+   "settled",
+   "sister",
+   "spin-swap",
+   "spinor-hejhal",
+   "validates"
+  ]
+ },
+ "producer_sweep": "topic_sweep.py \"P-649|B797|B933|B940\" on origin/main: refiles Q0061 with explicit m003 peripheral words lambda_3 and mu_3^-1, sister conjugation words, H^3 Dirac-Hejhal collocation operator, and frozen two-Y m004 Dirac and Maass eigenvalue certificates requested by V1 and V2 banking notes",
+ "topic": {
+  "regex": "B797|B933|B940|P\\-289|P\\-330|P\\-540|P\\-631|P\\-646|P\\-649|P\\-705|S02|S03|coincidences|control|digit|dirac\\-laplace|instrument|kernel",
+  "verdict": "VERDICT topic-sweep /B797|B933|B940|P\\-289|P\\-330|P\\-540|P\\-631|P\\-646|P\\-649|P\\-705|S02|S03|coincidences|control|digit|dirac\\-laplace|instrument|kernel/: 426 of 1761 arcs on main match (NEGATIVE 59, OPEN 29, PROVED 333, RETRACTED 5); 181 register rows match (DECLINED 3, DONE 84, QUEUED 94)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1881",
+   "B1895",
+   "B1897",
+   "B1946",
+   "B1951",
+   "B1959",
+   "B1960",
+   "B1962",
+   "B1982",
+   "B3",
+   "B500",
+   "B797",
+   "B862",
+   "B869",
+   "B884",
+   "B909",
+   "B933",
+   "B940",
+   "B958",
+   "B959",
+   "B961",
+   "B962",
+   "B968",
+   "B969",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B980",
+   "B983",
+   "B984",
+   "B985",
+   "B986",
+   "B987",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B998",
+   "P-517",
+   "P-540",
+   "P-542",
+   "P-819",
+   "P-820",
+   "P-822",
+   "P-824",
+   "P-829",
+   "P-837",
+   "P-850",
+   "P-853",
+   "P-854",
+   "P-861",
+   "P-863",
+   "P-865",
+   "P-868",
+   "P-871",
+   "P-873",
+   "P-877",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "PM2 / L157-4, the triple assembly (sealed 575ad81b pre-compute; the algebraic triangle graph-of-groups -- manifold cyclic welds of one-cusped pieces impossible, stated at seal; rho(t)=1 declared): h1(",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 210.9,
+  "output_sha256": "c36c0be2019b796c",
+  "decisive": {
+   "lines": 3,
+   "sha256": "beb4582c9fe344ff"
+  },
+  "control_exit": 1
+ }
+}

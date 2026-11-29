@@ -252,3 +252,43 @@
 {"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0077", "text": "Q0077 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0059", "text": "Q0059 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-11-29T07:08:15Z", "branch": null, "card": "Q0069", "text": "Q0069 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0078", "text": "Q0078: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-24_p642_laundering_group_finite_model.md (found on its branch; refiles Q0060)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0060", "text": "Q0060 is refiled by Q0078, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0079", "text": "Q0079: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md (found on its branch; refiles Q0061)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0061", "text": "Q0061 is refiled by Q0079, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0080", "text": "Q0080: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-25_natural_interactions_omega_criticality_and_fusion.md (found on its branch; refiles Q0063)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0063", "text": "Q0063 is refiled by Q0080, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0081", "text": "Q0081: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-25_ninth_roots_honeycomb_markoff_flow_and_chirality.md (found on its branch; refiles Q0064)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0064", "text": "Q0064 is refiled by Q0081, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0082", "text": "Q0082: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-25_whole_instrument_m12_covariance_and_cube_churn.md (found on its branch; refiles Q0065)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0065", "text": "Q0065 is refiled by Q0082, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0083", "text": "Q0083: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md (found on its branch; refiles Q0066)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0066", "text": "Q0066 is refiled by Q0083, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0084", "text": "Q0084: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-26_mixed_towers_base6_halving_2adic_halves_and_hasse_obstructions.md (found on its branch; refiles Q0067)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0067", "text": "Q0067 is refiled by Q0084, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0085", "text": "Q0085: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-28_ul4_level15_30_genus_split_parity_wall_jacobi_torsor_and_e8_bridge.md (found on its branch; refiles Q0071)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0071", "text": "Q0071 is refiled by Q0085, and is not taken further"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0086", "text": "Q0086: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-29_ul5_single_tick_direction_on_antiunitary_weil_register.md (found on its branch)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0087", "text": "Q0087: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-29_ul6_all_k_mackey_marker_weil_unification_and_amphicheiral_torsor.md (found on its branch)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0088", "text": "Q0088: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-29_ul7_i37_spin10_su3_triplet_contraction_dolbeault_holomorphy_and_c04_torsor.md (found on its branch)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0089", "text": "Q0089: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-29_ul8_route1_mostow_boundary_cusp_jacobi_hierarchy_and_torsor_readout.md (found on its branch)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0090", "text": "Q0090: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-29_ul9_countermodel_certified_torsor_independence_matrix_and_joint_ledger.md (found on its branch)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0078", "text": "Q0078 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0079", "text": "Q0079 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0080", "text": "Q0080 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0081", "text": "Q0081 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0082", "text": "Q0082 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0083", "text": "Q0083 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0084", "text": "Q0084 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0085", "text": "Q0085 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0086", "text": "Q0086 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0087", "text": "Q0087 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0088", "text": "Q0088 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0089", "text": "Q0089 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0090", "text": "Q0090 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0078", "text": "Q0078 OFFERED to fam1-v1-unset-03 on chat1/web-seat"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0079", "text": "Q0079 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0080", "text": "Q0080 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0014", "text": "Q0014 at banking: V1: the seat's own run: the decisive lines are 15 with hash 081786d90c64e4cf; the card says 15 with c5e6ba1b9550ae21"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0073", "text": "Q0073 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0077", "text": "Q0077 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T07:39:09Z; no verdict may be opened yet (K1)"}

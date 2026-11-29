@@ -165,7 +165,7 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 52.7,
+    "seconds": 41.3,
     "output_sha256": "f85c60d1414db5ac",
     "decisive": {
      "lines": 12,
@@ -176,7 +176,8 @@
     "6d4a69c78122eee8c5d9a6be65f6a92ac74cb586",
     "8f6a4708c114eb077e0c7cb2f1a5caefcbf52c09",
     "502538d41a8c77f44284f37cee9c3aa057bb3bc1",
-    "2026-11-28T18:03:26Z"
+    "2026-11-28T18:03:26Z",
+    "sandbox"
    ]
   },
   "V2": {
@@ -197,8 +198,8 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 616.9,
-    "output_sha256": "8d6dd671859f3852",
+    "seconds": 473.7,
+    "output_sha256": "a8075cc7bd0a4c17",
     "decisive": {
      "lines": 2,
      "sha256": "92f9ec4fb3fd6411"
@@ -209,7 +210,8 @@
     "85d5668e0416eb39d8d3c16719e05b8b1b436b4f",
     "f0833a56eef8bd47fb78deb9c6d230dda444d8e1",
     "372450ade635d0122830591f05a2eae25f5195ba",
-    "2026-11-28T18:03:26Z"
+    "2026-11-28T18:03:26Z",
+    "sandbox"
    ]
   }
  }

@@ -5,7 +5,7 @@
  "commit": "733046983d4206c8e3ef533f97fe59d31f2b5f96",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_chiral_marker_weil_coupling.md",
  "title": "Native 3-adic bundle chiral markers (B_j at mod 27/81 and all 9 curved B_{j,m} at mod 243) vs the rank-2 L_15/L'_15 Weil S^2 = -P_flip spin-parity wall, exact H_3^-/H_3^+ intertwiner selection, and the Three-Lock Chirality Theorem (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-29T07:39:09Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+ "id": "Q0084",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
+ "card_path": "relays/claims/CLAIM_2026-11-26_mixed_towers_base6_halving_2adic_halves_and_hasse_obstructions.md",
+ "title": "All-k 3-adic and 2-adic Chebyshev cover-fibre transitivity, universal 3^k * 2^m base-6 halving, 2-adic frustration bit on k == 5 mod 8, and adelic Mordell-Markoff Hasse proof (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0067"
+ ],
+ "history": [
+  {
+   "at": "2026-11-29T07:39:09Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0067"
+  }
+ ]
+}

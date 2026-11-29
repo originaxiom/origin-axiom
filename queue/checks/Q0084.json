@@ -1,0 +1,109 @@
+{
+ "terms": {
+  "codes": [
+   "A01",
+   "A03",
+   "B1989",
+   "B2011",
+   "B2012",
+   "P-882"
+  ],
+  "words": [
+   "adelic",
+   "all-k",
+   "base-",
+   "chebyshev",
+   "cover-fibre",
+   "frustration"
+  ],
+  "words_left_out": [
+   "halving",
+   "hasse",
+   "mordell-markoff",
+   "proof",
+   "transitivity",
+   "universal"
+  ]
+ },
+ "producer_sweep": "topic_sweep.py \"B2011|B2012|B1989|Hasse|Wohlfahrt\" on origin/main: refiles Q0067 clarifying cover-fibre transitivity (vs ker(G_k -> G_{k-1})) and writing out S_k, O_{2^m}, G_{jet,2}, B_6, eps_a, the 15 Hasse k-values, and the 5 exceptional orbit seeds requested by V1 and V2 banking notes",
+ "topic": {
+  "regex": "A01|A03|B1989|B2011|B2012|P\\-882|adelic|all\\-k|base\\-|chebyshev|cover\\-fibre|frustration",
+  "verdict": "VERDICT topic-sweep /A01|A03|B1989|B2011|B2012|P\\-882|adelic|all\\-k|base\\-|chebyshev|cover\\-fibre|frustration/: 38 of 1761 arcs on main match (NEGATIVE 8, OPEN 8, PROVED 22); 14 register rows match (DONE 5, QUEUED 9)",
+  "matches": [
+   "B1174",
+   "B1181",
+   "B1198",
+   "B1209",
+   "B1230",
+   "B1235",
+   "B1276",
+   "B1726",
+   "B1753",
+   "B1755",
+   "B1832",
+   "B1833",
+   "B1841",
+   "B1844",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1945",
+   "B1982",
+   "B1989",
+   "B1990",
+   "B1999",
+   "B2002",
+   "B2003",
+   "B2005",
+   "B2011",
+   "B2012",
+   "B2013",
+   "B205",
+   "B686",
+   "B687",
+   "B700",
+   "B713",
+   "B724",
+   "B730",
+   "B752",
+   "B942",
+   "B944",
+   "B957",
+   "B985",
+   "B997",
+   "P-294",
+   "P-453",
+   "P-629",
+   "P-630",
+   "P-659",
+   "P-669",
+   "P-707",
+   "P-714",
+   "P-720",
+   "P-747",
+   "P-755",
+   "P-776",
+   "P-845",
+   "P-860",
+   "P-881",
+   "P-882",
+   "P-884",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE RECORD-SURFACE WAVE (R50-4; the lose-nothing register's Wave 2, record half). (1) THE PORTFOLIO LANDED IN-REPO (papers/PORTFOLIO_2026-08-27.md; was memory-only): the owner-ratified architecture (C",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "firewall": []
+}

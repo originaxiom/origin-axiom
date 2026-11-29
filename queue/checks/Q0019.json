@@ -171,7 +171,7 @@
     "status": "REPRODUCED",
     "reasons": [],
     "commit": "7a5c95aad149a422dc7138d25782eb6760a67e4e",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/usr/local/share/vcpkg\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/share\", \"/usr/lib/jvm\", \"/var/crash\", \"/var/tmp\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/tmp\", \"/opt\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\", \"/dev/mqueue\", \"/dev/shm\"]",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
      "mpmath": "1.3.0",
@@ -181,7 +181,7 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 3.6,
+    "seconds": 4.3,
     "output_sha256": "77e2d61b784fa9b2",
     "decisive": {
      "lines": 4,
@@ -193,7 +193,8 @@
     "dfca73dd12cfee848173ca2715a60c16fd2f4b29",
     "9a490ff87e823e3ee868c3e80f16c25c8fbdeee1",
     "fa5b2c2ba0a89616b78e529ff78262fef9b53420",
-    "2026-11-28T19:33:31Z"
+    "2026-11-28T19:33:31Z",
+    "sandbox"
    ]
   },
   "V2": {
@@ -223,7 +224,8 @@
     "b82d4f06d2324ba05e144b9c5193c99461a67014",
     "ce5755b4dbc07c209423157794a26402ab565c1f",
     "91c5ecacd151f55f2e1f01cf7f7df9f6b0c0c30b",
-    "2026-11-28T20:27:14Z"
+    "2026-11-28T20:27:14Z",
+    "sandbox"
    ]
   }
  }
