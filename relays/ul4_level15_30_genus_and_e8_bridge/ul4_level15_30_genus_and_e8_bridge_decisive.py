@@ -38,6 +38,7 @@ import pathlib
 import sys
 from typing import Any
 
+import mpmath as mp
 import numpy as np
 import sympy as sp
 
@@ -159,27 +160,72 @@ def prove_ul4_1_genus_split_and_p2_alignment() -> dict[str, Any]:
 
 
 def prove_ul4_2_and_3_parity_wall_and_jacobi_torsor(use_jacobi_shift: bool = True) -> dict[str, Any]:
-    g2_np = np.array([[4.0, 1.0], [1.0, 4.0]])
-    e2_np = np.array([4.0 / 15.0, -1.0 / 15.0])
-    tau_p2 = (1.0 + 1j * np.sqrt(15.0)) / 4.0
-    tau_bp2 = (-1.0 + 1j * np.sqrt(15.0)) / 4.0
+    mp.mp.dps = 50
 
-    e_p2 = lattice_series_3x5(2.0 * g2_np, e2_np, tau_p2, np.array([0.0, 0.0]))
-    o_p2 = lattice_series_3x5(2.0 * g2_np, e2_np, tau_p2, np.array([0.5, 0.0]))
-    _, _, _, c3_w = build_weil_hom(3, 1)
-    l5_w, r5_w, _, _ = build_weil_hom(5, 1)
-    sys5_w = l5_w @ r5_w
+    def build_weil_mp(n_odd: int, r_idx: int) -> tuple[mp.matrix, mp.matrix, mp.matrix]:
+        inv2 = pow(2, -1, n_odd)
+        zf = lambda k: mp.exp(2j * mp.pi * r_idx * (k % n_odd) / n_odd)
+        gm = sum(zf(a * a) for a in range(n_odd))
+        l_m = mp.zeros(n_odd, n_odd)
+        for a in range(n_odd):
+            l_m[a, a] = zf(-inv2 * a * a)
+        s_inv = mp.matrix([[zf(a * c) / gm for c in range(n_odd)] for a in range(n_odd)])
+        r_m = s_inv * l_m.H * s_inv.H
+        neg_i = s_inv * s_inv
+        c3_m = neg_i * (r_m.H * l_m)
+        return l_m, r_m, c3_m
 
-    # 1. Homogeneous SL_2(Z) x Gamma_0(2) pair (NO Heisenberg translation):
-    y1_hom = e_p2 + c3_w @ o_p2
-    y2_hom = e_p2 - (c3_w.conj().T) @ o_p2 @ sys5_w
-    det_cp_hom, j_hom, _ = cp_det_and_jarlskog(y1_hom, y2_hom)
+    def lattice_series_mp(tau_m: mp.mpc, shift0: mp.mpf, box: int = 10) -> mp.matrix:
+        e2_0 = mp.mpf(4) / 15
+        e2_1 = mp.mpf(-1) / 15
+        v15 = [mp.mpc(0)] * 15
+        for j in range(15):
+            v0_0 = shift0 + j * e2_0
+            v0_1 = j * e2_1
+            acc = mp.mpc(0)
+            for m in range(-box, box + 1):
+                for n in range(-box, box + 1):
+                    x0 = m + v0_0
+                    x1 = n + v0_1
+                    qf = mp.mpf("0.5") * (8 * x0 * x0 + 4 * x0 * x1 + 8 * x1 * x1)
+                    acc += mp.exp(2j * mp.pi * tau_m * qf)
+            v15[j] = acc
+        m35 = mp.zeros(3, 5)
+        for a in range(3):
+            for b in range(5):
+                m35[a, b] = v15[(10 * a + 6 * b) % 15]
+        return m35
 
-    # Check explicit commutation of H1_hom, H2_hom with P_flip^{(3)}:
-    p3_flip = np.array([[1.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, 1.0, 0.0]], dtype=np.complex128)
-    h1_hom = y1_hom @ y1_hom.conj().T
-    h2_hom = y2_hom @ y2_hom.conj().T
-    pflip_comm_hom = float(np.linalg.norm(p3_flip @ h1_hom - h1_hom @ p3_flip) + np.linalg.norm(p3_flip @ h2_hom - h2_hom @ p3_flip))
+    def cp_det_and_jarlskog_mp(y1_m: mp.matrix, y2_m: mp.matrix) -> tuple[float, float]:
+        h1_m = y1_m * y1_m.H
+        h2_m = y2_m * y2_m.H
+        x_cp_m = -1j * (h1_m * h2_m - h2_m * h1_m)
+        det_m = float(mp.re(mp.det(x_cp_m)))
+        e1_m, u1_m = mp.eighe(h1_m)
+        e2_m, u2_m = mp.eighe(h2_m)
+        if min(e1_m[1] - e1_m[0], e1_m[2] - e1_m[1]) < mp.mpf("1e-20") or min(e2_m[1] - e2_m[0], e2_m[2] - e2_m[1]) < mp.mpf("1e-20"):
+            return det_m, 0.0
+        vm = u1_m.H * u2_m
+        jm = float(mp.im(vm[0, 0] * vm[1, 1] * mp.conj(vm[0, 1]) * mp.conj(vm[1, 0])))
+        return det_m, jm
+
+    tau_p2_mp = (mp.mpf(1) + 1j * mp.sqrt(15)) / 4
+    tau_bp2_mp = (mp.mpf(-1) + 1j * mp.sqrt(15)) / 4
+    e_p2_mp = lattice_series_mp(tau_p2_mp, mp.mpf(0))
+    o_p2_mp = lattice_series_mp(tau_p2_mp, mp.mpf("0.5"))
+    _, _, c3_mp = build_weil_mp(3, 1)
+    l5_mp, r5_mp, _ = build_weil_mp(5, 1)
+    sys5_mp = l5_mp * r5_mp
+
+    # 1. Homogeneous SL_2(Z) x Gamma_0(2) pair in 50-digit mpmath (NO Heisenberg translation):
+    y1_hom_mp = e_p2_mp + c3_mp * o_p2_mp
+    y2_hom_mp = e_p2_mp - c3_mp.H * o_p2_mp * sys5_mp
+    det_cp_hom, j_hom = cp_det_and_jarlskog_mp(y1_hom_mp, y2_hom_mp)
+
+    p3_flip_mp = mp.matrix([[1, 0, 0], [0, 0, 1], [0, 1, 0]])
+    h1_hom_mp = y1_hom_mp * y1_hom_mp.H
+    h2_hom_mp = y2_hom_mp * y2_hom_mp.H
+    pflip_comm_hom = float(mp.norm(p3_flip_mp * h1_hom_mp - h1_hom_mp * p3_flip_mp) + mp.norm(p3_flip_mp * h2_hom_mp - h2_hom_mp * p3_flip_mp))
 
     if not use_jacobi_shift:
         return {
@@ -189,28 +235,41 @@ def prove_ul4_2_and_3_parity_wall_and_jacobi_torsor(use_jacobi_shift: bool = Tru
             "hom_pflip_comm": pflip_comm_hom,
         }
 
-    # 2. Jacobi-Heisenberg SL_2(Z) |x Heis(Z/15Z) pair:
+    # 2. Jacobi-Heisenberg SL_2(Z) |x Heis(Z/15Z) pair in 50-digit mpmath:
+    x3_mp = mp.matrix([[0, 0, 1], [1, 0, 0], [0, 1, 0]])
+    z3_mp = mp.diag([1, mp.exp(2j * mp.pi / 3), mp.exp(4j * mp.pi / 3)])
+    x5_mp = mp.zeros(5, 5)
+    for idx5 in range(5):
+        x5_mp[(idx5 + 1) % 5, idx5] = 1
+
+    y1_jac_mp = e_p2_mp + x3_mp * o_p2_mp
+    y2_jac_mp = e_p2_mp + (z3_mp * x3_mp.T) * o_p2_mp * x5_mp
+    det_cp_pos, j_pos = cp_det_and_jarlskog_mp(y1_jac_mp, y2_jac_mp)
+
+    # Spatial reflection -I_2 on Heis: (X3, Z3, X5) -> (X3^-1, Z3^-1, X5^-1) at fixed p_2:
+    z3_inv_mp = mp.diag([1, mp.exp(-2j * mp.pi / 3), mp.exp(-4j * mp.pi / 3)])
+    y1_refl_mp = e_p2_mp + x3_mp.T * o_p2_mp
+    y2_refl_mp = e_p2_mp + (z3_inv_mp * x3_mp) * o_p2_mp * x5_mp.T
+    det_cp_refl, j_refl = cp_det_and_jarlskog_mp(y1_refl_mp, y2_refl_mp)
+
+    # Full Galois conjugation (tau(p_2) -> tau(bar(p_2)) = -conj(tau(p_2)), zeta_3 -> conj(zeta_3)):
+    e_bp2_mp = lattice_series_mp(tau_bp2_mp, mp.mpf(0))
+    o_bp2_mp = lattice_series_mp(tau_bp2_mp, mp.mpf("0.5"))
+    y1_gal_mp = e_bp2_mp + x3_mp * o_bp2_mp
+    y2_gal_mp = e_bp2_mp + (z3_inv_mp * x3_mp.T) * o_bp2_mp * x5_mp
+    det_cp_gal, j_gal = cp_det_and_jarlskog_mp(y1_gal_mp, y2_gal_mp)
+
+    # 3. Guardrail-3 Mandatory Pre-Assembly Haar U(3)_L x U(5)_{R,1} x U(5)_{R,2} Scrambling (10 trials):
+    g2_np = np.array([[4.0, 1.0], [1.0, 4.0]])
+    e2_np = np.array([4.0 / 15.0, -1.0 / 15.0])
+    tau_p2 = (1.0 + 1j * np.sqrt(15.0)) / 4.0
+    e_p2 = lattice_series_3x5(2.0 * g2_np, e2_np, tau_p2, np.array([0.0, 0.0]))
+    o_p2 = lattice_series_3x5(2.0 * g2_np, e2_np, tau_p2, np.array([0.5, 0.0]))
     x3 = np.array([[0.0, 0.0, 1.0], [1.0, 0.0, 0.0], [0.0, 1.0, 0.0]], dtype=np.complex128)
     z3 = np.diag([1.0, np.exp(2j * np.pi / 3.0), np.exp(4j * np.pi / 3.0)])
     x5 = np.roll(np.eye(5, dtype=np.complex128), 1, axis=0)
+    _, _, v_pos = cp_det_and_jarlskog(e_p2 + x3 @ o_p2, e_p2 + (z3 @ x3.T) @ o_p2 @ x5)
 
-    y1_jac = e_p2 + x3 @ o_p2
-    y2_jac = e_p2 + (z3 @ x3.T) @ o_p2 @ x5
-    det_cp_pos, j_pos, v_pos = cp_det_and_jarlskog(y1_jac, y2_jac)
-
-    # Spatial reflection -I_2 on Heis: (X3, Z3, X5) -> (X3^-1, Z3^-1, X5^-1) at fixed p_2:
-    y1_refl = e_p2 + (x3.T) @ o_p2
-    y2_refl = e_p2 + (z3.conj() @ x3) @ o_p2 @ (x5.T)
-    det_cp_refl, j_refl, _ = cp_det_and_jarlskog(y1_refl, y2_refl)
-
-    # Full Galois conjugation (tau(p_2) -> tau(bar(p_2)) = -conj(tau(p_2)), zeta_3 -> conj(zeta_3)):
-    e_bp2 = lattice_series_3x5(2.0 * g2_np, e2_np, tau_bp2, np.array([0.0, 0.0]))
-    o_bp2 = lattice_series_3x5(2.0 * g2_np, e2_np, tau_bp2, np.array([0.5, 0.0]))
-    y1_gal = e_bp2 + x3 @ o_bp2
-    y2_gal = e_bp2 + (z3.conj() @ x3.T) @ o_bp2 @ x5
-    det_cp_gal, j_gal, _ = cp_det_and_jarlskog(y1_gal, y2_gal)
-
-    # 3. Guardrail-3 Mandatory Pre-Assembly Haar U(3)_L x U(5)_{R,1} x U(5)_{R,2} Scrambling (10 trials):
     rng = np.random.default_rng(20261128)
 
     def haar_u(dim: int) -> np.ndarray:
@@ -223,7 +282,6 @@ def prove_ul4_2_and_3_parity_wall_and_jacobi_torsor(use_jacobi_shift: bool = Tru
         u_l = haar_u(3)
         u_r1 = haar_u(5)
         u_r2 = haar_u(5)
-        # Scramble all primitive building blocks BEFORE assembling Y_1, Y_2:
         e_s1 = u_l @ e_p2 @ u_r1.conj().T
         o_s1 = u_l @ o_p2 @ u_r1.conj().T
         e_s2 = u_l @ e_p2 @ u_r2.conj().T
