@@ -420,8 +420,7 @@ def _build_ambient_weil5_5s(r_val):
         C = _z4_mul(A, B)
         return tuple(int(C[k][0, 0]) for k in range(4))
 
-    L_5s = tup_from_entries([[(5 * x for x in zk[(3 * r_val * r * r) % 5]) if r == c else (0, 0, 0, 0) for c in range(5)] for r in range(5)])
-    # Convert generator comprehension cleanly:
+    # Construct diagonal and Fourier matrices as 4-tuples of 5x5 fmpz_mat:
     L_grid = [[tuple(5 * x for x in zk[(3 * r_val * r * r) % 5]) if r == c else (0, 0, 0, 0) for c in range(5)] for r in range(5)]
     Li_grid = [[tuple(5 * x for x in zk[(-3 * r_val * r * r) % 5]) if r == c else (0, 0, 0, 0) for c in range(5)] for r in range(5)]
     Sinv_grid = [[mul_scalar_z4(g_vec, zk[(r_val * r * c) % 5]) for c in range(5)] for r in range(5)]
