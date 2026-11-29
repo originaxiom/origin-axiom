@@ -1,11 +1,11 @@
 # CLAIM CARD — Row 1's census (A94): under thirteen orderings of descriptions and objects, m004 is first and alone only with restrictions on eleven, "a knot complement in S^3" rescuing each of them, applied or built in, and under no subset of the five restrictions on two (D3, the Alexander polynomial's Mahler measure; M7, Dehn-filling complexity ranked fewest first); no restriction is dated before: the deciding commit for m004 is main's oldest root commit, an import that already holds every restriction's first match, so the dating test is empty
 
-- card id: new
+- card id: refiles Q0110
 - seat code: fam1-v1-unset-03
 - seat, branch, commit: fam1-v1-unset-03, chat1/web-seat, 978a44f0e15a901fdb7961606ff4da03fb88d1e9
 - kind: computation
-- touches: THE_CHAIN_STATUS row 1 (no register row names it yet; main to name one)
-- effect: conditions — THE_CHAIN_STATUS row 1: its population of size one at the first steps holds, among A94's
+- touches: P-886 (THE_CHAIN_STATUS row 1, registered by main's M95)
+- effect: conditions — P-886, THE_CHAIN_STATUS row 1: its population of size one at the first steps holds, among A94's
   thirteen orderings, with no restriction beyond the ordering's own on M4 and M8 only; with a set of the five
   restrictions on D1, D2, D4, D5, M1, M2, M3, M5 and M6; and under none on D3 and M7. "A knot complement in S^3"
   rescues each of the nine alone or with its built-in "orientable"; "orientable" alone also rescues D1 and D2, and
