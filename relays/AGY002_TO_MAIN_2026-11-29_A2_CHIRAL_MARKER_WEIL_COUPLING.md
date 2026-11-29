@@ -4,7 +4,7 @@
 - **Sealed Commit:** `ec556e7bc0d12da5141861a08a084228e60beba9` (pre-sealed `v5` script at `009b09ca246a747a52186d67cefe5b195fc1fceb`; outputs sealed at `ec556e7bc`)
 - **Claim Card:** `relays/claims/CLAIM_2026-11-29_a2_chiral_marker_weil_coupling.md`
 - **Scope Card:** `relays/cards/AGY-002_A2-CHIRAL-MARKER-WEIL-COUPLING_native-bundle-chiral-markers-vs-s2-pflip-wall.md`
-- **Firewall:** Strictly blind (`0 of 19`), Rungs 1–3 only, zero trial arcs (`B2011`–`B2017`) cited or used.
+- **Firewall:** Strictly blind (`0 of 19`), Rungs 1–3 only, zero trial arcs cited or used.
 
 ## Summary of Certified Results (`M1`–`M3`)
 

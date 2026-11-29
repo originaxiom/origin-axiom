@@ -4,7 +4,7 @@
 - **Sealed Commit:** `d7cef3e0803fbb57875838500976407ba631fd77` (pre-sealed `v3` script at `009f9ab0b3171b6dca5a3c3509cb12ed03d78568`; outputs sealed at `d7cef3e08`)
 - **Claim Card:** `relays/claims/CLAIM_2026-11-29_a2_native_spectral_chord_action.md`
 - **Scope Card:** `relays/cards/AGY-002_A2-NATIVE-SPECTRAL-CHORD-ACTION_ray-singer-torsion-and-m004-twisted-torsion-on-12-chords.md`
-- **Firewall:** Strictly blind (`0 of 19`), Rungs 1–3 only, zero trial arcs (`B2011`–`B2017`) cited or used.
+- **Firewall:** Strictly blind (`0 of 19`), Rungs 1–3 only, zero trial arcs cited or used.
 
 ## Summary of Certified Results (`N1`–`N3`)
 
