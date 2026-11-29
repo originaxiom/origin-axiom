@@ -3,8 +3,9 @@
 1. E1 (B1953, B2004, B2006, B2011): Universal non-commutative group-ring proof in Z[<C, sigma>] of
    W_6 = 9 Pi_0 sigma Pi_0 - sum_{r=0}^2 C^r sigma C^(-r) and Pi_0 W_+^(C) Pi_0 = 3 Pi_0 sigma Pi_0 = Pi_0 W_-^(C) Pi_0,
    plus exact {p = 2, 3, 5} prime-role trichotomy (order-30 held): p=2 spin-cage freeze O_2, O_4, O_8, O_16 = [4, 4, 16, 64]
-   (Fix(C) = 1, S_3 order 6), p=5 simple A_5 orbit O_5 = 40 ([14, 13, 13], 10 of 13 un-halved charged roots), and cyclotomic
-   Weil(5, 1) = 3_[1,1,1] (+) 2_[0,1,1] under central S_5^2 = P_inv giving tensor sector dims [72, 72, 72] and [46, 49, 49].
+   (Fix(C) = 1, S_3 order 6), p=5 simple A_5 orbit O_5 = 40 ([14, 13, 13], all 13 of 13 charged roots un-halved with
+   gcd(p_0, p_1) = 1, refining the pre-run 10-of-13 hand estimate), and cyclotomic Weil(5, 1) = 3_[1,1,1] (+) 2_[0,1,1]
+   under central S_5^2 = P_inv giving tensor sector dims [72, 72, 72] and [46, 49, 49].
 2. E2 (B2001, B2008, B2010, B2014): Operator-derived exact rational characteristic polynomials of directed walk-holonomy
    grammians H_1 = Y_1 Y_1^dag, H_2 = Y_2 Y_2^dag (Y_1 = W_+^(C) + K_cusp^(C), Y_2 = W_-^(C) + K_cusp^(C)) and Hermitian
    skew-commutator K_skew = (2 omega + 1)[H_1, H_2] on active 72-dim curved block B_{0, 1}^act ([26, 23, 23]): full ranks
@@ -16,8 +17,8 @@
    [0, -308367, 839808] at m=2), invariant to < 10^(-60) under independent (U_L, U_{R,1}, U_{R,2}) in U(d_q)^3 scramblings
    (Householder + 5 seeded Haar draws).
 4. E4 (Bridge 1 + Bridge 2 Hierarchy Ceiling Theorem): Sturm-interval-certified 10^6 condition-number enclosures kappa(Y_a|_q)
-   across q in {0, 1, 2} (max [11299499, 11299500]/10^6 < 12; charged < 6) and kappa(J_Theta(omega)) in [2423249, 2423250]/10^6
-   versus analytic modular-nome inverse powers |q_mod(omega)|^(-n) = exp(n pi sqrt(3)) ([230, 231], [53252, 53253], [12288766, 12288767]).
+   across q in {0, 1, 2} (max [11299499, 11299500]/10^6 < 12; charged < 6) and kappa(J_Theta(omega)) in [2423250, 2423251]/10^6
+   versus analytic modular-nome inverse powers |q_mod(omega)|^(-n) = exp(n pi sqrt(3)) ([230, 231], [53252, 53253], [12288743, 12288744]).
 
 Standalone read-only execution: python3 -I <path> [--control | optional_output_json]
 """
@@ -885,7 +886,7 @@ def run_all(control_mode=False):
             and e1["p2_cusp_orbit_sizes_2_4_8_16"] == [4, 4, 16, 64]
             and e1["p2_cusp_fixC_counts"] == [1, 1, 1, 1]
             and e1["p2_mod4_S3_order"] == 6
-            and e1["p5_O5_unhalved_charged_degree"] == 10
+            and e1["p5_O5_unhalved_charged_degree"] == 13
             and e1["weil5_central_split_ok"]
             and e1["adelic_tensor_B01act_x_3_and_2_dims"] == [[72, 72, 72], [46, 49, 49]]
         ),
