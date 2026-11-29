@@ -1,0 +1,7 @@
+DECISIVE: in Q[<C, sigma>]: W_6 = 9 Pi_0 sigma Pi_0 - sum_r C^r sigma C^-r: True; Pi_0 W_+ Pi_0 = 3 Pi_0 sigma Pi_0 = Pi_0 W_- Pi_0: True
+DECISIVE: (|O_N|, |Fix C|, |<L, R>|) for N = 2, 4, 8, 16: {2: (4, 1, 12), 4: (4, 1, 12), 8: (16, 1, 18432), 16: (64, 1, 9437184)}
+DECISIVE: O_5: 40 points, sector dims [14, 13, 13]; charged roots shared with the halved neutral sector: 0 of 13
+DECISIVE: Weil(5, 1): S_5^2 = P_inv True, tr S_5^2 = 1.000000, C_5^3 = I True; C_5-charge multiplicities on the +1 and -1 blocks of S_5^2: [1, 1, 1], [0, 1, 1]; [26, 23, 23] tensored: [72, 72, 72] and [46, 49, 49]
+DECISIVE: kappa(J_Theta(omega)) = 2.423250096; exp(n pi sqrt 3) for n = 1, 2, 3: ['230.764588319', '53252.2952221', '12288743.984']
+NOT COMPUTED: the nine 72-dimensional Clifford-Mackey summands over Q_216 as indexed (m, c_2), and on them the ranks of H_1, H_2, the skew-commutator K_skew, its polynomials Q_K, R_K1, R_K2, the cubic traces -3^12, the j-multiplet cancellation and the condition numbers of Y_a: the card describes the summands but not a construction I could rebuild with confidence within this card
+RESULT: ring holds, two holds, O5 holds, weil5 holds, ceil holds; the card is not decidable by me in full
