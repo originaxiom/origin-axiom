@@ -328,3 +328,8 @@
 {"at": "2026-11-29T10:02:42Z", "branch": null, "card": "Q0083", "text": "Q0083 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T10:02:42Z; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T10:30:02Z", "branch": null, "card": "Q0078", "text": "Q0078 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-11-29T10:30:02Z", "branch": null, "card": "Q0081", "text": "Q0081 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T10:30:02Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T10:34:02Z", "branch": null, "card": "Q0012", "text": "Q0012 RETURNED (settled by main in queue/SETTLEMENTS.json at 6a3782f2d)"}
+{"at": "2026-11-29T10:34:02Z", "branch": null, "card": "Q0025", "text": "Q0025 RETURNED (settled by main in queue/SETTLEMENTS.json at 6a3782f2d)"}
+{"at": "2026-11-29T10:34:02Z", "branch": null, "card": "Q0046", "text": "Q0046 RETURNED (settled by main in queue/SETTLEMENTS.json at 6a3782f2d)"}
+{"at": "2026-11-29T10:34:02Z", "branch": null, "card": "Q0059", "text": "Q0059 VERIFIED (settled by main in queue/SETTLEMENTS.json at 6a3782f2d)"}
+{"at": "2026-11-29T10:34:02Z", "branch": null, "card": "Q0069", "text": "Q0069 RETURNED (settled by main in queue/SETTLEMENTS.json at 6a3782f2d)"}

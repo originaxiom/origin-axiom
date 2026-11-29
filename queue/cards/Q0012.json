@@ -5,7 +5,7 @@
  "commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
  "card_path": "relays/claims/CLAIM_2026-11-28_p630_deviation_spectrum_in_the_queue_form.md",
  "title": "P-630 at V = 0: every metallic trace map T_m (m = 1 to 8) has the spectrum y = 0, −2, +2 at its cone point, and with one unit for every line B1788's exponents over B1785's 41 lines do not lie in the cone points' spectrum; the golden chain's",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-29T10:34:02Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. The card's pass criteria were chosen after its sealed output, whose own cells missed their expectations, so they cannot fail (K7); and the exponents its effect compares (B1788's on B1785's 41 lines) are not stated on the card (K4). Both banking seats recompute the trace maps' cone exponents -2, 0, 2; refile with the exponents on the card or pinned on main, criteria fixed before a fresh run, and part A on its own card."
   }
  ]
 }

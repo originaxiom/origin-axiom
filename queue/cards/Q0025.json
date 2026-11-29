@@ -5,7 +5,7 @@
  "commit": "aa90abcc1aa5dc06979c861108f0e65f3520471b",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_weil_chiral_lattice_bridge.md",
  "title": "All-odd-N quadratic-reciprocity Weil chiral index and parity-split theorem, explicit Leg(5) Weil-triplet intertwiner and O_27 x Weil_N chiral freezing, analytic lattice Weil-theta interior stabilization at L_15, and discriminant-15 genus ra",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-29T10:34:02Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. Both seats recompute the chiral-index law (tr C_3 = Jacobi(-3/N), or i sqrt(3) (r/3) when 3 | N; d_1 - d_2 = 0 or +2 (r/3)) on all 510 pairs to N = 49, but the card bundles further computations no banking card can decide (the Leg(5) intertwiner, the Weil-triplet ratios, the chiral freezing, the theta-form maxima, the genus duality), and its kind 'theorem' with 'for every odd N >= 3' rests on a check to N = 49 with reciprocity cited (K9). Refile one card per statement; the Weil laws, stated as checked to N = 49 or with the proof on the card, would bank on their own."
   }
  ]
 }

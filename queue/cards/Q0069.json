@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-28_ul2_coupled_weave_weil_dirac_systole_identity_sister_index_and_uv_freeze.md",
  "title": "Universal Z[SL(2,Z)] Dirac-systole commutation law W_+ W_- = 3I + S_6, three-sister coupled Weave x Weil chiral index (+6 vs 0), +-6 zero-mode confinement, and coupled mod-81 UV freeze (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-29T10:34:02Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. Three of the card's decisive statements rest on objects it does not define closely enough to rebuild (the +-6 zero-mode confinement, the coupled mod-81 UV freeze 5.67209 < 5.91904, whose compared operator the card does not name, and the G_27 coset null controls), and its matrix g_C = [[1, 1], [-1, 0]] is +R^-1 L, not -R^-1 L as written. What it defines both seats recompute (W_- = W_+^*, [W_+, W_-] = 0, W_+ W_- = 3I + S_6; the chiral excess |Fix(C)| (d_1 - d_2)). Refile with those operators defined and the sign corrected."
   }
  ]
 }

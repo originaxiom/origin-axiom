@@ -5,7 +5,7 @@
  "commit": "957ed2cb78dd8481a75610ffaeeb770200cddf45",
  "card_path": "relays/claims/CLAIM_2026-11-28_wlv1_the_levels_the_content_ties.md",
  "title": "W-LV1: on frame C's charges, under B1976's unit rule as this seat restates it (a sector against itself counts only swapped), for N = 2 to 420 the sectors tie over a whole level only at N = 2, 3, 4, 5, 6, 7, 9 and 15; the multiplets' charge ",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-29T10:34:02Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. The card's arithmetic holds exactly under both seats' code (the tie levels 2 to 7, 9, 15 for N to 420; P1 = 210, P2 = 30, P3 = 10), but one failure condition, frame C's spectra agreeing on the four ties to 1e-12, cannot be recomputed from the card (K4), and its bar does not separate ties from near misses seen at 4e-14 (K8). Refile the arithmetic on its own card, which would bank; keep the spectra check only with frame C pinned and a bar that separates."
   }
  ]
 }

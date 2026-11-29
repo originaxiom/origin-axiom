@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-24_i37_m2_gamma2_schur_shared_higgs.md",
  "title": "Kawamura +P_5 = +1 filters B1253's 40 Spin(10) trilinears to the 16 SM Yukawas (priced at 1 bit), synced with B1974's X_0(2) valence proof and E_8 SU(5)_perp branching",
- "status": "SPLIT",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-29T10:34:02Z",
+   "status": "VERIFIED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: VERIFIED: the returning verdict does not hold. It said the 40 couplings the card filters are not given and the perpendicular multiplicity was not separated; the 40 are B1253's 40 10.16.16 terms (a premise on main: 16 SM Yukawa terms and 24 proton-decay operators), rebuilt from the card's own definitions as the 40 weight monomials H_w psi_a psi_b, w + a + b = 0, four per vector weight. Main recomputed every decisive statement with its own code: +P_5 = diag(-1,-1,-1,+1,+1) keeps 16 monomials, none with a colour-triplet weight, and drops 24; E_8's 240 roots graded by the mark-5 node's coefficient mod 5 give 48, 50, 50, 50, 50, two grades being 5 x 10 and 5bar x 10 under the first SU(5), so the perpendicular dimension is 10 for both; the accepting seat found the same. The card's adoption of B1974 is an import of an arc on main, not a claim."
   }
  ]
 }
