@@ -687,9 +687,10 @@ def main() -> int:
                  and pl4_err < 10 ** (-8) and pl5_err < 10 ** (-10) and pl6_err < 10 ** (-12))
     ok = (none_constant and menus_ok and ranks_ok and plants_ok)
 
+    print(f"INFO: raw_plants pl1_D={pl1_err:.3e} pl2_bump={pl2_shift:.3e} pl3_higgs={pl3_null_err:.3e} pl4_mir={pl4_err:.3e} pl5_T={pl5_err:.3e} pl6_q4={pl6_err:.3e}")
     print(f"DECISIVE: Q0036_MENUS c={menu_counts['c']} off10={menu_counts['off10']} lines99={menu_counts['lines99']} ends7={menu_counts['ends7']} higgs3={menu_counts['higgs3']} none_const={none_constant}")
     print(f"DECISIVE: Q0036_RANKS tau={sorted(set(ranks_tau))} higgs={sorted(set(ranks_higgs))} noc={sorted(set(ranks_noc))} joint={sorted(set(ranks_joint))}")
-    print(f"DECISIVE: Q0036_PLANTS pl1_D={pl1_err:.3e} pl2_bump={pl2_shift:.3e} pl3_higgs={pl3_null_err:.3e} pl4_mir={pl4_err:.3e} pl5_T={pl5_err:.3e} pl6_q4={pl6_err:.3e}")
+    print(f"DECISIVE: Q0036_PLANTS pl1_D_lt_1e9={pl1_err < 10**(-9)} pl2_bump_gt_1e4={pl2_shift > 10**(-4)} pl3_higgs_lt_1e9={pl3_null_err < 10**(-9)} pl4_mir_lt_1e8={pl4_err < 10**(-8)} pl5_T_lt_1e10={pl5_err < 10**(-10)} pl6_q4_lt_1e12={pl6_err < 10**(-12)}")
     print(f"DECISIVE: Q0036_SUMMARY all_ok={ok} ast_floats={ast_floats}")
     return 0 if ok else 1
 

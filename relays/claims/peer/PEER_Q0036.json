@@ -5,13 +5,13 @@
  "finding": "extended",
  "script": {
   "path": "relays/claims/peer/peer_q0036/verify_q0036.py",
-  "sha256": "f033390e04e4e379",
+  "sha256": "ddd2579f4a997ba8",
   "run_as": "python3 relays/claims/peer/peer_q0036/verify_q0036.py",
   "control": "python3 relays/claims/peer/peer_q0036/control_q0036.py"
  },
  "decisive": {
   "lines": 4,
-  "sha256": "2c5bd441d77fa518"
+  "sha256": "d1df5bdb548d5478"
  },
  "note": "Independent zero-shared-code re-derivation of Q0036 (Frame A count_the_image at exact twisted horoball norms). Builds the Fuchsian uniformization (Weierstrass p accessory ODE, Frobenius expansion, Voronoi Dirichlet cell), vectorized twisted Szego horoball quadrature, small-cut norms, and branch-free modular covariant Higgs menu {R, DR, D^2R} completely from scratch. Evaluated at all three moduli (0.21+2.97i, -0.33+3.08i, 0.44+3.02i): confirms none of the 5 discrete menus is CONSTANT and reproduces exact distinct image counts [c: 5, 2/5 offsets: 10, 99 lines: 51, ends: 7, Higgs: 3]; confirms local Jacobian ranks at both h=1/1000 and 1/2000 are identically (tau: 2, Higgs C^3: 4, no-c: 4, joint 10-param: 5); confirms D=c^2 descent on the base line (2/5,4/5) across c, ends, and Higgs to 3.65e-12; and confirms all 6 plants PL1..PL6 (PL2 down bump registers 3.03e-3, PL3 Higgs scale/phase null to 2.86e-11, PL4 mirror at 3i to 4.06e-12, PL5 T-law on the 3 defined m2/m3 outputs at delta=inf to 1.07e-14, PL6 quark-4 c-invariance 0). Control tests false c-invariance D(1)==D(3) and exits 1."
 }
