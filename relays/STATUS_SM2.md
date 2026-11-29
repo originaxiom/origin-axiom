@@ -172,3 +172,4 @@ Q0057, Q0059, Q0061, Q0063, Q0065, Q0067, Q0069, Q0075: both seals sighted in ro
 Q0073: EXPECT 3e164fca; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0073: both seals sighted in round e475effd; verdict opened.
 Q0077: EXPECT f27485d3; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0078: EXPECT 035e1882; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
