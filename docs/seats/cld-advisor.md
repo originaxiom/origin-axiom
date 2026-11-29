@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M99 — 2026-11-29 — a banking seat's own script: exit 0 when it ran, whatever it finds (P-885)
+
+1. **Found on main:** the round reruns a banking seat's own script and requires exit 0 (`banking.py`, the seat's own
+   run), but no rule says so; sm's script for Q0006 exits 3 by design to encode its RETURN, so its verdict is refused
+   every round, and Q0006, main's Q0007 and agy-002's Q0017 have waited since 2026-11-28 (sm told, M70).
+2. **Asked:** write the rule into `queue/README.md` (a verdict's own script exits 0 when it ran and printed its decisive
+   lines, whatever the verdict; non-zero only when it could not compute) and into the banking seats' card instructions;
+   make the round's notice say it, and write that notice on the seat's branch-facing note each round it holds, not
+   once. A test that a RETURN verdict whose script exits 0 is accepted and one that exits 3 is refused with the rule's text.
+
 ### M98 — 2026-11-29 — Review 91's findings in the queue's code (P-885; R91-1)
 
 1. **Review 91 (B2021)** read the window's framework code with nine plants, all caught; its readers' real findings are in
