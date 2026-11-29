@@ -1,0 +1,61 @@
+{
+  "all_controls_pass": true,
+  "bridge": "Bridge 2",
+  "card": "AGY-C81",
+  "control_mode": false,
+  "controls": {
+    "c1_psl2_sl2_spin_bijection_and_global_Z3_mixed_orbit": true,
+    "c2_chowla_selberg_432_spin_cube_and_b1992_scale_separation": true,
+    "c3_p631_y1_obstruction_vs_E2hat_omega_zero_and_spin_sum": true,
+    "c4_theta_wronskian_u180_cube16_and_bi_unitary_scrambling": true
+  },
+  "e1_spin_bijection_and_global_mixed_orbit": {
+    "box_3000_counts_pos_mix_total": [
+      70,
+      210,
+      280
+    ],
+    "box_3000_two_orbit_partition_verified": true,
+    "even_spin_S3_order": 6,
+    "nielsen_vieta_symbolic_ok": true,
+    "spin_theta_equivariant_bijection_ok": true,
+    "symbolic_Z3_mixed_orbit_proof_ok": true
+  },
+  "e2_e3_chowla_selberg_432_and_spin_cancellation": {
+    "c_symmetry_E2_hat_omega_zero_verified": true,
+    "chowla_selberg_eta_gamma13_verified": true,
+    "exact_spin_eta_cube_integer": 432,
+    "fermionic_spin_sum_p60_u180_zero": true,
+    "modular_nome_exp_minus_pi_sqrt3_bracket_1e6": [
+      4333,
+      4334
+    ],
+    "p631_bosonic_y1_obstruction_verified": true,
+    "scale_brackets_verified": true,
+    "symbolic_j0_and_jacobi_p60_ok": true,
+    "systole_exp_minus_lsys_bracket_1e6": [
+      145898,
+      145899
+    ],
+    "systole_to_nome_integer_bracket": [
+      33,
+      34
+    ]
+  },
+  "e4_theta_wronskian_and_scrambling": {
+    "bi_unitary_scrambling_UL_J_URdag_verified": true,
+    "sigma2_over_sigma1_bracket_1e6": [
+      481251,
+      481252
+    ],
+    "sigma3_over_sigma1_bracket_1e6": [
+      412668,
+      412669
+    ],
+    "static_jet_hierarchy_between_2_fifths_and_1_half": true,
+    "wronskian_eta9_cube_16_verified": true,
+    "wronskian_eta9_cube_integer": 16,
+    "wronskian_q_series_equal_to_u180": true
+  },
+  "scoreboard": "0 of 19"
+}
