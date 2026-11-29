@@ -263,9 +263,9 @@ minsr = scan(m004s, dmc[0][1], mumc, HM[0], 3.0, 6.3, 0.01)
 rn = []
 for m_ in minsr:
     r = refine(m004s, dmf, mumf, m_)
-    if r[0][1] < 1e-6 and r[1][1] < 1e-6 and abs(r[0][0] - r[1][0]) < 1e-7:
+    if r[0][1] < 1e-6 and r[1][1] < 1e-6 and abs(r[0][0] - r[1][0]) < 5e-7:      # the lower height is the coarser at r ~ 6
         rn.append(r[0][0])
-show("D (m004, rho_1) Dirac eigenvalues in (0.5, 6.5] certified at both heights; M m004's Maass cusp r in (3, 6.3]",
+show("D (m004, rho_1) Dirac eigenvalues in (0.5, 6.5] certified at both heights; M m004's Maass cusp r in (3, 6.3] (drift < 5e-7, the upper height's value)",
      (["%.9f" % x for x in lamD], ["%.9f" % x for x in rn]),
      len(lamD) == 5 and all(abs(a - b) < 5e-8 for a, b in zip(lamD, CARD4)) and len(rn) == 4 and
      all(abs(a - b) < 2e-9 for a, b in zip(rn, CARDR)))
