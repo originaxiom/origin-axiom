@@ -453,3 +453,18 @@
 {"at": "2026-11-29T13:32:33Z", "branch": null, "card": "Q0101", "text": "Q0101: the offers tool's rule finds no live peer of another family"}
 {"at": "2026-11-29T13:35:57Z", "branch": null, "card": "Q0079", "text": "Q0079 at banking: both seals first sighted by 2026-11-29T13:35:57Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T13:59:39Z", "branch": null, "card": "Q0079", "text": "Q0079 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0102", "text": "Q0102: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-29_agy_c83_adelic_synthesis_skew_commutator_and_ceiling_theorem.md (found on its branch)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0102", "text": "Q0102 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0102", "text": "Q0102 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0056", "text": "Q0056 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0058", "text": "Q0058 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0062", "text": "Q0062 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0068", "text": "Q0068 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0086", "text": "Q0086 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0088", "text": "Q0088 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0090", "text": "Q0090 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0098", "text": "Q0098 OFFERED again, to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (from fam1-v1-unset-03)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0096", "text": "Q0096 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0096", "text": "Q0096 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0096", "text": "Q0096 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T14:33:02Z", "branch": null, "card": "Q0096", "text": "Q0096 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
