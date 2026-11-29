@@ -70,13 +70,19 @@ def _r8_scale(A, c):
 
 
 def _z4_mul(X, Y):
-    q0 = X[0] * Y[0]
-    q1 = X[0] * Y[1] + X[1] * Y[0]
-    q2 = X[0] * Y[2] + X[1] * Y[1] + X[2] * Y[0]
-    q3 = X[0] * Y[3] + X[1] * Y[2] + X[2] * Y[1] + X[3] * Y[0]
-    q4 = X[1] * Y[3] + X[2] * Y[2] + X[3] * Y[1]
-    q5 = X[2] * Y[3] + X[3] * Y[2]
-    q6 = X[3] * Y[3]
+    n = X[0].nrows()
+    m = Y[0].ncols()
+    nz_x = [not X[i].is_zero() for i in range(4)]
+    nz_y = [not Y[j].is_zero() for j in range(4)]
+    prods = [flint.fmpz_mat(n, m) for _ in range(7)]
+    for i in range(4):
+        if not nz_x[i]:
+            continue
+        xi = X[i]
+        for j in range(4):
+            if nz_y[j]:
+                prods[i + j] = prods[i + j] + xi * Y[j]
+    q0, q1, q2, q3, q4, q5, q6 = prods
     return (q0 + q5 - q4, q1 + q6 - q4, q2 - q4, q3 - q4)
 
 
@@ -561,7 +567,7 @@ def _build_ambient_360_bundle(base_trans, m_val, c2_val, r_val):
 
 
 def _ambient_pows(bnd, proj_key, op_key, max_pow):
-    """Compute tr(Pi_{q, +-} * Op^k) using 15 * Pi_{q, +-} * Op = r8_div((30*Pi)*(5*Op), 10)."""
+    """Compute tr(Pi_{q, +-} * Op^k) using 30 * Pi_{q, +-} * Op = r8_div((30*Pi)*(5*Op), 5)."""
     dim = 360
     Op_5 = bnd[op_key]
     Projs = bnd[proj_key]
@@ -569,13 +575,18 @@ def _ambient_pows(bnd, proj_key, op_key, max_pow):
     for q in (0, 1, 2):
         P30 = Projs[q]
         prod_150 = _r8_mul(P30, Op_5)
-        M1 = tuple(flint.fmpz_mat(dim, dim, [int(x) // 10 for x in fm.entries()]) for fm in prod_150)
+        m1_list = []
+        for fm in prod_150:
+            qf = flint.fmpz_mat(dim, dim, [int(x) // 5 for x in fm.entries()])
+            assert qf * 5 == fm
+            m1_list.append(qf)
+        M1 = tuple(m1_list)
         cur = M1
         rows = []
         for k in range(1, max_pow + 1):
             if k > 1:
                 cur = _r8_mul(cur, M1)
-            rows.append(_r8_trace_qsqrt5(cur, dim, 15 ** k))
+            rows.append(_r8_trace_qsqrt5(cur, dim, 30 ** k))
         out.append(rows)
     return out
 
@@ -1000,9 +1011,11 @@ def main():
 
     # Build disjoint 648-torsor base + ambient 360-dim bundles:
     base_trans = _build_base_72_blocks_via_648_torsor()
+    # Fast C-only check on the 3 base fixed points u where base_trans["C"][u][0] == u to identify act_c2:
+    # Note tr(C_base) on B_{1, c_2} is sum_{C(u)==u} omega^(bp + c_2*dp); [26, 23, 23] has tr(C_base) == 3!
     act_c2 = next(
         c2 for c2 in (0, 1, 2)
-        if _build_ambient_360_bundle(base_trans, 1, c2, 1)["dims_neg"] == [46, 49, 49]
+        if all((bp + c2 * dp) % 3 == 0 for u, (v, bp, dp) in enumerate(base_trans["C"]) if u == v)
     )
     bnd_flat_r1 = _build_ambient_360_bundle(base_trans, 0, 0, 1)
     bnd_curv_r1 = _build_ambient_360_bundle(base_trans, 1, act_c2, 1)
