@@ -147,70 +147,29 @@
    "ok": false,
    "verdict": "RETURN",
    "reasons": [
-    "the seat's own run: the decisive script exited with 3: "
+    "the verdict was opened before both seals were in (K1): it was first sighted in the round of the last seal, or before"
    ],
-   "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive script exited with 3: "
-    ],
-    "commit": "92e4fad4cb51ccaa76eb35b31cda2acf292718a8",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
-    "versions": {
-     "python": "3.14.4",
-     "mpmath": "1.3.0",
-     "sympy": "1.14.0",
-     "numpy": "2.5.3",
-     "scipy": "1.18.1",
-     "python-flint": "0.9.0"
-    },
-    "pins_differ": [],
-    "seconds": 41.3,
-    "output_sha256": "f85c60d1414db5ac",
-    "decisive": {
-     "lines": 12,
-     "sha256": "f85c60d1414db5ac"
-    }
-   },
+   "rerun": null,
    "key": [
-    "6d4a69c78122eee8c5d9a6be65f6a92ac74cb586",
-    "8f6a4708c114eb077e0c7cb2f1a5caefcbf52c09",
+    "12872b654c2c3943aa5dc2ec47da00efd6561b69",
+    "0d9532842d12ae4764b90cca42765304bfa44bd4",
     "502538d41a8c77f44284f37cee9c3aa057bb3bc1",
     "2026-11-28T18:03:26Z",
     "sandbox"
    ]
   },
   "V2": {
-   "ok": true,
+   "ok": false,
    "verdict": "ACCEPT",
-   "reasons": [],
-   "rerun": {
-    "status": "REPRODUCED",
-    "reasons": [],
-    "commit": "a110dbe81ba746022dce7f8a5075e00e7be2ce76",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
-    "versions": {
-     "python": "3.14.4",
-     "mpmath": "1.3.0",
-     "sympy": "1.14.0",
-     "numpy": "2.5.3",
-     "scipy": "1.18.1",
-     "python-flint": "0.9.0"
-    },
-    "pins_differ": [],
-    "seconds": 473.7,
-    "output_sha256": "a8075cc7bd0a4c17",
-    "decisive": {
-     "lines": 2,
-     "sha256": "92f9ec4fb3fd6411"
-    },
-    "control_exit": 1
-   },
+   "reasons": [
+    "the verdict was opened before both seals were in (K1): it was first sighted in the round of the last seal, or before"
+   ],
+   "rerun": null,
    "key": [
     "85d5668e0416eb39d8d3c16719e05b8b1b436b4f",
     "f0833a56eef8bd47fb78deb9c6d230dda444d8e1",
     "372450ade635d0122830591f05a2eae25f5195ba",
-    "2026-11-28T18:03:26Z",
+    "2026-11-29T19:20:31Z",
     "sandbox"
    ]
   }

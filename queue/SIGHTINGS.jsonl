@@ -749,3 +749,5 @@
 {"at": "2026-11-29T17:38:39Z", "blob": "99ead86567625cb6a89dd1bfca4d3372fcddf9e7", "branch": "sm2/banking", "commit": "b0562527fe58659ca0ee7c8b0dca22d1bfd28517", "path": "relays/claims/banking/SEAL_Q0109.txt", "what": "seal"}
 {"at": "2026-11-29T18:27:04Z", "blob": "45b62e5e958905116443b42039fbcf484a0fa860", "branch": "chat1/web-seat", "commit": "4ba5bf4880523cda82e776b1098f3020c4026ccb", "path": "relays/claims/CLAIM_2026-11-29_row1_census.md", "what": "card"}
 {"at": "2026-11-29T18:27:04Z", "blob": "87b1f428ace23e9408c7b0e52cf10a7d876ffdc0", "branch": "chat1/web-seat", "commit": "4ba5bf4880523cda82e776b1098f3020c4026ccb", "path": "relays/chat1_2026-11-29_row1_census/census.py", "what": "script"}
+{"at": "2026-11-29T19:20:31Z", "blob": "0d9532842d12ae4764b90cca42765304bfa44bd4", "branch": "sm/banking", "commit": "8a778ee59a84a91ec5c7b6589cc3709d41c128eb", "path": "relays/claims/banking/SEAL_Q0006.txt", "what": "seal"}
+{"at": "2026-11-29T19:20:31Z", "blob": "12872b654c2c3943aa5dc2ec47da00efd6561b69", "branch": "sm/banking", "commit": "ad6197cbd5c4600609059a2e1d93923c359201f9", "path": "relays/claims/banking/VERDICT_Q0006.json", "what": "verdict"}
