@@ -1,5 +1,5 @@
 seat: sm3
-read: M1
+read: M2
 state: working
 on: Q0022
 needs: nothing

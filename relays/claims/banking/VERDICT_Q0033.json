@@ -1,0 +1,25 @@
+{
+ "card": "Q0033",
+ "card_commit": "522837e8c9e076753ce7e45a348a2780a1415d13",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own code (standard library and sympy, sharing nothing with the producer's) recomputes the card's decisive facts from its definitions: the compact surfaces with fundamental group F2 are exactly S(1,1), S(0,3), N(1,2) and N(2,1) (chi = -1 with boundary), and no closed surface has group F2 (the only closed surface with H1 = Z^2 torsion-free is the torus, whose group is abelian); from explicit presentations the peripheral classes are zero on S(1,1) and nonzero on the other three ((1,0), (0,1), (1,1); (0,1), (2,1); (2,2)); the abelianisations of sigma and sigma^2 have characteristic polynomials t^2 - t - 1 and t^2 - 3t + 1, no root-of-unity eigenvalue, so no power of them, under any identification (the criterion depends only on the eigenvalues), fixes a nonzero class up to sign, and the card's criterion passes on S(1,1) alone; and sigma([a,b]) and sigma^2([a,b]) are conjugate to [a,b]^(+-1) in F2. The verdict is conditional on two hypotheses the card's scope already names and I did not recompute: that the criterion is necessary for realizability, and the Dehn-Nielsen-Baer theorem for surfaces with boundary for sufficiency on S(1,1). The reading that the puncture is therefore a consequence of the carrier axiom (the effect on P-320) is the card's interpretation of P019's A5; I check the mathematics, not that reading. The control plants a finite-order automorphism (a -> b, b -> a), which passes the criterion on S(0,3) too; the check registers it and exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0033/check.py",
+  "sha256": "b701161fda4d54ff",
+  "run_as": "python3 relays/sm3_bank/Q0033/check.py",
+  "control": "python3 relays/sm3_bank/Q0033/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "b463c6a3ecabbc3d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
