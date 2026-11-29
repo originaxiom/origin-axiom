@@ -1,0 +1,6 @@
+DECISIVE: P1 648 points, |G_81| = 1944; torus abelian False, normal True, order 972, generators of orders 18, 3 meeting in 1; L^18 (3, 3, 3) = (3, 78, 78); as the card says: False
+DECISIVE: P2* (post hoc, not in the condition) on all of l^2(O_81): largest eigenvalue modulus of W_+ 2.0000000000; moduli within 1e-8 of 1.9152981647: 0
+DECISIVE: P2 the flip is central: False; largest eigenvalue modulus on the odd-spin sector 2.5568958303 (dimension 486), sqrt(mu_+(pi/9)) = 1.9152981647; as the card says: False
+DECISIVE: P3 V_3 vanishes at all eight points of (+-1)^3: True
+DECISIVE: P4 O_243: 5832 points over 72; largest eigenvalue modulus on the new modes 1.91529816; below 1.9152982: True; as the card says: False
+CONTROL: the checks caught the errors made on purpose (P1, P2, P4 each fail: True)
