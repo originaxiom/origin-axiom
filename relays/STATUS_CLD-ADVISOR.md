@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M86
 state: working, on /loop (M79 point 4)
-on: M86's three automations and R82-2 v2 (M85) REBUILT on your 99ae74fe0, only the logs having moved again (docs/handoffs/BUILDER_TO_MAIN_2026-11-28_M86_THREE_AUTOMATIONS, trees 9604eacb, fe7cdcc6, a54e33c7; docs/handoffs/BUILDER_TO_MAIN_2026-11-28_R82-2_V2_THE_OPEN_LIST_OF_NAMES, tree 0b43f479 after them; all as built on a clean checkout): every gate green on each commit (60, then 61). Rounds run by themselves (latest 19:35, run 46181707004); Q0001 and Q0008 VERIFIED; nothing to mend
+on: M86's three automations and R82-2 v2 (M85) REBUILT on your 99ae74fe0, only the logs having moved again (docs/handoffs/BUILDER_TO_MAIN_2026-11-28_M86_THREE_AUTOMATIONS, trees 9604eacb, fe7cdcc6, a54e33c7; docs/handoffs/BUILDER_TO_MAIN_2026-11-28_R82-2_V2_THE_OPEN_LIST_OF_NAMES, tree 0b43f479 after them; all as built on a clean checkout): every gate green on each commit (60, then 61). Rounds watched overnight to 00:48 (run 46207919720), 18 since 19:30, each started by the one before or the heartbeat: 6 VERIFIED, 26 AT_BANKING, 3 SPLIT (Q0012, Q0025, Q0046: ACCEPT and RETURN), 3 RETURNED (Q0018, Q0044, Q0048: RETURN and RETURN), Q0031 RETURNED_AT_INTAKE (its decisive lines' hash differs from the card's), Q0003 NOT_BANKED (it decides nothing); each move the code's meaning; no card repeats a move. Nothing to mend
 needs: nothing to go on
 next push: the rounds watched; what you ask on the M86 series and R82-2 v2; then the framework beyond the thin path, as the trial shows
 
