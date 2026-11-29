@@ -1,0 +1,53 @@
+DECISIVE: J1 presentations 2-gen: True, 3-gen: True; H_1 = Z among the 10: ['m004', 'm266', 's136', 's447', 's560', 's850']; H_1 = Z onto 2T among the 18: ['s573', 's754', 's890']; as the card says: True
+  m004: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(2, 3), (2, 6)]
+  m247: 6 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(1, 6), (2, 3), (4, 4)]
+  m266: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(1, 6), (2, 3)]
+  s070: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(4, 4)]
+  s099: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(1, 4), (2, 4)]
+  s136: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(3, 6), (6, 6)]
+  s447: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(3, 3), (6, 6)]
+  s560: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(3, 6)]
+  s820: 6 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(1, 4), (2, 4), (3, 3), (3, 6), (6, 6)]
+  s850: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(1, 3), (2, 6)]
+  m003: 2 classes, (h0, h1, h1_par) [(0, 1, 0)], peripheral orders [(3, 6), (6, 6)]
+DECISIVE: J2 (h0, h1, h1_par) = (0, 1, 0) on every class of the 10 and m003: True; peripheral orders {6, 3} at s447 and s850 as this seat read the card: False; J2 holds: False
+DECISIVE: J2* (post hoc, not in the condition) the order of the peripheral image subgroup on each class: {'m004': [6, 6], 'm266': [6, 6], 's136': [6, 6], 's447': [6, 3], 's560': [6, 6], 's850': [6, 3]}; the classes differ at ['s447', 's850']
+  m004: degree 2, certified True, real places 0
+  m247: degree 5, certified True, real places 1
+  m266: degree 15, certified True, real places 7
+  s070: degree 15, certified True, real places 1
+  s099: degree 14, certified True, real places 8
+  s136: degree 13, certified True, real places 5
+  s447: degree 14, certified True, real places 2
+  s560: degree 14, certified True, real places 6
+  s820: degree 8, certified True, real places 2
+  s850: degree 10, certified True, real places 2
+  m003: degree 2, certified True, real places 0
+  m201: degree 5, certified True, real places 1
+  m207: degree 2, certified True, real places 0
+  m235: degree 4, certified True, real places 0
+  m261: degree 4, certified True, real places 0
+  s051: degree 13, certified True, real places 1
+  s426: degree 7, certified True, real places 1
+  s556: degree 14, certified True, real places 6
+  s573: degree 11, certified True, real places 5
+  s640: degree 8, certified True, real places 0
+  s733: degree 8, certified True, real places 0
+  s754: degree 27, certified True, real places 13
+  s788: degree 2, certified True, real places 0
+  s837: degree 8, certified True, real places 0
+  s854: degree 6, certified True, real places 0
+  s882: degree 4, certified True, real places 2
+  s890: degree 6, certified True, real places 2
+  s942: degree 5, certified True, real places 1
+  s961: degree 2, certified True, real places 0
+DECISIVE: J3 trace-field degrees {'m004': 2, 'm266': 15, 's136': 13, 's447': 14, 's560': 14, 's850': 10, 's754': 27}, each certified exactly: True
+DECISIVE: J4 SnapPy: m004 amphicheiral, the six chiral with symmetry order 2: True
+  m004: Chern-Simons 1.3498693 E-16, cusp shape -1.110223025 E-15 + 3.4641016151*I
+  m266: Chern-Simons 0.18362559, cusp shape -0.1102611287 + 1.2418078372*I
+  s136: Chern-Simons 0.13528265, cusp shape 0.3817497313 + 1.5789235166*I
+  s447: Chern-Simons 0.05701703, cusp shape 0.0579396374 + 1.5853591037*I
+  s560: Chern-Simons -0.14958882, cusp shape 0.4797971840 + 1.3651191531*I
+  s850: Chern-Simons -0.04815462, cusp shape 0.18832411429 + 1.19853308081*I
+  s754: Chern-Simons -0.17714411, cusp shape -0.1714836395 + 1.0078502273*I
+DECISIVE: VERDICT: the card holds where this seat checks it (J1-J4): False; failing: ['J2']
