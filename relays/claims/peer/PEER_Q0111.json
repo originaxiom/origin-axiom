@@ -1,0 +1,17 @@
+{
+ "card": "Q0111",
+ "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0111/q0111_check.py",
+  "sha256": "a3319387fc2329be",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0111/q0111_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0111/q0111_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "a2a1d9b7b17616b8"
+ },
+ "note": "Recomputed in other code from the refiled definitions (right to left; theta at 50 digits). All seven parts hold. Known before, from this seat's Q0073 note in the same code: U1, U4, U5's numbers and U6. New here: K_p's stated two-point action and orientation (U2; U5 depends on it) and U7. U1: |O|, |G_k| as stated, the two-point action faithful, stabilisers 3, 3, 9. U2: K_p fixes omega, K_p^2(3,3,6) = (84, 165, 6), K_p^3 = 1, commutes with C, <C, K_p> is the stabiliser; Q0116's word R^27 L^2 R^3 L^2 R^4 gives it. U3: the moves are the C-conjugates (partly by construction here); sigma^2 = C^3 = 1, W_6 Hermitian on fifteen bundles. U4: Delta(B_0) = 0, B_1 = [3, 0, 18, 0, 162, 0, 1458] at 27, 81 and for B_{1,0}, B_2 its negative. U5: B_{1,1}, B_{1,2} as printed, the duality, B_{0,1} = +[0, 0, 0, 0, 36, 0, 324], x^2(x^2 - 6) on q = 1, kappa = 1/3. U6: S^2 = (S T)^3 = -P_flip, S^2 = -I on H_3^+, so Hom(H_3^+, B_j) = 0 by parity; D_ch = F^H diag(0, 1, -1) F (d by search). U7, with J's constant read as 2: J = 0.007462751934082 (K_spin), 0.002567502349691 (U_spin) at 1/5 + 3i/2, the card's 12 decimals (their ratio needs no constant); mirror odd, even in kappa, zero under each lock at 1e-30; invariant under three fixed unitaries, K_spin pair only. Readings of masked items: r = 0..6 (from the visible Delta_4/(72 + 36) and Delta_0); q = 1 minus q = 2; rho_{3,2}'s T = diag(1, w^2, w^2); P_flip as e_a -> e_-a; T_3 as e_a -> e_a+1; B_1's vector as the moments of the visible {-3, 0, 3}; B_{1,0}, B_{0,1}; tau_im = 3i/2. Run 1 crashed (an indexing bug here) after U1, U2 and U3's permutation lines, fixed before run 2. Not checked: the Hom(H_3^-) dimensions, GF ranks, B_0's masked excess (its q = 0, q = 1 spectra differ in 21 and 18 eigenvalues at 27), Tr(H_u D_ch)'s sign flip, [T^3, D_ch] = 0, H(L)'s Weil law, the 1e-38 tolerances, Haar, 45 digits, controls."
+}
