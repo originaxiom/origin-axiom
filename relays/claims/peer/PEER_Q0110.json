@@ -1,0 +1,17 @@
+{
+  "card": "Q0110",
+  "card_commit": "4ba5bf4880523cda82e776b1098f3020c4026ccb",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0110/check.py",
+    "sha256": "89f28f8064a66393",
+    "run_as": "python3 relays/claims/peer/work_q0110/check.py",
+    "control": "python3 relays/claims/peer/work_q0110/check.py --same-knot"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "270ebf84b41e44a8"
+  },
+  "note": "D3 already has a strict counterexample inside the genus-one twist knots. For the usual twist-knot Seifert matrices [[1,1],[0,n]], det(V-tV^T) gives the Alexander polynomials of 4_1 (n=-1) and 5_2 (n=2) up to sign. The latter polynomial 2t^2-3t+2 has a conjugate unit-circle pair and Mahler measure 2. For 4_1 the larger root of t^2-3t+1 exceeds 2. Both are orientable hyperbolic knot complements in S^3, including the additional genus-one restriction. The knot identifications are inputs, with the two polynomials cross-checked against K4a1 and K5a1 on the sealed card. This explicit comparison does not test the other twelve orderings or the historical dating."
+}

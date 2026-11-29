@@ -1,0 +1,17 @@
+{
+  "card": "Q0112",
+  "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0112/check.py",
+    "sha256": "59a6ddbf3800b642",
+    "run_as": "python3 relays/claims/peer/work_q0112/check.py",
+    "control": "python3 relays/claims/peer/work_q0112/check.py --identity-swap"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "233a61b722b59374"
+  },
+  "note": "On the nonprincipal lattice the exact coordinate swap acts by 11 mod 15 on the discriminant generator. It exchanges CRT rows 1 and 2 and preserves columns, so the even matrix has rank at most two at every tau. To prove attainment independently I computed the minor on rows and columns 0,1. Its first term is +q^(2/15), with integer enumeration complete by the quadratic lower bound. Thus rank is exactly two over the series field, near the cusp and generically on the upper half-plane. Special zeros of this minor are not excluded. This check covers the nonprincipal even sector only."
+}

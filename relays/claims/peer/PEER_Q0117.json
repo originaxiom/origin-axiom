@@ -1,0 +1,17 @@
+{
+  "card": "Q0117",
+  "card_commit": "f13a72e5013b6ae3cac32ebac28c70fbf698267f",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0117/check.py",
+    "sha256": "e19e7519391e26eb",
+    "run_as": "python3 relays/claims/peer/work_q0117/check.py",
+    "control": "python3 relays/claims/peer/work_q0117/check.py --trivial-permutation"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "da8345674db3fd7b"
+  },
+  "note": "Under the card's square-root-of-minus-one hypothesis, the real permutation U_a gives (U_a K)^2=U_(a^2)=P_flip, with K complex conjugation. The shear and Fourier phases conjugate under rescaling and the Gauss denominator is real by the same permutation. Thus the antiunitary commutes with the Hermitian symmetrized walk. On the odd flip subspace its square is minus identity: each energy eigenspace there has even dimension by antiunitary orthogonal pairing, including within the C=1 sector when restricted to it. The script checks the modular identities on prime, prime-power and mixed levels. The proof works for every admitted level, without extending the converse or identifying this finite multiplicity with physical chirality."
+}

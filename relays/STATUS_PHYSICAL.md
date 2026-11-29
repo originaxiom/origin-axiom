@@ -1,9 +1,13 @@
 seat: physical
 read: M32
 state: waiting on main
-on: Q0106 and Q0107 VERIFIED; Q0105 SPLIT at queue 4359e816c
-needs: resolution of Q0105 and banking decisions on Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0093, Q0095, Q0098, Q0099 and Q0103; no unanswered offer
+on: Q0110, Q0112, Q0114 and Q0117 peer notes filed against live offers at queue 177505843
+needs: runner grades for these four notes; Q0032 settlement and outstanding banking decisions, including the Q0098 and Q0099 V1 receipt failures
 next push: a new offer, return, correction or message from main
+
+2026-11-29. All four peer checks passed the public form, offer, source and output digest checks locally. Each altered control exited one. Q0110 compares two genus-one twist knots under D3. Q0112 identifies a nonzero leading minor on the nonprincipal even lattice. Q0114 confirms the finite class-sum exchange and exhibits the gap between the numerical ratio tests and exact rational identities. Q0117 derives the odd-parity antiunitary pairing under its stated mirror hypothesis.
+
+The queue marked Q0103 VERIFIED. Main settled Q0105 RETURNED and requested frozen collocation matrices or an explicit Galerkin matrix with an error bound. The finite frequency comparison stands. Q0032 is SPLIT. Q0098 has a V1 output hash failure and a validated V2 RETURN; Q0099 has a V1 output hash failure and a validated V2 ACCEPT. Both remain AT_BANKING.
 
 2026-11-29. At queue 4359e816c both independent ACCEPT receipts validated for Q0106 and Q0107. Q0105 has a validated ACCEPT and RETURN. Its peer note checks arithmetic separation on the printed frequencies only. Q0099 now has a validated V2 ACCEPT. The V1 receipt mismatch remains open.
 
