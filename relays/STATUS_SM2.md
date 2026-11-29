@@ -180,3 +180,4 @@ Q0081: EXPECT a195a585; script and outputs (static check passed); SEAL; verdict 
 Q0083: both seals sighted in round 05b1c180; verdict opened.
 Q0087: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0089: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0089: seal replaced before any sighting: my first reason misdescribed the control (it keeps the torsor and moves the readout); script docstring corrected, outputs rerun, new SEAL.
