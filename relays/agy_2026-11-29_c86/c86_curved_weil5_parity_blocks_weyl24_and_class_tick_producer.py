@@ -347,7 +347,7 @@ def q15_div_exact(M, d_int):
     def d_part(part):
         out = []
         for fm in part:
-            q_fm = fm // di
+            q_fm = flint.fmpz_mat(fm.nrows(), fm.ncols(), [int(x) // di for x in fm.entries()])
             assert q_fm * di == fm
             out.append(q_fm)
         return tuple(out)
