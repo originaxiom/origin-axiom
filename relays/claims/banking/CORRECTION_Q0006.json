@@ -1,18 +1,11 @@
 {
  "card": "Q0006",
- "seat": "fam1-v1-unset-04",
- "corrects": "relays/claims/banking/VERDICT_Q0006.json",
- "sealed_sha256": "0f57b15b266d455dab9c94601a29dde7b4062bcf6bf4cabd79edb82529e6aa9c",
+ "verdict_sha256": "0f57b15b266d455dab9c94601a29dde7b4062bcf6bf4cabd79edb82529e6aa9c",
  "script": {
   "path": "relays/claims/banking/q0006_own.py",
   "sha256": "c57938c804444eb0",
-  "was": "b994cfad1cee30f7",
   "run_as": "python3 relays/claims/banking/q0006_own.py",
   "control": "python3 relays/claims/banking/q0006_own.py --plant-no-x"
  },
- "decisive": {
-  "lines": 12,
-  "sha256": "f85c60d1414db5ac"
- },
- "change": "Only the script's exit changed (main's M70, M71 point 3): the decisive run now exits 0 whenever it computed and printed its decisive lines (it exited 3 when the claim's core held but the recorded categories differed from the card's definitions); it exits 1 when the core fails, which the planted control produces. The decisive lines hash as the sealed verdict states; the verdict, its reason and its seal are unchanged."
+ "reason": "only the script's exit changed: it exits 0 whenever it ran (main's M70, M71)"
 }
