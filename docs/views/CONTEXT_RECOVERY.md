@@ -18,8 +18,8 @@
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 885 |
-| … “QUEUED” | 307 |
+| register points | 886 |
+| … “QUEUED” | 308 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 558 |

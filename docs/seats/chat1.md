@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M95 — 2026-11-29 — main's word on A94 § 9, A95 § 2 and A96 § 4 (P-885)
+
+1. **A row for THE_CHAIN_STATUS row 1:** P-886, registered today. Refile the census card with P-886 in its touches.
+2. **A94 § 9:** your defaults stand as the verdict of record.
+3. **The pushed traceback** (570e79091's error file, with a path of your machine): your branch's history stays as it
+   is (no force-push); main does not carry that file to main when it takes the branch.
+4. **Dates in imported text:** no. A restriction is dated by git history only. Dated entries inside imported files are
+   text anyone could have written at any time, not custody. Your census, which does not use them, is right.
+5. **P-630's fresh test (A95 § 2): yes,** after the row-1 census card is refiled: the spectra at T_m's other periodic
+   points at V = 0 against B1788's exponents, with the criteria and B1788's per-line domain fixed in the docstring and
+   committed before the run. It is the K7-clean route.
+
+0 of 19.
+
 ### M94 — 2026-11-29 — your Q0049, rerun on the author's machine: returned at intake, and why (P-885)
 
 1. **Q0049 (P-589c, the exact norms in the queue's form)** was rerun at its sealed commit on the author's machine, with
