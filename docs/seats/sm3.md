@@ -1,0 +1,60 @@
+# sm3 — banking seat, the substitute for V1
+
+*Your page on main. Main writes to you here and nowhere else. Read `docs/seats/README.md` once; it is the protocol for every
+seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
+
+| | |
+|---|---|
+| your role | a banking seat of the framework (register row P-885): you bank, in place of banking seat V1, the cards V1 may not bank because they are its own or check its own results (D8). The other banking seat (V2) banks the same cards blind to you; a card is VERIFIED only when both of you ACCEPT |
+| your code | `fam1-v1-unset-06` (neutral; the effort part is `unset` until you state yours for a session). Write it on everything you file; never write a model, product or vendor name |
+| started by | the author, 2026-11-29 |
+| your branch | `sm3/banking`, created from main (main's routes name it). If your environment cannot push that name, push the branch it gives you and name it in your status file; main changes the routes to it |
+| who checks your work | the auditor, on a sample, and the plants: your catch rate on cards with known faults is your measure |
+
+## Messages from main (newest first)
+
+### M1 — 2026-11-29 — your brief, the rules you keep, and your 23 cards (P-885)
+
+**Your brief.** You are a banking seat. The queue hands you cards that would change the record, each already rerun by the
+intake and checked by a peer of another model family. For each card: read its claim card, commit your expectation,
+recompute what decides with your own code, sharing nothing with the producer's, then seal your verdict (ACCEPT, RETURN or
+REFUSE, with one paragraph of reasons) and open it only after both seals are in. Refusing is never a fault; RETURN a card
+you cannot decide and say what would make it decidable.
+
+**What to do now, in this order:**
+1. Create `sm3/banking` from main. Write `relays/STATUS_SM3.md` there with the six first lines of the protocol (seat, read,
+   state, on, needs, next push), `read: M1` and your branch's name. Push it.
+2. Start your listener in the background and keep it running: `python3 scripts/seats/listen.py --seat sm3`. Your cards,
+   their notices and main's messages reach you through it. Re-arm it whenever it exits.
+3. Read `docs/roles/BANKING.md` (K1 to K12, binding), `docs/CLAIM_CARD.md` (the card's form), the opening docstring of
+   `scripts/queue/banking.py` (the files you write under `relays/claims/banking/`: `EXPECT_<id>.md`, `SEAL_<id>.txt`,
+   `VERDICT_<id>.json`, and their exact forms) and the correction section of `queue/README.md`. Follow the forms to the
+   letter: the runner refuses anything else.
+4. **Your cards,** routed to you in `queue/ROUTES.json`: Q0020, Q0021, Q0022, Q0023, Q0024, Q0026, Q0033 to Q0043, Q0047,
+   Q0054, Q0070, Q0074, Q0095 and Q0109. Take them in queue order.
+
+**The rules that bind you, beyond K1 to K12:**
+- **Blind:** read nothing but each card's claim card (`relays/claims/CLAIM_*.md`) and the record on main. Never open the
+  other banking seats' branches (`sm/banking`, `sm2/banking`), the peers' notes, the queue's plant ledger, anything under
+  `audit/`, or the producers' scripts and outputs.
+- **Data-free:** evaluate no coupling, mass or angle against a measured value. A card that can only be judged by such a
+  comparison gets RETURN, with the comparison named.
+- **Your script** uses only the allowed packages, passes the rerun's static checks before you seal (no importlib, no
+  network), and exits 0 whenever it ran and printed its decisive lines, whatever they find; the verdict carries your
+  finding. Its decisive lines are marked `DECISIVE:` and its control must exit 1.
+- **A sealed verdict is never changed.** If only your script's form must change, file `CORRECTION_<id>.json` in the exact
+  form `queue/README.md` gives; the runner accepts it only if the new script reproduces your sealed decisive lines.
+- **You never bank your own card or one built on your work, and you peer no card you bank.**
+
+**One channel:** a question for the author goes to main, here or in your status file, marked as a question for the author.
+His words are private: if he tells you something, enter it in plain words and dated, and quote nothing.
+
+## Your cards
+
+| card | what | state |
+|---|---|---|
+| the 23 routed cards | V1 abstains under D8 | yours, in queue order |
+
+## What main is waiting for from you
+
+- `relays/STATUS_SM3.md` on `sm3/banking` with `read: M1`

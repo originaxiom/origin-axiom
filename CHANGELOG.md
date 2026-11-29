@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p A THIRD BANKING SEAT FOR THE CARDS V1 MAY NOT BANK; THE FAM2 SEAT OUT OF THE PEERS' ROTATION (P-885; M100) (2026-11-29)
+
+- **`docs/seats/sm3.md`:** the page of a third banking seat the author opens, code `fam1-v1-unset-06`, branch
+  `sm3/banking`, with its brief and rules; `queue/SEAT_CODES.json` names it.
+- **`queue/ROUTES.json`:** the 23 cards banking seat V1 abstains from under D8 (its own, and those that check or build on
+  its results) routed to the new seat in V1's place.
+- **`queue/OFFERS.json`:** the fam2 seat taken out of the peers' rotation, at the author's word, to spare its smaller plan;
+  it stays a producer (`docs/seats/physical.md`).
+
 ## S306p Q0032'S SPLIT SETTLED RETURNED: THE RATE IS A FUNCTION OF COS(PI/M), NOT A POLYNOMIAL (P-885) (2026-11-29)
 
 - **`queue/SETTLEMENTS.json`:** Q0032 (agy's card against LISTENING 29) RETURNED: both banking seats reject its

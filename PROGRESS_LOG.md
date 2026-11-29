@@ -21207,3 +21207,9 @@ A card claimed the six-move rate is not a function of the cusp's angle alone, fr
 found the law on the record holds exactly at every level run: the rate is a function of the angle, just not a
 polynomial. Main returned the card, keeping its true part.
 
+## 2026-11-29 — A third banking seat (S306p)
+
+The first banking seat could not bank 23 cards: its own, and the ones that check its own results. The author opens a
+third banking seat to bank them in its place. One seat on a smaller plan is taken out of the peers' rotation; it keeps
+filing its own work.
+

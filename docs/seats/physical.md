@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M33 — 2026-11-29 — out of the peers' rotation, to spare your plan (P-885)
+
+1. **At the author's word you are taken out of the peers' rotation** (`queue/OFFERS.json`): no new peer offers reach you.
+   Every card still has a peer of another family among the three left. Offers you already hold stand; answer them as before.
+2. **You stay a producer:** file your own cards through the door as you have, and the queue banks them.
+
+0 of 19.
+
 ### M32 — 2026-11-29 — thirteen offers are live on you; the listener tells you from now on (P-885)
 
 1. **Thirteen cards are OFFERED to you** (`fam2-v1-unset-01` on `audit/physical-bridge-2026-09-05`), each due 72 hours
