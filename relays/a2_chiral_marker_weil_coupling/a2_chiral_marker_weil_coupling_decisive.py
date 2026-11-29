@@ -630,12 +630,11 @@ def main() -> int:
     # In charge basis: D_ch = diag(0, +1, -1) -> back in position basis: F3^H * D_ch * F3
     D_ch_eig = mp.diag([0, 1, -1])
     D_ch_pos = F3.H * D_ch_eig * F3
-    # Verify exact algebraic identity D_ch_pos == (i / sqrt(3)) * (T_3 - T_3^{-1}) where (T_3)_{a, b} = delta_{a, b+1 mod 3}
-    # Wait: check sign of T_3: T_3 |a> = |a+1>, so T_3 v_q = w^q v_q -> (T_3 - T_3^{-1}) v_q = (w^q - w^{-q}) v_q = (i sq3 * sgn(q)) v_q
-    # => (-i / sq3) * (T_3 - T_3^{-1}) v_q = sgn(q) v_q = D_ch v_q!
+    # Exact algebraic identity: T_3 |a> = |a+1> => T_3 |v_q> = w^{-q} |v_q>
+    # => (T_3 - T_3^{-1}) |v_q> = (-i sq3 * sgn(q)) |v_q> => (+i / sq3) * (T_3 - T_3^{-1}) == D_ch_pos!
     T3 = mp.matrix([[0, 0, 1], [1, 0, 0], [0, 1, 0]])
     T3i = T3.T
-    H_heis = (-I / sq3) * (T3 - T3i)
+    H_heis = (I / sq3) * (T3 - T3i)
     dch_heis_err = max(abs(D_ch_pos[r, c] - H_heis[r, c]) for r in range(3) for c in range(3))
     # Verify P_flip * D_ch * P_flip == -D_ch (strictly S^2-odd / spinorial!)
     anticomm_err = max(abs((P_flip * D_ch_pos + D_ch_pos * P_flip)[r, c]) for r in range(3) for c in range(3))
