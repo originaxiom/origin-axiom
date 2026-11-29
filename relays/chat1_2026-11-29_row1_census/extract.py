@@ -689,7 +689,7 @@ def part_subst():
                     continue
                 seen[key] = True
                 # the substitution matrix by columns: M_ij = the number of letter i in the image of letter j (the
-                # usual convention; the transpose changes a determinant -1 bundle's sign, never an orientable object)
+                # usual convention; the transpose can change a determinant -1 bundle, never an orientable object)
                 row = {"letters": n, "images": list(key), "length": sum(lens), "matrix": [list(r) for r in M],
                        "det": int(round(__import__("numpy").linalg.det(__import__("numpy").array(M))))}
                 if n == 2:
@@ -797,7 +797,10 @@ def git(*args, text=True):
 
 
 def candidates(gpat, paths):
-    out = git("log", "--no-merges", "--no-renames", "--format=%H %ct", "-E", "-G" + gpat, PIN, "--", *paths)
+    # --full-history (a fix after the first scan, on a referee's read): without it, git's history simplification of a
+    # path-limited log drops a whole side of a merge whose tree on those paths equals the other side's
+    out = git("log", "--no-merges", "--no-renames", "--full-history", "--format=%H %ct", "-E", "-G" + gpat, PIN, "--",
+              *paths)
     rows = [l.split() for l in out.splitlines() if l.strip()]
     topo = {h: i for i, h in enumerate(git("rev-list", "--topo-order", "--reverse", PIN).split())}
     return sorted(((int(ct), topo.get(h, 0), h) for h, ct in rows))
@@ -817,12 +820,19 @@ def added_lines(h, paths):
 
 
 def first_matches(pat, gpat, paths, k=3):
+    """the first k commits with a matching added line; each with the line in full (to 600 characters) and the added
+    lines on either side of it in the same file, as a window (a fix on a referee's read: the first scan cut at 200)"""
     rx = re.compile(pat)
     found = []
     for ct, _, h in candidates(gpat, paths):
-        for f, body in added_lines(h, paths):
-            if rx.search(body):
-                found.append({"commit": h, "date": ct, "path": f, "line": body.strip()[:200]})
+        lines = added_lines(h, paths)
+        for i, (f, body) in enumerate(lines):
+            m = rx.search(body)
+            if m:
+                before = lines[i - 1][1].strip()[:300] if i > 0 and lines[i - 1][0] == f else ""
+                after = lines[i + 1][1].strip()[:300] if i + 1 < len(lines) and lines[i + 1][0] == f else ""
+                found.append({"commit": h, "date": ct, "path": f, "line": body.strip()[:600], "match": m.group(0),
+                              "before": before, "after": after})
                 break
         if len(found) >= k:
             break
@@ -834,6 +844,9 @@ def part_dates():
     res = {"pin": git("rev-parse", PIN).strip(), "patterns": {}}
     root = git("rev-list", "--max-parents=0", PIN).split()
     res["roots"] = root
+    bydate = sorted((int(ct), h) for h, ct in (l.split() for l in git("log", "--format=%H %ct", PIN).splitlines()))
+    rank = {h: i + 1 for i, (ct, h) in enumerate(bydate)}
+    res["commits"] = len(bydate)
     for name, (pat, gpat) in PATTERNS.items():
         t0 = time.time()
         res["patterns"][name] = first_matches(pat, gpat, allpaths)
@@ -861,8 +874,8 @@ def part_dates():
         except Exception:
             pass
     # each arc's first commit adding any file under it
-    log = git("log", "--no-merges", "--no-renames", "--diff-filter=A", "--format=@@ %H %ct", "--name-only", PIN,
-              "--", "frontier/", *EXCLUDE)
+    log = git("log", "--no-merges", "--no-renames", "--full-history", "--diff-filter=A", "--format=@@ %H %ct",
+              "--name-only", PIN, "--", "frontier/", *EXCLUDE)
     first = {}
     cur = None
     for line in log.splitlines():
@@ -884,13 +897,14 @@ def part_dates():
     if arc_dates:
         ct, h, a, how = arc_dates[0]
         res["arc"] = {"arc": a, "how": how, "commit": h, "date": ct, "arcs_sharing_commit": share.get(h, 0),
-                      "position": int(git("rev-list", "--count", h).strip()), "is_root": h in root}
+                      "position_by_date": rank.get(h), "is_root": h in root,
+                      "m004_arcs_sharing_commit": sum(1 for x in arc_dates if x[1] == h)}
     code = first_matches(r"\bm004\b", "m004", [":(glob)frontier/**/*.py", ":(glob)frontier/**/*.json",
                                                ":(glob)scripts/**/*.py", ":(glob)scripts/**/*.json"] + EXCLUDE, k=1)
     res["code"] = None
     if code:
         h = code[0]["commit"]
-        res["code"] = dict(code[0], position=int(git("rev-list", "--count", h).strip()), is_root=h in root,
+        res["code"] = dict(code[0], position_by_date=rank.get(h), is_root=h in root,
                            arcs_sharing_commit=share.get(h, 0))
     save("dates", res)
 
