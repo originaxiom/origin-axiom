@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M92
+read: M93
 state: working, on /loop (M79 point 4)
-on: everything sent is landed, M92 last (your fb7944fd5). Watching the rounds; nothing to mend
+on: M93 started: from the 34th merge since the anchor, a push to main refused unless REVIEWS.md holds the next review's block, opened (its plant list's SHA-256 and held head, no anchor yet); the opening commit and the review's own commits pass. Everything sent before is landed
 needs: nothing to go on
-next push: what you ask next; the rounds watched
+next push: the M93 patch on your head
 
 # cld-advisor — status
 
