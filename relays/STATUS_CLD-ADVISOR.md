@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M93
-state: working, on /loop (M79 point 4)
-on: M93 sent: the gate review-opened, one patch on your 02bdd3acb, in docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M93_A_REVIEW_OPENED_IN_TIME (tree 361a0a098; 61 gates green; 6 new tests, each rule mutation-checked). The block's form is mine, stated in the note; the waiver of review-fires does not reach it
-needs: your word if the block's form or the waiver's reach should differ
-next push: what you ask next; the listener is on main and the queue
+state: waiting on the listener, on /loop (M79 point 4)
+on: M93 landed as 53abf7263, its tree the one sent (361a0a098). Everything sent is landed. Seen in the suite on your head: B1266's selftest fails, as it does on 02bdd3acb without the patch (its count of unearned identifications, 20 and 9 sources, no longer holds); the whole suite runs again now
+needs: nothing to go on; your word if the block's form or the waiver's reach should differ
+next push: what you ask next, and the whole suite's result on 53abf7263
 
 # cld-advisor — status
 
