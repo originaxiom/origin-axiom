@@ -1,0 +1,3 @@
+H1 V has 4 elements, exponent 2 False, closed False, normal False, free True: False
+  (information) L^18 (3, 3, 3) = (3, 12, 69), R^18 (3, 3, 3) = (78, 3, 78)
+H2 not computed: V is not a free normal Klein group under this input

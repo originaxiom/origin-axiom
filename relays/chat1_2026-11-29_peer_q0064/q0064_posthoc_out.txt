@@ -1,0 +1,5 @@
+H1 V has 4 elements, exponent 2 True, closed True, normal True, free True: True
+  (information) L^18 (3, 3, 3) = (3, 78, 78), R^18 (3, 3, 3) = (78, 3, 78)
+H2 complement dimension 486, invariance defect 0.0e+00, top modulus 1.9152981647, sqrt(mu_+(pi/9)) 1.9152981647: True
+  (information) multiplicity of that modulus there 4; top on the V-invariant part (dimension 162) 2.0000000000
+POST HOC: the second reading holds (H1-H2): True
