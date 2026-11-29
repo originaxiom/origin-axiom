@@ -37,6 +37,11 @@ real circulant has conjugate eigenvalues at q = 1, 2). On S2: this seat's post h
 central and 1.9152981647 four times on the complement of the functions invariant under <L^18, R^18>; it has no prior
 on whether L^18 R^18 is central. No prior on S3.
 
+THE CONTROL, AND WHAT CHANGED AFTER THE FIRST RUN (the condition is unchanged). The first run (outputs
+q0081_out_run1.txt, q0081_control_out_run1.txt) found S2 false as read, and its control missed S3's planted input:
+R r_0 and L r_0 are the same point (3, 3, 6), so planting R r_0 changed nothing. S3's planted input is now r_0 itself
+for r_1, which breaks the bijection; nothing else changed, and the decisive run was repeated.
+
 NOT CHECKED HERE: the 6 x 6 transfer matrices and the Bloch determinant identity (its wavevectors and weights are
 masked here); the normal-closure quotient by <(L R)^#, (R^# L)^#> and its new-fibre rate; the dilation cosets and
 mod243_new_lam as redefined; S_#(p), S_cov and the Markoff ratio (4 s + 6)/(s + 6); H_chiral's eigenvalues; the
@@ -155,7 +160,7 @@ def s2():
 
 def s3():
     r0 = (3, 3, 3)
-    r1 = R_(r0) if CONTROL else L_(r0)                          # wrong on purpose in the control: R r_0 for L r_0
+    r1 = r0 if CONTROL else L_(r0)                              # wrong on purpose in the control: r_0 for L r_0
     L2, R2 = power(LP, 2), power(RP, 2)
     coord = {}
     for par, r in ((0, r0), (1, r1)):
