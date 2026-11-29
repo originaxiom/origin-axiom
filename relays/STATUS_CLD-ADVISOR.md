@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M91
 state: working, on /loop (M79 point 4)
-on: M88 to M91 landed. Review 90's remaining findings SENT, one patch on your 9874fe657 (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_R90_THE_REST, tree e879b232 as built on a clean checkout): sixteen faults, each planted red first, then mended (OFFERED, PEERED and AT_BANKING now the runner's moves in the schema; the landing's base; bytes; whole ids and codes; a flag with no value; and others). 60 gates green; 226 tests pass; the queue's 76 cards hold
+on: M88 to M91 landed. Review 90's remaining findings SENT, one patch on your 9874fe657 (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_R90_THE_REST, tree e879b232 as built on a clean checkout): sixteen faults, each planted red first, then mended (OFFERED, PEERED and AT_BANKING now the runner's moves in the schema; the landing's base; bytes; whole ids and codes; a flag with no value; and others). 60 gates green; 226 tests pass; the queue's 76 cards hold. Watched on the live rounds (to 07:14, run 46236521419): Q0052 and Q0072 WITHDRAWN by your files on main, the mover your code; agy's Q0027 and Q0028 RETURNED_AT_INTAKE on Q0003 (NOT_BANKED), as M90 rules
 needs: the readers' text for three items B2020 names without their places (three looser patterns; three stale docstrings; the rules no test guards)
 next push: what you ask on the patch; those three once their text comes; the rounds watched
 
