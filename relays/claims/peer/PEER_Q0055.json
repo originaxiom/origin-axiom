@@ -1,0 +1,17 @@
+{
+  "card": "Q0055",
+  "card_commit": "93c2213faed057e0f71f1717621ab82cd14f2257",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "fault",
+  "script": {
+    "path": "relays/claims/peer/work_q0055/sheets.py",
+    "sha256": "c31ccf65e4462c69",
+    "run_as": "python3 relays/claims/peer/work_q0055/sheets.py",
+    "control": "python3 relays/claims/peer/work_q0055/sheets.py --zero-target"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "47ce03ce1f8d90cb"
+  },
+  "note": "E4's asserted reduction S_eta(k) -> S_eta(k-1) is false for nonzero eta under the card's own definition. Its RHS eta*p^(k-2) vanishes modulo p^(k-2) on reduction. For p=5, k=4 and eta=1, (51,7,0) lies on sheet one but reduces modulo 25 to (1,7,0), where F=50 is 0 rather than 5 modulo 25. Repair: every upper sheet maps to the lower ZERO sheet. Each primitive lower zero-sheet point has exactly p^2 lifts to each specified upper sheet, since its next digit is one nonzero linear functional in three variables for any odd p. Enumeration includes p=3; the smooth count alone cannot distinguish that prime. Replacing the faulty target by the zero sheet removes the contradiction. The eta=0 census survives. This defect concerns the sheet map, and does not decide the stabilizer, chiral polynomials or mod-3125 spectral bounds."
+}

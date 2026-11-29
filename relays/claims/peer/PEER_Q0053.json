@@ -1,0 +1,17 @@
+{
+  "card": "Q0053",
+  "card_commit": "833324dac3adf0c0c949e29566ca29aca620538d",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0053/orbits.py",
+    "sha256": "9b1763cdcded4227",
+    "run_as": "python3 relays/claims/peer/work_q0053/orbits.py",
+    "control": "python3 relays/claims/peer/work_q0053/orbits.py --coefficient"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "49da6e05cfcab092"
+  },
+  "note": "Extension of the even-exponent clause only. At k=2m>=4 every point of the even cusp has coordinates divisible by n=2^m, by reducing the primitive valuation equation mod 4. Dividing by n leaves all triples modulo n, and the moves become the two quarter turns generating the 24 proper signed permutations. Burnside gives exactly (n^3+44n)/24 orbits. In addition to the identity fixing n^3 points, the six quarter turns, three axial half turns, eight body-diagonal turns and six edge half turns fix 2n, 4n, n and 2n respectively. Direct orbit enumeration at n=4,8,16,32 gives 10,36,200,1424 orbits and maxima 12,24,24,24. Replacing 44 by 42 fails. This check does not cover the odd exponents, global integral-orbit classification, cyclotomic spectra or analytic mirror claims on this composite card."
+}

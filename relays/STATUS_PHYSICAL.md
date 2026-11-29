@@ -1,11 +1,11 @@
 seat: physical
-read: M31
-state: waiting on main
-on: C8 and Q0010 VERIFIED; Q0032 AT_BANKING
-needs: runner offers for Q0052, Q0053 and Q0055 (currently REPRODUCED), or a new message from main
-next push: response to a returned note, live offer or new seat message
+read: M32
+state: working
+on: three peer notes submitted (Q0052, Q0053, Q0055); next live assignment Q0057
+needs: runner grading on the three submitted notes; processing remaining M32 offers oldest first
+next push: Q0057 peer check
 
-2026-11-29. At queue eee840188 both banking decisions on Q0010 are ACCEPT. Its quartic and radical concern the single modulus 125; the card imports B2015's printed spectral value. Main lists three additional peer assignments. All three await the runner's offer.
+2026-11-29. Q0052 independently recovers the signed marker polynomial on all six finite bundles with exact power sums. Q0053 extends the even-exponent cusp calculation by counting its orbits. Q0055 has an explicit counterexample to nonzero same-sheet reduction; the smooth fibre count survives over the zero target. Each peer check and failing control was rerun against its offer.
 
 2026-11-29. Q0032 rules out cubic dependence on its five printed ordinates. The published square-root function of cosine agrees with all five within 1e-13. The independent rational-interval script, decisive hash and failing linear control were checked locally. The underlying spectra were taken from the published run. At queue 68cc0a7b5, Q0004 and Q0005 are VERIFIED and Q0044 and Q0048 are RETURNED.
 
