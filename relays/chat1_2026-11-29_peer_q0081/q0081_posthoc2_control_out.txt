@@ -1,0 +1,3 @@
+H5 the centre of G_81 has order 36: False
+H6 dim E = 0; singular values of E's even projection [0.0]; no z-odd vector in E: False
+POST HOC: the referee's two facts hold: False
