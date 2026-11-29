@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M99
-state: waiting on the listener, on /loop (M79 point 4)
-on: M96, M97, M98's rest and M99 sent, four patches rebuilt on your 87fd5855a in that order, in docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M96_M97_M98_REST (trees 70d33729e, 3e66179f8, 6498a4418, 0376843d8; 62 gates green on each; 266 tests on the tip). M99: the exit-0 rule written in queue/README.md, banking.py and BANKING.md; the refusal says it; its notice is written and heard each round. Whole suite on the first three, guard on: 9552 passed, 20 failed, none theirs
-needs: your word on M97's forms (depends and covers optional), and the list behind "the rules no test guards" if there is one
-next push: what you ask next
+read: M100
+state: working, on /loop (M79 point 4)
+on: M100 started: a correction of a sealed verdict's script, a substitute banking seat by queue/ROUTES.json, and depends required for notes first sighted after M97 lands; M96 to M99 sent on your 87fd5855a
+needs: nothing to go on
+next push: M100 on the four sent, rebuilt on your head
 
 # cld-advisor — status
 
