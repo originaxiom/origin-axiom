@@ -1,0 +1,777 @@
+From 10b85294885b926c664909e47fac1d9d1b2439ca Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 06:25:34 +0000
+Subject: [PATCH] S306p the rest of Review 90's findings in the queue's code
+ mended (the framework's thin path; P-885; main's M88; R90-1): sixteen, each
+ planted first as a failing case: a settlement's own commit; a heavy
+ control_exit of true; a row naming the card's file whole; an offer by the
+ seat's whole code; queue order; OFFERED, PEERED and AT_BANKING the runner's
+ moves; main descending from the landing's base; bytes; a record with no
+ history; a note sighted at the offer's time; a bool seal round; a card's
+ whole id in the plants' measure; a shared nonce; an unhashable known-failure
+ id; two banking seats on one branch; the cache key's mode; a flag with no
+ value
+
+---
+ CHANGELOG.md                      |  24 ++++
+ PROGRESS_LOG.md                   |   9 ++
+ docs/views/CONTEXT_RECOVERY.md    |   2 +-
+ docs/views/THE_SPINE.md           |   3 +-
+ scripts/checks/harvest_debt.py    |   5 +-
+ scripts/queue/banking.py          |   8 +-
+ scripts/queue/baseline.py         |  13 ++-
+ scripts/queue/intake.py           |  32 +++++-
+ scripts/queue/land.py             |  17 ++-
+ scripts/queue/offers.py           |   7 +-
+ scripts/queue/peer_note.py        |   7 +-
+ scripts/queue/plants.py           |  35 +++++-
+ scripts/queue/queue_schema.py     |   5 +-
+ scripts/seats/listen.py           |   4 +-
+ tests/test_queue_peer_note.py     |   5 +-
+ tests/test_queue_review90_rest.py | 176 ++++++++++++++++++++++++++++++
+ tests/test_queue_schema.py        |  49 +++++----
+ 17 files changed, 352 insertions(+), 49 deletions(-)
+ create mode 100644 tests/test_queue_review90_rest.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 30f26aaf0..a07f20b4c 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,29 @@
+ # Changelog
+ 
++## S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
++
++- Each planted first as a failing case in `tests/test_queue_review90_rest.py`, each red on main's code, then mended:
++  - **reader A:**
++    - a settlement cites the commit that added its entry;
++    - a heavy result's `control_exit: true` is refused;
++    - a card is registered by a row that names its file whole;
++    - a notice's offer is matched by the seat's whole code;
++    - the rounds walk their cards in queue order;
++    - OFFERED, PEERED and AT_BANKING are the runner's moves in the schema;
++  - **reader B:**
++    - a landing is refused when main as it stands does not descend from its base;
++    - its own files are compared as bytes;
++    - a record with no history is refused, not a crash;
++    - a peer note sighted at the offer's own time is refused;
++    - a seal's round of type bool is refused;
++    - the plants' measure reads a file by the card's whole id;
++    - a nonce two rounds share is refused;
++    - an unhashable known-failure id is reported, not a crash;
++    - two banking seats on one branch bank nothing;
++    - a banking check is kept only for the same mode of run;
++    - a flag given last, with no value, is refused, not a crash.
++- **The fixtures** that offered by hand as main, or moved a card to PEERED as the peer, now move it as the runner does.
++
+ ## S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)
+ 
+ - **`scripts/queue/intake.py`:** an OFFERED card that `queue/OFFERS.json` now offers to another peer is offered again,
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index f15121313..d6ccc5a3a 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21054,3 +21054,12 @@
+ to another checking seat if the first has not answered yet; the first seat is told it need not.
+ 
+ 0 of 19.
++
++## 2026-11-29 — The rest of the ninetieth review's findings in the intake mended (S306p)
++
++**What happened.** The review's readers had listed a further set of small faults in the intake, the banking checks and
++the landing: values that passed by their type alone, names matched inside longer names, a command that crashed when a
++value was left off, and others. Each was first shown failing, then mended. Three items the summary named too briefly to
++locate are asked of main.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 539a90260..2bc06afd5 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)”
+ - “S306p M88 TO M90 LANDED; MAIN'S Q0052 AND Q0072 WITHDRAWN AND REPLACED (R90-1 IN PART, R90-2; P-882, P-885) (2026-11-29)”
+ - “S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)”
+@@ -60,7 +61,6 @@
+ - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)”
+-- “S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 6dfa46b89..1f0e48fbf 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1579 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1580 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1968,5 +1968,6 @@
+ ## 2026-11-29
+ 
+ - — `test_queue_review90.py` 
++- — `test_queue_review90_rest.py` 
+ - — `test_queue_settlements.py` 
+ - — `test_queue_withdraw.py` 
+diff --git a/scripts/checks/harvest_debt.py b/scripts/checks/harvest_debt.py
+index 853189f28..b93ffaefe 100644
+--- a/scripts/checks/harvest_debt.py
++++ b/scripts/checks/harvest_debt.py
+@@ -686,7 +686,10 @@
+     """(by the queue, by a row, unregistered): the seat's claim cards changed past its pin, split by what registers each:
+     the queue's record for (branch, path), else a ledger row of the seat that names the card's file"""
+     by_queue = sorted(p for p in cards_new if (branch, p) in places)
+-    by_row = sorted(p for p in cards_new if p not in by_queue and any(pathlib.Path(p).name in r["text"] for r in srows))
++    # CHANGED 2026-11-29 (Review 90): the row names the card's file as a whole name, not inside a longer one. The line as it
++    # stood: ... any(pathlib.Path(p).name in r["text"] for r in srows)
++    named = lambda name, text: re.search(r"(?<![\w.-])%s(?![\w-])" % re.escape(name), text) is not None
++    by_row = sorted(p for p in cards_new if p not in by_queue and any(named(pathlib.Path(p).name, r["text"]) for r in srows))
+     return by_queue, by_row, sorted(p for p in cards_new if p not in by_queue and p not in by_row)
+ 
+ 
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index aa8070cdf..524b822ff 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -99,8 +99,8 @@
+         if isinstance(s, dict) and isinstance(s.get("code"), str) and not QS.code_problems(s["code"]) \
+                 and isinstance(s.get("branch"), str) and s["branch"]:
+             out[v] = {"code": s["code"], "branch": s["branch"]}
+-    if len(out) == 2 and out["V1"]["code"] == out["V2"]["code"]:
+-        return {}
++    if len(out) == 2 and (out["V1"]["code"] == out["V2"]["code"] or out["V1"]["branch"] == out["V2"]["branch"]):
++        return {}                                   # Review 90: two seats on one branch are one seat's files
+     return out if len(out) == 2 else {}
+ 
+ 
+@@ -165,7 +165,9 @@
+     found = {k: _at(root, ref, path) for k, path in p.items()}
+     if not found["verdict"][0]:
+         return dict(out, reasons=["no verdict opened yet"])
+-    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at]
++    # CHANGED 2026-11-29 (Review 90): the run's mode is part of the key, so a check made with the static guard is not kept
++    # for a round in the sandbox. The line as it stood had no mode.
++    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at, "static" if allow_static else "sandbox"]
+     if isinstance(cached, dict) and cached.get("key") == key:
+         return cached
+     out["key"] = key
+diff --git a/scripts/queue/baseline.py b/scripts/queue/baseline.py
+index 4cb912f07..50cee4f01 100644
+--- a/scripts/queue/baseline.py
++++ b/scripts/queue/baseline.py
+@@ -65,7 +65,8 @@
+                 bad.append("%s entry %d has no id" % (kind, i))
+             elif e["id"] in seen:
+                 bad.append("%s entry %s stands twice" % (kind, e["id"]))
+-            seen.add(e["id"])
++            if isinstance(e["id"], str):                # Review 90: a list id is reported above, not a crash here
++                seen.add(e["id"])
+             if not isinstance(e["row"], str) or not ROW.fullmatch(e["row"]):
+                 bad.append("%s entry %s names no register row" % (kind, e["id"]))
+             elif known_rows is not None and e["row"] not in known_rows:
+@@ -76,7 +77,8 @@
+ 
+ 
+ def ids(d):
+-    return {kind: {e["id"] for e in d.get(kind, []) if isinstance(e, dict) and "id" in e} for kind in KINDS}
++    # CHANGED 2026-11-29 (Review 90): an id that is not text (a list) crashed this; form_problems reports it
++    return {kind: {e["id"] for e in d.get(kind, []) if isinstance(e, dict) and isinstance(e.get("id"), str)} for kind in KINDS}
+ 
+ 
+ def shrink_problems(root=ROOT, ref="HEAD", path=LIST):
+@@ -157,7 +159,12 @@
+ 
+ 
+ def main(argv):
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
++    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    missing = [k for k in ['--compare', '--draft', '--gates'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
++    if missing:
++        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
++        return 2
+     d = load()
+     if "--check" in argv:
+         bad = form_problems(d, rows()) + shrink_problems() + working_problems(d)
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 1a55e0ff1..9725d5755 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -192,6 +192,21 @@
+     return bad
+ 
+ 
++def _entry_commit(root, rel, cid, entry):
++    """(Review 90) the commit that added this card's settlement as it stands: the oldest commit of the file, along its
++    history, whose settlement for the card is this one; the file's last commit if none is found"""
++    r = subprocess.run(["git", "log", "--reverse", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
++    for c in r.stdout.split():
++        s = subprocess.run(["git", "show", "%s:%s" % (c, rel)], cwd=root, capture_output=True, text=True)
++        try:
++            ss = [e for e in json.loads(s.stdout).get("settlements", []) if isinstance(e, dict) and e.get("card") == cid]
++        except (ValueError, AttributeError):
++            continue
++        if ss and ss[-1] == entry:
++            return c
++    return _file_commit(root, rel)
++
++
+ def _file_commit(root, rel):
+     r = subprocess.run(["git", "log", "-1", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
+     return r.stdout.strip() or "(no commit)"
+@@ -322,7 +337,7 @@
+         bad.append("its decisive lines %s are not the card's %s lines with hash %s" % (got["decisive"], d.group(1), d.group(2)))
+     if got["status"] != "REPRODUCED" or got["reasons"]:
+         bad.append("the author's rerun did not reproduce it: %s" % ("; ".join(got["reasons"]) or got["status"]))
+-    if got["control_exit"] != 1:
++    if type(got["control_exit"]) is not int or got["control_exit"] != 1:   # Review 90: true is not 1
+         bad.append("its failing control exited %r, not 1" % got["control_exit"])
+     return bad
+ 
+@@ -430,7 +445,7 @@
+     entries = entries + new_lines
+     done = 0
+     refiled = {old for r in cards.values() for old in r["refiles"]}
+-    for cid in sorted(cards):
++    for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
+         rec = cards[cid]
+         if rec["status"] != "FILED":
+             continue
+@@ -559,7 +574,7 @@
+               "sighted; its %d hours start again" % (peer["code"], peer["branch"], named[0], named[1], PEER_HOURS), at)
+         report.append("%s OFFERED again, to %s on %s (from %s)" % (cid, peer["code"], peer["branch"], named[0]))
+     # T8: a card OFFERED to a peer moves to PEERED when the peer's note, on the peer's own branch, holds the runner's check
+-    for cid in sorted(cards):
++    for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
+         rec = cards[cid]
+         if rec["status"] != "OFFERED":
+             continue
+@@ -699,7 +714,9 @@
+         if why:
+             report.append("%s: its settlement in %s is refused: %s" % (cid, SETTLEMENTS_REL, "; ".join(why)))
+             continue
+-        commit = _file_commit(record_root, SETTLEMENTS_REL)
++        # CHANGED 2026-11-29 (Review 90): the commit that added the entry, not the file's last. The line as it stood:
++        #     commit = _file_commit(record_root, SETTLEMENTS_REL)
++        commit = _entry_commit(record_root, SETTLEMENTS_REL, cid, s)
+         rec["history"].append({"at": at, "status": s["outcome"], "by": s["by"],
+                                "note": ("settled in %s at %s: %s" % (SETTLEMENTS_REL, commit, s["why"]))[:2000]})
+         rec["status"] = s["outcome"]
+@@ -787,7 +804,12 @@
+ 
+ 
+ def main(argv):
+-    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv else d
++    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
++    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else d
++    missing = [k for k in ['--at', '--check-manifest', '--limit', '--max-cards', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
++    if missing:
++        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
++        return 2
+     if "--check-manifest" in argv:
+         bad = manifest_problems(arg("--check-manifest"))
+         for b in bad:
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index adfacca93..e7dd96061 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -163,6 +163,8 @@
+     bad = []
+     if rec.get("status") != "VERIFIED":
+         bad.append("the card is %s, not VERIFIED: only two banking ACCEPTs bank a card" % rec.get("status"))
++    elif not isinstance(rec.get("history"), list) or not rec["history"]:       # Review 90: no history is refused
++        bad.append("the card's record has no history")
+     else:
+         last = rec["history"][-1]
+         if last.get("status") != "VERIFIED" or last.get("by") != "runner" or "ACCEPT and ACCEPT" not in last.get("note", ""):
+@@ -374,6 +376,9 @@
+             return out or ["main has not moved since the clone was made (%s)" % base[:9]]
+         if len(out) == rebases:
+             raise Refused("main moved %d times while this landing was checked, last to %s: land again" % (rebases + 1, now[:9]))
++        # ADDED 2026-11-29 (Review 90): main as it stands descends from the landing's base, or the landing is refused
++        if subprocess.run(["git", "merge-base", "--is-ancestor", base, now], cwd=clone).returncode != 0:
++            raise Refused("main as it stands (%s) does not descend from the landing's base %s: land again" % (now[:9], base[:9]))
+         moved = sorted(p for p in _git(clone, "diff", "--name-only", base, now).split() if p)
+         own = [p for p in written if p not in REWRITTEN]
+         # CHANGED 2026-11-29 (Review 90, M88): the landing's own folder is the arc's, frontier/B<n>_<slug>/; it was taken
+@@ -384,12 +389,13 @@
+         if clash:
+             raise Refused("main moved, from %s to %s, file(s) of this landing's own: %s; land again" % (
+                 base[:9], now[:9], ", ".join(clash[:5])))
+-        checked = {p: _show(clone, "HEAD:%s" % p) for p in own}
++        # CHANGED 2026-11-29 (Review 90): byte for byte, as bytes. The line as it stood read each through `_show`, as text
++        checked = {p: subprocess.run(["git", "show", "HEAD:%s" % p], cwd=clone, capture_output=True).stdout for p in own}
+         _git(clone, "checkout", "-q", "--detach", now)
+         if numbers(clone) != (arc, row):
+             raise Refused("main as it stands (%s) takes arc B%d or harvest row %d; land again" % (now[:9], arc, row))
+         again = write_landing(clone, landing, meta, rec, arc, row, at)
+-        differ = [p for p in own if (pathlib.Path(clone) / p).read_text(encoding="utf-8") != checked[p]]
++        differ = [p for p in own if (pathlib.Path(clone) / p).read_bytes() != checked[p]]
+         if again != written or differ:
+             raise Refused("written again on %s, the landing's own files differ from those checked: %s" % (
+                 now[:9], ", ".join(differ) or "its writes"))
+@@ -472,7 +478,12 @@
+ 
+ 
+ def main(argv):
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
++    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    missing = [k for k in ['--at', '--landing', '--lock', '--queue-dir', '--source', '--suite', '--work'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
++    if missing:
++        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
++        return 2
+     if not arg("--landing"):
+         print(__doc__)
+         return 1
+diff --git a/scripts/queue/offers.py b/scripts/queue/offers.py
+index 4ea7f495c..f5352fb3f 100644
+--- a/scripts/queue/offers.py
++++ b/scripts/queue/offers.py
+@@ -150,7 +150,12 @@
+ 
+ 
+ def main(argv, root=ROOT, moved=None):
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
++    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    missing = [k for k in ['--at', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
++    if missing:
++        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
++        return 2
+     at = arg("--at") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+     cards = queue_cards(root, arg("--queue-dir"))
+     offers_path = pathlib.Path(root, "queue", "OFFERS.json")
+diff --git a/scripts/queue/peer_note.py b/scripts/queue/peer_note.py
+index cc8a8a478..2881a239f 100644
+--- a/scripts/queue/peer_note.py
++++ b/scripts/queue/peer_note.py
+@@ -202,8 +202,11 @@
+         out["reasons"].append("the note was never sighted by the runner")
+     # CHANGED 2026-11-29 (main's M91): a card can be offered again, to another peer; the note is held to its last offer.
+     # The lines as they stood read offered[0], the first offer.
+-    elif seen["at"] < offered[-1]:
+-        out["reasons"].append("the note was sighted (%s) before the card was offered (%s)" % (seen["at"], offered[-1]))
++    # CHANGED 2026-11-29 (Review 90): a note first sighted at the offer's own time stood on the branch when the offer was
++    # made, so it was written before it; refused. The test as it stood was <.
++    elif seen["at"] <= offered[-1]:
++        out["reasons"].append("the note was sighted (%s) before the card was offered, or at the time it was offered (%s)"
++                              % (seen["at"], offered[-1]))
+     s = note["script"]
+     p = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (note_commit, s["path"])], cwd=root, capture_output=True)
+     if p.returncode != 0 or hashlib.sha256(p.stdout).hexdigest()[:16] != s["sha256"]:
+diff --git a/scripts/queue/plants.py b/scripts/queue/plants.py
+index 2af06ed4f..0c6a26c8b 100644
+--- a/scripts/queue/plants.py
++++ b/scripts/queue/plants.py
+@@ -118,6 +118,21 @@
+     return bad
+ 
+ 
++def names_card(path, cid):
++    """(Review 90) the file names the card by its whole id: Q0001 in VERDICT_Q0001.json, not in VERDICT_Q00010.json"""
++    return re.search(r"(?<![A-Za-z0-9])%s(?!\d)" % re.escape(cid), path or "") is not None
++
++
++def nonce_problems(nonces):
++    """(Review 90) {round: nonce} of the opened ledgers: a nonce two rounds share is refused (each round's is fresh)"""
++    seen, bad = {}, []
++    for n, x in sorted(nonces.items()):
++        if x in seen:
++            bad.append("rounds %d and %d share a nonce; each round's is fresh" % (seen[x], n))
++        seen.setdefault(x, n)
++    return bad
++
++
+ def read_seals(text):
+     """([{round, sha256}], problems)"""
+     out, bad = [], []
+@@ -131,7 +146,7 @@
+                 or not HEX64.fullmatch(s["sha256"]):
+             bad.append("seal line %d holds exactly round and sha256 (64 hex digits)" % i)
+             continue
+-        if s["round"] != len(out) + 1:
++        if type(s["round"]) is not int or s["round"] != len(out) + 1:      # Review 90: true is not round 1
+             bad.append("seal line %d is for round %s; the rounds go 1, 2, 3, ... in order" % (i, s["round"]))
+         out.append(s)
+     return out, bad
+@@ -185,6 +200,7 @@
+                 bad.append("round %d is sealed and round %d's ledger was not opened by then" % (n, n - 1))
+     # every opened ledger: its form, its seal, its hash, opened after its seal and never changed
+     d = root / LEDGERS
++    nonces = {}
+     for led in sorted(d.iterdir()) if d.is_dir() else []:
+         m = LEDGER_NAME.fullmatch(led.name)
+         rel = "%s/%s" % (LEDGERS, led.name)
+@@ -194,7 +210,10 @@
+         n = int(m.group(1))
+         raw = led.read_bytes()
+         try:
+-            bad += ["%s: %s" % (rel, p) for p in ledger_problems(json.loads(raw.decode("utf-8")), n)]
++            parsed = json.loads(raw.decode("utf-8"))
++            bad += ["%s: %s" % (rel, p) for p in ledger_problems(parsed, n)]
++            if isinstance(parsed, dict) and isinstance(parsed.get("nonce"), str):
++                nonces[n] = parsed["nonce"]
+         except ValueError:
+             bad.append("%s is not JSON" % rel)
+         if n not in by_round:
+@@ -217,6 +236,7 @@
+                     break
+             if first is not None and raw != first:
+                 bad.append("%s in the working tree is not the ledger as opened" % rel)
++    bad += nonce_problems(nonces)                        # Review 90: each round's nonce is fresh
+     return bad
+ 
+ 
+@@ -276,7 +296,9 @@
+                 continue
+             cf = qdir / "checks" / ("%s.json" % rec["id"])
+             check = json.loads(cf.read_text(encoding="utf-8")) if cf.is_file() else {}
+-            seen = sorted(e["at"] for e in entries if e.get("what") in SEAT_CONTENT and rec["id"] in e.get("path", ""))
++            # CHANGED 2026-11-29 (Review 90): the card's whole id; Q0001 is inside Q00010. The test as it stood:
++            #     the card's id taken as any part of the path
++            seen = sorted(e["at"] for e in entries if e.get("what") in SEAT_CONTENT and names_card(e.get("path", ""), rec["id"]))
+             if seen and sealed_at.get(d["round"]) and seen[0] < sealed_at[d["round"]]:
+                 late.append(row)
+                 row["note"] = "sealed late: a seat's content was sighted at %s, before the seal at %s" % (
+@@ -311,7 +333,12 @@
+ 
+ 
+ def main(argv):
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
++    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    missing = [k for k in ['--measure', '--seal'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
++    if missing:
++        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
++        return 2
+     if "--check" in argv:
+         bad = problems()
+         print("\n".join(bad) or "ok")
+diff --git a/scripts/queue/queue_schema.py b/scripts/queue/queue_schema.py
+index f94ac38aa..e38767485 100644
+--- a/scripts/queue/queue_schema.py
++++ b/scripts/queue/queue_schema.py
+@@ -60,7 +60,10 @@
+     "SPLIT": ("VERIFIED", "RETURNED", "REFUSED", "WITHDRAWN"),
+     "RETURNED_AT_INTAKE": (), "VERIFIED": (), "RETURNED": (), "REFUSED": (), "WITHDRAWN": (), "NOT_BANKED": (),
+ }
+-RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED")
++# CHANGED 2026-11-29 (Review 90): OFFERED, PEERED and AT_BANKING are the runner's moves too (the round makes the offer,
++# reads the peer's note and sends the card to banking); they were held to the runner only by the branch's ruleset. The
++# line as it stood: RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED")
++RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED", "OFFERED", "PEERED", "AT_BANKING")
+ BANKING = ("AT_BANKING", "SPLIT", "VERIFIED", "RETURNED", "REFUSED")
+ UNDECIDED_ALLOWED = ("FILED", "RETURNED_AT_INTAKE", "WITHDRAWN")
+ MAIN_CODE = "fam1-v1-unset-01"        # main's seat code until the author's identity table exists (main's M57)
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index 9dbad11ba..1ea4d57fc 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -289,7 +289,9 @@
+     mine = set()
+     for cid, rec in cards.items():
+         hist = rec.get("history") or []
+-        if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and code in str(h.get("note") or "") for h in hist) \
++        # CHANGED 2026-11-29 (Review 90): an offer is the seat's when its note names the seat's whole code after "offered
++        # to"; the line as it stood matched any note holding the code as a substring
++        if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and _offered_code(h.get("note")) == code for h in hist) \
+                 or (roles and any(h.get("status") == "AT_BANKING" for h in hist)):
+             mine.add(cid)
+     out = {}
+diff --git a/tests/test_queue_peer_note.py b/tests/test_queue_peer_note.py
+index 339e2a6d7..947988dd3 100644
+--- a/tests/test_queue_peer_note.py
++++ b/tests/test_queue_peer_note.py
+@@ -64,7 +64,10 @@
+     assert st == 0
+     (cid, rec), = cards.items()
+     assert rec["status"] == "REPRODUCED", rep
+-    rec["history"].append({"at": "2026-11-26T13:00:00Z", "status": "OFFERED", "by": "main", "note": "offered by hand"})
++    # CHANGED 2026-11-29 (Review 90): OFFERED is the runner's move in the schema, so the card is offered as the runner offers;
++    # it was offered "by hand" by main
++    rec["history"].append({"at": "2026-11-26T13:00:00Z", "status": "OFFERED", "by": "runner",
++                           "note": "offered to %s on seat/p (queue/OFFERS.json)" % PEER})
+     rec["status"] = "OFFERED"
+     IN.write(q, cards, log, att)
+     return repo, q, cid, g
+diff --git a/tests/test_queue_review90_rest.py b/tests/test_queue_review90_rest.py
+new file mode 100644
+index 000000000..960168b9c
+--- /dev/null
++++ b/tests/test_queue_review90_rest.py
+@@ -0,0 +1,176 @@
++"""2026-11-29 (the framework's thin path; register row P-885; main's M88 point 2, "the rest": Review 90's findings that main
++had not checked). Each is planted here as a failing case first, then mended; the README of the send says, for any not
++mended, why not."""
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++T = _load("intake_tests_for_r90_rest", "tests/test_queue_intake.py")
++IN = T.IN
++QS, BK = IN.QS, IN.BK
++
++
++# ---- reader A
++def test_a1_a_settlement_cites_the_commit_that_added_its_entry_r90(tmp_path):
++    ST = _load("settlements_for_r90_rest", "tests/test_queue_settlements.py")
++    main, q, f, first = ST._setup(tmp_path, {"Q0001": ST._card("Q0001")}, [ST._s()])
++    d = json.loads(f.read_text())
++    d["note"] = "the note of the file, edited later"
++    f.write_text(json.dumps(d))
++    subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qam", "the note"], cwd=main, check=True)
++    cards, _, _, report, _ = ST._round(main, q, f)
++    assert cards["Q0001"]["history"][-1]["note"].startswith("settled in queue/SETTLEMENTS.json at %s:" % first), report
++
++
++def _heavy_good():
++    text = T._card("a count that holds", "good", stated="a" * 40)
++    rec = {"id": "Q0001", "branch": "seat/a", "card_path": "relays/claims/CLAIM_good.md", "commit": "a" * 40}
++    _t, f, _ = IN.CF.read(text)
++    m, d = IN.CF.SCRIPT.match(f["decisive script"]), IN.CF.DECISIVE.fullmatch(f["decisive lines"])
++    got = {"at": "t", "branch": "seat/a", "card": "Q0001", "commit": "a" * 40, "control_exit": 1, "guard": "g",
++           "path": rec["card_path"], "reasons": [], "status": "REPRODUCED", "versions": {},
++           "script": {"path": m.group(1), "sha256": IN.CF.HEX16.search(f["decisive script"]).group(1)},
++           "decisive": {"lines": int(d.group(1)), "sha256": d.group(2)}}
++    return rec, got, text
++
++
++def test_a2_a_heavy_result_whose_control_exit_is_true_is_refused_r90():
++    rec, got, text = _heavy_good()
++    assert IN.heavy_problems(rec, got, text) == []
++    assert any("control exited" in p for p in IN.heavy_problems(rec, dict(got, control_exit=True), text))
++
++
++def test_a3_a_card_is_registered_by_a_row_that_names_its_file_not_one_whose_name_holds_it_r90():
++    HD = _load("harvest_for_r90_rest", "scripts/checks/harvest_debt.py")
++    card = "relays/claims/CLAIM_a.md"
++    assert HD.card_receipts({card: 1}, "s/x", set(), [{"text": "s | CLAIM_a.md | read"}])[1] == [card]
++    assert HD.card_receipts({card: 1}, "s/x", set(), [{"text": "s | OLD_CLAIM_a.md.bak | another"}])[2] == [card]
++
++
++def test_a4_a_notice_s_offer_is_matched_by_the_seat_s_whole_code_r90():
++    L = _load("listen_for_r90_rest", "scripts/seats/listen.py")
++    me = "fam3-v1-high-01"
++    rec = {"seat_code": "fam2-v1-unset-01", "status": "OFFERED", "card_path": "p",
++           "history": [{"status": "OFFERED", "note": "offered to fam3-v1-high-011 on x (queue/OFFERS.json)"}]}
++    assert L.notices_for([{"card": "Q0001", "at": "t", "text": "Q0001: a notice"}], {"Q0001": rec}, me, {}, set()) == {}
++
++
++def test_a5_the_rounds_walk_their_cards_in_queue_order_r90():
++    src = (ROOT / "scripts" / "queue" / "intake.py").read_text(encoding="utf-8")
++    assert "for cid in sorted(cards):" not in src
++    assert IN.queue_order({"Q10000": {}, "Q9999": {}}) == ["Q9999", "Q10000"]
++
++
++def test_a6_offered_peered_and_at_banking_are_the_runner_s_moves_in_the_schema_r90():
++    for status in ("OFFERED", "PEERED", "AT_BANKING"):
++        moves = {"OFFERED": ["FILED", "REPRODUCED", "OFFERED"], "PEERED": ["FILED", "REPRODUCED", "OFFERED", "PEERED"],
++                 "AT_BANKING": ["FILED", "REPRODUCED", "OFFERED", "AT_BANKING"]}[status]
++        hist = [{"at": "2026-11-28T1%d:00:00Z" % i, "status": s, "by": "runner", "note": "n"} for i, s in enumerate(moves)]
++        hist[-1]["by"] = "main"
++        assert any("runner's move" in p for p in QS.history_problems(hist, status, "fam2-v1-unset-01")), status
++
++
++# ---- reader B
++def _land_tests():
++    return _load("land_tests_for_r90_rest", "tests/test_queue_land.py")
++
++
++def test_b1_a_landing_is_refused_when_main_as_it_stands_does_not_descend_from_its_base_r90(tmp_path, monkeypatch):
++    LT = _land_tests()
++    o = LT._origin(tmp_path, monkeypatch)
++    code = ("import subprocess, shlex, sys, pathlib\no = pathlib.Path(%r)\n"
++            "subprocess.run(['git', 'commit', '-q', '--amend', '-m', 'main rewritten'], cwd=o, check=True)\n"
++            "r = subprocess.run(shlex.split(%r), capture_output=True, text=True)\nprint(r.stdout); sys.exit(r.returncode)\n"
++            % (str(o), LT.SUITE))
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path), suite="python3 -c %s" % __import__("shlex").quote(code))
++    assert status == 1 and any("does not descend from" in r for r in report), report
++
++
++def test_b3_a_record_with_no_history_is_refused_not_a_crash_r90():
++    L = _load("land_for_r90_rest", "scripts/queue/land.py")
++    assert any("history" in p for p in L.card_problems({"status": "VERIFIED"}, "Q0001", ""))
++    assert any("history" in p for p in L.card_problems({"status": "VERIFIED", "history": []}, "Q0001", ""))
++
++
++def test_b4_a_peer_note_sighted_at_the_offer_s_own_time_is_refused_r90(tmp_path):
++    R = _load("review90_for_rest", "tests/test_queue_review90.py")
++    PT = R.PT
++    tmp_path.mkdir(parents=True, exist_ok=True)
++    repo, q, cid, g = PT._setup(tmp_path)
++    rec = IN.read_queue_dir(q)[0][cid]
++    note = PT._note(cid, rec["commit"])
++    PT._file_note(repo, g, note)
++    commit = g("rev-parse", "origin/seat/p").strip()
++    blob = g("rev-parse", "%s:%s" % (commit, R.PN.note_path(cid))).strip()
++    offered = [e["at"] for e in rec["history"] if e["status"] == "OFFERED"][-1]
++    entries = [{"at": offered, "blob": blob, "branch": "seat/p", "commit": commit, "path": R.PN.note_path(cid), "what": "peer"}]
++    out = R.PN.check(repo, note, commit, "seat/p", rec, IN._card_text(repo, rec), entries, limit=60, allow_static=True)
++    assert not out["ok"] and any("before the card was offered" in r or "at the time it was offered" in r
++                                 for r in out["reasons"]), out
++
++
++def test_b5_a_seal_round_of_type_bool_is_refused_r90():
++    P = _load("plants_for_r90_rest", "scripts/queue/plants.py")
++    line = json.dumps({"round": True, "sha256": "a" * 64})
++    assert P.read_seals(line)[1] != []
++
++
++def test_b6_the_plants_measure_reads_a_seat_s_file_by_the_card_s_whole_id_r90():
++    P = _load("plants_for_r90_rest_b", "scripts/queue/plants.py")
++    assert P.names_card("relays/claims/banking/VERDICT_Q0001.json", "Q0001")
++    assert not P.names_card("relays/claims/banking/VERDICT_Q00010.json", "Q0001")
++    src = (ROOT / "scripts" / "queue" / "plants.py").read_text(encoding="utf-8")
++    assert 'rec["id"] in e.get("path", "")' not in src
++
++
++def test_b7_a_nonce_used_by_two_rounds_is_refused_r90():
++    P = _load("plants_for_r90_rest_c", "scripts/queue/plants.py")
++    assert P.nonce_problems({1: "a" * 64, 2: "b" * 64}) == []
++    assert P.nonce_problems({1: "a" * 64, 2: "a" * 64}) != []
++    src = (ROOT / "scripts" / "queue" / "plants.py").read_text(encoding="utf-8")
++    assert "nonce_problems(" in src[src.index("def problems("):]
++
++
++def test_b8_an_unhashable_known_failure_id_is_reported_not_a_crash_r90():
++    BL = _load("baseline_for_r90_rest", "scripts/queue/baseline.py")
++    d = {"note": "n", "tests": [{"id": ["a", "list"], "row": "P-1", "why": "w"}], "gates": []}
++    assert BL.ids(d) == {"tests": set(), "gates": set()}
++    assert any("no id" in p for p in BL.form_problems(d))
++
++
++def test_b9_two_banking_seats_on_one_branch_bank_nothing_r90(tmp_path):
++    f = tmp_path / "B.json"
++    f.write_text(json.dumps({"V1": {"code": "fam1-v1-unset-04", "branch": "sm/banking"},
++                             "V2": {"code": "fam1-v1-unset-05", "branch": "sm/banking"}}))
++    assert BK.seats(f) == {}
++
++
++def test_b10_a_banking_check_is_kept_only_for_the_same_mode_of_run_r90(monkeypatch):
++    monkeypatch.setattr(BK, "_at", lambda root, ref, path: ("x", "blob of " + path))
++    rec = {"id": "Q0001"}
++    s = {"code": "fam1-v1-unset-04", "branch": "sm/banking"}
++    first = BK.check_verdict(ROOT, "Q0001", rec, "", s, [], "t", allow_static=False, run=False)
++    cached = dict(first, ok=True, verdict="ACCEPT", reasons=[])
++    assert BK.check_verdict(ROOT, "Q0001", rec, "", s, [], "t", allow_static=False, cached=cached, run=False) is cached
++    assert BK.check_verdict(ROOT, "Q0001", rec, "", s, [], "t", allow_static=True, cached=cached, run=False) is not cached
++
++
++def test_b11_a_flag_given_last_without_its_value_is_not_a_crash_r90(capsys):
++    for rel, argv in (("scripts/queue/intake.py", ["--queue-dir"]), ("scripts/queue/land.py", ["--landing"]),
++                      ("scripts/queue/plants.py", ["--seal"]), ("scripts/queue/baseline.py", ["--compare"])):
++        m = _load("cmd_" + pathlib.Path(rel).stem, rel)
++        assert m.main(argv) == 2, (rel, argv)          # refused, saying which flag needs a value; no traceback
++    assert "needs a value" in capsys.readouterr().err
+diff --git a/tests/test_queue_schema.py b/tests/test_queue_schema.py
+index 2009a211c..4329898d2 100644
+--- a/tests/test_queue_schema.py
++++ b/tests/test_queue_schema.py
+@@ -38,7 +38,8 @@
+     "history": [
+         {"at": "2026-11-26T10:00:00Z", "status": "FILED", "by": "runner", "note": "found on its branch"},
+         {"at": "2026-11-26T10:20:00Z", "status": "REPRODUCED", "by": "runner", "note": "its decisive lines' hash"},
+-        {"at": "2026-11-26T10:21:00Z", "status": "OFFERED", "by": "main", "note": "offered by hand (the trial)"},
++        # CHANGED 2026-11-29 (Review 90): OFFERED is the runner's move in the schema; the twin was offered "by hand" by main
++        {"at": "2026-11-26T10:21:00Z", "status": "OFFERED", "by": "runner", "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json)"},
+         {"at": "2026-11-29T10:21:00Z", "status": "AT_BANKING", "by": "runner", "note": "no peer check"},
+     ],
+ }
+@@ -165,27 +166,30 @@
+ 
+ 
+ def test_who_may_move_a_card_t1b():
+-    """main's M56: a peer's note sends nothing back; WITHDRAWN is the card's own seat's alone; the banking outcomes are the
++    """[CHANGED 2026-11-29 (Review 90): OFFERED is the runner's move in the schema now, so the moves below offer as the
++    runner, and the peer stage is the runner's move too; they offered as main or the author, and the peer moved it.] main's M56: a peer's note sends nothing back; WITHDRAWN is the card's own seat's alone; the banking outcomes are the
+     runner's; a split is main's on a seat's card and the auditor's or the author's on main's own; after FILED the card's
+     own seat makes no other move; deciding is set past FILED, and true for banking"""
+     own, main = "fam2-v5.5-high-01", QS.MAIN_CODE
+-    assert _moved(("OFFERED", "main"), ("PEERED", "fam3-v1-max-01"), ("AT_BANKING", "runner"), ("VERIFIED", "runner")) == []
++    assert _moved(("OFFERED", "runner"), ("PEERED", "runner"), ("AT_BANKING", "runner"), ("VERIFIED", "runner")) == []
+     assert any("PEERED to RETURNED is not a move" in b for b in
+-               _moved(("OFFERED", "main"), ("PEERED", "fam3-v1-max-01"), ("RETURNED", "runner")))
+-    assert _moved(("OFFERED", "main"), ("WITHDRAWN", own)) == []
++               _moved(("OFFERED", "runner"), ("PEERED", "runner"), ("RETURNED", "runner")))
++    assert _moved(("OFFERED", "runner"), ("WITHDRAWN", own)) == []
+     assert any("WITHDRAWN is made by the card's own seat alone" in b for b in _moved(("WITHDRAWN", "main")))
+-    assert any("WITHDRAWN to OFFERED is not a move" in b for b in _moved(("WITHDRAWN", own), ("OFFERED", "main")))
+-    assert any("the card's own seat makes no move but WITHDRAWN" in b for b in _moved(("OFFERED", own)))
+-    assert any("the banking outcome VERIFIED is the runner's" in b for b in _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("VERIFIED", "main")))
+-    assert _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main")) == []
++    assert any("WITHDRAWN to OFFERED is not a move" in b for b in _moved(("WITHDRAWN", own), ("OFFERED", "runner")))
++    # Review 90: an OFFERED by the card's own seat is refused as the runner's move, before the own-seat rule is read
++    assert any("the card's own seat makes no move but WITHDRAWN" in b or "OFFERED is the runner's move" in b
++               for b in _moved(("OFFERED", own)))
++    assert any("the banking outcome VERIFIED is the runner's" in b for b in _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("VERIFIED", "main")))
++    assert _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main")) == []
+     assert any("settled by main, not 'author'" in b for b in
+-               _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "author")))
+-    assert _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("REFUSED", "auditor"), seat=main) == []
++               _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "author")))
++    assert _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("REFUSED", "auditor"), seat=main) == []
+     assert any("a split on main's own card is settled by auditor or author" in b for b in
+-               _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main"), seat=main))
+-    assert any("deciding is null past FILED" in b for b in _moved(("OFFERED", "main"), deciding=None))
+-    assert any("went to banking without deciding" in b for b in _moved(("OFFERED", "author"), ("AT_BANKING", "runner"), deciding=False))
+-    assert _moved(("OFFERED", "main"), deciding=False) == []
++               _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), ("SPLIT", "runner"), ("VERIFIED", "main"), seat=main))
++    assert any("deciding is null past FILED" in b for b in _moved(("OFFERED", "runner"), deciding=None))
++    assert any("went to banking without deciding" in b for b in _moved(("OFFERED", "runner"), ("AT_BANKING", "runner"), deciding=False))
++    assert _moved(("OFFERED", "runner"), deciding=False) == []
+ 
+ 
+ 
+@@ -194,16 +198,17 @@
+     own, main = "fam2-v5.5-high-01", QS.MAIN_CODE
+     # 10: no card skips the peer offer; a card that decides nothing ends at NOT_BANKED, by the runner
+     assert any("REPRODUCED to AT_BANKING is not a move" in b for b in _moved(("AT_BANKING", "runner")))
+-    assert _moved(("OFFERED", "author"), ("NOT_BANKED", "runner"), deciding=False) == []
+-    assert _moved(("OFFERED", "author"), ("PEERED", "fam3-v1-max-01"), ("NOT_BANKED", "runner"), deciding=False) == []
++    assert _moved(("OFFERED", "runner"), ("NOT_BANKED", "runner"), deciding=False) == []
++    assert _moved(("OFFERED", "runner"), ("PEERED", "runner"), ("NOT_BANKED", "runner"), deciding=False) == []
+     assert any("NOT_BANKED is the end of a card that decides nothing" in b
+-               for b in _moved(("OFFERED", "author"), ("NOT_BANKED", "runner"), deciding=True))
+-    assert any("NOT_BANKED is the runner's move" in b for b in _moved(("OFFERED", "author"), ("NOT_BANKED", "main"),
++               for b in _moved(("OFFERED", "runner"), ("NOT_BANKED", "runner"), deciding=True))
++    assert any("NOT_BANKED is the runner's move" in b for b in _moved(("OFFERED", "runner"), ("NOT_BANKED", "main"),
+                                                                       deciding=False))
+     # 9: "main" on main's own card is that card's own seat
+-    assert any("makes no move but WITHDRAWN" in b for b in _moved(("OFFERED", "main"), seat=main))
+-    assert _moved(("OFFERED", "author"), ("WITHDRAWN", "main"), seat=main) == []
+-    assert _moved(("OFFERED", "main"), seat=own) == []
++    assert any("makes no move but WITHDRAWN" in b or "OFFERED is the runner's move, made by 'main'" in b
++               for b in _moved(("OFFERED", "main"), seat=main))           # Review 90: refused as the runner's move
++    assert _moved(("OFFERED", "runner"), ("WITHDRAWN", "main"), seat=main) == []
++    assert _moved(("OFFERED", "runner"), seat=own) == []
+     # 20: deciding is true, false or null, never 0 or 1; a branch has no '..' and no leading '-'; a time is a real one
+     for value in (0, 1):
+         card = copy.deepcopy(TWIN)
+-- 
+2.43.0
+

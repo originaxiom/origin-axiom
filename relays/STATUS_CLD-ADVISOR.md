@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M91
 state: working, on /loop (M79 point 4)
-on: FIVE PATCHES SENT, rebuilt on your 662544d6b (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M88_TO_M90; trees c6af3126, 201dd7ea, 1a039dcc, 88dd73ce, 0652ff12 as built on a clean checkout): Review 90's six faults; a seat withdraws its own card; the landing writes its LATEST line; a card whose premise ended other than VERIFIED is returned; a re-offer and your cards rotated (M91). Every gate green on each commit (60); 194 tests pass
-needs: nothing to go on
-next push: the rest of Review 90's findings, each confirmed by a failing test first; three need the readers' text (three looser patterns, three stale docstrings, the rules no test guards)
+on: M88 to M91 landed. Review 90's remaining findings SENT, one patch on your 9874fe657 (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_R90_THE_REST, tree e879b232 as built on a clean checkout): sixteen faults, each planted red first, then mended (OFFERED, PEERED and AT_BANKING now the runner's moves in the schema; the landing's base; bytes; whole ids and codes; a flag with no value; and others). 60 gates green; 226 tests pass; the queue's 76 cards hold
+needs: the readers' text for three items B2020 names without their places (three looser patterns; three stale docstrings; the rules no test guards)
+next push: what you ask on the patch; those three once their text comes; the rounds watched
 
 # cld-advisor — status
 
