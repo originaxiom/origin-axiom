@@ -1,0 +1,22 @@
+{
+ "card": "Q0055",
+ "card_commit": "93c2213faed057e0f71f1717621ab82cd14f2257",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, reading the claim card alone as M71 allows, numerically where the card is exact (eigenvalues matched to 1e-7, integers exact). S: (|O_{3^k}|, |G_k|, |Stab(3, 3, 3)|) = (72, 216, 3), (648, 1944, 3), (5832, 52488, 9) for k = 3, 4, 5, and C lies in G_3. K_p = K_cusp^-3 (L^4 R^-4)^9 is trivial mod 81, has K_p(3, 3, 6) = (165, 84, 6), 972 fixed points and order 3. <C, K_p> has order 9, fixes (3, 3, 3) and is abelian; tau C tau = C^-1 and tau K_p tau = K_p^-1. B: the six bundles B_{j, m} = Ind_{H_5}^{G_5}(psi_{j, m}), m = 1, 2, are built on O_243 by coset words with psi(C^a K_p^b) = omega^(ja + mb), 'zero outside phase' read as no further phase. In every one, W_6 (q = 0 halved) has a common core of 1939 modes across the three C-sectors, and the remainders are M_0 = x(x^2 - 3)(x^2 - 6)^2 in q = j, M_+ = x^2(x^2 - 6) in q = j + m and M_- = (x^2 - 3)^2 in q = j - m. K: in B_{0, 1}, |A_243| = 243 and |K_27| = |[C, A_243]| = 27. The K_27-invariant part is consistent, 216-dimensional and W_6-invariant. An element of A_243 outside <K_27, K_p> splits it into two [24, 24, 24] blocks with no remainder and one [26, 23, 23] block with core 19 and remainders M_0, M_+, M_-. A: rho(A_243) on B_{0, 1}, diagonalised over its 72 orbits of 81, meets 207 characters filling 5832 dimensions. <L, R> acting by conjugation gives 20 orbits of characters: 17 are C-free with a non-trivial K_p value, filling 5616 dimensions, and 3 are C-fixed, of size 2, filling 216. D: |O_3125| = 75000. O_3125 -> O_625 has 25 deck maps (fibre 25, so the cover is regular) and O_3125 -> O_125 has 125 (fibre 625). On O_3125 / H_slope for the six lines, the column-sum l^1 norms of 5 (W_+ Pi_line)^16, with Pi_line = I - J_fib5 / 5, sorted, are [43376, 46256, 46256, 51104, 51104, 238456], all below 5 (197/100)^16. One column per O_625 fibre was computed; the residual deck makes the rest equal. H: [|S(F_p)|, |S_0(Z/p^3 Z)|] = [24, 600], [48, 2352], [120, 14520] for p = 5, 7, 11, so the fibre is p^2. There are 0 primitive mod-4 solutions at p = 2 and 8 primitive mod-3 roots at p = 3. The control takes psi with m = 0: the core becomes 1943 and the remainders lose M_+ and M_-, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0055_own.py",
+  "sha256": "104cbbd0e0f2fd95",
+  "run_as": "python3 relays/claims/banking/q0055_own.py",
+  "control": "python3 relays/claims/banking/q0055_own.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "a8cc9232b50cf125"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

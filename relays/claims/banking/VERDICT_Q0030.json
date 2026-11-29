@@ -1,0 +1,22 @@
+{
+ "card": "Q0030",
+ "card_commit": "cb1412fd0e51e9f506734618290be0dbac75a6b1",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: one decisive claim, D1_zero_D2_nonzero (the five-term neck fits for LLR (LR)^k, LLLR (LLRR)^k and LLLLRR (LLLRRR)^k), rests on the neck-spliced orbit branch. The card describes how that branch is continued (splice one base P-cycle at index floor((k - 1)/2) |P|, then polish), but not how its seed orbit at k_0 in {6, 2, 2} is found. This seat's attempts at that branch (as in its Q0029 verdict: random seeds, P-cycle splicing in all four sign images, a Newton homotopy) did not reach it. To refile: the k_0 orbits, or a construction a reader can follow. Everything else reproduces, from this seat's own code reading the claim card alone as M71 allows. E1 (scaled coordinates; random Schreier-Sims on numpy permutations, with each kernel the stabilizer of a base of the quotient action): |G_k| = 24, 216, 1944, 52488, 114791256, 251048476872 for k = 2..7. So the layers have dimensions [2, 2, 3, 7, 7], log_3 |K_k| = [2, 4, 7, 14, 21], |G_7| = 24 * 3^21, and each L_k is elementary abelian. The cubing ranks are (2, 7); wake = [3, 5, 6, 8, 10, 11], naive_wake = [3, 5, 7, 9, 11, 13], gaps [4, 7, 9] in 3..9. |S_k| = 2 * 9^(k-2) for k = 3..7. Phi_eps (eps = +-1), computed mod 3^30 to degree 8 by Newton's method, solves the scaled equation and has v_3(coefficient of b^alpha) >= |alpha| - 1 throughout. E2: on the grid (k, m) in {3, 4, 5} x {1, 2, 3}, C_tr = R_tr^-1 L_tr, |Fix C_tr| = 3, |O| = 8 * 3^(2k-4), and the H_q dims (by traces) are (b, b + 3, b - 3) with b = 8 * 3^(2k+m-5): index +6. g_3^3 = I. On O_27 (x) Weil(N, r), the commutators [W_+(L), W_-(R)], [W_+(L), W_-(L^-1)] and [W_6H, G] vanish, with dims [72, 75, 69] at (3, 1), [118, 121, 121] at (5, 1), [78, 69, 69] at r = 0 and [72, 69, 75] at r = 2; at r = 2 the q = 1 and q = 2 moments swap with r = 1's. E3 (exact through a xi-eta jet, with D_BW's Wirtinger derivatives in closed form, 60 digits): at the Im w > 0 fixed points, tr J = 5, 18 and 54.0811809 (u_max). On RL both mixed derivatives vanish for Phi; on RRLL, sil_lin = ln 2 (276 - 52 i) (to 1e-45) for Phi_lin and both vanish for Phi; on RRRLLL (unit-norm basis) Phi_lin's mixed derivative has modulus 16.6 > 1 and Phi's are below 1e-45. The control sets Phi_{1,1} = 0: silver's mixed derivative stays ln 2 (276 - 52 i), exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0030_own.py",
+  "sha256": "0ec4943e1976bd0d",
+  "run_as": "python3 relays/claims/banking/q0030_own.py",
+  "control": "python3 relays/claims/banking/q0030_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "4068e1dd02b16f5c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

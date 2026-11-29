@@ -1,0 +1,22 @@
+{
+ "card": "Q0077",
+ "card_commit": "4784ccbad963cdab161e0335f10b9829a68780ae",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: the k = 6 bundle claims use objects the card does not define well enough to rebuild; everything else reproduces. This seat's own code, reading the claim card alone as M71 allows, numerically where the card is exact. Not decided: across the 81 bundles Ind_{H_6}^{G_6}(chi), the split [34992, 17280, 216], the '216-dimensional C-fixed core of summed dims [74, 71, 71] at j = 0', and the [23, 24, 25] of 'every 72-dimensional Clifford-Mackey summand' of the 54 ninth-root bundles. The card does not say over what the dimensions are summed, how a summand of a 52488-dimensional bundle is cut out, or how the C-free dimensions are counted (by A_6-characters, or orbits of them). Nor does this seat establish [A_6, A_6] <= [C, Z(A_6)]. To refile: those constructions stated so that a reader can build them. Reproduced. E1: over Z, R^-1 L = C and L^-1 R = C^-1 as polynomial maps, tau K_cusp tau = K_cusp^-1 identically, and Omega pulls back by +1 under K_cusp and -1 under tau. X^-1 = C^-1 R C as written is X = C L C^-1's inverse. ord(L) on O_9 is 4, [L^4, R^4] = K_cusp^-3 on O_243, and K_p(3, 3, 6) = (165, 84, 6). On B_{0, 1} (built on O_243 by coset words) [W_+, W_-] = 0, both commute with C, W_norm|_q^2 = 3 + Pi_q T_cusp Pi_q in all three sectors to machine precision, and Tr_{q=1} J_hat - Tr_{q=2} J_hat = -18. On its active 72-dim block, W's q = 0 remainder is M_0 = x(x^2 - 3)(x^2 - 6)^2, T_cusp's is (x + 3) x^2 (x - 3)^4 (distinct -3, 0, 3), and rk[W_norm|_q, J_hat|_q] = [18, 14, 16]. E2: on the active block of each of the six B_{j, m} (sector dims [26, 23, 23] permuted by j), J_hat_cusp has a common core of 19 equal to C_J(eps_m x). The remainders are N_0 (7) in q = j, N_+ (4) in q = j + m and N_- (4) in q = j - m, in eps_m x. E3 (by a random Schreier-Sims on numpy permutations): |O_729| = 52488 and |G_6| = 114791256. |H_6| = 2187 with |[H_6, H_6]| = 27, and H_6^ab has invariants [3, 3, 9]. |A_6| = 531441 and |L_6| = 2187, with [A_6, L_6] = 1. |[A_6, A_6]| = 3 and it meets H_6 trivially. A_6^ab has invariants [3, 3, 3, 3, 9, 9, 27], and A_6 / <[A_6, A_6], [C, A_6]> has order 81 with invariants [3, 3, 9]: the 81 C-fixed characters of A_6. The control builds J_hat from K_cusp + K_cusp^-1: the core becomes 23 and the N-quotients vanish, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0077_own.py",
+  "sha256": "96af102cc7c29576",
+  "run_as": "python3 relays/claims/banking/q0077_own.py",
+  "control": "python3 relays/claims/banking/q0077_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "6b26da349b7cfa1b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
