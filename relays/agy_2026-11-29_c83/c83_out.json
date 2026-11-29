@@ -1,0 +1,208 @@
+{
+  "all_controls_pass": true,
+  "bridge": "Bridge 3",
+  "card": "AGY-C83",
+  "control_mode": false,
+  "controls": {
+    "c1_universal_group_ring_halving_and_adelic_2_3_5_trichotomy": true,
+    "c2_directed_grammians_and_skew_commutator_polynomials": true,
+    "c3_nine_block_cubic_minus_3pow12_law_and_triple_scrambling": true,
+    "c4_sturm_condition_ceiling_vs_analytic_cusp_nome": true
+  },
+  "e1_group_ring_and_adelic_trichotomy": {
+    "adelic_tensor_B01act_x_3_and_2_dims": [
+      [
+        72,
+        72,
+        72
+      ],
+      [
+        46,
+        49,
+        49
+      ]
+    ],
+    "p2_cusp_fixC_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "p2_cusp_orbit_sizes_2_4_8_16": [
+      4,
+      4,
+      16,
+      64
+    ],
+    "p2_mod2_mod4_A4_orders": [
+      12,
+      12
+    ],
+    "p5_O5_gcd_degree": 0,
+    "p5_O5_sector_dims": [
+      14,
+      13,
+      13
+    ],
+    "p5_O5_unhalved_charged_degree": 13,
+    "universal_group_ring_halving_ok": true,
+    "universal_neutral_wp_eq_wm_ok": true,
+    "weil5_3block_and_2block_C_dims": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "weil5_central_split_ok": true
+  },
+  "e2_directed_grammians_and_skew_commutator": {
+    "active_sector_dims": [
+      26,
+      23,
+      23
+    ],
+    "h1_sector_ranks": [
+      26,
+      23,
+      23
+    ],
+    "h2_sector_ranks": [
+      26,
+      23,
+      23
+    ],
+    "k_skew_sector_ranks": [
+      0,
+      21,
+      22
+    ],
+    "operator_derived_polynomials_verified": true,
+    "q_k_core_coeffs": [
+      1,
+      0,
+      -6318,
+      34263,
+      3700404,
+      -30114990,
+      -167935356
+    ],
+    "quotient_newton_cubic_sum": -531441,
+    "r_k1_coeffs": [
+      1,
+      0,
+      -8748,
+      177147,
+      0,
+      0
+    ],
+    "r_k1_linear_root": 81,
+    "r_k2_coeffs": [
+      1,
+      0,
+      -2916,
+      0,
+      2125764,
+      0
+    ]
+  },
+  "e3_nine_block_cubic_law_and_scrambling": {
+    "active_m1_tr2_by_sector": [
+      0,
+      55404,
+      43740
+    ],
+    "active_m1_tr3_by_sector": [
+      0,
+      -839808,
+      308367
+    ],
+    "active_m2_tr3_by_sector": [
+      0,
+      -308367,
+      839808
+    ],
+    "active_net_tr3_run": -531441,
+    "curved_24_sector_tr3_m1": [
+      [
+        0,
+        -839808,
+        839808
+      ],
+      [
+        0,
+        104976,
+        -104976
+      ]
+    ],
+    "flat_m0_all_three_blocks_zero": true,
+    "j_multiplet_anomaly_cancellation_verified": true,
+    "j_multiplet_net_tr3_m1": [
+      -531441,
+      -531441,
+      1062882
+    ],
+    "nonchiral_curved_four_blocks_net_zero": true,
+    "seeded_haar_triples_per_sector": 5,
+    "total_216_bundle_tr3_m1_m2": [
+      -531441,
+      531441
+    ],
+    "triple_unitary_scrambling_UL_UR1_UR2_verified": true
+  },
+  "e4_hierarchy_ceiling_theorem": {
+    "algebraic_lt_12_vs_analytic_hierarchy_verified": true,
+    "cond_J_Theta_omega_1e6": [
+      2423250,
+      2423251
+    ],
+    "cond_Y1_sectors_1e6": [
+      [
+        11299499,
+        11299500
+      ],
+      [
+        4612826,
+        4612827
+      ],
+      [
+        5031022,
+        5031023
+      ]
+    ],
+    "cond_Y2_sectors_1e6": [
+      [
+        11299499,
+        11299500
+      ],
+      [
+        5031022,
+        5031023
+      ],
+      [
+        3535262,
+        3535263
+      ]
+    ],
+    "cusp_nome_inv_powers_n1_n2_n3": [
+      [
+        230,
+        231
+      ],
+      [
+        53252,
+        53253
+      ],
+      [
+        12288743,
+        12288744
+      ]
+    ]
+  },
+  "scoreboard": "0 of 19"
+}
