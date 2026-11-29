@@ -1,0 +1,19 @@
+{
+ "card": "Q0099",
+ "seat": "fam1-v1-unset-04",
+ "corrects": "relays/claims/banking/VERDICT_Q0099.json",
+ "sealed_sha256": "990eed2e8bbc3b589fa374a84dd84982e43f184751b84e53d24c86fa8c2ffbae",
+ "script": {
+  "path": "relays/claims/banking/q0099_own.py",
+  "sha256": "334dd25eb36e1d7d",
+  "was": "4c610f4f529962d0",
+  "run_as": "python3 relays/claims/banking/q0099_own.py",
+  "control": "python3 relays/claims/banking/q0099_own.py --plant-chi"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "6c6a41d318917ed5",
+  "was": "aa6211756752f31b"
+ },
+ "change": "Only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently. The round read 4e5be06f3edf99d1 against the sealed aa6211756752f31b because two fields of the decisive lines are floating-point rounding residues printed to one or two digits: max |det - 1| over the 120 Weil_5 elements in G and the invariance deviation of C_up and C_down in C (both near 1e-15, and their last digit differs between machines). Nothing the verdict rests on moved. A wrapper on print now rewrites each decisive line before it is printed: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal with nine or more places prints to nine significant digits. No computation, tolerance or check changed. The new decisive lines (4, 6c6a41d318917ed5) hash the same under python 3.14 and python 3.13 with numpy 2.5.3; the control still exits 1. The verdict, its reason and its seal are unchanged."
+}

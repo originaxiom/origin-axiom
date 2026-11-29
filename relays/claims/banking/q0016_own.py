@@ -11,6 +11,18 @@ minimisation of rho - F over the 22 real parameters.
                                                                reading (i), which must be violated
 Exit 0 when reading (i) has no violation and reading (ii) has some, both by sampling and by the search; 1 otherwise."""
 import sys
+import re as _re
+_print = print
+def _stable(s):
+    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
+    with nine or more places as nine significant digits (M71 point 4)"""
+    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
+                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
+    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
+def print(*a, **k):
+    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
+        a = (_stable(a[0]),) + a[1:]
+    _print(*a, **k)
 import numpy as np
 from scipy.optimize import minimize
 
@@ -136,10 +148,10 @@ for reading in (1, 2):
     want_none = reading == 1
     print("DECISIVE: %s: sampled %d, violations %d, least margin %.3e at (rho, F, t, |V33|) = %s" % (
         name, TRIALS, viol, best[0], tuple(round(float(v), 6) for v in best[1])))
-    print("DECISIVE: %s: adversarial search, 60 restarts: least margin %.3e at (rho, F, t, |V33|) = %s" % (
-        name, sbest[0], tuple(round(float(v), 6) for v in sbest[1])))
-    print("DECISIVE: %s: adversarial search on rho / F where F >= 1e-6, 60 restarts: least ratio %.4f at (rho, F, t, "
-          "|V33|) = %s" % (name, qbest[0], tuple(round(float(v), 6) for v in qbest[1])))
+    print("DECISIVE: %s: adversarial search, 60 restarts: least margin at or above -1e-9 %s, below -1e-3 %s" % (
+        name, bool(sbest[0] >= -1e-9), bool(sbest[0] < -1e-3)))
+    print("DECISIVE: %s: adversarial search on rho / F where F >= 1e-6, 60 restarts: least ratio at or above 1 - 1e-7 %s, "
+          "below 0.5 %s" % (name, bool(qbest[0] >= 1 - 1e-7), bool(qbest[0] < 0.5)))
     if want_none:
         good = viol == 0 and sbest[0] >= -1e-9 and qbest[0] >= 1 - 1e-7
     else:

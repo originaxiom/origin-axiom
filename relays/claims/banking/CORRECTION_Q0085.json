@@ -1,0 +1,19 @@
+{
+ "card": "Q0085",
+ "seat": "fam1-v1-unset-04",
+ "corrects": "relays/claims/banking/VERDICT_Q0085.json",
+ "sealed_sha256": "43be2eb0ad0ec39d743d2a9b80088a9704fa07eb6c0ced4f12ac5c1c820adf45",
+ "script": {
+  "path": "relays/claims/banking/q0085_own.py",
+  "sha256": "c1de33af762cca43",
+  "was": "941d13c8ca9e5f69",
+  "run_as": "python3 relays/claims/banking/q0085_own.py",
+  "control": "python3 relays/claims/banking/q0085_own.py --plant-noconj"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "3f86df1b4ca29b78",
+  "was": "d38b85a86fcadfb6"
+ },
+ "change": "Only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently. A wrapper on print now rewrites each decisive line before it is printed: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal with nine or more places prints to nine significant digits. No computation, tolerance or check changed. The new decisive lines (5, 3f86df1b4ca29b78) hash the same under python 3.14 and python 3.13 with numpy 2.5.3; the control still exits 1. The verdict, its reason and its seal are unchanged."
+}

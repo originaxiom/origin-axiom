@@ -10,6 +10,18 @@ undefined, sharing nothing with the producer's code. No measured value is read o
                                                                 which must break the invariance
 Exit 0 when both hold; 1 otherwise."""
 import sys
+import re as _re
+_print = print
+def _stable(s):
+    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
+    with nine or more places as nine significant digits (M71 point 4)"""
+    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
+                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
+    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
+def print(*a, **k):
+    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
+        a = (_stable(a[0]),) + a[1:]
+    _print(*a, **k)
 import numpy as np
 
 ARGS = sys.argv[1:]
