@@ -619,15 +619,26 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
                     new_lines.append(e)
                     entries = entries + [e]
             res = PN.check(root, note, commit, branch, rec, text or "", entries, limit=limit, prefix=prefix,
-                           allow_static=allow_static)
+                           allow_static=allow_static, cards=cards)
             if named and res["ok"] and note.get("peer_code") != named[0]:
                 res = dict(res, ok=False, reasons=["the note's peer %s is not the offered peer %s" % (
                     note.get("peer_code"), named[0])])
             attach(cid)["peer"] = dict(res, branch=branch, commit=commit)
             if res["ok"]:
-                _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s" % (
-                    branch, commit[:9], note["finding"], res["grade"],
-                    "; a check from another family" if res["other_family"] else ""), at)
+                # CHANGED 2026-11-29 (main's M97 points 2 and 3): the line says the note's coverage of the card's decisive
+                # lines, and, for a card that verifies other seats' cards, which seats the family is held against
+                cov = res.get("covers") or {}
+                part = (" (covering %s of the card's %d decisive lines)" % (
+                    "lines " + ", ".join(map(str, cov["lines"])) if cov.get("lines") else "none stated", cov["of"])
+                    if cov and not cov.get("whole") else "")
+                seen = res.get("verified_seats") or []
+                fam = ("; a check from another family" if res["other_family"] else "") + (
+                    (" than the card's seat and %s, whose cards it verifies" % ", ".join(seen)) if res["other_family"] else
+                    ("; not a check from another family: the peer is of %s, as the card's seat or %s, whose cards it "
+                     "verifies, is" % (PN.family(note["peer_code"]), ", ".join(seen)))) if seen else (
+                    "; a check from another family" if res["other_family"] else "")
+                _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s%s" % (
+                    branch, commit[:9], note["finding"], res["grade"], part, fam), at)
                 report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
                 break
             report.append("%s: the peer note on %s is refused: %s" % (cid, ref, "; ".join(res["reasons"])))

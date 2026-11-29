@@ -10,9 +10,13 @@ A peer offered a card (by hand in the trial; by rotation after it) files one not
     peer_code     the peer's seat code (never a name); not the card's own seat
     finding       reproduced | fault | extended
     script        {path, sha256 (16 hex), run_as, control}: the peer's own script, at the commit the note is filed at, and
-                  its failing control, which must fail as a card's does (T1b: exit 1, no traceback)
+                  its failing control, which must fail as a card's does (T1b: exit 1, no traceback). [ADDED 2026-11-29,
+                  main's M97] It may also hold `depends`, the packages the script depends on, each one of the allowed
+                  (card_form.ALLOWED, "the standard library" among them); the run written for the rerun states them
     decisive      {lines, sha256}: the peer's decisive lines, normalised as the rerun normalises them
     note          what the peer found, in a few lines
+    covers        [ADDED 2026-11-29, main's M97; optional] the card's decisive lines the note checks, by their numbers in
+                  the card's run (1 for the first line marked "DECISIVE:"), against the card's own count
 
 THE RUNNER'S CHECK. The note is read at the commit that last changed it, on the peer's branch.
   - Its form, and a peer that is not the card's own seat. The peer's lane is not checked yet: the lanes come with § 8's
@@ -25,7 +29,15 @@ THE GRADE. "re-derived" when the peer's script shares no file with the producer'
 it that it imports, compared by their content; and when it does not reach for the producer's computation another way:
 none of those files names the producer's decisive script, its folder or a file in it, and no file beside the peer's
 script is a renamed copy of one of the producer's (`producer_reach`, main's M71 point 1). Otherwise "reran". Only a re-derived note moves a card up the banking
-queue (§ 9).
+queue (§ 9). [ADDED 2026-11-29, main's M97 point 3] And only when it covers the card's decisive claim, which is all of the
+card's decisive lines: a note found "reproduced" matches them all; any other covers them all only by its `covers`. A note
+that would be re-derived and covers less, or does not say, is graded "re-derived in part". The check records the
+coverage, and the banking seats see it in the queue's check file. Banking takes its cards in queue order (M64 item 13),
+so no grade moves a card today; the grade is what the record and the banking seats read.
+
+THE OTHER FAMILY [ADDED 2026-11-29, main's M97 point 2]. A check is from another family when the peer's family is neither
+the card's seat's nor that of any seat whose cards the card verifies: the seat codes its `second computation` field
+names, and the seats of the queue's cards (Q<nnnn>) it names there. The round's line says which seats those are.
 
 WHAT THE RUNNER CANNOT DO, said plainly. The note sits on a public branch, so the banking seats could read it before they
 seal their verdicts. Blindness to the peer note is a rule of the banking seat's charter, measured by plants (a planted
@@ -61,6 +73,9 @@ CU = _load("custody_for_peer", HERE / "custody.py")
 RR = _load("rerun_for_peer", HERE / "rerun.py")
 PEER_DIR = "relays/claims/peer/"
 FIELDS = ("card", "card_commit", "peer_code", "finding", "script", "decisive", "note")
+OPTIONAL = ("covers",)                     # main's M97 point 3
+SCRIPT_KEYS = ["control", "path", "run_as", "sha256"]
+SCRIPT_OPTIONAL = ("depends",)             # main's M97 point 1
 FINDINGS = ("reproduced", "fault", "extended")
 HEX16 = re.compile(r"[0-9a-f]{16}")
 
@@ -73,7 +88,7 @@ def form_problems(note, rec=None):
     if not isinstance(note, dict):
         return ["the note is not a table"]
     missing = [f for f in FIELDS if f not in note]
-    extra = sorted(set(note) - set(FIELDS))
+    extra = sorted(set(note) - set(FIELDS) - set(OPTIONAL))
     bad = (["fields missing: %s" % ", ".join(missing)] if missing else []) + \
           (["fields not in the schema: %s" % ", ".join(extra)] if extra else [])
     if missing:
@@ -86,9 +101,16 @@ def form_problems(note, rec=None):
     if note["finding"] not in FINDINGS:
         bad.append("finding %r is not one of %s" % (note["finding"], ", ".join(FINDINGS)))
     s = note["script"]
-    if not isinstance(s, dict) or sorted(s) != ["control", "path", "run_as", "sha256"] \
+    if not isinstance(s, dict) or sorted(k for k in s if k not in SCRIPT_OPTIONAL) != SCRIPT_KEYS \
             or not isinstance(s.get("sha256"), str) or not HEX16.fullmatch(s["sha256"]):
-        bad.append("script is not {path, sha256 (16 hex), run_as, control}")
+        bad.append("script is not {path, sha256 (16 hex), run_as, control} (and depends, if given)")
+    # ADDED 2026-11-29 (main's M97 point 1): the packages the note states its script depends on, each an allowed one
+    elif "depends" in s and (not isinstance(s["depends"], list) or not s["depends"]
+                             or not all(isinstance(x, str) for x in s["depends"]) or len(set(s["depends"])) != len(s["depends"])):
+        bad.append("script's depends is not a list of the packages it depends on, each named once")
+    elif "depends" in s and [x for x in s["depends"] if x not in CF.ALLOWED]:
+        bad.append("script depends on what is not allowed: %s (allowed: %s)" % (
+            ", ".join(x for x in s["depends"] if x not in CF.ALLOWED), ", ".join(CF.ALLOWED)))
     # ADDED 2026-11-29 (Review 90, M88): the script's fields are written into the card text the rerun reads, so each is one
     # line (a newline added a field), and its path a relative one inside the repository
     elif any(not isinstance(s[k], str) or not s[k].strip() or re.search(r"[\r\n]", s[k]) for k in ("path", "run_as", "control")):
@@ -101,6 +123,13 @@ def form_problems(note, rec=None):
         bad.append("decisive is not {lines (one or more), sha256 (16 hex)}")
     if not isinstance(note["note"], str) or not note["note"].strip() or len(note["note"]) > 2000:
         bad.append("note is not 1 to 2000 characters of text")
+    # ADDED 2026-11-29 (main's M97 point 3): the card's decisive lines the note checks, by number; held to the card's
+    # count in the check
+    if "covers" in note and (not isinstance(note["covers"], list) or not note["covers"]
+                             or any(type(k) is not int or k < 1 for k in note["covers"])
+                             or note["covers"] != sorted(set(note["covers"]))):
+        bad.append("covers is not the numbers of the card's decisive lines the note checks (1 for the first), each "
+                   "once, in order")
     if rec is not None and not bad:
         if note["card"] != rec["id"]:
             bad.append("the note is for %s, not %s" % (note["card"], rec["id"]))
@@ -179,16 +208,36 @@ def producer_reach(root, producer_commit, producer_script, commit, script):
 def _as_card(note):
     """the note's run, written as a card the rerun reads"""
     s, d = note["script"], note["decisive"]
+    # CHANGED 2026-11-29 (main's M97 point 1): the note's own stated dependencies, which the rerun does not read (it reads
+    # the script's imports); the run as it stood said "the standard library" whatever the script imports
+    depends = " and ".join(s["depends"]) if s.get("depends") else "what the note does not state"
     return ("# CLAIM CARD — the peer's run\n\n"
-            "- decisive script: %s, SHA-256 %s, depends on the standard library, run as %s, output SHA-256 %s\n"
+            "- decisive script: %s, SHA-256 %s, depends on %s, run as %s, output SHA-256 %s\n"
             "- decisive lines: %d lines marked \"DECISIVE:\", SHA-256 %s\n- failing control: %s\n"
-            % (s["path"], s["sha256"], s["run_as"], "0" * 16, d["lines"], d["sha256"], s["control"]))
+            % (s["path"], s["sha256"], depends, s["run_as"], "0" * 16, d["lines"], d["sha256"], s["control"]))
+
+
+def verified_seats(card_text, rec, cards=None):
+    """(main's M97 point 2) the seats whose cards this card verifies: the seat codes its `second computation` field names,
+    and the seats of the queue's cards (Q<nnnn>) named there; the card's own seat is not among them"""
+    field = CF.read(card_text or "")[1].get("second computation", "") or ""
+    seats = set(QS.SEAT_CODE.findall(field))
+    for cid in re.findall(r"\bQ[0-9]{4,}\b", field):
+        other = (cards or {}).get(cid)
+        if isinstance(other, dict) and isinstance(other.get("seat_code"), str):
+            seats.add(other["seat_code"])
+    return sorted(seats - {rec["seat_code"]})
+
+
+def family(code):
+    return code.split("-")[0]
 
 
 def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=RR.TIME_LIMIT, prefix=None,
-          allow_static=False):
-    """{ok, grade, reasons, rerun, other_family}: the runner's check of one note"""
-    out = {"ok": False, "grade": None, "reasons": form_problems(note, rec), "rerun": None, "other_family": None}
+          allow_static=False, cards=None):
+    """{ok, grade, reasons, rerun, other_family, verified_seats, covers}: the runner's check of one note"""
+    out = {"ok": False, "grade": None, "reasons": form_problems(note, rec), "rerun": None, "other_family": None,
+           "verified_seats": [], "covers": None}
     if out["reasons"]:
         return out
     offered = [e["at"] for e in rec["history"] if e["status"] == "OFFERED"]
@@ -230,11 +279,30 @@ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=R
             (int(d.group(1)), d.group(2)):
         out["reasons"].append("the note says reproduced, and its decisive lines are not the card's")
         return out
+    # ADDED 2026-11-29 (main's M97 point 3): what share of the card's decisive lines the note checks
+    n = int(d.group(1))
+    if "covers" in note and note["covers"][-1] > n:
+        out["reasons"].append("the note covers line %d of the card's decisive lines, and the card has %d"
+                              % (note["covers"][-1], n))
+        return out
+    if note["finding"] == "reproduced" and "covers" in note and note["covers"] != list(range(1, n + 1)):
+        out["reasons"].append("the note says reproduced, which matches every decisive line of the card, and covers %s of %d"
+                              % (note["covers"], n))
+        return out
+    lines = list(range(1, n + 1)) if note["finding"] == "reproduced" else note.get("covers")
+    out["covers"] = {"lines": lines, "of": n, "whole": lines == list(range(1, n + 1))}
     producer = _files(root, rec["commit"], m.group(1)) if m else set()
     peer = _files(root, note_commit, s["path"])
     out["reach"] = producer_reach(root, rec["commit"], m.group(1), note_commit, s["path"]) if m else []
     out["grade"] = "re-derived" if peer and not (peer & producer) and not out["reach"] else "reran"
-    out["other_family"] = note["peer_code"].split("-")[0] != rec["seat_code"].split("-")[0]
+    # CHANGED 2026-11-29 (main's M97 point 3): re-derived counts only when the note covers the card's decisive claim
+    if out["grade"] == "re-derived" and not out["covers"]["whole"]:
+        out["grade"] = "re-derived in part"
+    # CHANGED 2026-11-29 (main's M97 point 2): another family than the card's seat's and than every seat whose cards the
+    # card verifies. The line as it stood compared the peer with the card's own seat alone:
+    #     out["other_family"] = note["peer_code"].split("-")[0] != rec["seat_code"].split("-")[0]
+    out["verified_seats"] = verified_seats(card_text, rec, cards)
+    out["other_family"] = family(note["peer_code"]) not in {family(rec["seat_code"])} | {family(c) for c in out["verified_seats"]}
     out["ok"] = True
     return out
 

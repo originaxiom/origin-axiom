@@ -1,5 +1,22 @@
 # Changelog
 
+## S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)
+
+- **The as-card's dependencies:** the run written for the rerun from a note said "depends on the standard library"
+  whatever the note's script imports. A note's `script` may now give `depends`, each an allowed package, refused
+  otherwise; the run states it. Without it, the run says the note does not state them. The rerun reads the imports, as
+  before.
+- **Another family, seen through:** a card that is a second computation of another seat's cards (Q0021, Q0023) was
+  checked "from another family" by a peer of that seat's family. The flag now holds the peer's family against the card's
+  seat and every seat the card's `second computation` field names (seat codes, and the seats of the queue's cards named
+  there). The round's line says which seats, and says when a check is not from another family.
+- **A note's coverage:** a note may give `covers`, the card's decisive lines it checks. "Re-derived" stands only when the
+  note covers them all (a `reproduced` note matches them all); otherwise it is "re-derived in part". The line and the
+  check file, which the banking seats read, give the coverage. Banking takes its cards in queue order (M64), so no grade
+  moves a card yet.
+- **The tests:** `tests/test_queue_peer_m97.py`, seven. Each of fourteen rules, taken out, fails a test. The queue's
+  README gives the fields.
+
 ## S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)
 
 - **The cause, traced in a full run on a fresh clone, by a probe that recorded who put each folder on `sys.path`:**

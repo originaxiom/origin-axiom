@@ -67,6 +67,22 @@ main. Each round reads it at the branch's head and moves the card to WITHDRAWN f
 entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
 branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
 
+## A peer note's dependencies, its coverage, and the families it is held against (main's M97)
+
+A peer note (`relays/claims/peer/PEER_<card id>.json`, its schema in `scripts/queue/peer_note.py`) may give two more
+fields, both optional, so that a note written before them still holds:
+- **`script.depends`:** the packages the peer's script depends on, each an allowed one (`the standard library`,
+  mpmath, sympy, numpy, scipy, python-flint, sage, GAP). The run written for the rerun states them; it said "the standard
+  library" whatever the script imported. The rerun itself reads the script's imports, as before.
+- **`covers`:** the card's decisive lines the note checks, by their numbers (1 for the card's first line marked
+  "DECISIVE:"). A note found `reproduced` matches every one of them. A note that would be graded **re-derived** is so
+  only when it covers all of the card's decisive lines; one that covers fewer, or does not say, is graded **re-derived
+  in part**. The round's line and the queue's check file, which the banking seats read, give the coverage.
+
+**Another family** is held against the card's seat and against every seat whose cards the card verifies: the seat codes
+its `second computation` field names, and the seats of the queue's cards (`Q<nnnn>`) named there. A peer of the family
+of a seat whose cards the card verifies is not a check from another family, and the round's line says so.
+
 ## The round's notices (main's M87 D)
 
 Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the

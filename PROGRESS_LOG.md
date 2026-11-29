@@ -21159,3 +21159,12 @@ refuses any such short name where another arc uses it too. A guard around every 
 settings changed.
 
 0 of 19.
+
+## 2026-11-29 — A check of a card says how much of it was checked, and by whom (S306p)
+
+**What happened.** A checking seat's note now says which of a card's results it checked, and is counted as an
+independent rederivation only when it checks all of them. A card that rechecks another seat's work is no longer
+counted as checked "from another family" by a seat of that same family. And the record of a check no longer claims its
+script used only the standard library when the note says otherwise.
+
+0 of 19.
