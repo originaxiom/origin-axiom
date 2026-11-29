@@ -304,3 +304,9 @@
 {"at": "2026-11-29T08:33:44Z", "branch": null, "card": "Q0084", "text": "Q0084 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
 {"at": "2026-11-29T08:33:44Z", "branch": null, "card": "Q0085", "text": "Q0085 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
 {"at": "2026-11-29T08:33:44Z", "branch": null, "card": "Q0086", "text": "Q0086 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0087", "text": "Q0087 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0088", "text": "Q0088 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0089", "text": "Q0089 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0087", "text": "Q0087 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
+{"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0088", "text": "Q0088 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0089", "text": "Q0089 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
