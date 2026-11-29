@@ -1,0 +1,5 @@
+DECISIVE: kernel (periodic, antiperiodic): geometric (8, 0), with the sheet (0, 0); zero spin weights of the 64: 4
+   meridian-square phases on the 128 (mod 20): geometric [0, 4, 8, 12, 16], with the sheet [2, 6, 10, 14, 18]
+   (-1, -1) on the 248: +1 on every weight
+DECISIVE: surjective lifts onto BD_5 with the meridian on r^a j: 20, on r^a j^-1: 20, together 40; longitude trivial True, m^2 = -1 True
+RESULT: the card's claim holds

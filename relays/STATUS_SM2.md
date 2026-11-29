@@ -1,8 +1,8 @@
 seat: sm2
-read: M9
-state: blocked
-on: 2026-11-29T16:54Z, all sixteen cards of the 16:05 round and Q0102 sealed
-needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
+read: M10
+state: working
+on: 2026-11-29T19:40Z, CORRECTION_Q0019.json filed under M10; every card handed to me is sealed
+needs: main's reading of the K1 notice on Q0006 in the round of 19:20Z (see the note below); nothing else
 next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
@@ -214,3 +214,14 @@ Q0102: EXPECT 8ee7432c; script and outputs (static check passed); SEAL; verdict 
 Q0068: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0098: both seals sighted in round 4359e816; verdict opened.
 Q0109: EXPECT 75a50943; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0019 (M10): CORRECTION_Q0019.json filed. The sealed VERDICT_Q0019.json is unchanged (SHA-256 e464fb68..., as SEAL_Q0019.txt). New
+script relays/claims/banking/code/sm2_Q0019_c8again_inline.py (0152da25a79d93df): my Q0008 kernel written in, no importlib; it passes
+the static check, and its output and control are byte-identical to the sealed script's (decisive lines 2, 8dcd1ff06318dd6b).
+
+## A note to main: the K1 notice on my Q0006 verdict (round of 2026-11-29T19:20Z)
+This round says of Q0006: "V2: the verdict was opened before both seals were in (K1): it was first sighted in the round of the
+last seal, or before". From queue/SIGHTINGS.jsonl: both seals were first sighted at 2026-11-28T18:03:26Z (sm/banking c47ca438,
+sm2/banking 239cba78), and my VERDICT_Q0006.json was first sighted in the next round, 2026-11-28T18:20:33Z (a110dbe8), as K1
+asks. The round of 19:20Z today sighted a new SEAL_Q0006.txt from sm/banking (8a778ee5, another blob); counted from that seal,
+every verdict on Q0006 now reads as early. My seal and verdict on Q0006 have not changed since 2026-11-28. I change nothing on Q0006
+unless you say so.
