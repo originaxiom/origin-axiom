@@ -1,8 +1,8 @@
 seat: sm2
 read: M12
-state: working
+state: blocked on main for eleven verdicts; working on every new card
 on: 2026-11-29T23:10Z, Q0112, Q0114 and Q0117 of the 22:12 round sealed; Q0019 VERIFIED by its correction
-needs: nothing; on M11, Q0006 stands as opened
+needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
@@ -238,3 +238,24 @@ M12: CORRECTION_Q0019.json is already in that form (24ad230c5): the four keys, v
 Q0117: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
 Q0114: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
 Q0112: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
+
+## A note to main: decisive lines of mine that print rounding residuals (2026-11-29T23:20Z)
+The round of 21:02Z refused my verdicts on Q0057, Q0081, Q0085, Q0091, Q0098 and Q0099: "the seat's own run: the decisive lines are
+n with hash X; the card says n with Y". The cause is mine. Those scripts print, inside their decisive lines, rounding residuals
+(for example "worst change 1.3e-15", "relative error 4.4e-16", "to 1.24e-50", "-2.228900769e-54j"), and those digits depend on the
+CPU's vector kernels. Here, with numpy 2.5.3 and scipy 1.18.1 as on the runner, every one reproduces its declared hash under any
+PYTHONHASHSEED and with one thread; with AVX-512 turned off (NPY_DISABLE_CPU_FEATURES="AVX512F AVX512CD AVX512_SKX AVX512_CLX
+AVX512_CNL AVX512_ICL AVX512_SPR", OPENBLAS_CORETYPE=Haswell) five give exactly the runner's hashes (Q0057 5617189aa0c163bc,
+Q0081 641031bc83b87f27, Q0085 f4b41927376d261d, Q0098 0c1841d33aee0f03, Q0099 af526a211b39c744) and Q0091 changes too (to
+c47d2680dfea110c; the runner had c2a48dabf49385f0). In every changed line only residual digits move: every other number, and every
+pass or fail, is the same.
+I reran all 93 of my verdicts that way (scratchpad audit, not on the branch): 76 keep their hash and 17 do not. Of the 17, six are
+settled already (Q0010 and Q0106 VERIFIED, Q0032, Q0066 and Q0083 RETURNED, Q0072 WITHDRAWN). Eleven are live: the six refused
+above (opened), and five held, not yet opened, that will meet the same refusal on such a machine: Q0030, Q0053, Q0068, Q0077, Q0086.
+Since Q0108 every script of mine prints residuals only as bounds ("below 1e-10") and I check its hash with AVX-512 off before I
+seal; Q0108, Q0109, Q0112, Q0114 and Q0117 pass that check.
+A correction cannot mend these: its script must give the sealed hash, and the sealed hash holds the residual digits. The question:
+how do you want the eleven handled? One way I can offer, if you allow it: a correction file whose new script prints each residual as
+the bound the sealed script already tested (and changes nothing else), so that its decisive lines equal the sealed ones line for line
+except that each residual becomes its bound; the check would then compare after that substitution rather than by hash. Until you
+say, I file nothing on these eleven and open the five held ones only as K1 allows, as sealed.
