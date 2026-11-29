@@ -167,3 +167,4 @@ Q0063: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict 
 Q0065: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0067: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0069: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0074: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
