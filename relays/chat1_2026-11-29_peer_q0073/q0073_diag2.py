@@ -1,5 +1,6 @@
-# Diagnosis run in scratch after run 1, before q0073_posthoc.py; committed here afterwards, unchanged below this line.
-"""Diagnosis (post hoc, scratch): K_p under L, R built from C^e and sigma, e = +-1, both orders; and Stab's structure."""
+# Diagnosis run in scratch after run 1, before q0073_posthoc.py; committed here afterwards; below this line unchanged
+# but for its docstring's end, which said "Stab's structure" (it computes only the orbit's size).
+"""Diagnosis (post hoc, scratch): K_p under L, R built from C^e and sigma, e = +-1, both orders; the orbit's size."""
 import itertools
 M = 243
 def C(v): return (v[1], v[2], v[0])
