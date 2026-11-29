@@ -1,0 +1,11 @@
+DECISIVE: 2T classes on the six: [2, 2, 2, 2, 2, 2]
+   m004: deg Delta = 2, |Delta(-1)| = 5, palindromic True, t^2 - 3t + 1 divides it True; amphicheiral (SnapPy) True
+   m266: deg Delta = 40, |Delta(-1)| = 5, palindromic True, t^2 - 3t + 1 divides it False; amphicheiral (SnapPy) False
+   s136: deg Delta = 24, |Delta(-1)| = 5, palindromic True, t^2 - 3t + 1 divides it False; amphicheiral (SnapPy) False
+   s447: deg Delta = 18, |Delta(-1)| = 15, palindromic True, t^2 - 3t + 1 divides it False; amphicheiral (SnapPy) False
+   s560: deg Delta = 30, |Delta(-1)| = 15, palindromic True, t^2 - 3t + 1 divides it False; amphicheiral (SnapPy) False
+   s850: deg Delta = 12, |Delta(-1)| = 5, palindromic True, t^2 - 3t + 1 divides it False; amphicheiral (SnapPy) False
+   m003: deg Delta = 2, |Delta(-1)| = 1, palindromic True, t^2 - 3t + 1 divides it False; amphicheiral (SnapPy) True
+DECISIVE: degrees [2, 40, 24, 18, 30, 12]; |Delta(-1)| [5, 5, 5, 15, 15, 5]; all divisible by 5: True; all palindromic: True
+DECISIVE: t^2 - 3t + 1 divides Delta only for ['m004']; amphicheiral among the six: ['m004']
+RESULT: the card's claim holds

@@ -1,0 +1,33 @@
+{
+ "note": "sm2: SnapPy 3.3.2's symmetry_group().is_amphicheiral() for the six survivors and m003, frozen as an input",
+ "rows": {
+  "m004": {
+   "amphicheiral": true,
+   "order": 8
+  },
+  "m266": {
+   "amphicheiral": false,
+   "order": 2
+  },
+  "s136": {
+   "amphicheiral": false,
+   "order": 2
+  },
+  "s447": {
+   "amphicheiral": false,
+   "order": 2
+  },
+  "s560": {
+   "amphicheiral": false,
+   "order": 2
+  },
+  "s850": {
+   "amphicheiral": false,
+   "order": 2
+  },
+  "m003": {
+   "amphicheiral": true,
+   "order": 8
+  }
+ }
+}
