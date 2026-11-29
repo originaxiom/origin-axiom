@@ -1,0 +1,16 @@
+DECISIVE: |O| = [72, 648, 5832], |G_k| = [216, 1944, 52488], |H_k| = [3, 3, 9] for k = 3, 4, 5
+DECISIVE: as written, read right-to-left: K_p = L R^-1 L^-1 R L^-1 R fixes (3,3,3) mod 243: False; X(3,3,3) = (3, 6, 15); Delta_r on B_1 at mod 27: [3, 3, 17, 63, 257, 1023, 4097]
+DECISIVE: as written, read left-to-right: K_p = L R^-1 L^-1 R L^-1 R fixes (3,3,3) mod 243: False; X(3,3,3) = (6, 15, 3); Delta_r on B_1 at mod 27: [3, 3, 17, 63, 257, 1023, 4097]
+DECISIVE: corrected moves, mod 27: Delta_r (r = 0..6) on B_0, B_1, B_2: [[0, 0, 0, 0, 0, 0, 0], [3, 0, 18, 0, 162, 0, 1458], [-3, 0, -18, 0, -162, 0, -1458]]
+DECISIVE: corrected moves, mod 81: Delta_r (r = 0..6) on B_0, B_1, B_2: [[0, 0, 0, 0, 0, 0, 0], [3, 0, 18, 0, 162, 0, 1458], [-3, 0, -18, 0, -162, 0, -1458]]
+DECISIVE: corrected moves, mod 243 (K_p a generator of ker(G_5 -> G_4) in H_5): Delta_r on B_{0,0}, B_{0,1}, B_{0,2}: [[0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 36, 0, 324], [0, 0, 0, 0, -36, 0, -324]]
+DECISIVE: corrected moves, mod 243 (K_p a generator of ker(G_5 -> G_4) in H_5): Delta_r on B_{1,0}, B_{1,1}, B_{1,2}: [[3, 0, 18, 0, 162, 0, 1458], [3, 0, 18, 0, 90, 0, 486], [3, 0, 18, 0, 126, 0, 810]]
+DECISIVE: corrected moves, mod 243 (K_p a generator of ker(G_5 -> G_4) in H_5): Delta_r on B_{2,0}, B_{2,1}, B_{2,2}: [[-3, 0, -18, 0, -162, 0, -1458], [-3, 0, -18, 0, -126, 0, -810], [-3, 0, -18, 0, -90, 0, -486]]
+DECISIVE: sigma^2 = I and C^3 = I on every bundle: True; Delta(B_{-j,-m}) = -Delta(B_{j,m}) on all nine: True
+   kappa_ch = |Delta_4(B_{0,1})| / 108 = 0.3333333333333333
+DECISIVE: S^2 = -P_flip and (ST)^3 = -P_flip for L_15, L'_15: [(True, True), (True, True)]; D_ch = F_3^H diag(0,1,-1) F_3 equals (i/sqrt 3)(T_3 - T_3^-1) for T_3 the cyclic shift (or its inverse): [False, True]; {D_ch, P_flip} = 0: True
+DECISIVE: H_3^- (odd vector): (S, T) eigenvalues and dim Hom into B_0, B_1, B_2 at mod 27 under S -> sigma, T -> sigma C: {'L_15': ((1+0j), (-0.5-0.866025404j), [0, 0, 1]), "L'_15": ((1-0j), (-0.5+0.866025404j), [0, 1, 0])}; H_3^+ has S^2 = -I, so Hom into any B_j (where sigma^2 = I) is 0
+DECISIVE: J with no bridge: 6.13164e-51; with the bridges K_spin, U_spin at kappa = 1/3, tau = 1/5 + 3i/2: {"H_u = B H(L_15) B^dag, H_d = H(L'_15)": ('0.007462751934082', '0.002567502349691'), "H_u = H(L_15), H_d = B H(L'_15) B^dag": ('0.0023572373261', '0.002567502349691')}
+DECISIVE: readings that give the card's J = 0.007462751934 and 0.002567502350: ["H_u = B H(L_15) B^dag, H_d = H(L'_15)"]
+NOT COMPUTED: the three-lock vanishing at Re(tau) = 0 and kappa = 0 beyond this point, the Haar U(3) invariance, the mirror and P_flip parities of J, and the GF(1009)/GF(1033) ranks (my ranks are over C)
+RESULT: groups holds, towers_corrected holds, weil holds, hom holds, J holds
