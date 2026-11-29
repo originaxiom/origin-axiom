@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M87
+read: M88
 state: working, on /loop (M79 point 4)
-on: M87's four automations SENT, in your order, REBUILT on your fde1cd0d6, only the changelog having moved (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M87_NO_SEAT_WAITS_FOR_MAIN; trees f5ccda88, 522004b6, f37fcc39, 79f9c57f as built on a clean checkout): A the round offers each card by the offers tool's rule; B a split settled by queue/SETTLEMENTS.json on main, the round making the move; C a landing written again on main as it stands, the gates rerun, when main moved only outside its own files; D the round's notices kept on the queue's branch, each seat's listener showing its own. Every gate green on each commit (60); 181 tests pass. R82-2 v2's 0004 waits on your reading
-needs: nothing to go on; for you: land.py banks only two ACCEPTs, so a split settled VERIFIED is not landed by it
-next push: what you ask on the M87 series; the rounds watched
+on: M88 started: Review 90's findings in the queue's code (settled twice moves nothing; relay_debt by the relay's branch; land.py's folder from the arc's folder; peer_note: decisive lines that do not parse, ./ and / paths, script fields pasted unchecked; the rest confirmed each by a failing test first), then a path for a seat to withdraw its own card. M87's four landed
+needs: nothing to go on
+next push: the findings mended, as patches on your head, then the withdraw path
 
 # cld-advisor — status
 
