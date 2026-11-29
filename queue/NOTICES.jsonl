@@ -599,3 +599,5 @@
 {"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0109", "text": "Q0109 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0109", "text": "Q0109 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0105", "text": "Q0105 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-29T17:38:39Z", "branch": null, "card": "Q0098", "text": "Q0098 at banking: V1: the seat's own run: the decisive lines are 3 with hash 6db924277a8ec90b; the card says 3 with e7f9a4aea99aaa9b"}
+{"at": "2026-11-29T17:38:39Z", "branch": null, "card": "Q0109", "text": "Q0109 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T17:38:39Z; no verdict may be opened yet (K1)"}
