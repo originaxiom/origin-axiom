@@ -224,6 +224,7 @@ hyp_knots = [k for k in knots if k["hyperbolic"]]
 # D1 and D2
 d1 = []
 for r in subst["d1"]:
+    r = dict({"object": None, "cover": None}, **r)       # three-letter rows carry no object (a fix after run 1)
     obj = (r["object"] or {}).get("signature") if r["object"] else None
     d1.append({"label": "+".join(r["images"]), "value": r["length"], "obj": obj, "det": r["det"],
                "letters": r["letters"], "cover": (r["cover"] or {}).get("signature") if r.get("cover") else None,
