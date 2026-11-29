@@ -5,7 +5,7 @@
  "commit": "17d8526ad0fb529ea80204fc0d8b8acf86d97f1c",
  "card_path": "relays/claims/CLAIM_2026-11-29_agy_c79_weil_bundle_quadratic_hand_law_and_curved_cancellation.md",
  "title": "Quadratic fixed-point amplification on C70 Weil bundles O_{3^k} (x) Weil(N, r) answering M29 and M30 (-6 sqrt(3) = 9 x (-2/sqrt(3)) for all k >= 3, -8/sqrt(3) at k = 2, 0 prime to 3), explicit 216-dim operator renamings, and G_5-normal mod-",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T12:30:31Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at de4e43075: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T12:30:31Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
