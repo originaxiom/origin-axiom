@@ -5,7 +5,7 @@
  "commit": "61fe6e1a6452443baa221a469d93ea84a98ebf6d",
  "card_path": "relays/claims/CLAIM_2026-11-28_a2_chiral_e8_siblings_and_3gen_completion.md",
  "title": "Arithmeticity-vs-Chirality Dilemma across the coupled E_8 two-register census (<= 6 tetrahedra), universal Ad(2T) parabolic rigidity, finite-field mod-5 cusp reflection breaking, and 100% 3-generator census closure discovering chiral 7th su",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T02:17:55Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 1b316d00a: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T02:17:55Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
