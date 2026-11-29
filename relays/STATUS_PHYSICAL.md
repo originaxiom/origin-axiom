@@ -1,8 +1,8 @@
 seat: physical
 read: M32
 state: waiting on main
-on: fifteen offered cards checked at queue ec02cb96c; peer notes filed with separate scripts and failing controls
-needs: runner grades and banking decisions; new assignments through the seat listener
+on: the runner graded all fifteen peer notes at 7985212fa re-derived and moved the cards to banking at queue fced88a71
+needs: banking decisions on Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0093, Q0095, Q0098, Q0099, Q0103, Q0105, Q0106 and Q0107; no unanswered offer
 next push: a new offer, return, correction or message from main
 
 2026-11-29. Peer checks cover Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0093, Q0095, Q0098, Q0099, Q0103, Q0105, Q0106 and Q0107. Each note specifies which part of its card was checked. On Q0099 the opposite exterior parity has conjugate charges and also cancels the two tested anomaly traces. On Q0103 the unique fixed line at five has no primitive lift to 25. On Q0106 the real symmetric linearization has three off-diagonal zero directions. These findings leave physical parity and nonlinear branch selection open.
