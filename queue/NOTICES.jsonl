@@ -149,3 +149,15 @@
 {"at": "2026-11-29T05:27:32Z", "branch": null, "card": "Q0060", "text": "Q0060 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-11-29T05:27:32Z", "branch": null, "card": "Q0064", "text": "Q0064 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-11-29T05:27:32Z", "branch": null, "card": "Q0066", "text": "Q0066 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0052", "text": "Q0052 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0053", "text": "Q0053 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0055", "text": "Q0055 PEERED (fault, re-derived)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0052", "text": "Q0052 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0053", "text": "Q0053 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0055", "text": "Q0055 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0052", "text": "Q0052 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0052", "text": "Q0052 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0053", "text": "Q0053 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0053", "text": "Q0053 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0055", "text": "Q0055 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0055", "text": "Q0055 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

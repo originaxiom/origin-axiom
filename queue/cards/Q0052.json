@@ -5,7 +5,7 @@
  "commit": "99ae74fe04110f3efc8a6b5153de2f21db6b4eeb",
  "card_path": "relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md",
  "title": "the whole is chirally blind outside one marker: on each native bundle over omega's orbit mod 27 and 81, the six-move sum's charged sectors are alike but for an exceptional triple of modes sitting in the sector of the bundle's own charge",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T05:35:04Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 74a1e376e: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T05:35:04Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
