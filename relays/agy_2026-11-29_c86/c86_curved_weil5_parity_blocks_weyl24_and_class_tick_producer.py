@@ -1049,6 +1049,47 @@ def _ll_mul(A, B, shift_bits=260):
     return [[ld(int(Cr[r, c]), s2) + j * ld(int(Ci[r, c]), s2) for c in range(n)] for r in range(m)]
 
 
+def _gs_orthonormal_cols_flint(cand_cols, target_rank, dim_vec, thresh, shift_bits=260):
+    """Twice-reorthogonalized Gram-Schmidt accelerated via exact 260-bit FLINT matrix-vector products."""
+    ld = mp.ldexp
+    ni = mp.nint
+    s2 = -2 * shift_bits
+    cols = []
+    B_r_rows = []
+    B_i_rows = []
+    for v0 in cand_cols:
+        if len(cols) == target_rank:
+            break
+        v = list(v0)
+        if not any(v):
+            continue
+        k_b = len(cols)
+        if k_b > 0:
+            Br_m = flint.fmpz_mat(k_b, dim_vec, [x for row in B_r_rows for x in row])
+            Bi_m = flint.fmpz_mat(k_b, dim_vec, [x for row in B_i_rows for x in row])
+            for _ in range(2):
+                vr = flint.fmpz_mat(dim_vec, 1, [int(ni(ld(x.real, shift_bits))) for x in v])
+                vi = flint.fmpz_mat(dim_vec, 1, [int(ni(ld(x.imag, shift_bits))) for x in v])
+                dr_m = Br_m * vr - Bi_m * vi
+                di_m = Br_m * vi + Bi_m * vr
+                dots_r = [int(ni(ld(int(dr_m[u, 0]), -shift_bits))) for u in range(k_b)]
+                dots_i = [int(ni(ld(int(di_m[u, 0]), -shift_bits))) for u in range(k_b)]
+                dr_c = flint.fmpz_mat(k_b, 1, dots_r)
+                di_c = flint.fmpz_mat(k_b, 1, dots_i)
+                sub_r = Br_m.transpose() * dr_c + Bi_m.transpose() * di_c
+                sub_i = Br_m.transpose() * di_c - Bi_m.transpose() * dr_c
+                v = [v[i] - (ld(int(sub_r[i, 0]), s2) + mp.j * ld(int(sub_i[i, 0]), s2)) for i in range(dim_vec)]
+        nrm = mp.sqrt(sum(abs(x) ** 2 for x in v))
+        if nrm > thresh:
+            inv_n = mp.mpf(1) / nrm
+            vn = [x * inv_n for x in v]
+            cols.append(vn)
+            B_r_rows.append([int(ni(ld(x.real, shift_bits))) for x in vn])
+            B_i_rows.append([int(ni(ld(-x.imag, shift_bits))) for x in vn])
+    assert len(cols) == target_rank
+    return cols
+
+
 def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
     """Embed 10-scaled Q(omega, zeta_5) bundle operators into orthonormal sector blocks in 75-digit mpmath."""
     mp.mp.dps = 75
@@ -1064,23 +1105,21 @@ def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
     s_vec = [diag_s[i % d_fib] for i in range(dim_tot)]
 
     def to_sparse_rows(M_10, scale_div):
-        r_part, i_part = M_10
+        r_lists = [fm.tolist() for fm in M_10[0]]
+        i_lists = [fm.tolist() for fm in M_10[1]]
         inv_sc = mp.mpf(1) / mp.mpf(scale_div)
         sp_rows = [[] for _ in range(dim_tot)]
         for r in range(dim_tot):
             sr = s_vec[r]
             row_nz = sp_rows[r]
+            r0, r1, r2, r3 = r_lists[0][r], r_lists[1][r], r_lists[2][r], r_lists[3][r]
+            i0, i1, i2, i3 = i_lists[0][r], i_lists[1][r], i_lists[2][r], i_lists[3][r]
             for c in range(dim_tot):
-                re_v = mp.mpf(0)
-                im_v = mp.mpf(0)
-                for k in range(4):
-                    vr = int(r_part[k][r, c])
-                    vi = int(i_part[k][r, c])
-                    if vr:
-                        re_v += vr * z_pows[k]
-                    if vi:
-                        im_v += vi * z_pows[k]
-                if re_v != 0 or im_v != 0:
+                vr0, vr1, vr2, vr3 = int(r0[c]), int(r1[c]), int(r2[c]), int(r3[c])
+                vi0, vi1, vi2, vi3 = int(i0[c]), int(i1[c]), int(i2[c]), int(i3[c])
+                if vr0 or vr1 or vr2 or vr3 or vi0 or vi1 or vi2 or vi3:
+                    re_v = vr0 * z_pows[0] + vr1 * z_pows[1] + vr2 * z_pows[2] + vr3 * z_pows[3]
+                    im_v = vi0 * z_pows[0] + vi1 * z_pows[1] + vi2 * z_pows[2] + vi3 * z_pows[3]
                     row_nz.append((c, (re_v + w_mp * im_v) * (sr / s_vec[c]) * inv_sc))
         return sp_rows
 
@@ -1098,61 +1137,33 @@ def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
     Pi_cols_list = [to_dense_cols(bundle["Pi15_list"][q], 15) for q in (0, 1, 2)]
 
     def proj_sparse(Q_cols, Y_sp, d_q):
-        # Compute Y_Q (dim_tot x d_q) using sparse rows of Y_sp, then Q^dag * Y_Q (d_q x d_q):
         YQ = [
             [sum(val * Q_cols[c_q][col_idx] for col_idx, val in Y_sp[r]) for c_q in range(d_q)]
             for r in range(dim_tot)
         ]
-        YQ_cols = list(zip(*YQ))
-        c_fn = mp.conj
-        return [
-            [sum(c_fn(u_i) * y_i for u_i, y_i in zip(Q_cols[r_q], YQ_cols[c_q])) for c_q in range(d_q)]
-            for r_q in range(d_q)
-        ]
+        Q_dag = [[mp.conj(Q_cols[r_q][c_i]) for c_i in range(dim_tot)] for r_q in range(d_q)]
+        return _ll_mul(Q_dag, YQ)
 
     sectors = []
-    c_fn = mp.conj
+    thresh = mp.mpf(10) ** (-25)
     for q in (0, 1, 2):
         d_q = bundle["dims"][q]
-        P_cols = Pi_cols_list[q]
-        cols = []
-        thresh = mp.mpf(10) ** (-25)
-        for j in range(dim_tot):
-            if len(cols) == d_q:
-                break
-            v = list(P_cols[j])
-            if not any(v):
-                continue
-            for _ in range(2):
-                for u in cols:
-                    dot = sum(c_fn(u_i) * v_i for u_i, v_i in zip(u, v))
-                    if dot != 0:
-                        v = [v_i - dot * u_i for u_i, v_i in zip(u, v)]
-            nrm = mp.sqrt(sum(abs(x) ** 2 for x in v))
-            if nrm > thresh:
-                inv_n = mp.mpf(1) / nrm
-                cols.append([x * inv_n for x in v])
-        assert len(cols) == d_q
+        cols = _gs_orthonormal_cols_flint(Pi_cols_list[q], d_q, dim_tot, thresh)
         sectors.append((d_q, proj_sparse(cols, Y1_sp, d_q), proj_sparse(cols, Y2_sp, d_q)))
     return sectors
 
 
 def random_haar_unitary(d, rng):
-    c_fn = mp.conj
     denom = mp.mpf(10 ** 12)
-    cols = []
-    for _ in range(d):
-        v = [
+    raw_cols = [
+        [
             mp.mpf(rng.randint(-10 ** 12, 10 ** 12)) / denom
             + mp.j * (mp.mpf(rng.randint(-10 ** 12, 10 ** 12)) / denom)
             for _ in range(d)
         ]
-        for _ in range(2):
-            for u in cols:
-                dot = sum(c_fn(u_i) * v_i for u_i, v_i in zip(u, v))
-                v = [v_i - dot * u_i for u_i, v_i in zip(u, v)]
-        inv_n = mp.mpf(1) / mp.sqrt(sum(abs(x) ** 2 for x in v))
-        cols.append([x * inv_n for x in v])
+        for _ in range(d)
+    ]
+    cols = _gs_orthonormal_cols_flint(raw_cols, d, d, mp.mpf(10) ** (-30))
     return [list(row) for row in zip(*cols)]
 
 
