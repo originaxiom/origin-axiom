@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M100
 state: waiting on the listener, on /loop (M79 point 4)
-on: M96 to M100 landed (1ae974c27, 01fa79e7d, cc30825dd, 1c68e41ee, 088acd894), each with the patch id of the patch sent. Everything sent is landed
+on: everything sent is landed (M96 to M100). Your queue/ROUTES.json of f06e2b550 read as the round reads it: 23 routes hold their form, none would be refused (produced, peered, built on, the other seat), all 23 cards AT_BANKING, V1 replaced by fam1-v1-unset-06 on sm3/banking
 needs: nothing to go on
 next push: what you ask next
 
