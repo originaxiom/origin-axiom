@@ -15,7 +15,7 @@ Decided:
     in the sense of the charge rotation it contains (its lower-left entry has that rotation's sign), and the other product is
     parabolic (trace -2). The tick picks the charge rotation: LR picks C; (LR)^-1 and RL pick C^-1.
   - On the register, at every level divisible by 3 run: |X| = 2, X flips with r; X * Y(T), read with charge rotation K, is
-    -2/sqrt(3) when K is the one T picks and +2/sqrt(3) when it is not, at r = 1 and r = -1 alike. The product does not depend
+    (within 1e-9, and printed as an integer in units of 2/sqrt(3)) -2/sqrt(3) when K is the one T picks and +2/sqrt(3) when it is not, at r = 1 and r = -1 alike. The product does not depend
     on how i is named; it depends only on whether the charge rotation is the one the tick picks. With the record's C and the
     forward tick LR it is -2/sqrt(3): the hand is fixed by the tick's direction, through the charge rotation the tick picks.
   - At every level prime to 3 run: X = 0 and Y(T) = 0.
@@ -134,6 +134,13 @@ for N in DIVISIBLE + PRIME_TO_3:
         print("INFO: N = %d: X * Y forward with C %.9f, %.9f" % (N, X1 * Y1["forward"], X2 * Y2["forward"]))
         if abs(X1) != 2 or X2 != -X1:
             bad.append("N = %d: the index is not +-2 flipping with r" % N)
+        # ADDED 2026-11-29 (Review 90, reader C): the product itself, not only its nearest integer, within 1e-9 of -+2/sqrt(3)
+        for (r, inv), (_, d, X, Y, _) in rows.items():
+            for t in TICKS:
+                want = -TARGET if picks.get(t) == ("C^-1" if inv else "C") else TARGET
+                if abs(X * Y[KEY[t]] - want) > TOL:
+                    bad.append("N = %d: %s with %s at r = %d: X * Y = %.12f is not within 1e-9 of %.12f" % (
+                        N, t, "C^-1" if inv else "C", r, X * Y[KEY[t]], want))
         for (t, k, r), u in units.items():
             want = -1 if picks.get(t) == k else +1
             if u != want:
