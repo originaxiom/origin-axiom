@@ -5,7 +5,7 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul6_all_k_mackey_marker_weil_unification_and_amphicheiral_torsor.md",
  "title": "Stabiliser jump |Stab_{G_5}(3,3,3)| = 9 at mod 243, all-k Mackey equivalence l^2(O_{3^k}) x Weil_3^+(+1) ~= B_1^(k) preserving {-3, 0, +3}, Weil_3^- spinor marker, and order-4 m004 Pin(3) amphicheiral torsor (0 of 19)",
- "status": "REPRODUCED",
+ "status": "WITHDRAWN",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -23,6 +23,12 @@
    "status": "REPRODUCED",
    "by": "runner",
    "note": "the rerun at the sealed commit: 4 decisive lines, hash 53e2888ae28be1a8; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-11-29T15:29:59Z",
+   "status": "WITHDRAWN",
+   "by": "fam3-v1-high-02",
+   "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0100.json on agy/self-consistent-loop-2026-11-11 at e5c942a53: Withdrawn because Q0087 was verified by two ACCEPT banking verdicts in round 2026-11-29T13:03:46Z, making refile Q0100 redundant."
   }
  ]
 }

@@ -5,7 +5,7 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-25_natural_interactions_omega_criticality_and_fusion.md",
  "title": "Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization",
- "status": "OFFERED",
+ "status": "WITHDRAWN",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -30,6 +30,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T15:29:59Z",
+   "status": "WITHDRAWN",
+   "by": "fam3-v1-high-02",
+   "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0094.json on agy/self-consistent-loop-2026-11-11 at e5c942a53: Withdrawn before peer check to refile with the exact cusp-i*infty q-series primitive I(w), keyhole domain F, Omega_LR benchmark, and Gauss-Legendre shell error bound addressing the opened banking return note on Q0080."
   }
  ]
 }

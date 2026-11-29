@@ -477,3 +477,20 @@
 {"at": "2026-11-29T15:25:05Z", "branch": null, "card": "Q0104", "text": "Q0104 waits on Q0006, Q0007 (D6)"}
 {"at": "2026-11-29T15:25:05Z", "branch": null, "card": "Q0103", "text": "Q0103 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
 {"at": "2026-11-29T15:25:05Z", "branch": null, "card": "Q0096", "text": "Q0096 at banking: both seals first sighted by 2026-11-29T15:25:05Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0105", "text": "Q0105: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md (found on its branch; refiles Q0079)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0079", "text": "Q0079 is refiled by Q0105, and is not taken further"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0106", "text": "Q0106: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-25_natural_interactions_omega_criticality_and_fusion.md (found on its branch; refiles Q0094, Q0063)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0094", "text": "Q0094 is refiled by Q0106, and is not taken further"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0063", "text": "Q0063 is refiled by Q0106, and is not taken further"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0107", "text": "Q0107: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-26_mixed_towers_base6_halving_2adic_halves_and_hasse_obstructions.md (found on its branch; refiles Q0097)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0097", "text": "Q0097 is refiled by Q0107, and is not taken further"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0105", "text": "Q0105 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0106", "text": "Q0106 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0107", "text": "Q0107 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0105", "text": "Q0105 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0106", "text": "Q0106 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0107", "text": "Q0107 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0096", "text": "Q0096 at banking: V1: no verdict opened yet"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0094", "text": "Q0094 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0094.json on agy/self-consistent-loop-2026-11-11 at e5c942a53)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0097", "text": "Q0097 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0097.json on agy/self-consistent-loop-2026-11-11 at e5c942a53)"}
+{"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0100", "text": "Q0100 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0100.json on agy/self-consistent-loop-2026-11-11 at e5c942a53)"}

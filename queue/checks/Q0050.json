@@ -47,7 +47,7 @@
  "producer_sweep": "topic_sweep.py \"rival object|object against rival|LLLR\" at be47862d1: 14 of 1760 arcs and 4 register rows match the words; the old card's sweep found no arc that runs frame C on a rival object",
  "topic": {
   "regex": "B1667|B1691|B1716|B1724|B1872|B1921|B1924|B1928|P\\-578|P\\-579|P\\-644|against|compared|components|construction|copied|differs",
-  "verdict": "VERDICT topic-sweep /B1667|B1691|B1716|B1724|B1872|B1921|B1924|B1928|P\\-578|P\\-579|P\\-644|against|compared|components|construction|copied|differs/: 370 of 1761 arcs on main match (NEGATIVE 53, OPEN 27, PROVED 289, RETRACTED 1); 324 register rows match (DECLINED 4, DONE 176, QUEUED 144)",
+  "verdict": "VERDICT topic-sweep /B1667|B1691|B1716|B1724|B1872|B1921|B1924|B1928|P\\-578|P\\-579|P\\-644|against|compared|components|construction|copied|differs/: 371 of 1762 arcs on main match (NEGATIVE 53, OPEN 27, PROVED 290, RETRACTED 1); 324 register rows match (DECLINED 4, DONE 176, QUEUED 144)",
   "matches": [
    "B14",
    "B1667",

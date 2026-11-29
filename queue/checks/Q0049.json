@@ -51,7 +51,7 @@
  "producer_sweep": "topic_sweep.py \"exact norms|exact horoball|stuck accessory\" at be47862d1: 4 of 1760 arcs and 8 register rows match the words; the old card's sweep found no arc that re-reads rows 313, 315, 316 or 324 at the exact norms, and B1816 records that the instrument's Newton is degenerate on Re τ = 0",
  "topic": {
   "regex": "B1654|B1656|B1667|B1691|B1701|B1711|B1712|B1723|B1726|B1729|B1838|P\\-421|P\\-589|above|accessory|below|blind|branch|coarser\\-line",
-  "verdict": "VERDICT topic-sweep /B1654|B1656|B1667|B1691|B1701|B1711|B1712|B1723|B1726|B1729|B1838|P\\-421|P\\-589|above|accessory|below|blind|branch|coarser\\-line/: 390 of 1761 arcs on main match (NEGATIVE 54, OPEN 35, PROVED 297, RETRACTED 4); 310 register rows match (DECLINED 5, DONE 211, QUEUED 94)",
+  "verdict": "VERDICT topic-sweep /B1654|B1656|B1667|B1691|B1701|B1711|B1712|B1723|B1726|B1729|B1838|P\\-421|P\\-589|above|accessory|below|blind|branch|coarser\\-line/: 390 of 1762 arcs on main match (NEGATIVE 54, OPEN 35, PROVED 297, RETRACTED 4); 310 register rows match (DECLINED 5, DONE 211, QUEUED 94)",
   "matches": [
    "B1654",
    "B1656",

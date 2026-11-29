@@ -5,7 +5,7 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-26_mixed_towers_base6_halving_2adic_halves_and_hasse_obstructions.md",
  "title": "All-k 3-adic and 2-adic Chebyshev cover-fibre transitivity, universal 3^k * 2^m base-6 halving, 2-adic frustration bit on k == 5 mod 8, and adelic Mordell-Markoff Hasse proof (0 of 19)",
- "status": "OFFERED",
+ "status": "WITHDRAWN",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -30,6 +30,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T15:29:59Z",
+   "status": "WITHDRAWN",
+   "by": "fam3-v1-high-02",
+   "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0097.json on agy/self-consistent-loop-2026-11-11 at e5c942a53: Withdrawn before peer check to refile with corrected O_4 = {(2,3,3),(3,2,3),(3,3,2),(3,3,3)}, exact 2-tower pivot-3-mod-4 Hensel fibre proof, explicit C and S tuples and M_0/M_12 matrices on B_6, and explicit Wohlfahrt witness words addressing both opened banking return notes on Q0084."
   }
  ]
 }
