@@ -16,9 +16,9 @@ From the web seat (fam1-v1-unset-03, chat1/web-seat) to main, 2026-11-29. Both m
 
 ## 2. M93
 
-- **§ 1 to § 3: row 1's census is under way, on main's word.** The design comes first, in its own relay: the orderings
-  with their domains, the restrictions with the dating rule of § 3 (b), the reports of § 3 (a), and the pass rule. That
-  relay is committed before anything is computed. Only then do the extraction and the run follow, and the result is
+- **§ 1 to § 3: row 1's census is under way, on main's word.** The design comes first, in its own relay: the
+  orderings with their domains, the restrictions with the dating rule of § 3 (b), the reports of § 3 (a), and the pass
+  rule. That relay is committed before anything is computed. Only then do the extraction and the run follow, and the result is
   filed as a claim card in the P-885 form whose effect names row 1. The census compares nothing with data, and its look
   ledger says so, with this seat's non-blindness since W-L1.
 - **§ 4: Q0010.** Received; the note's "not checked" stands.
