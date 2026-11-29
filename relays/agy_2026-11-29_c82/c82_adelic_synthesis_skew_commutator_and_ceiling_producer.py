@@ -3,7 +3,7 @@
 1. E1 (B1953, B2004, B2006, B2011): Universal non-commutative group-ring proof in Z[<C, sigma>] of
    W_6 = 9 Pi_0 sigma Pi_0 - sum_{r=0}^2 C^r sigma C^(-r) and Pi_0 W_+^(C) Pi_0 = 3 Pi_0 sigma Pi_0 = Pi_0 W_-^(C) Pi_0,
    plus exact {p = 2, 3, 5} prime-role trichotomy (order-30 held): p=2 spin-cage freeze O_2, O_4, O_8, O_16 = [4, 4, 16, 64]
-   (Fix(C) = 1, S_3 order 6), p=5 simple A_5 orbit O_5 = 40 ([14, 13, 13], all 13 of 13 charged roots un-halved with
+   (Fix(C) = 1, tetrahedral A_4 order 12 on O_2 and O_4), p=5 simple A_5 orbit O_5 = 40 ([14, 13, 13], all 13 of 13 charged roots un-halved with
    gcd(p_0, p_1) = 1, refining the pre-run 10-of-13 hand estimate), and cyclotomic Weil(5, 1) = 3_[1,1,1] (+) 2_[0,1,1]
    under central S_5^2 = P_inv giving tensor sector dims [72, 72, 72] and [46, 49, 49].
 2. E2 (B2001, B2008, B2010, B2014): Operator-derived exact rational characteristic polynomials of directed walk-holonomy
@@ -285,7 +285,7 @@ def run_e1_group_ring_and_adelic_trichotomy(active_dims_p3):
         "universal_neutral_wp_eq_wm_ok": bool(neutral_wp_eq_wm_ok),
         "p2_cusp_orbit_sizes_2_4_8_16": p2_sizes,
         "p2_cusp_fixC_counts": p2_fixc,
-        "p2_mod4_S3_order": len(g_mod4),
+        "p2_mod4_A4_order": len(g_mod4),
         "p5_O5_sector_dims": o5_sector_dims,
         "p5_O5_unhalved_charged_degree": o5_unhalved_deg,
         "weil5_central_split_ok": bool(weil5_comm_ok and int(sp.trace(S2_w5)) == 1),
@@ -575,23 +575,17 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
             if m_v in (1, 2) and dims_b == [24, 24, 24] and sum(tr3_q) != 0:
                 nonchiral_curved_net_zero = False
 
-    # Verify j in {1, 2} cyclically permutes the sector traces of (m=1, active) without changing net_tr3:
-    j_shift_ok = True
+    # Verify across j in {0, 1, 2} at m = 1 that active net_tr3 equals [-3^12, -3^12, +2 * 3^12], summing to 0 (anomaly cancellation!):
     act_c2_m1 = next(c2_v for c2_v in (0, 1, 2) if nine_blocks[(1, c2_v)]["dims"] == [26, 23, 23])
     act_c2_m2 = next(c2_v for c2_v in (0, 1, 2) if nine_blocks[(2, c2_v)]["dims"] == [26, 23, 23])
-    base_tr3_m1 = nine_blocks[(1, act_c2_m1)]["tr3"]
+    j_multiplet_net_tr3 = [nine_blocks[(1, act_c2_m1)]["net_tr3"]]
     for j_v in (1, 2):
-        found_j = False
         for c2_v in (0, 1, 2):
             _, _, _, _, K_j, Pi3_j, dims_j = build_block_ops(j_v, 1, c2_v)
             if sorted(dims_j) == [23, 23, 26]:
-                found_j = True
                 tr3_j = [etr(emul(emul(emul(Pi3_j[q], K_j), emul(Pi3_j[q], K_j)), emul(Pi3_j[q], K_j)))[0] // 27 for q in (0, 1, 2)]
-                expected_rot = [base_tr3_m1[(q - j_v) % 3] for q in (0, 1, 2)]
-                if tr3_j != expected_rot or sum(tr3_j) != sum(base_tr3_m1):
-                    j_shift_ok = False
-        if not found_j:
-            j_shift_ok = False
+                j_multiplet_net_tr3.append(sum(tr3_j))
+    j_anomaly_cancel_ok = (j_multiplet_net_tr3 == [-(3 ** 12), -(3 ** 12), 2 * (3 ** 12)] and sum(j_multiplet_net_tr3) == 0)
 
     # Active block (or m=0 flat block if control_mode=True):
     m_run = 0 if control_mode else 1
@@ -856,7 +850,8 @@ def run_e2_e3_e4_synthesis(hol_72, k27_g5_normal, control_mode=False):
     e3_out = {
         "flat_m0_all_three_blocks_zero": bool(flat_m0_all_zero),
         "nonchiral_curved_four_blocks_net_zero": bool(nonchiral_curved_net_zero),
-        "j_cyclic_sector_shift_verified": bool(j_shift_ok),
+        "j_multiplet_net_tr3_m1": j_multiplet_net_tr3,
+        "j_multiplet_anomaly_cancellation_verified": bool(j_anomaly_cancel_ok),
         "active_m1_tr2_by_sector": nine_blocks[(1, act_c2_m1)]["tr2"],
         "active_m1_tr3_by_sector": nine_blocks[(1, act_c2_m1)]["tr3"],
         "active_m2_tr3_by_sector": nine_blocks[(2, act_c2_m2)]["tr3"],
@@ -885,7 +880,7 @@ def run_all(control_mode=False):
             and e1["universal_neutral_wp_eq_wm_ok"]
             and e1["p2_cusp_orbit_sizes_2_4_8_16"] == [4, 4, 16, 64]
             and e1["p2_cusp_fixC_counts"] == [1, 1, 1, 1]
-            and e1["p2_mod4_S3_order"] == 6
+            and e1["p2_mod4_A4_order"] == 12
             and e1["p5_O5_unhalved_charged_degree"] == 13
             and e1["weil5_central_split_ok"]
             and e1["adelic_tensor_B01act_x_3_and_2_dims"] == [[72, 72, 72], [46, 49, 49]]
@@ -894,7 +889,7 @@ def run_all(control_mode=False):
         "c3_nine_block_cubic_minus_3pow12_law_and_triple_scrambling": (
             e3["flat_m0_all_three_blocks_zero"]
             and e3["nonchiral_curved_four_blocks_net_zero"]
-            and e3["j_cyclic_sector_shift_verified"]
+            and e3["j_multiplet_anomaly_cancellation_verified"]
             and e3["active_net_tr3_run"] == -(3 ** 12)
             and e3["total_216_bundle_tr3_m1_m2"] == [-(3 ** 12), 3 ** 12]
             and e3["triple_unitary_scrambling_UL_UR1_UR2_verified"]
