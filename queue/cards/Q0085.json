@@ -5,8 +5,8 @@
  "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
  "card_path": "relays/claims/CLAIM_2026-11-28_ul4_level15_30_genus_split_parity_wall_jacobi_torsor_and_e8_bridge.md",
  "title": "Cl(-15) Gauss genus Weil separation and prime-2 Level-30 alignment, homogeneous SL(2,Z) x Gamma_0(2) parity wall, Jacobi-Heisenberg 1-bit Galois torsor, and Cl(16)/E_8 Spin(13) x Spin(3) bridge (0 of 19)",
- "status": "FILED",
- "deciding": null,
+ "status": "OFFERED",
+ "deciding": true,
  "heavy": false,
  "refiles": [
   "Q0071"
@@ -17,6 +17,18 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0071"
+  },
+  {
+   "at": "2026-11-29T08:33:44Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 4 decisive lines, hash af3e95f08b72b9c6; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-11-29T08:33:44Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
   }
  ]
 }
