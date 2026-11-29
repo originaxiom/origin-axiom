@@ -1,0 +1,26 @@
+  m = 1: periods [1, 2, 3, 4, 5, 6], 306 points; cone [] (0 points), edge [-1, 0, 1] (3 points), interior [-1, 0, 1] (7 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_1 by class: cone [], edge [-1, 0, 1], interior [-1, 0, 1]
+  m = 2: periods [1, 2, 3, 4, 5, 6], 1796 points; cone [] (0 points), edge [-1, 0, 1] (24 points), interior [-1, 0, 1] (24 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_2 by class: cone [], edge [-1, 0, 1], interior [-1, 0, 1]
+  m = 3: periods [1, 2, 3, 4, 5], 1754 points; cone [] (0 points), edge [] (0 points), interior [] (0 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_3 by class: cone [], edge [], interior []
+  m = 4: periods [1, 2, 3, 4], 862 points; cone [] (0 points), edge [-1, 0, 1] (12 points), interior [-1, 0, 1] (30 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_4 by class: cone [], edge [-1, 0, 1], interior [-1, 0, 1]
+  m = 5: periods [1, 2, 3, 4], 1670 points; cone [] (0 points), edge [] (0 points), interior [-1, 0, 1] (2 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_5 by class: cone [], edge [], interior [-1, 0, 1]
+  m = 6: periods [1, 2, 3], 408 points; cone [] (0 points), edge [] (0 points), interior [] (0 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_6 by class: cone [], edge [], interior []
+  m = 7: periods [1, 2, 3], 594 points; cone [] (0 points), edge [] (0 points), interior [] (0 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_7 by class: cone [], edge [], interior []
+  m = 8: periods [1, 2, 3], 830 points; cone [] (0 points), edge [] (0 points), interior [] (0 points); (1,1,1): [-2, 0, 2]
+DECISIVE: Y_8 by class: cone [], edge [], interior []
+DECISIVE: S1 every torus solution is a periodic point of T_m on I = 0 with the same minimal period: False
+DECISIVE: S2 the four cone points found for every m, (1, 1, 1) with y = -2, 0, +2: False
+DECISIVE: the 662 lines' string has SHA-256 388810db7649c422 (pinned 388810db7649c422)
+DECISIVE: S3 the tropical m2/m3 equals the closed form on every tropical sector: False; line-sectors: degenerate 66, excluded 16, tropical 1904
+DECISIVE: lines with at least one exponent: 662 of 662
+DECISIVE: m2/m3: lines lying in one direction's spectrum 88, in T_1 to T_8's together 146
+DECISIVE: with m1/m3: lines lying in one direction's spectrum 6, in T_1 to T_8's together 6
+DECISIVE: one unit for all lines, together: m2/m3 False, with m1/m3 False
+DECISIVE: P-630's lead (Q1) at V = 0, by the rule fixed before the run: fails; it holds on 6 lines: ['0,1/4', '1/4,0', '1/4,1/4', '1/4,1/2', '1/4,3/4', '1/2,1/4']
+CONTROL: the checks caught the errors made on purpose (S1, S2, S3 each fail: True)
