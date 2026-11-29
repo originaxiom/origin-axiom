@@ -1,0 +1,3 @@
+DECISIVE: |G_3|, |G_4|, |G_5| = [12, 36, 108]; d_3, d_4, d_5 = [-1, 1, 1] (the card's list starts 2, 2, 3)
+NOT COMPUTED: d_6..d_11 and the cubing ranks (memory), the all-prime leaf counts, the Goursat defect, the Mackey proof
+RESULT: d_3..d_5 do not come out; the card is not decidable as filed
