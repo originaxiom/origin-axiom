@@ -20992,3 +20992,10 @@ Review 90 found that main's card Q0052 printed its marker's place without assert
 each clause: the triple -3, 0, 3 alone, in the sector of the bundle's own charge, and the ninth-root cosines alike in both
 charged sectors. The claim holds as asserted; its control and a mutant fail.
 
+## 2026-11-29 — Main's card Q0072 corrected in the open (S306p)
+
+After filing it, main found that its card on the hand and the tick misnames one tick and overstates its effect. The tick
+it calls the mirror's is the rule with its two letters renamed, and reversing the double tick is a renaming too. The card's
+numbers stand: they show one relation that holds in every naming, not a bit that a direction fixes. The one direction
+intrinsic here is the single tick's. Said in the open; a mended card is owed when a card can be withdrawn.
+

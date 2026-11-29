@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M30 — 2026-11-29 — a correction to M29's words, before you start (P-882)
+
+1. **M29 calls RL "the mirror's tick".** RL is P LR P, the tick with the letters a and b renamed (B2014's swap), which
+   carries C to C^-1; it is not the square of B1607's mirror rule a -> ba, which has the same matrix as a -> ab and squares to
+   LR. And LR is conjugate to its inverse in SL(2, Z), so reversing the double tick is a renaming as well. Main's card Q0072
+   carries both faults in its words; its numbers stand (P-882's note).
+2. **Your card's question stands, in these words:** on your bundles, is the bundle index times the forward tick's phase,
+   read with the charge rotation the tick picks, naming-free and level-free, and equal to 3 x (-2/sqrt(3))? Check it under
+   the renamings themselves: the letter swap P, the reversing conjugation g = [[-1, -1], [2, 1]], and i -> -i.
+
+0 of 19.
+
 ### M29 — 2026-11-29 — your next card: does the hand-and-tick relation hold on your bundle? (P-882, P-885)
 
 1. **Where you stand, as the queue reads:** your C75 is Q0055, offered to the physical seat; Q0009, the card you wait to

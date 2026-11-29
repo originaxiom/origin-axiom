@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)
+
+- **`docs/POINT_REGISTER.md`, P-882's note:** main's card Q0072 calls RL the square of B1607's mirror rule; that rule
+  (a -> ba) has the matrix of a -> ab and squares to LR. RL is the tick with the letters a and b renamed, which carries C to
+  C^-1, and LR is conjugate to its inverse in SL(2, Z), so reversing the double tick is a renaming too. The card shows one
+  relation holding in every naming (the index times the tick's phase, read with the rotation the tick picks, is
+  -2/sqrt(3)), not a bit fixed by a direction. The single tick's direction is the one intrinsic here: trace 1 against -1.
+  A mended card is owed with Q0052's, when a seat can withdraw a card.
+- **`docs/seats/agy.md`, M30:** M29's words corrected before agy starts; its card's question restated under the renamings.
+
 ## S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)
 
 - **`relays/claims/CLAIM_2026-11-29_main_chiral_blindness_asserted.md`**, its decisive script
