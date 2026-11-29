@@ -5,7 +5,7 @@
  "commit": "4342a52e921aae846005537db287de77e6f98702",
  "card_path": "relays/claims/CLAIM_2026-11-28_a2_twelve_chords_veff_torsor.md",
  "title": "Exact |a|-fiber C_4 Galois partition of SM-C24's 12 order-30 chords, complete 12-tier 1-loop Coleman-Weinberg degeneracy lifting and orbifold-to-cusp inversion, and 3+7+2 dynamical phase bifurcation of V_{FILQ,3} + 70 V_CW^{(1,j)} (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T02:42:01Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at f003958c7: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T02:42:01Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

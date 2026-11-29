@@ -5,7 +5,7 @@
  "commit": "f1e7f307c40c38ba430ee29ce1cccb2b73c8964e",
  "card_path": "relays/claims/CLAIM_2026-11-28_agy_c72_kempner_3adic_tower_mod177147_branchless_k4_counts_q6_goursat_defect_and_ninth_root_mackey_proof.md",
  "title": "Kempner 3-adic tower law to mod 177147 (B2007), all-prime branchless K4 leaf counts (B1990), Q_6 Goursat halving defect (B2003/B2010), and K_4 Mackey proof of ninth roots (B1997) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T02:42:01Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 806fb4c43: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T02:42:01Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
