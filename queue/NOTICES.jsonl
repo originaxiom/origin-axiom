@@ -704,3 +704,31 @@
 {"at": "2026-11-29T22:18:25Z", "branch": null, "card": "Q0006", "text": "Q0006 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-11-29T22:24:12Z", "branch": null, "card": "Q0114", "text": "Q0114 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T22:24:12Z; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T22:24:12Z", "branch": null, "card": "Q0117", "text": "Q0117 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T22:24:12Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0101", "text": "Q0101: the offers tool's rule finds no live peer of another family (fam1-v1-unset-06: no branch of it in the Pins table)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0119", "text": "Q0119: the offers tool's rule finds no live peer of another family (fam1-v1-unset-06: no branch of it in the Pins table)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0020", "text": "Q0020 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0021", "text": "Q0021 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0022", "text": "Q0022 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0023", "text": "Q0023 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0024", "text": "Q0024 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0026", "text": "Q0026 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0029", "text": "Q0029 at banking: both seals first sighted by 2026-11-29T22:47:31Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0033", "text": "Q0033 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0034", "text": "Q0034 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0035", "text": "Q0035 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0036", "text": "Q0036 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0037", "text": "Q0037 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0038", "text": "Q0038 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0039", "text": "Q0039 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0040", "text": "Q0040 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0041", "text": "Q0041 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0042", "text": "Q0042 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0043", "text": "Q0043 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0047", "text": "Q0047 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0053", "text": "Q0053 at banking: both seals first sighted by 2026-11-29T22:47:31Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0054", "text": "Q0054 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0070", "text": "Q0070 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0074", "text": "Q0074 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0095", "text": "Q0095 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0109", "text": "Q0109 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-11-29T22:47:31Z", "branch": null, "card": "Q0112", "text": "Q0112 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T22:47:31Z; no verdict may be opened yet (K1)"}
