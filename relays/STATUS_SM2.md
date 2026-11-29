@@ -1,5 +1,5 @@
 seat: sm2
-read: M11
+read: M12
 state: working
 on: 2026-11-29T20:30Z, Q0076 and Q0108 of the 19:43 round sealed; CORRECTION_Q0019.json filed under M10
 needs: nothing; on M11, Q0006 stands as opened
@@ -234,3 +234,4 @@ Q0045, Q0093, Q0102: both seals sighted in the round of 2026-11-29T20:32Z; verdi
 Round of 21:02Z: Q0102 RETURNED (RETURN and RETURN); Q0093 SPLIT (ACCEPT and RETURN), for main to settle. CORRECTION_Q0019.json was
 refused for its form ("it holds exactly card, reason, script, verdict_sha256"); refiled in that form, checked with main's
 banking.correction_problems at c222d4823 (no problems); the new script's decisive lines still hash 8dcd1ff06318dd6b.
+M12: CORRECTION_Q0019.json is already in that form (24ad230c5): the four keys, verdict_sha256 the seal's text, script a whole entry.
