@@ -310,3 +310,5 @@
 {"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0087", "text": "Q0087 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
 {"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0088", "text": "Q0088 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0089", "text": "Q0089 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
+{"at": "2026-11-29T08:43:45Z", "branch": null, "card": "Q0090", "text": "Q0090 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T08:43:45Z", "branch": null, "card": "Q0090", "text": "Q0090 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
