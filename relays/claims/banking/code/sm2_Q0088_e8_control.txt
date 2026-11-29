@@ -1,0 +1,5 @@
+DECISIVE: |E_8| = 240; |F| = 48 (q = -1), |H_all| = 30 (q = +2), charges closing r_H + r_a + r_b = 0 with r_a, r_b in F: [2]; Yukawa triples 480; under the filter 18 Higgs roots (12 doublet, 18 triplet) and 288 triples
+DECISIVE: H_u (6Y = +3) 6 roots, H_d (6Y = -3) 6 roots, family weights shared True; (6Y(H), sorted 6Y of the pair) over the surviving triples [(-3.0, (-3.0, 6.0)), (-3.0, (1.0, 2.0)), (3.0, (-4.0, 1.0)), (3.0, (-3.0, 0.0))], each summing to 0: True
+DECISIVE: tau = 0.25 + 1.35i: min |m tau - n|^2 = 1.0; |E_2^(2)(-1/(2 tau)) + 2 tau^2 E_2^(2)(tau)| = 1.2e-50; Szego oddness 0.0; negating (z, w) sends (Y(-p), Y(p)) to (-Y(p), -Y(-p)) to 0.0; the ratios (r_u, r_d) = (0.0112403, 0.00334649) become (0.00334649, 0.0112403) (exchanged: True) and det_CP = (0.00166207 + 7.44911e-51j) becomes (-0.00166207 - 7.44911e-51j) (sign flipped: True)
+NOT COMPUTED: the 12 Haar trials (the card does not place its U(3)^3); the points z_i, w_j and p_0 of the C04 swap are mine, since the card does not fix them
+RESULT: e8 fails, analytic holds
