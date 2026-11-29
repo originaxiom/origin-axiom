@@ -151,3 +151,4 @@ VERDICT_Q0010 (ACCEPT) opened after the round of 2026-11-29T01:12Z.
 Q0036: EXPECT; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0047: EXPECT c537b4bd; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0051, Q0054: EXPECT b4805c71; scripts and outputs (static check passed); SEALs; verdicts (RETURN) held.
+Q0070: EXPECT; script, SnapPy's frozen answers and outputs (static check passed); SEAL; verdict (ACCEPT) held.
