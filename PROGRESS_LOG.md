@@ -21030,3 +21030,11 @@ result is named on one of the summary pages, and the line naming it on the statu
 the banking. The banking now takes main's line with it and writes it in its place, so the check passes.
 
 0 of 19.
+
+## 2026-11-29 — A card built on a result that will never be banked is sent back (S306p)
+
+**What happened.** A card that builds on another card waits until that one is verified. When the other card ended without
+being verified, the waiting card waited for ever, and nothing said so. It is now sent back to its seat with the reason,
+to be filed again without that premise or with it stated as an import.
+
+0 of 19.

@@ -11,7 +11,8 @@ One round, in this order, for every claim card the queue's branch has not finish
   3. custody (T4): a card whose branch was rewritten past its commit, or whose script is not the one it hashes, is
      RETURNED_AT_INTAKE;
   4. the record check (T6), attached under queue/checks/: a premise arc RETRACTED or superseded returns the card; a
-     premise card not VERIFIED, or a premise arc whose own card is not (D6), keeps it FILED, waiting; the firewall's words
+     premise card not VERIFIED, or a premise arc whose own card is not (D6), keeps it FILED, waiting [CHANGED 2026-11-29,
+     main's M90: while that premise is not final; one that ended other than VERIFIED returns it at intake]; the firewall's words
      (A3) are a flag to the author, listed in the round's report;
   5. the rerun (T5, rebuilt by T7b): REPRODUCED, with `deciding` set from the record check; RETURNED_AT_INTAKE with its
      reasons; or HEAVY, when the card stays FILED, marked heavy, for the author's machine. A heavy card's rerun is the
@@ -459,6 +460,18 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         if check["retracted"]["premises"]:
             _move(rec, "RETURNED_AT_INTAKE", "the record: " + "; ".join(check["retracted"]["premises"]), at)
             report.append("%s RETURNED_AT_INTAKE (a premise retracted or superseded)" % cid)
+            continue
+        # ADDED 2026-11-29 (main's M90, the stricter ruling): a premise card that ended in a final state other than
+        # VERIFIED will never be banked, so a card waiting on it waited for ever (agy's Q0027 and Q0028 on Q0003, which
+        # ended NOT_BANKED). Such a card is returned at intake, saying which premise ended how; a premise not yet final
+        # keeps it waiting, as before. A card is never banked on a premise the door did not bank.
+        ended = [(q, cards[q]["status"]) for q in check["waits_on"]
+                 if q in cards and cards[q]["status"] != "VERIFIED" and not QS.MOVES.get(cards[q]["status"])]
+        if ended:
+            _move(rec, "RETURNED_AT_INTAKE", "the premises (D6): " + "; ".join(
+                "its premise %s ended %s" % (q, s) for q, s in ended) + "; refile without it, or with its result as a stated "
+                "import", at)
+            report.append("%s RETURNED_AT_INTAKE (D6: %s)" % (cid, ", ".join("its premise %s ended %s" % e for e in ended)))
             continue
         if check["waits_on"]:
             report.append("%s waits on %s (D6)" % (cid, ", ".join(check["waits_on"])))

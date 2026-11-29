@@ -376,3 +376,44 @@ def test_the_round_s_command_writes_its_notices_m87():
     body = src[src.index("def main(argv):"):]
     assert "notices = notices_after(old.read_text(encoding=\"utf-8\") if old.is_file() else \"\", report, at)" in body
     assert "bad = write(qdir, cards, log_text, attached, before, notices=notices)" in body
+
+
+def _premise(status):
+    """a planted queue record Q0099 at the given status, its history the runner's moves"""
+    path = {"NOT_BANKED": ["FILED", "REPRODUCED", "OFFERED", "NOT_BANKED"], "VERIFIED": ["FILED", "REPRODUCED", "OFFERED",
+            "PEERED", "AT_BANKING", "VERIFIED"], "RETURNED": ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING",
+            "RETURNED"], "AT_BANKING": ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING"],
+            "RETURNED_AT_INTAKE": ["FILED", "RETURNED_AT_INTAKE"]}[status]
+    hist = [{"at": "2026-11-25T1%d:00:00Z" % i, "status": s, "by": "runner", "note": "n"} for i, s in enumerate(path)]
+    return {"id": "Q0099", "seat_code": "fam3-v1-high-01", "branch": "seat/x", "commit": "b" * 40,
+            "card_path": "relays/claims/CLAIM_premise.md", "title": "a premise", "status": status,
+            "deciding": status not in ("NOT_BANKED", "RETURNED_AT_INTAKE"),
+            "heavy": False, "refiles": [], "history": hist}
+
+
+def test_a_card_whose_premise_ended_not_verified_is_returned_and_one_still_open_waits_m90(tmp_path):
+    """main's M90: a premise card that ends in a final state other than VERIFIED will never be banked, so the card waiting
+    on it is returned at intake, saying which premise ended how; a premise not final keeps it waiting; one VERIFIED frees
+    it"""
+    for status, returned in (("NOT_BANKED", True), ("RETURNED", True), ("RETURNED_AT_INTAKE", True), ("AT_BANKING", False),
+                             ("VERIFIED", False)):
+        repo, q = tmp_path / status / "repo", tmp_path / status / "q"
+        repo.mkdir(parents=True)
+        _repo(repo)
+        (q / "cards").mkdir(parents=True)
+        (q / "cards" / "Q0099.json").write_text(json.dumps(_premise(status)), encoding="utf-8")
+        cards, _, _, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
+                                            allow_static=True)
+        rec = _by_path(cards)["CLAIM_waits.md"]
+        cid = rec["id"]
+        assert st == 0, report
+        if returned:
+            assert rec["status"] == "RETURNED_AT_INTAKE", (status, report)
+            assert rec["history"][-1]["note"] == ("the premises (D6): its premise Q0099 ended %s; refile without it, or with "
+                                                  "its result as a stated import" % status)
+            assert "%s RETURNED_AT_INTAKE (D6: its premise Q0099 ended %s)" % (cid, status) in report
+        elif status == "AT_BANKING":
+            assert rec["status"] == "FILED" and "%s waits on Q0099 (D6)" % cid in report
+        else:                                      # freed: it neither waits nor is returned (it may be left for later)
+            assert rec["status"] != "RETURNED_AT_INTAKE" and not any("%s waits on" % cid in r for r in report), report
+        assert IN.QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) == []

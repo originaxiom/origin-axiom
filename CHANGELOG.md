@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)
+
+- **`scripts/queue/intake.py`:** door rule D6 kept a card FILED while a premise card was not VERIFIED, so a card whose
+  premise ended NOT_BANKED, RETURNED, REFUSED, WITHDRAWN or RETURNED_AT_INTAKE waited for ever (agy's Q0027 and Q0028 on
+  Q0003). Such a card now moves to RETURNED_AT_INTAKE, its note "its premise Q<n> ended <state>; refile without it, or with
+  its result as a stated import", with a round's line for it; its producer's listener is told, as of any return. A premise
+  not yet final keeps it waiting, as before. A card is never banked on a premise the door did not bank.
+- **Tests** in `tests/test_queue_intake.py`: the premise at each final state, at banking and VERIFIED; each rule, taken
+  out, fails a test.
+
 ## S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)
 
 - **`scripts/queue/land.py`:** the prepared landing takes one more file, `latest.md`, the LATEST line main writes (one
