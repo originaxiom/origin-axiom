@@ -1165,44 +1165,122 @@ def householder_unitary(d, phase_seed):
     return [[(one if r == c else zero) - v[r] * vc[c] for c in range(d)] for r in range(d)]
 
 
-def krylov_distinct_sigs(H_ll, d):
-    """Twice-reorthogonalized Hermitian Lanczos returning sorted distinct singular values sqrt(lambda)."""
-    c_fn = mp.conj
+def krylov_distinct_sigs(H_ll, d, shift_bits=260):
+    """FLINT-accelerated twice-reorthogonalized Hermitian Lanczos + 75-dps Sturm-Newton root polishing."""
+    ld = mp.ldexp
+    ni = mp.nint
+    Hr = flint.fmpz_mat(d, d, [int(ni(ld(x.real, shift_bits))) for row in H_ll for x in row])
+    Hi = flint.fmpz_mat(d, d, [int(ni(ld(x.imag, shift_bits))) for row in H_ll for x in row])
+    s2 = -2 * shift_bits
     v = [mp.mpf(1) / mp.mpf(i + 2) + mp.j * mp.mpf((i % 5) + 1) / mp.mpf(i + 3) for i in range(d)]
     inv_n = mp.mpf(1) / mp.sqrt(sum(abs(x) ** 2 for x in v))
     v = [x * inv_n for x in v]
     basis = [v]
+    B_r_rows = [[int(ni(ld(x.real, shift_bits))) for x in v]]
+    B_i_rows = [[int(ni(ld(-x.imag, shift_bits))) for x in v]]
     alphas, betas = [], []
-    stop_tol = mp.mpf(10) ** (-45)
+    stop_tol = mp.mpf(10) ** (-42)
     for step in range(d):
         cur_v = basis[-1]
-        w = [sum(h_rc * v_c for h_rc, v_c in zip(h_row, cur_v)) for h_row in H_ll]
+        vr = flint.fmpz_mat(d, 1, [int(ni(ld(x.real, shift_bits))) for x in cur_v])
+        vi = flint.fmpz_mat(d, 1, [int(ni(ld(x.imag, shift_bits))) for x in cur_v])
+        wr_m = Hr * vr - Hi * vi
+        wi_m = Hr * vi + Hi * vr
+        w = [ld(int(wr_m[i, 0]), s2) + mp.j * ld(int(wi_m[i, 0]), s2) for i in range(d)]
         if step > 0:
             b_prev = betas[-1]
             prev_v = basis[-2]
             w = [w_i - b_prev * p_i for w_i, p_i in zip(w, prev_v)]
-        a_cur = sum(c_fn(v_i) * w_i for v_i, w_i in zip(cur_v, w)).real
+        a_cur = sum(mp.conj(v_i) * w_i for v_i, w_i in zip(cur_v, w)).real
         alphas.append(a_cur)
         w = [w_i - a_cur * v_i for w_i, v_i in zip(w, cur_v)]
+        k_b = len(basis)
+        Br_m = flint.fmpz_mat(k_b, d, [x for row in B_r_rows for x in row])
+        Bi_m = flint.fmpz_mat(k_b, d, [x for row in B_i_rows for x in row])
         for _ in range(2):
-            for u in basis:
-                dot = sum(c_fn(u_i) * w_i for u_i, w_i in zip(u, w))
-                w = [w_i - dot * u_i for u_i, w_i in zip(u, w)]
+            wr_v = flint.fmpz_mat(d, 1, [int(ni(ld(x.real, shift_bits))) for x in w])
+            wi_v = flint.fmpz_mat(d, 1, [int(ni(ld(x.imag, shift_bits))) for x in w])
+            dr_m = Br_m * wr_v - Bi_m * wi_v
+            di_m = Br_m * wi_v + Bi_m * wr_v
+            dots_r = [int(ni(ld(int(dr_m[u, 0]), -shift_bits))) for u in range(k_b)]
+            dots_i = [int(ni(ld(int(di_m[u, 0]), -shift_bits))) for u in range(k_b)]
+            dr_c = flint.fmpz_mat(k_b, 1, dots_r)
+            di_c = flint.fmpz_mat(k_b, 1, dots_i)
+            sub_r = Br_m.transpose() * dr_c + Bi_m.transpose() * di_c
+            sub_i = Br_m.transpose() * di_c - Bi_m.transpose() * dr_c
+            w = [w[i] - (ld(int(sub_r[i, 0]), s2) + mp.j * ld(int(sub_i[i, 0]), s2)) for i in range(d)]
         b_next = mp.sqrt(sum(abs(x) ** 2 for x in w))
         if b_next < stop_tol or step == d - 1:
             break
         betas.append(b_next)
         inv_b = mp.mpf(1) / b_next
-        basis.append([x * inv_b for x in w])
+        vn = [x * inv_b for x in w]
+        basis.append(vn)
+        B_r_rows.append([int(ni(ld(x.real, shift_bits))) for x in vn])
+        B_i_rows.append([int(ni(ld(-x.imag, shift_bits))) for x in vn])
 
     m = len(alphas)
-    T = mp.matrix(m, m)
-    for i in range(m):
-        T[i, i] = alphas[i]
-        if i + 1 < m:
-            T[i, i + 1] = betas[i]
-            T[i + 1, i] = betas[i]
-    eigs = mp.eigsy(T, eigvals_only=True)
+    if m <= 2:
+        T = mp.matrix(m, m)
+        for i in range(m):
+            T[i, i] = alphas[i]
+            if i + 1 < m:
+                T[i, i + 1] = betas[i]
+                T[i + 1, i] = betas[i]
+        eigs = list(mp.eigsy(T, eigvals_only=True))
+    else:
+        d_np = np.array([mp.nstr(x, 17) for x in alphas], dtype=np.float64)
+        e_np = np.array([mp.nstr(x, 17) for x in betas], dtype=np.float64)
+        seeds = sla.eigh_tridiagonal(d_np, e_np, eigvals_only=True)
+        b2 = [b * b for b in betas]
+        eigs = []
+        fallback = False
+        for s0 in seeds:
+            x = mp.mpf(str(s0))
+            dx = mp.mpf(1)
+            for _ in range(8):
+                p_prev = mp.mpf(0)
+                p_cur = mp.mpf(1)
+                dp_prev = mp.mpf(0)
+                dp_cur = mp.mpf(0)
+                for k in range(m):
+                    ak = x - alphas[k]
+                    if k == 0:
+                        p_nxt = ak * p_cur
+                        dp_nxt = p_cur + ak * dp_cur
+                    else:
+                        bk2 = b2[k - 1]
+                        p_nxt = ak * p_cur - bk2 * p_prev
+                        dp_nxt = p_cur + ak * dp_cur - bk2 * dp_prev
+                    p_prev, p_cur = p_cur, p_nxt
+                    dp_prev, dp_cur = dp_cur, dp_nxt
+                    sc = abs(p_cur) + abs(p_prev)
+                    if sc > mp.mpf(10) ** 30 or (sc > 0 and sc < mp.mpf(10) ** (-30)):
+                        inv_sc = mp.mpf(1) / sc
+                        p_prev *= inv_sc
+                        p_cur *= inv_sc
+                        dp_prev *= inv_sc
+                        dp_cur *= inv_sc
+                if dp_cur == 0:
+                    fallback = True
+                    break
+                dx = p_cur / dp_cur
+                x -= dx
+                if abs(dx) < mp.mpf(10) ** (-70):
+                    break
+            if fallback or abs(dx) >= mp.mpf(10) ** (-55):
+                fallback = True
+                break
+            eigs.append(x)
+        if fallback:
+            T = mp.matrix(m, m)
+            for i in range(m):
+                T[i, i] = alphas[i]
+                if i + 1 < m:
+                    T[i, i + 1] = betas[i]
+                    T[i + 1, i] = betas[i]
+            eigs = list(mp.eigsy(T, eigvals_only=True))
+
     sigs = sorted(mp.sqrt(max(mp.mpf(0), ev)) for ev in eigs)
     dedup = []
     for s in sigs:
