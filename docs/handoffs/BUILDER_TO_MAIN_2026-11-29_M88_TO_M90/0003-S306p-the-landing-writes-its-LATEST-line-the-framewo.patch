@@ -1,0 +1,281 @@
+From 188e7277bc274a9788afa6b6342389a1d4ba42bd Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 05:02:59 +0000
+Subject: [PATCH 3/4] S306p the landing writes its LATEST line (the framework's
+ thin path; P-885; main's M89): the prepared landing takes latest.md, main's
+ LATEST line naming the arc as {ARC}, written at the head of
+ docs/CAMPAIGN_STATUS.md's LATEST lines and again there on main as it stands;
+ a folder without it, or with it in another form, is refused, saying why;
+ tests with the real representation sweep: an arc of a 500-character claim
+ lands with its line, its gate red without it; each rule taken out failing one
+
+---
+ CHANGELOG.md                   | 11 ++++++
+ PROGRESS_LOG.md                |  8 +++++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ queue/README.md                | 13 ++++---
+ scripts/queue/land.py          | 31 ++++++++++++++---
+ tests/test_queue_land.py       | 62 ++++++++++++++++++++++++++++++++--
+ 6 files changed, 116 insertions(+), 11 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 78a9569cd..429b9264e 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,16 @@
+ # Changelog
+ 
++## S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)
++
++- **`scripts/queue/land.py`:** the prepared landing takes one more file, `latest.md`, the LATEST line main writes (one
++  paragraph opening "**LATEST (", naming the arc as `{ARC}`; placeholders as the others). The landing writes it at the head
++  of `docs/CAMPAIGN_STATUS.md`'s LATEST lines, and again there when it is written on main as it stands (M87 C). A folder
++  without it, or with it in another form, is refused, saying why. Q0008's landing was refused by its own representation
++  gate: a PROVED arc with a claim of 588 characters, cited on no surface, while the line was left to main.
++- **Tests** in `tests/test_queue_land.py`: with the real representation sweep, an arc of a 500-character claim lands with
++  its line and the gate green, is red without it, and a folder without `latest.md` is refused; each rule, taken out, fails
++  a test.
++
+ ## S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)
+ 
+ - **`scripts/queue/intake.py`:** a seat withdraws its card by `relays/claims/WITHDRAW_<card id>.json` on the card's own
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 1f5724901..17e790e0e 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21015,3 +21015,11 @@
+ round withdraws it. Main's own card that claimed more than its script shows can be withdrawn this way.
+ 
+ 0 of 19.
++
++## 2026-11-29 — Banking a result now writes its line on the status page (S306p)
++
++**What happened.** The first verified card could not be banked: the tool that banks it checks that every substantial
++result is named on one of the summary pages, and the line naming it on the status page was left for main to write after
++the banking. The banking now takes main's line with it and writes it in its place, so the check passes.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index fe1e47353..cef597ec4 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)”
+ - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)”
+ - “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
+ - “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
+-- “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/queue/README.md b/queue/README.md
+index 93d36d086..283eb9fd4 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -141,10 +141,15 @@
+ and the full suite with `-rfE` against `queue/KNOWN_FAILURES.json`. It never pushes: a landing that holds ends with the
+ command that pushes it.
+ 
+-    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md
+-
+-docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces a reader forms a picture from (BANKING_PROTOCOL Part I C) stay
+-main's.
++    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md,
++                                                       # latest.md
++
++**[CHANGED 2026-11-29 (main's M89):** docs/CAMPAIGN_STATUS.md's LATEST line is main's words, given in the prepared landing
++as `latest.md` (one paragraph opening "**LATEST (", naming the arc as `{ARC}`); the landing writes it at the head of the
++LATEST lines, and again there when it is written on main as it stands. Without it a substantial arc is cited on no
++surface and the landing's own representation gate refuses it, so a folder without it is refused. The text as it stood:
++"docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces ... stay main's."**]** The other surfaces a reader forms a picture
++from (BANKING_PROTOCOL Part I C) stay main's.
+ 
+ ## The plant ledger (the thin path's patch T12)
+ 
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index b134aca6a..adfacca93 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -28,8 +28,9 @@
+      own files, or its numbers taken, refuses it.
+ 
+ The tool never pushes. A landing that holds ends with the clone's path and the command that pushes it; one that is refused
+-leaves its clone to be read, its commit unpushed. docs/CAMPAIGN_STATUS.md's LATEST line (B8) and the surfaces of Part I C
+-stay main's: they are judgements, not a writer's.
++leaves its clone to be read, its commit unpushed. docs/CAMPAIGN_STATUS.md's LATEST line (B8) is main's words, given in the
++prepared landing (latest.md) and written by the tool (main's M89); the surfaces of Part I C stay main's: they are
++judgements, not a writer's.
+ 
+ THE PREPARED LANDING (a folder, written by main or a banking seat; placeholders {ARC}, {ROW} and {CARD} are replaced):
+     LANDING.json   {"card": "Q0001", "slug": "lower_snake_case", "title": "the CHANGELOG heading",
+@@ -38,6 +39,8 @@
+     lock.py        the arc's lock
+     changelog.md   the CHANGELOG entry's body
+     progress.md    the PROGRESS_LOG entry's body
++    latest.md      [ADDED 2026-11-29, main's M89] the LATEST line of docs/CAMPAIGN_STATUS.md, main's words, one paragraph
++                   opening "**LATEST (" and naming the arc as {ARC}; the landing writes it at the head of the LATEST lines
+ 
+     python3 scripts/queue/land.py --landing DIR [--queue-dir QDIR] [--source REPO] [--work DIR] [--at DATE]
+ Exit 0 when the landing holds and is ready to push; 1 when it is refused; 2 when another landing holds the lock."""
+@@ -77,6 +80,7 @@
+     "frontier/B1861_the_closure_programme/verification/build_programme.py --write",
+ )
+ LANDING_KEYS = ("card", "slug", "title", "progress_title", "message")
++STATUS = "docs/CAMPAIGN_STATUS.md"          # main's M89: the landing writes its LATEST line there
+ SLUG = re.compile(r"[a-z0-9]+(_[a-z0-9]+)*")
+ CARD = re.compile(r"Q\d{4,}")
+ ARC_DIR = re.compile(r"B(\d+)_")
+@@ -130,6 +134,15 @@
+     for name in ("lock.py", "changelog.md", "progress.md", "arc/FINDINGS.md", "arc/arc_verdict.json"):
+         if not (d / name).is_file():
+             bad.append("the landing has no %s (BANKING_PROTOCOL Part I A)" % name)
++    # ADDED 2026-11-29 (main's M89): the LATEST line of docs/CAMPAIGN_STATUS.md, main's words, which the landing writes. A
++    # landing without it could not pass its own representation gate: a substantial arc must be cited on a surface
++    if not (d / "latest.md").is_file():
++        bad.append("the landing has no latest.md, the LATEST line main writes for docs/CAMPAIGN_STATUS.md (main's M89: "
++                   "without it a substantial arc is cited on no surface, and the representation gate refuses the landing)")
++    else:
++        text = (d / "latest.md").read_text(encoding="utf-8").strip()
++        if not text.startswith("**LATEST (") or "\n\n" in text or "{ARC}" not in text:
++            bad.append("latest.md is one paragraph opening with \"**LATEST (\" and naming the arc as {ARC}")
+     for f in sorted(p for p in d.rglob("*") if p.is_symlink()):
+         bad.append("%s is a symbolic link" % f.relative_to(d))
+     return meta, bad
+@@ -288,7 +301,17 @@
+                                row, seat_name(clone, rec["branch"]), rec["seat_code"], title, quote, rec["card_path"],
+                                rec["commit"][:9], meta["card"], tag, at))
+     hl.write_text("\n".join(lines), encoding="utf-8")
+-    written += ["CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md"]
++    # main's M89: the LATEST line, at the head of docs/CAMPAIGN_STATUS.md's LATEST lines, as the log pair is written
++    cs = clone / STATUS
++    text = cs.read_text(encoding="utf-8") if cs.is_file() else None
++    if text is None:
++        raise Refused("%s is not on the clone" % STATUS)
++    at_line = text.find("\n**LATEST (")
++    if at_line < 0:
++        raise Refused("%s holds no LATEST line to go before" % STATUS)
++    line = _fill((d / "latest.md").read_text(encoding="utf-8"), subs).strip()
++    cs.write_text(text[:at_line + 1] + line + "\n\n" + text[at_line + 1:], encoding="utf-8")
++    written += ["CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md", STATUS]
+     return written
+ 
+ 
+@@ -336,7 +359,7 @@
+ # harvest ledger and the views are written again there, as a landing writes them (entries at their places, the row after
+ # the last row, the views regenerated), so main's own edits of them are kept, not merged by hand. A move of the
+ # landing's own files, or numbers taken meanwhile, refuses it: land again.
+-REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md")
++REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md", "docs/CAMPAIGN_STATUS.md")   # M89: its LATEST line
+ REBASES = 3
+ 
+ 
+diff --git a/tests/test_queue_land.py b/tests/test_queue_land.py
+index 8c1165db1..1aa02353b 100644
+--- a/tests/test_queue_land.py
++++ b/tests/test_queue_land.py
+@@ -63,6 +63,8 @@
+                                   "## Pins\n\n| seat | branch | pin | pinned at | by arc |\n|---|---|---|---|---|\n"
+                                   "| sa | `origin/seat/a` | `abcdef1` | 2026-11-27 | B3 |\n",
+         "docs/POINT_REGISTER.md": "| P-1 | 2026-11-01 | a debt |\n",
++        "docs/CAMPAIGN_STATUS.md": "# CAMPAIGN STATUS\n\n> the currency line\n\n**LATEST (2026-11-01, an old arc).** Old. "
++                                   "0 of 19.\n",
+         "queue/KNOWN_FAILURES.json": json.dumps({"note": "n", "gates": [], "tests": [
+             {"id": "tests/test_known.py::test_known", "row": "P-1", "why": "a standing debt"}]}),
+         "queue/BANKING_SEATS.json": json.dumps(bt.SEATS),
+@@ -112,6 +114,7 @@
+     (d / "lock.py").write_text(lock)
+     (d / "changelog.md").write_text("- the count, banked as {ARC}.\n")
+     (d / "progress.md").write_text("**What happened.** The count holds.\n")
++    (d / "latest.md").write_text("**LATEST (2026-11-27, {ARC}: THE COUNT HOLDS ({CARD})).** The count holds. 0 of 19.\n")
+     for rel, text in (extra or {}).items():
+         (d / rel).write_text(text)
+     return d
+@@ -244,17 +247,20 @@
+     suite not, and says so"""
+     o = _origin(tmp_path, monkeypatch)
+     log = "+\n## 2026-11-28 — main's own work meanwhile\n\nit moved.\n"
+-    suite = _suite_that_moves_main(o, {"docs/OTHER.md": "main's own page\n", "PROGRESS_LOG.md": log})
++    suite = _suite_that_moves_main(o, {"docs/OTHER.md": "main's own page\n", "PROGRESS_LOG.md": log,
++                                       "docs/CAMPAIGN_STATUS.md": "+\nmain's own note meanwhile.\n"})
+     status, report, clone = _land(tmp_path, o, _landing(tmp_path), suite=suite)
+     assert status == 0, report
+     now = _g(o, "rev-parse", "main").strip()
+     assert _g(clone, "rev-parse", "HEAD~1").strip() == now                     # on main as it stands
+     line = [r for r in report if r.startswith("main moved from ")]
+-    assert len(line) == 1 and "none of the landing's own: PROGRESS_LOG.md, docs/OTHER.md" in line[0]
++    assert len(line) == 1 and "none of the landing's own: PROGRESS_LOG.md, docs/CAMPAIGN_STATUS.md, docs/OTHER.md" in line[0]
+     assert "the gates rerun on it: 0 red" in line[0] and "the suite was not rerun" in line[0]
+     assert "the numbers taken at landing: arc B13, harvest row 8" in report
+     assert (clone / "docs" / "OTHER.md").read_text() == "main's own page\n"     # main's work kept
+     pl = (clone / "PROGRESS_LOG.md").read_text()
++    cs = (clone / "docs" / "CAMPAIGN_STATUS.md").read_text()                   # M89: its LATEST line written again there
++    assert "main's own note meanwhile." in cs and cs.count("**LATEST (2026-11-27, B13: THE COUNT HOLDS (Q0001)).**") == 1
+     assert "main's own work meanwhile" in pl and pl.endswith("## 2026-11-27 — the count holds (B13)\n\n"
+                                                              "**What happened.** The count holds.\n")
+     assert (clone / "frontier" / "B13_the_count" / "FINDINGS.md").read_text().startswith("# B13: the count holds")
+@@ -276,3 +282,55 @@
+     o = _origin(tmp_path, monkeypatch)
+     status, report, clone = _land(tmp_path, o, _landing(tmp_path))
+     assert status == 0 and any(r.startswith("main has not moved since the clone was made") for r in report), report
++
++
++REPRESENTATION_GATES = ("import pathlib, sys\nROOT = pathlib.Path(__file__).resolve().parents[2]\n"
++                        "sys.path.insert(0, str(ROOT / 'scripts' / 'checks'))\nimport representation_sweep as rsw\n"
++                        "GATES = {'representation-sweep': lambda: (not rsw.sweep(), 'a substantial arc cited nowhere')}\n")
++
++
++def test_a_landing_writes_its_latest_line_and_passes_its_own_representation_gate_m89(tmp_path, monkeypatch):
++    """main's M89: Q0008's landing was refused by its own representation gate, a PROVED arc with a claim of 588 characters
++    cited on no surface, while the LATEST line was left to main. The prepared landing now carries latest.md, written at
++    the head of docs/CAMPAIGN_STATUS.md's LATEST lines; with it an arc of a 500-character claim passes the real gate,
++    without it the landing is refused, saying why"""
++    o = _origin(tmp_path, monkeypatch)
++    (o / "scripts" / "checks").mkdir(parents=True, exist_ok=True)
++    (o / "scripts" / "checks" / "representation_sweep.py").write_text(
++        (ROOT / "scripts" / "checks" / "representation_sweep.py").read_text(encoding="utf-8"), encoding="utf-8")
++    (o / "scripts" / "gates" / "gates.py").write_text(REPRESENTATION_GATES, encoding="utf-8")
++    _g(o, "add", "-A")
++    _g(o, "commit", "-q", "-m", "the real representation sweep")
++    claim = "THE COUNT HOLDS: " + "a long claim of the arc, " * 20
++    assert len(claim) >= 500
++    d = _landing(tmp_path, verdict_id="{ARC}")
++    (d / "arc" / "arc_verdict.json").write_text(json.dumps({"id": "{ARC}", "verdict": "PROVED", "claim_one_line": claim}))
++    status, report, clone = _land(tmp_path, o, d)
++    assert status == 0, report
++    assert "the gates: 0 red (none)" in " ".join(report)
++    cs = (clone / "docs" / "CAMPAIGN_STATUS.md").read_text()
++    assert cs.startswith("# CAMPAIGN STATUS\n\n> the currency line\n\n**LATEST (2026-11-27, B13: THE COUNT HOLDS (Q0001)).** "
++                         "The count holds. 0 of 19.\n\n**LATEST (2026-11-01, an old arc).**")
++    # without the line, the same arc is cited nowhere and the real gate is red: the cause of Q0008's refusal
++    cs_without = cs.replace("**LATEST (2026-11-27, B13: THE COUNT HOLDS (Q0001)).** The count holds. 0 of 19.\n\n", "")
++    (clone / "docs" / "CAMPAIGN_STATUS.md").write_text(cs_without)
++    rsw = _load_sweep(clone)
++    assert [m[0] for m in rsw.sweep()] == ["B13"]
++    # a landing folder without latest.md is refused, saying why
++    d2 = _landing(tmp_path, "no_latest")
++    (d2 / "latest.md").unlink()
++    status, report, _ = _land(tmp_path, o, d2, "w_no_latest")
++    assert status == 1 and any("the landing has no latest.md" in r for r in report), report
++    for bad in ("no LATEST opening, {ARC}", "**LATEST (x).** names no arc", "**LATEST ({ARC}).** one\n\ntwo"):
++        d3 = _landing(tmp_path, "bad_%d" % abs(hash(bad)))
++        (d3 / "latest.md").write_text(bad)
++        status, report, _ = _land(tmp_path, o, d3, "w_bad_%d" % abs(hash(bad)))
++        assert status == 1 and any("latest.md is one paragraph" in r for r in report), (bad, report)
++
++
++def _load_sweep(clone):
++    s = importlib.util.spec_from_file_location("sweep_on_the_clone", clone / "scripts" / "checks" / "representation_sweep.py")
++    m = importlib.util.module_from_spec(s)
++    s.loader.exec_module(m)
++    return m
++
+-- 
+2.43.0
+

@@ -1,0 +1,160 @@
+From d14fcaecd529890719d1ec72c326bf0653d43866 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 05:14:56 +0000
+Subject: [PATCH 4/4] S306p a card whose premise ended other than VERIFIED is
+ returned (the framework's thin path; P-885; main's M90): D6 kept a card FILED
+ for ever when a premise card ended NOT_BANKED, RETURNED, REFUSED, WITHDRAWN
+ or RETURNED_AT_INTAKE; such a card now moves to RETURNED_AT_INTAKE, saying
+ which premise ended how and to refile without it or with its result as a
+ stated import, with a round's line; a premise not yet final keeps it waiting;
+ tests, each rule taken out failing one
+
+---
+ CHANGELOG.md                   | 10 +++++++++
+ PROGRESS_LOG.md                |  8 +++++++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ scripts/queue/intake.py        | 15 ++++++++++++-
+ tests/test_queue_intake.py     | 41 ++++++++++++++++++++++++++++++++++
+ 5 files changed, 74 insertions(+), 2 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 429b9264e..e58cf694d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,15 @@
+ # Changelog
+ 
++## S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)
++
++- **`scripts/queue/intake.py`:** door rule D6 kept a card FILED while a premise card was not VERIFIED, so a card whose
++  premise ended NOT_BANKED, RETURNED, REFUSED, WITHDRAWN or RETURNED_AT_INTAKE waited for ever (agy's Q0027 and Q0028 on
++  Q0003). Such a card now moves to RETURNED_AT_INTAKE, its note "its premise Q<n> ended <state>; refile without it, or with
++  its result as a stated import", with a round's line for it; its producer's listener is told, as of any return. A premise
++  not yet final keeps it waiting, as before. A card is never banked on a premise the door did not bank.
++- **Tests** in `tests/test_queue_intake.py`: the premise at each final state, at banking and VERIFIED; each rule, taken
++  out, fails a test.
++
+ ## S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)
+ 
+ - **`scripts/queue/land.py`:** the prepared landing takes one more file, `latest.md`, the LATEST line main writes (one
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 17e790e0e..d68835188 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21023,3 +21023,11 @@
+ the banking. The banking now takes main's line with it and writes it in its place, so the check passes.
+ 
+ 0 of 19.
++
++## 2026-11-29 — A card built on a result that will never be banked is sent back (S306p)
++
++**What happened.** A card that builds on another card waits until that one is verified. When the other card ended without
++being verified, the waiting card waited for ever, and nothing said so. It is now sent back to its seat with the reason,
++to be filed again without that premise or with it stated as an import.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index cef597ec4..3f6b61f33 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)”
+ - “S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)”
+ - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+@@ -60,7 +61,6 @@
+ - “S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)”
+ - “S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)”
+ - “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
+-- “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 12f2959c0..f5fe8a2d1 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -11,7 +11,8 @@
+   3. custody (T4): a card whose branch was rewritten past its commit, or whose script is not the one it hashes, is
+      RETURNED_AT_INTAKE;
+   4. the record check (T6), attached under queue/checks/: a premise arc RETRACTED or superseded returns the card; a
+-     premise card not VERIFIED, or a premise arc whose own card is not (D6), keeps it FILED, waiting; the firewall's words
++     premise card not VERIFIED, or a premise arc whose own card is not (D6), keeps it FILED, waiting [CHANGED 2026-11-29,
++     main's M90: while that premise is not final; one that ended other than VERIFIED returns it at intake]; the firewall's words
+      (A3) are a flag to the author, listed in the round's report;
+   5. the rerun (T5, rebuilt by T7b): REPRODUCED, with `deciding` set from the record check; RETURNED_AT_INTAKE with its
+      reasons; or HEAVY, when the card stays FILED, marked heavy, for the author's machine. A heavy card's rerun is the
+@@ -460,6 +461,18 @@
+             _move(rec, "RETURNED_AT_INTAKE", "the record: " + "; ".join(check["retracted"]["premises"]), at)
+             report.append("%s RETURNED_AT_INTAKE (a premise retracted or superseded)" % cid)
+             continue
++        # ADDED 2026-11-29 (main's M90, the stricter ruling): a premise card that ended in a final state other than
++        # VERIFIED will never be banked, so a card waiting on it waited for ever (agy's Q0027 and Q0028 on Q0003, which
++        # ended NOT_BANKED). Such a card is returned at intake, saying which premise ended how; a premise not yet final
++        # keeps it waiting, as before. A card is never banked on a premise the door did not bank.
++        ended = [(q, cards[q]["status"]) for q in check["waits_on"]
++                 if q in cards and cards[q]["status"] != "VERIFIED" and not QS.MOVES.get(cards[q]["status"])]
++        if ended:
++            _move(rec, "RETURNED_AT_INTAKE", "the premises (D6): " + "; ".join(
++                "its premise %s ended %s" % (q, s) for q, s in ended) + "; refile without it, or with its result as a stated "
++                "import", at)
++            report.append("%s RETURNED_AT_INTAKE (D6: %s)" % (cid, ", ".join("its premise %s ended %s" % e for e in ended)))
++            continue
+         if check["waits_on"]:
+             report.append("%s waits on %s (D6)" % (cid, ", ".join(check["waits_on"])))
+             continue
+diff --git a/tests/test_queue_intake.py b/tests/test_queue_intake.py
+index d006b7ca6..cbb6ed4f6 100644
+--- a/tests/test_queue_intake.py
++++ b/tests/test_queue_intake.py
+@@ -376,3 +376,44 @@
+     body = src[src.index("def main(argv):"):]
+     assert "notices = notices_after(old.read_text(encoding=\"utf-8\") if old.is_file() else \"\", report, at)" in body
+     assert "bad = write(qdir, cards, log_text, attached, before, notices=notices)" in body
++
++
++def _premise(status):
++    """a planted queue record Q0099 at the given status, its history the runner's moves"""
++    path = {"NOT_BANKED": ["FILED", "REPRODUCED", "OFFERED", "NOT_BANKED"], "VERIFIED": ["FILED", "REPRODUCED", "OFFERED",
++            "PEERED", "AT_BANKING", "VERIFIED"], "RETURNED": ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING",
++            "RETURNED"], "AT_BANKING": ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING"],
++            "RETURNED_AT_INTAKE": ["FILED", "RETURNED_AT_INTAKE"]}[status]
++    hist = [{"at": "2026-11-25T1%d:00:00Z" % i, "status": s, "by": "runner", "note": "n"} for i, s in enumerate(path)]
++    return {"id": "Q0099", "seat_code": "fam3-v1-high-01", "branch": "seat/x", "commit": "b" * 40,
++            "card_path": "relays/claims/CLAIM_premise.md", "title": "a premise", "status": status,
++            "deciding": status not in ("NOT_BANKED", "RETURNED_AT_INTAKE"),
++            "heavy": False, "refiles": [], "history": hist}
++
++
++def test_a_card_whose_premise_ended_not_verified_is_returned_and_one_still_open_waits_m90(tmp_path):
++    """main's M90: a premise card that ends in a final state other than VERIFIED will never be banked, so the card waiting
++    on it is returned at intake, saying which premise ended how; a premise not final keeps it waiting; one VERIFIED frees
++    it"""
++    for status, returned in (("NOT_BANKED", True), ("RETURNED", True), ("RETURNED_AT_INTAKE", True), ("AT_BANKING", False),
++                             ("VERIFIED", False)):
++        repo, q = tmp_path / status / "repo", tmp_path / status / "q"
++        repo.mkdir(parents=True)
++        _repo(repo)
++        (q / "cards").mkdir(parents=True)
++        (q / "cards" / "Q0099.json").write_text(json.dumps(_premise(status)), encoding="utf-8")
++        cards, _, _, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
++                                            allow_static=True)
++        rec = _by_path(cards)["CLAIM_waits.md"]
++        cid = rec["id"]
++        assert st == 0, report
++        if returned:
++            assert rec["status"] == "RETURNED_AT_INTAKE", (status, report)
++            assert rec["history"][-1]["note"] == ("the premises (D6): its premise Q0099 ended %s; refile without it, or with "
++                                                  "its result as a stated import" % status)
++            assert "%s RETURNED_AT_INTAKE (D6: its premise Q0099 ended %s)" % (cid, status) in report
++        elif status == "AT_BANKING":
++            assert rec["status"] == "FILED" and "%s waits on Q0099 (D6)" % cid in report
++        else:                                      # freed: it neither waits nor is returned (it may be left for later)
++            assert rec["status"] != "RETURNED_AT_INTAKE" and not any("%s waits on" % cid in r for r in report), report
++        assert IN.QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) == []
+-- 
+2.43.0
+

@@ -1,0 +1,397 @@
+From 5fefc6836113d10943dbd9d489886a5a0f718d51 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 04:42:12 +0000
+Subject: [PATCH 1/4] S306p Review 90's six faults in the queue's code mended
+ (the framework's thin path; P-885; main's M88; R90-1): a card settled twice
+ moves by neither entry; the relay-debt gate's queue receipt reads only
+ records on the relay's own branch; the landing's own folder is the arc's; a
+ reproduced note on a card whose decisive lines or script cannot be read is
+ refused; a name after ./ or / is read by the reach check; a note's script
+ fields are one line each, its path relative; each planted first as a failing
+ case
+
+---
+ CHANGELOG.md                    |  13 ++++
+ PROGRESS_LOG.md                 |   8 +++
+ README.md                       |   2 +-
+ docs/views/CONTEXT_RECOVERY.md  |   2 +-
+ docs/views/THE_SPINE.md         |   3 +-
+ scripts/checks/relay_debt.py    |  25 ++++++-
+ scripts/queue/intake.py         |  10 ++-
+ scripts/queue/land.py           |   7 +-
+ scripts/queue/peer_note.py      |  18 +++++-
+ tests/test_queue_receipt.py     |   1 +
+ tests/test_queue_review90.py    | 111 ++++++++++++++++++++++++++++++++
+ tests/test_queue_settlements.py |   4 +-
+ 12 files changed, 192 insertions(+), 12 deletions(-)
+ create mode 100644 tests/test_queue_review90.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index f3c5d7008..577d1bd44 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,18 @@
+ # Changelog
+ 
++## S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
++
++- Each was planted first as a failing case in `tests/test_queue_review90.py`, then mended:
++  1. **a card settled twice** moved by its first entry; it now moves by neither, as `queue/README.md` says;
++  2. **the relay-debt gate's queue receipt** read a record on any branch; a relay is now answered only by records on
++     its own branch (a seat branch whose `relays/` holds it), and a relay that no branch holds needs its row;
++  3. **the landing tool** took its own folder from its first file in sorted order; it is now the arc's folder;
++  4. **a "reproduced" note** passed when the card's decisive lines, or its script, could not be read; it is refused,
++     closed;
++  5. **a peer script naming the producer's file after `./` or `/`** escaped the reach check; it is read as naming it;
++  6. **a note's script fields** were pasted unchecked into the card text the rerun reads; each is one line now, and the
++     path a relative one inside the repository.
++
+ ## S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)
+ 
+ - **`docs/POINT_REGISTER.md`, P-882's note:** main's card Q0072 calls RL the square of B1607's mirror rule; that rule
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 48ef8c04a..dc727d5d5 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -20999,3 +20999,11 @@
+ numbers stand: they show one relation that holds in every naming, not a bit that a direction fixes. The one direction
+ intrinsic here is the single tick's. Said in the open; a mended card is owed when a card can be withdrawn.
+ 
++## 2026-11-29 — Six faults that the ninetieth review found in the intake mended (S306p)
++
++**What happened.** The ninetieth review read the intake's code and found six places where a check could pass when it
++should not: a settlement written twice still counted, a receipt from the wrong seat was accepted, a peer's check could
++pass against a card whose numbers could not be read, and three more of the kind. Each was first shown failing, then
++mended.
++
++0 of 19.
+diff --git a/README.md b/README.md
+index 2c7cdb554..fc7095f66 100644
+--- a/README.md
++++ b/README.md
+@@ -24,7 +24,7 @@
+ | arcs with a verdict | 1717: 1210 PROVED, 388 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | points in the register | 885: 311 open (queued work, leads, and questions not yet decided), 574 closed |
+ | the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
+-| the last landing | 2026-11-29; its entry heads `CHANGELOG.md` (the working record) |
++| the last landing | its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+ 
+ ## Start here
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 323360531..9e8e07002 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)”
+ - “S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)”
+ - “S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
+ - “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
+ - “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
+-- “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index e876aef9e..b767be481 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1577 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1578 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1967,4 +1967,5 @@
+ 
+ ## 2026-11-29
+ 
++- — `test_queue_review90.py` 
+ - — `test_queue_settlements.py` 
+diff --git a/scripts/checks/relay_debt.py b/scripts/checks/relay_debt.py
+index 048954f8b..ac9635794 100644
+--- a/scripts/checks/relay_debt.py
++++ b/scripts/checks/relay_debt.py
+@@ -199,13 +199,36 @@
+     places = queue_places() if unrowed else set()
+     counts["QUEUE"] = 0
+     for name in unrowed:
+-        if places and answered_by_queue(_read_tracked(name), places):
++        # CHANGED 2026-11-29 (Review 90, M88): the relay's cards are held on the relay's own branch (a seat branch whose
++        # relays/ holds the relay); a record on any other branch answers nothing. The line as it stood:
++        #     if places and answered_by_queue(_read_tracked(name), places):
++        if places and any(answered_by_queue(_read_tracked(name), places, b) for b in sorted(relay_branches(name))):
+             counts["QUEUE"] += 1
+             continue
+         fails.append(f"{name}: INVISIBLE WORK — relay present with no ledger row")
+     return fails, stale, counts
+ 
+ 
++def relay_branches(name: str, root: pathlib.Path = ROOT) -> set:
++    """the seat branches (queue/SEAT_CODES.json's, as origin/ refs) whose relays/ folder holds a file of this name: where
++    the relay was written, so where the cards it delivers are filed"""
++    import json
++    import subprocess
++    try:
++        codes = json.loads((root / "queue" / "SEAT_CODES.json").read_text(encoding="utf-8")).get("codes", {})
++    except (OSError, ValueError):
++        return set()
++    out = set()
++    for b in codes:
++        if b.startswith("<v>/"):
++            continue
++        r = subprocess.run(["git", "-C", str(root), "ls-tree", "-r", "--name-only", "origin/%s" % b, "--", "relays/"],
++                           capture_output=True, text=True, timeout=60)
++        if r.returncode == 0 and any(p.rsplit("/", 1)[-1] == name for p in r.stdout.split()):
++            out.add(b)
++    return out
++
++
+ def _read_tracked(name: str) -> str:
+     """the text of the tracked relay file of that name (the first one git lists)"""
+     import subprocess
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 394f426aa..21b8ecb26 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -153,7 +153,7 @@
+         return {}, []
+     except ValueError:
+         return {}, ["%s is not JSON" % SETTLEMENTS_REL]
+-    out, bad = {}, []
++    out, bad, twice = {}, [], set()
+     for i, s in enumerate(d.get("settlements", []) if isinstance(d, dict) else [], 1):
+         if not isinstance(s, dict) or tuple(sorted(s)) != SETTLE_KEYS:
+             bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
+@@ -165,8 +165,12 @@
+             problems.append("its settler %r is not main, the author or the auditor" % (s["by"],))
+         if not isinstance(s["why"], str) or len(s["why"].strip()) < 12:
+             problems.append("it says no reason")
+-        if s["card"] in out:
+-            problems.append("the card is settled twice")
++        if s["card"] in out or s["card"] in twice:
++            # CHANGED 2026-11-29 (Review 90, M88): a card settled twice moves by neither entry, as queue/README.md says;
++            # it moved by its first. The line as it stood: problems.append("the card is settled twice")
++            out.pop(s["card"], None)
++            twice.add(s["card"])
++            problems.append("%s is settled twice, so neither entry moves it" % s["card"])
+         if problems:
+             bad.append("settlement %d: %s" % (i, "; ".join(problems)))
+             continue
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index e64402618..b134aca6a 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -353,8 +353,11 @@
+             raise Refused("main moved %d times while this landing was checked, last to %s: land again" % (rebases + 1, now[:9]))
+         moved = sorted(p for p in _git(clone, "diff", "--name-only", base, now).split() if p)
+         own = [p for p in written if p not in REWRITTEN]
+-        folder = own[0].rsplit("/", 1)[0] + "/" if own else None
+-        clash = [p for p in moved if p in own or (folder and p.startswith(folder))]
++        # CHANGED 2026-11-29 (Review 90, M88): the landing's own folder is the arc's, frontier/B<n>_<slug>/; it was taken
++        # from the first file written, in sorted order, which may lie in a subfolder of it. The line as it stood:
++        #     folder = own[0].rsplit("/", 1)[0] + "/" if own else None
++        folder = "frontier/B%d_%s/" % (arc, meta["slug"])
++        clash = [p for p in moved if p in own or p.startswith(folder)]
+         if clash:
+             raise Refused("main moved, from %s to %s, file(s) of this landing's own: %s; land again" % (
+                 base[:9], now[:9], ", ".join(clash[:5])))
+diff --git a/scripts/queue/peer_note.py b/scripts/queue/peer_note.py
+index 2439e9143..fad310d0b 100644
+--- a/scripts/queue/peer_note.py
++++ b/scripts/queue/peer_note.py
+@@ -89,6 +89,12 @@
+     if not isinstance(s, dict) or sorted(s) != ["control", "path", "run_as", "sha256"] \
+             or not isinstance(s.get("sha256"), str) or not HEX16.fullmatch(s["sha256"]):
+         bad.append("script is not {path, sha256 (16 hex), run_as, control}")
++    # ADDED 2026-11-29 (Review 90, M88): the script's fields are written into the card text the rerun reads, so each is one
++    # line (a newline added a field), and its path a relative one inside the repository
++    elif any(not isinstance(s[k], str) or not s[k].strip() or re.search(r"[\r\n]", s[k]) for k in ("path", "run_as", "control")):
++        bad.append("script's path, run_as and control are each one line of text")
++    elif s["path"].startswith("/") or ".." in pathlib.PurePosixPath(s["path"]).parts:
++        bad.append("script's path is not a relative path inside the repository")
+     d = note["decisive"]
+     if not isinstance(d, dict) or sorted(d) != ["lines", "sha256"] or not isinstance(d.get("lines"), int) \
+             or d["lines"] < 1 or not isinstance(d.get("sha256"), str) or not HEX16.fullmatch(d["sha256"]):
+@@ -151,7 +157,9 @@
+                 text = f.read_text(encoding="utf-8")
+             except (OSError, UnicodeDecodeError):
+                 continue
+-            hit = sorted(n for n in names if n and re.search(r"(?<![\w./-])%s(?![\w-])" % re.escape(n), text))
++            # CHANGED 2026-11-29 (Review 90, M88): a name after "./" or "/" escaped this (a path that ends in the name is
++            # read as naming it). The pattern as it stood: r"(?<![\w./-])%s(?![\w-])"
++            hit = sorted(n for n in names if n and re.search(r"(?<![\w.-])%s(?![\w-])" % re.escape(n), text))
+             if hit:
+                 bad.append("%s names the producer's %s" % (f.relative_to(b), ", ".join(hit)))
+         mine = pathlib.PurePosixPath(script).parent.as_posix()
+@@ -207,7 +215,13 @@
+         return out
+     m = CF.SCRIPT.match(CF.read(card_text)[1].get("decisive script", ""))
+     d = CF.DECISIVE.fullmatch(CF.read(card_text)[1].get("decisive lines", ""))
+-    if note["finding"] == "reproduced" and d and (note["decisive"]["lines"], note["decisive"]["sha256"]) != \
++    # ADDED 2026-11-29 (Review 90, M88): a card whose decisive lines or script cannot be read gives nothing to hold a note
++    # against; "reproduced" passed unchecked, and the grade came out re-derived against an empty set. Refused, closed.
++    if d is None or m is None:
++        out["reasons"].append("the card's decisive %s cannot be read, so the note cannot be held to it" % (
++            "lines" if d is None else "script"))
++        return out
++    if note["finding"] == "reproduced" and (note["decisive"]["lines"], note["decisive"]["sha256"]) != \
+             (int(d.group(1)), d.group(2)):
+         out["reasons"].append("the note says reproduced, and its decisive lines are not the card's")
+         return out
+diff --git a/tests/test_queue_receipt.py b/tests/test_queue_receipt.py
+index 807df7a73..730177523 100644
+--- a/tests/test_queue_receipt.py
++++ b/tests/test_queue_receipt.py
+@@ -31,6 +31,7 @@
+     name = "SEAT_TO_MAIN_2026-11-28_two_cards.md"
+     monkeypatch.setattr(RD, "tracked_relays", lambda: {name})
+     monkeypatch.setattr(RD, "_read_tracked", lambda n: RELAY)
++    monkeypatch.setattr(RD, "relay_branches", lambda n: {"s/x"})        # Review 90, M88: the relay's own branch
+     monkeypatch.setattr(RD, "queue_places", lambda: {("s/x", A)})
+     fails, _, counts = RD.check()
+     assert any(name in f and "INVISIBLE WORK" in f for f in fails) and counts["QUEUE"] == 0
+diff --git a/tests/test_queue_review90.py b/tests/test_queue_review90.py
+new file mode 100644
+index 000000000..7b73b3c2d
+--- /dev/null
++++ b/tests/test_queue_review90.py
+@@ -0,0 +1,111 @@
++"""2026-11-29 (the framework's thin path; register row P-885; main's M88; Review 90, B2020, "Sent to the builder"): the
++faults Review 90's readers found in the queue's code that main checked on the live tree, each planted here as a failing
++case first and then mended.
++
++  1. a card settled twice moved by its first entry, where queue/README.md says it moves nothing;
++  2. the relay-debt gate's queue receipt read a record on any branch (it was called without the relay's branch);
++  3. the landing tool took the landing's own folder from its first file in sorted order, not from the arc's folder;
++  4. a "reproduced" note failed open when the card's decisive lines (or its script) could not be read;
++  5. a peer script naming the producer's file after "./" or "/" escaped the reach check;
++  6. a note's script fields were pasted unchecked into the card text the rerun reads (a newline added a field)."""
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++PT = _load("peer_tests_for_review90", "tests/test_queue_peer_note.py")
++ST = _load("settlement_tests_for_review90", "tests/test_queue_settlements.py")
++IN, PN = PT.IN, PT.PN
++
++
++def test_1_a_card_settled_twice_moves_nothing_r90(tmp_path):
++    main, q, f, _ = ST._setup(tmp_path, {"Q0001": ST._card("Q0001")}, [ST._s(), ST._s(outcome="REFUSED")])
++    got, problems = IN.read_settlements(f)
++    assert "Q0001" not in got and any("Q0001 is settled twice" in p for p in problems), (got, problems)
++    cards, _, _, report, _ = ST._round(main, q, f)
++    assert cards["Q0001"]["status"] == "SPLIT", report
++
++
++def test_2_a_relay_is_answered_only_by_records_on_its_own_branch_r90(monkeypatch):
++    RD = _load("relay_debt_for_review90", "scripts/checks/relay_debt.py")
++    name, card = "SEAT_TO_MAIN_2026-11-29_a_card.md", "relays/claims/CLAIM_2026-11-29_a.md"
++    monkeypatch.setattr(RD, "tracked_relays", lambda: {name})
++    monkeypatch.setattr(RD, "_read_tracked", lambda n: "the card `%s`" % card)
++    monkeypatch.setattr(RD, "relay_branches", lambda n: {"seat/x"})
++    monkeypatch.setattr(RD, "queue_places", lambda: {("seat/y", card)})          # the same path, another seat's branch
++    assert any(name in f and "INVISIBLE WORK" in f for f in RD.check()[0])
++    monkeypatch.setattr(RD, "queue_places", lambda: {("seat/x", card)})
++    assert not any(name in f for f in RD.check()[0])
++    monkeypatch.setattr(RD, "relay_branches", lambda n: set())                   # no branch holds the relay: a row
++    assert any(name in f for f in RD.check()[0])
++
++
++def test_3_the_landing_s_own_folder_is_the_arc_s_folder_r90(tmp_path, monkeypatch):
++    LT = _load("land_tests_for_review90", "tests/test_queue_land.py")
++    o = LT._origin(tmp_path, monkeypatch)
++    d = LT._landing(tmp_path)
++    (d / "arc" / "0data").mkdir()
++    (d / "arc" / "0data" / "data.txt").write_text("first in sorted order\n")
++    suite = LT._suite_that_moves_main(o, {"frontier/B13_the_count/NOTE.md": "main's\n"})
++    status, report, _ = LT._land(tmp_path, o, d, suite=suite)
++    assert status == 1 and any("file(s) of this landing's own: frontier/B13_the_count/NOTE.md" in r for r in report), report
++
++
++def _offered_note(tmp_path, card_edit=None, note_edit=None, script_text=PT.PEER_SCRIPT):
++    tmp_path.mkdir(parents=True, exist_ok=True)
++    repo, q, cid, g = PT._setup(tmp_path)
++    rec = IN.read_queue_dir(q)[0][cid]
++    note = PT._note(cid, rec["commit"], script_text=script_text)
++    if note_edit:
++        note_edit(note)
++    PT._file_note(repo, g, note, script_text=script_text)
++    commit = g("rev-parse", "origin/seat/p").strip()
++    blob = g("rev-parse", "%s:%s" % (commit, PN.note_path(cid))).strip()
++    entries = [{"at": "2026-11-26T13:30:00Z", "blob": blob, "branch": "seat/p", "commit": commit,
++                "path": PN.note_path(cid), "what": "peer"}]
++    text = IN._card_text(repo, rec)
++    if card_edit:
++        text = card_edit(text)
++    return PN.check(repo, note, commit, "seat/p", rec, text, entries, limit=60, allow_static=True)
++
++
++def test_4_a_reproduced_note_on_a_card_whose_lines_or_script_cannot_be_read_is_refused_r90(tmp_path):
++    assert _offered_note(tmp_path / "ok")["ok"]
++    import re
++    for i, edit in enumerate((lambda t: re.sub(r"(?m)^- decisive lines:.*$", "- decisive lines: twelve of them", t),
++                              lambda t: re.sub(r"(?m)^- decisive script:.*$", "- decisive script: the one I ran", t))):
++        out = _offered_note(tmp_path / str(i), card_edit=edit)
++        assert not out["ok"] and any("cannot be read" in r for r in out["reasons"]), out
++
++
++def test_5_a_peer_script_naming_the_producer_s_file_after_dot_slash_or_slash_is_reran_r90(tmp_path):
++    """the reach check reads the text plainly: a script that names the producer's file, here in a path it builds and does
++    not run, is graded reran however the path begins"""
++    for i, path in enumerate(("./s_good.py", "/abs/repo/s_good.py")):
++        script = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\n"
++                  "SOURCE = %r\nprint('DECISIVE: good =', sum(1 for _ in range(12)))\n" % path)
++        out = _offered_note(tmp_path / str(i), script_text=script)
++        assert out["grade"] == "reran" and any("names the producer's" in r for r in out["reach"]), (path, out)
++
++
++def test_6_a_note_s_script_fields_are_one_line_each_r90():
++    good = PT._note("Q0001", "a" * 40)
++    assert PN.form_problems(good) == []
++    for field, value in (("path", "peer/p.py\n- decisive lines: 1 lines marked \"DECISIVE:\", SHA-256 %s" % ("0" * 16)),
++                         ("run_as", "python3 peer/p.py\n- failing control: true"), ("control", "true\r\n- x: y"),
++                         ("path", "../outside.py"), ("path", "/etc/passwd")):
++        bad = json.loads(json.dumps(good))
++        bad["script"][field] = value
++        assert any("script" in p for p in PN.form_problems(bad)), (field, value)
+diff --git a/tests/test_queue_settlements.py b/tests/test_queue_settlements.py
+index ba6a5c9a7..6b3062169 100644
+--- a/tests/test_queue_settlements.py
++++ b/tests/test_queue_settlements.py
+@@ -102,7 +102,9 @@
+     # twice in the file: refused
+     main, q, f, _ = _setup(tmp_path / "twice", {"Q0001": _card("Q0001")}, [_s(), _s(outcome="REFUSED")])
+     got, problems = IN.read_settlements(f)
+-    assert any("settled twice" in p for p in problems) and got["Q0001"]["outcome"] == "RETURNED"
++    # CHANGED 2026-11-29 (Review 90, M88): settled twice, the card moves by neither entry, as queue/README.md says. The
++    # line as it stood: assert any("settled twice" in p for p in problems) and got["Q0001"]["outcome"] == "RETURNED"
++    assert any("settled twice" in p for p in problems) and "Q0001" not in got
+ 
+ 
+ def test_main_s_file_is_on_main_in_its_form():
+-- 
+2.43.0
+

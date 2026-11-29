@@ -1,0 +1,304 @@
+From 462e1f49ffc51b6cfb82a6f7997753a2e7cea1f6 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 04:51:06 +0000
+Subject: [PATCH 2/4] S306p a seat withdraws its own card (the framework's thin
+ path; P-885; main's M88; R90-1): relays/claims/WITHDRAW_<id>.json on the
+ card's own branch (main's own card: on main), read by each round, moves the
+ card to WITHDRAWN from any status not final, the entry's mover the card's own
+ seat, its note naming the file, branch and commit; a file on another branch
+ is not read; one naming another card or path, or giving no reason, moves
+ nothing, the report saying why; tests, each rule taken out failing one
+
+---
+ CHANGELOG.md                   | 10 ++++
+ PROGRESS_LOG.md                |  8 +++
+ docs/seats/README.md           |  3 ++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ docs/views/THE_SPINE.md        |  3 +-
+ queue/README.md                |  9 ++++
+ scripts/queue/intake.py        | 48 +++++++++++++++++
+ tests/test_queue_withdraw.py   | 98 ++++++++++++++++++++++++++++++++++
+ 8 files changed, 179 insertions(+), 2 deletions(-)
+ create mode 100644 tests/test_queue_withdraw.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 577d1bd44..78a9569cd 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,15 @@
+ # Changelog
+ 
++## S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)
++
++- **`scripts/queue/intake.py`:** a seat withdraws its card by `relays/claims/WITHDRAW_<card id>.json` on the card's own
++  branch (main's own card: on main), holding exactly its card, path and why. Each round reads it at the branch's head and
++  moves the card to WITHDRAWN from any status that is not final, the entry's mover being the card's own seat, its note
++  naming the file, the branch and the commit. A file on another branch is not read; one that names another card or path,
++  or gives no reason, moves nothing, the report saying why. Main's Q0052 (R90-2) can now be withdrawn this way.
++- **Tests** in `tests/test_queue_withdraw.py`; each rule, taken out, fails a test. The queue's README and the seats'
++  README say how.
++
+ ## S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
+ 
+ - Each was planted first as a failing case in `tests/test_queue_review90.py`, then mended:
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index dc727d5d5..1f5724901 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21007,3 +21007,11 @@
+ mended.
+ 
+ 0 of 19.
++
++## 2026-11-29 — A seat can take back a card it filed (S306p)
++
++**What happened.** The rules always allowed a seat to withdraw its own card, but nothing let it do so: only the intake
++writes the intake's record. A seat now writes a short file on its own line naming the card and the reason, and the next
++round withdraws it. Main's own card that claimed more than its script shows can be withdrawn this way.
++
++0 of 19.
+diff --git a/docs/seats/README.md b/docs/seats/README.md
+index edbd9429b..ced738999 100644
+--- a/docs/seats/README.md
++++ b/docs/seats/README.md
+@@ -67,6 +67,9 @@
+   bank reaches AT_BANKING (your expectation and seal are asked), and again when both banking seats' seals are sighted
+   (your verdict may now be pushed); or one of your own cards moves, or is returned with its reasons. It prints the
+   card ids and what is asked, once each. Main no longer posts these on your page.**]**
++- **[ADDED 2026-11-29 (main's M88):** **To withdraw a card of yours,** commit `relays/claims/WITHDRAW_<card id>.json`
++  on the branch you filed it from: `{"card": "<id>", "path": "<the card's path>", "why": "<the reason>"}`. The next
++  round moves it to WITHDRAWN. Only your own branch is read for your cards.**]**
+ - **[ADDED 2026-11-28 (main's M87 D):** **It also shows the round's notices that concern you** (`queue/NOTICES.jsonl` on
+   the queue's branch): those of your own cards, of the cards offered to you or banked by you, and of the card files on
+   your branches (a card not filed, a peer note refused, a verdict refused). A banking seat is told how each card it banks
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 9e8e07002..fe1e47353 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
+ - “S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)”
+ - “S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)”
+ - “S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)”
+ - “S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)”
+-- “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index b767be481..6dfa46b89 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1578 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1579 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1969,3 +1969,4 @@
+ 
+ - — `test_queue_review90.py` 
+ - — `test_queue_settlements.py` 
++- — `test_queue_withdraw.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 3260cf977..93d36d086 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -55,6 +55,15 @@
+ from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
+ needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+ 
++## A seat withdraws its own card (main's M88, R90-1)
++
++WITHDRAWN is the card's own seat's move alone, and the queue's branch is the runner's, so a seat withdraws its card by a
++file on the card's own branch, the one it was filed from: `relays/claims/WITHDRAW_<card id>.json`, holding exactly
++`{"card": <id>, "path": <the card's path>, "why": <the reason>}`. A card of main's own is withdrawn by that file on
++main. Each round reads it at the branch's head and moves the card to WITHDRAWN from any status that is not final, the
++entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
++branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
++
+ ## The round's notices (main's M87 D)
+ 
+ Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 21b8ecb26..12f2959c0 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -196,6 +196,39 @@
+     return r.stdout.strip() or "(no commit)"
+ 
+ 
++# ADDED 2026-11-29 (main's M88, R90-1): a seat withdraws its own card. The schema's WITHDRAWN is the card's own seat's move
++# alone, and the queue's branch is the runner's, so the seat writes its word on its own branch, the one the card was filed
++# from: relays/claims/WITHDRAW_<card id>.json, {"card", "path", "why"}. A card of main's own is withdrawn by the file on
++# main, which only main pushes to. The round reads the file at the branch's head and makes the move, its entry naming
++# the card's own seat as the one who moved it, the file and its commit; a file on any other branch is not read.
++WITHDRAW_KEYS = ("card", "path", "why")
++
++
++def withdraw_path(cid):
++    return "relays/claims/WITHDRAW_%s.json" % cid
++
++
++def withdrawal(root, rec, cid):
++    """(the seat's withdrawal of its card, read on the card's own branch, or None; its commit; problems)"""
++    rel, ref = withdraw_path(cid), "origin/%s" % rec["branch"]
++    r = subprocess.run(["git", "show", "%s:%s" % (ref, rel)], cwd=root, capture_output=True, text=True)
++    if r.returncode != 0:
++        return None, None, []
++    c = subprocess.run(["git", "log", "-1", "--format=%h", ref, "--", rel], cwd=root, capture_output=True, text=True)
++    try:
++        w = json.loads(r.stdout)
++    except ValueError:
++        return None, c.stdout.strip(), ["%s on %s is not JSON" % (rel, rec["branch"])]
++    bad = []
++    if not isinstance(w, dict) or tuple(sorted(w)) != WITHDRAW_KEYS:
++        return None, c.stdout.strip(), ["%s holds exactly %s" % (rel, ", ".join(WITHDRAW_KEYS))]
++    if w["card"] != cid or w["path"] != rec["card_path"]:
++        bad.append("it names %s %s, but %s is %s" % (w["card"], w["path"], cid, rec["card_path"]))
++    if not isinstance(w["why"], str) or len(w["why"].strip()) < 12:
++        bad.append("it says no reason")
++    return (None if bad else w), c.stdout.strip(), bad
++
++
+ def read_offers(path=OFFERS):
+     """({(the card's branch, its path): {"code", "branch"} of the peer}, problems): main's queue/OFFERS.json. Its form:
+     {"note": ..., "offers": [{"branch": <the card's branch>, "path": <the card's path>,
+@@ -603,6 +636,21 @@
+         else:
+             report.append("%s at banking: %s" % (cid, "; ".join("%s: %s" % (v, "; ".join(g["reasons"]))
+                                                              for v, g in sorted(got.items()) if not g["ok"])))
++    # main's M88: a seat's withdrawal of its own card, read on the card's own branch
++    for cid in queue_order(cards):
++        rec = cards[cid]
++        if "WITHDRAWN" not in QS.MOVES.get(rec["status"], ()):
++            continue
++        w, commit, why = withdrawal(root, rec, cid)
++        if why:
++            report.append("%s: its withdrawal is refused: %s" % (cid, "; ".join(why)))
++            continue
++        if w is None:
++            continue
++        rec["history"].append({"at": at, "status": "WITHDRAWN", "by": rec["seat_code"], "note": (
++            "withdrawn by its own seat in %s on %s at %s: %s" % (withdraw_path(cid), rec["branch"], commit, w["why"]))[:2000]})
++        rec["status"] = "WITHDRAWN"
++        report.append("%s WITHDRAWN by its own seat (%s on %s at %s)" % (cid, withdraw_path(cid), rec["branch"], commit))
+     # main's M87 B: a split is settled by main's file on main, the round making the move
+     settled, bad = read_settlements(settlements_file or SETTLEMENTS)
+     report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]
+diff --git a/tests/test_queue_withdraw.py b/tests/test_queue_withdraw.py
+new file mode 100644
+index 000000000..6ca55638e
+--- /dev/null
++++ b/tests/test_queue_withdraw.py
+@@ -0,0 +1,98 @@
++"""2026-11-29 (the framework's thin path; register row P-885; main's M88, R90-1): a seat withdraws its own card.
++
++WITHDRAWN is the card's own seat's move alone, and the queue's branch is the runner's, so no seat could make it. The
++seat now writes relays/claims/WITHDRAW_<id>.json on the card's own branch (main's own card: on main); the round reads it
++and makes the move, the entry's mover being the card's own seat. What could fail: a seat withdrawing another's card; a
++withdrawal that names another card or gives no reason; a final card moved; the record not holding the schema."""
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("intake_for_the_withdrawals", ROOT / "scripts" / "queue" / "intake.py")
++IN = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(IN)
++
++SEAT, OTHER = "fam2-v5-high-01", "fam3-v1-high-01"
++PATH = "relays/claims/CLAIM_w.md"
++
++
++def _card(cid, status="OFFERED", branch="seat/a", code=SEAT):
++    moves = ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING", "VERIFIED"]
++    moves = moves[:moves.index(status) + 1]
++    hist = [{"at": "2026-11-28T1%d:00:00Z" % i, "status": s, "by": "runner", "note": "n"} for i, s in enumerate(moves)]
++    return {"id": cid, "seat_code": code, "branch": branch, "commit": "a" * 40, "card_path": PATH, "title": "t",
++            "status": status, "deciding": True, "heavy": False, "refiles": [], "history": hist}
++
++
++def _setup(tmp_path, cards, files):
++    """a repository with the seats' branches, each holding the given files ({branch: {path: text}}), and a queue folder"""
++    repo = tmp_path / "repo"
++    repo.mkdir(parents=True)
++    g = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=repo, capture_output=True,
++                                  text=True, check=True).stdout
++    g("init", "-q", "-b", "base")
++    g("commit", "-q", "--allow-empty", "-m", "base")
++    for branch, fs in files.items():
++        g("checkout", "-q", "-B", branch.replace("/", "_"), "base")
++        for rel, text in fs.items():
++            (repo / rel).parent.mkdir(parents=True, exist_ok=True)
++            (repo / rel).write_text(text if isinstance(text, str) else json.dumps(text), encoding="utf-8")
++        g("add", "-A")
++        g("commit", "-q", "-m", "files of %s" % branch)
++        g("update-ref", "refs/remotes/origin/%s" % branch, "HEAD")
++    q = tmp_path / "q"
++    (q / "cards").mkdir(parents=True)
++    for cid, rec in cards.items():
++        (q / "cards" / ("%s.json" % cid)).write_text(json.dumps(rec), encoding="utf-8")
++    return repo, q, g
++
++
++def _round(repo, q):
++    return IN.round_(q, root=repo, record_root=repo, refs=[], codes={"seat/a": SEAT, "seat/p": OTHER},
++                     at="2026-11-29T05:00:00Z", limit=60, allow_static=True, offers_file=repo / "none.json",
++                     settlements_file=repo / "none.json")
++
++
++def _w(cid="Q0001", **kw):
++    return dict({"card": cid, "path": PATH, "why": "its script asserts less than the card claims; refiled"}, **kw)
++
++
++def test_a_seat_withdraws_its_own_card_on_its_own_branch_m88(tmp_path):
++    repo, q, g = _setup(tmp_path, {"Q0001": _card("Q0001")}, {"seat/a": {IN.withdraw_path("Q0001"): _w()}})
++    cards, _, _, report, status = _round(repo, q)
++    rec = cards["Q0001"]
++    assert status == 0 and rec["status"] == "WITHDRAWN", report
++    commit = g("log", "-1", "--format=%h", "origin/seat/a").strip()
++    assert rec["history"][-1]["by"] == SEAT
++    assert rec["history"][-1]["note"] == "withdrawn by its own seat in %s on seat/a at %s: %s" % (
++        IN.withdraw_path("Q0001"), commit, _w()["why"])
++    assert IN.QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) == []
++
++
++def test_another_seat_cannot_withdraw_a_card_and_main_withdraws_its_own_on_main_m88(tmp_path):
++    repo, q, _ = _setup(tmp_path / "other", {"Q0001": _card("Q0001")}, {"seat/p": {IN.withdraw_path("Q0001"): _w()}})
++    cards, _, _, report, _ = _round(repo, q)
++    assert cards["Q0001"]["status"] == "OFFERED"                        # a file on another seat's branch is not read
++    own = {"Q0002": _card("Q0002", branch="main", code=IN.QS.MAIN_CODE)}
++    repo, q, _ = _setup(tmp_path / "main", own, {"main": {IN.withdraw_path("Q0002"): _w("Q0002")}})
++    cards, _, _, report, _ = _round(repo, q)
++    assert cards["Q0002"]["status"] == "WITHDRAWN" and cards["Q0002"]["history"][-1]["by"] == IN.QS.MAIN_CODE, report
++    assert IN.QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) == []
++
++
++def test_a_withdrawal_that_names_another_card_or_gives_no_reason_or_meets_a_final_card_moves_nothing_m88(tmp_path):
++    for i, (w, words) in enumerate(((_w(path="relays/claims/CLAIM_other.md"), "but Q0001 is"), (_w(card="Q0009"), "but Q0001 is"),
++                                    (_w(why="no"), "it says no reason"), (dict(_w(), extra=1), "holds exactly"),
++                                    ("{not json", "is not JSON"))):
++        repo, q, _ = _setup(tmp_path / str(i), {"Q0001": _card("Q0001")}, {"seat/a": {IN.withdraw_path("Q0001"): w}})
++        cards, _, _, report, _ = _round(repo, q)
++        assert cards["Q0001"]["status"] == "OFFERED" and any("its withdrawal is refused" in r and words in r
++                                                             for r in report), (words, report)
++    repo, q, _ = _setup(tmp_path / "final", {"Q0001": _card("Q0001", status="VERIFIED")},
++                        {"seat/a": {IN.withdraw_path("Q0001"): _w()}})
++    cards, _, _, report, _ = _round(repo, q)
++    assert cards["Q0001"]["status"] == "VERIFIED"
+-- 
+2.43.0
+
