@@ -292,3 +292,9 @@
 {"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0014", "text": "Q0014 at banking: V1: the seat's own run: the decisive lines are 15 with hash 081786d90c64e4cf; the card says 15 with c5e6ba1b9550ae21"}
 {"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0073", "text": "Q0073 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-11-29T07:39:09Z", "branch": null, "card": "Q0077", "text": "Q0077 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T07:39:09Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T08:16:44Z", "branch": null, "card": "Q0081", "text": "Q0081 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T08:16:44Z", "branch": null, "card": "Q0082", "text": "Q0082 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T08:16:44Z", "branch": null, "card": "Q0083", "text": "Q0083 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T08:16:44Z", "branch": null, "card": "Q0081", "text": "Q0081 OFFERED to fam1-v1-unset-03 on chat1/web-seat"}
+{"at": "2026-11-29T08:16:44Z", "branch": null, "card": "Q0082", "text": "Q0082 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-29T08:16:44Z", "branch": null, "card": "Q0083", "text": "Q0083 OFFERED to fam1-v1-unset-03 on chat1/web-seat"}
