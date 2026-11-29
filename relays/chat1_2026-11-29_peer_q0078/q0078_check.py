@@ -36,6 +36,12 @@ rewritten in this seat's Q0060 check), up to a scalar.
 PRIOR, by hand, before the run: R1, R2, R4 and R5 hold (R2's kernel is fixed by g_3 and g_5 alone, as in Q0060; R4's
 trace equality holds because B_4 A_4 is conjugate to A_4 B_4). R3 is new here, and this seat has no prior on it.
 
+THE CONTROL, AND WHAT CHANGED AFTER THE FIRST RUN (the condition is unchanged). The first control run (at
+ed35c283b's successor 30d2b7e84, q0078_control_out_run1.txt) missed R2's planted input: with g_5 made rational
+(weights (b^2/5) = 1), the kernel stays {1, 4}, since tr U_A^2 and tr(P_15 U_A) carry the same character mod 5. R2's
+planted input is now the quartic sum sum_x zeta_5^(x^4), which no quadratic character can match; the check itself is
+unchanged, and the decisive run was repeated with this script.
+
 NOT CHECKED HERE: the masked effect and scope lines; P-642's conjecture, and how S02, S03, CKM and theta are
 conditioned; the second computation in F_61; the card's controls.
 
@@ -125,7 +131,7 @@ def r2(UA):
     trP = sum((UA[(-j) % N][j] for j in range(N)), Z(N))
     trS = Z.powers(N, [-j * j for j in range(N)])           # sqrt(15) tr U_S
     g3 = g3_card()
-    g5 = g5_card(2) if CONTROL else g5_card()             # wrong on purpose in the control: weights (b^2/5) = 1
+    g5 = Z.powers(N, [3 * pow(x, 4, 5) for x in range(5)]) if CONTROL else g5_card()   # control: a quartic sum
     named = [("g_3", g3), ("g_5", g5), ("g_15", g3 * g5), ("tr U_A", tr1), ("tr U_A^2", tr2), ("tr(P_15 U_A)", trP),
              ("sqrt15 tr U_S", trS)]
     for name, m in named:
