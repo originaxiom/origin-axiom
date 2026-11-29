@@ -1,0 +1,22 @@
+{
+ "card": "Q0079",
+ "card_commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned on one statement: (m003, rho_1) has four certified Dirac eigenvalues in [-5, 5], not three. Everything else the refiled card now defines holds on this seat's own collocation, which shares nothing with the producer's code. Exact over Z[w]: det A_3 = det B_3 = 1; the m003 relator holds on rho_1 and rho_2; lambda_3 and mu_3^-1 evaluate to (+[[1, 2w], [0, 1]], -[[1, 2], [0, 1]]) on rho_1 and to (-[[1, 2w], [0, 1]], -[[1, 2], [0, 1]]) on rho_2; the dual basis of 2 Z[w] is (i/sqrt 3, 1/2 + i/(2 sqrt 3)); the shifted minima are 1/(2 sqrt 3); m004's l_4 = -[[1, 2 + 4w], [0, 1]]; the ratio is 2; Phi_3's identities and inverse words hold. Collocation: the card's modes psi_mu and spinor law conj(k(gamma, P)), mu over the dual lattice shifted by the peripheral signs, jittered horoball points pulled into the Ford domain by words of the card's lengths and |c| bounds, the smallest singular value of the column-normalised matching matrix. Dips are found by a scan and refined at the card's two heights. At lambda = 0 (height 0.72), sigma_1(m003, rho_1) = 0.70 > 0.55, while (m004, rho_1) has sigma_1 = sigma_2 = 1.7e-10, a kernel. This seat's separation is 4e9: '> 1e11' depends on truncation and is not reproduced at this seat's. On (m003, rho_1) the certified dips in [-5, 5] are -3.927871432, 2.069185484, 4.431932322 (the card's three, to 1e-9) and 4.989421412. The fourth also certifies at heights 0.67 and 0.58 with more modes (sigma_1 3e-9 at the dip against 3e-3 beside it), as the card's own 4.4319 does. rho_2 carries exactly the negatives of all four, and no +-pair lies within rho_1. (m004, rho_1) has the five Dirac eigenvalues 2.974550599, 4.327822426, 4.729049555, 5.677208787, 6.005162637 in (0.5, 6.5], the card's to 2e-8. m004's Maass cusp values in (3, 6.3] are 3.938916864, 4.900085373, 5.670720034, 5.912917882, the card's to 1e-9. Of the 140 gaps |lambda_D - sqrt(r^2 + c)|, the closest is |lambda_{D,4} - r_3| = 0.00648875, and the one-decimal coincidence 5.7 is there, as stated. The control drops conj from the spinor law: m004's kernel at lambda = 0 is lost (sigma_2 = 0.75), exit 1. To refile: the m003 spectrum in [-5, 5] with its fourth eigenvalue 4.989421412 (or the interval narrowed), and the separation stated at a named truncation.",
+ "script": {
+  "path": "relays/claims/banking/q0079_own.py",
+  "sha256": "f5df204dfb150f0e",
+  "run_as": "python3 relays/claims/banking/q0079_own.py",
+  "control": "python3 relays/claims/banking/q0079_own.py --plant-noconj"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "df3196a353c2298e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
