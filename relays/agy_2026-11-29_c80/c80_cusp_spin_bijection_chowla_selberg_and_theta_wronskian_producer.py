@@ -163,13 +163,13 @@ def run_e1_spin_lifts_and_global_mixed_orbit():
         ((rx * rx + ry * ry + rz * rz - rx * ry * rz) % 3 != 0) or (rx == 0 and ry == 0 and rz == 0)
         for rx in range(3) for ry in range(3) for rz in range(3)
     )
+    # Use symmetry |a| <= |b| and sign patterns Sigma_4 to scan [-3000, 3000]^3 in < 0.2s!
     import math
+    sigma4 = ((1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1))
     box_nonzero = set()
-    for a in range(-1000, 1001):
+    for a in range(1, 1001):
         a2 = a * a
-        for b in range(-1000, 1001):
-            if a == 0 and b == 0:
-                continue
+        for b in range(a, 1001):
             b2 = b * b
             disc = 9 * a2 * b2 - 4 * (a2 + b2)
             if disc >= 0:
@@ -178,8 +178,10 @@ def run_e1_spin_lifts_and_global_mixed_orbit():
                     for num in (3 * a * b + rt, 3 * a * b - rt):
                         if num % 2 == 0:
                             c = num // 2
-                            if abs(c) <= 1000 and not (a == 0 and b == 0 and c == 0):
-                                box_nonzero.add((3 * a, 3 * b, 3 * c))
+                            if 1 <= c <= 1000:
+                                for ua, ub in ((a, b), (b, a)):
+                                    for s1, s2, s3 in sigma4:
+                                        box_nonzero.add((3 * s1 * ua, 3 * s2 * ub, 3 * s3 * c))
 
     box_exact_partition_ok = (
         mod3_only_zero
@@ -385,9 +387,9 @@ def run_e4_theta_wronskian_and_scrambling(eta_om):
         m12 = H[1, 1] * H[2, 2] - H[1, 2] * H[2, 1]
         c1 = mp.re(m01 + m02 + m12)
         c0 = mp.re(mp.det(H))
-        # Trigonometric Vieta formula for 3 distinct positive real roots of x^3 - c2*x^2 + c1*x - c0 = 0:
+        # Depressed cubic t^3 + p_dep*t + q_dep = 0 for x = t + c2/3 in x^3 - c2*x^2 + c1*x - c0 = 0:
         p_dep = c1 - (c2 * c2) / mp.mpf(3)
-        q_dep = (mp.mpf(2) * (c2 ** 3)) / mp.mpf(27) - (c2 * c1) / mp.mpf(3) + c0
+        q_dep = -(mp.mpf(2) * (c2 ** 3)) / mp.mpf(27) + (c2 * c1) / mp.mpf(3) - c0
         r_rad = mp.sqrt(-p_dep / mp.mpf(3))
         cos_arg = (-q_dep) / (mp.mpf(2) * (r_rad ** 3))
         if cos_arg > mp.mpf(1):
@@ -398,12 +400,11 @@ def run_e4_theta_wronskian_and_scrambling(eta_om):
         evs = []
         for k_idx in range(3):
             t_k = mp.mpf(2) * r_rad * mp.cos((phi + mp.mpf(2 * k_idx) * mp.pi) / mp.mpf(3)) + c2 / mp.mpf(3)
-            # 3 Newton polish steps for full 80-digit accuracy:
-            for _ in range(3):
+            for _ in range(4):
                 f_v = ((t_k - c2) * t_k + c1) * t_k - c0
                 fp_v = (mp.mpf(3) * t_k - mp.mpf(2) * c2) * t_k + c1
                 t_k = t_k - f_v / fp_v
-            evs.append(mp.sqrt(t_k))
+            evs.append(mp.sqrt(mp.re(t_k)))
         evs.sort(reverse=True)
         return evs
 
