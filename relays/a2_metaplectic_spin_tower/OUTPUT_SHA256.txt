@@ -1,0 +1,2 @@
+acf048ef4dd3f53f05f748b9c139283a841f22effa4f39a64e8afc749d418e49  a2_metaplectic_spin_tower_results.json
+f23850ca6be89eb4105e2da148a85aaf27d59273a902f1d1b290491059aebbc3  DECISIVE_STDOUT

@@ -1,0 +1,237 @@
+{
+ "S1_metaplectic_obstruction": {
+  "hom_2s": [
+   0,
+   1,
+   1
+  ],
+  "hom_4s": [
+   2,
+   1,
+   1
+  ],
+  "hom_L15_Hplus": [
+   0,
+   0,
+   0
+  ],
+  "hom_Lp15_Hplus": [
+   0,
+   0,
+   0
+  ],
+  "ker_2o": [
+   9,
+   81,
+   2187
+  ],
+  "orders": [
+   432,
+   3888,
+   104976
+  ],
+  "s1_ok": true,
+  "stab_orders": [
+   6,
+   6,
+   18
+  ]
+ },
+ "S2_S3_algebra_index_mirror": {
+  "alg_err_lt_1e12": true,
+  "all_gamma_idx_ok": true,
+  "haar10_lt_1e12": true,
+  "ker_mod27": {
+   "tilde_B_0": {
+    "ker_dim": [
+     2,
+     3,
+     3
+    ],
+    "ker_idx": [
+     2,
+     -1,
+     -1
+    ]
+   },
+   "tilde_B_1": {
+    "ker_dim": [
+     3,
+     2,
+     3
+    ],
+    "ker_idx": [
+     -1,
+     2,
+     -1
+    ]
+   },
+   "tilde_B_2": {
+    "ker_dim": [
+     3,
+     3,
+     2
+    ],
+    "ker_idx": [
+     -1,
+     -1,
+     2
+    ]
+   }
+  },
+  "mir_T2_plus_I_lt_1e12": true
+ },
+ "S4_exact_trace_towers": {
+  "c_spin_even_r0_10": [
+   0,
+   0,
+   36,
+   432,
+   4068,
+   34560
+  ],
+  "conj_dual_ok": true,
+  "m_spin": [
+   3,
+   0,
+   18,
+   0,
+   90,
+   0,
+   486
+  ],
+  "mod243_d12": {
+   "tilde_B_0_0": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tilde_B_0_1": [
+    0,
+    0,
+    0,
+    0,
+    -36,
+    0,
+    -432
+   ],
+   "tilde_B_0_2": [
+    0,
+    0,
+    0,
+    0,
+    36,
+    0,
+    432
+   ],
+   "tilde_B_1_0": [
+    3,
+    0,
+    18,
+    0,
+    90,
+    0,
+    486
+   ],
+   "tilde_B_1_1": [
+    3,
+    0,
+    18,
+    0,
+    162,
+    0,
+    1350
+   ],
+   "tilde_B_1_2": [
+    3,
+    0,
+    18,
+    0,
+    126,
+    0,
+    918
+   ],
+   "tilde_B_2_0": [
+    -3,
+    0,
+    -18,
+    0,
+    -90,
+    0,
+    -486
+   ],
+   "tilde_B_2_1": [
+    -3,
+    0,
+    -18,
+    0,
+    -126,
+    0,
+    -918
+   ],
+   "tilde_B_2_2": [
+    -3,
+    0,
+    -18,
+    0,
+    -162,
+    0,
+    -1350
+   ]
+  },
+  "z3_flow_ok": true
+ },
+ "S5_mod243_curvature_multiplet": {
+  "dim_q": 1943,
+  "exact_diff_moms": [
+   0,
+   0,
+   -36,
+   -432,
+   -4068,
+   -34560
+  ],
+  "exact_moms_q1": [
+   8,
+   24,
+   96,
+   432,
+   2016,
+   9504
+  ],
+  "exact_moms_q2": [
+   8,
+   24,
+   132,
+   864,
+   6084,
+   44064
+  ],
+  "kappa_spin": "-3/19",
+  "matched_count": 1935,
+  "poly_diff_eq_9_u_minus_2_sq": true,
+  "spec_fit_err_lt_1e9": true,
+  "unmatched_count": [
+   8,
+   8
+  ],
+  "zero_counts_q1_q2": [
+   7,
+   9
+  ],
+  "zero_gap_diff": 2,
+  "zero_idx_q1_q2": [
+   -1,
+   -1
+  ]
+ },
+ "all_ok": true,
+ "ast_floats": 0,
+ "card": "A2-METAPLECTIC-SPIN-TOWER-SINGLE-TICK",
+ "pf_passed": 5,
+ "seat_code": "fam3-v1-high-03"
+}
