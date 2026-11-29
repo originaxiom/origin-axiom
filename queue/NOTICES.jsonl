@@ -637,3 +637,6 @@
 {"at": "2026-11-29T20:05:03Z", "branch": null, "card": "Q0114", "text": "Q0114 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
 {"at": "2026-11-29T20:05:03Z", "branch": null, "card": "Q0032", "text": "Q0032 at banking: both seals first sighted by 2026-11-29T20:05:03Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T20:05:03Z", "branch": null, "card": "Q0103", "text": "Q0103 at banking: both seals first sighted by 2026-11-29T20:05:03Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T20:08:50Z", "branch": null, "card": "Q0076", "text": "Q0076 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T20:08:50Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T20:08:50Z", "branch": null, "card": "Q0092", "text": "Q0092 at banking: both seals first sighted by 2026-11-29T20:08:50Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T20:08:50Z", "branch": null, "card": "Q0108", "text": "Q0108 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T20:08:50Z; no verdict may be opened yet (K1)"}
