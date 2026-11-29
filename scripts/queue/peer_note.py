@@ -217,6 +217,23 @@ def _as_card(note):
             % (s["path"], s["sha256"], depends, s["run_as"], "0" * 16, d["lines"], d["sha256"], s["control"]))
 
 
+# ADDED 2026-11-29 (main's M100 point 4): `depends` is required of every note first sighted after M97 landed on main, and
+# optional only for notes already filed; when M97 landed is read from main's own history, the first-parent commit that
+# brought M97's optional `depends` (its line below), so the runner needs no date written by hand
+M97_LINE = 'SCRIPT_OPTIONAL = ("depends",)'
+
+
+def depends_required_from(record_root):
+    """the time, in the sighting log's form, at which M97 landed on main's first-parent line, or None if it has not"""
+    r = subprocess.run(["git", "log", "--first-parent", "--reverse", "--format=%ct", "-S", M97_LINE, "HEAD", "--",
+                        "scripts/queue/peer_note.py"], cwd=record_root, capture_output=True, text=True)
+    first = (r.stdout.split() or [None])[0] if r.returncode == 0 else None
+    if not first:
+        return None
+    import datetime
+    return datetime.datetime.fromtimestamp(int(first), datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def verified_seats(card_text, rec, cards=None):
     """(main's M97 point 2) the seats whose cards this card verifies: the seat codes its `second computation` field names,
     and the seats of the queue's cards (Q<nnnn>) named there; the card's own seat is not among them"""
@@ -234,7 +251,7 @@ def family(code):
 
 
 def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=RR.TIME_LIMIT, prefix=None,
-          allow_static=False, cards=None):
+          allow_static=False, cards=None, depends_from=None):
     """{ok, grade, reasons, rerun, other_family, verified_seats, covers}: the runner's check of one note"""
     out = {"ok": False, "grade": None, "reasons": form_problems(note, rec), "rerun": None, "other_family": None,
            "verified_seats": [], "covers": None}
@@ -256,6 +273,13 @@ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=R
     elif seen["at"] <= offered[-1]:
         out["reasons"].append("the note was sighted (%s) before the card was offered, or at the time it was offered (%s)"
                               % (seen["at"], offered[-1]))
+    # ADDED 2026-11-29 (main's M100 point 4): a note first sighted after M97 landed states its script's dependencies
+    if "depends" not in note["script"]:
+        if seen is not None and depends_from and seen["at"] > depends_from:
+            out["reasons"].append("the note does not state its script's dependencies (script.depends), required of a "
+                                  "note first sighted after M97 landed on main (%s)" % depends_from)
+        else:
+            out["depends_unstated"] = True
     s = note["script"]
     p = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (note_commit, s["path"])], cwd=root, capture_output=True)
     if p.returncode != 0 or hashlib.sha256(p.stdout).hexdigest()[:16] != s["sha256"]:

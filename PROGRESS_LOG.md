@@ -21189,3 +21189,14 @@ rule is now written down: the script ends normally whenever it ran, and the verd
 for this says the rule, and the seat is told each round until the script is mended.
 
 0 of 19.
+
+## 2026-11-29 — A checking seat can correct its script, and another seat can stand in for it (S306p)
+
+**What happened.** A checking seat's verdict is sealed before it is opened and cannot change. When the script behind it
+could not be rerun as it stood, the verdict waited for ever. A seat can now file a corrected script for its sealed
+verdict. It counts only if it reproduces the verdict's own sealed results, and the verdict itself stays as sealed.
+Main can also name another seat to check a card in place of one that must stand aside. That seat may not be one that
+made the card, peer-checked it, or supplied work it builds on. And a checking note filed from now on must say what its
+script depends on.
+
+0 of 19.

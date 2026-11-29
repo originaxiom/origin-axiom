@@ -229,14 +229,21 @@ QUEUE_BRANCH = "queue"
 RETURNED = ("RETURNED_AT_INTAKE", "RETURNED")
 
 
-def queue_asks(cards, log_entries, code, banking):
+def queue_asks(cards, log_entries, code, banking, routes=None):
     """{key: line}: what the queue asks of the seat whose code is `code` (main's M86 point 2). `cards` is {id: record} of the
     queue's branch, `log_entries` its sighting log, `banking` queue/BANKING_SEATS.json. A key names one event, so that each
     is shown once: an offer, a card at banking, both seals in, a status of one of the seat's own cards"""
     asks = {}
-    roles = sorted(v for v, s in (banking or {}).items() if isinstance(s, dict) and s.get("code") == code)
+    all_banking = banking
     for cid in sorted(cards):
         rec = cards[cid]
+        # CHANGED 2026-11-29 (main's M100 point 2): a card's banking seats are queue/BANKING_SEATS.json's with a route's
+        # substitute in its place (queue/ROUTES.json); the seat replaced is not asked for that card, the substitute is
+        r = (routes or {}).get(cid)
+        banking = dict(all_banking or {})
+        if isinstance(r, dict) and r.get("replaces") in ("V1", "V2") and r.get("code") and r.get("branch"):
+            banking[r["replaces"]] = {"code": r["code"], "branch": r["branch"]}
+        roles = sorted(v for v, s in banking.items() if isinstance(s, dict) and s.get("code") == code)
         hist = rec.get("history") or [{}]
         last, status, n = hist[-1], rec.get("status"), len(hist)
         note = str(last.get("note") or "")
@@ -282,7 +289,7 @@ def _offered_code(note):
     return m.group(1) if m else None
 
 
-def notices_for(notices, cards, code, banking, branches):
+def notices_for(notices, cards, code, banking, branches, routes=None):
     """{key: line}: the round's notices (queue/NOTICES.jsonl) that concern the seat (main's M87 D): those of its own cards,
     of the cards ever offered to it, of the cards it banks, and of the card files on its branches"""
     roles = any(isinstance(s, dict) and s.get("code") == code for s in (banking or {}).values())
@@ -291,8 +298,9 @@ def notices_for(notices, cards, code, banking, branches):
         hist = rec.get("history") or []
         # CHANGED 2026-11-29 (Review 90): an offer is the seat's when its note names the seat's whole code after "offered
         # to"; the line as it stood matched any note holding the code as a substring
+        routed = isinstance((routes or {}).get(cid), dict) and (routes or {})[cid].get("code") == code   # main's M100
         if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and _offered_code(h.get("note")) == code for h in hist) \
-                or (roles and any(h.get("status") == "AT_BANKING" for h in hist)):
+                or ((roles or routed) and any(h.get("status") == "AT_BANKING" for h in hist)):
             mine.add(cid)
     out = {}
     for e in notices:
@@ -343,7 +351,14 @@ def look_queue(seat, cwd, remote, peek):
         banking = json.loads(bk) if rc == 0 else {}
     except ValueError:
         banking = {}
-    asks = queue_asks(cards, entries, code, banking)
+    # ADDED 2026-11-29 (main's M100 point 2): main's routes to a substitute banking seat
+    rc, rt, _ = git("show", "%s/main:queue/ROUTES.json" % remote, cwd=cwd)
+    try:
+        routes = {r["card"]: r for r in (json.loads(rt).get("routes") or []) if isinstance(r, dict)
+                  and isinstance(r.get("card"), str)} if rc == 0 else {}
+    except (ValueError, AttributeError):
+        routes = {}
+    asks = queue_asks(cards, entries, code, banking, routes)
     # main's M87 D: the round's notices that concern the seat
     rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
     notices = []
@@ -356,7 +371,7 @@ def look_queue(seat, cwd, remote, peek):
         branches = {b for b, c in (json.loads(codes_text).get("codes") or {}).items() if c == code}
     except ValueError:
         branches = set()
-    asks.update(notices_for(notices, cards, code, banking, branches))
+    asks.update(notices_for(notices, cards, code, banking, branches, routes))
     mem = memory(cwd)
     state_file = mem / ("%s.queue.json" % seat)
     state, why = recall(state_file, {"shown": []})

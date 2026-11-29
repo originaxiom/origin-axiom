@@ -16,6 +16,9 @@ THE FILES, on each banking seat's own branch, under `relays/claims/banking/`:
                        [ADDED 2026-11-29, main's M99] The seat's own script exits 0 when it ran and printed its decisive
                        lines, whatever the verdict; non-zero only when it could not compute. The verdict is said here,
                        not by the script's exit: the round refuses a run that exits non-zero.
+  CORRECTION_<card>.json [ADDED 2026-11-29, main's M100] {card, verdict_sha256, script, reason}: a new script for the
+                       sealed verdict, read when it names the sealed verdict, is sighted after it, passes the static
+                       checks and, rerun, gives the sealed decisive lines; queue/README.md gives the rule.
 
 THE RUNNER'S CHECK of one verdict:
   - the verdict hashes to its seal, and is the seat's (its code and the card's id and commit);
@@ -92,8 +95,33 @@ OUTCOME = {("ACCEPT", "ACCEPT"): "VERIFIED", ("RETURN", "RETURN"): "RETURNED", (
 
 
 def paths(cid):
+    # CHANGED 2026-11-29 (main's M100): the correction of a sealed verdict's script, a fourth file of the seat's
     return {"expect": "%sEXPECT_%s.md" % (DIR, cid), "seal": "%sSEAL_%s.txt" % (DIR, cid),
-            "verdict": "%sVERDICT_%s.json" % (DIR, cid)}
+            "verdict": "%sVERDICT_%s.json" % (DIR, cid), "correction": "%sCORRECTION_%s.json" % (DIR, cid)}
+
+
+# ADDED 2026-11-29 (main's M100 point 1): a correction of a sealed verdict, the seat's own, on its banking branch. A sealed
+# verdict cannot change, and a verdict whose script cannot be run as it stands (sm2's Q0019 on importlib, sm's Q0006 on its
+# exit) waited for ever. The correction names the sealed verdict by its SHA-256 and gives a new script for it; the verdict,
+# its decisive lines and its word stay as sealed.
+CORRECTION_KEYS = ("card", "reason", "script", "verdict_sha256")
+
+
+def correction_problems(c, cid, seal_text):
+    """the correction's form, held to the card and the sealed verdict: [] when it holds"""
+    if not isinstance(c, dict) or tuple(sorted(c)) != CORRECTION_KEYS:
+        return ["it holds exactly %s" % ", ".join(CORRECTION_KEYS)]
+    bad = []
+    if c["card"] != cid:
+        bad.append("it is for %r, not %s" % (c["card"], cid))
+    if not isinstance(c["verdict_sha256"], str) or c["verdict_sha256"] != seal_text:
+        bad.append("it names the verdict %r, and the sealed verdict is %s" % (c["verdict_sha256"], seal_text))
+    if not isinstance(c["reason"], str) or len(c["reason"].strip()) < 12:
+        bad.append("it says no reason")
+    note_like = {"card": cid, "card_commit": "0" * 40, "peer_code": "fam1-v1-unset-01", "finding": "reproduced",
+                 "script": c["script"], "decisive": {"lines": 1, "sha256": "0" * 16}, "note": "x"}
+    bad += ["its " + b for b in PN.form_problems(note_like) if b.startswith("script")]
+    return bad
 
 
 def seats(path=SEATS_FILE):
@@ -111,6 +139,79 @@ def seats(path=SEATS_FILE):
     if len(out) == 2 and (out["V1"]["code"] == out["V2"]["code"] or out["V1"]["branch"] == out["V2"]["branch"]):
         return {}                                   # Review 90: two seats on one branch are one seat's files
     return out if len(out) == 2 else {}
+
+
+# ADDED 2026-11-29 (main's M100 point 2): a substitute banking seat for one card, named by main in queue/ROUTES.json and
+# read each round as the settlements are: the card's V1 or V2 is replaced by the seat the route names, for that card alone.
+ROUTES_FILE = ROOT / "queue" / "ROUTES.json"
+ROUTES_REL = "queue/ROUTES.json"
+ROUTE_KEYS = ("branch", "card", "code", "replaces", "why")
+
+
+def read_routes(path=ROUTES_FILE):
+    """({card id: route}, problems): main's queue/ROUTES.json, its form
+    {"note": ..., "routes": [{"card": <id>, "replaces": "V1" | "V2", "code": <the substitute's code>,
+                              "branch": <its banking branch>, "why": <text>}]}. A card routed twice is routed by neither"""
+    try:
+        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except OSError:
+        return {}, []
+    except ValueError:
+        return {}, ["%s is not JSON" % ROUTES_REL]
+    entries = d.get("routes", []) if isinstance(d, dict) else []
+    named = [r.get("card") for r in entries if isinstance(r, dict)]
+    out, bad = {}, []
+    for i, r in enumerate(entries, 1):
+        if not isinstance(r, dict) or tuple(sorted(r)) != ROUTE_KEYS:
+            bad.append("route %d holds exactly %s" % (i, ", ".join(ROUTE_KEYS)))
+            continue
+        problems = []
+        if not isinstance(r["card"], str) or not QS.ID.fullmatch(r["card"]):
+            problems.append("its card %r is not a card's id" % (r["card"],))
+        elif named.count(r["card"]) > 1:
+            problems.append("%s is routed twice, so neither route holds" % r["card"])
+        if r["replaces"] not in ("V1", "V2"):
+            problems.append("it replaces %r, not V1 or V2" % (r["replaces"],))
+        problems += QS.code_problems(r["code"], "its code")
+        if not isinstance(r["branch"], str) or not QS.branch_ok(r["branch"]):
+            problems.append("its branch %r is not a branch's name" % (r["branch"],))
+        if not isinstance(r["why"], str) or len(r["why"].strip()) < 12:
+            problems.append("it says no reason")
+        if problems:
+            bad.append("route %d: %s" % (i, "; ".join(problems)))
+            continue
+        out[r["card"]] = dict(r)
+    return out, bad
+
+
+def route_problems(rec, route, card_text, cards, the_seats):
+    """why a route cannot stand for this card: its substitute produced the card, peered it, or is named by the card as
+    built on (its premises on main name the seat, or a card of the seat's), or is the other banking seat"""
+    bad = []
+    code, branch = route["code"], route["branch"]
+    if code == rec["seat_code"]:
+        bad.append("its substitute %s produced the card" % code)
+    for e in rec.get("history") or []:
+        if e.get("status") == "PEERED" and ("on %s at " % branch) in (e.get("note") or ""):
+            bad.append("its substitute peered the card (%s)" % branch)
+            break
+    premises = CF.read(card_text or "")[1].get("premises on main", "") or ""
+    built = set(QS.SEAT_CODE.findall(premises)) | {
+        (cards.get(q) or {}).get("seat_code") for q in re.findall(r"\bQ[0-9]{4,}\b", premises)}
+    if code in built:
+        bad.append("the card is built on its substitute's work (its premises on main name %s or a card of its)" % code)
+    other = the_seats.get("V2" if route["replaces"] == "V1" else "V1") or {}
+    if code == other.get("code") or branch == other.get("branch"):
+        bad.append("its substitute is the other banking seat")
+    return bad
+
+
+def seats_for(the_seats, route):
+    """the two banking seats of one card: the seats of queue/BANKING_SEATS.json, with a route's substitute in its place"""
+    out = {v: dict(s) for v, s in the_seats.items()}
+    if route and the_seats:
+        out[route["replaces"]] = {"code": route["code"], "branch": route["branch"]}
+    return out
 
 
 def form_problems(v, rec=None, code=None):
@@ -176,7 +277,8 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
         return dict(out, reasons=["no verdict opened yet"])
     # CHANGED 2026-11-29 (Review 90): the run's mode is part of the key, so a check made with the static guard is not kept
     # for a round in the sandbox. The line as it stood had no mode.
-    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at, "static" if allow_static else "sandbox"]
+    key = [found["verdict"][1], found["seal"][1], found["expect"][1], other_seal_at, "static" if allow_static else "sandbox",
+           found["correction"][1]]                # main's M100: a correction is part of what the check was made on
     if isinstance(cached, dict) and cached.get("key") == key:
         return cached
     out["key"] = key
@@ -204,21 +306,40 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
     out["reasons"] += form_problems(v, rec, s["code"])
     if out["reasons"]:
         return out
-    blob = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (found["verdict"][0], v["script"]["path"])], cwd=root,
+    # ADDED 2026-11-29 (main's M100 point 1): a correction, when the seat filed one, gives the script the verdict is
+    # checked with, at the correction's commit; the verdict, its decisive lines and its word are the sealed ones
+    script_commit, where = found["verdict"][0], "the verdict's commit"
+    if found["correction"][0]:
+        cname = "%sCORRECTION_%s.json" % (DIR, cid)
+        try:
+            corr = json.loads(subprocess.run(["git", "cat-file", "blob", found["correction"][1]], cwd=root,
+                                             capture_output=True).stdout.decode("utf-8"))
+        except (ValueError, UnicodeDecodeError):
+            corr = None
+        why = correction_problems(corr, cid, seal_text)
+        if not why and (seen.get("correction") is None or seen["correction"]["at"] <= seen["verdict"]["at"]):
+            why.append("it was not sighted after the verdict it corrects")
+        if why:
+            return dict(out, reasons=["the correction %s is refused: %s" % (cname, "; ".join(why))])
+        v = dict(v, script=corr["script"])
+        script_commit, where = found["correction"][0], "the correction's commit"
+        out["corrected"] = {"commit": script_commit, "script": corr["script"], "reason": corr["reason"]}
+    blob = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (script_commit, v["script"]["path"])], cwd=root,
                           capture_output=True)
     if blob.returncode != 0 or hashlib.sha256(blob.stdout).hexdigest()[:16] != v["script"]["sha256"]:
-        return dict(out, reasons=["the seat's script at the verdict's commit is not the one the verdict hashes"])
+        return dict(out, reasons=["the seat's script at %s is not the one the %s hashes" % (
+            where, "correction" if out.get("corrected") else "verdict")])
     m = CF.SCRIPT.match(CF.read(card_text)[1].get("decisive script", ""))
     producer = PN._files(root, rec["commit"], m.group(1)) if m else set()
-    if PN._files(root, found["verdict"][0], v["script"]["path"]) & producer:
+    if PN._files(root, script_commit, v["script"]["path"]) & producer:
         return dict(out, reasons=["the seat's script shares a file with the producer's (K2)"])
-    reach = PN.producer_reach(root, rec["commit"], m.group(1), found["verdict"][0], v["script"]["path"]) if m else []
+    reach = PN.producer_reach(root, rec["commit"], m.group(1), script_commit, v["script"]["path"]) if m else []
     if reach:                                     # main's M71 point 1: a rerun passing as a recomputation
         return dict(out, reasons=["the seat's script reaches for the producer's computation (K2): %s" % "; ".join(reach)])
     if not run:                                   # the landing's check (T11, main's M72): the reruns are the runner's
         return dict(out, ok=True, rerun="left to the runner")
     note_like = {"script": v["script"], "decisive": v["decisive"]}
-    res = RR.rerun(root, found["verdict"][0], PN._as_card(note_like), limit=limit, prefix=prefix,
+    res = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix,
                    allow_static=allow_static)
     out["rerun"] = res
     if res["status"] != "REPRODUCED":

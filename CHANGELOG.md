@@ -1,5 +1,22 @@
 # Changelog
 
+## S306p A CORRECTION OF A SEALED VERDICT'S SCRIPT, A SUBSTITUTE BANKING SEAT, AND DEPENDS REQUIRED AFTER M97 (the framework's thin path; P-885; main's M100) (2026-11-29)
+
+- **A correction:** `relays/claims/banking/CORRECTION_<id>.json` on a banking branch gives a new script for a sealed
+  verdict. It must name the verdict by its SHA-256, be sighted after it, pass the static checks, and give the sealed
+  decisive lines when rerun. Then the verdict is checked with it; anything else is refused with the reason. First uses:
+  sm2's Q0019 and sm's Q0006.
+- **A substitute seat:** main's `queue/ROUTES.json` names, for a card, the seat that banks in place of V1 or V2.
+  - K1 to K3 hold for the substitute.
+  - A route is refused when its substitute produced the card, peered it, is named by it as built on, or is the other
+    seat.
+  - The round says a refused route; the landing tool derives a routed card with its substitute; the listener asks the
+    substitute.
+- **`depends`** is required of a peer note first sighted after M97 landed (read from main's history). An older note
+  holds, and the round says it does not state them.
+- **The tests:** `tests/test_queue_m100.py`, twelve, one for each acceptance and each refusal. Each rule, taken out,
+  fails one.
+
 ## S306p A BANKING SEAT'S OWN SCRIPT EXITS 0 WHEN IT RAN, WHATEVER IT FINDS (the framework's thin path; P-885; main's M99) (2026-11-29)
 
 - **The rule the round held and no page gave:** the round reruns a banking seat's own script and requires exit 0. sm's

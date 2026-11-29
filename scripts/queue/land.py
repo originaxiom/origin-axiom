@@ -270,12 +270,41 @@ def settlement_problems(clone, rec, cid):
                  "why": s["why"]}
 
 
+def _queue_cards(clone, queue_dir=None):
+    """(main's M100) {id: record} of the queue, from a queue folder given or the queue's branch as the clone fetched it"""
+    out = {}
+    if queue_dir:
+        for f in sorted(pathlib.Path(queue_dir, "cards").glob("Q*.json")):
+            try:
+                out[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+            except ValueError:
+                continue
+        return out
+    names = subprocess.run(["git", "ls-tree", "--name-only", "origin/queue:queue/cards"], cwd=clone, capture_output=True,
+                           text=True).stdout.split()
+    for n in names:
+        try:
+            out[n[:-5]] = json.loads(_show(clone, "origin/queue:queue/cards/%s" % n) or "")
+        except ValueError:
+            continue
+    return out
+
+
 def derive(clone, rec, cid, queue_dir=None):
     """(problems, the arc's chain of evidence): M72 point 1, the VERIFIED derived on the clone from the sealed verdicts;
     main's M94, or from the sealed verdicts' SPLIT and main's settlement of it"""
     seats = BK.seats(pathlib.Path(clone, "queue", "BANKING_SEATS.json"))
     if not seats:
         return ["queue/BANKING_SEATS.json on main names no two banking seats"], None
+    # ADDED 2026-11-29 (main's M100 point 2): a card routed to a substitute banking seat is derived with that seat, as the
+    # round banked it; a route the round would refuse is refused here too
+    route = BK.read_routes(pathlib.Path(clone, BK.ROUTES_REL))[0].get(cid)
+    if route:
+        text0 = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"])) or ""
+        why = BK.route_problems(rec, route, text0, _queue_cards(clone, queue_dir), seats)
+        if why:
+            return ["its route in %s does not stand: %s" % (BK.ROUTES_REL, "; ".join(why))], None
+        seats = BK.seats_for(seats, route)
     if queue_dir:
         f = pathlib.Path(queue_dir, "SIGHTINGS.jsonl")
         log = f.read_text(encoding="utf-8") if f.is_file() else None

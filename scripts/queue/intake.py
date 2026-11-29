@@ -416,7 +416,7 @@ def queue_order(cards):
 
 def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_LIMIT, max_cards=MAX_CARDS,
            prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None,
-           settlements_file=None):
+           settlements_file=None, routes_file=None):
     """one round: (the cards after it, the log after it, {id: attachment}, report lines, exit status). The queue's folder
     is read once, at the start; what the round decides is held in memory and written only after every rerun (main's M62)"""
     at = at or _now()
@@ -590,6 +590,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         _move(rec, "OFFERED", "offered to %s on %s (queue/OFFERS.json) again: re-offered from %s on %s, whose note was not "
               "sighted; its %d hours start again" % (peer["code"], peer["branch"], named[0], named[1], PEER_HOURS), at)
         report.append("%s OFFERED again, to %s on %s (from %s)" % (cid, peer["code"], peer["branch"], named[0]))
+    depends_from = PN.depends_required_from(record_root)   # main's M100 point 4: when M97 landed on main
     # T8: a card OFFERED to a peer moves to PEERED when the peer's note, on the peer's own branch, holds the runner's check
     for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
         rec = cards[cid]
@@ -626,7 +627,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
                     new_lines.append(e)
                     entries = entries + [e]
             res = PN.check(root, note, commit, branch, rec, text or "", entries, limit=limit, prefix=prefix,
-                           allow_static=allow_static, cards=cards)
+                           allow_static=allow_static, cards=cards, depends_from=depends_from)
             if named and res["ok"] and note.get("peer_code") != named[0]:
                 res = dict(res, ok=False, reasons=["the note's peer %s is not the offered peer %s" % (
                     note.get("peer_code"), named[0])])
@@ -644,6 +645,8 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
                     ("; not a check from another family: the peer is of %s, as the card's seat or %s, whose cards it "
                      "verifies, is" % (PN.family(note["peer_code"]), ", ".join(seen)))) if seen else (
                     "; a check from another family" if res["other_family"] else "")
+                # main's M100 point 4: a note filed before M97 that does not state its dependencies is said so
+                fam += "; its script's dependencies not stated (filed before M97)" if res.get("depends_unstated") else ""
                 _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s%s" % (
                     branch, commit[:9], note["finding"], res["grade"], part, fam), at)
                 report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
@@ -670,6 +673,12 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
             _move(rec, "NOT_BANKED", "it decides nothing; its peer stage is over (%s)" % why, at)
             report.append("%s NOT_BANKED (it decides nothing; %s)" % (cid, why))
     the_seats = BK.seats(seats_file) if seats_file else BK.seats()
+    # ADDED 2026-11-29 (main's M100 point 2): main's queue/ROUTES.json names a substitute banking seat for a card
+    routes, bad_routes = BK.read_routes(routes_file or BK.ROUTES_FILE)
+    report += ["%s: %s" % (BK.ROUTES_REL, b) for b in bad_routes]
+    report += ["%s: it routes %s, and the queue holds no card %s" % (BK.ROUTES_REL, c, c) for c in sorted(routes)
+               if c not in cards]
+    all_seats = the_seats
     waiting = [cid for cid in order if cards[cid]["status"] == "AT_BANKING"]
     if waiting:
         report.append("the banking queue, in queue order (M64 item 13): " + ", ".join(waiting))
@@ -677,9 +686,19 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         rec = cards[cid]
         if rec["status"] != "AT_BANKING":
             continue
-        if not the_seats:
+        if not all_seats:
             report.append("%s waits at banking: queue/BANKING_SEATS.json names no two seats yet" % cid)
             continue
+        the_seats = all_seats
+        route = routes.get(cid)
+        if route:
+            why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
+            if why:
+                report.append("%s: its route in %s is refused: %s" % (cid, BK.ROUTES_REL, "; ".join(why)))
+            else:
+                the_seats = BK.seats_for(all_seats, route)
+                report.append("%s at banking: %s is %s on %s in place of the seat of queue/BANKING_SEATS.json (%s)"
+                              % (cid, route["replaces"], route["code"], route["branch"], BK.ROUTES_REL))
         for e in BK.sightings(root, entries, cid, the_seats, at):
             new_lines.append(e)
             entries = entries + [e]

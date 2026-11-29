@@ -71,7 +71,7 @@ STAGES = ("peer", "banking", "both")
 SOURCES = ("main", "auditor", "calibration")
 CATCHES = ("REFUSE", "RETURN")
 HEX64 = re.compile(r"[0-9a-f]{64}")
-SEAT_CONTENT = ("verdict", "peer", "expect")          # what a seat files about a card, as the sighting log names it (M76)
+SEAT_CONTENT = ("verdict", "peer", "expect", "correction")   # M100: a correction is a seat's content too          # what a seat files about a card, as the sighting log names it (M76)
 PLANT_KEYS = ("branch", "path", "shape", "stage", "source", "fault", "caught_by")
 
 
