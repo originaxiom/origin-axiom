@@ -212,3 +212,4 @@ Q0099, Q0105, Q0106, Q0107: both seals sighted in round af99faac; verdicts opene
 Q0098: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0102: EXPECT 8ee7432c; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0068: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0098: both seals sighted in round 4359e816; verdict opened.
