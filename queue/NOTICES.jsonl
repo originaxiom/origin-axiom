@@ -583,3 +583,7 @@
 {"at": "2026-11-29T16:33:28Z", "branch": null, "card": "Q0106", "text": "Q0106 at banking: both seals first sighted by 2026-11-29T16:33:28Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T16:33:28Z", "branch": null, "card": "Q0107", "text": "Q0107 at banking: both seals first sighted by 2026-11-29T16:33:28Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T16:33:28Z", "branch": null, "card": "Q0096", "text": "Q0096 RETURNED (settled by main in queue/SETTLEMENTS.json at 65222684a)"}
+{"at": "2026-11-29T16:37:16Z", "branch": null, "card": "Q0099", "text": "Q0099 at banking: V1: the seat's own run: the decisive lines are 4 with hash 4e5be06f3edf99d1; the card says 4 with aa6211756752f31b; V2: no verdict opened yet"}
+{"at": "2026-11-29T16:37:16Z", "branch": null, "card": "Q0105", "text": "Q0105 at banking: V2: no verdict opened yet"}
+{"at": "2026-11-29T16:37:16Z", "branch": null, "card": "Q0106", "text": "Q0106 at banking: V2: no verdict opened yet"}
+{"at": "2026-11-29T16:37:16Z", "branch": null, "card": "Q0107", "text": "Q0107 at banking: V2: no verdict opened yet"}
