@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)
+
+- **The heavy path takes `--limit`:** `rerun.py --heavy-result` read it nowhere, so a heavy rerun always ran under
+  1800 seconds, and Q0049 ran past that on the author's machine. It now runs under `--limit SECONDS` when given, as the
+  plain rerun does.
+- **The result file records the limit** it ran under, as `limit`. The round reads it, a whole number of seconds above 0.
+  It is optional, so the results landed before it (`queue/heavy/Q0006.json`, `Q0036.json`) still hold.
+- **A `--limit` with no value,** or not a whole number of seconds above 0 (ASCII digits), is refused with status 2, on
+  both paths.
+- **The tests:** `tests/test_queue_heavy_limit.py`, three. With 1800 seconds scaled to 1 and a stub taking 2, a heavy
+  result with `--limit` holds and one without is cut. Each of seven rules, taken out, fails a test.
+
 ## S306p A SPLIT SETTLED VERIFIED IS LANDED, WITH ITS SETTLEMENT AS ITS BANKING RECORD (the framework's thin path; P-885; main's M94) (2026-11-29)
 
 - **The second path:** `land.py` lands a card the round moved to VERIFIED on main's settlement of its SPLIT in

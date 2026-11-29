@@ -303,6 +303,9 @@ def offered_to(rec):
 
 HEAVY_KEYS = ("at", "branch", "card", "commit", "control_exit", "decisive", "guard", "path", "reasons", "script", "status",
               "versions")
+# ADDED 2026-11-29 (main's M95): the limit a heavy rerun ran under, in seconds. Optional, since the results landed before
+# it (queue/heavy/Q0006.json, Q0036.json) do not hold it; when held, a whole number above 0
+HEAVY_OPTIONAL = ("limit",)
 
 
 def heavy_file(record_root, cid):
@@ -323,9 +326,11 @@ def heavy_problems(rec, got, card_text):
     """main's M83: the author's heavy result checked against the card, [] when it holds: the card's id, branch, path and
     sealed commit; the decisive script's path and hash as the card states them; the decisive lines' count and hash as
     the card states them; a run that reproduced, its control exiting 1"""
-    if not isinstance(got, dict) or sorted(got) != sorted(HEAVY_KEYS):
-        return ["the result file holds exactly %s" % ", ".join(HEAVY_KEYS)]
+    if not isinstance(got, dict) or sorted(k for k in got if k not in HEAVY_OPTIONAL) != sorted(HEAVY_KEYS):
+        return ["the result file holds exactly %s (and %s, if given)" % (", ".join(HEAVY_KEYS), ", ".join(HEAVY_OPTIONAL))]
     bad = []
+    if "limit" in got and (type(got["limit"]) is not int or got["limit"] <= 0):      # main's M95; true is not 1
+        bad.append("its limit %r is not a whole number of seconds above 0" % (got["limit"],))
     for key, want in (("card", rec["id"]), ("branch", rec["branch"]), ("path", rec["card_path"]), ("commit", rec["commit"])):
         if got[key] != want:
             bad.append("its %s is %r, the card's is %r" % (key, got[key], want))

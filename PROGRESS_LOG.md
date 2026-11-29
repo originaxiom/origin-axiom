@@ -21098,3 +21098,11 @@ and main's settlement again, and the banked result carries both verdicts and the
 it.
 
 0 of 19.
+
+## 2026-11-29 — A long check on the author's machine is given the time it needs (S306p)
+
+**What happened.** Some cards are checked on the author's own machine, because they need tools the automatic runs do
+not have. That check always stopped after half an hour, whatever time was asked for, and one card ran past it. It now
+runs for the time asked, and its result says how long it was allowed.
+
+0 of 19.

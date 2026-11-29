@@ -29,7 +29,10 @@ It reruns the card at its sealed commit with no wrap, by the author's choice, wi
 `sage`, `gap` and a `python3` with python-flint are found), and writes `queue/heavy/Q0006.json`. Main commits that file
 on main. The next round checks it against the card (its id, branch, path and sealed commit, the decisive script and its
 hash, the decisive lines as the card states them, a control that exited 1) and moves the card to REPRODUCED, or to
-RETURNED_AT_INTAKE with the reasons. A card of another seat is rerun there only with `--author-allows`, the author's word
+RETURNED_AT_INTAKE with the reasons. **[ADDED 2026-11-29 (main's M95):** the heavy rerun runs under `--limit SECONDS` when it is
+given, as the plain rerun does, and under 1800 seconds otherwise; it ran under 1800 whatever was given, and Q0049 ran
+past it. The result file records the limit as `limit`. A `--limit` with no value, or not a whole number of seconds above
+0, is refused. The round reads the recorded limit, and a result landed before it, without one, still holds.**]** A card of another seat is rerun there only with `--author-allows`, the author's word
 for that card.
 
 ## The offers to peers (main's M79)

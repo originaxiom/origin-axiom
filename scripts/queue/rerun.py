@@ -62,7 +62,7 @@ A HEAVY RERUN on the author's machine runs sage, and for main's B2016 wrapper al
 python-flint (M65): set the PATH so before such a rerun.
 
     python3 scripts/queue/rerun.py --record queue/cards/Q0001.json [--root REPO] [--limit SECONDS] [--allow-static-guard]
-    python3 scripts/queue/rerun.py --heavy-result Q0006 --queue-dir DIR [--root REPO] [--author-allows]
+    python3 scripts/queue/rerun.py --heavy-result Q0006 --queue-dir DIR [--root REPO] [--author-allows] [--limit SECONDS]
 On the author's machine only (main's M83): reruns a heavy card at its sealed commit with no wrap and the caller's PATH,
 and writes queue/heavy/<card id>.json for main to land; a card of another seat only with --author-allows, the author's
 word for that card.
@@ -697,7 +697,8 @@ def tool_versions():
 
 def heavy_result(root, rec, limit=TIME_LIMIT, author_allows=False, at=None):
     """main's M83: (the result file's content, or None, and why not). The author's machine reruns a heavy card at its
-    sealed commit, with no wrap, by the author's choice; a card of another seat only with the author's word"""
+    sealed commit, with no wrap, by the author's choice; a card of another seat only with the author's word. [ADDED
+    2026-11-29, main's M95] The result records the limit it ran under, in seconds"""
     if rec.get("seat_code") != CF.QS.MAIN_CODE and not author_allows:
         return None, ("%s is %s's card, not main's: it is rerun here only at the author's word (--author-allows)"
                       % (rec.get("id"), rec.get("seat_code")))
@@ -713,11 +714,28 @@ def heavy_result(root, rec, limit=TIME_LIMIT, author_allows=False, at=None):
                        "sha256": CF.HEX16.search(f["decisive script"]).group(1) if m else None},
             "decisive": res.get("decisive"), "control_exit": res.get("control_exit"), "guard": res.get("guard"),
             "versions": dict(res.get("versions") or {}, **tool_versions()),
-            "at": at or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "at": at or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "limit": limit,
             "status": res["status"], "reasons": res["reasons"]}, None
 
 
+def _limit(argv):
+    """(main's M95) the --limit given, in seconds, or TIME_LIMIT; None when it is given with no value or is not a whole
+    number of seconds above 0"""
+    if "--limit" not in argv:
+        return TIME_LIMIT
+    i = argv.index("--limit") + 1
+    v = argv[i] if i < len(argv) else ""
+    return int(v) if v.isascii() and v.isdigit() and int(v) > 0 else None
+
+
 def main(argv):
+    # ADDED 2026-11-29 (main's M95): --limit is read for the heavy path too, which ran under TIME_LIMIT whatever was given
+    # (Q0049 ran past 1800 seconds on the author's machine); a --limit with no value, or not a whole number of seconds
+    # above 0, is refused, as the other commands refuse a flag with no value
+    limit = _limit(argv)
+    if limit is None:
+        print("refused: --limit needs a value, a whole number of seconds above 0", file=sys.stderr)
+        return 2
     if "--heavy-result" in argv:                 # main's M83: on the author's machine
         cid = argv[argv.index("--heavy-result") + 1]
         qdir = pathlib.Path(argv[argv.index("--queue-dir") + 1]) if "--queue-dir" in argv else None
@@ -727,7 +745,7 @@ def main(argv):
             print("no record of %s under --queue-dir DIR/cards" % cid)
             return 1
         rec = json.loads(f.read_text(encoding="utf-8"))
-        out, why = heavy_result(root, rec, author_allows="--author-allows" in argv)
+        out, why = heavy_result(root, rec, limit=limit, author_allows="--author-allows" in argv)
         if out is None:
             print("refused: %s" % why)
             return 1
@@ -738,7 +756,6 @@ def main(argv):
         return 0 if out["status"] == "REPRODUCED" else 1
     rec = json.loads(pathlib.Path(argv[argv.index("--record") + 1]).read_text(encoding="utf-8"))
     root = pathlib.Path(argv[argv.index("--root") + 1]) if "--root" in argv else ROOT
-    limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else TIME_LIMIT
     card = subprocess.run(["git", "show", "%s:%s" % (rec["commit"], rec["card_path"])], cwd=root, capture_output=True,
                           text=True)
     if card.returncode != 0:
