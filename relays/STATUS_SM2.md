@@ -203,3 +203,4 @@ Q0107: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict 
 Q0106: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0093: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0086: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0103: EXPECT f15b7763; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
