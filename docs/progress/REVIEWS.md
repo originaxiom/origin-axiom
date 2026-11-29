@@ -9527,3 +9527,15 @@ control.
 - [ ] R90-5: main's push to main prints the review's count in the same command, and a review is opened at 34 (owner: cc; source: B2020, the fifth late opening)
 
 **anchor-commit: `a2229a93f`**
+
+## Review 91 (opened 2026-11-29)
+
+- **held head:** `c2cedf651`
+- **plants, SHA-256:** `ae11e92713855ccb245bf945d2ff0c0fe8fe0127d4c8fbd8daceb3924588eef9`
+
+Opened at the 28th merge since Review 90's anchor `a2229a93f`, before the gate's 34 (R90-5 met in its first window). The
+window: the framework's landings of M88 to M97 (a seat's withdrawal, a premise ended unbanked, the landing's LATEST line,
+a re-offer, a settled split's landing, a heavy rerun's limit, Review 90's findings in the queue's code, the review-opened
+gate), main's settlements of five splits, main's two refiled cards and its two withdrawals, and B2020. Three cold readers
+read a git-archive copy of the held head with nine sealed plants; the trial's arcs and the plant ledger are not read.
+

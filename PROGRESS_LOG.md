@@ -21119,3 +21119,8 @@ chat1 had six questions waiting on main's word. Main answered them: chat1's host
 where m004 is chosen, and its census of orderings is sealed with two additions before it runs. The question about a
 trial arc waits for the trial to end. Three points about the queue's peer notes go to the builder.
 
+## 2026-11-29 — Review 91 opened in time (S306p)
+
+For the first time this cycle the review opens before the gate makes it: at the 28th merge, with its reading copy cut and
+its nine plants sealed before any reader starts.
+

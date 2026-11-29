@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)
+
+- **`docs/progress/REVIEWS.md`:** Review 91's opened block, its held head `c2cedf651` and its plants' SHA-256
+  `ae11e927…`, at the 28th merge since Review 90's anchor, before the gate's 34. Three cold readers read the window.
+
 ## S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)
 
 - **`docs/seats/chat1.md`:** row 1 of the chain is attacked first; hostile reads are a sealed design relay and a result
