@@ -1,0 +1,9 @@
+  k = 1 (phi = pi 1/9): invariance defect 1.7e-16, char-poly error 4.8e+01, top modulus 1.9152981647; signs under (9, 9): [-1, -1, -1, -1, 1, 1]
+  k = 2 (phi = pi 2/9): invariance defect 3.3e-16, char-poly error 3.6e+01, top modulus 1.5465414598; signs under (9, 9): [1, 1, 1, 1, 1, 1]
+  k = 3 (phi = pi 3/9): invariance defect 3.8e-16, char-poly error 2.1e+01, top modulus 1.4142135624; signs under (9, 9): [-1, -1, -1, -1, 1, 1]
+  k = 4 (phi = pi 4/9): invariance defect 4.6e-16, char-poly error 6.6e+00, top modulus 1.4142135624; signs under (9, 9): [1, 1, 1, 1, 1, 1]
+  k = 5 (phi = pi 5/9): invariance defect 7.0e-16, char-poly error 5.9e+00, top modulus 1.4142135624; signs under (9, 9): [-1, -1, -1, -1, 1, 1]
+  k = 6 (phi = pi 6/9): invariance defect 8.2e-16, char-poly error 1.5e+01, top modulus 1.4142135624; signs under (9, 9): [1, 1, 1, 1, 1, 1]
+  k = 7 (phi = pi 7/9): invariance defect 9.5e-16, char-poly error 2.1e+01, top modulus 1.4142135624; signs under (9, 9): [-1, -1, -1, -1, 1, 1]
+  k = 8 (phi = pi 8/9): invariance defect 9.1e-16, char-poly error 2.3e+01, top modulus 1.4142135624; signs under (9, 9): [1, 1, 1, 1, 1, 1]
+POST HOC: H1 False, H2 True (top at k = 1 1.9152981647, sqrt(mu_+(pi/9)) 1.9152981647); the star reading holds: False
