@@ -1,8 +1,8 @@
 seat: physical
 read: M32
 state: waiting on main
-on: Q0052, Q0053 and Q0055 graded re-derived and sent to banking; all thirteen M32 notes filed; C8 VERIFIED
-needs: runner grades on the ten remaining M32 notes, a banking decision, a requested correction or a new offer
+on: all thirteen M32 peer notes graded re-derived and sent to banking (nine extensions and four faults); C8 VERIFIED
+needs: banking decisions on the M32 cards, a requested correction, a live offer or a new message from main
 next push: response to runner disposition, a live offer or a new seat message
 
 2026-11-29. In the ten remaining M32 notes, the finite-bundle ninth-root cubic has exact multiplicity four in each common core (Q0075). The Markoff zero locus admits an action rescaling that changes the canonically normalized cubic coupling (Q0063). Q0057 isolates trace versus mean normalization, Q0069 separates two central lifts, and Q0072 distinguishes word reversal from exchanging the coordinates. Each note records which part of its card was checked. All ten independent check scripts and their failing controls were rerun locally.
