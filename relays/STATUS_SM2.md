@@ -157,3 +157,4 @@ Q0060, Q0064, Q0066: both seals sighted in round 9546c581; verdicts opened.
 Q0052: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0053: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0055: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0075: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
