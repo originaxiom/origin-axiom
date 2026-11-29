@@ -24,7 +24,7 @@ the words σC², σC, Cσ, C²σ, CσC and C²σC², and the sector polynomials 
 | classes of subgroups | 45 | 100 |
 | (a) p_neutral(2x)/2^d = (x² − 9) x S(x), the whole's form | **4** | **8** |
 | (b) every charged mode paired, not in that form | 10 | 28 |
-| (c) neither | 31 | 64 |
+| (c) neither | 31 | 64 [corrected 2026-11-29 (Q0006's banking, both banking seats' counts): each count includes the two classes whose charged sector is empty, H of index 1 and 2; of the others, 29 and 62 do not pair. The (b) row's 10 and 28 are exactly the classes with p_neutral(2x)/2^d = S(x)] |
 | the whole's stabiliser ⟨C⟩ | (a); index 72, C fixes 3 | (a); index 648, C fixes 3 |
 | the classes in (a): \|H\| | 3, 9, 12, 36 | 3, 9, 12, 27, 36, 81, 108, 324 |
 
@@ -41,7 +41,7 @@ the words σC², σC, Cσ, C²σ, CσC and C²σC², and the sector polynomials 
 ## What the whole does, read in its own terms
 
 - **The halving is not the group's.** The same group, with the same six moves, halves in the whole's form on fewer than one
-  coset space in ten. On most of them (69% at mod 27, 64% at mod 81) the charged modes do not even pair.
+  coset space in ten. On most of them (69% at mod 27, 64% at mod 81) the charged modes do not even pair [corrected 2026-11-29 (Q0006's banking): those shares count two classes at each level that have no charged modes; of the coset spaces with charged modes, 29 of 43 and 62 of 98 do not pair].
 - **The whole's own orbit is among the few that halve, and every other one that does is a quotient of it** (post hoc).
 - **What they share,** in the cases run: ω's exchange fixes exactly three points, and the order-6 character is not trivial
   on the stabiliser. With B2009, the stabiliser is what decides.

@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p MAIN'S Q0006 REFILED: ITS CATEGORIES' DEFINITIONS RESTATED AS COUNTED; B2016'S TABLE CORRECTED (P-885) (2026-11-29)
+
+- **`relays/claims/CLAIM_2026-11-29_B2016_main_refile.md`** (refiles Q0006): the categories (b) and (c) defined as
+  B2016's code counts them; the computation, its decisive lines and its headline unchanged.
+- **`frontier/B2016_*/FINDINGS.md`:** dated corrections: the (c) counts include the two classes with no charged modes;
+  of the others, 29 of 43 and 62 of 98 do not pair; (b) is exactly the classes with p_neutral(2x)/2^d = S(x).
+
 ## S306p TWO SPLITS SETTLED RETURNED: MAIN'S OWN Q0006 (ITS CATEGORIES LINE) AND AGY'S Q0093 (ONE COEFFICIENT) (P-885) (2026-11-29)
 
 - **`queue/SETTLEMENTS.json`:** Q0006 (main's B2016 card) RETURNED: both banking seats count its categories, by its own

@@ -21218,3 +21218,9 @@ filing its own work.
 Main's own card on the null control was returned: its count of the categories did not follow its own definitions,
 though its headline holds. Main refiles it. A card of agy's was returned for one coefficient off by a factor of two.
 
+## 2026-11-29 — Main's own returned card refiled (S306p)
+
+Main's card on the null control said its categories one way and counted them another. The definitions are restated as
+counted, the arc's table is corrected where it counted two classes with no charged modes as not pairing, and the card
+is refiled. Nothing it claims changes.
+
