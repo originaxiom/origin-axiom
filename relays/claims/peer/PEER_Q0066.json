@@ -1,0 +1,17 @@
+{
+ "card": "Q0066",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0066/q0066_check.py",
+  "sha256": "df01558822cd5549",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0066/q0066_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0066/q0066_check.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "aa55495a8b2f1566"
+ },
+ "note": "Recomputed in other code on two of the card's five parts, the two this seat chose. Q1: by group orders (Schreier-Sims) on the tower O_{3^k} (this seat's reading of the masked start: the orbit of (3, 3, 3) on x^2 + y^2 + z^2 = xyz mod 3^k, divided by 3), |G_2| = 24 and the kernel orders are 3^2, 3^2, 3^3 at k = 3, 4, 5, the card's step ranks 2, 2, 3 if each kernel is elementary abelian, which is not tested here; an attempt at k = 6 (52 488 points), outside the committed script, ran out of memory and left no record. The card's seven ranks do sum to 40, as |G_9| = 24 * 3^40 needs. Q2: on the first of several largest <L, R>-orbits over (0, 0, 0) mod p, the six-move walk (L, R, X and inverses, not defined in this copy) has largest eigenvalue below 6 equal to 2 sqrt(5 + 4 cos(pi/M)) within 1e-9 at M = 3, 5, 7, 11, 13 (mod p^3) and M = 9, 25 (mod 81, 625), every move keeping the object. The moves, the object and M = p^(k-2) are this seat's readings, from its slow-rate check of 2026-11-28, written from two other cards; the card masks its values of M. Disclosed: that earlier run had already printed these rates at mod 27, 125, 343, 81 and 625, and had found M = p not fitting at 81 and 625, so the reading M = 9, 25 came after it and only mod 1331 and 2197 are new; the condition was committed before this script's one run, nothing changed after it. Not checked: elementary abelian kernels, d_6 to d_9 and the degree-2 jets; the character halving, the Clifford spans and the 17 498 modes at mod 729; the mod-81 ceiling freeze over mod 243; the Weyl and quartic norms on X_omega; the overlap ceilings; the frustration-leaf spectra; the other largest orbits; the card's controls. The control plants one wrong input per part (R left out of the group; X^-1 left out of the walk); the second is caught by the top-eigenvalue guard, not by the rate comparison, and the sum to 40 is a constant."
+}

@@ -1,0 +1,17 @@
+{
+ "card": "Q0064",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0064/q0064_check.py",
+  "sha256": "62573ffc4c1b89d8",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0064/q0064_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0064/q0064_check.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "c94203ba0ce0e94b"
+ },
+ "note": "Recomputed in other code on the card's definitions line (its effect line is masked here); L(x,y,z) = (x, z, xz - y), R(x,y,z) = (z, y, yz - x) and W_+ = L + R are this seat's readings, which the card names without writing out. P1 holds: O_81 has 648 points, |G_81| = 1944, and <L^2, R^2> is abelian, normal, of order 324 and Z/18 x Z/18; L^18 sends (3, 3, 3) to (3, -3, -3). P3 holds: V_3 vanishes on (+-1)^3. P4 holds: on the modes new at mod 243 the top eigenvalue modulus of W_+ is 1.52187373, the card's 1.5218737, below 1.9152982. P2 fails as this seat read it, and the decisive verdict line reads False: it took the odd-spin sector as the functions odd under L^18 alone and required L^18 central, which the card does not claim; L^18 is not central, so that sector is not invariant (W_+ compressed to it tops at 1.6092232339). The card's placement of 1.915298165 at pi/9 as the top of the spin-odd sector is checked and failed on that reading. Line P2*, post hoc, shows only that 1.9152981647 occurs in W_+'s spectrum on l^2(O_81), four times. A second reading, post hoc and given with its value by the cold referee read before this seat ran it (q0064_posthoc.py, committed before its run): L^18 and R^18 generate a free normal Klein group, and on the complement of its invariant functions (dimension 486) the top is 1.9152981647, four times. So the fault is this seat's reading, not the card's; finding extended. Not checked: which group G_81 / torus (order 6) is and whether it splits; w_5 = phi + 1/2; the Bloch identity and its moduli; the honeycomb bijection; the Euler collapse and growth at p = 5, 7; the Markoff flow; the circulant locking and (P, T) splitting; the card's controls. Disclosed: run 1 stopped in P4 (a solver did not converge; now dense), run 2 in P2* (an unassigned array); the condition unchanged. The control plants one wrong input in P1, P2 and P4; P1's leaves 648 and 1944 unchanged, P4's is caught only by the 1e-6 match, P3 has no input."
+}
