@@ -1,0 +1,22 @@
+{
+ "card": "Q0080",
+ "card_commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, rebuilds every object the refiled card now defines and finds each value it states. Integer part, over all Z^3: a reduced point of x^2 + y^2 + z^2 = xyz (its largest |coordinate| not lowered by the Vieta move) has its two smaller |coordinates| X <= Y with X^2 >= (X - 2) Y^2, or x = y = 0, so X <= 3, and a finite search gives the reduced points (0,0,0) and (3,3,3) up to an even number of signs. Every solution therefore descends to one of those, and the mixed-sign ones to (3,-3,-3), (-3,3,-3), (-3,-3,3) (34 each among the 137 with |coordinates| <= 400, all with 0 or 2 negative entries, |g v| = g |v| without exception), cycled by R^-1 L. At (3,3,3) with the Jacobians as written: diag(U^dag W_+ U) = 14/3, 5/3, 5/3 and eig(W_pm) = 2, 6, 8, exactly. x_i = X_i / sqrt 2 gives lam_Mark^2 = 1/8. The Wick self-energy as written, on G = a I + b (J - I): G_iso = 2 I solves at lam^2 = 1/8; along the isotropic branch d F_off / d b vanishes at lam^2 = 1/8, the bifurcation. At lam^2 = 1/8 the only positive-definite b != 0 solution is (a, b) = (1.844919641432, 0.280537950477), t = 0.1520597126167, the quintic's root in (0, 1), g_0/g_2 = 1.537985. 2I has 120 elements, S_-2 has 120 pairs, the two-body fractions over S_-2^2 are exactly the card's (1/15, 0, 0, 2/15, 2/15, 0, 2/5, 2/15, 2/15; -phi, -1, +1/phi forbidden), and the three-body counts over S_-2^3 are {18, 12, 6, 41, 38, 12, 51, 41, 6}/225. On X_omega, with this seat's own q-series z(w), the even shells have G_ev[1,1] = G_ev[2,2] (4e-19) and G_ev[0,0]/G_ev[1,1] = 5.131145, stable to 1e-14. The m004 spinor as written has |psi|^2 proportional to t^2 exp(-4 pi |mu| t), peaking at 2 sqrt(3)/pi = 1.102658 with |mu_min| = 1/(4 sqrt 3) as given. The norm density t^-1 exp(-4 pi |mu| t) is monotone, so the peak is the coordinate amplitude's, as the card's parenthesis says. The control drops the distinct-index constraint on (b, e, f): the bifurcation moves off 1/8, exit 1. Scope: |mu_min| and the spinor's form are taken from the card, not derived here.",
+ "script": {
+  "path": "relays/claims/banking/q0080_own.py",
+  "sha256": "3624fa5346d9a1c2",
+  "run_as": "python3 relays/claims/banking/q0080_own.py",
+  "control": "python3 relays/claims/banking/q0080_own.py --plant-oneside"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "99ea7926910d64a1"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0085",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, rebuilds every object the card defines and finds each value it states. Forms: (1/2) e*^T G e* = 4/15 and (1/2) e'*^T G' e'* = 2/15; 2 u^2 = 4 has no unit solution mod 15 and the solutions 5, 18 mod 23; the reduced forms number 1, 1, 1, 1, 2, 3 for D = 3, 7, 11, 19, 15, 23; u^2 = 1 mod 15 at {1, 4, 11, 14}; M_{p_2}^T G M_{p_2} = 2 G' and M_{p_2}^-1 e* = e'*. At tau(p_2) = (1 + i sqrt 15)/4, at 50 digits, the 3 x 5 CRT theta matrices have ranks [3, 2] for (L_15, L'_15), whether each lattice takes its own dual generator or both take e'* as the series is written; E_{p_2} and O_{p_2} have rank 2 each. The homogeneous pair: [P_flip, H_k] = 1e-51 and det_CP = 0 at 50 digits, the parity wall. The Jacobi-Heisenberg pair: det_CP = -0.006211197, J = 0.002428374 (ascending eigenbases); the reflection (X_3, Z_3, X_5) -> (X_3^T, conj Z_3, X_5^T) keeps both. At tau(bar p_2) with conj Z_3, det_CP = +0.006211197 and J = -0.002428374, so J(p_2) + J(bar p_2) = 0, the one-bit torsor. Ten Haar U(3) x U(5)^2 scramblings move det_CP and J by at most 1.4e-16. Cl(16) from 16 gamma matrices: on S_16^+ the Casimirs of so(13) (78 generators), so(3) (3) and the (13, 3) part (39) are exactly 78/4, 3/4 and 39/4 times the identity, so so(16) = 78 + 3 + 39 and with S_16^+ (128) the dimension is 248; the roots are 112 + 128 = 240, and the spinor pairs summing to a D_8 root number 3 584 = 128 x 28. The control keeps Z_3 unconjugated at tau(bar p_2): the flip fails, exit 1. Scope: 'Weil indices r = 8, r' = 4' is read as twice the numerators 4 and 2 of the two norms; the card gives no other definition.",
+ "script": {
+  "path": "relays/claims/banking/q0085_own.py",
+  "sha256": "941d13c8ca9e5f69",
+  "run_as": "python3 relays/claims/banking/q0085_own.py",
+  "control": "python3 relays/claims/banking/q0085_own.py --plant-noconj"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "d38b85a86fcadfb6"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

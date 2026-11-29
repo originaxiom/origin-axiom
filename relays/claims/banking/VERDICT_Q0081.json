@@ -1,0 +1,22 @@
+{
+ "card": "Q0081",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned on one statement; everything else the refiled card now defines holds on this seat's own code. Holds: O_81 (648 points) has |G_81| = 1 944; <L^2, R^2> is abelian, normal, of order 324; L^18 (3,3,3) = (3,-3,-3) mod 81. The honeycomb map (par, a, b) -> L^(2a) R^(2b) r_par is a bijection onto O_81, and all four transition rules hold exactly. With M_10 and M_01(phi) as written, det(mu I - M_01 M_10) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2 symbolically (t = e^(i phi)), and sqrt(max |mu|) at phi = pi/9 is 1.915298165 = sqrt(w_9 + sqrt(w_9^2 - 4)). That value is an eigenvalue modulus of L + R on O_81 to 3.6e-15, which settles what this seat's Q0064 verdict found missing: the operator is L + R. V_3 = 0 mod 3 on {1, 2}^3. O_243's classes under the normal closure of (LR)^3 and (R^-1 L)^3 number 648. Dilation by 28 preserves O_243 and commutes with L and R, giving 1 944 cosets; on their omega- and omega^2-twisted functions L + R has largest eigenvalue modulus 1.5218737 < 1.9152982, which is the card's rate. Its largest singular value is 2, so 'singular' in 'singular/bipartite rate' is not it. The rotation-averaged S_cov is diagonal in C's Fourier basis, with neutral / charged = (4s + 6)/(s + 6) -> 4 exactly. Real circulants have equal q = 1, 2 moduli. H_chiral at (3,3,3) has C-sector eigenvalues 66, 30 + 7 sqrt 3, 30 - 7 sqrt 3. Returned: the card calls the six wavevectors odd under the half-period translation (a, b) -> (a + 9, b + 9), which multiplies the character by (-1)^(q_1 + q_2). (1, 1) and (-1, -1) are even, so only four of the six are odd. The shell's own transitions take (1, 0) to (1, 1), so it mixes the two parities, and 'placing the ninth-root rate in the half-period translation-odd Fourier sector' is false as written. The rate is the shell's; the parity label is not. The control flips M_01's first weight to exp(+i phi q_1): the determinant leaves the formula, exit 1. To refile: the sector named by what the six wavevectors share, or the claim restricted to the four odd ones with the even pair accounted for.",
+ "script": {
+  "path": "relays/claims/banking/q0081_own.py",
+  "sha256": "007f71cf7bb97998",
+  "run_as": "python3 relays/claims/banking/q0081_own.py",
+  "control": "python3 relays/claims/banking/q0081_own.py --plant-weight"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "cd286d345aae6576"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
