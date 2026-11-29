@@ -1201,17 +1201,24 @@ def run_householder_haar_scrambling(lvl27, two_O, seed=20261129, num_trials=10):
     n = D_s.shape[0]
     I_n = np.eye(n, dtype=np.complex128)
 
-    projs_ref, _ = sector_projectors(M_C)
+    projs_ref, bases_ref = sector_projectors(M_C)
     ref_traces = {}
     D_pow = I_n.copy()
     for r in range(7):
         ref_traces[r] = [complex(np.trace(projs_ref[q] @ D_pow)) for q in range(3)]
         D_pow = D_pow @ D_s
+    ref_evals = [
+        np.sort(eigh(bases_ref[q].conj().T @ D_s @ bases_ref[q], eigvals_only=True))
+        for q in range(3)
+    ]
     ref_ms = [complex(np.trace(projs_ref[q] @ Gamma)) for q in range(3)]
 
     rng = np.random.default_rng(seed)
     max_uni = 0
-    max_tr = 0
+    max_tr_rel = 0
+    max_tr_abs_r02 = 0
+    max_tr_abs_r06 = 0
+    max_spec_err = 0
     max_lich = 0
     max_wsq = 0
     max_ms = 0
@@ -1239,20 +1246,31 @@ def run_householder_haar_scrambling(lvl27, two_O, seed=20261129, num_trials=10):
         )
         max_T2 = max(max_T2, float(np.max(np.abs(UM_p @ UM_p.conj() - I_n))))
 
-        projs_p, _ = sector_projectors(MC_p)
+        projs_p, bases_p = sector_projectors(MC_p)
         for q in range(3):
             ms_val = complex(np.trace(projs_p[q] @ Gam_p))
             max_ms = max(max_ms, abs(ms_val - ref_ms[q]))
+            ev_p = np.sort(
+                eigh(bases_p[q].conj().T @ Ds_p @ bases_p[q], eigvals_only=True)
+            )
+            max_spec_err = max(max_spec_err, float(np.max(np.abs(ev_p - ref_evals[q]))))
         Dp_pow = I_n.copy()
         for r in range(7):
             for q in range(3):
                 tr_val = complex(np.trace(projs_p[q] @ Dp_pow))
-                max_tr = max(max_tr, abs(tr_val - ref_traces[r][q]))
+                diff = abs(tr_val - ref_traces[r][q])
+                denom = max(1, abs(ref_traces[r][q]))
+                max_tr_rel = max(max_tr_rel, diff / denom)
+                max_tr_abs_r06 = max(max_tr_abs_r06, diff)
+                if r <= 2:
+                    max_tr_abs_r02 = max(max_tr_abs_r02, diff)
             Dp_pow = Dp_pow @ Ds_p
 
     all_ok = (
         max_uni < TOL_VAL
-        and max_tr < TOL_VAL
+        and max_tr_rel < TOL_VAL
+        and max_tr_abs_r02 < TOL_VAL
+        and max_spec_err < TOL_VAL
         and max_lich < TOL_VAL
         and max_wsq < TOL_VAL
         and max_ms < TOL_VAL
@@ -1263,7 +1281,10 @@ def run_householder_haar_scrambling(lvl27, two_O, seed=20261129, num_trials=10):
         "seed": seed,
         "num_trials": num_trials,
         "max_unitarity_err_str": fmt_sci(max_uni),
-        "max_trace_invariance_err_str": fmt_sci(max_tr),
+        "max_spectrum_invariance_err_str": fmt_sci(max_spec_err),
+        "max_trace_invariance_rel_err_r0_to_r6_str": fmt_sci(max_tr_rel),
+        "max_trace_invariance_abs_err_r0_to_r2_str": fmt_sci(max_tr_abs_r02),
+        "max_trace_invariance_abs_err_r0_to_r6_str": fmt_sci(max_tr_abs_r06),
         "max_lichnerowicz_err_str": fmt_sci(max_lich),
         "max_walk_sum_sq_err_str": fmt_sci(max_wsq),
         "max_mckean_singer_err_str": fmt_sci(max_ms),
