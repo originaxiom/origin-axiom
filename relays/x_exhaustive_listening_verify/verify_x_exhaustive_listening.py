@@ -908,7 +908,43 @@ def run_el_3() -> tuple[dict[str, Any], bool]:
                     cnt[s3_of[idx[fn(v)]]] += 1
             for sj, cv in cnt.items():
                 w_sym[si, sj] = mp.mpf(cv) / (sz_rt[si] * sz_rt[sj])
-        evs = sorted((abs(x) for x in mp.eigh(w_sym)[0] if abs(x) < q_mp(599999, 100000)), reverse=True)
+        if ns <= 40:
+            evs = sorted((abs(x) for x in mp.eigh(w_sym)[0] if abs(x) < q_mp(599999, 100000)), reverse=True)
+        else:
+            k_lan = min(ns, 78)
+            v_init = [mp.mpf(((i * 17 + 3) % 23) - 11) for i in range(ns)]
+            vn0 = mp.sqrt(sum(x * x for x in v_init))
+            q_lan = [[x / vn0 for x in v_init]]
+            a_lan: list[mp.mpf] = []
+            b_lan: list[mp.mpf] = []
+            rows_sp = [[(sj, w_sym[si, sj]) for sj in range(ns) if w_sym[si, sj] != 0] for si in range(ns)]
+            for jl in range(k_lan):
+                ql = q_lan[-1]
+                wl = [sum(wv * ql[sj] for sj, wv in rows_sp[si]) for si in range(ns)]
+                if jl > 0:
+                    bprev = b_lan[-1]
+                    qprev = q_lan[-2]
+                    wl = [wl[si] - bprev * qprev[si] for si in range(ns)]
+                av = sum(ql[si] * wl[si] for si in range(ns))
+                a_lan.append(av)
+                wl = [wl[si] - av * ql[si] for si in range(ns)]
+                for qold in q_lan:
+                    ip = sum(qold[si] * wl[si] for si in range(ns))
+                    wl = [wl[si] - ip * qold[si] for si in range(ns)]
+                bv = mp.sqrt(sum(x * x for x in wl))
+                b_lan.append(bv)
+                if bv > p10_mp(-32):
+                    q_lan.append([x / bv for x in wl])
+                else:
+                    break
+            m_lan = len(a_lan)
+            t_lan = mp.zeros(m_lan, m_lan)
+            for il in range(m_lan):
+                t_lan[il, il] = a_lan[il]
+                if il + 1 < m_lan:
+                    t_lan[il, il + 1] = b_lan[il]
+                    t_lan[il + 1, il] = b_lan[il]
+            evs = sorted((abs(x) for x in mp.eigh(t_lan)[0] if abs(x) < q_mp(599999, 100000)), reverse=True)
         lam_num = evs[0]
         lam_closed = w6_bloch_top(mp.pi / mp.mpf(m_val))
         diff = abs(lam_num - lam_closed)
@@ -1206,7 +1242,7 @@ def run_el_3() -> tuple[dict[str, Any], bool]:
 # ---------------------------------------------------------------------------
 # Module EL_4: Sourced Handedness Across 2I, X_omega, and m003/m004 (P-374)
 # ---------------------------------------------------------------------------
-def run_el_4() -> tuple[dict[str, Any], bool, bool]:
+def run_el_4(n_gl: int = 28) -> tuple[dict[str, Any], bool, bool]:
     mp.mp.dps = 35
     # 4A. 2-body antisymmetric cross-trace chi_12 = tr(A1 B2 - B1 A2) on 2I kappa = -2 pairs:
     q5_add = lambda u, v: (u[0] + v[0], u[1] + v[1])
@@ -1329,7 +1365,6 @@ def run_el_4() -> tuple[dict[str, Any], bool, bool]:
         dp_dzb = [sum(omegas_q[(q * a) % 3] * dew_dzb[a] for a in range(3)) * inv_rt3 for q in range(3)]
         return psi_q, dp_dz, dp_dzb
 
-    n_gl = 28
     xs, ws = mp.gauss_quadrature(n_gl, "legendre")
     n2_scalar = [mp.mpf(0)] * 3
     n2_dp = [mp.mpf(0)] * 3
