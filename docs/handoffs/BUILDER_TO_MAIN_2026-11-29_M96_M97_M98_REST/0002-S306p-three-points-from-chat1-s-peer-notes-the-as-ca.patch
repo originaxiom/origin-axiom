@@ -1,0 +1,509 @@
+From ec7d14e21b0c57de9170e1cf29de7a7f78fa1729 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 16:45:32 +0000
+Subject: [PATCH 2/3] S306p three points from chat1's peer notes: the as-card's
+ dependencies, another family seen through, a note's coverage (the framework's
+ thin path; P-885; main's M97)
+
+The run written for the rerun from a note said it depends on the standard library whatever the script imports; a
+note's script may now give depends, each an allowed package, and the run states it. The other-family flag held the
+peer against the card's own seat alone; it now holds it against every seat the card's second computation field names
+(codes, and the seats of the queue's cards named there), and the round's line says which. A note may give covers, the
+card's decisive lines it checks; re-derived stands only when it covers them all, otherwise re-derived in part, and the
+line and the check file give the coverage. Seven tests; each of fourteen rules, taken out, fails one.
+---
+ CHANGELOG.md                   |  17 ++++
+ PROGRESS_LOG.md                |   9 ++
+ docs/views/CONTEXT_RECOVERY.md |   2 +-
+ docs/views/THE_SPINE.md        |   3 +-
+ queue/README.md                |  16 ++++
+ scripts/queue/intake.py        |  19 +++-
+ scripts/queue/peer_note.py     |  90 +++++++++++++++---
+ tests/test_queue_peer_m97.py   | 166 +++++++++++++++++++++++++++++++++
+ 8 files changed, 305 insertions(+), 17 deletions(-)
+ create mode 100644 tests/test_queue_peer_m97.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a266ecee0..a8931ceb3 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,22 @@
+ # Changelog
+ 
++## S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)
++
++- **The as-card's dependencies:** the run written for the rerun from a note said "depends on the standard library"
++  whatever the note's script imports. A note's `script` may now give `depends`, each an allowed package, refused
++  otherwise; the run states it. Without it, the run says the note does not state them. The rerun reads the imports, as
++  before.
++- **Another family, seen through:** a card that is a second computation of another seat's cards (Q0021, Q0023) was
++  checked "from another family" by a peer of that seat's family. The flag now holds the peer's family against the card's
++  seat and every seat the card's `second computation` field names (seat codes, and the seats of the queue's cards named
++  there). The round's line says which seats, and says when a check is not from another family.
++- **A note's coverage:** a note may give `covers`, the card's decisive lines it checks. "Re-derived" stands only when the
++  note covers them all (a `reproduced` note matches them all); otherwise it is "re-derived in part". The line and the
++  check file, which the banking seats read, give the coverage. Banking takes its cards in queue order (M64), so no grade
++  moves a card yet.
++- **The tests:** `tests/test_queue_peer_m97.py`, seven. Each of fourteen rules, taken out, fails a test. The queue's
++  README gives the fields.
++
+ ## S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)
+ 
+ - **The cause, traced in a full run on a fresh clone, by a probe that recorded who put each folder on `sys.path`:**
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index b1d172d0d..7b92099ae 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21154,3 +21154,12 @@
+ settings changed.
+ 
+ 0 of 19.
++
++## 2026-11-29 — A check of a card says how much of it was checked, and by whom (S306p)
++
++**What happened.** A checking seat's note now says which of a card's results it checked, and is counted as an
++independent rederivation only when it checks all of them. A card that rechecks another seat's work is no longer
++counted as checked "from another family" by a seat of that same family. And the record of a check no longer claims its
++script used only the standard library when the note says otherwise.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 30c9151df..688fce435 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)”
+ - “S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)”
+ - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
+ - “S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)”
+ - “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
+ - “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
+-- “S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index c7564cdd8..a12cd87c4 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1586 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1587 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1970,6 +1970,7 @@
+ - — `test_lock_own_modules.py` 
+ - — `test_queue_heavy_limit.py` 
+ - — `test_queue_land_settled.py` 
++- — `test_queue_peer_m97.py` 
+ - — `test_queue_review90.py` 
+ - — `test_queue_review90_rest.py` 
+ - — `test_queue_review90_words.py` 
+diff --git a/queue/README.md b/queue/README.md
+index d66031e62..19c15c412 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -67,6 +67,22 @@
+ entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+ branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+ 
++## A peer note's dependencies, its coverage, and the families it is held against (main's M97)
++
++A peer note (`relays/claims/peer/PEER_<card id>.json`, its schema in `scripts/queue/peer_note.py`) may give two more
++fields, both optional, so that a note written before them still holds:
++- **`script.depends`:** the packages the peer's script depends on, each an allowed one (`the standard library`,
++  mpmath, sympy, numpy, scipy, python-flint, sage, GAP). The run written for the rerun states them; it said "the standard
++  library" whatever the script imported. The rerun itself reads the script's imports, as before.
++- **`covers`:** the card's decisive lines the note checks, by their numbers (1 for the card's first line marked
++  "DECISIVE:"). A note found `reproduced` matches every one of them. A note that would be graded **re-derived** is so
++  only when it covers all of the card's decisive lines; one that covers fewer, or does not say, is graded **re-derived
++  in part**. The round's line and the queue's check file, which the banking seats read, give the coverage.
++
++**Another family** is held against the card's seat and against every seat whose cards the card verifies: the seat codes
++its `second computation` field names, and the seats of the queue's cards (`Q<nnnn>`) named there. A peer of the family
++of a seat whose cards the card verifies is not a check from another family, and the round's line says so.
++
+ ## The round's notices (main's M87 D)
+ 
+ Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 32a7aa648..4ebc260df 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -619,15 +619,26 @@
+                     new_lines.append(e)
+                     entries = entries + [e]
+             res = PN.check(root, note, commit, branch, rec, text or "", entries, limit=limit, prefix=prefix,
+-                           allow_static=allow_static)
++                           allow_static=allow_static, cards=cards)
+             if named and res["ok"] and note.get("peer_code") != named[0]:
+                 res = dict(res, ok=False, reasons=["the note's peer %s is not the offered peer %s" % (
+                     note.get("peer_code"), named[0])])
+             attach(cid)["peer"] = dict(res, branch=branch, commit=commit)
+             if res["ok"]:
+-                _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s" % (
+-                    branch, commit[:9], note["finding"], res["grade"],
+-                    "; a check from another family" if res["other_family"] else ""), at)
++                # CHANGED 2026-11-29 (main's M97 points 2 and 3): the line says the note's coverage of the card's decisive
++                # lines, and, for a card that verifies other seats' cards, which seats the family is held against
++                cov = res.get("covers") or {}
++                part = (" (covering %s of the card's %d decisive lines)" % (
++                    "lines " + ", ".join(map(str, cov["lines"])) if cov.get("lines") else "none stated", cov["of"])
++                    if cov and not cov.get("whole") else "")
++                seen = res.get("verified_seats") or []
++                fam = ("; a check from another family" if res["other_family"] else "") + (
++                    (" than the card's seat and %s, whose cards it verifies" % ", ".join(seen)) if res["other_family"] else
++                    ("; not a check from another family: the peer is of %s, as the card's seat or %s, whose cards it "
++                     "verifies, is" % (PN.family(note["peer_code"]), ", ".join(seen)))) if seen else (
++                    "; a check from another family" if res["other_family"] else "")
++                _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s%s" % (
++                    branch, commit[:9], note["finding"], res["grade"], part, fam), at)
+                 report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
+                 break
+             report.append("%s: the peer note on %s is refused: %s" % (cid, ref, "; ".join(res["reasons"])))
+diff --git a/scripts/queue/peer_note.py b/scripts/queue/peer_note.py
+index 2881a239f..cd194b5ae 100644
+--- a/scripts/queue/peer_note.py
++++ b/scripts/queue/peer_note.py
+@@ -10,9 +10,13 @@
+     peer_code     the peer's seat code (never a name); not the card's own seat
+     finding       reproduced | fault | extended
+     script        {path, sha256 (16 hex), run_as, control}: the peer's own script, at the commit the note is filed at, and
+-                  its failing control, which must fail as a card's does (T1b: exit 1, no traceback)
++                  its failing control, which must fail as a card's does (T1b: exit 1, no traceback). [ADDED 2026-11-29,
++                  main's M97] It may also hold `depends`, the packages the script depends on, each one of the allowed
++                  (card_form.ALLOWED, "the standard library" among them); the run written for the rerun states them
+     decisive      {lines, sha256}: the peer's decisive lines, normalised as the rerun normalises them
+     note          what the peer found, in a few lines
++    covers        [ADDED 2026-11-29, main's M97; optional] the card's decisive lines the note checks, by their numbers in
++                  the card's run (1 for the first line marked "DECISIVE:"), against the card's own count
+ 
+ THE RUNNER'S CHECK. The note is read at the commit that last changed it, on the peer's branch.
+   - Its form, and a peer that is not the card's own seat. The peer's lane is not checked yet: the lanes come with § 8's
+@@ -25,7 +29,15 @@
+ it that it imports, compared by their content; and when it does not reach for the producer's computation another way:
+ none of those files names the producer's decisive script, its folder or a file in it, and no file beside the peer's
+ script is a renamed copy of one of the producer's (`producer_reach`, main's M71 point 1). Otherwise "reran". Only a re-derived note moves a card up the banking
+-queue (§ 9).
++queue (§ 9). [ADDED 2026-11-29, main's M97 point 3] And only when it covers the card's decisive claim, which is all of the
++card's decisive lines: a note found "reproduced" matches them all; any other covers them all only by its `covers`. A note
++that would be re-derived and covers less, or does not say, is graded "re-derived in part". The check records the
++coverage, and the banking seats see it in the queue's check file. Banking takes its cards in queue order (M64 item 13),
++so no grade moves a card today; the grade is what the record and the banking seats read.
++
++THE OTHER FAMILY [ADDED 2026-11-29, main's M97 point 2]. A check is from another family when the peer's family is neither
++the card's seat's nor that of any seat whose cards the card verifies: the seat codes its `second computation` field
++names, and the seats of the queue's cards (Q<nnnn>) it names there. The round's line says which seats those are.
+ 
+ WHAT THE RUNNER CANNOT DO, said plainly. The note sits on a public branch, so the banking seats could read it before they
+ seal their verdicts. Blindness to the peer note is a rule of the banking seat's charter, measured by plants (a planted
+@@ -61,6 +73,9 @@
+ RR = _load("rerun_for_peer", HERE / "rerun.py")
+ PEER_DIR = "relays/claims/peer/"
+ FIELDS = ("card", "card_commit", "peer_code", "finding", "script", "decisive", "note")
++OPTIONAL = ("covers",)                     # main's M97 point 3
++SCRIPT_KEYS = ["control", "path", "run_as", "sha256"]
++SCRIPT_OPTIONAL = ("depends",)             # main's M97 point 1
+ FINDINGS = ("reproduced", "fault", "extended")
+ HEX16 = re.compile(r"[0-9a-f]{16}")
+ 
+@@ -73,7 +88,7 @@
+     if not isinstance(note, dict):
+         return ["the note is not a table"]
+     missing = [f for f in FIELDS if f not in note]
+-    extra = sorted(set(note) - set(FIELDS))
++    extra = sorted(set(note) - set(FIELDS) - set(OPTIONAL))
+     bad = (["fields missing: %s" % ", ".join(missing)] if missing else []) + \
+           (["fields not in the schema: %s" % ", ".join(extra)] if extra else [])
+     if missing:
+@@ -86,9 +101,16 @@
+     if note["finding"] not in FINDINGS:
+         bad.append("finding %r is not one of %s" % (note["finding"], ", ".join(FINDINGS)))
+     s = note["script"]
+-    if not isinstance(s, dict) or sorted(s) != ["control", "path", "run_as", "sha256"] \
++    if not isinstance(s, dict) or sorted(k for k in s if k not in SCRIPT_OPTIONAL) != SCRIPT_KEYS \
+             or not isinstance(s.get("sha256"), str) or not HEX16.fullmatch(s["sha256"]):
+-        bad.append("script is not {path, sha256 (16 hex), run_as, control}")
++        bad.append("script is not {path, sha256 (16 hex), run_as, control} (and depends, if given)")
++    # ADDED 2026-11-29 (main's M97 point 1): the packages the note states its script depends on, each an allowed one
++    elif "depends" in s and (not isinstance(s["depends"], list) or not s["depends"]
++                             or not all(isinstance(x, str) for x in s["depends"]) or len(set(s["depends"])) != len(s["depends"])):
++        bad.append("script's depends is not a list of the packages it depends on, each named once")
++    elif "depends" in s and [x for x in s["depends"] if x not in CF.ALLOWED]:
++        bad.append("script depends on what is not allowed: %s (allowed: %s)" % (
++            ", ".join(x for x in s["depends"] if x not in CF.ALLOWED), ", ".join(CF.ALLOWED)))
+     # ADDED 2026-11-29 (Review 90, M88): the script's fields are written into the card text the rerun reads, so each is one
+     # line (a newline added a field), and its path a relative one inside the repository
+     elif any(not isinstance(s[k], str) or not s[k].strip() or re.search(r"[\r\n]", s[k]) for k in ("path", "run_as", "control")):
+@@ -101,6 +123,13 @@
+         bad.append("decisive is not {lines (one or more), sha256 (16 hex)}")
+     if not isinstance(note["note"], str) or not note["note"].strip() or len(note["note"]) > 2000:
+         bad.append("note is not 1 to 2000 characters of text")
++    # ADDED 2026-11-29 (main's M97 point 3): the card's decisive lines the note checks, by number; held to the card's
++    # count in the check
++    if "covers" in note and (not isinstance(note["covers"], list) or not note["covers"]
++                             or any(type(k) is not int or k < 1 for k in note["covers"])
++                             or note["covers"] != sorted(set(note["covers"]))):
++        bad.append("covers is not the numbers of the card's decisive lines the note checks (1 for the first), each "
++                   "once, in order")
+     if rec is not None and not bad:
+         if note["card"] != rec["id"]:
+             bad.append("the note is for %s, not %s" % (note["card"], rec["id"]))
+@@ -179,16 +208,36 @@
+ def _as_card(note):
+     """the note's run, written as a card the rerun reads"""
+     s, d = note["script"], note["decisive"]
++    # CHANGED 2026-11-29 (main's M97 point 1): the note's own stated dependencies, which the rerun does not read (it reads
++    # the script's imports); the run as it stood said "the standard library" whatever the script imports
++    depends = " and ".join(s["depends"]) if s.get("depends") else "what the note does not state"
+     return ("# CLAIM CARD — the peer's run\n\n"
+-            "- decisive script: %s, SHA-256 %s, depends on the standard library, run as %s, output SHA-256 %s\n"
++            "- decisive script: %s, SHA-256 %s, depends on %s, run as %s, output SHA-256 %s\n"
+             "- decisive lines: %d lines marked \"DECISIVE:\", SHA-256 %s\n- failing control: %s\n"
+-            % (s["path"], s["sha256"], s["run_as"], "0" * 16, d["lines"], d["sha256"], s["control"]))
++            % (s["path"], s["sha256"], depends, s["run_as"], "0" * 16, d["lines"], d["sha256"], s["control"]))
++
++
++def verified_seats(card_text, rec, cards=None):
++    """(main's M97 point 2) the seats whose cards this card verifies: the seat codes its `second computation` field names,
++    and the seats of the queue's cards (Q<nnnn>) named there; the card's own seat is not among them"""
++    field = CF.read(card_text or "")[1].get("second computation", "") or ""
++    seats = set(QS.SEAT_CODE.findall(field))
++    for cid in re.findall(r"\bQ[0-9]{4,}\b", field):
++        other = (cards or {}).get(cid)
++        if isinstance(other, dict) and isinstance(other.get("seat_code"), str):
++            seats.add(other["seat_code"])
++    return sorted(seats - {rec["seat_code"]})
++
++
++def family(code):
++    return code.split("-")[0]
+ 
+ 
+ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=RR.TIME_LIMIT, prefix=None,
+-          allow_static=False):
+-    """{ok, grade, reasons, rerun, other_family}: the runner's check of one note"""
+-    out = {"ok": False, "grade": None, "reasons": form_problems(note, rec), "rerun": None, "other_family": None}
++          allow_static=False, cards=None):
++    """{ok, grade, reasons, rerun, other_family, verified_seats, covers}: the runner's check of one note"""
++    out = {"ok": False, "grade": None, "reasons": form_problems(note, rec), "rerun": None, "other_family": None,
++           "verified_seats": [], "covers": None}
+     if out["reasons"]:
+         return out
+     offered = [e["at"] for e in rec["history"] if e["status"] == "OFFERED"]
+@@ -230,11 +279,30 @@
+             (int(d.group(1)), d.group(2)):
+         out["reasons"].append("the note says reproduced, and its decisive lines are not the card's")
+         return out
++    # ADDED 2026-11-29 (main's M97 point 3): what share of the card's decisive lines the note checks
++    n = int(d.group(1))
++    if "covers" in note and note["covers"][-1] > n:
++        out["reasons"].append("the note covers line %d of the card's decisive lines, and the card has %d"
++                              % (note["covers"][-1], n))
++        return out
++    if note["finding"] == "reproduced" and "covers" in note and note["covers"] != list(range(1, n + 1)):
++        out["reasons"].append("the note says reproduced, which matches every decisive line of the card, and covers %s of %d"
++                              % (note["covers"], n))
++        return out
++    lines = list(range(1, n + 1)) if note["finding"] == "reproduced" else note.get("covers")
++    out["covers"] = {"lines": lines, "of": n, "whole": lines == list(range(1, n + 1))}
+     producer = _files(root, rec["commit"], m.group(1)) if m else set()
+     peer = _files(root, note_commit, s["path"])
+     out["reach"] = producer_reach(root, rec["commit"], m.group(1), note_commit, s["path"]) if m else []
+     out["grade"] = "re-derived" if peer and not (peer & producer) and not out["reach"] else "reran"
+-    out["other_family"] = note["peer_code"].split("-")[0] != rec["seat_code"].split("-")[0]
++    # CHANGED 2026-11-29 (main's M97 point 3): re-derived counts only when the note covers the card's decisive claim
++    if out["grade"] == "re-derived" and not out["covers"]["whole"]:
++        out["grade"] = "re-derived in part"
++    # CHANGED 2026-11-29 (main's M97 point 2): another family than the card's seat's and than every seat whose cards the
++    # card verifies. The line as it stood compared the peer with the card's own seat alone:
++    #     out["other_family"] = note["peer_code"].split("-")[0] != rec["seat_code"].split("-")[0]
++    out["verified_seats"] = verified_seats(card_text, rec, cards)
++    out["other_family"] = family(note["peer_code"]) not in {family(rec["seat_code"])} | {family(c) for c in out["verified_seats"]}
+     out["ok"] = True
+     return out
+ 
+diff --git a/tests/test_queue_peer_m97.py b/tests/test_queue_peer_m97.py
+new file mode 100644
+index 000000000..3d8156a1c
+--- /dev/null
++++ b/tests/test_queue_peer_m97.py
+@@ -0,0 +1,166 @@
++"""2026-11-29 (main's M97; the framework's thin path; register row P-885): three points from chat1's peer notes.
++
++1. The run written for the rerun from a note said "depends on the standard library" whatever the note's script imports;
++   it now states the note's own `depends`, refused when one is not an allowed package.
++2. The other-family flag saw only the card's own seat: Q0021 and Q0023, second computations of fam1-v1-unset-04's cards,
++   were checked "from another family" by a peer of that seat's family. The flag now sees through to the seats whose cards
++   a card verifies (its `second computation` field: seat codes, and queue ids), and the round's line says so.
++3. A note graded re-derived counted whatever share of the card it covered. The note may say which of the card's decisive
++   lines it checks (`covers`); "re-derived" stands only when it covers them all, and is otherwise "re-derived in part";
++   the check, which the banking seats read, records the coverage."""
++import hashlib
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++PT = _load("peer_tests_for_m97", "tests/test_queue_peer_note.py")
++IN, PN, T = PT.IN, PT.PN, PT.T
++TWO = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\nprint('DECISIVE: good = 12')\n"
++       "print('DECISIVE: twice = 24')\n")
++PEER_TWO = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\nn = sum(1 for _ in range(12))\n"
++            "print('DECISIVE: good =', n)\n")
++
++
++def _setup(tmp_path, second="none"):
++    """a producer's card with two decisive lines and the second-computation field given, reproduced and offered"""
++    repo, q = tmp_path / "repo", tmp_path / "queue"
++    repo.mkdir(parents=True)
++    g = PT._g(repo)
++    g("init", "-q", "-b", "seat/a")
++    (repo / "s_good.py").write_text(TWO, encoding="utf-8")
++    g("add", "-A")
++    g("commit", "-q", "-m", "the script")
++    stated = g("rev-parse", "HEAD").strip()
++    n, d = IN.RR.decisive("DECISIVE: good = 12\nDECISIVE: twice = 24\n")
++    text = T._card("a count that holds", "good", h=hashlib.sha256(TWO.encode()).hexdigest()[:16], stated=stated)
++    text = text.replace("- decisive lines: 1 lines", "- decisive lines: %d lines" % n)
++    text = "\n".join(("- decisive lines: %d lines marked \"DECISIVE:\", SHA-256 %s" % (n, d)) if l.startswith("- decisive lines:")
++                     else ("- second computation: %s" % second) if l.startswith("- second computation:") else l
++                     for l in text.split("\n"))
++    (repo / "relays" / "claims").mkdir(parents=True)
++    (repo / "relays" / "claims" / "CLAIM_good.md").write_text(text, encoding="utf-8")
++    g("add", "-A")
++    g("commit", "-q", "-m", "a card")
++    g("update-ref", "refs/remotes/origin/seat/a", "HEAD")
++    cards, log, att, rep, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=PT.CODES,
++                                         at="2026-11-26T12:00:00Z", limit=60, allow_static=True)
++    (cid, rec), = cards.items()
++    assert st == 0 and rec["status"] == "REPRODUCED", rep
++    rec["history"].append({"at": "2026-11-26T13:00:00Z", "status": "OFFERED", "by": "runner",
++                           "note": "offered to %s on seat/p (queue/OFFERS.json)" % PT.PEER})
++    rec["status"] = "OFFERED"
++    IN.write(q, cards, log, att)
++    return repo, q, cid, g, rec
++
++
++def _peer(tmp_path, second="none", other=None, **note):
++    repo, q, cid, g, rec = _setup(tmp_path, second)
++    if other:                                     # another card in the queue, of the seat `other`, as Q0002
++        cards, log = IN.read_queue_dir(q)
++        cards["Q0002"] = dict(json.loads(json.dumps(rec)), id="Q0002", seat_code=other)
++        IN.write(q, cards, log, {})
++    n = PT._note(cid, rec["commit"], script_text=PEER_TWO, finding=note.pop("finding", "extended"))
++    if "depends" in note:
++        n["script"]["depends"] = note.pop("depends")
++    n.update(note)
++    PT._file_note(repo, g, n, script_text=PEER_TWO)
++    cards, _, att, report, status = PT._round(repo, q)
++    assert status == 0, report
++    return cards[cid], att[cid]["peer"], report
++
++
++def test_the_run_written_for_the_rerun_states_the_notes_own_dependencies():
++    n = PT._note("Q0001", "0" * 40)
++    assert "depends on what the note does not state," in PN._as_card(n)
++    n["script"]["depends"] = ["mpmath", "sympy"]
++    card = PN._as_card(n)
++    assert "depends on mpmath and sympy, run as" in card
++    m = IN.CF.SCRIPT.match(IN.CF.read(card)[1]["decisive script"])          # the card form reads it as a card's
++    assert m and m.group(2) == "mpmath and sympy"
++    for bad, words in ((["mpmath", "pandas"], "depends on what is not allowed: pandas"), ([], "is not a list"),
++                       (["mpmath", "mpmath"], "each named once"), ("mpmath", "is not a list")):
++        n["script"]["depends"] = bad
++        assert any(words in b for b in PN.form_problems(n)), (bad, words)
++    n["script"]["depends"] = ["the standard library", "python-flint"]
++    assert PN.form_problems(n) == []
++    n["script"]["other"] = 1
++    assert any("script is not" in b for b in PN.form_problems(n))
++
++
++def test_a_note_covering_every_decisive_line_is_re_derived_and_one_covering_part_is_re_derived_in_part(tmp_path):
++    rec, peer, _ = _peer(tmp_path / "all", covers=[1, 2])
++    assert peer["grade"] == "re-derived" and peer["covers"] == {"lines": [1, 2], "of": 2, "whole": True}
++    assert "graded re-derived;" in [e for e in rec["history"] if e["status"] == "PEERED"][0]["note"] + ";"
++    rec, peer, _ = _peer(tmp_path / "part", covers=[1])
++    assert peer["grade"] == "re-derived in part" and peer["covers"] == {"lines": [1], "of": 2, "whole": False}
++    line = [e for e in rec["history"] if e["status"] == "PEERED"][0]["note"]
++    assert "graded re-derived in part (covering lines 1 of the card's 2 decisive lines)" in line, line
++    rec, peer, _ = _peer(tmp_path / "unsaid")
++    assert peer["grade"] == "re-derived in part" and peer["covers"]["lines"] is None
++    assert "(covering none stated of the card's 2 decisive lines)" in [e for e in rec["history"] if e["status"] == "PEERED"][0]["note"]
++    rec, peer, report = _peer(tmp_path / "beyond", covers=[1, 3])
++    assert rec["status"] == "OFFERED" and any("covers line 3 of the card's decisive lines, and the card has 2" in r
++                                              for r in report), report
++
++
++def test_a_reproduced_note_covers_the_whole_card_and_may_not_say_otherwise(tmp_path):
++    repo, q, cid, g, rec = _setup(tmp_path / "r")
++    n = PT._note(cid, rec["commit"], script_text=TWO, lines="DECISIVE: good = 12\nDECISIVE: twice = 24\n")
++    n["script"]["path"] = "peer/two.py"
++    n["script"].update(run_as="python3 peer/two.py", control="python3 peer/two.py --plant")
++    PT._file_note(repo, g, n, script_text=TWO)
++    cards, _, att, report, _ = PT._round(repo, q)
++    assert att[cid]["peer"]["covers"] == {"lines": [1, 2], "of": 2, "whole": True}, report
++    repo, q, cid, g, rec = _setup(tmp_path / "r1")
++    n = dict(n, card=cid, card_commit=rec["commit"], covers=[1])
++    PT._file_note(repo, g, n, script_text=TWO)
++    cards, _, att, report, _ = PT._round(repo, q)
++    assert cards[cid]["status"] == "OFFERED" and any("says reproduced, which matches every decisive line" in r for r in report)
++    for covers in ([], [0], [2, 1], [1, 1], ["1"], 1, [True]):
++        assert any("covers is not" in b for b in PN.form_problems(dict(n, covers=covers))), covers
++
++
++def test_the_other_family_is_held_against_the_seats_whose_cards_the_card_verifies(tmp_path):
++    rec, peer, _ = _peer(tmp_path / "plain", covers=[1, 2])
++    assert peer["other_family"] is True and peer["verified_seats"] == []
++    # the peer is fam3; the card verifies a fam3 seat's cards: not a check from another family, and the line says why
++    rec, peer, _ = _peer(tmp_path / "through", covers=[1, 2],
++                         second="the independent second computation verifying fam3-v1-high-02 on origin/x: SM-C11")
++    assert peer["other_family"] is False and peer["verified_seats"] == ["fam3-v1-high-02"]
++    line = [e for e in rec["history"] if e["status"] == "PEERED"][0]["note"]
++    assert "not a check from another family: the peer is of fam3, as the card's seat or fam3-v1-high-02, whose cards it " \
++           "verifies, is" in line, line
++    # a seat of a fourth family verified: the peer's family is still another one, and the line names the seat
++    rec, peer, _ = _peer(tmp_path / "fourth", covers=[1, 2], second="verifies fam4-v2-max-01's cards")
++    assert peer["other_family"] is True
++    assert "a check from another family than the card's seat and fam4-v2-max-01, whose cards it verifies" in \
++        [e for e in rec["history"] if e["status"] == "PEERED"][0]["note"]
++
++
++def test_the_round_resolves_a_queue_card_named_in_the_field_to_its_seat(tmp_path):
++    rec, peer, report = _peer(tmp_path / "q", covers=[1, 2], second="recomputes Q0002's count", other="fam3-v1-high-02")
++    assert peer["verified_seats"] == ["fam3-v1-high-02"] and peer["other_family"] is False, report
++
++
++def test_the_seats_a_card_verifies_are_read_from_codes_and_from_the_queues_cards():
++    card = T._card("x", "good").replace("- second computation: none",
++                                        "- second computation: recomputes Q0007 and fam1-v1-unset-04's SM-R581, and Q0999")
++    rec = {"seat_code": "fam2-v5-high-01"}
++    cards = {"Q0007": {"seat_code": "fam5-v1-high-01"}, "Q0008": {"seat_code": "fam6-v1-high-01"}}
++    assert PN.verified_seats(card, rec, cards) == ["fam1-v1-unset-04", "fam5-v1-high-01"]
++    assert PN.verified_seats(card, rec) == ["fam1-v1-unset-04"]                 # without the queue, the codes alone
++    own = card.replace("fam1-v1-unset-04", "fam2-v5-high-01")
++    assert PN.verified_seats(own, rec, cards) == ["fam5-v1-high-01"]           # the card's own seat is not among them
++    assert PN.verified_seats(T._card("x", "good"), rec, cards) == []
+-- 
+2.43.0
+

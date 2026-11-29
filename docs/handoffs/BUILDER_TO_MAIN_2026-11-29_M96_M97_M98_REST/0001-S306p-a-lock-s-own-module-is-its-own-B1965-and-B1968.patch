@@ -1,0 +1,805 @@
+From 392797429cfb92ef5bc8727b603f408983082b83 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 16:41:47 +0000
+Subject: [PATCH 1/3] S306p a lock's own module is its own: B1965 and B1968
+ pass in the full suite (lock-own-modules; P-885; main's M96)
+
+Traced in a full run on a fresh clone. B1968's lock imported reach bare inside its test, and B2003's lock, collected
+after it, had put B2003's folder first on sys.path. B1965's lock imported scan bare, and sys.modules held B1742's,
+loaded by tests/test_b1745 through B1745's frame_locks.py. The seven locks that imported a module of their own folder
+that another arc defines by bare name (B1916, B1917, B1918, B1919, B1921, B1965, B1968) load it by its path under
+their arc's name. The gate lock-own-modules refuses such an import. A root conftest.py, the first to reach the arcs'
+locks, restores mpmath's precision after every test and fails a test that leaves sys.argv, the working directory or
+an arc's module in sys.modules changed. The four tests it caught in a full run are mended (B1422, B1456, B1459,
+B1462). Each rule, taken out, fails a test.
+---
+ CHANGELOG.md                                  |  21 +++
+ PROGRESS_LOG.md                               |   9 ++
+ conftest.py                                   |  58 ++++++++
+ docs/PRACTICES.md                             |  17 +++
+ docs/views/CONTEXT_RECOVERY.md                |   2 +-
+ docs/views/THE_SPINE.md                       |   3 +-
+ .../verification/test_b1916_review_81.py      |  19 ++-
+ .../verification/test_b1917_one_l_function.py |  19 ++-
+ .../test_b1918_the_channel_norm.py            |  19 ++-
+ .../test_b1919_the_channel_norm.py            |  19 ++-
+ .../verification/test_b1921_the_s_shift.py    |  19 ++-
+ .../verification/test_b1965_tradeoff.py       |  19 ++-
+ .../verification/test_b1968_reach.py          |  19 ++-
+ scripts/checks/bare_imports.py                |  71 ++++++++++
+ scripts/gates/gates.py                        |  20 ++-
+ tests/GATE_CONTROLS.json                      |   1 +
+ tests/test_b1422_foundations_reread.py        |  13 +-
+ tests/test_b1456_genesis_v1_3.py              |   6 +-
+ tests/test_b1459_zeros_are_a_theorem.py       |   6 +-
+ tests/test_b1462_seats_harvested.py           |   6 +-
+ tests/test_lock_own_modules.py                | 128 ++++++++++++++++++
+ 21 files changed, 474 insertions(+), 20 deletions(-)
+ create mode 100644 conftest.py
+ create mode 100644 scripts/checks/bare_imports.py
+ create mode 100644 tests/test_lock_own_modules.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 0ac9d5c9b..a266ecee0 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,26 @@
+ # Changelog
+ 
++## S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)
++
++- **The cause, traced in a full run on a fresh clone, by a probe that recorded who put each folder on `sys.path`:**
++  - **B1968's lock** imported `reach` bare inside its test. B2003 defines a `reach` too, and its lock, collected after
++    B1968's, put its folder first on `sys.path`. So B1968's lock ran B2003's `reach`.
++  - **B1965's lock** imported `scan` bare. `tests/test_b1745_the_frame_locks_on_main.py` had loaded B1745's
++    `frame_locks.py`, which imports B1742's `scan`, so `sys.modules` held B1742's.
++- **The mend at the cause:** the seven locks that imported, by bare name, a module of their own folder that another arc
++  defines (B1916, B1917, B1918, B1919, B1921, B1965, B1968) load it by its path under their arc's name, each with a dated
++  note.
++- **The guard, static:** the gate `lock-own-modules` (`scripts/checks/bare_imports.py`) refuses any such bare import.
++  It found the eight before the mend, and none after.
++- **The guard, at run time:** a root `conftest.py`, the first that reaches the arcs' locks. Around every test it:
++  - restores mpmath's precision;
++  - fails a test that leaves `sys.argv` or the working directory changed, restoring them first;
++  - fails a test that replaces an arc's module under its name in `sys.modules`.
++- **What the guard caught, in a full run:** four tests of `tests/` that left state changed, now mended:
++  - B1456, B1459 and B1462 set `sys.argv` for good; they now set it with `monkeypatch`;
++  - B1422 reloaded a bare `verdict`, swapping B291's file into B1027's module; it now loads B291's by its path.
++- **The tests:** `tests/test_lock_own_modules.py`. Each rule of the checker and of the guard, taken out, fails one.
++
+ ## S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)
+ 
+ - **`queue/SETTLEMENTS.json`:** Q0096 (agy-exp's pro-3 tower card) RETURNED: one banking seat rebuilt every value, the
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 37419ec12..b1d172d0d 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21145,3 +21145,12 @@
+ A card of agy-exp's split at banking: one seat rebuilt everything, the other could not reach its largest groups. Main
+ returned it, asking for certificates that would let either seat check those ranks.
+ 
++## 2026-11-29 — Two checks that failed only in the full run are mended at their cause (S306p)
++
++**What happened.** Two arcs' checks passed alone and failed whenever the whole set of checks ran, so every banking of a
++result was refused. Each had loaded a helper by a short name that another arc also uses for a helper of its own, and
++in the full run the other arc's helper was found first. Both now load their own helper by its place. A new check
++refuses any such short name where another arc uses it too. A guard around every test fails one that leaves shared
++settings changed.
++
++0 of 19.
+diff --git a/conftest.py b/conftest.py
+new file mode 100644
+index 000000000..d5f358b6c
+--- /dev/null
++++ b/conftest.py
+@@ -0,0 +1,58 @@
++"""Suite-wide guards over every test, the arcs' locks included (main's M96, 2026-11-29; register row P-885).
++
++tests/conftest.py restores mpmath's precision after each test, but only for the tests under tests/; the arcs' locks,
++frontier/B*/verification/test_b*.py, are collected from beside their arcs and nothing guarded them. In the full suite a
++lock that changed shared state, or took another arc's module of the same name, broke a later one: B1968's lock ran
++B2003's `reach` (main's M96), and every landing was refused on it. This fixture runs outermost, after every other fixture
++of a test has restored what it owns, and:
++  - restores mpmath's precision, as tests/conftest.py does (the E12 class), for every test;
++  - fails a test that leaves sys.argv or the working directory changed (both are restored first, so that the next test
++    is not harmed by it);
++  - fails a test that replaces, under its name in sys.modules, a module of an arc that was there before it: the next test
++    to import that name would take this one's, which is how one arc's module stands in for another's.
++The static half is the gate `lock-own-modules` (scripts/checks/bare_imports.py)."""
++import os
++import sys
++
++import mpmath
++import pytest
++
++
++def _arc_modules():
++    return {n: str(getattr(m, "__file__", None)) for n, m in list(sys.modules.items())
++            if "%sfrontier%s" % (os.sep, os.sep) in str(getattr(m, "__file__", None) or "")}
++
++
++def shared_state_changes(before, after):
++    """the changes a test left, as readers say them: (sys.argv, cwd, {name: file}) before and after"""
++    bad = []
++    if after[0] != before[0]:
++        bad.append("sys.argv was %r and is %r" % (before[0][:3], after[0][:3]))
++    if after[1] != before[1]:
++        bad.append("the working directory was %s and is %s" % (before[1], after[1]))
++    swapped = sorted(n for n, f in before[2].items() if n in after[2] and after[2][n] != f)
++    if swapped:
++        bad.append("sys.modules[%s] was %s and is %s" % (", ".join(swapped[:3]), before[2][swapped[0]], after[2][swapped[0]]))
++    return bad
++
++
++def guard():
++    """the guard around one test, as a generator: the fixture below yields from it, and tests/test_lock_own_modules.py
++    drives it by hand"""
++    before = (list(sys.argv), os.getcwd(), _arc_modules())
++    prec = mpmath.mp.prec
++    yield
++    mpmath.mp.prec = prec
++    after = (list(sys.argv), os.getcwd(), _arc_modules())
++    bad = shared_state_changes(before, after)
++    sys.argv[:] = before[0]
++    if os.getcwd() != before[1]:
++        os.chdir(before[1])
++    if bad:
++        pytest.fail("the test left shared state changed (main's M96; restored for the next test): " + "; ".join(bad),
++                    pytrace=False)
++
++
++@pytest.fixture(autouse=True)
++def _shared_state_unchanged():
++    yield from guard()
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index 68ba8fedf..5ff43a410 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -1067,6 +1067,23 @@
+ landing since the anchor, though a review is to open by the 34th. The count was printed at each push, and no push had to
+ read it (R90-5, main's M93, 2026-11-29).
+ 
++## A lock's own module is its own, and a test leaves shared state as it found it — GATED (`lock-own-modules`) and GUARDED (`conftest.py`)
++
++**The rule.** An arc's lock imports no module of its own folder by bare name when another arc defines a module of that
++name. It loads it by its path, under its arc's name (the `_own` of the seven locks mended at M96). A name only one arc
++defines may still be imported bare. And no test leaves `sys.argv`, the working directory, or an arc's module in
++`sys.modules` changed: the root `conftest.py` fails a test that does, after restoring them for the next. It restores
++mpmath's precision after every test, as `tests/conftest.py` does for the tests under it.
++
++**Why it exists.** In the full suite on a fresh clone the locks of B1965 and B1968 failed, and every landing was refused
++on them (main's M96). Both passed alone.
++- **B1968:** its `import reach` found B2003's `reach.py`, whose folder B2003's lock, collected after it, had put first on
++  `sys.path`.
++- **B1965:** its `import scan` found B1742's `scan`, already in `sys.modules`. `tests/test_b1745_the_frame_locks_on_main.py`
++  loads B1745's `frame_locks.py`, which imports B1742's `scan`.
++
++46 module names are defined by more than one arc. Eight locks imported such a name bare from their own folder.
++
+ ## Carried action items age — GATED (`carry-age`)
+ 
+ **The rule.** At its third carry an action item is resolved (`[x]`), declined with its reason on its line, or waived
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 66452dba7..30c9151df 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)”
+ - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
+ - “S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
+ - “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
+ - “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
+ - “S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)”
+-- “S306p A SPLIT SETTLED VERIFIED IS LANDED, WITH ITS SETTLEMENT AS ITS BANKING RECORD (the framework's thin path; P-885; main's M94) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index ddecbe332..c7564cdd8 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1585 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1586 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1967,6 +1967,7 @@
+ 
+ ## 2026-11-29
+ 
++- — `test_lock_own_modules.py` 
+ - — `test_queue_heavy_limit.py` 
+ - — `test_queue_land_settled.py` 
+ - — `test_queue_review90.py` 
+diff --git a/frontier/B1916_review_81_two_readers_six_planted_faults_and_twelve_mends/verification/test_b1916_review_81.py b/frontier/B1916_review_81_two_readers_six_planted_faults_and_twelve_mends/verification/test_b1916_review_81.py
+index 891cbb34b..53f72ca0e 100644
+--- a/frontier/B1916_review_81_two_readers_six_planted_faults_and_twelve_mends/verification/test_b1916_review_81.py
++++ b/frontier/B1916_review_81_two_readers_six_planted_faults_and_twelve_mends/verification/test_b1916_review_81.py
+@@ -4,6 +4,23 @@
+ HERE = pathlib.Path(__file__).resolve().parent
+ ROOT = HERE.parents[2]
+ sys.path.insert(0, str(HERE))
++def _own(name):
++    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
++    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
++    one of the same name; in the full suite that one stood in for this one."""
++    import importlib.util
++    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
++    if key not in sys.modules:
++        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
++        mod = importlib.util.module_from_spec(spec)
++        sys.modules[key] = mod
++        try:
++            spec.loader.exec_module(mod)
++        except BaseException:
++            del sys.modules[key]
++            raise
++    return sys.modules[key]
++
+ 
+ 
+ def show(rev, path):
+@@ -18,7 +35,7 @@
+ 
+ 
+ def test_each_plant_is_in_the_reading_commit_and_not_in_the_window_head():
+-    import plants as P
++    P = _own("plants")      # CHANGED 2026-11-29 (main's M96); it read: import plants as P
+     assert len(P.PLANTS) == 6
+     for key, kind, path, old, new in P.PLANTS:
+         read, head = show("7d7ab1dfa", path), show("0e637ea9e", path)
+diff --git a/frontier/B1917_the_slope_and_the_kronecker_function_one_l_function_on_the_threads_geodesic/verification/test_b1917_one_l_function.py b/frontier/B1917_the_slope_and_the_kronecker_function_one_l_function_on_the_threads_geodesic/verification/test_b1917_one_l_function.py
+index 5406a6f1f..79e54aa4b 100644
+--- a/frontier/B1917_the_slope_and_the_kronecker_function_one_l_function_on_the_threads_geodesic/verification/test_b1917_one_l_function.py
++++ b/frontier/B1917_the_slope_and_the_kronecker_function_one_l_function_on_the_threads_geodesic/verification/test_b1917_one_l_function.py
+@@ -4,9 +4,26 @@
+ import sys, json, math, pathlib, io, contextlib, warnings
+ HERE = pathlib.Path(__file__).resolve().parent
+ sys.path.insert(0, str(HERE))
++def _own(name):
++    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
++    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
++    one of the same name; in the full suite that one stood in for this one."""
++    import importlib.util
++    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
++    if key not in sys.modules:
++        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
++        mod = importlib.util.module_from_spec(spec)
++        sys.modules[key] = mod
++        try:
++            spec.loader.exec_module(mod)
++        except BaseException:
++            del sys.modules[key]
++            raise
++    return sys.modules[key]
++
+ warnings.simplefilter("ignore")
+ import hecke_value as V
+-import hecke_s2 as H
++H = _own("hecke_s2")      # CHANGED 2026-11-29 (main's M96); it read: import hecke_s2 as H
+ 
+ 
+ def test_the_value_on_the_golden_level_recomputed():
+diff --git a/frontier/B1918_the_channel_norm_is_not_the_l_functions_coefficient_at_a_point_or_on_average/verification/test_b1918_the_channel_norm.py b/frontier/B1918_the_channel_norm_is_not_the_l_functions_coefficient_at_a_point_or_on_average/verification/test_b1918_the_channel_norm.py
+index 203ab7009..9d2d17958 100644
+--- a/frontier/B1918_the_channel_norm_is_not_the_l_functions_coefficient_at_a_point_or_on_average/verification/test_b1918_the_channel_norm.py
++++ b/frontier/B1918_the_channel_norm_is_not_the_l_functions_coefficient_at_a_point_or_on_average/verification/test_b1918_the_channel_norm.py
+@@ -3,9 +3,26 @@
+ import sys, json, math, pathlib, warnings
+ HERE = pathlib.Path(__file__).resolve().parent
+ sys.path.insert(0, str(HERE))
++def _own(name):
++    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
++    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
++    one of the same name; in the full suite that one stood in for this one."""
++    import importlib.util
++    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
++    if key not in sys.modules:
++        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
++        mod = importlib.util.module_from_spec(spec)
++        sys.modules[key] = mod
++        try:
++            spec.loader.exec_module(mod)
++        except BaseException:
++            del sys.modules[key]
++            raise
++    return sys.modules[key]
++
+ warnings.simplefilter("ignore")
+ import numpy as np
+-import step3_norm as S
++S = _own("step3_norm")      # CHANGED 2026-11-29 (main's M96); it read: import step3_norm as S
+ 
+ T = complex(0.5, 1.1180339887498949)
+ CH = [(0.1, 0.0), (0.1, 0.6), (0.3, 0.2), (0.3, 0.8), (0.5, 0.1), (0.6, 0.4), (0.7, 0.2), (0.8, 0.7), (0.9, 0.3), (0.4, 0.9)]
+diff --git a/frontier/B1919_the_channel_norm_is_the_shifted_lattices_kronecker_limit_at_the_kernels_shift/verification/test_b1919_the_channel_norm.py b/frontier/B1919_the_channel_norm_is_the_shifted_lattices_kronecker_limit_at_the_kernels_shift/verification/test_b1919_the_channel_norm.py
+index 11e4395ce..3d275dd61 100644
+--- a/frontier/B1919_the_channel_norm_is_the_shifted_lattices_kronecker_limit_at_the_kernels_shift/verification/test_b1919_the_channel_norm.py
++++ b/frontier/B1919_the_channel_norm_is_the_shifted_lattices_kronecker_limit_at_the_kernels_shift/verification/test_b1919_the_channel_norm.py
+@@ -3,9 +3,26 @@
+ import sys, json, pathlib, warnings
+ HERE = pathlib.Path(__file__).resolve().parent
+ sys.path.insert(0, str(HERE))
++def _own(name):
++    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
++    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
++    one of the same name; in the full suite that one stood in for this one."""
++    import importlib.util
++    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
++    if key not in sys.modules:
++        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
++        mod = importlib.util.module_from_spec(spec)
++        sys.modules[key] = mod
++        try:
++            spec.loader.exec_module(mod)
++        except BaseException:
++            del sys.modules[key]
++            raise
++    return sys.modules[key]
++
+ warnings.simplefilter("ignore")
+ import mpmath as mp
+-import seat_formula as SF, step3_norm as S
++SF, S = _own("seat_formula"), _own("step3_norm")      # CHANGED 2026-11-29 (main's M96); it read: import seat_formula as SF, step3_norm as S
+ 
+ import pytest
+ 
+diff --git a/frontier/B1921_the_ends_shift_under_s_is_the_channel_norms_tau_term_one_invariant_end/verification/test_b1921_the_s_shift.py b/frontier/B1921_the_ends_shift_under_s_is_the_channel_norms_tau_term_one_invariant_end/verification/test_b1921_the_s_shift.py
+index 4101c15ed..d0dbd1c97 100644
+--- a/frontier/B1921_the_ends_shift_under_s_is_the_channel_norms_tau_term_one_invariant_end/verification/test_b1921_the_s_shift.py
++++ b/frontier/B1921_the_ends_shift_under_s_is_the_channel_norms_tau_term_one_invariant_end/verification/test_b1921_the_s_shift.py
+@@ -2,8 +2,25 @@
+ import sys, math, json, pathlib, warnings
+ HERE = pathlib.Path(__file__).resolve().parent
+ sys.path.insert(0, str(HERE))
++def _own(name):
++    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
++    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
++    one of the same name; in the full suite that one stood in for this one."""
++    import importlib.util
++    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
++    if key not in sys.modules:
++        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
++        mod = importlib.util.module_from_spec(spec)
++        sys.modules[key] = mod
++        try:
++            spec.loader.exec_module(mod)
++        except BaseException:
++            del sys.modules[key]
++            raise
++    return sys.modules[key]
++
+ warnings.simplefilter("ignore")
+-import step3_norm as S
++S = _own("step3_norm")      # CHANGED 2026-11-29 (main's M96); it read: import step3_norm as S
+ 
+ 
+ def test_the_shift_recomputed_and_the_plant_fails():
+diff --git a/frontier/B1965_the_tradeoff_searched_alignment_needs_a_real_higgs/verification/test_b1965_tradeoff.py b/frontier/B1965_the_tradeoff_searched_alignment_needs_a_real_higgs/verification/test_b1965_tradeoff.py
+index 36a6255d3..5c9e456e6 100644
+--- a/frontier/B1965_the_tradeoff_searched_alignment_needs_a_real_higgs/verification/test_b1965_tradeoff.py
++++ b/frontier/B1965_the_tradeoff_searched_alignment_needs_a_real_higgs/verification/test_b1965_tradeoff.py
+@@ -5,6 +5,23 @@
+ from fractions import Fraction as Fr
+ HERE = pathlib.Path(__file__).resolve().parent
+ sys.path.insert(0, str(HERE))
++def _own(name):
++    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
++    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
++    one of the same name; in the full suite that one stood in for this one."""
++    import importlib.util
++    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
++    if key not in sys.modules:
++        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
++        mod = importlib.util.module_from_spec(spec)
++        sys.modules[key] = mod
++        try:
++            spec.loader.exec_module(mod)
++        except BaseException:
++            del sys.modules[key]
++            raise
++    return sys.modules[key]
++
+ 
+ 
+ def test_the_kept_runs_hold_no_counterexample():
+@@ -17,7 +34,7 @@
+ 
+ 
+ def test_a_real_higgs_makes_the_two_readings_one():
+-    import scan as SC
++    SC = _own("scan")      # CHANGED 2026-11-29 (main's M96); it read: import scan as SC
+     h = [0.3, -0.8, 0.52]
+     with SC.const_higgs(h):
+         Yu = SC.DL.parts("0.13", 3.0, Fr(1, 5), Fr(2, 5), "up")[2]
+diff --git a/frontier/B1968_frame_cs_channels_never_reach_the_tuned_region_on_a_grid/verification/test_b1968_reach.py b/frontier/B1968_frame_cs_channels_never_reach_the_tuned_region_on_a_grid/verification/test_b1968_reach.py
+index a5cea5963..09faa34db 100644
+--- a/frontier/B1968_frame_cs_channels_never_reach_the_tuned_region_on_a_grid/verification/test_b1968_reach.py
++++ b/frontier/B1968_frame_cs_channels_never_reach_the_tuned_region_on_a_grid/verification/test_b1968_reach.py
+@@ -5,6 +5,23 @@
+ import numpy as np
+ HERE = pathlib.Path(__file__).resolve().parent
+ sys.path.insert(0, str(HERE))
++def _own(name):
++    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
++    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
++    one of the same name; in the full suite that one stood in for this one."""
++    import importlib.util
++    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
++    if key not in sys.modules:
++        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
++        mod = importlib.util.module_from_spec(spec)
++        sys.modules[key] = mod
++        try:
++            spec.loader.exec_module(mod)
++        except BaseException:
++            del sys.modules[key]
++            raise
++    return sys.modules[key]
++
+ 
+ 
+ def test_the_kept_runs():
+@@ -24,7 +41,7 @@
+ 
+ 
+ def test_the_closed_form_with_extracted_channels_is_the_frames_coupling():
+-    import reach as R
++    R = _own("reach")      # CHANGED 2026-11-29 (main's M96); it read: import reach as R
+     RD, Mw, Ys, *_ = R.DL.parts("0.13", 3.0, Fr(1, 5), Fr(2, 5), "up")
+     S = RD["S"]; h = np.array([complex((S[0, 1] - S[1, 0]) / 2), complex((S[0, 0] - S[1, 1]) / 2j), complex((S[0, 1] + S[1, 0]) / 2j)])
+     u, w = R.channels("0.13", 3.0, Fr(1, 5), Fr(2, 5), "up")
+diff --git a/scripts/checks/bare_imports.py b/scripts/checks/bare_imports.py
+new file mode 100644
+index 000000000..c3572c902
+--- /dev/null
++++ b/scripts/checks/bare_imports.py
+@@ -0,0 +1,71 @@
++#!/usr/bin/env python3
++"""The arcs' locks import their own modules as their own (main's M96, 2026-11-29; register row P-885).
++
++An arc's lock, frontier/B<n>_<slug>/verification/test_b*.py, puts its folder on sys.path and imports the modules beside
++it by bare name. A bare import takes the first module of that name: one already imported, or the first folder on
++sys.path that holds it. Other arcs put their folders on sys.path too, and 46 module names are defined by more than one
++arc. In the full suite B1968's `import reach` took B2003's reach, and every landing was refused on it.
++
++THE RULE: a lock imports no module of its own folder by bare name when another arc also defines a module of that name
++(a .py of that name anywhere under another arc's folder). It loads it by its path instead, under a name of its own arc,
++as the seven locks mended at M96 do (their `_own`). A name only one arc defines may still be imported bare.
++
++    python3 scripts/checks/bare_imports.py [--root REPO]      # exit 0 when no lock does; 1 with each that does
++"""
++import ast
++import collections
++import pathlib
++import sys
++import warnings
++
++ROOT = pathlib.Path(__file__).resolve().parents[2]
++
++
++def _bare(tree):
++    """(name, line) of each absolute import in the tree, at any depth: `import a.b` and `from a import b` give a"""
++    for node in ast.walk(tree):
++        if isinstance(node, ast.Import):
++            for a in node.names:
++                yield a.name.split(".")[0], node.lineno
++        elif isinstance(node, ast.ImportFrom) and node.module and node.level == 0:
++            yield node.module.split(".")[0], node.lineno
++
++
++def collisions(root=ROOT):
++    """[(lock, line, name, [the other arcs that define it])]: each bare import, by an arc's lock, of a module of its own
++    folder that another arc also defines"""
++    root = pathlib.Path(root)
++    arcs = collections.defaultdict(set)                       # module name -> the arcs whose folder holds a .py of it
++    for p in root.glob("frontier/*/**/*.py"):
++        arcs[p.stem].add(p.relative_to(root).parts[1])
++    out = []
++    for lock in sorted(root.glob("frontier/B*/verification/test_b*.py")):
++        arc, own = lock.relative_to(root).parts[1], {p.stem for p in lock.parent.glob("*.py")}
++        try:
++            with warnings.catch_warnings():
++                warnings.simplefilter("ignore")
++                tree = ast.parse(lock.read_text(encoding="utf-8"))
++        except (SyntaxError, UnicodeDecodeError):
++            continue
++        for name, line in _bare(tree):
++            others = sorted(arcs.get(name, set()) - {arc})
++            if name in own and others:
++                out.append((str(lock.relative_to(root)), line, name, others))
++    return out
++
++
++def main(argv):
++    root = pathlib.Path(argv[argv.index("--root") + 1]) if "--root" in argv and argv.index("--root") + 1 < len(argv) else ROOT
++    if "--root" in argv and argv.index("--root") + 1 >= len(argv):
++        print("refused: --root needs a value", file=sys.stderr)
++        return 2
++    found = collisions(root)
++    for lock, line, name, others in found:
++        print("%s:%d imports %s bare, which %d other arc(s) define too (%s): load it by its path, under its arc's name"
++              % (lock, line, name, len(others), ", ".join(others[:3]) + (" ..." if len(others) > 3 else "")))
++    print("%d bare import(s) of a lock's own module that another arc defines" % len(found))
++    return 1 if found else 0
++
++
++if __name__ == "__main__":
++    sys.exit(main(sys.argv[1:]))
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index a1e0c6e1f..14ee199eb 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -2793,6 +2793,23 @@
+     return True, f"{n} merges since the last review; Review {num} is open"
+ 
+ 
++def gate_lock_own_modules():
++    """main's M96 (P-885): no arc's lock imports, by bare name, a module of its own folder that another arc also defines.
++    In the full suite such an import took the other arc's module: B1968's `import reach` ran B2003's reach, and every
++    landing was refused. The lock loads its own module by its path, under its arc's name
++    (scripts/checks/bare_imports.py)"""
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("bare_imports_for_gate", os.path.join(
++        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "checks", "bare_imports.py"))   # read at ROOT
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    found = m.collisions(ROOT)
++    if found:
++        return False, "; ".join("%s:%d imports %s bare, which %s define(s) too" % (lock, line, name, ", ".join(o[:2]))
++                                for lock, line, name, o in found[:4]) + (" (+%d)" % (len(found) - 4) if len(found) > 4 else "")
++    return True, "no lock imports its own module bare where another arc defines one of its name"
++
++
+ CARRY_LIMIT = 3                 # at its third carry an item is resolved, declined with its reason, or waived by the owner
+ CARRY_BASELINE_REVIEW = 58      # the items already past the limit when the rule was switched on (B1461); due at Review 59
+ CARRY_BASELINE = frozenset(("R55-1", "R55-2", "R55-4", "R55-6", "R55-7", "R55-9", "R55-12", "R55-13", "R55-14", "R55-15",
+@@ -3774,7 +3791,8 @@
+     "atlas-lexicon-current": gate_atlas_lexicon_current,
+     "supersession-backlinks": gate_supersession_backlinks,
+     "review-fires": gate_review_fires,
+-    "review-opened": gate_review_opened,             # M93 (R90-5): a review opened by the 34th merge
++    "review-opened": gate_review_opened,
++    "lock-own-modules": gate_lock_own_modules,       # M96: a lock's own module, never another arc's of its name             # M93 (R90-5): a review opened by the 34th merge
+     "carry-age": gate_carry_age,
+     "gate-controls": gate_gate_controls,
+     "review-core": gate_review_core,
+diff --git a/tests/GATE_CONTROLS.json b/tests/GATE_CONTROLS.json
+index d8a96ac0c..3901311a0 100644
+--- a/tests/GATE_CONTROLS.json
++++ b/tests/GATE_CONTROLS.json
+@@ -36,6 +36,7 @@
+  "review-core": "tests/test_b1461_governance_delta.py::test_review_core_fails_on_an_entry_without_its_three_lines",
+  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
+  "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
++ "lock-own-modules": "tests/test_lock_own_modules.py::test_the_gate_and_the_command_fail_on_it",
+  "seal-digests": "tests/test_gate_failing_paths.py::test_seal_digests_fails_on_a_digest_that_does_not_recompute",
+  "seal-ledger-current": "tests/test_seal_immutable.py::test_pv6_a_ledger_row_changed_by_hand_is_refused",
+  "seal-provenance": "tests/test_gate_failing_paths.py::test_seal_provenance_fails_on_a_new_seal_without_the_two_halves",
+diff --git a/tests/test_b1422_foundations_reread.py b/tests/test_b1422_foundations_reread.py
+index 783f3c582..62bb81576 100644
+--- a/tests/test_b1422_foundations_reread.py
++++ b/tests/test_b1422_foundations_reread.py
+@@ -27,10 +27,15 @@
+ 
+ 
+ def test_b291_asserts_the_corrected_reading():
+-    sys.path.insert(0, str(ROOT / "frontier" / "B291_scale_extremal"))
+-    import importlib
+-    b291 = importlib.import_module("verdict")
+-    importlib.reload(b291)
++    # CHANGED 2026-11-29 (main's M96): B291's verdict.py loaded by its path under its arc's name. A bare "verdict" took the
++    # module of that name already imported (B1027's) and the reload swapped B291's file into it, under that name, for
++    # every later test. The lines as they stood:
++    #     sys.path.insert(0, str(ROOT / "frontier" / "B291_scale_extremal")); import importlib
++    #     b291 = importlib.import_module("verdict"); importlib.reload(b291)
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("b291__verdict", ROOT / "frontier" / "B291_scale_extremal" / "verdict.py")
++    b291 = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(b291)
+     assert b291.SCALE_AXIS_COINCIDES_WITH_ARITHMETIC is True      # the Meyerhoff manifold IS arithmetic
+     assert b291.SCALE_AXIS_KEEPS_THE_OBJECTS_FIELD is False       # and keeps none of Q(sqrt-3)
+     assert not hasattr(b291, "min_volume_is_arithmetic")          # the misnamed predicate is gone
+diff --git a/tests/test_b1456_genesis_v1_3.py b/tests/test_b1456_genesis_v1_3.py
+index c72ef8255..ca05505c1 100644
+--- a/tests/test_b1456_genesis_v1_3.py
++++ b/tests/test_b1456_genesis_v1_3.py
+@@ -9,8 +9,10 @@
+     m = importlib.util.module_from_spec(spec); sys.modules[name] = m; spec.loader.exec_module(m); return m
+ 
+ 
+-def test_a_word_and_its_reverse_live():
+-    sys.argv = [sys.argv[0], "--quick"]
++def test_a_word_and_its_reverse_live(monkeypatch):
++    # CHANGED 2026-11-29 (main's M96): sys.argv set for the test alone, and restored after it; the guard of the root
++    # conftest.py fails a test that leaves it changed. The line as it stood: sys.argv = [sys.argv[0], "--quick"]
++    monkeypatch.setattr(sys, "argv", [sys.argv[0], "--quick"])
+     V = load("verification/v1_2_own.py", "v1_2_own_b1456")
+     ok, d = V.h1(); assert ok and d["words"] == 8190 and d["failures"] == 0
+     ok, d = V.h5(); assert ok
+diff --git a/tests/test_b1459_zeros_are_a_theorem.py b/tests/test_b1459_zeros_are_a_theorem.py
+index 9eac5e2c0..2713105bb 100644
+--- a/tests/test_b1459_zeros_are_a_theorem.py
++++ b/tests/test_b1459_zeros_are_a_theorem.py
+@@ -25,8 +25,10 @@
+     assert c["pass"] and c["points"] == 12 and all(r["cusp_invariants_V"] >= 1 and r["cusp_invariants_V_eps"] == 0 and r["index_V_eps"] == 0 for r in c["rows"])
+ 
+ 
+-def test_the_word_conjugacy_solver_bites():
+-    sys.path.insert(0, V); sys.argv = [sys.argv[0]]
++def test_the_word_conjugacy_solver_bites(monkeypatch):
++    # CHANGED 2026-11-29 (main's M96): sys.argv set for the test alone (the root conftest.py's guard); it read
++    # sys.argv = [sys.argv[0]]
++    sys.path.insert(0, V); monkeypatch.setattr(sys, "argv", [sys.argv[0]])
+     import geometric_sign as G
+     u = (1, 2, -1, 2); v = (2, -1, 2, 1)                                # v = x^-1 u x
+     assert any(G.ce.reduce_word(c + u + G.ce.inv_word(c)) == v for c in G.conjugators(u, v))
+diff --git a/tests/test_b1462_seats_harvested.py b/tests/test_b1462_seats_harvested.py
+index 00c315c50..012fe2fa9 100644
+--- a/tests/test_b1462_seats_harvested.py
++++ b/tests/test_b1462_seats_harvested.py
+@@ -15,14 +15,16 @@
+     assert d["P_m_is_conj_nM_of_n"] and d["P_n_is_conj_nM_of_m"] and not d["control_P_m_equals_m"] and d["relator_in_PSL_lift"] == "-I"
+ 
+ 
+-def test_the_levels_record_and_the_instrument_on_m2():
++def test_the_levels_record_and_the_instrument_on_m2(monkeypatch):
+     d = json.load(open(os.path.join(V, "levels_count_odd.json")))
+     assert d["agrees_with_sm_B1522"] and [l["unfixed_off_circle"] for l in d["levels"]] == [0, 0, 0, 0, 20, 96]
+     assert [l["invariant_factors"] for l in d["levels"]] == [[], [5], [4, 4], [3, 15], [11, 11], [8, 40]]
+     g = d["golden_M5"]; assert g["unfixed"] == g["unfixed_single_sheet"] == g["single_sheet_total"] == 20 and sorted(g["per_sheet"].values()) == [10, 10]
+     assert len(d["classes"]) == 8 and sum(1 for c in d["classes"] if c["dualising"]) == 4
+     # live, small: the Fox complex at n = 2 and the identity control that caught the arc's one bug
+-    sys.argv = [sys.argv[0]]; lc = load("verification/levels_count_odd.py", "levels_count_odd")
++    # CHANGED 2026-11-29 (main's M96): sys.argv set for the test alone (the root conftest.py's guard); it read
++    # sys.argv = [sys.argv[0]]; lc = load(...)
++    monkeypatch.setattr(sys, "argv", [sys.argv[0]]); lc = load("verification/levels_count_odd.py", "levels_count_odd")
+     cov = lc.Cover(2); assert cov.invariants == [1, 5, 0] or sorted(cov.invariants) == [0, 1, 5]
+     I = cov.induced({"a": "a", "b": "b"}, 1); Mid = cov.induced({"a": "BabbaBAA", "b": "aabABBAbab"}, 1)   # equal in the group
+     z = cov.free[0]; ti = cov.torsion[0][0]
+diff --git a/tests/test_lock_own_modules.py b/tests/test_lock_own_modules.py
+new file mode 100644
+index 000000000..a78c60d97
+--- /dev/null
++++ b/tests/test_lock_own_modules.py
+@@ -0,0 +1,128 @@
++"""2026-11-29 (main's M96; register row P-885): the arcs' locks import their own modules as their own.
++
++B1968's lock imported `reach` bare, inside its test; B2003 defines a `reach` too, and its lock, collected after B1968's,
++put its folder first on sys.path, so in the full suite B1968's lock ran B2003's reach and failed, and every landing was
++refused on it. The seven locks that imported, by bare name, a module of their own folder that another arc defines now
++load it by its path under their arc's name. The checker (scripts/checks/bare_imports.py, the gate `lock-own-modules`)
++finds none on the record; on a tree built here it finds each kind, and passes each twin."""
++import importlib.util
++import os
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("bare_imports_under_test", ROOT / "scripts" / "checks" / "bare_imports.py")
++BI = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(BI)
++sys.path.insert(0, str(ROOT / "scripts" / "gates"))
++import gates  # noqa: E402
++
++OWN = ("def _own(name):\n    import importlib.util\n    s = importlib.util.spec_from_file_location('b1__' + name, HERE / (name + '.py'))\n"
++       "    m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m\n")
++
++
++def _tree(tmp_path, lock, extra=None):
++    files = {"frontier/B1_a/verification/m.py": "X = 1\n", "frontier/B1_a/verification/solo.py": "X = 2\n",
++             "frontier/B2_b/verification/m.py": "X = 3\n", "frontier/B1_a/verification/test_b1_a.py": lock, **(extra or {})}
++    for rel, text in files.items():
++        (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
++        (tmp_path / rel).write_text(text, encoding="utf-8")
++    return tmp_path
++
++
++def test_no_lock_on_the_record_imports_its_own_module_bare_where_another_arc_defines_it():
++    assert BI.collisions(ROOT) == []
++    assert gates.GATES["lock-own-modules"]() [0] is True
++
++
++def test_a_bare_import_of_an_own_module_another_arc_defines_is_found_and_its_twins_pass(tmp_path):
++    head = "import sys, pathlib\nHERE = pathlib.Path(__file__).resolve().parent\nsys.path.insert(0, str(HERE))\n"
++    found = {
++        "at module level": head + "import m\n",
++        "inside a test, as B1968's was": head + "def test_x():\n    import m as M\n    assert M.X\n",
++        "as from-import": head + "from m import X\n",
++        "dotted": head + "import m.sub\n",
++        "another arc's copy in a subfolder": head + "import solo\n",
++    }
++    for i, (case, lock) in enumerate(found.items()):
++        extra = {"frontier/B3_c/verification/referee/solo.py": "X = 4\n"} if "subfolder" in case else None
++        got = BI.collisions(_tree(tmp_path / str(i), lock, extra))
++        assert [(g[0], g[2], g[3]) for g in got] == [("frontier/B1_a/verification/test_b1_a.py", "solo" if extra else "m",
++                                                     ["B3_c"] if extra else ["B2_b"])], (case, got)
++    passes = {
++        "loaded by its path under its arc's name": head + OWN + "M = _own('m')\n",
++        "a name only this arc defines": head + "import solo\n",
++        "a name not of its folder (another arc's, on purpose)": head + "import json, numpy\n",
++    }
++    for i, (case, lock) in enumerate(passes.items()):
++        assert BI.collisions(_tree(tmp_path / ("p%d" % i), lock)) == [], case
++
++
++def test_the_gate_and_the_command_fail_on_it(tmp_path, monkeypatch):
++    root = _tree(tmp_path, "import sys, pathlib\nHERE = pathlib.Path(__file__).resolve().parent\nimport m\n")
++    monkeypatch.setattr(gates, "ROOT", str(root))
++    ok, why = gates.gate_lock_own_modules()
++    assert ok is False and "test_b1_a.py:3 imports m bare" in why
++    r = subprocess.run([sys.executable, "-B", str(ROOT / "scripts" / "checks" / "bare_imports.py"), "--root", str(root)],
++                       capture_output=True, text=True)
++    assert r.returncode == 1 and "1 bare import(s)" in r.stdout
++    r = subprocess.run([sys.executable, "-B", str(ROOT / "scripts" / "checks" / "bare_imports.py"), "--root"],
++                       capture_output=True, text=True)
++    assert r.returncode == 2 and "needs a value" in r.stderr
++
++
++def test_the_seven_mended_locks_load_their_own_module_under_their_arcs_name():
++    for arc, name in (("B1916", "plants"), ("B1917", "hecke_s2"), ("B1918", "step3_norm"), ("B1919", "seat_formula"),
++                      ("B1919", "step3_norm"), ("B1921", "step3_norm"), ("B1965", "scan"), ("B1968", "reach")):
++        lock, = [p for p in ROOT.glob("frontier/%s_*/verification/test_b*.py" % arc) if "_own(" in p.read_text()]
++        assert '_own("%s")' % name in lock.read_text(), (arc, name)
++
++
++def _guard():
++    spec = importlib.util.spec_from_file_location("root_conftest_under_test", ROOT / "conftest.py")
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++def test_the_guard_fails_a_test_that_leaves_shared_state_changed_and_restores_it(tmp_path, monkeypatch):
++    import mpmath
++    import pytest
++    C = _guard()
++    for change, words in ((lambda: sys.argv.append("--left"), "sys.argv was"),
++                          (lambda: os.chdir(tmp_path), "the working directory was"),
++                          (lambda: sys.modules.__setitem__("b1968_probe_mod", sys.modules["os"]), None)):
++        argv, cwd = list(sys.argv), os.getcwd()
++        g = C.guard()
++        next(g)
++        change()
++        if words is None:                               # a new module, not of an arc, changes nothing the guard reads
++            with pytest.raises(StopIteration):
++                next(g)
++            continue
++        with pytest.raises(pytest.fail.Exception) as e:
++            next(g)
++        assert words in str(e.value) and "restored for the next test" in str(e.value)
++        assert sys.argv == argv and os.getcwd() == cwd                # restored before it fails
++    # an arc's module replaced under its name, as B2003's reach stood in for B1968's
++    fake = type(sys)("reach")
++    fake.__file__ = str(ROOT / "frontier" / "B1968_x" / "verification" / "reach.py")
++    other = type(sys)("reach")
++    other.__file__ = str(ROOT / "frontier" / "B2003_y" / "verification" / "reach.py")
++    monkeypatch.setitem(sys.modules, "reach", fake)
++    g = C.guard()
++    next(g)
++    sys.modules["reach"] = other
++    with pytest.raises(pytest.fail.Exception) as e:
++        next(g)
++    assert "sys.modules[reach] was" in str(e.value) and "B2003_y" in str(e.value)
++    # mpmath's precision is restored, not failed on
++    g = C.guard()
++    next(g)
++    prec = mpmath.mp.prec
++    mpmath.mp.dps = 300
++    with pytest.raises(StopIteration):
++        next(g)
++    assert mpmath.mp.prec == prec
+-- 
+2.43.0
+

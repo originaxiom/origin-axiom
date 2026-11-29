@@ -1,0 +1,687 @@
+From 571845e88542c70072c83cb8297743181077f71f Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 16:17:18 +0000
+Subject: [PATCH 3/3] S306p the rest of Review 91's findings in the queue's
+ code mended (the framework's thin path; P-885; main's M98; R91-1)
+
+Each planted first as a failing case in tests/test_queue_review91.py, red on main's code, then mended. Reader A: a card
+settled twice moves by neither entry; the first-peer lines corrected; a boolean decisive count refused; ASCII digits in
+notices; flags given last refused with status 2 in queue_schema, rerun and peer_note; every line separator in a title;
+(strays).json a stray; --at --write and a time that is none refused; a relay date that is none said, not raised. Reader
+B: read_landing refuses non-text fields and non-UTF-8 files; a landing written again rechecks landed-already and the
+settlement; the record's split words held to the derived verdicts; the landing's exits 0, 1, 2 (usage), 3 (lock); a
+ledger's name its round once; both review gates fail closed on an anchor that does not resolve; PRACTICES at the 40th.
+Each rule, taken out, fails a test.
+---
+ CHANGELOG.md                   |  25 +++++
+ PROGRESS_LOG.md                |  12 +++
+ docs/PRACTICES.md              |   5 +-
+ docs/views/CONTEXT_RECOVERY.md |   2 +-
+ queue/README.md                |   3 +-
+ scripts/checks/relay_debt.py   |   8 +-
+ scripts/gates/gates.py         |  16 +++
+ scripts/queue/intake.py        |  22 ++++-
+ scripts/queue/land.py          |  37 ++++++-
+ scripts/queue/peer_note.py     |   9 +-
+ scripts/queue/plants.py        |  14 ++-
+ scripts/queue/queue_schema.py  |  16 ++-
+ scripts/queue/rerun.py         |   7 ++
+ tests/test_queue_land.py       |   6 +-
+ tests/test_queue_review91.py   | 172 +++++++++++++++++++++++++++++++++
+ 15 files changed, 330 insertions(+), 24 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a8931ceb3..4b54f520f 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,30 @@
+ # Changelog
+ 
++## S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
++
++- **Each planted first as a failing case** in `tests/test_queue_review91.py`, each red on main's code, then mended.
++- **Reader A:**
++  - a card named by two settlement entries moves by neither, even when the first is invalid;
++  - the README line and the intake comment that sent main's cards to the first peer are corrected;
++  - a decisive count of `true` is refused, in the heavy result and the peer note;
++  - a notice names a card in ASCII digits only;
++  - `queue_schema.py`, `rerun.py` and `peer_note.py` refuse a flag given last, or followed by another flag, with
++    status 2;
++  - a title with any line separator Python knows is refused;
++  - a card file named `(strays).json` is a stray;
++  - `--at --write` is refused, and so is an `--at` that is no time;
++  - a relay ledger date that is no date is the row's problem, not a crash.
++- **Reader B:**
++  - `read_landing` refuses a card or slug that is not text, and a prepared file that is not UTF-8;
++  - a landing written again on main as it stands rechecks "landed already" and the settlement;
++  - the record's SPLIT words are held to the verdicts derived again;
++  - the landing tool's exits are 0, 1, 2 (usage) and 3 (the lock), and its usage line names every flag;
++  - a ledger's name is its round once, in ASCII digits, and a stray name passes the measure by;
++  - both review gates fail closed when the last anchor does not resolve;
++  - PRACTICES says the review fires at the 40th merge.
++- **Each rule, taken out, fails a test.** Two tests of the landing tool changed with the exits, each with a dated note.
++- **Not done:** both readers' "the rules no test guards" names no rule, so there is nothing to plant.
++
+ ## S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)
+ 
+ - **The as-card's dependencies:** the run written for the rerun from a note said "depends on the standard library"
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 7b92099ae..37e2b25f5 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21163,3 +21163,15 @@
+ script used only the standard library when the note says otherwise.
+ 
+ 0 of 19.
++
++## 2026-11-29 — The ninety-first review's other findings in the intake mended (S306p)
++
++**What happened.** The review's readers had listed small faults in the intake, the banking tool and the plant scoring:
++- values that passed by their type alone;
++- commands that crashed on a flag left without its value;
++- a check skipped when the tool banks a card again on a moved main;
++- a gate that passed when it could not count.
++
++Each was first shown failing, then mended.
++
++0 of 19.
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index 5ff43a410..380c59e3f 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -1037,8 +1037,9 @@
+ 
+ ## The review fires, and the owner alone may hold it — GATED (`review-fires`)
+ 
+-**The rule.** Past twice its period — 40 merges on main's first-parent line since the last review's anchor — the
+-decadal review is not a report but a block: `review-fires` fails the push unless `docs/progress/REVIEW_WAIVER.md`
++**The rule.** From twice its period — the 40th merge on main's first-parent line since the last review's anchor — the
++decadal review is not a report but a block [CHANGED 2026-11-29, Review 91: this read "Past twice its period — 40
++merges", and the gate fires at the 40th, not past it]: `review-fires` fails the push unless `docs/progress/REVIEW_WAIVER.md`
+ carries an owner's line `- waived <date> by the owner through <N> merges: <reason>` that still reaches. The 20-merge
+ counter stays as the due notice.
+ 
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 688fce435..26e74a1c1 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)”
+ - “S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)”
+ - “S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)”
+ - “S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)”
+@@ -60,7 +61,6 @@
+ - “S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)”
+ - “S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)”
+ - “S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)”
+-- “S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/queue/README.md b/queue/README.md
+index 19c15c412..0f89ab55e 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -49,7 +49,8 @@
+ `queue/OFFERS.json`. The peers are the codes under `"peers"` in that file, in their order, each on its live branch: of
+ the Pins table's branches for its code, the one that moved last; a seat whose live branch has not moved in 14 days is
+ left out, and said. Each card takes the next peer of another family in a rotation carried from card to card in queue
+-order, a card offered already moving it where it stands; main's own cards go to the first peer of another family. Main reads the draft and commits the
++order, a card offered already moving it where it stands; main's own cards take the rotation too, over the peers of another
++family (main's M91; this line said they went to the first peer until Review 91). Main reads the draft and commits the
+ file itself.
+ 
+ **[ADDED 2026-11-28 (main's M87 A):** **the round makes the offers itself.** A REPRODUCED card that `queue/OFFERS.json` does
+diff --git a/scripts/checks/relay_debt.py b/scripts/checks/relay_debt.py
+index 19c05d626..1114ba490 100644
+--- a/scripts/checks/relay_debt.py
++++ b/scripts/checks/relay_debt.py
+@@ -191,7 +191,13 @@
+                 if not escalated:
+                     stale.append(f"{name}: OPEN with NO DATE and no ESCALATED marker")
+             else:
+-                age = (today - datetime.date.fromisoformat(m.group("date"))).days
++                # CHANGED 2026-11-29 (Review 91, reader A): a date of the right shape that is no date (2026-13-45) is the
++                # row's problem, said; it crashed the checker
++                try:
++                    age = (today - datetime.date.fromisoformat(m.group("date"))).days
++                except ValueError:
++                    fails.append(f"{name}: its date {m.group('date')} is not a date")
++                    continue
+                 if age > STALE_DAYS and not escalated:
+                     stale.append(f"{name}: OPEN for {age} days (> {STALE_DAYS}), no ESCALATED marker")
+ 
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 14ee199eb..86332fe59 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -690,6 +690,16 @@
+ REVIEW_EVERY = 20  # raised from 10 (owner, 2026-07-14): merge cadence densified; ~10 fired too often
+ 
+ 
++def review_anchor_unresolved():
++    """(Review 91, reader B; main's M98) the last anchor of REVIEWS.md when it names no commit this clone holds, else None.
++    The two review gates passed as if no review had ever been entered when the count could not be made"""
++    text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
++    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", text)
++    if anchors and _git("rev-list", "--first-parent", "--count", f"{anchors[-1]}..HEAD")[0] != 0:
++        return anchors[-1]
++    return None
++
++
+ def review_status():
+     """(merges_since_last_review, due?) counted on main's first-parent chain."""
+     text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
+@@ -2715,6 +2725,9 @@
+     n, _due = review_status()
+     if os.environ.get("OA_REVIEW_MERGES"):
+         n = int(os.environ["OA_REVIEW_MERGES"])
++    elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
++        return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
++                       % review_anchor_unresolved())
+     if n is None:
+         return True, "no review anchor yet"
+     if n >= REVIEW_HARD:
+@@ -2780,6 +2793,9 @@
+     n, _due = review_status()
+     if os.environ.get("OA_REVIEW_MERGES"):
+         n = int(os.environ["OA_REVIEW_MERGES"])
++    elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
++        return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
++                       % review_anchor_unresolved())
+     if n is None:
+         return True, "no review anchor yet"
+     if n < REVIEW_OPEN:
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 4ebc260df..8ce8b4cfd 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -157,7 +157,12 @@
+     except ValueError:
+         return {}, ["%s is not JSON" % SETTLEMENTS_REL]
+     out, bad, twice = {}, [], set()
+-    for i, s in enumerate(d.get("settlements", []) if isinstance(d, dict) else [], 1):
++    # ADDED 2026-11-29 (Review 91, reader A; main's M98): a card named by two entries moves by neither, whether or not the
++    # first holds its form; only valid entries were counted, so a card whose first entry was invalid moved by its second
++    entries = d.get("settlements", []) if isinstance(d, dict) else []
++    named = [s.get("card") for s in entries if isinstance(s, dict) and isinstance(s.get("card"), str)]
++    twice |= {c for c in named if named.count(c) > 1}
++    for i, s in enumerate(entries, 1):
+         if not isinstance(s, dict) or tuple(sorted(s)) != SETTLE_KEYS:
+             bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
+             continue
+@@ -342,7 +347,9 @@
+     want_script = {"path": m.group(1), "sha256": CF.HEX16.search(f["decisive script"]).group(1)}
+     if got["script"] != want_script:
+         bad.append("its script %s is not the card's %s" % (got["script"], want_script))
+-    if not isinstance(got["decisive"], dict) or (got["decisive"].get("lines"), got["decisive"].get("sha256")) != \
++    # CHANGED 2026-11-29 (Review 91, reader A): a count of true is not 1 (bool is an int in Python)
++    if not isinstance(got["decisive"], dict) or type(got["decisive"].get("lines")) is not int or \
++            (got["decisive"].get("lines"), got["decisive"].get("sha256")) != \
+             (int(d.group(1)), d.group(2)):
+         bad.append("its decisive lines %s are not the card's %s lines with hash %s" % (got["decisive"], d.group(1), d.group(2)))
+     if got["status"] != "REPRODUCED" or got["reasons"]:
+@@ -540,7 +547,7 @@
+     the_codes = codes if codes is not None else D.seat_codes()
+     # ADDED 2026-11-28 (main's M87 A, the author's order that no seat waits for main): a REPRODUCED card the file does not
+     # offer is offered by the round itself, by the offers tool's own rule (scripts/queue/offers.py: main's peers on their
+-    # live branches, the rotation in queue order, main's cards to the first peer), its note saying so. Main's file is
++    # live branches, the rotation in queue order, main's cards in it too since M91), its note saying so. Main's file is
+     # needed only to change the peers' list, or to give a card another peer.
+     auto, auto_why = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
+     for cid in queue_order(cards):
+@@ -764,7 +771,7 @@
+ # appended once (a line already there is not again), so a quiet round adds nothing; each seat's listener shows the notices
+ # of its own cards, of the cards offered to it or banked by it, and of its branches (scripts/seats/listen.py).
+ NOTICES = "NOTICES.jsonl"
+-NOTICE_CARD = re.compile(r"^(Q\d{4,})\b")
++NOTICE_CARD = re.compile(r"^(Q[0-9]{4,})\b")     # CHANGED 2026-11-29 (Review 91, reader A): ASCII digits; it read \d
+ NOTICE_BRANCH = re.compile(r"^origin/(\S+) (relays/claims/\S+): ")
+ 
+ 
+@@ -829,11 +836,16 @@
+ 
+ def main(argv):
+     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+-    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else d
++    # CHANGED 2026-11-29 (Review 91, reader A): a value that is another flag is no value (`--at --write` took "--write")
++    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
++        and not argv[argv.index(k) + 1].startswith("--") else d
+     missing = [k for k in ['--at', '--check-manifest', '--limit', '--max-cards', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+     if missing:
+         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+         return 2
++    if arg("--at") is not None and not QS.AT.fullmatch(arg("--at")):      # Review 91, reader A
++        print("refused: --at is not a time of the form YYYY-MM-DDTHH:MM:SSZ", file=sys.stderr)
++        return 2
+     if "--check-manifest" in argv:
+         bad = manifest_problems(arg("--check-manifest"))
+         for b in bad:
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index 43b6e2064..6f6c62885 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -50,8 +50,10 @@
+     latest.md      [ADDED 2026-11-29, main's M89] the LATEST line of docs/CAMPAIGN_STATUS.md, main's words, one paragraph
+                    opening "**LATEST (" and naming the arc as {ARC}; the landing writes it at the head of the LATEST lines
+ 
+-    python3 scripts/queue/land.py --landing DIR [--queue-dir QDIR] [--source REPO] [--work DIR] [--at DATE]
+-Exit 0 when the landing holds and is ready to push; 1 when it is refused; 2 when another landing holds the lock."""
++    python3 scripts/queue/land.py --landing DIR [--queue-dir QDIR] [--source REPO] [--work DIR] [--at DATE] [--lock FILE] [--suite CMD]
++Exit 0 when the landing holds and is ready to push; 1 when it is refused; 2 when the command is not given as above (a flag
++with no value, or no --landing); 3 when another landing holds the lock. [CHANGED 2026-11-29, Review 91, reader B: 2 also
++meant the lock, and the usage line named neither --lock nor --suite.]"""
+ import datetime
+ import importlib.util
+ import json
+@@ -138,7 +140,8 @@
+     if not isinstance(meta, dict) or sorted(meta) != sorted(LANDING_KEYS):
+         return None, ["LANDING.json holds exactly %s" % ", ".join(LANDING_KEYS)]
+     if any(not isinstance(meta[k], str) or not meta[k].strip() or "\n" in meta[k] for k in LANDING_KEYS):
+-        bad.append("each field of LANDING.json is one line of text")
++        # CHANGED 2026-11-29 (Review 91, reader B): refused here; a card or slug that is not text raised in the checks below
++        return meta, ["each field of LANDING.json is one line of text"]
+     if not CARD.fullmatch(meta["card"]):
+         bad.append("the card is a queue id, Q followed by its number")
+     if not SLUG.fullmatch(meta["slug"]):
+@@ -157,6 +160,13 @@
+             bad.append("latest.md is one paragraph opening with \"**LATEST (\" and naming the arc as {ARC}")
+     for f in sorted(p for p in d.rglob("*") if p.is_symlink()):
+         bad.append("%s is a symbolic link" % f.relative_to(d))
++    # ADDED 2026-11-29 (Review 91, reader B): the tool writes every file of the landing as text, filling its placeholders;
++    # a file that is not UTF-8 raised there. Refused here
++    for f in sorted(p for p in d.rglob("*") if p.is_file() and not p.is_symlink()):
++        try:
++            f.read_bytes().decode("utf-8")
++        except UnicodeDecodeError:
++            bad.append("%s is not UTF-8 text: the tool writes the landing's files as text" % f.relative_to(d))
+     return meta, bad
+ 
+ 
+@@ -499,6 +509,15 @@
+         # CHANGED 2026-11-29 (Review 90): byte for byte, as bytes. The line as it stood read each through `_show`, as text
+         checked = {p: subprocess.run(["git", "show", "HEAD:%s" % p], cwd=clone, capture_output=True).stdout for p in own}
+         _git(clone, "checkout", "-q", "--detach", now)
++        # ADDED 2026-11-29 (Review 91, reader B): main as it stands is checked as main was: the card not landed there, and a
++        # settled card's settlement standing there as it did
++        again_bad = [b for b in card_problems(rec, meta["card"], (pathlib.Path(clone) / "CHANGELOG.md").read_text(encoding="utf-8"))
++                     if "landed already" in b]
++        if chain is not None and chain.get("settlement") is not None:
++            sb, s_now = settlement_problems(clone, rec, meta["card"])
++            again_bad += sb or ([] if s_now == chain["settlement"] else ["its settlement on main changed"])
++        if again_bad:
++            raise Refused("main as it stands (%s): %s; land again" % (now[:9], "; ".join(again_bad)))
+         if numbers(clone) != (arc, row):
+             raise Refused("main as it stands (%s) takes arc B%d or harvest row %d; land again" % (now[:9], arc, row))
+         again = write_landing(clone, landing, meta, rec, arc, row, at)
+@@ -533,7 +552,7 @@
+     at = at or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+     lock = pathlib.Path(lock) if lock else default_lock()
+     if take_lock(lock) is None:
+-        return 2, ["another landing holds the lock %s; nothing was done" % lock], None
++        return 3, ["another landing holds the lock %s; nothing was done" % lock], None      # Review 91: 3, not 2
+     report, clone = [], None
+     try:
+         meta, bad = read_landing(landing)
+@@ -551,6 +570,14 @@
+         bad, chain = derive(clone, rec, meta["card"], queue_dir)
+         if bad:
+             raise Refused("the VERIFIED in the queue's record is not borne out by the sealed verdicts: " + "; ".join(bad))
++        # ADDED 2026-11-29 (Review 91, reader B): the harvest row gives the record's SPLIT words; they are held to the
++        # verdicts derived again, which the row never was
++        if chain["settlement"] is not None:
++            said = PAIR.match(rec["history"][-2]["note"]).groups()
++            derived = (chain["verdicts"]["V1"]["verdict"], chain["verdicts"]["V2"]["verdict"])
++            if sorted(said) != sorted(derived):
++                raise Refused("the record's SPLIT reads %s and %s, and the verdicts derived again are %s and %s"
++                              % (said + derived))
+         if chain["settlement"] is None:
+             report.append("the VERIFIED derived again from both sealed verdicts (their reruns are the runner's)")
+         else:                                       # main's M94
+@@ -602,7 +629,7 @@
+         return 2
+     if not arg("--landing"):
+         print(__doc__)
+-        return 1
++        return 2                                  # Review 91, reader B: a usage error, not a refusal
+     status, report, _ = land(arg("--landing"), source=arg("--source"), work=arg("--work"), queue_dir=arg("--queue-dir"),
+                              at=arg("--at"), suite=arg("--suite") or SUITE, lock=arg("--lock"))
+     print("\n".join(report))
+diff --git a/scripts/queue/peer_note.py b/scripts/queue/peer_note.py
+index cd194b5ae..7e2841df9 100644
+--- a/scripts/queue/peer_note.py
++++ b/scripts/queue/peer_note.py
+@@ -118,7 +118,7 @@
+     elif s["path"].startswith("/") or ".." in pathlib.PurePosixPath(s["path"]).parts:
+         bad.append("script's path is not a relative path inside the repository")
+     d = note["decisive"]
+-    if not isinstance(d, dict) or sorted(d) != ["lines", "sha256"] or not isinstance(d.get("lines"), int) \
++    if not isinstance(d, dict) or sorted(d) != ["lines", "sha256"] or type(d.get("lines")) is not int \
+             or d["lines"] < 1 or not isinstance(d.get("sha256"), str) or not HEX16.fullmatch(d["sha256"]):
+         bad.append("decisive is not {lines (one or more), sha256 (16 hex)}")
+     if not isinstance(note["note"], str) or not note["note"].strip() or len(note["note"]) > 2000:
+@@ -308,8 +308,13 @@
+ 
+ 
+ def main(argv):
++    # ADDED 2026-11-29 (Review 91, reader A): the note's path, and --record with its value, or refused; they raised
++    rec_at = argv.index("--record") + 1 if "--record" in argv else None
++    if not argv or argv[0].startswith("--") or rec_at is None or rec_at >= len(argv) or argv[rec_at].startswith("--"):
++        print("refused: peer_note.py NOTE.json --record RECORD; --record needs a value", file=sys.stderr)
++        return 2
+     note = json.loads(pathlib.Path(argv[0]).read_text(encoding="utf-8"))
+-    rec = json.loads(pathlib.Path(argv[argv.index("--record") + 1]).read_text(encoding="utf-8"))
++    rec = json.loads(pathlib.Path(argv[rec_at]).read_text(encoding="utf-8"))
+     print(json.dumps({"form": form_problems(note, rec)}, indent=1))
+     return 0 if not form_problems(note, rec) else 1
+ 
+diff --git a/scripts/queue/plants.py b/scripts/queue/plants.py
+index 5fcee5206..7bd03f524 100644
+--- a/scripts/queue/plants.py
++++ b/scripts/queue/plants.py
+@@ -64,7 +64,8 @@
+ ROOT = HERE.parents[1]
+ SEALS = "queue/PLANT_SEALS.jsonl"
+ LEDGERS = "queue/plants"
+-LEDGER_NAME = re.compile(r"ROUND_(\d+)\.json")
++LEDGER_NAME = re.compile(r"ROUND_([1-9][0-9]*)\.json")   # CHANGED 2026-11-29 (Review 91, reader B): one name a round, in
++# ASCII digits; ROUND_01.json and ROUND_1.json were both round 1. The pattern as it stood: r"ROUND_(\d+)\.json"
+ SHAPES = ("K2", "K4", "K5", "K6", "K7", "K8", "K9", "K10")     # BANKING.md: the rules whose check is a plant
+ STAGES = ("peer", "banking", "both")
+ SOURCES = ("main", "auditor", "calibration")
+@@ -285,7 +286,16 @@
+             opened_at[int(m.group(1))] = _commit_time(root, first)
+     seats, out, late, early, shapes = {}, [], [], [], set()
+     for led in sorted((root / LEDGERS).glob("ROUND_*.json")) if (root / LEDGERS).is_dir() else []:
+-        d = json.loads(led.read_text(encoding="utf-8"))
++        # ADDED 2026-11-29 (Review 91, reader B): a stray name, or a ledger that does not hold its form, is the gate's to
++        # report (`--check`); the measure passes it over, where it crashed
++        if not LEDGER_NAME.fullmatch(led.name):
++            continue
++        try:
++            d = json.loads(led.read_text(encoding="utf-8"))
++        except (OSError, ValueError):
++            continue
++        if ledger_problems(d, int(LEDGER_NAME.fullmatch(led.name).group(1))):
++            continue
+         for p in d["plants"]:
+             shapes.add(p["shape"])
+             rec = cards.get((p["branch"], p["path"]))
+diff --git a/scripts/queue/queue_schema.py b/scripts/queue/queue_schema.py
+index 19cd4ecd2..e638a96ff 100644
+--- a/scripts/queue/queue_schema.py
++++ b/scripts/queue/queue_schema.py
+@@ -140,7 +140,9 @@
+     if not isinstance(card["card_path"], str) or not CARD_PATH.fullmatch(card["card_path"]):
+         bad.append("card_path %r is not a claim card under relays/claims/" % (card["card_path"],))
+     # CHANGED 2026-11-29 (Review 90, reader A): a carriage return breaks the line too; the test refused "\n" alone
+-    if not isinstance(card["title"], str) or not card["title"].strip() or re.search(r"[\r\n]", card["title"]) \
++    # CHANGED 2026-11-29 (Review 91, reader A): one line by every separator str.splitlines knows (\x0b, \x0c, \x1c to
++    # \x1e, \x85, U+2028, U+2029 as well as \r and \n); the test as it stood was re.search(r"[\r\n]", ...)
++    if not isinstance(card["title"], str) or not card["title"].strip() or card["title"].splitlines() != [card["title"]] \
+             or len(card["title"]) > 240:
+         bad.append("title is not one line of 1 to 240 characters")
+     if card["status"] not in STATUSES:
+@@ -260,9 +262,11 @@
+     p = pathlib.Path(path)
+     if not p.is_dir():
+         return {}
++    # CHANGED 2026-11-29 (Review 91, reader A): a file named "(strays).json" is a stray; it took the name the strays are
++    # reported under, and hid them (its own entry here is overwritten by the strays' report below)
+     out = {f.stem: f.read_text(encoding="utf-8") for f in sorted(p.glob("*.json")) if f.is_file()}
+     strays = [f.name + ("/" if f.is_dir() else "") for f in sorted(p.iterdir())
+-              if f.is_dir() or (f.suffix != ".json" and f.name != "README.md")]
++              if f.is_dir() or (f.suffix != ".json" and f.name != "README.md") or f.stem == "(strays)"]
+     if strays:
+         out["(strays)"] = json.dumps({"strays": strays})
+     return out
+@@ -279,7 +283,7 @@
+             continue
+         meta, raw = entry.split(b"\t", 1)
+         kind, name = meta.decode().split()[1], raw.decode("utf-8", "surrogateescape")
+-        if kind == "blob" and name.endswith(".json"):
++        if kind == "blob" and name.endswith(".json") and name != "(strays).json":      # Review 91, reader A
+             s = subprocess.run(["git", "show", "%s:%s/%s" % (ref, CARDS, name)], cwd=root, capture_output=True, text=True)
+             out[name[:-5]] = s.stdout
+         elif name != "README.md":
+@@ -299,6 +303,12 @@
+ 
+ 
+ def main(argv):
++    # ADDED 2026-11-29 (Review 91, reader A): a flag given last, or followed by another, is refused; it raised
++    missing = [k for k in ("--ref", "--dir") if k in argv and (argv.index(k) + 1 >= len(argv)
++                                                                or argv[argv.index(k) + 1].startswith("--"))]
++    if missing:
++        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
++        return 2
+     if "--ref" in argv:
+         cards = read_ref(argv[argv.index("--ref") + 1])
+         where = argv[argv.index("--ref") + 1]
+diff --git a/scripts/queue/rerun.py b/scripts/queue/rerun.py
+index a51d6c068..ede0331ae 100644
+--- a/scripts/queue/rerun.py
++++ b/scripts/queue/rerun.py
+@@ -732,6 +732,13 @@
+     # ADDED 2026-11-29 (main's M95): --limit is read for the heavy path too, which ran under TIME_LIMIT whatever was given
+     # (Q0049 ran past 1800 seconds on the author's machine); a --limit with no value, or not a whole number of seconds
+     # above 0, is refused, as the other commands refuse a flag with no value
++    # ADDED 2026-11-29 (Review 91, reader A): a flag given last, or followed by another, is refused; it raised
++    missing = [k for k in ("--record", "--root", "--heavy-result", "--queue-dir") if k in argv and (
++        argv.index(k) + 1 >= len(argv) or argv[argv.index(k) + 1].startswith("--"))]
++    if missing or not ("--record" in argv or "--heavy-result" in argv):
++        print("refused: %s" % ("%s needs a value" % ", ".join(missing) if missing else "--record RECORD or --heavy-result ID"),
++              file=sys.stderr)
++        return 2
+     limit = _limit(argv)
+     if limit is None:
+         print("refused: --limit needs a value, a whole number of seconds above 0", file=sys.stderr)
+diff --git a/tests/test_queue_land.py b/tests/test_queue_land.py
+index e44b9773f..948fadba5 100644
+--- a/tests/test_queue_land.py
++++ b/tests/test_queue_land.py
+@@ -218,7 +218,8 @@
+     o = _origin(tmp_path, monkeypatch)
+     (tmp_path / "landing.lock").write_text("1\n")
+     status, report, clone = _land(tmp_path, o, _landing(tmp_path))
+-    assert status == 2 and clone is None and "another landing holds the lock" in report[0]
++    # CHANGED 2026-11-29 (Review 91, reader B): the lock's exit is 3, so that 2 is a usage error alone; it read status == 2
++    assert status == 3 and clone is None and "another landing holds the lock" in report[0]
+     assert (tmp_path / "landing.lock").exists()                           # the other landing's lock is not taken away
+     (tmp_path / "landing.lock").unlink()
+     status, report, _ = _land(tmp_path, o, _landing(tmp_path, "l2"), "w2")
+@@ -230,7 +231,8 @@
+     o = _origin(tmp_path, monkeypatch)
+     cmd = [sys.executable, "-B", str(ROOT / "scripts" / "queue" / "land.py")]
+     r = subprocess.run(cmd, capture_output=True, text=True)
+-    assert r.returncode == 1 and "THE PREPARED LANDING" in r.stdout
++    # CHANGED 2026-11-29 (Review 91, reader B): no --landing is a usage error, 2; it read returncode == 1, a refusal's
++    assert r.returncode == 2 and "THE PREPARED LANDING" in r.stdout
+     (tmp_path / "w").mkdir()
+     r = subprocess.run(cmd + ["--landing", str(_landing(tmp_path)), "--source", str(o), "--work", str(tmp_path / "w"),
+                               "--at", "2026-11-27", "--suite", SUITE, "--lock", str(tmp_path / "landing.lock")],
+diff --git a/tests/test_queue_review91.py b/tests/test_queue_review91.py
+index d89c79486..974c9369c 100644
+--- a/tests/test_queue_review91.py
++++ b/tests/test_queue_review91.py
+@@ -45,3 +45,175 @@
+ def test_b_a_plant_for_both_stages_counts_against_both(tmp_path):
+     m = _measured(tmp_path, "both")
+     assert m["seats"] == {"fam1-v1-unset-04": [1, 1], "fam1-v1-unset-05": [0, 1], "fam3-v1-high-01": [1, 1]}, m
++
++
++# ---- reader A
++IN = _load("intake_for_review91", "scripts/queue/intake.py")
++QS, RR, PN = IN.QS, IN.RR, IN.PN
++
++
++def test_a1_a_card_settled_twice_moves_by_neither_entry_even_when_the_first_is_invalid(tmp_path):
++    good = {"card": "Q0001", "branch": "seat/a", "path": "relays/claims/CLAIM_a.md", "outcome": "VERIFIED", "by": "main",
++            "why": "VERIFIED: main recomputed the disputed point."}
++    f = tmp_path / "SETTLEMENTS.json"
++    f.write_text(json.dumps({"note": "n", "settlements": [dict(good, outcome="LANDED"), good]}))
++    out, bad = IN.read_settlements(f)
++    assert "Q0001" not in out and any("settled twice" in b for b in bad), (out, bad)
++    f.write_text(json.dumps({"note": "n", "settlements": [good]}))
++    assert "Q0001" in IN.read_settlements(f)[0]
++
++
++def test_a2_no_page_or_comment_says_mains_cards_go_to_the_first_peer():
++    for rel in ("queue/README.md", "scripts/queue/intake.py"):
++        text = (ROOT / rel).read_text(encoding="utf-8")
++        assert "main's own cards go to the first peer" not in text and "main's cards to the first peer" not in text, rel
++
++
++def test_a3_a_decisive_count_that_is_a_boolean_is_refused():
++    note = {"card": "Q0001", "card_commit": "a" * 40, "peer_code": "fam3-v1-max-01", "finding": "reproduced",
++            "script": {"path": "p.py", "sha256": "0" * 16, "run_as": "python3 p.py", "control": "python3 p.py --plant"},
++            "decisive": {"lines": True, "sha256": "0" * 16}, "note": "a note"}
++    assert any("decisive is not" in b for b in PN.form_problems(note))
++    rec = {"id": "Q0001", "branch": "seat/a", "card_path": "c.md", "commit": "a" * 40}
++    got = {k: None for k in IN.HEAVY_KEYS}
++    got.update(card="Q0001", branch="seat/a", path="c.md", commit="a" * 40, control_exit=1, status="REPRODUCED", reasons=[],
++               script={"path": "s.py", "sha256": "0" * 16}, decisive={"lines": True, "sha256": "0" * 16})
++    card = ("- decisive script: s.py, SHA-256 %s, depends on the standard library, run as python3 s.py, output SHA-256 %s\n"
++            "- decisive lines: 1 lines marked \"DECISIVE:\", SHA-256 %s\n" % ("0" * 16, "0" * 16, "0" * 16))
++    assert any("decisive lines" in b for b in IN.heavy_problems(rec, got, "# CLAIM CARD — x\n\n" + card))
++
++
++def test_a4_a_notice_names_a_card_in_ascii_digits_only():
++    assert IN.NOTICE_CARD.match("Q0012 RETURNED")
++    assert not IN.NOTICE_CARD.match("Q١٢٣٤ RETURNED")
++
++
++def test_a5_a_flag_given_last_is_refused_not_raised(tmp_path, capsys):
++    assert QS.main(["--dir"]) == 2 and QS.main(["--ref"]) == 2
++    assert RR.main(["--record"]) == 2 and RR.main(["--heavy-result"]) == 2
++    assert RR.main(["--heavy-result", "Q0001", "--queue-dir"]) == 2
++    note = tmp_path / "n.json"
++    note.write_text("{}")
++    assert PN.main([str(note), "--record"]) == 2 and PN.main([]) == 2
++    assert "needs a value" in capsys.readouterr().err
++
++
++def test_a6_a_title_with_any_line_separator_is_refused():
++    base = {"id": "Q0001", "seat_code": "fam2-v5-high-01", "branch": "seat/a", "commit": "a" * 40,
++            "card_path": "relays/claims/CLAIM_a.md", "title": "a title", "status": "FILED", "deciding": None,
++            "heavy": False, "refiles": [], "history": [{"at": "2026-11-26T12:00:00Z", "status": "FILED", "by": "runner",
++                                                        "note": "filed"}]}
++    for sep in (" ", " ", "\x0b", "\x0c", "\x1c", "\x1d", "\x1e", "\x85"):
++        card = dict(base, title="a%stitle" % sep)
++        assert any("title is not one line" in b for b in QS.card_problems(card, "Q0001")), repr(sep)
++
++
++def test_a7_a_card_file_named_strays_is_a_stray_not_the_strays_list(tmp_path):
++    (tmp_path / "(strays).json").write_text(json.dumps({"id": "Q0001"}))
++    (tmp_path / "notes.txt").write_text("x")
++    cards = QS.read_dir(tmp_path)
++    bad = QS.queue_problems(cards)
++    assert any("not cards" in b and "(strays).json" in b and "notes.txt" in b for b in bad), bad
++
++
++def test_a8_a_flag_followed_by_another_flag_is_refused(capsys):
++    assert IN.main(["--queue-dir", "q", "--at", "--write"]) == 2
++    assert "--at needs a value" in capsys.readouterr().err
++    assert IN.main(["--queue-dir", "q", "--at", "yesterday"]) == 2
++
++
++def test_a9_a_date_that_is_no_date_is_a_problem_not_a_crash(tmp_path, monkeypatch):
++    spec = importlib.util.spec_from_file_location("relay_debt_for_r91", ROOT / "scripts" / "checks" / "relay_debt.py")
++    RD = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(RD)
++    led = tmp_path / "RELAY_LEDGER.md"
++    led.write_text("| `CC_TO_SM_2026-10-02_X.md` | OPEN | 2026-13-45 | cc to sm, a relay of some length |\n")
++    monkeypatch.setattr(RD, "LEDGER", led)
++    fails, stale, counts = RD.check()
++    assert any("CC_TO_SM_2026-10-02_X.md" in f and "is not a date" in f for f in fails), fails
++
++
++# ---- reader B
++LS = _load("land_settled_tests_for_review91", "tests/test_queue_land_settled.py")
++LT, L = LS.LT, LS.L
++GT = _load("gates_for_review91", "scripts/gates/gates.py")
++
++
++def test_b1_a_landing_whose_card_or_slug_is_not_text_is_refused_not_raised(tmp_path):
++    d = LT._landing(tmp_path)
++    for k, v in (("card", 7), ("slug", ["a"]), ("title", None)):
++        meta = json.loads((d / "LANDING.json").read_text())
++        (d / "LANDING.json").write_text(json.dumps(dict(meta, **{k: v})))
++        got, bad = L.read_landing(d)
++        assert any("one line of text" in b for b in bad), (k, bad)
++        (d / "LANDING.json").write_text(json.dumps(meta))
++
++
++def test_b3_written_again_on_main_as_it_stands_it_rechecks_landed_already(tmp_path, monkeypatch):
++    o = LT._origin(tmp_path, monkeypatch)
++    cl = (o / "CHANGELOG.md").read_text()
++    entry = "# Changelog\n\n## THE COUNT, LANDED BY ANOTHER (B13; queue card Q0001) (2026-11-27)\n\nx.\n\n"
++    suite = LT._suite_that_moves_main(o, {"CHANGELOG.md": entry + cl[len("# Changelog\n\n"):]})
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path), suite=suite)
++    assert status == 1 and any("is landed already" in r for r in report), report
++
++
++def test_b3_written_again_on_main_as_it_stands_it_rechecks_the_settlement(tmp_path, monkeypatch):
++    o = LS._settled(tmp_path, monkeypatch)
++    rec = json.loads(LT._g(o, "show", "queue:queue/cards/Q0001.json"))
++    turned = {"note": "n", "settlements": LS._settle(rec, outcome="RETURNED", why="RETURNED: on a second reading it holds.")}
++    suite = LT._suite_that_moves_main(o, {"queue/SETTLEMENTS.json": json.dumps(turned)})
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path), suite=suite)
++    assert status == 1 and any("settles Q0001 RETURNED, not VERIFIED" in r for r in report), report
++
++
++def test_b4_the_records_verdict_pair_is_held_to_the_verdicts_derived_again(tmp_path, monkeypatch):
++    o = LS._settled(tmp_path, monkeypatch)
++    q = LS._queue_copy(tmp_path, "q", lambda r: r["history"][-2].update(note="the banking verdicts: REFUSE and RETURN"))
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path), queue_dir=q)
++    assert status == 1 and any("the record's SPLIT reads REFUSE and RETURN" in r for r in report), report
++
++
++def test_b5_the_landing_tools_exit_codes_say_one_thing_each(tmp_path, monkeypatch, capsys):
++    lock = tmp_path / "landing.lock"
++    lock.write_text("held")
++    status, report, _ = L.land(tmp_path / "nowhere", lock=lock)
++    assert status == 3 and "holds the lock" in report[0]                  # the lock: 3; a refusal: 1; a usage error: 2
++    assert L.main(["--landing"]) == 2 and L.main([]) == 2
++    assert "--lock" in L.__doc__.split("python3 scripts/queue/land.py", 1)[1].split("\n", 1)[0]
++
++
++def test_b6_a_prepared_arc_with_a_file_that_is_not_utf8_is_refused(tmp_path):
++    d = LT._landing(tmp_path)
++    (d / "arc" / "data.bin").write_bytes(b"\xff\xfe\x00not text")
++    meta, bad = L.read_landing(d)
++    assert any("arc/data.bin is not UTF-8 text" in b for b in bad), bad
++
++
++def test_b7_a_ledgers_name_is_its_round_once_and_a_stray_name_does_not_crash_the_measure(tmp_path):
++    assert P.LEDGER_NAME.fullmatch("ROUND_1.json") and not P.LEDGER_NAME.fullmatch("ROUND_01.json")
++    assert not P.LEDGER_NAME.fullmatch("ROUND_١.json")
++    g = PL._repo(tmp_path / "r")
++    raw = PL._seal(tmp_path / "r", g, PL._ledger(), at="2026-11-28T12:00:00+00:00")
++    PL._open(tmp_path / "r", g, PL._ledger(), raw, at="2026-11-28T18:00:00+00:00")
++    (tmp_path / "r" / P.LEDGERS / "ROUND_01.json").write_bytes(raw)
++    (tmp_path / "r" / P.LEDGERS / "ROUND_x.json").write_text("not json")
++    assert any("ROUND_01.json is not named ROUND_<n>.json" in b for b in P.problems(tmp_path / "r"))
++    m = P.measure(PL._queue(tmp_path), root=tmp_path / "r")
++    assert [p["round"] for p in m["plants"]] == [1], m
++
++
++def test_b8_both_review_gates_fail_closed_when_the_anchor_does_not_resolve(monkeypatch):
++    real = GT._read
++    monkeypatch.setattr(GT, "_read", lambda rel: "## Review 90 (entered 2026-11-29; B2020)\n\n**anchor-commit: `0123abc`**\n"
++                        if rel == GT.REVIEWS else real(rel))
++    monkeypatch.delenv("OA_REVIEW_MERGES", raising=False)
++    for gate in (GT.gate_review_fires, GT.gate_review_opened):
++        ok, why = gate()
++        assert ok is False and "0123abc" in why and "does not resolve" in why, (gate.__name__, why)
++
++
++def test_b9_practices_says_the_review_fires_at_the_40th_merge():
++    text = (ROOT / "docs" / "PRACTICES.md").read_text(encoding="utf-8")
++    i = text.index("## The review fires")
++    assert "Past twice its period — 40 merges" not in text[i:i + 600] and "the 40th merge" in text[i:i + 600]
+-- 
+2.43.0
+
