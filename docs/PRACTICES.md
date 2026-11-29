@@ -1037,8 +1037,9 @@ by a gate. All three were caught by asking *what is this check actually looking 
 
 ## The review fires, and the owner alone may hold it — GATED (`review-fires`)
 
-**The rule.** Past twice its period — 40 merges on main's first-parent line since the last review's anchor — the
-decadal review is not a report but a block: `review-fires` fails the push unless `docs/progress/REVIEW_WAIVER.md`
+**The rule.** From twice its period — the 40th merge on main's first-parent line since the last review's anchor — the
+decadal review is not a report but a block [CHANGED 2026-11-29, Review 91: this read "Past twice its period — 40
+merges", and the gate fires at the 40th, not past it]: `review-fires` fails the push unless `docs/progress/REVIEW_WAIVER.md`
 carries an owner's line `- waived <date> by the owner through <N> merges: <reason>` that still reaches. The 20-merge
 counter stays as the due notice.
 

@@ -157,7 +157,12 @@ def read_settlements(path=SETTLEMENTS):
     except ValueError:
         return {}, ["%s is not JSON" % SETTLEMENTS_REL]
     out, bad, twice = {}, [], set()
-    for i, s in enumerate(d.get("settlements", []) if isinstance(d, dict) else [], 1):
+    # ADDED 2026-11-29 (Review 91, reader A; main's M98): a card named by two entries moves by neither, whether or not the
+    # first holds its form; only valid entries were counted, so a card whose first entry was invalid moved by its second
+    entries = d.get("settlements", []) if isinstance(d, dict) else []
+    named = [s.get("card") for s in entries if isinstance(s, dict) and isinstance(s.get("card"), str)]
+    twice |= {c for c in named if named.count(c) > 1}
+    for i, s in enumerate(entries, 1):
         if not isinstance(s, dict) or tuple(sorted(s)) != SETTLE_KEYS:
             bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
             continue
@@ -342,7 +347,9 @@ def heavy_problems(rec, got, card_text):
     want_script = {"path": m.group(1), "sha256": CF.HEX16.search(f["decisive script"]).group(1)}
     if got["script"] != want_script:
         bad.append("its script %s is not the card's %s" % (got["script"], want_script))
-    if not isinstance(got["decisive"], dict) or (got["decisive"].get("lines"), got["decisive"].get("sha256")) != \
+    # CHANGED 2026-11-29 (Review 91, reader A): a count of true is not 1 (bool is an int in Python)
+    if not isinstance(got["decisive"], dict) or type(got["decisive"].get("lines")) is not int or \
+            (got["decisive"].get("lines"), got["decisive"].get("sha256")) != \
             (int(d.group(1)), d.group(2)):
         bad.append("its decisive lines %s are not the card's %s lines with hash %s" % (got["decisive"], d.group(1), d.group(2)))
     if got["status"] != "REPRODUCED" or got["reasons"]:
@@ -540,7 +547,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     the_codes = codes if codes is not None else D.seat_codes()
     # ADDED 2026-11-28 (main's M87 A, the author's order that no seat waits for main): a REPRODUCED card the file does not
     # offer is offered by the round itself, by the offers tool's own rule (scripts/queue/offers.py: main's peers on their
-    # live branches, the rotation in queue order, main's cards to the first peer), its note saying so. Main's file is
+    # live branches, the rotation in queue order, main's cards in it too since M91), its note saying so. Main's file is
     # needed only to change the peers' list, or to give a card another peer.
     auto, auto_why = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
     for cid in queue_order(cards):
@@ -764,7 +771,7 @@ MANIFEST = ".round_manifest.json"
 # appended once (a line already there is not again), so a quiet round adds nothing; each seat's listener shows the notices
 # of its own cards, of the cards offered to it or banked by it, and of its branches (scripts/seats/listen.py).
 NOTICES = "NOTICES.jsonl"
-NOTICE_CARD = re.compile(r"^(Q\d{4,})\b")
+NOTICE_CARD = re.compile(r"^(Q[0-9]{4,})\b")     # CHANGED 2026-11-29 (Review 91, reader A): ASCII digits; it read \d
 NOTICE_BRANCH = re.compile(r"^origin/(\S+) (relays/claims/\S+): ")
 
 
@@ -829,10 +836,15 @@ def manifest_problems(qdir):
 
 def main(argv):
     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
-    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else d
+    # CHANGED 2026-11-29 (Review 91, reader A): a value that is another flag is no value (`--at --write` took "--write")
+    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
+        and not argv[argv.index(k) + 1].startswith("--") else d
     missing = [k for k in ['--at', '--check-manifest', '--limit', '--max-cards', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
     if missing:
         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
+    if arg("--at") is not None and not QS.AT.fullmatch(arg("--at")):      # Review 91, reader A
+        print("refused: --at is not a time of the form YYYY-MM-DDTHH:MM:SSZ", file=sys.stderr)
         return 2
     if "--check-manifest" in argv:
         bad = manifest_problems(arg("--check-manifest"))

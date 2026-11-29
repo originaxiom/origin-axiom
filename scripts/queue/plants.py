@@ -64,7 +64,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SEALS = "queue/PLANT_SEALS.jsonl"
 LEDGERS = "queue/plants"
-LEDGER_NAME = re.compile(r"ROUND_(\d+)\.json")
+LEDGER_NAME = re.compile(r"ROUND_([1-9][0-9]*)\.json")   # CHANGED 2026-11-29 (Review 91, reader B): one name a round, in
+# ASCII digits; ROUND_01.json and ROUND_1.json were both round 1. The pattern as it stood: r"ROUND_(\d+)\.json"
 SHAPES = ("K2", "K4", "K5", "K6", "K7", "K8", "K9", "K10")     # BANKING.md: the rules whose check is a plant
 STAGES = ("peer", "banking", "both")
 SOURCES = ("main", "auditor", "calibration")
@@ -285,7 +286,16 @@ def measure(qdir, root=ROOT):
             opened_at[int(m.group(1))] = _commit_time(root, first)
     seats, out, late, early, shapes = {}, [], [], [], set()
     for led in sorted((root / LEDGERS).glob("ROUND_*.json")) if (root / LEDGERS).is_dir() else []:
-        d = json.loads(led.read_text(encoding="utf-8"))
+        # ADDED 2026-11-29 (Review 91, reader B): a stray name, or a ledger that does not hold its form, is the gate's to
+        # report (`--check`); the measure passes it over, where it crashed
+        if not LEDGER_NAME.fullmatch(led.name):
+            continue
+        try:
+            d = json.loads(led.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if ledger_problems(d, int(LEDGER_NAME.fullmatch(led.name).group(1))):
+            continue
         for p in d["plants"]:
             shapes.add(p["shape"])
             rec = cards.get((p["branch"], p["path"]))

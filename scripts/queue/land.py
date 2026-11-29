@@ -50,8 +50,10 @@ THE PREPARED LANDING (a folder, written by main or a banking seat; placeholders 
     latest.md      [ADDED 2026-11-29, main's M89] the LATEST line of docs/CAMPAIGN_STATUS.md, main's words, one paragraph
                    opening "**LATEST (" and naming the arc as {ARC}; the landing writes it at the head of the LATEST lines
 
-    python3 scripts/queue/land.py --landing DIR [--queue-dir QDIR] [--source REPO] [--work DIR] [--at DATE]
-Exit 0 when the landing holds and is ready to push; 1 when it is refused; 2 when another landing holds the lock."""
+    python3 scripts/queue/land.py --landing DIR [--queue-dir QDIR] [--source REPO] [--work DIR] [--at DATE] [--lock FILE] [--suite CMD]
+Exit 0 when the landing holds and is ready to push; 1 when it is refused; 2 when the command is not given as above (a flag
+with no value, or no --landing); 3 when another landing holds the lock. [CHANGED 2026-11-29, Review 91, reader B: 2 also
+meant the lock, and the usage line named neither --lock nor --suite.]"""
 import datetime
 import importlib.util
 import json
@@ -138,7 +140,8 @@ def read_landing(d):
     if not isinstance(meta, dict) or sorted(meta) != sorted(LANDING_KEYS):
         return None, ["LANDING.json holds exactly %s" % ", ".join(LANDING_KEYS)]
     if any(not isinstance(meta[k], str) or not meta[k].strip() or "\n" in meta[k] for k in LANDING_KEYS):
-        bad.append("each field of LANDING.json is one line of text")
+        # CHANGED 2026-11-29 (Review 91, reader B): refused here; a card or slug that is not text raised in the checks below
+        return meta, ["each field of LANDING.json is one line of text"]
     if not CARD.fullmatch(meta["card"]):
         bad.append("the card is a queue id, Q followed by its number")
     if not SLUG.fullmatch(meta["slug"]):
@@ -157,6 +160,13 @@ def read_landing(d):
             bad.append("latest.md is one paragraph opening with \"**LATEST (\" and naming the arc as {ARC}")
     for f in sorted(p for p in d.rglob("*") if p.is_symlink()):
         bad.append("%s is a symbolic link" % f.relative_to(d))
+    # ADDED 2026-11-29 (Review 91, reader B): the tool writes every file of the landing as text, filling its placeholders;
+    # a file that is not UTF-8 raised there. Refused here
+    for f in sorted(p for p in d.rglob("*") if p.is_file() and not p.is_symlink()):
+        try:
+            f.read_bytes().decode("utf-8")
+        except UnicodeDecodeError:
+            bad.append("%s is not UTF-8 text: the tool writes the landing's files as text" % f.relative_to(d))
     return meta, bad
 
 
@@ -499,6 +509,15 @@ def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, fai
         # CHANGED 2026-11-29 (Review 90): byte for byte, as bytes. The line as it stood read each through `_show`, as text
         checked = {p: subprocess.run(["git", "show", "HEAD:%s" % p], cwd=clone, capture_output=True).stdout for p in own}
         _git(clone, "checkout", "-q", "--detach", now)
+        # ADDED 2026-11-29 (Review 91, reader B): main as it stands is checked as main was: the card not landed there, and a
+        # settled card's settlement standing there as it did
+        again_bad = [b for b in card_problems(rec, meta["card"], (pathlib.Path(clone) / "CHANGELOG.md").read_text(encoding="utf-8"))
+                     if "landed already" in b]
+        if chain is not None and chain.get("settlement") is not None:
+            sb, s_now = settlement_problems(clone, rec, meta["card"])
+            again_bad += sb or ([] if s_now == chain["settlement"] else ["its settlement on main changed"])
+        if again_bad:
+            raise Refused("main as it stands (%s): %s; land again" % (now[:9], "; ".join(again_bad)))
         if numbers(clone) != (arc, row):
             raise Refused("main as it stands (%s) takes arc B%d or harvest row %d; land again" % (now[:9], arc, row))
         again = write_landing(clone, landing, meta, rec, arc, row, at)
@@ -533,7 +552,7 @@ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, 
     at = at or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     lock = pathlib.Path(lock) if lock else default_lock()
     if take_lock(lock) is None:
-        return 2, ["another landing holds the lock %s; nothing was done" % lock], None
+        return 3, ["another landing holds the lock %s; nothing was done" % lock], None      # Review 91: 3, not 2
     report, clone = [], None
     try:
         meta, bad = read_landing(landing)
@@ -551,6 +570,14 @@ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, 
         bad, chain = derive(clone, rec, meta["card"], queue_dir)
         if bad:
             raise Refused("the VERIFIED in the queue's record is not borne out by the sealed verdicts: " + "; ".join(bad))
+        # ADDED 2026-11-29 (Review 91, reader B): the harvest row gives the record's SPLIT words; they are held to the
+        # verdicts derived again, which the row never was
+        if chain["settlement"] is not None:
+            said = PAIR.match(rec["history"][-2]["note"]).groups()
+            derived = (chain["verdicts"]["V1"]["verdict"], chain["verdicts"]["V2"]["verdict"])
+            if sorted(said) != sorted(derived):
+                raise Refused("the record's SPLIT reads %s and %s, and the verdicts derived again are %s and %s"
+                              % (said + derived))
         if chain["settlement"] is None:
             report.append("the VERIFIED derived again from both sealed verdicts (their reruns are the runner's)")
         else:                                       # main's M94
@@ -602,7 +629,7 @@ def main(argv):
         return 2
     if not arg("--landing"):
         print(__doc__)
-        return 1
+        return 2                                  # Review 91, reader B: a usage error, not a refusal
     status, report, _ = land(arg("--landing"), source=arg("--source"), work=arg("--work"), queue_dir=arg("--queue-dir"),
                              at=arg("--at"), suite=arg("--suite") or SUITE, lock=arg("--lock"))
     print("\n".join(report))

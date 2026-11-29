@@ -21168,3 +21168,15 @@ counted as checked "from another family" by a seat of that same family. And the 
 script used only the standard library when the note says otherwise.
 
 0 of 19.
+
+## 2026-11-29 — The ninety-first review's other findings in the intake mended (S306p)
+
+**What happened.** The review's readers had listed small faults in the intake, the banking tool and the plant scoring:
+- values that passed by their type alone;
+- commands that crashed on a flag left without its value;
+- a check skipped when the tool banks a card again on a moved main;
+- a gate that passed when it could not count.
+
+Each was first shown failing, then mended.
+
+0 of 19.

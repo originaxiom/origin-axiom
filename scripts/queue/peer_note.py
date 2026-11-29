@@ -118,7 +118,7 @@ def form_problems(note, rec=None):
     elif s["path"].startswith("/") or ".." in pathlib.PurePosixPath(s["path"]).parts:
         bad.append("script's path is not a relative path inside the repository")
     d = note["decisive"]
-    if not isinstance(d, dict) or sorted(d) != ["lines", "sha256"] or not isinstance(d.get("lines"), int) \
+    if not isinstance(d, dict) or sorted(d) != ["lines", "sha256"] or type(d.get("lines")) is not int \
             or d["lines"] < 1 or not isinstance(d.get("sha256"), str) or not HEX16.fullmatch(d["sha256"]):
         bad.append("decisive is not {lines (one or more), sha256 (16 hex)}")
     if not isinstance(note["note"], str) or not note["note"].strip() or len(note["note"]) > 2000:
@@ -308,8 +308,13 @@ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=R
 
 
 def main(argv):
+    # ADDED 2026-11-29 (Review 91, reader A): the note's path, and --record with its value, or refused; they raised
+    rec_at = argv.index("--record") + 1 if "--record" in argv else None
+    if not argv or argv[0].startswith("--") or rec_at is None or rec_at >= len(argv) or argv[rec_at].startswith("--"):
+        print("refused: peer_note.py NOTE.json --record RECORD; --record needs a value", file=sys.stderr)
+        return 2
     note = json.loads(pathlib.Path(argv[0]).read_text(encoding="utf-8"))
-    rec = json.loads(pathlib.Path(argv[argv.index("--record") + 1]).read_text(encoding="utf-8"))
+    rec = json.loads(pathlib.Path(argv[rec_at]).read_text(encoding="utf-8"))
     print(json.dumps({"form": form_problems(note, rec)}, indent=1))
     return 0 if not form_problems(note, rec) else 1
 

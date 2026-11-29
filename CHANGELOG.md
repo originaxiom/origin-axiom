@@ -1,5 +1,30 @@
 # Changelog
 
+## S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
+
+- **Each planted first as a failing case** in `tests/test_queue_review91.py`, each red on main's code, then mended.
+- **Reader A:**
+  - a card named by two settlement entries moves by neither, even when the first is invalid;
+  - the README line and the intake comment that sent main's cards to the first peer are corrected;
+  - a decisive count of `true` is refused, in the heavy result and the peer note;
+  - a notice names a card in ASCII digits only;
+  - `queue_schema.py`, `rerun.py` and `peer_note.py` refuse a flag given last, or followed by another flag, with
+    status 2;
+  - a title with any line separator Python knows is refused;
+  - a card file named `(strays).json` is a stray;
+  - `--at --write` is refused, and so is an `--at` that is no time;
+  - a relay ledger date that is no date is the row's problem, not a crash.
+- **Reader B:**
+  - `read_landing` refuses a card or slug that is not text, and a prepared file that is not UTF-8;
+  - a landing written again on main as it stands rechecks "landed already" and the settlement;
+  - the record's SPLIT words are held to the verdicts derived again;
+  - the landing tool's exits are 0, 1, 2 (usage) and 3 (the lock), and its usage line names every flag;
+  - a ledger's name is its round once, in ASCII digits, and a stray name passes the measure by;
+  - both review gates fail closed when the last anchor does not resolve;
+  - PRACTICES says the review fires at the 40th merge.
+- **Each rule, taken out, fails a test.** Two tests of the landing tool changed with the exits, each with a dated note.
+- **Not done:** both readers' "the rules no test guards" names no rule, so there is nothing to plant.
+
 ## S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)
 
 - **The as-card's dependencies:** the run written for the rerun from a note said "depends on the standard library"

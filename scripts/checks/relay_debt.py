@@ -191,7 +191,13 @@ def check() -> tuple[list[str], list[str], dict]:
                 if not escalated:
                     stale.append(f"{name}: OPEN with NO DATE and no ESCALATED marker")
             else:
-                age = (today - datetime.date.fromisoformat(m.group("date"))).days
+                # CHANGED 2026-11-29 (Review 91, reader A): a date of the right shape that is no date (2026-13-45) is the
+                # row's problem, said; it crashed the checker
+                try:
+                    age = (today - datetime.date.fromisoformat(m.group("date"))).days
+                except ValueError:
+                    fails.append(f"{name}: its date {m.group('date')} is not a date")
+                    continue
                 if age > STALE_DAYS and not escalated:
                     stale.append(f"{name}: OPEN for {age} days (> {STALE_DAYS}), no ESCALATED marker")
 

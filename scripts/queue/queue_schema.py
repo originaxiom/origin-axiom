@@ -140,7 +140,9 @@ def card_problems(card, name=None, vendor_re=None):
     if not isinstance(card["card_path"], str) or not CARD_PATH.fullmatch(card["card_path"]):
         bad.append("card_path %r is not a claim card under relays/claims/" % (card["card_path"],))
     # CHANGED 2026-11-29 (Review 90, reader A): a carriage return breaks the line too; the test refused "\n" alone
-    if not isinstance(card["title"], str) or not card["title"].strip() or re.search(r"[\r\n]", card["title"]) \
+    # CHANGED 2026-11-29 (Review 91, reader A): one line by every separator str.splitlines knows (\x0b, \x0c, \x1c to
+    # \x1e, \x85, U+2028, U+2029 as well as \r and \n); the test as it stood was re.search(r"[\r\n]", ...)
+    if not isinstance(card["title"], str) or not card["title"].strip() or card["title"].splitlines() != [card["title"]] \
             or len(card["title"]) > 240:
         bad.append("title is not one line of 1 to 240 characters")
     if card["status"] not in STATUSES:
@@ -260,9 +262,11 @@ def read_dir(path):
     p = pathlib.Path(path)
     if not p.is_dir():
         return {}
+    # CHANGED 2026-11-29 (Review 91, reader A): a file named "(strays).json" is a stray; it took the name the strays are
+    # reported under, and hid them (its own entry here is overwritten by the strays' report below)
     out = {f.stem: f.read_text(encoding="utf-8") for f in sorted(p.glob("*.json")) if f.is_file()}
     strays = [f.name + ("/" if f.is_dir() else "") for f in sorted(p.iterdir())
-              if f.is_dir() or (f.suffix != ".json" and f.name != "README.md")]
+              if f.is_dir() or (f.suffix != ".json" and f.name != "README.md") or f.stem == "(strays)"]
     if strays:
         out["(strays)"] = json.dumps({"strays": strays})
     return out
@@ -279,7 +283,7 @@ def read_ref(ref, root=ROOT):
             continue
         meta, raw = entry.split(b"\t", 1)
         kind, name = meta.decode().split()[1], raw.decode("utf-8", "surrogateescape")
-        if kind == "blob" and name.endswith(".json"):
+        if kind == "blob" and name.endswith(".json") and name != "(strays).json":      # Review 91, reader A
             s = subprocess.run(["git", "show", "%s:%s/%s" % (ref, CARDS, name)], cwd=root, capture_output=True, text=True)
             out[name[:-5]] = s.stdout
         elif name != "README.md":
@@ -299,6 +303,12 @@ def _vendor_re():
 
 
 def main(argv):
+    # ADDED 2026-11-29 (Review 91, reader A): a flag given last, or followed by another, is refused; it raised
+    missing = [k for k in ("--ref", "--dir") if k in argv and (argv.index(k) + 1 >= len(argv)
+                                                                or argv[argv.index(k) + 1].startswith("--"))]
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     if "--ref" in argv:
         cards = read_ref(argv[argv.index("--ref") + 1])
         where = argv[argv.index("--ref") + 1]

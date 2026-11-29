@@ -690,6 +690,16 @@ REVIEWS = "docs/progress/REVIEWS.md"
 REVIEW_EVERY = 20  # raised from 10 (owner, 2026-07-14): merge cadence densified; ~10 fired too often
 
 
+def review_anchor_unresolved():
+    """(Review 91, reader B; main's M98) the last anchor of REVIEWS.md when it names no commit this clone holds, else None.
+    The two review gates passed as if no review had ever been entered when the count could not be made"""
+    text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
+    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", text)
+    if anchors and _git("rev-list", "--first-parent", "--count", f"{anchors[-1]}..HEAD")[0] != 0:
+        return anchors[-1]
+    return None
+
+
 def review_status():
     """(merges_since_last_review, due?) counted on main's first-parent chain."""
     text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
@@ -2715,6 +2725,9 @@ def gate_review_fires():
     n, _due = review_status()
     if os.environ.get("OA_REVIEW_MERGES"):
         n = int(os.environ["OA_REVIEW_MERGES"])
+    elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
+        return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
+                       % review_anchor_unresolved())
     if n is None:
         return True, "no review anchor yet"
     if n >= REVIEW_HARD:
@@ -2780,6 +2793,9 @@ def gate_review_opened():
     n, _due = review_status()
     if os.environ.get("OA_REVIEW_MERGES"):
         n = int(os.environ["OA_REVIEW_MERGES"])
+    elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
+        return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
+                       % review_anchor_unresolved())
     if n is None:
         return True, "no review anchor yet"
     if n < REVIEW_OPEN:

@@ -732,6 +732,13 @@ def main(argv):
     # ADDED 2026-11-29 (main's M95): --limit is read for the heavy path too, which ran under TIME_LIMIT whatever was given
     # (Q0049 ran past 1800 seconds on the author's machine); a --limit with no value, or not a whole number of seconds
     # above 0, is refused, as the other commands refuse a flag with no value
+    # ADDED 2026-11-29 (Review 91, reader A): a flag given last, or followed by another, is refused; it raised
+    missing = [k for k in ("--record", "--root", "--heavy-result", "--queue-dir") if k in argv and (
+        argv.index(k) + 1 >= len(argv) or argv[argv.index(k) + 1].startswith("--"))]
+    if missing or not ("--record" in argv or "--heavy-result" in argv):
+        print("refused: %s" % ("%s needs a value" % ", ".join(missing) if missing else "--record RECORD or --heavy-result ID"),
+              file=sys.stderr)
+        return 2
     limit = _limit(argv)
     if limit is None:
         print("refused: --limit needs a value, a whole number of seconds above 0", file=sys.stderr)

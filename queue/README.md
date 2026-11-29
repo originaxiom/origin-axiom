@@ -49,7 +49,8 @@ queue's branch with no offer yet (with `--all`, every FILED card too, offered ah
 `queue/OFFERS.json`. The peers are the codes under `"peers"` in that file, in their order, each on its live branch: of
 the Pins table's branches for its code, the one that moved last; a seat whose live branch has not moved in 14 days is
 left out, and said. Each card takes the next peer of another family in a rotation carried from card to card in queue
-order, a card offered already moving it where it stands; main's own cards go to the first peer of another family. Main reads the draft and commits the
+order, a card offered already moving it where it stands; main's own cards take the rotation too, over the peers of another
+family (main's M91; this line said they went to the first peer until Review 91). Main reads the draft and commits the
 file itself.
 
 **[ADDED 2026-11-28 (main's M87 A):** **the round makes the offers itself.** A REPRODUCED card that `queue/OFFERS.json` does

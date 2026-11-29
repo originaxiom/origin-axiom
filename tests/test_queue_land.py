@@ -218,7 +218,8 @@ def test_a_second_landing_waits_on_the_lock(tmp_path, monkeypatch):
     o = _origin(tmp_path, monkeypatch)
     (tmp_path / "landing.lock").write_text("1\n")
     status, report, clone = _land(tmp_path, o, _landing(tmp_path))
-    assert status == 2 and clone is None and "another landing holds the lock" in report[0]
+    # CHANGED 2026-11-29 (Review 91, reader B): the lock's exit is 3, so that 2 is a usage error alone; it read status == 2
+    assert status == 3 and clone is None and "another landing holds the lock" in report[0]
     assert (tmp_path / "landing.lock").exists()                           # the other landing's lock is not taken away
     (tmp_path / "landing.lock").unlink()
     status, report, _ = _land(tmp_path, o, _landing(tmp_path, "l2"), "w2")
@@ -230,7 +231,8 @@ def test_by_hand(tmp_path, monkeypatch):
     o = _origin(tmp_path, monkeypatch)
     cmd = [sys.executable, "-B", str(ROOT / "scripts" / "queue" / "land.py")]
     r = subprocess.run(cmd, capture_output=True, text=True)
-    assert r.returncode == 1 and "THE PREPARED LANDING" in r.stdout
+    # CHANGED 2026-11-29 (Review 91, reader B): no --landing is a usage error, 2; it read returncode == 1, a refusal's
+    assert r.returncode == 2 and "THE PREPARED LANDING" in r.stdout
     (tmp_path / "w").mkdir()
     r = subprocess.run(cmd + ["--landing", str(_landing(tmp_path)), "--source", str(o), "--work", str(tmp_path / "w"),
                               "--at", "2026-11-27", "--suite", SUITE, "--lock", str(tmp_path / "landing.lock")],
