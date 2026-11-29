@@ -77,7 +77,9 @@ def check(n, changed):
     walk = [1] + [0]*(len(group)-1)
     moments = [[] for _ in range(3)]
     degree = len(c)//3-1
-    for r in range(degree+1):
+    # Compare the larger sector with the direct sum of a smaller sector
+    # and the three proposed roots. Newton needs the larger dimension.
+    for r in range(degree+4):
         tr = [[sum(count*walk[i] for i,count in tab.items()) for tab in row] for row in tables]
         for j in range(3):
             common = []
@@ -111,7 +113,7 @@ def check(n, changed):
         if (u,v,w) != (0,0,0):
             return False
     print("DECISIVE: modulus",n,"group order",len(group),"common degree per bundle",degree,
-          "marker roots -3 0 3 in matching sector; exact power sums through common degree")
+          "marker roots -3 0 3 in matching sector; power sums through degree",degree+3)
     return True
 
 
