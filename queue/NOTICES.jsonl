@@ -604,3 +604,5 @@
 {"at": "2026-11-29T18:27:04Z", "branch": null, "card": "Q0110", "text": "Q0110: origin/chat1/web-seat relays/claims/CLAIM_2026-11-29_row1_census.md (found on its branch)"}
 {"at": "2026-11-29T18:27:04Z", "branch": null, "card": "Q0110", "text": "Q0110 REPRODUCED (deciding: False)"}
 {"at": "2026-11-29T18:27:04Z", "branch": null, "card": "Q0110", "text": "Q0110 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
+{"at": "2026-11-29T18:54:14Z", "branch": null, "card": "Q0049", "text": "Q0049 RETURNED_AT_INTAKE (the author's heavy rerun)"}
+{"at": "2026-11-29T18:54:14Z", "branch": null, "card": "Q0105", "text": "Q0105 RETURNED (settled by main in queue/SETTLEMENTS.json at 9afcfc25a)"}

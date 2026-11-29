@@ -5,7 +5,7 @@
  "commit": "e5c942a53a91d11df0ca64d6c9f7f1361e1ff916",
  "card_path": "relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md",
  "title": "12-digit m003 spinor-Hejhal control validates P-330's instrument (0 kernel, 4 certified [-5, 5] eigenvalues, P-540 sister spin-swap) and refutes m004 Dirac-Laplace coincidences at 6.49e-3",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-29T18:54:14Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 9afcfc25a: RETURNED: the returning verdict's point holds and main has not shown it wrong. One banking seat (sm) rebuilt every value the card states with its own collocation code: the exact words over Z[w], the m004 kernel at lambda = 0 with separation 4.2e9, the four certified m003 eigenvalues in [-5, 5] and their negatives on rho_2, m004's five Dirac and four Maass values, and the closest of the 140 gaps, 0.00648875. The other (sm2) rebuilt the exact algebra, the peripheral and sister words and the 140 gaps from the card's frozen values, each agreeing, but could not certify that the frozen numbers are Dirac and Maass eigenvalues, the kernel separation or the four m003 eigenvalues, since the dip certificates are singular values only the instrument produces; those rest on one seat, and main did not recompute them. Refile with the collocation matrices V(lambda) frozen as data at each certified lambda and at the kernel (or an explicit Galerkin matrix with an error bound), so that both seats can recompute the smallest singular values and the two-height drift without rebuilding the word enumeration and the pullback."
   }
  ]
 }
