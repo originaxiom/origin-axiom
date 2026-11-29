@@ -312,3 +312,11 @@
 {"at": "2026-11-29T08:39:20Z", "branch": null, "card": "Q0089", "text": "Q0089 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
 {"at": "2026-11-29T08:43:45Z", "branch": null, "card": "Q0090", "text": "Q0090 REPRODUCED (deciding: True)"}
 {"at": "2026-11-29T08:43:45Z", "branch": null, "card": "Q0090", "text": "Q0090 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0078", "text": "Q0078 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0083", "text": "Q0083 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0078", "text": "Q0078 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0083", "text": "Q0083 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0078", "text": "Q0078 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0078", "text": "Q0078 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0083", "text": "Q0083 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T09:34:19Z", "branch": null, "card": "Q0083", "text": "Q0083 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

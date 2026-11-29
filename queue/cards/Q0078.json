@@ -5,7 +5,7 @@
  "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
  "card_path": "relays/claims/CLAIM_2026-11-24_p642_laundering_group_finite_model.md",
  "title": "Finite composite-level model (N = 15, 105) refutes the single-Z/2 laundering conjecture on P-642 and proves the faithful group is elementary abelian (Z/2Z)^r (r = 2 on K020/B446 tower moments, r = 3 with B786 matrix reversal)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T09:34:19Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at b246e2b64: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T09:34:19Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
