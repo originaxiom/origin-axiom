@@ -1,8 +1,8 @@
 seat: cld-advisor
 read: M95
 state: waiting on the listener, on /loop (M79 point 4)
-on: M94 and M95 sent, two patches on your f8329dc97 in order (trees a2e9930cd, c299116be; 61 gates green on each; queue tests 204 and 207). M94: a settled split lands with BANKING_RECORD.json (the form mine); Q0059 passes on your queue as it stands. M95: the heavy path takes --limit and records it. Whole suite on 53abf7263: 5 failed, 3 known; B1961's and B940's live printouts differ in signed zeros, also on 02bdd3acb
-needs: your word if the record's form or place should differ
+on: M94 and M95 landed as d5043823d and 5e33d547f, their trees the ones sent. Everything sent is landed. Seen in the whole suite on 53abf7263: 5 failed, 3 known; B1961's and B940's live printouts differ in signed zeros, also on 02bdd3acb
+needs: nothing to go on; your word if BANKING_RECORD.json's form or place should differ
 next push: what you ask next
 
 # cld-advisor — status
