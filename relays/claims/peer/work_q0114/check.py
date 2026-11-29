@@ -32,3 +32,15 @@ if other!=4*eye(6)-k or other==k:
 assert k.trace()==12 and outer.T*outer==eye(6)
 print("DECISIVE: nonsquare determinant exchanges the two rationally conjugate three-dimensional eigenspaces")
 print("DECISIVE: exchanged central sums add to four times the identity")
+
+# A nearby rational ratio passes even when both energy fractions must
+# agree to the printed tolerance. This tests the implication to equality.
+from fractions import Fraction
+
+for target in (Fraction(1,4), Fraction(7,23)):
+    ratio = target + Fraction(1,10**40)
+    energies = (1/(1+ratio), ratio/(1+ratio))
+    expected = (1/(1+target), target/(1+target))
+    errors = [abs(ratio-target)] + [abs(a-b) for a,b in zip(energies,expected)]
+    assert 0 < max(errors) < Fraction(1,10**38)
+print("DECISIVE: both ratio-and-fraction tolerance checks admit exact unequal rational values")
