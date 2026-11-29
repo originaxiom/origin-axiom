@@ -1,0 +1,15 @@
+   m004: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   m247: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   m266: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   s070: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   s099: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   s136: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   s447: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   s560: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   s820: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   s850: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   m003: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 1, 0)]
+   m000: (dim H^0, dim H^1, dim H^1_par) over its 2T surjections: [(0, 0, 0)]
+DECISIVE: every surjection onto 2T: H^0 = 0 and H^1_par = 0 on all twelve; H^1 = 1 on the eleven orientable, 0 on m000: True
+NOT COMPUTED: the invariant trace fields and arithmeticity, the gluing certificates, Chern-Simons and mirror symmetry, the F_25 cusp spectra and their reflection, the 3-generator census closure and s754
+RESULT: the Ad(2T) rigidity holds; the card is not decidable as filed
