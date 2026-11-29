@@ -503,11 +503,15 @@ def compute_C2(c1_internal, flip_h3_s2_sign: bool = False):
                 continue
             A[rk], A[piv] = A[piv], A[rk]
             inv = pow(A[rk][col], -1, p)
-            A[rk] = [(x * inv) % p for x in A[rk]]
+            prow = [(x * inv) % p for x in A[rk]]
+            A[rk] = prow
+            nz = [c for c in range(col, C_) if prow[c]]
             for r in range(rk + 1, R):
-                if A[r][col]:
-                    f = A[r][col]
-                    A[r] = [(A[r][c] - f * A[rk][c]) % p for c in range(C_)]
+                ar = A[r]
+                f = ar[col]
+                if f:
+                    for c in nz:
+                        ar[c] = (ar[c] - f * prow[c]) % p
             rk += 1
         return rk
 
@@ -539,7 +543,8 @@ def compute_C2(c1_internal, flip_h3_s2_sign: bool = False):
         return wp, S2, C2
 
     def hom_scalar_and_rank2_gf(p: int):
-        wp, S_L15, C_L15 = build_H3plus_gf(p, 1, -1, 2, flip_s2=flip_h3_s2_sign)
+        wp, S_L15, C_L15 = build_H3plus_gf(p, 1, -1, 2, flip_s2=False)
+        _, S_fac, C_fac = build_H3plus_gf(p, 1, -1, 2, flip_s2=flip_h3_s2_sign)
         _, S_Lp15, C_Lp15 = build_H3plus_gf(p, -1, 1, 1, flip_s2=False)
         n = 72
 
@@ -591,8 +596,8 @@ def compute_C2(c1_internal, flip_h3_s2_sign: bool = False):
 
         scal_L15 = [[hom_2d_to_1d_bundle(S_L15, C_L15, j, s) for j in range(3)] for s in range(2)]
         scal_Lp15 = [[hom_2d_to_1d_bundle(S_Lp15, C_Lp15, j, s) for j in range(3)] for s in range(2)]
-        rk2_L15 = [[hom_2d_to_tensor_bundle(S_L15, C_L15, S_L15, C_L15, j, s) for j in range(3)] for s in range(2)]
-        rk2_Lp15 = [[hom_2d_to_tensor_bundle(S_Lp15, C_Lp15, S_L15, C_L15, j, s) for j in range(3)] for s in range(2)]
+        rk2_L15 = [[hom_2d_to_tensor_bundle(S_L15, C_L15, S_fac, C_fac, j, s) for j in range(3)] for s in range(2)]
+        rk2_Lp15 = [[hom_2d_to_tensor_bundle(S_Lp15, C_Lp15, S_fac, C_fac, j, s) for j in range(3)] for s in range(2)]
         return scal_L15, scal_Lp15, rk2_L15, rk2_Lp15
 
     r1009 = hom_scalar_and_rank2_gf(1009)
