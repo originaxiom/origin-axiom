@@ -1,0 +1,19 @@
+  units [1, 2, 4, 7, 8, 11, 13, 14]; squares True; the card's sums are the quadratic sums True; Hecke count 24
+DECISIVE: R1 the units, the Gauss squares and sums, the Hecke count 40: False
+  g_3            orbit size 2, value 0.0000000000 +1.7320508076i
+  g_5            orbit size 1, value -1.0000000000 +0.0000000000i
+  g_15           orbit size 2, value -0.0000000000 -1.7320508076i
+  tr U_A         orbit size 1, value 1.0000000000 +0.0000000000i
+  tr U_A^2       orbit size 2, value 2.2360679775 +0.0000000000i
+  tr(P_15 U_A)   orbit size 2, value -2.2360679775 +0.0000000000i
+  sqrt15 tr U_S  orbit size 2, value -0.0000000000 -3.8729833462i
+  P_15 the parity True; U_A unitary True, commutes with P_15 True; (information) B446's U_weil(A) = c U_A with c = -0.0000000000 +1.0000000000i: False
+DECISIVE: R2 the seven observables' kernel is [1, 4], the quotient of order 4, exponent 2 True (the card: {1, 4}, V_4): True
+  tr(W(1,0) U_A)  orbit size 1, value 1.0000000000 +0.0000000000i
+  tr(W(0,1) U_A)  orbit size 1, value 2.0000000000 +0.0000000000i
+DECISIVE: R3 the Weyl-chord pair's kernel is [1, 2, 4, 7, 8, 11, 13, 14] (the card: {1}): False
+  traces equal for k = 1, 2, 3: True; M_chord non-zero entries mod 15: 6; word reversal negates it: True; sign vectors' F_2-rank 2, group order 4
+DECISIVE: R4 Sym^2 traces equal, 6 non-zero entries, negated by theta, F_2-rank 3 (order 8): False
+  N = 105: 48 units; ranks 2 and 2
+DECISIVE: R5 N = 105: F_2-ranks 3 and 2: False
+CONTROL: the checks MISSED the errors made on purpose (R1-R5 each fail: False)
