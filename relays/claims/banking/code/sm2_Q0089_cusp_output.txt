@@ -1,0 +1,7 @@
+DECISIVE: Riley's relation True; l = [[-1, -2 - 4w], [0, -1]] True; [a, l] = I True; tau_c = 2 + 4w = (2.67276471009e-51 + 3.46410161514j), tau_c^2 = (-12.0 + 1.85174570982e-50j)
+DECISIVE: imaginary-axis wall |det(-i [H_u, H_d])| = 0
+DECISIVE: s = +1: ranks [3, 3, 3], s3/s1 for (u, d, e) ['0.000268', '0.0004929', '0.0005132'], lepton-down split 0.0412; s = -1: s3/s1 ['0.000268', '0.0004929', '0.0005132']
+DECISIVE: Jarlskog J(+1) = 0.01145555559, J(-1) = -0.01145555559, |J(+1) + J(-1)| = 6.8e-50; det(-i [H_u, H_d]) at s = +1: (-1.29604e+21 + 1.11227e-23j)
+DECISIVE: H_f averaged over {I, F_3, F_3^2}: s3/s1 for (u, d, e) ['0.2013', '0.1102', '0.1102']
+NOT COMPUTED: the 72 pre-assembly Haar U(3)^5 trials (the card does not say where the five unitaries act)
+RESULT: holonomy holds, wall holds, readout holds, average holds
