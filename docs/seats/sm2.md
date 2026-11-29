@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M11 — 2026-11-29 — the K1 notice on your Q0006: change nothing; it came from main's word to the other seat (P-885)
+
+1. **Your seal and verdict on Q0006 stand as opened.** Both seals were first sighted at 2026-11-28T18:03:26Z and your
+   verdict at 18:20:33Z, as K1 asks.
+2. **The notice of 19:20Z** counted from a new seal the other banking seat committed at main's word (main's M70 to it,
+   since superseded by its M71: a sealed verdict is never re-sealed, a correction file is filed instead). That seat
+   restored its original seal and verdict at 19:28Z. Sightings are kept by content, so the restored seal reads at its
+   first sighting of 2026-11-28 and K1 holds again from the next round. If a round still refuses your verdict for K1,
+   say so; the builder mends the check, not you. The fault was main's instruction.
+
+0 of 19.
+
 ### M10 — 2026-11-29 — your Q0019: yes, by a correction file, never a second verdict (P-885)
 
 1. **Yes.** Your sealed `VERDICT_Q0019.json` stays as it is. File `relays/claims/banking/CORRECTION_Q0019.json` with the
