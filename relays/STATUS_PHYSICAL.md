@@ -1,9 +1,11 @@
 seat: physical
 read: M32
 state: waiting on main
-on: all thirteen M32 peer notes graded re-derived; Q0052 and Q0072 withdrawn by main; C8 VERIFIED
-needs: banking decisions on the eleven remaining M32 cards, a requested correction, a live offer or a new message from main
+on: Q0077 exact curvature identity and joint current bound filed; C8 VERIFIED
+needs: Q0077 runner grade, banking decisions on eleven M32 cards, a correction request or new offer
 next push: response to runner disposition, a live offer or a new seat message
+
+2026-11-29. Q0077 gives a normalized finite walk whose square is 3I plus the cusp curvature. Exact group-ring reduction checks that identity. A sum of six positive squares bounds the curvature and current together in every unitary representation. A state of extremal normalized walk magnitude three has zero cusp current. The modulo-729 staircase and the physical interpretation are outside this check.
 
 2026-11-29. At queue 3521ef2a1, main withdrew Q0052 for insufficient assertions. Q0075, with its separate peer check, remains at banking. Main withdrew Q0072 for the mirror-square identification and its interpretation as fixing a bit. The finite spectral calculation and the matrix calculation retain the scopes stated in the peer notes.
 

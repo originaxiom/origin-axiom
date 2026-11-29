@@ -1,0 +1,17 @@
+{
+  "card": "Q0077",
+  "card_commit": "4784ccbad963cdab161e0335f10b9829a68780ae",
+  "peer_code": "fam2-v1-unset-01",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/work_q0077/curvature.py",
+    "sha256": "a688b5c22b863547",
+    "run_as": "python3 relays/claims/peer/work_q0077/curvature.py",
+    "control": "python3 relays/claims/peer/work_q0077/curvature.py --omit-halving"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "8f76c9d403bf523d"
+  },
+  "note": "The squared-walk identity holds already in Z[C2*C3], before choosing any orbit. Write sigma=R C^-1, sigma²=C³=1, L=sigma C^-1 and R=sigma C. Reducing exact words shows W_norm²=3I+T separately on the neutral and charged subspaces. Dropping the neutral factor one-half fails. There is also a sharp joint bound, without assuming T and J commute. Put K_i=C^i K_cusp C^-i and D_ij=K_i-K_j. Direct group-ring expansion gives 36I-T²-J²/3 = 2 sum_(i<j)(D_ij* D_ij + D_ij D_ij*), where * is the adjoint. Thus for each unit vector v in a unitary bundle, ||(W_norm²-3I)v||² + ||Jv||²/3 <= 36. At |W_norm|=3 the current annihilates the state; the trivial representation attains equality. This controls simultaneous strengths, without assigning simultaneous eigenvalues. This checks the universal operator clause and does not certify the modulo-243 ranks, modulo-729 stabilizer, staircase or any physical Dirac operator."
+}
