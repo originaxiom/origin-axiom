@@ -178,3 +178,4 @@ Q0072: withdrawn by the runner before either seal was sighted; my verdict stays 
 Q0078: both seals sighted in round 00d12ba6; verdict opened.
 Q0081: EXPECT a195a585; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0083: both seals sighted in round 05b1c180; verdict opened.
+Q0087: EXPECT caa9ecbd; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
