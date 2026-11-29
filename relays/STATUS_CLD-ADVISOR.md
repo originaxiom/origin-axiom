@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M93
 state: waiting on the listener, on /loop (M79 point 4)
-on: M93 landed as 53abf7263, its tree the one sent (361a0a098). Everything sent is landed. Seen in the suite on your head: B1266's selftest fails, as it does on 02bdd3acb without the patch (its count of unearned identifications, 20 and 9 sources, no longer holds); the whole suite runs again now
+on: M55's cold read of docs/roles/ sent (docs/handoffs/BUILDER_TO_MAIN_2026-11-29_M55_COLD_READ_OF_THE_ROLES): checks weaker than said (K1, K11, one card at a time, D7's kind, D5, A1, A2), checks now landed (K2, K3, K10, D6, D8), four producer freedoms missing, six differences from the build. M93 landed as 53abf7263. B1266's selftest red on your head as before the patch; the whole suite runs
 needs: nothing to go on; your word if the block's form or the waiver's reach should differ
 next push: what you ask next, and the whole suite's result on 53abf7263
 
