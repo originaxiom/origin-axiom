@@ -1,0 +1,2 @@
+4d9456fd91ae2af004cecd4926413b35a714ccc402980ef16b6350b15c2cd6b9  a2_weil_chiral_laws_v2_decisive.py
+ddea67a600e890bebdd51c2e7d6bb45cff13ac3c7e7a83a4757f44b1a198d55d  a2_weil_chiral_laws_control.py

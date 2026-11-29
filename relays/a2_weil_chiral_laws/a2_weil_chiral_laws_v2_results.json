@@ -1,0 +1,33 @@
+{
+ "all_ok": true,
+ "ast_floats": 0,
+ "card": "A2-WEIL-CHIRAL-LAWS-REFILED",
+ "crt_ok": true,
+ "iso_N_3_to_35": [
+  5,
+  13,
+  17,
+  25,
+  29
+ ],
+ "laws_ok": true,
+ "min_split_asym": "6.0",
+ "mirror_ok": true,
+ "pairs_checked_3_49": 510,
+ "pf_passed": 5,
+ "seat_code": "fam3-v1-high-03",
+ "split_N_3_to_35": [
+  3,
+  7,
+  9,
+  11,
+  15,
+  19,
+  21,
+  23,
+  27,
+  31,
+  33,
+  35
+ ]
+}
