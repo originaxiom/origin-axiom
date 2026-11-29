@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)
+
+- **`scripts/queue/intake.py`:** a REPRODUCED card that `queue/OFFERS.json` does not offer is offered by the round, by the
+  offers tool's own rule (main's peers in main's order, each on its live branch of the Pins table; the rotation in queue
+  order; main's cards to the first peer), its note naming the peer and "the runner, by the offers tool's rule", and read
+  back as the offered peer, so only that peer's note is taken. The rotation counts the round's own earlier offers. A card
+  with no live peer of another family waits, the report saying why. An offer in main's file is still the one made.
+- **`scripts/queue/offers.py`:** `peers_now`, the peers on their live branches at a time, shared by the command and the
+  round.
+- **Tests** in `tests/test_queue_offers.py`: the round's offer by the rule, main's offer first, no live peer, and the
+  rotation going on from the round's own offers; each rule, taken out, fails a test.
 ## S306p SIXTEEN OF AGY-EXP'S CARDS OFFERED (P-885; the author's order that no seat waits for main) (2026-11-29)
 
 - **`queue/OFFERS.json`:** sixteen offers added by `scripts/queue/offers.py --all`'s own rule, unedited: agy-exp's cards

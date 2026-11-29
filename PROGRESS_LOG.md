@@ -20936,3 +20936,11 @@ until a long check finished. The author ordered that no seat ever waits for main
 the builder to move main's remaining chores into the automatic rounds.
 
 0 of 19.
+
+## 2026-11-28 — The intake offers each card to a checking seat by itself (S306p)
+
+**What happened.** A card that reran cleanly used to wait, sometimes for hours, until main wrote down which other seat
+should check it. The intake now chooses that seat itself, by the same fixed rule main used, and records the choice on the
+card. Main writes the list only to change which seats check, or to send a card elsewhere.
+
+0 of 19.

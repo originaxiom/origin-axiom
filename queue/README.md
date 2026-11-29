@@ -49,6 +49,12 @@ left out, and said. Each card takes the next peer of another family in a rotatio
 order, a card offered already moving it where it stands; main's own cards go to the first peer of another family. Main reads the draft and commits the
 file itself.
 
+**[ADDED 2026-11-28 (main's M87 A):** **the round makes the offers itself.** A REPRODUCED card that `queue/OFFERS.json` does
+not offer is offered by the round, by the same rule (the offers tool's `draft` and `peers_now`), its note reading "offered
+to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation counts the round's own earlier offers, read
+from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
+needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+
 **The rounds dispatch the next** (main's M83): a round that moved a card or left one for later dispatches the next
 round itself, by a job that holds only the right to dispatch; a round with nothing to do ends the chain, and the hourly
 cron stays as the fallback.

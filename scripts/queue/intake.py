@@ -80,7 +80,10 @@ PN = _load("peer_note_for_intake", HERE / "peer_note.py")
 BK = _load("banking_for_intake", HERE / "banking.py")
 PEER_HOURS = 72                    # § 9: an offer with no note that holds goes to banking after 72 hours, marked so
 OFFERS = ROOT / "queue" / "OFFERS.json"       # main's offers to peers (main's M79)
-OFFERED_TO = re.compile(r"offered to (\S+) on (\S+) \(queue/OFFERS\.json\)")
+# CHANGED 2026-11-28 (main's M87 A): an offer the round made by the offers tool's rule is read the same way. The pattern as
+# it stood: r"offered to (\S+) on (\S+) \(queue/OFFERS\.json\)"
+BY_THE_RULE = "the runner, by the offers tool's rule"
+OFFERED_TO = re.compile(r"offered to (\S+) on (\S+) \((?:queue/OFFERS\.json|%s)\)" % re.escape(BY_THE_RULE))
 MAX_CARDS = 3                      # cards rerun in one round, so that a round stays inside the job's time
 
 
@@ -248,6 +251,36 @@ def next_round(was, cards, report):
         NEXT_ROUND, word, moved, left, waiting)
 
 
+def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None):
+    """({card id: peer}, [why a seat is left out]): the offers the round makes itself (main's M87 A), by the offers tool's
+    rule, for every REPRODUCED card that queue/OFFERS.json does not offer. The rotation counts every offer made already,
+    from the file or by the round (the card's own history), so it goes on where it stands"""
+    O = _offers_tool()
+    made = dict(offers)
+    for rec in cards.values():
+        got = offered_to(rec)
+        if got and (rec["branch"], rec["card_path"]) not in made:
+            made[(rec["branch"], rec["card_path"])] = {"code": got[0], "branch": got[1]}
+    try:
+        order = json.loads(pathlib.Path(offers_file).read_text(encoding="utf-8")).get("peers")
+    except (OSError, ValueError):
+        order = None
+    the_seats = BK.seats(seats_file) if seats_file else BK.seats()
+    the_peers, why = O.peers_now(root, at, order, codes, the_seats)
+    if not the_peers:
+        return {}, why or ["no peer is live"]
+    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",))
+    return {d["card"]: d["peer"] for d in drafts if d["peer"]}, why
+
+
+def _offers_tool():
+    import importlib.util as _ilu
+    spec = _ilu.spec_from_file_location("offers_tool_for_the_round", pathlib.Path(__file__).resolve().parent / "offers.py")
+    m = _ilu.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def queue_order(cards):
     """the cards' ids in queue order: by the number of the id, Q0001 first (M64 item 13: banking takes cards so)"""
     return sorted(cards, key=lambda c: (int(c[1:]) if c[1:].isdigit() else float("inf"), c))
@@ -371,20 +404,31 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     offers, bad = read_offers(offers_file or OFFERS)
     report += ["queue/OFFERS.json: %s" % b for b in bad]
     the_codes = codes if codes is not None else D.seat_codes()
+    # ADDED 2026-11-28 (main's M87 A, the author's order that no seat waits for main): a REPRODUCED card the file does not
+    # offer is offered by the round itself, by the offers tool's own rule (scripts/queue/offers.py: main's peers on their
+    # live branches, the rotation in queue order, main's cards to the first peer), its note saying so. Main's file is
+    # needed only to change the peers' list, or to give a card another peer.
+    auto, auto_why = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
     for cid in queue_order(cards):
         rec = cards[cid]
         if rec["status"] != "REPRODUCED":
             continue
-        peer = offers.get((rec["branch"], rec["card_path"]))
+        peer, how = offers.get((rec["branch"], rec["card_path"])), "queue/OFFERS.json"
+        if peer is None:
+            peer, how = auto.get(cid), BY_THE_RULE
         if peer is None:
             report.append("%s REPRODUCED, and queue/OFFERS.json offers it to no peer yet" % cid)
+            report.append("%s: the offers tool's rule finds no live peer of another family%s" % (
+                cid, (" (%s)" % "; ".join(auto_why[:3])) if auto_why else ""))
             continue
         why = offer_problems(rec, peer, the_codes)
         if why:
-            report.append("%s: its offer in queue/OFFERS.json is refused: %s" % (cid, "; ".join(why)))
+            report.append("%s: its offer %s is refused: %s" % (
+                cid, "in queue/OFFERS.json" if how == "queue/OFFERS.json" else "by the offers tool's rule", "; ".join(why)))
             continue
-        _move(rec, "OFFERED", "offered to %s on %s (queue/OFFERS.json)" % (peer["code"], peer["branch"]), at)
-        report.append("%s OFFERED to %s on %s" % (cid, peer["code"], peer["branch"]))
+        _move(rec, "OFFERED", "offered to %s on %s (%s)" % (peer["code"], peer["branch"], how), at)
+        report.append("%s OFFERED to %s on %s%s" % (cid, peer["code"], peer["branch"],
+                                                  "" if how == "queue/OFFERS.json" else " (by the offers tool's rule)"))
     # T8: a card OFFERED to a peer moves to PEERED when the peer's note, on the peer's own branch, holds the runner's check
     for cid in sorted(cards):
         rec = cards[cid]

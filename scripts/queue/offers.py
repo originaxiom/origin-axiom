@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """The offers' tool for main (the framework's thin path; register row P-885; main's M80, M81).
 
+[CHANGED 2026-11-28 (main's M87 A): the round itself now offers each REPRODUCED card that the file does not, by this
+command's rule (`draft`, `peers_now`), so that no card waits for main; main's file is needed only to change the peers' list
+or to give a card another peer. This command still prints the list and the draft.]
+
 Main fills `queue/OFFERS.json` (main's M79), and the runner moves each REPRODUCED card whose offer holds to OFFERED. This
 command prints, from the queue's branch, every REPRODUCED card that has no offer yet (its id, branch, path and seat code),
 and a draft offer for each. The same rule drafts every card's offer, so that no offer tells one card from another.
@@ -133,6 +137,15 @@ def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",)):
     return unoffered, drafts, new
 
 
+def peers_now(root, at, order, codes, banking, moved=None):
+    """(the peers in main's order on their live branches, [why a seat is left out]), as the Pins table and the branches'
+    dates on `root` give them at `at` (main's M87 A: the round draws on the same rule as this command)"""
+    pins = {r.split("/", 1)[1] for k, r in D.branches(root=root) if k != "main" and r.startswith("origin/")}
+    moved = moved if moved is not None else {b: moved_at(root, b) for b in pins}
+    live, why = live_branches(codes, banking, pins, moved, at)
+    return peers(order, live), why
+
+
 def main(argv, root=ROOT, moved=None):
     arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
     at = arg("--at") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -147,10 +160,7 @@ def main(argv, root=ROOT, moved=None):
         banking = json.loads(pathlib.Path(root, "queue", "BANKING_SEATS.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         banking = {}
-    pins = {r.split("/", 1)[1] for k, r in D.branches(root=root) if k != "main" and r.startswith("origin/")}
-    moved = moved if moved is not None else {b: moved_at(root, b) for b in pins}
-    live, why = live_branches(codes, banking, pins, moved, at)
-    the_peers = peers(current.get("peers"), live)
+    the_peers, why = peers_now(root, at, current.get("peers"), codes, banking, moved)
     unoffered, drafts, new = draft(cards, offers, the_peers, codes,
                                    ("FILED", "REPRODUCED") if "--all" in argv else ("REPRODUCED",))
     print("the peers, in their order, on their live branches: %s" % (", ".join("%s on %s" % p for p in the_peers) or "none"))
