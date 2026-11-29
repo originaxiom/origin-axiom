@@ -1,0 +1,8 @@
+DECISIVE: Z[SL(2,Z)]: g_C = R^-1 L; g_C^3 = -I; W_- = W_+^*: True; [W_+, W_-] = 0: True; W_+ W_- = 3I + S_6: True; traces of S_6's six summands [3]
+DECISIVE: sister orbits mod 27 of sizes [72, 72, 72], C-invariant [True, True, True], fixed points of C [3, 3, 0]; Weil normalisation giving rho(g_C)^3 = I: G
+DECISIVE: N = 3: Weil sector dims [1, 2, 0]; (excess, |Fix(C)| (d_1 - d_2)) for the three sisters [(6, 6), (6, 6), (0, 0)]
+DECISIVE: N = 5: Weil sector dims [1, 2, 2]; (excess, |Fix(C)| (d_1 - d_2)) for the three sisters [(0, 0), (0, 0), (0, 0)]
+DECISIVE: N = 9: Weil sector dims [3, 4, 2]; (excess, |Fix(C)| (d_1 - d_2)) for the three sisters [(6, 6), (6, 6), (0, 0)]
+DECISIVE: N = 15: Weil sector dims [5, 6, 4]; (excess, |Fix(C)| (d_1 - d_2)) for the three sisters [(6, 6), (6, 6), (0, 0)]
+NOT COMPUTED: the +-6 zero-mode confinement (max^2 = 28, abs6_27_81), the operator whose norms give the UV freeze 5.67209 < 5.91904 on O_243 (x) Weil_3, the G_27 coset null controls, the mismatched-pairing break above 50: the card does not define them closely enough to rebuild
+RESULT: the group-ring identities and the excesses hold; the card is not decidable as filed
