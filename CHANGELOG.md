@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p THE ROADMAP ROUND OPENED: EVERY PRODUCING SEAT'S ENDGAME PLAN IN ONE FORM (the author's word) (2026-11-30)
+
+- **`docs/seats/{agy,agy-exp,agy-002,chat1,physical}.md`:** each seat writes `relays/ROADMAP_2026-11-30_<SEAT>.md` in
+  seven sections (the endgame, what is established, the steps with what decides each, the step that matters most, what
+  the record gets wrong, the count, the disagreements); main writes its own in the same form, drafts the consensus,
+  every seat answers it, and the author locks it.
+
 ## S306p THE NEW BANKING SEAT UNBLOCKED; THE CARD'S TEXT TO MOVE ONTO THE QUEUE BRANCH (P-885; M101) (2026-11-30)
 
 - **`docs/seats/sm3.md`:** reading a routed card's claim card on its producer's branch is allowed (the author's word in
