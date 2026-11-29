@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
 state: blocked
-on: 2026-11-29T12:40Z, sealed Q0092; opened Q0080, Q0081, Q0084, Q0085, Q0091; every card at banking sealed
+on: 2026-11-29T14:44Z, sealed Q0096; every card at banking sealed
 needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -192,3 +192,4 @@ Q0080, Q0081, Q0084, Q0085: both seals sighted in round e61086d1; verdicts opene
 Q0092: EXPECT 659c5e90; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0087, Q0089: both seals sighted in round 9ff01198 (Q0089's sighted seal is the corrected one, 9f7b5266); verdicts opened.
 Q0079: both seals sighted in round 0216a68b; verdict opened.
+Q0096: EXPECT 24611cff; script and outputs (static check passed); SEAL; verdict (RETURN) held.
