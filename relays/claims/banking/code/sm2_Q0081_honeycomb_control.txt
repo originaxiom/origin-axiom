@@ -1,0 +1,5 @@
+DECISIVE: O_81: 648 points, |G_81| = 1944, <L^2, R^2> abelian True of order 324, L^18 (3,3,3) = (3, 78, 78); honeycomb (par, a, b) -> L^2a R^2b r_par a bijection: True, the four transition rules hold: True
+DECISIVE: det(mu - W_+^2(phi)) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2 at phi = pi/M, M = 3, 9, 5, 25, 7 and two other angles: largest coefficient error 3.3e+01; at M = 9 max sqrt|mu| = 1.973076457, sqrt(w_9 + sqrt(w_9^2 - 4)) = 1.915298165
+DECISIVE: V_3 = 0 mod 3 on {1,2}^3 (exceptions 0); O_243 (5832 points) modulo the normal closure of <(LR)^3, (R^-1 L)^3>: 648 orbits; the dilation v -> 28 v: order 3 on O_243 True, commutes with L, R True, 1944 classes; L + R on the omega-twisted sector: spectral radius 1.5218737, top singular value 2.0000000
+DECISIVE: S_cov ratio at (3,3,3) 2.800000 (14/5 = 2.8); along the L-ray (4s + 6)/(s + 6) to relative error 4.4e-16, last 4.000000000; real circulant averages: q = 1, 2 moduli differ by at most 8.9e-16 over 20 random matrices; H_chiral at (3,3,3) sector eigenvalues [17.875644347, 42.124355653, 66.0] against [17.875644347, 42.124355653, 66]
+RESULT: honeycomb holds, bloch fails, mod243 holds, markoff holds
