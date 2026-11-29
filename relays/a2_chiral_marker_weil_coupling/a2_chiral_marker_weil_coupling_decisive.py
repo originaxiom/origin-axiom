@@ -121,7 +121,7 @@ def build_tower_bundle(N: int):
     # Wait: even simpler! In our BFS, track the EXACT word (or parent+gen) for each representative t_v (only 5,832 reps!),
     # apply t_{g(v)}^{-1} to g(t_v(u0)) directly in O(depth <= 25) tuple steps!!
     # Let's do BFS on states recording parent and generator ('C' or 'S') -> exact inverse word in <= 25 steps!
-    parent = [(-1, "")] * group_order
+    parent = [(-1, "")]
     # Re-run tiny BFS with parent pointers (0.5s)
     seen2 = {start: 0}
     q2 = [start]
@@ -132,6 +132,7 @@ def build_tower_bundle(N: int):
                 seen2[nxt] = len(q2)
                 q2.append(nxt)
                 parent.append((idx_s, gname))
+    assert len(parent) == group_order
 
     # Extract shortest word (from left) for each orbit rep t_v
     rep_state_idx = {}
