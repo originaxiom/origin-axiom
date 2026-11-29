@@ -1,0 +1,5 @@
+DECISIVE: C1_COMMON_COVER ord_2o2t=1152 ord_R=(8,6) r12_decouples=True tilde_G=[432, 3888, 104976] hat_G=[3456, 31104, 839808] hat_H=[48, 48, 144] hat_H3_inv=(8,6,4,14) z2t_comm=True z2o_comm=False q8_mod243=True
+DECISIVE: C2_BUNDLE_CURVATURE scalar_L15=[[0, 0, 0], [0, 0, 0]] scalar_Lp15=[[0, 0, 0], [0, 0, 0]] rank2_L15=[[1, 0, 0], [0, 0, 0]] rank2_Lp15=[[0, 1, 0], [0, 0, 0]] ord_Kp=(3,4,12) N_order=27 N_in_ker_2o2t=True curved_m1_m2_zero=True
+DECISIVE: C3_CENSUS_UNIQUENESS input_sha16=f50211a4a0a00c2f total_lock248_2T=14 zero_2O_count=12 survivors_2O=['s447', 's560'] unique_geom_2O=s447 s447_2O=144 s560_2O=48
+DECISIVE: C3_TOWER_LIFTING s447_L3_surj=2592 s560_L3_surj=864 s447_L4_all27=[27, 27, 27, 27, 27, 27] s447_joint_hatG3=[3456, 3456, 3456, 3456] s447_exact_hatG3_cls=2 s447_L5_ord=104976 s560_L5_ord=104976
+DECISIVE: C4_CUSP_JARLSKOG all_in_fd=True m004_zero=True all_6_chiral_nz=True mirror_odd=True haar_u3_10=True s447_bos=(0.0017356974,0.00059275432) s447_spin=(0.0010645614,0.00014306622) s560_spin=(0.014977219,0.0020197672) ast_floats=0
