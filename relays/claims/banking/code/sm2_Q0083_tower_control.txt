@@ -1,0 +1,7 @@
+DECISIVE: |G_k| = [24, 216, 1944, 52488] for k = 2..5; step F_3-ranks at k = 3, 4, 5: [2, 2, 3]; |G_5| = 24 * 3^7
+DECISIVE: mod 729: orbit 52488 = 8 * 3^8: True, fixed points of C 3, neutral and charged dimensions [17498, 17495]
+DECISIVE: W_6 top non-trivial eigenvalue against 2 sqrt(5 + 4 cos(pi/M)) at (N, seed, orbit, value) [(27, (3, 3, 3), 72, np.float64(5.291502622)), (81, (3, 3, 3), 648, np.float64(5.919044005)), (125, (0, 5, 35), 120, np.float64(5.739710089)), (625, (0, 5, 285), 3000, np.float64(5.989477041)), (343, (7, 14, 168), 1176, np.float64(5.866472695))]: worst difference 3.0e-01
+DECISIVE: top W_6 eigenvalue on O_243 orthogonal to the O_81 pullbacks 5.67208641029; top non-trivial on O_81 5.91904400495; below: True
+DECISIVE: arithmetic against the card's printed values: g_4,+(2)/g_4,+(0) = 6.81626036537 (card 6.81626033638), exp(pi (sqrt 13 - 1)/sqrt 3) = 112.837332582 (card 112.837333528), 8 pi^2/sqrt 3 = 45.5857500621 (card 45.5857500686); the ceilings 10 and 150 hold either way: True
+NOT COMPUTED: the step ranks 7, 7, 7, 12 at k = 6..9 and the Hensel-jet recipe, the Clifford spans for m = 4..9, the 2I leaf counts [4920, 4920, 4560], and the X_omega Dolbeault integrals (8 pi^2/sqrt 3, the g_4 values, ||Psi_0||/||Psi_1||)
+RESULT: the checkable parts do not come out; the card is not decidable by me in full
