@@ -522,7 +522,7 @@ def run_countercheck():
             cfs = [QQ.one]
             for k_d in range(1, dq_n + 1):
                 cfs.append(-sum(ps[j_d] * cfs[k_d - j_d] for j_d in range(1, k_d + 1)) / QQ(k_d))
-            return [mp.mpf(c.p) / mp.mpf(c.q) for c in cfs]
+            return [mp.mpf(int(c.p)) / mp.mpf(int(c.q)) for c in cfs]
 
         cfs_h1 = poly_from_216(H1_216_m1)
         cfs_h2 = poly_from_216(H2_216_m1)
