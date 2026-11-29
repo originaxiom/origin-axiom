@@ -1,0 +1,22 @@
+{
+ "card": "Q0091",
+ "card_commit": "f581dbef8b596f5df40a7b1d9da2e777c7823f15",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, rebuilds every object the refiled card defines and finds each value it states. In SL(2, Z), exactly: g_C = -R^-1 L = [[-1, -1], [1, 0]] has g_C^3 = I; as multisets of integer matrices W_+ W_- = W_- W_+, W_+ W_- = 3 I + S_6, W_+^* = W_-, and all six summands of S_6 have trace 3. The register Weil_{N,1} as written (G_{N,1} = sum z^(-inv2 b^2), rho(g_C) = rho(S^-1)^2 rho(R)^dag rho(L)) has rho(g_C)^3 = I and (d_0, d_1, d_2) = (1, 2, 0) at N = 3 (also [1, 2, 2], [3, 4, 2], [5, 6, 4] at N = 5, 9, 15). On l^2(O_27) (x) Weil_N: ||[W_+cpl, W_-cpl]||_F <= 8.0e-13 for N = 3, 5, 9, 15, while the card's mismatched rho(-L R^-1) gives 58.79, 68.19, 101.82, 132.70, all above 50. dim H_1 - dim H_2 on the sisters (3,3,3), (3,3,12), (3,3,15) is [6, 6, 0] at N = 3 and at N = 15 (|Fix(C_perm)| = 3, 3, 0; [0, 0, 0] at N = 5 and [6, 6, 0] at N = 9), and W_6cpl's spectra on H_1 and H_2 at N = 3 differ for (3,3,3) and agree for (3,3,15), [False, True]. On O_27 and O_81 (x) Weil_3 (dimensions 216, 1 944; Hermitian) no eigenvalue has modulus 6, max |ev|^2 = 28 at 27 and max |ev| = 5.919044 at 81. On O_243 (x) Weil_3 (17 496) J_pull as written has J J^dag = I and J W_243 = W_81 J; on ker J_pull the spectrum runs from -5.67209 to 5.67209, below 5.919044 - 0.24, the freeze. G_27 has order 216; on G_27 / H for H = {1}, <L>, <LR>, <C> (216, 18, 72, 72 cosets) dim H_1 - dim H_2 = [0, 0, 0, 6] = 2 |Fix(C)|. The control puts the mismatched rho(-L R^-1) into C_joint, which breaks [W_+cpl, W_-cpl] = 0 (58.8 and up), exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0091_own.py",
+  "sha256": "f77425d8e8ff18e1",
+  "run_as": "python3 relays/claims/banking/q0091_own.py",
+  "control": "python3 relays/claims/banking/q0091_own.py --plant-mismatch"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "7c262e294dd2d4d9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
