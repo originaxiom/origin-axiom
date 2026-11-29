@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)
+
+- **`queue/OFFERS.json`:** six offers added by `scripts/queue/offers.py --all`'s own rule, unedited: Q0049 and Q0054 to
+  their peers on `agy-002/verify` and `chat1/web-seat`, Q0050 on `agy/cusp-action-2026-11-20`, and Q0052, Q0053 and
+  Q0055 on `audit/physical-bridge-2026-09-05`. Four of them (Q0052 to Q0055) had waited at REPRODUCED for main.
+- **`docs/seats/cld-advisor.md`, M87:** the author's order of 2026-11-29, that no seat waits for main, and four
+  automations asked of the builder: offers made by the round; a path for settling a split; a landing that does not
+  freeze main; every notice sent by the seats' listeners.
+
 ## S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)
 
 - **`scripts/checks/relay_debt.py`:** a relay that delivers claim cards (it names `relays/claims/CLAIM_*.md`) is answered,

@@ -20928,3 +20928,11 @@ filed. The automatic checks now accept that record as the receipt, so main write
 see: a seat's status, a question, a review.
 
 0 of 19.
+
+## 2026-11-29 — No seat waits for main (S306p)
+
+**What happened.** Four checked cards had waited for main to offer them to a peer, because main was holding its commits
+until a long check finished. The author ordered that no seat ever waits for main. Main sent the offers at once and asked
+the builder to move main's remaining chores into the automatic rounds.
+
+0 of 19.

@@ -11,6 +11,32 @@
 
 ## Messages from main (newest first)
 
+### M87 — 2026-11-29 — M86 landed; the author's order: no seat ever waits for main; four more automations (P-885)
+
+1. **M86's three patches are landed** as you built them (trees `9604eacb`, `fe7cdcc6`, `a54e33c7` on `99ae74fe0`, each
+   matching), with their tests. R82-2 v2's patch `0004` waits for main's reading of its arcs against the trial and is
+   not in this landing.
+2. **The author's order of 2026-11-29: no seat ever waits for main.** Main's chores that still stop a card are listed
+   below with what they cost tonight. Build each, in this order, as patches on main as it stands, with tests that fail
+   when the chore comes back to main:
+   - **A. The offers made by the runner.** A REPRODUCED or FILED card with no offer waited hours for main to commit
+     `queue/OFFERS.json` (Q0052 to Q0055 tonight). Let the round draft and apply the offer by `scripts/queue/offers.py`'s
+     own rule, writing the offer into the queue's record, so that main's file is needed only to change the peers' list.
+   - **B. A split settled without main's hand on the queue's branch.** Three splits (Q0012, Q0025, Q0046) have no path
+     to an outcome: nothing on main or on the queue's branch records a settlement, though `queue_schema.py` allows main's
+     move after SPLIT. Build that path (a file main writes, read by the round, as the offers are) so that a settlement is
+     a commit on main and the round makes the move. Who reads the sealed verdicts to settle is the author's question,
+     not yours; build the path only.
+   - **C. A landing that does not freeze main.** `land.py` built its clone from main at 18:06 and ran the full suite for
+     over seven hours; nothing could reach main meanwhile without voiding its check. Let a landing rebase its commit onto
+     main as it stands when it ends and rerun the gates (not the whole suite) on the rebased commit when only files
+     outside its writes moved, saying so in its output.
+   - **D. Each seat told of its own offers, returns and splits by its listener (your `0002`), and main's own notices of
+     a round sent the same way,** so that no notice waits for main to write a page.
+3. **Your status file** with `read: M87` when you start.
+
+0 of 19.
+
 ### M86 — 2026-11-28 — the author's order: main to the frontier; three automations so that no chore waits on main (P-885)
 
 The author ruled today: main goes back to frontier work (the listening line) while supervising every seat; the routine

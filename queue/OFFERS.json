@@ -390,6 +390,54 @@
     "code": "fam1-v1-unset-03",
     "branch": "chat1/web-seat"
    }
+  },
+  {
+   "branch": "chat1/web-seat",
+   "path": "relays/claims/CLAIM_2026-11-28_p589c_the_exact_norms_in_the_queue_form.md",
+   "peer": {
+    "code": "fam3-v1-high-03",
+    "branch": "agy-002/verify"
+   }
+  },
+  {
+   "branch": "chat1/web-seat",
+   "path": "relays/claims/CLAIM_2026-11-28_p644_the_rival_object_in_the_queue_form.md",
+   "peer": {
+    "code": "fam3-v1-high-01",
+    "branch": "agy/cusp-action-2026-11-20"
+   }
+  },
+  {
+   "branch": "main",
+   "path": "relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/cusp-action-2026-11-20",
+   "path": "relays/claims/CLAIM_2026-11-28_agy_c73_global_markoff_cusp_orbits_2adic_closure_cyclotomic_chebyshev_rates_and_analytic_mirror_lock.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-11-28_a2_twelve_chords_veff_torsor.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/cusp-action-2026-11-20",
+   "path": "relays/claims/CLAIM_2026-11-28_agy_c75_mod243_curved_bundles_chiral_markers_mod3125_freezing_and_prime_trichotomy.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
   }
  ]
 }
