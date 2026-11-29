@@ -1,0 +1,18 @@
+DECISIVE: GL(2,Z): {'mirror rule P o R squared == LR': True, 'sigma = L o P squared == LR': True, 'P LR P == RL': True, 'P C P == C^-1': True, 'g == [[-1,-1],[2,1]]': True, 'g order 4 (g^2 = -I)': True, 'g LR g^-1 == (LR)^-1': True, 'traces of P o R and its inverse': True, 'g C g^-1 rotation of order 3, sense of C, not in {C, C^-1}': True, 'picks LR -> C, (LR)^-1 -> C^-1, RL -> C^-1': True}
+DECISIVE: GL(2,Z): g C g^-1 = [[-5, -3], [7, 4]]; picks {'LR': ['C'], '(LR)^-1': ['C^-1'], 'RL': ['C^-1'], '(LR)^-1 with gCg^-1': ['gCg^-1']}
+DECISIVE: N = 9, r = +1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 2, '-1.000000'), ('(LR)^-1', 2, '1.000000'), ('RL', 2, '1.000000'), ('(LR)^-1 with g C g^-1', 2, '1.000000')]
+DECISIVE: N = 9, r = -1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', -2, '-1.000000'), ('(LR)^-1', -2, '1.000000'), ('RL', -2, '1.000000'), ('(LR)^-1 with g C g^-1', -2, '1.000000')]
+DECISIVE: N = 15, r = +1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 2, '-1.000000'), ('(LR)^-1', 2, '1.000000'), ('RL', 2, '1.000000')]
+DECISIVE: N = 15, r = -1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', -2, '-1.000000'), ('(LR)^-1', -2, '1.000000'), ('RL', -2, '1.000000')]
+DECISIVE: N = 27, r = +1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 2, '-1.000000'), ('(LR)^-1', 2, '1.000000'), ('RL', 2, '1.000000'), ('(LR)^-1 with g C g^-1', 2, '1.000000')]
+DECISIVE: N = 27, r = -1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', -2, '-1.000000'), ('(LR)^-1', -2, '1.000000'), ('RL', -2, '1.000000'), ('(LR)^-1 with g C g^-1', -2, '1.000000')]
+DECISIVE: N = 81, r = +1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 2, '-1.000000'), ('(LR)^-1', 2, '1.000000'), ('RL', 2, '1.000000'), ('(LR)^-1 with g C g^-1', 2, '1.000000')]
+DECISIVE: N = 81, r = -1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', -2, '-1.000000'), ('(LR)^-1', -2, '1.000000'), ('RL', -2, '1.000000'), ('(LR)^-1 with g C g^-1', -2, '1.000000')]
+DECISIVE: N = 243, r = +1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 2, '-1.000000'), ('(LR)^-1', 2, '1.000000'), ('RL', 2, '1.000000')]
+DECISIVE: N = 243, r = -1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', -2, '-1.000000'), ('(LR)^-1', -2, '1.000000'), ('RL', -2, '1.000000')]
+DECISIVE: N = 7, r = +1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 0, '0.000000'), ('(LR)^-1', 0, '0.000000'), ('RL', 0, '0.000000')]
+DECISIVE: N = 7, r = -1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 0, '0.000000'), ('(LR)^-1', 0, '0.000000'), ('RL', 0, '0.000000')]
+DECISIVE: N = 43, r = +1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 0, '0.000000'), ('(LR)^-1', 0, '0.000000'), ('RL', 0, '0.000000')]
+DECISIVE: N = 43, r = -1: (tick, X with the picked rotation, X Y in units of 2/sqrt 3): [('LR', 0, '0.000000'), ('(LR)^-1', 0, '0.000000'), ('RL', 0, '0.000000')]
+DECISIVE: 40 levels divisible by 3 and 13 prime to 3, r = +-1: registers not unitary or C3^3 != I: []; X with C flips with r at every level divisible by 3: True; failures: 166 first [(9, 1, '(LR)^-1', (1.9999999999999982+3.1380168328287695e-15j), 0.5773502691896257), (9, 1, 'RL', (1.9999999999999982+3.1380168328287695e-15j), 0.5773502691896244), (9, 1, 'reversed with gCg^-1', (1.9999999999999982+3.1380168328287695e-15j), 0.5773502691896257)]
+RESULT: GL2Z holds, register fails

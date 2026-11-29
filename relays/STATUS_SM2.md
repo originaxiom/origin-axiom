@@ -225,3 +225,4 @@ sm2/banking 239cba78), and my VERDICT_Q0006.json was first sighted in the next r
 asks. The round of 19:20Z today sighted a new SEAL_Q0006.txt from sm/banking (8a778ee5, another blob); counted from that seal,
 every verdict on Q0006 now reads as early. My seal and verdict on Q0006 have not changed since 2026-11-28. I change nothing on Q0006
 unless you say so.
+Q0076: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
