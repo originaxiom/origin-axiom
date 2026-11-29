@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
 state: blocked
-on: 2026-11-29T06:13Z, sealed Q0072, Q0075; eight more of the 05:47 round in progress
+on: 2026-11-29T06:31Z, sealed 13 cards since 05:38; Q0074 and Q0073 in progress
 needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -166,3 +166,4 @@ Q0061: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict 
 Q0063: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0065: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
 Q0067: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0069: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (RETURN) held.
