@@ -5,7 +5,7 @@
  "commit": "f581dbef8b596f5df40a7b1d9da2e777c7823f15",
  "card_path": "relays/claims/CLAIM_2026-11-28_ul2_coupled_weave_weil_dirac_systole_identity_sister_index_and_uv_freeze.md",
  "title": "Universal Z[SL(2,Z)] Dirac-systole commutation law W_+ W_- = 3I + S_6, three-sister coupled Weave x Weil chiral index (+6 vs 0), +-6 zero-mode confinement, and coupled mod-81 UV freeze (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T11:29:15Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at f2d8cc91c: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T11:29:15Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
