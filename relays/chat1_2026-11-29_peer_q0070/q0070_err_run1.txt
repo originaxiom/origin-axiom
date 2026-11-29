@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-11-29_peer_q0070/q0070_check.py", line 283, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-11-29_peer_q0070/q0070_check.py", line 265, in main
+    ok3, f, c2 = m004_parabolic()
+                 ~~~~~~~~~~~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-11-29_peer_q0070/q0070_check.py", line 222, in m004_parabolic
+    g = sp.gcd_list([sp.Poly(e, x) for e in D if e != 0]) if any(e != 0 for e in D) else None
+        ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 5575, in gcd_list
+    result = try_non_polynomial_gcd(seq)
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 5558, in try_non_polynomial_gcd
+    domain, numbers = construct_domain(seq)
+                      ~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/constructor.py", line 363, in construct_domain
+    result = _construct_simple(coeffs, opt)
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/constructor.py", line 37, in _construct_simple
+    is_complex = pure_complex(coeff)
+  File "/usr/local/lib/python3.13/site-packages/sympy/core/evalf.py", line 170, in pure_complex
+    h, t = v.as_coeff_Add()
+           ^^^^^^^^^^^^^^
+AttributeError: 'Poly' object has no attribute 'as_coeff_Add'

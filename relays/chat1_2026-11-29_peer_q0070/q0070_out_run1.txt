@@ -1,0 +1,3 @@
+DECISIVE: N1 |Aut(2T)| = 24; classes onto 2T [2, 2, 2, 2, 2, 2]; as the card says: True
+DECISIVE: N2 the two Fox routes agree: True; monic palindromic: True; degrees [2, 40, 24, 18, 30, 12]; |Delta(-1)| [5, 5, 5, 15, 15, 5]; m004 t^2 - 3t + 1: True, coprime to the others: True; as the card says: True
+  m003: Delta = t**2 + 3*t + 1, |Delta(-1)| = 1

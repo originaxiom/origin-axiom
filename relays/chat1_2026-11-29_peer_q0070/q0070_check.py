@@ -29,6 +29,10 @@ THE CONDITION, written before any of this was run. The card holds where this sea
   Any one failing is a fault in the card as this seat reads it, or in this seat's reading; the note says which.
   Printed, not judged: m003's Alexander polynomial and value at -1.
 
+THE FIRST RUN, AND WHAT CHANGED AFTER IT (post hoc; the condition is unchanged). The first run, at commit 657d6bb7d
+(output q0070_out_run1.txt), printed N1 and N2 and then stopped with a traceback in N3: it handed sympy's gcd_list a
+list of Poly objects, which that function does not take. The list now holds expressions; nothing else changed.
+
 NOT CHECKED HERE: the PSL(2, F_p) obstruction primes [17, 17, 13, 13, 11] and the card's Bezout slope-shift rule; the
 Groebner derivation as the card does it; the D_5 -> BD_5 spinor lifting it says 5 | |Delta(-1)| explains; fiberedness
 beyond the monic Alexander polynomial (monic is necessary for a fibration, not sufficient); the card's controls.
@@ -219,10 +223,11 @@ def m004_parabolic():
             M = M * L[c]
         return M
     D = sp.expand(word("a" + W) - word(W + "b"))
-    g = sp.gcd_list([sp.Poly(e, x) for e in D if e != 0]) if any(e != 0 for e in D) else None
-    if g is None:
+    nz = [e for e in D if e != 0]
+    if not nz:
         return False, None, None
-    f = [fa for fa, _ in sp.factor_list(g.as_expr())[1] if sp.Poly(fa, x).degree() >= 1 and fa != x]
+    g = sp.gcd_list(nz)
+    f = [fa for fa, _ in sp.factor_list(g)[1] if sp.Poly(fa, x).degree() >= 1 and fa != x]
     if len(f) != 1 or sp.Poly(f[0], x).degree() != 2:
         return False, f, None
     f = sp.Poly(f[0], x)
