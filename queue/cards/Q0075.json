@@ -1,0 +1,32 @@
+{
+ "id": "Q0075",
+ "seat_code": "fam1-v1-unset-01",
+ "branch": "main",
+ "commit": "3bf54db561a59328fd74cd8d8084626a25a0fd77",
+ "card_path": "relays/claims/CLAIM_2026-11-29_main_chiral_blindness_asserted.md",
+ "title": "the whole is chirally blind outside one marker, asserted: on each native bundle B_j over omega's orbit mod 27 and 81, the six-move sum's doubled sector is q = 0, the only exceptional modes are the triple -3, 0, 3, in the sector q = j of the",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-11-29T04:37:52Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-11-29T04:37:52Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 10 decisive lines, hash c2ea3ea0d0f5ff2a; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-11-29T04:37:52Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  }
+ ]
+}

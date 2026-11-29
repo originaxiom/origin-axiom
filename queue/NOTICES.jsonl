@@ -140,3 +140,6 @@
 {"at": "2026-11-29T04:32:16Z", "branch": null, "card": "Q0012", "text": "Q0012 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-11-29T04:32:16Z", "branch": null, "card": "Q0025", "text": "Q0025 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-11-29T04:32:16Z", "branch": null, "card": "Q0046", "text": "Q0046 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-29T04:37:52Z", "branch": null, "card": "Q0075", "text": "Q0075: origin/main relays/claims/CLAIM_2026-11-29_main_chiral_blindness_asserted.md (found on its branch)"}
+{"at": "2026-11-29T04:37:52Z", "branch": null, "card": "Q0075", "text": "Q0075 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T04:37:52Z", "branch": null, "card": "Q0075", "text": "Q0075 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
