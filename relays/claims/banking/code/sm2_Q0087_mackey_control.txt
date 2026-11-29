@@ -1,0 +1,15 @@
+DECISIVE: |O_N| = [72, 648, 5832], |G_N| = [216, 1944, 52488], |S_N| = [3, 3, 9] for N = 27, 81, 243
+DECISIVE: chi_1 (L -> w^2, R -> w, C -> w) is a homomorphism on G_27 (216 elements): False; chi_1(X) = w^2: False
+DECISIVE: N = 27, j = 0: sector dims [26, 23, 23], exceptional modes by sector (q = 0 halved) [[-3.0, 0.0, 3.0], [], []], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 27, j = 1: sector dims [23, 26, 23], exceptional modes by sector (q = 0 halved) [[], [-3.0, 0.0, 3.0], []], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 27, j = 2: sector dims [23, 23, 26], exceptional modes by sector (q = 0 halved) [[], [], [-3.0, 0.0, 3.0]], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 81, j = 0: sector dims [218, 215, 215], exceptional modes by sector (q = 0 halved) [[-3.0, 0.0, 3.0], [], []], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 81, j = 1: sector dims [215, 218, 215], exceptional modes by sector (q = 0 halved) [[], [-3.0, 0.0, 3.0], []], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 81, j = 2: sector dims [215, 215, 218], exceptional modes by sector (q = 0 halved) [[], [], [-3.0, 0.0, 3.0]], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 243, j = 0: sector dims [1946, 1943, 1943], exceptional modes by sector (q = 0 halved) [[-3.0, 0.0, 3.0], [], []], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 243, j = 1: sector dims [1943, 1946, 1943], exceptional modes by sector (q = 0 halved) [[], [-3.0, 0.0, 3.0], []], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: N = 243, j = 2: sector dims [1943, 1943, 1946], exceptional modes by sector (q = 0 halved) [[], [], [-3.0, 0.0, 3.0]], the marker {-3, 0, 3} alone in q = j: True
+DECISIVE: at N = 81, 243 the six +-2 cos(2 pi m/9), m = 1, 2, 4 ([-1.8794, -1.5321, -0.3473, 0.3473, 1.5321, 1.8794]) in q = 1 and q = 2 with equal positive multiplicity: True ({(81, 0): [4, 4, 4, 4, 4, 4], (81, 1): [4, 4, 4, 4, 4, 4], (81, 2): [4, 4, 4, 4, 4, 4], (243, 0): [4, 4, 4, 4, 4, 4], (243, 1): [4, 4, 4, 4, 4, 4], (243, 2): [4, 4, 4, 4, 4, 4]})
+DECISIVE: Weil_3(+1): u_+ has neg_i = +1 and character (L, R, C) = [(-0.5-0.866025404j), (-0.5+0.866025404j), (-0.5+0.866025404j)] = chi_1: True; u_- block has neg_i = -1: True; on O_N (x) u_- spec(q=1) minus spec(q=2): {27: ([-4.2426, -3.0, 3.0, 4.2426], [0.0]), 81: ([-4.2426, -3.0, 3.0, 4.2426], [0.0])}
+DECISIVE: m004: g (LR) g^-1 = (LR)^-1 True, det d tau_amph = -1; tr rho_1([a,b]) = 1 - w True, tr conj rho_1([a,b]) = 1 - w^2 True; Pin(3) lift flips Gamma_chir True
+RESULT: groups holds, chi fails, bundles holds, weil holds, m004 holds
