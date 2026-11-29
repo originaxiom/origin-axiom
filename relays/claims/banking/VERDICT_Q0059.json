@@ -1,0 +1,21 @@
+{
+  "card": "Q0059",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions. In the weight basis of Spin(10), the 10 having weights +-e_i and the 16 the (+-1/2)^5 with an even number of minus signs, the invariant 10_H x 16 x 16 has exactly 40 unordered monomials H_w psi_a psi_b (w + a + b = 0), four for each of the ten vector weights. With P_5 = diag(-1,-1,-1,+1,+1) on 5 + 5bar, +P_5 = +1 keeps the 4 doublet states and 16 monomials, none containing a colour triplet, and drops the 6 triplet states and their 24 monomials; that is one discrete sign choice. In E_8, with the 240 roots written in the simple-root basis and graded by the coefficient of the node of mark 5 (marks 2, 3, 4, 6, 5, 4, 3, 2), the grade dimensions are 48 (40 roots and the 8 Cartan directions), 50, 50, 50, 50; the extended diagram without that node splits into two A_4's, and against the first SU(5) the four nonzero grades are a 10 with multiplicity 5 (twice) and a 5 or 5bar with multiplicity 10 (twice), so the 5 and the 5bar each have perp dimension 10. The X_0(2) valence proof the card adopts from B1974 I did not recheck; the card does not claim it. The control, keeping -P_5 = +1 instead, keeps 24 monomials, all with a colour triplet, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0059_kawamura.py",
+    "sha256": "33fa0a0f236582cb",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0059_kawamura.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0059_kawamura.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "62e4ca07e6bbee75"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

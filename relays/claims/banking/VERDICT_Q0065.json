@@ -1,0 +1,21 @@
+{
+  "card": "Q0065",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card cannot be decided as filed. Its decisive statements beyond the cover arithmetic rest on objects it does not define: the SL(2, Z) cube representation W(gamma) whose image has order 48 (projectively 24) with ord W(M) = 3, the covariant Y_hat and its SL(2, Z) law to 10^-28, the cut-free Floquet and 72 x 72 KK operators giving the CKM alignment 0.98344 and the quark ratio 0.20276, the Haar and inversion-pairing checks, and the 8^3_4 cusp spinors. The cover arithmetic I recomputed with my own code: for M = LR = [[2,1],[1,1]], ord(M mod 30) = 60; the least k < 60 for which M^k fixes an exact-order-30 point of (Z/30)^2 is 12, and M^12 fixes 96 such points, falling into 8 orbits of <M> of size 12. These agree with the card. The control, M replaced by [[1,1],[1,2]]^2 = [[2,3],[3,5]], has order 30, first fixes points at k = 6, in 16 orbits, and exits 1. To be decidable the card should write down W(gamma), Y_hat and the operators behind the readouts.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0065_cover.py",
+    "sha256": "6e44d7cfbea347e2",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0065_cover.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0065_cover.py --control"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "e8e2e564d2fc2504"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

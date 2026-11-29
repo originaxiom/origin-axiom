@@ -1,0 +1,21 @@
+{
+  "card": "Q0057",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card cannot be decided by me as filed. Its decisive numbers (the spin-1/2 Liouville Kahler Gramian diag(1.0702, 0.868397, 1.0614) at tau_8^+, the Takagi PMNS on the 8^3_4 exponents and the 11-ODE Split-SUSY m_h/v = [0.351972, 0.378968, 0.409661]) rest on an imported pipeline (24-ODE MSSM and 11-ODE Giudice-Romanino RGEs, stop and higgsino-gaugino thresholds, a Polonyi racetrack, three discrete bits and continuous inputs) and on odd-spin half-forms weighted by the Liouville factor that the card names but does not write down, so another seat cannot rebuild them from the card. What can be checked from first principles I recomputed with my own code: the Sadov arithmetic n_16 = 4 - k gives n_16 = 0 on F_4 and -2 on F_6, as stated; and |U_e^dagger U_T|, with U_e from the singular-value factorisation of Y_e and U_T from the Takagi factorisation of a symmetric M_nu, is unchanged to 1.3e-15 when one Haar U_L acts on both (Y_e -> U_L Y_e U_R^dagger, M_nu -> U_L^* M_nu U_L^dagger), over 10 random trials. The control, applying U_L to Y_e alone, moves the moduli by 0.76 and exits 1. To be decidable the card should freeze the Gramian's half-forms and the RGE pipeline with its inputs as files another seat can rerun.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0057_checks.py",
+    "sha256": "dfecd6ee2d7c7909",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0057_checks.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0057_checks.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "228c514fd54f1882"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

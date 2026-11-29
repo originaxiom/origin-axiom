@@ -1,0 +1,21 @@
+{
+  "card": "Q0061",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card lies beyond what I can check. Its decisive statements are the L^2 Dirac spectra of (m003, rho_1), (m003, rho_2) and (m004, rho_1) and the scalar Maass spectrum of m004 from two-height Hejhal collocation over SL(2, Z[omega]) word enumeration: the kernel separation above 10^11, the certified eigenvalues [+2.069185484, -3.927871432, +4.431932322], their swap under Phi_3, and the 140 Dirac-Laplace comparisons with closest gap 6.489e-3. Rebuilding and certifying a spinor Hejhal instrument to twelve digits is not something I can do within one card, and the card gives no frozen spectra to recheck against an independent method. What I could check with my own code: A_3 and B_3 have entries in Z[omega] and determinant 1, and rho_2 = (-A_3, +B_3) flips the sign of tr A_3. The control, with omega replaced by -omega in A_3, breaks the determinant and exits 1. To be decidable by a banking seat the card should freeze the collocation matrices or the eigenvalue certificates in a form another seat can verify, or the claim should be reduced to a smaller instance that can be recomputed.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0061_checks.py",
+    "sha256": "825509d032771ff1",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0061_checks.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0061_checks.py --control"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "6150a9c39da87f6d"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

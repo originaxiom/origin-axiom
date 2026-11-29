@@ -1,0 +1,21 @@
+{
+  "card": "Q0063",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card cannot be decided as filed. Most of its decisive statements rest on objects it does not define closely enough to be rebuilt: the tangent weave W_pm at (3,3,3) and its omega-charges (14/3, 5/3, 5/3) and eigenvalues [2, 6, 8]; the one-loop Dyson-Schwinger equation G^-1 = I_3 - Sigma(G) whose S_4 -> S_3 bifurcation gives lam_bif^2 = 1/8 and the branch ratio 1.537985 (Sigma is not given); the 2I two- and three-body collision channels and their kappa branching; the X_omega shells, the reflection lock G_+1 == G_-1 and the even ratio 5.131145; and the m004 spinor peak. What it states that can be checked I recomputed with my own code: in the box |x|, |y|, |z| <= 600 the 184 nonzero solutions of x^2 + y^2 + z^2 = xyz satisfy |g v| = g |v| for g in L, R and their inverses with no exception, the 138 mixed-sign solutions descend to the three points (3,-3,-3), (-3,3,-3), (-3,-3,3), which R^-1 L permutes cyclically; and the rescaling x = aX with a^2 = 1/2 gives (1/2)(X^2 + Y^2 + Z^2) - a^3 XYZ, so lam_Mark^2 = 1/8. The control, rescaling to coefficient 1, gives lam^2 = 1 and exits 1. To be decidable the card should define Sigma, W_pm, the collision map and the X_omega operators it uses.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0063_checks.py",
+    "sha256": "a86495dd67b369b2",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0063_checks.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0063_checks.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "4f8a2bff412290a5"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

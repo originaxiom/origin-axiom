@@ -1,0 +1,21 @@
+{
+  "card": "Q0075",
+  "card_commit": "3bf54db561a59328fd74cd8d8084626a25a0fd77",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions, the same construction as my Q0052 with each clause now asserted. G = <L, R, C> on omega's orbit of (3,3,3) mod 27 (72 points, |G| = 216) and mod 81 (648 points, |G| = 1944), the stabiliser of (3,3,3) of order 3; each native bundle B_j realised as the psi_j-eigenspace of right multiplication by C in the regular representation, its C-sectors by left multiplication, the six-move sum diagonalised on each and compared to four decimals with the doubled sector halved. On every bundle at both levels the doubled sector is q = 0; the only exceptional modes are exactly -3, 0, 3, all in the one sector q = j of the bundle's own charge; the doubled sector and the triple are the same at mod 27 and mod 81. At mod 81 on every bundle each ninth-root cosine 2 cos(2 pi k/9), k = 1, 2, 4 (1.5321, 0.3473, -1.8794), appears in both charged sectors with multiplicity 4 in each. The control, an outside phase 2 pi/9 between W+ = L + X + R^-1 and W- = R + L^-1 + X^-1, spreads exceptional modes over the sectors, leaves the ninth-root cosines with unequal multiplicities (17 and 0) in the two charged sectors, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0075_asserted.py",
+    "sha256": "c5956b7de9696901",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0075_asserted.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0075_asserted.py --control"
+  },
+  "decisive": {
+    "lines": 10,
+    "sha256": "94cdb5cefa7dad4c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "card": "Q0069",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card cannot be decided as filed. Three of its decisive statements rest on objects it does not define closely enough to be rebuilt: the +-6 zero-mode confinement (max^2 = 28 at mod 27, abs6_27_81 = [0, 0]), the coupled mod-81 UV freeze 5.67209 < 5.91904 on O_243 (x) Weil_3 (the card names the fibre projector J_pull but not the operator whose norms are compared), and the G_27 coset null controls. What it defines I recomputed with my own code. In Z[SL(2, Z)], with the matrix the card writes, g_C = [[1,1],[-1,0]], as formal sums: W_- = W_+^*, [W_+, W_-] = 0, and W_+ W_- = 3I + S_6, whose six summands all have trace 3. A slip to correct: that matrix equals +R^-1 L, not -R^-1 L as the card says, and its cube is -I. On l^2(O) (x) Weil_{N,1} (rho(S^-1) normalised by the Gauss sum G, the normalisation for which rho(g_C)^3 = I), the three sister orbits mod 27 of (3,3,3), (3,3,12), (3,3,15) have 72 points each, are C-invariant, and have 3, 3 and 0 fixed points of C. The chiral excess dim H_1 - dim H_2 is [6, 6, 0] at N = 3, 9 and 15 and [0, 0, 0] at N = 5, equal at every level to |Fix(C)| (d_1 - d_2), the Weil sector dimensions being [1, 2, 0], [1, 2, 2], [3, 4, 2] and [5, 6, 4]. The control, g_C replaced by the identity, breaks all three identities and exits 1. To be decidable the card should define the operators behind the confinement and the UV freeze, and correct the sign of g_C.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0069_weave.py",
+    "sha256": "7c9b6e663297354c",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0069_weave.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0069_weave.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "db16f52a8d3be459"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
