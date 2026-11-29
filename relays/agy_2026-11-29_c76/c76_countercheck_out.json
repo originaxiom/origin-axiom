@@ -1,0 +1,88 @@
+{
+  "all_checks_pass": true,
+  "card": "AGY-C76-COUNTERCHECK",
+  "discrepancies_vs_producer": [],
+  "discrepancy_count": 0,
+  "empirical_inputs_used": 0,
+  "results": {
+    "E1": {
+      "holds": true,
+      "kp_computed_image_of_3_3_6": [
+        165,
+        84,
+        6
+      ],
+      "kp_word_exponents": [
+        4,
+        3,
+        9
+      ],
+      "lichnerowicz_5832_verified": true
+    },
+    "E2": {
+      "chiral_degrees": [
+        7,
+        4,
+        4
+      ],
+      "commutator_ranks": [
+        18,
+        14,
+        16
+      ],
+      "core_degree": 19,
+      "holds": true,
+      "unitary_householder_scrambling_invariant": true,
+      "unquotiented_5832_r1_and_r3_diffs": [
+        -18,
+        -486
+      ]
+    },
+    "E3": {
+      "a6_dual_cfree_vs_cfixed": [
+        177066,
+        81
+      ],
+      "h6_ab_invariant_factors": [
+        3,
+        3,
+        9
+      ],
+      "h6_order_comm_and_ab_orders": [
+        2187,
+        27,
+        81
+      ],
+      "holds": true
+    },
+    "E4": {
+      "cfree_vs_cfixed_bundle_dims": [
+        52272,
+        216
+      ],
+      "holds": true,
+      "j0_cfixed_216_core_dims": [
+        74,
+        71,
+        71
+      ],
+      "ninth_root_72block_sorted_sector_dims": [
+        23,
+        24,
+        25
+      ],
+      "order_9_restrictions_count": 18
+    },
+    "referee_controls": {
+      "caught_count": 5,
+      "caught_flags": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "total_controls": 5
+    }
+  }
+}
