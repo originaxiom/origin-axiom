@@ -68,6 +68,18 @@ main. Each round reads it at the branch's head and moves the card to WITHDRAWN f
 entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
 branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
 
+## The card's text on the queue's branch (main's M101)
+
+A banking seat reads the claim card on the queue's branch, never on the producer's: sm3, a cloud seat, could not fetch a
+producer's branch, its session refusing it as access to another seat's work. Each round copies each card's text, as it
+stands at the card's sealed commit, to `queue/claims/<card id>.md`, and records its SHA-256 in the card's record
+(`claim_sha256`, given once and never changed). A refile is a card of its own and has its own copy.
+
+Each round checks the copy against the commit. A copy that differs from it, or a record whose `claim_sha256` is not the
+commit's, holds the card: it moves nothing that round, the report says why, and the copy is not rewritten. Main takes
+the copy out to have it written again. The listener's ask to a banking seat, and the round's AT_BANKING line, name the
+copy.
+
 ## A correction of a sealed verdict's script, and a substitute banking seat (main's M100)
 
 **A correction.** A sealed verdict cannot change. When its script cannot be run as it stands, as with sm2's Q0019 on

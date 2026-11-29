@@ -105,6 +105,42 @@ def _card_text(root, rec):
     return r.stdout if r.returncode == 0 else None
 
 
+# ADDED 2026-11-30 (main's M101): each card's text, as it stands at the card's sealed commit, is copied by the runner to
+# the queue's branch, so that a banking seat reads the claim card there and never fetches a producer's branch (sm3, a
+# cloud seat, could not: its session refused the fetch as access to another seat's work). The copy's SHA-256 stands in the
+# card's record (claim_sha256); the copy is checked against the commit each round, as custody is.
+CLAIMS = "claims"
+
+
+def claim_path(cid):
+    return "queue/%s/%s.md" % (CLAIMS, cid)
+
+
+def claims_check(qdir, root, cards):
+    """(the ids held this round, report lines): each card's text read at its sealed commit, its SHA-256 recorded; a copy
+    that differs from it, or from the record's SHA-256, holds the card (it moves nothing this round) and is said, and is not
+    rewritten. A missing copy is written by `write`, after the round"""
+    held, lines = set(), []
+    for cid, rec in sorted(cards.items()):
+        text = _card_text(root, rec)
+        if text is None:
+            continue
+        sha = hashlib.sha256(text.encode("utf-8")).hexdigest()
+        f = pathlib.Path(qdir, CLAIMS, "%s.md" % cid)
+        have = hashlib.sha256(f.read_bytes()).hexdigest() if f.is_file() else None
+        if rec.get("claim_sha256") not in (None, sha):
+            held.add(cid)
+            lines.append("%s: its record's claim_sha256 is %s, and the card at its sealed commit hashes to %s: the card is "
+                         "held this round" % (cid, rec["claim_sha256"][:16], sha[:16]))
+        elif have is not None and have != sha:
+            held.add(cid)
+            lines.append("%s: its copy %s differs from the card at its sealed commit (copy %s, card %s): the card is held "
+                         "this round, and the copy is not rewritten" % (cid, claim_path(cid), have[:16], sha[:16]))
+        else:
+            rec["claim_sha256"] = sha
+    return held, lines
+
+
 def read_queue_dir(qdir):
     qdir = pathlib.Path(qdir)
     cards = D.read_queue(qdir / "cards")
@@ -423,6 +459,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     cards, log_text = read_queue_dir(qdir)
     cards = json.loads(json.dumps(cards))
     was = {cid: rec["status"] for cid, rec in cards.items()}       # main's M83: what this round moves
+    start = json.loads(json.dumps(cards))                           # main's M101: a held card keeps its record
     old_checks = read_checks(qdir)
     entries, bad = CU.read_log(log_text)
     if bad:
@@ -668,7 +705,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
             continue
         if rec["deciding"]:
             _move(rec, "AT_BANKING", "to banking " + why if why.startswith("after") else why, at)
-            report.append("%s AT_BANKING (%s)" % (cid, why))
+            report.append("%s AT_BANKING (%s); its card's text: %s on the queue's branch" % (cid, why, claim_path(cid)))
         else:
             _move(rec, "NOT_BANKED", "it decides nothing; its peer stage is over (%s)" % why, at)
             report.append("%s NOT_BANKED (it decides nothing; %s)" % (cid, why))
@@ -771,6 +808,14 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
                                "note": ("settled in %s at %s: %s" % (SETTLEMENTS_REL, commit, s["why"]))[:2000]})
         rec["status"] = s["outcome"]
         report.append("%s %s (settled by %s in %s at %s)" % (cid, s["outcome"], s["by"], SETTLEMENTS_REL, commit))
+    # main's M101: the card's text on the queue's branch; a card whose copy differs is held, its record as it was
+    held, lines = claims_check(qdir, root, cards)
+    report += lines
+    for cid in held:
+        if cid in start:
+            cards[cid] = start[cid]
+        else:
+            cards.pop(cid, None)
     log_after = CU.append(log_text, new_lines)
     problems = QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) + CU.read_log(log_after)[1]
     if problems:
@@ -818,7 +863,7 @@ def notices_after(old_text, report, at):
     return (old_text or "") + "".join(json.dumps(e, sort_keys=True, ensure_ascii=False) + "\n" for e in new)
 
 
-def write(qdir, cards, log_text, attached, before=None, notices=None):
+def write(qdir, cards, log_text, attached, before=None, notices=None, root=None):
     """write the round's queue: refused when the folder changed while the round ran (`before`, its snapshot at the start),
     and closed by a manifest of what the round wrote, which the record job checks (main's M62). -> problems, [] when done"""
     qdir = pathlib.Path(qdir)
@@ -835,6 +880,13 @@ def write(qdir, cards, log_text, attached, before=None, notices=None):
         (qdir / "checks" / ("%s.json" % cid)).write_text(json.dumps(check, indent=1, ensure_ascii=False) + "\n",
                                                         encoding="utf-8")
     (qdir / "SIGHTINGS.jsonl").write_text(log_text, encoding="utf-8")
+    if root is not None:                                     # main's M101: each card's text, copied once, as recorded
+        (qdir / CLAIMS).mkdir(parents=True, exist_ok=True)
+        for cid, rec in cards.items():
+            f = qdir / CLAIMS / ("%s.md" % cid)
+            text = None if f.exists() else _card_text(root, rec)
+            if text is not None and hashlib.sha256(text.encode("utf-8")).hexdigest() == rec.get("claim_sha256"):
+                f.write_text(text, encoding="utf-8")
     if notices is not None:                                  # main's M87 D
         (qdir / NOTICES).write_text(notices, encoding="utf-8")
     written = {k: v for k, v in snapshot(qdir).items() if k != MANIFEST}
@@ -889,7 +941,7 @@ def main(argv):
     if status == 0 and "--write" in argv:
         old = pathlib.Path(qdir, NOTICES)
         notices = notices_after(old.read_text(encoding="utf-8") if old.is_file() else "", report, at)
-        bad = write(qdir, cards, log_text, attached, before, notices=notices)
+        bad = write(qdir, cards, log_text, attached, before, notices=notices, root=ROOT)
         for b in bad:
             print(b)
         if bad:

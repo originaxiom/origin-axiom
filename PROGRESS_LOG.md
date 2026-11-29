@@ -21239,3 +21239,11 @@ form; main writes its own in the same form, drafts the consensus, the seats answ
 Main wrote its plan in the shared form before reading the seats': the deciding step is whether each chosen joint can be
 removed by principle, and the likelier ending is a statement of the structure and the count.
 
+## 2026-11-30 — A checking seat reads the card it checks in the queue itself (S306p)
+
+**What happened.** A new checking seat could not read the cards it was given. They stood on other seats' branches, and
+its working session would not open another seat's work. The queue now keeps its own copy of each card's text, exactly
+as it was when filed, with a fingerprint in the card's record. It checks the copy every round and points the checking
+seats to it.
+
+0 of 19.

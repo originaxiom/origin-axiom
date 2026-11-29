@@ -72,6 +72,10 @@ MAIN_CODE = "fam1-v1-unset-01"        # main's seat code until the author's iden
 FIELDS = ("id", "seat_code", "branch", "commit", "card_path", "title", "status", "deciding", "heavy", "refiles",
           "history")
 ENTRY_FIELDS = ("at", "status", "by", "note")
+HEX64 = re.compile(r"[0-9a-f]{64}")
+# ADDED 2026-11-30 (main's M101): the SHA-256 of the card's text at its sealed commit, whose copy the runner keeps at
+# queue/claims/<id>.md; optional, since a record is given it by the first round after M101 lands
+OPTIONAL_FIELDS = ("claim_sha256",)
 
 # CHANGED 2026-11-29 (Review 90, reader A; main's M92): ASCII digits only. In a str pattern \d matches any Unicode digit,
 # so an id of Arabic-Indic digits passed ID, SEAT_CODE and AT. The patterns as they stood used \d.
@@ -121,7 +125,7 @@ def card_problems(card, name=None, vendor_re=None):
         return ["the file is not a table"]
     bad = []
     missing = [f for f in FIELDS if f not in card]
-    extra = sorted(set(card) - set(FIELDS))
+    extra = sorted(set(card) - set(FIELDS) - set(OPTIONAL_FIELDS))
     if missing:
         bad.append("fields missing: %s" % ", ".join(missing))
     if extra:
@@ -133,6 +137,8 @@ def card_problems(card, name=None, vendor_re=None):
     elif name is not None and name != card["id"]:
         bad.append("id %s stands in the file %s.json" % (card["id"], name))
     bad += code_problems(card["seat_code"])
+    if "claim_sha256" in card and (not isinstance(card["claim_sha256"], str) or not HEX64.fullmatch(card["claim_sha256"])):
+        bad.append("claim_sha256 is not 64 hex")          # main's M101
     if not branch_ok(card["branch"]):
         bad.append("branch %r is not a branch's name" % (card["branch"],))
     if not isinstance(card["commit"], str) or not COMMIT.fullmatch(card["commit"]):

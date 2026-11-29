@@ -1,5 +1,19 @@
 # Changelog
 
+## S306p THE CARD'S TEXT ON THE QUEUE'S BRANCH, SO BANKING SEATS NEVER FETCH A PRODUCER'S BRANCH (the framework's thin path; P-885; main's M101) (2026-11-30)
+
+- **Found:** the new banking seat, sm3, a cloud seat, could not fetch the producers' branches to read its routed claim
+  cards: its session refused it as access to another seat's work.
+- **The copy:** each round copies each card's text, as it stands at the card's sealed commit, to `queue/claims/<id>.md`
+  on the queue's branch. It records the text's SHA-256 in the card's record as `claim_sha256`, an optional field given
+  once and never changed (custody). A refile has its own copy.
+- **Checked each round:** a copy that differs from the commit, or a record whose `claim_sha256` is not the commit's,
+  holds the card (no move that round). The report says why, and the copy is not rewritten.
+- **Pointed to:** the listener's ask to a banking seat and the round's AT_BANKING line name the copy. `queue/README.md`
+  and `docs/roles/BANKING.md` say where to read it.
+- **The tests:** `tests/test_queue_claims_copy.py`, seven. Each of nine rules, taken out, fails one. The intake's test of
+  the command's write line changed with it, with a dated note.
+
 ## S306p MAIN'S PLAN FOR THE ROADMAP ROUND (2026-11-30)
 
 - **`relays/ROADMAP_2026-11-30_MAIN.md`:** main's endgame plan in the round's seven sections, written before reading the

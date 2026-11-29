@@ -254,8 +254,10 @@ def queue_asks(cards, log_entries, code, banking, routes=None):
             asks["offered:%s:%d" % (cid, n)] = "%s OFFERED to you (%s): your peer note is asked; the card is %s on %s" % (
                 cid, note, rec.get("card_path"), rec.get("branch"))
         if status == "AT_BANKING" and roles:
+            # CHANGED 2026-11-30 (main's M101): the card's text is read on the queue's branch, never the producer's branch
             asks["banking:%s" % cid] = "%s AT_BANKING, you are %s: your expectation and seal are asked, before you read the card's " \
-                                       "decisive lines (K1)" % (cid, " and ".join(roles))
+                                       "decisive lines (K1); the card's text is queue/claims/%s.md on the queue's branch" % (
+                                           cid, " and ".join(roles), cid)
             seal = "SEAL_%s.txt" % cid
             branches = {s["branch"] for s in banking.values() if isinstance(s, dict) and s.get("branch")}
             sealed = {e.get("branch") for e in log_entries if e.get("what") == "seal" and str(e.get("path", "")).endswith("/" + seal)}

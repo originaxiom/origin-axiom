@@ -194,6 +194,9 @@ def history_problems(root, ref):
                 old, new = json.loads(a), json.loads(b)
                 if any(old.get(f) != new.get(f) for f in FIXED):
                     bad.append("%s at %s changes a field that never changes" % (path, c1[:9]))
+                # ADDED 2026-11-30 (main's M101): the card text's SHA-256, once recorded, never changes
+                if "claim_sha256" in old and old.get("claim_sha256") != new.get("claim_sha256"):
+                    bad.append("%s at %s changes its claim_sha256, which never changes once given" % (path, c1[:9]))
                 if new.get("history", [])[:len(old.get("history", []))] != old.get("history", []):
                     bad.append("%s at %s rewrites the card's past history" % (path, c1[:9]))
             except (ValueError, AttributeError, TypeError):

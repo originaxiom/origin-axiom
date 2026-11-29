@@ -7,7 +7,9 @@ does not hold. This page has the most rules because your independence depends on
 
 - **Only cards that decide something,** already REPRODUCED at intake: a card that moves a register row, a law-map row or a
   scoreboard code.
-- **For each card:** the card, its decisive script and output, and the intake's record check. Nothing else of the record but the arcs and rows the card names as its premises on main.
+- **For each card:** the card, its decisive script and output, and the intake's record check. [ADDED 2026-11-30, main's
+  M101] Read the card at `queue/claims/<card id>.md` on the queue's branch, the runner's copy of it at its sealed commit;
+  you never fetch the producer's branch. Nothing else of the record but the arcs and rows the card names as its premises on main.
 - **Not:** the peer's note, the other banking seat's verdict, the producer's discussion, or the plant ledger.
 
 ## What you deliver

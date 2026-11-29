@@ -375,7 +375,9 @@ def test_the_round_s_command_writes_its_notices_m87():
     src = (ROOT / "scripts" / "queue" / "intake.py").read_text(encoding="utf-8")
     body = src[src.index("def main(argv):"):]
     assert "notices = notices_after(old.read_text(encoding=\"utf-8\") if old.is_file() else \"\", report, at)" in body
-    assert "bad = write(qdir, cards, log_text, attached, before, notices=notices)" in body
+    # CHANGED 2026-11-30 (main's M101): the command's write also copies each card's text, from the round's own clone (ROOT).
+    # The line as it stood: "bad = write(qdir, cards, log_text, attached, before, notices=notices)"
+    assert "bad = write(qdir, cards, log_text, attached, before, notices=notices, root=ROOT)" in body
 
 
 def _premise(status):
