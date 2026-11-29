@@ -1,5 +1,5 @@
 the deciding commit for 'm004 taken in hand': 417a64e72ede (arc B1006_lambda2_pslq), 1794603281; root True; position by date 1 of 349; arcs sharing it 1657, of which naming m004 249
-  the arc proxy: 417a64e72ede at 1794603281; the code proxy: 417a64e72ede at 1794603281; roots ['b3c02d044a4b', '417a64e72ede']
+  the arc proxy: 417a64e72ede at 1794603281; the code proxy: none at None; roots ['b3c02d044a4b', '417a64e72ede']
   orientable: before (first match 417a64e72ede, 1794603280)
   knot complement: after (first match 417a64e72ede, 1794603281)
   unimodular: after (first match 417a64e72ede, 1794603281)
@@ -7,118 +7,118 @@ the deciding commit for 'm004 taken in hand': 417a64e72ede (arc B1006_lambda2_ps
   the sign: after (first match 417a64e72ede, 1794603281)
 
 == D1 (built in: none; applicable: ['orientable', 'knot complement', 'unimodular', 'two letters']; domain conditions: the bound)
-  (built-ins only)                              dense 3, competition 11 of 304; tie 46 ['abbb+a', 'b+aaba', 'aabb+a', 'abab+a']; first ['ab+a'] of 1, standing for ['m000']
-  orientable                                    dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  knot complement                               dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  unimodular                                    dense 3, competition 6 of 101; tie 23 ['aaab+a', 'aaba+a', 'ab+aab', 'ab+aba']; first ['ab+a'] of 1, standing for ['m000']
-  two letters                                   dense 3, competition 9 of 85; tie 19 ['abbb+a', 'b+aaba', 'aabb+a', 'abab+a']; first ['ab+a'] of 1, standing for ['m000']
-  orientable+knot complement                    dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  orientable+unimodular                         dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  orientable+two letters                        dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  knot complement+unimodular                    dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  knot complement+two letters                   dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  unimodular+two letters                        dense 3, competition 4 of 14; tie 8 ['aaab+a', 'aaba+a', 'ab+aab', 'ab+aba']; first ['ab+a'] of 1, standing for ['m000']
-  orientable+knot complement+unimodular         dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  orientable+knot complement+two letters        dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  orientable+unimodular+two letters             dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  knot complement+unimodular+two letters        dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
-  orientable+knot complement+unimodular+two letters dense 1, competition 1 of 3; tie 3 ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004']
+  (built-ins only)                              dense 3, competition 11 of 304; tie 46 (up to 4 shown) ['abbb+a', 'b+aaba', 'aabb+a', 'abab+a']; first ['ab+a'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable                                    dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  knot complement                               dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  unimodular                                    dense 3, competition 6 of 101; tie 23 (up to 4 shown) ['aaab+a', 'aaba+a', 'ab+aab', 'ab+aba']; first ['ab+a'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  two letters                                   dense 3, competition 9 of 85; tie 19 (up to 4 shown) ['abbb+a', 'b+aaba', 'aabb+a', 'abab+a']; first ['ab+a'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable+knot complement                    dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  orientable+unimodular                         dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  orientable+two letters                        dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  knot complement+unimodular                    dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  knot complement+two letters                   dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  unimodular+two letters                        dense 3, competition 4 of 14; tie 8 (up to 4 shown) ['aaab+a', 'aaba+a', 'ab+aab', 'ab+aba']; first ['ab+a'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable+knot complement+unimodular         dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  orientable+knot complement+two letters        dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  orientable+unimodular+two letters             dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  knot complement+unimodular+two letters        dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
+  orientable+knot complement+unimodular+two letters dense 1, competition 1 of 3; tie 3 (up to 4 shown) ['aab+ab', 'ab+bab', 'aab+ba']; first m004 alone of 3, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: D1: rescued by {orientable (before)} or {knot complement (after)}
 
 == D2 (built in: none; applicable: ['orientable', 'knot complement', 'unimodular', 'two letters']; domain conditions: the 3 x 3 entry bound)
-  (built-ins only)                              dense 48, competition 236 (a lower bound) of 1975; tie 23 ['[[1, 1], [1, 2]]', '[[0, 0, 1], [0, 1, 1], [1, 2, 1]]', '[[0, 0, 1], [0, 1, 2], [1, 1, 1]]', '[[0, 0, 1], [1, 1, 0], [1, 1, 2]]']; first ['[[0, 0, 1], [1, 0, 0], [1, 1, 0]]'] of 1, standing for ['none']
-  orientable                                    dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  knot complement                               dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  unimodular                                    dense 17, competition 58 of 253; tie 13 ['[[1, 1], [1, 2]]', '[[0, 0, 1], [0, 1, 1], [1, 2, 1]]', '[[0, 0, 1], [0, 1, 2], [1, 1, 1]]', '[[0, 0, 1], [1, 1, 1], [2, 1, 1]]']; first ['[[0, 0, 1], [1, 0, 0], [1, 1, 0]]'] of 1, standing for ['none']
-  two letters                                   dense 6, competition 12 of 55; tie 1 ['[[1, 1], [1, 2]]']; first ['[[0, 1], [1, 1]]'] of 1, standing for ['m000']
-  orientable+knot complement                    dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  orientable+unimodular                         dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  orientable+two letters                        dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  knot complement+unimodular                    dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  knot complement+two letters                   dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  unimodular+two letters                        dense 3, competition 4 of 7; tie 1 ['[[1, 1], [1, 2]]']; first ['[[0, 1], [1, 1]]'] of 1, standing for ['m000']
-  orientable+knot complement+unimodular         dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  orientable+knot complement+two letters        dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  orientable+unimodular+two letters             dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  knot complement+unimodular+two letters        dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
-  orientable+knot complement+unimodular+two letters dense 1, competition 1 of 1; tie 1 ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004']
+  (built-ins only)                              dense 48, competition 236 (a lower bound) of 1975; tie 23 (up to 4 shown) ['[[1, 1], [1, 2]]', '[[0, 0, 1], [0, 1, 1], [1, 2, 1]]', '[[0, 0, 1], [0, 1, 2], [1, 1, 1]]', '[[0, 0, 1], [1, 1, 0], [1, 1, 2]]']; first ['[[0, 0, 1], [1, 0, 0], [1, 1, 0]]'] of 1, standing for ['none'] (1 of 1 objects shown)
+  orientable                                    dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  knot complement                               dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  unimodular                                    dense 17, competition 58 of 253; tie 13 (up to 4 shown) ['[[1, 1], [1, 2]]', '[[0, 0, 1], [0, 1, 1], [1, 2, 1]]', '[[0, 0, 1], [0, 1, 2], [1, 1, 1]]', '[[0, 0, 1], [1, 1, 1], [2, 1, 1]]']; first ['[[0, 0, 1], [1, 0, 0], [1, 1, 0]]'] of 1, standing for ['none'] (1 of 1 objects shown)
+  two letters                                   dense 6, competition 12 of 55; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first ['[[0, 1], [1, 1]]'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable+knot complement                    dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+unimodular                         dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+two letters                        dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  knot complement+unimodular                    dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  knot complement+two letters                   dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  unimodular+two letters                        dense 3, competition 4 of 7; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first ['[[0, 1], [1, 1]]'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable+knot complement+unimodular         dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+knot complement+two letters        dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+unimodular+two letters             dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  knot complement+unimodular+two letters        dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+knot complement+unimodular+two letters dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['[[1, 1], [1, 2]]']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: D2: rescued by {orientable (before)} or {knot complement (after)}
 
 == D3 (built in: ['knot complement']; applicable: none; domain conditions: hyperbolic; the crossing bound)
-  (built-ins only)                              dense 60, competition 244 of 2970; tie 25 ['K11a264', 'K11n49', 'K11n85', 'K12n388']; first ['K8a3', 'K8n1', 'K10a41', 'K10n26'] of 41, standing for ['K10a103', 'K10a41', 'K10n26', 'K10n29', 'K11n106', 'K11n34', 'K11n42', 'K11n73']
-                                                values: the class above 2.61664254920836, m004's 2.61803398874989, the class below 2.62342288209060
+  (built-ins only)                              dense 60, competition 244 of 2970; tie 25 (up to 4 shown) ['K11a264', 'K11n49', 'K11n85', 'K12n388']; first ['K8a3', 'K8n1', 'K10a41', 'K10n26'] of 41, standing for ['K10a103', 'K10a41', 'K10n26', 'K10n29', 'K11n106', 'K11n34', 'K11n42', 'K11n73'] (8 of 41 objects shown)
+                                                values: the nearest member above 2.61664254920837 (relative gap 0.000531), m004's 2.61803398874989, the class below 2.62342288209060 (relative gap 0.00205)
 DECISIVE: D3: unrescued
 
 == D4 (built in: none; applicable: ['orientable', 'knot complement', 'the sign']; domain conditions: chi < 0, |chi| <= 2, pseudo-Anosov, the word bound)
-  (built-ins only)                              dense 4, competition 4 of 124; tie 3 ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['bn+L'] of 1, standing for ['m000']
-  orientable                                    dense 2, competition 2 of 82; tie 3 ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)'] of 1, standing for ['lit:S_2']
-  knot complement                               dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone of 1, standing for ['m004']
-  the sign                                      dense 4, competition 4 of 84; tie 2 ['bo+LR', 'four-punctured sphere minimum']; first ['bn+L'] of 1, standing for ['m000']
-  orientable+knot complement                    dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone of 1, standing for ['m004']
-  orientable+the sign                           dense 2, competition 2 of 42; tie 2 ['bo+LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)'] of 1, standing for ['lit:S_2']
-  knot complement+the sign                      dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone of 1, standing for ['m004']
-  orientable+knot complement+the sign           dense 1, competition 1 of 1; tie 1 ['bo+LR']; first m004 alone of 1, standing for ['m004']
+  (built-ins only)                              dense 4, competition 4 of 124; tie 3 (up to 4 shown) ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['bn+L'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable                                    dense 2, competition 2 of 82; tie 3 (up to 4 shown) ['bo+LR', 'bo-LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)'] of 1, standing for ['lit:S_2'] (1 of 1 objects shown)
+  knot complement                               dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['bo+LR']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  the sign                                      dense 4, competition 4 of 84; tie 2 (up to 4 shown) ['bo+LR', 'four-punctured sphere minimum']; first ['bn+L'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable+knot complement                    dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['bo+LR']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+the sign                           dense 2, competition 2 of 42; tie 2 (up to 4 shown) ['bo+LR', 'four-punctured sphere minimum']; first ['genus-two minimum (Cho-Ham)'] of 1, standing for ['lit:S_2'] (1 of 1 objects shown)
+  knot complement+the sign                      dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['bo+LR']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+knot complement+the sign           dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['bo+LR']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: D4: rescued by {knot complement (after)}
 
 == D5 (built in: ['orientable']; applicable: ['knot complement', 'the sign']; domain conditions: the bounds)
-  (built-ins only)                              dense 1, competition 1 of 80; tie 2 ['+LR', '-LR']; first ['+LR', '-LR'] of 2, standing for ['m003', 'm004']
-  knot complement                               dense 1, competition 1 of 1; tie 1 ['+LR']; first m004 alone of 1, standing for ['m004']
-  the sign                                      dense 1, competition 1 of 40; tie 1 ['+LR']; first m004 alone of 1, standing for ['m004']
-  knot complement+the sign                      dense 1, competition 1 of 1; tie 1 ['+LR']; first m004 alone of 1, standing for ['m004']
+  (built-ins only)                              dense 1, competition 1 of 80; tie 2 (up to 4 shown) ['+LR', '-LR']; first ['+LR', '-LR'] of 2, standing for ['m003', 'm004'] (2 of 2 objects shown)
+  knot complement                               dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['+LR']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  the sign                                      dense 1, competition 1 of 40; tie 1 (up to 4 shown) ['+LR']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  knot complement+the sign                      dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['+LR']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: D5: rescued by {knot complement (after), orientable (before)} or {the sign (after), orientable (before)}
 
 == M1 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: cusped; the bounds)
-  (built-ins only)                              dense 2, competition 2 of 3370; tie 4 ['m003', 'm004/K4a1', 'm001', 'm002']; first ['m000'] of 1, standing for ['m000']
-  orientable                                    dense 1, competition 1 of 3256; tie 2 ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1'] of 2, standing for ['m003', 'm004']
-  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
-  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
+  (built-ins only)                              dense 2, competition 2 of 3370; tie 4 (up to 4 shown) ['m003', 'm004/K4a1', 'm001', 'm002']; first ['m000'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable                                    dense 1, competition 1 of 3256; tie 2 (up to 4 shown) ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1'] of 2, standing for ['m003', 'm004'] (2 of 2 objects shown)
+  knot complement                               dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: M1: rescued by {knot complement (after)}
 
 == M2 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: cusped; the bounds)
-  (built-ins only)                              dense 3, competition 3 of 3370; tie 3 ['m003', 'm004/K4a1', 'm002']; first ['m000'] of 1, standing for ['m000']
-                                                values: the class above 1.83193118835443, m004's 2.02988321281930, the class below 2.40690959305194
-  orientable                                    dense 1, competition 1 of 3256; tie 2 ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1'] of 2, standing for ['m003', 'm004']
-                                                values: the class above None, m004's 2.02988321281930, the class below 2.56897060093670
-  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
-                                                values: the class above None, m004's 2.02988321281930, the class below 2.82812208833078
-  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
-                                                values: the class above None, m004's 2.02988321281930, the class below 2.82812208833078
+  (built-ins only)                              dense 3, competition 3 of 3370; tie 3 (up to 4 shown) ['m003', 'm004/K4a1', 'm002']; first ['m000'] of 1, standing for ['m000'] (1 of 1 objects shown)
+                                                values: the nearest member above 1.83193118835 (relative gap 0.0975), m004's 2.02988321282, the class below 2.40690959305 (relative gap 0.157)
+  orientable                                    dense 1, competition 1 of 3256; tie 2 (up to 4 shown) ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1'] of 2, standing for ['m003', 'm004'] (2 of 2 objects shown)
+                                                values: the nearest member above - (relative gap -), m004's 2.02988321282, the class below 2.56897060094 (relative gap 0.210)
+  knot complement                               dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+                                                values: the nearest member above - (relative gap -), m004's 2.02988321282, the class below 2.82812208833 (relative gap 0.282)
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+                                                values: the nearest member above - (relative gap -), m004's 2.02988321282, the class below 2.82812208833 (relative gap 0.282)
 DECISIVE: M2: rescued by {knot complement (after)}
 
 == M3 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: one cusp; the bounds)
-  (built-ins only)                              dense 4, competition 4 of 3316; tie 2 ['m003', 'm004/K4a1']; first ['m000'] of 1, standing for ['m000']
-                                                values: the class above 1.69869971731697, m004's 1.73205080756887, the class below 1.76942812754817
-  orientable                                    dense 1, competition 1 of 3241; tie 2 ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1'] of 2, standing for ['m003', 'm004']
-                                                values: the class above None, m004's 1.73205080756887, the class below 1.76942812754817
-  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
-                                                values: the class above None, m004's 1.73205080756887, the class below 1.97346351581244
-  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
-                                                values: the class above None, m004's 1.73205080756887, the class below 1.97346351581244
+  (built-ins only)                              dense 4, competition 4 of 3316; tie 2 (up to 4 shown) ['m003', 'm004/K4a1']; first ['m000'] of 1, standing for ['m000'] (1 of 1 objects shown)
+                                                values: the nearest member above 1.69869971732 (relative gap 0.0193), m004's 1.73205080757, the class below 1.76942812755 (relative gap 0.0211)
+  orientable                                    dense 1, competition 1 of 3241; tie 2 (up to 4 shown) ['m003', 'm004/K4a1']; first ['m003', 'm004/K4a1'] of 2, standing for ['m003', 'm004'] (2 of 2 objects shown)
+                                                values: the nearest member above - (relative gap -), m004's 1.73205080757, the class below 1.76942812755 (relative gap 0.0211)
+  knot complement                               dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+                                                values: the nearest member above - (relative gap -), m004's 1.73205080757, the class below 1.97346351581 (relative gap 0.122)
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+                                                values: the nearest member above - (relative gap -), m004's 1.73205080757, the class below 1.97346351581 (relative gap 0.122)
 DECISIVE: M3: rescued by {knot complement (after)}
 
 == M4 (built in: ['knot complement']; applicable: none; domain conditions: hyperbolic; the crossing bound)
-  (built-ins only)                              dense 9, competition 2970 of 2970; tie 1 ['K4a1']; first ['K5a1'] of 1, standing for ['m015']
+  (built-ins only)                              dense 9, competition 2970 of 2970; tie 1 (up to 4 shown) ['K4a1']; first ['K5a1'] of 1, standing for ['m015'] (1 of 1 objects shown)
 DECISIVE: M4: unrescued
 
 == M5 (built in: none; applicable: ['orientable', 'knot complement']; domain conditions: cusped; the bounds)
-  (built-ins only)                              dense 3, competition 4 of 3370; tie 6 ['m003', 'm004/K4a1', 'm006', 'm007']; first ['m000'] of 1, standing for ['m000']
-  orientable                                    dense 1, competition 1 of 3256; tie 4 ['m003', 'm004/K4a1', 'm006', 'm007']; first ['m003', 'm004/K4a1', 'm006', 'm007'] of 4, standing for ['m003', 'm004', 'm006', 'm007']
-  knot complement                               dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
-  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 ['m004/K4a1']; first m004 alone of 1, standing for ['m004']
+  (built-ins only)                              dense 3, competition 4 of 3370; tie 6 (up to 4 shown) ['m003', 'm004/K4a1', 'm006', 'm007']; first ['m000'] of 1, standing for ['m000'] (1 of 1 objects shown)
+  orientable                                    dense 1, competition 1 of 3256; tie 4 (up to 4 shown) ['m003', 'm004/K4a1', 'm006', 'm007']; first ['m003', 'm004/K4a1', 'm006', 'm007'] of 4, standing for ['m003', 'm004', 'm006', 'm007'] (4 of 4 objects shown)
+  knot complement                               dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
+  orientable+knot complement                    dense 1, competition 1 of 2984; tie 1 (up to 4 shown) ['m004/K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: M5: rescued by {knot complement (after)}
 
 == M6 (built in: ['orientable']; applicable: ['knot complement']; domain conditions: arithmetic; the bounds)
-  (built-ins only)                              dense 1, competition 1 of 18; tie 9 ['m003', 'm004', 'm202', 'm203']; first ['m003', 'm004', 'm202', 'm203'] of 9, standing for ['m003', 'm004', 'm202', 'm203', 'm206', 'm207', 'm208', 'm410']
-  knot complement                               dense 1, competition 1 of 1; tie 1 ['m004']; first m004 alone of 1, standing for ['m004']
+  (built-ins only)                              dense 1, competition 1 of 18; tie 9 (up to 4 shown) ['m003', 'm004', 'm202', 'm203']; first ['m003', 'm004', 'm202', 'm203'] of 9, standing for ['m003', 'm004', 'm202', 'm203', 'm206', 'm207', 'm208', 'm410'] (8 of 9 objects shown)
+  knot complement                               dense 1, competition 1 of 1; tie 1 (up to 4 shown) ['m004']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: M6: rescued by {knot complement (after), orientable (before)}
 
 == M7 (built in: ['orientable']; applicable: ['knot complement']; domain conditions: one cusp; the bounds)
-  (built-ins only)                              dense 7, competition 283 of 286; tie 4 ['m004', 'm007', 'm009', 'm030']; first ['m207', 'm289', 'm291', 'm303'] of 7, standing for ['m207', 'm289', 'm291', 'm303', 'm369', 'm376', 'm389']
-  knot complement                               dense 6, competition 29 of 29; tie 1 ['m004']; first ['m289', 'm389'] of 2, standing for ['m289', 'm389']
+  (built-ins only)                              dense 7, competition 283 of 286; tie 4 (up to 4 shown) ['m004', 'm007', 'm009', 'm030']; first ['m207', 'm289', 'm291', 'm303'] of 7, standing for ['m207', 'm289', 'm291', 'm303', 'm369', 'm376', 'm389'] (7 of 7 objects shown)
+  knot complement                               dense 6, competition 29 of 29; tie 1 (up to 4 shown) ['m004']; first ['m289', 'm389'] of 2, standing for ['m289', 'm389'] (2 of 2 objects shown)
 DECISIVE: M7: unrescued
 
 == M8 (built in: ['knot complement']; applicable: none; domain conditions: hyperbolic; the crossing bound)
-  (built-ins only)                              dense 1, competition 1 of 2970; tie 1 ['K4a1']; first m004 alone of 1, standing for ['m004']
+  (built-ins only)                              dense 1, competition 1 of 2970; tie 1 (up to 4 shown) ['K4a1']; first m004 alone of 1, standing for ['m004'] (1 of 1 objects shown)
 DECISIVE: M8: first and alone with its built-ins only (built-ins: knot complement after)
 DECISIVE: VERDICT: row 1 is unrescued on D3, M4, M7 (relative to each ordering's domain conditions)
 DECISIVE: the rest (D1, D2, D4, D5, M1, M2, M3, M5, M6, M8) reads: conditional
