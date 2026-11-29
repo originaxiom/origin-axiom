@@ -21234,3 +21234,8 @@ The author authorised it, and the builder is asked to copy each card's text wher
 The author asked for one plan the seats agree on. Every producing seat is asked to write its endgame plan in a shared
 form; main writes its own in the same form, drafts the consensus, the seats answer it, and the author locks it.
 
+## 2026-11-30 — Main's own plan, for the roadmap round (S306p)
+
+Main wrote its plan in the shared form before reading the seats': the deciding step is whether each chosen joint can be
+removed by principle, and the likelier ending is a statement of the structure and the count.
+

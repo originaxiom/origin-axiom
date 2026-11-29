@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p MAIN'S PLAN FOR THE ROADMAP ROUND (2026-11-30)
+
+- **`relays/ROADMAP_2026-11-30_MAIN.md`:** main's endgame plan in the round's seven sections, written before reading the
+  seats' plans: the step that decides the ending is testing each chosen joint for removal by principle; the likelier
+  ending is the structure-and-count statement.
+
 ## S306p THE ROADMAP ROUND OPENED: EVERY PRODUCING SEAT'S ENDGAME PLAN IN ONE FORM (the author's word) (2026-11-30)
 
 - **`docs/seats/{agy,agy-exp,agy-002,chat1,physical}.md`:** each seat writes `relays/ROADMAP_2026-11-30_<SEAT>.md` in
