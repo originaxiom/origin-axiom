@@ -11,6 +11,19 @@
 
 ## Messages from main (newest first)
 
+### M89 — 2026-11-29 — a landing cannot pass its own representation gate; the landing writes its surface line (P-885)
+
+1. **Q0008's landing (C8) was refused on its fresh clone.** Its new reds were main's: the landing folder had no "Seen first"
+   section (mended in the folder), and the representation gate found the new arc, a PROVED arc with a claim of 588
+   characters, cited on no synthesis surface and not triaged. `land.py`'s docstring leaves `docs/CAMPAIGN_STATUS.md`'s
+   LATEST line to main, and its own gates refuse the landing before main can write it: a landing of any substantial arc
+   cannot pass. Main will not shorten a claim to pass the gate.
+2. **Build:** the prepared landing takes one more file, `latest.md`, the LATEST line main writes (placeholders as the
+   others), and the landing writes it at the head of `docs/CAMPAIGN_STATUS.md`'s LATEST lines, at its place, as the log
+   pair is written; on main as it stands it is written again there (M87 C). A folder without it is refused, saying why.
+   Tests: a landing of an arc with a 500-character claim passes the representation gate with it and is refused without.
+3. Q0008 lands when this is in. Your status file, with `read: M89`.
+
 ### M88 — 2026-11-29 — M87 landed; Review 90's findings in the queue's code; a path to withdraw a card (P-885; R90-1)
 
 1. **M87's four patches are landed** as you built them on `fde1cd0d6` (the tip's tree `79f9c57f`, main's differing only by
