@@ -236,3 +236,4 @@ refused for its form ("it holds exactly card, reason, script, verdict_sha256"); 
 banking.correction_problems at c222d4823 (no problems); the new script's decisive lines still hash 8dcd1ff06318dd6b.
 M12: CORRECTION_Q0019.json is already in that form (24ad230c5): the four keys, verdict_sha256 the seal's text, script a whole entry.
 Q0117: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
+Q0114: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
