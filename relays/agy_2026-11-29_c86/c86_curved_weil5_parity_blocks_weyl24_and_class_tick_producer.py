@@ -564,9 +564,9 @@ def build_parity_bundle_ops(hol_72, m_val, c2_val, r_val, parity_sign):
 
     C2_t = div_exact(q15_mul(C_t, C_t), 10)  # 10 * C_tot^2
     I_10 = q15_scale(q15_eye(dim_tot), 10)
-    # 30 * Pi_q = 10*I + w^(-q)*(10*C_tot) + w^(-2q)*(10*C_tot^2) -> divide by 10 gives 3 * Pi_q in Z[w, z_5]!
-    Pi3_list = [
-        div_exact(q15_add(I_10, q15_add(q15_scale_w(C_t, -q), q15_scale_w(C2_t, -2 * q))), 10)
+    # 30 * Pi_q = 10*I + w^(-q)*(10*C_tot) + w^(-2q)*(10*C_tot^2) -> divide by 2 gives 15 * Pi_q in Z[w, z_5]!
+    Pi15_list = [
+        div_exact(q15_add(I_10, q15_add(q15_scale_w(C_t, -q), q15_scale_w(C2_t, -2 * q))), 2)
         for q in (0, 1, 2)
     ]
 
@@ -592,14 +592,14 @@ def build_parity_bundle_ops(hol_72, m_val, c2_val, r_val, parity_sign):
 
     dims = []
     for q in (0, 1, 2):
-        tr_pi = q15_trace(Pi3_list[q], dim_tot)
-        assert tr_pi[1:] == (0, 0, 0, 0, 0, 0, 0) and tr_pi[0] % 3 == 0
-        dims.append(tr_pi[0] // 3)
+        tr_pi = q15_trace(Pi15_list[q], dim_tot)
+        assert tr_pi[1:] == (0, 0, 0, 0, 0, 0, 0) and tr_pi[0] % 15 == 0
+        dims.append(tr_pi[0] // 15)
 
     return {
         "dim_tot": dim_tot,
         "dims": dims,
-        "Pi3_list": Pi3_list,
+        "Pi15_list": Pi15_list,
         "W6_10": W6_10,
         "Y1_10": Y1_10,
         "Y2_10": Y2_10,
@@ -613,11 +613,29 @@ def sector_power_traces(bundle, op_key, max_pow):
     """Compute exact Q(sqrt(5)) sector power traces tr(Pi_q * Op^k) for k = 1..max_pow."""
     dim_tot = bundle["dim_tot"]
     Op_10 = bundle[op_key]
+
+    def div_exact_10(M):
+        def d_part(part):
+            out = []
+            for dm in part:
+                ll = dm.to_list()
+                for i in range(dim_tot):
+                    row_i = ll[i]
+                    for j in range(dim_tot):
+                        v = int(row_i[j])
+                        if v:
+                            qv, rv = divmod(v, 10)
+                            assert rv == 0
+                            row_i[j] = ZZ(qv)
+                out.append(DomainMatrix(ll, (dim_tot, dim_tot), ZZ))
+            return tuple(out)
+        return (d_part(M[0]), d_part(M[1]))
+
     res = []
     for q in (0, 1, 2):
-        Pi3 = bundle["Pi3_list"][q]
-        # M1 = (3*Pi_q) * (10*Op) = 30 * (Pi_q * Op)
-        M1 = q15_mul(Pi3, Op_10)
+        Pi15 = bundle["Pi15_list"][q]
+        # M1 = div_exact((15*Pi_q) * (10*Op), 10) = 15 * (Pi_q * Op) in Z[w, z_5]
+        M1 = div_exact_10(q15_mul(Pi15, Op_10))
         cur = M1
         q_pows = []
         for k in range(1, max_pow + 1):
@@ -626,7 +644,7 @@ def sector_power_traces(bundle, op_key, max_pow):
             tr8 = q15_trace(cur, dim_tot)
             # Hermitian operator has real trace -> omega part tr8[4:8] must vanish identically!
             assert tr8[4:] == (0, 0, 0, 0), f"Non-real trace on {op_key}: {tr8}"
-            uv = z5_tuple_to_qsqrt5(tr8[:4], 30 ** k)
+            uv = z5_tuple_to_qsqrt5(tr8[:4], 15 ** k)
             assert uv is not None, f"Trace outside Q(sqrt(5)): {tr8[:4]}"
             q_pows.append([str(uv[0]), str(uv[1])])
         res.append(q_pows)
@@ -985,7 +1003,7 @@ def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
 
     Y1_mp = to_mp(bundle["Y1_10"], 10)
     Y2_mp = to_mp(bundle["Y2_10"], 10)
-    Pi_mps = [to_mp(bundle["Pi3_list"][q], 3) for q in (0, 1, 2)]
+    Pi_mps = [to_mp(bundle["Pi15_list"][q], 15) for q in (0, 1, 2)]
 
     # Extract orthonormal column basis Q_q (dim_tot x d_q) of each projector Pi_mps[q] via modified Gram-Schmidt:
     sectors = []
