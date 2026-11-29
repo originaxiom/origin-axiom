@@ -190,20 +190,77 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
-   "verdict": null,
-   "reasons": [
-    "no verdict opened yet"
-   ],
-   "rerun": null
+   "ok": true,
+   "verdict": "ACCEPT",
+   "reasons": [],
+   "rerun": {
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "e955e3b8e923ea78938f42f6af149b1180421663",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 11.4,
+    "output_sha256": "e3208fc6ba985446",
+    "decisive": {
+     "lines": 4,
+     "sha256": "3155a8b1847369ab"
+    },
+    "control_exit": 1
+   },
+   "key": [
+    "ead371e3a372229964419c8ad5e23a89ea5c5f4e",
+    "f28466b74283043385b74ee12bee6fb31a934353",
+    "2b045091627266e3af7602af55ac502ab34670bb",
+    "2026-11-29T06:08:56Z",
+    "sandbox",
+    null
+   ]
   },
   "V2": {
    "ok": false,
-   "verdict": null,
+   "verdict": "ACCEPT",
    "reasons": [
-    "no verdict opened yet"
+    "the seat's own run: the decisive lines are 5 with hash ceb10650a5f88c78; the card says 5 with 14ffe08d1823ad2c"
    ],
-   "rerun": null
+   "rerun": {
+    "status": "RETURNED_AT_INTAKE",
+    "reasons": [
+     "the decisive lines are 5 with hash ceb10650a5f88c78; the card says 5 with 14ffe08d1823ad2c"
+    ],
+    "commit": "e4da69a69d4fa020bc480a967ad4e013c726a764",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 8.3,
+    "output_sha256": "54b8e875d13c6a8c",
+    "decisive": {
+     "lines": 5,
+     "sha256": "ceb10650a5f88c78"
+    }
+   },
+   "key": [
+    "9b25d5ede66952fecd49d41ddf1002a3f0fbcb7c",
+    "3710892f02eb58fdabd6d8b175a8cda2afe5acc1",
+    "2cfa0b6e5e5232e43f79b9c3037fa4978ab2d220",
+    "2026-11-29T22:47:31Z",
+    "sandbox",
+    null
+   ]
   }
  }
 }

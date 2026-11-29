@@ -141,5 +141,18 @@
    "sha256": "2d0ba3d97fc213de"
   },
   "control_exit": 1
+ },
+ "peer": {
+  "ok": false,
+  "grade": null,
+  "reasons": [
+   "the note does not state its script's dependencies (script.depends), required of a note first sighted after M97 landed on main (2026-11-29T19:24:03Z)"
+  ],
+  "rerun": null,
+  "other_family": null,
+  "verified_seats": [],
+  "covers": null,
+  "branch": "chat1/web-seat",
+  "commit": "a47e2ebe06193d02ca9d34e1967b7340f82eef59"
  }
 }
