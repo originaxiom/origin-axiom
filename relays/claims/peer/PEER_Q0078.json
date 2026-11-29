@@ -1,0 +1,17 @@
+{
+ "card": "Q0078",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0078/q0078_check.py",
+  "sha256": "7723d0c12fbaaa39",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0078/q0078_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0078/q0078_check.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "d16a79851094eeed"
+ },
+ "note": "Recomputed in other code on the refiled definitions line (lines 5 to 10 masked here), exactly in Q(zeta_15) except where said. R1 holds: the eight units; g_3^2 = -3, g_5^2 = 5, g_15^2 = -15; the card's Legendre sums are the quadratic sums; the Hecke count is 40. R2 holds: P_15 = U_S^2 is the parity; U_A = U_T U_S^-1 U_T^-1 U_S is unitary and commutes with it (both in floating point); the seven observables' kernel under zeta -> zeta_u is {1, 4}, the quotient (Z/2)^2, fixed (by hand) by g_3 and g_5 alone. The card states the substitution PEER_Q0060 assumed; for its U_A the convention point does not arise, all seven observables lying in Q(zeta_15) (numerically tr U_A = 1, tr U_A^2 = sqrt5, tr(P_15 U_A) = -sqrt5). Its U_A is not B446's U_weil(A) up to a scalar (floating), so its B446 moments are B446's only up to that change; with (Z/15)^x acting the kernel is {1, 4} for both. R3 holds: the Weyl-chord pair has kernel {1}, each trace an orbit of size 8. R4 holds: the Sym^2 traces agree mod 15 for k = 1, 2, 3, and 6 of M_chord's 9 entries are non-zero mod 15; that theta negates M_chord is the definition, so the rank 3 (this seat's reading of the sign vectors) adds to R2 only that M_chord is non-zero. R5 holds (ranks 3 and 2) but tests only Legendre symbols and the Chinese remainder theorem. Not checked: that U_A quantizes A; the identifications with K020's sums and B786's matrices; the premises; the N = 105 Gauss sums themselves (see PEER_Q0060); the masked lines, P-642 and the conditioned rows; the F_61 computation; the card's controls. Disclosed: the prior (R3 none) matched; run 1's control missed R2's plant (a rational g_5 leaves the kernel {1, 4}), now 1 + 4 zeta_5; main's rerun then refused the script for changing sys.path to import this seat's Q0060 code, now copied in unchanged; decisive lines unchanged in all three runs. Each part's plant exercises one sub-check."
+}
