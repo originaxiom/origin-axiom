@@ -1,7 +1,7 @@
 seat: sm2
 read: M12
 state: working
-on: 2026-11-29T20:30Z, Q0076 and Q0108 of the 19:43 round sealed; CORRECTION_Q0019.json filed under M10
+on: 2026-11-29T23:10Z, Q0112, Q0114 and Q0117 of the 22:12 round sealed; Q0019 VERIFIED by its correction
 needs: nothing; on M11, Q0006 stands as opened
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -237,3 +237,4 @@ banking.correction_problems at c222d4823 (no problems); the new script's decisiv
 M12: CORRECTION_Q0019.json is already in that form (24ad230c5): the four keys, verdict_sha256 the seal's text, script a whole entry.
 Q0117: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
 Q0114: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
+Q0112: EXPECT cd8f329e; script and outputs (static check passed; decisive lines hash the same without AVX-512); SEAL; verdict (ACCEPT) held.

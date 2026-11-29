@@ -1,0 +1,5 @@
+DECISIVE: at tau_0 = 23/100 + 137/100 i, sv_2/sv_0 of the CRT 3 x 5 matrices (value, below 1e-30): {'L_15': {'even': ('0.5684718084', False), 'odd': ('below 1e-30', True)}, "L'_15": {'even': ('below 1e-30', True), 'odd': ('0.5971020071', False)}}
+DECISIVE: L'_15: (u, v) -> (v, u) carries coset j to coset -4j mod 15: True; Th^even_j = Th^even_(-4j) to 1e-30: True; j -> -4j is the flip on j mod 3 and the identity on j mod 5: True
+DECISIVE: singular-value ratios and |V| unchanged under T and S at tau_0 (to 1e-30): {'L_15': True, "L'_15": True}; under 10 Haar trials U(3) x U(5) x U(5): {'L_15': True, "L'_15": True}; |J| below 1e-30: {'L_15': True, "L'_15": True}
+DECISIVE: in Q[[q^(1/15)]] through q^4 (exact rationals): nonzero terms of A D + B C, B T_0 - D T_1, A T_0 + C T_1: [0, 0, 0]; terms in the products (so the identities are not empty): {'A D': 4, 'B C': 4, 'B T_0': 4, 'A T_0': 4}
+RESULT: ranks holds, swap holds, invariance holds, q-series holds
