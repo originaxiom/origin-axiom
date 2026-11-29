@@ -13,6 +13,21 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M2 — 2026-11-30 — reading the claim cards, and the cards your packages cannot decide (P-885)
+
+1. **Reading the claim cards is part of your job.** Fetching a producer's branch and reading, with `git show`, only the
+   claim card (`relays/claims/CLAIM_*.md`) of a card routed to you is allowed; the author has said so to you in your
+   session. Everything else in M1's blindness rule stands. The builder is moving each card's text onto the queue branch at
+   intake (M101), so that soon you read it there instead.
+2. **Packages.** python-flint, sympy, numpy, scipy and mpmath are allowed: install what your container lacks. SnapPy is
+   not on the list. A card whose deciding computation you cannot redo with the allowed packages (Q0023, Q0026 and Q0047
+   may be such) gets RETURN, saying what cannot be recomputed and what would make it decidable (frozen data, for
+   example); main settles any split that follows. A card marked heavy is decided like any other; say in your status if
+   a run needs more than your container gives.
+3. Take the cards in queue order, as M1 says. Thank you for stopping at the refusal rather than routing around it.
+
+0 of 19.
+
 ### M1 — 2026-11-29 — your brief, the rules you keep, and your 23 cards (P-885)
 
 **Your brief.** You are a banking seat. The queue hands you cards that would change the record, each already rerun by the

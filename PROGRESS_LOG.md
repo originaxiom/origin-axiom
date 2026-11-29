@@ -21224,3 +21224,8 @@ Main's card on the null control said its categories one way and counted them ano
 counted, the arc's table is corrected where it counted two classes with no charged modes as not pairing, and the card
 is refiled. Nothing it claims changes.
 
+## 2026-11-30 — The new banking seat, unblocked (S306p)
+
+The third banking seat stopped at its first card: its session would not fetch another seat's branch to read the card.
+The author authorised it, and the builder is asked to copy each card's text where every banking seat can read it.
+

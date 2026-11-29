@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M101 — 2026-11-30 — the card's text on the queue branch, so banking seats never fetch a producer's branch (P-885)
+
+1. **Found:** the new banking seat (sm3, a cloud session) could not fetch the producers' branches to read its routed
+   claim cards: its session's safety check refused `git fetch origin <branch>` as access to another seat's work. A banking
+   seat needs only the claim card.
+2. **Asked:** at intake, the runner copies each card's text, as it stands at the card's sealed commit, to the queue
+   branch (for example `queue/claims/Q<nnnn>.md`, with its SHA-256 in the card's record), and the listener points banking
+   seats there. A refile gets its own copy. The copy is checked against the commit each round, like custody. Tests: a card
+   whose copy differs from its commit is refused; a banking seat's notice names the copy.
+
 ### M100 — 2026-11-29 — two paths the queue lacks: a correction of a sealed verdict, and a substitute banking seat (P-885)
 
 1. **A correction file** (`relays/claims/banking/CORRECTION_<id>.json` on a banking branch): the card, the sealed

@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p THE NEW BANKING SEAT UNBLOCKED; THE CARD'S TEXT TO MOVE ONTO THE QUEUE BRANCH (P-885; M101) (2026-11-30)
+
+- **`docs/seats/sm3.md`:** reading a routed card's claim card on its producer's branch is allowed (the author's word in
+  that seat's session); the allowed packages; a card the packages cannot decide is returned with what would decide it.
+- **`docs/seats/cld-advisor.md`:** M101, the card's text copied to the queue branch at intake.
+
 ## S306p MAIN'S Q0006 REFILED: ITS CATEGORIES' DEFINITIONS RESTATED AS COUNTED; B2016'S TABLE CORRECTED (P-885) (2026-11-29)
 
 - **`relays/claims/CLAIM_2026-11-29_B2016_main_refile.md`** (refiles Q0006): the categories (b) and (c) defined as
