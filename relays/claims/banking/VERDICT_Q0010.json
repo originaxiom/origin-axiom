@@ -1,0 +1,22 @@
+{
+ "card": "Q0010",
+ "card_commit": "ba8eaf8b88b810c0858ab6431bb2736b906e7efa",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "This seat's own code, sharing nothing with the producer's, recomputes the claim from W itself rather than from B2015's printed value, and it holds more strongly than the card states. The largest orbit over the common point mod 125 has 120 points; W, the six-move sum on it, is symmetric, and its largest eigenvalue below 6 is 5.739710089368560, within 7.1e-15 of 2 sqrt(6 + sqrt 5). P(x) = x^4 - 48 x^2 + 496 evaluated at W as an integer matrix has a kernel of dimension 8, found by its exact rank over Z with python-flint, so all four of P's roots, +-2 sqrt(6 +- sqrt 5), are eigenvalues of W exactly, each with multiplicity 2; the card's acceptance test is only that P is small at a double-precision value. P is irreducible over Q (sympy), and P(2 sqrt(6 + sqrt 5)) = 0 symbolically. The control puts 495 in place of 496 and the kernel vanishes, exit 1. This agrees with this seat's verdict on Q0005: 2 sqrt(6 + sqrt 5) = 2 sqrt(5 + 4 cos(pi/5)), the degree-4 minimal polynomial there, with multiplicity 2.",
+ "script": {
+  "path": "relays/claims/banking/q0010_own.py",
+  "sha256": "d73bbc340c894420",
+  "run_as": "python3 relays/claims/banking/q0010_own.py",
+  "control": "python3 relays/claims/banking/q0010_own.py --plant-poly"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "f037168b31ab411c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
