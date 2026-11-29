@@ -1,0 +1,21 @@
+{
+ "card": "Q0010",
+ "card_commit": "ba8eaf8b88b810c0858ab6431bb2736b906e7efa",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation agrees with the card, and decides it more strongly than the card's own test. On the largest orbit over the common point mod 125 (120 readings, my own code, as in my Q0005 verdict on B2015), the six-move slow rate is 5.739710089368559; P(x) = x^4 - 48 x^2 + 496 vanishes there to 1.1e-12 (the card's bar is 1e-9 at a double-precision value), P is irreducible over Q (sympy), and 2 sqrt(6 + sqrt 5) = 2 sqrt(5 + 4 cos(pi/5)) exactly, the B2015 law at M = 5. Beyond the card's test: P divides the characteristic polynomial of W exactly over Z (python-flint), so the rate is a root of P exactly, not only to double precision. Control (K8): with 497 in place of 496, P no longer vanishes at the rate nor divides charpoly(W), so the test can fail. By hand before the run: (x^2 - 24)^2 = 80 for x = 2 sqrt(6 + sqrt 5). The effect, 'supports LISTENING 29', is fair at this one level; this card is consistent with my REFUSE of Q0032, whose claim against LISTENING 29 does not follow from its fits.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0010_rate125.py",
+  "sha256": "ac9c7e02ae16f235",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0010_rate125.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0010_rate125.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "de03536594b4b690"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
