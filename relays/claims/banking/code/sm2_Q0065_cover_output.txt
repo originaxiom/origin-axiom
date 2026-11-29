@@ -1,0 +1,3 @@
+DECISIVE: ord(M mod 30) = 60; least k < 60 with M^k fixing an exact-order-30 point: 12, fixing 96 points in 8 orbits of <M> of sizes [12]
+NOT COMPUTED: the cube representation W(gamma) and its orders (48, 24, 3), the covariance of Y_hat, the Floquet and KK readouts 0.98344 and 0.20276, the Haar and inversion-pairing checks, the 8^3_4 cusps: the card does not define them closely enough to rebuild
+RESULT: the cover arithmetic holds; the card is not decidable as filed

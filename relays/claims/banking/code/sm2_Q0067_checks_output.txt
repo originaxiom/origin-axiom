@@ -1,0 +1,5 @@
+DECISIVE: |O_{3^k}| = [72, 648, 5832] for k = 3, 4, 5; 8 * 3^(2k - 4) = [72, 648, 5832]
+DECISIVE: k = 4: |ker(G_k -> G_{k-1})| = 9; fibres of O_{3^k} -> O_{3^(k-1)} of 9 points; <L^12, R^12> has order 9, acts trivially mod 3^(k-1): True, simply transitively on every fibre: True
+DECISIVE: k = 5: |ker(G_k -> G_{k-1})| = 27; fibres of O_{3^k} -> O_{3^(k-1)} of 9 points; <L^36, R^36> has order 9, acts trivially mod 3^(k-1): True, simply transitively on every fibre: True
+NOT COMPUTED: S_k, the 2-tower and its seed, the jet group of order 18432 and delta_active, the base-6 halving and its unpaired degrees, the frustration rungs, the Hasse list (the card does not give its 15 values) and the Wohlfahrt levels
+RESULT: the 3-adic sizes and fibre groups hold; the card is not decidable as filed

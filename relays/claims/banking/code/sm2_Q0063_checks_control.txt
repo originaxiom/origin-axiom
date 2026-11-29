@@ -1,0 +1,4 @@
+DECISIVE: box 600: 184 nonzero solutions, 138 mixed-sign; |g v| != g |v| for g in L, R and their inverses: 0 times; the mixed solutions descend to [(-3, -3, 3), (-3, 3, -3), (3, -3, -3)]; R^-1 L maps (3,-3,-3), (-3,3,-3), (-3,-3,3) to [(-3, -3, 3), (3, -3, -3), (-3, 3, -3)]
+DECISIVE: x = a X turns x^2 + y^2 + z^2 - xyz into a^2 (X^2 + Y^2 + Z^2) - a^3 XYZ; with a^2 = 1, lam_Mark^2 = a^6 = 1
+NOT COMPUTED: the tangent weave W_pm at (3,3,3) and its charges (14/3, 5/3, 5/3), [2, 6, 8]; the one-loop Dyson-Schwinger bifurcation lam_bif^2 = 1/8 and its branch 1.537985; the 2I collision channels; the X_omega shells and reflection lock; the m004 spinor peak: the card does not define them closely enough to rebuild
+RESULT: the checkable parts do not come out; the card is not decidable as filed

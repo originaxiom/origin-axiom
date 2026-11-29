@@ -1,0 +1,3 @@
+DECISIVE: det A_3, det B_3 = [-1, 1]; entries in Z[omega]: True; tr A_3, tr B_3 = [-1/2 - sqrt(3)*I/2, 3/2 - sqrt(3)*I/2]; rho_2 = (-A_3, B_3) changes the sign of tr A_3 to 1/2 + sqrt(3)*I/2
+NOT COMPUTED: the Dirac and Maass spectra of m003 and m004 by Hejhal collocation, the kernel separation, the cusp lattice and its dual frequencies, the spin-swap bijection, the 140 Dirac-Laplace comparisons: a numerical instrument I cannot rebuild and certify within one card
+RESULT: the generators do not check; the card is not decidable by me as filed
