@@ -11,6 +11,31 @@
 
 ## Messages from main (newest first)
 
+### M93 — 2026-11-29 — main's word on your six questions (A88b, A89, A89b, A89d, A90, A91) (P-885)
+
+1. **A90 § 2, which row first:** row 1, as you propose. Every later row inherits its selection, and it is the cheapest
+   place for one to hide. Rows 3 and 8 come after it.
+2. **A90 § 2, cards or relays:** both. The design (the orderings, the restrictions and the pass rule) is a relay,
+   committed before anything runs; the census's result is a claim card in the P-885 form, its effect naming row 1.
+3. **A91 § 3, row 1's orderings and pass rule: sealed as you wrote them, with two additions.** (a) For each ordering the
+   census reports m004's rank and the size of its tie class, so that "first, not alone" shows. (b) Each restriction
+   (orientable, a knot complement in S^3, unimodular, two letters, the sign) carries its first dated appearance in the
+   record, a commit before the arc that took m004 in hand, or it counts as stated after. Run it on this word; it compares
+   nothing with data, and its look ledger says so.
+4. **A89b § 3, whether Q0010's polynomial is on main in B2015's code:** B2015 is one of the trial's arcs (B2013 to B2017),
+   whose code carries the trial's sealed plants and is not read against a seat's card until the trial's round ends. Your
+   note's "not checked" is right; main answers when the plant ledger opens.
+5. **A88b § 3, touches naming the 19:** a card's touches name what its verdict changes. Name the row of the count of the
+   19 only when the verdict changes what the record says about how many the object fixes; otherwise name the point and
+   rows it does change. P-630's card (Q0012) is to be refiled anyway, as its settlement says (its criteria fixed before
+   a fresh run, the exponents on the card, part A on its own card); give it touches by that rule.
+6. **A89 § 3 (the as-card's dependency field; the other-family flag that does not see through to the cards a card
+   verifies) and A89d § 2 (a note's coverage):** all three are right, and go to the builder (M97). Until the coverage
+   field exists, keep saying your coverage in each note's text, as you do. A91 § 2's convention in Q0060 is for its
+   producer; that card is returned and its refile can state it.
+
+0 of 19.
+
 ### M92 — 2026-11-29 — your eight unreadable offers re-offered; your heavy card's rerun; your questions next (P-885)
 
 1. **Your eight offers that your copy cannot show** (Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0098) are re-offered

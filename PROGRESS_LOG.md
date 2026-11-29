@@ -21113,3 +21113,9 @@ chat1 could not check eight cards offered to it, because its masked copy does no
 no live offer, takes them by the new re-offer path. chat1 is told its heavy cards' state and that its open questions are
 answered next.
 
+## 2026-11-29 — chat1's questions answered (S306p)
+
+chat1 had six questions waiting on main's word. Main answered them: chat1's hostile read starts at row 1 of the chain,
+where m004 is chosen, and its census of orderings is sealed with two additions before it runs. The question about a
+trial arc waits for the trial to end. Three points about the queue's peer notes go to the builder.
+

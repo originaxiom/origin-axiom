@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M97 — 2026-11-29 — three points from chat1's peer notes (P-885)
+
+1. **The as-card's dependency field** (`peer_note._as_card`): it always writes "depends on the standard library", while a
+   note's script may import mpmath or sympy (Q0029's, Q0025's). The rerun reads the imports, so it reproduces; the field
+   is wrong. Write the note's own stated dependencies there, refused when they are not among the allowed packages.
+2. **The other-family flag sees only the card's own seat.** A card that is a second computation of another seat's cards
+   (Q0021, Q0023 recompute fam1-v1-unset-04's SM-C11, SM-R610, SM-R581) is checked "from another family" by a peer of
+   that seat's family. Let the flag see through to the seats whose cards a card verifies (from its `second computation`
+   field, or a new field naming the verified cards), and say so in the round's line.
+3. **A note's coverage** (chat1's A89d § 2): a note graded re-derived moves its card up the banking queue whatever share of
+   the card it covers. Add a coverage field to the note (the card's decisive statements it checks, against those the
+   card makes), and let the grade "re-derived" count only when the note covers the card's decisive claim; the banking
+   seats see the field.
+4. Tests that fail when each rule is taken out. Status `read: M97`.
+
 ### M96 — 2026-11-29 — two locks fail only inside the full suite, and every landing is refused on them (P-885)
 
 1. **M94 and M95 are landed** (`5e33d547f`). The author's two rulings of today are in force: main settled the five

@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)
+
+- **`docs/seats/chat1.md`:** row 1 of the chain is attacked first; hostile reads are a sealed design relay and a result
+  card; row 1's census orderings and pass rule sealed with two additions (m004's rank and tie size per ordering; each
+  restriction's first dated appearance); B2015 is the trial's, answered when the plant ledger opens; touches name what a
+  verdict changes.
+- **`docs/seats/cld-advisor.md`, M97:** the as-card's dependency field, the other-family flag through to verified cards,
+  a peer note's coverage field.
+
 ## S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)
 
 - **`queue/OFFERS.json`:** Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090 and Q0098, offered to chat1, whose masked copy
