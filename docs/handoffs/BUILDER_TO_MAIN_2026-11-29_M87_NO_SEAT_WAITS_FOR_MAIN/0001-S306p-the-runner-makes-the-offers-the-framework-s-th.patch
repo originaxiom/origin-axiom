@@ -1,4 +1,4 @@
-From fd4e347635f6a499785323201df09ee7a9a75219 Mon Sep 17 00:00:00 2001
+From e7c01b5319ae017917469a9949fe82fd485bccf2 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 02:11:44 +0000
 Subject: [PATCH 1/4] S306p the runner makes the offers (the framework's thin
@@ -22,7 +22,7 @@ Subject: [PATCH 1/4] S306p the runner makes the offers (the framework's thin
  8 files changed, 156 insertions(+), 11 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index c63e9af57..65813f2c6 100644
+index 5baeebf4f..3d9658bc5 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,17 @@
@@ -40,9 +40,9 @@ index c63e9af57..65813f2c6 100644
 +- **Tests** in `tests/test_queue_offers.py`: the round's offer by the rule, main's offer first, no live peer, and the
 +  rotation going on from the round's own offers; each rule, taken out, fails a test.
 +
- ## S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)
+ ## S306p SIXTEEN OF AGY-EXP'S CARDS OFFERED (P-885; the author's order that no seat waits for main) (2026-11-29)
  
- - **`queue/OFFERS.json`:** six offers added by `scripts/queue/offers.py --all`'s own rule, unedited: Q0049 and Q0054 to
+ - **`queue/OFFERS.json`:** sixteen offers added by `scripts/queue/offers.py --all`'s own rule, unedited: agy-exp's cards
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
 index 7a2b5e343..35d2ec4a3 100644
 --- a/PROGRESS_LOG.md
@@ -73,7 +73,7 @@ index 5b031dc1a..65b2f3c14 100644
  
  ## Start here
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index ed13951b4..154f75786 100644
+index c05f1a3d4..43ab1a6de 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -81,14 +81,14 @@ index ed13951b4..154f75786 100644
  ## The last landings (CHANGELOG)
  
 +- “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
+ - “S306p SIXTEEN OF AGY-EXP'S CARDS OFFERED (P-885; the author's order that no seat waits for main) (2026-11-29)”
  - “S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)”
  - “S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)”
- - “S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)”
 @@ -60,7 +61,6 @@
+ - “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
  - “S306p MAIN'S FIRST FRONTIER CARD FILED: THE WHOLE IS CHIRALLY BLIND OUTSIDE ONE MARKER; THE SM SEAT'S HEAVY CARD REPRODUCED ON THE AUTHOR'S MACHINE (P-882; P-885; M69) (2026-11-28)”
  - “S306p MAIN'S FIRST FRONTIER SCRIPT ON THE LISTENING LINE; FOUR NEW CARDS OFFERED; THE SM PAGE'S SKIPPED NUMBER MARKED (P-882; P-885) (2026-11-28)”
- - “S306p THE AUTHOR'S ORDER: MAIN TO THE FRONTIER; THREE AUTOMATIONS ASKED OF THE BUILDER (P-885; M86) (2026-11-28)”
--- “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS; R82-2 V2 RETURNED; FOUR PEER NOTES AND TWO HEAVY CARDS RECEIVED (P-885; P-881; HARVEST ROWS 2086 TO 2089; M85) (2026-11-28)”
+-- “S306p THE AUTHOR'S ORDER: MAIN TO THE FRONTIER; THREE AUTOMATIONS ASKED OF THE BUILDER (P-885; M86) (2026-11-28)”
  
  ## The latest campaign line
  

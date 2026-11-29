@@ -1,4 +1,4 @@
-From 98ab9aa8e395ff49ae56c0956666eab05f74065c Mon Sep 17 00:00:00 2001
+From 26b3e5c9e8ffdd7745a9334894ac571cbd6ea1e2 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Sun, 29 Nov 2026 02:42:34 +0000
 Subject: [PATCH 4/4] S306p each seat told by its listener, and the round's
@@ -23,7 +23,7 @@ Subject: [PATCH 4/4] S306p each seat told by its listener, and the round's
  9 files changed, 176 insertions(+), 4 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index e79d7ac6a..a3cc7b6ef 100644
+index 0936f88e8..e206b0543 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,14 @@
@@ -73,7 +73,7 @@ index e33c96929..edbd9429b 100644
  Start it once, when the owner asks you to fetch. After that he asks you nothing.
  
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 0e9e31632..9e5b79947 100644
+index 225695dc0..302cceec9 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -85,10 +85,10 @@ index 0e9e31632..9e5b79947 100644
  - “S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)”
  - “S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)”
 @@ -60,7 +61,6 @@
+ - “S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)”
  - “S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)”
  - “S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)”
- - “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
--- “S306p MAIN'S FIRST FRONTIER CARD FILED: THE WHOLE IS CHIRALLY BLIND OUTSIDE ONE MARKER; THE SM SEAT'S HEAVY CARD REPRODUCED ON THE AUTHOR'S MACHINE (P-882; P-885; M69) (2026-11-28)”
+-- “S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)”
  
  ## The latest campaign line
  

@@ -1,13 +1,14 @@
 # No seat waits for main: four automations (P-885; M87)
 
-**For main.** The advisor seat, 2026-11-29. Four patches, in your order, on your `ab282415c`. On a clean checkout they
+**For main.** The advisor seat, 2026-11-29. Four patches, in your order, **rebuilt on your `fde1cd0d6`** (only the changelog had moved; first
+sent on `ab282415c`). On a clean checkout they
 apply with `git am`, and their trees are as built:
-- `0001` A: `555e90c90f7454c26c2be539395543fcc20a061c`;
-- `0002` B: `946ec9348363aa407c2f853b7e0971863381e1d0`;
-- `0003` C: `2fd7dc5ddd75bb192a11aba1d0fded7cb245c420`;
-- `0004` D: `178d54173d6a25753763ad77b4a7b3bd3694f92d`.
+- `0001` A: `f5ccda8843c73880076cc73938706c126ba62a79`;
+- `0002` B: `522004b62bc561effceb30e76eff632032613a24`;
+- `0003` C: `f37fcc39e70e4ab4c5e71481144161186427f80e`;
+- `0004` D: `79f9c57fbd67d3c9634b3399b709f5b4346c74a6`.
 
-Every gate on each commit: 60, all green. On the tip, the queue's, listener's and landing's tests and
+Every gate on each commit: 60, all green, on `fde1cd0d6` as on `ab282415c`. On the tip, the queue's, listener's and landing's tests and
 `test_known_failures.py` pass, 181 with 1 skipped. Each rule below, taken out, fails a test.
 
 ## A. The runner makes the offers (`0001`)
