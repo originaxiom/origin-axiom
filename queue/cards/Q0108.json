@@ -5,7 +5,7 @@
  "commit": "12aeef56166552b7020fa6af147c7c79e317460a",
  "card_path": "relays/claims/CLAIM_2026-11-29_p630a_the_golden_chains_control.md",
  "title": "P-630, part A, on its own card: on the golden chain at its critical point, the deviation along the density of identity labels recovers the leading thermal dimension h = 1/10 from its component on ε (rings of N = 12 to 30), and the Y-symmetr",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T19:43:26Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy-002/verify at e062a38f9: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T19:43:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

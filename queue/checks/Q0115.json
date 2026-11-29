@@ -1,0 +1,112 @@
+{
+ "terms": {
+  "codes": [
+   "B1934",
+   "B371",
+   "B377",
+   "B381",
+   "P-845",
+   "P-882",
+   "S02"
+  ],
+  "words": [
+   "algebraic",
+   "all-odd-n",
+   "chiral-index",
+   "complete",
+   "dichotomy",
+   "factorization"
+  ],
+  "words_left_out": [
+   "flip-trace",
+   "mirror",
+   "proof",
+   "refiled",
+   "spinor-parity",
+   "theorem",
+   "universal"
+  ]
+ },
+ "producer_sweep": "refiles Q0025's Weil laws cleanly as one standalone card per M74 with the complete all-odd-N algebraic proof on the card and all 510 coprime (N, r) pairs checked to N = 49; B371, B377, B381, B1934 studied individual level-3/5 Weil reps before the all-odd-N chiral-index, flip-trace, and mod-4 mirror dichotomy",
+ "topic": {
+  "regex": "B1934|B371|B377|B381|P\\-845|P\\-882|S02|algebraic|all\\-odd\\-n|chiral\\-index|complete|dichotomy|factorization",
+  "verdict": "VERDICT topic-sweep /B1934|B371|B377|B381|P\\-845|P\\-882|S02|algebraic|all\\-odd\\-n|chiral\\-index|complete|dichotomy|factorization/: 208 of 1762 arcs on main match (NEGATIVE 33, OPEN 19, PROVED 155, RETRACTED 1); 70 register rows match (DONE 36, QUEUED 34)",
+  "matches": [
+   "B1724",
+   "B1788",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1934",
+   "B1945",
+   "B1959",
+   "B1982",
+   "B371",
+   "B377",
+   "B381",
+   "B869",
+   "B9",
+   "B926",
+   "B927",
+   "B938",
+   "B940",
+   "B944",
+   "B950",
+   "B951",
+   "B953",
+   "B959",
+   "B96",
+   "B960",
+   "B962",
+   "B963",
+   "B967",
+   "B968",
+   "B969",
+   "B971",
+   "B978",
+   "B984",
+   "B988",
+   "B991",
+   "B994",
+   "B997",
+   "P-720",
+   "P-776",
+   "P-781",
+   "P-796",
+   "P-810",
+   "P-814",
+   "P-817",
+   "P-825",
+   "P-843",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-850",
+   "P-855",
+   "P-859",
+   "P-860",
+   "P-865",
+   "P-868",
+   "P-870",
+   "P-873",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE I-EXACTNESS PIN, two of three legs closed: (leg 1) v = prod(rows) + prod(cols) is RATIONAL by the K3,3 bipartition-uniqueness argument (the coupling graph verified connected complete bipartite on ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "firewall": []
+}

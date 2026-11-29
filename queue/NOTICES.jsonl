@@ -608,3 +608,27 @@
 {"at": "2026-11-29T18:54:14Z", "branch": null, "card": "Q0105", "text": "Q0105 RETURNED (settled by main in queue/SETTLEMENTS.json at 9afcfc25a)"}
 {"at": "2026-11-29T19:20:31Z", "branch": null, "card": "Q0006", "text": "Q0006 at banking: both seals first sighted by 2026-11-29T19:20:31Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T19:20:31Z", "branch": null, "card": "Q0006", "text": "Q0006 at banking: V1: the verdict was opened before both seals were in (K1): it was first sighted in the round of the last seal, or before; V2: the verdict was opened before both seals were in (K1): it was first sighted in the round of the last seal, or before"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0111", "text": "Q0111: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_chiral_marker_weil_coupling_refiled.md (found on its branch; refiles Q0073)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0073", "text": "Q0073 is refiled by Q0111, and is not taken further"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0112", "text": "Q0112: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_genus15_rank2_duality.md (found on its branch)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0113", "text": "Q0113: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_lattice_weil_theta_stabilization.md (found on its branch)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0114", "text": "Q0114: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_leg5_weil_intertwiner_and_ratios.md (found on its branch)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0115", "text": "Q0115: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_weil_chiral_index_laws_refiled.md (found on its branch; refiles Q0025)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0025", "text": "Q0025 is refiled by Q0115, and is not taken further"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0111", "text": "Q0111 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0112", "text": "Q0112 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0113", "text": "Q0113 REPRODUCED (deciding: True)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0114", "text": "Q0114 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0115", "text": "Q0115 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0111", "text": "Q0111 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0112", "text": "Q0112 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (by the offers tool's rule)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0113", "text": "Q0113 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0076", "text": "Q0076 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0108", "text": "Q0108 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0076", "text": "Q0076 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0108", "text": "Q0108 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0006", "text": "Q0006 at banking: V1: the seat's script at the verdict's commit is not the one the verdict hashes"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0076", "text": "Q0076 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0076", "text": "Q0076 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0108", "text": "Q0108 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T19:43:26Z", "branch": null, "card": "Q0108", "text": "Q0108 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

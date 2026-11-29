@@ -5,7 +5,7 @@
  "commit": "646b79e71a13c4575bf70c362088d57dfb939b3a",
  "card_path": "relays/claims/CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md",
  "title": "the hand is one relation in every naming: on the two-counts register Weil(N, r), at every level divisible by 3 run, the charge index times a double tick's phase on the charged states, read with the charge rotation the tick picks, is -2/sqrt",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T19:43:26Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy-002/verify at 86da7f7a6: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T19:43:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

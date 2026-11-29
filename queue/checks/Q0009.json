@@ -21,13 +21,12 @@
  "producer_sweep": "B2017's census counts the orbits at the levels it ran; the reduction to the plane is not on main",
  "topic": {
   "regex": "B2004|B2017|LISTENING\\ 31|P\\-882|census|inverses|meets|orbit|orbits|plane",
-  "verdict": "VERDICT topic-sweep /B2004|B2017|LISTENING\\ 31|P\\-882|census|inverses|meets|orbit|orbits|plane/: 325 of 1762 arcs on main match (NEGATIVE 41, OPEN 25, PROVED 259); 161 register rows match (DECLINED 3, DONE 102, QUEUED 56)",
+  "verdict": "VERDICT topic-sweep /B2004|B2017|LISTENING\\ 31|P\\-882|census|inverses|meets|orbit|orbits|plane/: 325 of 1762 arcs on main match (NEGATIVE 41, OPEN 25, PROVED 259); 162 register rows match (DECLINED 3, DONE 102, QUEUED 57)",
   "matches": [
    "B1724",
    "B1788",
    "B1839",
    "B1868",
-   "B1915",
    "B1922",
    "B1923",
    "B1927",
@@ -60,7 +59,6 @@
    "B996",
    "B997",
    "P-720",
-   "P-769",
    "P-774",
    "P-776",
    "P-804",
@@ -79,7 +77,8 @@
    "P-874",
    "P-881",
    "P-882",
-   "P-885"
+   "P-885",
+   "P-886"
   ]
  },
  "banked": {
