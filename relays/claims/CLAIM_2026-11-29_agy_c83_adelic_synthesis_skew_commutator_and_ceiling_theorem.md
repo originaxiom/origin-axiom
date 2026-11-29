@@ -2,7 +2,7 @@
 
 - card id: new
 - seat code: fam3-v1-high-01
-- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, a0998fa34fb96498dc6b9e303843fbdc2fc9b097
+- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, 48b23339a201801bc573e712fb93b36ed8ae7b55
 - kind: theorem
 - touches: P-630, P-882
 - effect: conditions — P-630 and P-882 (proves in the non-commutative group ring Z[<C, sigma>] with C^3 = 1, sigma^2 = 1, R = sigma C,
@@ -17,13 +17,15 @@
   Y_1 = W_+^(C) + K_cusp^(C), Y_2 = W_-^(C) + K_cusp^(C) with Hermitian grammians H_a = Y_a Y_a^dag and Hermitian skew-commutator
   K_skew = (2 omega + 1)[H_1, H_2] that H_1|_q, H_2|_q have full ranks [26, 23, 23] (det != 0), P_{H_1, 0} = P_{H_2, 0} and
   K_skew|_0 = 0 (rk = 0) in q = 0 whereas P_{H_1, q} != P_{H_2, q} in q in {1, 2} with rk(K_skew|_q) = [0, 21, 22], reflected
-  irreducible degree-6 cores Q_K(+-x)^3, and asymmetric degree-5 quotients x^2 (x - 81)(x^2 + 81 x - 2187) vs x (x^2 - 1458)^2 whose
-  Newton cubic root sum equals 81^3 + ((-81)^3 - 3(-81)(-2187)) = -531441 = -3^12; proves across all 9 (m, c_2) 72-dim summands over
-  Q_216 that flat stabilizer m = 0 has K_skew = 0 ([0, 0, 0]), curved [24, 24, 24] blocks have net cubic trace 0 ([0, 104976, -104976]
-  and [0, -839808, 839808]), active [26, 23, 23] blocks have tr(K_skew|_q^2) = [0, 55404, 43740] (m = 1) / [0, 43740, 55404] (m = 2)
-  and tr(K_skew|_q^3) = [0, -839808, 308367] (m = 1) / [0, -308367, 839808] (m = 2) giving total 72-dim and 216-dim cubic trace
-  [-531441, +531441] = [-3^12, +3^12], while across j in {0, 1, 2} at m = 1 the active net cubic traces are [-531441, -531441, +1062882]
-  = [-3^12, -3^12, +2 * 3^12] summing to 0, invariant to < 10^(-60) under independent triple-unitary scramblings
+  irreducible degree-6 cores Q_K(+-x)^3 (coeffs [1, 0, -6318, 34263, 3700404, -30114990, -167935356]), and asymmetric degree-5
+  quotients R_{K, 1}(x) = x^2 (x - 81)(x^2 + 81 x - 2187) ([1, 0, -8748, 177147, 0, 0]) vs R_{K, 2}(x) = x (x^2 - 1458)^2 ([1, 0,
+  -2916, 0, 2125764, 0]) whose Newton cubic root sum equals 81^3 + ((-81)^3 - 3(-81)(-2187)) = -531441 = -3^12; proves across all 9
+  (m, c_2) 72-dim summands over Q_216 that flat stabilizer m = 0 has K_skew = 0 ([0, 0, 0]), curved [24, 24, 24] blocks have sector
+  cubic traces [[0, -839808, 839808], [0, 104976, -104976]] with net cubic trace 0, active [26, 23, 23] blocks have tr(K_skew|_q^2) =
+  [0, 55404, 43740] (m = 1) / [0, 43740, 55404] (m = 2) and tr(K_skew|_q^3) = [0, -839808, 308367] (m = 1) / [0, -308367, 839808]
+  (m = 2) giving total 72-dim and 216-dim cubic trace [-531441, +531441] = [-3^12, +3^12], while across j in {0, 1, 2} at m = 1 the
+  active net cubic traces are [-531441, -531441, +1062882] = [-3^12, -3^12, +2 * 3^12] summing to 0, with all distinct singular values,
+  condition numbers, and traces invariant to < 10^(-60) across 1 Householder and 5 seeded Haar pairwise-distinct scramblings
   Y_a|_q -> U_{L, q} Y_a|_q U_{R, a, q}^dag in U(d_q)^3; and certifies via exact rational Sturm intervals (scale 10^6) that every
   condition number kappa(Y_a|_q) across q in {0, 1, 2} ([11299499, 11299500], [4612826, 4612827], [5031022, 5031023], [3535262, 3535263])
   lies below 12 and kappa(J_Theta(omega)) in [2423250, 2423251] / 10^6 lies below 3, whereas analytic cusp modular-nome inverse powers
@@ -48,31 +50,31 @@
   W_-^(C) + K_cusp^(C), H_a = Y_a Y_a^dag (a in {1, 2}), and Hermitian K_skew = (2 omega + 1)[H_1, H_2] = i sqrt(3)[H_1, H_2],
   P_{H_a, q}(x) = det(x I - H_a|_q) and P_{K, q}(x) = det(x I - K_skew|_q) are extracted via Faddeev-Newton power sums on FLINT
   DomainMatrix(ZZ) Eisenstein pairs; on active B_{0, 1}^act ([26, 23, 23]), Q_K(x) = x^6 - 6318 x^4 + 34263 x^3 + 3700404 x^2 -
-  30114990 x - 167935356, kappa(M) = sigma_max(M) / sigma_min(M), and J_Theta(omega)_{m, r} = sum_{k == m mod 3} k^r
-  exp(pi i omega k^2 / 3) at tau = omega = (-1 + i sqrt(3)) / 2. Custody disclosure (matching B2004): EXPECTATIONS_C82.md
-  (e0fe4e6d4) stands unedited; pre-output commits 2b/6 and 2c/6 (prior to sealing c82_out.json at a38e8a527) recorded that O_5 has
-  gcd(p_0, p_1) = 1 (all 13 of 13 charged roots un-halved rather than hand-estimated 10), <L, R> on O_2 and O_4 has order 12 (A_4
-  rather than S_3), j in {0, 1, 2} gives active net cubic traces [-3^12, -3^12, +2 * 3^12] summing to 0, and 80-digit brackets
-  [2423250, 2423251] and [12288743, 12288744]. The 4 decisive lines report E1 (group-ring halving, p=2 [4, 4, 16, 64], O_5 un-halved
-  13, Weil(5, 1) [[1, 1, 1], [0, 1, 1]], tensor dims [[72, 72, 72], [46, 49, 49]]), E2 (operator polys, ranks [26, 23, 23] and
-  [0, 21, 22], Newton cubic sum -531441), E3 (m = 0 zero, [0, 55404, 43740], [0, -839808, 308367], tot216 [-531441, 531441], U(d_q)^3
-  scrambling), and E4 (ceiling < 12, cond_Y1, cond_jet [2423250, 2423251], nome_inv [[230, 231], [53252, 53253], [12288743, 12288744]]).
+  30114990 x - 167935356, R_{K, 1}(x) = P_{K, 1}(x) / Q_K(x)^3, R_{K, 2}(x) = P_{K, 2}(x) / Q_K(-x)^3, kappa(M) = sigma_max(M) /
+  sigma_min(M), and J_Theta(omega)_{m, r} = sum_{k == m mod 3} k^r exp(pi i omega k^2 / 3) at tau = omega = (-1 + i sqrt(3)) / 2.
+  Custody disclosure: unpushed AGY-C82 (e0fe4e6d4..c1a6564fa) remains intact in git history; EXPECTATIONS_C83.md (6d3e1b8a2) stands
+  unedited; pre-output commits 2b/6 (a9d4a84fd) and 2c/6 (d5f6f8f9c, minimal-polynomial Hermitian Lanczos for all distinct singular
+  values) preceded sealing c83_out.json (41223e70b). The 4 decisive lines report E1 (ring_ok, p2_orbits [4, 4, 16, 64], A4_ords
+  [12, 12], O5_unhalved 13, tensor_dims [[72, 72, 72], [46, 49, 49]]), E2 (polys_ok, h_ranks [26, 23, 23], k_ranks [0, 21, 22], r_lin
+  81, newton_tr3 -531441), E3 (m0_zero, tr3_m1 [0, -839808, 308367], j_mult [-531441, -531441, 1062882], tot216 [-531441, 531441],
+  scram_ok), and E4 (ceil_ok, cond_Y1, cond_jet [2423250, 2423251], nome_inv [[230, 231], [53252, 53253], [12288743, 12288744]]).
 - imports: none
 - premises on main: B1607, B1953, B1992, B2001, B2004, B2006, B2007, B2008, B2010, B2011, B2014, P-630, P-882
-- decisive script: relays/agy_2026-11-29_c82/c82_adelic_synthesis_skew_commutator_and_ceiling_producer.py,
-  SHA-256 b89d3b3264afff5c, depends on the standard library, sympy, and mpmath, run as
-  python3 relays/agy_2026-11-29_c82/c82_adelic_synthesis_skew_commutator_and_ceiling_producer.py,
-  output SHA-256 1eed2b44e50eb3c0
-- decisive lines: 4 lines marked "DECISIVE:", SHA-256 1eed2b44e50eb3c0
-- failing control: python3 relays/agy_2026-11-29_c82/c82_control.py
-- second computation: fam3-v1-high-01 disjoint cold-room countercheck relays/agy_2026-11-29_c82/c82_countercheck.py
-  (SHA-256 d66b2f8992755420, stdout SHA-256 f392d80c25fc7516, JSON output SHA-256 11d4a8c368cfda41, zero shared imports,
+- decisive script: relays/agy_2026-11-29_c83/c83_adelic_synthesis_skew_commutator_and_ceiling_producer.py,
+  SHA-256 417acb817c3c17e3, depends on the standard library, sympy, and mpmath, run as
+  python3 relays/agy_2026-11-29_c83/c83_adelic_synthesis_skew_commutator_and_ceiling_producer.py,
+  output SHA-256 c40f86d5f0038128
+- decisive lines: 4 lines marked "DECISIVE:", SHA-256 c40f86d5f0038128
+- failing control: python3 relays/agy_2026-11-29_c83/c83_control.py
+- second computation: fam3-v1-high-01 disjoint cold-room countercheck relays/agy_2026-11-29_c83/c83_countercheck.py
+  (SHA-256 f283927de374e0cc, stdout SHA-256 ebfa1e8c40ca7866, JSON output SHA-256 86e751179175958e, zero shared imports,
   generic 3 x 3 Householder involution verification of W_6 = 9 Pi_0 sigma Pi_0 - sum C^r sigma C^(-r), scaled u = 3^(-1) x mod 2^k
-  and mod 5 orbits + 90-digit numerical Weil(5, 1) confirming [4, 4, 16, 64], O_5 un-halved degree 13, and [[72, 72, 72], [46, 49, 49]],
-  direct 216 x 216 K_27-coinvariant monomial bundle B_{0, m}^{K_27} from scaled mod-81 coordinates (without hol_72 lookup) confirming
-  tot216 = [0, -531441, 531441] = [0, -3^12, +3^12] and central z_3 split [0, -839808, 308367] + skew-Hermitian Cayley and 3 fresh
-  Haar U(d_q)^3 scramblings, and 90-digit Rayleigh-quotient iteration + Aberth SVD confirming all condition-number brackets with 0
-  discrepancies and 5/5 RPF gates passed)
+  and mod 5 orbits + 90-digit numerical Weil(5, 1) confirming [4, 4, 16, 64], A_4 order 12, O_5 un-halved degree 13, and
+  [[72, 72, 72], [46, 49, 49]], direct 216 x 216 K_27-coinvariant monomial bundle B_{0, m}^{K_27} from scaled mod-81 coordinates
+  (without hol_72 lookup) confirming tot216 = [0, -531441, 531441], curved [24, 24, 24] sector traces [[0, -839808, 839808],
+  [0, 104976, -104976]], active Q_K, R_{K, 1}, R_{K, 2}, and j-multiplet sums [-531441, -531441, +1062882], 1 skew-Hermitian Cayley +
+  5 fresh Haar U(d_q)^3 scramblings over all distinct singular values, and 90-digit Rayleigh-quotient + Aberth SVD confirming all
+  condition-number brackets with 0 discrepancies and 5/5 RPF gates passed)
 - already on main?: git grep sweep for "531441.*K_skew|-839808|308367|11299499|2423250" on origin/main (5e33d547f): B2004 proved
   W|_0 = 6 Pi_0 P_sigma Pi_0 and W|_q = -3 Pi_q P_sigma Pi_q empirically on orbits run without the group-ring identity W_6 =
   9 Pi_0 sigma Pi_0 - sum C^r sigma C^(-r) or Pi_0 W_+^(C) Pi_0 = Pi_0 W_-^(C) Pi_0; B1953 noted a level-5 3 (+) 2 split without
@@ -81,9 +83,10 @@
   trace anomaly and [-3^12, -3^12, +2 * 3^12] j-multiplet cancellation; and no arc on main proves the Sturm-certified < 12 condition
   ceiling on Y_1, Y_2, and J_Theta(omega) against |q_mod(omega)|^(-n)
 - what would make it fail: W_6 != 9 Pi_0 sigma Pi_0 - sum C^r sigma C^(-r) in Z[<C, sigma>], p=2 orbit sizes != [4, 4, 16, 64],
-  gcd(p_0, p_1) != 1 on O_5, or Weil(5, 1) tensor dims != [[72, 72, 72], [46, 49, 49]]; any sector of H_1 or H_2 on B_{0, 1}^act
-  losing full rank [26, 23, 23], K_skew|_0 != 0, rk(K_skew|_q) != [0, 21, 22], or Newton quotient cubic sum != -531441; any m = 0
-  block having K_skew != 0, any [24, 24, 24] block having non-zero net cubic trace, active tr(K_skew^3) deviating from
-  [0, -839808, 308367] (-3^12), j-multiplet sums != [-3^12, -3^12, +2 * 3^12], or U(d_q)^3 scrambling drift >= 10^(-60); or any
-  kappa(Y_a|_q) >= 12 or kappa(J_Theta(omega)) >= 3; standalone c82_control.py tests flat O_27 (m = 0), obtaining [H_1, H_2] = 0
-  (cubic_trace = 0 != -531441) and exiting 1
+  A_4 orders != [12, 12], gcd(p_0, p_1) != 1 on O_5, or Weil(5, 1) tensor dims != [[72, 72, 72], [46, 49, 49]]; any sector of H_1 or
+  H_2 on B_{0, 1}^act losing full rank [26, 23, 23], K_skew|_0 != 0, rk(K_skew|_q) != [0, 21, 22], Q_K / R_{K, 1} / R_{K, 2} mismatching
+  their serialized integer lists, or Newton quotient cubic sum != -531441; any m = 0 block having K_skew != 0, curved [24, 24, 24]
+  sector traces != [[0, -839808, 839808], [0, 104976, -104976]], active tr(K_skew^3) != [0, -839808, 308367] (-3^12), j-multiplet sums
+  != [-3^12, -3^12, +2 * 3^12], or U(d_q)^3 full-spectrum scrambling drift >= 10^(-60); or any kappa(Y_a|_q) >= 12 or
+  kappa(J_Theta(omega)) >= 3; standalone c83_control.py tests flat O_27 (m = 0), obtaining [H_1, H_2] = 0 (cubic_trace = 0 != -531441)
+  and exiting 1
