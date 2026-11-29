@@ -53,11 +53,13 @@
   30114990 x - 167935356, R_{K, 1}(x) = P_{K, 1}(x) / Q_K(x)^3, R_{K, 2}(x) = P_{K, 2}(x) / Q_K(-x)^3, kappa(M) = sigma_max(M) /
   sigma_min(M), and J_Theta(omega)_{m, r} = sum_{k == m mod 3} k^r exp(pi i omega k^2 / 3) at tau = omega = (-1 + i sqrt(3)) / 2.
   Custody disclosure: unpushed AGY-C82 (e0fe4e6d4..c1a6564fa) remains intact in git history; EXPECTATIONS_C83.md (6d3e1b8a2) stands
-  unedited; pre-output commits 2b/6 (a9d4a84fd) and 2c/6 (d5f6f8f9c, minimal-polynomial Hermitian Lanczos for all distinct singular
-  values) preceded sealing c83_out.json (41223e70b). The 4 decisive lines report E1 (ring_ok, p2_orbits [4, 4, 16, 64], A4_ords
-  [12, 12], O5_unhalved 13, tensor_dims [[72, 72, 72], [46, 49, 49]]), E2 (polys_ok, h_ranks [26, 23, 23], k_ranks [0, 21, 22], r_lin
-  81, newton_tr3 -531441), E3 (m0_zero, tr3_m1 [0, -839808, 308367], j_mult [-531441, -531441, 1062882], tot216 [-531441, 531441],
-  scram_ok), and E4 (ceil_ok, cond_Y1, cond_jet [2423250, 2423251], nome_inv [[230, 231], [53252, 53253], [12288743, 12288744]]).
+  unedited (where line 31 stated the exact factored form x^2 (x - 81)(x^2 + 81 x - 2187) whose expanded x^3 coefficient is
+  -81^2 - 2187 = -8748 rather than the parenthetical -81^2 = -6561); pre-output commits 2b/6 (a9d4a84fd) and 2c/6 (d5f6f8f9c,
+  minimal-polynomial Hermitian Lanczos for all distinct singular values) preceded sealing c83_out.json (41223e70b). The 4 decisive
+  lines report E1 (ring_ok, p2_orbits [4, 4, 16, 64], A4_ords [12, 12], O5_unhalved 13, tensor_dims [[72, 72, 72], [46, 49, 49]]), E2
+  (polys_ok, h_ranks [26, 23, 23], k_ranks [0, 21, 22], r_lin 81, newton_tr3 -531441), E3 (m0_zero, tr3_m1 [0, -839808, 308367],
+  j_mult [-531441, -531441, 1062882], tot216 [-531441, 531441], scram_ok), and E4 (ceil_ok, cond_Y1, cond_jet [2423250, 2423251],
+  nome_inv [[230, 231], [53252, 53253], [12288743, 12288744]]).
 - imports: none
 - premises on main: B1607, B1953, B1992, B2001, B2004, B2006, B2007, B2008, B2010, B2011, B2014, P-630, P-882
 - decisive script: relays/agy_2026-11-29_c83/c83_adelic_synthesis_skew_commutator_and_ceiling_producer.py,
@@ -73,8 +75,8 @@
   [[72, 72, 72], [46, 49, 49]], direct 216 x 216 K_27-coinvariant monomial bundle B_{0, m}^{K_27} from scaled mod-81 coordinates
   (without hol_72 lookup) confirming tot216 = [0, -531441, 531441], curved [24, 24, 24] sector traces [[0, -839808, 839808],
   [0, 104976, -104976]], active Q_K, R_{K, 1}, R_{K, 2}, and j-multiplet sums [-531441, -531441, +1062882], 1 skew-Hermitian Cayley +
-  5 fresh Haar U(d_q)^3 scramblings over all distinct singular values, and 90-digit Rayleigh-quotient + Aberth SVD confirming all
-  condition-number brackets with 0 discrepancies and 5/5 RPF gates passed)
+  3 fresh Haar U(d_q)^3 scramblings over all distinct singular values, and 90-digit minimal-polynomial Krylov tridiagonalization +
+  Aberth SVD confirming all condition-number brackets with 0 discrepancies and 5/5 RPF gates passed)
 - already on main?: git grep sweep for "531441.*K_skew|-839808|308367|11299499|2423250" on origin/main (5e33d547f): B2004 proved
   W|_0 = 6 Pi_0 P_sigma Pi_0 and W|_q = -3 Pi_q P_sigma Pi_q empirically on orbits run without the group-ring identity W_6 =
   9 Pi_0 sigma Pi_0 - sum C^r sigma C^(-r) or Pi_0 W_+^(C) Pi_0 = Pi_0 W_-^(C) Pi_0; B1953 noted a level-5 3 (+) 2 split without
