@@ -1,0 +1,21 @@
+{
+  "card": "Q0089",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions, at 50 digits. In Riley's holonomy (a = [[1,1],[0,1]], b = [[1,0],[-w,1]]) the relation a b^-1 a^-1 b a = b a b^-1 a^-1 b holds, the longitude b a^-1 b^-1 a^2 b^-1 a^-1 b equals [[-1, -2 - 4w], [0, -1]] and commutes with a, and tau_c = 2 + 4w = 2 i sqrt 3 with tau_c^2 = -12. With the theta basis psi_j and the Szego kernel at tau_c as defined (its overall constant depends on the theta_1' convention, and every quantity below is invariant under it), the imaginary-axis pair gives det(-i [H_u, H_d]) = 0 to working precision. For the Galois-signed readout at s = +1, Y_u, Y_d and Y_e have rank 3 and smallest-to-largest singular ratios 0.0002680, 0.0004929, 0.0005132 (the same at s = -1), all below 10^-3, with lepton-down split 0.0412 > 0.04; the Jarlskog invariant in the ascending eigenbases is J(+1) = 0.01145556 and J(-1) = -0.01145556, their sum 7e-50; and averaging each H_f over {I, F_3, F_3^2} raises the ratios to 0.2013, 0.1102, 0.1102, as stated. Not rechecked: the 72 pre-assembly Haar trials, since the card does not say where its five unitaries act. The control, the Jacobi-Heisenberg phases dropped from J_H, keeps J(+1) + J(-1) = 0 but moves |J| to 0.0113023 and the averaged ratios off the stated values, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0089_cusp.py",
+    "sha256": "c6e1e333477ea31f",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0089_cusp.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0089_cusp.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "344d4c89929b0d48"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

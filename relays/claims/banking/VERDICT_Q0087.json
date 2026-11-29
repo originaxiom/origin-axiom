@@ -1,0 +1,21 @@
+{
+  "card": "Q0087",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed in full with my own code from the card's definitions; it extends my Q0052, Q0055 and Q0075. G_N = <L, R, C> on (3,3,3)'s orbit has order 216, 1944, 52488 at N = 27, 81, 243 and the stabiliser of (3,3,3) has order 3, 3, 9. chi_1 with L -> w^2, R -> w, C -> w is consistent on every edge of the Cayley graph of G_27 (216 elements), so it is a homomorphism there, and it gives chi_1(X) = w^2; since G_N maps onto G_27, it is a homomorphism on every G_N. On l^2(O_N) with the Mackey-twisted generators C_j = w^j P_C and s_j = w^-j (P_L + P_X + P_R^-1) + w^j (P_R + P_L^-1 + P_X^-1), for all nine pairs N in {27, 81, 243}, j in {0, 1, 2}, with q = 0 halved, the only exceptional modes are exactly -3, 0, 3, in sector q = j alone (sector dimensions 1946 and 1943 at mod 243). At N = 81 and 243 each of the six values +-2 cos(2 pi m/9), m = 1, 2, 4, appears 4 times in q = 1 and 4 times in q = 2 on every bundle. On Weil_3(+1) built as defined, u_+ = (0, 1, -1)/sqrt 2 has neg_i = +1 and carries (L, R, C) -> (w^2, w, w) = chi_1, the block u_- has neg_i = -1, and the tensor walk on O_N (x) u_- (N = 27 and 81) gives spec(q=1) minus spec(q=2) = [-3 sqrt 2, -3, 3, 3 sqrt 2] minus [0]. On m004, g = [[-1,-1],[2,1]] conjugates LR to (LR)^-1, tau_amph has Jacobian determinant -1, tr rho_1([a,b]) = 1 - w while its conjugate gives 1 - w^2, and the Pin(3) lift u_Pin reverses Gamma_chir. The control, chi_1(R) = w^2, is inconsistent on G_27 and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0087_mackey.py",
+    "sha256": "a78c6d3a82adfaf2",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0087_mackey.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0087_mackey.py --control"
+  },
+  "decisive": {
+    "lines": 14,
+    "sha256": "f64dc8a985ee417c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
