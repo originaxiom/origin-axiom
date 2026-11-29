@@ -1,5 +1,24 @@
 # Changelog
 
+## S306p A REVIEW OPENED IN TIME, BY THE GATE (`review-opened`; P-885; main's M93; R90-5)
+
+- **The gate:** from the 34th merge since the last anchor, a push to main is refused unless `docs/progress/REVIEWS.md`
+  holds the next review's block after that anchor, opened, with its held head and the SHA-256 of its plant list:
+  - `## Review <n> (opened YYYY-MM-DD)`, `<n>` one more than the last review entered;
+  - a **held head** line naming a commit the pushed one descends from;
+  - a **plants, SHA-256** line naming the 64 hex digits of the sealed plant list.
+- **What passes:** the opening commit, since the block is in its own tree; the review's own commits until its entry
+  writes the anchor. A block followed by its anchor is a review entered, not one open.
+- **The 40 stays:** `review-fires` is unchanged.
+- **Registered** in `GATES`, among the gates that read history, and in `tests/GATE_CONTROLS.json`, with its section in
+  `docs/PRACTICES.md`.
+- **The tests** are in `tests/test_review_opened.py`, six of them, each failing when its rule is taken out:
+  - a push at 34 with no opened block is refused, and at 33 passes;
+  - one with the block passes, at 34 and through the review's own commits;
+  - the opening commit passes, its held head an ancestor;
+  - a block with an anchor does not count as open;
+  - a block without its held head or its SHA-256, or for the wrong review, is refused.
+
 ## S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)
 
 - **The looser patterns,** each planted first as a failing case in `tests/test_queue_review90_words.py`:

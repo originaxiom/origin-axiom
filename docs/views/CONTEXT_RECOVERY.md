@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p A REVIEW OPENED IN TIME, BY THE GATE (`review-opened`; P-885; main's M93; R90-5)”
 - “S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)”
 - “S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
 - “S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)”
@@ -60,7 +61,6 @@
 - “S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)”
 - “S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)”
 - “S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)”
-- “S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)”
 
 ## The latest campaign line
 

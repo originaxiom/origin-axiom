@@ -1046,6 +1046,27 @@ counter stays as the due notice.
 printed "DUE" through every push in between. A report nobody must act on is not a gate (the owner, 2026-09-18;
 R58-1, approved 2026-10-02).
 
+## A review is opened by the 34th merge — GATED (`review-opened`)
+
+**The rule.** From the 34th merge on main's first-parent line since the last review's anchor, a push to main is refused
+unless `docs/progress/REVIEWS.md`, after that anchor, holds the next review's block, opened:
+
+```
+## Review <n> (opened YYYY-MM-DD)
+
+- **held head:** `<the commit the readers' copy is cut at>`
+- **plants, SHA-256:** `<the SHA-256 of the sealed plant list>`
+```
+
+`<n>` is one more than the last review entered. The held head is a commit the pushed one descends from. A block followed
+by its anchor-commit is a review entered, not one open. The commit that writes the block passes, since the block is in
+its own tree, and so do the review's own commits until its entry writes the anchor. The 40 of `review-fires` stands as
+it is.
+
+**Why it exists.** Reviews 81, 84, 85, 87 and 90 were opened late, each at `review-fires`' refusal at the 40th or 41st
+landing since the anchor, though a review is to open by the 34th. The count was printed at each push, and no push had to
+read it (R90-5, main's M93, 2026-11-29).
+
 ## Carried action items age — GATED (`carry-age`)
 
 **The rule.** At its third carry an action item is resolved (`[x]`), declined with its reason on its line, or waived

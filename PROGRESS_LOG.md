@@ -21072,3 +21072,12 @@ test held. Each pattern was shown failing and mended, each description made true
 when the rule is taken out.
 
 0 of 19.
+
+## 2026-11-29 — A review is opened in time, or main cannot push (S306p)
+
+**What happened.** The last five reviews were opened late, each only when the push at the fortieth landing was refused,
+though a review is to be opened by the thirty-fourth. The count was printed at every push, and nothing made anyone read
+it. From the thirty-fourth landing on, a push to main is now refused until the next review is written down as opened,
+with the commit its readers start from and the fingerprint of its planted faults. The refusal at forty stays as it was.
+
+0 of 19.
