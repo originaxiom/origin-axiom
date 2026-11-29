@@ -1,0 +1,21 @@
+{
+  "card": "Q0073",
+  "card_commit": "733046983d4206c8e3ef533f97fe59d31f2b5f96",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card might hold, but not as filed: its own definitions of X and K_p do not reproduce its numbers, while the corrected moves reproduce all of them. With the card's generators C(x,y,z) = (y,z,x), sigma(x,y,z) = (y,x,xy - z), L = C sigma, R = sigma C, X = L^-1 R and K_p = L R^-1 L^-1 R L^-1 R, read either right to left or left to right: K_p does not fix (3,3,3) mod 243, so it is not in H_5, and on B_1 at mod 27 the tower Delta_r = Tr_{q=1}(W_6^r) - Tr_{q=2}(W_6^r) is [3, 3, 17, 63, 257, 1023, 4097], not [3, 0, 18, 0, 162, 0, 1458]. With the moves of B2004 (L(x,y,z) = (x, z, xz - y), R = (z, y, yz - x), X = C L C^-1 = (y, yz - x, z)) and K_p a generator of ker(G_5 -> G_4) in H_5, I recomputed with my own code: |G_k| = 216, 1944, 52488 and |H_k| = 3, 3, 9; sigma^2 = I and C^3 = I on every bundle; Delta_r is 0 on B_0 and +-[3, 0, 18, 0, 162, 0, 1458] on B_1, B_2 at mod 27 and 81 and on B_{1,0}, B_{2,0} at mod 243; +-[0, 0, 0, 0, 36, 0, 324] on B_{0,1}, B_{0,2}; [3, 0, 18, 0, 90, 0, 486] and [3, 0, 18, 0, 126, 0, 810] on B_{1,1}, B_{1,2}; and Delta(B_{-j,-m}) = -Delta(B_{j,m}) on all nine, so kappa_ch = 36/108 = 1/3. Both Z/3 Weil factors satisfy S^2 = (ST)^3 = -P_flip; D_ch = F_3^H diag(0,1,-1) F_3 equals (i/sqrt 3)(T_3 - T_3^-1) for T_3 the inverse cyclic shift and anticommutes with P_flip. Under S -> sigma, T -> sigma C (a map the card does not state), dim Hom(H_3^-(L_15), B_j) = [0, 0, 1] and dim Hom(H_3^-(L'_15), B_j) = [0, 1, 0]; H_3^+ has S^2 = -I and so maps to no B_j. From the theta-series Gram matrices at tau = 1/5 + 3i/2, J = 6e-51 with no bridge; with H_u = B H(L_15) B^dag and H_d = H(L'_15) (the card does not say which matrix the bridge acts on), J = 0.007462751934 for K_spin and 0.002567502350 for U_spin at kappa = 1/3, as stated. Not rechecked: the three locks at Re(tau) = 0, the Haar invariance, the parities of J, the finite-field ranks. The control, kappa = 0 with K_p's character conjugated, makes J vanish and exits 1. To hold as filed the card should correct X and K_p, and state the SL(2, Z) map and where the bridge acts.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0073_markers.py",
+    "sha256": "4dd16b80595905f0",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0073_markers.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0073_markers.py --control"
+  },
+  "decisive": {
+    "lines": 13,
+    "sha256": "ec660a03f2186bb0"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

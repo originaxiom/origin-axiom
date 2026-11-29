@@ -170,3 +170,4 @@ Q0069: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict 
 Q0074: EXPECT 98ef484e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0057, Q0059, Q0061, Q0063, Q0065, Q0067, Q0069, Q0075: both seals sighted in round f22098f8; verdicts opened.
 Q0073: EXPECT 3e164fca; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0073: both seals sighted in round e475effd; verdict opened.
