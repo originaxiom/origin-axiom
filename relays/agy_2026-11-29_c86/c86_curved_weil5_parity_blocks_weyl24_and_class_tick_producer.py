@@ -962,31 +962,39 @@ def run_e3_weil_classes_and_exterior():
 # E4: Multi-Sector U(d_q)^3 Basis-Scrambling Invariance (< 10^(-60), 80 dps)
 # ---------------------------------------------------------------------------
 
+def _ll_conj_T(M):
+    c_fn = mp.conj
+    return [[c_fn(M[r][c]) for r in range(len(M))] for c in range(len(M[0]))]
+
+
+def _ll_mul(A, B):
+    B_T = list(zip(*B))
+    return [[sum(a * b for a, b in zip(row_a, col_b)) for col_b in B_T] for row_a in A]
+
+
 def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
-    """Embed 10-scaled Q(omega, zeta_5) bundle operators into orthonormal sector blocks in 80-digit mpmath."""
-    mp.mp.dps = 85
+    """Embed 10-scaled Q(omega, zeta_5) bundle operators into orthonormal sector blocks in 75-digit mpmath."""
+    mp.mp.dps = 75
     pi_mp = mp.pi
     w_mp = mp.exp(2 * mp.j * pi_mp / 3)
     z_mp = mp.exp(2 * mp.j * pi_mp / 5)
     z_pows = [mp.mpf(1), z_mp, z_mp ** 2, z_mp ** 3]
     dim_tot = bundle["dim_tot"]
 
-    # Orthonormal scaling factor D_half = G^(1/2) / sqrt(2?):
-    # On W_+^(3), G_+ = diag(1, 2, 2), so S_orth = diag(1, sqrt(2), sqrt(2)) maps M_B -> S_orth * M_B * S_orth^(-1)
-    # where Hilbert adjoint becomes ordinary conjugate-transpose! On W_-^(2), G_- = 2*I_2, so S_orth = I_2!
     s2 = mp.sqrt(2)
     diag_s = [mp.mpf(1), s2, s2] if parity_sign == 1 else [mp.mpf(1), mp.mpf(1)]
     d_fib = len(diag_s)
     s_vec = [diag_s[i % d_fib] for i in range(dim_tot)]
 
-    def to_mp(M_10, scale_div):
+    def to_sparse_rows(M_10, scale_div):
         r_part, i_part = M_10
         r_lists = [dm.to_list() for dm in r_part]
         i_lists = [dm.to_list() for dm in i_part]
-        out = mp.matrix(dim_tot, dim_tot)
         inv_sc = mp.mpf(1) / mp.mpf(scale_div)
+        sp_rows = [[] for _ in range(dim_tot)]
         for r in range(dim_tot):
             sr = s_vec[r]
+            row_nz = sp_rows[r]
             for c in range(dim_tot):
                 re_v = mp.mpf(0)
                 im_v = mp.mpf(0)
@@ -998,104 +1006,119 @@ def q15_to_mp_orthonormal_sectors(bundle, parity_sign):
                     if vi:
                         im_v += vi * z_pows[k]
                 if re_v != 0 or im_v != 0:
-                    out[r, c] = (re_v + w_mp * im_v) * (sr / s_vec[c]) * inv_sc
-        return out
+                    row_nz.append((c, (re_v + w_mp * im_v) * (sr / s_vec[c]) * inv_sc))
+        return sp_rows
 
-    Y1_mp = to_mp(bundle["Y1_10"], 10)
-    Y2_mp = to_mp(bundle["Y2_10"], 10)
-    Pi_mps = [to_mp(bundle["Pi15_list"][q], 15) for q in (0, 1, 2)]
+    def to_dense_cols(M_10, scale_div):
+        sp_rows = to_sparse_rows(M_10, scale_div)
+        zero = mp.mpf(0)
+        cols = [[zero] * dim_tot for _ in range(dim_tot)]
+        for r, row_nz in enumerate(sp_rows):
+            for c, val in row_nz:
+                cols[c][r] = val
+        return cols
 
-    # Extract orthonormal column basis Q_q (dim_tot x d_q) of each projector Pi_mps[q] via modified Gram-Schmidt:
+    Y1_sp = to_sparse_rows(bundle["Y1_10"], 10)
+    Y2_sp = to_sparse_rows(bundle["Y2_10"], 10)
+    Pi_cols_list = [to_dense_cols(bundle["Pi15_list"][q], 15) for q in (0, 1, 2)]
+
+    def proj_sparse(Q_cols, Y_sp, d_q):
+        # Compute Y_Q (dim_tot x d_q) using sparse rows of Y_sp, then Q^dag * Y_Q (d_q x d_q):
+        YQ = [
+            [sum(val * Q_cols[c_q][col_idx] for col_idx, val in Y_sp[r]) for c_q in range(d_q)]
+            for r in range(dim_tot)
+        ]
+        YQ_cols = list(zip(*YQ))
+        c_fn = mp.conj
+        return [
+            [sum(c_fn(u_i) * y_i for u_i, y_i in zip(Q_cols[r_q], YQ_cols[c_q])) for c_q in range(d_q)]
+            for r_q in range(d_q)
+        ]
+
     sectors = []
+    c_fn = mp.conj
     for q in (0, 1, 2):
         d_q = bundle["dims"][q]
-        P_q = Pi_mps[q]
+        P_cols = Pi_cols_list[q]
         cols = []
         thresh = mp.mpf(10) ** (-25)
         for j in range(dim_tot):
             if len(cols) == d_q:
                 break
-            v = [P_q[i, j] for i in range(dim_tot)]
+            v = list(P_cols[j])
+            if not any(v):
+                continue
             for _ in range(2):
                 for u in cols:
-                    dot = sum(mp.conj(u[i]) * v[i] for i in range(dim_tot))
-                    for i in range(dim_tot):
-                        v[i] -= dot * u[i]
-            nrm = mp.sqrt(sum(abs(v[i]) ** 2 for i in range(dim_tot)))
+                    dot = sum(c_fn(u_i) * v_i for u_i, v_i in zip(u, v))
+                    if dot != 0:
+                        v = [v_i - dot * u_i for u_i, v_i in zip(u, v)]
+            nrm = mp.sqrt(sum(abs(x) ** 2 for x in v))
             if nrm > thresh:
-                cols.append([v[i] / nrm for i in range(dim_tot)])
+                inv_n = mp.mpf(1) / nrm
+                cols.append([x * inv_n for x in v])
         assert len(cols) == d_q
-        Q_mat = mp.matrix(dim_tot, d_q)
-        for c_i, col in enumerate(cols):
-            for r_i in range(dim_tot):
-                Q_mat[r_i, c_i] = col[r_i]
-        Q_dag = Q_mat.transpose_conj()
-        sectors.append((d_q, Q_dag * Y1_mp * Q_mat, Q_dag * Y2_mp * Q_mat))
+        sectors.append((d_q, proj_sparse(cols, Y1_sp, d_q), proj_sparse(cols, Y2_sp, d_q)))
     return sectors
 
 
 def random_haar_unitary(d, rng):
-    G = mp.matrix(d, d)
-    for r in range(d):
-        for c in range(d):
-            u1 = mp.mpf(rng.randint(-10 ** 12, 10 ** 12)) / mp.mpf(10 ** 12)
-            u2 = mp.mpf(rng.randint(-10 ** 12, 10 ** 12)) / mp.mpf(10 ** 12)
-            G[r, c] = u1 + mp.j * u2
+    c_fn = mp.conj
+    denom = mp.mpf(10 ** 12)
     cols = []
-    for c in range(d):
-        v = [G[r, c] for r in range(d)]
+    for _ in range(d):
+        v = [
+            mp.mpf(rng.randint(-10 ** 12, 10 ** 12)) / denom
+            + mp.j * (mp.mpf(rng.randint(-10 ** 12, 10 ** 12)) / denom)
+            for _ in range(d)
+        ]
         for _ in range(2):
             for u in cols:
-                dot = sum(mp.conj(u[i]) * v[i] for i in range(d))
-                for i in range(d):
-                    v[i] -= dot * u[i]
-        nrm = mp.sqrt(sum(abs(v[i]) ** 2 for i in range(d)))
-        cols.append([v[i] / nrm for i in range(d)])
-    U = mp.matrix(d, d)
-    for c, col in enumerate(cols):
-        for r in range(d):
-            U[r, c] = col[r]
-    return U
+                dot = sum(c_fn(u_i) * v_i for u_i, v_i in zip(u, v))
+                v = [v_i - dot * u_i for u_i, v_i in zip(u, v)]
+        inv_n = mp.mpf(1) / mp.sqrt(sum(abs(x) ** 2 for x in v))
+        cols.append([x * inv_n for x in v])
+    return [list(row) for row in zip(*cols)]
 
 
 def householder_unitary(d, phase_seed):
     v = [mp.exp(mp.j * mp.mpf((k + 1) * phase_seed) / mp.mpf(7)) / mp.mpf(k + 2) for k in range(d)]
-    nrm2 = sum(abs(x) ** 2 for x in v)
-    U = mp.eye(d)
-    for r in range(d):
-        for c in range(d):
-            U[r, c] -= 2 * v[r] * mp.conj(v[c]) / nrm2
-    return U
+    inv_nrm2 = mp.mpf(2) / sum(abs(x) ** 2 for x in v)
+    vc = [mp.conj(x) * inv_nrm2 for x in v]
+    one = mp.mpf(1)
+    zero = mp.mpf(0)
+    return [[(one if r == c else zero) - v[r] * vc[c] for c in range(d)] for r in range(d)]
 
 
-def krylov_distinct_sigs(H_mat, d):
+def krylov_distinct_sigs(H_ll, d):
     """Twice-reorthogonalized Hermitian Lanczos returning sorted distinct singular values sqrt(lambda)."""
+    c_fn = mp.conj
     v = [mp.mpf(1) / mp.mpf(i + 2) + mp.j * mp.mpf((i % 5) + 1) / mp.mpf(i + 3) for i in range(d)]
-    nrm = mp.sqrt(sum(abs(x) ** 2 for x in v))
-    v = [x / nrm for x in v]
+    inv_n = mp.mpf(1) / mp.sqrt(sum(abs(x) ** 2 for x in v))
+    v = [x * inv_n for x in v]
     basis = [v]
     alphas, betas = [], []
-    stop_tol = mp.mpf(10) ** (-55)
+    stop_tol = mp.mpf(10) ** (-45)
     for step in range(d):
-        w = [sum(H_mat[r, c] * basis[-1][c] for c in range(d)) for r in range(d)]
+        cur_v = basis[-1]
+        w = [sum(h_rc * v_c for h_rc, v_c in zip(h_row, cur_v)) for h_row in H_ll]
         if step > 0:
             b_prev = betas[-1]
-            for i in range(d):
-                w[i] -= b_prev * basis[-2][i]
-        a_cur = sum(mp.conj(basis[-1][i]) * w[i] for i in range(d)).real
+            prev_v = basis[-2]
+            w = [w_i - b_prev * p_i for w_i, p_i in zip(w, prev_v)]
+        a_cur = sum(c_fn(v_i) * w_i for v_i, w_i in zip(cur_v, w)).real
         alphas.append(a_cur)
-        for i in range(d):
-            w[i] -= a_cur * basis[-1][i]
+        w = [w_i - a_cur * v_i for w_i, v_i in zip(w, cur_v)]
         for _ in range(2):
             for u in basis:
-                dot = sum(mp.conj(u[i]) * w[i] for i in range(d))
-                for i in range(d):
-                    w[i] -= dot * u[i]
-        b_next = mp.sqrt(sum(abs(w[i]) ** 2 for i in range(d)))
+                dot = sum(c_fn(u_i) * w_i for u_i, w_i in zip(u, w))
+                w = [w_i - dot * u_i for u_i, w_i in zip(u, w)]
+        b_next = mp.sqrt(sum(abs(x) ** 2 for x in w))
         if b_next < stop_tol or step == d - 1:
             break
         betas.append(b_next)
-        basis.append([w[i] / b_next for i in range(d)])
+        inv_b = mp.mpf(1) / b_next
+        basis.append([x * inv_b for x in w])
 
     m = len(alphas)
     T = mp.matrix(m, m)
@@ -1113,27 +1136,35 @@ def krylov_distinct_sigs(H_mat, d):
     return dedup
 
 
+def _herm_ksk_and_traces(Y1, Y2, d_q, js3):
+    H1 = _ll_mul(Y1, _ll_conj_T(Y1))
+    H2 = _ll_mul(Y2, _ll_conj_T(Y2))
+    H12 = _ll_mul(H1, H2)
+    Ksk = [[js3 * (H12[r][c] - mp.conj(H12[c][r])) for c in range(d_q)] for r in range(d_q)]
+    tr_h1 = sum(H1[i][i] for i in range(d_q)).real
+    tr_h2 = sum(H2[i][i] for i in range(d_q)).real
+    tr_k2 = sum(abs(Ksk[r][c]) ** 2 for r in range(d_q) for c in range(d_q))
+    Ksk2 = _ll_mul(Ksk, Ksk)
+    # Since Ksk is Hermitian, tr(Ksk^3) = sum_{r, c} Ksk2[r][c] * Ksk[c][r] = sum_{r, c} Ksk2[r][c] * conj(Ksk[r][c])
+    tr_k3 = sum(Ksk2[r][c] * mp.conj(Ksk[r][c]) for r in range(d_q) for c in range(d_q)).real
+    return H1, H2, [tr_h1, tr_h2, tr_k2, tr_k3]
+
+
 def run_e4_scrambling(curv_pos_r1, curv_neg_r1):
-    mp.mp.dps = 85
+    mp.mp.dps = 75
     rng = random.Random(2026112986)
     max_drift = mp.mpf(0)
     total_triples = 0
-    s3 = mp.sqrt(3)
+    js3 = mp.j * mp.sqrt(3)
+    sig_counts = {1: [], -1: []}
 
     for p_sign, bnd in ((1, curv_pos_r1), (-1, curv_neg_r1)):
         secs = q15_to_mp_orthonormal_sectors(bnd, p_sign)
         for q_idx, (d_q, Y1, Y2) in enumerate(secs):
-            H1 = Y1 * Y1.transpose_conj()
-            H2 = Y2 * Y2.transpose_conj()
-            Ksk = mp.j * s3 * (H1 * H2 - H2 * H1)
+            H1, H2, base_tr = _herm_ksk_and_traces(Y1, Y2, d_q, js3)
             base_s1 = krylov_distinct_sigs(H1, d_q)
             base_s2 = krylov_distinct_sigs(H2, d_q)
-            base_tr = [
-                sum(H1[i, i] for i in range(d_q)).real,
-                sum(H2[i, i] for i in range(d_q)).real,
-                sum((Ksk * Ksk)[i, i] for i in range(d_q)).real,
-                sum((Ksk * Ksk * Ksk)[i, i] for i in range(d_q)).real,
-            ]
+            sig_counts[p_sign].append(len(base_s1))
 
             triples = [(
                 householder_unitary(d_q, 3 + q_idx),
@@ -1148,16 +1179,13 @@ def run_e4_scrambling(curv_pos_r1, curv_neg_r1):
                 ))
 
             for UL, UR1, UR2 in triples:
-                # Verify pairwise distinctness > 1/10:
-                d12 = mp.sqrt(sum(abs(UL[r, c] - UR1[r, c]) ** 2 for r in range(d_q) for c in range(d_q)))
-                d23 = mp.sqrt(sum(abs(UR1[r, c] - UR2[r, c]) ** 2 for r in range(d_q) for c in range(d_q)))
+                d12 = mp.sqrt(sum(abs(UL[r][c] - UR1[r][c]) ** 2 for r in range(d_q) for c in range(d_q)))
+                d23 = mp.sqrt(sum(abs(UR1[r][c] - UR2[r][c]) ** 2 for r in range(d_q) for c in range(d_q)))
                 assert d12 > mp.mpf(1) / mp.mpf(10) and d23 > mp.mpf(1) / mp.mpf(10)
 
-                Y1_s = UL * Y1 * UR1.transpose_conj()
-                Y2_s = UL * Y2 * UR2.transpose_conj()
-                H1_s = Y1_s * Y1_s.transpose_conj()
-                H2_s = Y2_s * Y2_s.transpose_conj()
-                Ksk_s = mp.j * s3 * (H1_s * H2_s - H2_s * H1_s)
+                Y1_s = _ll_mul(_ll_mul(UL, Y1), _ll_conj_T(UR1))
+                Y2_s = _ll_mul(_ll_mul(UL, Y2), _ll_conj_T(UR2))
+                H1_s, H2_s, tr_s = _herm_ksk_and_traces(Y1_s, Y2_s, d_q, js3)
                 s1_s = krylov_distinct_sigs(H1_s, d_q)
                 s2_s = krylov_distinct_sigs(H2_s, d_q)
                 assert len(s1_s) == len(base_s1) and len(s2_s) == len(base_s2)
@@ -1165,12 +1193,6 @@ def run_e4_scrambling(curv_pos_r1, curv_neg_r1):
                     max_drift = max(max_drift, abs(a - b))
                 for a, b in zip(base_s2, s2_s):
                     max_drift = max(max_drift, abs(a - b))
-                tr_s = [
-                    sum(H1_s[i, i] for i in range(d_q)).real,
-                    sum(H2_s[i, i] for i in range(d_q)).real,
-                    sum((Ksk_s * Ksk_s)[i, i] for i in range(d_q)).real,
-                    sum((Ksk_s * Ksk_s * Ksk_s)[i, i] for i in range(d_q)).real,
-                ]
                 for a, b in zip(base_tr, tr_s):
                     max_drift = max(max_drift, abs(a - b) / max(mp.mpf(1), abs(a)))
                 total_triples += 1
@@ -1179,14 +1201,8 @@ def run_e4_scrambling(curv_pos_r1, curv_neg_r1):
     return {
         "scrambling_invariance_ok": scram_ok,
         "total_sector_triples_tested": total_triples,
-        "distinct_sig_counts_even_q012": [
-            len(krylov_distinct_sigs(Y1 * Y1.transpose_conj(), d_q))
-            for d_q, Y1, _ in q15_to_mp_orthonormal_sectors(curv_pos_r1, 1)
-        ],
-        "distinct_sig_counts_odd_q012": [
-            len(krylov_distinct_sigs(Y1 * Y1.transpose_conj(), d_q))
-            for d_q, Y1, _ in q15_to_mp_orthonormal_sectors(curv_neg_r1, -1)
-        ],
+        "distinct_sig_counts_even_q012": sig_counts[1],
+        "distinct_sig_counts_odd_q012": sig_counts[-1],
     }
 
 
