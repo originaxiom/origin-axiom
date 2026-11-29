@@ -322,3 +322,5 @@
 {"at": "2026-11-29T00:42:14Z", "blob": "cda2234eab9e86971d7a24b19a1ed55e4ce8d665", "branch": "audit/physical-bridge-2026-09-05", "commit": "a7c3d184a33120c3bf61efa81501b7ddeb0a4eec", "path": "relays/claims/peer/work_q0032/rate.py", "what": "script"}
 {"at": "2026-11-29T00:46:12Z", "blob": "a6567d0f98e9b2534f38b2f13f0fd7f846dda4a3", "branch": "chat1/web-seat", "commit": "070daf2e8e10c4857fd22843ac8589fca234e947", "path": "relays/claims/peer/PEER_Q0010.json", "what": "peer"}
 {"at": "2026-11-29T00:46:12Z", "blob": "70cdc1a8440f0f79ae9a9c8b458acebd44282f9a", "branch": "chat1/web-seat", "commit": "070daf2e8e10c4857fd22843ac8589fca234e947", "path": "relays/chat1_2026-11-28_peer/slow_rate.py", "what": "script"}
+{"at": "2026-11-29T00:49:42Z", "blob": "d1a903090f22cf69d1875e4eb164f963620c1353", "branch": "sm2/banking", "commit": "c7191325b6eadc5ac7ab7a637c573c4ea5b09e39", "path": "relays/claims/banking/EXPECT_Q0032.md", "what": "expect"}
+{"at": "2026-11-29T00:49:42Z", "blob": "336072f447e3fc9ab79c0de3428eb7842538340a", "branch": "sm2/banking", "commit": "5b8b9bd197a453fe4c24a73227cd4fdb79a1817c", "path": "relays/claims/banking/SEAL_Q0032.txt", "what": "seal"}
