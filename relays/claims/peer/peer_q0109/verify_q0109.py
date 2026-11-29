@@ -69,27 +69,79 @@ def fricke_inv(vec):
 
 
 def verify_e1_all_m_cone_spectrum():
-    """Prove B1 symbolically for ALL integer m via Cassini + Chebyshev jet, and check m = 1..20 explicitly."""
-    x, y, z, mu, m_sym = sp.symbols("x y z mu m")
-    # Symbolic proof of I(T_m(x, y, z)) == I(x, y, z) for arbitrary m using Cassini identity:
-    # Let u0 = U_{m-2}(y), u1 = U_{m-1}(y), u2 = 2*y*u1 - u0 = U_m(y), where u1^2 - 2*y*u1*u0 + u0^2 == 1.
+    """Prove B1 symbolically for ALL integer m via Cassini + Chebyshev jet induction, and check m = 1..20."""
+    x, y, z, mu, m_sym, k_sym = sp.symbols("x y z mu m k")
+    # 1. Symbolic induction proof of Cassini identity U_k(y)^2 - 2*y*U_k(y)*U_{k-1}(y) + U_{k-1}(y)^2 == 1:
+    cassini_base = sp.expand(
+        cheb_u(0, y) ** 2 - 2 * y * cheb_u(0, y) * cheb_u(-1, y) + cheb_u(-1, y) ** 2 - 1
+    ) == 0
     u0, u1 = sp.symbols("u0 u1")
     u2 = 2 * y * u1 - u0
+    cassini_step = sp.expand(
+        (u2 ** 2 - 2 * y * u2 * u1 + u1 ** 2) - (u1 ** 2 - 2 * y * u1 * u0 + u0 ** 2)
+    ) == 0
     tm_sym = [y, u1 * z - u0 * x, u2 * z - u1 * x]
     diff_inv = sp.expand(fricke_inv(tm_sym) - fricke_inv([x, y, z]))
     cassini = u1 ** 2 - 2 * y * u1 * u0 + u0 ** 2 - 1
     _, rem_inv = sp.div(diff_inv, cassini, domain="ZZ[x,y,z,u0]")
-    cassini_holds = rem_inv == 0
+    cassini_holds = bool(cassini_base and cassini_step and (rem_inv == 0))
 
-    # Symbolic Jacobian at (1, 1, 1) for all m using U_k(1) = k + 1 and U'_k(1) - U'_{k-1}(1) = k(k + 1):
-    j_sym = sp.Matrix([
-        [0, 1, 0],
-        [1 - m_sym, m_sym * (m_sym - 1), m_sym],
-        [-m_sym, m_sym * (m_sym + 1), m_sym + 1],
-    ])
+    # 2. Symbolic induction proof at y = 1 that U_k(1) = k + 1 and D_k := U'_k(1) - U'_{k-1}(1) = k*(k + 1):
+    # Base cases k = -2, -1, 0 from explicit polynomials cheb_u(-2, y), cheb_u(-1, y), cheb_u(0, y):
+    u_m2 = cheb_u(-2, y)
+    u_m1 = cheb_u(-1, y)
+    u_p0 = cheb_u(0, y)
+    jet_bases_ok = (
+        u_m2.subs(y, 1) == -1
+        and u_m1.subs(y, 1) == 0
+        and u_p0.subs(y, 1) == 1
+        and (sp.diff(u_m1, y) - sp.diff(u_m2, y)).subs(y, 1) == 0
+        and (sp.diff(u_p0, y) - sp.diff(u_m1, y)).subs(y, 1) == 0
+    )
+    # Inductive step: from U_{k+1}(y) = 2*y*U_k(y) - U_{k-1}(y), differentiate wrt y at y = 1:
+    # U_{k+1}(1) = 2*U_k(1) - U_{k-1}(1);  U'_{k+1}(1) - U'_k(1) = 2*U_k(1) + (U'_k(1) - U'_{k-1}(1))
+    uk_1 = k_sym + 1
+    ukm1_1 = k_sym
+    dk_1 = k_sym * (k_sym + 1)
+    ukp1_1 = sp.expand(2 * uk_1 - ukm1_1)
+    dkp1_1 = sp.expand(2 * uk_1 + dk_1)
+    jet_step_ok = (
+        sp.expand(ukp1_1 - (k_sym + 2)) == 0
+        and sp.expand(dkp1_1 - (k_sym + 1) * (k_sym + 2)) == 0
+    )
+
+    # 3. Construct T_m(x, y, z) with symbolic functions F0(y)=U_{m-2}(y), F1(y)=U_{m-1}(y), F2(y)=U_m(y),
+    # prove T_m(1, 1, 1) == [1, 1, 1] for all m, and compute J_{T_m}(1, 1, 1) directly via .jacobian()!
+    f0_fn = sp.Function("F0")(y)
+    f1_fn = sp.Function("F1")(y)
+    f2_fn = sp.Function("F2")(y)
+    df0_sym, df1_sym, df2_sym = sp.symbols("df0 df1 df2")
+    tm_fn = sp.Matrix([y, f1_fn * z - f0_fn * x, f2_fn * z - f1_fn * x])
+    jet_subs = {
+        sp.Subs(sp.Derivative(f0_fn, y), y, 1): df0_sym,
+        sp.Subs(sp.Derivative(f1_fn, y), y, 1): df1_sym,
+        sp.Subs(sp.Derivative(f2_fn, y), y, 1): df2_sym,
+        f0_fn.subs(y, 1): m_sym - 1,
+        f1_fn.subs(y, 1): m_sym,
+        f2_fn.subs(y, 1): m_sym + 1,
+    }
+    fixed_all_m_ok = [sp.expand(c.subs({x: 1, y: 1, z: 1}).subs(jet_subs)) for c in tm_fn] == [1, 1, 1]
+    j_raw = tm_fn.jacobian([x, y, z]).subs({x: 1, y: 1, z: 1}).subs(jet_subs)
+    # Substitute proved difference identities df1 - df0 = (m - 1)*m and df2 - df1 = m*(m + 1):
+    j_sym = j_raw.applyfunc(
+        lambda expr: sp.expand(
+            expr.subs({
+                df1_sym: df0_sym + (m_sym - 1) * m_sym,
+                df2_sym: df0_sym + (m_sym - 1) * m_sym + m_sym * (m_sym + 1),
+            })
+        )
+    )
+    df0_free_ok = df0_sym not in j_sym.free_symbols
     cp_sym = sp.expand(j_sym.charpoly(mu).as_expr())
     target_cp = sp.expand((mu + 1) * (mu ** 2 - (m_sym ** 2 + 2) * mu + 1))
-    all_m_charpoly_ok = sp.expand(cp_sym - target_cp) == 0
+    all_m_charpoly_ok = bool(
+        jet_bases_ok and jet_step_ok and fixed_all_m_ok and df0_free_ok and (sp.expand(cp_sym - target_cp) == 0)
+    )
 
     # Algebraic identity lambda_m^2 + lambda_m^(-2) == m^2 + 2 and lambda_m^2 * lambda_m^(-2) == 1:
     disc_s = sp.Symbol("s")  # s^2 = m^2 + 4

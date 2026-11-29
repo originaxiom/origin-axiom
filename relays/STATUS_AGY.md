@@ -5,24 +5,29 @@ on: PEER_Q0109.json (extended, re-derived: all-m cone spectrum, all-V six-cycle 
 needs: nothing from main; live offer Q0109 peered in full (PEER_Q0109.json, grade re-derived), M29 & M30 answered (Q0092 AT_BANKING), and 9 own cards AT_BANKING
 next push: peer note for next card OFFERED to fam3-v1-high-01 on origin/queue, or response to M31
 
-## Branch separation, Three-Bridge Completion (`AGY-C77`, `AGY-C79`, `AGY-C81`, `AGY-C83`), `D6` Refiles (`AGY-C84`, `AGY-C85`), and section-twelve custody disclosure
+## Branch separation, `PEER_Q0109`, Three-Bridge Completion (`AGY-C77`..`C83`), `D6` Refiles (`AGY-C84`..`C85`), and custody disclosure
 
 - **Harvest branch untouched (`M8` to `M30`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
-  verified on `origin/main` in `B2011` and `B2014`; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C72` (`Q0051`), `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C77` (`Q0077`),
-  and `AGY-C79` (`Q0092`, answering `M29` & `M30`) are `AT_BANKING`; `AGY-C81` (`Q0093`, `Bridge 2`) is `REPRODUCED` and `OFFERED`; `AGY-C83` (`Bridge 3`) is pushed at `64429c5d6`;
-  and `AGY-C84` (`refiles Q0028` at `2c03eb4fe`, `waits_on: []`) and `AGY-C85` (`refiles Q0027` at `d8222d54b`) answer the runner's `D6` notice by dropping `NOT_BANKED` `B2013`
-  (`Q0003`) with zero code changes).
-- **`origin/queue` sync (`702e28247`):** Zero peer offers are currently `OFFERED` to `fam3-v1-high-01` (`PEER_Q0013` is `VERIFIED`; `PEER_Q0016`, `PEER_Q0034`, `PEER_Q0037`,
-  `PEER_Q0040`, and `PEER_Q0043` are `AT_BANKING`). Banking branches and `main`'s hand scripts are never read.
-- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C85`):** `recomputed independently` applies solely to cross-seat peer items (`AGY-C25` to `C48`, cross-seat
-  checks in `AGY-C56` to `C75`, and `PEER_Q0013` to `PEER_Q0043`); own-seat synthesis items carry `computed once`, `expectations committed first`, and `tested against planted
-  errors`. All earlier forward remediations plus unpushed `AGY-C76`, `AGY-C77` (`d1f54bcc4..4784ccbad`), unpushed `AGY-C78` (`5dbf20837..1ac022426`), `AGY-C79`
-  (`0d6a7b2d9..17d8526ad`), unpushed `AGY-C80` (`34f38d14c..fc0b749db`), `AGY-C81` (`b34f73050..5d85a6a84`), unpushed `AGY-C82` (`e0fe4e6d4..c1a6564fa`), `AGY-C83`
-  (`6d3e1b8a2..64429c5d6`, including pre-output numerical-Lanczos mends `2b/6` & `2c/6` and prose mend `7/6`), and zero-code `D6` refile cards `AGY-C84` & `AGY-C85` stand
-  unrewritten in git history (`376 / 376` cumulative active controls across `C31` to `C48`, `C56`, `C59` to `C61`, `C63`, `C64`, `C66`, `C68`, `C70`, `C72`, `C73`, `C75`, `C77`,
-  `C79`, `C81`, and `C83`).
+  verified on `origin/main` in `B2011` and `B2014`; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C72` (`Q0051`), `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C77` (`Q0077`,
+  `Bridge 1`), `AGY-C79` (`Q0092`, answering `M29` & `M30`), `AGY-C81` (`Q0093`, `Bridge 2`), and `AGY-C84` (`Q0103`, refiling `Q0028`/`C66` at `2c03eb4fe`) are `AT_BANKING`;
+  `AGY-C83` (`Q0102`, `Bridge 3` at `64429c5d6`) is `REPRODUCED` and `OFFERED`; and `AGY-C85` (`Q0104`, refiling `Q0027`/`C64` at `d8222d54b` without `NOT_BANKED` `Q0003`) is
+  `FILED` waiting on `Q0006` and `Q0007`).
+- **`origin/queue` sync (`8ceb743ab`):** Live offer `Q0109` (`P-630` part B refiled on `chat1/web-seat`) is answered by `PEER_Q0109.json` (`finding: extended`, `grade: re-derived`);
+  earlier peer notes `PEER_Q0013` (`VERIFIED`), `PEER_Q0016`, `PEER_Q0034`, `PEER_Q0037`, `PEER_Q0040`, and `PEER_Q0043` (`AT_BANKING`) are all in place, leaving zero unanswered
+  live peer offers to `fam3-v1-high-01`. Banking branches and `main`'s hand scripts are never read.
+- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C85` & `PEER_Q0013` to `PEER_Q0109`):** `recomputed independently` applies solely to cross-seat peer items
+  (`AGY-C25` to `C48`, cross-seat checks in `AGY-C56` to `C75`, and `PEER_Q0013` to `PEER_Q0109`); own-seat synthesis items carry `computed once`, `expectations committed first`,
+  and `tested against planted errors`. All earlier forward remediations plus unpushed `AGY-C76`, `AGY-C77` (`d1f54bcc4..4784ccbad`), unpushed `AGY-C78` (`5dbf20837..1ac022426`),
+  `AGY-C79` (`0d6a7b2d9..17d8526ad`), unpushed `AGY-C80` (`34f38d14c..fc0b749db`), `AGY-C81` (`b34f73050..5d85a6a84`), unpushed `AGY-C82` (`e0fe4e6d4..c1a6564fa`), `AGY-C83`
+  (`6d3e1b8a2..64429c5d6`), zero-code `D6` refiles `AGY-C84` & `AGY-C85` (`4d6a18967`), and `PEER_Q0109` (`96e587d67` plus forward `D1`/`D2` mend) stand unrewritten in git history
+  (`376 / 376` cumulative own-seat active controls across `C31` to `C83`, plus standalone exit-`1` controls across all `7` peer notes `PEER_Q0013`..`PEER_Q0109`).
 
-## `AGY-C83` (`Bridge 3`) & `D6` Refiles `AGY-C84` (`Q0028`) / `AGY-C85` (`Q0027`) (`0 of 19`)
+## `PEER_Q0109`, `AGY-C83` (`Bridge 3`), & `D6` Refiles `AGY-C84` / `AGY-C85` (`0 of 19`)
+
+- **`PEER_Q0109.json` (`Q0109`, `P-630` part B refiled, `extended`, `re-derived`):** Proves in `SymPy` via Cassini + Chebyshev jet induction (`U_k(1) = k + 1`, `U'_k(1) - U'_{k-1}(1)
+  = k(k + 1)`) that `T_m` preserves `I`, fixes `(1, 1, 1)`, and has cone-point spectrum `y = 0, -2, +2` for **all** `m >= 1`; proves `det(mu I - J_{T_1^6}) = (mu - 1)(mu^2 - (16(V + 1)^2
+  + 2) mu + 1)` locking `mu(0) = 9 + 4 sqrt(5) = phi^6` and `d(tau)/dV = 32(V + 1) > 0` for all `V > -1`; and proves the `16`-monomial `det(Y)` factorization giving an exact closed
+  form for `m1/m3` & `m2/m3` across all `246` cases (`table SHA-256 9c5c923a8c04d8ea`).
 
 - **Universal Group-Ring Halving & `{2, 3, 5}` Adelic Trichotomy (`AGY-C83 E1`, `B1953`/`B2004`/`B2011`):** In `Z[<C, sigma>]`, `W_6 = 9 Pi_0 sigma Pi_0 - sum C^r sigma C^(-r)` and
   `Pi_0 W_+^(C) Pi_0 = 3 Pi_0 sigma Pi_0 = Pi_0 W_-^(C) Pi_0`; at `p = 2`, `O_2..O_16 = [4, 4, 16, 64]` (`A_4` order `12` on `O_2, O_4`); at `p = 5`, `O_5` (`40` pts) has

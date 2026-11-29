@@ -5,7 +5,7 @@
   "finding": "extended",
   "script": {
     "path": "relays/claims/peer/peer_q0109/verify_q0109.py",
-    "sha256": "c0b34b5b36a60f6d",
+    "sha256": "e4ea5a3bee0d7795",
     "run_as": "python3 relays/claims/peer/peer_q0109/verify_q0109.py",
     "control": "python3 relays/claims/peer/peer_q0109/control_q0109.py"
   },
