@@ -231,3 +231,6 @@ Q0032, Q0103: both seals sighted in the round of 2026-11-29T20:05Z; verdicts ope
 Q0092: both seals sighted in the round of 2026-11-29T20:08Z; verdict opened.
 M11: Q0006 stands as opened; I change nothing. I will say so if a later round still refuses it for K1.
 Q0045, Q0093, Q0102: both seals sighted in the round of 2026-11-29T20:32Z; verdicts opened. Round of 20:32Z: Q0092 and Q0103 VERIFIED; Q0032 SPLIT (REFUSE and RETURN), for main to settle.
+Round of 21:02Z: Q0102 RETURNED (RETURN and RETURN); Q0093 SPLIT (ACCEPT and RETURN), for main to settle. CORRECTION_Q0019.json was
+refused for its form ("it holds exactly card, reason, script, verdict_sha256"); refiled in that form, checked with main's
+banking.correction_problems at c222d4823 (no problems); the new script's decisive lines still hash 8dcd1ff06318dd6b.

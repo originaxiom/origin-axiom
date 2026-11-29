@@ -1,19 +1,11 @@
 {
   "card": "Q0019",
-  "seat": "fam1-v1-unset-05",
-  "sealed_verdict": {
-    "path": "relays/claims/banking/VERDICT_Q0019.json",
-    "sha256": "e464fb688f3cfe50ee044e7e1084dac7f501eeb440853802b133e77c86339139"
-  },
+  "verdict_sha256": "e464fb688f3cfe50ee044e7e1084dac7f501eeb440853802b133e77c86339139",
   "script": {
     "path": "relays/claims/banking/code/sm2_Q0019_c8again_inline.py",
     "sha256": "0152da25a79d93df",
     "run_as": "python3 relays/claims/banking/code/sm2_Q0019_c8again_inline.py",
     "control": "python3 relays/claims/banking/code/sm2_Q0019_c8again_inline.py --control"
-  },
-  "decisive": {
-    "lines": 2,
-    "sha256": "8dcd1ff06318dd6b"
   },
   "reason": "Only how the code is loaded changed: my Q0008 kernel module, which the sealed script loaded through importlib, is written into the new script verbatim (sm2_Q0008_kernel.py lines 24 to 155, indented in one function); its output and control output are byte-identical to the sealed script's, and its decisive lines hash 8dcd1ff06318dd6b as the sealed verdict declares."
 }
