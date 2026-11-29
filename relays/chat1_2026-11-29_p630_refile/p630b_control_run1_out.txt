@@ -56,4 +56,3 @@ DECISIVE: B4 with one unit for every line, all 41 lines odd multiples of one div
 DECISIVE: B5 lines whose m2/m3 and m1/m3 sets together lie in one direction's spectrum: 41 of 41; none: False
   (information) one line at a time: all equal m2/m3 41, both 41; odd multiples m2/m3 41, both 41 (of 41)
 CONTROL: the checks MISSED the errors made on purpose (B1-B5 each fail: False)
-exit 0
