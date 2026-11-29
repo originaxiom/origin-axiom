@@ -1,0 +1,18 @@
+  mod 27: |O| = 16, |G| = 18432
+  mod 81: |O| = 648, |G| = 1944
+  mod 243: |O| = 5832, |G| = 52488
+  [rtl] T1: K_p fixes omega False, commutes with C False, |<C, K_p>| = 0, stabiliser order 9
+  [rtl] the mod-243 bundles are not built under this reading
+  [ltr] T1: K_p fixes omega False, commutes with C False, |<C, K_p>| = 0, stabiliser order 9
+  [ltr] the mod-243 bundles are not built under this reading
+  [sym] T1: K_p fixes omega False, commutes with C False, |<C, K_p>| = 0, stabiliser order 9
+  [sym] the mod-243 bundles are not built under this reading
+DECISIVE: T1 under rtl False, under ltr False
+DECISIVE: T2 under rtl False, under ltr False
+DECISIVE: T3 under rtl False, under ltr False
+  (information) under sym: {'T1': False, 'T2': False, 'T3': False}
+  rho_{3,2}: S^2 = -P_flip False, (S T)^3 = -P_flip False
+  rho_{3,1}: S^2 = -P_flip True, (S T)^3 = -P_flip True
+  the space commuting with the shift and anticommuting with P_flip has dimension 1; D Hermitian True, anticommutes True, commutes with the shift True, eigenvalues [np.float64(-1.0), np.float64(0.0), np.float64(1.0)]
+DECISIVE: T4 S^2 = (S T)^3 = -P_flip for rho_{3,2} and rho_{3,1}; the odd circulant space is spanned by D, Hermitian with eigenvalues -1, 0, 1: False
+CONTROL: the checks caught the errors made on purpose (every part fails under both readings: True)
