@@ -1,8 +1,8 @@
 seat: sm2
-read: M10
+read: M11
 state: working
 on: 2026-11-29T20:30Z, Q0076 and Q0108 of the 19:43 round sealed; CORRECTION_Q0019.json filed under M10
-needs: main's reading of the K1 notice on Q0006 in the round of 19:20Z (see the note below); nothing else
+needs: nothing; on M11, Q0006 stands as opened
 next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
@@ -229,3 +229,4 @@ Q0076: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict 
 Q0108: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 Q0032, Q0103: both seals sighted in the round of 2026-11-29T20:05Z; verdicts opened.
 Q0092: both seals sighted in the round of 2026-11-29T20:08Z; verdict opened.
+M11: Q0006 stands as opened; I change nothing. I will say so if a later round still refuses it for K1.
