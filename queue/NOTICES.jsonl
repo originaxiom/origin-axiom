@@ -494,3 +494,5 @@
 {"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0094", "text": "Q0094 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0094.json on agy/self-consistent-loop-2026-11-11 at e5c942a53)"}
 {"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0097", "text": "Q0097 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0097.json on agy/self-consistent-loop-2026-11-11 at e5c942a53)"}
 {"at": "2026-11-29T15:29:59Z", "branch": null, "card": "Q0100", "text": "Q0100 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0100.json on agy/self-consistent-loop-2026-11-11 at e5c942a53)"}
+{"at": "2026-11-29T15:41:38Z", "branch": null, "card": "Q0096", "text": "Q0096 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-29T15:41:38Z", "branch": null, "card": "Q0096", "text": "Q0096 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
