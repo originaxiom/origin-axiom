@@ -1,0 +1,13 @@
+   N = 27: orbit 72, |G| = 216, stabiliser of (3,3,3) of order 3
+DECISIVE: N = 27, B_0: sector dims [26, 23, 23], doubled sector q = 0, core 23, the two other sectors differ in 0 modes, exceptional modes by sector {0: [-3.0, 0.0, 3.0]}
+DECISIVE: N = 27, B_1: sector dims [23, 26, 23], doubled sector q = 0, core 23, the two other sectors differ in 3 modes, exceptional modes by sector {1: [-3.0, 0.0, 3.0]}
+DECISIVE: N = 27, B_2: sector dims [23, 23, 26], doubled sector q = 0, core 23, the two other sectors differ in 3 modes, exceptional modes by sector {2: [-3.0, 0.0, 3.0]}
+DECISIVE: N = 81, B_0: multiplicities of 2 cos(2 pi k/9), k = 1, 2, 4 ([1.5321, 0.3473, -1.8794]) in sectors q = 1, 2: [[4, 4, 4], [4, 4, 4]]
+DECISIVE: N = 81, B_1: multiplicities of 2 cos(2 pi k/9), k = 1, 2, 4 ([1.5321, 0.3473, -1.8794]) in sectors q = 1, 2: [[4, 4, 4], [4, 4, 4]]
+DECISIVE: N = 81, B_2: multiplicities of 2 cos(2 pi k/9), k = 1, 2, 4 ([1.5321, 0.3473, -1.8794]) in sectors q = 1, 2: [[4, 4, 4], [4, 4, 4]]
+   N = 81: orbit 648, |G| = 1944, stabiliser of (3,3,3) of order 3
+DECISIVE: N = 81, B_0: sector dims [218, 215, 215], doubled sector q = 0, core 215, the two other sectors differ in 0 modes, exceptional modes by sector {0: [-3.0, 0.0, 3.0]}
+DECISIVE: N = 81, B_1: sector dims [215, 218, 215], doubled sector q = 0, core 215, the two other sectors differ in 3 modes, exceptional modes by sector {1: [-3.0, 0.0, 3.0]}
+DECISIVE: N = 81, B_2: sector dims [215, 215, 218], doubled sector q = 0, core 215, the two other sectors differ in 3 modes, exceptional modes by sector {2: [-3.0, 0.0, 3.0]}
+DECISIVE: the doubled sector and the exceptional modes the same at mod 27 and mod 81 on every bundle: True
+RESULT: each bundle's charged sectors alike but for one triple {0, 3, -3} in the sector of the bundle's charge
