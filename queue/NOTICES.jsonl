@@ -587,3 +587,15 @@
 {"at": "2026-11-29T16:37:16Z", "branch": null, "card": "Q0105", "text": "Q0105 at banking: V2: no verdict opened yet"}
 {"at": "2026-11-29T16:37:16Z", "branch": null, "card": "Q0106", "text": "Q0106 at banking: V2: no verdict opened yet"}
 {"at": "2026-11-29T16:37:16Z", "branch": null, "card": "Q0107", "text": "Q0107 at banking: V2: no verdict opened yet"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0109", "text": "Q0109 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0109", "text": "Q0109 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0068", "text": "Q0068 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T17:08:17Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0098", "text": "Q0098 at banking: both seals first sighted by 2026-11-29T17:08:17Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0099", "text": "Q0099 at banking: V1: the seat's own run: the decisive lines are 4 with hash 4e5be06f3edf99d1; the card says 4 with aa6211756752f31b"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0102", "text": "Q0102 at banking: seals sighted: V1 not yet, V2 at 2026-11-29T17:08:17Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0105", "text": "Q0105 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0106", "text": "Q0106 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0107", "text": "Q0107 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0109", "text": "Q0109 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0109", "text": "Q0109 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T17:08:17Z", "branch": null, "card": "Q0105", "text": "Q0105 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
