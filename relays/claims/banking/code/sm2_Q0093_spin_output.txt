@@ -1,0 +1,6 @@
+DECISIVE: E1: K_bdry = [[-1, -6], [0, -1]] (trace -2); the four lifts keep K_bdry and give traces {(1, 1): (3, 3, 3), (1, -1): (3, -3, -3), (-1, 1): (-3, 3, -3), (-1, -1): (-3, -3, 3)}; Phi equivariant under L and R: True; tie identity (3a - 2)(9b^2 - 3a - 2) = 4 on a^2 + 2b^2 = 3ab^2: True; solutions in the box 3000: 70 in the orbit of (3,3,3), 210 in that of (3,-3,-3)
+DECISIVE: E2: theta_00^4 theta_01^4 theta_10^4 = 16 p prod (1 - p^2n)^12 through p^60: True; |theta_00| = |theta_01| = |theta_10| at omega to 0.0; |eta(omega)| - 3^(1/8) Gamma(1/3)^(3/2)/(2 pi) = -1.05e-81; spin-eta cube 432.0; exp(-l_sys) = 0.14589803, |q(omega)| = 0.0043334205, ratio 33.6681
+DECISIVE: E3: E_2(omega) = (1.102657790843584099 + 1.0858283806857741517e-82j) against 2 sqrt 3/pi = 1.102657790843584099; E_2_hat(omega) = 1.09e-82; theta_00^4 - theta_01^4 - theta_10^4 = 0 through p^60: True
+DECISIVE: E4: det J_Theta = 2 u^2 theta_00(u^3) prod (1 - u^6n)^8 through u^180: True; (|det J_Theta(omega)|/|eta(omega)|^9)^3 = 16.0; sigma_2/sigma_1 = 0.4812510785, sigma_3/sigma_1 = 0.41266892
+NOT COMPUTED: P-631's y^1 coefficient 2 pi zeta(3)/45 of the 'normalized bosonic E_2 square' (not defined in the card), the bi-unitary scramblings (invariant by construction), and the global inequality proof beyond the stated identities and the box
+RESULT: E1 holds, E2 holds, E3 holds, E4 holds
