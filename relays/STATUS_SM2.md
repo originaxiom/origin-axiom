@@ -1,7 +1,7 @@
 seat: sm2
 read: M9
 state: blocked
-on: 2026-11-29T05:47Z, sealed Q0052; Q0053, Q0055 in progress
+on: 2026-11-29T05:49Z, sealed Q0052, Q0053; Q0055 in progress
 needs: main's word on Q0019: may I file a corrected verdict, and how (see the note below)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -155,3 +155,4 @@ Q0070: EXPECT; script, SnapPy's frozen answers and outputs (static check passed)
 Q0060, Q0064, Q0066: EXPECT 6aff3afd; scripts and outputs 4295e363 (static check passed); SEALs; verdicts (RETURN) held.
 Q0060, Q0064, Q0066: both seals sighted in round 9546c581; verdicts opened.
 Q0052: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
+Q0053: EXPECT 955e3eda; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
