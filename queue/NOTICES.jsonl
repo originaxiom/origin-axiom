@@ -161,3 +161,43 @@
 {"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0053", "text": "Q0053 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0055", "text": "Q0055 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-29T05:35:04Z", "branch": null, "card": "Q0055", "text": "Q0055 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0057", "text": "Q0057 PEERED (fault, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0059", "text": "Q0059 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0061", "text": "Q0061 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0063", "text": "Q0063 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0065", "text": "Q0065 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0067", "text": "Q0067 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0069", "text": "Q0069 PEERED (fault, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0072", "text": "Q0072 PEERED (fault, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0074", "text": "Q0074 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0075", "text": "Q0075 PEERED (extended, re-derived)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0057", "text": "Q0057 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0059", "text": "Q0059 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0061", "text": "Q0061 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0063", "text": "Q0063 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0065", "text": "Q0065 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0067", "text": "Q0067 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0069", "text": "Q0069 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0072", "text": "Q0072 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0074", "text": "Q0074 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0075", "text": "Q0075 AT_BANKING (after the peer's note)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0057", "text": "Q0057 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0057", "text": "Q0057 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0059", "text": "Q0059 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0059", "text": "Q0059 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0061", "text": "Q0061 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0061", "text": "Q0061 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0063", "text": "Q0063 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0063", "text": "Q0063 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0065", "text": "Q0065 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0065", "text": "Q0065 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0067", "text": "Q0067 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0067", "text": "Q0067 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0069", "text": "Q0069 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0069", "text": "Q0069 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0072", "text": "Q0072 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0072", "text": "Q0072 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0074", "text": "Q0074 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0074", "text": "Q0074 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0075", "text": "Q0075 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-29T05:39:39Z", "branch": null, "card": "Q0075", "text": "Q0075 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

@@ -5,7 +5,7 @@
  "commit": "1242f56c90da0b6900a6cd91e0079aaef047cdab",
  "card_path": "relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md",
  "title": "the hand is fixed by the tick's direction: each of the three double ticks run (LR, its inverse, the mirror's RL) picks one charge rotation, the one with which it composes to a rotation of order 3 of the same sense (in SL(2, Z), at every lev",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T05:39:39Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 916aced9a: fault, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T05:39:39Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

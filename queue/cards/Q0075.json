@@ -5,7 +5,7 @@
  "commit": "3bf54db561a59328fd74cd8d8084626a25a0fd77",
  "card_path": "relays/claims/CLAIM_2026-11-29_main_chiral_blindness_asserted.md",
  "title": "the whole is chirally blind outside one marker, asserted: on each native bundle B_j over omega's orbit mod 27 and 81, the six-move sum's doubled sector is q = 0, the only exceptional modes are the triple -3, 0, 3, in the sector q = j of the",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T05:39:39Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 916aced9a: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T05:39:39Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

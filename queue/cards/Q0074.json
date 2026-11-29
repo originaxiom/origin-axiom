@@ -5,7 +5,7 @@
  "commit": "dc1585177a972e97863bb0fcfa2d8b53791ee4e8",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_native_spectral_chord_action.md",
  "title": "Zero-parameter native Kronecker-limit Ray-Singer analytic torsion on all 12 order-30 chords (composite-level vanishing, Bernoulli cusp slopes breaking SM-R384's u=3 twin, universal Z_3 omega_+ locking with bosonic winner j=8 = 4/15) and exa",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T05:39:39Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 916aced9a: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T05:39:39Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
