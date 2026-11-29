@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p SIXTEEN OF AGY-EXP'S CARDS OFFERED (P-885; the author's order that no seat waits for main) (2026-11-29)
+
+- **`queue/OFFERS.json`:** sixteen offers added by `scripts/queue/offers.py --all`'s own rule, unedited: agy-exp's cards
+  Q0056 to Q0071 (its claim cards of 2026-11-24 onward, found when its branch moved), alternating between the two live
+  peers of another family, `chat1/web-seat` (eight) and `audit/physical-bridge-2026-09-05` (eight). Twelve had reached
+  REPRODUCED; four are offered ahead of their rerun. Sent within the round that found them, until the builder's M87 A
+  moves offers into the rounds.
+
 ## S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)
 
 - **`queue/OFFERS.json`:** six offers added by `scripts/queue/offers.py --all`'s own rule, unedited: Q0049 and Q0054 to

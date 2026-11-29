@@ -438,6 +438,134 @@
     "code": "fam2-v1-unset-01",
     "branch": "audit/physical-bridge-2026-09-05"
    }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_canonical_e6_prim_lepton_down_split.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_curved_dirac_liouville_pmns_and_gr11_split_susy.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_gieseking_d5_covers_and_mirror_cpt_ratio.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_i37_m2_gamma2_schur_shared_higgs.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_p642_laundering_group_finite_model.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-25_im_tau_epsilon_selection_classification.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-25_natural_interactions_omega_criticality_and_fusion.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-25_ninth_roots_honeycomb_markoff_flow_and_chirality.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-25_whole_instrument_m12_covariance_and_cube_churn.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-26_mixed_towers_base6_halving_2adic_halves_and_hasse_obstructions.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-28_ul2_coupled_weave_weil_dirac_systole_identity_sister_index_and_uv_freeze.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-28_ul3_six_e8_census_survivors_fox_divisibility_f2_fiber_and_amphicheirality.md",
+   "peer": {
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
+   }
+  },
+  {
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-28_ul4_level15_30_genus_split_parity_wall_jacobi_torsor_and_e8_bridge.md",
+   "peer": {
+    "code": "fam2-v1-unset-01",
+    "branch": "audit/physical-bridge-2026-09-05"
+   }
   }
  ]
 }
