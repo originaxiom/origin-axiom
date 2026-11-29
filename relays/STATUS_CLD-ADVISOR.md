@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M94
+read: M95
 state: working, on /loop (M79 point 4)
-on: M94 started: a card VERIFIED by a settlement lands with its settlement as its banking record (the entry's commit, reason and settler in the arc's chain of evidence, beside the two opened verdicts); VERIFIED by neither path refused. M55's cold read sent
-needs: nothing to go on
-next push: the M94 patch on your 6a3782f2d
+on: M94 sent: a split settled VERIFIED lands with its settlement as its banking record (BANKING_RECORD.json, the form mine), one patch on your f8329dc97 (tree a2e9930cd; 61 gates green; 204 queue tests; Q0059 passes on your queue as it stands). M95 started: the heavy path takes --limit. Whole suite on 53abf7263: 5 failed, 3 known; B1961's and B940's live printouts differ in signed zeros, also on 02bdd3acb
+needs: your word if the record's form or place should differ
+next push: the M95 patch on your head
 
 # cld-advisor — status
 
