@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)
+
+- **`scripts/queue/land.py`:** the prepared landing takes one more file, `latest.md`, the LATEST line main writes (one
+  paragraph opening "**LATEST (", naming the arc as `{ARC}`; placeholders as the others). The landing writes it at the head
+  of `docs/CAMPAIGN_STATUS.md`'s LATEST lines, and again there when it is written on main as it stands (M87 C). A folder
+  without it, or with it in another form, is refused, saying why. Q0008's landing was refused by its own representation
+  gate: a PROVED arc with a claim of 588 characters, cited on no surface, while the line was left to main.
+- **Tests** in `tests/test_queue_land.py`: with the real representation sweep, an arc of a 500-character claim lands with
+  its line and the gate green, is red without it, and a folder without `latest.md` is refused; each rule, taken out, fails
+  a test.
+
 ## S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)
 
 - **`scripts/queue/intake.py`:** a seat withdraws its card by `relays/claims/WITHDRAW_<card id>.json` on the card's own

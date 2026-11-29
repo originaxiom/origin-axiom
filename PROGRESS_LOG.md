@@ -21022,3 +21022,11 @@ writes the intake's record. A seat now writes a short file on its own line namin
 round withdraws it. Main's own card that claimed more than its script shows can be withdrawn this way.
 
 0 of 19.
+
+## 2026-11-29 — Banking a result now writes its line on the status page (S306p)
+
+**What happened.** The first verified card could not be banked: the tool that banks it checks that every substantial
+result is named on one of the summary pages, and the line naming it on the status page was left for main to write after
+the banking. The banking now takes main's line with it and writes it in its place, so the check passes.
+
+0 of 19.

@@ -141,10 +141,15 @@ takes the arc's number and the harvest row's at landing, writes them, commits, r
 and the full suite with `-rfE` against `queue/KNOWN_FAILURES.json`. It never pushes: a landing that holds ends with the
 command that pushes it.
 
-    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md
+    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md,
+                                                       # latest.md
 
-docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces a reader forms a picture from (BANKING_PROTOCOL Part I C) stay
-main's.
+**[CHANGED 2026-11-29 (main's M89):** docs/CAMPAIGN_STATUS.md's LATEST line is main's words, given in the prepared landing
+as `latest.md` (one paragraph opening "**LATEST (", naming the arc as `{ARC}`); the landing writes it at the head of the
+LATEST lines, and again there when it is written on main as it stands. Without it a substantial arc is cited on no
+surface and the landing's own representation gate refuses it, so a folder without it is refused. The text as it stood:
+"docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces ... stay main's."**]** The other surfaces a reader forms a picture
+from (BANKING_PROTOCOL Part I C) stay main's.
 
 ## The plant ledger (the thin path's patch T12)
 

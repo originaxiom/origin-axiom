@@ -28,8 +28,9 @@ that two banking seats and main are not three writers of arc numbers, ledger row
      own files, or its numbers taken, refuses it.
 
 The tool never pushes. A landing that holds ends with the clone's path and the command that pushes it; one that is refused
-leaves its clone to be read, its commit unpushed. docs/CAMPAIGN_STATUS.md's LATEST line (B8) and the surfaces of Part I C
-stay main's: they are judgements, not a writer's.
+leaves its clone to be read, its commit unpushed. docs/CAMPAIGN_STATUS.md's LATEST line (B8) is main's words, given in the
+prepared landing (latest.md) and written by the tool (main's M89); the surfaces of Part I C stay main's: they are
+judgements, not a writer's.
 
 THE PREPARED LANDING (a folder, written by main or a banking seat; placeholders {ARC}, {ROW} and {CARD} are replaced):
     LANDING.json   {"card": "Q0001", "slug": "lower_snake_case", "title": "the CHANGELOG heading",
@@ -38,6 +39,8 @@ THE PREPARED LANDING (a folder, written by main or a banking seat; placeholders 
     lock.py        the arc's lock
     changelog.md   the CHANGELOG entry's body
     progress.md    the PROGRESS_LOG entry's body
+    latest.md      [ADDED 2026-11-29, main's M89] the LATEST line of docs/CAMPAIGN_STATUS.md, main's words, one paragraph
+                   opening "**LATEST (" and naming the arc as {ARC}; the landing writes it at the head of the LATEST lines
 
     python3 scripts/queue/land.py --landing DIR [--queue-dir QDIR] [--source REPO] [--work DIR] [--at DATE]
 Exit 0 when the landing holds and is ready to push; 1 when it is refused; 2 when another landing holds the lock."""
@@ -77,6 +80,7 @@ REGENERATE = (                                           # Part I D16, as main r
     "frontier/B1861_the_closure_programme/verification/build_programme.py --write",
 )
 LANDING_KEYS = ("card", "slug", "title", "progress_title", "message")
+STATUS = "docs/CAMPAIGN_STATUS.md"          # main's M89: the landing writes its LATEST line there
 SLUG = re.compile(r"[a-z0-9]+(_[a-z0-9]+)*")
 CARD = re.compile(r"Q\d{4,}")
 ARC_DIR = re.compile(r"B(\d+)_")
@@ -130,6 +134,15 @@ def read_landing(d):
     for name in ("lock.py", "changelog.md", "progress.md", "arc/FINDINGS.md", "arc/arc_verdict.json"):
         if not (d / name).is_file():
             bad.append("the landing has no %s (BANKING_PROTOCOL Part I A)" % name)
+    # ADDED 2026-11-29 (main's M89): the LATEST line of docs/CAMPAIGN_STATUS.md, main's words, which the landing writes. A
+    # landing without it could not pass its own representation gate: a substantial arc must be cited on a surface
+    if not (d / "latest.md").is_file():
+        bad.append("the landing has no latest.md, the LATEST line main writes for docs/CAMPAIGN_STATUS.md (main's M89: "
+                   "without it a substantial arc is cited on no surface, and the representation gate refuses the landing)")
+    else:
+        text = (d / "latest.md").read_text(encoding="utf-8").strip()
+        if not text.startswith("**LATEST (") or "\n\n" in text or "{ARC}" not in text:
+            bad.append("latest.md is one paragraph opening with \"**LATEST (\" and naming the arc as {ARC}")
     for f in sorted(p for p in d.rglob("*") if p.is_symlink()):
         bad.append("%s is a symbolic link" % f.relative_to(d))
     return meta, bad
@@ -288,7 +301,17 @@ def write_landing(clone, d, meta, rec, arc, row, at):
                                row, seat_name(clone, rec["branch"]), rec["seat_code"], title, quote, rec["card_path"],
                                rec["commit"][:9], meta["card"], tag, at))
     hl.write_text("\n".join(lines), encoding="utf-8")
-    written += ["CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md"]
+    # main's M89: the LATEST line, at the head of docs/CAMPAIGN_STATUS.md's LATEST lines, as the log pair is written
+    cs = clone / STATUS
+    text = cs.read_text(encoding="utf-8") if cs.is_file() else None
+    if text is None:
+        raise Refused("%s is not on the clone" % STATUS)
+    at_line = text.find("\n**LATEST (")
+    if at_line < 0:
+        raise Refused("%s holds no LATEST line to go before" % STATUS)
+    line = _fill((d / "latest.md").read_text(encoding="utf-8"), subs).strip()
+    cs.write_text(text[:at_line + 1] + line + "\n\n" + text[at_line + 1:], encoding="utf-8")
+    written += ["CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md", STATUS]
     return written
 
 
@@ -336,7 +359,7 @@ def suite_failures(clone, suite=SUITE):
 # harvest ledger and the views are written again there, as a landing writes them (entries at their places, the row after
 # the last row, the views regenerated), so main's own edits of them are kept, not merged by hand. A move of the
 # landing's own files, or numbers taken meanwhile, refuses it: land again.
-REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md")
+REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md", "docs/CAMPAIGN_STATUS.md")   # M89: its LATEST line
 REBASES = 3
 
 

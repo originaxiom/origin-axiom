@@ -63,6 +63,8 @@ def _origin(tmp_path, monkeypatch):
                                   "## Pins\n\n| seat | branch | pin | pinned at | by arc |\n|---|---|---|---|---|\n"
                                   "| sa | `origin/seat/a` | `abcdef1` | 2026-11-27 | B3 |\n",
         "docs/POINT_REGISTER.md": "| P-1 | 2026-11-01 | a debt |\n",
+        "docs/CAMPAIGN_STATUS.md": "# CAMPAIGN STATUS\n\n> the currency line\n\n**LATEST (2026-11-01, an old arc).** Old. "
+                                   "0 of 19.\n",
         "queue/KNOWN_FAILURES.json": json.dumps({"note": "n", "gates": [], "tests": [
             {"id": "tests/test_known.py::test_known", "row": "P-1", "why": "a standing debt"}]}),
         "queue/BANKING_SEATS.json": json.dumps(bt.SEATS),
@@ -112,6 +114,7 @@ def _landing(tmp_path, name="landing", card="Q0001", lock="def test_{ARC}_holds(
     (d / "lock.py").write_text(lock)
     (d / "changelog.md").write_text("- the count, banked as {ARC}.\n")
     (d / "progress.md").write_text("**What happened.** The count holds.\n")
+    (d / "latest.md").write_text("**LATEST (2026-11-27, {ARC}: THE COUNT HOLDS ({CARD})).** The count holds. 0 of 19.\n")
     for rel, text in (extra or {}).items():
         (d / rel).write_text(text)
     return d
@@ -244,17 +247,20 @@ def test_a_landing_is_written_again_on_main_as_it_stands_when_main_moved_elsewhe
     suite not, and says so"""
     o = _origin(tmp_path, monkeypatch)
     log = "+\n## 2026-11-28 — main's own work meanwhile\n\nit moved.\n"
-    suite = _suite_that_moves_main(o, {"docs/OTHER.md": "main's own page\n", "PROGRESS_LOG.md": log})
+    suite = _suite_that_moves_main(o, {"docs/OTHER.md": "main's own page\n", "PROGRESS_LOG.md": log,
+                                       "docs/CAMPAIGN_STATUS.md": "+\nmain's own note meanwhile.\n"})
     status, report, clone = _land(tmp_path, o, _landing(tmp_path), suite=suite)
     assert status == 0, report
     now = _g(o, "rev-parse", "main").strip()
     assert _g(clone, "rev-parse", "HEAD~1").strip() == now                     # on main as it stands
     line = [r for r in report if r.startswith("main moved from ")]
-    assert len(line) == 1 and "none of the landing's own: PROGRESS_LOG.md, docs/OTHER.md" in line[0]
+    assert len(line) == 1 and "none of the landing's own: PROGRESS_LOG.md, docs/CAMPAIGN_STATUS.md, docs/OTHER.md" in line[0]
     assert "the gates rerun on it: 0 red" in line[0] and "the suite was not rerun" in line[0]
     assert "the numbers taken at landing: arc B13, harvest row 8" in report
     assert (clone / "docs" / "OTHER.md").read_text() == "main's own page\n"     # main's work kept
     pl = (clone / "PROGRESS_LOG.md").read_text()
+    cs = (clone / "docs" / "CAMPAIGN_STATUS.md").read_text()                   # M89: its LATEST line written again there
+    assert "main's own note meanwhile." in cs and cs.count("**LATEST (2026-11-27, B13: THE COUNT HOLDS (Q0001)).**") == 1
     assert "main's own work meanwhile" in pl and pl.endswith("## 2026-11-27 — the count holds (B13)\n\n"
                                                              "**What happened.** The count holds.\n")
     assert (clone / "frontier" / "B13_the_count" / "FINDINGS.md").read_text().startswith("# B13: the count holds")
@@ -276,3 +282,55 @@ def test_a_landing_says_main_has_not_moved_when_it_has_not_m87(tmp_path, monkeyp
     o = _origin(tmp_path, monkeypatch)
     status, report, clone = _land(tmp_path, o, _landing(tmp_path))
     assert status == 0 and any(r.startswith("main has not moved since the clone was made") for r in report), report
+
+
+REPRESENTATION_GATES = ("import pathlib, sys\nROOT = pathlib.Path(__file__).resolve().parents[2]\n"
+                        "sys.path.insert(0, str(ROOT / 'scripts' / 'checks'))\nimport representation_sweep as rsw\n"
+                        "GATES = {'representation-sweep': lambda: (not rsw.sweep(), 'a substantial arc cited nowhere')}\n")
+
+
+def test_a_landing_writes_its_latest_line_and_passes_its_own_representation_gate_m89(tmp_path, monkeypatch):
+    """main's M89: Q0008's landing was refused by its own representation gate, a PROVED arc with a claim of 588 characters
+    cited on no surface, while the LATEST line was left to main. The prepared landing now carries latest.md, written at
+    the head of docs/CAMPAIGN_STATUS.md's LATEST lines; with it an arc of a 500-character claim passes the real gate,
+    without it the landing is refused, saying why"""
+    o = _origin(tmp_path, monkeypatch)
+    (o / "scripts" / "checks").mkdir(parents=True, exist_ok=True)
+    (o / "scripts" / "checks" / "representation_sweep.py").write_text(
+        (ROOT / "scripts" / "checks" / "representation_sweep.py").read_text(encoding="utf-8"), encoding="utf-8")
+    (o / "scripts" / "gates" / "gates.py").write_text(REPRESENTATION_GATES, encoding="utf-8")
+    _g(o, "add", "-A")
+    _g(o, "commit", "-q", "-m", "the real representation sweep")
+    claim = "THE COUNT HOLDS: " + "a long claim of the arc, " * 20
+    assert len(claim) >= 500
+    d = _landing(tmp_path, verdict_id="{ARC}")
+    (d / "arc" / "arc_verdict.json").write_text(json.dumps({"id": "{ARC}", "verdict": "PROVED", "claim_one_line": claim}))
+    status, report, clone = _land(tmp_path, o, d)
+    assert status == 0, report
+    assert "the gates: 0 red (none)" in " ".join(report)
+    cs = (clone / "docs" / "CAMPAIGN_STATUS.md").read_text()
+    assert cs.startswith("# CAMPAIGN STATUS\n\n> the currency line\n\n**LATEST (2026-11-27, B13: THE COUNT HOLDS (Q0001)).** "
+                         "The count holds. 0 of 19.\n\n**LATEST (2026-11-01, an old arc).**")
+    # without the line, the same arc is cited nowhere and the real gate is red: the cause of Q0008's refusal
+    cs_without = cs.replace("**LATEST (2026-11-27, B13: THE COUNT HOLDS (Q0001)).** The count holds. 0 of 19.\n\n", "")
+    (clone / "docs" / "CAMPAIGN_STATUS.md").write_text(cs_without)
+    rsw = _load_sweep(clone)
+    assert [m[0] for m in rsw.sweep()] == ["B13"]
+    # a landing folder without latest.md is refused, saying why
+    d2 = _landing(tmp_path, "no_latest")
+    (d2 / "latest.md").unlink()
+    status, report, _ = _land(tmp_path, o, d2, "w_no_latest")
+    assert status == 1 and any("the landing has no latest.md" in r for r in report), report
+    for bad in ("no LATEST opening, {ARC}", "**LATEST (x).** names no arc", "**LATEST ({ARC}).** one\n\ntwo"):
+        d3 = _landing(tmp_path, "bad_%d" % abs(hash(bad)))
+        (d3 / "latest.md").write_text(bad)
+        status, report, _ = _land(tmp_path, o, d3, "w_bad_%d" % abs(hash(bad)))
+        assert status == 1 and any("latest.md is one paragraph" in r for r in report), (bad, report)
+
+
+def _load_sweep(clone):
+    s = importlib.util.spec_from_file_location("sweep_on_the_clone", clone / "scripts" / "checks" / "representation_sweep.py")
+    m = importlib.util.module_from_spec(s)
+    s.loader.exec_module(m)
+    return m
+
