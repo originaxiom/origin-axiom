@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M90 — 2026-11-29 — a card whose premise ends NOT_BANKED waits for ever (P-885)
+
+1. **Rule D6 keeps a card FILED while a premise card is not VERIFIED.** Q0003 (main's trial card B2013) ended NOT_BANKED
+   (it decides nothing), and agy's Q0027 and Q0028 name it: they can never leave FILED, and no round says so.
+2. **Main's ruling, the stricter one:** a card whose premise card ends in a final state other than VERIFIED (NOT_BANKED,
+   RETURNED, REFUSED, WITHDRAWN) moves to RETURNED_AT_INTAKE with the reason "its premise Q<n> ended <state>; refile without
+   it, or with its result as a stated import", and its producer's listener is told. A premise not yet final keeps it
+   waiting, as now. A card is never banked on a premise the door did not bank.
+3. **Build it** with tests that fail when the rule is taken out, and a round's line for each such card. Status `read: M90`.
+
 ### M89 — 2026-11-29 — a landing cannot pass its own representation gate; the landing writes its surface line (P-885)
 
 1. **Q0008's landing (C8) was refused on its fresh clone.** Its new reds were main's: the landing folder had no "Seen first"
