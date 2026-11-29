@@ -27,7 +27,12 @@ script. The script exits 0 if and only if every consistency check A94 names hold
       (A94 § 5); a restriction with no match is stated after.
 THE CONTROL plants three inputs: m004's M4 value made worse (4 -> 99), which must change M4's outcome; the first match
 of one restriction moved across the deciding date, which must flip its mark; one torus knot's polynomial changed, which
-must fail K1. It exits 1 if all three are caught.
+must fail K1. It exits 1 if all three are caught. [Revised after run 3, on a referee's read (A94 § 10 asks for one
+plant per check): it also plants one bundle's orientability flag (K2), m004's best D1 value at the bound (K3), a
+description of m004 with determinant 2 (K4) and a missing code proxy (K5); it exits 1 if all seven are caught.
+The same revision prints what A94 asks and run 3 left out (the reading of the rest beside the verdict, values and gaps,
+the first steps' objects, D4 under the cover map, the removed torus knots, the completeness values, the dates' lines
+and their marks), and an information line for D4 with "the sign" as run 2 read it.]
 
 PRIOR (A94 § 7, written before any run): unrescued on D3 and M7, the rest conditional, mostly on "a knot complement
 in S^3".
@@ -99,6 +104,67 @@ def bundle_matrix(name):
     return A
 
 
+def neg(A):
+    return ((-A[0][0], -A[0][1]), (-A[1][0], -A[1][1]))
+
+
+def floor_qi(P, D, Q):
+    """floor((P + sqrt(D)) / Q) exactly (copied from extract.py)"""
+    import math
+    s = math.isqrt(D)
+
+    def le(m):
+        x = m * Q - P
+        if Q > 0:
+            return x <= 0 or x * x <= D
+        return x >= 0 and x * x >= D
+
+    m = (P + s) // Q if Q > 0 else -((P + s) // -Q) - 1
+    while not le(m):
+        m -= 1
+    while le(m + 1):
+        m += 1
+    return m
+
+
+def least_rotation_class(w):
+    sw = w.translate(str.maketrans("RL", "LR"))
+    cands = []
+    for v in (w, sw, w[::-1], sw[::-1]):
+        cands += [v[i:] + v[:i] for i in range(len(v))]
+    return min(cands)
+
+
+def canon(A):
+    """(copied from extract.py) GL(2, Z)-conjugacy up to inverse of a hyperbolic determinant-1 matrix"""
+    t = A[0][0] + A[1][1]
+    if abs(t) <= 2 or A[0][0] * A[1][1] - A[0][1] * A[1][0] != 1:
+        return None
+    sgn = 1 if t > 0 else -1
+    B = A if sgn > 0 else neg(A)
+    a, b, c, d = B[0][0], B[0][1], B[1][0], B[1][1]
+    D = (a + d) ** 2 - 4
+    P, Q = (a - d, 2 * c) if c > 0 else (d - a, -2 * c)
+    seen, terms, k = {}, [], 0
+    while (P, Q) not in seen:
+        seen[(P, Q)] = k
+        q = floor_qi(P, D, Q)
+        terms.append(q)
+        P = q * Q - P
+        Q = (D - P * P) // Q
+        k += 1
+    per = terms[seen[(P, Q)]:]
+    if len(per) % 2:
+        per = per + per
+    w0 = "".join(("R" if i % 2 == 0 else "L") * x for i, x in enumerate(per))
+    w = w0
+    while word_matrix(w)[0][0] + word_matrix(w)[1][1] < a + d:
+        w += w0
+    if word_matrix(w)[0][0] + word_matrix(w)[1][1] != a + d:
+        return None
+    return (sgn, least_rotation_class(w))
+
+
 # ---------------------------------------------------------------- ranking (A94 § 2.4, § 2.5)
 def classes(members, key, equal, rel_tol=None):
     """members sorted by key and grouped: exact by `equal`, or by consecutive relative gaps within rel_tol"""
@@ -131,9 +197,11 @@ def report(members, key, equal, m004_of, rel_tol=None):
     dense = i + 1
     comp = 1 + sum(len(c) for c in cl[:i])
     alone = i == 0 and all(m004_of(m) for m in cl[0])
+    near = [str(key(cl[j][0]))[:16] if 0 <= j < len(cl) else None for j in (i - 1, i, i + 1)]
     return {"present": True, "size": len(members), "dense": dense, "competition": comp, "tie": len(cl[i]),
             "tie_labels": [m["label"] for m in cl[i]][:8], "first": [m["label"] for m in cl[0]][:8],
-            "first_alone": alone}
+            "first_size": len(cl[0]), "first_objects": sorted({NAME(m.get("obj")) for m in cl[0]})[:8],
+            "first_alone": alone, "near": near}
 
 
 # ---------------------------------------------------------------- the data
@@ -148,6 +216,20 @@ closed = [x for i in range(2) for x in load("closed_%d" % i)["closed"]]
 dates = load("dates")
 
 by_name = {m["name"]: m for m in c5["members"]}
+NAMES = {}
+for m in c5["members"]:
+    NAMES.setdefault(m["signature"], m["name"])
+for k in load("knots_0")["knots"] + load("knots_1")["knots"] + load("knots_2")["knots"] + load("knots_3")["knots"]:
+    if k.get("signature"):
+        NAMES.setdefault(k["signature"], k["name"])
+for b in sorted(load("bundles")["bundles"], key=lambda b: (len(b["name"]), b["name"])):
+    NAMES.setdefault(b["signature"], b["name"])
+
+
+def NAME(sig):
+    if sig is None:
+        return "none"
+    return NAMES.get(sig, sig if str(sig).startswith("lit:") else "an object outside the census")
 M004 = by_name["m004"]["signature"]
 KC = {k["signature"] for k in c5["census_knots"] if k["signature"]} | {k["signature"] for k in knots
                                                                          if k.get("signature")}
@@ -252,6 +334,8 @@ ORD["D3"] = (d3, lambda m: m["value"], lambda a, b: a["alex"] == b["alex"] or (a
 # D4: classes by signature, with the literature's surfaces
 cls = {}
 k2 = True
+if CONTROL:
+    bundles[0] = dict(bundles[0], orient_ok=False)                     # planted (K2)
 for b in bundles:
     k2 = k2 and b["orient_ok"] and b["h1_ok"] and (b["canon_ok"] is not False)
     c = cls.setdefault(b["signature"], {"names": [], "td": set(), "orientable": b["orientable"]})
@@ -368,12 +452,18 @@ min8 = min(lam_dec(b["trace"], b["det"]) for b in len8)
 phi2 = lam_dec(3, 1)
 v5 = min([m["value"] for m in d5 if m["obj"] == M004] or [13])
 outside = [(w[0], w[1], w[2]) for w in words if (w[0], w[1]) not in canon_sig]
+if CONTROL:
+    d1_m004 = 6                                                        # planted (K3)
 k3 = d1_m004 < 6 and min8 > phi2 and all(w[2] > v5 for w in outside)
 checks["K3"] = k3
 mine = [(o, m) for o in ORD for m in ORD[o][0] if m.get("obj") == M004]
+if CONTROL:
+    mine.append(("D2", dict(mine[0][1], det=2, letters=2)))             # planted (K4)
 k4 = all(pred(r, m, o) for o, m in mine for r in RESTR)
 checks["K4"] = k4
 k5 = bool(dates.get("arc") and dates.get("code")) and all(r in dates["patterns"] for r in RESTR)
+if CONTROL:
+    k5 = bool(dates.get("arc") and None) and k5                         # planted (K5): the code proxy dropped
 checks["K5"] = k5
 
 # ---------------------------------------------------------------- dates (A94 § 5)
@@ -407,9 +497,14 @@ for o, (mem, key, eq, tol) in ORD.items():
     results[o] = {"applicable": appl, "built": built, "rows": rows, "minimal": minimal, "outcome": outcome}
 
 # ---------------------------------------------------------------- printing
-print("the deciding commit for 'm004 taken in hand': %s (%s), %s; root %s; arcs sharing it %s"
+print("the deciding commit for 'm004 taken in hand': %s (%s), %s; root %s; position by date %s of %s; arcs sharing "
+      "it %s, of which naming m004 %s"
       % (decide["commit"][:12], "arc " + decide.get("arc", "") if "arc" in decide else "code", decide["date"],
-         decide.get("is_root"), decide.get("arcs_sharing_commit")))
+         decide.get("is_root"), decide.get("position_by_date"), dates.get("commits"),
+         decide.get("arcs_sharing_commit"), decide.get("m004_arcs_sharing_commit")))
+print("  the arc proxy: %s at %s; the code proxy: %s at %s; roots %s"
+      % (dates["arc"]["commit"][:12], dates["arc"]["date"], dates["code"]["commit"][:12], dates["code"]["date"],
+         [r[:12] for r in dates["roots"]]))
 for r in RESTR:
     f = first[r]
     print("  %s: %s (first match %s, %s)" % (r, mark[r], f["commit"][:12] if f else "none", f["date"] if f else "-"))
@@ -421,9 +516,13 @@ for o, res in results.items():
         if not r["present"]:
             print("  %-45s m004 absent; size %s" % (lab, r["size"]))
             continue
-        print("  %-45s dense %s, competition %s of %s; tie %s %s; first %s"
-              % (lab, r["dense"], r["competition"], r["size"], r["tie"], r["tie_labels"][:4],
-                 "m004 alone" if r["first_alone"] else r["first"][:4]))
+        lb = " (a lower bound)" if o == "D2" and not S else ""
+        print("  %-45s dense %s, competition %s%s of %s; tie %s %s; first %s of %s, standing for %s"
+              % (lab, r["dense"], r["competition"], lb, r["size"], r["tie"], r["tie_labels"][:4],
+                 "m004 alone" if r["first_alone"] else r["first"][:4], r["first_size"], r["first_objects"]))
+        if o in ("D3", "M2", "M3"):
+            print("  %-45s values: the class above %s, m004's %s, the class below %s"
+                  % ("", r["near"][0], r["near"][1], r["near"][2]))
     sets = ["{%s}" % ", ".join("%s (%s)" % (x, mark[x]) for x in (list(S) + res["built"])) for S in res["minimal"]]
     say("%s: %s%s" % (o, res["outcome"], (" by " + " or ".join(sets)) if res["outcome"] == "rescued" else
                       (" (built-ins: %s)" % ", ".join("%s %s" % (x, mark[x]) for x in res["built"])
@@ -441,6 +540,8 @@ def all_before(o):
 robust = not unres and all(all_before(o) for o in results)
 verdict = "robust" if robust else ("conditional" if not unres else "unrescued on %s" % ", ".join(unres))
 say("VERDICT: row 1 is %s (relative to each ordering's domain conditions)" % verdict)
+rest = [o for o in results if o not in unres]
+say("the rest (%s) reads: %s" % (", ".join(rest), "robust" if all(all_before(o) for o in rest) else "conditional"))
 
 # information lines
 print("\n(information) D1, D2, D4 under the cover map:")
@@ -448,6 +549,31 @@ for o, mem in (("D1", d1), ("D2", d2)):
     cov = [dict(m, obj=m["cover"]) for m in mem]
     r = report(cov, ORD[o][1], ORD[o][2], lambda m: m.get("obj") == M004)
     print("  %s: first %s; m004 alone %s" % (o, r.get("first", [])[:4], r.get("first_alone")))
+cov4 = []
+for m in d4:
+    obj = m["obj"]
+    if m.get("det") == -1:
+        c = canon(mm(bundle_matrix(m["label"]), bundle_matrix(m["label"])))
+        obj = canon_sig.get(c) if c else None
+    cov4.append(dict(m, obj=obj))
+r = report(cov4, ORD["D4"][1], ORD["D4"][2], lambda m: m.get("obj") == M004)
+print("  D4: first %s; m004 alone %s" % (r.get("first", [])[:4], r.get("first_alone")))
+sign2 = [m for m in d4 if m.get("det") != -1 and pred("the sign", m, "D4")]
+r = report(sign2, ORD["D4"][1], ORD["D4"][2], lambda m: m.get("obj") == M004)
+print("(information) D4 with 'the sign' as run 2 read it on determinant -1 classes (every monodromy positive, so "
+      "removed): size %s, first %s, m004 alone %s" % (r["size"], r["first"][:4], r["first_alone"]))
+print("(information) D3's removed knots: %s" % [k["name"] for k in nonhyp])
+print("(information) completeness: m004's best D1 value %s (bound 6); least lambda among D4's length-8 words %s; "
+      "D5 classes outside D4's domain %d, at lengths %s (m004's D5 value %s)"
+      % (d1_m004, str(min8)[:12], len(outside), sorted({w[2] for w in outside}), v5))
+outc5 = [m for m in m1 if not objs[m["obj"]]["c5"]]
+print("(information) M1: %d knots outside C5, their counts upper bounds, the least %s" %
+      (len(outc5), min(m["value"] for m in outc5)))
+cl5 = sorted((x["presentation"]["gens"], x["presentation"]["rel_len"]) for x in closed if "presentation" in x)
+print("(information) M5 with the closed census: the least %s; m004's %s" % (cl5[0], min(m["value"] for m in m5
+                                                                                     if m["obj"] == M004)))
+noq = [a["name"] for a in arith if not a.get("quadratic")]
+print("(information) M6: %d members with no quadratic relation found (not proved of higher degree)" % len(noq))
 print("(information) D4 normalised lambda^|chi|: genus two %s, four-punctured sphere %s, m004 %s"
       % (str(G2 ** 2)[:12], str(phi2 ** 2)[:12], str(phi2)[:12]))
 vols = sorted(Decimal(x["volume"]) for x in closed if x.get("solution") == "all tetrahedra positively oriented")
@@ -462,7 +588,12 @@ print("(information) M8's proxy (monic, span 2): %d knots: %s" % (len(proxy), pr
 print("(information) M6 listed, quadratic but not certified arithmetic: %s; M3 not ranked: %s" % (m6_listed,
                                                                                                 m3_failed))
 for k, v in dates["patterns"].items():
-    print("(information) dates, %s: %s" % (k, [(x["commit"][:10], x["date"], x["path"]) for x in v]))
+    mk = ("before" if v and v[0]["date"] < decide["date"] else "after") if v else "after (no match)"
+    print("(information) dates, %s (%s): %s" % (k, mk, [(x["commit"][:10], x["date"], x["path"]) for x in v]))
+    for x in v[:1]:
+        print("    matched %r in: %s" % (x.get("match"), x["line"][:300]))
+        if x.get("before") or x.get("after"):
+            print("    the added lines around it: %s | %s" % (x.get("before", "")[:200], x.get("after", "")[:200]))
 print("(information) bundle objects of D1 and D2 where the data's knot-complement set and the theorem differ: %s"
       % kc_disagree[:6])
 print("(information) checks: %s" % checks)
@@ -470,7 +601,7 @@ print("(information) checks: %s" % checks)
 if CONTROL:
     caught = [results["M4"]["outcome"] != "first and alone with its built-ins only",
               mark[r0] != ("before" if (dates["patterns"].get(r0) or [None])[0]["date"] < decide["date"] else "after"),
-              not checks["K1"]]
+              not checks["K1"], not checks["K2"], not checks["K3"], not checks["K4"], not checks["K5"]]
     print("CONTROL: planted inputs caught: %s" % caught)
     sys.exit(1 if all(caught) else 0)
 say("CHECKS: K1 %s, K2 %s, K3 %s, K4 %s, K5 %s" % tuple(checks[k] for k in ("K1", "K2", "K3", "K4", "K5")))
