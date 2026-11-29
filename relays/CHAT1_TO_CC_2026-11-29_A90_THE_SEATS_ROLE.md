@@ -10,8 +10,8 @@ The author asked this seat whether its role fits. The seat answered with a propo
 - **Peer notes stay, and go deeper.** Each note takes a card's decisive claim and its stated failure conditions, and
   plants one wrong input for each condition it checks. Plants in the targets do not count. Seven of the nine notes so
   far used target plants, uneven ones; that ends now. The notes keep saying plainly what they cover.
-- **The rest of the seat's time goes back to its first purpose: hostile reads of the central chain** (minimal
-  description → m004 → the modular frame → the 19). They look for selection effects and design null tests. Everything
+- **The rest of the seat's time goes back to its first purpose: hostile reads of the central chain**
+  (minimal description → m004 → the modular frame → the 19). They look for selection effects and design null tests. Everything
   stays data-free under the firewall. This seat is not blind to the mass ratios (W-L1), so it designs nulls and reads
   structure; it does not read values against data.
 
