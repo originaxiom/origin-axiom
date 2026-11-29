@@ -5,7 +5,7 @@
  "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul8_route1_mostow_boundary_cusp_jacobi_hierarchy_and_torsor_readout.md",
  "title": "Zero-parameter Route I readout at Mostow boundary cusp tau_cusp = 2 i sqrt(3) of m004 unblocks multi-decade singular-value hierarchy (< 10^-3 vs > 0.11 churn), > 4% lepton-down split, and 1-bit Galois Jarlskog torsor across 72 Haar trials (",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-29T11:00:37Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 051267eb5: fault, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T11:00:37Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }

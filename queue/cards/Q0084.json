@@ -5,7 +5,7 @@
  "commit": "e723fb77a01a802a39bad6c29aaf30fedb367b8a",
  "card_path": "relays/claims/CLAIM_2026-11-26_mixed_towers_base6_halving_2adic_halves_and_hasse_obstructions.md",
  "title": "All-k 3-adic and 2-adic Chebyshev cover-fibre transitivity, universal 3^k * 2^m base-6 halving, 2-adic frustration bit on k == 5 mod 8, and adelic Mordell-Markoff Hasse proof (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-29T11:00:37Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at 051267eb5: fault, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-29T11:00:37Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ]
 }
