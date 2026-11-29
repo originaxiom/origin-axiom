@@ -1,0 +1,17 @@
+{
+ "card": "Q0054",
+ "card_commit": "4342a52e921aae846005537db287de77e6f98702",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-29_peer_q0054/q0054_check.py",
+  "sha256": "8b0b2e87884f3cf1",
+  "run_as": "python3 relays/chat1_2026-11-29_peer_q0054/q0054_check.py",
+  "control": "python3 relays/chat1_2026-11-29_peer_q0054/q0054_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "14cb989e9e632796"
+ },
+ "note": "Recomputed in other code, exact integer arithmetic, on the card's arithmetic half only; it holds. M1: there are 288 primitive order-30 pairs, 240 of them 5-part, in the 12 fibers of J_12 with sizes 30 at j = 1, 7, 11, 13, 15 at 2, 4, 8, 14, 20 at 3, 9 and 10 at 6, 12, and the other 48 in the fibers 0, 5, 10, 15. M2: T keeps every fiber, and the 12 chords are 16 T-orbits, one or two each. M3: the Galois group (Z/30)^x / {+-1} is cyclic of order 4, with orbits {1, 7, 11, 13}, {2, 4, 8, 14}, {3, 9}, {6, 12} on J_12. Masked items read by elimination: the modulus as 30, the first orbit as {1, 7, 11, 13} of size 30, from J_12, the three unmasked orbits and the size list. Printed, not judged: the representatives 1, 7, 11, 13 with orders 1, 4, 2, 4, and the non-5-part fibers j = 0, 5, 10, 15 of sizes 4, 24, 12, 8, each 4 T-orbits. Not checked: the identity with SM-C24's asymptotic tuples, on which the fibers' being SM-C24's chords rests; the whole potential half, which needs the Frame C Yukawas and constants the card masks here: the chord potentials' T-invariance and S-breaking, the S-invariance of the all-288 sum, every Coleman-Weinberg and trace-renormalized value, tier, inversion and rank at the four vacua, the Galois-orbit breaking, the coupled minima and the 3 + 7 + 2 bifurcation at c_F = 70; the Haar scrambling; the card's referee certification, custody chain, controls and float count. So this note says nothing about the potential results in the card's title. The control plants one error per part, but none in the 288 / 240 / 48 counts or the cyclicity test. The condition was committed before the one run; nothing changed after it."
+}
