@@ -1,9 +1,9 @@
 seat: sm3
 read: M1
-state: working
+state: blocked
 on: Q0020
-needs: nothing
-next push: when Q0020's expectation is committed
+needs: access in this session to read the claim cards on the producers' branches (the session's own permissions, not main's)
+next push: when the claim cards can be read
 
 branch: sm3/banking
 seat code: fam1-v1-unset-06
