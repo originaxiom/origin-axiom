@@ -117,9 +117,11 @@ def lattices():
         c = (N + 1) // 4
         if "Q4" in PLANT and N == 15:
             c += 1                                       # wrong on purpose (Q4): L_15's c
-        alpha = (1 + 1j * math.sqrt(N)) / 2
         if "Q2" in PLANT and N == 3:
-            alpha = (1 + 1j * math.sqrt(3)) / 3          # wrong on purpose (Q2): L_3's alpha
+            c += 1                                       # wrong on purpose (Q2): L_3's c (run 1's plant, L_3's alpha
+            #                                              made (1 + i sqrt3)/3, was inert: every linear weight
+            #                                              vanishes on L_3, the rotation fixing no vector)
+        alpha = (1 + 1j * math.sqrt(N)) / 2
         out["L_%d" % N] = Lattice("L_%d" % N, 1, 1, c, (2 * c / N, -1 / N), alpha, N)
     out["L'_15"] = Lattice("L'_15", 2, 1, 2, (4 / 15, -1 / 15), (1 + 1j * math.sqrt(15)) / 4, 15)
     return out
