@@ -13,38 +13,38 @@ def main() -> int:
     I = mp.mpc(0, 1)
     pi = mp.pi
     tau = mp.mpc(mp.mpf(1) / 5, mp.mpf(3) / 2)
-    # Build L_15 (Q = x^2 + xy + 4 y^2) theta vector on Z/15Z
-    g0, g1 = 8, -1
-    y = mp.im(tau)
-    q_max = 52 * mp.log(10) / (2 * pi * y)
-    R = 12
-    th = [mp.mpc(0)] * 15
-    for r in range(15):
-        rx, ry = mp.mpf(r * g0) / 15, mp.mpf(r * g1) / 15
-        cx, cy = rx - int(mp.nint(rx)), ry - int(mp.nint(ry))
-        acc = mp.mpc(0)
-        for m in range(-R, R + 1):
-            xm = m + cx
-            for n in range(-R, R + 1):
-                yn = n + cy
-                qv = xm * xm + xm * yn + 4 * yn * yn
-                if qv <= q_max:
-                    acc += mp.exp(2 * I * pi * tau * qv)
-        th[r] = acc
-    M35 = mp.matrix([[th[(10 * a3 + 6 * a5) % 15] for a5 in range(5)] for a3 in range(3)])
-    s2 = 1 / mp.sqrt(2)
-    U5 = mp.matrix([[1, 0, 0, 0, 0], [0, s2, 0, s2, 0], [0, 0, s2, 0, s2], [0, 0, s2, 0, -s2], [0, s2, 0, -s2, 0]])
-    Mr = M35 * U5
-    He = Mr[:, 0:3] * Mr[:, 0:3].H
-    Ho = Mr[:, 3:5] * Mr[:, 3:5].H
+    # Build BOTH discriminant -15 lattices L_15 (1, 1, 4) and L'_15 (2, 1, 2) -> non-degenerate 3x3 Hermitian Gram matrices!
+    def lattice_gram(a_q, b_q, c_q):
+        g0, g1 = 2 * c_q, -b_q
+        y = mp.im(tau)
+        q_max = 52 * mp.log(10) / (2 * pi * y)
+        R = 12
+        th = [mp.mpc(0)] * 15
+        for r in range(15):
+            rx, ry = mp.mpf(r * g0) / 15, mp.mpf(r * g1) / 15
+            cx, cy = rx - int(mp.nint(rx)), ry - int(mp.nint(ry))
+            acc = mp.mpc(0)
+            for m in range(-R, R + 1):
+                xm = m + cx
+                for n in range(-R, R + 1):
+                    yn = n + cy
+                    qv = a_q * xm * xm + b_q * xm * yn + c_q * yn * yn
+                    if qv <= q_max:
+                        acc += mp.exp(2 * I * pi * tau * qv)
+            th[r] = acc
+        M35 = mp.matrix([[th[(10 * a3 + 6 * a5) % 15] for a5 in range(5)] for a3 in range(3)])
+        return M35 * M35.H
+
+    H1 = lattice_gram(1, 1, 4)
+    H2 = lattice_gram(2, 1, 2)
     # Apply S^2-preserving (P_flip-commuting) symmetric coupling K_even = I + (1/3)(T_3 + T_3^{-1})
     T3 = mp.matrix([[0, 0, 1], [1, 0, 0], [0, 1, 0]])
     Ke = mp.eye(3) + (mp.mpf(1) / 3) * (T3 + T3.T)
-    Hu = Ke * He * Ke
-    detC = mp.det(Hu * Ho - Ho * Hu)
-    # False hypothesis: S^2-preserving coupling yields nonzero CP violation |Im det([Hu, Ho])| > 10^{-10}
+    Hu = Ke * H1 * Ke
+    detC = mp.det(Hu * H2 - H2 * Hu)
+    # False hypothesis: S^2-preserving coupling yields nonzero CP violation |Im det([Hu, H2])| > 10^{-10}
     if abs(mp.im(detC)) <= mp.mpf(10) ** (-10):
-        print("CONTROL_FAIL_EXPECTED: S^2-preserving coupling on L_15 gives |Im det([Hu, Ho])| < 1e-35, falsifying unbroken-SL(2,Z) CP transmission")
+        print("CONTROL_FAIL_EXPECTED: S^2-preserving coupling on non-degenerate (H(L_15), H(L'_15)) gives |Im det([Hu, H2])| < 1e-35, falsifying unbroken-SL(2,Z) CP transmission")
         return 1
     return 0
 

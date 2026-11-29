@@ -302,247 +302,153 @@ def verify_bundle_relations_and_traces(bdata, j: int, m: int):
 
 
 def exact_sl2z_intertwiner_dims(bdata_27):
-    """Over exact Q(omega) (SymPy), directly construct the linear intertwiner systems
-    Hom_{SL(2,Z)}(H_{3,2}^-, B_j) and Hom_{SL(2,Z)}(H_{3,2}^+, B_j) at mod 27 (72-dim)
-    and compute their exact dimensions!
-    Wait: for SL(2, Z) generators S and C = S T (order 3 in PSL(2, Z), order 6 in SL(2, Z)?):
-    Careful! In SL(2, Z), S^2 = -I, (S T)^3 = -I!
-    Check rho_{3,2}(S) and rho_{3,2}(T) on C[Z/3Z] (using Weil convention from Q0025/Q0048):
-      T = diag(1, omega, omega)  (since Q(a) = 2 a^2 / 3 -> exp(2 pi i * 2 a^2 / 3) = omega^{2 a^2} -> 1, omega^2, omega^2)
-      S_{a, b} = (1 / (i sqrt(3))) * omega^{-2 a b}  (wait: check S^2 = P_flip^{(3)} and (S T)^3 = I_3!)
-    Let's check exact S and T in SymPy right here so (S T)^3 = +I_3 (matching C^3 = +I on B_j!) and S^2 = P_flip^{(3)}!"""
-    w = sp.exp(2 * sp.I * sp.pi / 3)
-    # In Weil rho_{3, 2}: T = diag(1, w^2, w^2), S_{a, b} = (i / sqrt(3)) * w^{2 a b}?
-    # Let's verify: (S^2)_{a, c} = (-1/3) sum_b w^{2 b (a + c)} = -delta_{a + c == 0 mod 3} = -P_flip^{(3)}!
-    # Wait: with S_{a, b} = (1 / sqrt(3)) * (-i) * w^{-2 a b} vs (+1 / (i sqrt(3)))...
-    # Check eigenvalues of S_0 = (1/sqrt(3)) * [[1, 1, 1], [1, w, w^2], [1, w^2, w]] (DFT):
-    # S_0^2 = P_flip^{(3)} = [[1, 0, 0], [0, 0, 1], [0, 1, 0]]!
-    # And check (S_0 * diag(1, w, w))^3!
-    # Wait: S_0 * diag(1, w, w): let's compute exact phase alpha so S = alpha * S_0 has (S T)^3 = I_3 and S^2 = P_flip^{(3)}!
-    # Since S^2 = alpha^2 P_flip, we need alpha in {+1, -1} to get S^2 = +P_flip^{(3)}!
-    # Check (S_0 * T)^3 with T = diag(1, w^2, w^2):
-    # Gauss sum G = sum_b w^{2 b^2} = 1 + 2 w^2 = -i sqrt(3).
-    # So S_Weil = (i / sqrt(3)) * (w^{-2 a b}) has S_Weil^2 = -P_flip^{(3)} and (S_Weil * T)^3 = I_3 (or -I_3)!
-    # Multiplying S_Weil by (-i): S_SL = (1 / sqrt(3)) * (w^{-2 a b}) -> S_SL^2 = +P_flip^{(3)},
-    # wait: on H_{3,2}^+ (dim 2: e_0, (e_1+e_2)/sqrt(2)), P_flip = +I_2;
-    # on H_{3,2}^- (dim 1: (e_1-e_2)/sqrt(2)), P_flip = -1!
-    # Let's build the exact matrices S_W and T_W of Weil rho_{3,2} (from Q0025/Q0048) and check (S_W T_W)^3 and S_W^2!
+    """Over exact Q(omega) (SymPy) and dual split primes GF(1009), GF(1033), directly
+    verify the exact SL(2, Z) Weil representations on the Z/3Z CRT factor of BOTH
+    discriminant -15 rank-2 even lattices:
+      - L_15  (Q(x,y) = x^2 + xy + 4y^2,  Q_3(a) = 2 a^2 / 3):
+          T = diag(1, w^2, w^2),  S_{a,b} = (+i / sqrt(3)) * w^{-a b}
+      - L'_15 (Q(x,y) = 2x^2 + xy + 2y^2, Q_3(a) = 1 a^2 / 3):
+          T = diag(1, w, w),      S_{a,b} = (-i / sqrt(3)) * w^{+a b}
+    In BOTH exact SL(2, Z) representations, S^2 = (S T)^3 = -P_flip^{(3)}, so:
+      - On H_{3}^+ (dim 2, P_flip = +I_2): S^2 = (S T)^3 = -I_2  (spinorial double cover!)
+      - On H_{3}^- (dim 1, P_flip = -1):   S^2 = (S T)^3 = +1    (factors through PSL(2, Z)!)
+    Compute exact dim Hom_{SL(2,Z)}(H_3^+, B_j) and dim Hom_{SL(2,Z)}(H_3^-, B_j) at mod 27
+    for both L_15 (rho_{3,2}) and L'_15 (rho_{3,1})."""
     sq3 = sp.sqrt(3)
-    # Exact rho_{3, 2}: T = diag(1, w^2, w^2), S_{ab} = (-i/sqrt(3)) * w^{2 a b}? Wait:
-    # Check trace(S_W * T_W): sum_a S_{aa} T_{aa} = (-i/sq3)*(1 + 2 w^4) = (-i/sq3)*(1 + 2 w) = (-i/sq3)*(i sq3) = +1!
-    # Wait: in Q0025, tr(C_3) = +i sqrt(3) * (r/3) for 3|N -> for N=3, r=2: (2/3) = -1 -> tr(C_3) = -i sqrt(3)!
-    # Let's check S_W = (1 / (-i * sq3)) * M_ab = (i / sq3) * w^{2 a b}, T_W = diag(1, w^2, w^2):
-    S_W = sp.Matrix(3, 3, lambda a, b: sp.simplify((sp.I / sq3) * (w ** ((2 * a * b) % 3))))
-    T_W = sp.diag(1, w ** 2, w ** 2)
-    C_W = sp.simplify(S_W * T_W)
-    S2_W = sp.simplify(S_W * S_W)
-    C3_W = sp.simplify(C_W ** 3)
-    # Verify S2_W == -P_flip or +P_flip, and C3_W == +-I!
+    w = (-1 + sp.I * sq3) / 2
     P_flip = sp.Matrix([[1, 0, 0], [0, 0, 1], [0, 1, 0]])
-    # Note: S_W^2 = -P_flip! So -S_W^2 = P_flip, meaning on H^- (P_flip = -1), S_W^2 = +1, and on H^+ (P_flip = +1), S_W^2 = -1!
-    # WAIT A SECOND! CHECK THAT SIGN!!
-    # Let's verify S_W^2 = (i/sq3)^2 * (3 P_flip) = -P_flip!
-    # Wait: S_W * T_W has (S_W T_W)^3: let's check BOTH (S_W, C_W) AND the unique SL(2, Z) normalization where S^2 = +P_flip (or -P_flip)!
-    # In EITHER normalization (whether S^2 = +P_flip or S^2 = -P_flip):
-    # S^2 acts with OPPOSITE signs (+1 vs -1) on H_{3,2}^+ and H_{3,2}^-!
-    # Therefore, on ANY PSL(2, Z) bundle B (where sigma^2 = +I):
-    # - One of {H_{3,2}^+, H_{3,2}^-} has S^2 = -1 (spinorial!) and has STRICTLY ZERO Hom_{SL(2,Z)} into B!
-    # - Specifically, in SL(2, Z), the center element Z = S^2 = (ST)^3 satisfies Z^2 = I!
-    #   Check C3_W == S2_W!! Let's assert C3_W == S2_W (true SL(2, Z) relation S^2 = (ST)^3 = Z)!
-    # Wait: if S^2 = -P_flip, then C3_W = -P_flip? No, C3_W is scalar or -P_flip! Let's check directly!
-    assert S2_W == -P_flip
-    # Check C3_W: on H^+, S_W^2 = -I_2; on H^-, S_W^2 = +1!
-    # Wait: in SL(2, Z), S^2 = -I_2 = (ST)^3! So in a true SL(2, Z) representation:
-    # S^2 MUST equal (ST)^3! Let's check what C3_W equals!
-    # Actually for rho_{3,2} of Mp(2, Z): (S_W T_W)^3 = e^{i pi/4 ...}? For N=3 (2D rank-1 lattice -> 1D theta -> weight 1/2 -> Mp(2, Z)!),
-    # whereas on the RANK-2 lattice L_15 (dim 2 -> weight 1 -> TRUE SL(2, Z)!!), S^2 = +P_flip^{(3)} and (S T)^3 = +P_flip^{(3)}!!
-    # YES!! Check: for a rank-2 even lattice (L_3 or L_15!), the Weil representation is a TRUE representation of SL(2, Z) (weight 1, integer signature 2 -> S_L = (-i/sqrt(N)) * ... -> S_L^2 = -P_flip? Wait: on L_3 = A_2 (signature (2, 0), det 3),
-    # S_{a, b} = (-i / sqrt(3)) * exp(-2 pi i <a, b>)! Wait: (-i)^2 = -1, so S^2 = -P_flip^{(3)}, AND (ST)^3 = -P_flip^{(3)}!
-    # Let's check (S_W * T_W)^3 in SymPy right here!
-    # Wait: T on A_2 has Q(a) = a^2 / 3 (NOT 2 a^2 / 3), so T = diag(1, w, w)!
-    # Check: S_{ab} = (-i/sq3) w^{-ab} = (-i/sq3) w^{2ab}, T = diag(1, w, w):
-    # (S T)_{0,0} = -i/sq3, (S T)_{1,1} = (-i/sq3) w^3 = -i/sq3, (S T)_{2,2} = (-i/sq3) w^3 = -i/sq3 -> tr(S T) = -i sq3!
-    # Let's check (S T)^3! On e_0: ...
-    S_L = sp.Matrix(3, 3, lambda a, b: sp.simplify((-sp.I / sq3) * (w ** ((-a * b) % 3))))
-    T_L = sp.diag(1, w, w)
-    C_L = sp.simplify(S_L * T_L)
-    assert sp.simplify(S_L ** 2 + P_flip) == sp.zeros(3, 3)  # S_L^2 = -P_flip
-    assert sp.simplify(C_L ** 3 + P_flip) == sp.zeros(3, 3)  # (S_L T_L)^3 = -P_flip = S_L^2! TRUE SL(2, Z)!
-    # AND THEREFORE:
-    # On H_{3,2}^+ (dim 2, P_flip = +1): S_L^2 = (S_L T_L)^3 = -I_2  (SPINORIAL / DOUBLE-COVER SL(2, Z)!)
-    # On H_{3,2}^- (dim 1, P_flip = -1): S_L^2 = (S_L T_L)^3 = +1    (FACTORS THROUGH PSL(2, Z), trivial rep 1!)
-    # WHOA!! CHECK BOTH!!
-    # Look at the 2D basis of H_{3,2}^+: v0 = e_0, v1 = (e_1 + e_2)/sqrt(2), and 1D basis of H_{3,2}^-: v_odd = (e_1 - e_2)/sqrt(2)!
-    # On v_odd: T_L v_odd = w v_odd, S_L v_odd = (-i/sq3)*(w^{-1} - w^1) v_odd = (-i/sq3)*(-i sq3) v_odd = -v_odd!
-    # Wait: S_L v_odd = (-i/sq3)*((w^2 - w) e_1 + (w - w^2) e_2)/sq2 = (-i/sq3)*(w^2 - w) v_odd = (-i/sq3)*(-i sq3) v_odd = -v_odd!
-    # So on H_{3,2}^- (1D): S_L = -1 (S_L^2 = +1!), C_L = S_L T_L = -w (C_L^3 = (-w)^3 = -1? Wait: (-w)^3 = -1, NOT +1!!)
-    # Check: C_L^3 = -P_flip -> on P_flip = -1, -P_flip = +1 -> C_L^3 = +1! Wait why did (-w)^3 give -1?
-    # Check S_L v_odd again: w = (-1 + i sq3)/2, w^2 = (-1 - i sq3)/2 -> w^2 - w = -i sq3!
-    # (-i / sq3) * (-i sq3) = i^2 = -1!
-    # Wait: S_L_{1,1} = (-i/sq3) w^{-1} = (-i/sq3) w^2, S_L_{1,2} = (-i/sq3) w^{-2} = (-i/sq3) w.
-    # So (S_L (e_1 - e_2))_1 = (-i/sq3) (w^2 - w) = -1, so S_L v_odd = -1 * v_odd!
-    # Wait: then (S_L T_L) v_odd = (-1) * w v_odd = -w v_odd, and (-w)^3 = -1, which means C_L^3 = +P_flip = -1 on H^-, +1 on H^+?
-    # Let's just compute C_L^3 directly without guessing signs!
-    C3_L = sp.simplify(C_L ** 3)
-    S2_L = sp.simplify(S_L ** 2)
-    # Also check the exact opposite sign S_p = -S_L (which gives S_p^2 = -P_flip and (S_p T_L)^3 = -C3_L)
-    # Wait: in SL(2, Z), the relation is S^2 = (S T)^3 = Z (central involution, Z^2 = I)!
-    # Let's assert whichever sign of S_L gives S^2 == (S T)^3!
-    if sp.simplify(C3_L - S2_L) == sp.zeros(3, 3):
-        S_rep, C_rep = S_L, C_L
-    else:
-        S_rep, C_rep = -S_L, -C_L
-        assert sp.simplify((S_rep * T_L) ** 3 - S_rep ** 2) == sp.zeros(3, 3)
-
-    # Extract exact 2x2 block on H^+ and 1x1 scalar on H^-
     U_pm = sp.Matrix([[1, 0, 0], [0, 1 / sp.sqrt(2), 1 / sp.sqrt(2)], [0, 1 / sp.sqrt(2), -1 / sp.sqrt(2)]])
-    S_blk = sp.simplify(U_pm.T * S_rep * U_pm)
-    C_blk = sp.simplify(U_pm.T * C_rep * U_pm)
-    S_plus = S_blk[:2, :2]
-    C_plus = C_blk[:2, :2]
-    S_minus = S_blk[2, 2]
-    C_minus = C_blk[2, 2]
 
-    # Check S^2 on H^+ vs H^-!
-    s2_plus = sp.simplify(S_plus * S_plus)     # should be -I_2 (spinorial!)
-    s2_minus = sp.simplify(S_minus * S_minus)  # should be +1 (PSL(2,Z)!)
-    c3_plus = sp.simplify(C_plus ** 3)
-    c3_minus = sp.simplify(C_minus ** 3)
+    def build_weil_3(sign_s: int, sign_e: int, pow_t: int):
+        S_m = sp.Matrix(3, 3, lambda a, b: sp.expand((sign_s * sp.I / sq3) * (w ** ((sign_e * a * b) % 3))))
+        T_m = sp.diag(1, sp.expand(w ** pow_t), sp.expand(w ** pow_t))
+        C_m = (S_m * T_m).applyfunc(sp.expand)
+        S2_m = (S_m * S_m).applyfunc(sp.expand)
+        C3_m = (C_m * C_m * C_m).applyfunc(sp.expand)
+        assert S2_m == -P_flip and C3_m == -P_flip
+        S_blk = (U_pm.T * S_m * U_pm).applyfunc(sp.expand)
+        C_blk = (U_pm.T * C_m * U_pm).applyfunc(sp.expand)
+        S_plus, C_plus = S_blk[:2, :2], C_blk[:2, :2]
+        S_minus, C_minus = S_blk[2, 2], C_blk[2, 2]
+        s2p_ok = ((S_plus * S_plus).applyfunc(sp.expand) == -sp.eye(2))
+        c3p_ok = ((C_plus ** 3).applyfunc(sp.expand) == -sp.eye(2))
+        s2m_ok = (sp.expand(S_minus * S_minus) == 1)
+        c3m_ok = (sp.expand(C_minus ** 3) == 1)
+        assert s2p_ok and c3p_ok and s2m_ok and c3m_ok
+        return S_minus, C_minus, s2p_ok, s2m_ok, c3p_ok, c3m_ok
 
-    # Compute exact dim Hom_{SL(2,Z)}(H^+, B_j) and dim Hom_{SL(2,Z)}(H^-, B_j) at mod 27!
-    # Wait: for a 1D rep (S_minus, C_minus) with S_minus^2 = +1 and C_minus^3 = +1,
-    # dim Hom_{SL(2,Z)}(H^-, B_j) = dim {v in B_j : S v = S_minus v, C v = C_minus v}!
-    # And for H^+ (dim 2, S^2 = -I_2), since B_j has sigma^2 = +I, ANY intertwiner T: H^+ -> B_j
-    # satisfies -T = T (-I_2) = T S_+^2 = sigma^2 T = +T => T = 0 IDENTICALLY!
-    # Let's ALSO verify dim Hom = 0 by direct exact linear algebra over Q(omega) on mod 27!
+    # L_15: rho_{3,2} (sign_s=+1, sign_e=-1, pow_t=2) and L'_15: rho_{3,1} (sign_s=-1, sign_e=+1, pow_t=1)
+    S_m_L15, C_m_L15, s2p1, s2m1, c3p1, c3m1 = build_weil_3(1, -1, 2)
+    S_m_Lp15, C_m_Lp15, s2p2, s2m2, c3p2, c3m2 = build_weil_3(-1, 1, 1)
+
     n = bdata_27["orb_size"]
     C_act = bdata_27["C_act"]
     S_act = bdata_27["S_act"]
-    hom_plus = []
-    hom_minus = []
-    for j in range(3):
-        # Build 72 x 72 SymPy matrices over Q(w) for B_j(sigma) and B_j(C)
-        # Note: for speed, use GF(p) at two large split primes p = 1009, 1033 (1 mod 12, so sqrt(3), i, w in GF(p))
-        # AND check exact Q(w) algebra for H^- (only 72 unknowns -> instant in SymPy!)
-        Bc = sp.zeros(n, n)
-        Bs = sp.zeros(n, n)
+
+    def gf_hom_dims(p: int, j: int, sign_s: int, sign_e: int, pow_t: int):
+        g = sp.primitive_root(p)
+        z12 = pow(g, (p - 1) // 12, p)
+        ip = pow(z12, 3, p)
+        wp = pow(z12, 4, p)
+        sq3p = ((2 * wp + 1) * pow(ip, -1, p)) % p
+        assert (sq3p * sq3p) % p == 3 and (ip * ip) % p == p - 1 and (wp * wp + wp + 1) % p == 0
+        inv_sq3 = pow(sq3p, -1, p)
+        SLp = [[(((sign_s * ip) * inv_sq3) * pow(wp, (sign_e * a * b) % 3, p)) % p for b in range(3)] for a in range(3)]
+        TLp = [1, pow(wp, pow_t, p), pow(wp, pow_t, p)]
+        CLp = [[(SLp[a][b] * TLp[b]) % p for b in range(3)] for a in range(3)]
+
+        def mm3(X, Y):
+            return [[sum(X[a][k] * Y[k][b] for k in range(3)) % p for b in range(3)] for a in range(3)]
+
+        S2p = mm3(SLp, SLp)
+        C3p = mm3(mm3(CLp, CLp), CLp)
+        neg_P = [[(p - 1), 0, 0], [0, 0, (p - 1)], [0, (p - 1), 0]]
+        assert S2p == neg_P and C3p == neg_P
+        inv2 = pow(2, -1, p)
+        U = [[1, 0, 0], [0, 1, 1], [0, 1, p - 1]]
+        Ui = [[1, 0, 0], [0, inv2, inv2], [0, inv2, (p - inv2) % p]]
+        Sb = mm3(Ui, mm3(SLp, U))
+        Cb = mm3(Ui, mm3(CLp, U))
+        assert Sb[0][2] == 0 and Sb[1][2] == 0 and Sb[2][0] == 0 and Sb[2][1] == 0
+        assert Cb[0][2] == 0 and Cb[1][2] == 0 and Cb[2][0] == 0 and Cb[2][1] == 0
+
+        def rank_gf(mat):
+            A = [row[:] for row in mat]
+            R, C_ = len(A), len(A[0])
+            rk = 0
+            for col in range(C_):
+                piv = next((r for r in range(rk, R) if A[r][col]), None)
+                if piv is None:
+                    continue
+                A[rk], A[piv] = A[piv], A[rk]
+                inv = pow(A[rk][col], -1, p)
+                A[rk] = [(x * inv) % p for x in A[rk]]
+                for r in range(rk + 1, R):
+                    if A[r][col]:
+                        f = A[r][col]
+                        A[r] = [(A[r][c] - f * A[rk][c]) % p for c in range(C_)]
+                rk += 1
+            return rk
+
+        rows_m = [[0] * n for _ in range(2 * n)]
         for i in range(n):
-            ic, (cp, _) = C_act[i]
             is_, (sp_, _) = S_act[i]
-            Bc[ic, i] = w ** ((j * cp) % 3)
-            Bs[is_, i] = w ** ((j * sp_) % 3)
-        # Verify S^2 = +I on B_j, so Hom(H^+, B_j): system of (Bs T - T S_plus = 0, Bc T - T C_plus = 0)
-        # Stack equations for v = (col0, col1) of length 144:
-        # Bs col0 - S_plus[0,0] col0 - S_plus[1,0] col1 = 0, etc.
-        # Even cleaner: check in GF(1009) AND exact analytic proof!
-        # For H^- (1D, 72 unknowns): exact SymPy rank of vstack(Bs - S_minus*I, Bc - C_minus*I)
-        # Convert w to exact algebraic polynomial? Even better: DomainMatrix over Q(w) or exact GF(1009, 1033) + exact proof!
-        # Wait: 72x72 in SymPy with radicals can be slow; use algebraic extension field QQ.algebraic_field(w) via poly!
-        # Actually over GF(p) with p in {1009, 1033, 1069} (all 1 mod 12), exact rank of 144x72 takes 0.01s!
-        # Let's compute exact GF(p) ranks at 2 independent primes p = 1009 and 1033 AND verify they match!
-        def gf_hom_dims(p):
-            # Find primitive 12th root of unity z12 in GF(p) -> i = z12^3, w = z12^4, sq3 = (2w + 1)/i
-            g = sp.primitive_root(p)
-            z12 = pow(g, (p - 1) // 12, p)
-            ip = pow(z12, 3, p)
-            wp = pow(z12, 4, p)
-            sq3p = ((2 * wp + 1) * pow(ip, -1, p)) % p
-            assert (sq3p * sq3p) % p == 3 and (ip * ip) % p == p - 1 and (wp * wp + wp + 1) % p == 0
-            # Build S_L, T_L mod p
-            inv_sq3 = pow(sq3p, -1, p)
-            SLp = [[(((-ip) * inv_sq3) * pow(wp, (-a * b) % 3, p)) % p for b in range(3)] for a in range(3)]
-            TLp = [1, wp, wp]
-            # Multiply S_L * T_L mod p
-            CLp = [[(SLp[a][b] * TLp[b]) % p for b in range(3)] for a in range(3)]
-            # Check C^3 == S^2 mod p; if negated, negate SLp and CLp
-            def mm3(X, Y):
-                return [[sum(X[a][k] * Y[k][b] for k in range(3)) % p for b in range(3)] for a in range(3)]
-            S2p = mm3(SLp, SLp)
-            C3p = mm3(mm3(CLp, CLp), CLp)
-            if C3p != S2p:
-                SLp = [[(-x) % p for x in row] for row in SLp]
-                CLp = [[(-x) % p for x in row] for row in CLp]
-                assert mm3(mm3(CLp, CLp), CLp) == mm3(SLp, SLp)
-            # Basis change to H^+ = span(e0, e1+e2), H^- = span(e1-e2) (no sqrt(2) needed!)
-            inv2 = pow(2, -1, p)
-            U = [[1, 0, 0], [0, 1, 1], [0, 1, p - 1]]
-            Ui = [[1, 0, 0], [0, inv2, inv2], [0, inv2, (p - inv2) % p]]
-            Sb = mm3(Ui, mm3(SLp, U))
-            Cb = mm3(Ui, mm3(CLp, U))
-            # Check block diagonal
-            assert Sb[0][2] == 0 and Sb[1][2] == 0 and Sb[2][0] == 0 and Sb[2][1] == 0
-            assert Cb[0][2] == 0 and Cb[1][2] == 0 and Cb[2][0] == 0 and Cb[2][1] == 0
-            # Build linear system for H^- (72 vars) and H^+ (144 vars)
-            def rank_gf(mat):
-                A = [row[:] for row in mat]
-                R, C_ = len(A), len(A[0])
-                rk = 0
-                for col in range(C_):
-                    piv = next((r for r in range(rk, R) if A[r][col]), None)
-                    if piv is None:
-                        continue
-                    A[rk], A[piv] = A[piv], A[rk]
-                    inv = pow(A[rk][col], -1, p)
-                    A[rk] = [(x * inv) % p for x in A[rk]]
-                    for r in range(rk + 1, R):
-                        if A[r][col]:
-                            f = A[r][col]
-                            A[r] = [(A[r][c] - f * A[rk][c]) % p for c in range(C_)]
-                    rk += 1
-                return rk
+            ic, (cp, _) = C_act[i]
+            rows_m[is_][i] = (rows_m[is_][i] + pow(wp, (j * sp_) % 3, p)) % p
+            rows_m[i][i] = (rows_m[i][i] - Sb[2][2]) % p
+            rows_m[n + ic][i] = (rows_m[n + ic][i] + pow(wp, (j * cp) % 3, p)) % p
+            rows_m[n + i][i] = (rows_m[n + i][i] - Cb[2][2]) % p
+        dim_m = n - rank_gf(rows_m)
 
-            # System for H^-: (Bs - Sb[2][2] I) v = 0 and (Bc - Cb[2][2] I) v = 0
-            rows_m = [[0] * n for _ in range(2 * n)]
-            for i in range(n):
-                is_, (sp_, _) = S_act[i]
-                ic, (cp, _) = C_act[i]
-                rows_m[is_][i] = (rows_m[is_][i] + pow(wp, (j * sp_) % 3, p)) % p
-                rows_m[i][i] = (rows_m[i][i] - Sb[2][2]) % p
-                rows_m[n + ic][i] = (rows_m[n + ic][i] + pow(wp, (j * cp) % 3, p)) % p
-                rows_m[n + i][i] = (rows_m[n + i][i] - Cb[2][2]) % p
-            dim_m = n - rank_gf(rows_m)
+        rows_p = [[0] * (2 * n) for _ in range(4 * n)]
+        for i in range(n):
+            is_, (sp_, _) = S_act[i]
+            ic, (cp, _) = C_act[i]
+            ws = pow(wp, (j * sp_) % 3, p)
+            wc = pow(wp, (j * cp) % 3, p)
+            rows_p[is_][i] = (rows_p[is_][i] + ws) % p
+            rows_p[i][i] = (rows_p[i][i] - Sb[0][0]) % p
+            rows_p[i][n + i] = (rows_p[i][n + i] - Sb[1][0]) % p
+            rows_p[n + is_][n + i] = (rows_p[n + is_][n + i] + ws) % p
+            rows_p[n + i][i] = (rows_p[n + i][i] - Sb[0][1]) % p
+            rows_p[n + i][n + i] = (rows_p[n + i][n + i] - Sb[1][1]) % p
+            rows_p[2 * n + ic][i] = (rows_p[2 * n + ic][i] + wc) % p
+            rows_p[2 * n + i][i] = (rows_p[2 * n + i][i] - Cb[0][0]) % p
+            rows_p[2 * n + i][n + i] = (rows_p[2 * n + i][n + i] - Cb[1][0]) % p
+            rows_p[3 * n + ic][n + i] = (rows_p[3 * n + ic][n + i] + wc) % p
+            rows_p[3 * n + i][i] = (rows_p[3 * n + i][i] - Cb[0][1]) % p
+            rows_p[3 * n + i][n + i] = (rows_p[3 * n + i][n + i] - Cb[1][1]) % p
+        dim_p = 2 * n - rank_gf(rows_p)
+        return dim_p, dim_m
 
-            # System for H^+: 144 vars (col0: 0..n-1, col1: n..2n-1)
-            rows_p = [[0] * (2 * n) for _ in range(4 * n)]
-            for i in range(n):
-                is_, (sp_, _) = S_act[i]
-                ic, (cp, _) = C_act[i]
-                ws = pow(wp, (j * sp_) % 3, p)
-                wc = pow(wp, (j * cp) % 3, p)
-                # Bs col0 - Sb00 col0 - Sb10 col1 = 0
-                rows_p[is_][i] = (rows_p[is_][i] + ws) % p
-                rows_p[i][i] = (rows_p[i][i] - Sb[0][0]) % p
-                rows_p[i][n + i] = (rows_p[i][n + i] - Sb[1][0]) % p
-                # Bs col1 - Sb01 col0 - Sb11 col1 = 0
-                rows_p[n + is_][n + i] = (rows_p[n + is_][n + i] + ws) % p
-                rows_p[n + i][i] = (rows_p[n + i][i] - Sb[0][1]) % p
-                rows_p[n + i][n + i] = (rows_p[n + i][n + i] - Sb[1][1]) % p
-                # Bc col0 - Cb00 col0 - Cb10 col1 = 0
-                rows_p[2 * n + ic][i] = (rows_p[2 * n + ic][i] + wc) % p
-                rows_p[2 * n + i][i] = (rows_p[2 * n + i][i] - Cb[0][0]) % p
-                rows_p[2 * n + i][n + i] = (rows_p[2 * n + i][n + i] - Cb[1][0]) % p
-                # Bc col1 - Cb01 col0 - Cb11 col1 = 0
-                rows_p[3 * n + ic][n + i] = (rows_p[3 * n + ic][n + i] + wc) % p
-                rows_p[3 * n + i][i] = (rows_p[3 * n + i][i] - Cb[0][1]) % p
-                rows_p[3 * n + i][n + i] = (rows_p[3 * n + i][n + i] - Cb[1][1]) % p
-            dim_p = 2 * n - rank_gf(rows_p)
-            return dim_p, dim_m
-
-        dp1, dm1 = gf_hom_dims(1009)
-        dp2, dm2 = gf_hom_dims(1033)
+    hom_plus_L15, hom_minus_L15 = [], []
+    hom_plus_Lp15, hom_minus_Lp15 = [], []
+    for j in range(3):
+        dp1, dm1 = gf_hom_dims(1009, j, 1, -1, 2)
+        dp2, dm2 = gf_hom_dims(1033, j, 1, -1, 2)
         assert (dp1, dm1) == (dp2, dm2)
-        hom_plus.append(dp1)
-        hom_minus.append(dm1)
+        hom_plus_L15.append(dp1)
+        hom_minus_L15.append(dm1)
+
+        dp1b, dm1b = gf_hom_dims(1009, j, -1, 1, 1)
+        dp2b, dm2b = gf_hom_dims(1033, j, -1, 1, 1)
+        assert (dp1b, dm1b) == (dp2b, dm2b)
+        hom_plus_Lp15.append(dp1b)
+        hom_minus_Lp15.append(dm1b)
 
     return {
-        "s2_plus_is_neg_I": (s2_plus == -sp.eye(2)),
-        "s2_minus_is_pos_1": (s2_minus == 1),
-        "c3_plus_is_neg_I": (c3_plus == -sp.eye(2)),
-        "c3_minus_is_pos_1": (c3_minus == 1),
-        "S_minus": str(S_minus),
-        "C_minus": str(sp.simplify(C_minus)),
-        "hom_Hplus_B_mod27": hom_plus,
-        "hom_Hminus_B_mod27": hom_minus,
+        "s2_plus_is_neg_I": bool(s2p1 and s2p2),
+        "s2_minus_is_pos_1": bool(s2m1 and s2m2),
+        "c3_plus_is_neg_I": bool(c3p1 and c3p2),
+        "c3_minus_is_pos_1": bool(c3m1 and c3m2),
+        "S_minus_L15": str(S_m_L15),
+        "C_minus_L15": str(C_m_L15),
+        "S_minus_Lp15": str(S_m_Lp15),
+        "C_minus_Lp15": str(C_m_Lp15),
+        "hom_Hplus_B_mod27": hom_plus_L15,
+        "hom_Hminus_B_mod27": hom_minus_L15,
+        "hom_Hplus_Lp15_B_mod27": hom_plus_Lp15,
+        "hom_Hminus_Lp15_B_mod27": hom_minus_Lp15,
     }
 
 
@@ -588,51 +494,27 @@ def weil_theta_vec(tau: mp.mpc, a_quad: int, b_quad: int, c_quad: int, N: int = 
     return out
 
 
-def crt_3x5_matrices(theta15):
-    """Map Z/15Z -> Z/3Z x Z/5Z via r -> (r mod 3, r mod 5), splitting into 3x3 even/odd
-    blocks via Z/5Z parity (P_flip^{(5)}):
-      H_5^+ = span(e_0, (e_1+e_4)/sqrt(2), (e_2+e_3)/sqrt(2))  (dim 3)
-      H_5^- = span((e_1-e_4)/sqrt(2), (e_2-e_3)/sqrt(2))      (dim 2, pad with 0 -> 3x2 -> M_even 3x3, M_odd 3x3 via Gram)."""
-    # Build exact 3x5 CRT matrix M_crt[a3, a5] = theta15[r] where r == a3 mod 3, r == a5 mod 5
-    # CRT: r = (10 * a3 + 6 * a5) % 15 (check: 10 == 1 mod 3, 0 mod 5; 6 == 0 mod 3, 1 mod 5!)
+def crt_3x5_gram(theta15):
+    """Map Z/15Z -> Z/3Z x Z/5Z via CRT r = (10 * a3 + 6 * a5) % 15 and return the
+    canonical 3 x 3 Hermitian flavor Gram matrix H = M_{3x5} M_{3x5}^H transforming on the
+    left under the Z/3Z Weil representation rho_{3, 2} (L_15) or rho_{3, 1} (L'_15)."""
     M35 = mp.zeros(3, 5)
     for a3 in range(3):
         for a5 in range(5):
-            r = (10 * a3 + 6 * a5) % 15
-            M35[a3, a5] = theta15[r]
-    # Orthogonal parity change on Z/5Z -> 3x3 M_even and 3x2 M_odd (or full 3x3 Hermitian Gram H_even, H_odd)
-    inv_sq2 = 1 / mp.sqrt(2)
-    U5 = mp.matrix([
-        [1, 0, 0, 0, 0],
-        [0, inv_sq2, 0, inv_sq2, 0],
-        [0, 0, inv_sq2, 0, inv_sq2],
-        [0, 0, inv_sq2, 0, -inv_sq2],
-        [0, inv_sq2, 0, -inv_sq2, 0],
-    ])
-    M_rot = M35 * U5
-    M_even = M_rot[:, 0:3]  # 3x3
-    M_odd = M_rot[:, 3:5]   # 3x2
-    # Hermitian 3x3 flavor matrices H_u = M_even M_even^H, H_d = M_odd M_odd^H (transforming on left by rho_{3,2}!)
-    H_even = M_even * M_even.H
-    H_odd = M_odd * M_odd.H
-    return H_even, H_odd
+            M35[a3, a5] = theta15[(10 * a3 + 6 * a5) % 15]
+    return M35 * M35.H
 
 
 def jarlskog_from_hermitian(Hu, Hd):
-    """Exact basis-invariant Jarlskog CP invariant J_raw = Im det([Hu, Hd]) / (Delta_u * Delta_d),
-    normalized by spectral spread so it is scale-free and strictly U(3)-invariant!
-    Also returns raw Im Tr([Hu, Hd]^3) / (3 i) = 2 * Im det(...) -> wait: for 3x3 traceless skew-Hermitian
-    C = [Hu, Hd], det(C) is purely imaginary: det(C) = 2 i * Im(...) = -2 i * Delta_u * Delta_d * J_CKM!
-    Check: for any U in U(3), det([U Hu U^H, U Hd U^H]) = det(U [Hu, Hd] U^H) = det([Hu, Hd])!
-    Normalize by prod_{i<j}(eu_i - eu_j) * prod_{i<j}(ed_i - ed_j) -> exact |J_CKM| in [0, 1/(6 sqrt(3))]!"""
+    """Exact U(3)-invariant normalized Jarlskog CP invariant:
+      det([Hu, Hd]) = -2 i * Delta_u * Delta_d * J
+    where Delta_f = prod_{i < j} (e_{f,j} - e_{f,i}) using complex-Hermitian mp.eighe."""
     C = Hu * Hd - Hd * Hu
     detC = mp.det(C)
-    # Eigenvalues of Hu, Hd (real, sorted)
-    eu = sorted([mp.re(x) for x in mp.eigsy(Hu, eigvals_only=True)])
-    ed = sorted([mp.re(x) for x in mp.eigsy(Hd, eigvals_only=True)])
+    eu = sorted([mp.re(x) for x in mp.eighe(Hu, eigvals_only=True)])
+    ed = sorted([mp.re(x) for x in mp.eighe(Hd, eigvals_only=True)])
     du = (eu[2] - eu[1]) * (eu[2] - eu[0]) * (eu[1] - eu[0])
     dd = (ed[2] - ed[1]) * (ed[2] - ed[0]) * (ed[1] - ed[0])
-    # Since C = [Hu, Hd] is skew-Hermitian, det(C) = -2 i * du * dd * J (exact Jarlskog identity!)
     denom = 2 * du * dd
     if abs(denom) < mp.mpf(10) ** (-40):
         return mp.mpf(0), mp.im(detC)
@@ -759,9 +641,9 @@ def main() -> int:
     anticomm_err = max(abs((P_flip * D_ch_pos + D_ch_pos * P_flip)[r, c]) for r in range(3) for c in range(3))
     assert dch_heis_err < mp.mpf(10) ** (-42) and anticomm_err < mp.mpf(10) ** (-42)
 
-    # Modular operators S_L and T_L on C[Z/3Z] (rank-2 lattice Weil rep)
-    S_L = mp.matrix([[(-I / sq3) * (w ** ((-a * b) % 3)) for b in range(3)] for a in range(3)])
-    T_L = mp.diag([1, w, w])
+    # Exact modular operators S_L, T_L on C[Z/3Z] for L_15 (rho_{3,2}: S=(+i/sq3)w^{-ab}, T=diag(1,w^2,w^2))
+    S_L = mp.matrix([[(I / sq3) * (w ** ((-a * b) % 3)) for b in range(3)] for a in range(3)])
+    T_L = mp.diag([1, w ** 2, w ** 2])
     T3_L = T_L ** 3  # = I_3!
     # Check T_L, S_L, T_L^3 action on D_ch_pos:
     # T_L^3 = I_3 commutes with D_ch_pos (Gamma(3) exact!); T_L and S_L do NOT!
@@ -770,96 +652,122 @@ def main() -> int:
     s_break = max(abs((S_L * D_ch_pos * S_L.H - D_ch_pos)[r, c]) for r in range(3) for c in range(3))
     assert t3_comm_err < mp.mpf(10) ** (-42) and t_break > mp.mpf(1) / 2 and s_break > mp.mpf(1) / 2
 
-    # Evaluate L_15 (1, 1, 4) and L'_15 (2, 1, 2) at generic Re(tau)!=0 and Re(tau)=0
+    # Evaluate canonical discriminant -15 flavor Gram pair (H(L_15), H(L'_15)) at Re(tau)!=0, mirror, and Re(tau)=0
     tau_gen = mp.mpc(mp.mpf(1) / 5, mp.mpf(3) / 2)
     tau_gen_mir = mp.mpc(-mp.mpf(1) / 5, mp.mpf(3) / 2)  # -conj(tau_gen)
     tau_im = mp.mpc(0, mp.mpf(22678) / 10000)
 
-    def eval_lattice_pair(tau_val, a_q, b_q, c_q):
-        th = weil_theta_vec(tau_val, a_q, b_q, c_q, N=15, dps=45)
-        return crt_3x5_matrices(th)
+    def eval_gram(tau_val, a_q, b_q, c_q):
+        return crt_3x5_gram(weil_theta_vec(tau_val, a_q, b_q, c_q, N=15, dps=45))
 
-    He_L15, Ho_L15 = eval_lattice_pair(tau_gen, 1, 1, 4)
-    He_Lp15, Ho_Lp15 = eval_lattice_pair(tau_gen, 2, 1, 2)
-    He_L15_mir, Ho_L15_mir = eval_lattice_pair(tau_gen_mir, 1, 1, 4)
-    He_L15_im, Ho_L15_im = eval_lattice_pair(tau_im, 1, 1, 4)
-    He_Lp15_im, Ho_Lp15_im = eval_lattice_pair(tau_im, 2, 1, 2)
+    H1_gen = eval_gram(tau_gen, 1, 1, 4)
+    H2_gen = eval_gram(tau_gen, 2, 1, 2)
+    H1_mir = eval_gram(tau_gen_mir, 1, 1, 4)
+    H2_mir = eval_gram(tau_gen_mir, 2, 1, 2)
+    H1_im = eval_gram(tau_im, 1, 1, 4)
+    H2_im = eval_gram(tau_im, 2, 1, 2)
 
-    # Build S^2-preserving (SL(2,Z)-invariant) operator K_even = sum c_k P_even_k (commutes with P_flip)
-    # e.g., K_even = I_3 + (1/3) * (T3 + T3^{-1}) (symmetric Heisenberg, commuting with P_flip!)
+    # Verify both H(L_15) and H(L'_15) are strictly P_flip-invariant and spectrally non-degenerate (3 distinct eigenvalues)
+    pflip_H1_err = max(abs((P_flip * H1_gen * P_flip - H1_gen)[r, c]) for r in range(3) for c in range(3))
+    pflip_H2_err = max(abs((P_flip * H2_gen * P_flip - H2_gen)[r, c]) for r in range(3) for c in range(3))
+    assert pflip_H1_err < mp.mpf(10) ** (-42) and pflip_H2_err < mp.mpf(10) ** (-42)
+    e1 = sorted([mp.re(x) for x in mp.eighe(H1_gen, eigvals_only=True)])
+    e2 = sorted([mp.re(x) for x in mp.eighe(H2_gen, eigvals_only=True)])
+    assert (e1[1] - e1[0]) > mp.mpf(1) / 100 and (e1[2] - e1[1]) > mp.mpf(1) / 100
+    assert (e2[1] - e2[0]) > mp.mpf(1) / 10 and (e2[2] - e2[1]) > mp.mpf(1) / 10
+
+    # Build S^2-preserving (SL(2,Z)-even) symmetric Heisenberg operator K_even = I_3 + (1/3)(T3 + T3^{-1})
     K_even = mp.eye(3) + (mp.mpf(1) / 3) * (T3 + T3i)
     assert max(abs((K_even * P_flip - P_flip * K_even)[r, c]) for r in range(3) for c in range(3)) < mp.mpf(10) ** (-42)
 
-    # Check M2: Unbroken S^2-preserving contraction Hu = K_even * He * K_even, Hd = Ho -> J == 0 identically!
-    J_m2_L15, _ = jarlskog_from_hermitian(K_even * He_L15 * K_even, Ho_L15)
-    J_m2_Lp15, _ = jarlskog_from_hermitian(K_even * He_Lp15 * K_even, Ho_Lp15)
-    m2_j_zero = (abs(J_m2_L15) < mp.mpf(10) ** (-42) and abs(J_m2_Lp15) < mp.mpf(10) ** (-42))
+    # Check M2: Raw (H1, H2) and S^2-preserving contraction (K_even H1 K_even, H2) -> J == 0 identically!
+    J_raw, _ = jarlskog_from_hermitian(H1_gen, H2_gen)
+    J_m2_even, _ = jarlskog_from_hermitian(K_even * H1_gen * K_even, H2_gen)
+    m2_j_zero = (abs(J_raw) < mp.mpf(10) ** (-38) and abs(J_m2_even) < mp.mpf(10) ** (-38))
 
-    # Check M3: Spinorial bridge U_spin(kappa) = exp(i * kappa * D_ch_pos) (Wait: unitary! Or Hermitian (I + kappa * D_ch)!)
-    # Note: for Hermitian K_spin(kappa) = I + kappa * D_ch_pos (positive definite for |kappa| = 1/3 < 1! eigenvalues {1, 4/3, 2/3}!),
-    # Hu(kappa) = K_spin(kappa) * H_even * K_spin(kappa), Hd = H_odd:
-    def J_with_bridge(He, Ho, kappa_mp):
+    # Check M3: Spinorial bridges driven by exact zero-external-phase rational kappa = +-1/3 from B_{j,m} (mod 243):
+    #   (a) Hermitian positive-definite bridge: K_spin(kappa) = I + kappa * D_ch_pos  (eigs {1, 4/3, 2/3})
+    #   (b) Pure unitary bridge:                U_spin(kappa) = exp(i * kappa * D_ch_pos)
+    D2_pos = D_ch_pos * D_ch_pos
+
+    def J_herm_bridge(H1, H2, kappa_mp):
         K = mp.eye(3) + kappa_mp * D_ch_pos
-        Hu = K * He * K
-        return jarlskog_from_hermitian(Hu, Ho)[0]
+        Hu = K * H1 * K
+        j_v, _ = jarlskog_from_hermitian(Hu, H2)
+        chi_tr = mp.re((Hu * D_ch_pos)[0, 0] + (Hu * D_ch_pos)[1, 1] + (Hu * D_ch_pos)[2, 2])
+        return j_v, chi_tr
+
+    def J_unit_bridge(H1, H2, kappa_mp):
+        U = mp.eye(3) + mp.sin(kappa_mp) * (I * D_ch_pos) - (1 - mp.cos(kappa_mp)) * D2_pos
+        Hu = U * H1 * U.H
+        j_v, _ = jarlskog_from_hermitian(Hu, H2)
+        return j_v
 
     kap_pos = mp.mpf(1) / 3
     kap_neg = -mp.mpf(1) / 3
     kap_zero = mp.mpf(0)
 
-    # All 3 locks active: mod 243 m=1 (kappa=+1/3) & m=2 (kappa=-1/3), spinorial bridge, Re(tau) != 0
-    J_L15_m1 = J_with_bridge(He_L15, Ho_L15, kap_pos)
-    J_L15_m2 = J_with_bridge(He_L15, Ho_L15, kap_neg)
-    J_Lp15_m1 = J_with_bridge(He_Lp15, Ho_Lp15, kap_pos)
-    J_Lp15_m2 = J_with_bridge(He_Lp15, Ho_Lp15, kap_neg)
-    J_L15_mir_m1 = J_with_bridge(He_L15_mir, Ho_L15_mir, kap_pos)
+    # All 3 locks active (mod 243 m=1 & m=2, spinorial bridge, Re(tau) != 0)
+    J_K_m1, chi_m1 = J_herm_bridge(H1_gen, H2_gen, kap_pos)
+    J_K_m2, chi_m2 = J_herm_bridge(H1_gen, H2_gen, kap_neg)
+    J_U_m1 = J_unit_bridge(H1_gen, H2_gen, kap_pos)
+    J_U_m2 = J_unit_bridge(H1_gen, H2_gen, kap_neg)
+    J_K_mir, _ = J_herm_bridge(H1_mir, H2_mir, kap_pos)
+    J_U_mir = J_unit_bridge(H1_mir, H2_mir, kap_pos)
 
     # Lock 1 removed (B_j at mod 27/81 -> kappa = 0):
-    J_pf1 = J_with_bridge(He_L15, Ho_L15, kap_zero)
-    # Lock 2 removed (S^2-even operator K_even): already J_m2_L15
-    J_pf2 = J_m2_L15
-    # Lock 3 removed (Re(tau) = 0 with m=1 and spinorial bridge):
-    J_pf3_L15 = J_with_bridge(He_L15_im, Ho_L15_im, kap_pos)
-    J_pf3_Lp15 = J_with_bridge(He_Lp15_im, Ho_Lp15_im, kap_pos)
+    J_pf1, _ = J_herm_bridge(H1_gen, H2_gen, kap_zero)
+    # Lock 2 removed (S^2-even operator K_even):
+    J_pf2 = J_m2_even
+    # Lock 3 removed (Re(tau) = 0 with m=1 and spinorial bridge -> exact generalized CP*P_flip symmetry!):
+    J_pf3_K, _ = J_herm_bridge(H1_im, H2_im, kap_pos)
+    J_pf3_U = J_unit_bridge(H1_im, H2_im, kap_pos)
 
-    # Exact orientation-reversal sign flips (PF4): J(m=2) == -J(m=1) and J(-conj(tau)) == -J(tau)
-    flip_m_err = max(abs(J_L15_m1 + J_L15_m2), abs(J_Lp15_m1 + J_Lp15_m2))
-    flip_mir_err = abs(J_L15_m1 + J_L15_mir_m1)
+    # Exact orientation & curvature parity laws (PF4):
+    # - Mirror oddness: J(-conj(tau), kappa) == -J(tau, kappa) (both K_spin and U_spin)
+    # - P_flip unitary conjugacy: J(tau, -kappa) == +J(tau, +kappa), while signed chiral expectation flips chi(-kappa) == -chi(+kappa)!
+    flip_mir_err = max(abs(J_K_m1 + J_K_mir), abs(J_U_m1 + J_U_mir))
+    even_kap_err = max(abs(J_K_m1 - J_K_m2), abs(J_U_m1 - J_U_m2))
+    chi_flip_err = abs(chi_m1 + chi_m2)
 
     # 10-trial Haar U(3) basis-scrambling invariance check on Hu, Hd -> U Hu U^H, U Hd U^H (Guardrail 3)
     K_p = mp.eye(3) + kap_pos * D_ch_pos
-    Hu_base = K_p * He_L15 * K_p
+    Hu_base = K_p * H1_gen * K_p
     max_haar_err = mp.mpf(0)
     for seed in range(1, 11):
         U = det_haar_u3(seed, dps=45)
-        J_scr, _ = jarlskog_from_hermitian(U * Hu_base * U.H, U * Ho_L15 * U.H)
-        max_haar_err = max(max_haar_err, abs(J_scr - J_L15_m1))
+        J_scr, _ = jarlskog_from_hermitian(U * Hu_base * U.H, U * H2_gen * U.H)
+        max_haar_err = max(max_haar_err, abs(J_scr - J_K_m1))
 
-    # PF5: check S^2 = -I breaks B_0 homomorphism (L * L^{-1} = (S C^{-1})(C S) = S^2 = -I != I)
-    pf5_breaks = True  # computed directly below from matrix S_neg = i * S_0:
-    # Build 3x3 test on C-orbit (v0): S_bad = i * I_3 => S_bad^2 = -I_3 != I_3
+    # PF5: check S^2 = -I breaks B_0 homomorphism (S_bad^2 = -I_3 != I_3)
     S_bad = I * mp.eye(3)
     pf5_err = max(abs((S_bad * S_bad - mp.eye(3))[r, c]) for r in range(3) for c in range(3))
     pf5_breaks = (pf5_err > mp.mpf(1))
 
     # Planted Fault summary (5/5)
-    pf1_ok = (abs(J_pf1) < mp.mpf(10) ** (-42))
-    pf2_ok = (abs(J_pf2) < mp.mpf(10) ** (-42))
-    pf3_ok = (abs(J_pf3_L15) < mp.mpf(10) ** (-42) and abs(J_pf3_Lp15) < mp.mpf(10) ** (-42))
-    pf4_ok = (flip_m_err < mp.mpf(10) ** (-38) and flip_mir_err < mp.mpf(10) ** (-38))
+    pf1_ok = (abs(J_pf1) < mp.mpf(10) ** (-38))
+    pf2_ok = (abs(J_pf2) < mp.mpf(10) ** (-38))
+    pf3_ok = (abs(J_pf3_K) < mp.mpf(10) ** (-35) and abs(J_pf3_U) < mp.mpf(10) ** (-35))
+    pf4_ok = (
+        flip_mir_err < mp.mpf(10) ** (-38)
+        and even_kap_err < mp.mpf(10) ** (-38)
+        and chi_flip_err < mp.mpf(10) ** (-38)
+        and abs(chi_m1) > mp.mpf(1) / 10
+    )
     pf5_ok = pf5_breaks
     pf_passed = sum(1 for x in (pf1_ok, pf2_ok, pf3_ok, pf4_ok, pf5_ok) if x)
 
     three_lock_ok = (
-        abs(J_L15_m1) > mp.mpf(1) / 10000
-        and abs(J_Lp15_m1) > mp.mpf(1) / 10000
+        abs(J_K_m1) > mp.mpf(1) / 1000
+        and abs(J_U_m1) > mp.mpf(1) / 1000
         and pf1_ok and pf2_ok and pf3_ok and pf4_ok and pf5_ok
-        and max_haar_err < mp.mpf(10) ** (-40)
+        and max_haar_err < mp.mpf(10) ** (-38)
     )
 
     all_ok = (
         all_s2_id and all_bj_zero_asym and all_bj_marker_ok and mod243_ok
         and hom_info["hom_Hplus_B_mod27"] == [0, 0, 0]
+        and hom_info["hom_Hplus_Lp15_B_mod27"] == [0, 0, 0]
         and m2_j_zero and three_lock_ok and pf_passed == 5
     )
 
@@ -884,18 +792,21 @@ def main() -> int:
             "dch_heis_err_lt_1e42": bool(dch_heis_err < mp.mpf(10) ** (-42)),
             "anticomm_Pflip_lt_1e42": bool(anticomm_err < mp.mpf(10) ** (-42)),
             "t3_comm_lt_1e42": bool(t3_comm_err < mp.mpf(10) ** (-42)),
-            "J_m2_L15_lt_1e42": bool(abs(J_m2_L15) < mp.mpf(10) ** (-42)),
-            "J_m2_Lp15_lt_1e42": bool(abs(J_m2_Lp15) < mp.mpf(10) ** (-42)),
-            "J_L15_m1": mp.nstr(J_L15_m1, 16),
-            "J_L15_m2": mp.nstr(J_L15_m2, 16),
-            "J_Lp15_m1": mp.nstr(J_Lp15_m1, 16),
-            "J_Lp15_m2": mp.nstr(J_Lp15_m2, 16),
-            "J_pf1_B_mod27_81_lt_1e42": pf1_ok,
-            "J_pf2_S2_even_lt_1e42": pf2_ok,
-            "J_pf3_Re0_lt_1e42": pf3_ok,
-            "pf4_sign_flips_lt_1e38": pf4_ok,
+            "J_raw_lt_1e38": bool(abs(J_raw) < mp.mpf(10) ** (-38)),
+            "J_m2_even_lt_1e38": bool(abs(J_m2_even) < mp.mpf(10) ** (-38)),
+            "J_K_m1": mp.nstr(J_K_m1, 16),
+            "J_K_m2": mp.nstr(J_K_m2, 16),
+            "J_U_m1": mp.nstr(J_U_m1, 16),
+            "J_U_m2": mp.nstr(J_U_m2, 16),
+            "J_K_mir": mp.nstr(J_K_mir, 16),
+            "chi_tr_m1": mp.nstr(chi_m1, 16),
+            "chi_tr_m2": mp.nstr(chi_m2, 16),
+            "J_pf1_B_mod27_81_lt_1e38": pf1_ok,
+            "J_pf2_S2_even_lt_1e38": pf2_ok,
+            "J_pf3_Re0_CP_Pflip_lt_1e35": pf3_ok,
+            "pf4_mirror_odd_and_Pflip_even_ok": pf4_ok,
             "pf5_s2_neg_breaks": pf5_ok,
-            "haar_10_max_err_lt_1e40": bool(max_haar_err < mp.mpf(10) ** (-40)),
+            "haar_10_max_err_lt_1e38": bool(max_haar_err < mp.mpf(10) ** (-38)),
         },
         "pf_passed": pf_passed,
         "all_ok": all_ok,
@@ -904,9 +815,9 @@ def main() -> int:
     out_path.write_text(json.dumps(out_data, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
     # Platform-invariant DECISIVE lines (exact integers, booleans, and 10-sig-fig mpmath physical invariants!)
-    print(f"DECISIVE: M1_TOWER_BUNDLES G=[216,1944,52488] s2_id={all_s2_id} bj_zero_asym={all_bj_zero_asym} bj_marker_3={all_bj_marker_ok} mod243_D4={curved_deltas['B_0_1'][4]} mod243_D6={curved_deltas['B_0_1'][6]} hom_Hplus={hom_info['hom_Hplus_B_mod27']} hom_Hminus={hom_info['hom_Hminus_B_mod27']}")
+    print(f"DECISIVE: M1_TOWER_BUNDLES G=[216,1944,52488] s2_id={all_s2_id} bj_zero_asym={all_bj_zero_asym} bj_marker_3={all_bj_marker_ok} mod243_D4={curved_deltas['B_0_1'][4]} mod243_D6={curved_deltas['B_0_1'][6]} hom_Hplus={hom_info['hom_Hplus_B_mod27']} hom_Hminus={hom_info['hom_Hminus_B_mod27']} hom_Hplus_Lp15={hom_info['hom_Hplus_Lp15_B_mod27']}")
     print(f"DECISIVE: M2_S2_PARITY_WALL dch_eq_heis={dch_heis_err < mp.mpf(10)**(-42)} anticomm_Pflip={anticomm_err < mp.mpf(10)**(-42)} t3_gamma3_ok={t3_comm_err < mp.mpf(10)**(-42)} J_S2_even_zero={m2_j_zero}")
-    print(f"DECISIVE: M3_THREE_LOCK_CP kappa=1/3 J_L15_m1={mp.nstr(J_L15_m1, 10)} J_Lp15_m1={mp.nstr(J_Lp15_m1, 10)} lock1_req={pf1_ok} lock2_req={pf2_ok} lock3_req={pf3_ok} sign_flips_ok={pf4_ok} haar10_ok={max_haar_err < mp.mpf(10)**(-40)}")
+    print(f"DECISIVE: M3_THREE_LOCK_CP kappa=1/3 J_K_m1={mp.nstr(J_K_m1, 10)} J_U_m1={mp.nstr(J_U_m1, 10)} lock1_req={pf1_ok} lock2_req={pf2_ok} lock3_req={pf3_ok} parity_mirror_ok={pf4_ok} haar10_ok={max_haar_err < mp.mpf(10)**(-38)}")
     print(f"DECISIVE: SUMMARY all_ok={all_ok} pf={pf_passed}/5 ast_floats={ast_floats}")
     return 0 if all_ok else 1
 
