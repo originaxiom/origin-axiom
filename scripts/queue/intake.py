@@ -196,6 +196,39 @@ def _file_commit(root, rel):
     return r.stdout.strip() or "(no commit)"
 
 
+# ADDED 2026-11-29 (main's M88, R90-1): a seat withdraws its own card. The schema's WITHDRAWN is the card's own seat's move
+# alone, and the queue's branch is the runner's, so the seat writes its word on its own branch, the one the card was filed
+# from: relays/claims/WITHDRAW_<card id>.json, {"card", "path", "why"}. A card of main's own is withdrawn by the file on
+# main, which only main pushes to. The round reads the file at the branch's head and makes the move, its entry naming
+# the card's own seat as the one who moved it, the file and its commit; a file on any other branch is not read.
+WITHDRAW_KEYS = ("card", "path", "why")
+
+
+def withdraw_path(cid):
+    return "relays/claims/WITHDRAW_%s.json" % cid
+
+
+def withdrawal(root, rec, cid):
+    """(the seat's withdrawal of its card, read on the card's own branch, or None; its commit; problems)"""
+    rel, ref = withdraw_path(cid), "origin/%s" % rec["branch"]
+    r = subprocess.run(["git", "show", "%s:%s" % (ref, rel)], cwd=root, capture_output=True, text=True)
+    if r.returncode != 0:
+        return None, None, []
+    c = subprocess.run(["git", "log", "-1", "--format=%h", ref, "--", rel], cwd=root, capture_output=True, text=True)
+    try:
+        w = json.loads(r.stdout)
+    except ValueError:
+        return None, c.stdout.strip(), ["%s on %s is not JSON" % (rel, rec["branch"])]
+    bad = []
+    if not isinstance(w, dict) or tuple(sorted(w)) != WITHDRAW_KEYS:
+        return None, c.stdout.strip(), ["%s holds exactly %s" % (rel, ", ".join(WITHDRAW_KEYS))]
+    if w["card"] != cid or w["path"] != rec["card_path"]:
+        bad.append("it names %s %s, but %s is %s" % (w["card"], w["path"], cid, rec["card_path"]))
+    if not isinstance(w["why"], str) or len(w["why"].strip()) < 12:
+        bad.append("it says no reason")
+    return (None if bad else w), c.stdout.strip(), bad
+
+
 def read_offers(path=OFFERS):
     """({(the card's branch, its path): {"code", "branch"} of the peer}, problems): main's queue/OFFERS.json. Its form:
     {"note": ..., "offers": [{"branch": <the card's branch>, "path": <the card's path>,
@@ -603,6 +636,21 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         else:
             report.append("%s at banking: %s" % (cid, "; ".join("%s: %s" % (v, "; ".join(g["reasons"]))
                                                              for v, g in sorted(got.items()) if not g["ok"])))
+    # main's M88: a seat's withdrawal of its own card, read on the card's own branch
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        if "WITHDRAWN" not in QS.MOVES.get(rec["status"], ()):
+            continue
+        w, commit, why = withdrawal(root, rec, cid)
+        if why:
+            report.append("%s: its withdrawal is refused: %s" % (cid, "; ".join(why)))
+            continue
+        if w is None:
+            continue
+        rec["history"].append({"at": at, "status": "WITHDRAWN", "by": rec["seat_code"], "note": (
+            "withdrawn by its own seat in %s on %s at %s: %s" % (withdraw_path(cid), rec["branch"], commit, w["why"]))[:2000]})
+        rec["status"] = "WITHDRAWN"
+        report.append("%s WITHDRAWN by its own seat (%s on %s at %s)" % (cid, withdraw_path(cid), rec["branch"], commit))
     # main's M87 B: a split is settled by main's file on main, the round making the move
     settled, bad = read_settlements(settlements_file or SETTLEMENTS)
     report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]

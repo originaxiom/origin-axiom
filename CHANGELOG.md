@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)
+
+- **`scripts/queue/intake.py`:** a seat withdraws its card by `relays/claims/WITHDRAW_<card id>.json` on the card's own
+  branch (main's own card: on main), holding exactly its card, path and why. Each round reads it at the branch's head and
+  moves the card to WITHDRAWN from any status that is not final, the entry's mover being the card's own seat, its note
+  naming the file, the branch and the commit. A file on another branch is not read; one that names another card or path,
+  or gives no reason, moves nothing, the report saying why. Main's Q0052 (R90-2) can now be withdrawn this way.
+- **Tests** in `tests/test_queue_withdraw.py`; each rule, taken out, fails a test. The queue's README and the seats'
+  README say how.
+
 ## S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
 
 - Each was planted first as a failing case in `tests/test_queue_review90.py`, then mended:

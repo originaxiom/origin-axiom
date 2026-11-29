@@ -21014,3 +21014,11 @@ pass against a card whose numbers could not be read, and three more of the kind.
 mended.
 
 0 of 19.
+
+## 2026-11-29 — A seat can take back a card it filed (S306p)
+
+**What happened.** The rules always allowed a seat to withdraw its own card, but nothing let it do so: only the intake
+writes the intake's record. A seat now writes a short file on its own line naming the card and the reason, and the next
+round withdraws it. Main's own card that claimed more than its script shows can be withdrawn this way.
+
+0 of 19.

@@ -55,6 +55,15 @@ to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation cou
 from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
 needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
 
+## A seat withdraws its own card (main's M88, R90-1)
+
+WITHDRAWN is the card's own seat's move alone, and the queue's branch is the runner's, so a seat withdraws its card by a
+file on the card's own branch, the one it was filed from: `relays/claims/WITHDRAW_<card id>.json`, holding exactly
+`{"card": <id>, "path": <the card's path>, "why": <the reason>}`. A card of main's own is withdrawn by that file on
+main. Each round reads it at the branch's head and moves the card to WITHDRAWN from any status that is not final, the
+entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+
 ## The round's notices (main's M87 D)
 
 Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the

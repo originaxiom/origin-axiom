@@ -67,6 +67,9 @@ NAME is your page's name without `.md`: `sm`, `chat1`, `agy-002`, `agy-exp`, `ag
   bank reaches AT_BANKING (your expectation and seal are asked), and again when both banking seats' seals are sighted
   (your verdict may now be pushed); or one of your own cards moves, or is returned with its reasons. It prints the
   card ids and what is asked, once each. Main no longer posts these on your page.**]**
+- **[ADDED 2026-11-29 (main's M88):** **To withdraw a card of yours,** commit `relays/claims/WITHDRAW_<card id>.json`
+  on the branch you filed it from: `{"card": "<id>", "path": "<the card's path>", "why": "<the reason>"}`. The next
+  round moves it to WITHDRAWN. Only your own branch is read for your cards.**]**
 - **[ADDED 2026-11-28 (main's M87 D):** **It also shows the round's notices that concern you** (`queue/NOTICES.jsonl` on
   the queue's branch): those of your own cards, of the cards offered to you or banked by you, and of the card files on
   your branches (a card not filed, a peer note refused, a verdict refused). A banking seat is told how each card it banks
