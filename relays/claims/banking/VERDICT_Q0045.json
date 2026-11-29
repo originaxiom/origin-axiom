@@ -1,0 +1,21 @@
+{
+ "card": "Q0045",
+ "card_commit": "9aa044b5a5636222febe5b10016dc32ad1adb215",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided by a banking seat's own computation as filed. Its decisive count, f(d) = 2 on all 3 328 rows, reads the gradients of FR-FIB's ten outputs computed by main's own frame code as the card's folder copies it verbatim; recomputing them with code that shares nothing means building FR-FIB's branches and frame C (B1825, B1691, B1667), which the card does not define (K4). What it fixes I checked, and it is arithmetic only: 8 distinct lines x 2 values of tau x 208 rows = 3 328, and rank 2 among ten functions of two variables leaves 8 relations (my control, which changes the number of variables, is correspondingly thin). What would make it decidable: frame C and FR-FIB's branch construction written out or pinned (K10). Scope (K9): 'f(d) = 2 on the sampled rows', as the card says; a sampled rank does not give the rank on FR-FIB's whole branch set.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0045_rows.py",
+  "sha256": "03a92d225a274dad",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0045_rows.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0045_rows.py --control"
+ },
+ "decisive": {
+  "lines": 1,
+  "sha256": "8fefcc1d033f123f"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

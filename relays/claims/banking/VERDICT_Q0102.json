@@ -1,0 +1,21 @@
+{
+  "card": "Q0102",
+  "card_commit": "64429c5d679ff385f6c81d97f19466e27508e14b",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: what I could rebuild holds, but the card's central statements live on 72-dimensional Clifford-Mackey summands over Q_216 that it describes and indexes, (m, c_2), without a construction I could rebuild and check within this card. Recomputed with my own code: in Q[<C, sigma>] = Q[S_3], with R = sigma C, L = sigma C^2, X = C sigma C, W_6 = 9 Pi_0 sigma Pi_0 - sum_r C^r sigma C^-r exactly, and Pi_0 W_+ Pi_0 = 3 Pi_0 sigma Pi_0 = Pi_0 W_- Pi_0. The orbits of (3,3,3) mod 2, 4, 8, 16 have 4, 4, 16, 64 points; on O_2 and O_4, C has one fixed point and <L, R> has order 12 (transitive, A_4). O_5 has 40 points with sector dimensions [14, 13, 13], and none of the 13 charged roots meets the halved neutral spectrum. On Weil(5, 1), S_5^2 = P_inv with trace 1 and C_5^3 = I; the +1 and -1 blocks of S_5^2 carry C_5-charges [1, 1, 1] and [0, 1, 1], so tensoring [26, 23, 23] gives [72, 72, 72] and [46, 49, 49]. kappa(J_Theta(omega)) = 2.423250096 lies in its bracket below 3, and exp(n pi sqrt 3) = 230.76, 53252.30, 12288743.98 for n = 1, 2, 3 lie in theirs. The control, X = C sigma C^-1 in place of C sigma C, breaks the ring identity (the projected identity still holds) and exits 1. Not rechecked: the summands B_{0,1}^act and the eight others, the ranks of H_1, H_2, K_skew and its polynomials Q_K, R_K1, R_K2, the cubic traces -3^12 and the j-multiplet cancellation, and the condition numbers of Y_a. Frozen bases of the summands (or the 72 x 72 matrices of Y_1, Y_2 on them) would let a banking seat decide those parts.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0102_ring.py",
+    "sha256": "bb8d87fa64f57ed0",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0102_ring.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0102_ring.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "e1f7f70fecc70b56"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

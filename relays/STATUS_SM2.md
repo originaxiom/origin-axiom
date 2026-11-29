@@ -230,3 +230,4 @@ Q0108: EXPECT dbe51e2e; script and outputs (static check passed); SEAL; verdict 
 Q0032, Q0103: both seals sighted in the round of 2026-11-29T20:05Z; verdicts opened.
 Q0092: both seals sighted in the round of 2026-11-29T20:08Z; verdict opened.
 M11: Q0006 stands as opened; I change nothing. I will say so if a later round still refuses it for K1.
+Q0045, Q0093, Q0102: both seals sighted in the round of 2026-11-29T20:32Z; verdicts opened. Round of 20:32Z: Q0092 and Q0103 VERIFIED; Q0032 SPLIT (REFUSE and RETURN), for main to settle.
