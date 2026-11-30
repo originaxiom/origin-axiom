@@ -845,3 +845,12 @@
 {"at": "2026-11-30T01:54:04Z", "branch": null, "card": "Q0122", "text": "Q0122 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-30T01:54:04Z", "branch": null, "card": "Q0122", "text": "Q0122 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-30T02:23:15Z", "branch": null, "card": "Q0122", "text": "Q0122 at banking: seals sighted: V1 not yet, V2 at 2026-11-30T02:23:15Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0125", "text": "Q0125: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-25_whole_instrument_m12_covariance_and_cube_churn.md (found on its branch; refiles Q0095, Q0065)"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0095", "text": "Q0095 is refiled by Q0125, and is not taken further"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0065", "text": "Q0065 is refiled by Q0125, and is not taken further"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0126", "text": "Q0126: origin/agy-002/verify relays/claims/CLAIM_2026-11-30_a2_common_2o2t_spin_cover_and_s447_refiled.md (found on its branch; refiles Q0124)"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0124", "text": "Q0124 is refiled by Q0126, and is not taken further"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0125", "text": "Q0125 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0126", "text": "Q0126 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0125", "text": "Q0125 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0126", "text": "Q0126 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
