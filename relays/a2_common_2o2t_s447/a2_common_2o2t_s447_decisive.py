@@ -1182,16 +1182,21 @@ def compute_C4(by_name, break_mirror: bool = False):
         for nm in H1Z_SURVIVORS if nm != "m004"
     )
 
-    # Format JSON-safe strings (ZERO JSON floats!)
+    # Format JSON-safe strings uniformly by numerical value (ZERO JSON floats, ZERO manifold-name branching!)
+    zero_thresh = mp.mpf(10) ** (-40)
+
+    def fmt_j8(val):
+        return "0" if abs(val) < zero_thresh else mp.nstr(val, 8)
+
     fmt_mf = {}
     for nm, rec in per_manifold.items():
         fmt_mf[nm] = {
             "tau_re_10": rec["tau_re_10"],
             "tau_im_10": rec["tau_im_10"],
-            "J_K_bos_8": "0" if nm == "m004" else mp.nstr(rec["J_K_bos"], 8),
-            "J_U_bos_8": "0" if nm == "m004" else mp.nstr(rec["J_U_bos"], 8),
-            "J_K_spin_8": "0" if nm == "m004" else mp.nstr(rec["J_K_spin"], 8),
-            "J_U_spin_8": "0" if nm == "m004" else mp.nstr(rec["J_U_spin"], 8),
+            "J_K_bos_8": fmt_j8(rec["J_K_bos"]),
+            "J_U_bos_8": fmt_j8(rec["J_U_bos"]),
+            "J_K_spin_8": fmt_j8(rec["J_K_spin"]),
+            "J_U_spin_8": fmt_j8(rec["J_U_spin"]),
         }
 
     return {

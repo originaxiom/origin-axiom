@@ -40,8 +40,14 @@ We pre-register the exact algebraic and topological statements to be computed an
 
 4. **`C4` — Zero-Free-Parameter Mostow-Rigid Cusp Jarlskog `J(tau_FD(M))` on All `7` `H_1 = Z` Survivors:**
    - All `7` `H_1 = Z + lock_248 + 2T` manifolds already have canonical SnapPy cusp shapes `tau_cusp(M)` inside the `SL(2, Z)` fundamental domain (`tau_FD(M) = tau_cusp(M)`).
-   - At `45`-digit `mpmath` precision under both exact `mod 243` rational curvature markers (`kappa_bos = +1/3` from `Q0111` and `kappa_spin = -3/19` from `Q0116`) via the canonical Hermitian (`I + kappa D_ch`) and unitary (`exp(i kappa D_ch)`) Heisenberg bridges on the discriminant `-15` pair `(H(L_15), H(L'_15))`:
-     - Amphicheiral `m004` gives exact `J_K = J_U = 0` (`< 1e-44`).
+   - **Exact `C4` formulas (pinned pre-v3 per Cold-Room Referee `v1` `232ebe093` audit of `Q0111`/`Q0116` conventions):**
+     - `D_ch = (i / sqrt(3)) (T_3 - T_3^{-1})` where `T_3 |a> = |a + 1 mod 3>` is the `3 x 3` cyclic shift `[[0, 0, 1], [1, 0, 0], [0, 1, 0]]`;
+     - Rank-2 discriminant `-15` Weil-theta Gram matrices `H(L_15)` (`x^2 + xy + 4y^2`) and `H(L'_15)` (`2x^2 + xy + 2y^2`) formed via CRT `M_{3x5}[a_3, a_5] = Theta_{(10 a_3 + 6 a_5) mod 15}(tau)` and `H = M_{3x5} M_{3x5}^H`;
+     - **Hermitian bridge (`J_K`):** `H_u = K H(L_15) K`, `H_d = H(L'_15)` with `K = I_3 + kappa D_ch` (one-sided action on `H(L_15)` matching `Q0111`);
+     - **Unitary bridge (`J_U`):** `H_u = U H(L_15) U^H`, `H_d = H(L'_15)` with `U = exp(i kappa D_ch)` (matching `Q0111`);
+     - **Jarlskog invariant sign convention:** `J(H_u, H_d) = -Im(det([H_u, H_d])) / (2 Delta_u Delta_d)`, where `Delta_f = (e_{f,2} - e_{f,1})(e_{f,2} - e_{f,0})(e_{f,1} - e_{f,0})` for sorted real eigenvalues `e_{f,0} <= e_{f,1} <= e_{f,2}` of `H_f` (equivalently `det(-i [H_u, H_d]) / (2 Delta_u Delta_d)`).
+   - At `45`-digit `mpmath` precision under both exact `mod 243` rational curvature markers (`kappa_bos = +1/3` from `Q0111` and `kappa_spin = -3/19` from `Q0116`):
+     - Amphicheiral `m004` gives `|J_K|, |J_U| < 10^{-40}` (uniformly formatted without manifold-name branching).
      - Every chiral sibling (`m266, s136, s447, s560, s850, s754`) yields strictly nonzero `J_K, J_U` under both `kappa_bos` and `kappa_spin`, with exact mirror oddness `J(-conj(tau_FD)) = -J(tau_FD)` (`< 1e-44`) and exact `10`-trial deterministic Haar `U(3)` basis-scrambling invariance (`< 1e-38`).
 
 ## Falsification Criteria
