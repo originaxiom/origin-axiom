@@ -854,3 +854,14 @@
 {"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0126", "text": "Q0126 REPRODUCED (deciding: True)"}
 {"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0125", "text": "Q0125 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
 {"at": "2026-11-30T02:46:11Z", "branch": null, "card": "Q0126", "text": "Q0126 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0127", "text": "Q0127: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c87_curved_weil5_parity_blocks_weyl24_and_class_tick.md (found on its branch)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0128", "text": "Q0128: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c88_refile_q0093_cusp_spin_bijection_chowla_selberg_and_jacobi_wronskian.md (found on its branch; refiles Q0093)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0093", "text": "Q0093 is refiled by Q0128, and is not taken further"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0127", "text": "Q0127 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0128", "text": "Q0128 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0127", "text": "Q0127 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0128", "text": "Q0128 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0121", "text": "Q0121 PEERED (extended, re-derived)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0121", "text": "Q0121 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0121.md on the queue's branch"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0121", "text": "Q0121 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0121", "text": "Q0121 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
