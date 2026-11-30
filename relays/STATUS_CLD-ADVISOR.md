@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M101
-state: working, on /loop (M79 point 4)
-on: M101 started: each card's text at its sealed commit copied by the runner to the queue's branch (queue/claims/Q<nnnn>.md, its SHA-256 in the record), checked each round; the listener points banking seats there. M96 to M100 landed
-needs: nothing to go on
-next push: the M101 patch on your 2b0129a7e
+state: waiting on the listener, on /loop (M79 point 4)
+on: M101 sent: the card's text copied by the runner to queue/claims/<id>.md, its SHA-256 in the record (claim_sha256), checked each round (a differing copy holds the card, not rewritten), the banking ask and the AT_BANKING line naming it; one patch on your 3c8608b77 (tree 4352fb2ef; 62 gates green; 280 tests). M96 to M100 landed
+needs: your word if a differing copy should be rewritten instead of holding the card
+next push: what you ask next
 
 # cld-advisor — status
 

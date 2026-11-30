@@ -1,0 +1,456 @@
+From 9888f5d47309d6d0fe89c27da17a7bd32546d6cf Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 23:53:07 +0000
+Subject: [PATCH] S306p the card's text on the queue's branch, so banking seats
+ never fetch a producer's branch (the framework's thin path; P-885; main's
+ M101)
+
+sm3, a cloud banking seat, could not fetch the producers' branches to read its routed cards. Each round now copies each
+card's text at its sealed commit to queue/claims/<id>.md on the queue's branch, its SHA-256 in the record as
+claim_sha256 (optional, given once, never changed); a copy that differs from the commit, or a record whose SHA-256 is
+not the commit's, holds the card that round and is said, not rewritten. The listener's banking ask and the round's
+AT_BANKING line name the copy. Seven tests; each of nine rules, taken out, fails one.
+---
+ CHANGELOG.md                    |  14 ++++
+ PROGRESS_LOG.md                 |   8 +++
+ docs/roles/BANKING.md           |   4 +-
+ docs/views/CONTEXT_RECOVERY.md  |   2 +-
+ docs/views/THE_SPINE.md         |   3 +-
+ queue/README.md                 |  12 ++++
+ scripts/queue/custody.py        |   3 +
+ scripts/queue/intake.py         |  58 ++++++++++++++++-
+ scripts/queue/queue_schema.py   |   8 ++-
+ scripts/seats/listen.py         |   4 +-
+ tests/test_queue_claims_copy.py | 111 ++++++++++++++++++++++++++++++++
+ tests/test_queue_intake.py      |   4 +-
+ 12 files changed, 222 insertions(+), 9 deletions(-)
+ create mode 100644 tests/test_queue_claims_copy.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 1dc9fedf2..d34403c02 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,19 @@
+ # Changelog
+ 
++## S306p THE CARD'S TEXT ON THE QUEUE'S BRANCH, SO BANKING SEATS NEVER FETCH A PRODUCER'S BRANCH (the framework's thin path; P-885; main's M101) (2026-11-30)
++
++- **Found:** the new banking seat, sm3, a cloud seat, could not fetch the producers' branches to read its routed claim
++  cards: its session refused it as access to another seat's work.
++- **The copy:** each round copies each card's text, as it stands at the card's sealed commit, to `queue/claims/<id>.md`
++  on the queue's branch. It records the text's SHA-256 in the card's record as `claim_sha256`, an optional field given
++  once and never changed (custody). A refile has its own copy.
++- **Checked each round:** a copy that differs from the commit, or a record whose `claim_sha256` is not the commit's,
++  holds the card (no move that round). The report says why, and the copy is not rewritten.
++- **Pointed to:** the listener's ask to a banking seat and the round's AT_BANKING line name the copy. `queue/README.md`
++  and `docs/roles/BANKING.md` say where to read it.
++- **The tests:** `tests/test_queue_claims_copy.py`, seven. Each of nine rules, taken out, fails one. The intake's test of
++  the command's write line changed with it, with a dated note.
++
+ ## S306p MAIN'S PLAN FOR THE ROADMAP ROUND (2026-11-30)
+ 
+ - **`relays/ROADMAP_2026-11-30_MAIN.md`:** main's endgame plan in the round's seven sections, written before reading the
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 0516b54dd..09c00c8e6 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21239,3 +21239,11 @@
+ Main wrote its plan in the shared form before reading the seats': the deciding step is whether each chosen joint can be
+ removed by principle, and the likelier ending is a statement of the structure and the count.
+ 
++## 2026-11-30 — A checking seat reads the card it checks in the queue itself (S306p)
++
++**What happened.** A new checking seat could not read the cards it was given. They stood on other seats' branches, and
++its working session would not open another seat's work. The queue now keeps its own copy of each card's text, exactly
++as it was when filed, with a fingerprint in the card's record. It checks the copy every round and points the checking
++seats to it.
++
++0 of 19.
+diff --git a/docs/roles/BANKING.md b/docs/roles/BANKING.md
+index 64a48f9c7..f338861c4 100644
+--- a/docs/roles/BANKING.md
++++ b/docs/roles/BANKING.md
+@@ -7,7 +7,9 @@
+ 
+ - **Only cards that decide something,** already REPRODUCED at intake: a card that moves a register row, a law-map row or a
+   scoreboard code.
+-- **For each card:** the card, its decisive script and output, and the intake's record check. Nothing else of the record but the arcs and rows the card names as its premises on main.
++- **For each card:** the card, its decisive script and output, and the intake's record check. [ADDED 2026-11-30, main's
++  M101] Read the card at `queue/claims/<card id>.md` on the queue's branch, the runner's copy of it at its sealed commit;
++  you never fetch the producer's branch. Nothing else of the record but the arcs and rows the card names as its premises on main.
+ - **Not:** the peer's note, the other banking seat's verdict, the producer's discussion, or the plant ledger.
+ 
+ ## What you deliver
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index eb5444eca..c5adcd3bc 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE CARD'S TEXT ON THE QUEUE'S BRANCH, SO BANKING SEATS NEVER FETCH A PRODUCER'S BRANCH (the framework's thin path; P-885; main's M101) (2026-11-30)”
+ - “S306p MAIN'S PLAN FOR THE ROADMAP ROUND (2026-11-30)”
+ - “S306p THE ROADMAP ROUND OPENED: EVERY PRODUCING SEAT'S ENDGAME PLAN IN ONE FORM (the author's word) (2026-11-30)”
+ - “S306p THE NEW BANKING SEAT UNBLOCKED; THE CARD'S TEXT TO MOVE ONTO THE QUEUE BRANCH (P-885; M101) (2026-11-30)”
+@@ -60,7 +61,6 @@
+ - “S306p TWO SPLITS SETTLED RETURNED: MAIN'S OWN Q0006 (ITS CATEGORIES LINE) AND AGY'S Q0093 (ONE COEFFICIENT) (P-885) (2026-11-29)”
+ - “S306p A THIRD BANKING SEAT FOR THE CARDS V1 MAY NOT BANK; THE FAM2 SEAT OUT OF THE PEERS' ROTATION (P-885; M100) (2026-11-29)”
+ - “S306p Q0032'S SPLIT SETTLED RETURNED: THE RATE IS A FUNCTION OF COS(PI/M), NOT A POLYNOMIAL (P-885) (2026-11-29)”
+-- “S306p A CORRECTION OF A SEALED VERDICT'S SCRIPT, A SUBSTITUTE BANKING SEAT, AND DEPENDS REQUIRED AFTER M97 (the framework's thin path; P-885; main's M100) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 4e73876b1..5cb4b742f 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1589 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1590 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1969,6 +1969,7 @@
+ 
+ - — `test_lock_own_modules.py` 
+ - — `test_queue_banking_exit.py` 
++- — `test_queue_claims_copy.py` 
+ - — `test_queue_heavy_limit.py` 
+ - — `test_queue_land_settled.py` 
+ - — `test_queue_m100.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 952ed76c8..8e55ac9c4 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -68,6 +68,18 @@
+ entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+ branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+ 
++## The card's text on the queue's branch (main's M101)
++
++A banking seat reads the claim card on the queue's branch, never on the producer's: sm3, a cloud seat, could not fetch a
++producer's branch, its session refusing it as access to another seat's work. Each round copies each card's text, as it
++stands at the card's sealed commit, to `queue/claims/<card id>.md`, and records its SHA-256 in the card's record
++(`claim_sha256`, given once and never changed). A refile is a card of its own and has its own copy.
++
++Each round checks the copy against the commit. A copy that differs from it, or a record whose `claim_sha256` is not the
++commit's, holds the card: it moves nothing that round, the report says why, and the copy is not rewritten. Main takes
++the copy out to have it written again. The listener's ask to a banking seat, and the round's AT_BANKING line, name the
++copy.
++
+ ## A correction of a sealed verdict's script, and a substitute banking seat (main's M100)
+ 
+ **A correction.** A sealed verdict cannot change. When its script cannot be run as it stands, as with sm2's Q0019 on
+diff --git a/scripts/queue/custody.py b/scripts/queue/custody.py
+index 955d4176c..a8fa00275 100644
+--- a/scripts/queue/custody.py
++++ b/scripts/queue/custody.py
+@@ -194,6 +194,9 @@
+                 old, new = json.loads(a), json.loads(b)
+                 if any(old.get(f) != new.get(f) for f in FIXED):
+                     bad.append("%s at %s changes a field that never changes" % (path, c1[:9]))
++                # ADDED 2026-11-30 (main's M101): the card text's SHA-256, once recorded, never changes
++                if "claim_sha256" in old and old.get("claim_sha256") != new.get("claim_sha256"):
++                    bad.append("%s at %s changes its claim_sha256, which never changes once given" % (path, c1[:9]))
+                 if new.get("history", [])[:len(old.get("history", []))] != old.get("history", []):
+                     bad.append("%s at %s rewrites the card's past history" % (path, c1[:9]))
+             except (ValueError, AttributeError, TypeError):
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 60f63c441..d335dfe9d 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -105,6 +105,42 @@
+     return r.stdout if r.returncode == 0 else None
+ 
+ 
++# ADDED 2026-11-30 (main's M101): each card's text, as it stands at the card's sealed commit, is copied by the runner to
++# the queue's branch, so that a banking seat reads the claim card there and never fetches a producer's branch (sm3, a
++# cloud seat, could not: its session refused the fetch as access to another seat's work). The copy's SHA-256 stands in the
++# card's record (claim_sha256); the copy is checked against the commit each round, as custody is.
++CLAIMS = "claims"
++
++
++def claim_path(cid):
++    return "queue/%s/%s.md" % (CLAIMS, cid)
++
++
++def claims_check(qdir, root, cards):
++    """(the ids held this round, report lines): each card's text read at its sealed commit, its SHA-256 recorded; a copy
++    that differs from it, or from the record's SHA-256, holds the card (it moves nothing this round) and is said, and is not
++    rewritten. A missing copy is written by `write`, after the round"""
++    held, lines = set(), []
++    for cid, rec in sorted(cards.items()):
++        text = _card_text(root, rec)
++        if text is None:
++            continue
++        sha = hashlib.sha256(text.encode("utf-8")).hexdigest()
++        f = pathlib.Path(qdir, CLAIMS, "%s.md" % cid)
++        have = hashlib.sha256(f.read_bytes()).hexdigest() if f.is_file() else None
++        if rec.get("claim_sha256") not in (None, sha):
++            held.add(cid)
++            lines.append("%s: its record's claim_sha256 is %s, and the card at its sealed commit hashes to %s: the card is "
++                         "held this round" % (cid, rec["claim_sha256"][:16], sha[:16]))
++        elif have is not None and have != sha:
++            held.add(cid)
++            lines.append("%s: its copy %s differs from the card at its sealed commit (copy %s, card %s): the card is held "
++                         "this round, and the copy is not rewritten" % (cid, claim_path(cid), have[:16], sha[:16]))
++        else:
++            rec["claim_sha256"] = sha
++    return held, lines
++
++
+ def read_queue_dir(qdir):
+     qdir = pathlib.Path(qdir)
+     cards = D.read_queue(qdir / "cards")
+@@ -423,6 +459,7 @@
+     cards, log_text = read_queue_dir(qdir)
+     cards = json.loads(json.dumps(cards))
+     was = {cid: rec["status"] for cid, rec in cards.items()}       # main's M83: what this round moves
++    start = json.loads(json.dumps(cards))                           # main's M101: a held card keeps its record
+     old_checks = read_checks(qdir)
+     entries, bad = CU.read_log(log_text)
+     if bad:
+@@ -668,7 +705,7 @@
+             continue
+         if rec["deciding"]:
+             _move(rec, "AT_BANKING", "to banking " + why if why.startswith("after") else why, at)
+-            report.append("%s AT_BANKING (%s)" % (cid, why))
++            report.append("%s AT_BANKING (%s); its card's text: %s on the queue's branch" % (cid, why, claim_path(cid)))
+         else:
+             _move(rec, "NOT_BANKED", "it decides nothing; its peer stage is over (%s)" % why, at)
+             report.append("%s NOT_BANKED (it decides nothing; %s)" % (cid, why))
+@@ -771,6 +808,14 @@
+                                "note": ("settled in %s at %s: %s" % (SETTLEMENTS_REL, commit, s["why"]))[:2000]})
+         rec["status"] = s["outcome"]
+         report.append("%s %s (settled by %s in %s at %s)" % (cid, s["outcome"], s["by"], SETTLEMENTS_REL, commit))
++    # main's M101: the card's text on the queue's branch; a card whose copy differs is held, its record as it was
++    held, lines = claims_check(qdir, root, cards)
++    report += lines
++    for cid in held:
++        if cid in start:
++            cards[cid] = start[cid]
++        else:
++            cards.pop(cid, None)
+     log_after = CU.append(log_text, new_lines)
+     problems = QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) + CU.read_log(log_after)[1]
+     if problems:
+@@ -818,7 +863,7 @@
+     return (old_text or "") + "".join(json.dumps(e, sort_keys=True, ensure_ascii=False) + "\n" for e in new)
+ 
+ 
+-def write(qdir, cards, log_text, attached, before=None, notices=None):
++def write(qdir, cards, log_text, attached, before=None, notices=None, root=None):
+     """write the round's queue: refused when the folder changed while the round ran (`before`, its snapshot at the start),
+     and closed by a manifest of what the round wrote, which the record job checks (main's M62). -> problems, [] when done"""
+     qdir = pathlib.Path(qdir)
+@@ -835,6 +880,13 @@
+         (qdir / "checks" / ("%s.json" % cid)).write_text(json.dumps(check, indent=1, ensure_ascii=False) + "\n",
+                                                         encoding="utf-8")
+     (qdir / "SIGHTINGS.jsonl").write_text(log_text, encoding="utf-8")
++    if root is not None:                                     # main's M101: each card's text, copied once, as recorded
++        (qdir / CLAIMS).mkdir(parents=True, exist_ok=True)
++        for cid, rec in cards.items():
++            f = qdir / CLAIMS / ("%s.md" % cid)
++            text = None if f.exists() else _card_text(root, rec)
++            if text is not None and hashlib.sha256(text.encode("utf-8")).hexdigest() == rec.get("claim_sha256"):
++                f.write_text(text, encoding="utf-8")
+     if notices is not None:                                  # main's M87 D
+         (qdir / NOTICES).write_text(notices, encoding="utf-8")
+     written = {k: v for k, v in snapshot(qdir).items() if k != MANIFEST}
+@@ -889,7 +941,7 @@
+     if status == 0 and "--write" in argv:
+         old = pathlib.Path(qdir, NOTICES)
+         notices = notices_after(old.read_text(encoding="utf-8") if old.is_file() else "", report, at)
+-        bad = write(qdir, cards, log_text, attached, before, notices=notices)
++        bad = write(qdir, cards, log_text, attached, before, notices=notices, root=ROOT)
+         for b in bad:
+             print(b)
+         if bad:
+diff --git a/scripts/queue/queue_schema.py b/scripts/queue/queue_schema.py
+index e638a96ff..603df333e 100644
+--- a/scripts/queue/queue_schema.py
++++ b/scripts/queue/queue_schema.py
+@@ -72,6 +72,10 @@
+ FIELDS = ("id", "seat_code", "branch", "commit", "card_path", "title", "status", "deciding", "heavy", "refiles",
+           "history")
+ ENTRY_FIELDS = ("at", "status", "by", "note")
++HEX64 = re.compile(r"[0-9a-f]{64}")
++# ADDED 2026-11-30 (main's M101): the SHA-256 of the card's text at its sealed commit, whose copy the runner keeps at
++# queue/claims/<id>.md; optional, since a record is given it by the first round after M101 lands
++OPTIONAL_FIELDS = ("claim_sha256",)
+ 
+ # CHANGED 2026-11-29 (Review 90, reader A; main's M92): ASCII digits only. In a str pattern \d matches any Unicode digit,
+ # so an id of Arabic-Indic digits passed ID, SEAT_CODE and AT. The patterns as they stood used \d.
+@@ -121,7 +125,7 @@
+         return ["the file is not a table"]
+     bad = []
+     missing = [f for f in FIELDS if f not in card]
+-    extra = sorted(set(card) - set(FIELDS))
++    extra = sorted(set(card) - set(FIELDS) - set(OPTIONAL_FIELDS))
+     if missing:
+         bad.append("fields missing: %s" % ", ".join(missing))
+     if extra:
+@@ -133,6 +137,8 @@
+     elif name is not None and name != card["id"]:
+         bad.append("id %s stands in the file %s.json" % (card["id"], name))
+     bad += code_problems(card["seat_code"])
++    if "claim_sha256" in card and (not isinstance(card["claim_sha256"], str) or not HEX64.fullmatch(card["claim_sha256"])):
++        bad.append("claim_sha256 is not 64 hex")          # main's M101
+     if not branch_ok(card["branch"]):
+         bad.append("branch %r is not a branch's name" % (card["branch"],))
+     if not isinstance(card["commit"], str) or not COMMIT.fullmatch(card["commit"]):
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index da407f8b8..8c502cd96 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -254,8 +254,10 @@
+             asks["offered:%s:%d" % (cid, n)] = "%s OFFERED to you (%s): your peer note is asked; the card is %s on %s" % (
+                 cid, note, rec.get("card_path"), rec.get("branch"))
+         if status == "AT_BANKING" and roles:
++            # CHANGED 2026-11-30 (main's M101): the card's text is read on the queue's branch, never the producer's branch
+             asks["banking:%s" % cid] = "%s AT_BANKING, you are %s: your expectation and seal are asked, before you read the card's " \
+-                                       "decisive lines (K1)" % (cid, " and ".join(roles))
++                                       "decisive lines (K1); the card's text is queue/claims/%s.md on the queue's branch" % (
++                                           cid, " and ".join(roles), cid)
+             seal = "SEAL_%s.txt" % cid
+             branches = {s["branch"] for s in banking.values() if isinstance(s, dict) and s.get("branch")}
+             sealed = {e.get("branch") for e in log_entries if e.get("what") == "seal" and str(e.get("path", "")).endswith("/" + seal)}
+diff --git a/tests/test_queue_claims_copy.py b/tests/test_queue_claims_copy.py
+new file mode 100644
+index 000000000..a5d6b21f9
+--- /dev/null
++++ b/tests/test_queue_claims_copy.py
+@@ -0,0 +1,111 @@
++"""2026-11-30 (main's M101; the framework's thin path; register row P-885): the card's text on the queue's branch.
++
++A banking seat needs only the claim card, and a cloud seat's session refused to fetch a producer's branch as access to
++another seat's work. The runner copies each card's text, as it stands at the card's sealed commit, to the queue's branch
++(queue/claims/<id>.md), its SHA-256 in the record (claim_sha256); each round checks the copy against the commit, and a
++card whose copy differs is held, said, and its copy not rewritten. The listener points a banking seat at the copy."""
++import hashlib
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++PT = _load("peer_tests_for_m101", "tests/test_queue_peer_note.py")
++IN = PT.IN
++LS = _load("listen_for_m101", "scripts/seats/listen.py")
++
++
++def _filed(tmp_path):
++    """a card reproduced by a round whose queue is written with the card's copy, then offered to the peer"""
++    tmp_path.mkdir(parents=True, exist_ok=True)
++    repo, q, cid, g = PT._setup(tmp_path)
++    cards, log = IN.read_queue_dir(q)
++    IN.write(q, cards, log, {}, root=repo)
++    return repo, q, cid, g, cards[cid]
++
++
++def test_a_cards_text_at_its_sealed_commit_is_copied_with_its_sha256_in_the_record(tmp_path):
++    repo, q, cid, g, rec = _filed(tmp_path)
++    text = subprocess.run(["git", "show", "%s:%s" % (rec["commit"], rec["card_path"])], cwd=repo, capture_output=True,
++                          text=True).stdout
++    copy = q / "claims" / ("%s.md" % cid)
++    assert copy.read_text() == text and rec["claim_sha256"] == hashlib.sha256(text.encode()).hexdigest()
++    assert IN.manifest_problems(q) == []                         # the copy is one of the files the round wrote
++    assert IN.QS.queue_problems({k: json.dumps(v) for k, v in IN.read_queue_dir(q)[0].items()}) == []
++
++
++def test_a_card_whose_copy_differs_from_its_commit_is_held_and_its_twin_moves(tmp_path):
++    repo, q, cid, g, rec = _filed(tmp_path / "held")
++    (q / "claims" / ("%s.md" % cid)).write_text("# CLAIM CARD — not the card that was sealed\n")
++    PT._file_note(repo, g, PT._note(cid, rec["commit"]))
++    cards, _, _, report, status = PT._round(repo, q)
++    assert status == 0 and cards[cid]["status"] == "OFFERED", report        # held: it moved nothing
++    assert any("its copy queue/claims/%s.md differs from the card at its sealed commit" % cid in r for r in report)
++    assert (q / "claims" / ("%s.md" % cid)).read_text().startswith("# CLAIM CARD — not the card")   # not rewritten
++    repo, q, cid, g, rec = _filed(tmp_path / "twin")
++    PT._file_note(repo, g, PT._note(cid, rec["commit"]))
++    cards, _, _, report, _ = PT._round(repo, q)
++    assert cards[cid]["status"] in ("PEERED", "AT_BANKING"), report
++
++
++def test_a_record_whose_claim_sha256_is_not_the_commits_is_held(tmp_path):
++    repo, q, cid, g, rec = _filed(tmp_path)
++    cards, log = IN.read_queue_dir(q)
++    cards[cid]["claim_sha256"] = "0" * 64
++    IN.write(q, cards, log, {})
++    PT._file_note(repo, g, PT._note(cid, rec["commit"]))
++    cards, _, _, report, _ = PT._round(repo, q)
++    assert cards[cid]["status"] == "OFFERED" and any("its record's claim_sha256 is 0000" in r for r in report), report
++
++
++def test_each_card_has_its_own_copy_and_a_missing_one_is_written(tmp_path):
++    repo, q, cid, g, rec = _filed(tmp_path)
++    (q / "claims" / ("%s.md" % cid)).unlink()
++    cards, log = IN.read_queue_dir(q)
++    IN.write(q, cards, log, {}, root=repo)
++    assert (q / "claims" / ("%s.md" % cid)).is_file()
++    assert sorted(p.stem for p in (q / "claims").glob("*.md")) == sorted(cards)
++
++
++def test_a_banking_seat_is_pointed_at_the_copy():
++    cards = {"Q0001": {"status": "AT_BANKING", "seat_code": "fam2-v5-high-01",
++                       "history": [{"status": "AT_BANKING", "note": "to banking"}]}}
++    banking = {"V1": {"code": "fam1-v1-unset-04", "branch": "sm/banking"}, "V2": {"code": "fam1-v1-unset-05", "branch": "b"}}
++    asks = LS.queue_asks(cards, [], "fam1-v1-unset-04", banking)
++    assert "the card's text is queue/claims/Q0001.md on the queue's branch" in asks["banking:Q0001"]
++
++
++def test_the_round_s_line_at_banking_names_the_copy(tmp_path):
++    repo, q, cid, g, rec = _filed(tmp_path)
++    PT._file_note(repo, g, PT._note(cid, rec["commit"]))
++    cards, _, _, report, _ = PT._round(repo, q)
++    assert any(r.startswith("%s AT_BANKING" % cid) and "its card's text: queue/claims/%s.md" % cid in r for r in report), report
++
++
++def test_claim_sha256_holds_its_form_and_never_changes(tmp_path):
++    rec = json.loads(json.dumps(IN.read_queue_dir(_filed(tmp_path / "a")[1])[0]["Q0001"]))
++    assert IN.QS.card_problems(rec, "Q0001") == []
++    assert any("claim_sha256 is not 64 hex" in b for b in IN.QS.card_problems(dict(rec, claim_sha256="x"), "Q0001"))
++    r = tmp_path / "hist"
++    r.mkdir()
++    g = PT._g(r)
++    g("init", "-q", "-b", "queue")
++    (r / "queue" / "cards").mkdir(parents=True)
++    (r / "queue" / "SIGHTINGS.jsonl").write_text("")
++    for sha in (rec["claim_sha256"], "1" * 64):
++        (r / "queue" / "cards" / "Q0001.json").write_text(json.dumps(dict(rec, claim_sha256=sha)))
++        g("add", "-A")
++        g("commit", "-q", "-m", "c")
++    assert any("changes its claim_sha256" in b for b in IN.CU.history_problems(r, "queue"))
+diff --git a/tests/test_queue_intake.py b/tests/test_queue_intake.py
+index cbb6ed4f6..229d8c65b 100644
+--- a/tests/test_queue_intake.py
++++ b/tests/test_queue_intake.py
+@@ -375,7 +375,9 @@
+     src = (ROOT / "scripts" / "queue" / "intake.py").read_text(encoding="utf-8")
+     body = src[src.index("def main(argv):"):]
+     assert "notices = notices_after(old.read_text(encoding=\"utf-8\") if old.is_file() else \"\", report, at)" in body
+-    assert "bad = write(qdir, cards, log_text, attached, before, notices=notices)" in body
++    # CHANGED 2026-11-30 (main's M101): the command's write also copies each card's text, from the round's own clone (ROOT).
++    # The line as it stood: "bad = write(qdir, cards, log_text, attached, before, notices=notices)"
++    assert "bad = write(qdir, cards, log_text, attached, before, notices=notices, root=ROOT)" in body
+ 
+ 
+ def _premise(status):
+-- 
+2.43.0
+
