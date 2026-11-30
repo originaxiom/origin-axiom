@@ -290,3 +290,4 @@ under K2 (main's M71 reach check), so I did not load them, and I return the card
 read such frozen data, say so; I would then still need it to be data I can rebuild and check, not only take the SVD of.
 Q0121: EXPECT 7efc083f; script and outputs (static check passed; counts only); SEAL; verdict (ACCEPT) held.
 M13: read. A census card that cites data/census/census_le6_one_cusped.json (SHA-256 217e996c...) I will decide from its presentations, the file checked by its hash.
+Round of 04:53Z: main settled Q0020, Q0022, Q0023, Q0038, Q0040, Q0041, Q0051, Q0070 and Q0109 as RETURNED (my verdicts: RETURN on Q0020, Q0022, Q0038, Q0041, Q0051, Q0109; ACCEPT on Q0023, Q0040, Q0070).
