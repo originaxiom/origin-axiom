@@ -273,3 +273,6 @@ script of mine calls git or a subprocess. CORRECTION_Q0109.json filed (the four 
 the new script reads the same blob from the working tree and checks its SHA-256; from the runner's materialise of its commit, with
 no .git, -I and AVX-512 off, it exits 0 and its decisive lines hash 6bfa0b4f85975369 as sealed. Round of 00:06Z: Q0033 VERIFIED.
 Q0021: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:06Z; verdict opened.
+Q0041: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:14Z; verdict opened. Round of 00:14Z: Q0034, Q0035,
+Q0037 and Q0042 VERIFIED; Q0043 RETURNED (RETURN and RETURN); Q0022 SPLIT (ACCEPT and RETURN), for main to settle. Q0109's exit-1
+notice of 00:14Z predates CORRECTION_Q0109.json (committed 00:18Z), which the next round reads.

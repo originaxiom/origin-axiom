@@ -1,0 +1,21 @@
+{
+ "card": "Q0041",
+ "card_commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed. Every decisive statement (the 240 pairs aligned, hierarchical and converged, in exactly the act's line's 12 classes at 5 times its sizes) is a reading of frame C's rates, and frame C is given on the card by reference only (B1945's parts and U_of, reading S, B1977's read-out), so none of it can be recomputed from the card (K4); the same reason as my verdict on Q0020, this card's second computation. What the card's own definitions fix holds, with my own code: 576 points of exact order 30 in (Q/Z)^2, 288 pairs +-v, 240 pairs whose first coordinate has a 5-part, 48 pairs on the act's line, and the act's line's pairs under T^0 to T^4 tile the 240 disjointly, one tile on each non-vertical line of P^1(F_5), which is why the class sizes can be 5 times the line's (my control, S in place of T, fails to tile). What would make it decidable: frame C's construction written in the definitions or pinned to one file on main that a banking seat can implement from (K10). V1's own card (D8); nothing else on V1's branch read.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0041_counts.py",
+  "sha256": "9444d2f753950a03",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0041_counts.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0041_counts.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "845160bf9dfc979d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
