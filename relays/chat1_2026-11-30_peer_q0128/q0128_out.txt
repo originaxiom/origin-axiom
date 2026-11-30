@@ -1,0 +1,15 @@
+  modular check L, characteristic (0, 0) -> (0, 1): multiplier (1.0 - 7.88750543776e-93j), z-independent True
+  modular check L, characteristic (0, 1) -> (0, 0): multiplier (1.0 - 9.33115323533e-93j), z-independent True
+  modular check L, characteristic (1, 0) -> (1, 0): multiplier (0.707106781187 + 0.707106781187j), z-independent True
+  modular check L, characteristic (1, 1) -> (1, 1): multiplier (0.707106781187 + 0.707106781187j), z-independent True
+  modular check R, characteristic (0, 0) -> (1, 0): multiplier (1.1838366941 + 0.549062217145j), z-independent True
+  modular check R, characteristic (0, 1) -> (0, 1): multiplier (1.22534457125 - 0.448853337179j), z-independent True
+  modular check R, characteristic (1, 0) -> (0, 0): multiplier (1.1838366941 + 0.549062217145j), z-independent True
+  modular check R, characteristic (1, 1) -> (1, 1): multiplier (1.22534457125 - 0.448853337179j), z-independent True
+DECISIVE: Y1 K as stated for every lift True; traces 3 s True; the moves permute the triples True, fix (1, 1, 1) True, S_3 on the mixed True; Phi equivariant True; theta_L, theta_R modular True; box counts [70, 210, 280]; descent True; the tie identity True and a = b = 1 alone True: True
+  |theta_00| = 1.008666841725232885465487, |eta(omega)| = 0.8005794028200380209827548, Chowla-Selberg 0.8005794028200380209827548; the 432 ratio 432.0; systole 0.14589803375, nome 0.00433342050998, ratio 33.668099695
+DECISIVE: Y2 |theta_00| = |theta_01| = |theta_10| True; |eta(omega)| Chowla-Selberg True; the cube 432 True; brackets True, True, ratio True: True
+DECISIVE: Y3 the y^1 coefficient 2*pi*zeta(3)/45 = 2 pi zeta(3)/45 True; E_2(omega) = 2 sqrt 3/pi and E_2_hat(omega) = 0 True; Jacobi's quartic to p^60 True; theta product = 16 p prod (1 - p^2n)^12 to p^60 True: True
+  det J series first terms [0, 0, 2, 0, 0, 4, 0, 0, -16, 0, 0, -32]; (|det J| / |eta|^9)^3 = 16.0; singular values ['1.19677687123908', '0.575950160056759', '0.493872618910664']; ratios 0.481251078541, 0.412668919979
+DECISIVE: Y4 det J_Theta = 2 u^2 theta_00(u^3) prod (1 - u^6n)^8 to u^180 True; the cube 16 True; ratios 0.481251079, 0.41266892 in their brackets True; unitary invariance True: True
+DECISIVE: VERDICT: the card holds where this seat checks it (Y1-Y4): True; {'Y1': True, 'Y2': True, 'Y3': True, 'Y4': True}
