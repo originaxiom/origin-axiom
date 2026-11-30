@@ -5,7 +5,7 @@
  "commit": "e53d0303ad97f8ebfbaf3bae6cc7904dde23ac7e",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_metaplectic_spin_tower_single_tick.md",
  "title": "Canonical metaplectic spin double cover tilde_G_k = G_k x_{S_4} 2O of the pure 3-adic Markoff tower: all-k 2O-vs-2T obstruction against H_3^+, single-tick Dirac-Lichnerowicz factorization D_sigma^2 = 3 I + T_cat, all-k McKean-Singer index [",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-30T06:21:31Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at b56eebd3d: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-30T06:21:31Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "46005242493cd8fa0f088cc65dd0e5df3017415e8ec54ca206157a8822522e5a"

@@ -903,3 +903,28 @@
 {"at": "2026-11-30T05:53:41Z", "branch": null, "card": "Q0135", "text": "Q0135: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c90_subspace_overlap_and_bilinear_pencil_bounds.md (found on its branch)"}
 {"at": "2026-11-30T05:53:41Z", "branch": null, "card": "Q0135", "text": "Q0135 REPRODUCED (deciding: True)"}
 {"at": "2026-11-30T05:53:41Z", "branch": null, "card": "Q0135", "text": "Q0135 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0136", "text": "Q0136: origin/chat1/web-seat relays/claims/CLAIM_2026-11-29_p630b_the_cone_point_spectrum_refiled.md (found on its branch; refiles Q0109)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0109", "text": "Q0109 is refiled by Q0136, and is not taken further"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0136", "text": "Q0136 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0136", "text": "Q0136 REPRODUCED, and queue/OFFERS.json offers it to no peer yet"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0136", "text": "Q0136: the offers tool's rule finds no live peer of another family (fam1-v1-unset-06: no branch of it in the Pins table)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0111", "text": "Q0111 PEERED (extended, re-derived in part)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0113", "text": "Q0113 PEERED (extended, re-derived in part)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0116", "text": "Q0116 PEERED (extended, re-derived in part)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0123", "text": "Q0123 PEERED (extended, re-derived in part)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0126", "text": "Q0126 PEERED (extended, re-derived in part)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0111", "text": "Q0111 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0111.md on the queue's branch"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0113", "text": "Q0113 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0113.md on the queue's branch"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0116", "text": "Q0116 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0116.md on the queue's branch"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0123", "text": "Q0123 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0123.md on the queue's branch"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0126", "text": "Q0126 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0126.md on the queue's branch"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0111", "text": "Q0111 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0111", "text": "Q0111 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0113", "text": "Q0113 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0113", "text": "Q0113 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0116", "text": "Q0116 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0116", "text": "Q0116 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0123", "text": "Q0123 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0123", "text": "Q0123 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0126", "text": "Q0126 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0126", "text": "Q0126 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

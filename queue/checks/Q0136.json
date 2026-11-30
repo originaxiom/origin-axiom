@@ -1,0 +1,141 @@
+{
+ "terms": {
+  "codes": [
+   "B160",
+   "B1785",
+   "B1788",
+   "B181",
+   "B471",
+   "P-630"
+  ],
+  "words": [
+   "closed",
+   "eigenvalue",
+   "exponents",
+   "keeps",
+   "match",
+   "metallic"
+  ],
+  "words_left_out": [
+   "multiplier",
+   "outside",
+   "pinned",
+   "point",
+   "refiled",
+   "reported",
+   "rising",
+   "six-cycle",
+   "slopes",
+   "spectrum",
+   "trace",
+   "verdict",
+   "whether"
+  ]
+ },
+ "producer_sweep": "topic_sweep.py at 150453c4d: \"deviation spectrum|deviation direction\", no arc and P-630's own row; \"metallic trace map\", no arc and one register row (P-320); \"cone.point spectrum|cone point\", no arc and one row (P-846); \"tropical\", two arcs, B1788 (this card's premise) and B1945 (frame C's cusp exponents), and one row (P-859). No arc gives the trace maps' cone-point spectrum or compares it with B1788's exponents",
+ "topic": {
+  "regex": "B160|B1785|B1788|B181|B471|P\\-630|closed|eigenvalue|exponents|keeps|match|metallic",
+  "verdict": "VERDICT topic-sweep /B160|B1785|B1788|B181|B471|P\\-630|closed|eigenvalue|exponents|keeps|match|metallic/ (aliases: the lowest geodesic): 653 of 1762 arcs on main match (NEGATIVE 124, OPEN 38, PROVED 488, RETRACTED 3); 348 register rows match (DECLINED 3, DONE 213, LEAD 3, QUEUED 129)",
+  "matches": [
+   "B160",
+   "B1724",
+   "B1785",
+   "B1788",
+   "B181",
+   "B1822",
+   "B1823",
+   "B1825",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B3",
+   "B471",
+   "B949",
+   "B96",
+   "B962",
+   "B963",
+   "B967",
+   "B969",
+   "B975",
+   "B978",
+   "B979",
+   "B980",
+   "B981",
+   "B984",
+   "B985",
+   "B988",
+   "B989",
+   "B990",
+   "B991",
+   "B993",
+   "B995",
+   "B996",
+   "B997",
+   "P-316",
+   "P-846",
+   "P-847",
+   "P-849",
+   "P-852",
+   "P-853",
+   "P-859",
+   "P-860",
+   "P-861",
+   "P-862",
+   "P-863",
+   "P-865",
+   "P-870",
+   "P-872",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-876",
+   "P-879",
+   "P-881",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CHIRALITY BIT (MASTERPLAN v3 Phase 0). Seat harvest 2026-09-06 with every load-bearing number re-run or re-derived on this bench. THE SEATS' RESULTS FIRST: sm:B1278/B1279 -- Y_9 carries the Standa",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "6e86d93141cac8c8ebc7ea3d5da7d1b4f808a049",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 2.7,
+  "output_sha256": "8535f9f4687b901a",
+  "decisive": {
+   "lines": 5,
+   "sha256": "4ff6210a383bf951"
+  },
+  "control_exit": 1
+ }
+}

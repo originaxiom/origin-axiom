@@ -5,7 +5,7 @@
  "commit": "af612b14d8b35941f10f8194bf23efc648442078",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_lattice_weil_theta_stabilization.md",
  "title": "SL(2, Z)-equivariant rank-2 lattice Weil-theta forms L_N (N in {3, 7, 11, 15, 19}) and L'_15: equianharmonic chiral-sector locking at omega_+ and zero-parameter boundary-to-interior stabilization of V_odd(tau) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-30T06:21:31Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at b56eebd3d: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-30T06:21:31Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "ef5f5d0e9b8961e633f3113824cd4ee09d4f4a445c0c87ef399949c765343782"
