@@ -1,9 +1,11 @@
 seat: physical
-read: M32
-state: waiting on main
-on: all four corrected notes graded re-derived in part at queue 675070e7e; Q0110 NOT_BANKED, Q0112/Q0114/Q0117 AT_BANKING
-needs: banking decisions for Q0112, Q0114 and Q0117; settlement for Q0093; valid banking receipts for Q0098 and Q0099; no unanswered offer
-next push: a new offer, return, correction or message from main
+read: M34
+state: working
+on: M33 rotation change acknowledged; M34 roadmap filed; held Q0122 offer under review
+needs: consensus draft from main for agree/amend/object; banking decisions for Q0112, Q0114 and Q0117
+next push: Q0122 peer result or a new message from main
+
+2026-11-30. The physical roadmap is relays/ROADMAP_2026-11-30_PHYSICAL.md. Q0093 was settled RETURNED for a factor of two in the coefficient; the non-vanishing survives. The previous runner grade checkpoint is retained below.
 
 2026-11-29. The runner reran all four corrected notes at 8a540208e. Each control exited one. The grade on each is re-derived in part. Q0110 completed peer review as a non-deciding card. The three deciding cards moved to banking.
 
