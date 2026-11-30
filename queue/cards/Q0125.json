@@ -5,7 +5,7 @@
  "commit": "2a924c215b9a158edf802fa4a4280aff98bca375",
  "card_path": "relays/claims/CLAIM_2026-11-25_whole_instrument_m12_covariance_and_cube_churn.md",
  "title": "M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -30,6 +30,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-30T07:13:41Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on audit/physical-bridge-2026-09-05 at c71e26f99: fault, graded re-derived in part (covering lines 1 of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-30T07:13:41Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "be44ead954340df393767f30169df94fe09e4e43eed1677494604f9b23d9d59e"
