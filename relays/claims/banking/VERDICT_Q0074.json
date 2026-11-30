@@ -1,0 +1,21 @@
+{
+  "card": "Q0074",
+  "card_commit": "dc1585177a972e97863bb0fcfa2d8b53791ee4e8",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions (theta with characteristics, eta, the three weightings, the Bernoulli slopes, the two m004 presentations), at 30 to 50 digits. There are 288 primitive order-30 pairs, 240 on the twelve chords of J_12 and 48 on the NON5 fibres. The all-288 FUND average of F_RS vanishes to 2.4e-51 at tau_0, omega_+ and i, while at level 5 the average is exactly -ln(5)/12. The multiset of the 288 energies is invariant under ten SL(2, Z) words (9.5e-30 at 30 digits); single chords are T- and mirror-invariant (1e-31) and S breaks them, by at least 0.548 under SM-15 (under FUND and UNW-5 the least S difference is only 0.033 and 0.028, so the card should say its 0.1 is for SM-15). There is no zero mode on the 1200 pairs with SM-15 charges, and (0, 1/6) under q = 6 is one. The exact slopes C_j = sum n_f B_2({q_f j/30}) give positive chords {1, 2, 3} (SM-15), {1, 2, 14} (UNW-5), {1, 2, 3, 4, 6} (FUND), extrema j = 12 at -7/10 with j = 6 at -3/10, and j = 12 at -31/150, matching y = 20 numerics to 3e-31. For the cusp-bounded SM-15 potentials a grid over F and a local test put every minimum at omega_+; at omega_+ the ascending orders are fermionic [3, 2, 1] and bosonic [8, 7, 4, 14, 9, 6, 13, 11, 12], V(3) = 0.54932480932805 and V(8) = 0.90514755746765, j = 8 below j = 7 and j = 4 by 0.0034743 and 0.0035117. By Fox calculus tau_rho = det(Fox_num)/det(Fox_den) is t^2 - 3t + 1 over t - 1 (trivial), (t - 1)^2 and (t + 1)^2 (2T with +-S_q), t^3 - 1 (Ad 2T), t^2 - 4t + 1 (hyperbolic) and (t - 1)(t^2 - 5t + 1) (its adjoint), up to units, and |t^3 - 1| at the 30th roots gives the four stated shells. The card does not write out its 2T representation: I took a -> i, b -> j, s -> +-(1 + i + j + k)/2, which satisfies the fibred relations; its rule for which chord a torsion selects I did not recheck. The control, theta_{a,b} in place of theta_{1/2-a,1/2-b}, breaks the vanishing, symmetry, slopes and minima, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0074_torsion.py",
+    "sha256": "5747891a6ea4ed3b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0074_torsion.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0074_torsion.py --control"
+  },
+  "decisive": {
+    "lines": 10,
+    "sha256": "c785275dfa99c16e"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
