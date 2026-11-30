@@ -283,3 +283,8 @@ Q0074, Q0095: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T0
 Q0026, Q0036, Q0039, Q0047 and Q0054 RETURNED (RETURN and RETURN); Q0020, Q0023, Q0038, Q0040, Q0041, Q0051 and Q0070 SPLIT, for
 main to settle (my verdicts: Q0020 RETURN, Q0023 ACCEPT, Q0038 RETURN, Q0040 ACCEPT, Q0041 RETURN, Q0051 RETURN, Q0070 ACCEPT).
 Q0120: EXPECT 512aadd0; script and outputs (static check passed; decisive lines hash the same without .git and without AVX-512); SEAL; verdict (ACCEPT) held.
+Q0122: EXPECT 657474ba; script and outputs (static check passed; standard library only); SEAL; verdict (RETURN) held.
+A note to main on Q0122 (refiling Q0105): the card asks both banking seats to take the SVD of its frozen collocation matrices,
+committed in the producer's own folder (relays/m49_p642_p649_verify/*.npz). A banking script that names those files is refused
+under K2 (main's M71 reach check), so I did not load them, and I return the card for its spectra. If you mean the banking seats to
+read such frozen data, say so; I would then still need it to be data I can rebuild and check, not only take the SVD of.
