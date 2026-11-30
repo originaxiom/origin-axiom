@@ -1,0 +1,20 @@
+DECISIVE: F1 roots 72, weights 27: True
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['-5', '0', '-4', '-3', '-2', '-1'], at nu^c and N -5, -5; eta/5 - ((3/5) Y - e_3/2) = ['-1', '0', '0', '0', '0', '0']: True
+  Q: 6 weights, (Y, psi, chi, eta) = (1/6, 1, -1, -2)
+  u^c: 3 weights, (Y, psi, chi, eta) = (-2/3, 1, -1, -2)
+  e^c: 1 weights, (Y, psi, chi, eta) = (1, 1, -1, -2)
+  d^c: 3 weights, (Y, psi, chi, eta) = (1/3, 1, 3, 1)
+  L: 2 weights, (Y, psi, chi, eta) = (-1/2, 1, 3, 1)
+  nu^c: 1 weights, (Y, psi, chi, eta) = (0, 1, -5, -5)
+  H_u: 2 weights, (Y, psi, chi, eta) = (1/2, -2, 2, 4)
+  D: 3 weights, (Y, psi, chi, eta) = (-1/3, -2, 2, 4)
+  H_d: 2 weights, (Y, psi, chi, eta) = (-1/2, -2, -2, 1)
+  Dbar: 3 weights, (Y, psi, chi, eta) = (1/3, -2, -2, 1)
+  N: 1 weights, (Y, psi, chi, eta) = (0, 4, 0, -5)
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts True; L and H_d share (Y, eta) True: True
+  lattice basis of V_5 cap Z^6: [(1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 1)]
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 1, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 1}: True
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 0, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (45, 5, 40), 'N': (45, 5, 40), 'nu^c, N': (24, 4, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: True
+DECISIVE: F7 the E5 census: 16 vectors, 2 commuting, 0 hits: True
+DECISIVE: VERDICT: the card holds where this seat checks it (F1-F7): False; {'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': False, 'F6': True, 'F7': True}

@@ -49,6 +49,10 @@ Information lines, outside the verdict: the multiplets' weights, the invariant f
 
 PRIOR, by hand, before the run: F2 and F3 hold (main's table); F5's 0 in V_5 holds; the rest unknown.
 
+RUNS. Run 1 (9c579b9da) printed F1 to F7 and the verdict; its F1 plant (a Cartan matrix with a cycle, so an infinite
+root system) never ended. Run 2 (this version) caps each Weyl orbit at 5000 elements, which changes nothing for E_6
+(72 and 27); the condition is unchanged.
+
 NOT CHECKED HERE: the comparison with SM-R614 (not opened); B1303's other results; the card's controls, float
 literals and seal history; the string-lowering construction itself (the weights come from a Weyl orbit here).
 """
@@ -97,9 +101,9 @@ EDGES = [(1, 3), (3, 4), (4, 2), (4, 5), (5, 6)]
 A = cartan(EDGES)
 
 
-def orbit(start, refl):
+def orbit(start, refl, cap=5000):
     out, st = {start}, [start]
-    while st:
+    while st and len(out) <= cap:                         # the cap ends an infinite orbit (run 2: F1's plant)
         v = st.pop()
         for i in range(6):
             w = refl(v, i)

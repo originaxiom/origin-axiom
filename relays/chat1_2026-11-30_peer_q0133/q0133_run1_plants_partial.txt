@@ -1,0 +1,55 @@
+== --plant F1 exit 124
+== --plant F2 exit 1
+DECISIVE: F1 roots 72, weights 27: True
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['5', '15/2', '17/2', '12', '8', '4'], at nu^c and N -5/2, 5; eta/5 - ((3/5) Y - e_3/2) = ['1', '3/2', '5/2', '3', '2', '1']: False
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts True; L and H_d share (Y, eta) False: False
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 2, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 1}: False
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 1, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (45, 5, 40), 'N': (45, 5, 40), 'nu^c, N': (24, 4, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: True
+DECISIVE: F7 the E5 census: 16 vectors, 2 commuting, 0 hits: True
+CONTROL: plants ['F2']; each planted check fails: True (results {'F1': True, 'F2': False, 'F3': False, 'F4': False, 'F5': False, 'F6': True, 'F7': True})
+== --plant F3 exit 1
+DECISIVE: F1 roots 72, weights 27: True
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['-5', '0', '-4', '-3', '-2', '-1'], at nu^c and N -5, -5; eta/5 - ((3/5) Y - e_3/2) = ['-1', '0', '0', '0', '0', '0']: True
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts False; L and H_d share (Y, eta) False: False
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 1, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 1}: True
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 0, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (45, 5, 40), 'N': (45, 5, 40), 'nu^c, N': (24, 4, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: True
+DECISIVE: F7 the E5 census: 16 vectors, 2 commuting, 0 hits: True
+CONTROL: plants ['F3']; each planted check fails: True (results {'F1': True, 'F2': True, 'F3': False, 'F4': True, 'F5': False, 'F6': True, 'F7': True})
+== --plant F4 exit 1
+DECISIVE: F1 roots 72, weights 27: True
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['-5', '0', '-4', '-3', '-2', '-1'], at nu^c and N -5, -5; eta/5 - ((3/5) Y - e_3/2) = ['-1', '0', '0', '0', '0', '0']: True
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts True; L and H_d share (Y, eta) True: True
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 2, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 2, 'V_6 {nu^c, N}': 1}: False
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 0, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (45, 5, 40), 'N': (45, 5, 40), 'nu^c, N': (24, 4, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: True
+DECISIVE: F7 the E5 census: 16 vectors, 2 commuting, 0 hits: True
+CONTROL: plants ['F4']; each planted check fails: True (results {'F1': True, 'F2': True, 'F3': True, 'F4': False, 'F5': False, 'F6': True, 'F7': True})
+== --plant F5 exit 1
+DECISIVE: F1 roots 72, weights 27: True
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['-5', '0', '-4', '-3', '-2', '-1'], at nu^c and N -5, -5; eta/5 - ((3/5) Y - e_3/2) = ['-1', '0', '0', '0', '0', '0']: True
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts True; L and H_d share (Y, eta) True: True
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 1, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 1}: True
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 0, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 0, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (45, 5, 40), 'N': (45, 5, 40), 'nu^c, N': (24, 4, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: True
+DECISIVE: F7 the E5 census: 16 vectors, 2 commuting, 0 hits: True
+CONTROL: plants ['F5']; each planted check fails: True (results {'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': False, 'F6': True, 'F7': True})
+== --plant F6 exit 1
+DECISIVE: F1 roots 72, weights 27: True
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['-5', '0', '-4', '-3', '-2', '-1'], at nu^c and N -5, -5; eta/5 - ((3/5) Y - e_3/2) = ['-1', '0', '0', '0', '0', '0']: True
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts True; L and H_d share (Y, eta) True: True
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 1, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 1}: True
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 0, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (44, 4, 40), 'N': (44, 4, 40), 'nu^c, N': (23, 3, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: False
+DECISIVE: F7 the E5 census: 16 vectors, 2 commuting, 0 hits: True
+CONTROL: plants ['F6']; each planted check fails: True (results {'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': False, 'F6': False, 'F7': True})
+== --plant F7 exit 1
+DECISIVE: F1 roots 72, weights 27: True
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['-5', '0', '-4', '-3', '-2', '-1'], at nu^c and N -5, -5; eta/5 - ((3/5) Y - e_3/2) = ['-1', '0', '0', '0', '0', '0']: True
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts True; L and H_d share (Y, eta) True: True
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 1, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 1}: True
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 0, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (45, 5, 40), 'N': (45, 5, 40), 'nu^c, N': (24, 4, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: True
+DECISIVE: F7 the E5 census: 32 vectors, 4 commuting, 1 hits: False
+CONTROL: plants ['F7']; each planted check fails: True (results {'F1': True, 'F2': True, 'F3': True, 'F4': True, 'F5': False, 'F6': True, 'F7': False})
