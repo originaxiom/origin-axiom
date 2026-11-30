@@ -38,6 +38,10 @@ Information lines, outside the verdict: the Ad matrices, the 4 conjugators and t
 
 PRIOR, by hand, before the run: V1 holds; V2 to V4 unknown.
 
+RUNS. Run 1 (35725e334) printed V1 to V4 and the verdict; its V2 plant alone did not finish in 900 s. Run 2 (this
+version) takes kappa's derivatives without simplifying kappa first, and writes the SU(2) inverses as adjugates (det 1
+as written: cos^2 + sin^2); speed only, the condition unchanged.
+
 NOT CHECKED HERE: the comparison with SM-R635 (not opened); the card's controls; anything of B1836 beyond the
 dimensions above.
 """
@@ -121,9 +125,13 @@ def v2():
     A = QI * ex(s1, QI) * ex(s3, QK)
     k2 = 2 if "V2" in PLANT else 1                         # wrong on purpose (V2): exp(2 s2 Q_J)
     B = QJ * ex(k2 * s2, QJ)
-    kap = sp.simplify((A * B * A.inv() * B.inv()).trace())
+    # inverses written out (A, B are in SU(2), so the inverse is the adjugate); no simplification before the
+    # derivatives are taken at 0 (revised after run 1 for speed only: the planted run did not finish in 900 s)
+    def inv2(M):
+        return sp.Matrix([[M[1, 1], -M[0, 1]], [-M[1, 0], M[0, 0]]])
+    kap = sp.expand((A * B * inv2(A) * inv2(B)).trace())
     z = {s1: 0, s2: 0, s3: 0}
-    k0 = sp.simplify(kap.subs(z))
+    k0 = sp.nsimplify(sp.simplify(kap.subs(z)))
     g = [sp.simplify(sp.diff(kap, v).subs(z)) for v in (s1, s2, s3)]
     H = sp.Matrix(3, 3, lambda i, j: sp.simplify(sp.diff(kap, (s1, s2, s3)[i], (s1, s2, s3)[j]).subs(z)))
     ok = k0 == -2 and g == [0, 0, 0] and H == sp.diag(8, 8, 8)

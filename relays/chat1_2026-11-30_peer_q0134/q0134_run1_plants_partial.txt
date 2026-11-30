@@ -1,0 +1,8 @@
+== --plant V1 exit 1
+DECISIVE: V1 rho(c) = -I True; (H^0, H^1(Z^2), H^1(F_2), H^1_par) = (0, 1, 3, 1); R_bdry rank 2, kernel B^1 False, = the cocycle law's map False; u(1): rank 0, H^1 2: False
+DECISIVE: V2 kappa(0) = -2, grad [0, 0, 0], Hessian [[8, 0, 0], [0, 8, 0], [0, 0, 8]]: True
+DECISIVE: V3 conjugators in SO(3): 4; lifting with positive signs: 1: True
+DECISIVE: V4 for each of the 4 conjugators, Phi_H1 descends, charpoly t^3 - 1, dim ker(Phi - I) = 1: True
+CONTROL: plants ['V1']; each planted check fails: True (results {'V1': False, 'V2': True, 'V3': True, 'V4': True})
+== --plant V2 exit 124
+DECISIVE: V1 rho(c) = -I True; (H^0, H^1(Z^2), H^1(F_2), H^1_par) = (0, 0, 3, 0); R_bdry rank 3, kernel B^1 True, = the cocycle law's map True; u(1): rank 0, H^1 2: True
