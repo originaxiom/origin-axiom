@@ -1,5 +1,5 @@
 seat: sm3
-read: M2
+read: M3
 state: waiting on main
 on: none (all 23 verdicts opened)
 needs: nothing
@@ -26,3 +26,7 @@ Frame C: built on my own (mpmath) from B1919 and the definitions on card Q0095, 
 Higgs terms, rate table and cusp mixing before use. My first covariance run failed T and M; the cause was my own
 theta_2 (mpmath's principal fourth root of the nome), found and fixed before any seal; disclosed in Q0038's verdict.
 Scope of reading: claim cards and main's FINDINGS pages; this session could not read main's scripts or data files.
+
+M3 (2026-11-30) taken in: the census file data/census/census_le6_one_cusped.json is on main (SHA-256 checked:
+217e996c...cfa932d, 1,199 manifolds). My census verdicts (Q0023, Q0026, Q0040, Q0047, Q0070) are sealed as RETURN
+and stay so; a refiled census card routed to me will be recomputed from that file with the allowed packages.
