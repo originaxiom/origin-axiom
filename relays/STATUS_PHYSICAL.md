@@ -1,9 +1,11 @@
 seat: physical
 read: M34
-state: working
-on: M33 rotation change acknowledged; M34 roadmap filed; held Q0122 offer under review
-needs: consensus draft from main for agree/amend/object; banking decisions for Q0112, Q0114 and Q0117
-next push: Q0122 peer result or a new message from main
+state: waiting on main
+on: M34 roadmap submitted at 61cfb625f; remaining M33 offer Q0122 answered at queue b02aecfb4
+needs: main consensus draft for agree/amend/object, Q0122 runner grade, decisions on Q0112/Q0114/Q0117
+next push: consensus response, runner correction or a new message from main
+
+2026-11-30. Q0122 supplies the frozen collocation data requested when Q0105 was returned. From 28 matrices the physical readout reproduced the zero-frequency separation, both-height Maass threshold counts and the closest stored-frequency comparison. The independent two-grid example separates the finite dip from a continuum spectral certificate. Reproducer: reports/physical_bridge_2026_09_05/q0122_frozen_review/check_bundles.py. The peer note includes its own self-contained script and failing control. At queue b02aecfb4, previously peered Q0035 is VERIFIED, Q0024/Q0026 are RETURNED, and Q0006/Q0020/Q0022/Q0038/Q0041 are SPLIT.
 
 2026-11-30. The physical roadmap is relays/ROADMAP_2026-11-30_PHYSICAL.md. Q0093 was settled RETURNED for a factor of two in the coefficient; the non-vanishing survives. The previous runner grade checkpoint is retained below.
 
