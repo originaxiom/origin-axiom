@@ -1,0 +1,16 @@
+DECISIVE: |O| = [72, 648, 5832], |G_k| = [216, 1944, 52488], |H_k| = [3, 3, 9] for k = 3, 4, 5
+DECISIVE: the card's moves: L, R, X are B2004's formulas True, inverses as stated True, X = C R and X^-1 = C^-1 L True, W_6 = sum_a C^a (sigma C + C^-1 sigma) C^-a True; K_p = R^27 L^2 R^3 L^2 R^4 fixes (3,3,3), sends (3,3,6) to (165,84,6) and K_p^2 to (84,165,6), K_p^3 = I, C K_p = K_p C mod 243: True
+DECISIVE: the card's moves, mod 27: Delta_r (r = 0..6) on B_0, B_1, B_2: [[0, 0, 0, 0, 0, 0, 0], [3, 0, 18, 0, 162, 0, 1458], [-3, 0, -18, 0, -162, 0, -1458]]
+DECISIVE: the card's moves, mod 81: Delta_r (r = 0..6) on B_0, B_1, B_2: [[0, 0, 0, 0, 0, 0, 0], [3, 0, 18, 0, 162, 0, 1458], [-3, 0, -18, 0, -162, 0, -1458]]
+DECISIVE: the card's moves, mod 243 (the card's K_p, in H_5 True and in ker(G_5 -> G_4) True): Delta_r on B_{0,0}, B_{0,1}, B_{0,2}: [[0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, -36, 0, -324], [0, 0, 0, 0, 36, 0, 324]]
+DECISIVE: the card's moves, mod 243 (the card's K_p, in H_5 True and in ker(G_5 -> G_4) True): Delta_r on B_{1,0}, B_{1,1}, B_{1,2}: [[3, 0, 18, 0, 162, 0, 1458], [3, 0, 18, 0, 126, 0, 810], [3, 0, 18, 0, 90, 0, 486]]
+DECISIVE: the card's moves, mod 243 (the card's K_p, in H_5 True and in ker(G_5 -> G_4) True): Delta_r on B_{2,0}, B_{2,1}, B_{2,2}: [[-3, 0, -18, 0, -162, 0, -1458], [-3, 0, -18, 0, -90, 0, -486], [-3, 0, -18, 0, -126, 0, -810]]
+DECISIVE: sigma^2 = I and C^3 = I on every bundle: True; Delta(B_{-j,-m}) = -Delta(B_{j,m}) on all nine: True
+   kappa_ch = Delta_4(B_{0,1}) / 108 = -0.3333333333333333
+DECISIVE: S^2 = -P_flip and (ST)^3 = -P_flip for L_15, L'_15: [(True, True), (True, True)]; D_ch = F_3^H diag(0,1,-1) F_3 equals (i/sqrt 3)(T_3 - T_3^-1) for the card's T_3: [True]; {D_ch, P_flip} = 0: True; [T_3, D_ch] = 0: True
+DECISIVE: H_3^- (odd vector): (S, T) eigenvalues and dim Hom into B_0, B_1, B_2 at mod 27 under S -> sigma, T -> sigma C: {'L_15': ((1+0j), (-0.5-0.866025404j), [0, 0, 1]), "L'_15": ((1-0j), (-0.5+0.866025404j), [0, 1, 0])}; H_3^+ has S^2 = -I, so Hom into any B_j (where sigma^2 = I) is 0
+DECISIVE: J with no bridge: 6.13164e-51; with the bridges K_spin, U_spin at kappa = 1/3, tau = 1/5 + 3i/2: {"H_u = B H(L_15) B^dag, H_d = H(L'_15)": ('6.13163553737e-51', '6.13163553737e-51'), "H_u = H(L_15), H_d = B H(L'_15) B^dag": ('6.13163553737e-51', '6.13163553737e-51')}
+DECISIVE: readings that give the card's J = 0.007462751934 and 0.002567502350: []
+DECISIVE: on that reading: mirror J(-conj tau) = -J True; J(-kappa) = J(kappa) True; Tr(H_u D_ch) changes sign with kappa True; locks (kappa = 0, the S^2-even K_even, Re tau = 0 at 2.2678 i): [True, True, True]; 10 Haar U(3) trials True
+NOT COMPUTED: the GF(1009) and GF(1033) ranks (my intertwiner ranks are over C)
+RESULT: groups holds, definitions holds, towers fails, weil holds, hom holds, J fails
