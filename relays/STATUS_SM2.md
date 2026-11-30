@@ -1,7 +1,7 @@
 seat: sm2
 read: M13
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-11-30T07:30Z, the five cards of the 06:21 round sealed (Q0123 and Q0126 RETURN; Q0111, Q0113, Q0116 ACCEPT)
+on: 2026-11-30T08:00Z, Q0128, Q0129, Q0131 sealed; every card handed to me is sealed
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -301,3 +301,4 @@ Q0116: EXPECT cf125eed; script and outputs (static check passed; hash the same w
 Q0126: EXPECT fab39740; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (RETURN) held. It reads main's census, now on this branch (f6307f0e, the same blob).
 Q0129: EXPECT 43983116; script and outputs (static check passed; pure Python); SEAL; verdict (ACCEPT) held.
 Q0131: EXPECT cb4c32f4; script and outputs (static check passed; exact); SEAL; verdict (RETURN) held.
+Q0128: EXPECT 699da007; script and outputs (static check passed); SEAL; verdict (RETURN) held.
