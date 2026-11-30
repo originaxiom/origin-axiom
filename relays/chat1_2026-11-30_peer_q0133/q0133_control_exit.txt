@@ -1,0 +1,1 @@
+python3 q0133_check.py --control: exit 1, stderr empty; its output is identical to q0133_control_out.txt (rerun after run 2, script unchanged).

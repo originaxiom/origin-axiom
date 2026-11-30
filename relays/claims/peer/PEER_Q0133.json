@@ -1,0 +1,21 @@
+{
+ "card": "Q0133",
+ "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-11-30_peer_q0133/q0133_check.py",
+  "sha256": "c6ae59a1bacf0265",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-11-30_peer_q0133/q0133_check.py",
+  "control": "python3 relays/chat1_2026-11-30_peer_q0133/q0133_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "4de38c75a4337492"
+ },
+ "note": "A fault in the card. Recomputed in other code (exact) from the card's definitions; the verdict line reads False, on F5 alone: the card's stated count for {N} in R^6, 20, is not the number of the objects it defines, which is 1. F5: matter parities as torus elements exp(2 pi i x), x modulo Z^6: 0 in V_5 for all three vev sets; in R^6 1, 0, 0 for {N}, {nu^c}, {both}, against the card's 20, 0, 0. The one for {N} is x = (0, 1/2, 1/2, 0, 0, 0); the 19 constrained weights and the vev alone fix it. The pattern (N alone only, never in V_5) agrees. Conjecture, not checked (the card's script was not read): the 20 counts the conditions (15 odd and 4 even weights, and the vev). F1: 72 roots, 27 weights (as Weyl orbits, capped at 5000, not by string lowering). F2: psi, chi, Y, eta, w_N, w_nu^c, w_e^c as stated, each unique; eta/5 - ((3/5) Y - e_3/2) = -e_1. F3: the 27 split into main's eleven multiplets with its counts (against b1303_zprime.py, not the card's masked table); L and H_d share (Y, eta) = (-1/2, 1). F4: residual order 1 for all three vev sets in V_5 and R^6 (V_SM read as span(e_3, e_5, e_6, Y), the masked basis). F6: stabilisers (45, 5, 40), (45, 5, 40), (24, 4, 20); w_N - w_nu^c = (0, 1, 0, 0, 0, 0), a root's labels. F7: the E5 census 16, 2, 0. Not checked: SM-R614 (not opened); the card's multiplet table and its pin of b1303_zprime.py; the SU(3) x SU(2) reps (taken from main's table); B1303's other results; the card's controls, float literals and seal chain. Runs: run 1's F1 plant was stopped at its time limit (exit 124; a cyclic Cartan matrix); run 2 caps the Weyl orbits, nothing else. F5 fails unplanted, so its plant shows nothing. q0133_plants_alone.txt keeps the DECISIVE and CONTROL lines only; the control's exit, 1, is in q0133_control_exit.txt. Known before: the card via the mask; the docstring's prior, by hand, that F2, F3 and F5's 0 in V_5 hold. Family: this seat is fam1, as is fam1-v1-unset-04, whose SM-R614 the card verifies."
+}
