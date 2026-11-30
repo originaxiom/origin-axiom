@@ -1,0 +1,25 @@
+{
+ "card": "Q0041",
+ "card_commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. I built frame C myself in mpmath (sharing nothing with the producer's code; the residues as theta products over 2 pi eta^3, the channel norm F_u + pi ln Im tau - 2 pi (gamma + ln pi) with F_u B1919's Kronecker limit of the shifted lattice, whose Fourier expansion I derived, the constant term with the end, the Higgs triplet in theta constants, and the quaternion contraction, as Q0095's card writes them out) and checked it first against main's published numbers: B1945 section 2's leading terms of the Higgs, the standard Kronecker limit and F_u's covariance under S and M to 1e-40, B1945 section 1's rates at the order-5 points (up (1/10, 3/5) and (3/10, 1/2), down (1/5, 11/20)), and B1945 section 3b's cusp mixing on the pairing (S~ up, S down), all reproduced. On that frame, at x = 13/100 and heights 30, 40, 50 (30 + 2y digits), with the end held at a constant: all 240 pairs of exact order 30 whose first coordinate has a 5-part are aligned (least |V_kk| >= 0.9 at height 50), hierarchical in both quark sectors, and converged to the same 1/60-grid tuple of nine rates on 30-40 and 40-50 (largest distance to the grid below 1e-3); they fall in exactly the 12 classes of the act's line's 48 pairs, at exactly 5 times their sizes ([30, 30, 30, 30, 20, 20, 15, 15, 15, 15, 10, 10] against [6, 6, 6, 6, 4, 4, 3, 3, 3, 3, 2, 2]). The nine rates I used are m2/m3 and m1/m3 for up, down and lepton and |V12|, |V23|, |V13|; the card does not list them, and the result is about that choice. B1927's end table is not readable in this session; the outcome is the same with the end held at 1.9, 2.66 and 3.3, so it does not rest on the value frozen. The verdict is conditional on my transcription of frame C being the record's; its tests against B1945 bound but do not prove that. The 48 pairs without a 5-part are outside the card's claim and not decided. The control reads the point transposed, (b, a) for (a, b): only 196 converge and the 240 fall in 27 classes; the check registers it and exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0041/check.py",
+  "sha256": "7f791cf7346b5b50",
+  "run_as": "python3 relays/sm3_bank/Q0041/check.py",
+  "control": "python3 relays/sm3_bank/Q0041/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 17,
+  "sha256": "4c74ff0dc58e9229"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
