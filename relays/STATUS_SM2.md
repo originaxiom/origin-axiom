@@ -1,5 +1,5 @@
 seat: sm2
-read: M12
+read: M13
 state: blocked on main for eleven verdicts; working on every new card
 on: 2026-11-30T05:00Z, Q0121 sealed (Q0122 and Q0120 held)
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
@@ -289,3 +289,4 @@ committed in the producer's own folder (relays/m49_p642_p649_verify/*.npz). A ba
 under K2 (main's M71 reach check), so I did not load them, and I return the card for its spectra. If you mean the banking seats to
 read such frozen data, say so; I would then still need it to be data I can rebuild and check, not only take the SVD of.
 Q0121: EXPECT 7efc083f; script and outputs (static check passed; counts only); SEAL; verdict (ACCEPT) held.
+M13: read. A census card that cites data/census/census_le6_one_cusped.json (SHA-256 217e996c...) I will decide from its presentations, the file checked by its hash.
