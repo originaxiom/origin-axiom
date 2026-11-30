@@ -1,0 +1,2157 @@
+{
+  "blind_json_path": "relays/a2_common_2o2t_s447_referee_v2/referee_v2_blind_results.json",
+  "blind_json_sha256": "ab237053e33b3caf42cf5ad06ce75b764c6936ebb1232b6c8370a2384d3d237e",
+  "checks": [
+    {
+      "blind_v2": "A2-COMMON-2O2T-SPIN-COVER-AND-S447",
+      "detail": "exact",
+      "field": "card",
+      "matched": true,
+      "producer": "A2-COMMON-2O2T-SPIN-COVER-AND-S447",
+      "section": "META"
+    },
+    {
+      "blind_v2": "fam3-v1-high-03",
+      "detail": "exact",
+      "field": "seat_code",
+      "matched": true,
+      "producer": "fam3-v1-high-03",
+      "section": "META"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "ast_floats",
+      "matched": true,
+      "producer": 0,
+      "section": "META"
+    },
+    {
+      "blind_v2": "f50211a4a0a00c2f",
+      "detail": "exact",
+      "field": "input_sha16",
+      "matched": true,
+      "producer": "f50211a4a0a00c2f",
+      "section": "META"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "producer_json_floats",
+      "matched": true,
+      "producer": 0,
+      "section": "META"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "blind_json_floats",
+      "matched": true,
+      "producer": 0,
+      "section": "META"
+    },
+    {
+      "blind_v2": 1152,
+      "detail": "exact",
+      "field": "ord_2o2t",
+      "matched": true,
+      "producer": 1152,
+      "section": "C1"
+    },
+    {
+      "blind_v2": 8,
+      "detail": "exact",
+      "field": "ord_r_2o",
+      "matched": true,
+      "producer": 8,
+      "section": "C1"
+    },
+    {
+      "blind_v2": 6,
+      "detail": "exact",
+      "field": "ord_r_2t",
+      "matched": true,
+      "producer": 6,
+      "section": "C1"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "r12_decouples",
+      "matched": true,
+      "producer": true,
+      "section": "C1"
+    },
+    {
+      "blind_v2": [
+        432,
+        3888,
+        104976
+      ],
+      "detail": "exact",
+      "field": "tilde_G_orders",
+      "matched": true,
+      "producer": [
+        432,
+        3888,
+        104976
+      ],
+      "section": "C1"
+    },
+    {
+      "blind_v2": [
+        3456,
+        31104,
+        839808
+      ],
+      "detail": "exact",
+      "field": "hat_G_orders",
+      "matched": true,
+      "producer": [
+        3456,
+        31104,
+        839808
+      ],
+      "section": "C1"
+    },
+    {
+      "blind_v2": [
+        72,
+        648,
+        5832
+      ],
+      "detail": "exact",
+      "field": "orbit_sizes",
+      "matched": true,
+      "producer": [
+        72,
+        648,
+        5832
+      ],
+      "section": "C1"
+    },
+    {
+      "blind_v2": [
+        48,
+        48,
+        144
+      ],
+      "detail": "exact",
+      "field": "hat_H_orders",
+      "matched": true,
+      "producer": [
+        48,
+        48,
+        144
+      ],
+      "section": "C1"
+    },
+    {
+      "blind_v2": 8,
+      "detail": "exact",
+      "field": "hat_H3_comm_order",
+      "matched": true,
+      "producer": 8,
+      "section": "C1"
+    },
+    {
+      "blind_v2": 6,
+      "detail": "exact",
+      "field": "hat_H3_ab_order",
+      "matched": true,
+      "producer": 6,
+      "section": "C1"
+    },
+    {
+      "blind_v2": 4,
+      "detail": "exact",
+      "field": "hat_H3_center_order",
+      "matched": true,
+      "producer": 4,
+      "section": "C1"
+    },
+    {
+      "blind_v2": 14,
+      "detail": "exact",
+      "field": "hat_H3_conj_classes",
+      "matched": true,
+      "producer": 14,
+      "section": "C1"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "z2t_in_comm",
+      "matched": true,
+      "producer": true,
+      "section": "C1"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "z2o_in_comm",
+      "matched": true,
+      "producer": false,
+      "section": "C1"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "q8_lifts_to_mod243",
+      "matched": true,
+      "producer": true,
+      "section": "C1"
+    },
+    {
+      "blind_v2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "scalar_L15_s0_s1_vs_GF1069",
+      "matched": true,
+      "producer": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "scalar_Lp15_s0_s1_vs_GF1069",
+      "matched": true,
+      "producer": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "rank2_L15_s0_s1_vs_GF1069",
+      "matched": true,
+      "producer": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "rank2_Lp15_s0_s1_vs_GF1069",
+      "matched": true,
+      "producer": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "scalar_L15_s0_s1_vs_char3456",
+      "matched": true,
+      "producer": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "scalar_Lp15_s0_s1_vs_char3456",
+      "matched": true,
+      "producer": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "rank2_L15_s0_s1_vs_char3456",
+      "matched": true,
+      "producer": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "detail": "exact",
+      "field": "rank2_Lp15_s0_s1_vs_char3456",
+      "matched": true,
+      "producer": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "kp_in_2o_is_id",
+      "matched": true,
+      "producer": true,
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "detail": "both trace-0 order-4 elements of Q_8 <= 2T (SL(2,F_3) vs Hurwitz)",
+      "field": "kp_in_2t_Q8_order4_isomorphism",
+      "matched": true,
+      "producer": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "section": "C2"
+    },
+    {
+      "blind_v2": 3,
+      "detail": "exact",
+      "field": "ord_kp_tilde_G5",
+      "matched": true,
+      "producer": 3,
+      "section": "C2"
+    },
+    {
+      "blind_v2": 4,
+      "detail": "exact",
+      "field": "ord_kp_2t",
+      "matched": true,
+      "producer": 4,
+      "section": "C2"
+    },
+    {
+      "blind_v2": 12,
+      "detail": "exact",
+      "field": "ord_kp_hat_G5",
+      "matched": true,
+      "producer": 12,
+      "section": "C2"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "kp4_coprime_iso_ok",
+      "matched": true,
+      "producer": true,
+      "section": "C2"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "kp4_fixes_v0_moves_u0",
+      "matched": true,
+      "producer": true,
+      "section": "C2"
+    },
+    {
+      "blind_v2": 27,
+      "detail": "exact",
+      "field": "normal_3group_N_order",
+      "matched": true,
+      "producer": 27,
+      "section": "C2"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "N_in_ker_2o2t",
+      "matched": true,
+      "producer": true,
+      "section": "C2"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "curved_m1_m2_hom_zero_proved",
+      "matched": true,
+      "producer": true,
+      "section": "C2"
+    },
+    {
+      "blind_v2": [
+        "s447",
+        "s560"
+      ],
+      "detail": "exact",
+      "field": "survivors_2o",
+      "matched": true,
+      "producer": [
+        "s447",
+        "s560"
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        "m004",
+        "m207",
+        "m247",
+        "m266",
+        "s070",
+        "s099",
+        "s136",
+        "s447",
+        "s556",
+        "s560",
+        "s754",
+        "s820",
+        "s850",
+        "s882"
+      ],
+      "detail": "exact",
+      "field": "census_14_keys",
+      "matched": true,
+      "producer": [
+        "m004",
+        "m207",
+        "m247",
+        "m266",
+        "s070",
+        "s099",
+        "s136",
+        "s447",
+        "s556",
+        "s560",
+        "s754",
+        "s820",
+        "s850",
+        "s882"
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.m004.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [],
+      "detail": "exact",
+      "field": "census_14.m004.h1_torsion",
+      "matched": true,
+      "producer": [],
+      "section": "C3"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "census_14.m004.is_amphicheiral",
+      "matched": true,
+      "producer": true,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.m004.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.m004.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 3,
+      "detail": "exact",
+      "field": "census_14.m207.ngens",
+      "matched": true,
+      "producer": 3,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3,
+        3
+      ],
+      "detail": "exact",
+      "field": "census_14.m207.h1_torsion",
+      "matched": true,
+      "producer": [
+        3,
+        3
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "census_14.m207.is_amphicheiral",
+      "matched": true,
+      "producer": true,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 240,
+      "detail": "exact",
+      "field": "census_14.m207.n_2T",
+      "matched": true,
+      "producer": 240,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.m207.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.m247.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3
+      ],
+      "detail": "exact",
+      "field": "census_14.m247.h1_torsion",
+      "matched": true,
+      "producer": [
+        3
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.m247.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 144,
+      "detail": "exact",
+      "field": "census_14.m247.n_2T",
+      "matched": true,
+      "producer": 144,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.m247.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.m266.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [],
+      "detail": "exact",
+      "field": "census_14.m266.h1_torsion",
+      "matched": true,
+      "producer": [],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.m266.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.m266.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.m266.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.s070.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        27
+      ],
+      "detail": "exact",
+      "field": "census_14.s070.h1_torsion",
+      "matched": true,
+      "producer": [
+        27
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s070.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s070.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s070.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.s099.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3
+      ],
+      "detail": "exact",
+      "field": "census_14.s099.h1_torsion",
+      "matched": true,
+      "producer": [
+        3
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s099.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s099.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s099.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.s136.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [],
+      "detail": "exact",
+      "field": "census_14.s136.h1_torsion",
+      "matched": true,
+      "producer": [],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s136.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s136.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s136.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.s447.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [],
+      "detail": "exact",
+      "field": "census_14.s447.h1_torsion",
+      "matched": true,
+      "producer": [],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s447.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s447.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 144,
+      "detail": "exact",
+      "field": "census_14.s447.n_2O",
+      "matched": true,
+      "producer": 144,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 3,
+      "detail": "exact",
+      "field": "census_14.s556.ngens",
+      "matched": true,
+      "producer": 3,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3
+      ],
+      "detail": "exact",
+      "field": "census_14.s556.h1_torsion",
+      "matched": true,
+      "producer": [
+        3
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s556.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s556.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s556.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.s560.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [],
+      "detail": "exact",
+      "field": "census_14.s560.h1_torsion",
+      "matched": true,
+      "producer": [],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s560.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s560.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s560.n_2O",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 3,
+      "detail": "exact",
+      "field": "census_14.s754.ngens",
+      "matched": true,
+      "producer": 3,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [],
+      "detail": "exact",
+      "field": "census_14.s754.h1_torsion",
+      "matched": true,
+      "producer": [],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s754.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s754.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s754.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.s820.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3
+      ],
+      "detail": "exact",
+      "field": "census_14.s820.h1_torsion",
+      "matched": true,
+      "producer": [
+        3
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s820.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 144,
+      "detail": "exact",
+      "field": "census_14.s820.n_2T",
+      "matched": true,
+      "producer": 144,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s820.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "census_14.s850.ngens",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [],
+      "detail": "exact",
+      "field": "census_14.s850.h1_torsion",
+      "matched": true,
+      "producer": [],
+      "section": "C3"
+    },
+    {
+      "blind_v2": false,
+      "detail": "exact",
+      "field": "census_14.s850.is_amphicheiral",
+      "matched": true,
+      "producer": false,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 48,
+      "detail": "exact",
+      "field": "census_14.s850.n_2T",
+      "matched": true,
+      "producer": 48,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s850.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 3,
+      "detail": "exact",
+      "field": "census_14.s882.ngens",
+      "matched": true,
+      "producer": 3,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3
+      ],
+      "detail": "exact",
+      "field": "census_14.s882.h1_torsion",
+      "matched": true,
+      "producer": [
+        3
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "census_14.s882.is_amphicheiral",
+      "matched": true,
+      "producer": true,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 288,
+      "detail": "exact",
+      "field": "census_14.s882.n_2T",
+      "matched": true,
+      "producer": 288,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "census_14.s882.n_2O",
+      "matched": true,
+      "producer": 0,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 6,
+      "detail": "exact",
+      "field": "lifting.s447.n_2O_classes",
+      "matched": true,
+      "producer": 6,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 4,
+      "detail": "exact",
+      "field": "lifting.s447.n_2T_classes",
+      "matched": true,
+      "producer": 4,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "detail": "exact",
+      "field": "lifting.s447.l3_valid_per_class",
+      "matched": true,
+      "producer": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "detail": "exact",
+      "field": "lifting.s447.l3_surj_per_class",
+      "matched": true,
+      "producer": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2592,
+      "detail": "exact",
+      "field": "lifting.s447.l3_total_surj",
+      "matched": true,
+      "producer": 2592,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3456,
+        3456,
+        3456,
+        3456
+      ],
+      "detail": "exact",
+      "field": "lifting.s447.joint_orders_hat_G3",
+      "matched": true,
+      "producer": [
+        3456,
+        3456,
+        3456,
+        3456
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "lifting.s447.joint_exact_hat_G3_classes",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "detail": "exact",
+      "field": "lifting.s447.l4_valid_per_class",
+      "matched": true,
+      "producer": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "detail": "exact",
+      "field": "lifting.s447.l4_surj_per_class",
+      "matched": true,
+      "producer": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": 243,
+      "detail": "exact",
+      "field": "lifting.s447.l5_valid_lifts",
+      "matched": true,
+      "producer": 243,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 3888,
+      "detail": "exact",
+      "field": "lifting.s447.l5_schreier_mod81",
+      "matched": true,
+      "producer": 3888,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 27,
+      "detail": "exact",
+      "field": "lifting.s447.l5_schreier_K5",
+      "matched": true,
+      "producer": 27,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 104976,
+      "detail": "exact",
+      "field": "lifting.s447.l5_img_order",
+      "matched": true,
+      "producer": 104976,
+      "section": "C3"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "lifting.s447.l5_rel_ok",
+      "matched": true,
+      "producer": true,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "lifting.s560.n_2O_classes",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 4,
+      "detail": "exact",
+      "field": "lifting.s560.n_2T_classes",
+      "matched": true,
+      "producer": 4,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        27,
+        27
+      ],
+      "detail": "exact",
+      "field": "lifting.s560.l3_valid_per_class",
+      "matched": true,
+      "producer": [
+        27,
+        27
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        18,
+        18
+      ],
+      "detail": "exact",
+      "field": "lifting.s560.l3_surj_per_class",
+      "matched": true,
+      "producer": [
+        18,
+        18
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": 864,
+      "detail": "exact",
+      "field": "lifting.s560.l3_total_surj",
+      "matched": true,
+      "producer": 864,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        3456,
+        3456,
+        3456,
+        3456
+      ],
+      "detail": "exact",
+      "field": "lifting.s560.joint_orders_hat_G3",
+      "matched": true,
+      "producer": [
+        3456,
+        3456,
+        3456,
+        3456
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": 2,
+      "detail": "exact",
+      "field": "lifting.s560.joint_exact_hat_G3_classes",
+      "matched": true,
+      "producer": 2,
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        27,
+        27
+      ],
+      "detail": "exact",
+      "field": "lifting.s560.l4_valid_per_class",
+      "matched": true,
+      "producer": [
+        27,
+        27
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": [
+        27,
+        27
+      ],
+      "detail": "exact",
+      "field": "lifting.s560.l4_surj_per_class",
+      "matched": true,
+      "producer": [
+        27,
+        27
+      ],
+      "section": "C3"
+    },
+    {
+      "blind_v2": 243,
+      "detail": "exact",
+      "field": "lifting.s560.l5_valid_lifts",
+      "matched": true,
+      "producer": 243,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 3888,
+      "detail": "exact",
+      "field": "lifting.s560.l5_schreier_mod81",
+      "matched": true,
+      "producer": 3888,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 27,
+      "detail": "exact",
+      "field": "lifting.s560.l5_schreier_K5",
+      "matched": true,
+      "producer": 27,
+      "section": "C3"
+    },
+    {
+      "blind_v2": 104976,
+      "detail": "exact",
+      "field": "lifting.s560.l5_img_order",
+      "matched": true,
+      "producer": 104976,
+      "section": "C3"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "lifting.s560.l5_rel_ok",
+      "matched": true,
+      "producer": true,
+      "section": "C3"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "all_in_fd",
+      "matched": true,
+      "producer": true,
+      "section": "C4"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "all_6_chiral_nonzero",
+      "matched": true,
+      "producer": true,
+      "section": "C4"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "m004_zero_ok",
+      "matched": true,
+      "producer": true,
+      "section": "C4"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "mirror_odd_ok",
+      "matched": true,
+      "producer": true,
+      "section": "C4"
+    },
+    {
+      "blind_v2": true,
+      "detail": "exact",
+      "field": "haar_u3_10trials_ok",
+      "matched": true,
+      "producer": true,
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0",
+      "detail": "abs_diff=0.0 < 1e-40",
+      "field": "m004_max_str",
+      "matched": true,
+      "producer": "0.0",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "2.86757e-57",
+      "detail": "producer < 1e-42 and blind_v2 < 1e-50",
+      "field": "max_mir_err_str_below_threshold",
+      "matched": true,
+      "producer": "6.56859e-47",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "9.31959e-57",
+      "detail": "producer < 1e-38 and blind_v2 < 1e-48",
+      "field": "max_haar_err_str_below_threshold",
+      "matched": true,
+      "producer": "3.25008e-47",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.000143066223439261",
+      "detail": "abs_diff=2.23439e-10 < 1e-7",
+      "field": "chiral_min_str",
+      "matched": true,
+      "producer": "0.000143066",
+      "section": "C4"
+    },
+    {
+      "blind_v2": [
+        "m004",
+        "m266",
+        "s136",
+        "s447",
+        "s560",
+        "s754",
+        "s850"
+      ],
+      "detail": "exact",
+      "field": "per_manifold_keys",
+      "matched": true,
+      "producer": [
+        "m004",
+        "m266",
+        "s136",
+        "s447",
+        "s560",
+        "s754",
+        "s850"
+      ],
+      "section": "C4"
+    },
+    {
+      "blind_v2": "4.271376030867115427925513e-65",
+      "detail": "abs_diff=1.32885e-75 < 1e-8",
+      "field": "per_manifold.m004.tau_re_10",
+      "matched": true,
+      "producer": "4.271376031e-65",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "3.464101615137754587054893",
+      "detail": "abs_diff=1.37755e-10 < 1e-8",
+      "field": "per_manifold.m004.tau_im_10",
+      "matched": true,
+      "producer": "3.464101615",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0",
+      "detail": "abs_diff=0.0 < 1e-7",
+      "field": "per_manifold.m004.J_K_bos_8",
+      "matched": true,
+      "producer": "0",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0",
+      "detail": "abs_diff=0.0 < 1e-7",
+      "field": "per_manifold.m004.J_U_bos_8",
+      "matched": true,
+      "producer": "0",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0",
+      "detail": "abs_diff=0.0 < 1e-7",
+      "field": "per_manifold.m004.J_K_spin_8",
+      "matched": true,
+      "producer": "0",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0",
+      "detail": "abs_diff=0.0 < 1e-7",
+      "field": "per_manifold.m004.J_U_spin_8",
+      "matched": true,
+      "producer": "0",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.1102611287369573133896466",
+      "detail": "abs_diff=3.69573e-11 < 1e-8",
+      "field": "per_manifold.m266.tau_re_10",
+      "matched": true,
+      "producer": "-0.1102611287",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "1.241807837189837522133856",
+      "detail": "abs_diff=1.89838e-10 < 1e-8",
+      "field": "per_manifold.m266.tau_im_10",
+      "matched": true,
+      "producer": "1.241807837",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.00869000715524584",
+      "detail": "abs_diff=4.47542e-11 < 1e-7",
+      "field": "per_manifold.m266.J_K_bos_8",
+      "matched": true,
+      "producer": "-0.0086900072",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.0086900072",
+      "detail": "exact",
+      "field": "per_manifold.m266.J_K_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.0086900072",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.00308001422882039",
+      "detail": "abs_diff=2.88204e-11 < 1e-7",
+      "field": "per_manifold.m266.J_U_bos_8",
+      "matched": true,
+      "producer": "-0.0030800142",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.0030800142",
+      "detail": "exact",
+      "field": "per_manifold.m266.J_U_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.0030800142",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.00526270977816003",
+      "detail": "abs_diff=2.184e-11 < 1e-7",
+      "field": "per_manifold.m266.J_K_spin_8",
+      "matched": true,
+      "producer": "-0.0052627098",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.0052627098",
+      "detail": "exact",
+      "field": "per_manifold.m266.J_K_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.0052627098",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.000743387251443836",
+      "detail": "abs_diff=1.44384e-12 < 1e-7",
+      "field": "per_manifold.m266.J_U_spin_8",
+      "matched": true,
+      "producer": "-0.00074338725",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.00074338725",
+      "detail": "exact",
+      "field": "per_manifold.m266.J_U_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.00074338725",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.3817497312682957421415267",
+      "detail": "abs_diff=3.17043e-11 < 1e-8",
+      "field": "per_manifold.s136.tau_re_10",
+      "matched": true,
+      "producer": "0.3817497313",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "1.578923516561053209102468",
+      "detail": "abs_diff=4.38947e-10 < 1e-8",
+      "field": "per_manifold.s136.tau_im_10",
+      "matched": true,
+      "producer": "1.578923517",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0107933244265677",
+      "detail": "abs_diff=4.26568e-10 < 1e-7",
+      "field": "per_manifold.s136.J_K_bos_8",
+      "matched": true,
+      "producer": "0.010793324",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.010793324",
+      "detail": "exact",
+      "field": "per_manifold.s136.J_K_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.010793324",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00367050957858579",
+      "detail": "abs_diff=2.14142e-11 < 1e-7",
+      "field": "per_manifold.s136.J_U_bos_8",
+      "matched": true,
+      "producer": "0.0036705096",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0036705096",
+      "detail": "exact",
+      "field": "per_manifold.s136.J_U_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0036705096",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00667218968141281",
+      "detail": "abs_diff=1.85872e-11 < 1e-7",
+      "field": "per_manifold.s136.J_K_spin_8",
+      "matched": true,
+      "producer": "0.0066721897",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0066721897",
+      "detail": "exact",
+      "field": "per_manifold.s136.J_K_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0066721897",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.000885908253764199",
+      "detail": "abs_diff=3.7642e-12 < 1e-7",
+      "field": "per_manifold.s136.J_U_spin_8",
+      "matched": true,
+      "producer": "0.00088590825",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00088590825",
+      "detail": "exact",
+      "field": "per_manifold.s136.J_U_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.00088590825",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.05793963744628769590490509",
+      "detail": "abs_diff=3.7123e-12 < 1e-8",
+      "field": "per_manifold.s447.tau_re_10",
+      "matched": true,
+      "producer": "0.05793963745",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "1.5853591037138851765065",
+      "detail": "abs_diff=2.86115e-10 < 1e-8",
+      "field": "per_manifold.s447.tau_im_10",
+      "matched": true,
+      "producer": "1.585359104",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00173569744910491",
+      "detail": "abs_diff=4.91049e-11 < 1e-7",
+      "field": "per_manifold.s447.J_K_bos_8",
+      "matched": true,
+      "producer": "0.0017356974",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0017356974",
+      "detail": "exact",
+      "field": "per_manifold.s447.J_K_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0017356974",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.000592754318830033",
+      "detail": "abs_diff=1.16997e-12 < 1e-7",
+      "field": "per_manifold.s447.J_U_bos_8",
+      "matched": true,
+      "producer": "0.00059275432",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00059275432",
+      "detail": "exact",
+      "field": "per_manifold.s447.J_U_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.00059275432",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00106456139034455",
+      "detail": "abs_diff=9.65545e-12 < 1e-7",
+      "field": "per_manifold.s447.J_K_spin_8",
+      "matched": true,
+      "producer": "0.0010645614",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0010645614",
+      "detail": "exact",
+      "field": "per_manifold.s447.J_K_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0010645614",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.000143066223439261",
+      "detail": "abs_diff=3.43926e-12 < 1e-7",
+      "field": "per_manifold.s447.J_U_spin_8",
+      "matched": true,
+      "producer": "0.00014306622",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00014306622",
+      "detail": "exact",
+      "field": "per_manifold.s447.J_U_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.00014306622",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.4797971839601095937964439",
+      "detail": "abs_diff=3.98904e-11 < 1e-8",
+      "field": "per_manifold.s560.tau_re_10",
+      "matched": true,
+      "producer": "0.479797184",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "1.365119153111425593538585",
+      "detail": "abs_diff=1.11426e-10 < 1e-8",
+      "field": "per_manifold.s560.tau_im_10",
+      "matched": true,
+      "producer": "1.365119153",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0237952685138531",
+      "detail": "abs_diff=4.86147e-10 < 1e-7",
+      "field": "per_manifold.s560.J_K_bos_8",
+      "matched": true,
+      "producer": "0.023795269",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.023795269",
+      "detail": "exact",
+      "field": "per_manifold.s560.J_K_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.023795269",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00836833236008627",
+      "detail": "abs_diff=3.99137e-11 < 1e-7",
+      "field": "per_manifold.s560.J_U_bos_8",
+      "matched": true,
+      "producer": "0.0083683324",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0083683324",
+      "detail": "exact",
+      "field": "per_manifold.s560.J_U_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0083683324",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0149772186847854",
+      "detail": "abs_diff=3.15215e-10 < 1e-7",
+      "field": "per_manifold.s560.J_K_spin_8",
+      "matched": true,
+      "producer": "0.014977219",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.014977219",
+      "detail": "exact",
+      "field": "per_manifold.s560.J_K_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.014977219",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00201976716020418",
+      "detail": "abs_diff=3.97958e-11 < 1e-7",
+      "field": "per_manifold.s560.J_U_spin_8",
+      "matched": true,
+      "producer": "0.0020197672",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0020197672",
+      "detail": "exact",
+      "field": "per_manifold.s560.J_U_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0020197672",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.1714836394612582167899454",
+      "detail": "abs_diff=3.87418e-11 < 1e-8",
+      "field": "per_manifold.s754.tau_re_10",
+      "matched": true,
+      "producer": "-0.1714836395",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "1.007850227258439331366931",
+      "detail": "abs_diff=2.58439e-10 < 1e-8",
+      "field": "per_manifold.s754.tau_im_10",
+      "matched": true,
+      "producer": "1.007850227",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.0241635336712309",
+      "detail": "abs_diff=3.28769e-10 < 1e-7",
+      "field": "per_manifold.s754.J_K_bos_8",
+      "matched": true,
+      "producer": "-0.024163534",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.024163534",
+      "detail": "exact",
+      "field": "per_manifold.s754.J_K_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.024163534",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.00721861964468009",
+      "detail": "abs_diff=4.46801e-11 < 1e-7",
+      "field": "per_manifold.s754.J_U_bos_8",
+      "matched": true,
+      "producer": "-0.0072186196",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.0072186196",
+      "detail": "exact",
+      "field": "per_manifold.s754.J_U_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.0072186196",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.012589923167718",
+      "detail": "abs_diff=1.67718e-10 < 1e-7",
+      "field": "per_manifold.s754.J_K_spin_8",
+      "matched": true,
+      "producer": "-0.012589923",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.012589923",
+      "detail": "exact",
+      "field": "per_manifold.s754.J_K_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.012589923",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.00174227435921048",
+      "detail": "abs_diff=4.07895e-11 < 1e-7",
+      "field": "per_manifold.s754.J_U_spin_8",
+      "matched": true,
+      "producer": "-0.0017422744",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "-0.0017422744",
+      "detail": "exact",
+      "field": "per_manifold.s754.J_U_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "-0.0017422744",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.1883241142898937319067964",
+      "detail": "abs_diff=1.01063e-11 < 1e-8",
+      "field": "per_manifold.s850.tau_re_10",
+      "matched": true,
+      "producer": "0.1883241143",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "1.198533080805652650124013",
+      "detail": "abs_diff=1.94347e-10 < 1e-8",
+      "field": "per_manifold.s850.tau_im_10",
+      "matched": true,
+      "producer": "1.198533081",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0166570005158943",
+      "detail": "abs_diff=4.84106e-10 < 1e-7",
+      "field": "per_manifold.s850.J_K_bos_8",
+      "matched": true,
+      "producer": "0.016657001",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.016657001",
+      "detail": "exact",
+      "field": "per_manifold.s850.J_K_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.016657001",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00593128140444479",
+      "detail": "abs_diff=4.44479e-12 < 1e-7",
+      "field": "per_manifold.s850.J_U_bos_8",
+      "matched": true,
+      "producer": "0.0059312814",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0059312814",
+      "detail": "exact",
+      "field": "per_manifold.s850.J_U_bos_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0059312814",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0100874022089565",
+      "detail": "abs_diff=2.08956e-10 < 1e-7",
+      "field": "per_manifold.s850.J_K_spin_8",
+      "matched": true,
+      "producer": "0.010087402",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.010087402",
+      "detail": "exact",
+      "field": "per_manifold.s850.J_K_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.010087402",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.00143156448419358",
+      "detail": "abs_diff=1.58064e-11 < 1e-7",
+      "field": "per_manifold.s850.J_U_spin_8",
+      "matched": true,
+      "producer": "0.0014315645",
+      "section": "C4"
+    },
+    {
+      "blind_v2": "0.0014315645",
+      "detail": "exact",
+      "field": "per_manifold.s850.J_U_spin_8_exact_8sig_str",
+      "matched": true,
+      "producer": "0.0014315645",
+      "section": "C4"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "cross_diff_script_ast_floats",
+      "matched": true,
+      "producer": 0,
+      "section": "META"
+    },
+    {
+      "blind_v2": 0,
+      "detail": "exact",
+      "field": "cross_diff_script_ast_complex",
+      "matched": true,
+      "producer": 0,
+      "section": "META"
+    }
+  ],
+  "claim_card": "A2-COMMON-2O2T-SPIN-COVER-AND-S447",
+  "discrepancies": [],
+  "discrepancies_count": 0,
+  "exact_8sig_chiral_J_string_matches": 24,
+  "exact_8sig_chiral_J_total": 24,
+  "matched_fields_count": 217,
+  "max_J_abs_diff_vs_15sig": "4.86147e-10",
+  "max_J_rel_diff_vs_15sig": "3.95214e-8",
+  "producer_json_path": "relays/a2_common_2o2t_s447/a2_common_2o2t_s447_results.json",
+  "producer_json_sha256": "226f08218d4dcdecb473b6f0da4ff839ffffb9d5a4fd7c8fe1e73e6bbfc00cbd",
+  "referee_version": "v2-disjoint-cold-room",
+  "rpf_caught_count": 5,
+  "rpf_total_count": 5,
+  "total_fields_compared": 217,
+  "verdict": "PASS"
+}
