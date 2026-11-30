@@ -1,0 +1,23 @@
+{
+ "card": "Q0128",
+ "card_commit": "8cef4ff1adc7b81eeb55d3198601fb2dc12868a0",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-30_peer_q0128/q0128_check.py",
+  "sha256": "2012802d0e462445",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-11-30_peer_q0128/q0128_check.py",
+  "control": "python3 relays/chat1_2026-11-30_peer_q0128/q0128_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "7ba1689cf063d525"
+ },
+ "note": "Recomputed in other code from the card's definitions. Y1 to Y4 hold where this seat checks them. Y1: for the four sign lifts of A_0 = LR, B_0 = (RL)^-1, K = [[-1, -6], [0, -1]], traces 3s; the Nielsen moves, read from the matrices, fix (1, 1, 1) and act on the mixed triples as S_3; Phi is equivariant; theta_L, theta_R are the characteristics' permutations under tau -> tau + 1 and tau -> tau/(tau + 1) (this seat's reading of 'under L and R', z-independence within 1e-40). In |entries| <= 3000: 280 nonzero solutions of x^2 + y^2 + z^2 = xyz, 70 positive, 210 mixed (found by solving for z), each mixed one descending to one of the base triples; the tie identity gives a = b = 1 alone. Y2: at omega the three |theta| agree, |eta| = 3^(1/8) Gamma(1/3)^(3/2)/(2 pi) within 1e-70, the cube 432 within 1e-60, the brackets and ratio 33.67. Y3: the y^1 coefficient 2 pi zeta(3)/45 (sympy); E_2(omega) = 2 sqrt 3/pi, E_2_hat(omega) = 0; Jacobi's quartic and 16 p prod (1 - p^2n)^12 to p^60. Y4: det J_Theta = 2 u^2 theta_00(u^3) prod (1 - u^6n)^8 to u^180; the cube 16; sigma ratios 0.481251079, 0.412668920; three fixed unitary pairs. Not checked: the Z^3 proof's mod-3 step and root sandwich (one algebraic step checked, the tie case); the symbolic Q(omega) proof and the cube 16's derivation (numeric here); the C claims (C cycling the base triples, C fixing omega, the covariance argument for E_2_hat); the positives' descent to (3, 3, 3); certified enclosures; 1e-70 where the card says it (1e-60 here); that c_0 is the lattice sum's constant term; Haar trials, Householder, controls. Post hoc, by hand: the sandwich '0 < 3ab - c < b' fails at (1, 1, 2), where 3ab - c = b; c' <= b < c still gives the descent. Plants: one per part; most sub-checks have none. Known before: the card via the mask; the identities are classical, while 70/210/280, the Wronskian form, the cube 16 and the brackets came from the card."
+}
