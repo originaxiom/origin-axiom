@@ -1,0 +1,9 @@
+DECISIVE: E_6: 72 roots, 27 weights; psi = ['4', '3', '5', '6', '4', '2'] with values ['-2', '1', '4'] on the 27; chi = ['0', '5', '3', '6', '4', '2']; Y = ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta = ['5', '15/2', '17/2', '12', '8', '4']; w_N, w_nu^c, w_e^c = [(1, 0, 0, 0, 0, 0)], [(1, -1, 0, 0, 0, 0)], [(1, 1, 0, -1, 0, 0)]; all as the card states: False
+DECISIVE: the 27 by (6Y, psi, chi, eta) equals the card's 11 multiplets with their dimensions: False; eta(nu^c) = -5/2, eta(N) = 5; eta/5 - ((3/5) Y - e_3/2) = ['1', '3/2', '5/2', '3', '2', '1']
+DECISIVE: Smith-form residual orders (V_5, R^6) for {nu^c}, {N}, {nu^c, N}: {'nu^c': (1, 1), 'N': (2, 1), 'both': (1, 1)}; V_5 has codimension 1
+DECISIVE: matter parity: the 27 span Z^6: True; in V_5, L and H_d have the same pairing with every basis vector, so no solution: False; in R^6/Z^6, solutions for the vev sets {N}, {nu^c}, {nu^c, N}: [1, 0, 0]
+   the constraint matrices have full rank with Smith invariants {'N': [1, 1, 1, 1, 1, 1], 'nu^c': [1, 1, 1, 1, 1, 1], 'both': [1, 1, 1, 1, 1, 1]}, so the solutions form at most one torus element
+DECISIVE: compact stabilisers (dim, rank, roots): N (45, 5, 40), nu^c (45, 5, 40), both (24, 4, 20); w_N - w_nu^c = (0, 1, 0, 0, 0, 0) is an E_6 root: True
+DECISIVE: E5 mod-2 census (total, commuting with SU(3) x SU(2), matter-parity hits): (16, 2, 0)
+FINDING: matter parity in R^6 as torus elements: 1 for {N}, 0 for {nu^c} and for both; the card states 20 for {N}
+RESULT: vectors fails, table fails, residual fails, parity in V_5 fails, parity finding holds, stabilisers holds, census holds
