@@ -10,8 +10,10 @@ cusp shapes come from this seat's own SnapPy 3.3.2, not from the card's pinned i
 
 RUNS. Run 1 (0bc914dc6) was stopped by the session's time limit inside W6's level 5, after printing W1 to W5. Run 2
 (24bc86e52, W6's level 5 evaluated on two points, for speed only) printed W1 to W6 and stopped in W7 on reading
-SnapPy's number '... e-65' (a space before the exponent). Run 3 (this version) fixes that reading, skips W6's later
-levels once a level fails (the verdict cannot change), and adds --only. The condition below is unchanged throughout.
+SnapPy's number '... e-65' (a space before the exponent). Run 3 (bca03f46c) fixed that reading, skipped W6's later
+levels once a level fails (the verdict cannot change) and added --only; it was stopped by this seat, because the
+whole would pass main's rerun limit of 1800 s. Run 4 (this version) tests surjectivity at level 5 once per orbit of
+K_5's conjugation on the valid lifts. The condition below is unchanged throughout.
 
 WHAT THIS SEAT KNEW BEFORE. It read the card through the mask, so the card's visible numbers below were known before
 the run, as a peer's are. Its notes on Q0111 and Q0116 (same producer) checked |G_k|, the double cover's orders
@@ -727,6 +729,7 @@ def w6():
     Kpair = {(Kl[i][v05], Kl[i][u05]): i for i in range(nK)}
     pair_inj = len(Kpair) == nK
     ok5, spread, nsurj5, nvalid5, nonsurj = abel and nK == 27 and pair_inj, {}, 0, 0, 0
+    nreps5 = 0
     for hn, (name, a4, b4) in enumerate(homs4):
         gens, rels, _, _, _, _ = snap_group(name)
         Ah, Bh = lift5(a4), lift5(b4)
@@ -734,21 +737,22 @@ def w6():
         Ahi, Bhi = np.argsort(Ah).astype(np.int32).tolist(), np.argsort(Bh).astype(np.int32).tolist()
         LA = [key4[(P4[a4][P4[j]].tobytes(), O2.m(q4[a4], q4[j]))] for j in range(len(P4))]
         LB = [key4[(P4[b4][P4[j]].tobytes(), O2.m(q4[b4], q4[j]))] for j in range(len(P4))]
-        nv = 0
+        def mk_app(k1, k2):
+            K1, K1i, K2, K2i = Kl[k1], Kil[k1], Kl[k2], Kil[k2]
+
+            def app(ch, p):                                # the generator ch (a, A, b, B) of this lift on a point
+                if ch == "a":
+                    return Ahl[K1[p]]
+                if ch == "A":
+                    return K1i[Ahi[p]]
+                if ch == "b":
+                    return Bhl[K2[p]]
+                return K2i[Bhi[p]]
+            return app
+        valid = []
         for k1 in range(nK):
-            K1, K1i = Kl[k1], Kil[k1]
             for k2 in range(nK):
-                K2, K2i = Kl[k2], Kil[k2]
-
-                def app(ch, p):                            # the generator ch (a, A, b, B) of this lift on a point
-                    if ch == "a":
-                        return Ahl[K1[p]]
-                    if ch == "A":
-                        return K1i[Ahi[p]]
-                    if ch == "b":
-                        return Bhl[K2[p]]
-                    return K2i[Bhi[p]]
-
+                app = mk_app(k1, k2)
                 good = True
                 for r in rels:
                     for p0 in (v05, u05):
@@ -760,40 +764,58 @@ def w6():
                             break
                     if not good:
                         break
-                if not good:
-                    continue
-                nv += 1
-                # Schreier elements over tilde_G_4, collected until their submodule is all of K_5. A node keeps its
-                # tree parent and letter, and t_u's images of v0 and u0; t_v^-1 is applied by walking up the tree.
-                par, img = {0: (-1, None)}, {0: (v05, u05)}
-                order, found, full, pos = [0], [], False, 0
-                while pos < len(order) and not full:
-                    u = order[pos]
-                    pos += 1
-                    for ch, LX in (("a", LA), ("b", LB)):
-                        v = LX[u]
-                        y0, y1 = app(ch, img[u][0]), app(ch, img[u][1])
-                        if v not in par:
-                            par[v] = (u, ch)
-                            img[v] = (y0, y1)
-                            order.append(v)
-                        else:
-                            w = v
-                            while par[w][0] != -1:
-                                w, c = par[w]
-                                ci = c.upper()
-                                y0, y1 = app(ci, y0), app(ci, y1)
-                            sx = Kpair[(y0, y1)]
-                            if sx != 0 and sx not in found:
-                                found.append(sx)
-                                if submodule(found) == nK:
-                                    full = True
-                                    break
-                size = submodule(found) if found else 1
-                if size == nK:
-                    nsurj5 += 1
-                else:
-                    nonsurj += 1
+                if good:
+                    valid.append((k1, k2))
+        nv = len(valid)
+        # Revised for run 4 (speed only; the condition is unchanged): conjugating a lift by x in K_5 gives the lift
+        # (k1 (A^-1 x A) x^-1, k2 (B^-1 x B) x^-1), which generates a conjugate subgroup, so surjectivity is tested
+        # once per orbit of K_5 on the valid lifts (checked to be unions of cosets; else every lift is tested).
+        vset = set(valid)
+
+        def cshift(x, Hl, Hi):
+            return Kpair[tuple(Hi[Kl[x][Hl[Kil[x][p0]]]] for p0 in (v05, u05))]
+        shifts = {(cshift(x, Ahl, Ahi), cshift(x, Bhl, Bhi)) for x in range(nK)}
+        orbs, cosets_ok = {}, True
+        for (k1, k2) in valid:
+            orb = frozenset((Kmt[k1][a], Kmt[k2][b]) for (a, b) in shifts)
+            cosets_ok = cosets_ok and orb <= vset
+            orbs.setdefault(min(orb), orb)
+        if not cosets_ok or sum(len(o) for o in orbs.values()) != nv:
+            orbs = {v: frozenset([v]) for v in valid}
+        nreps5 += len(orbs)
+        for rep, orb in orbs.items():
+            app = mk_app(*rep)
+            # Schreier elements over tilde_G_4, collected until their submodule is all of K_5. A node keeps its
+            # tree parent and letter, and t_u's images of v0 and u0; t_v^-1 is applied by walking up the tree.
+            par, img = {0: (-1, None)}, {0: (v05, u05)}
+            order, found, full, pos = [0], [], False, 0
+            while pos < len(order) and not full:
+                u = order[pos]
+                pos += 1
+                for ch, LX in (("a", LA), ("b", LB)):
+                    v = LX[u]
+                    y0, y1 = app(ch, img[u][0]), app(ch, img[u][1])
+                    if v not in par:
+                        par[v] = (u, ch)
+                        img[v] = (y0, y1)
+                        order.append(v)
+                    else:
+                        w = v
+                        while par[w][0] != -1:
+                            w, c = par[w]
+                            ci = c.upper()
+                            y0, y1 = app(ci, y0), app(ci, y1)
+                        sx = Kpair[(y0, y1)]
+                        if sx != 0 and sx not in found:
+                            found.append(sx)
+                            if submodule(found) == nK:
+                                full = True
+                                break
+            size = submodule(found) if found else 1
+            if size == nK:
+                nsurj5 += len(orb)
+            else:
+                nonsurj += len(orb)
         spread[nv] = spread.get(nv, 0) + 1
         nvalid5 += nv
         ok5 = ok5 and nv == 243
@@ -803,7 +825,8 @@ def w6():
             break
     ok5 = ok5 and nonsurj == 0 and nsurj5 == nvalid5 and len(homs4) > 0
     info("(information) level 5: K_5 abelian %s, |K_5| = %d; valid lifts per level-4 surjection %s; "
-         "valid %d, surjective %d, not surjective %d" % (abel, nK, spread, nvalid5, nsurj5, nonsurj))
+         "valid %d, surjective %d, not surjective %d; orbit representatives tested %d"
+         % (abel, nK, spread, nvalid5, nsurj5, nonsurj, nreps5))
     ok = ok3 and ok4 and ok5
     say("W6 tilde_G_3: 27 valid, 18 surjective of 81 per 2O surjection, totals %s %s; tilde_G_4: 27 of 81 valid, "
         "all surjective %s; tilde_G_5: 243 of 729 valid, all surjective %s: %s"
