@@ -606,32 +606,45 @@ def run_e2_bilinear_pencil_bounds():
     det_2x2_orthonormal = sp.simplify(sp.expand(B_2x2.det()) / (hn_nrm2 ** 3))
     b1966_e4_symbolic_ok = (sp.expand(det_2x2_orthonormal + hn_nrm2 * (uu + w ** 2)) == 0)
 
-    # Symbolic Pauli spinor-to-pencil isometry & rank-1 factorization:
+    # Symbolic SU(2)-covariant Pauli ket-bra isometry & 2x2 operator-norm factorization:
+    # u_k(M) = (1/2) tr(sigma_k M), w(M) = (i/2) tr(M): M -> U M U^H induces u -> R(U) u, w -> w!
     sx = sp.Matrix([[0, 1], [1, 0]])
     sy = sp.Matrix([[0, -sp.I], [sp.I, 0]])
     sz = sp.Matrix([[1, 0], [0, -1]])
-    eps = sp.Matrix([[0, 1], [-1, 0]])
-    Ps = [sx * eps, sy * eps, sz * eps]
+    sigs_pauli = [sx, sy, sz]
 
     m00, m01, m10, m11 = sp.symbols("m00 m01 m10 m11")
     Mg = sp.Matrix([[m00, m01], [m10, m11]])
-    ug = [sp.Rational(1, 2) * sp.trace(Ps[k].conjugate().T * Mg) for k in range(3)]
-    wg = sp.I * sp.Rational(1, 2) * sp.trace(eps.T * Mg)
-    pauli_det_iso_ok = (sp.expand(sum(uk ** 2 for uk in ug) + wg ** 2 + Mg.det()) == 0)
+    ug = sp.Matrix([sp.Rational(1, 2) * sp.trace(sigs_pauli[k] * Mg) for k in range(3)])
+    wg = sp.I * sp.Rational(1, 2) * sp.trace(Mg)
+    pauli_det_iso_ok = (sp.expand(sum(ug[k] ** 2 for k in range(3)) + wg ** 2 + Mg.det()) == 0)
 
-    l1, l2, e1, e2 = sp.symbols("l1 l2 e1 e2")
-    Mrk1 = sp.Matrix([e1, e2]) * sp.Matrix([l1, l2]).T
-    urk1 = sp.Matrix([sp.Rational(1, 2) * sp.trace(Ps[k].conjugate().T * Mrk1) for k in range(3)])
-    wrk1 = sp.I * sp.Rational(1, 2) * sp.trace(eps.T * Mrk1)
-    # At canonical unit spinor xi = (1, 0)^T (general xi follows by SU(2) covariance):
-    h0_can = sp.Matrix([-1 / sp.sqrt(2), sp.I / sp.sqrt(2), 0])
-    uhr1 = (urk1.T * h0_can)[0, 0]
-    hxr1 = sp.Matrix([[0, 0, sp.I / sp.sqrt(2)], [0, 0, 1 / sp.sqrt(2)], [-sp.I / sp.sqrt(2), -1 / sp.sqrt(2), 0]])
-    Ark1 = sp.expand(urk1 * h0_can.T + h0_can * urk1.T - uhr1 * sp.eye(3) + wrk1 * hxr1)
-    v_left = sp.Matrix([e1, sp.I * e1, -e2])
-    v_right = sp.Matrix([l1, sp.I * l1, -l2])
-    # Wait: Mrk1 = eta * l^T had col = (e1, i*e1, -e2) and row = (l1, i*l1, -l2); for M = l * eta^T, swap l <-> eta!
-    rank1_outer_ok = (sp.simplify(Ark1 - (v_left * v_right.T) / sp.sqrt(2)) == sp.zeros(3, 3))
+    # At canonical unit spinor xi = (1, 0)^T, tilde_xi = eps * conj(xi) = (0, -1)^T, X_xi = xi * tilde_xi^H:
+    h0_can = sp.Matrix([-1 / sp.sqrt(2), -sp.I / sp.sqrt(2), 0])
+    hbar_can = sp.conjugate(h0_can)
+    hxr1 = sp.Matrix([[0, 0, -sp.I / sp.sqrt(2)], [0, 0, 1 / sp.sqrt(2)], [sp.I / sp.sqrt(2), -1 / sp.sqrt(2), 0]])
+    hxbar1 = sp.conjugate(hxr1)
+    A_h0_gen = sp.simplify(ug * h0_can.T + h0_can * ug.T - (ug.T * h0_can)[0, 0] * sp.eye(3) + wg * hxr1)
+    A_hbar_gen = sp.simplify(ug * hbar_can.T + hbar_can * ug.T - (ug.T * hbar_can)[0, 0] * sp.eye(3) + wg * hxbar1)
+
+    KL = sp.Matrix([[0, 1], [0, sp.I], [1, 0]])
+    KR = sp.Matrix([[-1, 0], [-sp.I, 0], [0, 1]])
+    KL_bar = sp.Matrix([[1, 0], [-sp.I, 0], [0, -1]])
+    KR_bar = sp.Matrix([[-1, 0], [-sp.I, 0], [0, -1]])
+    # Note: for A_hbar_gen, check exact 3x2 embedding matrices KL_bar, KR_bar:
+    # A(h_0, M) = (1/sqrt(2)) KL * M^T * KR^T and A(hbar_0, M) = (1/sqrt(2)) KL_bar * M^T * KR_bar_alt^T:
+    KR_bar_alt = sp.Matrix([[-1, 0], [sp.I, 0], [0, -1]])
+    gram_norms_ok = (
+        KL.conjugate().T * KL == sp.diag(1, 2)
+        and KR.conjugate().T * KR == sp.diag(2, 1)
+        and KL_bar.conjugate().T * KL_bar == sp.diag(2, 1)
+        and KR_bar_alt.conjugate().T * KR_bar_alt == sp.diag(2, 1)
+    )
+    rank1_outer_ok = (
+        gram_norms_ok
+        and sp.simplify(A_h0_gen - (KL * Mg.T * KR.T) / sp.sqrt(2)) == sp.zeros(3, 3)
+        and sp.simplify(A_hbar_gen - (KL_bar * Mg.T * KR_bar_alt.T) / sp.sqrt(2)) == sp.zeros(3, 3)
+    )
 
     # Symbolic verification that Phi_floor(r) > 0 <=> r > 17/19 and Phi_floor(1) == 1/3:
     r_sym = sp.Symbol("r", real=True)
@@ -649,16 +662,15 @@ def run_e2_bilinear_pencil_bounds():
     ceiling_violations = 0
     total_checked = 0
 
-    Ps_mp = [
-        mp.matrix([[-1, 0], [0, 1]]),
-        mp.matrix([[mp.j, 0], [0, mp.j]]),
+    sigs_mp = [
         mp.matrix([[0, 1], [1, 0]]),
+        mp.matrix([[0, -mp.j], [mp.j, 0]]),
+        mp.matrix([[1, 0], [0, -1]]),
     ]
-    eps_mp = mp.matrix([[0, 1], [-1, 0]])
 
     def uw_mp(M):
-        u_l = [mp.mpf(1) / 2 * sum(mp.conj(Ps_mp[k][r, c]) * M[r, c] for r in range(2) for c in range(2)) for k in range(3)]
-        w_s = (mp.j / 2) * (M[0, 1] - M[1, 0])
+        u_l = [mp.mpf(1) / 2 * sum(sigs_mp[k][r, c] * M[c, r] for r in range(2) for c in range(2)) for k in range(3)]
+        w_s = (mp.j / 2) * (M[0, 0] + M[1, 1])
         return u_l, w_s
 
     def make_A_mp(hv, u_l, w_s):
@@ -690,7 +702,7 @@ def run_e2_bilinear_pencil_bounds():
         )
 
         for idx_c in range(27):
-            # Deterministic rational spinors & singular-value ratios rho_1, rho_2 in {0, 1/50, 1/5}:
+            # Deterministic rational spinors & singular-value ratios rho_1, rho_2 in {0, 1/50, 1/6} x {0, 1/40, 1/5}:
             sL_rat = (sp.Rational(0), sp.Rational(1, 4), sp.Rational(2, 5))[idx_c % 3]
             rho1_rat = (sp.Rational(0), sp.Rational(1, 50), sp.Rational(1, 6))[(idx_c // 3) % 3]
             rho2_rat = (sp.Rational(0), sp.Rational(1, 40), sp.Rational(1, 5))[(idx_c // 9) % 3]
@@ -708,22 +720,22 @@ def run_e2_bilinear_pencil_bounds():
             eta2_v = [mp.mpf(5) / 13, mp.mpf(12) / 13 * mp.exp(mp.j / mp.mpf(3))]
             eta2_p = [-mp.conj(eta2_v[1]), mp.conj(eta2_v[0])]
 
-            # Put l_a on the first tensor factor M_a = l_a * eta_a^T so left singular vector is v(l_a, xi)!
+            # SU(2)-covariant ket-bra M_a = eta_a * l_a^H + rho_a * eta_{a,perp} * l_{a,perp}^H:
             M1 = mp.matrix(2, 2)
             M2 = mp.matrix(2, 2)
             for rr in range(2):
                 for cc in range(2):
-                    M1[rr, cc] = l1_v[rr] * eta1_v[cc] + rho1 * l1_perp[rr] * eta1_p[cc]
-                    M2[rr, cc] = l2_v[rr] * eta2_v[cc] + rho2 * l2_perp[rr] * eta2_p[cc]
+                    M1[rr, cc] = eta1_v[rr] * mp.conj(l1_v[cc]) + rho1 * eta1_p[rr] * mp.conj(l1_perp[cc])
+                    M2[rr, cc] = eta2_v[rr] * mp.conj(l2_v[cc]) + rho2 * eta2_p[rr] * mp.conj(l2_perp[cc])
 
             ang_xi = mp.mpf(idx_c * 2 + 1) / mp.mpf(7)
             xi = [mp.cos(ang_xi), mp.sin(ang_xi) * mp.exp(mp.j * mp.mpf(idx_c + 2) / mp.mpf(11))]
-            raw_h0 = [
-                mp.mpf(1) / 2 * sum(xi[a] * mp.conj(Ps_mp[k][a, b]) * xi[b] for a in range(2) for b in range(2))
+            txi = [mp.conj(xi[1]), -mp.conj(xi[0])]
+            X_xi = [[xi[r] * mp.conj(txi[c]) for c in range(2)] for r in range(2)]
+            h0 = [
+                mp.mpf(1) / mp.sqrt(2) * sum(sigs_mp[k][a, b] * X_xi[b][a] for a in range(2) for b in range(2))
                 for k in range(3)
             ]
-            nrm_h0 = mp.sqrt(sum(abs(z) ** 2 for z in raw_h0))
-            h0 = [z / nrm_h0 for z in raw_h0]
             h0_bar = [mp.conj(z) for z in h0]
             h_vec = [c_plus * h0[k] + c_minus * h0_bar[k] for k in range(3)]
             hbar_vec = [mp.conj(z) for z in h_vec]
@@ -741,9 +753,9 @@ def run_e2_bilinear_pencil_bounds():
             if sigs2[1] / sigs2[2] + mp.mpf(10) ** (-65) < phi_fl:
                 floor_violations += 1
 
-            # Check Theorem E2c all-r, all-non-rank-1 overlap ceiling:
-            s_th1 = min(mp.mpf(1), (c_plus * rho1 + c_minus * mp.sqrt(1 + rho1 ** 2)) / sigs1[2])
-            s_th2 = min(mp.mpf(1), (c_plus * rho2 + c_minus * mp.sqrt(1 + rho2 ** 2)) / sigs2[2])
+            # Check Theorem E2c all-r, all-non-rank-1 overlap ceiling (via ||A(h_0, M)||_op <= sqrt(2) ||M||_op):
+            s_th1 = min(mp.mpf(1), mp.sqrt(2) * (c_plus * rho1 + c_minus) / sigs1[2])
+            s_th2 = min(mp.mpf(1), mp.sqrt(2) * (c_plus * rho2 + c_minus) / sigs2[2])
             th0_min = mp.acos((1 + sL_mp) / (3 - sL_mp))
             th_low = max(mp.mpf(0), th0_min - mp.asin(s_th1) - mp.asin(s_th2))
             ceil_bound = mp.cos(th_low)
@@ -752,7 +764,6 @@ def run_e2_bilinear_pencil_bounds():
                 ceiling_violations += 1
             total_checked += 1
 
-    # Also verify exact C1-A witness at r = 1/2000 (s_L = 1 => ceiling = 1):
     return {
         "symbolic_det_identity_ok": bool(det_identity_ok),
         "symbolic_sym_skew_frobenius_orth_ok": bool(sym_skew_orth_ok),
