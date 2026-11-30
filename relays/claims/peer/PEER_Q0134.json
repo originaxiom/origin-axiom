@@ -1,0 +1,21 @@
+{
+ "card": "Q0134",
+ "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-30_peer_q0134/q0134_check.py",
+  "sha256": "253932fb4bfd5bcc",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-11-30_peer_q0134/q0134_check.py",
+  "control": "python3 relays/chat1_2026-11-30_peer_q0134/q0134_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "46f5b605c4897679"
+ },
+ "note": "Recomputed in other code (exact, sympy) from the card's definitions, none of them masked. V1 to V4 hold where this seat checks them. V1: rho(c) = -I; Ad_a = diag(1, -1, -1), Ad_b = diag(-1, 1, -1), Ad_c = I; (H^0, H^1(Z^2), H^1(F_2), H^1_par) = (0, 0, 3, 0), H^1_par by the card's identification with Ad_c = I; R_bdry has rank 3 with kernel exactly B^1, and equals this seat's own boundary map built from the cocycle law, not Fox's formula; the u(1) line, computed through the same formulas with Ad = [1], has rank 0 and H^1 = 2. V2: kappa(0) = -2, gradient 0, Hessian diag(8, 8, 8). V3: exactly 4 conjugators in SO(3) (every solution is a signed permutation here), each with two lifts in the binary octahedral group written out exactly, and exactly 1 lifts with both signs positive ('positive signs' read as g rho(phi(x)) g^-1 = +rho(x)). V4: for each, phi_{Z^1} keeps ker R_bdry and Phi_{H^1} (= P) has characteristic polynomial t^3 - 1 and a one-dimensional fixed space; F_phi is the card's, checked by hand only. Not checked: SM-R635 and B1836 (not opened); the card's controls, float-literal claim, seal chain (819fe7129, e4bc5685e, 1e68d85ae) and its 'already on main?' statements. Runs: run 1 (the same decisive lines) had a V2 plant that did not finish in 900 s; run 2 took kappa's derivatives unsimplified, adjugate inverses and nsimplify on kappa(0) (speed, no-ops); run 3, after the referee: u(1) computed, two lifts required, and a V4 plant on F_phi that keeps the four conjugators (run 2's left none). Condition unchanged; each plant fails its own check alone. Known before: the card via the mask; by hand, the Ad matrices, rank d^0 = 3, rho(phi(a)) = Q_K and rho(phi(b)) = Q_I, and V1 as prior."
+}
