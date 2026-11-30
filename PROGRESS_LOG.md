@@ -21253,3 +21253,10 @@ seats to it.
 Main's refiled card on the null control was rerun on the author's machine and reproduced exactly. The builder is asked to
 let cards that rested on the card it replaces rest on the refile instead.
 
+## 2026-11-30 — A card waiting on a result that was filed again now waits on the new filing (S306p)
+
+**What happened.** Two cards were built on a result whose card had been withdrawn in favour of a corrected one. The
+queue went on waiting for the old card, which would never move, so the two cards waited for ever. A card now waits on
+the newest filing of each result it builds on, and the queue says which filing it reads in place of which.
+
+0 of 19.

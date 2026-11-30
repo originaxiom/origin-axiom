@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p A REFILED CARD STOPS BEING A PREMISE; ITS REFILE TAKES ITS PLACE (the framework's thin path; P-885; main's M102; D6) (2026-11-30)
+
+- **Found:** Q0121 refiles main's Q0006, which the round takes no further, but D6 still named Q0006 as a premise of
+  Q0007 and Q0017. Both waited for a card that will never end.
+- **Now:** the record check reads a premise card that another card refiles through its refile, following a chain of
+  refiles to its last; a chain that comes back on itself stops. The card waits on the refile, moves when it ends
+  VERIFIED, and is returned at intake when it ends otherwise (M90).
+- **The round's line says so:** "waits on Q0121 (D6; Q0006 is refiled by Q0121, read in its place)". The check file
+  gives `premises_refiled`.
+- **As before:** a premise withdrawn, not refiled, returns the card at intake.
+- **The tests:** `tests/test_queue_d6_refiles.py`, four. Each of five rules, taken out, fails one.
+
 ## S306p Q0121 (MAIN'S REFILED B2016 CARD) REPRODUCED ON THE AUTHOR'S MACHINE; A REFILED CARD TO STOP BEING A PREMISE (P-885; M102) (2026-11-30)
 
 - **`queue/heavy/Q0121.json`:** the heavy rerun with sage, the network blocked: REPRODUCED, 8 decisive lines with the

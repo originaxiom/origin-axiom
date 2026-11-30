@@ -540,11 +540,17 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
             _move(rec, "RETURNED_AT_INTAKE", "the premises (D6): " + "; ".join(
                 "its premise %s ended %s" % (q, s) for q, s in ended) + "; refile without it, or with its result as a stated "
                 "import", at)
-            report.append("%s RETURNED_AT_INTAKE (D6: %s)" % (cid, ", ".join("its premise %s ended %s" % e for e in ended)))
+            report.append("%s RETURNED_AT_INTAKE (D6: %s)" % (cid, ", ".join("its premise %s ended %s" % e for e in ended)
+                                                            + "".join("; %s is refiled by %s, read in its place" % (a, b)
+                                                                      for a, b in check.get("premises_refiled") or [])))
             continue
+        # CHANGED 2026-11-30 (main's M102): the line says each premise read through its refile
+        through = "; ".join("%s is refiled by %s, read in its place" % (a, b) for a, b in check.get("premises_refiled") or [])
         if check["waits_on"]:
-            report.append("%s waits on %s (D6)" % (cid, ", ".join(check["waits_on"])))
+            report.append("%s waits on %s (D6%s)" % (cid, ", ".join(check["waits_on"]), "; " + through if through else ""))
             continue
+        if through:
+            report.append("%s: %s (D6)" % (cid, through))
         if rec["heavy"]:                             # main's M83: its rerun is the author's, its result file on main
             got, where = heavy_file(heavy_root or record_root, cid)
             if got is None:
