@@ -65,7 +65,7 @@ elif "--plant" in sys.argv:
     assert PLANT <= PLANTS
 else:
     PLANT = set()
-SNAP_SHA = None                                           # set from q0132_extract.py's committed output
+SNAP_SHA = "307fd48dde1b76b1b6931d859ca70a1cd78e7cec4f0839ccd6e7e77aab07eee7"
 
 
 def say(text):
