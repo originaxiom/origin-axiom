@@ -1,0 +1,25 @@
+{
+ "card": "Q0070",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The card's decisive content is a classification of six manifolds, m004, m266, s136, s447, s560 and s850, by their presentations, Alexander polynomials, 2T counts and PSL(2, F_p) peripheral invariants; it names each by its exact two-generator presentation but does not state the five presentations other than m004's, so those five cannot be recomputed from the card. SnapPy is not an allowed package and could not be installed in this session, and the frozen presentations the card rests on are its producer's output, which a banking seat may not open; so the census-wide counts, which decide the card, are not decidable by me. What would make it decidable: the census's presentations (and, where used, its peripheral words and gluing data) frozen once on main or on the queue's branch, made by a pinned tool, with their hash on the card, so that a banking seat can read them as a named import and recompute every count with the allowed packages. What I could compute, with my own code (standard library and sympy, sharing nothing with the producer's), agrees with the card on m004: from the figure-eight knot's Riley presentation its Alexander polynomial is t^2 - 3t + 1, monic and palindromic of degree 2 (fibre genus 1), |Delta(-1)| = 5, so 5 divides it, and it has exactly 2 classes of surjections onto 2T up to Aut(2T). Not computed: the five other survivors' degrees [40, 24, 18, 30, 12] and divisibilities, their chirality and minimal obstruction primes, m004's amphicheirality by the card's PSL(2, F_p) criterion, and m004's Eisenstein parabolic cusp. The card's second computation uses SnapPy, which is not an allowed package. The control plants a wrong relator for m004; its items fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0070/check.py",
+  "sha256": "bde981abece7e95a",
+  "run_as": "python3 relays/sm3_bank/Q0070/check.py",
+  "control": "python3 relays/sm3_bank/Q0070/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "1077eb2f10600d53"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

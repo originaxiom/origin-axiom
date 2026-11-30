@@ -1,0 +1,25 @@
+{
+ "card": "Q0020",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. The card is a second computation of SM-C23 and SM-C24, and both of its decisive halves agree with my own recomputation, on a frame C I built myself in mpmath (sharing nothing with this card's script or with SM-C23's and SM-C24's producer; the residues, B1919's channel norm with F_u's Fourier expansion derived here, the constant term with the end, the Higgs triplet and the quaternion contraction, as Q0095's card writes them out), checked first against main's published numbers: B1945 section 2's Higgs leading terms, the standard Kronecker limit and F_u's covariance under S and M to 1e-40, B1945 section 1's rates at the order-5 points, and B1945 section 3b's cusp mixing, all reproduced. SM-C23: at the three moduli and twenty points (the act's twelve-point orbit of (4/15, 1/30), the four order-5 points on the act's line, four order-6 points of my choosing), the fifteen invariants under (tau, v, L) -> (g tau, v g^-1, L + ln|c tau + d|) agree to better than 1e-40 for T, S and M in all 180 cases, at the end values 2.66 and 1.4, and the unmoved-point and unshifted-end plants fail by more than 1e-3. The card's moduli are 0.13 + 1.2i, 0.31 + 1.5i, -0.2 + 2.0i only if they are SM-C23's; this card does not list them, and I used SM-C23's. SM-C24: at x = 13/100 and heights 30, 40, 50, with the end held constant, all 240 pairs of exact order 30 with a 5-part are aligned, hierarchical and converged on the 1/60 grid, and fall in exactly the act's line's 12 classes at 5 times their sizes; the same at end values 1.9 and 3.3. The nine rates I used are m2/m3 and m1/m3 for up, down and lepton and |V12|, |V23|, |V13|. Not checked: this card's statement that 0 of the 48 pairs without a 5-part converge to 1e-3 (outside SM-C24's claim; in my run their convergence on the grid depends on the end held, 4 of 48 at 2.66 and 0 at 1.9 and 3.3), its 55-digit residual figures, and its statements about its own script (float literals, planted controls, custody). The verdict is conditional on my transcription of frame C being the record's. The control plants both faults (the unmoved point as the law; the point read transposed); both halves fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0020/check.py",
+  "sha256": "4841c85e80789b37",
+  "run_as": "python3 relays/sm3_bank/Q0020/check.py",
+  "control": "python3 relays/sm3_bank/Q0020/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 21,
+  "sha256": "64b7eaa94ef09ab3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

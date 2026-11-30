@@ -1,0 +1,25 @@
+{
+ "card": "Q0026",
+ "card_commit": "3dc08d80f220a6b19809af2063ae1f2f1fa6174a",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The card's decisive content is census-wide (D5 and BD5 surjections, peripheral subgroups, F_25 character varieties and gluings over all 1,199 orientable one-cusped manifolds with at most 6 tetrahedra and m000, giving 431, 280, 151, 163, 57, 38, 19, 10 and 6) on a frozen SnapPy dataset that is the producer's output, which a banking seat may not open, and SnapPy is not an allowed package; and its universal E8 two-register classification uses a construction (the 13-dimensional even Weil module lifted to Spin(13) half-weights, BD5 acting inside Spin(13) x Spin(3) -> Ss(16) in E8) that the card names but does not state in a form I can build. So it cannot be decided by me as filed. What I could compute, with my own code (standard library and sympy), agrees with the card's m004 entries: from the figure-eight knot's Riley presentation, m004 has surjections onto D5 and onto BD5 = <r, j | r^5 = 1, j r j^-1 = r^-1, j^2 central>, and exactly 2 classes of surjections onto 2T. What would make it decidable: the census presentations, peripheral words and gluing data frozen on main or on the queue's branch by a pinned tool, and the Weil-module lift and the 248's peripheral kernel written out on the card. The control plants a wrong relator; the counts fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0026/check.py",
+  "sha256": "c8abbb9a6308823b",
+  "run_as": "python3 relays/sm3_bank/Q0026/check.py",
+  "control": "python3 relays/sm3_bank/Q0026/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "873df6035c5378e9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "card": "Q0040",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The card's decisive content is the rate of the E6 route over rule K, 384 of 1,199 (every orientable one-cusped census manifold with at most 6 tetrahedra), with the plants on every member and the 400 controls of B993. SnapPy is not an allowed package and could not be installed in this session, and the frozen presentations the card rests on are its producer's output, which a banking seat may not open; so the census-wide counts, which decide the card, are not decidable by me. What would make it decidable: the census's presentations (and, where used, its peripheral words and gluing data) frozen once on main or on the queue's branch, made by a pinned tool, with their hash on the card, so that a banking seat can read them as a named import and recompute every count with the allowed packages. What I could compute, with my own code (standard library and sympy, sharing nothing with the producer's), agrees with the card and refutes none of its failure conditions: m004 has exactly 2 classes of surjections onto 2T up to Aut(2T), and none onto 2O or 2I, from the figure-eight knot's Riley presentation; its Z/3 plant gives 2 = 3^1 - 1 and the (Z/2)^3 plant fails on it; and none of the three steps after E6 depends on the manifold: the kernel of SU(3) x SU(2) x U(1) -> S(U(3) x U(2)) is cyclic of order 6, the traceless commutant of su(3) + su(2) in su(5) is one-dimensional along diag(2, 2, 2, -3, -3), and sin^2 theta_W = Tr T3^2 / Tr Q^2 = 3/8 on the 5. So the card's structural point (each of the three has rate 1 given the route) holds; its grade, the route's rate in K, is the census count I cannot recompute. The control plants a wrong relator for m004; its counts fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0040/check.py",
+  "sha256": "5b2e6e40c84a753d",
+  "run_as": "python3 relays/sm3_bank/Q0040/check.py",
+  "control": "python3 relays/sm3_bank/Q0040/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "c858de6f80970c93"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

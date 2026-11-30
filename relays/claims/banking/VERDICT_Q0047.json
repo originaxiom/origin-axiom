@@ -1,0 +1,25 @@
+{
+ "card": "Q0047",
+ "card_commit": "61fe6e1a6452443baa221a469d93ea84a98ebf6d",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The card's decisive content rests on a frozen SnapPy dataset of 30 manifolds (gluing equations, 420-digit shapes, peripheral words), which is the producer's output and which a banking seat may not open, SnapPy not being an allowed package; and on census-wide counts (the 18 three-generator manifolds, the six H_1 = Z survivors' trace-field degrees [2, 15, 13, 14, 14, 10] and 27, their Chern-Simons and cusp chirality, the mod-5 reflection breaking). These cannot be recomputed by me as filed. What I could compute, with my own code (standard library and sympy), agrees with the card on m004: the figure-eight knot's parabolic representation x -> [[1, 1], [0, 1]], y -> [[1, 0], [-w, 1]], w^2 + w + 1 = 0, satisfies Riley's relator exactly; its traces are algebraic integers, and tr(xy)^2 has minimal polynomial z^2 - 11z + 49 (discriminant -75), so the trace field is Q(sqrt(-3)), of degree 2 with no real place, as the card's arithmeticity of m004 requires; and for all 48 surjective pairs onto 2T (two classes up to Aut(2T)), H^0 = 0 and H^1 = 1 with coefficients in Ad(2T) = A4, by Fox calculus over Q. Not computed: H^1_par, which needs m004's longitude in this presentation. What would make it decidable: the 30 manifolds' presentations, gluing data and peripheral words frozen on main or on the queue's branch by a pinned tool, so that a banking seat reads them as a named import. The control plants the wrong root of unity; the relator fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0047/check.py",
+  "sha256": "693ccc1c1ff3e927",
+  "run_as": "python3 relays/sm3_bank/Q0047/check.py",
+  "control": "python3 relays/sm3_bank/Q0047/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "54b29659eca9dd18"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
