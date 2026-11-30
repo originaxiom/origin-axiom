@@ -5,7 +5,7 @@
  "commit": "31f24c2c1dc54d541c5a0ded99ad0cf648af55d2",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_peer_sm_pure3_r384_r614_r635_verification.md",
  "title": "Blind cross-family second computation verifying SM-R384 (2/5 cusp and universal Galois bit), SM-R614 (E_6 27 singlet discrete remnant and Spin(10)/SU(5) stabilizers), and SM-R635 (boundary-free ad Q_8 cohomology, kappa Hessian diag(8,8,8), ",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-30T04:53:47Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 223abc58d: RETURNED: the returning verdict's point holds. The card bundles three verifications: the returning seat decided two (V1, SM-R384; V3, SM-R635), and the second's embedding is not written on the card, so one verdict cannot say which part holds. The other seat accepted. Refile as three cards, the second with its embedding written out or pinned (K10)."
   }
  ],
  "claim_sha256": "9cfcdff1aa9196b75a85664d2b853ff3cccf06884eda28b61972a950a146c4c6"

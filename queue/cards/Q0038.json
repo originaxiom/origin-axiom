@@ -5,7 +5,7 @@
  "commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
  "card_path": "relays/claims/CLAIM_2026-11-27_frame_c_joint_covariance_refiled.md",
  "title": "frame C, read with its canonical end, is covariant under T, S and the act M acting on the modulus and the point together, the point carried as (a, b)g^-1, so the act's change of rate class is a change of cusp",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-30T04:53:47Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 223abc58d: RETURNED: the returning verdict's point holds. The card's decisive statements read frame C, which the card gives only by reference (B1945's parts and U_of, reading S), so a banking seat cannot recompute them from the card (K4); what the card's own definitions fix holds (the counts of the order-30 points and pairs, and the tiling, recomputed by the returning seat). The other seat accepted, rebuilding frame C on its own. Refile with frame C's construction written in the definitions, or pinned to one file on main at a stated commit that a banking seat implements from (K10), and with the labels the evidence carries (computed at the cases named)."
   }
  ],
  "claim_sha256": "71bdff869eae7973488dc77792bf6f56dbe1a59f1bba5cee9789f6ba37564a40"

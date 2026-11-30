@@ -5,7 +5,7 @@
  "commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_peer_sm_r581_structural_package_verification.md",
  "title": "Blind cross-family second computation verifying SM-R581 (1,199 <=6-tet census manifolds independently extracted from SnapPy, 384/1199 = 0.3203 E_6/2T route rate, 400/400 B993 match, and manifold-independent Z_6, Y, 3/8 structural package) (",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-30T04:53:47Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 223abc58d: RETURNED: the returning verdict's point holds. The card's decisive content is a census computed with SnapPy, which is not an allowed package, from presentations that are its producer's output and not frozen where a banking seat may read them; the returning seat could not decide the census-wide counts. The other seat accepted. Refile citing the census's presentations (with peripheral words and gluing data where used) frozen once on main by a pinned tool, with their hash on the card; main freezes them (its note of 2026-11-30)."
   }
  ],
  "claim_sha256": "b4b269c02649e78868d127bb12a65fd222e2623b1f6cc6f68e54b953c3abd54c"

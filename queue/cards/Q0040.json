@@ -5,7 +5,7 @@
  "commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
  "card_path": "relays/claims/CLAIM_2026-11-27_one_class_structural_package_refiled.md",
  "title": "under one comparison class the structural package (ℤ₆, Y, 3/8) has one grade: the E₆ route's, 384/1199",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-30T04:53:47Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 223abc58d: RETURNED: the returning verdict's point holds. The card's decisive content is a census computed with SnapPy, which is not an allowed package, from presentations that are its producer's output and not frozen where a banking seat may read them; the returning seat could not decide the census-wide counts. The other seat accepted. Refile citing the census's presentations (with peripheral words and gluing data where used) frozen once on main by a pinned tool, with their hash on the card; main freezes them (its note of 2026-11-30)."
   }
  ],
  "claim_sha256": "0cb0d2bbf06e4a8eaa0ae352f9a726a6924f984a005846acb2ff7bfe2252f793"

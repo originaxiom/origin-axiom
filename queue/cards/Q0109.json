@@ -5,7 +5,7 @@
  "commit": "055b4b557e216e0d45a151c8b5bce67c40ffc48a",
  "card_path": "relays/claims/CLAIM_2026-11-29_p630b_the_cone_point_spectrum_refiled.md",
  "title": "P-630, part B, refiled: at V = 0 every metallic trace map T_m (m = 1 to 8) has the spectrum y = 0, −2, +2 at its cone point, T_1's six-cycle keeps the eigenvalue 1 with multiplier φ⁶ at V = 0, rising with V, and B1788's exponents on B1785's",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-30T04:53:47Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 223abc58d: RETURNED: the returning verdict's point holds. B1 to B4 hold as stated, and B5 holds with the two readings pooled; with the reading S~ alone B5 fails on the line alpha = 0, and the card does not say it pools them. The other seat accepted. Refile with B5 stated as pooled over both readings, or with the line alpha = 0 treated as the card means it."
   }
  ],
  "claim_sha256": "ce400f9a66d0ac46e7db3e5aa33c857b790878507e1e29309fe7977bd141de0f"

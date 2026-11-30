@@ -865,3 +865,13 @@
 {"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0121", "text": "Q0121 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0121.md on the queue's branch"}
 {"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0121", "text": "Q0121 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-30T04:23:39Z", "branch": null, "card": "Q0121", "text": "Q0121 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0121", "text": "Q0121 at banking: seals sighted: V1 not yet, V2 at 2026-11-30T04:53:47Z; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0020", "text": "Q0020 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0022", "text": "Q0022 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0023", "text": "Q0023 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0038", "text": "Q0038 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0040", "text": "Q0040 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0041", "text": "Q0041 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0051", "text": "Q0051 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0070", "text": "Q0070 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0109", "text": "Q0109 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}

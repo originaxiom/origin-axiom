@@ -5,7 +5,7 @@
  "commit": "f1e7f307c40c38ba430ee29ce1cccb2b73c8964e",
  "card_path": "relays/claims/CLAIM_2026-11-28_agy_c72_kempner_3adic_tower_mod177147_branchless_k4_counts_q6_goursat_defect_and_ninth_root_mackey_proof.md",
  "title": "Kempner 3-adic tower law to mod 177147 (B2007), all-prime branchless K4 leaf counts (B1990), Q_6 Goursat halving defect (B2003/B2010), and K_4 Mackey proof of ninth roots (B1997) (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-11-30T04:53:47Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 223abc58d: RETURNED: the returning verdict's point holds. The card bundles statements of different kinds, and its tower law reaches levels a banking seat cannot compute (the returning seat confirmed d_3 to d_5 = 2, 2, 3 and could not reach d_6 to d_11). The other seat accepted. Refile one card per statement, the tower law with frozen certificates of each layer (its generators and their F_3 echelon form) as agy-exp's refile of Q0096 now does."
   }
  ],
  "claim_sha256": "feb342bc2ce409b444ee7517633292bf59270e3618e60b49886ac15bcb94afb4"
