@@ -894,3 +894,9 @@
 {"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0129", "text": "Q0129 OFFERED to fam1-v1-unset-03 on chat1/web-seat"}
 {"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0130", "text": "Q0130 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0131", "text": "Q0131 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T05:26:28Z", "branch": null, "card": "Q0132", "text": "Q0132 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T05:26:28Z", "branch": null, "card": "Q0133", "text": "Q0133 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T05:26:28Z", "branch": null, "card": "Q0134", "text": "Q0134 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T05:26:28Z", "branch": null, "card": "Q0132", "text": "Q0132 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T05:26:28Z", "branch": null, "card": "Q0133", "text": "Q0133 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T05:26:28Z", "branch": null, "card": "Q0134", "text": "Q0134 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
