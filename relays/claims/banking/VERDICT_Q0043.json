@@ -1,0 +1,21 @@
+{
+ "card": "Q0043",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card's headline, the least three-27 datum 17/24 inside E8's family slot, cannot be recomputed from the card, though everything else its definitions fix holds. With my own code (V1's own card, D8; nothing else on V1's branch read): det rho = chi_eta^9 on S and T; the twists allowed at weight 3/2 are r = 0, 4, ..., 20 (rho'(S)^2 = e^(-3 pi i/2) exactly when r = 0 mod 4); no whole unit m = 24n is admissible for any allowed twist (9 + 3(r + m) = 0 mod 24 needs r + m = 5 mod 8); by the card's formula chi_k, C8's count chi_(3/2+12n)(rho) is 0, 3, 6, 9, 12 for n = 0..4, that is 3n, and W134's -I(0, 0, 24n) is the same, the unit chi_eta^24 being trivial; K2 with the 27's weights (6, 6, 27) vanishes on the reachable c (multiples of 3) only at c = 0 mod 24, while the 16's (4, 4, 16) vanishes at c = 0, 6, 12, 18. My control, P replaced by the identity, moves the count to 3n - 1. A first version of my code read an eigenvalue 1 as turn 0.999... and got wrong counts; I snapped turns to [0, 1) as alpha's definition says. Not recomputable from the card (K4): the puncture conditions V2, V4 and L6 enter W134's index through 'B1641's float pieces', which the card does not define, so 'three chiral 27s at some admissible |m| < 17' and the floor 17/24 cannot be checked. I took the 27's and 16's weights from the standard branchings, not from E8's roots as the card does. What would make it decidable: the pieces V2, V4, L6 written out or pinned on main (K10).",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0043_weight.py",
+  "sha256": "f4412e69bf821f91",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0043_weight.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0043_weight.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "89aca74326ed56c3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

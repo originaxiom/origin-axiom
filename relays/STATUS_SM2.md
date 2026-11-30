@@ -266,3 +266,4 @@ note of 23:20Z foresaw (the runner's hash ceb10650a5f88c78; mine without AVX-512
 Q0033: V1 is routed to fam1-v1-unset-06 on sm3/banking (queue/ROUTES.json); both seals first sighted by 2026-11-29T23:24Z; verdict
 opened. Round of 23:46Z: Q0093 RETURNED (settled by main); Q0030 refused for its residual digits, as the note of 23:20Z foresaw.
 Q0022, Q0034, Q0035, Q0037, Q0042, Q0109: V1 routed to sm3/banking; both seals first sighted by 2026-11-29T23:46Z; verdicts opened.
+Q0043: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:01Z; verdict opened.
