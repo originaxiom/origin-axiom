@@ -1,0 +1,4 @@
+DECISIVE: rho(c) = [[-1, 0], [0, -1]]; dim H^0, H^1(Z^2), H^1(F_2), H^1_par = (0, 0, 3, 0); R_bdry annihilates B^1: True, rank on ad Q_8 3; on u(1): dim H^1(F_2) 2, R_bdry rank 0
+DECISIVE: kappa(0) = -2, grad kappa(0) = [0, 0, 0], Hessian [[8, 0, 0], [0, 8, 0], [0, 0, 8]], positive definite: True
+DECISIVE: SO(3) conjugators P (signed permutations, det 1, P Ad(rho(phi(x))) P^T = Ad(rho(x))): 0; lifting to SU(2) with the exact signs: 0; for each P (charpoly of Phi_{H^1}, dim ker(phi^* - I), Phi unique): []
+RESULT: cohomology holds, kappa holds, monodromy fails
