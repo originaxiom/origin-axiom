@@ -1,0 +1,20 @@
+{
+ "card": "Q0131",
+ "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-30_peer_q0131/q0131_check.py",
+  "sha256": "f36a967f95cdc65d",
+  "depends": [
+   "the standard library"
+  ],
+  "run_as": "python3 relays/chat1_2026-11-30_peer_q0131/q0131_check.py",
+  "control": "python3 relays/chat1_2026-11-30_peer_q0131/q0131_check.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "391830c96676a08e"
+ },
+ "note": "Recomputed in other code (exact rationals). The verdict line reads False, on Z5 alone, a question of which family the card's minimum is taken over; Z1 to Z4 hold. By the rule written before the run this is reported as a reading, not a fault; banking may weigh it otherwise. Z1: 266 lines of order 1 to 12, 36 of order 10. Z2: |K| = |K'| = 5 (K from the title, K' from the effect line), order 10, each a single <T, -I>-cusp. Z3: K is not unit-closed; 3K = K'; the unit closure of K is K u K', 10 lines. Z4: least_level 10, Pi = K, Pi_inv = K u K'. Z5: the card's 'minimum size 10 among all unit-invariant rules containing both carriers', with its own definition of unit-invariant (unit-closed), is 4 over all unit-closed sets: {(2/5, 1/10), (1/5, 3/10)} u {(2/5, 1/2), (1/5, 1/2)}. Post hoc (q0131_posthoc.py, its referee's reading): over sets closed under both T and the units, i.e. unit-closed unions of cusps, it is 10, exactly K u K', and the 4-line set is not T-closed. So the 10 is right in the cusp reading the card's scope suggests, and wrong over unit-closed sets alone; the card should name the family. The docstring's pre-written 'holds only over its 14 named rules' was wrong. What was checked of the Galois bit: K is a single cusp, not unit-closed, and 3K = K'. Not checked: the 14 rules U01..U14 (paraphrased; whether each is unit-closed); the p-part's use; the comparison with SM-R384 and 'SAME with 0 discrepancies' (not opened); the card's seal history, float-literal claim and controls. Known before: the card via the mask (not Q0022 or SM-R384); by hand before the script, 266, the T-orbits, least_level 10 and the 4-line set, so Z5 was posed with its answer known. Z5's plant shows nothing; the others each fail their own check."
+}
