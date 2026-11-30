@@ -1,0 +1,21 @@
+{
+ "card": "Q0033",
+ "card_commit": "522837e8c9e076753ce7e45a348a2780a1415d13",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own exact recomputation finds none of the failure conditions the card lists (V1's own card, D8; nothing else on V1's branch read). sigma's abelianization [[1, 1], [1, 0]] has eigenvalues (1 +- sqrt 5)/2, no root of unity, and so does sigma^2's [[2, 1], [1, 1]]; hence no power of either fixes a nonzero class of Z^2 even up to sign, and this does not depend on the identification of pi_1(S) with F2, since a change of basis keeps the eigenvalues. Under the card's criterion (realizable when some power fixes every nonzero peripheral class up to sign) sigma and sigma^2 are realizable on S(1,1), whose one peripheral class [a, b] is zero in H_1, and on none of S(0,3) (boundaries a, b, ab), N(1,2) (boundaries d and c^2 d) and N(2,1) (boundary x^2 y^2), each with a nonzero peripheral class; my script checks powers to 60 and the eigenvalues show it for all. No closed surface has group F2: S^2 and T^2 are not free of rank 2, genus g >= 2 has b_1 >= 4, and the non-orientable ones have 2-torsion in H_1 (this part is the classification, which my script lists rather than computes). Control (K8): a substitution of finite order (a -> b, b -> a^-1) is realizable everywhere by the same criterion, so the check can fail. Scope (K5, K9): the card's 'realizable' is the necessary condition it defines (a homeomorphism permutes the punctures), and 'only on the once-punctured torus' is proved in that sense; the peripheral words are the standard ones for each surface.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0033_surfaces.py",
+  "sha256": "fa6066d4fed0bef7",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0033_surfaces.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0033_surfaces.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "4b27867e78548b1d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

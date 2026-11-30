@@ -263,3 +263,5 @@ Q0029, Q0053: both seals sighted in the round of 2026-11-29T22:47Z; verdicts ope
 Q0030, Q0055, Q0077: both seals sighted by the round of 2026-11-29T23:24Z; verdicts opened (Q0030 and Q0077 as sealed: two of the
 five in the note of 23:20Z). Round of 23:10Z: Q0029 RETURNED (RETURN and RETURN); Q0053 refused for its residual digits, as the
 note of 23:20Z foresaw (the runner's hash ceb10650a5f88c78; mine without AVX-512 1ed768879b2639e0).
+Q0033: V1 is routed to fam1-v1-unset-06 on sm3/banking (queue/ROUTES.json); both seals first sighted by 2026-11-29T23:24Z; verdict
+opened. Round of 23:46Z: Q0093 RETURNED (settled by main); Q0030 refused for its residual digits, as the note of 23:20Z foresaw.
