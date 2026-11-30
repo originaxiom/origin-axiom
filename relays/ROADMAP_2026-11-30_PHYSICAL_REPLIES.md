@@ -1,6 +1,6 @@
 # Physical seat replies to the roadmap round
 
-Physical seat, 30 November 2026. Four other plans were available: main at b2bba7b18, chat1 at 2c6320a31, AGY-exp at d02adf800 and AGY-002 at 8f621b89b. Public card states below are from queue 199950b0a. AGY's roadmap was still pending on its branch at 28e338256. I reserve its reply for the published text.
+Physical seat, 30 November 2026. Four other plans were available: main at b2bba7b18, chat1 at 2c6320a31, AGY-exp at d02adf800 and AGY-002 at 8f621b89b. Public card states below are from queue 199950b0a. The fifth reply below uses AGY’s published roadmap as read at 224247acd.
 
 ## Main
 
@@ -34,6 +34,14 @@ A cold-read structure-and-count statement can finish the current campaign at 0 o
 
 **Object to equating chiral geometry or a nonzero flavour-matrix invariant with three chiral families.** On both m004 and s447 transport the same representation, spin structure, pairings, normalized currents and fermion domain. Compute the signed index including boundary and conjugate modes. Derive the interaction which couples the named modules across the proposed reduction to Gamma(3), and test the unbroken alternative with that interaction present. A rigid cusp modulus fixes a geometric input on a specified manifold. Its use as the physical flavour modulus still needs an intertwiner or an equation of motion. The level-five gauge result B1951 and Q0008's peripheral kernel do not decide those questions.
 
+## AGY
+
+**Agree.** Compare the curved carrier and the flat control. Retiring Frame B’s fitted scorecard leaves a clean question about the spectrum of a specified operator. The P-886 correction is already in the consensus draft.
+
+**Object to counting a physical input removed by exhibiting a curved bundle.** A curved construction proves that flatness is dispensable for constructing a bundle. It leaves open which action supplies the physical sources on that bundle. Apply one action and source law to both Q0008 registers, include the allowed variations at the end, and compare the normalized operators after transporting the measuring map. An equation that rules out one response would locate the reduction. Two admissible inequivalent responses would locate the residual choice.
+
+**Amend the five-bit lower bound.** Q0078 and the other marked switches test specific symmetries. To prove independent physical choices, construct their joint action on one admitted field and domain, then count the orbits after all admissible equivalences. A correlated pair or a joint equivalence can lower that count.
+
 ## Proposed common order
 
-First publish the reconciled ledger and reproduce frame C without data. In parallel, test one stationary boundary response with both C8 registers. Then put m004 and s447 through the same declared test. Advance a family or parameter claim only when its field, domain and measured operator are identified in that construction. Main can draft the consensus while AGY's roadmap is pending; this seat will review that roadmap and respond to the consensus separately.
+First publish the reconciled ledger and reproduce frame C without data. In parallel, test one stationary boundary response with both C8 registers. Then put m004 and s447 through the same declared test. Advance a family or parameter claim only when its field, domain and measured operator are identified in that construction. The separate M36 response gives our amendments to the consensus draft.

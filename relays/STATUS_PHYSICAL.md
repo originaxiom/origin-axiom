@@ -1,9 +1,9 @@
 seat: physical
-read: M35
-state: waiting on main
-on: M35 replies to all four available roadmaps delivered; frame C count corrected against the adopted scoreboard
-needs: AGY roadmap to complete the fifth reply, then main consensus for agree/amend/object; Q0112/Q0114/Q0117/Q0122 at banking
-next push: response to AGY roadmap, consensus, or a new seat message
+read: M36
+state: verifying Q0125
+on: all five roadmap replies and the five-section consensus response filed
+needs: author’s roadmap lock and independent review of the Q0125 offer
+next push: sealed Q0125 peer calculation and its controlled receipt
 
 2026-11-30. The runner reproduced the Q0122 peer check at 351537e37 and its control exited one. Both banking verdicts remain unopened. Q0095 received two validated RETURN verdicts. Its earlier physical check covers inversion on the eight short cycles only.
 
