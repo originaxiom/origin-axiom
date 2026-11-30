@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The web seat's peer check of queue card Q0126 (fam3-v1-high-03; it refiles Q0124): a second computation in other
 code, by other means. It imports nothing of the producer's and reads no file of theirs: the 14 manifolds' groups and
-cusp shapes come from this seat's own SnapPy 3.3.2, not from the card's pinned input file.
+cusp shapes come from this seat's own SnapPy 3.3.2 import (q0126_extract.py), not from the card's pinned input file.
 
     python3 relays/chat1_2026-11-30_peer_q0126/q0126_check.py              # the check; prints the verdict, exits 0
     python3 relays/chat1_2026-11-30_peer_q0126/q0126_check.py --control    # every plant at once; exits 1 if all caught
@@ -13,7 +13,9 @@ RUNS. Run 1 (0bc914dc6) was stopped by the session's time limit inside W6's leve
 SnapPy's number '... e-65' (a space before the exponent). Run 3 (bca03f46c) fixed that reading, skipped W6's later
 levels once a level fails (the verdict cannot change) and added --only; it was stopped by this seat, because the
 whole would pass main's rerun limit of 1800 s. Run 4 (this version) tests surjectivity at level 5 once per orbit of
-K_5's conjugation on the valid lifts. The condition below is unchanged throughout.
+K_5's conjugation on the valid lifts. Run 5 (this version) reads SnapPy's groups and cusp shapes from
+q0126_snappy.json, written by this seat's q0126_extract.py (committed before it ran), because main's rerun allows
+no snappy import; the file's SHA-256 is checked. The condition below is unchanged throughout.
 
 WHAT THIS SEAT KNEW BEFORE. It read the card through the mask, so the card's visible numbers below were known before
 the run, as a peer's are. Its notes on Q0111 and Q0116 (same producer) checked |G_k|, the double cover's orders
@@ -33,7 +35,7 @@ L = S C^-1, R = S C. 2O = <Q_S, Q_C> in the unit quaternions over Q(sqrt 2), Q_S
 Q_C = (1 + i + j + k)/2. 2T = <T_S, T_C> in SL(2, F_3), T_S = [[0, 2], [1, 0]], T_C = [[0, 2], [1, 1]]. SL(2, Z) maps
 by S -> (S, Q_S, T_S), C -> (C, Q_C, T_C) (S^2 = C^3 holds in each factor); tilde_G_k = its image in G_k x 2O, hat_G_k
 its image in G_k x 2O x 2T, hat_H_k = the stabiliser of v0 in hat_G_k. z_2T = (1, 1, -I), z_2O = (1, -1, I).
-K_p = R^27 L^2 R^3 L^2 R^4. For C3: pi_1 from snappy.Manifold(name).fundamental_group() (its default presentation;
+K_p = R^27 L^2 R^3 L^2 R^4. For C3: pi_1 from SnapPy's Manifold(name).fundamental_group() (its default presentation;
 counts of homomorphisms do not depend on it); a surjection onto a finite group is a tuple of images satisfying every
 relator and generating the group; classes are orbits under simultaneous conjugation. A lift of a surjection to
 tilde_G_(k+1) is a choice of preimages of the generators' images; it is valid if every relator holds, and surjective if
@@ -482,13 +484,28 @@ NAMES = ["m004", "m247", "m266", "s070", "s099", "s136", "s447", "s560", "s820",
 GROUPS = {}
 
 
+SNAP_SHA = "5992cc8def8dadb46e44e22f08d417114d55ab5ef6e1e94045f31f25a7e66f77"
+_SNAP = {}
+
+
+def snap_data():
+    """This seat's SnapPy 3.3.2 import (q0126_extract.py), read from its committed output, its SHA-256 checked."""
+    if not _SNAP:
+        import hashlib
+        import json
+        import pathlib
+        f = pathlib.Path(__file__).with_name("q0126_snappy.json")
+        raw = f.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != SNAP_SHA:
+            raise ValueError("q0126_snappy.json is not the committed import")
+        _SNAP.update(json.loads(raw.decode("utf-8")))
+    return _SNAP
+
+
 def snap_group(name):
     if name not in GROUPS:
-        import snappy
-        M = snappy.Manifold(name)
-        G = M.fundamental_group()
-        GROUPS[name] = (list(G.generators()), list(G.relators()), str(M.homology()), M.num_tetrahedra(),
-                        M.num_cusps(), M.is_orientable())
+        m = snap_data()["manifolds"][name]
+        GROUPS[name] = (m["generators"], m["relators"], m["homology"], m["tetrahedra"], m["cusps"], m["orientable"])
     return GROUPS[name]
 
 
@@ -840,10 +857,8 @@ H1Z = ["m004", "m266", "s136", "s447", "s560", "s850", "s754"]
 
 
 def tau_fd(name):
-    import snappy
-    M = snappy.ManifoldHP(name)
-    sh = M.cusp_info()[0]["shape"]
-    t = mp.mpc(mp.mpf(str(sh.real()).replace(" ", "")), mp.mpf(str(sh.imag()).replace(" ", "")))  # SnapPy: '1.2 e-65'
+    re_s, im_s = snap_data()["manifolds"][name]["cusp_shape_hp"]
+    t = mp.mpc(mp.mpf(re_s), mp.mpf(im_s))
     if mp.im(t) <= 0:
         raise ValueError("cusp shape with Im <= 0 for %s" % name)
     for _ in range(1000):

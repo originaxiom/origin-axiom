@@ -1,0 +1,223 @@
+{
+ "snappy": "3.3.2",
+ "manifolds": {
+  "m004": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaabABBAb"
+   ],
+   "homology": "Z",
+   "tetrahedra": 2,
+   "cusps": 1,
+   "orientable": true,
+   "cusp_shape_hp": [
+    "8.9635725322197026264234374729006294080074471148478872727952E-65",
+    "3.46410161513775458705489268301174473388561050762076125611161"
+   ]
+  },
+  "m247": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "ababbaBaaBabb"
+   ],
+   "homology": "Z/3 + Z",
+   "tetrahedra": 5,
+   "cusps": 1,
+   "orientable": true
+  },
+  "m266": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaaaabbbaabbbaaaaab"
+   ],
+   "homology": "Z",
+   "tetrahedra": 5,
+   "cusps": 1,
+   "orientable": true,
+   "cusp_shape_hp": [
+    "-0.11026112873695731338964657309916149193386283149903788941046",
+    "1.24180783718983752213385635894264716358057128029000782145111"
+   ]
+  },
+  "s070": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aabbbbbbbbAbbbbbbbbbbbAbbbbbbbb"
+   ],
+   "homology": "Z/27 + Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true
+  },
+  "s099": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaaabbaaaaaaaBaaaaaaabb"
+   ],
+   "homology": "Z/3 + Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true
+  },
+  "s136": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaabbbbbAbbAbbbbb"
+   ],
+   "homology": "Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true,
+   "cusp_shape_hp": [
+    "0.38174973126829574214152670935200401825988883659737397825386",
+    "1.57892351656105320910246806414983809336103369091200348122809"
+   ]
+  },
+  "s447": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aabbbbaabbbbABBBAbbbb"
+   ],
+   "homology": "Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true,
+   "cusp_shape_hp": [
+    "0.05793963744628769590490508552377897666824478244766020777792",
+    "1.58535910371388517650650026538691157245619254620152410368677"
+   ]
+  },
+  "s560": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaabbaaaabbaaaabbaaaBAB"
+   ],
+   "homology": "Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true,
+   "cusp_shape_hp": [
+    "0.47979718396010959379644387071088743516541710161336337649239",
+    "1.36511915311142559353858453688427398015593049164554110577830"
+   ]
+  },
+  "s820": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "abAbabAbaabbbaabAb"
+   ],
+   "homology": "Z/3 + Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true
+  },
+  "s850": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aBabbaabAbaabbaBabb"
+   ],
+   "homology": "Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true,
+   "cusp_shape_hp": [
+    "0.18832411428989373190679640510799337015613102155204208944882",
+    "1.19853308080565265012401342329264307290818262293477478601466"
+   ]
+  },
+  "m207": {
+   "generators": [
+    "a",
+    "b",
+    "c"
+   ],
+   "relators": [
+    "aBaacbC",
+    "acbAccB"
+   ],
+   "homology": "Z/3 + Z/3 + Z",
+   "tetrahedra": 4,
+   "cusps": 1,
+   "orientable": true
+  },
+  "s556": {
+   "generators": [
+    "a",
+    "b",
+    "c"
+   ],
+   "relators": [
+    "bbccbABBA",
+    "aaabbcccb"
+   ],
+   "homology": "Z/3 + Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true
+  },
+  "s754": {
+   "generators": [
+    "a",
+    "b",
+    "c"
+   ],
+   "relators": [
+    "aabbaaabbcc",
+    "aaBBBccc"
+   ],
+   "homology": "Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true,
+   "cusp_shape_hp": [
+    "-0.17148363946125821678994537399376839299172963017044585793465",
+    "1.00785022725843933136693126204815770360877747336498452327974"
+   ]
+  },
+  "s882": {
+   "generators": [
+    "a",
+    "b",
+    "c"
+   ],
+   "relators": [
+    "acAbACb",
+    "acBabcBc"
+   ],
+   "homology": "Z/3 + Z",
+   "tetrahedra": 6,
+   "cusps": 1,
+   "orientable": true
+  }
+ }
+}
