@@ -1,0 +1,11 @@
+{
+  "card": "Q0109",
+  "verdict_sha256": "1ae3a09228c707e811315ee9a508d0596498e6c442d2481f2ee9fdb975b9dba9",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0109_cone_tree.py",
+    "sha256": "4915168acc2ff882",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0109_cone_tree.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0109_cone_tree.py --control"
+  },
+  "reason": "only how the pinned input is read changed: B1785's exponents.json (SHA-256 541552c89269f6bc) is read from the working tree, where the same blob is, and checked by its hash, in place of git show of main's commit, which the runner's sandbox cannot run; output and control are byte-identical to the sealed script's, and the decisive lines hash 6bfa0b4f85975369 as the sealed verdict declares"
+}

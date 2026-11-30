@@ -267,3 +267,8 @@ Q0033: V1 is routed to fam1-v1-unset-06 on sm3/banking (queue/ROUTES.json); both
 opened. Round of 23:46Z: Q0093 RETURNED (settled by main); Q0030 refused for its residual digits, as the note of 23:20Z foresaw.
 Q0022, Q0034, Q0035, Q0037, Q0042, Q0109: V1 routed to sm3/banking; both seals first sighted by 2026-11-29T23:46Z; verdicts opened.
 Q0043: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:01Z; verdict opened.
+Q0109: the round of 00:06Z found my script exiting 1 in the runner's sandbox. The cause: it read B1785's exponents.json with git show
+of main's commit, and the sandbox is not a git checkout (reproduced from an exported tree: CalledProcessError, exit 1). No other
+script of mine calls git or a subprocess. CORRECTION_Q0109.json filed (the four keys; checked with banking.correction_problems):
+the new script reads the same blob from the working tree and checks its SHA-256; from the runner's materialise of its commit, with
+no .git, -I and AVX-512 off, it exits 0 and its decisive lines hash 6bfa0b4f85975369 as sealed. Round of 00:06Z: Q0033 VERIFIED.
