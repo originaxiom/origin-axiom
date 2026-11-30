@@ -276,3 +276,6 @@ Q0021: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:06Z; 
 Q0041: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:14Z; verdict opened. Round of 00:14Z: Q0034, Q0035,
 Q0037 and Q0042 VERIFIED; Q0043 RETURNED (RETURN and RETURN); Q0022 SPLIT (ACCEPT and RETURN), for main to settle. Q0109's exit-1
 notice of 00:14Z predates CORRECTION_Q0109.json (committed 00:18Z), which the next round reads.
+Q0020, Q0023, Q0024, Q0026, Q0036, Q0038, Q0039, Q0040, Q0047, Q0051, Q0054, Q0070: both seals first sighted by 2026-11-30T00:24Z
+(V1 routed to sm3/banking, Q0051's on sm/banking); verdicts opened. Round of 00:24Z: Q0021 RETURNED (RETURN and RETURN); Q0109
+SPLIT (ACCEPT and RETURN), my verdict now read through CORRECTION_Q0109.json, for main to settle.

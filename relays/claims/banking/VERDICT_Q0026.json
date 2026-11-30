@@ -1,0 +1,21 @@
+{
+ "card": "Q0026",
+ "card_commit": "3dc08d80f220a6b19809af2063ae1f2f1fa6174a",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided within one banking card; the census part I recomputed holds exactly. With my own code and my own SnapPy 3.3.2 extraction of the presentations and peripheral curves (frozen in a file of mine; I did not open the card's dataset), over the 1,199 orientable one-cusped manifolds with at most 6 tetrahedra and m000: 431 surject onto D_5, 280 onto BD_5, 151 onto D_5 but not BD_5, and all 151 have even torsion in H_1 (my Smith form); 163 have a BD_5 surjection whose peripheral image is cyclic of order 4, 145 two-generator and 18 three-generator, m004 among them; m003 and m000 have none onto D_5 or BD_5. Control (K8): BD_5 built with j^2 = 1 moves the counts. Not recomputed: the 128- and 248-locks and their census (57, 38, 19, 10, 6, the six H_1 = Z manifolds m004, m266, s136, s447, s560, s850), which need every manifold's parabolic SL(2, F_25) representations (the card's Fricke search over 14 999 triples and its F_25 gluing, with its own note on mod-5 degeneracy at s758), and the universal classification over the 480 bases and 160 pairs. What would make it decidable: the universal classification and the census on separate cards, the census of locks with the representations it finds frozen per manifold so that a banking seat can test them against the relators. Labels (K9): 'proves ... m004 is the unique minimal 2-tet member of a sparse 0.58% family' is a statement about this census, as the card's own scope says; the D_5/BD_5 counts are exhaustive and 'proves' fits them.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0026_dihedral.py",
+  "sha256": "1fb57fcb476332f3",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0026_dihedral.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0026_dihedral.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "1634249d7d0ce886"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

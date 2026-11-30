@@ -1,0 +1,21 @@
+{
+ "card": "Q0023",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation agrees with every count the card states. I extracted the census myself with SnapPy 3.3.2 (the version the card names), every orientable one-cusped manifold with at most 6 tetrahedra in census order, and froze the presentations in a file of my own (sm2_Q0023_census.json), so that my script reads none of the producer's files and needs only numpy and sympy at rerun (K10): 1,199 manifolds, 1,041 two-generator and 158 three-generator. With exact tables of my own for 2T = SL(2, F_3), 2I = SL(2, F_5) and 2O as the 48 unit quaternions over Q(sqrt 2), and every homomorphism found by exhaustive search over generator images (the first up to conjugacy, weighted), the surjections divided by |Aut(G)| = 24, 48, 120 (divisible every time; I take these orders as known, not recomputed): 384 of 1,199 surject onto 2T, 304 with exactly 2 classes, 362 onto 2O, 609 onto 2I, and m004 has (2, 0, 0). On the first 400 two-generator manifolds 149 surject onto 2T, 37.2 %, the rate the card quotes for B993; I did not open B993's per-object data, so its '400/400 per object' I check only as that rate. The plants: homomorphisms onto Z/3 number 3^d - 1 with d from my own rank mod 3 on all 1,199; dim H_1(F_2) >= 3 on none of the 1,041 two-generator presentations. The post-E_6 steps: the solutions of a/3 + 2x, b/2 - 3x in Z form a group of order 6 with element orders [1, 2, 3, 3, 6, 6], so Z_6; the traceless commutant of su(3) + su(2) in su(5) is 1-dimensional, spanned by diag(2, 2, 2, -3, -3); Tr(T_3^2)/Tr(Q^2) = 3/8. Control (K8): every relator cut by its last letter changes the counts and fails. Scope (K9): the identification I-9, reading the Z_6, hypercharge and 3/8 package as consequences of the E_6/2T route, is not a computation and stays a hypothesis; the three steps take no manifold input, as the card says. 'Proves' fits here: the counts are exhaustive. A note for main: the card verified is by fam1-v1-unset-04, banking seat V1's code; D8 may bar V1 from banking this one.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0023_census.py",
+  "sha256": "084539ad4695b9aa",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0023_census.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0023_census.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "328f1d74cd66c9e5"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

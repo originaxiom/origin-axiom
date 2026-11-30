@@ -1,0 +1,21 @@
+{
+ "card": "Q0020",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed; the part of it that its own definitions fix holds. With my own code, sharing no file with its scripts or those of the cards it verifies, the counting comes out as the card says: 576 points of exact order 30, 288 pairs +-v, 240 pairs with 5 | den(a), 48 on the act line, ratio exactly 5; and the card's structural reason holds: the act line's pairs under T^0 to T^4 (v -> v T^-1) are disjoint and tile the 240, one tile on each of the five non-vertical lines of P^1(F_5) (my control, S in place of T, maps the act line to itself and the tiling fails). What decides the card's effect cannot be recomputed from it (K4): the 180 covariance residuals (1.61e-53), the three planted failures, the alignment, hierarchy and 1/60-grid convergence of the 240 pairs, and their 12 classes with sizes exactly 5 times the act line's all rest on Frame C's Yukawa construction, which the card gives only by reference (B1945's parts and U_of, B1919/B1940's closed-form F_u, 'reading S', the 'branch-free DR triplet'), not in its definitions; rebuilding Frame C from those arcs is a project of its own, not a recomputation of one card's decisive step. What would make it decidable: Frame C's construction written in the definitions (or one file on main, pinned, that a banking seat can implement from), and the decisive lines kept to the counts the card relies on. Labels (K9): the effect says 'proves' for numerical checks at 180 cases and at 576 points, and the reach is 'class' for a finite set; 'computed at the cases named' is what the evidence carries. A note for main: the cards this one verifies are by fam1-v1-unset-04, banking seat V1's code; if this card is built on V1's work, D8 bars V1 from banking it, and the outcome needs another second banking seat.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0020_counts.py",
+  "sha256": "7a6744f5180e703a",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0020_counts.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0020_counts.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "845160bf9dfc979d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

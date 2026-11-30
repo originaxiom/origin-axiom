@@ -1,0 +1,21 @@
+{
+ "card": "Q0047",
+ "card_commit": "61fe6e1a6452443baa221a469d93ea84a98ebf6d",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card bundles statements of many kinds and I could decide one part; that part holds exactly. With my own code and my own SnapPy 3.3.2 extraction of the presentations and peripheral curves (I did not open the card's dataset), for every surjection of pi_1 onto 2T (the 24 Hurwitz unit quaternions, Ad(2T) = A_4 acting on su(2) by signed permutations) on the twelve manifolds the card names (m004, m247, m266, s070, s099, s136, s447, s560, s820, s850, m003, m000), Fox calculus over Q gives dim H^0 = 0, dim H^1 = 1 on the eleven orientable cusps and 0 on m000's Klein-bottle cusp, and dim H^1_par = 0 on all twelve, as the card says; my control (trivial coefficients) gives H^0 = 3 and fails. Not recomputed, each a computation of its own: the invariant trace fields and the arithmeticity of m004 against the five chiral siblings (420-digit Newton, LLL minimal polynomials, symbolic gluing certificates, Sturm counts, trace integrality), Chern-Simons and the mirror-symmetry statements, the F_25 parabolic cusp spectra and their reflection, and the 3-generator closure with s754. What would make it decidable: one card per statement (the rigidity here would bank on its own), each with its failing control and, for the number-field parts, the fields' minimal polynomials frozen on the card so that a seat can check them exactly. Labels (K9): the kind 'theorem' and 'proves' fit exact parts like the rigidity, not the 420-digit numerics; the 'Arithmeticity-vs-Chirality Dilemma' is a reading of seven manifolds at <= 6 tetrahedra, not a theorem beyond them.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0047_rigidity.py",
+  "sha256": "4c82d761475e8061",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0047_rigidity.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0047_rigidity.py --control"
+ },
+ "decisive": {
+  "lines": 1,
+  "sha256": "af51692745cce3fe"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

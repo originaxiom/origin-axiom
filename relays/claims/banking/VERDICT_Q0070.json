@@ -1,0 +1,21 @@
+{
+ "card": "Q0070",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation agrees with every statement the card's failure conditions name. From my own SnapPy 3.3.2 presentations (sharing nothing with the card's scripts or its referee's): the six H_1 = Z survivors m004, m266, s136, s447, s560 and s850 each have exactly 2 classes of surjections onto 2T = SL(2, 3); their Alexander polynomials, by my own Fox calculus (Delta = (dR/da)(t - 1)/(t^w(b) - 1) for the one-relator presentation, an invariant, so my presentations need not be the card's), have degrees 2, 40, 24, 18, 30, 12, are palindromic, and have |Delta(-1)| = 5, 5, 5, 15, 15, 5, all divisible by 5; t^2 - 3t + 1 divides only m004's (Delta = t^2 - 3t + 1, the figure-eight knot's); and SnapPy's own symmetry group, frozen in a file of mine, finds m004 alone amphicheiral among the six (symmetry group of order 8 against 2 for the five others). My control, the abelianization's sign flipped on b, changes every polynomial and fails. Not checked: the card's own instrument for chirality, the smallest PSL(2, F_p) obstruction primes [17, 17, 13, 13, 11], and m004's cusp modulus tau^2 = -12 by Groebner elimination; I checked the conclusion they serve, chirality, by SnapPy's symmetry group instead, which is an import (SnapPy 3.3.2's computation, frozen; K10). Reading (K9): 'genus-1 fibre' for m004 rests on Delta being monic of degree 2 with m004 fibred (the figure-eight knot), which is standard; for the others the card states degrees, not fibredness, and I hold it to the degrees.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0070_alexander.py",
+  "sha256": "ba7eff41349e2c13",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0070_alexander.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0070_alexander.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "ac7321540297e091"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

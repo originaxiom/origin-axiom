@@ -1,0 +1,21 @@
+{
+ "card": "Q0040",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation finds none of the failure conditions the card lists (V1's own card, D8; I read nothing else on V1's branch and not its frozen presentations). With my own SnapPy 3.3.2 extraction of the 1,199 census presentations (my file, the one I used for Q0023, this card's second computation) and exact group tables of my own: 384 of 1,199 surject onto 2T = SL(2, 3), 304 with exactly 2 classes, m004 at exactly 2; the Z/3 plant holds on all 1,199 with count 3^d - 1 (d my own F_3-rank of H_1); (Z/2)^3 fails on all 1,041 two-generator presentations; the three steps after E_6 take no manifold input and come out as stated (the kernel is Z_6, the traceless commutant is 1-dimensional along diag(2, 2, 2, -3, -3), Tr T_3^2 / Tr Q^2 = 3/8), so the package holds exactly where the route does and its grade is the route's, 384/1199. New against Q0023: I compared my class counts object by object with B993's (its output on main, sl23_baserate.json, rows frozen in a file of mine with main's commit): on all 400 of B993's manifolds (the first 400 in census order) they agree, with no disagreement. Control (K8): every relator cut by its last letter moves the counts and the B993 comparison. Hypotheses as the card states them: the cascade's menu completeness (P5, B861) and McKay's correspondence; |Aut| = 24 for 2T taken as known (the surjection counts were divisible by it every time). The effect, that Z_6, Y and 3/8 have no grade of their own, is the reading of 'rate 1 given the route'.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0040_route.py",
+  "sha256": "d96ded6a16b7662e",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0040_route.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0040_route.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "9cc2cd9c732a8ed8"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

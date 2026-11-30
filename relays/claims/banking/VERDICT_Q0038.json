@@ -1,0 +1,21 @@
+{
+ "card": "Q0038",
+ "card_commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed; what its own definitions fix holds. Its decisive statement, that frame C's invariants (sorted singular-value ratios per sector and |V_ij|) at (g tau, v g^-1, L + log|c tau + d|) equal those at (tau, v, L) to 1e-15 for T, S and the act M, rests on frame C, which the card gives only by reference (B1945's parts and U_of, reading S), so it cannot be recomputed from the card (K4); this is the same reason as my verdict on Q0020, this card's second computation. What I recomputed with my own code: the act's orbit of (4/15, 1/30) under v -> v M^-1 has 12 points, all of order 30 (with the four order-5 and four order-6 points, the card's twenty); the act's line {k(1,2)/5} is fixed by M (row eigenvector (1, 2) with the repeated eigenvalue 4 mod 5); and the end's law L(g tau) = L(tau) + log|c tau + d| composes as a cocycle for g1, g2 in {T, S, M} at the three moduli to 3e-51 (my control, the shift without its c tau, fails by 0.69). What would make it decidable: frame C's construction (the parts, U_of, reading S) written in the card's definitions or pinned to one file on main that a banking seat can implement from (K10). This is banking seat V1's own card (D8); I read nothing else on V1's branch.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0038_group.py",
+  "sha256": "1e53d8195dae7c30",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0038_group.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0038_group.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "34dd524acb70f27e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

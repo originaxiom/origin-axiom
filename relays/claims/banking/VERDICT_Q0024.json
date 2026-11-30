@@ -1,0 +1,21 @@
+{
+ "card": "Q0024",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed. Its decisive numbers, the five discrete image counts [5, 10, 51, 7, 3], the Jacobian ranks (tau 2, CP^2 4, no-c 4, joint 5) and the plants PL1 to PL6, all come from frame A's instrument, which the card names by its arcs (B1838's twisted channel norms over B1667's horoball cell, B1726's coupling, B1840's accessory parameter, B1842's frozen row) and does not define, so they cannot be recomputed from it (K4). What I could check, with my own code: the rank cap is algebra and holds exactly. If d and e share singular values before c, and c scales (m2/m3)_e by c and (m1/m3)_e by 1/c, then (ln(m1/m2)_e - ln(m1/m2)_d) + 2 (ln(m2/m3)_e - ln(m2/m3)_d) = 0 for every c (my control, scaling m1/m3 by c, gives 2 ln c), which caps the non-c rank at 4 and the joint rank at 5, as the card explains. The menu of lines (j/10, k/10) != (0, 0) has 99 elements and 51 unsigned pairs. One point in the card's definitions: as written, D = c^2 ((m2/m3)_e/(m2/m3)_d)((m1/m3)_d/(m1/m3)_e) equals c^4 on the base line, not c^2; D = c^2 holds for the product of the two ratios without the leading c^2. Either the definition has a stray factor or D is meant otherwise; a refiled card should say which. What would make it decidable: frame A's instrument written in the definitions or pinned on main (K10). Kind 'negative' and 'descends through none of its five named choices' (K5, K9): a failure to descend through these five menus at three test moduli is 'none of the five, at these moduli', not more. A note for main: the card verified is by fam1-v1-unset-04, banking seat V1's code; D8 may bar V1 from banking this one.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0024_algebra.py",
+  "sha256": "3d85e1c0540b0c9f",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0024_algebra.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0024_algebra.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "5a3b40676c934ded"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

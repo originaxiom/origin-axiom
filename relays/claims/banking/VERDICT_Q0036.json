@@ -1,0 +1,21 @@
+{
+ "card": "Q0036",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed; the same reasons as my verdict on Q0024, its second computation. Its decisive counts (the offset's 10 images, the ends' 7, the Higgs menu's 3, c's 5, the joint Jacobian rank 5, and the plants PL1 to PL6) all come from frame A's frozen-row instrument (B1842; B1838's twisted channel norms over B1667's cell; B1726's coupling), which the card names by its arcs and does not define, so they cannot be recomputed from it (K4). What I checked with my own code: the rank cap is exact algebra, (ln(m1/m2)_e - ln(m1/m2)_d) + 2 (ln(m2/m3)_e - ln(m2/m3)_d) = 0 for every c on the base line (my control, m1/m3 scaled by c, gives 2 ln c), which caps the non-c rank at 4 and the joint rank at 5; the menu of lines has 99 elements and 51 unsigned pairs. And the card's definition of D, as written, D = c^2 R2 R1 with R2 = (m2/m3)_e/(m2/m3)_d and R1 = (m1/m3)_d/(m1/m3)_e, gives D = c^4 on the base line where d and e share singular values before c (R2 = R1 = c), not the c^2 the card asserts and lists among its failure conditions ('D differing from c^2 ... refutes it'): either the definition has a stray factor c^2 or D is meant otherwise, and a refiled card must say which. What would make it decidable: frame A's instrument written in the definitions or pinned on main (K10), and D's definition corrected. The card's own record notes a void first run (SM-R612, PL5 failed) and a re-seal after its results were known (K7 on the re-sealed run's freedom). V1's own card (D8).",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0036_algebra.py",
+  "sha256": "3e3144868bccabd3",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0036_algebra.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0036_algebra.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "5a3b40676c934ded"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "card": "Q0039",
+ "card_commit": "ba21b0a50bf5003f61e2cdfd92ca46af5eaa5a8d",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed. Every decisive statement (no untwisted first-order deformation at the odd levels, h1 of V9 twisted by the characters and by the orientation, the restriction ranks r1, the counts n(V) = 0 at every character of levels 1, 3, 5, 7, and no generation-shaped member at 1, 3, 5) is a twisted cohomology of the projective representation rho_1 of Ballas' family, whose matrices the card takes from sm:B1509 on the seat's earlier branch: not on the card and not on main, so not recomputable (K4, K10). What the group alone fixes I computed from my own SnapPy 3.3.2 extraction of m000 (<a, b | aabbAB>): H_1(m000) = Z, so it has exactly one cyclic quotient of each order and the card's levels 1 to 7 are its cyclic covers; my control (m003's presentation in its place) gives H_1 = Z + Z/5 and other counts. I did not compute the orientation character, though my expectation listed it. What would make it decidable: rho_1's matrices written on the card or pinned on main, so that a banking seat can build V9 and its twists. V1's own card (D8); the card itself says harvest row 1814 holds it provisional until a seat of another family recomputes it, and its level-7 generation-shaped reading is not claimed.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0039_m000.py",
+  "sha256": "5afc06a24000bb74",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0039_m000.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0039_m000.py --control"
+ },
+ "decisive": {
+  "lines": 1,
+  "sha256": "b3673e90fbd5cca9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
