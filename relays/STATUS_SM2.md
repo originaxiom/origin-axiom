@@ -272,3 +272,4 @@ of main's commit, and the sandbox is not a git checkout (reproduced from an expo
 script of mine calls git or a subprocess. CORRECTION_Q0109.json filed (the four keys; checked with banking.correction_problems):
 the new script reads the same blob from the working tree and checks its SHA-256; from the runner's materialise of its commit, with
 no .git, -I and AVX-512 off, it exits 0 and its decisive lines hash 6bfa0b4f85975369 as sealed. Round of 00:06Z: Q0033 VERIFIED.
+Q0021: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:06Z; verdict opened.

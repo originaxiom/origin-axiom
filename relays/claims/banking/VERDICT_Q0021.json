@@ -1,0 +1,21 @@
+{
+ "card": "Q0021",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "RETURN",
+ "reason": "RETURN: the card cannot be decided as filed; the part its definitions fix holds. With my own code, sharing no file with its scripts or those of the cards it verifies: G_T = <rho_T(t), rho_T(s)> with rho_T = chi_eta^21 (x) rho_u has order 96, its scalars are exactly mu_4, and det rho_T = chi_eta^9 on both generators (my control, chi_eta^20, gives order 144 and other scalars, so the test can fail); the 64-dictionary sweep comes out as stated: SU(3)^2-free 16/64, SU(2)^2-free 0/64 with values {6, 12, 18}, gravity-free 4 of the 16 SU(3)-free (none without nu^c), F_c-free 8/64, cubic-free 4/64; I-31 has n_SU3 = 12, K_W = 2 mod 4, is F_c-free and has cubic A = 16; and the E_8 admissibility 9 + 3(r + m) = 0 mod 24 admits no whole unit m = 24n for any allowed twist r in {0, 4, ..., 20} (r + m = 5 mod 8 cannot hold for r = 0 or 4 mod 8), all of which I had also derived by hand before running. What decides much of the card cannot be recomputed from it (K4): rho_H is given by reference to a branch-free Halphen-Serre construction; SM-R610's rho(S) = zeta_8 P and rho(T) = zeta_8 L^-1 use P and L not defined on the card; the B1641 pieces use Q_I and Q_J not defined; so the allowed twists, the W134 index, C8's count 3n and the minimum three-27 datum 17/24 cannot be recomputed; nor can w(27), w(16) and K2, whose roots alpha_G of the E_8 -> E_6 x A_2 -> D_5 branching are not given; nor the claim about uniform scalars realized by the SM gauge group against E_6 U(1)_psi. What would make it decidable: these definitions written on the card or pinned on main (K10), and the card split into SM-C11 and SM-R610, one decisive statement each. Labels (K9): the kind 'theorem' and 'proves' fit the exhaustive finite parts (the group, the sweep, the admissibility rule) but not the 35-digit numerical equivalence rho_H ~ rho_T. A note for main: the cards verified are by fam1-v1-unset-04, banking seat V1's code; if this card is built on V1's work, D8 bars V1 from banking it.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0021_sweep.py",
+  "sha256": "46b3340084323f1d",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0021_sweep.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0021_sweep.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "af85a0de490c347a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
