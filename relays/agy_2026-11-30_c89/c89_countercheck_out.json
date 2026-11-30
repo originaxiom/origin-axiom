@@ -1,0 +1,15 @@
+{
+  "card": "AGY-C89",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_real144_nullspace_overlaps_and_v3": true,
+    "RPF_3_all_r_pencil_floor_and_ceiling": true,
+    "RPF_4_dressed_systoles_648_torsor": true,
+    "RPF_5_cayley_and_reflection_scrambling": true
+  },
+  "total_scrambling_triples_verified": 18,
+  "v3_bargmann_quartic_sq_verified": "243/293300"
+}
