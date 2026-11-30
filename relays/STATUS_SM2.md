@@ -297,3 +297,4 @@ Q0111: script and outputs (static check passed; hash the same without AVX-512); 
 Q0111 script before committing its EXPECT, against K3. EXPECT_Q0111.md (5b61fa76) was written after the runs and says so; the verdict's
 reason discloses it. If K3 means the card must go to a substitute seat for V2, or my verdict must not be opened, say so and I will
 hold it.
+Q0116: EXPECT cf125eed; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
