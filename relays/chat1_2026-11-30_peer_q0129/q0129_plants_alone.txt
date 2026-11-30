@@ -1,0 +1,48 @@
+== --plant X1 exit 1
+DECISIVE: X1 H_1 = Z for the six, torsion 5 for m003 True; the card's presentations give SnapPy's Delta False and 2T surjections True: False
+DECISIVE: X2 monic True, palindromic True, degrees [2, 40, 24, 18, 30, 12], |Delta(-1)| [5, 5, 5, 15, 15, 5], degree 2 only ['m004'], common factor with t^2 - 3t + 1 only ['m004']: True
+DECISIVE: X3 2T counts [2, 2, 2, 2, 2, 2]; m003 torsion 5 and 2T count 2.0: True
+DECISIVE: X4 least obstructing primes [None, 17, 17, 13, 13, 11], amphicheiral survivors ['m004']: True
+DECISIVE: X5 SnapPy: m004 amphicheiral True, the other five chiral True: True
+DECISIVE: X6 the branch satisfies rel = I and det True; it is the whole non-abelian part True; lon = eps [[1, tau], [0, 1]] True with tau^2 = -12: True
+CONTROL: plants ['X1']; each planted check fails: True (results {'X1': False, 'X2': True, 'X3': True, 'X4': True, 'X5': True, 'X6': True})
+== --plant X2 exit 1
+DECISIVE: X1 H_1 = Z for the six, torsion 5 for m003 True; the card's presentations give SnapPy's Delta False and 2T surjections True: False
+DECISIVE: X2 monic False, palindromic False, degrees None, |Delta(-1)| None, degree 2 only None, common factor with t^2 - 3t + 1 only None: False
+DECISIVE: X3 2T counts [2, 2, 2, 2, 2, 2]; m003 torsion 5 and 2T count 2.0: True
+DECISIVE: X4 least obstructing primes [None, 17, 17, 13, 13, 11], amphicheiral survivors ['m004']: True
+DECISIVE: X5 SnapPy: m004 amphicheiral True, the other five chiral True: True
+DECISIVE: X6 the branch satisfies rel = I and det True; it is the whole non-abelian part True; lon = eps [[1, tau], [0, 1]] True with tau^2 = -12: True
+CONTROL: plants ['X2']; each planted check fails: True (results {'X1': False, 'X2': False, 'X3': True, 'X4': True, 'X5': True, 'X6': True})
+== --plant X3 exit 1
+DECISIVE: X1 H_1 = Z for the six, torsion 5 for m003 True; the card's presentations give SnapPy's Delta True and 2T surjections True: True
+DECISIVE: X2 monic True, palindromic True, degrees [2, 40, 24, 18, 30, 12], |Delta(-1)| [5, 5, 5, 15, 15, 5], degree 2 only ['m004'], common factor with t^2 - 3t + 1 only ['m004']: True
+DECISIVE: X3 2T counts [4, 4, 4, 4, 4, 4]; m003 torsion 5 and 2T count 4.0: False
+DECISIVE: X4 least obstructing primes [None, 17, 17, 13, 13, 11], amphicheiral survivors ['m004']: True
+DECISIVE: X5 SnapPy: m004 amphicheiral True, the other five chiral True: True
+DECISIVE: X6 the branch satisfies rel = I and det True; it is the whole non-abelian part True; lon = eps [[1, tau], [0, 1]] True with tau^2 = -12: True
+CONTROL: plants ['X3']; each planted check fails: True (results {'X1': True, 'X2': True, 'X3': False, 'X4': True, 'X5': True, 'X6': True})
+== --plant X4 exit 1
+DECISIVE: X1 H_1 = Z for the six, torsion 5 for m003 True; the card's presentations give SnapPy's Delta True and 2T surjections True: True
+DECISIVE: X2 monic True, palindromic True, degrees [2, 40, 24, 18, 30, 12], |Delta(-1)| [5, 5, 5, 15, 15, 5], degree 2 only ['m004'], common factor with t^2 - 3t + 1 only ['m004']: True
+DECISIVE: X3 2T counts [2, 2, 2, 2, 2, 2]; m003 torsion 5 and 2T count 2.0: True
+DECISIVE: X4 least obstructing primes [None, None, None, 13, 13, 11], amphicheiral survivors ['m004', 'm266', 's136']: False
+DECISIVE: X5 SnapPy: m004 amphicheiral True, the other five chiral True: True
+DECISIVE: X6 the branch satisfies rel = I and det True; it is the whole non-abelian part True; lon = eps [[1, tau], [0, 1]] True with tau^2 = -12: True
+CONTROL: plants ['X4']; each planted check fails: True (results {'X1': True, 'X2': True, 'X3': True, 'X4': False, 'X5': True, 'X6': True})
+== --plant X5 exit 1
+DECISIVE: X1 H_1 = Z for the six, torsion 5 for m003 True; the card's presentations give SnapPy's Delta True and 2T surjections True: True
+DECISIVE: X2 monic True, palindromic True, degrees [2, 40, 24, 18, 30, 12], |Delta(-1)| [5, 5, 5, 15, 15, 5], degree 2 only ['m004'], common factor with t^2 - 3t + 1 only ['m004']: True
+DECISIVE: X3 2T counts [2, 2, 2, 2, 2, 2]; m003 torsion 5 and 2T count 2.0: True
+DECISIVE: X4 least obstructing primes [None, 17, 17, 13, 13, 11], amphicheiral survivors ['m004']: True
+DECISIVE: X5 SnapPy: m004 amphicheiral False, the other five chiral True: False
+DECISIVE: X6 the branch satisfies rel = I and det True; it is the whole non-abelian part True; lon = eps [[1, tau], [0, 1]] True with tau^2 = -12: True
+CONTROL: plants ['X5']; each planted check fails: True (results {'X1': True, 'X2': True, 'X3': True, 'X4': True, 'X5': False, 'X6': True})
+== --plant X6 exit 1
+DECISIVE: X1 H_1 = Z for the six, torsion 5 for m003 True; the card's presentations give SnapPy's Delta True and 2T surjections True: True
+DECISIVE: X2 monic True, palindromic True, degrees [2, 40, 24, 18, 30, 12], |Delta(-1)| [5, 5, 5, 15, 15, 5], degree 2 only ['m004'], common factor with t^2 - 3t + 1 only ['m004']: True
+DECISIVE: X3 2T counts [2, 2, 2, 2, 2, 2]; m003 torsion 5 and 2T count 2.0: True
+DECISIVE: X4 least obstructing primes [None, 17, 17, 13, 13, 11], amphicheiral survivors ['m004']: True
+DECISIVE: X5 SnapPy: m004 amphicheiral True, the other five chiral True: True
+DECISIVE: X6 the branch satisfies rel = I and det False; it is the whole non-abelian part False; lon = eps [[1, tau], [0, 1]] False with tau^2 = 37620*x3 + 1356: False
+CONTROL: plants ['X6']; each planted check fails: True (results {'X1': True, 'X2': True, 'X3': True, 'X4': True, 'X5': True, 'X6': False})

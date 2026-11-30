@@ -1,0 +1,46 @@
+  m004: card Delta [1, -3, 1]; SnapPy relator ['aaabABBAb'], Delta agrees True
+  m266: card Delta [1, -1, 0, 0, 0, 0, 0, 1, -1, 0, 0, 0, 1, -1, 1, -1, 0, 0, 0, 1, -1, 1, 0, 0, 0, -1, 1, -1, 1, 0, 0, 0, -1, 1, 0, 0, 0, 0, 0, -1, 1]; SnapPy relator ['aaaaabbbaabbbaaaaab'], Delta agrees True
+  s136: card Delta [1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1]; SnapPy relator ['aaabbbbbAbbAbbbbb'], Delta agrees True
+  s447: card Delta [1, -1, 1, -1, 1, -1, 1, -1, 0, 1, 0, -1, 1, -1, 1, -1, 1, -1, 1]; SnapPy relator ['aabbbbaabbbbABBBAbbbb'], Delta agrees True
+  s560: card Delta [1, -1, 0, 0, 1, -1, 0, 0, 1, -1, 1, -1, 0, 1, 0, -1, 0, 1, 0, -1, 1, -1, 1, 0, 0, -1, 1, 0, 0, -1, 1]; SnapPy relator ['aaabbaaaabbaaaabbaaaBAB'], Delta agrees True
+  s850: card Delta [1, -1, 1, -1, 0, 1, -1, 1, 0, -1, 1, -1, 1]; SnapPy relator ['aBabbaabAbaabbaBabb'], Delta agrees True
+DECISIVE: X1 H_1 = Z for the six, torsion 5 for m003 True; the card's presentations give SnapPy's Delta True and 2T surjections True: True
+DECISIVE: X2 monic True, palindromic True, degrees [2, 40, 24, 18, 30, 12], |Delta(-1)| [5, 5, 5, 15, 15, 5], degree 2 only ['m004'], common factor with t^2 - 3t + 1 only ['m004']: True
+DECISIVE: X3 2T counts [2, 2, 2, 2, 2, 2]; m003 torsion 5 and 2T count 2.0: True
+  m004 at p = 5: 276 pairs, 3 keys, obstructs False
+  m004 at p = 7: 820 pairs, 6 keys, obstructs False
+  m004 at p = 11: 2816 pairs, 6 keys, obstructs False
+  m004 at p = 13: 4740 pairs, 11 keys, obstructs False
+  m004 at p = 17: 10256 pairs, 15 keys, obstructs False
+  m266 at p = 5: 54 pairs, 3 keys, obstructs False
+  m266 at p = 7: 230 pairs, 4 keys, obstructs False
+  m266 at p = 11: 122 pairs, 6 keys, obstructs False
+  m266 at p = 13: 2198 pairs, 10 keys, obstructs False
+  m266 at p = 17: 326 pairs, 11 keys, obstructs True
+  s136 at p = 5: 184 pairs, 3 keys, obstructs False
+  s136 at p = 7: 604 pairs, 5 keys, obstructs False
+  s136 at p = 11: 1252 pairs, 7 keys, obstructs False
+  s136 at p = 13: 2056 pairs, 10 keys, obstructs False
+  s136 at p = 17: 3628 pairs, 15 keys, obstructs True
+  s447 at p = 5: 146 pairs, 3 keys, obstructs False
+  s447 at p = 7: 486 pairs, 6 keys, obstructs False
+  s447 at p = 11: 854 pairs, 8 keys, obstructs False
+  s447 at p = 13: 1310 pairs, 12 keys, obstructs True
+  s560 at p = 5: 152 pairs, 3 keys, obstructs False
+  s560 at p = 7: 444 pairs, 7 keys, obstructs False
+  s560 at p = 11: 592 pairs, 8 keys, obstructs False
+  s560 at p = 13: 952 pairs, 9 keys, obstructs True
+  s850 at p = 5: 200 pairs, 3 keys, obstructs False
+  s850 at p = 7: 352 pairs, 4 keys, obstructs False
+  s850 at p = 11: 1432 pairs, 10 keys, obstructs True
+DECISIVE: X4 least obstructing primes [None, 17, 17, 13, 13, 11], amphicheiral survivors ['m004']: True
+  m004: symmetry group order 8, amphicheiral True
+  m266: symmetry group order 2, amphicheiral False
+  s136: symmetry group order 2, amphicheiral False
+  s447: symmetry group order 2, amphicheiral False
+  s560: symmetry group order 2, amphicheiral False
+  s850: symmetry group order 2, amphicheiral False
+DECISIVE: X5 SnapPy: m004 amphicheiral True, the other five chiral True: True
+  m004's longitude on the branch: [[-1, 2 - 4*x3], [0, -1]]; tau = 4*x3 - 2; tau^2 = -12 mod x3^2 - x3 + 1
+DECISIVE: X6 the branch satisfies rel = I and det True; it is the whole non-abelian part True; lon = eps [[1, tau], [0, 1]] True with tau^2 = -12: True
+DECISIVE: VERDICT: the card holds where this seat checks it (X1-X6): True; {'X1': True, 'X2': True, 'X3': True, 'X4': True, 'X5': True, 'X6': True}
