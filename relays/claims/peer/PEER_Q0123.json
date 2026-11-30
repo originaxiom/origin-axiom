@@ -1,0 +1,17 @@
+{
+ "card": "Q0123",
+ "card_commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-30_peer_q0123/q0123_check.py",
+  "sha256": "6fced4068634311d",
+  "run_as": "python3 relays/chat1_2026-11-30_peer_q0123/q0123_check.py",
+  "control": "python3 relays/chat1_2026-11-30_peer_q0123/q0123_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "40ed461b820fa337"
+ },
+ "note": "Recomputed in other code. The sealed verdict is False, on P2 and P5. P2: this seat's sampler (g^n, n the image's order) gave ranks 6, 6, 6 at k = 6, 7, 8 against the card's 7, 7, 7. Post hoc, each script committed before its run: the 52 489 Schreier generators of G_5's regular pair-orbit tree generate K_6; each is a fibre translation by a Jacobian argument (300 checked directly as words); their exact GF(3)-rank is 7, so |G_6| = 24 * 3^14, as the card's ranks give; the method gives 2, 2, 3 at k = 3, 4, 5. So at k = 6 the sampler was short, not the card: its powers span a rank-6 normal subgroup even after closure under conjugation. At k = 7, 8 its 6 is a lower bound and the card's 7 is unchecked; two collision samplers also fell short at k = 6. P5: this seat's reading of the masked freeze (equal new-mode tops) fails, foreseeably: its Q0096 note already had the mod-81 ceiling 5.91904400495 with the mod-243 new modes topping below it at 5.67208641029, which is the other reading, and that holds again. As sealed: P1 |O_k| = 8 * 9^(k-2), k = 2..8 (the orbit's seed, generators and size are masked here; this seat's reading, from its Q0096 work); P3 |G_k| = 24, 216, 1 944, 52 488 (Schreier-Sims); P4 <C, S> = <L, R> by four identities on O_3..O_8, L^12 in K_4 and L^4 R^4 in K_3 (levels read from b_4, y_3); P6 (arithmetic) 55.1418523174 / 8.08974769971 = 6.81626354298. Disclosed: a Schreier-Sims for |G_6| ran out of memory; run 1's P4 plant left the orbit, replaced, decisive lines unchanged; P2 and P5 fail unplanted, so their plants show nothing. Not checked: k = 7 to 9, |G_9|, the degree-2 fields, the certificates, Phi, the Clifford decomposition, the 2I halving, the graphene law, the 17 498-mode certificate, jk_v3_comm, X_omega, the collar bound, the card's controls."
+}
