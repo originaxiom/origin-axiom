@@ -103,7 +103,7 @@
 - **Deciding computation or proof:**
   - Accounting ruling by `main` / the author keeping all `19` rows at `0 derived / 19 open` until a card passes `P-706` + `P-709`,
     paired with our Stage-2 analytical proof of `P-879`'s all-`r in [0, 1]` singular-value floor (`r > 17/19` universal floor joining
-    `1/3` at `r = 1` and exact `SU(2)`-covariant non-rank-one overlap ceiling, filed on this push as `AGY-C89` to settle `chat1`'s
+    `1/3` at `r = 1` and exact `SU(2)`-covariant non-rank-one overlap ceiling, filed on this push as `AGY-C90` to settle `chat1`'s
     `Step E`).
 
 ---
@@ -143,7 +143,7 @@
 - **Addition on where they part (`the deciding test`):** The four deciding tests `main` lists (`Frame C joints + scale`, `S01-free
   curved cusp`, `m004 vs s447 root`, and `stationary bulk-to-boundary elimination`) are **not mutually exclusive** — `agy`'s plan
   tests the exact mathematical bridge across them: (i) removing `S01` on `Q_216 x Weil(5, r)` (`AGY-C87`) and proving all-`r` `P-879`
-  channel/overlap bounds (`AGY-C89`), (ii) testing `B1992`'s scale/modulus gate via untuned twisted Epstein Wirtinger-Maass stationarity
+  channel/overlap bounds (`AGY-C90`), (ii) testing `B1992`'s scale/modulus gate via untuned twisted Epstein Wirtinger-Maass stationarity
   across `F` (`Guardrail 1`), and (iii) testing `physical`'s bulk-to-boundary reduction via the canonical `Fix(C)` Schur complement.
 - **Correction on the smaller differences:**
   1. **`theta-bar` and the `19`:** Keep all `19` at `0 derived / 19 open` (`matching main, physical, agy-exp, agy-002`) and record all

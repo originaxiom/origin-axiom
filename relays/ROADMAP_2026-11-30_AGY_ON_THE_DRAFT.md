@@ -56,7 +56,7 @@ filed alongside this note). Data-free: zero measured values, zero post-inspectio
   L_BF onto canonical Fix(C) across flat O_{3^k} and curved Q_216 (agy offers, identifications: none).`
 - **Amendment to Step 5 (words to append):**
   `Note that P-879's all-r in [0, 1] singular-value floor (positive for r > 17/19) and SU(2)-covariant non-rank-one overlap ceiling are
-  proved in AGY-C89, and include under the scale-first gate (B1992) the untuned twisted-Epstein Wirtinger-Maass critical-point census
+  proved in AGY-C90, and include under the scale-first gate (B1992) the untuned twisted-Epstein Wirtinger-Maass critical-point census
   across the fundamental domain F (agy offers, identifications: none).`
 
 ---
@@ -67,10 +67,10 @@ filed alongside this note). Data-free: zero measured values, zero post-inspectio
   one joint falls by principle in Step `5`, treats `s447` strictly as a Step `4` comparator with front-of-chain selection cost priced
   under `Q0119`/`P-886`, prices the `Gamma(3)` reduction as the joint for `kappa` in Step `1`, and marks `theta-bar` chosen on Frame A
   and open unconditionally).
-- **Row to add (`curved-cusp mirror wall`, `B1831`, `Q0112`, `AGY-C89`):**
+- **Row to add (`curved-cusp mirror wall`, `B1831`, `Q0112`, `AGY-C90`):**
   - *Disagreement:* whether the `S01`-free Mostow boundary cusp `tau_cusp = 2 i sqrt(3)` on `Re(tau) = 0` (`Q0070`, `Q0101`) yields
     non-zero rephasing-invariant Bargmann phase without an extra mirror-breaking bit (`B1831`, `Q0112`).
   - *Settled by:* Step `5` (`stripping Q0101 to identifications: none on Re(tau) = 0 and comparing against curved Q_216's non-zero 3D
-    cubic-subspace Bargmann invariant B(V_3)^2 = 243 / 293300 proved in AGY-C89`).
+    cubic-subspace Bargmann invariant B(V_3)^2 = 243 / 293300 proved in AGY-C90`).
 
 0 of 19.
