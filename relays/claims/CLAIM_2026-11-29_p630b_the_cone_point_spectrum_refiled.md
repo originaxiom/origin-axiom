@@ -7,7 +7,7 @@
 - touches: P-630
 - effect: conditions — P-630's lead (Q1): at the free chain's end of B181's critical surfaces (V = 0) the cone points'
   spectrum of T_1 to T_8 is y = 0, ±2, so the lead's comparison reduces to two tests on B1788's exponents (all equal;
-  odd multiples of one divisor; each slope's set pooling the readings S and S~), whose outcomes the sealed run of
+  odd multiples of one divisor), each slope's set pooling the readings S and S~, whose outcomes the sealed run of
   2026-11-25 already printed and this card reports post hoc only; inside the surfaces (V > 0) the comparison is not
   posed
 - scope: frame: B471's metallic trace maps T_1 to T_8 on B181's critical surfaces I = V, at V = 0; object: the
@@ -52,8 +52,10 @@
   (p630b_control_run1_out.txt). A first version of the script (5ac10bbb5) also put two comparison tests in its verdict
   (B4, B5); they were the returned card's own conditions, with outcomes in the sealed output, and print now as
   information: of 41 slopes, the m2/m3 set is all equal on 5 and odd multiples of its gcd on 14 (the sealed C5 expected
-  at most 3, C6 fewer than 10; both failed), with m1/m3 joined on 0 and 0; over all slopes with one unit, neither set
-  is odd multiples of one divisor. Each slope's set pools the two readings: it holds six values, one for each sector
-  (up, down, lepton) in each reading, S then S~ (the table's columns), and the line alpha = 0 is counted with its six
-  values as computed. With one reading alone these counts are not claimed (refiled on main's settlement of Q0109,
-  2026-11-30; B3, the verdict and every output are unchanged)
+  at most 3, C6 fewer than 10; both failed), with m1/m3 joined on 0 and 0 (the first version's B5: no slope's m2/m3
+  and m1/m3 sets together all equal); over all slopes with one unit, neither set is odd multiples of one divisor (its
+  B4). Each slope's sets pool the two readings: each holds six values, for the sectors up, down and lepton in turn,
+  each in the reading S then S~ (the table's columns: up S, up S~, down S, down S~, lepton S, lepton S~), and B4's
+  sets over all slopes pool them too. Every slope is counted with its values as B1788's general-case prediction gives
+  them, the slopes 0 and 1/2 (m2/m3 = 1/2 exactly in all six) included. With one reading alone these counts are not
+  claimed (refiled on main's settlement of Q0109, 2026-11-30; B3, the verdict and every output are unchanged)
