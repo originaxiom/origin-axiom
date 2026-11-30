@@ -759,29 +759,34 @@ def _disjoint_weyl24_check():
 
     pts = [(a, b) for a in range(5) for b in range(5) if (a, b) != (0, 0)]
     D = {v: make_D(*v) for v in pts}
-    L_1 = tuple(flint.fmpz_mat(5, 5, [int(x) // 5 for x in fm.entries()]) for fm in fib_5s["L"])
-    Li_1 = tuple(flint.fmpz_mat(5, 5, [int(x) // 5 for x in fm.entries()]) for fm in fib_5s["Linv"])
-    R_1 = tuple(flint.fmpz_mat(5, 5, [int(x) // 5 for x in fm.entries()]) for fm in fib_5s["R"])
-    Ri_1 = tuple(flint.fmpz_mat(5, 5, [int(x) // 5 for x in fm.entries()]) for fm in fib_5s["Rinv"])
+    L_5 = fib_5s["L"]
+    Li_5 = fib_5s["Linv"]
+    R_5 = fib_5s["R"]
+    Ri_5 = fib_5s["Rinv"]
     C_5 = fib_5s["C"]
     C2_5 = tuple(flint.fmpz_mat(5, 5, [int(x) // 5 for x in fm.entries()]) for fm in _z4_mul(C_5, C_5))
 
-    def div25(X):
-        return tuple(flint.fmpz_mat(5, 5, [int(x) // 25 for x in fm.entries()]) for fm in X)
+    def div_exact_5x5(X, d_sc):
+        out = []
+        for fm in X:
+            qf = flint.fmpz_mat(5, 5, [int(x) // d_sc for x in fm.entries()])
+            assert qf * d_sc == fm
+            out.append(qf)
+        return tuple(out)
 
-    LR = _z4_mul(L_1, R_1)
-    LRi = _z4_mul(Ri_1, Li_1)
+    LR_5 = div_exact_5x5(_z4_mul(L_5, R_5), 5)
+    LRi_5 = div_exact_5x5(_z4_mul(Ri_5, Li_5), 5)
     p_lr = {}
     p_c = {}
     for v in pts:
-        im_lr = _z4_mul(LR, _z4_mul(D[v], LRi))
-        im_c = div25(_z4_mul(C_5, _z4_mul(D[v], C2_5)))
+        im_lr = div_exact_5x5(_z4_mul(LR_5, _z4_mul(D[v], LRi_5)), 25)
+        im_c = div_exact_5x5(_z4_mul(C_5, _z4_mul(D[v], C2_5)), 25)
         p_lr[v] = next(w for w in pts if D[w] == im_lr)
         p_c[v] = next(w for w in pts if D[w] == im_c)
 
     # Orbit under L and R:
-    p_l = {v: next(w for w in pts if D[w] == _z4_mul(L_1, _z4_mul(D[v], Li_1))) for v in pts}
-    p_r = {v: next(w for w in pts if D[w] == _z4_mul(R_1, _z4_mul(D[v], Ri_1))) for v in pts}
+    p_l = {v: next(w for w in pts if D[w] == div_exact_5x5(_z4_mul(L_5, _z4_mul(D[v], Li_5)), 25)) for v in pts}
+    p_r = {v: next(w for w in pts if D[w] == div_exact_5x5(_z4_mul(R_5, _z4_mul(D[v], Ri_5)), 25)) for v in pts}
     orb = {(1, 0)}
     dq = deque([(1, 0)])
     while dq:
@@ -847,6 +852,7 @@ def _mp_dag(M):
 
 def _cayley_unitary(d, seed_int):
     """Exact unitary U = (I - K)(I + K)^(-1) for skew-Hermitian K = -K^dag with ||K|| < 1/2 (Neumann series)."""
+    mp.mp.dps = 75
     K = [[mp.mpf(0)] * d for _ in range(d)]
     for r in range(d):
         K[r][r] = mp.j * mp.mpf(((r + 1) * seed_int) % 11 + 1) / mp.mpf(40 * d)
