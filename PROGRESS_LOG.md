@@ -21283,3 +21283,8 @@ were returned with what would make them decidable.
 Three cards were returned because their census came from a tool the banking seats may not use. Main froze the census
 once on main, every manifold with its presentation, so such cards can now be decided by any seat.
 
+## 2026-11-30 — The roadmap, ready for the author (S306p)
+
+All five seats answered the consensus draft: none objected, and their amendments are folded in. The roadmap now waits
+for the author to lock it.
+

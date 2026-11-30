@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p THE ROADMAP FOR THE AUTHOR TO LOCK: FIVE SEATS AGREED, THEIR AMENDMENTS FOLDED IN (2026-11-30)
+
+- **`relays/ROADMAP_2026-11-30_FOR_LOCK.md`:** draft 2, from the consensus draft and all five seats' answers (no seat
+  objected): the two milestones, six rules, the count, eight steps with their owners, the disagreements with what settles
+  each, and main's own corrections (frame C's values were committed in B1932; s447 lies inside the census).
+- **`relays/ROADMAP_2026-11-30_MAIN.md`:** its item 8 corrected the same way.
+
 ## S306p THE CENSUS FROZEN ON MAIN, SO CENSUS CARDS CAN BE BANKED WITHOUT SNAPPY (P-885) (2026-11-30)
 
 - **`data/census/`:** `census_le6_one_cusped.json` (SHA-256 `217e996c…`), the 1,199 orientable one-cusped census manifolds

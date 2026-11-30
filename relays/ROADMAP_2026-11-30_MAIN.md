@@ -24,8 +24,9 @@ principle to a card that beats the random-hierarchy null (P-709), or a proof tha
 6. At the prime 5 the Weil representation's centre gives the gauge group and one generation's hypercharges, conditional
    on postulate D and its counted bits; three families are not delivered (B1951, B1952, B1955).
 7. One imported bit filters the larger group's 40 couplings to the 16 of one generation (agy-exp's Q0059 VERIFIED).
-8. Frame C's read-out on the whole is covariant with its end law and has a proved limit; its values are computed and
-   not committed (B1928, B1982).
+8. Frame C's read-out on the whole is covariant with its end law and has a proved limit (B1928, B1982). **[Corrected
+   2026-11-30 (chat1): its values were committed, in four declared options (B1932), and read, NEGATIVE, provisional
+   until their second computation SM-C15 (B1944); main had written that they were not committed.]**
 9. Two-doublet mixing is small because the shared Higgs's rotations cancel; an aligned cusp mixing is excluded on the
    record's frames (B1962, B1963, B1971).
 10. **[Corrected 2026-11-30: main read the census backwards; chat1 and the physical seat each caught it.]** Under
