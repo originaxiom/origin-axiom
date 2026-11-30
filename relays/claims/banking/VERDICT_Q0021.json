@@ -1,0 +1,26 @@
+{
+ "card": "Q0021",
+ "card_commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The card's computable items all agree with my own recomputation, but one of its decisive items cannot be decided as filed. My route shares nothing with this card's script or with the producer of SM-C11 and SM-R610: my own computations for those two cards (the ones I seal for Q0035 and Q0043), and rho_H from my own frame-C Higgs triplet, checked against B1945 section 2's leading terms. SM-C11: |G_T| = 96 and Z = mu_4; over the 64 dictionaries 16 SU(3)^2-free, none SU(2)^2-free (exponents 6, 12, 18), 4 of the 16 gravity-free, 8 free on Z in all three channels, 4 cubic-free; I-31's QCD exponent 12 with K_W = 2 mod 4, its phase on Z trivial, its cubic A = 16; no nontrivial uniform scalar realised by the SM group with nu^c present, nor for I-31 without nu^c. rho_H: R_T and R_S solved from c(tau + 1) = R_T c(tau) and c(-1/tau) = tau^(3/2) e^(-3 pi i/4) R_S c(tau) hold at a fourth tau to 1e-30, and the intertwiners from rho_T to rho_H form a one-dimensional space of invertible maps, so rho_H is equivalent to rho_T. SM-R610's computable items: all six twists allowed at weight 3/2; C8's count 3n for n = 0..4 equal to minus W134's index at m = 24n with no condition; E8's admissibility c = 9 + 3(r + m) = 0 mod 24 admits no whole unit; with no puncture condition the least admissible |m| carrying three chiral 27s is 17, at r = 4 and r = 12; w(27) = (6, 6, 27), w(16) = (4, 4, 16); the 27's anomaly vanishes only at c = 0 mod 24 and the 16's also at 6, 12, 18. Not decidable by me: the index under W46's puncture conditions V2, V4 and L6, which neither this card's definitions nor B1641's FINDINGS give in a form I can build (the card names g_L, g_R and parity blocks without the representation they act in), so whether a condition puts three chiral 27s at an admissible |m| below 17, one of the card's own failure conditions, is open for me. What would make it decidable: the card stating rho(S) and rho(T) on V2 and V4, or their eigenvalue turns on S, ST and T. The card's statements about its own script (float literals, planted controls, custody) are not checked, since I do not open it. The control runs each part on a planted fault (chi_eta^20; chi_eta^20 in rho_T against rho_H; rho(S) = zeta_8 I); all fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0021/check.py",
+  "sha256": "6ee6c45ae5981079",
+  "run_as": "python3 relays/sm3_bank/Q0021/check.py",
+  "control": "python3 relays/sm3_bank/Q0021/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 23,
+  "sha256": "fb655b5376c632cd"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
