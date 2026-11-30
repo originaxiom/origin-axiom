@@ -1,0 +1,7 @@
+  C. mod 27: the top eigenvalues of W_6 [np.float64(6.0), np.float64(5.29150262213), np.float64(5.29150262213), np.float64(4.0), np.float64(4.0), np.float64(3.46410161514)]; the largest below 6: 5.29150262213
+  C. mod 81: the top eigenvalues of W_6 [np.float64(6.0), np.float64(5.91904400495), np.float64(5.91904400495), np.float64(5.75877048314), np.float64(5.75877048314), np.float64(5.67949919358)]; the largest below 6: 5.91904400495
+  C. mod 243: the top eigenvalues of W_6 [np.float64(6.0), np.float64(5.91904400495), np.float64(5.91904400495), np.float64(5.75877048314), np.float64(5.75877048314), np.float64(5.67949919358)]; the largest below 6: 5.91904400495
+  C. new modes at mod 243 top at 5.67208641029; the mod-81 ceiling 5.91904400495; the ceiling at mod 243 5.91904400495; the ceiling does not rise from mod 81 to mod 243: True
+  A. k = 6: 400 samples, rank 6 (grew at samples [1, 2, 4, 9, 12, 37]), after closure under C and S 6; translations True, True; 5.5 s
+  A. k = 7: 400 samples, rank 6 (grew at samples [1, 2, 4, 5, 10, 21]), after closure under C and S 6; translations True, True; 126.0 s
+  A. k = 8: 120 samples, rank 6 (grew at samples [1, 2, 6, 13, 16, 29]), after closure under C and S 6; translations True, True; 670.5 s
