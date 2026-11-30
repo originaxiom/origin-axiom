@@ -1,0 +1,23 @@
+== --plant W1 exit 1
+DECISIVE: W1 relations True; |2O| = 48, |2T| = 24; |Im(SL(2,Z) -> 2O x 2T)| = 576; ord R = 8 (2O), 6 (2T); R^12 -> (-1, +I) True: False
+CONTROL: plants ['W1']; each planted check fails: True (results {'W1': False})
+== --plant W2 exit 1
+DECISIVE: W2 k = 3: |O| 72, |G| 216 (pairs 216), |tilde| 432, |hat| 432, |hat_H| 6, kernel Q_8 False; k = 4: |O| 648, |G| 1944 (pairs 1944), |tilde| 3888, |hat| 3888, |hat_H| 6, kernel Q_8 False; k = 5: |O| 5832, |G| 52488 (pairs 52488), |tilde| 104976, |hat| 104976, |hat_H| 18, kernel Q_8 False: False
+CONTROL: plants ['W2']; each planted check fails: True (results {'W2': False})
+== --plant W3 exit 1
+DECISIVE: W3 |hat_G_3| = 3456, |hat_H_3| = 48, |[H, H]| = 8, |H^ab| = 6, |Z| = 4, classes 14; z_2T in [H, H] and z_2O not False; onto 2T with kernel {1, z_2O}, z_2O central True: False
+CONTROL: plants ['W3']; each planted check fails: True (results {'W3': False})
+== --plant W4 exit 1
+DECISIVE: W2 k = 3: |O| 72, |G| 216 (pairs 216), |tilde| 432, |hat| 3456, |hat_H| 48, kernel Q_8 True; k = 4: |O| 648, |G| 1944 (pairs 1944), |tilde| 3888, |hat| 31104, |hat_H| 48, kernel Q_8 True; k = 5: |O| 5832, |G| 52488 (pairs 52488), |tilde| 104976, |hat| 839808, |hat_H| 144, kernel Q_8 True: True
+DECISIVE: W4 K_p -> +1 in 2O False; -> [[1, 1], [1, 2]] of order 4 in 2T False; order 3 in G_5 False; trivial mod 81 False; order 101 in hat_G_5; K_p^4 = K_p, -> (+1, +I) False; |N| = 2187, trivial mod 81 False, in hat_G_5 False; |ker(hat_G_5 -> hat_G_4)| = 27: False
+CONTROL: plants ['W4']; each planted check fails: True (results {'W2': True, 'W4': False})
+== --plant W5 exit 1
+DECISIVE: W5 onto 2O: zero on the other twelve True; s447 0 in 0 classes; s560 48 in 2 classes: False
+CONTROL: plants ['W5']; each planted check fails: True (results {'W5': False})
+== --plant W6 exit 1
+DECISIVE: W5 onto 2O: zero on the other twelve True; s447 144 in 6 classes; s560 48 in 2 classes: True
+DECISIVE: W6 tilde_G_3: 27 valid, 18 surjective of 81 per 2O surjection, totals {'s447': 24, 's560': 20} False; levels 4 and 5 skipped: False
+CONTROL: plants ['W6']; each planted check fails: True (results {'W5': True, 'W6': False})
+== --plant W7 exit 1
+DECISIVE: W7 J(m004) < 1e-40 True; |J| > 1e-12 on the six True; mirror odd True; unitary invariance True; s447 values False (J_K, J_U at 1/3: -0.0017356974491, -0.00059275431883; at -3/19: -0.00106456139034, -0.000143066223439): False
+CONTROL: plants ['W7']; each planted check fails: True (results {'W7': False})
