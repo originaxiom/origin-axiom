@@ -535,6 +535,39 @@ def _build_ambient_360_bundle(base_trans, m_val, c2_val, r_val):
     }
 
 
+def _z4_trace_prod(X, Y):
+    """Exact integer 4-tuple trace of X * Y in O(N^2) without forming dense N x N products."""
+    nz_x = [not X[i].is_zero() for i in range(4)]
+    nz_y = [not Y[j].is_zero() for j in range(4)]
+    yt_entries = [Y[j].transpose().entries() if nz_y[j] else None for j in range(4)]
+    x_entries = [X[i].entries() if nz_x[i] else None for i in range(4)]
+    q = [0] * 7
+    for i in range(4):
+        if not nz_x[i]:
+            continue
+        xe = x_entries[i]
+        for j in range(4):
+            if nz_y[j]:
+                q[i + j] += sum(int(a) * int(b) for a, b in zip(xe, yt_entries[j]))
+    return (q[0] + q[5] - q[4], q[1] + q[6] - q[4], q[2] - q[4], q[3] - q[4])
+
+
+def _r8_trace_prod_qsqrt5(A, B, denom):
+    a0, a1 = A[:4], A[4:]
+    b0, b1 = B[:4], B[4:]
+    p00 = _z4_trace_prod(a0, b0)
+    p11 = _z4_trace_prod(a1, b1)
+    p01 = _z4_trace_prod(a0, b1)
+    p10 = _z4_trace_prod(a1, b0)
+    re4 = [p00[k] - p11[k] for k in range(4)]
+    im4 = [p01[k] + p10[k] - p11[k] for k in range(4)]
+    if im4 != [0, 0, 0, 0]:
+        raise AssertionError(f"Non-real product trace: {re4 + im4}")
+    if re4[1] != 0 or re4[2] != re4[3]:
+        raise AssertionError(f"Product trace outside Q(sqrt(5)): {re4}")
+    return [str(sp.Rational(2 * re4[0] - re4[2], 2 * denom)), str(sp.Rational(-re4[2], 2 * denom))]
+
+
 def _ambient_pows(bnd, proj_key, op_key, max_pow):
     """Compute tr(Pi_{q, +-} * Op^k) using 30 * Pi_{q, +-} * Op = r8_div((30*Pi)*(5*Op), 5)."""
     dim = 360
@@ -553,9 +586,13 @@ def _ambient_pows(bnd, proj_key, op_key, max_pow):
         cur = M1
         rows = []
         for k in range(1, max_pow + 1):
-            if k > 1:
+            if k == 1:
+                rows.append(_r8_trace_qsqrt5(cur, dim, 30))
+            elif k < max_pow:
                 cur = _r8_mul(cur, M1)
-            rows.append(_r8_trace_qsqrt5(cur, dim, 30 ** k))
+                rows.append(_r8_trace_qsqrt5(cur, dim, 30 ** k))
+            else:
+                rows.append(_r8_trace_prod_qsqrt5(cur, M1, 30 ** k))
         out.append(rows)
     return out
 
@@ -565,11 +602,9 @@ def _ambient_pows(bnd, proj_key, op_key, max_pow):
 # ---------------------------------------------------------------------------
 
 def _exact_minpoly_degree_on_subspace(Pi30, H1_5, d_sub):
-    """Compute exact number of distinct eigenvalues of H_1 on Im(Pi_{q, +-}) via exact Q(zeta_15)-rank."""
+    """Certify exact |spec(H_1|_{V})| in Q: nmod_mat pivot lower bound + exact fmpq_mat null-relation upper bound."""
     dim = 360
-    # A vector v in Q(w, z_5)^360 spans an 8-dim Q-subspace {w^a * z^b * v : a in 0..1, b in 0..3}.
-    # Stacking the 8 Q-multiples of each Krylov vector H_1^j v (j = 0..m_cap-1, normalized by GCD)
-    # and dividing the exact integer rank over Q by 8 yields the EXACT K-dimension = |spec(H_1|_{V})|!
+    p_mod = 1000000007
     z_id = flint.fmpz_mat(dim, dim)
     for i in range(dim):
         z_id[i, i] = 1
@@ -581,7 +616,7 @@ def _exact_minpoly_degree_on_subspace(Pi30, H1_5, d_sub):
             mult[4 * a_w + b_z] = z_id
             basis_mults.append(tuple(mult))
 
-    m_cap = min(d_sub, 36)
+    m_cap = min(d_sub, 35)
     best_deg = 0
     for seed_idx in (0, 1):
         raw = [flint.fmpz_mat(dim, 1) for _ in range(8)]
@@ -592,7 +627,6 @@ def _exact_minpoly_degree_on_subspace(Pi30, H1_5, d_sub):
         cur = _r8_mul(Pi30, tuple(raw))
         q_rows = []
         for _ in range(m_cap):
-            # Primitive-part GCD scaling so entries stay compact without changing K-span:
             all_vals = [int(cur[k][i, 0]) for k in range(8) for i in range(dim)]
             g = 0
             for val in all_vals:
@@ -606,10 +640,45 @@ def _exact_minpoly_degree_on_subspace(Pi30, H1_5, d_sub):
                 mv = _r8_mul(bm, cur)
                 q_rows.append([int(mv[k][i, 0]) for k in range(8) for i in range(dim)])
             cur = _r8_mul(H1_5, cur)
-        mat = flint.fmpz_mat(len(q_rows), 8 * dim, [x for r in q_rows for x in r])
-        rk = mat.rank()
-        assert rk % 8 == 0
-        best_deg = max(best_deg, rk // 8)
+
+        n_r = len(q_rows)
+        n_c = 8 * dim
+        mod_mat = flint.nmod_mat(n_r, n_c, [x % p_mod for r in q_rows for x in r], p_mod)
+        rref_m, rk_mod = mod_mat.rref()
+        assert rk_mod % 8 == 0
+        deg = rk_mod // 8
+        assert deg < m_cap
+
+        # Verify first 8*deg rows already have rank 8*deg mod p_mod (certifies rank_Q >= 8*deg!):
+        sub_mod = flint.nmod_mat(8 * deg, n_c, [x % p_mod for r in q_rows[: 8 * deg] for x in r], p_mod)
+        sub_rref, sub_rk = sub_mod.rref()
+        assert sub_rk == 8 * deg
+
+        # Extract the 8*deg pivot columns and solve exact square fmpz_mat system to certify H_1^deg v in span_K:
+        piv_cols = []
+        c_scan = 0
+        for r_idx in range(8 * deg):
+            while c_scan < n_c and int(sub_rref[r_idx, c_scan]) == 0:
+                c_scan += 1
+            assert c_scan < n_c
+            piv_cols.append(c_scan)
+            c_scan += 1
+
+        A_piv = flint.fmpz_mat(
+            8 * deg, 8 * deg,
+            [q_rows[b_idx][c_idx] for c_idx in piv_cols for b_idx in range(8 * deg)],
+        )
+        rhs_piv = flint.fmpz_mat(8 * deg, 1, [q_rows[8 * deg][c_idx] for c_idx in piv_cols])
+        coeff_q = A_piv.solve(rhs_piv)
+
+        # Certify exact rational identity across ALL 2,880 coordinates over Q (zero modular assumption!):
+        B_full_T = flint.fmpq_mat(
+            n_c, 8 * deg,
+            [q_rows[b_idx][c_idx] for c_idx in range(n_c) for b_idx in range(8 * deg)],
+        )
+        target_full = flint.fmpq_mat(n_c, 1, q_rows[8 * deg])
+        assert B_full_T * coeff_q == target_full
+        best_deg = max(best_deg, deg)
     return best_deg
 
 
