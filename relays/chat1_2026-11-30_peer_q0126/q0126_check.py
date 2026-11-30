@@ -6,6 +6,12 @@ cusp shapes come from this seat's own SnapPy 3.3.2, not from the card's pinned i
     python3 relays/chat1_2026-11-30_peer_q0126/q0126_check.py              # the check; prints the verdict, exits 0
     python3 relays/chat1_2026-11-30_peer_q0126/q0126_check.py --control    # every plant at once; exits 1 if all caught
     python3 relays/chat1_2026-11-30_peer_q0126/q0126_check.py --plant W3   # one plant alone (W1-W7); exits 1 if caught
+    python3 relays/chat1_2026-11-30_peer_q0126/q0126_check.py --only W7    # a subset, unplanted, no verdict line
+
+RUNS. Run 1 (0bc914dc6) was stopped by the session's time limit inside W6's level 5, after printing W1 to W5. Run 2
+(24bc86e52, W6's level 5 evaluated on two points, for speed only) printed W1 to W6 and stopped in W7 on reading
+SnapPy's number '... e-65' (a space before the exponent). Run 3 (this version) fixes that reading, skips W6's later
+levels once a level fails (the verdict cannot change), and adds --only. The condition below is unchanged throughout.
 
 WHAT THIS SEAT KNEW BEFORE. It read the card through the mask, so the card's visible numbers below were known before
 the run, as a peer's are. Its notes on Q0111 and Q0116 (same producer) checked |G_k|, the double cover's orders
@@ -614,6 +620,11 @@ def w6():
     ok3 = ok3 and tot.get("s447") == 2592 and tot.get("s560") == 864
     info("(information) level 3: surjections onto tilde_G_3: %s; classes %s"
          % (tot, {k: len(v) for k, v in surj3.items()}))
+    # A level that fails ends W6 (its verdict cannot change); the later levels are then skipped, to keep controls short.
+    if not ok3:
+        say("W6 tilde_G_3: 27 valid, 18 surjective of 81 per 2O surjection, totals %s %s; levels 4 and 5 skipped: False"
+            % (tot, ok3))
+        return False
     # level 4
     P4, q4, key4, par4 = build_tilde(4)
     N4, pts4, ix4, S4, C4 = orbit(4)
@@ -660,6 +671,9 @@ def w6():
                         homs4.append((name, a4, b4))
             ok4 = ok4 and nv == 27 and ns == 27
     info("(information) level 4: %d surjections onto tilde_G_4 lie over the level-3 class representatives" % len(homs4))
+    if not ok4:
+        say("W6 tilde_G_3 %s; tilde_G_4: 27 of 81 valid, all surjective %s; level 5 skipped: False" % (ok3, ok4))
+        return False
     # level 5
     N5, pts5, ix5, S5, C5 = orbit(5)
     C5i = np.argsort(C5).astype(np.int32)
@@ -806,7 +820,7 @@ def tau_fd(name):
     import snappy
     M = snappy.ManifoldHP(name)
     sh = M.cusp_info()[0]["shape"]
-    t = mp.mpc(mp.mpf(str(sh.real())), mp.mpf(str(sh.imag())))
+    t = mp.mpc(mp.mpf(str(sh.real()).replace(" ", "")), mp.mpf(str(sh.imag()).replace(" ", "")))  # SnapPy: '1.2 e-65'
     if mp.im(t) <= 0:
         raise ValueError("cusp shape with Im <= 0 for %s" % name)
     for _ in range(1000):
@@ -926,11 +940,16 @@ def main():
     need = {"W1": ["W1"], "W2": ["W2"], "W3": ["W3"], "W4": ["W2", "W4"], "W5": ["W5"], "W6": ["W5", "W6"],
             "W7": ["W7"]}
     run = sorted(PLANTS) if ONLY is None else need[ONLY]
+    if "--only" in sys.argv:                            # a subset, unplanted, for a quick look; no verdict line
+        run = sys.argv[sys.argv.index("--only") + 1].split(",")
     fns = {"W1": w1, "W2": w2, "W3": w3, "W4": w4, "W5": w5, "W6": w6, "W7": w7}
     res = {}
     for w in ("W1", "W2", "W3", "W4", "W5", "W6", "W7"):
         if w in run:
             res[w] = fns[w]()
+    if "--only" in sys.argv:
+        print("ONLY: %s" % res)
+        return 0
     if PLANT:
         caught = all(not res[p] for p in PLANT)
         print("CONTROL: plants %s; each planted check fails: %s (results %s)" % (sorted(PLANT), caught, res))
