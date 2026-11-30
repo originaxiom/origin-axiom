@@ -1,0 +1,10 @@
+DECISIVE: Z1 lines of order 1 to 12: 266; of order 10: 36: True
+  T-orbit of (Fraction(2, 5), Fraction(1, 10)): [(Fraction(2, 5), Fraction(1, 10)), (Fraction(2, 5), Fraction(3, 10)), (Fraction(2, 5), Fraction(1, 2)), (Fraction(2, 5), Fraction(7, 10)), (Fraction(2, 5), Fraction(9, 10))]
+DECISIVE: Z2 |K| = 5, |K'| = 5, order 10; single T-orbits True, True: True
+DECISIVE: Z3 K unit-closed False; 3 K = K' True; closure size 10, = K u K' True: True
+DECISIVE: Z4 least_level 10; Pi = K True; Pi_inv = K u K' True: True
+  unit orbit of (Fraction(2, 5), Fraction(1, 10)): [(Fraction(1, 5), Fraction(3, 10)), (Fraction(2, 5), Fraction(1, 10))]
+  unit orbit of (Fraction(2, 5), Fraction(1, 2)): [(Fraction(1, 5), Fraction(1, 2)), (Fraction(2, 5), Fraction(1, 2))]
+  the least unit-closed set holding both carriers: [(Fraction(1, 5), Fraction(3, 10)), (Fraction(1, 5), Fraction(1, 2)), (Fraction(2, 5), Fraction(1, 10)), (Fraction(2, 5), Fraction(1, 2))] (4 lines)
+DECISIVE: Z5 the least unit-closed set holding both carriers has 4 lines; K unit-closed False: False
+DECISIVE: VERDICT: the card holds where this seat checks it (Z1-Z5): False; {'Z1': True, 'Z2': True, 'Z3': True, 'Z4': True, 'Z5': False}

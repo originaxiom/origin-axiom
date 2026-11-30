@@ -1,0 +1,10 @@
+DECISIVE: Z1 lines of order 1 to 12: 218; of order 10: 36: False
+  T-orbit of (Fraction(2, 5), Fraction(1, 10)): [(Fraction(0, 1), Fraction(1, 10)), (Fraction(1, 10), Fraction(1, 10)), (Fraction(1, 10), Fraction(9, 10)), (Fraction(1, 5), Fraction(1, 10)), (Fraction(1, 5), Fraction(9, 10)), (Fraction(3, 10), Fraction(1, 10)), (Fraction(3, 10), Fraction(9, 10)), (Fraction(2, 5), Fraction(1, 10)), (Fraction(2, 5), Fraction(9, 10)), (Fraction(1, 2), Fraction(1, 10))]
+DECISIVE: Z2 |K| = 5, |K'| = 5, order 10; single T-orbits False, False: False
+DECISIVE: Z3 K unit-closed False; 9 K = K' False; closure size 10, = K u K' True: False
+DECISIVE: Z4 least_level 15; Pi = K False; Pi_inv = K u K' False: False
+  unit orbit of (Fraction(2, 5), Fraction(1, 10)): [(Fraction(1, 5), Fraction(3, 10)), (Fraction(2, 5), Fraction(1, 10))]
+  unit orbit of (Fraction(2, 5), Fraction(3, 10)): [(Fraction(1, 5), Fraction(9, 10)), (Fraction(2, 5), Fraction(3, 10))]
+  the least unit-closed set holding both carriers: [(Fraction(1, 5), Fraction(3, 10)), (Fraction(1, 5), Fraction(9, 10)), (Fraction(2, 5), Fraction(1, 10)), (Fraction(2, 5), Fraction(3, 10))] (4 lines)
+DECISIVE: Z5 the least unit-closed set holding both carriers has 4 lines; K unit-closed False: False
+CONTROL: plants ['Z1', 'Z2', 'Z3', 'Z4', 'Z5']; each planted check fails: True (results {'Z1': False, 'Z2': False, 'Z3': False, 'Z4': False, 'Z5': False})

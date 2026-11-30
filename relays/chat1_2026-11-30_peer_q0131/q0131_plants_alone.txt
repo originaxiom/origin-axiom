@@ -1,0 +1,35 @@
+== --plant Z1 exit 1
+DECISIVE: Z1 lines of order 1 to 12: 218; of order 10: 36: False
+DECISIVE: Z2 |K| = 5, |K'| = 5, order 10; single T-orbits True, True: True
+DECISIVE: Z3 K unit-closed False; 3 K = K' True; closure size 10, = K u K' True: True
+DECISIVE: Z4 least_level 10; Pi = K True; Pi_inv = K u K' True: True
+DECISIVE: Z5 the least unit-closed set holding both carriers has 4 lines; K unit-closed False: False
+CONTROL: plants ['Z1']; each planted check fails: True (results {'Z1': False, 'Z2': True, 'Z3': True, 'Z4': True, 'Z5': False})
+== --plant Z2 exit 1
+DECISIVE: Z1 lines of order 1 to 12: 266; of order 10: 36: True
+DECISIVE: Z2 |K| = 5, |K'| = 5, order 10; single T-orbits False, False: False
+DECISIVE: Z3 K unit-closed False; 3 K = K' True; closure size 10, = K u K' True: True
+DECISIVE: Z4 least_level 10; Pi = K True; Pi_inv = K u K' True: True
+DECISIVE: Z5 the least unit-closed set holding both carriers has 4 lines; K unit-closed False: False
+CONTROL: plants ['Z2']; each planted check fails: True (results {'Z1': True, 'Z2': False, 'Z3': True, 'Z4': True, 'Z5': False})
+== --plant Z3 exit 1
+DECISIVE: Z1 lines of order 1 to 12: 266; of order 10: 36: True
+DECISIVE: Z2 |K| = 5, |K'| = 5, order 10; single T-orbits True, True: True
+DECISIVE: Z3 K unit-closed False; 9 K = K' False; closure size 10, = K u K' True: False
+DECISIVE: Z4 least_level 10; Pi = K True; Pi_inv = K u K' True: True
+DECISIVE: Z5 the least unit-closed set holding both carriers has 4 lines; K unit-closed False: False
+CONTROL: plants ['Z3']; each planted check fails: True (results {'Z1': True, 'Z2': True, 'Z3': False, 'Z4': True, 'Z5': False})
+== --plant Z4 exit 1
+DECISIVE: Z1 lines of order 1 to 12: 266; of order 10: 36: True
+DECISIVE: Z2 |K| = 5, |K'| = 5, order 10; single T-orbits True, True: True
+DECISIVE: Z3 K unit-closed False; 3 K = K' True; closure size 10, = K u K' True: True
+DECISIVE: Z4 least_level 15; Pi = K False; Pi_inv = K u K' False: False
+DECISIVE: Z5 the least unit-closed set holding both carriers has 4 lines; K unit-closed False: False
+CONTROL: plants ['Z4']; each planted check fails: True (results {'Z1': True, 'Z2': True, 'Z3': True, 'Z4': False, 'Z5': False})
+== --plant Z5 exit 1
+DECISIVE: Z1 lines of order 1 to 12: 266; of order 10: 36: True
+DECISIVE: Z2 |K| = 5, |K'| = 5, order 10; single T-orbits True, True: True
+DECISIVE: Z3 K unit-closed False; 3 K = K' True; closure size 10, = K u K' True: True
+DECISIVE: Z4 least_level 10; Pi = K True; Pi_inv = K u K' True: True
+DECISIVE: Z5 the least unit-closed set holding both carriers has 4 lines; K unit-closed False: False
+CONTROL: plants ['Z5']; each planted check fails: True (results {'Z1': True, 'Z2': True, 'Z3': True, 'Z4': True, 'Z5': False})
