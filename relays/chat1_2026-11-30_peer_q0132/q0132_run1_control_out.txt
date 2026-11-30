@@ -1,0 +1,7 @@
+DECISIVE: G1 manifolds 286: 263 two-generator, 23 three-generator; m004 among them True: False
+  2T class-count distribution: [(0, 815), (2, 304), (4, 46), (6, 18), (8, 5), (10, 6), (12, 2), (14, 2), (16, 1)]; class counts integral for all three groups True
+DECISIVE: G2 onto 2T 384, with exactly 2 classes 0, onto 2O 362, onto 2I 609; m004 (4.0, 0.0, 0.0): False
+DECISIVE: G3 nonzero homomorphisms onto Z/3 = 3^d - 1 on all 1199 False (first failures ['m003', 'm004', 'm006']): False
+DECISIVE: G4 dim_F2 H_1 < 3 on all two-generator presentations False; agrees with SnapPy's H_1 True: False
+DECISIVE: G5 kernel 6 elements, orders [1, 2, 3, 3, 6, 6], cyclic True; commutant dimension 1, spanned by diag(2, 2, 2, -3, -3) True; Tr(T_3^2)/Tr(Q^2) = 3/8: True
+CONTROL: plants ['G1', 'G2', 'G3', 'G4', 'G5']; each planted check fails: False (results {'G1': False, 'G2': False, 'G3': False, 'G4': False, 'G5': True})

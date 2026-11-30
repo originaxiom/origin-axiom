@@ -45,6 +45,9 @@ Information lines, outside the verdict: the class-count distribution, the manifo
 
 PRIOR, by hand, before the run: G3 to G5 hold; G1 holds if SnapPy's census is main's; G2 unknown.
 
+RUNS. Run 1 (e75e9274b) printed G1 to G5 and the verdict; its G5 plant (Q = T_3 - Y) was inert, as T_3 - Y gives the
+same traces. Run 2 (this version) plants Y doubled instead; nothing else changed.
+
 NOT CHECKED HERE: the 400 B993 control manifolds' per-object match; main's frozen file and the card's projection of it
 (not opened); |Aut(G)| itself; the card's identification I-9 and its controls.
 """
@@ -338,7 +341,7 @@ def main():
                                                                    sp.Rational(-3, 2))) == sp.zeros(5)
     T3 = sp.diag(0, 0, 0, sp.Rational(1, 2), sp.Rational(-1, 2))
     Yh = sp.Rational(-1, 6) * sp.diag(2, 2, 2, -3, -3)
-    Q = T3 - Yh if "G5" in PLANT else T3 + Yh             # wrong on purpose (G5): Q = T_3 - Y
+    Q = T3 + 2 * Yh if "G5" in PLANT else T3 + Yh         # wrong on purpose (G5): Y doubled (run 2; run 1's T_3 - Y was inert)
     ratio = (T3 * T3).trace() / (Q * Q).trace()
     res["G5"] = cyc and sorted(orders) == [1, 2, 3, 3, 6, 6] and spanned and ratio == sp.Rational(3, 8)
     say("G5 kernel %d elements, orders %s, cyclic %s; commutant dimension %d, spanned by diag(2, 2, 2, -3, -3) %s; "

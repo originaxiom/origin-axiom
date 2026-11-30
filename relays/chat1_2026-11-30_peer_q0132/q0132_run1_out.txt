@@ -1,0 +1,7 @@
+DECISIVE: G1 manifolds 1199: 1041 two-generator, 158 three-generator; m004 among them True: True
+  2T class-count distribution: [(0, 815), (2, 304), (4, 46), (6, 18), (8, 5), (10, 6), (12, 2), (14, 2), (16, 1)]; class counts integral for all three groups True
+DECISIVE: G2 onto 2T 384, with exactly 2 classes 304, onto 2O 362, onto 2I 609; m004 (2.0, 0.0, 0.0): True
+DECISIVE: G3 nonzero homomorphisms onto Z/3 = 3^d - 1 on all 1199 True (first failures []): True
+DECISIVE: G4 dim_F2 H_1 < 3 on all two-generator presentations True; agrees with SnapPy's H_1 True: True
+DECISIVE: G5 kernel 6 elements, orders [1, 2, 3, 3, 6, 6], cyclic True; commutant dimension 1, spanned by diag(2, 2, 2, -3, -3) True; Tr(T_3^2)/Tr(Q^2) = 3/8: True
+DECISIVE: VERDICT: the card holds where this seat checks it (G1-G5): True; {'G1': True, 'G2': True, 'G3': True, 'G4': True, 'G5': True}
