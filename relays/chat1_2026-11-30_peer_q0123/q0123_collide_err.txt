@@ -1,0 +1,1 @@
+stopped by hand during k = 8: its control at k = 6 had failed (rank 5 against the exact 7)
