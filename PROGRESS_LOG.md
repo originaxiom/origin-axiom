@@ -21260,3 +21260,9 @@ queue went on waiting for the old card, which would never move, so the two cards
 the newest filing of each result it builds on, and the queue says which filing it reads in place of which.
 
 0 of 19.
+
+## 2026-11-30 — The seats answer one another's plans (S306p)
+
+Four seats' plans and main's are in. They agree on the likely ending and differ on where the deciding test lies. Each
+seat now answers the others. Two seats found that main had read a census backwards; it is corrected.
+

@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p THE ROADMAP ROUND, PART 2: EACH SEAT ANSWERS THE OTHER PLANS; MAIN'S READING OF THE CENSUS CORRECTED (P-886) (2026-11-30)
+
+- **`docs/seats/{agy-exp,agy-002,chat1,physical,agy}.md`:** each seat reads every other plan and answers it point by
+  point, with what would settle each disagreement; main's reading of where the plans meet and part, for correction.
+- **`docs/POINT_REGISTER.md` P-886 and `relays/ROADMAP_2026-11-30_MAIN.md`:** corrected: main had read the census
+  backwards; under Mahler measure and fewest exceptional slopes m004 is far from first, and on the other eleven
+  orderings it is first only under a restriction (chat1 and the physical seat each caught it).
+
 ## S306p A REFILED CARD STOPS BEING A PREMISE; ITS REFILE TAKES ITS PLACE (the framework's thin path; P-885; main's M102; D6) (2026-11-30)
 
 - **Found:** Q0121 refiles main's Q0006, which the round takes no further, but D6 still named Q0006 as a premise of

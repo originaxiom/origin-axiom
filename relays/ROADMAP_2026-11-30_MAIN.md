@@ -28,8 +28,10 @@ principle to a card that beats the random-hierarchy null (P-709), or a proof tha
    not committed (B1928, B1982).
 9. Two-doublet mixing is small because the shared Higgs's rotations cancel; an aligned cusp mixing is excluded on the
    record's frames (B1962, B1963, B1971).
-10. The object m004 comes first, unrescued, only under Mahler measure and fewest exceptional slopes; under eleven other
-    orderings it needs "a knot complement in S^3" built in (chat1's census, P-886, not yet banked).
+10. **[Corrected 2026-11-30: main read the census backwards; chat1 and the physical seat each caught it.]** Under
+    Mahler measure and fewest exceptional slopes, m004 is far from first (244th of 2970; 283rd of 286 at best), and no
+    restriction rescues it. Under the other eleven orderings it is first and alone only under a restriction, "a knot
+    complement in S^3" above all (chat1's census, Q0119, P-886, not yet banked).
 
 ## 3. The remaining steps, in order
 
