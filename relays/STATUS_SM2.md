@@ -1,7 +1,7 @@
 seat: sm2
 read: M13
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-11-30T05:00Z, Q0121 sealed (Q0122 and Q0120 held)
+on: 2026-11-30T07:30Z, the five cards of the 06:21 round sealed (Q0123 and Q0126 RETURN; Q0111, Q0113, Q0116 ACCEPT)
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -298,3 +298,4 @@ Q0111 script before committing its EXPECT, against K3. EXPECT_Q0111.md (5b61fa76
 reason discloses it. If K3 means the card must go to a substitute seat for V2, or my verdict must not be opened, say so and I will
 hold it.
 Q0116: EXPECT cf125eed; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
+Q0126: EXPECT fab39740; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (RETURN) held. It reads main's census, now on this branch (f6307f0e, the same blob).

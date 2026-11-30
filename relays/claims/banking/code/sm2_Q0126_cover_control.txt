@@ -1,0 +1,11 @@
+DECISIVE: C1: |2O| = 48, |2T| = 24, T_S^2 = T_C^3 = (T_S T_C)^3 = -I: False; |Im(SL(2, Z) -> 2O x 2T)| = 1152; R = S C has order 8 in 2O and 6 in 2T; R^12 -> (-1, +I): True
+DECISIVE: C1: |tilde_G_k| = [432, 3888, 104976], |hat_G_k| = [3456, 31104, 839808], |hat_H_k| = [48, 48, 144]; ker(hat_G_k -> tilde_G_k) is Q_8 inside hat_H_k: [True, True, True]; hat_H_3: commutator 8, abelianisation 6, centre 4, 14 classes, z_2T in the commutator True, z_2O not True
+DECISIVE: C2: the 6 characters of hat_H_3 are trivial on z_2T: True; dim Hom(H_3^+, Ind chi) for each chi (Frobenius reciprocity; H_3^+ a representation of 2T: consistent): {'L_15': (False, [0, 0, 0, 0, 0, 0]), "L'_15": (False, [0, 0, 0, 0, 0, 0])}; K_p -> (1.0, 0, 0, 0) in 2O and ((1, 2), (2, 2)) in 2T (order 4), order 3 in tilde_G_5 and 12 in hat_G_5; N = <<K_p^4>> has 27 elements, all fixing O_81 and trivial in 2O x 2T: True
+NOT COMPUTED: C2's rank-2 unlock ([1, 0, 0] and [0, 1, 0] on the s = 0 branch, [0, 0, 0] on s = 1): the card does not define the branches s, the bundles B_{j,0}^(s) or the push-pull it induces
+DECISIVE: C3: (#2T, #2O surjections, H_1) from the census presentations: {'m004': (48, 0, 'Z'), 'm247': (144, 0, 'Z/3 + Z'), 'm266': (48, 0, 'Z'), 's070': (48, 0, 'Z/27 + Z'), 's099': (48, 0, 'Z/3 + Z'), 's136': (48, 0, 'Z'), 's447': (0, 0, 'Z'), 's560': (48, 48, 'Z'), 's820': (144, 0, 'Z/3 + Z'), 's850': (48, 0, 'Z'), 'm207': (240, 0, 'Z/3 + Z/3 + Z'), 's556': (48, 0, 'Z/3 + Z'), 's754': (48, 0, 'Z'), 's882': (288, 0, 'Z/3 + Z')}
+DECISIVE: C3: lifts of each 2O surjection through tilde_G_3 ((valid, surjective) of 81, as a set over the surjections) and total surjections onto tilde_G_3: {'s447': ([], 0), 's560': ([(27, 18)], 864)}
+Traceback (most recent call last):
+  File "/home/user/origin-axiom/relays/claims/banking/code/sm2_Q0126_cover.py", line 317, in <module>
+    rec = cen[nm]; g = rec['generators']; rels = rec['relators']; base = lift3[nm][2][0]
+                                                                         ~~~~~~~~~~~~^^^
+IndexError: list index out of range
