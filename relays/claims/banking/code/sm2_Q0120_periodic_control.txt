@@ -1,0 +1,7 @@
+DECISIVE: periods searched (the card / p <= 6 with the 3000-point rule): {1: 6, 2: 6, 3: 6, 4: 5, 5: 4, 6: 4, 7: 3, 8: 3} / {1: 6, 2: 6, 3: 6, 4: 5, 5: 4, 6: 4, 7: 3, 8: 3}; points on the torus up to +-: {1: 32, 2: 306, 3: 1796, 4: 1754, 5: 862, 6: 1670, 7: 408, 8: 594}
+DECISIVE: S1 points not periodic in (x, y, z) within their period, to 1e-40: 0; cone points found per m: {1: 4, 2: 4, 3: 4, 4: 4, 5: 4, 6: 4, 7: 4, 8: 4}
+DECISIVE: spectra y (smooth points; cone points) per m: {1: ([0, 'non-integer'], [0, 'non-integer']), 2: ([0, 'non-integer'], [0, 'non-integer']), 3: ([0, 'non-integer'], [0, 'non-integer']), 4: ([0, 'non-integer'], [0, 'non-integer']), 5: ([0, 'non-integer'], [0, 'non-integer']), 6: ([0, 'non-integer'], [0, 'non-integer']), 7: ([0, 'non-integer'], [0, 'non-integer']), 8: ([0, 'non-integer'], [0, 'non-integer'])}
+DECISIVE: B1785 lines: 662 (the alpha,b string hashes 388810db7649c422); domain: 0 degenerate line-sectors on 0 lines, 0 excluded on 0, 1986 tropical; S3 tropical m2/m3 off the closed form: 0
+DECISIVE: lines whose positive exponents lie in u{1,2} (one direction) and in u{1,2} or u{1,2,3,6} (together): m2/m3 207, 358; with m1/m3 41, 96; read per slope with no domain: [207, 358, 41, 96]; lines with no positive exponent: 0
+DECISIVE: the 96 lines that lie in the spectrum together are every line of the slopes ['0', '1/4', '1/2'] ([41, 32, 23] lines each): True; one unit for all lines: False
+RESULT: periodic points fails, lines fails

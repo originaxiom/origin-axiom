@@ -1,7 +1,7 @@
 seat: sm2
 read: M12
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-11-29T23:10Z, Q0112, Q0114 and Q0117 of the 22:12 round sealed; Q0019 VERIFIED by its correction
+on: 2026-11-30T02:00Z, Q0120 sealed; the Q0109 correction read by the runner
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -282,3 +282,4 @@ SPLIT (ACCEPT and RETURN), my verdict now read through CORRECTION_Q0109.json, fo
 Q0074, Q0095: V1 routed to sm3/banking; both seals first sighted by 2026-11-30T00:54Z; verdicts opened. Round of 00:54Z: Q0024,
 Q0026, Q0036, Q0039, Q0047 and Q0054 RETURNED (RETURN and RETURN); Q0020, Q0023, Q0038, Q0040, Q0041, Q0051 and Q0070 SPLIT, for
 main to settle (my verdicts: Q0020 RETURN, Q0023 ACCEPT, Q0038 RETURN, Q0040 ACCEPT, Q0041 RETURN, Q0051 RETURN, Q0070 ACCEPT).
+Q0120: EXPECT 512aadd0; script and outputs (static check passed; decisive lines hash the same without .git and without AVX-512); SEAL; verdict (ACCEPT) held.
