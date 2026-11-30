@@ -1,0 +1,4 @@
+DECISIVE: lines of order <= 12: 266, of order 10: 36; |K| = 5, |K'| = 5; K one <T, -I>-cusp: True, K' one: True; K unit-closed: False; 3K = K': True; unit closure of K: 10 lines, = K u K': True; least_level 10; Pi = K: True; Pi_inv = K u K': True
+DECISIVE: the smallest unit-closed set of lines containing both carriers (2/5, 1/10) and (2/5, 1/2): 4 lines, [('1/5', '1/2'), ('1/5', '3/10'), ('2/5', '1/10'), ('2/5', '1/2')]
+NOT COMPUTED: the 14 rules U01..U14, which the card describes but does not list
+RESULT: lines holds, finding holds
