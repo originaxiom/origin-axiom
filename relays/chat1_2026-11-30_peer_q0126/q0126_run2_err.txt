@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-11-30_peer_q0126/q0126_check.py", line 943, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-11-30_peer_q0126/q0126_check.py", line 933, in main
+    res[w] = fns[w]()
+             ~~~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-11-30_peer_q0126/q0126_check.py", line 889, in w7
+    t = tau_fd(name)
+  File "/home/claude/origin-axiom/relays/chat1_2026-11-30_peer_q0126/q0126_check.py", line 809, in tau_fd
+    t = mp.mpc(mp.mpf(str(sh.real())), mp.mpf(str(sh.imag())))
+               ~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+    v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
+                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 86, in mpf_convert_arg
+    if isinstance(x, basestring): return from_str(x, prec, rounding)
+                                         ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/libmp/libmpf.py", line 1331, in from_str
+    man, exp = str_to_man_exp(x, base=10)
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/libmp/libmpf.py", line 1294, in str_to_man_exp
+    float(x)
+    ~~~~~^^^
+ValueError: could not convert string to float: '8.9635725322197026264234374729006294080074471148478872727952 e-65'
+exit 1

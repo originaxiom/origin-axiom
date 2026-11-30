@@ -1,0 +1,33 @@
+DECISIVE: W1 relations True; |2O| = 48, |2T| = 24; |Im(SL(2,Z) -> 2O x 2T)| = 1152; ord R = 8 (2O), 6 (2T); R^12 -> (-1, +I) True: True
+DECISIVE: W2 k = 3: |O| 72, |G| 216 (pairs 216), |tilde| 432, |hat| 3456, |hat_H| 48, kernel Q_8 True; k = 4: |O| 648, |G| 1944 (pairs 1944), |tilde| 3888, |hat| 31104, |hat_H| 48, kernel Q_8 True; k = 5: |O| 5832, |G| 52488 (pairs 52488), |tilde| 104976, |hat| 839808, |hat_H| 144, kernel Q_8 True: True
+  (information) [hat_H_3, hat_H_3] equals the kernel {(1, 1, t)}: True [11 s]
+DECISIVE: W3 |hat_G_3| = 3456, |hat_H_3| = 48, |[H, H]| = 8, |H^ab| = 6, |Z| = 4, classes 14; z_2T in [H, H] and z_2O not True; onto 2T with kernel {1, z_2O}, z_2O central True: True
+DECISIVE: W4 K_p -> +1 in 2O True; -> [[1, 1], [1, 2]] of order 4 in 2T True; order 3 in G_5 True; trivial mod 81 True; order 12 in hat_G_5; K_p^4 = K_p, -> (+1, +I) True; |N| = 27, trivial mod 81 True, in hat_G_5 True; |ker(hat_G_5 -> hat_G_4)| = 27: True
+  (information) m004: 2 generators, relator lengths [9], H_1 = Z, 2 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [11 s]
+  (information) m247: 2 generators, relator lengths [13], H_1 = Z/3 + Z, 5 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 144 [11 s]
+  (information) m266: 2 generators, relator lengths [19], H_1 = Z, 5 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [11 s]
+  (information) s070: 2 generators, relator lengths [31], H_1 = Z/27 + Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [11 s]
+  (information) s099: 2 generators, relator lengths [23], H_1 = Z/3 + Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [11 s]
+  (information) s136: 2 generators, relator lengths [17], H_1 = Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [11 s]
+  (information) s447: 2 generators, relator lengths [21], H_1 = Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 144 (6 classes), onto 2T 48 [11 s]
+  (information) s560: 2 generators, relator lengths [23], H_1 = Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 48 (2 classes), onto 2T 48 [11 s]
+  (information) s820: 2 generators, relator lengths [18], H_1 = Z/3 + Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 144 [11 s]
+  (information) s850: 2 generators, relator lengths [19], H_1 = Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [11 s]
+  (information) m207: 3 generators, relator lengths [7, 7], H_1 = Z/3 + Z/3 + Z, 4 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 240 [11 s]
+  (information) s556: 3 generators, relator lengths [9, 9], H_1 = Z/3 + Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [12 s]
+  (information) s754: 3 generators, relator lengths [11, 8], H_1 = Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 48 [12 s]
+  (information) s882: 3 generators, relator lengths [7, 8], H_1 = Z/3 + Z, 6 tetrahedra, 1 cusp(s), orientable True; onto 2O 0 (0 classes), onto 2T 288 [12 s]
+DECISIVE: W5 onto 2O: zero on the other twelve True; s447 144 in 6 classes; s560 48 in 2 classes: True
+  (information) level 3: surjections onto tilde_G_3: {'s447': 2592, 's560': 864}; classes {'s447': 12, 's560': 4} [13 s]
+  (information) level 4: 432 surjections onto tilde_G_4 lie over the level-3 class representatives [22 s]
+  (progress) level 5: 48 of 432 surjections onto tilde_G_4 done [363 s]
+  (progress) level 5: 96 of 432 surjections onto tilde_G_4 done [705 s]
+  (progress) level 5: 144 of 432 surjections onto tilde_G_4 done [924 s]
+  (progress) level 5: 192 of 432 surjections onto tilde_G_4 done [1108 s]
+  (progress) level 5: 240 of 432 surjections onto tilde_G_4 done [1287 s]
+  (progress) level 5: 288 of 432 surjections onto tilde_G_4 done [1473 s]
+  (progress) level 5: 336 of 432 surjections onto tilde_G_4 done [1667 s]
+  (progress) level 5: 384 of 432 surjections onto tilde_G_4 done [1870 s]
+  (progress) level 5: 432 of 432 surjections onto tilde_G_4 done [2073 s]
+  (information) level 5: K_5 abelian True, |K_5| = 27; valid lifts per level-4 surjection {243: 432}; valid 104976, surjective 104976, not surjective 0 [2073 s]
+DECISIVE: W6 tilde_G_3: 27 valid, 18 surjective of 81 per 2O surjection, totals {'s447': 2592, 's560': 864} True; tilde_G_4: 27 of 81 valid, all surjective True; tilde_G_5: 243 of 729 valid, all surjective True: True
