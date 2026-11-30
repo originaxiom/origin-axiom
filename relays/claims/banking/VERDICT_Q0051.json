@@ -1,0 +1,22 @@
+{
+ "card": "Q0051",
+ "card_commit": "f1e7f307c40c38ba430ee29ce1cccb2b73c8964e",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, reading the claim card alone as M71 allows. E1: O_{3^11} has about 3e9 points, too many for a permutation group, so this seat took the card's route in its own code. Group elements are maps on the two Hensel sheets, given as integral series in (t_1, t_2) mod 3^12 of degree <= 10, built from L_s, R_s and their inverses by Newton's method for a_3 = eps + 3 Phi_eps. L_s^-1 L_s = R_s^-1 R_s = id exactly, and the generators' coefficients have v_3(c_{r,s}) >= r + s - 1. From the 24 cosets of K = ker(G -> S_4) come 48 Schreier generators, all sheet-preserving. A polycyclic closure under cubes, conjugates and commutators sifts each element by its depth, a layer vector being the falling-factorial (Kempner) residue of g(t) - t. It gives d_3..d_11 = [2, 2, 3, 7, 7, 7, 12, 14, 14], so log_3 |K_11| = 68, |G_11| = 24 * 3^68 = 6675081346648644270174858629562264, and there are 2278 basis-pair commutators. The cubing ranks rk(L_j^3 in L_(j+1)), j = 3..10, are [2, 2, 3, 7, 7, 7, 12, 14]. Cross-checks: |G_2| = 24, and d_3..d_6 agree with |G_k| by Schreier-Sims on the orbits (in this seat's Q0030 verdict d_7, and in a separate run d_8 = 7, agree too). E2: conic_id holds in Z[x, y, z, kappa]. #X_kappa(F_p) by brute force equals p^2 + ((kappa - 2)/p)(3 + ((kappa + 2)/p)) p + 1 in all 499 sectors (17 odd primes 3..61), and #X_{-2}(F_3) = 1. E3: on O_63 (224 points) 8 of 74 charged modes pair, with roots those of (x^2 - 1)^2 (x^2 - 2x - 1)(x^2 + 2x - 1); on O_189 (2016) 663 of 671 pair. N_3 = (V_4 K_3) cap [G_3, G_3] has order 12, Q_6 has 6 points and |Fix C| = 3. unpaired_deg is 10 on Q_6 x O_5 and 8 on Q_6 x O_7, and O_189's unpaired roots equal Q_6 x O_7's. |O_15| = |O_5|, |O_45| = 8|O_5|, |O_63| = 8|O_7|, |O_189| = 72|O_7|, and |Gamma_p / Gamma_p'| = 2 for p = 5, 7. Fixed counts agree with Q_6's on all 204 elements of G_3 minus N_3 (the 48 fix-3 elements are the class of {C, C^-1}) and on all 1836 of G_4 minus pi^-1(N_3). E4: K_4 has order 81, is abelian and regular on each fibre of O_81 -> O_9, and S_4 has 19 orbits on Dual(K_4). p12_prod holds. The 3 inversion-closed order-9 size-6 orbits each have a 48-dim block on which exactly one Q_r (r = 4, 1, 2 in turn) has nullity 8 (4 roots x multiplicity 2); every other orbit has none. |S| = 3, |H_chi| = 4, and there are 2 double cosets. Scope: not checked here are the pure-translation 2-jet of L_4 on S_4 and the 96 forward and inverse Reidemeister-Schreier words (this seat used its 48 Schreier generators with their inverses). The control flips 3 + ((kappa + 2)/p) to 3 - ((kappa + 2)/p): 465 of 499 sectors fail, at every prime, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0051_own.py",
+  "sha256": "00ffca02a26cbac0",
+  "run_as": "python3 relays/claims/banking/q0051_own.py",
+  "control": "python3 relays/claims/banking/q0051_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "58d6dfdff4652920"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
