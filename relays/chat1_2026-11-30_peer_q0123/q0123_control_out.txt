@@ -1,0 +1,14 @@
+DECISIVE: P1 |O_k| for k = 2..8: [1, 1, 1, 1, 1, 1, 1]: False
+  k = 3: |O| = 72, sampled rank 2 after 19 samples (image orders seen [1, 2, 4, 8]), translations False, 0.0 s
+  k = 4: |O| = 648, sampled rank 0 after 12 samples (image orders seen [1, 2, 4]), translations False, 0.0 s
+  k = 5: |O| = 5832, sampled rank 0 after 12 samples (image orders seen [1, 3, 4, 6, 12]), translations False, 0.0 s
+  k = 6: |O| = 52488, sampled rank 0 after 12 samples (image orders seen [1, 4, 18, 36]), translations False, 0.1 s
+  k = 7: |O| = 472392, sampled rank 0 after 12 samples (image orders seen [1, 3, 4, 9, 54, 108]), translations False, 1.2 s
+  k = 8: |O| = 4251528, sampled rank 0 after 12 samples (image orders seen [1, 4, 9, 81, 162, 324]), translations False, 17.8 s
+DECISIVE: P2 kernel samples act as fibre translations False; sampled GF(3)-ranks for k = 3..8: [2, 0, 0, 0, 0, 0] (the card's [2, 2, 3, 7, 7, 7]): False
+DECISIVE: P3 |G_k| for k = 2..5: [3, 3, 3, 3] (24 * 3^[0, 2, 2, 2] from P2's ranks): False
+DECISIVE: P4 R = S C, L = S C^-1, C = (L^-1 R)^2, S = R C^-1 on O_3..O_8 False; L^12 in K_4 and L^4 R^4 in K_3 True: False
+DECISIVE: P5 the new-mode ceilings: mod 243 over mod 81 6.00000000000, mod 81 over mod 27 5.93938805658; frozen and below 6: False
+DECISIVE: P6 (arithmetic only) max/min of the printed g_{4,+} = 6.81626331548 against 6.81626354298: False
+  total 24.8 s
+CONTROL: plants ['P1', 'P2', 'P3', 'P4', 'P5', 'P6']; each planted check fails: True (results {'P1': False, 'P2': False, 'P3': False, 'P4': False, 'P5': False, 'P6': False})
