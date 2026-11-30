@@ -39,8 +39,12 @@ Information lines, outside the verdict: the Ad matrices, the 4 conjugators and t
 PRIOR, by hand, before the run: V1 holds; V2 to V4 unknown.
 
 RUNS. Run 1 (35725e334) printed V1 to V4 and the verdict; its V2 plant alone did not finish in 900 s. Run 2 (this
-version) takes kappa's derivatives without simplifying kappa first, and writes the SU(2) inverses as adjugates (det 1
-as written: cos^2 + sin^2); speed only, the condition unchanged.
+version 2e02da486) takes kappa's derivatives without simplifying kappa first, writes the SU(2) inverses as adjugates
+(det = cos^2 + sin^2 = 1, the same function) and passes kappa(0) through nsimplify (a no-op on the integer -2); speed
+only. Run 3 (this version), after the cold referee read: the u(1) line is computed through the same formulas (runs 1
+and 2 took the card's stated matrices); V3 also requires two lifts for each conjugator; V4's plant keeps the four
+conjugators and drops the I in d(bab)/db, so that V4's own tests are exercised (run 2's plant, phi(b) = b a, left no
+conjugator). The condition is unchanged throughout.
 
 NOT CHECKED HERE: the comparison with SM-R635 (not opened); the card's controls; anything of B1836 beyond the
 dimensions above.
@@ -107,8 +111,13 @@ def v1():
     colB = d0.columnspace()
     same_ker = len(kerR) == b1 and sp.Matrix.hstack(*kerR, *colB).rank() == b1
     h1par = h1z                                            # Ad_c = I, as the card notes
-    u1_rank = sp.Matrix([[0, 0]]).rank()
-    u1_h1 = 2 - 0
+    # the trivial u(1) line, through the same formulas with Ad = [1] (computed from run 3 on; runs 1 and 2 took the
+    # card's stated matrices)
+    one = sp.Matrix([[1]])
+    d0u = (one - one).col_join(one - one)
+    Ru = (one - one * one * one.inv()).row_join(one - one)
+    u1_rank = Ru.rank()
+    u1_h1 = 2 - d0u.rank()
     ok = (rc == -I2 and (h0, h1z, h1f, h1par) == (0, 0, 3, 0) and R.rank() == 3 and same_ker and own == R
           and u1_rank == 0 and u1_h1 == 2 and Ac == I3)
     say("V1 rho(c) = -I %s; (H^0, H^1(Z^2), H^1(F_2), H^1_par) = %s; R_bdry rank %d, kernel B^1 %s, = the cocycle "
@@ -177,9 +186,10 @@ def conjugators(phi_b):
 
 def v3():
     Ps = conjugators("bab")                                # wrong on purpose (V3) inside: the b equation dropped
-    pos = 0
+    pos, lifts_ok = 0, True
     for P in Ps:
         gs, n2o = su2_lift(P)
+        lifts_ok = lifts_ok and len(gs) == 2
         g = gs[0] if gs else None
         if g is None:
             continue
@@ -187,18 +197,18 @@ def v3():
         sb = (g * word("bab", QI, QJ) * g.inv()).applyfunc(sp.simplify) == QJ
         info("conjugator %s: lifts %d (of %d in 2O), positive signs %s" % (P.tolist(), len(gs), n2o, sa and sb))
         pos += int(sa and sb)
-    ok = len(Ps) == 4 and pos == 1
+    ok = len(Ps) == 4 and pos == 1 and lifts_ok
     say("V3 conjugators in SO(3): %d; lifting with positive signs: %d: %s" % (len(Ps), pos, ok))
     return ok
 
 
 def v4(R, Aa, Ab):
-    phi_b = "ba" if "V4" in PLANT else "bab"               # wrong on purpose (V4): phi(b) = b a
+    phi_b = "bab"
     A, B = QI, QJ
-    if phi_b == "bab":
-        F = sp.Matrix.vstack(I3.row_join(Aa), Ab.row_join(I3 + Ab * Aa))
+    if "V4" in PLANT:                                      # wrong on purpose (V4): d(bab)/db's I dropped (run 3)
+        F = sp.Matrix.vstack(I3.row_join(Aa), Ab.row_join(Ab * Aa))
     else:
-        F = sp.Matrix.vstack(I3.row_join(Aa), Ab.row_join(I3))   # Fox: d(ba)/da = b, d(ba)/db = 1
+        F = sp.Matrix.vstack(I3.row_join(Aa), Ab.row_join(I3 + Ab * Aa))
     Ps = [P for P in signed_perms() if P.det() == 1 and P * Ad(word("ab", A, B)) * P.T == Ad(A)
           and P * Ad(word(phi_b, A, B)) * P.T == Ad(B)]
     kerR = R.nullspace()
