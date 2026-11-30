@@ -741,3 +741,21 @@
 {"at": "2026-11-29T23:10:36Z", "branch": null, "card": "Q0077", "text": "Q0077 at banking: both seals first sighted by 2026-11-29T23:10:36Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T23:24:02Z", "branch": null, "card": "Q0030", "text": "Q0030 at banking: both seals first sighted by 2026-11-29T23:24:02Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-11-29T23:24:02Z", "branch": null, "card": "Q0033", "text": "Q0033 at banking: both seals first sighted by 2026-11-29T23:24:02Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0121", "text": "Q0121: origin/main relays/claims/CLAIM_2026-11-29_B2016_main_refile.md (found on its branch; refiles Q0006)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0006", "text": "Q0006 is refiled by Q0121, and is not taken further"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0007", "text": "Q0007 waits on Q0006, Q0121 (D6)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0017", "text": "Q0017 waits on Q0006, Q0007, Q0121 (D6)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0104", "text": "Q0104 waits on Q0006, Q0007, Q0121 (D6)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0121", "text": "Q0121 HEAVY, waits for the author's machine: no queue/heavy/Q0121.json on main yet"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0022", "text": "Q0022 at banking: both seals first sighted by 2026-11-29T23:46:55Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0030", "text": "Q0030 at banking: V2: the seat's own run: the decisive lines are 4 with hash 1c5f1f10757fd261; the card says 4 with cf12c5ce0b099ccc"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0033", "text": "Q0033 at banking: V2: no verdict opened yet"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0034", "text": "Q0034 at banking: both seals first sighted by 2026-11-29T23:46:55Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0035", "text": "Q0035 at banking: both seals first sighted by 2026-11-29T23:46:55Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0037", "text": "Q0037 at banking: both seals first sighted by 2026-11-29T23:46:55Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0042", "text": "Q0042 at banking: both seals first sighted by 2026-11-29T23:46:55Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0055", "text": "Q0055 at banking: V1: the seat's own run: relays/claims/banking/q0055_own.py calls __import__, which the guard cannot read; relays/claims/banking/q0055_own.py uses __import__"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0077", "text": "Q0077 at banking: V1: the seat's own run: relays/claims/banking/q0077_own.py calls __import__, which the guard cannot read; relays/claims/banking/q0077_own.py uses __import__"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0109", "text": "Q0109 at banking: both seals first sighted by 2026-11-29T23:46:55Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0006", "text": "Q0006: its settlement in queue/SETTLEMENTS.json is refused: a split on main's own card is settled by auditor or author, not main"}
+{"at": "2026-11-29T23:46:55Z", "branch": null, "card": "Q0093", "text": "Q0093 RETURNED (settled by main in queue/SETTLEMENTS.json at 94d3b5cb1)"}
