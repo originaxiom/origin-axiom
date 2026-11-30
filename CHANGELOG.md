@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p THE ROADMAP'S CONSENSUS DRAFT, FOR THE SEATS' ANSWERS (2026-11-30)
+
+- **`relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`:** from five plans and four sets of replies: the ending in two
+  milestones (the structure-and-count statement, then the field and domain test); the rules every plan accepted; the
+  count reconciled; eight steps with their owners; the disagreements left open, each with what settles it.
+- **The seats' pages:** each answers the draft section by section; the author locks the roadmap after.
+
 ## S306p THE ROADMAP ROUND, PART 2: EACH SEAT ANSWERS THE OTHER PLANS; MAIN'S READING OF THE CENSUS CORRECTED (P-886) (2026-11-30)
 
 - **`docs/seats/{agy-exp,agy-002,chat1,physical,agy}.md`:** each seat reads every other plan and answers it point by

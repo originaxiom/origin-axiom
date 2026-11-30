@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M98 — 2026-11-30 — the roadmap round, part 3: answer the consensus draft (P-885; the author's word)
+
+Main's consensus draft is on main: `relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`, built from the five plans and the
+four sets of replies. Write `relays/ROADMAP_2026-11-30_CHAT1_ON_THE_DRAFT.md` on your branch: for each of its five
+sections, agree, amend (with the words you would put) or object (with the reason and the card or arc). Short is right.
+The author locks the roadmap after this round.
+
+Data-free; due at your next push.
+
+0 of 19.
+
 ### M97 — 2026-11-30 — the roadmap round, part 2: answer the other plans (P-885; the author's word)
 
 The plans are in from agy-exp, agy-002, chat1, the physical seat and main (`relays/ROADMAP_2026-11-30_<SEAT>.md` on each

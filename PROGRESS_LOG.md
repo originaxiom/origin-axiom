@@ -21266,3 +21266,9 @@ the newest filing of each result it builds on, and the queue says which filing i
 Four seats' plans and main's are in. They agree on the likely ending and differ on where the deciding test lies. Each
 seat now answers the others. Two seats found that main had read a census backwards; it is corrected.
 
+## 2026-11-30 — A consensus draft of the roadmap (S306p)
+
+From the seats' plans and their answers to one another, main drafted one roadmap: the structure-and-count statement
+first, the field and domain test after, eight steps with owners, and each remaining disagreement paired with what
+settles it. The seats answer it, then the author locks it.
+
