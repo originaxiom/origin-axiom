@@ -1,0 +1,131 @@
+{
+ "snappy": "3.3.2",
+ "manifolds": {
+  "m004": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaabABBAb"
+   ],
+   "peripheral": [
+    [
+     "ab",
+     "aBAbABab"
+    ]
+   ],
+   "homology": "Z",
+   "symmetry_order": 8,
+   "amphicheiral": true
+  },
+  "m266": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaaaabbbaabbbaaaaab"
+   ],
+   "peripheral": [
+    [
+     "BAAAAABBB",
+     "aaaBB"
+    ]
+   ],
+   "homology": "Z",
+   "symmetry_order": 2,
+   "amphicheiral": false
+  },
+  "s136": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaabbbbbAbbAbbbbb"
+   ],
+   "peripheral": [
+    [
+     "AABBBBB",
+     "abbbaBBBBB"
+    ]
+   ],
+   "homology": "Z",
+   "symmetry_order": 2,
+   "amphicheiral": false
+  },
+  "s447": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aabbbbaabbbbABBBAbbbb"
+   ],
+   "peripheral": [
+    [
+     "Ba",
+     "bbbaaabbbb"
+    ]
+   ],
+   "homology": "Z",
+   "symmetry_order": 2,
+   "amphicheiral": false
+  },
+  "s560": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aaabbaaaabbaaaabbaaaBAB"
+   ],
+   "peripheral": [
+    [
+     "AAAB",
+     "AAAbabab"
+    ]
+   ],
+   "homology": "Z",
+   "symmetry_order": 2,
+   "amphicheiral": false
+  },
+  "s850": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "aBabbaabAbaabbaBabb"
+   ],
+   "peripheral": [
+    [
+     "bbaab",
+     "AbabAB"
+    ]
+   ],
+   "homology": "Z",
+   "symmetry_order": 2,
+   "amphicheiral": false
+  },
+  "m003": {
+   "generators": [
+    "a",
+    "b"
+   ],
+   "relators": [
+    "abAAbabbb"
+   ],
+   "peripheral": [
+    [
+     "ABABB",
+     "ABAbab"
+    ]
+   ],
+   "homology": "Z/5 + Z",
+   "symmetry_order": 8,
+   "amphicheiral": true
+  }
+ }
+}
