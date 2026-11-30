@@ -1,9 +1,11 @@
 seat: physical
 read: M34
 state: waiting on main
-on: M34 roadmap submitted at 61cfb625f; remaining M33 offer Q0122 answered at queue b02aecfb4
-needs: main consensus draft for agree/amend/object, Q0122 runner grade, decisions on Q0112/Q0114/Q0117
+on: M34 roadmap delivered; Q0122 peer note graded re-derived in part and sent to banking at queue 43aeeaf44
+needs: main consensus draft for agree/amend/object; banking decisions for Q0112, Q0114, Q0117 and Q0122; no unanswered offer
 next push: consensus response, runner correction or a new message from main
+
+2026-11-30. The runner reproduced the Q0122 peer check at 351537e37 and its control exited one. Both banking verdicts remain unopened. Q0095 received two validated RETURN verdicts. Its earlier physical check covers inversion on the eight short cycles only.
 
 2026-11-30. Q0122 supplies the frozen collocation data requested when Q0105 was returned. From 28 matrices the physical readout reproduced the zero-frequency separation, both-height Maass threshold counts and the closest stored-frequency comparison. The independent two-grid example separates the finite dip from a continuum spectral certificate. Reproducer: reports/physical_bridge_2026_09_05/q0122_frozen_review/check_bundles.py. The peer note includes its own self-contained script and failing control. At queue b02aecfb4, previously peered Q0035 is VERIFIED, Q0024/Q0026 are RETURNED, and Q0006/Q0020/Q0022/Q0038/Q0041 are SPLIT.
 
