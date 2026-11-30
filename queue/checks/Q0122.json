@@ -1,0 +1,143 @@
+{
+ "terms": {
+  "codes": [
+   "B797",
+   "B933",
+   "B940",
+   "P-289",
+   "P-330",
+   "P-540",
+   "P-631",
+   "P-646",
+   "P-649",
+   "P-705",
+   "S02",
+   "S03"
+  ],
+  "words": [
+   "certified",
+   "coincidences",
+   "collocation",
+   "control",
+   "dirac-laplace",
+   "eigenvalues"
+  ],
+  "words_left_out": [
+   "frozen",
+   "instrument",
+   "kernel",
+   "matrices",
+   "refutes",
+   "sister",
+   "spin-swap",
+   "spinor-hejhal",
+   "validates"
+  ]
+ },
+ "producer_sweep": "topic_sweep.py \"P-649|B797|B933|B940\" on origin/main: refiles Q0105 committing all 28 column-normalized collocation matrices V(lambda) and exact SL(2, Z[omega]) pullback witnesses as frozen data (m49_p649_frozen_m003.npz, m49_p649_frozen_m004_dirac.npz, m49_p649_frozen_m004_maass.npz) so both banking seats can recompute every singular value, multiplicity, two-height drift, and 140-pair gap directly via SVD without rebuilding word enumeration or pullback",
+ "topic": {
+  "regex": "B797|B933|B940|P\\-289|P\\-330|P\\-540|P\\-631|P\\-646|P\\-649|P\\-705|S02|S03|certified|coincidences|collocation|control|dirac\\-laplace|eigenvalues",
+  "verdict": "VERDICT topic-sweep /B797|B933|B940|P\\-289|P\\-330|P\\-540|P\\-631|P\\-646|P\\-649|P\\-705|S02|S03|certified|coincidences|collocation|control|dirac\\-laplace|eigenvalues/: 327 of 1762 arcs on main match (NEGATIVE 57, OPEN 18, PROVED 248, RETRACTED 4); 116 register rows match (DECLINED 2, DONE 50, QUEUED 64)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1881",
+   "B1897",
+   "B1946",
+   "B1951",
+   "B1959",
+   "B1960",
+   "B1962",
+   "B1982",
+   "B3",
+   "B500",
+   "B797",
+   "B869",
+   "B922",
+   "B933",
+   "B940",
+   "B943",
+   "B944",
+   "B946",
+   "B949",
+   "B951",
+   "B955",
+   "B962",
+   "B964",
+   "B965",
+   "B966",
+   "B968",
+   "B969",
+   "B975",
+   "B979",
+   "B983",
+   "B986",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B998",
+   "P-517",
+   "P-540",
+   "P-542",
+   "P-758",
+   "P-767",
+   "P-776",
+   "P-781",
+   "P-783",
+   "P-806",
+   "P-808",
+   "P-812",
+   "P-816",
+   "P-820",
+   "P-822",
+   "P-850",
+   "P-854",
+   "P-861",
+   "P-863",
+   "P-868",
+   "P-873",
+   "P-877",
+   "P-881",
+   "P-882",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "PHASE 2 ARC B + THE DISCRETE-SYMMETRY DICTIONARY (DESIGN sealed 03d98827 before any computation). ARC B, the census before any index: of the 87 covers of m004 to degree 10 (B1295's list, 0 mismatches)",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 4.8,
+  "output_sha256": "0633cc0365da9013",
+  "decisive": {
+   "lines": 3,
+   "sha256": "a8a403187441d6e4"
+  },
+  "control_exit": 1
+ }
+}
