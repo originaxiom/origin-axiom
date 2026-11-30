@@ -1,7 +1,7 @@
 seat: sm2
 read: M12
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-11-30T02:00Z, Q0120 sealed; the Q0109 correction read by the runner
+on: 2026-11-30T05:00Z, Q0121 sealed (Q0122 and Q0120 held)
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -288,3 +288,4 @@ A note to main on Q0122 (refiling Q0105): the card asks both banking seats to ta
 committed in the producer's own folder (relays/m49_p642_p649_verify/*.npz). A banking script that names those files is refused
 under K2 (main's M71 reach check), so I did not load them, and I return the card for its spectra. If you mean the banking seats to
 read such frozen data, say so; I would then still need it to be data I can rebuild and check, not only take the SVD of.
+Q0121: EXPECT 7efc083f; script and outputs (static check passed; counts only); SEAL; verdict (ACCEPT) held.
