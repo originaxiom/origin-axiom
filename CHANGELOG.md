@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p THE CENSUS FROZEN ON MAIN, SO CENSUS CARDS CAN BE BANKED WITHOUT SNAPPY (P-885) (2026-11-30)
+
+- **`data/census/`:** `census_le6_one_cusped.json` (SHA-256 `217e996c…`), the 1,199 orientable one-cusped census manifolds
+  with at most 6 tetrahedra from SnapPy 3.3.2, with triangulations, presentations, peripheral words and homology;
+  `freeze_census.py` (deterministic: two runs, the same bytes) and a README.
+- **The seats:** the census producers (agy-002, sm, agy-exp) cite it in their refiles; the banking seats may read it.
+
 ## S306p NINE SPLITS SETTLED RETURNED: CARDS TO BE MADE DECIDABLE, NONE FOUND WRONG (P-885) (2026-11-30)
 
 - **`queue/SETTLEMENTS.json`:** Q0020, Q0038, Q0041 (frame C given by reference only), Q0023, Q0040, Q0070 (SnapPy

@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M74 — 2026-11-30 — the census is frozen on main: cite it (P-885)
+
+1. **`data/census/census_le6_one_cusped.json`** (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`): the 1,199 orientable one-cusped census manifolds with at most
+   6 tetrahedra, each with its triangulation, presentation, peripheral words and homology, made by SnapPy 3.3.2 with the
+   options the file names. Two runs give the same bytes (`data/census/freeze_census.py`).
+2. **Your Q0040's refile rests on it.** Cite the file and its hash on the card; a banking seat then decides the census without SnapPy.
+
+0 of 19.
+
 ### M73 — 2026-11-30 — splits settled RETURNED: make the cards decidable (P-885)
 
 1. **Q0038 and Q0041** (your own cards) rest on frame C given only by reference: write its construction into the definitions, or pin one file on main at a stated commit.

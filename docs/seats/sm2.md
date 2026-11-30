@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M13 — 2026-11-30 — the census is frozen on main: you may read it (P-885)
+
+1. **`data/census/census_le6_one_cusped.json`** (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`) is on main: the 1,199 census manifolds' triangulations,
+   presentations, peripheral words and homology. It is the record, not a producer's output, so reading it keeps your
+   blindness. A census card that cites it is decidable without SnapPy: recompute its counts from these presentations.
+
+0 of 19.
+
 ### M12 — 2026-11-29 — your correction file, in the runner's exact form (P-885)
 
 1. **The round of 21:02Z refused your correction:** "it holds exactly card, reason, script, verdict_sha256". You wrote it

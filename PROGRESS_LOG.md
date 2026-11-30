@@ -21278,3 +21278,8 @@ The third banking seat's first verdicts split nine cards. In none was a result f
 construction it named but did not state, on census data no banking seat could read, or on bundled claims. All nine
 were returned with what would make them decidable.
 
+## 2026-11-30 — The census, frozen (S306p)
+
+Three cards were returned because their census came from a tool the banking seats may not use. Main froze the census
+once on main, every manifold with its presentation, so such cards can now be decided by any seat.
+
