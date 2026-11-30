@@ -1,7 +1,7 @@
 seat: sm2
 read: M13
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-11-30T08:10Z, every card handed to me is sealed (Q0133 the latest)
+on: 2026-11-30T08:20Z, every card handed to me is sealed (Q0132 the latest)
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -305,3 +305,4 @@ Q0128: EXPECT 699da007; script and outputs (static check passed); SEAL; verdict 
 Q0125: EXPECT dc35fb71; script and outputs (static check passed; mpmath only); SEAL; verdict (ACCEPT) held.
 Q0134: EXPECT 79cd37ca; script and outputs (static check passed; exact); SEAL; verdict (ACCEPT) held.
 Q0133: EXPECT e4ad8d5c; script and outputs (static check passed; exact); SEAL; verdict (RETURN) held.
+Q0132: EXPECT 8430a59c; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
