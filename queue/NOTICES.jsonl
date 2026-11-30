@@ -801,3 +801,27 @@
 {"at": "2026-11-30T00:24:40Z", "branch": null, "card": "Q0109", "text": "Q0109 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
 {"at": "2026-11-30T00:24:40Z", "branch": null, "card": "Q0109", "text": "Q0109 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-11-30T00:30:31Z", "branch": null, "card": "Q0041", "text": "Q0041 at banking: V1: no verdict opened yet"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0121", "text": "Q0121 REPRODUCED from the author's heavy rerun (deciding: True)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0121", "text": "Q0121 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0020", "text": "Q0020 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0023", "text": "Q0023 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0024", "text": "Q0024 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0026", "text": "Q0026 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0036", "text": "Q0036 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0038", "text": "Q0038 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0039", "text": "Q0039 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0040", "text": "Q0040 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0041", "text": "Q0041 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0047", "text": "Q0047 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0051", "text": "Q0051 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0054", "text": "Q0054 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0070", "text": "Q0070 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0074", "text": "Q0074 at banking: both seals first sighted by 2026-11-30T00:54:01Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0095", "text": "Q0095 at banking: both seals first sighted by 2026-11-30T00:54:01Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0020", "text": "Q0020 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0023", "text": "Q0023 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0038", "text": "Q0038 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0040", "text": "Q0040 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0041", "text": "Q0041 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0051", "text": "Q0051 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0070", "text": "Q0070 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}

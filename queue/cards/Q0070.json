@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-28_ul3_six_e8_census_survivors_fox_divisibility_f2_fiber_and_amphicheirality.md",
  "title": "Exact Fox-determinant 5-divisibility, punctured-torus F_2 fiber uniqueness, and finite-field PSL(2,F_p) amphicheirality classification across all six H_1 = Z, 2T = 2 E_8 survivors (0 of 19)",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-30T00:54:01Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "f1964a1594e9dfb29ebe22e28ba48510bb6d0af9e7f921f38451d7e70e558d48"

@@ -5,7 +5,7 @@
  "commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
  "card_path": "relays/claims/CLAIM_2026-11-27_order_30_whole_instrument_refiled.md",
  "title": "at order 30 the 240 pairs of points whose first coordinate has a 5-part are all aligned and hierarchical, converged, in exactly the act's line's 12 classes at 5 times its sizes",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-30T00:54:01Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "da9781dbe9e4805821a7e05914c34634a8b3d3c6ad84f551c77fded02ad94751"

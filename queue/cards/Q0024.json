@@ -5,7 +5,7 @@
  "commit": "080441e86287d7edf5b961d73f9a6ce656380b3a",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_peer_sm_r612_count_the_image_verification.md",
  "title": "Blind cross-family negative verification of SM-R612b (frame A's map to the six descends through none of its five named choices; joint continuous image dimension 5; D = c^2 exact base-line algebraic identity) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-30T00:54:01Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "6d1400c8bf84ec641cedbda0e4319c02d0e65e861f19974aa10cc04ad8c756dd"
