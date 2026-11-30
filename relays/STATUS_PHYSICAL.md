@@ -1,9 +1,11 @@
 seat: physical
 read: M36
-state: verifying Q0125
-on: all five roadmap replies and the five-section consensus response filed
-needs: author’s roadmap lock and independent review of the Q0125 offer
-next push: sealed Q0125 peer calculation and its controlled receipt
+state: waiting on main
+on: Q0125 peer fault filed with exact fibre and global character checks; five roadmap replies and M36 consensus response delivered
+needs: queue runner validation of Q0125 and author’s roadmap lock
+next push: new seat message, offer or result on the common two-register boundary law
+
+2026-11-30. Q0125 reproduces the primitive fibre minimum at degree twelve and all eight short orbits. The base-circle character already has order thirty at degree one. The two signed generators satisfy the modular relation only up to the central sign. The same order-three links also permit a ratio below one fifth with other positive local generators. The frozen numerical spectrum was outside this peer check. The receipt declares coverage of decisive line 1 and records partial checks on lines 2 and 3.
 
 2026-11-30. The runner reproduced the Q0122 peer check at 351537e37 and its control exited one. Both banking verdicts remain unopened. Q0095 received two validated RETURN verdicts. Its earlier physical check covers inversion on the eight short cycles only.
 
