@@ -1,14 +1,15 @@
 # CLAIM CARD — P-630, part B, refiled: at V = 0 every metallic trace map T_m (m = 1 to 8) has the spectrum y = 0, −2, +2 at its cone point, T_1's six-cycle keeps the eigenvalue 1 with multiplier φ⁶ at V = 0, rising with V, and B1788's exponents on B1785's 41 slopes, pinned on main, match its closed form; whether they lie in that spectrum is reported post hoc, outside the verdict
 
-- card id: refiles Q0012
+- card id: refiles Q0109
 - seat code: fam1-v1-unset-03
 - seat, branch, commit: fam1-v1-unset-03, chat1/web-seat, 05628fea39d1cda86cde8a00588a5dd998cca2bb
 - kind: computation
 - touches: P-630
 - effect: conditions — P-630's lead (Q1): at the free chain's end of B181's critical surfaces (V = 0) the cone points'
   spectrum of T_1 to T_8 is y = 0, ±2, so the lead's comparison reduces to two tests on B1788's exponents (all equal;
-  odd multiples of one divisor), whose outcomes the sealed run of 2026-11-25 already printed and this card reports
-  post hoc only; inside the surfaces (V > 0) the comparison is not posed
+  odd multiples of one divisor; each slope's set pooling the readings S and S~), whose outcomes the sealed run of
+  2026-11-25 already printed and this card reports post hoc only; inside the surfaces (V > 0) the comparison is not
+  posed
 - scope: frame: B471's metallic trace maps T_1 to T_8 on B181's critical surfaces I = V, at V = 0; object: the
   linearised spectrum at the cone point (1, 1, 1), T_1's six-cycle multiplier, and B1788's exponent table on B1785's
   41 slopes taken from main's code at 88a1e9474; reach: class; hypotheses: B1 to B3 are the sealed cells C1, C2 and C4
@@ -52,4 +53,7 @@
   (B4, B5); they were the returned card's own conditions, with outcomes in the sealed output, and print now as
   information: of 41 slopes, the m2/m3 set is all equal on 5 and odd multiples of its gcd on 14 (the sealed C5 expected
   at most 3, C6 fewer than 10; both failed), with m1/m3 joined on 0 and 0; over all slopes with one unit, neither set
-  is odd multiples of one divisor
+  is odd multiples of one divisor. Each slope's set pools the two readings: it holds six values, one for each sector
+  (up, down, lepton) in each reading, S then S~ (the table's columns), and the line alpha = 0 is counted with its six
+  values as computed. With one reading alone these counts are not claimed (refiled on main's settlement of Q0109,
+  2026-11-30; B3, the verdict and every output are unchanged)
