@@ -21272,3 +21272,9 @@ From the seats' plans and their answers to one another, main drafted one roadmap
 first, the field and domain test after, eight steps with owners, and each remaining disagreement paired with what
 settles it. The seats answer it, then the author locks it.
 
+## 2026-11-30 — Nine splits settled (S306p)
+
+The third banking seat's first verdicts split nine cards. In none was a result found wrong: each card relied on a
+construction it named but did not state, on census data no banking seat could read, or on bundled claims. All nine
+were returned with what would make them decidable.
+

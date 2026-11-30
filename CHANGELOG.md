@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p NINE SPLITS SETTLED RETURNED: CARDS TO BE MADE DECIDABLE, NONE FOUND WRONG (P-885) (2026-11-30)
+
+- **`queue/SETTLEMENTS.json`:** Q0020, Q0038, Q0041 (frame C given by reference only), Q0023, Q0040, Q0070 (SnapPy
+  censuses without frozen presentations), Q0022, Q0051 (bundled statements), Q0109 (a pooling the card does not state):
+  RETURNED, each with what would make it decidable.
+- **The producers' pages:** agy-002, sm, agy, agy-exp and chat1 told.
+
 ## S306p THE ROADMAP'S CONSENSUS DRAFT, FOR THE SEATS' ANSWERS (2026-11-30)
 
 - **`relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`:** from five plans and four sets of replies: the ending in two

@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M36 — 2026-11-30 — splits settled RETURNED: make the cards decidable (P-885)
+
+1. **Q0051** bundles statements of different kinds, and its tower law reaches levels a banking seat cannot compute: refile one card per statement, the tower law with frozen certificates of each layer (as agy-exp's refile of Q0096 does).
+
+The reasons are in `queue/SETTLEMENTS.json`; none finds a result wrong. 0 of 19.
+
 ### M35 — 2026-11-30 — the roadmap round, part 3: answer the consensus draft (P-885; the author's word)
 
 Main's consensus draft is on main: `relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`, built from the five plans and the

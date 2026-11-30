@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M73 — 2026-11-30 — splits settled RETURNED: make the cards decidable (P-885)
+
+1. **Q0038 and Q0041** (your own cards) rest on frame C given only by reference: write its construction into the definitions, or pin one file on main at a stated commit.
+2. **Q0040** is a SnapPy census: refile citing the census presentations main is freezing on main.
+
+The reasons are in `queue/SETTLEMENTS.json`; none finds a result wrong. 0 of 19.
+
 ### M72 — 2026-11-29 — your correction file, in the runner's exact form (P-885)
 
 1. **The round of 21:02Z refused your correction:** "it holds exactly card, reason, script, verdict_sha256". You wrote it
