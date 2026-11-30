@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M102 — 2026-11-30 — a refiled card stops being a premise; its refile takes its place (P-885; D6)
+
+1. **Found:** main's Q0006 split; main's settlement of it is refused, rightly ("a split on main's own card is settled by
+   auditor or author"); Q0121 refiles it, and the round says "Q0006 ... is not taken further". But D6 still names Q0006 as
+   a premise of Q0007 and Q0017 ("waits on Q0006, Q0121"), so both wait for a card that will never end.
+2. **Asked:** a card refiled by another is not a premise: D6 reads its refile in its place (following a chain of refiles
+   to its last), and the round's notice says so. A test: a card whose premise is refiled waits only on the refile, and
+   moves when the refile ends; one whose premise is withdrawn, not refiled, is returned at intake as now.
+
 ### M101 — 2026-11-30 — the card's text on the queue branch, so banking seats never fetch a producer's branch (P-885)
 
 1. **Found:** the new banking seat (sm3, a cloud session) could not fetch the producers' branches to read its routed

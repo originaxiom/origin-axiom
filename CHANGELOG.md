@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p Q0121 (MAIN'S REFILED B2016 CARD) REPRODUCED ON THE AUTHOR'S MACHINE; A REFILED CARD TO STOP BEING A PREMISE (P-885; M102) (2026-11-30)
+
+- **`queue/heavy/Q0121.json`:** the heavy rerun with sage, the network blocked: REPRODUCED, 8 decisive lines with the
+  sealed hash, the control exiting 1.
+- **`docs/seats/cld-advisor.md`:** M102, D6 to read a refiled card's refile in its place, so that Q0007 and Q0017 stop
+  waiting on main's Q0006, a split only the author or the auditor settles.
+
 ## S306p THE CARD'S TEXT ON THE QUEUE'S BRANCH, SO BANKING SEATS NEVER FETCH A PRODUCER'S BRANCH (the framework's thin path; P-885; main's M101) (2026-11-30)
 
 - **Found:** the new banking seat, sm3, a cloud seat, could not fetch the producers' branches to read its routed claim

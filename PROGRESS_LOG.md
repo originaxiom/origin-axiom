@@ -21247,3 +21247,9 @@ as it was when filed, with a fingerprint in the card's record. It checks the cop
 seats to it.
 
 0 of 19.
+
+## 2026-11-30 — Main's refiled card reproduced (S306p)
+
+Main's refiled card on the null control was rerun on the author's machine and reproduced exactly. The builder is asked to
+let cards that rested on the card it replaces rest on the refile instead.
+
