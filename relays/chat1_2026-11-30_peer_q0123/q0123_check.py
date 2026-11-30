@@ -87,7 +87,8 @@ def S_(x, y, z, M):
 
 def L_(x, y, z, M):
     if "P4" in PLANT:
-        return x, z, (x * z + y) % M                      # wrong on purpose (P4): L's sign
+        return z, y, (y * z - x) % M                      # wrong on purpose (P4): L read as R (run 1's plant, L's sign,
+        #                                                   left the orbit and raised a traceback)
     return x, z, (x * z - y) % M
 
 

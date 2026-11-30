@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "relays/chat1_2026-11-30_peer_q0123/q0123_check.py", line 369, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "relays/chat1_2026-11-30_peer_q0123/q0123_check.py", line 328, in main
+    l, r = lv.perm(L_), lv.perm(R_)
+           ~~~~~~~^^^^
+  File "relays/chat1_2026-11-30_peer_q0123/q0123_check.py", line 141, in perm
+    return self.index(a, b, c)
+           ~~~~~~~~~~^^^^^^^^^
+  File "relays/chat1_2026-11-30_peer_q0123/q0123_check.py", line 136, in index
+    assert np.all(i < self.n) and np.all(self.codes[np.minimum(i, self.n - 1)] == c), "left the orbit"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: left the orbit

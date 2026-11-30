@@ -1,0 +1,1 @@
+  k = 6: 300 Schreier elements applied directly on O_6: all trivial mod 243 True, all fibre translations True, the shortcut's vector agrees on 300 of 300, GF(3)-rank of the direct vectors 7; 6.2 s

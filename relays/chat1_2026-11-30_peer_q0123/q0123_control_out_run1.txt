@@ -1,0 +1,9 @@
+DECISIVE: P1 |O_k| for k = 2..8: [1, 1, 1, 1, 1, 1, 1]: False
+  k = 3: |O| = 72, sampled rank 2 after 19 samples (image orders seen [1, 2, 4, 8]), translations False, 0.0 s
+  k = 4: |O| = 648, sampled rank 0 after 12 samples (image orders seen [1, 2, 4]), translations False, 0.0 s
+  k = 5: |O| = 5832, sampled rank 0 after 12 samples (image orders seen [1, 3, 4, 6, 12]), translations False, 0.0 s
+  k = 6: |O| = 52488, sampled rank 0 after 12 samples (image orders seen [1, 4, 18, 36]), translations False, 0.1 s
+  k = 7: |O| = 472392, sampled rank 0 after 12 samples (image orders seen [1, 3, 4, 9, 54, 108]), translations False, 1.1 s
+  k = 8: |O| = 4251528, sampled rank 0 after 12 samples (image orders seen [1, 4, 9, 81, 162, 324]), translations False, 18.0 s
+DECISIVE: P2 kernel samples act as fibre translations False; sampled GF(3)-ranks for k = 3..8: [2, 0, 0, 0, 0, 0] (the card's [2, 2, 3, 7, 7, 7]): False
+DECISIVE: P3 |G_k| for k = 2..5: [3, 3, 3, 3] (24 * 3^[0, 2, 2, 2] from P2's ranks): False
