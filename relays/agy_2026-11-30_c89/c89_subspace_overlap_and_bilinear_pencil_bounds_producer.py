@@ -630,15 +630,12 @@ def run_e2_bilinear_pencil_bounds():
     KL = sp.Matrix([[0, 1], [0, sp.I], [1, 0]])
     KR = sp.Matrix([[-1, 0], [-sp.I, 0], [0, 1]])
     KL_bar = sp.Matrix([[1, 0], [-sp.I, 0], [0, -1]])
-    KR_bar = sp.Matrix([[-1, 0], [-sp.I, 0], [0, -1]])
-    # Note: for A_hbar_gen, check exact 3x2 embedding matrices KL_bar, KR_bar:
-    # A(h_0, M) = (1/sqrt(2)) KL * M^T * KR^T and A(hbar_0, M) = (1/sqrt(2)) KL_bar * M^T * KR_bar_alt^T:
-    KR_bar_alt = sp.Matrix([[-1, 0], [sp.I, 0], [0, -1]])
+    KR_bar_alt = sp.Matrix([[0, -1], [0, sp.I], [-1, 0]])
     gram_norms_ok = (
         KL.conjugate().T * KL == sp.diag(1, 2)
         and KR.conjugate().T * KR == sp.diag(2, 1)
         and KL_bar.conjugate().T * KL_bar == sp.diag(2, 1)
-        and KR_bar_alt.conjugate().T * KR_bar_alt == sp.diag(2, 1)
+        and KR_bar_alt.conjugate().T * KR_bar_alt == sp.diag(1, 2)
     )
     rank1_outer_ok = (
         gram_norms_ok
