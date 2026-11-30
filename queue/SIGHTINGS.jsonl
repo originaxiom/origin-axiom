@@ -998,3 +998,5 @@
 {"at": "2026-11-30T06:21:31Z", "blob": "64b221bea70618edb88be4e8e8b92220e953777a", "branch": "chat1/web-seat", "commit": "b56eebd3dd84d6d9bebe04e1b0006450ce5dee23", "path": "relays/claims/peer/PEER_Q0123.json", "what": "peer"}
 {"at": "2026-11-30T06:21:31Z", "blob": "89638187571b25b3bfde16655d50e0ba7a5d353e", "branch": "chat1/web-seat", "commit": "b56eebd3dd84d6d9bebe04e1b0006450ce5dee23", "path": "relays/claims/peer/PEER_Q0126.json", "what": "peer"}
 {"at": "2026-11-30T06:21:31Z", "blob": "bbe73568231d4422e3d72474dfadcf4b20fcd060", "branch": "chat1/web-seat", "commit": "b56eebd3dd84d6d9bebe04e1b0006450ce5dee23", "path": "relays/chat1_2026-11-30_peer_q0126/q0126_check.py", "what": "script"}
+{"at": "2026-11-30T06:38:30Z", "blob": "a9dfc00763643337e3af49a98c59d44be50fa4d5", "branch": "chat1/web-seat", "commit": "b3ba258d415e98cd11ed47035673d18d6468c370", "path": "relays/claims/peer/PEER_Q0129.json", "what": "peer"}
+{"at": "2026-11-30T06:38:30Z", "blob": "52d993e7a7ba32d2b2af639b8b4eae093f408057", "branch": "chat1/web-seat", "commit": "b3ba258d415e98cd11ed47035673d18d6468c370", "path": "relays/chat1_2026-11-30_peer_q0129/q0129_check.py", "what": "script"}

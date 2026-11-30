@@ -5,7 +5,7 @@
  "commit": "7096e99c95e6e579bb76fb2febab4aa021e8d213",
  "card_path": "relays/claims/CLAIM_2026-11-28_ul3_six_e8_census_survivors_fox_divisibility_f2_fiber_and_amphicheirality.md",
  "title": "Exact Fox-determinant 5-divisibility, degree-2 monic Alexander uniqueness, and finite-field PSL(2,F_p) amphicheirality classification across the six explicit H_1 = Z, 2T = 2 presentations m004, m266, s136, s447, s560, s850 (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-11-30T06:38:30Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at b3ba258d4: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-11-30T06:38:30Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "273e1c23d86d25869cd4b318b287b8dd18f28139cbb2eca9ff5d695a84449505"

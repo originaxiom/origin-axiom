@@ -928,3 +928,7 @@
 {"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0123", "text": "Q0123 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0126", "text": "Q0126 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-11-30T06:21:31Z", "branch": null, "card": "Q0126", "text": "Q0126 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-11-30T06:38:30Z", "branch": null, "card": "Q0129", "text": "Q0129 PEERED (extended, re-derived in part)"}
+{"at": "2026-11-30T06:38:30Z", "branch": null, "card": "Q0129", "text": "Q0129 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0129.md on the queue's branch"}
+{"at": "2026-11-30T06:38:30Z", "branch": null, "card": "Q0129", "text": "Q0129 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T06:38:30Z", "branch": null, "card": "Q0129", "text": "Q0129 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
