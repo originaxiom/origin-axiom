@@ -776,3 +776,12 @@
 {"at": "2026-11-30T00:06:57Z", "branch": null, "card": "Q0037", "text": "Q0037 at banking: V1: no verdict opened yet"}
 {"at": "2026-11-30T00:06:57Z", "branch": null, "card": "Q0042", "text": "Q0042 at banking: V1: no verdict opened yet"}
 {"at": "2026-11-30T00:06:57Z", "branch": null, "card": "Q0109", "repeat": true, "text": "Q0109 at banking: V1: no verdict opened yet; V2: the seat's own run exited 1: a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, not by the exit (queue/README.md)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0022", "text": "Q0022 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0034", "text": "Q0034 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0035", "text": "Q0035 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0037", "text": "Q0037 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0041", "text": "Q0041 at banking: both seals first sighted by 2026-11-30T00:14:18Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0042", "text": "Q0042 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0043", "text": "Q0043 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0109", "repeat": true, "text": "Q0109 at banking: V2: the seat's own run exited 1: a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, not by the exit (queue/README.md)"}
+{"at": "2026-11-30T00:14:18Z", "branch": null, "card": "Q0022", "text": "Q0022 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}

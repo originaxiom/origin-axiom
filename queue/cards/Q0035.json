@@ -5,7 +5,7 @@
  "commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
  "card_path": "relays/claims/CLAIM_2026-11-27_c11_two_doublets_refiled.md",
  "title": "the two-doublet dictionary fixes neither C11's K nor B1674's k_u + k_d; I-31 stays priced, per frame",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-11-30T00:14:18Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ]
 }
