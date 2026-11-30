@@ -1,0 +1,6 @@
+DECISIVE: the card's presentations against main's census (relator, meridian, longitude equal; homology): {'m004': (True, True, True, 'Z'), 'm266': (True, True, True, 'Z'), 's136': (True, True, True, 'Z'), 's447': (True, True, True, 'Z'), 's560': (True, True, True, 'Z'), 's850': (True, True, True, 'Z'), 'm003': (True, True, True, 'Z/5 + Z')}
+DECISIVE: surjections onto 2T = SL(2, F_3), divided by 24: {'m004': 2.0, 'm266': 2.0, 's136': 2.0, 's447': 2.0, 's560': 2.0, 's850': 2.0, 'm003': 2.0}; m003 torsion and count: [5, 2.0]
+DECISIVE: Alexander polynomials: degrees [2, 138, 29, 42, 118, 60], monic False, palindromic False, |Delta(-1)| [5, 19, 5, 3, 15, 5] (all divisible by 5: False); degree 2: ['m004']; sharing t^2 - 3t + 1: ['m004']
+DECISIVE: PSL(2, F_p) test, smallest p in (5, 7, 11, 13, 17) with no slope k: [None, 17, 17, 17, 7, 11] (gcd, w(mer), w(lon) per manifold: [(1, 1, 0), (1, -83, -3), (1, -29, 22), (1, 7, 41), (5, -25, 35), (1, 33, 1)]); amphicheiral survivors: ['m004']
+DECISIVE: m004: the branch x1 = -1, x2 = 1 - x3, x3^2 - x3 + 1 = 0 satisfies the lex Groebner basis: True; mer = a b = [[1, 1], [0, 1]]; lon reduces to [[-1, 2 - 4*x3], [0, -1]], eps = -1, tau_cusp^2 = -12
+RESULT: census holds, 2T holds, Alexander fails, chirality fails, m004 cusp holds

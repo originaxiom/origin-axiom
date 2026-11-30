@@ -299,3 +299,4 @@ reason discloses it. If K3 means the card must go to a substitute seat for V2, o
 hold it.
 Q0116: EXPECT cf125eed; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (ACCEPT) held.
 Q0126: EXPECT fab39740; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (RETURN) held. It reads main's census, now on this branch (f6307f0e, the same blob).
+Q0129: EXPECT 43983116; script and outputs (static check passed; pure Python); SEAL; verdict (ACCEPT) held.
