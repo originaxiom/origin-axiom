@@ -1,0 +1,24 @@
+{
+  "card": "AGY-C86",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "exact_minpoly_degrees_even_q012": [
+    30,
+    30,
+    30
+  ],
+  "exact_minpoly_degrees_odd_q012": [
+    19,
+    20,
+    21
+  ],
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_ambient360_parity_traces": true,
+    "RPF_3_exact_integer_minpoly_sig_counts": true,
+    "RPF_4_weyl24_and_explicit_wedge16": true,
+    "RPF_5_cayley_and_reflection_scrambling": true
+  },
+  "total_scrambling_triples_verified": 36
+}
