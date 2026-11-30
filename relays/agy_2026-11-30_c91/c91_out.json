@@ -1,0 +1,224 @@
+{
+  "all_controls_passed": true,
+  "card": "AGY-C91",
+  "e1_sublattice_and_cusp_laws": {
+    "hecke_vs_direct_poisson_verified_ok": true,
+    "laurent_ys_over_zeta2s_table": {
+      "p2": {
+        "s2": {
+          "cusp_line_inf_ratio": "1",
+          "horizontal_line_ratio": "-7/8",
+          "sum_over_all_lines_ratio": "-3/4"
+        },
+        "s3": {
+          "cusp_line_inf_ratio": "1",
+          "horizontal_line_ratio": "-31/32",
+          "sum_over_all_lines_ratio": "-15/16"
+        }
+      },
+      "p3": {
+        "s2": {
+          "cusp_line_inf_ratio": "2",
+          "horizontal_line_ratio": "-26/27",
+          "sum_over_all_lines_ratio": "-8/9"
+        },
+        "s3": {
+          "cusp_line_inf_ratio": "2",
+          "horizontal_line_ratio": "-242/243",
+          "sum_over_all_lines_ratio": "-80/81"
+        }
+      },
+      "p5": {
+        "s2": {
+          "cusp_line_inf_ratio": "4",
+          "horizontal_line_ratio": "-124/125",
+          "sum_over_all_lines_ratio": "-24/25"
+        },
+        "s3": {
+          "cusp_line_inf_ratio": "4",
+          "horizontal_line_ratio": "-3124/3125",
+          "sum_over_all_lines_ratio": "-624/625"
+        }
+      }
+    },
+    "p5_LR_systole_orbits_and_fixed": {
+      "fixed_lines": [
+        "2"
+      ],
+      "orbit_sizes": [
+        1,
+        5
+      ]
+    },
+    "p5_L_shear_orbits_and_fixed": {
+      "fixed_lines": [
+        "inf"
+      ],
+      "orbit_sizes": [
+        1,
+        5
+      ]
+    },
+    "symbolic_laurent_sum_identity_ok": true
+  },
+  "e2_dyadic_31_over_32_vs_two_term": {
+    "non_constant_across_F_proved_ok": true,
+    "normalized_residual_1e9_brackets": {
+      "tau_2i": [
+        -94268357,
+        -94268356
+      ],
+      "tau_3i": [
+        -7650345,
+        -7650344
+      ],
+      "tau_cusp_2isqrt3": [
+        -3437497,
+        -3437496
+      ],
+      "tau_i": [
+        4182692867,
+        4182692868
+      ],
+      "tau_quarter_plus_3halves_i": [
+        -1255263740,
+        -1255263739
+      ],
+      "tau_third_plus_2i": [
+        -90882201,
+        -90882200
+      ]
+    },
+    "symbolic_31_over_32_and_1024_ok": true,
+    "symbolic_s3_eta_ratio": "-31/32",
+    "symbolic_s3_half_period_scaled": "-31/1024"
+  },
+  "e3_unbiased_critical_census": {
+    "all_tau_i_strict_saddles_ok": true,
+    "all_tau_rho_isotropic_minima_ok": true,
+    "interior_grid_points": 36,
+    "interior_off_elliptic_stationary_points_found": 0,
+    "potential_table": {
+      "V2_s2": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          851307735,
+          851307736
+        ],
+        "val_at_rho_1e9": [
+          0,
+          1
+        ]
+      },
+      "V2_s3": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          1557961417,
+          1557961418
+        ],
+        "val_at_rho_1e9": [
+          0,
+          1
+        ]
+      },
+      "V3_s2": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          4955147376,
+          4955147377
+        ],
+        "val_at_rho_1e9": [
+          2202287722,
+          2202287723
+        ]
+      },
+      "V3_s3": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          6894073921,
+          6894073922
+        ],
+        "val_at_rho_1e9": [
+          2356023759,
+          2356023760
+        ]
+      },
+      "V5_s2": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          27024025851,
+          27024025852
+        ],
+        "val_at_rho_1e9": [
+          17686737838,
+          17686737839
+        ]
+      },
+      "V5_s3": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          30010732780,
+          30010732781
+        ],
+        "val_at_rho_1e9": [
+          14986911688,
+          14986911689
+        ]
+      },
+      "Z1_s2": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          3013406019,
+          3013406020
+        ],
+        "val_at_rho_1e9": [
+          2891679649,
+          2891679650
+        ]
+      },
+      "Z1_s3": {
+        "i_stationary_and_saddle_ok": true,
+        "interior_36pt_stationary_count": 0,
+        "min_interior_grad_gt_1e_minus_3_ok": true,
+        "rho_stationary_and_isotropic_min_ok": true,
+        "val_at_i_1e9": [
+          2329456807,
+          2329456808
+        ],
+        "val_at_rho_1e9": [
+          2070628273,
+          2070628274
+        ]
+      }
+    },
+    "potentials_tested": 8,
+    "v2_at_rho_exact_zero_ok": true
+  },
+  "e4_modular_covariance": {
+    "modular_covariance_ok": true,
+    "total_covariance_identities_checked": 104
+  },
+  "stage": "Stage 3 Pure-Listening Archimedean Twisted Epstein Sums & Critical-Point Census on X_tau",
+  "zero_of_nineteen": true
+}
