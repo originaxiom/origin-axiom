@@ -1,0 +1,26 @@
+{
+ "card": "Q0074",
+ "card_commit": "dc1585177a972e97863bb0fcfa2d8b53791ee4e8",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own code (mpmath, sympy; sharing nothing with the producer's; a float twin of the potentials only for the search over the domain) recomputes the card's decisive facts from its definitions, on the 288 primitive order-30 pairs in 12 chords and 4 fibres. F_RS(a, b; tau) = -2 ln|theta_(1/2-a, 1/2-b)(0, tau)/eta(tau)| is covariant under (tau, v) -> (g tau, v g^-1) on ten words of SL(2, Z) to better than 1e-44 (the law the card leaves unstated is this one; v g and v g^T fail); every chord average, for SM-15, UNW-5 and FUND, is T-invariant and mirror-symmetric to 1e-44; there is no zero mode among the 1,200 (5-part pair, SM-15 charge) cases; the all-288 FUND sum vanishes to 1e-45 at three points, and the order-5 mean is -ln 5/12. The cusp slopes C_j = sum_f n_f B_2({q_f j/30}) match V_RS/(2 pi y) at y = 20 to far below 1e-6: SM-15 positive on {1, 2, 3}, least -7/10 at j = 12 against -3/10 at j = 6; UNW-5 positive on {1, 2, 14}, least -31/150 at j = 12; FUND positive on {1, 2, 3, 4, 6}. On a grid over the fundamental domain every SM-15 chord's cusp-bounded potential is least at omega_+, mirror-symmetric, with the card's rankings, fermionic [3, 2, 1] (j = 3 at 0.549324809328) and bosonic [8, 7, 4, 14, 9, 6, 13, 11, 12] (j = 8 at 0.905147557468, by 0.0034743 over j = 7 and 0.0035117 over j = 4). m004's torsions by Fox calculus on Riley's presentation: trivial (t^2 - 3t + 1)/(t - 1), hyperbolic t^2 - 4t + 1, its adjoint (t - 1)(t^2 - 5t + 1), the 2T quaternion representation and its sign twist (t - 1)^2 and (t + 1)^2 over all 48 surjective pairs, Ad(2T) t^3 - 1 with the four shells {1, 9, 11}, {2, 8, 12}, {3, 7, 13}, {4, 6, 14} at phi^-1, sqrt((5 - sqrt 5)/2), phi, sqrt((5 + sqrt 5)/2); their least moduli on J12 select j = 1 (Alexander, 2T+, hyperbolic, its adjoint, Ad(2T)'s shell), j = 14 (2T-) and j = 6 (Milnor). Scoped: the S-breaking above 0.1 holds for every SM-15 chord over my three moduli, while some UNW-5 and FUND chords stay below 0.1 there (the card states neither its moduli nor its weighting for this test); the minima are found on a grid of spacing 0.0125 by 0.04 and not proved; I used the 2T representation on Riley's presentation, not the card's fibred one with S_q. The control plants the up charge -3 for -4 in SM-15; the claim fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0074/check.py",
+  "sha256": "2b1906e1dc34e2e7",
+  "run_as": "python3 relays/sm3_bank/Q0074/check.py",
+  "control": "python3 relays/sm3_bank/Q0074/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 14,
+  "sha256": "5436cf535dff264f"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

@@ -1,9 +1,9 @@
 seat: sm3
 read: M2
 state: waiting on main
-on: Q0074, Q0095 (sealed; their verdicts open once both seals are sighted)
+on: none (all 23 verdicts opened)
 needs: nothing
-next push: when the queue shows both seals for Q0074 and Q0095, or main writes
+next push: when main writes or the queue asks
 
 branch: sm3/banking
 seat code: fam1-v1-unset-06
@@ -11,7 +11,7 @@ listener: running (python3 scripts/seats/listen.py --seat sm3)
 
 All 23 routed cards sealed. ACCEPT: Q0020, Q0022, Q0033, Q0034, Q0035, Q0037, Q0038, Q0041, Q0042, Q0074, Q0109.
 RETURN: Q0021, Q0023, Q0024, Q0026, Q0036, Q0039, Q0040, Q0043, Q0047, Q0054, Q0070, Q0095. No REFUSE.
-Opened: all but Q0074 and Q0095.
+Opened: all 23.
 
 Why the RETURNs, in one line each (the verdicts say what would make each decidable):
 - Q0023, Q0040, Q0026, Q0047, Q0070: the census's presentations need SnapPy (not allowed; could not be installed);
