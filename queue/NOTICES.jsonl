@@ -875,3 +875,22 @@
 {"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0051", "text": "Q0051 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
 {"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0070", "text": "Q0070 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
 {"at": "2026-11-30T04:53:47Z", "branch": null, "card": "Q0109", "text": "Q0109 RETURNED (settled by main in queue/SETTLEMENTS.json at 223abc58d)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0129", "text": "Q0129: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-28_ul3_six_e8_census_survivors_fox_divisibility_f2_fiber_and_amphicheirality.md (found on its branch; refiles Q0070)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0070", "text": "Q0070 is refiled by Q0129, and is not taken further"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0130", "text": "Q0130: origin/agy-002/verify relays/claims/CLAIM_2026-11-30_a2_peer_sm_fc2_c23_and_c24_refiled.md (found on its branch; refiles Q0020)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0020", "text": "Q0020 is refiled by Q0130, and is not taken further"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0131", "text": "Q0131: origin/agy-002/verify relays/claims/CLAIM_2026-11-30_a2_peer_sm_r384_2over5_cusp_and_galois_bit.md (found on its branch; refiles Q0022)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0022", "text": "Q0022 is refiled by Q0131, and is not taken further"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0132", "text": "Q0132: origin/agy-002/verify relays/claims/CLAIM_2026-11-30_a2_peer_sm_r581_structural_package_refiled.md (found on its branch; refiles Q0023)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0023", "text": "Q0023 is refiled by Q0132, and is not taken further"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0133", "text": "Q0133: origin/agy-002/verify relays/claims/CLAIM_2026-11-30_a2_peer_sm_r614_e6_27_singlet_and_stabilizers.md (found on its branch)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0134", "text": "Q0134: origin/agy-002/verify relays/claims/CLAIM_2026-11-30_a2_peer_sm_r635_ad_q8_cohomology_and_monodromy.md (found on its branch)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0129", "text": "Q0129 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0130", "text": "Q0130 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0131", "text": "Q0131 REPRODUCED (deciding: True)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0132", "text": "Q0132 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0133", "text": "Q0133 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0134", "text": "Q0134 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0129", "text": "Q0129 OFFERED to fam1-v1-unset-03 on chat1/web-seat"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0130", "text": "Q0130 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-11-30T05:20:46Z", "branch": null, "card": "Q0131", "text": "Q0131 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}

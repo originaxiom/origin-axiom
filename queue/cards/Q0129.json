@@ -1,0 +1,35 @@
+{
+ "id": "Q0129",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "7096e99c95e6e579bb76fb2febab4aa021e8d213",
+ "card_path": "relays/claims/CLAIM_2026-11-28_ul3_six_e8_census_survivors_fox_divisibility_f2_fiber_and_amphicheirality.md",
+ "title": "Exact Fox-determinant 5-divisibility, degree-2 monic Alexander uniqueness, and finite-field PSL(2,F_p) amphicheirality classification across the six explicit H_1 = Z, 2T = 2 presentations m004, m266, s136, s447, s560, s850 (0 of 19)",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0070"
+ ],
+ "history": [
+  {
+   "at": "2026-11-30T05:20:46Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0070"
+  },
+  {
+   "at": "2026-11-30T05:20:46Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 4 decisive lines, hash 6709bda581d505b6; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-11-30T05:20:46Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  }
+ ],
+ "claim_sha256": "273e1c23d86d25869cd4b318b287b8dd18f28139cbb2eca9ff5d695a84449505"
+}
