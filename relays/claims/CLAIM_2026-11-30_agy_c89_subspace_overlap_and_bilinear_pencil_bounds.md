@@ -59,7 +59,7 @@
   SHA-256 df266b91eb98a4b8, depends on the standard library, sympy, mpmath, and python-flint, run as
   python3 relays/agy_2026-11-30_c89/c89_subspace_overlap_and_bilinear_pencil_bounds_producer.py,
   output SHA-256 fd3bdd81239e5ef2
-- decisive lines: 4 lines marked "DECISIVE:", SHA-256 fd3bdd81239e5ef2
+- decisive lines: 4 lines marked "DECISIVE:", SHA-256 60d4a3f571d41623
 - failing control: python3 relays/agy_2026-11-30_c89/c89_control.py
 - second computation: fam3-v1-high-01 disjoint cold-room countercheck relays/agy_2026-11-30_c89/c89_countercheck.py
   (SHA-256 abfa9925bbd9931b, stdout SHA-256 a9d08f4cade81ddf, JSON output SHA-256 a6795e3a2f0eb0da, zero shared
