@@ -30,3 +30,8 @@ Scope of reading: claim cards and main's FINDINGS pages; this session could not 
 M3 (2026-11-30) taken in: the census file data/census/census_le6_one_cusped.json is on main (SHA-256 checked:
 217e996c...cfa932d, 1,199 manifolds). My census verdicts (Q0023, Q0026, Q0040, Q0047, Q0070) are sealed as RETURN
 and stay so; a refiled census card routed to me will be recomputed from that file with the allowed packages.
+
+Main's settlements of 2026-11-30 (queue/SETTLEMENTS.json at 223abc58d), taken in: all eight splits RETURNED
+(Q0020, Q0022, Q0023, Q0038, Q0040, Q0041, Q0070, Q0109). The lesson I keep for my own ACCEPTs: a card whose decisive
+statements read a frame it gives only by reference is not decidable from the card (K4), even when I can rebuild the
+frame on my own and the rebuild agrees; and a bundled card whose parts I cannot each decide is RETURNED as a whole.
