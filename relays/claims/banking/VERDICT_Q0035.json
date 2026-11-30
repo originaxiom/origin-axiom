@@ -1,0 +1,21 @@
+{
+ "card": "Q0035",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation, from the card's definitions and sharing no file with its script (I did not read anything else on V1's branch; this is V1's own card, D8), finds none of the failure conditions the card lists. G_T = <rho_T(t), rho_T(s)> with rho_T = chi_eta^21 (x) rho_u has order 96 and its scalars are exactly mu_4. For I-31 (every s_f = +1): the QCD exponent is 12 mod 24, m = 12 so K_W = 2 mod 4 is the Dedekind cancellation, the restricted phases zeta^(3 sum w_G s_f) on Z are trivial for SU(3), SU(2) and gravity, and F_S's cubic is A = 16, not 0. The uniform scalars that the Standard Model group realises, (omega^a, (-1)^b, e^(2 pi i x 6Y)) acting by zeta^(s_f) on every field (x over (1/72)Z), are only zeta = 1 for I-31, with or without nu^c, and for every one of the 64 dictionaries with nu^c, as follows at once from nu^c being a singlet with Y = 0. Control (K8): u^c's SU(3) weight 2 in place of 1 makes the QCD exponent 21 and the SU(3) phase non-trivial, so the check can fail. Not recomputed: rho_H from frame C's Higgs triplet, which the card's failure conditions do not use. Hypotheses I take as the card states them: B1253's 27 with B1252's hypercharge, the rho-parts only with the weight factors left out, and the discrete anomaly criterion at the level of the character (Ibanez-Ross type); the effect, 'priced per frame, neither earned nor excluded', is a reading of these results in the register's terms.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0035_c11.py",
+  "sha256": "3518aaded40a8c05",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0035_c11.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0035_c11.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "838e7ca6ed1dd7eb"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

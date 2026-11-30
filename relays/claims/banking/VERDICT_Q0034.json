@@ -1,0 +1,21 @@
+{
+ "card": "Q0034",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own exact recomputation, from the card's definitions (with i, j, k the unit quaternions; I did not read the frame's constants or anything else on V1's branch), agrees with every item the card lists as what would make it fail. rho(c) = rho(aba^-1b^-1) = -1, so Ad rho(c) = I and H^0 = 0. H^1 with coefficients in ad = su(2) is 0 on the closed torus, 3 with the boundary free, and 0 with the boundary held, as I had derived by hand before running. The lines, with trivial coefficients, restrict to 0 on the boundary. The card's family A(s) = Q_I e^(s1 Q_I) e^(s3 Q_K), B(s) = Q_J e^(s2 Q_J) has tangent cocycles that span H^1 (rank 3 modulo B^1) and whose restriction to the boundary has rank 3, so every boundary-free class moves the cusp; kappa(0) = -2 and its Hessian at 0 is 8 I, positive definite, so no direction keeps kappa at -2 to second order. The monodromy a -> ab, b -> bab: rho o phi sends a to k and b to i, the intertwiners P in SO(3) are 4 signed permutations, and for every one of them dim ker(phi* - 1) on H^1 = 1 (K7: the choice of P does not move it). Control (K8): with P = I, not an intertwiner, the kernel is 0 and the check fails. Hypotheses I did not check, which the card states as such: that the frame's Q_8 bundle has the holonomy pair (i, j), as B1836's C6 takes it, and that a -> ab, b -> bab is m004's monodromy (the card checks only its abelianised class). The pricing sentence about FL-08 reads these dimensions in the register's terms; the dimensions are what I recomputed.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0034_h1.py",
+  "sha256": "783142f08ede96e7",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0034_h1.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0034_h1.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "4825150d88a46b35"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

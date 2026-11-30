@@ -1,0 +1,21 @@
+{
+ "card": "Q0042",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation finds none of the failure conditions the card lists (V1's own card, D8; nothing else on V1's branch read; the same computation as V1 of Q0022, written out again). Of the 266 lines of (Q/Z)^2 up to sign of order <= 12, K = {(2/5, b): b = 1/10, 3/10, 1/2, 7/10, 9/10} has 5 lines and is one <T, -I>-cusp (T(a, b) = (a, b - a) cycles them); its closure under the units of Z/10 has 10 lines, so K is not unit-closed; and since a unit-invariant rule selects a union of unit orbits, no unit-invariant rule at all selects exactly K, which is stronger than the card's 'none of the 12 tested'. The least level is 10 under either reading of '(Q, d) transposed' ((L, e) = (-3, 6) equal to (2, 1) mod N, or a multiple of it), and Pi, order 10 with the unit twist 3a = +-1/5, selects exactly K. Control (K8): with (2/5, 1/5) in place of (2/5, 1/2), K is no longer one cusp and the check fails. Hypotheses as the card states them: B1733's row convention for T, and the cusp reading of the offsets as an inference for frame C only (SM-C23); the effect, 'one chosen Galois bit', reads Pi_inv's two classes (K and 3K) as one binary choice, which these counts support.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0042_lines.py",
+  "sha256": "e4ac496b1a73d1db",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0042_lines.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0042_lines.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "ea6b9527010058a0"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

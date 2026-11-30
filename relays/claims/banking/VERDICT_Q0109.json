@@ -1,0 +1,21 @@
+{
+  "card": "Q0109",
+  "card_commit": "055b4b557e216e0d45a151c8b5bce67c40ffc48a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: B1 to B4 hold as stated, and so does B5 with the two readings pooled. But the card does not say it pools them, and with the reading S~ taken alone B5 fails on the line alpha = 0. I recomputed everything with my own code from the card's definitions, reading nothing of the producer's and not B1788's tropical.py, only the 41 distinct alpha of B1785's exponents.json at 88a1e947 (SHA-256 checked). B1: for m = 1..8, T_m preserves I exactly (sympy), fixes (1, 1, 1), and its Jacobian there gives y = ln|mu| / ln lambda_m = -2, 0, +2. B2: T_1's orbit of (0, 0, sqrt(1 + V)) closes in six steps; the Jacobian of T_1^6 has the eigenvalue 1 and multiplier 17.944271910 = phi^6 at V = 0, strictly increasing on 201 points of [0, 10]. B3: with B = (j, i, k) as 2 x 2 quaternion units, eps = j, independent symbols for s, p, r and the four M_ij, and the tropical weight of each expanded polynomial taken as its least monomial weight (s = 1/8, p = -1/8, r = 3/8), e12 - 2 e1 equals 1/2 - (||2 q_L a|| + ||2 q_R a||)/2 in all 246 cases. B4: the 33 distinct positive m2/m3 exponents, and the 76 with m1/m3, have gcd 1/360360 and are not all odd multiples of it. B5: no line's positive exponents over three sectors and both readings are all equal; but at alpha = 0, in S~ alone, e2 = e3 = 1/2 in all three sectors, so that line's set lies in one direction's spectrum (in S it has e3 = 1). The card reads 'in the readings S and S~' within its definition of the set, without saying whether the two are alternatives; if they are, its negative claim fails on line 0. A refile that either says B5 pools the readings or excludes alpha = 0 (where every charge times alpha vanishes) would be one I could accept. My main script exits 0 on these findings. The control, T_(m+1) for T_m, V + 1 for V, p's weight +1/8 and every exponent 1/2, makes each check fail: y = +-3.663 at m = 1, multiplier 65.98 at V = 0, 246 of 246 cases off, every exponent 1/2 an odd multiple of gcd 1/2, and all 41 lines equal; it exits 1. My e3 values are not checked against any second source.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0109_cone.py",
+    "sha256": "129e8ed1c06c9310",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0109_cone.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0109_cone.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "6bfa0b4f85975369"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

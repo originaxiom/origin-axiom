@@ -1,0 +1,21 @@
+{
+ "card": "Q0037",
+ "card_commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation finds none of the failure conditions the card lists (this is V1's own card; I read nothing else on V1's branch, nor B299's or B1303's files). I worked in the field basis of the 27, which is faithful for simply connected E6, so that a torus element is fixed by its phases on the 27; on each SM multiplet an element of SM x U1-eta acts by the centres of SU(3) and SU(2) and by U(1)_Y and U(1)_eta phases. I used the card's eta charges and the standard SM quantum numbers of the 27's fields (Q, u^c, d^c, L, e^c, nu^c, H_u, H_d, D, Dbar, N; 27 states). nu^c and N both have eta = -5. exp(2 pi i eta/5) acts on all 27 exactly as an SM element (for example e^(2 pi i (18/5) Y), or (-1) in SU(2) with e^(2 pi i (3/5) Y)), so after a nu^c or N vev, whose stabiliser in SM x U1-eta is the SM times exp(2 pi i k eta/5), the residual modulo the SM has order 1. No matter parity exists in SM x U1-eta fixing the vev: L and H_d carry the same SU(3), SU(2), Y and eta charges, so no element acts by -1 on L and +1 on H_d; an exhaustive search over the centres, y in (1/60)Z and eta phases in (1/60)Z finds none. Control (K8): eta(H_u) = 3 in place of 4 makes exp(2 pi i eta/5) leave the SM and the residual of order 5. Not computed: the compact stabilisers Spin(10) and SU(5) in the 78 and the E5 census, which the card's effect uses to scope 'only the SM torus survives' but which are not among its failure conditions. Hypotheses as the card states them: the closing's centraliser is connected; U1-eta as B1365/B1415 identify it.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0037_eta.py",
+  "sha256": "794869297ee0dc21",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0037_eta.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0037_eta.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "24354eadc6a5876b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
