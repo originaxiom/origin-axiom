@@ -1,0 +1,2 @@
+closed under T and the units: 10 lines, equal to K u K': True
+the unit-closed 4-line set is closed under T: False
