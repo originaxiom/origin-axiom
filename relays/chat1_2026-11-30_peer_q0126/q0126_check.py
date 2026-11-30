@@ -704,39 +704,74 @@ def w6():
                 cur = (S5 if gi == 0 else C5)[cur]
             lift_cache[j] = cur
         return lift_cache[j]
-    ok5, spread, nsurj5, nvalid5, nonsurj = abel and nK == 27, {}, 0, 0, 0
-    for (name, a4, b4) in homs4:
+    # Revised after run 1 (speed only; the condition is unchanged): an element of G_5 is fixed by its images of v0
+    # and u0 (W2's injectivity), so relators and Schreier elements are evaluated on those two points alone, with
+    # scalar lookups, not on whole permutations.
+    v05, u05 = ix5[(3, 3, 3)], ix5[(3, 3, 6)]
+    Kl = [x.tolist() for x in Kel]
+    Kil = [np.argsort(x).astype(np.int32).tolist() for x in Kel]
+    Kpair = {(Kl[i][v05], Kl[i][u05]): i for i in range(nK)}
+    pair_inj = len(Kpair) == nK
+    ok5, spread, nsurj5, nvalid5, nonsurj = abel and nK == 27 and pair_inj, {}, 0, 0, 0
+    for hn, (name, a4, b4) in enumerate(homs4):
         gens, rels, _, _, _, _ = snap_group(name)
         Ah, Bh = lift5(a4), lift5(b4)
-        LA = np.array([key4[(P4[a4][P4[j]].tobytes(), O2.m(q4[a4], q4[j]))] for j in range(len(P4))])
-        LB = np.array([key4[(P4[b4][P4[j]].tobytes(), O2.m(q4[b4], q4[j]))] for j in range(len(P4))])
+        Ahl, Bhl = Ah.tolist(), Bh.tolist()
+        Ahi, Bhi = np.argsort(Ah).astype(np.int32).tolist(), np.argsort(Bh).astype(np.int32).tolist()
+        LA = [key4[(P4[a4][P4[j]].tobytes(), O2.m(q4[a4], q4[j]))] for j in range(len(P4))]
+        LB = [key4[(P4[b4][P4[j]].tobytes(), O2.m(q4[b4], q4[j]))] for j in range(len(P4))]
         nv = 0
-        Bl = [(Bh[Kel[k2]], np.argsort(Bh[Kel[k2]]).astype(np.int32)) for k2 in range(nK)]
         for k1 in range(nK):
-            A5 = Ah[Kel[k1]]
-            A5i = np.argsort(A5).astype(np.int32)
+            K1, K1i = Kl[k1], Kil[k1]
             for k2 in range(nK):
-                B5, B5i = Bl[k2]
-                if not all(np.array_equal(ev_perm(r, A5, B5, A5i, B5i, idn5), idn5) for r in rels):
+                K2, K2i = Kl[k2], Kil[k2]
+
+                def app(ch, p):                            # the generator ch (a, A, b, B) of this lift on a point
+                    if ch == "a":
+                        return Ahl[K1[p]]
+                    if ch == "A":
+                        return K1i[Ahi[p]]
+                    if ch == "b":
+                        return Bhl[K2[p]]
+                    return K2i[Bhi[p]]
+
+                good = True
+                for r in rels:
+                    for p0 in (v05, u05):
+                        p = p0
+                        for ch in reversed(r):
+                            p = app(ch, p)
+                        if p != p0:
+                            good = False
+                            break
+                    if not good:
+                        break
+                if not good:
                     continue
                 nv += 1
-                # Schreier elements over tilde_G_4, collected until their submodule is all of K_5
-                tt, ti = {0: idn5}, {0: idn5}
+                # Schreier elements over tilde_G_4, collected until their submodule is all of K_5. A node keeps its
+                # tree parent and letter, and t_u's images of v0 and u0; t_v^-1 is applied by walking up the tree.
+                par, img = {0: (-1, None)}, {0: (v05, u05)}
                 order, found, full, pos = [0], [], False, 0
                 while pos < len(order) and not full:
                     u = order[pos]
                     pos += 1
-                    for X5, X5i, LX in ((A5, A5i, LA), (B5, B5i, LB)):
-                        v = int(LX[u])
-                        t1 = X5[tt[u]]
-                        if v not in tt:
-                            tt[v] = t1
-                            ti[v] = ti[u][X5i]
+                    for ch, LX in (("a", LA), ("b", LB)):
+                        v = LX[u]
+                        y0, y1 = app(ch, img[u][0]), app(ch, img[u][1])
+                        if v not in par:
+                            par[v] = (u, ch)
+                            img[v] = (y0, y1)
                             order.append(v)
                         else:
-                            s = Kkey[ti[v][t1].tobytes()]
-                            if s != 0 and s not in found:
-                                found.append(s)
+                            w = v
+                            while par[w][0] != -1:
+                                w, c = par[w]
+                                ci = c.upper()
+                                y0, y1 = app(ci, y0), app(ci, y1)
+                            sx = Kpair[(y0, y1)]
+                            if sx != 0 and sx not in found:
+                                found.append(sx)
                                 if submodule(found) == nK:
                                     full = True
                                     break
@@ -748,6 +783,8 @@ def w6():
         spread[nv] = spread.get(nv, 0) + 1
         nvalid5 += nv
         ok5 = ok5 and nv == 243
+        if hn % 48 == 47:
+            info("(progress) level 5: %d of %d surjections onto tilde_G_4 done" % (hn + 1, len(homs4)))
         if nonsurj:
             break
     ok5 = ok5 and nonsurj == 0 and nsurj5 == nvalid5 and len(homs4) > 0
