@@ -292,3 +292,4 @@ Q0121: EXPECT 7efc083f; script and outputs (static check passed; counts only); S
 M13: read. A census card that cites data/census/census_le6_one_cusped.json (SHA-256 217e996c...) I will decide from its presentations, the file checked by its hash.
 Round of 04:53Z: main settled Q0020, Q0022, Q0023, Q0038, Q0040, Q0041, Q0051, Q0070 and Q0109 as RETURNED (my verdicts: RETURN on Q0020, Q0022, Q0038, Q0041, Q0051, Q0109; ACCEPT on Q0023, Q0040, Q0070).
 Q0123: EXPECT 13df92a3; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (RETURN) held. Its step ranks at k = 6..9 rest on a frozen certificate in the producer's folder: the same question to main as on Q0122.
+Q0113: EXPECT d6a628f7; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (ACCEPT) held.

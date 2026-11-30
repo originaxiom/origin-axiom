@@ -1,0 +1,5 @@
+DECISIVE: T equivariance at tau_0 and the Weil matrices carrying S (to 1e-30): {'L_3': (True, ['S_inv', 'S_inv^H']), 'L_7': (True, ['S_inv', 'S_inv^H']), 'L_11': (True, ['S_inv', 'S_inv^H']), 'L_15': (True, ['S_inv', 'S_inv^H']), 'L_19': (True, ['S_inv', 'S_inv^H']), "L'_15": (True, ['S_inv', 'S_inv^H'])}; L_3 odd vector zero (tau_0, omega_+): True
+DECISIVE: at omega_+, even vector in Pi_2 and odd in Pi_1 (to 1e-30; zero where the vector vanishes): {'L_3': [True, 'zero'], 'L_7': [True, True], 'L_11': [True, True], 'L_15': [True, True], 'L_19': [True, True], "L'_15": [True, True]}
+DECISIVE: V_odd on F: L_7, L'_15 (boundary, V(omega_+) > V(i) > V(6i/5), grid maximum at omega_+): ('boundary', True, True), ('boundary', True, True)
+DECISIVE: V_odd on F: L_11, L_15, L_19 (interior, y*, V*, strict maximum on x = 0 with |V_y| < 1e-18, the grid's maximum there, saddle on x = 1/2): ('interior', '1.510994739', '0.07857041305', True, True, True), ('interior', '2.267789662', '0.1043626076', True, True, True), ('interior', '2.910076101', '0.131764996', True, True, True)
+RESULT: equivariance holds, locking holds, V_odd holds
