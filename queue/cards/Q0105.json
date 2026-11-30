@@ -54,5 +54,6 @@
    "by": "main",
    "note": "settled in queue/SETTLEMENTS.json at 9afcfc25a: RETURNED: the returning verdict's point holds and main has not shown it wrong. One banking seat (sm) rebuilt every value the card states with its own collocation code: the exact words over Z[w], the m004 kernel at lambda = 0 with separation 4.2e9, the four certified m003 eigenvalues in [-5, 5] and their negatives on rho_2, m004's five Dirac and four Maass values, and the closest of the 140 gaps, 0.00648875. The other (sm2) rebuilt the exact algebra, the peripheral and sister words and the 140 gaps from the card's frozen values, each agreeing, but could not certify that the frozen numbers are Dirac and Maass eigenvalues, the kernel separation or the four m003 eigenvalues, since the dip certificates are singular values only the instrument produces; those rest on one seat, and main did not recompute them. Refile with the collocation matrices V(lambda) frozen as data at each certified lambda and at the kernel (or an explicit Galerkin matrix with an error bound), so that both seats can recompute the smallest singular values and the two-height drift without rebuilding the word enumeration and the pullback."
   }
- ]
+ ],
+ "claim_sha256": "73ed3f0c8931504ef582b8be7d1ef33658783fb56e31349af056203d3d5d7c64"
 }

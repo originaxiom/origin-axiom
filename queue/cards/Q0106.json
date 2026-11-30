@@ -49,5 +49,6 @@
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
- ]
+ ],
+ "claim_sha256": "a2212d9a3fae99722b1cb366b442a3d52640792eed063db2bbee6597c2845e57"
 }

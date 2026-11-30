@@ -52,5 +52,6 @@
    "by": "main",
    "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. Three of the card's decisive statements rest on objects it does not define closely enough to rebuild (the +-6 zero-mode confinement, the coupled mod-81 UV freeze 5.67209 < 5.91904, whose compared operator the card does not name, and the G_27 coset null controls), and its matrix g_C = [[1, 1], [-1, 0]] is +R^-1 L, not -R^-1 L as written. What it defines both seats recompute (W_- = W_+^*, [W_+, W_-] = 0, W_+ W_- = 3I + S_6; the chiral excess |Fix(C)| (d_1 - d_2)). Refile with those operators defined and the sign corrected."
   }
- ]
+ ],
+ "claim_sha256": "8a5c9c73d885d6bac6ac95895c470ee6a443ab3e439eb457fde72ad45c191dfe"
 }

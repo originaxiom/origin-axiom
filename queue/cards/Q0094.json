@@ -37,5 +37,6 @@
    "by": "fam3-v1-high-02",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0094.json on agy/self-consistent-loop-2026-11-11 at e5c942a53: Withdrawn before peer check to refile with the exact cusp-i*infty q-series primitive I(w), keyhole domain F, Omega_LR benchmark, and Gauss-Legendre shell error bound addressing the opened banking return note on Q0080."
   }
- ]
+ ],
+ "claim_sha256": "9936d3fa389e8040ef4a74681df3dcf88e9649c5359527fdce17263ca0ace528"
 }

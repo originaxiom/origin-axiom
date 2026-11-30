@@ -40,5 +40,6 @@
    "by": "runner",
    "note": "to banking after the peer's note"
   }
- ]
+ ],
+ "claim_sha256": "82aff9dec0c7cce6e8cccd2cd21647a723ac3ce5f24b03e50aa27bba94215328"
 }

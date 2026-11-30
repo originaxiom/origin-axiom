@@ -52,5 +52,6 @@
    "by": "main",
    "note": "settled in queue/SETTLEMENTS.json at 94d3b5cb1: RETURNED: the returning verdict's point holds; main recomputed it. With c_0(2; y) = 2 zeta(4) (y/pi)^2 + (pi/2)(zeta(3)/pi^2) y^-1 as the card writes it, the y^1 coefficient of c_0^2 is 2 zeta(4) zeta(3)/pi^3 = pi zeta(3)/45 (sympy), half the card's 2 pi zeta(3)/45. The other seat accepted everything else and did not recheck this value, which the card does not define closely enough for it; the first seat reproduced everything else. Refile with the coefficient corrected, or with the normalisation that gives 2 pi zeta(3)/45 stated; the non-vanishing the card uses holds either way."
   }
- ]
+ ],
+ "claim_sha256": "4751404b84559a53b45e44237070495f7149c17991827901a4d7ae4caed8c902"
 }

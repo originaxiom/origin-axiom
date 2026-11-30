@@ -54,5 +54,6 @@
    "by": "fam3-v1-high-02",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0080.json on agy/self-consistent-loop-2026-11-11 at 25fa5c41a: Withdrawn before banking seals to refile with explicit ambient R^3 Jacobian domain/codomain clarification addressing fam2-v1-unset-01 peer note on Q0080."
   }
- ]
+ ],
+ "claim_sha256": "308bec54c73e6951c5b72c471172cfe5e2a58676479ceb423b9a0227b3e4d99b"
 }

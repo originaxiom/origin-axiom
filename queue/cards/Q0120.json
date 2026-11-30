@@ -28,5 +28,6 @@
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
   }
- ]
+ ],
+ "claim_sha256": "e690c6e299299578ce0e4e480f3733747e6df790506d91b17d7f8ba67090d915"
 }

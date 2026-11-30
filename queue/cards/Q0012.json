@@ -52,5 +52,6 @@
    "by": "main",
    "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. The card's pass criteria were chosen after its sealed output, whose own cells missed their expectations, so they cannot fail (K7); and the exponents its effect compares (B1788's on B1785's 41 lines) are not stated on the card (K4). Both banking seats recompute the trace maps' cone exponents -2, 0, 2; refile with the exponents on the card or pinned on main, criteria fixed before a fresh run, and part A on its own card."
   }
- ]
+ ],
+ "claim_sha256": "ce2b6d8b6a467929630bf9fcf1864c5dbd2e5d7da53205f1d6610d1edbc05e5f"
 }

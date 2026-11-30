@@ -52,5 +52,6 @@
    "by": "main",
    "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. Both seats recompute the chiral-index law (tr C_3 = Jacobi(-3/N), or i sqrt(3) (r/3) when 3 | N; d_1 - d_2 = 0 or +2 (r/3)) on all 510 pairs to N = 49, but the card bundles further computations no banking card can decide (the Leg(5) intertwiner, the Weil-triplet ratios, the chiral freezing, the theta-form maxima, the genus duality), and its kind 'theorem' with 'for every odd N >= 3' rests on a check to N = 49 with reciprocity cited (K9). Refile one card per statement; the Weil laws, stated as checked to N = 49 or with the proof on the card, would bank on their own."
   }
- ]
+ ],
+ "claim_sha256": "36ba4c2e65f25f496f5c0190959870d9eba639cb7c3eaf05528d1652c5472390"
 }

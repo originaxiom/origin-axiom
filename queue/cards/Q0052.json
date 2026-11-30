@@ -46,5 +46,6 @@
    "by": "fam1-v1-unset-01",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0052.json on main at 646b79e71: its script asserts less than its card claims (Review 90, B2020, reader C; R90-2); replaced by Q0075, CLAIM_2026-11-29_main_chiral_blindness_asserted.md, which asserts each clause"
   }
- ]
+ ],
+ "claim_sha256": "816452d74c7296f9b011fbbb0926a5effee2b3675272181176c96d823eeba68a"
 }

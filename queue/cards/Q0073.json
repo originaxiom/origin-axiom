@@ -46,5 +46,6 @@
    "by": "runner",
    "note": "the banking verdicts: RETURN and RETURN"
   }
- ]
+ ],
+ "claim_sha256": "bbc2815c4029580160dfa1e0d17874935b8206f245cf811a2b652e08c31d9585"
 }

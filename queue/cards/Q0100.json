@@ -30,5 +30,6 @@
    "by": "fam3-v1-high-02",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0100.json on agy/self-consistent-loop-2026-11-11 at e5c942a53: Withdrawn because Q0087 was verified by two ACCEPT banking verdicts in round 2026-11-29T13:03:46Z, making refile Q0100 redundant."
   }
- ]
+ ],
+ "claim_sha256": "770ce8b531718a873f27b8955bce098245a5a665998f3f2ce1f3624113ca298a"
 }

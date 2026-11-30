@@ -52,5 +52,6 @@
    "by": "main",
    "note": "settled in queue/SETTLEMENTS.json at 6a3782f2d: RETURNED: the returning verdict holds. The card's arithmetic holds exactly under both seats' code (the tie levels 2 to 7, 9, 15 for N to 420; P1 = 210, P2 = 30, P3 = 10), but one failure condition, frame C's spectra agreeing on the four ties to 1e-12, cannot be recomputed from the card (K4), and its bar does not separate ties from near misses seen at 4e-14 (K8). Refile the arithmetic on its own card, which would bank; keep the spectra check only with frame C pinned and a bar that separates."
   }
- ]
+ ],
+ "claim_sha256": "56bbf58f5ed15224a0720c78ae1e27b1fd848f3bfa302fb0c34ac4ab71b2388b"
 }

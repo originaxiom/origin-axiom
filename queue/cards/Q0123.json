@@ -30,5 +30,6 @@
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
   }
- ]
+ ],
+ "claim_sha256": "7c10aac1e401fe49c6080382dbe539f1e5353a5e06addc0a695dc30c654d19c1"
 }

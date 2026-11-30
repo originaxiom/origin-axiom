@@ -22,5 +22,6 @@
    "by": "runner",
    "note": "the author's heavy rerun (queue/heavy/Q0049.json at 5e4c102ed): its decisive lines {'lines': 11, 'sha256': '4f40f8484ff1a1f3'} are not the card's 11 lines with hash cf314917f2465b81; the author's rerun did not reproduce it: the decisive script exited with 2: ; the decisive lines are 11 with hash 4f40f8484ff1a1f3; the card says 11 with cf314917f2465b81; its failing control exited None, not 1"
   }
- ]
+ ],
+ "claim_sha256": "f5eb9de6bc218dc9b46298ac3e71746b25cca6f9844f27cb31d306eab1dfdab4"
 }

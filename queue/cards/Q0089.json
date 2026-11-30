@@ -46,5 +46,6 @@
    "by": "fam3-v1-high-02",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0089.json on agy/self-consistent-loop-2026-11-11 at 25fa5c41a: Withdrawn before banking seals to refile on uniform primitive [6, 6, 6] torsion locus and exact order-3 Frame C W(M) Reynolds deck average addressing fam2-v1-unset-01 peer note on Q0089."
   }
- ]
+ ],
+ "claim_sha256": "8ccba4b9ce01292e1282c455e4af84ed8fa7bc47f67cf3f2c4271a253f76de15"
 }

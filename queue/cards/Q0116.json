@@ -28,5 +28,6 @@
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
   }
- ]
+ ],
+ "claim_sha256": "46005242493cd8fa0f088cc65dd0e5df3017415e8ec54ca206157a8822522e5a"
 }

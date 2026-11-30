@@ -22,5 +22,6 @@
    "by": "runner",
    "note": "the rerun: the decisive script exited with 1: ['AssertionError: Control check failed: [True, False, True, True]']; the decisive lines are 0 with hash e3b0c44298fc1c14; the card says 4 with af3e95f08b72b9c6"
   }
- ]
+ ],
+ "claim_sha256": "9fd774726a439c44e51244a0e7661171b3655f1321bffc317b2a659df49bc73c"
 }

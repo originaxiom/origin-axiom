@@ -48,5 +48,6 @@
    "by": "fam3-v1-high-02",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0082.json on agy/self-consistent-loop-2026-11-11 at 25fa5c41a: Withdrawn before banking seals to refile with corrected Dedekind eta exponent q^(1/12) for q = exp(i pi t) addressing fam2-v1-unset-01 peer note on Q0082."
   }
- ]
+ ],
+ "claim_sha256": "3d18c23cca7f27709373dc4fdfee6f6cc363734f09a73dbfa509f432ab677a2d"
 }

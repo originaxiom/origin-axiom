@@ -40,5 +40,6 @@
    "by": "runner",
    "note": "it decides nothing; its peer stage is over (after the peer's note)"
   }
- ]
+ ],
+ "claim_sha256": "0128ab3a0ea98906dd4f471e5e26c3fbadb8fcb99c5f82c404e2e0a27a306e3b"
 }

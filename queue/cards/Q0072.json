@@ -46,5 +46,6 @@
    "by": "fam1-v1-unset-01",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0072.json on main at 646b79e71: its words misname RL as the square of B1607's mirror rule and read its relation as a bit fixed by the tick's direction (P-882's note); replaced by CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md"
   }
- ]
+ ],
+ "claim_sha256": "7df62f6694bb3575a1236977bb6a7c0e7a59e51a671bd3ca702f45a7d485eb70"
 }

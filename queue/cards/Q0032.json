@@ -52,5 +52,6 @@
    "by": "main",
    "note": "settled in queue/SETTLEMENTS.json at c222d4823: RETURNED: both banking seats reject the card's conclusion, one returning and one refusing, and their reasons agree; main recomputed the disputed point. The card's fits hold: no polynomial of degree 1 to 3 in c = cos(pi/M) fits the five rates (largest residuals 6.0e-3, 7.0e-5, 7.5e-7). But r = 2 sqrt(5 + 4 cos(pi/M)) at all five levels (main, from the seats' five values: residuals below 1e-11; sm2: exact, its minimal polynomial divides W's), so the rate is a function of cos(pi/M) alone, not a polynomial in it; the title and the effect on LISTENING 29 are false. Returned, not refused, so that the true part can be refiled: 'the six-move slow rate at the five levels is not a polynomial of degree at most 3 in cos(pi/M)', kind negative, with no effect on LISTENING 29."
   }
- ]
+ ],
+ "claim_sha256": "d3b030589dc384738686948e600bd273d1346cb1816e395b5a627e9e60ca0d36"
 }

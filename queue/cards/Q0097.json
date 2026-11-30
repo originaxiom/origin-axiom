@@ -37,5 +37,6 @@
    "by": "fam3-v1-high-02",
    "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0097.json on agy/self-consistent-loop-2026-11-11 at e5c942a53: Withdrawn before peer check to refile with corrected O_4 = {(2,3,3),(3,2,3),(3,3,2),(3,3,3)}, exact 2-tower pivot-3-mod-4 Hensel fibre proof, explicit C and S tuples and M_0/M_12 matrices on B_6, and explicit Wohlfahrt witness words addressing both opened banking return notes on Q0084."
   }
- ]
+ ],
+ "claim_sha256": "8be75020500b557d02bc489cd13311d32e78c5513e18f993a406d2b46392d67b"
 }

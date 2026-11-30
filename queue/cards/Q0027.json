@@ -22,5 +22,6 @@
    "by": "runner",
    "note": "the premises (D6): its premise Q0003 ended NOT_BANKED; refile without it, or with its result as a stated import"
   }
- ]
+ ],
+ "claim_sha256": "6c00194e46f751cb5185feffedeed186b63a87392fa17293932ccd1a0e9bdd0e"
 }
