@@ -1,0 +1,18 @@
+DECISIVE: P1 det A = (h . h)(u . h)(u . u + w^2) as a polynomial identity: True
+DECISIVE: P2 tr(S^dag w [h]_x) = 0 as a polynomial identity: True
+DECISIVE: P3 at h . h = 0, 40 exact trials: A h = 0, det A = 0, e_2(A A^dag) = (h^dag h)^2 |u . u + w^2|^2: True
+  P4 least and largest sigma_3 / N found 1.000000, 1.414214; witnesses 1.000000, 1.414214
+DECISIVE: P4 N <= sigma_3(A(e_1, u, w)) <= sqrt(2) N, 20000 samples and 80 searches, both bounds attained: True
+  P5 r 0.000000: least sigma_2 / sigma_3 found 0.000000, floor 0.000000
+  P5 r 0.250000: least sigma_2 / sigma_3 found 0.012865, floor 0.000000
+  P5 r 0.500000: least sigma_2 / sigma_3 found 0.046746, floor 0.000000
+  P5 r 0.750000: least sigma_2 / sigma_3 found 0.107091, floor 0.000000
+  P5 r 1.000000: least sigma_2 / sigma_3 found 0.333333, floor 0.333333
+  P5 r 1.000000: least sigma_2 / sigma_3 found 0.333333, floor 0.333333
+  P5 least margin found over all r: -0.000000
+DECISIVE: P5 sigma_2 / sigma_3 >= f(r) at 62 values of r, no value below the floor: True
+DECISIVE: P6 f's numerator positive iff r > 17/19, f(1) = 1/3: True
+DECISIVE: P7 u . u + w^2 = -det M; 12 spinors: h_0 null and unit, L a Kronecker product, L^dag L's characteristic polynomial (x - 2)(x - 1)^2 (x - 1/2): True
+  readings, not in the verdict: P3 det to {h, h x conj h} = -(h^dag h)(u . u + w^2) in 40 of 40, with the domain basis on both sides in 0 of 40
+  reading, not in the verdict: K_L^dag K_L diagonal in the standard basis for 1 of 12 spinors
+VERDICT: P1 to P7 hold: True

@@ -1,0 +1,21 @@
+== --plant P1
+DECISIVE: plant P1 alone, its check holds: False
+exit 1
+== --plant P2
+DECISIVE: plant P2 alone, its check holds: False
+exit 1
+== --plant P3
+DECISIVE: plant P3 alone, its check holds: False
+exit 1
+== --plant P4
+DECISIVE: plant P4 alone, its check holds: False
+exit 1
+== --plant P5
+DECISIVE: plant P5 alone, its check holds: False
+exit 1
+== --plant P6
+DECISIVE: plant P6 alone, its check holds: False
+exit 1
+== --plant P7
+DECISIVE: plant P7 alone, its check holds: False
+exit 1
