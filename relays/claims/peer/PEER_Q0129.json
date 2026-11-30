@@ -1,0 +1,22 @@
+{
+ "card": "Q0129",
+ "card_commit": "7096e99c95e6e579bb76fb2febab4aa021e8d213",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-30_peer_q0129/q0129_check.py",
+  "sha256": "cf49e63e12ff2f4c",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-11-30_peer_q0129/q0129_check.py",
+  "control": "python3 relays/chat1_2026-11-30_peer_q0129/q0129_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "556e584d5ba85ed3"
+ },
+ "note": "Recomputed in other code from the card's seven presentations; read off this seat's SnapPy 3.3.2 import (q0129_extract.py), they and the peripheral words are SnapPy's verbatim. All six parts hold. X1: H_1 = Z for the six, torsion 5 for m003; card and SnapPy give the same Delta and 2T counts (so a check of the copy). X2: Delta by Fox calculus, monic, palindromic, degrees [2, 40, 24, 18, 30, 12], |Delta(-1)| = [5, 5, 5, 15, 15, 5]; only m004 (t^2 - 3t + 1) has degree 2 or a factor in common with t^2 - 3t + 1. X3: 2T counts 2 each; m003 (torsion 5) 2. X4: the card's PSL(2, F_p) rule, Bezout pair by the extended Euclidean algorithm, gives least obstructing primes [None, 17, 17, 13, 13, 11] (pairs with a over GL(2, F_p)-class representatives, b over SL(2, F_p), exhaustive by conjugation invariance; the Bezout choice does not matter, as u -> u v^m moves the slope by 2m). The rule can only obstruct: for m004 it shows no obstruction up to 17, not amphicheirality, so the card's 'proves m004 is the unique amphicheiral member' goes past its method there. X5 supplies that step from SnapPy's symmetry groups (m004 amphicheiral, order 8; the five chiral, order 2), a numerical computation, not exact. X6: in the card's gauge the lex Groebner basis of m004's ideal saturated by tr[a, b] - 2 is {x1 + 1, x2 + x3 - 1, x3^2 - x3 + 1}; there lon = -[[1, tau], [0, 1]], tau = 4 x3 - 2, tau^2 = -12. New against PEER_Q0070: the PSL primes, the saturated basis in the card's gauge, m004's amphicheirality read from SnapPy. Not checked: the D_5 -> BD_5 lifting; fibredness past the monic test; the census file; the card's second computation, controls. The X2 plant also fails X1 (both use the Fox step). Known before: PEER_Q0070 (X1 to X3's numbers, tau^2 = -12 by another route, Chern-Simons obstructing the five), the card via the mask, the 2T counts from the Q0126 check. The import ran after the condition was committed and before its hash was pinned, its output unread until the run."
+}
