@@ -1,0 +1,291 @@
+From f6340586dc1174c26200e5e3d0b2f451dbc1e9f7 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Mon, 30 Nov 2026 00:47:32 +0000
+Subject: [PATCH] S306p a refiled card stops being a premise; its refile takes
+ its place (the framework's thin path; P-885; main's M102; D6)
+
+Q0121 refiles main's Q0006, which the round takes no further, but D6 still named Q0006 as a premise of Q0007 and Q0017,
+which waited for a card that will never end. The record check now reads a premise card that another card refiles
+through its refile, following a chain of refiles to its last; the card waits on the refile, moves when it ends
+VERIFIED and is returned at intake when it ends otherwise. The round's line names each premise read so. A premise
+withdrawn and not refiled still returns the card. Four tests; each of five rules, taken out, fails one.
+---
+ CHANGELOG.md                   | 12 ++++++
+ PROGRESS_LOG.md                |  7 +++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ docs/views/THE_SPINE.md        |  6 ++-
+ queue/README.md                |  7 +++
+ scripts/queue/intake.py        | 10 ++++-
+ scripts/queue/record_check.py  | 28 ++++++++++++
+ tests/test_queue_d6_refiles.py | 79 ++++++++++++++++++++++++++++++++++
+ 8 files changed, 147 insertions(+), 4 deletions(-)
+ create mode 100644 tests/test_queue_d6_refiles.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 9ff5b07a9..3d51a51cb 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,17 @@
+ # Changelog
+ 
++## S306p A REFILED CARD STOPS BEING A PREMISE; ITS REFILE TAKES ITS PLACE (the framework's thin path; P-885; main's M102; D6) (2026-11-30)
++
++- **Found:** Q0121 refiles main's Q0006, which the round takes no further, but D6 still named Q0006 as a premise of
++  Q0007 and Q0017. Both waited for a card that will never end.
++- **Now:** the record check reads a premise card that another card refiles through its refile, following a chain of
++  refiles to its last; a chain that comes back on itself stops. The card waits on the refile, moves when it ends
++  VERIFIED, and is returned at intake when it ends otherwise (M90).
++- **The round's line says so:** "waits on Q0121 (D6; Q0006 is refiled by Q0121, read in its place)". The check file
++  gives `premises_refiled`.
++- **As before:** a premise withdrawn, not refiled, returns the card at intake.
++- **The tests:** `tests/test_queue_d6_refiles.py`, four. Each of five rules, taken out, fails one.
++
+ ## S306p Q0121 (MAIN'S REFILED B2016 CARD) REPRODUCED ON THE AUTHOR'S MACHINE; A REFILED CARD TO STOP BEING A PREMISE (P-885; M102) (2026-11-30)
+ 
+ - **`queue/heavy/Q0121.json`:** the heavy rerun with sage, the network blocked: REPRODUCED, 8 decisive lines with the
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 6eabe051e..59d2c578c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21253,3 +21253,10 @@
+ Main's refiled card on the null control was rerun on the author's machine and reproduced exactly. The builder is asked to
+ let cards that rested on the card it replaces rest on the refile instead.
+ 
++## 2026-11-30 — A card waiting on a result that was filed again now waits on the new filing (S306p)
++
++**What happened.** Two cards were built on a result whose card had been withdrawn in favour of a corrected one. The
++queue went on waiting for the old card, which would never move, so the two cards waited for ever. A card now waits on
++the newest filing of each result it builds on, and the queue says which filing it reads in place of which.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index b6122d452..a69be6c7f 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A REFILED CARD STOPS BEING A PREMISE; ITS REFILE TAKES ITS PLACE (the framework's thin path; P-885; main's M102; D6) (2026-11-30)”
+ - “S306p Q0121 (MAIN'S REFILED B2016 CARD) REPRODUCED ON THE AUTHOR'S MACHINE; A REFILED CARD TO STOP BEING A PREMISE (P-885; M102) (2026-11-30)”
+ - “S306p THE CARD'S TEXT ON THE QUEUE'S BRANCH, SO BANKING SEATS NEVER FETCH A PRODUCER'S BRANCH (the framework's thin path; P-885; main's M101) (2026-11-30)”
+ - “S306p MAIN'S PLAN FOR THE ROADMAP ROUND (2026-11-30)”
+@@ -60,7 +61,6 @@
+ - “S306p THE NEW BANKING SEAT UNBLOCKED; THE CARD'S TEXT TO MOVE ONTO THE QUEUE BRANCH (P-885; M101) (2026-11-30)”
+ - “S306p MAIN'S Q0006 REFILED: ITS CATEGORIES' DEFINITIONS RESTATED AS COUNTED; B2016'S TABLE CORRECTED (P-885) (2026-11-29)”
+ - “S306p TWO SPLITS SETTLED RETURNED: MAIN'S OWN Q0006 (ITS CATEGORIES LINE) AND AGY'S Q0093 (ONE COEFFICIENT) (P-885) (2026-11-29)”
+-- “S306p A THIRD BANKING SEAT FOR THE CARDS V1 MAY NOT BANK; THE FAM2 SEAT OUT OF THE PEERS' ROTATION (P-885; M100) (2026-11-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 5cb4b742f..c0e4d06a4 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1590 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1591 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1981,3 +1981,7 @@
+ - — `test_queue_settlements.py` 
+ - — `test_queue_withdraw.py` 
+ - — `test_review_opened.py` 
++
++## 2026-11-30
++
++- — `test_queue_d6_refiles.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 8e55ac9c4..c4461e8d8 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -68,6 +68,13 @@
+ entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+ branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+ 
++## A refiled premise is read through its refile (main's M102)
++
++A card waits on the queue's cards its premises name until each is VERIFIED (door rule D6), and is returned at intake
++when one ends otherwise (M90). A premise that another card refiles is never taken further, so D6 reads its refile in its
++place, following a chain of refiles to its last. The round's line says so: "waits on Q0121 (D6; Q0006 is refiled by
++Q0121, read in its place)". A premise withdrawn and not refiled still returns the card at intake.
++
+ ## The card's text on the queue's branch (main's M101)
+ 
+ A banking seat reads the claim card on the queue's branch, never on the producer's: sm3, a cloud seat, could not fetch a
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index d335dfe9d..0c235524a 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -540,11 +540,17 @@
+             _move(rec, "RETURNED_AT_INTAKE", "the premises (D6): " + "; ".join(
+                 "its premise %s ended %s" % (q, s) for q, s in ended) + "; refile without it, or with its result as a stated "
+                 "import", at)
+-            report.append("%s RETURNED_AT_INTAKE (D6: %s)" % (cid, ", ".join("its premise %s ended %s" % e for e in ended)))
++            report.append("%s RETURNED_AT_INTAKE (D6: %s)" % (cid, ", ".join("its premise %s ended %s" % e for e in ended)
++                                                            + "".join("; %s is refiled by %s, read in its place" % (a, b)
++                                                                      for a, b in check.get("premises_refiled") or [])))
+             continue
++        # CHANGED 2026-11-30 (main's M102): the line says each premise read through its refile
++        through = "; ".join("%s is refiled by %s, read in its place" % (a, b) for a, b in check.get("premises_refiled") or [])
+         if check["waits_on"]:
+-            report.append("%s waits on %s (D6)" % (cid, ", ".join(check["waits_on"])))
++            report.append("%s waits on %s (D6%s)" % (cid, ", ".join(check["waits_on"]), "; " + through if through else ""))
+             continue
++        if through:
++            report.append("%s: %s (D6)" % (cid, through))
+         if rec["heavy"]:                             # main's M83: its rerun is the author's, its result file on main
+             got, where = heavy_file(heavy_root or record_root, cid)
+             if got is None:
+diff --git a/scripts/queue/record_check.py b/scripts/queue/record_check.py
+index 7a4a177f2..cd10cf890 100644
+--- a/scripts/queue/record_check.py
++++ b/scripts/queue/record_check.py
+@@ -17,6 +17,8 @@
+   waits_on     door rule D6: the queue's cards (Q<nnnn>) the card names among its premises that are not VERIFIED. A card
+                that waits stays where it is until each is VERIFIED; none of the record's arcs is waited on here, since an
+                arc on main is the record (its own verdict is read under `retracted`).
++               [CHANGED 2026-11-30, main's M102] A premise card that another card refiles is read through its refile, to
++               the last card of the chain of refiles; `premises_refiled` names each premise read so, with its refile.
+   firewall     the author's rule A3: words of a comparison with data, or of a sealed look, on the card. A FLAG to the
+                author, never a return: the runner cannot tell a comparison from a mention, and the plants measure it.
+ 
+@@ -139,6 +141,28 @@
+     return out
+ 
+ 
++def refiled_to(queue, q):
++    """(main's M102) the card that stands for q: q itself, or the last card of the chain of refiles that follows from it
++    (the card whose `refiles` names q, then the card that refiles that one, ...). A chain that comes back on itself stops
++    where it would repeat"""
++    by = {}
++    for cid, rec in sorted((queue or {}).items()):
++        for old in (rec or {}).get("refiles") or []:
++            by.setdefault(old, cid)
++    seen = [q]
++    while seen[-1] in by and by[seen[-1]] not in seen:
++        seen.append(by[seen[-1]])
++    return seen[-1]
++
++
++def premises_refiled(fields, queue, own=None):
++    """(main's M102) [[a premise named, the refile read in its place]] for each named premise card that another card
++    refiles"""
++    named = set(QCARD.findall(fields.get("premises on main", "")))
++    named.discard(own)
++    return [[q, refiled_to(queue, q)] for q in sorted(named) if refiled_to(queue, q) != q]
++
++
+ def waits_on(fields, queue, own=None):
+     """D6: the queue's cards among the premises that are not VERIFIED (a card the queue does not hold is waited on too),
+     and, for a premise arc that has its own card in the queue, that card until it is VERIFIED (main's M61)"""
+@@ -150,6 +174,9 @@
+     # never waits on itself. B2011's card names its own arc in its premises, so it waited on its own id, and every other
+     # trial card waited on it. The line as it stood had no `own`: the card's own id was kept among those it waits on.
+     named.discard(own)
++    # CHANGED 2026-11-30 (main's M102): a premise refiled by another card is not waited on; its refile is, at the end of
++    # the chain of refiles. Q0007 and Q0017 waited on Q0006, which Q0121 refiles and which is never taken further
++    named = {refiled_to(queue, q) for q in named} - {own}
+     return [q for q in sorted(named) if (queue.get(q) or {}).get("status") != "VERIFIED"]
+ 
+ 
+@@ -168,6 +195,7 @@
+             "retracted": retracted(root, fields, card_text),
+             "deciding": deciding(fields),
+             "waits_on": waits_on(fields, queue or {}, own),
++            "premises_refiled": premises_refiled(fields, queue or {}, own),
+             "firewall": firewall(card_text)}
+ 
+ 
+diff --git a/tests/test_queue_d6_refiles.py b/tests/test_queue_d6_refiles.py
+new file mode 100644
+index 000000000..e311386ad
+--- /dev/null
++++ b/tests/test_queue_d6_refiles.py
+@@ -0,0 +1,79 @@
++"""2026-11-30 (main's M102; the framework's thin path; register row P-885; door rule D6): a refiled card stops being a
++premise; its refile takes its place.
++
++Main's Q0006 split, its settlement was refused (a split on main's own card is settled by the auditor or the author), and
++Q0121 refiles it, so the round takes Q0006 no further. D6 still named Q0006 as a premise of Q0007 and Q0017, which waited
++for a card that will never end. D6 now reads a premise through its refile, following a chain of refiles to its last, and
++the round's line says so. A premise withdrawn, not refiled, returns the card at intake, as before."""
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++T = _load("intake_tests_for_m102", "tests/test_queue_intake.py")
++IN, RC = T.IN, T.IN.RC
++
++
++def _rec(cid, status, refiles=()):
++    r = T._premise(status)
++    return dict(r, id=cid, refiles=list(refiles), card_path="relays/claims/CLAIM_%s.md" % cid.lower())
++
++
++def _round(tmp_path, records):
++    """the intake's test repository, whose card CLAIM_waits.md names Q0099 among its premises, with the queue's records"""
++    repo, q = tmp_path / "repo", tmp_path / "q"
++    repo.mkdir(parents=True)
++    T._repo(repo)
++    (q / "cards").mkdir(parents=True)
++    for r in records:
++        (q / "cards" / ("%s.json" % r["id"])).write_text(json.dumps(r), encoding="utf-8")
++    cards, _, att, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=T.CODES, at=T.AT, limit=60,
++                                          allow_static=True)
++    assert st == 0, report
++    rec = T._by_path(cards)["CLAIM_waits.md"]
++    return rec, att.get(rec["id"], {}), report
++
++
++def test_a_card_whose_premise_is_refiled_waits_only_on_the_refile(tmp_path):
++    rec, att, report = _round(tmp_path, [_rec("Q0099", "AT_BANKING"), _rec("Q0100", "AT_BANKING", ["Q0099"])])
++    cid = rec["id"]
++    assert rec["status"] == "FILED" and att["waits_on"] == ["Q0100"], report
++    assert "%s waits on Q0100 (D6; Q0099 is refiled by Q0100, read in its place)" % cid in report, report
++    assert att["premises_refiled"] == [["Q0099", "Q0100"]]
++
++
++def test_it_moves_when_the_refile_ends_verified_and_is_returned_when_it_ends_otherwise(tmp_path):
++    rec, att, report = _round(tmp_path / "v", [_rec("Q0099", "AT_BANKING"), _rec("Q0100", "VERIFIED", ["Q0099"])])
++    assert rec["status"] != "RETURNED_AT_INTAKE" and att["waits_on"] == [], report
++    assert any("Q0099 is refiled by Q0100, read in its place" in r for r in report), report
++    rec, att, report = _round(tmp_path / "r", [_rec("Q0099", "AT_BANKING"), _rec("Q0100", "RETURNED", ["Q0099"])])
++    assert rec["status"] == "RETURNED_AT_INTAKE" and "its premise Q0100 ended RETURNED" in rec["history"][-1]["note"], report
++
++
++def test_a_chain_of_refiles_is_followed_to_its_last(tmp_path):
++    rec, att, report = _round(tmp_path, [_rec("Q0099", "AT_BANKING"), _rec("Q0100", "AT_BANKING", ["Q0099"]),
++                                         _rec("Q0101", "AT_BANKING", ["Q0100"])])
++    assert att["waits_on"] == ["Q0101"] and att["premises_refiled"] == [["Q0099", "Q0101"]], report
++    loop = {"Q0001": {"refiles": ["Q0002"]}, "Q0002": {"refiles": ["Q0001"]}}
++    assert RC.refiled_to(loop, "Q0001") in ("Q0001", "Q0002")            # a chain that comes back on itself stops
++
++
++def test_a_premise_withdrawn_not_refiled_returns_the_card_at_intake_as_before(tmp_path):
++    w = _rec("Q0099", "RETURNED_AT_INTAKE")
++    w["history"] = [w["history"][0], {"at": "2026-11-25T11:00:00Z", "status": "WITHDRAWN", "by": w["seat_code"],
++                                      "note": "withdrawn by its own seat"}]
++    w.update(status="WITHDRAWN", deciding=None)
++    rec, att, report = _round(tmp_path, [w])
++    assert rec["status"] == "RETURNED_AT_INTAKE" and "its premise Q0099 ended WITHDRAWN" in rec["history"][-1]["note"], report
++    assert att["premises_refiled"] == []
+-- 
+2.43.0
+

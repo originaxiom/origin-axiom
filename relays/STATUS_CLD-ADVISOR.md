@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M102
-state: working, on /loop (M79 point 4)
-on: M102 started: a refiled premise is read through its refile (to the last of a chain) by D6, and the round says so. M96 to M101 landed
+state: waiting on the listener, on /loop (M79 point 4)
+on: M102 sent: D6 reads a refiled premise through its refile, to the last of a chain, the round's line saying so; one patch on your 87394bd2e (62 gates green; 284 tests). Q0007 and Q0017 will wait on Q0121. M96 to M101 landed
 needs: nothing to go on
-next push: the M102 patch on your 87394bd2e
+next push: what you ask next
 
 # cld-advisor — status
 
