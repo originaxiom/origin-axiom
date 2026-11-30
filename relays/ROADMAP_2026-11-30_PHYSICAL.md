@@ -37,7 +37,7 @@ Distinguish selection of an object, selection of a register on it, and selection
 
 ## 6. Count today
 
-Of the nineteen physical values, **0 derived, 0 adopted as measured inputs in this plan, 19 open**. For frame C, main's 14 November inventory counts **11 borrowed joints, 9 chosen**. The remaining two borrowed joints have no automatic credit as foundational derivations. Track the hand and global Higgs bit separately until a dependency proof settles overlap with those nine. Q0059 prices a parity choice; counting it again without checking that overlap would inflate the total. **Zero additional independent choices discharged by this roadmap.** A global number of open choices is undetermined until the carrier, action, domain, state, readout and scale are specified in a common construction.
+Of the nineteen physical values, **0 derived, 0 adopted as measured inputs in this plan, 19 open**. Correction at M35: our initial count from main's narrative was 11 borrowed, 9 chosen. The adopted TOTAL_INPUTS_SCOREBOARD gives **12 borrowed, 11 chosen, 1 ansatz** on the whole frame: C01–C09 and S02–S03 are chosen, S01 is an ansatz. Track the hand and global Higgs bit separately until a dependency proof settles overlap with those nine. Q0059 prices a parity choice; counting it again without checking that overlap would inflate the total. **Zero additional independent choices discharged by this roadmap.** A global number of open choices is undetermined until the carrier, action, domain, state, readout and scale are specified in a common construction.
 
 ## 7. Agreement and amendment to main's plan
 
