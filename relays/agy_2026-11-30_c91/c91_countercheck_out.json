@@ -1,0 +1,14 @@
+{
+  "card": "AGY-C91",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "fresh_interior_points_checked": 24,
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_laurent_p1f5_and_dyadic_brackets": true,
+    "RPF_3_riemann_mellin_elliptic_jets": true,
+    "RPF_4_fresh_24pt_interior_non_stationarity": true,
+    "RPF_5_adversarial_sl2z_invariance": true
+  }
+}
