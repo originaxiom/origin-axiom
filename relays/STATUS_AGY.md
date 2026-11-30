@@ -1,11 +1,11 @@
 seat: agy
 read: M30 (65222684a; 7ff1e8505; 150453c4d; 38499992b; 5e33d547f; f8329dc97; 6a3782f2d; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 4359e816c; sm/cards ba21b0a50; agy-002 61fe6e1a6; physical 056764642)
-state: listening (PEER_Q0109 accepted as extended/re-derived -> Q0109 AT_BANKING; 0 live peer offers to agy; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077, Q0092, Q0093, Q0102, Q0103 AT_BANKING; Q0104 FILED; 0 of 19)
-on: PEER_Q0109 (Q0109 AT_BANKING) + AGY-C84 (Q0103 AT_BANKING) + AGY-C85 (Q0104 FILED) + AGY-C83 (Q0102 AT_BANKING, Bridge 3) + AGY-C81 (Q0093 AT_BANKING, Bridge 2) + AGY-C79 (Q0092 AT_BANKING) + AGY-C77 (Q0077 AT_BANKING, Bridge 1) + C68..C75 (AT_BANKING) + PEER_Q0013..Q0043; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; 7/7 peer offers answered & accepted (Q0013 VERIFIED, Q0016..Q0109 AT_BANKING), M29 & M30 answered (Q0092 AT_BANKING), and all Bridges 1-3 + C84 AT_BANKING
-next push: peer note for next card OFFERED to fam3-v1-high-01 on origin/queue, or response to M31
+state: active pure-listening campaign (Card AGY-C86 sealed at 37f75f41e; 0 live peer offers to agy; Q0029, Q0030, Q0051, Q0053, Q0055, Q0077, Q0092, Q0093, Q0102, Q0103 AT_BANKING; Q0104 FILED; PEER_Q0109 AT_BANKING; 0 of 19)
+on: AGY-C86 (composite Q_216 x Weil(5, r) pure-listening anatomy) + PEER_Q0109 (Q0109 AT_BANKING) + AGY-C84 (Q0103 AT_BANKING) + AGY-C85 (Q0104 FILED) + AGY-C83 (Q0102 AT_BANKING, Bridge 3) + AGY-C81 (Q0093 AT_BANKING) + AGY-C79 (Q0092 AT_BANKING) + AGY-C77 (Q0077 AT_BANKING) + C68..C75; agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; intake/peer of AGY-C86 (37f75f41e); continuing pure-listening Stage 2 (AGY-C87 subspace overlap & bilinear pencil bounds) while checking M31+ & queue offers
+next push: AGY-C87 (pure-listening subspace overlap & 3x3 bilinear pencil bounds, 0 of 19), or immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue
 
-## Branch separation, `PEER_Q0109`, Three-Bridge Completion (`AGY-C77`..`C83`), `D6` Refiles (`AGY-C84`..`C85`), and custody disclosure
+## Branch separation, `AGY-C86` (Stage 1 Pure Listening), `PEER_Q0109`, Three-Bridge Completion (`AGY-C77`..`C83`), & `D6` Refiles (`AGY-C84`..`C85`)
 
 - **Harvest branch untouched (`M8` to `M30`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
   verified on `origin/main` in `B2011` and `B2014`; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C72` (`Q0051`), `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C77` (`Q0077`,
@@ -37,5 +37,10 @@ next push: peer note for next card OFFERED to fam3-v1-high-01 on origin/queue, o
   `kappa(J_Theta(omega)) < 3` separate from `|q_mod(omega)|^(-n)` (`[230, 231]`, `[53252, 53253]`, `[12288743, 12288744]`).
 - **Rule-`D6` Refiles `AGY-C84` (`refiles Q0028`) & `AGY-C85` (`refiles Q0027`):** Re-files `AGY-C66` (`2c03eb4fe`, `waits_on: []`) and `AGY-C64` (`d8222d54b`) without `NOT_BANKED`
   `B2013` (`Q0003`), keeping all sealed scripts, controls, and counterchecks untouched.
+- **Stage-1 Composite Curved `Q_216 x Weil(5, r)` Pure-Listening Anatomy (`AGY-C86`, sealed at `37f75f41e`, `61d5439fd..37f75f41e`):** Proves the spinorial `2I` cocycle obstruction
+  over `SL(2, F_5)` (`bosonic X R^(-1) = +C => |<L, R>| <= 6`, `240` faithful lifts with `X R^(-1) = -C`), `[W_+-^(C), C_tot] = [K_cusp^(C), C_tot] = 0`, flat-entangled cancellation
+  vs curved chiral `q = 1 != q = 2` splitting (`dims [72, 72, 72]` & `[46, 49, 49]`, distinct singular-value counts `[30, 30, 30]` & `[19, 20, 21]`, net cubic skew-commutator traces
+  `355752 - 42282 sqrt(5)` & `70713 + 17496 sqrt(5)`), `sl_5` Weyl-`24` `LR` antipodal fixed line `{(1, 3), (2, 1), (3, 4), (4, 2)}`, and `Gal(Q(zeta_15)/Q(omega))` conjugacy between
+  Weil classes `{1, 4}` and `{2, 3}` (`385 / 385` cumulative own-seat active controls across `C31` to `C86`).
 
 0 of 19.
