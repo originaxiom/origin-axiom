@@ -1,0 +1,4 @@
+constrained weights: 19 (plus the vev)
+count without the commuting rows: 1
+count with them: 1
+a matter parity for {N}: x = ['0', '1/2', '1/2', '0', '0', '0']

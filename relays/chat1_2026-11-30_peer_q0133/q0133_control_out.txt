@@ -1,0 +1,20 @@
+DECISIVE: F1 roots 5002, weights 0: False
+DECISIVE: F2 psi [Fraction(4, 1), Fraction(3, 1), Fraction(5, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)] (values {-2: 10, 1: 16, 4: 1}), w_N [(1, 0, 0, 0, 0, 0)]; w_nu^c [(1, -1, 0, 0, 0, 0)], chi [Fraction(0, 1), Fraction(5, 1), Fraction(3, 1), Fraction(6, 1), Fraction(4, 1), Fraction(2, 1)]; w_e^c [(1, 1, 0, -1, 0, 0)], Y ['0', '0', '-1/2', '-1', '-2/3', '-1/3']; eta ['5', '15/2', '17/2', '12', '8', '4'], at nu^c and N -5/2, 5; eta/5 - ((3/5) Y - e_3/2) = ['1', '3/2', '5/2', '3', '2', '1']: False
+  Q: 6 weights, (Y, psi, chi, eta) = (1/6, 1, -1, 1/2)
+  u^c: 3 weights, (Y, psi, chi, eta) = (-2/3, 1, -1, 1/2)
+  e^c: 1 weights, (Y, psi, chi, eta) = (1, 1, -1, 1/2)
+  d^c: 3 weights, (Y, psi, chi, eta) = (1/3, 1, 3, 7/2)
+  L: 0 weights, (Y, psi, chi, eta) = (1/2, 1, 3, None)
+  nu^c: 1 weights, (Y, psi, chi, eta) = (0, 1, -5, -5/2)
+  H_u: 2 weights, (Y, psi, chi, eta) = (1/2, -2, 2, -1)
+  D: 3 weights, (Y, psi, chi, eta) = (-1/3, -2, 2, -1)
+  H_d: 2 weights, (Y, psi, chi, eta) = (-1/2, -2, -2, -4)
+  Dbar: 3 weights, (Y, psi, chi, eta) = (1/3, -2, -2, -4)
+  N: 1 weights, (Y, psi, chi, eta) = (0, 4, 0, 5)
+DECISIVE: F3 the 27 split into main's eleven multiplets with their counts False; L and H_d share (Y, eta) False: False
+  lattice basis of V_5 cap Z^6: [(2, 3, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 1)]
+DECISIVE: F4 residual orders {'V_5 {nu^c}': 1, 'V_5 {N}': 4, 'V_5 {nu^c, N}': 1, 'V_6 {nu^c}': 1, 'V_6 {N}': 2, 'V_6 {nu^c, N}': 1}: False
+DECISIVE: F5 matter parities {'V_5 {nu^c}': 0, 'V_5 {N}': 1, 'V_5 {nu^c, N}': 0, 'V_6 {nu^c}': 0, 'V_6 {N}': 1, 'V_6 {nu^c, N}': 0}: False
+DECISIVE: F6 stabilisers {'nu^c': (44, 4, 40), 'N': (44, 4, 40), 'nu^c, N': (23, 3, 20)}; w_N - w_nu^c = (0, 1, 0, 0, 0, 0) a root's labels True: False
+DECISIVE: F7 the E5 census: 32 vectors, 4 commuting, 1 hits: False
+CONTROL: plants ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7']; each planted check fails: True (results {'F1': False, 'F2': False, 'F3': False, 'F4': False, 'F5': False, 'F6': False, 'F7': False})
