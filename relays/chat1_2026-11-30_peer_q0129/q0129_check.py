@@ -88,7 +88,7 @@ PRES = {"m004": ("aaabABBAb", "ab", "aBAbABab"),
         "s850": ("aBabbaabAbaabbaBabb", "bbaab", "AbabAB"),
         "m003": ("abAAbabbb", "ABABB", "ABAbab")}
 SIX = ["m004", "m266", "s136", "s447", "s560", "s850"]
-SNAP_SHA = None                                           # set below from q0129_extract.py's committed output
+SNAP_SHA = "42c492d6693e68ad70cf557e5fce564e040ecc665fa92a492a9120b433ff7ab0"
 
 
 def say(text):
