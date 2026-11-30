@@ -205,18 +205,13 @@
    ]
   },
   "V2": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the seat's own run exited 1: a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, not by the exit (queue/README.md)"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive script exited with 1: [\"subprocess.CalledProcessError: Command '['git', 'show', '88a1e94745efd703a4768d8e8324651774cfce56:frontier/B1785_the_slope_sets_the_exponents/verification/exponents.json']' returned non-zero exit status 128.\"]",
-     "the decisive lines are 2 with hash 5dd6465888c07267; the card says 5 with 6bfa0b4f85975369"
-    ],
-    "commit": "116d565415644b027a89ad8bb5501a79d8350a00",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "34c406e6ae2e6f06ed056e02954292c8b6f05f50",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -227,12 +222,13 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 1.4,
-    "output_sha256": "0b278b60937821c7",
+    "seconds": 1.1,
+    "output_sha256": "25b348a2f18a0ff6",
     "decisive": {
-     "lines": 2,
-     "sha256": "5dd6465888c07267"
-    }
+     "lines": 5,
+     "sha256": "6bfa0b4f85975369"
+    },
+    "control_exit": 1
    },
    "key": [
     "3d812530d39cd64ca0f4f049fb69bf79481f7cc7",
@@ -240,8 +236,18 @@
     "76b40133d9812ff8b106e8cc3fc8e3f20672e17b",
     "2026-11-29T23:46:55Z",
     "sandbox",
-    null
-   ]
+    "5354231987f9aff8f166dad0a919039c8d4785b9"
+   ],
+   "corrected": {
+    "commit": "34c406e6ae2e6f06ed056e02954292c8b6f05f50",
+    "script": {
+     "path": "relays/claims/banking/code/sm2_Q0109_cone_tree.py",
+     "sha256": "4915168acc2ff882",
+     "run_as": "python3 relays/claims/banking/code/sm2_Q0109_cone_tree.py",
+     "control": "python3 relays/claims/banking/code/sm2_Q0109_cone_tree.py --control"
+    },
+    "reason": "only how the pinned input is read changed: B1785's exponents.json (SHA-256 541552c89269f6bc) is read from the working tree, where the same blob is, and checked by its hash, in place of git show of main's commit, which the runner's sandbox cannot run; output and control are byte-identical to the sealed script's, and the decisive lines hash 6bfa0b4f85975369 as the sealed verdict declares"
+   }
   }
  }
 }
