@@ -1,0 +1,3 @@
+  k = 6: 4000 words, 234 collisions (40 used), 0 not in K_k (dropped), rank 5 from the samples, 5 after closure under C and S; translations True, True; 1.3 s
+  control: k = 6 gives 5 (exact 7): False
+  k = 7: 90000 words, 543 collisions (40 used), 0 not in K_k (dropped), rank 5 from the samples, 5 after closure under C and S; translations True, True; 33.3 s
