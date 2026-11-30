@@ -1,0 +1,19 @@
+{
+  "card": "Q0121",
+  "card_commit": "9128408f22a7486872d2ccbfbe5284bc403b24cc",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [1, 2, 3, 4, 5, 6, 7, 8],
+  "script": {
+    "path": "relays/claims/peer/peer_q0121/verify_q0121.py",
+    "sha256": "a4770d5a3b3cc462",
+    "depends": ["the standard library", "python-flint"],
+    "run_as": "python3 relays/claims/peer/peer_q0121/verify_q0121.py",
+    "control": "python3 relays/claims/peer/peer_q0121/control_q0121.py"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "e34e8996b59dc3b5"
+  },
+  "note": "Independently re-derived all 8 decisive claims of Q0121 from scratch in pure Python + python-flint (zero GAP or Sage imports, zero shared code, zero float/complex literals) and proved three exact extensions discharging its external CAS dependency and missing second computation: (E1) enumerated all 45 subgroup conjugacy classes of G_3 (mod 27, order 216, 270 total subgroups) and all 100 classes of G_4 (mod 81, order 1944, 1810 total subgroups) directly via generator closure and right-transversal normalizer orbits (|Cl(H)| * |N_G(H)| == |G|), verifying every coset space's (p_neutral, S) both on right cosets Hx and via a second independent left-coset xH characteristic-polynomial route (P_total(x) == p_neutral(x) S(x)^2), confirming [4, 10, 31] at mod 27 (|H| in [3, 9, 12, 36], cat (c) = 2 empty-charged + 29 unpaired) and [8, 28, 64] at mod 81 (|H| in [3, 9, 12, 27, 36, 81, 108, 324], cat (c) = 2 empty-charged + 62 unpaired), with <C> in (a) at both levels; (E2) proved across all 145 classes that Category (a) holds iff |Fix_{G_k/H}(C)| == 3 (explaining why 4 of 8 <C>-overgroups at mod 27 and 4 of 12 at mod 81 fall in (c): H merges C-fixed cosets to counts [1, 1, 2, 2]) and Category (b) holds iff (d_1 > 0 and rho|_H == 1) (all 10 + 28 satisfying p_neutral(2x)/2^d_0 == S(x), verified constructively on all 38 spaces via U_rho(3 P_0 W_6) == 2(3 P_2 W_6)U_rho over Z[omega]); and (E3) extended to the curved mod-243 Markoff quotient Q_216 = O_243 / K_27 (216 pts, |G(Q_216)| = 648, 66 classes = [6, 19, 41]), proving Q_216 satisfies exact Category (a) halving (d_0 = 74, d_1 = 71, |Fix(C)| = 3) and both iff laws across all 66 classes."
+}
