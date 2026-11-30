@@ -1,0 +1,9 @@
+DECISIVE: 576 exact-order-30 points; ord(M) = 60; min_cover_deg = 12, fixing 96 points, equal to P96 (96): True; 8 orbits of lengths [12], seeds as stated: True
+DECISIVE: |<W(T), W(S)>| = 48, modulo +-I_3 24; ord W(M) = 3, W(M) in the group: True
+DECISIVE: SL(2, Z) covariance at t = 23/100 + 147i/100, L frozen, on 3 points of Orbit 0 in the three sectors, to 1e-28 with the phase fitted; the readings that hold, per gamma: {'T': ['p gamma^-1, W'], 'S': ['p gamma^-1, W', 'p gamma^-1, W^T', 'p gamma, W', 'p gamma, W^T']}
+DECISIVE: Orbit 0: the nodes tau(ln phi) = 1 + i and tau(3 ln phi) = (3 + i)/2: True; orb0_ckm_diag = 0.98344, up_r = sv_0/sv_2 = 0.20276 (> 0.20: True)
+   against the card's 0.98344 and 0.20276 (to 5 digits): (True, True)
+DECISIVE: inversion p -> -p pairs the orbits as [(0, 2), (1, 6), (3, 4), (5, 7)]; (sv_0/sv_2, sv_1/sv_2) agree within the pairs to 1e-25 (up, down): True
+DECISIVE: m004 relator on the Riley matrices: True; 8^3_4 (relator and p_l on the sheets: True) cusp (sheet rep, degree) [(0, 1), (1, 2), (2, 2)], degrees [1, 2, 2]: im_tau_F = ['2*sqrt(3)', 'sqrt(3)', 'sqrt(3)'], spin traces rho_0 [[-2, -2], [2, -2], [2, -2]], rho_1 [[2, -2], [2, -2], [2, -2]], exponential decay on all three: True; hol_orders [ord W(M), ord W(M)^2] = [3, 3]
+NOT COMPUTED: the 72-matrix Haar scrambling (an invariance of the construction), and the 8-orbit shell value 0.51448 (not defined on the card)
+RESULT: P96 holds, cube holds, covariance holds, Floquet holds, Floquet values holds, inversion holds, 8^3_4 holds

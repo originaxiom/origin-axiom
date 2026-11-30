@@ -302,3 +302,4 @@ Q0126: EXPECT fab39740; script and outputs (static check passed; hash the same w
 Q0129: EXPECT 43983116; script and outputs (static check passed; pure Python); SEAL; verdict (ACCEPT) held.
 Q0131: EXPECT cb4c32f4; script and outputs (static check passed; exact); SEAL; verdict (RETURN) held.
 Q0128: EXPECT 699da007; script and outputs (static check passed); SEAL; verdict (RETURN) held.
+Q0125: EXPECT dc35fb71; script and outputs (static check passed; mpmath only); SEAL; verdict (ACCEPT) held.
