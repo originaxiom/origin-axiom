@@ -1,0 +1,24 @@
+{
+ "card": "Q0042",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own exact code (fractions, standard library, sharing nothing with the producer's) recomputes the card's decisive facts from its definitions: there are 266 lines of order at most 12 (36 of order 10); K = {(2/5, b) : b = 1/10, 3/10, 1/2, 7/10, 9/10} is exactly one orbit of <T, -I> under the row convention T(a, b) = (a, b - a); K's closure under the units of Z/10 has 10 lines, K together with K' = 3K = {(1/5, odd/10 or 1/2)}; the least level at which (L, e) = (-3, 6) is not (Q, d) = (1, 2) transposed is 10; Pi selects exactly K and Pi_inv selects K and K'. The card's negative is stronger on my route than as filed: since a unit-invariant rule selects a unit-closed set, and K's unit closure is larger than K, no unit-invariant rule whatever selects exactly K, so the result does not depend on the twelve rules of B1934 being complete (K5, K9: the negative holds against the definition of unit-invariance, not a family of forms). What the card adds beyond this mathematics is stated within its scope and I did not check it: that no unit-invariant object on the record fixes the 2/5-over-1/5 bit (so the label CHOSEN), that order 10 rests on a minimality postulate, and the frame-C reading of a line as a cusp, which rests on SM-C23 (queue card Q0038), a premise the card names; my verdict on that reading is conditional on it. The control plants the column convention T(a, b) = (a - b, b), under which K is not one cusp; the check registers it and exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0042/check.py",
+  "sha256": "d05176c325eaba5d",
+  "run_as": "python3 relays/sm3_bank/Q0042/check.py",
+  "control": "python3 relays/sm3_bank/Q0042/check.py --control",
+  "depends": [
+   "the standard library"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "2536a3aa80ac6f88"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

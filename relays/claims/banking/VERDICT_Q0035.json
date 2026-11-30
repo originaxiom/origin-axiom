@@ -1,0 +1,24 @@
+{
+ "card": "Q0035",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own exact code (standard library; rho_T's generators as monomial matrices over the 24th roots of unity, sharing nothing with the producer's) recomputes every item of the card's list of failures from its definitions: G_T = <rho_T(t), rho_T(s)> has order 96 and its scalars are exactly mu_4; for I-31 (all s_f = +1) the QCD exponent is 12, m = 12 and the Dedekind condition 6 K_W = m mod 24 gives K_W = 2 mod 4; I-31's restricted phase zeta^(3 sum w_G s_f) is trivial on Z = mu_4 for SU(3), SU(2) and gravity; F_S's cubic for I-31 is A = 16, not 0; and the SM group (omega^a, (-1)^b, e^(2 pi i x 6Y)), searched over x in (1/1440)Z, realises no nontrivial uniform scalar on the six fields for any of the 64 dictionaries once nu^c is present (its phase is 1), nor for I-31 without nu^c. Over the 64 dictionaries, as information: 16 are SU(3)^2-free, the SU(2)^2 exponents take only 6, 12 and 18 (none free), 4 of the 16 are gravity-free, 8 are free on Z in all three channels, and 4 are cubic-free. Not recomputed, and the verdict is conditional on them as the card's premises: frame C's Higgs representation rho_H (B1974) and the identification of the frames F_all, F_c and F_S with the record's (B1689), and the discrete anomaly criterion the card imports; the card's reading that I-31 stays priced per frame is its interpretation of these facts. The control plants chi_eta^20 for chi_eta^21, which puts scalars of order 3 and 6 into the image; the check registers it and exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0035/check.py",
+  "sha256": "7c2c489cce94b08e",
+  "run_as": "python3 relays/sm3_bank/Q0035/check.py",
+  "control": "python3 relays/sm3_bank/Q0035/check.py --control",
+  "depends": [
+   "the standard library"
+  ]
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "78393b7da71e787a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

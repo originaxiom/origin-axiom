@@ -1,0 +1,25 @@
+{
+ "card": "Q0037",
+ "card_commit": "1c5b13d0ae6b63239276b9720844d7cc9a5d8d6c",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own exact code (standard library and sympy; E6's Cartan matrix in Bourbaki's numbering, the 27 as the Weyl orbit of omega_1, and the charges solved as Cartan directions, sharing nothing with the producer's) recomputes the card's decisive facts: the 27 splits into the eleven fields with the expected multiplicities, and eta = (3 chi - 5 psi)/4 is -2 on Q, u^c, e^c, 1 on d^c, L, H_d, Dbar, -5 on nu^c and N, and 4 on H_u, D, so nu^c and N are equal under eta; the residual discrete group (the index of the integer points' image under the vev pairings) is of order 1 in V5 = V_SM + R eta for the vev sets {nu^c}, {N} and {nu^c, N}, and also in the full Cartan; exp(2 pi i eta/5) lies in the SM torus (eta/5 in V_SM + Z^6, tested against the saturated integer annihilator of V_SM); no matter parity exists in SM x U1-eta, because L and H_d pair identically with all of V5; and the compact stabilisers are of dimension 45 and rank 5 (Spin(10), 40 roots) for one singlet vev and 24 and rank 4 (SU(5), 20 roots) for both as the intersection of the two stabilisers. The instrument was checked to register a nontrivial case: on the eta-line alone the residual is of order 5, and exp(2 pi i eta/7) is not in the SM. As information, the E5 mod-2 census gives 16 elements, 2 commuting with SU(3) x SU(2), and no matter parity. The verdict is conditional on the card's hypothesis that the closing's centraliser is connected, which I did not compute, and on the field names being fixed by (psi, chi, 6Y) as normalised here; the card's reading of P-614 and the GENESIS line is not checked. The control plants eta with the wrong sign of psi, which separates nu^c and N; the check registers it and exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0037/check.py",
+  "sha256": "3cd65fdabe3001a8",
+  "run_as": "python3 relays/sm3_bank/Q0037/check.py",
+  "control": "python3 relays/sm3_bank/Q0037/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 15,
+  "sha256": "f87b18a9c164c117"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

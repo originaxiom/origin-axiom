@@ -1,0 +1,26 @@
+{
+ "card": "Q0043",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. Everything I can compute from the card's definitions agrees with it, and nothing refutes it, but one decisive item cannot be decided as filed. My own code (mpmath eigenvalues snapped to exact turns, and E6's 27 written in Bourbaki's numbering; sharing nothing with the producer's) finds: det rho = chi_eta^9, so c = 9 + 3(r + m); all six twists r = 0, 4, ..., 20 allowed at weight 3/2; C8's count chi_(3/2+12n)(rho) = 0, 3, 6, 9, 12 for n = 0..4, and W134's index with no puncture condition at m = 24n is its negative, so W134's whole unit is C8's O(n delta); no whole unit m = 24n is admissible for any allowed r (c = 9 + 3r mod 24 is never 0 for r = 0 mod 4); with no puncture condition, the least admissible |m| carrying three chiral 27s is 17, at (r, m) = (4, 17) and (12, 17); w(27) = (6, 6, 27) and w(16) = (4, 4, 16), and on the data c = 9 + 3(r + m) the 27's anomaly vanishes only at c = 0 mod 24, while the 16's also vanishes at 6, 12 and 18. What I cannot compute is the index under W46's three puncture conditions V2, V4 and L6: neither the card nor B1641's FINDINGS give their matrices or the eigenvalue data of S, ST and T on each piece, so whether one of those conditions puts three chiral 27s at an admissible |m| below 17, which is the card's least three-27 datum 17/24 and one of its own failure conditions, is not decidable by me. What would make it decidable: the card's definitions stating rho(S) and rho(T) on V2 and V4 (or their eigenvalue turns on S, ST and T), from B1641 or B1730. K2's weights come here from E6's 27 rather than E8's 240 roots, the same restriction. The control plants rho(S) = zeta_8 I; C8's count fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0043/check.py",
+  "sha256": "13b5685b2ec622e9",
+  "run_as": "python3 relays/sm3_bank/Q0043/check.py",
+  "control": "python3 relays/sm3_bank/Q0043/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "3e00e7b51069f610"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

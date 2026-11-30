@@ -1,0 +1,25 @@
+{
+ "card": "Q0034",
+ "card_commit": "38bfc9ad6a8d89403f54d49c20029c25aef9a454",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own exact code (sympy, Fox calculus written here, sharing nothing with the producer's) recomputes every decisive fact the card lists, from its definitions: for rho(a) = i, rho(b) = j (so rho(c) = -1), H^0 = 0, H^1(Z^2; ad) = 0, H^1(F2; ad) = 3 and H^1_par = 0 with the boundary held; the restriction u -> u(c) has rank 3 on ad and rank 0 on the trivial line (the centre's coefficients), so every boundary-free ad class moves the cusp and the lines do not; on the card's family kappa(0) = -2, its gradient is 0 and its Hessian is diag(8, 8, 8), positive definite; for m004's monodromy a -> ab, b -> bab there are exactly four signed-permutation conjugators P in SO(3), each preserves the coboundaries, and on H^1(F2; ad) each gives phi* with characteristic polynomial (t - 1)(t^2 + t + 1) and dim ker(phi* - 1) = 1. The card's hypotheses stand as hypotheses: that the frame's Q8 bundle has this holonomy pair (B1836's C6), and that only the abelianised class of the monodromy is the record's (the words a -> ab, b -> bab are the card's). The pricing sentence about FL-08 and P-567 is the card's reading of these facts; I check the facts, not the register's wording. The control plants a wrong monodromy (b -> ba), for which no conjugator exists; the check registers it and exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0034/check.py",
+  "sha256": "3be6da108fff4a8e",
+  "run_as": "python3 relays/sm3_bank/Q0034/check.py",
+  "control": "python3 relays/sm3_bank/Q0034/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "b3733121099191c6"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
