@@ -5,7 +5,7 @@
  "commit": "7f4f9dab790d62b352b01a9c0c1ebd80f4656ad2",
  "card_path": "relays/claims/CLAIM_2026-11-29_p630_the_periodic_points_test.md",
  "title": "P-630 at V = 0 (M95 § 5), not K7-clean: the periodic points of the metallic trace maps T_1 to T_8 found on the real surface I = 0 have the spectrum y = 0, ±1, and the four cone points y = 0, ±2; B1788's exponents, line by line on its own do",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-11-30T01:23:15Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy-002/verify at 567674880: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-11-30T01:23:15Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "e690c6e299299578ce0e4e480f3733747e6df790506d91b17d7f8ba67090d915"

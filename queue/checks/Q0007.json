@@ -111,8 +111,8 @@
  },
  "deciding": true,
  "waits_on": [
-  "Q0006",
   "Q0121"
  ],
- "firewall": []
+ "firewall": [],
+ "premises_refiled": []
 }

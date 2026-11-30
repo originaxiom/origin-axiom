@@ -68,6 +68,13 @@ main. Each round reads it at the branch's head and moves the card to WITHDRAWN f
 entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
 branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
 
+## A refiled premise is read through its refile (main's M102)
+
+A card waits on the queue's cards its premises name until each is VERIFIED (door rule D6), and is returned at intake
+when one ends otherwise (M90). A premise that another card refiles is never taken further, so D6 reads its refile in its
+place, following a chain of refiles to its last. The round's line says so: "waits on Q0121 (D6; Q0006 is refiled by
+Q0121, read in its place)". A premise withdrawn and not refiled still returns the card at intake.
+
 ## The card's text on the queue's branch (main's M101)
 
 A banking seat reads the claim card on the queue's branch, never on the producer's: sm3, a cloud seat, could not fetch a

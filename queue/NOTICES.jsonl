@@ -825,3 +825,12 @@
 {"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0041", "text": "Q0041 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0051", "text": "Q0051 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-11-30T00:54:01Z", "branch": null, "card": "Q0070", "text": "Q0070 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0124", "text": "Q0124: origin/agy-002/verify relays/claims/CLAIM_2026-11-29_a2_common_2o2t_spin_cover_and_s447.md (found on its branch)"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0007", "text": "Q0007 waits on Q0121 (D6)"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0017", "text": "Q0017 waits on Q0007, Q0121 (D6)"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0104", "text": "Q0104 waits on Q0007, Q0121 (D6)"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0124", "text": "Q0124 RETURNED_AT_INTAKE (D6: its premise Q0026 ended RETURNED, its premise Q0047 ended RETURNED)"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0120", "text": "Q0120 PEERED (extended, re-derived)"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0120", "text": "Q0120 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0120.md on the queue's branch"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0120", "text": "Q0120 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-11-30T01:23:15Z", "branch": null, "card": "Q0120", "text": "Q0120 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
