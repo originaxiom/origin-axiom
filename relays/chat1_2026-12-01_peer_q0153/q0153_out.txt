@@ -1,0 +1,18 @@
+DECISIVE: G0 closed forms at i True; brute force against the sublattice formulas, failures 0: True
+DECISIVE: G1 [y^s]/zeta(2s) (inf, ell_j, sum) {(2, 2): ('1', '-7/8', '-3/4'), (2, 3): ('1', '-31/32', '-15/16'), (3, 2): ('2', '-26/27', '-8/9'), (3, 3): ('2', '-242/243', '-80/81'), (5, 2): ('4', '-124/125', '-24/25'), (5, 3): ('4', '-3124/3125', '-624/625')}; ell_0 at p = 2, s = 3 is -31/32 True; at tau = 4i True: True
+DECISIVE: G2 P^1(F_5) orbit sizes and fixed lines, L ([1, 5], ['inf']), L R ([1, 5], ['2']): True
+DECISIVE: G3 floor(10^9 R) at i 4182692867, at 1/4 + 3i/2 -1255263740: True
+DECISIVE: G4 (potential, s, gradient 0, saddle at i, isotropic minimum at rho, F(rho) < F(i), V at rho) [('Z1', 2, True, True, True, True, None), ('Z1', 3, True, True, True, True, None), ('2', 2, True, True, True, True, True), ('2', 3, True, True, True, True, True), ('3', 2, True, True, True, True, True), ('3', 3, True, True, True, True, True), ('5', 2, True, True, True, True, True), ('5', 3, True, True, True, True, True)]: True
+DECISIVE: G5 Z_chi(gamma tau) = Z_{gamma^* chi}(tau) on 156 configurations, failures 0: True
+DECISIVE: the card's form Z_{gamma^* chi}(gamma tau) = Z_chi(tau) fails on 88 of 156: fault
+  G0 worst relative difference 3.91e-09
+  the card's form fails on (gamma, p, line, s): [('T', 3, '0', 2), ('T', 3, '0', 3), ('T', 3, '1', 2), ('T', 3, '1', 3), ('T', 3, '2', 2), ('T', 3, '2', 3), ('T', 5, '0', 2), ('T', 5, '0', 3), ('T', 5, '1', 2), ('T', 5, '1', 3), ('T', 5, '2', 2), ('T', 5, '2', 3), ('T', 5, '3', 2), ('T', 5, '3', 3), ('T', 5, '4', 2), ('T', 5, '4', 3), ('T^-1', 3, '0', 2), ('T^-1', 3, '0', 3), ('T^-1', 3, '1', 2), ('T^-1', 3, '1', 3), ('T^-1', 3, '2', 2), ('T^-1', 3, '2', 3), ('T^-1', 5, '0', 2), ('T^-1', 5, '0', 3), ('T^-1', 5, '1', 2), ('T^-1', 5, '1', 3), ('T^-1', 5, '2', 2), ('T^-1', 5, '2', 3), ('T^-1', 5, '3', 2), ('T^-1', 5, '3', 3), ('T^-1', 5, '4', 2), ('T^-1', 5, '4', 3), ('ST', 2, 'inf', 2), ('ST', 2, 'inf', 3), ('ST', 2, '0', 2), ('ST', 2, '0', 3), ('ST', 2, '1', 2), ('ST', 2, '1', 3), ('ST', 3, 'inf', 2), ('ST', 3, 'inf', 3), ('ST', 3, '0', 2), ('ST', 3, '0', 3), ('ST', 3, '2', 2), ('ST', 3, '2', 3), ('ST', 5, 'inf', 2), ('ST', 5, 'inf', 3), ('ST', 5, '0', 2), ('ST', 5, '0', 3), ('ST', 5, '1', 2), ('ST', 5, '1', 3), ('ST', 5, '2', 2), ('ST', 5, '2', 3), ('ST', 5, '3', 2), ('ST', 5, '3', 3), ('ST', 5, '4', 2), ('ST', 5, '4', 3), ('LR', 2, 'inf', 2), ('LR', 2, 'inf', 3), ('LR', 2, '0', 2), ('LR', 2, '0', 3), ('LR', 2, '1', 2), ('LR', 2, '1', 3), ('LR', 5, 'inf', 2), ('LR', 5, 'inf', 3), ('LR', 5, '0', 2), ('LR', 5, '0', 3), ('LR', 5, '1', 2), ('LR', 5, '1', 3), ('LR', 5, '3', 2), ('LR', 5, '3', 3), ('LR', 5, '4', 2), ('LR', 5, '4', 3), ('[[2,1],[1,1]]', 2, 'inf', 2), ('[[2,1],[1,1]]', 2, 'inf', 3), ('[[2,1],[1,1]]', 2, '0', 2), ('[[2,1],[1,1]]', 2, '0', 3), ('[[2,1],[1,1]]', 2, '1', 2), ('[[2,1],[1,1]]', 2, '1', 3), ('[[2,1],[1,1]]', 5, 'inf', 2), ('[[2,1],[1,1]]', 5, 'inf', 3), ('[[2,1],[1,1]]', 5, '0', 2), ('[[2,1],[1,1]]', 5, '0', 3), ('[[2,1],[1,1]]', 5, '1', 2), ('[[2,1],[1,1]]', 5, '1', 3), ('[[2,1],[1,1]]', 5, '2', 2), ('[[2,1],[1,1]]', 5, '2', 3), ('[[2,1],[1,1]]', 5, '4', 2), ('[[2,1],[1,1]]', 5, '4', 3)]
+  critical points of Z1 at s = 2 on F, y <= 3: []
+  critical points of Z1 at s = 3 on F, y <= 3: []
+  critical points of 2 at s = 2 on F, y <= 3: []
+  critical points of 2 at s = 3 on F, y <= 3: []
+  critical points of 3 at s = 2 on F, y <= 3: []
+  critical points of 3 at s = 3 on F, y <= 3: []
+  critical points of 5 at s = 2 on F, y <= 3: []
+  critical points of 5 at s = 3 on F, y <= 3: []
+VERDICT: G0 to G5 hold: True; the card's covariance as written holds: False
