@@ -1,0 +1,37 @@
+   m004: alpha (a, b) = (0, 1), (w_mer, w_lon) = (1, 0), mu_hom exponents (1, 0); Delta = t**2 - 3*t + 1, |Delta(-1)| = 5, Mahler = 2.618033988749895; Brown levels span 2, endpoint counts (1, 1): fibred, genus 1
+   m015: alpha (a, b) = (-1, 0), (w_mer, w_lon) = (1, 2), mu_hom exponents (1, 0); Delta = 2*t**2 - 3*t + 2, |Delta(-1)| = 7, Mahler = 2.0; Brown levels span 2, endpoint counts (2, 2): not fibred
+   s447: alpha (a, b) = (9, -2), (w_mer, w_lon) = (11, 13), mu_hom exponents (6, -5); Delta = t**18 - t**17 + t**16 - t**15 + t**14 - t**13 + t**12 - t**11 + t**9 - t**7 + t**6 - t**5 + t**4 - t**3 + t**2 - t + 1, |Delta(-1)| = 15, Mahler = 1.447258819735331; Brown levels span 18, endpoint counts (1, 1): fibred, genus 9
+census SHA-256 is main's 217e996c...: True; the card's inline presentations match it: True
+   m004: surjections (count, orders of rho(lon_hom)): 2T (48, [(2, 48)]), 2O (0, []), D_5 (20, [(1, 20)])
+   m015: surjections (count, orders of rho(lon_hom)): 2T (0, []), 2O (0, []), D_5 (0, [])
+   s447: surjections (count, orders of rho(lon_hom)): 2T (48, [(1, 48)]), 2O (144, [(1, 48), (2, 96)]), D_5 (20, [(1, 20)])
+2O from the card's generators: order 48, element orders [(1, 1), (2, 1), (3, 8), (4, 18), (6, 8), (8, 12)]
+   m004: |H_1(Sigma_k)| for k = 2..7: [5, 16, 45, 121, 320, 841] (0 = infinite); Delta factor degrees [2]; fibre genus 1
+   m015: |H_1(Sigma_k)| for k = 2..7: [7, 25, 63, 121, 175, 169] (0 = infinite); Delta factor degrees [2]; fibre genus -
+   s447: |H_1(Sigma_k)| for k = 2..7: [15, 16, 15, 121, 0, 1] (0 = infinite); Delta factor degrees [2, 16]; fibre genus 9
+   m004: (D_p, BD_p) surjections for p = 3, 5, 7: [(0, 0), (20, 40), (0, 0)]; BD_p peripheral images (order, exponent) {5: [(4, 4)]}; rho(lon_hom) orders on BD_p {5: [1]}
+   m015: (D_p, BD_p) surjections for p = 3, 5, 7: [(0, 0), (0, 0), (42, 84)]; BD_p peripheral images (order, exponent) {7: [(4, 4)]}; rho(lon_hom) orders on BD_p {7: [1]}
+   s447: (D_p, BD_p) surjections for p = 3, 5, 7: [(6, 12), (20, 40), (0, 0)]; BD_p peripheral images (order, exponent) {3: [(4, 4)], 5: [(4, 4)]}; rho(lon_hom) orders on BD_p {3: [1], 5: [1]}
+|Aut| of 2T, 2O, 2I: {'2T': 24, '2O': 48, '2I': 120}; classes (2T, 2O, 2I): {'m004': [2, 0, 0], 'm015': [0, 0, 2], 's447': [2, 3, 2]}
+Ad(2T) per Aut-class (h^0, h^1, h^1_par, J2*): {'m004': [(0, 1, 0, 6), (0, 1, 0, 6)], 's447': [(0, 1, 0, 3), (0, 1, 0, 6)]}
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 0+2d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 0)
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 0+3d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 0)
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 0+2d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 0, 0)
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 0+3d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 0, 0)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 2+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 8)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 2+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 8)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 2+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 8, 0)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 2+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 8, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 4+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 0, 8), with the register used here (24, 24, 0, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 4+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 0, 8), with the register used here (24, 24, 0, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 4+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 8, 0), with the register used here (24, 24, 0, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 4+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 8, 0), with the register used here (24, 24, 0, 0)
+   m004: complete structure True; shape field degree 2, r_1 = 0; tau_FD = (7.32958765953e-1265 + 3.46410161514j), gap < 1e-200; volume 2.02988321282
+   m015: complete structure True; shape field degree 3, r_1 = 1; tau_FD = (0.490244667507 + 2.97944706648j), gap 0.00975533; volume 2.82812208833
+   s447: complete structure True; shape field degree 14, r_1 = 2; tau_FD = (0.0579396374463 + 1.58535910371j), gap 0.0579396; volume 4.76570899853
+SL(2, F_25): (eps(mu), tau) hits per manifold {'m004': [(-1, (0, 2)), (-1, (0, 3)), (1, (0, 2)), (1, (0, 3))], 'm015': [(-1, (2, 1)), (-1, (2, 4)), (1, (2, 1)), (1, (2, 4))], 's447': [(-1, (4, 1)), (-1, (4, 4)), (1, (4, 1)), (1, (4, 4))]}; s(lambda_0) = -1 on all: True; lock_248 (sheet collapse to 0): [True, False, True]
+DECISIVE: Alexander, Mahler, Brown fibredness (m004 g = 1, 5_2 not fibred (2, 2), s447 g = 9); branched covers m004 [5, 16, 45, 121, 320, 841], 5_2 [7, 25, 63, 121, 175, 169], s447 [15, 16, 15, 121, infinite, 1] with Delta_s447 = Phi_6 times the degree-16 factor: True
+DECISIVE: (D_p, BD_p) for p = 3, 5, 7: m004 (0/0, 20/40, 0/0), 5_2 (0/0, 0/0, 42/84), s447 (6/12, 20/40, 0/0), BD_p peripheral image C_4 and lambda_0 trivial; classes 2T (2, 0, 2), 2O (0, 0, 3), 2I (0, 2, 2); Ad(2T) m004 [(0,1,0,6), (0,1,0,6)], s447 [(0,1,0,3), (0,1,0,6)]: True
+DECISIVE: four (eps(mu_0), tau) parabolic SL(2, F_25) hits on each, s(lambda_0) = -1; lock_248 (True, False, True); shape fields of degree 2, 3, 14 (r_1 = 0, 1, 2), m004 on the mirror wall, 5_2 and s447 chiral (gap > 1e-3), volumes 2.02988321282, 2.82812208833, 4.76570899853: True
+NOT COMPUTED: tilde_G_3 (432) and hat_G_3 (3456) and their 54 lifts and 1296 surjections on s447, which the card names but does not define and main does not define
+RESULT: RETURN: everything the card defines reproduces; the tilde_G_3 / hat_G_3 column is not decidable from the card
