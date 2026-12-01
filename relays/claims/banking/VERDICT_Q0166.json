@@ -1,0 +1,22 @@
+{
+ "card": "Q0166",
+ "card_commit": "c2746051ba51758486d714b9d1030b89f042745f",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code builds G3 and G4 from the card's C and sigma on the orbit of (3,3,3) under L, R and their inverses: 72 and 648 readings, orders 216 and 1944, both solvable, with rho well defined. It finds every conjugacy class of subgroups without GAP, by cyclic extension over normalisers, which is complete for a solvable group because every subgroup has a normal subgroup of prime index. There are 45 classes at mod 27 and 100 at mod 81, making 270 and 1810 subgroups. On the right cosets of one representative per class, W is the sum of the six moves; it is symmetric on every coset space. p_neutral comes from W on the c-orbit indicators. S(x) is computed exactly, from W on the omega-eigenspace of c over GF(p) for primes p == 1 mod 3, joined by CRT past 2 * 7^d_1. S^2 p_neutral = charpoly(W) holds modulo two primes on every coset space. Categories as the card writes them: at mod 27, (a) 4, (b) 10, (c) 31; at mod 81, (a) 8, (b) 28, (c) 64. The (a) classes have |H| = 3, 9, 12, 36 at mod 27 and 3, 9, 12, 27, 36, 81, 108, 324 at mod 81. The whole's stabiliser (order 3, the orbit itself as cosets) is among them at both levels, and rho is trivial on none of them. Scope: classes are this seat's own, matched to the card by their count only, not class by class to GAP's list; the S^2 check is modular. The control drops X^-1 from W: (a) falls to 0 at both levels, the stabiliser's class leaves (a), and the script exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0166_own.py",
+  "sha256": "3ffda2d19a4a8ebc",
+  "run_as": "python3 relays/claims/banking/q0166_own.py",
+  "control": "python3 relays/claims/banking/q0166_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "4ddc18c041fcf803"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
