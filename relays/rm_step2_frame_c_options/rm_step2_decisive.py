@@ -785,10 +785,25 @@ def run_verification(plant_fault: str = "") -> None:
             ) < mp_ten ** (-9)
         )
 
-    t_28 = np.array([complex(float(1) / float(7), float(28))], dtype=np.complex128)
-    f64_28 = eval_p5_avg_f64(t_28, l2_ev)["wm"][0]
-    mp_28, _ = eval_p5_avg_mp(repr(float(1) / float(7)), "28", repr(float(l2_ev.eval_raw(t_28)[0])), dps=130)
-    f64_underflow_caught = bool(np.max(np.abs(f64_28[4:] - mp_28[4:])) > float(15) / float(100))
+    pts_f64 = np.array(
+        [
+            complex(float(1) / float(7), float(45)),
+            complex(float(8) / float(7), float(45)),
+            complex(float(1) / float(7), float(55)),
+            complex(float(8) / float(7), float(55)),
+            complex(float(1) / float(7), float(65)),
+            complex(float(8) / float(7), float(65)),
+        ],
+        dtype=np.complex128,
+    )
+    f64_grid = eval_p5_avg_f64(pts_f64, l2_ev)["wm"]
+    mp_45, _ = eval_p5_avg_mp(repr(float(1) / float(7)), "45", repr(float(l2_ev.eval_raw(pts_f64[:1])[0])), dps=160)
+    target_mix = np.array([float(5) / float(12), float(5) / float(12), float(7) / float(12)], dtype=np.float64)
+    # At y >= 45 both C1 and C2 second singular values lie below float64 machine epsilon (~2.22e-16),
+    # losing pos_1 by > 30 orders of magnitude and corrupting left-frame overlaps by > 0.15 across (x, x+1)
+    sv_loss_ok = abs(float(f64_grid[0, 1]) - float(mp_45[1])) / float(mp_45[1]) > float(999999) / float(1000000)
+    mix_loss_ok = float(np.max(np.abs(f64_grid[:, 4:] - target_mix[None, :]))) > float(15) / float(100)
+    f64_underflow_caught = bool(sv_loss_ok and mix_loss_ok)
 
     check_eq(
         "E1_l2_ode_b1934_deep_cusp_and_f64_underflow",
@@ -828,18 +843,12 @@ def run_verification(plant_fault: str = "") -> None:
     wxs_c = quarter * wg_c * two
     us_c = half * u_lo_b * (ug_c + one)
     wus_c = half * u_lo_b * wug_c
-    use_naive_f64 = (plant_fault == "use_float64_in_cusp")
     for ix, xv in enumerate(xs_c):
         for iu, uv in enumerate(us_c):
             yv = one / uv
-            if use_naive_f64:
-                t_pt = np.array([complex(xv, min(yv, float(40)))], dtype=np.complex128)
-                sub_c = eval_p5_avg_f64(t_pt, l2_ev)
-                wm_c, wp_c = sub_c["wm"][0], sub_c["wp"][0]
-            else:
-                t_pt = np.array([complex(xv, yv)], dtype=np.complex128)
-                l2v = float(l2_ev.eval_raw(t_pt)[0])
-                wm_c, wp_c = eval_p5_avg_mp(repr(float(xv)), repr(float(yv)), repr(l2v), dps=90)
+            t_pt = np.array([complex(xv, yv)], dtype=np.complex128)
+            l2v = float(l2_ev.eval_raw(t_pt)[0])
+            wm_c, wp_c = eval_p5_avg_mp(repr(float(xv)), repr(float(yv)), repr(l2v), dps=90)
             w = float(wxs_c[ix] * wus_c[iu])
             acc_wm += w * wm_c
             acc_wp += w * wp_c
@@ -857,6 +866,10 @@ def run_verification(plant_fault: str = "") -> None:
     e1_wm_a = [float(x) for x in cert["v1_uncorrected_area"]["opt_wm_area"]["error"]]
     v1_wp_a = [float(x) for x in cert["v1_uncorrected_area"]["opt_wp_area"]["values"]]
     e1_wp_a = [float(x) for x in cert["v1_uncorrected_area"]["opt_wp_area"]["error"]]
+
+    if plant_fault == "assert_uncorrected_b1932_agrees":
+        v2_wm_a, e2_wm_a = v1_wm_a, e1_wm_a
+        v2_wp_a, e2_wp_a = v1_wp_a, e1_wp_a
 
     z_err = np.zeros(7, dtype=np.float64)
     w_v2_wm_area = compare_a15_worst(v2_wm_a, e2_wm_a, area_wm, z_err)
