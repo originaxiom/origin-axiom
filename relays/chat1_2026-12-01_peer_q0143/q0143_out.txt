@@ -1,0 +1,8 @@
+DECISIVE: H1 |G_T| = 96, scalars 4 (mu_4: True), det = chi_eta^9 True, s^2 = (s t)^3 True, s^8 = I True: True
+  H2 fit residuals 2.54e-51, 3.72e-51; point sets differ by 7.06e-50; least singular values 1.16e-49, 0.874; ||U rho_T U^H - rho_H|| 1.46e-49
+  H2 R_T against the hand form, max entry difference 6.86e-50
+DECISIVE: H2 R_T, R_S fitted below 1e-30 on two point sets and equal, rho_H unitary, intertwiners of dimension 1, U unitary with U rho_T U^H = rho_H below 1e-30: True
+DECISIVE: H3 SU3-free 16 of 64, SU2-free 0 (values [6, 12, 18]), gravity-free 4 of 16 (0 without nu^c), F_c free 8 of 64, cubic-free 4 of 64; I-31 n_SU3 12, K_W mod 4 in [2], F_c free True, A 16: True
+DECISIVE: H4 dictionaries with a nontrivial uniform scalar: 0 with nu^c, 0 without; I-31's largest order 1: True
+  reading, not in the verdict: z on every field whatever s, I-31's largest order with nu^c 1, without 1
+VERDICT: H1 to H4 hold: True
