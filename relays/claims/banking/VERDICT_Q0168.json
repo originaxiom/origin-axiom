@@ -1,0 +1,22 @@
+{
+ "card": "Q0168",
+ "card_commit": "03016c306b6c49433b03edb35932d5bb1b602db9",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Both grounds of this seat's return of Q0119 are met: A94's definitions and the twelve extraction files are frozen on main at ccccefbf4, and the ten files the census ranks from match the card's SHA-256. This seat's own code reads SnapPy's numbers from them as the producer's data. It recomputes D1's lengths, D2's Perron-Frobenius roots (50 digits), D3's Mahler measures (sympy factorisation, mpmath roots), D4's dilatations from the bundle names, and M7's exceptional counts. The seven non-hyperbolic knots are K3a1, K5a2, K7a7, K8n3, K9a41, K10n21 and K11a367, each with its torus knot's polynomial. Every bundle name's matrix agrees with the file's trace, determinant and orientability. With built-ins only, m004's dense rank and tie class are: D1 (3, 46) of 304, D2 (48, 23) of 1975, D3 (57, 25) of 2970, D4 (4, 3) of 124 (the genus-two and four-punctured-sphere minima included), D5 (1, 2) of 80, M1 (2, 4), M2 (3, 3), M3 (4, 2), M5 (3, 6), M4 (1, 1), M6 (1, 9) of 18, M7 (7, 4) of 286, M8 (1, 1). Outcomes: built-ins only on M4 and M8; rescued on D1, D2, D4, D5, M1, M2, M3, M5 and M6, each by \"a knot complement in S^3\" (with built-in \"orientable\" on D5 and M6), on D1 and D2 also by \"orientable\" alone, and on D5 also by \"the sign\"; unrescued on D3 and M7. A94 section 6's verdict is \"unrescued on D3 and M7\". Dating, from main's history: the root of 150453c4d is 517783f2f, with 4,687 commits and 3,953 non-merges. The root holds no .py or .json line under frontier/ or scripts/ matching m004, so the code proxy dates later. But 252 arcs at 150453c4d have a claim_one_line naming m004, the figure-eight or 4_1, and the root already holds one of their directories. The arc proxy, and so the deciding commit, is therefore the root, and the before-test is empty, as the card says. Scope: SnapPy's numbers are read, not recomputed (no SnapPy at banking). The five patterns' first matches, information on the card, are not recomputed. Paths this seat's firewall closes were left out of the dating scan, and the root check did not need them. M1, M2, M3 and M5 merge C5 and K by the files' isometry signatures. The control ranks M7 most first. This seat's expectation said that would make m004 first and alone; in fact m004 is first in a tie of four, which \"a knot complement in S^3\" rescues, so the verdict moves to \"unrescued on D3\" all the same. The control exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0168_own.py",
+  "sha256": "55493133aa1d266a",
+  "run_as": "python3 relays/claims/banking/q0168_own.py",
+  "control": "python3 relays/claims/banking/q0168_own.py --control"
+ },
+ "decisive": {
+  "lines": 19,
+  "sha256": "52ff1e6ddb68ce97"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

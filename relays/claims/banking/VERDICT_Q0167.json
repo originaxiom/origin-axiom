@@ -1,0 +1,22 @@
+{
+ "card": "Q0167",
+ "card_commit": "fe33f775dba56117fad60c73dd1957e50d6fee04",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code builds tilde_G_k from the card's (C, Q_C) and (sigma, Q_S), with 2O as 2 x 2 SU(2) matrices carried along the coset words, and the bundles tilde_B_{j,m} from tilde_psi as written (tilde_K_p = (K_p, +1), K_p as the card's word). S1: |G_k| = 216, 1944, 52488, so |tilde_G_k| = 432, 3888, 104976 (z = tilde_sigma^2 = (id, -1) lies in it); the image on the eight cube points has order 24; the kernels K_k have orders 9, 81, 2187, every element has g^(3^(k-2)) = 1, and on every fibre x == x' (mod 3^(k-1)) every element of K_3, K_4, K_5 moves x - x' not at all mod 3^k, which is the card's J_g == I_3 (mod 3) seen on the points. The all-k induction is the card's argument, read and not re-proved. With Phi(S) = tilde_sigma and Phi(ST) = tilde_C and the card's explicit Weil matrices, dim Hom(H_3^+-, tilde_B_j) = 0 at mod 27 for both lattices, by numerical rank rather than the card's GF(p) ranks; the 2O spinor multiplicities from characters over all 432 elements are 2_s [0, 1, 1], 2_s' [0, 1, 1] and 4_s [2, 1, 1]. S2 at mod 27: tilde_W_+ = (-i D_sigma) tilde_C; tilde_W_6 = (0, -sqrt3, +sqrt3) D_sigma and tilde_W_ch = (2, -1, -1) D_sigma on the sectors; [tilde_W_6, tilde_W_ch] = 0; D_sigma^2 = 3 I + T_cat; tilde_W_6^2 + tilde_W_ch^2 = 4 D_sigma^2. All hold below 1e-14. S3: Gamma commutes with tilde_C and anticommutes with tilde_sigma, so it is well defined, and it anticommutes with D_sigma and the walks. The halves are 36 + 36, 324 + 324 and 2916 + 2916, and Tr_q(Gamma) is [+2, -1, -1] shifted to q = j at mod 27, at mod 81 and on all nine mod-243 bundles. At mod 27, T = U_M K has T^2 = +I, commutes with D_sigma and keeps every sector. S4: Delta_r for r = 0..6 is [3, 0, 18, 0, 90, 0, 486] on tilde_B_1 at mod 27 and 81 and on tilde_B_{1,0} at mod 243, with 0 on j = 0 and the negative on j = 2. At mod 243, tilde_B_{0,1} gives [0, 0, 0, 0, -36, 0, -432], tilde_B_{1,1} gives [3, 0, 18, 0, 162, 0, 1350] and tilde_B_{1,2} gives [3, 0, 18, 0, 126, 0, 918]. Delta_r(tilde_B_{-j,-m}) = -Delta_r(tilde_B_{j,m}) on all nine, and C_spin = [0, 0, 0, 0, 36, 0, 432, 0, 4068, 0, 34560] for r = 0..10. S5: on tilde_B_{0,1} at mod 243 both sectors have dimension 1943 and 1935 eigenvalues of D_sigma match. The 8 unmatched on q = 1 have u = D_sigma^2 with product ((u^2 - 6u + 6)^2)^2, and the 8 on q = 2 have (u(u - 3)(u^2 - 9u + 12))^2: each u-root comes as the pair +-sqrt(u), so the card's polynomials count each pair once. The r = 4 moments are 96 and 132, so kappa_spin = -36/228 = -3/19. Scope: not recomputed are the 2O spinor spectra of D_sigma, the Haar scrambling, the spectral-flow isomorphism, the stabiliser orders as separate checks (they enter as the bundle dimensions 72, 648 and 5832), and the referee's numbers. The control takes tilde_psi bosonic (omega^j for -omega^j, with no sign on z). It moves the index to [0, 0, 0], kills every Delta_r and the 2O multiplicities, breaks the S2 identities and T, and exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0167_own.py",
+  "sha256": "7b82ae38c9a47a3e",
+  "run_as": "python3 relays/claims/banking/q0167_own.py",
+  "control": "python3 relays/claims/banking/q0167_own.py --control"
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "a421ef3c08ccbe0d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
