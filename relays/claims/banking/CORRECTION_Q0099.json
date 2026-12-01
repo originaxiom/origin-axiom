@@ -1,0 +1,11 @@
+{
+  "card": "Q0099",
+  "verdict_sha256": "a236be166c100df7278e8c8618d79c8682901c15c4fef5a97f83c2a40190f5ba",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0099_weil5_bounds.py",
+    "sha256": "7e31f0aeab7b1b86",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0099_weil5_bounds.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0099_weil5_bounds.py --control"
+  },
+  "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the determinant error: 1e-12; the invariance of C_up, C_down: 1e-9). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+}

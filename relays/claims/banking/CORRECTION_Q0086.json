@@ -1,0 +1,11 @@
+{
+  "card": "Q0086",
+  "verdict_sha256": "58692c7aaaa2797d058f57ce123e0693dc0c2c009df4288e46e117627e9901ca",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0086_antiunitary_bounds.py",
+    "sha256": "1a4471d37fefe4a4",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0086_antiunitary_bounds.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0086_antiunitary_bounds.py --control"
+  },
+  "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the Wigner-Youla residual and the anchoring residual: 1e-8). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+}

@@ -1,0 +1,4 @@
+DECISIVE: 24 levels (divisible by 3: [3, 9, 15, 21, 27, 33, 39, 45, 51, 57, 63, 81, 243]; prime to 3: [5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 43]), r = +-1: 48 pairs
+DECISIVE: A^2 = I, A rho(L) A^-1 = rho(R), A C_3 A^-1 = C_3^-1, Sigma^2 = rho(LR): failures 0; an explicit unitary U with U V_Sigma U^T = V_Sigma^T (U Sigma U^-1 = Sigma^-1): failures 0, worst residual 1.0e-08
+DECISIVE: Clifford trace +1 mod N on Sigma and -1 mod N on Sigma^-1 (all pairs): failures 0; (Tr (Sigma C_3)^2, Tr (Sigma C_3^-1)^2) = (N, 1) and (1, N) on Sigma^-1: failures 0; (Sigma K)^2 = I picks C_3 and X Y = -2/sqrt 3 (3 | N) or 0: failures 0, worst 1.0e-08
+RESULT: the bare U(N) equates Sigma and Sigma^-1, the Weyl algebra and C_3 separate them
