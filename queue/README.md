@@ -75,6 +75,17 @@ when one ends otherwise (M90). A premise that another card refiles is never take
 place, following a chain of refiles to its last. The round's line says so: "waits on Q0121 (D6; Q0006 is refiled by
 Q0121, read in its place)". A premise withdrawn and not refiled still returns the card at intake.
 
+## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
+
+The roadmap the author locked on 2026-12-01 (docs/THE_ROADMAP_2026-12-01.md) asks each card to name the joint or row it
+bears on, or say none, and the ledger to keep the count by effect field. The form now reads the scoreboard's joints from
+its data (docs/total_inputs_scoreboard.json: the shared block and frames A and C, so frame C's C01 to C09 too), and a card
+filed after the rule landed on main is returned at intake when its `touches` names no code and is not "none". Cards filed
+before keep the form they were filed under. `effect` may say "irreducible", for a card that proves a named joint or row
+irreducible. Each round prints, before its last line, the count by effect field by seat, the banked cards in brackets,
+and a line for each seat none of whose cards bears on a joint or row, for main to ask the author whether that line of
+work pauses; `python3 scripts/queue/effects.py --queue-dir DIR` prints the same from the queue's folder.
+
 ## The card's text on the queue's branch (main's M101)
 
 A banking seat reads the claim card on the queue's branch, never on the producer's: sm3, a cloud seat, could not fetch a

@@ -5,8 +5,8 @@
  "commit": "a751f6978bfaeb0a7274a9d633026f92ae0eecb0",
  "card_path": "relays/claims/CLAIM_2026-11-29_p589c_refiled_after_m94.md",
  "title": "P-589 (c): at B1838's exact horoball norms, B1701's degenerate spectrum (law-map row 315) holds on the nine lines read and B1729's coarser-line negative (row 324) stands on its sample; with the accessory parameter on its uniformising branch",
- "status": "FILED",
- "deciding": null,
+ "status": "OFFERED",
+ "deciding": true,
  "heavy": true,
  "refiles": [
   "Q0049"
@@ -17,6 +17,18 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0049"
+  },
+  {
+   "at": "2026-12-01T14:01:48Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the author's heavy rerun, queue/heavy/Q0118.json at 591d3ac2d: 10 decisive lines, hash 175ef342e1389e21; the control exited 1; guard: none: the author's machine, by the author's choice"
+  },
+  {
+   "at": "2026-12-01T14:01:48Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
   }
  ],
  "claim_sha256": "73215fd8f17050cfe25f90e47f6ce327559f8b9248a60451ba2608bcfbe90e05"

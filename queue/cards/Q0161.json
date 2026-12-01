@@ -1,0 +1,29 @@
+{
+ "id": "Q0161",
+ "seat_code": "fam1-v1-unset-03",
+ "branch": "chat1/web-seat",
+ "commit": "a0aa069d6652893ab75f454ed3b9d48705ad1cf0",
+ "card_path": "relays/claims/CLAIM_2026-12-01_s03_does_the_knot_complements_work.md",
+ "title": "The root (roadmap step 1): with S02's \"orientable\", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 \"orientable\" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and",
+ "status": "RETURNED_AT_INTAKE",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0160"
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T14:01:48Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; a refile of Q0160 it does not declare"
+  },
+  {
+   "at": "2026-12-01T14:01:48Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the form: it refiles a card it does not declare: write 'card id: refiles Q<nnnn>'"
+  }
+ ],
+ "claim_sha256": "99cd168706811e7b97dcb271fb8518ac1d9b5405a3156776eec42f6444b3b874"
+}
