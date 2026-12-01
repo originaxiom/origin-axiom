@@ -1,0 +1,22 @@
+census SHA-256 is main's 217e996c...: True; three-generator manifolds: 158
+BD_5 C_4 three-generator manifolds: 11: m206 m234 s071 s427 s639 s644 s677 s732 s789 s838 s960
+   m206: H_1 = Z/5 + Z; BD_5 C_4 surjections 8, beta_j on (m, l) [(1, 0)]; 2T surjections 48
+   m234: H_1 = Z/10 + Z; BD_5 C_4 surjections 16, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s071: H_1 = Z/5 + Z; BD_5 C_4 surjections 8, beta_j on (m, l) [(1, 0)]; 2T surjections 0
+   s427: H_1 = Z/10 + Z; BD_5 C_4 surjections 16, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s639: H_1 = Z/15 + Z; BD_5 C_4 surjections 8, beta_j on (m, l) [(1, 1)]; 2T surjections 96
+   s644: H_1 = Z/5 + Z; BD_5 C_4 surjections 8, beta_j on (m, l) [(1, 0)]; 2T surjections 0
+   s677: H_1 = Z/5 + Z; BD_5 C_4 surjections 8, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s732: H_1 = Z/15 + Z; BD_5 C_4 surjections 8, beta_j on (m, l) [(1, 1)]; 2T surjections 144
+   s789: H_1 = Z + Z; BD_5 C_4 surjections 32, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s838: H_1 = Z/15 + Z; BD_5 C_4 surjections 8, beta_j on (m, l) [(1, 1)]; 2T surjections 96
+   s960: H_1 = Z/2 + Z/10 + Z; BD_5 C_4 surjections 32, beta_j on (m, l) [(0, 1)]; 2T surjections 0
+with 2T: 4; H_1 = Z: 0 []; both: []
+linear conjugator solver equals the brute-force scan over all 390625 matrices on a test case: True
+   s573: solutions 0 (orbits 0.0), surjective 0, with alpha_Z non-trivial and != beta_j 0 (orbits 0.0); image orders []
+   s754: solutions 100 (orbits 4.0), surjective 100, with alpha_Z non-trivial and != beta_j 100 (orbits 4.0); image orders [15600]
+      sign pairs [(-1, -1), (1, -1)]; tau ['2+1d', '2+4d']; reflection tau -> -Frob(tau) broken on every hit: True
+   s890: solutions 0 (orbits 0.0), surjective 0, with alpha_Z non-trivial and != beta_j 0 (orbits 0.0); image orders []
+DECISIVE: the 18 BD_5 C_4 three-generator manifolds are the card's, 10 with 2T, 4 with H_1 = Z, both on s573, s754, s890: False
+DECISIVE: surjective full-2D parabolic SL(2, F_25) representations with alpha_Z non-trivial and != beta_j: s573 0, s890 0, s754 4 orbits, sign pairs (-1, -1) and (1, -1), tau = 2 +- d, reflection broken: True
+RESULT: the card's computation does not reproduce as stated

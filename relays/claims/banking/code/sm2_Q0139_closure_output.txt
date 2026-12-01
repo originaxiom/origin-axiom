@@ -1,0 +1,29 @@
+census SHA-256 is main's 217e996c...: True; three-generator manifolds: 158
+BD_5 C_4 three-generator manifolds: 18: m201 m207 m235 m261 s051 s426 s556 s573 s640 s733 s754 s788 s837 s854 s882 s890 s942 s961
+   m201: H_1 = Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 0)]; 2T surjections 0
+   m207: H_1 = Z/3 + Z/3 + Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 1)]; 2T surjections 240
+   m235: H_1 = Z/6 + Z; BD_5 C_4 surjections 80, beta_j on (m, l) [(1, 0)]; 2T surjections 0
+   m261: H_1 = Z/2 + Z; BD_5 C_4 surjections 80, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s051: H_1 = Z/23 + Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 0)]; 2T surjections 48
+   s426: H_1 = Z/6 + Z; BD_5 C_4 surjections 80, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s556: H_1 = Z/3 + Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 1)]; 2T surjections 48
+   s573: H_1 = Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 0)]; 2T surjections 48
+   s640: H_1 = Z/11 + Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 1)]; 2T surjections 48
+   s733: H_1 = Z/7 + Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s754: H_1 = Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 0)]; 2T surjections 48
+   s788: H_1 = Z/12 + Z; BD_5 C_4 surjections 80, beta_j on (m, l) [(1, 1)]; 2T surjections 96
+   s837: H_1 = Z/3 + Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 1)]; 2T surjections 192
+   s854: H_1 = Z/2 + Z; BD_5 C_4 surjections 80, beta_j on (m, l) [(1, 1)]; 2T surjections 0
+   s882: H_1 = Z/3 + Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 0)]; 2T surjections 288
+   s890: H_1 = Z; BD_5 C_4 surjections 40, beta_j on (m, l) [(1, 0)]; 2T surjections 240
+   s942: H_1 = Z/2 + Z; BD_5 C_4 surjections 80, beta_j on (m, l) [(1, 0)]; 2T surjections 0
+   s961: H_1 = Z/4 + Z/4 + Z; BD_5 C_4 surjections 160, beta_j on (m, l) [(1, 0)]; 2T surjections 0
+with 2T: 10; H_1 = Z: 4 ['m201', 's573', 's754', 's890']; both: ['s573', 's754', 's890']
+linear conjugator solver equals the brute-force scan over all 390625 matrices on a test case: True
+   s573: solutions 0 (orbits 0.0), surjective 0, with alpha_Z non-trivial and != beta_j 0 (orbits 0.0); image orders []
+   s754: solutions 100 (orbits 4.0), surjective 100, with alpha_Z non-trivial and != beta_j 100 (orbits 4.0); image orders [15600]
+      sign pairs [(-1, -1), (1, -1)]; tau ['2+1d', '2+4d']; reflection tau -> -Frob(tau) broken on every hit: True
+   s890: solutions 0 (orbits 0.0), surjective 0, with alpha_Z non-trivial and != beta_j 0 (orbits 0.0); image orders []
+DECISIVE: the 18 BD_5 C_4 three-generator manifolds are the card's, 10 with 2T, 4 with H_1 = Z, both on s573, s754, s890: True
+DECISIVE: surjective full-2D parabolic SL(2, F_25) representations with alpha_Z non-trivial and != beta_j: s573 0, s890 0, s754 4 orbits, sign pairs (-1, -1) and (1, -1), tau = 2 +- d, reflection broken: True
+RESULT: the card's computation reproduces
