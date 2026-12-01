@@ -1,0 +1,23 @@
+{
+ "card": "Q0135",
+ "card_commit": "224247acda891aabcfa9004b2ae80d7b29413e27",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-11-30_peer_q0135/q0135_check.py",
+  "sha256": "78a52141a4f9dfaa",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-11-30_peer_q0135/q0135_check.py",
+  "control": "python3 relays/chat1_2026-11-30_peer_q0135/q0135_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "26ee0a5b89188ebd"
+ },
+ "note": "Recomputed in other code (sympy; numpy and scipy searches) from the card's visible definitions: part of its decisive line 2 (E2) only. P1: det A = (h.h)(u.h)(u.u + w^2), a polynomial identity. P2: tr(S^dag w [h]_x) = 0, an identity. P3: at h.h = 0, on 40 exact Gaussian-rational samples (not symbolically): A h = 0, det A = 0, sigma_2^2 sigma_3^2 = (h^dag h)^2 |u.u + w^2|^2; the orthonormal determinant -(h^dag h)(u.u + w^2) holds in 40 of 40 read from {conj h, h x conj h} to {h, h x conj h} (the card names no range basis). P4: N <= sigma_3(A(e_1, u, w)) <= sqrt(2) N (e real) on 20000 samples and 80 searches, both bounds attained. P5: sigma_2 / sigma_3 >= f(r) at 59 values of r, none below: a search, not a proof. Post hoc: the least found equals the floor at r = 0 (0) and r = 1 (1/3), and exceeds it between (0.171 at r = 17/19). P6: f > 0 iff r > 17/19 (by monotonicity), f(1) = 1/3. P7: u.u + w^2 = -det M; for 12 exact spinors h_0 is null and unit, and M -> A(h_0, M) is a Kronecker product (1/sqrt 2) K_L M^T K_R^T with singular values sqrt 2, 1, 1, 1/sqrt 2: K_L^dag K_L and K_R^dag K_R have the spectra of diag(1, 2) and diag(2, 1), and the op bound sqrt 2 follows. The standard basis fixes K_L up to scale, and there K_L^dag K_L is diagonal for 1 of 12 spinors: read literally, the card's diag(1, 2) holds only there (its K_{L, xi} is not visible). Not checked: E1, E3, E4; E2's overlap ceiling and sin(psi) bound; h = c_+ h_0 + c_- conj(h_0); the card's proof of the floor; its closing of B1973 and R86-3; its premises (B2014 closed to this seat); controls and seal chain. Each plant alters one input and fails alone; the control exits 1. Known before, beyond the docstring's prior: this seat's own P-879 card (M3) computes m_2/m_3 of this same pencil, with the card's r and arccos((1 + s_L)/(3 - s_L)); its checks of 2026-11-24 found the least ratio to M3's floor 1.0025 near B1727's 1/3 and tested agy-002's M2 floor; its relays cite B1966, B1973 and P-882. The card's seat is fam3."
+}
