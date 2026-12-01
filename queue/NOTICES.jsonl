@@ -989,3 +989,13 @@
 {"at": "2026-12-01T10:39:53Z", "branch": null, "card": "Q0141", "text": "Q0141 REPRODUCED (deciding: True)"}
 {"at": "2026-12-01T10:39:53Z", "branch": null, "card": "Q0140", "text": "Q0140 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-01T10:39:53Z", "branch": null, "card": "Q0141", "text": "Q0141 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0142", "text": "Q0142: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_f25_markoff_ge8_b704_refiled.md (found on its branch; refiles Q0048)"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0048", "text": "Q0048 is refiled by Q0142, and is not taken further"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0143", "text": "Q0143: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_sm_c11_gt_anomalies_refiled.md (found on its branch; refiles Q0021)"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0021", "text": "Q0021 is refiled by Q0143, and is not taken further"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0144", "text": "Q0144: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_step4_intrinsic_three_root_baseline.md (found on its branch)"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0142", "text": "Q0142 FLAG for the author (A3): experiment"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0142", "text": "Q0142 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0143", "text": "Q0143 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0144", "text": "Q0144 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0143", "text": "Q0143 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}

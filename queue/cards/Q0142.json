@@ -1,0 +1,29 @@
+{
+ "id": "Q0142",
+ "seat_code": "fam3-v1-high-03",
+ "branch": "agy-002/verify",
+ "commit": "679438cd7f6510afd6d4aa67b5fcedf6e199bd27",
+ "card_path": "relays/claims/CLAIM_2026-12-01_a2_f25_markoff_ge8_b704_refiled.md",
+ "title": "Coupled E_8 two-register group G_E8 (order 156,000, abelianization Z/2), complete 15,625-point F_25 Markoff variety with cusp-leaf 4-orbit subgroup and Frobenius/swap partition, Q_3/2T/BD_5 Hom table and Lagrange obstruction, and B704 Q-irr",
+ "status": "RETURNED_AT_INTAKE",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0048"
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T11:06:50Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0048"
+  },
+  {
+   "at": "2026-12-01T11:06:50Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the rerun: the decisive lines are 3 with hash 57ae47e87066cb7a; the card says 3 with 042669c3ba3ebab8"
+  }
+ ],
+ "claim_sha256": "47ea4b5f3c27a179c35a49950d5de395e3caf9884fd863ed87565ad60c85ff0b"
+}

@@ -1,0 +1,140 @@
+{
+ "terms": {
+  "codes": [
+   "B1983",
+   "B704",
+   "P-374",
+   "P-876",
+   "P-882"
+  ],
+  "words": [
+   "abelianization",
+   "complete",
+   "coupled",
+   "cusp-leaf",
+   "frobenius",
+   "group"
+  ],
+  "words_left_out": [
+   "lagrange",
+   "markoff",
+   "obstruction",
+   "orbit",
+   "order",
+   "partition",
+   "point",
+   "q-irreducibility",
+   "refiles",
+   "subgroup",
+   "table",
+   "two-register",
+   "variety"
+  ]
+ },
+ "producer_sweep": "git grep across origin/main (cce748b99) finds B704 (multiquadratic Galois seam), B1983 (F_p Markoff orbits for prime p <= 47 only, not F_25), and P-876; no banked arc computes G_E8 = SL(2, F_25) *_{Z/2} BD_5 (156,000, abelianization Z/2), the complete 15,625-point F_25 Markoff variety with [600, 60, 40, 1] cusp-leaf subgroup and Frobenius/swap fixed-point partition, or the Q_3/BD_5/2T Hom table and v_3(156000) = 1 Lagrange obstruction",
+ "topic": {
+  "regex": "B1983|B704|P\\-374|P\\-876|P\\-882|abelianization|complete|coupled|cusp\\-leaf|frobenius|group",
+  "verdict": "VERDICT topic-sweep /B1983|B704|P\\-374|P\\-876|P\\-882|abelianization|complete|coupled|cusp\\-leaf|frobenius|group/: 362 of 1762 arcs on main match (NEGATIVE 58, OPEN 26, PROVED 275, RETRACTED 3); 130 register rows match (DECLINED 1, DONE 72, QUEUED 57)",
+  "matches": [
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1945",
+   "B1951",
+   "B1952",
+   "B1959",
+   "B1982",
+   "B1983",
+   "B700",
+   "B704",
+   "B869",
+   "B884",
+   "B9",
+   "B942",
+   "B957",
+   "B959",
+   "B96",
+   "B960",
+   "B962",
+   "B963",
+   "B964",
+   "B967",
+   "B968",
+   "B971",
+   "B978",
+   "B980",
+   "B984",
+   "B985",
+   "B987",
+   "B988",
+   "B990",
+   "B993",
+   "B994",
+   "B996",
+   "B997",
+   "P-720",
+   "P-776",
+   "P-817",
+   "P-825",
+   "P-829",
+   "P-845",
+   "P-846",
+   "P-849",
+   "P-850",
+   "P-854",
+   "P-856",
+   "P-858",
+   "P-860",
+   "P-863",
+   "P-865",
+   "P-866",
+   "P-868",
+   "P-870",
+   "P-872",
+   "P-873",
+   "P-881",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE SPECIALIST BAR'S LITERATURE HALF RETRIEVED (WebSearch returned to this bench today; on the first search against SEAM-A, B707's THIRD named-but-never-run bridge test -- 'Lee x B680/B683' -- turned ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [
+  "experiment"
+ ],
+ "rerun": {
+  "status": "RETURNED_AT_INTAKE",
+  "reasons": [
+   "the decisive lines are 3 with hash 57ae47e87066cb7a; the card says 3 with 042669c3ba3ebab8"
+  ],
+  "commit": "679438cd7f6510afd6d4aa67b5fcedf6e199bd27",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.8,
+  "output_sha256": "042669c3ba3ebab8",
+  "decisive": {
+   "lines": 3,
+   "sha256": "57ae47e87066cb7a"
+  }
+ }
+}

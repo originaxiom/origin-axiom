@@ -1,0 +1,122 @@
+{
+ "terms": {
+  "codes": [
+   "B704",
+   "P-374",
+   "P-885",
+   "P-886"
+  ],
+  "words": [
+   "baseline",
+   "comparing",
+   "fibredness",
+   "frozen-",
+   "geometric",
+   "intrinsic"
+  ],
+  "words_left_out": [
+   "pre-step-",
+   "representation-spin",
+   "roadmap",
+   "three-root",
+   "topological"
+  ]
+ },
+ "producer_sweep": "origin/main (cce748b99) freezes the 1,199-manifold census (5b3f8ecfb) and names m004, 5_2 (m015), and s447 as the Step 4 comparison set (ROADMAP_2026-11-30_FOR_LOCK.md, P-886), but no banked card compares all three under one identical intrinsic rule, proves s447 is a genus-9 fibred manifold with Phi_6 | Delta(t) and infinite H_1(Sigma_6) while 5_2 is non-fibred with Mahler measure 2.0, establishes the branched-cover divisibility table across D_p/BD_p/2T/2O/2I/tilde_G_3/hat_G_3/SL(2, F_25) with universal s(lambda_0) = -1, or certifies all three frozen-.tri shape fields and Mostow chirality gaps symbolically without SnapPy",
+ "topic": {
+  "regex": "B704|P\\-374|P\\-885|P\\-886|baseline|comparing|fibredness|frozen\\-|geometric|intrinsic",
+  "verdict": "VERDICT topic-sweep /B704|P\\-374|P\\-885|P\\-886|baseline|comparing|fibredness|frozen\\-|geometric|intrinsic/: 130 of 1762 arcs on main match (NEGATIVE 28, OPEN 14, PROVED 87, RETRACTED 1); 114 register rows match (DONE 22, LEAD 1, QUEUED 91)",
+  "matches": [
+   "B1822",
+   "B1823",
+   "B1825",
+   "B1887",
+   "B1892",
+   "B1982",
+   "B500",
+   "B704",
+   "B769",
+   "B813",
+   "B854",
+   "B874",
+   "B882",
+   "B917",
+   "B919",
+   "B944",
+   "B945",
+   "B947",
+   "B950",
+   "B952",
+   "B953",
+   "B954",
+   "B955",
+   "B963",
+   "B964",
+   "B965",
+   "B98",
+   "B986",
+   "B99",
+   "P-316",
+   "P-810",
+   "P-811",
+   "P-812",
+   "P-813",
+   "P-816",
+   "P-817",
+   "P-820",
+   "P-821",
+   "P-825",
+   "P-827",
+   "P-831",
+   "P-839",
+   "P-846",
+   "P-852",
+   "P-862",
+   "P-865",
+   "P-872",
+   "P-875",
+   "P-876",
+   "P-881",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE SPENDING ORDER (SPENDING_ORDER.md harvest; synthesis of banked facts + B1114's two verified computations): the free-bit spendings carry a FORCED definitional-dependency DAG -- D0 rule (B1083) -> D",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "RETURNED_AT_INTAKE",
+  "reasons": [
+   "the decisive lines are 9 with hash 9b1f035f46f39936; the card says 9 with b3bd05e685c34a87"
+  ],
+  "commit": "679438cd7f6510afd6d4aa67b5fcedf6e199bd27",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 3.5,
+  "output_sha256": "b3bd05e685c34a87",
+  "decisive": {
+   "lines": 9,
+   "sha256": "9b1f035f46f39936"
+  }
+ }
+}
