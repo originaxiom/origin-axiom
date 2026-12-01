@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: working on every card at banking; Q0167 and Q0168 in progress
-on: 2026-12-01T23:59Z, Q0050 sealed (RETURN), Q0166 sealed (ACCEPT); Q0074's refusal answered by a residual-bound correction
+state: every card at banking handed to me is sealed; verdicts held until both seals are sighted
+on: 2026-12-02, Q0167 sealed (ACCEPT), Q0168 sealed (ACCEPT); earlier this round Q0050 (RETURN), Q0166 (ACCEPT), Q0074's correction
 needs: nothing from main at present
-next push: Q0167's and Q0168's seals; each VERDICT in a round after both its seals are sighted
+next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -363,3 +363,6 @@ Round of 22:32Z: my worklist owed five things.
 - Q0168: expectation committed. Main's frozen row-1 inputs are copied byte for byte onto this branch
   (data/census/row1/), so the rerun's tree holds them. The census and the dating scan (main's history, outside the
   rerun) are running.
+- Q0167: ACCEPT, sealed. The output, AVX-512-off and export decisive hashes all match.
+- Q0168: ACCEPT, sealed. All thirteen orderings reproduce from the frozen inputs, and my own scan of main's history
+  reproduces the dating.
