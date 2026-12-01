@@ -1,0 +1,5 @@
+identities in Z[x, y, z, kappa]: True
+exhaustive: 17 odd primes 3..61, 499 sectors; disagreements with the law 0, with my fibre law 0; sum over kappa = p^3 on every prime: True; p = 3 counts (kappa = 0, 1, 2): [16, 1, 10]
+fibre law against the closed form on 18 more primes 67..151 (1926 sectors): disagreements 0
+DECISIVE: the conic-fibration identities hold, and #X_kappa(F_p) = p^2 + ((kappa - 2)/p)(3 + ((kappa + 2)/p)) p + 1 on all 499 sectors of the 17 odd primes 3..61 (p = 3: [16, 1, 10]) and, by the fibre law, on 18 more primes to 151: True
+RESULT: the card's law reproduces
