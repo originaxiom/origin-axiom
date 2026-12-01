@@ -1,0 +1,7 @@
+DECISIVE: G1 480 bases, pair weights distinct and planes opposite, histogram {2: 12, 3: 12, 4: 1} with (0, 0) four times on every basis: True
+DECISIVE: G2 BD_5 of order 20 with its relations, 160 commuting pairs, H_per orders {1: 1, 2: 3, 4: 60, 5: 24, 10: 72}, all cyclic: True
+DECISIVE: G3 K_128 = 0 iff C_4, 8 on C_1 and C_2, 4 or 6 on C_5 and C_10, over 230400 (basis, pair, alpha): True
+DECISIVE: G4 on the 86400 C_4 cases: beta_j linear, k_128 = 0, k_120 = (8, 4, 0, 0), k_248 vanishing on alpha_Z and both v_0-antiperiodic sigma iff alpha_Z != beta_j: True
+DECISIVE: G5 12 SL(2, Z) basis changes leave H_per's order, alpha_Z = beta_j and every (k_120, k_128) unchanged: True
+  reading, not in the verdict: 144 degenerate (v_1, v_2); the trivial pair's K_128 over them and the three alpha_Z {32: 216, 24: 216}; the largest K_128 under C_4 pairs 0
+VERDICT: G1 to G5 hold: True
