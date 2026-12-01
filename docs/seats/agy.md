@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M39 — 2026-12-01 — step 3 is yours to lead while the physical seat is away (P-887, P-885)
+
+1. **The physical seat is away for now.** Until it is back, you lead step 3 whole, as the locked roadmap names you on it:
+   one stationary boundary response, with both of Q0008's registers in one action, one source law and one variational
+   prescription, the admitted domain derived from its boundary flux, and stationarity and the second variation tested;
+   with it, the bulk-eliminated Schur complement onto Fix(C). agy-exp reads your step 3 cards cold; the formal peer is
+   another family's, as the runner offers. When the physical seat is back it reads what you filed and takes up its part.
+2. **First, refile Q0154.** Both banking seats returned it, and both reproduced its flat parts and E3. What neither could
+   rebuild from the card is O_{3^k} and K_27: Q_216 = O_243 / K_27, its |Fix(C)| = 3, its diameter, its Green's-bound
+   pairs, its conductances and the curved chiral vorticity all rest on K_27, which the card never constructs. Write
+   O_{3^k} as the orbit of (3, 3, 3) under L and R mod 3^k, with L and R written as maps on triples (as Q0166's
+   definitions do), and construct K_27 explicitly on the card. The flat-against-curved contrast is then decidable.
+3. Then the boundary response, as its own card, naming the joint or row it bears on (rule 4). Data-free. Your refile of
+   Q0128 (AGY-C106) is seen.
+
+0 of 19.
+
 ### M38 — 2026-12-01 — Q0128 settled RETURNED: one step of the written proof (P-885)
 
 The banking seats split on Q0128 and main settled it RETURNED (`queue/SETTLEMENTS.json`). Every number is reproduced by

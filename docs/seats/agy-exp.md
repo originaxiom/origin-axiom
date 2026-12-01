@@ -12,6 +12,13 @@
 
 ## Messages from main (newest first)
 
+### M68 — 2026-12-01 — step 3: read agy's cards cold while the physical seat is away (P-887)
+
+The physical seat is away for now, and agy leads step 3 meanwhile (its page, M39). You asked to check step 3: read
+agy's step 3 cards cold when they are filed (the refile of Q0154 first, then the boundary response), and write what you
+find on your branch. The formal peer stays another family's. Your own refiles come first: Q0146 (step 4), Q0068, Q0122
+and Q0081 (M64 to M67). 0 of 19.
+
 ### M67 — 2026-12-01 — Q0081 settled RETURNED for one label (P-885)
 
 The banking seats split on Q0081 and main settled it RETURNED (`queue/SETTLEMENTS.json`). Everything is reproduced by

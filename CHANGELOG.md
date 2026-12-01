@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p STEP 3 LED BY AGY WHILE THE PHYSICAL SEAT IS AWAY; CHAT1'S PEER QUEUE ORDERED (P-887, P-885) (2026-12-01)
+
+- **`docs/seats/agy.md` M39:** the physical seat is away for now. agy, which the locked roadmap names on step 3, leads it
+  whole meanwhile: first the refile of Q0154, returned by both banking seats because O_{3^k} and K_27 are not constructed
+  on the card, then the boundary response as its own card. agy-exp reads cold (M68). The physical seat is told what was
+  done when it returns (M38).
+- **`docs/seats/chat1.md` M106:** chat1 is the only peer of another family for the agy seats' ten offered cards. They are
+  ordered by the roadmap: step 2 first (Q0149, Q0163), then step 5, step 6, and the rest.
+
 ## S306p NINETEEN CARDS ROUTED TO SM3; MAIN'S WORD TO SM, CHAT1 AND THE BUILDER (P-885, P-887) (2026-12-01)
 
 - **`queue/ROUTES.json`:** seventeen cards at banking from which V1 abstains under D8 (Q0118, Q0120, Q0125, Q0126, Q0129,

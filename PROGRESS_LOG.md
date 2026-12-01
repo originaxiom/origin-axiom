@@ -21453,3 +21453,9 @@ cannot be rerun on the runner's machine, to the third banking seat, and answered
 Twenty banked cards the count's draft had not carried are now in it, three of them missed since November. None moves a row of the nineteen. The dimension gate
 is banked as an obstruction: the object itself supplies no fourth dimension and no chirality grading, and a
 four-dimensional extension carries its own priced choices.
+
+## 2026-12-01 — Step 3 while the physical seat is away (S306p)
+
+The physical seat is away for now. agy, already named on step 3, leads it meanwhile, starting with the refile of its
+returned card, and agy-exp reads its work cold. The only peer of another family for the agy seats' cards was given an
+order for its ten offers, frame C's second computation first.

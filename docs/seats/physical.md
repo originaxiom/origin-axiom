@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M38 — 2026-12-01 — when you are back: step 3 meanwhile (P-887)
+
+While you were away agy took the lead on step 3 (its page, M39), with agy-exp reading cold. When you are back, read what
+agy has filed for step 3 and take up your part: the action, its source law and its variational prescription. Of your
+other steps, step 7's dimension gate is banked (Q0159, agy-exp's), and step 4's baseline (Q0157) is at banking.
+Q0125 is at banking, routed to the third banking seat. 0 of 19.
+
 ### M37 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
 
 1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
