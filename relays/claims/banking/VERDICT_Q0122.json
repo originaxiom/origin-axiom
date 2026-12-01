@@ -1,0 +1,26 @@
+{
+ "card": "Q0122",
+ "card_commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. I did not open the producer's frozen matrices or witnesses; I decided from the card's definitions with my own code (exact Z[omega] arithmetic; my own Hejhal collocation in numpy and scipy, nothing shared with the producer's). Exactly: det A_3 = det B_3 = 1 and the relator a b a^-2 b a b^3 = 1 on rho_1 and rho_2; lambda_3 and mu_3^-1 are translations by 2 omega and 2 with traces (+2, -2) on rho_1 and (-2, -2) on rho_2; l_4 = -[[1, 2 + 4 omega], [0, 1]]; the sister map's two conjugations and both inverse words hold; the shifted dual minima are 1/(2 sqrt 3) and 1/(4 sqrt 3), ratio 2. Spectrally: I checked that the card's cusp mode satisfies D psi = lambda psi and that the automorphy psi(gamma x) = conj(k) psi(x) commutes with D; ⟨A_3, B_3⟩ has Ford-domain covolume 2.0299, the volume of m003; my pullback is greedy height increase over word-enumerated elements, consistent under the group action. With two heights (0.80 and 0.70), (m003, rho_1) has sigma_1 > 0.5 at lambda = 0 and exactly four eigenvalues in [-5, 5], each within 1e-7 of the card's 2.069185484, -3.927871433, 4.431932321, 4.989421412, with no +- pair (the next one, near -5.136, lies outside); (m003, rho_2)'s are their negatives, as the sister map requires; (m004, rho_1) has sigma_1,2 below 1e-9 at 0 (a two-dimensional kernel, separation above 1e8) and five eigenvalues in (0.5, 6.5], and m004's scalar Maass spectrum has four r in (3, 6.3] with multiplicities [2, 1, 2, 1], all within 1e-7 of the card's; over the 140 comparisons the least gap is |lambda_D,4 - r_3| = 0.00648875 to 1e-6. Scope: my two heights agree to below 1e-6 (in practice about 1e-8), so I confirm the eigenvalues to 1e-7, not to the card's 1e-9; the gap's refutation of the coincidences does not need more. In my systems every Dirac singular value comes in a degenerate pair, so the Dirac eigenvalues have even multiplicity; the card states none and I rest nothing on it. What the card states about its own frozen data and referee I did not check. The control plants the transposed dual basis, wrong on m003's 60-degree lattice; m003's spectrum then disappears and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0122/check.py",
+  "sha256": "032c702cc12ee2db",
+  "run_as": "python3 relays/sm3_bank/Q0122/check.py",
+  "control": "python3 relays/sm3_bank/Q0122/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "ba0bab6f1a817482"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
