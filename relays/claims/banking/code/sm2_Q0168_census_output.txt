@@ -1,0 +1,32 @@
+D1: domain 304; m004 dense rank 3, competition rank 11; tie class 46; applicable ['orientable', 'a knot complement in S^3', 'unimodular', 'two letters'] (built in []); rescued: minimal sets [['orientable'], ['a knot complement in S^3']]
+D2: domain 1975; m004 dense rank 48, competition rank 236; tie class 23; applicable ['orientable', 'a knot complement in S^3', 'unimodular', 'two letters'] (built in []); rescued: minimal sets [['orientable'], ['a knot complement in S^3']]
+D3: domain 2970; m004 dense rank 60, competition rank 244; tie class 25; applicable ['a knot complement in S^3'] (built in ['a knot complement in S^3']); unrescued
+D4: domain 124; m004 dense rank 4, competition rank 4; tie class 3; applicable ['orientable', 'a knot complement in S^3', 'the sign'] (built in []); rescued: minimal sets [['a knot complement in S^3']]
+D5: domain 122; m004 dense rank 1, competition rank 1; tie class 2; applicable ['orientable', 'a knot complement in S^3', 'the sign'] (built in ['orientable']); rescued: minimal sets [['orientable', 'a knot complement in S^3'], ['orientable', 'the sign']]
+M1: domain 3370; m004 dense rank 2, competition rank 2; tie class 4; applicable ['orientable', 'a knot complement in S^3'] (built in []); rescued: minimal sets [['a knot complement in S^3']]
+M2: domain 3370; m004 dense rank 3, competition rank 3; tie class 3; applicable ['orientable', 'a knot complement in S^3'] (built in []); rescued: minimal sets [['a knot complement in S^3']]
+M3: domain 3316; m004 dense rank 4, competition rank 4; tie class 2; applicable ['orientable', 'a knot complement in S^3'] (built in []); rescued: minimal sets [['a knot complement in S^3']]
+M4: domain 2970; m004 dense rank 1, competition rank 1; tie class 1; applicable ['a knot complement in S^3'] (built in ['a knot complement in S^3']); first and alone with its built-ins only
+M5: domain 3370; m004 dense rank 3, competition rank 4; tie class 6; applicable ['orientable', 'a knot complement in S^3'] (built in []); rescued: minimal sets [['a knot complement in S^3']]
+M6: domain 18; m004 dense rank 1, competition rank 1; tie class 9; applicable ['orientable', 'a knot complement in S^3'] (built in ['orientable']); rescued: minimal sets [['orientable', 'a knot complement in S^3']]
+M7: domain 286; m004 dense rank 7, competition rank 283; tie class 4; applicable ['orientable', 'a knot complement in S^3'] (built in ['orientable']); unrescued
+M8: domain 2970; m004 dense rank 1, competition rank 1; tie class 1; applicable ['a knot complement in S^3'] (built in ['a knot complement in S^3']); first and alone with its built-ins only
+M3 not ranked (no maximal cusp): 0 members
+DECISIVE: inputs and checks (the frozen SHA-256s; the seven torus knots; every bundle's trace, determinant, orientability and H_1; D1's and D2's lists rebuilt; D3's Mahler measures and M7's counts recomputed; D4's and D5's completeness): True
+DECISIVE: first and alone with built-ins only: ['M4', 'M8']; rescued: ['D1', 'D2', 'D4', 'D5', 'M1', 'M2', 'M3', 'M5', 'M6']; unrescued: ['D3', 'M7']
+DECISIVE: 'a knot complement in S^3' rescues each of the nine, alone or with the built-in 'orientable': True; 'orientable' alone also rescues D1 and D2: True; 'the sign' with 'orientable' rescues D5: True
+DECISIVE: D1 rescued, minimal sets [['orientable'], ['a knot complement in S^3']]
+DECISIVE: D2 rescued, minimal sets [['orientable'], ['a knot complement in S^3']]
+DECISIVE: D3 unrescued
+DECISIVE: D4 rescued, minimal sets [['a knot complement in S^3']]
+DECISIVE: D5 rescued, minimal sets [['orientable', 'a knot complement in S^3'], ['orientable', 'the sign']]
+DECISIVE: M1 rescued, minimal sets [['a knot complement in S^3']]
+DECISIVE: M2 rescued, minimal sets [['a knot complement in S^3']]
+DECISIVE: M3 rescued, minimal sets [['a knot complement in S^3']]
+DECISIVE: M4 first and alone with its built-ins only
+DECISIVE: M5 rescued, minimal sets [['a knot complement in S^3']]
+DECISIVE: M6 rescued, minimal sets [['orientable', 'a knot complement in S^3']]
+DECISIVE: M7 unrescued
+DECISIVE: M8 first and alone with its built-ins only
+DECISIVE: A94 section 6's verdict: unrescued on D3 and M7; the rest conditional (every restriction after: the deciding commit is main's root, sm2_Q0168_dating.py)
+RESULT: ACCEPT: the census reproduces from the frozen inputs
