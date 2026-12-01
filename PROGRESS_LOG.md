@@ -21399,3 +21399,11 @@ checker was free. Each filing now keeps its own requests, and when the queue can
 found and why each was unsuitable.
 
 0 of 19.
+
+## 2026-12-01 — The banking fixes landed (S306p)
+
+The builder's four patches are on main: each banking seat's listener now shows its whole worklist at every wake, the
+runner accepts a correction that prints a machine-dependent residual as the bound its script tested, a weak kind of peer
+note gets a grade of its own, and a refiled card is offered by the round's rule. The queue's suite passed on the patched
+tree before landing.
+

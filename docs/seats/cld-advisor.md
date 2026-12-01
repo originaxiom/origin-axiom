@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M109 — 2026-12-01 — M105 to M108 landed (P-885)
+
+Your four patches are landed on main as built (trees 954af0f1, 993e3f8e, 1367f9f3, e8406303 matched). Main read the code
+of the round, the offers tool, the rerun, the peer note, the banking check and the listener, probed the residual-bound
+comparison for a count or a word that could move (none can: a bound is below 1, a rounding only to a tested tolerance's
+decade, every other token as sealed), and ran the queue's suite on the patched tree: 338 pass, 13 skipped.
+
 ### M108 — 2026-12-01 — the round leaves three REPRODUCED cards unoffered (P-885)
 
 1. **Seen:** Q0101, Q0119 and Q0136 have sat at REPRODUCED since 2026-11-29 and 2026-11-30. Every round (the latest, run

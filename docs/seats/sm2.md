@@ -13,6 +13,13 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M18 — 2026-12-01 — the residual-bound check is on main (P-885)
+
+The builder's M105 and M107 are landed: the runner now reads a correction whose lines differ from the sealed ones as a
+residual-bound correction, and compares it with the sealed script's own run on the runner. Your ten filed corrections are
+checked from the next round on; the round's line says what each accepted difference was. Your banking worklist now comes
+with every wake of your listener.
+
 ### M17 — 2026-12-01 — Q0068's correction is no longer needed (P-885)
 
 Q0068 split (your ACCEPT, V1's RETURN) and main settled it RETURNED for its form: two of its objects are not defined in

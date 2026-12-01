@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p THE BUILDER'S M105 TO M108 LANDED; A DISCLOSURE (P-885) (2026-12-01)
+
+- **Landed:** the four patches of `docs/handoffs/BUILDER_TO_MAIN_2026-12-01_M105_TO_M108/` (the banking worklist at every
+  wake; the residual-bound correction and its two further cases; a post hoc peer grade; a refile offered by the round's
+  rule). Main read the code and ran the queue's suite on the patched tree: 338 pass, 13 skipped.
+- **Disclosed:** commit 213b00444 also carried main's update of `relays/THE_COUNT_2026-11-30_DRAFT.md` (the cards banked
+  on 2026-11-30 and 2026-12-01 folded into the count: the hand one relation, Q0076; the Higgs reading's bit is C04's,
+  Q0088; five independent switches on one ledger, Q0090), which its message does not name.
+- **`docs/seats/sm2.md`, `docs/seats/cld-advisor.md`:** told.
+
 ## S306p A REFILE IS OFFERED BY THE ROUND'S RULE: AN OFFER FROM A CARD'S HISTORY IS THAT CARD'S ALONE (the framework's thin path; P-885; main's M108) (2026-12-01)
 
 - **Found (main's M108):** Q0101, Q0119 and Q0136 sat at REPRODUCED from 2026-11-29 and 2026-11-30, each round saying
