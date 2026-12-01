@@ -1,0 +1,5 @@
+E1: |G_4| = 1944, |G_2| = 24 on 8 sites of O_9, |K_4| = 81 abelian True exponent 9 True, = Z/9 x Z/9 True, regular on each of the 8 fibres True; Dual(K_4) orbits under G_2: 19, sizes {1: 3, 3: 6, 6: 10}
+E2: Q_1 Q_2 Q_4 = P_12 over Q(zeta_9): True; inversion-closed order-9 size-6 orbits 3, nullities of Q_r(W_+) there [((1, 8),), ((2, 8),), ((4, 8),)]; all other orbits nullity 0: True; |S| = 3, |H_chi| = 4 with element orders [1, 2, 2, 2], |S \ G_2 / H_chi| = 2
+DECISIVE: E1 |G_4| = 1944, K_4 = Z/9 x Z/9 regular on the 8 fibres, 19 Dual(K_4) orbits {1: 3, 3: 6, 6: 10}: True
+DECISIVE: E2 P_12 exact; nullity 8 on exactly the three inversion-closed order-9 size-6 orbits, one quartic each (r = 1, 2, 4), 0 on the other 16; Mackey |S \ S_4 / H_chi| = 2 with |S| = 3, H_chi = V_4: True
+RESULT: the card reproduces
