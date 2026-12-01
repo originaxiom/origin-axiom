@@ -14,7 +14,7 @@ c108_step3_boundary_response_and_fixc_schur_producer.py and zero echoed producer
 - RPF_3: 90-digit mpmath verification of kinetic-normalized M_hat^(X)(omega) across all distinct
   cusp impedances via explicit Newton-Schulz inverse square root of H_kin(omega) (no Fourier shortcut).
 - RPF_4: Finite-cutoff cusp BVP shooting bracket (Neumann omega tanh(omega L) vs Dirichlet
-  omega coth(omega L) at L = 250) converging to infinite-cusp stationary response to < 10^(-60).
+  omega coth(omega L) at L = 115 in 350-dps arithmetic) converging to infinite-cusp stationary response to < 10^(-60).
 - RPF_5: 12 independent deterministic skew-Hermitian Cayley U(3) x U(|B|) x U(120) basis scramblings
   (no Ginibre QR), checking unitarity < 10^(-13), 90 pairwise distances > 1/10, and spectrum drift < 10^(-12).
 
@@ -398,18 +398,20 @@ def _rpf2_3_4_greens_and_shooting(out_by_r, spaces):
     flat_skew_max = mp.mpf(0)
     curved_skew_err = mp.mpf(0)
     shoot_bracket_max = mp.mpf(0)
-    L_cut = mp.mpf(250)
+    shoot_strict_ok = True
 
     for msq in pos_om_sq:
-        om = 2 * mp.pi * mp.sqrt(mp.mpf(msq.numerator) / mp.mpf(msq.denominator))
-        # RPF_4 shooting bracket: omega * tanh(omega * L) < omega < omega * coth(omega * L)
-        om_neu = om * mp.tanh(om * L_cut)
-        om_dir = om / mp.tanh(om * L_cut)
-        if not (om_neu < om < om_dir):
-            shoot_bracket_max = mp.mpf(1)
-        gap_br = om_dir - om_neu
+        with mp.workdps(350):
+            L_cut = mp.mpf(115)
+            om_hi = 2 * mp.pi * mp.sqrt(mp.mpf(msq.numerator) / mp.mpf(msq.denominator))
+            om_neu = om_hi * mp.tanh(om_hi * L_cut)
+            om_dir = om_hi / mp.tanh(om_hi * L_cut)
+            if not (om_neu < om_hi < om_dir):
+                shoot_strict_ok = False
+            gap_br = mp.mpf(str(om_dir - om_neu))
         if gap_br > shoot_bracket_max:
             shoot_bracket_max = gap_br
+        om = 2 * mp.pi * mp.sqrt(mp.mpf(msq.numerator) / mp.mpf(msq.denominator))
 
         for sname, Sw_m, Sy_m in (("O_27", Sw27_m, Sy27_m), ("Q_216", Sw216_m, Sy216_m)):
             Hk = Sw_m + om * mp.eye(3)
@@ -439,7 +441,7 @@ def _rpf2_3_4_greens_and_shooting(out_by_r, spaces):
         and flat_skew_max < mp.mpf(10) ** (-75)
         and curved_skew_err < mp.mpf(10) ** (-75)
     )
-    rpf4_ok = (shoot_bracket_max < mp.mpf(10) ** (-60))
+    rpf4_ok = (shoot_strict_ok and shoot_bracket_max < mp.mpf(10) ** (-60))
     return (
         str(mu0_27),
         str(skew_rat_216),
