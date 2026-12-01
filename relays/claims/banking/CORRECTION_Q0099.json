@@ -3,9 +3,9 @@
  "verdict_sha256": "990eed2e8bbc3b589fa374a84dd84982e43f184751b84e53d24c86fa8c2ffbae",
  "script": {
   "path": "relays/claims/banking/q0099_own.py",
-  "sha256": "0fb20f7c937437fe",
+  "sha256": "3239e3fb59e509d6",
   "run_as": "python3 relays/claims/banking/q0099_own.py",
   "control": "python3 relays/claims/banking/q0099_own.py --plant-chi"
  },
- "reason": "residual-bound correction (main's M105): the new script is the sealed script with two residuals printed as the bounds the sealed script tests in place of their machine digits: line G's max |det - 1| for r = 1, 2 and line C's invariance deviation, each as 1e-12; nothing else changes; the verdict and its word stand as sealed"
+ "reason": "residual-bound correction (main's M105): the new script is the sealed script with two residuals printed as the bounds the sealed script tests in place of their machine digits: line G's max |det - 1| for r = 1, 2 and line C's invariance deviation, each as 1e-12; and rank_on returns 0 on an empty multiplet, so that the failing control (--plant-chi, which empties a multiplet) exits 1 without a traceback, as the round requires; the decisive run does not reach that branch. Nothing else changes; the verdict and its word stand as sealed. Disclosed: the sealed script's own control exits 1 with that traceback; main's word is asked on reading the sealed run for the comparison (status)"
 }

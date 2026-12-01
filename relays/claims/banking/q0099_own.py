@@ -145,6 +145,8 @@ uc, Q, ec = sel(y2, -4), sel(y2, 1), sel(y2, 6)
 dc, Lm, Hb = sel(y4, 2), sel(y4, -3), sel(y4, -3)
 H = sel(y1, 3)
 def rank_on(T, first):
+    if T.size == 0:                         # an empty multiplet (the planted control's): rank 0
+        return 0
     M = np.moveaxis(T, first, 0).reshape(T.shape[first], -1)
     return int(np.linalg.matrix_rank(M, tol=1e-9))
 r_up = rank_on(cup_b[np.ix_(uc, Q, H)], 0)
