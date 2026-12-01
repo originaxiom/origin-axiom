@@ -1037,3 +1037,23 @@
 {"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0135", "text": "Q0135 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0135.md on the queue's branch"}
 {"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0135", "text": "Q0135 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0135", "text": "Q0135 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0156", "text": "Q0156: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_f25_markoff_ge8_b704_refiled_v2.md (found on its branch; refiles Q0142)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0142", "text": "Q0142 is refiled by Q0156, and is not taken further"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0157", "text": "Q0157: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_step4_intrinsic_three_root_baseline_refiled.md (found on its branch; refiles Q0144)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0144", "text": "Q0144 is refiled by Q0157, and is not taken further"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0152", "text": "Q0152 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0153", "text": "Q0153 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0154", "text": "Q0154 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0156", "text": "Q0156 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0157", "text": "Q0157 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0152", "text": "Q0152 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0153", "text": "Q0153 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0154", "text": "Q0154 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0141", "text": "Q0141 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0143", "text": "Q0143 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0141", "text": "Q0141 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0141.md on the queue's branch"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0143", "text": "Q0143 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0143.md on the queue's branch"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0141", "text": "Q0141 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0141", "text": "Q0141 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0143", "text": "Q0143 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0143", "text": "Q0143 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
