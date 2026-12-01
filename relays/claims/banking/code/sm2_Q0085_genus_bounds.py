@@ -106,6 +106,7 @@ for _ in range(10):
     U, V1, V2 = haar(3), haar(5), haar(5)
     Y1 = U * (E + X3 * Od) * V1; Y2 = U * (E + (Z3 * X3.T) * Od * X5) * V2
     drift = max(drift, abs(J_of(herm(Y1), herm(Y2)) - Jj), abs(detcp(herm(Y1), herm(Y2)) - dj))
+_tested_literal = drift < 1e-13                    # M107: the sealed script tests 10^-13 as mp.mpf(10) ** -13; tested here as a literal too
 print("DECISIVE: 10 Haar trials (a common U(3) on the left, a U(5) on the right of each): largest change in J and det_CP %s" % mp.nstr(_bnd(drift, mp.mpf(10) ** -13), 3))
 ok["jacobi"] = abs(mp.re(dj) + mp.mpf("0.006211197")) < mp.mpf(10) ** -9 and abs(Jj - mp.mpf("0.002428374")) < mp.mpf(10) ** -9 \
                and abs(Jj + Jb) < mp.mpf(10) ** -28 and drift < mp.mpf(10) ** -13 and abs(Jr - Jj) < mp.mpf(10) ** -28
