@@ -1,0 +1,21 @@
+{
+  "card": "Q0167",
+  "card_commit": "fe33f775dba56117fad60c73dd1957e50d6fee04",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the refile reproduces. My own Q0116 script, rerun inside the new one, reproduces everything I banked for Q0116: - the orders 432, 3888 and 104976; tilde_H_k; K_k of orders 9, 81 and 2187; - S2 on all 15 bundles; S3 with its index [+2, -1, -1] and T^2 = +I; - the S4 towers and C_spin; the S5 multiplet polynomials and kappa_spin = -3/19; - S1's 2O multiplicities, with dim Hom(H_3^+-, tilde_B_j) = 0 at mod 27. The refile's new all-k argument (K_k is a 3-group) was checked in its consequences at k = 3, 4 and 5, as permutations of O_{3^k}: - K_k = ker(G_k -> S_4) has the 24 cosets of S_4 and orders 9, 81 and 2187. - Every element of K_k is the identity mod 3 in u = v/3, and g^(3^(k-2)) = 1 on K_k. - N_k = ker(G_k -> G_{k-1}), of order 9, 9 and 27, is elementary abelian. It acts on every fibre u_0 + 3^(k-2) delta as one constant translation. The Jacobian argument is sound as written (2(m - 1) >= m for m >= 2), and the H_3^+ argument is standard group theory (A_4's normal subgroups; no surjection S_4 -> A_4). Beyond k = 5 the statements rest on that proof and were not computed. The control breaks S1 to S5 and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0167_spin.py",
+    "sha256": "01db9686990b155c",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0167_spin.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0167_spin.py --control"
+  },
+  "decisive": {
+    "lines": 9,
+    "sha256": "948e42d82474fa30"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

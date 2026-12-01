@@ -1,0 +1,21 @@
+{
+  "card": "Q0168",
+  "card_commit": "03016c306b6c49433b03edb35932d5bb1b602db9",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the census reproduces with my own code from main's frozen inputs (data/census/row1/ at ccccefbf4; the ten files checked against main's README SHA-256s and copied onto this branch byte for byte), under A94's definitions. - Read as the record: SnapPy's signatures, volumes, cusp volumes, presentations, fillings and fields. - Rebuilt from A94: D1's 304 substitution classes, D2's 1975 matrix classes with their Perron-Frobenius roots, all 2970 Mahler measures (all within 1e-40), every bundle's trace and determinant, D5's word lengths to 12 (words.json agrees), and M7's exceptional counts. D4's and D5's completeness checks also hold. - M4 and M8: first and alone with their built-ins only. - D1 and D2: rescued by 'orientable' alone or by 'a knot complement in S^3' alone. - D4, M1, M2, M3 and M5: rescued by 'a knot complement in S^3'. - D5 and M6: rescued by it with the built-in 'orientable'. D5 also by 'orientable' with 'the sign'. - D3 and M7: unrescued. Under M7, m004 is 283rd of 286 by competition rank. - A94 section 6's verdict: unrescued on D3 and M7, the rest conditional. - The dating, rerun on main's full history at 150453c4d with my own scan (sm2_Q0168_dating.py, outside the rerun, whose tree has no history): one root, 517783f2f. B2_moduli_evolution's first file is in it and its claim names the figure-eight, so the deciding commit is the root, and the before-or-after test is empty. The code proxy comes 16.6 days later. 'Orientable', 'a knot complement' and 'unimodular' first match in the root; 'the sign' 6.8 days and 'two letters' 12.7 days after. Every restriction is after, as the card says. - The control reads m004's crossing number as 99: M4 becomes unrescued and the script exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0168_census.py",
+    "sha256": "77aa3f16934ead3d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0168_census.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0168_census.py --control"
+  },
+  "decisive": {
+    "lines": 17,
+    "sha256": "40aba2fc5c4ae495"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
