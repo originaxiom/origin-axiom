@@ -1,0 +1,22 @@
+{
+ "card": "Q0156",
+ "card_commit": "787d3f29894ee224c230e59418cdad0d65566774",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, exactly over F_25 = F_5[d]/(d^2 - 2), Z and Q, recomputes every outcome in the card's failure list. G: |SL(2, F_25)| = 15600 and it is perfect; a Q_8 in it has [i, j] = -I; |BD_5| = 20 with BD_5^ab of order 4; G_E8 = (SL(2, F_25) x BD_5)/<(-I, j^2)> has order 156000, centre of order 2, commutator subgroup of order 78000 and abelianization of order 2. M: the 15,625 points fall into 25 leaves; kappa is conserved by L, R and P at every point; <L, R> has exactly 2 global fixed points, (0, 0, 0) and (2, 2, 2); P keeps every leaf; the cusp leaf kappa = -2 has 701 points in <L, R>-orbits of sizes [600, 60, 40, 1], whose representatives lift (this seat's lift over F_25, A = [[x, -1], [1, 0]] with B solved from the traces; the card names none, and the generated group is the same up to conjugacy for any lift) to groups of orders 15600, 240, 120 and 8 (SL(2, F_25), 2I.2, 2I, Q_8); m004's Riley fiber triple (tr u, tr v, tr uv) lies in the 600-orbit; and (size, |Fix(Fr)|, |Fix(P o Fr)|) = (1, 1, 1), (40, 40, 4), (60, 0, 2), (600, 0, 12). H: Hom(Q_3, BD_5) has 2 elements and Hom(BD_5, Q_3) 4, all with images of size 1 or 2; Hom(2T, BD_5) is trivial; BD_5 and 2T embed faithfully in SL(2, F_5); v_3(156000) = 1, so Q_3 (order 18) cannot embed in G_E8. B: sympy's minimal polynomials of sqrt(-3) + sqrt(5) + sqrt(-7) and sqrt(-3) + sqrt(5) are the card's x^8 + 20 x^6 + 382 x^4 - 3900 x^2 + 19881 and x^4 - 4 x^2 + 64, both irreducible over Q; at the 22 primes 7 <= p <= 97 the Kronecker symbols multiply ((105/p) = (-3/p)(5/p)(-7/p)) and, for p unramified, the degree-8 polynomial has 8 roots mod p exactly when all three symbols are +1 (22 of 22). The control replaces R by (z, y, y z + x): kappa is no longer conserved and the cusp-leaf orbits change, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0156_own.py",
+  "sha256": "d44586d78f55a138",
+  "run_as": "python3 relays/claims/banking/q0156_own.py",
+  "control": "python3 relays/claims/banking/q0156_own.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "254a35595ab5fb52"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

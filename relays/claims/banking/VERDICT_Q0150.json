@@ -1,0 +1,22 @@
+{
+ "card": "Q0150",
+ "card_commit": "ce4394e89405349d317e49031e52cb6a25999c23",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code recomputes every outcome in the card's failure list. In Z[x, y, z, kappa] (sympy), (2z - xy)^2 - (x^2 - 4)(y^2 - 4) - 4(kappa - 2) and (2z - xy)^2 - (x^2 - 4) y^2 - 4(kappa + 2 - x^2) both expand to 4(x^2 + y^2 + z^2 - xyz - (kappa + 2)). By exhaustive enumeration of F_p^3 for the 17 odd primes 3 <= p <= 61, all 499 (p, kappa) sectors have #X_kappa(F_p) = p^2 + ((kappa - 2)/p)(3 + ((kappa + 2)/p)) p + 1 with no failure, the counts sum over kappa to p^3 at every prime, and at p = 3 the counts for kappa = 0, 1, 2 are [16, 1, 10]; out of sample, the 211 sectors at p = 67, 71 and 73 also agree. Scope: the card's symbolic fiber-sum proof for all odd primes is not re-derived here; the law is confirmed at these 20 primes, and the conic-fibration identity on which that proof rests holds exactly. The control puts 3 - ((kappa + 2)/p) in the law: 465 of the 499 sectors fail, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0150_own.py",
+  "sha256": "a604c367a25d8e8b",
+  "run_as": "python3 relays/claims/banking/q0150_own.py",
+  "control": "python3 relays/claims/banking/q0150_own.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "12ac5fdb0cd9b149"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
