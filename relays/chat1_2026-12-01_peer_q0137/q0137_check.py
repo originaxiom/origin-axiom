@@ -37,8 +37,8 @@ spanning one F_5-line, the trivial pair's K_128 for each alpha_Z, and the larges
 
 PLANTS (one wrong input per condition; --plant G# runs that one and exits 1 if caught; --control runs all and exits 1
 if every plant is caught): G1 d^2 = 1 in place of d^2 = 2 (no longer a field). G2 j^2 = +1 (j = [[0, 1], [1, 0]]).
-G3 alpha_Z adding 5 in place of 10 (run 2; see RUNS). G4 the 3's weights taken from the doublet (the 2's) in place of the adjoint. G5 the
-pair mapped by the transpose, (h_1^a h_2^c, h_1^b h_2^d).
+G3 alpha_Z adding 5 in place of 10 (run 2; see RUNS). G4 the 3's weights taken from the doublet (the 2's) in place
+of the adjoint. G5 the pair mapped by the transpose, (h_1^a h_2^c, h_1^b h_2^d).
 
 NOT CHECKED HERE: that this algebra is the E_8 of the route (Ss(16) in E_8 and the 248's split are taken); P-876 and
 Q0019 as premises; the card's controls, float count and seal chain.
@@ -54,7 +54,8 @@ Decisive lines print booleans, counts and exact values only.
 
 RUNS. Run 1's G3 plant, r = diag(z^2, z^18) of order 10, was inert (its G3 still held), so the control exited 0.
 Run 2 replaces that plant by alpha_Z adding 5 in place of 10; nothing else changed. Run 1's outputs are kept as
-q0137_run1_*.txt.
+q0137_run1_*.txt. Run 3 only rewraps the plants' paragraph of this docstring (a line was too long); its outputs are
+the record.
 """
 import cmath
 import itertools
