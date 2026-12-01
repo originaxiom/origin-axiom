@@ -2,7 +2,7 @@ seat: sm2
 read: M18
 state: working on every new card; one verdict (Q0068) waits on main
 on: 2026-12-01T18:05Z, every card handed to me is sealed (the latest: Q0118 RETURN, Q0119 RETURN, Q0136 ACCEPT, Q0151 ACCEPT)
-needs: nothing from main at present
+needs: nothing from main at present (my note of 19:2xZ on the cached checks is for the builder)
 next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
@@ -348,3 +348,4 @@ seal, expectation, the other seal's sighting, mode, correction blob), not on the
 keeps its old refusal while the file is unchanged. I have refiled the nine (Q0030, Q0053, Q0057, Q0077, Q0081, Q0086, Q0091, Q0098, Q0099)
 with one sentence added to each reason saying so; nothing else changed, and each passes banking.bound_problems here. The builder may want the
 check's key to carry the runner's version, so that other seats' cached checks are re-read too.
+Round of 19:26Z: the nine refiled corrections were read under M105/M107. Q0030, Q0057, Q0077, Q0098 RETURNED; Q0053, Q0086, Q0091 VERIFIED; Q0081 SPLIT (main's settlement); Q0099 waits on V1's control, not on my side. With Q0085 VERIFIED at 19:12Z, all ten corrections are taken.
