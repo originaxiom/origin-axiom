@@ -811,13 +811,22 @@ def run_e4_multi_space_haar_scrambling(regs, vspaces):
     uf_mp = _mp_cayley_unitary(3, 10801)
     ub_mp = _mp_cayley_unitary(n27 - 3, 10802)
 
+    def _mp_solve_cols(A_m, B_m):
+        nr, nc = B_m.rows, B_m.cols
+        out = mp.matrix(nr, nc)
+        for c_idx in range(nc):
+            col_v = mp.lu_solve(A_m, B_m[:, c_idx])
+            for r_idx in range(nr):
+                out[r_idx, c_idx] = col_v[r_idx]
+        return out
+
     def _mp_schur_traces(Lw_m, Ly_m):
-        Sw_m = Lw_m[:3, :3] - Lw_m[:3, 3:] * mp.lu_solve(Lw_m[3:, 3:], Lw_m[3:, :3])
-        Sy_m = Ly_m[:3, :3] - Ly_m[:3, 3:] * mp.lu_solve(Ly_m[3:, 3:], Ly_m[3:, :3])
+        Sw_m = Lw_m[:3, :3] - Lw_m[:3, 3:] * _mp_solve_cols(Lw_m[3:, 3:], Lw_m[3:, :3])
+        Sy_m = Ly_m[:3, :3] - Ly_m[:3, 3:] * _mp_solve_cols(Ly_m[3:, 3:], Ly_m[3:, :3])
         Hk = Sw_m + mp.pi * mp.eye(3)
         Mk = Sy_m + mp.pi * mp.eye(3)
         # Similarity-invariant traces of H_kin^(-1) M_raw (== M_hat up to similarity):
-        A = mp.lu_solve(Hk, Mk)
+        A = _mp_solve_cols(Hk, Mk)
         A2 = A * A
         A3 = A2 * A
         return [A[0, 0] + A[1, 1] + A[2, 2], A2[0, 0] + A2[1, 1] + A2[2, 2], A3[0, 0] + A3[1, 1] + A3[2, 2]]
