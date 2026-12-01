@@ -1,0 +1,5 @@
+DECISIVE: K1 points 576, pairs 288, in J_12's fibres 240, in the others 48: True
+DECISIVE: K2 fibre sizes over J_12 [30, 15, 20, 15, 10, 30, 15, 20, 30, 10, 30, 15]; over 0, 5, 10, 15 [4, 24, 12, 8]: True
+DECISIVE: K3 fibres T-invariant True; T-orbits per J_12 fibre [1, 1, 2, 1, 2, 1, 1, 2, 1, 2, 1, 1] (sum 16), per other fibre [4, 4, 4, 4] (sum 16): True
+DECISIVE: K4 group [1, 7, 11, 13], orders {1: 1, 7: 4, 11: 2, 13: 4}, generators [7, 13]; orbits [[1, 7, 11, 13], [2, 4, 8, 14], [3, 9], [6, 12]] with fibre sizes [[30], [15], [20], [10]]: True
+VERDICT: K1 to K4 hold: True
