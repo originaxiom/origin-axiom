@@ -14,7 +14,7 @@ c108_step3_boundary_response_and_fixc_schur_producer.py and zero echoed producer
 - RPF_3: 90-digit mpmath verification of kinetic-normalized M_hat^(X)(omega) across all distinct
   cusp impedances via explicit Newton-Schulz inverse square root of H_kin(omega) (no Fourier shortcut).
 - RPF_4: Finite-cutoff cusp BVP shooting bracket (Neumann omega tanh(omega L) vs Dirichlet
-  omega coth(omega L) at L = 115 in 350-dps arithmetic) converging to infinite-cusp stationary response to < 10^(-60).
+  omega coth(omega L) at L = 115 in 500-dps arithmetic) converging to infinite-cusp stationary response to < 10^(-60).
 - RPF_5: 12 independent deterministic skew-Hermitian Cayley U(3) x U(|B|) x U(120) basis scramblings
   (no Ginibre QR), checking unitarity < 10^(-13), 90 pairwise distances > 1/10, and spectrum drift < 10^(-12).
 
@@ -401,7 +401,7 @@ def _rpf2_3_4_greens_and_shooting(out_by_r, spaces):
     shoot_strict_ok = True
 
     for msq in pos_om_sq:
-        with mp.workdps(350):
+        with mp.workdps(500):
             L_cut = mp.mpf(115)
             om_hi = 2 * mp.pi * mp.sqrt(mp.mpf(msq.numerator) / mp.mpf(msq.denominator))
             om_neu = om_hi * mp.tanh(om_hi * L_cut)
