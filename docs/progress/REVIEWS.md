@@ -9572,3 +9572,18 @@ failing control.
 - [ ] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C)
 
 **anchor-commit: `c2cedf651`**
+
+## Review 92 (opened 2026-12-01)
+
+- **held head:** `aee35ccb3`
+- **plants, SHA-256:** `7ebfa2ee702495351c01a594ebcc24faf53f5c2fe30359b10621948532246929`
+
+Opened at the 34th merge since Review 91's anchor `c2cedf651`, when the review-opened gate refused a push: main did not
+open it by the 30th merge, as its own practice says (R90-5's gate held). The window: the framework's landings M98 to M102
+(a plant counted against its stages; Review 91's findings in the queue's code; a banking seat's script exits 0 when it
+ran; a correction of a sealed verdict's script and a substitute banking seat; each card's text on the queue's branch; a
+refiled premise read through its refile), main's settlements of sixteen splits, the third banking seat's page and routes,
+the census frozen on main, the heavy reruns of Q0049 and Q0121, the roadmap round and the roadmap the author locked
+(P-887), and the corrections of P-886. Three cold readers read a git-archive copy of the held head in three folders with
+nine sealed plants; the trial's arcs and the plant ledger are not read.
+
