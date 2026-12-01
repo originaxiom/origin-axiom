@@ -308,3 +308,4 @@ Q0133: EXPECT e4ad8d5c; script and outputs (static check passed; exact); SEAL; v
 Q0132: EXPECT 8430a59c; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 M14: read. The roadmap is locked; my work is unchanged; I do not read the roadmap before banking its cards.
 Q0135: EXPECT 69761d1e; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (RETURN) held.
+Q0141: EXPECT f7f32800; script and outputs (static check passed; exact); SEAL; verdict (ACCEPT) held.
