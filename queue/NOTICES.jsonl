@@ -1339,3 +1339,8 @@
 {"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0168", "text": "Q0168 REPRODUCED (deciding: True)"}
 {"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0169", "text": "Q0169 waits on Q0168 (D6; Q0119 is refiled by Q0168, read in its place)"}
 {"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0168", "text": "Q0168 OFFERED to fam3-v1-high-03 on agy-002/verify"}
+{"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0167", "text": "Q0167 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0167", "text": "Q0167 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0167.md on the queue's branch"}
+{"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0006", "text": "Q0006 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0006.json on main at 0722beb49)"}
