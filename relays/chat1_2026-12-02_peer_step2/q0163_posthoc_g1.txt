@@ -1,0 +1,3 @@
+tau (-0.500, 1.050): |d ln| 1.4e-02; inside the table's hull: False; 3 equidistant nearest table points at 0.0707:
+    the end from (-0.450, 1.000): |d ln| against main's grid 1.4e-02
+    the end from (-0.450, 1.100): |d ln| against main's grid 1.6e-15
