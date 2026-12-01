@@ -5,7 +5,7 @@
  "commit": "79b0aec6af634f8588c461900b4468f90b6b777a",
  "card_path": "relays/claims/CLAIM_2026-11-30_agy_c102_b1997_k4_mackey_ninth_roots.md",
  "title": "Regular K_4 ~= (Z/9Z)^2 fiber Fourier decomposition and Mackey double-coset proof of Q(cos(2 pi / 9)) ninth-root W_+ quartics with multiplicity 2 on O_81 (B1997) (P-630, P-882) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-01T16:36:50Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 85601c7b8: extended, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-01T16:36:50Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "7ddc41665ef255e5e48388c2a29a6fc5fde0d3e6262a38f6e9f494aff54be3d0"

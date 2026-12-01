@@ -5,7 +5,7 @@
  "commit": "af612b14d8b35941f10f8194bf23efc648442078",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_genus15_rank2_duality.md",
  "title": "Discriminant -15 genus rank-2 Weil-theta duality on CRT 3 x 5 matrices for L_15 (A_2 x S_1(2I) exact Q[[q^{1/15}]] rank-2 odd block) vs L'_15 (swap-isometry P_flip^{(3)} rank-2 even block) and Jarlskog J = 0 obstruction (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T16:36:50Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "9a6746d23cf6b4a3b1b81c4e971f67cf49b25602518b19c4528e0d58cfe3ca71"

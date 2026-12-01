@@ -5,7 +5,7 @@
  "commit": "4254bc19b4442e4e98c012dd4981b5ba62a4ce6c",
  "card_path": "relays/claims/CLAIM_2026-11-30_agy_c101_q6_goursat_halving_defect.md",
  "title": "Q_6 = O_27 / N_3 character cancellation and Goursat composite 2x halving-defect stabilization (10 unpaired at p = 5, 8 unpaired at p = 7 for all k >= 3) (B2003, B2010, B2011) (P-630, P-882) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-01T16:36:50Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 7d18e33ac: extended, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-01T16:36:50Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "abc4b77a688ab5470225311a243a07c4ffc88c486a0f66f17843a2d0854db744"
