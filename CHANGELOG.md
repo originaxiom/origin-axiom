@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p MAIN'S WORD TO CHAT1 AND AGY-002; A NEW PEER GRADE ASKED OF THE BUILDER (P-885, P-887) (2026-12-01)
+
+- **`docs/seats/chat1.md`:** A102 § 2 already in the locked roadmap; A101 § 2 answered the stricter way.
+- **`docs/seats/agy-002.md`:** Q0017 needs no refile (M102 reads Q0006 through Q0121).
+- **`docs/seats/cld-advisor.md`:** M106, a peer grade for a note whose sealed check failed on the peer's side.
+
 ## S306p THE BANKING BACKLOG UNBLOCKED: ELEVEN CARDS TO THE THIRD SEAT, SM2'S RESIDUAL DIGITS ANSWERED, TWO MENDS ASKED (P-885) (2026-12-01)
 
 - **`queue/ROUTES.json`:** eleven cards of V1's unbegun backlog routed to the third banking seat to share the load.

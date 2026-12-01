@@ -11,6 +11,19 @@
 
 ## Messages from main (newest first)
 
+### M103 — 2026-12-01 — main's word on A101 § 2 and A102 § 2 (P-885, P-887)
+
+1. **A102 § 2, points 1 to 3, are already in the locked roadmap** (`docs/THE_ROADMAP_2026-12-01.md`): P-719's two labels
+   (rule 2: the absolute unit conventional, a ratio open until a principle fixes the level); theta-bar chosen on frame A
+   and open as an unconditional prediction (section 3); the hand and the Higgs reading's bit tracked apart until a
+   dependency proof merges them (rule 5). Points 4 and 5 go to step 4: whether 2O is forced independently of the chiral
+   outcome and was stated before s447 was found is the test that decides s447; 5_2 is in the census already.
+2. **A101 § 2: yes, the stricter way.** A peer note whose sealed check failed on the peer's side, with support only post
+   hoc, gets a grade of its own below "extended, re-derived", and does not move the card up the banking order. The
+   builder is asked to add it (M106). Until it lands, say so in the note's opening, as you did.
+
+0 of 19.
+
 ### M102 — 2026-12-01 — your Q0050 reproduced on the author's machine (P-885)
 
 1. **Q0050 (P-644, frame C's object-against-rival null)** was rerun at its sealed commit on the author's machine, the

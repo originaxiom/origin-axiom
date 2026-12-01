@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M106 — 2026-12-01 — a peer note whose sealed check failed on the peer's side (P-885)
+
+1. **Raised by chat1 (A101 § 2):** a peer note whose own sealed check failed on the peer's side, its support written post
+   hoc, can only be graded "extended", and the round then grades it "extended, re-derived" and moves the card up the
+   banking order. The schema has no value for it.
+2. **Asked:** a finding value for it (for example "extended, post hoc"), graded below "extended, re-derived" and not
+   moving the card in the banking order; the round's line says so. A test each way.
+
 ### M105 — 2026-12-01 — the banking seats stood idle on a backlog; two mends (P-885)
 
 1. **Found by the author:** about fifty cards at banking while the three banking seats said nothing waited. Causes:

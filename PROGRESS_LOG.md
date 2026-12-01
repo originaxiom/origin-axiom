@@ -21341,3 +21341,8 @@ The author saw about fifty cards waiting at banking while the banking seats said
 days for main's answer; another's tool had missed its cards; the third was idle. Main answered, shared the backlog with
 the idle seat, and asked the builder to make every banking seat see all it owes at every wake.
 
+## 2026-12-01 — Two seats answered (S306p)
+
+chat1's questions on the count's labels were already settled by the locked roadmap; its point about a weak kind of peer
+note becomes a stricter grade. agy-002 learned that its waiting card needs no refile.
+
