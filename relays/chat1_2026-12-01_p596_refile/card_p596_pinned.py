@@ -20,6 +20,12 @@ WHAT THIS SCRIPT DOES. It is the old decisive script, relays/chat1_2026-11-25_p5
   the_canonical_cusp.json at Re tau = 1/4, as build_fd_rank.py extracted them.
   COUNT. As before: fd_rank.py's main() runs unchanged, and its 16 samples and total are printed as decisive lines.
   VERDICT. The claim holds if and only if the pins hold and the count finds rank two on every row.
+RUN 2 (after the cold referee of run 1, before this version's run): run 1's pins checked each copied block as a prefix
+and did not hash fd_rank.py itself, so fd_rank.py's own glue (the objects cm_zero_line's mods() builds from main's
+files: the directions a0 and t=-5/288, mpmath's 30 digits) could have changed unseen. Run 2 also pins fd_rank.py by
+its SHA-256, the sealed file's (7ee9b7152570c2cb); its glue is checked against main's code only by
+validate_fd_rank.py's comparison (20 points, difference 0), as before. Nothing else changes; the condition below
+holds for run 2 as written.
 
 THE CONDITION, written before this script's first run. The pins hold; the count's 18 lines (16 samples, the total,
 the relation count) are, byte for byte, those of the old card's committed output
@@ -45,6 +51,7 @@ import fd_rank as FD
 
 HERE = Path(__file__).resolve().parent
 REV = "88a1e9474"
+FD_SHA = "7ee9b7152570c2cb93796a1604c1c978dbcc52cc9681611a8ad2929959051463"   # fd_rank.py, the sealed file
 B1691 = "frontier/B1691_the_exponents_at_the_two_fixed_points/verification/"
 PINS = {   # the copy in main_frame/, its path on main at 88a1e9474, its SHA-256
     "qseries.py": (B1691 + "qseries.py", "113b36d3da004a8a0b69d6f3fd8a38776f56ecbd14254e843c41232741ff1e6d"),
@@ -75,7 +82,9 @@ def pins(plant=False):
         b[-2] ^= 1                                          # wrong on purpose (control (b)): one byte changed
         raw["cm_zero_line.py"] = bytes(b)
     sha_ok = all(hashlib.sha256(raw[n]).hexdigest() == PINS[n][1] for n in PINS)
-    fd = (HERE / "fd_rank.py").read_text(encoding="utf-8").splitlines()
+    fd_raw = (HERE / "fd_rank.py").read_bytes()
+    sha_ok = sha_ok and hashlib.sha256(fd_raw).hexdigest() == FD_SHA
+    fd = fd_raw.decode("utf-8").splitlines()
     blk_ok = True
     for name, a, b in BLOCKS:
         mark = "# ---- verbatim: %s, lines %d-%d (main at %s)" % (PINS[name][0], a, b, REV)
@@ -99,8 +108,8 @@ def rank_two_everywhere(minimum, n_below_floor, n_branches):
 
 def decisive():
     ok_pin, sha_ok, blk_ok, col_ok, ncol = pins()
-    print("DECISIVE: the frame pinned: five files of main at %s by SHA-256 %s; fd_rank.py's seven copied blocks equal "
-          "their lines %s; its radius column equals the %d points at Re tau = 1/4 %s: %s"
+    print("DECISIVE: the frame pinned: five files of main at %s and fd_rank.py by SHA-256 %s; fd_rank.py's seven "
+          "copied blocks equal their lines %s; its radius column equals the %d points at Re tau = 1/4 %s: %s"
           % (REV, sha_ok, blk_ok, ncol, col_ok, ok_pin))
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
