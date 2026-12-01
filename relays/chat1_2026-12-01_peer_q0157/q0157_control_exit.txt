@@ -1,0 +1,1 @@
+--control: exit 1, stderr 0 bytes

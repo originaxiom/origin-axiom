@@ -1,0 +1,1 @@
+CONTROL: plants ['W1', 'W2', 'W3', 'W4']; each planted check fails: True ({'W1': True, 'W2': True, 'W3': True, 'W4': True})
