@@ -1,0 +1,7 @@
+DECISIVE: Z1 C with C^3 = I: 21; bosonic triples 42; the largest subgroup they generate has order 6: True
+DECISIVE: Z2 the 24 D(v) traceless True, orthogonal with norm 5 True, sum = 5 P - I_5 True: True
+DECISIVE: Z3 L R fixes 0 nonzero points; sends to their negatives [(1, 3), (2, 1), (3, 4), (4, 2)]: True
+DECISIVE: Z4 G_r^2 = 5 and the signs of G_1..G_4 {1: -1, 2: 1, 3: 1, 4: -1}: True
+  reported: spinorial triples (X R^-1 = -C) by the order they generate: {4: 30, 12: 120, 24: 240, 120: 240}
+  reported: with L and R exchanged, L R sends to their negatives [(1, 2), (2, 4), (3, 1), (4, 3)]
+VERDICT: Z1 to Z4 hold: True
