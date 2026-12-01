@@ -1,0 +1,11 @@
+mod 27: orbit 72 readings (closed under C: True), |G| = 216, 45 classes of subgroups (270 subgroups), the whole's stabiliser of order 3 in class [1]
+mod 27: category counts a/b/c = 0/5/40; S an integer square root everywhere: False; (a) on the classes (|H|, cosets, d, d_1, rho trivial): []
+mod 27: the classes with d_1 = 0: [(108, 2, 'c'), (216, 1, 'c')]
+mod 81: orbit 648 readings (closed under C: True), |G| = 1944, 100 classes of subgroups (1810 subgroups), the whole's stabiliser of order 3 in class [1]
+mod 81: category counts a/b/c = 0/5/95; S an integer square root everywhere: False; (a) on the classes (|H|, cosets, d, d_1, rho trivial): []
+mod 81: the classes with d_1 = 0: [(972, 2, 'c'), (1944, 1, 'c')]
+DECISIVE: the orbits of (3,3,3) have 72 and 648 readings and G3, G4 have orders 216 and 1944: True
+DECISIVE: G3 has 45 classes of subgroups and G4 has 100 (the card: 45 and 100): True
+DECISIVE: the whole's form (a) holds on 0 of 45 classes at mod 27 and 0 of 100 at mod 81 (the card: 4 and 8): False
+DECISIVE: the whole's stabiliser's class is in (a) at both levels: False; the two classes with d_1 = 0 (index 1 and 2) are in (c): True
+RESULT: the checks do not reproduce: ["whole's form", 'stabiliser in (a)']
