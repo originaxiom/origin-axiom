@@ -1009,3 +1009,5 @@
 {"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0148", "text": "Q0148 left for the next round (3 cards rerun in this one)"}
 {"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0146", "text": "Q0146 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0147", "text": "Q0147 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:02:42Z", "branch": null, "card": "Q0148", "text": "Q0148 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:02:42Z", "branch": null, "card": "Q0148", "text": "Q0148 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
