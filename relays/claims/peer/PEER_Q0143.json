@@ -1,0 +1,21 @@
+{
+ "card": "Q0143",
+ "card_commit": "679438cd7f6510afd6d4aa67b5fcedf6e199bd27",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0143/q0143_check.py",
+  "sha256": "0d2022c9e85f6762",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0143/q0143_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0143/q0143_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "7b7626ce0c7d2788"
+ },
+ "note": "Recomputed in other code (mpmath, 50 digits; integers) from the card's definitions, none masked. The card refiles Q0021 (PEER_Q0021 checked G_T and the counts); here those are redone in new code (G_T closed as complex matrices), with rho_H and the uniform scalar, which PEER_Q0021 left unchecked. H1: |G_T| = 96, scalars exactly mu_4, det rho_T = chi_eta^9 at t and s, s^2 = (s t)^3, s^8 = I. H2: R_T and R_S fitted at 5 points of H (residuals near 1e-51); this seat's additions: a second set of 5 gives the same matrices below 1e-30 (R_T's 7e-50), rho_H is unitary, and the intertwiners form a space of dimension 1; its generator, scaled, is unitary with ||U rho_T U^H - rho_H|| = 1e-49 on t and s. R_T is the hand form. H3: 16 of 64 SU3-free; none SU2-free (values 6, 12, 18); 4 of the 16 gravity-free, 0 without nu^c; 8 of 64 free on Z in F_c (all three exponents 0 mod 4); 4 of 64 cubic-free; I-31: n_SU3 = 12, K_W = 2 mod 4, free on Z, A = 16. H4, in this seat's reading (the card does not define the uniform scalar): (omega^a, (-1)^b, exp(2 pi i x Y)) acting on field f as z^(s_f), z in mu_4: no dictionary admits z != 1, with nu^c or without; on I-31 the largest order is 1. The search is complete: Schur on Q forces the centre, x lies in (1/12)Z, period 6. By hand, u^c, d^c and e^c alone force z = 1, so z on every field (independent of s) gives the same. Not checked: the E_6 U(1)_psi contrast; the comparison with SM-C11 (fam1-v1-unset-04, this seat's family); the 'supports' of P-290, I-31, I-37 as readings; the 'already on main' statement; B1674, B1689, B1730, B1974; the float count, controls and seal chain. Each plant alters one input and fails alone; the control exits 1. Known before: Q0021's card and PEER_Q0021; this card via the mask; P-290 and B1674's counts, quoted in this seat's I-31 study (2026-10-30); c(tau)'s first component, matched to main's frame in its B1974 check (2026-11-24); I-37 and the frame's triplets (W-H1, the load-bearing sweep); by hand, R_T."
+}
