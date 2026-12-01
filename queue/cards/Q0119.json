@@ -5,7 +5,7 @@
  "commit": "d4f4c82947e61fcf3401bae1228f2c39d78c7447",
  "card_path": "relays/claims/CLAIM_2026-11-29_row1_census.md",
  "title": "Row 1's census (A94): under thirteen orderings of descriptions and objects, m004 is first and alone only with restrictions on eleven, \"a knot complement in S^3\" rescuing each of them, applied or built in, and under no subset of the five res",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T18:32:29Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "8bb370b204602f4f78ec92f9ae00725bb7e90fbc8d3bc09352c3f53e55ef5d38"

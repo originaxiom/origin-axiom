@@ -224,17 +224,13 @@
    }
   },
   "V2": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 6 with hash 4447254f560ed45e; the card says 6 with e57f9f00993644fa"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 6 with hash 4447254f560ed45e; the card says 6 with e57f9f00993644fa"
-    ],
-    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "1779db94fbf4dd99b471aa9e644462dce7e51ea1",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -245,12 +241,21 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 5.4,
+    "seconds": 4.5,
     "output_sha256": "e799365fc4fa309a",
     "decisive": {
      "lines": 6,
      "sha256": "4447254f560ed45e"
-    }
+    },
+    "decisive_lines": [
+     "DECISIVE: q(e^*) = 4/15, q(e'^*) = 2/15; isom_mod15 = [], isom_mod23 = [5, 18]; class numbers for -D = -3, -7, -11, -19, -15, -23: [1, 1, 1, 1, 2, 3]; M_p2^T G M_p2 = [[8, 2], [2, 8]] = 2 G' True; M_p2^-1 e^* = e'^* True",
+     "DECISIVE: ranks of E + O (L_15) and of M(tau; G', 0) (L'_15) at tau(p_2): [3, 2]",
+     "DECISIVE: homogeneous pair: [P_flip, H_k] = 0 to 1.24e-50; |det(-i [H_1, H_2])| = 0",
+     "DECISIVE: Jacobi-Heisenberg: det_CP = (-0.00621119667 - 2.228900769e-54j), J = 0.002428374075; under (X_3, Z_3, X_5) -> (X_3^T, conj Z_3, X_5^T): det_CP = (-0.00621119667 + 1.752757063e-54j), J = 0.002428374075; at tau(bar p_2) with conj Z_3: J = -0.002428374075, J(p_2) + J(bar p_2) = 0.0",
+     "DECISIVE: 10 Haar trials (a common U(3) on the left, a U(5) on the right of each): largest change in J and det_CP 1.0e-13",
+     "DECISIVE: E_8: |D_8| = 112, |S_16^+| = 128; so(16) = [78, 3, 39, 128, 248]; Casimirs on S_16^+ (so(13), so(3), (13,3)): [[np.float64(-19.5)], [np.float64(-0.75)], [np.float64(-9.75)]]; triples 3584"
+    ],
+    "control_exit": 1
    },
    "key": [
     "00be24ca2631d528a7e483223507cf4b2675a7bd",
@@ -258,17 +263,20 @@
     "317268ff8adefded2201167ab7c8ce11f69c61ec",
     "2026-11-29T12:30:31Z",
     "sandbox",
-    "632c1e5fd2208e60300ca49acc03e7cfc37da1bb"
+    "03f2efd94b3848627f11be72415f9249b914c120"
    ],
    "corrected": {
-    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "commit": "1779db94fbf4dd99b471aa9e644462dce7e51ea1",
     "script": {
      "path": "relays/claims/banking/code/sm2_Q0085_genus_bounds.py",
-     "sha256": "d4c7a4007850c282",
+     "sha256": "12bea478d1a991ea",
      "run_as": "python3 relays/claims/banking/code/sm2_Q0085_genus_bounds.py",
      "control": "python3 relays/claims/banking/code/sm2_Q0085_genus_bounds.py --control"
     },
-    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the Haar drift in J and det_CP: 1e-13). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the Haar drift in J and det_CP: 1e-13). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off. The sealed script tests 1e-13 as mp.mpf(10) ** -13, which the rerun's guard cannot read as a literal; the new script also tests drift < 1e-13 as a literal (M107), and prints 1e-13.",
+    "residual_bounds": [
+     "line 5: 2.47e-17 below 1.0e-13, a bound the new script tests (M107)"
+    ]
    }
   }
  }

@@ -5,7 +5,7 @@
  "commit": "93c2213faed057e0f71f1717621ab82cd14f2257",
  "card_path": "relays/claims/CLAIM_2026-11-28_agy_c75_mod243_curved_bundles_chiral_markers_mod3125_freezing_and_prime_trichotomy.md",
  "title": "Mod-243 Hensel stabilizer curvature and native bundle chiral splitting (B2008/B2009/B2010), exact Clifford-Mackey 72-dimensional K_27 origin (B2004/B2006/B2007), mod-3125 5-adic cusp spectral freezing (B1996/B1998), and smooth Hensel p^2-sh",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T18:32:29Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "9cddfa5a2db757b7755bbc24e1a10532fcd13c5818aa92f46cdcb55a8401e895"

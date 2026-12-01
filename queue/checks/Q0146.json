@@ -169,18 +169,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the seat's own run exited 1: a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, not by the exit (queue/README.md)"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive script exited with 1: [\"subprocess.CalledProcessError: Command '['git', 'show', 'origin/main:data/census/census_le6_one_cusped.json']' returned non-zero exit status 128.\"]",
-     "the decisive lines are 0 with hash e3b0c44298fc1c14; the card says 7 with f6d3c340a0b7c346"
-    ],
-    "commit": "8fa5035ca2259fad59e9301eead57076df53396f",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "0e72ffa976b11ee65145ca2e17ddb1ba18850796",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -191,12 +186,13 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 0.9,
-    "output_sha256": "e3b0c44298fc1c14",
+    "seconds": 14.1,
+    "output_sha256": "ec28909448a50bf4",
     "decisive": {
-     "lines": 0,
-     "sha256": "e3b0c44298fc1c14"
-    }
+     "lines": 7,
+     "sha256": "f6d3c340a0b7c346"
+    },
+    "control_exit": 1
    },
    "key": [
     "9d995b59cabbfe5249e231a82b73a9e157db7be3",
@@ -204,8 +200,18 @@
     "51de30e01852201ffd82f521ffa70f5daf4b6efc",
     "2026-12-01T14:01:48Z",
     "sandbox",
-    null
-   ]
+    "6cc4b2f5ea99b4da19e45fe4564cdac5320c108a"
+   ],
+   "corrected": {
+    "commit": "0e72ffa976b11ee65145ca2e17ddb1ba18850796",
+    "script": {
+     "path": "relays/sm3_bank/Q0146/check_c1.py",
+     "sha256": "3ab56d146b006d9d",
+     "run_as": "python3 relays/sm3_bank/Q0146/check_c1.py",
+     "control": "python3 relays/sm3_bank/Q0146/check_c1.py --control"
+    },
+    "reason": "The sealed script read the census with git show origin/main:..., which the round's checkout cannot resolve, so its run exited 1. The corrected script reads the same file (SHA-256 217e996c..., checked) at main's path data/census/, now also on this branch, and falls back to git otherwise; nothing else changes, and its decisive lines are the sealed verdict's (7 lines, f6d3c340a0b7c346)."
+   }
   },
   "V2": {
    "ok": true,

@@ -58,6 +58,10 @@ not offer is offered by the round, by the same rule (the offers tool's `draft` a
 to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation counts the round's own earlier offers, read
 from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
 needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+**[ADDED 2026-12-01 (main's M108):** an offer read from a card's history is that card's alone. A refile stands at its
+original's branch and path, and the original's offer, keyed so, had counted as the refile's: Q0101, Q0119 and Q0136 waited
+unoffered from 2026-11-29. A card the rule cannot place gets a line naming each live peer the rule found and why each is
+refused for it, and the seats left out.**]**
 
 ## A seat withdraws its own card (main's M88, R90-1)
 
@@ -74,6 +78,34 @@ A card waits on the queue's cards its premises name until each is VERIFIED (door
 when one ends otherwise (M90). A premise that another card refiles is never taken further, so D6 reads its refile in its
 place, following a chain of refiles to its last. The round's line says so: "waits on Q0121 (D6; Q0006 is refiled by
 Q0121, read in its place)". A premise withdrawn and not refiled still returns the card at intake.
+
+## The banking worklist, and a residual-bound correction (main's M105)
+
+**What a banking seat owes.** `banking.owed` says what a seat owes on a card at banking now, from the sighting log and
+the round's last check of its verdict: its expectation (then its seal), its seal, its verdict to open (both seals are in),
+a new correction or main's word (its verdict or correction was refused, with the round's reason), or nothing. Each round
+counts the cards at banking by it, per seat ("the banking queue by what each card waits on"), and each seat's listener
+prints the seat's whole worklist with every report, a wake by the page alone included. What the seat owes changing wakes
+it, and a worklist still owing something wakes it again every six hours (`REMIND_HOURS` in `scripts/seats/listen.py`).
+The banking seats had stood idle on about fifty cards: the listener reported new events only, so a card that went quiet
+was never shown again.
+
+**A residual-bound correction.** Some sealed decisive lines print rounding residuals ("worst change 1.3e-15") whose
+digits depend on the machine, so no rerun on the runner gives the sealed hash, and no correction can. The correction's
+new script prints each residual as the bound its sealed script tested ("worst change 1e-10") and changes nothing else.
+A correction whose run fails only on its lines' hash is read so: the runner reruns the sealed script at the verdict's
+commit and compares the two runs' decisive lines, token by token. Every token is the same, except a number of the sealed
+run whose absolute value is below the number the new line prints at that place; the bound is below 1 and is a number the
+sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
+the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
+
+**Two more differences, each named in the correction's reason (main's M107, from sm2's Q0068).** A number the sealed script
+tests against a tolerance may be printed to that tolerance's precision (to 9 decimals for 1e-9): accepted when the sealed
+run's own value rounds to it. A residual the sealed script printed and never tested may be printed as a bound the new
+script tests: accepted when the sealed run's value lies below it. The reason names the printed value or the tolerance, or
+the bound. The lines are compared as printed, their spaces squeezed, so the precision a number is printed to counts; the
+word "below" may stand before a bound; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
+or a name given a literal and compared), not one it merely prints. Everything else token for token.
 
 ## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
 
@@ -158,6 +190,9 @@ fields, both optional, so that a note written before them still holds:
   "DECISIVE:"). A note found `reproduced` matches every one of them. A note that would be graded **re-derived** is so
   only when it covers all of the card's decisive lines; one that covers fewer, or does not say, is graded **re-derived
   in part**. The round's line and the queue's check file, which the banking seats read, give the coverage.
+- **`extended, post hoc`** [2026-12-01, main's M106]: the finding of a peer whose own sealed check failed on its side and
+  whose support was written after. Such a note is graded **post hoc**, whatever its script shares with the producer's;
+  it ranks below "extended, re-derived" and never moves the card in the banking order, and the round's line says so.
 
 **Another family** is held against the card's seat and against every seat whose cards the card verifies: the seat codes
 its `second computation` field names, and the seats of the queue's cards (`Q<nnnn>`) named there. A peer of the family
