@@ -9,7 +9,7 @@ DEFINITIONS, the card's (none masked). BD_5 = <r, j | r^5 = 1, j^2 = -1, j r j^-
 (a, e) = r^a j^e with (a1, e1)(a2, e2) = (a1 + (-1)^e1 a2 mod 5, e1 + e2 mod 4); 2T = SL(2, F_3) (24 matrices). A
 surjection has H_per = C_4 when <rho(m), rho(l)> has order 4. F_25 = F_5[d]/(d^2 - 2). A full-2D parabolic hit:
 generators' images in SL(2, F_25) with every relator = I, the meridian's image M = s_m [[1, 1], [0, 1]] and the
-longitude's L = s_l [[1, tau], [0, 1]], s_m, s_l in {+1, -1}, tau in F_25 \ F_5, onto SL(2, F_25). Hits are counted
+longitude's L = s_l [[1, tau], [0, 1]], s_m, s_l in {+1, -1}, tau in F_25 outside F_5, onto SL(2, F_25). Hits are counted
 up to conjugation by {[[1, v], [0, 1]]}, which fixes M and L (orbits by a canonical form). alpha_Z = (1_{s_m = -1},
 1_{s_l = -1}); beta_j = (1_{ord rho(m) = 4}, 1_{ord rho(l) = 4}) for a BD_5 surjection with H_per = C_4. kills_128:
 a hit with alpha_Z != 0 and a C_4 surjection exist; kills_248: a hit and a C_4 surjection with alpha_Z != beta_j.
@@ -369,8 +369,8 @@ def main():
         sys.exit(1 if all(caught.values()) else 0)
     rep = {}
     v = run(None, rep)
-    print("DECISIVE: T0 input SHA-256 pinned, the 18 three-generator, the three manifolds' peripheral words the card's: "
-          "%s" % v["T0"])
+    print("DECISIVE: T0 input SHA-256 pinned, the 18 three-generator, the three manifolds' peripheral words the "
+          "card's: %s" % v["T0"])
     print("DECISIVE: T1 BD_5 with H_per = C_4 on %d of 18, 2T on %d, H_1 = Z on %d, both on %s: %s"
           % (rep["T1"] + (v["T1"],)))
     print("DECISIVE: T2 hits up to conjugation %s; s754's sign pairs %s and tau %s: %s"
