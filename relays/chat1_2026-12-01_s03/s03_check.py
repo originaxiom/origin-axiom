@@ -49,6 +49,10 @@ fail, since m003 is a census torus bundle, -LR, with |det(A - I)| = 5). P2 S03 o
 WHAT THIS SEAT KNEW BEFORE: A94, A96 and the census card (its own); main's ledger draft and the locked roadmap through
 the mask; the scoreboard's S02 and S03 (main's .json, read directly); PEER_Q0047 and Q0132 (H_1 of census manifolds).
 Not blind to the mass ratios (W-L1); nothing here uses them. The joint or row it bears on: the root (S02, S03), row 1.
+
+RUNS. Run 1 (s03_run1_*.txt) printed K2 False: its LR set took |trace| at determinant 1 and so held m003 (-LR, trace
+-3) beside m004. The selection it tested was already exactly {m000, m004}. Run 2 keeps the trace's sign at
+determinant 1 (one line); nothing else changed.
 """
 import contextlib
 import hashlib
@@ -114,7 +118,8 @@ def build(plants=()):
             A = C.bundle_matrix(b["name"])
             tf_b.setdefault(b["signature"], tf_matrix(A) <= bound)
             det = A[0][0] * A[1][1] - A[0][1] * A[1][0]
-            tr_det.setdefault(b["signature"], set()).add((abs(A[0][0] + A[1][1]), det))
+            tr = A[0][0] + A[1][1]
+            tr_det.setdefault(b["signature"], set()).add((tr if det == 1 else abs(tr), det))  # run 2: signed at det 1
     # K1: SnapPy against the matrices where both exist
     agree = [sig for sig in tf_b if sig in tf_c5]
     k1 = h_ok and bool(agree) and all(tf_b[sig] == tf_c5[sig] for sig in agree)
