@@ -60,6 +60,10 @@ representations); this seat's census import (2026-12-01) and its PEER_Q0157 (m00
 row, read through the mask today; the card via the mask. n_00 = 8 and the 27's bi-weights unknown here before the
 run. Not blind to the mass ratios (W-L1); nothing here uses them.
 
+RUNS. Run 1 (run1/) printed D6 False: on the cosh branch sympy's simplify left sinh(2 s tau) tanh(s tau) - cosh(2 s
+tau) + 1, which is 0 (q0159_posthoc_d6.txt: 0 once rewritten in exp, and 0 at a rational test point). Run 2 changes only
+the zero test of D6's comparisons (zero(): simplify, then simplify of the exp rewrite); the condition is as written.
+
 Decisive lines print booleans and integers only. Standard library and sympy.
 """
 import hashlib
@@ -316,6 +320,11 @@ def curvature(g):
     return Ric, kre, flat
 
 
+def zero(x):
+    """an expression is 0: simplify, then simplify after rewriting in exp (run 2; run 1 used simplify alone)"""
+    return sp.simplify(x) == 0 or sp.simplify(sp.simplify(x).rewrite(sp.exp)) == 0
+
+
 def metric(e, a, plant=None):
     gam = 1 / X3 if plant == "D6" else 1 / X3 ** 2
     return sp.diag(e, a ** 2 * gam, a ** 2 * gam, a ** 2 * gam), gam
@@ -332,8 +341,8 @@ def d6(plant=None):
         ap, app = sp.diff(af, TAU), sp.diff(af, TAU, 2)
         want00 = -3 * app / af
         wantii = (2 * (-1) - e * (af * app + 2 * ap ** 2)) * gam
-        form = sp.simplify(Ric[0, 0] - want00) == 0 and all(sp.simplify(Ric[i, i] - wantii) == 0 for i in (1, 2, 3)) \
-            and all(sp.simplify(Ric[i, j]) == 0 for i in range(4) for j in range(4) if i != j)
+        form = zero(Ric[0, 0] - want00) and all(zero(Ric[i, i] - wantii) for i in (1, 2, 3)) \
+            and all(zero(Ric[i, j]) for i in range(4) for j in range(4) if i != j)
         A2, A1, A0 = sp.symbols("A2 A1 A0")
         r00 = Ric[0, 0].subs(sp.Derivative(af, (TAU, 2)), A2).subs(sp.Derivative(af, TAU), A1).subs(af, A0)
         r11 = (Ric[1, 1] / gam).subs(sp.Derivative(af, (TAU, 2)), A2).subs(sp.Derivative(af, TAU), A1).subs(af, A0)
@@ -341,14 +350,14 @@ def d6(plant=None):
         Q = sp.Symbol("Q")
         fi = sp.solve(sp.Eq(sp.expand(r11.subs(A2, sol2[0])).subs(A1 ** 2, Q), lam * A0 ** 2), Q) if len(sol2) == 1 \
             else []
-        first = len(fi) == 1 and sp.simplify(fi[0] - (-e * (1 + lam * A0 ** 2 / 3))) == 0
+        first = len(fi) == 1 and zero(fi[0] - (-e * (1 + lam * A0 ** 2 / 3)))
         c = sp.Symbol("c", positive=True)
         gc, _ = metric(e, c, plant)
         Rc, _, _ = curvature(gc)
         unwarped = not sp.solve([sp.Eq(Rc[0, 0], lam * gc[0, 0]), sp.Eq(Rc[1, 1], lam * gc[1, 1])], lam, dict=True)
         gl, _ = metric(e, TAU, plant)
         Rl, kl, fl = curvature(gl)
-        cone = fl if e == -1 else (not fl and Rl != sp.zeros(4, 4) and sp.simplify(kl - 48 / TAU ** 4) == 0)
+        cone = fl if e == -1 else (not fl and Rl != sp.zeros(4, 4) and zero(kl - 48 / TAU ** 4))
         out[e] = dict(form=form, first=first, unwarped=unwarped, cone=cone)
         ok = ok and form and first and unwarped and cone
     branches = [(1, -3 * s ** 2, sp.cosh(s * TAU) / s), (-1, 3 * s ** 2, sp.sinh(s * TAU) / s),
@@ -357,7 +366,7 @@ def d6(plant=None):
     for e, L, a in branches:
         g, _ = metric(e, a, plant)
         Ric, _, _ = curvature(g)
-        sols.append(all(sp.simplify(Ric[i, j] - L * g[i, j]) == 0 for i in range(4) for j in range(4)))
+        sols.append(all(zero(Ric[i, j] - L * g[i, j]) for i in range(4) for j in range(4)))
     a0 = sp.Symbol("a0", positive=True)
     none_cells = []
     for L in (0, 3 * s ** 2):
