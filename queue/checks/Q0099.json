@@ -173,108 +173,27 @@
  "banking": {
   "V1": {
    "ok": false,
-   "verdict": "ACCEPT",
+   "verdict": null,
    "reasons": [
-    "the seat's own run: the decisive lines are 4 with hash 522aec8e4725788f; the card says 4 with aa6211756752f31b; read as a residual-bound correction (main's M105), the sealed script cannot be rerun on the runner to compare with: the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"
+    "no verdict opened yet"
    ],
-   "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 4 with hash 522aec8e4725788f; the card says 4 with aa6211756752f31b"
-    ],
-    "commit": "d0cbc59f3afcbaadecb45560bf2eac09a61add90",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
-    "versions": {
-     "python": "3.14.4",
-     "mpmath": "1.3.0",
-     "sympy": "1.14.0",
-     "numpy": "2.5.3",
-     "scipy": "1.18.1",
-     "python-flint": "0.9.0"
-    },
-    "pins_differ": [],
-    "seconds": 1.1,
-    "output_sha256": "148c1d472f25fea2",
-    "decisive": {
-     "lines": 4,
-     "sha256": "522aec8e4725788f"
-    }
-   },
-   "key": [
-    "5dcb44fbad5ecfc4cf0dc814d6af69c8ba4176c2",
-    "4e6b8a0e9c0141947b8143a48bd7f62f6cb003e8",
-    "98f66a4c1e28140e1b0bb422a8b70c08ccc76a67",
-    "2026-11-29T16:33:28Z",
-    "sandbox",
-    "f54b26b1fd13b3773d39a5a8955539f133dcb1f0"
-   ],
-   "corrected": {
-    "commit": "d0cbc59f3afcbaadecb45560bf2eac09a61add90",
-    "script": {
-     "path": "relays/claims/banking/q0099_own.py",
-     "sha256": "3239e3fb59e509d6",
-     "run_as": "python3 relays/claims/banking/q0099_own.py",
-     "control": "python3 relays/claims/banking/q0099_own.py --plant-chi"
-    },
-    "reason": "residual-bound correction (main's M105): the new script is the sealed script with two residuals printed as the bounds the sealed script tests in place of their machine digits: line G's max |det - 1| for r = 1, 2 and line C's invariance deviation, each as 1e-12; and rank_on returns 0 on an empty multiplet, so that the failing control (--plant-chi, which empties a multiplet) exits 1 without a traceback, as the round requires; the decisive run does not reach that branch. Nothing else changes; the verdict and its word stand as sealed. Disclosed: the sealed script's own control exits 1 with that traceback; main's word is asked on reading the sealed run for the comparison (status)"
-   }
+   "rerun": null
   },
   "V2": {
-   "ok": true,
+   "ok": false,
    "verdict": "ACCEPT",
-   "reasons": [],
-   "rerun": {
-    "status": "REPRODUCED",
-    "reasons": [],
-    "commit": "220f2e5dfa96d25559f2a02fec458057a697eb74",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
-    "versions": {
-     "python": "3.14.4",
-     "mpmath": "1.3.0",
-     "sympy": "1.14.0",
-     "numpy": "2.5.3",
-     "scipy": "1.18.1",
-     "python-flint": "0.9.0"
-    },
-    "pins_differ": [],
-    "seconds": 1.1,
-    "output_sha256": "1975cbdba3e111b7",
-    "decisive": {
-     "lines": 5,
-     "sha256": "a0df2a759f06efb4"
-    },
-    "decisive_lines": [
-     "DECISIVE: (|SL_2(F_p)|, |commutator subgroup|) for p = 3, 5, 7: {3: (24, 8), 5: (120, 120), 7: (336, 336)}",
-     "DECISIVE: Weil_5(r), r = 1, 2: [120, 120] elements, max |det - 1| ['1.0e-12', '1.0e-12'], unitary to ['8.9e-15', '8.7e-15']; P = S^2 is e_x -> e_-x: True",
-     "DECISIVE: 6Y on Ext^0 + Ext^2 + Ext^4: {-4: 3, -3: 2, 0: 1, 1: 6, 2: 3, 6: 1}; Tr 6Y = 0, Tr (6Y)^3 = 0; linear (5 + 5*)^(x)3 trilinears with 6Y = 0: 0 of 1000",
-     "DECISIVE: C_up, C_down invariant under all 240 elements of Weil_5(1), Weil_5(2) to 1.0e-09; multiplet ranks (u^c from Q u^c H, d^c from Q d^c Hbar, L from e^c L Hbar) = [3, 3, 2]",
-     "DECISIVE: levels in [2, 120] with E[2]* parity, Weil_3 and a perfect (3, 2) Weil_5: [30, 60, 90, 120]; |SL_2(Z/30)| = 17280"
-    ],
-    "control_exit": 1
-   },
+   "reasons": [
+    "the verdict was opened before both seals were in (K1): it was first sighted in the round of the last seal, or before"
+   ],
+   "rerun": null,
    "key": [
     "6a503b65c4d62ec60448922b7e225a3586e5d68a",
     "96607e735ea7dd71d34c93f7e3b8360ea8860a20",
     "bb8f089677733f6e240b762401708de825731d71",
-    "2026-11-29T16:33:28Z",
+    null,
     "sandbox",
     "6b4eed853964911f073064736c40e5d4e492a24a"
-   ],
-   "corrected": {
-    "commit": "220f2e5dfa96d25559f2a02fec458057a697eb74",
-    "script": {
-     "path": "relays/claims/banking/code/sm2_Q0099_weil5_bounds.py",
-     "sha256": "7e31f0aeab7b1b86",
-     "run_as": "python3 relays/claims/banking/code/sm2_Q0099_weil5_bounds.py",
-     "control": "python3 relays/claims/banking/code/sm2_Q0099_weil5_bounds.py --control"
-    },
-    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the determinant error: 1e-12; the invariance of C_up, C_down: 1e-9). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off. Refiled 2026-12-01 with this sentence alone added: the round's check of the first filing (16:10) was cached from before main's M105 landed and is not re-read while the file is unchanged.",
-    "residual_bounds": [
-     "line 2: 2.1e-14 below 1.0e-12",
-     "line 2: 2.5e-14 below 1.0e-12",
-     "line 4: 5.0e-14 below 1.0e-09"
-    ]
-   }
+   ]
   }
  }
 }
