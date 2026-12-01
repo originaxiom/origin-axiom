@@ -1057,3 +1057,14 @@
 {"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0141", "text": "Q0141 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0143", "text": "Q0143 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T12:40:18Z", "branch": null, "card": "Q0143", "text": "Q0143 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0155", "text": "Q0155 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0156", "text": "Q0156 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0157", "text": "Q0157 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0155", "text": "Q0155 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0156", "text": "Q0156 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0157", "text": "Q0157 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0140", "text": "Q0140 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0140", "text": "Q0140 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0140.md on the queue's branch"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0135", "text": "Q0135 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T12:47:07Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0140", "text": "Q0140 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T12:47:07Z", "branch": null, "card": "Q0140", "text": "Q0140 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
