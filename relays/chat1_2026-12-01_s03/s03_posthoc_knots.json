@@ -1,0 +1,1220 @@
+{
+ "cut": "2.6180339887498948482045868343",
+ "knots": [
+  {
+   "name": "K8a3",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K8n1",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K9a38",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a41",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a81",
+   "mahler": "1.8001717393324878561360733832",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n6",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n10",
+   "mahler": "1.7548776662466927600495088963",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n14",
+   "mahler": "2.3692054070924665462863394319",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n22",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n26",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n30",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a108",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a184",
+   "mahler": "2.3821486520560603041280222522",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a240",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a364",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n13",
+   "mahler": "2.2427507990879654419442563621",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n57",
+   "mahler": "2.0601784493681437937498515908",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n61",
+   "mahler": "2.3704239615872559532523934667",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n73",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n77",
+   "mahler": "2.3692054070924665462863394319",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n81",
+   "mahler": "1.7220838057390422450270692121",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a576",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a580",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a668",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a692",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a716",
+   "mahler": "1.9704186521361787458935602153",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a984",
+   "mahler": "2.5952158316991664203677614867",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1000",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1120",
+   "mahler": "2.0576578425277652698315066350",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1128",
+   "mahler": "2.0245814298237017950344896500",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1220",
+   "mahler": "2.5562840098198285463158639775",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n56",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n60",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n84",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n96",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n120",
+   "mahler": "2.0746435858043764019142099029",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n124",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n200",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n244",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n292",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n328",
+   "mahler": "2.4917418143848381258325418717",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n332",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n336",
+   "mahler": "1.8310758251023055899791538803",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n340",
+   "mahler": "2.0424905339407705108093649845",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n368",
+   "mahler": "2.4212299563077031600750740092",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n428",
+   "mahler": "2.5240288912563670456064846257",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n468",
+   "mahler": "2.0576578425277652698315066350",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n472",
+   "mahler": "1.6574035022270574482159227028",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n500",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n508",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n552",
+   "mahler": "2.4212299563077031600750740092",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n572",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n576",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n604",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n644",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n688",
+   "mahler": "2.1630578555348141703419246456",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n812",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n888",
+   "mahler": "2.2684446852251038676525633711",
+   "amphicheiral": false
+  },
+  {
+   "name": "K6a2",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K7a3",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K8a8",
+   "mahler": "2.0424905339407705108093649845",
+   "amphicheiral": false
+  },
+  {
+   "name": "K9a23",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a18",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a42",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a110",
+   "mahler": "1.6355731299222200187792398154",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n15",
+   "mahler": "1.7467934983483481044232533788",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n27",
+   "mahler": "1.4012683679398549151017640956",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n31",
+   "mahler": "1.9877931668462244343743902622",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a57",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n6",
+   "mahler": "2.0424905339407705108093649845",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n34",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n38",
+   "mahler": "1.7220838057390422450270692121",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n42",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n70",
+   "mahler": "1.6355731299222200187792398154",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n74",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n78",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n86",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n102",
+   "mahler": "1.7220838057390422450270692121",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n106",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a297",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a369",
+   "mahler": "2.1139475614485336136153225318",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a577",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a805",
+   "mahler": "2.3359176400640183745824493745",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a981",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1253",
+   "mahler": "2.3247179572447460259609088544",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n25",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n57",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n61",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n89",
+   "mahler": "2.3359176400640183745824493745",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n93",
+   "mahler": "2.5154544003451150920463499440",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n113",
+   "mahler": "2.5634430348749698497636721163",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n121",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n129",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n149",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n153",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n185",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n221",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n233",
+   "mahler": "1.8495992158553654642855361980",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n293",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n305",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n309",
+   "mahler": "1.7548776662466927600495088963",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n313",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n473",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n533",
+   "mahler": "1.8832035059135258641689474653",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n549",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n577",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n601",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n641",
+   "mahler": "2.3247179572447460259609088544",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n673",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n681",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n721",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n725",
+   "mahler": "1.4012683679398549151017640956",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n749",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K5a1",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K8a13",
+   "mahler": "1.8832035059135258641689474653",
+   "amphicheiral": false
+  },
+  {
+   "name": "K9n3",
+   "mahler": "2.2258679139833801498248913498",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a15",
+   "mahler": "2.4652552693014529433664167050",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a59",
+   "mahler": "2.0112871514355482981668853620",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a83",
+   "mahler": "1.8832035059135258641689474653",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a103",
+   "mahler": "1",
+   "amphicheiral": true
+  },
+  {
+   "name": "K10n16",
+   "mahler": "2.3821486520560603041280222522",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n20",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n36",
+   "mahler": "1.8495992158553654642855361980",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a234",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a334",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a338",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n19",
+   "mahler": "1.8310758251023055899791538803",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n23",
+   "mahler": "2.3938184504434999343500333963",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n27",
+   "mahler": "1.9206278316383992301251772701",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n51",
+   "mahler": "2.3821486520560603041280222522",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n71",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n75",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n107",
+   "mahler": "2.2119260620435390147228648089",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n135",
+   "mahler": "1.8310758251023055899791538803",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n143",
+   "mahler": "1.7220838057390422450270692121",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a146",
+   "mahler": "2.3784415004183401132218141729",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a422",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a578",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a722",
+   "mahler": "2.0028932114339783704104478159",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a838",
+   "mahler": "1.7705687282174189011023892901",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a878",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a982",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1134",
+   "mahler": "2.2913832114299568071028991231",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1210",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1214",
+   "mahler": "1.7220838057390422450270692121",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n54",
+   "mahler": "2.3821486520560603041280222522",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n74",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n82",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n106",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n118",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n134",
+   "mahler": "2.3359176400640183745824493745",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n138",
+   "mahler": "2.5154544003451150920463499440",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n166",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n210",
+   "mahler": "1.7548776662466927600495088963",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n214",
+   "mahler": "1.7548776662466927600495088963",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n218",
+   "mahler": "2.3821486520560603041280222522",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n234",
+   "mahler": "2.3359176400640183745824493745",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n242",
+   "mahler": "1.1762808182599175065440703384",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n310",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n318",
+   "mahler": "1.7548776662466927600495088963",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n338",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n346",
+   "mahler": "1.4762823964918523056023059911",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n370",
+   "mahler": "1.8310758251023055899791538803",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n386",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n426",
+   "mahler": "2.3692054070924665462863394319",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n430",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n438",
+   "mahler": "1.8832035059135258641689474653",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n466",
+   "mahler": "2.5634430348749698497636721163",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n474",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n502",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n570",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n574",
+   "mahler": "1.5560301913226822605304289266",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n582",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n638",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n666",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n670",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n722",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n750",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n830",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n850",
+   "mahler": "2.2684446852251038676525633711",
+   "amphicheiral": false
+  },
+  {
+   "name": "K7a5",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K8a6",
+   "mahler": "2.3247179572447460259609088544",
+   "amphicheiral": false
+  },
+  {
+   "name": "K9a25",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K9a33",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K9n4",
+   "mahler": "1.8832035059135258641689474653",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a56",
+   "mahler": "1.7467934983483481044232533788",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10a76",
+   "mahler": "2.3821486520560603041280222522",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n9",
+   "mahler": "2.3821486520560603041280222522",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n13",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n17",
+   "mahler": "2.0746435858043764019142099029",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n25",
+   "mahler": "1.8832035059135258641689474653",
+   "amphicheiral": false
+  },
+  {
+   "name": "K10n29",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a139",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a231",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a263",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11a355",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n24",
+   "mahler": "2.3247179572447460259609088544",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n60",
+   "mahler": "1.8001717393324878561360733832",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n76",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n88",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n96",
+   "mahler": "2.2119260620435390147228648089",
+   "amphicheiral": false
+  },
+  {
+   "name": "K11n104",
+   "mahler": "1.9635530389888246140864724876",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a167",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a375",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a815",
+   "mahler": "2.0746435858043764019142099029",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a835",
+   "mahler": "2.4574745626178158920052416913",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a859",
+   "mahler": "2.5348803651244469853881240055",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a999",
+   "mahler": "2.0746435858043764019142099029",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1191",
+   "mahler": "2.0424905339407705108093649845",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1215",
+   "mahler": "1.6355731299222200187792398154",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12a1283",
+   "mahler": "2.1478990357047873540262149649",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n103",
+   "mahler": "2.4375031920144381121658603266",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n107",
+   "mahler": "2.2258679139833801498248913498",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n115",
+   "mahler": "1.8495992158553654642855361980",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n119",
+   "mahler": "2.0424905339407705108093649845",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n143",
+   "mahler": "2.2258679139833801498248913498",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n179",
+   "mahler": "2.2258679139833801498248913498",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n195",
+   "mahler": "2.6166425492083691666911033405",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n199",
+   "mahler": "1.8392867552141611325518525646",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n219",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n235",
+   "mahler": "1.4762823964918523056023059911",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n243",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n371",
+   "mahler": "1.7467934983483481044232533788",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n379",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n403",
+   "mahler": "2.4212299563077031600750740092",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n439",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n475",
+   "mahler": "2.2119260620435390147228648089",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n495",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n519",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n523",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n571",
+   "mahler": "1.7220838057390422450270692121",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n575",
+   "mahler": "2.4914030836836108088150084451",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n591",
+   "mahler": "1.9267888005608808920463046352",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n599",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n647",
+   "mahler": "2.5982340588986664788590848013",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n655",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n675",
+   "mahler": "1",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n679",
+   "mahler": "1.9877931668462244343743902622",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n723",
+   "mahler": "2.6166425492083691666911033405",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n751",
+   "mahler": "2.3247179572447460259609088544",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n811",
+   "mahler": "2.0",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n815",
+   "mahler": "1.8832035059135258641689474653",
+   "amphicheiral": false
+  },
+  {
+   "name": "K12n831",
+   "mahler": "2.1537213755417679008659927487",
+   "amphicheiral": false
+  }
+ ]
+}
