@@ -1,0 +1,21 @@
+{
+ "card": "Q0150",
+ "card_commit": "ce4394e89405349d317e49031e52cb6a25999c23",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0150/q0150_check.py",
+  "sha256": "1057b722e831f064",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0150/q0150_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0150/q0150_check.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "3ee71770152b7e03"
+ },
+ "note": "Recomputed (standard library, sympy) with a proof for every odd prime that rests on four standard facts, checked here to p = 127, not proved: (a) #{z : z^2 - bz + c = 0} = 1 + chi(b^2 - 4c); (c) sum_y chi(Ay^2 + C) = -chi(A), (p - 1) chi(A) or p chi(C) as C != 0, C = 0 or A = 0; (d) sum_x chi(x^2 - 4) = -1; (e) #{x : x^2 = kappa + 2} = 1 + chi(kappa + 2). All three parts hold. E0: the card's two identities; the discriminant is (x^2 - 4)(y^2 - 4) + 4(kappa - 2) = (x^2 - 4)y^2 + 4(kappa + 2 - x^2); the final rearrangement p^2 + 1 + p chi(kappa - 2)(1 + chi(kappa + 2)) + 2p chi(kappa - 2) = the law (the case bookkeeping is argued by hand). E1: the law by direct count over all p^3 points at every kappa, the 30 odd primes up to 127 (the sum p^3 is by construction); p = 3 gives 16, 1, 10 at kappa = 0, 1, 2. E2: (a), (c), (d), (e) and the assembled case sum equal the law at the same primes. This re-derives the card's own all-odd-prime claim; it extends this seat's PEER_Q0051 (direct count to 101). Reported, not judged: the law with F_q's character over F_9 (new) and F_25 (its leaf sizes were printed by PEER_Q0156 before this check). Masked digits (card lines 12-16, 23-26, 36-45): the cuspidal, nodal and characteristic-3 values and the scope and failure lines are read from the law; the countercheck and 'already on main' are not checked. Nor: the card's script, custody, controls, seals; B1990, B2001, P-755, P-882. The docstring's 401153272 is the card's stated commit; the record's is ce4394e89; the card read is the queue copy, whose hash is the record's claim_sha256. Each plant fails alone; control exits 1. Known before: PEER_Q0051 and its referee; this seat's V-LISTEN (2026-11-25: every leaf p^2 + 1 + kp, the cusp's 3(-1/p), primes 5 to 47, after reading B1990's claims); PEER_Q0156 today; the card via the mask, whose outline (u = 2z - xy, a conic bundle over x split at x = +-2, Legendre orthogonality) the proof follows; its steps are this seat's. The card's seat is fam3."
+}
