@@ -1387,3 +1387,18 @@
 {"at": "2026-12-01T22:53:41Z", "branch": null, "card": "Q0166", "text": "Q0166 at banking: seals sighted: V1 at 2026-12-01T22:53:41Z, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T22:53:41Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: seals sighted: V1 at 2026-12-01T22:53:41Z, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T22:53:41Z", "branch": null, "card": "Q0168", "text": "Q0168 at banking: seals sighted: V1 at 2026-12-01T22:53:41Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0171", "text": "Q0171: origin/chat1/web-seat relays/claims/CLAIM_2026-11-28_p596_fd_rank_in_the_queue_form.md (found on its branch; refiles Q0045)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0045", "text": "Q0045 is refiled by Q0171, and is not taken further"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0172", "text": "Q0172: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_step5d_step6_shared_block_and_8switch_floor.md (found on its branch)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0173", "text": "Q0173: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-01_agy_c107_refile_q0154_fixc_schur_propagator_and_collar_scaling.md (found on its branch; refiles Q0154)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0154", "text": "Q0154 is refiled by Q0173, and is not taken further"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0171", "text": "Q0171 FLAG for the author (A3): compared with data, measured value"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0171", "text": "Q0171 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0172", "text": "Q0172 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0173", "text": "Q0173 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0171", "text": "Q0171 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0172", "text": "Q0172 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0173", "text": "Q0173 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0050", "text": "Q0050 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T23:20:48Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0074", "text": "Q0074 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0166", "text": "Q0166 at banking: both seals first sighted by 2026-12-01T23:20:48Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
