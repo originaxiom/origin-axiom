@@ -1,0 +1,21 @@
+{
+  "card": "Q0153",
+  "card_commit": "5ff0daaee42ef9501a27b67e8796cf736a295d39",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: E4 is false as stated. The card defines the pullback (gamma^* chi)(m, n) = chi(a m - b n, -c m + d n) and claims Z_{gamma^* chi}(gamma tau, s) = Z_chi(tau, s). Substituting gamma tau into m + n gamma tau gives ((d m + b n) + (c m + a n) tau)/(c tau + d), so the pullback that makes the identity true is chi(d m + b n, c m + a n). The card's rule agrees with it on S, since a line is blind to sign, but on T it gives the inverse line. On 156 configurations (gamma in {T, S, TS, ST, T^2 S, ST^-1}, every line, p = 2, 3, 5, s = 2, 3, at 90 digits), the card's rule fails on 104 (T at p = 3 and 5, TS, ST, T^2 S and ST^-1), and the substitution rule holds on all 156 below 1e-75. E1 to E3 reproduce in my own recomputation (sympy, mpmath, Fourier-Chowla-Selberg with reduction to F), which reads nothing of the producer's folder: - E1: the two sublattice identities, checked against direct lattice sums (|m|, |n| <= 240, below 1e-6). The cusp [y^s]/zeta(2s) ratios are exactly p - 1, -(1 - p^(1-2s)) and -(1 - p^(2-2s)), all twelve of the card's numbers. On P^1(F_5), L has orbits [1, 5] fixing ell_inf and L R [1, 5] fixing ell_2, under either rule. -31/32 at s = 3. - E2: the ratio lies in [4182692867, 4182692868]/10^9 at i and in [-1255263740, -1255263739]/10^9 at 1/4 + 3i/2. - E3, over all eight potentials: i is a strict saddle (+, -) and rho a strict local minimum (+, +), with gradients below 1e-60. V_2(rho) is below 1e-80, and V_3(rho), V_5(rho) > 0. On my own 72 points (the card does not list its own), F > F(rho) and the gradient is non-zero. Not checked: the 'half-period scaled -31/1024', defined only by its value. Fix: state the pullback as chi(d m + b n, c m + a n), or apply the card's rule at gamma^-1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0153_epstein.py",
+    "sha256": "81a6318d85331d8d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0153_epstein.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0153_epstein.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "bb53a84b578a2956"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
