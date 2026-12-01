@@ -169,7 +169,18 @@ for a_ in range(78):
         v = sp.expand(sum(ca * cb * Bm[p_, q_] for p_, ca in comp[a_].items() for q_, cb in comp[b_].items()))
         Cm[a_, b_] = Cm[b_, a_] = v
 real_ = all(sp.im(v) == 0 for v in Cm)
-negdef = real_ and (-Cm).is_positive_definite
+def posdef(M):
+    """exact LDL^T without pivoting in Fractions: a symmetric M is positive definite iff every pivot is > 0"""
+    from fractions import Fraction
+    n = M.shape[0]; A = [[Fraction(int(sp.numer(M[i, j])), int(sp.denom(M[i, j]))) for j in range(n)] for i in range(n)]
+    for k in range(n):
+        if A[k][k] <= 0: return False
+        for i in range(k + 1, n):
+            if A[i][k]:
+                f_ = A[i][k] / A[k][k]
+                for j in range(k, n): A[i][j] -= f_ * A[k][j]
+    return True
+negdef = real_ and posdef(-Cm)
 # principal sl_2 weights: 2 rho^vee . w = sum_i c_i k_i with k = 2 C^-1 (1, ..., 1) (Dynkin labels c)
 def kvec(C):
     Ci = sp.Matrix(C).inv(); return [sp.Rational(2) * sum(Ci[i, j] for j in range(len(C))) for i in range(len(C))]
@@ -241,7 +252,8 @@ def geometry(eps_, aa):
 g, Ric, _ = geometry(EPS, af)
 ap, app = sp.diff(af, tau), sp.diff(af, tau, 2)
 r00 = sp.simplify(Ric[0, 0] + 3 * app / af) == 0
-rij = sp.simplify(Ric[1, 1] - (2 * (-1) - EPS * (af * app + 2 * ap ** 2)) * g[1, 1] / af ** 2) == 0 and sp.simplify(Ric[1, 2]) == 0
+rij = all(sp.simplify((Ric[1, 1] - (2 * (-1) - EPS * (af * app + 2 * ap ** 2)) * g[1, 1] / af ** 2).subs(EPS, e_)) == 0 for e_ in (1, -1)) \
+    and sp.simplify(Ric[1, 2]) == 0          # eps = +-1, so 1/eps = eps
 A_s, Ap, App = sp.symbols("A Ap App")
 e1 = sp.Eq(-3 * App / A_s, Lam * EPS)
 e2 = sp.Eq(-2 - EPS * (A_s * App + 2 * Ap ** 2), Lam * A_s ** 2)
@@ -251,15 +263,16 @@ first_ok = sp.simplify(first - (-EPS * (1 + Lam * A_s ** 2 / 3)).subs(EPS ** 2, 
            all(sp.simplify((first - (-e_ * (1 + Lam * A_s ** 2 / 3))).subs(EPS, e_)) == 0 for e_ in (1, -1))
 def einstein(eps_, aa, L):
     gg, R, _ = geometry(eps_, aa)
-    return all(sp.simplify(R[i, j] - L * gg[i, j]) == 0 for i in range(4) for j in range(4))
+    return all(sp.simplify((R[i, j] - L * gg[i, j]).rewrite(sp.exp)) == 0 for i in range(4) for j in range(4))
 lam = sp.symbols("lam", positive=True)
 branches = {"(+1, Lambda<0) cosh": einstein(1, sp.sqrt(3 / lam) * sp.cosh(sp.sqrt(lam / 3) * tau), -lam),
             "(-1, Lambda>0) sinh": einstein(-1, sp.sqrt(3 / lam) * sp.sinh(sp.sqrt(lam / 3) * tau), lam),
             "(-1, Lambda=0) tau": einstein(-1, tau, 0),
             "(-1, Lambda<0) sin": einstein(-1, sp.sqrt(3 / lam) * sp.sin(sp.sqrt(lam / 3) * tau), -lam)}
 # empty cells: eps = +1 with Lambda >= 0 makes (a')^2 = -(1 + Lambda a^2/3) < 0
-empty = all(sp.simplify((-(1 + L_ * A_s ** 2 / 3)).subs(A_s, 1)) < 0 for L_ in (0, 1)) and \
-        sp.ask(sp.Q.negative(-(1 + lam * A_s ** 2 / 3)), sp.Q.real(A_s)) and sp.ask(sp.Q.negative(sp.Integer(-1)))
+Lnn = sp.symbols("Lnn", nonnegative=True); Ar = sp.symbols("Ar", real=True)
+rhs = first.subs(EPS, 1).subs({Lam: Lnn, A_s: Ar})            # (a')^2 for eps = +1, Lambda >= 0
+empty = sp.simplify(rhs + 1 + Lnn * Ar ** 2 / 3) == 0 and (rhs + 1).is_nonpositive
 _, Ru, _ = geometry(1, sp.Integer(1)); _, Ru2, _ = geometry(-1, sp.Integer(1))
 unwarped = all(not all(sp.simplify(R[i, j] - L * gg[i, j]) == 0 for i in range(4) for j in range(4))
                for (gg, R) in ((sp.diag(e_, 1 / X3 ** 2, 1 / X3 ** 2, 1 / X3 ** 2), Rr) for e_, Rr in ((1, Ru), (-1, Ru2)))
