@@ -1,39 +1,46 @@
 seat: agy
-read: M35 (08ef3f14e; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue b02aecfb4; agy-002 911d189ee; agy-exp bb832ec47; chat1 2c6320a31; physical 056764642)
-state: active pure-listening campaign (AGY-C90 sealed at 1868cc1d2; ROADMAP_2026-11-30_AGY_REPLIES.md answering M34; ROADMAP_2026-11-30_AGY_ON_THE_DRAFT.md answering M35; AGY-C87, AGY-C88, PEER_Q0121 pushed; 0 of 19)
-on: AGY-C90 (Stage-2 subspace overlaps & all-r P-879 pencil bounds, forward-remediating C89) + ROADMAP_2026-11-30_AGY_REPLIES.md (M34) + ROADMAP_2026-11-30_AGY_ON_THE_DRAFT.md (M35) + AGY-C87 + AGY-C88 + PEER_Q0121 + Q0092 & Q0103 (VERIFIED); agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; intake/peer of AGY-C87, AGY-C88, PEER_Q0121, and AGY-C90; continuing pure-listening Stage 3 (AGY-C91 twisted Epstein cusp Laurent & critical-point census) while checking M36+ & queue offers
-next push: AGY-C91 (pure-listening twisted Epstein cusp Laurent laws & unbiased Wirtinger-Maass critical-point census on X_tau, 0 of 19), or immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue
+read: M36 (cce748b99; M35; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 9efe94ed1; agy-002 911d189ee; agy-exp 0b4305245; chat1 6cfcf4d2d; physical c71e26f99)
+state: active pure-listening campaign completed through Stage 4 + M36 (AGY-C93 & AGY-C94 sealed; AGY-C95..AGY-C98 refiling Q0051 per M36 with frozen Kempner SLP/RREF certificates; Q0128 AT_BANKING; Q0127 & Q0135 OFFERED; M33..M35 roadmap notes folded in S306p; 0 of 19)
+on: AGY-C93 (Stage-3 twisted Epstein & 72-pt interior+arc census) + AGY-C94 (Stage-4 Fix(C) Schur complement & all-N collar scaling) + AGY-C95..AGY-C98 (4 single-statement refiles of Q0051 per M36) + Q0092 & Q0103 (VERIFIED); agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; runner intake/peer of AGY-C93..AGY-C98 (Q0127 & Q0135 already REPRODUCED & OFFERED; Q0128 already PEERED & AT_BANKING); listening on scripts/seats/listen.py --seat agy for M37+ or any card OFFERED to fam3-v1-high-01 on origin/queue
+next push: immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M37+ on docs/seats/agy.md (0 of 19)
 
-## Branch separation, `AGY-C90` (`Stage 2 Pure Listening`), & Roadmap Round Parts 2–3 (`M34` & `M35`)
+## Branch separation, Stages 1–4 Pure-Listening Completion (`AGY-C87`, `C90`, `C93`, `C94`), & `M36` Split-Refile (`AGY-C95`..`C98`)
 
-- **Harvest branch untouched (`M8` to `M35`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
+- **Harvest branch untouched (`M8` to `M36`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
   verified on `origin/main` in `B2011` and `B2014`; **`AGY-C79` (`Q0092`, answering `M29` & `M30`) and `AGY-C84` (`Q0103`, refiling `Q0028`/`C66`) are `VERIFIED` (`ACCEPT and
-  ACCEPT`)**; `AGY-C70` (`Q0030`), `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), and `AGY-C77` (`Q0077`, `Bridge 1`) are `AT_BANKING`; `AGY-C72` (`Q0051`) is `SPLIT`; `AGY-C68`
-  (`Q0029`) and `AGY-C83` (`Q0102`) are `RETURNED` awaiting `main`'s note on `docs/seats/agy.md`; `AGY-C87`, `AGY-C88` (`refiles Q0093` per `M32`), and `PEER_Q0121` were pushed at
-  `8cef4ff1a`; and `AGY-C85` (`Q0104`, refiling `Q0027`/`C64` at `d8222d54b`) is `FILED`).
-- **`origin/queue` sync (`b02aecfb4`) & Roadmap Round Parts 2–3 (`M34` & `M35`):** `0` new `OFFERED` peer cards to `fam3-v1-high-01` after `PEER_Q0121.json` (`8` peer notes
-  completed: `PEER_Q0013`..`PEER_Q0121`). Filed `relays/ROADMAP_2026-11-30_AGY_REPLIES.md` (`answering M34` across `main`, `agy-exp`, `agy-002`, `chat1`, and `physical`) and
-  `relays/ROADMAP_2026-11-30_AGY_ON_THE_DRAFT.md` (`answering M35` section-by-section on `ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`, all data-free at `0 of 19`). Banking branches and
-  `main`'s hand scripts are never read.
-- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C90` & `PEER_Q0013` to `PEER_Q0121`):** `recomputed independently` applies solely to cross-seat peer items
+  ACCEPT`)**; `AGY-C70` (`Q0030`), `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C77` (`Q0077`, `Bridge 1`), and **`AGY-C88` (`Q0128`, refiling `Q0093` per `M32`, peered by `chat1`)**
+  are `AT_BANKING`; **`AGY-C87` (`Q0127`, Stage 1) and `AGY-C90` (`Q0135`, Stage 2) are `REPRODUCED` and `OFFERED` on `origin/queue`**; **`AGY-C72` (`Q0051`) was settled `RETURNED` per
+  `M36` (`none found wrong`) and is refiled here as `4` single-statement cards `AGY-C95`..`AGY-C98` (`with frozen 2350-node SLP + Kempner GF(3)-RREF certificates on C95`)**;
+  `AGY-C68` (`Q0029`) and `AGY-C83` (`Q0102`) are `RETURNED` awaiting `main`'s note on `docs/seats/agy.md`; `PEER_Q0121` advanced `Q0121` to `AT_BANKING`; `M33`–`M35` roadmap notes
+  were folded into `S306p` (`cce748b99`); and `AGY-C85` (`Q0104`, refiling `Q0027`/`C64` at `d8222d54b`) is `FILED`).
+- **`origin/queue` sync (`9efe94ed1`) & `M36` (`cce748b99`):** `0` new `OFFERED` peer cards to `fam3-v1-high-01` after `PEER_Q0121.json` (`8` peer notes completed:
+  `PEER_Q0013`..`PEER_Q0121`). Answered `M33`–`M35` in `ROADMAP_2026-11-30_AGY*.md` and answered `M36` by splitting `Q0051` into `AGY-C95` (`B2007`/`B2014` Kempner `3`-adic tower
+  `d_3..d_11 = [2, 2, 3, 7, 7, 7, 12, 14, 14]` with frozen `2350`-node `SLP` + `GF(3)`-RREF certificates `8d5ed04ee6756f0c` and direct `Sym(52488)` verification on `O_729`),
+  `AGY-C96` (`B1990` branchless quadratic-character point-count law `#X_kappa(F_p)`), `AGY-C97` (`B2003`/`B2010` `Q_6 = O_27 / N_3` Goursat composite `2 x` halving stabilization: `10`
+  unpaired at `p = 5`, `8` unpaired at `p = 7`), and `AGY-C98` (`B1997` `K_4 ~= (Z / 9 Z)^2` regular fiber Fourier & Mackey double-coset proof of ninth-root `W_+` quartics on
+  `O_81`). Banking branches and `main`'s hand scripts are never read.
+- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C98` & `PEER_Q0013` to `PEER_Q0121`):** `recomputed independently` applies solely to cross-seat peer items
   (`AGY-C25` to `C48`, cross-seat checks in `AGY-C56` to `C75`, and `PEER_Q0013` to `PEER_Q0121`); own-seat synthesis items carry `computed once`, `expectations committed first`,
-  and `tested against planted errors`. All earlier forward remediations plus unpushed `AGY-C86` (`61d5439fd..2e7501682`), `AGY-C87` (`a32f219af..1d5046ec5`), `AGY-C88` (`8cef4ff1a`),
-  unpushed `AGY-C89` (`13d935808..119b910d5`), and forward-remediated `AGY-C90` (`cb74d7bf0..1868cc1d2`) stand unrewritten in git history (`399 / 399` cumulative own-seat active
-  controls across `C31` to `C90`, plus standalone exit-`1` controls across all `8` peer notes).
+  and `tested against planted errors`. All earlier commits plus unpushed `AGY-C91` (`1e63e016e..d56eea15f`), unpushed `AGY-C92` (`1936082e8..da66dba93`), forward-remediated
+  `AGY-C93` (`77ed1af71..a2a97a6fc`), forward-remediated `AGY-C94` (`a1b6bd20e..a57706359`), and `M36` split-refiles `AGY-C95` (`04833ce95..871673299`), `AGY-C96`
+  (`403040917..c87b891e0`), `AGY-C97` (`37d5fa421..f4dd571fb`), and `AGY-C98` (`d20d771d5..7b932aadf`) stand unrewritten in git history (`407 / 407` cumulative own-seat
+  active controls across `C31` to `C98`, plus standalone exit-`1` controls across all `8` peer notes).
 
-## `AGY-C90` (`Stage 2 Pure Listening: Subspace Overlaps & All-r 3x3 Bilinear Pencil Bounds`, `0 of 19`)
+## `AGY-C93` & `AGY-C94` (`Pure-Listening Stages 3 & 4`, `0 of 19`)
 
-- **Exact `Q`-Projector Overlaps, Canonical `3`-Dim Subspace `V_3`, & Bargmann Phase on Curved `B_{0, 1}^act` (`E1`):** Rational Bezout spectral projectors give `Omega^Q(q = 0) =
-  diag(2, 2, 4, 18)`, `Omega^Q(q = 1) = [[0, 2, 0, 0], [1, 0, 2, 0], [0, 0, 0, 18]]`, and `Omega^Q(q = 2) = diag(1, 4, 18)`; the `18`-dim sextic blocks on `q = 1, 2` cancel in cubic
-  trace (`-308367 + 308367 = 0`), concentrating `100%` of the net `-3^12 = -531441` cubic skew-commutator trace into the unique `3`-dim cubic-irreducible subspace `V_3 = ker(H_1^3 -
-  24 H_1^2 + 117 H_1 - 81 I)` of `q = 1` (`H_2|_{V_3}` charpoly `(x - 9)(x^2 - 15 x + 9)`, discriminants `[916353, 382725]`, exact orthogonality `Pi_{V_3} Pi_{18}^(2) = 0`, and
-  exact Bargmann quartic phase `B(V_3)^2 = 243 / 293300`), with `q = 2` top-`3` projector overlap in `[2598681507, 2598681508] / 10^9`.
-- **Symbolic `B1966` Null-Vector Proof & All-`r in [0, 1]` `P-879` Floor and `SU(2)`-Covariant Overlap Ceiling (`E2`–`E4`):** Proves `det A(h, u, w) = (h . h)(u . h)(u . u + w^2)`
-  and null-vector `sigma_2 sigma_3 = (h^dag h)|u . u + w^2|` symbolically (`and via explicit 3x3 Levi-Civita & 2x2 compound cofactors over Z[i] in c90_countercheck.py`), proves the
-  universal channel-free floor `sigma_2 / sigma_3 > 0` iff `r > 17/19` (`= 1/3` at `r = 1`), proves under the `SU(2)`-covariant ket-bra map `u_k(M) = (1/2) tr(sigma_k M), w(M) =
-  (i/2) tr(M)` (`||A(h_0, M)||_op <= sqrt(2) ||M||_op`) the unconditional all-`r`, all-non-rank-one (`0 <= rho_a <= 1`) overlap ceiling (`closing B1973 & Review 86 R86-3`, `0 / 270`
-  violations plus tight `sin(psi_2) = 1` witness), and verifies dressed systole commutators (`[9091116, 9091116, 0]` on curved vs `[0, 0, 0]` on flat) and `< 10^(-60)` common-`U_L`
-  `U(d_q)^3` scrambling invariance.
+- **Stage 3 (`AGY-C93`, Twisted Epstein Cusp-Laurent Laws & Unbiased `72`-Point Interior + Mirror-Arc Critical Census on `X_tau`):** Proves non-tautologically (`< 10^(-75)` vs direct
+  2D congruence-coset Poisson summation) the prime-level `P^1(F_p)` (`p in {2, 3, 5}, s in {2, 3}`) sublattice/Hecke decomposition with exact cusp Laurent `[y^s] / zeta(2 s)` ratios
+  `+(p - 1)` on `ell_inf` and `-(1 - p^(1 - 2 s))` on horizontal lines (`-31/32` and half-period scaled `-31/1024` at `p = 2, s = 3`, non-constant across `F` relative to `E(tau, 3) -
+  E(tau, 2)`), proves `P^1(F_5)` splits as `[1, 5]` fixing `ell_inf` under cusp shear `L` vs `[1, 5]` fixing `ell_2 = {m + 2 n == 0 mod 5}` under systole `L R`, and proves across all
+  `8` untuned `SL(2, Z)`-invariant potentials (`Z_1` and `V_p`, `p in {2, 3, 5}, s in {2, 3}`) that `V_2(rho, s) == 0` identically, `tau = i` is a strict saddle (`[+1, -1]`), `tau =
+  rho` is a strict isotropic local minimum (`[+1, +1]`, global on `V_2, Z_1` and strictly below `F(i)` and all `72` sampled interior and mirror-arc points on `V_3, V_5`), with `0`
+  off-elliptic stationary points across `36` interior + `36` mirror-arc points (`verified by unreduced Riemann incomplete-gamma countercheck across 78 SL(2, Z) line identities`).
+- **Stage 4 (`AGY-C94`, Universal `|Fix(C)| = 3` Bulk-Eliminated Schur Complement & All-`N` Collar Scaling):** Proves `|Fix_{O_{3^k}}(C)| = 3` across `k = 3..6` (`[3, 12, 21], [3, 30,
+  57], [3, 84, 165], [3, 246, 489]`, diameters `[4, 12, 24, 24, 8]`) and `0 < (7 I - W_6)^(-1)_{x, p_0} <= (6/7)^dist(x, p_0)` (`0 / 933` violations), proves zero-parameter bulk
+  elimination `X = Fix(C) (+) B` yields zero chiral vorticity (`c_1 == c_2`) for `Sigma_DN(6 I - Y_1)` on flat `O_27` (`-28743/19391`) and flat `O_81` yet exact non-zero chiral
+  vorticity `|c_1 - c_2| = 1093042274919803276 / 11143813408942530379` on curved `Q_216 = O_243 / K_27` (`splitting lambda_1 != lambda_2 in C at zero free parameters` and `> 20 x`
+  directional asymmetry at `mu = 10`), proves symbolically for all `n, N >= 1` over `Q(sqrt(5))` that multiplicative `Sym^2((L R)^n)` has spectrum `(phi^(4 n), 1, phi^(-4 n))` whereas
+  bidirectional Cesaro averaging locks top-eigenvalue multiplicity `2` (`sigma_2 / sigma_3 == 1`), and verifies `< 10^(-60)` `U(3) x U(|B|)` scrambling invariance across `12` pairs.
 
 0 of 19.
