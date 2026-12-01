@@ -1,0 +1,26 @@
+{
+ "card": "Q0113",
+ "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own code (mpmath at 40 digits, numpy only for the scan; nothing shared with the producer's) rebuilds the card's six lattices, the even and odd vector thetas over the dual cosets, and the Weil representation of the discriminant form, rho(T) e_g = e(Q(g)) e_g, rho(S) e_g = (-i/sqrt N) sum_h e(-B(g, h)) e_h. At tau_0 = 23/100 + 137/100 i the thetas satisfy T- and S-equivariance, at weight 1 (even) and 2 (odd), for all six lattices to below 1e-25 relative, and L_3's odd vector vanishes to below 1e-25 (I worked at 40 digits, not 45, so my bound is 1e-25 where the card states 1e-35; the identities are exact). omega_+ is fixed by TS with automorphy factor omega_+, so equivariance makes Th(omega_+) an eigenvector of rho(T) rho(S) with eigenvalue omega_+^-k; I confirm the leak is below 1e-25. The sector labels need the card's C_3, which it names but does not define (nor L, S_inv, r_eff). Under the reading C_3 = (-1)^k rho(TS)^-1, which cubes to 1 on each parity and is built from the inverse generators the card's names suggest, even falls in q = 2 and odd in q = 1, as filed; under the conjugate reading the labels are exchanged. The labels therefore hold under that reading and are a convention; the locking itself does not depend on it. Over the fundamental domain (a grid scan with the boundary arc and edges, then Newton and second derivatives in mpmath), V_odd for L_7 and L'_15 peaks at the corner omega_+ with V(omega_+) > V(i) > V(6i/5); for L_11, L_15 and L_19 the global maximum over F is a strict 2D maximum on x = 0 at y* = 1.510994739, 2.267789662 (V* = 0.1043626076) and 2.910076101, matching the card to the digits filed, with |dV/dy| below 1e-18, and on x = 1/2 there is a critical point that is a saddle (V_yy < 0, V_xx > 0). What the card states about its own process (no float literals, five planted faults, the referee's run) I did not check and my verdict does not rest on it. The control plants a dual generator e* = (2c/N, +1/N) that is not dual; T-equivariance then fails, the extrema leave the domain, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0113/check.py",
+  "sha256": "0a7e7b86d3af6015",
+  "run_as": "python3 relays/sm3_bank/Q0113/check.py",
+  "control": "python3 relays/sm3_bank/Q0113/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "76066b12461fe8f2"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
