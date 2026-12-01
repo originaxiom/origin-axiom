@@ -1,0 +1,142 @@
+{
+ "terms": {
+  "codes": [
+   "A08",
+   "B1667",
+   "B1744",
+   "B1831",
+   "B1970",
+   "P-531",
+   "P-845",
+   "P-884",
+   "S01"
+  ],
+  "words": [
+   "audit",
+   "bargmann",
+   "curved-cusp",
+   "four-choice",
+   "mirror",
+   "one-bit"
+  ],
+  "words_left_out": [
+   "rayleigh",
+   "replacement",
+   "shift",
+   "torsor",
+   "transport-invariant"
+  ]
+ },
+ "producer_sweep": "git grep -in -E 'c_star|0\\.690675|mirror wall.*2 i sqrt' origin/main -- docs relays frontier found only Consensus Roadmap Section 5 Row 5 (ROADMAP_2026-11-30_FOR_LOCK.md) and B1831's flat-bundle mirror wall; de-scaffolds our queued Q0098 and proves B1831's zero-bit vanishing on Re tau_c = 0 plus the 4-choice replacement ledger",
+ "topic": {
+  "regex": "A08|B1667|B1744|B1831|B1970|P\\-531|P\\-845|P\\-884|S01|audit|bargmann|curved\\-cusp|four\\-choice|mirror|one\\-bit",
+  "verdict": "VERDICT topic-sweep /A08|B1667|B1744|B1831|B1970|P\\-531|P\\-845|P\\-884|S01|audit|bargmann|curved\\-cusp|four\\-choice|mirror|one\\-bit/: 362 of 1762 arcs on main match (NEGATIVE 56, OPEN 27, PROVED 275, RETRACTED 4); 272 register rows match (DECLINED 4, DONE 166, QUEUED 102)",
+  "matches": [
+   "B1",
+   "B100",
+   "B128",
+   "B1667",
+   "B1724",
+   "B1744",
+   "B1788",
+   "B1831",
+   "B1868",
+   "B1887",
+   "B1892",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1970",
+   "B1982",
+   "B1999",
+   "B700",
+   "B862",
+   "B942",
+   "B944",
+   "B946",
+   "B948",
+   "B952",
+   "B953",
+   "B955",
+   "B957",
+   "B964",
+   "B965",
+   "B966",
+   "B975",
+   "B976",
+   "B980",
+   "B981",
+   "B982",
+   "B983",
+   "B984",
+   "B985",
+   "B988",
+   "B995",
+   "B998",
+   "P-720",
+   "P-776",
+   "P-813",
+   "P-823",
+   "P-825",
+   "P-826",
+   "P-828",
+   "P-831",
+   "P-845",
+   "P-847",
+   "P-854",
+   "P-855",
+   "P-856",
+   "P-859",
+   "P-860",
+   "P-865",
+   "P-872",
+   "P-876",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-884",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "The qualia/parity SYNTHESIS (owner-directed; all seats to verify). This week's four arcs (B1165-B1168) fold back into the observer-closure spine. SOLID CORE (own-verified + banked-cited): (1) the pari",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 3.2,
+  "output_sha256": "6d1f7cdf89c63921",
+  "decisive": {
+   "lines": 4,
+   "sha256": "bc5a658de02c49a1"
+  },
+  "control_exit": 1
+ }
+}

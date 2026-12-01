@@ -999,3 +999,13 @@
 {"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0143", "text": "Q0143 REPRODUCED (deciding: True)"}
 {"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0144", "text": "Q0144 RETURNED_AT_INTAKE (rerun)"}
 {"at": "2026-12-01T11:06:50Z", "branch": null, "card": "Q0143", "text": "Q0143 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0145", "text": "Q0145: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step2_frame_c_four_options_and_c01_bifurcation.md (found on its branch)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0146", "text": "Q0146: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step4_intrinsic_three_roots_m004_m015_s447.md (found on its branch)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0147", "text": "Q0147: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step5_curved_cusp_mirror_wall_and_joint_audit.md (found on its branch)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0148", "text": "Q0148: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step6_common_system_switch_floor_and_weil_merge.md (found on its branch)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0145", "text": "Q0145 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0146", "text": "Q0146 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0147", "text": "Q0147 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0148", "text": "Q0148 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0146", "text": "Q0146 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0147", "text": "Q0147 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
