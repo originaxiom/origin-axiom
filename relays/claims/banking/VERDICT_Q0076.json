@@ -1,0 +1,21 @@
+{
+  "card": "Q0076",
+  "card_commit": "646b79e71a13c4575bf70c362088d57dfb939b3a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement the card decides comes out in my own recomputation from its definitions, reading nothing of the producer's, agy's cards or main's withdrawn Q0072. In GL(2, Z): (P o R)^2 = (L o P)^2 = LR; P LR P = RL and P C P = C^-1; g = L^-1 R R = [[-1, -1], [2, 1]] has g^2 = -I and g LR g^-1 = (LR)^-1; g C g^-1 = [[-5, -3], [7, 4]] is a rotation of order 3 in C's sense and is neither C nor C^-1; P o R has trace 1 and its inverse -1; by the card's rule (T K of trace -1 turning in K's sense) LR picks C, (LR)^-1 picks C^-1 and RL picks C^-1, and (LR)^-1 accepts g C g^-1. On Weil(N, r), built as the card defines it, rho(S) is unitary and C3^3 = I at every level run. At all 40 odd levels divisible by 3 from 9 to 243 (a superset of the card's) and r = +-1, X = d_1 - d_2 is +-2 and flips with r, and X Y = -2/sqrt 3 within 1e-9 for each tick with the rotation it picks and +2/sqrt 3 with the other; the reversed tick read with rho(g) C3 rho(g)^-1 gives -2/sqrt 3 at 9, 27 and 81 for both r. At the 13 levels prime to 3 from 7 to 43, X and Y vanish within 1e-9. The control reads every tick with C3 in place of the rotation it picks: (LR)^-1, RL and the reversed tick then give X Y = +2/sqrt 3 (166 failures), and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0076_hand.py",
+    "sha256": "39825bc59bfafde8",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0076_hand.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0076_hand.py --control"
+  },
+  "decisive": {
+    "lines": 17,
+    "sha256": "c765a2bd53dc6078"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

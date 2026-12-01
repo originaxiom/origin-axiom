@@ -1,0 +1,21 @@
+{
+  "card": "Q0086",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions, at 24 odd levels (13 divisible by 3: 3, 9, 15, 21, 27, 33, 39, 45, 51, 57, 63, 81, 243; 11 prime to 3: 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 43 - the card does not list its own, so these are mine) and r = +-1, 48 pairs. With A = rho(S) K and Sigma = rho(L) A: A^2 = I, A rho(L) A^-1 = rho(R), A C_3 A^-1 = C_3^-1 and Sigma^2 = rho(L) rho(R) at every pair. The Wigner-Youla unitary, which the card asserts without writing out, I constructed: in the canonical form of an antiunitary operator T (pairs (f, T f) over each non-real eigenvalue of T^2, T-real vectors where T^2 = 1, quaternionic pairs where T^2 = -1), matching the canonical bases of Sigma and Sigma^-1 = V_Sigma^T K gives a unitary U with U V_Sigma U^T = V_Sigma^T, i.e. U Sigma U^-1 = Sigma^-1 with phase +1, at all 48 pairs (residual at most 3.5e-14). Relative to the Weyl group <X, Z>, Sigma acts with Clifford trace +1 mod N and Sigma^-1 with -1 mod N at all 48 pairs; (Tr (Sigma C_3)^2, Tr (Sigma C_3^-1)^2) = (N, 1) and (1, N) for Sigma^-1; (Sigma K)^2 = I picks C_3; and with T^2 = rho(LR), X(C_3) Im Tr(T^2 (Pi_1 + Pi_2)) = -2/sqrt 3 at the 26 pairs with 3 | N and 0 at the 22 others (to 7e-14). Not rechecked: the self-inverse controls A (swap P) and K (D). The control, feeding the linear map V_Sigma^2 in place of the antiunitary Sigma, defeats the construction at all 48 pairs and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0086_antiunitary.py",
+    "sha256": "c0de37734ee9193b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0086_antiunitary.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0086_antiunitary.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "e7336d175481ff37"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,4 @@
+DECISIVE: wp from theta constants: pole 1/z^2 to 4.5e-16, doubly periodic to 1.8e-15; zeros of Im tr(T_A T_B) in (0.55, 0.72): ['0.6906751176']
+DECISIVE: at c_* = 0.6906751176: tr T_A = 2.13324571+1.0e-07i, tr T_B = 5.74908398+1.0e-07i, tr(T_A T_B) = 6.13210436+1.0e-07i; det T_A, det T_B = 1.000000000000, 0.999999999998; Markoff sum 1.0e-09
+NOT COMPUTED: the conjugation into SL_2(R), the covering map u(z) and conformal factor, the Gauss-Bonnet area, the Liouville Gramian K_L and its condition number, the whitened Yukawa ratios, J_curv and the GL(3, C)^5 trials (beyond what I rebuilt within this card)
+RESULT: the accessory parameter and traces hold; the card is not decidable by me in full

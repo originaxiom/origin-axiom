@@ -1,0 +1,21 @@
+{
+  "card": "Q0062",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card cannot be decided as filed. Five of its six no-go statements rest on objects it names without defining them closely enough to rebuild: the rho_1-twisted 6D N=(1,0) Spin(10) 1-loop and 2-loop Scherk-Schwarz potentials on the 96 points of P30 (the 24 saddles, det Hess <= -28.23, |V_2/V_1| = 3/4), the Ray-Singer superharmonicity, B1974's weight-3/2 Petersson norm and its monotonicity, and the 4D N = 1 supergravity Kahler Hessian with its Schur tachyon and Shifman-Vainshtein roots. What it states that can be checked I recomputed with my own code: the axis of LR has fixed points (1 +- sqrt 5)/2, so its top lies at Im = sqrt 5/2; m004's longitude bABaaBAb in Riley's holonomy is [[-1, -2 i sqrt 3], [0, -1]], commutes with a and gives cusp height 2 sqrt 3; det(LR - I) = -1; and 2 pi ln(2/pi) = -2.837378. These agree with the card. The control, the axis of RL^2 in place of LR, puts the top at sqrt 3 and exits 1. Freezing the potentials and the Hessian as formulas with their inputs would make the card decidable.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0062_nogo.py",
+    "sha256": "6a5f02f7696d3454",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0062_nogo.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0062_nogo.py --control"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "9e9376fada9781b4"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

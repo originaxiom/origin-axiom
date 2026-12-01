@@ -1,0 +1,21 @@
+{
+  "card": "Q0108",
+  "card_commit": "12aeef56166552b7020fa6af147c7c79e317460a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the four checks that decide come out in my own recomputation, built from the card's rule alone (labels in {0, 1} with no two cyclically adjacent 0s; P_i as the card defines it; H_c = -sum P_i) in momentum sectors, reading nothing of the producer's, B220's or B222's code. G1: the N momentum sectors hold 123 and 322 states and give the full real-space spectrum at N = 10 and 12. G2: at N = 30 (62075 states at k = 0, 61981 at k = pi), (E_2 - E_0)/(E_1 - E_0) = 5.96975 and (E_pi,0 - E_0)/(E_1 - E_0) = 0.37665, within 0.3 of 6 and 0.03 of 3/8. A1: the fit ln|<1|V_mu|0>| = b + s ln N + c/N + d/N^2 over N = 12, 14, ..., 30 gives h = (1 - s)/2 = 0.09993, within 0.01 of 1/10. A3: at N = 12 to 22, V_Y's components on levels 1 and 2 are below 1e-10 and its largest on levels 3 to 7 is 0.187 to 0.0683. As information, the same fit on level 2 gives 0.50860, the card's own number, so the card is right that these sizes do not recover eps' (3/5). The control drops the last momentum sector for G1 and flips the coupling's sign (H = +sum P_i) for the rest: the sectors then hold 112 of 123 and 297 of 322 states, the ratios are 3.205 and 3.618, h = 2.067, and V_Y has components of 0.0156 to 0.00349 on levels 1 and 2 at N = 14, 16, 20 and 22; every check fails and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0108_golden.py",
+    "sha256": "3d7396ce9f8eb3fd",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0108_golden.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0108_golden.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "71d2828aecd2b8f8"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

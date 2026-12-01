@@ -1,0 +1,7 @@
+DECISIVE: q(e^*) = 4/15, q(e'^*) = 2/15; isom_mod15 = [], isom_mod23 = [5, 18]; class numbers for -D = -3, -7, -11, -19, -15, -23: [1, 1, 1, 1, 2, 3]; M_p2^T G M_p2 = [[8, 2], [2, 8]] = 2 G' True; M_p2^-1 e^* = e'^* True
+DECISIVE: ranks of E + O (L_15) and of M(tau; G', 0) (L'_15) at tau(p_2): [3, 2]
+DECISIVE: homogeneous pair: [P_flip, H_k] = 0 to 1.24e-50; |det(-i [H_1, H_2])| = 0
+DECISIVE: Jacobi-Heisenberg: det_CP = (-0.00621119667 - 2.228900769e-54j), J = 0.002428374075; under (X_3, Z_3, X_5) -> (X_3^T, conj Z_3, X_5^T): det_CP = (-0.00621119667 + 1.752757063e-54j), J = 0.002428374075; at tau(bar p_2) with conj Z_3: J = -0.002428374075, J(p_2) + J(bar p_2) = 0.0
+DECISIVE: 10 Haar trials (a common U(3) on the left, a U(5) on the right of each): largest change in J and det_CP 1.0e-13
+DECISIVE: E_8: |D_8| = 112, |S_16^+| = 128; so(16) = [78, 3, 39, 128, 248]; Casimirs on S_16^+ (so(13), so(3), (13,3)): [[np.float64(-19.5)], [np.float64(-0.75)], [np.float64(-9.75)]]; triples 3584
+RESULT: genus holds, ranks holds, wall holds, jacobi holds, e8 holds

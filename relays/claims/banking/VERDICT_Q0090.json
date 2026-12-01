@@ -1,0 +1,21 @@
+{
+  "card": "Q0090",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code exactly as the card defines its five invariants. I_1 from Weil_3(r) (r = 1 or 2 by s_1) as the sign of Re Tr(Pi_1 - Pi_2); I_2 and I_5 from the 3 x 3 theta-Szego matrices at tau_c = 2 i sqrt 3 with the poles (-p_0, +p_0) exchanged by s_2 and the F_3 deck average applied when s_5 = 1, as the sign of r_d - r_u and the test r_u + r_d < 0.02 on the ratios sigma_3/sigma_1 of H_f^(1/2); I_3 from the ten doubled weights of 10_H under P_5, keeping the eigenvalue chosen by s_3 and asking for four weak-doublet weights; I_4 from the Spin(10) triples 10_M x 16_F x 16_F allowed by the matter parities chosen by s_4. The baseline is I(0) = [1, 1, 1, 1, 1] (r_u = 0.000373, r_d = 0.000517), and flipping each switch alone changes exactly its own invariant, so the response matrix R is I_5, of F_2-rank 5 and F_2-determinant 1: none of the five switches is implied by the other four. The control, letting s_1 also exchange the Szego poles, puts a 1 at R_{1,2} and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0090_switches.py",
+    "sha256": "7f1168cd06517672",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0090_switches.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0090_switches.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "021f534f4ff23387"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

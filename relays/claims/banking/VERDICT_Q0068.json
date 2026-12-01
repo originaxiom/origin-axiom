@@ -1,0 +1,21 @@
+{
+  "card": "Q0068",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions. (1) On the Borel principal series of SL(2, F_p) for all 53 odd primes p <= 251 and every d | p - 1 (one character of each exact order d, as Galois conjugates of equal order have equal kernels with phi^2 and phi^-2 possibly exchanged), W_{6,omega} - phi^{+-2} has a kernel only at (p, d) = (5, 2) (nullities 2, 2), (23, 1) (the trivial character, i.e. P^1(F_23) itself, 2, 2) and (31, 5) (0, 2): so p = 5 is the only prime with a quadratic golden hit, and the only primes with a hit on a non-trivial even character, a pure ray cover, are 5 and 31 (my output's label says \"even character\"; the computation excludes d = 1). (2) dim ker(W^2 - 3W + I) on Rays(p) minus on P^1(F_p) is 4, 0, 0, 8 for p = 5, 7, 23, 31. (3) Over all <L, R>-orbits of (Z/NZ)^3, by the card's categories on the C-sectors of the six-move W_6 (neutral halved), the census (a, a', b, c) is [0, 0, 0, 149] at N = 49 and [6, 12, 0, 471] at N = 81. (4) On O_243^- (2916 points, 972 free C-orbits), the new fibre of W_6^2 on H_0 (864 dimensions after removing the 108 pullbacks from O_81^-) has top eigenvalue u = 32.17256424581451313 of multiplicity 2, refined by long-double subspace iteration with residual 2.4e-18, so exactly 2 roots lie in [321725642458145/10^13, 36] and none in [321725642458146/10^13, 36]; sqrt(u) = 5.67208641029, the ceiling of my Q0083 and Q0091. The control, W_{6,omega} and W_6 built from L and R alone, loses the golden hits and the Rays nullities and moves the mod-81 census to [0, 12, 6, 471], and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0068_golden.py",
+    "sha256": "a8a070bc171806ae",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0068_golden.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0068_golden.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "1631989dd82e7282"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

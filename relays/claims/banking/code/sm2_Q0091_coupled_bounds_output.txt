@@ -1,0 +1,7 @@
+DECISIVE: g_C = -R^-1 L = [[-1,-1],[1,0]] with g_C^3 = I: True; W_- = W_+^*, [W_+, W_-] = 0, W_+ W_- = 3I + S_6: (True, True, True); S_6 traces [3]
+DECISIVE: Weil_{3,1}: rho(g_C)^3 = I True, (d_0, d_1, d_2) = [1, 2, 0]
+DECISIVE: ||[W_+,cpl, W_-,cpl]||_F on O_27 for N = 3, 5, 9, 15: {3: 1e-12, 5: 1e-12, 9: 1e-12, 15: 1e-12}
+DECISIVE: dim H_1 - dim H_2 for the sisters (3,3,3), (3,3,12), (3,3,15): N = 3 [6, 6, 0], N = 15 [6, 6, 0]; spec H_1 = spec H_2 at N = 3 for (3,3,3), (3,3,15): [False, True]
+DECISIVE: Weil_3 coupling: abs6 at 27, 81 = [0, 0]; (max |ev| at 27)^2 = 28.00000000000; max |ev| at 81 = 5.919044; J_pull intertwines W^(243) and W^(81) to 1.0e-12 (J J^dag = I to 1.0e-12); max |ev| of W^(243) on ker J_pull = 5.67209; below max81 - 0.24: True
+DECISIVE: G_27 of order 216; coset spaces G_27/H for H = 1, <L>, <LR>, <C>: (size, fixed points of C, dim H_1 - dim H_2) [(216, 0, 0), (18, 0, 0), (72, 0, 0), (72, 3, 6)]
+RESULT: ring holds, weil holds, comm holds, excess holds, spectra holds, cosets holds

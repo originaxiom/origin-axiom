@@ -1,0 +1,21 @@
+{
+  "card": "Q0088",
+  "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: recomputed with my own code from the card's definitions. Among the 240 roots of E_8 scaled by 2 (112 of D_8, 128 of S_16^+), q = r_6 + r_7 + r_8 picks 48 matter roots with q = -1 and 30 Higgs roots with q = +2, and only q = +2 closes r_H + r_a + r_b = 0 with r_a, r_b matter (active_qH = [2]); there are 480 ordered Yukawa pairs, and keeping the 12 weak-doublet Higgs roots (r_1 = r_2 = r_3 = 0, |r_4| + |r_5| = 2) under +P_5 = +1 (dropping 18 triplets) leaves 192. With 6Y = (2(r_1 + r_2 + r_3) - 3(r_4 + r_5))/2, H_u (6Y = +3) and H_d (6Y = -3) have 6 roots each with the same family weights {(2,0,0), (0,2,0), (0,0,2)}; on the surviving triples hypercharge sums to zero and puts Q u^c (1, -4) on H_u and both Q d^c (1, 2) and L e^c (-3, 6) on H_d (H_u also carries L nu^c (-3, 0), which the card does not exclude). At tau = 0.25 + 1.35i, min |m tau - n|^2 = 1 > 0.5 and E_2^(2)(-1/(2 tau)) = -2 tau^2 E_2^(2)(tau) to 1.2e-50. The Szego kernel satisfies S(z; -p) = -S(-z; p) exactly, and on 3 x 3 matrices Y_ij(p) = S(z_i - w_j; p) (points and pole chosen by me, since the card does not fix them) negating (z, w) sends (Y(-p), Y(p)) to (-Y(p), -Y(-p)) exactly; the two singular ratios are exchanged and det(-i [H_u, H_d]) changes sign, so the two readings form a Z_2 torsor. Not rechecked: the 12 Haar trials, whose placement the card does not give. The control, keeping -P_5 = +1 Higgs roots instead, gives 288 triples and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0088_e8.py",
+    "sha256": "6e50e72d45aa40ab",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0088_e8.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0088_e8.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "2466ac71edbbb027"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

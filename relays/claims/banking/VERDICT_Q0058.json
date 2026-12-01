@@ -1,0 +1,21 @@
+{
+  "card": "Q0058",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the cover homology holds, but the card's Mirror+CPT statement rests on an imported leptogenesis pipeline it does not define, so the card cannot be decided as filed. Recomputed with my own code from the stated presentation <a, b | a b^-1 a^-1 b a = b^-1 a b a^-1 b^-1>: a surjection onto D_5 with the meridians going to reflections exists; from the cellular chain complex of each cover (0-cells the cosets, 1-cells their edges, 2-cells the lifted relator) and Smith normal form, the irregular 5-fold cover has H_1 = Z^3 with no torsion and cusps of degrees [1, 2, 2], the regular 10-fold cover has H_1 = Z^5 and five cusps of degree 2 (the longitude lies in the commutator subgroup and maps to 1 in D_5, so the cusps are the cycles of the meridian), and the cyclic 5-fold cover (a -> 1, b -> -1, as the relation abelianises to a = -b) has torsion [11, 11]. These agree with the card. The control, the relator with one letter dropped, admits no D_5 quotient (so none of the covers exists) and exits 1. Not rebuildable from the card: the invariance |(J_CKM/Y_B)(tau_8^+) - (J_CKM/Y_B)(-conj tau_8^+)| < 10^-50 and Y_B's sign, which need the Frame C Jarlskog and two-flavour thermal leptogenesis pipeline (imported as a sign convention, with its inputs not given); and the Adams-1987 attribution of m000, which is a citation. Freezing that pipeline's formulas and inputs would make it decidable.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0058_covers.py",
+    "sha256": "8fcadce6e988e6db",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0058_covers.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0058_covers.py --control"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "eac576e7edb82181"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

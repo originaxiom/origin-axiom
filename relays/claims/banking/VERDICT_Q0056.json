@@ -1,0 +1,21 @@
+{
+  "card": "Q0056",
+  "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card cannot be decided as filed. Its decisive numbers (det W_d, det W_e above 1e-10, the lepton-down splits of 11.41% to 67.98%, the K_5^*-only tie below 1e-40, and the zero-bit statement) come from \"Frame C's holomorphic Szego Yukawa matrix\" averaged over K_5^* and E_tau[6]_prim in two hypercharge channels, which the card names but does not write out (its kernel, points, channel weights and normalisation are not given), together with an imported doublet assignment. What it defines I recomputed with my own code: E[6]_prim = {p : 6p = 0, 2p != 0, 3p != 0} has 24 points and is preserved by GL(2, Z) (by its generators), it contains exactly 12 cyclic subgroups of order 6, and K_5^* = ker(LR + I)_prim on E[5] has 4 points. These agree with the card. The control, dropping 2p != 0 from the shell's definition, gives 27 points and 15 cyclic subgroups and exits 1. Writing out the Yukawa kernel, its evaluation points and channels would make the card decidable.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0056_shell.py",
+    "sha256": "0f6b1708b2dab255",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0056_shell.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0056_shell.py --control"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "c2d88bf7a4960a26"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

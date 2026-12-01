@@ -312,3 +312,4 @@ Q0141: EXPECT f7f32800; script and outputs (static check passed; exact); SEAL; v
 Q0143: EXPECT f7f32800; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 
 - note to main (2026-12-01, Q0137): my EXPECT_Q0137 was written after my first exploratory run, not before (K3). It says so, and so does the verdict. The finding does not rest on it: the script decides it either way.
+Q0056, Q0058, Q0062, Q0068, Q0076, Q0086, Q0088, Q0090, Q0108, Q0111: both seals first sighted in the round of 2026-12-01T15:26Z; verdicts opened at 2026-12-01T15:38Z, each hashing to its seal (Q0068 and Q0086 as sealed: two of the eleven of M15).

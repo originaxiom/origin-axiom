@@ -1,0 +1,6 @@
+DECISIVE: (|SL_2(F_p)|, |commutator subgroup|) for p = 3, 5, 7: {3: (24, 8), 5: (120, 120), 7: (336, 336)}
+DECISIVE: Weil_5(r), r = 1, 2: [120, 120] elements, max |det - 1| ['1.0e-12', '1.0e-12'], unitary to ['8.9e-15', '8.7e-15']; P = S^2 is e_x -> e_-x: True
+DECISIVE: 6Y on Ext^0 + Ext^2 + Ext^4: {-4: 3, -3: 2, 0: 1, 1: 6, 2: 3, 6: 1}; Tr 6Y = 0, Tr (6Y)^3 = 0; linear (5 + 5*)^(x)3 trilinears with 6Y = 0: 0 of 1000
+DECISIVE: C_up, C_down invariant under all 240 elements of Weil_5(1), Weil_5(2) to 2.0e+00; multiplet ranks (u^c from Q u^c H, d^c from Q d^c Hbar, L from e^c L Hbar) = [0, 2, 0]
+DECISIVE: levels in [2, 120] with E[2]* parity, Weil_3 and a perfect (3, 2) Weil_5: [30, 60, 90, 120]; |SL_2(Z/30)| = 17280
+RESULT: perfect holds, weil holds, hyper holds, exterior fails, level holds
