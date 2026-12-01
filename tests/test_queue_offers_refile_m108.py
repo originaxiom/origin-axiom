@@ -73,6 +73,23 @@ def test_an_offer_from_a_cards_history_still_moves_the_rotation_and_marks_that_c
     assert got == {"Q0119": P, "Q0120": C}, got
 
 
+def test_a_cards_own_offer_outranks_a_path_keyed_offer_at_its_path_r93():
+    """ADDED 2026-12-02 (Review 93's R93-1; main's M111): a card that holds both an offer of its own, from its history, and
+    a path-keyed offer in queue/OFFERS.json at the same branch and path naming another peer: the draft moves the rotation
+    past the card's own peer. Review 93 planted the two reads in the other order, `offers.get(...) or by_card.get(cid)`,
+    and every offers test passed; with that line this test fails (Q0120 is drafted to A2, not C)."""
+    q0110 = _refile_pair()["Q0110"]
+    cards = {"Q0110": q0110,
+             "Q0120": _card("Q0120", "REPRODUCED", [("FILED", "found"), ("REPRODUCED", "rerun")],
+                            code=P.replace("unset-01", "unset-09"), branch="audit/other", path="relays/claims/CLAIM_other.md")}
+    by_card = {"Q0110": {"code": A2, "branch": "agy-002/verify"}}                    # its own offer, from its history
+    file_offers = {(q0110["branch"], q0110["card_path"]): {"code": P, "branch": "audit/physical-bridge-2026-09-05"}}
+    _, drafts, _ = IN._offers_tool().draft(cards, file_offers, PEERS, OT.CODES, statuses=("REPRODUCED",), by_card=by_card)
+    # past A2, Q0110's own peer, the rotation stands at C, which Q0120 (of P's family, fam2) takes. Past P, the file's
+    # peer, it would stand at A2, and Q0120 would take A2.
+    assert {d["card"]: (d["peer"] or {}).get("code") for d in drafts} == {"Q0120": C}
+
+
 def test_a_card_the_rule_cannot_place_names_the_peers_it_found_and_why_each_is_refused():
     rec = _refile_pair()["Q0119"]
     line = IN.no_peer_line("Q0119", rec, [(C, "chat1/web-seat")], ["fam1-v1-unset-06: no branch of it in the Pins table"],

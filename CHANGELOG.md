@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p THE OFFERS TEST SEES ITS OWN FAULT: A CARD'S OWN OFFER OUTRANKS A PATH-KEYED ONE AT ITS PATH (the framework's thin path; P-885; Review 93's R93-1; main's M111) (2026-12-02)
+
+- **Found (Review 93, B2023):** M108's line with its two reads in the other order,
+  `offers.get((branch, path)) or by_card.get(cid)`, passed every offers test (16): no test had a card holding both an
+  offer of its own, from its history, and a path-keyed offer in queue/OFFERS.json at its branch and path naming another
+  peer.
+- **Now:** `tests/test_queue_offers_refile_m108.py` has that case. Past the card's own peer the rotation stands at the
+  next peer, which the next card takes; past the file's peer it would stand elsewhere. With the reversed line the test
+  fails (1 failed, the other 16 offers tests passing), with M108's it passes (17). Nothing in the module changes.
 ## S306p REFILES INHERIT STALE PATH OFFERS: Q0007'S RE-POINTED, M113 TO THE BUILDER (P-885) (2026-12-02)
 
 - **`queue/OFFERS.json`:** three refiles (Q0171, Q0174, Q0176) were offered to the seat out of the peers' rotation, which

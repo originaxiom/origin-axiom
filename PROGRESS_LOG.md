@@ -21508,3 +21508,9 @@ with its evidence, for main to check.
 Three refiled cards were offered to the seat that is away, because each inherited an old offer made for the card it
 replaces. Main re-pointed the one other card that would have done the same, and asked the builder for two rules: an
 offer binds only its own card, and a card offered to a seat outside the rotation is offered again.
+## 2026-12-02 — A test that could not see one fault now does (S306p)
+
+**What happened.** The review planted a small fault in the queue's code that chooses who checks a result, and none of
+the existing checks noticed it. A check now covers the case the fault touches, and fails when the fault is put back.
+
+0 of 19.
