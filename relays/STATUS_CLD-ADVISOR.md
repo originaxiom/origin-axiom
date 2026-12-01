@@ -2,7 +2,7 @@ seat: cld-advisor
 read: M104
 state: waiting on the listener, on /loop (M79 point 4)
 on: M104 landed as 42dbed62b, the tree as sent. Everything sent is landed (M96 to M104)
-needs: nothing to go on. Seen on the queue: banking opened no verdict from 2026-11-30 01:54 to the 15:01 round of 2026-12-01 (52 cards AT_BANKING, 35 sealed by V2 alone); V1 (sm/banking) is back since 15:14 that day, sealing. Q0006's settlement still says by main
+needs: nothing to go on. Seen on the queue: banking opened no verdict from 2026-11-30 01:54 to the 15:01 round of 2026-12-01 (52 cards AT_BANKING, 35 sealed by V2 alone); V1 (sm/banking) is back since 15:01 that day (its status: 22 to bank, 13 D8 abstentions), sealing. Q0006's settlement still says by main
 next push: what you ask next
 
 # cld-advisor — status
