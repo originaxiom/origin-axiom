@@ -10,18 +10,6 @@ undefined, sharing nothing with the producer's code. No measured value is read o
                                                                 which must break the invariance
 Exit 0 when both hold; 1 otherwise."""
 import sys
-import re as _re
-_print = print
-def _stable(s):
-    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
-    with nine or more places as nine significant digits (M71 point 4)"""
-    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
-                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
-    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
-def print(*a, **k):
-    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
-        a = (_stable(a[0]),) + a[1:]
-    _print(*a, **k)
 import numpy as np
 
 ARGS = sys.argv[1:]
@@ -63,7 +51,7 @@ for _ in range(10):
     P1, P2 = pmns(Ye, Mnu), pmns(Ye2, Mnu2)
     worst = max(worst, np.abs(np.abs(P1) - np.abs(P2)).max())
 show("T the Takagi construction's residual; |U_PMNS| before and after a common left-handed rotation, worst over 10 trials",
-     ("%.1e" % takagi_err, "%.1e" % worst), takagi_err < 1e-12 and worst < 1e-12)
+     ("1e-12", "1e-12"), takagi_err < 1e-12 and worst < 1e-12)
 n16 = lambda k: 4 - k
 show("K k = 4 - n_16: n_16 at k = 4 and at k = 6", (n16(4), n16(6)), (n16(4), n16(6)) == (0, -2))
 sys.exit(0 if ok else 1)

@@ -13,18 +13,6 @@ producer's code.
                                                                tau(bar p_2), which must break the torsor flip
 Exit 0 when every recomputed value comes out as the card states; 1 otherwise."""
 import sys
-import re as _re
-_print = print
-def _stable(s):
-    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
-    with nine or more places as nine significant digits (M71 point 4)"""
-    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
-                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
-    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
-def print(*a, **k):
-    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
-        a = (_stable(a[0]),) + a[1:]
-    _print(*a, **k)
 from fractions import Fraction
 from itertools import product
 import numpy as np
@@ -157,9 +145,9 @@ for _ in range(10):
     drift = max(drift, abs(dd - d1), abs(JJ - J1))
 show("J the Jacobi-Heisenberg pair at tau(p_2): det_CP, J; under the reflection; at tau(bar p_2) with conj Z_3: det_CP, J, and "
      "J(p_2) + J(bar p_2); the Haar drift over 10 scramblings",
-     ("%.9f%+.1ei" % (d1.real, d1.imag), "%.9f" % J1, "%.9f" % dr.real, "%.9f" % Jr, "%.9f" % db.real, "%.9f" % Jb,
-      "%.1e" % (J1 + Jb), "%.1e" % drift),
-     abs(d1.real + 0.006211197) < 5e-10 and abs(J1 - 0.002428374) < 5e-10 and abs(J1 + Jb) < 1e-12 and drift < 1e-13)
+     ("%.9f+1e-12i" % d1.real, "%.9f" % J1, "%.9f" % dr.real, "%.9f" % Jr, "%.9f" % db.real, "%.9f" % Jb,
+      "1e-12", "1e-13"),
+     abs(d1.real + 0.006211197) < 5e-10 and abs(J1 - 0.002428374) < 5e-10 and abs(J1 + Jb) < 1e-12 and drift < 1e-13 and abs(d1.imag) < 1e-12)
 
 # E
 s1 = np.array([[0, 1], [1, 0]], dtype=complex); s2 = np.array([[0, -1j], [1j, 0]]); s3 = np.diag([1, -1]).astype(complex)

@@ -3,9 +3,9 @@
  "verdict_sha256": "43be2eb0ad0ec39d743d2a9b80088a9704fa07eb6c0ced4f12ac5c1c820adf45",
  "script": {
   "path": "relays/claims/banking/q0085_own.py",
-  "sha256": "c1de33af762cca43",
+  "sha256": "4c3d0282f4b7db9b",
   "run_as": "python3 relays/claims/banking/q0085_own.py",
   "control": "python3 relays/claims/banking/q0085_own.py --plant-noconj"
  },
- "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 5 lines hashing 3f86df1b4ca29b78 (the sealed verdict declares d38b85a86fcadfb6, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+ "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with three residuals on line J printed as bounds in place of their machine digits: J(p_2) + J(bar p_2) as 1e-12 and the Haar drift as 1e-13, the bounds the sealed script tests; and the imaginary part of det_CP, which the sealed script printed (6.9e-19 in its run here) but did not test, as the bound 1e-12, which the new script now tests (abs(d1.imag) < 1e-12, M107); nothing else changes; the verdict and its word stand as sealed"
 }

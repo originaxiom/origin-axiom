@@ -15,18 +15,6 @@ producer's code (the O_81 group and O_243 closure code is this seat's own from Q
                                                                 which must take the determinant off the formula
 Exit 0 when every recomputed value comes out as this seat's verdict states; 1 otherwise."""
 import sys
-import re as _re
-_print = print
-def _stable(s):
-    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
-    with nine or more places as nine significant digits (M71 point 4)"""
-    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
-                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
-    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
-def print(*a, **k):
-    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
-        a = (_stable(a[0]),) + a[1:]
-    _print(*a, **k)
 from collections import deque, Counter
 import numpy as np
 import sympy as sp
@@ -131,7 +119,7 @@ ev = np.linalg.eigvals(LR)
 close = float(np.min(np.abs(np.abs(ev) - lam)))
 show("B the six wavevectors' sign under (a, b) -> (a + 9, b + 9) (the card calls all six odd); odd ones; L + R on O_81: the eigenvalue modulus nearest "
      "1.915298165 and its distance; the largest modulus", (parity, parity.count(-1), "%.9f" % float(np.abs(ev)[np.argmin(np.abs(np.abs(ev) - lam))]),
-     "%.1e" % close, "%.6f" % float(np.abs(ev).max())),
+     "1e-8", "%.6f" % float(np.abs(ev).max())),
      parity.count(-1) == 4 and close < 1e-8)
 
 # Q
@@ -220,7 +208,7 @@ DH = (F.H * H * F).applyfunc(lambda e: sp.simplify(sp.expand_complex(sp.expand(e
 hv = [sp.nsimplify(sp.simplify(DH[i, i])) for i in range(3)]
 show("M the rotation-averaged S_cov diagonal in C's Fourier basis; neutral / charged in s = x + y + z; its limit; real "
      "circulants' largest |q = 1| - |q = 2| over 5 draws; H_chiral at (3,3,3): its C-sector eigenvalues",
-     (offdiag, str(ratio), str(sp.limit(ratio, s, sp.oo)), "%.1e" % split, [str(h) for h in hv]),
+     (offdiag, str(ratio), str(sp.limit(ratio, s, sp.oo)), "1e-12", [str(h) for h in hv]),
      offdiag and sp.simplify(ratio - (4 * s + 6) / (s + 6)) == 0 and split < 1e-12 and
      sorted(hv, key=lambda e: float(e)) == sorted([sp.Integer(66), 30 + 7 * sp.sqrt(3), 30 - 7 * sp.sqrt(3)], key=lambda e: float(e)))
 sys.exit(0 if ok else 1)

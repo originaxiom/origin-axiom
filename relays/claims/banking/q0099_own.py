@@ -13,18 +13,6 @@ producer's code. Derivation only: no value is compared with a measured one.
                                                                6Y is not the card's and whose hypercharges change
 Exit 0 when every recomputed value comes out as the card states; 1 otherwise."""
 import sys
-import re as _re
-_print = print
-def _stable(s):
-    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
-    with nine or more places as nine significant digits (M71 point 4)"""
-    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
-                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
-    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
-def print(*a, **k):
-    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
-        a = (_stable(a[0]),) + a[1:]
-    _print(*a, **k)
 from itertools import combinations, product
 from collections import Counter, deque
 import numpy as np
@@ -90,7 +78,7 @@ for r in (1, 2):
     Pflip = np.array([[1.0 if (i + j) % 5 == 0 else 0.0 for j in range(5)] for i in range(5)])
     reps[r] = (T, S, els, dets, P, np.allclose(P, Pflip))
 show("G |SL_2(F_5)|, perfect; |SL_2(F_3)|, perfect; Weil_5(r), r = 1, 2: group size, max |det - 1|, S^2 = rho(-I) the flip e_x -> e_-x",
-     (o5, perf5, o3, perf3, {r: (len(v[2]), "%.0e" % v[3], v[5]) for r, v in reps.items()}),
+     (o5, perf5, o3, perf3, {r: (len(v[2]), "1e-12", v[5]) for r, v in reps.items()}),
      o5 == 120 and perf5 and not perf3 and all(len(v[2]) == 120 and v[3] < 1e-12 and v[5] for v in reps.values()))
 
 # Y
@@ -165,7 +153,7 @@ r_lep = rank_on(cdn_b[np.ix_(ec, Lm, Hb)], 1)
 cons = all(abs(y2[a] + y2[b] + y1[h]) < 1e-6 or abs(cup_b[a, b, h]) < 1e-9 for a in range(10) for b in range(10) for h in range(5)
            if y1[h] == 3.0 and a in uc + Q and b in uc + Q)
 show("C max deviation of C_up and C_down from SL_2(F_5) invariance (120 elements, r = 1, 2); multiplet sizes (u^c, Q, e^c, d^c, L, H); "
-     "flattening ranks on (u^c, d^c, L)", ("%.1e" % inv_err, (len(uc), len(Q), len(ec), len(dc), len(Lm), len(H)), [r_up, r_dn, r_lep]),
+     "flattening ranks on (u^c, d^c, L)", ("1e-12", (len(uc), len(Q), len(ec), len(dc), len(Lm), len(H)), [r_up, r_dn, r_lep]),
      inv_err < 1e-12 and [r_up, r_dn, r_lep] == [3, 3, 2])
 
 # N

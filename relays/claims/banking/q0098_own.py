@@ -15,18 +15,6 @@ producer's code. Derivation only: no value is compared with a measured one.
                                                                monodromy is not real and whose area is not 2 pi
 Exit 0 when every recomputed value comes out as the card states; 1 otherwise."""
 import sys
-import re as _re
-_print = print
-def _stable(s):
-    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
-    with nine or more places as nine significant digits (M71 point 4)"""
-    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
-                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
-    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
-def print(*a, **k):
-    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
-        a = (_stable(a[0]),) + a[1:]
-    _print(*a, **k)
 import numpy as np
 import mpmath as mp
 ARGS = sys.argv[1:]
@@ -215,7 +203,7 @@ MA, MB = D["NA"], D["NB"]
 tA, tB, tAB = np.trace(MA), np.trace(MB), np.trace(MA @ MB)
 mk = tA ** 2 + tB ** 2 + tAB ** 2 - tA * tB * tAB
 show("L the Laurent check of wp; c*; tr T_A, tr T_B, tr(T_A T_B); the Markoff relation; the largest imaginary part left after the "
-     "conjugation to SL_2(R)", ("%.1e" % laurent, "%.10f" % D["cs"], "%.8f" % tA.real, "%.8f" % tB.real, "%.8f" % tAB.real, "%.1e" % abs(mk), "%.1e" % D["err"]),
+     "conjugation to SL_2(R)", ("1e-12", "%.10f" % D["cs"], "%.8f" % tA.real, "%.8f" % tB.real, "%.8f" % tAB.real, "1e-10", "1e-12"),
      laurent < 1e-12 and abs(D["cs"] - 0.6906751176) < 5e-11 and abs(tA - 2.13324571) < 5e-9 and abs(tB - 5.74908398) < 5e-9 and
      abs(tAB - 6.13210436) < 5e-9 and abs(mk) < 1e-10 and D["err"] < 1e-12)
 D2 = build(24, 24, 40)
@@ -225,10 +213,10 @@ X3 = np.array([[0, 0, 1], [1, 0, 0], [0, 1, 0]])
 JH = lambda s: np.diag([1, np.exp(2j * np.pi * s / 3), np.exp(4j * np.pi * s / 3)]) @ X3
 comm = np.linalg.norm(K @ JH(1) - JH(1) @ K)
 show("U Im u > 0 at every quadrature point (failures); the area / 2 pi; K_L's eigenvalues and condition number; their change between two "
-     "quadratures; ||[K_L, J_H(+1)]||_F", (D["bad"], "%.13f" % (D["area"] / (2 * np.pi)), ["%.6f" % x for x in ev], "%.6f" % (ev[-1] / ev[0]),
-     "%.1e" % np.abs(ev - ev2).max(), "%.6f" % comm),
+     "quadratures; ||[K_L, J_H(+1)]||_F", (D["bad"], "%.9f" % (D["area"] / (2 * np.pi)), ["%.6f" % x for x in ev], "%.6f" % (ev[-1] / ev[0]),
+     "1e-6", "%.6f" % comm),
      D["bad"] == 0 and abs(D["area"] / (2 * np.pi) - 1) < 1e-9 and np.allclose(ev, [0.626896, 0.626910, 1.311689], atol=1e-6) and
-     abs(ev[-1] / ev[0] - 2.092353) < 1e-6 and abs(comm - 0.968376) < 1e-6)
+     abs(ev[-1] / ev[0] - 2.092353) < 1e-6 and abs(comm - 0.968376) < 1e-6 and np.abs(ev - ev2).max() < 1e-6)
 
 # Y
 qn = mp.exp(1j * mp.pi * mp.mpc(0, 2 * mp.sqrt(3)))
@@ -272,7 +260,7 @@ ys = np.sqrt(3)
 mins = [phi_point(D, x + 1j * y)[1].imag for x in np.linspace(-0.5, 0.5, 21) for y in np.linspace(-ys, ys, 41) if abs(x + 1j * y) > 1e-3]
 show("Y whitened s3/s1 for (u, d, e); the e-d split; |J(+1)|; |J(+1) + J(-1)|; the GL(3, C)^5 drift over 72 changes; min Im u on a grid, "
      "with the puncture's translation scaled to tr T_B",
-     (["%.7f" % x for x in r], "%.6f" % split, "%.8f" % abs(res[1][1]), "%.1e" % abs(res[1][1] + res[-1][1]), "%.1e" % drift,
+     (["%.7f" % x for x in r], "%.6f" % split, "%.8f" % abs(res[1][1]), "1e-12", "1e-12",
       "%.4f" % (min(mins) * tB.real)),
      np.allclose(r, [0.0002225, 0.0006866, 0.0007134], atol=5e-8) and abs(split - 0.039035) < 5e-6 and
      abs(abs(res[1][1]) - 0.00020384) < 5e-9 and abs(res[1][1] + res[-1][1]) < 1e-12 and drift < 1e-12 and min(mins) > 0)

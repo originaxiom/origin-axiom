@@ -3,9 +3,9 @@
  "verdict_sha256": "5bf81c4e445d38ae978169e5d0cc6f01d279494a2b0b2e30b5a033b26fbeec0d",
  "script": {
   "path": "relays/claims/banking/q0057_own.py",
-  "sha256": "4b81fc67d2ef84b3",
+  "sha256": "5adefe4768859755",
   "run_as": "python3 relays/claims/banking/q0057_own.py",
   "control": "python3 relays/claims/banking/q0057_own.py --plant-mixed"
  },
- "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 2 lines hashing 01a152eab6ca3691 (the sealed verdict declares 1923e8e365bf6b2d, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+ "reason": "residual-bound correction (main's M105): the new script is the sealed script with the Takagi residual and the rotation drift on line T printed as the bound the sealed script tests (1e-12) in place of their machine digits; nothing else changes; the verdict and its word stand as sealed"
 }

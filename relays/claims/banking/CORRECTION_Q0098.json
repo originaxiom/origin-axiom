@@ -3,9 +3,9 @@
  "verdict_sha256": "79391a524d4262524ca48718b38878dfa50ac6262fd20dea49af84e008a3107a",
  "script": {
   "path": "relays/claims/banking/q0098_own.py",
-  "sha256": "5153b11ab66e2c2a",
+  "sha256": "b8652587dd0e7559",
   "run_as": "python3 relays/claims/banking/q0098_own.py",
   "control": "python3 relays/claims/banking/q0098_own.py --plant-c"
  },
- "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 3 lines hashing 0f24118796ec7abf (the sealed verdict declares e7f9a4aea99aaa9b, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+ "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with residuals printed as bounds in place of their machine digits. Bounds the sealed script tests: line L's Laurent check and largest imaginary part as 1e-12 and its Markoff relation as 1e-10; line Y's |J(+1) + J(-1)| and GL(3, C)^5 drift as 1e-12. Line U's change of K_L's eigenvalues between two quadratures, printed (2.9e-08 in the sealed run here) but not tested by the sealed script, is printed as the bound 1e-6, which the new script tests (M107). Line U's area / 2 pi, which the sealed script tests to the tolerance 1e-9, is printed to 9 decimals (1.000000000, M107). Nothing else changes; the verdict and its word stand as sealed"
 }
