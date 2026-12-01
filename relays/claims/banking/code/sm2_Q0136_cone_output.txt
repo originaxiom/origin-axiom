@@ -1,0 +1,6 @@
+DECISIVE: B1 cone point (1,1,1), m = 1..8: (I preserved, fixed, y = ln|mu|/ln lambda_m): {1: (True, True, [-2.0, 0.0, 2.0]), 2: (True, True, [-2.0, 0.0, 2.0]), 3: (True, True, [-2.0, 0.0, 2.0]), 4: (True, True, [-2.0, 0.0, 2.0]), 5: (True, True, [-2.0, 0.0, 2.0]), 6: (True, True, [-2.0, 0.0, 2.0]), 7: (True, True, [-2.0, 0.0, 2.0]), 8: (True, True, [-2.0, 0.0, 2.0])}
+DECISIVE: B2 T_1 orbit of (0,0,sqrt(1+V)) closes in 6 steps: True; an eigenvalue within 1e-9 of 1 at V = 0: True; multiplier at V = 0 within 1e-9 of phi^6: True; strictly increasing on 201 points of [0, 10]: True
+DECISIVE: B3 m2/m3 exponent e12 - 2 e1 against 1/2 - (||2 q_L a|| + ||2 q_R a||)/2 on 41 slopes x 3 sectors x 2 readings = 246 cases: 0 off
+information (post hoc, outside the verdict): of 41 slopes, the m2/m3 set (six values) is all equal on 5 and odd multiples of its gcd on 14; with m1/m3 joined, 0 and 0; over all slopes, m2/m3 odd multiples of one divisor: False, with m1/m3: False
+DECISIVE: B1, B2 and B3 hold: True
+RESULT: B1 holds, B2 holds, B3 holds
