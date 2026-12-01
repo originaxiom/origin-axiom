@@ -56,6 +56,11 @@ PEER_Q0140 and Q0126 (tau_FD of m004, s447); W3's count of 4 unknown here for m0
 BEFORE: those notes; this seat's roadmap relays (5_2, s447); its S03 card (A106); the card via the mask. Not blind to
 the mass ratios (W-L1); nothing here uses them.
 
+RUNS. Run 1 (run1/) computed the cusp modulus at 60 digits and tested m004's gap below 1e-50, not the 1e-100 written
+in W4 (its gap 1.5e-61); the cold referee found it, and its post-hoc diagnostic at 120 digits gave 2.6e-121 (known
+before run 2). Run 2 changes only that: the modulus at 150 digits, the test at 1e-100 as written. The definitions'
+PSLQ bound "10^40" is a slip of this docstring: the code uses 10^20 (enough at 400 digits) in both runs.
+
 Decisive lines print booleans, counts and exact values only (volumes and Mahler measures rounded to 11 decimals).
 """
 import hashlib
@@ -728,7 +733,7 @@ def run(plant=None, report=None):
             k = max(range(len(z)), key=lambda i: degs[i] or 0)
             t = sp.Symbol("t")
             r1 = sp.Poly(sum(c * t ** i for i, c in enumerate(polys[k])), t).count_roots() if polys[k] else None
-            with mp.workdps(60):
+            with mp.workdps(150):                       # run 2; run 1 had 60
                 zz = [mp.mpc(x) for x in z]
                 vol = sum(bloch_wigner(x, plant) for x in zz)
                 tau, rank_ok = cusp_tau(S[n], zz)
@@ -740,7 +745,7 @@ def run(plant=None, report=None):
             (geo["m004"]["r1"], geo["m015"]["r1"], geo["s447"]["r1"]) == (0, 1, 2)
         want = {"m004": "2.02988321282", "m015": "2.82812208833", "s447": "4.76570899853"}
         ok = ok and all(abs(geo[n]["vol"] - mp.mpf(want[n])) < mp.mpf("1e-10") for n in NAMES)
-        ok = ok and geo["m004"]["gap"] < mp.mpf(10) ** -50 and geo["m015"]["gap"] > mp.mpf("1e-3") and \
+        ok = ok and geo["m004"]["gap"] < mp.mpf(10) ** -100 and geo["m015"]["gap"] > mp.mpf("1e-3") and \
             geo["s447"]["gap"] > mp.mpf("1e-3")
         res["W4"] = ok
         rep["geo"] = geo
@@ -767,7 +772,7 @@ def main():
     g = rep["geo"]
     print("DECISIVE: W4 shape-field degrees %s, r_1 %s, volumes %s, m004 on the boundary %s, the others' gaps above "
           "1e-3 %s: %s" % ([g[n]["deg"] for n in NAMES], [g[n]["r1"] for n in NAMES],
-                           [mp.nstr(g[n]["vol"], 12) for n in NAMES], g["m004"]["gap"] < mp.mpf(10) ** -50,
+                           [mp.nstr(g[n]["vol"], 12) for n in NAMES], g["m004"]["gap"] < mp.mpf(10) ** -100,
                            all(g[n]["gap"] > mp.mpf("1e-3") for n in ("m015", "s447")), v["W4"]))
     print("  peripheral words (mu_0, lambda_0, (chi(m), chi(l))): %s" % rep["P"])
     print("  lock_248 with SnapPy's (m, l): %s" % rep["locks_ml"])
