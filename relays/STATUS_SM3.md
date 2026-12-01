@@ -1,5 +1,5 @@
 seat: sm3
-read: M3
+read: M4
 state: waiting on main
 on: none (all 23 verdicts opened)
 needs: nothing
