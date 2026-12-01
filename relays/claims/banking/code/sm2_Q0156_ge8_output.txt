@@ -1,0 +1,18 @@
+SL(2, F_25): 15600, perfect True, -I = [a, b] with <a, b> = Q_8: True; BD_5: centre 2, commutator 5 (contains j^2: False); G_E8: order 156000, centre 2, commutator 78000, abelianization 2
+Markoff over F_25: 15625 points, kappa conserved by L, R, P: True; points fixed by both L and R: 2; every <L, R>-orbit mapped to itself by P: True; cusp leaf 701 points; <L, R>-orbits [600, 60, 40, 1], <L, R, P>-orbits [600, 60, 40, 1]
+   orbit of 600: |<A, B>| [15600]; |Fix Fr| 0, |Fix P o Fr| 12; Fr- and P-stable True, True; m004's fibre triple (19, 19, 10) in it: True
+   orbit of 60: |<A, B>| [240]; |Fix Fr| 0, |Fix P o Fr| 2; Fr- and P-stable True, True; m004's fibre triple (19, 19, 10) in it: False
+   orbit of 40: |<A, B>| [120]; |Fix Fr| 40, |Fix P o Fr| 4; Fr- and P-stable True, True; m004's fibre triple (19, 19, 10) in it: False
+   orbit of 1: |<A, B>| [8]; |Fix Fr| 1, |Fix P o Fr| 1; Fr- and P-stable True, True; m004's fibre triple (19, 19, 10) in it: False
+   Hom(Q_3, 2T): 18, image orders {1: 1, 2: 1, 3: 8, 6: 8}
+   Hom(Q_3, BD_5): 2, image orders {1: 1, 2: 1}
+   Hom(2T, Q_3): 9, image orders {1: 1, 3: 8}
+   Hom(2T, BD_5): 1, image orders {1: 1}
+   Hom(BD_5, Q_3): 4, image orders {1: 1, 2: 3}
+   Hom(BD_5, 2T): 8, image orders {1: 1, 2: 1, 4: 6}
+SL(2, F_5) inside SL(2, F_25): 120 elements; contains BD_5 True and 2T True; v_3(|G_E8|) = 1 < v_3(18) = 2
+B704: minimal polynomials x**8 + 20*x**6 + 382*x**4 - 3900*x**2 + 19881 and x**4 - 4*x**2 + 64; equal to the card's: True, True; irreducible over Q: True; 22 odd primes 7..97: (105/p) = (-3/p)(5/p)(-7/p): True; factor degrees mod p follow the three symbols on the primes not dividing the discriminant {2: 84, 3: 10, 5: 4, 7: 4, 47: 2} (skipped [7, 47]): True
+DECISIVE: |SL(2, F_25)| = 15600 perfect, -I a Q_8 commutator, |G_E8| = 156000 with centre 2, commutator 78000, abelianization Z/2: True
+DECISIVE: over F_25, kappa conserved, 2 global <L, R> fixed points, P-stable orbits, cusp leaf 701 = 600 + 60 + 40 + 1 with subgroups SL(2, F_25), 2I.2, 2I, Q_8, m004 in the 600, (Fix Fr, Fix P o Fr) = (0, 12), (0, 2), (40, 4), (1, 1): True
+DECISIVE: Q_3 <-> BD_5 images of order 1 or 2 only, Hom(2T, BD_5) = 1, BD_5 and 2T in SL(2, F_5), v_3 = 1; B704 degree 8 and degree 4 polynomials exact and irreducible, Kronecker multiplicative on the 22 primes: True
+RESULT: the card reproduces
