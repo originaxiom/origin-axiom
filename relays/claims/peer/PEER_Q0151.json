@@ -1,0 +1,22 @@
+{
+ "card": "Q0151",
+ "card_commit": "4254bc19b4442e4e98c012dd4981b5ba62a4ce6c",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0151/q0151_check.py",
+  "sha256": "a4e7c8eb70b249c4",
+  "depends": [
+   "the standard library",
+   "sympy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0151/q0151_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0151/q0151_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "a47fee44b3eb4ed6"
+ },
+ "note": "Recomputed; the orbit, sector, N_3, Q_6 and Q_6 x O_p code is copied from this seat's PEER_Q0051 check (J1, J4 not independent of it). This seat's readings, not in the visible text: L, R; the start (3, 3, 3); the scaled tower (a = x/3 from (1, 1, 1) mod 3^(k-1)); V_4 the sign changes; K_3 = ker(G_3 -> G_2); pi_4 by reduction; W_tot = sum_j C^j (L + L^-1) C^-j; the real form by tau = (y, x, z), justified by its own checks, not equivalent to the card's sigma (the docstring says otherwise, wrongly). All five parts hold. J0: |O_45| = 8|O_5|, |O_63| = 8|O_7|, abelianizations 2; O_{3^k p} = O_{3^k} x O_p by reduction, k = 3, 4, p = 5, 7. J1: |G_3| 216, |[G_3, G_3]| 36, |N_3| 12 normal, Q_6 of 6 points, 3 fixed by C. J2: on G_3 outside N_3 (204), |Fix_{O_27}| = |Fix_{Q_6}| (156 with 0, 48 with 3, the 48 exactly the conjugates of C and C^-1, C in G_3); on G_4 outside pi_4^-1(N_3) (1836), |Fix_{O_81}(g)| = |Fix_{Q_6}(pi_4 g)|. J3: paired 4 (O_45), 8 (O_63, the card's gcd), 663 of 671 (O_189). J4: unpaired 10 on Q_6 x O_5 (degrees 2, 2, 3, 3), 8 on Q_6 x O_7 (2, 2, 2, 2), the latter equal to O_189's. New against PEER_Q0051: J2, |[G_3, G_3]|, O_45's paired 4, the product bijections. Coverage: the defect is computed directly only on O_189 and Q_6 x O_p, not on O_135, O_405, O_567; not checked: the all-k argument, the module, k >= 5, the script, controls, seals, premises. Runs: run 1's plants stalled in the J0 plant (R's yz + x), most likely in the planted mod-7 group's computation, not its orbit (the docstring's cause is wrong); run 2 changes only that plant (reduction mod p shifted by 1, which tests the product clause only); decisive lines identical. The J3 plant is caught by the tau check alone; the J2 plant leaves the G_4 half unplanted. Control exits 1. Known before: PEER_Q0051, its referee and card; A89c; Q_6 and the halving in five notes' unchecked lists and Q0127's; PEER_Q0154. The card's seat is fam3."
+}
