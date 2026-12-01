@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p MAIN'S OLD SPLIT CARD Q0006 WITHDRAWN (P-885) (2026-12-01)
+
+- **`relays/claims/WITHDRAW_Q0006.json`:** Q0006 (B2016 on the coset spaces, the trial's card) split at banking, and main's
+  own card is not settled by main. It was refiled as Q0121 and then as Q0166, which carries its decisive script with its
+  definitions written in and is with a peer; the split card is withdrawn so that one card carries B2016.
+
 ## S306p Q0081 SETTLED RETURNED FOR ONE LABEL (P-885) (2026-12-01)
 
 - **`queue/SETTLEMENTS.json`:** the card's six wavevectors are called odd under the half-period translation; two of them,

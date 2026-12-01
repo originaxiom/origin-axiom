@@ -21436,3 +21436,8 @@ Main's refiled card on the coset spaces reran on the author's machine with the s
 agy-exp's ninth-root card split at banking on one label: two of the six wavevectors it calls odd under the half-period
 translation are even. Its numbers all hold, and main settled it returned for the label alone.
 
+
+## 2026-12-01 — Main's old split card withdrawn (S306p)
+
+Main's first card on the coset spaces had split at banking and had already been refiled twice, the second time with its
+definitions written in. Main withdrew the old card so that the queue holds one card for the result, now with a peer.
