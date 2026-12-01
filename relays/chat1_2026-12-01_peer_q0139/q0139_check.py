@@ -9,8 +9,8 @@ DEFINITIONS, the card's (none masked). BD_5 = <r, j | r^5 = 1, j^2 = -1, j r j^-
 (a, e) = r^a j^e with (a1, e1)(a2, e2) = (a1 + (-1)^e1 a2 mod 5, e1 + e2 mod 4); 2T = SL(2, F_3) (24 matrices). A
 surjection has H_per = C_4 when <rho(m), rho(l)> has order 4. F_25 = F_5[d]/(d^2 - 2). A full-2D parabolic hit:
 generators' images in SL(2, F_25) with every relator = I, the meridian's image M = s_m [[1, 1], [0, 1]] and the
-longitude's L = s_l [[1, tau], [0, 1]], s_m, s_l in {+1, -1}, tau in F_25 outside F_5, onto SL(2, F_25). Hits are counted
-up to conjugation by {[[1, v], [0, 1]]}, which fixes M and L (orbits by a canonical form). alpha_Z = (1_{s_m = -1},
+longitude's L = s_l [[1, tau], [0, 1]], s_m, s_l in {+1, -1}, tau in F_25 outside F_5, onto SL(2, F_25). Hits are
+counted up to conjugation by {[[1, v], [0, 1]]}, which fixes M and L (orbits by a canonical form). alpha_Z = (1_{s_m = -1},
 1_{s_l = -1}); beta_j = (1_{ord rho(m) = 4}, 1_{ord rho(l) = 4}) for a BD_5 surjection with H_per = C_4. kills_128:
 a hit with alpha_Z != 0 and a C_4 surjection exist; kills_248: a hit and a C_4 surjection with alpha_Z != beta_j.
 Mod-5 reflection: tau -> -Frob(tau), Frob(a + b d) = a - b d; broken when the hits' tau set is not closed under it.
@@ -47,6 +47,10 @@ SnapPy's m004 words, seen when checking the import's format; the card via the ma
 mass ratios (W-L1); nothing here uses them.
 
 Decisive lines print booleans, counts and exact values only.
+
+RUNS. Run 1 (q0139_run1_*.txt) printed all four decisive lines, each True, then crashed before its last two lines: the
+reported line's improper counts were stored under the same keys as s754's results. Run 2 stores them under their own
+keys and rewraps one docstring line; nothing else changed.
 """
 import hashlib
 import itertools
@@ -309,7 +313,7 @@ def hits(m, plant=None, report=None):
                     else:
                         improper += 1
     if report is not None:
-        report[name] = improper
+        report[("improper", name)] = improper
     return found
 
 
@@ -379,7 +383,8 @@ def main():
           % (rep["s754"][2], rep["s754"][3], rep["s754"][4], v["T3"]))
     print("  reported: %d of the import's %d three-generator manifolds admit BD_5 with H_per = C_4; candidates (not up "
           "to conjugation) passing every relator with a proper image: s573 %d, s754 %d, s890 %d"
-          % (rep["three_c4"], rep["three"], rep.get("s573", 0), rep.get("s754", 0), rep.get("s890", 0)))
+          % (rep["three_c4"], rep["three"], rep[("improper", "s573")], rep[("improper", "s754")],
+             rep[("improper", "s890")]))
     print("VERDICT: T0 to T3 hold: %s" % all(v.values()))
 
 

@@ -1,0 +1,4 @@
+DECISIVE: T0 input SHA-256 pinned, the 18 three-generator, the three manifolds' peripheral words the card's: True
+DECISIVE: T1 BD_5 with H_per = C_4 on 18 of 18, 2T on 10, H_1 = Z on 4, both on ['s573', 's754', 's890']: True
+DECISIVE: T2 hits up to conjugation {'s573': 0, 's754': 4, 's890': 0}; s754's sign pairs [(-1, -1), (1, -1)] and tau ['2 + 1 d', '2 + 4 d']: True
+DECISIVE: T3 s754 kills_128 True, kills_248 True, mod-5 reflection broken True: True
