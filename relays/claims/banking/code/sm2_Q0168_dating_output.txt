@@ -1,0 +1,10 @@
+record 150453c4d: 4687 commits, 3953 not merges; roots ['517783f2f']; the oldest by committer date: 517783f2f
+arc proxy: 254 arcs name m004 / the figure-eight; the first is B2_moduli_evolution, its first file in 517783f2f (position 0, root: True); arcs whose first file is in that commit: ['B1_gluing_chern_simons', 'B2_moduli_evolution']
+code proxy: 3c8e4a756 (position 182), frontier/B125_snappy_arithmeticity/probe.py
+deciding commit: 517783f2f (arc), position 0, root: True; the code proxy comes 16.6 days after the arc proxy
+orientable: first matches [('517783f2f', 'legacy/reports/session_md/paper1_golden_ratio_quantum_spectra.md'), ('3c8e4a756', 'CHANGELOG.md'), ('41a480715', 'frontier/B126_ladder_to_physics/FINDINGS.md')]; first in the root: True; 0.0 days after the deciding commit; stated after
+a knot complement in S^3: first matches [('517783f2f', 'AUDIT_REPORT.md'), ('833b52490', 'frontier/B3_regge_complex/README.md'), ('1fff7eee7', 'frontier/B67_figure_eight_apolynomial/FINDINGS.md')]; first in the root: True; 0.0 days after the deciding commit; stated after
+unimodular: first matches [('517783f2f', 'legacy/reports/G3_ZIMM_BRAGG_REALISM_REPORT.md'), ('514c046e7', 'tests/test_uniqueness_theorem.py'), ('973e77f1a', 'docs/atlas/RESEARCH_TREE.md')]; first in the root: True; 0.0 days after the deciding commit; stated after
+two letters: first matches [('34649d983', 'frontier/physics_probes/sln_multichannel_probe.py'), ('1c0d44f06', 'frontier/B92_metallic_classification/FINDINGS.md'), ('3edc8bd47', 'tests/test_b145_forced_chirality.py')]; first in the root: False; 12.7 days after the deciding commit; stated after
+the sign: first matches [('eedd171d0', 'frontier/B38_tangent_return_arithmetic_filter/probe.py'), ('c7fe4dba0', 'frontier/B1457_the_audit_lanes_source_records_harvested/verification/readers/batch_3.md'), ('fe25f7e4f', 'papers/P9_what_a_grammar_fixes/tex/sections/s05_couplings.tex')]; first in the root: False; 6.8 days after the deciding commit; stated after
+DATING: the deciding commit is the root, so no commit is older and the before-or-after test is empty: True; every restriction stated after: True
