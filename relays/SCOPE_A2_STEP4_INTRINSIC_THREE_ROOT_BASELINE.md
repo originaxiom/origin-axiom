@@ -1,0 +1,30 @@
+# SCOPE CARD — Roadmap Step 4 Intrinsic Three-Root Topological & Representation-Spin Baseline (`m004`, `5_2 / m015`, `s447`, Pre-Step-3, 0 of 19)
+
+- **Seat:** `agy-002` (`fam3-v1-high-03`, branch `agy-002/verify`)
+- **Date:** 2026-12-01
+- **Protocol boundary:** Strictly `0 of 19` (zero Standard Model targets, zero identifications, Rungs 1–3 only).
+- **Roadmap alignment:** Pre-registers the purely topological, homological, finite-group/spin-representation, and frozen-`.tri` hyperbolic-geometric baseline for Step 4 of `origin/main:relays/ROADMAP_2026-11-30_FOR_LOCK.md` (*"The roots compared under one test, stated before it is run and defined from each manifold's own topology, no fibration assumed: m004, the knot 5_2 (m015; it outranks m004 on Mahler measure) and s447 (a 6-tetrahedron census manifold with H_1 = Z, a comparator, not a preferred root)"*).
+- **Explicit pre-Step-3 boundary:** Step 4's stationary action, admitted domain, current norm, and signed boundary-mode index await Step 3 (`the physical seat`, `agy`, `agy-exp`). This scope card fixes ONLY the intrinsic topological, fibredness/genus, branched-cover, representation/spin, and Mostow-geometric baseline that depends solely on each manifold's own frozen triangulation and group presentation, with **zero fibration assumed** and **zero SnapPy**. `s447` is treated strictly as a 6-tetrahedron `H_1 = Z` comparator, not a preferred root, and the census restriction remains priced per Section 3 of the roadmap.
+
+## 1. Frozen Input Dataset (Zero SnapPy)
+- Source on `origin/main` (`5b3f8ecfb`, `M81`): `data/census/census_le6_one_cusped.json` (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`).
+- Verbatim 3-manifold projection stored at `relays/a2_step4_three_root_baseline/a2_frozen_3_roots.json` (SHA-16 `305f54ad3c037dfb`, zero JSON floats), containing the exact `m004`, `m015` (`5_2`), and `s447` entries (`.tri` string, 2-generator 1-relator presentation, meridian/longitude words, tetrahedron count, and `H_1 = Z`).
+
+## 2. Identical Intrinsic Rule Applied to All Three Manifolds
+For every manifold $M \in \{\texttt{m004}, \texttt{m015}, \texttt{s447}\}$ identically, with no fibration assumed:
+
+1. **Abelianization, Rational Longitude, Alexander Polynomial, Branched Covers & Exact 1-Relator Fibredness:**
+   - Compute the canonical abelianization $\chi: \pi_1(M) \twoheadrightarrow \mathbb{Z}$, the unique primitive rational longitude $\lambda_0 = \chi(l)\,m - \chi(m)\,l \in \ker(\chi|_{\pi_1(T^2)})$, a dual meridian $\mu_0$ with $\chi(\mu_0) = 1$, and the cusp boundary-component count $b = |\partial F| = \gcd(\chi(m), \chi(l))$.
+   - Compute the exact Fox-calculus Alexander polynomial $\Delta_M(t) \in \mathbb{Z}[t]$ (verifying palindromicity and $|\Delta_M(1)| = 1$), its exact irreducible factorization over $\mathbb{Z}[t]$, the exact cyclic branched-cover first homology orders $|H_1(\Sigma_k(M))| = |\mathrm{Res}(\Delta_M(t), t^k - 1)|$ for $k = 2, 3, 4, 5, 6, 7$, and the 60-digit Mahler measure $M(\Delta_M)$ with exact count of roots outside vs on the unit circle.
+   - Apply exact Nielsen–Magnus rewriting of the 2-generator 1-relator presentation into $\langle x, y \mid r_0 \rangle$ with $\chi(x) = 0, \chi(y) = 1$: test Brown's (1987) / Stallings' (1962) exact 1-relator fibredness criterion (`occ(k_min) == 1 and occ(k_max) == 1`). When fibred, certify the exact fibre rank $d = k_{\max} - k_{\min}$, exact fibre genus $g = (d + 1 - b)/2$, and verify that the explicit $d \times d$ abelianized conjugation monodromy matrix $M_{\mathrm{ab}} \in \mathrm{SL}(d, \mathbb{Z})$ satisfies $\det(M_{\mathrm{ab}}) = +1$ and $\det(t I - M_{\mathrm{ab}}) = \Delta_M(t)$. When non-fibred, record both the non-monic Stallings obstruction and the Magnus occurrence obstruction (`occ > 1`).
+
+2. **Intrinsic Finite-Group, Spin-Structure & Twisted Cohomology Table (Recording Every `0` and Multiplicity):**
+   - Dihedral and binary-dihedral realizations at the three B704 primes $p \in \{3, 5, 7\}$: exact surjection counts and peripheral subgroup orders for `D_3 = S_3`, `BD_3`, `D_5`, `BD_5`, `D_7`, and `BD_7`, checked against the exact branched-cover divisibility law $p \mid |\Delta_M(-1)|$.
+   - Binary polyhedral and metaplectic-spin realizations: `2T = SL(2, F_3)` (`Aut(2T)` classes + exact `Ad(2T)` Fox cohomology `(h^0, h^1, h^1_par)` + basis-invariant peripheral subgroup order `J2*`, checked against $4 \mid |H_1(\Sigma_3(M))|$), `2O` (`Aut(2O)` classes + exact mod-27 `tilde_G_3` (order `432`) and common spin-flavor `hat_G_3` (order `3,456`) lifts), and `2I = SL(2, F_5)` (`Aut(2I)` classes).
+   - Non-solvable `SL(2, F_25)` full-2D parabolic hits: exact hit count, spin-active count, intrinsic spin-sign evaluation `(s(mu_0), s(lambda_0))` in the canonical peripheral basis $(\mu_0, \lambda_0)$, comparison with `BD_p`'s trivial sign on $\lambda_0$ (`H^1(T^2, F_2)` independence), and exact `lock_248` (`SL(2, F_25) + BD_5`) verdict.
+
+3. **Exact Frozen-`.tri` Hyperbolic Geometry (Zero SnapPy):**
+   - Pure-Python `.tri` gluing-equation parser (with exact cusp-sign check), 420-digit damped Newton refinement (`max_res < 1e-250`), LLL minimal polynomial $P_M(X)$, exact symbolic gluing certification inside $\mathbb{Q}[X]/(P_M(X))$, Sturm real-place count $r_1$, Maclachlan–Reid arithmeticity verdict, developed Euclidean cusp modulus $\tau_{\mathrm{FD}}$, Mostow chirality gap away from $\mathrm{Re}\,\tau \in \{0, 1/2\}$ and $|\tau| = 1$, and 60-digit Bloch–Wigner hyperbolic volume $\mathrm{Vol}(M)$.
+
+## 3. Falsification Criteria
+Any discrepancy between Fox $\Delta_M(t)$ and the Magnus monodromy characteristic polynomial, any failure of the branched-cover divisibility laws ($p \mid |\Delta_M(-1)|$ for `D_p`/`BD_p`, $3 \mid |\Delta_M(-1)|$ for `2O`, $4 \mid |H_1(\Sigma_3)|$ for `2T`), any failure of symbolic $\mathbb{Q}[X]/(P_M(X))$ gluing certification, any `s(lambda_0) != -1` on geometric `SL(2, F_25)` hits, any AST/JSON float literal, or failure of the `--control` planted fault to exit `1` with zero stderr.
