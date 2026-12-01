@@ -1,0 +1,26 @@
+{
+ "card": "Q0123",
+ "card_commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The card bundles five statements of different kinds (EL1 to EL5). Without the producer's frozen certificates, my own code (standard library, numpy, scipy; nothing shared with the producer's) confirms every part I can reach: EL1, |O_(3^k)| = 8 * 3^(2k-4) and, by my own random Schreier-Sims on the orbits, |G_k| = 24 * 3^e with step ranks 2, 2, 3, 7, 7, 7 for k = 3..8, as filed (each order is that of a subgroup found, so a lower bound, and equal to the card's); EL3, the largest W_6 eigenvalue below 6 on the five named orbits equals 2 sqrt(5 + 4 cos(pi/M)) and the card's values to 1e-10, and the mod-243 ceiling orthogonal to O_81's pullbacks is 5.67208641029, below M = 9's; the 2I part, 120 elements, nine leaves closed under the moves with sizes [1, 6, 6, 40, 16, 6, 72, 40, 74], d_0 and d_1 as filed, the (d_1, paired) table [(0,0), (2,0), (2,0), (13,0), (5,0), (2,0), (24,3), (13,0), (24,8)] under the card's matching, so no full halving, and chi_12 counts [4920, 4920, 4560]; EL5's two ratios as arithmetic. What I cannot decide from the card: EL1 at k = 9 (the rank-12 step and |G_9| = 24 * 3^40 rest on the frozen certificates on the producer's branch, which I may not open; my method reaches k = 8); EL2's all-k halving and its mod-729 counts [17498, 17495], whose 'neutral' and 'charged' parts and whose s_1, s_2, s_3 in V are not defined on the card; EL4's integrals, where D_+- is written as a derivative d/d(z/conj z) that I cannot read unambiguously; and the '8^3_4 collar', not defined. Main's settlements return a bundle whose parts cannot each be decided, so I return it whole. What would make it decidable: one card per statement (as main asked of the earlier bundle); EL1 to k = 9 with the certificates in a form a banking seat may read, or the step at k = 9 recomputable from the card; EL2 with its decomposition and V defined; EL4 with D_+- written as an explicit Wirtinger derivative; the collar defined or dropped. The parts confirmed here would carry over unchanged. The control plants a wrong S (and L) that leaves the Markoff surface; EL1 then fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0123/check.py",
+  "sha256": "722c0536bb745f9e",
+  "run_as": "python3 relays/sm3_bank/Q0123/check.py",
+  "control": "python3 relays/sm3_bank/Q0123/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "7028652ea53322fa"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

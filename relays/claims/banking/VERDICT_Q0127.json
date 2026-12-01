@@ -1,0 +1,25 @@
+{
+ "card": "Q0127",
+ "card_commit": "1d5046ec5ebcff8ea021829861ff21a86ccf00c5",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. What the card defines at the fibre level I recomputed with my own code (standard library and numpy; nothing shared with the producer's), and it holds: over SL(2, F_5) (120 elements, 21 with C^3 = I), every (L, C) with X = C L C^-1, R^-1 = C^2 L C^-2 and bosonic X R^-1 = +C generates at most 6 elements; of the 960 pairs with |<L, R>| = 120, exactly 240 satisfy X R^-1 = +-C and all 240 are spinorial (-C), which is the card's 240 under the reading that a 'lift' is a pair satisfying X R^-1 = +-C. For r = 1..4, (S_5 L_5)^3 = I, S_5^2 = P_inv, C_fib^3 = I, the C-equivariance of (L, X, R^-1), X_fib R_fib^-1 = P_inv C_fib and G_r^2 = 5 hold (below 1e-12). The 24 Weyl operators sum to -(I - 5 P_inv); Ad(L_5) and Ad(S_5) permute them with phase 1 in one orbit of 24; L R fixes none strictly and negates exactly (1,3), (2,1), (3,4), (4,2), on b = 3a; Ad(C_fib) has eigenspaces [4, 4, 4] on the even and on the odd 12. G_1 = G_4 = -sqrt 5 and G_2 = G_3 = sqrt 5, tr(L^2)/(tr L)^2 = +-sqrt(5)/5, and on Ext^even (dimension 16) tr L = (7 -+ 3 sqrt 5)/2 and tr L R = (5 -+ sqrt 5)/2, Galois conjugate between {1, 4} and {2, 3}. The card's decisive E1 and E4 (sector dims [[72, 72, 72], [46, 49, 49]], the H_1, H_2 traces, the net cubic skew-commutator traces 355752 - 42282 sqrt 5 and 70713 + 17496 sqrt 5, the singular-value counts [[30, 30, 30], [19, 20, 21]], the scrambling) and the flat O_27 (x) Weil(5, 1) traces are taken on the 72-dimensional Mackey blocks B_{m, c_2} over Q_216 = O_243 / K_27 and on O_27 with base operators the card does not write: it gives them by reference to arcs on main and to its countercheck's construction. Under the settled reading of K4, decisive statements whose frame is given only by reference are not decidable from the card, so I return the card whole. What would make it decidable: write on the card how B_{m, c_2} is built (the group, the subgroup and character induced from, the basis, and how L, R, C act on it, including whether operators act by g or by g^-1 and the adjoint used), and the same for O_27's base operators; then the traces can be recomputed, and the fibre-level parts are already confirmed. The control drops the factor 3 in L_5; the Weil identities, the antipodal points and the class invariants then fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0127/check.py",
+  "sha256": "23aa5289a0b376b8",
+  "run_as": "python3 relays/sm3_bank/Q0127/check.py",
+  "control": "python3 relays/sm3_bank/Q0127/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "166a79cef2527346"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

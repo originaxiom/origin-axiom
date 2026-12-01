@@ -1,0 +1,26 @@
+{
+ "card": "Q0146",
+ "card_commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. What the card defines I recomputed with my own code (standard library, sympy, mpmath; nothing shared with the producer's), from the census on main (SHA-256 217e996c..., the record, read under M3), whose three records agree with the card's presentations and peripheral words; all of it holds. alpha, w_mer, w_lon as filed (s447 winds (11, 13)); by Fox calculus Delta_m004 = t^2 - 3t + 1, Delta_m015 = 2t^2 - 3t + 2 (c_top 2) and s447's degree-18 polynomial, with |Delta(-1)| = 5, 7, 15 and Mahler measures 2.618033988749895 > 2 > 1.447258819735331, so s447 < m015 < m004; after Nielsen reduction to (x, t) the rewritten relators have level spans 2, 2, 18 with end counts (1, 1), (2, 2), (1, 1), so by Brown's criterion and Stallings' theorem (premises the card names) m004 fibres with genus 1, s447 with genus 9 and m015 does not. Surjections, counted with a over class representatives and b over the group: m015 has none onto 2T, 2O or D_5; m004 has 2T (48, 4 orbits) and D_5 (20, 2), none onto 2O or 2I; s447 has 2T, 2O, D_5 and 2I; on every parabolic SL(2, F_25) surjection of the three, tr(lon_hom) = -2 mod 5; lon_hom has order 2 in 2T for m004 and 1 for s447, the card's 2 vs 1. What I cannot decide from the card: its E_8 statements (m015's 8 uncollapsed peripheral spinor zero-modes and 64-parameter U(8) domain, the collapse 8 -> 0 on m004 and s447, the multiplicities (36, 32) vs (24, 24)) are evaluated on 'Q0008's 248-dim compact E_8 = Lambda^2(13 + 3) + (S_13 x S_3) twentieth-root spectrum' with weights y and maps p_m, p_l the card does not define (Q0008's branching is imported by reference), and the D_5 -> BD_5 sheet rule is stated but not its construction. Under the settled reading of K4 a decisive statement whose frame is given only by reference is not decidable from the card, so I return the card whole. What would make it decidable: the 248 weights y (or the Cartan embedding that gives them) written on the card with the maps p_m, p_l and the sheet rule, so that the kernel counts and multiplicities can be recomputed; the topological and finite-target parts confirmed here would carry over. The control plants two swapped letters in m015's relator (exponent sums kept); its polynomial and its surjection counts then differ and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0146/check.py",
+  "sha256": "8bfd7758eba94c33",
+  "run_as": "python3 relays/sm3_bank/Q0146/check.py",
+  "control": "python3 relays/sm3_bank/Q0146/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "f6d3c340a0b7c346"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

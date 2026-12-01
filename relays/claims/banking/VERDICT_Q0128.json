@@ -1,0 +1,26 @@
+{
+ "card": "Q0128",
+ "card_commit": "8cef4ff1adc7b81eeb55d3198601fb2dc12868a0",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own code (standard library, numpy, mpmath at 50 digits, exact integer power series; nothing shared with the producer's) recomputes the card's four parts from its definitions. E1: K_bdry = [[-1, -6], [0, -1]] and tr[A, B] = -2 on all four lifts (eps_1 A_0, eps_2 B_0), with trace triples (3, 3, 3) and the three mixed ones; Phi is equivariant, n_L acting as theta_L and n_R as theta_R on the characteristics; the moves fix (1, 1, 1) and permute the three mixed lifts as a group of order 6. In the box |entries| <= 3000 I find all integer solutions of x^2 + y^2 + z^2 = xyz by solving the quadratic: 70 positive, 210 mixed, 280 in all, every entry divisible by 3, signs in Sigma_4, and each class is a single orbit under v_L, v_R inside the box, the mixed one through {(3, -3, -3), (-3, 3, -3), (-3, -3, 3)}, which C cycles. I checked the card's all-Z^3 proof by hand: divisibility by 3 and the sign product follow mod 3 and from xyz > 0; the tie-case identity (3a - 2)(9b^2 - 3a - 2) - 4 = 9(3ab^2 - a^2 - 2b^2) holds (checked as polynomials), forcing a = b = 1; with the root sandwich, every positive Markoff triple descends, which carries the box result to all of Z^3. E2: at omega |theta_00| = |theta_01| = |theta_10|, ((sum |theta|^4)/|eta|^4)^3 = 432 and |eta(omega)| = 3^(1/8) Gamma(1/3)^(3/2)/(2 pi), all below 1e-40; theta_00^4 theta_01^4 theta_10^4 = 16 p prod(1 - p^(2n))^12 through p^60 exactly; the brackets are 145898, 4333 and 33, as filed. E3: I recompute c_0(2; y) from the lattice sum itself (its x-average, row by row) and it equals the card's closed form, so the y^1 coefficient of its square is 2 pi zeta(3)/45; E_2(omega) = 2 sqrt 3/pi and E_2_hat(omega) = 0; theta_00^4 - theta_01^4 - theta_10^4 = 0 through p^60. E4: det J_Theta = 2 u^2 theta_00(u^3) prod(1 - u^(6n))^8 exactly through u^180; at omega (|det J_Theta| / |eta|^9)^3 = 16, the singular-value ratios fall in [481251, 481252] and [412668, 412669] / 10^6, and they are invariant under random bi-unitary scramblings. The card's pointer to its producer script for c_0's normalisation is not needed: the closed form follows from the definition it states. What the card states about its own process I did not check. The control plants theta_01 without its signs and a wrong J_Theta(omega) entry; the series, the 16 law and the brackets fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0128/check.py",
+  "sha256": "7c4adc127e11df4c",
+  "run_as": "python3 relays/sm3_bank/Q0128/check.py",
+  "control": "python3 relays/sm3_bank/Q0128/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "d99343a48331f716"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "card": "Q0135",
+ "card_commit": "224247acda891aabcfa9004b2ae80d7b29413e27",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. What the card defines in E2 I recomputed with my own code (sympy and numpy; nothing shared with the producer's), and it holds: over generic (h, u, w), det A = (h . h)(u . h)(u . u + w^2) and tr(S_sym^dag (w [h]_x)) = 0 symbolically; at h . h = 0 (200 random cases) A h = 0, A maps span{conj h, n} onto span{h, n} (n = h x conj h), the 2 x 2 block in those orthonormal bases has determinant -(h^dag h)(u . u + w^2), and sigma_2 sigma_3 = (h^dag h)|u . u + w^2| (singular values ascending); the floor sigma_2 / sigma_3 >= max(0, (sqrt(1 + r) - 3 sqrt 2 sqrt(1 - r)) / (3(sqrt(1 + r) + sqrt 2 sqrt(1 - r)))) has no violation in 20000 random (r, u, w), is positive exactly for r > 17/19 and equals 1/3 at r = 1; N <= sigma_3(A(e, u, w)) <= sqrt 2 N for real unit e (5000 trials); the Pauli map gives u . u + w^2 = -det M and ||A(h_0, M)||_op <= sqrt 2 ||M||_op (2000 trials). The floor and the bounds are random tests of a universal claim; they support it but do not prove it. What I cannot decide from the card: E1 (the Bezout overlap tables Omega^Q, V_3, its discriminants, B(V_3)^2 = 243/293300 and the q = 2 overlap), E3 (the dressed systole commutators) and E4 (the scramblings) are taken on the 72-dimensional curved block B_{0,1}^act over Q_216 = O_243 / K_27, which the card gives only by reference (to arcs on main and its countercheck's construction); and E2's overlap ceiling uses an 'overlap', 270 'configurations' and matrices K_L, K_R the card does not write. Under the settled reading of K4 a decisive statement whose frame is given only by reference is not decidable from the card, and a bundle whose parts cannot each be decided is returned whole. What would make it decidable: the block B_{0,1}^act written on the card (the group, the subgroup and character induced from, the basis, the action of L, R, C and the adjoint), the overlap and its configurations defined, K_L and K_R written out, and ideally one card per statement; the E2 parts confirmed here would carry over. The control plants A with + (u . h) I_3; the determinant identity, the null block and the floor then fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0135/check.py",
+  "sha256": "f784ce6db69aa913",
+  "run_as": "python3 relays/sm3_bank/Q0135/check.py",
+  "control": "python3 relays/sm3_bank/Q0135/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "febba47d284378e8"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
