@@ -59,7 +59,7 @@ import mpmath as mp
 mp.mp.dps = 170
 HERE = pathlib.Path(__file__).resolve().parent
 SNAP = HERE / "q0140_snappy.json"
-SNAP_SHA = "PENDING"
+SNAP_SHA = "64dcb5d4280c6e92117fff6a024033c386b82cdb797354c8dffe2c5450221497"
 NAMES = ["m003", "m004", "m247", "m266", "s070", "s099", "s136", "s447", "s560", "s820", "s850", "s754"]
 OTHERS = ["m247", "m266", "s070", "s099", "s136", "s447", "s560", "s820", "s850", "s754"]
 PLANT = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--plant" else None
