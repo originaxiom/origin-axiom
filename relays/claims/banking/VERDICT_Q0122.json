@@ -1,0 +1,21 @@
+{
+  "card": "Q0122",
+  "card_commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: what can be recomputed from the card's definitions holds, but the statements that decide it, the spectra, are not recomputable within one card. Exactly in Z[omega], with my own code: det A_3 = det B_3 = 1; a b a^-2 b a b^3 = I on rho_1 and on rho_2; lambda_3 and mu_3^-1 are +-[[1, 2 omega], [0, 1]] and -[[1, 2], [0, 1]] as stated; g_3 conj(A_3) g_3^-1 = B_3 (-A_3) = X_2, g_3 conj(B_3) g_3^-1 = Y_2, X_2^-1 Y_2 X_2 Y_2 X_2 = -A_3 and Y_2^-1 X_2^-1 Y_2^-1 X_2 = B_3; and m004's l_4 = -[[1, 2 + 4 omega], [0, 1]]. The dual basis is u_1 = i/sqrt 3, u_2 = 1/2 + i/(2 sqrt 3); the least shifted frequencies are 1/(2 sqrt 3) for m003 under rho_1 and rho_2 and 1/(4 sqrt 3) for m004, so the ratio is 2. On the card's own eigenvalue lists, arithmetic only: the 140 comparisons have least gap 0.00648875 at lambda_D4, r_3, c = 0; (m003, rho_1) has no +-lambda pair; the 1-dp coincidences are 5.7 and 6.0, as stated, and also 4.7 (lambda_D3 = 4.729 against sqrt(r_2^2 - 3/2) = 4.745), which the card does not name. Not recomputed: the kernel at lambda = 0, the four eigenvalues of (m003, rho_1), the five Dirac and four Maass values of m004, and the two-height drifts. They rest on the producer's Hejhal collocation, which I cannot rebuild within one card. The card asks the banking seats to take the SVD of its frozen matrices instead, but those are the producer's files in its own folder: a banking script that names them is refused under K2 (the reach check of main's M71), and their SVD would rerun the producer's computation, not recompute it. A refile that a banking seat could decide would give what an independent seat needs to build the collocation itself: the fundamental domains or reduction words with their pullback rule, and the grids, from which every matrix can be rebuilt and checked. The control flips A_3's entry -1 to +1 and drops the shift c = 0: every algebraic identity then fails, the comparisons become 120 with least gap 0.00828 at lambda_D5, r_4, c = 1, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0122_m003.py",
+    "sha256": "44a937d267d8e5a1",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0122_m003.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0122_m003.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "69cb1159dc6ee6fe"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

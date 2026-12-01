@@ -337,3 +337,4 @@ M16 and M17 (read 2026-12-01T16:51Z): Q0068's correction is not filed, per M17. 
 output, made under M16 before M17 arrived, stay on the branch as a record; no CORRECTION_Q0068.json exists.
 Q0121 (V1 on sm3/banking): both seals first sighted by the round of 2026-12-01T16:48Z; verdict opened at 2026-12-01T16:51Z, hashing to its seal.
 Q0153, Q0154: both seals first sighted by the round of 2026-12-01T17:10Z; verdicts opened at 2026-12-01T17:12Z, each hashing to its seal.
+Q0122 (V1 on sm3/banking), Q0152: both seals first sighted by the round of 2026-12-01T17:33Z; verdicts opened at 2026-12-01T17:34Z, each hashing to its seal.
