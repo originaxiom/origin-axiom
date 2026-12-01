@@ -1,0 +1,21 @@
+{
+  "card": "Q0159",
+  "card_commit": "191f0d5ad5819a2707a289d86302930fbaf6eeb3",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: all four parts reproduce in my own exact recomputation (standard library and sympy), which reads only main's census for the three spines and nothing of the producer's folder. (1) chi of each spine's presentation complex is 0. P_+ (det 1) and P_- (det -1) each conjugate m004's sigma to its inverse. (2) Algebra: - -i s1 s2 s3 = I. The anticommutant of the Pauli triple is 0. That of the Weyl gammas, which satisfy the Clifford relations, is 1 (gamma_5), also after a random rational change of basis. - det(g X g^H) = |det g|^2 det X on Herm_2. - Riley's m004 pair has traceless commutant 0 over Q(omega). - The so(1, 3) relations and the two identities the card's vanishing proof uses (J_3 = -[K_1, K_2], [J_3, K_1] = K_2) hold. (3) e_6 and E_8: - The Chevalley e_6 built from the Bourbaki Cartan matrix with the card's brackets and Frenkel-Kac sign passes Jacobi on all 76076 triples. Dropping the sign (my control) breaks it on 9744. - The Killing form on the compact basis is real and negative definite (0, 78), by exact LDL^T pivots. - Principal 2J_3 = 2 rho^vee . w is even on the 27 (Weyl orbit of omega_1), the 78 and the 248 (E_8 roots). - The two A_2 triples on <a_0, a_2> and <a_4, a_5> are sl_2-triples and commute. Their joint centralizer has dimension 8, and all 27 bi-weights are even. (4) Warped metrics eps dtau^2 + a^2 x_3^-2 delta, curvature by sympy: - R_00 = -3a''/a and R_ij = (-2 - eps(a a'' + 2a'^2)) gamma_ij for eps = +-1. - The two equations give (a')^2 = -eps(1 + Lambda a^2/3). The cosh (eps = +1, Lambda < 0), sinh, tau and sin branches (eps = -1) are Einstein; eps = +1 with Lambda >= 0 forces (a')^2 <= -1, so 4 of 6 cells. - The unwarped product is never Einstein. The Milne cone is flat, and the Euclidean cone has Kretschmann 48/tau^4. Not checked: the card's 'chart mismatch under tau = exp(s)' remark, which no stated result rests on. Labels: 'proves' fits exact symbolic computation.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0159_gate.py",
+    "sha256": "8ba63a8a2558adc6",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0159_gate.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0159_gate.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "cb6c965270bf7f9c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

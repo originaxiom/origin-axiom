@@ -1,0 +1,21 @@
+{
+  "card": "Q0116",
+  "card_commit": "e53d0303ad97f8ebfbaf3bae6cc7904dde23ac7e",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement the card decides comes out in my own recomputation from its definitions (numpy, double precision, traces rounded to integers), reading nothing of the producer's or its referee's files; the all-k statements I check at k = 3, 4, 5. In 2O, Q_S^2 = Q_C^3 = (Q_S Q_C)^4 = Q_M^2 = -1 and the mirror relations hold, |<Q_S, Q_C>| = 48. tilde_G_k = <(C, Q_C), (sigma, Q_S)> has orders 432, 3888, 104976 with z = tilde_sigma^2 = tilde_C^3 = (id, -1), |tilde_H_k| = 6, 6, 18 and |K_k| = 9, 81, 2187; tilde_K_p = (K_p, +1) lies in tilde_H_5, has order 3, and K_p sends (3,3,6) to (165,84,6). On all 15 spinorial bundles: tilde_W_+ = (-i D_sigma) tilde_C, [W_6, W_ch] = 0, W_6 = 0, -sqrt 3 D, +sqrt 3 D and W_ch = 2D, -D, -D on the sectors q = 0, 1, 2, D^2 = 3 I + T_cat, W_6^2 + W_ch^2 = 4 D^2, tilde_sigma^2 = -1. Gamma is consistent and bipartite (36+36, 324+324, 2916+2916), commutes with tilde_C and anticommutes with D, W_6, W_ch; Tr_q(Gamma) = +2 at q = j and -1 elsewhere on every tilde_B_j at all three levels; D's kernel on tilde_B_0 at mod 27 has dimensions 2, 3, 3; the mirror T = U_M K has T^2 = +I, commutes with D and preserves every sector. Towers: D gives [3, 0, 18, 0, 90, 0, 486] on tilde_B_1 (its negative on tilde_B_2, zero on tilde_B_0) and W_6 [3, 0, 54, 0, 810, 0, 13122], at every level; at mod 243, tilde_B_{0,1} gives -C_spin and tilde_B_{0,2} gives C_spin = [0, 0, 0, 0, 36, 0, 432, 0, 4068, 0, 34560], tilde_B_{1,1} [3, 0, 18, 0, 162, 0, 1350, ...] and tilde_B_{1,2} [3, 0, 18, 0, 126, 0, 918, ...]; duality holds on all nine and the spectral flow shifts the sectors. On tilde_B_{0,1} the sectors q = 1, 2 have 1943 eigenvalues each, 1935 match, and the unmatched 8 and 8 have exactly the polynomials (u^2 - 6u + 6)^2 and u(u - 3)(u^2 - 9u + 12) in u = x^2, with fourth moments 96 and 132, so kappa_spin = -3/19. By Frobenius reciprocity on tilde_H_k, 2_s, 2_s' and 4_s occur [0, 1, 1], [0, 1, 1], [2, 1, 1] times in tilde_B_j at m = 0 at all three levels and never at m = 1, 2; with S -> tilde_sigma and S T -> tilde_C, dim Hom(H_3^+-, tilde_B_j) at mod 27 is 0 for both lattices and every j. Not checked: k > 5, the GF(1009) and GF(1033) ranks (mine are over C), the Haar U(72) scrambling, exact Z[omega] traces. The control gives tilde_C the bosonic character +w^j: every bundle check then fails (the group checks, which do not use it, still hold), and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0116_spin.py",
+    "sha256": "92bc67a2f67be355",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0116_spin.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0116_spin.py --control"
+  },
+  "decisive": {
+    "lines": 8,
+    "sha256": "6c3e97438b2b83bf"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

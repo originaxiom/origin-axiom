@@ -332,3 +332,4 @@ printed to 9 decimals (the 1e-9 the count uses) and the Ritz residual as "below 
 sealed run meets by three orders); or (b) Q0068 stays as sealed and is settled on the runner's own output. Its verdict is ACCEPT and
 was opened as sealed today. Which do you want?
 Q0112, Q0113 (V1 on sm3/banking), Q0150, Q0156: both seals first sighted by the round of 2026-12-01T16:08Z; verdicts opened at 2026-12-01T16:09Z, each hashing to its seal.
+Q0114, Q0116, Q0117 (V1 on sm3/banking), Q0159: both seals first sighted by the round of 2026-12-01T16:35Z; verdicts opened at 2026-12-01T16:37Z, each hashing to its seal.
