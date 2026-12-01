@@ -179,10 +179,10 @@ for p in (5, 7):
     RES[("Q6", p)] = pairing(*wtot_blocks(6 * m, Lpr, Cpr))
 for key, r in RES.items():
     print("   %s: H_1 modes paired %d, unpaired %d; unpaired factors %s" % (key if isinstance(key, tuple) else "O_%d" % key, r[0], r[1], dict(sorted(r[2].items()))))
-want63 = Counter({"x^2 + (-1)": 2, "x^2 + (-2)*x + (-1)": 1, "x^2 + 2*x + (-1)": 1})
+want63 = Counter({"x + (-1)": 2, "x + 1": 2, "x^2 + (-2)*x + (-1)": 1, "x^2 + 2*x + (-1)": 1})     # (x^2 - 1)^2 in irreducible factors
 ok["E2"] = RES[45][0] == 4 and RES[63][0] == 8 and RES[63][3] == want63 and RES[189][0] == 663 and RES[189][1] == 8 \
     and RES[135][1] == 10 and RES[135][2] == RES[("Q6", 5)][2] and RES[189][2] == RES[("Q6", 7)][2] \
-    and sorted(len(k.split("x^2")) for k in RES[189][2]) == [2, 2, 2, 2]
+    and sorted(RES[189][2].values()) == [1, 1, 1, 1] and all(k.startswith('x^2 ') for k in RES[189][2])
 print("O_63's paired factors: %s" % dict(sorted(RES[63][3].items())))
 print("DECISIVE: E1 [G_3, G_3] 36, the unique S_3 kernel 36, N_3 12, Q_6 6 with |Fix(C)| = 3; |G_5^ab| = |G_7^ab| = 2; the fixed-point"
       " identity on all 204 elements of G_3 \\ N_3 and all 1836 of G_4 \\ pi^-1(N_3), the 48 fix-3 elements conjugate to C^+-1: %s" % ok["E1"])
