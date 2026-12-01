@@ -1,0 +1,1 @@
+COUNTERCHECK_OK: rpf=3/3 e7_a0=2428651 max_v2_ratio=0.481275 max_prod_ratio=0.454383 b1932_area_ratio=2.75063
