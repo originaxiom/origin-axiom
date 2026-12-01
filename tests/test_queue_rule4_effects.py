@@ -48,10 +48,11 @@ def test_the_scoreboards_joints_are_read_from_its_data_frames_a_and_c_and_the_sh
 
 def test_a_joint_the_scoreboard_adds_is_read_with_no_edit_of_the_form(tmp_path):
     d = json.loads((ROOT / "docs" / "total_inputs_scoreboard.json").read_text(encoding="utf-8"))
-    d["frames"]["C"]["joints"].append({"id": "C10", "name": "the cusp depth"})
+    # CHANGED 2026-12-01 (main's M110): the scoreboard now has C10, the cusp depth, so the joint added here is C11
+    d["frames"]["C"]["joints"].append({"id": "C11", "name": "a joint the scoreboard adds"})
     f = tmp_path / "scoreboard.json"
     f.write_text(json.dumps(d), encoding="utf-8")
-    assert "C10" in CF.scoreboard_joints(f) and "C10" not in CF.scoreboard_joints()
+    assert "C11" in CF.scoreboard_joints(f) and "C11" not in CF.scoreboard_joints()
     assert CF.scoreboard_joints(tmp_path / "missing.json") == ()          # unreadable: the hand list stands alone
 
 

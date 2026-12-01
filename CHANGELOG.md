@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p THE CUSP DEPTH IS C10, A JOINT OF FRAME C AT ONE POINT ONLY (P-887; main's M110 point 3) (2026-12-01)
+
+- **Asked (M110):** the depth gets a code, C10, "the cusp depth (B1945)", CHOSEN, register B1945, of frame C at one point
+  only: frame C on the whole stays at twelve joints, at one point thirteen; the scoreboard, its check and its page say
+  so, the rule-4 form reads C10, and a test fails if C10 is ever counted in frame C on the whole.
+- **Now:** `docs/total_inputs_scoreboard.json` gives frame C an `at_one_point` part holding C10 (feeding the frame's seven
+  claimed rows). `scripts/checks/inputs_scoreboard.py` refuses a joint at one point that is also a joint of the frame,
+  counts the frame at one point (12 on the whole, 13 at one point), says so in its headline, and renders it on
+  `docs/TOTAL_INPUTS_SCOREBOARD.md`; its selftest plants C10 on the whole. The card form reads a frame's joints at one
+  point as codes. The count draft's row for frame C at one point cites C10.
+- **The tests:** `tests/test_scoreboard_depth_m110.py`, five; four failed on main's code. Each of five changes fails one.
+  M103's test of a joint the scoreboard adds now adds C11, with a dated note.
 ## S306p REVIEW 93 ENTERED (B2023; P-885, P-886, P-887) (2026-12-01)
 
 - **Opened before the gate** at the 26th merge since Review 92's anchor; held head `d10e0bd11`; nine plants sealed,

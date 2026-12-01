@@ -17,7 +17,7 @@ Copy the block below. Keep each field to one or two lines. A field that does not
   unset; never a name>
 - seat, branch, commit: <the seat code>, <the branch>, <the full 40-hex commit>
 - kind: theorem | computation | prediction | identification | negative
-- touches: <codes from docs/TOTAL_INPUTS_SCOREBOARD.md (A01 to A12, C01 to C09, F1 to F4, S01 to S03, LAMBDA),
+- touches: <codes from docs/TOTAL_INPUTS_SCOREBOARD.md (A01 to A12, C01 to C10, F1 to F4, S01 to S03, LAMBDA),
   identification rows (I-n), register rows (P-n), or one of the 19 parameters by name; or none>
 - effect: removes | irreducible | conditions | adds | supports | refutes — <on which code>; none when it touches none
 - scope: frame: <the frame>; object: <the object>; reach: single | class | general; hypotheses: <each, or none>

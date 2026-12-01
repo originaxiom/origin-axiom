@@ -21471,3 +21471,11 @@ Opened before the gate this time. Three cold readers caught eight of the nine fa
 one they missed exposed a test that passes with the very fault it was written to stop, and that goes to the builder. Two
 of main's own lines were corrected: a stale cell in the count, and an old claim that five matrices are conjugate, where
 only four of them are.
+## 2026-12-01 — The cusp depth now has its own entry in the table of choices (S306p)
+
+**What happened.** The table that lists every choice each reading of the object makes now names the depth at which a
+single point of the cusp is read, as a choice of its own. It counts only when the reading is taken at one point, so the
+reading over the whole keeps its twelve choices and the reading at one point has thirteen; the table refuses to count it
+in the whole.
+
+0 of 19.

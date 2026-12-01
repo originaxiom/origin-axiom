@@ -29,7 +29,7 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
 | ledger | what | count | evidence |
 |---|---|---|---|
 | frame C on the whole | C01 to C09, S02, S03 chosen; S01 an ansatz | 12 | the scoreboard |
-| frame C at one point | the above, and the cusp depth | 13 | B1945 |
+| frame C at one point | the above, and the cusp depth (C10; the scoreboard counts it at one point only, 2026-12-01, M110) | 13 | B1945, the scoreboard |
 | frame A | nine A-joints, S02, S03 chosen; A01, A10 fitted; S01 an ansatz | 14 | the scoreboard |
 | the identification price | the words that name the object's structures as physical ones | 13 | B1266, P-418 |
 | the root | the choice of ordering, and the restriction ("a knot complement in S^3"), counted once: as its own entry, or inside S02 and S03 if they do its work (on D1 and D2 S02 does; S03 on the rest is chat1's computation) | 1 or 2, pending | Q0168 (refiles Q0119, which both banking seats returned; peered 2026-12-01, at banking), P-886 [corrected 2026-12-01, Review 93, reader C: this cell cited Q0119 as REPRODUCED after it was returned and refiled] |

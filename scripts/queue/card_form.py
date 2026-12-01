@@ -68,7 +68,8 @@ JOINT_FRAMES = ("A", "C")
 
 
 def scoreboard_joints(path=SCOREBOARD_FILE):
-    """the joint codes of the scoreboard's shared block and of frames A and C, sorted; () if the file cannot be read"""
+    """the joint codes of the scoreboard's shared block and of frames A and C, the joints at one point included (main's
+    M110: C10), sorted; () if the file cannot be read"""
     try:
         d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -79,6 +80,9 @@ def scoreboard_joints(path=SCOREBOARD_FILE):
     for name in JOINT_FRAMES:
         frame = (d.get("frames") or {}).get(name)
         rows += list(frame.get("joints") or []) if isinstance(frame, dict) else []
+        # ADDED 2026-12-01 (main's M110): a frame's joints at one point (frame C's C10, the cusp depth) are codes too
+        point = frame.get("at_one_point") if isinstance(frame, dict) else None
+        rows += list(point.get("joints") or []) if isinstance(point, dict) else []
     ids = {r.get("id") for r in rows if isinstance(r, dict)}
     return tuple(sorted(i for i in ids if isinstance(i, str) and re.fullmatch(r"[A-Z]{1,2}[0-9]{2}", i)))
 
@@ -174,7 +178,7 @@ def touches_problems(fields):
     if touches.strip().lower() == "none" or codes(touches):
         return []
     return ["touches names no joint or row (the roadmap's rule 4): name a joint of the scoreboard (S01 to S03, A01 to "
-            "A12, C01 to C09), an identification row I-<n>, a register row P-<n>, a law-map row or one of the 19, or "
+            "A12, C01 to C10), an identification row I-<n>, a register row P-<n>, a law-map row or one of the 19, or "
             "write none"]
 
 

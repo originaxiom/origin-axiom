@@ -4,7 +4,7 @@
 
 **The rule.** the owner's ruling of 2026-10-29 (P-418): a total-inputs scoreboard beside '0 of 19' -- the 19, the identification price, and each frame's counted choices; progress = the totals falling. The owner, 2026-11-04 (P-661): a complete picture with its borrowed joints named, so the joints can be earned later.
 
-**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]
+**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added)
 
 A joint is EARNED only if a banked theorem or law on main supplies it (FORCED-BY-MAIN, or VERIFIED-BY-MAIN for an exact identity checked but not proved); every other joint is BORROWED: CHOSEN, FITTED, MEASURED-INPUT, ANSATZ, FORCED-CLAIMED (a seat's word), REFUTED or UNKNOWN. A joint counts once however many rows it feeds. Progress means the borrowed totals fall.
 
@@ -138,6 +138,12 @@ No frame: m_e/m_mu, m_mu/m_tau, J (or delta_CP), y_t, g_1, g_2, g_3, theta-bar, 
 | C07 | the generations' metric H = I | CHOSEN | 7 | | P-531 | as frame A's A08 |
 | C08 | one coupling for all sectors (no tau and no line: B1928) | CHOSEN | 7 | | P-555 | as frame A's A11 without its tau and line |
 | C09 | the scale: tree level, no running | CHOSEN | 7 | |  | as frame A's A12 |
+
+**At one point: 13 borrowed joints**, the frame's on the whole and these (frame C at one point: the read-out taken at one point of the cusp, at a depth (B1945; main's M110, 2026-12-01)):
+
+| id | joint | type | rows fed | register | basis |
+|---|---|---|---|---|---|
+| C10 | the cusp depth (B1945) | CHOSEN | 7 | B1945 | the point is read at a depth in the cusp, and nothing in the frame fixes it (B1945, under B1992's type constraint); it is a joint of the frame at one point only, never of the frame on the whole (main's M110) |
 
 Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12; m_d/m_s 12; m_s/m_b 12; |V_us| 12; |V_cb| 12; |V_ub| 12.
 
