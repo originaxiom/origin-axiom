@@ -1,0 +1,22 @@
+{
+ "card": "Q0167",
+ "card_commit": "fe33f775dba56117fad60c73dd1957e50d6fee04",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0167/q0167_check.py",
+  "sha256": "4e561aaa7f963f00",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0167/q0167_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0167/q0167_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "d5463f42ecfa53f9"
+ },
+ "note": "Refile of Q0116. Recomputed in other code; PEER_Q0116's script (M1-M6) rerun unchanged as a sibling copy. Known before, beyond the script's own list (its 'has not checked the all-k argument, the Weil matrices or the Hom' is wrong): PEER_Q0116's M1-M6; PEER_Q0111's U6, the same Weil matrices and reading, S^2 = -1 on H_3^+ and +1 on H_3^-, Hom(H_3^+, B_j) = 0 on the bosonic bundles; PEER_Q0123's Schreier generators of K_k as fibre translations, giving |N_k| = 9, 9, 27; PEER_Q0126's order-27 kernel; PEER_Q0152's K_4. So N1's sizes and N2 were foreseeable. All four parts hold. M: verdict True, output byte for byte. N1, the all-k argument read through and checked at k = 2 to 6: G_2 = S_4 faithful on the cube; |K_k| = 9, 81, 2187, |N_k| = 9, 9, 27, each N_k elementary abelian by fibre translations; largest orders in K_k 3, 9, 27; at k = 6, 100 random elements of orders 81 (89) or 27 (11), each g^27 in N_6, of order 1 or 3, by translations, all commuting. N2: L_15's T read as diag(1, w^2, w^2), L'_15's conjugate; relations, the card's restrictions, S^2 = -1 and +1, H_3^+ irreducible with projective image A_4; Hom(H_3^+-, tilde_B_j) = 0 for both at mod 27 and 81 (least singular value 0.218). N3: on all nine mod-243 bundles the kernel index equals Tr_q(Gamma) = [2, -1, -1], the 2 at q = j; on tilde_B_{0,1} kernels 3 + 4 (q = 1) and 4 + 5 (q = 2). C_spin as defined, -Delta(tilde_B_{0,1}), matches the card to r = 10 through M's byte-for-byte output (M5 tests the duality to r = 6 only). D^2 = 3 + T_cat holds by hand in any unitary representation with tilde_sigma^2 = tilde_C^3 = -1. The M plant is caught by construction (a planted copy prints no verdict); post hoc, its own M3 line reads False. Not checked: GF ranks, Haar, k >= 7, S2 and S3 beyond 27, 81, 243, the masked kernel and tower values, the 1e-12 tolerance (1e-9 here), the card's controls."
+}
