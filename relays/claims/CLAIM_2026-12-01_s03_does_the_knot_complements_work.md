@@ -2,7 +2,7 @@
 
 - card id: new
 - seat code: fam1-v1-unset-03
-- seat, branch, commit: fam1-v1-unset-03, chat1/web-seat, 4c3cd85af91ebeef7d36fff1a8437692693e6fba
+- seat, branch, commit: fam1-v1-unset-03, chat1/web-seat, 37893fb5ec3da0e4b0a793e9ad099e6ac903b6fc
 - kind: computation
 - touches: P-886, P-887 (the roadmap's root: S02, S03 and the restriction "a knot complement in S^3"; step 1)
 - effect: conditions — P-886 and P-887's root entry. On row 1's census (Q0119's thirteen orderings, ranking and tie
@@ -29,12 +29,13 @@
   and checks were written before any run, in s03_check.py's docstring (247de616c)
 - imports: none computed; by hand only, in the prior: the genus-two minimum's homological action (Cho-Ham, Zhirov)
 - premises on main: Q0119 (this seat's census, REPRODUCED); the scoreboard's S02 and S03
-- decisive script: relays/chat1_2026-12-01_s03/s03_check.py, SHA-256 ebf1377920e1ff82, depends on the standard
+- decisive script: relays/chat1_2026-12-01_s03/s03_check.py, SHA-256 bc454e17e58fd051, depends on the standard
   library, run as python3 relays/chat1_2026-12-01_s03/s03_check.py, output SHA-256 9d72d312438eaad1
 - decisive lines: 16 lines marked "DECISIVE:", SHA-256 cd53a1ed9af6160f
 - failing control: python3 relays/chat1_2026-12-01_s03/s03_check.py --control
-- second computation: none that shares no code. The script imports the census (census.py and its out/ files,
-  committed with Q0119) and reads s03_snappy.json (s03_extract.py, run once with its output unread, hash pinned). Two
+- second computation: none that shares no code. The script imports the census (census_copy.py beside it: Q0119's
+  census.py with two lines changed, its data folder and its final exit only as a script; its out/ files as committed
+  with Q0119) and reads s03_snappy.json (s03_extract.py, run once with its output unread, hash pinned). Two
   checks guard it: K1, SnapPy's H_1 agrees with |det(A - I)| = 1 on all 26 C5 objects that are also census torus
   bundles; K2, S03 on the census's hyperbolic torus bundles selects exactly LR's and LP's classes. Both hold
 - already on main?: the roadmap (docs/THE_ROADMAP_2026-12-01.md, § 3 "the root") and main's ledger draft
@@ -44,7 +45,9 @@
   caught: m003's H_1 read as torsion-free (K1 fails: m003 is -LR, |det(A - I)| = 5) and S03 on bundles read as
   |det(A - I)| <= 5 (K2 fails). Disclosed: run 1 printed K2 False because its LR set took |trace| at determinant 1 and
   so held m003 beside m004; the selection tested was already exactly {m000, m004}; run 2 keeps the sign (one line),
-  nothing else changed, the other fifteen decisive lines identical. Reported, not judged: S03 without "orientable"
+  nothing else changed, the other fifteen decisive lines identical. Run 3 imports the census as a sibling copy, since
+  main's rerun refuses importlib; it was tried once before its commit (the same decisive lines); all three runs print
+  the same lines but K2's in run 1. Reported, not judged: S03 without "orientable"
   leaves m000 first on D1, D2, D4, M1, M2, M3 and M5. Post hoc (s03_posthoc.py, its knot amphicheirality from
   s03_posthoc_extract.py): with S02 read whole (orientable and amphicheiral, by SnapPy), M7 is rescued (m004 alone);
   M6 is not (m203 is amphicheiral); D3 is not (K10a103, amphicheiral, has a smaller Mahler measure than m004). This
