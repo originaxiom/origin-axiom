@@ -1104,3 +1104,8 @@
 {"at": "2026-12-01T14:01:48Z", "branch": null, "card": "Q0127", "text": "Q0127 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-01T14:01:48Z", "branch": null, "card": "Q0139", "text": "Q0139 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T14:01:48Z; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T14:01:48Z", "branch": null, "card": "Q0146", "text": "Q0146 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T14:01:48Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0162", "text": "Q0162: origin/chat1/web-seat relays/claims/CLAIM_2026-12-01_s03_does_the_knot_complements_work.md (found on its branch; refiles Q0161, Q0160)"}
+{"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0161", "text": "Q0161 is refiled by Q0162, and is not taken further"}
+{"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0160", "text": "Q0160 is refiled by Q0162, and is not taken further"}
+{"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0162", "text": "Q0162 waits on Q0119 (D6)"}
+{"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0127", "text": "Q0127 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T14:30:21Z; no verdict may be opened yet (K1)"}
