@@ -1,5 +1,23 @@
 # Changelog
 
+## S306p REVIEW 92'S TWO FINDINGS IN THE QUEUE'S CODE MENDED: THE LISTENER READS THE ROUTES AS THE ROUND DOES; THE REFILE TEST SAYS WHICH CARD (the framework's thin path; P-885; main's M104; R92-1) (2026-12-01)
+
+- **Found, the listener (Review 92, confirmed by main):** `scripts/seats/listen.py` keyed main's routes by card itself, so
+  a card routed twice went to its last entry's substitute, where the round's reader routes it to neither. It also asked a
+  substitute for a route the round refuses: one that produced the card, peered it, is named among its premises, or is
+  the other banking seat.
+- **Now:** the listener reads the banking seats and the routes through the round's own readers, `banking.seats` and
+  `banking.read_routes`, which take the fetched text. It keeps a route only where `banking.route_problems` finds nothing,
+  reading the card's text from its copy on the queue's branch (M101). No route holds while the two seats are not both
+  named, as in the round.
+- **Found, the test (Review 92):** `tests/test_queue_d6_refiles.py` accepted either card for a chain of refiles that
+  comes back on itself, so it could not fail. A rule returning the loop's first card passed it.
+- **Now:** the test says which card the rule returns, the last before one would repeat, for a loop of two, a loop of
+  three and a chain that runs into a loop. That rule, and one returning the card before the last, now fail it.
+- **Failing first:** `tests/test_seat_listener_routes_m104.py`, four tests. Three failed on the listener as it stood: it
+  asked the seat as V1 for a card routed twice and for a route the round refuses. The fourth, a route the round holds,
+  passed before and after. Each of five changes to the mend fails one.
+
 ## S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)
 
 - **`frontier/B2022_review_92_entered_nine_of_nine_plants_caught_the_settlements_the_roadmap_and_the_census_read/`**, its

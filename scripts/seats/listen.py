@@ -315,6 +315,32 @@ def notices_for(notices, cards, code, banking, branches, routes=None):
     return out
 
 
+def _banking():
+    """the round's own banking module, scripts/queue/banking.py of this checkout, loaded by its path (main's M104)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("banking_for_the_listener",
+                                                  pathlib.Path(__file__).resolve().parents[1] / "queue" / "banking.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def round_banking(seats_text, routes_text, cards, card_text):
+    """(main's M104 point 1) (banking seats, routes) as the round reads them: the seats by banking.seats, the routes by
+    banking.read_routes (a card routed twice is routed by neither), each route kept only where banking.route_problems
+    finds nothing, as the round keeps it; no route holds while the seats are not both named. `card_text(cid)` gives the
+    card's text, or "" """
+    BK = _banking()
+    the_seats = BK.seats(text=seats_text) if seats_text is not None else {}
+    routes = BK.read_routes(text=routes_text)[0] if routes_text is not None else {}
+    held = {}
+    for cid, route in sorted(routes.items()):
+        rec = cards.get(cid)
+        if the_seats and isinstance(rec, dict) and not BK.route_problems(rec, route, card_text(cid) or "", cards, the_seats):
+            held[cid] = route
+    return the_seats, held
+
+
 def look_queue(seat, cwd, remote, peek):
     """(status, text, remember) for the queue's part: 0 and what is newly asked, 3 and nothing, 2 and why it could not look"""
     rc, codes_text, _ = git("show", "%s/main:queue/SEAT_CODES.json" % remote, cwd=cwd)
@@ -348,18 +374,21 @@ def look_queue(seat, cwd, remote, peek):
             entries.append(json.loads(line))
         except ValueError:
             pass
+    # CHANGED 2026-12-01 (Review 92; main's M104 point 1): the banking seats and main's routes to a substitute (M100) are
+    # read by the round's own readers, banking.seats and banking.read_routes, and a route is kept only where the round
+    # would not refuse it (banking.route_problems), the card's text read from its copy on the queue's branch (M101). The
+    # routes were keyed by card here, so a card routed twice went to its last entry's substitute, where the round routes it
+    # to neither, and a substitute was asked for a route the round refuses. The lines as they stood:
+    #     banking = json.loads(bk) if rc == 0 else {}
+    #     routes = {r["card"]: r for r in (json.loads(rt).get("routes") or []) if isinstance(r, dict)
+    #               and isinstance(r.get("card"), str)} if rc == 0 else {}
     rc, bk, _ = git("show", "%s/main:queue/BANKING_SEATS.json" % remote, cwd=cwd)
-    try:
-        banking = json.loads(bk) if rc == 0 else {}
-    except ValueError:
-        banking = {}
-    # ADDED 2026-11-29 (main's M100 point 2): main's routes to a substitute banking seat
-    rc, rt, _ = git("show", "%s/main:queue/ROUTES.json" % remote, cwd=cwd)
-    try:
-        routes = {r["card"]: r for r in (json.loads(rt).get("routes") or []) if isinstance(r, dict)
-                  and isinstance(r.get("card"), str)} if rc == 0 else {}
-    except (ValueError, AttributeError):
-        routes = {}
+    rc2, rt, _ = git("show", "%s/main:queue/ROUTES.json" % remote, cwd=cwd)
+
+    def claim(cid):
+        rc3, text, _ = git("show", "%s:queue/claims/%s.md" % (ref, cid), cwd=cwd)
+        return text if rc3 == 0 else ""
+    banking, routes = round_banking(bk if rc == 0 else None, rt if rc2 == 0 else None, cards, claim)
     asks = queue_asks(cards, entries, code, banking, routes)
     # main's M87 D: the round's notices that concern the seat
     rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)

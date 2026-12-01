@@ -65,8 +65,15 @@ def test_a_chain_of_refiles_is_followed_to_its_last(tmp_path):
     rec, att, report = _round(tmp_path, [_rec("Q0099", "AT_BANKING"), _rec("Q0100", "AT_BANKING", ["Q0099"]),
                                          _rec("Q0101", "AT_BANKING", ["Q0100"])])
     assert att["waits_on"] == ["Q0101"] and att["premises_refiled"] == [["Q0099", "Q0101"]], report
+    # CHANGED 2026-12-01 (Review 92; main's M104 point 2): a chain that comes back on itself stops at its last card before
+    # one would repeat, and the test says which. The line as it stood accepted either card of the loop, so it could not
+    # fail: assert RC.refiled_to(loop, "Q0001") in ("Q0001", "Q0002")
     loop = {"Q0001": {"refiles": ["Q0002"]}, "Q0002": {"refiles": ["Q0001"]}}
-    assert RC.refiled_to(loop, "Q0001") in ("Q0001", "Q0002")            # a chain that comes back on itself stops
+    assert RC.refiled_to(loop, "Q0001") == "Q0002" and RC.refiled_to(loop, "Q0002") == "Q0001"
+    three = {"Q0001": {"refiles": ["Q0003"]}, "Q0002": {"refiles": ["Q0001"]}, "Q0003": {"refiles": ["Q0002"]}}
+    assert [RC.refiled_to(three, q) for q in ("Q0001", "Q0002", "Q0003")] == ["Q0003", "Q0001", "Q0002"]
+    into = {"Q0001": {"refiles": ["Q0002", "Q0009"]}, "Q0002": {"refiles": ["Q0001"]}}      # a chain that runs into a loop
+    assert RC.refiled_to(into, "Q0009") == "Q0002"
 
 
 def test_a_premise_withdrawn_not_refiled_returns_the_card_at_intake_as_before(tmp_path):

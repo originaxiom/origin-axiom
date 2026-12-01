@@ -21322,3 +21322,11 @@ compare within a tolerance; rerun, it reproduced.
 The review opened late, when the gate refused a push. Its three cold readers caught all nine planted faults. They also
 found two real faults in the checking code, now with the builder, and a stale count in main's own plan, now corrected.
 
+## 2026-12-01 — Two faults the review found in the queue's own tools, mended (S306p)
+
+**What happened.** The review found that each seat's listener read main's instructions for a substitute checker on
+its own, so it could ask a seat to check a result that the queue itself would not give that seat. The listener now reads
+those instructions with the queue's own code and rules. The review also found a test of the queue that would have passed
+whatever answer the code gave; it now checks the one answer the rule gives.
+
+0 of 19.

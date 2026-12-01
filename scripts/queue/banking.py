@@ -124,11 +124,14 @@ def correction_problems(c, cid, seal_text):
     return bad
 
 
-def seats(path=SEATS_FILE):
-    """{"V1": {"code", "branch"}, "V2": {...}} when both are named; {} while they are not"""
+def seats(path=SEATS_FILE, text=None):
+    """{"V1": {"code", "branch"}, "V2": {...}} when both are named; {} while they are not. `text`, when given, is read in
+    place of the file (main's M104: the listener reads main's file as fetched)"""
     try:
-        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+        d = json.loads(text if text is not None else pathlib.Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
+        return {}
+    if not isinstance(d, dict):
         return {}
     out = {}
     for v in ("V1", "V2"):
@@ -148,12 +151,13 @@ ROUTES_REL = "queue/ROUTES.json"
 ROUTE_KEYS = ("branch", "card", "code", "replaces", "why")
 
 
-def read_routes(path=ROUTES_FILE):
+def read_routes(path=ROUTES_FILE, text=None):
     """({card id: route}, problems): main's queue/ROUTES.json, its form
     {"note": ..., "routes": [{"card": <id>, "replaces": "V1" | "V2", "code": <the substitute's code>,
-                              "branch": <its banking branch>, "why": <text>}]}. A card routed twice is routed by neither"""
+                              "branch": <its banking branch>, "why": <text>}]}. A card routed twice is routed by neither.
+    `text`, when given, is read in place of the file (main's M104: the listener reads main's file as fetched)"""
     try:
-        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+        d = json.loads(text if text is not None else pathlib.Path(path).read_text(encoding="utf-8"))
     except OSError:
         return {}, []
     except ValueError:
