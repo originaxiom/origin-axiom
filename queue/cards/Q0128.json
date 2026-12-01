@@ -5,7 +5,7 @@
  "commit": "8cef4ff1adc7b81eeb55d3198601fb2dc12868a0",
  "card_path": "relays/claims/CLAIM_2026-11-30_agy_c88_refile_q0093_cusp_spin_bijection_chowla_selberg_and_jacobi_wronskian.md",
  "title": "Spin-structure 1 + 3 bijection and unconditional Z^3 mixed-sign Markoff orbit proof (B1993), Chowla-Selberg 432 spin-cube law and systole-vs-nome scale separation (B1992), C-symmetry vanishing E_2_hat(omega) = 0 vs P-631 y^1 obstruction, an",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T17:58:13Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "2e4a6ae5fe22d2f66e9510f88ffa019207e379ff64c5c736a9d0340b4b577a70"

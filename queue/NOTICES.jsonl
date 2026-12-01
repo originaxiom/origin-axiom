@@ -1276,3 +1276,9 @@
 {"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0136", "text": "Q0136 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0136", "text": "Q0136 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0152", "text": "Q0152 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T17:58:13Z", "branch": null, "card": "Q0123", "text": "Q0123 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-01T17:58:13Z", "branch": null, "card": "Q0127", "text": "Q0127 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-01T17:58:13Z", "branch": null, "card": "Q0128", "text": "Q0128 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-01T17:58:13Z", "branch": null, "card": "Q0135", "text": "Q0135 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-01T17:58:13Z", "branch": null, "card": "Q0146", "repeat": true, "text": "Q0146 at banking: V1: the seat's own run exited 1: a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, not by the exit (queue/README.md)"}
+{"at": "2026-12-01T17:58:13Z", "branch": null, "card": "Q0128", "text": "Q0128 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}

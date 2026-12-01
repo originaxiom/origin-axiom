@@ -5,7 +5,7 @@
  "commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
  "card_path": "relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md",
  "title": "Pro-3 congruence step filtration (2, 2, 3, 7, 7, 7, 12), all-3^k character halving, W_6 graphene freeze, X_omega Weyl vs quartic handedness, and single-surface overlap ceiling (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T17:58:13Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "7c10aac1e401fe49c6080382dbe539f1e5353a5e06addc0a695dc30c654d19c1"
