@@ -24,7 +24,7 @@ nothing in this block is typed by hand.*
 | arcs with a verdict | 1720: 1213 PROVED, 388 NEGATIVE, 106 OPEN, 13 RETRACTED |
 | points in the register | 887: 313 open (queued work, leads, and questions not yet decided), 574 closed |
 | the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
-| the last landing | 2026-12-01; its entry heads `CHANGELOG.md` (the working record) |
+| the last landing | 2026-12-02; its entry heads `CHANGELOG.md` (the working record) |
 <!-- STATE:END -->
 
 ## Start here

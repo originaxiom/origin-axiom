@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p TEN OF MAIN'S OWN STALE RELAYS ESCALATED; THE RELAY LEDGER'S OPEN ROWS TO THE BUILDER (P-885) (2026-12-02)
+
+- **`docs/RELAY_LEDGER.md`:** the relay-debt gate refused Review 93's push when the date rolled. Ten of main's relays of
+  2026-11-10 to the physical seat, the builder and agy had been open 22 days. Each is marked ESCALATED by name: it was
+  written the day before the seats' pages replaced relays, and its asks are owed a reading against the seats' later work.
+  No disposition is given that main has not checked.
+- **`docs/seats/cld-advisor.md` M112:** M110 landed. The look-ahead finds 92 rows going stale by 2026-12-08, most of them
+  relays to main whose contents have since landed. The builder prepares each disposition with its evidence, for main to
+  check.
+
 ## S306p THE CHECK KEEPS THE RUNNER'S DECISIVE LINES WHEN THEIR HASH FAILS (the framework's thin path; P-885; main's M110 point 5; sm's Q0045) (2026-12-01)
 
 - **Asked (M110, for sm's Q0045, whose lines print counts and three-digit minima with no residual):** when a banking rerun

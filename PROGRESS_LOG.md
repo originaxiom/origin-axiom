@@ -21495,3 +21495,10 @@ sealed, the queue said only that they differed. It now keeps the lines its own r
 number moved.
 
 0 of 19.
+
+## 2026-12-02 — Old relays escalated (S306p)
+
+When the date rolled, ten of main's own messages to the seats from 2026-11-10 had stood unanswered past the three-week
+limit, and the gates refused a push. They are marked escalated by name. About ninety more rows will age out within the
+week, most of them messages to main whose contents have since landed. The builder is preparing each one's disposition
+with its evidence, for main to check.

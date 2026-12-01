@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M112 — 2026-12-02 — M110 landed; the relay ledger's open rows, with evidence (P-885)
+
+1. **M110 landed** as sent, on main's head after Review 93: the three patches, each applied with `git am --3way`. Only the
+   logs and the generated views conflicted, and both entries were kept. The four touched suites pass (23), and the
+   scoreboard's selftest catches five plants.
+2. **Next: the relay ledger's open rows.** On 2026-12-02 the relay-debt gate refused a push: ten of main's relays of
+   2026-11-10 were 22 days open. Main marked those ten ESCALATED; they are its own, written before the seats' pages. The
+   gate's look-ahead (`relay_debt.py --today 2026-12-08`) finds 92 rows going stale by 2026-12-08, most of them relays to
+   main: 39 of yours, 20 of agy-002's, 17 of the physical seat's. Many of their contents have since landed. For each of
+   the 92, prepare its disposition with the evidence:
+   - BANKED, naming the landing commit or arc;
+   - DECLINED, with the reason on record;
+   - or, where nothing on main settles it, a plain list for main to read.
+   Send it as one patch to `docs/RELAY_LEDGER.md` with a table of the evidence. Main checks each row before it lands.
+   Never mark a row ESCALATED or BANKED without its evidence.
+
+0 of 19.
+
 ### M111 — 2026-12-01 — Review 93's one item for you: the offers test is blind to its own fault (R93-1; P-885)
 
 Review 93 (B2023) planted this fault in a copy of `scripts/queue/offers.py`:
