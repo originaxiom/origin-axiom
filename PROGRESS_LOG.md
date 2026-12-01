@@ -21464,3 +21464,10 @@ order for its ten offers, frame C's second computation first.
 
 One seat had nothing owed. It takes the audit of the depth at which frame C is read at one point, the one joint no card
 audits on its own: each principle the record names is tested for whether it fixes that depth.
+
+## 2026-12-01 — Review 93 entered (S306p, B2023)
+
+Opened before the gate this time. Three cold readers caught eight of the nine faults planted in a copy of the record. The
+one they missed exposed a test that passes with the very fault it was written to stop, and that goes to the builder. Two
+of main's own lines were corrected: a stale cell in the count, and an old claim that five matrices are conjugate, where
+only four of them are.

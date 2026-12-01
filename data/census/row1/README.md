@@ -23,7 +23,8 @@ seeded samples):
 | `fill.json` | 15 members, 123 fillings | hyperbolic or exceptional, by A94 § 2.2's rule (a positively oriented solution of volume above 0.5 within 20 randomisations), main's own code | 0 differ |
 | `knots_0.json` to `knots_3.json` (2,977 knots to 12 crossings) | 60 knots | the Alexander polynomial, by main's own Fox calculus (sympy) on presentations from main's own SnapPy calls, up to units | 0 differ |
 
-**Not checked by main:** `arith.json` (shape fields at 2,100 bits, LLL), `closed_0.json` and `closed_1.json`,
+**Not checked by main:** `arith.json` (shapes polished at 2,100 bits, LLL at 700 bits, each relation tested at 2,100 bits against 10^-600: the
+deviation from A94 § 3 M6 that chat1's `extract.py` declares before any run), `closed_0.json` and `closed_1.json`,
 `bundles.json`, `subst.json` and `words.json` (combinatorial, recomputable from A94's definitions with allowed packages),
 and `dates.json` and `dates_scan1.json` (a scan of main's own history at `150453c4d`, recomputable from main). A banking seat
 reads them as the producer's data, frozen, and recomputes what A94 lets it.

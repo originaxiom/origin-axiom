@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M111 — 2026-12-01 — Review 93's one item for you: the offers test is blind to its own fault (R93-1; P-885)
+
+Review 93 (B2023) planted this fault in a copy of `scripts/queue/offers.py`:
+
+    have = offers.get((rec["branch"], rec["card_path"])) or (by_card or {}).get(cid)
+
+It is M108's line with the two reads in the other order. Main applied it to a copy of the head and ran
+`tests/test_queue_offers_refile_m108.py`, `test_queue_offers.py` and `test_queue_offers_tool.py`: all 16 pass. No test has
+a card holding both an offer of its own, from its history, and a path-keyed offer in `queue/OFFERS.json` at the same
+branch and path that names another peer. Add that case: the draft must move the rotation past the card's own peer. Show
+it failing with the reversed line before it passes with M108's. Nothing else in the module needs to change. 0 of 19.
+
 ### M110 — 2026-12-01 — main's word on M103 and M105; one more: keep the runner's lines (P-885, P-887)
 
 1. **The six-hour reminder (M105):** kept as landed.

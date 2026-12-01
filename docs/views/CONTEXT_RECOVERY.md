@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1719 |
-| … PROVED | 1212 |
+| arcs with a verdict file | 1720 |
+| … PROVED | 1213 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
 | B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
 | B2021 | PROVED | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under eve…” |
 | B2020 | PROVED | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one m…” |
@@ -42,7 +43,6 @@
 | B2014 | PROVED | “LISTENING 28, THE SEATS' CLAIMS FOR EVERY RUNG CHECKED ON MAIN (PROVED for its checks; data-free): the six moves are two walks, W+ = L + X + R^-1 (the orbit of L under omega's exchange) and W- = R + L^-1 + X^-1, which c…” |
 | B2013 | PROVED | “REVIEW 87 ENTERED (PROVED, a process arc): three cold readers caught seven of the eight plants (the miss again a number inside a dated note, uncheckable from the reader's folder) and found real faults in all ten arcs re…” |
 | B2012 | PROVED | “LISTENING 27, THE BLIND RE-LISTEN COMPARED WITH THE RECORD (PROVED for its checks; data-free): of a blind listener's twenty observations four were on the record (B1989's five finite orbits found again independently), si…” |
-| B2011 | PROVED | “LISTENING 26, WHAT THE OTHER LISTENERS HEARD, CHECKED ON MAIN (PROVED for its checks; data-free): agy-exp's law Lambda(M) = sqrt(w + sqrt(w^2 - 4)), w = (1 + 4 cos(pi/M))/2, gives main's slowest decay at mod 27, 81, 125…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p REVIEW 93 ENTERED (B2023; P-885, P-886, P-887) (2026-12-01)”
 - “S306p AGY-002'S NEXT CARD: THE DEPTH, C10 (P-887) (2026-12-01)”
 - “S306p STEP 3 LED BY AGY WHILE THE PHYSICAL SEAT IS AWAY; CHAT1'S PEER QUEUE ORDERED (P-887, P-885) (2026-12-01)”
 - “S306p NINETEEN CARDS ROUTED TO SM3; MAIN'S WORD TO SM, CHAT1 AND THE BUILDER (P-885, P-887) (2026-12-01)”
@@ -60,11 +61,10 @@
 - “S306p Q0081 SETTLED RETURNED FOR ONE LABEL (P-885) (2026-12-01)”
 - “S306p Q0166'S HEAVY RERUN LANDED (P-885) (2026-12-01)”
 - “S306p ROW 1'S CENSUS DATA FROZEN ON MAIN (P-885, P-886; roadmap step 1) (2026-12-01)”
-- “S306p Q0146 (ROADMAP STEP 4) SETTLED RETURNED FOR ONE CONVENTION (P-885) (2026-12-01)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-01, S306p: REVIEW 92 ENTERED (B2022, PROVED, a process arc)).** Opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push. Three cold readers of the framework's landings M98 to M102, main's sixteen settlements, the frozen census, the third banking seat and the locked roadmap caught nine of nine plants. Two real faults in the queue's code go to the builder (M104: the listener's routes; a refile test that cannot fail); a stale count in main's roadmap plan is corrected. Anchor `aee35ccb3`. 0 of 19.”
+“LATEST (2026-12-01, S306p: REVIEW 93 ENTERED (B2023, PROVED, a process arc)).** Opened at the 26th merge since Review 92's anchor, before the gate. Three cold readers of the framework's landings M103 to M108, main's six settlements, the census frozen on main, the routes and the count's draft caught eight of nine plants. The missed plant shows the refile-offer test passing with the fault it was written for (M111 to the builder, R93-1). The count's stale root cell and B533's "all five" are corrected, and R90-3 is resolved. Anchor `d10e0bd11`. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

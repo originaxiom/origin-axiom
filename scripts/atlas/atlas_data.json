@@ -19059,6 +19059,25 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2023": {
+   "slug": "review 93 entered eight of nine plants caught a refile test blind to its own fault",
+   "motifs": [
+    "coupling"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B533",
+    "B618",
+    "V1",
+    "V2"
+   ],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B202": {
    "slug": "silver avariety",
    "motifs": [

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1719** |
-| words of findings prose | **1,582,568** |
-| test lock files referenced | **949** |
-| arcs carrying an authored verdict | **1719** (100.0 %) |
+| research arcs with findings | **1720** |
+| words of findings prose | **1,583,827** |
+| test lock files referenced | **950** |
+| arcs carrying an authored verdict | **1720** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1212 |
+| PROVED | 1213 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2022`** (852 words, 1 locks)  
-“REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the queue's code (the listener's routes; a refile test that cannot fail) and a stale count in main's roadmap plan, mended or sent to the builder”  
-`B2022_review_92_entered_nine_of_nine_plants_caught_the_settlements_the_roadmap_and_the_census_read/FINDINGS.md`
+**PROVED — `B2023`** (1136 words, 1 locks)  
+“REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with the fault it was written for (to the builder, M111); main's stale count cell and B533's 'all five' overstatement corrected”  
+`B2023_review_93_entered_eight_of_nine_plants_caught_a_refile_test_blind_to_its_own_fault/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

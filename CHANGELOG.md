@@ -1,5 +1,20 @@
 # Changelog
 
+## S306p REVIEW 93 ENTERED (B2023; P-885, P-886, P-887) (2026-12-01)
+
+- **Opened before the gate** at the 26th merge since Review 92's anchor; held head `d10e0bd11`; nine plants sealed,
+  SHA-256 `ad0b9a07c26a4a9548b1d8c95720617d3e19a68ca6e9dbadc312d6a52b4b994c` (published at
+  `frontier/B2023_.../verification/plants.json`).
+- **Three cold readers caught eight of nine.** The missed plant reversed the order of the two offer reads in
+  `scripts/queue/offers.py`. With it applied to a copy, all 16 offers tests pass, so the refile-offer test is blind to the
+  fault it was written for. M111 to the builder (R93-1).
+- **Corrected:**
+  - the count draft's root cell, which cited Q0119 as REPRODUCED after it was returned and refiled (now Q0168);
+  - B533's section 2, "all five matrices are GL(4, Z)-conjugate": type 4's matrix is 5 x 5. A dated correction says the
+    four 4 x 4 types are conjugate (R90-3, resolved).
+- **Made plainer:** the census README states the two precisions of `arith.json` (shapes at 2,100 bits, LLL at 700).
+- **The loop:** R92-1 met; R90-3 resolved; R91-3 carried. The six views are refreshed. The anchor is `d10e0bd11`.
+
 ## S306p AGY-002'S NEXT CARD: THE DEPTH, C10 (P-887) (2026-12-01)
 
 - **`docs/seats/agy-002.md` M86:** with its offers peered and its step 4 and 5 cards filed, agy-002 had nothing owed. It

@@ -868,3 +868,21 @@ Touched at Review 92 (its anchor `aee35ccb3`). **The window (`c2cedf651` to `aee
   being mended, and a stale count in the lead's own plan is corrected.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 93)
+
+Touched at Review 93 (its anchor `d10e0bd11`). **The window (`aee35ccb3` to `d10e0bd11`) holds:**
+- each claim now names the free choice or quantity it bears on, and the checks count claims by that effect; a checker's
+  rounding digits can be read as the bounds it tested, without changing its finding;
+- six split verdicts settled, each returned for one point, with every number reproduced; the lead's own claim on the
+  coset spaces withdrawn and refiled with its definitions written out, and rerun;
+- the extraction behind the census of the root frozen on the record, spot-checked with independent code;
+- the backlog of claims waiting for a second checker routed to a third checker;
+- the count's draft updated with twenty banked claims, none of which derives one of the nineteen. A dimension gate is
+  banked: the three-dimensional object supplies no fourth dimension and no chirality grading, and a four-dimensional
+  extension is priced as a choice;
+- **Review 93 (B2023):** three cold readers caught eight of nine planted faults. The missed one shows a test that passes
+  with the very fault it was written to stop, and it is being mended. A stale line in the count and an old overstatement
+  (B533: four of five matrices conjugate, not five) are corrected.
+
+Nothing is compared with data. 0 of 19.

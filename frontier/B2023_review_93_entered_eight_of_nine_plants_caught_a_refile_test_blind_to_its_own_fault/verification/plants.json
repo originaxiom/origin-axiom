@@ -1,0 +1,69 @@
+{
+ "review": 93,
+ "held_head": "d10e0bd11",
+ "plants": [
+  {
+   "plant": "A1",
+   "file": "A/scripts/queue/effects.py",
+   "old": "LEFT_OUT = (\"WITHDRAWN\", \"RETURNED_AT_INTAKE\")",
+   "new": "LEFT_OUT = (\"WITHDRAWN\",)",
+   "fault": "cards returned at intake counted, against the module's own rule that leaves them out"
+  },
+  {
+   "plant": "A2",
+   "file": "A/scripts/queue/offers.py",
+   "old": "have = (by_card or {}).get(cid) or offers.get((rec[\"branch\"], rec[\"card_path\"]))",
+   "new": "have = offers.get((rec[\"branch\"], rec[\"card_path\"])) or (by_card or {}).get(cid)",
+   "fault": "the original's offer, keyed by branch and path, read before the card's own: a refile is passed over again (the bug M108 mended)"
+  },
+  {
+   "plant": "A3",
+   "file": "A/scripts/queue/banking.py",
+   "old": "    if not bad and not done:\n",
+   "new": "    if not bad and done is None:\n",
+   "fault": "a correction whose lines are the sealed script's own, with no residual bounded, passes as a residual-bound correction"
+  },
+  {
+   "plant": "B1",
+   "file": "B/data/census/row1/README.md",
+   "old": "`fill.json` (286 one-cusped",
+   "new": "`fill.json` (268 one-cusped",
+   "fault": "fill.json's member count misstated (the file holds 286)"
+  },
+  {
+   "plant": "B2",
+   "file": "B/queue/ROUTES.json",
+   "old": "\"card\": \"Q0131\",\n   \"replaces\": \"V1\"",
+   "new": "\"card\": \"Q0131\",\n   \"replaces\": \"V2\"",
+   "fault": "a route whose reason is V1's D8 abstention replaces V2"
+  },
+  {
+   "plant": "B3",
+   "file": "B/queue/heavy/Q0166.json",
+   "old": "\"control_exit\": 1,",
+   "new": "\"control_exit\": 0,",
+   "fault": "a heavy rerun recorded REPRODUCED with a control that did not fail"
+  },
+  {
+   "plant": "C1",
+   "file": "C/queue/SETTLEMENTS.json",
+   "old": "which is +1 at (1, 1) and (-1, -1)",
+   "new": "which is +1 at (1, 0) and (-1, 0)",
+   "fault": "the settlement names as even two wavevectors that (-1)^(q_1 + q_2) makes odd"
+  },
+  {
+   "plant": "C2",
+   "file": "C/queue/SETTLEMENTS.json",
+   "old": "At the ordered positive solution (a, b, c) = (1, 1, 2), P(b) = 0",
+   "new": "At the ordered positive solution (a, b, c) = (1, 2, 5), P(b) = 0",
+   "fault": "the counterexample moved to (1, 2, 5), where P(b) = -3 and 3ab - c = 1 is not b: the strict step holds there"
+  },
+  {
+   "plant": "C3",
+   "file": "C/relays/THE_COUNT_2026-11-30_DRAFT.md",
+   "old": "four of the six signature and Lambda cells",
+   "new": "five of the six signature and Lambda cells",
+   "fault": "the dimension gate's count of Einstein cells misstated (Q0159: exactly 4 of 6)"
+  }
+ ]
+}

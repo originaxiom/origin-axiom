@@ -881,3 +881,18 @@ Touched at Review 92 (its anchor `aee35ccb3`). **The window (`c2cedf651` to `aee
 - **Owed from this window:** R92-1; R90-3 and R91-3 carried.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 93)
+
+Touched at Review 93 (its anchor `d10e0bd11`). **The window (`aee35ccb3` to `d10e0bd11`) holds:**
+- M103 to M108 landed: rule 4 in the queue and the effects count; B618's whole scan to the slow lane; the banking
+  worklist; the residual-bound correction and its two more cases; a post hoc peer grade; a refile offered by the round's
+  rule; Review 92's two mends;
+- main settled six splits RETURNED (Q0068, Q0116, Q0122, Q0128, Q0146, Q0081); main's Q0121 and Q0006 withdrawn and
+  carried by Q0166; Q0050, Q0118 and Q0166 rerun on the author's machine; row 1's census frozen on main (data/census/row1);
+  thirty routes to sm3; the count's draft updated (twenty banked cards, the dimension gate Q0159 priced);
+- **Review 93 (B2023):** eight of nine plants caught; the missed plant shows the refile-offer test blind to its fault
+  (M111 to the builder); the count's stale root cell and B533's "all five" corrected; R90-3 resolved;
+- **Owed from this window:** R93-1; R91-3 carried.
+
+Nothing is compared with data. 0 of 19.

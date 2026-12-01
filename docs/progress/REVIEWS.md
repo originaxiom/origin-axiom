@@ -9607,13 +9607,13 @@ first-parent line, 1 arc with a verdict (B2021), the seeded sample B2021; 0 seal
 0 hits; LAW_MAP +0 rows; no new unglossed word pair; 62 gates, each named by a test.
 
 ### Action items (Review 92)
-- [>] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C) [carried at Review 92, 2026-12-01: not yet read; its second carry]
-- [>] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C) [carried at Review 92, 2026-12-01: the trial's ledger has not opened]
-- [ ] R92-1: the builder's batch from Review 92 (M104): the listener's routes read through the round's reader and refusals; the refile test's loop case made to fail on a wrong answer; each confirmed by a failing test before it is mended (owner: the builder, then cc; source: B2022, reader A)
+- [x] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C) [carried at Review 92, 2026-12-01: not yet read; its second carry] [resolved at Review 93, 2026-12-01: type 4's matrix is 5 x 5, so 'all five' overstated; a dated correction in B533 says the four 4 x 4 types are conjugate (B2023)]
+- [>] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C) [carried at Review 92, 2026-12-01: the trial's ledger has not opened] [carried at Review 93, 2026-12-01: the trial's ledger has not opened; its second carry]
+- [x] R92-1: the builder's batch from Review 92 (M104): the listener's routes read through the round's reader and refusals; the refile test's loop case made to fail on a wrong answer; each confirmed by a failing test before it is mended (owner: the builder, then cc; source: B2022, reader A) [met at 42dbed62b, 2026-12-01: both mended, each confirmed by a failing test]
 
 **anchor-commit: `aee35ccb3`**
 
-## Review 93 (opened 2026-12-01)
+## Review 93 (entered 2026-12-01; B2023)
 
 - **held head:** `d10e0bd11`
 - **plants, SHA-256:** `ad0b9a07c26a4a9548b1d8c95720617d3e19a68ca6e9dbadc312d6a52b4b994c`
@@ -9634,3 +9634,25 @@ changed in the window with its tests; B, the frozen data, the routes, the offers
 main's prose: the settlements' reasons, the count's draft, the roadmap and main's messages. The trial's arcs and the plant
 ledger are not read.
 
+## In one minute
+- **Before the gate:** opened at the 26th merge since Review 92's anchor `aee35ccb3`, with room for its own landings.
+- **The readers:** three sessions of main's own model family that wrote none of it read a git-archive copy of
+  `d10e0bd11`, cut into three folders, with nine planted faults, each checked to apply exactly once before the seal.
+  **Eight of nine were caught,** and no clean part was reported as planted.
+- **The miss is a finding:** with plant A2 (the path-keyed offer read before the card's own) applied to a copy, all 16
+  offers tests pass. The refile-offer test cannot see the fault it was written for (R93-1, to the builder, M111).
+- **Main's own, corrected:** the count draft's root cell cited Q0119 as REPRODUCED after it was returned and refiled
+  (now Q0168). B533's "all five matrices are GL(4, Z)-conjugate" now says the four 4 × 4 types (R90-3, resolved).
+- **The loop:** R92-1 met; R90-3 resolved; R91-3 carried (its second carry).
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window aee35ccb3 to the opening's 18cbd7853, 27 commits on the first-parent line;
+- 1 arc with a verdict (B2022), which is the seeded sample;
+- 0 seals in the window; provenance 1,618 lines, 0 hits; LAW_MAP +0 rows; no new unglossed word pair;
+- 62 gates, each named by a test.
+
+### Action items (Review 93)
+- [>] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C) [carried at Review 92, 2026-12-01: the trial's ledger has not opened] [carried at Review 93, 2026-12-01: the trial's ledger has not opened; its second carry]
+- [ ] R93-1: the builder's batch from Review 93 (M111): an offers test with a card holding both its own offer and a path-keyed offer at the same branch and path, naming another peer, which fails when the path-keyed offer is read first; confirmed failing with the fault before it is mended (owner: the builder, then cc to land; source: B2023, plant A2's miss)
+
+**anchor-commit: `d10e0bd11`**
