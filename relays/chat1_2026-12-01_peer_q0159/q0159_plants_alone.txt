@@ -1,0 +1,14 @@
+DECISIVE: plant D0 alone, its check holds: False
+exit 1
+DECISIVE: plant D1 alone, its check holds: False
+exit 1
+DECISIVE: plant D2 alone, its check holds: False
+exit 1
+DECISIVE: plant D3 alone, its check holds: False
+exit 1
+DECISIVE: plant D4 alone, its check holds: False
+exit 1
+DECISIVE: plant D5 alone, its check holds: False
+exit 1
+DECISIVE: plant D6 alone, its check holds: False
+exit 1
