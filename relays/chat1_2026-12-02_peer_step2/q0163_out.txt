@@ -1,0 +1,13 @@
+DECISIVE: G0 main's six input files match their SHA-256s: True
+DECISIVE: G1 the frame against main's committed frame: 60 grid points, max |d ln| 1.4e-02; heights 6, 10, 22, 45, max |d ln| 0.0e+00: False
+  (information) move count: {'nodes': 949494, 'above 11': 0, 'grid': 1845, 'interp rms rel (max)': 0.02339410017383954, 'jackknife rel (max)': 0.0024060681105163785}
+  (information) area, the seat's error parts (max relative): {'low 24 vs 40': '3.3e-03', 'high 6 vs 10': '5.3e-03', 'bracket': '4.3e-03', 'x-dependence above 6': '5.4e-02'}
+  (information) W-|a (move count) against v2: |d ln| / tolerance per position ['0.05', '0.05', '0.07', '0.04', '0.06', '0.02', '0.02']
+  (information) W-|b (area) against v2: |d ln| / tolerance per position ['0.07', '0.11', '0.12', '0.10', '0.02', '0.07', '0.02']
+  (information) W+|a (move count) against v2: |d ln| / tolerance per position ['0.06', '0.01', '0.07', '0.03', '0.05', '0.03', '0.01']
+  (information) W+|b (area) against v2: |d ln| / tolerance per position ['0.10', '0.12', '0.12', '0.13', '0.10', '0.06', '0.04']
+DECISIVE: G2 the 28 values against BIG_RUN_VALUES_v2.json within B1937's tolerance: largest ratio 0.13: True
+DECISIVE: G3 against B1932's uncorrected file: move count largest ratio 0.07 (within), area largest ratio 2.84 (beyond): True
+DECISIVE: G4 the double-precision frame at Im tau = 20 against the extended one: max |d ln| 2.67e+01: True
+  (information) at Im tau = 45, the largest deviation from the cusp limits: W- 3.6e-07, W+ 7.2e-07
+DECISIVE: VERDICT: the card holds where this seat checks it (G0-G4): False; {'G0': True, 'G1': False, 'G2': True, 'G3': True, 'G4': True}
