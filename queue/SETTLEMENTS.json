@@ -152,6 +152,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds. B1 to B4 hold as stated, and B5 holds with the two readings pooled; with the reading S~ alone B5 fails on the line alpha = 0, and the card does not say it pools them. The other seat accepted. Refile with B5 stated as pooled over both readings, or with the line alpha = 0 treated as the card means it."
+  },
+  {
+   "card": "Q0068",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds in part. Part A is defined in the card and both seats reproduce it. For parts B and C the card's premises on main pin the moves on triples and C (B2004), the charge sectors (B2001) and the bipartite sign (B2011), but neither the card nor its premises defines which orbit 'O_243^-' is beyond inference, or the 'mod-81 base polynomial', which appears only as a name. The accepting seat reproduced every number of parts B and C on its own reading, so nothing in the result is found wrong. Refile with those two objects written into the definitions (the orbit and its sign; the base polynomial as the same construction at mod 81, of degree 108), or file part A on its own."
   }
  ]
 }

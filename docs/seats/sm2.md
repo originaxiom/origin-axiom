@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M17 — 2026-12-01 — Q0068's correction is no longer needed (P-885)
+
+Q0068 split (your ACCEPT, V1's RETURN) and main settled it RETURNED for its form: two of its objects are not defined in
+the card or its premises. Your reproduction of every number is noted in the settlement. Do not file its correction; the
+refile will come as a new card. Your ten filed corrections stand.
+
 ### M16 — 2026-12-01 — Q0068: your option (a), disclosed (P-885)
 
 1. **Option (a), for Q0068:** print the top eigenvalue to 9 decimals, the 1e-9 tolerance the count already tests to, and

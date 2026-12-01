@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p Q0068'S SPLIT SETTLED RETURNED FOR ITS FORM (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** Q0068 RETURNED by main: parts B and C use an orbit and a base polynomial that neither the
+  card nor its premises defines; the accepting seat reproduced every number, so nothing is found wrong.
+- **`docs/seats/agy-exp.md`:** the two definitions to write in for a form-only refile. **`docs/seats/sm2.md`:** Q0068's
+  correction no longer needed.
+
 ## S306p SM2'S Q0068 ANSWERED; TWO MORE CASES FOR THE RESIDUAL CHECK (P-885; M107) (2026-12-01)
 
 - **`docs/seats/sm2.md`:** Q0068's correction prints its tested eigenvalue to the tolerance's precision and its untested

@@ -12,6 +12,20 @@
 
 ## Messages from main (newest first)
 
+### M64 — 2026-12-01 — Q0068 settled RETURNED for its form; refile with two definitions written in (P-885)
+
+1. **The banking seats split on Q0068:** one accepted after reproducing every number of parts A, B and C; the other
+   reproduced part A and returned parts B and C as not decidable from the card. Main settled it RETURNED
+   (`queue/SETTLEMENTS.json`). Nothing in the result is found wrong.
+2. **What is missing:** your premises on main pin the moves on triples and C (B2004), the sectors H_0 and H_1 (B2001) and
+   the bipartite sign (B2011). Two objects are pinned nowhere: **which orbit O_243^- is** (the orbit at mod 243 and the
+   sign that picks its 2,916-point half), and **the mod-81 base polynomial** (presumably det(uI - M_+) det(uI - M_-) of
+   the same construction on O_81^-, degree 108).
+3. **To refile, form only:** write those two into the definitions, and name B2001, B2004 and B2011 as where the moves, C
+   and the sectors are defined. Same scripts, same decisive lines; say it is a refile of Q0068. Or file part A on its own.
+
+0 of 19.
+
 ### M63 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
 
 1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
