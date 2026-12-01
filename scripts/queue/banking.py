@@ -19,6 +19,11 @@ THE FILES, on each banking seat's own branch, under `relays/claims/banking/`:
   CORRECTION_<card>.json [ADDED 2026-11-29, main's M100] {card, verdict_sha256, script, reason}: a new script for the
                        sealed verdict, read when it names the sealed verdict, is sighted after it, passes the static
                        checks and, rerun, gives the sealed decisive lines; queue/README.md gives the rule.
+                       [ADDED 2026-12-01, main's M105] Or, a residual-bound correction: when the sealed lines print
+                       rounding residuals whose digits differ from machine to machine, the new script prints each
+                       residual as the bound the sealed script tested, and is compared line for line with the sealed
+                       script's own output on the runner: every token the same, except numbers whose absolute value is
+                       below the bound the new line prints at that place. The verdict's word cannot move.
 
 THE RUNNER'S CHECK of one verdict:
   - the verdict hashes to its seal, and is the seat's (its code and the card's id and commit);
@@ -105,6 +110,82 @@ def paths(cid):
 # exit) waited for ever. The correction names the sealed verdict by its SHA-256 and gives a new script for it; the verdict,
 # its decisive lines and its word stay as sealed.
 CORRECTION_KEYS = ("card", "reason", "script", "verdict_sha256")
+
+
+# ADDED 2026-12-01 (main's M105 point 2; sm2's proposal of 2026-11-29): a residual-bound correction. Eleven of sm2's sealed
+# verdicts print rounding residuals ("worst change 1.3e-15") whose digits depend on the CPU's vector kernels, so no rerun
+# on the runner gives the sealed hash, and a correction cannot either. Such a correction's new script prints each residual
+# as the bound its sealed script tested ("worst change 1e-12") and changes nothing else. The runner reruns the sealed
+# script and the new one and compares their decisive lines token by token: every token the same, except a number of the
+# sealed script's output whose absolute value is below the positive number the new line prints at that place. At least
+# one residual must be so bounded; the count of lines must be the sealed count. The verdict's word is the sealed one.
+# Two guards the builder adds, so that only a residual is bounded and the finding cannot move: a bound is below 1, and it
+# is a number the sealed script itself writes (the bound it tested: "worst < 1e-10"). Without them "n = 3" could be
+# printed as "n = 4", 3 being below 4.
+TOKEN = re.compile(r"([-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?j?)")
+
+
+def _tokens(line):
+    return [t for t in TOKEN.split(line) if t != ""]
+
+
+def _number(token):
+    try:
+        return complex(token) if TOKEN.fullmatch(token) else None
+    except ValueError:
+        return None
+
+
+def tested_bounds(source):
+    """the positive numbers below 1 that a script's text writes as literals: the bounds it can have tested"""
+    import ast
+    try:
+        tree = ast.parse(source)
+    except (SyntaxError, ValueError):
+        return set()
+    return {float(n.value) for n in ast.walk(tree) if isinstance(n, ast.Constant) and type(n.value) in (int, float)
+            and 0 < n.value < 1}
+
+
+def bound_problems(sealed_run, new_run, n_sealed, tested=None):
+    """([reasons], [each residual bounded, in words]): the residual-bound comparison of the sealed script's decisive lines
+    on the runner (sealed_run) with the new script's (new_run), both normalised as the rerun compares them. `tested`, the
+    sealed script's bounds (tested_bounds), when given, holds each bound to one of them"""
+    if len(sealed_run) != n_sealed:
+        return ["the sealed script prints %d decisive lines on the runner; the verdict seals %d"
+                % (len(sealed_run), n_sealed)], []
+    if len(new_run) != len(sealed_run):
+        return ["the new script prints %d decisive lines; the sealed script %d" % (len(new_run), len(sealed_run))], []
+    bad, bounded = [], []
+    for i, (a_line, b_line) in enumerate(zip(sealed_run, new_run), 1):
+        a, b = _tokens(a_line), _tokens(b_line)
+        if len(a) != len(b):
+            bad.append("line %d: the new line does not keep the sealed line's words and numbers in place" % i)
+            continue
+        for ta, tb in zip(a, b):
+            if ta == tb:
+                continue
+            x, bound = _number(ta), _number(tb)
+            if x is None or bound is None:
+                bad.append("line %d: %r is printed as %r, and only a number may be printed as its bound" % (i, ta, tb))
+            elif bound.imag != 0 or not 0 < bound.real < 1:
+                bad.append("line %d: %r is not a positive bound below 1" % (i, tb))
+            elif tested is not None and not any(abs(bound.real - t) <= 1e-12 * t for t in tested):
+                bad.append("line %d: the bound %s is not a number the sealed script writes, so not a bound it tested"
+                           % (i, tb))
+            elif not abs(x) < bound.real:
+                bad.append("line %d: %s is not below the bound %s" % (i, ta, tb))
+            else:
+                bounded.append("line %d: %s below %s" % (i, ta, tb))
+    if not bad and not bounded:
+        bad.append("no residual is printed as its bound: the new lines are the sealed script's own")
+    return bad, bounded
+
+
+def _hash_alone(res):
+    """true when a rerun ran, exited 0 and failed only on its decisive lines' count and hash"""
+    return bool(res.get("decisive")) and bool(res.get("reasons")) and all(
+        r.startswith("the decisive lines are ") for r in res["reasons"])
 
 
 def correction_problems(c, cid, seal_text):
@@ -313,6 +394,7 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
     # ADDED 2026-11-29 (main's M100 point 1): a correction, when the seat filed one, gives the script the verdict is
     # checked with, at the correction's commit; the verdict, its decisive lines and its word are the sealed ones
     script_commit, where = found["verdict"][0], "the verdict's commit"
+    sealed = v
     if found["correction"][0]:
         cname = "%sCORRECTION_%s.json" % (DIR, cid)
         try:
@@ -346,6 +428,29 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
     res = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix,
                    allow_static=allow_static)
     out["rerun"] = res
+    if res["status"] != "REPRODUCED" and out.get("corrected") and _hash_alone(res):
+        # ADDED 2026-12-01 (main's M105 point 2): a correction whose lines differ from the sealed ones is read as a
+        # residual-bound correction: the sealed script is rerun at the verdict's commit, and the new one is compared with
+        # it line for line
+        n_sealed = sealed["decisive"]["lines"]
+        src = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (found["verdict"][0], sealed["script"]["path"])],
+                             cwd=root, capture_output=True)
+        tested = tested_bounds(src.stdout.decode("utf-8", "replace")) if src.returncode == 0 else set()
+        a = RR.rerun(root, found["verdict"][0], PN._as_card({"script": sealed["script"], "decisive": sealed["decisive"]}),
+                     limit=limit, prefix=prefix, allow_static=allow_static, accept=lambda lines: [])
+        if a["status"] != "REPRODUCED":
+            return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), the "
+                                      "sealed script cannot be rerun on the runner to compare with: %s" % (
+                                          "; ".join(res["reasons"]), "; ".join(a["reasons"]) or a["status"])])
+        b = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix, allow_static=allow_static,
+                     accept=lambda lines: bound_problems(a["decisive_lines"], lines, n_sealed, tested)[0])
+        first, out["rerun"], res = res, b, b
+        if b["status"] == "REPRODUCED":
+            out["corrected"]["residual_bounds"] = bound_problems(a["decisive_lines"], b["decisive_lines"], n_sealed,
+                                                                 tested)[1]
+        elif b.get("decisive_lines") is not None:
+            return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), it does "
+                                      "not hold: %s" % ("; ".join(first["reasons"]), "; ".join(b["reasons"]))])
     if res["status"] != "REPRODUCED":
         # CHANGED 2026-11-29 (main's M99): a run that exited non-zero is refused with the rule it broke, said
         e = next((EXITED.search(r) for r in res["reasons"] if EXITED.search(r)), None)
@@ -354,6 +459,42 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
         return dict(out, reasons=["the seat's own run: %s" % ("; ".join(res["reasons"]) or res["status"])])
     out["ok"] = True
     return out
+
+
+# ADDED 2026-12-01 (main's M105 point 1): what a banking seat owes on a card at banking now, read from the round's sighting
+# log and its last check of the seat's verdict, the same for the round's count and the seat's listener. The banking seats
+# stood idle on about fifty cards: the listener reported new events only, so a card that went quiet (both seals in and no
+# verdict opened, or a verdict or correction refused) was never shown again.
+OWED = ("expectation", "seal", "verdict", "refused", "nothing")
+OWED_WORDS = {"expectation": "its expectation, then its seal (K3)", "seal": "its seal",
+              "verdict": "its verdict, to open now: both seals are in (K1)",
+              "refused": "a new correction, or main's word: its verdict is refused by the round"}
+
+
+def _seen(entries, branch, cid, kind):
+    name = paths(cid)[kind].rsplit("/", 1)[-1]
+    return any(e.get("what") == kind and e.get("branch") == branch and str(e.get("path", "")).rsplit("/", 1)[-1] == name
+               for e in entries)
+
+
+def owed(cid, entries, the_seats, v, check=None):
+    """(kind, words): what the seat at `v` of the_seats (V1 or V2, a route's substitute in its place) owes on the card now.
+    `check` is the round's last check of the card's verdicts ({V1: ..., V2: ...}, the card's checks file's "banking")"""
+    s, other = the_seats[v], the_seats["V2" if v == "V1" else "V1"]
+    if not _seen(entries, s["branch"], cid, "expect"):
+        return "expectation", OWED_WORDS["expectation"]
+    if not _seen(entries, s["branch"], cid, "seal"):
+        return "seal", OWED_WORDS["seal"]
+    if not _seen(entries, other["branch"], cid, "seal"):
+        return "nothing", "nothing now: its seal is in, and %s's is not" % other["code"]
+    if not _seen(entries, s["branch"], cid, "verdict"):
+        return "verdict", OWED_WORDS["verdict"]
+    g = (check or {}).get(v) if isinstance(check, dict) else None
+    if isinstance(g, dict) and g.get("ok"):
+        return "nothing", "nothing now: its verdict holds (%s)" % g.get("verdict")
+    if isinstance(g, dict) and g.get("reasons") and g["reasons"] != ["no verdict opened yet"]:
+        return "refused", "%s: %s" % (OWED_WORDS["refused"], "; ".join(map(str, g["reasons"]))[:900])
+    return "nothing", "nothing now: its verdict is sighted, and the round has not checked it yet"
 
 
 def outcome(rec, v1, v2, peer_other_family=None, the_seats=None):

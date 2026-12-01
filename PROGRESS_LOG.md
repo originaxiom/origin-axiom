@@ -21362,3 +21362,13 @@ should bank.
 The census card that roadmap step 1 waits on, and two others, had sat two days with no peer because the round's rule saw no
 live peer for them. Main offered them by hand and asked the builder to find why.
 
+## 2026-12-01 — The checking seats now see everything they owe, and a fair rule for tiny rounding digits (S306p)
+
+**What happened.** About fifty results sat waiting for the two checking seats, which believed nothing was waiting: their
+alarm only rang for new events, so a result that went quiet was never shown again. Each seat's alarm now lists every
+result it is checking and what it owes on each, every time it rings, and rings again while something is owed. Separately,
+some sealed checks printed rounding digits so small that they differ from one computer to another; such a check may now
+be filed again printing the tolerance it already tested in place of those digits, and is accepted only if every other
+word and number is the same.
+
+0 of 19.

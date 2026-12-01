@@ -341,6 +341,52 @@ def round_banking(seats_text, routes_text, cards, card_text):
     return the_seats, held
 
 
+# ADDED 2026-12-01 (main's M105 point 1): the banking seats stood idle on about fifty cards while their listeners said
+# nothing waited: the listener reported new events only, so a card that went quiet (both seals in and neither verdict
+# opened, or a verdict or correction the round refused) was never shown again. Every report now carries the seat's whole
+# banking worklist, each card with what is owed from the seat now (banking.owed, as the round counts it); a change in
+# what it owes wakes the seat, and so does a worklist that still owes something REMIND_HOURS after it was last shown.
+REMIND_HOURS = 6
+
+
+def worklist(cards, log_entries, code, banking, routes=None, check_of=None):
+    """[(card, V1 or V2, kind, words)]: every card at banking that the seat whose code is `code` banks (a route's
+    substitute in its seat's place), with what it owes now (banking.owed); `check_of(card)` gives the round's last check
+    of the card's verdicts"""
+    if not banking:
+        return []
+    BK = _banking()
+    items = []
+    for cid in sorted(cards):
+        if (cards[cid] or {}).get("status") != "AT_BANKING":
+            continue
+        seats = BK.seats_for(banking, (routes or {}).get(cid))
+        for v, s in sorted(seats.items()):
+            if s.get("code") == code:
+                kind, words = BK.owed(cid, log_entries, seats, v, check_of(cid) if check_of else None)
+                items.append((cid, v, kind, words))
+    return items
+
+
+def worklist_asks(items, now):
+    """{key: line}: what the worklist adds to what wakes the seat: the set of things it owes, keyed so that a change wakes
+    it, and so that the same set wakes it again once every REMIND_HOURS"""
+    owe = sorted((cid, kind) for cid, _v, kind, _w in items if kind != "nothing")
+    if not owe:
+        return {}
+    import hashlib
+    h = hashlib.sha256(json.dumps(owe).encode("utf-8")).hexdigest()[:16]
+    return {"worklist:%s:%d" % (h, int(now // (REMIND_HOURS * 3600))):
+            "you owe %d thing(s) at banking: your worklist is below" % len(owe)}
+
+
+def worklist_text(items):
+    lines = ["YOUR BANKING WORKLIST: every card at banking you bank, and what is owed from you now (%d card(s); %d owe "
+             "something):" % (len({c for c, *_ in items}), sum(1 for i in items if i[2] != "nothing"))]
+    lines += ["  %s (you are %s): %s" % (cid, v, words) for cid, v, kind, words in items]
+    return "\n".join(lines)
+
+
 def look_queue(seat, cwd, remote, peek):
     """(status, text, remember) for the queue's part: 0 and what is newly asked, 3 and nothing, 2 and why it could not look"""
     rc, codes_text, _ = git("show", "%s/main:queue/SEAT_CODES.json" % remote, cwd=cwd)
@@ -403,6 +449,16 @@ def look_queue(seat, cwd, remote, peek):
     except ValueError:
         branches = set()
     asks.update(notices_for(notices, cards, code, banking, branches, routes))
+    # ADDED 2026-12-01 (main's M105 point 1): the seat's whole banking worklist, printed with every report
+
+    def check_of(cid):
+        rc4, ck, _ = git("show", "%s:queue/checks/%s.json" % (ref, cid), cwd=cwd)
+        try:
+            return (json.loads(ck).get("banking") or {}) if rc4 == 0 else {}
+        except (ValueError, AttributeError):
+            return {}
+    items = worklist(cards, entries, code, banking, routes, check_of)
+    asks.update(worklist_asks(items, time.time()))
     mem = memory(cwd)
     state_file = mem / ("%s.queue.json" % seat)
     state, why = recall(state_file, {"shown": []})
@@ -412,11 +468,11 @@ def look_queue(seat, cwd, remote, peek):
     if not isinstance(shown, list):
         return 2, "the listener's memory cannot be read (%s): what it holds as shown is not a list" % state_file, None
     new = [k for k in sorted(asks) if k not in shown]
-    if not new:
-        return 3, "", None
+    if not new:                                     # main's M105: the worklist goes with a wake the page alone makes
+        return 3, (worklist_text(items) if items else ""), None
     rc, head, _ = git("rev-parse", "--short=9", ref, cwd=cwd)
     text = "THE QUEUE ASKS SOMETHING OF YOU (%s, your code %s, the queue's branch at %s):\n" % (seat, code, head) + \
-        "\n".join("  " + asks[k] for k in new)
+        "\n".join("  " + asks[k] for k in new) + ("\n" + worklist_text(items) if items else "")
     remembered = json.dumps({"shown": sorted(set(shown) | set(asks))})
     return 0, text, (None if peek else (lambda: state_file.write_text(remembered, encoding="utf-8")))
 
@@ -431,7 +487,9 @@ def look_seat_and_queue(seat, cwd, remote, peek):
         return s2, t2, None
     if s1 == 3 and s2 == 3:
         return 3, "", None
-    text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2 if s2 == 0 else "") if x)
+    # CHANGED 2026-12-01 (main's M105 point 1): a wake by the page alone carries the seat's banking worklist too. The line
+    # as it stood: text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2 if s2 == 0 else "") if x)
+    text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2) if x)
     both = [r for r in (r1 if s1 == 0 else None, r2 if s2 == 0 else None) if r]
     return 0, text, ((lambda: [r() for r in both]) if both else None)
 

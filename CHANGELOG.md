@@ -1,5 +1,22 @@
 # Changelog
 
+## S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)
+
+- **Found (the author):** about fifty cards at banking while the banking seats said nothing waited. The listener reported
+  new events only, so a card that went quiet (both seals in, no verdict opened; a refused verdict or correction) never
+  showed again; and eleven of sm2's verdicts print rounding residuals whose digits depend on the CPU, so the runner
+  cannot reproduce their hash.
+- **What a seat owes:** `banking.owed` says it for one card: an expectation, a seal, a verdict to open, a correction
+  (with the round's reason for the refusal), or nothing. The round's report counts the cards at banking by it, per seat.
+- **The listener:** every report carries the seat's whole banking worklist, a wake by the page alone included. A change
+  in what the seat owes wakes it, and a worklist still owing something wakes it again every six hours.
+- **A residual-bound correction:** a correction whose run fails only on its hash is compared line for line with the
+  sealed script's own run on the runner: every token the same except numbers below the bound the new line prints there.
+  Two guards of the builder's: a bound is below 1, and is a number the sealed script writes. At least one residual must be
+  bounded; the word stays as sealed; a plain correction is read as before, its reason kept first when both fail.
+- **The rerun** takes `accept`, judging the decisive lines in place of their hash, and returns them.
+- **The tests:** `tests/test_queue_banking_m105.py`, eight. Each of fourteen changes to the rules fails one.
+
 ## S306p THREE UNOFFERED CARDS OFFERED BY HAND; THE ROUND'S PEER LIST ASKED OF THE BUILDER (P-885) (2026-12-01)
 
 - **`queue/OFFERS.json`:** Q0119 and Q0136 to agy-002, Q0101 to chat1; the round's own rule had left them unoffered for

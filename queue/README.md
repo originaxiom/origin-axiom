@@ -75,6 +75,26 @@ when one ends otherwise (M90). A premise that another card refiles is never take
 place, following a chain of refiles to its last. The round's line says so: "waits on Q0121 (D6; Q0006 is refiled by
 Q0121, read in its place)". A premise withdrawn and not refiled still returns the card at intake.
 
+## The banking worklist, and a residual-bound correction (main's M105)
+
+**What a banking seat owes.** `banking.owed` says what a seat owes on a card at banking now, from the sighting log and
+the round's last check of its verdict: its expectation (then its seal), its seal, its verdict to open (both seals are in),
+a new correction or main's word (its verdict or correction was refused, with the round's reason), or nothing. Each round
+counts the cards at banking by it, per seat ("the banking queue by what each card waits on"), and each seat's listener
+prints the seat's whole worklist with every report, a wake by the page alone included. What the seat owes changing wakes
+it, and a worklist still owing something wakes it again every six hours (`REMIND_HOURS` in `scripts/seats/listen.py`).
+The banking seats had stood idle on about fifty cards: the listener reported new events only, so a card that went quiet
+was never shown again.
+
+**A residual-bound correction.** Some sealed decisive lines print rounding residuals ("worst change 1.3e-15") whose
+digits depend on the machine, so no rerun on the runner gives the sealed hash, and no correction can. The correction's
+new script prints each residual as the bound its sealed script tested ("worst change 1e-10") and changes nothing else.
+A correction whose run fails only on its lines' hash is read so: the runner reruns the sealed script at the verdict's
+commit and compares the two runs' decisive lines, token by token. Every token is the same, except a number of the sealed
+run whose absolute value is below the number the new line prints at that place; the bound is below 1 and is a number the
+sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
+the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
+
 ## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
 
 The roadmap the author locked on 2026-12-01 (docs/THE_ROADMAP_2026-12-01.md) asks each card to name the joint or row it

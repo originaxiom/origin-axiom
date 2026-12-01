@@ -726,6 +726,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     report += ["%s: it routes %s, and the queue holds no card %s" % (BK.ROUTES_REL, c, c) for c in sorted(routes)
                if c not in cards]
     all_seats = the_seats
+    owing = {}                                     # main's M105 point 1: (kind, seat) -> the cards it owes them on
     waiting = [cid for cid in order if cards[cid]["status"] == "AT_BANKING"]
     if waiting:
         report.append("the banking queue, in queue order (M64 item 13): " + ", ".join(waiting))
@@ -778,6 +779,12 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         else:
             report.append("%s at banking: %s" % (cid, "; ".join("%s: %s" % (v, "; ".join(g["reasons"]))
                                                              for v, g in sorted(got.items()) if not g["ok"])))
+        if rec["status"] == "AT_BANKING":
+            for v, s in sorted(the_seats.items()):
+                kind = BK.owed(cid, entries, the_seats, v, got)[0]
+                owing.setdefault((kind, "%s (%s)" % (s["code"], v)), []).append(cid)
+    if owing:
+        report.append(banking_count(owing))
     # main's M88: a seat's withdrawal of its own card, read on the card's own branch
     for cid in queue_order(cards):
         rec = cards[cid]
@@ -839,6 +846,22 @@ def _counted_text(qdir, root, rec, cid):
     """the card's text for the count: its copy on the queue's branch (main's M101), else the card at its sealed commit"""
     f = pathlib.Path(qdir, CLAIMS, "%s.md" % cid)
     return f.read_text(encoding="utf-8") if f.is_file() else _card_text(root, rec)
+
+
+def banking_count(owing):
+    """(main's M105 point 1) the round's line counting the cards at banking by what each waits on: for each seat, what it
+    owes and on which cards, and the cards on which it owes nothing now"""
+    cards = sorted({c for ids in owing.values() for c in ids})
+    parts = []
+    for kind in BK.OWED:
+        for seat in sorted(s for k, s in owing if k == kind):
+            ids = owing[(kind, seat)]
+            what = "owes nothing now on" if kind == "nothing" else "owes %s on" % (
+                "a verdict or correction the round refused" if kind == "refused" else
+                "its verdict, to open," if kind == "verdict" else "its %s" % kind)
+            parts.append("%s %s %d: %s" % (seat, what, len(ids), ", ".join(ids)))
+    return "the banking queue by what each card waits on (main's M105): %d card(s) at banking; %s" % (
+        len(cards), "; ".join(parts))
 
 
 def _script_path(root, rec):

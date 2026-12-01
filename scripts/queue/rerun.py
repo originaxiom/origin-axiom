@@ -161,9 +161,15 @@ def normalise(line):
     return NUMBER.sub(num, text)
 
 
+def decisive_lines(stdout):
+    """the decisive lines of an output, normalised as the rerun compares them (main's M105: a residual-bound correction
+    compares two runs' lines, not their hashes)"""
+    return [normalise(l) for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
+
+
 def decisive(stdout):
     """(the number of decisive lines, the first 16 hex of their normalised hash)"""
-    lines = [normalise(l) for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
+    lines = decisive_lines(stdout)
     blob = "".join(l + "\n" for l in lines).encode("utf-8")
     return len(lines), hashlib.sha256(blob).hexdigest()[:16]
 
@@ -599,9 +605,11 @@ def _checks(tmp, modes, script, want_hash, cmd, control):
     return bad, heavy, argv, cargv
 
 
-def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=False, heavy=False):
+def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=False, heavy=False, accept=None):
     """the result of rerunning one card at one commit: {status, reasons, ...}. `heavy` (main's M83) is the author's
-    machine running a heavy card, by the author's choice: no wrap, the caller's PATH, and sage or GAP allowed to run"""
+    machine running a heavy card, by the author's choice: no wrap, the caller's PATH, and sage or GAP allowed to run.
+    `accept` (main's M105), when given, judges the decisive lines in place of the card's count and hash: a function of
+    the normalised lines giving the reasons they fail, [] when they hold; the lines are returned as decisive_lines"""
     heavy_mode = heavy
     if heavy:
         prefix, allow_static = [], True
@@ -657,7 +665,10 @@ def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=F
         res["decisive"] = {"lines": n, "sha256": h}
         if rc != 0:
             res["reasons"].append("the decisive script exited with %d: %s" % (rc, err.strip().splitlines()[-1:] or ""))
-        if (n, h) != (int(d.group(1)), d.group(2)):
+        if accept is not None:                       # main's M105: the caller judges the lines
+            res["decisive_lines"] = decisive_lines(out)
+            res["reasons"] += accept(res["decisive_lines"])
+        elif (n, h) != (int(d.group(1)), d.group(2)):
             res["reasons"].append("the decisive lines are %d with hash %s; the card says %s with %s"
                                   % (n, h, d.group(1), d.group(2)))
         if res["reasons"]:                            # M64 item 6: what the run found decides before the control runs
