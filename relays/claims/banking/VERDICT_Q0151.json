@@ -1,0 +1,21 @@
+{
+  "card": "Q0151",
+  "card_commit": "4254bc19b4442e4e98c012dd4981b5ba62a4ce6c",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the card reproduces at k = 3, in my own exact recomputation (standard library, sympy, python-flint), which reads nothing of the producer's folder. E1: G_3 = <L, R> on O_27 has order 216, with C = R^-1 L in it. The card does not name its map G_3 -> S_3, but G_3 has exactly one surjection kernel onto S_3, of order 36, which fixes it. [G_3, G_3] has order 36, N_3 = kernel cap commutator has order 12, and Q_6 = O_27 / N_3 has 6 sites with |Fix(C)| = 3. |Fix_{O_27}(g)| = |Fix_{Q_6}(g)| on all 204 elements of G_3 \\ N_3 (the 48 with 3 fixed points are all conjugate to C or C^-1), and |Fix_{O_81}(g)| = |Fix_{Q_6}(g mod 27)| on all 1836 elements of G_4 \\ pi^-1(N_3). By Schreier-Sims, |G_5^ab| = |G_7^ab| = 2. |O_45|, |O_63|, |O_135| and |O_189| are the products of their factors' sizes. E2: W_tot = sum C^j (L + L^-1) C^-j as integer matrices on H_0 and on ker(1 + C + C^2), characteristic polynomials by flint, with charpoly(H_1) the square root of the H_ch one. The card's numbers need multiplicity-aware pairing: an irreducible f of multiplicity e in H_1 pairs min(e, e_0) copies, with e_0 the multiplicity of 2^d f(x/2) in H_0. With it: O_45 4 paired; O_63 8 paired, (x - 1)^2 (x + 1)^2 (x^2 - 2x - 1)(x^2 + 2x - 1); O_189 663 of 671 paired, 8 unpaired (x^2 +- x - 1 and x^2 +- x - 4, the first pair with one extra copy each in H_1); O_135 10 unpaired (two quadratics and two cubics). Each unpaired multiset equals Q_6 x O_p's factor by factor. Counted by presence only, O_189 would have 4 unpaired; the card's count is the multiplicity-aware one. Not computed: k > 3 (the card's Hensel argument; the character identity is checked at k = 4 too).",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0151_q6.py",
+    "sha256": "e1b4c2c5a8d6bc26",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0151_q6.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0151_q6.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "8499f03660c63b2b"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

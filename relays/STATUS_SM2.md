@@ -339,3 +339,4 @@ Q0121 (V1 on sm3/banking): both seals first sighted by the round of 2026-12-01T1
 Q0153, Q0154: both seals first sighted by the round of 2026-12-01T17:10Z; verdicts opened at 2026-12-01T17:12Z, each hashing to its seal.
 Q0122 (V1 on sm3/banking), Q0152: both seals first sighted by the round of 2026-12-01T17:33Z; verdicts opened at 2026-12-01T17:34Z, each hashing to its seal.
 Q0123, Q0127, Q0128, Q0135, Q0146 (V1 on sm3/banking): both seals first sighted by the round of 2026-12-01T17:51Z; verdicts opened at 2026-12-01T17:53Z, each hashing to its seal.
+Q0119, Q0151: both seals first sighted by the round of 2026-12-01T18:11Z; verdicts opened at 2026-12-01T18:14Z, each hashing to its seal.

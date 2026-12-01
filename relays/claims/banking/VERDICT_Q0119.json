@@ -1,0 +1,21 @@
+{
+  "card": "Q0119",
+  "card_commit": "d4f4c82947e61fcf3401bae1228f2c39d78c7447",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the census cannot be recomputed from the card within the rerun's allowed packages. Its numbers come from a SnapPy 3.3.2 / snappy_manifolds extraction and from knot tables to 12 crossings: 2977 Alexander polynomials, exceptional slopes, |d_K| of arithmetic members, dilatations. SnapPy is not an allowed package, and the decisive script checks the extraction's own files (K1 to K5) rather than computing the thirteen orderings. The definitions, domains, restrictions, pass rule and dating rule are A94 sections 2 to 6, sealed at dd9b784d8 on the producer's branch, not on main; the card gives only summaries of them. What main lets me check agrees with the card: - In main's frozen census, C5 (at most 5 tetrahedra) has 286 manifolds, the card's 'of 286'. - Under M1 (tetrahedra) and M2 (volume), m004 ties with m003: both have 2 tetrahedra and volume 2.02988321, and no other has fewer or less. So m004 is first but not alone without a restriction, and alone among those with H_1 = Z, as a knot complement in S^3 must be. - Dating, by hand against main's full history (unshallowed, 4687 commits to 150453c4d): main has a single root, 517783f2f ('Initialize the Origin Axiom canonical repository', 2026-05-22). It already names m004, so it is m004's deciding commit. It contains literal matches of 'orientable', 'knot complement', 'unimodular' and 'the sign'. 'Two letters' does not occur in it at all, and the card's dating 'proxies' are not defined, so that one cannot be checked. The card also speaks of main's 'two-root history' and an older root of 349 commits; at 150453c4d main reaches one root. Fix: put the extraction's table (the values per ordering and object) on main or on the card as data a banking seat can re-rank with allowed packages, with A94's rules stated on the card; then the ranks, tie classes, restriction subsets and dating can be decided.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0119_ties.py",
+    "sha256": "d2133e1907e1ba90",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0119_ties.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0119_ties.py --control"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "d7356864cd9ddb35"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
