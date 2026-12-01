@@ -1073,3 +1073,11 @@
 {"at": "2026-12-01T12:52:17Z", "branch": null, "card": "Q0158", "text": "Q0158 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-01T12:52:17Z", "branch": null, "card": "Q0141", "text": "Q0141 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T12:52:17Z; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T12:52:17Z", "branch": null, "card": "Q0143", "text": "Q0143 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T12:52:17Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0159", "text": "Q0159: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step7_dimension_gate_and_milne_cone_obstruction.md (found on its branch)"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0159", "text": "Q0159 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0159", "text": "Q0159 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0137", "text": "Q0137 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0137", "text": "Q0137 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0137.md on the queue's branch"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0137", "text": "Q0137 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0137", "text": "Q0137 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T13:20:48Z", "branch": null, "card": "Q0140", "text": "Q0140 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T13:20:48Z; no verdict may be opened yet (K1)"}

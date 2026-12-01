@@ -5,7 +5,7 @@
  "commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_e8_two_register_peripheral_kernel_law_refiled.md",
  "title": "Universal E_8 (Ss(16)) two-register peripheral kernel-collapse theorem across all 480 F_5-bases of F_25 and all 160 commuting BD_5 pairs (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-01T13:20:48Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at d3e4ca1af: extended, graded re-derived in part (covering none stated of the card's 1 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-01T13:20:48Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "c310aff5c415d1cd8a4582e1257e2cb8282e853c1ac382440c0ba0c6d0b714aa"
