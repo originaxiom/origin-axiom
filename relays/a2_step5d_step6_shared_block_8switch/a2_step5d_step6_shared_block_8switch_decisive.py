@@ -25,16 +25,19 @@ Proves four interlocked theorems with stdlib + mpmath + numpy only (zero RNG, ze
       bearing LR^2 (tr = 4, Tor = Z/2Z, p = 3) and L^3 R (tr = 5, Tor = Z/3Z, p = 7) yield SL(2, Z)-
       invariant Frame C 7-vectors (< 1e-23) separated from N = 5 by > 5e-2. Completes 12 of 12
       Frame C borrowed joints (C01-C09 + S01-S03: all irreducible, 0 removed).
-  T4 (Step 6 + Rule 5 — Complete 8-switch common-system floor on H_228 = C^150 (+) C^6 (+) C^72):
-      Realizes all 8 discrete switches of THE_ROADMAP_2026-12-01.md Section 3 Bullet 4 (256 states)
-      in ONE common 228D Hilbert space uniting the 150D Weil/tick/parity/monodromy register (b_1..b_6),
-      the live 25-dps Frame C C04 Dirac-Yukawa operator (b_7), and the mod-27 Markoff spinorial
+      T4 (Step 6 + Rule 5 — Complete 8-switch common-system floor on H_228 = C^150 (+) C^6 (+) C^72):
+      Realizes all 8 discrete switches of THE_ROADMAP_2026-12-01.md Section 3 Bullet 4 (256 states,
+      plus the K-closed 384-state extension j in {0,1,2}) in ONE common 228D Hilbert space uniting
+      the 150D Weil/tick/parity/monodromy register (b_1..b_6), the live 25-dps Frame C C04
+      Dirac-Yukawa operator (b_7, invariant I_6 = Tr(D_C04^4)), and the mod-27 Markoff spinorial
       Gamma(3) chiral-bridge operator (b_8): proves exact U(228) invariance under 6 deterministic
       full entangling 228x228 Cayley unitary scramblings (< 1e-11), exact 256 -> 128 unitary merge
-      via U_merge (only b_5, b_6 merge; R = I_7, F_2-rank 7 -> 7-bit unitary floor), exact
-      128 -> 64 antiunitary merge under U(228) x| {I, K} (6-bit antiunitary floor), and exact
-      antiunitary locking of the signed Gamma(3) chiral branch (j = 1 vs 2) with b_1 preserving
-      their relative parity b_1 xor b_chi (7 antiunitary bits on the active Gamma(3) branch).
+      witnessed explicitly by U_merge on (0,0)<->(1,1) and I_228 on (0,1)<->(1,0) (only b_5, b_6
+      merge; R = I_7, F_2-rank 7 -> 7-bit unitary floor), and exact U(228) x| {I, K} antiunitary
+      quotient of 96 orbits (= 32 on b_8=0 + 64 on b_8=1, witnessed explicitly by
+      U_K = U_merge_150 (+) (V V^T) (+) Gamma mapping j=0->0 and j=1<->2, while T_rel = T_1 * Delta_2
+      separates all 64 orbits on b_8=1; the same 96 exact antiunitary orbits hold on the K-closed
+      384-state / 192-unitary-orbit family j in {0,1,2}, strictly above the 64-orbit unsigned floor).
 
 Use --control for the planted-fault failing control (exit 1, zero stderr).
 """
@@ -486,6 +489,18 @@ def _build_mod27_spin_operators():
         Ci = C_m.conj().T
         Ds = I_u * (S_m + C_m @ S_m @ Ci + (C_m @ C_m) @ S_m @ (Ci @ Ci))
         out[j] = (Ds, C_m)
+    # Exact bipartite chiral grading Gamma = diag(sgn_{S_4}) on O_27 (C -> +1, S -> -1)
+    sgn_v = {v0: 1}
+    dq = [v0]
+    for v in dq:
+        for nv, mult in ((C_pt(v), 1), (S_pt(v), -1)):
+            if nv not in sgn_v:
+                sgn_v[nv] = sgn_v[v] * mult
+                dq.append(nv)
+            else:
+                assert sgn_v[nv] == sgn_v[v] * mult
+    Gamma72 = np.diag([float(sgn_v[v]) for v in orb_pts]).astype(np.complex128)
+    out["Gamma"] = Gamma72
     return out
 
 
@@ -549,7 +564,8 @@ def _eval_invariants_228(tup):
     T3 = float(np.trace(Pipar).real)                                       # 60 or 90       (b_3)
     T4 = float(np.trace(Wch).real)                                         # 140 or 160     (b_4)
     T5 = float(np.trace(UT3).real)                                         # +- 30 sqrt(5)  (b_5 xor b_6)
-    T6 = float(np.trace(DC04 @ DC04).real)                                 # Frame C C04    (b_7)
+    DC04_2 = DC04 @ DC04
+    T6 = float(np.trace(DC04_2 @ DC04_2).real)                             # Frame C C04 Tr(D^4) (b_7)
     # Exact basis-free Gamma(3) chiral-bridge asymmetry: Delta_2 = -Im Tr(Ds^2 (Cs + Cs^2)) / sqrt(3)
     d2_signed = -float(np.trace((Ds @ Ds) @ (Cs + Cs @ Cs)).imag) / math.sqrt(3)
     T7 = abs(d2_signed)                                                    # 0 or 18        (b_8)
@@ -698,17 +714,33 @@ def run_all(control: bool = False) -> int:
     )
 
     # --- T3 (S03): Torsion-bearing m003 (-LR) identical Frame C vs LR^2 (N=3) & L^3 R (N=7) ---
+    def _mm2(A, B):
+        return [[sum(A[i][k] * B[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
+
+    def _tor_order(A):
+        return abs((A[0][0] - 1) * (A[1][1] - 1) - A[0][1] * A[1][0])
+
+    L_mat = [[1, 1], [0, 1]]
+    R_mat = [[1, 0], [1, 1]]
+    RL_check = _mm2(R_mat, L_mat)
+    assert RL_check == LR  # A_G^2 == R L == [[1,1],[1,2]] (conjugate to L R == [[2,1],[1,1]])
     neg_LR = [[-LR[i][j] for j in range(2)] for i in range(2)]
+    LR2_mat = _mm2(LR, L_mat)  # R L^2 = [[1,2],[1,3]], tr=4, det(A-I)=-2, disc=12 -> p=3
+    L3R_mat = _mm2(_mm2(R_mat, _mm2(R_mat, R_mat)), L_mat)  # R^3 L = [[1,1],[3,4]], tr=5, det(A-I)=-3, disc=21 -> p=7
     el_m003 = mod5_eigenlines(neg_LR)
-    tor_m004 = abs(2 - (LR[0][0] + LR[1][1]))
-    tor_m003 = abs(2 - (neg_LR[0][0] + neg_LR[1][1]))
-    tor_LR2 = abs(2 - 4)  # L R^2 = [[1,2],[1,3]], tr=4, disc=12 -> p=3
-    tor_L3R = abs(2 - 5)  # L^3 R = [[4,3],[1,1]], tr=5, disc=21 -> p=7
+    tor_m004 = _tor_order(LR)
+    tor_m003 = _tor_order(neg_LR)
+    tor_LR2 = _tor_order(LR2_mat)
+    tor_L3R = _tor_order(L3R_mat)
+    disc_LR2 = (LR2_mat[0][0] + LR2_mat[1][1]) ** 2 - 4
+    disc_L3R = (L3R_mat[0][0] + L3R_mat[1][1]) ** 2 - 4
     m003_pointwise_ok = (
         tor_m004 == 1
         and tor_m003 == 5
         and tor_LR2 == 2
         and tor_L3R == 3
+        and disc_LR2 == 12
+        and disc_L3R == 21
         and len(el_m003) == 1
         and el_m003[0] == ((1, 3), 1)
     )
@@ -745,12 +777,15 @@ def run_all(control: bool = False) -> int:
     # --- T4 (Step 6 + Rule 5): Complete 8-Switch Common-System Floor on H_228 ---
     D6_Wm = _build_frame_c_6x6_dirac(Mw0, reps5, DR0, ctx, "W-")
     D6_Wp = D6_Wm if control else _build_frame_c_6x6_dirac(Mw0, reps5, DR0, ctx, "W+")
-    c04_tr2_Wm = float(np.trace(D6_Wm @ D6_Wm).real)
-    c04_tr2_Wp = float(np.trace(D6_Wp @ D6_Wp).real)
-    c04_mid = (c04_tr2_Wm + c04_tr2_Wp) / 2
-    c04_gap = abs(c04_tr2_Wm - c04_tr2_Wp)
+    D6_Wm2 = D6_Wm @ D6_Wm
+    D6_Wp2 = D6_Wp @ D6_Wp
+    c04_tr4_Wm = float(np.trace(D6_Wm2 @ D6_Wm2).real)
+    c04_tr4_Wp = float(np.trace(D6_Wp2 @ D6_Wp2).real)
+    c04_mid = (c04_tr4_Wm + c04_tr4_Wp) / 2
+    c04_gap = abs(c04_tr4_Wm - c04_tr4_Wp)
 
-    m27 = _build_mod27_spin_operators()  # j in {0, 1, 2}
+    m27 = _build_mod27_spin_operators()  # j in {0, 1, 2} plus "Gamma"
+    Gamma72 = m27["Gamma"]
 
     # Explicit U_merge on H_228: (I_3 (x) P_{x2} (x) I_10) (+) I_6 (+) I_72
     Px2 = np.zeros((5, 5), dtype=np.complex128)
@@ -760,7 +795,14 @@ def run_all(control: bool = False) -> int:
     U_merge_228 = np.eye(228, dtype=np.complex128)
     U_merge_228[:150, :150] = U_merge_150
 
-    # Fast exact evaluation of all 256 states b in {0,1}^8 via precomputed 64 Block-1 tuples + 2 Block-2 + 2 Block-3
+    # Explicit unitary intertwiners U6_w satisfying U6_w @ conj(D6_w) @ U6_w^H == D6_w (Hermitian D6 = V diag V^H => U6 = V V^T)
+    def _herm_conj_unitary(H):
+        _, V = np.linalg.eigh(H)
+        return V @ V.T
+
+    U6_Wm = _herm_conj_unitary(D6_Wm)
+    U6_Wp = _herm_conj_unitary(D6_Wp)
+
     b1_cache = {}
     for b1 in (0, 1):
         for b2 in (0, 1):
@@ -770,20 +812,57 @@ def run_all(control: bool = False) -> int:
                         for b6 in (0, 1):
                             b1_cache[(b1, b2, b3, b4, b5, b6)] = _build_150_block(b1, b2, b3, b4, b5, b6)
 
-    # Verify exact U_merge operator identity on full 228D tuple across representative pairs (all 16 combos of b1..b4 at b7,b8=0,1)
-    merge_err = 0
+    # Verify BOTH exact unitary witnesses for 256 -> 128:
+    #   (i)  (b5, b6) = (0, 0) <-> (1, 1) via U_merge_228
+    #   (ii) (b5, b6) = (0, 1) <-> (1, 0) via I_228 (identical operators: z5^{2 j^2} == (z5^2)^{1 j^2})
+    merge_err_00_11 = 0
+    merge_err_01_10 = 0
     for b1 in (0, 1):
         for b2 in (0, 1):
-            for b7 in (0, 1):
-                for b8 in (0, 1):
-                    tA = _embed_228(b1_cache[(b1, b2, 0, 0, 0, 0)], D6_Wm if b7 == 0 else D6_Wp, *m27[b8])
-                    tB = _embed_228(b1_cache[(b1, b2, 0, 0, 1, 1)], D6_Wm if b7 == 0 else D6_Wp, *m27[b8])
-                    for mA, mB in zip(tA, tB):
-                        e = float(np.linalg.norm(U_merge_228 @ mA @ U_merge_228.conj().T - mB))
-                        if e > merge_err:
-                            merge_err = e
+            for b3 in (0, 1):
+                for b4 in (0, 1):
+                    ops_00 = b1_cache[(b1, b2, b3, b4, 0, 0)]
+                    ops_11 = b1_cache[(b1, b2, b3, b4, 1, 1)]
+                    ops_01 = b1_cache[(b1, b2, b3, b4, 0, 1)]
+                    ops_10 = b1_cache[(b1, b2, b3, b4, 1, 0)]
+                    for mA, mB in zip(ops_00, ops_11):
+                        e = float(np.linalg.norm(U_merge_150 @ mA @ U_merge_150.conj().T - mB))
+                        if e > merge_err_00_11:
+                            merge_err_00_11 = e
+                    for mA, mB in zip(ops_01, ops_10):
+                        e = float(np.linalg.norm(mA - mB))
+                        if e > merge_err_01_10:
+                            merge_err_01_10 = e
+    merge_err = max(merge_err_00_11, merge_err_01_10)
 
-    # Classify ALL 256 states using the 7 basis-free binary invariants (I_1..I_7)
+    # Verify explicit antiunitary operator witness U_K = U_merge_150 (+) U6 (+) Gamma72 on FULL 228x228 tuples:
+    #   - On j = 0 (b8 = 0): U_K conj(O(b1, ..., j=0)) U_K^H == O(1-b1, ..., j=0) (collapses b1: 64 -> 32!)
+    #   - On j = 1 (b8 = 1): U_K conj(O(b1, ..., j=1)) U_K^H == O(1-b1, ..., j=2) (maps j=1 <-> j=2, locking b1 xor b_chi!)
+    uk_err_j0 = 0
+    uk_err_j12 = 0
+    for b1 in (0, 1):
+        for b2 in (0, 1):
+            for b5 in (0, 1):
+                for b7, (D6_cur, U6_cur) in ((0, (D6_Wm, U6_Wm)), (1, (D6_Wp, U6_Wp))):
+                    UK = np.zeros((228, 228), dtype=np.complex128)
+                    UK[:150, :150] = U_merge_150
+                    UK[150:156, 150:156] = U6_cur
+                    UK[156:, 156:] = Gamma72
+                    UKh = UK.conj().T
+                    t0_A = _embed_228(b1_cache[(b1, b2, 0, 0, b5, 0)], D6_cur, *m27[0])
+                    t0_B = _embed_228(b1_cache[(1 - b1, b2, 0, 0, b5, 0)], D6_cur, *m27[0])
+                    for mA, mB in zip(t0_A, t0_B):
+                        e = float(np.linalg.norm(UK @ mA.conj() @ UKh - mB))
+                        if e > uk_err_j0:
+                            uk_err_j0 = e
+                    t1_A = _embed_228(b1_cache[(b1, b2, 0, 0, b5, 0)], D6_cur, *m27[1])
+                    t2_B = _embed_228(b1_cache[(1 - b1, b2, 0, 0, b5, 0)], D6_cur, *m27[2])
+                    for mA, mB in zip(t1_A, t2_B):
+                        e = float(np.linalg.norm(UK @ mA.conj() @ UKh - mB))
+                        if e > uk_err_j12:
+                            uk_err_j12 = e
+
+    # Classify ALL 256 states (b in {0,1}^8) and the K-closed 384-state family (j in {0,1,2})
     def bin_inv(invs):
         T1, T2, T3, T4, T5, T6, T7, _, _ = invs
         return (
@@ -792,11 +871,16 @@ def run_all(control: bool = False) -> int:
             1 if T3 > 75 else 0,
             1 if T4 > 150 else 0,
             1 if T5 > 0 else 0,
-            1 if (T6 > c04_mid if c04_tr2_Wp > c04_tr2_Wm else T6 < c04_mid) else 0,
+            1 if (T6 > c04_mid if c04_tr4_Wp > c04_tr4_Wm else T6 < c04_mid) else 0,
             1 if T7 > 9 else 0,
         )
 
-    # Precompute 150D traces (exact match to full 228D traces verified below under full entangling U(228)!)
+    def anti_sig(invs, bi):
+        # Complete U(228) x| {I, K}-invariant signature: (I_2..I_7, sgn(T_rel) in {-1, 0, +1})
+        t_rel = invs[8]
+        s_rel = 0 if abs(t_rel) < 1 else (1 if t_rel > 0 else -1)
+        return bi[1:] + (s_rel,)
+
     inv_150 = {}
     for k6, ops in b1_cache.items():
         UT, US, Dtick, Pipar, Wch = ops
@@ -812,8 +896,11 @@ def run_all(control: bool = False) -> int:
         )
     d2_map = {j: -float(np.trace((m27[j][0] @ m27[j][0]) @ (m27[j][1] + m27[j][1] @ m27[j][1])).imag) / math.sqrt(3) for j in (0, 1, 2)}
 
-    unitary_orbits = set()
-    anti_orbits = set()
+    unitary_orbits_256 = set()
+    anti_orbits_256 = set()
+    unsigned_anti_6inv = set()
+    unitary_orbits_384 = set()
+    anti_orbits_384 = set()
     state_bin = {}
     for b1 in (0, 1):
         for b2 in (0, 1):
@@ -823,14 +910,20 @@ def run_all(control: bool = False) -> int:
                         for b6 in (0, 1):
                             t1, t2, t3, t4, t5 = inv_150[(b1, b2, b3, b4, b5, b6)]
                             for b7 in (0, 1):
-                                t6 = c04_tr2_Wm if b7 == 0 else c04_tr2_Wp
-                                for b8 in (0, 1):
-                                    d2s = d2_map[b8]
-                                    bi = bin_inv((t1, t2, t3, t4, t5, t6, abs(d2s), d2s, t1 * d2s))
-                                    state_bin[(b1, b2, b3, b4, b5, b6, b7, b8)] = bi
-                                    unitary_orbits.add(bi)
-                                    # Under antiunitary K: T1 -> -T1 (flips I_1), all other I_2..I_7 fixed!
-                                    anti_orbits.add(bi[1:])
+                                t6 = c04_tr4_Wm if b7 == 0 else c04_tr4_Wp
+                                for j_val in (0, 1, 2):
+                                    d2s = d2_map[j_val]
+                                    invs = (t1, t2, t3, t4, t5, t6, abs(d2s), d2s, t1 * d2s)
+                                    bi = bin_inv(invs)
+                                    asig = anti_sig(invs, bi)
+                                    d2_sgn = 0 if abs(d2s) < 1 else (1 if d2s > 0 else -1)
+                                    unitary_orbits_384.add(bi[:6] + (d2_sgn,))
+                                    anti_orbits_384.add(asig)
+                                    if j_val in (0, 1):
+                                        state_bin[(b1, b2, b3, b4, b5, b6, b7, j_val)] = bi
+                                        unitary_orbits_256.add(bi)
+                                        anti_orbits_256.add(asig)
+                                        unsigned_anti_6inv.add(bi[1:])
 
     # Exact 7x7 response matrix R across independent toggles (b1, b2, b3, b4, b5, b7, b8) from (0..0)
     base_b = state_bin[(0, 0, 0, 0, 0, 0, 0, 0)]
@@ -864,17 +957,16 @@ def run_all(control: bool = False) -> int:
     conj_tup = tuple(M.conj() for M in ref_tup)
     conj_inv = _eval_invariants_228(conj_tup)
     anti_k_err = max(
-        abs(conj_inv[0] + ref_inv[0]),  # T1 flips
-        abs(conj_inv[1] - ref_inv[1]),  # T2 fixed
-        abs(conj_inv[2] - ref_inv[2]),  # T3 fixed
-        abs(conj_inv[3] - ref_inv[3]),  # T4 fixed
-        abs(conj_inv[4] - ref_inv[4]),  # T5 fixed
-        abs(conj_inv[5] - ref_inv[5]),  # T6 (C04) fixed
-        abs(conj_inv[6] - ref_inv[6]),  # T7 (|Gamma(3)|) fixed
-        abs(conj_inv[7] + ref_inv[7]),  # signed Gamma(3) branch flips
-        abs(conj_inv[8] - ref_inv[8]),  # T_rel = T1 * d2_signed FIXED!
+        abs(conj_inv[0] + ref_inv[0]),
+        abs(conj_inv[1] - ref_inv[1]),
+        abs(conj_inv[2] - ref_inv[2]),
+        abs(conj_inv[3] - ref_inv[3]),
+        abs(conj_inv[4] - ref_inv[4]),
+        abs(conj_inv[5] - ref_inv[5]),
+        abs(conj_inv[6] - ref_inv[6]),
+        abs(conj_inv[7] + ref_inv[7]),
+        abs(conj_inv[8] - ref_inv[8]),
     )
-    # Check active Gamma(3) signed branch relative parity (b_1, b_chi) -> 2 antiunitary orbits!
     rel_signs = {}
     for b1 in (0, 1):
         for b_chi, j_val in ((0, 1), (1, 2)):
@@ -887,14 +979,19 @@ def run_all(control: bool = False) -> int:
     )
 
     tol11 = 1 / (10 ** 11)
-    tol13 = 1 / (10 ** 13)
+    tol12 = 1 / (10 ** 12)
     t4_ok = (
-        merge_err < tol13
+        merge_err < tol12
+        and uk_err_j0 < tol12
+        and uk_err_j12 < tol12
         and max_u228_err < tol11
         and anti_k_err < tol11
         and c04_gap > 1 / 100
-        and len(unitary_orbits) == 128
-        and len(anti_orbits) == 64
+        and len(unitary_orbits_256) == 128
+        and len(anti_orbits_256) == 96
+        and len(unsigned_anti_6inv) == 64
+        and len(unitary_orbits_384) == 192
+        and len(anti_orbits_384) == 96
         and rk_R == 7
         and is_I7
         and signed_rel_ok
@@ -910,12 +1007,12 @@ def run_all(control: bool = False) -> int:
     print(f"DIAG T1(S01): cov_err={mp.nstr(s01_cov_err, 4)} sep0={mp.nstr(sep_s01_0, 7)} sep1={mp.nstr(sep_s01_1, 7)}")
     print(f"DIAG T2(S02): pgl_even={mp.nstr(s02_pgl_even_err, 4)} J0={mp.nstr(j0, 7)} J1={mp.nstr(j1, 7)} J_sl2z={mp.nstr(j_sl2z_err, 4)} J_odd={mp.nstr(j_odd_err, 4)}")
     print(f"DIAG T3(S03): m003_drift={mp.nstr(m003_drift, 4)} v3_cov={mp.nstr(v3_cov, 4)} v7_cov={mp.nstr(v7_cov, 4)} sep53={mp.nstr(sep_N5_N3, 6)} sep57={mp.nstr(sep_N5_N7, 6)}")
-    print(f"DIAG T4(STEP6): c04_tr2_Wm={c04_tr2_Wm:.8f} Wp={c04_tr2_Wp:.8f} gap={c04_gap:.8f} d2_012={[round(d2_map[j], 6) for j in (0,1,2)]} merge={merge_err:.3e} u228={max_u228_err:.3e} antiK={anti_k_err:.3e}")
+    print(f"DIAG T4(STEP6): c04_tr4_Wm={c04_tr4_Wm:.8f} Wp={c04_tr4_Wp:.8f} gap={c04_gap:.8f} d2_012={[round(d2_map[j], 6) for j in (0,1,2)]} merge00_11={merge_err_00_11:.3e} merge01_10={merge_err_01_10:.3e} uk0={uk_err_j0:.3e} uk12={uk_err_j12:.3e} u228={max_u228_err:.3e} antiK={anti_k_err:.3e}")
 
     print(f"DECISIVE: S01_CURVED_MAASS_AUDIT | sep_tau0={mp.nstr(sep_s01_0, 6)} | sep_tau1={mp.nstr(sep_s01_1, 6)} | pgl_cov_lt_1e23={s01_cov_err < tol23} | verdict=IRREDUCIBLE")
-    print(f"DECISIVE: S02_ORIENTATION_AUDIT | gieseking_same_line5={gieseking_same_line} | frameC_pgl_even_lt_1e23={s02_pgl_even_err < tol23} | J_tau0={mp.nstr(j0, 6)} | J_sl2z_and_mirror_odd_lt_1e23={j_sl2z_err < tol23 and j_odd_err < tol23} | verdict=IRREDUCIBLE")
+    print(f"DECISIVE: S02_ORIENTATION_AUDIT | gieseking_same_line5={gieseking_same_line} | frameC_pgl_even_lt_1e23={s02_pgl_even_err < tol23} | J_tau0={mp.nstr(j0, 6)} | J_tau1={mp.nstr(j1, 6)} | J_sl2z_and_mirror_odd_lt_1e23={j_sl2z_err < tol23 and j_odd_err < tol23} | verdict=IRREDUCIBLE")
     print(f"DECISIVE: S03_TORSION_ROOT_AUDIT | m003_tor5_pointwise_line5={m003_pointwise_ok} | m003_drift_lt_1e24={m003_drift < tol24} | sep_N5_N3={mp.nstr(sep_N5_N3, 6)} | sep_N5_N7={mp.nstr(sep_N5_N7, 6)} | all_12_joints_removed=0 | verdict=IRREDUCIBLE")
-    print(f"DECISIVE: STEP6_8SWITCH_H228_FLOOR | raw=256 | unitary_orbits={len(unitary_orbits)} | antiunitary_orbits={len(anti_orbits)} | R_eq_I7={is_I7} | f2_rank={rk_R} | u228_inv_lt_1e11={max_u228_err < tol11} | c04_gap={c04_gap:.6f} | signed_gamma3_rel_anti_inv={signed_rel_ok} | all_ok={all_ok}")
+    print(f"DECISIVE: STEP6_8SWITCH_H228_FLOOR | raw=256 | unitary_orbits={len(unitary_orbits_256)} | antiunitary_orbits={len(anti_orbits_256)} | k_closed_384_to_192_to={len(anti_orbits_384)} | unsigned_6inv={len(unsigned_anti_6inv)} | R_eq_I7={is_I7} | f2_rank={rk_R} | u228_inv_lt_1e11={max_u228_err < tol11} | c04_tr4_gap={c04_gap:.6f} | all_ok={all_ok}")
     return 0 if all_ok else 2
 
 

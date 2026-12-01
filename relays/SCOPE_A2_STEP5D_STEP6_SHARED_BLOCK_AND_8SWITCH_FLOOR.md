@@ -48,3 +48,12 @@
 
 ### Failing Control (`--control`)
 - Replaces modular $E_2^*$ in `T1` by non-modular $E_2$ (violating `SL(2,Z)` `S`-invariance `> 1e-2`) AND locks `b_7 = 0` in `T4` (collapsing unitary $\mathbb{F}_2$-rank from `7` to `6`), exiting `1` with `0` stderr.
+
+---
+
+## Cold-Room Referee Remediation Addendum (`v2`, strictly disclosed)
+The independent 30-dps Cold-Room Zero-Trust Referee (`9d3a3b7f02b6263d`, `VERDICT: FAIL` on `v1`) caught four genuine issues, all corrected in `v2`:
+1. **Exact $U(228) \rtimes \{I, K\}$ antiunitary orbit count is `96` (`32 + 64`), NOT `64`:** On `b_8 = 0` ($\tilde{B}_0$), explicit antiunitary witness $U_K = U_{\text{merge}}^{(150)} \oplus (V V^T) \oplus \Gamma_{72}$ collapses `b_1` (`64 -> 32` orbits). On `b_8 = 1` ($\tilde{B}_1$), complex conjugation maps $\tilde{B}_1 \leftrightarrow \tilde{B}_2$ (not $\tilde{B}_1 \to \tilde{B}_1$), and the basis-free antiunitary invariant $T_{\text{rel}} = T_1 \cdot \Delta_2 \in \{\pm 1558.85\}$ keeps all `64` orbits on `b_8 = 1` distinct — giving **`96 = 32 + 64` exact antiunitary orbits** on both the 256-state family and the $K$-closed 384-state / 192-unitary-orbit family (`j in {0, 1, 2}`), strictly exceeding the 64-orbit unsigned 6-invariant lower bound (`(I_2..I_7)`).
+2. **Complete unitary witness pair for `256 -> 128`:** `(b_5, b_6) = (0, 0) <-> (1, 1)` is witnessed by `U_merge`, while `(0, 1) <-> (1, 0)` consists of identical operators witnessed by **`I_228`** (both verified across all 128 pairs to `< 1e-12`).
+3. **`T2` threshold at $\tau_1$:** `|J(tau_1)| = 8.16408e-6` is 27 orders of magnitude above the `10^{-33}` mirror-axis zero (`|J(tau_0)| = 6.498e-5 > 1e-5`, OOS `|J(tau_2)| = 3.643e-5 > 1e-5`), so `v2` sets `|J(tau_1)| > 1e-6` explicitly.
+4. **Exact `I_6 = Tr(D_C04^4)` & explicit `T3` matrices:** `v2` restores `I_6 = Tr(D_C04^4)` (`gap = 0.026116 > 1e-2`) and computes all `T3` torsion orders `|det(A - I)|` directly from explicit $2\times 2$ integer matrices (`L, R, LR, -LR, LR^2, L^3 R`).
