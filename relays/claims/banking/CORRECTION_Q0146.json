@@ -1,0 +1,11 @@
+{
+ "card": "Q0146",
+ "verdict_sha256": "01826d0144a78e956636058c5805fe1ae81da3e4646090f6a476c2655da4ba7c",
+ "script": {
+  "path": "relays/sm3_bank/Q0146/check_c1.py",
+  "sha256": "3ab56d146b006d9d",
+  "run_as": "python3 relays/sm3_bank/Q0146/check_c1.py",
+  "control": "python3 relays/sm3_bank/Q0146/check_c1.py --control"
+ },
+ "reason": "The sealed script read the census with git show origin/main:..., which the round's checkout cannot resolve, so its run exited 1. The corrected script reads the same file (SHA-256 217e996c..., checked) at main's path data/census/, now also on this branch, and falls back to git otherwise; nothing else changes, and its decisive lines are the sealed verdict's (7 lines, f6d3c340a0b7c346)."
+}
