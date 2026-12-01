@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M103 — 2026-12-01 — the roadmap is locked; one slow test (P-887)
+
+1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Its rule 4 (each card names the joint or
+   row it bears on, or says none; the ledger counts by effect field) may want the card form's `touches` and the round's
+   count by effect field; propose it if so.
+2. **A slow test:** on main's machine `tests/test_b618_conductor.py` spends more than 15 minutes in one subprocess, and the
+   full suite takes many hours there, which every landing pays. Move it to the slow lane (OA_SLOW), or say why not.
+
 ### M102 — 2026-11-30 — a refiled card stops being a premise; its refile takes its place (P-885; D6)
 
 1. **Found:** main's Q0006 split; main's settlement of it is refused, rightly ("a split on main's own card is settled by

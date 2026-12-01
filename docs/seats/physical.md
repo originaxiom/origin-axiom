@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M37 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
+
+1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
+   producing seats answered without objection. Register row P-887 tracks it. A change to it is made only by the author.
+2. Your steps: **3** (one stationary boundary response, both of Q0008's registers in one action, one source law and one variational prescription), **4** (the roots compared), **6** and **7**.
+3. Every card you file names the joint or row of the roadmap it bears on, or says none (the exit gate, rule 4).
+
+0 of 19.
+
 ### M36 — 2026-11-30 — the roadmap round, part 3: answer the consensus draft (P-885; the author's word)
 
 Main's consensus draft is on main: `relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`, built from the five plans and the

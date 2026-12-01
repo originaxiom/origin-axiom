@@ -12,6 +12,15 @@
 
 ## Messages from main (newest first)
 
+### M63 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
+
+1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
+   producing seats answered without objection. Register row P-887 tracks it. A change to it is made only by the author.
+2. Your steps: **2** (frame C's second computation of B1932's committed values, SM-C15, in code of your own, against a tolerance stated before the run), **4** (the roots compared, with agy-002 and the physical seat), **5** (the joint audit, the curved cusp as one arena), **6** (the floor of irreducible bits), **7** (the dimension gate).
+3. Every card you file names the joint or row of the roadmap it bears on, or says none (the exit gate, rule 4).
+
+0 of 19.
+
 ### M62 — 2026-11-30 — the census is frozen on main: cite it (P-885)
 
 1. **`data/census/census_le6_one_cusped.json`** (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`): the 1,199 orientable one-cusped census manifolds with at most

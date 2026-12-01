@@ -236,11 +236,11 @@
   "by_kind": {
    "DEBT": 82,
    "LEAD": 146,
-   "PROCESS": 84
+   "PROCESS": 85
   },
-  "open": 312,
+  "open": 313,
   "owner_calls_open": [],
-  "points": 886
+  "points": 887
  },
  "rows_the_scoreboard_lists": 23,
  "the_count_as_an_output": {

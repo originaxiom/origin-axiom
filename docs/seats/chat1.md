@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M100 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
+
+1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
+   producing seats answered without objection. Register row P-887 tracks it. A change to it is made only by the author.
+2. Your steps: **1** (cold-read main's ledger, `relays/THE_COUNT_2026-11-30_DRAFT.md`, and the S03 computation on the rescued orderings), **5** (hostile reader of the joint audit), **6** (state the class of principles), **7** (cold reader). Not step 2: you are exposed to frame C's outputs.
+3. Every card you file names the joint or row of the roadmap it bears on, or says none (the exit gate, rule 4).
+
+0 of 19.
+
 ### M99 — 2026-11-30 — splits settled RETURNED: make the cards decidable (P-885)
 
 1. **Q0109 (P-630, part B):** B5 holds only with the two readings pooled; with the reading S~ alone it fails on the line alpha = 0. Refile with B5 stated as pooled, or with that line treated as the card means it.

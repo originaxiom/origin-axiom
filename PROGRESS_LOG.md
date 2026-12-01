@@ -21288,3 +21288,9 @@ once on main, every manifold with its presentation, so such cards can now be dec
 All five seats answered the consensus draft: none objected, and their amendments are folded in. The roadmap now waits
 for the author to lock it.
 
+## 2026-12-01 — The roadmap, locked (S306p)
+
+The author locked the roadmap the five seats agreed: first a cold-read statement of what the object derives, chooses
+and leaves open, then a field and domain test before any comparison with measurement. Its first three steps start now:
+main's ledger, frame C's second computation, and one boundary law from an action.
+

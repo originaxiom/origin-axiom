@@ -18,8 +18,8 @@
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 886 |
-| … “QUEUED” | 308 |
+| register points | 887 |
+| … “QUEUED” | 309 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 558 |
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p THE ROADMAP LOCKED BY THE AUTHOR (P-887) (2026-12-01)”
 - “S306p THE ROADMAP FOR THE AUTHOR TO LOCK: FIVE SEATS AGREED, THEIR AMENDMENTS FOLDED IN (2026-11-30)”
 - “S306p THE CENSUS FROZEN ON MAIN, SO CENSUS CARDS CAN BE BANKED WITHOUT SNAPPY (P-885) (2026-11-30)”
 - “S306p NINE SPLITS SETTLED RETURNED: CARDS TO BE MADE DECIDABLE, NONE FOUND WRONG (P-885) (2026-11-30)”
@@ -60,11 +61,10 @@
 - “S306p THE ROADMAP ROUND, PART 2: EACH SEAT ANSWERS THE OTHER PLANS; MAIN'S READING OF THE CENSUS CORRECTED (P-886) (2026-11-30)”
 - “S306p A REFILED CARD STOPS BEING A PREMISE; ITS REFILE TAKES ITS PLACE (the framework's thin path; P-885; main's M102; D6) (2026-11-30)”
 - “S306p Q0121 (MAIN'S REFILED B2016 CARD) REPRODUCED ON THE AUTHOR'S MACHINE; A REFILED CARD TO STOP BEING A PREMISE (P-885; M102) (2026-11-30)”
-- “S306p THE CARD'S TEXT ON THE QUEUE'S BRANCH, SO BANKING SEATS NEVER FETCH A PRODUCER'S BRANCH (the framework's thin path; P-885; main's M101) (2026-11-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-11-29, S306p: REVIEW 91 ENTERED (B2021, PROVED, a process arc)).** Opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34. Three cold readers of the framework's third landings, main's five settlements and main's two refiled cards caught nine of nine plants, each checked false under every reading before the seal. Main's own faults they found are mended or corrected: P-882's note on Q0072 was never written (written now); three settlement reasons said more than their verdicts (the outcomes stand); the chiral cards misquote LISTENING 28. P-882's note for B2015 is held for the trial's ledger. The queue's code findings go to the builder (M98). A…”
+“LATEST (2026-12-01, S306p: THE ROADMAP LOCKED (P-887)).** The author locked the roadmap that all five producing seats answered without objection (`docs/THE_ROADMAP_2026-12-01.md`). Milestone 1 is a cold-read statement of what the object derives, what is chosen and what stays open, the count of free numbers as a theorem; milestone 2 is a stationary field and domain test before any sealed comparison. Steps 1 to 3 start now: main's ledger with chat1's cold read; frame C's second computation (SM-C15) by agy-exp and an agy lane; one stationary boundary response with both registers (the physical seat, agy). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

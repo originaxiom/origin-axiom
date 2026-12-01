@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p THE ROADMAP LOCKED BY THE AUTHOR (P-887) (2026-12-01)
+
+- **`docs/THE_ROADMAP_2026-12-01.md`:** the roadmap all five producing seats answered without objection, locked as written
+  by the author on 2026-12-01: two milestones, six rules, the count, eight steps with owners, the open disagreements with
+  what settles each. Register row P-887 tracks it.
+- **The seats' pages:** each producing seat told its steps; the banking seats and the builder told of the lock; the
+  builder asked about the card form's support for rule 4 and to move one slow test to the slow lane.
+
 ## S306p THE ROADMAP FOR THE AUTHOR TO LOCK: FIVE SEATS AGREED, THEIR AMENDMENTS FOLDED IN (2026-11-30)
 
 - **`relays/ROADMAP_2026-11-30_FOR_LOCK.md`:** draft 2, from the consensus draft and all five seats' answers (no seat

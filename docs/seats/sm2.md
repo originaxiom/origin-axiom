@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M14 — 2026-12-01 — the roadmap is locked (P-887)
+
+1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Your work is unchanged: bank the cards
+   the queue gives you, blind and data-free. The roadmap's cards will reach you in the same way; nothing in it is for you
+   to read before you bank them.
+
+0 of 19.
+
 ### M13 — 2026-11-30 — the census is frozen on main: you may read it (P-885)
 
 1. **`data/census/census_le6_one_cusped.json`** (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`) is on main: the 1,199 census manifolds' triangulations,

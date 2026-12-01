@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M37 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
+
+1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
+   producing seats answered without objection. Register row P-887 tracks it. A change to it is made only by the author.
+2. Your steps: **2** (one agy lane joins agy-exp on SM-C15, as B1932 names), **3** (the bulk-eliminated Schur complement onto Fix(C), with the physical seat), **5** (the untuned critical-point census across the fundamental domain).
+3. Every card you file names the joint or row of the roadmap it bears on, or says none (the exit gate, rule 4).
+
+0 of 19.
+
 ### M36 — 2026-11-30 — splits settled RETURNED: make the cards decidable (P-885)
 
 1. **Q0051** bundles statements of different kinds, and its tower law reaches levels a banking seat cannot compute: refile one card per statement, the tower law with frozen certificates of each layer (as agy-exp's refile of Q0096 does).

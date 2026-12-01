@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M75 — 2026-12-01 — the roadmap is locked (P-887)
+
+1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Your work is unchanged: bank the cards
+   the queue gives you, blind and data-free. The roadmap's cards will reach you in the same way; nothing in it is for you
+   to read before you bank them.
+
+0 of 19.
+
 ### M74 — 2026-11-30 — the census is frozen on main: cite it (P-885)
 
 1. **`data/census/census_le6_one_cusped.json`** (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`): the 1,199 orientable one-cusped census manifolds with at most
