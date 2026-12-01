@@ -432,8 +432,22 @@ def _area_family_eval(alpha: mp.mpf, eval_ln, eval_lin, eval_gram, gl_x, gl_w):
             acc += wi * fn(mid + half * xi)
         return half * acc
 
+    def quad_low_smooth(fn_y):
+        """Exact smooth substitution y = sin(theta), theta in [pi/3, pi/2]: W(y) dy = (1 - 2 cos theta) cos theta dtheta."""
+        th_a = mp.pi / 3
+        th_b = mp.pi / 2
+        mid = (th_a + th_b) / 2
+        half = (th_b - th_a) / 2
+        acc = mp.mpf(0)
+        for xi, wi in zip(gl_x, gl_w):
+            th = mid + half * xi
+            yv = mp.sin(th)
+            cth = mp.cos(th)
+            acc += wi * (1 - 2 * cth) * cth * fn_y(yv)
+        return half * acc
+
     # Normalization Z(alpha) = int_{y0}^1 W(y) y^{-alpha} dy + int_1^inf y^{-alpha} dy
-    Z_low = quad_seg(y0, mp.mpf(1), lambda y: _fd_width_at_y(y) * (y ** (-alpha)))
+    Z_low = quad_low_smooth(lambda y: y ** (-alpha))
     Z_high = mp.mpf(1) / (alpha - 1)
     Z_tot = Z_low + Z_high
     # Core mass m(y <= 2): int_{y0}^1 W(y) y^{-alpha} dy + int_1^2 y^{-alpha} dy
@@ -442,13 +456,13 @@ def _area_family_eval(alpha: mp.mpf, eval_ln, eval_lin, eval_gram, gl_x, gl_w):
 
     # Mean height <y> (finite iff alpha > 2)
     if alpha > 2:
-        Y_low = quad_seg(y0, mp.mpf(1), lambda y: _fd_width_at_y(y) * (y ** (1 - alpha)))
+        Y_low = quad_low_smooth(lambda y: y ** (1 - alpha))
         Y_high = mp.mpf(1) / (alpha - 2)
         y_mean = (Y_low + Y_high) / Z_tot
     else:
         y_mean = mp.inf
 
-    # Linear averages on [y0, 1] + [1, 4] + [4, 16] + analytic tail [16, inf) (bounded by exp(-2 pi k 16) / (2 pi k * 16^alpha))
+    # Linear averages on [y0, 1] + [1, 4] + [4, 16] + analytic tail [16, inf)
     lin = {}
     log_avg = {}
     k_map = {
@@ -459,7 +473,7 @@ def _area_family_eval(alpha: mp.mpf, eval_ln, eval_lin, eval_gram, gl_x, gl_w):
     }
     for k in ("up_r2", "up_r1", "dn_r2", "dn_r1"):
         I_lin = (
-            quad_seg(y0, mp.mpf(1), lambda y: _fd_width_at_y(y) * eval_lin(k, y) * (y ** (-alpha)))
+            quad_low_smooth(lambda y: eval_lin(k, y) * (y ** (-alpha)))
             + quad_seg(mp.mpf(1), mp.mpf(4), lambda y: eval_lin(k, y) * (y ** (-alpha)))
             + quad_seg(mp.mpf(4), y_top, lambda y: eval_lin(k, y) * (y ** (-alpha)))
         )
@@ -469,7 +483,7 @@ def _area_family_eval(alpha: mp.mpf, eval_ln, eval_lin, eval_gram, gl_x, gl_w):
 
         if alpha > 2:
             I_log = (
-                quad_seg(y0, mp.mpf(1), lambda y: _fd_width_at_y(y) * eval_ln(k, y) * (y ** (-alpha)))
+                quad_low_smooth(lambda y: eval_ln(k, y) * (y ** (-alpha)))
                 + quad_seg(mp.mpf(1), mp.mpf(4), lambda y: eval_ln(k, y) * (y ** (-alpha)))
                 + quad_seg(mp.mpf(4), y_top, lambda y: eval_ln(k, y) * (y ** (-alpha)))
             )
