@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p B618'S WHOLE SCAN TO THE SLOW LANE; ITS LOW LEVELS STAY ALWAYS ON (main's M103 point 2) (2026-12-01)
+
+- **Found:** `tests/test_b618_conductor.py` ran B618's whole scan, kappa = 4 to 45, in one subprocess: more than 15
+  minutes on main's machine (2 min 33 s on the builder's), which every landing paid.
+- **Now:** the whole scan runs under `OA_SLOW=1`, as the record's other slow locks do; its test is unchanged but for its
+  marker. Always on in its place, 3 s: the script's own definitions (everything above its first top-level print, read
+  from the script, not copied) run on kappa = 4 to 21, which hold the first two sqrt(21)-bearing levels, 14 and 21, and
+  no other; their fits, -1/4 - sqrt(21)/4 and 1/4 - sqrt(21)/4, as the committed output has them; and a control.
+- **Checked:** both pass under `OA_SLOW=1` (165 s). Each of four changes to the script (the word, the inverse, the fit's
+  tolerance, the sign of the odd basis) fails the always-on test.
+
 ## S306p THE ROADMAP LOCKED BY THE AUTHOR (P-887) (2026-12-01)
 
 - **`docs/THE_ROADMAP_2026-12-01.md`:** the roadmap all five producing seats answered without objection, locked as written

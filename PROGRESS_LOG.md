@@ -21294,3 +21294,10 @@ The author locked the roadmap the five seats agreed: first a cold-read statement
 and leaves open, then a field and domain test before any comparison with measurement. Its first three steps start now:
 main's ledger, frame C's second computation, and one boundary law from an action.
 
+## 2026-12-01 — One slow check moved out of the everyday run (S306p)
+
+**What happened.** One check repeated a whole calculation that takes a quarter of an hour on main's machine, and every
+landing waited for it. The whole calculation now runs only when the slow checks are asked for. The everyday run checks
+its first part, in seconds, with the same code, so a change that breaks the calculation is still caught.
+
+0 of 19.
