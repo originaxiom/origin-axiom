@@ -1,0 +1,22 @@
+{
+ "card": "Q0056",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: the card's decisive objects are not defined on it. What the card does define reproduces under this seat's own code, exactly over Z: the primitive order-6 shell of E_tau[6] = (Z/6)^2 has 24 points, is mapped to itself by S, T and diag(1, -1) and is one GL(2, Z)-orbit, so it needs no coordinate choice; the cyclic subgroups of order 6 are 12, one GL(2, Z)-orbit, and the swap and -I alone leave 7 orbits ([1, 1, 2, 2, 2, 2, 2]), so picking one cyclic K_6 needs a choice, as the card says; K_5^* = ker(LR + I_2)_prim, read at modulus 5 (the card does not state it), is the four points (1, 3), (2, 1), (3, 4), (4, 2). The decisive statements (det_nonzero, rel_split from 11.41% to 67.98%, the K_5^*-only tie below 1e-40) are about W_d and W_e, which the card defines only as uniform averages of frame C's holomorphic Szego Yukawa matrix in the channels (1, 2) and (-3, 6). The card does not say what indexes that 3 x 3 matrix's rows and columns, which Szego kernel (characteristics, normalisation) enters each channel, at which rational points of H the split is evaluated, or what the test modulus of det_nonzero is; and the tie it breaks is B1839's, a premise this seat may not open. So W_d and W_e cannot be built from the card, and the decisive lines cannot be recomputed cold. This is the defect main's settlement at 223abc58d returned in Q0020, Q0038 and Q0041 (frame C by reference). To meet it: write the Yukawa matrix's construction (its index set, the kernel with its characteristics and normalisation per channel) into the definitions, and name the evaluation points and the modulus. The control takes the shell as all 35 non-zero 6-torsion points: it stays GL(2, Z)-invariant but is not one orbit and has 35 points, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0056_own.py",
+  "sha256": "7c7ff958861d3a90",
+  "run_as": "python3 relays/claims/banking/q0056_own.py",
+  "control": "python3 relays/claims/banking/q0056_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "48659ef6e9934ab6"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

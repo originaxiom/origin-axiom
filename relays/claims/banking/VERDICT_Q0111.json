@@ -1,0 +1,22 @@
+{
+ "card": "Q0111",
+ "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The refile writes out the two objects this seat's verdict on Q0073 found undefined (K_p, by its word R^27 L^2 R^3 L^2 R^4, and the Gram pair H(L) = M M^H from the discriminant -15 lattice series), and this seat's own code now recomputes every part. Its committed expectation was RETURN on the card's bundling, with only part (i) to be recomputed; main's settlements of Q0022 and Q0051 return a bundled card because one verdict cannot say which part holds, and here every part is defined and decided, so the bundling does no harm. G: |G_k| = 216, 1944, 52488 with |O_{3^k}| = 72, 648, 5832 (orbit of the pair ((3,3,3), (3,3,6)) under C and sigma, left action). B: on B_j at mod 27 and 81, sigma^2 = I and C^3 = I, and Delta_r (r = 0..6) is 0 on B_0 and +-[3, 0, 18, 0, 162, 0, 1458] on B_1, B_2. K: K_p fixes (3,3,3), sends (3,3,6) to (165,84,6) and then (84,165,6), has order 3 and commutes with C on the pair. C: on the nine curved bundles B_{j,m} at mod 243 (sparse exact traces), Delta_r is 0 on B_{0,0}, +-[3, 0, 18, 0, 162, 0, 1458] on B_{1,0}, B_{2,0}, +-[0, 0, 0, 0, 36, 0, 324] on B_{0,1}, B_{0,2}, [3, 0, 18, 0, 90, 0, 486] on B_{1,1} and [3, 0, 18, 0, 126, 0, 810] on B_{1,2}, with Delta(B_{-j,-m}) = -Delta(B_{j,m}) for all nine and kappa_ch = 36/108 = 1/3. W: for the card's (T, S) of both lattices, S^2 = (S T)^3 = -P_flip. I: dim Hom_{SL(2,Z)}(H_3^+, B_j) = [0, 0, 0] for both lattices, and the odd blocks pair as [0, 0, 1] (L_15) and [0, 1, 0] (L'_15), reading the Markoff L as T^-1 and R as S T S^-1, which is the register's own orientation (rho(L) of Weil(3, 2) is the card's T^-1); with L read as T the pairing is the conjugate one, a convention the card leaves to its premises. J (70 digits): J = 0.007462751934 (K_spin) and 0.002567502350 (U_spin) at tau = 1/5 + 3i/2, kappa = 1/3; |J| < 1e-38 for the raw pair, the K_even bridge and kappa = 0; |J| < 1e-35 at tau = 2.2678 i; J(-conj(tau)) = -J(tau) and J(-kappa) = J(kappa) to 1e-38; invariant under a unitary conjugation of both to 1e-38. D: D_ch = (i/sqrt(3))(T_3 - T_3^-1), {D_ch, P_flip} = 0, [T_3, D_ch] = 0. Scope: the Haar check is one fixed unitary, not ten; the \"every S^2-preserving contraction\" statement is checked on the K_even bridge only. The control takes psi trivial for every bundle: all asymmetries vanish, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0111_own.py",
+  "sha256": "d734476dcd56d697",
+  "run_as": "python3 relays/claims/banking/q0111_own.py",
+  "control": "python3 relays/claims/banking/q0111_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "0cbf8bd625fc0ab3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

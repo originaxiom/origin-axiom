@@ -1,0 +1,22 @@
+{
+ "card": "Q0062",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: the card bundles six statements of different kinds and leaves the objects of five of them undefined. What it defines exactly reproduces under this seat's own code: the axis of L R (L = [[1, 0], [1, 1]], R = [[1, 1], [0, 1]]) has end points (-1 +- sqrt(5))/2 and rises to y = sqrt(5)/2, det(L R - I_2) = -1, and 2 pi ln(2/pi) = -2.837378. The rest cannot be recomputed cold: O1's V_1(x, y) (the rho_1-twisted 6D N = (1, 0) Spin(10) + 2 x 10_H + 3 x 16 potential) and P30's 96 points on E_tau[30] are named, not constructed, so susy_2d_minima = 0 and the 24 frozen saddles cannot be checked; O2's V_2 and the stationarity behind |V_2/V_1| = 3/4 are not stated; O3/O4's b1974_pet_inc rests on frame C's weight-3/2 Petersson norm, given by reference to B1974 (frame C by reference, as main's settlement at 223abc58d returned in Q0020, Q0038 and Q0041); O5's m004_cusp_y = 2 sqrt(3) needs the representation of pi_1(m004) in which bABaaBAb is measured, which the card does not give; O6 needs the Kahler potential and the 288 Gamma_0(2) and 68 CM superpotentials. The six statements (potential minima, two-loop scaling, analytic monotonicity, hyperbolic geometry, supergravity spectra) are of different kinds on one card, the defect main's settlement returned in Q0022 and Q0051. To meet it: file each part on its own card, each with its potential, norm, representation or superpotentials written into the definitions. The control replaces L R by L R^2: its axis rises to sqrt(3) and det(L R^2 - I_2) = -2, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0062_own.py",
+  "sha256": "4813ad801f9b09a4",
+  "run_as": "python3 relays/claims/banking/q0062_own.py",
+  "control": "python3 relays/claims/banking/q0062_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "73ee0d285ab771cc"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

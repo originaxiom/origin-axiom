@@ -1,0 +1,22 @@
+{
+ "card": "Q0086",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, from the card's definitions, recomputes every stated outcome at the card's 24 levels (3, 9, 15, 21, 27, 33, 45, 63, 81, 99, 135, 189, 243; 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 43) for r = +1 and -1 (48 pairs), writing each antiunitary as T = V K: A = rho(S) K has A^2 = I, A rho(L) A^-1 = rho(R) and A C_3 A^-1 = C_3^-1, and Sigma = rho(L) A has Sigma^2 = rho(L) rho(R) with phase +1 (48 of 48); an explicit unitary U with U V_Sigma U^T = V_Sigma^T, so U Sigma U^-1 = Sigma^-1, exists at every pair (48 of 48; this seat's construction from Sigma^2's eigenspaces: each pair E_lambda, E_conj(lambda) swapped through Sigma, the identity on E_1, i on E_-1); the Weyl automorphisms have tr_Cl = a + d mod N equal to +1 for Sigma, -1 for Sigma^-1 and 0 for the controls A and K (48 of 48); (Tr[(Sigma C_3)^2], Tr[(Sigma C_3^-1)^2]) = (N, 1), the reverse (1, N) for Sigma^-1, and equal pairs for A and K (48 of 48); A keeps H_1 and H_2 (the off-diagonal overlaps Tr(Pi_p V_A conj(Pi_q) V_A^dag), q in {1, 2}, vanish, 48 of 48) while Sigma has non-zero diagonal overlaps on every non-empty sector and mixes sectors (48 of 48; at N = 3 one charged sector is empty, d = (1, 2, 0) at r = 1); the reflection law (T K)^2 = I picks C_3 for Sigma and C_3^-1 for Sigma^-1 (96 of 96), and X(K) Im Tr(T^2 (Pi_1 + Pi_2)) = -2/sqrt(3) at the 26 pairs with 3 | N and 0 at the 22 others (96 of 96, both ticks). Scope: numerical to 1e-9 where the card is exact (cyclotomic). The control builds Sigma from rho(R) in place of rho(L): Sigma^2 = rho(LR) fails at every pair, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0086_own.py",
+  "sha256": "5ef6c92f4e8d9875",
+  "run_as": "python3 relays/claims/banking/q0086_own.py",
+  "control": "python3 relays/claims/banking/q0086_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "7293d557c5cc5fa5"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0108",
+ "card_commit": "12aeef56166552b7020fa6af147c7c79e317460a",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat built the golden chain from the card's rule with its own code (labels as bits on a ring with no two cyclically adjacent identity labels; P_i as the card writes it, with the block [[phi^-2, phi^-3/2], [phi^-3/2, phi^-1]] for (1, 1) neighbours; H_c = -sum P_i; momentum sectors from rotation representatives; scipy's Lanczos in the k = 0 and k = pi sectors) and recomputes every decisive check. G1: at N = 10 and 12 the momentum sectors' spectra together equal the dense full spectrum. G2: at N = 30, (E_2 - E_0)/(E_1 - E_0) = 5.970, within 0.3 of 6, and (E_pi,0 - E_0)/(E_1 - E_0) = 0.3766, within 0.03 of 3/8. A1: on rings N = 12, 14, ..., 30, the fit ln|<1|V_mu|0>| = b + s ln N + c/N + d/N^2 gives h = (1 - s)/2 = 0.09993, within 0.01 of 1/10. A3: on N = 12 to 22, V_Y = sum (P_i P_{i+1} + P_{i+1} P_i) has components below 1e-10 on k = 0 levels 1 and 2 and some component above 1e-6 on levels 3 to 7. As information, outside the verdict as the card keeps it: the same fit on level 2 gives 0.50860, the card's own number, so epsilon' is not recovered at these sizes. Scope: the conformal dimensions 1/10, 3/5 and 3/80 are the card's imported standard values (B220, B222), not derived here. The control reads epsilon's component from level 2 (h = 0.509) and puts V_mu in place of V_Y (its level-1 component is not zero): A1 and A3 fail, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0108_own.py",
+  "sha256": "8e1145902e1c5bf6",
+  "run_as": "python3 relays/claims/banking/q0108_own.py",
+  "control": "python3 relays/claims/banking/q0108_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "7c0263348175c1a9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

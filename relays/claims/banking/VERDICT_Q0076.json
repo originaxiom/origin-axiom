@@ -1,0 +1,22 @@
+{
+ "card": "Q0076",
+ "card_commit": "646b79e71a13c4575bf70c362088d57dfb939b3a",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, from the card's definitions, recomputes every stated outcome. In GL(2, Z), exactly: C has order 3; (P R)^2 = L R = (L P)^2; P (L R) P = R L and P C P = C^-1; g = L^-1 R R has order 4 and g (L R) g^-1 = (L R)^-1; g C g^-1 has order 3 and C's sense and is neither C nor C^-1; tr(P R) = 1 and tr((P R)^-1) = -1; the ticks pick LR -> C, (LR)^-1 -> C^-1, RL -> C^-1. On the register Weil(N, r) built as the card defines it (rho(L), rho(S) with its Gauss sum, rho(R) = rho(S) rho(L)^dag rho(S)^dag, C3 = rho(S)^dag rho(L)^dag, Pi_q, X = d_1 - d_2, Y(T) = Im tr(T (Pi_1 + Pi_2))), run at every odd multiple of 3 from 9 to 243 (40 levels, a superset of the card's, which it does not list) and every odd level prime to 3 from 7 to 43 (13), for r = 1 and -1: the index is +-2 and flips with r at all 40 levels divisible by 3; X Y(T) = -2/sqrt(3) with the picked rotation (240 of 240: forward, reversed and swapped ticks, both r) and +2/sqrt(3) with the other (240 of 240), to 1e-9; the reversed tick read with rho(g) C3 rho(g)^-1 gives -2/sqrt(3) at 9, 27 and 81 for both r (6 of 6); and X Y = 0 at every level prime to 3 (156 of 156). The renamed tick P LR P is R L as a matrix, so it is the swapped tick, read with P C P = C^-1. Scope: the register's agreements are numerical to 1e-9; the GL(2, Z) facts are exact. The control puts the arrowless tick rho(LR) + rho(LR)^-1 in place of the forward one: its phase vanishes and the forward products fail, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0076_own.py",
+  "sha256": "78daaacbcbef2994",
+  "run_as": "python3 relays/claims/banking/q0076_own.py",
+  "control": "python3 relays/claims/banking/q0076_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "0daa2610874fc117"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

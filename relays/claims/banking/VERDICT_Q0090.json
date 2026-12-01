@@ -1,0 +1,22 @@
+{
+ "card": "Q0090",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code computes the card's five invariants exactly as it defines them, at 35 digits where numerical: I_1 from Weil_3(r) (r = 1 or 2) and its charge projectors; I_2 and I_5 from the 3 x 3 matrices Y_f[j, k] = psi_j(z_k) S(z_k + 0.17 j; p_f) at tau_c = 2 i sqrt(3) with the stated p_0, z_k (k = 0, 1, 2) and psi_j (|n| <= 8), with the F_3 average when s_5 = 1, through r_f = sigma_3/sigma_1 of H_f^(1/2); I_3 from the P_5 split of the 10 doubled weights of 10_H; I_4 from the P_M-gated count of (10_M, 16_F, 16_F) triples. The baseline is [1, 1, 1, 1, 1] (r_u = 0.000373, r_d = 0.000517 at the baseline, so r_u + r_d < 0.02 and r_d > r_u), and the response matrix R_{a,b} = 1[I_b(e_a) != I_b(0)] is I_5, with rank_F2(R) = 5 and det_F2(R) = 1. Scope: the independence is of the invariants as the card defines them; I_1, I_3 and I_4 each read one switch by construction, so the content lies in I_2 and I_5, which share the Szego block and are still separated (s_2 flips only I_2, s_5 only I_5). The control applies the F_3 average whatever s_5 is: column 5 vanishes and R is not I_5, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0090_own.py",
+  "sha256": "8797ebc4f000af0c",
+  "run_as": "python3 relays/claims/banking/q0090_own.py",
+  "control": "python3 relays/claims/banking/q0090_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "b4f9f20c590a04c1"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0088",
+ "card_commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, from the card's definitions, recomputes every outcome in the card's list of what would make it fail. Exactly over Z: the doubled E_8 roots are 112 D_8 and 128 spinor (240); F = {q = -1} has 48 roots; r_H + r_a + r_b = 0 with r_a, r_b in F occurs only for q(r_H) = 2 (active_qH = [2]); H_all has 30 roots; the ordered pairs (r_a, r_b) in F^2 with -(r_a + r_b) a root are 480, and 192 after +P_5, which keeps 12 Higgs roots of 30 ([12, 18]); H_u (6Y = +3) and H_d (6Y = -3) have 6 roots each with the same family weights {(2,0,0), (0,2,0), (0,0,2)} (P1); hypercharge forces Q u^c (+1, -4) onto H_u and Q d^c (+1, +2) and L e^c (-3, +6) onto H_d, never the other way. With 60-digit mpmath at tau = 0.25 + 1.35 i: min |m tau - n|^2 = 1 > 0.5; |E_2^(2)(-1/(2 tau)) + 2 tau^2 E_2^(2)(tau)| < 1e-40; the Szego kernel's oddness |S(z; -p) + S(-z; p)| < 1e-44 and the swap (Y(-p), Y(p)) -> (-Y(p), -Y(-p)) under (z, w) -> (-z, -w) to < 1e-44, at points this seat chose (the card names none; both are identities from theta_1's oddness). Two notes. First, L nu^c (-3, 0) also lands on H_u (the neutrino Dirac pairing); the card does not mention it, and it does not contradict the card, but this seat's expectation had said Q u^c alone, which was stricter than the card. Second, det(-i[H_u, H_d]) and the 12 Haar U(3)^3 scramblings are not recomputed: their matrices and points are not stated on the card, and neither is in its failure list. The control takes q = r_6 + r_7 - r_8: the family weights are no longer shared and the hypercharge pattern breaks, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0088_own.py",
+  "sha256": "faa3cfb5739b8c05",
+  "run_as": "python3 relays/claims/banking/q0088_own.py",
+  "control": "python3 relays/claims/banking/q0088_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "b1030c69c087065e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

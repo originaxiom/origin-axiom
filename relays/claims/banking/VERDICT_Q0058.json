@@ -1,0 +1,22 @@
+{
+ "card": "Q0058",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned, for two reasons. First, the presentation as written is not m004's. The card states pi_1(m004) = <a, b | a b^-1 a^-1 b a = b^-1 a b a^-1 b^-1>; read as written (lhs rhs^-1 = 1) this group's Alexander polynomial is 2t - 3, not monic, so it is not a fibred knot group, and this seat's own code (Fox calculus; covers as permutation representations; H_1 from the lifted presentation 2-complex by Smith normal form) finds for it b_1(K_10) = 1 with torsion Z/5, b_1(H_5) = 1, and H_1(C_5) = Z + Z/211, against the card's 5, 3 and Z + (Z/11)^2. With the two halves joined into one relator, a b^-1 a^-1 b a b^-1 a b a^-1 b^-1 = 1, the Alexander polynomial is t^2 - 3t + 1 (the figure-eight's) and every cover statement reproduces: 20 surjections onto D_5, one class up to Aut(D_5); K_10 has b_1 = 5, no torsion, five cusps of degree 2; H_5 has b_1 = 3 and cusps [1, 2, 2]; C_5 has H_1 = Z + (Z/11)^2 (cusps read with a as a meridian, since the card names no peripheral words: phi(a) has order 2, so the peripheral image is <phi(a)>). Second, the J_CKM / Y_B mirror invariance cannot be recomputed from the card: J_CKM's matrices, Y_B_proxy and the two-flavor sign convention are not defined on it (\"Frame C flavored leptogenesis\", frame C by reference, as main's settlement at 223abc58d returned in Q0020, Q0038 and Q0041), and its selection by Y_B > 0 rests on the measured sign of the baryon asymmetry, which this seat does not evaluate. To meet it: write the relator as the one word above (or as lhs = rhs^-1), name the peripheral words, and either define J_CKM and Y_B_proxy on the card with no measured input in the decisive lines or file that part on its own. The control changes the relator's last letter: the joined reading then loses the card's homology (b_1(K_10) = 1, H_1(C_5) = Z + Z/41), exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0058_own.py",
+  "sha256": "3297706a8ed90ad5",
+  "run_as": "python3 relays/claims/banking/q0058_own.py",
+  "control": "python3 relays/claims/banking/q0058_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "2850df3d4c9ea1bf"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

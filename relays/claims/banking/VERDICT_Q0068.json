@@ -1,0 +1,22 @@
+{
+ "card": "Q0068",
+ "card_commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned for parts B and C; part A reproduces. Part A, as the card defines it (L = [[1, 1], [0, 1]], R = [[1, 0], [1, 1]], C_omega = L R^-1, W_{6,omega} = sum_j C^j (L + R) C^-j acting on functions on F_p^2 \\ {0}), recomputed by this seat's own code: on the principal-series sector of one character of each exact order d | p - 1, realised on the p + 1 lines, for all 53 odd primes 3 <= p <= 251, the kernels of W - phi^2 and W - phi^-2 (singular values, the zero ones separated from the rest by a factor above 10^15) are non-zero only at (p, d) = (5, 2), (23, 1) and (31, 5); so the quadratic (Legendre) golden prime is 5 alone, the even non-trivial (ray) golden primes are 5 and 31, and p = 31 enters at order d = 5. Exactly over Z (python-flint), dim ker_Q(W^2 - 3W + I) on Rays(p) minus on P^1(F_p) is [4, 0, 0, 8] for p = 5, 7, 23, 31, as the card states. Parts B and C cannot be recomputed from the card: they use L and R acting on (Z/N Z)^3, the rotation C there, the C-sectors H_0 and H_1 (and so d_0 and d_1), the unweighted six-move weave W_6, the bipartite orbit O_243^- (2,916 points) and the mod-81 base polynomial by which det(uI - M_+) det(uI - M_-) is divided, none of which the card writes into its definitions or pins to a file at a stated commit, as main's M73 asks; the (a)/(a')/(b)/(c) counts at mod 49 and 81 and the Sturm bound on the degree-864 new fiber therefore cannot be checked cold. To meet it: write the six moves on triples, C, H_0, H_1, O_243^- and the base polynomial into the definitions (or pin one file at a stated commit), or file part A on its own. The control replaces R by L in W: every golden kernel is lost and the list becomes [0, 0, 0, 0], exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0068_own.py",
+  "sha256": "94d29c442e5f5ebb",
+  "run_as": "python3 relays/claims/banking/q0068_own.py",
+  "control": "python3 relays/claims/banking/q0068_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "087ad57aa8a78333"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
