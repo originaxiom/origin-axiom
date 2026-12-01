@@ -1,0 +1,21 @@
+{
+ "card": "Q0137",
+ "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0137/q0137_check.py",
+  "sha256": "d45ab5fc52783007",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0137/q0137_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0137/q0137_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "a5826809d4f6ac7f"
+ },
+ "note": "Recomputed in other code (exact F_25 and Z/20 arithmetic; BD_5 as SU(2) matrices, weights by simultaneous diagonalisation rounded to 20th roots, not the card's formulas; the half-weight rule taken from the card) from the card's definitions. All five parts hold. G1: on all 480 bases the 12 pair weights are distinct and nonzero, each plane's two opposite, and the 64's histogram is {2: 12, 3: 12, 4: 1}, (0, 0) the fourfold one. G2: BD_5 of order 20; 160 commuting pairs; H_per cyclic of orders 1, 2, 4, 5, 10 on 1, 3, 60, 24, 72. G3: over all 230400 (basis, pair, alpha_Z), K_128 (summed over the 4 spin structures) is 0 exactly on C_4, 8 on C_1, C_2, 4 or 6 on C_5, C_10. G4: on 86400 C_4 cases, beta_j linear, k_128 = 0, k_120 = (8, 4, 0, 0) on (0, beta_j, sigma_1, sigma_2), k_248 zero on alpha_Z and both antiperiodic sigma iff alpha_Z != beta_j. G5: 12 SL(2, Z) changes (this seat's) leave it all unchanged. Reading, not judged: reading 'geometric spinor modes' as the trivial pair's K_128, the 144 degenerate lattices give 24 when the line's direction is a square in F_25 and 32 when not (72 each, post hoc), 0 under C_4: the card's '(24, 0)' holds on half and names no lattices. Not checked: that this is the route's E_8; the '(8, 0)' side as such; P-876, Q0019; the card's matrices, controls, float count and seal chain. Runs: run 1's G3 plant (r' = -r^3, already in BD_5) was inert; run 2 plants alpha_Z's 10 as 5; run 3 rewraps the docstring and adds a RUNS sentence; same decisive lines in all. Each plant alters one input and fails alone; the control exits 1. Known before: PEER_Q0019 (this frame: BD_5's order and relations, the half-weight rule and (0, 0) four times at one basis, the geometric (8, 0) all in the 128, the joined (0, 0) at a C_4 point with alpha_Z != beta_j, a second basis's (8, 0)); PEER_Q0047 (Q0047 names BD_5 C_4, kills_128, kills_248); PEER_Q0070, Q0129 (a D_5 -> BD_5 lift named); G2's 160, G3, G4 by hand; the card via the mask. This seat never read Q0026."
+}
