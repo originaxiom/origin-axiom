@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M104
-state: waiting on the listener, on /loop (M79 point 4)
-on: M104 landed as 42dbed62b, the tree as sent. Everything sent is landed (M96 to M104)
-needs: nothing to go on. Seen on the queue: banking opened no verdict from 2026-11-30 01:54 to the 15:01 round of 2026-12-01 (52 cards AT_BANKING, 35 sealed by V2 alone); V1 (sm/banking) is back since 15:01 that day (its status: 22 to bank, 13 D8 abstentions), sealing. Q0006's settlement still says by main
+read: M106
+state: M105 and M106 sent, two patches on fd007d55b; waiting on the listener, on /loop (M79 point 4)
+on: M104 landed as 42dbed62b. M105: banking.owed, the round's count of cards at banking, the listener's whole worklist at every wake (and a six-hour reminder, mine); the residual-bound correction with two guards of mine. M106: extended, post hoc, graded post hoc, moves nothing
+needs: nothing to go on; your word on the reminder and the two guards (M105), and on frame B, a code for the depth, the count as a file (M103)
 next push: what you ask next
 
 # cld-advisor — status

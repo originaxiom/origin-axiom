@@ -1,0 +1,252 @@
+From 01180bfac1cb9af65aad6ae4c67d9c6f53df07d5 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 16:00:23 +0000
+Subject: [PATCH 2/2] S306p a peer note whose own sealed check failed is graded
+ post hoc (the framework's thin path; P-885; main's M106; chat1's A101 section
+ 2)
+
+A peer whose own sealed check failed on its side, its support written after, could only say "extended", and a script
+sharing nothing with the producer's was then graded re-derived, which would move the card up the banking order. The
+finding "extended, post hoc" is graded "post hoc", ranks below re-derived and never moves the card (peer_note.GRADES,
+MOVES_UP, the check's moves_up); the round's line says so. Three tests, failing before; each of four changes fails one.
+---
+ CHANGELOG.md                           | 12 ++++++
+ PROGRESS_LOG.md                        |  9 ++++
+ docs/views/CONTEXT_RECOVERY.md         |  2 +-
+ docs/views/THE_SPINE.md                |  3 +-
+ queue/README.md                        |  3 ++
+ scripts/queue/intake.py                |  7 ++-
+ scripts/queue/peer_note.py             | 18 +++++++-
+ tests/test_queue_peer_post_hoc_m106.py | 59 ++++++++++++++++++++++++++
+ 8 files changed, 108 insertions(+), 5 deletions(-)
+ create mode 100644 tests/test_queue_peer_post_hoc_m106.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index da581796c..526ea9e4a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,17 @@
+ # Changelog
+ 
++## S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)
++
++- **Found (chat1):** a peer whose own sealed check failed on its side, its support written after, could only say
++  "extended", and a script sharing nothing with the producer's was then graded "re-derived", which would move the card up
++  the banking order. The schema had no value for it.
++- **Now:** the finding "extended, post hoc", graded "post hoc" whatever the script shares; the grades rank re-derived,
++  re-derived in part, reran, post hoc (`peer_note.GRADES`), and only re-derived moves a card up (`MOVES_UP`); the check
++  says `moves_up`. The round's line: "PEERED (extended, post hoc, graded post hoc: ...; the note does not move the card in
++  the banking order)".
++- **The tests:** `tests/test_queue_peer_post_hoc_m106.py`, three, failing before the change: a post hoc note, the same
++  note said "extended" (graded re-derived as before), and the schema. Each of four changes to the rule fails one.
++
+ ## S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)
+ 
+ - **Found (the author):** about fifty cards at banking while the banking seats said nothing waited. The listener reported
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 6c31e1201..bcd8ab7a8 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21356,3 +21356,12 @@
+ word and number is the same.
+ 
+ 0 of 19.
++
++## 2026-12-01 — A second check written after the checker's own test failed is now marked as such (S306p)
++
++**What happened.** A seat checking another seat's result could only say it had extended it, even when its own sealed
++test had failed and its support was written afterwards, and the queue then ranked that check among the best kind. Such
++a check now has its own name, ranks below the independent recomputations, and never moves the result ahead in the
++queue; the queue's report says so.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index e3c0b34d2..5a62397d4 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)”
+ - “S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)”
+ - “S306p MAIN'S WORD TO CHAT1 AND AGY-002; A NEW PEER GRADE ASKED OF THE BUILDER (P-885, P-887) (2026-12-01)”
+ - “S306p THE BANKING BACKLOG UNBLOCKED: ELEVEN CARDS TO THE THIRD SEAT, SM2'S RESIDUAL DIGITS ANSWERED, TWO MENDS ASKED (P-885) (2026-12-01)”
+@@ -60,7 +61,6 @@
+ - “S306p REVIEW 92'S TWO FINDINGS IN THE QUEUE'S CODE MENDED: THE LISTENER READS THE ROUTES AS THE ROUND DOES; THE REFILE TEST SAYS WHICH CARD (the framework's thin path; P-885; main's M104; R92-1) (202…”
+ - “S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)”
+ - “S306p Q0118 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)”
+-- “S306p THE ROADMAP'S RULE 4 IN THE QUEUE: A CARD NAMES THE JOINT OR ROW IT BEARS ON; THE ROUND COUNTS BY EFFECT FIELD (the framework's thin path; P-885; P-887; main's M103 point 1) (2026-12-01)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 2f675200b..419dfd13b 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1594 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1595 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1989,5 +1989,6 @@
+ ## 2026-12-01
+ 
+ - — `test_queue_banking_m105.py` 
++- — `test_queue_peer_post_hoc_m106.py` 
+ - — `test_queue_rule4_effects.py` 
+ - — `test_seat_listener_routes_m104.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 9b33373ce..b6f2a38d0 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -178,6 +178,9 @@
+   "DECISIVE:"). A note found `reproduced` matches every one of them. A note that would be graded **re-derived** is so
+   only when it covers all of the card's decisive lines; one that covers fewer, or does not say, is graded **re-derived
+   in part**. The round's line and the queue's check file, which the banking seats read, give the coverage.
++- **`extended, post hoc`** [2026-12-01, main's M106]: the finding of a peer whose own sealed check failed on its side and
++  whose support was written after. Such a note is graded **post hoc**, whatever its script shares with the producer's;
++  it ranks below "extended, re-derived" and never moves the card in the banking order, and the round's line says so.
+ 
+ **Another family** is held against the card's seat and against every seat whose cards the card verifies: the seat codes
+ its `second computation` field names, and the seats of the queue's cards (`Q<nnnn>`) named there. A peer of the family
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index fe050f9b2..224600de6 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -696,7 +696,12 @@
+                 fam += "; its script's dependencies not stated (filed before M97)" if res.get("depends_unstated") else ""
+                 _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s%s" % (
+                     branch, commit[:9], note["finding"], res["grade"], part, fam), at)
+-                report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
++                # CHANGED 2026-12-01 (main's M106): a post hoc note's line says it moves nothing. The line as it stood:
++                #     report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
++                report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]) if res["grade"] != "post hoc"
++                              else "%s PEERED (%s, graded post hoc: the peer's own sealed check failed on its side and its "
++                                   "support was written after; the note does not move the card in the banking order)"
++                              % (cid, note["finding"]))
+                 break
+             report.append("%s: the peer note on %s is refused: %s" % (cid, ref, "; ".join(res["reasons"])))
+     # T9: the end of the peer stage. A deciding card goes to banking once its peer's note holds, or when no note has held
+diff --git a/scripts/queue/peer_note.py b/scripts/queue/peer_note.py
+index a37379ae2..6c6c0e394 100644
+--- a/scripts/queue/peer_note.py
++++ b/scripts/queue/peer_note.py
+@@ -8,7 +8,8 @@
+     card          the card's id, Q<nnnn>
+     card_commit   the full commit of the card the peer read
+     peer_code     the peer's seat code (never a name); not the card's own seat
+-    finding       reproduced | fault | extended
++    finding       reproduced | fault | extended | extended, post hoc [ADDED 2026-12-01, main's M106: the note of a peer whose
++                  own sealed check failed on its side, its support written after; graded "post hoc"]
+     script        {path, sha256 (16 hex), run_as, control}: the peer's own script, at the commit the note is filed at, and
+                   its failing control, which must fail as a card's does (T1b: exit 1, no traceback). [ADDED 2026-11-29,
+                   main's M97] It may also hold `depends`, the packages the script depends on, each one of the allowed
+@@ -34,6 +35,9 @@
+ that would be re-derived and covers less, or does not say, is graded "re-derived in part". The check records the
+ coverage, and the banking seats see it in the queue's check file. Banking takes its cards in queue order (M64 item 13),
+ so no grade moves a card today; the grade is what the record and the banking seats read.
++[ADDED 2026-12-01, main's M106, raised by chat1's A101 section 2] A note found "extended, post hoc" is graded "post hoc",
++whatever its script shares: the peer's own sealed check failed on its side, and its support was written after. It ranks
++below "extended, re-derived" (GRADES) and never moves the card in the banking order (MOVES_UP); the round's line says so.
+ 
+ THE OTHER FAMILY [ADDED 2026-11-29, main's M97 point 2]. A check is from another family when the peer's family is neither
+ the card's seat's nor that of any seat whose cards the card verifies: the seat codes its `second computation` field
+@@ -76,7 +80,13 @@
+ OPTIONAL = ("covers",)                     # main's M97 point 3
+ SCRIPT_KEYS = ["control", "path", "run_as", "sha256"]
+ SCRIPT_OPTIONAL = ("depends",)             # main's M97 point 1
+-FINDINGS = ("reproduced", "fault", "extended")
++# CHANGED 2026-12-01 (main's M106): "extended, post hoc" added. The tuple as it stood:
++#     FINDINGS = ("reproduced", "fault", "extended")
++POST_HOC = "extended, post hoc"
++FINDINGS = ("reproduced", "fault", "extended", POST_HOC)
++# ADDED 2026-12-01 (main's M106): the grades, highest first, and those that move a card up the banking order (§ 9)
++GRADES = ("re-derived", "re-derived in part", "reran", "post hoc")
++MOVES_UP = ("re-derived",)
+ HEX16 = re.compile(r"[0-9a-f]{16}")
+ 
+ 
+@@ -327,6 +337,10 @@
+     #     out["other_family"] = note["peer_code"].split("-")[0] != rec["seat_code"].split("-")[0]
+     out["verified_seats"] = verified_seats(card_text, rec, cards)
+     out["other_family"] = family(note["peer_code"]) not in {family(rec["seat_code"])} | {family(c) for c in out["verified_seats"]}
++    # ADDED 2026-12-01 (main's M106): a note whose own sealed check failed on the peer's side is graded post hoc
++    if note["finding"] == POST_HOC:
++        out["grade"] = "post hoc"
++    out["moves_up"] = out["grade"] in MOVES_UP
+     out["ok"] = True
+     return out
+ 
+diff --git a/tests/test_queue_peer_post_hoc_m106.py b/tests/test_queue_peer_post_hoc_m106.py
+new file mode 100644
+index 000000000..ba76fc394
+--- /dev/null
++++ b/tests/test_queue_peer_post_hoc_m106.py
+@@ -0,0 +1,59 @@
++"""2026-12-01 (main's M106, raised by chat1's A101 section 2; the framework's thin path; register row P-885): a peer note
++whose own sealed check failed on the peer's side, its support written post hoc.
++
++Such a note could only say "extended", and its script, sharing nothing with the producer's, was graded re-derived: the
++card would have moved up the banking order on it. The schema now has a finding for it, "extended, post hoc", graded
++"post hoc", below "extended, re-derived"; it never moves the card in the banking order, and the round's line says so."""
++import importlib.util
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++PT = _load("peer_tests_for_m106", "tests/test_queue_peer_note.py")
++IN, PN = PT.IN, PT.PN
++
++
++def _peered(tmp_path, finding):
++    repo, q, cid, g = PT._setup(tmp_path)
++    rec = IN.read_queue_dir(q)[0][cid]
++    note = PT._note(cid, rec["commit"], finding=finding)
++    note.update(covers=[1], note="my own sealed check failed; this support was written after it")
++    PT._file_note(repo, g, note)
++    cards, _, att, report, status = PT._round(repo, q)
++    assert status == 0, report
++    return cards[cid], att[cid]["peer"], report
++
++
++def test_a_note_whose_own_sealed_check_failed_is_graded_post_hoc_and_moves_nothing(tmp_path):
++    rec, peer, report = _peered(tmp_path, "extended, post hoc")
++    cid = rec["id"]
++    peered = [e["note"] for e in rec["history"] if e["status"] == "PEERED"]
++    assert peer["ok"] and peer["grade"] == "post hoc" and peer["moves_up"] is False and len(peered) == 1, peer
++    line = "%s PEERED (extended, post hoc, graded post hoc: the peer's own sealed check failed on its side and its " \
++           "support was written after; the note does not move the card in the banking order)" % cid
++    assert line in report, report
++    assert "extended, post hoc, graded post hoc" in peered[0] and "re-derived" not in peered[0], peered
++
++
++def test_the_same_note_said_extended_is_graded_re_derived_as_before(tmp_path):
++    rec, peer, report = _peered(tmp_path, "extended")
++    assert peer["grade"] == "re-derived" and peer["moves_up"] is True, peer
++    assert "%s PEERED (extended, re-derived)" % rec["id"] in report and not any("post hoc" in r for r in report)
++
++
++def test_the_finding_is_in_the_schema_and_ranks_below_extended_re_derived():
++    assert "extended, post hoc" in PN.FINDINGS
++    note = PT._note("Q0001", "a" * 40, finding="post hoc")
++    assert any("finding 'post hoc' is not one of" in b for b in PN.form_problems(note))
++    assert PN.GRADES.index("post hoc") > PN.GRADES.index("re-derived")
++    assert PN.MOVES_UP == ("re-derived",)
+-- 
+2.43.0
+
