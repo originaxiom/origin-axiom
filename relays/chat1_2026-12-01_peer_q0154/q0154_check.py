@@ -39,7 +39,8 @@ reading.
 
 PLANTS (one wrong input per condition; --plant H# runs that one alone and exits 1 if caught; --control runs all and
 exits 1 if every plant is caught): H0 L's third entry xz + y. H1 (run 2; run 1's, X left out of the moves, was
-inert) distances from p_0 alone in place of Fix(C). H2 mu = 6 + 1/100 in place of 7. H3 Fix(C) replaced by p_0 and two points of B. H4 the Cesaro sum over k = 0..2N. H5 U_3 replaced by diag(2, 1, 1).
+inert) distances from p_0 alone in place of Fix(C). H2 mu = 6 + 1/100 in place of 7. H3 Fix(C) replaced by p_0 and
+two points of B. H4 the Cesaro sum over k = 0..2N. H5 U_3 replaced by diag(2, 1, 1).
 
 NOT CHECKED HERE: Q_216 and every claim on it (K_27 undefined in the visible text; its diameter 8, its 215 Neumann
 pairs, its vorticity); the masked values of lines 14 to 24; O_243's and O_729's Schur complements; Sigma_eff at mu > 6;
