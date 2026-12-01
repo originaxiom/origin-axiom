@@ -662,6 +662,7 @@ def _build_full_np(n, fix_idx, move_list):
 
 def _reduced_360_invariants(L_w6, L_y1, om_mat):
     """Eliminate core bulk on rotated L_w6, L_y1 and couple with dense 120x120 om_mat on 360D seam."""
+    iu = np.sqrt(np.complex128(-1))
     Sw = L_w6[:3, :3] - L_w6[:3, 3:] @ np.linalg.solve(L_w6[3:, 3:], L_w6[3:, :3])
     Sy = L_y1[:3, :3] - L_y1[:3, 3:] @ np.linalg.solve(L_y1[3:, 3:], L_y1[3:, :3])
     eye3 = np.eye(3, dtype=np.complex128)
@@ -676,16 +677,36 @@ def _reduced_360_invariants(L_w6, L_y1, om_mat):
     V_pos = evecs_h[:, pos_mask]
     d_pos = evals_h[pos_mask]
     inv_rt = np.float64(1) / np.sqrt(d_pos)
-    # Kinetic-normalized operator restricted to the coercive subspace (ker H_tot)^perp:
+    # Kinetic-normalized normal operator restricted to the coercive subspace (ker H_tot)^perp:
     M_sub = (V_pos.conj().T @ M_tot @ V_pos) * inv_rt[:, None] * inv_rt[None, :]
+    norm_comm = float(np.linalg.norm(M_sub @ M_sub.conj().T - M_sub.conj().T @ M_sub))
     svs = np.linalg.svd(M_sub, compute_uv=False)
-    eigs = np.linalg.eigvals(M_sub)
-    eigs_sorted = sorted(eigs, key=lambda z: (round(float(np.real(z)), 9), round(float(np.imag(z)), 9)))
-    return nullity, d_pos, svs, np.array(eigs_sorted, dtype=np.complex128)
+    re_eigs = np.linalg.eigh((M_sub + M_sub.conj().T) / np.float64(2))[0]
+    im_eigs = np.linalg.eigh((M_sub - M_sub.conj().T) / (np.float64(2) * iu))[0]
+    return nullity, norm_comm, d_pos, svs, re_eigs, im_eigs
+
+
+def _mp_cayley_unitary(d, seed_val):
+    """80-digit exact Cayley unitary U = (I - S)(I + S)^(-1) for skew-Hermitian S = -S^H."""
+    mp.mp.dps = 85
+    S = mp.matrix(d, d)
+    st = seed_val
+    for i in range(d):
+        st = (st * 6364136223846793005 + 1442695040888963407) & ((1 << 64) - 1)
+        S[i, i] = mp.j * (mp.mpf(int(st % 997) - 498) / mp.mpf(1009))
+        for j in range(i + 1, d):
+            st = (st * 6364136223846793005 + 1442695040888963407) & ((1 << 64) - 1)
+            re_v = mp.mpf(int(st % 997) - 498) / mp.mpf(1009)
+            st = (st * 6364136223846793005 + 1442695040888963407) & ((1 << 64) - 1)
+            im_v = mp.mpf(int(st % 997) - 498) / mp.mpf(1009)
+            S[i, j] = re_v + mp.j * im_v
+            S[j, i] = -re_v + mp.j * im_v
+    eye = mp.eye(d)
+    return (eye - S) * mp.inverse(eye + S)
 
 
 def run_e4_multi_space_haar_scrambling(regs, vspaces):
-    """E4: 12-trial Haar U(3) x U(|B|) x U(120) basis-scrambling invariance on 360D coupled operators."""
+    """E4: 12-trial Haar U(3) x U(|B|) x U(120) basis-scrambling invariance + 80-dps U(3) x U(|B|) check."""
     rng = np.random.default_rng(2026120108)
     pi_f = np.pi
     om_diags = {}
@@ -699,6 +720,7 @@ def run_e4_multi_space_haar_scrambling(regs, vspaces):
     max_unitarity_err = 0
     min_pair_dist = None
     max_spec_drift = 0
+    max_norm_comm = 0
     nullities_ok = True
 
     for sname in ("O_27", "Q_216"):
@@ -717,6 +739,8 @@ def run_e4_multi_space_haar_scrambling(regs, vspaces):
             base_ref[r] = _reduced_360_invariants(Lw_base, Ly_base, om_diags[r])
             if base_ref[r][0] != (12 if r == 0 else 8):
                 nullities_ok = False
+            if base_ref[r][1] > max_norm_comm:
+                max_norm_comm = base_ref[r][1]
 
         ens_f, ens_b, ens_reg = [], [], []
         for _ in range(6):
@@ -739,14 +763,17 @@ def run_e4_multi_space_haar_scrambling(regs, vspaces):
 
             for r in (0, 1):
                 om_rot = ureg @ om_diags[r] @ ureg.conj().T
-                nul, d_pos, svs, eigs = _reduced_360_invariants(Lw_rot, Ly_rot, om_rot)
-                b_nul, b_dpos, b_svs, b_eigs = base_ref[r]
+                nul, ncomm, d_pos, svs, re_e, im_e = _reduced_360_invariants(Lw_rot, Ly_rot, om_rot)
+                b_nul, _, b_dpos, b_svs, b_re, b_im = base_ref[r]
                 if nul != b_nul:
                     nullities_ok = False
+                if ncomm > max_norm_comm:
+                    max_norm_comm = ncomm
                 drift = max(
                     float(np.max(np.abs(d_pos - b_dpos))),
                     float(np.max(np.abs(svs - b_svs))),
-                    float(np.max(np.abs(eigs - b_eigs))),
+                    float(np.max(np.abs(re_e - b_re))),
+                    float(np.max(np.abs(im_e - b_im))),
                 )
                 if drift > max_spec_drift:
                     max_spec_drift = drift
@@ -758,23 +785,80 @@ def run_e4_multi_space_haar_scrambling(regs, vspaces):
                     if min_pair_dist is None or d_ij < min_pair_dist:
                         min_pair_dist = d_ij
 
+    # High-precision 80-dps mpmath U(3) x U(69) check on O_27 at lifted channel omega = pi:
+    mp.mp.dps = 85
+    n27, ops27, fix27 = vspaces["O_27"]
+    f_set27 = set(fix27)
+    ord27 = list(fix27) + [i for i in range(n27) if i not in f_set27]
+    pos27 = {idx: j for j, idx in enumerate(ord27)}
+    m_w6_27 = [ops27[k] for k in ("L", "R", "Linv", "Rinv", "X", "Xinv")]
+    c1_27 = ops27["C"]
+    c2_27 = _p_mul(c1_27, c1_27)
+    kc_27 = ops27["Kc"]
+    m_y1_27 = [ops27["L"], ops27["X"], ops27["Rinv"], kc_27, _p_mul(c1_27, _p_mul(kc_27, c2_27)), _p_mul(c2_27, _p_mul(kc_27, c1_27))]
+
+    def _mp_core(mlist):
+        M = mp.matrix(n27, n27)
+        for i in range(n27):
+            M[i, i] = mp.mpf(6)
+        for u in range(n27):
+            for mv in mlist:
+                M[pos27[mv[u]], pos27[u]] -= mp.mpf(1)
+        return M
+
+    Lw_mp = _mp_core(m_w6_27)
+    Ly_mp = _mp_core(m_y1_27)
+    uf_mp = _mp_cayley_unitary(3, 10801)
+    ub_mp = _mp_cayley_unitary(n27 - 3, 10802)
+
+    def _mp_schur_traces(Lw_m, Ly_m):
+        Sw_m = Lw_m[:3, :3] - Lw_m[:3, 3:] * mp.lu_solve(Lw_m[3:, 3:], Lw_m[3:, :3])
+        Sy_m = Ly_m[:3, :3] - Ly_m[:3, 3:] * mp.lu_solve(Ly_m[3:, 3:], Ly_m[3:, :3])
+        Hk = Sw_m + mp.pi * mp.eye(3)
+        Mk = Sy_m + mp.pi * mp.eye(3)
+        # Similarity-invariant traces of H_kin^(-1) M_raw (== M_hat up to similarity):
+        A = mp.lu_solve(Hk, Mk)
+        A2 = A * A
+        A3 = A2 * A
+        return [A[0, 0] + A[1, 1] + A[2, 2], A2[0, 0] + A2[1, 1] + A2[2, 2], A3[0, 0] + A3[1, 1] + A3[2, 2]]
+
+    tr_base = _mp_schur_traces(Lw_mp, Ly_mp)
+    Ut_mp = mp.matrix(n27, n27)
+    for i in range(3):
+        for j in range(3):
+            Ut_mp[i, j] = uf_mp[i, j]
+    for i in range(n27 - 3):
+        for j in range(n27 - 3):
+            Ut_mp[3 + i, 3 + j] = ub_mp[i, j]
+    Ut_dag = mp.matrix(n27, n27)
+    for i in range(n27):
+        for j in range(n27):
+            Ut_dag[i, j] = mp.conj(Ut_mp[j, i])
+    tr_rot = _mp_schur_traces(Ut_mp * Lw_mp * Ut_dag, Ut_mp * Ly_mp * Ut_dag)
+    mp80_err = max(abs(tr_rot[k] - tr_base[k]) for k in range(3))
+    mp80_ok = bool(mp80_err < mp.mpf(10) ** (-60))
+
     tol_u = float(np.float64(1) / (np.float64(10) ** 13))
     tol_s = float(np.float64(1) / (np.float64(10) ** 12))
     tenth = float(np.float64(1) / np.float64(10))
     e4_ok = (
         nullities_ok
+        and max_norm_comm < tol_s
         and max_unitarity_err < tol_u
         and min_pair_dist is not None
         and min_pair_dist > tenth
         and max_spec_drift < tol_s
+        and mp80_ok
     )
     return {
         "e4_passed": bool(e4_ok),
         "total_haar_triples_tested": 12,
         "hessian_nullities_preserved_12_and_8_ok": bool(nullities_ok),
+        "normal_commutator_lt_1e_12_ok": bool(max_norm_comm < tol_s),
         "unitarity_lt_1e_13_ok": bool(max_unitarity_err < tol_u),
         "all_90_pairwise_distances_gt_one_tenth_ok": bool(min_pair_dist is not None and min_pair_dist > tenth),
         "coupled_360_spectrum_and_sv_drift_lt_1e_12_ok": bool(max_spec_drift < tol_s),
+        "mp80_u3_x_ub_drift_lt_1e_60_ok": bool(mp80_ok),
     }
 
 
