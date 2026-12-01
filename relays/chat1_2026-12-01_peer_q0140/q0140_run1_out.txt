@@ -1,0 +1,17 @@
+DECISIVE: C0 input SHA-256 pinned True, 12 one-cusped manifolds: True
+DECISIVE: C1 every edge, meridian and longitude row holds to 1e-150 on all 12: True
+DECISIVE: C2 m004's shapes roots of X^2 - X + 1, each of the other 10 with a shape not quadratic to 10^30 (m247, m266, s070, s099, s136, s447, s560, s820, s850, s754): True
+DECISIVE: C3 tau_FD(m004) = 2 sqrt(3) i, tau_FD(m003) = 1/2 + i sqrt(3)/2, the other 10 with gap > 1/100 (10 of 10): False
+  m003 tau_FD (0.5 - 0.866025403784j), gap 0.0; SnapPy's own, reduced, differs by 1.73; Newton residual 2.12e-171
+  m004 tau_FD (5.48733041685e-171 - 3.46410161514j), gap 5.48733e-171; SnapPy's own, reduced, differs by 6.93; Newton residual 1.46e-171
+  m247 tau_FD (0.262055334307 - 1.03283379255j), gap 0.0655602; SnapPy's own, reduced, differs by 2.07; Newton residual 4.94e-171
+  m266 tau_FD (0.110261128737 - 1.24180783719j), gap 0.110261; SnapPy's own, reduced, differs by 2.48; Newton residual 5.1e-171
+  s070 tau_FD (0.0186973684647 - 1.95141583226j), gap 0.0186974; SnapPy's own, reduced, differs by 3.9; Newton residual 5.53e-171
+  s099 tau_FD (0.0170360569897 - 1.69929431131j), gap 0.0170361; SnapPy's own, reduced, differs by 3.4; Newton residual 5.86e-171
+  s136 tau_FD (0.381749731268 - 1.57892351656j), gap 0.11825; SnapPy's own, reduced, differs by 3.16; Newton residual 4.17e-171
+  s447 tau_FD (0.0579396374463 - 1.58535910371j), gap 0.0579396; SnapPy's own, reduced, differs by 3.17; Newton residual 5.2e-171
+  s560 tau_FD (0.47979718396 - 1.36511915311j), gap 0.0202028; SnapPy's own, reduced, differs by 2.73; Newton residual 6.42e-171
+  s820 tau_FD (0.278108004169 - 0.992528424208j), gap 0.0307554; SnapPy's own, reduced, differs by 1.99; Newton residual 2.74e-171
+  s850 tau_FD (0.18832411429 - 1.19853308081j), gap 0.188324; SnapPy's own, reduced, differs by 2.4; Newton residual 3.2e-171
+  s754 tau_FD (0.171483639461 - 1.00785022726j), gap 0.0223349; SnapPy's own, reduced, differs by 2.02; Newton residual 4.44e-171
+VERDICT: C0 to C3 hold: False
