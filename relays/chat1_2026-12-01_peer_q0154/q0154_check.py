@@ -38,8 +38,8 @@ Reported, not judged: Sigma_DN(6 I - W_6)'s rows on O_27 and O_81; both readings
 reading.
 
 PLANTS (one wrong input per condition; --plant H# runs that one alone and exits 1 if caught; --control runs all and
-exits 1 if every plant is caught): H0 L's third entry xz + y. H1 X left out of the moves. H2 mu = 6 + 1/100 in place
-of 7. H3 Fix(C) replaced by p_0 and two points of B. H4 the Cesaro sum over k = 0..2N. H5 U_3 replaced by diag(2, 1, 1).
+exits 1 if every plant is caught): H0 L's third entry xz + y. H1 (run 2; run 1's, X left out of the moves, was
+inert) distances from p_0 alone in place of Fix(C). H2 mu = 6 + 1/100 in place of 7. H3 Fix(C) replaced by p_0 and two points of B. H4 the Cesaro sum over k = 0..2N. H5 U_3 replaced by diag(2, 1, 1).
 
 NOT CHECKED HERE: Q_216 and every claim on it (K_27 undefined in the visible text; its diameter 8, its 215 Neumann
 pairs, its vorticity); the masked values of lines 14 to 24; O_243's and O_729's Schur complements; Sigma_eff at mu > 6;
@@ -51,6 +51,11 @@ PRIOR, before the run: this seat built O_{3^k} and its moves in PEER_Q0051, Q009
 5832 known there); the Fix(C) points and the Sym^2 and Cesaro algebra follow from the definitions by hand; the
 diameters, the Neumann values and the Schur rows unknown here before the run. The roadmap's step 3 names this
 elimination; this seat read that row through the mask. Not blind to the mass ratios (W-L1); nothing here uses them.
+
+RUNS. Run 1 (run1/): H0 to H5 held, but the control exited 0: the H1 plant (X left out) was inert, the diameters
+being the same without X (post hoc, X = C o R as maps). Four candidate plants were then tried post hoc
+(q0154_posthoc_plants.txt); run 2 changes only the H1 plant, to the one that changes the diameters (p_0 alone as the
+source). The condition is as written.
 
 Decisive lines print booleans, integers and exact rationals only. Standard library, numpy, sympy and python-flint.
 """
@@ -153,9 +158,8 @@ SIX = {"map": [["L"], ["R"], ["C", "L", "Ci"], ["Li"], ["Ri"], ["C", "Li", "Ci"]
 
 def diameter(k, reading, plant=None):
     pts, mv = orbit(k)
-    words = SIX[reading] if plant != "H1" else [["L"], ["R"], ["Li"], ["Ri"]]
-    fs = [word_map(mv, w, reading) for w in words]
-    dist = {u: 0 for u in fixc(pts)}
+    fs = [word_map(mv, w, reading) for w in SIX[reading]]
+    dist = {u: 0 for u in ([(3, 3, 3)] if plant == "H1" else fixc(pts))}        # run 2's plant
     todo = deque(dist)
     while todo:
         u = todo.popleft()
