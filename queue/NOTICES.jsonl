@@ -1329,3 +1329,5 @@
 {"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0098", "text": "Q0098 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0099", "text": "Q0099 at banking: V1: the seat's own run: the decisive lines are 4 with hash 522aec8e4725788f; the card says 4 with aa6211756752f31b; read as a residual-bound correction (main's M105), the sealed script cannot be rerun on the runner to compare with: the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"}
 {"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0081", "text": "Q0081 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-01T20:04:55Z", "branch": null, "card": "Q0166", "text": "Q0166 REPRODUCED from the author's heavy rerun (deciding: True)"}
+{"at": "2026-12-01T20:04:55Z", "branch": null, "card": "Q0166", "text": "Q0166 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}

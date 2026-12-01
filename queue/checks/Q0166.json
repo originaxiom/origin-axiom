@@ -107,5 +107,9 @@
  "deciding": true,
  "waits_on": [],
  "premises_refiled": [],
- "firewall": []
+ "firewall": [],
+ "heavy_result": {
+  "file": "queue/heavy/Q0166.json at ea9730a70",
+  "problems": []
+ }
 }

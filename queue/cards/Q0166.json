@@ -5,8 +5,8 @@
  "commit": "c2746051ba51758486d714b9d1030b89f042745f",
  "card_path": "relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md",
  "title": "B2016: the whole's small group with the same six moves, on the cosets of every class of its subgroups (45 at mod 27, 100 at mod 81), halves in the whole's form on 4 and 8 of them, the whole's own orbit among them; so the halving is a proper",
- "status": "FILED",
- "deciding": null,
+ "status": "OFFERED",
+ "deciding": true,
  "heavy": true,
  "refiles": [
   "Q0006",
@@ -18,6 +18,18 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0006, Q0121"
+  },
+  {
+   "at": "2026-12-01T20:04:55Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the author's heavy rerun, queue/heavy/Q0166.json at ea9730a70: 8 decisive lines, hash 1a7019700739d47f; the control exited 1; guard: none: the author's machine, by the author's choice"
+  },
+  {
+   "at": "2026-12-01T20:04:55Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
   }
  ],
  "claim_sha256": "870a3a8c526e7a316c7eebb0d718700545b7c58bd3c5366bf9f2f6bf82a4be08"
