@@ -1,0 +1,21 @@
+{
+ "card": "Q0119",
+ "card_commit": "d4f4c82947e61fcf3401bae1228f2c39d78c7447",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: the card cannot be decided cold. Its definitions are \"A94 section 2 to section 6\" (the thirteen orderings, their domains, the five restrictions, the pass rule and the dating rule), a document neither written on the card nor a premise on main; and its decisive script reads SnapPy extraction files (the cusped census to 5 tetrahedra, volumes, maximal cusp volumes, exceptional slopes of length at most 6, and knot tables to 12 crossings with their 2977 Alexander polynomials) committed on the producer's branch, not frozen on main. Main's settlement at 223abc58d returned SnapPy censuses without frozen data (Q0023, Q0040, Q0070); M74 then froze the census to 6 tetrahedra with presentations, which does not hold the volumes, cusp volumes, slopes or knot tables this card needs. The numbers on the card this seat can compute hold under its own code: m004's monodromy [[2, 1], [1, 1]] has dilatation phi^2 = 2.61803; Lehmer's number is 1.17628, below phi^2, and its 9th power, 4.31, is above it. To meet it: write A94's definitions into the card, and freeze on main the SnapPy and knot-table numbers the orderings read (or pin them to a file on main at a stated commit). Disclosed: this seat's expectation for this card was written before its script's first run but committed a minute after it (K3), unchanged; the label \"expectations committed first\" is therefore not claimed. The control takes the parabolic [[1, 1], [0, 1]] as monodromy: its dilatation is 1, not phi^2, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0119_own.py",
+  "sha256": "609baa443ab5980f",
+  "run_as": "python3 relays/claims/banking/q0119_own.py",
+  "control": "python3 relays/claims/banking/q0119_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "dd1715a15982c6bc"
+ },
+ "labels": [
+  "recomputed independently",
+  "tested against planted errors"
+ ]
+}

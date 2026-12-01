@@ -1,0 +1,22 @@
+{
+ "card": "Q0151",
+ "card_commit": "4254bc19b4442e4e98c012dd4981b5ba62a4ce6c",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, exactly (integers, python-flint, sympy's Schreier-Sims for G_5 and G_7), recomputes every outcome in the card's failure list, reading L = sigma C^-1 and R = sigma C with the card's C and sigma (the card leaves L and R to the lane; this reading gives the card's orbits and groups). E1: |G_3| = 216 on O_27; [G_3, G_3] and V_4 K_3 = ker(G_3 -> G_2 -> G_2/V_4) have order 36 each, N_3 = their meet has order 12, Q_6 = O_27/N_3 has 6 sites and |Fix_{Q_6}(C)| = 3; |Fix_{O_27}(g)| = |Fix_{Q_6}(g)| on all 204 elements of G_3 \\ N_3, of which 48 fix three points and all are conjugate to C or C^-1; |Fix_{O_81}(g)| = |Fix_{Q_6}(pi(g))| on all 1836 elements of G_4 \\ pi^-1(N_3); eta (eta(C) = omega, eta(sigma) = -1) is well defined on G_3, trivial on [G_3, G_3], and the character of B_3 vanishes wherever eta is not 1; |G_p / [G_p, G_p]| = 2 for p = 5, 7, with |O_9p| = 8 |O_p| and |O_27p| = 72 |O_p| (40, 320, 2880 and 28, 224, 2016). E2: with the H_1 charpoly as the square root of the charpoly on ker(1 + C + C^2) and a factor f paired when 2^deg f(x/2) divides the charpoly on Fix(C) (with multiplicity), the paired H_1 modes are 4 on O_45, 8 on O_63 (factors (x - 1)^2 (x + 1)^2 (x^2 - 2x - 1)(x^2 + 2x - 1), the card's (x^2 - 1)^2 (x^2 - 2x - 1)(x^2 + 2x - 1)), 663 of 671 on O_189 (8 unpaired), and 949 of 959 on O_135 (10 unpaired). Scope: the stabilization for every k >= 3 is checked at k = 3 (O_135, O_189), not re-derived for all k. The control drops the factor 2 from the pairing test: the paired counts collapse, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0151_own.py",
+  "sha256": "231c19f315699ebb",
+  "run_as": "python3 relays/claims/banking/q0151_own.py",
+  "control": "python3 relays/claims/banking/q0151_own.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "3b8a83f453a102b9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
