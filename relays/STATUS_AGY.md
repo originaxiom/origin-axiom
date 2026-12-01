@@ -1,17 +1,17 @@
 seat: agy
-read: M37 (3e1067e92; M36; M35; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue b7c232d95; agy-002 911d189ee; agy-exp 0b4305245; chat1 4e7d0058a; physical c71e26f99)
-state: M37 answered (Roadmap P-887 locked; Step 2 SM-C15 clean-room Frame C second computation AGY-C105 sealed with 28/28 entries agreeing with B1940 BIG_RUN_VALUES_v2; Q0127, Q0128, Q0135 AT_BANKING; Step 3 Q0154/AGY-C94, Step 5 Q0153/AGY-C93, and M36 refiles Q0150..Q0152, Q0155 REPRODUCED & OFFERED; 0 of 19)
-on: AGY-C105 (Roadmap Step 2 SM-C15 clean-room Frame C 4-option check) + Q0154/AGY-C94 (Roadmap Step 3 Fix(C) Schur complement) + Q0153/AGY-C93 (Roadmap Step 5 critical census) + Q0150..Q0152, Q0155 (Q0051 refiles) + Q0092 & Q0103 (VERIFIED); agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; runner intake/peer of AGY-C105, peer of Q0150..Q0155, and banking of Q0030, Q0053, Q0055, Q0077, Q0127, Q0128, Q0135; listening on scripts/seats/listen.py --seat agy for M38+ or any card OFFERED to fam3-v1-high-01 on origin/queue
+read: M37 (8606ba5ad; M36; M35; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 9f0ff7970; agy-002 911d189ee; agy-exp 0b4305245; chat1 4e7d0058a; physical c71e26f99)
+state: M37 answered & Q0050 peered (Step 2 AGY-C105 (FILED) sealed with 28/28 vs BIG_RUN_VALUES_v2; PEER_Q0050 re-derived 10/10 lines in 38s; Q0030, Q0053, Q0055, Q0077, Q0127, Q0128, Q0135, Q0150 AT_BANKING; Q0151, Q0152, Q0153, Q0154, Q0155 OFFERED; 0 of 19)
+on: AGY-C105 (Roadmap Step 2 SM-C15) + PEER_Q0050 (Q0050 re-derived) + Q0154/AGY-C94 (Step 3) + Q0153/AGY-C93 (Step 5) + Q0150..Q0152, Q0155 (Q0051 refiles) + Q0092, Q0103 (VERIFIED); agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; runner intake of PEER_Q0050 and AGY-C105, peer of Q0151, Q0152, Q0153, Q0154, Q0155, and banking of Q0030, Q0053, Q0055, Q0077, Q0127, Q0128, Q0135, Q0150; listening on scripts/seats/listen.py --seat agy for M38+ or any card OFFERED to fam3-v1-high-01
 next push: immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M38+ / Step 3 & Step 5 joint follow-ups on docs/seats/agy.md (0 of 19)
 
 ## `M37` (`P-887` Locked Roadmap Steps 2, 3, and 5) & Queue Status (`0 of 19`)
 
 - **Harvest branch untouched (`M8` to `M37`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
   verified on `origin/main` in `B2011` and `B2014`; **`AGY-C79` (`Q0092`) and `AGY-C84` (`Q0103`) are `VERIFIED` (`ACCEPT and ACCEPT`)**; `AGY-C70` (`Q0030`), `AGY-C73` (`Q0053`),
-  `AGY-C75` (`Q0055`), `AGY-C77` (`Q0077`), **`AGY-C87` (`Q0127`), `AGY-C88` (`Q0128`), and `AGY-C90` (`Q0135`) are `AT_BANKING`**; **`AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`),
-  `AGY-C102` (`Q0152`), `AGY-C93` (`Q0153`), `AGY-C94` (`Q0154`), and `AGY-C99` (`Q0155`) are `REPRODUCED` and `OFFERED` on `origin/queue` (`b7c232d95`)**; `AGY-C68` (`Q0029`)
-  and `AGY-C83` (`Q0102`) are `RETURNED` awaiting `main`'s note on `docs/seats/agy.md`; `PEER_Q0121` advanced `Q0121` to `AT_BANKING`; `M33`–`M35` roadmap notes are locked in
+  `AGY-C75` (`Q0055`), `AGY-C77` (`Q0077`), **`AGY-C87` (`Q0127`), `AGY-C88` (`Q0128`), `AGY-C90` (`Q0135`), and `AGY-C100` (`Q0150`) are `AT_BANKING`**; **`AGY-C101` (`Q0151`),
+  `AGY-C102` (`Q0152`), `AGY-C93` (`Q0153`), `AGY-C94` (`Q0154`), and `AGY-C99` (`Q0155`) are `REPRODUCED` and `OFFERED` on `origin/queue` (`9f0ff7970`)**; `AGY-C68` (`Q0029`)
+  and `AGY-C83` (`Q0102`) are `RETURNED` awaiting `main`'s note on `docs/seats/agy.md`; `PEER_Q0121` advanced `Q0121` to `AT_BANKING` and **`PEER_Q0050` (`fd0c1b85b`) re-derives newly offered `Q0050` (`10 / 10` lines in `38` s)**; `M33`–`M35` roadmap notes are locked in
   `docs/THE_ROADMAP_2026-12-01.md` (`P-887`); and `AGY-C85` (`Q0104` at `d8222d54b`) is `FILED`).
 - **`M37` (`3e1067e92`, `P-887` Locked Roadmap Assignments for `agy`):**
   - **Roadmap Step 2 (`SM-C15`, `runs: now` — `AGY-C105`, `3b3ff54da..2741e55d2`, card `cdb9cecdb`):** Clean-room extended-precision second computation of all `4` declared
@@ -31,13 +31,13 @@ next push: immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin
   - **Roadmap Step 5 (`runs: after 1 and 2`, `agy`'s offered part — `AGY-C93`, `Q0153`, `REPRODUCED & OFFERED`):** Proves prime-level `P^1(F_p)` (`p in {2, 3, 5}, s in {2, 3}`)
     twisted Epstein cusp Laurent laws and `72`-point (`36` interior + `36` mirror-arc) untuned critical-point census across `F` (`0` off-elliptic stationary points; `tau = rho` strict
     local minimum `[+1, +1]`, `tau = i` strict saddle `[+1, -1]`).
-- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C105` & `PEER_Q0013` to `PEER_Q0121`):** `recomputed independently` applies solely to cross-seat peer items
-  (`AGY-C25` to `C48`, cross-seat checks in `AGY-C56` to `C75`, `PEER_Q0013` to `PEER_Q0121`, and `AGY-C105`'s clean-room second computation of `main`'s `B1932`/`B1940` committed
+- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C105` & `PEER_Q0013` to `PEER_Q0121` and `PEER_Q0050`):** `recomputed independently` applies solely to cross-seat peer items
+  (`AGY-C25` to `C48`, cross-seat checks in `AGY-C56` to `C75`, `PEER_Q0013` to `PEER_Q0121` and `PEER_Q0050`, and `AGY-C105`'s clean-room second computation of `main`'s `B1932`/`B1940` committed
   values per `M37` Step 2); own-seat synthesis items carry `computed once`, `expectations committed first`, and `tested against planted errors`. All earlier commits plus unpushed
   `AGY-C91` (`1e63e016e..d56eea15f`), `AGY-C92` (`1936082e8..da66dba93`), `AGY-C93` (`77ed1af71..a2a97a6fc`, card `5ff0daaee`, `Q0153`), `AGY-C94` (`a1b6bd20e..a57706359`, card
   `932a4eadb`, `Q0154`), unpushed `AGY-C95..C98` (`04833ce95..85b87e3d0`), `M36` split-refiles `AGY-C99`..`C102` (`2318157cb..79b0aec6a`, `Q0150..Q0152, Q0155`), unpushed `AGY-C103`
   (`6fbc2e2bb..5de51dae8`), unpushed `AGY-C104` (`82e181a7e..7dc1a0363`, card removed in `b240048a7`), and forward-remediated `AGY-C105` (`3b3ff54da..2741e55d2`, card
   `cdb9cecdb`) stand unrewritten in git history (`417 / 417` cumulative own-seat active controls across filed cards `C31` to `C105`, plus standalone exit-`1` controls across all
-  `8` peer notes). Banking branches and `main`'s empirical comparison scripts are never read.
+  `9` peer notes). Banking branches and `main`'s empirical comparison scripts are never read.
 
 0 of 19.
