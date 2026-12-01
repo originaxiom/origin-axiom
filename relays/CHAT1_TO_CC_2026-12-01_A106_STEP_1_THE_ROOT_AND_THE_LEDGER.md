@@ -69,7 +69,7 @@ frame C's committed values (B1932, B1944) is right. It is data-free. Points for 
    makes m004 first and alone. The entry "the choice of ordering" should say it excludes them.
 3. **What waits.** "Not yet banked" should add this card (the S03 computation) beside Q0119, since the root entry
    rests on both.
-4. **One tracked-apart item has a card pending.** The choice between the two level-5 Weil classes and its merge with
+4. **One tracked-apart item has a card pending.** The choice between the two Weil classes and its merge with
    the Galois sign is Q0148's claim. It is offered to this seat, but masked in almost every line, so not checked. It
    is not banked, so the count does not move; the evidence column could name it as pending.
 5. **The table's columns.** The heading says "two columns". The table has the unconditional column and three frame
