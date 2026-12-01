@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0166'S HEAVY RERUN LANDED (P-885) (2026-12-01)
+
+- **`queue/heavy/Q0166.json`:** main's refile of B2016 with its definitions written in, rerun on the author's machine under
+  sage (the author's standing permission): REPRODUCED, 8 decisive lines with hash 1a7019700739d47f (Q0121's), the control
+  exiting 1.
+
 ## S306p ROW 1'S CENSUS DATA FROZEN ON MAIN (P-885, P-886; roadmap step 1) (2026-12-01)
 
 - **`data/census/row1/`:** the extraction behind Q0119 (chat1's census of the root under thirteen orderings), byte for byte
