@@ -1,0 +1,9 @@
+A: D5 431 BD5 1199 D5 not BD5 0 all even torsion True C4 57 2g 46 3g 11 m003 0 48 BD5 2g 1041
+C: irreducible triples 14999, all realised True; 128-locks 18, full-248 14, obstructed 4, full-248 by tetrahedra 2..6 [0, 0, 2, 1, 11]; m003 hits 4
+E: full-248 locks with 2T 4 ['s063', 's069', 's590', 's881'] ; with H_1 = Z 0 [] Aut(2T)-classes []
+B: edges only F5-solutions 609 some solution outside F5 1193 solutions but none in F5 586 any 1195 | 3-gen C4 with: F5 8 outside 11 only-outside 3 any 11
+B: edges + cusp F5-solutions 326 some solution outside F5 634 solutions but none in F5 421 any 747 | 3-gen C4 with: F5 3 outside 4 only-outside 1 any 4
+DECISIVE: census D_5 431, BD_5 280, D_5 without BD_5 151 all with even H_1 torsion, H_per = C_4 on 163 (145 two-generator, 18 three-generator), m003 none, with 4 full-2D SL(2, F_25) hits: False
+DECISIVE: F_25 gluing with the cusp equations: 326 manifolds with an F_5 solution, 634 with a solution outside F_5, 9 of the 18 three-generator C_4 manifolds among the latter: False
+DECISIVE: Fricke search over 14999 triples on the 235 BD_5 two-generator manifolds: 57 128-locks = 38 full-248 (1/0/2/7/28 by tetrahedra) + 19 obstructed; 10 full-248 locks with 2T, 6 of them with H_1 = Z, each with 2 Aut(2T)-classes: False
+RESULT: the card does not reproduce as stated
