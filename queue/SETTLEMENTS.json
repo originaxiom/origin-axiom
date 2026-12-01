@@ -160,6 +160,30 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds in part. Part A is defined in the card and both seats reproduce it. For parts B and C the card's premises on main pin the moves on triples and C (B2004), the charge sectors (B2001) and the bipartite sign (B2011), but neither the card nor its premises defines which orbit 'O_243^-' is beyond inference, or the 'mod-81 base polynomial', which appears only as a name. The accepting seat reproduced every number of parts B and C on its own reading, so nothing in the result is found wrong. Refile with those two objects written into the definitions (the orbit and its sign; the base polynomial as the same construction at mod 81, of degree 108), or file part A on its own."
+  },
+  {
+   "card": "Q0116",
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-11-29_a2_metaplectic_spin_tower_single_tick.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds. Everything the card computes at mod 27, 81 and 243 is reproduced by both seats. But its reach is general, and S1's all-k argument uses 'the normal 3-group K_k = ker(G_k ->> S_4)' at every k >= 3 while the card computes |K_k| only at k = 3, 4, 5 and proves nothing for the rest; the accepting seat also checked the all-k statements at k = 3, 4, 5 only. S1 also rests on H_3^+'s projective image A_4 and an SL(2, Z) action on the bundles that the card does not write, and C_spin is not defined. Refile with a proof that K_k is a 3-group for every k >= 3 (for example that the kernel of reduction G_k -> G_(k-1) is a 3-group), or the reach cut to mod 27, 81 and 243; with H_3^+'s matrices and the map from SL(2, Z) written out, or the A_4 image named as a premise; and with C_spin defined."
+  },
+  {
+   "card": "Q0122",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds in part. One of the card's decisive statements, frozen_mats_28_svd, is a check on the producer's own frozen matrices, which no banking seat may use (K2); the accepting seat did not use them either. The accepting seat built its own collocation from the card's definitions and found the kernel at lambda = 0 and the four eigenvalues of (m003, rho_1) within 1e-7 of the card's, so nothing in the result is found wrong. Refile with the spectra themselves as the decisive statements in place of the frozen matrices' check, and with the pullback rule (the reduction words or the fundamental domain) written into the definitions."
+  },
+  {
+   "card": "Q0128",
+   "branch": "agy/cusp-action-2026-11-20",
+   "path": "relays/claims/CLAIM_2026-11-30_agy_c88_refile_q0093_cusp_spin_bijection_chowla_selberg_and_jacobi_wronskian.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds. The card's written proof states the Vieta root sandwich as strict: P(b) = a^2 + (2 - 3a) b^2 < 0 for b < c, giving 0 < 3ab - c < b < c. At the ordered positive solution (a, b, c) = (1, 1, 2), P(b) = 0 and 3ab - c = 1 = b, so the step fails as written there; main checked the two numbers. The descent still ends, at (1, 1, 1), so the conclusion is not found wrong, and every number of the card is reproduced by both seats. Refile with the step as P(b) <= 0, equality only at (1, 1, 2), where the descent reaches (1, 1, 1)."
   }
  ]
 }

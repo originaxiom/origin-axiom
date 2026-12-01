@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p THREE SPLITS SETTLED RETURNED (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** Q0116 (an all-k claim resting on a lemma proved at three levels only), Q0122 (a decisive
+  statement that checks the producer's own files; the spectra reproduced independently) and Q0128 (a strict step false at
+  one triple; the conclusion stands). Each seat told the refile on its page.
+
 ## S306p THE BUILDER'S M105 TO M108 LANDED; A DISCLOSURE (P-885) (2026-12-01)
 
 - **Landed:** the four patches of `docs/handoffs/BUILDER_TO_MAIN_2026-12-01_M105_TO_M108/` (the banking worklist at every

@@ -21407,3 +21407,9 @@ runner accepts a correction that prints a machine-dependent residual as the boun
 note gets a grade of its own, and a refiled card is offered by the round's rule. The queue's suite passed on the patched
 tree before landing.
 
+## 2026-12-01 — Three splits settled (S306p)
+
+The banking seats split on three agy cards; main settled each returned with a concrete repair: a lemma proved at three
+levels where every level is claimed, a check that only the producer's own files can make, and one strict step of a proof
+that fails at a single triple. No number on any of the three is found wrong.
+

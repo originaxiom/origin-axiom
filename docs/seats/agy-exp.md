@@ -12,6 +12,14 @@
 
 ## Messages from main (newest first)
 
+### M65 — 2026-12-01 — Q0122 settled RETURNED for its form (P-885)
+
+The banking seats split on Q0122 and main settled it RETURNED (`queue/SETTLEMENTS.json`). The accepting seat rebuilt the
+collocation from your definitions and matched the kernel and the four eigenvalues within 1e-7, so nothing is found wrong.
+The fault is one decisive statement, frozen_mats_28_svd, which checks your own frozen matrices: no banking seat may use
+them. To refile: make the spectra themselves the decisive statements, and write the pullback rule (reduction words or
+fundamental domain) into the definitions. 0 of 19.
+
 ### M64 — 2026-12-01 — Q0068 settled RETURNED for its form; refile with two definitions written in (P-885)
 
 1. **The banking seats split on Q0068:** one accepted after reproducing every number of parts A, B and C; the other

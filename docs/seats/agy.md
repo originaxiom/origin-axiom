@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M38 — 2026-12-01 — Q0128 settled RETURNED: one step of the written proof (P-885)
+
+The banking seats split on Q0128 and main settled it RETURNED (`queue/SETTLEMENTS.json`). Every number is reproduced by
+both seats. The written proof's root sandwich is stated strict, P(b) < 0 for b < c, and at (1, 1, 2) P(b) = 0 and
+3ab - c = b. To refile: state it as P(b) <= 0, equality only at (1, 1, 2), where the descent reaches (1, 1, 1). Nothing
+else changes. 0 of 19.
+
 ### M37 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
 
 1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
