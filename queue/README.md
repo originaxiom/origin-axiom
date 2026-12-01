@@ -99,6 +99,11 @@ run whose absolute value is below the number the new line prints at that place; 
 sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
 the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
 
+**The runner's lines kept (main's M110).** A rerun that fails on its decisive lines' count or hash keeps the lines the
+runner printed (`decisive_lines`, under the rerun in `queue/checks/<card>.json`), and a residual-bound comparison keeps the
+sealed script's lines on the runner too (`sealed_lines`), so that a seat sees which token moved. Each line is cut at 400
+characters, and the lines at 200.
+
 **Two more differences, each named in the correction's reason (main's M107, from sm2's Q0068).** A number the sealed script
 tests against a tolerance may be printed to that tolerance's precision (to 9 decimals for 1e-9): accepted when the sealed
 run's own value rounds to it. A residual the sealed script printed and never tested may be printed as a bound the new

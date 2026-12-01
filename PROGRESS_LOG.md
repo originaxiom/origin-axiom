@@ -21487,3 +21487,11 @@ report, is now also written as a file the queue keeps with its record, so the le
 cite it.
 
 0 of 19.
+
+## 2026-12-01 — A refused check now shows the lines the queue's machine printed (S306p)
+
+**What happened.** When the queue reran a checking seat's script and its key lines did not match what the seat had
+sealed, the queue said only that they differed. It now keeps the lines its own run printed, so the seat can see which
+number moved.
+
+0 of 19.

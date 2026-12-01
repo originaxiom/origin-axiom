@@ -525,6 +525,9 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
         b = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix, allow_static=allow_static,
                      accept=lambda lines: bound_problems(a["decisive_lines"], lines, n_sealed, tested, added, why)[0])
         first, out["rerun"], res = res, b, b
+        # ADDED 2026-12-01 (main's M110 point 5): the check keeps the sealed script's lines on the runner beside the new
+        # script's, so that a seat sees what was compared
+        b["sealed_lines"] = RR.capped(a["decisive_lines"])
         if b["status"] == "REPRODUCED":
             out["corrected"]["residual_bounds"] = bound_problems(a["decisive_lines"], b["decisive_lines"], n_sealed,
                                                                  tested, added, why)[1]

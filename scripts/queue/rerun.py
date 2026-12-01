@@ -169,6 +169,18 @@ def decisive_lines(stdout, as_printed=False):
     return [" ".join(l.split()) for l in lines] if as_printed else [normalise(l) for l in lines]
 
 
+# ADDED 2026-12-01 (main's M110 point 5): a rerun that fails on its decisive lines' count or hash keeps the lines the
+# runner printed, so that a seat can see which token moved (sm's Q0045, whose lines print counts and minima with no
+# residual). Each line is capped, and so is their number; the lines are short.
+LINE_CAP, LINES_CAP = 400, 200
+
+
+def capped(lines):
+    """the lines as kept in a check: each at most LINE_CAP characters, at most LINES_CAP of them, a cut said"""
+    out = [l if len(l) <= LINE_CAP else l[:LINE_CAP] + " ... (cut: %d characters)" % len(l) for l in lines[:LINES_CAP]]
+    return out + (["... (cut: %d lines in all)" % len(lines)] if len(lines) > LINES_CAP else [])
+
+
 def decisive(stdout):
     """(the number of decisive lines, the first 16 hex of their normalised hash)"""
     lines = decisive_lines(stdout)
@@ -673,6 +685,7 @@ def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=F
         elif (n, h) != (int(d.group(1)), d.group(2)):
             res["reasons"].append("the decisive lines are %d with hash %s; the card says %s with %s"
                                   % (n, h, d.group(1), d.group(2)))
+            res["decisive_lines"] = capped(decisive_lines(out, as_printed=True))     # main's M110 point 5
         if res["reasons"]:                            # M64 item 6: what the run found decides before the control runs
             res["status"] = "RETURNED_AT_INTAKE"
             return res

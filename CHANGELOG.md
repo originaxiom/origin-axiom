@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p THE CHECK KEEPS THE RUNNER'S DECISIVE LINES WHEN THEIR HASH FAILS (the framework's thin path; P-885; main's M110 point 5; sm's Q0045) (2026-12-01)
+
+- **Asked (M110, for sm's Q0045, whose lines print counts and three-digit minima with no residual):** when a banking rerun
+  fails only on its decisive lines' count or hash, the check keeps the lines the runner printed, and in a residual-bound
+  comparison the sealed script's lines as well, under the rerun in `queue/checks/<card>.json`.
+- **Now:** the rerun keeps `decisive_lines`, as printed (spaces squeezed), whenever the lines' count or hash fails, for
+  every rerun (a card's at intake, a peer's, a banking seat's); the residual-bound comparison keeps `sealed_lines` beside
+  the new script's. A line is cut at 400 characters and the lines at 200, each cut said (`rerun.capped`).
+- **The tests:** `tests/test_queue_runner_lines_m110.py`, three, failing on main's code. Each of three changes fails one.
+
 ## S306p THE COUNT BY EFFECT FIELD AS A FILE: queue/EFFECTS.json, WRITTEN BY EACH ROUND (the framework's thin path; P-885; P-887; main's M110 point 4) (2026-12-01)
 
 - **Asked (M110):** the round writes the rule-4 effects count to the queue's branch at `queue/EFFECTS.json` (per seat, its
