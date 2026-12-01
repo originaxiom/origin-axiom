@@ -1,0 +1,21 @@
+{
+  "card": "Q0156",
+  "card_commit": "787d3f29894ee224c230e59418cdad0d65566774",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: all four parts reproduce in my own exact recomputation (standard library and sympy), from the card's definitions alone, reading nothing of the producer's folder. (1) |SL(2, F_25)| = 15600, and it is perfect: the commutators of four elements already generate all of it. -I = [a, b] with <a, b> = Q_8. In G_E8 = (SL x BD_5)/<(-I, j^2)> the order is 156000. The centre is (+-I x <j^2>)/Z_2, of order 2. [BD_5, BD_5] = <r> does not contain j^2, so the commutator subgroup has order 78000 and the abelianization is Z/2. (2) Over F_25 = F_5[d]/(d^2 - 2), all 15625 points conserve kappa under L, R and P, and exactly 2 points are fixed by both L and R. P maps every <L, R>-orbit onto itself. The cusp leaf has 701 points, in <L, R>-orbits of 600, 60, 40 and 1 (the same under <L, R, P>). Realising each trace triple by a pair (A, B) in SL(2, F_25), with A over class representatives including every +-U(b), gives |<A, B>| = 15600, 240, 120 and 8. m004's fibre triple lies in the 600-orbit. (|Fix Fr|, |Fix P o Fr|) is (0, 12), (0, 2), (40, 4) and (1, 1), every orbit being Fr- and P-stable. (3) By exhaustive Hom tables: Q_3 -> BD_5 has 2 homs and BD_5 -> Q_3 has 4, all with images of order 1 or 2; Hom(2T, BD_5) = 1. SL(2, F_5) inside SL(2, F_25) contains BD_5 and 2T, and v_3(156000) = 1 < 2. (4) sympy's minimal polynomials of sqrt(-3) + sqrt5 + sqrt(-7) and sqrt(-3) + sqrt5 are exactly the card's degree-8 and degree-4 polynomials, both irreducible over Q. On the 22 odd primes 7..97, (105/p) = (-3/p)(5/p)(-7/p). As a check of my own, the degree-8 polynomial splits into linear factors exactly when all three symbols are +1, and into quadratics otherwise, on every prime not dividing its discriminant 2^84 3^10 5^4 7^4 47^2; 47 is an index divisor there, not a ramified prime. The card's 'Kronecker multiplicativity' is read as the symbol identity. Labels: 'proves' fits exhaustive finite computations and exact symbolic algebra.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0156_ge8.py",
+    "sha256": "301f51e283e59799",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0156_ge8.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0156_ge8.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "33d01d41bc8389d1"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

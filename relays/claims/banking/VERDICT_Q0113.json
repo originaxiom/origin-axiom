@@ -1,0 +1,21 @@
+{
+  "card": "Q0113",
+  "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement the card decides comes out in my own recomputation from its definitions (mpmath at 40 digits; numpy only to locate maxima on a grid over F), reading nothing of the producer's, its referee's or Q0025's files. For L_3, L_7, L_11, L_15, L_19 and L'_15 on the card's cosets, with the Weil matrices from (N, r_eff) as Q0117 defines them: Th(tau + 1) = L Th(tau) at tau_0 for the even and odd vectors, and Th(-1/tau) is a scalar times S_inv Th(tau) (equally S_inv^H, since each vector has a definite P_flip parity and S_inv^2 = (-1/N) P_flip), to 1e-30; L_3's odd vector vanishes; at omega_+ every even vector lies in Pi_2 and every odd one in Pi_1, to 1e-30. V_odd: L_7 and L'_15 have V(omega_+) > V(i) > V(6i/5) and the grid's maximum over F at omega_+; L_11, L_15 and L_19 have a strict maximum on x = 0 (V_y below 1e-18, V_yy < 0, V_xx < 0) at y* = 1.510994739, 2.267789662 and 2.910076101 (V* = 0.07857041305, 0.1043626076, 0.131764996), which is the grid's maximum over F, and on x = 1/2 a critical point with V_yy < 0 and V_xx > 0, a saddle. My first search for that saddle started at y = 1.2 and missed it for L_11 and L_19; started from the grid's maximum along x = 1/2 (near 1.525, 2.263, 2.912) it is found for all three. Not checked: the card's 45-digit thresholds, beyond my 1e-30. The control takes r_eff + 1 in the Weil matrices and conjugates the odd weight: equivariance and the omega_+ locking then fail on every lattice and it exits 1; the conjugated weight leaves V_odd unchanged, so the control does not exercise the V_odd checks. My decisive lines hash the same with AVX-512 off.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0113_theta.py",
+    "sha256": "f159d703f9a24399",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0113_theta.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0113_theta.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "4391c83a14181d9d"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

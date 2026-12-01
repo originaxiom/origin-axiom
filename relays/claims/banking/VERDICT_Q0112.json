@@ -1,0 +1,21 @@
+{
+  "card": "Q0112",
+  "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement the card decides comes out in my own recomputation from its definitions, reading nothing of the producer's, its referee's or Q0025's files. With the theta vectors summed at 40 digits on the cosets j (8/15, -1/15) of L_15 and j (4/15, -1/15) of L'_15, at tau_0 = 23/100 + 137/100 i: on L_15, M_even has sv_2/sv_0 = 0.5684718084 and M_odd is of rank 2 (sv_2/sv_0 below 1e-30); on L'_15, M_odd has 0.5971020071 and M_even is of rank 2, as the card states. On L'_15, (u, v) -> (v, u) carries coset j to coset -4j mod 15, which is the flip on j mod 3 and the identity on j mod 5, and Th^even_j = Th^even_(-4j) to 1e-30. The singular-value ratios and |V| are unchanged to 1e-30 under T and S at tau_0 and under 10 Haar trials U(3) x U(5) x U(5), and |J| is below 1e-30 on both classes. In exact rationals through q^4, A D + B C, B T_0 - D T_1 and A T_0 + C T_1 have no nonzero term, while each product has 4 terms, so the identities are not empty. My thresholds are 1e-30 at 40 digits; the card's 1e-35 to 1e-40 are its own 45-digit numerics, not checked at that depth. The control takes L'_15's cosets along (4/15, +1/15) and flips D's sign: the odd ratio of L'_15 becomes 0.4302675351, the swap no longer carries j to -4j, T and S change L'_15's ratios, and A D + B C and B T_0 - D T_1 each leave 4 nonzero terms; it exits 1. My decisive lines print no residual digits and hash the same with AVX-512 off and OpenBLAS on Haswell kernels.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0112_genus15.py",
+    "sha256": "27048f37b7f0ec2d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0112_genus15.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0112_genus15.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "1e616706c71749a0"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

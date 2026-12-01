@@ -1,0 +1,21 @@
+{
+  "card": "Q0150",
+  "card_commit": "ce4394e89405349d317e49031e52cb6a25999c23",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the law reproduces, and I can prove it independently. My own recomputation (standard library and sympy) reads nothing of the producer's folder. sympy expands both conic-fibration identities to 4(x^2 + y^2 + z^2 - xyz - (kappa + 2)) in Z[x, y, z, kappa]. Exhaustive enumeration over F_p^3 for the 17 odd primes 3..61 matches the closed form on all 499 (p, kappa) sectors, with sum over kappa = p^3 and p = 3 giving [16, 1, 10]. The general proof: with u = 2z - xy, the fibre over x is u^2 - D y^2 = c, where D = x^2 - 4 and c = 4(kappa + 2 - x^2). For D != 0 it has p - (D/p) points when c != 0 and p + (p - 1)(D/p) when c = 0; for D = 0 it has p(1 + (c/p)). Then: - the sum over x != +-2 of p - (x^2 - 4/p) is p(p - 2) + 1, since sum_x (x^2 - 4/p) = -1; - the x with x^2 = kappa + 2 (so D = kappa - 2) add p((kappa - 2)/p)(1 + ((kappa + 2)/p)); - x = +-2 add 2p(1 + ((kappa - 2)/p)). The total is p^2 + 1 + p((kappa - 2)/p)(3 + ((kappa + 2)/p)) for every odd p. The script checks this fibre law against the exhaustive counts on all 499 sectors and against the closed form on 18 more primes 67..151 (1926 sectors), with 0 disagreements. Control: the law with 3 - ((kappa + 2)/p) fails and exits 1. Labels: 'proves' fits.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0150_counts.py",
+    "sha256": "d41684556d7b9309",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0150_counts.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0150_counts.py --control"
+  },
+  "decisive": {
+    "lines": 1,
+    "sha256": "47d99cf56dbd5c6f"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
