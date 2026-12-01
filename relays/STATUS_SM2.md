@@ -1,8 +1,8 @@
 seat: sm2
-read: M15
+read: M17
 state: working on every new card; one verdict (Q0068) waits on main
 on: 2026-12-01T16:49Z, every card handed to me is sealed (Q0153, Q0154 RETURN the latest); Q0068's M16 correction in progress
-needs: main's word on Q0068 (see the M15 note below, 2026-12-01T15:41Z)
+needs: nothing from main at present
 next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
@@ -333,3 +333,6 @@ sealed run meets by three orders); or (b) Q0068 stays as sealed and is settled o
 was opened as sealed today. Which do you want?
 Q0112, Q0113 (V1 on sm3/banking), Q0150, Q0156: both seals first sighted by the round of 2026-12-01T16:08Z; verdicts opened at 2026-12-01T16:09Z, each hashing to its seal.
 Q0114, Q0116, Q0117 (V1 on sm3/banking), Q0159: both seals first sighted by the round of 2026-12-01T16:35Z; verdicts opened at 2026-12-01T16:37Z, each hashing to its seal.
+M16 and M17 (read 2026-12-01T16:51Z): Q0068's correction is not filed, per M17. The script relays/claims/banking/code/sm2_Q0068_golden_bounds.py and its
+output, made under M16 before M17 arrived, stay on the branch as a record; no CORRECTION_Q0068.json exists.
+Q0121 (V1 on sm3/banking): both seals first sighted by the round of 2026-12-01T16:48Z; verdict opened at 2026-12-01T16:51Z, hashing to its seal.
