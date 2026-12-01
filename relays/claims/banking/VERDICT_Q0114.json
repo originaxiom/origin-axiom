@@ -1,0 +1,25 @@
+{
+ "card": "Q0114",
+ "card_commit": "af612b14d8b35941f10f8194bf23efc648442078",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. My own code (mpmath at 40 digits; nothing shared with the producer's) builds Leg(5) on the card's six lines with the Legendre sign, PSL(2, F_5) (60 elements), the class sum K_5 over the 12 conjugates of L, P_a and P_b, the even Weil blocks H_{5,r}^even with the card's L_j, S_inv, G_r, R, C_3, W_+, W_6 and W_ch, Weierstrass wp from its q-expansion (checked for its S law) and -ln|g| from the Siegel product. The card does not write L, S, R or tau_mir on Leg(5); I read L = [[1, 1], [0, 1]], S = [[0, -1], [1, 0]], S_inv = S^-1, R as the card's word S_inv L^-1 S_inv^-1, tau_mir = diag(1, -1). Under these: K_5 has spectrum 2 -+ 2 sqrt 5, three each; P_a and P_b are orthogonal rank-3 projectors commuting with L, S, R, tau_mir, W_L and W_R (below 1e-35). I solve for the intertwiner from L and S rather than assume it: the solution space is one-dimensional on each block, H_{5,2} lands on 3_a and H_{5,1} on 3_b, U is unitary, and it intertwines R, W_6 and -W_ch (not +W_ch), all below 1e-35. The golden spectra are as filed: W_6 is {phi^2, phi^2, 2 sqrt 5} on 3_a and {-2 sqrt 5, phi^-2, phi^-2} on 3_b, and W_ch is {0, +-sqrt 3 phi^2} on 3_a and {0, +-sqrt 3 phi^-2} on 3_b. R_5^wp(omega_+) = 1/4 (P_a's share 4/5) and R_5^wp(i) = 7/23 (share 23/30) to below 1e-30, R_5^wp(tau_gen) = 0.4075421721, and R_5^Siegel = 0.003423299617, 0.01428482187 and 0.04911944341, all as filed and invariant under T and S (drift below 1e-35). Two scope notes (K9): I confirm the rational values to 30 digits, which supports but does not prove the card's 'exact'; and the labels a and b depend on the class of L: with L in the other class of order 5 ([[1, 2], [0, 1]]) P_a and P_b exchange and every R_5 is inverted, so the values hold for L a unipotent with entry 1, the reading the card's notation suggests. What the card states about its own process (no float literals, planted faults, the referee's run) I did not check and my verdict does not rest on it. The control drops the Legendre sign (the plain permutation action on the six lines); K_5's spectrum, the intertwiner and the ratios then fail, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0114/check.py",
+  "sha256": "ca2e78c44e0df25e",
+  "run_as": "python3 relays/sm3_bank/Q0114/check.py",
+  "control": "python3 relays/sm3_bank/Q0114/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "70ed176009223f63"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

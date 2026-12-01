@@ -1,0 +1,26 @@
+{
+ "card": "Q0117",
+ "card_commit": "f13a72e5013b6ae3cac32ebac28c70fbf698267f",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. I checked the card's proof step by step by hand and recomputed its instances with my own code (numpy, mpmath, exact Jacobi symbols; nothing shared with the producer's). The proof's steps follow: the diagonal of C = S_inv^H L^H gives tr C = G_{N,3a} / conj(G_{N,a}) with a = -r inv2 (since 1 + inv2 = 3 inv2 mod N); d_1 - d_2 = (2/sqrt 3) Im tr C follows from the projectors; for 3 not dividing N the Jacobi law G_{N,u} = (u/N) G_{N,1} and G/conj(G) = (-1/N) make the ratio real; for 3 | N, periodicity, CRT, the 3-power recursion and G_{3,u} = i sqrt 3 (u/3) give i sqrt 3 (am/3)(-3/m), reciprocity gives (-3/m) = (m/3), and inv2 = -1 mod 3 gives a = r mod 3, so tr C = i sqrt 3 (r/3). The flip trace is C_{-j,j} summed, G_{N,-a} / conj(G_{N,a}) = 1; S_inv^2 = (N / G_r^2) P_flip with G_r^2 = (-1/N) N; when every prime of N is 1 mod 4, an a with a^2 = -1 exists and G_r is real, so U_a K commutes with L and S_inv and swaps Pi_1 and Pi_2. The proof uses the classical facts G_{N,u} = (u/N) G_{N,1} and G_{N,1}^2 = (-1/N) N for odd N; I name them and check them on every odd N <= 99 (K4). On instances: all 510 coprime pairs with N odd 3..49 satisfy the trace law, d_1 - d_2 = 2 (r/3) or 0, tr(P_flip C) = 1, S_inv^2 = (-1/N) P_flip, G_r^2 / N = (-1/N) and C^3 = I (below 1e-12); the trace law from Gauss sums holds at 504 further pairs with N up to 301; the lemmas hold on instances. For odd N 3..35 and every r, W_hat_6 is iso-spectral on Pi_1, Pi_2 exactly at N = 5, 13, 17, 25, 29, the N whose primes are all 1 mod 4, and split at the other twelve, as filed; the mirror's commutations and swap hold. At N = 15, P_crt (rho_{3,2} x rho_{5,2}) P_crt^-1 = rho_{15,1} and U_2 rho_{15,1} U_2^-1 = rho_{15,4} on L and S_inv. Scope (K9): the general claims are the trace law, the flip trace, the spinor sign and the iso direction of the dichotomy, each proved on the card; the split direction is stated, and checked by me, only through N = 35. 'min split chiral moment 6' is not defined on the card; under my reading (the least nonzero |Tr Pi_1 W^2 - Tr Pi_2 W^2| at r = 1 over the split N) it is 6, and my verdict does not rest on it. What the card states about its own process I did not check. The control plants inv2 = (N - 1)/2; the trace law, the flip trace and C^3 = I fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0117/check.py",
+  "sha256": "91934f082faff625",
+  "run_as": "python3 relays/sm3_bank/Q0117/check.py",
+  "control": "python3 relays/sm3_bank/Q0117/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "4572ddc71d8cdc60"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
