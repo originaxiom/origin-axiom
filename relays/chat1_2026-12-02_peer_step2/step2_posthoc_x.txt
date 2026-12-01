@@ -1,0 +1,6 @@
+the area values, 4 columns against 1 above 6: largest relative shift 7.77e-07
+the area values, 8 columns against 1 above 6: largest relative shift 7.77e-07
+the area values, 8 columns against 4 above 6: largest relative shift 1.30e-08
+W-|b (area) with 8 columns above 6 (the x-difference as the seat's error): largest |d ln| / tolerance 0.12
+W+|b (area) with 8 columns above 6 (the x-difference as the seat's error): largest |d ln| / tolerance 0.13
+exit 0
