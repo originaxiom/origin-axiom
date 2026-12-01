@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M110
-state: M110 sent, three patches on d10e0bd11; waiting on the listener, on /loop (M79 point 4)
-on: M110: C10 the cusp depth in frame C's at_one_point (12 on the whole, 13 at one point; refused on the whole); queue/EFFECTS.json written by each round, in its manifest; the runner's decisive lines kept on a failed hash, the sealed run's too in a residual-bound comparison
+read: M112
+state: M111 sent (one patch on 3c4c11b4c); M112, the relay ledger's 92 rows with their evidence, under way
+on: M110 landed as sent. M111: the R93-1 case added to the offers test, failing with the reversed line, passing with M108's. M112 next: one patch to docs/RELAY_LEDGER.md
 needs: nothing to go on
-next push: what you ask next
+next push: M112's patch
 
 # cld-advisor — status
 
