@@ -1,0 +1,8 @@
+DECISIVE: M0 {'n': 648, 'n9': 8, 'G2': 24, 'orders': {1: 1, 4: 6, 2: 9, 3: 8}, 'G4': 1944, 'K': 81, 'abelian': True, 'expo': 9, 'basis': True, 'regular': True}: True
+DECISIVE: M1 orbits 19, sizes {1: 3, 6: 10, 3: 6}, special 3: True
+DECISIVE: M2 the product is the card's octic-in-x^2 polynomial: True
+DECISIVE: M3 dim ker P_12(W) over Q 24; blockwise nullity totals mod p {1000000009: 24, 1000000207: 24}, all on the special orbits, 8 each, one r each: True: True
+DECISIVE: M4 |S_tilde| 3, S_tilde cap K_4 1, |S| 3; (|H_chi|, element orders, double cosets) [(4, [1, 2, 2, 2], 2), (4, [1, 2, 2, 2], 2), (4, [1, 2, 2, 2], 2)]: True
+  (orbit, r) with nullity 8: [(1, 2), (2, 4), (4, 1)]
+  C in G_4 True; C generates S_tilde True
+VERDICT: M0 to M4 hold: True

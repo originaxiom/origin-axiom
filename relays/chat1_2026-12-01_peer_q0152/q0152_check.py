@@ -29,7 +29,8 @@ Reported, not judged: whether C lies in G_4 and generates S_tilde; the (orbit, r
 
 PLANTS (one wrong input per condition; --plant M# runs that one alone and exits 1 if caught; --control runs all and
 exits 1 if every plant is caught): M0 K_4 taken as ker(G_4 -> G_3) (points mod 27). M1 the orbits under L's action
-alone. M2 r in {1, 2, 3}. M3 Q_r with +2(zeta^r + zeta^-r) in place of -2(...). M4 S taken as the trivial group.
+alone. M2 r in {1, 2, 3}. M3 (run 2; run 1's, +2(zeta^r + zeta^-r) in place of -2(...), was inert) the quartics'
+constant 4 replaced by -4. M4 S taken as the trivial group.
 
 NOT CHECKED HERE: the Clifford induction and the irreps pi_rho as such; Mackey's formula itself (only the double-coset
 count is computed); the card's countercheck, script, controls, seals; B1996, B1997, B2004, B2006, P-630, P-882;
@@ -39,6 +40,10 @@ PRIOR, before the run: PEER_Q0051 and its referee (K6 as above, the product); PE
 towers); the double-coset count 2 = 24/(3 * 4) when S and H_chi meet no conjugate pair is arithmetic. New here: the
 regular action, the histogram, the blockwise nullities, H_chi's structure and the count. Not blind to the mass ratios
 (W-L1); nothing here uses them.
+
+RUNS. Run 1 (run1/): M0 to M4 held, but the control exited 0: the M3 plant was inert (post hoc, the quartics with
++2(zeta^r + zeta^-r) have the same blockwise nullities, 8 on the same blocks). Two candidates were then tried post hoc
+(q0152_posthoc_plant.py); run 2 changes only that plant, to the constant -4. The condition is as written.
 
 Decisive lines print booleans and integers only. Standard library, sympy and python-flint.
 """
@@ -272,7 +277,7 @@ def m3(plant=None):
     res = {}
     for p in primes_1mod9(10 ** 9, 2):
         w = root9(p)
-        sign = 1 if plant == "M3" else -1
+        const = -4 if plant == "M3" else 4                     # run 2's plant
         rows = {}
         for oi, o in enumerate(orbs):
             cols = []
@@ -288,12 +293,12 @@ def m3(plant=None):
             def Wv(v):
                 return [(v[Lp[i]] + v[Rp[i]]) % p for i in range(n)]
             for r in (1, 2, 4):
-                c = (1 + sign * 2 * (pow(w, r, p) + pow(w, 9 - r, p))) % p
+                c = (1 - 2 * (pow(w, r, p) + pow(w, 9 - r, p))) % p
                 img = []
                 for v in cols:
                     v2 = Wv(Wv(v))
                     v4 = Wv(Wv(v2))
-                    img.append([(v4[i] - c * v2[i] + 4 * v[i]) % p for i in range(n)])
+                    img.append([(v4[i] - c * v2[i] + const * v[i]) % p for i in range(n)])
                 Mx = flint.nmod_mat(len(img), n, [x for row in img for x in row], p)
                 rows[(oi, r)] = len(cols) - Mx.rank()
         res[p] = rows
