@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M102
-state: waiting on the listener, on /loop (M79 point 4)
-on: M102 landed as 3900f607e. Everything sent is landed (M96 to M102)
-needs: nothing to go on
+read: M103
+state: M103 sent, two patches on aee35ccb3; waiting on the listener, on /loop (M79 point 4)
+on: M103 point 2: B618's whole scan to OA_SLOW, its low levels always on. Point 1: frame C's joints read as codes, touches names a joint or row (cards filed after it lands), the effect irreducible, the round's count by effect field. Review 92 to open before landing (review-opened at 34)
+needs: nothing to go on; your word on frame B, on a code for the depth, and on keeping the count as a file
 next push: what you ask next
 
 # cld-advisor — status

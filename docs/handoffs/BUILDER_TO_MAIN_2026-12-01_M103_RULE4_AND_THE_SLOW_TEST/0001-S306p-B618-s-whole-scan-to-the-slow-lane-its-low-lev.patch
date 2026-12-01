@@ -1,0 +1,144 @@
+From 6266cc40ecedc7d5b9999a3d07a4190a98c36d86 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 12:48:10 +0000
+Subject: [PATCH 1/2] S306p B618's whole scan to the slow lane; its low levels
+ stay always on (main's M103 point 2)
+
+tests/test_b618_conductor.py ran B618's whole scan, kappa = 4 to 45, in one subprocess: over 15 minutes on main's
+machine, which every landing paid. The whole scan now runs under OA_SLOW=1, its test unchanged but for its marker.
+Always on in its place, 3 s: the script's own definitions, read from the script and not copied, run on kappa = 4 to
+21, which hold the first two sqrt(21)-bearing levels and no other, with their fits and a control. Both pass under
+OA_SLOW=1; each of four changes to the script fails the always-on test.
+---
+ CHANGELOG.md                   | 11 ++++++++
+ PROGRESS_LOG.md                |  7 +++++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ tests/test_b618_conductor.py   | 51 +++++++++++++++++++++++++++++++++-
+ 4 files changed, 69 insertions(+), 2 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index cc1bde7b0..eea2abd08 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,16 @@
+ # Changelog
+ 
++## S306p B618'S WHOLE SCAN TO THE SLOW LANE; ITS LOW LEVELS STAY ALWAYS ON (main's M103 point 2) (2026-12-01)
++
++- **Found:** `tests/test_b618_conductor.py` ran B618's whole scan, kappa = 4 to 45, in one subprocess: more than 15
++  minutes on main's machine (2 min 33 s on the builder's), which every landing paid.
++- **Now:** the whole scan runs under `OA_SLOW=1`, as the record's other slow locks do; its test is unchanged but for its
++  marker. Always on in its place, 3 s: the script's own definitions (everything above its first top-level print, read
++  from the script, not copied) run on kappa = 4 to 21, which hold the first two sqrt(21)-bearing levels, 14 and 21, and
++  no other; their fits, -1/4 - sqrt(21)/4 and 1/4 - sqrt(21)/4, as the committed output has them; and a control.
++- **Checked:** both pass under `OA_SLOW=1` (165 s). Each of four changes to the script (the word, the inverse, the fit's
++  tolerance, the sign of the odd basis) fails the always-on test.
++
+ ## S306p THE ROADMAP LOCKED BY THE AUTHOR (P-887) (2026-12-01)
+ 
+ - **`docs/THE_ROADMAP_2026-12-01.md`:** the roadmap all five producing seats answered without objection, locked as written
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 55f0f12fc..260eb382d 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21294,3 +21294,10 @@
+ and leaves open, then a field and domain test before any comparison with measurement. Its first three steps start now:
+ main's ledger, frame C's second computation, and one boundary law from an action.
+ 
++## 2026-12-01 — One slow check moved out of the everyday run (S306p)
++
++**What happened.** One check repeated a whole calculation that takes a quarter of an hour on main's machine, and every
++landing waited for it. The whole calculation now runs only when the slow checks are asked for. The everyday run checks
++its first part, in seconds, with the same code, so a change that breaks the calculation is still caught.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 61dc09250..2518747b9 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p B618'S WHOLE SCAN TO THE SLOW LANE; ITS LOW LEVELS STAY ALWAYS ON (main's M103 point 2) (2026-12-01)”
+ - “S306p THE ROADMAP LOCKED BY THE AUTHOR (P-887) (2026-12-01)”
+ - “S306p THE ROADMAP FOR THE AUTHOR TO LOCK: FIVE SEATS AGREED, THEIR AMENDMENTS FOLDED IN (2026-11-30)”
+ - “S306p THE CENSUS FROZEN ON MAIN, SO CENSUS CARDS CAN BE BANKED WITHOUT SNAPPY (P-885) (2026-11-30)”
+@@ -60,7 +61,6 @@
+ - “S306p THE ROADMAP'S CONSENSUS DRAFT, FOR THE SEATS' ANSWERS (2026-11-30)”
+ - “S306p THE ROADMAP ROUND, PART 2: EACH SEAT ANSWERS THE OTHER PLANS; MAIN'S READING OF THE CENSUS CORRECTED (P-886) (2026-11-30)”
+ - “S306p A REFILED CARD STOPS BEING A PREMISE; ITS REFILE TAKES ITS PLACE (the framework's thin path; P-885; main's M102; D6) (2026-11-30)”
+-- “S306p Q0121 (MAIN'S REFILED B2016 CARD) REPRODUCED ON THE AUTHOR'S MACHINE; A REFILED CARD TO STOP BEING A PREMISE (P-885; M102) (2026-11-30)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/tests/test_b618_conductor.py b/tests/test_b618_conductor.py
+index 622e27ec0..b09a8bb20 100644
+--- a/tests/test_b618_conductor.py
++++ b/tests/test_b618_conductor.py
+@@ -1,12 +1,61 @@
+-"""B618 lock: the conductor-unification third-object prediction."""
++"""B618 lock: the conductor-unification third-object prediction.
++
++CHANGED 2026-12-01 (main's M103 point 2): the whole scan, kappa = 4 to 45, runs in the slow lane (OA_SLOW=1); it took more
++than 15 minutes in one subprocess on main's machine (2 min 33 s on the builder's), which every landing paid. Always on in
++its place: the script's own definitions (everything above its first top-level print, read from the script and not
++copied), run on kappa = 4 to 21, which hold the first two sqrt(21)-bearing levels and none other. The test as it stood is
++test_b618_conductor_prediction, unchanged but for its marker.
++"""
++import ast
+ import os
+ import subprocess
+ import sys
++from fractions import Fraction
++
++import pytest
+ 
+ _SCRIPT = os.path.join(os.path.dirname(__file__), "..", "frontier",
+                        "B618_conductor_test", "conductor_test.py")
+ 
+ 
++def _definitions():
++    """the script's namespace up to its first top-level print: its imports, the B238 module and its two functions"""
++    with open(_SCRIPT, encoding="utf-8") as fh:
++        tree = ast.parse(fh.read(), _SCRIPT)
++    body = []
++    for node in tree.body:
++        if (isinstance(node, ast.Expr) and isinstance(node.value, ast.Call)
++                and getattr(node.value.func, "id", None) == "print"):
++            break
++        body.append(node)
++    ns = {"__file__": os.path.abspath(_SCRIPT), "__name__": "b618_definitions"}
++    exec(compile(ast.Module(body=body, type_ignores=[]), _SCRIPT, "exec"), ns)
++    return ns
++
++
++def test_b618_low_levels():
++    ns = _definitions()
++    assert {"odd_trace", "fit_sqrt"} <= set(ns)
++    bearing, fits = [], {}
++    for kap in range(4, 22):
++        tr = ns["odd_trace"](kap - 3, "RRRL")
++        for part, val in (("Re", tr.real), ("Im", tr.imag)):
++            if abs(val) < 1e-9:
++                continue
++            f = ns["fit_sqrt"](val, 21)
++            if f and f[1] != 0:
++                bearing.append(kap)
++                fits[(kap, part)] = f
++    assert sorted(set(bearing)) == [14, 21]
++    assert fits[(14, "Re")] == (Fraction(-1, 4), Fraction(-1, 4))
++    assert fits[(21, "Re")] == (Fraction(1, 4), Fraction(-1, 4))
++    # the control: a value with sqrt(3), not sqrt(21), is not read as sqrt(21)-bearing
++    f = ns["fit_sqrt"](-1.7320508075688772, 21)
++    assert not (f and f[1] != 0)
++
++
++@pytest.mark.skipif(os.environ.get("OA_SLOW") != "1",
++                    reason="the whole scan, kappa = 4 to 45: over 15 minutes on main's machine; under OA_SLOW=1")
+ def test_b618_conductor_prediction():
+     r = subprocess.run([sys.executable, _SCRIPT], capture_output=True,
+                        text=True, timeout=3600)
+-- 
+2.43.0
+
