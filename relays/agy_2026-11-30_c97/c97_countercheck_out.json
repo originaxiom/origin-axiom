@@ -1,0 +1,11 @@
+{
+  "card": "AGY-C97",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_sigma_reduced_and_goursat_ab": true,
+    "RPF_3_schur_wielandt_o189_and_abstract_6d": true
+  }
+}
