@@ -177,6 +177,9 @@ for p in (5, 7):
     Op, ixp, Lp, Rp, Cp = perms(p); Lq, Cq = onQ(L3), onQ(C3); m = len(Op)
     Lpr = tuple(Lq[a] * m + Lp[b] for a in range(6) for b in range(m)); Cpr = tuple(Cq[a] * m + Cp[b] for a in range(6) for b in range(m))
     RES[("Q6", p)] = pairing(*wtot_blocks(6 * m, Lpr, Cpr))
+if any(r is None for r in RES.values()):
+    print("E2: a characteristic polynomial on H_ch is not a square (W_tot not symmetric): no pairing")
+    RES = {k: (r if r is not None else (0, 0, Counter(), Counter())) for k, r in RES.items()}
 for key, r in RES.items():
     print("   %s: H_1 modes paired %d, unpaired %d; unpaired factors %s" % (key if isinstance(key, tuple) else "O_%d" % key, r[0], r[1], dict(sorted(r[2].items()))))
 want63 = Counter({"x + (-1)": 2, "x + 1": 2, "x^2 + (-2)*x + (-1)": 1, "x^2 + 2*x + (-1)": 1})     # (x^2 - 1)^2 in irreducible factors
