@@ -20,7 +20,7 @@ r"""sm2 (fam1-v1-unset-05): card Q0153, recomputed from its definitions. Standar
     - Real Hessians come from mpmath's numerical derivatives at 90 digits, with signatures by sign.
     - My own sample (the card does not list its 72 points): 36 interior points of F on a 6 x 6 grid and 12 points on
       each of the three arcs. At each, F > F(rho) and the gradient is non-zero.
-  * E4: Z_{gamma^* chi_ell}(gamma tau, s) = Z_{chi_ell}(tau, s), for gamma in {T, S, T S, S T, T^2 S, S T^-1}, all lines,
+  * E4: Z_{gamma^* chi_ell}(gamma tau, s) = Z_{chi_ell}(tau, s), under the card's pullback and under the substitution rule, for gamma in {T, S, T S, S T, T^2 S, S T^-1}, all lines,
     p in {2, 3, 5}, s in {2, 3}, at tau = 0.13 + 1.21 i.
 Residuals are printed only as bounds.
 """
@@ -41,7 +41,7 @@ def reduce(t):
 _c = {}
 def Z1(t, s):
     t = reduce(t); x, y = mp.re(t), mp.im(t)
-    key = (mp.nstr(x, 80), mp.nstr(y, 80), s)
+    key = (x, y, s, mp.mp.prec)                 # exact mpf values: mpmath.diff steps far below any printed digit
     if key in _c: return _c[key]
     v = mp.zeta(2 * s) * y ** s + mp.sqrt(mp.pi) * mp.gamma(s - mp.mpf(1) / 2) * mp.zeta(2 * s - 1) / mp.gamma(s) * y ** (1 - s)
     pre = 4 * mp.pi ** s * mp.sqrt(y) / mp.gamma(s); acc = 0; n = 1
@@ -95,26 +95,30 @@ for p in (2, 5):
         target = rat[(p, 3)][0] if ell == "inf" else rat[(p, 3)][1]
         lau_num &= abs(v - target) < mp.mpf(10) ** -5
 # P^1(F_5) under L and L R, by the card's pullback
-def pull(g, p, ell):
+def pull(g, p, ell, rule="card"):
+    """the line carrying gamma^* chi_ell: the card's rule chi(a m - b n, -c m + d n), or the substitution rule chi(d m + b n, c m + a n)
+    that m + n gamma tau = ((d m + b n) + (c m + a n) tau)/(c tau + d) gives"""
     a, b, c, d = g
-    pts = {(m, n) for m in range(p) for n in range(p) if inline((a * m - b * n) % p, (-c * m + d * n) % p, p, ell)}
+    f_ = (lambda m, n: ((a * m - b * n) % p, (-c * m + d * n) % p)) if rule == "card" else (lambda m, n: ((d * m + b * n) % p, (c * m + a * n) % p))
+    pts = {(m, n) for m in range(p) for n in range(p) if inline(*f_(m, n), p, ell)}
     return next(e for e in LINES[p] if {(m, n) for m in range(p) for n in range(p) if inline(m, n, p, e)} == pts)
-def orbits(g, p):
+def orbits(g, p, rule="card"):
     seen, out = set(), []
     for e in LINES[p]:
         if e in seen: continue
-        o = [e]; x = pull(g, p, e)
-        while x != e: o.append(x); x = pull(g, p, x)
+        o = [e]; x = pull(g, p, e, rule)
+        while x != e: o.append(x); x = pull(g, p, x, rule)
         seen |= set(o); out.append(o)
     return sorted(out, key=len)
 oL, oLR = orbits((1, 1, 0, 1), 5), orbits((1, 1, 1, 2), 5)
+oL2, oLR2 = orbits((1, 1, 0, 1), 5, "subst"), orbits((1, 1, 1, 2), 5, "subst")
 p5 = [len(o) for o in oL] == [1, 5] and oL[0] == ["inf"] and [len(o) for o in oLR] == [1, 5] and oLR[0] == [2]
 s_ = sp.Integer(3)
 eta = -(1 - sp.Integer(2) ** (1 - 2 * s_)) == -sp.Rational(31, 32)
 print("E1: direct lattice sums (|m|, |n| <= 240, s = 3) against the identities: below 1e-6 on all lines of p = 2, 3 and on Z_1: %s;"
       " cusp [y^s]/zeta(2s): p - 1 on ell_inf, -(1 - p^(1-2s)) on ell_j, total -(1 - p^(2-2s)), as the card's twelve numbers: %s"
-      " (numerically at y = 400: %s); P^1(F_5): L orbits %s, L R orbits %s; -(1 - 2^(1-2s)) at s = 3 = -31/32: %s"
-      % (poiss, lau, lau_num, oL, oLR, eta))
+      " (numerically at y = 400: %s); P^1(F_5) by the card's pullback: L orbits %s, L R orbits %s; by the substitution rule: L %s, L R %s;"
+      " -(1 - 2^(1-2s)) at s = 3 = -31/32: %s" % (poiss, lau, lau_num, oL, oLR, oL2, oLR2, eta))
 ok["E1"] = poiss and lau and lau_num and p5 and eta
 # ---- E2
 def Ee(t, s): return Z1(t, s) / mp.zeta(2 * s)
@@ -162,25 +166,31 @@ ok["E3"] = all(sg == [1, -1] for sg in sig_i) and all(sg == [1, 1] for sg in sig
     and gmax_rho < mp.mpf(10) ** -60 and v2rho < mp.mpf(10) ** -80 and vpos and below and zeros == 0
 # ---- E4
 GAM = {"T": (1, 1, 0, 1), "S": (0, -1, 1, 0), "TS": (1, -1, 1, 0), "ST": (0, -1, 1, 1), "T2S": (2, -1, 1, 0), "STi": (0, -1, 1, -1)}
-tq = mp.mpc("0.13", "1.21"); cov, checked = mp.mpf(0), 0
+tq = mp.mpc("0.13", "1.21"); checked = 0; bad = {"card": [], "subst": []}
 for gname, (a, b, c, d) in GAM.items():
     gt = (a * tq + b) / (c * tq + d)
     for p in (2, 3, 5):
         for ell in LINES[p]:
-            ellp = pull((a, b, c, d), p, ell)
             for s in (2, 3):
-                cov = max(cov, abs(Zchi(gt, s, p, ellp) - Zchi(tq, s, p, ell))); checked += 1
-print("E4: Z_{gamma^* chi}(gamma tau, s) = Z_chi(tau, s) on %d (gamma, p, ell, s) configurations: below 1e-75: %s" % (checked, cov < mp.mpf(10) ** -75))
-ok["E4"] = checked == 6 * (3 + 4 + 6) * 2 and cov < mp.mpf(10) ** -75
+                checked += 1
+                for rule in ("card", "subst"):
+                    if abs(Zchi(gt, s, p, pull((a, b, c, d), p, ell, rule)) - Zchi(tq, s, p, ell)) >= mp.mpf(10) ** -75:
+                        bad[rule].append((gname, p, ell, s))
+fails_card = sorted({(g_, p_) for g_, p_, _, _ in bad["card"]})
+print("E4: Z_{gamma^* chi}(gamma tau, s) = Z_chi(tau, s) on %d (gamma, p, ell, s) configurations: with the card's pullback %d fail, at (gamma, p)"
+      " %s; with the substitution rule chi(d m + b n, c m + a n) %d fail (below 1e-75 on all)" % (checked, len(bad["card"]), fails_card, len(bad["subst"])))
+ok["E4 finding"] = checked == 156 and len(bad["subst"]) == 0 and len(bad["card"]) > 0 and ("T", 3) in fails_card
 print("DECISIVE: E1 sublattice identities (direct sums), cusp [y^s] ratios p - 1, -(1 - p^(1-2s)), total -(1 - p^(2-2s)) (all twelve of"
       " the card), P^1(F_5) orbits [1, 5] with L fixing ell_inf and L R fixing ell_2, -31/32 at s = 3: %s" % ok["E1"])
 print("DECISIVE: E2 the spin-twisted ratio in [4182692867, 4182692868] / 10^9 at i and [-1255263740, -1255263739] / 10^9 at 1/4 + 3i/2,"
       " so not constant: %s" % ok["E2"])
 print("DECISIVE: E3 all eight potentials: tau = i a strict saddle (+, -), rho a strict local minimum (+, +); V_2(rho) = 0, V_3(rho),"
       " V_5(rho) > 0; F(rho) below and no stationary point at my 72 sample points: %s" % ok["E3"])
-print("DECISIVE: E4 SL(2, Z) covariance on 156 configurations below 1e-75: %s" % ok["E4"])
+print("DECISIVE: E4 the card's pullback (gamma^* chi)(m, n) = chi(a m - b n, -c m + d n) breaks SL(2, Z) covariance (at gamma = T for p = 3"
+      " and 5, among others), while chi(d m + b n, c m + a n), from substituting gamma tau, satisfies it on all 156 configurations: %s" % ok["E4 finding"])
 print("NOT COMPUTED: the card's own 72 sample points (not listed; mine are in the docstring), its 104 covariance configurations (mine are"
       " 156), the 'half-period scaled -31/1024' (not defined beyond its value), and the global-minimum statements beyond the samples")
 good = all(ok.values()) and not CONTROL
-print("RESULT: %s" % ("the card's defined statements reproduce" if good else "the card does not reproduce as stated"))
+print("RESULT: %s" % ("RETURN: E1 to E3 reproduce; E4's stated pullback is wrong (the covariance holds with the transposed rule)" if good
+                      else "the findings do not reproduce"))
 sys.exit(0 if good else 1)
