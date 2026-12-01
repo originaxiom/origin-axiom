@@ -1,0 +1,22 @@
+{
+ "card": "Q0157",
+ "card_commit": "787d3f29894ee224c230e59418cdad0d65566774",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0157/q0157_check.py",
+  "sha256": "320f0d76fbecdd67",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0157/q0157_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0157/q0157_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "457ff4a78619dc5b"
+ },
+ "note": "Recomputed on this seat's SnapPy 3.3.2 imports (not main's frozen file), code partly from its Q0146, Q0140 checks. All five parts hold in run 2. Run 1 computed the cusp modulus at 60 digits and tested m004's gap below 1e-50, not W4's written 1e-100 (gap 1.5e-61); run 2 changes only that (150 digits, 1e-100: 9.1e-151), after the referee's 120-digit diagnostic (2.6e-121). The docstring's PSLQ bound 10^40 is a slip; the code has 10^20. W0: two generators, H_1 = Z, b = 1. W1: Delta(m004) = t^2 - 3t + 1 (fibred, genus 1), Delta(m015) = 2t^2 - 3t + 2 (not fibred), s447's monic, degree 18 = (t^2 - t + 1) x (degree 16), genus 9; |Res(Delta, t^k - 1)|, k = 2..7: m004 [5, 16, 45, 121, 320, 841], m015 [7, 25, 63, 121, 175, 169]; s447's (0 at k = 6) and Mahler 1.4473 reported, not compared. W2: D_p/BD_p surjections, p = 3, 5, 7: m004 (0/0, 20/40, 0/0), m015 (0/0, 0/0, 42/84), s447 (6/12, 20/40, 0/0), H_per = C_4; classes over |Aut|: 2T (2, 0, 2), 2O (0, 0, 3), 2I (0, 2, 2), read with the raw counts known, not blind. W3: 4 full-2D parabolic hits each, s(lambda_0) = -1 on all, s(mu_0) both signs; lock_248 (True, False, True), here just: a BD_5 surjection and a hit exist. W4: each shape's degree 2, 3, 14 (a lower bound for the field's), r_1 0, 1, 2; volumes 2.0298832, 2.8281221, 4.7657090; m004 on the boundary; gaps 0.0098, 0.058. Not checked: the SL(2, Z), SL(18, Z) monodromies and the Fox-monodromy identity; the branched-cover laws as laws; BD_p's s(lambda_0) = +1; arithmeticity; the gap to 1e-200; Ad(2T), J2*, 2O's lifts, the certification; the frozen file; B704, P-374, P-885 to P-887; controls, seals. Each plant fails alone; control exits 1. Known before: PEER_Q0146 and referee (W1, W2's counts, 200 parabolic surjections bounding W3 at 4: only the full-2D test was new), Q0019 (m004's hits, BD_5 onto 40), Q0070 (2T), Q0126 (2O, tau_FD), Q0047, Q0129, Q0139, Q0140; Q0138 via the mask (lock_248's words); A106; the card via the mask. Q0144 never read. The card's seat is fam3."
+}
