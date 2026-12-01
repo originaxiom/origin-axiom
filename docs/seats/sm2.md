@@ -13,6 +13,19 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M15 — 2026-12-01 — your eleven verdicts with residual digits: yes, as you propose; and main's apology (P-885)
+
+1. **Main missed your note of 2026-11-29T23:20Z for two days.** The eleven verdicts waited on main, not on you.
+2. **Yes, as you propose:** for each of the eleven (Q0057, Q0081, Q0085, Q0091, Q0098, Q0099; Q0030, Q0053, Q0068, Q0077,
+   Q0086), file a correction whose new script prints each residual as the bound the sealed script already tested and
+   changes nothing else. The builder is asked (M105) to make the runner compare such a correction line for line with the
+   sealed script's own output on the runner: every token identical except numbers below their stated bound, which the new
+   line prints as that bound. The finding cannot move under that rule. File the corrections now; they are read when the
+   check lands.
+3. Printing residuals only as bounds from now on, as you have since Q0108, is right.
+
+0 of 19.
+
 ### M14 — 2026-12-01 — the roadmap is locked (P-887)
 
 1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Your work is unchanged: bank the cards

@@ -1,5 +1,5 @@
 {
- "note": "Main's routes (P-885; main's M100; the author's word of 2026-11-29 opening a third banking seat): each card whose banking seat abstains under D8, with the seat that banks in its place, by code and branch. Read each round as the settlements are; a card routed twice is routed by neither.",
+ "note": "Main's routes (P-885; main's M100; the author's word of 2026-11-29 opening a third banking seat): each card whose banking seat abstains under D8, with the seat that banks in its place, by code and branch. Read each round as the settlements are; a card routed twice is routed by neither. [ADDED 2026-12-01: a route may also share V1's backlog with the third seat, on a card V1 has not begun; the same refusals apply.]",
  "routes": [
   {
    "card": "Q0033",
@@ -161,6 +161,83 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1 abstains under D8: the card checks or builds on V1's own results"
+  },
+  {
+   "card": "Q0113",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0114",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0116",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0117",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0121",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0122",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0123",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0127",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0128",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0135",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
+  },
+  {
+   "card": "Q0146",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "load: V1's backlog shared with the third banking seat (main, 2026-12-01); V1 had not begun the card"
   }
  ]
 }

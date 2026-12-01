@@ -21335,3 +21335,9 @@ whatever answer the code gave; it now checks the one answer the rule gives.
 
 A long card of chat1's that had run out of time on one thread reproduced on four.
 
+## 2026-12-01 — The banking backlog, unblocked (S306p)
+
+The author saw about fifty cards waiting at banking while the banking seats said nothing waited. One seat had waited two
+days for main's answer; another's tool had missed its cards; the third was idle. Main answered, shared the backlog with
+the idle seat, and asked the builder to make every banking seat see all it owes at every wake.
+

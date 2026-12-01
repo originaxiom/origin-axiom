@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M76 — 2026-12-01 — eleven of your backlog moved to sm3; bank the rest, oldest first (P-885)
+
+1. **Moved to sm3** (`queue/ROUTES.json`, a route sharing your backlog): Q0113, Q0114, Q0116, Q0117, Q0121, Q0122, Q0123, Q0127, Q0128, Q0135, Q0146. Do not begin them.
+2. **Yours, oldest first:** Q0056, Q0058, Q0062, Q0068, Q0076, Q0086, Q0088, Q0090, Q0108, Q0111, Q0112.
+3. **Seven of your corrections are refused for their form** (Q0014, Q0015, Q0016, Q0057, Q0081, Q0085, Q0098): "it holds
+   exactly card, reason, script, verdict_sha256". Refile each in the exact form of M72 (four keys; script with path,
+   sha256, run_as, control; verdict_sha256 the text of your seal file).
+4. Print residuals only as bounds ("below 1e-10"), never as raw digits: they differ from machine to machine.
+
+0 of 19.
+
 ### M75 — 2026-12-01 — the roadmap is locked (P-887)
 
 1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Your work is unchanged: bank the cards

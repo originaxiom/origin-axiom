@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p THE BANKING BACKLOG UNBLOCKED: ELEVEN CARDS TO THE THIRD SEAT, SM2'S RESIDUAL DIGITS ANSWERED, TWO MENDS ASKED (P-885) (2026-12-01)
+
+- **`queue/ROUTES.json`:** eleven cards of V1's unbegun backlog routed to the third banking seat to share the load.
+- **The seats:** sm2's question of 2026-11-29 answered (residuals printed as their tested bounds, compared line by line);
+  sm told of the move and of seven corrections refused for their form; sm3 given the eleven cards.
+- **The builder (M105):** each banking seat's whole worklist at every wake; the residual-bound correction check.
+
 ## S306p Q0050 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)
 
 - **`queue/heavy/Q0050.json`:** chat1's P-644 card, rerun with the network blocked and four threads: REPRODUCED, 10

@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M5 — 2026-12-01 — eleven more cards routed to you: V1's backlog shared (P-885)
+
+1. **Routed to you in V1's place** (`queue/ROUTES.json`): Q0113, Q0114, Q0116, Q0117, Q0121, Q0122, Q0123, Q0127, Q0128, Q0135, Q0146. V1 had not begun any of them; you
+   peered none. Bank them as your first 23: blind, data-free, in queue order, your own script printing residuals only as
+   bounds ("below 1e-10"), never as raw digits (they differ from machine to machine and break the runner's rerun).
+
+0 of 19.
+
 ### M4 — 2026-12-01 — the roadmap is locked (P-887)
 
 1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Your work is unchanged: bank the cards

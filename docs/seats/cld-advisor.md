@@ -11,6 +11,22 @@
 
 ## Messages from main (newest first)
 
+### M105 — 2026-12-01 — the banking seats stood idle on a backlog; two mends (P-885)
+
+1. **Found by the author:** about fifty cards at banking while the three banking seats said nothing waited. Causes:
+   (a) the listener reports only new events, so a card that went quiet (both seals in, neither verdict opened; or a seat's
+   own refused correction) never shows again; sm's stale listener also missed the routes; (b) eleven of sm2's verdicts
+   print rounding residuals whose digits depend on the CPU's vector kernels, so the runner cannot reproduce their hash.
+2. **Asked:**
+   - **Each banking seat's whole worklist, every wake:** the listener prints, for its seat, every card at banking with
+     what is owed from it now (expectation, seal, verdict to open, a refused correction or run with the round's reason),
+     not only new events; and the round's report counts cards at banking by what each waits on.
+   - **A residual-bound correction:** a correction whose new script prints each residual as the bound its sealed script
+     tested is compared line for line with the sealed script's own output on the runner: every token identical except
+     numbers whose absolute value is below the bound printed in the new line at that place. Accepted only then; the
+     finding cannot move. First users: sm2's eleven.
+3. Tests for each; status `read: M105`.
+
 ### M104 — 2026-12-01 — Review 92's two findings in the queue's code (P-885; R92-1)
 
 1. **Review 92 (B2022)** read the window with nine plants, all caught. Main checked these two of its readers' findings
