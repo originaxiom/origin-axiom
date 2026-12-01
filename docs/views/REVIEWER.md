@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1718** |
-| words of findings prose | **1,581,716** |
-| test lock files referenced | **948** |
-| arcs carrying an authored verdict | **1718** (100.0 %) |
+| research arcs with findings | **1719** |
+| words of findings prose | **1,582,568** |
+| test lock files referenced | **949** |
+| arcs carrying an authored verdict | **1719** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1211 |
+| PROVED | 1212 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2021`** (1412 words, 0 locks)  
-“REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under every reading before the seal (R90-4 met); main's own faults found and mended or corrected: P-882's note on Q0072 never written (written now), three settlement reasons saying more than their verdicts (Q0025, Q0069, Q0059; outcomes stand), the chiral cards' misquote of LISTENING 28; held for the trial's ledger: P-882's B2015 note against B2011's; to the builder (M98): a card settled twice moving by its second entry, plants.measure ignoring a plant's stage, a rebased landing rechecking neither its settlement nor 'landed already', and the rest”  
-`B2021_review_91_entered_nine_of_nine_plants_caught_and_the_frameworks_third_landings_read/FINDINGS.md`
+**PROVED — `B2022`** (852 words, 1 locks)  
+“REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the queue's code (the listener's routes; a refile test that cannot fail) and a stale count in main's roadmap plan, mended or sent to the builder”  
+`B2022_review_92_entered_nine_of_nine_plants_caught_the_settlements_the_roadmap_and_the_census_read/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

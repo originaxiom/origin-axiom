@@ -854,3 +854,17 @@ Touched at Review 91 (its anchor `c2cedf651`). **The window (`a2229a93f` to `c2c
 - **Owed from this window:** the queue's code findings (R91-1); two tests that fail only inside the full suite (R91-2); a register note read against its source when the trial's ledger opens (R91-3).
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 92)
+
+Touched at Review 92 (its anchor `aee35ccb3`). **The window (`c2cedf651` to `aee35ccb3`) holds:**
+- a way to correct a checker's sealed script without changing its finding; a stand-in checker for claims a checker may
+  not judge; each claim's text kept where every checker can read it; a third checker;
+- the census of 1,199 hyperbolic manifolds frozen on the record, so census claims can be checked without the tool that
+  made them;
+- a roadmap the producers agreed among themselves and the author locked: first a cold-read statement of what the object
+  derives, chooses and leaves open, then a field and domain test before any comparison with measurement;
+- **Review 92 (B2022):** three cold readers caught nine of nine planted faults; two real faults in the checking code are
+  being mended, and a stale count in the lead's own plan is corrected.
+
+Nothing is compared with data. 0 of 19.

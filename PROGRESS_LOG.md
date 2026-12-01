@@ -21317,3 +21317,8 @@ Each run of the queue prints the count for each seat. Today no result removes a 
 A card of chat1's that failed its first rerun on the author's machine was rewritten to print what it checks and to
 compare within a tolerance; rerun, it reproduced.
 
+## 2026-12-01 — Review 92 entered (S306p)
+
+The review opened late, when the gate refused a push. Its three cold readers caught all nine planted faults. They also
+found two real faults in the checking code, now with the builder, and a stale count in main's own plan, now corrected.
+

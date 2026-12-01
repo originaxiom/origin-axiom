@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1718 of 1718 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1719 of 1719 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1211)
+## PROVED (1212)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1223,6 +1223,7 @@
 | `B2019` | “REVIEW 89 ENTERED (PROVED, a process arc): opened at the 20th landing since Review 88's anchor; the trial's arcs left to the trial again (R88-2 carried to Review 90); three cold readers caught six of eight plants, missing a one-word flip in a dated law-map mend (R87-4's case, given with its arc) and a test helper's 'and' made 'or'; eleven real findings held on the live tree: the rerun's -E defeats its pinned hash seed, the stale screen never read its correction markers and skipped arcs without a verdict file, the dated-notes screen hid hits on any date, two missing tests (a real non-ancestor, a swap along the list's history), a stale docstring, a mend missing its arc's second clause, two register escalations misstating their rows, an unclear decline, a miscount in B2018; seven mended here, four to the builder (M74); main found two point-debt tests failing unseen since the day's register work, mended them, and made the landing run them; anchor 47ece044b” |  | 2 |
 | `B2020` | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one missed a plant of main's with a true reading (R90-4); reader C met R89-4, setting each dated clause beside its arc, and caught the swapped clause; held on the live tree and mended here: main's hand card checked only to the nearest integer (now within 1e-9) and its title wider than its three ticks, the B1953 row's 'every test fails', the lane survey counting the queue's branch, the nine-digit pin; held and owed: main's card Q0052 (the whole's chiral blindness) asserts less than it claims, said in the open since no withdrawal path exists (R90-2); the queue's code findings, among them a card settled twice still moving and the relay-debt receipt reading any branch, to the builder with a withdrawal path (R90-1); the landing of Q0008 refused on its fresh clone, main's landing folder lacking a seen-first section and a triage” |  | 0 |
 | `B2021` | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under every reading before the seal (R90-4 met); main's own faults found and mended or corrected: P-882's note on Q0072 never written (written now), three settlement reasons saying more than their verdicts (Q0025, Q0069, Q0059; outcomes stand), the chiral cards' misquote of LISTENING 28; held for the trial's ledger: P-882's B2015 note against B2011's; to the builder (M98): a card settled twice moving by its second entry, plants.measure ignoring a plant's stage, a rebased landing rechecking neither its settlement nor 'landed already', and the rest” |  | 0 |
+| `B2022` | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the queue's code (the listener's routes; a refile test that cannot fail) and a stale count in main's roadmap plan, mended or sent to the builder” |  | 1 |
 
 ## NEGATIVE (388)
 

@@ -866,3 +866,18 @@ Touched at Review 91 (its anchor `c2cedf651`). **The window (`a2229a93f` to `c2c
 - **Owed from this window:** R91-1 to R91-3; R90-3 carried; the C8 and Q0059 landings wait on R91-2.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 92)
+
+Touched at Review 92 (its anchor `aee35ccb3`). **The window (`c2cedf651` to `aee35ccb3`) holds:**
+- M98 to M102 landed: plants counted against their stages; Review 91's findings; a seat's script exits 0 when it ran; a
+  correction file and a substitute seat (ROUTES.json); the card's text on the queue's branch; a refiled premise read
+  through its refile; sm3 opened for the 23 cards V1 may not bank;
+- main settled sixteen splits (Q0096, Q0105, Q0032, Q0093, nine on 2026-11-30; Q0006, main's own, refused to main and
+  refiled as Q0121); the census frozen on main (data/census/, SHA-256 217e996c...); Q0049 and Q0121 rerun on the author's
+  machine; the roadmap round, and the roadmap locked (P-887); P-886 corrected (main had read the census backwards);
+- **Review 92 (B2022):** nine of nine plants caught; M104 to the builder (the listener's routes; a refile test that
+  cannot fail); main's stale count in its plan corrected;
+- **Owed from this window:** R92-1; R90-3 and R91-3 carried.
+
+Nothing is compared with data. 0 of 19.

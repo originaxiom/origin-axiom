@@ -38,7 +38,7 @@ principle to a card that beats the random-hierarchy null (P-709), or a proof tha
 
 | step | what decides it | who | likely outcome |
 |---|---|---|---|
-| A. The count statement: derived, chosen, open, from banked cards only, kept current as cards bank | writing, cold-read | main, with a reader seat | certain; about ten chosen joints today (the 2026-11-14 count: frame C's seven rows rest on eleven borrowed joints, nine chosen) |
+| A. The count statement: derived, chosen, open, from banked cards only, kept current as cards bank | writing, cold-read | main, with a reader seat | certain; about ten chosen joints today (the 2026-11-14 count: frame C's seven rows rest on eleven borrowed joints, nine chosen [corrected 2026-12-01 (Review 92, reader C): the reconciled count, in the locked roadmap, is twelve borrowed, eleven chosen, one ansatz]) |
 | B. Each chosen joint tested for removal by principle: the Higgs reading's global bit (P-847), the end's regularity, the moves' measure, the channel weights, one coupling per sector, the lepton sector's separation (P-845) | a computation or a proof per joint | the seats, one joint each, by expertise | most stay chosen (70%); one or two fall |
 | C. The orientation: proved not supplied by the whole, so the hand is one counted bit | a proof for every level, not a census | agy-exp and agy (the all-k lines), main | holds (80%) |
 | D. The unit behind three: forced by the prime 3's singular point, or chosen | a proof | agy, agy-002 | in part (50%) |

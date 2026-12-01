@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)
+
+- **`frontier/B2022_review_92_entered_nine_of_nine_plants_caught_the_settlements_the_roadmap_and_the_census_read/`**, its
+  sealed plant list (SHA-256 `7ebfa2ee…`) and its lock: three cold readers of the window `c2cedf651` to `aee35ccb3`
+  caught nine of nine plants.
+- **To the builder (M104):** the listener's routes (a card routed twice; a refused route still asked); a refile test that
+  cannot fail. **Corrected:** the stale count in `relays/ROADMAP_2026-11-30_MAIN.md`.
+- **`docs/progress/REVIEWS.md`:** Review 92's entry, anchor `aee35ccb3`; R91-1 and R91-2 met; R90-3 and R91-3 carried. The
+  six views refreshed; CAMPAIGN_STATUS's LATEST line.
+
 ## S306p Q0118 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)
 
 - **`queue/heavy/Q0118.json`:** chat1's refiled P-589c card, rerun with the network blocked: REPRODUCED, 10 decisive

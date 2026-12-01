@@ -9566,14 +9566,16 @@ failing control.
 
 ### Action items (Review 91)
 - [x] R88-2: the window's five arcs, B2013 to B2017, read by the trial's two banking seats; if the trial has not run by Review 89, read by Review 89's readers (owner: cc; source: B2018) [carried at Review 89, 2026-11-27: the trial has not run, only because the runner's sandbox is with the builder; the arcs hold sealed natural plants; to Review 90] [carried at Review 90, 2026-11-29: the trial's round 1 runs and has not ended; to Review 91] [moved whole to register row P-881 at its third carry, Review 91, 2026-11-29]
-- [>] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C) [carried at Review 91, 2026-11-29: not yet read]
-- [ ] R91-1: the builder's batch from Review 91 (M98): readers A's and B's findings in the queue's code, each confirmed by a failing test before it is mended; plants.measure's stage first, before the trial's ledger opens (owner: the builder, then cc; source: B2021)
-- [ ] R91-2: the locks of B1965 and B1968, which fail only inside the full suite, mended at their cause, so that a landing's fresh clone passes (owner: the builder, then cc; source: M96, B2021)
-- [ ] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C)
+- [>] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C) [carried at Review 91, 2026-11-29: not yet read] [carried at Review 92, 2026-12-01: not yet read; its second carry]
+- [x] R91-1: the builder's batch from Review 91 (M98): readers A's and B's findings in the queue's code, each confirmed by a failing test before it is mended; plants.measure's stage first, before the trial's ledger opens (owner: the builder, then cc; source: B2021)
+- [x] R91-2: the locks of B1965 and B1968, which fail only inside the full suite, mended at their cause, so that a landing's fresh clone passes (owner: the builder, then cc; source: M96, B2021)
+- [>] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C) [carried at Review 92, 2026-12-01: the trial's ledger has not opened]
 
 **anchor-commit: `c2cedf651`**
 
-## Review 92 (opened 2026-12-01)
+## Review 92 (entered 2026-12-01; B2022)
+
+Opened 2026-12-01 at the 34th merge:
 
 - **held head:** `aee35ccb3`
 - **plants, SHA-256:** `7ebfa2ee702495351c01a594ebcc24faf53f5c2fe30359b10621948532246929`
@@ -9586,4 +9588,28 @@ refiled premise read through its refile), main's settlements of sixteen splits, 
 the census frozen on main, the heavy reruns of Q0049 and Q0121, the roadmap round and the roadmap the author locked
 (P-887), and the corrections of P-886. Three cold readers read a git-archive copy of the held head in three folders with
 nine sealed plants; the trial's arcs and the plant ledger are not read.
+
+## In one minute
+- **Late, at the gate:** opened at the 34th merge since Review 91's anchor `c2cedf651`, when the review-opened gate refused
+  a push; main's practice of opening by the 30th was not kept in a day of about thirty landings.
+- **The readers:** three sessions of main's own model family that wrote none of it, on a git-archive copy of `aee35ccb3`
+  cut into three folders, with nine planted faults, each checked to apply exactly once before the seal.
+  **Nine of nine were caught**, no clean part reported as planted.
+- **To the builder (M104):** the listener keys its routes by card, so a card routed twice goes to its last substitute
+  where the round routes it to neither, and a refused route's substitute is still asked; a refile test accepts either
+  card for a loop and cannot fail (R92-1).
+- **Main's own, corrected:** its roadmap plan quoted the count of 2026-11-14 (eleven borrowed, nine chosen) where the
+  locked roadmap holds twelve borrowed, eleven chosen.
+- **The loop:** R91-1 and R91-2 met; R90-3 (its second carry) and R91-3 carried.
+
+**The core, from `scripts/review/review_tools.py`:** the window c2cedf651 to the opening's 71b7b1475, 36 commits on the
+first-parent line, 1 arc with a verdict (B2021), the seeded sample B2021; 0 seals in the window; provenance 2,020 lines,
+0 hits; LAW_MAP +0 rows; no new unglossed word pair; 62 gates, each named by a test.
+
+### Action items (Review 92)
+- [>] R90-3: B533's FINDINGS § 2, headed "all five matrices are GL(4, Z)-conjugate", checked against its conjugators, which name four types (owner: cc; source: B2020, reader C) [carried at Review 92, 2026-12-01: not yet read; its second carry]
+- [>] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C) [carried at Review 92, 2026-12-01: the trial's ledger has not opened]
+- [ ] R92-1: the builder's batch from Review 92 (M104): the listener's routes read through the round's reader and refusals; the refile test's loop case made to fail on a wrong answer; each confirmed by a failing test before it is mended (owner: the builder, then cc; source: B2022, reader A)
+
+**anchor-commit: `aee35ccb3`**
 

@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1718 |
-| … PROVED | 1211 |
+| arcs with a verdict file | 1719 |
+| … PROVED | 1212 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
 | B2021 | PROVED | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under eve…” |
 | B2020 | PROVED | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one m…” |
 | B2019 | PROVED | “REVIEW 89 ENTERED (PROVED, a process arc): opened at the 20th landing since Review 88's anchor; the trial's arcs left to the trial again (R88-2 carried to Review 90); three cold readers caught six of eight plants, missi…” |
@@ -42,7 +43,6 @@
 | B2013 | PROVED | “REVIEW 87 ENTERED (PROVED, a process arc): three cold readers caught seven of the eight plants (the miss again a number inside a dated note, uncheckable from the reader's folder) and found real faults in all ten arcs re…” |
 | B2012 | PROVED | “LISTENING 27, THE BLIND RE-LISTEN COMPARED WITH THE RECORD (PROVED for its checks; data-free): of a blind listener's twenty observations four were on the record (B1989's five finite orbits found again independently), si…” |
 | B2011 | PROVED | “LISTENING 26, WHAT THE OTHER LISTENERS HEARD, CHECKED ON MAIN (PROVED for its checks; data-free): agy-exp's law Lambda(M) = sqrt(w + sqrt(w^2 - 4)), w = (1 + 4 cos(pi/M))/2, gives main's slowest decay at mod 27, 81, 125…” |
-| B2010 | PROVED | “LISTENING 25, THE SIX EXCEPTIONS LIVE AT THE BOTTOM OF THE TOWER (PROVED; data-free): at mod 81 and 243 the halving's six exceptional irreducibles are trivial on the kernel of the reduction to mod 27, and every irreduci…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)”
 - “S306p Q0118 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)”
 - “S306p THE ROADMAP'S RULE 4 IN THE QUEUE: A CARD NAMES THE JOINT OR ROW IT BEARS ON; THE ROUND COUNTS BY EFFECT FIELD (the framework's thin path; P-885; P-887; main's M103 point 1) (2026-12-01)”
 - “S306p B618'S WHOLE SCAN TO THE SLOW LANE; ITS LOW LEVELS STAY ALWAYS ON (main's M103 point 2) (2026-12-01)”
@@ -60,11 +61,10 @@
 - “S306p THE ROADMAP FOR THE AUTHOR TO LOCK: FIVE SEATS AGREED, THEIR AMENDMENTS FOLDED IN (2026-11-30)”
 - “S306p THE CENSUS FROZEN ON MAIN, SO CENSUS CARDS CAN BE BANKED WITHOUT SNAPPY (P-885) (2026-11-30)”
 - “S306p NINE SPLITS SETTLED RETURNED: CARDS TO BE MADE DECIDABLE, NONE FOUND WRONG (P-885) (2026-11-30)”
-- “S306p THE ROADMAP'S CONSENSUS DRAFT, FOR THE SEATS' ANSWERS (2026-11-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-01, S306p: THE ROADMAP LOCKED (P-887)).** The author locked the roadmap that all five producing seats answered without objection (`docs/THE_ROADMAP_2026-12-01.md`). Milestone 1 is a cold-read statement of what the object derives, what is chosen and what stays open, the count of free numbers as a theorem; milestone 2 is a stationary field and domain test before any sealed comparison. Steps 1 to 3 start now: main's ledger with chat1's cold read; frame C's second computation (SM-C15) by agy-exp and an agy lane; one stationary boundary response with both registers (the physical seat, agy). 0 of 19.”
+“LATEST (2026-12-01, S306p: REVIEW 92 ENTERED (B2022, PROVED, a process arc)).** Opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push. Three cold readers of the framework's landings M98 to M102, main's sixteen settlements, the frozen census, the third banking seat and the locked roadmap caught nine of nine plants. Two real faults in the queue's code go to the builder (M104: the listener's routes; a refile test that cannot fail); a stale count in main's roadmap plan is corrected. Anchor `aee35ccb3`. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

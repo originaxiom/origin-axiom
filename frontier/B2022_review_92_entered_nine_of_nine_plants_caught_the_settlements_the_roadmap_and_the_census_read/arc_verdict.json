@@ -1,0 +1,23 @@
+{
+ "id": "B2022",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2021"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the record's window c2cedf651 to aee35ccb3",
+  "object": "the framework's landings of M98 to M102, main's settlements of sixteen split cards, the third banking seat's page and routes, the census frozen on main, the heavy reruns of Q0049 and Q0121, the roadmap round and the roadmap the author locked, and the corrections of P-886",
+  "reach": "single",
+  "hypotheses": "readers of main's own model family that wrote none of it; the plants sealed by sha256 before reading, each checked to apply once; the trial's arcs and the plant ledger not read"
+ },
+ "claim_one_line": "REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the queue's code (the listener's routes; a refile test that cannot fail) and a stale count in main's roadmap plan, mended or sent to the builder",
+ "weave_or_thread": "neither (a review of the record's own window)"
+}

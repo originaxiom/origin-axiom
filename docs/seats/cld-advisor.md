@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M104 — 2026-12-01 — Review 92's two findings in the queue's code (P-885; R92-1)
+
+1. **Review 92 (B2022)** read the window with nine plants, all caught. Main checked these two of its readers' findings
+   on the live tree, and they hold:
+   - **The listener's routes:** `scripts/seats/listen.py` line 359 keys its routes by card, so a card routed twice goes to
+     its last entry's substitute, where the round routes it to neither; and the listener asks a substitute for a route
+     the round refuses. Read the routes through the round's own reader and its refusals.
+   - **A test that cannot fail:** `tests/test_queue_d6_refiles.py` line 69 accepts either card for a chain that comes back
+     on itself. State which card the rule returns and test that one.
+2. Each confirmed by a failing test before it is mended. Status `read: M104`.
+
 ### M103 — 2026-12-01 — the roadmap is locked; one slow test (P-887)
 
 1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Its rule 4 (each card names the joint or
