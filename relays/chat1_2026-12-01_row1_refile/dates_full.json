@@ -1,0 +1,267 @@
+{
+"arc": {
+"arc": "B2_moduli_evolution",
+"arcs_sharing_commit": 3,
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"how": "claim_one_line",
+"is_root": true,
+"m004_arcs_sharing_commit": 1,
+"position_by_date": 1
+},
+"arc_hits": 254,
+"code": {
+"arcs_sharing_commit": 1,
+"commit": "3c8e4a75699188c555887745436b42a37f671c34",
+"date": 1780906151,
+"is_root": false,
+"line": "trace(M_m^2) = m^2 + 2  (-> 3,6,11,18,27,38). For m=1 this is RL = the figure-eight (m004).",
+"match": "m004",
+"path": "frontier/B125_snappy_arithmeticity/probe.py",
+"position_by_date": 321
+},
+"commits": 4687,
+"figure_eight_anywhere (information)": [
+{
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"is_root": true,
+"line": "specific parameters, and is the monodromy of the figure-eight knot complement. Every",
+"match": "figure-eight",
+"path": "AUDIT_REPORT.md",
+"position_by_date": 1
+},
+{
+"commit": "833b524900439c11d9299e132a7173997418d922",
+"date": 1779477504,
+"is_root": false,
+"line": "## ####-##-## \u2014 Phase B / probe B#: figure-eight triangulation & the #D Regge question",
+"match": "figure-eight",
+"path": "PROGRESS_LOG.md",
+"position_by_date": 2
+},
+{
+"commit": "a7e8dee55edfeb0ffe28f181689b7633f681f829",
+"date": 1779480733,
+"is_root": false,
+"line": "| P## | The figure-eight gluing equation `z\u00b2(z\u2212#)\u00b2=#` factors exactly as `(z\u00b2\u2212z+#)(z\u00b2\u2212z\u2212#)` \u2014 an Eisenstein quadratic (discriminant \u2212#) times a ...",
+"match": "figure-eight",
+"path": "CLAIMS.md",
+"position_by_date": 3
+}
+],
+"patterns": {
+"arithmetic (information)": [
+{
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"line": "| Strongest label | \"the unique minimal arithmetic hyperbolic #-manifold whose variational structure creates Lorentzian geometry\" | \"candidate classical/statistical trans...",
+"match": "arithmetic",
+"path": "AUDIT_REPORT.md"
+},
+{
+"commit": "591aed69261cc9eba2283d02ceb075cc21274924",
+"date": 1779537928,
+"line": "formal system rich enough to encode arithmetic, there are statements that are true",
+"match": "arithmetic",
+"path": "paths/philosophical/PHILOSOPHICAL_PATHS.md"
+},
+{
+"commit": "36004d6b1646bdaae074210179d393e9912ec3c3",
+"date": 1779538062,
+"line": "*framework's* arithmetic \u2014 `\u00acA := A \u2192 \u22a5` defines negation in type theory; the",
+"match": "arithmetic",
+"path": "paths/E14_categorical_initial_object/FINDINGS.md"
+}
+],
+"cusped (information)": [
+{
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"line": "- The figure-eight knot complement is the minimal-volume cusped hyperbolic #-manifold",
+"match": "cusped",
+"path": "AUDIT_REPORT.md"
+},
+{
+"commit": "4beeb516b55bcbb1564d439312f07663b0a39d2a",
+"date": 1780487159,
+"line": "semisimple `G`, extending Porti's SL(#). Key: for cusped hyperbolic manifolds the adjoint",
+"match": "cusped",
+"path": "frontier/literature_search.md"
+},
+{
+"commit": "45cdde88326f74917ade5029d0ec9e1c188e90ab",
+"date": 1780576170,
+"line": "3: \"(one-cusped bundle, monodromy [[10,3],[3,1]]; needs SnapPy)\"}",
+"match": "cusped",
+"path": "frontier/physics_probes/cs_invariant_family.py"
+}
+],
+"hyperbolic (information)": [
+{
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"line": "- The figure-eight knot complement is the minimal-volume cusped hyperbolic #-manifold",
+"match": "hyperbolic",
+"path": "AUDIT_REPORT.md"
+},
+{
+"commit": "833b524900439c11d9299e132a7173997418d922",
+"date": 1779477504,
+"line": "hyperbolic structure is the zero-deficit Regge solution. Exact.",
+"match": "hyperbolic",
+"path": "PROGRESS_LOG.md"
+},
+{
+"commit": "514c046e7c2175274e5603978f7ea7eefb4c93d5",
+"date": 1779987728,
+"line": "`trace=#+ab`, `det(B\u2212I)=\u2212ab`; torsion-free closure (or minimal hyperbolic trace)",
+"match": "hyperbolic",
+"path": "PROGRESS_LOG.md"
+}
+],
+"knot complement": [
+{
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"line": "specific parameters, and is the monodromy of the figure-eight knot complement. Every",
+"match": "knot complement",
+"path": "AUDIT_REPORT.md"
+},
+{
+"commit": "833b524900439c11d9299e132a7173997418d922",
+"date": 1779477504,
+"line": "The figure-eight knot complement admits an ideal triangulation by **# regular",
+"match": "knot complement",
+"path": "frontier/B3_regge_complex/README.md"
+},
+{
+"commit": "1fff7eee70c3909aff35b68a2a4ade4a4311197f",
+"date": 1780436598,
+"line": "trace-map fixed locus is exactly the SL(#,C) character variety of the knot complement",
+"match": "knot complement",
+"path": "frontier/B67_figure_eight_apolynomial/FINDINGS.md"
+}
+],
+"one cusp (information)": [
+{
+"commit": "45cdde88326f74917ade5029d0ec9e1c188e90ab",
+"date": 1780576170,
+"line": "3: \"(one-cusped bundle, monodromy [[10,3],[3,1]]; needs SnapPy)\"}",
+"match": "one-cusped",
+"path": "frontier/physics_probes/cs_invariant_family.py"
+},
+{
+"commit": "2b21fd1d6d873ea1206d0729308a75fc71eab04d",
+"date": 1780577018,
+"line": "adjoint torsion form** for the one-cusped manifold. Verified symbolically (m=#,#).",
+"match": "one-cusped",
+"path": "frontier/physics_probes/ADJOINT_TORSION_IDENTIFICATION.md"
+},
+{
+"commit": "230d726196fb09b354fcd63fe69bf913b2b6dd4f",
+"date": 1780945384,
+"line": "one-cusped, structurally sealed at rank #.\" That is wrong: the **bundle** is one-cusped rank-# abelian, **but its",
+"match": "one-cusped",
+"path": "frontier/B129_sl3_tower_sealed/FINDINGS.md"
+}
+],
+"orientable": [
+{
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"line": "#. Cao, C., Meyerhoff, G. R. (####). \"The orientable cusped hyperbolic #-manifolds of minimum volume.\" *Invent. Math.* ###, ###\u2013###.",
+"match": "orientable",
+"path": "legacy/reports/session_md/paper1_golden_ratio_quantum_spectra.md"
+},
+{
+"commit": "3c8e4a75699188c555887745436b42a37f671c34",
+"date": 1780906151,
+"line": "orientable metallic members are the once-punctured-torus **bundles** `M_m\u00b2 = R^m L^m` (`m=#` = the figure-eight,",
+"match": "orientable",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "41a480715699634a5759920dddcbc9956006ae2d",
+"date": 1780910737,
+"line": "`H\u2081(M_m) = \u2124 \u2295 (\u2124/m)\u00b2` for the orientable metallic bundle `M_m\u00b2 = R^m L^m`. **Proof:** the mapping-torus homology",
+"match": "orientable",
+"path": "frontier/B126_ladder_to_physics/FINDINGS.md"
+}
+],
+"the sign": [
+{
+"commit": "eedd171d0dfa8a3db3bc7e2741fa40f735bc3f33",
+"date": 1780065976,
+"line": "print(f\"    minimal positive trace = {selected_mu}\")",
+"match": "positive trace",
+"path": "frontier/B38_tangent_return_arithmetic_filter/probe.py"
+},
+{
+"commit": "c7fe4dba00b1bc179f5612a0b9e1b98c34096e12",
+"date": 1790980563,
+"line": "- tau(X)=-X transpose preserves bracket and positive trace norm; \"moment(tau Z)=-moment(Z) transpose, I(tau C)=-I(C) transpose, F(tau C)=-F(C) transpose\".",
+"match": "positive trace",
+"path": "frontier/B1457_the_audit_lanes_source_records_harvested/verification/readers/batch_3.md"
+},
+{
+"commit": "fe25f7e4f8143929ec24f445151680349755455c",
+"date": 1792172100,
+"line": "$R$ has positive trace. Hence $\\epsilon=+#$, $\\psi(s+\\ell)=\\chi(\\gamma)\\psi(s)$, and",
+"match": "positive trace",
+"path": "papers/P9_what_a_grammar_fixes/tex/sections/s05_couplings.tex"
+}
+],
+"two letters": [
+{
+"commit": "34649d98338800d6df7e9264b53e89ea60400330",
+"date": 1780574346,
+"line": "# two letters (energy-dependent): A=T(E-vA, wA), B=T(E-vB, wB)",
+"match": "two letters",
+"path": "frontier/physics_probes/sln_multichannel_probe.py"
+},
+{
+"commit": "1c0d44f066c77a0207192174bcb48a373f217d7c",
+"date": 1780697757,
+"line": "The four naive premises (two letters, substitution, invertibility `det=\u00b1#`, expansion) do **not** select",
+"match": "two letters",
+"path": "frontier/B92_metallic_classification/FINDINGS.md"
+},
+{
+"commit": "3edc8bd4799b55d4315553ffdd952df775ce2396",
+"date": 1781025513,
+"line": "\"\"\"The o-p-t word enumerator returns cyclic-primitive two-letter words (figure-eight RL present as 'LR').\"\"\"",
+"match": "two-letter",
+"path": "tests/test_b145_forced_chirality.py"
+}
+],
+"unimodular": [
+{
+"commit": "517783f2fe602b2f677e70b6452a9d86899355e1",
+"date": 1779475113,
+"line": "| determinant | #.############ | unimodular A point |",
+"match": "unimodular",
+"path": "legacy/reports/G3_ZIMM_BRAGG_REALISM_REPORT.md"
+},
+{
+"commit": "514c046e7c2175274e5603978f7ea7eefb4c93d5",
+"date": 1779987728,
+"line": "\"\"\"LR and RL are SL(2,Z)-conjugate (via the swap) yet give DIFFERENT M\u00f6bius",
+"match": "SL(2,Z)",
+"path": "tests/test_uniqueness_theorem.py"
+},
+{
+"commit": "973e77f1a80aad84cad6fe5d5b5b7406eca144ca",
+"date": 1780003588,
+"line": "SL(#,Z) L/R residue survives",
+"match": "SL(#,Z)",
+"path": "docs/atlas/RESEARCH_TREE.md"
+}
+]
+},
+"pin": "150453c4d136766a0c0631215212de47863d904f",
+"roots": [
+"517783f2fe602b2f677e70b6452a9d86899355e1"
+],
+"windowed": "each matched line windowed to 120 characters around its match; neighbouring lines not stored"
+}
