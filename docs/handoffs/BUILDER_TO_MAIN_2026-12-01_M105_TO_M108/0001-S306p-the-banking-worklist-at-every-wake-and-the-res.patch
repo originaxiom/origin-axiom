@@ -1,0 +1,718 @@
+From 5415e8b47d7ac421b8556fcf2f1006c315c8fe03 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 15:57:52 +0000
+Subject: [PATCH 1/4] S306p the banking worklist at every wake, and the
+ residual-bound correction (the framework's thin path; P-885; main's M105)
+
+The banking seats stood idle on about fifty cards: the listener reported new events only, so a card that went quiet
+was never shown again. banking.owed says what a seat owes on a card now; the round counts the cards at banking by it,
+and every report of the listener carries the seat's whole worklist, a change in what it owes or six hours still owing
+waking it. A residual-bound correction is compared line for line with the sealed script's own run on the runner: every
+token the same except numbers below the bound printed there, which is below 1 and a number the sealed script writes.
+Eight tests; each of fourteen changes to the rules fails one.
+---
+ CHANGELOG.md                     |  17 +++
+ PROGRESS_LOG.md                  |  10 ++
+ docs/views/CONTEXT_RECOVERY.md   |   2 +-
+ docs/views/THE_SPINE.md          |   3 +-
+ queue/README.md                  |  20 ++++
+ scripts/queue/banking.py         | 141 +++++++++++++++++++++++
+ scripts/queue/intake.py          |  23 ++++
+ scripts/queue/rerun.py           |  19 ++-
+ scripts/seats/listen.py          |  66 ++++++++++-
+ tests/test_queue_banking_m105.py | 192 +++++++++++++++++++++++++++++++
+ 10 files changed, 483 insertions(+), 10 deletions(-)
+ create mode 100644 tests/test_queue_banking_m105.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 11c8357f6..8e454bc01 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,22 @@
+ # Changelog
+ 
++## S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)
++
++- **Found (the author):** about fifty cards at banking while the banking seats said nothing waited. The listener reported
++  new events only, so a card that went quiet (both seals in, no verdict opened; a refused verdict or correction) never
++  showed again; and eleven of sm2's verdicts print rounding residuals whose digits depend on the CPU, so the runner
++  cannot reproduce their hash.
++- **What a seat owes:** `banking.owed` says it for one card: an expectation, a seal, a verdict to open, a correction
++  (with the round's reason for the refusal), or nothing. The round's report counts the cards at banking by it, per seat.
++- **The listener:** every report carries the seat's whole banking worklist, a wake by the page alone included. A change
++  in what the seat owes wakes it, and a worklist still owing something wakes it again every six hours.
++- **A residual-bound correction:** a correction whose run fails only on its hash is compared line for line with the
++  sealed script's own run on the runner: every token the same except numbers below the bound the new line prints there.
++  Two guards of the builder's: a bound is below 1, and is a number the sealed script writes. At least one residual must be
++  bounded; the word stays as sealed; a plain correction is read as before, its reason kept first when both fail.
++- **The rerun** takes `accept`, judging the decisive lines in place of their hash, and returns them.
++- **The tests:** `tests/test_queue_banking_m105.py`, eight. Each of fourteen changes to the rules fails one.
++
+ ## S306p THREE UNOFFERED CARDS OFFERED BY HAND; THE ROUND'S PEER LIST ASKED OF THE BUILDER (P-885) (2026-12-01)
+ 
+ - **`queue/OFFERS.json`:** Q0119 and Q0136 to agy-002, Q0101 to chat1; the round's own rule had left them unoffered for
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 3bae9d394..90fd457ab 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21362,3 +21362,13 @@
+ The census card that roadmap step 1 waits on, and two others, had sat two days with no peer because the round's rule saw no
+ live peer for them. Main offered them by hand and asked the builder to find why.
+ 
++## 2026-12-01 — The checking seats now see everything they owe, and a fair rule for tiny rounding digits (S306p)
++
++**What happened.** About fifty results sat waiting for the two checking seats, which believed nothing was waiting: their
++alarm only rang for new events, so a result that went quiet was never shown again. Each seat's alarm now lists every
++result it is checking and what it owes on each, every time it rings, and rings again while something is owed. Separately,
++some sealed checks printed rounding digits so small that they differ from one computer to another; such a check may now
++be filed again printing the tolerance it already tested in place of those digits, and is accepted only if every other
++word and number is the same.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 8f513dfa4..3de4a281c 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)”
+ - “S306p THREE UNOFFERED CARDS OFFERED BY HAND; THE ROUND'S PEER LIST ASKED OF THE BUILDER (P-885) (2026-12-01)”
+ - “S306p Q0068'S SPLIT SETTLED RETURNED FOR ITS FORM (P-885) (2026-12-01)”
+ - “S306p SM2'S Q0068 ANSWERED; TWO MORE CASES FOR THE RESIDUAL CHECK (P-885; M107) (2026-12-01)”
+@@ -60,7 +61,6 @@
+ - “S306p THE BANKING BACKLOG UNBLOCKED: ELEVEN CARDS TO THE THIRD SEAT, SM2'S RESIDUAL DIGITS ANSWERED, TWO MENDS ASKED (P-885) (2026-12-01)”
+ - “S306p Q0050 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)”
+ - “S306p REVIEW 92'S TWO FINDINGS IN THE QUEUE'S CODE MENDED: THE LISTENER READS THE ROUTES AS THE ROUND DOES; THE REFILE TEST SAYS WHICH CARD (the framework's thin path; P-885; main's M104; R92-1) (202…”
+-- “S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 849da2f2c..2f675200b 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1593 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1594 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1988,5 +1988,6 @@
+ 
+ ## 2026-12-01
+ 
++- — `test_queue_banking_m105.py` 
+ - — `test_queue_rule4_effects.py` 
+ - — `test_seat_listener_routes_m104.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 767fe4276..9b33373ce 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -75,6 +75,26 @@
+ place, following a chain of refiles to its last. The round's line says so: "waits on Q0121 (D6; Q0006 is refiled by
+ Q0121, read in its place)". A premise withdrawn and not refiled still returns the card at intake.
+ 
++## The banking worklist, and a residual-bound correction (main's M105)
++
++**What a banking seat owes.** `banking.owed` says what a seat owes on a card at banking now, from the sighting log and
++the round's last check of its verdict: its expectation (then its seal), its seal, its verdict to open (both seals are in),
++a new correction or main's word (its verdict or correction was refused, with the round's reason), or nothing. Each round
++counts the cards at banking by it, per seat ("the banking queue by what each card waits on"), and each seat's listener
++prints the seat's whole worklist with every report, a wake by the page alone included. What the seat owes changing wakes
++it, and a worklist still owing something wakes it again every six hours (`REMIND_HOURS` in `scripts/seats/listen.py`).
++The banking seats had stood idle on about fifty cards: the listener reported new events only, so a card that went quiet
++was never shown again.
++
++**A residual-bound correction.** Some sealed decisive lines print rounding residuals ("worst change 1.3e-15") whose
++digits depend on the machine, so no rerun on the runner gives the sealed hash, and no correction can. The correction's
++new script prints each residual as the bound its sealed script tested ("worst change 1e-10") and changes nothing else.
++A correction whose run fails only on its lines' hash is read so: the runner reruns the sealed script at the verdict's
++commit and compares the two runs' decisive lines, token by token. Every token is the same, except a number of the sealed
++run whose absolute value is below the number the new line prints at that place; the bound is below 1 and is a number the
++sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
++the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
++
+ ## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
+ 
+ The roadmap the author locked on 2026-12-01 (docs/THE_ROADMAP_2026-12-01.md) asks each card to name the joint or row it
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index e9d9e6d69..e17cc4567 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -19,6 +19,11 @@
+   CORRECTION_<card>.json [ADDED 2026-11-29, main's M100] {card, verdict_sha256, script, reason}: a new script for the
+                        sealed verdict, read when it names the sealed verdict, is sighted after it, passes the static
+                        checks and, rerun, gives the sealed decisive lines; queue/README.md gives the rule.
++                       [ADDED 2026-12-01, main's M105] Or, a residual-bound correction: when the sealed lines print
++                       rounding residuals whose digits differ from machine to machine, the new script prints each
++                       residual as the bound the sealed script tested, and is compared line for line with the sealed
++                       script's own output on the runner: every token the same, except numbers whose absolute value is
++                       below the bound the new line prints at that place. The verdict's word cannot move.
+ 
+ THE RUNNER'S CHECK of one verdict:
+   - the verdict hashes to its seal, and is the seat's (its code and the card's id and commit);
+@@ -107,6 +112,82 @@
+ CORRECTION_KEYS = ("card", "reason", "script", "verdict_sha256")
+ 
+ 
++# ADDED 2026-12-01 (main's M105 point 2; sm2's proposal of 2026-11-29): a residual-bound correction. Eleven of sm2's sealed
++# verdicts print rounding residuals ("worst change 1.3e-15") whose digits depend on the CPU's vector kernels, so no rerun
++# on the runner gives the sealed hash, and a correction cannot either. Such a correction's new script prints each residual
++# as the bound its sealed script tested ("worst change 1e-12") and changes nothing else. The runner reruns the sealed
++# script and the new one and compares their decisive lines token by token: every token the same, except a number of the
++# sealed script's output whose absolute value is below the positive number the new line prints at that place. At least
++# one residual must be so bounded; the count of lines must be the sealed count. The verdict's word is the sealed one.
++# Two guards the builder adds, so that only a residual is bounded and the finding cannot move: a bound is below 1, and it
++# is a number the sealed script itself writes (the bound it tested: "worst < 1e-10"). Without them "n = 3" could be
++# printed as "n = 4", 3 being below 4.
++TOKEN = re.compile(r"([-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?j?)")
++
++
++def _tokens(line):
++    return [t for t in TOKEN.split(line) if t != ""]
++
++
++def _number(token):
++    try:
++        return complex(token) if TOKEN.fullmatch(token) else None
++    except ValueError:
++        return None
++
++
++def tested_bounds(source):
++    """the positive numbers below 1 that a script's text writes as literals: the bounds it can have tested"""
++    import ast
++    try:
++        tree = ast.parse(source)
++    except (SyntaxError, ValueError):
++        return set()
++    return {float(n.value) for n in ast.walk(tree) if isinstance(n, ast.Constant) and type(n.value) in (int, float)
++            and 0 < n.value < 1}
++
++
++def bound_problems(sealed_run, new_run, n_sealed, tested=None):
++    """([reasons], [each residual bounded, in words]): the residual-bound comparison of the sealed script's decisive lines
++    on the runner (sealed_run) with the new script's (new_run), both normalised as the rerun compares them. `tested`, the
++    sealed script's bounds (tested_bounds), when given, holds each bound to one of them"""
++    if len(sealed_run) != n_sealed:
++        return ["the sealed script prints %d decisive lines on the runner; the verdict seals %d"
++                % (len(sealed_run), n_sealed)], []
++    if len(new_run) != len(sealed_run):
++        return ["the new script prints %d decisive lines; the sealed script %d" % (len(new_run), len(sealed_run))], []
++    bad, bounded = [], []
++    for i, (a_line, b_line) in enumerate(zip(sealed_run, new_run), 1):
++        a, b = _tokens(a_line), _tokens(b_line)
++        if len(a) != len(b):
++            bad.append("line %d: the new line does not keep the sealed line's words and numbers in place" % i)
++            continue
++        for ta, tb in zip(a, b):
++            if ta == tb:
++                continue
++            x, bound = _number(ta), _number(tb)
++            if x is None or bound is None:
++                bad.append("line %d: %r is printed as %r, and only a number may be printed as its bound" % (i, ta, tb))
++            elif bound.imag != 0 or not 0 < bound.real < 1:
++                bad.append("line %d: %r is not a positive bound below 1" % (i, tb))
++            elif tested is not None and not any(abs(bound.real - t) <= 1e-12 * t for t in tested):
++                bad.append("line %d: the bound %s is not a number the sealed script writes, so not a bound it tested"
++                           % (i, tb))
++            elif not abs(x) < bound.real:
++                bad.append("line %d: %s is not below the bound %s" % (i, ta, tb))
++            else:
++                bounded.append("line %d: %s below %s" % (i, ta, tb))
++    if not bad and not bounded:
++        bad.append("no residual is printed as its bound: the new lines are the sealed script's own")
++    return bad, bounded
++
++
++def _hash_alone(res):
++    """true when a rerun ran, exited 0 and failed only on its decisive lines' count and hash"""
++    return bool(res.get("decisive")) and bool(res.get("reasons")) and all(
++        r.startswith("the decisive lines are ") for r in res["reasons"])
++
++
+ def correction_problems(c, cid, seal_text):
+     """the correction's form, held to the card and the sealed verdict: [] when it holds"""
+     if not isinstance(c, dict) or tuple(sorted(c)) != CORRECTION_KEYS:
+@@ -313,6 +394,7 @@
+     # ADDED 2026-11-29 (main's M100 point 1): a correction, when the seat filed one, gives the script the verdict is
+     # checked with, at the correction's commit; the verdict, its decisive lines and its word are the sealed ones
+     script_commit, where = found["verdict"][0], "the verdict's commit"
++    sealed = v
+     if found["correction"][0]:
+         cname = "%sCORRECTION_%s.json" % (DIR, cid)
+         try:
+@@ -346,6 +428,29 @@
+     res = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix,
+                    allow_static=allow_static)
+     out["rerun"] = res
++    if res["status"] != "REPRODUCED" and out.get("corrected") and _hash_alone(res):
++        # ADDED 2026-12-01 (main's M105 point 2): a correction whose lines differ from the sealed ones is read as a
++        # residual-bound correction: the sealed script is rerun at the verdict's commit, and the new one is compared with
++        # it line for line
++        n_sealed = sealed["decisive"]["lines"]
++        src = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (found["verdict"][0], sealed["script"]["path"])],
++                             cwd=root, capture_output=True)
++        tested = tested_bounds(src.stdout.decode("utf-8", "replace")) if src.returncode == 0 else set()
++        a = RR.rerun(root, found["verdict"][0], PN._as_card({"script": sealed["script"], "decisive": sealed["decisive"]}),
++                     limit=limit, prefix=prefix, allow_static=allow_static, accept=lambda lines: [])
++        if a["status"] != "REPRODUCED":
++            return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), the "
++                                      "sealed script cannot be rerun on the runner to compare with: %s" % (
++                                          "; ".join(res["reasons"]), "; ".join(a["reasons"]) or a["status"])])
++        b = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix, allow_static=allow_static,
++                     accept=lambda lines: bound_problems(a["decisive_lines"], lines, n_sealed, tested)[0])
++        first, out["rerun"], res = res, b, b
++        if b["status"] == "REPRODUCED":
++            out["corrected"]["residual_bounds"] = bound_problems(a["decisive_lines"], b["decisive_lines"], n_sealed,
++                                                                 tested)[1]
++        elif b.get("decisive_lines") is not None:
++            return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), it does "
++                                      "not hold: %s" % ("; ".join(first["reasons"]), "; ".join(b["reasons"]))])
+     if res["status"] != "REPRODUCED":
+         # CHANGED 2026-11-29 (main's M99): a run that exited non-zero is refused with the rule it broke, said
+         e = next((EXITED.search(r) for r in res["reasons"] if EXITED.search(r)), None)
+@@ -356,6 +461,42 @@
+     return out
+ 
+ 
++# ADDED 2026-12-01 (main's M105 point 1): what a banking seat owes on a card at banking now, read from the round's sighting
++# log and its last check of the seat's verdict, the same for the round's count and the seat's listener. The banking seats
++# stood idle on about fifty cards: the listener reported new events only, so a card that went quiet (both seals in and no
++# verdict opened, or a verdict or correction refused) was never shown again.
++OWED = ("expectation", "seal", "verdict", "refused", "nothing")
++OWED_WORDS = {"expectation": "its expectation, then its seal (K3)", "seal": "its seal",
++              "verdict": "its verdict, to open now: both seals are in (K1)",
++              "refused": "a new correction, or main's word: its verdict is refused by the round"}
++
++
++def _seen(entries, branch, cid, kind):
++    name = paths(cid)[kind].rsplit("/", 1)[-1]
++    return any(e.get("what") == kind and e.get("branch") == branch and str(e.get("path", "")).rsplit("/", 1)[-1] == name
++               for e in entries)
++
++
++def owed(cid, entries, the_seats, v, check=None):
++    """(kind, words): what the seat at `v` of the_seats (V1 or V2, a route's substitute in its place) owes on the card now.
++    `check` is the round's last check of the card's verdicts ({V1: ..., V2: ...}, the card's checks file's "banking")"""
++    s, other = the_seats[v], the_seats["V2" if v == "V1" else "V1"]
++    if not _seen(entries, s["branch"], cid, "expect"):
++        return "expectation", OWED_WORDS["expectation"]
++    if not _seen(entries, s["branch"], cid, "seal"):
++        return "seal", OWED_WORDS["seal"]
++    if not _seen(entries, other["branch"], cid, "seal"):
++        return "nothing", "nothing now: its seal is in, and %s's is not" % other["code"]
++    if not _seen(entries, s["branch"], cid, "verdict"):
++        return "verdict", OWED_WORDS["verdict"]
++    g = (check or {}).get(v) if isinstance(check, dict) else None
++    if isinstance(g, dict) and g.get("ok"):
++        return "nothing", "nothing now: its verdict holds (%s)" % g.get("verdict")
++    if isinstance(g, dict) and g.get("reasons") and g["reasons"] != ["no verdict opened yet"]:
++        return "refused", "%s: %s" % (OWED_WORDS["refused"], "; ".join(map(str, g["reasons"]))[:900])
++    return "nothing", "nothing now: its verdict is sighted, and the round has not checked it yet"
++
++
+ def outcome(rec, v1, v2, peer_other_family=None, the_seats=None):
+     """the move the two verdicts decide, and its note: (status or None, note)"""
+     pair = tuple(sorted((v1, v2)))
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 19a8de662..fe050f9b2 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -726,6 +726,7 @@
+     report += ["%s: it routes %s, and the queue holds no card %s" % (BK.ROUTES_REL, c, c) for c in sorted(routes)
+                if c not in cards]
+     all_seats = the_seats
++    owing = {}                                     # main's M105 point 1: (kind, seat) -> the cards it owes them on
+     waiting = [cid for cid in order if cards[cid]["status"] == "AT_BANKING"]
+     if waiting:
+         report.append("the banking queue, in queue order (M64 item 13): " + ", ".join(waiting))
+@@ -778,6 +779,12 @@
+         else:
+             report.append("%s at banking: %s" % (cid, "; ".join("%s: %s" % (v, "; ".join(g["reasons"]))
+                                                              for v, g in sorted(got.items()) if not g["ok"])))
++        if rec["status"] == "AT_BANKING":
++            for v, s in sorted(the_seats.items()):
++                kind = BK.owed(cid, entries, the_seats, v, got)[0]
++                owing.setdefault((kind, "%s (%s)" % (s["code"], v)), []).append(cid)
++    if owing:
++        report.append(banking_count(owing))
+     # main's M88: a seat's withdrawal of its own card, read on the card's own branch
+     for cid in queue_order(cards):
+         rec = cards[cid]
+@@ -841,6 +848,22 @@
+     return f.read_text(encoding="utf-8") if f.is_file() else _card_text(root, rec)
+ 
+ 
++def banking_count(owing):
++    """(main's M105 point 1) the round's line counting the cards at banking by what each waits on: for each seat, what it
++    owes and on which cards, and the cards on which it owes nothing now"""
++    cards = sorted({c for ids in owing.values() for c in ids})
++    parts = []
++    for kind in BK.OWED:
++        for seat in sorted(s for k, s in owing if k == kind):
++            ids = owing[(kind, seat)]
++            what = "owes nothing now on" if kind == "nothing" else "owes %s on" % (
++                "a verdict or correction the round refused" if kind == "refused" else
++                "its verdict, to open," if kind == "verdict" else "its %s" % kind)
++            parts.append("%s %s %d: %s" % (seat, what, len(ids), ", ".join(ids)))
++    return "the banking queue by what each card waits on (main's M105): %d card(s) at banking; %s" % (
++        len(cards), "; ".join(parts))
++
++
+ def _script_path(root, rec):
+     text = _card_text(root, rec) or ""
+     m = CF.SCRIPT.match(CF.read(text)[1].get("decisive script", ""))
+diff --git a/scripts/queue/rerun.py b/scripts/queue/rerun.py
+index ede0331ae..50afb58a9 100644
+--- a/scripts/queue/rerun.py
++++ b/scripts/queue/rerun.py
+@@ -161,9 +161,15 @@
+     return NUMBER.sub(num, text)
+ 
+ 
++def decisive_lines(stdout):
++    """the decisive lines of an output, normalised as the rerun compares them (main's M105: a residual-bound correction
++    compares two runs' lines, not their hashes)"""
++    return [normalise(l) for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
++
++
+ def decisive(stdout):
+     """(the number of decisive lines, the first 16 hex of their normalised hash)"""
+-    lines = [normalise(l) for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
++    lines = decisive_lines(stdout)
+     blob = "".join(l + "\n" for l in lines).encode("utf-8")
+     return len(lines), hashlib.sha256(blob).hexdigest()[:16]
+ 
+@@ -599,9 +605,11 @@
+     return bad, heavy, argv, cargv
+ 
+ 
+-def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=False, heavy=False):
++def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=False, heavy=False, accept=None):
+     """the result of rerunning one card at one commit: {status, reasons, ...}. `heavy` (main's M83) is the author's
+-    machine running a heavy card, by the author's choice: no wrap, the caller's PATH, and sage or GAP allowed to run"""
++    machine running a heavy card, by the author's choice: no wrap, the caller's PATH, and sage or GAP allowed to run.
++    `accept` (main's M105), when given, judges the decisive lines in place of the card's count and hash: a function of
++    the normalised lines giving the reasons they fail, [] when they hold; the lines are returned as decisive_lines"""
+     heavy_mode = heavy
+     if heavy:
+         prefix, allow_static = [], True
+@@ -657,7 +665,10 @@
+         res["decisive"] = {"lines": n, "sha256": h}
+         if rc != 0:
+             res["reasons"].append("the decisive script exited with %d: %s" % (rc, err.strip().splitlines()[-1:] or ""))
+-        if (n, h) != (int(d.group(1)), d.group(2)):
++        if accept is not None:                       # main's M105: the caller judges the lines
++            res["decisive_lines"] = decisive_lines(out)
++            res["reasons"] += accept(res["decisive_lines"])
++        elif (n, h) != (int(d.group(1)), d.group(2)):
+             res["reasons"].append("the decisive lines are %d with hash %s; the card says %s with %s"
+                                   % (n, h, d.group(1), d.group(2)))
+         if res["reasons"]:                            # M64 item 6: what the run found decides before the control runs
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index 43a839f94..be13eea1c 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -341,6 +341,52 @@
+     return the_seats, held
+ 
+ 
++# ADDED 2026-12-01 (main's M105 point 1): the banking seats stood idle on about fifty cards while their listeners said
++# nothing waited: the listener reported new events only, so a card that went quiet (both seals in and neither verdict
++# opened, or a verdict or correction the round refused) was never shown again. Every report now carries the seat's whole
++# banking worklist, each card with what is owed from the seat now (banking.owed, as the round counts it); a change in
++# what it owes wakes the seat, and so does a worklist that still owes something REMIND_HOURS after it was last shown.
++REMIND_HOURS = 6
++
++
++def worklist(cards, log_entries, code, banking, routes=None, check_of=None):
++    """[(card, V1 or V2, kind, words)]: every card at banking that the seat whose code is `code` banks (a route's
++    substitute in its seat's place), with what it owes now (banking.owed); `check_of(card)` gives the round's last check
++    of the card's verdicts"""
++    if not banking:
++        return []
++    BK = _banking()
++    items = []
++    for cid in sorted(cards):
++        if (cards[cid] or {}).get("status") != "AT_BANKING":
++            continue
++        seats = BK.seats_for(banking, (routes or {}).get(cid))
++        for v, s in sorted(seats.items()):
++            if s.get("code") == code:
++                kind, words = BK.owed(cid, log_entries, seats, v, check_of(cid) if check_of else None)
++                items.append((cid, v, kind, words))
++    return items
++
++
++def worklist_asks(items, now):
++    """{key: line}: what the worklist adds to what wakes the seat: the set of things it owes, keyed so that a change wakes
++    it, and so that the same set wakes it again once every REMIND_HOURS"""
++    owe = sorted((cid, kind) for cid, _v, kind, _w in items if kind != "nothing")
++    if not owe:
++        return {}
++    import hashlib
++    h = hashlib.sha256(json.dumps(owe).encode("utf-8")).hexdigest()[:16]
++    return {"worklist:%s:%d" % (h, int(now // (REMIND_HOURS * 3600))):
++            "you owe %d thing(s) at banking: your worklist is below" % len(owe)}
++
++
++def worklist_text(items):
++    lines = ["YOUR BANKING WORKLIST: every card at banking you bank, and what is owed from you now (%d card(s); %d owe "
++             "something):" % (len({c for c, *_ in items}), sum(1 for i in items if i[2] != "nothing"))]
++    lines += ["  %s (you are %s): %s" % (cid, v, words) for cid, v, kind, words in items]
++    return "\n".join(lines)
++
++
+ def look_queue(seat, cwd, remote, peek):
+     """(status, text, remember) for the queue's part: 0 and what is newly asked, 3 and nothing, 2 and why it could not look"""
+     rc, codes_text, _ = git("show", "%s/main:queue/SEAT_CODES.json" % remote, cwd=cwd)
+@@ -403,6 +449,16 @@
+     except ValueError:
+         branches = set()
+     asks.update(notices_for(notices, cards, code, banking, branches, routes))
++    # ADDED 2026-12-01 (main's M105 point 1): the seat's whole banking worklist, printed with every report
++
++    def check_of(cid):
++        rc4, ck, _ = git("show", "%s:queue/checks/%s.json" % (ref, cid), cwd=cwd)
++        try:
++            return (json.loads(ck).get("banking") or {}) if rc4 == 0 else {}
++        except (ValueError, AttributeError):
++            return {}
++    items = worklist(cards, entries, code, banking, routes, check_of)
++    asks.update(worklist_asks(items, time.time()))
+     mem = memory(cwd)
+     state_file = mem / ("%s.queue.json" % seat)
+     state, why = recall(state_file, {"shown": []})
+@@ -412,11 +468,11 @@
+     if not isinstance(shown, list):
+         return 2, "the listener's memory cannot be read (%s): what it holds as shown is not a list" % state_file, None
+     new = [k for k in sorted(asks) if k not in shown]
+-    if not new:
+-        return 3, "", None
++    if not new:                                     # main's M105: the worklist goes with a wake the page alone makes
++        return 3, (worklist_text(items) if items else ""), None
+     rc, head, _ = git("rev-parse", "--short=9", ref, cwd=cwd)
+     text = "THE QUEUE ASKS SOMETHING OF YOU (%s, your code %s, the queue's branch at %s):\n" % (seat, code, head) + \
+-        "\n".join("  " + asks[k] for k in new)
++        "\n".join("  " + asks[k] for k in new) + ("\n" + worklist_text(items) if items else "")
+     remembered = json.dumps({"shown": sorted(set(shown) | set(asks))})
+     return 0, text, (None if peek else (lambda: state_file.write_text(remembered, encoding="utf-8")))
+ 
+@@ -431,7 +487,9 @@
+         return s2, t2, None
+     if s1 == 3 and s2 == 3:
+         return 3, "", None
+-    text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2 if s2 == 0 else "") if x)
++    # CHANGED 2026-12-01 (main's M105 point 1): a wake by the page alone carries the seat's banking worklist too. The line
++    # as it stood: text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2 if s2 == 0 else "") if x)
++    text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2) if x)
+     both = [r for r in (r1 if s1 == 0 else None, r2 if s2 == 0 else None) if r]
+     return 0, text, ((lambda: [r() for r in both]) if both else None)
+ 
+diff --git a/tests/test_queue_banking_m105.py b/tests/test_queue_banking_m105.py
+new file mode 100644
+index 000000000..b12fadd66
+--- /dev/null
++++ b/tests/test_queue_banking_m105.py
+@@ -0,0 +1,192 @@
++"""2026-12-01 (main's M105; the framework's thin path; register row P-885): the banking seats stood idle on a backlog.
++
++1. Each banking seat's whole worklist at every wake, and the round's count of the cards at banking by what each waits on.
++   The listener reported new events only, so a card that went quiet (both seals in and no verdict opened; a verdict or a
++   correction the round refused) was never shown again. banking.owed says what a seat owes on a card now, from the
++   sighting log and the round's last check; the round counts by it, and every report of the listener carries the seat's
++   whole worklist by it. A change in what the seat owes wakes it, and so does a worklist still owing REMIND_HOURS later.
++2. A residual-bound correction (sm2's eleven verdicts whose decisive lines print rounding residuals, whose digits depend
++   on the machine): the new script prints each residual as the bound the sealed script tested, and is compared line for
++   line with the sealed script's own output on the runner; every token the same, except numbers below the bound printed at
++   that place. Two guards of the builder's: a bound is below 1, and it is a number the sealed script writes."""
++import hashlib
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++M100 = _load("m100_tests_for_m105", "tests/test_queue_m100.py")
++BT, IN, BK = M100.BT, M100.IN, M100.BK
++LQ = _load("listener_queue_tests_for_m105", "tests/test_seat_listener_queue.py")
++L = LQ.L
++
++# ---- 2. the residual-bound correction
++
++RESID = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\neps = 1e-17\nworst = 2.2e-16\nok = worst < 1e-10\n"
++         "n = len([k for k in range(12)])\nprint('DECISIVE: good =', n, 'worst', worst)\n")
++
++
++def _bounded(bound="1e-10", count="n"):
++    return RESID.replace("print('DECISIVE: good =', n, 'worst', worst)",
++                         "print('DECISIVE: good =', %s, 'worst', %s)" % (count, bound))
++
++
++def _sealed_with_residual(tmp_path):
++    """V1 sealed ACCEPT on a script that prints a residual: the runner's digits differ from the sealed ones, so refused"""
++    rec, att, report = BT._bank(tmp_path, {"V1": "ACCEPT", "V2": "ACCEPT"}, scripts={"V1": RESID})
++    assert att["banking"]["V1"]["ok"] is False and "the decisive lines are" in att["banking"]["V1"]["reasons"][0]
++    return rec
++
++
++def test_a_residual_printed_as_its_tested_bound_validates_the_sealed_verdict(tmp_path):
++    _sealed_with_residual(tmp_path)
++    rec, att, report = M100._correct(tmp_path, script=_bounded())
++    v1 = att["banking"]["V1"]
++    assert v1["ok"] is True and v1["verdict"] == "ACCEPT", v1["reasons"]
++    assert v1["corrected"]["residual_bounds"] == ["line 1: 2.2e-16 below 1e-10"]
++    assert rec["status"] == "VERIFIED", report                   # the sealed words, ACCEPT and ACCEPT
++
++
++def test_a_residual_bound_correction_is_refused_unless_each_rule_holds(tmp_path):
++    for i, (script, words) in enumerate((
++            (_bounded("1e-12"), "the bound 1e-12 is not a number the sealed script writes"),
++            (_bounded("1e-17"), "2.2e-16 is not below the bound 1e-17"),          # 1e-17 is written, and too small
++            (_bounded("1e-10", "13"), "'13' is not a positive bound below 1"),       # a count may not move
++            (_bounded("1e-10", "'twelve'"), "does not keep the sealed line's words and numbers in place"),
++            (RESID, "no residual is printed as its bound"))):
++        _sealed_with_residual(tmp_path / str(i))
++        rec, att, report = M100._correct(tmp_path / str(i), script=script)
++        why = "; ".join(att["banking"]["V1"]["reasons"])
++        assert att["banking"]["V1"]["ok"] is False and words in why and rec["status"] == "AT_BANKING", (i, why)
++        assert why.startswith("the seat's own run: ") and "residual-bound correction" in why, why
++
++
++def test_the_comparison_line_by_line():
++    a = ["DECISIVE: worst change 1.3e-15, n = 3", "DECISIVE: to 1.24e-50, -2.228900769e-54j done"]
++    tested = BK.tested_bounds("ok = w < 1e-12 and v < 1e-40 and abs(z) < 1e-50 and n == 3")
++    assert tested == {1e-12, 1e-40, 1e-50}
++    b = ["DECISIVE: worst change 1e-12, n = 3", "DECISIVE: to 1e-40, 1e-50 done"]
++    assert BK.bound_problems(a, b, 2, tested) == ([], ["line 1: 1.3e-15 below 1e-12", "line 2: 1.24e-50 below 1e-40",
++                                                       "line 2: -2.228900769e-54j below 1e-50"])
++    assert BK.bound_problems(a, b, 3, tested)[0] == ["the sealed script prints 2 decisive lines on the runner; the verdict "
++                                                     "seals 3"]
++    assert BK.bound_problems(a, b[:1], 2, tested)[0] == ["the new script prints 1 decisive lines; the sealed script 2"]
++    assert "only a number may be printed as its bound" in BK.bound_problems(  # the comma is gone
++        a, ["DECISIVE: worst change 1e-12 n = 3", b[1]], 2, tested)[0][0]
++    assert "only a number may be printed as its bound" in BK.bound_problems(  # a word added
++        a, ["DECISIVE: worst change below 1e-12, n = 3", b[1]], 2, tested)[0][0]
++    assert BK.bound_problems(a, ["DECISIVE: worst change 1e-12, n = 4", b[1]], 2, tested)[0] == [
++        "line 1: '4' is not a positive bound below 1"]
++    assert BK.bound_problems(a, ["DECISIVE: worst change -1e-12, n = 3", b[1]], 2, tested)[0] == [
++        "line 1: '-1e-12' is not a positive bound below 1"]
++
++
++def test_a_plain_correction_is_read_as_before_and_its_reason_kept(tmp_path):
++    """a correction giving the sealed lines needs no comparison; one that gives other lines keeps the run's reason first"""
++    M100._refused_then(tmp_path / "plain")
++    rec, att, _ = M100._correct(tmp_path / "plain")
++    assert att["banking"]["V1"]["ok"] is True and "residual_bounds" not in att["banking"]["V1"]["corrected"]
++    M100._refused_then(tmp_path / "other")
++    rec, att, _ = M100._correct(tmp_path / "other", script=BT.OWN.replace("12", "13"))
++    why = att["banking"]["V1"]["reasons"][0]
++    assert why.startswith("the seat's own run: the decisive lines are") and "cannot be rerun on the runner" in why, why
++
++
++# ---- 1. what a seat owes, the round's count, the listener's worklist
++
++SEATS = {"V1": {"code": "fam1-v1-unset-07", "branch": "a/banking"}, "V2": {"code": "fam3-v1-high-07", "branch": "b/banking"}}
++
++
++def _e(branch, kind, cid="Q0001"):
++    return {"at": "2026-12-01T10:00:00Z", "branch": branch, "what": kind, "path": BK.paths(cid)[kind]}
++
++
++def test_what_a_seat_owes_on_a_card_at_banking():
++    a, b = "a/banking", "b/banking"
++    assert BK.owed("Q0001", [], SEATS, "V1")[0] == "expectation"
++    assert BK.owed("Q0001", [_e(a, "expect")], SEATS, "V1")[0] == "seal"
++    log = [_e(a, "expect"), _e(a, "seal")]
++    assert BK.owed("Q0001", log, SEATS, "V1") == ("nothing", "nothing now: its seal is in, and fam3-v1-high-07's is not")
++    log += [_e(b, "expect"), _e(b, "seal")]
++    assert BK.owed("Q0001", log, SEATS, "V1")[0] == "verdict" and BK.owed("Q0001", log, SEATS, "V2")[0] == "verdict"
++    assert BK.owed("Q0002", log, SEATS, "V1")[0] == "expectation"                  # another card's files are not its
++    log += [_e(a, "verdict")]
++    assert BK.owed("Q0001", log, SEATS, "V1", {"V1": {"ok": True, "verdict": "ACCEPT"}}) == (
++        "nothing", "nothing now: its verdict holds (ACCEPT)")
++    kind, words = BK.owed("Q0001", log, SEATS, "V1", {"V1": {"ok": False, "reasons": ["the correction is refused: x"]}})
++    assert kind == "refused" and words.endswith("the correction is refused: x")
++    assert BK.owed("Q0001", log, SEATS, "V1", {"V1": {"ok": False, "reasons": ["no verdict opened yet"]}})[0] == "nothing"
++    assert BK.owed("Q0001", log, SEATS, "V1")[0] == "nothing"                      # sighted, not yet checked
++
++
++def test_the_round_counts_the_cards_at_banking_by_what_each_waits_on(tmp_path):
++    repo, q, cid, g, seats = BT._at_banking(tmp_path)
++    p, (v1, v2) = BK.paths(cid), (BT.SEATS["V1"], BT.SEATS["V2"])
++    _, _, _, report, _ = BT._round(repo, q, seats, "2026-11-26T14:00:00Z")
++    line = [r for r in report if r.startswith("the banking queue by what each card waits on")]
++    assert line == ["the banking queue by what each card waits on (main's M105): 1 card(s) at banking; %s (V1) owes its "
++                    "expectation on 1: %s; %s (V2) owes its expectation on 1: %s" % (v1["code"], cid, v2["code"], cid)], report
++    BT._put(repo, g, v1["branch"], {p["expect"]: "I expect twelve.\n", p["seal"]: "0" * 64 + "\n"})
++    BT._put(repo, g, v2["branch"], {p["expect"]: "I expect twelve.\n"})
++    _, _, _, report, _ = BT._round(repo, q, seats, "2026-11-26T15:00:00Z")
++    line = [r for r in report if r.startswith("the banking queue by what each card waits on")][0]
++    assert "%s (V2) owes its seal on 1: %s" % (v2["code"], cid) in line and "%s (V1) owes nothing now on 1" % v1["code"] in line
++    assert "left for the next round" not in line and report[-1].startswith(IN.NEXT_ROUND)
++
++
++def test_the_listener_carries_the_whole_worklist_and_wakes_when_it_changes_or_is_still_owed(tmp_path):
++    origin, clone = LQ._setup(tmp_path)                     # seat x's code is V1 of BANKING
++    LQ._listen(clone)                                       # the page, read
++    card = LQ._card("Q0003", "AT_BANKING", LQ.OTHER, [("FILED", ""), ("PEERED", ""), ("AT_BANKING", "to banking")])
++    p = BK.paths("Q0003")
++    log = [{"at": "2026-11-28T13:00:00Z", "branch": b, "path": p[k], "what": k}
++           for b in ("x/banking", "y/banking") for k in ("expect", "seal")]
++    LQ._write_queue(origin, {"Q0003": card}, log)
++    r = LQ._listen(clone)
++    assert r.returncode == 0 and "YOUR BANKING WORKLIST" in r.stdout, r.stdout
++    assert "Q0003 (you are V1): its verdict, to open now: both seals are in (K1)" in r.stdout, r.stdout
++    assert LQ._listen(clone).returncode == 3                 # nothing changed, inside the reminder's hours
++    # the verdict is opened and the round refuses it: what is owed changes, and the round's reason is shown
++    LQ._git(origin, "checkout", "-q", "queue")
++    (origin / "queue" / "checks").mkdir(parents=True, exist_ok=True)
++    (origin / "queue" / "checks" / "Q0003.json").write_text(json.dumps({"banking": {"V1": {
++        "ok": False, "reasons": ["the seat's own run: the decisive lines are 1 with hash x; the card says 1 with y"]}}}))
++    LQ._git(origin, "add", "-A")
++    LQ._git(origin, "commit", "-q", "-m", "the round's check")
++    LQ._git(origin, "checkout", "-q", "main")
++    LQ._write_queue(origin, {"Q0003": card}, log + [{"at": "2026-11-28T15:00:00Z", "branch": "x/banking",
++                                                     "path": p["verdict"], "what": "verdict"}])
++    r = LQ._listen(clone)
++    assert r.returncode == 0 and "Q0003 (you are V1): a new correction, or main's word: its verdict is refused by the " \
++                                 "round: the seat's own run: the decisive lines are 1" in r.stdout, r.stdout
++
++
++def test_the_worklist_wakes_again_after_its_hours_and_rides_with_a_page_wake(tmp_path):
++    items = [("Q0003", "V1", "verdict", "its verdict, to open now"), ("Q0004", "V1", "nothing", "nothing now")]
++    h = L.REMIND_HOURS * 3600
++    k1, k2, k3 = (set(L.worklist_asks(items, t)) for t in (10 * h + 1, 10 * h + h - 1, 11 * h + 1))
++    assert k1 == k2 and k1 != k3 and len(k1) == 1                # the same within its hours, again after them
++    assert L.worklist_asks([items[1]], 10 * h) == {}            # nothing owed wakes nothing
++    text = L.worklist_text(items)
++    assert text.splitlines()[0].endswith("(2 card(s); 1 owe something):")
++    origin, clone = LQ._setup(tmp_path)
++    LQ._listen(clone)
++    card = LQ._card("Q0003", "AT_BANKING", LQ.OTHER, [("FILED", ""), ("PEERED", ""), ("AT_BANKING", "to banking")])
++    LQ._write_queue(origin, {"Q0003": card})
++    assert LQ._listen(clone).returncode == 0 and LQ._listen(clone).returncode == 3
++    (origin / "docs" / "seats" / "x.md").write_text("# x\n\n## Messages from main\n\n### M2 — a day — again\n\nmore\n",
++                                                    encoding="utf-8")
++    LQ._git(origin, "commit", "-q", "-am", "M2")
++    r = LQ._listen(clone)                                    # the page alone wakes the seat; the worklist rides with it
++    assert r.returncode == 0 and "YOUR PAGE" in r.stdout and "Q0003 (you are V1): its expectation" in r.stdout, r.stdout
+-- 
+2.43.0
+

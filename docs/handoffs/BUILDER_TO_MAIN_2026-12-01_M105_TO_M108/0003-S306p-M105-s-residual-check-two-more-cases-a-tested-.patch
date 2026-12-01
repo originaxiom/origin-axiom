@@ -1,0 +1,531 @@
+From 926d89235c15985fe5ec6e3b58c44eb05f240400 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 16:44:57 +0000
+Subject: [PATCH 3/4] S306p M105's residual check, two more cases: a tested
+ number to its tolerance, an untested residual as a new bound (the framework's
+ thin path; P-885; main's M107; sm2's Q0068)
+
+A number the sealed script tests against a tolerance, printed to that tolerance's precision, is accepted when the sealed
+run's value rounds to it; a residual the sealed script never tested, printed as a bound the new script tests, when the
+sealed run's value lies below it; each named in the correction's reason. The word "below" may stand before a bound. The
+lines are compared as printed, and a bound is one a script tests, not one it prints; M105's tests updated with notes.
+Eleven tests, one per acceptance and refusal; each of ten changes to the rules fails one.
+---
+ CHANGELOG.md                      |  16 ++++
+ PROGRESS_LOG.md                   |   9 ++
+ docs/views/CONTEXT_RECOVERY.md    |   2 +-
+ docs/views/THE_SPINE.md           |   3 +-
+ queue/README.md                   |   8 ++
+ scripts/queue/banking.py          | 122 ++++++++++++++++++++++-----
+ scripts/queue/rerun.py            |  10 ++-
+ tests/test_queue_banking_m105.py  |  20 +++--
+ tests/test_queue_residual_m107.py | 136 ++++++++++++++++++++++++++++++
+ 9 files changed, 292 insertions(+), 34 deletions(-)
+ create mode 100644 tests/test_queue_residual_m107.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6273f6f62..edc6618d2 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,21 @@
+ # Changelog
+ 
++## S306p M105'S RESIDUAL CHECK, TWO MORE CASES: A TESTED NUMBER TO ITS TOLERANCE, AN UNTESTED RESIDUAL AS A NEW BOUND (the framework's thin path; P-885; main's M107; sm2's Q0068) (2026-12-01)
++
++- **Asked (M107, from sm2's Q0068):** a number the sealed script tests against a tolerance, printed to that tolerance's
++  precision, accepted when the sealed run's value rounds to it; a residual the sealed script never tested, printed as a
++  bound the new script tests, accepted when the sealed run's value lies below it; each named in the correction's reason.
++- **Now:** `banking.bound_problems` takes the new script's tested bounds and the reason, and says each difference it
++  accepts ("32.172564245815 rounds to 32.172564246, to the precision of the tolerance 1e-09"; "2.4e-18 below 1e-15, a
++  bound the new script tests"). The word "below" may stand before a bound, as main told sm2 to print it.
++- **Two changes M107 needs:** the lines are compared as printed, spaces squeezed (the rerun's `accept` gets them so; the
++  normalised form drops trailing zeros and so the precision); and `tested_bounds` reads only the literals a script
++  tests (in a comparison, a tolerance keyword, a name given a literal and compared), since the new script prints its
++  bounds and a printed bound is not a tested one. M105's tests are updated where these change their words, each with a
++  dated note.
++- **The tests:** `tests/test_queue_residual_m107.py`, eleven, one for each acceptance and each refusal, two on the
++  runner. Each of ten changes to the rules fails one.
++
+ ## S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)
+ 
+ - **Found (chat1):** a peer whose own sealed check failed on its side, its support written after, could only say
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 3a3a6bc50..123cca240 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21381,3 +21381,12 @@
+ queue; the queue's report says so.
+ 
+ 0 of 19.
++
++## 2026-12-01 — Two more fair cases for checks whose last digits differ between computers (S306p)
++
++**What happened.** One checking seat's sealed result printed a number to twelve decimals although its test only needed
++nine, and a tiny leftover it never tested; both drift in the last digits from one computer to another. A refiled check
++may now print such a number to the precision its test uses, or the leftover as a limit the new check tests, provided it
++says so in its reason and the original run on the queue's own machine agrees with what is printed.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index f4b579a24..bf09705b7 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p M105'S RESIDUAL CHECK, TWO MORE CASES: A TESTED NUMBER TO ITS TOLERANCE, AN UNTESTED RESIDUAL AS A NEW BOUND (the framework's thin path; P-885; main's M107; sm2's Q0068) (2026-12-01)”
+ - “S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)”
+ - “S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)”
+ - “S306p THREE UNOFFERED CARDS OFFERED BY HAND; THE ROUND'S PEER LIST ASKED OF THE BUILDER (P-885) (2026-12-01)”
+@@ -60,7 +61,6 @@
+ - “S306p SM2'S Q0068 ANSWERED; TWO MORE CASES FOR THE RESIDUAL CHECK (P-885; M107) (2026-12-01)”
+ - “S306p MAIN'S WORD TO CHAT1 AND AGY-002; A NEW PEER GRADE ASKED OF THE BUILDER (P-885, P-887) (2026-12-01)”
+ - “S306p THE BANKING BACKLOG UNBLOCKED: ELEVEN CARDS TO THE THIRD SEAT, SM2'S RESIDUAL DIGITS ANSWERED, TWO MENDS ASKED (P-885) (2026-12-01)”
+-- “S306p Q0050 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 419dfd13b..2a709a119 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1595 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1596 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1990,5 +1990,6 @@
+ 
+ - — `test_queue_banking_m105.py` 
+ - — `test_queue_peer_post_hoc_m106.py` 
++- — `test_queue_residual_m107.py` 
+ - — `test_queue_rule4_effects.py` 
+ - — `test_seat_listener_routes_m104.py` 
+diff --git a/queue/README.md b/queue/README.md
+index b6f2a38d0..cb97a76fb 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -95,6 +95,14 @@
+ sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
+ the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
+ 
++**Two more differences, each named in the correction's reason (main's M107, from sm2's Q0068).** A number the sealed script
++tests against a tolerance may be printed to that tolerance's precision (to 9 decimals for 1e-9): accepted when the sealed
++run's own value rounds to it. A residual the sealed script printed and never tested may be printed as a bound the new
++script tests: accepted when the sealed run's value lies below it. The reason names the printed value or the tolerance, or
++the bound. The lines are compared as printed, their spaces squeezed, so the precision a number is printed to counts; the
++word "below" may stand before a bound; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
++or a name given a literal and compared), not one it merely prints. Everything else token for token.
++
+ ## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
+ 
+ The roadmap the author locked on 2026-12-01 (docs/THE_ROADMAP_2026-12-01.md) asks each card to name the joint or row it
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index e17cc4567..4e14d3ea9 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -59,6 +59,7 @@
+ import hashlib
+ import importlib.util
+ import json
++import math
+ import pathlib
+ import re
+ import subprocess
+@@ -136,50 +137,124 @@
+         return None
+ 
+ 
++# CHANGED 2026-12-01 (main's M107): a bound is one a script tests, not one it writes anywhere: a literal inside a comparison,
++# a tolerance keyword (atol, rtol, tol, eps), or a name given a literal and compared. A bound printed and never tested
++# no longer counts, which M107's "a bound the new script tests" needs, the new script printing its bounds. The function
++# as it stood returned every literal between 0 and 1 in the text.
++TOLERANCE_KEYWORDS = ("atol", "rtol", "tol", "eps")
++
++
+ def tested_bounds(source):
+-    """the positive numbers below 1 that a script's text writes as literals: the bounds it can have tested"""
++    """the positive numbers below 1 that a script tests against: literals in its comparisons, in tolerance keywords, and
++    held by names that its comparisons read"""
+     import ast
+     try:
+         tree = ast.parse(source)
+     except (SyntaxError, ValueError):
+         return set()
+-    return {float(n.value) for n in ast.walk(tree) if isinstance(n, ast.Constant) and type(n.value) in (int, float)
+-            and 0 < n.value < 1}
+ 
++    def consts(node):
++        return {float(n.value) for n in ast.walk(node) if isinstance(n, ast.Constant) and type(n.value) in (int, float)
++                and 0 < n.value < 1}
++    named = {}
++    for n in ast.walk(tree):
++        if isinstance(n, ast.Assign) and len(n.targets) == 1 and isinstance(n.targets[0], ast.Name):
++            named.setdefault(n.targets[0].id, set()).update(consts(n.value) if isinstance(n.value, (
++                ast.Constant, ast.UnaryOp)) else set())
++    out = set()
++    for n in ast.walk(tree):
++        if isinstance(n, ast.Compare):
++            out |= consts(n)
++            out |= {v for x in ast.walk(n) if isinstance(x, ast.Name) for v in named.get(x.id, ())}
++        elif isinstance(n, ast.keyword) and n.arg in TOLERANCE_KEYWORDS:
++            out |= consts(n.value)
++    return out
++
++
++def _precision(token):
++    """the unit of the last digit a number is printed to: 1e-9 for "32.172564246", 1e-11 for "1.3e-10", 1 for "33" """
++    m = re.fullmatch(r"[-+]?(\d*)(?:\.(\d*))?(?:[eE]([-+]?\d+))?j?", token)
++    if not m:
++        return None
++    return 10.0 ** (int(m.group(3) or 0) - len(m.group(2) or ""))
++
++
++def _same(x, y):
++    return abs(x - y) <= 1e-9 * max(abs(x), abs(y))
+ 
+-def bound_problems(sealed_run, new_run, n_sealed, tested=None):
+-    """([reasons], [each residual bounded, in words]): the residual-bound comparison of the sealed script's decisive lines
+-    on the runner (sealed_run) with the new script's (new_run), both normalised as the rerun compares them. `tested`, the
+-    sealed script's bounds (tested_bounds), when given, holds each bound to one of them"""
++
++def _disclosed(reason, *values):
++    """true when the correction's reason names one of these numbers (main's M107: each difference disclosed)"""
++    named = [_number(t) for t in TOKEN.findall(reason or "")]
++    return any(n is not None and n.imag == 0 and _same(n.real, v) for n in named for v in values)
++
++
++BELOW = "below "
++
++
++def bound_problems(sealed_run, new_run, n_sealed, tested=None, added=None, reason=None):
++    """([reasons], [each difference accepted, in words]): the comparison of the sealed script's decisive lines on the
++    runner (sealed_run) with the new script's (new_run), both as printed, their spaces squeezed. Every token the same,
++    except (main's M105) a number below a bound printed in its place that the sealed script tests (`tested`), and
++    (main's M107) a number the sealed script tests against a tolerance, printed to that tolerance's precision and rounding
++    to it, or a residual below a bound printed in its place that the new script tests (`added`); each of these two
++    named in the correction's `reason`. The word "below" may stand before a bound. `tested` None reads no guard."""
+     if len(sealed_run) != n_sealed:
+         return ["the sealed script prints %d decisive lines on the runner; the verdict seals %d"
+                 % (len(sealed_run), n_sealed)], []
+     if len(new_run) != len(sealed_run):
+         return ["the new script prints %d decisive lines; the sealed script %d" % (len(new_run), len(sealed_run))], []
+-    bad, bounded = [], []
++    bad, done = [], []
+     for i, (a_line, b_line) in enumerate(zip(sealed_run, new_run), 1):
+         a, b = _tokens(a_line), _tokens(b_line)
+         if len(a) != len(b):
+             bad.append("line %d: the new line does not keep the sealed line's words and numbers in place" % i)
+             continue
++        below = False
+         for ta, tb in zip(a, b):
+             if ta == tb:
++                below = False
++                continue
++            if tb == ta + BELOW and _number(ta) is None:        # "worst " and "worst below ": the bound follows
++                below = True
+                 continue
+-            x, bound = _number(ta), _number(tb)
+-            if x is None or bound is None:
++            x, y = _number(ta), _number(tb)
++            if x is None or y is None:
+                 bad.append("line %d: %r is printed as %r, and only a number may be printed as its bound" % (i, ta, tb))
+-            elif bound.imag != 0 or not 0 < bound.real < 1:
+-                bad.append("line %d: %r is not a positive bound below 1" % (i, tb))
+-            elif tested is not None and not any(abs(bound.real - t) <= 1e-12 * t for t in tested):
+-                bad.append("line %d: the bound %s is not a number the sealed script writes, so not a bound it tested"
+-                           % (i, tb))
+-            elif not abs(x) < bound.real:
++                below = False
++                continue
++            bound = y.imag == 0 and 0 < y.real < 1
++            if bound and abs(x) < y.real:
++                if tested is None or any(_same(y.real, t) for t in tested):
++                    done.append("line %d: %s below %s" % (i, ta, tb))
++                elif any(_same(y.real, t) for t in (added or ())):
++                    if _disclosed(reason, y.real):
++                        done.append("line %d: %s below %s, a bound the new script tests (M107)" % (i, ta, tb))
++                    else:
++                        bad.append("line %d: the bound %s, a test the new script adds, is not disclosed in the "
++                                   "correction's reason (M107)" % (i, tb))
++                else:
++                    bad.append("line %d: the bound %s is not one the sealed script tests, nor one the new script tests"
++                               % (i, tb))
++            elif bound and (below or tested is None or any(_same(y.real, t) for t in (tested or set()) | set(added or ()))):
+                 bad.append("line %d: %s is not below the bound %s" % (i, ta, tb))
+             else:
+-                bounded.append("line %d: %s below %s" % (i, ta, tb))
+-    if not bad and not bounded:
++                u = _precision(tb)
++                tols = [t for t in (tested or ()) if u and _same(u, 10.0 ** math.floor(math.log10(t) + 1e-12))]
++                if not below and x.imag == 0 and y.imag == 0 and tols and abs(x.real - y.real) <= u / 2 * (1 + 1e-9):
++                    if _disclosed(reason, y.real, *tols):
++                        done.append("line %d: %s rounds to %s, to the precision of the tolerance %g (M107)"
++                                    % (i, ta, tb, tols[0]))
++                    else:
++                        bad.append("line %d: %s (printed to the precision of %g) is not disclosed in the correction's "
++                                   "reason (M107)" % (i, tb, tols[0]))
++                else:
++                    bad.append("line %d: %s is printed as %s: not below it as a bound, and not its value to a tested "
++                               "tolerance's precision" % (i, ta, tb))
++            below = False
++    if not bad and not done:
+         bad.append("no residual is printed as its bound: the new lines are the sealed script's own")
+-    return bad, bounded
++    return bad, done
+ 
+ 
+ def _hash_alone(res):
+@@ -436,6 +511,11 @@
+         src = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (found["verdict"][0], sealed["script"]["path"])],
+                              cwd=root, capture_output=True)
+         tested = tested_bounds(src.stdout.decode("utf-8", "replace")) if src.returncode == 0 else set()
++        # ADDED 2026-12-01 (main's M107): the bounds the new script tests, and the correction's reason, which discloses
++        new_src = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (script_commit, v["script"]["path"])], cwd=root,
++                                 capture_output=True)
++        added = tested_bounds(new_src.stdout.decode("utf-8", "replace")) if new_src.returncode == 0 else set()
++        why = out["corrected"]["reason"]
+         a = RR.rerun(root, found["verdict"][0], PN._as_card({"script": sealed["script"], "decisive": sealed["decisive"]}),
+                      limit=limit, prefix=prefix, allow_static=allow_static, accept=lambda lines: [])
+         if a["status"] != "REPRODUCED":
+@@ -443,11 +523,11 @@
+                                       "sealed script cannot be rerun on the runner to compare with: %s" % (
+                                           "; ".join(res["reasons"]), "; ".join(a["reasons"]) or a["status"])])
+         b = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix, allow_static=allow_static,
+-                     accept=lambda lines: bound_problems(a["decisive_lines"], lines, n_sealed, tested)[0])
++                     accept=lambda lines: bound_problems(a["decisive_lines"], lines, n_sealed, tested, added, why)[0])
+         first, out["rerun"], res = res, b, b
+         if b["status"] == "REPRODUCED":
+             out["corrected"]["residual_bounds"] = bound_problems(a["decisive_lines"], b["decisive_lines"], n_sealed,
+-                                                                 tested)[1]
++                                                                 tested, added, why)[1]
+         elif b.get("decisive_lines") is not None:
+             return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), it does "
+                                       "not hold: %s" % ("; ".join(first["reasons"]), "; ".join(b["reasons"]))])
+diff --git a/scripts/queue/rerun.py b/scripts/queue/rerun.py
+index 50afb58a9..e1eee5912 100644
+--- a/scripts/queue/rerun.py
++++ b/scripts/queue/rerun.py
+@@ -161,10 +161,12 @@
+     return NUMBER.sub(num, text)
+ 
+ 
+-def decisive_lines(stdout):
++def decisive_lines(stdout, as_printed=False):
+     """the decisive lines of an output, normalised as the rerun compares them (main's M105: a residual-bound correction
+-    compares two runs' lines, not their hashes)"""
+-    return [normalise(l) for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
++    compares two runs' lines, not their hashes). CHANGED 2026-12-01 (main's M107): `as_printed` keeps each number as it
++    was printed, the spaces alone squeezed, since the precision a number is printed to is part of what M107 compares"""
++    lines = [l for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
++    return [" ".join(l.split()) for l in lines] if as_printed else [normalise(l) for l in lines]
+ 
+ 
+ def decisive(stdout):
+@@ -666,7 +668,7 @@
+         if rc != 0:
+             res["reasons"].append("the decisive script exited with %d: %s" % (rc, err.strip().splitlines()[-1:] or ""))
+         if accept is not None:                       # main's M105: the caller judges the lines
+-            res["decisive_lines"] = decisive_lines(out)
++            res["decisive_lines"] = decisive_lines(out, as_printed=True)        # main's M107: as printed
+             res["reasons"] += accept(res["decisive_lines"])
+         elif (n, h) != (int(d.group(1)), d.group(2)):
+             res["reasons"].append("the decisive lines are %d with hash %s; the card says %s with %s"
+diff --git a/tests/test_queue_banking_m105.py b/tests/test_queue_banking_m105.py
+index b12fadd66..6a44f46dc 100644
+--- a/tests/test_queue_banking_m105.py
++++ b/tests/test_queue_banking_m105.py
+@@ -33,7 +33,9 @@
+ 
+ # ---- 2. the residual-bound correction
+ 
+-RESID = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\neps = 1e-17\nworst = 2.2e-16\nok = worst < 1e-10\n"
++# CHANGED 2026-12-01 (main's M107): a bound is one the script tests, so eps is now compared; it was only assigned
++RESID = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\neps = 1e-17\nworst = 2.2e-16\n"
++         "ok = worst < 1e-10 and eps > 0\n"
+          "n = len([k for k in range(12)])\nprint('DECISIVE: good =', n, 'worst', worst)\n")
+ 
+ 
+@@ -60,9 +62,10 @@
+ 
+ def test_a_residual_bound_correction_is_refused_unless_each_rule_holds(tmp_path):
+     for i, (script, words) in enumerate((
+-            (_bounded("1e-12"), "the bound 1e-12 is not a number the sealed script writes"),
++            # CHANGED 2026-12-01 (main's M107): the words of the refusal; it read "is not a number the sealed script writes"
++            (_bounded("1e-12"), "the bound 1e-12 is not one the sealed script tests, nor one the new script tests"),
+             (_bounded("1e-17"), "2.2e-16 is not below the bound 1e-17"),          # 1e-17 is written, and too small
+-            (_bounded("1e-10", "13"), "'13' is not a positive bound below 1"),       # a count may not move
++            (_bounded("1e-10", "13"), "12 is printed as 13: not below it as a bound"),  # a count may not move (M107's words)
+             (_bounded("1e-10", "'twelve'"), "does not keep the sealed line's words and numbers in place"),
+             (RESID, "no residual is printed as its bound"))):
+         _sealed_with_residual(tmp_path / str(i))
+@@ -84,12 +87,15 @@
+     assert BK.bound_problems(a, b[:1], 2, tested)[0] == ["the new script prints 1 decisive lines; the sealed script 2"]
+     assert "only a number may be printed as its bound" in BK.bound_problems(  # the comma is gone
+         a, ["DECISIVE: worst change 1e-12 n = 3", b[1]], 2, tested)[0][0]
+-    assert "only a number may be printed as its bound" in BK.bound_problems(  # a word added
+-        a, ["DECISIVE: worst change below 1e-12, n = 3", b[1]], 2, tested)[0][0]
++    # CHANGED 2026-12-01 (main's M107): "below" may stand before a bound; it was refused
++    assert BK.bound_problems(a, ["DECISIVE: worst change below 1e-12, n = 3", b[1]], 2, tested)[0] == []
++    assert "only a number may be printed as its bound" in BK.bound_problems(  # another word added
++        a, ["DECISIVE: worst change under 1e-12, n = 3", b[1]], 2, tested)[0][0]
+     assert BK.bound_problems(a, ["DECISIVE: worst change 1e-12, n = 4", b[1]], 2, tested)[0] == [
+-        "line 1: '4' is not a positive bound below 1"]
++        "line 1: 3 is printed as 4: not below it as a bound, and not its value to a tested tolerance's precision"]
+     assert BK.bound_problems(a, ["DECISIVE: worst change -1e-12, n = 3", b[1]], 2, tested)[0] == [
+-        "line 1: '-1e-12' is not a positive bound below 1"]
++        "line 1: 1.3e-15 is printed as -1e-12: not below it as a bound, and not its value to a tested tolerance's "
++        "precision"]
+ 
+ 
+ def test_a_plain_correction_is_read_as_before_and_its_reason_kept(tmp_path):
+diff --git a/tests/test_queue_residual_m107.py b/tests/test_queue_residual_m107.py
+new file mode 100644
+index 000000000..b6df93346
+--- /dev/null
++++ b/tests/test_queue_residual_m107.py
+@@ -0,0 +1,136 @@
++"""2026-12-01 (main's M107, from sm2's Q0068; the framework's thin path; register row P-885): two more differences M105's
++residual-bound comparison accepts, each disclosed in the correction's reason.
++
++(a) A number the sealed script tests against a tolerance, printed to that tolerance's precision (Q0068's top eigenvalue,
++    "%.12f" in the sealed script, which tests it against lo - 1e-9, printed to 9 decimals): accepted when the sealed
++    script's own value on the runner rounds to the printed one.
++(b) A residual the sealed script printed and never tested, printed as a bound the new script tests (Q0068's Ritz residual,
++    printed "below 1e-15" and tested so by the new script): accepted when the sealed run's value lies below the bound.
++Everything else token for token. The lines are compared as printed, their spaces squeezed (the precision a number is
++printed to is part of what is compared); the word "below" may stand before a bound; a bound is one a script tests (a
++literal in a comparison, a tolerance keyword, or a name given a literal and compared), not one it merely prints."""
++import importlib.util
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++M100 = _load("m100_tests_for_m107", "tests/test_queue_m100.py")
++BT, BK = M100.BT, M100.BK
++
++SEALED = ["DECISIVE: count = 4, top 32.172564245815, ritz 2.4e-18, worst 2.2e-16"]
++SEALED_TESTS = {1e-9, 1e-10}                      # it tests top against lo - 1e-9 and worst against 1e-10
++NEW_TESTS = {1e-15}                               # the new script adds the test ritz < 1e-15
++REASON = "top printed to 9 decimals, the 1e-9 tolerance the count tests; ritz printed below 1e-15, a test now added"
++
++
++def _new(top="32.172564246", ritz="below 1e-15", worst="1e-10", count="4"):
++    return ["DECISIVE: count = %s, top %s, ritz %s, worst %s" % (count, top, ritz, worst)]
++
++
++def _check(new, reason=REASON, added=NEW_TESTS):
++    return BK.bound_problems(SEALED, new, 1, SEALED_TESTS, added, reason)
++
++
++# ---- the acceptances
++
++
++def test_a_tested_number_printed_to_its_tolerance_and_an_untested_residual_printed_as_a_new_bound_are_accepted():
++    bad, done = _check(_new())
++    assert bad == [], bad
++    assert done == ["line 1: 32.172564245815 rounds to 32.172564246, to the precision of the tolerance 1e-09 (M107)",
++                    "line 1: 2.4e-18 below 1e-15, a bound the new script tests (M107)",
++                    "line 1: 2.2e-16 below 1e-10"]
++
++
++def test_m105s_bound_needs_no_disclosure_and_may_be_written_below():
++    assert _check(_new(top="32.172564245815", ritz="2.4e-18", worst="below 1e-10"), reason="")[0] == []
++
++
++# ---- the refusals
++
++
++def test_a_number_that_does_not_round_to_the_printed_one_is_refused():
++    assert _check(_new(top="32.172564247"))[0] == [
++        "line 1: 32.172564245815 is printed as 32.172564247: not below it as a bound, and not its value to a tested "
++        "tolerance's precision"]
++
++
++def test_a_number_printed_to_a_precision_no_tested_tolerance_has_is_refused():
++    assert "not its value to a tested tolerance's precision" in _check(_new(top="32.1725642"))[0][0]
++
++
++def test_a_bound_neither_script_tests_is_refused():
++    assert _check(_new(ritz="below 1e-15"), added=set())[0] == [
++        "line 1: the bound 1e-15 is not one the sealed script tests, nor one the new script tests"]
++
++
++def test_a_new_bound_the_sealed_run_does_not_meet_is_refused():
++    assert _check(_new(ritz="below 1e-19"), added={1e-19})[0] == ["line 1: 2.4e-18 is not below the bound 1e-19"]
++
++
++def test_each_new_difference_undisclosed_in_the_reason_is_refused():
++    bad = _check(_new(), reason="the residuals as their bounds")
++    assert bad[0] == ["line 1: 32.172564246 (printed to the precision of 1e-09) is not disclosed in the correction's "
++                      "reason (M107)",
++                      "line 1: the bound 1e-15, a test the new script adds, is not disclosed in the correction's reason "
++                      "(M107)"]
++
++
++def test_everything_else_is_token_for_token():
++    assert "the new line does not keep" in _check(_new(count="four"))[0][0]
++    assert "only a number may be printed as its bound" in _check([SEALED[0].replace("ritz", "Ritz").replace(
++        "2.4e-18", "below 1e-15").replace("32.172564245815", "32.172564246").replace("2.2e-16", "1e-10")])[0][0]
++    assert _check(_new(count="5"))[0] == ["line 1: 4 is printed as 5: not below it as a bound, and not its value to a "
++                                          "tested tolerance's precision"]
++    assert "the new line does not keep" in _check(["DECISIVE: count = 4, top 32.172564246, ritz below 1e-15"])[0][0]
++    assert "is printed as" in _check(_new(top="below 33"))[0][0]
++
++
++def test_a_bound_is_one_a_script_tests_not_one_it_prints():
++    src = "TOL = 1e-12\nprint(5e-7)\nok = a < 1e-10 and b > lo - 1e-9 and c < TOL\nnp.allclose(x, y, atol=1e-8)\n"
++    assert BK.tested_bounds(src) == {1e-10, 1e-9, 1e-12, 1e-8}
++
++
++# ---- on the runner, end to end
++
++SEALED_SCRIPT = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\nlo = 32.0\ntop = 32.172564245815\n"
++                 "ritz = 2.4e-18\nok = top > lo - 1e-9\nn = 4\nprint('DECISIVE: count =', n, 'top %.12f, ritz %.1e' % (top, ritz))\n")
++NEW_SCRIPT = SEALED_SCRIPT.replace("ok = top > lo - 1e-9\n", "ok = top > lo - 1e-9 and ritz < 1e-15\n").replace(
++    "'top %.12f, ritz %.1e' % (top, ritz)", "'top %.9f, ritz below %s' % (top, 1e-15)")
++
++
++def test_on_the_runner_the_disclosed_correction_is_accepted_and_an_undisclosed_one_refused(tmp_path):
++    for name, reason, ok in (("disclosed", REASON, True), ("not", "residuals printed as bounds, nothing else", False)):
++        rec, att, _ = BT._bank(tmp_path / name, {"V1": "ACCEPT", "V2": "ACCEPT"}, scripts={"V1": SEALED_SCRIPT})
++        assert att["banking"]["V1"]["ok"] is False
++        rec, att, report = M100._correct(tmp_path / name, script=NEW_SCRIPT, reason=reason)
++        v1 = att["banking"]["V1"]
++        if ok:
++            assert v1["ok"] is True and rec["status"] == "VERIFIED", v1["reasons"]
++            assert v1["corrected"]["residual_bounds"] == [
++                "line 1: 32.172564245815 rounds to 32.172564246, to the precision of the tolerance 1e-09 (M107)",
++                "line 1: 2.4e-18 below 1e-15, a bound the new script tests (M107)"]
++        else:
++            assert v1["ok"] is False and "is not disclosed in the correction's reason" in v1["reasons"][0], v1["reasons"]
++
++
++def test_the_lines_are_compared_as_printed_so_a_trailing_zero_keeps_its_precision(tmp_path):
++    """32.172564239815 to 9 decimals prints 32.172564240; normalised it would read 32.17256424, to 1e-8, no tolerance's"""
++    sealed = SEALED_SCRIPT.replace("32.172564245815", "32.172564239815")
++    BT._bank(tmp_path, {"V1": "ACCEPT", "V2": "ACCEPT"}, scripts={"V1": sealed})
++    new = NEW_SCRIPT.replace("32.172564245815", "32.172564239815")
++    rec, att, _ = M100._correct(tmp_path, script=new, reason=REASON)
++    v1 = att["banking"]["V1"]
++    assert v1["ok"] is True, v1["reasons"]
++    assert v1["corrected"]["residual_bounds"][0] == ("line 1: 32.172564239815 rounds to 32.172564240, to the precision of "
++                                                     "the tolerance 1e-09 (M107)")
+-- 
+2.43.0
+

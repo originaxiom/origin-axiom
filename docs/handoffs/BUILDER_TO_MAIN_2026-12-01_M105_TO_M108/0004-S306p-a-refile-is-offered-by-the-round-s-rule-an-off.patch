@@ -1,0 +1,353 @@
+From 1292001f7e7a9be475c36193fbc1c980a78056e7 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 17:02:13 +0000
+Subject: [PATCH 4/4] S306p a refile is offered by the round's rule: an offer
+ from a card's history is that card's alone (the framework's thin path; P-885;
+ main's M108)
+
+Q0101, Q0119 and Q0136 sat at REPRODUCED for two days, the round saying its rule found no live peer, while the offers
+tool on main drafted each. They are refiles at their originals' branch and path, and the round read the originals'
+offers from their histories keyed by branch and path, so each refile counted as offered and the draft passed over it.
+The history's offers are now keyed by card (offers.draft's by_card): they move the rotation and mark their card alone.
+A card the rule cannot place gets a line naming each live peer found and why each is refused. Four tests; each of five
+changes to the rule fails one.
+---
+ CHANGELOG.md                           | 17 +++++
+ PROGRESS_LOG.md                        |  9 +++
+ docs/views/CONTEXT_RECOVERY.md         |  2 +-
+ docs/views/THE_SPINE.md                |  3 +-
+ queue/README.md                        |  4 ++
+ scripts/queue/intake.py                | 41 ++++++++----
+ scripts/queue/offers.py                | 11 +++-
+ tests/test_queue_offers.py             |  6 +-
+ tests/test_queue_offers_refile_m108.py | 90 ++++++++++++++++++++++++++
+ 9 files changed, 164 insertions(+), 19 deletions(-)
+ create mode 100644 tests/test_queue_offers_refile_m108.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index edc6618d2..8306a41ed 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,22 @@
+ # Changelog
+ 
++## S306p A REFILE IS OFFERED BY THE ROUND'S RULE: AN OFFER FROM A CARD'S HISTORY IS THAT CARD'S ALONE (the framework's thin path; P-885; main's M108) (2026-12-01)
++
++- **Found (main's M108):** Q0101, Q0119 and Q0136 sat at REPRODUCED from 2026-11-29 and 2026-11-30, each round saying
++  the rule found no live peer, while `scripts/queue/offers.py` on main drafted a peer for each.
++- **The cause:** the three are refiles, each at its original's branch and path (Q0089, Q0110, Q0109), and each original
++  was offered by the round's own rule. The round read the offers in the cards' histories keyed by branch and path, as
++  queue/OFFERS.json is keyed, so each refile counted as offered already and the draft passed over it. The tool reads
++  queue/OFFERS.json alone. Reproduced on the queue's branch: the round's table drafts none of the three, the file's
++  drafts all three. Not the cause: the runner fetches every branch, and the staleness date and sm3's missing pin only
++  left those seats out.
++- **Now:** `offers.draft` takes `by_card`, the history's offers keyed by card: such an offer still moves the rotation,
++  and no other card at its path counts as offered by it. A card the rule cannot place gets a line naming each live peer
++  found and why each is refused for it, and the seats left out; `by_the_rule` returns the peers it found.
++- **The tests:** `tests/test_queue_offers_refile_m108.py`, four; on the code as it stood the refile was offered to none.
++  Each of five changes to the rule fails one. `tests/test_queue_offers.py`'s two lines on the old words and return are
++  updated with dated notes.
++
+ ## S306p M105'S RESIDUAL CHECK, TWO MORE CASES: A TESTED NUMBER TO ITS TOLERANCE, AN UNTESTED RESIDUAL AS A NEW BOUND (the framework's thin path; P-885; main's M107; sm2's Q0068) (2026-12-01)
+ 
+ - **Asked (M107, from sm2's Q0068):** a number the sealed script tests against a tolerance, printed to that tolerance's
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 123cca240..caef1c83b 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21390,3 +21390,12 @@
+ says so in its reason and the original run on the queue's own machine agrees with what is printed.
+ 
+ 0 of 19.
++
++## 2026-12-01 — Three refiled results had been left without a second checker (S306p)
++
++**What happened.** Three results filed a second time, under the same name as the first, sat for two days with no seat
++asked to check them. The queue had taken the first filing's request for a checker as the second's, and reported that no
++checker was free. Each filing now keeps its own requests, and when the queue cannot find a checker it names the ones it
++found and why each was unsuitable.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index bf09705b7..bbfcac88a 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A REFILE IS OFFERED BY THE ROUND'S RULE: AN OFFER FROM A CARD'S HISTORY IS THAT CARD'S ALONE (the framework's thin path; P-885; main's M108) (2026-12-01)”
+ - “S306p M105'S RESIDUAL CHECK, TWO MORE CASES: A TESTED NUMBER TO ITS TOLERANCE, AN UNTESTED RESIDUAL AS A NEW BOUND (the framework's thin path; P-885; main's M107; sm2's Q0068) (2026-12-01)”
+ - “S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)”
+ - “S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)”
+@@ -60,7 +61,6 @@
+ - “S306p Q0068'S SPLIT SETTLED RETURNED FOR ITS FORM (P-885) (2026-12-01)”
+ - “S306p SM2'S Q0068 ANSWERED; TWO MORE CASES FOR THE RESIDUAL CHECK (P-885; M107) (2026-12-01)”
+ - “S306p MAIN'S WORD TO CHAT1 AND AGY-002; A NEW PEER GRADE ASKED OF THE BUILDER (P-885, P-887) (2026-12-01)”
+-- “S306p THE BANKING BACKLOG UNBLOCKED: ELEVEN CARDS TO THE THIRD SEAT, SM2'S RESIDUAL DIGITS ANSWERED, TWO MENDS ASKED (P-885) (2026-12-01)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 2a709a119..1ec561836 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1596 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1597 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1989,6 +1989,7 @@
+ ## 2026-12-01
+ 
+ - — `test_queue_banking_m105.py` 
++- — `test_queue_offers_refile_m108.py` 
+ - — `test_queue_peer_post_hoc_m106.py` 
+ - — `test_queue_residual_m107.py` 
+ - — `test_queue_rule4_effects.py` 
+diff --git a/queue/README.md b/queue/README.md
+index cb97a76fb..6b95c79f0 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -58,6 +58,10 @@
+ to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation counts the round's own earlier offers, read
+ from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
+ needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
++**[ADDED 2026-12-01 (main's M108):** an offer read from a card's history is that card's alone. A refile stands at its
++original's branch and path, and the original's offer, keyed so, had counted as the refile's: Q0101, Q0119 and Q0136 waited
++unoffered from 2026-11-29. A card the rule cannot place gets a line naming each live peer the rule found and why each is
++refused for it, and the seats left out.**]**
+ 
+ ## A seat withdraws its own card (main's M88, R90-1)
+ 
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index 224600de6..38e6cb9ea 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -417,15 +417,20 @@
+ 
+ 
+ def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None):
+-    """({card id: peer}, [why a seat is left out]): the offers the round makes itself (main's M87 A), by the offers tool's
+-    rule, for every REPRODUCED card that queue/OFFERS.json does not offer. The rotation counts every offer made already,
+-    from the file or by the round (the card's own history), so it goes on where it stands"""
++    """({card id: peer}, [why a seat is left out], [the live peers found]): the offers the round makes itself (main's
++    M87 A), by the offers tool's rule, for every REPRODUCED card that queue/OFFERS.json does not offer. The rotation counts
++    every offer made already, from the file or by the round (the card's own history), so it goes on where it stands"""
+     O = _offers_tool()
+-    made = dict(offers)
+-    for rec in cards.values():
++    # CHANGED 2026-12-01 (main's M108): the offers read from the cards' histories are keyed by card, not by branch and
++    # path: a refile stands at its original's path, and the original's offer counted as the refile's, which the round
++    # then left unoffered for ever. The lines as they stood:
++    #     made = dict(offers)
++    #     ... made[(rec["branch"], rec["card_path"])] = {"code": got[0], "branch": got[1]}
++    made, by_card = dict(offers), {}
++    for cid, rec in cards.items():
+         got = offered_to(rec)
+         if got and (rec["branch"], rec["card_path"]) not in made:
+-            made[(rec["branch"], rec["card_path"])] = {"code": got[0], "branch": got[1]}
++            by_card[cid] = {"code": got[0], "branch": got[1]}
+     try:
+         order = json.loads(pathlib.Path(offers_file).read_text(encoding="utf-8")).get("peers")
+     except (OSError, ValueError):
+@@ -433,9 +438,19 @@
+     the_seats = BK.seats(seats_file) if seats_file else BK.seats()
+     the_peers, why = O.peers_now(root, at, order, codes, the_seats)
+     if not the_peers:
+-        return {}, why or ["no peer is live"]
+-    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",))
+-    return {d["card"]: d["peer"] for d in drafts if d["peer"]}, why
++        return {}, why or ["no peer is live"], []
++    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",), by_card=by_card)
++    return {d["card"]: d["peer"] for d in drafts if d["peer"]}, why, list(the_peers)
++
++
++def no_peer_line(cid, rec, the_peers, why, codes):
++    """(main's M108) the round's line for a card the offers tool's rule offers to no peer: each live peer it found and why
++    each is refused for this card, and the seats it left out"""
++    found = "; ".join("%s on %s (%s)" % (code, branch, "; ".join(offer_problems(rec, {"code": code, "branch": branch},
++                                                                                  codes)) or "free")
++                      for code, branch in the_peers) or "none"
++    return "%s: the offers tool's rule offers it to no peer; the live peers it found: %s%s" % (
++        cid, found, ("; left out: %s" % "; ".join(why)) if why else "")
+ 
+ 
+ def _offers_tool():
+@@ -596,7 +611,7 @@
+     # offer is offered by the round itself, by the offers tool's own rule (scripts/queue/offers.py: main's peers on their
+     # live branches, the rotation in queue order, main's cards in it too since M91), its note saying so. Main's file is
+     # needed only to change the peers' list, or to give a card another peer.
+-    auto, auto_why = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
++    auto, auto_why, auto_peers = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
+     for cid in queue_order(cards):
+         rec = cards[cid]
+         if rec["status"] != "REPRODUCED":
+@@ -606,8 +621,10 @@
+             peer, how = auto.get(cid), BY_THE_RULE
+         if peer is None:
+             report.append("%s REPRODUCED, and queue/OFFERS.json offers it to no peer yet" % cid)
+-            report.append("%s: the offers tool's rule finds no live peer of another family%s" % (
+-                cid, (" (%s)" % "; ".join(auto_why[:3])) if auto_why else ""))
++            # CHANGED 2026-12-01 (main's M108): the line names the live peers the rule found, and why each is refused,
++            # not only the first three seats it left out. The line as it stood: "%s: the offers tool's rule finds no live
++            # peer of another family (%s)" % (cid, "; ".join(auto_why[:3]))
++            report.append(no_peer_line(cid, rec, auto_peers, auto_why, the_codes))
+             continue
+         why = offer_problems(rec, peer, the_codes)
+         if why:
+diff --git a/scripts/queue/offers.py b/scripts/queue/offers.py
+index f5352fb3f..cc8551e31 100644
+--- a/scripts/queue/offers.py
++++ b/scripts/queue/offers.py
+@@ -104,15 +104,20 @@
+     return [(code, live[code]) for code in (order if order is not None else sorted(live)) if code in live]
+ 
+ 
+-def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",)):
++def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",), by_card=None):
+     """(the cards with no offer, [{card, peer or None, why}], the drafted file's new offers). The rotation walks every
+     card in queue order: a card offered already moves it past its peer, where it stands, so a draft does not hang on the
+-    file's order or on when a card was offered"""
++    file's order or on when a card was offered. `by_card` (main's M108) is {card id: peer} for offers read from the cards'
++    own histories: such an offer is its card's alone, where `offers` (queue/OFFERS.json) is keyed by branch and path"""
+     start = 0
+     unoffered, drafts = [], []
+     for cid in IN.queue_order(cards):
+         rec = cards[cid]
+-        have = offers.get((rec["branch"], rec["card_path"]))
++        # CHANGED 2026-12-01 (main's M108): an offer from a card's history is that card's alone. A refile stands at its
++        # original's branch and path, so the original's offer, keyed by branch and path, counted as the refile's, and
++        # the refile was passed over (Q0101, Q0119, Q0136). The line as it stood:
++        #     have = offers.get((rec["branch"], rec["card_path"]))
++        have = (by_card or {}).get(cid) or offers.get((rec["branch"], rec["card_path"]))
+         if have is not None:
+             idx = [i for i, p in enumerate(the_peers) if p[0] == have.get("code")]
+             # CHANGED 2026-11-29 (main's M91): main's cards are rotated as the others' are, so an offer made for one moves
+diff --git a/tests/test_queue_offers.py b/tests/test_queue_offers.py
+index 5366b2e98..53741ee28 100644
+--- a/tests/test_queue_offers.py
++++ b/tests/test_queue_offers.py
+@@ -182,7 +182,8 @@
+     cards, _, _, report, _ = _round(repo, q, _peers_file(tmp_path / "none", ["fam2-v6-high-02"]))
+     (cid, rec), = cards.items()
+     assert rec["status"] == "REPRODUCED" and "%s REPRODUCED, and queue/OFFERS.json offers it to no peer yet" % cid in report
+-    assert any(r.startswith("%s: the offers tool's rule finds no live peer of another family" % cid) for r in report)
++    # CHANGED 2026-12-01 (main's M108): the line's words; it read "the offers tool's rule finds no live peer of another family"
++    assert any(r.startswith("%s: the offers tool's rule offers it to no peer; the live peers it found:" % cid) for r in report)
+ 
+ 
+ def test_the_rule_s_rotation_counts_the_offers_the_round_made_before_m87(tmp_path):
+@@ -194,7 +195,8 @@
+     one = {"branch": "seat/a", "card_path": "relays/claims/CLAIM_1.md", "status": "OFFERED", "seat_code": "fam2-v5-high-01",
+            "history": [{"status": "OFFERED", "note": "offered to %s on seat/x (%s)" % (OTHER, IN.BY_THE_RULE)}]}
+     two = dict(one, card_path="relays/claims/CLAIM_2.md", status="REPRODUCED", history=[{"status": "REPRODUCED", "note": ""}])
+-    auto, _ = IN.by_the_rule({"Q0001": one, "Q0002": two}, {}, CODES, repo, "2026-11-26T12:00:00Z", offers)
++    # CHANGED 2026-12-01 (main's M108): by_the_rule also returns the live peers found; it read "auto, _ = ..."
++    auto, _, _ = IN.by_the_rule({"Q0001": one, "Q0002": two}, {}, CODES, repo, "2026-11-26T12:00:00Z", offers)
+     assert auto == {"Q0002": {"code": PT.PEER, "branch": "seat/p"}}
+     assert IN.offered_to(one) == (OTHER, "seat/x")
+ 
+diff --git a/tests/test_queue_offers_refile_m108.py b/tests/test_queue_offers_refile_m108.py
+new file mode 100644
+index 000000000..3d1dbb901
+--- /dev/null
++++ b/tests/test_queue_offers_refile_m108.py
+@@ -0,0 +1,90 @@
++"""2026-12-01 (main's M108; the framework's thin path; register row P-885): the round left three REPRODUCED cards
++unoffered that `scripts/queue/offers.py` on main could place.
++
++The cause: Q0101, Q0119 and Q0136 are refiles, each at its original's branch and path (Q0089, Q0110, Q0109), and each
++original was offered by the round's own rule, its offer kept in its history. The round read the offers made from the
++cards' histories keyed by branch and path, as queue/OFFERS.json is keyed, so each refile counted as offered already: the
++draft passed over it, and the round's line said the rule found no live peer, naming only the seats it left out. The tool
++on main reads queue/OFFERS.json alone, and drafted all three. An offer read from a card's history is now that card's
++alone: it still moves the rotation, and no other card at its path counts as offered by it. A card the rule cannot place
++gets a line naming each live peer the rule found and why each is refused, with the seats left out."""
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++IN = _load("intake_for_m108", "scripts/queue/intake.py")
++OT = _load("offers_tests_for_m108", "tests/test_queue_offers_tool.py")
++C, A2, P = OT.C, OT.A2, OT.P
++PATH = "relays/claims/CLAIM_2026-11-29_row1_census.md"
++PEERS = [(A2, "agy-002/verify"), (C, "chat1/web-seat"), (P, "audit/physical-bridge-2026-09-05")]
++
++
++def _card(cid, status, notes, code=C, branch="chat1/web-seat", path=PATH):
++    hist = [{"at": "2026-11-29T1%d:00:00Z" % i, "status": s, "by": "runner", "note": n} for i, (s, n) in enumerate(notes)]
++    return {"id": cid, "status": status, "seat_code": code, "branch": branch, "card_path": path, "history": hist}
++
++
++def _refile_pair():
++    """Q0110, offered by the round's rule and ended NOT_BANKED; Q0119, its refile at the same branch and path"""
++    q0110 = _card("Q0110", "NOT_BANKED", [("FILED", "found"), ("REPRODUCED", "rerun"), (
++        "OFFERED", "offered to %s on audit/physical-bridge-2026-09-05 (the runner, by the offers tool's rule)" % P),
++        ("NOT_BANKED", "it decides nothing")])
++    q0119 = _card("Q0119", "REPRODUCED", [("FILED", "found on its branch; refiles Q0110"), ("REPRODUCED", "rerun")])
++    return {"Q0110": q0110, "Q0119": q0119}
++
++
++def _by_the_rule(tmp_path, monkeypatch, cards, peers=PEERS, why=("fam1-v1-unset-06: no branch of it in the Pins table",)):
++    O = IN._offers_tool()
++    monkeypatch.setattr(O, "peers_now", lambda root, at, order, codes, banking: (list(peers), list(why)))
++    monkeypatch.setattr(IN, "_offers_tool", lambda: O)
++    offers_file = tmp_path / "OFFERS.json"
++    offers_file.write_text(json.dumps({"note": "", "offers": [], "peers": [p[0] for p in peers]}), encoding="utf-8")
++    return IN.by_the_rule(cards, {}, OT.CODES, ROOT, OT.AT, offers_file, None)
++
++
++def test_a_refile_at_its_originals_path_is_offered_by_the_rule(tmp_path, monkeypatch):
++    got = _by_the_rule(tmp_path, monkeypatch, _refile_pair())
++    # the old code passed over Q0119: its original's offer, keyed by branch and path, counted as its own ({} here)
++    assert got[0] == {"Q0119": {"code": A2, "branch": "agy-002/verify"}}, got[0]
++    assert got[1] == ["fam1-v1-unset-06: no branch of it in the Pins table"] and got[2] == PEERS
++
++
++def test_an_offer_from_a_cards_history_still_moves_the_rotation_and_marks_that_card_alone():
++    cards = _refile_pair()
++    cards["Q0120"] = _card("Q0120", "REPRODUCED", [("FILED", "found"), ("REPRODUCED", "rerun")],
++                           code=OT.A, branch="agy/cusp-action-2026-11-20", path="relays/claims/CLAIM_other.md")
++    by_card = {"Q0110": {"code": A2, "branch": "agy-002/verify"}}
++    _, drafts, _ = IN._offers_tool().draft(cards, {}, PEERS, OT.CODES, statuses=("REPRODUCED",), by_card=by_card)
++    got = {d["card"]: (d["peer"] or {}).get("code") for d in drafts}
++    # Q0110's offer to A2 moves the rotation past A2, to C: Q0119, chat1's own (C), goes on to P; Q0120 (fam3, as A2 is)
++    # then passes A2 and takes C. Read from the history as not made, the rotation would give Q0119 A2.
++    assert got == {"Q0119": P, "Q0120": C}, got
++
++
++def test_a_card_the_rule_cannot_place_names_the_peers_it_found_and_why_each_is_refused():
++    rec = _refile_pair()["Q0119"]
++    line = IN.no_peer_line("Q0119", rec, [(C, "chat1/web-seat")], ["fam1-v1-unset-06: no branch of it in the Pins table"],
++                           OT.CODES)
++    assert line == ("Q0119: the offers tool's rule offers it to no peer; the live peers it found: %s on chat1/web-seat "
++                    "(it is offered to the card's own seat %s); left out: fam1-v1-unset-06: no branch of it in the Pins "
++                    "table" % (C, C))
++    assert IN.no_peer_line("Q0119", rec, [], [], OT.CODES) == (
++        "Q0119: the offers tool's rule offers it to no peer; the live peers it found: none")
++
++
++def test_the_rounds_line_is_the_new_one():
++    body = (ROOT / "scripts" / "queue" / "intake.py").read_text(encoding="utf-8")
++    assert "report.append(no_peer_line(cid, rec, auto_peers, auto_why, the_codes))" in body
++    assert "finds no live peer of another family" not in body
+-- 
+2.43.0
+

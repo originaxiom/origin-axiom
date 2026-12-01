@@ -132,3 +132,6 @@ script tests. A word added ("below 1e-10") is refused: "only a number may be pri
 - `queue/README.md`: a section for M105, and a line for the post hoc finding.
 - `scripts/queue/banking.py`: its docstring gains the correction's second form.
 - `scripts/queue/peer_note.py`: its docstring gains the finding and its grade.
+
+**[2026-12-01: superseded by `docs/handoffs/BUILDER_TO_MAIN_2026-12-01_M105_TO_M108/`,** the same two patches rebuilt on
+main's `213b00444`, with M107 and M108 after them.**]**
