@@ -221,9 +221,11 @@ def verify_frozen_collocation_bundles(vdir: pathlib.Path) -> dict[str, object]:
         raise AssertionError("PC_M49_4 1-dp control failed")
 
     return {
-        "frozen_mats_28_verified": True,
         "kernel_sep_gt_1e8": bool(f_ksep > v.p10_np(8)),
         "lam3_a": lam3_a,
+        "lam4_a": lam4_a,
+        "r4_a": r4_a,
+        "mults": mults,
         "gap_d4_r3": gap_d4_r3,
         "coincidence_refuted": True,
         "pc_1dp": pc_1dp,
@@ -238,18 +240,21 @@ def main() -> int:
         print("M49_2 sister spin swap check failed")
         return 1
 
-    eigs_m003_9sf = [mp.nstr(mp.mpf(v.fmt_np(x, 12)), 9) for x in fcert["lam3_a"]]
-    gap_d4_r3 = mp.nstr(mp.mpf(v.fmt_sci_np(fcert["gap_d4_r3"], 8)), 6)
+    eigs_m003_7sf = [mp.nstr(mp.mpf(v.fmt_np(x, 12)), 7) for x in fcert["lam3_a"]]
+    eigs_m004_d_7sf = [mp.nstr(mp.mpf(v.fmt_np(x, 12)), 7) for x in fcert["lam4_a"]]
+    eigs_m004_m_7sf = [mp.nstr(mp.mpf(v.fmt_np(x, 12)), 7) for x in fcert["r4_a"]]
+    gap_d4_r3 = mp.nstr(mp.mpf(v.fmt_sci_np(fcert["gap_d4_r3"], 8)), 5)
     print(
         f"DECISIVE: M49_P649 mu_ratio_m003_m004={mp.nstr(mp.mpf(str(r2['min_dual_mu_ratio_m003_over_m004'])), 8)} "
-        f"kernel_sep_gt_1e8={fcert['kernel_sep_gt_1e8']} frozen_mats_28_svd={fcert['frozen_mats_28_verified']}"
+        f"kernel_sep_gt_1e8={fcert['kernel_sep_gt_1e8']} b933_O4_non_lie={r2['p540_sister_spin_swap_proved']}"
     )
     print(
-        f"DECISIVE: M49_P649 m003_rho1_eigs_9sf={eigs_m003_9sf} "
-        f"b933_O4_non_lie={r2['p540_sister_spin_swap_proved']}"
+        f"DECISIVE: M49_P649 m003_rho1_eigs_7sf={eigs_m003_7sf} "
+        f"m004_dirac_eigs_7sf={eigs_m004_d_7sf}"
     )
     print(
-        f"DECISIVE: M49_P649 m004_coincidence_refuted={fcert['coincidence_refuted']} "
+        f"DECISIVE: M49_P649 m004_maass_eigs_7sf={eigs_m004_m_7sf} "
+        f"m004_maass_mults={fcert['mults']} m004_coincidence_refuted={fcert['coincidence_refuted']} "
         f"closest_gap_d4_r3={gap_d4_r3} pc_1dp_caught={fcert['pc_1dp']}"
     )
     return 0
