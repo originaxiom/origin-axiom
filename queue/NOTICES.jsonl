@@ -1344,3 +1344,15 @@
 {"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-01T22:13:56Z", "branch": null, "card": "Q0006", "text": "Q0006 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0006.json on main at 0722beb49)"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0050", "text": "Q0050 PEERED (reproduced, re-derived)"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0166", "text": "Q0166 PEERED (extended, re-derived)"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0168", "text": "Q0168 PEERED (extended, re-derived)"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0050", "text": "Q0050 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0050.md on the queue's branch"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0166", "text": "Q0166 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0166.md on the queue's branch"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0168", "text": "Q0168 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0168.md on the queue's branch"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0050", "text": "Q0050 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0050", "text": "Q0050 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0166", "text": "Q0166 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0166", "text": "Q0166 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0168", "text": "Q0168 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T22:23:40Z", "branch": null, "card": "Q0168", "text": "Q0168 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

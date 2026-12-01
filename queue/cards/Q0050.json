@@ -5,7 +5,7 @@
  "commit": "4b23daf57dfe684d6221c91b3b1dcb4f7de4121b",
  "card_path": "relays/claims/CLAIM_2026-11-28_p644_the_rival_object_in_the_queue_form.md",
  "title": "P-644's object-against-rival null (FL-04) on frame C, in this seat's log-ratio variant of B1924's instrument and its own rule for reading a rival: the read-out takes the object only through its level and, at finite length, its mark, so m003",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": true,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-12-01T22:23:40Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at 5bebec9a2: reproduced, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-01T22:23:40Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "5162fe518f2430f1d040cb9f492155ed9c18f0d3473ca7496a51f7b80d40dafd"
