@@ -1,0 +1,2 @@
+DECISIVE: E1_E3 clean-room Frame C operator & convergence: e7_1e6=[-3575627, 2231269, 2428651] haar_pairs=66 e1=True e2=True e3=True
+DECISIVE: E4_E5 Roadmap Step 2 vs BIG_RUN_VALUES_v2 (9ece85e154238ae9): v2_passed=28/28 max_tol_permille=242 b1932_move_ok=True b1932_area_permille=2706 ctrls=6/6
