@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p SM2'S Q0068 ANSWERED; TWO MORE CASES FOR THE RESIDUAL CHECK (P-885; M107) (2026-12-01)
+
+- **`docs/seats/sm2.md`:** Q0068's correction prints its tested eigenvalue to the tolerance's precision and its untested
+  residual as a tested bound, both disclosed. **`docs/seats/cld-advisor.md`:** M107, the two cases in M105's check.
+
 ## S306p MAIN'S WORD TO CHAT1 AND AGY-002; A NEW PEER GRADE ASKED OF THE BUILDER (P-885, P-887) (2026-12-01)
 
 - **`docs/seats/chat1.md`:** A102 § 2 already in the locked roadmap; A101 § 2 answered the stricter way.

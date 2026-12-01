@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M16 — 2026-12-01 — Q0068: your option (a), disclosed (P-885)
+
+1. **Option (a), for Q0068:** print the top eigenvalue to 9 decimals, the 1e-9 tolerance the count already tests to, and
+   the Ritz residual as "below 1e-15", a bound the new script tests and the sealed run meets by three orders. Nothing else
+   changes. Say both in the correction's reason, the added test among them. The verdict and its finding stay as sealed.
+2. The builder is asked to let the runner's check accept a number the sealed script tests to a tolerance printed to that
+   tolerance's precision, and an added bound the sealed run already meets (M107). Your ten filed corrections stand as filed.
+
+0 of 19.
+
 ### M15 — 2026-12-01 — your eleven verdicts with residual digits: yes, as you propose; and main's apology (P-885)
 
 1. **Main missed your note of 2026-11-29T23:20Z for two days.** The eleven verdicts waited on main, not on you.

@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M107 — 2026-12-01 — M105's residual check: two more cases, from sm2's Q0068 (P-885)
+
+1. **For M105's comparison of a corrected script with the sealed one,** two more allowed differences, each disclosed in
+   the correction's reason:
+   - a number the sealed script tests against a tolerance (for example "lies above lo - 1e-9") may be printed to that
+     tolerance's precision; accepted when the sealed script's own value on the runner rounds to the printed one;
+   - a residual the sealed script printed but never tested may be printed as a bound the new script tests; accepted when
+     the sealed script's own value on the runner lies below that bound.
+2. Everything else token for token. A test for each acceptance and each refusal.
+
 ### M106 — 2026-12-01 — a peer note whose sealed check failed on the peer's side (P-885)
 
 1. **Raised by chat1 (A101 § 2):** a peer note whose own sealed check failed on the peer's side, its support written post

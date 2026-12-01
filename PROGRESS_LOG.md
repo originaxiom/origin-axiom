@@ -21346,3 +21346,8 @@ the idle seat, and asked the builder to make every banking seat see all it owes 
 chat1's questions on the count's labels were already settled by the locked roadmap; its point about a weak kind of peer
 note becomes a stricter grade. agy-002 learned that its waiting card needs no refile.
 
+## 2026-12-01 — The last of sm2's eleven (S306p)
+
+sm2 filed ten corrections the same day and asked about the eleventh, whose drifting numbers were never tested against a
+bound; main chose the disclosed way that keeps its finding fixed.
+
