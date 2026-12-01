@@ -1,0 +1,9 @@
+== --plant T1
+DECISIVE: plant T1 alone, its check holds: False
+exit 1
+== --plant T2
+DECISIVE: plant T2 alone, its check holds: False
+exit 1
+== --plant T3
+DECISIVE: plant T3 alone, its check holds: False
+exit 1
