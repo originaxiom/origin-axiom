@@ -1,7 +1,7 @@
 seat: sm2
 read: M14
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-12-01T14:10Z, every card handed to me is sealed (Q0127 RETURN the latest: its curved blocks are not on the card)
+on: 2026-12-01T15:07Z, every card handed to me is sealed (Q0150 ACCEPT, Q0156 ACCEPT the latest)
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
