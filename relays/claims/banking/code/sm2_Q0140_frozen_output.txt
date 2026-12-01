@@ -1,0 +1,37 @@
+census SHA-256 is main's 217e996c...: True
+   m004: 2 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 2; shape field degree = 2, r_1 = 0; tau_FD = (7.32958765953e-1265 + 3.46410161514j); gap = < 1e-100
+   m003: 2 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 2; shape field degree = 2, r_1 = 0; tau_FD = (0.5 + 0.866025403784j); gap = < 1e-100
+   m247: 5 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 5; shape field degree = 5, r_1 = 1; tau_FD = (0.262055334307 + 1.03283379255j); gap = 0.0655602
+   m266: 5 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 15; shape field degree = 15, r_1 = 7; tau_FD = (0.110261128737 + 1.24180783719j); gap = 0.110261
+   s070: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 15; shape field degree = 15, r_1 = 1; tau_FD = (0.0186973684647 + 1.95141583226j); gap = 0.0186974
+   s099: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 14; shape field degree = 14, r_1 = 8; tau_FD = (0.0170360569897 + 1.69929431131j); gap = 0.0170361
+   s136: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 13; shape field degree = 13, r_1 = 5; tau_FD = (0.381749731268 + 1.57892351656j); gap = 0.11825
+   s447: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 14; shape field degree = 14, r_1 = 2; tau_FD = (0.0579396374463 + 1.58535910371j); gap = 0.0579396
+   s560: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 14; shape field degree = 14, r_1 = 6; tau_FD = (0.47979718396 + 1.36511915311j); gap = 0.0202028
+   s820: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 8; shape field degree = 8, r_1 = 2; tau_FD = (0.278108004169 + 0.992528424208j); gap = 0.0307554
+   s850: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 10; shape field degree = 10, r_1 = 2; tau_FD = (0.18832411429 + 1.19853308081j); gap = 0.188324
+   s754: 6 tetrahedra, complete structure solved at 1200 digits: True; deg tau = 27; shape field degree = 27, r_1 = 13; tau_FD = (0.171483639461 + 1.00785022726j); gap = 0.0223349
+part 1 (degrees [2, 15, 13, 14, 14, 10, 27], m004 the only degree-2 field, m004's shapes units of Q(sqrt(-3)), every other degree >= 5): True
+part 2 (all ten non-m004 survivors gap > 1/100; m004 at 2 i sqrt(3) and m003 at 1/2 + i sqrt(3)/2, gap < 1e-100): True
+   m004: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 6]
+   m003: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 6]
+   m247: Aut(2T)-orbits of surjections 6; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 6, 6, 6, 4, 4]
+   m266: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 6]
+   s070: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [4, 4]
+   s099: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [4, 4]
+   s136: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 6]
+   s447: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 3]
+   s560: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 6]
+   s820: Aut(2T)-orbits of surjections 6; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 6, 6, 4, 4, 3]
+   s850: Aut(2T)-orbits of surjections 2; (h^0, h^1, h^1_par) [(0, 1, 0)]; |<rho(m), rho(l)>| per orbit [6, 3]
+part 3 ((0, 1, 0) on every orbit of the eleven; [6, 3] on s447, s850; [6, 6] on m004, m266, s136, s560): True
+   m004: tau's polynomial mod 5 squarefree True, factor degrees [2]; F_25 roots ['0+2d', '0+3d'], -Frob(r) = r: [True, True]; for tau_FD: roots ['0+2d', '0+3d'], -Frob(r) = r: [True, True]
+   m266: tau's polynomial mod 5 squarefree True, factor degrees [2, 3, 4, 6]; F_25 roots ['1+1d', '1+4d'], -Frob(r) = r: [False, False]; for tau_FD: roots ['4+1d', '4+4d'], -Frob(r) = r: [False, False]
+   s136: tau's polynomial mod 5 squarefree True, factor degrees [2, 4, 7]; F_25 roots ['0+2d', '0+3d'], -Frob(r) = r: [True, True]; for tau_FD: roots ['0+2d', '0+3d'], -Frob(r) = r: [True, True]
+   s447: tau's polynomial mod 5 squarefree True, factor degrees [2, 3, 9]; F_25 roots ['2+1d', '2+4d'], -Frob(r) = r: [False, False]; for tau_FD: roots ['2+1d', '2+4d'], -Frob(r) = r: [False, False]
+   s560: tau's polynomial mod 5 squarefree True, factor degrees [2, 12]; F_25 roots ['3+1d', '3+4d'], -Frob(r) = r: [False, False]; for tau_FD: roots ['3+1d', '3+4d'], -Frob(r) = r: [False, False]
+   s850: tau's polynomial mod 5 squarefree True, factor degrees [1, 2, 7]; F_25 roots ['1+0d', '4+2d', '4+3d'], -Frob(r) = r: [False, False, False]; for tau_FD: roots ['1+0d', '4+2d', '4+3d'], -Frob(r) = r: [False, False, False]
+part 4: reflection preserved on ['m004', 's136'], broken on ['m266', 's447', 's560', 's850'] (tau and tau_FD agree: True); the card: preserved on m004, m266, broken on s136, s447, s560, s850
+DECISIVE: parts 1, 2 and 3 hold as stated on main's frozen census: True
+DECISIVE: part 4 is well defined (5 unramified; every F_25 residue of tau on a manifold gives the same answer) and comes out as preserved on m004 and s136, broken on m266, s447, s560 and s850, not as the card states (m266 and s136 swapped): True
+RESULT: RETURN: part 4 is false as filed; the broken count 4 of 6 is right but the set is not
