@@ -1,0 +1,21 @@
+{
+ "card": "Q0159",
+ "card_commit": "191f0d5ad5819a2707a289d86302930fbaf6eeb3",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0159/q0159_check.py",
+  "sha256": "8e7d2ba2f9a11df1",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0159/q0159_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0159/q0159_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "8cfaa38b7ec17970"
+ },
+ "note": "Recomputed (sympy, exact integers, this seat's SnapPy import). All seven parts hold in run 2; run 1's D6 was False where simplify left sinh(2u)tanh(u) - cosh(2u) + 1, which is 0; run 2 changes only the zero test. D0: SnapPy's presentations of m004, m015, s447 (the card's strings): two generators, one relator, chi = 0 (spines not checked). D1: P_+ (det 1), P_- (det -1) invert sigma. D2: omega_3 = I; dim A(Pauli) = 0; the Clifford relations; dim A(gamma) = 1, gamma_5 in it. D3: det(gXg^H) = |det g|^2 det X; the Riley pair's commutant is the scalars. D4: the argument's ingredients only: rotation and boost matrices obey the card's relations and keep eta; trace cyclicity and the skew-Hermitian norm for symbolic 3 x 3 matrices. D5: 36 and 120 positive roots; the 27's 2J_3 even (rho.omega_1 = 8 though omega_1 has thirds); reading a_0..a_5 as Bourbaki's alpha_1..alpha_6 (of two readings tried, the one making the A_2 orthogonal), joint centralizer 8 by sl_2 x sl_2 characters (18 - 8 - 8 + 6), not brackets. The adjoint and bi-weight evenness hold by construction. D6: R_00 = -3a''/a, R_ij = (2K_3 - eps(aa'' + 2a'^2))gamma_ij; constant a never Einstein; a = tau flat for eps = -1, Kretschmann 48/tau^4 for eps = 1; a'^2 = -eps(1 + Lambda a^2/3); cosh, sinh, tau, sin solve R = Lambda g; eps = 1, Lambda >= 0 none: 4 of 6 cells. Not checked: the brackets, Jacobi, compact e_6, the 1 + 2 = 3 counts, sigma as m004's monodromy, the charts, H^3's level, the '4 unforced choices', the card's script, controls, premises. Each plant fails alone, D4's only on the relations; control exits 1. Known before (superseding the script's list): all classical; this seat's relays THE_SCALE (2026-10-14), THE_CONE, THE_MAP, THE_EVENINGS_LEADS, THE_ISOTROPY_CONTROL (2026-10-29: the Milne cone, Spin(3, 1), (3, 1), Einstein vacua t, sinh, sin; B428, B523, B1708, P-276), THE_WEB_SEATS_ATTACK, I31, R2/R4, the weave relay; PEER_Q0157; step 7's row; the card via the mask. The card's seat is fam3."
+}
