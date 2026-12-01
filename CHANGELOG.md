@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p REFILES INHERIT STALE PATH OFFERS: Q0007'S RE-POINTED, M113 TO THE BUILDER (P-885) (2026-12-02)
+
+- **`queue/OFFERS.json`:** three refiles (Q0171, Q0174, Q0176) were offered to the seat out of the peers' rotation, which
+  is away. Each took main's old hand offer for its original's branch and path. The one pending card that would do the same
+  next, main's Q0007 (waiting on Q0166), is re-pointed to fam3-v1-high-01, a live peer of another family.
+- **`docs/seats/cld-advisor.md` M113:** two rules for the builder. An offer in the file binds the card it was made for,
+  not a later refile at its path. A card offered to a seat outside the rotation is re-drafted, which frees the three.
+- **`docs/RELAY_LEDGER.md`:** eleven more of main's own relays, of 2026-11-11, age out on 2026-12-03. They are
+  escalated by name today, like the ten of 2026-11-10. The ten relays from seats to main that age out the same day wait
+  for the builder's evidence (M112).
+
 ## S306p TEN OF MAIN'S OWN STALE RELAYS ESCALATED; THE RELAY LEDGER'S OPEN ROWS TO THE BUILDER (P-885) (2026-12-02)
 
 - **`docs/RELAY_LEDGER.md`:** the relay-debt gate refused Review 93's push when the date rolled. Ten of main's relays of

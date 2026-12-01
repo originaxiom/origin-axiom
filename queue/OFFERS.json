@@ -58,8 +58,8 @@
    "branch": "main",
    "path": "relays/claims/CLAIM_2026-11-27_B2017_main_trial.md",
    "peer": {
-    "code": "fam2-v1-unset-01",
-    "branch": "audit/physical-bridge-2026-09-05"
+    "code": "fam3-v1-high-01",
+    "branch": "agy/cusp-action-2026-11-20"
    }
   },
   {

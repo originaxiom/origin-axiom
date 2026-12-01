@@ -21502,3 +21502,9 @@ When the date rolled, ten of main's own messages to the seats from 2026-11-10 ha
 limit, and the gates refused a push. They are marked escalated by name. About ninety more rows will age out within the
 week, most of them messages to main whose contents have since landed. The builder is preparing each one's disposition
 with its evidence, for main to check.
+
+## 2026-12-02 — Three refiles stuck with an absent peer (S306p)
+
+Three refiled cards were offered to the seat that is away, because each inherited an old offer made for the card it
+replaces. Main re-pointed the one other card that would have done the same, and asked the builder for two rules: an
+offer binds only its own card, and a card offered to a seat outside the rotation is offered again.

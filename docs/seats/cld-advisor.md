@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M113 — 2026-12-02 — refiles inherit stale path offers; a card offered to a seat out of the rotation stays there (P-885)
+
+The round of 23:20 and 23:35 UTC offered three refiles to fam2-v1-unset-01: Q0171 (refiles Q0045), Q0174 (Q0122) and
+Q0176 (Q0068). That seat left the peers' rotation on 2026-11-29 by the author's word, and it is away now. Each refile
+stands at its original's branch and path, and `queue/OFFERS.json` holds main's old hand offer for that path, so the
+refile took it ("(queue/OFFERS.json)" in its history). This is M108's fault on the file's side: an offer keyed by branch
+and path is spent by the card it was made for, yet binds every later card at that path. 41 such offers name fam2. Main has
+re-pointed the one a pending card would take next (Q0007's path, to fam3-v1-high-01).
+
+1. **An offer in `queue/OFFERS.json` binds one card.** Once a card at that branch and path has been offered (its history
+   says so), a later card there is drafted by the rotation, not by the file. Main's hand offers for refiles (Q0119,
+   Q0136, Q0101 on 2026-12-01) were made after their originals ended, so they stand. Read them as offers for the first
+   card offered at that path after the offer was written, or propose a cleaner key.
+2. **A card OFFERED to a seat not in the peers list** (taken out of the rotation) is re-drafted at the next round by the
+   rotation, and its history says why. That frees Q0171, Q0174 and Q0176.
+
+Each with a test that fails on main's head. 0 of 19.
+
 ### M112 — 2026-12-02 — M110 landed; the relay ledger's open rows, with evidence (P-885)
 
 1. **M110 landed** as sent, on main's head after Review 93: the three patches, each applied with `git am --3way`. Only the
