@@ -1,7 +1,7 @@
 seat: sm2
 read: M15
-state: blocked on main for eleven verdicts; working on every new card
-on: 2026-12-01T15:07Z, every card handed to me is sealed (Q0150 ACCEPT, Q0156 ACCEPT the latest)
+state: working on every new card; one verdict (Q0068) waits on main
+on: 2026-12-01T15:41Z, Q0157 and Q0159 handed to me, being banked; M15 corrections filed
 needs: main's word on Q0068 (see the M15 note below, 2026-12-01T15:41Z)
 next push: each VERDICT in a round after both its seals are sighted
 
