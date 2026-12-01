@@ -1,0 +1,12 @@
+DECISIVE: 288 primitive order-30 pairs; chord sizes on J_12 [10, 15, 20, 30] (240), NON5 fibres [4, 24, 12, 8] (48)
+DECISIVE: all-288 FUND average at tau_0, omega_+, i: max |.| = 1.0e-40; at level 5 the average 6.68191177523049e-52 against -ln(5)/12 = -0.134119826036175
+DECISIVE: covariance of the 288 energies under 10 words: 8.3e-01; on single chords T: 2.9e-03, mirror: 1.0e-25; smallest S difference over the 12 chords at tau_0 by weighting {'FUND': 0.0354, 'SM-15': 0.3303, 'UNW-5': 0.0536}
+DECISIVE: zero modes on the 1200 (5-part pair, SM-15 charge) pairs: 0; (0, 1/6) under q = 6 is a zero mode: True
+DECISIVE: slopes: positive chords SM-15 [1, 2, 3], UNW-5 [1, 2, 14], FUND [1, 2, 3, 4, 6]; extrema SM-15 j = 12 at -7/10 (j = 6 at -3/10), UNW-5 j = 12 at -31/150; numerical slopes at y = 20 within 2.5e+00
+DECISIVE: grid minimum on F at omega_+ (or its T-image) for every chord: False; omega_+ a local minimum in F for every chord: False
+DECISIVE: values at omega_+, ascending: fermionic [1, 2, 3], bosonic [12, 13, 11, 14, 7, 8, 4, 9, 6]; V(j = 3) = -1.3599096060753, V(j = 8) = -0.45172018519622, V(8) - V(7) = 7.54403e-6, V(8) - V(4) = -0.000864795
+DECISIVE: m004 Fox torsion (numerator, denominator): {'trivial': ('t**2 - 3*t + 1', 't - 1'), '2T+': ('(t - 1)**2*(t**2 - t + 1)', 't**2 - t + 1'), '2T-': ('(t + 1)**2*(t**2 + t + 1)', 't**2 + t + 1'), 'Ad(2T)': ('(t - 1)**2*(t**2 + t + 1)**2', '(t - 1)*(t**2 + t + 1)'), 'hyp': ('(t - 1)**2*(t**2 - 4*t + 1)/t**2', '(t - 1)**2'), 'Ad(hyp)': ('-(t - 1)**4*(t**2 - 5*t + 1)/t**3', '(t - 1)**3')}
+DECISIVE: tau_rho = numerator/denominator equals, up to a unit, Delta_triv/(t - 1) (trivial) and the card's polynomial (the five others): {'trivial': True, '2T+': True, '2T-': True, 'Ad(2T)': True, 'hyp': True, 'Ad(hyp)': True}
+DECISIVE: |t^3 - 1| at t = exp(2 pi i j/30) on the four shells: worst error 1.0e-12
+NOT COMPUTED: the card's rule for which chord a torsion selects (j = 1, 14, 6); the 2T representation is not written out in the card: I took a -> i, b -> j, s -> +-(1 + i + j + k)/2, which satisfies the fibred relations
+RESULT: counts holds, vanishing fails, symmetry fails, zeromodes holds, slopes fails, omega fails, fox holds

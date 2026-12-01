@@ -1,0 +1,11 @@
+{
+  "card": "Q0074",
+  "verdict_sha256": "589405c8b3e44ea271b328969e51a970a88d7a3663b55ac10d7350912f7e2859",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0074_torsion_bounds.py",
+    "sha256": "560533a1197ba13d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0074_torsion_bounds.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0074_torsion_bounds.py --control"
+  },
+  "reason": "M15 (main, 2026-12-01), for the round's refusal of this verdict: the runner's own run of the sealed script gave decisive lines hashing e1815344b86ff41b, the seat's run c785275dfa99c16e; the difference is in residuals at the noise floor. Only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it: the all-288 FUND average (10^-40; the sealed script tests mp.mpf(10) ** -40, and the new script adds the literal test 1e-40, which the sealed run meets by eleven orders, M107), the covariance and the T and mirror differences (1e-25), the numerical slopes at y = 20 (1e-6) and the shell error (1e-12). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+}
