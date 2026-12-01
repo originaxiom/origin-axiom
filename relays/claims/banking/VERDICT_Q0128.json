@@ -1,0 +1,21 @@
+{
+  "card": "Q0128",
+  "card_commit": "8cef4ff1adc7b81eeb55d3198601fb2dc12868a0",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the refiling's correction is right and every number comes out, but the step of the card's \"unconditional Z^3 proof\" it states as strict fails at one triple. Recomputed with my own code (my Q0093 script, extended), reading nothing of the producer's files or countercheck. The constant mode, derived by averaging the full-lattice Epstein sum over x (n = 0 gives 2 zeta(4) y^2; for n != 0 the m-sum and the average give the line integral of y^2/(t^2 + n^2 y^2)^2, pi/(2 n^3 y)), is c_0(2; y) = 2 zeta(4) (y/pi)^2 + pi (zeta(3)/pi^2)/y, the card's expression, and the y^1 coefficient of c_0^2 is 2 pi zeta(3)/45, which settles what my Q0093 verdict left unchecked. As in Q0093: K_bdry = [[-1, -6], [0, -1]] of trace -2, the four lifts keep it with traces (3,3,3), (3,-3,-3), (-3,3,-3), (-3,-3,3), and Phi intertwines the Vieta moves with theta_L, theta_R; the tie identity holds; the box |entry| <= 3000 has 280 solutions, 70 and 210 in the two orbits; C = v_R^-1 o v_L cycles the three mixed triples; the p-series identities hold through p^60, |eta(omega)| = 3^(1/8) Gamma(1/3)^(3/2)/(2 pi), the cube is 432 and the brackets hold; E_2_hat(omega) = 0 and the spin sum vanishes; the Wronskian identity holds through u^180, the cube is 16 and the singular-value ratios lie in their brackets. The finding: the Vieta quadratic at X = b is P(b) = a^2 + (2 - 3a) b^2, but P(b) < 0 with 0 < 3ab - c < b does not hold for every ordered positive solution with b < c: at (a, b, c) = (1, 1, 2), P(b) = 0 and 3ab - c = 1 = b. It holds strictly on the 11 other such triples in the box, and the descent there still ends, one step reaching (1, 1, 1), so the conclusion survives; the card's written proof needs that case (P(b) <= 0, equality only at (1, 1, 2)). The control swaps two values of Phi, drops E_2_hat's -3/(pi y) and halves the y^1 target: E1, E3 and E3b fail and it exits 1. My main script exits 0 on these findings.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0128_spin.py",
+    "sha256": "23d15a1fdbb11de6",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0128_spin.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0128_spin.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "d6f4be328bfc9f7a"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "card": "Q0135",
+  "card_commit": "224247acda891aabcfa9004b2ae80d7b29413e27",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's headline statements cannot be rebuilt from the card. E1 (the overlap tables Omega^Q, the subspace V_3 and B(V_3)^2 = 243/293300, the q = 2 overlap), E3 (the dressed systole commutators) and E4 (the scramblings) live on the 72-dim curved block B_{0,1}^act over Q_216 with Y_a = W_+-^(C) + K_cusp^(C) and C_sym, which the card names but does not define, as on my Q0102; the construction its countercheck uses (a coset torsor on O_243) is not on the card either. What the card does define, its pencil algebra, comes out in my own recomputation (sympy, mpmath, numpy), reading nothing of the producer's files or countercheck: over Z[h, u, w], det A(h, u, w) = (h . h)(u . h)(u . u + w^2) and tr(S_sym^dag (w [h]_x)) = 0; at h . h = 0, on 100 random cases at 50 digits, span{conj h, h x conj h} is the complement of ker A = <h>, the determinant of A from it onto A's image in orthonormal bases has modulus (h^dag h)|u . u + w^2|, and sigma_2 sigma_3 = (h^dag h)|u . u + w^2| (the sign -(h^dag h)(u . u + w^2) the card states depends on a choice of bases it does not give; compressing A onto that same span does not give it); the floor (sqrt(1 + r) - 3 sqrt 2 sqrt(1 - r)) / (3 (sqrt(1 + r) + sqrt 2 sqrt(1 - r))) is positive exactly for r > 17/19 and equals 1/3 at r = 1, and on 20000 random (r, u, w), with singular values ascending, sigma_2/sigma_3 never falls below it; N <= sigma_3(A(e, u, w)) <= sqrt 2 N for real unit e on 5000 random cases. Not checked as well: the SU(2)-covariant overlap ceiling, whose K_{L, xi}, K_{R, xi} and 270 configurations are not given. A refile that defines the block B_{0,1}^act and the operators on it (or gives them as data a banking seat may load and rebuild) would let E1, E3 and E4 be decided. The control uses u . u - w^2 and 1 in place of 3 in the floor: the identities, the null case and the floor fail, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0135_pencil.py",
+    "sha256": "c17bd2db84b1a283",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0135_pencil.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0135_pencil.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "175abbd4bac045b1"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "card": "Q0146",
+  "card_commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: all four parts of the effect reproduce in my own recomputation (sympy, mpmath, exact integers), which reads only main's frozen census (SHA-256 217e996c...) and nothing of the producer's folder; the card's inline presentations match it. (1) The Alexander polynomials, by Fox calculus over the abelianization: m004 t^2 - 3t + 1, m015 2t^2 - 3t + 2 (|Delta(-1)| = 7), s447 a monic degree-18 polynomial (|Delta(-1)| = 15). Mahler measures at 60 digits: 1.447258819735331 < 2 < 2.618033988749895. Brown's endpoint counts, after Euclidean Nielsen moves to (x, t): m004 (1, 1) with span 2, so fibred of genus 1; m015 (2, 2), so not fibred; s447 (1, 1) with span 18, so fibred of genus 9, with (w_mer, w_lon) = (11, 13) and mu_hom = mer^6 lon^-5. (2) m015 has no surjection onto 2T, onto the card's 2O in SL(2, F_9) (checked: order 48, twelve elements of order 8) or onto D_5. Under 2T, rho(lon_hom) has order 2 on all 48 surjections of m004 and order 1 on all 48 of s447. D_5 has 20 surjections on each of m004 and s447, a single orbit under Aut(D_5). (3) Every representation onto SL(2, F_25) with rho(mer) parabolic (all four SL-classes of +- unipotents fixed, the relator solved, surjectivity by closure) has tr(lon_hom) = -2, with tau = +-2d on m004, 2 +- d on m015 and 4 +- d on s447. (4) The E_8 count, built as in my Q0008 script (Lambda^2(13 + 3) + 64 x 2 in Z/20, Z -> -1 on the spinors): the geometric register alone gives a spin kernel of 8 on all three, periodic or antiperiodic according to the sign of mu_hom. The sheet lift (j on mu_hom, 1 on lon_hom) takes it to 0 on m004 and s447, with (lon_gauge, lon_spin) = (36, 32) and (24, 24). m015 has no D_5, so it keeps 8, and the U(d_0) domain has 64 real parameters. The self-adjoint boundary-domain reading (U(d_0), d_0^2 parameters) is the card's definition; I counted d_0. Labels: the counts are exhaustive finite checks, and 'proves' fits them; the Mahler values are 60-digit numerics and agree to all 15 printed digits.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0146_three_roots.py",
+    "sha256": "df82c2571aad1c93",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0146_three_roots.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0146_three_roots.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "1d2e305d1a183db2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

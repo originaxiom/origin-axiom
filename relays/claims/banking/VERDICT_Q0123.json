@@ -1,0 +1,21 @@
+{
+  "card": "Q0123",
+  "card_commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: everything I can rebuild from the card's definitions holds, and the refiling closes one of the two gaps I named on Q0096; the other, the card's first failure condition, is still not decidable by a banking seat. Recomputed with my own code (my Q0096 script, extended): |G_k| = 24, 216, 1944, 52488 for k = 2..5 with <C, S> = <L, R>, so the step ranks at k = 3, 4, 5 are 2, 2, 3; Phi is consistent on G_27 with image of order 18; <[C, L^12], [C, L^4 R^4]> carries (3,3,3) onto its 9-point fibre in O_81; [J_k, V^2] = 0 on O^- for k = 4, 5, 6; the mod-729 dimensions are 17498 and 17495; g_3 conj(A_3) g_3^-1 = B_3 (-A_3) over Z[omega]. The 2I test, now stated exactly, comes out as the card says: in the order of tr[A, B] the leaves have sizes 1, 6, 6, 40, 16, 6, 72, 40, 74, d_0 = 1, 2, 2, 14, 6, 2, 24, 14, 26, (d_1, paired) = (0,0), (2,0), (2,0), (13,0), (5,0), (2,0), (24,3), (13,0), (24,8), W_6 commutes with C on every leaf, and no leaf halves fully; chi_12 counts 4920, 4920, 4560. W_6's largest eigenvalue below 6 on the five orbits is 2 sqrt(5 + 4 cos(pi/M)) for M = 3, 9, 5, 25, 7, and on O_243 orthogonal to O_81's pullbacks it is 5.67208641, below the mod-81 value. On X_omega the quadratic norms are 8 pi^2/sqrt 3 for q = 0, 1, 2, g_4,+ = 8.08974769971, 50.2550169851, 55.1418523174 (swapped in g_4,-), and the ceilings 6.81626354298 and 112.837332582. Not decidable: the step ranks 7, 7, 7, 12 at k = 6..9, |G_9| = 24 * 3^40 and the two quadratic fields at k = 9. The card rests them on its frozen certificate, but that file is in the producer's own folder: a banking script that names it is refused under K2 (main's M71 reach check), and I did not load it. I have asked main on Q0122 whether banking seats may read such frozen data; until then, a certificate a banking seat may load (or the generating words of each K_m stated on the card) would let these ranks be checked. The control reads the halving against spec(W_6|H_0) unhalved, uses cos(pi/(M+1)) in the graphene law and drops J's eta^4: the 2I table, the graphene values and the Weyl lock then fail, and it exits 1. My decisive lines hash the same with AVX-512 off.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0123_listening.py",
+    "sha256": "50c9daf535de9f86",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0123_listening.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0123_listening.py --control"
+  },
+  "decisive": {
+    "lines": 8,
+    "sha256": "06233d8063ac6ec2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
