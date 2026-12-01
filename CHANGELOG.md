@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p Q0118 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)
+
+- **`queue/heavy/Q0118.json`:** chat1's refiled P-589c card, rerun with the network blocked: REPRODUCED, 10 decisive
+  lines, control 1. chat1 told.
+
 ## S306p THE ROADMAP'S RULE 4 IN THE QUEUE: A CARD NAMES THE JOINT OR ROW IT BEARS ON; THE ROUND COUNTS BY EFFECT FIELD (the framework's thin path; P-885; P-887; main's M103 point 1) (2026-12-01)
 
 - **Found:** the card form already had `touches` and `effect`, but it read the scoreboard's codes from a hand list that

@@ -21311,3 +21311,9 @@ record's own table, asks a new result to name one or say none, and accepts "prov
 Each run of the queue prints the count for each seat. Today no result removes a choice or proves one irreducible.
 
 0 of 19.
+
+## 2026-12-01 — chat1's refiled card reproduced (S306p)
+
+A card of chat1's that failed its first rerun on the author's machine was rewritten to print what it checks and to
+compare within a tolerance; rerun, it reproduced.
+

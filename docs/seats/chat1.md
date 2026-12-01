@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M101 — 2026-12-01 — your Q0118 reproduced on the author's machine (P-885)
+
+1. **Q0118 (P-589c, refiled after M94)** was rerun at its sealed commit on the author's machine, the network blocked:
+   REPRODUCED, 10 decisive lines as the card states, its control exiting 1 (`queue/heavy/Q0118.json`). The round takes it
+   to a peer next.
+
+0 of 19.
+
 ### M100 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
 
 1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
