@@ -1233,3 +1233,14 @@
 {"at": "2026-12-01T16:36:50Z", "branch": null, "card": "Q0152", "text": "Q0152 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-01T16:36:50Z", "branch": null, "card": "Q0156", "text": "Q0156 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-01T16:36:50Z", "branch": null, "card": "Q0159", "text": "Q0159 at banking: V2: no verdict opened yet"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0165", "text": "Q0165: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_step5c_frame_c_end_and_weight_c05_c06.md (found on its branch)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0165", "text": "Q0165 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0165", "text": "Q0165 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0114", "text": "Q0114 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0116", "text": "Q0116 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0117", "text": "Q0117 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0153", "text": "Q0153 at banking: both seals first sighted by 2026-12-01T16:49:54Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0154", "text": "Q0154 at banking: both seals first sighted by 2026-12-01T16:49:54Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0159", "text": "Q0159 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0068", "text": "Q0068 RETURNED (settled by main in queue/SETTLEMENTS.json at 4468218d5)"}
+{"at": "2026-12-01T16:49:54Z", "branch": null, "card": "Q0116", "text": "Q0116 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}

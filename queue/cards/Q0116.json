@@ -5,7 +5,7 @@
  "commit": "e53d0303ad97f8ebfbaf3bae6cc7904dde23ac7e",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_metaplectic_spin_tower_single_tick.md",
  "title": "Canonical metaplectic spin double cover tilde_G_k = G_k x_{S_4} 2O of the pure 3-adic Markoff tower: all-k 2O-vs-2T obstruction against H_3^+, single-tick Dirac-Lichnerowicz factorization D_sigma^2 = 3 I + T_cat, all-k McKean-Singer index [",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T16:49:54Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "46005242493cd8fa0f088cc65dd0e5df3017415e8ec54ca206157a8822522e5a"

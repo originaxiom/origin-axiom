@@ -5,7 +5,7 @@
  "commit": "191f0d5ad5819a2707a289d86302930fbaf6eeb3",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step7_dimension_gate_and_milne_cone_obstruction.md",
  "title": "Dimension-gate obstruction theorem and 4-of-6 warped-cone Einstein classification over hyperbolic 3-manifolds (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T16:49:54Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "16213e0ebf83c54ea29c3c6107d10c360e5dd1cc2dcc6bbb44a924c15f4c7e5e"

@@ -5,7 +5,7 @@
  "commit": "af612b14d8b35941f10f8194bf23efc648442078",
  "card_path": "relays/claims/CLAIM_2026-11-29_a2_leg5_weil_intertwiner_and_ratios.md",
  "title": "Explicit PSL(2, F_5) central-sum K_5 unitary intertwiner Leg(5) ~= H_{5,2}^even (+) H_{5,1}^even and exact SL(2, Z)-invariant Weierstrass/Siegel Weil-triplet ratios R_5^wp(omega_+) = 1/4 and R_5^wp(i) = 7/23 (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T16:49:54Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "c35b08fe2ccb2abad28cf7dc31eb8aa54ccb7ceb9aed983aa4ed527a2c54cd71"
