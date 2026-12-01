@@ -21459,3 +21459,8 @@ four-dimensional extension carries its own priced choices.
 The physical seat is away for now. agy, already named on step 3, leads it meanwhile, starting with the refile of its
 returned card, and agy-exp reads its work cold. The only peer of another family for the agy seats' cards was given an
 order for its ten offers, frame C's second computation first.
+
+## 2026-12-01 — Every seat has work (S306p)
+
+One seat had nothing owed. It takes the audit of the depth at which frame C is read at one point, the one joint no card
+audits on its own: each principle the record names is tested for whether it fixes that depth.

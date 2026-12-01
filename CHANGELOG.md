@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p AGY-002'S NEXT CARD: THE DEPTH, C10 (P-887) (2026-12-01)
+
+- **`docs/seats/agy-002.md` M86:** with its offers peered and its step 4 and 5 cards filed, agy-002 had nothing owed. It
+  takes the audit of frame C at one point's depth (C10, B1945): every principle the record names that could fix the
+  height is tested for whether it selects one. The result is C10 removed or irreducible over a stated class, with no
+  read-out value read.
+
 ## S306p STEP 3 LED BY AGY WHILE THE PHYSICAL SEAT IS AWAY; CHAT1'S PEER QUEUE ORDERED (P-887, P-885) (2026-12-01)
 
 - **`docs/seats/agy.md` M39:** the physical seat is away for now. agy, which the locked roadmap names on step 3, leads it
