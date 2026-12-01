@@ -1,0 +1,4 @@
+--plant M: exit 1; CONTROL: plants caught {'M': True}
+--plant N1: exit 1; CONTROL: plants caught {'N1': True}
+--plant N2: exit 1; CONTROL: plants caught {'N2': True}
+--plant N3: exit 1; CONTROL: plants caught {'N3': True}

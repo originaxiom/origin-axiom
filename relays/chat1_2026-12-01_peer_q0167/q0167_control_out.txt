@@ -1,0 +1,22 @@
+DECISIVE: M PEER_Q0116's script (M1-M6) rerun unchanged: verdict True False; output byte for byte its committed one False: False
+  G_2: 24 signed permutation matrices, determinants {1}, 24 distinct actions on the cube
+  k = 3: cosets 24; |K_k| 9; |N_k| 9; N_k elementary True, abelian True, by translations True; largest order in K_k 3
+  k = 4: cosets 24; |K_k| 81; |N_k| 81; N_k elementary False, abelian True, by translations False; largest order in K_k 9
+  k = 5: cosets 24; |K_k| 2187; |N_k| 243; N_k elementary False, abelian True, by translations False; largest order in K_k 27
+  k = 6 (sampled): 52488 points; 9 Schreier generators; orders {27: 11, 81: 89}; g^27 in N_6, of order 1 or 3, by translations, commuting: True
+DECISIVE: N1 the all-k argument at k = 2 to 6: G_2 = S_4 faithful on the cube; |K_k| = 9, 81, 2187, |N_k| = 9, 9, 27, N_k elementary abelian by translations, largest orders 3, 9, 27; k = 6 sampled: False
+  L_15: relations False; H_3^+- invariant True; the card's restrictions False; S^2 = -1, +1 True; H_3^+ irreducible True; image 24, projective 12, orders 2: 3, 3: 8
+  L'_15: relations True; H_3^+- invariant True; the card's restrictions True; S^2 = -1, +1 True; H_3^+ irreducible True; image 24, projective 12, orders 2: 3, 3: 8
+  Hom_{SL(2, Z)}(H_3^+-, tilde_B_j), mod 27 and 81, both Weil representations: dimensions [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; smallest singular value 2.180e-01
+DECISIVE: N2 the Weil matrices (relations, the card's restrictions, H_3^+ irreducible with projective image A_4) and Hom(H_3^+-, tilde_B_j) = 0 at mod 27, 81: False
+  tilde_B_{0,0}: Tr_q(Gamma) [1946, 1943, 1943]; kernels (n_+, n_-) by sector [(2, 0), (3, 0), (3, 0)]; index [2, 3, 3]
+  tilde_B_{0,1}: Tr_q(Gamma) [1946, 1943, 1943]; kernels (n_+, n_-) by sector [(8, 0), (7, 0), (9, 0)]; index [8, 7, 9]
+  tilde_B_{0,2}: Tr_q(Gamma) [1946, 1943, 1943]; kernels (n_+, n_-) by sector [(8, 0), (9, 0), (7, 0)]; index [8, 9, 7]
+  tilde_B_{1,0}: Tr_q(Gamma) [1943, 1946, 1943]; kernels (n_+, n_-) by sector [(3, 0), (2, 0), (3, 0)]; index [3, 2, 3]
+  tilde_B_{1,1}: Tr_q(Gamma) [1943, 1946, 1943]; kernels (n_+, n_-) by sector [(9, 0), (8, 0), (7, 0)]; index [9, 8, 7]
+  tilde_B_{1,2}: Tr_q(Gamma) [1943, 1946, 1943]; kernels (n_+, n_-) by sector [(7, 0), (8, 0), (9, 0)]; index [7, 8, 9]
+  tilde_B_{2,0}: Tr_q(Gamma) [1943, 1943, 1946]; kernels (n_+, n_-) by sector [(3, 0), (3, 0), (2, 0)]; index [3, 3, 2]
+  tilde_B_{2,1}: Tr_q(Gamma) [1943, 1943, 1946]; kernels (n_+, n_-) by sector [(7, 0), (9, 0), (8, 0)]; index [7, 9, 8]
+  tilde_B_{2,2}: Tr_q(Gamma) [1943, 1943, 1946]; kernels (n_+, n_-) by sector [(9, 0), (7, 0), (8, 0)]; index [9, 7, 8]
+DECISIVE: N3 the index n_+ - n_- = Tr_q(Gamma) = [2, -1, -1] at q = j on all nine mod-243 bundles; on tilde_B_{0,1} the kernels 3 + 4 (q = 1) and 4 + 5 (q = 2): False
+CONTROL: plants caught {'N3': True, 'M': True, 'N1': True, 'N2': True}
