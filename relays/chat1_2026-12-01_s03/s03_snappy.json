@@ -1,0 +1,3316 @@
+{
+ "snappy": "3.3.2",
+ "members": [
+  {
+   "name": "m003",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": true
+  },
+  {
+   "name": "m004",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": true
+  },
+  {
+   "name": "m006",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m007",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m009",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m010",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m011",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m015",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m016",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m017",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m019",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m022",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m023",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m026",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m027",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m029",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m030",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m032",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m033",
+   "homology": "Z/9 + Z",
+   "betti": 1,
+   "torsion": [
+    9
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m034",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m035",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m036",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m037",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m038",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m039",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m040",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m043",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m044",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m045",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m046",
+   "homology": "Z/10 + Z",
+   "betti": 1,
+   "torsion": [
+    10
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m047",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m049",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m052",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m053",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m054",
+   "homology": "Z/11 + Z",
+   "betti": 1,
+   "torsion": [
+    11
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m055",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m058",
+   "homology": "Z/11 + Z",
+   "betti": 1,
+   "torsion": [
+    11
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m059",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m060",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m061",
+   "homology": "Z/9 + Z",
+   "betti": 1,
+   "torsion": [
+    9
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m062",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m064",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m066",
+   "homology": "Z/11 + Z",
+   "betti": 1,
+   "torsion": [
+    11
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m067",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m069",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m070",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m071",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m072",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m073",
+   "homology": "Z/13 + Z",
+   "betti": 1,
+   "torsion": [
+    13
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m074",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m076",
+   "homology": "Z/13 + Z",
+   "betti": 1,
+   "torsion": [
+    13
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m077",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m078",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m079",
+   "homology": "Z/14 + Z",
+   "betti": 1,
+   "torsion": [
+    14
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m080",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m081",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m082",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m083",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m084",
+   "homology": "Z/12 + Z",
+   "betti": 1,
+   "torsion": [
+    12
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m085",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m087",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m089",
+   "homology": "Z/13 + Z",
+   "betti": 1,
+   "torsion": [
+    13
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m090",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m093",
+   "homology": "Z/15 + Z",
+   "betti": 1,
+   "torsion": [
+    15
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m094",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m095",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m096",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m098",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m099",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m100",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m102",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m103",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m104",
+   "homology": "Z/17 + Z",
+   "betti": 1,
+   "torsion": [
+    17
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m105",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m106",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m108",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m110",
+   "homology": "Z/18 + Z",
+   "betti": 1,
+   "torsion": [
+    18
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m111",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m112",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m113",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m115",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m116",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m117",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m118",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m119",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m120",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m121",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m122",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m123",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m125",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m129",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m130",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m135",
+   "homology": "Z/2 + Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    4
+   ],
+   "amphicheiral": true
+  },
+  {
+   "name": "m136",
+   "homology": "Z/2 + Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    2
+   ],
+   "amphicheiral": true
+  },
+  {
+   "name": "m137",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m139",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m140",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m141",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m142",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m143",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m144",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m145",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m146",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m147",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m148",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m149",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m150",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m151",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m154",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m155",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m157",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m159",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m160",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m161",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m162",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m163",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m164",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m165",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m166",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m167",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m168",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m169",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m170",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m171",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m172",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m173",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m175",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m178",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m179",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m180",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m181",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m182",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m183",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m184",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m185",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m186",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m188",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m189",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m190",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m191",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m192",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m193",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m194",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m195",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m196",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m197",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m198",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m199",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m200",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m201",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m202",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m203",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": true
+  },
+  {
+   "name": "m206",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": true
+  },
+  {
+   "name": "m207",
+   "homology": "Z/3 + Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3,
+    3
+   ],
+   "amphicheiral": true
+  },
+  {
+   "name": "m208",
+   "homology": "Z/10 + Z",
+   "betti": 1,
+   "torsion": [
+    10
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m209",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m210",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m211",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m212",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m213",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m214",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m215",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m216",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m217",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m218",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m219",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m220",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m221",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m222",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m223",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m224",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m225",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m227",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m228",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m229",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m230",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m231",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m232",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m233",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m234",
+   "homology": "Z/10 + Z",
+   "betti": 1,
+   "torsion": [
+    10
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m235",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m236",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m238",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m239",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m240",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m241",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m242",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m243",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m244",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m246",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m247",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m248",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m249",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m250",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m251",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m252",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m253",
+   "homology": "Z/9 + Z",
+   "betti": 1,
+   "torsion": [
+    9
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m255",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m256",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m257",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m258",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m259",
+   "homology": "Z/9 + Z",
+   "betti": 1,
+   "torsion": [
+    9
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m260",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m261",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m262",
+   "homology": "Z/10 + Z",
+   "betti": 1,
+   "torsion": [
+    10
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m263",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m266",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m267",
+   "homology": "Z/7 + Z",
+   "betti": 1,
+   "torsion": [
+    7
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m269",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m270",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m271",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m272",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m273",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m275",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m276",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m277",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m278",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m279",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m280",
+   "homology": "Z/11 + Z",
+   "betti": 1,
+   "torsion": [
+    11
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m281",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m282",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m284",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m285",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m286",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m287",
+   "homology": "Z/11 + Z",
+   "betti": 1,
+   "torsion": [
+    11
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m288",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m289",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m290",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m291",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m292",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m293",
+   "homology": "Z/10 + Z",
+   "betti": 1,
+   "torsion": [
+    10
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m294",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m295",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m296",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m297",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m299",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m300",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m302",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m303",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m304",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m305",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m306",
+   "homology": "Z/2 + Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m307",
+   "homology": "Z/2 + Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    4
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m310",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m312",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m316",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m318",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m319",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m320",
+   "homology": "Z/10 + Z",
+   "betti": 1,
+   "torsion": [
+    10
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m322",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m326",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m328",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m329",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m335",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m336",
+   "homology": "Z/10 + Z",
+   "betti": 1,
+   "torsion": [
+    10
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m337",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m338",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m339",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m340",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m342",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m343",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m345",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m346",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m349",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m350",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m351",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m352",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m356",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m357",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m358",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m359",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m360",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m361",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m363",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m364",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m366",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m367",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m368",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m369",
+   "homology": "Z/12 + Z",
+   "betti": 1,
+   "torsion": [
+    12
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m370",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m371",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m372",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m373",
+   "homology": "Z/3 + Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3,
+    3
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m374",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m376",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m378",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m385",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m388",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m389",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m390",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m391",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m392",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m393",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m395",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m397",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m400",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m401",
+   "homology": "Z/13 + Z",
+   "betti": 1,
+   "torsion": [
+    13
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m402",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m403",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": false
+  },
+  {
+   "name": "m410",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m412",
+   "homology": "Z/2 + Z + Z",
+   "betti": 2,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": false
+  },
+  {
+   "name": "m000",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m001",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m002",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m005",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m008",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m012",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m013",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m014",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m018",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m020",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m021",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m024",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m025",
+   "homology": "Z/2 + Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m028",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m031",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m041",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m042",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m048",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m050",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m051",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m056",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m057",
+   "homology": "Z/5 + Z",
+   "betti": 1,
+   "torsion": [
+    5
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m063",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m065",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m068",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m075",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m086",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m088",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m091",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m092",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m097",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m101",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m107",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m109",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m114",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m124",
+   "homology": "Z/2 + Z + Z",
+   "betti": 2,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m126",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m127",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m128",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m131",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m132",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m133",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m134",
+   "homology": "Z/2 + Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m138",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m152",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m153",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m156",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m158",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m174",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m176",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m177",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m187",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m204",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m205",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m226",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m237",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m245",
+   "homology": "Z/2 + Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m254",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m264",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m265",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m268",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m274",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m283",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m298",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m301",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m308",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m309",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m311",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m313",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m314",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m315",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m317",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m321",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m323",
+   "homology": "Z/2 + Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m324",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m325",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m327",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m330",
+   "homology": "Z/9 + Z",
+   "betti": 1,
+   "torsion": [
+    9
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m331",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m332",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m333",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m334",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m341",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m344",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m347",
+   "homology": "Z/3 + Z",
+   "betti": 1,
+   "torsion": [
+    3
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m348",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m353",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m354",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m355",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m362",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m365",
+   "homology": "Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m375",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m377",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m379",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m380",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m381",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m382",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m383",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m384",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m386",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m387",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m394",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m396",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m398",
+   "homology": "Z/2 + Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m399",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m404",
+   "homology": "Z",
+   "betti": 1,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m405",
+   "homology": "Z + Z",
+   "betti": 2,
+   "torsion": [],
+   "amphicheiral": null
+  },
+  {
+   "name": "m406",
+   "homology": "Z/8 + Z",
+   "betti": 1,
+   "torsion": [
+    8
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m407",
+   "homology": "Z/11 + Z",
+   "betti": 1,
+   "torsion": [
+    11
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m408",
+   "homology": "Z/2 + Z/4 + Z",
+   "betti": 1,
+   "torsion": [
+    2,
+    4
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m409",
+   "homology": "Z/2 + Z + Z",
+   "betti": 2,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m411",
+   "homology": "Z/6 + Z",
+   "betti": 1,
+   "torsion": [
+    6
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m413",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  },
+  {
+   "name": "m414",
+   "homology": "Z/2 + Z",
+   "betti": 1,
+   "torsion": [
+    2
+   ],
+   "amphicheiral": null
+  }
+ ]
+}
