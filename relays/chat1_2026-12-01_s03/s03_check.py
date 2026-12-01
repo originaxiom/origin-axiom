@@ -9,9 +9,10 @@ work. On D1 and D2, S02's "orientable" already does (A96). Whether S03 does the 
   and that of LP (m000)".
 
 INPUT. Row 1's census as sealed and run (relays/chat1_2026-11-29_row1_census/: census.py and out/, A94, A96, the card
-Q0119), imported here as a module with its output suppressed, so every ordering, member, built-in restriction,
-ranking and tie rule is the census's own. And s03_snappy.json (s03_extract.py, this seat's SnapPy 3.3.2 import, hash
-pinned below): every C5 member's H_1 and, when orientable, SnapPy's amphicheirality.
+Q0119; from run 4 its refile, relays/chat1_2026-12-01_row1_refile/census2.py), imported here as a module with its
+output suppressed, so every ordering, member, built-in restriction, ranking and tie rule is the census's own. And
+s03_snappy.json (s03_extract.py, this seat's SnapPy 3.3.2 import, hash pinned below): every C5 member's H_1 and, when
+orientable, SnapPy's amphicheirality.
 
 S03 ON A MEMBER, this seat's reading of "the act's first homology torsion-free": the member's object (a 3-manifold)
 has torsion-free H_1. On a C5 object: SnapPy's H_1 (the import). On a torus bundle outside C5: H_1 = Z + coker(A - I),
@@ -56,7 +57,12 @@ determinant 1 (one line); nothing else changed. Run 3: main's rerun refuses impo
 modules, so census.py is copied beside this script as census_copy.py, changed in two places only (OUT, its data
 folder, pointed at the census's own out/; its final exit made to run only as a script), and imported by name;
 nothing else changed. Run 3's script was tried once before its commit, to see the import work; that try printed
-run 2's decisive lines.
+run 2's decisive lines. Run 4 (the refile on main's M104, refiling Q0162): the census imported is the refiled one,
+census2.py (run 5's census.py reading main's frozen inputs through SHA-256 pins, with the dates rescanned over full
+history), copied beside this script as census2_copy.py with two changes only (the dates file's folder; its final
+exit only as a script) and imported by name in place of census_copy.py; nothing else changed. The census's
+orderings, members and ranks are run 5's and this script reads none of its dates, so run 4's decisive lines are
+expected to equal run 3's.
 """
 import contextlib
 import hashlib
@@ -74,11 +80,12 @@ ARGV = list(sys.argv)
 
 
 def load_census():
-    """census.py, copied beside this script as census_copy.py with two changes (its data folder; its final exit only
-    as a script), since main's rerun imports only sibling modules and refuses importlib (run 3)"""
+    """the refiled census, census2.py, copied beside this script as census2_copy.py with two changes (its dates
+    file's folder; its final exit only as a script), since main's rerun imports only sibling modules and refuses
+    importlib (run 3; the refiled census from run 4)"""
     sys.argv = ["census.py"]
     with contextlib.redirect_stdout(io.StringIO()):
-        import census_copy as mod
+        import census2_copy as mod
     sys.argv = ARGV
     return mod
 
