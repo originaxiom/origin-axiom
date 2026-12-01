@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p THE COUNT BY EFFECT FIELD AS A FILE: queue/EFFECTS.json, WRITTEN BY EACH ROUND (the framework's thin path; P-885; P-887; main's M110 point 4) (2026-12-01)
+
+- **Asked (M110):** the round writes the rule-4 effects count to the queue's branch at `queue/EFFECTS.json` (per seat, its
+  cards by the first word of `effect`, the banked ones marked, how many bear on a joint or row); the record job accepts it;
+  step 1's ledger cites it.
+- **Now:** the round's `write` writes `EFFECTS.json` beside the cards' copies, from those copies, sorted and with no
+  time in it, so a round that changes nothing writes the same bytes; it stands in the round's manifest, which is what the
+  record job checks, so the record job accepts it with no change to the workflow. `effects.as_json` gives its form, and
+  `effects.py --json` prints it. The count draft (`relays/THE_COUNT_2026-11-30_DRAFT.md`) cites it in a dated section.
+- **The tests:** `tests/test_queue_effects_file_m110.py`, four. Each of four changes fails one.
+
 ## S306p THE CUSP DEPTH IS C10, A JOINT OF FRAME C AT ONE POINT ONLY (P-887; main's M110 point 3) (2026-12-01)
 
 - **Asked (M110):** the depth gets a code, C10, "the cusp depth (B1945)", CHOSEN, register B1945, of frame C at one point

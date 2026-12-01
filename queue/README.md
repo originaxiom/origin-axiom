@@ -116,7 +116,9 @@ filed after the rule landed on main is returned at intake when its `touches` nam
 before keep the form they were filed under. `effect` may say "irreducible", for a card that proves a named joint or row
 irreducible. Each round prints, before its last line, the count by effect field by seat, the banked cards in brackets,
 and a line for each seat none of whose cards bears on a joint or row, for main to ask the author whether that line of
-work pauses; `python3 scripts/queue/effects.py --queue-dir DIR` prints the same from the queue's folder.
+work pauses; `python3 scripts/queue/effects.py --queue-dir DIR` prints the same from the queue's folder. [2026-12-01,
+main's M110: each round also writes the count to the queue's branch as `queue/EFFECTS.json`, which the record job accepts
+as a file the round wrote, and the ledger of the roadmap's step 1 cites; `--json` prints it so.]
 
 ## The card's text on the queue's branch (main's M101)
 

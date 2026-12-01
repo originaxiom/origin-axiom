@@ -15,10 +15,11 @@ and so bears on a row.
 Left out: withdrawn cards, cards returned at intake (their form or custody failed, so what they say was never taken), and
 a card refiled by a later card that is itself counted (the refile is counted in its place). A card whose text cannot be read is counted apart.
 
-Each round prints the count before its last line; the command prints it from the queue's folder, reading each card's
-text from its copy there (main's M101):
+Each round prints the count before its last line, and writes it to the queue's branch as `queue/EFFECTS.json` (main's
+M110: the ledger of the roadmap's step 1 cites that file). The command prints it from the queue's folder, reading each
+card's text from its copy there (main's M101), as lines or, with --json, as the file is written:
 
-    python3 scripts/queue/effects.py --queue-dir DIR
+    python3 scripts/queue/effects.py --queue-dir DIR [--json]
 Exit 0."""
 import collections
 import importlib.util
@@ -102,6 +103,31 @@ def lines(table):
     return out
 
 
+FILE = "EFFECTS.json"
+
+
+def as_json(table):
+    """(main's M110) the count as queue/EFFECTS.json holds it: per seat, its cards by the first word of `effect`, the
+    banked ones (VERIFIED) apart, how many bear on a joint or row, and the cards whose text could not be read; and the
+    totals"""
+    seats, effects, banked = {}, collections.Counter(), collections.Counter()
+    for seat in sorted(table):
+        row = table[seat]
+        effects.update(row["effects"])
+        banked.update(row["banked"])
+        seats[seat] = {"cards": row["cards"], "effects": {w: row["effects"][w] for w in COLUMNS if row["effects"][w]},
+                       "banked": {w: row["banked"][w] for w in COLUMNS if row["banked"][w]},
+                       "bear_on_a_joint_or_row": row["bear"], "unread": list(row["unread"])}
+    return {"note": "the count by effect field (the roadmap's rule 4; main's M103 and M110), written by each round: per "
+                    "seat, its cards by the first word of their effect, the banked (VERIFIED) apart, and how many bear on "
+                    "a joint or row; withdrawn cards, cards returned at intake and cards refiled by a counted card are "
+                    "left out. scripts/queue/effects.py",
+            "total": {"cards": sum(r["cards"] for r in table.values()), "seats": len(table),
+                      "effects": {w: effects[w] for w in COLUMNS if effects[w]},
+                      "banked": {w: banked[w] for w in COLUMNS if banked[w]}},
+            "seats": seats}
+
+
 def read_dir(qdir):
     """(cards, texts) from the queue's folder: its records and the copies of the cards' texts (main's M101)"""
     import json
@@ -124,6 +150,10 @@ def main(argv):
         print(__doc__)
         return 1
     cards, texts = read_dir(argv[argv.index("--queue-dir") + 1])
+    if "--json" in argv:                               # main's M110: as queue/EFFECTS.json holds it
+        import json
+        print(json.dumps(as_json(count(cards, texts)), indent=1, sort_keys=True))
+        return 0
     for line in lines(count(cards, texts)):
         print(line)
     return 0

@@ -21479,3 +21479,11 @@ reading over the whole keeps its twelve choices and the reading at one point has
 in the whole.
 
 0 of 19.
+
+## 2026-12-01 — The count of what each result does is now kept as a file (S306p)
+
+**What happened.** The queue's count of results by what each does to the open choices, until now printed in each run's
+report, is now also written as a file the queue keeps with its record, so the ledger of the roadmap's first step can
+cite it.
+
+0 of 19.

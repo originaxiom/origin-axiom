@@ -950,6 +950,11 @@ def write(qdir, cards, log_text, attached, before=None, notices=None, root=None)
             text = None if f.exists() else _card_text(root, rec)
             if text is not None and hashlib.sha256(text.encode("utf-8")).hexdigest() == rec.get("claim_sha256"):
                 f.write_text(text, encoding="utf-8")
+    if root is not None:                                     # main's M110: the count by effect field, as a file
+        texts = {cid: (qdir / CLAIMS / ("%s.md" % cid)).read_text(encoding="utf-8")
+                 if (qdir / CLAIMS / ("%s.md" % cid)).is_file() else None for cid in cards}
+        (qdir / EF.FILE).write_text(json.dumps(EF.as_json(EF.count(cards, texts)), indent=1, sort_keys=True,
+                                               ensure_ascii=False) + "\n", encoding="utf-8")
     if notices is not None:                                  # main's M87 D
         (qdir / NOTICES).write_text(notices, encoding="utf-8")
     written = {k: v for k, v in snapshot(qdir).items() if k != MANIFEST}
