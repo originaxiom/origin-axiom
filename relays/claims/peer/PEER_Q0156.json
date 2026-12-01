@@ -1,0 +1,22 @@
+{
+ "card": "Q0156",
+ "card_commit": "787d3f29894ee224c230e59418cdad0d65566774",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0156/q0156_check.py",
+  "sha256": "4998b43226ae961f",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0156/q0156_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0156/q0156_check.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "93cb8e584ad7bfb6"
+ },
+ "note": "Recomputed in other code (exact F_25, BD_5, SL(2, F_3), S_3 x Z_3; B704 numerically, 60 digits; flint) from the card's definitions. All six parts hold. V0: d^2 = 2 gives a field, Fr = x^5 fixes F_5, w has two roots off F_5. V1: |SL(2, F_25)| = 15,600, perfect, -I a Q_8 commutator; |BD_5| = 20, BD_5^ab = Z/4; |G_E8| = 156,000, |Z| = 2, |G_E8'| = 78,000, |G_E8^ab| = 2, (I, j^2) in G_E8'. V2: kappa kept by L, R, P at all 15,625 points; 25 leaves; L-and-R fixed points (0, 0, 0), (2, 2, 2); P maps each orbit onto itself. V3: cusp leaf 701, orbits [600, 60, 40, 1], lifts generating groups of order 15,600, 240 (perfect derived subgroup of 120), 120 (perfect), 8 (nonabelian); Q_8 and 2I.2 follow, SL(2, F_25) having one involution; all lifts are conjugate (tr[A, B] = -2 != 2); Fix counts as the card's; both Riley triples in the 600-orbit, <u, v> = SL(2, F_25). V4: Q_3 <-> BD_5 images {1, 2} both ways; |Hom(2T, BD_5)| = 1; v_3 1 and 2. V5: both polynomials are their conjugates' products and irreducible. Read by Euler's criterion the Kronecker clause holds by construction; the test with content is that mod each p <= 97 where the octic is squarefree (all but 7, 47) its factor degrees are 1 or 2 as the three symbols say. Beyond the card: 53 orbits on the variety; the Riley traces (4 + 3d, 4 + 3d, 2d), (4 + 2d, 4 + 2d, 3d); 240 and 120 embeddings of BD_5 and 2T in SL(2, F_5); that factor test. The 3 x 3 Hom/Surj table is recomputed, not compared (not in the card's visible text). Not checked: the explicit embeddings (existence only), B704's banked text, B1983, P-374, P-876, P-882, 'already on main', the card's script, controls, seals. Each plant fails alone; control exits 1. Known before: PEER_Q0051 and V-LISTEN of 2026-11-25 (the law #X_kappa, at primes, giving the leaf sizes and 701; L, R as here), Q0064, Q0081 (L, R); Q0019, Q0137, Q0139, Q0146, Q0157 (F_25, BD_5, 2T); the card via the mask. Q0142, Q0048 never read (names seen in notices, two cards). The card's seat is fam3."
+}
