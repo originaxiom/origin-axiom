@@ -1,4 +1,4 @@
-# CLAIM CARD — The root (roadmap step 1): with S02's "orientable", S03 (H_1 torsion-free) does the knot complement's work on D1, D2, D5, M1, M2, M3 and M5, not on M6 (two two-cusped members tie), and D4 is undecided on its literature surfaces
+# CLAIM CARD — The root (roadmap step 1): with S02's "orientable", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 "orientable" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and is no post hoc (m203)
 
 - card id: new
 - seat code: fam1-v1-unset-03
@@ -8,10 +8,12 @@
 - effect: conditions — P-886 and P-887's root entry. On row 1's census (Q0119's thirteen orderings, ranking and tie
   rule, unchanged), with "orientable" and S03 ("the act's first homology torsion-free", read as: the member's
   3-manifold has torsion-free H_1) in place of "a knot complement in S^3", m004 is first and alone on D1, D2, D5, M1,
-  M2, M3 and M5; not on M6, where m202 and m203 (two cusps, H_1 = Z + Z, |d_K| = 3) tie with it; on D4 it is first
-  and alone if the two literature surfaces' mapping tori are dropped and not if they are kept (their H_1 is not
-  computed here); on M4 and M8 the question is moot (every member is a knot complement); D3 and M7 stay unrescued.
-  So the restriction is inside S02 and S03 on those seven orderings only. S03 on the census's hyperbolic torus
+  M2, M3 and M5 (on D1 and D2 "orientable" alone does it); not on M6, where m202 and m203 (two cusps, H_1 = Z + Z,
+  |d_K| = 3) tie with it; on D4 the run, by its pre-registered rule, printed "undecided" (first and alone with both
+  literature surfaces dropped, not with both kept); post hoc, the four-punctured sphere's phi^2 member alone decides
+  it: its mapping torus is m203 (SnapPy, s03_posthoc_d4.py), H_1 = Z + Z, which S03 keeps and which ties m004, so D4
+  is no; on M4 and M8 the question is moot (every member is a knot complement); D3 and M7 stay unrescued. So the
+  restriction is inside S02 and S03 on those seven orderings only. S03 on the census's hyperbolic torus
   bundles selects exactly the classes of LR (m004) and LP (m000), as its own text says
 - scope: frame: none (SnapPy 3.3.2's census and tables through Q0119's data, and this seat's SnapPy import of C5's
   H_1); object: m004's place under Q0119's orderings with "orientable" and S03; reach: class; hypotheses: Q0119's
@@ -47,8 +49,11 @@
   so held m003 beside m004; the selection tested was already exactly {m000, m004}; run 2 keeps the sign (one line),
   nothing else changed, the other fifteen decisive lines identical. Run 3 imports the census as a sibling copy, since
   main's rerun refuses importlib; it was tried once before its commit (the same decisive lines); all three runs print
-  the same lines but K2's in run 1. Reported, not judged: S03 without "orientable"
+  the same decisive lines but K2's in run 1 (whose verdict line and exit differ accordingly). The control's plants
+  test K1 and K2 only, not the outcome function. Reported, not judged: S03 without "orientable"
   leaves m000 first on D1, D2, D4, M1, M2, M3 and M5. Post hoc (s03_posthoc.py, its knot amphicheirality from
   s03_posthoc_extract.py): with S02 read whole (orientable and amphicheiral, by SnapPy), M7 is rescued (m004 alone);
-  M6 is not (m203 is amphicheiral); D3 is not (K10a103, amphicheiral, has a smaller Mahler measure than m004). This
+  M6 is not (m203 is amphicheiral); D3 is not (K10a103, amphicheiral, has a smaller Mahler measure than m004); D4 is
+  not (m203 again). Of D4's genus-two member, the cold referee found that of the minimum's two signs one gives H_1 = Z
+  and the other Z + Z/3 (not computed here; D4 is decided by m203 either way). This
   seat is not blind to the mass ratios (W-L1); nothing here uses them
