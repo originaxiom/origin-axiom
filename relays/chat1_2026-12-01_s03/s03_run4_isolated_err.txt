@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "relays/chat1_2026-12-01_s03/s03_check.py", line 93, in <module>
+    C = load_census()
+  File "relays/chat1_2026-12-01_s03/s03_check.py", line 88, in load_census
+    import census2_copy as mod
+ModuleNotFoundError: No module named 'census2_copy'
