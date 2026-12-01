@@ -1,0 +1,400 @@
+From c271a29b77ef0a39c1c7dc1fab491d15a22521bc Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 22:43:09 +0000
+Subject: [PATCH 1/3] S306p the cusp depth is C10, a joint of frame C at one
+ point only (P-887; main's M110 point 3)
+
+The scoreboard's frame C gains an at_one_point part holding C10, "the cusp depth (B1945)", CHOSEN, register B1945. The
+scoreboard's check refuses a joint at one point that is also the frame's own, counts frame C at twelve on the whole and
+thirteen at one point, and its headline and page say so; the card form reads C10; the count draft cites it. Five tests,
+four failing on main's code; each of five changes fails one.
+---
+ CHANGELOG.md                         | 13 ++++++
+ PROGRESS_LOG.md                      |  9 ++++
+ docs/CLAIM_CARD.md                   |  2 +-
+ docs/TOTAL_INPUTS_SCOREBOARD.md      |  8 +++-
+ docs/total_inputs_scoreboard.json    | 24 ++++++++++-
+ docs/views/CONTEXT_RECOVERY.md       |  2 +-
+ docs/views/THE_SPINE.md              |  3 +-
+ relays/THE_COUNT_2026-11-30_DRAFT.md |  2 +-
+ scripts/checks/inputs_scoreboard.py  | 40 ++++++++++++++++--
+ scripts/queue/card_form.py           |  8 +++-
+ tests/test_queue_rule4_effects.py    |  5 ++-
+ tests/test_scoreboard_depth_m110.py  | 61 ++++++++++++++++++++++++++++
+ 12 files changed, 164 insertions(+), 13 deletions(-)
+ create mode 100644 tests/test_scoreboard_depth_m110.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 96fd35a74..57db761c9 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,18 @@
+ # Changelog
+ 
++## S306p THE CUSP DEPTH IS C10, A JOINT OF FRAME C AT ONE POINT ONLY (P-887; main's M110 point 3) (2026-12-01)
++
++- **Asked (M110):** the depth gets a code, C10, "the cusp depth (B1945)", CHOSEN, register B1945, of frame C at one point
++  only: frame C on the whole stays at twelve joints, at one point thirteen; the scoreboard, its check and its page say
++  so, the rule-4 form reads C10, and a test fails if C10 is ever counted in frame C on the whole.
++- **Now:** `docs/total_inputs_scoreboard.json` gives frame C an `at_one_point` part holding C10 (feeding the frame's seven
++  claimed rows). `scripts/checks/inputs_scoreboard.py` refuses a joint at one point that is also a joint of the frame,
++  counts the frame at one point (12 on the whole, 13 at one point), says so in its headline, and renders it on
++  `docs/TOTAL_INPUTS_SCOREBOARD.md`; its selftest plants C10 on the whole. The card form reads a frame's joints at one
++  point as codes. The count draft's row for frame C at one point cites C10.
++- **The tests:** `tests/test_scoreboard_depth_m110.py`, five; four failed on main's code. Each of five changes fails one.
++  M103's test of a joint the scoreboard adds now adds C11, with a dated note.
++
+ ## S306p STEP 3 LED BY AGY WHILE THE PHYSICAL SEAT IS AWAY; CHAT1'S PEER QUEUE ORDERED (P-887, P-885) (2026-12-01)
+ 
+ - **`docs/seats/agy.md` M39:** the physical seat is away for now. agy, which the locked roadmap names on step 3, leads it
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 983383859..d4fea1f5c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21459,3 +21459,12 @@
+ The physical seat is away for now. agy, already named on step 3, leads it meanwhile, starting with the refile of its
+ returned card, and agy-exp reads its work cold. The only peer of another family for the agy seats' cards was given an
+ order for its ten offers, frame C's second computation first.
++
++## 2026-12-01 — The cusp depth now has its own entry in the table of choices (S306p)
++
++**What happened.** The table that lists every choice each reading of the object makes now names the depth at which a
++single point of the cusp is read, as a choice of its own. It counts only when the reading is taken at one point, so the
++reading over the whole keeps its twelve choices and the reading at one point has thirteen; the table refuses to count it
++in the whole.
++
++0 of 19.
+diff --git a/docs/CLAIM_CARD.md b/docs/CLAIM_CARD.md
+index b4719ec0a..a87f87f55 100644
+--- a/docs/CLAIM_CARD.md
++++ b/docs/CLAIM_CARD.md
+@@ -17,7 +17,7 @@
+   unset; never a name>
+ - seat, branch, commit: <the seat code>, <the branch>, <the full 40-hex commit>
+ - kind: theorem | computation | prediction | identification | negative
+-- touches: <codes from docs/TOTAL_INPUTS_SCOREBOARD.md (A01 to A12, C01 to C09, F1 to F4, S01 to S03, LAMBDA),
++- touches: <codes from docs/TOTAL_INPUTS_SCOREBOARD.md (A01 to A12, C01 to C10, F1 to F4, S01 to S03, LAMBDA),
+   identification rows (I-n), register rows (P-n), or one of the 19 parameters by name; or none>
+ - effect: removes | irreducible | conditions | adds | supports | refutes — <on which code>; none when it touches none
+ - scope: frame: <the frame>; object: <the object>; reach: single | class | general; hypotheses: <each, or none>
+diff --git a/docs/TOTAL_INPUTS_SCOREBOARD.md b/docs/TOTAL_INPUTS_SCOREBOARD.md
+index 725be7cd0..fe44dd7b4 100644
+--- a/docs/TOTAL_INPUTS_SCOREBOARD.md
++++ b/docs/TOTAL_INPUTS_SCOREBOARD.md
+@@ -4,7 +4,7 @@
+ 
+ **The rule.** the owner's ruling of 2026-10-29 (P-418): a total-inputs scoreboard beside '0 of 19' -- the 19, the identification price, and each frame's counted choices; progress = the totals falling. The owner, 2026-11-04 (P-661): a complete picture with its borrowed joints named, so the joints can be earned later.
+ 
+-**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]
++**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added)
+ 
+ A joint is EARNED only if a banked theorem or law on main supplies it (FORCED-BY-MAIN, or VERIFIED-BY-MAIN for an exact identity checked but not proved); every other joint is BORROWED: CHOSEN, FITTED, MEASURED-INPUT, ANSATZ, FORCED-CLAIMED (a seat's word), REFUTED or UNKNOWN. A joint counts once however many rows it feeds. Progress means the borrowed totals fall.
+ 
+@@ -139,6 +139,12 @@
+ | C08 | one coupling for all sectors (no tau and no line: B1928) | CHOSEN | 7 | | P-555 | as frame A's A11 without its tau and line |
+ | C09 | the scale: tree level, no running | CHOSEN | 7 | |  | as frame A's A12 |
+ 
++**At one point: 13 borrowed joints**, the frame's on the whole and these (frame C at one point: the read-out taken at one point of the cusp, at a depth (B1945; main's M110, 2026-12-01)):
++
++| id | joint | type | rows fed | register | basis |
++|---|---|---|---|---|---|
++| C10 | the cusp depth (B1945) | CHOSEN | 7 | B1945 | the point is read at a depth in the cusp, and nothing in the frame fixes it (B1945, under B1992's type constraint); it is a joint of the frame at one point only, never of the frame on the whole (main's M110) |
++
+ Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12; m_d/m_s 12; m_s/m_b 12; |V_us| 12; |V_cb| 12; |V_ub| 12.
+ 
+ **The joints to earn first (by rows released):** C01 the measure over histories: every move equally likely, each thread weighted by its length (P-845's condition) (chosen, 7 rows); C02 the line class of order 5: the ground's frustrated level (chosen, 7 rows); C03 the Higgs direction: the frame's covariant triplet (chosen, 7 rows); C04 the Higgs reading (S~, S, S): its global bit (chosen, 7 rows); C05 the end: B1667's horocycle of length 2, read point by point (chosen, 7 rows); C06 the channel weights sqrt(2 pi L + c_s) at that end (chosen, 7 rows); C07 the generations' metric H = I (chosen, 7 rows); C08 one coupling for all sectors (no tau and no line: B1928) (chosen, 7 rows).
+diff --git a/docs/total_inputs_scoreboard.json b/docs/total_inputs_scoreboard.json
+index 0276044a4..e15ca3eff 100644
+--- a/docs/total_inputs_scoreboard.json
++++ b/docs/total_inputs_scoreboard.json
+@@ -1468,7 +1468,29 @@
+      "same_as": ""
+     }
+    ],
+-   "status": "a structural frame, no value claimed (2026-11-14): no FITTED input; tau and the line are not inputs of it (B1928 PROVED); its values are computed (B1928's integral, in the json only) and NOT sealed; the canonical end's numbers are owed a second computation (agy-002's A2-CANON) before any seal. The lepton rows are not claimed: at level 5 the lepton coupling is the down coupling transposed (six times the hypercharge mod 5 is constant on SU(5)'s multiplets), minimal SU(5)'s relation, which the record already notes the measured Georgi-Jarlskog split forbids (B1839's arc, CHANGELOG); a level or structure separating them is owed (P-845). J's sign is not claimed: the tick involution flips it (agy-002's A2-OWN1), so it needs the hand. [2026-11-14, later: the values are committed and sealed (B1932) before their second computations, a corrected file to be sealed beside them if one disagrees; the run waits until every option has an agreeing second computation; the move-count options have one (B1937)] [2026-11-15: READ under the sealed rule (B1944): FAIL in every option, best chi2_7 6 679 against the sealed rule's threshold (B1944), the worst claimed row off by a factor of 3 314 or more; PROVISIONAL until its second computation (SM-C15); the frame's average has no hierarchy steep enough]"
++   "status": "a structural frame, no value claimed (2026-11-14): no FITTED input; tau and the line are not inputs of it (B1928 PROVED); its values are computed (B1928's integral, in the json only) and NOT sealed; the canonical end's numbers are owed a second computation (agy-002's A2-CANON) before any seal. The lepton rows are not claimed: at level 5 the lepton coupling is the down coupling transposed (six times the hypercharge mod 5 is constant on SU(5)'s multiplets), minimal SU(5)'s relation, which the record already notes the measured Georgi-Jarlskog split forbids (B1839's arc, CHANGELOG); a level or structure separating them is owed (P-845). J's sign is not claimed: the tick involution flips it (agy-002's A2-OWN1), so it needs the hand. [2026-11-14, later: the values are committed and sealed (B1932) before their second computations, a corrected file to be sealed beside them if one disagrees; the run waits until every option has an agreeing second computation; the move-count options have one (B1937)] [2026-11-15: READ under the sealed rule (B1944): FAIL in every option, best chi2_7 6 679 against the sealed rule's threshold (B1944), the worst claimed row off by a factor of 3 314 or more; PROVISIONAL until its second computation (SM-C15); the frame's average has no hierarchy steep enough]",
++   "at_one_point": {
++    "name": "frame C at one point: the read-out taken at one point of the cusp, at a depth (B1945; main's M110, 2026-12-01)",
++    "joints": [
++     {
++      "id": "C10",
++      "name": "the cusp depth (B1945)",
++      "type": "CHOSEN",
++      "basis": "the point is read at a depth in the cusp, and nothing in the frame fixes it (B1945, under B1992's type constraint); it is a joint of the frame at one point only, never of the frame on the whole (main's M110)",
++      "feeds": [
++       1,
++       2,
++       3,
++       4,
++       7,
++       8,
++       9
++      ],
++      "register": "B1945",
++      "same_as": ""
++     }
++    ]
++   }
+   }
+  }
+ }
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index b2653749f..e5b19dc40 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE CUSP DEPTH IS C10, A JOINT OF FRAME C AT ONE POINT ONLY (P-887; main's M110 point 3) (2026-12-01)”
+ - “S306p STEP 3 LED BY AGY WHILE THE PHYSICAL SEAT IS AWAY; CHAT1'S PEER QUEUE ORDERED (P-887, P-885) (2026-12-01)”
+ - “S306p NINETEEN CARDS ROUTED TO SM3; MAIN'S WORD TO SM, CHAT1 AND THE BUILDER (P-885, P-887) (2026-12-01)”
+ - “S306p MAIN'S OLD SPLIT CARD Q0006 WITHDRAWN (P-885) (2026-12-01)”
+@@ -60,7 +61,6 @@
+ - “S306p Q0166'S HEAVY RERUN LANDED (P-885) (2026-12-01)”
+ - “S306p ROW 1'S CENSUS DATA FROZEN ON MAIN (P-885, P-886; roadmap step 1) (2026-12-01)”
+ - “S306p Q0146 (ROADMAP STEP 4) SETTLED RETURNED FOR ONE CONVENTION (P-885) (2026-12-01)”
+-- “S306p MAIN'S Q0121 WITHDRAWN AND REFILED WITH ITS DEFINITIONS WRITTEN IN (P-885) (2026-12-01)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 1ec561836..9ff8d5c1a 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1597 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1598 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1993,4 +1993,5 @@
+ - — `test_queue_peer_post_hoc_m106.py` 
+ - — `test_queue_residual_m107.py` 
+ - — `test_queue_rule4_effects.py` 
++- — `test_scoreboard_depth_m110.py` 
+ - — `test_seat_listener_routes_m104.py` 
+diff --git a/relays/THE_COUNT_2026-11-30_DRAFT.md b/relays/THE_COUNT_2026-11-30_DRAFT.md
+index cd8910f30..099194a0a 100644
+--- a/relays/THE_COUNT_2026-11-30_DRAFT.md
++++ b/relays/THE_COUNT_2026-11-30_DRAFT.md
+@@ -29,7 +29,7 @@
+ | ledger | what | count | evidence |
+ |---|---|---|---|
+ | frame C on the whole | C01 to C09, S02, S03 chosen; S01 an ansatz | 12 | the scoreboard |
+-| frame C at one point | the above, and the cusp depth | 13 | B1945 |
++| frame C at one point | the above, and the cusp depth (C10; the scoreboard counts it at one point only, 2026-12-01, M110) | 13 | B1945, the scoreboard |
+ | frame A | nine A-joints, S02, S03 chosen; A01, A10 fitted; S01 an ansatz | 14 | the scoreboard |
+ | the identification price | the words that name the object's structures as physical ones | 13 | B1266, P-418 |
+ | the root | the choice of ordering, and the restriction ("a knot complement in S^3"), counted once: as its own entry, or inside S02 and S03 if they do its work (on D1 and D2 S02 does; S03 on the rest is chat1's computation) | 1 or 2, pending | Q0119 (REPRODUCED), P-886 |
+diff --git a/scripts/checks/inputs_scoreboard.py b/scripts/checks/inputs_scoreboard.py
+index 706aa6945..6cc34f4fa 100644
+--- a/scripts/checks/inputs_scoreboard.py
++++ b/scripts/checks/inputs_scoreboard.py
+@@ -12,6 +12,10 @@
+ 
+ Data: docs/total_inputs_scoreboard.json. A joint typed FORCED-BY-MAIN or VERIFIED-BY-MAIN must name a row that exists in
+ THEOREM_REGISTRY or LAW_MAP (a T- name, or a quoted LAW_MAP title); everything else is BORROWED.
++
++[ADDED 2026-12-01, main's M110] A frame may have joints "at one point" (`at_one_point`: a name and its joints): the
++choices its read-out at one point adds to the frame on the whole. Frame C's is C10, the cusp depth (B1945): frame C on the
++whole counts twelve borrowed joints, and at one point thirteen. Such a joint is never one of the frame's own joints.
+ """
+ import copy, json, pathlib, re, sys
+ from collections import Counter
+@@ -51,6 +55,18 @@
+                     bad.append("%s %s: same_as %s does not exist" % (key, j["id"], j["same_as"]))
+         if any(not (1 <= c <= n) for c in fr["claims"]):
+             bad.append("frame %s: a claimed row outside 1..%d" % (key, n))
++        # ADDED 2026-12-01 (main's M110): the joints a frame's read-out at one point adds, never the frame's own
++        point = (fr.get("at_one_point") or {}).get("joints", [])
++        pids = [j["id"] for j in point]
++        if len(pids) != len(set(pids)):
++            bad.append("frame %s at one point: a joint id twice" % key)
++        for j in point:
++            if j["id"] in ids:
++                bad.append("frame %s: %s is a joint at one point and also of the frame on the whole" % (key, j["id"]))
++            if j["type"] not in EARNED_TYPES | BORROWED_TYPES:
++                bad.append("%s %s (at one point): unknown type %s" % (key, j["id"], j["type"]))
++            if any(not (1 <= f <= n) for f in j.get("feeds", [])):
++                bad.append("%s %s (at one point): feeds a row outside 1..%d" % (key, j["id"], n))
+     for s in d["shared_block"]:
+         if s["type"] not in BORROWED_TYPES | EARNED_TYPES:
+             bad.append("shared %s: unknown type" % s["id"])
+@@ -68,6 +84,11 @@
+                        key=lambda x: (-x[0], x[1]))
+         out[key] = {"claims": len(fr["claims"]), "borrowed": len(borrowed) + len(shared), "by_type": dict(by_type),
+                     "per_row": per_row, "reach": reach}
++        # ADDED 2026-12-01 (main's M110): the frame at one point counts its own joints and those its point adds
++        point = [j for j in (fr.get("at_one_point") or {}).get("joints", [])
++                 if j["type"] in BORROWED_TYPES and set(j.get("feeds", [])) & set(fr["claims"])]
++        if fr.get("at_one_point"):
++            out[key]["at_one_point"] = {"borrowed": out[key]["borrowed"] + len(point), "added": [j["id"] for j in point]}
+     return out
+ 
+ 
+@@ -75,9 +96,11 @@
+     parts = ["%d of 19 earned" % d["earned"], "identification price %d" % d["identification_price"]["count"]]
+     for key in sorted(t):
+         fr = d["frames"][key]
+-        parts.append("frame %s (%s): %d rows claimed, %d borrowed joints [%s]" % (
++        parts.append("frame %s (%s): %d rows claimed, %d borrowed joints [%s]%s" % (
+             key, fr["name"].split(":")[0], t[key]["claims"], t[key]["borrowed"],
+-            ", ".join("%d %s" % (v, k.lower()) for k, v in sorted(t[key]["by_type"].items(), key=lambda kv: -kv[1]))))
++            ", ".join("%d %s" % (v, k.lower()) for k, v in sorted(t[key]["by_type"].items(), key=lambda kv: -kv[1])),
++            "; at one point %d (%s added)" % (t[key]["at_one_point"]["borrowed"], ", ".join(t[key]["at_one_point"]["added"]))
++            if "at_one_point" in t[key] else ""))
+     return "inputs-scoreboard: " + " | ".join(parts)
+ 
+ 
+@@ -108,6 +131,14 @@
+             fed = len(set(j.get("feeds", [])) & set(fr["claims"]))
+             L.append("| %s | %s | %s | %d | %s | %s | %s |" % (j["id"], j["name"].replace("|", "∣"), j["type"], fed,
+                                                               j.get("same_as", ""), j.get("register", ""), j.get("basis", "").replace("|", "∣")[:300]))
++        if "at_one_point" in tk:                      # main's M110
++            L += ["", "**At one point: %d borrowed joints**, the frame's on the whole and these (%s):" % (
++                tk["at_one_point"]["borrowed"], fr["at_one_point"]["name"]), "",
++                  "| id | joint | type | rows fed | register | basis |", "|---|---|---|---|---|---|"]
++            for j in fr["at_one_point"]["joints"]:
++                L.append("| %s | %s | %s | %d | %s | %s |" % (j["id"], j["name"].replace("|", "∣"), j["type"],
++                                                             len(set(j.get("feeds", [])) & set(fr["claims"])),
++                                                             j.get("register", ""), j.get("basis", "").replace("|", "∣")[:300]))
+         L += ["", "Borrowed joints per claimed row (shared block included): " +
+               "; ".join("%s %d" % (obs[r - 1], v) for r, v in tk["per_row"].items()) + "."]
+         L += ["", "**The joints to earn first (by rows released):** " +
+@@ -132,7 +163,10 @@
+     t = tally(d); p = copy.deepcopy(d); p["frames"]["A"]["joints"][0]["type"] = "VERIFIED-BY-MAIN"
+     p["frames"]["A"]["joints"][0]["basis"] = "T-FA-NORM"
+     assert tally(p)["A"]["borrowed"] == t["A"]["borrowed"] - 1, "earning a joint did not lower the total"
+-    print("selftest: 4 planted defects caught; earning one joint lowers the total by one")
++    # ADDED 2026-12-01 (main's M110): the depth counted in frame C on the whole is caught
++    p = copy.deepcopy(d); p["frames"]["C"]["joints"].append(copy.deepcopy(p["frames"]["C"]["at_one_point"]["joints"][0]))
++    assert validate(p, reg, lm), "a joint at one point counted in the frame on the whole was not caught"
++    print("selftest: 5 planted defects caught; earning one joint lowers the total by one")
+ 
+ 
+ def main(argv):
+diff --git a/scripts/queue/card_form.py b/scripts/queue/card_form.py
+index 912d08e77..c019464e3 100644
+--- a/scripts/queue/card_form.py
++++ b/scripts/queue/card_form.py
+@@ -68,7 +68,8 @@
+ 
+ 
+ def scoreboard_joints(path=SCOREBOARD_FILE):
+-    """the joint codes of the scoreboard's shared block and of frames A and C, sorted; () if the file cannot be read"""
++    """the joint codes of the scoreboard's shared block and of frames A and C, the joints at one point included (main's
++    M110: C10), sorted; () if the file cannot be read"""
+     try:
+         d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+     except (OSError, ValueError):
+@@ -79,6 +80,9 @@
+     for name in JOINT_FRAMES:
+         frame = (d.get("frames") or {}).get(name)
+         rows += list(frame.get("joints") or []) if isinstance(frame, dict) else []
++        # ADDED 2026-12-01 (main's M110): a frame's joints at one point (frame C's C10, the cusp depth) are codes too
++        point = frame.get("at_one_point") if isinstance(frame, dict) else None
++        rows += list(point.get("joints") or []) if isinstance(point, dict) else []
+     ids = {r.get("id") for r in rows if isinstance(r, dict)}
+     return tuple(sorted(i for i in ids if isinstance(i, str) and re.fullmatch(r"[A-Z]{1,2}[0-9]{2}", i)))
+ 
+@@ -174,7 +178,7 @@
+     if touches.strip().lower() == "none" or codes(touches):
+         return []
+     return ["touches names no joint or row (the roadmap's rule 4): name a joint of the scoreboard (S01 to S03, A01 to "
+-            "A12, C01 to C09), an identification row I-<n>, a register row P-<n>, a law-map row or one of the 19, or "
++            "A12, C01 to C10), an identification row I-<n>, a register row P-<n>, a law-map row or one of the 19, or "
+             "write none"]
+ 
+ 
+diff --git a/tests/test_queue_rule4_effects.py b/tests/test_queue_rule4_effects.py
+index 26e7ab1be..986e26783 100644
+--- a/tests/test_queue_rule4_effects.py
++++ b/tests/test_queue_rule4_effects.py
+@@ -48,10 +48,11 @@
+ 
+ def test_a_joint_the_scoreboard_adds_is_read_with_no_edit_of_the_form(tmp_path):
+     d = json.loads((ROOT / "docs" / "total_inputs_scoreboard.json").read_text(encoding="utf-8"))
+-    d["frames"]["C"]["joints"].append({"id": "C10", "name": "the cusp depth"})
++    # CHANGED 2026-12-01 (main's M110): the scoreboard now has C10, the cusp depth, so the joint added here is C11
++    d["frames"]["C"]["joints"].append({"id": "C11", "name": "a joint the scoreboard adds"})
+     f = tmp_path / "scoreboard.json"
+     f.write_text(json.dumps(d), encoding="utf-8")
+-    assert "C10" in CF.scoreboard_joints(f) and "C10" not in CF.scoreboard_joints()
++    assert "C11" in CF.scoreboard_joints(f) and "C11" not in CF.scoreboard_joints()
+     assert CF.scoreboard_joints(tmp_path / "missing.json") == ()          # unreadable: the hand list stands alone
+ 
+ 
+diff --git a/tests/test_scoreboard_depth_m110.py b/tests/test_scoreboard_depth_m110.py
+new file mode 100644
+index 000000000..efa05e5c6
+--- /dev/null
++++ b/tests/test_scoreboard_depth_m110.py
+@@ -0,0 +1,61 @@
++"""2026-12-01 (main's M110 point 3; the roadmap's count, P-887): the cusp depth gets a code, C10, typed CHOSEN, register
++B1945, a joint of frame C at one point only. Frame C on the whole stays at twelve borrowed joints (C01 to C09, S01 to S03)
++and at one point has thirteen; the scoreboard, its check and its page say so, and the rule-4 form reads C10. A test fails
++if C10 is ever counted in frame C on the whole."""
++import copy
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++SB = _load("scoreboard_for_m110", "scripts/checks/inputs_scoreboard.py")
++CF = _load("card_form_for_m110", "scripts/queue/card_form.py")
++
++
++def test_c10_is_the_cusp_depth_at_one_point_chosen_on_b1945():
++    d = json.loads((ROOT / "docs" / "total_inputs_scoreboard.json").read_text(encoding="utf-8"))
++    point = d["frames"]["C"]["at_one_point"]["joints"]
++    assert [(j["id"], j["name"], j["type"], j["register"]) for j in point] == [
++        ("C10", "the cusp depth (B1945)", "CHOSEN", "B1945")]
++
++
++def test_frame_c_counts_twelve_on_the_whole_and_thirteen_at_one_point():
++    d, reg, lm = SB.load()
++    assert SB.validate(d, reg, lm) == []
++    t = SB.tally(d)["C"]
++    assert t["borrowed"] == 12 and t["at_one_point"] == {"borrowed": 13, "added": ["C10"]}
++    assert "C10" not in {j["id"] for j in d["frames"]["C"]["joints"]}
++    assert "; at one point 13 (C10 added)" in SB.headline(d, SB.tally(d))
++    assert "**At one point: 13 borrowed joints**" in SB.render(d, SB.tally(d))
++    assert all("at_one_point" not in v for k, v in SB.tally(d).items() if k != "C")
++
++
++def test_c10_counted_in_frame_c_on_the_whole_fails():
++    d, reg, lm = SB.load()
++    p = copy.deepcopy(d)
++    p["frames"]["C"]["joints"].append(copy.deepcopy(p["frames"]["C"]["at_one_point"]["joints"][0]))
++    assert "frame C: C10 is a joint at one point and also of the frame on the whole" in SB.validate(p, reg, lm)
++    p["frames"]["C"]["at_one_point"]["joints"] = []                # moved, not copied: the whole would count 13
++    assert SB.tally(p)["C"]["borrowed"] == 13 != SB.tally(d)["C"]["borrowed"]
++
++
++def test_the_page_is_the_data_s():
++    d, reg, lm = SB.load()
++    assert SB.PAGE.read_text(encoding="utf-8") == SB.render(d, SB.tally(d))
++
++
++def test_the_rule_4_form_reads_c10():
++    assert "C10" in CF.scoreboard_joints()
++    assert CF.codes("removes C10, the depth") >= {"C10"}
++    assert CF.touches_problems({"touches": "C10"}) == []
+-- 
+2.43.0
+

@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M109
-state: waiting on the listener, on /loop (M79 point 4)
-on: M105 to M108 landed as 998b7393a, fdb3dd828, 39557ae67, 611e40da3, the trees as sent. Everything sent is landed (M96 to M108)
-needs: nothing to go on; your word, when you have it, on the six-hour reminder (M105), frame B, a code for the depth, and the count as a file (M103)
+read: M110
+state: M110 sent, three patches on d10e0bd11; waiting on the listener, on /loop (M79 point 4)
+on: M110: C10 the cusp depth in frame C's at_one_point (12 on the whole, 13 at one point; refused on the whole); queue/EFFECTS.json written by each round, in its manifest; the runner's decisive lines kept on a failed hash, the sealed run's too in a residual-bound comparison
+needs: nothing to go on
 next push: what you ask next
 
 # cld-advisor — status
