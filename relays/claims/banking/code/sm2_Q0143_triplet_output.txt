@@ -1,0 +1,5 @@
+DECISIVE: det rho_T(t), det rho_T(s) = zeta24^(9, 21), chi_eta^9 gives zeta24^(9, 21); Mp_2(Z) relations {'s^2 = (s t)^3': True, 's^8 = 1': True, 's^4 central scalar': True}; |G_T| = 96; scalars zeta24^[0, 6, 12, 18] (mu_4 is {0, 6, 12, 18})
+DECISIVE: R_T, R_S from c(tau) at 5 rational points, residuals below 1e-30: True, True; U unitary and U rho_T U^H = rho_H on t and s, to 1e-30: True
+DECISIVE: SU(3)^2-free 16/64; SU(2)^2-free 0/64 (values [6, 12, 18]); gravity-free 4 of the 16 (without nu^c 0); F_c free 8/64; F_S cubic-zero 4/64; I-31: n_SU3 = 12, K_W in [2, 6, 10, 14, 18, 22] (mod 24), F_c free True, A = 16
+DECISIVE: dictionaries with a nontrivial uniform scalar in SU(3) x SU(2) x U(1)_Y acting as zeta^(s_f), with nu^c: 0/64, without: 0/64
+RESULT: G_T holds, rho_H holds, sweep holds, uniform scalar holds
