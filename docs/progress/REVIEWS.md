@@ -9613,3 +9613,24 @@ first-parent line, 1 arc with a verdict (B2021), the seeded sample B2021; 0 seal
 
 **anchor-commit: `aee35ccb3`**
 
+## Review 93 (opened 2026-12-01)
+
+- **held head:** `d10e0bd11`
+- **plants, SHA-256:** `ad0b9a07c26a4a9548b1d8c95720617d3e19a68ca6e9dbadc312d6a52b4b994c`
+
+Opened at the 26th merge since Review 92's anchor `aee35ccb3`, before the gate, with room for its own landings (the
+lesson of Reviews 81 to 92). The window holds:
+- the framework's landings M103 to M108: the roadmap's rule 4 in the queue and the effects count; B618's whole scan to the
+  slow lane; the banking worklist and the residual-bound correction, with its two more cases; a post hoc peer grade; a
+  refile offered by the round's rule; Review 92's two mends;
+- main's settlements of Q0068, Q0116, Q0122, Q0128, Q0146 and Q0081;
+- main's own Q0121 and Q0006 withdrawn and refiled as Q0166, and the heavy reruns of Q0050, Q0118 and Q0166;
+- row 1's census data frozen on main with main's spot-check;
+- the routes to the third banking seat (eleven, then nineteen), the hand offers;
+- the count's draft brought up to date, and main's messages to the seats, step 3's hand-over among them.
+
+Three cold readers read a git-archive copy of the held head in three folders, with nine sealed plants: A, the queue's code
+changed in the window with its tests; B, the frozen data, the routes, the offers, the heavy reruns and the withdrawals; C,
+main's prose: the settlements' reasons, the count's draft, the roadmap and main's messages. The trial's arcs and the plant
+ledger are not read.
+
