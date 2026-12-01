@@ -182,7 +182,8 @@ def test_the_round_offers_a_card_the_file_does_not_by_the_offers_tools_rule_m87(
     cards, _, _, report, _ = _round(repo, q, _peers_file(tmp_path / "none", ["fam2-v6-high-02"]))
     (cid, rec), = cards.items()
     assert rec["status"] == "REPRODUCED" and "%s REPRODUCED, and queue/OFFERS.json offers it to no peer yet" % cid in report
-    assert any(r.startswith("%s: the offers tool's rule finds no live peer of another family" % cid) for r in report)
+    # CHANGED 2026-12-01 (main's M108): the line's words; it read "the offers tool's rule finds no live peer of another family"
+    assert any(r.startswith("%s: the offers tool's rule offers it to no peer; the live peers it found:" % cid) for r in report)
 
 
 def test_the_rule_s_rotation_counts_the_offers_the_round_made_before_m87(tmp_path):
@@ -194,7 +195,8 @@ def test_the_rule_s_rotation_counts_the_offers_the_round_made_before_m87(tmp_pat
     one = {"branch": "seat/a", "card_path": "relays/claims/CLAIM_1.md", "status": "OFFERED", "seat_code": "fam2-v5-high-01",
            "history": [{"status": "OFFERED", "note": "offered to %s on seat/x (%s)" % (OTHER, IN.BY_THE_RULE)}]}
     two = dict(one, card_path="relays/claims/CLAIM_2.md", status="REPRODUCED", history=[{"status": "REPRODUCED", "note": ""}])
-    auto, _ = IN.by_the_rule({"Q0001": one, "Q0002": two}, {}, CODES, repo, "2026-11-26T12:00:00Z", offers)
+    # CHANGED 2026-12-01 (main's M108): by_the_rule also returns the live peers found; it read "auto, _ = ..."
+    auto, _, _ = IN.by_the_rule({"Q0001": one, "Q0002": two}, {}, CODES, repo, "2026-11-26T12:00:00Z", offers)
     assert auto == {"Q0002": {"code": PT.PEER, "branch": "seat/p"}}
     assert IN.offered_to(one) == (OTHER, "seat/x")
 

@@ -21390,3 +21390,12 @@ may now print such a number to the precision its test uses, or the leftover as a
 says so in its reason and the original run on the queue's own machine agrees with what is printed.
 
 0 of 19.
+
+## 2026-12-01 — Three refiled results had been left without a second checker (S306p)
+
+**What happened.** Three results filed a second time, under the same name as the first, sat for two days with no seat
+asked to check them. The queue had taken the first filing's request for a checker as the second's, and reported that no
+checker was free. Each filing now keeps its own requests, and when the queue cannot find a checker it names the ones it
+found and why each was unsuitable.
+
+0 of 19.

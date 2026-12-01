@@ -417,15 +417,20 @@ def next_round(was, cards, report):
 
 
 def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None):
-    """({card id: peer}, [why a seat is left out]): the offers the round makes itself (main's M87 A), by the offers tool's
-    rule, for every REPRODUCED card that queue/OFFERS.json does not offer. The rotation counts every offer made already,
-    from the file or by the round (the card's own history), so it goes on where it stands"""
+    """({card id: peer}, [why a seat is left out], [the live peers found]): the offers the round makes itself (main's
+    M87 A), by the offers tool's rule, for every REPRODUCED card that queue/OFFERS.json does not offer. The rotation counts
+    every offer made already, from the file or by the round (the card's own history), so it goes on where it stands"""
     O = _offers_tool()
-    made = dict(offers)
-    for rec in cards.values():
+    # CHANGED 2026-12-01 (main's M108): the offers read from the cards' histories are keyed by card, not by branch and
+    # path: a refile stands at its original's path, and the original's offer counted as the refile's, which the round
+    # then left unoffered for ever. The lines as they stood:
+    #     made = dict(offers)
+    #     ... made[(rec["branch"], rec["card_path"])] = {"code": got[0], "branch": got[1]}
+    made, by_card = dict(offers), {}
+    for cid, rec in cards.items():
         got = offered_to(rec)
         if got and (rec["branch"], rec["card_path"]) not in made:
-            made[(rec["branch"], rec["card_path"])] = {"code": got[0], "branch": got[1]}
+            by_card[cid] = {"code": got[0], "branch": got[1]}
     try:
         order = json.loads(pathlib.Path(offers_file).read_text(encoding="utf-8")).get("peers")
     except (OSError, ValueError):
@@ -433,9 +438,19 @@ def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None):
     the_seats = BK.seats(seats_file) if seats_file else BK.seats()
     the_peers, why = O.peers_now(root, at, order, codes, the_seats)
     if not the_peers:
-        return {}, why or ["no peer is live"]
-    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",))
-    return {d["card"]: d["peer"] for d in drafts if d["peer"]}, why
+        return {}, why or ["no peer is live"], []
+    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",), by_card=by_card)
+    return {d["card"]: d["peer"] for d in drafts if d["peer"]}, why, list(the_peers)
+
+
+def no_peer_line(cid, rec, the_peers, why, codes):
+    """(main's M108) the round's line for a card the offers tool's rule offers to no peer: each live peer it found and why
+    each is refused for this card, and the seats it left out"""
+    found = "; ".join("%s on %s (%s)" % (code, branch, "; ".join(offer_problems(rec, {"code": code, "branch": branch},
+                                                                                  codes)) or "free")
+                      for code, branch in the_peers) or "none"
+    return "%s: the offers tool's rule offers it to no peer; the live peers it found: %s%s" % (
+        cid, found, ("; left out: %s" % "; ".join(why)) if why else "")
 
 
 def _offers_tool():
@@ -596,7 +611,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     # offer is offered by the round itself, by the offers tool's own rule (scripts/queue/offers.py: main's peers on their
     # live branches, the rotation in queue order, main's cards in it too since M91), its note saying so. Main's file is
     # needed only to change the peers' list, or to give a card another peer.
-    auto, auto_why = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
+    auto, auto_why, auto_peers = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
     for cid in queue_order(cards):
         rec = cards[cid]
         if rec["status"] != "REPRODUCED":
@@ -606,8 +621,10 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
             peer, how = auto.get(cid), BY_THE_RULE
         if peer is None:
             report.append("%s REPRODUCED, and queue/OFFERS.json offers it to no peer yet" % cid)
-            report.append("%s: the offers tool's rule finds no live peer of another family%s" % (
-                cid, (" (%s)" % "; ".join(auto_why[:3])) if auto_why else ""))
+            # CHANGED 2026-12-01 (main's M108): the line names the live peers the rule found, and why each is refused,
+            # not only the first three seats it left out. The line as it stood: "%s: the offers tool's rule finds no live
+            # peer of another family (%s)" % (cid, "; ".join(auto_why[:3]))
+            report.append(no_peer_line(cid, rec, auto_peers, auto_why, the_codes))
             continue
         why = offer_problems(rec, peer, the_codes)
         if why:

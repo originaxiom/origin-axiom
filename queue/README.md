@@ -58,6 +58,10 @@ not offer is offered by the round, by the same rule (the offers tool's `draft` a
 to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation counts the round's own earlier offers, read
 from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
 needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+**[ADDED 2026-12-01 (main's M108):** an offer read from a card's history is that card's alone. A refile stands at its
+original's branch and path, and the original's offer, keyed so, had counted as the refile's: Q0101, Q0119 and Q0136 waited
+unoffered from 2026-11-29. A card the rule cannot place gets a line naming each live peer the rule found and why each is
+refused for it, and the seats left out.**]**
 
 ## A seat withdraws its own card (main's M88, R90-1)
 

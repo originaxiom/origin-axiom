@@ -1,5 +1,22 @@
 # Changelog
 
+## S306p A REFILE IS OFFERED BY THE ROUND'S RULE: AN OFFER FROM A CARD'S HISTORY IS THAT CARD'S ALONE (the framework's thin path; P-885; main's M108) (2026-12-01)
+
+- **Found (main's M108):** Q0101, Q0119 and Q0136 sat at REPRODUCED from 2026-11-29 and 2026-11-30, each round saying
+  the rule found no live peer, while `scripts/queue/offers.py` on main drafted a peer for each.
+- **The cause:** the three are refiles, each at its original's branch and path (Q0089, Q0110, Q0109), and each original
+  was offered by the round's own rule. The round read the offers in the cards' histories keyed by branch and path, as
+  queue/OFFERS.json is keyed, so each refile counted as offered already and the draft passed over it. The tool reads
+  queue/OFFERS.json alone. Reproduced on the queue's branch: the round's table drafts none of the three, the file's
+  drafts all three. Not the cause: the runner fetches every branch, and the staleness date and sm3's missing pin only
+  left those seats out.
+- **Now:** `offers.draft` takes `by_card`, the history's offers keyed by card: such an offer still moves the rotation,
+  and no other card at its path counts as offered by it. A card the rule cannot place gets a line naming each live peer
+  found and why each is refused for it, and the seats left out; `by_the_rule` returns the peers it found.
+- **The tests:** `tests/test_queue_offers_refile_m108.py`, four; on the code as it stood the refile was offered to none.
+  Each of five changes to the rule fails one. `tests/test_queue_offers.py`'s two lines on the old words and return are
+  updated with dated notes.
+
 ## S306p M105'S RESIDUAL CHECK, TWO MORE CASES: A TESTED NUMBER TO ITS TOLERANCE, AN UNTESTED RESIDUAL AS A NEW BOUND (the framework's thin path; P-885; main's M107; sm2's Q0068) (2026-12-01)
 
 - **Asked (M107, from sm2's Q0068):** a number the sealed script tests against a tolerance, printed to that tolerance's

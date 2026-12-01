@@ -104,15 +104,20 @@ def peers(order, live):
     return [(code, live[code]) for code in (order if order is not None else sorted(live)) if code in live]
 
 
-def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",)):
+def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",), by_card=None):
     """(the cards with no offer, [{card, peer or None, why}], the drafted file's new offers). The rotation walks every
     card in queue order: a card offered already moves it past its peer, where it stands, so a draft does not hang on the
-    file's order or on when a card was offered"""
+    file's order or on when a card was offered. `by_card` (main's M108) is {card id: peer} for offers read from the cards'
+    own histories: such an offer is its card's alone, where `offers` (queue/OFFERS.json) is keyed by branch and path"""
     start = 0
     unoffered, drafts = [], []
     for cid in IN.queue_order(cards):
         rec = cards[cid]
-        have = offers.get((rec["branch"], rec["card_path"]))
+        # CHANGED 2026-12-01 (main's M108): an offer from a card's history is that card's alone. A refile stands at its
+        # original's branch and path, so the original's offer, keyed by branch and path, counted as the refile's, and
+        # the refile was passed over (Q0101, Q0119, Q0136). The line as it stood:
+        #     have = offers.get((rec["branch"], rec["card_path"]))
+        have = (by_card or {}).get(cid) or offers.get((rec["branch"], rec["card_path"]))
         if have is not None:
             idx = [i for i, p in enumerate(the_peers) if p[0] == have.get("code")]
             # CHANGED 2026-11-29 (main's M91): main's cards are rotated as the others' are, so an offer made for one moves
