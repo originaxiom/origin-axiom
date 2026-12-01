@@ -1,0 +1,108 @@
+{
+ "terms": {
+  "codes": [
+   "P-886",
+   "P-887",
+   "S02",
+   "S03"
+  ],
+  "words": [
+   "complement",
+   "literature",
+   "members",
+   "orientable",
+   "roadmap",
+   "surfaces"
+  ],
+  "words_left_out": [
+   "torsion-free",
+   "two-cusped",
+   "undecided"
+  ]
+ },
+ "producer_sweep": "the roadmap (docs/THE_ROADMAP_2026-12-01.md, § 3 \"the root\") and main's ledger draft (relays/THE_COUNT_2026-11-30_DRAFT.md, line 35) name this computation as owed by this seat; no arc or card computes it",
+ "topic": {
+  "regex": "P\\-886|P\\-887|S02|S03|complement|literature|members|orientable|roadmap|surfaces",
+  "verdict": "VERDICT topic-sweep /P\\-886|P\\-887|S02|S03|complement|literature|members|orientable|roadmap|surfaces/: 207 of 1762 arcs on main match (NEGATIVE 27, OPEN 17, PROVED 162, RETRACTED 1); 57 register rows match (DONE 32, QUEUED 25)",
+  "matches": [
+   "B1",
+   "B1679",
+   "B1682",
+   "B1813",
+   "B1846",
+   "B1847",
+   "B1881",
+   "B1915",
+   "B1952",
+   "B1982",
+   "B852",
+   "B862",
+   "B9",
+   "B922",
+   "B940",
+   "B942",
+   "B943",
+   "B950",
+   "B951",
+   "B952",
+   "B953",
+   "B954",
+   "B955",
+   "B956",
+   "B959",
+   "B960",
+   "B962",
+   "B964",
+   "B965",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B984",
+   "B988",
+   "B993",
+   "B995",
+   "P-335",
+   "P-588",
+   "P-589",
+   "P-598",
+   "P-640",
+   "P-667",
+   "P-701",
+   "P-713",
+   "P-714",
+   "P-717",
+   "P-723",
+   "P-726",
+   "P-727",
+   "P-731",
+   "P-739",
+   "P-769",
+   "P-776",
+   "P-846",
+   "P-866",
+   "P-872",
+   "P-882",
+   "P-886",
+   "P-887"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "L205, THE SIBLING'S LOCALIZED COUNT (the owner's D3 decision of 2026-09-08; DESIGN sealed 9b82d2e2 before the runs). (a) m202: 6 isometries, none swapping the cusps; on EACH cusp the order-3 rotation ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [
+  "Q0119"
+ ],
+ "premises_refiled": [],
+ "firewall": []
+}

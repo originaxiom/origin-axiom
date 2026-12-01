@@ -5,7 +5,7 @@
  "commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step4_intrinsic_three_roots_m004_m015_s447.md",
  "title": "Intrinsic topology, Stallings-Brown fibredness, finite-target orbits, and two-register E8 peripheral boundary domains across m004, m015 (knot 5_2), and s447 (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-01T13:32:35Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 7270bca9d: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-01T13:32:35Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "a23137771de9d5d53e34deba042c24653185562edc0c59c01b27556716d23a0d"

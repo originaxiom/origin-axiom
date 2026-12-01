@@ -1,0 +1,21 @@
+{
+ "id": "Q0160",
+ "seat_code": "fam1-v1-unset-03",
+ "branch": "chat1/web-seat",
+ "commit": "50cd764700362437d774f43a61d0c666062351be",
+ "card_path": "relays/claims/CLAIM_2026-12-01_s03_does_the_knot_complements_work.md",
+ "title": "The root (roadmap step 1): with S02's \"orientable\", S03 (H_1 torsion-free) does the knot complement's work on D1, D2, D5, M1, M2, M3 and M5, not on M6 (two two-cusped members tie), and D4 is undecided on its literature surfaces",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-01T13:32:35Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ],
+ "claim_sha256": "2ed70b1482194ac18a318e1d358e97154d8da7b6c44ff950f3da9894cb87b666"
+}
