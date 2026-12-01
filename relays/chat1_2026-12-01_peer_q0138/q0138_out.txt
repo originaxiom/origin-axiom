@@ -1,0 +1,7 @@
+DECISIVE: C0 pinned True; 1199 manifolds, 1041 two-generator, 158 three-generator: True
+DECISIVE: C1 onto D_5: 431: True
+DECISIVE: C2 onto BD_5: 280, all among them True; the others 151, each with even torsion True: True
+DECISIVE: C3 H_per = C_4: 145 two-generator, 18 three-generator: True
+DECISIVE: C4 m003 none True; the six (H_1, onto 2T, classes) {'m004': ('Z', 48, 2), 'm266': ('Z', 48, 2), 's136': ('Z', 48, 2), 's447': ('Z', 48, 2), 's560': ('Z', 48, 2), 's850': ('Z', 48, 2)}: True
+  H_1 of the 151: ['Z/10 + Z', 'Z/14 + Z', 'Z/18 + Z', 'Z/2 + Z', 'Z/2 + Z/10 + Z', 'Z/2 + Z/2 + Z', 'Z/2 + Z/6 + Z', 'Z/22 + Z', 'Z/26 + Z', 'Z/6 + Z']
+VERDICT: C0 to C4 hold: True

@@ -1,0 +1,8 @@
+DECISIVE: plant C1 alone, its check holds: False
+exit 1
+DECISIVE: plant C2 alone, its check holds: False
+exit 1
+DECISIVE: plant C3 alone, its check holds: False
+exit 1
+DECISIVE: plant C4 alone, its check holds: False
+exit 1
