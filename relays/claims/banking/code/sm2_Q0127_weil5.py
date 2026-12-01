@@ -206,7 +206,7 @@ def ad(g, gi, v):
 R = mmul(mmul(S, Li), Si); Ri = mmul(mmul(S, L), Si); C = mmul(Li, Si); Ci = mmul(C, C)
 gens = [(L, Li), (S, Si)]
 perm_ok = all(ad(g, gi, v) is not None and ad(g, gi, v)[1] == 0 for g, gi in gens for v in V)
-orb = {V[0]}; fr = [V[0]]
+orb = {V[0]}; fr = [V[0]] if perm_ok else []
 while fr:
     nx = []
     for v in fr:
@@ -215,7 +215,7 @@ while fr:
             if w not in orb: orb.add(w); nx.append(w)
     fr = nx
 LR, LRi = mmul(L, R), mmul(Ri, Li)
-lr = {v: ad(LR, LRi, v) for v in V}
+lr = {v: ad(LR, LRi, v) or ((None, None), None) for v in V}
 fixed = [v for v in V if lr[v][0] == v]
 anti = sorted(v for v in V if lr[v][0] == ((-v[0]) % 5, (-v[1]) % 5))
 line = all((b - 3 * a) % 5 == 0 for a, b in anti)
@@ -231,7 +231,7 @@ def split(sign):
         Mx[idx[q], idx[p]] = c0
     ev = np.linalg.eigvals(Mx)
     return [int(sum(1 for e in ev if abs(e - np.exp(2j * np.pi * k / 3)) < 1e-9)) for k in range(3)]
-cdims = [split(1), split(-1)]
+cdims = [split(1), split(-1)] if all(cperm[v] is not None for v in V) else None
 ok["weyl"] = sum_ok and perm_ok and len(orb) == 24 and fixed == [] and anti == [(1, 3), (2, 1), (3, 4), (4, 2)] and line \
     and cdims == [[4, 4, 4], [4, 4, 4]]
 print("Weyl-24: sum_{v != 0} D(v) = -(I - 5 P_inv): %s; Ad(L), Ad(S) permute the 24 with phase 1: %s; orbit %d; L R fixes %d,"
