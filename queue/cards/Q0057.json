@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-24_curved_dirac_liouville_pmns_and_gr11_split_susy.md",
  "title": "Curved spin-1/2 hyperbolic Liouville Kahler Gramian, SU(2)_L-invariant bi-large PMNS on (2,0,3)/(3,0,2), Sadov F_4 index remediation, and 11-ODE Split-SUSY m_h/v = 0.3790 under an unbundled ledger",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T19:26:43Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "05cca1bac11f0e208ca8610fcbe1c445369fa9f51c69ec30c21a20f8b177bed1"

@@ -5,7 +5,7 @@
  "commit": "833324dac3adf0c0c949e29566ca29aca620538d",
  "card_path": "relays/claims/CLAIM_2026-11-28_agy_c73_global_markoff_cusp_orbits_2adic_closure_cyclotomic_chebyshev_rates_and_analytic_mirror_lock.md",
  "title": "Global Z^3 Markoff cusp orbits and 2-adic spin parities (B1993/B1998), all-k 2-adic cusp closure to Z_2 (B1998), p-adic Casimir sheets and exact Chebyshev decay laws to mod 625 (B1996/B1998), and analytic X_omega mirror lock vs Goldman-Poin",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T19:26:43Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "c712e0fde4c1e46849aea0724d742cd3357e8c48ec13b445155a44727f0579a7"

@@ -1319,3 +1319,13 @@
 {"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0122", "text": "Q0122 RETURNED (settled by main in queue/SETTLEMENTS.json at 520376cc1)"}
 {"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0128", "text": "Q0128 RETURNED (settled by main in queue/SETTLEMENTS.json at 520376cc1)"}
 {"at": "2026-12-01T19:23:19Z", "branch": null, "card": "Q0146", "text": "Q0146 RETURNED (settled by main in queue/SETTLEMENTS.json at dc60e34b3)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0030", "text": "Q0030 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0053", "text": "Q0053 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0057", "text": "Q0057 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0077", "text": "Q0077 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0081", "text": "Q0081 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0086", "text": "Q0086 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0091", "text": "Q0091 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0098", "text": "Q0098 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0099", "text": "Q0099 at banking: V1: the seat's own run: the decisive lines are 4 with hash 522aec8e4725788f; the card says 4 with aa6211756752f31b; read as a residual-bound correction (main's M105), the sealed script cannot be rerun on the runner to compare with: the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"}
+{"at": "2026-12-01T19:26:43Z", "branch": null, "card": "Q0081", "text": "Q0081 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}

@@ -225,17 +225,13 @@
    ]
   },
   "V2": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 5 with hash 07c3ff8baaabc128; the card says 5 with 14ffe08d1823ad2c"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 5 with hash 07c3ff8baaabc128; the card says 5 with 14ffe08d1823ad2c"
-    ],
-    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "220f2e5dfa96d25559f2a02fec458057a697eb74",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -246,12 +242,20 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 10.7,
+    "seconds": 7.6,
     "output_sha256": "1965539c3da7ee56",
     "decisive": {
      "lines": 5,
      "sha256": "07c3ff8baaabc128"
-    }
+    },
+    "decisive_lines": [
+     "DECISIVE: E1 box 600: 184 nonzero solutions, all divisible by 3: True; descents end at {(-3, -3, 3): 46, (-3, 3, -3): 46, (3, -3, -3): 46, (3, 3, 3): 46}; (3,3,3) and (3,-3,-3) orbits disjoint (to 200): True, mixed points in the second: True; M_cyc = L^-1 R maps [(3, -3, -3), (-3, 3, -3), (-3, -3, 3)] to [(-3, 3, -3), (-3, -3, 3), (3, -3, -3)]; classes of (x/3, y/3, z/3) mod 2: [(0, 1, 1), (1, 0, 1), (1, 1, 0), (1, 1, 1)]; <L, R> on them of order 12, transitive True",
+     "DECISIVE: E2 (k, |N_2^k|, |<L, R>|, max orbit, W_+ carries (x^2 - x + 2)(x^2 + x + 2)): [(3, 32, 24, 24, True), (4, 64, 24, 12, True), (5, 256, 24, 24, True), (6, 512, 24, 24, True), (7, 2048, 24, 24, True)]",
+     "DECISIVE: E3 eta_k lift-independent and (L, R)-invariant at (p, k) = [(3, 2), (3, 3), (5, 2), (5, 3), (7, 2)]: True; N_125 top sheet orbits {120: 25}, N_343 top sheet orbits {1176: 14}; |O_125|/|O_25| = 5, |O_343|/|O_49| = 49, |O_625|/|O_125| = 25",
+     "DECISIVE: E3 P_{5,3}, P_{7,3}, P_{5,4} irreducible [True, True, True], products of the Chebyshev quartics [True, True]; largest real roots 1.6778617, 1.8551653, 1.9894208 (law at 25: True); distance to a W_+ eigenvalue on O_125, O_343, O_625: 1.0e-06, 1.0e-06, 1.0e-06; |W_+ eigenvalue| = sqrt 2 on O_27: True",
+     "DECISIVE: E4 Jacobian ratios for (L, R, C, sigma, tau) [1, 1, 1, 1, -1], each preserving F [True, True, True, True, True]; [tau*, W_6*] = 0 on degree <= 4 mod F: True; (q = 0, 1, 2) dimensions for D = 1..4: [[2, 1, 1], [4, 3, 3], [7, 6, 6], [11, 10, 10]]"
+    ],
+    "control_exit": 1
    },
    "key": [
     "9b25d5ede66952fecd49d41ddf1002a3f0fbcb7c",
@@ -259,17 +263,22 @@
     "2cfa0b6e5e5232e43f79b9c3037fa4978ab2d220",
     "2026-11-29T22:47:31Z",
     "sandbox",
-    "26960ceeb3065dde4955479b88409b5ba14e8f4d"
+    "0a3f40f894bcc7f01706158994b9bcc99ceee4a0"
    ],
    "corrected": {
-    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "commit": "220f2e5dfa96d25559f2a02fec458057a697eb74",
     "script": {
      "path": "relays/claims/banking/code/sm2_Q0053_cusps_bounds.py",
      "sha256": "0be8f8455c4c26f6",
      "run_as": "python3 relays/claims/banking/code/sm2_Q0053_cusps_bounds.py",
      "control": "python3 relays/claims/banking/code/sm2_Q0053_cusps_bounds.py --control"
     },
-    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the three distances to a W_+ eigenvalue: 1e-6). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the three distances to a W_+ eigenvalue: 1e-6). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off. Refiled 2026-12-01 with this sentence alone added: the round's check of the first filing (16:10) was cached from before main's M105 landed and is not re-read while the file is unchanged.",
+    "residual_bounds": [
+     "line 4: 4.4e-16 below 1.0e-06",
+     "line 4: 1.8e-15 below 1.0e-06",
+     "line 4: 1.1e-15 below 1.0e-06"
+    ]
    }
   }
  }

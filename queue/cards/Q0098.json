@@ -5,7 +5,7 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul10_curved_cusp_liouville_kahler_metric_and_gl3_whitened_readout.md",
  "title": "Zero-parameter curved Liouville Kahler metric at Mostow cusp tau_cusp = 2 i sqrt(3) removes H = I_3, preserving < 10^-3 hierarchy, 3.90% lepton-down split, and GL(3, C)^5 basis invariance across 72 trials (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T19:26:43Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "1b868c52a0e54c002959bedc4c4a16324cf9e0e0a551f6407307178f8760ee6b"

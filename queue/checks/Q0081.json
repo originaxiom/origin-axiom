@@ -257,17 +257,13 @@
    }
   },
   "V2": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 4 with hash c043b86217386d3c; the card says 4 with 3dc553083a5e26c1"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 4 with hash c043b86217386d3c; the card says 4 with 3dc553083a5e26c1"
-    ],
-    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "220f2e5dfa96d25559f2a02fec458057a697eb74",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -278,12 +274,19 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 7.6,
+    "seconds": 6.1,
     "output_sha256": "d1fbc87ac73373f1",
     "decisive": {
      "lines": 4,
      "sha256": "c043b86217386d3c"
-    }
+    },
+    "decisive_lines": [
+     "DECISIVE: O_81: 648 points, |G_81| = 1944, <L^2, R^2> abelian True of order 324, L^18 (3,3,3) = (3, 78, 78); honeycomb (par, a, b) -> L^2a R^2b r_par a bijection: True, the four transition rules hold: True",
+     "DECISIVE: det(mu - W_+^2(phi)) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2 at phi = pi/M, M = 3, 9, 5, 25, 7 and two other angles: largest coefficient error 1.0e-10; at M = 9 max sqrt|mu| = 1.915298165, sqrt(w_9 + sqrt(w_9^2 - 4)) = 1.915298165",
+     "DECISIVE: V_3 = 0 mod 3 on {1,2}^3 (exceptions 0); O_243 (5832 points) modulo the normal closure of <(LR)^3, (R^-1 L)^3>: 648 orbits; the dilation v -> 28 v: order 3 on O_243 True, commutes with L, R True, 1944 classes; L + R on the omega-twisted sector: spectral radius 1.5218737, top singular value 2.0000000",
+     "DECISIVE: S_cov ratio at (3,3,3) 2.800000 (14/5 = 2.8); along the L-ray (4s + 6)/(s + 6) to relative error 1.0e-12, last 4.000000000; real circulant averages: q = 1, 2 moduli differ by at most 1.0e-12 over 20 random matrices; H_chiral at (3,3,3) sector eigenvalues [17.875644347, 42.124355653, 66.0] against [17.875644347, 42.124355653, 66]"
+    ],
+    "control_exit": 1
    },
    "key": [
     "e1040c2a3c0969c16049c8d752146b32dad114cd",
@@ -291,17 +294,22 @@
     "6a2046c277c118b0bb3b0456ada161f51525b0b3",
     "2026-11-29T12:30:31Z",
     "sandbox",
-    "b89a7a2914cd78fc94db000f2a34527070d019b7"
+    "0d53f2a4805a61c5adbd40835994d314e53e1231"
    ],
    "corrected": {
-    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "commit": "220f2e5dfa96d25559f2a02fec458057a697eb74",
     "script": {
      "path": "relays/claims/banking/code/sm2_Q0081_honeycomb_bounds.py",
      "sha256": "003fb88dac5e54a8",
      "run_as": "python3 relays/claims/banking/code/sm2_Q0081_honeycomb_bounds.py",
      "control": "python3 relays/claims/banking/code/sm2_Q0081_honeycomb_bounds.py --control"
     },
-    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the Bloch coefficient error: 1e-10; the L-ray relative error and the circulant spread: 1e-12). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the Bloch coefficient error: 1e-10; the L-ray relative error and the circulant spread: 1e-12). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off. Refiled 2026-12-01 with this sentence alone added: the round's check of the first filing (16:10) was cached from before main's M105 landed and is not re-read while the file is unchanged.",
+    "residual_bounds": [
+     "line 2: 3.4e-13 below 1.0e-10",
+     "line 4: 4.4e-16 below 1.0e-12",
+     "line 4: 8.9e-16 below 1.0e-12"
+    ]
    }
   }
  }
