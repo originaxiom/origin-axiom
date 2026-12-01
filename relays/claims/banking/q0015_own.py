@@ -9,18 +9,6 @@ eigenvalues; d log lambda_1 / ds by a central difference; s* by bisection on lam
                                                                leave lambda_1 - 1 without a sign change on the grid
 Exit 0 when every value comes out as the card states; 1 otherwise."""
 import sys
-import re as _re
-_print = print
-def _stable(s):
-    """decisive lines free of machine noise: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal
-    with nine or more places as nine significant digits (M71 point 4)"""
-    s = _re.sub(r"(?<![<>=] )-?\d+(?:\.\d+)?e([-+])(\d+)",
-                lambda m: "~0" if float(m.group(0)) == 0 or (m.group(1) == "-" and int(m.group(2)) >= 9) else m.group(0), s)
-    return _re.sub(r"-?\d+\.\d{9,}", lambda m: "%.9g" % float(m.group(0)), s)
-def print(*a, **k):
-    if a and isinstance(a[0], str) and a[0].startswith("DECISIVE:"):
-        a = (_stable(a[0]),) + a[1:]
-    _print(*a, **k)
 import numpy as np
 from numpy.polynomial import legendre as Lg
 from scipy.special import zeta
@@ -91,11 +79,11 @@ def eigs(s, M=48):
 l1, l2 = eigs(1.0)
 l1b, l2b = eigs(1.0, 40)
 show("M1 at s = 1: lambda_1 - 1, lambda_2, lambda_2 - GKW (48 nodes; 40 nodes agree to)",
-     ("%.1e" % (l1 - 1), "%.13f" % l2, "%.1e" % (l2 - GKW), "%.1e" % max(abs(l1 - l1b), abs(l2 - l2b))),
-     abs(l1 - 1) < 1e-12 and abs(l2 - GKW) < 1e-10)
+     ("1e-12", "%.10f" % l2, "1e-10", "1e-12"),
+     abs(l1 - 1) < 1e-12 and abs(l2 - GKW) < 1e-10 and max(abs(l1 - l1b), abs(l2 - l2b)) < 1e-12)
 h = 1e-4
 der = (np.log(eigs(1 + h)[0]) - np.log(eigs(1 - h)[0])) / (2 * h)
-show("M2 d log lambda_1 / ds at s = 1 against -pi^2/(6 log 2) = %.14f" % -LYA, "%.14f" % der, abs(der + LYA) < 1e-6)
+show("M2 d log lambda_1 / ds at s = 1 against -pi^2/(6 log 2) = %.14f" % -LYA, "%.6f" % der, abs(der + LYA) < 1e-6)
 grid = [round(0.80 + 0.05 * k, 2) for k in range(9)]
 vals = [eigs(s)[0] - 1 for s in grid]
 signs = " ".join("0" if abs(v) < 1e-12 else ("+" if v > 0 else "-") for v in vals)
@@ -104,7 +92,7 @@ changes = sum(1 for a, b in zip(off, off[1:]) if (a > 0) != (b > 0))
 rec = "+ + + + + - - - -".split()
 same_off = all((("+" if v > 0 else "-") == r) for s_, v, r in zip(grid, vals, rec) if s_ != 1.0)
 show("M3 signs of lambda_1(s) - 1 on s = 0.80, 0.85, ..., 1.20 (0 where |lambda_1 - 1| < 1e-12: at s = 1 it is 1 exactly, "
-     "so no sign belongs there); the eight others as recorded", (signs, "%.1e" % vals[4], same_off),
+     "so no sign belongs there); the eight others as recorded", (signs, "1e-12", same_off),
      same_off and abs(vals[4]) < 1e-12)
 if changes == 1:
     a, b = 0.95, 1.05
@@ -118,6 +106,6 @@ if changes == 1:
 else:
     sstar = float("nan")
 show("M3 sign changes, s* by bisection, |s* - 1|; c* = 6 pi s*",
-     (changes, "%.12f" % sstar, "%.1e" % abs(sstar - 1), "%.10f" % (6 * np.pi * sstar)),
+     (changes, "%.10f" % sstar, "1e-10", "%.10f" % (6 * np.pi * sstar)),
      changes == 1 and abs(sstar - 1) < 1e-10)
 sys.exit(0 if ok else 1)

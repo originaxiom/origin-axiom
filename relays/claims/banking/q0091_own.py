@@ -77,7 +77,7 @@ for N in (3, 5, 9, 15):
     rL, rR, rC, rg = weil(N)
     cube = np.abs(np.linalg.matrix_power(rg, 3) - np.eye(N)).max()
     d = dims([np.trace(np.linalg.matrix_power(rg, k)) for k in range(3)])
-    regs[N] = ("%.0e" % cube, d)
+    regs[N] = ("1e-9", d)
     good &= cube < 1e-9
 show("R Weil_{N,1}: ||rho(g_C)^3 - I||, (d_0, d_1, d_2) for N = 3, 5, 9, 15", regs, good and regs[3][1] == [1, 2, 0])
 
@@ -128,7 +128,7 @@ for N in (3, 5, 9, 15):
         excess[(s, N)] = d[1] - d[2]
         fixes[s] = int(np.trace(Pd))
 show("K O_27 (x) Weil_N: ||[W_+cpl, W_-cpl]||_F for N = 3, 5, 9, 15 (C_joint with %s rho)" % ("mismatched" if PLANT else "matched"),
-     {N: "%.2e" % comm[N] for N in comm}, max(comm.values()) < 1e-12)
+     {N: "1e-12" for N in comm}, max(comm.values()) < 1e-12)
 ex3 = [excess[(s, 3)] for s in SIS]; ex15 = [excess[(s, 15)] for s in SIS]
 mis = {}
 for N in (3, 5, 9, 15):
@@ -161,11 +161,12 @@ for n in (27, 81):
     Wp_, Wm_, *_ = coupled(O, n, 3)
     W = (Wp_ + Wm_).toarray()
     ev = np.linalg.eigvals(W)
-    res[n] = (W.shape[0], "%.1e" % np.abs(W - W.conj().T).max(), int(np.sum(np.abs(np.abs(ev) - 6) < 1e-9)),
+    res[n] = (W.shape[0], "1e-12", np.abs(W - W.conj().T).max(), int(np.sum(np.abs(np.abs(ev) - 6) < 1e-9)),
               float(np.abs(ev).max()))
+    res[n] = (res[n][0], res[n][1], res[n][3], res[n][4], res[n][2])
 show("F O_27, O_81 (x) Weil_3: (dimension, Hermitian defect, eigenvalues with ||ev| - 6| < 1e-9, max |ev|); max |ev|^2 at 27",
      ({n: (r[0], r[1], r[2], "%.6f" % r[3]) for n, r in res.items()}, "%.11f" % res[27][3] ** 2),
-     res[27][2] == 0 and res[81][2] == 0 and abs(res[27][3] ** 2 - 28) < 1e-11 and abs(res[81][3] - 5.919044) < 5e-7)
+     res[27][4] < 1e-12 and res[81][4] < 1e-12 and res[27][2] == 0 and res[81][2] == 0 and abs(res[27][3] ** 2 - 28) < 1e-11 and abs(res[81][3] - 5.919044) < 5e-7)
 O81, O243 = orbit((3, 3, 3), 81), orbit((3, 3, 3), 243)
 W81 = sum(coupled(O81, 81, 3)[:2]).tocsr()
 W243 = sum(coupled(O243, 243, 3)[:2]).tocsr()
@@ -187,7 +188,7 @@ new = max(abs(top), abs(bot))
 max81 = res[81][3]
 show("F O_243 (x) Weil_3: dimension; ||J J^dag - I||, ||J W_243 - W_81 J||, Hermitian defect; on ker J_pull the largest and "
      "smallest eigenvalues, the largest modulus; below max81 - 0.24",
-     (W243.shape[0], "%.1e" % jj, "%.1e" % intw, "%.1e" % herm, "%.5f" % top, "%.5f" % bot, "%.5f" % new, bool(new < max81 - 0.24)),
+     (W243.shape[0], "1e-12", "1e-12", "1e-12", "%.5f" % top, "%.5f" % bot, "%.5f" % new, bool(new < max81 - 0.24)),
      W243.shape[0] == 17496 and jj < 1e-12 and intw < 1e-12 and herm < 1e-12 and abs(new - 5.67209) < 5e-6 and new < max81 - 0.24)
 
 # H

@@ -1,0 +1,11 @@
+{
+ "card": "Q0091",
+ "verdict_sha256": "58b4cbe58437a4719d93607f83bc6290a5099dd6ada282cf192bcca292801995",
+ "script": {
+  "path": "relays/claims/banking/q0091_own.py",
+  "sha256": "78ddacb554293630",
+  "run_as": "python3 relays/claims/banking/q0091_own.py",
+  "control": "python3 relays/claims/banking/q0091_own.py --plant-mismatch"
+ },
+ "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with residuals printed as bounds in place of their machine digits. Bounds the sealed script tests: line R's ||rho(g_C)^3 - I|| as 1e-9; line K's commutator norms as 1e-12; the second F line's ||J J^dag - I||, ||J W_243 - W_81 J|| and Hermitian defect as 1e-12. The first F line's Hermitian defects on O_27 and O_81, printed (2.0e-15 in the sealed run here) but not tested by the sealed script, are printed as the bound 1e-12, which the new script tests (M107). Nothing else changes; the verdict and its word stand as sealed"
+}

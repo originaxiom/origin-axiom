@@ -3,9 +3,9 @@
  "verdict_sha256": "0a62ed54c06c50980e8f45a98c13ccd005c9ab6b7ee83d97753dfce2a86bfc66",
  "script": {
   "path": "relays/claims/banking/q0015_own.py",
-  "sha256": "fd0346c4be0f8627",
+  "sha256": "870f0567e9444975",
   "run_as": "python3 relays/claims/banking/q0015_own.py",
   "control": "python3 relays/claims/banking/q0015_own.py --plant-three"
  },
- "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 4 lines hashing f0bc6fbf2ca449f5 (the sealed verdict declares a85f9f4fd4aae177, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+ "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with residuals printed as bounds and three tested numbers printed to their tolerance's precision, in place of their machine digits. Bounds the sealed script tests: M1's lambda_1 - 1 as 1e-12 and lambda_2 - GKW as 1e-10; M3's lambda_1(1) - 1 as 1e-12 and |s* - 1| as 1e-10. M1's 48-against-40-node agreement, printed (4.4e-16 in the sealed run here) but not tested by the sealed script, is printed as the bound 1e-12, which the new script tests (M107). Printed to the precision of the tolerance each is tested against (M107): M1's lambda_2 to 10 decimals (tolerance 1e-10, -0.3036630029), M2's derivative to 6 decimals (tolerance 1e-6, -2.373138), and M3's s* to 10 decimals (tolerance 1e-10, 1.0000000000). Nothing else changes; the verdict and its word stand as sealed"
 }
