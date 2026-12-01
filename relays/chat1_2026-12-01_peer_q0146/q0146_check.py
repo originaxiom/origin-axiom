@@ -33,7 +33,7 @@ m015; the order of rho(lon) over the 2T surjections of m004 and s447 (the card: 
 
 PLANTS (one wrong input per condition; --plant U# runs that one and exits 1 if caught; --control runs all and exits 1
 if every plant is caught): U1 alpha(b) taken with the wrong sign. U2 s447's relator with its last letter dropped.
-U3 D_5's reflection acting trivially (so Z_10). U4 lon_hom = mer^(w_lon) lon^(w_mer). U0 has no plant.
+U3 D_5's reflection acting trivially (so Z_10). U4 (run 2) lon_hom = mer^(1 - w_lon) lon^(w_mer). U0 has no plant.
 
 NOT CHECKED HERE: the E_8 two-register spectra, the 8 -> 0 collapse, the multiplicities (36, 32) and (24, 24), the
 U(d_0) boundary domains (they need Q0008's weights y and r_0, r_1, not stated in full); the frozen file; S02, S03,
@@ -47,6 +47,11 @@ winding and U4 unknown. WHAT THIS SEAT KNEW BEFORE: those notes and A96; SnapPy'
 format); the card via the mask. Not blind to the mass ratios (W-L1); nothing here uses them.
 
 Decisive lines print booleans, counts and exact values only (the Mahler measures rounded to 15 decimals).
+
+RUNS. Run 1 (q0146_run1_*.txt) printed the verdict False on U0 alone: m015's (w_mer, w_lon) is (1, 2), not the (1, 0)
+this condition expected. That expectation was this seat's (SnapPy's longitude for m015 is not the homological one);
+the card claims no winding for m015. U0 is left as written. Run 1's U4 plant (mer^(w_lon)) was inert, since
+commuting parabolics' traces do not see that sign; run 2 replaces that plant only.
 """
 import hashlib
 import itertools
@@ -379,7 +384,7 @@ def wpow(word, k):
 def parabolic(R, mer, lon, wm, wl, plant=None):
     squares = set(FM[x][x] for x in range(1, 25))
     nonsq = next(x for x in range(1, 25) if x not in squares)
-    lon_hom = wpow(mer, wl if plant == "U4" else -wl) + wpow(lon, wm)
+    lon_hom = wpow(mer, 1 - wl if plant == "U4" else -wl) + wpow(lon, wm)
     traces = set()
     count = 0
     for s in (1, FN[1]):
