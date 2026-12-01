@@ -30,7 +30,9 @@ Reported, not judged: whether C lies in G_3; the unpaired factors at p = 5 and 7
 4 quadratics); |V_4 K_3|.
 
 PLANTS (one wrong input per condition; --plant J# runs that one alone and exits 1 if caught; --control runs all and
-exits 1 if every plant is caught): J0 R's third entry yz + x. J1 one sign change of V_4 replaced by a single sign
+exits 1 if every plant is caught): J0 (run 2; run 1's, R's third entry yz + x, never finished: without the Markoff
+invariant the orbit mod 405 fills much of the cube) the reduction mod p read as v + 1 mod p. J1 one sign change of V_4
+replaced by a single sign
 (PEER_Q0051's plant). J2 the elements of N_3 kept in the comparison. J3 L in place of L^-1 in W_tot (PEER_Q0051's
 plant). J4 the moves on Q_6 x O_p acting on the Q_6 factor alone.
 
@@ -42,6 +44,9 @@ PRIOR, before the run: PEER_Q0051 and its referee (J0's 9p sizes and abelianizat
 and 6 and 3, J4's 10 and 8 and the equal factor: all printed there); new here: [G_3, G_3] = 36, the 156/48 split,
 the G_4 cancellation, O_45's 4, the k = 3, 4 products. This seat's PEER_Q0154 (today) built the unscaled towers.
 Not blind to the mass ratios (W-L1); nothing here uses them.
+
+RUNS. Run 1 (run1/): J0 to J4 held; its plants stopped in the J0 plant, which did not finish, and the run was
+killed. Run 2 changes only that plant. The condition is as written.
 
 Decisive lines print booleans and integers only. Standard library, sympy and python-flint.
 """
@@ -310,7 +315,8 @@ def group_on(pts, fs, M):
 
 
 def j0(plant=None):
-    R = Rplant if plant == "J0" else Rm
+    R = Rm
+    sh = 1 if plant == "J0" else 0                         # run 2's plant
     sz = {M: len(orbit(S0, [Lm, R], M)) for M in (5, 7, 45, 63)}
     ab = {}
     for p in (5, 7):
@@ -323,7 +329,7 @@ def j0(plant=None):
             q = 3 ** k
             big = orbit(S0, [Lm, R], q * p)
             A, B = set(orbit(S0, [Lm, R], q)), set(orbit(S0, [Lm, R], p))
-            img = {(tuple(x % q for x in v), tuple(x % p for x in v)) for v in big}
+            img = {(tuple(x % q for x in v), tuple((x + sh) % p for x in v)) for v in big}
             prod[(k, p)] = (len(big), len(img) == len(big) and img == {(a, b) for a in A for b in B})
     ok = sz[45] == 8 * sz[5] and sz[63] == 8 * sz[7] and ab == {5: 2, 7: 2} and all(v[1] for v in prod.values())
     return ok, dict(sz=sz, ab=ab, prod=prod)

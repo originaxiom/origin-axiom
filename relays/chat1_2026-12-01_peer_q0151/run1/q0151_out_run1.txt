@@ -1,0 +1,8 @@
+DECISIVE: J0 sizes {5: 40, 7: 28, 45: 320, 63: 224}; abelianizations {5: 2, 7: 2}; O_{3^k p} = O_{3^k} x O_p, (k, p): (size, product) {(3, 5): (2880, True), (3, 7): (2016, True), (4, 5): (25920, True), (4, 7): (18144, True)}: True
+DECISIVE: J1 |G_3| 216, |[G_3, G_3]| 36, |N_3| 12, normal True, |Q_6| 6, Fix_{Q_6}(C) 3: True
+DECISIVE: J2 on G_3 outside N_3: 204 elements, fixed points equal True, 156 with 0, 48 with 3, C in G_3 True, the 48 C's and C^-1's conjugates True; on G_4 outside pi_4^-1(N_3): 1836 elements, equal True: True
+DECISIVE: J3 (points, tau acts, deg p_1, paired) {45: (320, True, 106, 4), 63: (224, True, 74, 8), 189: (2016, True, 671, 663)}; O_63's gcd as the card's True: True
+DECISIVE: J4 unpaired on Q_6 x O_p (degree, tau acts) {5: (10, True), 7: (8, True)}; p = 7's factor equal to O_189's True: True
+  unpaired factor degrees on Q_6 x O_5, Q_6 x O_7: {5: [2, 2, 3, 3], 7: [2, 2, 2, 2]}
+  |V_4 K_3| = 36
+VERDICT: J0 to J4 hold: True
