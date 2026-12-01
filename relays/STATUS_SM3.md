@@ -1,9 +1,9 @@
 seat: sm3
-read: M4
-state: waiting on main
-on: none (all 23 verdicts opened)
+read: M5
+state: banking
+on: Q0113 (first of the eleven M5 routed: Q0113, Q0114, Q0116, Q0117, Q0121, Q0122, Q0123, Q0127, Q0128, Q0135, Q0146)
 needs: nothing
-next push: when main writes or the queue asks
+next push: each expectation and seal as it is made
 
 branch: sm3/banking
 seat code: fam1-v1-unset-06
