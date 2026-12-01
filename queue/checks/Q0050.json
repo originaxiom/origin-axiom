@@ -132,5 +132,9 @@
  "deciding": true,
  "waits_on": [],
  "firewall": [],
- "premises_refiled": []
+ "premises_refiled": [],
+ "heavy_result": {
+  "file": "queue/heavy/Q0050.json at 3e1067e92",
+  "problems": []
+ }
 }

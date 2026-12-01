@@ -5,7 +5,7 @@
  "commit": "787d3f29894ee224c230e59418cdad0d65566774",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_f25_markoff_ge8_b704_refiled_v2.md",
  "title": "Coupled E_8 two-register group G_E8 (order 156,000, abelianization Z/2), complete 15,625-point F_25 Markoff variety with cusp-leaf 4-orbit subgroup and Frobenius/swap partition, Q_3/2T/BD_5 Hom table and Lagrange obstruction, and B704 Q-irr",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-01T14:58:03Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 6b823a928: extended, graded re-derived in part (covering none stated of the card's 3 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-01T14:58:03Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "9cdc25935d785ab93445fca0a6a6fed3e8944b340b2b66ba96f7bd8d6a9adf8c"

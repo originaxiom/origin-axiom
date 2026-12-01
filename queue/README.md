@@ -129,7 +129,10 @@ K3 hold for it as for any banking seat. A route is refused, said in the round's 
 - is the other banking seat.
 
 A card routed twice is routed by neither. The landing tool derives a routed card with its substitute, and refuses a
-route the round would refuse. The listener asks the substitute, and not the seat it replaces.
+route the round would refuse. The listener asks the substitute, and not the seat it replaces. [2026-12-01, Review 92;
+main's M104: the listener reads the seats and the routes through the round's own readers, `banking.seats` and
+`banking.read_routes`, and keeps a route only where `banking.route_problems` finds nothing, the card's text read on the
+queue's branch; so a card routed twice asks neither substitute, and a route the round refuses asks no one.]
 
 **`depends` required after M97.** A peer note first sighted after M97 landed on main gives `script.depends`, or it is
 refused. When M97 landed is read from main's history: the first-parent commit that brought M97's optional `depends`. A

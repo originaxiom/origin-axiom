@@ -1109,3 +1109,13 @@
 {"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0160", "text": "Q0160 is refiled by Q0162, and is not taken further"}
 {"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0162", "text": "Q0162 waits on Q0119 (D6)"}
 {"at": "2026-12-01T14:30:21Z", "branch": null, "card": "Q0127", "text": "Q0127 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T14:30:21Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0050", "text": "Q0050 REPRODUCED from the author's heavy rerun (deciding: True)"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0050", "text": "Q0050 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0150", "text": "Q0150 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0156", "text": "Q0156 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0150", "text": "Q0150 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0150.md on the queue's branch"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0156", "text": "Q0156 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0156.md on the queue's branch"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0150", "text": "Q0150 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0150", "text": "Q0150 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0156", "text": "Q0156 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T14:58:03Z", "branch": null, "card": "Q0156", "text": "Q0156 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
