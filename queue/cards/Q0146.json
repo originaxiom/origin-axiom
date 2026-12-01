@@ -5,7 +5,7 @@
  "commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step4_intrinsic_three_roots_m004_m015_s447.md",
  "title": "Intrinsic topology, Stallings-Brown fibredness, finite-target orbits, and two-register E8 peripheral boundary domains across m004, m015 (knot 5_2), and s447 (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-01T19:23:19Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at dc60e34b3: RETURNED: the returning verdict's point holds in part. Both seats reproduce the card's topology and finite targets from the frozen census: the Alexander polynomials and Mahler measures, m004 fibred of genus 1, s447 fibred of genus 9, m015 not fibred, the surjection counts onto 2T, 2O, D_5 and 2I, and tr(lon_hom) = -2 on every parabolic SL(2, F_25) surjection. For the E_8 statements, the card writes p_m(y) and p_l(y), and its premise Q0008 (VERIFIED, its card at 2de93d2e65) writes the construction in words, the sheet lift's r, j included; but neither card writes the 248 weights' coordinates (y_0, y_1) in the convention p_m(y) = 8 y_0 mod 20 reads, so a seat that did not bank Q0008 must rebuild that convention, and the counts 8, 0, (36, 32) and (24, 24) rest on it. The accepting seat rebuilt them with its own Q0008 script. Refile with the weights' y written (or the Cartan embedding that gives them), or with one file that builds them pinned at a stated commit; the parts both seats confirm carry over."
   }
  ],
  "claim_sha256": "a23137771de9d5d53e34deba042c24653185562edc0c59c01b27556716d23a0d"
