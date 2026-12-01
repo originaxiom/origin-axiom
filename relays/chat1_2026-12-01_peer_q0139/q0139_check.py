@@ -10,8 +10,8 @@ DEFINITIONS, the card's (none masked). BD_5 = <r, j | r^5 = 1, j^2 = -1, j r j^-
 surjection has H_per = C_4 when <rho(m), rho(l)> has order 4. F_25 = F_5[d]/(d^2 - 2). A full-2D parabolic hit:
 generators' images in SL(2, F_25) with every relator = I, the meridian's image M = s_m [[1, 1], [0, 1]] and the
 longitude's L = s_l [[1, tau], [0, 1]], s_m, s_l in {+1, -1}, tau in F_25 outside F_5, onto SL(2, F_25). Hits are
-counted up to conjugation by {[[1, v], [0, 1]]}, which fixes M and L (orbits by a canonical form). alpha_Z = (1_{s_m = -1},
-1_{s_l = -1}); beta_j = (1_{ord rho(m) = 4}, 1_{ord rho(l) = 4}) for a BD_5 surjection with H_per = C_4. kills_128:
+counted up to conjugation by {[[1, v], [0, 1]]}, which fixes M and L (orbits by a canonical form). alpha_Z =
+(1_{s_m = -1}, 1_{s_l = -1}); beta_j = (1_{ord rho(m) = 4}, 1_{ord rho(l) = 4}) for a BD_5 surjection with H_per = C_4. kills_128:
 a hit with alpha_Z != 0 and a C_4 surjection exist; kills_248: a hit and a C_4 surjection with alpha_Z != beta_j.
 Mod-5 reflection: tau -> -Frob(tau), Frob(a + b d) = a - b d; broken when the hits' tau set is not closed under it.
 
@@ -50,7 +50,8 @@ Decisive lines print booleans, counts and exact values only.
 
 RUNS. Run 1 (q0139_run1_*.txt) printed all four decisive lines, each True, then crashed before its last two lines: the
 reported line's improper counts were stored under the same keys as s754's results. Run 2 stores them under their own
-keys and rewraps one docstring line; nothing else changed.
+keys and rewraps one docstring line; nothing else changed. Run 3 rewraps one more docstring line (too long);
+its outputs are the record, run 2's kept as q0139_run2_*.txt.
 """
 import hashlib
 import itertools
