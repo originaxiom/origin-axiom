@@ -1,0 +1,6 @@
+DECISIVE: U0 presentations and words the import's, H_1 = Z, windings {'m004': (1, 0), 'm015': (1, 2), 's447': (11, 13)}: False
+DECISIVE: U1 Delta {'m004': [1, -3, 1], 'm015': [2, -3, 2], 's447': [1, -1, 1, -1, 1, -1, 1, -1, 0, 1, 0, -1, 1, -1, 1, -1, 1, -1, 1]}, Mahler {'m004': '2.618033988749895', 'm015': '2.0', 's447': '1.447258819735331'}, |Delta(-1)| {'m004': 5, 'm015': 7, 's447': 15}: True
+DECISIVE: U2 Brown (fibred, span, endpoint counts) {'m004': (True, 2, (1, 1)), 'm015': (False, 2, (2, 2)), 's447': (True, 18, (1, 1))}: True
+DECISIVE: U3 surjections (count, orbits, orders of rho(lon)) {'m004->2T': (48, 4, [2]), 'm004->2O': (0, 0, []), 'm004->D5': (20, 2, [1]), 'm004->2I': (0, 0, []), 'm015->2T': (0, 0, []), 'm015->2O': (0, 0, []), 'm015->D5': (0, 0, []), 'm015->2I': (240, 4, [10]), 's447->2T': (48, 4, [3, 6]), 's447->2O': (144, 6, [4, 8]), 's447->D5': (20, 2, [2]), 's447->2I': (240, 4, [5, 10])}: True
+DECISIVE: U4 parabolic SL(2, F_25) surjections (count, traces of rho(lon_hom) as (a, b) = a + b d) {'m004': (200, ['(3, 0)']), 'm015': (200, ['(3, 0)']), 's447': (200, ['(3, 0)'])}: True
+VERDICT: U0 to U4 hold: False
