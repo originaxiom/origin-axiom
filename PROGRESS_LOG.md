@@ -21357,3 +21357,8 @@ The banking seats split on agy-exp's golden-rays card. Main settled it returned 
 third parts are named but not defined. One banking seat reproduced every number, so a refile with the definitions written in
 should bank.
 
+## 2026-12-01 — Three cards offered by hand (S306p)
+
+The census card that roadmap step 1 waits on, and two others, had sat two days with no peer because the round's rule saw no
+live peer for them. Main offered them by hand and asked the builder to find why.
+

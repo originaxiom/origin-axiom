@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M108 — 2026-12-01 — the round leaves three REPRODUCED cards unoffered (P-885)
+
+1. **Seen:** Q0101, Q0119 and Q0136 have sat at REPRODUCED since 2026-11-29 and 2026-11-30. Every round (the latest, run
+   46687664009) says for each "the offers tool's rule finds no live peer of another family (fam1-v1-unset-06: no branch
+   of it in the Pins table)", while the same round offers Q0164 to chat1 by the same rule, and `scripts/queue/offers.py`
+   run on main drafts a peer for all three (Q0119 and Q0136 to fam3-v1-high-03, Q0101 to fam1-v1-unset-03).
+2. **Main has offered the three by hand** in `queue/OFFERS.json`, so nothing waits now.
+3. **Asked:** find why the round's peer list, inside the runner, lacks the peers the tool finds on main (a branch the
+   runner did not fetch, the staleness date, or sm3's missing pin cutting the list short), and fix it. The round's line
+   should name the peers it found, not only the seats it left out. A test with a card the old code left unoffered.
+
 ### M107 — 2026-12-01 — M105's residual check: two more cases, from sm2's Q0068 (P-885)
 
 1. **For M105's comparison of a corrected script with the sealed one,** two more allowed differences, each disclosed in

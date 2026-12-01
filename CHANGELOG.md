@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p THREE UNOFFERED CARDS OFFERED BY HAND; THE ROUND'S PEER LIST ASKED OF THE BUILDER (P-885) (2026-12-01)
+
+- **`queue/OFFERS.json`:** Q0119 and Q0136 to agy-002, Q0101 to chat1; the round's own rule had left them unoffered for
+  two days. **`docs/seats/cld-advisor.md`:** why the runner's peer list differs from the tool's on main.
+
 ## S306p Q0068'S SPLIT SETTLED RETURNED FOR ITS FORM (P-885) (2026-12-01)
 
 - **`queue/SETTLEMENTS.json`:** Q0068 RETURNED by main: parts B and C use an orbit and a base polynomial that neither the

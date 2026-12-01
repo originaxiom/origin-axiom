@@ -1,4 +1,4 @@
-# THE COUNT, draft for step 1 of the roadmap (main, 2026-11-30; for chat1's cold read once the author locks the roadmap)
+# THE COUNT, draft for step 1 of the roadmap (main, 2026-11-30; updated 2026-12-01 for the cards banked that day; for chat1's cold read; the roadmap locked 2026-12-01, P-887)
 
 *The record's count in the two columns the roadmap's rules ask for: what holds unconditionally, and what holds on each
 frame. Each entry names its evidence and whether it is banked (a VERIFIED queue card), an arc on main from before the
@@ -33,7 +33,8 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
 | frame A | nine A-joints, S02, S03 chosen; A01, A10 fitted; S01 an ansatz | 14 | the scoreboard |
 | the identification price | the words that name the object's structures as physical ones | 13 | B1266, P-418 |
 | the root | the choice of ordering, and the restriction ("a knot complement in S^3"), counted once: as its own entry, or inside S02 and S03 if they do its work (on D1 and D2 S02 does; S03 on the rest is chat1's computation) | 1 or 2, pending | Q0119 (REPRODUCED), P-886 |
-| tracked apart until a dependency proof merges them | the hand; the Higgs reading's global bit; the parity filter's bit; the Galois sign; the single tick's direction; the reduction to Gamma(3) the chiral bridge carries; the CP moment's channel; the choice between the two level-5 Weil classes | 8, some possibly the same | Q0059, Q0075, Q0076, Q0078 (banked or at banking); P-847; agy's C87 |
+| tracked apart until a dependency proof merges them | the hand and the single tick's direction, one entry since Q0076 (on the register the hand is one relation that holds in every naming; what is left is the single tick's direction, trace 1 against -1, which the double tick does not see); the Higgs reading's global bit, which Q0088 shows is C04's hypercharge reading and an exact Z_2 torsor; the parity filter's bit; the Galois sign (one chosen bit, Q0042); the reduction to Gamma(3) the chiral bridge carries; the CP moment's channel; the choice between the two level-5 Weil classes | 7, some possibly the same | Q0076, Q0088, Q0042 (banked); Q0059, Q0075, Q0078 (banked); P-847; agy's C87 |
+| independence, on one joint ledger | five switches, each seen by an invariant of its own and none implied by the other four: S02's orientation, C04's hypercharge reading, the doublet parity +P_5, the matter parity P_M, the boundary cusp's localization (R = I_5 over F_2) | at least 5 independent | Q0090 (banked). The five operators sit side by side, not in one system; step 6's floor, in one common system and over a stated class of principles, is still owed (Q0148 offered) |
 
 ## What is banked since the 2026-11-06 count, and what it changes
 
@@ -42,8 +43,18 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
   (Q0059); the composite-level torsor (Q0078); the two-register kernel (Q0008, Q0019); the unique p = 5 split (Q0103);
   the Weil bundles' amplification (Q0092); the sunset (Q0013). None moves a row of the nineteen. Q0059 and Q0078 move the
   choices: each turns a hoped-for derivation into a priced bit.
-- **Not yet banked, and the count waits on them:** the hand (Q0076); the census (Q0119); the frozen-certificate refiles
-  (Q0096's and Q0105's); frame C's second computation (SM-C15).
+- **Banked 2026-11-30 and 2026-12-01:** the hand is one relation in every naming (Q0076); the Higgs reading's global bit is
+  C04's reading, an exact Z_2 torsor, while the shared family triplet (B1974's P1) and up opposite to down and lepton are
+  forced inside E_8 at no bit (Q0088); five switches independent on one ledger (Q0090); the native chiral markers against
+  the Weil spin-parity wall (Q0111); the line class's Galois sign one chosen bit, its odd tenth forced (Q0042); the
+  two-doublet dictionary fixes neither K nor k_u + k_d, so I-31 stays priced (Q0035); breaking U1-eta by a 27 singlet
+  leaves no discrete symmetry beyond the SM's (Q0037); the golden substitution realized only on the once-punctured torus
+  (Q0033). None moves a row of the nineteen. They move the choices: one entry fewer tracked apart (Q0076), two bits
+  identified as one (Q0088), and a floor of at least five independent bits on one ledger (Q0090).
+- **Not yet banked, and the count waits on them:** the census (Q0119, offered by hand 2026-12-01 after two days with no
+  peer) and with it whether S03 does the knot complement's work (Q0162, waiting on Q0119); frame C's second computation
+  (SM-C15, Q0149, offered: 28 of 28 entries agree); the scale joint (Q0158, offered); the roots (Q0157), the dimension
+  gate (Q0159) and the bulk-eliminated Schur complement (Q0154), at banking; the six switches in one operator (Q0148).
 
 ## Disclosed
 
