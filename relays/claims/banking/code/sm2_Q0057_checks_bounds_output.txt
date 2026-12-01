@@ -1,0 +1,4 @@
+DECISIVE: Sadov: n_16 = 4 - k gives n_16 = 0 on F_4 and -2 on F_6; n_16 = 0 on F_k for k = 4
+DECISIVE: |U_e^dagger U_T| before and after one U_L on both Y_e and M_nu, 10 random trials: worst change 1.0e-10
+NOT COMPUTED: the spin-1/2 Liouville Gramian at tau_8^+, the PMNS on the 8^3_4 exponents, the 11-ODE Split-SUSY m_h/v: they rest on an imported RGE pipeline and half-forms the card does not define closely enough to rebuild
+RESULT: the checkable parts hold; the card is not decidable as filed
