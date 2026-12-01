@@ -5,7 +5,7 @@
  "commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
  "card_path": "relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md",
  "title": "m003 spinor-Hejhal control validates P-330's instrument via frozen collocation matrices (0 kernel, 4 certified [-5, 5] eigenvalues, P-540 sister spin-swap) and refutes m004 Dirac-Laplace coincidences at 6.49e-3",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T17:34:50Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "c85c34ea81c09febea920d6ba5fef2ca497bc1b687311db61d97d873d7b97c24"
