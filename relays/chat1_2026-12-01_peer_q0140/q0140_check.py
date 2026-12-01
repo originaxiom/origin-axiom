@@ -30,9 +30,9 @@ C3 tau_FD(m004) = 2 sqrt(3) i and tau_FD(m003) = 1/2 + i sqrt(3)/2, each to 1e-1
 Reported, not in the verdict: each tau_FD and gap; SnapPy's own cusp shape reduced the same way, against this check's.
 
 PLANTS (one wrong input per condition; --plant C# runs that one and exits 1 if caught; --control runs all and exits 1
-if every plant is caught): C1 the meridian equation's right side -c in place of c in Newton. C2 X^2 + X + 1 in place of
-X^2 - X + 1 for m004. C3 the longitude's log-derivative replaced by i times the meridian's (so tau = i). C0, a hash
-and name check, has no plant.
+if every plant is caught): C1 the meridian equation's right side -c in place of c in Newton. C2 (run 3) m004 and m003
+swapped: m004 put among the ten tested as not quadratic, m003 tested against X^2 - X + 1. C3 the longitude's
+log-derivative replaced by i times the meridian's (so tau = i). C0, a hash and name check, has no plant.
 
 NOT CHECKED HERE: the shape fields' degrees [15, 13, 14, 14, 10, 27] (PEER_Q0047 found them; not repeated); the
 symbolic certification in Q[X]/(P); trace integrality beyond m004; part (3), the Fox cohomology on Aut(2T)-orbits,
@@ -50,10 +50,13 @@ the mass ratios (W-L1); nothing here uses them.
 Decisive lines print booleans, counts and exact values only.
 
 RUNS. Run 1 (outputs q0140_run1_*.txt) printed the verdict False on C3 alone: this script's tau came out in the lower
-half-plane for all 12 (m004's -2 sqrt(3) i, m003's 1/2 - i sqrt(3)/2), the derivative ratio giving -tau under SnapPy's
-orientation of the meridian and longitude; the reduction and the gaps are unchanged by tau -> -tau (gap 0 for m003
-and m004, above 1/100 for all 10 others in run 1). Run 2 adds one line, tau -> -tau when Im tau < 0, which puts tau
-where the condition's reduction (to |Re| <= 1/2, |tau| >= 1) assumes it; nothing else changed.
+half-plane for all 12 (m004's -2 sqrt(3) i, m003's 1/2 - i sqrt(3)/2). The derivative ratio is the complex conjugate
+of SnapPy's cusp shape (the mirror torus; a referee found this, run 2's comment had said -tau). The fold identifies
+mirrors, so the reduced tau_FD and the gaps are the same either way (gap 0 for m003 and m004, above 1/100 for all 10
+others in run 1). Run 2 adds two code lines, tau -> -tau when Im tau < 0, which puts tau where the condition's
+reduction (to |Re| <= 1/2, |tau| >= 1) assumes it; nothing else changed. Run 3, after the referee: this paragraph and
+the code comment corrected, and C2's plant replaced, since the first (X^2 + X + 1 for m004) touched only m004's half
+of C2 and left the quadratic test unplanted; nothing else changed. Run 2's outputs are kept as q0140_run2_*.txt.
 """
 import hashlib
 import json
@@ -133,8 +136,8 @@ def cusp_tau(m, z, plant=None):
     gm = grad_row(eqs[n], z)
     gl = [I * x for x in gm] if plant == "C3" else grad_row(eqs[n + 1], z)
     tau = sum(gl[j] * delta[j] for j in range(n)) / sum(gm[j] * delta[j] for j in range(n))
-    if tau.imag < 0:  # run 2: the ratio comes out as -tau with SnapPy's orientation of the curves; the same torus
-        tau = -tau
+    if tau.imag < 0:  # run 2: the ratio comes out as conj of SnapPy's cusp shape, its mirror; -tau keeps the
+        tau = -tau  # mirror (the fold identifies it with SnapPy's torus) and puts it in the upper half-plane
     rank_ok = svs[0] < mp.mpf(10) ** -140 and (n == 1 or svs[1] > mp.mpf(10) ** -10)
     return tau, rank_ok
 
@@ -170,12 +173,10 @@ def run(plant=None):
     c0 = sha == SNAP_SHA and sorted(M) == sorted(NAMES) and all(M[x]["cusps"] == 1 for x in NAMES)
     sol = {x: solve(M[x], plant if plant == "C1" else None) for x in NAMES}
     c1 = all(r < mp.mpf(10) ** -150 for (_, r) in sol.values())
-    z4 = sol["m004"][0]
-    if plant == "C2":
-        c2a = all(abs(z * z + z + 1) < mp.mpf(10) ** -150 for z in z4)
-    else:
-        c2a = all(abs(z * z - z + 1) < mp.mpf(10) ** -150 for z in z4)
-    nonquad = {x: any(not quadratic(z) for z in sol[x][0]) for x in OTHERS}
+    quad_one, others = ("m003", ["m004"] + OTHERS[1:]) if plant == "C2" else ("m004", OTHERS)
+    z4 = sol[quad_one][0]
+    c2a = all(abs(z * z - z + 1) < mp.mpf(10) ** -150 for z in z4)
+    nonquad = {x: any(not quadratic(z) for z in sol[x][0]) for x in others}
     c2 = c2a and all(nonquad.values())
     taus = {}
     rank = True
