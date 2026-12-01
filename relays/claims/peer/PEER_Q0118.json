@@ -1,0 +1,34 @@
+{
+  "card": "Q0118",
+  "card_commit": "a751f6978bfaeb0a7274a9d633026f92ae0eecb0",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0118/verify_q0118.py",
+    "sha256": "6447bea56642f596",
+    "run_as": "python3 relays/claims/peer/peer_q0118/verify_q0118.py",
+    "control": "python3 relays/claims/peer/peer_q0118/verify_q0118.py --control",
+    "depends": [
+      "the standard library",
+      "mpmath",
+      "numpy"
+    ]
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "59760231c8a971f0"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "note": "Independent zero-shared-code re-derivation in pure stdlib + mpmath + numpy (zero scipy, zero RNG, 80.32s vs heavy 1650s) using a 3-stage 6th-order Gauss-Legendre implicit Runge-Kutta Lame solver with log-graded puncture integration and precomputed vectorized 2D Dirichlet-cell-minus-horoball quadrature. Confirms all 10 decisive claims of Q0118: (1) P0 at 0.25 + 3.0i matches B1667's published (L_max, L_2, N_max, N_2) to 4.64e-7 (< 1e-6); (4-6) Re tau -> 0+ continuation reproduces all three mirror-axis uniformising accessory parameters to 6 digits (1.6i: 0.401417, 3.1i: 0.665051, 3.5i: 0.692854); (7) confirms Q0 root cause on Re tau = 0 where Im tr(A_a) = Im tr(A_b) = 0 holds identically (< 1e-11) at stuck c = 8.19e-4 while L_max blows up to unphysical 125.3 (control exits 1, zero stderr); (2, 8) row 315 (B1701) holds across all 9 tied 6-torsion lines at 1.6i (c*) and 0.5 + 2.4i (exact max |m2/m3 - 1| = 7.77e-16, small-vs-exact diff = 5.55e-16, Q1 diff = 4.44e-16); (9) Q2 confirms exact order-12 lepton zero across all 48 lines at 3.1i (max m1/m3 = 5.12e-16 <= 1e-12) and exact order-9 lift across all 36 lines at 3.5i (min 1.052e-7, max 1.206e-3, matching [1.05e-7, 1.21e-3] and confirming failure of P2's sealed 1e-6 bar); (3) row 324 (B1729) confirms exact order-5 transpose equality |R - 1| = 5.44e-11 (< 1e-8) and 3|N median log R2 = 0.063 (exact) / 0.104 (small) on deterministic 16-line order samples (non-3|N median 7.77e-16), separated from log 3 = 1.099 by > 1.0 (> 0.5). Structural extension inside verify_q0118.py: proves that on every row-315 tied line with unit u in {i, j, k}, the residue R[u] vanishes identically (0.0), forcing |m2/m3 - 1| = m1/m3 = 0 (< 4.5e-16) for ARBITRARY unequal positive channel weights — upgrading row 315 from an exact-norm check to a universal norm-independent theorem. 0 of 19."
+}
