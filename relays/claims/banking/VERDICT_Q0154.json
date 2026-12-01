@@ -1,0 +1,22 @@
+{
+ "card": "Q0154",
+ "card_commit": "932a4eadb2a9464d9cb3a8f17e28a1ecc60b9830",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned for E1, E2 and E4; E3 reproduces. E3, as the card defines it, holds exactly over Q(sqrt(5)) under this seat's own code: with U_1 = L R = [[1, 1], [1, 2]] and rho_Sym2(g)(M) = g M g^T in the orthonormal basis, Sym^2((L R)^n) has spectrum (phi^4n, 1, phi^-4n) for n = 1 to 12, its condition numbers at n = 1 to 4 are the card's (47 + 21 sqrt(5))/2, (2207 + 987 sqrt(5))/2, 51841 + 23184 sqrt(5) and (4870847 + 2178309 sqrt(5))/2, and the eigenbasis (1, phi), (phi, -1) gives the same for every n; the bidirectional Cesaro average has eigenvalues (Lambda_N, 2N + 1, Lambda_N)/(2N + 1) with Lambda_N - (2N + 1) = sum_{k=1}^N (phi^2k - phi^-2k)^2 > 0, so its top eigenvalue is double and sigma_2/sigma_3 = 1, for N = 1 to 12. E1, E2 and E4 cannot be recomputed from the card: they act on O_{3^k} and on Q_216 = O_243 / K_27 through L, R and X = C L C^-1 (and so W_6, K_cusp and Y_1) as moves on triples, but the card defines L and R only through U_1 = L R as 2 x 2 matrices, not as moves on triples, and defines neither the orbit O_{3^k} (its base point) nor K_27, nor pins a file at a stated commit that does (main's M73); so |Fix(C)| = 3, the diameters, the Neumann bound, the Schur complements and the chiral vorticity cannot be checked cold. This is the defect this seat returned in Q0068. To meet it: write the moves on triples, the orbit's base point and K_27 into the definitions, or pin the file that defines them. The control replaces (L R)^n by L^n: Sym^2 then has spectrum (1, 1, 1) and the card's condition numbers fail, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0154_own.py",
+  "sha256": "b27acfb2246e548c",
+  "run_as": "python3 relays/claims/banking/q0154_own.py",
+  "control": "python3 relays/claims/banking/q0154_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "76c3cd2dbe5dffdf"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

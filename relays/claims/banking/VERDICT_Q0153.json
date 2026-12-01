@@ -1,0 +1,22 @@
+{
+ "card": "Q0153",
+ "card_commit": "5ff0daaee42ef9501a27b67e8796cf736a295d39",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned for one definition: the card's pullback gamma^* is not the one under which its E4 identity holds; every other stated outcome reproduces under this seat's own code (mpmath at 60 to 170 digits, Z_1 by Chowla-Selberg after reduction to the fundamental domain, K_{3/2} and K_{5/2} in closed form). E1: at tau = i and 0.1234 + 1.1789 i, direct coset sums (each residue class's zeta part exactly and 1D Poisson in m within it) agree with p^(1-s) Z_1(g_ell tau) - Z_1(tau) below 1e-75 in all 52 (tau, p, ell, s) cases; the cusp Laurent ratios are p - 1 on ell_inf and -(1 - p^(1-2s)) on each ell_j, summing to -(1 - p^(2-2s)), the card's fractions exactly; on P^1(F_5), L and L R each have orbits [1, 5], fixing ell_inf and ell_2. E2: -(1 - 2^(1-2s)) = -31/32 at s = 3 and -31/1024 after the factor 1/32; the ratio (E_{ell_0}(tau, 3) - E(tau, 3)) / (E(tau, 3) - E(tau, 2)) lies in the card's brackets [4182692867, 4182692868]/10^9 at tau = i and [-1255263740, -1255263739]/10^9 at 1/4 + 3i/2. E3: for the 8 potentials (Z_1 and V_2, V_3, V_5 at s = 2, 3), tau = i is a strict saddle and rho a strict isotropic local minimum; F(rho) < F(i); F(rho) is below F at this seat's own 72 points (36 interior, 12 on each mirror arc; the card does not list its points) and none of them is stationary; V_2(rho, s) < 1e-140 and V_3(rho, s), V_5(rho, s) > 0. E4: the card writes (gamma^* chi_ell)(m', n') = chi_ell(a m' - b n', -c m' + d n') and claims Z_{gamma^* chi_ell}(gamma tau, s) = Z_{chi_ell}(tau, s). With that pullback, for gamma in {S, T, S T, T S^-1} at tau = 0.1234 + 1.1789 i, only 40 of the 104 configurations hold; the first failure is gamma = T, p = 3, ell_0, s = 2 (the written pullback sends ell_0 to ell_2, while Z_{chi_{ell_0}}(tau) equals Z_{chi_{ell_1}}(tau + 1)). From m + n gamma tau = ((d m + b n) + (c m + a n) tau)/(c tau + d), the pullback the sum gives is chi_ell(d m' + b n', c m' + a n'), and with it all 104 hold; the two agree for S (S^2 = -I and chi is even), not for T. To meet it: correct the pullback in the definitions (and name the four elements gamma and the 72 points). The control takes chi_ell = 1: every V_p vanishes identically and E1 and E3 fail, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0153_own.py",
+  "sha256": "878c3d56e865f98d",
+  "run_as": "python3 relays/claims/banking/q0153_own.py",
+  "control": "python3 relays/claims/banking/q0153_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "ea4042606a242df6"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
