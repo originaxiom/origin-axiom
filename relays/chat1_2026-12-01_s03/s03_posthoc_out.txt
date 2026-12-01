@@ -1,0 +1,13 @@
+knots with Mahler measure at most m004's: 243; amphicheiral among them: ['K10a103']
+D3 with S02 whole and S03: m004 first and alone False; dense rank 2 of 2723; first ['K10a103']; undecided kept 2721
+M6 with S02 whole and S03: m004 first and alone False; dense rank 1 of 2; first ['m004', 'm203']; undecided kept 0
+M7 with S02 whole and S03: m004 first and alone True; dense rank 1 of 1; first ['m004']; undecided kept 0
+  M6 first value 3: m003, S03 False, amphicheiral True
+  M6 first value 3: m004, S03 True, amphicheiral True
+  M6 first value 3: m202, S03 True, amphicheiral False
+  M6 first value 3: m203, S03 True, amphicheiral True
+  M6 first value 3: m206, S03 False, amphicheiral True
+  M6 first value 3: m207, S03 False, amphicheiral True
+  M6 first value 3: m208, S03 False, amphicheiral False
+  M6 first value 3: m410, S03 False, amphicheiral False
+  M6 first value 3: m412, S03 False, amphicheiral False

@@ -1,0 +1,20 @@
+{
+ "card": "Q0139",
+ "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0139/q0139_check.py",
+  "sha256": "7345b1876d987b7c",
+  "depends": [
+   "the standard library"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0139/q0139_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0139/q0139_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "b314a9e46cac779f"
+ },
+ "note": "Recomputed in other code (exact F_25, BD_5 and SL(2, F_3) arithmetic) on this seat's own SnapPy 3.3.2 census import (H_1 SnapPy's strings), not main's frozen file; the two likely share an upstream source. All four parts hold. T0: the 18 are three-generator; the import's peripheral words for s573, s754, s890 are the card's. T1: all 18 admit a BD_5 surjection with H_per = C_4 (existence); 10 admit 2T; 4 have H_1 = Z; exactly s573, s754, s890 have both. T2: every a in SL(2, F_25), b and c from the peripheral words, images closed: hits up to unipotent conjugation are 0 for s573 and s890 and 4 for s754, sign pairs (-1, -1) and (1, -1), tau 2 +- d; (1, 1) was searched. No candidate passing the relators had a proper image, so the card's '> 240' test (the Borel subgroup, order 600, passes it) mislabels nothing here. T3: s754 kills_128 and kills_248 and its tau set is broken by tau -> -Frob(tau). beta_j and the kills are this seat's readings (the card defines neither): kills read as existence over (hit, C_4 surjection) pairs. Not checked: the card's 'exact 7' completion of the H_1 = Z + 2T + lock_248 count; its frozen file, its solver's self-check, 'already on main'; P-876, P-581, B993, Q0019; controls and seal chain. Runs: the import ran before this check was written, its output unread but for m004's entry; run 1 crashed after its decisive lines (a key collision); run 2 fixes it; runs 3, 4 rewrap the docstring; the decisive lines never changed. Each plant alters one input and fails alone (T0 has none); the control exits 1. Known before: PEER_Q0047 (its import held these 18's words and H_1, seen before its condition; H_1 = Z with 2T at s573, s754, s890); PEER_Q0126 (2T counts and H_1 of m207, s556, s754, s882); PEER_Q0019 (m004's parabolic SL(2, F_25) representations); PEER_Q0137 (the frame) and Q0140 (s754's cusp, the card's mod-5 reflection); the card via the mask."
+}
