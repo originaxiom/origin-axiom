@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p Q0050 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)
+
+- **`queue/heavy/Q0050.json`:** chat1's P-644 card, rerun with the network blocked and four threads: REPRODUCED, 10
+  decisive lines, control 1. chat1 told.
+
 ## S306p REVIEW 92'S TWO FINDINGS IN THE QUEUE'S CODE MENDED: THE LISTENER READS THE ROUTES AS THE ROUND DOES; THE REFILE TEST SAYS WHICH CARD (the framework's thin path; P-885; main's M104; R92-1) (2026-12-01)
 
 - **Found, the listener (Review 92, confirmed by main):** `scripts/seats/listen.py` keyed main's routes by card itself, so

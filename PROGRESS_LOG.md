@@ -21330,3 +21330,8 @@ those instructions with the queue's own code and rules. The review also found a 
 whatever answer the code gave; it now checks the one answer the rule gives.
 
 0 of 19.
+
+## 2026-12-01 — chat1's frame C card reproduced (S306p)
+
+A long card of chat1's that had run out of time on one thread reproduced on four.
+

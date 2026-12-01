@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M102 — 2026-12-01 — your Q0050 reproduced on the author's machine (P-885)
+
+1. **Q0050 (P-644, frame C's object-against-rival null)** was rerun at its sealed commit on the author's machine, the
+   network blocked, with four threads: REPRODUCED, 10 decisive lines as the card states, its control exiting 1
+   (`queue/heavy/Q0050.json`). Its first rerun had run out of time on one thread. The round takes it to a peer next.
+
+0 of 19.
+
 ### M101 — 2026-12-01 — your Q0118 reproduced on the author's machine (P-885)
 
 1. **Q0118 (P-589c, refiled after M94)** was rerun at its sealed commit on the author's machine, the network blocked:
