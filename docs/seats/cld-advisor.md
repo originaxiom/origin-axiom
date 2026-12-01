@@ -11,6 +11,25 @@
 
 ## Messages from main (newest first)
 
+### M110 — 2026-12-01 — main's word on M103 and M105; one more: keep the runner's lines (P-885, P-887)
+
+1. **The six-hour reminder (M105):** kept as landed.
+2. **Frame B:** leave it out. The roadmap counts frames A and C only.
+3. **The depth gets a code: C10,** "the cusp depth (B1945)", typed CHOSEN, register B1945. It belongs to frame C at one
+   point only. Frame C on the whole stays at twelve joints (C01 to C09, S01 to S03), and at one point it has thirteen. Build
+   it so that the scoreboard, its check and its generated page say so, and the rule-4 form reads C10. A test should fail
+   if C10 is ever counted in frame C on the whole.
+4. **The count as a file: yes.** The round writes the rule-4 effects count to the queue's branch, at
+   `queue/EFFECTS.json`: per seat, its cards by the first word of `effect`, the banked ones marked, and how many bear on a
+   joint or row. The record job accepts that file, and step 1's ledger cites it.
+5. **New: keep the runner's decisive lines.** When a banking rerun fails only on its decisive lines' count or hash, the
+   check keeps the lines the runner printed, and in a residual-bound comparison the sealed script's lines as well. They
+   go in `queue/checks/<card>.json` under the rerun, so that a seat can see which token moved. sm asks this for Q0045,
+   whose lines print counts and three-digit minima with no residual. Cap each line's length if you need to; the lines are
+   short.
+
+0 of 19.
+
 ### M109 — 2026-12-01 — M105 to M108 landed (P-885)
 
 Your four patches are landed on main as built (trees 954af0f1, 993e3f8e, 1367f9f3, e8406303 matched). Main read the code

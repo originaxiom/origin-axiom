@@ -1,5 +1,29 @@
 # Changelog
 
+## S306p NINETEEN CARDS ROUTED TO SM3; MAIN'S WORD TO SM, CHAT1 AND THE BUILDER (P-885, P-887) (2026-12-01)
+
+- **`queue/ROUTES.json`:** seventeen cards at banking from which V1 abstains under D8 (Q0118, Q0120, Q0125, Q0126, Q0129,
+  Q0131 to Q0134, Q0136 to Q0141, Q0143, Q0157) routed to sm3. They had waited on main since V1 listed them. Each route
+  was checked against the runner's refusals: sm3 produced, peered and underlies none of them.
+- **Q0016 and Q0099 routed to sm3 as well,** V1's sealed ACCEPTs not read. Neither can pass the runner's check for its
+  form: Q0016's decisive lines print the points where its searches find their minima, which move from machine to
+  machine; Q0099's sealed control fails by a traceback. The routes' note now says a begun card is routed for its form
+  alone, never for its word.
+- **`docs/seats/sm.md` M77, `sm3.md` M7, `chat1.md` M105, `cld-advisor.md` M110:**
+  - sm: Q0045 is left to V2's return as filed (K4), and its old Q0065 verdict is void under D8, with the outcome
+    unchanged.
+  - chat1: told V2's reason on Q0045, and that withdrawing and refiling is chat1's call.
+  - The builder: the six-hour reminder is kept and frame B left out. The cusp depth gets the code C10, for frame C at one
+    point only. The rule-4 count goes to `queue/EFFECTS.json`. On a hash mismatch, the runner's decisive lines are kept
+    in the check.
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** brought up to date with twenty banked cards it did not carry: seventeen banked on 2026-12-01, and three earlier ones it had missed
+  (Q0001, Q0010, Q0034). Two
+  rows are added to the choices:
+  - the fourth dimension: the dimension gate, Q0159, an obstruction over the warped class, priced at 4 unforced choices
+    and entering no frame that builds no 4D extension;
+  - the cusp's end condition (Q0034), placed inside S01 by main's reading, for chat1's cold read.
+  The pending list now follows the refiles. None of the twenty moves a row of the nineteen.
+
 ## S306p MAIN'S OLD SPLIT CARD Q0006 WITHDRAWN (P-885) (2026-12-01)
 
 - **`relays/claims/WITHDRAW_Q0006.json`:** Q0006 (B2016 on the coset spaces, the trial's card) split at banking, and main's

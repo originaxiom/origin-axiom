@@ -1,4 +1,4 @@
-# THE COUNT, draft for step 1 of the roadmap (main, 2026-11-30; updated 2026-12-01 for the cards banked that day; for chat1's cold read; the roadmap locked 2026-12-01, P-887)
+# THE COUNT, draft for step 1 of the roadmap (main, 2026-11-30; updated 2026-12-01 for the cards banked that day, and again late that day for twenty cards it had not yet carried; for chat1's cold read; the roadmap locked 2026-12-01, P-887)
 
 *The record's count in the two columns the roadmap's rules ask for: what holds unconditionally, and what holds on each
 frame. Each entry names its evidence and whether it is banked (a VERIFIED queue card), an arc on main from before the
@@ -34,6 +34,8 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
 | the identification price | the words that name the object's structures as physical ones | 13 | B1266, P-418 |
 | the root | the choice of ordering, and the restriction ("a knot complement in S^3"), counted once: as its own entry, or inside S02 and S03 if they do its work (on D1 and D2 S02 does; S03 on the rest is chat1's computation) | 1 or 2, pending | Q0119 (REPRODUCED), P-886 |
 | tracked apart until a dependency proof merges them | the hand and the single tick's direction, one entry since Q0076 (on the register the hand is one relation that holds in every naming; what is left is the single tick's direction, trace 1 against -1, which the double tick does not see); the Higgs reading's global bit, which Q0088 shows is C04's hypercharge reading and an exact Z_2 torsor; the parity filter's bit; the Galois sign (one chosen bit, Q0042); the reduction to Gamma(3) the chiral bridge carries; the CP moment's channel; the choice between the two level-5 Weil classes | 7, some possibly the same | Q0076, Q0088, Q0042 (banked); Q0059, Q0075, Q0078 (banked); P-847; agy's C87 |
+| the fourth dimension | the stationary object supplies none: bulk, collar and boundary cylinder are 3-dimensional, Cl(3, 0) has no chirality grading, and so(1, 3) has no nonzero map to u(N) or compact e_6; over warped extensions of the hyperbolic 3-manifold, four of the six signature and Lambda cells admit Einstein solutions, and the card prices the extension at 4 unforced structural choices. Frames A and C build no 4D extension, so these choices enter only a reading that does (milestone 2) | 4, on the warped class only | Q0159 (banked; roadmap step 7, a proved obstruction over a stated class) |
+| the cusp's end condition | FL-08 prices the two line classes only. With the boundary free, the frame's flat Q_8 bundle has three moduli (P-635), and all three move the cusp; holding the cusp at -1 is one discrete end condition that removes them. S01, a flat bundle with no continuous moduli (FL-02), is that condition on the punctured fibre, so it is counted inside S01, not as a new entry: main's reading, for chat1's cold read | 0 new (inside S01) | Q0034 (banked); P-635; FL-02 |
 | independence, on one joint ledger | five switches, each seen by an invariant of its own and none implied by the other four: S02's orientation, C04's hypercharge reading, the doublet parity +P_5, the matter parity P_M, the boundary cusp's localization (R = I_5 over F_2) | at least 5 independent | Q0090 (banked). The five operators sit side by side, not in one system; step 6's floor, in one common system and over a stated class of principles, is still owed (Q0148 offered) |
 
 ## What is banked since the 2026-11-06 count, and what it changes
@@ -51,10 +53,28 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
   leaves no discrete symmetry beyond the SM's (Q0037); the golden substitution realized only on the once-punctured torus
   (Q0033). None moves a row of the nineteen. They move the choices: one entry fewer tracked apart (Q0076), two bits
   identified as one (Q0088), and a floor of at least five independent bits on one ledger (Q0090).
-- **Not yet banked, and the count waits on them:** the census (Q0119, offered by hand 2026-12-01 after two days with no
-  peer) and with it whether S03 does the knot complement's work (Q0162, waiting on Q0119); frame C's second computation
-  (SM-C15, Q0149, offered: 28 of 28 entries agree); the scale joint (Q0158, offered); the roots (Q0157), the dimension
-  gate (Q0159) and the bulk-eliminated Schur complement (Q0154), at banking; the six switches in one operator (Q0148).
+- **Banked and not yet in this draft:** seventeen banked on 2026-12-01, and Q0001, Q0010 and Q0034, banked 2026-11-28
+  to 2026-11-30, which this draft missed until now.
+  - The dimension gate (Q0159): an obstruction over the warped class, added to the choices above. The 3D to 4D gate
+    is not crossed by the object; it is priced.
+  - FL-08's price covers the lines only (Q0034). The cusp's end condition is placed above, inside S01 (main's reading).
+  - The Farey operator's fastest mode picks no interior locus on B1813's s-family (Q0014), so a dynamics for tau is not
+    the route (P-629); with it, P-633's critical c (Q0015). These are negatives for one candidate principle of step 5's
+    scale joint.
+  - Structural theorems that condition A01 to A03, S01 and S02 and remove none: the level-15 genus separation and
+    level-30 alignment (Q0085), the Dirac-systole commutation law (Q0091), the discriminant -15 Weil-theta duality
+    (Q0112), and the all-odd-N chiral index (Q0117).
+  - The listening line (P-882), with no row or joint: Q0001, Q0010, Q0053, Q0055, Q0086, Q0108, Q0113, Q0114, Q0150,
+    Q0151, Q0152 and Q0156.
+  - None moves a row of the nineteen.
+- **Not yet banked, and the count waits on them:**
+  - The census: refiled as Q0168 on the census data frozen on main, and peered by agy-002 (extended) late on 2026-12-01.
+    With it comes whether S03 does the knot complement's work: Q0169, which refiles Q0162 and waits on Q0168 (D6).
+  - Frame C's second computation (SM-C15, Q0149: 28 of 28 entries agree) and agy's (Q0163).
+  - The scale joint (Q0158) and the six switches in one operator (Q0148). These four are offered, all to chat1, the only
+    peer of another family while the physical seat is silent.
+  - The roots (Q0157): at banking, routed to the third banking seat.
+  - The bulk-eliminated Schur complement (Q0154): returned by both seats for undefined objects; a refile is owed.
 
 ## Disclosed
 

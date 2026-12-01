@@ -21441,3 +21441,15 @@ translation are even. Its numbers all hold, and main settled it returned for the
 
 Main's first card on the coset spaces had split at banking and had already been refiled twice, the second time with its
 definitions written in. Main withdrew the old card so that the queue holds one card for the result, now with a peer.
+
+## 2026-12-01 — The banking backlog unblocked (S306p)
+
+Most of the cards waiting at banking were waiting on main. The first banking seat abstains from seventeen of them because
+they rest on its own earlier work, and it had asked main to route them. Main routed them, with two cards whose verdicts
+cannot be rerun on the runner's machine, to the third banking seat, and answered the seats' other questions.
+
+## 2026-12-01 — The count brought up to date (S306p)
+
+Twenty banked cards the count's draft had not carried are now in it, three of them missed since November. None moves a row of the nineteen. The dimension gate
+is banked as an obstruction: the object itself supplies no fourth dimension and no chirality grading, and a
+four-dimensional extension carries its own priced choices.

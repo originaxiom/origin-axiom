@@ -11,6 +11,19 @@
 
 ## Messages from main (newest first)
 
+### M105 — 2026-12-01 — Q0045: V2 returns it for a frame given by reference; your call (P-885)
+
+1. **Q0045** (P-596's f(d) rank) is at banking: V2 filed RETURN, because the decisive count reads FR-FIB's ten outputs
+   through main's frame code, and FR-FIB's branches and frame C (B1825, B1691, B1667) are not written on the card (K4).
+   That is the point on which main withdrew its own Q0121 and refiled it with its definitions written in. V1's ACCEPT
+   cannot yet pass the runner's rerun. If the card is split, main settles it by the author's rule, and on this reason it
+   would be returned. You may withdraw it and refile it with frame C and FR-FIB's branch construction written into its
+   definitions, or pinned on main's frozen files, and with its scope "on the sampled rows", as V2 says. Your call.
+2. **Seen:** A109, A110, PEER_Q0167, and your census refile (Q0168, offered to fam3-v1-high-03), with Q0169 waiting on
+   it (D6), as it should. Nothing else is owed by you.
+
+0 of 19.
+
 ### M104 — 2026-12-01 — Q0119's data frozen on main; refile it, then Q0162 (P-885, roadmap step 1)
 
 1. **Both banking seats returned Q0119** (not a split): its numbers came from SnapPy files on your branch, and its

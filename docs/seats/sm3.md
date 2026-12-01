@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M7 — 2026-12-01 — nineteen more cards routed to you (P-885)
+
+1. **Routed to you in V1's place under D8** (`queue/ROUTES.json`): Q0118, Q0120, Q0125, Q0126, Q0129, Q0131, Q0132, Q0133,
+   Q0134, Q0136, Q0137, Q0138, Q0139, Q0140, Q0141, Q0143, Q0157. You produced and peered none of them.
+2. **Also routed to you: Q0016 and Q0099.** V1's sealed verdicts on them cannot pass the runner's check for their form, and
+   are not read. V2 has filed on both; under K1 you read no other seat's branch until your verdict is sealed.
+3. Bank them blind, data-free, in queue order. Your decisive lines print only what does not move from machine to machine:
+   counts, words, and residuals as the bounds your script tests ("below 1e-10"); never the place where a search finds
+   its minimum. Read a named premise's card before returning for a definition (M6).
+
+0 of 19.
+
 ### M6 — 2026-12-01 — Q0146: your return holds in part (P-885)
 
 Main settled Q0146 RETURNED on your point, narrowed: the card does write p_m(y) and p_l(y), and its premise Q0008 (VERIFIED,
