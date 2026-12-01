@@ -1,0 +1,8 @@
+ordered F_5-bases of F_25: 480; multiplicity histograms of the 64 weights: {((2, 12), (3, 12), (4, 1)): 480}
+commuting pairs in BD_5: 160; sum over the 4 spin structures of k_128, by <h_1, h_2>, over all bases and the 3 alpha_Z: {'C1': [8], 'C10': [4, 6], 'C2': [8], 'C4': [8], 'C5': [4, 6]}
+C_4 rows (alpha_Z == beta_j, k_120 on (0, beta_j, sigma_1, sigma_2), k_128 on the 4): {(True, (8, 4, 0, 0), (8, 0, 0, 0)): 28800, (False, (8, 4, 0, 0), (0, 0, 0, 8)): 19200, (False, (8, 4, 0, 0), (0, 0, 8, 0)): 19200, (False, (8, 4, 0, 0), (0, 8, 0, 0)): 19200}; the iff holds: False
+twelve SL(2, Z) basis changes of my own: k_128 per spin structure and the type of <h_1, h_2> invariant: True
+degenerate 1D lattices: 144; (type, direction a square in F_25^*, total k_128): [('C1', False, 32), ('C1', True, 24), ('C10', False, 0), ('C10', False, 24), ('C10', True, 0), ('C10', True, 26), ('C2', False, 32), ('C2', True, 24), ('C4', False, 32), ('C4', True, 24), ('C5', False, 0), ('C5', False, 24), ('C5', True, 0), ('C5', True, 26)]
+DECISIVE: (a) all 480 bases give {2: 12, 3: 12, 4: 1}; (b) over the 160 pairs and 3 alpha_Z, k_128 = 0 on all 4 spin structures exactly for C_4, total 8 for C_1 and C_2, 4 or 6 for C_5 and C_10, invariant under 12 SL(2, Z) changes; (c) on C_4, k_120 = (8, 4, 0, 0), the 128 silent, and the 248 collapses on alpha_Z and both v_0-antiperiodic structures iff alpha_Z != beta_j: False
+DECISIVE: (d) on degenerate 1D lattices C_4 gives 0, but C_1 and C_2 give 24 only when the line is spanned by a square of F_25^* (12 of the 24 directions) and 32 when by a non-square: False
+RESULT: the findings do not reproduce
