@@ -1,0 +1,23 @@
+{
+ "card": "Q0153",
+ "card_commit": "5ff0daaee42ef9501a27b67e8796cf736a295d39",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0153/q0153_check.py",
+  "sha256": "48f698aa18266ea0",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "mpmath",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0153/q0153_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0153/q0153_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "5688820326efb749"
+ },
+ "note": "Recomputed (brute force; Chowla-Selberg, 50 digits). Fault, on one clause: the covariance as the card writes it, Z_{gamma^* chi}(gamma tau, s) = Z_chi(tau, s) with its own gamma^*, fails on 88 of 156 configurations (S never). Substituting m' = dm + bn, n' = cm + an gives Z_chi(gamma tau, s) = Z_{gamma^* chi}(tau, s), which holds on all 156 to 1e-35. The two agree exactly on the 68 lines that (gamma^*)^2 fixes (the docstring's pre-run 'differ otherwise' missed 14 of them). The referee found that gamma^-1 tau in place of gamma tau rescues the card's form on all 156: likely a slip of statement; no other number is touched. G0 to G4 hold. G0: Z_1(i, s) = 2 zeta(s) beta(s); the sublattice formulas against brute-force zero-mean sums at four tau, every p, s and line (to 3.9e-9 of max(1, |Z|)). G1: the card's twelve [y^s]/zeta(2s) fractions; brute force agrees at 20i (the output's label says 4i, a slip). G2: L and LR on P^1(F_5) give orbits [1, 5] fixing ell_inf and ell_2. G3: floor(10^9 R) = 4182692867 at i, -1255263740 at 1/4 + 3i/2. G4: for the 8 potentials i a saddle, rho an isotropic minimum, F(rho) < F(i), V_2(rho) = 0, V_3, V_5 > 0 there. Extended: no other critical point on the three mirror arcs or a 15 x 15 interior grid of F cut at y <= 3 (not a proof). Not checked: -31/1024 as the card scales it; 'provably global'; the card's 104 configurations and 72 points; its precisions, countercheck, script, controls, seals. Plants fail alone; control exits 1. Known before: the formulas by hand; this seat's relays of 2026-11-10 (Epstein's hexagonal minimum, i a saddle of E(tau, 3), the parity lines' -(15/16) E(tau, 3), a 31/1024 coefficient), W-C3 (the Epstein-Poisson route), p631_two_loop.py (E_s by Bessel series, a twisted E(tau, 3)), isogeny_lemma.py (LR's fixed points on P^1(F_p)), PEER_Q0025 (P^1(F_5)), Q0128 (Chowla-Selberg); B1992 in V1 and A100; P-630 in A95, A98; P-882 in PEER_Q0127, Q0135, Q0150, Q0156; the card via the mask. The card's seat is fam3."
+}
