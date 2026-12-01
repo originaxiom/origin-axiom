@@ -1,0 +1,3 @@
+(captured) M3 the single-tick identities on all fifteen bundles and the spinor spectra (+-sqrt6 on 2_s; +-sqrt3, 0, 0 on 4_s): False
+(captured) CONTROL: plants ['M3']; each planted check fails: True (results {'M1': True, 'M2': True, 'M3': False, 'M4': False, 'M5': True, 'M6': False})
+(information) the planted copy prints a VERDICT line: False
