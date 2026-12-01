@@ -1,0 +1,112 @@
+{
+ "terms": {
+  "codes": [
+   "P-886",
+   "P-887",
+   "S02",
+   "S03"
+  ],
+  "words": [
+   "alone",
+   "complement",
+   "members",
+   "orientable",
+   "printed",
+   "roadmap"
+  ],
+  "words_left_out": [
+   "torsion-free",
+   "two-cusped",
+   "undecided"
+  ]
+ },
+ "producer_sweep": "the roadmap (docs/THE_ROADMAP_2026-12-01.md, § 3 \"the root\") and main's ledger draft (relays/THE_COUNT_2026-11-30_DRAFT.md, line 35) name this computation as owed by this seat; no arc or card computes it",
+ "topic": {
+  "regex": "P\\-886|P\\-887|S02|S03|alone|complement|members|orientable|printed|roadmap",
+  "verdict": "VERDICT topic-sweep /P\\-886|P\\-887|S02|S03|alone|complement|members|orientable|printed|roadmap/: 297 of 1763 arcs on main match (NEGATIVE 50, OPEN 20, PROVED 225, RETRACTED 2); 110 register rows match (DONE 57, QUEUED 53)",
+  "matches": [
+   "B1724",
+   "B1868",
+   "B1881",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1946",
+   "B1951",
+   "B1952",
+   "B1962",
+   "B1982",
+   "B3",
+   "B9",
+   "B947",
+   "B952",
+   "B953",
+   "B954",
+   "B955",
+   "B959",
+   "B960",
+   "B962",
+   "B964",
+   "B965",
+   "B969",
+   "B970",
+   "B971",
+   "B972",
+   "B973",
+   "B974",
+   "B975",
+   "B978",
+   "B984",
+   "B988",
+   "B993",
+   "B995",
+   "P-720",
+   "P-776",
+   "P-810",
+   "P-811",
+   "P-822",
+   "P-829",
+   "P-831",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-861",
+   "P-863",
+   "P-866",
+   "P-870",
+   "P-871",
+   "P-872",
+   "P-873",
+   "P-875",
+   "P-882",
+   "P-885",
+   "P-886",
+   "P-887"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CODEX TRANSCRIPT HARVEST (owner-relayed working transcript, not their commits alone). (1) R022 DOES NOT REFUTE B1182, and the boundary is pinned: their transcript summarises R022 as 'the original ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [
+  "Q0168"
+ ],
+ "premises_refiled": [
+  [
+   "Q0119",
+   "Q0168"
+  ]
+ ],
+ "firewall": []
+}

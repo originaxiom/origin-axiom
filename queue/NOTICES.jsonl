@@ -1332,3 +1332,10 @@
 {"at": "2026-12-01T20:04:55Z", "branch": null, "card": "Q0166", "text": "Q0166 REPRODUCED from the author's heavy rerun (deciding: True)"}
 {"at": "2026-12-01T20:04:55Z", "branch": null, "card": "Q0166", "text": "Q0166 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
 {"at": "2026-12-01T20:32:12Z", "branch": null, "card": "Q0081", "text": "Q0081 RETURNED (settled by main in queue/SETTLEMENTS.json at 7d73d781a)"}
+{"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0168", "text": "Q0168: origin/chat1/web-seat relays/claims/CLAIM_2026-11-29_row1_census.md (found on its branch; refiles Q0119)"}
+{"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0119", "text": "Q0119 is refiled by Q0168, and is not taken further"}
+{"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0169", "text": "Q0169: origin/chat1/web-seat relays/claims/CLAIM_2026-12-01_s03_does_the_knot_complements_work.md (found on its branch; refiles Q0162)"}
+{"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0162", "text": "Q0162 is refiled by Q0169, and is not taken further"}
+{"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0168", "text": "Q0168 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0169", "text": "Q0169 waits on Q0168 (D6; Q0119 is refiled by Q0168, read in its place)"}
+{"at": "2026-12-01T21:00:04Z", "branch": null, "card": "Q0168", "text": "Q0168 OFFERED to fam3-v1-high-03 on agy-002/verify"}
