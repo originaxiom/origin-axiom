@@ -21424,3 +21424,9 @@ The roadmap's step 4 card split at banking. Both banking seats confirm that m004
 knot 5_2 does not, with every finite-target count. One coordinate convention behind its E_8 counts is written nowhere, so
 it is returned for that alone.
 
+## 2026-12-01 — The census data frozen on main (S306p)
+
+Both banking seats returned the census of the root because its SnapPy numbers lived only on the producer's branch. Main
+checked a sample of them with its own code, found none different, and froze them on main, so the census can be refiled
+and decided at banking. Roadmap step 1 waits on that refile.
+

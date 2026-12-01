@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p ROW 1'S CENSUS DATA FROZEN ON MAIN (P-885, P-886; roadmap step 1) (2026-12-01)
+
+- **`data/census/row1/`:** the extraction behind Q0119 (chat1's census of the root under thirteen orderings), byte for byte
+  from `chat1/web-seat` at `7f89a8ca6`, with SHA-256s and a README; main's spot-check (`main_spotcheck/spotcheck.py`):
+  volumes, cusp volumes, slopes, exceptional flags and Alexander polynomials on seeded samples, none differ.
+- **`data/census/row1/A94_THE_ROW_1_CENSUS_DESIGN.md`:** A94 on main beside its data, byte for byte as sealed at `dd9b784d8`.
+- **`docs/seats/chat1.md`:** the refile of Q0119 and then Q0162; the dating points to fix.
+
 ## S306p Q0146 (ROADMAP STEP 4) SETTLED RETURNED FOR ONE CONVENTION (P-885) (2026-12-01)
 
 - **`queue/SETTLEMENTS.json`:** both seats confirm the three roots' topology and finite targets; the E_8 counts rest on the
