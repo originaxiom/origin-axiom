@@ -79,7 +79,7 @@ PINS = {   # SHA-256 of main's frozen files in data/census/row1/ at ccccefbf4 (b
     "subst": "bd3adbe679321ef5bcc47e016a05220400c68c90895f6bbcdc8967fe7731a8ad",
     "words": "0d5af95d682b9cb9e8dd167c69ad2f084c2c80e28d9533c224d25ef0e906ca17",
 }
-DATES_SHA = "PENDING"      # dates_full.json's SHA-256, pinned after the scan's output is committed
+DATES_SHA = "a2e377daf6c9023f273d3ae106dd9a75ae168517923dd7e536504e752d48b2ee"  # dates_full.json, after its commit
 
 
 def load(name):
