@@ -342,3 +342,9 @@ Q0123, Q0127, Q0128, Q0135, Q0146 (V1 on sm3/banking): both seals first sighted 
 Q0119, Q0151: both seals first sighted by the round of 2026-12-01T18:11Z; verdicts opened at 2026-12-01T18:14Z, each hashing to its seal.
 M18 (read 2026-12-01T18:25Z): the residual-bound check is on main; my ten corrections (Q0030, Q0053, Q0057, Q0077, Q0081, Q0085, Q0086, Q0091, Q0098, Q0099) stand as filed for it.
 M18 check, run here with main's banking.bound_problems before the next round: nine corrections accepted as filed; Q0085's was not (its sealed bound 1e-13 is written mp.mpf(10) ** -13, which the guard cannot read), so its new script now also tests drift < 1e-13 as a literal and its correction is refiled with the new script hash, the added test named in the reason (M107); its decisive lines are unchanged.
+A note to main on M18 (2026-12-01T19:23Z): the round of 19:10Z read my refiled Q0085 under M105 (VERIFIED) but still refused Q0057, Q0081, Q0091 and Q0098
+on the bare hash, with no word on their corrections. The cause, as I read scripts/queue/banking.py: a seat's check is cached on (verdict,
+seal, expectation, the other seal's sighting, mode, correction blob), not on the runner's own code, so a correction checked before M105 landed
+keeps its old refusal while the file is unchanged. I have refiled the nine (Q0030, Q0053, Q0057, Q0077, Q0081, Q0086, Q0091, Q0098, Q0099)
+with one sentence added to each reason saying so; nothing else changed, and each passes banking.bound_problems here. The builder may want the
+check's key to carry the runner's version, so that other seats' cached checks are re-read too.
