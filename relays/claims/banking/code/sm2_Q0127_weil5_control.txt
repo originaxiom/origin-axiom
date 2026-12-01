@@ -1,0 +1,14 @@
+SL(2, F_5): 120 elements, 21 with C^3 = I; C-equivariant triples: 960 faithful (|<L, R>| = 120) in all; 672 lift the PSL relation (X R^-1 = +-C); those with +C generate order at most 6; the faithful lifts number 240, with X R^-1 = -C on 240
+   r = 1: relations (S L)^3 = I, S^2 = P_inv, G^2 = 5, C^3 = I, C-equivariance, X R^-1 = P_inv C, dims 3 + 2: False; G_r = 0 + 1 sqrt5; tr L = 0 - 1 sqrt5; tr(L^2)/(tr L)^2 = 0 + 1/5 sqrt5; on W_+: tr L = 1/2 - 1/2 sqrt5, tr LR = 1/2 - 1/2 sqrt5; on W_-: tr L = -1/2 - 1/2 sqrt5, tr LR = 1/2 + 1/2 sqrt5; Ext^even: tr L = 7/2 - 3/2 sqrt5, tr LR = 5/2 - 1/2 sqrt5
+   r = 2: relations (S L)^3 = I, S^2 = P_inv, G^2 = 5, C^3 = I, C-equivariance, X R^-1 = P_inv C, dims 3 + 2: False; G_r = 0 - 1 sqrt5; tr L = 0 + 1 sqrt5; tr(L^2)/(tr L)^2 = 0 - 1/5 sqrt5; on W_+: tr L = 1/2 + 1/2 sqrt5, tr LR = 1/2 + 1/2 sqrt5; on W_-: tr L = -1/2 + 1/2 sqrt5, tr LR = 1/2 - 1/2 sqrt5; Ext^even: tr L = 7/2 + 3/2 sqrt5, tr LR = 5/2 + 1/2 sqrt5
+   r = 3: relations (S L)^3 = I, S^2 = P_inv, G^2 = 5, C^3 = I, C-equivariance, X R^-1 = P_inv C, dims 3 + 2: False; G_r = 0 - 1 sqrt5; tr L = 0 + 1 sqrt5; tr(L^2)/(tr L)^2 = 0 - 1/5 sqrt5; on W_+: tr L = 1/2 + 1/2 sqrt5, tr LR = 1/2 + 1/2 sqrt5; on W_-: tr L = -1/2 + 1/2 sqrt5, tr LR = 1/2 - 1/2 sqrt5; Ext^even: tr L = 7/2 + 3/2 sqrt5, tr LR = 5/2 + 1/2 sqrt5
+   r = 4: relations (S L)^3 = I, S^2 = P_inv, G^2 = 5, C^3 = I, C-equivariance, X R^-1 = P_inv C, dims 3 + 2: False; G_r = 0 + 1 sqrt5; tr L = 0 - 1 sqrt5; tr(L^2)/(tr L)^2 = 0 + 1/5 sqrt5; on W_+: tr L = 1/2 - 1/2 sqrt5, tr LR = 1/2 - 1/2 sqrt5; on W_-: tr L = -1/2 - 1/2 sqrt5, tr LR = 1/2 + 1/2 sqrt5; Ext^even: tr L = 7/2 - 3/2 sqrt5, tr LR = 5/2 - 1/2 sqrt5
+Galois z -> z^2 (sqrt5 -> -sqrt5) carries every r = 1 invariant to r = 2's, and r = 4 equals r = 1, r = 3 equals r = 2: True
+Traceback (most recent call last):
+  File "/home/user/origin-axiom/relays/claims/banking/code/sm2_Q0127_weil5.py", line 234, in <module>
+    cdims = [split(1), split(-1)]
+             ~~~~~^^^
+  File "/home/user/origin-axiom/relays/claims/banking/code/sm2_Q0127_weil5.py", line 227, in split
+    w, ph = cperm[p[0]]; w2, ph2 = cperm[p[1]]
+    ^^^^^
+TypeError: cannot unpack non-iterable NoneType object
