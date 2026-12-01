@@ -1,0 +1,105 @@
+{
+  "N3_order": 12,
+  "Q6_fix_C": 3,
+  "Q6_size": 6,
+  "all_controls_passed": true,
+  "all_k_bk_character_verified": true,
+  "all_k_ge3_unpaired_deg_p5": 10,
+  "all_k_ge3_unpaired_deg_p7": 8,
+  "all_k_ge3_unpaired_factors_p5": [
+    [
+      "x**2 + 2*x - 2",
+      1,
+      2
+    ],
+    [
+      "x**2 - 2*x - 2",
+      1,
+      2
+    ],
+    [
+      "x**3 - 3*x + 1",
+      1,
+      3
+    ],
+    [
+      "x**3 - 3*x - 1",
+      1,
+      3
+    ]
+  ],
+  "all_k_ge3_unpaired_factors_p7": [
+    [
+      "x**2 + x - 1",
+      1,
+      2
+    ],
+    [
+      "x**2 + x - 4",
+      1,
+      2
+    ],
+    [
+      "x**2 - x - 1",
+      1,
+      2
+    ],
+    [
+      "x**2 - x - 4",
+      1,
+      2
+    ]
+  ],
+  "card": "AGY-C97",
+  "crt_goursat_p5_p7_proved": true,
+  "goursat_ab_orders_p5_p7": [
+    2,
+    2
+  ],
+  "mod189_matches_q6_x_o7": true,
+  "mod189_paired_deg": 663,
+  "mod189_unpaired_deg": 8,
+  "mod45_paired_deg": 4,
+  "mod45_paired_factors": [
+    [
+      "x",
+      2,
+      1
+    ],
+    [
+      "x + 2",
+      1,
+      1
+    ],
+    [
+      "x - 2",
+      1,
+      1
+    ]
+  ],
+  "mod63_paired_deg": 8,
+  "mod63_paired_factors": [
+    [
+      "x + 1",
+      2,
+      1
+    ],
+    [
+      "x - 1",
+      2,
+      1
+    ],
+    [
+      "x**2 + 2*x - 1",
+      1,
+      2
+    ],
+    [
+      "x**2 - 2*x - 1",
+      1,
+      2
+    ]
+  ],
+  "refiles": "Q0051",
+  "zero_of_nineteen": true
+}
