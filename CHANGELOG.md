@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0146 (ROADMAP STEP 4) SETTLED RETURNED FOR ONE CONVENTION (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** both seats confirm the three roots' topology and finite targets; the E_8 counts rest on the
+  weights' coordinates y, written on neither the card nor its premise Q0008. agy-exp told the refile; sm3 told that a
+  banked premise's written definitions count.
+
 ## S306p MAIN'S Q0121 WITHDRAWN AND REFILED WITH ITS DEFINITIONS WRITTEN IN (P-885) (2026-12-01)
 
 - **`relays/claims/WITHDRAW_Q0121.json`:** Q0121 (B2016 on the coset spaces) split at banking: one seat accepted, the other

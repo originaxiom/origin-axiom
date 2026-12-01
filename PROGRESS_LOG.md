@@ -21418,3 +21418,9 @@ that fails at a single triple. No number on any of the three is found wrong.
 Main's card on the halving across coset spaces split at banking for the same fault main has been returning the seats'
 cards for: objects named but not defined. Main withdrew it and refiled it with the definitions written in.
 
+## 2026-12-01 — The roots card settled (S306p)
+
+The roadmap's step 4 card split at banking. Both banking seats confirm that m004 and s447 fibre (genus 1 and 9) and that the
+knot 5_2 does not, with every finite-target count. One coordinate convention behind its E_8 counts is written nowhere, so
+it is returned for that alone.
+

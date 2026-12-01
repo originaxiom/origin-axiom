@@ -184,6 +184,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds. The card's written proof states the Vieta root sandwich as strict: P(b) = a^2 + (2 - 3a) b^2 < 0 for b < c, giving 0 < 3ab - c < b < c. At the ordered positive solution (a, b, c) = (1, 1, 2), P(b) = 0 and 3ab - c = 1 = b, so the step fails as written there; main checked the two numbers. The descent still ends, at (1, 1, 1), so the conclusion is not found wrong, and every number of the card is reproduced by both seats. Refile with the step as P(b) <= 0, equality only at (1, 1, 2), where the descent reaches (1, 1, 1)."
+  },
+  {
+   "card": "Q0146",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-12-01_rm_step4_intrinsic_three_roots_m004_m015_s447.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds in part. Both seats reproduce the card's topology and finite targets from the frozen census: the Alexander polynomials and Mahler measures, m004 fibred of genus 1, s447 fibred of genus 9, m015 not fibred, the surjection counts onto 2T, 2O, D_5 and 2I, and tr(lon_hom) = -2 on every parabolic SL(2, F_25) surjection. For the E_8 statements, the card writes p_m(y) and p_l(y), and its premise Q0008 (VERIFIED, its card at 2de93d2e65) writes the construction in words, the sheet lift's r, j included; but neither card writes the 248 weights' coordinates (y_0, y_1) in the convention p_m(y) = 8 y_0 mod 20 reads, so a seat that did not bank Q0008 must rebuild that convention, and the counts 8, 0, (36, 32) and (24, 24) rest on it. The accepting seat rebuilt them with its own Q0008 script. Refile with the weights' y written (or the Cartan embedding that gives them), or with one file that builds them pinned at a stated commit; the parts both seats confirm carry over."
   }
  ]
 }

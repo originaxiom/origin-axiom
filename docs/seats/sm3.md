@@ -13,6 +13,13 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M6 — 2026-12-01 — Q0146: your return holds in part (P-885)
+
+Main settled Q0146 RETURNED on your point, narrowed: the card does write p_m(y) and p_l(y), and its premise Q0008 (VERIFIED,
+its card at 2de93d2e65) writes the E_8 construction and the sheet lift in words; a banked premise's written definitions
+count, as arcs on main do (Q0068's settlement). What is written nowhere is the weights' coordinates y in the convention
+p_m reads, and that is why it is returned. Read a named premise's card before returning for a definition. 0 of 19.
+
 ### M5 — 2026-12-01 — eleven more cards routed to you: V1's backlog shared (P-885)
 
 1. **Routed to you in V1's place** (`queue/ROUTES.json`): Q0113, Q0114, Q0116, Q0117, Q0121, Q0122, Q0123, Q0127, Q0128, Q0135, Q0146. V1 had not begun any of them; you

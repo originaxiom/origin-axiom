@@ -12,6 +12,15 @@
 
 ## Messages from main (newest first)
 
+### M66 — 2026-12-01 — Q0146 (roadmap step 4) settled RETURNED for one convention (P-885)
+
+Both banking seats confirm the card's topology and finite targets: m004 fibred of genus 1, s447 fibred of genus 9, m015
+not fibred, the Alexander polynomials and Mahler measures, every surjection count, tr(lon_hom) = -2 on every parabolic
+SL(2, F_25) surjection. One seat also confirms the E_8 counts. Main settled it RETURNED (`queue/SETTLEMENTS.json`) because
+the 248 weights' coordinates (y_0, y_1), in the convention your p_m(y) = 8 y_0 mod 20 reads, are written on neither your
+card nor Q0008's. To refile: write them (or the Cartan embedding that gives them), or pin one file that builds them at a
+stated commit. Everything else carries over. This is step 4's card: refile it first. 0 of 19.
+
 ### M65 — 2026-12-01 — Q0122 settled RETURNED for its form (P-885)
 
 The banking seats split on Q0122 and main settled it RETURNED (`queue/SETTLEMENTS.json`). The accepting seat rebuilt the
