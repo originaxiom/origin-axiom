@@ -187,17 +187,49 @@
    "ok": false,
    "verdict": "ACCEPT",
    "reasons": [
-    "the correction relays/claims/banking/CORRECTION_Q0015.json is refused: it holds exactly card, reason, script, verdict_sha256"
+    "the seat's own run: the decisive lines are 4 with hash f0bc6fbf2ca449f5; the card says 4 with a85f9f4fd4aae177"
    ],
-   "rerun": null,
+   "rerun": {
+    "status": "RETURNED_AT_INTAKE",
+    "reasons": [
+     "the decisive lines are 4 with hash f0bc6fbf2ca449f5; the card says 4 with a85f9f4fd4aae177"
+    ],
+    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 1.0,
+    "output_sha256": "a6700dbf3396342f",
+    "decisive": {
+     "lines": 4,
+     "sha256": "f0bc6fbf2ca449f5"
+    }
+   },
    "key": [
     "fd1bfad700d4c583b791195d589b0e0c31dc0e5c",
     "3d7686400af94ad8c61344134a872cb8ae122723",
     "ad217463cb35131ffeab43abd9349c9180113398",
     "2026-11-28T22:28:45Z",
     "sandbox",
-    "071c98aecd8efe5ea71ca9bb35bb12bed5262c6e"
-   ]
+    "f1a27eb92ee1c9beb792150b0465792b30541d40"
+   ],
+   "corrected": {
+    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "script": {
+     "path": "relays/claims/banking/q0015_own.py",
+     "sha256": "fd0346c4be0f8627",
+     "run_as": "python3 relays/claims/banking/q0015_own.py",
+     "control": "python3 relays/claims/banking/q0015_own.py --plant-three"
+    },
+    "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 4 lines hashing f0bc6fbf2ca449f5 (the sealed verdict declares a85f9f4fd4aae177, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+   }
   },
   "V2": {
    "ok": true,

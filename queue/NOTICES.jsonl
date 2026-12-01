@@ -1150,3 +1150,27 @@
 {"at": "2026-12-01T15:26:01Z", "branch": null, "card": "Q0157", "text": "Q0157 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-01T15:26:01Z", "branch": null, "card": "Q0159", "text": "Q0159 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T15:26:01Z", "branch": null, "card": "Q0159", "text": "Q0159 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0163", "text": "Q0163: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-01_agy_c105_frame_c_four_options_second_computation.md (found on its branch)"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0163", "text": "Q0163 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0163", "text": "Q0163 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0014", "text": "Q0014 at banking: V1: the seat's own run: the decisive lines are 15 with hash 654a5ce411ffcdc0; the card says 15 with c5e6ba1b9550ae21"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0015", "text": "Q0015 at banking: V1: the seat's own run: the decisive lines are 4 with hash f0bc6fbf2ca449f5; the card says 4 with a85f9f4fd4aae177"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0016", "text": "Q0016 at banking: V1: the seat's own run: the decisive lines are 8 with hash 6f757a0b993fcd07; the card says 8 with 63eae128efbedd1c"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0056", "text": "Q0056 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0057", "text": "Q0057 at banking: V1: the seat's own run: the decisive lines are 2 with hash 01a152eab6ca3691; the card says 2 with 1923e8e365bf6b2d; V2: the seat's own run: the decisive lines are 2 with hash 5617189aa0c163bc; the card says 2 with 228c514fd54f1882"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0058", "text": "Q0058 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0062", "text": "Q0062 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0068", "text": "Q0068 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0076", "text": "Q0076 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0081", "text": "Q0081 at banking: V1: the seat's own run: the decisive lines are 5 with hash ee67af6e94797268; the card says 5 with cd286d345aae6576; V2: the seat's own run: the decisive lines are 4 with hash 641031bc83b87f27; the card says 4 with 3dc553083a5e26c1"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0085", "text": "Q0085 at banking: V1: the seat's own run: the decisive lines are 5 with hash 3f86df1b4ca29b78; the card says 5 with d38b85a86fcadfb6; V2: the seat's own run: the decisive lines are 6 with hash f4b41927376d261d; the card says 6 with e57f9f00993644fa"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0086", "text": "Q0086 at banking: V1: no verdict opened yet; V2: the seat's own run: the decisive lines are 3 with hash dc394234c145621c; the card says 3 with e7336d175481ff37"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0088", "text": "Q0088 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0090", "text": "Q0090 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0098", "text": "Q0098 at banking: V1: the seat's own run: the decisive lines are 3 with hash 0f24118796ec7abf; the card says 3 with e7f9a4aea99aaa9b; V2: the seat's own run: the decisive lines are 2 with hash 0c1841d33aee0f03; the card says 2 with a31c69164ee5b8a0"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0108", "text": "Q0108 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0111", "text": "Q0111 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0112", "text": "Q0112 at banking: both seals first sighted by 2026-12-01T15:38:39Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0113", "text": "Q0113 at banking: both seals first sighted by 2026-12-01T15:38:39Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0150", "text": "Q0150 at banking: both seals first sighted by 2026-12-01T15:38:39Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T15:38:39Z", "branch": null, "card": "Q0156", "text": "Q0156 at banking: both seals first sighted by 2026-12-01T15:38:39Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
