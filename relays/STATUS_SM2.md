@@ -366,3 +366,4 @@ Round of 22:32Z: my worklist owed five things.
 - Q0167: ACCEPT, sealed. The output, AVX-512-off and export decisive hashes all match.
 - Q0168: ACCEPT, sealed. All thirteen orderings reproduce from the frozen inputs, and my own scan of main's history
   reproduces the dating.
+Round of 23:34Z: Q0074 VERIFIED (its residual-bound correction taken); Q0166's seals both sighted, its verdict (ACCEPT) opened.
