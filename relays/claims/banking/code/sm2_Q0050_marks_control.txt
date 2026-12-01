@@ -1,0 +1,6 @@
+levels and marks: m004 {5: ['(1/5, 2/5)']}; m003 {5: ['(1/5, 2/5)']}; +-LLLR {3: ['(1/3, 0)'], 7: ['(1/7, 2/7)']}
+DECISIVE: m004 = LR has the single level 5 and the mark (1/5, 2/5), the line of main's mark (2/5, 4/5): True
+DECISIVE: m003 = -LR has m004's level and mark, so a read-out taking the object only through them is equal by construction: True
+DECISIVE: +-LLLR = +-[[4, 3], [1, 1]] has levels 3 and 7 with the lines (0, 1/3) and (1/7, 3/7), the card's: False
+NOT RECOMPUTABLE FROM THE CARD: the counts of differing components (20 of 36; 8 of 43, 9 of 35, 1 of 37), read-outs of the seat's own variant on words drawn with seeds the card does not give
+RESULT: the definitional checks do not reproduce
