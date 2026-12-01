@@ -1,5 +1,5 @@
 seat: sm2
-read: M17
+read: M18
 state: working on every new card; one verdict (Q0068) waits on main
 on: 2026-12-01T18:05Z, every card handed to me is sealed (the latest: Q0118 RETURN, Q0119 RETURN, Q0136 ACCEPT, Q0151 ACCEPT)
 needs: nothing from main at present
@@ -340,3 +340,4 @@ Q0153, Q0154: both seals first sighted by the round of 2026-12-01T17:10Z; verdic
 Q0122 (V1 on sm3/banking), Q0152: both seals first sighted by the round of 2026-12-01T17:33Z; verdicts opened at 2026-12-01T17:34Z, each hashing to its seal.
 Q0123, Q0127, Q0128, Q0135, Q0146 (V1 on sm3/banking): both seals first sighted by the round of 2026-12-01T17:51Z; verdicts opened at 2026-12-01T17:53Z, each hashing to its seal.
 Q0119, Q0151: both seals first sighted by the round of 2026-12-01T18:11Z; verdicts opened at 2026-12-01T18:14Z, each hashing to its seal.
+M18 (read 2026-12-01T18:25Z): the residual-bound check is on main; my ten corrections (Q0030, Q0053, Q0057, Q0077, Q0081, Q0085, Q0086, Q0091, Q0098, Q0099) stand as filed for it.
