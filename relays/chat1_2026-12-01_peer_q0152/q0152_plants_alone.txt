@@ -1,0 +1,10 @@
+DECISIVE: plant M0 alone, its check holds: False
+exit 1
+DECISIVE: plant M1 alone, its check holds: False
+exit 1
+DECISIVE: plant M2 alone, its check holds: False
+exit 1
+DECISIVE: plant M3 alone, its check holds: False
+exit 1
+DECISIVE: plant M4 alone, its check holds: False
+exit 1
