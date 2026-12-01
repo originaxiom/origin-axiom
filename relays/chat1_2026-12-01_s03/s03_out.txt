@@ -1,0 +1,30 @@
+DECISIVE: K1 the import's hash pinned and complete True; SnapPy's H_1 against |det(A - I)| = 1 on the 26 C5 torus bundles: True
+DECISIVE: K2 the census's hyperbolic torus-bundle classes with torsion-free H_1: ['m000', 'm004']; exactly LR's (m004) and LP's (m000): True
+DECISIVE: D1: orientable and S03: yes; m004's dense rank 1 of 3; first ['m004']
+DECISIVE: D2: orientable and S03: yes; m004's dense rank 1 of 1; first ['m004']
+DECISIVE: D3: orientable and S03: moot (the knot complement is built into the ordering); m004 not first and alone; m004's dense rank 60 of 2970; first ['K10a103', 'K10a41', 'K10n26', 'K10n29', 'K11n106']
+DECISIVE: D4: orientable and S03: undecided here, on the literature (kept: False, dropped: True); m004's dense rank 1 of 1; first ['m004']
+DECISIVE: D5: orientable and S03: yes; m004's dense rank 1 of 1; first ['m004']
+DECISIVE: M1: orientable and S03: yes; m004's dense rank 1 of 3137; first ['m004']
+DECISIVE: M2: orientable and S03: yes; m004's dense rank 1 of 3137; first ['m004']
+DECISIVE: M3: orientable and S03: yes; m004's dense rank 1 of 3123; first ['m004']
+DECISIVE: M4: orientable and S03: moot (the knot complement is built into the ordering); m004 first and alone; m004's dense rank 1 of 2970; first ['m004']
+DECISIVE: M5: orientable and S03: yes; m004's dense rank 1 of 3137; first ['m004']
+DECISIVE: M6: orientable and S03: no; m004's dense rank 1 of 5; first ['m004', 'm202', 'm203']
+DECISIVE: M7: orientable and S03: no; m004's dense rank 7 of 168; first ['m289', 'm291', 'm389']
+DECISIVE: M8: orientable and S03: moot (the knot complement is built into the ordering); m004 first and alone; m004's dense rank 1 of 2970; first ['m004']
+DECISIVE: S03 does the knot complement's work on ['D1', 'D2', 'D5', 'M1', 'M2', 'M3', 'M5']; not on ['M6']; undecided on ['D4']; moot on M4, M8 (and D3)
+  D1: S03 alone, m004 first and alone False (first ['m000']); S02 whole with S03, first and alone True (0 members undecided by SnapPy kept)
+  D2: S03 alone, m004 first and alone False (first ['m000']); S02 whole with S03, first and alone True (0 members undecided by SnapPy kept)
+  D3: S03 alone, m004 first and alone False (first ['K10a103', 'K10a41', 'K10n26']); S02 whole with S03, first and alone False (2955 members undecided by SnapPy kept)
+  D4: S03 alone, m004 first and alone False (first ['m000']); S02 whole with S03, first and alone True (0 members undecided by SnapPy kept)
+  D5: S03 alone, m004 first and alone True (first ['m004']); S02 whole with S03, first and alone True (0 members undecided by SnapPy kept)
+  M1: S03 alone, m004 first and alone False (first ['m000']); S02 whole with S03, first and alone True (2955 members undecided by SnapPy kept)
+  M2: S03 alone, m004 first and alone False (first ['m000']); S02 whole with S03, first and alone True (2955 members undecided by SnapPy kept)
+  M3: S03 alone, m004 first and alone False (first ['m000']); S02 whole with S03, first and alone True (2955 members undecided by SnapPy kept)
+  M4: S03 alone, m004 first and alone True (first ['m004']); S02 whole with S03, first and alone True (2955 members undecided by SnapPy kept)
+  M5: S03 alone, m004 first and alone False (first ['m000']); S02 whole with S03, first and alone True (2955 members undecided by SnapPy kept)
+  M6: S03 alone, m004 first and alone False (first ['m004', 'm202', 'm203']); S02 whole with S03, first and alone False (0 members undecided by SnapPy kept)
+  M7: S03 alone, m004 first and alone False (first ['m289', 'm291', 'm389']); S02 whole with S03, first and alone True (0 members undecided by SnapPy kept)
+  M8: S03 alone, m004 first and alone True (first ['m004']); S02 whole with S03, first and alone True (2955 members undecided by SnapPy kept)
+VERDICT: the checks K1, K2 hold: True
