@@ -13,6 +13,7 @@ the producer's code. Derivation only: no value is compared with a measured one. 
     python3 relays/claims/banking/q0077_own.py --control     the failing control: J_hat_cusp built from K_cusp + K_cusp^-1
 Exit 0 when the run computed (its findings are in the decisive lines); with --control, 1 when the card's outcome is lost."""
 import sys
+import functools
 import re as _re
 _print = print
 def _stable(s):
@@ -85,7 +86,7 @@ kp_red = all(tuple(t % 81 for t in O[pKp[i]]) == tuple(t % 81 for t in O[i]) for
 kp_336 = O[pKp[ix[(3, 3, 6)]]]
 kp_fix = sum(1 for i in range(N) if pKp[i] == i)
 kp_ord = next(r for r in range(1, 10) if (lambda p: all(p[i] == i for i in range(N)))(
-    __import__("functools").reduce(lambda a_, _: comp(pKp, a_), range(r), list(range(N)))))
+    functools.reduce(lambda a_, _: comp(pKp, a_), range(r), list(range(N)))))
 tauC = comp(pT, comp(pC, pT)) == inv(pC)
 tauK = comp(pT, comp(pKp, pT)) == inv(pKp)
 Hel = {}
@@ -212,7 +213,7 @@ for _ in range(5):
     pts_.append((a_, b_, complex(np.roots([1, -a_ * b_, a_ * a_ + b_ * b_])[0])))
 om_signs = [omega_ratio(MOV["K"], pts_), omega_ratio(["tau"], pts_)]
 O9, ix9, _ = orbit(9, (3, 3, 3)); F9 = moves(9)
-pL9 = perm(F9, O9, ix9, ["L"]); ordL = next(r for r in range(1, 30) if __import__("functools").reduce(lambda a_, _: comp(pL9, a_), range(r), list(range(len(O9)))) == list(range(len(O9))))
+pL9 = perm(F9, O9, ix9, ["L"]); ordL = next(r for r in range(1, 30) if functools.reduce(lambda a_, _: comp(pL9, a_), range(r), list(range(len(O9)))) == list(range(len(O9))))
 def pw(p_, e):
     out = list(range(N))
     for _ in range(e):

@@ -1,0 +1,11 @@
+{
+ "card": "Q0077",
+ "verdict_sha256": "357c205aea2be77eb5e0f762a412773598b78a34c40d717673861b776c5097d0",
+ "script": {
+  "path": "relays/claims/banking/q0077_own.py",
+  "sha256": "41d6060d6827e87a",
+  "run_as": "python3 relays/claims/banking/q0077_own.py",
+  "control": "python3 relays/claims/banking/q0077_own.py --control"
+ },
+ "reason": "only the script's form changed: the round's guard cannot read __import__, so the inline __import__(\"functools\") is now a plain import functools at the top; no computation changed, the decisive lines hash as the sealed verdict declares (3 lines, 6b26da349b7cfa1b) and the control still exits 1"
+}
