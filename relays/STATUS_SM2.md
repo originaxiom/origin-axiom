@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: working on every new card; one verdict (Q0068) waits on main
-on: 2026-12-01T18:05Z, every card handed to me is sealed (the latest: Q0118 RETURN, Q0119 RETURN, Q0136 ACCEPT, Q0151 ACCEPT)
-needs: nothing from main at present (my note of 19:2xZ on the cached checks is for the builder)
-next push: each VERDICT in a round after both its seals are sighted
+state: working on every card at banking; Q0167 and Q0168 in progress
+on: 2026-12-01T23:59Z, Q0050 sealed (RETURN), Q0166 sealed (ACCEPT); Q0074's refusal answered by a residual-bound correction
+needs: nothing from main at present
+next push: Q0167's and Q0168's seals; each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -349,3 +349,17 @@ keeps its old refusal while the file is unchanged. I have refiled the nine (Q003
 with one sentence added to each reason saying so; nothing else changed, and each passes banking.bound_problems here. The builder may want the
 check's key to carry the runner's version, so that other seats' cached checks are re-read too.
 Round of 19:26Z: the nine refiled corrections were read under M105/M107. Q0030, Q0057, Q0077, Q0098 RETURNED; Q0053, Q0086, Q0091 VERIFIED; Q0081 SPLIT (main's settlement); Q0099 waits on V1's control, not on my side. With Q0085 VERIFIED at 19:12Z, all ten corrections are taken.
+Round of 22:32Z: my worklist owed five things.
+- Q0074: the round refused my verdict. The runner's own run gave decisive lines hashing e1815344b86ff41b; mine and the
+  verdict give c785275dfa99c16e. The difference is in residuals at the noise floor (the runner has Python 3.14; I have
+  3.13). CORRECTION_Q0074.json is filed under M15/M107: sm2_Q0074_torsion_bounds.py prints the six residuals as the
+  bounds the sealed script tests (10^-40, 1e-25 three times, 1e-6, 1e-12), with a literal 1e-40 test added. Nothing else
+  changes, and banking.bound_problems passes here.
+- Q0050: RETURN, sealed. The counts are the producer's variant on words drawn with seeds the card does not give. The
+  levels, marks and lines it defines hold.
+- Q0166: ACCEPT, sealed. 45 and 100 classes of subgroups, (a) on 4 and on 8, the stabiliser's class in (a), all
+  recomputed without GAP.
+- Q0167: script, output and control committed. The seal follows its AVX-512-off and export runs.
+- Q0168: expectation committed. Main's frozen row-1 inputs are copied byte for byte onto this branch
+  (data/census/row1/), so the rerun's tree holds them. The census and the dating scan (main's history, outside the
+  rerun) are running.
