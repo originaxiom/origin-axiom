@@ -1,0 +1,22 @@
+{
+ "card": "Q0159",
+ "card_commit": "191f0d5ad5819a2707a289d86302930fbaf6eeb3",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The card bundles parts of different kinds, but each is written out on it, and this seat's own code decides every one, so the bundling does no harm (main's settlements of Q0022 and Q0051 return a bundle when one verdict cannot say which part holds). T: the three spines have Euler characteristic 1 - 2 + 1 = 0; bulk 3, boundary 2, collar 1 + 2 = 3, cylinder 1 + 2 = 3, not 4; P_+ (det +1) and P_- (det -1) both carry sigma = [[2, 1], [1, 1]] to its inverse. K: the card's Weyl gammas satisfy the Cl(1, 3) relations; the anticommutant has dimension 0 for the Pauli matrices (Cl(3, 0), with omega_3 = I_2) and 1 for the gammas, also after a fixed change of basis. S: det(g X g^H) = det X on Herm_2(C) for det g = 1; Riley's A = [[1, 1], [0, 1]], B = [[1, 0], [-omega, 1]] have no non-zero traceless commutant over Q(omega); so(1, 3)'s relations hold in the defining 4 x 4 representation (with J_a's sign chosen to meet them) and the trace identity the card's vanishing argument uses holds. E: from the Bourbaki Cartan matrices, E_6 and E_8 have 72 and 240 roots; the 27 is the Weyl orbit of omega_1; 2 J_3 = 2 rho^vee . w is an even integer on all of 27, 78 and 248; the Chevalley e_6 with the card's Frenkel-Kac sign satisfies Jacobi on all 76,076 basis triples (exact integers); its Killing form on the card's compact basis is real with signature (0, 78); the two A_2 principal triples (on a_0, a_2 and on a_4, a_5) are sl_2 triples that commute, their joint centralizer has dimension 8, and the 27's bi-weights are even (27 of 27). W (sympy, Poincare chart, K_3 = -1): R_00 = -3 a''/a and R_ij = (2 K_3 - eps(a a'' + 2 a'^2)) gamma_ij for eps = +-1; the unwarped product is never Einstein; the linear cone a = tau is flat for eps = -1, has Kretschmann 48/tau^4 for eps = +1, and the eps = -1 cone written with tau = e^s is Ricci-flat; the Einstein equations give the first integral (a')^2 = -eps(1 + Lambda a^2/3), whose right side is negative for every real a when eps = +1 and Lambda >= 0; a = L cosh(tau/L) (eps = +1, Lambda = -3/L^2) and L sin(tau/L), tau, L sinh(tau/L) (eps = -1, Lambda < 0, = 0, > 0) solve R_mn = Lambda g_mn: 4 of the 6 cells. Scope: the vanishing of so(1, 3) -> u(N) is the card's argument checked step by step, not a computation over every N; the stereographic chart is not recomputed. The control drops the Cartan term from the Frenkel-Kac sign: Jacobi fails on 9,956 triples, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0159_own.py",
+  "sha256": "fb0afa09b825a756",
+  "run_as": "python3 relays/claims/banking/q0159_own.py",
+  "control": "python3 relays/claims/banking/q0159_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "c9f4d0f955ccbd50"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
