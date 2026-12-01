@@ -1,7 +1,7 @@
 seat: sm2
 read: M14
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-12-01T13:40Z, every card handed to me is sealed (Q0141, Q0143 the latest)
+on: 2026-12-01T13:11Z, every card handed to me is sealed (Q0140 the latest: RETURN, part 4's F_25 sets swap m266 and s136)
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
