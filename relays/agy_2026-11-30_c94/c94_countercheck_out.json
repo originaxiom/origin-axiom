@@ -1,0 +1,14 @@
+{
+  "card": "AGY-C94",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_fixc_shells_and_neumann_walk_greens": true,
+    "RPF_3_full_inverse_boundary_block_recovery": true,
+    "RPF_4_monomial_sym2_and_cesaro_multiplicity": true,
+    "RPF_5_cayley_and_reflection_scrambling": true
+  },
+  "total_unitary_pairs_verified": 12
+}
