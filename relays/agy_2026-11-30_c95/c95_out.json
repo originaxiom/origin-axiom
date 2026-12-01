@@ -1,0 +1,62 @@
+{
+  "G11_order_str": "6675081346648644270174858629562264",
+  "all_controls_passed": true,
+  "card": "AGY-C95",
+  "cubing_ranks_k3_k10": [
+    2,
+    2,
+    3,
+    7,
+    7,
+    7,
+    12,
+    14
+  ],
+  "dims_k3_k11": [
+    2,
+    2,
+    3,
+    7,
+    7,
+    7,
+    12,
+    14,
+    14
+  ],
+  "frozen_cert_sha256_16": "8d5ed04ee6756f0c",
+  "hall_closure": {
+    "basis_commutators_sifted": 2278,
+    "conjugates_sifted": 272,
+    "cubes_sifted": 54,
+    "schreier_words_sifted": 96,
+    "unsifted_residuals": 0
+  },
+  "l4_pure_translations_mod9": true,
+  "log3_K_k3_k11": [
+    2,
+    4,
+    7,
+    14,
+    21,
+    28,
+    40,
+    54,
+    68
+  ],
+  "o729_full_permutation_verification": {
+    "cube_trivial_mod_3k_ok": true,
+    "direct_perm_ranks_k3_k6": [
+      2,
+      2,
+      3,
+      7
+    ],
+    "o729_size": 52488,
+    "trivial_below_and_inverses_ok": true
+  },
+  "poised_grid_points_verified": 540,
+  "refiles": "Q0051",
+  "slp_op_count": 2350,
+  "valuation_bound_terms_checked": 96,
+  "zero_of_nineteen": true
+}
