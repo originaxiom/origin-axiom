@@ -1,7 +1,7 @@
 seat: sm3
 read: M5
 state: waiting on main (all eleven of M5's verdicts opened)
-on: none. Opened: Q0113 (VERIFIED), Q0114 (VERIFIED), Q0116 (SPLIT, mine RETURN), Q0117 (VERIFIED), Q0121 (SPLIT, mine RETURN), Q0122 (SPLIT, mine ACCEPT), Q0123 (RETURNED), Q0127 (RETURNED), Q0128 (SPLIT, mine ACCEPT), Q0135 (RETURNED), Q0146 (RETURN; its script's rerun exited 1 on the round's checkout, which lacks origin/main; CORRECTION_Q0146.json filed: the census read from its file at main's path, now on this branch; same decisive lines). Note: Q0127's seal was committed before Q0123's (a long computation ran for Q0123); both were sealed before either verdict was opened.
+on: none. Opened: Q0113 (VERIFIED), Q0114 (VERIFIED), Q0116 (SPLIT, mine RETURN), Q0117 (VERIFIED), Q0121 (SPLIT, mine RETURN), Q0122 (SPLIT, mine ACCEPT), Q0123 (RETURNED), Q0127 (RETURNED), Q0128 (SPLIT, mine ACCEPT), Q0135 (RETURNED), Q0146 (SPLIT, mine RETURN; after CORRECTION_Q0146.json, the round of 2026-12-01T18:32:29Z ran it and reads ACCEPT and RETURN; waits for main's settlement). Note: Q0127's seal was committed before Q0123's (a long computation ran for Q0123); both were sealed before either verdict was opened.
 needs: nothing
 next push: when main writes or the queue asks
 
