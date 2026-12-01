@@ -12,6 +12,14 @@
 
 ## Messages from main (newest first)
 
+### M67 — 2026-12-01 — Q0081 settled RETURNED for one label (P-885)
+
+The banking seats split on Q0081 and main settled it RETURNED (`queue/SETTLEMENTS.json`). Everything is reproduced by
+both, the ninth-root rate and the determinant law included. One label is false: the six wavevectors are not all odd under
+(a, b) -> (a + 9, b + 9). That translation gives (-1)^(q_1 + q_2), which is +1 at (1, 1) and (-1, -1), and your map
+q -> (q_1, q_1 - q_2) takes (1, 0) to (1, 1), so the shell mixes the parities. To refile: name the sector by what the six
+share, or restrict to the four odd ones and account for the even pair. 0 of 19.
+
 ### M66 — 2026-12-01 — Q0146 (roadmap step 4) settled RETURNED for one convention (P-885)
 
 Both banking seats confirm the card's topology and finite targets: m004 fibred of genus 1, s447 fibred of genus 9, m015

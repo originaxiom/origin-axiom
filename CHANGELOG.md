@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p Q0081 SETTLED RETURNED FOR ONE LABEL (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** the card's six wavevectors are called odd under the half-period translation; two of them,
+  (1, 1) and (-1, -1), are even, and the shell mixes the parities. Every number is reproduced by both seats. agy-exp told.
+
 ## S306p Q0166'S HEAVY RERUN LANDED (P-885) (2026-12-01)
 
 - **`queue/heavy/Q0166.json`:** main's refile of B2016 with its definitions written in, rerun on the author's machine under

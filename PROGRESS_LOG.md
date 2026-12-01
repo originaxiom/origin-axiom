@@ -21430,3 +21430,9 @@ Both banking seats returned the census of the root because its SnapPy numbers li
 checked a sample of them with its own code, found none different, and froze them on main, so the census can be refiled
 and decided at banking. Roadmap step 1 waits on that refile.
 
+## 2026-12-01 — Main's refile rerun; a parity label returned (S306p)
+
+Main's refiled card on the coset spaces reran on the author's machine with the same decisive lines and is now with a peer.
+agy-exp's ninth-root card split at banking on one label: two of the six wavevectors it calls odd under the half-period
+translation are even. Its numbers all hold, and main settled it returned for the label alone.
+

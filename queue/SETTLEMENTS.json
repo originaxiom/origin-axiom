@@ -192,6 +192,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds in part. Both seats reproduce the card's topology and finite targets from the frozen census: the Alexander polynomials and Mahler measures, m004 fibred of genus 1, s447 fibred of genus 9, m015 not fibred, the surjection counts onto 2T, 2O, D_5 and 2I, and tr(lon_hom) = -2 on every parabolic SL(2, F_25) surjection. For the E_8 statements, the card writes p_m(y) and p_l(y), and its premise Q0008 (VERIFIED, its card at 2de93d2e65) writes the construction in words, the sheet lift's r, j included; but neither card writes the 248 weights' coordinates (y_0, y_1) in the convention p_m(y) = 8 y_0 mod 20 reads, so a seat that did not bank Q0008 must rebuild that convention, and the counts 8, 0, (36, 32) and (24, 24) rest on it. The accepting seat rebuilt them with its own Q0008 script. Refile with the weights' y written (or the Cartan embedding that gives them), or with one file that builds them pinned at a stated commit; the parts both seats confirm carry over."
+  },
+  {
+   "card": "Q0081",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-25_ninth_roots_honeycomb_markoff_flow_and_chirality.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds; main checked it. The card names its six wavevectors (1, 0), (1, 1), (0, 1), (-1, 0), (-1, -1), (0, -1) 'odd under central half-period torus translation (a, b) -> (a + 9, b + 9)', and its effect places the ninth-root rate 'in the half-period translation-odd Fourier sector'. On (Z/18Z)^2 that translation multiplies a character by exp(2 pi i 9 (q_1 + q_2)/18) = (-1)^(q_1 + q_2), which is +1 at (1, 1) and (-1, -1); and the card's own map q -> (q_1, q_1 - q_2) sends (1, 0) to (1, 1), so the shell mixes the two parities. The rate itself, the determinant law, the honeycomb bijection and every other statement are reproduced by both seats; only the parity label is false as written. Refile with the sector named by what the six wavevectors share, or with the claim restricted to the four odd ones and the even pair accounted for."
   }
  ]
 }
