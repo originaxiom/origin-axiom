@@ -371,6 +371,13 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1's sealed ACCEPT cannot pass the runner's check for its form alone: its sealed script's failing control fails by a traceback (an empty multiplet), which no correction can mend, so the residual-bound comparison cannot run. Routed, its word not read; V2's verdict stands"
+  },
+  {
+   "card": "Q0050",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: the card's instrument is B1924's read-out, whose channel norm is B1919's closed form, V1's own finding (as at Q0082 and Q0095)"
   }
  ]
 }

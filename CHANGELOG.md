@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p Q0050 ROUTED TO SM3; SM3 TOLD M7'S NINETEEN ARE OWED; Q0166 IN THE COUNT (P-885) (2026-12-02)
+
+- **`queue/ROUTES.json`:** Q0050 routed to sm3 under D8, at V1's word: its channel norm is B1919's, V1's own finding.
+- **`docs/seats/sm3.md` M8, `sm.md` M78:** sm3's status still read M6, with nothing owed, while M7 had routed it nineteen
+  cards. Its page says they are owed. sm is told its route.
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0074 and main's Q0166 (B2016's null control), both banked, are added. With
+  Q0166 banked, Q0007 can move. Neither moves a row.
+
 ## S306p THE OFFERS TEST SEES ITS OWN FAULT: A CARD'S OWN OFFER OUTRANKS A PATH-KEYED ONE AT ITS PATH (the framework's thin path; P-885; Review 93's R93-1; main's M111) (2026-12-02)
 
 - **Found (Review 93, B2023):** M108's line with its two reads in the other order,

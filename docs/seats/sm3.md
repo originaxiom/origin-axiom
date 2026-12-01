@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M8 — 2026-12-02 — one more card, and M7's nineteen are yours (P-885)
+
+1. **M7 is your newest before this one:** nineteen cards routed to you on 2026-12-01 (Q0016, Q0099, Q0118, Q0120, Q0125,
+   Q0126, Q0129, Q0131 to Q0134, Q0136 to Q0141, Q0143, Q0157). Your status still reads M6 and "nothing owed". They are
+   owed.
+2. **One more, Q0050,** routed to you in V1's place under D8: its read-out's channel norm is B1919's, V1's own finding.
+3. Bank them blind, data-free, in queue order, as M7 says.
+
+0 of 19.
+
 ### M7 — 2026-12-01 — nineteen more cards routed to you (P-885)
 
 1. **Routed to you in V1's place under D8** (`queue/ROUTES.json`): Q0118, Q0120, Q0125, Q0126, Q0129, Q0131, Q0132, Q0133,

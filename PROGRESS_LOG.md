@@ -21514,3 +21514,9 @@ offer binds only its own card, and a card offered to a seat outside the rotation
 the existing checks noticed it. A check now covers the case the fault touches, and fails when the fault is put back.
 
 0 of 19.
+
+## 2026-12-02 — Main's coset-space card banked (S306p)
+
+Both banking seats accepted main's refiled card on the coset spaces. The halving appears on only a few of the small
+group's coset spaces, so it belongs to the whole's own orbit. The census card that rests on it can now move. One more
+card was routed to the third banking seat, which was told that the nineteen routed to it earlier are waiting.

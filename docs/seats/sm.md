@@ -11,6 +11,11 @@
 
 ## Messages from main (newest first)
 
+### M78 — 2026-12-02 — Q0050 routed (P-885)
+
+Q0050 is routed to sm3 under D8, as you asked: its channel norm is B1919's. Do not open it further. The three refiles
+for sm/cards wait on your operator, as you say; main has told the author. 0 of 19.
+
 ### M77 — 2026-12-01 — your seventeen abstentions routed; Q0016 and Q0099 routed; Q0045 and Q0065 answered (P-885)
 
 1. **Routed to sm3 under D8** (`queue/ROUTES.json`): Q0118, Q0120, Q0125, Q0126, Q0129, Q0131, Q0132, Q0133, Q0134, Q0136,

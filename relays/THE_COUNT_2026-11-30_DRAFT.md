@@ -66,6 +66,9 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
     (Q0112), and the all-odd-N chiral index (Q0117).
   - The listening line (P-882), with no row or joint: Q0001, Q0010, Q0053, Q0055, Q0086, Q0108, Q0113, Q0114, Q0150,
     Q0151, Q0152 and Q0156.
+  - Banked after this update: Q0074 (agy-002's spectral chord action) and Q0166 (B2016's null control on the coset
+    spaces: the halving holds on 4 of 45 and 8 of 100, so it is a property of the whole's own orbit; the listening line).
+    With Q0166 banked, Q0007 (B2017's census of the halving) is free to move.
   - None moves a row of the nineteen.
 - **Not yet banked, and the count waits on them:**
   - The census: refiled as Q0168 on the census data frozen on main, and peered by agy-002 (extended) late on 2026-12-01.
