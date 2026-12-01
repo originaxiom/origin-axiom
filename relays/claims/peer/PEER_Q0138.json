@@ -1,0 +1,20 @@
+{
+ "card": "Q0138",
+ "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0138/q0138_check.py",
+  "sha256": "acce93830e008d77",
+  "depends": [
+   "the standard library"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0138/q0138_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0138/q0138_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "849d5d2d811f27f1"
+ },
+ "note": "Recomputed in other code (standard library) on this seat's own SnapPy 3.3.2 census import (hash pinned; read before by its Q0139, Q0146, Q0157 runs), not main's frozen file, which comes from the same SnapPy, so an upstream error would be shared; the group-level part only. All five parts hold. C0: 1,199 manifolds, 1,041 with two generators and one relator, 158 with three and two. C1: exactly 431 have a surjection onto D_5. C2: exactly 280 have one onto BD_5, all among the 431; each of the other 151 has an even torsion coefficient in H_1 (a clause forced by theory: with no even torsion every D_5 surjection lifts). C3: exactly 163 have a BD_5 surjection with H_per = <rho(m), rho(l)> of order 4: 145 two-generator, 18 three-generator. C4: m003 has none onto D_5 or BD_5; m004, m266, s136, s447, s560, s850 have H_1 = Z and 48 surjections onto 2T each (2 classes over 24). Readings: 'lifts to BD_5' as 'has a surjection onto BD_5' (equivalent to 'some D_5 surjection lifts'; the card's 280 and 151 fit this reading, not 'every one lifts'); classes as surjections over 24. Not checked: that m004 is among the 163 (PEER_Q0157 found its 40 BD_5 surjections all with H_per = C_4); the Thurston F_25 gluing (326, 634, 9); the Fricke search, the 128 and 248 locks and their split; m003's 4 hits; main's file; the script, controls, seals; B993, Q0019, P-581, P-876, I-9. Each plant fails alone (C0 has none); control exits 1. Known before: C4 in full (PEER_Q0047, Q0070, Q0129: H_1 = Z and 2 2T classes for the six), C3's three-generator 18 (PEER_Q0139 printed it census-wide on this import), PEER_Q0157, Q0146, Q0019, Q0126, Q0137; this card through the mask (A105; PEER_Q0157). The docstring's 'unknown before the run' holds only for 431, 280, 151 and 145. The card's seat is fam3."
+}
