@@ -9,10 +9,13 @@ and zero Standard-Model nouns. Also proves three structural extensions:
        carry identical twists mod Z^2 on all 8 non-zero 3-torsion points, forcing U_0 == U_1 (up to
        column phases) under matching Serre branches (S|S and St|St) and making all 2 x 2 x 3 = 12
        same-branch off-diagonal overlap moduli vanish identically (< 10^-14) for all tau in H.
-  (E2) Commutator subgroup obstruction at p = 3: |[SL(2, F_3), SL(2, F_3)]| = 8 != 24 (Z/3Z quotient
-       where L and R both map to +1 mod 3, making length-n words sample only coset n mod 3), whereas
-       SL(2, F_5) (order 120) and SL(2, F_7) (order 336) are perfect.
-  (E3) 12-trial Haar QR U(3)^3 basis-scrambling invariance (< 10^-13) on all 48 outputs (Guardrail 3).
+  (E2) Commutator subgroup obstruction at p = 3: |[SL(2, F_3), SL(2, F_3)]| = |Q_8| = 8 != 24, with
+       SL(2, F_3) / Q_8 ~= Z/3Z via chi(w) == (#L(w) - #R(w)) mod 3 (sending L -> +1 mod 3 and
+       R = S L^(-1) S^(-1) -> -1 == 2 mod 3 since R L in Q_8 while R L^(-1) not in Q_8, breaking
+       B1928's perfection hypothesis [G, G] = G), whereas SL(2, F_5) (order 120) and SL(2, F_7)
+       (order 336) are perfect.
+  (E3) 12-trial Haar QR U(3)^4 basis-scrambling invariance (< 10^-13) on all 48 outputs, with
+       unitarity (< 10^-14) and pairwise Frobenius distances (> 1/10) across all four U(3) slots.
 """
 
 import ast
@@ -410,6 +413,7 @@ def _verify_extensions():
     # E2: exact group & derived subgroup orders of G_p = <L, R> mod p for p in {3, 5, 7}
     grp_orders = {}
     der_orders = {}
+    q8_ab_ok = False
     for p in (3, 5, 7):
         id_m = (1, 0, 0, 1)
         gL = (1, 1, 0, 1)
@@ -453,7 +457,36 @@ def _verify_extensions():
                     der.add(v)
                     dq_d.append(v)
         der_orders[p] = len(der)
-    e2_ok = (grp_orders == {3: 24, 5: 120, 7: 336} and der_orders == {3: 8, 5: 120, 7: 336})
+        if p == 3:
+            gL2 = _mul(gL, gL)
+            coset_pows = (id_m, gL, gL2)
+            rl_in_q8 = (_mul(gR, gL) in der) and (_mul(gR, _inv(gL)) not in der)
+
+            def _chi3(mat):
+                hits = [c for c in range(3) if _mul(mat, _inv(coset_pows[c])) in der]
+                return hits[0] if len(hits) == 1 else -1
+
+            chi_gens_ok = (_chi3(id_m) == 0 and _chi3(gL) == 1 and _chi3(gR) == 2)
+            words4_ok = True
+            for bits in range(16):
+                cur = id_m
+                nl = 0
+                nr = 0
+                for k in range(4):
+                    if (bits >> k) & 1:
+                        cur = _mul(cur, gR)
+                        nr += 1
+                    else:
+                        cur = _mul(cur, gL)
+                        nl += 1
+                if _chi3(cur) != (nl - nr) % 3:
+                    words4_ok = False
+            q8_ab_ok = rl_in_q8 and chi_gens_ok and words4_ok
+    e2_ok = (
+        grp_orders == {3: 24, 5: 120, 7: 336}
+        and der_orders == {3: 8, 5: 120, 7: 336}
+        and q8_ab_ok
+    )
 
     # E3: 12-trial Haar QR U(3)^4 basis scrambling on all 48 outputs at generic 5-torsion point
     rng_np = np.random.default_rng(2026120150)
@@ -470,16 +503,31 @@ def _verify_extensions():
         ph = d / np.abs(d)
         return q * ph[None, :]
 
-    uls = []
+    eye3 = np.eye(3, dtype=np.complex128)
+    ens = [[], [], [], []]
     max_scram = np.float64(0)
+    max_unitarity = np.float64(0)
     for _ in range(12):
         ul = _haar3()
         urs = (_haar3(), _haar3(), _haar3())
-        uls.append(ul)
+        quad = (ul, urs[0], urs[1], urs[2])
+        for s_idx, umat in enumerate(quad):
+            ens[s_idx].append(umat)
+            u_err = np.linalg.norm(umat.conj().T @ umat - eye3)
+            max_unitarity = max(max_unitarity, float(u_err))
         rot_48 = eval_nodes_48(t5, a5, b5, ls5, ul_rot=ul, ur_rots=urs)[0]
         max_scram = max(max_scram, float(np.max(np.abs(base_48 - rot_48))))
-    min_dist = min(float(np.linalg.norm(uls[i] - uls[j])) for i in range(12) for j in range(i + 1, 12))
-    e3_ok = (max_scram < float(ONE / (np.float64(10) ** 13)) and min_dist > float(ONE / np.float64(10)))
+    min_dist = min(
+        float(np.linalg.norm(ens[s_idx][i] - ens[s_idx][j]))
+        for s_idx in range(4)
+        for i in range(12)
+        for j in range(i + 1, 12)
+    )
+    e3_ok = (
+        max_scram < float(ONE / (np.float64(10) ** 13))
+        and max_unitarity < float(ONE / (np.float64(10) ** 14))
+        and min_dist > float(ONE / np.float64(10))
+    )
     if not (e1_ok and e2_ok and e3_ok):
         raise AssertionError(f"Extension checks failed: e1={e1_ok} e2={e2_ok} e3={e3_ok}")
     return grp_orders, der_orders, max_scram

@@ -17,7 +17,7 @@
   ],
   "script": {
     "path": "relays/claims/peer/peer_q0050/verify_q0050.py",
-    "sha256": "36e46b5b45b676a0",
+    "sha256": "3d293649ac506be5",
     "depends": [
       "the standard library",
       "numpy",
@@ -30,5 +30,5 @@
     "lines": 10,
     "sha256": "5e202c4ecbad92c6"
   },
-  "note": "Independently re-derived all 10 decisive lines of Q0050 (SHA-256 5e202c4ecbad92c6) from scratch in ~38 s (100x faster than the 1-hour heavy run) using closed-form Jacobi half-period residues (B1906), Kronecker second-limit weights (B1919), and batched NumPy geodesic evaluation with zero shared code and zero AST float literals, and proved three structural clarifications: (1) at prime p = 3, (1, -4) == (1, 2) mod 3 forces Sector 0 and Sector 1 to share identical twists mod Z^2 across all 8 non-zero 3-torsion points, aligning U_0 == U_1 up to column phases on matching Serre branches (S|S and St|St) so all 2 x 2 x 3 = 12 same-branch off-diagonal overlap moduli vanish identically (< 10^(-14)) for every tau in H (explaining all 12 dropped components in X3 at p = 3); (2) |[SL(2, F_3), SL(2, F_3)]| = 8 != 24 (Z/3Z quotient where L and R both map to +1 mod 3, making length-n words sample only coset n mod 3), whereas SL(2, F_5) (120) and SL(2, F_7) (336) are perfect so Parry-Pollicott equidistribution holds at p = 7; and (3) all 48 outputs are invariant (< 10^(-13)) under 12 Haar QR U(3)^4 basis rotations."
+  "note": "Independently re-derived all 10 decisive lines of Q0050 (SHA-256 5e202c4ecbad92c6) from scratch in ~38 s (100x faster than the 1-hour heavy run) using closed-form Jacobi half-period residues (B1906), Kronecker second-limit weights (B1919), and batched NumPy geodesic evaluation with zero shared code and zero AST float literals, and proved three structural clarifications: (1) at prime p = 3, (1, -4) == (1, 2) mod 3 forces Sector 0 and Sector 1 to share identical twists mod Z^2 across all 8 non-zero 3-torsion points, aligning U_0 == U_1 up to column phases on matching Serre branches (S|S and St|St) so all 2 x 2 x 3 = 12 same-branch off-diagonal overlap moduli vanish identically (< 10^(-14)) for every tau in H (explaining all 12 dropped components in X3 at p = 3); (2) |[SL(2, F_3), SL(2, F_3)]| = |Q_8| = 8 != 24, with SL(2, F_3) / Q_8 ~= Z/3Z via chi(w) == (#L(w) - #R(w)) mod 3 (sending L -> +1 mod 3 and R = S L^(-1) S^(-1) -> -1 == 2 mod 3 since R L in Q_8 while R L^(-1) not in Q_8, breaking B1928's perfection hypothesis [G, G] = G), whereas SL(2, F_5) (120) and SL(2, F_7) (336) are perfect so Parry-Pollicott equidistribution holds at p = 7; and (3) all 48 outputs are invariant (< 10^(-13)) under 12 Haar QR U(3)^4 basis rotations with unitarity (< 10^(-14)) and pairwise Frobenius distances (> 1 / 10) across all four U(3) slots."
 }
