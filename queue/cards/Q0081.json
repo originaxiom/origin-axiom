@@ -5,7 +5,7 @@
  "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
  "card_path": "relays/claims/CLAIM_2026-11-25_ninth_roots_honeycomb_markoff_flow_and_chirality.md",
  "title": "Exact (Z/18Z)^2 |x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-01T20:32:12Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 7d73d781a: RETURNED: the returning verdict's point holds; main checked it. The card names its six wavevectors (1, 0), (1, 1), (0, 1), (-1, 0), (-1, -1), (0, -1) 'odd under central half-period torus translation (a, b) -> (a + 9, b + 9)', and its effect places the ninth-root rate 'in the half-period translation-odd Fourier sector'. On (Z/18Z)^2 that translation multiplies a character by exp(2 pi i 9 (q_1 + q_2)/18) = (-1)^(q_1 + q_2), which is +1 at (1, 1) and (-1, -1); and the card's own map q -> (q_1, q_1 - q_2) sends (1, 0) to (1, 1), so the shell mixes the two parities. The rate itself, the determinant law, the honeycomb bijection and every other statement are reproduced by both seats; only the parity label is false as written. Refile with the sector named by what the six wavevectors share, or with the claim restricted to the four odd ones and the even pair accounted for."
   }
  ],
  "claim_sha256": "208b7062c2f4371bf40b99b4fabb868af44c76f71a56cf7db54d12b3d5f01e62"
