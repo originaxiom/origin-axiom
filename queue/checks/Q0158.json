@@ -1,0 +1,141 @@
+{
+ "terms": {
+  "codes": [
+   "B1924",
+   "B1928",
+   "B1932",
+   "B1945",
+   "B1992",
+   "P-845",
+   "P-859",
+   "P-887"
+  ],
+  "words": [
+   "audit",
+   "conjecture",
+   "conservation",
+   "cusp-turnaround",
+   "depth",
+   "geometric-readout"
+  ],
+  "words_left_out": [
+   "gramian",
+   "hyperbolic",
+   "joint",
+   "linear",
+   "locked",
+   "measure-vs-b",
+   "orthogonality",
+   "refutation",
+   "roadmap",
+   "scale",
+   "scale-joint",
+   "washout"
+  ]
+ },
+ "producer_sweep": "git grep across origin/main (aee35ccb3) finds B1924/B1928/B1932 (computing linear C01 vs Liouville at fixed p = 1/2 and alpha = 2), B1945 (pointwise cusp exponents), B1992 (algebraic type constraint), and docs/THE_ROADMAP_2026-12-01.md Step 5 explicitly listing \"the measure C01, which plays the depth's part there\" as an open conjecture; no banked arc tests the linear-readout obstruction across biased Lyndon C01, L R^n cusp turnarounds, and y^{-alpha} area tilts, proves the exact 2 ln 2 turnaround law and Liouville log-average collapse to 0, proves 1-for-1 joint conservation under log-averaging and horocycle cutoffs, or audits live unit-trace PSD Gramians and C09",
+ "topic": {
+  "regex": "B1924|B1928|B1932|B1945|B1992|P\\-845|P\\-859|P\\-887|audit|conjecture|conservation|cusp\\-turnaround|depth|geometric\\-readout",
+  "verdict": "VERDICT topic-sweep /B1924|B1928|B1932|B1945|B1992|P\\-845|P\\-859|P\\-887|audit|conjecture|conservation|cusp\\-turnaround|depth|geometric\\-readout/: 267 of 1762 arcs on main match (NEGATIVE 43, OPEN 22, PROVED 198, RETRACTED 3, no verdict file 1); 229 register rows match (DECLINED 2, DONE 143, QUEUED 84)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1724",
+   "B1788",
+   "B1924",
+   "B1927",
+   "B1928",
+   "B1932",
+   "B1945",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1992",
+   "B500",
+   "B700",
+   "B862",
+   "B922",
+   "B940",
+   "B942",
+   "B943",
+   "B945",
+   "B946",
+   "B948",
+   "B952",
+   "B955",
+   "B957",
+   "B964",
+   "B965",
+   "B966",
+   "B975",
+   "B976",
+   "B980",
+   "B981",
+   "B982",
+   "B983",
+   "B984",
+   "B985",
+   "B986",
+   "B988",
+   "B998",
+   "P-847",
+   "P-850",
+   "P-853",
+   "P-854",
+   "P-855",
+   "P-857",
+   "P-859",
+   "P-860",
+   "P-864",
+   "P-865",
+   "P-867",
+   "P-869",
+   "P-870",
+   "P-871",
+   "P-876",
+   "P-879",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CAMPAIGN'S PREMISE AUDIT (Cells 1-3 of the publication campaign, NOT RUN AS DESIGNED because none needed to be): ALL THREE MATH CELLS WERE ALREADY ANSWERED, and in EVERY case the banked record is ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "952c2948909b2a82bb095c53ba76874bca5cee9a",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 8.7,
+  "output_sha256": "476ddccc575bac86",
+  "decisive": {
+   "lines": 5,
+   "sha256": "476ddccc575bac86"
+  },
+  "control_exit": 1
+ }
+}
