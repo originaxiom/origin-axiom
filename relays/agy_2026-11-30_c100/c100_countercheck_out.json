@@ -1,0 +1,13 @@
+{
+  "all_primes_tested": 20,
+  "card": "AGY-C100",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_vandermonde_polynomial_identity": true,
+    "RPF_3_conic_bundle_710_sectors_and_singular_fiber_control": true
+  },
+  "total_sectors_tested": 710
+}
