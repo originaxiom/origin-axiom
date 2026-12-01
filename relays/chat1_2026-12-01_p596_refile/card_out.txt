@@ -1,4 +1,4 @@
-DECISIVE: the frame pinned: five files of main at 88a1e9474 by SHA-256 True; fd_rank.py's seven copied blocks equal their lines True; its radius column equals the 13 points at Re tau = 1/4 True: True
+DECISIVE: the frame pinned: five files of main at 88a1e9474 and fd_rank.py by SHA-256 True; fd_rank.py's seven copied blocks equal their lines True; its radius column equals the 13 points at Re tau = 1/4 True: True
 DECISIVE: line (1/7, 2/7), tau 0.13+2.20i: 208 branches; least largest |sin| 0.515; below 0.1: 0
 DECISIVE: line (1/7, 2/7), tau 0.31+3.10i: 208 branches; least largest |sin| 0.480; below 0.1: 0
 DECISIVE: line (3/8, 3/8), tau 0.13+2.20i: 208 branches; least largest |sin| 0.483; below 0.1: 0
