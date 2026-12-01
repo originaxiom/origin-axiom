@@ -1,0 +1,121 @@
+{
+ "note": "the count by effect field (the roadmap's rule 4; main's M103 and M110), written by each round: per seat, its cards by the first word of their effect, the banked (VERIFIED) apart, and how many bear on a joint or row; withdrawn cards, cards returned at intake and cards refiled by a counted card are left out. scripts/queue/effects.py",
+ "seats": {
+  "fam1-v1-unset-01": {
+   "banked": {
+    "adds": 3,
+    "conditions": 3,
+    "supports": 1
+   },
+   "bear_on_a_joint_or_row": 8,
+   "cards": 9,
+   "effects": {
+    "adds": 4,
+    "conditions": 3,
+    "none": 1,
+    "supports": 1
+   },
+   "unread": []
+  },
+  "fam1-v1-unset-03": {
+   "banked": {
+    "adds": 1,
+    "conditions": 2,
+    "supports": 1
+   },
+   "bear_on_a_joint_or_row": 15,
+   "cards": 15,
+   "effects": {
+    "adds": 3,
+    "conditions": 9,
+    "supports": 3
+   },
+   "unread": []
+  },
+  "fam1-v1-unset-04": {
+   "banked": {
+    "conditions": 5
+   },
+   "bear_on_a_joint_or_row": 11,
+   "cards": 11,
+   "effects": {
+    "conditions": 10,
+    "supports": 1
+   },
+   "unread": []
+  },
+  "fam2-v1-unset-01": {
+   "banked": {
+    "supports": 2
+   },
+   "bear_on_a_joint_or_row": 3,
+   "cards": 3,
+   "effects": {
+    "adds": 1,
+    "supports": 2
+   },
+   "unread": []
+  },
+  "fam3-v1-high-01": {
+   "banked": {
+    "conditions": 7
+   },
+   "bear_on_a_joint_or_row": 20,
+   "cards": 20,
+   "effects": {
+    "conditions": 18,
+    "refutes": 1,
+    "supports": 1
+   },
+   "unread": []
+  },
+  "fam3-v1-high-02": {
+   "banked": {
+    "conditions": 9,
+    "refutes": 1,
+    "supports": 1
+   },
+   "bear_on_a_joint_or_row": 31,
+   "cards": 31,
+   "effects": {
+    "conditions": 26,
+    "irreducible": 1,
+    "refutes": 1,
+    "supports": 3
+   },
+   "unread": []
+  },
+  "fam3-v1-high-03": {
+   "banked": {
+    "conditions": 7,
+    "supports": 1
+   },
+   "bear_on_a_joint_or_row": 31,
+   "cards": 31,
+   "effects": {
+    "conditions": 17,
+    "irreducible": 3,
+    "supports": 11
+   },
+   "unread": []
+  }
+ },
+ "total": {
+  "banked": {
+   "adds": 4,
+   "conditions": 33,
+   "refutes": 1,
+   "supports": 6
+  },
+  "cards": 120,
+  "effects": {
+   "adds": 8,
+   "conditions": 83,
+   "irreducible": 4,
+   "none": 1,
+   "refutes": 2,
+   "supports": 22
+  },
+  "seats": 7
+ }
+}

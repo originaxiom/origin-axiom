@@ -23,7 +23,7 @@
  "producer_sweep": "the roadmap (docs/THE_ROADMAP_2026-12-01.md, § 3 \"the root\") and main's ledger draft (relays/THE_COUNT_2026-11-30_DRAFT.md, line 35) name this computation as owed by this seat; no arc or card computes it",
  "topic": {
   "regex": "P\\-886|P\\-887|S02|S03|alone|complement|members|orientable|printed|roadmap",
-  "verdict": "VERDICT topic-sweep /P\\-886|P\\-887|S02|S03|alone|complement|members|orientable|printed|roadmap/: 297 of 1763 arcs on main match (NEGATIVE 50, OPEN 20, PROVED 225, RETRACTED 2); 110 register rows match (DONE 57, QUEUED 53)",
+  "verdict": "VERDICT topic-sweep /P\\-886|P\\-887|S02|S03|alone|complement|members|orientable|printed|roadmap/: 297 of 1764 arcs on main match (NEGATIVE 50, OPEN 20, PROVED 225, RETRACTED 2); 110 register rows match (DONE 57, QUEUED 53)",
   "matches": [
    "B1724",
    "B1868",

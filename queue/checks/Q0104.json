@@ -37,7 +37,7 @@
  "producer_sweep": "topic_sweep.py \"B2015|B2016|B2017|mod 81|mod 243|M_ab\" on origin/main (38499992b): closest arcs B2015 (R1 mod-3-primes at mod 625 and R2 double-precision ceiling at mod 243), B2016 (coset row (b) conflating Category (a') with non-halving), and B2017 (41 non-exact or left-out orbits at mod 27 and mod 49, and mod-81 census unrun)",
  "topic": {
   "regex": "A01|A03|B2002|B2004|B2006|B2009|B2011|B2014|B2015|B2016|B2017|P\\-374|P\\-630|P\\-882|census|closure|exact|halving|honeycomb|minimal",
-  "verdict": "VERDICT topic-sweep /A01|A03|B2002|B2004|B2006|B2009|B2011|B2014|B2015|B2016|B2017|P\\-374|P\\-630|P\\-882|census|closure|exact|halving|honeycomb|minimal/: 917 of 1763 arcs on main match (NEGATIVE 138, OPEN 61, PROVED 712, RETRACTED 6); 339 register rows match (DECLINED 5, DONE 215, QUEUED 119)",
+  "verdict": "VERDICT topic-sweep /A01|A03|B2002|B2004|B2006|B2009|B2011|B2014|B2015|B2016|B2017|P\\-374|P\\-630|P\\-882|census|closure|exact|halving|honeycomb|minimal/: 918 of 1764 arcs on main match (NEGATIVE 138, OPEN 61, PROVED 713, RETRACTED 6); 339 register rows match (DECLINED 5, DONE 215, QUEUED 119)",
   "matches": [
    "B1",
    "B100",

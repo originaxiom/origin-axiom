@@ -5,7 +5,7 @@
  "commit": "c2746051ba51758486d714b9d1030b89f042745f",
  "card_path": "relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md",
  "title": "B2016: the whole's small group with the same six moves, on the cosets of every class of its subgroups (45 at mod 27, 100 at mod 81), halves in the whole's form on 4 and 8 of them, the whole's own orbit among them; so the halving is a proper",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": true,
  "refiles": [
@@ -42,6 +42,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T23:43:10Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "870a3a8c526e7a316c7eebb0d718700545b7c58bd3c5366bf9f2f6bf82a4be08"

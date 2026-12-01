@@ -1425,3 +1425,10 @@
 {"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0166", "text": "Q0166 at banking: V1: no verdict opened yet"}
 {"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: both seals first sighted by 2026-12-01T23:35:10Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0168", "text": "Q0168 at banking: both seals first sighted by 2026-12-01T23:35:10Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0177", "text": "Q0177 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0178", "text": "Q0178 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0179", "text": "Q0179 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0177", "text": "Q0177 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0178", "text": "Q0178 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0179", "text": "Q0179 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0166", "text": "Q0166 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}

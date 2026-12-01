@@ -48,7 +48,7 @@
  "producer_sweep": "B1927, B1928, B1943, B1945, and B1992 established Frame C's covariance, order-5 ray average, cusp exponents, and the algebraic selection constraint, while scoreboard joints C01 through C09 were registered in M103; locked roadmap P-887 step 5 and section 5 row 4 ask whether any of Frame C's structural joints is forced, whether single-point cusp depth y is algebraically fixed, and how many choices the Gamma(3) trace-asymmetry bridge costs, answered here in one identification-free P-885 Claim Card proving all 8 structural joints C01 through C08 irreducible by explicit SL(2, Z)-invariant countermodels (including the new SL(2, Z)-equivariant C07 Gram metric and live table-free Lame uniformization), proving single-point cusp depth unfixed under B1992, and pricing the 3 choices of the Gamma(3) bridge",
  "topic": {
   "regex": "B1656|B1667|B1691|B1744|B1788|B1838|B1927|B1928|B1943|B1945|B1992|C01|C02|C03|C04|C05|C06|C07|C08|P\\-531|P\\-555|P\\-721|P\\-845|P\\-847|P\\-887|algebraic|bridge|choice|constraint|countermodel|cusp\\-depth",
-  "verdict": "VERDICT topic-sweep /B1656|B1667|B1691|B1744|B1788|B1838|B1927|B1928|B1943|B1945|B1992|C01|C02|C03|C04|C05|C06|C07|C08|P\\-531|P\\-555|P\\-721|P\\-845|P\\-847|P\\-887|algebraic|bridge|choice|constraint|countermodel|cusp\\-depth/: 331 of 1763 arcs on main match (NEGATIVE 56, OPEN 30, PROVED 242, RETRACTED 3); 259 register rows match (DECLINED 7, DONE 157, QUEUED 95)",
+  "verdict": "VERDICT topic-sweep /B1656|B1667|B1691|B1744|B1788|B1838|B1927|B1928|B1943|B1945|B1992|C01|C02|C03|C04|C05|C06|C07|C08|P\\-531|P\\-555|P\\-721|P\\-845|P\\-847|P\\-887|algebraic|bridge|choice|constraint|countermodel|cusp\\-depth/: 331 of 1764 arcs on main match (NEGATIVE 56, OPEN 30, PROVED 242, RETRACTED 3); 259 register rows match (DECLINED 7, DONE 157, QUEUED 95)",
   "matches": [
    "B1656",
    "B1667",
@@ -134,5 +134,27 @@
  "deciding": true,
  "waits_on": [],
  "premises_refiled": [],
- "firewall": []
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 16.4,
+  "output_sha256": "40bf85cb6ec00ebf",
+  "decisive": {
+   "lines": 3,
+   "sha256": "48cd848de440287a"
+  },
+  "control_exit": 1
+ }
 }

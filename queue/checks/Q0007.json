@@ -30,7 +30,7 @@
  "producer_sweep": "the arc itself, B2017, landed at 38dfb2f78; this card is filed after the arc's run (post hoc to it)",
  "topic": {
   "regex": "B2011|B2014|B2016|LISTENING\\ 31|P\\-882|above|exactly|halving|holds|moves|orbit",
-  "verdict": "VERDICT topic-sweep /B2011|B2014|B2016|LISTENING\\ 31|P\\-882|above|exactly|halving|holds|moves|orbit/: 811 of 1763 arcs on main match (NEGATIVE 121, OPEN 49, PROVED 637, RETRACTED 4); 323 register rows match (DECLINED 9, DONE 193, QUEUED 121)",
+  "verdict": "VERDICT topic-sweep /B2011|B2014|B2016|LISTENING\\ 31|P\\-882|above|exactly|halving|holds|moves|orbit/: 811 of 1764 arcs on main match (NEGATIVE 121, OPEN 49, PROVED 637, RETRACTED 4); 323 register rows match (DECLINED 9, DONE 193, QUEUED 121)",
   "matches": [
    "B1",
    "B100",
