@@ -1,0 +1,25 @@
+{
+ "card": "Q0121",
+ "card_commit": "9128408f22a7486872d2ccbfbe5284bc403b24cc",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. What the card defines I recomputed with my own code (standard library and numpy; no GAP, nothing shared with the producer's), and it agrees with the card: the moves as written satisfy L = sigma C^2 and R = sigma C as maps on all of (Z/27)^3; C and sigma generate G3 of order 216 on the 72-point orbit of (3,3,3) mod 27 and G4 of order 1944 on its 648-point orbit mod 81; my own cyclic-extension enumeration (by class representatives, every class reached since conjugation carries a join to a join) finds 270 subgroups in 45 conjugacy classes for G3 and 1810 in 100 for G4, as filed; the stabiliser of (3,3,3) has order 3 and lies in one of those classes; rho(C) = w, rho(sigma) = -1 is a consistent character of each G_k (kernels of order 36 and 324), with one class of index 2. The decisive statements, 4 of the 45 and 8 of the 100 coset spaces 'in the whole's form', read W, the sectors, p_neutral, d and S taken on a coset space, and through them categories (a), (b) and (c). The card names these but does not define them: it refers to B2002 and to B2016's scripts ('as it counts', cosets_gap.py, cosets_export.py), and it says itself that the definitions given before did not match the counts recorded. Under the settled reading of K4, a decisive statement whose frame is given only by reference is not decidable from the card, so I cannot decide the 4 and the 8 and return the card whole. What would make it decidable: write on the card, in words and formulas, how C and sigma act on G_k/H (left or right, and the moves as which words), the operator W and the sectors on that space, p_neutral and the exponent d, and S(x), so that category (a) p_neutral(2x)/2^d = (x^2 - 9) x S(x) can be evaluated from the card alone; then the counts are recomputable, and the classes are already confirmed. The control plants sigma(x, y, z) = (y, x, xy + z); the identities, the groups and the class counts then differ from the card's and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0121/check.py",
+  "sha256": "667872f3d5d70b6b",
+  "run_as": "python3 relays/sm3_bank/Q0121/check.py",
+  "control": "python3 relays/sm3_bank/Q0121/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "57d1e59107aedf02"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
