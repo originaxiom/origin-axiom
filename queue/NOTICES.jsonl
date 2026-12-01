@@ -968,3 +968,20 @@
 {"at": "2026-11-30T07:44:38Z", "branch": null, "card": "Q0132", "text": "Q0132 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-11-30T08:11:26Z", "branch": null, "card": "Q0132", "text": "Q0132 at banking: seals sighted: V1 not yet, V2 at 2026-11-30T08:11:26Z; no verdict may be opened yet (K1)"}
 {"at": "2026-11-30T08:11:26Z", "branch": null, "card": "Q0133", "text": "Q0133 at banking: seals sighted: V1 not yet, V2 at 2026-11-30T08:11:26Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0137", "text": "Q0137: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_e8_two_register_peripheral_kernel_law_refiled.md (found on its branch; refiles Q0026)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0026", "text": "Q0026 is refiled by Q0137, and is not taken further"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0138", "text": "Q0138: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_frozen_census_1199_e8_two_register_lock.md (found on its branch)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0139", "text": "Q0139: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_frozen_census_3gen_s754_closure.md (found on its branch)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0140", "text": "Q0140: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_frozen_census_arithmeticity_chirality_and_ad2t_refiled.md (found on its branch; refiles Q0047)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0047", "text": "Q0047 is refiled by Q0140, and is not taken further"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0141", "text": "Q0141: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_order30_12chords_c4_galois_torsor_refiled.md (found on its branch; refiles Q0054)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0054", "text": "Q0054 is refiled by Q0141, and is not taken further"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0137", "text": "Q0137 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0138", "text": "Q0138 FLAG for the author (A3): against data"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0138", "text": "Q0138 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0139", "text": "Q0139 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0140", "text": "Q0140 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0141", "text": "Q0141 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0137", "text": "Q0137 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0138", "text": "Q0138 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T10:36:07Z", "branch": null, "card": "Q0139", "text": "Q0139 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}

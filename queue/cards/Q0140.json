@@ -1,0 +1,23 @@
+{
+ "id": "Q0140",
+ "seat_code": "fam3-v1-high-03",
+ "branch": "agy-002/verify",
+ "commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+ "card_path": "relays/claims/CLAIM_2026-12-01_a2_frozen_census_arithmeticity_chirality_and_ad2t_refiled.md",
+ "title": "Frozen-triangulation shape fields, arithmeticity-vs-Mostow-chirality, rational Ad(2T) parabolic rigidity, and mod-5 cusp reflection breaking across the lock_248_2T census survivors (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0047"
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T10:36:07Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0047"
+  }
+ ],
+ "claim_sha256": "0368b2ea9d2549cb64d8c055240eea625d396fe6e21fadd907adf69bc75b980d"
+}

@@ -1,0 +1,132 @@
+{
+ "terms": {
+  "codes": [
+   "P-876"
+  ],
+  "words": [
+   "across",
+   "bases",
+   "commuting",
+   "kernel-collapse",
+   "pairs",
+   "peripheral"
+  ],
+  "words_left_out": [
+   "theorem",
+   "two-register",
+   "universal"
+  ]
+ },
+ "producer_sweep": "origin/main (cce748b99) has Q0019 (VERIFIED, m004-only two-register construction); Q0026 bundled this pure-algebra theorem with a non-frozen SnapPy census and misnamed the unique F_2 kernel vector v_0 of beta_j as a primitive integral slope (caught by peer PEER_Q0026); this atomic refile isolates the pure-algebra law and repairs that definition cleanly",
+ "topic": {
+  "regex": "P\\-876|across|bases|commuting|kernel\\-collapse|pairs|peripheral",
+  "verdict": "VERDICT topic-sweep /P\\-876|across|bases|commuting|kernel\\-collapse|pairs|peripheral/: 222 of 1762 arcs on main match (NEGATIVE 37, OPEN 17, PROVED 167, RETRACTED 1); 76 register rows match (DECLINED 1, DONE 39, QUEUED 36)",
+  "matches": [
+   "B1171",
+   "B1172",
+   "B1173",
+   "B1176",
+   "B1177",
+   "B1178",
+   "B1179",
+   "B1724",
+   "B1867",
+   "B1868",
+   "B1875",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1952",
+   "B1962",
+   "B1982",
+   "B3",
+   "B500",
+   "B700",
+   "B942",
+   "B949",
+   "B951",
+   "B952",
+   "B957",
+   "B959",
+   "B962",
+   "B963",
+   "B964",
+   "B965",
+   "B967",
+   "B968",
+   "B969",
+   "B978",
+   "B979",
+   "B981",
+   "B983",
+   "B984",
+   "B986",
+   "B990",
+   "B996",
+   "B997",
+   "P-720",
+   "P-745",
+   "P-750",
+   "P-764",
+   "P-766",
+   "P-776",
+   "P-788",
+   "P-795",
+   "P-811",
+   "P-821",
+   "P-831",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-855",
+   "P-857",
+   "P-860",
+   "P-861",
+   "P-863",
+   "P-866",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CAVEAT CLOSED BY COMPUTATION (MASTERPLAN v3 Phase 1 = Door D4; every number this bench's). (a) THE COEFFICIENT THE SM SEAT DID NOT COMPUTE: the harmonic generator of H^1(m004;R) has leading theta-",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/usr/local/share/vcpkg\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/share\", \"/usr/lib/jvm\", \"/var/crash\", \"/var/tmp\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/tmp\", \"/opt\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.5,
+  "output_sha256": "380c8cda7b7dfc96",
+  "decisive": {
+   "lines": 1,
+   "sha256": "380c8cda7b7dfc96"
+  },
+  "control_exit": 1
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "terms": {
+  "codes": [
+   "B2008",
+   "B993",
+   "I-9",
+   "P-374",
+   "P-581",
+   "P-876"
+  ],
+  "words": [
+   "across",
+   "arithmeticity-vs-mostow-chirality",
+   "breaking",
+   "census",
+   "fields",
+   "frozen-triangulation"
+  ],
+  "words_left_out": [
+   "parabolic",
+   "rational",
+   "reflection",
+   "rigidity",
+   "shape",
+   "survivors"
+  ]
+ },
+ "producer_sweep": "origin/main (cce748b99) has B993, B2008, Q0019, and the frozen census (M81); Q0047 ran before M81 froze the census, bundled the 3-gen search, relied on SnapPy flags, and left J2* peripheral subgroup order phrasing ambiguous (noted by peer PEER_Q0047); this atomic refile rests 100% on main's frozen triangulations, upgrades chirality to a pure Mostow cusp-gap theorem, and states J2* explicitly as |im(pi_1(T^2) -> 2T)|",
+ "topic": {
+  "regex": "B2008|B993|I\\-9|P\\-374|P\\-581|P\\-876|across|arithmeticity\\-vs\\-mostow\\-chirality|breaking|census|fields|frozen\\-triangulation",
+  "verdict": "VERDICT topic-sweep /B2008|B993|I\\-9|P\\-374|P\\-581|P\\-876|across|arithmeticity\\-vs\\-mostow\\-chirality|breaking|census|fields|frozen\\-triangulation/: 331 of 1762 arcs on main match (NEGATIVE 55, OPEN 22, PROVED 252, RETRACTED 2); 167 register rows match (DECLINED 5, DONE 107, LEAD 1, QUEUED 54)",
+  "matches": [
+   "B1724",
+   "B1788",
+   "B1839",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1952",
+   "B1959",
+   "B1982",
+   "B2008",
+   "B500",
+   "B700",
+   "B869",
+   "B942",
+   "B949",
+   "B957",
+   "B962",
+   "B964",
+   "B965",
+   "B967",
+   "B968",
+   "B969",
+   "B978",
+   "B979",
+   "B981",
+   "B984",
+   "B985",
+   "B986",
+   "B988",
+   "B990",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "P-639",
+   "P-720",
+   "P-724",
+   "P-725",
+   "P-757",
+   "P-765",
+   "P-776",
+   "P-788",
+   "P-795",
+   "P-803",
+   "P-804",
+   "P-811",
+   "P-812",
+   "P-821",
+   "P-844",
+   "P-845",
+   "P-847",
+   "P-855",
+   "P-859",
+   "P-860",
+   "P-866",
+   "P-868",
+   "P-882",
+   "P-886"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CELL-9 RECEIPT: THE PARENT MAASS EIGENVALUE ENTERS MAIN AT 31 FIGURES, AND THE VALUE WALL'S NULL NOW STANDS ON TWO CERTIFIED EIGENVALUES. Receipt per the B922 pattern (the 89.7 h run not rerun). R",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}
