@@ -1,0 +1,21 @@
+{
+  "card": "Q0166",
+  "card_commit": "c2746051ba51758486d714b9d1030b89f042745f",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every count on the card reproduces, recomputed from its definitions alone with my own code (numpy and python-flint; no GAP, no sage). - The orbit of (3,3,3) under L, R and their inverses has 72 readings mod 27 and 648 mod 81. It is closed under C and sigma, and G3 and G4 have orders 216 and 1944. - The conjugacy classes of subgroups were built bottom up. Both groups are solvable (K_k is a 3-group and the quotient is S_4), so every subgroup is N<x> with N normal of prime index. Each new subgroup was tested for conjugacy against the representatives of its order. This gives 45 classes (270 subgroups) for G3 and 100 classes (1810 subgroups) for G4, as the card says. - For each representative I computed exactly: the coset action, W as the sum of the six moves, the neutral sector and p_neutral, and the charged sector and S. S was taken as the integer square root of the characteristic polynomial of W's realification on the omega sector, checked to square back on every class. - The whole's form (a), h(x) = (x^2 - 9) x S(x), holds on 4 of 45 classes at mod 27 and 8 of 100 at mod 81. The other classes split as 10/31 into (b)/(c) at mod 27 and 28/64 at mod 81. - The whole's stabiliser (order 3; its coset space is the orbit) is in (a) at both levels. The two classes with d_1 = 0 (index 1 and 2) are in (c). - The control builds W from four moves, leaving out X and X^-1. It gives 0 of 45 and 0 of 100 in (a) and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0166_classes.py",
+    "sha256": "8f6c877c92e0caa3",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0166_classes.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0166_classes.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "aca89ba8c6cafc91"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
