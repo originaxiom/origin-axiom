@@ -73,7 +73,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 CEN = HERE.parent / "chat1_2026-12-01_census_import" / "census_snappy.json"
 CEN_SHA = "57379c1eabedb3f1280d2ee7ba5daec4e642c706547a54644f8063a6b9c89617"
 SNAP = HERE / "q0157_snappy.json"
-SNAP_SHA = "PENDING"
+SNAP_SHA = "81cb40df811a909a13e11c83f0251442397db87a9b5c9a33803416e9bc764693"
 NAMES = ["m004", "m015", "s447"]
 PLANT = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--plant" else None
 CONTROL = len(sys.argv) > 1 and sys.argv[1] == "--control"
