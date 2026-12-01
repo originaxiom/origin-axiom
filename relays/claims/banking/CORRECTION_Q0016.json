@@ -1,19 +1,11 @@
 {
  "card": "Q0016",
- "seat": "fam1-v1-unset-04",
- "corrects": "relays/claims/banking/VERDICT_Q0016.json",
- "sealed_sha256": "ff0149b59486057c03778177f258186f8e7f98d73a361619bc1c42f8ee32e5f4",
+ "verdict_sha256": "ff0149b59486057c03778177f258186f8e7f98d73a361619bc1c42f8ee32e5f4",
  "script": {
   "path": "relays/claims/banking/q0016_own.py",
   "sha256": "fc476148e9fc5a45",
-  "was": "cf2d2027e9bf34fa",
   "run_as": "python3 relays/claims/banking/q0016_own.py",
   "control": "python3 relays/claims/banking/q0016_own.py --plant-4f"
  },
- "decisive": {
-  "lines": 8,
-  "sha256": "6f757a0b993fcd07",
-  "was": "63eae128efbedd1c"
- },
- "change": "Only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently. Its adversarial lines also printed the positions and the least margins found by the random search; they now print only the two booleans the verdict uses (least margin >= -1e-9 against < -1e-3; least ratio >= 1 - 1e-7 against < 0.5). A wrapper on print now rewrites each decisive line before it is printed: a number at or below 1e-9 in scientific notation prints as ~0, and a decimal with nine or more places prints to nine significant digits. No computation, tolerance or check changed. The new decisive lines (8, 6f757a0b993fcd07) hash the same under python 3.14 and python 3.13 with numpy 2.5.3; the control still exits 1. The verdict, its reason and its seal are unchanged."
+ "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 8 lines hashing 6f757a0b993fcd07 (the sealed verdict declares 63eae128efbedd1c, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
 }
