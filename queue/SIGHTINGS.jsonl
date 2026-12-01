@@ -1344,3 +1344,5 @@
 {"at": "2026-12-01T22:23:40Z", "blob": "90f7f7fb7a777f45cccd4ff1aecad14ee9075f37", "branch": "agy-002/verify", "commit": "603cab872e9e18ee624e44c59631e1289fcd05b2", "path": "relays/claims/peer/peer_q0166/verify_q0166.py", "what": "script"}
 {"at": "2026-12-01T22:23:40Z", "blob": "ff5c452fb3ed9aa5ab580710b0af35ee35abe979", "branch": "agy-002/verify", "commit": "8063d6d30970cf3612511d3c4dc8c85e34bf31b1", "path": "relays/claims/peer/PEER_Q0168.json", "what": "peer"}
 {"at": "2026-12-01T22:23:40Z", "blob": "aceb76f0eac7a308678fa856a2dbf12e1f40a4e2", "branch": "agy-002/verify", "commit": "8063d6d30970cf3612511d3c4dc8c85e34bf31b1", "path": "relays/claims/peer/peer_q0168/verify_q0168.py", "what": "script"}
+{"at": "2026-12-01T22:29:00Z", "blob": "4f0ef933f57b72549cbc8db6e40c448321536266", "branch": "sm/banking", "commit": "20385619f098520b4a33505b6bf1bdd863e1ca4b", "path": "relays/claims/banking/EXPECT_Q0167.md", "what": "expect"}
+{"at": "2026-12-01T22:29:00Z", "blob": "812f86ae0dee910ae6dc12678cd8a304ca4d71f2", "branch": "sm2/banking", "commit": "a4ed2278c80191cb9958d9a34dfd67fd50c6a794", "path": "relays/claims/banking/EXPECT_Q0167.md", "what": "expect"}
