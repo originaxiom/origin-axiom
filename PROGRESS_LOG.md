@@ -21372,3 +21372,12 @@ be filed again printing the tolerance it already tested in place of those digits
 word and number is the same.
 
 0 of 19.
+
+## 2026-12-01 — A second check written after the checker's own test failed is now marked as such (S306p)
+
+**What happened.** A seat checking another seat's result could only say it had extended it, even when its own sealed
+test had failed and its support was written afterwards, and the queue then ranked that check among the best kind. Such
+a check now has its own name, ranks below the independent recomputations, and never moves the result ahead in the
+queue; the queue's report says so.
+
+0 of 19.

@@ -178,6 +178,9 @@ fields, both optional, so that a note written before them still holds:
   "DECISIVE:"). A note found `reproduced` matches every one of them. A note that would be graded **re-derived** is so
   only when it covers all of the card's decisive lines; one that covers fewer, or does not say, is graded **re-derived
   in part**. The round's line and the queue's check file, which the banking seats read, give the coverage.
+- **`extended, post hoc`** [2026-12-01, main's M106]: the finding of a peer whose own sealed check failed on its side and
+  whose support was written after. Such a note is graded **post hoc**, whatever its script shares with the producer's;
+  it ranks below "extended, re-derived" and never moves the card in the banking order, and the round's line says so.
 
 **Another family** is held against the card's seat and against every seat whose cards the card verifies: the seat codes
 its `second computation` field names, and the seats of the queue's cards (`Q<nnnn>`) named there. A peer of the family

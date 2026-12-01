@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)
+
+- **Found (chat1):** a peer whose own sealed check failed on its side, its support written after, could only say
+  "extended", and a script sharing nothing with the producer's was then graded "re-derived", which would move the card up
+  the banking order. The schema had no value for it.
+- **Now:** the finding "extended, post hoc", graded "post hoc" whatever the script shares; the grades rank re-derived,
+  re-derived in part, reran, post hoc (`peer_note.GRADES`), and only re-derived moves a card up (`MOVES_UP`); the check
+  says `moves_up`. The round's line: "PEERED (extended, post hoc, graded post hoc: ...; the note does not move the card in
+  the banking order)".
+- **The tests:** `tests/test_queue_peer_post_hoc_m106.py`, three, failing before the change: a post hoc note, the same
+  note said "extended" (graded re-derived as before), and the schema. Each of four changes to the rule fails one.
+
 ## S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)
 
 - **Found (the author):** about fifty cards at banking while the banking seats said nothing waited. The listener reported

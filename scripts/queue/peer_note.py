@@ -8,7 +8,8 @@ A peer offered a card (by hand in the trial; by rotation after it) files one not
     card          the card's id, Q<nnnn>
     card_commit   the full commit of the card the peer read
     peer_code     the peer's seat code (never a name); not the card's own seat
-    finding       reproduced | fault | extended
+    finding       reproduced | fault | extended | extended, post hoc [ADDED 2026-12-01, main's M106: the note of a peer whose
+                  own sealed check failed on its side, its support written after; graded "post hoc"]
     script        {path, sha256 (16 hex), run_as, control}: the peer's own script, at the commit the note is filed at, and
                   its failing control, which must fail as a card's does (T1b: exit 1, no traceback). [ADDED 2026-11-29,
                   main's M97] It may also hold `depends`, the packages the script depends on, each one of the allowed
@@ -34,6 +35,9 @@ card's decisive lines: a note found "reproduced" matches them all; any other cov
 that would be re-derived and covers less, or does not say, is graded "re-derived in part". The check records the
 coverage, and the banking seats see it in the queue's check file. Banking takes its cards in queue order (M64 item 13),
 so no grade moves a card today; the grade is what the record and the banking seats read.
+[ADDED 2026-12-01, main's M106, raised by chat1's A101 section 2] A note found "extended, post hoc" is graded "post hoc",
+whatever its script shares: the peer's own sealed check failed on its side, and its support was written after. It ranks
+below "extended, re-derived" (GRADES) and never moves the card in the banking order (MOVES_UP); the round's line says so.
 
 THE OTHER FAMILY [ADDED 2026-11-29, main's M97 point 2]. A check is from another family when the peer's family is neither
 the card's seat's nor that of any seat whose cards the card verifies: the seat codes its `second computation` field
@@ -76,7 +80,13 @@ FIELDS = ("card", "card_commit", "peer_code", "finding", "script", "decisive", "
 OPTIONAL = ("covers",)                     # main's M97 point 3
 SCRIPT_KEYS = ["control", "path", "run_as", "sha256"]
 SCRIPT_OPTIONAL = ("depends",)             # main's M97 point 1
-FINDINGS = ("reproduced", "fault", "extended")
+# CHANGED 2026-12-01 (main's M106): "extended, post hoc" added. The tuple as it stood:
+#     FINDINGS = ("reproduced", "fault", "extended")
+POST_HOC = "extended, post hoc"
+FINDINGS = ("reproduced", "fault", "extended", POST_HOC)
+# ADDED 2026-12-01 (main's M106): the grades, highest first, and those that move a card up the banking order (§ 9)
+GRADES = ("re-derived", "re-derived in part", "reran", "post hoc")
+MOVES_UP = ("re-derived",)
 HEX16 = re.compile(r"[0-9a-f]{16}")
 
 
@@ -327,6 +337,10 @@ def check(root, note, note_commit, peer_branch, rec, card_text, entries, limit=R
     #     out["other_family"] = note["peer_code"].split("-")[0] != rec["seat_code"].split("-")[0]
     out["verified_seats"] = verified_seats(card_text, rec, cards)
     out["other_family"] = family(note["peer_code"]) not in {family(rec["seat_code"])} | {family(c) for c in out["verified_seats"]}
+    # ADDED 2026-12-01 (main's M106): a note whose own sealed check failed on the peer's side is graded post hoc
+    if note["finding"] == POST_HOC:
+        out["grade"] = "post hoc"
+    out["moves_up"] = out["grade"] in MOVES_UP
     out["ok"] = True
     return out
 

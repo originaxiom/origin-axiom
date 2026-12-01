@@ -696,7 +696,12 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
                 fam += "; its script's dependencies not stated (filed before M97)" if res.get("depends_unstated") else ""
                 _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s%s" % (
                     branch, commit[:9], note["finding"], res["grade"], part, fam), at)
-                report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
+                # CHANGED 2026-12-01 (main's M106): a post hoc note's line says it moves nothing. The line as it stood:
+                #     report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
+                report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]) if res["grade"] != "post hoc"
+                              else "%s PEERED (%s, graded post hoc: the peer's own sealed check failed on its side and its "
+                                   "support was written after; the note does not move the card in the banking order)"
+                              % (cid, note["finding"]))
                 break
             report.append("%s: the peer note on %s is refused: %s" % (cid, ref, "; ".join(res["reasons"])))
     # T9: the end of the peer stage. A deciding card goes to banking once its peer's note holds, or when no note has held
