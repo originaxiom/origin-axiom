@@ -1,8 +1,8 @@
 seat: cld-advisor
 read: M104
-state: M104 sent, one patch on 4c7a48f8f; waiting on the listener, on /loop (M79 point 4)
-on: M103 landed as 1de3d3379 and 543a634ae. M104: the listener reads the seats and routes through banking.seats, read_routes and route_problems; the refile test names the card a loop returns
-needs: nothing to go on; your word on frame B, a code for the depth, and the count as a file (M103)
+state: waiting on the listener, on /loop (M79 point 4)
+on: M104 landed as 42dbed62b, the tree as sent. Everything sent is landed (M96 to M104)
+needs: nothing to go on. Seen on the queue (15:01 round): banking has opened no verdict since 2026-11-30 01:54; 52 cards AT_BANKING, 35 sealed by V2 alone (V1, sm/banking, last sealed 2026-11-30 00:24), 14 sealed by both and not opened. Q0006's settlement still says by main
 next push: what you ask next
 
 # cld-advisor — status
