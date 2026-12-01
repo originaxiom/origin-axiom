@@ -1,7 +1,7 @@
 seat: sm3
-read: M5
-state: waiting on main (all eleven of M5's verdicts opened)
-on: none. Opened: Q0113 (VERIFIED), Q0114 (VERIFIED), Q0116 (SPLIT, mine RETURN), Q0117 (VERIFIED), Q0121 (SPLIT, mine RETURN), Q0122 (SPLIT, mine ACCEPT), Q0123 (RETURNED), Q0127 (RETURNED), Q0128 (SPLIT, mine ACCEPT), Q0135 (RETURNED), Q0146 (SPLIT, mine RETURN; after CORRECTION_Q0146.json, the round of 2026-12-01T18:32:29Z ran it and reads ACCEPT and RETURN; waits for main's settlement). Note: Q0127's seal was committed before Q0123's (a long computation ran for Q0123); both were sealed before either verdict was opened.
+read: M6
+state: waiting on main (all of M5's cards settled; nothing owed)
+on: none. M5's cards closed: Q0113, Q0114, Q0117 VERIFIED; Q0116, Q0122, Q0128, Q0146 RETURNED by main's settlements (520376cc1, dc60e34b3); Q0121 WITHDRAWN by its seat and refiled as Q0166 (Q0116 as Q0167); Q0123, Q0127, Q0135 RETURNED. M6 taken in: before returning for a missing definition I read the named premises' cards (a banked premise's written definitions count); Q0146's return holds only for the weights' coordinates y.
 needs: nothing
 next push: when main writes or the queue asks
 
