@@ -1,0 +1,21 @@
+{
+ "card": "Q0140",
+ "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0140/q0140_check.py",
+  "sha256": "f1e36897ce70a428",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0140/q0140_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0140/q0140_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "795bc714d520eea0"
+ },
+ "note": "Recomputed in other code (mpmath) on this seat's own SnapPy 3.3.2 import of the 12 census triangulations (gluing equations, shapes), not main's frozen file: parts (1) and (2), in part. The card refiles Q0047 (PEER_Q0047: H_1, the degrees, (h^0, h^1, h^1_par), the peripheral orders); not repeated. C1: on all 12 every edge, meridian and longitude equation holds to 1e-150. C2: m004's shapes are roots of X^2 - X + 1 (unit shapes); each of the card's other ten has a shape that is not quadratic (PSLQ on 2 Re z and |z|^2, to 10^30): evidence, not proof, that among the card's 11 only m004 has an imaginary quadratic shape field (m003, also quadratic, is not among them). C3: the cusp modulus as d log hol(l) / d log hol(m), reduced and folded: tau_FD(m004) = 2 sqrt(3) i, tau_FD(m003) = 1/2 + i sqrt(3)/2, to 1e-100; the other ten have gaps from 0.017 (s099) to 0.188 (s850), so by the card's argument none is amphicheiral (not interval-certified); reduced, SnapPy's cusp shapes agree to 4e-15. Runs: run 1 printed False on C3: the ratio is the conjugate of SnapPy's cusp shape (the mirror), in the lower half-plane; run 2 adds two lines, tau -> -tau when Im tau < 0 (gaps unchanged); run 3 corrects the docstring's account and replaces C2's plant, which touched only m004's half. Each plant alters one input and fails alone (C0 has none); the control exits 1. Not checked: the degrees, the card's 420 digits and symbolic certification; part (3); part (4) (its tau in F_25 is undefined); the survivor status of the 12; the frozen file (likely the same upstream source); I-9, P-374, P-581, P-876; controls and seal chain. Known before: PEER_Q0047 (its import holds SnapPy's cusp shapes and symmetry flags for all 12); PEER_Q0126 (tau_FD of seven of the 12); PEER_Q0070 (Chern-Simons against amphicheirality for five); PEER_Q0129 (m004 amphicheiral, five chiral); A96's census (m003, m004 quadratic; m247, m266 not); A102, A104 (s447, s560 chiral); the card via the mask."
+}
