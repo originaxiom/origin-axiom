@@ -1,0 +1,5 @@
+DECISIVE: E0 the card's two identities True True; the discriminant identities True True; the assembly True: True
+DECISIVE: E1 the law by direct count at every kappa for the 30 odd primes up to 127, sum p^3; failures []; p = 3 counts at kappa = 0, 1, 2: [16, 1, 10]: True
+DECISIVE: E2 the proof's steps (a), (c), (d), (e) and the assembly at the 30 odd primes up to 127; failures []: True
+  the law over F_9 and F_25 by direct count: True, True
+VERDICT: E0 to E2 hold: True
