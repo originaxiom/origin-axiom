@@ -228,14 +228,14 @@
    "ok": false,
    "verdict": "ACCEPT",
    "reasons": [
-    "the seat's own run: the decisive lines are 5 with hash ceb10650a5f88c78; the card says 5 with 14ffe08d1823ad2c"
+    "the seat's own run: the decisive lines are 5 with hash 07c3ff8baaabc128; the card says 5 with 14ffe08d1823ad2c"
    ],
    "rerun": {
     "status": "RETURNED_AT_INTAKE",
     "reasons": [
-     "the decisive lines are 5 with hash ceb10650a5f88c78; the card says 5 with 14ffe08d1823ad2c"
+     "the decisive lines are 5 with hash 07c3ff8baaabc128; the card says 5 with 14ffe08d1823ad2c"
     ],
-    "commit": "e4da69a69d4fa020bc480a967ad4e013c726a764",
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -246,11 +246,11 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 8.3,
-    "output_sha256": "54b8e875d13c6a8c",
+    "seconds": 10.7,
+    "output_sha256": "1965539c3da7ee56",
     "decisive": {
      "lines": 5,
-     "sha256": "ceb10650a5f88c78"
+     "sha256": "07c3ff8baaabc128"
     }
    },
    "key": [
@@ -259,8 +259,18 @@
     "2cfa0b6e5e5232e43f79b9c3037fa4978ab2d220",
     "2026-11-29T22:47:31Z",
     "sandbox",
-    null
-   ]
+    "26960ceeb3065dde4955479b88409b5ba14e8f4d"
+   ],
+   "corrected": {
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "script": {
+     "path": "relays/claims/banking/code/sm2_Q0053_cusps_bounds.py",
+     "sha256": "0be8f8455c4c26f6",
+     "run_as": "python3 relays/claims/banking/code/sm2_Q0053_cusps_bounds.py",
+     "control": "python3 relays/claims/banking/code/sm2_Q0053_cusps_bounds.py --control"
+    },
+    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the three distances to a W_+ eigenvalue: 1e-6). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+   }
   }
  }
 }

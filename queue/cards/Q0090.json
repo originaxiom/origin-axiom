@@ -5,7 +5,7 @@
  "commit": "5d7413c3f88338d565375663aae56f0a84f196f4",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul9_countermodel_certified_torsor_independence_matrix_and_joint_ledger.md",
  "title": "Explicit operator countermodels certify the 5x5 identity response matrix R = I_5 (F_2-rank 5, det 1) across the five structural switches (S02 orientation, C04 hypercharge reading, +P_5 doublet parity, P_M matter parity, and boundary cusp lo",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T16:10:01Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "110cd8a7f7f270a2df739976979c7c5078eeac8e7a7698823768da2cb9f02248"

@@ -174,25 +174,52 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
-   "verdict": null,
-   "reasons": [
-    "no verdict opened yet"
-   ],
-   "rerun": null
+   "ok": true,
+   "verdict": "ACCEPT",
+   "reasons": [],
+   "rerun": {
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "987d6035d227bf5766637ff78ec4bb752ec78f54",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 4.0,
+    "output_sha256": "7293d557c5cc5fa5",
+    "decisive": {
+     "lines": 7,
+     "sha256": "7293d557c5cc5fa5"
+    },
+    "control_exit": 1
+   },
+   "key": [
+    "cce9d4e8729c85a3838f7dd3cb9cdc5bfd38b8e2",
+    "a5402ae141c03fc705262607fadf411c8f27a617",
+    "77e0de39b45b507b5830dfb9ecd2fd64fa8d69b4",
+    "2026-11-29T16:33:28Z",
+    "sandbox",
+    null
+   ]
   },
   "V2": {
    "ok": false,
    "verdict": "ACCEPT",
    "reasons": [
-    "the seat's own run: the decisive lines are 3 with hash dc394234c145621c; the card says 3 with e7336d175481ff37"
+    "the seat's own run: the decisive lines are 3 with hash 94cc601b590ce9d6; the card says 3 with e7336d175481ff37"
    ],
    "rerun": {
     "status": "RETURNED_AT_INTAKE",
     "reasons": [
-     "the decisive lines are 3 with hash dc394234c145621c; the card says 3 with e7336d175481ff37"
+     "the decisive lines are 3 with hash 94cc601b590ce9d6; the card says 3 with e7336d175481ff37"
     ],
-    "commit": "0c3576fef82ce09b4e3ca0cd4b69cf255b444f83",
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -204,10 +231,10 @@
     },
     "pins_differ": [],
     "seconds": 1.9,
-    "output_sha256": "764a5064848fdc8e",
+    "output_sha256": "f32ea510f65a5af9",
     "decisive": {
      "lines": 3,
-     "sha256": "dc394234c145621c"
+     "sha256": "94cc601b590ce9d6"
     }
    },
    "key": [
@@ -216,8 +243,18 @@
     "ef6200d4c26834540b7b4f94cce5e4fd78cede65",
     "2026-12-01T15:26:01Z",
     "sandbox",
-    null
-   ]
+    "e8b1275d437e01ebcd05175702d3c237a974c61f"
+   ],
+   "corrected": {
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "script": {
+     "path": "relays/claims/banking/code/sm2_Q0086_antiunitary_bounds.py",
+     "sha256": "1a4471d37fefe4a4",
+     "run_as": "python3 relays/claims/banking/code/sm2_Q0086_antiunitary_bounds.py",
+     "control": "python3 relays/claims/banking/code/sm2_Q0086_antiunitary_bounds.py --control"
+    },
+    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the Wigner-Youla residual and the anchoring residual: 1e-8). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+   }
   }
  }
 }

@@ -5,7 +5,7 @@
  "commit": "932a4eadb2a9464d9cb3a8f17e28a1ecc60b9830",
  "card_path": "relays/claims/CLAIM_2026-11-30_agy_c94_fixc_schur_propagator_and_collar_scaling.md",
  "title": "Universal 3-point Fix(C) anchor across O_{3^k}, Neumann Green's bound, zero-parameter 3x3 bulk-eliminated Schur complement (flat symmetric vs curved Q_216 chiral vorticity), and all-N symbolic collar Sym^2((L R)^n) vs bidirectional Cesaro w",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-01T16:10:01Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at fe6b63523: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-01T16:10:01Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "e95edf41c032a94f4ae537d219406908e3a4f5b452a2062491176ce800d45532"

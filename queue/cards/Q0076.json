@@ -5,7 +5,7 @@
  "commit": "646b79e71a13c4575bf70c362088d57dfb939b3a",
  "card_path": "relays/claims/CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md",
  "title": "the hand is one relation in every naming: on the two-counts register Weil(N, r), at every level divisible by 3 run, the charge index times a double tick's phase on the charged states, read with the charge rotation the tick picks, is -2/sqrt",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T16:10:01Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "24d915592aa813317acf2bf4d82657f799ac11b6fb66e697591dea8f15efb691"

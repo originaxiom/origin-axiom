@@ -5,7 +5,7 @@
  "commit": "f6d168c5a13099f6040d89bccaa9f26a64c25474",
  "card_path": "relays/claims/CLAIM_2026-11-24_canonical_e6_prim_lepton_down_split.md",
  "title": "Coordinate-free GL(2,Z)-canonical 24-point E_tau[6]_prim torsion shell lifts rank 2 to 3 and breaks the E[5] lepton-down Yukawa tie with zero coordinate selection bits",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T16:10:01Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "52d45446178022fbd603a07b911d34923c67f202b54aef19f951638012e3b506"

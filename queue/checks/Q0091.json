@@ -214,14 +214,14 @@
    "ok": false,
    "verdict": "ACCEPT",
    "reasons": [
-    "the seat's own run: the decisive lines are 6 with hash c2a48dabf49385f0; the card says 6 with 49278ebd4d4eb79a"
+    "the seat's own run: the decisive lines are 6 with hash e0acaaeef5cda238; the card says 6 with 49278ebd4d4eb79a"
    ],
    "rerun": {
     "status": "RETURNED_AT_INTAKE",
     "reasons": [
-     "the decisive lines are 6 with hash c2a48dabf49385f0; the card says 6 with 49278ebd4d4eb79a"
+     "the decisive lines are 6 with hash e0acaaeef5cda238; the card says 6 with 49278ebd4d4eb79a"
     ],
-    "commit": "0eebbaa742d33a65fc4f604e6ba2b2160422e287",
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -232,11 +232,11 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 6.6,
-    "output_sha256": "11caabf6a0613bbc",
+    "seconds": 6.7,
+    "output_sha256": "b636cb8b4284225f",
     "decisive": {
      "lines": 6,
-     "sha256": "c2a48dabf49385f0"
+     "sha256": "e0acaaeef5cda238"
     }
    },
    "key": [
@@ -245,8 +245,18 @@
     "ce59b48498de89bde05c771fabf3d18afd92ed6f",
     "2026-11-29T12:06:52Z",
     "sandbox",
-    null
-   ]
+    "d79f27ce462d55ecb855a3631b6e61393232f393"
+   ],
+   "corrected": {
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "script": {
+     "path": "relays/claims/banking/code/sm2_Q0091_coupled_bounds.py",
+     "sha256": "b7499014c98d1cfb",
+     "run_as": "python3 relays/claims/banking/code/sm2_Q0091_coupled_bounds.py",
+     "control": "python3 relays/claims/banking/code/sm2_Q0091_coupled_bounds.py --control"
+    },
+    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (the four commutator norms, the J_pull intertwining and J J^dag = I: 1e-12). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+   }
   }
  }
 }

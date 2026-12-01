@@ -224,14 +224,14 @@
    "ok": false,
    "verdict": "RETURN",
    "reasons": [
-    "the seat's own run: the decisive lines are 2 with hash 5617189aa0c163bc; the card says 2 with 228c514fd54f1882"
+    "the seat's own run: the decisive lines are 2 with hash 75ff4f3a40ca1dcb; the card says 2 with 228c514fd54f1882"
    ],
    "rerun": {
     "status": "RETURNED_AT_INTAKE",
     "reasons": [
-     "the decisive lines are 2 with hash 5617189aa0c163bc; the card says 2 with 228c514fd54f1882"
+     "the decisive lines are 2 with hash 75ff4f3a40ca1dcb; the card says 2 with 228c514fd54f1882"
     ],
-    "commit": "64ed9920ba521d1e9e82f1f5e0e9ab2a19747653",
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -243,10 +243,10 @@
     },
     "pins_differ": [],
     "seconds": 0.8,
-    "output_sha256": "48c0503cb936e834",
+    "output_sha256": "fa8e2d3397641e13",
     "decisive": {
      "lines": 2,
-     "sha256": "5617189aa0c163bc"
+     "sha256": "75ff4f3a40ca1dcb"
     }
    },
    "key": [
@@ -255,8 +255,18 @@
     "72476a4ac3818646ca0c68ac30beb77c4ef3469e",
     "2026-11-29T06:36:37Z",
     "sandbox",
-    null
-   ]
+    "114f98427415a6996d367eba50504313f14a11cd"
+   ],
+   "corrected": {
+    "commit": "e13067d66cdacc6f872a6417cd55b4e732a3c1f7",
+    "script": {
+     "path": "relays/claims/banking/code/sm2_Q0057_checks_bounds.py",
+     "sha256": "dd42adb0e4f4bf11",
+     "run_as": "python3 relays/claims/banking/code/sm2_Q0057_checks_bounds.py",
+     "control": "python3 relays/claims/banking/code/sm2_Q0057_checks_bounds.py --control"
+    },
+    "reason": "M15 (main, 2026-12-01): only the printing of residuals changed. Each residual that the sealed script tests against a bound is printed as that bound when it lies below it (worst change: 1e-10). Every other line, token, test and exit is the sealed script's; its decisive lines equal the sealed ones token for token except those residuals, and are the same with AVX-512 off."
+   }
   }
  }
 }
