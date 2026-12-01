@@ -1,0 +1,9377 @@
+{
+"census_knots": [
+{
+"name": "K2_1",
+"signature": "cPcbbbiht",
+"tets": 2
+},
+{
+"name": "K3_1",
+"signature": "dLQacccjsnk",
+"tets": 3
+},
+{
+"name": "K3_2",
+"signature": "eLPkbcdddhggcv",
+"tets": 3
+},
+{
+"name": "K4_1",
+"signature": "gLLPQccdfeffhggaaof",
+"tets": 4
+},
+{
+"name": "K4_2",
+"signature": "iLLPwQcccdfehghhhggaaaacv",
+"tets": 4
+},
+{
+"name": "K4_3",
+"signature": "fLLQcadddeejhahak",
+"tets": 4
+},
+{
+"name": "K4_4",
+"signature": "eLAkbbcddemkxk",
+"tets": 4
+},
+{
+"name": "K5_1",
+"signature": "fLAMcbbcdeedhwhhs",
+"tets": 5
+},
+{
+"name": "K5_2",
+"signature": "kLLPwAPkccdfehgjijjhggaaaaaaof",
+"tets": 5
+},
+{
+"name": "K5_3",
+"signature": "mLLPwAPLQccdfehgjilkllhggaaaaaaaacv",
+"tets": 5
+},
+{
+"name": "K5_4",
+"signature": "fLAMcbbcdeedhwhhw",
+"tets": 5
+},
+{
+"name": "K5_5",
+"signature": "gLLMQbecfdffxxsawvc",
+"tets": 5
+},
+{
+"name": "K5_6",
+"signature": "fLAMcaccdeejsjqqn",
+"tets": 5
+},
+{
+"name": "K5_7",
+"signature": "fLAMcaccdeensjqqn",
+"tets": 5
+},
+{
+"name": "K5_8",
+"signature": "hLLMAkacdeffggnkankgan",
+"tets": 5
+},
+{
+"name": "K5_9",
+"signature": "hLLAAkbcedefgglsajlshk",
+"tets": 5
+},
+{
+"name": "K5_10",
+"signature": "fLAMcbccdeehhsqhk",
+"tets": 5
+},
+{
+"name": "K5_11",
+"signature": "gLLAQbcedeffljhfaor",
+"tets": 5
+},
+{
+"name": "K5_12",
+"signature": "fLLQcaedeedjqahxn",
+"tets": 5
+},
+{
+"name": "K5_13",
+"signature": "iLvAQMccdcefgghhhvrqckvaj",
+"tets": 5
+},
+{
+"name": "K5_14",
+"signature": "fLLQccecddelqccjj",
+"tets": 5
+},
+{
+"name": "K5_15",
+"signature": "fLAMcaccdeejnjxxj",
+"tets": 5
+},
+{
+"name": "K5_16",
+"signature": "gLALQbcbeeffhhwcvhn",
+"tets": 5
+},
+{
+"name": "K5_17",
+"signature": "gLLAQccedfefqfhfxwn",
+"tets": 5
+},
+{
+"name": "K5_18",
+"signature": "fLAMcaccdeennjqhr",
+"tets": 5
+},
+{
+"name": "K5_19",
+"signature": "gLLPQccdefffhggaaof",
+"tets": 5
+},
+{
+"name": "K5_20",
+"signature": "iLLPwQcccdefghhhqffaaaagb",
+"tets": 5
+},
+{
+"name": "K5_21",
+"signature": "gLLPQccdfeffqffhhnk",
+"tets": 5
+},
+{
+"name": "K5_22",
+"signature": "fLLQcbcdeeelonlel",
+"tets": 5
+}
+],
+"members": [
+{
+"cusp_volume": "1.7320508075688776",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m003",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 9,
+"relators": [
+"abAAbabbb"
+]
+},
+"randomised": 0,
+"signature": "cPcbbbdxm",
+"tets": 2,
+"volume": "2.029883212819307"
+},
+{
+"cusp_volume": "1.7320508075688787",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m004",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 9,
+"relators": [
+"aaabABBAb"
+]
+},
+"randomised": 0,
+"signature": "cPcbbbiht",
+"tets": 2,
+"volume": "2.029883212819307"
+},
+{
+"cusp_volume": "1.769428127548176",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m006",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 9,
+"relators": [
+"ababbAAbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddngbak",
+"tets": 3,
+"volume": "2.5689706009367095"
+},
+{
+"cusp_volume": "1.769428127548177",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m007",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 9,
+"relators": [
+"aBabbAAbb"
+]
+},
+"randomised": 0,
+"signature": "eLPkbcdddhggsj",
+"tets": 3,
+"volume": "2.5689706009367086"
+},
+{
+"cusp_volume": "1.8708286933869713",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m009",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aabABaaBAb"
+]
+},
+"randomised": 0,
+"signature": "dLQbccchhfo",
+"tets": 3,
+"volume": "2.6667447834490603"
+},
+{
+"cusp_volume": "1.8708286933869702",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m010",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aabaBaaBab"
+]
+},
+"randomised": 0,
+"signature": "dLQbccchhsj",
+"tets": 3,
+"volume": "2.66674478344906"
+},
+{
+"cusp_volume": "2.1349102688765957",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m011",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aaabAbbbAb"
+]
+},
+"randomised": 0,
+"signature": "dLQacccjsjb",
+"tets": 3,
+"volume": "2.7818339123960794"
+},
+{
+"cusp_volume": "1.9734635158124403",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m015",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"abbAAbbaBBB"
+]
+},
+"randomised": 0,
+"signature": "eLPkbcdddhggcv",
+"tets": 3,
+"volume": "2.828122088330783"
+},
+{
+"cusp_volume": "2.0127332805571143",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m016",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aabaabbAbb"
+]
+},
+"randomised": 0,
+"signature": "dLQacccjsnk",
+"tets": 3,
+"volume": "2.8281220883307827"
+},
+{
+"cusp_volume": "1.9734635158124398",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m017",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabbbaabbaaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjgbaj",
+"tets": 3,
+"volume": "2.828122088330783"
+},
+{
+"cusp_volume": "2.219729059601894",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m019",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aabaabAbbAb"
+]
+},
+"randomised": 0,
+"signature": "dLQacccjnbk",
+"tets": 3,
+"volume": "2.944106486676697"
+},
+{
+"cusp_volume": "1.930208701370541",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m022",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"abbbbbabAAb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhhhdu",
+"tets": 4,
+"volume": "2.989120282929485"
+},
+{
+"cusp_volume": "1.9302087013705387",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m023",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aBAbbABabbb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhhhml",
+"tets": 4,
+"volume": "2.989120282929486"
+},
+{
+"cusp_volume": "2.0582774573645475",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m026",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aaabbAbAbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhwqn",
+"tets": 4,
+"volume": "3.059338057778956"
+},
+{
+"cusp_volume": "2.2783880885837364",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m027",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"abbbbaBaaaB"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhrxj",
+"tets": 4,
+"volume": "3.121334773012293"
+},
+{
+"cusp_volume": "1.9428896240316254",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m029",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aBabbbAAbbb"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfehghhqffaaaank",
+"tets": 4,
+"volume": "3.148509826440727"
+},
+{
+"cusp_volume": "1.9428896240316156",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m030",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"ababbbAAbbb"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfehgghqffaaaakn",
+"tets": 4,
+"volume": "3.1485098264407263"
+},
+{
+"cusp_volume": "1.9954520532049649",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m032",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaBBAbbbbbABB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffhggaaof",
+"tets": 4,
+"volume": "3.1639632288831434"
+},
+{
+"cusp_volume": "1.995452053204963",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m033",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbAbbbbbAbb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffhwraaof",
+"tets": 4,
+"volume": "3.163963228883144"
+},
+{
+"cusp_volume": "2.0985976567275606",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m034",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aaabbABAbb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcddddxqpe",
+"tets": 4,
+"volume": "3.166333321249626"
+},
+{
+"cusp_volume": "1.9594097976723017",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m035",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aBBabbbAAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededexxjxsx",
+"tets": 4,
+"volume": "3.1772932786003247"
+},
+{
+"cusp_volume": "2.051066845214158",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m036",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aabbAbbaaB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeetsxfda",
+"tets": 4,
+"volume": "3.177293278600325"
+},
+{
+"cusp_volume": "1.9594097976722828",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m037",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabaaaBBaaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeejhahaj",
+"tets": 4,
+"volume": "3.177293278600325"
+},
+{
+"cusp_volume": "2.0510668452141596",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m038",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aaaBAbbbAB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeelsnuel",
+"tets": 4,
+"volume": "3.1772932786003265"
+},
+{
+"cusp_volume": "1.959409797672289",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m039",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabABaaaaBAb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhhhvc",
+"tets": 5,
+"volume": "3.1772932786003265"
+},
+{
+"cusp_volume": "1.9594097976722873",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m040",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abbbbbbabAAb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhhhkn",
+"tets": 5,
+"volume": "3.1772932786003243"
+},
+{
+"cusp_volume": "2.230158529686901",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m043",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaabaaabbAbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhwhk",
+"tets": 4,
+"volume": "3.2529080484716464"
+},
+{
+"cusp_volume": "2.3400055159108026",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m044",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaabaaabAbbAb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhrhj",
+"tets": 4,
+"volume": "3.275676560024375"
+},
+{
+"cusp_volume": "1.9927365127588568",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m045",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaabbaaaBAAAAB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededexxgxbx",
+"tets": 4,
+"volume": "3.2758716439439324"
+},
+{
+"cusp_volume": "1.9927365127588552",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m046",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabbbAbbbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeenhahak",
+"tets": 4,
+"volume": "3.2758716439439333"
+},
+{
+"cusp_volume": "2.211496771534857",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m047",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aaaabbAbAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwqqw",
+"tets": 5,
+"volume": "3.277062185133985"
+},
+{
+"cusp_volume": "2.347003574232417",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m049",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaaaabAbbbAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrxxr",
+"tets": 5,
+"volume": "3.3002176285353917"
+},
+{
+"cusp_volume": "2.220806559952651",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m052",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaBBBaabbabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhwqj",
+"tets": 4,
+"volume": "3.30824155473042"
+},
+{
+"cusp_volume": "1.998817633400091",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m053",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"abABabbbaBAbaBAbaabAB"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfehghhhggaaaacv",
+"tets": 4,
+"volume": "3.3317442316411134"
+},
+{
+"cusp_volume": "1.9988176334000944",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m054",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"abbbbbabbbAAbbb"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfehgghqffaaaarr",
+"tets": 4,
+"volume": "3.331744231641115"
+},
+{
+"cusp_volume": "2.446938838571573",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m055",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aBBaBBabbbaabbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhrxn",
+"tets": 4,
+"volume": "3.3371917200070325"
+},
+{
+"cusp_volume": "1.9927843191755374",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m058",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabaabaaBaaaaaB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffhwrqqof",
+"tets": 5,
+"volume": "3.356692845141418"
+},
+{
+"cusp_volume": "1.992784319175534",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m059",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aBBAbbbbbABBabb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffhggqqof",
+"tets": 5,
+"volume": "3.356692845141417"
+},
+{
+"cusp_volume": "2.273044543273401",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m060",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbbabbbaaBB"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhwhr",
+"tets": 4,
+"volume": "3.3620932044270475"
+},
+{
+"cusp_volume": "1.9799296142633362",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m061",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbbbAbAbbbb"
+]
+},
+"randomised": 0,
+"signature": "mLLPwAPLQccdfehgjilkklqffaaaaaaaakn",
+"tets": 5,
+"volume": "3.366729420470357"
+},
+{
+"cusp_volume": "1.979929614263326",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m062",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbbbABAbbbb"
+]
+},
+"randomised": 0,
+"signature": "mLLPwAPLQccdfehgjilkllqffaaaaaaaank",
+"tets": 5,
+"volume": "3.366729420470357"
+},
+{
+"cusp_volume": "2.4187353008508117",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m064",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"abbbaBBaaBBabbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcdddhrhw",
+"tets": 4,
+"volume": "3.380505399201611"
+},
+{
+"cusp_volume": "1.9890362964303254",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m066",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"abbbbAAbbbbabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbecfdffxxsajvc",
+"tets": 5,
+"volume": "3.394540517061662"
+},
+{
+"cusp_volume": "1.9890362964303374",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m067",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaaaBBaaaabAAAb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfffqjxsxvc",
+"tets": 5,
+"volume": "3.3945405170616616"
+},
+{
+"cusp_volume": "2.396152340335548",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m069",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaabbAbbbAbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcddemkqw",
+"tets": 4,
+"volume": "3.4029912511664557"
+},
+{
+"cusp_volume": "2.4031970402713565",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m070",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"abbaaaabbabbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcddemkxr",
+"tets": 4,
+"volume": "3.4029912511664566"
+},
+{
+"cusp_volume": "2.3337939625061774",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m071",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaaabaaaabbAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwhhs",
+"tets": 5,
+"volume": "3.417914837237523"
+},
+{
+"cusp_volume": "2.392504245530347",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m072",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaaabaaaabAbbAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrhhn",
+"tets": 5,
+"volume": "3.4245035087709685"
+},
+{
+"cusp_volume": "1.999600976976484",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m073",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaabaaaaaaabaaaBB"
+]
+},
+"randomised": 0,
+"signature": "kLLPwAPkccdfehgjijjhwraaaaaaof",
+"tets": 5,
+"volume": "3.4272052462740152"
+},
+{
+"cusp_volume": "1.9996009769764882",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m074",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"abbbbaBBBAbbbABBB"
+]
+},
+"randomised": 0,
+"signature": "kLLPwAPkccdfehgjijjhggaaaaaaof",
+"tets": 5,
+"volume": "3.4272052462740166"
+},
+{
+"cusp_volume": "1.9972150716254828",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m076",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbbAbbbbbAbbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbecfdffxxwawvc",
+"tets": 5,
+"volume": "3.4395928893487766"
+},
+{
+"cusp_volume": "1.9972150716254589",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m077",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 23,
+"relators": [
+"aabbbaabABBAbaabbbaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfffhgxgxvc",
+"tets": 5,
+"volume": "3.4395928893487757"
+},
+{
+"cusp_volume": "2.2889054158555524",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m078",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aaBABaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeedxqxbw",
+"tets": 5,
+"volume": "3.4606758474817756"
+},
+{
+"cusp_volume": "1.9990844430212988",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m079",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaaBaaaaaaBaaabaab"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfeggghwraaqqa",
+"tets": 5,
+"volume": "3.463688556152768"
+},
+{
+"cusp_volume": "1.9990844430212988",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m080",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaBBBAbbbbbbbbABBB"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfeggghggaaqqa",
+"tets": 5,
+"volume": "3.4636885561527673"
+},
+{
+"cusp_volume": "2.220461018248114",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m081",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"abbbaBaaaaB"
+]
+},
+"randomised": 0,
+"signature": "eLAkbccddhhsxr",
+"tets": 4,
+"volume": "3.4644088172895797"
+},
+{
+"cusp_volume": "2.385696569255964",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m082",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbaabbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeejhahak",
+"tets": 4,
+"volume": "3.4742477613127427"
+},
+{
+"cusp_volume": "2.345870854057454",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m083",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaaaabbAAbAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwqqs",
+"tets": 5,
+"volume": "3.4744027755531066"
+},
+{
+"cusp_volume": "1.9925363589037544",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m084",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaaaBaaBaaaaabb"
+]
+},
+"randomised": 0,
+"signature": "jLLwQLQbeefgehihihhaaaaaajj",
+"tets": 5,
+"volume": "3.4761739892389865"
+},
+{
+"cusp_volume": "1.9925363589037564",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m085",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaaabbaaaaaBAAB"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqjsaaaaxxa",
+"tets": 5,
+"volume": "3.476173989238985"
+},
+{
+"cusp_volume": "2.452115700317342",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m087",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaaaaabAAbbbAAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrxxk",
+"tets": 5,
+"volume": "3.4819708960729896"
+},
+{
+"cusp_volume": "1.9942354747343738",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m089",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaaaabaaabaaaaaBB"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfeghghqffqqaarr",
+"tets": 5,
+"volume": "3.4838985783324476"
+},
+{
+"cusp_volume": "1.9942354747343687",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m090",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbbbABBBAbbbbb"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfeghhhqffqqaawr",
+"tets": 5,
+"volume": "3.483898578332448"
+},
+{
+"cusp_volume": "1.9998396170783705",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m093",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aabbbbAbbbbbbbAbbbb"
+]
+},
+"randomised": 0,
+"signature": "mLLPwAPLQccdfehgjilkklqffaaaaaaaarr",
+"tets": 5,
+"volume": "3.4866601462950433"
+},
+{
+"cusp_volume": "1.9998396170783697",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m094",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aBBBBabbbbABBBAbbbb"
+]
+},
+"randomised": 0,
+"signature": "mLLPwAPLQccdfehgjilkllhggaaaaaaaacv",
+"tets": 5,
+"volume": "3.486660146295044"
+},
+{
+"cusp_volume": "2.355085302116323",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m095",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabbbabbbaaBBBB"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwqxr",
+"tets": 5,
+"volume": "3.4898701680278403"
+},
+{
+"cusp_volume": "2.487803219099324",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m096",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aBBBaBBBabbbbaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrxqw",
+"tets": 5,
+"volume": "3.4971332877818164"
+},
+{
+"cusp_volume": "2.37489153278728",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m098",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbbbabbbbaaBBB"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwhxj",
+"tets": 5,
+"volume": "3.5089171870766456"
+},
+{
+"cusp_volume": "2.4640608675750415",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m099",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aBBBBBBBabbbbaaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrhqn",
+"tets": 5,
+"volume": "3.5140829125035395"
+},
+{
+"cusp_volume": "2.314727736616673",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m100",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabbbAbbbaab"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddnsjqw",
+"tets": 4,
+"volume": "3.514252058376903"
+},
+{
+"cusp_volume": "2.384132454818615",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m102",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaabaaabbAAAAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwqxk",
+"tets": 5,
+"volume": "3.5264488314556486"
+},
+{
+"cusp_volume": "2.398243997937628",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m103",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbbbabbbbbaaBB"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwhhw",
+"tets": 5,
+"volume": "3.5285094967375183"
+},
+{
+"cusp_volume": "1.9994244054105474",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m104",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aabbbbbAbbbbbbbAbbbbb"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfeghghqffqqaakn",
+"tets": 5,
+"volume": "3.5302596474914143"
+},
+{
+"cusp_volume": "1.9994244054105486",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m105",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aaaaaBBaaaaabAAAAAAAb"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfeghhhqffqqaacv",
+"tets": 5,
+"volume": "3.5302596474914143"
+},
+{
+"cusp_volume": "2.484314527825311",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m106",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aaaaabbaaaaabAAAbAAAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrxqs",
+"tets": 5,
+"volume": "3.530953642500321"
+},
+{
+"cusp_volume": "2.4492060539688443",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m108",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaaaabaaaaabAAbbAAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrhhr",
+"tets": 5,
+"volume": "3.531328329871567"
+},
+{
+"cusp_volume": "1.9998042425446974",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m110",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aaaaabbaaaaaBaaaaaaaaB"
+]
+},
+"randomised": 0,
+"signature": "jLLwQLQbeefgehihihhaaaaaank",
+"tets": 5,
+"volume": "3.5423950183789183"
+},
+{
+"cusp_volume": "1.9998042425446916",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m111",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"abbbbbABBBAbbbbbaBBBBB"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiihggaaaaxxa",
+"tets": 5,
+"volume": "3.542395018378918"
+},
+{
+"cusp_volume": "2.4100102603210423",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m112",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaaaabaaaaabbAAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhwhxn",
+"tets": 5,
+"volume": "3.5514038739869873"
+},
+{
+"cusp_volume": "2.467669092158019",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m113",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aaaaabaaaaabAAAbbAAAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeedhrhqj",
+"tets": 5,
+"volume": "3.5538796551003373"
+},
+{
+"cusp_volume": "2.264148004858691",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m115",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabbAbbaaBBB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeetsrede",
+"tets": 5,
+"volume": "3.5817073255683654"
+},
+{
+"cusp_volume": "2.5045591195611325",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m116",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabbaabAbAbaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddnnbqw",
+"tets": 4,
+"volume": "3.5899014607537394"
+},
+{
+"cusp_volume": "2.6158929904736543",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m117",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbaabbABAbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbccddhhsqw",
+"tets": 4,
+"volume": "3.60388504339003"
+},
+{
+"cusp_volume": "2.6732031192843855",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m118",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaaabbaabbbaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcddemkxk",
+"tets": 4,
+"volume": "3.608689061770785"
+},
+{
+"cusp_volume": "2.671489780839034",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m119",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaBBBaabbaaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkbbcddemkqs",
+"tets": 4,
+"volume": "3.608689061770785"
+},
+{
+"cusp_volume": "2.1699147333233086",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m120",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aaaBAbbbbAB"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbddeeffevnmhvw",
+"tets": 5,
+"volume": "3.645578296159625"
+},
+{
+"cusp_volume": "2.302470142554868",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m121",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaBaabbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccecddehhrwjn",
+"tets": 5,
+"volume": "3.648688644405824"
+},
+{
+"cusp_volume": "2.6150449602771246",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m122",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabbbbbaabaaab"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkxxj",
+"tets": 5,
+"volume": "3.653245740564551"
+},
+{
+"cusp_volume": "2.6133834227065225",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m123",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaaabbAbbbAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkqqn",
+"tets": 5,
+"volume": "3.653245740564553"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m125",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabaBBAABAbb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffqffqqof",
+"tets": 4,
+"volume": "3.663862376708876"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m129",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaaBBabAAAbbAB"
+]
+},
+"randomised": 0,
+"signature": "eLPkbdcddhgggb",
+"tets": 4,
+"volume": "3.663862376708875"
+},
+{
+"cusp_volume": "2.8284271247461903",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m130",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbbaaabbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjsjaj",
+"tets": 4,
+"volume": "3.6638623767088756"
+},
+{
+"cusp_volume": "2.828427124746189",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m135",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 12,
+"relators": [
+"bccABA",
+"aacbcB"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhhqxh",
+"tets": 4,
+"volume": "3.6638623767088765"
+},
+{
+"cusp_volume": "2.828427124746191",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m136",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 12,
+"relators": [
+"aBAbcc",
+"aaCbcB"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhhqqa",
+"tets": 4,
+"volume": "3.6638623767088756"
+},
+{
+"cusp_volume": "2.25",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m137",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaabbABBBAbb"
+]
+},
+"randomised": 0,
+"signature": "sLLvwzvQPAQPQccghmiljkpmqnoorqrrqfafaoaqoofaoooqqaf",
+"tets": 4,
+"volume": "3.6638623767088747"
+},
+{
+"cusp_volume": "2.236067977499789",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m139",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abbbbabaaaab"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfhfhsj",
+"tets": 5,
+"volume": "3.6638623767088765"
+},
+{
+"cusp_volume": "2.236067977499788",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m140",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abbabbaBAAAB"
+]
+},
+"randomised": 0,
+"signature": "gvLQQcedfeffkvchkaq",
+"tets": 5,
+"volume": "3.663862376708876"
+},
+{
+"cusp_volume": "2.4542730083337627",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m141",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abbabbbaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjnbqw",
+"tets": 4,
+"volume": "3.6756456059498697"
+},
+{
+"cusp_volume": "2.523851604653891",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m142",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"abbaBabbaBaaaaB"
+]
+},
+"randomised": 0,
+"signature": "eLAkbccddhhsxk",
+"tets": 4,
+"volume": "3.714685211968013"
+},
+{
+"cusp_volume": "2.3378516671163085",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m143",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbbAbbbaaBB"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedefftsxfasj",
+"tets": 5,
+"volume": "3.7199776543425775"
+},
+{
+"cusp_volume": "2.501541646480741",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m144",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaaBaaaabbaaabb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbecfdffxxsawvc",
+"tets": 5,
+"volume": "3.7202985563392508"
+},
+{
+"cusp_volume": "2.6522271877735464",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m145",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaabbbabbbaaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjsjak",
+"tets": 4,
+"volume": "3.7506106743987546"
+},
+{
+"cusp_volume": "2.8370043061680303",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m146",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabbaaabbaaBAB"
+]
+},
+"randomised": 0,
+"signature": "eLAkbccddhhsqs",
+"tets": 4,
+"volume": "3.758844948237284"
+},
+{
+"cusp_volume": "2.6704089051420437",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m147",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abbaaBaBaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjnbxr",
+"tets": 4,
+"volume": "3.758844948237284"
+},
+{
+"cusp_volume": "2.5562237862615564",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m148",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abbaBAbaaaabAB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededehhoafa",
+"tets": 4,
+"volume": "3.758844948237284"
+},
+{
+"cusp_volume": "2.5562237862615578",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m149",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabbbaabbaBabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededexxohfh",
+"tets": 4,
+"volume": "3.758844948237284"
+},
+{
+"cusp_volume": "2.424746326677713",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m150",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abbaaaaBaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddehwhwjs",
+"tets": 5,
+"volume": "3.75987507530239"
+},
+{
+"cusp_volume": "2.25410020872633",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m151",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaabbbAbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjqhn",
+"tets": 5,
+"volume": "3.7748248708290033"
+},
+{
+"cusp_volume": "2.813686271951493",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m154",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbaabbAbAbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjnjxn",
+"tets": 4,
+"volume": "3.7848914165520604"
+},
+{
+"cusp_volume": "2.258294342708895",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m155",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abbbaBaaaaaB"
+]
+},
+"randomised": 0,
+"signature": "gLLAQcecdfeflhccqnn",
+"tets": 5,
+"volume": "3.791127715974132"
+},
+{
+"cusp_volume": "2.2855808033931573",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m157",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaaBaaBaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjqhn",
+"tets": 5,
+"volume": "3.8019087641793705"
+},
+{
+"cusp_volume": "2.5327774044931846",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m159",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaabbbabbbaaab"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddnsjak",
+"tets": 4,
+"volume": "3.821687586179978"
+},
+{
+"cusp_volume": "2.5327774044931846",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m160",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"abAbaabbaabAb"
+]
+},
+"randomised": 0,
+"signature": "eLPkbcdddhwwjs",
+"tets": 4,
+"volume": "3.821687586179978"
+},
+{
+"cusp_volume": "2.348400312338792",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m161",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaaabAbbbbAb"
+]
+},
+"randomised": 0,
+"signature": "gLAPPbcbeeffhhjcraw",
+"tets": 5,
+"volume": "3.8216875861799786"
+},
+{
+"cusp_volume": "2.2496930218072846",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m162",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaaBABaaabbb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkacefefggjkxkccqw",
+"tets": 5,
+"volume": "3.8240462358449356"
+},
+{
+"cusp_volume": "2.8583426613491265",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m163",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aabbbaaabbbaabbbbbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkxhs",
+"tets": 5,
+"volume": "3.82856945835394"
+},
+{
+"cusp_volume": "2.8581634481673803",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m164",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aabbbbbbbaabbbbaaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkqhk",
+"tets": 5,
+"volume": "3.82856945835394"
+},
+{
+"cusp_volume": "2.8193430437505853",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m165",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaaaaaabbaabbbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkxxn",
+"tets": 5,
+"volume": "3.84058386019375"
+},
+{
+"cusp_volume": "2.819030594559859",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m166",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaaabbAAbbbAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkqqj",
+"tets": 5,
+"volume": "3.8405838601937528"
+},
+{
+"cusp_volume": "2.516664846277886",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m167",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aabbbaabbbbbAbbbbb"
+]
+},
+"randomised": 0,
+"signature": "iLvAQPcadfeggfhhnaacvkjqw",
+"tets": 5,
+"volume": "3.846174663468659"
+},
+{
+"cusp_volume": "2.513289686589631",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m168",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabbbaabAbAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeetoaoet",
+"tets": 5,
+"volume": "3.8534559014050624"
+},
+{
+"cusp_volume": "2.4945513102555705",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m169",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbbbAbbbbbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddehwhwjw",
+"tets": 5,
+"volume": "3.8573361277572698"
+},
+{
+"cusp_volume": "2.8948880244368027",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m170",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabAbbAbbAbaab"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddnnbqj",
+"tets": 4,
+"volume": "3.857864734341298"
+},
+{
+"cusp_volume": "2.337796476202646",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m171",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaabbAbbbbbAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccecddelhccjn",
+"tets": 5,
+"volume": "3.88076839771129"
+},
+{
+"cusp_volume": "2.884172352652211",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m172",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aabbbbbbbbaabbbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkxhw",
+"tets": 5,
+"volume": "3.8852713430082466"
+},
+{
+"cusp_volume": "2.884048847188087",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m173",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aabbbaaabbbaaBBBBB"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbbcdeeemkqhr",
+"tets": 5,
+"volume": "3.885271343008249"
+},
+{
+"cusp_volume": "2.264730141087163",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m175",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaaBAABaaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedefflsajlon",
+"tets": 5,
+"volume": "3.893208606997881"
+},
+{
+"cusp_volume": "2.8378116763696846",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m178",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 23,
+"relators": [
+"aaabbaabbbaabbaaabbaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddnnbxn",
+"tets": 4,
+"volume": "3.9254753155689284"
+},
+{
+"cusp_volume": "2.4434064156598994",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m179",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"abbbaaaabbbabbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfhfxsj",
+"tets": 5,
+"volume": "3.9254753155689284"
+},
+{
+"cusp_volume": "2.7666795829118134",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m180",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaabbaabbaaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjnbqj",
+"tets": 4,
+"volume": "3.925917342856709"
+},
+{
+"cusp_volume": "2.57184179290058",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m181",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aabbaabbaabbaabAbAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufhjjs",
+"tets": 5,
+"volume": "3.9271992400137496"
+},
+{
+"cusp_volume": "2.3443065283783553",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m182",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaaBaaaaBaaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfxjhjn",
+"tets": 5,
+"volume": "3.9394963740088635"
+},
+{
+"cusp_volume": "2.6940504985187927",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m183",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbaabbaabbABAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbccdeehhsqqn",
+"tets": 5,
+"volume": "3.9508185403983647"
+},
+{
+"cusp_volume": "2.567630144251632",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m184",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"ababbbaaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbqqn",
+"tets": 5,
+"volume": "3.9513848874626696"
+},
+{
+"cusp_volume": "3.0751554113650643",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m185",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"abbbabbaaabbaaabb"
+]
+},
+"randomised": 0,
+"signature": "eLAkaccddjnbxn",
+"tets": 4,
+"volume": "3.9542298166756673"
+},
+{
+"cusp_volume": "2.3833199139616195",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m186",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabaaaaabaabbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfhfhsw",
+"tets": 5,
+"volume": "3.9638021656299185"
+},
+{
+"cusp_volume": "2.404282338485559",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m188",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabaabAbbbAb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbdedeffxkeftnr",
+"tets": 5,
+"volume": "3.970289623890655"
+},
+{
+"cusp_volume": "2.7250605463940922",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m189",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaBaabbAbbAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccecddelqccjn",
+"tets": 5,
+"volume": "4.003979154528881"
+},
+{
+"cusp_volume": "2.553408871947928",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m190",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaabaabaaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffxxjgbqw",
+"tets": 5,
+"volume": "4.0048555780598925"
+},
+{
+"cusp_volume": "2.4988362865656075",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m191",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaaabaaabaaaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufxjjj",
+"tets": 5,
+"volume": "4.006847897785627"
+},
+{
+"cusp_volume": "2.2602108441358957",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m192",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaaaaBAAbbbAAB"
+]
+},
+"randomised": 0,
+"signature": "hLLAAkbcedefgglsajlsqj",
+"tets": 5,
+"volume": "4.013299374387959"
+},
+{
+"cusp_volume": "2.3432645255153877",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m193",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 27,
+"relators": [
+"aaabbaaaabbaaabbaaabbbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjqqn",
+"tets": 5,
+"volume": "4.023042743618814"
+},
+{
+"cusp_volume": "2.5492817769759206",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m194",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaabbaaabbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjqqn",
+"tets": 5,
+"volume": "4.026120126742921"
+},
+{
+"cusp_volume": "2.7175485982085497",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m195",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabbbaaBABaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedefflsajasw",
+"tets": 5,
+"volume": "4.028003044011993"
+},
+{
+"cusp_volume": "2.881795976342325",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m196",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaaabAbbbAbbbAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjaxr",
+"tets": 5,
+"volume": "4.034347917854696"
+},
+{
+"cusp_volume": "2.437145937910484",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m197",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaabaaabaaabbAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddelnxcwn",
+"tets": 5,
+"volume": "4.041743215890431"
+},
+{
+"cusp_volume": "2.4762230639559073",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m198",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaabaaabbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjqqn",
+"tets": 5,
+"volume": "4.054504027290048"
+},
+{
+"cusp_volume": "2.3630321054242827",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m199",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaBAAABaabbbb"
+]
+},
+"randomised": 0,
+"signature": "hLLMAkacdeffggnkankgan",
+"tets": 5,
+"volume": "4.05686022423682"
+},
+{
+"cusp_volume": "2.5623489740879437",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m200",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aabAbaabAbaabAbbbbAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbccdeehhsxhs",
+"tets": 5,
+"volume": "4.056860224236821"
+},
+{
+"cusp_volume": "2.277288304201969",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m201",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 16,
+"relators": [
+"aacBCbAb",
+"aacAcBCb"
+]
+},
+"randomised": 0,
+"signature": "hLLAAkbcedefgglsajlshk",
+"tets": 5,
+"volume": "4.056860224236821"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m202",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabbAbAABBaB"
+]
+},
+"randomised": 0,
+"signature": "jLLzzQQccdffihhiiqffofafoaa",
+"tets": 4,
+"volume": "4.059766425638614"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m203",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaabbaaBAAABBAAb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffqffaaof",
+"tets": 4,
+"volume": "4.059766425638614"
+},
+{
+"cusp_volume": "3.4641016151377535",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m206",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aaCbAcb",
+"aBBcbaC"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhxqdu",
+"tets": 4,
+"volume": "4.059766425638614"
+},
+{
+"cusp_volume": "3.464101615137743",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m207",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aBaacbC",
+"acbAccB"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhxqlm",
+"tets": 4,
+"volume": "4.059766425638615"
+},
+{
+"cusp_volume": "2.9999999999999982",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m208",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"abbbabbbabbAAAbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfxfxjj",
+"tets": 5,
+"volume": "4.059766425638614"
+},
+{
+"cusp_volume": "2.477330937868631",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m209",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaaaabAAbbbbAAb"
+]
+},
+"randomised": 0,
+"signature": "gLAPPbcbeeffhhwcraw",
+"tets": 5,
+"volume": "4.077865682908012"
+},
+{
+"cusp_volume": "2.517611568520413",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m210",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabAAAbaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedefflsajaon",
+"tets": 5,
+"volume": "4.081088503514447"
+},
+{
+"cusp_volume": "2.636475338513742",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m211",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aabbbaabbABAbbaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcbccdeehhsqhk",
+"tets": 5,
+"volume": "4.082091386106069"
+},
+{
+"cusp_volume": "2.735652944486114",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m212",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaabbbbabbbbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjaxr",
+"tets": 5,
+"volume": "4.082296471265484"
+},
+{
+"cusp_volume": "2.4210784119793027",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m213",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabaabbbAAAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjqhr",
+"tets": 5,
+"volume": "4.085492759403925"
+},
+{
+"cusp_volume": "2.468665805367977",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m214",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabbaabbbAAAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjqhr",
+"tets": 5,
+"volume": "4.08884008216648"
+},
+{
+"cusp_volume": "3.042971349907672",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m215",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abbaaBaBaBaabb"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffhhjcvhn",
+"tets": 5,
+"volume": "4.095971258899731"
+},
+{
+"cusp_volume": "2.8025973366584886",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m216",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaaBaaabbaabbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejnjqhn",
+"tets": 5,
+"volume": "4.097416056713395"
+},
+{
+"cusp_volume": "2.547124491444579",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m217",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaaaabaabaaaaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufhjjw",
+"tets": 5,
+"volume": "4.107953096639783"
+},
+{
+"cusp_volume": "2.6939847685245035",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m218",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaaabbbabbbaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjaqw",
+"tets": 5,
+"volume": "4.109426592271387"
+},
+{
+"cusp_volume": "2.9351890203995827",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m219",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaabbAbAbbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbxxj",
+"tets": 5,
+"volume": "4.112852898494059"
+},
+{
+"cusp_volume": "2.361869413144212",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m220",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabbAAAbbaaBBB"
+]
+},
+"randomised": 0,
+"signature": "hLwMPkacefefggjgqgbwan",
+"tets": 5,
+"volume": "4.116968736386066"
+},
+{
+"cusp_volume": "2.3618694131442135",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m221",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaBAbabbbabAB"
+]
+},
+"randomised": 0,
+"signature": "hLvAQkcdefggfghvuhpbcw",
+"tets": 5,
+"volume": "4.116968736386066"
+},
+{
+"cusp_volume": "2.6770398480648785",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m222",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aBBAbABBabbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcaedeedjqahxn",
+"tets": 5,
+"volume": "4.124903251807675"
+},
+{
+"cusp_volume": "2.6253096166261853",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m223",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaabbbaaabbaabbaabb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedeffljhfaor",
+"tets": 5,
+"volume": "4.124903251807676"
+},
+{
+"cusp_volume": "2.2793333199102466",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m224",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 23,
+"relators": [
+"aaaBAbbABaaaBAbbABAbbAB"
+]
+},
+"randomised": 0,
+"signature": "iLvAQMccdcefgghhhvrqckvaj",
+"tets": 5,
+"volume": "4.124903251807676"
+},
+{
+"cusp_volume": "2.524085338527078",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m225",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaaaabaaabaaaaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufxjjn",
+"tets": 5,
+"volume": "4.130256611822299"
+},
+{
+"cusp_volume": "2.626184957924744",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m227",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaaaabbbbaaaaabAAb"
+]
+},
+"randomised": 0,
+"signature": "gLAPPbcbeeffhhwjcaj",
+"tets": 5,
+"volume": "4.142398812694146"
+},
+{
+"cusp_volume": "2.5278813736064403",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m228",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaabbbbaaabAAAAAb"
+]
+},
+"randomised": 0,
+"signature": "gLAPPbcbeeffhxwkgak",
+"tets": 5,
+"volume": "4.143224022865006"
+},
+{
+"cusp_volume": "2.610793117543316",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m229",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aabAbaabAbbAbaabAbaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQccecddelhccjr",
+"tets": 5,
+"volume": "4.145871975004378"
+},
+{
+"cusp_volume": "2.5966532498634995",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m230",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaabaaaabbbabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjaqw",
+"tets": 5,
+"volume": "4.148777484888461"
+},
+{
+"cusp_volume": "2.5483707645477587",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m231",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbbaaaBBaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjqqj",
+"tets": 5,
+"volume": "4.1566754268179436"
+},
+{
+"cusp_volume": "2.687444627871256",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m232",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aBBabbbaaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedefflsajass",
+"tets": 5,
+"volume": "4.165544899192822"
+},
+{
+"cusp_volume": "2.488126353561875",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m233",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaabbbabbbaaaBB"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjqqj",
+"tets": 5,
+"volume": "4.169937251578721"
+},
+{
+"cusp_volume": "2.9877209636324253",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m234",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 13,
+"relators": [
+"aaaCBcB",
+"aCabbc"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhhqrb",
+"tets": 5,
+"volume": "4.177751073189782"
+},
+{
+"cusp_volume": "2.9877209636324253",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m235",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 13,
+"relators": [
+"abbbCAc",
+"aBAbcc"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhhqwg",
+"tets": 5,
+"volume": "4.177751073189783"
+},
+{
+"cusp_volume": "2.605788374822824",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m236",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aaabbcc",
+"aacbcBB"
+]
+},
+"randomised": 0,
+"signature": "gLAPPbcbeeffhxwgsaj",
+"tets": 5,
+"volume": "4.177838764722185"
+},
+{
+"cusp_volume": "2.8893018748085426",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m238",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabaabaabbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjqhn",
+"tets": 5,
+"volume": "4.186231547736592"
+},
+{
+"cusp_volume": "2.8611927755628774",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m239",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aabbaabbabbaabbaaB"
+]
+},
+"randomised": 0,
+"signature": "fLLQccecddelqccjj",
+"tets": 5,
+"volume": "4.1883063705462575"
+},
+{
+"cusp_volume": "3.1187082692574153",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m240",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"abbaaBaBaabbabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejnjxxj",
+"tets": 5,
+"volume": "4.188584286477567"
+},
+{
+"cusp_volume": "2.685412200422243",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m241",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaabbaaaabbaaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfhfxwj",
+"tets": 5,
+"volume": "4.190753062645131"
+},
+{
+"cusp_volume": "2.8285228089605527",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m242",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 29,
+"relators": [
+"aabbaabAbaabbaabAbaabbaabAbAb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbqhn",
+"tets": 5,
+"volume": "4.202231803335533"
+},
+{
+"cusp_volume": "3.0181816853676686",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m243",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbaabbAbAbbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejnjxhj",
+"tets": 5,
+"volume": "4.20470907630291"
+},
+{
+"cusp_volume": "2.5763419628863873",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m244",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbAAAbbbaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejnjqqj",
+"tets": 5,
+"volume": "4.209959866425953"
+},
+{
+"cusp_volume": "2.700059729324359",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m246",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaabbaaabAAbAAbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbqqj",
+"tets": 5,
+"volume": "4.215963952413261"
+},
+{
+"cusp_volume": "2.4415348430921897",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m247",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"ababbaBaaBabb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffqffxxbg",
+"tets": 5,
+"volume": "4.217272256572119"
+},
+{
+"cusp_volume": "2.798551517917092",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m248",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aaaaabbbaaabbbaaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjaxk",
+"tets": 5,
+"volume": "4.224462596587549"
+},
+{
+"cusp_volume": "2.413398319492842",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m249",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 15,
+"relators": [
+"abaacBC",
+"aabcbCbc"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdefhghhqffqqaacv",
+"tets": 5,
+"volume": "4.22942742266193"
+},
+{
+"cusp_volume": "2.7895591967037783",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m250",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aaabbaaabbbaaaaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffhxjgbqw",
+"tets": 5,
+"volume": "4.232299734377445"
+},
+{
+"cusp_volume": "2.8581764259098894",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m251",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aabbbaabbbaabbAAAbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfxfxjn",
+"tets": 5,
+"volume": "4.234088050527738"
+},
+{
+"cusp_volume": "2.893891221124208",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m252",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 32,
+"relators": [
+"aaabbaabbbaabbaaabbaabbaaabbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbxhj",
+"tets": 5,
+"volume": "4.234203157704184"
+},
+{
+"cusp_volume": "2.884222060345141",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m253",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaaabAbbAbbbAbbAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufhjws",
+"tets": 5,
+"volume": "4.23464780856565"
+},
+{
+"cusp_volume": "2.744388508536821",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m255",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaaaabbbaabbbaaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejsjaqj",
+"tets": 5,
+"volume": "4.245065552718458"
+},
+{
+"cusp_volume": "2.6916135015804055",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m256",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aabbaabbbaaaaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffxxngbqw",
+"tets": 5,
+"volume": "4.24813479257851"
+},
+{
+"cusp_volume": "2.8796243480461374",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m257",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 28,
+"relators": [
+"aabbaabbaabbbaabbaabbaabbAbb"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffxhjcvhn",
+"tets": 5,
+"volume": "4.249180797362789"
+},
+{
+"cusp_volume": "2.6918895373926035",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m258",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaaaabaaaaabbbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjaxk",
+"tets": 5,
+"volume": "4.255513176975159"
+},
+{
+"cusp_volume": "2.5658234547471728",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m259",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aabbaaaaabbaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfhfhww",
+"tets": 5,
+"volume": "4.256024922365215"
+},
+{
+"cusp_volume": "2.5658234547471728",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m260",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaabABabAAbaBAb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfffqfhfhgb",
+"tets": 5,
+"volume": "4.256024922365217"
+},
+{
+"cusp_volume": "2.898312544229095",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m261",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 17,
+"relators": [
+"acbbbaCBB",
+"aacbbCBB"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffaahah",
+"tets": 5,
+"volume": "4.259591801982826"
+},
+{
+"cusp_volume": "2.8983125442290913",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m262",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"abAbabbabAbabAbbAb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffaahqx",
+"tets": 5,
+"volume": "4.259591801982825"
+},
+{
+"cusp_volume": "2.7203424274960915",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m263",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaabbbbaaabbbAAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejnjqhr",
+"tets": 5,
+"volume": "4.259629131248291"
+},
+{
+"cusp_volume": "2.650382044507486",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m266",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaaaabbbaabbbaaaaab"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeensjaqj",
+"tets": 5,
+"volume": "4.274168154242614"
+},
+{
+"cusp_volume": "2.7574113110616243",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m267",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aBBBabbaabbaabbaBBB"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbqhr",
+"tets": 5,
+"volume": "4.285499304408615"
+},
+{
+"cusp_volume": "2.767238431867474",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m269",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 25,
+"relators": [
+"abbabbbaaabbbaaabbbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufxjwj",
+"tets": 5,
+"volume": "4.290549939848574"
+},
+{
+"cusp_volume": "2.8926414340301063",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m270",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aabbaabaabbAAAbbaab"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffhhwcvhn",
+"tets": 5,
+"volume": "4.293682831712136"
+},
+{
+"cusp_volume": "2.8443213397093885",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m271",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaabbAAbAAbbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbxxn",
+"tets": 5,
+"volume": "4.2949553185940434"
+},
+{
+"cusp_volume": "2.5861970834250867",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m272",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 28,
+"relators": [
+"aaabbaaabbaaaaabbaaabbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjqqj",
+"tets": 5,
+"volume": "4.300287363726721"
+},
+{
+"cusp_volume": "2.747697015282255",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m273",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aaabbaaabbbaaaaaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffhxwgbqw",
+"tets": 5,
+"volume": "4.309689458321044"
+},
+{
+"cusp_volume": "3.1730402083044957",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m275",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aabaabbbaabAbaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedeffljhfaok",
+"tets": 5,
+"volume": "4.316120422218611"
+},
+{
+"cusp_volume": "2.651358980436284",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m276",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaaaabbbaabbbbbaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfhfxwn",
+"tets": 5,
+"volume": "4.326014420083493"
+},
+{
+"cusp_volume": "2.8261052557686535",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m277",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaabaaabbAAbbAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennbxhw",
+"tets": 5,
+"volume": "4.327710570791142"
+},
+{
+"cusp_volume": "2.849580060847347",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m278",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aaabbbabbbbbabbbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLALQbcbeeffxhncvhn",
+"tets": 5,
+"volume": "4.3335352164027645"
+},
+{
+"cusp_volume": "3.0115660025780038",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m279",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 28,
+"relators": [
+"aaaabbaaabbbaaabbaaaabbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjxhj",
+"tets": 5,
+"volume": "4.333765547769906"
+},
+{
+"cusp_volume": "2.9652353485430005",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m280",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aabbbaabbbaabaaabaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjxxj",
+"tets": 5,
+"volume": "4.352349302121002"
+},
+{
+"cusp_volume": "2.757937178163136",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m281",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 24,
+"relators": [
+"aabbaabbaaaaabbaabbaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjqhr",
+"tets": 5,
+"volume": "4.353384417535886"
+},
+{
+"cusp_volume": "3.0156095431922845",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m282",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aabbbaabbbaabbaaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejnjxxn",
+"tets": 5,
+"volume": "4.370040923571919"
+},
+{
+"cusp_volume": "2.988899623626433",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m284",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aabbCC",
+"aaaccbcb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeejnjxhw",
+"tets": 5,
+"volume": "4.374200788070543"
+},
+{
+"cusp_volume": "2.6031143566987494",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m285",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabbaBabbaabAb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffqffhhrw",
+"tets": 5,
+"volume": "4.381323162387972"
+},
+{
+"cusp_volume": "2.603114356698747",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m286",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abbbaBAbaaabAB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffqffhhbg",
+"tets": 5,
+"volume": "4.381323162387972"
+},
+{
+"cusp_volume": "2.778268813998276",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m287",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aaabbbaaaaabbbaaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfefqfxfxnn",
+"tets": 5,
+"volume": "4.38672864102784"
+},
+{
+"cusp_volume": "2.7782688139982783",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m288",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbbaabbbaBabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccedfffqfxfxnk",
+"tets": 5,
+"volume": "4.38672864102784"
+},
+{
+"cusp_volume": "2.882878367968692",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m289",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"abbaabbbaabbaBAABBAAB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffhggaaof",
+"tets": 5,
+"volume": "4.400832516123046"
+},
+{
+"cusp_volume": "2.602553923934452",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m290",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abbbaaBaBaabbb"
+]
+},
+"randomised": 0,
+"signature": "gLLQPacdedffjbaanqw",
+"tets": 5,
+"volume": "4.403155016694858"
+},
+{
+"cusp_volume": "2.6899739502019537",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m291",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabbaabbAbbbAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbaqjw",
+"tets": 5,
+"volume": "4.407055716651598"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m292",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abaaabbABAAABB"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbeddfffhhbgabg",
+"tets": 5,
+"volume": "4.415332477453865"
+},
+{
+"cusp_volume": "2.7387327188804913",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m293",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aBBBabaaaabaaaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeenxqhak",
+"tets": 5,
+"volume": "4.415332477453865"
+},
+{
+"cusp_volume": "2.7387327188804877",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m294",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"abbbaabbbaBabbaB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededexxrhwh",
+"tets": 5,
+"volume": "4.415332477453865"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m295",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aBBBBaaBAbbbbAAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededehhgaba",
+"tets": 5,
+"volume": "4.415332477453865"
+},
+{
+"cusp_volume": "2.8110889687846434",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m296",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aabbaabAAAAAbaabbaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufhjww",
+"tets": 5,
+"volume": "4.4184838949422645"
+},
+{
+"cusp_volume": "2.7577001657458893",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m297",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"abbbaaaabbbaaaabbbaB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeenxqhxk",
+"tets": 5,
+"volume": "4.419171324851264"
+},
+{
+"cusp_volume": "2.779287160569283",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m299",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aaaaabbaaabbaaaaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQccceddeufxjwn",
+"tets": 5,
+"volume": "4.433568314629014"
+},
+{
+"cusp_volume": "2.7434178679950616",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m300",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaBaaBaabbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbaqjs",
+"tets": 5,
+"volume": "4.455978629568557"
+},
+{
+"cusp_volume": "2.7445458302785948",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m302",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"abbbAAbbbaBBabaBB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeejxqhxk",
+"tets": 5,
+"volume": "4.460146757230545"
+},
+{
+"cusp_volume": "2.774836509550869",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m303",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaBaabbAbbbAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenbaqjw",
+"tets": 5,
+"volume": "4.464658911548682"
+},
+{
+"cusp_volume": "2.958083769659935",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m304",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"abbbaBBAABBabbbaBB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcaedeedjxahqj",
+"tets": 5,
+"volume": "4.464658911548681"
+},
+{
+"cusp_volume": "2.9580837696599422",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m305",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 13,
+"relators": [
+"aacbCB",
+"abAcbcc"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbeddeehhcvxx",
+"tets": 5,
+"volume": "4.46465891154868"
+},
+{
+"cusp_volume": "3.1107260922461597",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m306",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aBAccb",
+"aaacabCb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbeefffehhaxxaa",
+"tets": 5,
+"volume": "4.46465891154868"
+},
+{
+"cusp_volume": "3.1107260922461553",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m307",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"bccbAA",
+"aaaCabcB"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbeefffehhaqxha",
+"tets": 5,
+"volume": "4.46465891154868"
+},
+{
+"cusp_volume": "2.6389584287882983",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m310",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaBAbabABaaBAbbbbAB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffhggqqof",
+"tets": 5,
+"volume": "4.476916261428255"
+},
+{
+"cusp_volume": "2.783785950633727",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m312",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbbaabbbAbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxqnw",
+"tets": 5,
+"volume": "4.492048141992186"
+},
+{
+"cusp_volume": "2.936145968870452",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m316",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 30,
+"relators": [
+"aaabbbaaabbaaaaabbaaabbaaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjxhw",
+"tets": 5,
+"volume": "4.510249796305664"
+},
+{
+"cusp_volume": "2.926161015607087",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m318",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 25,
+"relators": [
+"aaabbaaabbbaaabbaaabbAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLAMcaccdeennjxxn",
+"tets": 5,
+"volume": "4.515033381642847"
+},
+{
+"cusp_volume": "3.0827930463472333",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m319",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aabABabABabbbbaBAbaBAb"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqffaaaahah",
+"tets": 5,
+"volume": "4.522778843842444"
+},
+{
+"cusp_volume": "3.0827930463472164",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m320",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aabbaabbaBabbaabbaabbb"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqffaaaaxqh",
+"tets": 5,
+"volume": "4.522778843842443"
+},
+{
+"cusp_volume": "2.6643981116578552",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m322",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aBabbaaabbaBab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbddeeehwjpeu",
+"tets": 5,
+"volume": "4.5310953973033925"
+},
+{
+"cusp_volume": "3.189833491083624",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m326",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 23,
+"relators": [
+"aaabbbaaabbaaaabbaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenkxark",
+"tets": 5,
+"volume": "4.551050139332694"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m328",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaabbaabAAABBAAB"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdefgggqffqqqqa",
+"tets": 5,
+"volume": "4.555918889873854"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m329",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aBaaBBBAbAAbbb"
+]
+},
+"randomised": 0,
+"signature": "kLLPwAPkccdefhgjijjqffqqaaaaof",
+"tets": 5,
+"volume": "4.555918889873853"
+},
+{
+"cusp_volume": "3.23021908246962",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m335",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aaabbbaabbbaabbbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxxrr",
+"tets": 5,
+"volume": "4.56412780848415"
+},
+{
+"cusp_volume": "3.1453911769916427",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m336",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaabbbaabbbaabbbaaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxxnr",
+"tets": 5,
+"volume": "4.569565634743646"
+},
+{
+"cusp_volume": "3.1917989808060585",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m337",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbABAbbbaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeenxqhxr",
+"tets": 5,
+"volume": "4.579045476778232"
+},
+{
+"cusp_volume": "3.1064264843154668",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m338",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabbaabbbAbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenbxqnw",
+"tets": 5,
+"volume": "4.579045476778232"
+},
+{
+"cusp_volume": "2.766208207508131",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m339",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabbbAbbAbbbaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxqrw",
+"tets": 5,
+"volume": "4.586529414135601"
+},
+{
+"cusp_volume": "2.8783394256253114",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m340",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aabbaaabbaaBAAABBAAAB"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdefghhhqffaaaagb",
+"tets": 5,
+"volume": "4.592125697027062"
+},
+{
+"cusp_volume": "3.2601093824326752",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m342",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaaabbaaaabbaBBBabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeejxqhak",
+"tets": 5,
+"volume": "4.6031779495732"
+},
+{
+"cusp_volume": "2.6257171061645774",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m343",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbbabbbaaBBaBB"
+]
+},
+"randomised": 0,
+"signature": "gLLQPacdedffjbaanqj",
+"tets": 5,
+"volume": "4.60646915244495"
+},
+{
+"cusp_volume": "3.2440642230262067",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m345",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaabbbaaabABBAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeelonleq",
+"tets": 5,
+"volume": "4.625270806506049"
+},
+{
+"cusp_volume": "3.4345037655601813",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m346",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aabbbaabbaabbbaabbAbb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQbcedeffljhftok",
+"tets": 5,
+"volume": "4.639941487968166"
+},
+{
+"cusp_volume": "3.141941608845606",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m349",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aBBabbbaBBabbbaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeejxqhxr",
+"tets": 5,
+"volume": "4.6664799491026825"
+},
+{
+"cusp_volume": "3.009131861213434",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m350",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabaabbbAbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenbxqrw",
+"tets": 5,
+"volume": "4.666479949102682"
+},
+{
+"cusp_volume": "3.051321171285488",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m351",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"abbbabbaaaabbaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenkxanj",
+"tets": 5,
+"volume": "4.675140779726195"
+},
+{
+"cusp_volume": "2.770450851029225",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m352",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 26,
+"relators": [
+"aaabbbabbbaaabbbbbaaabbbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxqns",
+"tets": 5,
+"volume": "4.68221862938612"
+},
+{
+"cusp_volume": "2.916958133556908",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m356",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"abaBabbaabbaabbaB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdeeejbxxkn",
+"tets": 5,
+"volume": "4.718620029768328"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m357",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aBaaabbAbAAABB"
+]
+},
+"randomised": 0,
+"signature": "mLLPwAPLQccdfehgjiklllqffaaaaaaqqof",
+"tets": 5,
+"volume": "4.725401585109002"
+},
+{
+"cusp_volume": "3.2132030899312056",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m358",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 28,
+"relators": [
+"aabbbaaabbbaabbbaaabbbaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenkxank",
+"tets": 5,
+"volume": "4.725401585109001"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m359",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 18,
+"relators": [
+"abcbaBabcbabcb",
+"acAC"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdefgggqffaaqaq",
+"tets": 5,
+"volume": "4.725401585109001"
+},
+{
+"cusp_volume": "2.976825575208432",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m360",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaabbbabbbabbbaaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxxnk",
+"tets": 5,
+"volume": "4.735842375072601"
+},
+{
+"cusp_volume": "2.767801938890289",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m361",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 35,
+"relators": [
+"aaabbaabbaabbbaabbaabbaaabbaabbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxqrs",
+"tets": 5,
+"volume": "4.73709732245117"
+},
+{
+"cusp_volume": "3.4134725449896157",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m363",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 21,
+"relators": [
+"aaaabbbabbabbbaaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenbxxnr",
+"tets": 5,
+"volume": "4.742938350035485"
+},
+{
+"cusp_volume": "3.38497767708303",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m364",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaBaaBabbabbabbaB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedenbxxrr",
+"tets": 5,
+"volume": "4.748327184342424"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m366",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aBBBaabbAbbbAABB"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdfehghhqffqqqqfo",
+"tets": 5,
+"volume": "4.749499981874439"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m367",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaaBAABaabAAAbaabAAB"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdefghhhhggaaaagb",
+"tets": 5,
+"volume": "4.749499981874439"
+},
+{
+"cusp_volume": "3.5290499782646894",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m368",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aBBBabbaBBBabbaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcadddeejxqhaj",
+"tets": 5,
+"volume": "4.751701965517899"
+},
+{
+"cusp_volume": "3.5290499782646876",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m369",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 15,
+"relators": [
+"aaaCbcB",
+"aCAbbbbc"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhqqvc",
+"tets": 5,
+"volume": "4.751701965517898"
+},
+{
+"cusp_volume": "3.5290499782646862",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m370",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 15,
+"relators": [
+"aaaabcbC",
+"aCacbbb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhqqnk",
+"tets": 5,
+"volume": "4.751701965517899"
+},
+{
+"cusp_volume": "3.529049978264691",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m371",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"bbABAcc",
+"aacBcbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededehhjqsq",
+"tets": 5,
+"volume": "4.751701965517899"
+},
+{
+"cusp_volume": "3.2743820563468966",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m372",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 15,
+"relators": [
+"acAcabb",
+"acabcbcb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffqffhhnk",
+"tets": 5,
+"volume": "4.751701965517898"
+},
+{
+"cusp_volume": "3.274382056346895",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m373",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"abbCbAc",
+"aCaBabc"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffqffhhcv",
+"tets": 5,
+"volume": "4.751701965517899"
+},
+{
+"cusp_volume": "2.998548645840578",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m374",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaabbbabbbabbbaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejbxxrk",
+"tets": 5,
+"volume": "4.7529306107837455"
+},
+{
+"cusp_volume": "2.9692647612605314",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m376",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbbaaabbbaabAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeeljqjet",
+"tets": 5,
+"volume": "4.765939917900489"
+},
+{
+"cusp_volume": "3.154345157653194",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m378",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aabbbaabbaBabbaBabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcccddeeqjrshn",
+"tets": 5,
+"volume": "4.782297993956172"
+},
+{
+"cusp_volume": "3.2657492597615825",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m385",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 29,
+"relators": [
+"aaabbbabbbaaabbbaaabbbbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejkxark",
+"tets": 5,
+"volume": "4.816331863483258"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m388",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 20,
+"relators": [
+"abAB",
+"accbccaccbcccbcc"
+]
+},
+"randomised": 0,
+"signature": "jLLwQLQbeefgeihiihhaaaahhbg",
+"tets": 5,
+"volume": "4.851170757332736"
+},
+{
+"cusp_volume": "3.713631446396088",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m389",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaabbbaBBAABBabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeelonlel",
+"tets": 5,
+"volume": "4.851170757332738"
+},
+{
+"cusp_volume": "3.7136314463960893",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m390",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aBacBcb",
+"abaCAbc"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbddeeehrcdui",
+"tets": 5,
+"volume": "4.851170757332738"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m391",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"abbaBBBabbbABBAbbbABBB"
+]
+},
+"randomised": 0,
+"signature": "kLLPwAPkccdefghijjjqffaaaaaaof",
+"tets": 5,
+"volume": "4.851170757332737"
+},
+{
+"cusp_volume": "3.433673621178503",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m392",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 25,
+"relators": [
+"aabbbaabbbAbbbaabbbaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejkxqrw",
+"tets": 5,
+"volume": "4.85365946217116"
+},
+{
+"cusp_volume": "3.1662050038336447",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m393",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 23,
+"relators": [
+"aaabbaabbbbbaabbbbbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejkxanj",
+"tets": 5,
+"volume": "4.857322398475472"
+},
+{
+"cusp_volume": "3.581665664513643",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m395",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 30,
+"relators": [
+"aaabbbbbaaabbbaabbbaaabbbaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejkxqnw",
+"tets": 5,
+"volume": "4.910833038739802"
+},
+{
+"cusp_volume": "3.552481219706977",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m397",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 24,
+"relators": [
+"abbbaaabaaabbbabbbaaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejkqasj",
+"tets": 5,
+"volume": "4.9180034361900935"
+},
+{
+"cusp_volume": "3.3775808104697993",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m400",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 18,
+"relators": [
+"aabCbbCbcc",
+"abCbAbcc"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdeeenbxxkn",
+"tets": 5,
+"volume": "4.9356932742127295"
+},
+{
+"cusp_volume": "3.7040895117295185",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m401",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 25,
+"relators": [
+"aaabAbbAbaaabAbbAbbbAbbAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejkqask",
+"tets": 5,
+"volume": "4.948313363080841"
+},
+{
+"cusp_volume": "3.677654339543343",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m402",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 29,
+"relators": [
+"aaabbbaabbbbbaabbbaaabbbaabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdedejkxank",
+"tets": 5,
+"volume": "4.953032919293641"
+},
+{
+"cusp_volume": "3.578085918725684",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m403",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 17,
+"relators": [
+"accbcccbAb",
+"accaBBB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcccddeeqjrshr",
+"tets": 5,
+"volume": "4.953604268557539"
+},
+{
+"cusp_volume": "4.33012701892219",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m410",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aBCbcAbc",
+"aBcAcb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeeloxset",
+"tets": 5,
+"volume": "5.0747080320482665"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m412",
+"orientable": true,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 12,
+"relators": [
+"aCbAcb",
+"abCAbc"
+]
+},
+"randomised": 0,
+"signature": "mvvLALQQQhfghjjlilkjklaaaaaffffffff",
+"tets": 5,
+"volume": "5.074708032048269"
+},
+{
+"cusp_volume": "0.8660254037844382",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m000",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 6,
+"relators": [
+"aabbAB"
+]
+},
+"randomised": 0,
+"signature": "bkaaid",
+"tets": 1,
+"volume": "1.0149416064096537"
+},
+{
+"cusp_volume": "1.4142135623730943",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m001",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 8,
+"relators": [
+"abaabbAB"
+]
+},
+"randomised": 0,
+"signature": "cPcbbbchn",
+"tets": 2,
+"volume": "1.8319311883544371"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m002",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 8,
+"relators": [
+"aababAbb"
+]
+},
+"randomised": 0,
+"signature": "dLQbcccbbgb",
+"tets": 2,
+"volume": "2.029883212819307"
+},
+{
+"cusp_volume": "1.698699717316971",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m005",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 9,
+"relators": [
+"aaaBabbAB"
+]
+},
+"randomised": 0,
+"signature": "dLQbccchhei",
+"tets": 3,
+"volume": "2.4069095930519433"
+},
+{
+"cusp_volume": "1.7731366864998102",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m008",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 9,
+"relators": [
+"aabbAbABB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededeccocfc",
+"tets": 3,
+"volume": "2.61934205039922"
+},
+{
+"cusp_volume": "2.225295714284065",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m012",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"abaBaabbAB"
+]
+},
+"randomised": 0,
+"signature": "dLQbccchjib",
+"tets": 3,
+"volume": "2.7868045564155683"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m013",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aaabaabAbb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddbbhah",
+"tets": 3,
+"volume": "2.786804556415569"
+},
+{
+"cusp_volume": "1.8413006824530895",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m014",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aBaaaaBAbb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhhhck",
+"tets": 4,
+"volume": "2.7868045564155683"
+},
+{
+"cusp_volume": "2.0190333104372886",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m018",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aBaabABaabb"
+]
+},
+"randomised": 0,
+"signature": "dLQbcccbbfo",
+"tets": 3,
+"volume": "2.8465105456406503"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m020",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 10,
+"relators": [
+"aaababAAbb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffaaffa",
+"tets": 3,
+"volume": "2.9539817021171237"
+},
+{
+"cusp_volume": "1.895258505505758",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m021",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"abbAABBabbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededebboqfq",
+"tets": 4,
+"volume": "2.9563855471296914"
+},
+{
+"cusp_volume": "1.9131980500091037",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m024",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aBBAbaaaaab"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhhhip",
+"tets": 5,
+"volume": "3.0334961200376114"
+},
+{
+"cusp_volume": "2.5980762113533142",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m025",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 12,
+"relators": [
+"aacBCb",
+"acAcbb"
+]
+},
+"randomised": 0,
+"signature": "dLQbccchxqa",
+"tets": 3,
+"volume": "3.044824819228961"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m028",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaabaaaabbAb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeebbhhgb",
+"tets": 4,
+"volume": "3.1268546406677613"
+},
+{
+"cusp_volume": "1.9405955094753193",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m031",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aabbbAbABBB"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqffaaaacca",
+"tets": 4,
+"volume": "3.1545451962046362"
+},
+{
+"cusp_volume": "1.9502597681894371",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m041",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaBBBAbbAbbb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbeefffebbaqaqa",
+"tets": 4,
+"volume": "3.1956957273927222"
+},
+{
+"cusp_volume": "1.955561554822997",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m042",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"abbbbbabbAABB"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffaaqrg",
+"tets": 5,
+"volume": "3.2154560841888653"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m048",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abaaaabbAAAb"
+]
+},
+"randomised": 0,
+"signature": "lLLPwAPPcccdfehgjikkkqffaaaaaaffa",
+"tets": 4,
+"volume": "3.282252563916839"
+},
+{
+"cusp_volume": "1.970701882400751",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m050",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaaaBaaabbAAAB"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbeefffecckqaqk",
+"tets": 5,
+"volume": "3.3043885098640366"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m051",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaaaabaaaabAbb"
+]
+},
+"randomised": 0,
+"signature": "gLMzQbcdefffbbhhhah",
+"tets": 5,
+"volume": "3.304388509864039"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m056",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaabaaaaabbAAb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffqqfaf",
+"tets": 4,
+"volume": "3.3372473278953994"
+},
+{
+"cusp_volume": "1.9783161962686997",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m057",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aBBBAAbbbabbbbb"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqffaaaabwq",
+"tets": 5,
+"volume": "3.355896347906119"
+},
+{
+"cusp_volume": "1.9791833249658735",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m063",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"abbbbAABBBBab"
+]
+},
+"randomised": 0,
+"signature": "nLLPwAPLMkccdfehgjilkmmmqffaaaaaaaacca",
+"tets": 5,
+"volume": "3.367952376266725"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m065",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaBBBabbabbbbb"
+]
+},
+"randomised": 0,
+"signature": "iLLwQPcbeefgehhhbbaaaahah",
+"tets": 4,
+"volume": "3.3817493792391553"
+},
+{
+"cusp_volume": "1.9838059081213908",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m068",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaaBaaaabbAAAAB"
+]
+},
+"randomised": 0,
+"signature": "hLLLQkbefgffggxxfafavc",
+"tets": 5,
+"volume": "3.401740818028342"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m075",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abaaaaabbAAAAb"
+]
+},
+"randomised": 0,
+"signature": "pLLPwAPLwAQccdfehgjilknmoooqffaaaaaaaaaaffa",
+"tets": 5,
+"volume": "3.42801156277303"
+},
+{
+"cusp_volume": "1.9916041532903772",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m086",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabaaaaaBBAAAAAb"
+]
+},
+"randomised": 0,
+"signature": "kLLwQLMkbeefgehijjjbbaaaaaaqaq",
+"tets": 5,
+"volume": "3.477401845746358"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m088",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aBBaabbbbbbbabbbbb"
+]
+},
+"randomised": 0,
+"signature": "jLLPMzQccdfeghiiiqffaaqqfqo",
+"tets": 5,
+"volume": "3.482388568352327"
+},
+{
+"cusp_volume": "2.3635099353022904",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m091",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 11,
+"relators": [
+"aaBabbaBaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeejtjoru",
+"tets": 4,
+"volume": "3.485337292389174"
+},
+{
+"cusp_volume": "1.9923988272261413",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m092",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaaaabaaabAAAAABB"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfeghiiiqffqqaabab",
+"tets": 5,
+"volume": "3.486214659918776"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m097",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aaaabaaaaaaabbAAAb"
+]
+},
+"randomised": 0,
+"signature": "iLLwQPcbeefgehhhbbahhahah",
+"tets": 5,
+"volume": "3.497133986485823"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m101",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 22,
+"relators": [
+"abaB",
+"accbcaccbcaccaccbc"
+]
+},
+"randomised": 0,
+"signature": "jLLvQAQbeghfffiiihhaaagbbab",
+"tets": 5,
+"volume": "3.514374644606005"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m107",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"abbbbbaBBBaabbbbbbbb"
+]
+},
+"randomised": 0,
+"signature": "lLLPwAPPcccdfehgjikkkqffaaaaqqfaf",
+"tets": 5,
+"volume": "3.5309784352798483"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m109",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aabaaaaaaabbAAAAAb"
+]
+},
+"randomised": 0,
+"signature": "mLLwQLwAQbeefgehijklllbbaaaaaaaahah",
+"tets": 5,
+"volume": "3.532091992021689"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m114",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"abbbbbbbbaaBBBBBabbb"
+]
+},
+"randomised": 0,
+"signature": "lLLPwAPPcccdfeghijkkkqffqqaaaafaf",
+"tets": 5,
+"volume": "3.5541664227683594"
+},
+{
+"cusp_volume": null,
+"cusps": 3,
+"hyperbolic": true,
+"name": "m124",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 12,
+"relators": [
+"aBCABcbb",
+"aacc"
+]
+},
+"randomised": 0,
+"signature": "mvLzLQMMQdfhgijhkjklllofafaaqaqaaao",
+"tets": 4,
+"volume": "3.6638623767088765"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m126",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabbabbABaab"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddbbgag",
+"tets": 4,
+"volume": "3.663862376708875"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m127",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aabaBBaabaabaB"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddbhhab",
+"tets": 4,
+"volume": "3.6638623767088756"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m128",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaBAbaaBAbbAAB"
+]
+},
+"randomised": 0,
+"signature": "eLPkbdcddbgggh",
+"tets": 4,
+"volume": "3.663862376708875"
+},
+{
+"cusp_volume": "2.8284271247461903",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m131",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abABabaBBAAb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddjjjaj",
+"tets": 4,
+"volume": "3.6638623767088765"
+},
+{
+"cusp_volume": "2.828427124746189",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m132",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aabbbabaaBAb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhhkvh",
+"tets": 4,
+"volume": "3.663862376708877"
+},
+{
+"cusp_volume": "2.999999999999999",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m133",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"abbABaabbAAB"
+]
+},
+"randomised": 0,
+"signature": "mvLLAAAPQdfdeghijlkkllofoofqqaaaoqq",
+"tets": 4,
+"volume": "3.6638623767088765"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m134",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 12,
+"relators": [
+"aaBBcc",
+"acbACb"
+]
+},
+"randomised": 0,
+"signature": "eLPkbdcddhaaah",
+"tets": 4,
+"volume": "3.6638623767088743"
+},
+{
+"cusp_volume": "2.25",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m138",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abbaBAAbaabABB"
+]
+},
+"randomised": 0,
+"signature": "svLLvALMLAQQQdeihjhloknmqrproqqroqafqfaffqoaqfffaoq",
+"tets": 4,
+"volume": "3.663862376708876"
+},
+{
+"cusp_volume": "2.839994581625053",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m152",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 13,
+"relators": [
+"acccBAb",
+"aacbcB"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddhhqrg",
+"tets": 4,
+"volume": "3.7775073840972526"
+},
+{
+"cusp_volume": "2.8399945816250542",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m153",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 12,
+"relators": [
+"aaBabbbaaBAb"
+]
+},
+"randomised": 0,
+"signature": "eLMkbcdddbbqqa",
+"tets": 4,
+"volume": "3.7775073840972526"
+},
+{
+"cusp_volume": "2.590969727294196",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m156",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aBAbbaaBAbbabAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededebboafa",
+"tets": 4,
+"volume": "3.794090111820812"
+},
+{
+"cusp_volume": "2.9156290344378606",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m158",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"abABBAABaabbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededejjoofo",
+"tets": 4,
+"volume": "3.8182598147897777"
+},
+{
+"cusp_volume": "2.73332499977405",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m174",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabaabbABBAbb"
+]
+},
+"randomised": 0,
+"signature": "fvPQcceddeedldwrl",
+"tets": 5,
+"volume": "3.892737505802266"
+},
+{
+"cusp_volume": "2.8387758086941117",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m176",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaBabaBabaBAbb"
+]
+},
+"randomised": 0,
+"signature": "wvLLvvMLwAQQwQQkdgmjmplkqqsnpotsrtvuvuvoaqaqaaoafaoafqfooaoaoa",
+"tets": 5,
+"volume": "3.895245151259651"
+},
+{
+"cusp_volume": "3.10451200335267",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m177",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aabbabaabbAAB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededeccokfk",
+"tets": 4,
+"volume": "3.8963450464885634"
+},
+{
+"cusp_volume": "2.958890755611084",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m187",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabbaabAbaaabAb"
+]
+},
+"randomised": 0,
+"signature": "eLPkbcddddwghx",
+"tets": 4,
+"volume": "3.9696478012114285"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m204",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"abaaBAbAAbbaaB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdeffffqfaoaf",
+"tets": 4,
+"volume": "4.059766425638614"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m205",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"abbaabAbbaabbaab"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffqffffof",
+"tets": 4,
+"volume": "4.059766425638615"
+},
+{
+"cusp_volume": "2.6799598289863393",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m226",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaaabaBabbABAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbeddeehhokjj",
+"tets": 5,
+"volume": "4.130451133063114"
+},
+{
+"cusp_volume": "3.1027904108244764",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m237",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"abaaBAbaabbbb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhhklb",
+"tets": 5,
+"volume": "4.183011170964302"
+},
+{
+"cusp_volume": "2.999827236693862",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m245",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"bABccccA",
+"aaBcbC"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhhqqh",
+"tets": 5,
+"volume": "4.214394191442017"
+},
+{
+"cusp_volume": "3.187198761243453",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m254",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaBabbbbaaBAb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeebbqqfo",
+"tets": 5,
+"volume": "4.2376218484875"
+},
+{
+"cusp_volume": "3.1112320309506747",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m264",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aaabbabaaBBAAb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccdeeffqlvsnqw",
+"tets": 5,
+"volume": "4.262853625703433"
+},
+{
+"cusp_volume": "2.907085698330007",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m265",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaBBAbbaaBBabbb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffaabab",
+"tets": 5,
+"volume": "4.268377799596617"
+},
+{
+"cusp_volume": "3.1724149904281806",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m268",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaBAAbaabAbbaab"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffaakqc",
+"tets": 5,
+"volume": "4.287342257083207"
+},
+{
+"cusp_volume": "3.282371749122513",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m274",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aabacBC",
+"aaaccbb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffaahfs",
+"tets": 5,
+"volume": "4.315813412719344"
+},
+{
+"cusp_volume": "2.630146324080922",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m283",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 13,
+"relators": [
+"aaBAABaabbAbb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbedefefrrqfffr",
+"tets": 5,
+"volume": "4.371423074830418"
+},
+{
+"cusp_volume": "2.8450864601384716",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m298",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"abbaBaabbaBabbaaB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffqfffomu",
+"tets": 5,
+"volume": "4.424298806963241"
+},
+{
+"cusp_volume": "2.8069921465462566",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m301",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 15,
+"relators": [
+"aabCbcbC",
+"abbcAAc"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdefffqffssmq",
+"tets": 5,
+"volume": "4.456060437186941"
+},
+{
+"cusp_volume": "2.7578256171667843",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m308",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aBBAAbabbABaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededeccgcbc",
+"tets": 5,
+"volume": "4.467928463743344"
+},
+{
+"cusp_volume": "3.2398675730121935",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m309",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 24,
+"relators": [
+"abaabbaabbaabbABBAABBAAB"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbeefffehharxba",
+"tets": 5,
+"volume": "4.470499272676989"
+},
+{
+"cusp_volume": "3.1169795720223012",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m311",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaabAbbaaaBAAAbb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbeefffecccqaqc",
+"tets": 5,
+"volume": "4.477604469374356"
+},
+{
+"cusp_volume": "3.341064514297384",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m313",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaaBAAAbbaaababb"
+]
+},
+"randomised": 0,
+"signature": "gLLMQbeefffebbqqaqq",
+"tets": 5,
+"volume": "4.495912890263124"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m314",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"abaacacaCb",
+"ccBB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbeddeehhhabb",
+"tets": 5,
+"volume": "4.4986759718034985"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m315",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaBabbaaBabbbaaB"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeebhhbgb",
+"tets": 5,
+"volume": "4.4986759718034985"
+},
+{
+"cusp_volume": "2.929177118098444",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m317",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aabAAbaaabAAbaaBB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdeeenbaxhq",
+"tets": 5,
+"volume": "4.513076207031366"
+},
+{
+"cusp_volume": "3.085429719985622",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m321",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 22,
+"relators": [
+"aaBBaaBBaabbAAbbAAbbAB"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqffaaaabab",
+"tets": 5,
+"volume": "4.525550227791719"
+},
+{
+"cusp_volume": "3.2880830875024425",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m323",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 16,
+"relators": [
+"acbacbaBAb",
+"abccaB"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqffaaaajoh",
+"tets": 5,
+"volume": "4.536985148936042"
+},
+{
+"cusp_volume": "3.1756707351596574",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m324",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaBabbaBabbaBaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdeeenkqqei",
+"tets": 5,
+"volume": "4.544941342743452"
+},
+{
+"cusp_volume": "3.3574324245232385",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m325",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"abbaaBabbabbbABBB"
+]
+},
+"randomised": 0,
+"signature": "jLLPwAQccdfehgiiiqffaaaacqk",
+"tets": 5,
+"volume": "4.549010080131563"
+},
+{
+"cusp_volume": "2.9056110157331747",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m327",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aabbcc",
+"abbCbCAc"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededexxonnk",
+"tets": 5,
+"volume": "4.551804084508125"
+},
+{
+"cusp_volume": "3.3888687360097047",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m330",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"acccbAb",
+"acACbbb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehhqqdu",
+"tets": 5,
+"volume": "4.5581440108949245"
+},
+{
+"cusp_volume": "2.8136592351341445",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m331",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"abAbaaBABaBAbbbAb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffqffhhdl",
+"tets": 5,
+"volume": "4.559184477808472"
+},
+{
+"cusp_volume": "2.8136592351341445",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m332",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aaaBAbaBAbbaBAbaB"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdfeffqffhhmu",
+"tets": 5,
+"volume": "4.559184477808473"
+},
+{
+"cusp_volume": "3.2866390391517113",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m333",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aaaBBAAAbaabbAb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQccdeeffqlvsnan",
+"tets": 5,
+"volume": "4.560981980199427"
+},
+{
+"cusp_volume": "2.9763485340864317",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m334",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aBaabaabaBBAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbeddeecjqsaj",
+"tets": 5,
+"volume": "4.560981980199428"
+},
+{
+"cusp_volume": "2.802303104573262",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m341",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aBaabaBabbaBabaaBab"
+]
+},
+"randomised": 0,
+"signature": "hLLAPkbcdegfggtoewjjcv",
+"tets": 5,
+"volume": "4.602408382409167"
+},
+{
+"cusp_volume": "2.8970995131469324",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m344",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aBaabbaBabABaab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbeddeejjlovl",
+"tets": 5,
+"volume": "4.609827251137531"
+},
+{
+"cusp_volume": "3.6085826006300006",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m347",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 15,
+"relators": [
+"aabAbbaBAbbaabb"
+]
+},
+"randomised": 0,
+"signature": "gLLPQccdeffftndxonf",
+"tets": 5,
+"volume": "4.64208564196074"
+},
+{
+"cusp_volume": "3.6361568760890854",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m348",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 17,
+"relators": [
+"aBaabaaBaabaaBabb"
+]
+},
+"randomised": 0,
+"signature": "gLLAQceddeffkkntuxn",
+"tets": 5,
+"volume": "4.660700592872886"
+},
+{
+"cusp_volume": "2.803414640686855",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m353",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 19,
+"relators": [
+"aaaBAAABaaabbaaaabb"
+]
+},
+"randomised": 0,
+"signature": "fLPMcbdcdeehxqkxj",
+"tets": 5,
+"volume": "4.708991029351173"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m354",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"acBBaabc",
+"accAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbeddeebghagb",
+"tets": 5,
+"volume": "4.7097324143946135"
+},
+{
+"cusp_volume": "2.596538386112641",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m355",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aBBBaabAbbABAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbeddeennhqxa",
+"tets": 5,
+"volume": "4.709732414394614"
+},
+{
+"cusp_volume": "3.2786530056076266",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m362",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aCbAbabC",
+"accBAb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeercqoge",
+"tets": 5,
+"volume": "4.741387031051603"
+},
+{
+"cusp_volume": "3.41044209772505",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m365",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aabbbaabbbaabbABBAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdeeenkxahq",
+"tets": 5,
+"volume": "4.748639151870318"
+},
+{
+"cusp_volume": "2.4893660710408385",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m375",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 14,
+"relators": [
+"aBaabaabbAABAb"
+]
+},
+"randomised": 0,
+"signature": "hvLPQkcdegfgfgffdaabao",
+"tets": 5,
+"volume": "4.7618428207823085"
+},
+{
+"cusp_volume": "2.8132615787674267",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m377",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaabAAAbaabAAAbaaaBB"
+]
+},
+"randomised": 0,
+"signature": "fLPMcbdcdeehxqkxk",
+"tets": 5,
+"volume": "4.777759473238966"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m379",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 24,
+"relators": [
+"aabbaabbabaabbaabbaabbAb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdfegggqffffqqa",
+"tets": 5,
+"volume": "4.800120509026246"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m380",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aaabaabbaaabAbbaaabb"
+]
+},
+"randomised": 0,
+"signature": "hLLPMkccdefgggqffffqaq",
+"tets": 5,
+"volume": "4.800120509026247"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m381",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"abCCAbc",
+"aabbccc"
+]
+},
+"randomised": 0,
+"signature": "iLLPwQcccdefghhhhaaggaagb",
+"tets": 5,
+"volume": "4.813819186103887"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m382",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 17,
+"relators": [
+"aaBabbcBabbcB",
+"ccAA"
+]
+},
+"randomised": 0,
+"signature": "iLLPMPcccdfeghhhqffaaffqa",
+"tets": 5,
+"volume": "4.813819186103887"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m383",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aBaabaaBaabAAbaBaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeebabghg",
+"tets": 5,
+"volume": "4.813819186103887"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m384",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aBAbabaBabABaabb"
+]
+},
+"randomised": 0,
+"signature": "fvPQcceddeeccxvxc",
+"tets": 5,
+"volume": "4.813819186103886"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m386",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"aabbABaabbAABaabbABB"
+]
+},
+"randomised": 0,
+"signature": "kLvALAQkcdfhfghjijjfvfccjfscpv",
+"tets": 5,
+"volume": "4.836403865397343"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m387",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"aBAbbaabAbbaabbABB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbededebbgaba",
+"tets": 5,
+"volume": "4.836403865397343"
+},
+{
+"cusp_volume": "3.377564752879908",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m394",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aaBBabAAbaaBAAbb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcdeeejvmccx",
+"tets": 5,
+"volume": "4.878583806893718"
+},
+{
+"cusp_volume": "3.7519039311367592",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m396",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbAABaabbabbab"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeelhfjet",
+"tets": 5,
+"volume": "4.916607349568289"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m398",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 16,
+"relators": [
+"bbcc",
+"aaBaaacbaaac"
+]
+},
+"randomised": 0,
+"signature": "kLLPwAPkccdfeghijjjqffooaaaaof",
+"tets": 5,
+"volume": "4.925332317355841"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m399",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 20,
+"relators": [
+"abbbaababbbaabbbaaBB"
+]
+},
+"randomised": 0,
+"signature": "kLLPwAPkccdefghijjjqffffaaaaof",
+"tets": 5,
+"volume": "4.925332317355841"
+},
+{
+"cusp_volume": "3.756173668459848",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m404",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 25,
+"relators": [
+"aBabbaBabbbaBabbaBabbaabb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcacdeeejkxahq",
+"tets": 5,
+"volume": "4.95588406101219"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m405",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"abbABabaBBAbaBBAAb"
+]
+},
+"randomised": 0,
+"signature": "mLvAMLMAQbeffgijijklllcccaaacacaaac",
+"tets": 5,
+"volume": "5.074708032048268"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m406",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 18,
+"relators": [
+"ababaaBabaaBBAbaaB"
+]
+},
+"randomised": 0,
+"signature": "mLLzPLMMQcdeghigkjkllloaoaaaoaaooao",
+"tets": 5,
+"volume": "5.074708032048267"
+},
+{
+"cusp_volume": "4.33012701892219",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m407",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 17,
+"relators": [
+"abaacAbCb",
+"aacBBaCb"
+]
+},
+"randomised": 0,
+"signature": "fLMPcbcdeeehxqqdl",
+"tets": 5,
+"volume": "5.074708032048269"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m408",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 16,
+"relators": [
+"accbbAccbb",
+"abacBC"
+]
+},
+"randomised": 0,
+"signature": "mvLvMzQQQegihklijkkjllavavaavvaavva",
+"tets": 5,
+"volume": "5.074708032048268"
+},
+{
+"cusp_volume": null,
+"cusps": 2,
+"hyperbolic": true,
+"name": "m409",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aCABccBc",
+"abbCAC"
+]
+},
+"randomised": 0,
+"signature": "mvLvPLQQQefhjlihikljklaaaaaoooaoaoo",
+"tets": 5,
+"volume": "5.074708032048267"
+},
+{
+"cusp_volume": "4.330127018922187",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m411",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 14,
+"relators": [
+"aabcbaCb",
+"aabbcc"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeelmxeet",
+"tets": 5,
+"volume": "5.074708032048269"
+},
+{
+"cusp_volume": "4.330127018922169",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m413",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b",
+"c"
+],
+"gens": 3,
+"rel_len": 15,
+"relators": [
+"aBabccb",
+"aacaabcb"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeejprscp",
+"tets": 5,
+"volume": "5.074708032048267"
+},
+{
+"cusp_volume": "4.3301270189221475",
+"cusps": 1,
+"hyperbolic": true,
+"name": "m414",
+"orientable": false,
+"presentation": {
+"generators": [
+"a",
+"b"
+],
+"gens": 2,
+"rel_len": 16,
+"relators": [
+"aabbABBAbaabbAAB"
+]
+},
+"randomised": 0,
+"signature": "fLLQcbcedeejnrecp",
+"tets": 5,
+"volume": "5.074708032048267"
+}
+]
+}
