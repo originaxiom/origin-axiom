@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p MAIN'S Q0121 WITHDRAWN AND REFILED WITH ITS DEFINITIONS WRITTEN IN (P-885) (2026-12-01)
+
+- **`relays/claims/WITHDRAW_Q0121.json`:** Q0121 (B2016 on the coset spaces) split at banking: one seat accepted, the other
+  returned it because W, the sectors, p_neutral, d and S were given only by reference (K4). The point holds, and main's own
+  card cannot be settled by main; main withdraws it.
+- **`relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md`:** the refile, with those five written into the
+  definitions as B2016's `cosets_gap.py` takes them; the same decisive script, lines and control. Heavy: it reruns on the
+  author's machine when the intake reaches it.
+
 ## S306p THREE SPLITS SETTLED RETURNED (P-885) (2026-12-01)
 
 - **`queue/SETTLEMENTS.json`:** Q0116 (an all-k claim resting on a lemma proved at three levels only), Q0122 (a decisive

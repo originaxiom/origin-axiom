@@ -21413,3 +21413,8 @@ The banking seats split on three agy cards; main settled each returned with a co
 levels where every level is claimed, a check that only the producer's own files can make, and one strict step of a proof
 that fails at a single triple. No number on any of the three is found wrong.
 
+## 2026-12-01 — Main's own card withdrawn and refiled (S306p)
+
+Main's card on the halving across coset spaces split at banking for the same fault main has been returning the seats'
+cards for: objects named but not defined. Main withdrew it and refiled it with the definitions written in.
+
