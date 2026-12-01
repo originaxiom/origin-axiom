@@ -1,0 +1,121 @@
+{
+  "all_controls_passed": true,
+  "card": "AGY-C96",
+  "conic_fibration_identity_exact": true,
+  "conic_fixed_x_identity_exact": true,
+  "exact_failures": 0,
+  "flipped_sign_counterfactual_caught_all_p_ge_5": true,
+  "odd_primes_checked": 17,
+  "p3_sector_counts_kappa_0_1_2": [
+    16,
+    1,
+    10
+  ],
+  "per_prime_cusp_and_nodal_counts": [
+    {
+      "count_kappa_minus2": 1,
+      "count_kappa_plus2": 10,
+      "p": 3,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 41,
+      "count_kappa_plus2": 26,
+      "p": 5,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 29,
+      "count_kappa_plus2": 50,
+      "p": 7,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 89,
+      "count_kappa_plus2": 122,
+      "p": 11,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 209,
+      "count_kappa_plus2": 170,
+      "p": 13,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 341,
+      "count_kappa_plus2": 290,
+      "p": 17,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 305,
+      "count_kappa_plus2": 362,
+      "p": 19,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 461,
+      "count_kappa_plus2": 530,
+      "p": 23,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 929,
+      "count_kappa_plus2": 842,
+      "p": 29,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 869,
+      "count_kappa_plus2": 962,
+      "p": 31,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 1481,
+      "count_kappa_plus2": 1370,
+      "p": 37,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 1805,
+      "count_kappa_plus2": 1682,
+      "p": 41,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 1721,
+      "count_kappa_plus2": 1850,
+      "p": 43,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 2069,
+      "count_kappa_plus2": 2210,
+      "p": 47,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 2969,
+      "count_kappa_plus2": 2810,
+      "p": 53,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 3305,
+      "count_kappa_plus2": 3482,
+      "p": 59,
+      "total_F_p3_partition_ok": true
+    },
+    {
+      "count_kappa_minus2": 3905,
+      "count_kappa_plus2": 3722,
+      "p": 61,
+      "total_F_p3_partition_ok": true
+    }
+  ],
+  "refiles": "Q0051",
+  "sectors_checked": 499,
+  "zero_of_nineteen": true
+}
