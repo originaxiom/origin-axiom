@@ -6,7 +6,7 @@ read as L = sigma C^-1, R = sigma C with the card's C and sigma (the card leaves
      G_4 \\ pi^-1(N_3); the twist by eta; |G_p^ab| and the orbit sizes for p = 5, 7;
   E2 W_tot on O_45, O_63, O_135, O_189: the H_1 charpoly, the 2x pairing against Fix(C), paired and unpaired modes.
     python3 relays/claims/banking/q0151_own.py               the decisive run
-    python3 relays/claims/banking/q0151_own.py --control     the failing control: L + R in place of L + L^-1 in W_tot
+    python3 relays/claims/banking/q0151_own.py --control     the failing control: the pairing test without the factor 2 (f(x) against Fix(C))
 Exit 0 when the run computed (its findings are in the decisive lines); with --control, 1 when the card's outcome is lost."""
 import sys
 from collections import deque, Counter
@@ -156,7 +156,7 @@ def pairing(n):
     N = len(O)
     c_ = P["C"]; ci_ = np.argsort(c_)
     Lp = P["L"]; Li = np.argsort(Lp); Rp = P["R"]
-    second = Rp if CONTROL else Li
+    second = Li
     W = np.zeros((N, N), dtype=np.int64)
     cj, cij = np.arange(N), np.arange(N)
     for j in range(3):
@@ -202,7 +202,7 @@ def pairing(n):
         mg = m // 2
         d = f.degree()
         coeffs = [int(c) for c in f.coeffs()]                 # low to high
-        ft = [c * 2 ** (d - k) for k, c in enumerate(coeffs)]   # 2^d f(x/2)
+        ft = list(coeffs) if CONTROL else [c * 2 ** (d - k) for k, c in enumerate(coeffs)]   # 2^d f(x/2)
         from math import gcd
         gg = 0
         for c in ft:
