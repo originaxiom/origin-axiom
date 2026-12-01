@@ -37,7 +37,7 @@ spanning one F_5-line, the trivial pair's K_128 for each alpha_Z, and the larges
 
 PLANTS (one wrong input per condition; --plant G# runs that one and exits 1 if caught; --control runs all and exits 1
 if every plant is caught): G1 d^2 = 1 in place of d^2 = 2 (no longer a field). G2 j^2 = +1 (j = [[0, 1], [1, 0]]).
-G3 r = diag(z^2, z^18) (order 10). G4 the 3's weights taken from the doublet (the 2's) in place of the adjoint. G5 the
+G3 alpha_Z adding 5 in place of 10 (run 2; see RUNS). G4 the 3's weights taken from the doublet (the 2's) in place of the adjoint. G5 the
 pair mapped by the transpose, (h_1^a h_2^c, h_1^b h_2^d).
 
 NOT CHECKED HERE: that this algebra is the E_8 of the route (Ss(16) in E_8 and the 248's split are taken); P-876 and
@@ -51,6 +51,10 @@ WHAT THIS SEAT KNEW BEFORE: PEER_Q0019 (its note and script); the card via the m
 the mass ratios (W-L1); nothing here uses them.
 
 Decisive lines print booleans, counts and exact values only.
+
+RUNS. Run 1's G3 plant, r = diag(z^2, z^18) of order 10, was inert (its G3 still held), so the control exited 0.
+Run 2 replaces that plant by alpha_Z adding 5 in place of 10; nothing else changed. Run 1's outputs are kept as
+q0137_run1_*.txt.
 """
 import cmath
 import itertools
@@ -133,7 +137,7 @@ Z20 = cmath.exp(2j * cmath.pi / 20)
 
 
 def bd5(plant=None):
-    rr = np.diag([Z20 ** 2, Z20 ** 18]) if plant == "G3" else np.diag([Z20 ** 4, Z20 ** 16])
+    rr = np.diag([Z20 ** 4, Z20 ** 16])
     jj = np.array([[0, 1], [1, 0]], dtype=complex) if plant == "G2" else np.array([[0, 1], [-1, 0]], dtype=complex)
     return rr, jj
 
@@ -263,7 +267,7 @@ def all_k(plant=None):
         hist = Counter(c64.values())
         g1_ok = g1_ok and ok and hist == Counter({2: 12, 3: 12, 4: 1}) and c64.get((0, 0)) == 4
         lat[(v1, v2)] = (c64, w13)
-    G, idx, pairs, pdata, rel = pair_data(plant if plant in ("G2", "G3", "G4") else None)
+    G, idx, pairs, pdata, rel = pair_data(plant if plant in ("G2", "G4") else None)
     K = {}
     for bi in B:
         c64, w13 = lat[bi]
@@ -271,7 +275,7 @@ def all_k(plant=None):
             d = pdata[p]
             kk120 = k120(w13 + d["adj"])
             for al in ALPHAS:
-                kk128 = k128(c64, d["dbl"], al)
+                kk128 = k128(c64, d["dbl"], (al[0] // 2, al[1] // 2) if plant == "G3" else al)
                 K[(bi, p, al)] = tuple((kk120[s], kk128[s]) for s in SIGMAS)
     return B, lat, G, idx, pairs, pdata, rel, K, g1_ok
 

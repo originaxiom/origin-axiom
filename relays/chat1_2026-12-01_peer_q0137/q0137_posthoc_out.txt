@@ -1,0 +1,6 @@
+both nonzero, direction a non-square: K_128 (32,), (0, 0) 16 times among the 64: 48 lattices
+both nonzero, direction a square: K_128 (24,), (0, 0) 12 times among the 64: 48 lattices
+v_1 = 0, direction a non-square: K_128 (32,), (0, 0) 16 times among the 64: 12 lattices
+v_1 = 0, direction a square: K_128 (24,), (0, 0) 12 times among the 64: 12 lattices
+v_2 = 0, direction a non-square: K_128 (32,), (0, 0) 16 times among the 64: 12 lattices
+v_2 = 0, direction a square: K_128 (24,), (0, 0) 12 times among the 64: 12 lattices
