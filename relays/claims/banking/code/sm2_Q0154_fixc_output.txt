@@ -1,0 +1,18 @@
+   O_27: 72 sites, Fix(C) = [(3, 3, 3), (12, 12, 12), (21, 21, 21)], 6-move diameter from Fix(C) 4
+   O_81: 648 sites, Fix(C) = [(3, 3, 3), (30, 30, 30), (57, 57, 57)], 6-move diameter from Fix(C) 12
+   O_243: 5832 sites, Fix(C) = [(3, 3, 3), (84, 84, 84), (165, 165, 165)], 6-move diameter from Fix(C) 24
+   O_729: 52488 sites, Fix(C) = [(3, 3, 3), (246, 246, 246), (489, 489, 489)], 6-move diameter from Fix(C) 24
+E1: Fix(C) of 3 points on O_27..O_729 at (3 + m 3^(k-1)) (3 times): True; Neumann bound 0 < G(x, p_0) <= (6/7)^dist on 718 pairs of O_27 and O_81: 0 violations
+   O_27, Sigma(6 I - W6): row_0 ['64/33', '-32/33', '-32/33'], Z/3-circulant True, row sums ['0']
+   O_27, Sigma(7 I - W6): row_0 ['15891735/3339181', '-130560/3339181', '-130560/3339181'], Z/3-circulant True, row sums ['45045/9623']
+   O_27, Sigma(6 I - Y1): row_0 ['57486/19391', '-28743/19391', '-28743/19391'], Z/3-circulant True, row sums ['0']
+   O_81, Sigma(6 I - W6): row_0 ['13977021376/10378932597', '-6988510688/10378932597', '-6988510688/10378932597'], Z/3-circulant True, row sums ['0']
+   O_81, Sigma(7 I - W6): row_0 ['42338439716538953498382439316546037248817153/8893967191890339665071686597713960070758363', '-13798895964248556634429131452477079552/8893967191890339665071686597713960070758363', '-13798895964248556634429131452477079552/8893967191890339665071686597713960070758363'], Z/3-circulant True, row sums ['705538833111461349/148211492124415463']
+   O_81, Sigma(6 I - Y1): row_0 ['196078163834917273757011096066302851280076502/88029530400939132532940109879909541319088511', '-98039081917458636878505548033151425640038251/88029530400939132532940109879909541319088511', '-98039081917458636878505548033151425640038251/88029530400939132532940109879909541319088511'], Z/3-circulant True, row sums ['0']
+E2 (flat): conductances 32/33 and 6988510688/10378932597, screened 130560/3339181 and the O_81 value, Sigma_DN(6 I - Y_1) symmetric on O_27 [57486/19391, -28743/19391, -28743/19391] and on O_81 (c_1 = c_2), row sums 0: True
+E3: Sym^2((L R)^n) symmetric with spectrum (phi^4n, 1, phi^-4n) for n = 1..6: True; condition numbers phi^8n at n = 1..4 as the card: [True, True, True, True]; bidirectional Cesaro, N = 1..6: top eigenvalue Lambda_N/(2N + 1) of multiplicity 2, middle 1, Lambda_N - (2N + 1) = sum (phi^2k - phi^-2k)^2: True
+DECISIVE: E1 |Fix(C)| = 3 on O_27, O_81, O_243, O_729 at (3 + m 3^(k-1)), diameters [4, 12, 24, 24]; Neumann bound on all 718 pairs of O_27 and O_81: True
+DECISIVE: E2 (flat) conductances 32/33, 6988510688/10378932597, 130560/3339181 and O_81's screened value; Sigma_DN(6 I - Y_1) symmetric on O_27 and O_81 (c_1 = c_2): True
+DECISIVE: E3 Sym^2((L R)^n) spectrum (phi^4n, 1, phi^-4n) and the four condition numbers; Cesaro top multiplicity 2 with the gap sum (phi^2k - phi^-2k)^2: True
+NOT COMPUTED: Q_216 = O_243 / K_27 (Fix, diameter 8, the 215 Green's pairs, conductances, curved chiral vorticity, the 20-fold asymmetry), which the card does not construct and main does not define; the U(3) x U(|B|) scrambling, invariant by construction
+RESULT: RETURN: the defined parts hold; the Q_216 parts are not decidable from the card
