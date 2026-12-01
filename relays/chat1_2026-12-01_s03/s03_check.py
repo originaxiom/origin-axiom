@@ -52,11 +52,14 @@ Not blind to the mass ratios (W-L1); nothing here uses them. The joint or row it
 
 RUNS. Run 1 (s03_run1_*.txt) printed K2 False: its LR set took |trace| at determinant 1 and so held m003 (-LR, trace
 -3) beside m004. The selection it tested was already exactly {m000, m004}. Run 2 keeps the trace's sign at
-determinant 1 (one line); nothing else changed.
+determinant 1 (one line); nothing else changed. Run 3: main's rerun refuses importlib and imports only sibling
+modules, so census.py is copied beside this script as census_copy.py, changed in two places only (OUT, its data
+folder, pointed at the census's own out/; its final exit made to run only as a script), and imported by name;
+nothing else changed. Run 3's script was tried once before its commit, to see the import work; that try printed
+run 2's decisive lines.
 """
 import contextlib
 import hashlib
-import importlib.util
 import io
 import json
 import math
@@ -64,7 +67,6 @@ import pathlib
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-CENSUS = HERE.parent / "chat1_2026-11-29_row1_census" / "census.py"
 SNAP = HERE / "s03_snappy.json"
 SNAP_SHA = "6c00324ae76f65499fd9479049699b5dc99c1ea29545a198e0f47735df0f420c"
 CONTROL = "--control" in sys.argv
@@ -72,14 +74,11 @@ ARGV = list(sys.argv)
 
 
 def load_census():
+    """census.py, copied beside this script as census_copy.py with two changes (its data folder; its final exit only
+    as a script), since main's rerun imports only sibling modules and refuses importlib (run 3)"""
     sys.argv = ["census.py"]
-    spec = importlib.util.spec_from_file_location("row1_census", CENSUS)
-    mod = importlib.util.module_from_spec(spec)
     with contextlib.redirect_stdout(io.StringIO()):
-        try:
-            spec.loader.exec_module(mod)
-        except SystemExit:
-            pass
+        import census_copy as mod
     sys.argv = ARGV
     return mod
 
