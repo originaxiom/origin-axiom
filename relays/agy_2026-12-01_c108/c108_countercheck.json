@@ -1,0 +1,56 @@
+{
+  "card": "AGY-C108-countercheck",
+  "discrepancies": 0,
+  "rpf1_fourier_so16_spin16": {
+    "domain_dims": [
+      64,
+      0,
+      0,
+      0
+    ],
+    "even_zeros": [
+      12,
+      8
+    ],
+    "gap_mults": [
+      8,
+      12,
+      6,
+      6
+    ],
+    "gaps": [
+      "0",
+      "1/10",
+      "1/20",
+      "1/20"
+    ],
+    "pos_gaps": [
+      "1/5",
+      "1/10"
+    ],
+    "rpf1_passed": true,
+    "s13_fourier_pos_neg_eigenvalues": [
+      7,
+      6
+    ],
+    "zero_mults": [
+      8,
+      0,
+      0,
+      0
+    ]
+  },
+  "rpf2_3_4_greens_ns_shooting": {
+    "curved_Q216_skew_ratio": "81352950437731118226128/1977993448647072314681363",
+    "flat_O27_mu0": "948519/620512",
+    "rpf2_passed": true,
+    "rpf3_passed": true,
+    "rpf4_passed": true
+  },
+  "rpf5_cayley_scrambling": {
+    "cayley_triples": 12,
+    "rpf5_passed": true
+  },
+  "rpf_gates_passed": 5,
+  "rpf_gates_total": 5
+}
