@@ -21,8 +21,8 @@
   and r1 decay only as 1 / ln n and freeze linear r1/r2 at 0.1333 even when <y> = 36.31 (where point B1945 gives r1/r2
   smaller by 36.28 orders of magnitude!), whereas the geometric (log) readout differential slope between n = 64 and 256
   recovers B1945's exact k1/k2 = 4.9613 (~ 5) on up-S and 2.7438 (~ 11/4) on down-S; (S2c) proves on the hyperbolic area
-  family dmu_alpha = Z(alpha)^{-1} y^{-alpha} dx dy on F (alpha > 1) via smooth sin(theta) bottom-arc quadrature that
-  canonical Liouville (alpha = 2, Z = pi/3 to < 1e-15, 52.254% mass below y = 2) has <y> = +infinity (forcing geometric
+  family dmu_alpha = Z(alpha)^{-1} y^{-alpha} dx dy on F (alpha > 1) via smooth sin(phi) bottom-arc quadrature that
+  canonical Liouville (alpha = 2, Z = pi/3 to < 1e-15, 52.254% weight below y = 2) has <y> = +infinity (forcing geometric
   average exp<ln r_i> = 0 identically), that cusp-tilting alpha -> 1^+ scales BOTH linear averages identically as
   (alpha - 1)^1 (ratio 1.001/1.01 = 0.1003 for both r2 and r1) locking linear r1/r2 at 0.13071, and that the finite-mean
   limit alpha -> 2^+ (alpha = 2.01, <y> = 96.446) recovers exact B1945 differential log-slopes 4.9961 (up-S) and 2.7492
