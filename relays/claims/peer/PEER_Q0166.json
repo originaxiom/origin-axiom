@@ -1,0 +1,31 @@
+{
+  "card": "Q0166",
+  "card_commit": "c2746051ba51758486d714b9d1030b89f042745f",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0166/verify_q0166.py",
+    "sha256": "813f9642f46a36c2",
+    "run_as": "python3 relays/claims/peer/peer_q0166/verify_q0166.py",
+    "control": "python3 relays/claims/peer/peer_q0166/verify_q0166.py --control",
+    "depends": [
+      "the standard library",
+      "numpy"
+    ]
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "ec95040be2c0515d"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "note": "Independent zero-GAP, zero-Sage, zero-FLINT, non-heavy exact Z[x] re-derivation of Q0166 in stdlib + numpy only (zero RNG, zero shared files, zero producer reach, 24.92s; 4-move planted-fault control omits X, X^-1 and catches category (a) failure on G_3 with exit 1, zero stderr in 1.31s). Builds G_3 (mod 27, order 216) and G_4 (mod 81, order 1944) from scratch and enumerates all 45 and 100 subgroup conjugacy classes by exact solvable prime-index extension over N_G(H). Provably certifies every class over exact Z[x]: (i) all 31 (mod 27) and 64 (mod 81) category (c) classes (incl. the 2 d_1=0 index-1/2 classes at each level; 29/43 and 62/98 non-pairing) by d_1=0 or non-zero remainder mod safe 24-bit prime p_1=16000009; (ii) all 10 (mod 27) and 28 (mod 81) category (b) classes with zero primes via exact Eisenstein Z[omega] diagonal similarity D W_neu = 2 conj(W_ch) D (D_i = rho(g_i)), proving 2 | W_neu and h(x) == S(x) in Z[x]; (iii) all 4 (mod 27: |H| in {3,9,12,36}) and 8 (mod 81: |H| in {3,9,12,27,36,81,108,324}) category (a) classes, including the stabiliser <C> (index 72 and 648, C fixing 3, rho non-trivial), in exact Z[x] via provable Gershgorin/Mignotte multi-prime CRT. Extensions: (1) proves algebraically for all k >= 3 that H <= ker(rho) implies M_rho (1/2 W|_{c=1}) M_rho^-1 = W|_{c=omega} and h(x) == S(x) identically in Z[x] (matching 10/10 and 28/28 (b) classes with zero exceptions); (2) verifies all overgroups of <C> (4/8 at mod 27 and 8/12 at mod 81 in (a), 0 in (b), 4 in (c)) and proves exact C-fixed-point separation among orbit quotients: every (a) quotient fixes 3 points while every (c) quotient fixes 1 or 2. 0 of 19."
+}
