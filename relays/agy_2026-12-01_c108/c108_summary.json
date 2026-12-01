@@ -1,0 +1,124 @@
+{
+  "card": "AGY-C108",
+  "e1_spinor_boundary_flux": {
+    "cases_order": [
+      "(R_geom, +1)",
+      "(R_geom, -1)",
+      "(R_joint, +1)",
+      "(R_joint, -1)"
+    ],
+    "dirac_flux_anticommutator_and_pos_lagrangian_ok": true,
+    "e1_passed": true,
+    "lagrangian_domain_real_dims": [
+      64,
+      0,
+      0,
+      0
+    ],
+    "min_dimensionless_tangential_gaps": [
+      "0",
+      "1/10",
+      "1/20",
+      "1/20"
+    ],
+    "min_gap_weight_multiplicities": [
+      8,
+      12,
+      6,
+      6
+    ],
+    "q0008_even_odd_counts_verified_ok": true,
+    "relative_aps_index_widths": [
+      8,
+      0,
+      0,
+      0
+    ],
+    "zero_weight_multiplicities": [
+      8,
+      0,
+      0,
+      0
+    ]
+  },
+  "e2_bosonic_variational_response": {
+    "cusp_end_variational_ode_and_energy_ok": true,
+    "e2_passed": true,
+    "even_zero_mode_counts": [
+      12,
+      8
+    ],
+    "exact_core_to_seam_gauss_conservation_ok": true,
+    "gauss_neutral_both_registers_stationary_ok": true,
+    "hessian_360_coercive_ranks": [
+      348,
+      352
+    ],
+    "hessian_360_nullities": [
+      12,
+      8
+    ],
+    "k27_two_gen_and_deck_equivalence_ok": true,
+    "lifted_4_channels_r1_weights": [
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        0
+      ]
+    ],
+    "lifted_uniform_source_excludes_geom_admits_joint_ok": true,
+    "min_positive_dimensionless_impedances": [
+      "1/5",
+      "1/10"
+    ],
+    "positive_channel_counts": [
+      108,
+      112
+    ],
+    "q216_c_off_w6": "177497/223284"
+  },
+  "e3_kinetic_normalized_chiral_operator": {
+    "curved_Q216_charged_sv_degeneracy_err_lt_1e_70": true,
+    "curved_Q216_skew_formula_err_lt_1e_70": true,
+    "curved_Q216_zero_freq_skew_over_half_sqrt3": "81352950437731118226128/1977993448647072314681363",
+    "e3_passed": true,
+    "flat_O27_zero_freq_normalized_eigenvalue": "948519/620512",
+    "flat_S01_max_skew_hermitian_norm_lt_1e_70": true,
+    "kin_2d_gauss_neutral_isotropic_ok": true,
+    "kin_3d_anisotropic_on_all_pos_channels_ok": true
+  },
+  "e4_multi_space_haar_scrambling": {
+    "all_90_pairwise_distances_gt_one_tenth_ok": true,
+    "coupled_360_spectrum_and_sv_drift_lt_1e_12_ok": true,
+    "e4_passed": true,
+    "hessian_nullities_preserved_12_and_8_ok": true,
+    "mp80_u3_x_ub_drift_lt_1e_60_ok": true,
+    "normal_commutator_lt_1e_12_ok": true,
+    "total_haar_triples_tested": 12,
+    "unitarity_lt_1e_13_ok": true
+  },
+  "identifications": "none",
+  "imports": "none",
+  "planted_controls": {
+    "controls_passed": 6,
+    "controls_total": 6,
+    "ctrl1_omit_sheet_restores_8_spin_and_12_gauge_ok": true,
+    "ctrl2_non_unitary_breaks_boundary_flux_ok": true,
+    "ctrl3_non_neutral_source_fails_gauss_law_ok": true,
+    "ctrl4_h_kin_anisotropic_43_over_11_at_unit_om_ok": true,
+    "ctrl5_flat_O27_zero_chiral_phase_ok": true,
+    "ctrl6_unbroken_Z3_locks_equal_charged_sv_moduli_ok": true
+  },
+  "roadmap_step": "Step 3 (M39 items 1 and 3, P-887)"
+}
