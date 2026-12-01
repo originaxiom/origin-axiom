@@ -95,6 +95,14 @@ run whose absolute value is below the number the new line prints at that place; 
 sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
 the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
 
+**Two more differences, each named in the correction's reason (main's M107, from sm2's Q0068).** A number the sealed script
+tests against a tolerance may be printed to that tolerance's precision (to 9 decimals for 1e-9): accepted when the sealed
+run's own value rounds to it. A residual the sealed script printed and never tested may be printed as a bound the new
+script tests: accepted when the sealed run's value lies below it. The reason names the printed value or the tolerance, or
+the bound. The lines are compared as printed, their spaces squeezed, so the precision a number is printed to counts; the
+word "below" may stand before a bound; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
+or a name given a literal and compared), not one it merely prints. Everything else token for token.
+
 ## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
 
 The roadmap the author locked on 2026-12-01 (docs/THE_ROADMAP_2026-12-01.md) asks each card to name the joint or row it

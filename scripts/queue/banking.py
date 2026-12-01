@@ -59,6 +59,7 @@ seats' blindness to it is the charter's rule K1, measured by the plants.
 import hashlib
 import importlib.util
 import json
+import math
 import pathlib
 import re
 import subprocess
@@ -136,50 +137,124 @@ def _number(token):
         return None
 
 
+# CHANGED 2026-12-01 (main's M107): a bound is one a script tests, not one it writes anywhere: a literal inside a comparison,
+# a tolerance keyword (atol, rtol, tol, eps), or a name given a literal and compared. A bound printed and never tested
+# no longer counts, which M107's "a bound the new script tests" needs, the new script printing its bounds. The function
+# as it stood returned every literal between 0 and 1 in the text.
+TOLERANCE_KEYWORDS = ("atol", "rtol", "tol", "eps")
+
+
 def tested_bounds(source):
-    """the positive numbers below 1 that a script's text writes as literals: the bounds it can have tested"""
+    """the positive numbers below 1 that a script tests against: literals in its comparisons, in tolerance keywords, and
+    held by names that its comparisons read"""
     import ast
     try:
         tree = ast.parse(source)
     except (SyntaxError, ValueError):
         return set()
-    return {float(n.value) for n in ast.walk(tree) if isinstance(n, ast.Constant) and type(n.value) in (int, float)
-            and 0 < n.value < 1}
+
+    def consts(node):
+        return {float(n.value) for n in ast.walk(node) if isinstance(n, ast.Constant) and type(n.value) in (int, float)
+                and 0 < n.value < 1}
+    named = {}
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Assign) and len(n.targets) == 1 and isinstance(n.targets[0], ast.Name):
+            named.setdefault(n.targets[0].id, set()).update(consts(n.value) if isinstance(n.value, (
+                ast.Constant, ast.UnaryOp)) else set())
+    out = set()
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Compare):
+            out |= consts(n)
+            out |= {v for x in ast.walk(n) if isinstance(x, ast.Name) for v in named.get(x.id, ())}
+        elif isinstance(n, ast.keyword) and n.arg in TOLERANCE_KEYWORDS:
+            out |= consts(n.value)
+    return out
 
 
-def bound_problems(sealed_run, new_run, n_sealed, tested=None):
-    """([reasons], [each residual bounded, in words]): the residual-bound comparison of the sealed script's decisive lines
-    on the runner (sealed_run) with the new script's (new_run), both normalised as the rerun compares them. `tested`, the
-    sealed script's bounds (tested_bounds), when given, holds each bound to one of them"""
+def _precision(token):
+    """the unit of the last digit a number is printed to: 1e-9 for "32.172564246", 1e-11 for "1.3e-10", 1 for "33" """
+    m = re.fullmatch(r"[-+]?(\d*)(?:\.(\d*))?(?:[eE]([-+]?\d+))?j?", token)
+    if not m:
+        return None
+    return 10.0 ** (int(m.group(3) or 0) - len(m.group(2) or ""))
+
+
+def _same(x, y):
+    return abs(x - y) <= 1e-9 * max(abs(x), abs(y))
+
+
+def _disclosed(reason, *values):
+    """true when the correction's reason names one of these numbers (main's M107: each difference disclosed)"""
+    named = [_number(t) for t in TOKEN.findall(reason or "")]
+    return any(n is not None and n.imag == 0 and _same(n.real, v) for n in named for v in values)
+
+
+BELOW = "below "
+
+
+def bound_problems(sealed_run, new_run, n_sealed, tested=None, added=None, reason=None):
+    """([reasons], [each difference accepted, in words]): the comparison of the sealed script's decisive lines on the
+    runner (sealed_run) with the new script's (new_run), both as printed, their spaces squeezed. Every token the same,
+    except (main's M105) a number below a bound printed in its place that the sealed script tests (`tested`), and
+    (main's M107) a number the sealed script tests against a tolerance, printed to that tolerance's precision and rounding
+    to it, or a residual below a bound printed in its place that the new script tests (`added`); each of these two
+    named in the correction's `reason`. The word "below" may stand before a bound. `tested` None reads no guard."""
     if len(sealed_run) != n_sealed:
         return ["the sealed script prints %d decisive lines on the runner; the verdict seals %d"
                 % (len(sealed_run), n_sealed)], []
     if len(new_run) != len(sealed_run):
         return ["the new script prints %d decisive lines; the sealed script %d" % (len(new_run), len(sealed_run))], []
-    bad, bounded = [], []
+    bad, done = [], []
     for i, (a_line, b_line) in enumerate(zip(sealed_run, new_run), 1):
         a, b = _tokens(a_line), _tokens(b_line)
         if len(a) != len(b):
             bad.append("line %d: the new line does not keep the sealed line's words and numbers in place" % i)
             continue
+        below = False
         for ta, tb in zip(a, b):
             if ta == tb:
+                below = False
                 continue
-            x, bound = _number(ta), _number(tb)
-            if x is None or bound is None:
+            if tb == ta + BELOW and _number(ta) is None:        # "worst " and "worst below ": the bound follows
+                below = True
+                continue
+            x, y = _number(ta), _number(tb)
+            if x is None or y is None:
                 bad.append("line %d: %r is printed as %r, and only a number may be printed as its bound" % (i, ta, tb))
-            elif bound.imag != 0 or not 0 < bound.real < 1:
-                bad.append("line %d: %r is not a positive bound below 1" % (i, tb))
-            elif tested is not None and not any(abs(bound.real - t) <= 1e-12 * t for t in tested):
-                bad.append("line %d: the bound %s is not a number the sealed script writes, so not a bound it tested"
-                           % (i, tb))
-            elif not abs(x) < bound.real:
+                below = False
+                continue
+            bound = y.imag == 0 and 0 < y.real < 1
+            if bound and abs(x) < y.real:
+                if tested is None or any(_same(y.real, t) for t in tested):
+                    done.append("line %d: %s below %s" % (i, ta, tb))
+                elif any(_same(y.real, t) for t in (added or ())):
+                    if _disclosed(reason, y.real):
+                        done.append("line %d: %s below %s, a bound the new script tests (M107)" % (i, ta, tb))
+                    else:
+                        bad.append("line %d: the bound %s, a test the new script adds, is not disclosed in the "
+                                   "correction's reason (M107)" % (i, tb))
+                else:
+                    bad.append("line %d: the bound %s is not one the sealed script tests, nor one the new script tests"
+                               % (i, tb))
+            elif bound and (below or tested is None or any(_same(y.real, t) for t in (tested or set()) | set(added or ()))):
                 bad.append("line %d: %s is not below the bound %s" % (i, ta, tb))
             else:
-                bounded.append("line %d: %s below %s" % (i, ta, tb))
-    if not bad and not bounded:
+                u = _precision(tb)
+                tols = [t for t in (tested or ()) if u and _same(u, 10.0 ** math.floor(math.log10(t) + 1e-12))]
+                if not below and x.imag == 0 and y.imag == 0 and tols and abs(x.real - y.real) <= u / 2 * (1 + 1e-9):
+                    if _disclosed(reason, y.real, *tols):
+                        done.append("line %d: %s rounds to %s, to the precision of the tolerance %g (M107)"
+                                    % (i, ta, tb, tols[0]))
+                    else:
+                        bad.append("line %d: %s (printed to the precision of %g) is not disclosed in the correction's "
+                                   "reason (M107)" % (i, tb, tols[0]))
+                else:
+                    bad.append("line %d: %s is printed as %s: not below it as a bound, and not its value to a tested "
+                               "tolerance's precision" % (i, ta, tb))
+            below = False
+    if not bad and not done:
         bad.append("no residual is printed as its bound: the new lines are the sealed script's own")
-    return bad, bounded
+    return bad, done
 
 
 def _hash_alone(res):
@@ -436,6 +511,11 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
         src = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (found["verdict"][0], sealed["script"]["path"])],
                              cwd=root, capture_output=True)
         tested = tested_bounds(src.stdout.decode("utf-8", "replace")) if src.returncode == 0 else set()
+        # ADDED 2026-12-01 (main's M107): the bounds the new script tests, and the correction's reason, which discloses
+        new_src = subprocess.run(["git", "cat-file", "blob", "%s:%s" % (script_commit, v["script"]["path"])], cwd=root,
+                                 capture_output=True)
+        added = tested_bounds(new_src.stdout.decode("utf-8", "replace")) if new_src.returncode == 0 else set()
+        why = out["corrected"]["reason"]
         a = RR.rerun(root, found["verdict"][0], PN._as_card({"script": sealed["script"], "decisive": sealed["decisive"]}),
                      limit=limit, prefix=prefix, allow_static=allow_static, accept=lambda lines: [])
         if a["status"] != "REPRODUCED":
@@ -443,11 +523,11 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
                                       "sealed script cannot be rerun on the runner to compare with: %s" % (
                                           "; ".join(res["reasons"]), "; ".join(a["reasons"]) or a["status"])])
         b = RR.rerun(root, script_commit, PN._as_card(note_like), limit=limit, prefix=prefix, allow_static=allow_static,
-                     accept=lambda lines: bound_problems(a["decisive_lines"], lines, n_sealed, tested)[0])
+                     accept=lambda lines: bound_problems(a["decisive_lines"], lines, n_sealed, tested, added, why)[0])
         first, out["rerun"], res = res, b, b
         if b["status"] == "REPRODUCED":
             out["corrected"]["residual_bounds"] = bound_problems(a["decisive_lines"], b["decisive_lines"], n_sealed,
-                                                                 tested)[1]
+                                                                 tested, added, why)[1]
         elif b.get("decisive_lines") is not None:
             return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), it does "
                                       "not hold: %s" % ("; ".join(first["reasons"]), "; ".join(b["reasons"]))])

@@ -33,7 +33,9 @@ L = LQ.L
 
 # ---- 2. the residual-bound correction
 
-RESID = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\neps = 1e-17\nworst = 2.2e-16\nok = worst < 1e-10\n"
+# CHANGED 2026-12-01 (main's M107): a bound is one the script tests, so eps is now compared; it was only assigned
+RESID = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\neps = 1e-17\nworst = 2.2e-16\n"
+         "ok = worst < 1e-10 and eps > 0\n"
          "n = len([k for k in range(12)])\nprint('DECISIVE: good =', n, 'worst', worst)\n")
 
 
@@ -60,9 +62,10 @@ def test_a_residual_printed_as_its_tested_bound_validates_the_sealed_verdict(tmp
 
 def test_a_residual_bound_correction_is_refused_unless_each_rule_holds(tmp_path):
     for i, (script, words) in enumerate((
-            (_bounded("1e-12"), "the bound 1e-12 is not a number the sealed script writes"),
+            # CHANGED 2026-12-01 (main's M107): the words of the refusal; it read "is not a number the sealed script writes"
+            (_bounded("1e-12"), "the bound 1e-12 is not one the sealed script tests, nor one the new script tests"),
             (_bounded("1e-17"), "2.2e-16 is not below the bound 1e-17"),          # 1e-17 is written, and too small
-            (_bounded("1e-10", "13"), "'13' is not a positive bound below 1"),       # a count may not move
+            (_bounded("1e-10", "13"), "12 is printed as 13: not below it as a bound"),  # a count may not move (M107's words)
             (_bounded("1e-10", "'twelve'"), "does not keep the sealed line's words and numbers in place"),
             (RESID, "no residual is printed as its bound"))):
         _sealed_with_residual(tmp_path / str(i))
@@ -84,12 +87,15 @@ def test_the_comparison_line_by_line():
     assert BK.bound_problems(a, b[:1], 2, tested)[0] == ["the new script prints 1 decisive lines; the sealed script 2"]
     assert "only a number may be printed as its bound" in BK.bound_problems(  # the comma is gone
         a, ["DECISIVE: worst change 1e-12 n = 3", b[1]], 2, tested)[0][0]
-    assert "only a number may be printed as its bound" in BK.bound_problems(  # a word added
-        a, ["DECISIVE: worst change below 1e-12, n = 3", b[1]], 2, tested)[0][0]
+    # CHANGED 2026-12-01 (main's M107): "below" may stand before a bound; it was refused
+    assert BK.bound_problems(a, ["DECISIVE: worst change below 1e-12, n = 3", b[1]], 2, tested)[0] == []
+    assert "only a number may be printed as its bound" in BK.bound_problems(  # another word added
+        a, ["DECISIVE: worst change under 1e-12, n = 3", b[1]], 2, tested)[0][0]
     assert BK.bound_problems(a, ["DECISIVE: worst change 1e-12, n = 4", b[1]], 2, tested)[0] == [
-        "line 1: '4' is not a positive bound below 1"]
+        "line 1: 3 is printed as 4: not below it as a bound, and not its value to a tested tolerance's precision"]
     assert BK.bound_problems(a, ["DECISIVE: worst change -1e-12, n = 3", b[1]], 2, tested)[0] == [
-        "line 1: '-1e-12' is not a positive bound below 1"]
+        "line 1: 1.3e-15 is printed as -1e-12: not below it as a bound, and not its value to a tested tolerance's "
+        "precision"]
 
 
 def test_a_plain_correction_is_read_as_before_and_its_reason_kept(tmp_path):

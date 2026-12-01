@@ -21381,3 +21381,12 @@ a check now has its own name, ranks below the independent recomputations, and ne
 queue; the queue's report says so.
 
 0 of 19.
+
+## 2026-12-01 — Two more fair cases for checks whose last digits differ between computers (S306p)
+
+**What happened.** One checking seat's sealed result printed a number to twelve decimals although its test only needed
+nine, and a tiny leftover it never tested; both drift in the last digits from one computer to another. A refiled check
+may now print such a number to the precision its test uses, or the leftover as a limit the new check tests, provided it
+says so in its reason and the original run on the queue's own machine agrees with what is printed.
+
+0 of 19.

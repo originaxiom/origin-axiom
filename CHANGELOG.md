@@ -1,5 +1,21 @@
 # Changelog
 
+## S306p M105'S RESIDUAL CHECK, TWO MORE CASES: A TESTED NUMBER TO ITS TOLERANCE, AN UNTESTED RESIDUAL AS A NEW BOUND (the framework's thin path; P-885; main's M107; sm2's Q0068) (2026-12-01)
+
+- **Asked (M107, from sm2's Q0068):** a number the sealed script tests against a tolerance, printed to that tolerance's
+  precision, accepted when the sealed run's value rounds to it; a residual the sealed script never tested, printed as a
+  bound the new script tests, accepted when the sealed run's value lies below it; each named in the correction's reason.
+- **Now:** `banking.bound_problems` takes the new script's tested bounds and the reason, and says each difference it
+  accepts ("32.172564245815 rounds to 32.172564246, to the precision of the tolerance 1e-09"; "2.4e-18 below 1e-15, a
+  bound the new script tests"). The word "below" may stand before a bound, as main told sm2 to print it.
+- **Two changes M107 needs:** the lines are compared as printed, spaces squeezed (the rerun's `accept` gets them so; the
+  normalised form drops trailing zeros and so the precision); and `tested_bounds` reads only the literals a script
+  tests (in a comparison, a tolerance keyword, a name given a literal and compared), since the new script prints its
+  bounds and a printed bound is not a tested one. M105's tests are updated where these change their words, each with a
+  dated note.
+- **The tests:** `tests/test_queue_residual_m107.py`, eleven, one for each acceptance and each refusal, two on the
+  runner. Each of ten changes to the rules fails one.
+
 ## S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)
 
 - **Found (chat1):** a peer whose own sealed check failed on its side, its support written after, could only say

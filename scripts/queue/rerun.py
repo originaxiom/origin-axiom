@@ -161,10 +161,12 @@ def normalise(line):
     return NUMBER.sub(num, text)
 
 
-def decisive_lines(stdout):
+def decisive_lines(stdout, as_printed=False):
     """the decisive lines of an output, normalised as the rerun compares them (main's M105: a residual-bound correction
-    compares two runs' lines, not their hashes)"""
-    return [normalise(l) for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
+    compares two runs' lines, not their hashes). CHANGED 2026-12-01 (main's M107): `as_printed` keeps each number as it
+    was printed, the spaces alone squeezed, since the precision a number is printed to is part of what M107 compares"""
+    lines = [l for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
+    return [" ".join(l.split()) for l in lines] if as_printed else [normalise(l) for l in lines]
 
 
 def decisive(stdout):
@@ -666,7 +668,7 @@ def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=F
         if rc != 0:
             res["reasons"].append("the decisive script exited with %d: %s" % (rc, err.strip().splitlines()[-1:] or ""))
         if accept is not None:                       # main's M105: the caller judges the lines
-            res["decisive_lines"] = decisive_lines(out)
+            res["decisive_lines"] = decisive_lines(out, as_printed=True)        # main's M107: as printed
             res["reasons"] += accept(res["decisive_lines"])
         elif (n, h) != (int(d.group(1)), d.group(2)):
             res["reasons"].append("the decisive lines are %d with hash %s; the card says %s with %s"
