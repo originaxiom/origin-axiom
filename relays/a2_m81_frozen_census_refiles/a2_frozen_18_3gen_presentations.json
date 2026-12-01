@@ -1,0 +1,296 @@
+{
+  "count": 18,
+  "manifolds": [
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z",
+      "longitude": "CaBAAA",
+      "meridian": "B",
+      "name": "m201",
+      "relators": [
+        "aacBCbAb",
+        "aacAcBCb"
+      ],
+      "tetrahedra": 5
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/3 + Z/3 + Z",
+      "longitude": "cacb",
+      "meridian": "AAbC",
+      "name": "m207",
+      "relators": [
+        "aBaacbC",
+        "acbAccB"
+      ],
+      "tetrahedra": 4
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/6 + Z",
+      "longitude": "BcbC",
+      "meridian": "cca",
+      "name": "m235",
+      "relators": [
+        "abbbCAc",
+        "aBAbcc"
+      ],
+      "tetrahedra": 5
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/2 + Z",
+      "longitude": "Abbac",
+      "meridian": "bbc",
+      "name": "m261",
+      "relators": [
+        "acbbbaCBB",
+        "aacbbCBB"
+      ],
+      "tetrahedra": 5
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/23 + Z",
+      "longitude": "cB",
+      "meridian": "BBAAC",
+      "name": "s051",
+      "relators": [
+        "aaaaaCCBB",
+        "aacaabbbcc"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/6 + Z",
+      "longitude": "aCAbCACB",
+      "meridian": "accc",
+      "name": "s426",
+      "relators": [
+        "acccbcaB",
+        "acACbbb"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/3 + Z",
+      "longitude": "Cbb",
+      "meridian": "baBCC",
+      "name": "s556",
+      "relators": [
+        "bbccbABBA",
+        "aaabbcccb"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z",
+      "longitude": "bcAA",
+      "meridian": "ba",
+      "name": "s573",
+      "relators": [
+        "aaabCCAAb",
+        "aacccbbb"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/11 + Z",
+      "longitude": "ACb",
+      "meridian": "AbC",
+      "name": "s640",
+      "relators": [
+        "acAbbbbbc",
+        "acccbAb"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/7 + Z",
+      "longitude": "cbAbaB",
+      "meridian": "cb",
+      "name": "s733",
+      "relators": [
+        "aacbACb",
+        "aBBCbacBCbac"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z",
+      "longitude": "BBAAAAA",
+      "meridian": "Caabb",
+      "name": "s754",
+      "relators": [
+        "aabbaaabbcc",
+        "aaBBBccc"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/12 + Z",
+      "longitude": "AcACB",
+      "meridian": "aba",
+      "name": "s788",
+      "relators": [
+        "abccbAcbAcb",
+        "aabcBaC"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/3 + Z",
+      "longitude": "cAbbABBBa",
+      "meridian": "cAB",
+      "name": "s837",
+      "relators": [
+        "acABAbbC",
+        "aacABCbbb"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/2 + Z",
+      "longitude": "acABcAb",
+      "meridian": "bbA",
+      "name": "s854",
+      "relators": [
+        "aBcbaBccAb",
+        "aCAbbc"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/3 + Z",
+      "longitude": "ACbcac",
+      "meridian": "AAb",
+      "name": "s882",
+      "relators": [
+        "acAbACb",
+        "acBabcBc"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z",
+      "longitude": "AbCAcB",
+      "meridian": "B",
+      "name": "s890",
+      "relators": [
+        "aBAbcacc",
+        "aabccbC"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/2 + Z",
+      "longitude": "bCaCAcBC",
+      "meridian": "aCAB",
+      "name": "s942",
+      "relators": [
+        "aBCbacAc",
+        "abcAbC"
+      ],
+      "tetrahedra": 6
+    },
+    {
+      "generators": [
+        "a",
+        "b",
+        "c"
+      ],
+      "homology": "Z/4 + Z/4 + Z",
+      "longitude": "abAB",
+      "meridian": "aaBc",
+      "name": "s961",
+      "relators": [
+        "abbabCbAAc",
+        "abbCaaBaBc"
+      ],
+      "tetrahedra": 6
+    }
+  ],
+  "source_commit": "5b3f8ecfbd4f171a74219032903ae893b0d81587",
+  "source_file": "data/census/census_le6_one_cusped.json",
+  "source_sha256": "217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d"
+}
