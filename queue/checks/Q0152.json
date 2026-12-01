@@ -1,0 +1,100 @@
+{
+ "terms": {
+  "codes": [
+   "B1996",
+   "B1997",
+   "B2004",
+   "B2006",
+   "P-630",
+   "P-882"
+  ],
+  "words": [
+   "decomposition",
+   "double-coset",
+   "fiber",
+   "fourier",
+   "mackey",
+   "multiplicity"
+  ],
+  "words_left_out": [
+   "ninth-root",
+   "proof",
+   "quartics",
+   "regular"
+  ]
+ },
+ "producer_sweep": "git grep sweep for \"quartic_r_and_nullity_pairs|mackey_double_cosets|other_16_orbits_zero_nullity\" on origin/main (5b3f8ecfb) returns 0 hits: splits and refiles Statement 4 of returned Q0051 per M36, resolving B1997 Open #1 by deriving the ninth-root field Q(cos(2 pi / 9)) from K_4 ~= (Z / 9 Z)^2 exponent-9 Fourier blocks and multiplicity 2 from |S \\ S_4 / H_chi| = 2",
+ "topic": {
+  "regex": "B1996|B1997|B2004|B2006|P\\-630|P\\-882|decomposition|double\\-coset|fiber|fourier|mackey|multiplicity",
+  "verdict": "VERDICT topic-sweep /B1996|B1997|B2004|B2006|P\\-630|P\\-882|decomposition|double\\-coset|fiber|fourier|mackey|multiplicity/ (aliases: the coupling tensor): 108 of 1762 arcs on main match (NEGATIVE 19, OPEN 6, PROVED 83); 12 register rows match (DONE 5, QUEUED 7)",
+  "matches": [
+   "B1642",
+   "B1644",
+   "B1652",
+   "B1833",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1945",
+   "B1982",
+   "B1996",
+   "B1997",
+   "B2004",
+   "B2006",
+   "B700",
+   "B71",
+   "B756",
+   "B761",
+   "B85",
+   "B866",
+   "B867",
+   "B880",
+   "B881",
+   "B882",
+   "B886",
+   "B888",
+   "B895",
+   "B900",
+   "B904",
+   "B906",
+   "B935",
+   "B940",
+   "B942",
+   "B944",
+   "B945",
+   "B957",
+   "B958",
+   "B963",
+   "P-062",
+   "P-105",
+   "P-110",
+   "P-141",
+   "P-629",
+   "P-630",
+   "P-659",
+   "P-720",
+   "P-731",
+   "P-776",
+   "P-845",
+   "P-860",
+   "P-873",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE RESIDUE HUNT (door 3 after the crossing-design ruling; 3 staged agents, adversarial check HOLDS with B936's 92 internal checks re-run first): the four canonical frames assembled for the first time",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}

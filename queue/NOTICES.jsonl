@@ -1011,3 +1011,29 @@
 {"at": "2026-12-01T11:57:53Z", "branch": null, "card": "Q0147", "text": "Q0147 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-01T12:02:42Z", "branch": null, "card": "Q0148", "text": "Q0148 REPRODUCED (deciding: True)"}
 {"at": "2026-12-01T12:02:42Z", "branch": null, "card": "Q0148", "text": "Q0148 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0149", "text": "Q0149: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step2_frame_c_four_options_and_c01_bifurcation.md (found on its branch; refiles Q0145)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0145", "text": "Q0145 is refiled by Q0149, and is not taken further"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0150", "text": "Q0150: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c100_b1990_branchless_point_counts.md (found on its branch; refiles Q0051)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0051", "text": "Q0051 is refiled by Q0150, and is not taken further"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0151", "text": "Q0151: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c101_q6_goursat_halving_defect.md (found on its branch; refiles Q0051)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0051", "text": "Q0051 is refiled by Q0151, and is not taken further"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0152", "text": "Q0152: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c102_b1997_k4_mackey_ninth_roots.md (found on its branch; refiles Q0051)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0051", "text": "Q0051 is refiled by Q0152, and is not taken further"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0153", "text": "Q0153: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c93_twisted_epstein_cusp_laurent_and_critical_census.md (found on its branch)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0154", "text": "Q0154: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c94_fixc_schur_propagator_and_collar_scaling.md (found on its branch)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0155", "text": "Q0155: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-11-30_agy_c99_kempner_3adic_tower_frozen_certificates.md (found on its branch; refiles Q0051)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0051", "text": "Q0051 is refiled by Q0155, and is not taken further"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0149", "text": "Q0149 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0150", "text": "Q0150 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0151", "text": "Q0151 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0152", "text": "Q0152 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0153", "text": "Q0153 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0154", "text": "Q0154 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0155", "text": "Q0155 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0149", "text": "Q0149 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0150", "text": "Q0150 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0151", "text": "Q0151 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0135", "text": "Q0135 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0135", "text": "Q0135 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0135.md on the queue's branch"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0135", "text": "Q0135 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T12:29:36Z", "branch": null, "card": "Q0135", "text": "Q0135 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

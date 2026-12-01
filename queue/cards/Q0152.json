@@ -1,0 +1,23 @@
+{
+ "id": "Q0152",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "79b0aec6af634f8588c461900b4468f90b6b777a",
+ "card_path": "relays/claims/CLAIM_2026-11-30_agy_c102_b1997_k4_mackey_ninth_roots.md",
+ "title": "Regular K_4 ~= (Z/9Z)^2 fiber Fourier decomposition and Mackey double-coset proof of Q(cos(2 pi / 9)) ninth-root W_+ quartics with multiplicity 2 on O_81 (B1997) (P-630, P-882) (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0051"
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T12:29:36Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0051"
+  }
+ ],
+ "claim_sha256": "7ddc41665ef255e5e48388c2a29a6fc5fde0d3e6262a38f6e9f494aff54be3d0"
+}

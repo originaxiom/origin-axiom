@@ -1,0 +1,35 @@
+{
+ "id": "Q0151",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "4254bc19b4442e4e98c012dd4981b5ba62a4ce6c",
+ "card_path": "relays/claims/CLAIM_2026-11-30_agy_c101_q6_goursat_halving_defect.md",
+ "title": "Q_6 = O_27 / N_3 character cancellation and Goursat composite 2x halving-defect stabilization (10 unpaired at p = 5, 8 unpaired at p = 7 for all k >= 3) (B2003, B2010, B2011) (P-630, P-882) (0 of 19)",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0051"
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T12:29:36Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0051"
+  },
+  {
+   "at": "2026-12-01T12:29:36Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 2 decisive lines, hash 2eccad1b91d54c1f; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-12-01T12:29:36Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "abc4b77a688ab5470225311a243a07c4ffc88c486a0f66f17843a2d0854db744"
+}

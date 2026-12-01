@@ -1,0 +1,105 @@
+{
+ "terms": {
+  "codes": [
+   "B2006",
+   "B2007",
+   "B2009",
+   "B2014",
+   "P-630",
+   "P-882"
+  ],
+  "words": [
+   "certificates",
+   "congruence",
+   "frozen",
+   "kempner",
+   "layer",
+   "through"
+  ],
+  "words_left_out": [
+   "tower"
+  ]
+ },
+ "producer_sweep": "git grep sweep for \"8d5ed04ee6756f0c|6675081346648644270174858629562264\" on origin/main (cce748b99) returns 0 hits: splits and refiles Statement 1 of returned Q0051 per M36 with frozen SLP + Kempner GF(3)-RREF certificates for every layer k = 3..11 (and direct Sym(52488) permutation verification on O_729), closing B2007 Open #1 and B2014's unchecked k >= 8 ranks and adding k = 10, 11 = [14, 14]",
+ "topic": {
+  "regex": "B2006|B2007|B2009|B2014|P\\-630|P\\-882|certificates|congruence|frozen|kempner|layer|through",
+  "verdict": "VERDICT topic-sweep /B2006|B2007|B2009|B2014|P\\-630|P\\-882|certificates|congruence|frozen|kempner|layer|through/: 266 of 1762 arcs on main match (NEGATIVE 33, OPEN 26, PROVED 206, RETRACTED 1); 179 register rows match (DECLINED 3, DONE 80, LEAD 1, QUEUED 95)",
+  "matches": [
+   "B1868",
+   "B1881",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1945",
+   "B1982",
+   "B2006",
+   "B2007",
+   "B2009",
+   "B2014",
+   "B862",
+   "B884",
+   "B92",
+   "B930",
+   "B936",
+   "B941",
+   "B942",
+   "B946",
+   "B947",
+   "B948",
+   "B955",
+   "B962",
+   "B967",
+   "B968",
+   "B969",
+   "B976",
+   "B978",
+   "B981",
+   "B983",
+   "B984",
+   "B985",
+   "B987",
+   "B988",
+   "B989",
+   "B991",
+   "P-720",
+   "P-776",
+   "P-831",
+   "P-836",
+   "P-837",
+   "P-838",
+   "P-840",
+   "P-843",
+   "P-845",
+   "P-846",
+   "P-850",
+   "P-851",
+   "P-858",
+   "P-860",
+   "P-862",
+   "P-864",
+   "P-865",
+   "P-873",
+   "P-875",
+   "P-876",
+   "P-882",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CODEX TRANSCRIPT HARVEST (owner-relayed working transcript, not their commits alone). (1) R022 DOES NOT REFUTE B1182, and the boundary is pinned: their transcript summarises R022 as 'the original ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}

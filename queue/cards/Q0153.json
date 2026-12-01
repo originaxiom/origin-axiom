@@ -1,0 +1,21 @@
+{
+ "id": "Q0153",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "5ff0daaee42ef9501a27b67e8796cf736a295d39",
+ "card_path": "relays/claims/CLAIM_2026-11-30_agy_c93_twisted_epstein_cusp_laurent_and_critical_census.md",
+ "title": "Prime-level P^1(F_p) twisted Epstein sublattice/Hecke decomposition, exact cusp Laurent [y^s] laws, P^1(F_5) shear vs systole fixed-line split, dyadic -31/32 and -31/1024 spin identity, and unbiased Wirtinger-Maass interior + mirror-arc cen",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-01T12:29:36Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ],
+ "claim_sha256": "4d4d7b5a6a0ffec2bd241bf53cd15244ba8ede80d6ebbc8ff7a8552829977c1f"
+}
