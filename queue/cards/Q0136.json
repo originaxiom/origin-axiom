@@ -5,7 +5,7 @@
  "commit": "6e86d93141cac8c8ebc7ea3d5da7d1b4f808a049",
  "card_path": "relays/claims/CLAIM_2026-11-29_p630b_the_cone_point_spectrum_refiled.md",
  "title": "P-630, part B, refiled: at V = 0 every metallic trace map T_m (m = 1 to 8) has the spectrum y = 0, −2, +2 at its cone point, T_1's six-cycle keeps the eigenvalue 1 with multiplier φ⁶ at V = 0, rising with V, and B1788's exponents on B1785's",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-12-01T17:52:32Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy-002/verify at 029663d3b: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-01T17:52:32Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "007a13313cf7e33796781a33779e508b91ea345a9524ed2a6a063609215e88b2"

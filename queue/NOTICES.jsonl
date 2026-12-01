@@ -1267,3 +1267,12 @@
 {"at": "2026-12-01T17:34:50Z", "branch": null, "card": "Q0153", "text": "Q0153 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-12-01T17:34:50Z", "branch": null, "card": "Q0154", "text": "Q0154 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-12-01T17:34:50Z", "branch": null, "card": "Q0122", "text": "Q0122 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0119", "text": "Q0119 PEERED (extended, re-derived)"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0136", "text": "Q0136 PEERED (extended, re-derived)"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0119", "text": "Q0119 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0119.md on the queue's branch"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0136", "text": "Q0136 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0136.md on the queue's branch"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0119", "text": "Q0119 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0119", "text": "Q0119 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0136", "text": "Q0136 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0136", "text": "Q0136 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-01T17:52:32Z", "branch": null, "card": "Q0152", "text": "Q0152 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
