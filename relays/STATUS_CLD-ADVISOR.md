@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M108
-state: M105 to M108 sent, four patches on 213b00444 (they replace the M105 and M106 send); waiting on the listener, on /loop (M79 point 4)
-on: M107: a tested number to its tolerance's precision and an untested residual as a new tested bound, each disclosed; lines compared as printed; "below" allowed; a bound is one a script tests. M108: the three refiles were passed over because their originals' offers, keyed by branch and path, counted as theirs; history offers now keyed by card; the round's line names the peers found
-needs: nothing to go on; your word on the reminder and the two guards (M105), and on frame B, a code for the depth, the count as a file (M103)
+read: M109
+state: waiting on the listener, on /loop (M79 point 4)
+on: M105 to M108 landed as 998b7393a, fdb3dd828, 39557ae67, 611e40da3, the trees as sent. Everything sent is landed (M96 to M108)
+needs: nothing to go on; your word, when you have it, on the six-hour reminder (M105), frame B, a code for the depth, and the count as a file (M103)
 next push: what you ask next
 
 # cld-advisor — status
