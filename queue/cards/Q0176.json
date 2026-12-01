@@ -1,0 +1,35 @@
+{
+ "id": "Q0176",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "card_path": "relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md",
+ "title": "Principal-series golden ray classification to p <= 251 (unique Leg(5) vs order-5 Rays(31)), zero-gap characteristic-0 orbit census through mod 81, and exact rational Sturm proof of the mod-243 ceiling (0 of 19)",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0068"
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T23:35:10Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0068"
+  },
+  {
+   "at": "2026-12-01T23:35:10Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 4 decisive lines, hash a7e46272259b5d20; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/usr/local/share/vcpkg\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/share\", \"/usr/lib/jvm\", \"/var/crash\", \"/var/tmp\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/tmp\", \"/opt\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\", \"/dev/mqueue\", \"/dev/shm\"]"
+  },
+  {
+   "at": "2026-12-01T23:35:10Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  }
+ ],
+ "claim_sha256": "515c5a7c0f82c11302eb7c469ac93a9d615d93b776a8b4690a2b01fea729162e"
+}

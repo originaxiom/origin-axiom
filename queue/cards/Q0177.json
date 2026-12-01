@@ -1,0 +1,21 @@
+{
+ "id": "Q0177",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "card_path": "relays/claims/CLAIM_2026-12-01_rm_step3_two_register_boundary_domain_and_schur_obstruction.md",
+ "title": "Two-register hyperbolic cusp boundary-flux domain theorem, cross-register Hom vanishing, and Fix(C) Schur-complement handedness erasure (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-01T23:35:10Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ],
+ "claim_sha256": "9740b561e40ab5786112e85f4413f29809e167548d339db737387bfc3083ada7"
+}

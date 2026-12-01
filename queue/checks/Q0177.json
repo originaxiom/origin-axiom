@@ -1,0 +1,106 @@
+{
+ "terms": {
+  "codes": [
+   "B1708",
+   "P-876",
+   "P-887",
+   "S01"
+  ],
+  "words": [
+   "boundary-flux",
+   "cross-register",
+   "domain",
+   "erasure",
+   "handedness",
+   "hyperbolic"
+  ],
+  "words_left_out": [
+   "schur-complement",
+   "theorem",
+   "two-register",
+   "vanishing"
+  ]
+ },
+ "producer_sweep": "Q0008 (VERIFIED) established the algebraic peripheral E_8 character split across the census roots; locked roadmap P-887 step 3 asks for the stationary PDE boundary-flux response, self-adjoint domain parameter count, cross-register intertwiner check, and bulk-eliminated boundary effective action on the two-register arena, delivered here as an identification-free P-885 Claim Card uniting exact Cartan half-density Dirac flattening, Lag(8, 8) ~= U(8) vs 0-parameter self-adjoint domain classification across m004/m015/s447, cross-register Hom = 0 no-gapping, and exact Q(omega) Fix(C) Schur-complement handedness erasure on O_27",
+ "topic": {
+  "regex": "B1708|P\\-876|P\\-887|S01|boundary\\-flux|cross\\-register|domain|erasure|handedness|hyperbolic",
+  "verdict": "VERDICT topic-sweep /B1708|P\\-876|P\\-887|S01|boundary\\-flux|cross\\-register|domain|erasure|handedness|hyperbolic/: 116 of 1763 arcs on main match (NEGATIVE 19, OPEN 13, PROVED 84); 70 register rows match (DONE 29, QUEUED 41)",
+  "matches": [
+   "B1708",
+   "B1846",
+   "B1847",
+   "B1857",
+   "B1868",
+   "B1875",
+   "B1876",
+   "B1881",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1945",
+   "B1959",
+   "B1982",
+   "B288",
+   "B432",
+   "B451",
+   "B524",
+   "B537",
+   "B547",
+   "B617",
+   "B720",
+   "B735",
+   "B740",
+   "B748",
+   "B755",
+   "B850",
+   "B852",
+   "B893",
+   "B92",
+   "B922",
+   "B933",
+   "B940",
+   "B943",
+   "B944",
+   "B955",
+   "B981",
+   "B993",
+   "P-720",
+   "P-727",
+   "P-743",
+   "P-744",
+   "P-749",
+   "P-758",
+   "P-767",
+   "P-775",
+   "P-776",
+   "P-781",
+   "P-810",
+   "P-845",
+   "P-846",
+   "P-849",
+   "P-854",
+   "P-864",
+   "P-868",
+   "P-872",
+   "P-875",
+   "P-882",
+   "P-887"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE LISTENER INSTRUMENT IS NULL ON THE WHOLE SPHERE + THE GOLDEN MERIDIAN LAW (value-probe wave remainder B, closing B1128's fenced gap). (B) INSTRUMENT-NULL-FULL-SPHERE: extended B1128's listener map",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}

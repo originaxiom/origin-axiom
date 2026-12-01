@@ -1402,3 +1402,26 @@
 {"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0050", "text": "Q0050 at banking: seals sighted: V1 not yet, V2 at 2026-12-01T23:20:48Z; no verdict may be opened yet (K1)"}
 {"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0074", "text": "Q0074 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-01T23:20:48Z", "branch": null, "card": "Q0166", "text": "Q0166 at banking: both seals first sighted by 2026-12-01T23:20:48Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0174", "text": "Q0174: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md (found on its branch; refiles Q0122)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0122", "text": "Q0122 is refiled by Q0174, and is not taken further"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0175", "text": "Q0175: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-25_ninth_roots_honeycomb_markoff_flow_and_chirality.md (found on its branch; refiles Q0081, Q0064)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0081", "text": "Q0081 is refiled by Q0175, and is not taken further"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0064", "text": "Q0064 is refiled by Q0175, and is not taken further"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0176", "text": "Q0176: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md (found on its branch; refiles Q0068)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0068", "text": "Q0068 is refiled by Q0176, and is not taken further"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0177", "text": "Q0177: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step3_two_register_boundary_domain_and_schur_obstruction.md (found on its branch)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0178", "text": "Q0178: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step4_intrinsic_three_roots_m004_m015_s447.md (found on its branch; refiles Q0146)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0146", "text": "Q0146 is refiled by Q0178, and is not taken further"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0179", "text": "Q0179: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md (found on its branch)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0174", "text": "Q0174 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0175", "text": "Q0175 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0176", "text": "Q0176 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0177", "text": "Q0177 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0178", "text": "Q0178 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0179", "text": "Q0179 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0174", "text": "Q0174 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0175", "text": "Q0175 OFFERED to fam1-v1-unset-03 on chat1/web-seat"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0176", "text": "Q0176 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0166", "text": "Q0166 at banking: V1: no verdict opened yet"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: both seals first sighted by 2026-12-01T23:35:10Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-01T23:35:10Z", "branch": null, "card": "Q0168", "text": "Q0168 at banking: both seals first sighted by 2026-12-01T23:35:10Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
