@@ -1,0 +1,21 @@
+{
+ "card": "Q0127",
+ "card_commit": "1d5046ec5ebcff8ea021829861ff21a86ccf00c5",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-01_peer_q0127/q0127_check.py",
+  "sha256": "323a29ab2160e45d",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-01_peer_q0127/q0127_check.py",
+  "control": "python3 relays/chat1_2026-12-01_peer_q0127/q0127_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "872a06ba8f9abd95"
+ },
+ "note": "Recomputed in other code (exact in Z[z]/(Phi_5) and over F_5) on parts stated on visible lines, with two readings of masked definitions (P_inv; L and R). No decisive line is checked whole: Z2, Z3 are parts of E2, Z4 of E3, Z1 is in the effect. All hold. Z1 (this seat's addition): over the 21 C in SL(2, F_5) with C^3 = I (C = I included) and all L, with X = C L C^-1, R^-1 = C X C^-1, the 42 bosonic triples (X R^-1 = +C) generate orders at most 6; elementary, since each has L = X = R^-1 = +-C^-1. Z2: the 24 D(a, b) = z^(3ab) X_sh^a Z_cl^b are traceless and orthogonal (norm 5), so span sl_5, and sum to 5 P - I_5, the card's -(I_5 - 5 P_inv) read with P_inv = P, the parity j -> -j (its line is masked; line 67's 2 Pi_+- = I_5 +- P_inv and Q0102's unmasked definition support the reading). Z3: L R with L = [[1, 0], [1, 1]], R = [[1, 1], [0, 1]] (L and R are masked: this seat's convention) fixes no nonzero point and sends exactly the card's (1, 3), (2, 1), (3, 4), (4, 2) to their negatives; exchanged, the line is b = 2a (the plant); convention-free: no fixed point, one antipodal line. Z4: G_r^2 = 5 exactly; G_1 = G_4 = -sqrt 5, G_2 = G_3 = +sqrt 5. Not checked: E1, E4; E2's orbit 24 and ad_C; E3's ratios, Ext^even, split_ok, galois_kskew_ok; the W_+- invariants; the fibre lift's relations (Z1 is at the SL(2, F_5) level); the spinorial count (masked); P-630, P-882; the premises (B2014's code is closed to this seat); controls, float count, seal chain. Each plant alters one input and fails alone; the control exits 1. The relay A105's referee named Z2 to Z4 as checkable. Known before: PEER_Q0102 (same producer: Weil(5, 1) unmasked, P_inv, G_5^2 = 5, the C-equivariant triple); W-P1b and W-A1 (the D's a basis of sl(5), 6Y = (I - 5P)/2, P = rho(-I)); W-A3; PEER_Q0025 (Weil(5, r), Gauss sums); PEER_Q0092 (L, R, C); this seat's P-630 cards (A95, A98); P-882 (PEER_Q0135, V1); PEER_Q0116, Q0054, Q0141; the card via the mask. The card's seat is fam3."
+}
