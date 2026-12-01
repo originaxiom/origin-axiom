@@ -1,0 +1,11 @@
+{
+  "card": "AGY-C102",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_schreier_k4_and_dual_orbits": true,
+    "RPF_3_conjugate_cyclotomic_quartics_and_burnside_mackey": true
+  }
+}
