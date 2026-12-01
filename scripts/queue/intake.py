@@ -81,6 +81,7 @@ RC = _load("record_check_for_intake", HERE / "record_check.py")
 RR = _load("rerun_for_intake", HERE / "rerun.py")
 PN = _load("peer_note_for_intake", HERE / "peer_note.py")
 BK = _load("banking_for_intake", HERE / "banking.py")
+EF = _load("effects_for_intake", HERE / "effects.py")        # main's M103 point 1: the count by effect field
 PEER_HOURS = 72                    # § 9: an offer with no note that holds goes to banking after 72 hours, marked so
 OFFERS = ROOT / "queue" / "OFFERS.json"       # main's offers to peers (main's M79)
 # CHANGED 2026-11-28 (main's M87 A): an offer the round made by the offers tool's rule is read the same way. The pattern as
@@ -499,6 +500,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     entries = entries + new_lines
     done = 0
     refiled = {old for r in cards.values() for old in r["refiles"]}
+    rule4_from = CF.rule4_required_from(record_root)       # main's M103 point 1: when the roadmap's rule 4 landed on main
     for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
         rec = cards[cid]
         if rec["status"] != "FILED":
@@ -510,7 +512,9 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         if text is None:
             _move(rec, "RETURNED_AT_INTAKE", "the card is not at its sealed commit", at)
             continue
-        problems = CF.form_problems(text)
+        # CHANGED 2026-12-01 (main's M103 point 1): rule 4, a card names the joint or row it bears on, asked of a card filed
+        # after it landed. The line as it stood: problems = CF.form_problems(text)
+        problems = CF.form_problems(text, rule4=CF.rule4_applies(rec, rule4_from))
         if "a refile of" in rec["history"][0]["note"] and "does not declare" in rec["history"][0]["note"]:
             problems.append("it refiles a card it does not declare: write 'card id: refiles Q<nnnn>'")
         if problems:
@@ -826,7 +830,15 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     problems = QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) + CU.read_log(log_after)[1]
     if problems:
         return cards, log_after, attached, report + ["the queue would not hold its schema: " + "; ".join(problems[:5])], 1
-    return cards, log_after, attached, report + [next_round(was, cards, report)], 0
+    # ADDED 2026-12-01 (main's M103 point 1): the count by effect field, before the round's last line
+    texts = {cid: _counted_text(qdir, root, rec, cid) for cid, rec in cards.items()}
+    return cards, log_after, attached, report + EF.lines(EF.count(cards, texts)) + [next_round(was, cards, report)], 0
+
+
+def _counted_text(qdir, root, rec, cid):
+    """the card's text for the count: its copy on the queue's branch (main's M101), else the card at its sealed commit"""
+    f = pathlib.Path(qdir, CLAIMS, "%s.md" % cid)
+    return f.read_text(encoding="utf-8") if f.is_file() else _card_text(root, rec)
 
 
 def _script_path(root, rec):

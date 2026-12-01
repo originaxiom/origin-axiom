@@ -6,12 +6,19 @@ over several lines; a line that does not open a field continues the one above. E
 field that does not apply says "none", and only the fields in MAY_BE_NONE may. Four fields are new with the framework
 (§ 9): the card's id, the seat's code, the failing control as a command, and the decisive output lines.
 
-What the form check does not do: it runs nothing and reads nothing of the record. Custody (T4), the rerun and the
-failing control (T5) and the record check (T6) are the intake's later steps.
+What the form check does not do: it runs nothing and reads nothing of the record but the scoreboard's joint codes
+(docs/total_inputs_scoreboard.json; main's M103). Custody (T4), the rerun and the failing control (T5) and the record
+check (T6) are the intake's later steps.
+
+The roadmap's rule 4 (docs/THE_ROADMAP_2026-12-01.md, locked by the author on 2026-12-01; main's M103 point 1): a card
+names the joint or row it bears on, or says none. `touches` is "none" or names at least one code: a joint of the
+scoreboard, an identification row I-<n>, a register row P-<n>, a law-map row, or one of the 19 by name. The intake asks it
+of cards filed after the rule landed on main (rule4_required_from); the command asks it of every card it reads.
 
     python3 scripts/queue/card_form.py CARD.md [CARD.md ...]
 Exit 0 when every card's form holds, 1 when one does not."""
 import importlib.util
+import json
 import pathlib
 import re
 import shlex
@@ -35,7 +42,10 @@ MAY_BE_NONE = ("touches", "identifications", "definitions", "imports", "premises
 SCOPE_PARTS = ("frame", "object", "reach", "hypotheses")
 REACH = ("single", "class", "general")
 KINDS = ("theorem", "computation", "prediction", "identification", "negative")
-EFFECTS = ("removes", "conditions", "adds", "supports", "refutes")
+# CHANGED 2026-12-01 (the roadmap's rule 4, the exit gate; main's M103 point 1): "irreducible" added, for a card that
+# proves a named joint or row irreducible, the gate's second way out beside "removes". The tuple as it stood:
+#     EFFECTS = ("removes", "conditions", "adds", "supports", "refutes")
+EFFECTS = ("removes", "irreducible", "conditions", "adds", "supports", "refutes")
 # the packages a decisive script may depend on: the card's list, and python-flint, sage and GAP (main's change, § 9);
 # their pinned versions are the rerun's (T5)
 # T7b (Review 88's A3): read from ALLOWED_PACKAGES.json, the rerun's own list, so that the two cannot drift apart
@@ -48,6 +58,36 @@ SCOREBOARD = re.compile(r"\b(A0[1-9]|A1[0-2]|F[1-4]|S0[1-3]|LAMBDA)\b", re.I)
 IDENT = re.compile(r"\bI-\d+\b")
 ROW = re.compile(r"\bP-\d+\b")
 LAW_ROW = re.compile(r"\b[A-Z][A-Z-]{3,} \d{1,4}\b")
+# ADDED 2026-12-01 (main's M103 point 1): the joints the roadmap counts, read from the scoreboard's own data, so that a
+# joint the scoreboard adds is read with no edit here: the shared block (S01 to S03) and frames A and C (C01 to C09, which
+# the hand list above did not read, so a card touching C04 alone decided nothing and its effect named no code). Frame B's
+# codes are left out: B01 to B48 are spelled as the arcs B1 to B48 are named ("B12"), and the roadmap counts no frame B.
+# A scoreboard that cannot be read leaves the hand list as it stood.
+SCOREBOARD_FILE = HERE.parents[1] / "docs" / "total_inputs_scoreboard.json"
+JOINT_FRAMES = ("A", "C")
+
+
+def scoreboard_joints(path=SCOREBOARD_FILE):
+    """the joint codes of the scoreboard's shared block and of frames A and C, sorted; () if the file cannot be read"""
+    try:
+        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ()
+    if not isinstance(d, dict):
+        return ()
+    rows = list(d.get("shared_block") or [])
+    for name in JOINT_FRAMES:
+        frame = (d.get("frames") or {}).get(name)
+        rows += list(frame.get("joints") or []) if isinstance(frame, dict) else []
+    ids = {r.get("id") for r in rows if isinstance(r, dict)}
+    return tuple(sorted(i for i in ids if isinstance(i, str) and re.fullmatch(r"[A-Z]{1,2}[0-9]{2}", i)))
+
+
+def joint_pattern(joints):
+    return re.compile(r"\b(%s)\b" % "|".join(map(re.escape, joints)), re.I) if joints else None
+
+
+JOINT = joint_pattern(scoreboard_joints())
 NINETEEN = re.compile(r"\b(masse?s?|mixings?|CKM|PMNS|thetas?|couplings?|Higgs|(weak|Weinberg|mixing|Cabibbo) angles?|"
                       r"Yukawas?|lepton factors?|CP phases?|fine[- ]structure|strong coupling)\b", re.I)
 
@@ -56,6 +96,7 @@ def codes(text):
     """the codes a text names, as one set of normalised names"""
     out = {c.upper() for c in SCOREBOARD.findall(text)} | set(IDENT.findall(text)) | set(ROW.findall(text)) \
         | set(LAW_ROW.findall(text))
+    out |= {c.upper() for c in JOINT.findall(text)} if JOINT else set()          # main's M103 point 1
     out |= {"the 19: " + _singular(m.group(0)) for m in NINETEEN.finditer(text)}
     return out
 
@@ -127,8 +168,41 @@ def read(text):
     return title, fields, bad
 
 
-def form_problems(text):
-    """every way a card's form fails; [] when it holds"""
+def touches_problems(fields):
+    """(the roadmap's rule 4; main's M103 point 1) a card names the joint or row it bears on, or says none"""
+    touches = fields.get("touches", "")
+    if touches.strip().lower() == "none" or codes(touches):
+        return []
+    return ["touches names no joint or row (the roadmap's rule 4): name a joint of the scoreboard (S01 to S03, A01 to "
+            "A12, C01 to C09), an identification row I-<n>, a register row P-<n>, a law-map row or one of the 19, or "
+            "write none"]
+
+
+# ADDED 2026-12-01 (main's M103 point 1): rule 4 is asked of every card filed after it landed on main, and of no card
+# filed before, which was filed under the form as it stood. When it landed is read from main's own history, the
+# first-parent commit that brought the line below, as main's M100 had it for M97, so the runner needs no date by hand.
+RULE4_LINE = "def touches_problems(fields):"
+
+
+def rule4_required_from(record_root):
+    """the time, in the queue's form, at which rule 4 landed on main's first-parent line, or None if it has not"""
+    import subprocess
+    r = subprocess.run(["git", "log", "--first-parent", "--reverse", "--format=%ct", "-S", RULE4_LINE, "HEAD", "--",
+                        "scripts/queue/card_form.py"], cwd=record_root, capture_output=True, text=True)
+    first = (r.stdout.split() or [None])[0] if r.returncode == 0 else None
+    if not first:
+        return None
+    import datetime
+    return datetime.datetime.fromtimestamp(int(first), datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def rule4_applies(rec, since):
+    """true when the card was filed after rule 4 landed (since, from rule4_required_from)"""
+    return bool(since) and bool(rec.get("history")) and rec["history"][0].get("at", "") > since
+
+
+def form_problems(text, rule4=True):
+    """every way a card's form fails; [] when it holds. rule4=False for a card filed before the roadmap's rule 4 landed"""
     title, f, bad = read(text)
     if title is None:
         return bad
@@ -162,6 +236,7 @@ def form_problems(text):
         outside = sorted(codes(f["effect"].split(" — ", 1)[1]) - codes(f["touches"]))
         if outside:
             bad.append("the effect names what the card does not touch: %s" % ", ".join(outside))
+    bad += touches_problems(f) if rule4 else []
     bad += scope_problems(f["scope"])
     m = SCRIPT.match(f["decisive script"])
     if not m:

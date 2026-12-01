@@ -17,9 +17,9 @@ Copy the block below. Keep each field to one or two lines. A field that does not
   unset; never a name>
 - seat, branch, commit: <the seat code>, <the branch>, <the full 40-hex commit>
 - kind: theorem | computation | prediction | identification | negative
-- touches: <codes from docs/TOTAL_INPUTS_SCOREBOARD.md (A01 to A12, F1 to F4, S01 to S03, LAMBDA), identification rows
-  (I-n), register rows (P-n), or one of the 19 parameters by name>
-- effect: removes | conditions | adds | supports | refutes — <on which code>; none when it touches none
+- touches: <codes from docs/TOTAL_INPUTS_SCOREBOARD.md (A01 to A12, C01 to C09, F1 to F4, S01 to S03, LAMBDA),
+  identification rows (I-n), register rows (P-n), or one of the 19 parameters by name; or none>
+- effect: removes | irreducible | conditions | adds | supports | refutes — <on which code>; none when it touches none
 - scope: frame: <the frame>; object: <the object>; reach: single | class | general; hypotheses: <each, or none>
 - identifications: <each "X here is Y there" the claim makes, or the I-n rows; or none>
 - definitions: <the definitions of the objects the claim uses, in words or formulas, so that it can be checked from the
@@ -44,7 +44,12 @@ path's patch T2): the card's id, the seat's code, the decisive lines and the fai
 form with `scripts/queue/card_form.py` before anything else. Only `imports`, `premises on main` and `second computation`
 may say "none" [superseded by the bracket that follows; Review 88]. **[CHANGED 2026-11-26 (T1b, main's M56 and M58):** `scope` and `identifications` added (door rule D1), and `definitions` (main's M60), which may say "none";
 `touches` and `identifications` may say "none", and `effect` too when `touches` does; a card may declare its decisive
-script heavy, which only adds work.**]** The allowed packages gain python-flint, sage and GAP (main's change of § 9; their pinned versions are
+script heavy, which only adds work.**]** **[CHANGED 2026-12-01 (the roadmap's rule 4, docs/THE_ROADMAP_2026-12-01.md;
+main's M103):** a card names the joint or row it bears on, or says none: `touches` is "none" or names at least one code
+(the intake asks it of every card filed after the rule landed on main). The joints are read from the scoreboard's data,
+docs/total_inputs_scoreboard.json (its shared block and frames A and C), so frame C's C01 to C09 are codes. `effect` may
+say "irreducible", for a card that proves a named joint or row irreducible, the roadmap's exit gate's second way beside
+"removes". Each round prints the count by effect field, by seat (`scripts/queue/effects.py`).**]** The allowed packages gain python-flint, sage and GAP (main's change of § 9; their pinned versions are
 the rerun's). [2026-11-27, Review 88: sage and GAP are not pinned (`scripts/queue/ALLOWED_PACKAGES.json` holds them as
 null); a card that needs them is heavy and is rerun on the author's machine.]
 
@@ -54,7 +59,8 @@ null); a card that needs them is heavy and is rerun on the author's machine.]
 banking seats of the draft then take its place, and it is written again.**]**
 
 
-- **Tier A** applies when a card's effect removes, conditions or refutes a scoreboard code or one of the 19.
+- **Tier A** applies when a card's effect removes, conditions or refutes a scoreboard code or one of the 19, or proves it
+  irreducible [2026-12-01, main's M103].
   - Main reproduces the decisive script in a sandbox: the author's ruling of 2026-11-24 allows a sealed,
     dependency-free script to be run there.
   - Main then re-derives the decisive step with its own code.

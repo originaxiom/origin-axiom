@@ -21301,3 +21301,13 @@ landing waited for it. The whole calculation now runs only when the slow checks 
 its first part, in seconds, with the same code, so a change that breaks the calculation is still caught.
 
 0 of 19.
+
+## 2026-12-01 — Each result now says which open choice it bears on, and the queue counts them (S306p)
+
+**What happened.** The roadmap asks every result to name the open choice or row it bears on, or say it bears on none,
+and the record to count results by what they do to those choices. The result form could not name frame C's choices,
+which the roadmap counts, and let a result name none in words that pointed nowhere. It now reads the choices from the
+record's own table, asks a new result to name one or say none, and accepts "proves it cannot be removed" as an effect.
+Each run of the queue prints the count for each seat. Today no result removes a choice or proves one irreducible.
+
+0 of 19.

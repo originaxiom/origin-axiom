@@ -1,5 +1,25 @@
 # Changelog
 
+## S306p THE ROADMAP'S RULE 4 IN THE QUEUE: A CARD NAMES THE JOINT OR ROW IT BEARS ON; THE ROUND COUNTS BY EFFECT FIELD (the framework's thin path; P-885; P-887; main's M103 point 1) (2026-12-01)
+
+- **Found:** the card form already had `touches` and `effect`, but it read the scoreboard's codes from a hand list that
+  lacks frame C's joints, C01 to C09, which the roadmap counts. A card touching C04 alone decided nothing (it went to the
+  peers only), and its effect "removes — C04" named no code, so nothing held it to what it touched. `touches` could also
+  name no code at all: Q0110's says "THE_CHAIN_STATUS row 1". And no word of `effect` said "proves irreducible", the
+  roadmap's exit gate's second way.
+- **Now, the form:** the joints are read from the scoreboard's data, `docs/total_inputs_scoreboard.json` (the shared
+  block and frames A and C), so a joint the scoreboard adds is read with no edit; frame B's codes are left out, being
+  spelled as arcs are ("B12"). `touches` is "none" or names at least one code, asked of every card filed after the rule
+  landed on main (read from main's first-parent history, as M100 did for M97), of none filed before. `effect` may say
+  "irreducible".
+- **Now, the count:** each round prints, before its last line, the count by effect field by seat, the banked cards in
+  brackets, how many of each seat's cards bear on a joint or row, and a line for a seat none of whose cards does, for
+  main to ask the author whether that line of work pauses. `scripts/queue/effects.py --queue-dir DIR` prints the same.
+  Withdrawn cards, cards returned at intake and cards refiled by a counted card are left out.
+- **On the queue today:** 102 cards of 7 seats; conditions 71 (13 banked), supports 20 (5), adds 8 (2), refutes 2 (1),
+  none 1; no card removes a joint or proves one irreducible; every seat has cards that bear on one.
+- **The tests:** `tests/test_queue_rule4_effects.py`, eleven. Each of fifteen changes to the rules fails one.
+
 ## S306p B618'S WHOLE SCAN TO THE SLOW LANE; ITS LOW LEVELS STAY ALWAYS ON (main's M103 point 2) (2026-12-01)
 
 - **Found:** `tests/test_b618_conductor.py` ran B618's whole scan, kappa = 4 to 45, in one subprocess: more than 15
