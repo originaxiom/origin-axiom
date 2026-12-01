@@ -1,0 +1,355 @@
+From 48ecee7398e46cc73339df6205acacfa5a2a916a Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 14:05:13 +0000
+Subject: [PATCH] S306p Review 92's two findings in the queue's code mended:
+ the listener reads the routes as the round does; the refile test says which
+ card (the framework's thin path; P-885; main's M104; R92-1)
+
+The listener keyed main's routes by card itself, so a card routed twice went to its last entry's substitute, where the
+round routes it to neither, and it asked a substitute for a route the round refuses. It now reads the banking seats and
+the routes through the round's own readers (banking.seats, banking.read_routes, which take the fetched text) and keeps a
+route only where banking.route_problems finds nothing. The refile test accepted either card of a loop, so it could not
+fail; it now says which card the rule returns. Three of four new listener tests failed before the mend; each of five
+changes to it fails one, and the two wrong rules for a loop fail the refile test.
+---
+ CHANGELOG.md                            | 18 +++++
+ PROGRESS_LOG.md                         |  8 +++
+ docs/views/CONTEXT_RECOVERY.md          |  2 +-
+ docs/views/THE_SPINE.md                 |  3 +-
+ queue/README.md                         |  5 +-
+ scripts/queue/banking.py                | 16 +++--
+ scripts/seats/listen.py                 | 51 +++++++++++---
+ tests/test_queue_d6_refiles.py          |  9 ++-
+ tests/test_seat_listener_routes_m104.py | 91 +++++++++++++++++++++++++
+ 9 files changed, 182 insertions(+), 21 deletions(-)
+ create mode 100644 tests/test_seat_listener_routes_m104.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index edc0dbd8e..8e1b5fb86 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,23 @@
+ # Changelog
+ 
++## S306p REVIEW 92'S TWO FINDINGS IN THE QUEUE'S CODE MENDED: THE LISTENER READS THE ROUTES AS THE ROUND DOES; THE REFILE TEST SAYS WHICH CARD (the framework's thin path; P-885; main's M104; R92-1) (2026-12-01)
++
++- **Found, the listener (Review 92, confirmed by main):** `scripts/seats/listen.py` keyed main's routes by card itself, so
++  a card routed twice went to its last entry's substitute, where the round's reader routes it to neither. It also asked a
++  substitute for a route the round refuses: one that produced the card, peered it, is named among its premises, or is
++  the other banking seat.
++- **Now:** the listener reads the banking seats and the routes through the round's own readers, `banking.seats` and
++  `banking.read_routes`, which take the fetched text. It keeps a route only where `banking.route_problems` finds nothing,
++  reading the card's text from its copy on the queue's branch (M101). No route holds while the two seats are not both
++  named, as in the round.
++- **Found, the test (Review 92):** `tests/test_queue_d6_refiles.py` accepted either card for a chain of refiles that
++  comes back on itself, so it could not fail. A rule returning the loop's first card passed it.
++- **Now:** the test says which card the rule returns, the last before one would repeat, for a loop of two, a loop of
++  three and a chain that runs into a loop. That rule, and one returning the card before the last, now fail it.
++- **Failing first:** `tests/test_seat_listener_routes_m104.py`, four tests. Three failed on the listener as it stood: it
++  asked the seat as V1 for a card routed twice and for a route the round refuses. The fourth, a route the round holds,
++  passed before and after. Each of five changes to the mend fails one.
++
+ ## S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)
+ 
+ - **`frontier/B2022_review_92_entered_nine_of_nine_plants_caught_the_settlements_the_roadmap_and_the_census_read/`**, its
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 44811def8..643a8e031 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21322,3 +21322,11 @@
+ The review opened late, when the gate refused a push. Its three cold readers caught all nine planted faults. They also
+ found two real faults in the checking code, now with the builder, and a stale count in main's own plan, now corrected.
+ 
++## 2026-12-01 — Two faults the review found in the queue's own tools, mended (S306p)
++
++**What happened.** The review found that each seat's listener read main's instructions for a substitute checker on
++its own, so it could ask a seat to check a result that the queue itself would not give that seat. The listener now reads
++those instructions with the queue's own code and rules. The review also found a test of the queue that would have passed
++whatever answer the code gave; it now checks the one answer the rule gives.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index c2b638e01..eff8651a2 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p REVIEW 92'S TWO FINDINGS IN THE QUEUE'S CODE MENDED: THE LISTENER READS THE ROUTES AS THE ROUND DOES; THE REFILE TEST SAYS WHICH CARD (the framework's thin path; P-885; main's M104; R92-1) (202…”
+ - “S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)”
+ - “S306p Q0118 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)”
+ - “S306p THE ROADMAP'S RULE 4 IN THE QUEUE: A CARD NAMES THE JOINT OR ROW IT BEARS ON; THE ROUND COUNTS BY EFFECT FIELD (the framework's thin path; P-885; P-887; main's M103 point 1) (2026-12-01)”
+@@ -60,7 +61,6 @@
+ - “S306p THE ROADMAP LOCKED BY THE AUTHOR (P-887) (2026-12-01)”
+ - “S306p THE ROADMAP FOR THE AUTHOR TO LOCK: FIVE SEATS AGREED, THEIR AMENDMENTS FOLDED IN (2026-11-30)”
+ - “S306p THE CENSUS FROZEN ON MAIN, SO CENSUS CARDS CAN BE BANKED WITHOUT SNAPPY (P-885) (2026-11-30)”
+-- “S306p NINE SPLITS SETTLED RETURNED: CARDS TO BE MADE DECIDABLE, NONE FOUND WRONG (P-885) (2026-11-30)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 20158037b..849da2f2c 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1592 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1593 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1989,3 +1989,4 @@
+ ## 2026-12-01
+ 
+ - — `test_queue_rule4_effects.py` 
++- — `test_seat_listener_routes_m104.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 76d6ec289..767fe4276 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -129,7 +129,10 @@
+ - is the other banking seat.
+ 
+ A card routed twice is routed by neither. The landing tool derives a routed card with its substitute, and refuses a
+-route the round would refuse. The listener asks the substitute, and not the seat it replaces.
++route the round would refuse. The listener asks the substitute, and not the seat it replaces. [2026-12-01, Review 92;
++main's M104: the listener reads the seats and the routes through the round's own readers, `banking.seats` and
++`banking.read_routes`, and keeps a route only where `banking.route_problems` finds nothing, the card's text read on the
++queue's branch; so a card routed twice asks neither substitute, and a route the round refuses asks no one.]
+ 
+ **`depends` required after M97.** A peer note first sighted after M97 landed on main gives `script.depends`, or it is
+ refused. When M97 landed is read from main's history: the first-parent commit that brought M97's optional `depends`. A
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index 9551c886a..e9d9e6d69 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -124,12 +124,15 @@
+     return bad
+ 
+ 
+-def seats(path=SEATS_FILE):
+-    """{"V1": {"code", "branch"}, "V2": {...}} when both are named; {} while they are not"""
++def seats(path=SEATS_FILE, text=None):
++    """{"V1": {"code", "branch"}, "V2": {...}} when both are named; {} while they are not. `text`, when given, is read in
++    place of the file (main's M104: the listener reads main's file as fetched)"""
+     try:
+-        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
++        d = json.loads(text if text is not None else pathlib.Path(path).read_text(encoding="utf-8"))
+     except (OSError, ValueError):
+         return {}
++    if not isinstance(d, dict):
++        return {}
+     out = {}
+     for v in ("V1", "V2"):
+         s = d.get(v) or {}
+@@ -148,12 +151,13 @@
+ ROUTE_KEYS = ("branch", "card", "code", "replaces", "why")
+ 
+ 
+-def read_routes(path=ROUTES_FILE):
++def read_routes(path=ROUTES_FILE, text=None):
+     """({card id: route}, problems): main's queue/ROUTES.json, its form
+     {"note": ..., "routes": [{"card": <id>, "replaces": "V1" | "V2", "code": <the substitute's code>,
+-                              "branch": <its banking branch>, "why": <text>}]}. A card routed twice is routed by neither"""
++                              "branch": <its banking branch>, "why": <text>}]}. A card routed twice is routed by neither.
++    `text`, when given, is read in place of the file (main's M104: the listener reads main's file as fetched)"""
+     try:
+-        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
++        d = json.loads(text if text is not None else pathlib.Path(path).read_text(encoding="utf-8"))
+     except OSError:
+         return {}, []
+     except ValueError:
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index 8c502cd96..43a839f94 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -315,6 +315,32 @@
+     return out
+ 
+ 
++def _banking():
++    """the round's own banking module, scripts/queue/banking.py of this checkout, loaded by its path (main's M104)"""
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("banking_for_the_listener",
++                                                  pathlib.Path(__file__).resolve().parents[1] / "queue" / "banking.py")
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++def round_banking(seats_text, routes_text, cards, card_text):
++    """(main's M104 point 1) (banking seats, routes) as the round reads them: the seats by banking.seats, the routes by
++    banking.read_routes (a card routed twice is routed by neither), each route kept only where banking.route_problems
++    finds nothing, as the round keeps it; no route holds while the seats are not both named. `card_text(cid)` gives the
++    card's text, or "" """
++    BK = _banking()
++    the_seats = BK.seats(text=seats_text) if seats_text is not None else {}
++    routes = BK.read_routes(text=routes_text)[0] if routes_text is not None else {}
++    held = {}
++    for cid, route in sorted(routes.items()):
++        rec = cards.get(cid)
++        if the_seats and isinstance(rec, dict) and not BK.route_problems(rec, route, card_text(cid) or "", cards, the_seats):
++            held[cid] = route
++    return the_seats, held
++
++
+ def look_queue(seat, cwd, remote, peek):
+     """(status, text, remember) for the queue's part: 0 and what is newly asked, 3 and nothing, 2 and why it could not look"""
+     rc, codes_text, _ = git("show", "%s/main:queue/SEAT_CODES.json" % remote, cwd=cwd)
+@@ -348,18 +374,21 @@
+             entries.append(json.loads(line))
+         except ValueError:
+             pass
++    # CHANGED 2026-12-01 (Review 92; main's M104 point 1): the banking seats and main's routes to a substitute (M100) are
++    # read by the round's own readers, banking.seats and banking.read_routes, and a route is kept only where the round
++    # would not refuse it (banking.route_problems), the card's text read from its copy on the queue's branch (M101). The
++    # routes were keyed by card here, so a card routed twice went to its last entry's substitute, where the round routes it
++    # to neither, and a substitute was asked for a route the round refuses. The lines as they stood:
++    #     banking = json.loads(bk) if rc == 0 else {}
++    #     routes = {r["card"]: r for r in (json.loads(rt).get("routes") or []) if isinstance(r, dict)
++    #               and isinstance(r.get("card"), str)} if rc == 0 else {}
+     rc, bk, _ = git("show", "%s/main:queue/BANKING_SEATS.json" % remote, cwd=cwd)
+-    try:
+-        banking = json.loads(bk) if rc == 0 else {}
+-    except ValueError:
+-        banking = {}
+-    # ADDED 2026-11-29 (main's M100 point 2): main's routes to a substitute banking seat
+-    rc, rt, _ = git("show", "%s/main:queue/ROUTES.json" % remote, cwd=cwd)
+-    try:
+-        routes = {r["card"]: r for r in (json.loads(rt).get("routes") or []) if isinstance(r, dict)
+-                  and isinstance(r.get("card"), str)} if rc == 0 else {}
+-    except (ValueError, AttributeError):
+-        routes = {}
++    rc2, rt, _ = git("show", "%s/main:queue/ROUTES.json" % remote, cwd=cwd)
++
++    def claim(cid):
++        rc3, text, _ = git("show", "%s:queue/claims/%s.md" % (ref, cid), cwd=cwd)
++        return text if rc3 == 0 else ""
++    banking, routes = round_banking(bk if rc == 0 else None, rt if rc2 == 0 else None, cards, claim)
+     asks = queue_asks(cards, entries, code, banking, routes)
+     # main's M87 D: the round's notices that concern the seat
+     rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
+diff --git a/tests/test_queue_d6_refiles.py b/tests/test_queue_d6_refiles.py
+index e311386ad..91ee63d2f 100644
+--- a/tests/test_queue_d6_refiles.py
++++ b/tests/test_queue_d6_refiles.py
+@@ -65,8 +65,15 @@
+     rec, att, report = _round(tmp_path, [_rec("Q0099", "AT_BANKING"), _rec("Q0100", "AT_BANKING", ["Q0099"]),
+                                          _rec("Q0101", "AT_BANKING", ["Q0100"])])
+     assert att["waits_on"] == ["Q0101"] and att["premises_refiled"] == [["Q0099", "Q0101"]], report
++    # CHANGED 2026-12-01 (Review 92; main's M104 point 2): a chain that comes back on itself stops at its last card before
++    # one would repeat, and the test says which. The line as it stood accepted either card of the loop, so it could not
++    # fail: assert RC.refiled_to(loop, "Q0001") in ("Q0001", "Q0002")
+     loop = {"Q0001": {"refiles": ["Q0002"]}, "Q0002": {"refiles": ["Q0001"]}}
+-    assert RC.refiled_to(loop, "Q0001") in ("Q0001", "Q0002")            # a chain that comes back on itself stops
++    assert RC.refiled_to(loop, "Q0001") == "Q0002" and RC.refiled_to(loop, "Q0002") == "Q0001"
++    three = {"Q0001": {"refiles": ["Q0003"]}, "Q0002": {"refiles": ["Q0001"]}, "Q0003": {"refiles": ["Q0002"]}}
++    assert [RC.refiled_to(three, q) for q in ("Q0001", "Q0002", "Q0003")] == ["Q0003", "Q0001", "Q0002"]
++    into = {"Q0001": {"refiles": ["Q0002", "Q0009"]}, "Q0002": {"refiles": ["Q0001"]}}      # a chain that runs into a loop
++    assert RC.refiled_to(into, "Q0009") == "Q0002"
+ 
+ 
+ def test_a_premise_withdrawn_not_refiled_returns_the_card_at_intake_as_before(tmp_path):
+diff --git a/tests/test_seat_listener_routes_m104.py b/tests/test_seat_listener_routes_m104.py
+new file mode 100644
+index 000000000..92db1818b
+--- /dev/null
++++ b/tests/test_seat_listener_routes_m104.py
+@@ -0,0 +1,91 @@
++"""2026-12-01 (Review 92's finding, confirmed by main on the live tree; main's M104 point 1; register row P-885): the
++listener reads main's queue/ROUTES.json through the round's own reader and its refusals.
++
++What failed: scripts/seats/listen.py keyed the routes by card itself, so a card routed twice went to its last entry's
++substitute, where the round's reader (banking.read_routes) routes it to neither; and it asked a substitute for a route
++the round refuses (banking.route_problems: the substitute produced the card, peered it, or is named among the card's
++premises, or is the other banking seat). Each test below failed on the listener as it stood."""
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++T = _load("listener_queue_tests_for_m104", "tests/test_seat_listener_queue.py")
++ME, OTHER = T.ME, T.OTHER                       # seat x's code, a producer's code
++A, B, C = "fam1-v1-unset-07", "fam3-v1-high-07", "fam2-v1-unset-07"
++SEATS = {"note": "", "V1": {"code": A, "branch": "a/banking"}, "V2": {"code": B, "branch": "b/banking"}}
++AT_BANKING = [("FILED", ""), ("REPRODUCED", ""), ("OFFERED", "offered to `%s` on c/peer (queue/OFFERS.json)" % C),
++              ("PEERED", "the peer's note on c/peer at abc1234: reran"), ("AT_BANKING", "to banking after the peer's note")]
++
++
++def _route(card, code, branch, replaces="V1"):
++    return {"card": card, "replaces": replaces, "code": code, "branch": branch, "why": "the seat it replaces cannot reach it"}
++
++
++def _world(tmp_path, routes, cards, claims=None):
++    origin, clone = T._setup(tmp_path)
++    (origin / "queue" / "BANKING_SEATS.json").write_text(json.dumps(SEATS), encoding="utf-8")
++    (origin / "queue" / "ROUTES.json").write_text(json.dumps({"note": "n", "routes": routes}), encoding="utf-8")
++    T._git(origin, "add", "-A")
++    T._git(origin, "commit", "-q", "-m", "seats and routes")
++    T._write_queue(origin, cards)
++    if claims:
++        T._git(origin, "checkout", "-q", "queue")
++        (origin / "queue" / "claims").mkdir(parents=True, exist_ok=True)
++        for cid, text in claims.items():
++            (origin / "queue" / "claims" / ("%s.md" % cid)).write_text(text, encoding="utf-8")
++        T._git(origin, "add", "-A")
++        T._git(origin, "commit", "-q", "-m", "the cards' texts")
++        T._git(origin, "checkout", "-q", "main")
++    return T._listen(clone)
++
++
++def test_a_card_routed_twice_asks_neither_substitute(tmp_path):
++    card = T._card("Q0001", "AT_BANKING", OTHER, AT_BANKING)
++    r = _world(tmp_path, [_route("Q0001", C, "c2/banking"), _route("Q0001", ME, "x/banking")], {"Q0001": card})
++    assert "Q0001 AT_BANKING, you are" not in r.stdout, r.stdout
++
++
++def test_a_route_the_round_refuses_asks_no_substitute(tmp_path):
++    # its substitute peered the card: the PEERED entry names the substitute's branch
++    peered = AT_BANKING[:3] + [("PEERED", "the peer's note on x/banking at abc1234: reran"), AT_BANKING[4]]
++    r = _world(tmp_path / "peered", [_route("Q0002", ME, "x/banking")], {"Q0002": T._card("Q0002", "AT_BANKING", OTHER, peered)})
++    assert "Q0002 AT_BANKING, you are" not in r.stdout, r.stdout
++    # the card is built on the substitute's work: its text on the queue's branch names the substitute's code
++    text = "# CLAIM CARD — a count\n\n- premises on main: B335 and %s's count\n" % ME
++    r = _world(tmp_path / "built", [_route("Q0003", ME, "x/banking")], {"Q0003": T._card("Q0003", "AT_BANKING", OTHER, AT_BANKING)},
++               claims={"Q0003": text})
++    assert "Q0003 AT_BANKING, you are" not in r.stdout, r.stdout
++    # the substitute is the other banking seat
++    r = _world(tmp_path / "other", [_route("Q0004", B, "x/banking")], {"Q0004": T._card("Q0004", "AT_BANKING", OTHER, AT_BANKING)})
++    assert "Q0004 AT_BANKING, you are" not in r.stdout, r.stdout
++
++
++def test_a_route_the_round_holds_asks_its_substitute_in_place_of_the_seat_it_replaces(tmp_path):
++    r = _world(tmp_path, [_route("Q0005", ME, "x/banking")], {"Q0005": T._card("Q0005", "AT_BANKING", OTHER, AT_BANKING)},
++               claims={"Q0005": "# CLAIM CARD — a count\n\n- premises on main: B335\n"})
++    assert "Q0005 AT_BANKING, you are V1: your expectation and seal are asked" in r.stdout, r.stdout
++
++
++def test_the_listener_and_the_round_read_the_same_routes():
++    """the listener's routes are the round's: banking.read_routes, then banking.route_problems"""
++    L, BK = T.L, T.L._banking()
++    routes = json.dumps({"note": "n", "routes": [_route("Q0001", C, "c2/banking"), _route("Q0001", ME, "x/banking"),
++                                                 _route("Q0006", ME, "x/banking"), _route("Q0007", A, "a/banking", "V2")]})
++    cards = {cid: T._card(cid, "AT_BANKING", OTHER, AT_BANKING) for cid in ("Q0001", "Q0006", "Q0007")}
++    seats, held = L.round_banking(json.dumps(SEATS), routes, cards, lambda cid: "")
++    assert seats == BK.seats(text=json.dumps(SEATS)) and set(seats) == {"V1", "V2"}
++    assert set(held) == {"Q0006"}                        # Q0001 routed twice; Q0007's substitute is the other seat
++    assert set(BK.read_routes(text=routes)[0]) == {"Q0006", "Q0007"}
++    assert L.round_banking(None, routes, cards, lambda cid: "") == ({}, {})        # no seats named: no route holds
+-- 
+2.43.0
+

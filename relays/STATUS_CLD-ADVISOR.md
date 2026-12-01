@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M103
-state: M103 sent, two patches on aee35ccb3; waiting on the listener, on /loop (M79 point 4)
-on: M103 point 2: B618's whole scan to OA_SLOW, its low levels always on. Point 1: frame C's joints read as codes, touches names a joint or row (cards filed after it lands), the effect irreducible, the round's count by effect field. Review 92 to open before landing (review-opened at 34)
-needs: nothing to go on; your word on frame B, on a code for the depth, and on keeping the count as a file
+read: M104
+state: M104 sent, one patch on 4c7a48f8f; waiting on the listener, on /loop (M79 point 4)
+on: M103 landed as 1de3d3379 and 543a634ae. M104: the listener reads the seats and routes through banking.seats, read_routes and route_problems; the refile test names the card a loop returns
+needs: nothing to go on; your word on frame B, a code for the depth, and the count as a file (M103)
 next push: what you ask next
 
 # cld-advisor — status
