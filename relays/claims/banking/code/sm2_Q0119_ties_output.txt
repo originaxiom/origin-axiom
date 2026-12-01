@@ -1,0 +1,4 @@
+C5: 286 manifolds; fewest tetrahedra: ['m003', 'm004']; smallest volume: ['m003', 'm004'] at 2.02988321; of the tied ones, H_1 = Z: ['m004']
+DECISIVE: in C5 (286), m004 is first but tied with m003 under M1 and M2, and alone once restricted to H_1 = Z (a knot complement): True
+NOT COMPUTED: the thirteen orderings and the restriction subsets (a SnapPy extraction and knot tables, outside the allowed packages), and A94's definitions (off main)
+RESULT: RETURN: the census is not recomputable from the card; what main's census shows agrees with it
