@@ -1,0 +1,10 @@
+DECISIVE: D0 import pinned True; chi {'m004': 0, 'm015': 0, 's447': 0}: True
+DECISIVE: D1 P_+ (det 1) True, P_- (det -1) True: True
+DECISIVE: D2 omega_3 = I True; dim A(Pauli) 0; Clifford relations True; gamma_5 in A, squared I True; dim A(gamma) 1, after conjugation 1: True
+DECISIVE: D3 det(g X g^H) = |det g|^2 det X True; det X the form True; omega a root True; commutant 1, traceless 0: True
+DECISIVE: D4 relations True; eta kept True; independent True; trace cyclic True; skew-Hermitian norm True; [K_1, K_2] = -J_3 and [J_3, K_1] = K_2 True: True
+DECISIVE: D5 positive roots 36, 120; adjoint 2J_3 even True; 27 weights 27, 2J_3 even True; A_2 True, orthogonal True; 27 bi-weights even True; n_00 8: True
+DECISIVE: D6 per eps (Ricci form, first integral, unwarped never Einstein, cone) {1: (True, True, True, True), -1: (True, True, True, True)}; branches [False, True, True, True]; no real solution for eps = 1, Lambda = 0 and > 0 [True, True]; cells 3: False
+  relators equal to the card's strings: {'m004': True, 'm015': True, 's447': True}
+  e_6 bi-weight multiplicities (Cartan at (0, 0)): [((-4, 0), 1), ((-2, -2), 6), ((-2, 0), 8), ((-2, 2), 6), ((0, -4), 1), ((0, -2), 8), ((0, 0), 18), ((0, 2), 8), ((0, 4), 1), ((2, -2), 6), ((2, 0), 8), ((2, 2), 6), ((4, 0), 1)]
+VERDICT: D0 to D6 hold: False

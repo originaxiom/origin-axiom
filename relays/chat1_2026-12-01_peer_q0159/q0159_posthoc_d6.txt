@@ -1,0 +1,4 @@
+0 0 | 0 | [0]
+1 -(sinh(2*s*tau)*tanh(s*tau) - cosh(2*s*tau) + 1)/(2*x3**2) | 0 | [0.e-165]
+2 -(sinh(2*s*tau)*tanh(s*tau) - cosh(2*s*tau) + 1)/(2*x3**2) | 0 | [0.e-165]
+3 -(sinh(2*s*tau)*tanh(s*tau) - cosh(2*s*tau) + 1)/(2*x3**2) | 0 | [0.e-165]
