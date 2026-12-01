@@ -48,6 +48,12 @@ WHAT THIS SEAT KNEW BEFORE: PEER_Q0047 (note, scripts, outputs); the card via th
 the mass ratios (W-L1); nothing here uses them.
 
 Decisive lines print booleans, counts and exact values only.
+
+RUNS. Run 1 (outputs q0140_run1_*.txt) printed the verdict False on C3 alone: this script's tau came out in the lower
+half-plane for all 12 (m004's -2 sqrt(3) i, m003's 1/2 - i sqrt(3)/2), the derivative ratio giving -tau under SnapPy's
+orientation of the meridian and longitude; the reduction and the gaps are unchanged by tau -> -tau (gap 0 for m003
+and m004, above 1/100 for all 10 others in run 1). Run 2 adds one line, tau -> -tau when Im tau < 0, which puts tau
+where the condition's reduction (to |Re| <= 1/2, |tau| >= 1) assumes it; nothing else changed.
 """
 import hashlib
 import json
@@ -127,6 +133,8 @@ def cusp_tau(m, z, plant=None):
     gm = grad_row(eqs[n], z)
     gl = [I * x for x in gm] if plant == "C3" else grad_row(eqs[n + 1], z)
     tau = sum(gl[j] * delta[j] for j in range(n)) / sum(gm[j] * delta[j] for j in range(n))
+    if tau.imag < 0:  # run 2: the ratio comes out as -tau with SnapPy's orientation of the curves; the same torus
+        tau = -tau
     rank_ok = svs[0] < mp.mpf(10) ** -140 and (n == 1 or svs[1] > mp.mpf(10) ** -10)
     return tau, rank_ok
 
