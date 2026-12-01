@@ -1,0 +1,39 @@
+{
+  "card": "Q0119",
+  "card_commit": "d4f4c82947e61fcf3401bae1228f2c39d78c7447",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0119/verify_q0119.py",
+    "sha256": "e6dd14adad95a09d",
+    "run_as": "python3 relays/claims/peer/peer_q0119/verify_q0119.py",
+    "control": "python3 relays/claims/peer/peer_q0119/verify_q0119.py --control",
+    "depends": [
+      "the standard library",
+      "numpy"
+    ]
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "105603fe5d07382d"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "note": "Independent zero-shared-code re-derivation of Q0119 (A94 Row 1 census) in stdlib + numpy (zero SnapPy at runtime, zero Sage, zero RNG, 0.69s; planted-fault control catches all 6 faults K1-K5 and M4 with exit 1 and zero stderr). Computes D1 (primitive substitutions on 2 and 3 letters), D2 (primitive non-negative 2x2 and 3x3 integer matrices up to PF phi^2 + 0.05), D4 (once-punctured torus bundles + computed Sigma_2 root of t^4-t^3-t^2-t+1 and S_(0,4) minimum), and D5 (SL(2,Z) S/T words) live from scratch, and combines them with our independently extracted SnapPy 3.3.2 dataset own_census_v1.json (SHA-256 bbd4d4d0e84b3571: 415 C5 manifolds, 29 CensusKnots <= 5 tets, 286 M7 exceptional-slope counts, 2,008 bundles, all 2,977 knots to 12 crossings with independent Crowell-Fox sparse Laurent Alexander polynomials and 7 non-hyperbolic torus knots, and full-history 150453c4d dating scan confirming the single oldest root 517783f2 holds m004 and the first matches so all five restrictions date after). Independently reproduces all 16 decisive lines of Q0119: M4 and M8 first-and-alone with built-ins only; D1 and D2 rescued by orientable or knot complement; D4, M1, M2, M3, M5 rescued by knot complement; D5 rescued by (orientable, knot complement) or (orientable, the sign); M6 rescued by (orientable, knot complement); D3 and M7 unrescued under all 32 subsets; K1-K5 all True. Extension inside verify_q0119.py: independent exact quadratic-field gluing/trace-integrality verification of M6 confirms the exact 8-member |d_K| = 3 arithmetic tie class (m003, m004, m202, m203, m206, m207, m410, m412) in C5 without SageMath, with m004 the unique knot complement in S^3. 0 of 19."
+}

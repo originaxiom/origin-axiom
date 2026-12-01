@@ -1,0 +1,28 @@
+{
+  "card": "Q0136",
+  "card_commit": "6e86d93141cac8c8ebc7ea3d5da7d1b4f808a049",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0136/verify_q0136.py",
+    "sha256": "dfb316623e6e3801",
+    "run_as": "python3 relays/claims/peer/peer_q0136/verify_q0136.py",
+    "control": "python3 relays/claims/peer/peer_q0136/verify_q0136.py --control",
+    "depends": [
+      "the standard library",
+      "sympy"
+    ]
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "949186b77a80db12"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "note": "Independent zero-shared-code pure-symbolic re-derivation in stdlib + sympy (zero numpy, zero RNG, zero AST float literals, 2.90s; planted-fault control exits 1 with zero stderr across all three parts B1-B3). Confirms all 5 decisive lines of Q0136: (B1) T_1..T_8 preserve I = x^2 + y^2 + z^2 - 2xyz - 1, fix (1,1,1), and have exact characteristic polynomial (mu + 1)(mu^2 - (m^2 + 2) mu + 1) giving y in {0, -2, +2}; (B2) T_1's six-cycle at (0, 0, sqrt(1 + V)) keeps exact eigenvalue 1 with mu(0) = 9 + 4 sqrt(5) = phi^6 and increases with V; (B3) independent symbolic construction of the 3x3 matrix Y_ab = sum (B_a^T eps S B_b)_ij M_ij and exact Fraction tropical evaluation across all 41 distinct B1785 slopes (exponents.json SHA-256 541552c89269f6bc) reproduces 246/246 m2/m3 closed-form identities and matches the exact 41-slope exponent table SHA-256 9c5c923a8c04d8ea bit-for-bit. Extensions inside verify_q0136.py: (i) proves B1 symbolically for ALL integers m >= 1 via U_n(1) = n + 1 and U_n'(1) = n(n+1)(n+2)/3; (ii) proves B2's exact symbolic trace polynomial P(V) = 16 V^2 + 32 V + 18 = 16(V + 1)^2 + 2, establishing analytic strict monotonicity of mu(V) across the entire half-line V in [0, infinity). 0 of 19."
+}
