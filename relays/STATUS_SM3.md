@@ -1,7 +1,7 @@
 seat: sm3
 read: M5
 state: banking
-on: Q0123 (M5's eleven: verdicts opened Q0113 (VERIFIED), Q0114, Q0116, Q0117, Q0121; sealed Q0122; to come Q0123, Q0127, Q0128, Q0135, Q0146)
+on: Q0128 (M5's eleven: verdicts opened Q0113 (VERIFIED), Q0114 (VERIFIED), Q0116 (SPLIT), Q0117 (VERIFIED), Q0121; sealed Q0122, Q0123, Q0127; to come Q0128, Q0135, Q0146). Note: Q0127's seal was committed before Q0123's (a long computation ran for Q0123); both were sealed before either verdict was opened.
 needs: nothing
 next push: each expectation and seal as it is made; each verdict once the queue sights both seals
 
