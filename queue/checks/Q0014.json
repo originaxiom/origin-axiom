@@ -178,17 +178,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 15 with hash 654a5ce411ffcdc0; the card says 15 with c5e6ba1b9550ae21"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 15 with hash 654a5ce411ffcdc0; the card says 15 with c5e6ba1b9550ae21"
-    ],
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "acd9d48795f7974b30c97c3ad4046c392d47cec9",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -199,12 +195,30 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 2.2,
-    "output_sha256": "4730d9b70090f7fd",
+    "seconds": 1.7,
+    "output_sha256": "5b3074aa9c4d958f",
     "decisive": {
      "lines": 15,
-     "sha256": "654a5ce411ffcdc0"
-    }
+     "sha256": "b553d037bc26163d"
+    },
+    "decisive_lines": [
+     "DECISIVE: M0 F_1(1/x) = 1/x on 20 points, worst difference 1e-14",
+     "DECISIVE: s = 0.00: lambda_1 2.000000 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.0500; h positive True, strictly decreasing False, constant to 1e-10; the next three moduli at M = 300 ['0.9999', '0.9997', '0.9992']; as recorded True",
+     "DECISIVE: s = 0.10: lambda_1 1.848487 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.0546; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9997', '0.9993']; as recorded True",
+     "DECISIVE: s = 0.20: lambda_1 1.710186 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.0601; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9993']; as recorded True",
+     "DECISIVE: s = 0.30: lambda_1 1.584087 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.0667; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9994']; as recorded True",
+     "DECISIVE: s = 0.40: lambda_1 1.469311 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.0749; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9994']; as recorded True",
+     "DECISIVE: s = 0.50: lambda_1 1.365112 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.0855; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9995']; as recorded True",
+     "DECISIVE: s = 0.60: lambda_1 1.270911 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.0998; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9995']; as recorded True",
+     "DECISIVE: s = 0.70: lambda_1 1.186353 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.1204; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9995']; as recorded True",
+     "DECISIVE: s = 0.80: lambda_1 1.111484 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.1539; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9994']; as recorded True",
+     "DECISIVE: s = 0.90: lambda_1 1.047292 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.2215; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9994']; as recorded True",
+     "DECISIVE: s = 0.95: lambda_1 1.020343 (M = 100, 200 against 300 within 1e-9), mass on [0, 0.05] 0.2968; h positive True, strictly decreasing True; the next three moduli at M = 300 ['1.0000', '0.9998', '0.9994']; as recorded True",
+     "DECISIVE: M3 lambda_1 strictly decreasing, mass strictly increasing (True, True)",
+     "DECISIVE: M1 s = 0.25: words 131070 and 262142; Z_18 / Z_17 = 1.645784 against lambda_1 1.645669, relative difference 6.99e-05",
+     "DECISIVE: M1 s = 0.50: words 131070 and 262142; Z_18 / Z_17 = 1.365969 against lambda_1 1.365112, relative difference 6.28e-04"
+    ],
+    "control_exit": 1
    },
    "key": [
     "8b0f733afcf125d3cb007e04fcdb16c3fa2a0a7c",
@@ -212,17 +226,32 @@
     "2db5b4c5e90b63e05704035ee0d7ca117c8c52ab",
     "2026-11-28T17:29:28Z",
     "sandbox",
-    "0198b0cec783267d80f9bfb7dad80ff47f785118"
+    "5df06f78f80bc25d2ba7e75beb52f1ce910b6189"
    ],
    "corrected": {
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "commit": "acd9d48795f7974b30c97c3ad4046c392d47cec9",
     "script": {
      "path": "relays/claims/banking/q0014_own.py",
-     "sha256": "581da31b1dd41d23",
+     "sha256": "d9165627b68e634a",
      "run_as": "python3 relays/claims/banking/q0014_own.py",
      "control": "python3 relays/claims/banking/q0014_own.py --plant-second"
     },
-    "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 15 lines hashing 654a5ce411ffcdc0 (the sealed verdict declares c5e6ba1b9550ae21, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+    "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with residuals printed as bounds in place of their machine digits. Bounds the sealed script tests: line M0's worst difference as 1e-14 and the s = 0 line's constancy of h as 1e-10. On each s line the spread of lambda_1 between M = 100, 200 and 300, printed (up to 3e-10, at s = 0.95, in the sealed run here) but not tested by the sealed script, is printed as the bound 1e-9, which the new script tests (M107). Nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 1: 1.8e-15 below 1e-14",
+     "line 2: 5e-15 below 1e-9",
+     "line 2: 2e-14 below 1e-10",
+     "line 3: 4e-15 below 1e-9",
+     "line 4: 7e-15 below 1e-9",
+     "line 5: 1e-14 below 1e-9",
+     "line 6: 7e-15 below 1e-9",
+     "line 7: 2e-15 below 1e-9",
+     "line 8: 9e-15 below 1e-9",
+     "line 9: 1e-14 below 1e-9",
+     "line 10: 8e-15 below 1e-9",
+     "line 11: 3e-12 below 1e-9",
+     "line 12: 3e-10 below 1e-9"
+    ]
    }
   },
   "V2": {

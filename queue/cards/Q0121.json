@@ -5,7 +5,7 @@
  "commit": "9128408f22a7486872d2ccbfbe5284bc403b24cc",
  "card_path": "relays/claims/CLAIM_2026-11-29_B2016_main_refile.md",
  "title": "B2016: the whole's small group with the same six moves, on the cosets of every class of its subgroups (45 at mod 27, 100 at mod 81), halves in the whole's form on 4 and 8 of them, the whole's own orbit among them; so the halving is a proper",
- "status": "SPLIT",
+ "status": "WITHDRAWN",
  "deciding": true,
  "heavy": true,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-01T19:12:06Z",
+   "status": "WITHDRAWN",
+   "by": "fam1-v1-unset-01",
+   "note": "withdrawn by its own seat in relays/claims/WITHDRAW_Q0121.json on main at c2746051b: withdrawn by main, its own seat: the returning banking seat at Q0121's banking found that W, the sectors, p_neutral, d and S were given only by reference to B2002 and B2016's scripts, and main holds its own cards to the rule it applies to the seats' (K4). Refiled with them written into the definitions: relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md."
   }
  ],
  "claim_sha256": "e668a127bbe575407d2efc114016912921fccb2d1412afc9b22890d7b5aadd7b"

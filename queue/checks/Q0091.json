@@ -173,17 +173,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 9 with hash 5beec8f05653feac; the card says 9 with 7c262e294dd2d4d9"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 9 with hash 5beec8f05653feac; the card says 9 with 7c262e294dd2d4d9"
-    ],
-    "commit": "f374215882f0d3323e837f1f7c5c8a9926d086d8",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "acd9d48795f7974b30c97c3ad4046c392d47cec9",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -194,12 +190,24 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 7.5,
-    "output_sha256": "1949d27e855cdfa4",
+    "seconds": 6.5,
+    "output_sha256": "042d862ac401c497",
     "decisive": {
      "lines": 9,
-     "sha256": "5beec8f05653feac"
-    }
+     "sha256": "9a42bd70262f6124"
+    },
+    "decisive_lines": [
+     "DECISIVE: G g_C; g_C^3; W_+ W_- = W_- W_+; W_+ W_- = 3 I + S_6; W_+^* = W_-; traces of S_6's summands (((-1, -1), (1, 0)), ((1, 0), (0, 1)), True, True, True, [3])",
+     "DECISIVE: R Weil_{N,1}: ||rho(g_C)^3 - I||, (d_0, d_1, d_2) for N = 3, 5, 9, 15 {3: ('1e-9', [1, 2, 0]), 5: ('1e-9', [1, 2, 2]), 9: ('1e-9', [3, 4, 2]), 15: ('1e-9', [5, 6, 4])}",
+     "DECISIVE: K O_27 (x) Weil_N: ||[W_+cpl, W_-cpl]||_F for N = 3, 5, 9, 15 (C_joint with matched rho) {3: '1e-12', 5: '1e-12', 9: '1e-12', 15: '1e-12'}",
+     "DECISIVE: K the card's mismatched pairing P_C (x) rho(-L R^-1): ||[W_+cpl, W_-cpl]||_F for N = 3, 5, 9, 15; the least above 50 ({3: '58.7878', 5: '68.1910', 9: '101.8234', 15: '132.7027'}, True)",
+     "DECISIVE: K dim H_1 - dim H_2 on the sisters (3,3,3), (3,3,12), (3,3,15) at N = 3 and at N = 15; |Fix(C_perm)| on each; at N = 5, 9 ([6, 6, 0], [6, 6, 0], [3, 3, 0], [0, 0, 0], [6, 6, 0])",
+     "DECISIVE: K spec(W_6cpl | H_1) == spec(W_6cpl | H_2) at N = 3 for (3,3,3) and (3,3,15) [False, True]",
+     "DECISIVE: F O_27, O_81 (x) Weil_3: (dimension, Hermitian defect, eigenvalues with ||ev| - 6| < 1e-9, max |ev|); max |ev|^2 at 27 ({27: (216, '1e-12', 0, '5.291503'), 81: (1944, '1e-12', 0, '5.919044')}, '28.00000000000')",
+     "DECISIVE: F O_243 (x) Weil_3: dimension; ||J J^dag - I||, ||J W_243 - W_81 J||, Hermitian defect; on ker J_pull the largest and smallest eigenvalues, the largest modulus; below max81 - 0.24 (17496, '1e-12', '1e-12', '1e-12', '5.67209', '-5.67209', '5.67209', True)",
+     "DECISIVE: H |G_27|; G_27 / H for H = {1}, <L>, <LR>, <C>: (H, cosets, |Fix(C)|, dim H_1 - dim H_2, 2 |Fix(C)|) (216, [('{1}', 216, 0, 0, 0), ('<L>', 18, 0, 0, 0), ('<LR>', 72, 0, 0, 0), ('<C>', 72, 3, 6, 6)])"
+    ],
+    "control_exit": 1
    },
    "key": [
     "0c602f07c7e4b3dd2995fd9c707dfe460b74813b",
@@ -207,8 +215,33 @@
     "7af3be68c3743e9156e6edfdd4d23ebb7c213d97",
     "2026-11-29T12:06:52Z",
     "sandbox",
-    null
-   ]
+    "a1c25c7b19dcd8e15f32f084427967d035b3c189"
+   ],
+   "corrected": {
+    "commit": "acd9d48795f7974b30c97c3ad4046c392d47cec9",
+    "script": {
+     "path": "relays/claims/banking/q0091_own.py",
+     "sha256": "78ddacb554293630",
+     "run_as": "python3 relays/claims/banking/q0091_own.py",
+     "control": "python3 relays/claims/banking/q0091_own.py --plant-mismatch"
+    },
+    "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with residuals printed as bounds in place of their machine digits. Bounds the sealed script tests: line R's ||rho(g_C)^3 - I|| as 1e-9; line K's commutator norms as 1e-12; the second F line's ||J J^dag - I||, ||J W_243 - W_81 J|| and Hermitian defect as 1e-12. The first F line's Hermitian defects on O_27 and O_81, printed (2.0e-15 in the sealed run here) but not tested by the sealed script, are printed as the bound 1e-12, which the new script tests (M107). Nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 2: 2e-15 below 1e-9",
+     "line 2: 1e-15 below 1e-9",
+     "line 2: 7e-15 below 1e-9",
+     "line 2: 1e-14 below 1e-9",
+     "line 3: 6.28e-14 below 1e-12",
+     "line 3: 5.61e-14 below 1e-12",
+     "line 3: 3.01e-13 below 1e-12",
+     "line 3: 8.02e-13 below 1e-12",
+     "line 7: 2.0e-15 below 1e-12",
+     "line 7: 2.0e-15 below 1e-12",
+     "line 8: 2.2e-16 below 1e-12",
+     "line 8: 5.6e-17 below 1e-12",
+     "line 8: 2.0e-15 below 1e-12"
+    ]
+   }
   },
   "V2": {
    "ok": false,

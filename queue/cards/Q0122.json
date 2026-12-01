@@ -5,7 +5,7 @@
  "commit": "0b430524539791f15bf3e9e6ff387f2574b1f868",
  "card_path": "relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md",
  "title": "m003 spinor-Hejhal control validates P-330's instrument via frozen collocation matrices (0 kernel, 4 certified [-5, 5] eigenvalues, P-540 sister spin-swap) and refutes m004 Dirac-Laplace coincidences at 6.49e-3",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-01T19:12:06Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 520376cc1: RETURNED: the returning verdict's point holds in part. One of the card's decisive statements, frozen_mats_28_svd, is a check on the producer's own frozen matrices, which no banking seat may use (K2); the accepting seat did not use them either. The accepting seat built its own collocation from the card's definitions and found the kernel at lambda = 0 and the four eigenvalues of (m003, rho_1) within 1e-7 of the card's, so nothing in the result is found wrong. Refile with the spectra themselves as the decisive statements in place of the frozen matrices' check, and with the pullback rule (the reduction words or the fundamental domain) written into the definitions."
   }
  ],
  "claim_sha256": "c85c34ea81c09febea920d6ba5fef2ca497bc1b687311db61d97d873d7b97c24"

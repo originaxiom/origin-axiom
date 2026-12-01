@@ -201,17 +201,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the seat's own run: the decisive lines are 5 with hash ee67af6e94797268; the card says 5 with cd286d345aae6576"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 5 with hash ee67af6e94797268; the card says 5 with cd286d345aae6576"
-    ],
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -222,12 +218,20 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 16.1,
-    "output_sha256": "4bb90dcc33640d5f",
+    "seconds": 12.4,
+    "output_sha256": "bb74c5e1239760ed",
     "decisive": {
      "lines": 5,
-     "sha256": "ee67af6e94797268"
-    }
+     "sha256": "6ce4e6ff59a51e19"
+    },
+    "decisive_lines": [
+     "DECISIVE: G O_81 points; |G_81|; |<L^2, R^2>|, abelian, normal; L^18 (3,3,3) mod 81; the honeycomb map a bijection onto O_81; the four transition rules (648, 1944, 324, True, True, (3, 78, 78), True, True)",
+     "DECISIVE: B det(mu I - W_+^2(phi)) equal to (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2 symbolically; sqrt(w_9 + sqrt(w_9^2 - 4)); sqrt(max |mu|) of the shell at phi = pi/9 (True, '1.915298165', '1.915298165')",
+     "DECISIVE: B the six wavevectors' sign under (a, b) -> (a + 9, b + 9) (the card calls all six odd); odd ones; L + R on O_81: the eigenvalue modulus nearest 1.915298165 and its distance; the largest modulus ([-1, 1, -1, -1.0, 1.0, -1.0], 4, '1.915298165', '1e-8', '2.000000')",
+     "DECISIVE: Q V_3 = 0 mod 3 on {1, 2}^3; O_243 classes under the normal closure of (LR)^3 and (R^-1 L)^3; dilation by 28 on O_243 and commuting with L, R; cosets; L + R on the omega^q-twisted functions, q = 1, 2: (largest singular value, largest eigenvalue modulus) (True, 648, True, 1944, {1: ('2.0000000', '1.5218737'), 2: ('2.0000000', '1.5218737')})",
+     "DECISIVE: M the rotation-averaged S_cov diagonal in C's Fourier basis; neutral / charged in s = x + y + z; its limit; real circulants' largest |q = 1| - |q = 2| over 5 draws; H_chiral at (3,3,3): its C-sector eigenvalues (True, '2*(2*s + 3)/(s + 6)', '4', '1e-12', ['66', '7*sqrt(3) + 30', '30 - 7*sqrt(3)'])"
+    ],
+    "control_exit": 1
    },
    "key": [
     "2f39ecb1e045721e4e5a0e4b02362399f6e40616",
@@ -235,17 +239,21 @@
     "b2b0f3e2dc347673ccd2ba35da8d5c03942e9212",
     "2026-11-29T10:30:02Z",
     "sandbox",
-    "fc6bf6a30cb09120f5b0a8ea3a30c4c19f68fd49"
+    "b878dafb7b94fcedb850d62bd9f0e088b304535d"
    ],
    "corrected": {
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "script": {
      "path": "relays/claims/banking/q0081_own.py",
-     "sha256": "d49a9b6b27a15570",
+     "sha256": "179c5bab045a5161",
      "run_as": "python3 relays/claims/banking/q0081_own.py",
      "control": "python3 relays/claims/banking/q0081_own.py --plant-weight"
     },
-    "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 5 lines hashing ee67af6e94797268 (the sealed verdict declares cd286d345aae6576, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+    "reason": "residual-bound correction (main's M105): the new script is the sealed script with two residuals printed as the bounds the sealed script tests in place of their machine digits: line B's distance of the nearest eigenvalue modulus from 1.915298165 as 1e-8, and line M's largest |q = 1| - |q = 2| over the five circulants as 1e-12; nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 3: 2.2e-15 below 1e-8",
+     "line 5: 0.0e+00 below 1e-12"
+    ]
    }
   },
   "V2": {

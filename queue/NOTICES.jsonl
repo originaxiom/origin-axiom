@@ -1294,3 +1294,27 @@
 {"at": "2026-12-01T18:32:29Z", "branch": null, "card": "Q0146", "text": "Q0146 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
 {"at": "2026-12-01T18:32:29Z", "branch": null, "card": "Q0151", "text": "Q0151 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-01T18:32:29Z", "branch": null, "card": "Q0146", "text": "Q0146 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0166", "text": "Q0166: origin/main relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md (found on its branch; refiles Q0006, Q0121)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0006", "text": "Q0006 is refiled by Q0166, and is not taken further"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0121", "text": "Q0121 is refiled by Q0166, and is not taken further"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0167", "text": "Q0167: origin/agy-002/verify relays/claims/CLAIM_2026-12-01_a2_metaplectic_spin_tower_single_tick_refiled.md (found on its branch; refiles Q0116)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0116", "text": "Q0116 is refiled by Q0167, and is not taken further"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0007", "text": "Q0007 waits on Q0166 (D6)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0017", "text": "Q0017 waits on Q0007, Q0166 (D6)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0104", "text": "Q0104 waits on Q0007, Q0166 (D6)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0162", "text": "Q0162 RETURNED_AT_INTAKE (D6: its premise Q0119 ended RETURNED)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0166", "text": "Q0166 HEAVY, waits for the author's machine: no queue/heavy/Q0166.json on main yet"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0167", "text": "Q0167 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0167", "text": "Q0167 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0014", "text": "Q0014 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0015", "text": "Q0015 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0057", "text": "Q0057 at banking: V2: the seat's own run: the decisive lines are 2 with hash 75ff4f3a40ca1dcb; the card says 2 with 228c514fd54f1882"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0081", "text": "Q0081 at banking: V2: the seat's own run: the decisive lines are 4 with hash c043b86217386d3c; the card says 4 with 3dc553083a5e26c1"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0085", "text": "Q0085 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0091", "text": "Q0091 at banking: V2: the seat's own run: the decisive lines are 6 with hash e0acaaeef5cda238; the card says 6 with 49278ebd4d4eb79a"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0098", "text": "Q0098 at banking: V2: the seat's own run: the decisive lines are 2 with hash 264ee96e265bf255; the card says 2 with a31c69164ee5b8a0"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0099", "text": "Q0099 at banking: V1: the seat's own run: the decisive lines are 4 with hash 522aec8e4725788f; the card says 4 with aa6211756752f31b; read as a residual-bound correction (main's M105), the sealed script cannot be rerun on the runner to compare with: the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback; V2: the seat's own run: the decisive lines are 5 with hash a0df2a759f06efb4; the card says 5 with 75816dcc3fb2c1fb"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0121", "text": "Q0121 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0121.json on main at c2746051b)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0116", "text": "Q0116 RETURNED (settled by main in queue/SETTLEMENTS.json at 520376cc1)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0122", "text": "Q0122 RETURNED (settled by main in queue/SETTLEMENTS.json at 520376cc1)"}
+{"at": "2026-12-01T19:12:06Z", "branch": null, "card": "Q0128", "text": "Q0128 RETURNED (settled by main in queue/SETTLEMENTS.json at 520376cc1)"}

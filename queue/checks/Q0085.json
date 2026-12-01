@@ -176,17 +176,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 5 with hash 3f86df1b4ca29b78; the card says 5 with d38b85a86fcadfb6"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 5 with hash 3f86df1b4ca29b78; the card says 5 with d38b85a86fcadfb6"
-    ],
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -197,12 +193,20 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 5.8,
-    "output_sha256": "60482263e7c312ac",
+    "seconds": 4.0,
+    "output_sha256": "746daa4f05f52072",
     "decisive": {
      "lines": 5,
-     "sha256": "3f86df1b4ca29b78"
-    }
+     "sha256": "d825861671493013"
+    },
+    "decisive_lines": [
+     "DECISIVE: Q (1/2) e*^T G e*, (1/2) e'*^T G' e'*; 2 u^2 = 4 mod 15 (units), mod 23; reduced forms for D = 3, 7, 11, 19, 15, 23; u^2 = 1 mod 15; M_{p_2}^T G M_{p_2} = 2 G'; M_{p_2}^-1 e* = e'* ('4/15', '2/15', [], [5, 18], [1, 1, 1, 1, 2, 3], [1, 4, 11, 14], True, True)",
+     "DECISIVE: T ranks of the 3 x 5 theta matrices at tau(p_2) for (L_15, L'_15), each with its own dual generator; with e'* for both (the card's literal series); ranks of E_{p_2}, O_{p_2} ([3, 2], [3, 2], 2, 2)",
+     "DECISIVE: P the homogeneous pair: max ||[P_flip, H_k]||; |det_CP| (50 digits) ('9.65e-51', '0')",
+     "DECISIVE: J the Jacobi-Heisenberg pair at tau(p_2): det_CP, J; under the reflection; at tau(bar p_2) with conj Z_3: det_CP, J, and J(p_2) + J(bar p_2); the Haar drift over 10 scramblings ('-0.006211197+1e-12i', '0.002428374', '-0.006211197', '0.002428374', '0.006211197', '-0.002428374', '1e-12', '1e-13')",
+     "DECISIVE: E so(13), so(3), (13, 3) on S_16^+: (generators, Casimir, its deviation from scalar); |D_8 roots|, |S_16^+|, total; triples (s_1, s_2) with s_1 + s_2 a D_8 root ([(78, '19.500000000000', 0.0), (3, '0.750000000000', 0.0), (39, '9.750000000000', 0.0)], 112, 128, 240, 3584)"
+    ],
+    "control_exit": 1
    },
    "key": [
     "4cfcf380dc27898438524048bc2d3ee418193289",
@@ -210,17 +214,22 @@
     "b06461d67205642b5c6b512c0da3b8756d749a19",
     "2026-11-29T11:29:15Z",
     "sandbox",
-    "f41747f09751e40d6ed38b8a8572709b84968032"
+    "a74450be85a1946ed4b5fa33030c139e2a0751eb"
    ],
    "corrected": {
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "script": {
      "path": "relays/claims/banking/q0085_own.py",
-     "sha256": "c1de33af762cca43",
+     "sha256": "4c3d0282f4b7db9b",
      "run_as": "python3 relays/claims/banking/q0085_own.py",
      "control": "python3 relays/claims/banking/q0085_own.py --plant-noconj"
     },
-    "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 5 lines hashing 3f86df1b4ca29b78 (the sealed verdict declares d38b85a86fcadfb6, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+    "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with three residuals on line J printed as bounds in place of their machine digits: J(p_2) + J(bar p_2) as 1e-12 and the Haar drift as 1e-13, the bounds the sealed script tests; and the imaginary part of det_CP, which the sealed script printed (6.9e-19 in its run here) but did not test, as the bound 1e-12, which the new script now tests (abs(d1.imag) < 1e-12, M107); nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 4: +0.0e+00 below +1e-12",
+     "line 4: 0.0e+00 below 1e-12",
+     "line 4: 3.4e-16 below 1e-13"
+    ]
    }
   },
   "V2": {

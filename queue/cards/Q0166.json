@@ -1,0 +1,24 @@
+{
+ "id": "Q0166",
+ "seat_code": "fam1-v1-unset-01",
+ "branch": "main",
+ "commit": "c2746051ba51758486d714b9d1030b89f042745f",
+ "card_path": "relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md",
+ "title": "B2016: the whole's small group with the same six moves, on the cosets of every class of its subgroups (45 at mod 27, 100 at mod 81), halves in the whole's form on 4 and 8 of them, the whole's own orbit among them; so the halving is a proper",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": true,
+ "refiles": [
+  "Q0006",
+  "Q0121"
+ ],
+ "history": [
+  {
+   "at": "2026-12-01T19:12:06Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0006, Q0121"
+  }
+ ],
+ "claim_sha256": "870a3a8c526e7a316c7eebb0d718700545b7c58bd3c5366bf9f2f6bf82a4be08"
+}

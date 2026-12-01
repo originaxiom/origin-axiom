@@ -5,7 +5,7 @@
  "commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
  "card_path": "relays/claims/CLAIM_2026-11-28_p632_instability_spectrum_in_the_queue_form.md",
  "title": "P-632: on B1813's s-family the Farey operator's fastest-growing mode picks no interior locus: it is constant at s = 0 (λ₁ = 2) and, at s = 0.1, 0.2, …, 0.9, positive and strictly decreasing on [0, 1], so largest at the parabolic point; λ₁ f",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-01T19:12:06Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "426b0d18fe50f785a3697f76e5b8c7a2c05c67cb56255a60b33c89b9d92a3763"

@@ -184,17 +184,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 4 with hash f0bc6fbf2ca449f5; the card says 4 with a85f9f4fd4aae177"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 4 with hash f0bc6fbf2ca449f5; the card says 4 with a85f9f4fd4aae177"
-    ],
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "acd9d48795f7974b30c97c3ad4046c392d47cec9",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -206,11 +202,18 @@
     },
     "pins_differ": [],
     "seconds": 1.0,
-    "output_sha256": "a6700dbf3396342f",
+    "output_sha256": "a4add229bce864ff",
     "decisive": {
      "lines": 4,
-     "sha256": "f0bc6fbf2ca449f5"
-    }
+     "sha256": "99d65c565f825489"
+    },
+    "decisive_lines": [
+     "DECISIVE: M1 at s = 1: lambda_1 - 1, lambda_2, lambda_2 - GKW (48 nodes; 40 nodes agree to) ('1e-12', '-0.3036630029', '1e-10', '1e-12')",
+     "DECISIVE: M2 d log lambda_1 / ds at s = 1 against -pi^2/(6 log 2) = -2.37313822083125 -2.373138",
+     "DECISIVE: M3 signs of lambda_1(s) - 1 on s = 0.80, 0.85, ..., 1.20 (0 where |lambda_1 - 1| < 1e-12: at s = 1 it is 1 exactly, so no sign belongs there); the eight others as recorded ('+ + + + 0 - - - -', '1e-12', True)",
+     "DECISIVE: M3 sign changes, s* by bisection, |s* - 1|; c* = 6 pi s* (1, '1.0000000000', '1e-10', '18.8495559215')"
+    ],
+    "control_exit": 1
    },
    "key": [
     "fd1bfad700d4c583b791195d589b0e0c31dc0e5c",
@@ -218,17 +221,27 @@
     "ad217463cb35131ffeab43abd9349c9180113398",
     "2026-11-28T22:28:45Z",
     "sandbox",
-    "f1a27eb92ee1c9beb792150b0465792b30541d40"
+    "830e3b4b2efbc5dfb0e75150ae0bcc1587081ca6"
    ],
    "corrected": {
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "commit": "acd9d48795f7974b30c97c3ad4046c392d47cec9",
     "script": {
      "path": "relays/claims/banking/q0015_own.py",
-     "sha256": "fd0346c4be0f8627",
+     "sha256": "870f0567e9444975",
      "run_as": "python3 relays/claims/banking/q0015_own.py",
      "control": "python3 relays/claims/banking/q0015_own.py --plant-three"
     },
-    "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 4 lines hashing f0bc6fbf2ca449f5 (the sealed verdict declares a85f9f4fd4aae177, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+    "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with residuals printed as bounds and three tested numbers printed to their tolerance's precision, in place of their machine digits. Bounds the sealed script tests: M1's lambda_1 - 1 as 1e-12 and lambda_2 - GKW as 1e-10; M3's lambda_1(1) - 1 as 1e-12 and |s* - 1| as 1e-10. M1's 48-against-40-node agreement, printed (4.4e-16 in the sealed run here) but not tested by the sealed script, is printed as the bound 1e-12, which the new script tests (M107). Printed to the precision of the tolerance each is tested against (M107): M1's lambda_2 to 10 decimals (tolerance 1e-10, -0.3036630029), M2's derivative to 6 decimals (tolerance 1e-6, -2.373138), and M3's s* to 10 decimals (tolerance 1e-10, 1.0000000000). Nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 1: 0.0e+00 below 1e-12",
+     "line 1: -0.3036630028987 rounds to -0.3036630029, to the precision of the tolerance 1e-10 (M107)",
+     "line 1: 1.7e-16 below 1e-10",
+     "line 1: 2.2e-16 below 1e-12",
+     "line 2: -2.37313824442709 rounds to -2.373138, to the precision of the tolerance 1e-06 (M107)",
+     "line 3: 0.0e+00 below 1e-12",
+     "line 4: 1.000000000000 rounds to 1.0000000000, to the precision of the tolerance 1e-10 (M107)",
+     "line 4: 2.2e-16 below 1e-10"
+    ]
    }
   },
   "V2": {

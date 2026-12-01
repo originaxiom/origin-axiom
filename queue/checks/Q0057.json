@@ -173,17 +173,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the seat's own run: the decisive lines are 2 with hash 01a152eab6ca3691; the card says 2 with 1923e8e365bf6b2d"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 2 with hash 01a152eab6ca3691; the card says 2 with 1923e8e365bf6b2d"
-    ],
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -194,12 +190,17 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 0.5,
-    "output_sha256": "01a152eab6ca3691",
+    "seconds": 0.6,
+    "output_sha256": "e2661a72c48a6633",
     "decisive": {
      "lines": 2,
-     "sha256": "01a152eab6ca3691"
-    }
+     "sha256": "e2661a72c48a6633"
+    },
+    "decisive_lines": [
+     "DECISIVE: T the Takagi construction's residual; |U_PMNS| before and after a common left-handed rotation, worst over 10 trials ('1e-12', '1e-12')",
+     "DECISIVE: K k = 4 - n_16: n_16 at k = 4 and at k = 6 (0, -2)"
+    ],
+    "control_exit": 1
    },
    "key": [
     "4976e6c4911c7aec842a0d0e9121792f2ac454b0",
@@ -207,17 +208,21 @@
     "83be7161a069d346b59b6bc954665483d9b31a31",
     "2026-11-29T06:36:37Z",
     "sandbox",
-    "d378446ee3fca6b91709ee8f718f7277f3f52fb0"
+    "c51f59581510abedff76c3151f99c33080d47b9e"
    ],
    "corrected": {
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "script": {
      "path": "relays/claims/banking/q0057_own.py",
-     "sha256": "4b81fc67d2ef84b3",
+     "sha256": "5adefe4768859755",
      "run_as": "python3 relays/claims/banking/q0057_own.py",
      "control": "python3 relays/claims/banking/q0057_own.py --plant-mixed"
     },
-    "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 2 lines hashing 01a152eab6ca3691 (the sealed verdict declares 1923e8e365bf6b2d, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+    "reason": "residual-bound correction (main's M105): the new script is the sealed script with the Takagi residual and the rotation drift on line T printed as the bound the sealed script tests (1e-12) in place of their machine digits; nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 1: 5.5e-15 below 1e-12",
+     "line 1: 1.0e-15 below 1e-12"
+    ]
    }
   },
   "V2": {

@@ -5,7 +5,7 @@
  "commit": "af9d0a15c5975428b8e52bee7adc3284932941b2",
  "card_path": "relays/claims/CLAIM_2026-12-01_s03_does_the_knot_complements_work.md",
  "title": "The root (roadmap step 1): with S02's \"orientable\", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 \"orientable\" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and",
- "status": "FILED",
+ "status": "RETURNED_AT_INTAKE",
  "deciding": null,
  "heavy": false,
  "refiles": [
@@ -18,6 +18,12 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0161, Q0160"
+  },
+  {
+   "at": "2026-12-01T19:12:06Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the premises (D6): its premise Q0119 ended RETURNED; refile without it, or with its result as a stated import"
   }
  ],
  "claim_sha256": "d5c6498cd8b067deaeb11968dd90178225b3b8709ecf1301f05fda8699351dc1"

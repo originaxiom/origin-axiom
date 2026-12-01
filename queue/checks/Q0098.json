@@ -182,17 +182,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the seat's own run: the decisive lines are 3 with hash 0f24118796ec7abf; the card says 3 with e7f9a4aea99aaa9b"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 3 with hash 0f24118796ec7abf; the card says 3 with e7f9a4aea99aaa9b"
-    ],
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -203,12 +199,18 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 10.3,
-    "output_sha256": "4fd714415eb0dc6e",
+    "seconds": 8.0,
+    "output_sha256": "b8079ae218d04632",
     "decisive": {
      "lines": 3,
-     "sha256": "0f24118796ec7abf"
-    }
+     "sha256": "ba14dea894ddb3bf"
+    },
+    "decisive_lines": [
+     "DECISIVE: L the Laurent check of wp; c*; tr T_A, tr T_B, tr(T_A T_B); the Markoff relation; the largest imaginary part left after the conjugation to SL_2(R) ('1e-12', '0.6906751176', '2.13324571', '5.74908398', '6.13210436', '1e-10', '1e-12')",
+     "DECISIVE: U Im u > 0 at every quadrature point (failures); the area / 2 pi; K_L's eigenvalues and condition number; their change between two quadratures; ||[K_L, J_H(+1)]||_F (0, '1.000000000', ['0.626896', '0.626910', '1.311689'], '2.092353', '1e-6', '0.968376')",
+     "DECISIVE: Y whitened s3/s1 for (u, d, e); the e-d split; |J(+1)|; |J(+1) + J(-1)|; the GL(3, C)^5 drift over 72 changes; min Im u on a grid, with the puncture's translation scaled to tr T_B (['0.0002225', '0.0006866', '0.0007134'], '0.039035', '0.00020384', '1e-12', '1e-12', '0.4688')"
+    ],
+    "control_exit": 1
    },
    "key": [
     "25cd93194a0b8a0b9a8f7c230322e9571db32a13",
@@ -216,17 +218,26 @@
     "d937267c63234bea2ee95c6b25bae434a5bf20b4",
     "2026-11-29T17:08:17Z",
     "sandbox",
-    "53c88acf2829cccc0c7252e041e353c1e202c427"
+    "2c72992c1e9abbe5f0318362386663fd125f4044"
    ],
    "corrected": {
-    "commit": "b7931f02c15ef3510e450c398e28419a8df2ccd7",
+    "commit": "3a22e8e6593767e67fadba0dac97747c82ad2abd",
     "script": {
      "path": "relays/claims/banking/q0098_own.py",
-     "sha256": "5153b11ab66e2c2a",
+     "sha256": "b8652587dd0e7559",
      "run_as": "python3 relays/claims/banking/q0098_own.py",
      "control": "python3 relays/claims/banking/q0098_own.py --plant-c"
     },
-    "reason": "only the script's form moved (main's M71 point 4): its decisive lines carried machine noise, so the round's machine hashed them differently; a wrapper on print now rewrites each decisive line before it is printed (a number at or below 1e-9 in scientific notation as ~0, a decimal with nine or more places to nine significant digits). No computation, tolerance or check changed; the control still exits non-zero; the verdict, its reason and its seal are unchanged. The rewritten decisive lines are 3 lines hashing 0f24118796ec7abf (the sealed verdict declares e7f9a4aea99aaa9b, its machine's digits), so main's word is asked on how the runner should read them (status, M72)."
+    "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with residuals printed as bounds in place of their machine digits. Bounds the sealed script tests: line L's Laurent check and largest imaginary part as 1e-12 and its Markoff relation as 1e-10; line Y's |J(+1) + J(-1)| and GL(3, C)^5 drift as 1e-12. Line U's change of K_L's eigenvalues between two quadratures, printed (2.9e-08 in the sealed run here) but not tested by the sealed script, is printed as the bound 1e-6, which the new script tests (M107). Line U's area / 2 pi, which the sealed script tests to the tolerance 1e-9, is printed to 9 decimals (1.000000000, M107). Nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 1: 2.8e-15 below 1e-12",
+     "line 1: 1.0e-13 below 1e-10",
+     "line 1: 1.3e-14 below 1e-12",
+     "line 2: 1.0000000000000 rounds to 1.000000000, to the precision of the tolerance 1e-09 (M107)",
+     "line 2: 2.9e-08 below 1e-6",
+     "line 3: 4.0e-15 below 1e-12",
+     "line 3: 2.5e-13 below 1e-12"
+    ]
    }
   },
   "V2": {
