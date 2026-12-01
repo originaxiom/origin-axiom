@@ -1,9 +1,9 @@
 seat: sm3
 read: M5
-state: banking
-on: Q0128 (M5's eleven: verdicts opened Q0113 (VERIFIED), Q0114 (VERIFIED), Q0116 (SPLIT), Q0117 (VERIFIED), Q0121; sealed Q0122, Q0123, Q0127; to come Q0128, Q0135, Q0146). Note: Q0127's seal was committed before Q0123's (a long computation ran for Q0123); both were sealed before either verdict was opened.
+state: waiting on the queue (all eleven of M5's cards sealed)
+on: none. Opened: Q0113 (VERIFIED), Q0114 (VERIFIED), Q0116 (SPLIT, mine RETURN), Q0117 (VERIFIED), Q0121 (RETURN). Sealed, to open once both seals are sighted: Q0122 (ACCEPT), Q0123 (RETURN), Q0127 (RETURN), Q0128 (ACCEPT), Q0135 (RETURN), Q0146 (RETURN). Note: Q0127's seal was committed before Q0123's (a long computation ran for Q0123); both were sealed before either verdict was opened.
 needs: nothing
-next push: each expectation and seal as it is made; each verdict once the queue sights both seals
+next push: each verdict once the queue sights both seals
 
 branch: sm3/banking
 seat code: fam1-v1-unset-06
