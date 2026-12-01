@@ -1,0 +1,24 @@
+   m004: alpha (a, b) = (0, 1), (w_mer, w_lon) = (1, 0), mu_hom exponents (1, 0); Delta = t**2 - 3*t + 1, |Delta(-1)| = 5, Mahler = 2.618033988749895; Brown levels span 2, endpoint counts (1, 1): fibred, genus 1
+   m015: alpha (a, b) = (-1, 0), (w_mer, w_lon) = (1, 2), mu_hom exponents (1, 0); Delta = 2*t**2 - 3*t + 2, |Delta(-1)| = 7, Mahler = 2.0; Brown levels span 2, endpoint counts (2, 2): not fibred
+   s447: alpha (a, b) = (9, -2), (w_mer, w_lon) = (11, 13), mu_hom exponents (6, -5); Delta = t**18 - t**17 + t**16 - t**15 + t**14 - t**13 + t**12 - t**11 + t**9 - t**7 + t**6 - t**5 + t**4 - t**3 + t**2 - t + 1, |Delta(-1)| = 15, Mahler = 1.447258819735331; Brown levels span 18, endpoint counts (1, 1): fibred, genus 9
+census SHA-256 is main's 217e996c...: True; the card's inline presentations match it: True
+   m004: surjections (count, orders of rho(lon_hom)): 2T (48, [(2, 48)]), 2O (0, []), D_5 (20, [(1, 20)])
+   m015: surjections (count, orders of rho(lon_hom)): 2T (0, []), 2O (0, []), D_5 (0, [])
+   s447: surjections (count, orders of rho(lon_hom)): 2T (48, [(1, 48)]), 2O (144, [(1, 48), (2, 96)]), D_5 (20, [(1, 20)])
+2O from the card's generators: order 48, element orders [(1, 1), (2, 1), (3, 8), (4, 18), (6, 8), (8, 12)]
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 0+2d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 0)
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 0+3d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 0)
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 0+2d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 0, 0)
+   m004: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 0+3d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 0, 0)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 2+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 8)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 2+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 0, 8), with the register used here (36, 32, 0, 8)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 2+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 8, 0)
+   m015: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 2+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (36, 32, 8, 0), with the register used here (36, 32, 8, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 4+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 0, 8), with the register used here (24, 24, 0, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) -1, eps(lon_hom) -1, tau = 4+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 0, 8), with the register used here (24, 24, 0, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 4+1d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 8, 0), with the register used here (24, 24, 0, 0)
+   s447: parabolic surjection onto SL(2, F_25), eps(mu_hom) +1, eps(lon_hom) -1, tau = 4+4d, 50 of them (2 orbits); (lon_gauge, lon_spin, periodic, antiperiodic): geometric (24, 24, 8, 0), with the register used here (24, 24, 0, 0)
+DECISIVE: Mahler s447 < m015 < m004 (1.447258819735331 < 2 < 2.618033988749895); m015 not fibred (Brown endpoints (2, 2)); s447 fibred of genus 9 with (w_mer, w_lon) = (11, 13); m004 fibred of genus 1: True
+DECISIVE: m015 has no 2T, 2O or D_5 surjection (|Delta(-1)| = 7); rho(lon_hom) has order 2 on m004 and 1 on s447 under 2T; D_5 is unique up to automorphism on m004 and s447: True
+DECISIVE: every parabolic SL(2, F_25) surjection of the three has tr(lon_hom) = -2; the geometric spin kernel is 8; the sheet takes it to 0 on m004 (36, 32) and s447 (24, 24); m015, with no sheet, keeps d_0 = 8 (U(8), 64 parameters): True
+RESULT: the card's four parts reproduce
