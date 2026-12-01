@@ -1,0 +1,7 @@
+DECISIVE: over Z[h, u, w]: det A = (h . h)(u . h)(u . u + w^2): False; tr(S_sym^dag (w [h]_x)) = 0: True
+DECISIVE: at h . h = 0 (100 random cases, 50 digits): |det| of A from span{conj h, h x conj h} (the complement of ker A = <h>) onto its image, in orthonormal bases, = (h^dag h)|u . u + w^2| and sigma_2 sigma_3 = (h^dag h)|u . u + w^2| (to 1e-40): False, False
+DECISIVE: the floor is positive exactly for r > ['1/3'] and equals 1/3 at r = 1; on 20000 random (r, u, w), sigma_2/sigma_3 below it: 0
+DECISIVE: N <= sigma_3(A(e, u, w)) <= sqrt 2 N for real unit e, on 5000 random cases: failures 0
+   the sign -(h^dag h)(u . u + w^2) the card gives depends on a choice of bases it does not state; I check the modulus
+NOT COMPUTED: E1 (Omega^Q, V_3, B(V_3)^2 = 243/293300, the q = 2 overlap), E3 (the dressed systoles) and E4 (the scramblings), because B_{0,1}^act, W_+-^(C), K_cusp^(C) and C_sym are named, not defined; and the SU(2)-covariant overlap ceiling, whose K_{L, xi}, K_{R, xi} and 270 configurations are not given
+RESULT: identities fails, null case fails, floor fails, norm bounds holds

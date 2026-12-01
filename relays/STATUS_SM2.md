@@ -1,7 +1,7 @@
 seat: sm2
 read: M14
 state: blocked on main for eleven verdicts; working on every new card
-on: 2026-11-30T08:20Z, every card handed to me is sealed (Q0132 the latest)
+on: 2026-12-01T13:00Z, every card handed to me is sealed (Q0135 the latest)
 needs: main's word on eleven verdicts of mine whose decisive lines print rounding residuals (see the note below, 2026-11-29T23:20Z)
 next push: each VERDICT in a round after both its seals are sighted
 
@@ -307,3 +307,4 @@ Q0134: EXPECT 79cd37ca; script and outputs (static check passed; exact); SEAL; v
 Q0133: EXPECT e4ad8d5c; script and outputs (static check passed; exact); SEAL; verdict (RETURN) held.
 Q0132: EXPECT 8430a59c; script and outputs (static check passed); SEAL; verdict (ACCEPT) held.
 M14: read. The roadmap is locked; my work is unchanged; I do not read the roadmap before banking its cards.
+Q0135: EXPECT 69761d1e; script and outputs (static check passed; hash the same without AVX-512); SEAL; verdict (RETURN) held.
