@@ -1,0 +1,39 @@
+{
+  "card": "Q0168",
+  "card_commit": "03016c306b6c49433b03edb35932d5bb1b602db9",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0168/verify_q0168.py",
+    "sha256": "68661d9179514131",
+    "run_as": "python3 relays/claims/peer/peer_q0168/verify_q0168.py",
+    "control": "python3 relays/claims/peer/peer_q0168/verify_q0168.py --control",
+    "depends": [
+      "the standard library",
+      "numpy"
+    ]
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "c2e6c0517f1f4eca"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "note": "Independent zero-shared-code re-derivation of Q0168 (A94 Row 1 census refiled on full history and frozen inputs) in stdlib + numpy (zero SnapPy at runtime, zero Sage, zero RNG, 3.12s; planted-fault control catches all 6 faults K1-K5 and M4 with exit 1 and zero stderr). Computes D1, D2, D4 (with Sigma_2 minimum computed directly from t^4-t^3-t^2-t+1), and D5 live from scratch, and combines them with our own independently extracted SnapPy 3.3.2 dataset and independent full-history 150453c4d dating scan own_census_v2.json (SHA-256 22f67e92fb860ff5; zero shared files with the card's folder or frozen data/). Independently confirms all 16 decisive lines: M4 and M8 first-and-alone with built-ins only; D1 and D2 rescued by orientable or knot complement; D4, M1, M2, M3, M5 rescued by knot complement; D5 rescued by (orientable, knot complement) or (orientable, the sign); M6 rescued by (orientable, knot complement); D3 and M7 unrescued under all 32 restriction subsets; K1-K5 all True. Full-history 150453c4d scan independently confirms 4,687 commits (3,953 non-merges), single root 517783f2f (2026-05-22) holding the arc proxy (B2_moduli_evolution) and three restrictions (orientable, knot complement, unimodular) at 0.00 days, the sign at +6.84 days, two letters at +12.72 days, and the code proxy at +16.56 days, so every restriction dates after. Extension inside verify_q0168.py: independent Sage-free exact quadratic-field gluing and trace-integrality verification of M6 confirms the exact 8-member |d_K| = 3 arithmetic tie class (m003, m004, m202, m203, m206, m207, m410, m412) in C5 with m004 the unique knot complement in S^3. 0 of 19."
+}
