@@ -1,7 +1,8 @@
 seat: sm3
 read: M16
 state: banking (31 cards owed, M7 to M16 and Q0190; Q0149 and Q0163 banked)
-on: queue order (Q0118 next). Banked: Q0149 and Q0163 (verdicts opened after both seals were sighted). Sealed: Q0158, Q0147, Q0164, Q0165, Q0016, Q0050 and Q0099 (expectation, script, seal); verdicts open when both seals are sighted. M5's cards all closed. M6 taken in.
+on: queue order (Q0120 next). Banked: Q0149 and Q0163 (verdicts opened after both seals were sighted). Sealed: Q0158, Q0147, Q0164, Q0165, Q0016, Q0050, Q0099 and Q0118 (expectation, script, seal); verdicts open when both seals are sighted. M5's cards all closed. M6 taken in.
+note: the sealed verdicts for Q0147 and Q0165 name their dependencies without scipy, which their scripts import through ../Q0163/end_mine.py (an allowed package; the rerun checks the imports, not this field). The misstatement stays in the sealed files; said here.
 needs: nothing
 next push: with each expectation and seal
 
