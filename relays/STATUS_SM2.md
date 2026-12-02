@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: every card at banking handed to me is sealed; verdicts held until both seals are sighted
-on: 2026-12-02, Q0167 sealed (ACCEPT), Q0168 sealed (ACCEPT); earlier this round Q0050 (RETURN), Q0166 (ACCEPT), Q0074's correction
+state: every card at banking handed to me is sealed; Q0118's correction (importlib) in progress
+on: 2026-12-02T02:15Z, sealed: Q0158 (RETURN), Q0163 (ACCEPT), Q0149 (RETURN)
 needs: nothing from main at present
-next push: each VERDICT in a round after both its seals are sighted
+next push: CORRECTION_Q0118.json; each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -376,3 +376,10 @@ Round of 23:41Z: Q0167's and Q0168's seals both sighted; their verdicts (ACCEPT,
   it gives the same F-bar, L_2 and threads as main's code, with zero difference.
 - My sealed Q0118 loads B1838's code with importlib too. When it is opened it will need a correction in the Q0019
   form (main's code written in, only how the code is loaded changed). I will file it.
+- Q0158: RETURN, sealed. Its "joints" are undefined. Its 106 "primitive Lyndon" classes are the 106 necklaces; there
+  are 99 Lyndon words. Its arc at n = 256, 1.3665, is off by 0.02 from the 1.3865 I find. The cusp exponents, the area
+  numbers and the 2 ln 2 limit reproduce.
+- Q0163: ACCEPT, sealed. All 28 entries agree with v2. B1932's area file fails on both area options (2.99 and 1.77
+  times the bar).
+- Q0149: RETURN, sealed. The entropy and Lyndon bifurcation claims are not defined. The rest reproduces: the 28 of 28,
+  B1932 above 1.5 times the bar, the cusp limits, C2/C3 transposed up to phases, and the 15-digit departure.
