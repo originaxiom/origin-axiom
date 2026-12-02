@@ -9703,3 +9703,23 @@ correction, the SM ledger's note and main's messages. The trial's arcs and the p
 
 **anchor-commit: `21df78ab3`**
 
+## Review 95 (opened 2026-12-02)
+
+- **held head:** `ad85611a8`
+- **plants, SHA-256:** `870ef893133ca8dc070d43dd1414d8c5621b3758c4c29afbb5772aaaeaa6bd0c`
+
+Opened at the 27th landing since Review 94's anchor `21df78ab3`, before the gate. The window holds:
+- Review 94's opening and entry (B2024);
+- the framework's landings M115 to M118: custody's eight kinds, the banked cards by joint, a split that settles itself
+  after six hours, a seen-first advisory for a numbered line;
+- the settlements Q0155, Q0178, Q0017 and Q0187, and the mended signatures;
+- the roadmap's rule 4 amended by the author's word (listening ends in silence);
+- Listening 32 (B2025) with its dated notes, the seats' blind checks and cards entered in it;
+- main's messages to the seats.
+
+Three cold readers read a git-archive copy of the held head in three folders, with sealed plants:
+- A: the queue's code and the gates changed in the window, with their tests;
+- B: the queue's files, the seats' pages, the roadmap and the relay ledger;
+- C: B2025, with B2003 and B2009 that it rests on, and B2024 as the seeded sample.
+
+The plant ledger is not read.
