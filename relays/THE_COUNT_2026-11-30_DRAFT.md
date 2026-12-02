@@ -85,6 +85,14 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
   - The roots (Q0157): at banking, routed to the third banking seat.
   - The depth, C10: agy-002's audit (its page, M86).
 
+## The count by effect field
+
+[2026-12-01, the builder at main's M110] The roadmap's rule 4 keeps the count by effect field. Each round of the queue
+writes it to the queue's branch as `queue/EFFECTS.json`: per seat, its cards by the first word of their effect, the banked
+ones apart, and how many bear on a joint or row. This ledger cites that file for the count; the rows above cite cards.
+[Restored 2026-12-02: main's rewrite of the pending list at 4425df0dc replaced the text up to the next heading and removed
+this section with it; the builder's M114 note found it, through the M110 test that reads it.]
+
 ## Disclosed
 
 - Main wrote in its roadmap that frame C's values were not committed; they were (B1932), and read (B1944). Corrected.

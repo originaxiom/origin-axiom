@@ -21615,3 +21615,8 @@ physical seat, when it is back.
 ## 2026-12-02 — Three more routes (S306p)
 
 Three more cards that rest on the first banking seat's own work go to the third banking seat.
+
+## 2026-12-02 — A section main deleted by mistake, restored (S306p)
+
+Rewriting part of the count's draft, main removed a short section the builder had added, and the test that reads it began
+to fail. The builder noticed. The section is back, with a note saying how it went missing.

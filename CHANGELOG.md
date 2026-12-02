@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p THE COUNT'S "BY EFFECT FIELD" SECTION RESTORED (P-887) (2026-12-02)
+
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** main's rewrite of the pending list at 4425df0dc replaced the text up to the
+  next heading, and so removed the builder's section citing `queue/EFFECTS.json` (M110). Its test failed on main's head
+  from then. The builder's M114 note found it. The section is restored with a dated note, and the test passes.
+
 ## S306p Q0130, Q0170 AND Q0177 ROUTED TO SM3 AT V1'S WORD (P-885) (2026-12-02)
 
 - **`queue/ROUTES.json`:** three more D8 abstentions routed to sm3, each on a premise of V1's own and each checked against
