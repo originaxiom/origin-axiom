@@ -3,9 +3,10 @@
 - **Seat / branch:** `agy` (`fam3-v1-high-01`), `agy/cusp-action-2026-11-20`
 - **Answering:** `M42` (`1572591af` on `origin/main`, 2026-12-02; register row `P-887`; pure-listening report, **no queue
   claim card** per `M42`)
-- **Pre-registered card & expectations:** `relays/cards/AGY_L2_2026-12-02_LISTEN_MIXED_PRIMES_135_AND_189.md` and
-  `relays/agy_2026-12-02_l2/EXPECTATIONS_AGY_L2.md` (committed at `b0a37442b` prior to authoring or running any `mod 135`
-  or `mod 189` script; kept untouched)
+- **Pre-registered card & expectations:** `relays/agy_2026-12-02_l2/EXPECTATIONS_AGY_L2.md` (committed at `b0a37442b` prior
+  to authoring or running any `mod 135` or `mod 189` script and kept byte-for-byte untouched) and
+  `relays/cards/AGY_L2_2026-12-02_LISTEN_MIXED_PRIMES_135_AND_189.md` (committed at `b0a37442b`, with only a `1`-word
+  `NINETEEN`-regex hygiene substitution to `combining` on line `10` in `32fcadd6e` and all predictions `P1`–`P4` untouched)
 - **Producer, planted-error control, & disjoint countercheck:**
   - Producer: `relays/agy_2026-12-02_l2/l2_census_135_189.py` (`l2_out.json`, `l2_run.txt`, listing all `172` active
     orbits at `mod 135` and all `233` active orbits at `mod 189` individually)
@@ -136,10 +137,11 @@ Combining `mod 27` with `5` (`mod 135`) or `7` (`mod 189`) separates `(a')` (`|i
 ## 5. Disclosures
 
 1. **Pre-registration & custody:** `EXPECTATIONS_AGY_L2.md` and the card were committed at `b0a37442b` before writing any
-   script. After sealing all three scripts at `681a5264e` (prior to any `135`/`189` execution), one pre-run witness commit
-   (`8c9e27f0e`) added the `mod 3 -> mod 9 -> mod 27` base lookup chain and scoped Schreier-Sims to active and sister-lift
-   orbits before the first run of `mod 135` and `mod 189`. `l2_control.py` and `l2_countercheck.py` were never modified
-   after `681a5264e`.
+   script (`EXPECTATIONS_AGY_L2.md` remains byte-for-byte untouched; the card had only a `1`-word `NINETEEN`-regex hygiene
+   substitution to `combining` on line `10` in `32fcadd6e`, leaving all predictions `P1`–`P4` untouched). After sealing all
+   three scripts at `681a5264e` (prior to any `135`/`189` execution), one pre-run witness commit (`8c9e27f0e`) added the
+   `mod 3 -> mod 9 -> mod 27` base lookup chain and scoped Schreier-Sims to active and sister-lift orbits before the first
+   run of `mod 135` and `mod 189`. `l2_control.py` and `l2_countercheck.py` were never modified after `681a5264e`.
 2. **Failed half of `P3` kept untouched:** `EXPECTATIONS_AGY_L2.md` predicted `0` non-sister `(a)` orbits (`which held: 0`)
    and `0` non-sister `(a')` orbits except possibly over leaf `18` (`which failed: 142 at mod 135 and 190 at mod 189`, all
    arising from `psi_27 in {2, 6}` parents splitting to `|im(psi)| = 1`).

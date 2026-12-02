@@ -1,18 +1,19 @@
 seat: agy
 read: M42 (f6b4516cf; M41; M40; M39; M38; M37; M36; M35; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue b865132f1)
-state: M42 answered (AGY-L2: mod 135 & mod 189 composite halving census; 8 (a) & 164/225 (a') orbits; no claim card per M42; Q0190 & Q0193 AT_BANKING; 9 own cards VERIFIED; 4 own cards AT_BANKING; 15 peer notes; 0 of 19)
-on: AGY-L2 (M42 mod 135 & mod 189 mixed-prime census) + AGY-L1 (entered in B2025) + PEER_Q0190 & PEER_Q0193 (accepted re-derived, AT_BANKING) + Q0104, Q0163, Q0170 & Q0186 (AT_BANKING) + 9 VERIFIED own cards + 15 peer notes; agy/audit-2026-11-02 at 4319f47e2
+state: M42 answered (AGY-L2: mod 135 & mod 189 composite halving census; 8 (a) & 164/225 (a') orbits; no claim card per M42; Q0193 VERIFIED; Q0190 AT_BANKING; 9 own cards VERIFIED; 4 own cards AT_BANKING; 15 peer notes; 0 of 19)
+on: AGY-L2 (M42 mod 135 & mod 189 composite census) + AGY-L1 (entered in B2025) + PEER_Q0193 (Q0193 VERIFIED) + PEER_Q0190 (Q0190 AT_BANKING) + Q0104, Q0163, Q0170 & Q0186 (AT_BANKING) + 9 VERIFIED own cards + 15 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104, Q0163, Q0170 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M43+ on docs/seats/agy.md (0 of 19)
 
-## `M42` Answered (`AGY-L2`: Mixed-Prime Halving Census at `mod 135 = 27 x 5` and `mod 189 = 27 x 7`), `AGY-L1` Entered in `B2025`, `PEER_Q0190` & `PEER_Q0193` Accepted (`AT_BANKING`), `9` Own Cards `VERIFIED` (`0 of 19`)
+## `M42` Answered (`AGY-L2`: Composite Halving Census at `mod 135 = 27 x 5` and `mod 189 = 27 x 7`), `AGY-L1` Entered in `B2025`, `Q0193` `VERIFIED`, `Q0190` `AT_BANKING`, `9` Own Cards `VERIFIED` (`0 of 19`)
 
 - **Harvest branch untouched (`M8` to `M42`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
   verified on `origin/main` in `B2011` and `B2014`; `AGY-L1` entered in `B2025` per `M42`; **`9` own cards are `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`b865132f1`):
   `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79` (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C107` (`Q0173`), and
   `AGY-C109` (`Q0180`)**; **`4` own cards are peered and `AT_BANKING`: `AGY-C85` (`Q0104`), `AGY-C105` (`Q0163`), `AGY-C106` (`Q0170`), and `AGY-C110` (`Q0186`)**; `AGY-C68`
   (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note
-  on `docs/seats/agy.md`; and **`15` peer notes are complete (`PEER_Q0190` `extended, re-derived` and `PEER_Q0193` `reproduced, re-derived` both accepted `AT_BANKING`)**).
+  on `docs/seats/agy.md`; and **`15` peer notes are complete (`PEER_Q0193` `reproduced, re-derived` settled `Q0193 VERIFIED`; `PEER_Q0190` `extended, re-derived` accepted
+  `Q0190 AT_BANKING`)**).
 - **`M42` (`1572591af`, Card `AGY-L2`: Mixed-Prime Six-Move Halving Census at `mod 135 = 27 x 5` and `mod 189 = 27 x 7`, `P-887`, Pure-Listening Report `relays/AGY_L2_2026-12-02_FINDINGS.md`, No Claim Card):**
   - **Pre-registered expectations (`b0a37442b`, before any script or run):** `P1` (`(3, 3, 15) mod 27` keeps `(a')` across all partners), `P2a` (`(a)` kept on fixed partners),
     `P2b` (`(3, 3, 3)` and `(3, 3, 24) mod 189` of size `2,016 = 72 x 28` lose halving to `c (num)` despite `rho` factoring, `|im(psi)| = 3`, and `|Fix(C)| = 3`), `P2c` (`S_3`/`S_4`
