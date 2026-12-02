@@ -1591,3 +1591,4 @@
 {"at": "2026-12-02T07:15:24Z", "branch": null, "card": "Q0178", "text": "Q0178 at banking: both seals first sighted by 2026-12-02T07:15:24Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-02T07:15:24Z", "branch": null, "card": "Q0180", "text": "Q0180 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-02T07:15:24Z", "branch": null, "card": "Q0155", "text": "Q0155 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-02T07:49:20Z", "branch": null, "card": "Q0017", "text": "Q0017 at banking: seals sighted: V1 at 2026-12-02T07:49:20Z, V2 not yet; no verdict may be opened yet (K1)"}
