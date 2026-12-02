@@ -50,6 +50,10 @@ PRIOR, by hand: J1 holds (no point near a cusp; this seat's step 2 grid never fe
 mixing-free ratios at e^(i pi/3) are unknown to it). J2 holds (PEER_Q0158 and Q0149 at lower heights). J3 holds if the
 decrease seen to y = 8 continues (ratio 0.3 per doubling).
 
+RUN 2. Run 1 (outputs q0179_run1_*) printed J1 and crashed in J3: the solver's tolerance, 10^-(dps - 6), was out of
+reach at y = 32 at 34 digits (a diagnostic after the crash: at y = 16 the residual reached 1e-30, at y = 8 1e-35), so it
+returned None. Run 2 runs J3's uniformiser at 44 digits; nothing else changes, and the condition is unchanged.
+
 PLANTS (--control: all at once; --plant J#: one alone, running its part alone; exit 1 if caught): J1 the point i
 replaced by 10 i (with L_2's limit); J2 the up sector's charges (1, 2) in place of (1, -4); J3 the limit taken as pi -
 ln(4/pi).
@@ -323,8 +327,8 @@ def series(co, z, der=False):
     return v, d
 
 
-def end_L2(tau, c0=0):
-    mpm.mp.dps = DPS_U
+def end_L2(tau, c0=0, dps=DPS_U):
+    mpm.mp.dps = dps
     T = Torus(tau)
     c = solve_c3(T, c0)
     U = uniformise(T, c)
@@ -389,7 +393,7 @@ def j3():
     c = mpm.mpc(0)
     spread = mpm.mpf(0)
     for y in (8, 16, 32):
-        L, sp_, c = end_L2(mpm.mpc(mpm.mpf(1) / 2, y), c)
+        L, sp_, c = end_L2(mpm.mpc(mpm.mpf(1) / 2, y), c, dps=44)
         spread = max(spread, sp_)
         gaps.append(L - lim)
     ok = bool(spread < mpm.mpf("1e-20") and all(g > 0 for g in gaps) and gaps[0] > gaps[1] > gaps[2]
