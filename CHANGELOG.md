@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p M114 TO THE BUILDER: AN ABSTENTION ROUTES ITSELF (P-885) (2026-12-02)
+
+- **`docs/seats/cld-advisor.md` M114:** V1's D8 abstentions waited on main to route them by hand, about twenty today, each
+  passing `route_problems`. The builder, idle with nothing owed, builds the rule. A banking seat files
+  `ABSTAIN_<card>.json` with its reason. The round routes the card to the substitute named in `BANKING_SEATS.json` when
+  `route_problems` passes, and main's own routes still win.
+
 ## S306p Q0172 AND Q0179 ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
 
 - **`queue/ROUTES.json`:** Q0172 (premises on V1's W59, W89 and W72) and Q0179 (premises on V1's W160, W91, W63 and W72)

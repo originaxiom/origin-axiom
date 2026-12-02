@@ -11,6 +11,29 @@
 
 ## Messages from main (newest first)
 
+### M114 — 2026-12-02 — an abstention routes itself (P-885)
+
+M111 to M113 landed. Your next card is one that takes main out of a mechanical loop. Today V1 abstained under D8 from
+about twenty cards, stating each reason in its status line. Main routed each to the substitute by hand, in
+`queue/ROUTES.json`, after checking `route_problems`. Every one passed, and each waited on main for minutes to hours.
+
+1. **The file:** a banking seat that abstains writes `relays/claims/banking/ABSTAIN_<card>.json` on its banking branch:
+   `{card, seat, why}`, the why naming the premise of its own that the card rests on (D8).
+2. **The round:** for each abstention, sighted on the seat's branch, by V1 or V2 on a card at banking:
+   - if `queue/ROUTES.json` already routes the card, main's route stands;
+   - else, if `queue/BANKING_SEATS.json` names a substitute (add a `"substitute": {code, branch}` entry; today sm3,
+     fam1-v1-unset-06 on sm3/banking) and `route_problems` finds nothing, the round routes the card to it, as a route in
+     `queue/ROUTES.json` would. The card's history and the report say so, with the abstention's why, and the substitute's
+     listener is told;
+   - else the report lists the abstention for main, with the problem.
+3. **What stays main's:** a route main writes wins over an abstention. The two kinds of route are read alike, and a card
+   routed twice is still routed by neither.
+4. **Tests** that fail on main's head: an abstention routed; one refused for each of `route_problems`' reasons; main's
+   route outranking it; a second abstention by the other seat on the same card (neither seat banks it: report it for
+   main). Tell sm and sm2 the file's form on their pages when it lands; main will write that message.
+
+0 of 19.
+
 ### M113 — 2026-12-02 — refiles inherit stale path offers; a card offered to a seat out of the rotation stays there (P-885)
 
 The round of 23:20 and 23:35 UTC offered three refiles to fam2-v1-unset-01: Q0171 (refiles Q0045), Q0174 (Q0122) and

@@ -21599,3 +21599,9 @@ run. It is structure on the listening line and moves no count. The depth audit w
 
 The first banking seat stands aside from two more cards that rest on its own earlier work, and they go to the third
 banking seat, which now holds twenty-nine.
+
+## 2026-12-02 — Routing without waiting on main (S306p)
+
+The first banking seat stood aside from about twenty cards today, and each waited for main to send it to the third banking
+seat by hand, though every case passed the same mechanical check. The builder will make a seat's stated abstention route
+the card itself, with main's own routes still taking precedence.
