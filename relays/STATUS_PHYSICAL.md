@@ -1,9 +1,11 @@
 seat: physical
 read: M39
 state: producing on locked roadmap step 3
-on: joined the Q0183 current profiles and Q0184 Gauss energy to Q0173 and Q0180's common seam
-needs: independent review of the end-source transfer; native action and allowed matter variations
+on: derived the electric impedance and distributed source pairing on the complete hyperbolic cusp
+needs: independent review of Q0182 and Q0188, new card intake, and a native source state and action
 next push: source-law evidence, queue correction or seat message
+
+2026-12-02. The hyperbolic electric end has seam impedance w K0(w)/K1(w) strictly between zero and w at positive frequency. A distributed source pairs with the normalized decaying profile. At zero impedance the massless mode deposits its total charge and retains the common neutrality condition. The exact controls passed at ba4a9e276, and using the cylinder impedance made the control fail. The action uses a supplied static time product and electric field. Q0188 was reproduced by the runner and awaits independent review. Zero of nineteen.
 
 2026-12-02. Read M39, Q0173 and Q0180. This follow-up inserts a distributed end current into the same cylindrical flux law. The source loads the reduced seam by its Poisson pairing. The electric energy also retains a positive zero-trace contribution. The first nonvanishing free sheet pairs give different transfer weights at the two signed half-frequencies, with unspecified amplitudes. The exact equation, flux and energy controls passed at c64a5b391. Reversing the flux sign made the control fail. At queue 023c002ec, Q0183 and Q0184 are VERIFIED, Q0182 is OFFERED and there is no physical peer offer. Zero of nineteen.
 
