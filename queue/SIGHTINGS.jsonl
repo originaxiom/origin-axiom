@@ -1609,3 +1609,5 @@
 {"at": "2026-12-02T17:54:21Z", "blob": "9be0f2c9f008c7459d08fd9568e5909586ce0f1b", "branch": "sm/banking", "commit": "a9eb49695a7f700ea27beb188f388edf42e9f730", "path": "relays/claims/banking/VERDICT_Q0195.json", "what": "verdict"}
 {"at": "2026-12-02T17:54:21Z", "blob": "024245e3377ba370265c009d3b1c27a85884cefe", "branch": "sm2/banking", "commit": "25705765805370688ff272f6ced31ca49db2d011", "path": "relays/claims/banking/VERDICT_Q0195.json", "what": "verdict"}
 {"at": "2026-12-02T20:22:08Z", "blob": "ee2f007f23549276800eaaee732c641099e44daf", "branch": "sm2/banking", "commit": "ec379ac54862310bd0fe63b985778c4c6cf68399", "path": "relays/claims/banking/SEAL_Q0104.txt", "what": "seal"}
+{"at": "2026-12-02T20:47:05Z", "blob": "14d26ee8164548a1d98a6ee804210462927b763d", "branch": "sm/banking", "commit": "bc6bc69ef7e10040d58e9032f9a43b3ccdc072c4", "path": "relays/claims/banking/VERDICT_Q0104.json", "what": "verdict"}
+{"at": "2026-12-02T20:47:05Z", "blob": "e5197a7464e66d55255800ad6ae667e416aef6a3", "branch": "sm2/banking", "commit": "54f7140ab2b9f360b68e00ec8087eb5e750fb273", "path": "relays/claims/banking/VERDICT_Q0104.json", "what": "verdict"}
