@@ -1,0 +1,22 @@
+{
+ "card": "Q0180",
+ "card_commit": "d76d813ffe8c4a3747b3fa02d34afa7f29fde009",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code builds everything from the card's definitions, reusing its own Q0173 construction of O_27, O_81, K_27, Q_216 and the Fix(C) Schur complements (exact rationals). E1: over k = F_5[d]/(d^2 - 2), reps_13 has 13 elements, planes 6 and spin_64 64, giving 120 even and 128 odd weights. For (r, eps_mu) = (0, +), (0, -), (1, +), (1, -), the odd weights with a zero mode number [8, 0, 0, 0], so the domain dimensions d^2 are [64, 0, 0, 0]. The least |xi| is [0, 1/10, 1/20, 1/20], attained by [8, 12, 6, 6] weights. The Lagrangian domain is the card's argument, read and not re-proved. E2: the even weights have [12, 8] zero channels. Sigma_DN(6I - W_6) on O_27, O_81 and Q_216 has kernel 1_3 only, so the 360 x 360 Hessians have nullities [12, 8] and ranks [348, 352]. The least positive omega / 2 pi is [1/5, 1/10], over [108, 112] positive channels. 1^T J_F^eff = 1^T J_core holds exactly for W_6 and Y_1 on all three spaces. The four sheet-lifted channels have omega = 0 in R_geom, where a uniform non-neutral source lies outside the range, and omega = pi in R_joint, where H_kin is positive definite. E3: on 1_3^perp, M_hat(0) has eigenvalue 948519/620512 (twice) on O_27, and the skew part vanishes on O_27 and O_81. On Q_216, |c_1 - c_2| / (3 c_off) = 81352950437731118226128/1977993448647072314681363, the card's zero-frequency ratio. The skew eigenvalues are +- i (sqrt3 / 2) times it, and |mu_hat_1| = |mu_hat_2| since the two are conjugate. Scope: E4's Haar scrambling is not recomputed; the card's ratio was matched to |c_1 - c_2| / (3 c_off) among two readings, and only that one gives it. The control drops the sheet lift (r = 1 read as r = 0): E1's counts become [8, 0, 8, 0], exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0180_own.py",
+  "sha256": "5d4c0b58d1fabdd8",
+  "run_as": "python3 relays/claims/banking/q0180_own.py",
+  "control": "python3 relays/claims/banking/q0180_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "158cd7dc6baebcd2"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
