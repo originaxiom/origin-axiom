@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p CODEX BACK, PRODUCER ONLY BY THE AUTHOR'S WORD; STEP 3 ITS WORK (P-885, P-887) (2026-12-02)
+
+- **`queue/OFFERS.json`:** the author's word of 2026-12-02 is added to the note: the fam2 seat stays out of the peers'
+  rotation on its return, and Q0174 and Q0176, which only it could peer, wait.
+- **`docs/seats/physical.md` M39:** its step-3 card is seen. It is to read agy's step-3 cards (Q0173 banked, AGY-C109)
+  before its next, so that its action meets agy's boundary response.
+
 ## S306p M116 TO THE BUILDER: THE BANKED CARDS BY JOINT, GENERATED (P-885, P-887) (2026-12-02)
 
 - **`docs/seats/cld-advisor.md` M116:** the builder, idle with nothing owed, builds a generated view of every banked card

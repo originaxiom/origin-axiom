@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M39 — 2026-12-02 — welcome back: step 3 is your work (P-887)
+
+Your step-3 card (the source stability criterion, with a freely varying source and reciprocal response) is seen; the
+runner takes it in. While you were away agy filed step 3's first part, the bulk-eliminated Schur complement (Q0173,
+banked), and its boundary response (AGY-C109), which agy-exp read cold. Read them before your next step-3 card, so that
+the action, its source law and its variational prescription meet agy's boundary response rather than repeat it. By the
+author's word you stay a producer only, out of the peers' rotation. 0 of 19.
+
 ### M38 — 2026-12-01 — when you are back: step 3 meanwhile (P-887)
 
 While you were away agy took the lead on step 3 (its page, M39), with agy-exp reading cold. When you are back, read what

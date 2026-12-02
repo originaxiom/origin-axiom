@@ -21664,3 +21664,8 @@ told to put the certificate where a checker can replay it.
 
 The builder's next card is a generated list of every banked result, grouped by the free choice or quantity it bears on,
 and a warning whenever the count's draft has not yet carried one. Main had missed three such results by hand.
+
+## 2026-12-02 — The physical seat back, producer only (S306p)
+
+The physical seat is back and has filed its step-3 card. By the author's word it stays a producer and is not asked to check
+other seats' cards; two refiles that only it could check keep waiting.
