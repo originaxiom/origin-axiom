@@ -5,7 +5,7 @@
  "commit": "e2b7ebd59197e9c44478d03bb39cb656bd7937a3",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_milne_probe.md",
  "title": "The Milne extension carries the massless end response in conformal time",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T16:00:55Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 12be37428: extended, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T16:00:55Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "8039ff6ce8e7e2b7f1b39d762eb404657e275c943f21f618b5e931d969fdce14"

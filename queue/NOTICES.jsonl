@@ -1697,3 +1697,11 @@
 {"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0193", "text": "Q0193 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0193", "text": "Q0193 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0187", "text": "Q0187 RETURNED (settled by main in queue/SETTLEMENTS.json at 4d932cf01)"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0194", "text": "Q0194 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0194", "text": "Q0194 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0194.md on the queue's branch"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0190", "text": "Q0190 routed by V1's abstention to fam1-v1-unset-06 on sm3/banking, in its place (D8: Q0190 is this seat's own card (the refile of Q0040, filed on sm/banking); this seat may not bank it)"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0190", "text": "Q0190 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0190", "text": "Q0190 at banking: seals sighted: V1 not yet, V2 at 2026-12-02T16:00:55Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0193", "text": "Q0193 at banking: both seals first sighted by 2026-12-02T16:00:55Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0194", "text": "Q0194 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T16:00:55Z", "branch": null, "card": "Q0194", "text": "Q0194 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
