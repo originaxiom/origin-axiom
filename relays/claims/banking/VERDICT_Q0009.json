@@ -1,0 +1,21 @@
+{
+  "card": "Q0009",
+  "card_commit": "ba8eaf8b88b810c0858ab6431bb2736b906e7efa",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "REFUSE",
+  "reason": "REFUSE: the claim does not hold at N = 25. I enumerated every orbit of L, R and their inverses on (Z/N)^3 with my own code, using the card's definitions exactly: 10 orbits at N = 5, 15 at 7, 26 at 11, 27 at 13 and 72 at 25. Every orbit at 5, 7, 11 and 13 holds a reading (x, x, z). At N = 25, one orbit does not: the orbit of (0, 5, 10). It has 24 readings, all on the leaf x^2 + y^2 + z^2 - xyz = 0. All their coordinates are multiples of 5, since xz - y stays in 5Z when x, y and z are, so the orbit lies in (5Z/25Z)^3. None of the 24 has x = y: listed from the least, they are (0, 5, 10), (0, 5, 15), (0, 10, 5), (0, 10, 20), ... So the census at N = 25 cannot be taken on the plane alone; this orbit would be lost. The control reads the plane as x = y = z, and every level then misses it. Fix: restrict the claim to N = 5, 7, 11 and 13, or add the orbits of (5Z/25Z)^3 that miss the plane (here the one 24-point orbit) to the census at 25.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0009_plane.py",
+    "sha256": "8a493baeb2b74f22",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0009_plane.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0009_plane.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "f85fe20d72bbe429"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
