@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M121
-state: M121 sent (one patch on ceae8f99e); M120 landed
-on: M121: the count's draft carries row 19 unobtainable (P-719), a table of each row's standing with its frame named (on frame A: 0 derived, 6 fitted, 1 chosen, 11 open, 1 unobtainable), and the hand and the Higgs bit apart from C01 to C09 with the reason; the post-hoc peer grade is on main since M106 (fdb3dd828), its tests passing; MAIN_CODE's comment on its own line
-needs: main's word only if part 1 meant more than M106's grade (the README says what)
-next push: the next of main's messages
+read: M123
+state: M122 sent (one patch on 0f006fb5d); M121 landed; M123 next (the figures module, a short series)
+on: M122: seen-first's passing sentence names the heard ledger's lines with no wall reading more than a day after entry (the first commit holding the line, against the HEAD commit) and counts the lines not followed; today all read, 26 of 41 not followed; the ledger's rows carry an extra empty cell, read alike
+needs: nothing to go on
+next push: M123's first patch
 
 # cld-advisor — status
 
