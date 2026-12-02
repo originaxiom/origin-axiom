@@ -1,0 +1,7 @@
+--plant E1 (E1 exit 1): E1 at i and e^(i pi/3), c = 0: real traces, M_P, one invariant line, the trace pairs, A_cusp = 4 sqrt 2 and 6 (errors 2.3e-02, 5.3e-33): False | plants ['E1'] caught: True
+--plant E2 (E2 exit 1): E2 L_2(i) minus the card's 2.719257651: 8.447e-01: False | plants ['E2'] caught: True
+--plant E3 (E3 exit 1): E3 at tau_a: traces' |Im| 3.9e-34, spread 3.0e-34; covariance 8.4e-01, mirror 9.6e-35: False | plants ['E3'] caught: True
+--plant E4 (E4 exit 1): E4 on the 80-degree ray, h = 1/100: L~_max ratios 4.0001, 4.0005; L~_2 ratios 4.0001, 4.0005: False | plants ['E4'] caught: True
+--plant E5 (E5 exit 1): E5 at i, 168 non-zero channels: max |P_s / R_s - K_s| / |K_s| 7.7e+00: False | plants ['E5'] caught: True
+--plant E6 (E6 exit 1): E6 at i: a unit-i channel at (1/5, 2/5) or (1/5, 3/5) with the card's ell = 2 gap and residual and ell = 1 residual: False (0); with its ell = 1 gap too: False: False | plants ['E6'] caught: True
+--plant E7 (E7 exit 1): E7 at tau_0, ell in {1/2, 1, 2, 3} and gamma in {0, 1}: under T and S, largest difference 3.1e-02: False | plants ['E7'] caught: True
