@@ -1,0 +1,19 @@
+D1: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+D2: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+D3: with 'orientable' and S03: dropping unknowns False, keeping them False -> no; first step (dropping): ['K12n549', 'm222', 'K10n29', 'm201', 'K12n582', 'K12n121']
+D4: with 'orientable' and S03: dropping unknowns True, keeping them False -> undecided; first step (dropping): ['m004']
+D5: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+M1: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+M2: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+M3: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+M4: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+M5: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+M6: with 'orientable' and S03: dropping unknowns False, keeping them False -> no; first step (dropping): ['m004', 'm203', 'm202']
+M7: with 'orientable' and S03: dropping unknowns False, keeping them False -> no; first step (dropping): ['m291', 'm389', 'm289']
+M8: with 'orientable' and S03: dropping unknowns True, keeping them True -> yes; first step (dropping): ['m004']
+M6: the members tying m004 at |d_K| = 3 with torsion-free H_1: ['m202', 'm203'], with [2, 2] cusps
+DECISIVE: the census's inputs and Q0168's checks hold: True; K1, my H_1 from presentations, my coker(A - I) and the frozen bundles' h1 agree: True; K2, S03 on the hyperbolic bundles selects exactly m004's and m000's classes: True
+DECISIVE: with 'orientable' and S03, m004 is first and alone on ['D1', 'D2', 'D5', 'M1', 'M2', 'M3', 'M5'] (M4 and M8 moot: every member a knot complement); not on M6, D3, M7; D4 undecided: True
+DECISIVE: on D1 and D2 'orientable' alone does it: True; on M6 m202 and m203 (two cusps, torsion-free H_1, |d_K| = 3) tie m004: True
+NOT CHECKED: the post hoc reading of D4 (the four-punctured sphere's mapping torus as m203, by SnapPy) and the amphicheirality reading
+RESULT: ACCEPT: S03's census reproduces
