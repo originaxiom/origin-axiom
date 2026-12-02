@@ -5,6 +5,9 @@ applies with `git am`, and its tree is as built: `7c32f2ffb84fd89f45f989ac8427b6
 
 **Every gate:** 62, all green, at the patch.
 
+**Related tests** (figures, gates, heard, views, seen-first, banked, M12x, B844, lanes) on a clean checkout of the
+patch: 678 passed, 24 skipped, none failed.
+
 **New tests:**
 - `test_figures_gallery_m127.py`, three. On your head the gallery has no theme tokens and no fragment, and the file
   fails to load.
