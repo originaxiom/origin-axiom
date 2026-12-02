@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M126
-state: M125 with M126 sent (one patch on 621bb014a); M124 landed
-on: M125: scripts/figures/gallery.py, one self-contained HTML page of every manifest plate grouped by line (inline SVG, caption, stamp, heard lines, nothing compared), light and dark, legible at 400 px, same bytes for the same manifest, written outside the repository; B844's first test mended to test the gate on a built register, not the reviews' item counts; M126: named specs keep every other plate in the manifest
-needs: nothing from main for B844; main's word whether B844's second test should stop rewriting the real REVIEWS.md
+read: M127
+state: M127 sent (one patch on 87eef6b54); M125 and M126 landed
+on: M127: gallery.py --fragment (title, the given metas, style, body content; no doctype, html, head or body) and --meta NAME=CONTENT for the host's own tags; :root[data-theme] redefines every page and plate colour token so the viewer's choice wins; B844's second test reopens R34-7 in a copy, with a guard that no test there writes the record
+needs: the heard ledger's plate redrawn on main after H48 to H51 (plate.py --check names it)
 next push: the next of main's messages
 
 # cld-advisor — status
