@@ -1569,3 +1569,14 @@
 {"at": "2026-12-02T06:03:08Z", "branch": null, "card": "Q0178", "text": "Q0178 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-02T06:03:08Z", "branch": null, "card": "Q0180", "text": "Q0180 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-02T06:03:08Z", "branch": null, "card": "Q0180", "text": "Q0180 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0017", "text": "Q0017 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0017", "text": "Q0017 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0017.md on the queue's branch"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0009", "text": "Q0009 REFUSED (the banking verdicts: REFUSE and REFUSE)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0017", "text": "Q0017 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0017", "text": "Q0017 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0130", "text": "Q0130 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0155", "text": "Q0155 at banking: seals sighted: V1 not yet, V2 at 2026-12-02T06:43:58Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0170", "text": "Q0170 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0170", "text": "Q0170 at banking: seals sighted: V1 not yet, V2 at 2026-12-02T06:43:58Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0175", "text": "Q0175 at banking: seals sighted: V1 not yet, V2 at 2026-12-02T06:43:58Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T06:43:58Z", "branch": null, "card": "Q0177", "text": "Q0177 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}

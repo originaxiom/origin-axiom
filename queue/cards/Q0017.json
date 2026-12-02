@@ -5,7 +5,7 @@
  "commit": "9dfb1bef238ac9a3a8944198eb1a8e1d189a5cb7",
  "card_path": "relays/claims/CLAIM_2026-11-27_a2_leg5_tower_modular_bridge.md",
  "title": "All-k universal tensor-halving and frozen golden defect on O_{3^k} x Leg(5), Level-30 exact halving, Leg(5) chiral walk Pauli algebra, zero-parameter Siegel I4/I6 interior stabilization, and exact 5-division chiral-pole theorem on H (0 of 1",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-12-02T06:43:58Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 2fe120c05: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T06:43:58Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "9c17a97ab8a0aca4ba237c9a5fe9b6bc4980abeee4e60d1d7aae9e222bbddb46"
