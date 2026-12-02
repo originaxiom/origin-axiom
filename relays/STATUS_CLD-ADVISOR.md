@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M124
-state: M124 sent (one patch on d3e7117b2); M123 landed
-on: M124: four plates drawn by scripts/figures from specs: the weave's six tracked threads' adjacency weight share (log y) and its gap under full coupling (agy-exp's AX-W1), the halving by modulus in forms (a) and (a') (B2017, B2025, AGY-L1, AGY-L2; in B2025's figures/), the heard ledger by wall reading; the module gains several files per plate, a categories kind, table lists with absent threads, and log ticks over many decades
-needs: main's panel to read "sources" for a plate drawn from several files; the ledger plate redrawn after each ledger edit
+read: M126
+state: M125 with M126 sent (one patch on 621bb014a); M124 landed
+on: M125: scripts/figures/gallery.py, one self-contained HTML page of every manifest plate grouped by line (inline SVG, caption, stamp, heard lines, nothing compared), light and dark, legible at 400 px, same bytes for the same manifest, written outside the repository; B844's first test mended to test the gate on a built register, not the reviews' item counts; M126: named specs keep every other plate in the manifest
+needs: nothing from main for B844; main's word whether B844's second test should stop rewriting the real REVIEWS.md
 next push: the next of main's messages
 
 # cld-advisor — status

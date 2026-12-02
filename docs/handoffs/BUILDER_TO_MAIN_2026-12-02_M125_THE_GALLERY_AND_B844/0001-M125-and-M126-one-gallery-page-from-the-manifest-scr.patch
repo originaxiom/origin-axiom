@@ -1,0 +1,630 @@
+From 94f3f78a9c9f09d9bb81c0c24dc61972edd5448f Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 2 Dec 2026 22:35:39 +0000
+Subject: [PATCH] M125 and M126: one gallery page from the manifest
+ (scripts/figures/gallery.py); B844's test mended to test the gate, not the
+ reviews' item counts; named plates keep the manifest whole (P-885, P-887)
+
+---
+ CHANGELOG.md                       |  24 +++++
+ PROGRESS_LOG.md                    |   9 ++
+ docs/figures/README.md             |  10 +-
+ docs/views/BANKED_BY_JOINT.md      |   2 +-
+ docs/views/CONTEXT_RECOVERY.md     |   2 +-
+ docs/views/THE_SPINE.md            |   4 +-
+ scripts/figures/gallery.py         | 160 +++++++++++++++++++++++++++++
+ scripts/figures/plate.py           |  26 ++++-
+ tests/test_b844_review_gate.py     |  31 ++++--
+ tests/test_figures_gallery_m125.py | 108 +++++++++++++++++++
+ tests/test_figures_named_m126.py   |  84 +++++++++++++++
+ 11 files changed, 444 insertions(+), 16 deletions(-)
+ create mode 100644 scripts/figures/gallery.py
+ create mode 100644 tests/test_figures_gallery_m125.py
+ create mode 100644 tests/test_figures_named_m126.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 0be6370a2..9bac35f54 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,29 @@
+ # Changelog
+ 
++## S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)
++
++- **`scripts/figures/gallery.py`:** one self-contained HTML page from `docs/figures/MANIFEST.json`, written outside the
++  repository to the path given, for main to publish to the author's phone at landings.
++  - **What it holds:** every plate, grouped by line, with its SVG inline. In text: the title, the caption, the stamp
++    (each source, branch, SHA-256 and commit; a plate of several files names each), the heard lines and "Nothing
++    compared with data".
++  - **Its form:** light and dark, legible at 400 px, nothing loaded from outside.
++  - **Same in, same out:** the same manifest gives the same bytes; there is no date in it.
++  - **It refuses** a plate whose SVG or data is missing, and a path inside the repository.
++- **`tests/test_b844_review_gate.py` mended:** its first test required the last five review blocks to hold four items
++  or more each. That is a fact about the reviews, not the gate. Reviews 92 to 95 hold 1 to 3, which the gate reads
++  whole, so the test failed on main's head.
++  - It now builds a register with a wrapped item before an open one. The gate must see the open one and fail, and pass
++    once it is resolved.
++  - Under the old contiguous-run reading, the test fails.
++- **M126, `plate.py` with named specs:** it redraws those plates, and the manifest keeps every other plate as it stands.
++  It had been rewritten with the named plates alone.
++  - A named plate refused, or one whose id is another plate's, leaves the manifest as it was.
++  - With no names, the manifest is rebuilt from every spec on disk, as before.
++- **Tests:** `tests/test_figures_gallery_m125.py` (four) and `tests/test_figures_named_m126.py` (two). On main's head
++  the script is missing and the named run drops plates, so all fail. Each of 15 changes to the gallery's rules and 5
++  to the manifest's fails a test.
++
+ ## S306p M124 LANDED (THE HAND-DRAWN PLATES AS SPECS); SM3'S BANKING LANE WATCHED (P-885, P-887) (2026-12-02)
+ 
+ - **M124 (the builder's patch, applied):** four plates drawn by the module from committed outputs: the weave's frontier
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 84e8efded..662835b7c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21858,3 +21858,12 @@
+ what the wall reading said of them. The phone gallery reads them from the same place as every other figure.
+ 
+ 0 of 19.
++
++## 2026-12-02 — Every figure on one page for the phone (S306p)
++
++**What happened.** All the figures can now be gathered into a single page that works on a phone, in light or dark, with
++each figure's source and the fact that nothing in it was compared with experiment. A repository check that had been
++failing since the reviews grew shorter now tests the thing it was written for. Redrawing one figure by name no longer drops the others
++from the list the gallery reads.
++
++0 of 19.
+diff --git a/docs/figures/README.md b/docs/figures/README.md
+index e6fcd7eb0..cbd099a55 100644
+--- a/docs/figures/README.md
++++ b/docs/figures/README.md
+@@ -8,13 +8,21 @@
+   gives its form.
+ - **Generate:** `python3 scripts/figures/plate.py` writes every plate (`figures/<plate>.svg` and its data) and this
+   folder's `MANIFEST.json`.
++  Named specs (`plate.py <spec> ...`) redraw only those plates, and the manifest keeps every other plate as it stands
++  (main's M126).
+ - **Check:** `python3 scripts/figures/plate.py --check` writes nothing and says what is not current.
+ - **A seat's output** stays on the seat's branch. Its spec lives here and names it as `<branch>:<path>`. The plate and
+   its data are written in this folder.
+ - **What a plate carries:** a caption in plain words; its source, the file's SHA-256 and the commit; "Nothing compared
+   with data"; and only reference lines the record names, each citing where (an arc, a register row, a heard line or a
+   file).
+-- **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else. The author's panel (a
++- **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else.
++- **The gallery (main's M125):** `python3 scripts/figures/gallery.py OUT.html` writes one self-contained page outside
++  the repository. It holds every plate in the manifest, grouped by line, each with its SVG inline and, in text, its
++  title, caption, stamp (each source, branch, SHA-256 and commit), heard lines and "Nothing compared with data". It is
++  light and dark, legible at 400 px (a plate scrolls sideways inside its frame rather than shrink past reading), and
++  loads nothing from outside. The same manifest gives the same bytes. Main publishes it to the author's phone at
++  landings. The author's panel (a
+   Plates view) and the phone gallery read them, and both are main's.
+ 
+ ## The seats' data form (main's M123 point 5)
+diff --git a/docs/views/BANKED_BY_JOINT.md b/docs/views/BANKED_BY_JOINT.md
+index 6c0b3d5cb..494fbd67f 100644
+--- a/docs/views/BANKED_BY_JOINT.md
++++ b/docs/views/BANKED_BY_JOINT.md
+@@ -1,5 +1,5 @@
+ <!-- GENERATED by scripts/views/generate.py (scripts/queue/banked.py) -- DO NOT EDIT BY HAND.
+-     Source of truth: the cards on the queue's branch, built from the queue's branch at 01102073f0a0b36a2d6c30022878b81356e4e9d7.
++     Source of truth: the cards on the queue's branch, built from the queue's branch at ff93e8767e4ab326348eeae88ff9a5f67373eac9.
+      Hand-editing a generated view reintroduces exactly the drift it prevents. -->
+ 
+ # The banked cards by joint
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 4164eb397..4f08cb159 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)”
+ - “S306p M124 LANDED (THE HAND-DRAWN PLATES AS SPECS); SM3'S BANKING LANE WATCHED (P-885, P-887) (2026-12-02)”
+ - “S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)”
+ - “S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)”
+@@ -60,7 +61,6 @@
+ - “S306p THE FIGURES MODULE, PATCH 2: THE ADVISORY (P-887; main's M123 point 4) (2026-12-02)”
+ - “S306p THE FIGURES MODULE, PATCH 1: THE SHARED STYLE AND THE PLATE (P-887; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; main's M123) (2026-12-02)”
+ - “S306p NO HEARD LINE GOES UNREAD: AN ADVISORY FOR THE HEARD LEDGER (P-887; main's M122) (2026-12-02)”
+-- “S306p M121 LANDED (THE COUNT: AN UNOBTAINABLE COLUMN, FRAMES NAMED, THE OVERLAP TRACKED APART); AGY-002'S TOWER NOT SILENT (HEARD, H37 TO H41) (P-885, P-887) (2026-12-02)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 85bb433ed..167f37a08 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1613 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1615 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2002,7 +2002,9 @@
+ 
+ - — `test_banked_by_joint_m116.py` 
+ - — `test_figures_advisory_m123.py` 
++- — `test_figures_gallery_m125.py` 
+ - — `test_figures_kinds_m124.py` 
++- — `test_figures_named_m126.py` 
+ - — `test_figures_plate_m123.py` 
+ - — `test_figures_seat_data_m123.py` 
+ - — `test_heard_ledger_m122.py` 
+diff --git a/scripts/figures/gallery.py b/scripts/figures/gallery.py
+new file mode 100644
+index 000000000..0b100367f
+--- /dev/null
++++ b/scripts/figures/gallery.py
+@@ -0,0 +1,160 @@
++#!/usr/bin/env python3
++"""The gallery: every plate of the manifest on one self-contained HTML page (main's M125 point 1; register row P-887).
++
++Main publishes the page to the author's phone at landings. The page is written OUTSIDE the repository, to the path
++given: it is a copy for reading, and the plates, their data and the manifest stay the record.
++
++WHAT IT HOLDS: every plate the manifest names, grouped by its line. Each plate has its SVG inline, exactly the bytes in
++the repository, and in text beside it: its title, its caption, its stamp (each source file, its branch where it is on a
++seat's branch, its SHA-256 and its commit), the heard lines it draws, and "Nothing compared with data."
++ITS FORM: light and dark by the viewer's preference; legible at 400 px (the text wraps; a plate keeps a width at which
++its own labels can be read and scrolls sideways inside its frame); nothing loaded from outside the page.
++The same manifest, plates and data give the same bytes: nothing in it is a date or a clock.
++
++    python3 scripts/figures/gallery.py OUT.html      # exit 0 written; 2 refused (a plate or its data missing, or
++                                                      # OUT inside the repository)"""
++import hashlib
++import html
++import json
++import pathlib
++import re
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[2]
++MANIFEST = "docs/figures/MANIFEST.json"
++NOTHING_COMPARED = "Nothing compared with data."
++PLATE_MIN_WIDTH = 600          # px: below this a plate's 12 px labels shrink past reading; its frame scrolls instead
++
++CSS = """
++:root{--page:#ffffff;--ink:#1c1c1e;--ink2:#5b5b60;--rule:#e4e4e7;--card:#fafafa}
++@media (prefers-color-scheme: dark){:root{--page:#111114;--ink:#f2f2f5;--ink2:#a1a1aa;--rule:#2e2e33;--card:#18181b}}
++*{box-sizing:border-box}
++body{margin:0;background:var(--page);color:var(--ink);
++ font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
++main{max-width:880px;margin:0 auto;padding:16px}
++h1{font-size:22px;line-height:1.25;margin:8px 0 4px}
++h2{font-size:19px;margin:32px 0 8px;padding-top:8px;border-top:1px solid var(--rule)}
++h3{font-size:17px;line-height:1.3;margin:0 0 8px}
++p,li,footer,code{overflow-wrap:anywhere}
++.lead{color:var(--ink2);margin:0 0 12px}
++nav ul{margin:0;padding-left:20px}
++a{color:inherit}
++article{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:12px;margin:16px 0}
++.frame{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:4px}
++.frame svg{display:block;min-width:%dpx}
++.caption{margin:10px 0 6px}
++.stamp{color:var(--ink2);font-size:13px;margin:0;padding-left:18px}
++.stamp code{font-size:12px}
++.heard,.nothing{color:var(--ink2);font-size:14px;margin:6px 0 0}
++footer{color:var(--ink2);font-size:13px;margin:32px 0 16px}
++""" % PLATE_MIN_WIDTH
++
++
++def esc(s):
++    return html.escape(str(s), quote=True)
++
++
++def slug(s):
++    return "line-" + (re.sub(r"[^a-z0-9]+", "-", str(s).lower()).strip("-") or "plates")
++
++
++def _sources(entry, data):
++    """[(key or "", source table)] of a plate: one file ("source") or several by key ("sources", M124)"""
++    if isinstance(data.get("sources"), dict):
++        return sorted(data["sources"].items())
++    if isinstance(entry.get("sources"), dict):
++        return sorted(entry["sources"].items())
++    src = data.get("source") or entry.get("source")
++    return [("", src)] if isinstance(src, dict) else []
++
++
++def plate_html(entry, svg, data):
++    out = ['<article id="plate-%s">\n' % esc(entry["plate"]),
++           "<h3>%s</h3>\n" % esc(entry.get("title") or data.get("title") or entry["plate"]),
++           '<div class="frame">\n%s\n</div>\n' % svg.rstrip("\n")]
++    if data.get("caption"):
++        out.append('<p class="caption">%s</p>\n' % esc(data["caption"]))
++    out.append('<ul class="stamp">\n<li>%s</li>\n' % esc(entry.get("owner", "")))
++    for key, s in _sources(entry, data):
++        where = esc(s.get("file", ""))
++        if s.get("branch"):
++            where += " on " + esc(s["branch"])
++        out.append("<li>%s%s<br>SHA-256 <code>%s</code><br>commit <code>%s</code></li>\n"
++                   % ((esc(key) + ": ") if key else "", where, esc(s.get("sha256", "")), esc(s.get("commit", ""))))
++    out.append("</ul>\n")
++    heard = entry.get("heard") or []
++    if heard:
++        out.append('<p class="heard">Heard: %s</p>\n' % esc(", ".join(heard)))
++    out.append('<p class="nothing">%s</p>\n</article>\n' % NOTHING_COMPARED)
++    return "".join(out)
++
++
++def build(root=ROOT):
++    """the page's text; raises ValueError when a plate or its data cannot be read"""
++    root = pathlib.Path(root)
++    mf = root / MANIFEST
++    try:
++        raw = mf.read_bytes()
++        plates = json.loads(raw.decode("utf-8"))["plates"]
++    except (OSError, ValueError, KeyError) as exc:
++        raise ValueError("%s cannot be read (%s)" % (MANIFEST, exc))
++    lines = {}
++    for e in plates:
++        lines.setdefault(e.get("line") or "plates", []).append(e)
++    body, toc = [], []
++    for line in sorted(lines):
++        entries = sorted(lines[line], key=lambda e: e["plate"])
++        toc.append('<li><a href="#%s">%s</a> (%d)</li>\n' % (slug(line), esc(line), len(entries)))
++        body.append('<section id="%s">\n<h2>%s</h2>\n' % (slug(line), esc(line)))
++        for e in entries:
++            try:
++                svg = (root / e["svg"]).read_text(encoding="utf-8")
++                data = json.loads((root / e["data"]).read_text(encoding="utf-8"))
++            except (OSError, ValueError, KeyError) as exc:
++                raise ValueError("plate %s: its SVG or data cannot be read (%s)" % (e.get("plate"), exc))
++            if not svg.lstrip().startswith("<svg"):
++                raise ValueError("plate %s: %s is not an SVG" % (e["plate"], e["svg"]))
++            body.append(plate_html(e, svg, data))
++        body.append("</section>\n")
++    n = len(plates)
++    return "".join([
++        "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n",
++        '<meta name="viewport" content="width=device-width, initial-scale=1">\n',
++        '<meta name="color-scheme" content="light dark">\n',
++        "<title>The plates</title>\n<style>%s</style>\n</head>\n<body>\n<main>\n" % CSS,
++        "<h1>The plates</h1>\n",
++        '<p class="lead">%d plate%s from the record, drawn by code from committed outputs. '
++        "Each names its source, its SHA-256 and its commit.</p>\n" % (n, "" if n == 1 else "s"),
++        "<nav>\n<ul>\n%s</ul>\n</nav>\n" % "".join(toc),
++        "".join(body),
++        "<footer>From %s, SHA-256 <code>%s</code>. %s</footer>\n" % (MANIFEST, hashlib.sha256(raw).hexdigest(),
++                                                                       NOTHING_COMPARED),
++        "</main>\n</body>\n</html>\n"])
++
++
++def write(out, root=ROOT):
++    out = pathlib.Path(out).resolve()
++    r = pathlib.Path(root).resolve()
++    if out == r or r in out.parents:
++        raise ValueError("%s is inside the repository: the gallery is written outside it" % out)
++    text = build(root)
++    out.parent.mkdir(parents=True, exist_ok=True)
++    out.write_text(text, encoding="utf-8")
++    return text
++
++
++def main(argv):
++    if len(argv) != 1:
++        print(__doc__.split("\n\n")[-1])
++        return 2
++    try:
++        text = write(argv[0])
++    except ValueError as exc:
++        print("refused: %s" % exc)
++        return 2
++    print("gallery written: %s (%d plates, %d bytes)" % (argv[0], text.count("<article "), len(text.encode("utf-8"))))
++    return 0
++
++
++if __name__ == "__main__":
++    sys.exit(main(sys.argv[1:]))
+diff --git a/scripts/figures/plate.py b/scripts/figures/plate.py
+index c173e3a0d..cc49165e6 100644
+--- a/scripts/figures/plate.py
++++ b/scripts/figures/plate.py
+@@ -53,7 +53,8 @@
+ never stamped with a commit that does not hold what it drew. The same spec and the same committed file give the same
+ bytes (style.py draws without a plotting library).
+ 
+-    python3 scripts/figures/plate.py [SPEC ...]      # every spec under frontier/, relays/ and docs/figures/ if none given
++    python3 scripts/figures/plate.py [SPEC ...]      # every spec under frontier/, relays/ and docs/figures/ if none given;
++                                                     # named specs redraw those plates, and the manifest keeps the rest
+     python3 scripts/figures/plate.py --check         # writes nothing; exit 1 if a plate or the manifest is not current
+ Exit 0 when every plate holds, 1 when one does not, 2 when a spec does not hold its form."""
+ import hashlib
+@@ -422,8 +423,19 @@
+     return json.dumps(obj, indent=1, sort_keys=True, ensure_ascii=False) + "\n"
+ 
+ 
++def _kept(root, drawn):
++    """the manifest's plates other than those just drawn, as they stand (main's M126: naming specs redraws those plates
++    and keeps every other plate; it never shrinks the manifest to the named ones)"""
++    try:
++        old = json.loads((pathlib.Path(root) / MANIFEST).read_text(encoding="utf-8")).get("plates") or []
++    except (OSError, ValueError):
++        return []
++    return [e for e in old if isinstance(e, dict) and e.get("spec") not in drawn]
++
++
+ def run(paths=None, root=ROOT, check=False, out=sys.stdout):
+     root = pathlib.Path(root)
++    named = bool(paths)
+     paths = [pathlib.Path(p) for p in paths] if paths else specs(root)
+     entries, problems, stale = [], [], []
+     seen = {}
+@@ -446,14 +458,22 @@
+             else:
+                 f.parent.mkdir(parents=True, exist_ok=True)
+                 f.write_text(body, encoding="utf-8")
++    listed = list(entries)
++    if named:                                        # the plates not named stay in the manifest as they stand
++        for e in _kept(root, {x["spec"] for x in entries}):
++            if e.get("plate") in seen:
++                problems.append("%s: its plate id %s is the manifest's plate from %s too" % (
++                    seen[e["plate"]], e["plate"], e.get("spec")))
++                continue
++            listed.append(e)
+     manifest = _dump({"note": "every plate of the record (scripts/figures/plate.py; main's M123): its line, its owner, its "
+                               "SVG and data, its spec and its committed source. Generated: do not edit by hand.",
+-                      "plates": sorted(entries, key=lambda e: (e["line"], e["plate"]))})
++                      "plates": sorted(listed, key=lambda e: (e.get("line", ""), e.get("plate", "")))})
+     mf = root / MANIFEST
+     if check:
+         if paths and (not mf.is_file() or mf.read_text(encoding="utf-8") != manifest):
+             stale.append(MANIFEST)
+-    elif entries or mf.is_file():
++    elif (entries or mf.is_file()) and not (named and problems):
+         mf.parent.mkdir(parents=True, exist_ok=True)
+         mf.write_text(manifest, encoding="utf-8")
+     for b in problems:
+diff --git a/tests/test_b844_review_gate.py b/tests/test_b844_review_gate.py
+index 5d386d267..da675ac1f 100644
+--- a/tests/test_b844_review_gate.py
++++ b/tests/test_b844_review_gate.py
+@@ -15,15 +15,28 @@
+ REV = ROOT / "docs" / "progress" / "REVIEWS.md"
+ 
+ 
+-def test_the_gate_sees_whole_blocks_not_just_the_first_run():
+-    """The defect: multi-line items truncated the block. Blocks must now be many items each."""
+-    t = REV.read_text(encoding="utf-8")
+-    parts = re.split(r"### Action items \(Review [^)]+\)\n", t)
+-    blocks = [p.split("\n## ")[0].split("anchor-commit")[0] for p in parts[1:]]
+-    recent = blocks[-5:]
+-    counts = [len(re.findall(r"^- \[", b, re.M)) for b in recent]
+-    assert all(c >= 4 for c in counts), (
+-        f"recent blocks parse to {counts} items -- the old regex saw 1 each, which is the bug")
++def test_the_gate_sees_whole_blocks_not_just_the_first_run(tmp_path, monkeypatch):
++    """The defect: a wrapped item truncated the block, so an open item after it was never seen.
++
++    On a register built here: a superseded block whose first item wraps onto a continuation line, with an open item
++    after it. The old contiguous-run reading stopped at the wrap and saw one item, none open; the gate must see the open
++    one and fail, and pass once it is resolved. [Mended 2026-12-02, main's M125 point 2: this test used to require the
++    record's last five blocks to hold four items or more each. That is a fact about the reviews, not the gate: Reviews
++    92 to 95 hold 1 to 3 items, the gate reads them whole, and the test failed on main's head.]"""
++    reg = tmp_path / "docs" / "progress"
++    reg.mkdir(parents=True)
++    text = ("## Review 1\n\n### Action items (Review 1)\n"
++            "- [x] R1-1: an item long enough that it wraps\n  onto a continuation line (owner: cc)\n"
++            "- [x] R1-2: a second item\n  wrapped too\n"
++            "- [ ] R1-3: still open, after two wrapped items\n\n"
++            "## Review 2\n\n### Action items (Review 2)\n- [ ] R2-1: the live block's item\n")
++    (reg / "REVIEWS.md").write_text(text, encoding="utf-8")
++    monkeypatch.setattr(g, "ROOT", str(tmp_path))
++    ok, msg = g.gate_review_actions()
++    assert not ok and "1 open item(s) in a superseded review's block" in msg, msg
++    (reg / "REVIEWS.md").write_text(text.replace("- [ ] R1-3", "- [x] R1-3"), encoding="utf-8")
++    ok, msg = g.gate_review_actions()
++    assert ok and "1 open in the latest block" in msg, msg
+ 
+ 
+ def test_the_gate_passes_and_can_still_fail():
+diff --git a/tests/test_figures_gallery_m125.py b/tests/test_figures_gallery_m125.py
+new file mode 100644
+index 000000000..1d31d4e5d
+--- /dev/null
++++ b/tests/test_figures_gallery_m125.py
+@@ -0,0 +1,108 @@
++"""2026-12-02 (main's M125 point 1; register row P-887): the gallery, one self-contained HTML page from the manifest.
++
++Main publishes it to the author's phone at landings. It holds every plate the manifest names, grouped by line, each
++with its SVG inline and, in text, its title, caption, stamp (each source, branch, SHA-256 and commit), heard lines and
++"Nothing compared with data"; light and dark; nothing loaded from outside; the same manifest gives the same bytes; it is
++written outside the repository. On a repository built here, and on the repository's own manifest."""
++import importlib.util
++import json
++import pathlib
++import re
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("gallery_for_m125", ROOT / "scripts" / "figures" / "gallery.py")
++GA = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(GA)
++
++SHA = "a" * 64
++
++
++def _plate(root, plate, line, owner, sources=None, source=None, heard=()):
++    figs = root / "docs" / "figures"
++    figs.mkdir(parents=True, exist_ok=True)
++    svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480"><text>%s & <drawn></text></svg>\n' % plate
++    (figs / (plate + ".svg")).write_text(svg.replace("& <drawn>", "&amp; &lt;drawn&gt;"))
++    data = {"plate": plate, "title": "Title of " + plate, "caption": "The caption of %s <in words>." % plate}
++    data.update({"sources": sources} if sources else {"source": source})
++    (figs / (plate + ".data.json")).write_text(json.dumps(data))
++    entry = {"plate": plate, "line": line, "title": "Title of " + plate, "owner": owner, "heard": list(heard),
++             "svg": "docs/figures/%s.svg" % plate, "data": "docs/figures/%s.data.json" % plate}
++    entry.update({"sources": sources} if sources else {"source": source})
++    return entry
++
++
++def _repo(tmp_path):
++    root = tmp_path / "repo"
++    entries = [
++        _plate(root, "tower", "the tower", "relays/t on seat/x",
++               source={"file": "relays/t/out.json", "branch": "seat/x", "sha256": SHA, "commit": "c" * 40},
++               heard=["H37", "H38"]),
++        _plate(root, "census", "the census", "B9", sources={
++            "one": {"file": "frontier/B9/run.txt", "sha256": "b" * 64, "commit": "d" * 40},
++            "two": {"file": "out.json", "branch": "seat/y", "sha256": "e" * 64, "commit": "f" * 40}}),
++        _plate(root, "tower-two", "the tower", "B7", source={"file": "frontier/B7/o.json", "sha256": SHA,
++                                                             "commit": "1" * 40})]
++    entries = entries[::-1]                       # out of order in the manifest: the page orders lines and plates
++    (root / "docs" / "figures" / "MANIFEST.json").write_text(json.dumps({"plates": entries}))
++    return root, entries
++
++
++def test_the_page_holds_every_plate_grouped_by_line_with_its_stamp(tmp_path):
++    root, entries = _repo(tmp_path)
++    page = GA.write(tmp_path / "out" / "gallery.html", root)
++    assert page == (tmp_path / "out" / "gallery.html").read_text(encoding="utf-8")
++    assert page.count("<article ") == 3 and page.count("<svg ") == 3
++    for e in entries:
++        svg = (root / e["svg"]).read_text().rstrip("\n")
++        assert svg in page, e["plate"]                                   # the plate's own bytes, inline
++        assert "Title of %s</h3>" % e["plate"] in page
++        assert "The caption of %s &lt;in words&gt;." % e["plate"] in page
++    # grouped by line, the lines in order, the plates of a line together
++    assert page.index('<h2>the census</h2>') < page.index('id="plate-census"') < page.index('<h2>the tower</h2>') \
++        < page.index('id="plate-tower"') < page.index('id="plate-tower-two"')
++    assert '<a href="#line-the-tower">the tower</a> (2)' in page
++    # the stamp: owner, each source with its branch, SHA-256 and commit; heard lines; nothing compared
++    for words in ("relays/t/out.json on seat/x", SHA, "c" * 40, "one: frontier/B9/run.txt", "two: out.json on seat/y",
++                  "b" * 64, "e" * 64, "f" * 40, "Heard: H37, H38", "<li>B9</li>"):
++        assert words in page, words
++    assert page.count("Nothing compared with data.") == 3 + 1          # each plate's line and the footer
++    assert len(re.findall(r'<p class="nothing">Nothing compared with data\.</p>', page)) == 3
++    assert "prefers-color-scheme: dark" in page and 'name="viewport"' in page
++
++
++def test_the_same_manifest_gives_the_same_bytes_and_nothing_is_loaded(tmp_path):
++    root, _ = _repo(tmp_path)
++    a, b = GA.build(root), GA.build(root)
++    assert a == b
++    assert not re.search(r"""\bsrc=|@import|url\(|<link\b|<script\b|href=["']?(?:https?:)?//""", a)
++    mf = root / "docs" / "figures" / "MANIFEST.json"
++    mf.write_text(mf.read_text().replace("the census", "the census, renamed"))
++    assert GA.build(root) != a                                            # the manifest is what it reads
++
++
++def test_it_refuses_a_missing_plate_and_a_path_inside_the_repository(tmp_path):
++    root, entries = _repo(tmp_path)
++    with pytest.raises(ValueError, match="inside the repository"):
++        GA.write(root / "docs" / "gallery.html", root)
++    assert not (root / "docs" / "gallery.html").exists()
++    (root / entries[1]["svg"]).unlink()
++    with pytest.raises(ValueError, match="plate census: its SVG or data cannot be read"):
++        GA.build(root)
++    (root / entries[1]["svg"]).write_text("not a plate\n")
++    with pytest.raises(ValueError, match="is not an SVG"):
++        GA.build(root)
++    inside = ROOT / "docs" / "figures" / "gallery-test-m125.html"
++    assert GA.main([str(inside)]) == 2 and not inside.exists() and GA.main([]) == 2
++
++
++def test_the_repository_s_manifest_makes_a_page_of_every_plate(tmp_path):
++    plates = json.loads((ROOT / "docs" / "figures" / "MANIFEST.json").read_text())["plates"]
++    assert GA.main([str(tmp_path / "gallery.html")]) == 0
++    page = (tmp_path / "gallery.html").read_text(encoding="utf-8")
++    assert page.count("<article ") == len(plates) >= 5
++    for p in plates:
++        assert 'id="plate-%s"' % p["plate"] in page and (ROOT / p["svg"]).read_text().rstrip("\n") in page
+diff --git a/tests/test_figures_named_m126.py b/tests/test_figures_named_m126.py
+new file mode 100644
+index 000000000..3a77ffa4e
+--- /dev/null
++++ b/tests/test_figures_named_m126.py
+@@ -0,0 +1,84 @@
++"""2026-12-02 (main's M126; register row P-887): naming specs redraws only those plates, and the manifest keeps every
++other plate as it stands.
++
++Main drew two plates by name and the manifest was rewritten with those two alone; the other five were dropped until a run
++with no arguments restored them. On a repository built here, with made-up data."""
++import importlib.util
++import io
++import json
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("plate_for_m126", ROOT / "scripts" / "figures" / "plate.py")
++PL = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(PL)
++
++
++def _spec(plate, data, line="the tower"):
++    return {"plate": plate, "title": plate, "caption": "A value level by level, made up here.", "line": line,
++            "data": data, "kind": "line", "x": {"label": "n"}, "y": {"label": "value"},
++            "series": [{"name": "A", "list": "levels", "x": "n", "y": "v"}]}
++
++
++def _repo(tmp_path):
++    repo = tmp_path / "repo"
++    figs = repo / "docs" / "figures"
++    figs.mkdir(parents=True)
++    g = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=repo, check=True,
++                                  capture_output=True, text=True).stdout
++    for name in ("one", "two", "three"):
++        (figs / (name + ".json")).write_text(json.dumps({"levels": [{"n": i, "v": i * len(name)} for i in range(1, 4)]}))
++        (figs / (name + ".plate.json")).write_text(json.dumps(_spec("plate-" + name, name + ".json",
++                                                                    line="line " + name)))
++    g("init", "-q", "-b", "main")
++    g("add", "-A")
++    g("commit", "-q", "-m", "three plates")
++    return repo, figs, g
++
++
++def _run(repo, *paths, check=False):
++    buf = io.StringIO()
++    return PL.run([str(p) for p in paths] or None, root=repo, check=check, out=buf), buf.getvalue()
++
++
++def _plates(repo):
++    return [e["plate"] for e in json.loads((repo / PL.MANIFEST).read_text())["plates"]]
++
++
++def test_one_plate_drawn_by_name_leaves_the_others_in_the_manifest(tmp_path):
++    repo, figs, g = _repo(tmp_path)
++    assert _run(repo)[0] == 0 and _plates(repo) == ["plate-one", "plate-three", "plate-two"]
++    whole = (repo / PL.MANIFEST).read_text()
++    code, text = _run(repo, figs / "two.plate.json")
++    assert code == 0 and "1 plate(s) written" in text, text
++    assert (repo / PL.MANIFEST).read_text() == whole                    # the same manifest, all three
++    assert _run(repo, figs / "two.plate.json", check=True)[0] == 0       # and current, checked by name
++    # a named plate whose data moved: its own entry is redrawn, the others stand as they were
++    (figs / "two.json").write_text(json.dumps({"levels": [{"n": 1, "v": 9}, {"n": 2, "v": 8}]}))
++    g("commit", "-q", "-am", "two moved")
++    before = {e["plate"]: e for e in json.loads(whole)["plates"]}
++    assert _run(repo, figs / "two.plate.json")[0] == 0
++    after = {e["plate"]: e for e in json.loads((repo / PL.MANIFEST).read_text())["plates"]}
++    assert set(after) == set(before) and after["plate-one"] == before["plate-one"]
++    assert after["plate-three"] == before["plate-three"] and after["plate-two"] != before["plate-two"]
++
++
++def test_a_named_plate_refused_or_clashing_leaves_the_manifest_as_it_was(tmp_path):
++    repo, figs, g = _repo(tmp_path)
++    _run(repo)
++    whole = (repo / PL.MANIFEST).read_text()
++    (figs / "three.plate.json").write_text(json.dumps(_spec("plate-three", "missing.json", line="line three")))
++    code, text = _run(repo, figs / "three.plate.json")
++    assert code == 2 and "missing.json" in text
++    assert (repo / PL.MANIFEST).read_text() == whole                    # nothing dropped by a refusal
++    (figs / "four.plate.json").write_text(json.dumps(_spec("plate-one", "one.json")))
++    code, text = _run(repo, figs / "four.plate.json")
++    assert code == 2 and "its plate id plate-one is the manifest's plate from docs/figures/one.plate.json too" in text
++    assert (repo / PL.MANIFEST).read_text() == whole
++    # with no names, the manifest is every spec on disk: a spec removed drops out
++    (figs / "four.plate.json").unlink()
++    (figs / "three.plate.json").unlink()
++    assert _run(repo)[0] == 0 and _plates(repo) == ["plate-one", "plate-two"]
+-- 
+2.43.0
+
