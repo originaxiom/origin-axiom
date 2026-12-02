@@ -1,0 +1,23 @@
+{
+ "card": "Q0165",
+ "card_commit": "40d8bdc936a140361a16eb2992521c56577cc6df",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0165/q0165_check.py",
+  "sha256": "8d435e67e30e9449",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0165/q0165_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0165/q0165_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "c8251e36ec19de14"
+ },
+ "note": "Sealed verdict False on E2 and E6, faults in the card's printed numbers (narrow: no joint moves on what is checked). E2: L_2(i) = 2.7192576281 (B1667's table agrees to 7e-12), not 2.719257651 (off by 2.29e-8). E6: the card's ell = 1 gap 4.4399e-7 contradicts its ell = 2 gap 5.6965e-4 and its own 'decays exponentially as exp(-2 pi)': N_exact = 2 pi L + c_s - pi |a0|^2 e^(-2L) + O(e^(-4L)), so e^(2 pi) gap1/gap2 is 1 within the residual (0.996104 here, 0.4174 by its digits); its ell = 1 residual too (e^(4 pi) res1/res2 0.979 here, 0.508). As read (unit i at (1/5, 2/5)), E6a missed by one factor: 8.11231e-3 and 3.16655e-5 at ell = 2 are the card's pair over 0.070220 at its ratio 256.18 (256.19 here; only this channel's 8 images have it, per the referee), so the fault rests on ell = 1; post hoc (q0165_posthoc_e6.py) no channel screened by its Theorem 90 term, nor (alpha, beta) = (1/5, 2/5), gives the card's gap. E4 holds in its bands, but the card's printed ratios (1.9924, 1.985; 3.9606, 3.923) are not reproduced (here 2.0023, 2.0046; 4.0001, 4.0005 at h = 1/100, above 2 and 4 at larger h too, per the referee; its step masked). A partial check in this seat's code (run 1 stopped in E7 at a conversion error, fixed in run 2; run 3 restructured for main's intake guard, its output run 2's byte for byte). E1: at i and e^(i pi/3) (c = 0) the traces and A_cusp = 4 sqrt 2 and 6 to 5.3e-33. E3: covariance and mirror at tau_a to 1e-34. E5: B1656's bil() gives K_s on all 168 channels at i to 1.6e-28. E7: frame C modular to 3.4e-41 for ell in {1/2, 1, 2, 3} and gamma in {0, 1/2, 1}; the separations 0.087965, 0.069484, 0.13818 and the Theorem 90 shift 0.0016642 equal the card's (live point as Q0164's). Known before: the exact end (2026-10-28), B1932's N with that term (W-F24, W-F25), PEER_Q0147, Q0164, step 2, V-COV, B1919's c_s, B1656's bil(), the jtheta pitfall, B1667's values; not blind (W-L1). The E2 and E6 plants' catches are trivial. Not checked: the Jacobian, iso-slope pair."
+}
