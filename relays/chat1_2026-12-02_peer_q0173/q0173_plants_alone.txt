@@ -1,0 +1,4 @@
+--plant G1 (G1 exit 1): G1 PEER_Q0154's H0 to H5 on the refiled card: {'H0': False, 'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True}: False | plants ['G1'] caught: True
+--plant G2 (G2 exit 1): G2 on O_27: 216 pairs, group order 216, L^12 = R^12 = (LR)^3 = (RL)^3 = id False; balls of radius 0, 1, 2 {3: [3, 12, 30], 4: [3, 12, 30], 5: [3, 12, 30], 6: [3, 12, 30]}: False | plants ['G2'] caught: True
+--plant G3 (G3 exit 1): G3 K_27: order 972, abelian False, element orders [1, 2, 3, 4, 6, 9, 12, 18, 27, 36, 54, 108], normal under L, R, C, sigma False; orbits 6 of sizes [972]; Fix(C) on Q_216 [(0, (3, 3, 3))]: False | plants ['G3'] caught: True
+--plant G4 (G4 exit 1): G4 on Q_216: diameter from Fix(C) 8; Neumann pairs 215, violations 0; Sigma_DN(6I - W_6) symmetric circulant True; Sigma_DN(6I - Y_1) circulant True with c_1 - c_2 != 0 False: False | plants ['G4'] caught: True
