@@ -5,7 +5,7 @@
  "commit": "952c2948909b2a82bb095c53ba76874bca5cee9a",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_step5_scale_joint_c01_depth_audit.md",
  "title": "Locked Roadmap Step 5 scale-joint audit: refutation of the linear C01-measure-vs-B1945-depth conjecture, hyperbolic cusp-turnaround law, geometric-readout 1-for-1 joint conservation, PSD Gramian washout, and C09 scale orthogonality (0 of 19",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T01:14:00Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 6afee638a: fault, graded re-derived in part (covering none stated of the card's 5 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T01:14:00Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "5512e3153d84aab24e7c0e4103ba6b8a66b35321bac25962625fec6a9be01abf"

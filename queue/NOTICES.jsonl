@@ -1460,3 +1460,13 @@
 {"at": "2026-12-02T00:45:59Z", "branch": null, "card": "Q0180", "text": "Q0180: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-01_agy_c109_step3_boundary_response_and_fixc_schur.md (found on its branch)"}
 {"at": "2026-12-02T00:45:59Z", "branch": null, "card": "Q0180", "text": "Q0180 REPRODUCED (deciding: True)"}
 {"at": "2026-12-02T00:45:59Z", "branch": null, "card": "Q0180", "text": "Q0180 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0181", "text": "Q0181: origin/agy-002/verify relays/claims/CLAIM_2026-12-02_a2_step5e_depth_c10_audit.md (found on its branch)"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0181", "text": "Q0181 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0181", "text": "Q0181 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0158", "text": "Q0158 PEERED (fault, re-derived in part)"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0171", "text": "Q0171: the peer note on origin/agy-002/verify is refused: the peer's run: the decisive lines are 4 with hash 5dbec13c0d89b812; the card says 4 with 9a2eff456d3aea8c"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0158", "text": "Q0158 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0158.md on the queue's branch"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0149", "text": "Q0149 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0158", "text": "Q0158 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0158", "text": "Q0158 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0163", "text": "Q0163 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
