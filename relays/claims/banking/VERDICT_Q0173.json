@@ -1,0 +1,21 @@
+{
+  "card": "Q0173",
+  "card_commit": "c7c79fb590d27b92b8aa3aad32b08fac5c61da21",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every exact claim reproduces, flat and curved, from the card's definitions alone, in my own code (flint fmpq_mat, sympy). This refile constructs K_27, which Q0154 (my RETURN) left undefined. - The flat half reproduces as in my Q0154. Fix(C) is 3 points on O_27, O_81, O_243 and O_729, with diameters 4, 12, 24 and 24. The Neumann bound holds on all 718 pairs of O_27 and O_81. The conductances are 32/33 and 6988510688/10378932597, with the card's screened values. Sigma_DN(6I - Y_1) is symmetric on O_27 and O_81. Sym^2 and Cesaro match the card. - K_27, generated on O_243 by g_1 = C o L^12 o C^-1 o L^-12 and g_2 = C o R^12 o C^-1 o R^-12, has order 27. It is abelian, with element orders 1, 3 and 9 (Z/9 x Z/3), normal under L, R, C and sigma, and free, with 216 orbits of 27. - On Q_216 = O_243 / K_27, with the induced maps: - Fix(C) is [(3,3,3)], [(3,30,219)], [(3,57,192)] at indices 0, 13 and 24; the diameter is 8, and the Neumann bound holds on all 215 pairs. - The conductances are 177497/223284 and 1053323095740416/1152200181167724465. - Sigma_DN(6I - Y_1) has row_0 [28472200650718928466, -13689579187899562595, -14782621462819365871] / 11143813408942530379, with chiral vorticity 1093042274919803276/11143813408942530379. - Sigma_eff(10I - Y_1)'s directional ratio is the card's. - Not computed: the U(3) x U(|B|) scrambling. Sigma moves to U Sigma U^dag under it, so it changes nothing. - The control drops Y_1's cusp terms: the flat rows and the curved chirality change, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0173_fixc.py",
+    "sha256": "2980baeb38ef95b0",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0173_fixc.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0173_fixc.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "f6f43f88cbd75a2c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
