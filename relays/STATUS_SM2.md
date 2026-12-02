@@ -457,3 +457,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0195's seals both sighted; its verdict (ACCEPT) opened.
 - Q0104: ACCEPT, sealed. The census (489 orbits mod 81, 18 halving, 15 off-leaf; B2017's 41 all (c)), the subgroup equivalences on 45 + 100 classes, the mod-243 minimal polynomial and Delta_64 < 35^32, and the cusp cones all reproduce exactly.
 - Q0104's seals both sighted; its verdict (ACCEPT) opened.
+- Q0149's and Q0163's seals both sighted (sm3 as substitute); their verdicts opened.

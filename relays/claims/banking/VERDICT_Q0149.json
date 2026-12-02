@@ -1,0 +1,21 @@
+{
+  "card": "Q0149",
+  "card_commit": "4d11ff4892bbc6170a933a4983687c7606ea0cda",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the claim that carries the card's effect is not defined on it. That claim is that on the same {L, R}^+ level-5 monoid, h_flow(mu_move) < 0.90 < 1 = h_flow(mu_area), and that Lyndon length |w| <= 10 (177 geodesics) against trace tr <= 15 (37 geodesics) 'monotonically bifurcate Frame C's 7-vector by > 30 %'. The card gives no normalisation of the Abramov entropy, no rule for which words and traces enter (primitive classes, signs), and no measure of the 30 % shift or of 'monotone'; main does not define them either. Its other claims I recomputed with my own driver around main's frame (B1940's frame_mp and its sources written in beside my script, checked identical to main's code; no producer file), and they hold: - (1) The four options agree with BIG_RUN_VALUES_v2.json under A15 on 28 of 28 entries: option (b) by my own quadrature in extended precision, option (a) by my own 2000 words. - (2) B1932's float64 area file exceeds 1.5 times the A15 bar against my area values: 2.99 times on W-|b, 1.77 times on W+|b. - (3) At tau = 1/7 + 80i the cusp limits hold within 1e-9: (0, 0, 0, 0, 5/12, 5/12, 7/12) for W-, (0, 0, 0, 0, 7/12, 7/12, 5/12) for W+. - (4) C3 = (-3, 6)'s coupling equals C2 = (1, 2)'s transposed up to diagonal phases, to 1e-35 at all 24 points and both readings. The moduli and singular values are equal, though not the entries themselves: the equality is up to phases. - (5) The 'float64 cusp underflow' (not defined on the card): read as the frame at 15 digits against extended precision, it exceeds 0.15 at Im tau = 45, 55 and 65. Fix: define the entropy's normalisation and the measures it is taken over, the set of Lyndon words and traces, and the 30 % shift.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0149_parts.py",
+    "sha256": "21bdd50df0e47040",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0149_parts.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0149_parts.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "faaa52a1b4dbfeff"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

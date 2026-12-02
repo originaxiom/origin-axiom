@@ -1,0 +1,21 @@
+{
+  "card": "Q0163",
+  "card_commit": "cdb9cecdb752eb0a9b0a4d7b98fe1918fd8c4d8d",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: both claims reproduce, from my own driver around main's own frame. B1940's extended-precision frame_mp and its sources are written in beside my script (sm2_frame_kernel.py, checked identical to main's code at zero difference), because the runner refuses importlib. No file of the producer's was used. - Option (b), the area, by my own quadrature: - below height 6, Gauss-Legendre at 16 x 18 nodes against 12 x 14; - from 6 to 45, Gauss-Legendre in u = 1/y at 10 nodes against 8, on four columns, with the end held at its height-6 value and on B1940's trend; - beyond 45, the tail held. - Option (a), the move count: 2000 words of my own (seed 20261202, not B1928's 3000), with main's threads and B1932's grid of F-bar below height 6, and a 20-block jackknife. - Under B1937's tolerance, all 28 entries of BIG_RUN_VALUES_v2.json agree with mine. My area values sit within 0.004 of v2 in ln, with relative errors of at most 0.5 %. - B1932's BIG_RUN_VALUES.json agrees on W-|a and W+|a: its move-count values equal v2's. It exceeds the tolerance on both area options: |V13| on W-|b at 2.99 times the bar, and on W+|b at 1.77 times. - Disclosed: a first run, with a coarser rule (8 x 10 against 12 x 14), had errors up to 1.2 %. That made B1932's W+|b pass at 0.86. The refined rule's error is dominated by the quadrature below height 6, and the end's two brackets differ by less than 1e-4. Against v2's own errors, B1932's W+|b also fails, at 1.41. - The control reads F-bar above height 6 at 15 digits (B1940's planted run V3): 25 of 28 entries then agree, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0163_options.py",
+    "sha256": "c4317385df0ca201",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0163_options.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0163_options.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "fd52c062d1692ce7"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
