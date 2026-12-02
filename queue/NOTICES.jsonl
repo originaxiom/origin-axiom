@@ -1615,3 +1615,8 @@
 {"at": "2026-12-02T09:21:44Z", "branch": null, "card": "Q0146", "text": "Q0146 is refiled by Q0185, and is not taken further"}
 {"at": "2026-12-02T09:21:44Z", "branch": null, "card": "Q0185", "text": "Q0185 REPRODUCED (deciding: True)"}
 {"at": "2026-12-02T09:21:44Z", "branch": null, "card": "Q0185", "text": "Q0185 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-02T09:25:54Z", "branch": null, "card": "Q0186", "text": "Q0186: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-02_agy_c110_refile_q0155_kempner_3adic_tower_inline_slp.md (found on its branch; refiles Q0155)"}
+{"at": "2026-12-02T09:25:54Z", "branch": null, "card": "Q0155", "text": "Q0155 is refiled by Q0186, and is not taken further"}
+{"at": "2026-12-02T09:25:54Z", "branch": null, "card": "Q0186", "text": "Q0186 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T09:25:54Z", "branch": null, "card": "Q0186", "text": "Q0186 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-02T09:25:54Z", "branch": null, "card": "Q0017", "text": "Q0017 at banking: V1: no verdict opened yet"}
