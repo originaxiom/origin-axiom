@@ -1,0 +1,2 @@
+DECISIVE: D2 |G_k| for k = 2..5: {2: 4, 3: 12, 4: 36, 5: 108}; G_2's centre of order 4, an element of order 4 True; d_3..d_5 [1, 1, 1]: False
+plants ['D2'] caught: True

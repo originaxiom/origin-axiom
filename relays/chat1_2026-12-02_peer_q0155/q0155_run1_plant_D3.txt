@@ -1,0 +1,2 @@
+DECISIVE: D3 the pair orbit mod 81: 1944 elements, 1945 Schreier generators, all trivial there True; the GF(3)-rank of the deltas 3, so |G_6| = 24 * 3^10: False
+plants ['D3'] caught: True

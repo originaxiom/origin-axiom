@@ -1,0 +1,2 @@
+DECISIVE: D4 the card's list sums to 67; 24 * 3^68 = 6675081346648644270174858629562264: False
+plants ['D4'] caught: True
