@@ -2,7 +2,7 @@
 r"""sm2 (fam1-v1-unset-05): card Q0193, the local identities of its proof recomputed exactly. Standard library and sympy.
 
     python3 relays/claims/banking/code/sm2_Q0193_lapse.py            # the checks
-    python3 relays/claims/banking/code/sm2_Q0193_lapse.py --control  # the cusp metric read as dt^2 + e^(+2t) h_flat: Ric_h != -2h and the control lapse fails, exit 1
+    python3 relays/claims/banking/code/sm2_Q0193_lapse.py --control  # the cusp metric read as dt^2 + e^(+2t) h_flat (still hyperbolic, t -> -t): the cusp Laplacian, the radial form, the cutoff and the control lapse fail, exit 1
 
 On g = -N^2 ds^2 + h, with h = dt^2 + e^(-2t)(dx^2 + dy^2) (one cusp, curvature -1) and N = N(t, x, y) > 0 arbitrary, the
 full 4D Ricci tensor is computed from the Christoffel symbols. Checked:
