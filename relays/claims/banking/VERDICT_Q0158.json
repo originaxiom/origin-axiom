@@ -1,0 +1,27 @@
+{
+ "card": "Q0158",
+ "card_commit": "952c2948909b2a82bb095c53ba76874bca5cee9a",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. I opened none of the producer's files and decided from the card's definitions with my own frame C at L_2 = 11/5 (sector by sector with S, 24-point averages r_2 = s2/s3 and r_1 = s1/s3) and my own geodesics (gamma = W^T, reduced to F). What holds: S1's exponents on y = 12..16 are (0.09999, 0.50001) up and (0.19998, 0.54999) down at Re tau = 0 and 1/4; the per-sector frame is mirror-symmetric; on the 1,022 words of length 10 (106 rotation classes) with weights p^#L (1-p)^#R ell per word, the mean height is 1.5372 at p = 1/2 and 2.4229 at p = 1/8, and 83.18% of the arc lies below height 2; on L R^n the arc below height 2 tends to 2 ln 2, the mean height at n = 256 is 36.310, and the differential log slopes between n = 64 and 256 are 4.9627 (up) and 2.7442 (down), within 2e-3 of the card's. What does not reproduce: (1) L R^256's arc length below height 2 is 1.386445 by its exact crossings (two of them, found by bisection at 60 digits), not the card's 1.3665; the limit 2 ln 2 = 1.386294 holds; (2) the linear up ratio <r_1>/<r_2> is 0.1227 at p = 1/2 and 0.1262 at p = 1/8, not 0.12431 and 0.1279, and 0.1370 on L R^256, not 0.1333; the mean of r_1/r_2 gives 0.141 instead, so no reading I can form from the card gives its numbers (my table's interpolation is good to 0.4% in r). Not decidable from the card: the unit-trace Gramian's \"r2\" and \"r1\" and what sqrt(m_K) is; the cutoff Y at which S3's slopes (0.09813, 0.49952) and (0.19890, 0.54955) are quoted; and how the area family's \"differential log-slopes\" 4.9961 and 2.7492 are formed. Refile with the n = 256 arc length corrected, the linear ratio's reading stated (ratio of length-weighted means, or mean of ratios; per word or per class), and the Gramian read-outs, S3's Y and the area family's slopes defined; the parts above carry over. The control reads the down sector's exponents as the up sector's; S1 then fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0158/check.py",
+  "sha256": "e7aabb80c250d42d",
+  "run_as": "python3 relays/sm3_bank/Q0158/check.py",
+  "control": "python3 relays/sm3_bank/Q0158/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "eca8e55001f5528e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

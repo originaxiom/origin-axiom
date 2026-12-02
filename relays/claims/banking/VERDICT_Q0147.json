@@ -1,0 +1,25 @@
+{
+ "card": "Q0147",
+ "card_commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. I opened none of the producer's files (neither its frozen certificate nor its scripts) and decided from the card's definitions with my own uniformising solver at tau_c = 2 i sqrt(3) (double precision, c by the three reality conditions), my own polar quadrature over the centred cell (40 x 40, the inner disk in sigma = ln(rho/r)) and psi_j, J_1, the Szego kernel, A_a^(s), K_R^(s), W, H and B exactly as the card writes them. What holds: c_star = 0.69067511756835 (within 1e-12 of the card's), the traces (2.1332457064, 5.7490839777, 6.1321043554) real and within 1e-10 of the card's, Markoff residual below 1e-11; the conformal factors at the nine points within 1e-10; the Gauss-Bonnet area 2 pi to 3e-12; K_L real symmetric and S_2 invariant to 1e-14, with k00, k11, k01, k12 within 1e-9 of the card's; cond(K_L) = 2.09235291 and ||[K_L, J_3^(+1)]||_F = 0.96837555; B(+1) = -B(-1) = 2.0383938e-4. B(0) and the mirror-even pair vanish exactly, not only numerically: with K_L real, H^(0) is real and H^(-1) = conj H^(+1) (z_k^(0) on the imaginary axis, Re p^(0) = 1/2, J_3^(0) = P_cyc; the Szego ratio odd under w -> -conj w), so their eigenvectors are real and B = Im(real) = 0; the card's 1e-40 bar is then met by structure, and its other 52-digit bars (1e-16, 1e-34) are beyond my double-precision run. The toggles R2 (B = -1.00474e-2), R3 (5.94318e-5) and R4 (0) each change B; R1 (tau_c -> 2 i) I did not compute. Not decidable from the card or its named premises (B1667, B1744, B1831, B1970, P-531, P-845, P-884, and A08's row, read for these): the 72 deterministic non-unitary GL(3, C)^4 transformations under which B is said to be invariant (which matrices, acting on what); the transport-invariant Rayleigh ratios on one fixed section triplet and the > 17% shift against the flat K_0 = (tr K_L / 3) I_3 (which vectors, which ratio, shifted relative to what); and what makes a replacement choice active, so whether 4 of 4 are active. Refile with these three defined; the parts above carry over. The control builds A_a^(+1) with J_3^(-1) in place of J_3^(+1); B(+1) then fails the card's value and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0147/check.py",
+  "sha256": "00ed8b7f32d5c80b",
+  "run_as": "python3 relays/sm3_bank/Q0147/check.py",
+  "control": "python3 relays/sm3_bank/Q0147/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "17a84bbf8400998e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
