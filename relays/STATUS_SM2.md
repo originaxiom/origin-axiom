@@ -453,3 +453,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0193's seals both sighted; its verdict (ACCEPT) opened.
 - Q0194: ACCEPT, sealed. Milne = e^(2 eta) g_0 and Ricci-flat, Maxwell conformal, D_g(a^-3/2 psi) = a^-5/2 D_g0 psi with the (3/2)(a'/a) term, the weights and the a^-1 energy reproduce.
 - Q0194's seals both sighted; its verdict (ACCEPT) opened.
+- Q0195: ACCEPT, sealed. The refile of Q0187 grounds the k = 4 Level-30 extension in character-defect identities, which hold over all of G_3 and G_4 (P^1(F_2) factoring through G_k; mismatches 12/216 and 108/1944, all in ker rho); the rest is as Q0187.
