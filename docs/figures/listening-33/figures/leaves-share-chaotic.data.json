@@ -1,5 +1,5 @@
 {
- "caption": "On each leaf kappa of F_2's SU(2) characters, 400 sampled orbits of R o L, iterated 3000 times: the share whose finite-time Lyapunov exponent exceeds 0.02. Regular near kappa = -2, rising gradually from about -1.2 to all orbits from about +0.9.",
+ "caption": "On each leaf kappa of F_2's SU(2) characters, up to 400 sampled orbits of R o L (fewer near kappa = -2, where the leaf is small), iterated 3000 times: the share whose finite-time Lyapunov exponent exceeds 0.02. Regular near kappa = -2; the share rises gradually from about -1.2, passes 0.9 by kappa = 0, first reaches 1 at 0.48, and stays at 1 above about 1.06.",
  "kind": "line",
  "owner": "docs/figures/listening-33",
  "plate": "leaves-share-chaotic",

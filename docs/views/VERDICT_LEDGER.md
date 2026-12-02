@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1723 of 1723 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1724 of 1724 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1216)
+## PROVED (1217)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1228,6 +1228,7 @@
 | `B2024` | “REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM ledger, step 6's co-signed floor missing from the count and a stale open list in the relay ledger, all corrected, and a docstring behind its code (to the builder, M115)” |  | 0 |
 | `B2025` | “LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 never halve; read orbit by orbit at mod 27 and 81 (orbits of at most 1200 points), B2009's criterion sorts every orbit classified [narrowed 2026-12-02, Review 95]: clean halving exactly where the order-6 character is trivial on the stabilizer, the whole's form where it factors with psi of order 3 and C fixes points, none elsewhere; a cheap form without the group fails on the 8-point orbits; the reduction and the clean case are B2004's and B2009's, re-derived by main before it read them (disclosed)” |  | 0 |
 | `B2026` | “REVIEW 95 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own B2025 miscount of failed predictions, its widened one-line scope and eleven relay escalations stating a coming date as past were corrected; two items to the builder (the pinned view's fallback, the schema's six hours)” |  | 0 |
+| `B2027` | “REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, and a repeated answer to chat1 were corrected; one reader's item was withdrawn as already settled; six items to the builder (the figures module's refusals, paths and tests; the count draft's Higgs-bit rows)” |  | 0 |
 
 ## NEGATIVE (388)
 

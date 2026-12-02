@@ -431,9 +431,9 @@
 <text x="94" y="50" font-size="13">mean</text>
 <rect x="150" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
 <text x="168" y="50" font-size="13">max</text>
-<text x="76" y="430" font-size="12">On each leaf kappa, the mean and the maximum finite-time Lyapunov exponent of R o L over 400 sampled</text>
-<text x="76" y="446" font-size="12">orbits. Near 0 by kappa = -2; rising to 0.917 at kappa = 1.98, toward the cat map's 2 ln phi at the</text>
-<text x="76" y="462" font-size="12">pillowcase.</text>
+<text x="76" y="430" font-size="12">On each leaf kappa, the mean and the maximum finite-time Lyapunov exponent of R o L over up to 400</text>
+<text x="76" y="446" font-size="12">sampled orbits. Near 0 by kappa = -2; rising to 0.917 at kappa = 1.98, toward the cat map's 2 ln phi at</text>
+<text x="76" y="462" font-size="12">the pillowcase.</text>
 <text x="76" y="478" font-size="10" class="m">docs/figures/listening-33; docs/figures/listening-33/lyapunov_run.json</text>
 <text x="76" y="491" font-size="10" class="m">SHA-256 ddb934910006cbb05b4419427dd0cc454ee72da902a1e3aa3583517af9488774</text>
 <text x="76" y="504" font-size="10" class="m">commit a7df9bf4c388. Nothing compared with data.</text>

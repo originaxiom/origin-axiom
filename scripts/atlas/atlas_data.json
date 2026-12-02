@@ -19139,6 +19139,39 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2027": {
+   "slug": "review 96 entered nine of nine plants caught captions that misread their data and a fourth wall reading",
+   "motifs": [
+    "kappa",
+    "torsion"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B844",
+    "H16",
+    "H2",
+    "H21",
+    "H23",
+    "H27",
+    "H29",
+    "H3",
+    "H30",
+    "H44",
+    "H46",
+    "H47",
+    "H49",
+    "H51",
+    "H7",
+    "H8",
+    "L1"
+   ],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "dynamics"
+  },
   "B202": {
    "slug": "silver avariety",
    "motifs": [

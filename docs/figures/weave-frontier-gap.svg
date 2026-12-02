@@ -46,8 +46,8 @@
 <circle cx="572.00" cy="310.41" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
 <circle cx="613.33" cy="319.90" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
 <text x="76" y="430" font-size="12">As the weave of threads grows by length cutoff W = 6 to 18, the positive spectral gap of the random walk</text>
-<text x="76" y="446" font-size="12">on the fully coupled weave (one minus its second positive eigenvalue). From length 8 on it shrinks at</text>
-<text x="76" y="462" font-size="12">every step.</text>
+<text x="76" y="446" font-size="12">on the fully coupled weave (one minus its second positive eigenvalue). It shrinks at every step, from</text>
+<text x="76" y="462" font-size="12">0.290 at W = 6 to 0.090 at W = 18.</text>
 <text x="76" y="478" font-size="10" class="m">relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11; relays/ax_w1_growing_weave/ax_w1_results.json</text>
 <text x="76" y="491" font-size="10" class="m">on agy/self-consistent-loop-2026-11-11</text>
 <text x="76" y="504" font-size="10" class="m">SHA-256 3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1</text>

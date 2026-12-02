@@ -23,17 +23,17 @@
 <text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">heard lines</text>
 <rect x="100.25" y="368.00" width="106.50" height="0.00" rx="3" fill="var(--s0)"/>
 <text x="153.50" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
-<rect x="255.25" y="197.76" width="106.50" height="170.24" rx="3" fill="var(--s0)"/>
-<text x="308.50" y="192.76" font-size="12" text-anchor="middle" class="m">14</text>
-<rect x="410.25" y="258.56" width="106.50" height="109.44" rx="3" fill="var(--s0)"/>
-<text x="463.50" y="253.56" font-size="12" text-anchor="middle" class="m">9</text>
-<rect x="565.25" y="100.48" width="106.50" height="267.52" rx="3" fill="var(--s0)"/>
-<text x="618.50" y="95.48" font-size="12" text-anchor="middle" class="m">22</text>
+<rect x="255.25" y="209.92" width="106.50" height="158.08" rx="3" fill="var(--s0)"/>
+<text x="308.50" y="204.92" font-size="12" text-anchor="middle" class="m">13</text>
+<rect x="410.25" y="209.92" width="106.50" height="158.08" rx="3" fill="var(--s0)"/>
+<text x="463.50" y="204.92" font-size="12" text-anchor="middle" class="m">13</text>
+<rect x="565.25" y="64.00" width="106.50" height="304.00" rx="3" fill="var(--s0)"/>
+<text x="618.50" y="59.00" font-size="12" text-anchor="middle" class="m">25</text>
 <text x="76" y="430" font-size="12">Every line of the heard ledger that a cold reader has read against the walls, counted by what the</text>
 <text x="76" y="446" font-size="12">reading says: it opens a wall, moves one, makes one firmer, or is silent. Lines not yet read are not</text>
 <text x="76" y="462" font-size="12">drawn.</text>
 <text x="76" y="478" font-size="10" class="m">docs/figures</text>
-<text x="76" y="491" font-size="10" class="m">ledger: docs/HEARD_LEDGER.md, SHA-256 b2a0746596ac1604e39717c13b40767df04ac08331ab5eabbf0370b0c901371f, commit</text>
-<text x="76" y="504" font-size="10" class="m">82f907bc0b48</text>
+<text x="76" y="491" font-size="10" class="m">ledger: docs/HEARD_LEDGER.md, SHA-256 25a4d5dc2b7710368c69ffbfaab4f46fc6261a76ba53d424bdcc009a3b9cf5a4, commit</text>
+<text x="76" y="504" font-size="10" class="m">6acb48554a22</text>
 <text x="76" y="517" font-size="10" class="m">Nothing compared with data.</text>
 </svg>

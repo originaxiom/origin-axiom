@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 509" width="100%" role="img" aria-label="R o L on the SU(2) leaves: the share of orbits that separate">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 525" width="100%" role="img" aria-label="R o L on the SU(2) leaves: the share of orbits that separate">
 <style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
-<rect width="720" height="509" fill="var(--bg)"/>
+<rect width="720" height="525" fill="var(--bg)"/>
 <text x="76" y="30" font-size="17" font-weight="600">R o L on the SU(2) leaves: the share of orbits that separate</text>
 <line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
 <text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0</text>
@@ -227,10 +227,11 @@
 <circle cx="686.70" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
 <circle cx="689.80" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
 <circle cx="692.90" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
-<text x="76" y="430" font-size="12">On each leaf kappa of F_2's SU(2) characters, 400 sampled orbits of R o L, iterated 3000 times: the</text>
-<text x="76" y="446" font-size="12">share whose finite-time Lyapunov exponent exceeds 0.02. Regular near kappa = -2, rising gradually from</text>
-<text x="76" y="462" font-size="12">about -1.2 to all orbits from about +0.9.</text>
-<text x="76" y="478" font-size="10" class="m">docs/figures/listening-33; docs/figures/listening-33/lyapunov_run.json</text>
-<text x="76" y="491" font-size="10" class="m">SHA-256 ddb934910006cbb05b4419427dd0cc454ee72da902a1e3aa3583517af9488774</text>
-<text x="76" y="504" font-size="10" class="m">commit a7df9bf4c388. Nothing compared with data.</text>
+<text x="76" y="430" font-size="12">On each leaf kappa of F_2's SU(2) characters, up to 400 sampled orbits of R o L (fewer near kappa = -2,</text>
+<text x="76" y="446" font-size="12">where the leaf is small), iterated 3000 times: the share whose finite-time Lyapunov exponent exceeds</text>
+<text x="76" y="462" font-size="12">0.02. Regular near kappa = -2; the share rises gradually from about -1.2, passes 0.9 by kappa = 0, first</text>
+<text x="76" y="478" font-size="12">reaches 1 at 0.48, and stays at 1 above about 1.06.</text>
+<text x="76" y="494" font-size="10" class="m">docs/figures/listening-33; docs/figures/listening-33/lyapunov_run.json</text>
+<text x="76" y="507" font-size="10" class="m">SHA-256 ddb934910006cbb05b4419427dd0cc454ee72da902a1e3aa3583517af9488774</text>
+<text x="76" y="520" font-size="10" class="m">commit a7df9bf4c388. Nothing compared with data.</text>
 </svg>

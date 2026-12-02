@@ -918,3 +918,19 @@ Touched at Review 95 (its anchor `ad85611a8`). **The window (`21df78ab3` to `ad8
   one-line claim wider than its table and eleven escalations stating a coming date as past are corrected.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-03 (Review 96)
+
+Touched at Review 96 (its anchor `b74683c31`). **The window (`ad85611a8` to `b74683c31`) holds:**
+- the framework's landings M120 to M126: the pinned view keeps itself, the schema holds the six hours, the count's
+  edits, the heard ledger's advisory, and the figures module with its gallery page;
+- the heard ledger of what the listening has heard, read cold against the walls three times. A fourth reading, entered
+  at this review, finds that none of H46 to H51 opens or moves a wall, and that H8's conditional move falls;
+- Listening 33: on the SU(2) leaves, R o L is regular near the quaternion point, and its exponent rises smoothly toward
+  the cat map's at the pillowcase. No leaf stands out;
+- chat1's quantization voice pushed to N = 17. The modules are silent past N = 9; two regularities are new (the split of
+  the odd layers, and compactness that depends on the embedding);
+- **Review 96 (B2027):** three cold readers caught nine of nine planted faults. Plate captions that misread their data,
+  S_4 overstated in three places, and an answer given twice in different words are corrected.
+
+Nothing is compared with data. 0 of 19.

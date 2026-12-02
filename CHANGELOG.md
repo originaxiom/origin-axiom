@@ -1,5 +1,19 @@
 # Changelog
 
+## S306p REVIEW 96 ENTERED (B2027): NINE OF NINE PLANTS CAUGHT; MAIN'S CAPTIONS AND OVERSTATED LINES CORRECTED; THE FOURTH WALL READING (P-885, P-887) (2026-12-03)
+
+- **frontier/B2027_*:** three cold readers on a git-archive copy of b74683c31, with nine sealed plants (SHA-256
+  637a728a...cda9f), caught all nine. Lock test in verification/.
+- **Corrected:**
+  - docs/figures: four captions (share chaotic, mean exponent, tracked threads, weave gap), redrawn;
+  - docs/HEARD_LEDGER.md: H44, H46, H49, H50, H51, the first and third readings' wording, and H2's range;
+  - docs/seats/chat1.md: M113 and M110;
+  - B2025: the AX-L1 note's count, and chat1 in its cites_seat.
+- **docs/HEARD_LEDGER.md:** the fourth wall reading (H46 to H51); H8's conditional move falls.
+- **docs/seats:** M97, M79 and M45 (plate data, to agy-002, agy-exp and agy); M115 (chat1); M128 to the builder (R96-1 to
+  R96-6).
+- **docs/progress/REVIEWS.md:** Review 96 entered; R95-1 and R95-2 met; anchor b74683c31. Six front pages refreshed.
+
 ## S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)
 
 - **`scripts/figures/gallery.py`:** one self-contained HTML page from `docs/figures/MANIFEST.json`, written outside the

@@ -1,5 +1,5 @@
 {
- "caption": "On each leaf kappa, the mean and the maximum finite-time Lyapunov exponent of R o L over 400 sampled orbits. Near 0 by kappa = -2; rising to 0.917 at kappa = 1.98, toward the cat map's 2 ln phi at the pillowcase.",
+ "caption": "On each leaf kappa, the mean and the maximum finite-time Lyapunov exponent of R o L over up to 400 sampled orbits. Near 0 by kappa = -2; rising to 0.917 at kappa = 1.98, toward the cat map's 2 ln phi at the pillowcase.",
  "kind": "line",
  "owner": "docs/figures/listening-33",
  "plate": "leaves-mean-exponent",

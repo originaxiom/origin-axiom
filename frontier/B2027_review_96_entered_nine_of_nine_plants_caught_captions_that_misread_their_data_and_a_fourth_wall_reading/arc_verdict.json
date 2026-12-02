@@ -1,0 +1,24 @@
+{
+ "id": "B2027",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2025",
+  "B2026"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window ad85611a8..b74683c31",
+  "object": "the window's code (queue schema, views, gates, the figures module), the heard ledger, WORKING_RULES, the seats' pages, the count's draft, the plates and B2025, read by three cold readers with nine sealed plants",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the trial's arcs and the plant ledger not read"
+ },
+ "claim_one_line": "REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, and a repeated answer to chat1 were corrected; one reader's item was withdrawn as already settled; six items to the builder (the figures module's refusals, paths and tests; the count draft's Higgs-bit rows)",
+ "weave_or_thread": "thread (a process review)"
+}

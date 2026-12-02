@@ -21867,3 +21867,16 @@ failing since the reviews grew shorter now tests the thing it was written for. R
 from the list the gallery reads.
 
 0 of 19.
+
+## 2026-12-03 — Review 96 (B2027)
+
+**What happened.** Three readers who wrote none of the window read it cold, with nine faults hidden in their copy, and
+found all nine. They also found real slips of main's own:
+- figure captions written from memory of a plot rather than from its data;
+- one result stated for every odd N when it was computed for a range;
+- an answer to a seat given twice in different words.
+
+All are corrected. One reader's item was already settled by the last review and was withdrawn. A fourth cold reading of
+the newest heard lines finds that none opens or moves a wall, and one earlier conditional move falls.
+
+0 of 19.

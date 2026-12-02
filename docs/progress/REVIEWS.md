@@ -9750,8 +9750,8 @@ The plant ledger is not read.
 
 ### Action items (Review 95)
 - [x] R94-1: custody's docstring (M115, landed at 6df699387)
-- [ ] R95-1: the builder's M120: under `--as-pinned`, a pinned commit that cannot be read keeps the view as it stands, never a build from the moving queue (owner: the builder, then cc to land; source: B2026, reader A)
-- [ ] R95-2: the builder's M120: the schema checks that a runner-made RETURNED on a seat's split comes at least SPLIT_HOURS after the split and names no settlement (owner: the builder, then cc to land; source: B2026, reader A)
+- [x] R95-1: the builder's M120: under `--as-pinned`, a pinned commit that cannot be read keeps the view as it stands, never a build from the moving queue (owner: the builder, then cc to land; source: B2026, reader A)
+- [x] R95-2: the builder's M120: the schema checks that a runner-made RETURNED on a seat's split comes at least SPLIT_HOURS after the split and names no settlement (owner: the builder, then cc to land; source: B2026, reader A)
 
 **anchor-commit: `ad85611a8`**
 
@@ -9785,3 +9785,44 @@ before any was written:
 - C: the figures (specs, plates, data, manifest), B2025 with its dated notes, and B2026 as the seeded sample.
 
 The plant ledger is not read.
+
+## Review 96 (entered 2026-12-03; B2027)
+
+- **held head:** `b74683c31`
+- **plants, SHA-256:** `637a728a65a06cef16864de8fdc2ff97f2e041be34d54b68d80bd5a3d4fcda9f`
+
+## In one minute
+- **At the gate:** opened when the gate refused the 34th landing since Review 95's anchor `ad85611a8`; it should have
+  been opened earlier.
+- **The readers:** three sessions of main's own model family that wrote none of it read a git-archive copy of
+  `b74683c31`, cut into three folders by the review-opening kit, with nine planted faults, all checked before any was
+  written. **Nine of nine were caught**, and no clean part was reported as planted.
+- **Main's own, corrected:**
+  - four plate captions that misread their data;
+  - S_4 "at every odd N" in three places;
+  - M110 repeating M103 with different words;
+  - a stale count and a missing citation in B2025;
+  - the first wall reading's "all conditional";
+  - plate data asked of only one seat.
+- **Withdrawn:** one reader's item, already settled by Review 95 (the orbit has 8 points at mod 9).
+- **To the builder (M128):** R96-1 to R96-6, on the figures module and the count's draft.
+- **The loop:** R95-1 and R95-2 met (M120, f571a6953).
+- **Entered with it:** the fourth wall reading of H46 to H51. None opens or moves a wall, and H8's conditional move falls.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window ad85611a8 to the opening's 87eef6b54, 35 commits on the first-parent line (34 to the held head);
+- 1 arc with a verdict (B2026, the seeded sample);
+- 0 seals in the window; provenance 1,375 lines, 0 hits; LAW_MAP +0 rows; no new unglossed word pair;
+- 62 gates, each named by a test.
+
+### Action items (Review 96)
+- [x] R95-1: the pinned view keeps itself (M120, landed at f571a6953)
+- [x] R95-2: the schema holds the six hours (M120, landed at f571a6953)
+- [ ] R96-1: the builder's M128: `plate.py` with no names keeps the manifest whole when a spec is refused (owner: the builder, then cc to land; source: B2027, reader A)
+- [ ] R96-2: the builder's M128: `plate.py` refuses, never a traceback, on errors that are not ValueError; `heard` and seat data checked for type and NaN (owner: the builder, then cc to land; source: B2027, reader A)
+- [ ] R96-3: the builder's M128: `named_in_record` keeps paths inside the repository (owner: the builder, then cc to land; source: B2027, reader A)
+- [ ] R96-4: the builder's M128: `style.py`'s digits, tiny ticks, docstring and log-axis bars (owner: the builder, then cc to land; source: B2027, reader A)
+- [ ] R96-5: the builder's M128: the two drawing tests fail on a stale plate whose source is readable on main (owner: the builder, then cc to land; source: B2027, reader A)
+- [ ] R96-6: the builder's M128: the count's draft reconciles its Higgs-bit rows against Q0088 and states Q0148's bits against its switches (owner: the builder, then cc to land; source: B2027, reader B)
+
+**anchor-commit: `b74683c31`**
