@@ -1,0 +1,25 @@
+{
+  "card": "Q0183",
+  "card_commit": "794a2e1df9f26fcd58228ed7f2fb17e22d18c4c4",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "reproduced",
+  "covers": [
+    1,
+    2
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0183/verify_q0183.py",
+    "sha256": "bad699149204840f",
+    "depends": [
+      "the standard library",
+      "sympy"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0183/verify_q0183.py",
+    "control": "python3 relays/claims/peer/peer_q0183/control_q0183.py"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "109416a4dc129fcd"
+  },
+  "note": "Zero-shared-code peer re-derivation of Q0183 in stdlib + sympy (3-fault control exits 1, 0 stderr). Reproduces both decisive lines (SHA-256 109416a4dc129fcd): under Z_4 sheet lift diag(i,-i), p = m+1/4 and q = n-1/4 give j = psi_-^* psi_+ phase -1, nu = (m-n)+1/2, zero temporal overlap u(-1/4)^dagger I_2 u(+1/4) = 0 at (0,0), and first nonzero |p|+|q| equal to 2 (nu=+1/2) and 1 (nu=-1/2). Extensions: (1) symbolic Levi-Civita spin-connection cancellation on ds^2 = dt^2 + e^(-2t)(dx^2+dy^2) (d=2,3) and L^2 norms; (2) all-harmonic law N_killed(k) = |k+1|, min(|p|+|q|) = |k+1|+1 on [-60,60]^2; (3) 12 exact Cayley U(2,Q(i)) scramblings. 0 of 19."
+}
