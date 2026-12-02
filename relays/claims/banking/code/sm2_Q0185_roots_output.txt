@@ -1,0 +1,15 @@
+SL(2, F_25) m004: surjections 249600 = 16.0 x 15600; parabolic 62400 = 4.0 x 15600; (eps_m, eps_l, r): {(-1, -1, (0, 2)): 1.0, (-1, -1, (0, 3)): 1.0, (1, -1, (0, 2)): 1.0, (1, -1, (0, 3)): 1.0}; tr(lon_hom) values [3]
+SL(2, F_25) m015: surjections 249600 = 16.0 x 15600; parabolic 62400 = 4.0 x 15600; (eps_m, eps_l, r): {(-1, -1, (2, 1)): 1.0, (-1, -1, (2, 4)): 1.0, (1, -1, (2, 1)): 1.0, (1, -1, (2, 4)): 1.0}; tr(lon_hom) values [3]
+SL(2, F_25) s447: surjections 374400 = 24.0 x 15600; parabolic 62400 = 4.0 x 15600; (eps_m, eps_l, r): {(-1, -1, (4, 1)): 1.0, (-1, -1, (4, 4)): 1.0, (1, -1, (4, 1)): 1.0, (1, -1, (4, 4)): 1.0}; tr(lon_hom) values [3]
+card's lists (A all surjections, B parabolic with eps and r, B halves distinct SL orbits) per root: {'m004': (True, True, True), 'm015': (True, True, True), 's447': (True, True, True)}; (C) spin-weight multiset: True
+registers m004 r = (0, 2) eps_m = +1 sheet 0: the card's 120 + 128 multisets reproduce: True; counts (lon_gauge, torus_gauge, lon_spin, periodic, antiperiodic) (36, 12, 32, 8, 0)
+registers m004 r = (0, 2) eps_m = +1 sheet 1: the card's 120 + 128 multisets reproduce: True; counts (lon_gauge, torus_gauge, lon_spin, periodic, antiperiodic) (36, 8, 32, 0, 0)
+registers m015 r = (2, 1) eps_m = +1 sheet 0: the card's 120 + 128 multisets reproduce: True; counts (lon_gauge, torus_gauge, lon_spin, periodic, antiperiodic) (36, 12, 32, 8, 0)
+registers s447 r = (4, 1) eps_m = +1 sheet 0: the card's 120 + 128 multisets reproduce: True; counts (lon_gauge, torus_gauge, lon_spin, periodic, antiperiodic) (24, 12, 24, 8, 0)
+registers s447 r = (4, 1) eps_m = +1 sheet 1: the card's 120 + 128 multisets reproduce: True; counts (lon_gauge, torus_gauge, lon_spin, periodic, antiperiodic) (24, 8, 24, 0, 0)
+d_0 by (root, sheet) over every parabolic class: {('m004', 0): [8], ('m004', 1): [0], ('m015', 0): [8], ('s447', 0): [8], ('s447', 1): [0]}
+DECISIVE: the census presentations are main's: True; Mahler s447 < m015 < m004 (1.447258819735331 < 2 < phi^2), |Delta(-1)| = 7 on m015, m015 not fibred (endpoints (2, 2)), s447 fibred of genus 9 with winding (11, 13), m004 of genus 1: True
+DECISIVE: m015 has no D_5, 2T or 2O surjection while m004 and s447 surject onto D_5, and lon_hom's 2T order is 2 on m004 and 1 on s447: True
+DECISIVE: SL(2, F_25) surjections form 16, 16, 24 free PGL orbits with 4 parabolic each and tr(lon_hom) = -2 throughout; the card's lists (A), (B) and (C) reproduce, its B halves being distinct SL orbits: True
+DECISIVE: the card's 248-mode multisets reproduce entry by entry, with counts (36,12,32,8,0)/(36,8,32,0,0) on m004, (36,12,32,8,0) on m015, (24,12,24,8,0)/(24,8,24,0,0) on s447, and d_0 = 8 -> 0 on m004 and s447 and 8 on m015 over every parabolic class: True
+RESULT: ACCEPT: every claim reproduces, the card's explicit data included
