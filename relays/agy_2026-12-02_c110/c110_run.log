@@ -1,0 +1,2 @@
+DECISIVE: E1 inline SLP & O_729 check: cert_sha=77f5dc85b6d8199f slp_ops=1214 o729_ranks=[2, 2, 3, 7] ker_g6=54 rref_ok=True
+DECISIVE: E2 Hall polycyclic tower k=3..11: dims=[2, 2, 3, 7, 7, 7, 12, 14, 14] cubing=[2, 2, 3, 7, 7, 7, 12, 14] log3K11=68 G11=6675081346648644270174858629562264 comms=2278 unsifted=0

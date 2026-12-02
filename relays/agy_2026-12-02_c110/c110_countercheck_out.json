@@ -1,0 +1,22 @@
+{
+  "card": "AGY-C110",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "rpf_gates": {
+    "RPF_1_schema_zero_floats_and_inline_sha": true,
+    "RPF_2_inline_slp_on_disjoint_sprime_chart": true,
+    "RPF_3_independent_hall_closure_on_sprime": true
+  },
+  "slp_disjoint_chart_ranks": [
+    2,
+    2,
+    3,
+    7,
+    7,
+    7,
+    12,
+    14,
+    14
+  ]
+}
