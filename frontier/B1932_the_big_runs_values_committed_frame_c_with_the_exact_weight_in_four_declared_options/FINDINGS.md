@@ -59,3 +59,16 @@ before the run, agy-002's A2-CANON and agy-exp's X-CANON). Main, 2026-11-14 nigh
 No value is compared, and no statement about nature is made. The leptons and J's sign are outside the seven. The
 remaining declared joints of frame C stay inputs (the author's direction of 2026-11-14: settle what moves the values
 first, the inputs later).
+
+## Dated note — 2026-12-02: four edge points of the grid rest on a tie, and it does not move the values
+
+*Added by main at chat1's A112 section 3, from its peer checks of step 2 (Q0149, Q0163).* Four points of
+`fiber_grid_t90.json` lie outside the canonical end's table: (±1/2, 1.05) and (±1/2, 1.625). There the end is read from
+the nearest table row, and each point lies exactly midway between two distinct rows: y = 1.0 and 1.1, and y = 1.5 and
+1.75. The table's 59 duplicated points agree to 2.4e-12, so the three-way ties chat1 saw are two-way. Which row the
+nearest-point fallback returns depends on the scipy build: this grid was made with scipy 1.16.3, and the runner's pinned
+build returns the other row. Taking the other row moves those four grid values by up to 1.7e-2. Rerun with
+`ergodic_t90`'s own 3,000 words, the seven read-out quantities move by at most 4.4e-6 in d ln (`edge_ties/`). That is
+more than 200 times below the read-out's own sampling error (3.6e-4 to 1.9e-3), so B1932's committed move-count values
+stand. The grid's dependence on a tie is a fact of its construction. A reader rebuilding it with another build gets
+other values at those four points, and the same read-out.

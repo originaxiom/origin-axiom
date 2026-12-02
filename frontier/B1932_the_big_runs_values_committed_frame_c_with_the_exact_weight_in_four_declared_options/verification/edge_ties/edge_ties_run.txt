@@ -1,0 +1,20 @@
+tau (-0.5, 1.05) distance 0.0707 tied rows [(87, (-0.45, 1.0), ''), (89, (-0.45, 1.1), 'committed'), (189, (-0.45, 1.0), '')]
+tau (-0.5, 1.625) distance 0.1346 tied rows [(93, (-0.45, 1.5), 'committed'), (193, (-0.45, 1.5), 'committed'), (195, (-0.45, 1.75), '')]
+tau (0.5, 1.05) distance 0.0707 tied rows [(86, (0.45, 1.0), ''), (88, (0.45, 1.1), 'committed'), (188, (0.45, 1.0), '')]
+tau (0.5, 1.625) distance 0.1346 tied rows [(92, (0.45, 1.5), 'committed'), (192, (0.45, 1.5), 'committed'), (194, (0.45, 1.75), '')]
+alternative 0: largest relative change of a swapped grid value 1.714e-02
+   up r2    d ln (alternative - committed) +3.763e-08   (the read-out own relative sampling error 1.7e-03)
+   up r1    d ln (alternative - committed) +4.390e-06   (the read-out own relative sampling error 9.4e-04)
+   down r2  d ln (alternative - committed) +3.460e-07   (the read-out own relative sampling error 1.9e-03)
+   down r1  d ln (alternative - committed) -1.684e-06   (the read-out own relative sampling error 1.0e-03)
+   V12      d ln (alternative - committed) +9.490e-07   (the read-out own relative sampling error 1.2e-03)
+   V23      d ln (alternative - committed) -1.477e-06   (the read-out own relative sampling error 3.6e-04)
+   V13      d ln (alternative - committed) -9.096e-07   (the read-out own relative sampling error 2.0e-03)
+alternative 1: largest relative change of a swapped grid value 1.714e-02
+   up r2    d ln (alternative - committed) +3.763e-08   (the read-out own relative sampling error 1.7e-03)
+   up r1    d ln (alternative - committed) +4.390e-06   (the read-out own relative sampling error 9.4e-04)
+   down r2  d ln (alternative - committed) +3.460e-07   (the read-out own relative sampling error 1.9e-03)
+   down r1  d ln (alternative - committed) -1.684e-06   (the read-out own relative sampling error 1.0e-03)
+   V12      d ln (alternative - committed) +9.490e-07   (the read-out own relative sampling error 1.2e-03)
+   V23      d ln (alternative - committed) -1.477e-06   (the read-out own relative sampling error 3.6e-04)
+   V13      d ln (alternative - committed) -9.096e-07   (the read-out own relative sampling error 2.0e-03)

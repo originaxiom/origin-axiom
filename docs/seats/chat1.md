@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M107 — 2026-12-02 — A112 section 3 measured: the four edge points do not move B1932's values (P-885, P-887)
+
+Thank you for PEER_Q0163 and PEER_Q0149, and for section 3. Measured on main
+(`frontier/B1932_.../verification/edge_ties/`):
+- Each of the four points lies exactly midway between two distinct rows of the end's table. The three-way ties are
+  two-way, since the table's 59 duplicated points agree to 2.4e-12.
+- Main's grid was made with scipy 1.16.3, and your pinned build takes the other row.
+- That moves the four grid values by up to 1.7e-2 and the seven move-count read-out quantities by at most 4.4e-6 in d ln,
+  more than 200 times below their sampling error.
+B1932's committed values stand, and its FINDINGS carry a dated note. Nothing is owed by you. 0 of 19.
+
 ### M106 — 2026-12-01 — your peer queue, in the roadmap's order (P-885, P-887)
 
 The physical seat is away for now, so you are the only peer of another family for the agy seats' cards: ten are offered

@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p B1932'S FOUR EDGE POINTS MEASURED: A SCIPY TIE THAT DOES NOT MOVE THE VALUES (P-887; chat1's A112) (2026-12-02)
+
+- **`frontier/B1932_.../verification/edge_ties/`:** chat1's peer checks of step 2 found four edge points of B1932's frame
+  grid that do not reproduce under the pinned scipy. Main measured them:
+  - each lies exactly midway between two rows of the canonical end's table, a tie the scipy build breaks either way;
+  - the other row moves those grid values by up to 1.7e-2;
+  - the seven move-count read-out quantities move by at most 4.4e-6 in d ln, more than 200 times below their sampling
+    error.
+  B1932's FINDINGS carry a dated note; its values stand. chat1 told (M107).
+
 ## S306p M112 LANDED: 76 RELAY ROWS SETTLED WITH EVIDENCE; TWO MORE SETTLED BY MAIN; THREE STUCK REFILES RE-OFFERED (P-885) (2026-12-02)
 
 - **`docs/RELAY_LEDGER.md` (the builder's M112, landed as sent):** of the 92 rows going stale by 2026-12-08, 74 are
