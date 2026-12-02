@@ -3,9 +3,26 @@ the kept average run says the same. It writes nothing."""
 import sys, json, math, pathlib, warnings
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+def _own(name):
+    """ADDED 2026-11-29 (main's M96): this arc's own module, loaded from this folder under the arc's own name. A bare
+    import took whichever module of that name came first on sys.path or was imported before, and another arc defines
+    one of the same name; in the full suite that one stood in for this one."""
+    import importlib.util
+    key = "%s__%s" % (HERE.parent.name.split("_", 1)[0].lower(), name)
+    if key not in sys.modules:
+        spec = importlib.util.spec_from_file_location(key, HERE / ("%s.py" % name))
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[key] = mod
+        try:
+            spec.loader.exec_module(mod)
+        except BaseException:
+            del sys.modules[key]
+            raise
+    return sys.modules[key]
+
 warnings.simplefilter("ignore")
 import numpy as np
-import step3_norm as S
+S = _own("step3_norm")      # CHANGED 2026-11-29 (main's M96); it read: import step3_norm as S
 
 T = complex(0.5, 1.1180339887498949)
 CH = [(0.1, 0.0), (0.1, 0.6), (0.3, 0.2), (0.3, 0.8), (0.5, 0.1), (0.6, 0.4), (0.7, 0.2), (0.8, 0.7), (0.9, 0.3), (0.4, 0.9)]

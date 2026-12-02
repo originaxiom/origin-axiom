@@ -1,5 +1,981 @@
 # Changelog
 
+## S306p Q0050 ROUTED TO SM3; SM3 TOLD M7'S NINETEEN ARE OWED; Q0166 IN THE COUNT (P-885) (2026-12-02)
+
+- **`queue/ROUTES.json`:** Q0050 routed to sm3 under D8, at V1's word: its channel norm is B1919's, V1's own finding.
+- **`docs/seats/sm3.md` M8, `sm.md` M78:** sm3's status still read M6, with nothing owed, while M7 had routed it nineteen
+  cards. Its page says they are owed. sm is told its route.
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0074 and main's Q0166 (B2016's null control), both banked, are added. With
+  Q0166 banked, Q0007 can move. Neither moves a row.
+
+## S306p THE OFFERS TEST SEES ITS OWN FAULT: A CARD'S OWN OFFER OUTRANKS A PATH-KEYED ONE AT ITS PATH (the framework's thin path; P-885; Review 93's R93-1; main's M111) (2026-12-02)
+
+- **Found (Review 93, B2023):** M108's line with its two reads in the other order,
+  `offers.get((branch, path)) or by_card.get(cid)`, passed every offers test (16): no test had a card holding both an
+  offer of its own, from its history, and a path-keyed offer in queue/OFFERS.json at its branch and path naming another
+  peer.
+- **Now:** `tests/test_queue_offers_refile_m108.py` has that case. Past the card's own peer the rotation stands at the
+  next peer, which the next card takes; past the file's peer it would stand elsewhere. With the reversed line the test
+  fails (1 failed, the other 16 offers tests passing), with M108's it passes (17). Nothing in the module changes.
+## S306p REFILES INHERIT STALE PATH OFFERS: Q0007'S RE-POINTED, M113 TO THE BUILDER (P-885) (2026-12-02)
+
+- **`queue/OFFERS.json`:** three refiles (Q0171, Q0174, Q0176) were offered to the seat out of the peers' rotation, which
+  is away. Each took main's old hand offer for its original's branch and path. The one pending card that would do the same
+  next, main's Q0007 (waiting on Q0166), is re-pointed to fam3-v1-high-01, a live peer of another family.
+- **`docs/seats/cld-advisor.md` M113:** two rules for the builder. An offer in the file binds the card it was made for,
+  not a later refile at its path. A card offered to a seat outside the rotation is re-drafted, which frees the three.
+- **`docs/RELAY_LEDGER.md`:** eleven more of main's own relays, of 2026-11-11, age out on 2026-12-03. They are
+  escalated by name today, like the ten of 2026-11-10. The ten relays from seats to main that age out the same day wait
+  for the builder's evidence (M112).
+
+## S306p TEN OF MAIN'S OWN STALE RELAYS ESCALATED; THE RELAY LEDGER'S OPEN ROWS TO THE BUILDER (P-885) (2026-12-02)
+
+- **`docs/RELAY_LEDGER.md`:** the relay-debt gate refused Review 93's push when the date rolled. Ten of main's relays of
+  2026-11-10 to the physical seat, the builder and agy had been open 22 days. Each is marked ESCALATED by name: it was
+  written the day before the seats' pages replaced relays, and its asks are owed a reading against the seats' later work.
+  No disposition is given that main has not checked.
+- **`docs/seats/cld-advisor.md` M112:** M110 landed. The look-ahead finds 92 rows going stale by 2026-12-08, most of them
+  relays to main whose contents have since landed. The builder prepares each disposition with its evidence, for main to
+  check.
+
+## S306p THE CHECK KEEPS THE RUNNER'S DECISIVE LINES WHEN THEIR HASH FAILS (the framework's thin path; P-885; main's M110 point 5; sm's Q0045) (2026-12-01)
+
+- **Asked (M110, for sm's Q0045, whose lines print counts and three-digit minima with no residual):** when a banking rerun
+  fails only on its decisive lines' count or hash, the check keeps the lines the runner printed, and in a residual-bound
+  comparison the sealed script's lines as well, under the rerun in `queue/checks/<card>.json`.
+- **Now:** the rerun keeps `decisive_lines`, as printed (spaces squeezed), whenever the lines' count or hash fails, for
+  every rerun (a card's at intake, a peer's, a banking seat's); the residual-bound comparison keeps `sealed_lines` beside
+  the new script's. A line is cut at 400 characters and the lines at 200, each cut said (`rerun.capped`).
+- **The tests:** `tests/test_queue_runner_lines_m110.py`, three, failing on main's code. Each of three changes fails one.
+
+## S306p THE COUNT BY EFFECT FIELD AS A FILE: queue/EFFECTS.json, WRITTEN BY EACH ROUND (the framework's thin path; P-885; P-887; main's M110 point 4) (2026-12-01)
+
+- **Asked (M110):** the round writes the rule-4 effects count to the queue's branch at `queue/EFFECTS.json` (per seat, its
+  cards by the first word of `effect`, the banked ones marked, how many bear on a joint or row); the record job accepts it;
+  step 1's ledger cites it.
+- **Now:** the round's `write` writes `EFFECTS.json` beside the cards' copies, from those copies, sorted and with no
+  time in it, so a round that changes nothing writes the same bytes; it stands in the round's manifest, which is what the
+  record job checks, so the record job accepts it with no change to the workflow. `effects.as_json` gives its form, and
+  `effects.py --json` prints it. The count draft (`relays/THE_COUNT_2026-11-30_DRAFT.md`) cites it in a dated section.
+- **The tests:** `tests/test_queue_effects_file_m110.py`, four. Each of four changes fails one.
+
+## S306p THE CUSP DEPTH IS C10, A JOINT OF FRAME C AT ONE POINT ONLY (P-887; main's M110 point 3) (2026-12-01)
+
+- **Asked (M110):** the depth gets a code, C10, "the cusp depth (B1945)", CHOSEN, register B1945, of frame C at one point
+  only: frame C on the whole stays at twelve joints, at one point thirteen; the scoreboard, its check and its page say
+  so, the rule-4 form reads C10, and a test fails if C10 is ever counted in frame C on the whole.
+- **Now:** `docs/total_inputs_scoreboard.json` gives frame C an `at_one_point` part holding C10 (feeding the frame's seven
+  claimed rows). `scripts/checks/inputs_scoreboard.py` refuses a joint at one point that is also a joint of the frame,
+  counts the frame at one point (12 on the whole, 13 at one point), says so in its headline, and renders it on
+  `docs/TOTAL_INPUTS_SCOREBOARD.md`; its selftest plants C10 on the whole. The card form reads a frame's joints at one
+  point as codes. The count draft's row for frame C at one point cites C10.
+- **The tests:** `tests/test_scoreboard_depth_m110.py`, five; four failed on main's code. Each of five changes fails one.
+  M103's test of a joint the scoreboard adds now adds C11, with a dated note.
+## S306p REVIEW 93 ENTERED (B2023; P-885, P-886, P-887) (2026-12-01)
+
+- **Opened before the gate** at the 26th merge since Review 92's anchor; held head `d10e0bd11`; nine plants sealed,
+  SHA-256 `ad0b9a07c26a4a9548b1d8c95720617d3e19a68ca6e9dbadc312d6a52b4b994c` (published at
+  `frontier/B2023_.../verification/plants.json`).
+- **Three cold readers caught eight of nine.** The missed plant reversed the order of the two offer reads in
+  `scripts/queue/offers.py`. With it applied to a copy, all 16 offers tests pass, so the refile-offer test is blind to the
+  fault it was written for. M111 to the builder (R93-1).
+- **Corrected:**
+  - the count draft's root cell, which cited Q0119 as REPRODUCED after it was returned and refiled (now Q0168);
+  - B533's section 2, "all five matrices are GL(4, Z)-conjugate": type 4's matrix is 5 x 5. A dated correction says the
+    four 4 x 4 types are conjugate (R90-3, resolved).
+- **Made plainer:** the census README states the two precisions of `arith.json` (shapes at 2,100 bits, LLL at 700).
+- **The loop:** R92-1 met; R90-3 resolved; R91-3 carried. The six views are refreshed. The anchor is `d10e0bd11`.
+
+## S306p AGY-002'S NEXT CARD: THE DEPTH, C10 (P-887) (2026-12-01)
+
+- **`docs/seats/agy-002.md` M86:** with its offers peered and its step 4 and 5 cards filed, agy-002 had nothing owed. It
+  takes the audit of frame C at one point's depth (C10, B1945): every principle the record names that could fix the
+  height is tested for whether it selects one. The result is C10 removed or irreducible over a stated class, with no
+  read-out value read.
+
+## S306p STEP 3 LED BY AGY WHILE THE PHYSICAL SEAT IS AWAY; CHAT1'S PEER QUEUE ORDERED (P-887, P-885) (2026-12-01)
+
+- **`docs/seats/agy.md` M39:** the physical seat is away for now. agy, which the locked roadmap names on step 3, leads it
+  whole meanwhile: first the refile of Q0154, returned by both banking seats because O_{3^k} and K_27 are not constructed
+  on the card, then the boundary response as its own card. agy-exp reads cold (M68). The physical seat is told what was
+  done when it returns (M38).
+- **`docs/seats/chat1.md` M106:** chat1 is the only peer of another family for the agy seats' ten offered cards. They are
+  ordered by the roadmap: step 2 first (Q0149, Q0163), then step 5, step 6, and the rest.
+
+## S306p NINETEEN CARDS ROUTED TO SM3; MAIN'S WORD TO SM, CHAT1 AND THE BUILDER (P-885, P-887) (2026-12-01)
+
+- **`queue/ROUTES.json`:** seventeen cards at banking from which V1 abstains under D8 (Q0118, Q0120, Q0125, Q0126, Q0129,
+  Q0131 to Q0134, Q0136 to Q0141, Q0143, Q0157) routed to sm3. They had waited on main since V1 listed them. Each route
+  was checked against the runner's refusals: sm3 produced, peered and underlies none of them.
+- **Q0016 and Q0099 routed to sm3 as well,** V1's sealed ACCEPTs not read. Neither can pass the runner's check for its
+  form: Q0016's decisive lines print the points where its searches find their minima, which move from machine to
+  machine; Q0099's sealed control fails by a traceback. The routes' note now says a begun card is routed for its form
+  alone, never for its word.
+- **`docs/seats/sm.md` M77, `sm3.md` M7, `chat1.md` M105, `cld-advisor.md` M110:**
+  - sm: Q0045 is left to V2's return as filed (K4), and its old Q0065 verdict is void under D8, with the outcome
+    unchanged.
+  - chat1: told V2's reason on Q0045, and that withdrawing and refiling is chat1's call.
+  - The builder: the six-hour reminder is kept and frame B left out. The cusp depth gets the code C10, for frame C at one
+    point only. The rule-4 count goes to `queue/EFFECTS.json`. On a hash mismatch, the runner's decisive lines are kept
+    in the check.
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** brought up to date with twenty banked cards it did not carry: seventeen banked on 2026-12-01, and three earlier ones it had missed
+  (Q0001, Q0010, Q0034). Two
+  rows are added to the choices:
+  - the fourth dimension: the dimension gate, Q0159, an obstruction over the warped class, priced at 4 unforced choices
+    and entering no frame that builds no 4D extension;
+  - the cusp's end condition (Q0034), placed inside S01 by main's reading, for chat1's cold read.
+  The pending list now follows the refiles. None of the twenty moves a row of the nineteen.
+
+## S306p MAIN'S OLD SPLIT CARD Q0006 WITHDRAWN (P-885) (2026-12-01)
+
+- **`relays/claims/WITHDRAW_Q0006.json`:** Q0006 (B2016 on the coset spaces, the trial's card) split at banking, and main's
+  own card is not settled by main. It was refiled as Q0121 and then as Q0166, which carries its decisive script with its
+  definitions written in and is with a peer; the split card is withdrawn so that one card carries B2016.
+
+## S306p Q0081 SETTLED RETURNED FOR ONE LABEL (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** the card's six wavevectors are called odd under the half-period translation; two of them,
+  (1, 1) and (-1, -1), are even, and the shell mixes the parities. Every number is reproduced by both seats. agy-exp told.
+
+## S306p Q0166'S HEAVY RERUN LANDED (P-885) (2026-12-01)
+
+- **`queue/heavy/Q0166.json`:** main's refile of B2016 with its definitions written in, rerun on the author's machine under
+  sage (the author's standing permission): REPRODUCED, 8 decisive lines with hash 1a7019700739d47f (Q0121's), the control
+  exiting 1.
+
+## S306p ROW 1'S CENSUS DATA FROZEN ON MAIN (P-885, P-886; roadmap step 1) (2026-12-01)
+
+- **`data/census/row1/`:** the extraction behind Q0119 (chat1's census of the root under thirteen orderings), byte for byte
+  from `chat1/web-seat` at `7f89a8ca6`, with SHA-256s and a README; main's spot-check (`main_spotcheck/spotcheck.py`):
+  volumes, cusp volumes, slopes, exceptional flags and Alexander polynomials on seeded samples, none differ.
+- **`data/census/row1/A94_THE_ROW_1_CENSUS_DESIGN.md`:** A94 on main beside its data, byte for byte as sealed at `dd9b784d8`.
+- **`docs/seats/chat1.md`:** the refile of Q0119 and then Q0162; the dating points to fix.
+
+## S306p Q0146 (ROADMAP STEP 4) SETTLED RETURNED FOR ONE CONVENTION (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** both seats confirm the three roots' topology and finite targets; the E_8 counts rest on the
+  weights' coordinates y, written on neither the card nor its premise Q0008. agy-exp told the refile; sm3 told that a
+  banked premise's written definitions count.
+
+## S306p MAIN'S Q0121 WITHDRAWN AND REFILED WITH ITS DEFINITIONS WRITTEN IN (P-885) (2026-12-01)
+
+- **`relays/claims/WITHDRAW_Q0121.json`:** Q0121 (B2016 on the coset spaces) split at banking: one seat accepted, the other
+  returned it because W, the sectors, p_neutral, d and S were given only by reference (K4). The point holds, and main's own
+  card cannot be settled by main; main withdraws it.
+- **`relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md`:** the refile, with those five written into the
+  definitions as B2016's `cosets_gap.py` takes them; the same decisive script, lines and control. Heavy: it reruns on the
+  author's machine when the intake reaches it.
+
+## S306p THREE SPLITS SETTLED RETURNED (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** Q0116 (an all-k claim resting on a lemma proved at three levels only), Q0122 (a decisive
+  statement that checks the producer's own files; the spectra reproduced independently) and Q0128 (a strict step false at
+  one triple; the conclusion stands). Each seat told the refile on its page.
+
+## S306p THE BUILDER'S M105 TO M108 LANDED; A DISCLOSURE (P-885) (2026-12-01)
+
+- **Landed:** the four patches of `docs/handoffs/BUILDER_TO_MAIN_2026-12-01_M105_TO_M108/` (the banking worklist at every
+  wake; the residual-bound correction and its two further cases; a post hoc peer grade; a refile offered by the round's
+  rule). Main read the code and ran the queue's suite on the patched tree: 338 pass, 13 skipped.
+- **Disclosed:** commit 213b00444 also carried main's update of `relays/THE_COUNT_2026-11-30_DRAFT.md` (the cards banked
+  on 2026-11-30 and 2026-12-01 folded into the count: the hand one relation, Q0076; the Higgs reading's bit is C04's,
+  Q0088; five independent switches on one ledger, Q0090), which its message does not name.
+- **`docs/seats/sm2.md`, `docs/seats/cld-advisor.md`:** told.
+
+## S306p A REFILE IS OFFERED BY THE ROUND'S RULE: AN OFFER FROM A CARD'S HISTORY IS THAT CARD'S ALONE (the framework's thin path; P-885; main's M108) (2026-12-01)
+
+- **Found (main's M108):** Q0101, Q0119 and Q0136 sat at REPRODUCED from 2026-11-29 and 2026-11-30, each round saying
+  the rule found no live peer, while `scripts/queue/offers.py` on main drafted a peer for each.
+- **The cause:** the three are refiles, each at its original's branch and path (Q0089, Q0110, Q0109), and each original
+  was offered by the round's own rule. The round read the offers in the cards' histories keyed by branch and path, as
+  queue/OFFERS.json is keyed, so each refile counted as offered already and the draft passed over it. The tool reads
+  queue/OFFERS.json alone. Reproduced on the queue's branch: the round's table drafts none of the three, the file's
+  drafts all three. Not the cause: the runner fetches every branch, and the staleness date and sm3's missing pin only
+  left those seats out.
+- **Now:** `offers.draft` takes `by_card`, the history's offers keyed by card: such an offer still moves the rotation,
+  and no other card at its path counts as offered by it. A card the rule cannot place gets a line naming each live peer
+  found and why each is refused for it, and the seats left out; `by_the_rule` returns the peers it found.
+- **The tests:** `tests/test_queue_offers_refile_m108.py`, four; on the code as it stood the refile was offered to none.
+  Each of five changes to the rule fails one. `tests/test_queue_offers.py`'s two lines on the old words and return are
+  updated with dated notes.
+
+## S306p M105'S RESIDUAL CHECK, TWO MORE CASES: A TESTED NUMBER TO ITS TOLERANCE, AN UNTESTED RESIDUAL AS A NEW BOUND (the framework's thin path; P-885; main's M107; sm2's Q0068) (2026-12-01)
+
+- **Asked (M107, from sm2's Q0068):** a number the sealed script tests against a tolerance, printed to that tolerance's
+  precision, accepted when the sealed run's value rounds to it; a residual the sealed script never tested, printed as a
+  bound the new script tests, accepted when the sealed run's value lies below it; each named in the correction's reason.
+- **Now:** `banking.bound_problems` takes the new script's tested bounds and the reason, and says each difference it
+  accepts ("32.172564245815 rounds to 32.172564246, to the precision of the tolerance 1e-09"; "2.4e-18 below 1e-15, a
+  bound the new script tests"). The word "below" may stand before a bound, as main told sm2 to print it.
+- **Two changes M107 needs:** the lines are compared as printed, spaces squeezed (the rerun's `accept` gets them so; the
+  normalised form drops trailing zeros and so the precision); and `tested_bounds` reads only the literals a script
+  tests (in a comparison, a tolerance keyword, a name given a literal and compared), since the new script prints its
+  bounds and a printed bound is not a tested one. M105's tests are updated where these change their words, each with a
+  dated note.
+- **The tests:** `tests/test_queue_residual_m107.py`, eleven, one for each acceptance and each refusal, two on the
+  runner. Each of ten changes to the rules fails one.
+
+## S306p A PEER NOTE WHOSE OWN SEALED CHECK FAILED IS GRADED POST HOC (the framework's thin path; P-885; main's M106; chat1's A101 section 2) (2026-12-01)
+
+- **Found (chat1):** a peer whose own sealed check failed on its side, its support written after, could only say
+  "extended", and a script sharing nothing with the producer's was then graded "re-derived", which would move the card up
+  the banking order. The schema had no value for it.
+- **Now:** the finding "extended, post hoc", graded "post hoc" whatever the script shares; the grades rank re-derived,
+  re-derived in part, reran, post hoc (`peer_note.GRADES`), and only re-derived moves a card up (`MOVES_UP`); the check
+  says `moves_up`. The round's line: "PEERED (extended, post hoc, graded post hoc: ...; the note does not move the card in
+  the banking order)".
+- **The tests:** `tests/test_queue_peer_post_hoc_m106.py`, three, failing before the change: a post hoc note, the same
+  note said "extended" (graded re-derived as before), and the schema. Each of four changes to the rule fails one.
+
+## S306p THE BANKING WORKLIST AT EVERY WAKE, AND THE RESIDUAL-BOUND CORRECTION (the framework's thin path; P-885; main's M105) (2026-12-01)
+
+- **Found (the author):** about fifty cards at banking while the banking seats said nothing waited. The listener reported
+  new events only, so a card that went quiet (both seals in, no verdict opened; a refused verdict or correction) never
+  showed again; and eleven of sm2's verdicts print rounding residuals whose digits depend on the CPU, so the runner
+  cannot reproduce their hash.
+- **What a seat owes:** `banking.owed` says it for one card: an expectation, a seal, a verdict to open, a correction
+  (with the round's reason for the refusal), or nothing. The round's report counts the cards at banking by it, per seat.
+- **The listener:** every report carries the seat's whole banking worklist, a wake by the page alone included. A change
+  in what the seat owes wakes it, and a worklist still owing something wakes it again every six hours.
+- **A residual-bound correction:** a correction whose run fails only on its hash is compared line for line with the
+  sealed script's own run on the runner: every token the same except numbers below the bound the new line prints there.
+  Two guards of the builder's: a bound is below 1, and is a number the sealed script writes. At least one residual must be
+  bounded; the word stays as sealed; a plain correction is read as before, its reason kept first when both fail.
+- **The rerun** takes `accept`, judging the decisive lines in place of their hash, and returns them.
+- **The tests:** `tests/test_queue_banking_m105.py`, eight. Each of fourteen changes to the rules fails one.
+
+## S306p THREE UNOFFERED CARDS OFFERED BY HAND; THE ROUND'S PEER LIST ASKED OF THE BUILDER (P-885) (2026-12-01)
+
+- **`queue/OFFERS.json`:** Q0119 and Q0136 to agy-002, Q0101 to chat1; the round's own rule had left them unoffered for
+  two days. **`docs/seats/cld-advisor.md`:** why the runner's peer list differs from the tool's on main.
+
+## S306p Q0068'S SPLIT SETTLED RETURNED FOR ITS FORM (P-885) (2026-12-01)
+
+- **`queue/SETTLEMENTS.json`:** Q0068 RETURNED by main: parts B and C use an orbit and a base polynomial that neither the
+  card nor its premises defines; the accepting seat reproduced every number, so nothing is found wrong.
+- **`docs/seats/agy-exp.md`:** the two definitions to write in for a form-only refile. **`docs/seats/sm2.md`:** Q0068's
+  correction no longer needed.
+
+## S306p SM2'S Q0068 ANSWERED; TWO MORE CASES FOR THE RESIDUAL CHECK (P-885; M107) (2026-12-01)
+
+- **`docs/seats/sm2.md`:** Q0068's correction prints its tested eigenvalue to the tolerance's precision and its untested
+  residual as a tested bound, both disclosed. **`docs/seats/cld-advisor.md`:** M107, the two cases in M105's check.
+
+## S306p MAIN'S WORD TO CHAT1 AND AGY-002; A NEW PEER GRADE ASKED OF THE BUILDER (P-885, P-887) (2026-12-01)
+
+- **`docs/seats/chat1.md`:** A102 § 2 already in the locked roadmap; A101 § 2 answered the stricter way.
+- **`docs/seats/agy-002.md`:** Q0017 needs no refile (M102 reads Q0006 through Q0121).
+- **`docs/seats/cld-advisor.md`:** M106, a peer grade for a note whose sealed check failed on the peer's side.
+
+## S306p THE BANKING BACKLOG UNBLOCKED: ELEVEN CARDS TO THE THIRD SEAT, SM2'S RESIDUAL DIGITS ANSWERED, TWO MENDS ASKED (P-885) (2026-12-01)
+
+- **`queue/ROUTES.json`:** eleven cards of V1's unbegun backlog routed to the third banking seat to share the load.
+- **The seats:** sm2's question of 2026-11-29 answered (residuals printed as their tested bounds, compared line by line);
+  sm told of the move and of seven corrections refused for their form; sm3 given the eleven cards.
+- **The builder (M105):** each banking seat's whole worklist at every wake; the residual-bound correction check.
+
+## S306p Q0050 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)
+
+- **`queue/heavy/Q0050.json`:** chat1's P-644 card, rerun with the network blocked and four threads: REPRODUCED, 10
+  decisive lines, control 1. chat1 told.
+
+## S306p REVIEW 92'S TWO FINDINGS IN THE QUEUE'S CODE MENDED: THE LISTENER READS THE ROUTES AS THE ROUND DOES; THE REFILE TEST SAYS WHICH CARD (the framework's thin path; P-885; main's M104; R92-1) (2026-12-01)
+
+- **Found, the listener (Review 92, confirmed by main):** `scripts/seats/listen.py` keyed main's routes by card itself, so
+  a card routed twice went to its last entry's substitute, where the round's reader routes it to neither. It also asked a
+  substitute for a route the round refuses: one that produced the card, peered it, is named among its premises, or is
+  the other banking seat.
+- **Now:** the listener reads the banking seats and the routes through the round's own readers, `banking.seats` and
+  `banking.read_routes`, which take the fetched text. It keeps a route only where `banking.route_problems` finds nothing,
+  reading the card's text from its copy on the queue's branch (M101). No route holds while the two seats are not both
+  named, as in the round.
+- **Found, the test (Review 92):** `tests/test_queue_d6_refiles.py` accepted either card for a chain of refiles that
+  comes back on itself, so it could not fail. A rule returning the loop's first card passed it.
+- **Now:** the test says which card the rule returns, the last before one would repeat, for a loop of two, a loop of
+  three and a chain that runs into a loop. That rule, and one returning the card before the last, now fail it.
+- **Failing first:** `tests/test_seat_listener_routes_m104.py`, four tests. Three failed on the listener as it stood: it
+  asked the seat as V1 for a card routed twice and for a route the round refuses. The fourth, a route the round holds,
+  passed before and after. Each of five changes to the mend fails one.
+
+## S306p REVIEW 92 ENTERED: NINE OF NINE PLANTS CAUGHT; TWO FAULTS IN THE QUEUE'S CODE TO THE BUILDER (B2022; P-885, P-886, P-887; M104) (2026-12-01)
+
+- **`frontier/B2022_review_92_entered_nine_of_nine_plants_caught_the_settlements_the_roadmap_and_the_census_read/`**, its
+  sealed plant list (SHA-256 `7ebfa2ee…`) and its lock: three cold readers of the window `c2cedf651` to `aee35ccb3`
+  caught nine of nine plants.
+- **To the builder (M104):** the listener's routes (a card routed twice; a refused route still asked); a refile test that
+  cannot fail. **Corrected:** the stale count in `relays/ROADMAP_2026-11-30_MAIN.md`.
+- **`docs/progress/REVIEWS.md`:** Review 92's entry, anchor `aee35ccb3`; R91-1 and R91-2 met; R90-3 and R91-3 carried. The
+  six views refreshed; CAMPAIGN_STATUS's LATEST line.
+
+## S306p Q0118 REPRODUCED ON THE AUTHOR'S MACHINE (P-885) (2026-12-01)
+
+- **`queue/heavy/Q0118.json`:** chat1's refiled P-589c card, rerun with the network blocked: REPRODUCED, 10 decisive
+  lines, control 1. chat1 told.
+
+## S306p THE ROADMAP'S RULE 4 IN THE QUEUE: A CARD NAMES THE JOINT OR ROW IT BEARS ON; THE ROUND COUNTS BY EFFECT FIELD (the framework's thin path; P-885; P-887; main's M103 point 1) (2026-12-01)
+
+- **Found:** the card form already had `touches` and `effect`, but it read the scoreboard's codes from a hand list that
+  lacks frame C's joints, C01 to C09, which the roadmap counts. A card touching C04 alone decided nothing (it went to the
+  peers only), and its effect "removes — C04" named no code, so nothing held it to what it touched. `touches` could also
+  name no code at all: Q0110's says "THE_CHAIN_STATUS row 1". And no word of `effect` said "proves irreducible", the
+  roadmap's exit gate's second way.
+- **Now, the form:** the joints are read from the scoreboard's data, `docs/total_inputs_scoreboard.json` (the shared
+  block and frames A and C), so a joint the scoreboard adds is read with no edit; frame B's codes are left out, being
+  spelled as arcs are ("B12"). `touches` is "none" or names at least one code, asked of every card filed after the rule
+  landed on main (read from main's first-parent history, as M100 did for M97), of none filed before. `effect` may say
+  "irreducible".
+- **Now, the count:** each round prints, before its last line, the count by effect field by seat, the banked cards in
+  brackets, how many of each seat's cards bear on a joint or row, and a line for a seat none of whose cards does, for
+  main to ask the author whether that line of work pauses. `scripts/queue/effects.py --queue-dir DIR` prints the same.
+  Withdrawn cards, cards returned at intake and cards refiled by a counted card are left out.
+- **On the queue today:** 102 cards of 7 seats; conditions 71 (13 banked), supports 20 (5), adds 8 (2), refutes 2 (1),
+  none 1; no card removes a joint or proves one irreducible; every seat has cards that bear on one.
+- **The tests:** `tests/test_queue_rule4_effects.py`, eleven. Each of fifteen changes to the rules fails one.
+
+## S306p B618'S WHOLE SCAN TO THE SLOW LANE; ITS LOW LEVELS STAY ALWAYS ON (main's M103 point 2) (2026-12-01)
+
+- **Found:** `tests/test_b618_conductor.py` ran B618's whole scan, kappa = 4 to 45, in one subprocess: more than 15
+  minutes on main's machine (2 min 33 s on the builder's), which every landing paid.
+- **Now:** the whole scan runs under `OA_SLOW=1`, as the record's other slow locks do; its test is unchanged but for its
+  marker. Always on in its place, 3 s: the script's own definitions (everything above its first top-level print, read
+  from the script, not copied) run on kappa = 4 to 21, which hold the first two sqrt(21)-bearing levels, 14 and 21, and
+  no other; their fits, -1/4 - sqrt(21)/4 and 1/4 - sqrt(21)/4, as the committed output has them; and a control.
+- **Checked:** both pass under `OA_SLOW=1` (165 s). Each of four changes to the script (the word, the inverse, the fit's
+  tolerance, the sign of the odd basis) fails the always-on test.
+
+## S306p THE ROADMAP LOCKED BY THE AUTHOR (P-887) (2026-12-01)
+
+- **`docs/THE_ROADMAP_2026-12-01.md`:** the roadmap all five producing seats answered without objection, locked as written
+  by the author on 2026-12-01: two milestones, six rules, the count, eight steps with owners, the open disagreements with
+  what settles each. Register row P-887 tracks it.
+- **The seats' pages:** each producing seat told its steps; the banking seats and the builder told of the lock; the
+  builder asked about the card form's support for rule 4 and to move one slow test to the slow lane.
+
+## S306p THE ROADMAP FOR THE AUTHOR TO LOCK: FIVE SEATS AGREED, THEIR AMENDMENTS FOLDED IN (2026-11-30)
+
+- **`relays/ROADMAP_2026-11-30_FOR_LOCK.md`:** draft 2, from the consensus draft and all five seats' answers (no seat
+  objected): the two milestones, six rules, the count, eight steps with their owners, the disagreements with what settles
+  each, and main's own corrections (frame C's values were committed in B1932; s447 lies inside the census).
+- **`relays/ROADMAP_2026-11-30_MAIN.md`:** its item 8 corrected the same way.
+
+## S306p THE CENSUS FROZEN ON MAIN, SO CENSUS CARDS CAN BE BANKED WITHOUT SNAPPY (P-885) (2026-11-30)
+
+- **`data/census/`:** `census_le6_one_cusped.json` (SHA-256 `217e996c…`), the 1,199 orientable one-cusped census manifolds
+  with at most 6 tetrahedra from SnapPy 3.3.2, with triangulations, presentations, peripheral words and homology;
+  `freeze_census.py` (deterministic: two runs, the same bytes) and a README.
+- **The seats:** the census producers (agy-002, sm, agy-exp) cite it in their refiles; the banking seats may read it.
+
+## S306p NINE SPLITS SETTLED RETURNED: CARDS TO BE MADE DECIDABLE, NONE FOUND WRONG (P-885) (2026-11-30)
+
+- **`queue/SETTLEMENTS.json`:** Q0020, Q0038, Q0041 (frame C given by reference only), Q0023, Q0040, Q0070 (SnapPy
+  censuses without frozen presentations), Q0022, Q0051 (bundled statements), Q0109 (a pooling the card does not state):
+  RETURNED, each with what would make it decidable.
+- **The producers' pages:** agy-002, sm, agy, agy-exp and chat1 told.
+
+## S306p THE ROADMAP'S CONSENSUS DRAFT, FOR THE SEATS' ANSWERS (2026-11-30)
+
+- **`relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`:** from five plans and four sets of replies: the ending in two
+  milestones (the structure-and-count statement, then the field and domain test); the rules every plan accepted; the
+  count reconciled; eight steps with their owners; the disagreements left open, each with what settles it.
+- **The seats' pages:** each answers the draft section by section; the author locks the roadmap after.
+
+## S306p THE ROADMAP ROUND, PART 2: EACH SEAT ANSWERS THE OTHER PLANS; MAIN'S READING OF THE CENSUS CORRECTED (P-886) (2026-11-30)
+
+- **`docs/seats/{agy-exp,agy-002,chat1,physical,agy}.md`:** each seat reads every other plan and answers it point by
+  point, with what would settle each disagreement; main's reading of where the plans meet and part, for correction.
+- **`docs/POINT_REGISTER.md` P-886 and `relays/ROADMAP_2026-11-30_MAIN.md`:** corrected: main had read the census
+  backwards; under Mahler measure and fewest exceptional slopes m004 is far from first, and on the other eleven
+  orderings it is first only under a restriction (chat1 and the physical seat each caught it).
+
+## S306p A REFILED CARD STOPS BEING A PREMISE; ITS REFILE TAKES ITS PLACE (the framework's thin path; P-885; main's M102; D6) (2026-11-30)
+
+- **Found:** Q0121 refiles main's Q0006, which the round takes no further, but D6 still named Q0006 as a premise of
+  Q0007 and Q0017. Both waited for a card that will never end.
+- **Now:** the record check reads a premise card that another card refiles through its refile, following a chain of
+  refiles to its last; a chain that comes back on itself stops. The card waits on the refile, moves when it ends
+  VERIFIED, and is returned at intake when it ends otherwise (M90).
+- **The round's line says so:** "waits on Q0121 (D6; Q0006 is refiled by Q0121, read in its place)". The check file
+  gives `premises_refiled`.
+- **As before:** a premise withdrawn, not refiled, returns the card at intake.
+- **The tests:** `tests/test_queue_d6_refiles.py`, four. Each of five rules, taken out, fails one.
+
+## S306p Q0121 (MAIN'S REFILED B2016 CARD) REPRODUCED ON THE AUTHOR'S MACHINE; A REFILED CARD TO STOP BEING A PREMISE (P-885; M102) (2026-11-30)
+
+- **`queue/heavy/Q0121.json`:** the heavy rerun with sage, the network blocked: REPRODUCED, 8 decisive lines with the
+  sealed hash, the control exiting 1.
+- **`docs/seats/cld-advisor.md`:** M102, D6 to read a refiled card's refile in its place, so that Q0007 and Q0017 stop
+  waiting on main's Q0006, a split only the author or the auditor settles.
+
+## S306p THE CARD'S TEXT ON THE QUEUE'S BRANCH, SO BANKING SEATS NEVER FETCH A PRODUCER'S BRANCH (the framework's thin path; P-885; main's M101) (2026-11-30)
+
+- **Found:** the new banking seat, sm3, a cloud seat, could not fetch the producers' branches to read its routed claim
+  cards: its session refused it as access to another seat's work.
+- **The copy:** each round copies each card's text, as it stands at the card's sealed commit, to `queue/claims/<id>.md`
+  on the queue's branch. It records the text's SHA-256 in the card's record as `claim_sha256`, an optional field given
+  once and never changed (custody). A refile has its own copy.
+- **Checked each round:** a copy that differs from the commit, or a record whose `claim_sha256` is not the commit's,
+  holds the card (no move that round). The report says why, and the copy is not rewritten.
+- **Pointed to:** the listener's ask to a banking seat and the round's AT_BANKING line name the copy. `queue/README.md`
+  and `docs/roles/BANKING.md` say where to read it.
+- **The tests:** `tests/test_queue_claims_copy.py`, seven. Each of nine rules, taken out, fails one. The intake's test of
+  the command's write line changed with it, with a dated note.
+
+## S306p MAIN'S PLAN FOR THE ROADMAP ROUND (2026-11-30)
+
+- **`relays/ROADMAP_2026-11-30_MAIN.md`:** main's endgame plan in the round's seven sections, written before reading the
+  seats' plans: the step that decides the ending is testing each chosen joint for removal by principle; the likelier
+  ending is the structure-and-count statement.
+
+## S306p THE ROADMAP ROUND OPENED: EVERY PRODUCING SEAT'S ENDGAME PLAN IN ONE FORM (the author's word) (2026-11-30)
+
+- **`docs/seats/{agy,agy-exp,agy-002,chat1,physical}.md`:** each seat writes `relays/ROADMAP_2026-11-30_<SEAT>.md` in
+  seven sections (the endgame, what is established, the steps with what decides each, the step that matters most, what
+  the record gets wrong, the count, the disagreements); main writes its own in the same form, drafts the consensus,
+  every seat answers it, and the author locks it.
+
+## S306p THE NEW BANKING SEAT UNBLOCKED; THE CARD'S TEXT TO MOVE ONTO THE QUEUE BRANCH (P-885; M101) (2026-11-30)
+
+- **`docs/seats/sm3.md`:** reading a routed card's claim card on its producer's branch is allowed (the author's word in
+  that seat's session); the allowed packages; a card the packages cannot decide is returned with what would decide it.
+- **`docs/seats/cld-advisor.md`:** M101, the card's text copied to the queue branch at intake.
+
+## S306p MAIN'S Q0006 REFILED: ITS CATEGORIES' DEFINITIONS RESTATED AS COUNTED; B2016'S TABLE CORRECTED (P-885) (2026-11-29)
+
+- **`relays/claims/CLAIM_2026-11-29_B2016_main_refile.md`** (refiles Q0006): the categories (b) and (c) defined as
+  B2016's code counts them; the computation, its decisive lines and its headline unchanged.
+- **`frontier/B2016_*/FINDINGS.md`:** dated corrections: the (c) counts include the two classes with no charged modes;
+  of the others, 29 of 43 and 62 of 98 do not pair; (b) is exactly the classes with p_neutral(2x)/2^d = S(x).
+
+## S306p TWO SPLITS SETTLED RETURNED: MAIN'S OWN Q0006 (ITS CATEGORIES LINE) AND AGY'S Q0093 (ONE COEFFICIENT) (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0006 (main's B2016 card) RETURNED: both banking seats count its categories, by its own
+  definitions, as (a) 4, (a') 10, (b) 2, (c) 29 and (a) 8, (a') 28, (b) 2, (c) 62, not as recorded; main refiles it.
+  Q0093 (agy) RETURNED: the y^1 coefficient of c_0^2 is pi zeta(3)/45, half the card's, recomputed by main.
+- **The seats:** agy told; agy-002 told that its Q0017 follows main's Q0006 and Q0007 and is refiled after them.
+
+## S306p A THIRD BANKING SEAT FOR THE CARDS V1 MAY NOT BANK; THE FAM2 SEAT OUT OF THE PEERS' ROTATION (P-885; M100) (2026-11-29)
+
+- **`docs/seats/sm3.md`:** the page of a third banking seat the author opens, code `fam1-v1-unset-06`, branch
+  `sm3/banking`, with its brief and rules; `queue/SEAT_CODES.json` names it.
+- **`queue/ROUTES.json`:** the 23 cards banking seat V1 abstains from under D8 (its own, and those that check or build on
+  its results) routed to the new seat in V1's place.
+- **`queue/OFFERS.json`:** the fam2 seat taken out of the peers' rotation, at the author's word, to spare its smaller plan;
+  it stays a producer (`docs/seats/physical.md`).
+
+## S306p Q0032'S SPLIT SETTLED RETURNED: THE RATE IS A FUNCTION OF COS(PI/M), NOT A POLYNOMIAL (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0032 (agy's card against LISTENING 29) RETURNED: both banking seats reject its
+  conclusion; r = 2 sqrt(5 + 4 cos(pi/M)) holds at all five levels; the true part (no polynomial of degree at most 3)
+  may be refiled as a negative.
+- **`docs/seats/agy.md`:** told.
+
+## S306p A CORRECTION OF A SEALED VERDICT'S SCRIPT, A SUBSTITUTE BANKING SEAT, AND DEPENDS REQUIRED AFTER M97 (the framework's thin path; P-885; main's M100) (2026-11-29)
+
+- **A correction:** `relays/claims/banking/CORRECTION_<id>.json` on a banking branch gives a new script for a sealed
+  verdict. It must name the verdict by its SHA-256, be sighted after it, pass the static checks, and give the sealed
+  decisive lines when rerun. Then the verdict is checked with it; anything else is refused with the reason. First uses:
+  sm2's Q0019 and sm's Q0006.
+- **A substitute seat:** main's `queue/ROUTES.json` names, for a card, the seat that banks in place of V1 or V2.
+  - K1 to K3 hold for the substitute.
+  - A route is refused when its substitute produced the card, peered it, is named by it as built on, or is the other
+    seat.
+  - The round says a refused route; the landing tool derives a routed card with its substitute; the listener asks the
+    substitute.
+- **`depends`** is required of a peer note first sighted after M97 landed (read from main's history). An older note
+  holds, and the round says it does not state them.
+- **The tests:** `tests/test_queue_m100.py`, twelve, one for each acceptance and each refusal. Each rule, taken out,
+  fails one.
+
+## S306p A BANKING SEAT'S OWN SCRIPT EXITS 0 WHEN IT RAN, WHATEVER IT FINDS (the framework's thin path; P-885; main's M99) (2026-11-29)
+
+- **The rule the round held and no page gave:** the round reruns a banking seat's own script and requires exit 0. sm's
+  script for Q0006 exits 3 by design, to say RETURN, so its verdict was refused every round. Q0006, Q0007 and Q0017 have
+  waited since 2026-11-28.
+- **Written where the seats read it:**
+  - `queue/README.md`;
+  - the verdict's form in `scripts/queue/banking.py`;
+  - `docs/roles/BANKING.md`, with a dated note.
+
+  A verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict; non-zero only when it
+  could not compute. The verdict is said in the verdict file, not by the exit.
+- **The refusal says the rule:** "the seat's own run exited 3: ...", with the rule's text.
+- **Its notice repeats:** it is written to `NOTICES.jsonl` each round the refusal holds, marked `repeat`, and the
+  listener hears it each time. Other notices are written once, as before.
+- **The tests:** `tests/test_queue_banking_exit.py`, four:
+  - a RETURN whose script exits 0 is accepted;
+  - one that exits 3 is refused with the rule's text;
+  - the notice is written and heard each round;
+  - the rule stands in the three pages.
+
+  Each rule, taken out, fails one.
+
+## S306p THE REST OF REVIEW 91'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
+
+- **Each planted first as a failing case** in `tests/test_queue_review91.py`, each red on main's code, then mended.
+- **Reader A:**
+  - a card named by two settlement entries moves by neither, even when the first is invalid;
+  - the README line and the intake comment that sent main's cards to the first peer are corrected;
+  - a decisive count of `true` is refused, in the heavy result and the peer note;
+  - a notice names a card in ASCII digits only;
+  - `queue_schema.py`, `rerun.py` and `peer_note.py` refuse a flag given last, or followed by another flag, with
+    status 2;
+  - a title with any line separator Python knows is refused;
+  - a card file named `(strays).json` is a stray;
+  - `--at --write` is refused, and so is an `--at` that is no time;
+  - a relay ledger date that is no date is the row's problem, not a crash.
+- **Reader B:**
+  - `read_landing` refuses a card or slug that is not text, and a prepared file that is not UTF-8;
+  - a landing written again on main as it stands rechecks "landed already" and the settlement;
+  - the record's SPLIT words are held to the verdicts derived again;
+  - the landing tool's exits are 0, 1, 2 (usage) and 3 (the lock), and its usage line names every flag;
+  - a ledger's name is its round once, in ASCII digits, and a stray name passes the measure by;
+  - both review gates fail closed when the last anchor does not resolve;
+  - PRACTICES says the review fires at the 40th merge.
+- **Each rule, taken out, fails a test.** Two tests of the landing tool changed with the exits, each with a dated note.
+- **Not done:** both readers' "the rules no test guards" names no rule, so there is nothing to plant.
+
+## S306p THREE POINTS FROM CHAT1'S PEER NOTES (the framework's thin path; P-885; main's M97) (2026-11-29)
+
+- **The as-card's dependencies:** the run written for the rerun from a note said "depends on the standard library"
+  whatever the note's script imports. A note's `script` may now give `depends`, each an allowed package, refused
+  otherwise; the run states it. Without it, the run says the note does not state them. The rerun reads the imports, as
+  before.
+- **Another family, seen through:** a card that is a second computation of another seat's cards (Q0021, Q0023) was
+  checked "from another family" by a peer of that seat's family. The flag now holds the peer's family against the card's
+  seat and every seat the card's `second computation` field names (seat codes, and the seats of the queue's cards named
+  there). The round's line says which seats, and says when a check is not from another family.
+- **A note's coverage:** a note may give `covers`, the card's decisive lines it checks. "Re-derived" stands only when the
+  note covers them all (a `reproduced` note matches them all); otherwise it is "re-derived in part". The line and the
+  check file, which the banking seats read, give the coverage. Banking takes its cards in queue order (M64), so no grade
+  moves a card yet.
+- **The tests:** `tests/test_queue_peer_m97.py`, seven. Each of fourteen rules, taken out, fails a test. The queue's
+  README gives the fields.
+
+## S306p A LOCK'S OWN MODULE IS ITS OWN: B1965 AND B1968 PASS IN THE FULL SUITE (`lock-own-modules`; P-885; main's M96) (2026-11-29)
+
+- **The cause, traced in a full run on a fresh clone, by a probe that recorded who put each folder on `sys.path`:**
+  - **B1968's lock** imported `reach` bare inside its test. B2003 defines a `reach` too, and its lock, collected after
+    B1968's, put its folder first on `sys.path`. So B1968's lock ran B2003's `reach`.
+  - **B1965's lock** imported `scan` bare. `tests/test_b1745_the_frame_locks_on_main.py` had loaded B1745's
+    `frame_locks.py`, which imports B1742's `scan`, so `sys.modules` held B1742's.
+- **The mend at the cause:** the seven locks that imported, by bare name, a module of their own folder that another arc
+  defines (B1916, B1917, B1918, B1919, B1921, B1965, B1968) load it by its path under their arc's name, each with a dated
+  note.
+- **The guard, static:** the gate `lock-own-modules` (`scripts/checks/bare_imports.py`) refuses any such bare import.
+  It found the eight before the mend, and none after.
+- **The guard, at run time:** a root `conftest.py`, the first that reaches the arcs' locks. Around every test it:
+  - restores mpmath's precision;
+  - fails a test that leaves `sys.argv` or the working directory changed, restoring them first;
+  - fails a test that replaces an arc's module under its name in `sys.modules`.
+- **What the guard caught, in a full run:** four tests of `tests/` that left state changed, now mended:
+  - B1456, B1459 and B1462 set `sys.argv` for good; they now set it with `monkeypatch`;
+  - B1422 reloaded a bare `verdict`, swapping B291's file into B1027's module; it now loads B291's by its path.
+- **The tests:** `tests/test_lock_own_modules.py`. Each rule of the checker and of the guard, taken out, fails one.
+
+## S306p Q0105'S SPLIT SETTLED RETURNED: FREEZE THE INSTRUMENT'S MATRICES (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0105 (agy-exp's m003 spinor-Hejhal control) RETURNED: one banking seat rebuilt every
+  value, the other could not certify the spectra without the instrument; refile with the collocation matrices frozen as data.
+- **`docs/seats/agy-exp.md`:** told.
+
+## S306p Q0096'S SPLIT SETTLED RETURNED, WITH THE CERTIFICATES THAT WOULD BANK IT (P-885) (2026-11-29)
+
+- **`queue/SETTLEMENTS.json`:** Q0096 (agy-exp's pro-3 tower card) RETURNED: one banking seat rebuilt every value, the
+  other could not reach the step ranks at k = 6 to 9, so those rest on one seat; refile with frozen certificates.
+- **`docs/seats/agy-exp.md`:** told, with the certificates asked for.
+
+## S306p A PLANT IS COUNTED ONLY AGAINST THE STAGES IT NAMES (the framework's thin path; P-885; main's M98; R91-1) (2026-11-29)
+
+- **Review 91's reader B, first, before the trial's ledger opens:** `plants.measure` read no plant's `stage`. So a
+  peer-stage plant counted against the banking seats, and a banking-stage plant against the peer.
+- **Now:**
+  - a "banking" plant counts against the banking seats alone;
+  - a "peer" plant against the peer alone;
+  - a "both" plant against each.
+- **The tests:** `tests/test_queue_review91.py`, three, of which two failed on main's code before the mend. The measure
+  test of `tests/test_queue_plants.py` counted the peer against its banking-stage plant; it no longer does, with a dated
+  note.
+
+## S306p REVIEW 91 ENTERED: NINE OF NINE PLANTS CAUGHT; MAIN'S OWN FAULTS MENDED; THE QUEUE'S CODE TO THE BUILDER (B2021; P-589, P-881, P-882, P-885; M98) (2026-11-29)
+
+- **`frontier/B2021_review_91_entered_nine_of_nine_plants_caught_and_the_frameworks_third_landings_read/`**, its sealed
+  plant list (SHA-256 `ae11e927…`) and its lock: three cold readers of the window `a2229a93f` to `c2cedf651` caught nine of
+  nine plants, each checked false under every reading before the seal.
+- **Mended or corrected:** P-882's note on Q0072, never written by main's edit of the day, written; three settlement
+  reasons (Q0025, Q0069, Q0059) corrected in B2021, the outcomes standing and `queue/SETTLEMENTS.json` unchanged; the
+  chiral cards' misquote of LISTENING 28. Held for the trial's ledger: P-882's B2015 note (R91-3).
+- **`docs/progress/REVIEWS.md`:** Review 91's entry, anchor `c2cedf651`; R90-1, R90-2, R90-4, R90-5 met; R90-3 carried;
+  R88-2 moved whole to P-881. The six views refreshed; CAMPAIGN_STATUS's LATEST line.
+- **The seats:** M98 to the builder; agy-exp and agy-002 told of the corrected reasons on their cards.
+
+## S306p REVIEW 91 OPENED AT THE 28TH MERGE (R90-5; P-885) (2026-11-29)
+
+- **`docs/progress/REVIEWS.md`:** Review 91's opened block, its held head `c2cedf651` and its plants' SHA-256
+  `ae11e927…`, at the 28th merge since Review 90's anchor, before the gate's 34. Three cold readers read the window.
+
+## S306p MAIN'S WORD ON CHAT1'S SIX QUESTIONS; THREE POINTS TO THE BUILDER (P-885; M97) (2026-11-29)
+
+- **`docs/seats/chat1.md`:** row 1 of the chain is attacked first; hostile reads are a sealed design relay and a result
+  card; row 1's census orderings and pass rule sealed with two additions (m004's rank and tie size per ordering; each
+  restriction's first dated appearance); B2015 is the trial's, answered when the plant ledger opens; touches name what a
+  verdict changes.
+- **`docs/seats/cld-advisor.md`, M97:** the as-card's dependency field, the other-family flag through to verified cards,
+  a peer note's coverage field.
+
+## S306p CHAT1'S EIGHT UNREADABLE OFFERS RE-OFFERED TO THE PHYSICAL SEAT (P-885) (2026-11-29)
+
+- **`queue/OFFERS.json`:** Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090 and Q0098, offered to chat1, whose masked copy
+  cannot show them (its A91 § 1), are given to the physical seat, which had no live offer, by the re-offer path (M91).
+- **`docs/seats/chat1.md`:** the re-offer, its heavy cards' reruns on the author's machine, and its six questions next.
+
+## S306p A HEAVY RERUN'S TIME LIMIT (the framework's thin path; P-885; main's M95) (2026-11-29)
+
+- **The heavy path takes `--limit`:** `rerun.py --heavy-result` read it nowhere, so a heavy rerun always ran under
+  1800 seconds, and Q0049 ran past that on the author's machine. It now runs under `--limit SECONDS` when given, as the
+  plain rerun does.
+- **The result file records the limit** it ran under, as `limit`. The round reads it, a whole number of seconds above 0.
+  It is optional, so the results landed before it (`queue/heavy/Q0006.json`, `Q0036.json`) still hold.
+- **A `--limit` with no value,** or not a whole number of seconds above 0 (ASCII digits), is refused with status 2, on
+  both paths.
+- **The tests:** `tests/test_queue_heavy_limit.py`, three. With 1800 seconds scaled to 1 and a stub taking 2, a heavy
+  result with `--limit` holds and one without is cut. Each of seven rules, taken out, fails a test.
+
+## S306p A SPLIT SETTLED VERIFIED IS LANDED, WITH ITS SETTLEMENT AS ITS BANKING RECORD (the framework's thin path; P-885; main's M94) (2026-11-29)
+
+- **The second path:** `land.py` lands a card the round moved to VERIFIED on main's settlement of its SPLIT in
+  `queue/SETTLEMENTS.json`, as well as one banked by two ACCEPTs. Each is derived again on the clone:
+  - **two ACCEPTs:** as before;
+  - **a settlement:** both sealed verdicts hold their checks and split; the file on main holds the card's entry, VERIFIED,
+    by a settler the queue's rule allows; the commit that added it is the one the record's entry names, with the same
+    settler and reason.
+- **Refused:** a VERIFIED by neither path, as before. So is a settlement the file on main does not bear out: the entry
+  taken out or turned, another commit, another settler or another reason in the record, or verdicts that do not split.
+- **The arc's chain of evidence:** every landing writes `BANKING_RECORD.json` in the arc's folder, the tool's write alone.
+  It holds the card, both opened verdicts (code, branch, file, commit, seal, word, reason), how the card was banked, and
+  for a settlement the entry's file, commit, settler, outcome and reason. A prepared arc that holds one is refused.
+- **The harvest row** says which path, and for a settlement the split, the settler and the entry's commit.
+- **The tests:** `tests/test_queue_land_settled.py`, five. The landing fixture of `tests/test_queue_land.py` takes two
+  verdicts and a settlement, which a real round then moves. Each of the fifteen rules, taken out, fails a test.
+
+## S306p THE FIVE SPLITS SETTLED BY MAIN, ON THE AUTHOR'S RULING (P-885; M94) (2026-11-29)
+
+- **The author's ruling of 2026-11-29:** main reads the opened verdicts of a seat's split card and settles it, RETURNED when
+  the returning verdict's reason holds or cannot be shown wrong, VERIFIED only when main recomputes the disputed point and
+  the return is a misreading.
+- **`queue/SETTLEMENTS.json`:** Q0012, Q0025, Q0046 and Q0069 RETURNED (criteria chosen after the sealed run; computations
+  bundled beyond one card and a check to N = 49 called a theorem; a failure condition not rebuildable from the card;
+  operators undefined and a sign slip), each with the refile that would bank; **Q0059 VERIFIED**: the returning verdict said
+  the 40 couplings were not given; they are B1253's 40 terms, rebuilt from the card's definitions, and main recomputed every
+  decisive statement (the 40 to 16 filter with no triplet kept; E_8's grades 48, 50, 50, 50, 50 and the perpendicular
+  dimension 10 for both the 5 and the 5bar).
+- **`docs/seats/cld-advisor.md`, M94:** a split settled VERIFIED is to land with its settlement as its banking record.
+
+## S306p A REVIEW OPENED IN TIME, BY THE GATE (`review-opened`; P-885; main's M93; R90-5)
+
+- **The gate:** from the 34th merge since the last anchor, a push to main is refused unless `docs/progress/REVIEWS.md`
+  holds the next review's block after that anchor, opened, with its held head and the SHA-256 of its plant list:
+  - `## Review <n> (opened YYYY-MM-DD)`, `<n>` one more than the last review entered;
+  - a **held head** line naming a commit the pushed one descends from;
+  - a **plants, SHA-256** line naming the 64 hex digits of the sealed plant list.
+- **What passes:** the opening commit, since the block is in its own tree; the review's own commits until its entry
+  writes the anchor. A block followed by its anchor is a review entered, not one open.
+- **The 40 stays:** `review-fires` is unchanged.
+- **Registered** in `GATES`, among the gates that read history, and in `tests/GATE_CONTROLS.json`, with its section in
+  `docs/PRACTICES.md`.
+- **The tests** are in `tests/test_review_opened.py`, six of them, each failing when its rule is taken out:
+  - a push at 34 with no opened block is refused, and at 33 passes;
+  - one with the block passes, at 34 and through the review's own commits;
+  - the opening commit passes, its held head an ancestor;
+  - a block with an anchor does not count as open;
+  - a block without its held head or its SHA-256, or for the wrong review, is refused.
+
+## S306p REVIEW 90'S THREE ITEMS IN ITS READERS' WORDS (the framework's thin path; P-885; main's M92; R90-1)
+
+- **The looser patterns,** each planted first as a failing case in `tests/test_queue_review90_words.py`:
+  - `queue_schema.py`'s `ID`, `SEAT_CODE` and `AT` take ASCII digits only;
+  - a branch with `..` anywhere is refused;
+  - a title with a carriage return is refused.
+- **The stale docstrings, made true:**
+  - the schema's names every move the runner alone makes;
+  - relay-debt's says that who marked a row is not checked by the gate;
+  - the intake's tells the offer by the rule, the re-offer and the last offer's clock.
+- **The settlements' other cases:** a card that is not an id is refused, not a crash; a settlement for a card the queue
+  does not hold is said.
+- **The rules no test guarded, now held, each failing when its rule is taken out:**
+  - `heavy_file`;
+  - the 72-hour peer rule and the NOT_BANKED path;
+  - a banking seat's notices, and the `own:` and `banked:` asks for RETURNED;
+  - a settlement twice reaching the round;
+  - a landing refused after main's fourth move;
+  - the byte-for-byte refusal.
+
+## S306p THE REST OF REVIEW 90'S FINDINGS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
+
+- Each planted first as a failing case in `tests/test_queue_review90_rest.py`, each red on main's code, then mended:
+  - **reader A:**
+    - a settlement cites the commit that added its entry;
+    - a heavy result's `control_exit: true` is refused;
+    - a card is registered by a row that names its file whole;
+    - a notice's offer is matched by the seat's whole code;
+    - the rounds walk their cards in queue order;
+    - OFFERED, PEERED and AT_BANKING are the runner's moves in the schema;
+  - **reader B:**
+    - a landing is refused when main as it stands does not descend from its base;
+    - its own files are compared as bytes;
+    - a record with no history is refused, not a crash;
+    - a peer note sighted at the offer's own time is refused;
+    - a seal's round of type bool is refused;
+    - the plants' measure reads a file by the card's whole id;
+    - a nonce two rounds share is refused;
+    - an unhashable known-failure id is reported, not a crash;
+    - two banking seats on one branch bank nothing;
+    - a banking check is kept only for the same mode of run;
+    - a flag given last, with no value, is refused, not a crash.
+- **The fixtures** that offered by hand as main, or moved a card to PEERED as the peer, now move it as the runner does.
+
+## S306p A RE-OFFER, AND MAIN'S CARDS ROTATED (the framework's thin path; P-885; main's M91)
+
+- **`scripts/queue/intake.py`:** an OFFERED card that `queue/OFFERS.json` now offers to another peer is offered again,
+  if its peer has sighted no note for it: OFFERED to OFFERED, its 72 hours starting again (they count from the last
+  offer), with a round's line. A card whose peer's note was sighted stays with that peer, the report saying so.
+  `peer_note.py` holds a note to the card's last offer.
+- **`scripts/queue/offers.py`:** main's own cards take the rotation over the peers of another family, as every card does;
+  they all went to the first peer, so one seat took them all. Main's offers already made stand.
+- **`scripts/seats/listen.py`:** the seat offered is the one a note names after "offered to", not any code the note
+  holds; the old peer of a re-offer is told its note is no longer asked.
+- **Tests** in `tests/test_queue_offers.py` and `tests/test_queue_offers_tool.py`; each rule, taken out, fails a test.
+
+## S306p M88 TO M90 LANDED; MAIN'S Q0052 AND Q0072 WITHDRAWN AND REPLACED (R90-1 IN PART, R90-2; P-882, P-885) (2026-11-29)
+
+- **The builder's four patches (M88 to M90), as built** (trees `6220a4eb`, `52065afb`, `eb6d30c6`, `99abf949` on
+  `bacacdcd3`; main's differing only in its own files of the commit after): Review 90's six faults mended in the queue's code;
+  a seat withdraws its own card by `relays/claims/WITHDRAW_<id>.json` on the card's own branch; the landing writes its LATEST
+  line from the folder's `latest.md`; a card whose premise ended other than VERIFIED is returned at intake.
+- **`relays/claims/WITHDRAW_Q0052.json` and `WITHDRAW_Q0072.json`** on main: main withdraws its two cards with the faults
+  found after filing (Q0052, Review 90; Q0072, P-882's note). Q0052's place is taken by Q0075; Q0072's by
+  **`relays/claims/CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md`**, its script
+  `relays/claims/main_frontier/hand_one_relation.py` at `9ffc493b6`: the relation of index and tick's phase, read with the
+  rotation the tick picks, is -2/sqrt(3) in every naming; the renamings decided in GL(2, Z) and on the register (the mirror
+  rule's square is LR; the swap carries LR to RL and C to C^-1; g in SL(2, Z) carries LR to its inverse, and the reversed
+  tick read with g C g^-1 gives -2/sqrt(3) again); the single tick's trace 1 against its inverse's -1.
+
+## S306p A CARD WHOSE PREMISE ENDED OTHER THAN VERIFIED IS RETURNED (the framework's thin path; P-885; main's M90)
+
+- **`scripts/queue/intake.py`:** door rule D6 kept a card FILED while a premise card was not VERIFIED, so a card whose
+  premise ended NOT_BANKED, RETURNED, REFUSED, WITHDRAWN or RETURNED_AT_INTAKE waited for ever (agy's Q0027 and Q0028 on
+  Q0003). Such a card now moves to RETURNED_AT_INTAKE, its note "its premise Q<n> ended <state>; refile without it, or with
+  its result as a stated import", with a round's line for it; its producer's listener is told, as of any return. A premise
+  not yet final keeps it waiting, as before. A card is never banked on a premise the door did not bank.
+- **Tests** in `tests/test_queue_intake.py`: the premise at each final state, at banking and VERIFIED; each rule, taken
+  out, fails a test.
+
+## S306p THE LANDING WRITES ITS LATEST LINE (the framework's thin path; P-885; main's M89)
+
+- **`scripts/queue/land.py`:** the prepared landing takes one more file, `latest.md`, the LATEST line main writes (one
+  paragraph opening "**LATEST (", naming the arc as `{ARC}`; placeholders as the others). The landing writes it at the head
+  of `docs/CAMPAIGN_STATUS.md`'s LATEST lines, and again there when it is written on main as it stands (M87 C). A folder
+  without it, or with it in another form, is refused, saying why. Q0008's landing was refused by its own representation
+  gate: a PROVED arc with a claim of 588 characters, cited on no surface, while the line was left to main.
+- **Tests** in `tests/test_queue_land.py`: with the real representation sweep, an arc of a 500-character claim lands with
+  its line and the gate green, is red without it, and a folder without `latest.md` is refused; each rule, taken out, fails
+  a test.
+
+## S306p A SEAT WITHDRAWS ITS OWN CARD (the framework's thin path; P-885; main's M88; R90-1)
+
+- **`scripts/queue/intake.py`:** a seat withdraws its card by `relays/claims/WITHDRAW_<card id>.json` on the card's own
+  branch (main's own card: on main), holding exactly its card, path and why. Each round reads it at the branch's head and
+  moves the card to WITHDRAWN from any status that is not final, the entry's mover being the card's own seat, its note
+  naming the file, the branch and the commit. A file on another branch is not read; one that names another card or path,
+  or gives no reason, moves nothing, the report saying why. Main's Q0052 (R90-2) can now be withdrawn this way.
+- **Tests** in `tests/test_queue_withdraw.py`; each rule, taken out, fails a test. The queue's README and the seats'
+  README say how.
+
+## S306p REVIEW 90'S SIX FAULTS IN THE QUEUE'S CODE MENDED (the framework's thin path; P-885; main's M88; R90-1)
+
+- Each was planted first as a failing case in `tests/test_queue_review90.py`, then mended:
+  1. **a card settled twice** moved by its first entry; it now moves by neither, as `queue/README.md` says;
+  2. **the relay-debt gate's queue receipt** read a record on any branch; a relay is now answered only by records on
+     its own branch (a seat branch whose `relays/` holds it), and a relay that no branch holds needs its row;
+  3. **the landing tool** took its own folder from its first file in sorted order; it is now the arc's folder;
+  4. **a "reproduced" note** passed when the card's decisive lines, or its script, could not be read; it is refused,
+     closed;
+  5. **a peer script naming the producer's file after `./` or `/`** escaped the reach check; it is read as naming it;
+  6. **a note's script fields** were pasted unchecked into the card text the rerun reads; each is one line now, and the
+     path a relative one inside the repository.
+## S306p THE OFFERS' LOAD: THE AGY FAMILY FIRST FOR MAIN'S CARDS; THREE SEATS GIVEN THEIR NEXT STEP (P-885; M32, M54, M91) (2026-11-29)
+
+- **`queue/OFFERS.json`:** the peers' order begins with agy-002 and agy, so that main's own cards, which go to the first
+  peer, stop piling on the physical seat (13 live offers there, none on the agy family).
+- **`docs/seats/physical.md`, M32:** its thirteen live offers with their due times, oldest first; the faults main found in
+  two of its own cards; the listener now tells it.
+- **`docs/seats/agy-exp.md`, M54:** its next card: does the two-counts register hear the single tick's direction (sigma and
+  its inverse, not conjugate in GL(2, Z), while the double tick is conjugate to its own inverse)?
+- **`docs/seats/cld-advisor.md`, M91:** a re-offer path for an OFFERED card, and main's cards rotated over the peers.
+
+## S306p MAIN'S CARD Q0072 CORRECTED IN THE OPEN: ONE TICK MISNAMED, ITS EFFECT OVERSTATED; ITS NUMBERS STAND (P-882; M30) (2026-11-29)
+
+- **`docs/POINT_REGISTER.md`, P-882's note:** main's card Q0072 calls RL the square of B1607's mirror rule; that rule
+  (a -> ba) has the matrix of a -> ab and squares to LR. RL is the tick with the letters a and b renamed, which carries C to
+  C^-1, and LR is conjugate to its inverse in SL(2, Z), so reversing the double tick is a renaming too. The card shows one
+  relation holding in every naming (the index times the tick's phase, read with the rotation the tick picks, is
+  -2/sqrt(3)), not a bit fixed by a direction. The single tick's direction is the one intrinsic here: trace 1 against -1.
+  A mended card is owed with Q0052's, when a seat can withdraw a card.
+- **`docs/seats/agy.md`, M30:** M29's words corrected before agy starts; its card's question restated under the renamings.
+
+## S306p MAIN'S SECOND CARD ON THE CHIRAL BLINDNESS, EVERY CLAUSE ASSERTED (R90-2; P-882; data-free) (2026-11-29)
+
+- **`relays/claims/CLAIM_2026-11-29_main_chiral_blindness_asserted.md`**, its decisive script
+  `relays/claims/main_frontier/chiral_blindness_asserted.py` at `773bb2dfe` with its runs: on each native bundle B_j over
+  omega's orbit mod 27 and 81, the doubled sector is q = 0, the only exceptional modes are the triple -3, 0, 3, in the
+  sector q = j, and at mod 81 the ninth-root cosines, with their signs, lie in both charged sectors with multiplicity 4 each
+  on every bundle. Each clause that Q0052's script printed is asserted here (Review 90, reader C). The control and a
+  wrong-sector mutant fail. Q0052 stays in the queue, named by this card, until a seat can withdraw a card (R90-1).
+
+## S306p REVIEW 90 ENTERED: EIGHT OF NINE PLANTS CAUGHT; FOUR FAULTS MENDED; MAIN'S Q0052 ASSERTS LESS THAN IT CLAIMS (B2020; P-589, P-869, P-881, P-885) (2026-11-29)
+
+- **`frontier/B2020_review_90_entered_eight_of_nine_plants_caught_and_the_frameworks_landings_read/`**, with its sealed plant list
+  (SHA-256 `ffe5493a…`) and its lock: three cold readers of the window `47ece044b` to `a2229a93f` (the framework's landings,
+  the law map's ten changed rows, main's two frontier cards, B2019) caught eight of nine plants; the missed one, C2, had a
+  true reading (R90-4).
+- **Mended:** main's hand card checks each product within 1e-9 (`relays/claims/main_frontier/hand_and_arrow.py` at
+  `cfde962bf`) and names its three ticks in the title; the LAW_MAP row of B1953 ("every test fails"); B1426's lane survey
+  (the queue's branch recorded, not counted); B1457's test (a nine-digit pin).
+- **Held and owed:** main's card Q0052 asserts less than it claims (R90-2). **To the builder (M88):** the queue's code
+  findings and a path to withdraw a card (R90-1).
+- **`docs/progress/REVIEWS.md`:** Review 90's entry, anchor `a2229a93f`; R89-4 met; R88-2 carried; R87-3, R87-6 and R87-7
+  moved whole to P-881. The six views refreshed; the atlas data rebuilt.
+
+## S306p MAIN'S CARD: THE HAND IS FIXED BY THE TICK'S DIRECTION (P-882, the listening line; data-free) (2026-11-29)
+
+- **`relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md`**, its decisive script
+  `relays/claims/main_frontier/hand_and_arrow.py` at `0bf889f68` with its runs. In SL(2, Z), each double tick picks one
+  charge rotation, the one with which it composes to a rotation of order 3 of the same sense: LR picks the record's C (LR C
+  has trace -1 and turns with C; LR C^-1 is parabolic), (LR)^-1 and RL pick C^-1. On the two-counts register Weil(N, r), at
+  the twelve levels divisible by 3 run (9 to 243), the charge index (+-2) times the tick's phase on the charged states is
+  -2/sqrt(3) with the picked rotation and +2/sqrt(3) with the other, whichever way i is named; at the ten levels prime to 3
+  run both are zero. The failing control, the arrowless tick, gives zero. The card enters the queue at the next round, a
+  main card to the first peer.
+
+## S306p EACH SEAT TOLD BY ITS LISTENER, AND THE ROUND'S NOTICES KEPT ON THE QUEUE'S BRANCH (the framework's thin path; P-885; main's M87 D) (2026-11-28)
+
+- **`scripts/queue/intake.py`:** each line of the round's report that names a card, or a card file on a seat's branch, is
+  kept in `queue/NOTICES.jsonl` on the queue's branch, once, with the round's time; a quiet round adds nothing.
+- **`scripts/seats/listen.py`:** a seat's listener shows the notices that concern it (its own cards, the cards offered to
+  it or banked by it, the card files on its branches), each once. A banking seat is told how each card it banks ends,
+  and a producer that its card is split and waits for main's settlement. Its offers and returns were already told (M86).
+- **Tests** in `tests/test_queue_intake.py` and `tests/test_seat_listener_queue.py`; each rule, taken out, fails a test.
+
+## S306p A LANDING THAT DOES NOT FREEZE MAIN (the framework's thin path; P-885; main's M87 C) (2026-11-28)
+
+- **`scripts/queue/land.py`:** when the checks hold, the landing looks at main again. If main moved while the suite ran
+  and none of the files it moved is the landing's own (its arc's folder, its lock), the landing is written again on main
+  as it stands, with the same numbers, its own files compared byte for byte with those checked. The gates (not the suite)
+  are rerun on that commit, and the landing says so. The log pair, the harvest ledger and the views are written there as
+  a landing writes them, so main's own edits of them are kept. A move of the landing's own files, its numbers taken, a new
+  red gate, or main moving four times refuses it: land again.
+- **Tests** in `tests/test_queue_land.py`: a suite that moves main while it runs; written again on main as it stands, and
+  refused for each of its own files, its numbers and a new red gate; each rule, taken out, fails a test.
+
+## S306p A SPLIT SETTLED BY A COMMIT ON MAIN (the framework's thin path; P-885; main's M87 B) (2026-11-28)
+
+- **`queue/SETTLEMENTS.json`** on main, empty: main's settlements of SPLIT cards, each by the card's id, branch and path,
+  its outcome, who settles it, and why.
+- **`scripts/queue/intake.py`:** each round reads the file and moves a SPLIT card it settles, the entry naming the settler,
+  the file and its commit. The queue's rule of who settles is checked (main on a seat's card; the author or the auditor on
+  main's own). An entry that does not match its card, names another settler, gives no reason, or settles a card twice
+  moves nothing, and the report says why; a split with no entry waits, saying so.
+- **Who reads the sealed verdicts to settle** is the author's question; this is the path only. The landing tool still
+  banks only two banking ACCEPTs.
+- **Tests** in `tests/test_queue_settlements.py`; each rule, taken out, fails a test.
+
+## S306p THE RUNNER MAKES THE OFFERS (the framework's thin path; P-885; main's M87 A) (2026-11-28)
+
+- **`scripts/queue/intake.py`:** a REPRODUCED card that `queue/OFFERS.json` does not offer is offered by the round, by the
+  offers tool's own rule (main's peers in main's order, each on its live branch of the Pins table; the rotation in queue
+  order; main's cards to the first peer), its note naming the peer and "the runner, by the offers tool's rule", and read
+  back as the offered peer, so only that peer's note is taken. The rotation counts the round's own earlier offers. A card
+  with no live peer of another family waits, the report saying why. An offer in main's file is still the one made.
+- **`scripts/queue/offers.py`:** `peers_now`, the peers on their live branches at a time, shared by the command and the
+  round.
+- **Tests** in `tests/test_queue_offers.py`: the round's offer by the rule, main's offer first, no live peer, and the
+  rotation going on from the round's own offers; each rule, taken out, fails a test.
+## S306p SIXTEEN OF AGY-EXP'S CARDS OFFERED (P-885; the author's order that no seat waits for main) (2026-11-29)
+
+- **`queue/OFFERS.json`:** sixteen offers added by `scripts/queue/offers.py --all`'s own rule, unedited: agy-exp's cards
+  Q0056 to Q0071 (its claim cards of 2026-11-24 onward, found when its branch moved), alternating between the two live
+  peers of another family, `chat1/web-seat` (eight) and `audit/physical-bridge-2026-09-05` (eight). Twelve had reached
+  REPRODUCED; four are offered ahead of their rerun. Sent within the round that found them, until the builder's M87 A
+  moves offers into the rounds.
+
+## S306p SIX CARDS OFFERED; THE BUILDER'S M87: NO SEAT WAITS FOR MAIN (P-885; main's M87) (2026-11-29)
+
+- **`queue/OFFERS.json`:** six offers added by `scripts/queue/offers.py --all`'s own rule, unedited: Q0049 and Q0054 to
+  their peers on `agy-002/verify` and `chat1/web-seat`, Q0050 on `agy/cusp-action-2026-11-20`, and Q0052, Q0053 and
+  Q0055 on `audit/physical-bridge-2026-09-05`. Four of them (Q0052 to Q0055) had waited at REPRODUCED for main.
+- **`docs/seats/cld-advisor.md`, M87:** the author's order of 2026-11-29, that no seat waits for main, and four
+  automations asked of the builder: offers made by the round; a path for settling a split; a landing that does not
+  freeze main; every notice sent by the seats' listeners.
+
+## S306p THE QUEUE'S RECORD IS THE RECEIPT (the framework's thin path; P-885; main's M86 point 3) (2026-11-28)
+
+- **`scripts/checks/relay_debt.py`:** a relay that delivers claim cards (it names `relays/claims/CLAIM_*.md`) is answered,
+  with no row, when the queue's branch holds a record for every card it delivers. A relay that delivers no card (a
+  status, a question to main, a review) still needs its row.
+- **`scripts/checks/harvest_debt.py`:**
+  - a seat's claim card changed past the pin is an item of its own, registered when the queue holds a record for its
+    branch and path, or a row of the seat names it; otherwise it is NEW unrowed and aged like any item;
+  - a relay on the seat's branch whose delivered cards the queue holds, on that branch, needs no RELAY_LEDGER row.
+- **On today's record:** agy-002's four card-delivery relays, unrowed, are answered by the queue.
+- **Tests** in `tests/test_queue_receipt.py`: every card held, one missing, another branch, a relay with no card, a card
+  not on the branch, a row's registration, and the live run calling both readings; each rule, taken out, fails a test.
+
+## S306p A SEAT'S LISTENER WAKES ON THE QUEUE (the framework's thin path; P-885; main's M86 point 2) (2026-11-28)
+
+- **`scripts/seats/listen.py --seat <name>`** also fetches the queue's branch and wakes, printing the card ids and what
+  is asked, when, for the seat's code:
+  - a card is OFFERED to it (its last note names the code): its peer note is asked;
+  - a card reaches AT_BANKING and the seat is V1 or V2: its expectation and seal are asked; and, once the sighting log
+    holds both banking seats' seals, its verdict may now be pushed (K1);
+  - one of its own cards changes status, or is RETURNED with its reasons.
+
+  It remembers what it showed, as it does for the page. A remote with no queue's branch, or a seat the table does not
+  name, hears its page alone, as before.
+- **`queue/SEAT_CODES.json`** gains the table `seats`: each seat's code by the name of its page, as the page states it.
+- **Tests** in `tests/test_seat_listener_queue.py`: each ask once, another seat's offer not shown, a seat that banks
+  nothing not asked, the page and the queue heard together, `--peek` remembering nothing, the table matching the pages;
+  each rule, taken out, fails a test. `docs/seats/README.md`, § 4, says so.
+
+## S306p A PUSH TO MAIN STARTS A ROUND (the framework's thin path; P-885; main's M86 point 1) (2026-11-28)
+
+- **`.github/workflows/intake.yml`:** the trigger `push: branches: [main]`, beside the hourly cron and the manual trigger.
+  Only main pushes to main (setting 3), so the code a push runs is main's own; a seat's push to its own branch starts
+  nothing. No pull-request trigger. The concurrency group keeps one round at a time.
+- **The test of the triggers** (`tests/test_queue_intake.py`) holds `push` limited to `main` and refuses `pull_request`
+  and `pull_request_target`; the queue's README, setting 5, says so.
+
+## S306p MAIN'S FIRST FRONTIER CARD FILED: THE WHOLE IS CHIRALLY BLIND OUTSIDE ONE MARKER; THE SM SEAT'S HEAVY CARD REPRODUCED ON THE AUTHOR'S MACHINE (P-882; P-885; M69) (2026-11-28)
+
+- **`relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md`:** main's card, under main's code, its
+  script at `ad299caae`. On each native bundle over omega's orbit mod 27 and 81, the six-move sum's charged sectors are
+  alike but for one exceptional triple of modes in the sector of the bundle's own charge. It conditions LISTENING 28. The
+  queue reruns it, a peer of another family checks it and both banking seats recompute it; a card of main's own also
+  waits for another family's check.
+- **`queue/heavy/Q0036.json`:** the SM seat's heavy card rerun on the author's machine at his word, with a two-hour limit
+  (the first try ran past thirty minutes on a loaded machine): REPRODUCED, 47 decisive lines, its control exiting 1.
+
+## S306p MAIN'S FIRST FRONTIER SCRIPT ON THE LISTENING LINE; FOUR NEW CARDS OFFERED; THE SM PAGE'S SKIPPED NUMBER MARKED (P-882; P-885) (2026-11-28)
+
+- **`relays/claims/main_frontier/chiral_blindness.py`** and its two runs: the decisive script of main's first card under
+  the author's order of the day (main on the frontier, filing its own claims through the queue). On the three native
+  bundles over omega's orbit mod 27 and 81 (sections carrying charge j at omega's fixed point), the six-move sum's charge
+  sectors are one doubled and two alike, outside one exceptional triple of modes, {-3, 0, +3}, which sits in the sector
+  q = j, the same at both levels; the ninth-root cosines appear at mod 81 alike in both charged sectors. Its control (an
+  outside phase 2 pi / 9 between the two walks) splits the charged sectors in bulk and fails. The card follows in the
+  next commit, naming this one.
+- **`queue/OFFERS.json`:** the four reproduced cards with no offer, drafted by the offers tool's rule.
+- **`docs/seats/sm.md`:** M61 marked as a number main skipped (main wrote M62 after M60 on 2026-11-27); two listener tests
+  failed on it, found by the builder (M86's note).
+
 ## S306p THE AUTHOR'S ORDER: MAIN TO THE FRONTIER; THREE AUTOMATIONS ASKED OF THE BUILDER (P-885; M86) (2026-11-28)
 
 - **The author's order (2026-11-28):** main returns to frontier work, the listening line, while supervising every seat; the

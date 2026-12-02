@@ -690,6 +690,16 @@ REVIEWS = "docs/progress/REVIEWS.md"
 REVIEW_EVERY = 20  # raised from 10 (owner, 2026-07-14): merge cadence densified; ~10 fired too often
 
 
+def review_anchor_unresolved():
+    """(Review 91, reader B; main's M98) the last anchor of REVIEWS.md when it names no commit this clone holds, else None.
+    The two review gates passed as if no review had ever been entered when the count could not be made"""
+    text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
+    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", text)
+    if anchors and _git("rev-list", "--first-parent", "--count", f"{anchors[-1]}..HEAD")[0] != 0:
+        return anchors[-1]
+    return None
+
+
 def review_status():
     """(merges_since_last_review, due?) counted on main's first-parent chain."""
     text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
@@ -2715,6 +2725,9 @@ def gate_review_fires():
     n, _due = review_status()
     if os.environ.get("OA_REVIEW_MERGES"):
         n = int(os.environ["OA_REVIEW_MERGES"])
+    elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
+        return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
+                       % review_anchor_unresolved())
     if n is None:
         return True, "no review anchor yet"
     if n >= REVIEW_HARD:
@@ -2725,6 +2738,92 @@ def gate_review_fires():
         return False, (f"{n} merges since the last review (>= {REVIEW_HARD}): the review FIRES -- run it "
                        f"(scripts/review/review_tools.py), or the owner waives it by date in {REVIEW_WAIVER}")
     return True, f"{n} merges since the last review (fires at {REVIEW_HARD})"
+
+
+# ADDED 2026-11-29 (main's M93; R90-5): a review opened in time, by the gate. Reviews 81, 84, 85, 87 and 90 were opened
+# late, each at the gate's refusal of the 40th or 41st landing since the anchor, though a review is to open by the 34th;
+# the count was printed and not read. From the 34th merge on main's first-parent line since the last anchor, a push is
+# refused unless docs/progress/REVIEWS.md, after that anchor, holds the next review's block, opened:
+#     ## Review <n> (opened YYYY-MM-DD)
+#     - held head: `<the commit the readers' copy is cut at>`
+#     - plants, SHA-256: `<the SHA-256 of the sealed plant list>`
+# with no anchor-commit after it (a block with its anchor is a review entered, not one open). The commit that writes the
+# block passes, since the block is in its tree, and so do the review's own commits until its entry writes its anchor.
+# The 40 of review-fires stands as it is.
+REVIEW_OPEN = 34
+_OPENED = re.compile(r"^## Review ([0-9]+) \(opened ([0-9]{4}-[0-9]{2}-[0-9]{2})\)[ \t]*$", re.M)
+_HELD = re.compile(r"held head:\**\s*`([0-9a-f]{7,40})`")
+_PLANTS = re.compile(r"plants, SHA-256:\**\s*`([0-9a-f]{64})`")
+
+
+def review_opened(text, is_commit=None):
+    """(the open review's number, problems): the next review's opened block after the last anchor-commit of REVIEWS.md's
+    text, or (None, why not). `is_commit(sha)` says whether the held head is a commit HEAD descends from"""
+    text = text or ""
+    last = None
+    for m in re.finditer(r"anchor-commit: `?([0-9a-f]{7,40})`?", text):
+        last = m
+    after = text[last.end():] if last else text
+    entered = [int(n) for n in re.findall(r"^## Review ([0-9]+) \(entered", text[:last.end()] if last else "", re.M)]
+    want = (max(entered) + 1) if entered else None
+    blocks = list(_OPENED.finditer(after))
+    if not blocks:
+        return None, ["REVIEWS.md holds no opened block after the last anchor (## Review <n> (opened YYYY-MM-DD))"]
+    b = blocks[-1]
+    n = int(b.group(1))
+    body = after[b.end():]
+    nxt = re.search(r"^## ", body, re.M)
+    body = body[:nxt.start()] if nxt else body
+    bad = []
+    if want is not None and n != want:
+        bad.append("the opened block is for Review %d, not the next one, Review %d" % (n, want))
+    held, plants = _HELD.search(body), _PLANTS.search(body)
+    if not held:
+        bad.append("Review %d's opened block names no held head (held head: `<commit>`)" % n)
+    elif is_commit is not None and not is_commit(held.group(1)):
+        bad.append("Review %d's held head %s is not a commit this one descends from" % (n, held.group(1)))
+    if not plants:
+        bad.append("Review %d's opened block names no SHA-256 of its plant list (plants, SHA-256: `<64 hex>`)" % n)
+    return (None if bad else n), bad
+
+
+def gate_review_opened():
+    """M93 (R90-5): from REVIEW_OPEN merges since the last anchor, a review is open in REVIEWS.md, or the push fails.
+    OA_REVIEW_MERGES overrides the count for the failing-path test, as review-fires reads it"""
+    n, _due = review_status()
+    if os.environ.get("OA_REVIEW_MERGES"):
+        n = int(os.environ["OA_REVIEW_MERGES"])
+    elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
+        return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
+                       % review_anchor_unresolved())
+    if n is None:
+        return True, "no review anchor yet"
+    if n < REVIEW_OPEN:
+        return True, f"{n} merges since the last review (a review is opened by {REVIEW_OPEN})"
+    text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
+    is_commit = lambda sha: _git("merge-base", "--is-ancestor", sha, "HEAD")[0] == 0
+    num, bad = review_opened(text, is_commit)
+    if bad:
+        return False, (f"{n} merges since the last review (>= {REVIEW_OPEN}): open the review before this push -- "
+                       + "; ".join(bad))
+    return True, f"{n} merges since the last review; Review {num} is open"
+
+
+def gate_lock_own_modules():
+    """main's M96 (P-885): no arc's lock imports, by bare name, a module of its own folder that another arc also defines.
+    In the full suite such an import took the other arc's module: B1968's `import reach` ran B2003's reach, and every
+    landing was refused. The lock loads its own module by its path, under its arc's name
+    (scripts/checks/bare_imports.py)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("bare_imports_for_gate", os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "checks", "bare_imports.py"))   # read at ROOT
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    found = m.collisions(ROOT)
+    if found:
+        return False, "; ".join("%s:%d imports %s bare, which %s define(s) too" % (lock, line, name, ", ".join(o[:2]))
+                                for lock, line, name, o in found[:4]) + (" (+%d)" % (len(found) - 4) if len(found) > 4 else "")
+    return True, "no lock imports its own module bare where another arc defines one of its name"
 
 
 CARRY_LIMIT = 3                 # at its third carry an item is resolved, declined with its reason, or waived by the owner
@@ -3708,6 +3807,8 @@ GATES = {
     "atlas-lexicon-current": gate_atlas_lexicon_current,
     "supersession-backlinks": gate_supersession_backlinks,
     "review-fires": gate_review_fires,
+    "review-opened": gate_review_opened,
+    "lock-own-modules": gate_lock_own_modules,       # M96: a lock's own module, never another arc's of its name             # M93 (R90-5): a review opened by the 34th merge
     "carry-age": gate_carry_age,
     "gate-controls": gate_gate_controls,
     "review-core": gate_review_core,
@@ -3737,7 +3838,7 @@ READS_TRACKED = frozenset({                       # asks git which files are tra
     "arrival-phrases", "tracked-deps", "tracked-forbidden"})
 READS_HISTORY = frozenset({                       # reads commits before HEAD, or other seats' branches
     "append-only", "artifact-hashes", "attribution", "closure-generated", "harvest-debt", "lead-debt",
-    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "seal-immutable", "seal-order-unshown", "views-fresh",
+    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "seal-immutable", "seal-order-unshown", "views-fresh",
     "views-generated",                            # the four debt gates: the commit's day, and that time has not run backwards
     "chain-locks", "identification-register", "law-map-provenance", "retraction-sweep", "test-vacuity",      # nothing leaves a ledger: what a page has held since NOTHING_LEAVES_FROM
     "gate-controls",                              # the same rule for the register of controls (series 3, PV16)

@@ -62,7 +62,7 @@ A HEAVY RERUN on the author's machine runs sage, and for main's B2016 wrapper al
 python-flint (M65): set the PATH so before such a rerun.
 
     python3 scripts/queue/rerun.py --record queue/cards/Q0001.json [--root REPO] [--limit SECONDS] [--allow-static-guard]
-    python3 scripts/queue/rerun.py --heavy-result Q0006 --queue-dir DIR [--root REPO] [--author-allows]
+    python3 scripts/queue/rerun.py --heavy-result Q0006 --queue-dir DIR [--root REPO] [--author-allows] [--limit SECONDS]
 On the author's machine only (main's M83): reruns a heavy card at its sealed commit with no wrap and the caller's PATH,
 and writes queue/heavy/<card id>.json for main to land; a card of another seat only with --author-allows, the author's
 word for that card.
@@ -161,9 +161,29 @@ def normalise(line):
     return NUMBER.sub(num, text)
 
 
+def decisive_lines(stdout, as_printed=False):
+    """the decisive lines of an output, normalised as the rerun compares them (main's M105: a residual-bound correction
+    compares two runs' lines, not their hashes). CHANGED 2026-12-01 (main's M107): `as_printed` keeps each number as it
+    was printed, the spaces alone squeezed, since the precision a number is printed to is part of what M107 compares"""
+    lines = [l for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
+    return [" ".join(l.split()) for l in lines] if as_printed else [normalise(l) for l in lines]
+
+
+# ADDED 2026-12-01 (main's M110 point 5): a rerun that fails on its decisive lines' count or hash keeps the lines the
+# runner printed, so that a seat can see which token moved (sm's Q0045, whose lines print counts and minima with no
+# residual). Each line is capped, and so is their number; the lines are short.
+LINE_CAP, LINES_CAP = 400, 200
+
+
+def capped(lines):
+    """the lines as kept in a check: each at most LINE_CAP characters, at most LINES_CAP of them, a cut said"""
+    out = [l if len(l) <= LINE_CAP else l[:LINE_CAP] + " ... (cut: %d characters)" % len(l) for l in lines[:LINES_CAP]]
+    return out + (["... (cut: %d lines in all)" % len(lines)] if len(lines) > LINES_CAP else [])
+
+
 def decisive(stdout):
     """(the number of decisive lines, the first 16 hex of their normalised hash)"""
-    lines = [normalise(l) for l in stdout.splitlines() if l.lstrip().startswith("DECISIVE:")]
+    lines = decisive_lines(stdout)
     blob = "".join(l + "\n" for l in lines).encode("utf-8")
     return len(lines), hashlib.sha256(blob).hexdigest()[:16]
 
@@ -599,9 +619,11 @@ def _checks(tmp, modes, script, want_hash, cmd, control):
     return bad, heavy, argv, cargv
 
 
-def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=False, heavy=False):
+def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=False, heavy=False, accept=None):
     """the result of rerunning one card at one commit: {status, reasons, ...}. `heavy` (main's M83) is the author's
-    machine running a heavy card, by the author's choice: no wrap, the caller's PATH, and sage or GAP allowed to run"""
+    machine running a heavy card, by the author's choice: no wrap, the caller's PATH, and sage or GAP allowed to run.
+    `accept` (main's M105), when given, judges the decisive lines in place of the card's count and hash: a function of
+    the normalised lines giving the reasons they fail, [] when they hold; the lines are returned as decisive_lines"""
     heavy_mode = heavy
     if heavy:
         prefix, allow_static = [], True
@@ -657,9 +679,13 @@ def rerun(root, commit, card_text, limit=TIME_LIMIT, prefix=None, allow_static=F
         res["decisive"] = {"lines": n, "sha256": h}
         if rc != 0:
             res["reasons"].append("the decisive script exited with %d: %s" % (rc, err.strip().splitlines()[-1:] or ""))
-        if (n, h) != (int(d.group(1)), d.group(2)):
+        if accept is not None:                       # main's M105: the caller judges the lines
+            res["decisive_lines"] = decisive_lines(out, as_printed=True)        # main's M107: as printed
+            res["reasons"] += accept(res["decisive_lines"])
+        elif (n, h) != (int(d.group(1)), d.group(2)):
             res["reasons"].append("the decisive lines are %d with hash %s; the card says %s with %s"
                                   % (n, h, d.group(1), d.group(2)))
+            res["decisive_lines"] = capped(decisive_lines(out, as_printed=True))     # main's M110 point 5
         if res["reasons"]:                            # M64 item 6: what the run found decides before the control runs
             res["status"] = "RETURNED_AT_INTAKE"
             return res
@@ -697,7 +723,8 @@ def tool_versions():
 
 def heavy_result(root, rec, limit=TIME_LIMIT, author_allows=False, at=None):
     """main's M83: (the result file's content, or None, and why not). The author's machine reruns a heavy card at its
-    sealed commit, with no wrap, by the author's choice; a card of another seat only with the author's word"""
+    sealed commit, with no wrap, by the author's choice; a card of another seat only with the author's word. [ADDED
+    2026-11-29, main's M95] The result records the limit it ran under, in seconds"""
     if rec.get("seat_code") != CF.QS.MAIN_CODE and not author_allows:
         return None, ("%s is %s's card, not main's: it is rerun here only at the author's word (--author-allows)"
                       % (rec.get("id"), rec.get("seat_code")))
@@ -713,11 +740,35 @@ def heavy_result(root, rec, limit=TIME_LIMIT, author_allows=False, at=None):
                        "sha256": CF.HEX16.search(f["decisive script"]).group(1) if m else None},
             "decisive": res.get("decisive"), "control_exit": res.get("control_exit"), "guard": res.get("guard"),
             "versions": dict(res.get("versions") or {}, **tool_versions()),
-            "at": at or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "at": at or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "limit": limit,
             "status": res["status"], "reasons": res["reasons"]}, None
 
 
+def _limit(argv):
+    """(main's M95) the --limit given, in seconds, or TIME_LIMIT; None when it is given with no value or is not a whole
+    number of seconds above 0"""
+    if "--limit" not in argv:
+        return TIME_LIMIT
+    i = argv.index("--limit") + 1
+    v = argv[i] if i < len(argv) else ""
+    return int(v) if v.isascii() and v.isdigit() and int(v) > 0 else None
+
+
 def main(argv):
+    # ADDED 2026-11-29 (main's M95): --limit is read for the heavy path too, which ran under TIME_LIMIT whatever was given
+    # (Q0049 ran past 1800 seconds on the author's machine); a --limit with no value, or not a whole number of seconds
+    # above 0, is refused, as the other commands refuse a flag with no value
+    # ADDED 2026-11-29 (Review 91, reader A): a flag given last, or followed by another, is refused; it raised
+    missing = [k for k in ("--record", "--root", "--heavy-result", "--queue-dir") if k in argv and (
+        argv.index(k) + 1 >= len(argv) or argv[argv.index(k) + 1].startswith("--"))]
+    if missing or not ("--record" in argv or "--heavy-result" in argv):
+        print("refused: %s" % ("%s needs a value" % ", ".join(missing) if missing else "--record RECORD or --heavy-result ID"),
+              file=sys.stderr)
+        return 2
+    limit = _limit(argv)
+    if limit is None:
+        print("refused: --limit needs a value, a whole number of seconds above 0", file=sys.stderr)
+        return 2
     if "--heavy-result" in argv:                 # main's M83: on the author's machine
         cid = argv[argv.index("--heavy-result") + 1]
         qdir = pathlib.Path(argv[argv.index("--queue-dir") + 1]) if "--queue-dir" in argv else None
@@ -727,7 +778,7 @@ def main(argv):
             print("no record of %s under --queue-dir DIR/cards" % cid)
             return 1
         rec = json.loads(f.read_text(encoding="utf-8"))
-        out, why = heavy_result(root, rec, author_allows="--author-allows" in argv)
+        out, why = heavy_result(root, rec, limit=limit, author_allows="--author-allows" in argv)
         if out is None:
             print("refused: %s" % why)
             return 1
@@ -738,7 +789,6 @@ def main(argv):
         return 0 if out["status"] == "REPRODUCED" else 1
     rec = json.loads(pathlib.Path(argv[argv.index("--record") + 1]).read_text(encoding="utf-8"))
     root = pathlib.Path(argv[argv.index("--root") + 1]) if "--root" in argv else ROOT
-    limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else TIME_LIMIT
     card = subprocess.run(["git", "show", "%s:%s" % (rec["commit"], rec["card_path"])], cwd=root, capture_output=True,
                           text=True)
     if card.returncode != 0:

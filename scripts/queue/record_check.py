@@ -17,6 +17,8 @@ For one card, on main's record as it stands in this checkout, the runner compute
   waits_on     door rule D6: the queue's cards (Q<nnnn>) the card names among its premises that are not VERIFIED. A card
                that waits stays where it is until each is VERIFIED; none of the record's arcs is waited on here, since an
                arc on main is the record (its own verdict is read under `retracted`).
+               [CHANGED 2026-11-30, main's M102] A premise card that another card refiles is read through its refile, to
+               the last card of the chain of refiles; `premises_refiled` names each premise read so, with its refile.
   firewall     the author's rule A3: words of a comparison with data, or of a sealed look, on the card. A FLAG to the
                author, never a return: the runner cannot tell a comparison from a mention, and the plants measure it.
 
@@ -139,6 +141,28 @@ def arc_cards(queue, n):
     return out
 
 
+def refiled_to(queue, q):
+    """(main's M102) the card that stands for q: q itself, or the last card of the chain of refiles that follows from it
+    (the card whose `refiles` names q, then the card that refiles that one, ...). A chain that comes back on itself stops
+    where it would repeat"""
+    by = {}
+    for cid, rec in sorted((queue or {}).items()):
+        for old in (rec or {}).get("refiles") or []:
+            by.setdefault(old, cid)
+    seen = [q]
+    while seen[-1] in by and by[seen[-1]] not in seen:
+        seen.append(by[seen[-1]])
+    return seen[-1]
+
+
+def premises_refiled(fields, queue, own=None):
+    """(main's M102) [[a premise named, the refile read in its place]] for each named premise card that another card
+    refiles"""
+    named = set(QCARD.findall(fields.get("premises on main", "")))
+    named.discard(own)
+    return [[q, refiled_to(queue, q)] for q in sorted(named) if refiled_to(queue, q) != q]
+
+
 def waits_on(fields, queue, own=None):
     """D6: the queue's cards among the premises that are not VERIFIED (a card the queue does not hold is waited on too),
     and, for a premise arc that has its own card in the queue, that card until it is VERIFIED (main's M61)"""
@@ -150,6 +174,9 @@ def waits_on(fields, queue, own=None):
     # never waits on itself. B2011's card names its own arc in its premises, so it waited on its own id, and every other
     # trial card waited on it. The line as it stood had no `own`: the card's own id was kept among those it waits on.
     named.discard(own)
+    # CHANGED 2026-11-30 (main's M102): a premise refiled by another card is not waited on; its refile is, at the end of
+    # the chain of refiles. Q0007 and Q0017 waited on Q0006, which Q0121 refiles and which is never taken further
+    named = {refiled_to(queue, q) for q in named} - {own}
     return [q for q in sorted(named) if (queue.get(q) or {}).get("status") != "VERIFIED"]
 
 
@@ -168,6 +195,7 @@ def check(root, card_text, queue=None, own=None):
             "retracted": retracted(root, fields, card_text),
             "deciding": deciding(fields),
             "waits_on": waits_on(fields, queue or {}, own),
+            "premises_refiled": premises_refiled(fields, queue or {}, own),
             "firewall": firewall(card_text)}
 
 

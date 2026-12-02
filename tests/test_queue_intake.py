@@ -209,7 +209,12 @@ def test_the_workflow_reads_only_but_where_it_records_and_runs_no_seat_code_ther
     record = record.split("\n  next:\n", 1)[0]          # main's M83: the third job is read on its own
     on = head.split("\non:\n", 1)[1].split("\n\n", 1)[0]
     triggers = [l.strip().split(":")[0] for l in on.splitlines() if l.startswith("  ") and not l.startswith("    ")]
-    assert triggers == ["schedule", "workflow_dispatch"]                 # no pull-request trigger: no fork's code runs
+    # CHANGED 2026-11-28 (main's M86 point 1): a push to main starts a round. The line as it stood:
+    # assert triggers == ["schedule", "workflow_dispatch"]
+    assert triggers == ["schedule", "push", "workflow_dispatch"]         # no pull-request trigger: no fork's code runs
+    assert "pull_request" not in on                                      # neither pull_request nor pull_request_target
+    push = on.split("\n  push:\n", 1)[1].split("\n  workflow_dispatch:", 1)[0]
+    assert [l.strip() for l in push.splitlines() if l.strip() and not l.strip().startswith("#")] == ["branches: [main]"]
     assert "\npermissions:\n  contents: read" in head
     assert "permissions:" not in round_job and "permissions:" not in record                # read, as the top says
     assert "secrets." not in round_job and record.count("secrets.") == 1               # M73: the record job alone
@@ -343,3 +348,74 @@ def test_the_chain_goes_on_after_a_wait_while_a_card_waits_on_a_seat_m84(tmp_pat
     wait, dispatch = steps.split("      - name: Dispatch the next round\n", 1)
     assert "if: ${{ needs.round.outputs.again != 'true' && needs.round.outputs.wait == 'true' }}" in wait
     assert "run: sleep 1200" in wait and "gh workflow run intake.yml --ref main" in dispatch
+
+
+def test_the_round_s_notices_are_kept_once_each_on_the_queue_s_branch_m87(tmp_path):
+    """main's M87 D: each report line that names a card, or a seat's card file, is kept in queue/NOTICES.jsonl once; a
+    quiet round adds nothing; the file is written inside the round's manifest"""
+    report = ["the network guard: unshare, as nobody", "Q0001 REPRODUCED (deciding: True)",
+              "origin/seat/a relays/claims/CLAIM_x.md: not filed, its seat code '' is not a seat code; to be told to its seat",
+              "the next round: needed (...)"]
+    one = IN.notices_after("", report, "2026-11-28T20:00:00Z")
+    got = [json.loads(l) for l in one.splitlines()]
+    assert [(e["card"], e["branch"]) for e in got] == [("Q0001", None), (None, "seat/a")]
+    assert got[0] == {"at": "2026-11-28T20:00:00Z", "card": "Q0001", "branch": None, "text": "Q0001 REPRODUCED (deciding: True)"}
+    assert IN.notices_after(one, report, "2026-11-28T21:00:00Z") == one          # a quiet round adds nothing
+    two = IN.notices_after(one, report + ["Q0001 OFFERED to fam1-v1-unset-03 on chat1/web-seat"], "2026-11-28T21:00:00Z")
+    assert two.startswith(one) and len(two.splitlines()) == 3
+    q = tmp_path / "q"
+    assert IN.write(q, {}, "", {}, notices=two) == [] and (q / IN.NOTICES).read_text() == two
+    assert IN.manifest_problems(q) == []
+
+
+
+def test_the_round_s_command_writes_its_notices_m87():
+    """the command's own path: the notices are made from the round's report and written with the round (a change that
+    drops them is caught here)"""
+    src = (ROOT / "scripts" / "queue" / "intake.py").read_text(encoding="utf-8")
+    body = src[src.index("def main(argv):"):]
+    assert "notices = notices_after(old.read_text(encoding=\"utf-8\") if old.is_file() else \"\", report, at)" in body
+    # CHANGED 2026-11-30 (main's M101): the command's write also copies each card's text, from the round's own clone (ROOT).
+    # The line as it stood: "bad = write(qdir, cards, log_text, attached, before, notices=notices)"
+    assert "bad = write(qdir, cards, log_text, attached, before, notices=notices, root=ROOT)" in body
+
+
+def _premise(status):
+    """a planted queue record Q0099 at the given status, its history the runner's moves"""
+    path = {"NOT_BANKED": ["FILED", "REPRODUCED", "OFFERED", "NOT_BANKED"], "VERIFIED": ["FILED", "REPRODUCED", "OFFERED",
+            "PEERED", "AT_BANKING", "VERIFIED"], "RETURNED": ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING",
+            "RETURNED"], "AT_BANKING": ["FILED", "REPRODUCED", "OFFERED", "PEERED", "AT_BANKING"],
+            "RETURNED_AT_INTAKE": ["FILED", "RETURNED_AT_INTAKE"]}[status]
+    hist = [{"at": "2026-11-25T1%d:00:00Z" % i, "status": s, "by": "runner", "note": "n"} for i, s in enumerate(path)]
+    return {"id": "Q0099", "seat_code": "fam3-v1-high-01", "branch": "seat/x", "commit": "b" * 40,
+            "card_path": "relays/claims/CLAIM_premise.md", "title": "a premise", "status": status,
+            "deciding": status not in ("NOT_BANKED", "RETURNED_AT_INTAKE"),
+            "heavy": False, "refiles": [], "history": hist}
+
+
+def test_a_card_whose_premise_ended_not_verified_is_returned_and_one_still_open_waits_m90(tmp_path):
+    """main's M90: a premise card that ends in a final state other than VERIFIED will never be banked, so the card waiting
+    on it is returned at intake, saying which premise ended how; a premise not final keeps it waiting; one VERIFIED frees
+    it"""
+    for status, returned in (("NOT_BANKED", True), ("RETURNED", True), ("RETURNED_AT_INTAKE", True), ("AT_BANKING", False),
+                             ("VERIFIED", False)):
+        repo, q = tmp_path / status / "repo", tmp_path / status / "q"
+        repo.mkdir(parents=True)
+        _repo(repo)
+        (q / "cards").mkdir(parents=True)
+        (q / "cards" / "Q0099.json").write_text(json.dumps(_premise(status)), encoding="utf-8")
+        cards, _, _, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
+                                            allow_static=True)
+        rec = _by_path(cards)["CLAIM_waits.md"]
+        cid = rec["id"]
+        assert st == 0, report
+        if returned:
+            assert rec["status"] == "RETURNED_AT_INTAKE", (status, report)
+            assert rec["history"][-1]["note"] == ("the premises (D6): its premise Q0099 ended %s; refile without it, or with "
+                                                  "its result as a stated import" % status)
+            assert "%s RETURNED_AT_INTAKE (D6: its premise Q0099 ended %s)" % (cid, status) in report
+        elif status == "AT_BANKING":
+            assert rec["status"] == "FILED" and "%s waits on Q0099 (D6)" % cid in report
+        else:                                      # freed: it neither waits nor is returned (it may be left for later)
+            assert rec["status"] != "RETURNED_AT_INTAKE" and not any("%s waits on" % cid in r for r in report), report
+        assert IN.QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) == []

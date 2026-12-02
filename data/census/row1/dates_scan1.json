@@ -1,0 +1,208 @@
+{
+"arc": {
+"arc": "B1006_lambda2_pslq",
+"arcs_sharing_commit": 1665,
+"commit": "b3c02d044a4b49b98bd2150cd9f57647b6c26c2b",
+"date": 1794648977,
+"how": "claim_one_line",
+"is_root": true,
+"position": 1
+},
+"arc_hits": 254,
+"code": {
+"arcs_sharing_commit": 1665,
+"commit": "b3c02d044a4b49b98bd2150cd9f57647b6c26c2b",
+"date": 1794648977,
+"is_root": true,
+"line": "\"claim_one_line\": \"THE OBJECT-S OWN SPECTRAL VALUE IS NOT LOW-DEGREE ALGEBRAIC: THE VALUE LAYER-S FIRST INFORMATIVE NULL. Prereg 107ae00f sealed AND PUSHED before compute, declared prior OUTCOME B, an",
+"path": "frontier/B1006_lambda2_pslq/arc_verdict.json",
+"position": 1
+},
+"patterns": {
+"arithmetic (information)": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "- **B####:** at three points and over one period of the golden geodesic, the frame's channel norm (the regularised flat norm of the normalised kernel) is not the Kronecker function of its characterist",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "da3993f382238756a42c85292fd956e377c3f75a",
+"date": 1794614439,
+"line": "**Verdict: PROVED** (exact integer arithmetic and SnapPy's census names; no frame, no value, nothing measured). cc",
+"path": "frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/FINDINGS.md"
+},
+{
+"commit": "bfab9c2a5f735f7435aee1fc0449500da3e9022c",
+"date": 1794615129,
+"line": "exact arithmetic over a prime field. Nothing is measured, and no count is given a physical meaning. **# of ##.**",
+"path": "frontier/B1926_at_odd_ticks_the_frames_matter_exists_only_twisted_by_the_orientation_the_tick_inverts_the_scar/FINDINGS.md"
+}
+],
+"cusped (information)": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "- **B####** (NEGATIVE, family-wide; data-free; P-###, L### cell (b)): the object does not force a hypercharge class or a non-flat bundle on L###'s frame. Canonical bundles are trivial or flat; every h",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "5b327b1e0d94d0eccd28b3715f029fdca1528e11",
+"date": 1794612586,
+"line": "| P-### | ####-##-## | SE | answered or closable items to write down (the sweep's ANSWERED verdicts, each with a dated note on the arc or lead): L### (b = mer\u207b\u00b9a\u207b\u00b9mer\u207b\u00b9a\u207b\u00b3, J(m###) \u2264 #); L### (the gra",
+"path": "docs/POINT_REGISTER.md"
+},
+{
+"commit": "2a43ad52dce9c601ef00e1757a25f6cd3bed81a6",
+"date": 1794623970,
+"line": "**[NOTED ####-##-## (the building session, at main's word in M##, card C##; register row P-###): the parked-items sweep's verdict ANSWERED, as the register's row records it: \u201cL### (b) (a theorem on th",
+"path": "docs/OPEN_LEADS.md"
+}
+],
+"hyperbolic (information)": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "- **Named before the run:** the move count weights by letters and induces a singular measure on the modulus that sharpens at i with no atom (B####); weighting threads by geodesic length gives the hype",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "5b327b1e0d94d0eccd28b3715f029fdca1528e11",
+"date": 1794612586,
+"line": "| P-### | ####-##-## | OW | the same answer, item # \u2014 SELECTION AS THE OBJECT OF STUDY, by inversion: only one selection mechanism was tried (potentials: mirror-even, landing at fixed points; W##\u2013W###",
+"path": "docs/POINT_REGISTER.md"
+},
+{
+"commit": "da3993f382238756a42c85292fd956e377c3f75a",
+"date": 1794614439,
+"line": "| P-### | ####-##-## | MA | THE WEAVE'S MEASURE OVER THREADS (B####, from the walls of B#### and P-### read with B####): no point of the modulus carries weight, and the frame is canonical as an averag",
+"path": "docs/POINT_REGISTER.md"
+}
+],
+"knot complement": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "- **B####** (P-###; PROVED for the topology and the placement census; data-free): on a hyperbolic m###(p/q) with p even, Sym(Q) \u2245 \u2124/# \u00d7 \u2124/# (two strong inversions and the period) fixes exactly four po",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "b3c02d044a4b49b98bd2150cd9f57647b6c26c2b",
+"date": 1794648977,
+"line": "- **B####** (P-###; PROVED for the topology and the placement census; data-free): on a hyperbolic m###(p/q) with p even, Sym(Q) \u2245 \u2124/# \u00d7 \u2124/# (two strong inversions and the period) fixes exactly four po",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "e2ce6a721f59319c438edf59875e20707d34518b",
+"date": 1794648984,
+"line": "**Q## ANSWERED, and Arc B's census done (####-##-##, B####, DESIGN `##d#####`):** covers do NOT inherit amphichirality \u2014 ## of the ## covers of m### to degree ## are chiral (all # cyclic and the # reg",
+"path": "docs/MAIN_GOAL_HISTORY.md"
+}
+],
+"one cusp (information)": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "**The family's room (G#, G# hold; G# fails).** m###: none to degree eight \u2014 ## of its ## covers reach genus #\u2013# and none has an invariant closed cycle; genus is necessary, not sufficient. +LLLR: none ",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "5b327b1e0d94d0eccd28b3715f029fdca1528e11",
+"date": 1794612586,
+"line": "| P-### | ####-##-## | SE | answered or closable items to write down (the sweep's ANSWERED verdicts, each with a dated note on the arc or lead): L### (b = mer\u207b\u00b9a\u207b\u00b9mer\u207b\u00b9a\u207b\u00b3, J(m###) \u2264 #); L### (the gra",
+"path": "docs/POINT_REGISTER.md"
+},
+{
+"commit": "2a43ad52dce9c601ef00e1757a25f6cd3bed81a6",
+"date": 1794623970,
+"line": "**[NOTED ####-##-## (the building session, at main's word in M##, card C##; register row P-###): the parked-items sweep's verdict ANSWERED, as the register's row records it: \u201cL### (b) (a theorem on th",
+"path": "docs/OPEN_LEADS.md"
+}
+],
+"orientable": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "- **Which applies** is whether an odd tick is a move of the whole: the open question of P-### (the tick an act, P-###, against even ticks observed), the same one B#### left R# waiting on. Main counts ",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "5b327b1e0d94d0eccd28b3715f029fdca1528e11",
+"date": 1794612586,
+"line": "print(\"b-+R:\", [str(x) for x in G.identify()][:1], \"orientable:\", G.is_orientable(),",
+"path": "docs/handoffs/MAIN_TO_WEB_2026-11-13/tick_parity.py"
+},
+{
+"commit": "da3993f382238756a42c85292fd956e377c3f75a",
+"date": 1794614439,
+"line": "the alternatives: least trace picks \u00b1LR (m### and m###); least volume picks m### and, among the orientable states,",
+"path": "frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/FINDINGS.md"
+}
+],
+"the sign": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "- tau(X)=-X transpose preserves bracket and positive trace norm; \"moment(tau Z)=-moment(Z) transpose, I(tau C)=-I(C) transpose, F(tau C)=-F(C) transpose\".",
+"path": "frontier/B1457_the_audit_lanes_source_records_harvested/verification/readers/batch_3.md"
+},
+{
+"commit": "da3993f382238756a42c85292fd956e377c3f75a",
+"date": 1794614439,
+"line": "| the frustrated level's symmetry a finite rotation group (B###, B####) | the golden among primitive grammars; the same as SE# for positive trace |",
+"path": "frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/FINDINGS.md"
+},
+{
+"commit": "b3c02d044a4b49b98bd2150cd9f57647b6c26c2b",
+"date": 1794648977,
+"line": "- tau(X)=-X transpose preserves bracket and positive trace norm; \"moment(tau Z)=-moment(Z) transpose, I(tau C)=-I(C) transpose, F(tau C)=-F(C) transpose\".",
+"path": "frontier/B1457_the_audit_lanes_source_records_harvested/verification/readers/batch_3.md"
+}
+],
+"two letters": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "two letters; what B#### shows without circularity is that the moves keep the commutator class at n = # and nothing at",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "b3c02d044a4b49b98bd2150cd9f57647b6c26c2b",
+"date": 1794648977,
+"line": "two letters; what B#### shows without circularity is that the moves keep the commutator class at n = # and nothing at",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "bc47fa8f7729dd4b08200420f40a26880116870a",
+"date": 1794648990,
+"line": "- **B###** `PROVED` `test_b###_two_letters_two_ends.py` \u2014 \u201cThe two arithmetic ends are the product and the ratio of the founding substitution's two letters: R*L has disc # (Q(sqrt#), E#) and -R*L^-# =",
+"path": "docs/views/THE_SPINE.md"
+}
+],
+"unimodular": [
+{
+"commit": "417a64e72ede39cba423f12a7bbabb95bbcf80e5",
+"date": 1794603281,
+"line": "- **B####** (the owner-approved clock plan T#-T#; data-free; refereed hostile, PASS WITH CORRECTIONS, its exact check regenerated on main): the walk model of B####/B#### has endpoint law nu_p = (#-p) ",
+"path": "CHANGELOG.md"
+},
+{
+"commit": "da3993f382238756a42c85292fd956e377c3f75a",
+"date": 1794614439,
+"line": "\"object\": \"the metallic acts L^m R^m and their ticks [[m,1],[1,0]] for m = 1..7; every hyperbolic A in SL(2,Z) with entries up to 7\",",
+"path": "frontier/B1925_the_selection_tested_by_changing_it_the_metallic_rivals_bronze_keeps_the_tick_structure_only_nothing_left_over_picks_golden/arc_verdict.json"
+},
+{
+"commit": "a0bfa2ff44389f54ea6e725f24ee0804f971e2cc",
+"date": 1794626398,
+"line": "- (gamma + log pi) is SL(2,Z)-invariant, though not constant, and the frame read with this end is periodic along every",
+"path": "frontier/B1927_the_canonical_end_is_covariant_the_read_out_needs_no_chosen_end_and_analyticity_picks_the_length_two_horocycle/verification/grid.py"
+}
+]
+},
+"pin": "150453c4d136766a0c0631215212de47863d904f",
+"roots": [
+"b3c02d044a4b49b98bd2150cd9f57647b6c26c2b",
+"417a64e72ede39cba423f12a7bbabb95bbcf80e5"
+]
+}

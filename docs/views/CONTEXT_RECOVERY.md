@@ -13,13 +13,13 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1716 |
-| … PROVED | 1209 |
+| arcs with a verdict file | 1720 |
+| … PROVED | 1213 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 885 |
-| … “QUEUED” | 307 |
+| register points | 887 |
+| … “QUEUED” | 309 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 558 |
@@ -31,6 +31,10 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
+| B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
+| B2021 | PROVED | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under eve…” |
+| B2020 | PROVED | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one m…” |
 | B2019 | PROVED | “REVIEW 89 ENTERED (PROVED, a process arc): opened at the 20th landing since Review 88's anchor; the trial's arcs left to the trial again (R88-2 carried to Review 90); three cold readers caught six of eight plants, missi…” |
 | B2018 | PROVED | “REVIEW 88 ENTERED (PROVED, a process arc): opened at the 28th landing (R87-1 met); the window's five arcs are the trial's and are left to its two blind banking seats; three cold readers of the window's process work caug…” |
 | B2017 | PROVED | “LISTENING 31, THE CENSUS (PROVED for its checks; data-free): over every orbit of the moves on every leaf at mod 27, 25, 49 and the primes 5 to 13 (417 orbits; 21 at mod 49 above 2400 points left out), the six-move sum's…” |
@@ -39,10 +43,6 @@
 | B2014 | PROVED | “LISTENING 28, THE SEATS' CLAIMS FOR EVERY RUNG CHECKED ON MAIN (PROVED for its checks; data-free): the six moves are two walks, W+ = L + X + R^-1 (the orbit of L under omega's exchange) and W- = R + L^-1 + X^-1, which c…” |
 | B2013 | PROVED | “REVIEW 87 ENTERED (PROVED, a process arc): three cold readers caught seven of the eight plants (the miss again a number inside a dated note, uncheckable from the reader's folder) and found real faults in all ten arcs re…” |
 | B2012 | PROVED | “LISTENING 27, THE BLIND RE-LISTEN COMPARED WITH THE RECORD (PROVED for its checks; data-free): of a blind listener's twenty observations four were on the record (B1989's five finite orbits found again independently), si…” |
-| B2011 | PROVED | “LISTENING 26, WHAT THE OTHER LISTENERS HEARD, CHECKED ON MAIN (PROVED for its checks; data-free): agy-exp's law Lambda(M) = sqrt(w + sqrt(w^2 - 4)), w = (1 + 4 cos(pi/M))/2, gives main's slowest decay at mod 27, 81, 125…” |
-| B2010 | PROVED | “LISTENING 25, THE SIX EXCEPTIONS LIVE AT THE BOTTOM OF THE TOWER (PROVED; data-free): at mod 81 and 243 the halving's six exceptional irreducibles are trivial on the kernel of the reduction to mod 27, and every irreduci…” |
-| B2009 | PROVED | “LISTENING 24, THE HALVING DERIVED (PROVED; data-free): with the whole acting on omega's orbit as G_k on G_k/S and rho factoring through G_k, the twist pi -> pi (x) rho maps each irreducible's sigma to minus itself and i…” |
-| B2008 | PROVED | “LISTENING 23, THE CHARGED PAIR IS LOCKED BY THE WHOLE'S MIRROR (PROVED; data-free): the swap tau = (y, x, z) satisfies tau C tau = C^-1 and tau sigma tau = sigma and exchanges L with R (and L^-1 with R^-1, X with X^-1),…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,18 +53,18 @@
 
 ## The last landings (CHANGELOG)
 
-- “S306p THE AUTHOR'S ORDER: MAIN TO THE FRONTIER; THREE AUTOMATIONS ASKED OF THE BUILDER (P-885; M86) (2026-11-28)”
-- “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS; R82-2 V2 RETURNED; FOUR PEER NOTES AND TWO HEAVY CARDS RECEIVED (P-885; P-881; HARVEST ROWS 2086 TO 2089; M85) (2026-11-28)”
-- “S306p A HEARTBEAT WHILE CARDS WAIT ON SEATS (the framework's thin path; P-885; main's M84) (2026-11-28)”
-- “S306p MAIN'S B2016 CARD RERUN ON THE AUTHOR'S MACHINE: REPRODUCED; BOTH BANKING SEATS' FIRST SEALS; AGY'S C72 (P-885; HARVEST ROWS 2083 TO 2085) (2026-11-28)”
-- “S306p THE ROUNDS DISPATCH THE NEXT, WHILE CARDS WAIT (the framework's thin path; P-885; main's M83) (2026-11-28)”
-- “S306p A HEAVY CARD'S PATH TO THE QUEUE: THE AUTHOR'S RESULT FILE, CHECKED AND MOVED BY THE RUNNER (the framework's thin path; P-885; main's M83) (2026-11-28)”
-- “S306p THE FIRST PEER NOTE AND THREE NEW CARDS RECEIVED; THE PHYSICAL SEAT TOLD ITS OFFERS ARE LIVE (P-885; HARVEST ROWS 2080, 2081; M30, M72, M90) (2026-11-28)”
-- “S306p A HEAVY CARD'S PATH TO THE QUEUE RULED; THE ROUNDS TO DISPATCH THE NEXT (P-885; HARVEST ROW 2079; M83) (2026-11-28)”
+- “S306p Q0050 ROUTED TO SM3; SM3 TOLD M7'S NINETEEN ARE OWED; Q0166 IN THE COUNT (P-885) (2026-12-02)”
+- “S306p THE OFFERS TEST SEES ITS OWN FAULT: A CARD'S OWN OFFER OUTRANKS A PATH-KEYED ONE AT ITS PATH (the framework's thin path; P-885; Review 93's R93-1; main's M111) (2026-12-02)”
+- “S306p REFILES INHERIT STALE PATH OFFERS: Q0007'S RE-POINTED, M113 TO THE BUILDER (P-885) (2026-12-02)”
+- “S306p TEN OF MAIN'S OWN STALE RELAYS ESCALATED; THE RELAY LEDGER'S OPEN ROWS TO THE BUILDER (P-885) (2026-12-02)”
+- “S306p THE CHECK KEEPS THE RUNNER'S DECISIVE LINES WHEN THEIR HASH FAILS (the framework's thin path; P-885; main's M110 point 5; sm's Q0045) (2026-12-01)”
+- “S306p THE COUNT BY EFFECT FIELD AS A FILE: queue/EFFECTS.json, WRITTEN BY EACH ROUND (the framework's thin path; P-885; P-887; main's M110 point 4) (2026-12-01)”
+- “S306p THE CUSP DEPTH IS C10, A JOINT OF FRAME C AT ONE POINT ONLY (P-887; main's M110 point 3) (2026-12-01)”
+- “S306p REVIEW 93 ENTERED (B2023; P-885, P-886, P-887) (2026-12-01)”
 
 ## The latest campaign line
 
-“LATEST (2026-11-27, S306p: REVIEW 89 ENTERED (B2019, PROVED, a process arc)).** The trial's arcs and main's trial tools were again left to the trial (R88-2, carried to Review 90). Three cold readers read the window's process work instead (the queue's code after Review 88, the known-failures list and its gate, the law map's screens and eight mended rows, the role pages, the register's changed rows) and caught six of eight sealed plants. They missed a one-word flip in a dated mend, given with its arc, and a test helper's 'and' made 'or'. Eleven real findings held: seven mended at once, four sent to the builder (M74). Main found two point-debt tests failing unseen since the day's register work…”
+“LATEST (2026-12-01, S306p: REVIEW 93 ENTERED (B2023, PROVED, a process arc)).** Opened at the 26th merge since Review 92's anchor, before the gate. Three cold readers of the framework's landings M103 to M108, main's six settlements, the census frozen on main, the routes and the count's draft caught eight of nine plants. The missed plant shows the refile-offer test passing with the fault it was written for (M111 to the builder, R93-1). The count's stale root cell and B533's "all five" are corrected, and R90-3 is resolved. Anchor `d10e0bd11`. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

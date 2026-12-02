@@ -29,7 +29,10 @@ It reruns the card at its sealed commit with no wrap, by the author's choice, wi
 `sage`, `gap` and a `python3` with python-flint are found), and writes `queue/heavy/Q0006.json`. Main commits that file
 on main. The next round checks it against the card (its id, branch, path and sealed commit, the decisive script and its
 hash, the decisive lines as the card states them, a control that exited 1) and moves the card to REPRODUCED, or to
-RETURNED_AT_INTAKE with the reasons. A card of another seat is rerun there only with `--author-allows`, the author's word
+RETURNED_AT_INTAKE with the reasons. **[ADDED 2026-11-29 (main's M95):** the heavy rerun runs under `--limit SECONDS` when it is
+given, as the plain rerun does, and under 1800 seconds otherwise; it ran under 1800 whatever was given, and Q0049 ran
+past it. The result file records the limit as `limit`. A `--limit` with no value, or not a whole number of seconds above
+0, is refused. The round reads the recorded limit, and a result landed before it, without one, still holds.**]** A card of another seat is rerun there only with `--author-allows`, the author's word
 for that card.
 
 ## The offers to peers (main's M79)
@@ -46,8 +49,186 @@ queue's branch with no offer yet (with `--all`, every FILED card too, offered ah
 `queue/OFFERS.json`. The peers are the codes under `"peers"` in that file, in their order, each on its live branch: of
 the Pins table's branches for its code, the one that moved last; a seat whose live branch has not moved in 14 days is
 left out, and said. Each card takes the next peer of another family in a rotation carried from card to card in queue
-order, a card offered already moving it where it stands; main's own cards go to the first peer of another family. Main reads the draft and commits the
+order, a card offered already moving it where it stands; main's own cards take the rotation too, over the peers of another
+family (main's M91; this line said they went to the first peer until Review 91). Main reads the draft and commits the
 file itself.
+
+**[ADDED 2026-11-28 (main's M87 A):** **the round makes the offers itself.** A REPRODUCED card that `queue/OFFERS.json` does
+not offer is offered by the round, by the same rule (the offers tool's `draft` and `peers_now`), its note reading "offered
+to <code> on <branch> (the runner, by the offers tool's rule)"; the rotation counts the round's own earlier offers, read
+from the cards' histories. A card with no live peer of another family waits, and the report says why. Main's file is
+needed only to change the peers' list, or to give a card another peer: an offer there is the one made.**]**
+**[ADDED 2026-12-01 (main's M108):** an offer read from a card's history is that card's alone. A refile stands at its
+original's branch and path, and the original's offer, keyed so, had counted as the refile's: Q0101, Q0119 and Q0136 waited
+unoffered from 2026-11-29. A card the rule cannot place gets a line naming each live peer the rule found and why each is
+refused for it, and the seats left out.**]**
+
+## A seat withdraws its own card (main's M88, R90-1)
+
+WITHDRAWN is the card's own seat's move alone, and the queue's branch is the runner's, so a seat withdraws its card by a
+file on the card's own branch, the one it was filed from: `relays/claims/WITHDRAW_<card id>.json`, holding exactly
+`{"card": <id>, "path": <the card's path>, "why": <the reason>}`. A card of main's own is withdrawn by that file on
+main. Each round reads it at the branch's head and moves the card to WITHDRAWN from any status that is not final, the
+entry's mover being the card's own seat, its note naming the file, the branch and the commit. A file on any other
+branch is not read; one that names another card or path, or gives no reason, moves nothing, and the report says why.
+
+## A refiled premise is read through its refile (main's M102)
+
+A card waits on the queue's cards its premises name until each is VERIFIED (door rule D6), and is returned at intake
+when one ends otherwise (M90). A premise that another card refiles is never taken further, so D6 reads its refile in its
+place, following a chain of refiles to its last. The round's line says so: "waits on Q0121 (D6; Q0006 is refiled by
+Q0121, read in its place)". A premise withdrawn and not refiled still returns the card at intake.
+
+## The banking worklist, and a residual-bound correction (main's M105)
+
+**What a banking seat owes.** `banking.owed` says what a seat owes on a card at banking now, from the sighting log and
+the round's last check of its verdict: its expectation (then its seal), its seal, its verdict to open (both seals are in),
+a new correction or main's word (its verdict or correction was refused, with the round's reason), or nothing. Each round
+counts the cards at banking by it, per seat ("the banking queue by what each card waits on"), and each seat's listener
+prints the seat's whole worklist with every report, a wake by the page alone included. What the seat owes changing wakes
+it, and a worklist still owing something wakes it again every six hours (`REMIND_HOURS` in `scripts/seats/listen.py`).
+The banking seats had stood idle on about fifty cards: the listener reported new events only, so a card that went quiet
+was never shown again.
+
+**A residual-bound correction.** Some sealed decisive lines print rounding residuals ("worst change 1.3e-15") whose
+digits depend on the machine, so no rerun on the runner gives the sealed hash, and no correction can. The correction's
+new script prints each residual as the bound its sealed script tested ("worst change 1e-10") and changes nothing else.
+A correction whose run fails only on its lines' hash is read so: the runner reruns the sealed script at the verdict's
+commit and compares the two runs' decisive lines, token by token. Every token is the same, except a number of the sealed
+run whose absolute value is below the number the new line prints at that place; the bound is below 1 and is a number the
+sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
+the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
+
+**The runner's lines kept (main's M110).** A rerun that fails on its decisive lines' count or hash keeps the lines the
+runner printed (`decisive_lines`, under the rerun in `queue/checks/<card>.json`), and a residual-bound comparison keeps the
+sealed script's lines on the runner too (`sealed_lines`), so that a seat sees which token moved. Each line is cut at 400
+characters, and the lines at 200.
+
+**Two more differences, each named in the correction's reason (main's M107, from sm2's Q0068).** A number the sealed script
+tests against a tolerance may be printed to that tolerance's precision (to 9 decimals for 1e-9): accepted when the sealed
+run's own value rounds to it. A residual the sealed script printed and never tested may be printed as a bound the new
+script tests: accepted when the sealed run's value lies below it. The reason names the printed value or the tolerance, or
+the bound. The lines are compared as printed, their spaces squeezed, so the precision a number is printed to counts; the
+word "below" may stand before a bound; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
+or a name given a literal and compared), not one it merely prints. Everything else token for token.
+
+## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
+
+The roadmap the author locked on 2026-12-01 (docs/THE_ROADMAP_2026-12-01.md) asks each card to name the joint or row it
+bears on, or say none, and the ledger to keep the count by effect field. The form now reads the scoreboard's joints from
+its data (docs/total_inputs_scoreboard.json: the shared block and frames A and C, so frame C's C01 to C09 too), and a card
+filed after the rule landed on main is returned at intake when its `touches` names no code and is not "none". Cards filed
+before keep the form they were filed under. `effect` may say "irreducible", for a card that proves a named joint or row
+irreducible. Each round prints, before its last line, the count by effect field by seat, the banked cards in brackets,
+and a line for each seat none of whose cards bears on a joint or row, for main to ask the author whether that line of
+work pauses; `python3 scripts/queue/effects.py --queue-dir DIR` prints the same from the queue's folder. [2026-12-01,
+main's M110: each round also writes the count to the queue's branch as `queue/EFFECTS.json`, which the record job accepts
+as a file the round wrote, and the ledger of the roadmap's step 1 cites; `--json` prints it so.]
+
+## The card's text on the queue's branch (main's M101)
+
+A banking seat reads the claim card on the queue's branch, never on the producer's: sm3, a cloud seat, could not fetch a
+producer's branch, its session refusing it as access to another seat's work. Each round copies each card's text, as it
+stands at the card's sealed commit, to `queue/claims/<card id>.md`, and records its SHA-256 in the card's record
+(`claim_sha256`, given once and never changed). A refile is a card of its own and has its own copy.
+
+Each round checks the copy against the commit. A copy that differs from it, or a record whose `claim_sha256` is not the
+commit's, holds the card: it moves nothing that round, the report says why, and the copy is not rewritten. Main takes
+the copy out to have it written again. The listener's ask to a banking seat, and the round's AT_BANKING line, name the
+copy.
+
+## A correction of a sealed verdict's script, and a substitute banking seat (main's M100)
+
+**A correction.** A sealed verdict cannot change. When its script cannot be run as it stands, as with sm2's Q0019 on
+`importlib` or sm's Q0006 on its exit, the seat files `relays/claims/banking/CORRECTION_<card id>.json` on its banking
+branch, holding exactly:
+
+    {"card": <id>, "verdict_sha256": <the sealed verdict's SHA-256, its seal>,
+     "script": {"path", "sha256" (16 hex), "run_as", "control"}, "reason": <why>}
+
+The round reads it only when:
+- it names the sealed verdict, which still hashes to its seal;
+- it was first sighted in a round after the verdict;
+- its new script, at the correction's commit, is the one it hashes and passes the static checks (K2);
+- rerun, its decisive lines are the sealed verdict's declared ones.
+
+Then the verdict is checked with the new script, and its word, its reason and its decisive lines stay as sealed.
+Anything else is refused with the reason, and the verdict stays refused.
+
+**A substitute banking seat.** Main's `queue/ROUTES.json`, read each round as the settlements are:
+
+    {"note": ..., "routes": [{"card": <id>, "replaces": "V1" | "V2", "code": <the substitute's code>,
+                              "branch": <its banking branch>, "why": <text>}]}
+
+For that card alone, the substitute banks in place of the seat it replaces: its files are read on its branch, and K1 to
+K3 hold for it as for any banking seat. A route is refused, said in the round's report, when its substitute:
+- produced the card;
+- peered it (the card's PEERED entry names its branch);
+- is named by the card as built on (its `premises on main` name the seat, or a card of the seat's);
+- is the other banking seat.
+
+A card routed twice is routed by neither. The landing tool derives a routed card with its substitute, and refuses a
+route the round would refuse. The listener asks the substitute, and not the seat it replaces. [2026-12-01, Review 92;
+main's M104: the listener reads the seats and the routes through the round's own readers, `banking.seats` and
+`banking.read_routes`, and keeps a route only where `banking.route_problems` finds nothing, the card's text read on the
+queue's branch; so a card routed twice asks neither substitute, and a route the round refuses asks no one.]
+
+**`depends` required after M97.** A peer note first sighted after M97 landed on main gives `script.depends`, or it is
+refused. When M97 landed is read from main's history: the first-parent commit that brought M97's optional `depends`. A
+note filed before it holds, and the round's line says its dependencies are not stated.
+
+## A banking seat's own script exits 0 when it ran (main's M99)
+
+The round reruns each banking seat's own script, at its verdict's commit, as it reruns a card's. **A verdict's own
+script exits 0 when it ran and printed its decisive lines, whatever the verdict** (ACCEPT, RETURN or REFUSE); it exits
+non-zero only when it could not compute. The verdict is said in `VERDICT_<card>.json`, not by the exit. A run that exits
+non-zero is refused with this rule in its reason, and the round's notice of it is written again each round the refusal
+holds, so the seat's listener says it until the script is mended. sm's script for Q0006 exited 3 by design, to say
+RETURN, and was refused every round from 2026-11-28 for a rule no page gave.
+
+## A peer note's dependencies, its coverage, and the families it is held against (main's M97)
+
+A peer note (`relays/claims/peer/PEER_<card id>.json`, its schema in `scripts/queue/peer_note.py`) may give two more
+fields, both optional, so that a note written before them still holds:
+- **`script.depends`:** the packages the peer's script depends on, each an allowed one (`the standard library`,
+  mpmath, sympy, numpy, scipy, python-flint, sage, GAP). The run written for the rerun states them; it said "the standard
+  library" whatever the script imported. The rerun itself reads the script's imports, as before.
+- **`covers`:** the card's decisive lines the note checks, by their numbers (1 for the card's first line marked
+  "DECISIVE:"). A note found `reproduced` matches every one of them. A note that would be graded **re-derived** is so
+  only when it covers all of the card's decisive lines; one that covers fewer, or does not say, is graded **re-derived
+  in part**. The round's line and the queue's check file, which the banking seats read, give the coverage.
+- **`extended, post hoc`** [2026-12-01, main's M106]: the finding of a peer whose own sealed check failed on its side and
+  whose support was written after. Such a note is graded **post hoc**, whatever its script shares with the producer's;
+  it ranks below "extended, re-derived" and never moves the card in the banking order, and the round's line says so.
+
+**Another family** is held against the card's seat and against every seat whose cards the card verifies: the seat codes
+its `second computation` field names, and the seats of the queue's cards (`Q<nnnn>`) named there. A peer of the family
+of a seat whose cards the card verifies is not a check from another family, and the round's line says so.
+
+## The round's notices (main's M87 D)
+
+Each line of the round's report that names a card, or a card file on a seat's branch, is kept in `NOTICES.jsonl` on the
+queue's branch, once (a line already there is not again), with the round's time. A quiet round adds nothing. Each seat's
+listener (`scripts/seats/listen.py --seat`) shows the notices that concern it, so no notice waits for main to write a page.
+
+**[ADDED 2026-11-29 (main's M91):** **a re-offer.** An OFFERED card that `queue/OFFERS.json` now offers to another
+peer is offered again, if the peer it is offered to has sighted no note for it: OFFERED to OFFERED, its 72 hours
+starting again, a peer note held to that last offer, and the old peer told by its listener that its note is no longer
+asked. A card whose peer's note was sighted stays with that peer, and the report says so. **Main's own cards** take
+the rotation over the peers of another family, as every card does; they all went to the first peer.**]**
+
+## A split, settled by a commit on main (main's M87 B)
+
+The queue's branch is the runner's alone, so a SPLIT card is settled in main's own file, `queue/SETTLEMENTS.json`: each
+entry names the card by its id, branch and path, its outcome (VERIFIED, RETURNED or REFUSED), who settles it, and why.
+Each round reads the file and makes the move, its entry naming the settler, the file and the commit that holds it. The
+queue's rule of who settles stands: main on a seat's card; the author or the auditor on main's own. An entry that does
+not match its card, names another settler, gives no reason, or settles a card twice moves nothing, and the report says
+why; a split with no entry waits, and each round says so. A push to main starts a round, so a settlement is read at
+once. Who reads the sealed verdicts to settle is the author's question; this is the path only. **[CHANGED 2026-11-29
+(main's M94):** a split settled VERIFIED is landed by the landing tool, with its settlement as its banking record (below).
+The text as it stood: "The landing tool still banks only a card with two banking ACCEPTs, so a split settled VERIFIED is
+not landed by it."**]**
 
 **The rounds dispatch the next** (main's M83): a round that moved a card or left one for later dispatches the next
 round itself, by a job that holds only the right to dispatch; a round with nothing to do ends the chain, and the hourly
@@ -85,6 +266,8 @@ or the hourly cron runs it.**]**
      role is not seen: check the list by hand once. A dry `git push` cannot test the rule: a dry run never reaches the
      server's rules.
 5. **Fork pull requests:** the workflow has no pull-request trigger, so no fork's code runs in it. Keep it that way.
+   **[ADDED 2026-11-28 (main's M86):** a push to `main` starts a round (`push: branches: [main]`). Only main pushes to
+   `main` (setting 3), so the code a push runs is main's own; a push to any other branch starts nothing.**]**
 6. **After the first round,** check that the run's log reads "the network guard: sudo unshare -n -m -i -p, as nobody". A round
    that cannot make that sandbox runs no seat code (every rerun is HEAVY); it is never to be given `--allow-static-guard`
    on the workflow.
@@ -107,10 +290,26 @@ takes the arc's number and the harvest row's at landing, writes them, commits, r
 and the full suite with `-rfE` against `queue/KNOWN_FAILURES.json`. It never pushes: a landing that holds ends with the
 command that pushes it.
 
-    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md
+    python3 scripts/queue/land.py --landing DIR        # DIR: LANDING.json, arc/, lock.py, changelog.md, progress.md,
+                                                       # latest.md
 
-docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces a reader forms a picture from (BANKING_PROTOCOL Part I C) stay
-main's.
+**[CHANGED 2026-11-29 (main's M89):** docs/CAMPAIGN_STATUS.md's LATEST line is main's words, given in the prepared landing
+as `latest.md` (one paragraph opening "**LATEST (", naming the arc as `{ARC}`); the landing writes it at the head of the
+LATEST lines, and again there when it is written on main as it stands. Without it a substantial arc is cited on no
+surface and the landing's own representation gate refuses it, so a folder without it is refused. The text as it stood:
+"docs/CAMPAIGN_STATUS.md's LATEST line and the surfaces ... stay main's."**]** The other surfaces a reader forms a picture
+from (BANKING_PROTOCOL Part I C) stay main's.
+
+**[ADDED 2026-11-29 (main's M94):** a card is landed when it was VERIFIED by either of two paths, each derived again on the
+clone: two banking ACCEPTs, the runner's move; or its SPLIT settled VERIFIED in `queue/SETTLEMENTS.json`, the round's move.
+For a settlement, both sealed verdicts must hold their checks and split, and the settlement must stand in the file on main
+as the round read it: the card's entry, its outcome VERIFIED, a settler the queue's rule allows for the card, added by the
+commit the record's entry names, with the same settler and reason. A VERIFIED by neither path is refused. Every landing
+writes the arc's chain of evidence, `BANKING_RECORD.json` in the arc's folder, the tool's write alone: the card, both
+opened verdicts (each seat's code and branch, the verdict file, its commit, its seal, its word and its reason), how the
+card was banked, and for a settlement its file, commit, settler, outcome and reason. The harvest row says which path:
+"two banking ACCEPTs in the queue", or "a SPLIT of ACCEPT and RETURN in the queue, settled by main in
+queue/SETTLEMENTS.json at <commit>".**]**
 
 ## The plant ledger (the thin path's patch T12)
 

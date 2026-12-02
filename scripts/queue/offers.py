@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """The offers' tool for main (the framework's thin path; register row P-885; main's M80, M81).
 
+[CHANGED 2026-11-28 (main's M87 A): the round itself now offers each REPRODUCED card that the file does not, by this
+command's rule (`draft`, `peers_now`), so that no card waits for main; main's file is needed only to change the peers' list
+or to give a card another peer. This command still prints the list and the draft.]
+
 Main fills `queue/OFFERS.json` (main's M79), and the runner moves each REPRODUCED card whose offer holds to OFFERED. This
 command prints, from the queue's branch, every REPRODUCED card that has no offer yet (its id, branch, path and seat code),
 and a draft offer for each. The same rule drafts every card's offer, so that no offer tells one card from another.
@@ -13,9 +17,9 @@ and a draft offer for each. The same rule drafts every card's offer, so that no 
   THE ROTATION, carried from card to card in queue order: each card takes the next peer, going round, whose family (the
     code's first part) is not the card's own, and the next card starts after it. A card offered already moves the
     rotation past its own peer, where it stands in queue order, so the draft hangs neither on the file's order nor on
-    when each card was offered. A card of main's own takes the first peer of another family and does not move the rotation: main's
-    cards are one batch, offered to one peer (main's M24, for the trial). A card for which no peer of another family is
-    live is listed with no draft, and said.
+    when each card was offered. [CHANGED 2026-11-29, main's M91: a card of main's own takes the rotation as every card does;
+    it took the first peer of another family, not moving the rotation (main's M24, for the trial), and one seat took them
+    all.] A card for which no peer of another family is live is listed with no draft, and said.
 
 The draft is a whole `queue/OFFERS.json`: the offers already there, then the new ones. Nothing is written: main reads
 it, and commits the file itself. Every drafted offer is one the runner's own check (`intake.offer_problems`) accepts.
@@ -100,32 +104,40 @@ def peers(order, live):
     return [(code, live[code]) for code in (order if order is not None else sorted(live)) if code in live]
 
 
-def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",)):
+def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",), by_card=None):
     """(the cards with no offer, [{card, peer or None, why}], the drafted file's new offers). The rotation walks every
     card in queue order: a card offered already moves it past its peer, where it stands, so a draft does not hang on the
-    file's order or on when a card was offered"""
+    file's order or on when a card was offered. `by_card` (main's M108) is {card id: peer} for offers read from the cards'
+    own histories: such an offer is its card's alone, where `offers` (queue/OFFERS.json) is keyed by branch and path"""
     start = 0
     unoffered, drafts = [], []
     for cid in IN.queue_order(cards):
         rec = cards[cid]
-        have = offers.get((rec["branch"], rec["card_path"]))
+        # CHANGED 2026-12-01 (main's M108): an offer from a card's history is that card's alone. A refile stands at its
+        # original's branch and path, so the original's offer, keyed by branch and path, counted as the refile's, and
+        # the refile was passed over (Q0101, Q0119, Q0136). The line as it stood:
+        #     have = offers.get((rec["branch"], rec["card_path"]))
+        have = (by_card or {}).get(cid) or offers.get((rec["branch"], rec["card_path"]))
         if have is not None:
             idx = [i for i, p in enumerate(the_peers) if p[0] == have.get("code")]
-            if rec["seat_code"] != QS.MAIN_CODE and idx:
+            # CHANGED 2026-11-29 (main's M91): main's cards are rotated as the others' are, so an offer made for one moves
+            # the rotation too. The line as it stood: if rec["seat_code"] != QS.MAIN_CODE and idx:
+            if idx:
                 start = (idx[0] + 1) % len(the_peers)
             continue
         if rec.get("status") not in statuses:
             continue
         unoffered.append({"id": cid, "branch": rec["branch"], "path": rec["card_path"], "seat_code": rec["seat_code"]})
-        mains = rec["seat_code"] == QS.MAIN_CODE
+        # CHANGED 2026-11-29 (main's M91): every card of main's went to the first peer of another family, so one seat
+        # took them all; main's cards now take the rotation over the peers of another family, as every seat's do. The
+        # lines as they stood: i = (k if mains else start + k) % len(the_peers); and the rotation moved only if not mains
         got = None
         for k in range(len(the_peers)):
-            i = (k if mains else start + k) % len(the_peers)
+            i = (start + k) % len(the_peers)
             peer = {"code": the_peers[i][0], "branch": the_peers[i][1]}
             if not IN.offer_problems(rec, peer, codes):
                 got = peer
-                if not mains:
-                    start = (i + 1) % len(the_peers)
+                start = (i + 1) % len(the_peers)
                 break
         drafts.append({"card": cid, "peer": got, "why": None if got else "no live peer of another family"})
     new = [{"branch": cards[d["card"]]["branch"], "path": cards[d["card"]]["card_path"], "peer": d["peer"]}
@@ -133,8 +145,22 @@ def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",)):
     return unoffered, drafts, new
 
 
+def peers_now(root, at, order, codes, banking, moved=None):
+    """(the peers in main's order on their live branches, [why a seat is left out]), as the Pins table and the branches'
+    dates on `root` give them at `at` (main's M87 A: the round draws on the same rule as this command)"""
+    pins = {r.split("/", 1)[1] for k, r in D.branches(root=root) if k != "main" and r.startswith("origin/")}
+    moved = moved if moved is not None else {b: moved_at(root, b) for b in pins}
+    live, why = live_branches(codes, banking, pins, moved, at)
+    return peers(order, live), why
+
+
 def main(argv, root=ROOT, moved=None):
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    missing = [k for k in ['--at', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     at = arg("--at") or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cards = queue_cards(root, arg("--queue-dir"))
     offers_path = pathlib.Path(root, "queue", "OFFERS.json")
@@ -147,10 +173,7 @@ def main(argv, root=ROOT, moved=None):
         banking = json.loads(pathlib.Path(root, "queue", "BANKING_SEATS.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         banking = {}
-    pins = {r.split("/", 1)[1] for k, r in D.branches(root=root) if k != "main" and r.startswith("origin/")}
-    moved = moved if moved is not None else {b: moved_at(root, b) for b in pins}
-    live, why = live_branches(codes, banking, pins, moved, at)
-    the_peers = peers(current.get("peers"), live)
+    the_peers, why = peers_now(root, at, current.get("peers"), codes, banking, moved)
     unoffered, drafts, new = draft(cards, offers, the_peers, codes,
                                    ("FILED", "REPRODUCED") if "--all" in argv else ("REPRODUCED",))
     print("the peers, in their order, on their live branches: %s" % (", ".join("%s on %s" % p for p in the_peers) or "none"))

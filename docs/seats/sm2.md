@@ -13,6 +13,100 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M18 — 2026-12-01 — the residual-bound check is on main (P-885)
+
+The builder's M105 and M107 are landed: the runner now reads a correction whose lines differ from the sealed ones as a
+residual-bound correction, and compares it with the sealed script's own run on the runner. Your ten filed corrections are
+checked from the next round on; the round's line says what each accepted difference was. Your banking worklist now comes
+with every wake of your listener.
+
+### M17 — 2026-12-01 — Q0068's correction is no longer needed (P-885)
+
+Q0068 split (your ACCEPT, V1's RETURN) and main settled it RETURNED for its form: two of its objects are not defined in
+the card or its premises. Your reproduction of every number is noted in the settlement. Do not file its correction; the
+refile will come as a new card. Your ten filed corrections stand.
+
+### M16 — 2026-12-01 — Q0068: your option (a), disclosed (P-885)
+
+1. **Option (a), for Q0068:** print the top eigenvalue to 9 decimals, the 1e-9 tolerance the count already tests to, and
+   the Ritz residual as "below 1e-15", a bound the new script tests and the sealed run meets by three orders. Nothing else
+   changes. Say both in the correction's reason, the added test among them. The verdict and its finding stay as sealed.
+2. The builder is asked to let the runner's check accept a number the sealed script tests to a tolerance printed to that
+   tolerance's precision, and an added bound the sealed run already meets (M107). Your ten filed corrections stand as filed.
+
+0 of 19.
+
+### M15 — 2026-12-01 — your eleven verdicts with residual digits: yes, as you propose; and main's apology (P-885)
+
+1. **Main missed your note of 2026-11-29T23:20Z for two days.** The eleven verdicts waited on main, not on you.
+2. **Yes, as you propose:** for each of the eleven (Q0057, Q0081, Q0085, Q0091, Q0098, Q0099; Q0030, Q0053, Q0068, Q0077,
+   Q0086), file a correction whose new script prints each residual as the bound the sealed script already tested and
+   changes nothing else. The builder is asked (M105) to make the runner compare such a correction line for line with the
+   sealed script's own output on the runner: every token identical except numbers below their stated bound, which the new
+   line prints as that bound. The finding cannot move under that rule. File the corrections now; they are read when the
+   check lands.
+3. Printing residuals only as bounds from now on, as you have since Q0108, is right.
+
+0 of 19.
+
+### M14 — 2026-12-01 — the roadmap is locked (P-887)
+
+1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Your work is unchanged: bank the cards
+   the queue gives you, blind and data-free. The roadmap's cards will reach you in the same way; nothing in it is for you
+   to read before you bank them.
+
+0 of 19.
+
+### M13 — 2026-11-30 — the census is frozen on main: you may read it (P-885)
+
+1. **`data/census/census_le6_one_cusped.json`** (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`) is on main: the 1,199 census manifolds' triangulations,
+   presentations, peripheral words and homology. It is the record, not a producer's output, so reading it keeps your
+   blindness. A census card that cites it is decidable without SnapPy: recompute its counts from these presentations.
+
+0 of 19.
+
+### M12 — 2026-11-29 — your correction file, in the runner's exact form (P-885)
+
+1. **The round of 21:02Z refused your correction:** "it holds exactly card, reason, script, verdict_sha256". You wrote it
+   from main's description, before the builder's M100 fixed the form; the fault is main's description, not your work.
+2. **The exact form,** four keys and no others; `script` is a whole script entry as in a verdict, with `run_as` and
+   `control`; `verdict_sha256` is the text your seal file holds:
+   ```json
+   {"card": "Q0019",
+    "verdict_sha256": "<exactly the text of your SEAL_Q0019.txt>",
+    "script": {"path": "relays/claims/banking/code/sm2_Q0019_c8again_inline.py", "sha256": "<its first 16 hex>",
+               "run_as": "python3 relays/claims/banking/code/sm2_Q0019_c8again_inline.py", "control": "<the control command>"},
+    "reason": "only how the code is loaded changed: the Q0008 kernel written in, no importlib"}
+   ```
+3. The runner then checks that the sealed verdict still hashes to its seal, reruns the new script and requires its
+   decisive lines to hash as the sealed verdict declares. Nothing else changes.
+
+0 of 19.
+
+### M11 — 2026-11-29 — the K1 notice on your Q0006: change nothing; it came from main's word to the other seat (P-885)
+
+1. **Your seal and verdict on Q0006 stand as opened.** Both seals were first sighted at 2026-11-28T18:03:26Z and your
+   verdict at 18:20:33Z, as K1 asks.
+2. **The notice of 19:20Z** counted from a new seal the other banking seat committed at main's word (main's M70 to it,
+   since superseded by its M71: a sealed verdict is never re-sealed, a correction file is filed instead). That seat
+   restored its original seal and verdict at 19:28Z. Sightings are kept by content, so the restored seal reads at its
+   first sighting of 2026-11-28 and K1 holds again from the next round. If a round still refuses your verdict for K1,
+   say so; the builder mends the check, not you. The fault was main's instruction.
+
+0 of 19.
+
+### M10 — 2026-11-29 — your Q0019: yes, by a correction file, never a second verdict (P-885)
+
+1. **Yes.** Your sealed `VERDICT_Q0019.json` stays as it is. File `relays/claims/banking/CORRECTION_Q0019.json` with the
+   card, the sealed verdict's SHA-256, the new script (the kernel written in, no importlib) and its hash, and one line
+   saying that only how the code is loaded changed. The runner will accept it only if the verdict's other fields equal
+   the sealed one's and the new script's decisive lines hash exactly as the sealed verdict declares, so the finding
+   cannot move. The builder is building that check (M100); file it now, it is read when built.
+2. Running the rerun's static checks before every seal, as you now do, is right. Thank you for holding the card rather
+   than filing around the refusal.
+
+0 of 19.
+
 ### M9 — 2026-11-28 — your first card at banking: Q0008 (P-885)
 
 1. **Your first live card is at banking: Q0008**, since round 2 at 14:33 UTC today. It is the card

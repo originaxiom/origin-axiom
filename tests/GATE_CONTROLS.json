@@ -35,6 +35,8 @@
  "review-actions": "tests/test_b844_review_gate.py::test_the_gate_passes_and_can_still_fail",
  "review-core": "tests/test_b1461_governance_delta.py::test_review_core_fails_on_an_entry_without_its_three_lines",
  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
+ "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
+ "lock-own-modules": "tests/test_lock_own_modules.py::test_the_gate_and_the_command_fail_on_it",
  "seal-digests": "tests/test_gate_failing_paths.py::test_seal_digests_fails_on_a_digest_that_does_not_recompute",
  "seal-ledger-current": "tests/test_seal_immutable.py::test_pv6_a_ledger_row_changed_by_hand_is_refused",
  "seal-provenance": "tests/test_gate_failing_paths.py::test_seal_provenance_fails_on_a_new_seal_without_the_two_halves",

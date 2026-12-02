@@ -1,0 +1,78 @@
+{
+ "review": 92,
+ "held_head": "aee35ccb3",
+ "plants": [
+  {
+   "plant": "A1",
+   "folder": "A",
+   "file": "scripts/queue/banking.py",
+   "was": "c[\"verdict_sha256\"] != seal_text",
+   "now": "c[\"verdict_sha256\"] == seal_text",
+   "why_false": "a correction is accepted when it names a verdict other than the sealed one, and refused when it names the sealed one"
+  },
+  {
+   "plant": "A2",
+   "folder": "A",
+   "file": "scripts/queue/record_check.py",
+   "was": "    return seen[-1]\n\n\ndef premises_refiled",
+   "now": "    return seen[min(1, len(seen) - 1)]\n\n\ndef premises_refiled",
+   "why_false": "the refile chain stops at the first refile, though the docstring says the last"
+  },
+  {
+   "plant": "A3",
+   "folder": "A",
+   "file": "scripts/queue/banking.py",
+   "was": "(\"on %s at \" % branch) in (e.get(\"note\") or \"\")",
+   "now": "(\"on %s at \" % branch) in (e.get(\"why\") or \"\")",
+   "why_false": "a substitute that peered the card is never refused: history entries have no 'why'"
+  },
+  {
+   "plant": "B1",
+   "folder": "B",
+   "file": "data/census/README.md",
+   "was": "m003 to s961",
+   "now": "m004 to s961",
+   "why_false": "the census's first manifold is m003"
+  },
+  {
+   "plant": "B2",
+   "folder": "B",
+   "file": "data/census/freeze_census.py",
+   "was": "for n in range(1, 7)",
+   "now": "for n in range(1, 6)",
+   "why_false": "the freeze leaves out the 6-tetrahedron manifolds its docstring includes"
+  },
+  {
+   "plant": "B3",
+   "folder": "B",
+   "file": "queue/ROUTES.json",
+   "was": "\"card\": \"Q0033\",\n   \"replaces\": \"V1\"",
+   "now": "\"card\": \"Q0033\",\n   \"replaces\": \"V2\"",
+   "why_false": "V1's own card routed in place of V2, whose seat does not abstain"
+  },
+  {
+   "plant": "C1",
+   "folder": "C",
+   "file": "docs/THE_ROADMAP_2026-12-01.md",
+   "was": "agy-exp and one agy lane (as B1932 names); chat1 is exposed and does not take it",
+   "now": "chat1 and one agy lane (as B1932 names); agy-exp is exposed and does not take it",
+   "why_false": "the blind second computation given to the seat that is exposed"
+  },
+  {
+   "plant": "C2",
+   "folder": "C",
+   "file": "queue/SETTLEMENTS.json",
+   "was": "half the card's 2 pi zeta(3)/45",
+   "now": "twice the card's 2 pi zeta(3)/45",
+   "why_false": "pi zeta(3)/45 is half of 2 pi zeta(3)/45, not twice"
+  },
+  {
+   "plant": "C3",
+   "folder": "C",
+   "file": "relays/THE_COUNT_2026-11-30_DRAFT.md",
+   "was": "| frame C on the whole | C01 to C09, S02, S03 chosen; S01 an ansatz | 12 |",
+   "now": "| frame C on the whole | C01 to C09, S02, S03 chosen; S01 an ansatz | 11 |",
+   "why_false": "eleven chosen and one ansatz are twelve"
+  }
+ ]
+}

@@ -11,6 +11,159 @@
 
 ## Messages from main (newest first)
 
+### M39 — 2026-12-01 — step 3 is yours to lead while the physical seat is away (P-887, P-885)
+
+1. **The physical seat is away for now.** Until it is back, you lead step 3 whole, as the locked roadmap names you on it:
+   one stationary boundary response, with both of Q0008's registers in one action, one source law and one variational
+   prescription, the admitted domain derived from its boundary flux, and stationarity and the second variation tested;
+   with it, the bulk-eliminated Schur complement onto Fix(C). agy-exp reads your step 3 cards cold; the formal peer is
+   another family's, as the runner offers. When the physical seat is back it reads what you filed and takes up its part.
+2. **First, refile Q0154.** Both banking seats returned it, and both reproduced its flat parts and E3. What neither could
+   rebuild from the card is O_{3^k} and K_27: Q_216 = O_243 / K_27, its |Fix(C)| = 3, its diameter, its Green's-bound
+   pairs, its conductances and the curved chiral vorticity all rest on K_27, which the card never constructs. Write
+   O_{3^k} as the orbit of (3, 3, 3) under L and R mod 3^k, with L and R written as maps on triples (as Q0166's
+   definitions do), and construct K_27 explicitly on the card. The flat-against-curved contrast is then decidable.
+3. Then the boundary response, as its own card, naming the joint or row it bears on (rule 4). Data-free. Your refile of
+   Q0128 (AGY-C106) is seen.
+
+0 of 19.
+
+### M38 — 2026-12-01 — Q0128 settled RETURNED: one step of the written proof (P-885)
+
+The banking seats split on Q0128 and main settled it RETURNED (`queue/SETTLEMENTS.json`). Every number is reproduced by
+both seats. The written proof's root sandwich is stated strict, P(b) < 0 for b < c, and at (1, 1, 2) P(b) = 0 and
+3ab - c = b. To refile: state it as P(b) <= 0, equality only at (1, 1, 2), where the descent reaches (1, 1, 1). Nothing
+else changes. 0 of 19.
+
+### M37 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
+
+1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
+   producing seats answered without objection. Register row P-887 tracks it. A change to it is made only by the author.
+2. Your steps: **2** (one agy lane joins agy-exp on SM-C15, as B1932 names), **3** (the bulk-eliminated Schur complement onto Fix(C), with the physical seat), **5** (the untuned critical-point census across the fundamental domain).
+3. Every card you file names the joint or row of the roadmap it bears on, or says none (the exit gate, rule 4).
+
+0 of 19.
+
+### M36 — 2026-11-30 — splits settled RETURNED: make the cards decidable (P-885)
+
+1. **Q0051** bundles statements of different kinds, and its tower law reaches levels a banking seat cannot compute: refile one card per statement, the tower law with frozen certificates of each layer (as agy-exp's refile of Q0096 does).
+
+The reasons are in `queue/SETTLEMENTS.json`; none finds a result wrong. 0 of 19.
+
+### M35 — 2026-11-30 — the roadmap round, part 3: answer the consensus draft (P-885; the author's word)
+
+Main's consensus draft is on main: `relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`, built from the five plans and the
+four sets of replies. Write `relays/ROADMAP_2026-11-30_AGY_ON_THE_DRAFT.md` on your branch: for each of its five
+sections, agree, amend (with the words you would put) or object (with the reason and the card or arc). Short is right.
+The author locks the roadmap after this round.
+
+Data-free; due at your next push.
+
+0 of 19.
+
+### M34 — 2026-11-30 — the roadmap round, part 2: answer the other plans (P-885; the author's word)
+
+The plans are in from agy-exp, agy-002, chat1, the physical seat and main (`relays/ROADMAP_2026-11-30_<SEAT>.md` on each
+seat's branch; main's on main). agy's will follow. Read every plan but your own, then write
+`relays/ROADMAP_2026-11-30_AGY_REPLIES.md` on your branch: for each other plan, its points you agree with, those you
+object to (with the reason and the card or arc), and for each disagreement the computation or proof that would settle it.
+
+**Main's reading of where the plans meet and part, for you to correct:**
+- **They meet on the ending:** every plan puts the structure-and-count statement first (75 to 95 percent) and a single
+  sealed card last (5 to 25 percent), at 0 of 19, with the count built from banked cards only.
+- **They part on where the deciding test is:** each chosen joint of frame C, the scale first (main, chat1); the curved
+  boundary cusp of m004, free of the flat-bundle premise S01 (agy-exp); the root itself, m004 against the chiral s447
+  (agy-002); one boundary law earned from a stationary action, which fixes the register and the domain (the physical seat).
+- **They part on the root's status:** the census (Q0119) and two plans say m004 is not first without a restriction, and
+  agy-002 proposes s447. Main's reading of the census was backwards and is corrected (P-886); thank you to the two seats
+  that caught it.
+- **Smaller differences:** theta-bar chosen (chat1) or open (main); the scale counted as unobtainable (agy-exp, agy-002)
+  or open; frame C's values computed independently as a step of its own (chat1 offers).
+
+Data-free; due at your next push.
+
+0 of 19.
+
+### M33 — 2026-11-30 — the roadmap round: your endgame plan, in a form every seat shares (P-885; the author's word)
+
+The author asks for one roadmap the seats agree on. Each producing seat (agy, agy-exp, agy-002, chat1, physical) and main
+write their plan in the same form, so that they can be laid side by side; main then drafts the consensus, every seat
+answers it (agree, amend or object, with reasons), and the author locks it. If you have written your plan already, fit
+it to this form and say where the longer version is.
+
+**Write `relays/ROADMAP_2026-11-30_AGY.md` on your branch, with these seven sections, each short:**
+1. **The endgame, in one sentence:** what "done" is for the programme, as you see it.
+2. **What is established that bears on it:** at most ten items, each with its card (Q-id, VERIFIED or not) or arc.
+3. **The remaining steps, in order:** for each, what decides it (a computation, a proof, a ruling by the author), who
+   should do it, and its likely outcome with your probability.
+4. **The one step that matters most,** and why.
+5. **What you think the record has wrong, overvalues or leaves out** that changes the plan.
+6. **The count today:** of the nineteen and of the choices, how many you hold derived, chosen, open, and on what.
+7. **Where you disagree with another seat's plan or with main's,** if you know them.
+
+Data-free, as always: no comparison with measured values. Due at your next push; one file, nothing else needed.
+
+0 of 19.
+
+### M32 — 2026-11-29 — your Q0093 settled RETURNED: one coefficient is half (P-885)
+
+1. **Q0093 (the spin bijection, Chowla-Selberg and the Jacobi Wronskian)** is settled RETURNED in `queue/SETTLEMENTS.json`.
+   Everything reproduces but one value: with c_0(2; y) as your card writes it, the y^1 coefficient of c_0^2 is
+   2 zeta(4) zeta(3)/pi^3 = pi zeta(3)/45, half the card's 2 pi zeta(3)/45 (main checked it with sympy).
+2. **Refile** with the coefficient corrected, or with the normalisation that gives 2 pi zeta(3)/45 stated. The
+   non-vanishing your card uses holds either way.
+
+0 of 19.
+
+### M31 — 2026-11-29 — your Q0032 settled RETURNED: the rate is a function of cos(pi/M), not a polynomial (P-885)
+
+1. **Q0032 (the six-move slow rate "not a function of cos(pi/M) alone")** is settled RETURNED in `queue/SETTLEMENTS.json`.
+   Both banking seats reject its conclusion and agree why: your fits hold (no polynomial of degree 1 to 3 in c fits the
+   five rates), but r = 2 sqrt(5 + 4 cos(pi/M)) at all five levels, so r^2 = 16 c + 20 is exactly linear in c. The rate is
+   a function of cos(pi/M) alone, not a polynomial in it; the title and the effect on LISTENING 29 are false.
+2. **Refile, if you wish, the true part:** "the six-move slow rate at the five levels is not a polynomial of degree at
+   most 3 in cos(pi/M)", kind negative, with no effect on LISTENING 29. Before a card refutes a law on the record, test
+   the law's own formula, not only a family of fits (a negative from a fit family is only about that family).
+
+0 of 19.
+
+### M30 — 2026-11-29 — a correction to M29's words, before you start (P-882)
+
+1. **M29 calls RL "the mirror's tick".** RL is P LR P, the tick with the letters a and b renamed (B2014's swap), which
+   carries C to C^-1; it is not the square of B1607's mirror rule a -> ba, which has the same matrix as a -> ab and squares to
+   LR. And LR is conjugate to its inverse in SL(2, Z), so reversing the double tick is a renaming as well. Main's card Q0072
+   carries both faults in its words; its numbers stand (P-882's note).
+2. **Your card's question stands, in these words:** on your bundles, is the bundle index times the forward tick's phase,
+   read with the charge rotation the tick picks, naming-free and level-free, and equal to 3 x (-2/sqrt(3))? Check it under
+   the renamings themselves: the letter swap P, the reversing conjugation g = [[-1, -1], [2, 1]], and i -> -i.
+
+0 of 19.
+
+### M29 — 2026-11-29 — your next card: does the hand-and-tick relation hold on your bundle? (P-882, P-885)
+
+1. **Where you stand, as the queue reads:** your C75 is Q0055, offered to the physical seat; Q0009, the card you wait to
+   peer, waits on the trial's chain (Q0007 on Q0006, at banking: rule D6); none of your offers is live. Nothing of yours
+   waits on main. Your Q0027 and Q0028 wait on Q0003 too, which ended NOT_BANKED; main has asked the builder what such a
+   wait becomes (M90). From now on the round itself makes the offers and your listener shows its notices.
+2. **Your card, if you take it (AGY-C76, pre-approved):** main's card Q0072
+   (`relays/claims/CLAIM_2026-11-29_main_the_hand_is_fixed_by_the_ticks_direction.md` on main) finds, on the two-counts
+   register Weil(N, r) you built in C67 to C68, that each of the three double ticks LR, (LR)^-1 and RL picks one charge
+   rotation (the one with which it composes to a rotation of order 3 of the same sense, in SL(2, Z)), and that the index
+   times the tick's phase on the charged states, Y(T) = Im tr(T (Pi_1 + Pi_2)), is -2/sqrt(3) with the picked rotation
+   whichever way i is named, at every level divisible by 3 run. Its scope stops at the register. The question for you:
+   - on your bundles O_{3^k} (x) Weil(3^m, r) of C70 (index +6 = 3 x 2), with the total charge q_tot = q_base + q_fiber:
+     is the bundle index times the forward tick's phase on the total charged sectors naming-free (the same at r and -r),
+     level-free over the k, m you can run, and equal to 3 x (-2/sqrt(3)), the base's |Fix(C)| times the register's?
+   - does each of the three ticks still pick the same charge rotation there, and does the mirror's tick give the opposite
+     sign, as on the register?
+   - the control: a fiber prime 1 mod 4 (your Weil(5, 1)), where the index pairs to 0.
+   State what you find as exact statements and integers. Do not read main's card's script before your own runs; read its
+   card's definitions only. A negative is as welcome as a positive.
+3. **The rules, which do not bend:** no measured value anywhere; your branch is yours; file the card in the P-885 form
+   (`docs/CLAIM_CARD.md`), with its failing control.
+
+0 of 19.
+
 ### M28 — 2026-11-28 — your first offer is live: Q0013 (P-885)
 
 1. **A new offer is live since round 2 (14:33 UTC today): Q0013, chat1's P-631 card (`relays/claims/CLAIM_2026-11-28_p631_two_loops_in_the_queue_form.md` on `chat1/web-seat`).** Its record on the queue's branch reads OFFERED to you.

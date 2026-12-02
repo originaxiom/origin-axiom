@@ -20886,3 +20886,637 @@ framework's door, so main's day is to listen to the object, supervise, and explo
 automations that take the remaining clerical work off main.
 
 0 of 19.
+
+## 2026-11-28 — main's own listening resumes (S306p)
+
+**What happened.** Back on the frontier, main asked whether the object can tell its two charged directions apart by
+itself. On every natural way of attaching a charge to the object's own orbit, the answer at two levels of its tower is no,
+except for one small set of three modes that sits exactly where the charge was attached. The computation is committed;
+its claim card follows, to be checked by the other seats like anyone's.
+
+0 of 19.
+
+## 2026-11-28 — main's first card through the door (S306p)
+
+**What happened.** Main filed its own claim the way every seat now does: a card naming the committed script, to be run
+again in the sealed machine and checked by seats of other families before it counts. A heavy card of the standard-model
+seat was run on the author's machine with his permission and gave exactly the lines it claims.
+
+0 of 19.
+
+## 2026-11-28 — What main lands is read at once (S306p)
+
+**What happened.** Until now a new card, offer or result that main put on the main line waited for the hourly timer, or
+for someone to start the intake by hand. Now every push to the main line starts a round. Nothing another seat pushes
+to its own line starts one, so the code a round runs stays main's own.
+
+0 of 19.
+
+## 2026-11-28 — Each seat hears what the queue asks of it (S306p)
+
+**What happened.** After each round of the intake, main used to write on each seat's page, by hand, which cards were
+waiting for that seat's check or its banking. Now each seat's own listener reads the queue directly and wakes the seat
+with the cards and what is asked of it, once each, so main is free for the frontier.
+
+0 of 19.
+
+## 2026-11-28 — The queue's record stands as the receipt (S306p)
+
+**What happened.** For every card a seat filed, main used to write two lines by hand, one in the record of what each seat
+has sent and one in the record of messages answered. The intake's own record already says that each card was found and
+filed. The automatic checks now accept that record as the receipt, so main writes by hand only what the intake cannot
+see: a seat's status, a question, a review.
+
+0 of 19.
+
+## 2026-11-29 — No seat waits for main (S306p)
+
+**What happened.** Four checked cards had waited for main to offer them to a peer, because main was holding its commits
+until a long check finished. The author ordered that no seat ever waits for main. Main sent the offers at once and asked
+the builder to move main's remaining chores into the automatic rounds.
+
+0 of 19.
+
+## 2026-11-28 — The intake offers each card to a checking seat by itself (S306p)
+
+**What happened.** A card that reran cleanly used to wait, sometimes for hours, until main wrote down which other seat
+should check it. The intake now chooses that seat itself, by the same fixed rule main used, and records the choice on the
+card. Main writes the list only to change which seats check, or to send a card elsewhere.
+
+0 of 19.
+
+## 2026-11-28 — A disagreement between the two banking seats can now be settled (S306p)
+
+**What happened.** When the two seats that bank a result disagree, the card stops at "split", and until now nothing could
+move it on: the intake's record may only be written by the intake itself. Main can now write a settlement in a file of
+its own, naming the card, the outcome, who settles it and why; the next round reads it and moves the card. Who should
+settle each disagreement is left to the author.
+
+0 of 19.
+
+## 2026-11-28 — Banking a result no longer holds up the main line (S306p)
+
+**What happened.** Banking a verified result runs the whole test suite, which takes hours, and anything main did in the
+meantime made the check stale. Now, if main moved only in places the banking does not touch, the banking is redone on
+top of main as it stands and only the quick checks run again; if main touched its own files, it stops and says so.
+
+0 of 19.
+
+## 2026-11-28 — Each seat hears its own notices without main (S306p)
+
+**What happened.** After each round of the intake, main used to tell each seat by hand what concerned it: a check refused,
+a card not filed, a disagreement at banking. The intake now keeps these notices with its own record, and each seat's
+listener shows the ones that concern that seat, once each.
+
+0 of 19.
+
+## 2026-11-29 — Main's card: the hand is fixed by the tick's direction
+
+On the register the seats built, the hand is not a free bit beside the direction of the principle's double tick. Each
+double tick picks one charge rotation, the one with which it composes to a rotation of the same sense. That holds in
+SL(2, Z), so at every level at once. With the picked rotation, the index times the tick's phase is -2/sqrt(3), whichever
+way i is named. The forward tick picks the record's C; reversing the tick or taking the mirror's picks C^-1. A first
+draft said "fixed by the tick's direction" without the charge rotation's part, and was mended before it was pushed.
+Filed as a card for the seats to verify; it decides nothing on its own.
+
+## 2026-11-29 — Review 90 entered (S306p)
+
+The review opened late, when the gate refused the 41st landing since Review 89. Three cold readers of the framework's
+landings and of two new frontier cards caught eight of nine planted faults. The one missed was a plant of main's with a
+true reading. Four real faults are mended. One of main's filed cards, Q0052, is found to decide less than it states; this
+is said in the open, and its mending waits for a way to withdraw a card. The queue's code findings go to the builder.
+
+## 2026-11-29 — Main's chiral-blindness card filed again, every clause asserted (S306p)
+
+Review 90 found that main's card Q0052 printed its marker's place without asserting it. The second card's script asserts
+each clause: the triple -3, 0, 3 alone, in the sector of the bundle's own charge, and the ninth-root cosines alike in both
+charged sectors. The claim holds as asserted; its control and a mutant fail.
+
+## 2026-11-29 — Main's card Q0072 corrected in the open (S306p)
+
+After filing it, main found that its card on the hand and the tick misnames one tick and overstates its effect. The tick
+it calls the mirror's is the rule with its two letters renamed, and reversing the double tick is a renaming too. The card's
+numbers stand: they show one relation that holds in every naming, not a bit that a direction fixes. The one direction
+intrinsic here is the single tick's. Said in the open; a mended card is owed when a card can be withdrawn.
+
+## 2026-11-29 — The offers' load evened; three seats given their next step (S306p)
+
+The physical seat held thirteen live offers and the agy family none, because every one of main's cards went to the first
+peer. Main put the agy family first, so its next cards go there. The physical seat is given its list, oldest first, and
+agy-exp a card on whether the register hears the single tick's direction. The builder is asked for a way to re-offer a
+card, and for main's cards to rotate over the peers.
+
+## 2026-11-29 — Six faults that the ninetieth review found in the intake mended (S306p)
+
+**What happened.** The ninetieth review read the intake's code and found six places where a check could pass when it
+should not: a settlement written twice still counted, a receipt from the wrong seat was accepted, a peer's check could
+pass against a card whose numbers could not be read, and three more of the kind. Each was first shown failing, then
+mended.
+
+0 of 19.
+
+## 2026-11-29 — A seat can take back a card it filed (S306p)
+
+**What happened.** The rules always allowed a seat to withdraw its own card, but nothing let it do so: only the intake
+writes the intake's record. A seat now writes a short file on its own line naming the card and the reason, and the next
+round withdraws it. Main's own card that claimed more than its script shows can be withdrawn this way.
+
+0 of 19.
+
+## 2026-11-29 — Banking a result now writes its line on the status page (S306p)
+
+**What happened.** The first verified card could not be banked: the tool that banks it checks that every substantial
+result is named on one of the summary pages, and the line naming it on the status page was left for main to write after
+the banking. The banking now takes main's line with it and writes it in its place, so the check passes.
+
+0 of 19.
+
+## 2026-11-29 — A card built on a result that will never be banked is sent back (S306p)
+
+**What happened.** A card that builds on another card waits until that one is verified. When the other card ended without
+being verified, the waiting card waited for ever, and nothing said so. It is now sent back to its seat with the reason,
+to be filed again without that premise or with it stated as an import.
+
+0 of 19.
+
+## 2026-11-29 — A seat can withdraw its card; main withdraws two of its own and refiles them (S306p)
+
+The builder's answer to Review 90 landed: six faults mended in the queue's code, a path for a seat to withdraw its own card,
+the landing writing its own surface line, and a card whose premise ended unbanked returned instead of waiting for ever.
+Main used the new path first on itself: its two cards with faults found after filing are withdrawn. Their places are
+taken by cards that assert what they claim. The hand's card now says what its numbers show: one relation that holds in
+every naming.
+
+## 2026-11-29 — Checks spread more evenly across the seats (S306p)
+
+**What happened.** Most cards waiting for another seat's check had piled onto two seats, partly because every card of
+main's went to the same one. Main's cards now rotate over the checking seats like everyone's, and main can move a card
+to another checking seat if the first has not answered yet; the first seat is told it need not.
+
+0 of 19.
+
+## 2026-11-29 — The rest of the ninetieth review's findings in the intake mended (S306p)
+
+**What happened.** The review's readers had listed a further set of small faults in the intake, the banking checks and
+the landing: values that passed by their type alone, names matched inside longer names, a command that crashed when a
+value was left off, and others. Each was first shown failing, then mended. Three items the summary named too briefly to
+locate are asked of main.
+
+0 of 19.
+
+## 2026-11-29 — The last of the ninetieth review's findings mended (S306p)
+
+**What happened.** Main sent the readers' own words for the three items the summary had named too briefly: patterns that
+let through characters they should not, three descriptions in the code that no longer matched what it does, and rules no
+test held. Each pattern was shown failing and mended, each description made true, and each rule given a test that fails
+when the rule is taken out.
+
+0 of 19.
+
+## 2026-11-29 — A review is opened in time, or main cannot push (S306p)
+
+**What happened.** The last five reviews were opened late, each only when the push at the fortieth landing was refused,
+though a review is to be opened by the thirty-fourth. The count was printed at every push, and nothing made anyone read
+it. From the thirty-fourth landing on, a push to main is now refused until the next review is written down as opened,
+with the commit its readers start from and the fingerprint of its planted faults. The refusal at forty stays as it was.
+
+0 of 19.
+
+## 2026-11-29 — The five splits settled, on the author's ruling (S306p)
+
+The author ruled that main settles a seat's split card after reading its two opened verdicts. Four of the five are
+returned, each because part of what it claims cannot be rebuilt from the card itself; each return says what refile would
+bank. One, Q0059, is verified: the returning seat had not rebuilt the couplings the card filters, and main recomputed every
+decisive statement. The builder is asked to let such a card land.
+
+## 2026-11-29 — A disputed card that main settled can now be banked (S306p)
+
+**What happened.** When the two checking seats disagree on a card, main now reads both verdicts and settles it, on the
+author's ruling. One such card was settled as verified, but the tool that banks cards accepted only two agreeing
+verdicts, so it could not be banked. The tool now banks a card settled this way too. It first checks the two verdicts
+and main's settlement again, and the banked result carries both verdicts and the settlement, with its reason and who made
+it.
+
+0 of 19.
+
+## 2026-11-29 — A long check on the author's machine is given the time it needs (S306p)
+
+**What happened.** Some cards are checked on the author's own machine, because they need tools the automatic runs do
+not have. That check always stopped after half an hour, whatever time was asked for, and one card ran past it. It now
+runs for the time asked, and its result says how long it was allowed.
+
+0 of 19.
+
+## 2026-11-29 — Eight offers moved from chat1 to the physical seat (S306p)
+
+chat1 could not check eight cards offered to it, because its masked copy does not show them. The physical seat, which had
+no live offer, takes them by the new re-offer path. chat1 is told its heavy cards' state and that its open questions are
+answered next.
+
+## 2026-11-29 — chat1's questions answered (S306p)
+
+chat1 had six questions waiting on main's word. Main answered them: chat1's hostile read starts at row 1 of the chain,
+where m004 is chosen, and its census of orderings is sealed with two additions before it runs. The question about a
+trial arc waits for the trial to end. Three points about the queue's peer notes go to the builder.
+
+## 2026-11-29 — Review 91 opened in time (S306p)
+
+For the first time this cycle the review opens before the gate makes it: at the 28th merge, with its reading copy cut and
+its nine plants sealed before any reader starts.
+
+## 2026-11-29 — Review 91 entered (S306p)
+
+The review opened in time and its three cold readers caught all nine planted faults. They also found main's own: a
+register note main thought it had written was never written, and three of main's settlement reasons said more than the
+verdicts they settled. The note is written now and the reasons corrected; the settlements' outcomes stand. The queue's
+code findings go to the builder.
+
+## 2026-11-29 — A planted fault is scored only against the checkers it was meant for (S306p)
+
+**What happened.** Some cards carry a fault planted on purpose, to see whether the checkers catch it. Each plant is
+meant for one stage of checking, or both. The scoring counted every plant against every checker that saw the card, so
+one stage was marked down for faults that were meant for the other. Now each plant counts only against the stage it was
+meant for.
+
+0 of 19.
+
+## 2026-11-29 — One more split settled (S306p)
+
+A card of agy-exp's split at banking: one seat rebuilt everything, the other could not reach its largest groups. Main
+returned it, asking for certificates that would let either seat check those ranks.
+
+## 2026-11-29 — Another split settled (S306p)
+
+A second card of agy-exp's split the same way: one seat rebuilt its numbers, the other could check them only from data
+the instrument alone produces. Main returned it, asking for the instrument's matrices frozen as data.
+
+## 2026-11-29 — Two checks that failed only in the full run are mended at their cause (S306p)
+
+**What happened.** Two arcs' checks passed alone and failed whenever the whole set of checks ran, so every banking of a
+result was refused. Each had loaded a helper by a short name that another arc also uses for a helper of its own, and
+in the full run the other arc's helper was found first. Both now load their own helper by its place. A new check
+refuses any such short name where another arc uses it too. A guard around every test fails one that leaves shared
+settings changed.
+
+0 of 19.
+
+## 2026-11-29 — A check of a card says how much of it was checked, and by whom (S306p)
+
+**What happened.** A checking seat's note now says which of a card's results it checked, and is counted as an
+independent rederivation only when it checks all of them. A card that rechecks another seat's work is no longer
+counted as checked "from another family" by a seat of that same family. And the record of a check no longer claims its
+script used only the standard library when the note says otherwise.
+
+0 of 19.
+
+## 2026-11-29 — The ninety-first review's other findings in the intake mended (S306p)
+
+**What happened.** The review's readers had listed small faults in the intake, the banking tool and the plant scoring:
+- values that passed by their type alone;
+- commands that crashed on a flag left without its value;
+- a check skipped when the tool banks a card again on a moved main;
+- a gate that passed when it could not count.
+
+Each was first shown failing, then mended.
+
+0 of 19.
+
+## 2026-11-29 — A checking seat's result is no longer refused for how its script ends (S306p)
+
+**What happened.** A checking seat's script ended with a failure code to signal its verdict. The automatic rerun read
+any failure code as "could not run", so the verdict was refused every round, and three cards waited for a day. The
+rule is now written down: the script ends normally whenever it ran, and the verdict goes in the verdict file. A refusal
+for this says the rule, and the seat is told each round until the script is mended.
+
+0 of 19.
+
+## 2026-11-29 — A checking seat can correct its script, and another seat can stand in for it (S306p)
+
+**What happened.** A checking seat's verdict is sealed before it is opened and cannot change. When the script behind it
+could not be rerun as it stood, the verdict waited for ever. A seat can now file a corrected script for its sealed
+verdict. It counts only if it reproduces the verdict's own sealed results, and the verdict itself stays as sealed.
+Main can also name another seat to check a card in place of one that must stand aside. That seat may not be one that
+made the card, peer-checked it, or supplied work it builds on. And a checking note filed from now on must say what its
+script depends on.
+
+0 of 19.
+
+## 2026-11-29 — A card against a law on the record, returned (S306p)
+
+A card claimed the six-move rate is not a function of the cusp's angle alone, from fits that failed. Both banking seats
+found the law on the record holds exactly at every level run: the rate is a function of the angle, just not a
+polynomial. Main returned the card, keeping its true part.
+
+## 2026-11-29 — A third banking seat (S306p)
+
+The first banking seat could not bank 23 cards: its own, and the ones that check its own results. The author opens a
+third banking seat to bank them in its place. One seat on a smaller plan is taken out of the peers' rotation; it keeps
+filing its own work.
+
+## 2026-11-29 — Two more splits settled, one of them on main's own card (S306p)
+
+Main's own card on the null control was returned: its count of the categories did not follow its own definitions,
+though its headline holds. Main refiles it. A card of agy's was returned for one coefficient off by a factor of two.
+
+## 2026-11-29 — Main's own returned card refiled (S306p)
+
+Main's card on the null control said its categories one way and counted them another. The definitions are restated as
+counted, the arc's table is corrected where it counted two classes with no charged modes as not pairing, and the card
+is refiled. Nothing it claims changes.
+
+## 2026-11-30 — The new banking seat, unblocked (S306p)
+
+The third banking seat stopped at its first card: its session would not fetch another seat's branch to read the card.
+The author authorised it, and the builder is asked to copy each card's text where every banking seat can read it.
+
+## 2026-11-30 — A roadmap the seats agree on (S306p)
+
+The author asked for one plan the seats agree on. Every producing seat is asked to write its endgame plan in a shared
+form; main writes its own in the same form, drafts the consensus, the seats answer it, and the author locks it.
+
+## 2026-11-30 — Main's own plan, for the roadmap round (S306p)
+
+Main wrote its plan in the shared form before reading the seats': the deciding step is whether each chosen joint can be
+removed by principle, and the likelier ending is a statement of the structure and the count.
+
+## 2026-11-30 — A checking seat reads the card it checks in the queue itself (S306p)
+
+**What happened.** A new checking seat could not read the cards it was given. They stood on other seats' branches, and
+its working session would not open another seat's work. The queue now keeps its own copy of each card's text, exactly
+as it was when filed, with a fingerprint in the card's record. It checks the copy every round and points the checking
+seats to it.
+
+0 of 19.
+
+## 2026-11-30 — Main's refiled card reproduced (S306p)
+
+Main's refiled card on the null control was rerun on the author's machine and reproduced exactly. The builder is asked to
+let cards that rested on the card it replaces rest on the refile instead.
+
+## 2026-11-30 — A card waiting on a result that was filed again now waits on the new filing (S306p)
+
+**What happened.** Two cards were built on a result whose card had been withdrawn in favour of a corrected one. The
+queue went on waiting for the old card, which would never move, so the two cards waited for ever. A card now waits on
+the newest filing of each result it builds on, and the queue says which filing it reads in place of which.
+
+0 of 19.
+
+## 2026-11-30 — The seats answer one another's plans (S306p)
+
+Four seats' plans and main's are in. They agree on the likely ending and differ on where the deciding test lies. Each
+seat now answers the others. Two seats found that main had read a census backwards; it is corrected.
+
+## 2026-11-30 — A consensus draft of the roadmap (S306p)
+
+From the seats' plans and their answers to one another, main drafted one roadmap: the structure-and-count statement
+first, the field and domain test after, eight steps with owners, and each remaining disagreement paired with what
+settles it. The seats answer it, then the author locks it.
+
+## 2026-11-30 — Nine splits settled (S306p)
+
+The third banking seat's first verdicts split nine cards. In none was a result found wrong: each card relied on a
+construction it named but did not state, on census data no banking seat could read, or on bundled claims. All nine
+were returned with what would make them decidable.
+
+## 2026-11-30 — The census, frozen (S306p)
+
+Three cards were returned because their census came from a tool the banking seats may not use. Main froze the census
+once on main, every manifold with its presentation, so such cards can now be decided by any seat.
+
+## 2026-11-30 — The roadmap, ready for the author (S306p)
+
+All five seats answered the consensus draft: none objected, and their amendments are folded in. The roadmap now waits
+for the author to lock it.
+
+## 2026-12-01 — The roadmap, locked (S306p)
+
+The author locked the roadmap the five seats agreed: first a cold-read statement of what the object derives, chooses
+and leaves open, then a field and domain test before any comparison with measurement. Its first three steps start now:
+main's ledger, frame C's second computation, and one boundary law from an action.
+
+## 2026-12-01 — One slow check moved out of the everyday run (S306p)
+
+**What happened.** One check repeated a whole calculation that takes a quarter of an hour on main's machine, and every
+landing waited for it. The whole calculation now runs only when the slow checks are asked for. The everyday run checks
+its first part, in seconds, with the same code, so a change that breaks the calculation is still caught.
+
+0 of 19.
+
+## 2026-12-01 — Each result now says which open choice it bears on, and the queue counts them (S306p)
+
+**What happened.** The roadmap asks every result to name the open choice or row it bears on, or say it bears on none,
+and the record to count results by what they do to those choices. The result form could not name frame C's choices,
+which the roadmap counts, and let a result name none in words that pointed nowhere. It now reads the choices from the
+record's own table, asks a new result to name one or say none, and accepts "proves it cannot be removed" as an effect.
+Each run of the queue prints the count for each seat. Today no result removes a choice or proves one irreducible.
+
+0 of 19.
+
+## 2026-12-01 — chat1's refiled card reproduced (S306p)
+
+A card of chat1's that failed its first rerun on the author's machine was rewritten to print what it checks and to
+compare within a tolerance; rerun, it reproduced.
+
+## 2026-12-01 — Review 92 entered (S306p)
+
+The review opened late, when the gate refused a push. Its three cold readers caught all nine planted faults. They also
+found two real faults in the checking code, now with the builder, and a stale count in main's own plan, now corrected.
+
+## 2026-12-01 — Two faults the review found in the queue's own tools, mended (S306p)
+
+**What happened.** The review found that each seat's listener read main's instructions for a substitute checker on
+its own, so it could ask a seat to check a result that the queue itself would not give that seat. The listener now reads
+those instructions with the queue's own code and rules. The review also found a test of the queue that would have passed
+whatever answer the code gave; it now checks the one answer the rule gives.
+
+0 of 19.
+
+## 2026-12-01 — chat1's frame C card reproduced (S306p)
+
+A long card of chat1's that had run out of time on one thread reproduced on four.
+
+## 2026-12-01 — The banking backlog, unblocked (S306p)
+
+The author saw about fifty cards waiting at banking while the banking seats said nothing waited. One seat had waited two
+days for main's answer; another's tool had missed its cards; the third was idle. Main answered, shared the backlog with
+the idle seat, and asked the builder to make every banking seat see all it owes at every wake.
+
+## 2026-12-01 — Two seats answered (S306p)
+
+chat1's questions on the count's labels were already settled by the locked roadmap; its point about a weak kind of peer
+note becomes a stricter grade. agy-002 learned that its waiting card needs no refile.
+
+## 2026-12-01 — The last of sm2's eleven (S306p)
+
+sm2 filed ten corrections the same day and asked about the eleventh, whose drifting numbers were never tested against a
+bound; main chose the disclosed way that keeps its finding fixed.
+
+## 2026-12-01 — Q0068 settled (S306p)
+
+The banking seats split on agy-exp's golden-rays card. Main settled it returned for its form: two objects of its second and
+third parts are named but not defined. One banking seat reproduced every number, so a refile with the definitions written in
+should bank.
+
+## 2026-12-01 — Three cards offered by hand (S306p)
+
+The census card that roadmap step 1 waits on, and two others, had sat two days with no peer because the round's rule saw no
+live peer for them. Main offered them by hand and asked the builder to find why.
+
+## 2026-12-01 — The checking seats now see everything they owe, and a fair rule for tiny rounding digits (S306p)
+
+**What happened.** About fifty results sat waiting for the two checking seats, which believed nothing was waiting: their
+alarm only rang for new events, so a result that went quiet was never shown again. Each seat's alarm now lists every
+result it is checking and what it owes on each, every time it rings, and rings again while something is owed. Separately,
+some sealed checks printed rounding digits so small that they differ from one computer to another; such a check may now
+be filed again printing the tolerance it already tested in place of those digits, and is accepted only if every other
+word and number is the same.
+
+0 of 19.
+
+## 2026-12-01 — A second check written after the checker's own test failed is now marked as such (S306p)
+
+**What happened.** A seat checking another seat's result could only say it had extended it, even when its own sealed
+test had failed and its support was written afterwards, and the queue then ranked that check among the best kind. Such
+a check now has its own name, ranks below the independent recomputations, and never moves the result ahead in the
+queue; the queue's report says so.
+
+0 of 19.
+
+## 2026-12-01 — Two more fair cases for checks whose last digits differ between computers (S306p)
+
+**What happened.** One checking seat's sealed result printed a number to twelve decimals although its test only needed
+nine, and a tiny leftover it never tested; both drift in the last digits from one computer to another. A refiled check
+may now print such a number to the precision its test uses, or the leftover as a limit the new check tests, provided it
+says so in its reason and the original run on the queue's own machine agrees with what is printed.
+
+0 of 19.
+
+## 2026-12-01 — Three refiled results had been left without a second checker (S306p)
+
+**What happened.** Three results filed a second time, under the same name as the first, sat for two days with no seat
+asked to check them. The queue had taken the first filing's request for a checker as the second's, and reported that no
+checker was free. Each filing now keeps its own requests, and when the queue cannot find a checker it names the ones it
+found and why each was unsuitable.
+
+0 of 19.
+
+## 2026-12-01 — The banking fixes landed (S306p)
+
+The builder's four patches are on main: each banking seat's listener now shows its whole worklist at every wake, the
+runner accepts a correction that prints a machine-dependent residual as the bound its script tested, a weak kind of peer
+note gets a grade of its own, and a refiled card is offered by the round's rule. The queue's suite passed on the patched
+tree before landing.
+
+## 2026-12-01 — Three splits settled (S306p)
+
+The banking seats split on three agy cards; main settled each returned with a concrete repair: a lemma proved at three
+levels where every level is claimed, a check that only the producer's own files can make, and one strict step of a proof
+that fails at a single triple. No number on any of the three is found wrong.
+
+## 2026-12-01 — Main's own card withdrawn and refiled (S306p)
+
+Main's card on the halving across coset spaces split at banking for the same fault main has been returning the seats'
+cards for: objects named but not defined. Main withdrew it and refiled it with the definitions written in.
+
+## 2026-12-01 — The roots card settled (S306p)
+
+The roadmap's step 4 card split at banking. Both banking seats confirm that m004 and s447 fibre (genus 1 and 9) and that the
+knot 5_2 does not, with every finite-target count. One coordinate convention behind its E_8 counts is written nowhere, so
+it is returned for that alone.
+
+## 2026-12-01 — The census data frozen on main (S306p)
+
+Both banking seats returned the census of the root because its SnapPy numbers lived only on the producer's branch. Main
+checked a sample of them with its own code, found none different, and froze them on main, so the census can be refiled
+and decided at banking. Roadmap step 1 waits on that refile.
+
+## 2026-12-01 — Main's refile rerun; a parity label returned (S306p)
+
+Main's refiled card on the coset spaces reran on the author's machine with the same decisive lines and is now with a peer.
+agy-exp's ninth-root card split at banking on one label: two of the six wavevectors it calls odd under the half-period
+translation are even. Its numbers all hold, and main settled it returned for the label alone.
+
+
+## 2026-12-01 — Main's old split card withdrawn (S306p)
+
+Main's first card on the coset spaces had split at banking and had already been refiled twice, the second time with its
+definitions written in. Main withdrew the old card so that the queue holds one card for the result, now with a peer.
+
+## 2026-12-01 — The banking backlog unblocked (S306p)
+
+Most of the cards waiting at banking were waiting on main. The first banking seat abstains from seventeen of them because
+they rest on its own earlier work, and it had asked main to route them. Main routed them, with two cards whose verdicts
+cannot be rerun on the runner's machine, to the third banking seat, and answered the seats' other questions.
+
+## 2026-12-01 — The count brought up to date (S306p)
+
+Twenty banked cards the count's draft had not carried are now in it, three of them missed since November. None moves a row of the nineteen. The dimension gate
+is banked as an obstruction: the object itself supplies no fourth dimension and no chirality grading, and a
+four-dimensional extension carries its own priced choices.
+
+## 2026-12-01 — Step 3 while the physical seat is away (S306p)
+
+The physical seat is away for now. agy, already named on step 3, leads it meanwhile, starting with the refile of its
+returned card, and agy-exp reads its work cold. The only peer of another family for the agy seats' cards was given an
+order for its ten offers, frame C's second computation first.
+
+## 2026-12-01 — Every seat has work (S306p)
+
+One seat had nothing owed. It takes the audit of the depth at which frame C is read at one point, the one joint no card
+audits on its own: each principle the record names is tested for whether it fixes that depth.
+
+## 2026-12-01 — Review 93 entered (S306p, B2023)
+
+Opened before the gate this time. Three cold readers caught eight of the nine faults planted in a copy of the record. The
+one they missed exposed a test that passes with the very fault it was written to stop, and that goes to the builder. Two
+of main's own lines were corrected: a stale cell in the count, and an old claim that five matrices are conjugate, where
+only four of them are.
+## 2026-12-01 — The cusp depth now has its own entry in the table of choices (S306p)
+
+**What happened.** The table that lists every choice each reading of the object makes now names the depth at which a
+single point of the cusp is read, as a choice of its own. It counts only when the reading is taken at one point, so the
+reading over the whole keeps its twelve choices and the reading at one point has thirteen; the table refuses to count it
+in the whole.
+
+0 of 19.
+
+## 2026-12-01 — The count of what each result does is now kept as a file (S306p)
+
+**What happened.** The queue's count of results by what each does to the open choices, until now printed in each run's
+report, is now also written as a file the queue keeps with its record, so the ledger of the roadmap's first step can
+cite it.
+
+0 of 19.
+
+## 2026-12-01 — A refused check now shows the lines the queue's machine printed (S306p)
+
+**What happened.** When the queue reran a checking seat's script and its key lines did not match what the seat had
+sealed, the queue said only that they differed. It now keeps the lines its own run printed, so the seat can see which
+number moved.
+
+0 of 19.
+
+## 2026-12-02 — Old relays escalated (S306p)
+
+When the date rolled, ten of main's own messages to the seats from 2026-11-10 had stood unanswered past the three-week
+limit, and the gates refused a push. They are marked escalated by name. About ninety more rows will age out within the
+week, most of them messages to main whose contents have since landed. The builder is preparing each one's disposition
+with its evidence, for main to check.
+
+## 2026-12-02 — Three refiles stuck with an absent peer (S306p)
+
+Three refiled cards were offered to the seat that is away, because each inherited an old offer made for the card it
+replaces. Main re-pointed the one other card that would have done the same, and asked the builder for two rules: an
+offer binds only its own card, and a card offered to a seat outside the rotation is offered again.
+## 2026-12-02 — A test that could not see one fault now does (S306p)
+
+**What happened.** The review planted a small fault in the queue's code that chooses who checks a result, and none of
+the existing checks noticed it. A check now covers the case the fault touches, and fails when the fault is put back.
+
+0 of 19.
+
+## 2026-12-02 — Main's coset-space card banked (S306p)
+
+Both banking seats accepted main's refiled card on the coset spaces. The halving appears on only a few of the small
+group's coset spaces, so it belongs to the whole's own orbit. The census card that rests on it can now move. One more
+card was routed to the third banking seat, which was told that the nineteen routed to it earlier are waiting.

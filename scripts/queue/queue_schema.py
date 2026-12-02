@@ -16,8 +16,10 @@ queue's own branch; the landing tool and the gate `queue-schema` read them. A fi
     refiles     the ids of earlier cards this one refiles (a refiled card keeps its history)
     history     the moves, oldest first, each {at, status, by, note}; append-only
 
-THE MOVES. A card moves only along MOVES. The intake's moves (to FILED, REPRODUCED, RETURNED AT INTAKE) are made by
-the runner alone. A card that is returned is not moved back: the seat refiles it, as a new card that names the old one
+THE MOVES. A card moves only along MOVES. [CHANGED 2026-11-29 (Review 90, reader A): the moves the runner alone makes
+are RUNNER_ONLY's: FILED, REPRODUCED, RETURNED_AT_INTAKE, NOT_BANKED, OFFERED, PEERED and AT_BANKING; the banking outcomes
+are the runner's too, from the sealed verdicts; a split is settled by main or, on main's own card, by the author or the
+auditor; WITHDRAWN is the card's own seat's. The sentence as it stood named the first three alone.] A card that is returned is not moved back: the seat refiles it, as a new card that names the old one
 in `refiles`. A refile is a new id so that the old card's history is never rewritten.
 
 THE SEAT CODE (draft § 8). `fam<n>-v<n>[.<n>]-<effort>-<nn>`: a family's number, a version, the effort the author
@@ -60,18 +62,27 @@ MOVES = {
     "SPLIT": ("VERIFIED", "RETURNED", "REFUSED", "WITHDRAWN"),
     "RETURNED_AT_INTAKE": (), "VERIFIED": (), "RETURNED": (), "REFUSED": (), "WITHDRAWN": (), "NOT_BANKED": (),
 }
-RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED")
+# CHANGED 2026-11-29 (Review 90): OFFERED, PEERED and AT_BANKING are the runner's moves too (the round makes the offer,
+# reads the peer's note and sends the card to banking); they were held to the runner only by the branch's ruleset. The
+# line as it stood: RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED")
+RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED", "OFFERED", "PEERED", "AT_BANKING")
 BANKING = ("AT_BANKING", "SPLIT", "VERIFIED", "RETURNED", "REFUSED")
 UNDECIDED_ALLOWED = ("FILED", "RETURNED_AT_INTAKE", "WITHDRAWN")
 MAIN_CODE = "fam1-v1-unset-01"        # main's seat code until the author's identity table exists (main's M57)
 FIELDS = ("id", "seat_code", "branch", "commit", "card_path", "title", "status", "deciding", "heavy", "refiles",
           "history")
 ENTRY_FIELDS = ("at", "status", "by", "note")
+HEX64 = re.compile(r"[0-9a-f]{64}")
+# ADDED 2026-11-30 (main's M101): the SHA-256 of the card's text at its sealed commit, whose copy the runner keeps at
+# queue/claims/<id>.md; optional, since a record is given it by the first round after M101 lands
+OPTIONAL_FIELDS = ("claim_sha256",)
 
-ID = re.compile(r"Q\d{4,}")
-SEAT_CODE = re.compile(r"fam\d{1,2}-v\d{1,2}(?:\.\d{1,2})?-(?:low|medium|high|xhigh|max|unset)-\d{2,3}")
+# CHANGED 2026-11-29 (Review 90, reader A; main's M92): ASCII digits only. In a str pattern \d matches any Unicode digit,
+# so an id of Arabic-Indic digits passed ID, SEAT_CODE and AT. The patterns as they stood used \d.
+ID = re.compile(r"Q[0-9]{4,}")
+SEAT_CODE = re.compile(r"fam[0-9]{1,2}-v[0-9]{1,2}(?:\.[0-9]{1,2})?-(?:low|medium|high|xhigh|max|unset)-[0-9]{2,3}")
 BY_OTHER = ("runner", "main", "author", "auditor")
-AT = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ")
+AT = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z")
 
 
 def at_ok(value):
@@ -86,9 +97,10 @@ def at_ok(value):
 
 
 def branch_ok(value):
-    """a branch's name as discovery records it: no '..' part, no leading '-' or '/', no empty part (A23)"""
+    """a branch's name as discovery records it: no '..' anywhere (as git refuses it), no leading '-' or '/', no empty
+    part (A23). CHANGED 2026-11-29 (Review 90, reader A): '..' was refused only as a whole part, and `a..b` passed"""
     return isinstance(value, str) and bool(BRANCH.fullmatch(value)) and not value.startswith(("-", "/")) \
-        and all(part not in ("", ".", "..") for part in value.split("/"))
+        and ".." not in value and all(part not in ("", ".") for part in value.split("/"))
 COMMIT = re.compile(r"[0-9a-f]{40}")
 BRANCH = re.compile(r"[A-Za-z0-9._/-]+")
 CARD_PATH = re.compile(r"relays/claims/CLAIM_[A-Za-z0-9._-]+\.md")
@@ -113,7 +125,7 @@ def card_problems(card, name=None, vendor_re=None):
         return ["the file is not a table"]
     bad = []
     missing = [f for f in FIELDS if f not in card]
-    extra = sorted(set(card) - set(FIELDS))
+    extra = sorted(set(card) - set(FIELDS) - set(OPTIONAL_FIELDS))
     if missing:
         bad.append("fields missing: %s" % ", ".join(missing))
     if extra:
@@ -125,13 +137,19 @@ def card_problems(card, name=None, vendor_re=None):
     elif name is not None and name != card["id"]:
         bad.append("id %s stands in the file %s.json" % (card["id"], name))
     bad += code_problems(card["seat_code"])
+    if "claim_sha256" in card and (not isinstance(card["claim_sha256"], str) or not HEX64.fullmatch(card["claim_sha256"])):
+        bad.append("claim_sha256 is not 64 hex")          # main's M101
     if not branch_ok(card["branch"]):
         bad.append("branch %r is not a branch's name" % (card["branch"],))
     if not isinstance(card["commit"], str) or not COMMIT.fullmatch(card["commit"]):
         bad.append("commit %r is not a full 40-hex commit" % (card["commit"],))
     if not isinstance(card["card_path"], str) or not CARD_PATH.fullmatch(card["card_path"]):
         bad.append("card_path %r is not a claim card under relays/claims/" % (card["card_path"],))
-    if not isinstance(card["title"], str) or not card["title"].strip() or "\n" in card["title"] or len(card["title"]) > 240:
+    # CHANGED 2026-11-29 (Review 90, reader A): a carriage return breaks the line too; the test refused "\n" alone
+    # CHANGED 2026-11-29 (Review 91, reader A): one line by every separator str.splitlines knows (\x0b, \x0c, \x1c to
+    # \x1e, \x85, U+2028, U+2029 as well as \r and \n); the test as it stood was re.search(r"[\r\n]", ...)
+    if not isinstance(card["title"], str) or not card["title"].strip() or card["title"].splitlines() != [card["title"]] \
+            or len(card["title"]) > 240:
         bad.append("title is not one line of 1 to 240 characters")
     if card["status"] not in STATUSES:
         bad.append("status %r is not one of the queue's statuses" % (card["status"],))
@@ -250,9 +268,11 @@ def read_dir(path):
     p = pathlib.Path(path)
     if not p.is_dir():
         return {}
+    # CHANGED 2026-11-29 (Review 91, reader A): a file named "(strays).json" is a stray; it took the name the strays are
+    # reported under, and hid them (its own entry here is overwritten by the strays' report below)
     out = {f.stem: f.read_text(encoding="utf-8") for f in sorted(p.glob("*.json")) if f.is_file()}
     strays = [f.name + ("/" if f.is_dir() else "") for f in sorted(p.iterdir())
-              if f.is_dir() or (f.suffix != ".json" and f.name != "README.md")]
+              if f.is_dir() or (f.suffix != ".json" and f.name != "README.md") or f.stem == "(strays)"]
     if strays:
         out["(strays)"] = json.dumps({"strays": strays})
     return out
@@ -269,7 +289,7 @@ def read_ref(ref, root=ROOT):
             continue
         meta, raw = entry.split(b"\t", 1)
         kind, name = meta.decode().split()[1], raw.decode("utf-8", "surrogateescape")
-        if kind == "blob" and name.endswith(".json"):
+        if kind == "blob" and name.endswith(".json") and name != "(strays).json":      # Review 91, reader A
             s = subprocess.run(["git", "show", "%s:%s/%s" % (ref, CARDS, name)], cwd=root, capture_output=True, text=True)
             out[name[:-5]] = s.stdout
         elif name != "README.md":
@@ -289,6 +309,12 @@ def _vendor_re():
 
 
 def main(argv):
+    # ADDED 2026-11-29 (Review 91, reader A): a flag given last, or followed by another, is refused; it raised
+    missing = [k for k in ("--ref", "--dir") if k in argv and (argv.index(k) + 1 >= len(argv)
+                                                                or argv[argv.index(k) + 1].startswith("--"))]
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     if "--ref" in argv:
         cards = read_ref(argv[argv.index("--ref") + 1])
         where = argv[argv.index("--ref") + 1]

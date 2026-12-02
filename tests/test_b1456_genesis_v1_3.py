@@ -9,8 +9,10 @@ def load(rel, name):
     m = importlib.util.module_from_spec(spec); sys.modules[name] = m; spec.loader.exec_module(m); return m
 
 
-def test_a_word_and_its_reverse_live():
-    sys.argv = [sys.argv[0], "--quick"]
+def test_a_word_and_its_reverse_live(monkeypatch):
+    # CHANGED 2026-11-29 (main's M96): sys.argv set for the test alone, and restored after it; the guard of the root
+    # conftest.py fails a test that leaves it changed. The line as it stood: sys.argv = [sys.argv[0], "--quick"]
+    monkeypatch.setattr(sys, "argv", [sys.argv[0], "--quick"])
     V = load("verification/v1_2_own.py", "v1_2_own_b1456")
     ok, d = V.h1(); assert ok and d["words"] == 8190 and d["failures"] == 0
     ok, d = V.h5(); assert ok

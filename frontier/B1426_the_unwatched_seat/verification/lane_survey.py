@@ -76,7 +76,12 @@ def main():
         l["is_dependabot"] = "dependabot" in l["ref"]
         l["other_repository"] = l["ref"].startswith("golden_gate/")
         l["is_a_review_reading"] = re.fullmatch(r"[^/]+/review-\d+/read", l["ref"]) is not None and l["commits_unique_vs_main"] <= 1
-    live = [l for l in lanes if l["commits_unique_vs_main"] > 0 and not l["is_dependabot"] and not l["is_a_review_reading"]]
+        # ADDED 2026-11-29 (Review 90): the queue's branch `queue` holds the runner's records of the cards (P-885), written by
+        # the intake workflow alone and read by main as the queue's state; it is no seat's lane, so it is recorded and not
+        # counted as a lane outside the gate. Only that exact name, on a mirror of this repository, is excluded.
+        l["is_the_queue"] = re.fullmatch(r"(origin|backup)/queue", l["ref"]) is not None
+    live = [l for l in lanes if l["commits_unique_vs_main"] > 0 and not l["is_dependabot"] and not l["is_a_review_reading"]
+            and not l["is_the_queue"]]
     same_repo = [l for l in live if not l["other_repository"]]
     unwatched = [l for l in live if not l["watched_by_the_gate"]]
     # NOTE: main's commit COUNT is deliberately not stored here. It changes with every landing, so an

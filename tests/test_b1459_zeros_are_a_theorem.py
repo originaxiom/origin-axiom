@@ -25,8 +25,10 @@ def test_the_geometric_sign_record_both_branches_used():
     assert c["pass"] and c["points"] == 12 and all(r["cusp_invariants_V"] >= 1 and r["cusp_invariants_V_eps"] == 0 and r["index_V_eps"] == 0 for r in c["rows"])
 
 
-def test_the_word_conjugacy_solver_bites():
-    sys.path.insert(0, V); sys.argv = [sys.argv[0]]
+def test_the_word_conjugacy_solver_bites(monkeypatch):
+    # CHANGED 2026-11-29 (main's M96): sys.argv set for the test alone (the root conftest.py's guard); it read
+    # sys.argv = [sys.argv[0]]
+    sys.path.insert(0, V); monkeypatch.setattr(sys, "argv", [sys.argv[0]])
     import geometric_sign as G
     u = (1, 2, -1, 2); v = (2, -1, 2, 1)                                # v = x^-1 u x
     assert any(G.ce.reduce_word(c + u + G.ce.inv_word(c)) == v for c in G.conjugators(u, v))

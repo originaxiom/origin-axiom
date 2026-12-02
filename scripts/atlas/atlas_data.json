@@ -19007,6 +19007,77 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2020": {
+   "slug": "review 90 entered eight of nine plants caught and the frameworks landings read",
+   "motifs": [
+    "coupling",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B533"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "physics"
+  },
+  "B2021": {
+   "slug": "review 91 entered nine of nine plants caught and the frameworks third landings read",
+   "motifs": [
+    "coupling"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B533",
+    "K9"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "physics"
+  },
+  "B2022": {
+   "slug": "review 92 entered nine of nine plants caught the settlements the roadmap and the census read",
+   "motifs": [
+    "coupling",
+    "figure_eight"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B533",
+    "V1",
+    "V2"
+   ],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "physics"
+  },
+  "B2023": {
+   "slug": "review 93 entered eight of nine plants caught a refile test blind to its own fault",
+   "motifs": [
+    "coupling"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B533",
+    "B618",
+    "V1",
+    "V2"
+   ],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B202": {
    "slug": "silver avariety",
    "motifs": [

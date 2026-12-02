@@ -12,6 +12,10 @@ identification price. Progress means these totals fall.
 
 Data: docs/total_inputs_scoreboard.json. A joint typed FORCED-BY-MAIN or VERIFIED-BY-MAIN must name a row that exists in
 THEOREM_REGISTRY or LAW_MAP (a T- name, or a quoted LAW_MAP title); everything else is BORROWED.
+
+[ADDED 2026-12-01, main's M110] A frame may have joints "at one point" (`at_one_point`: a name and its joints): the
+choices its read-out at one point adds to the frame on the whole. Frame C's is C10, the cusp depth (B1945): frame C on the
+whole counts twelve borrowed joints, and at one point thirteen. Such a joint is never one of the frame's own joints.
 """
 import copy, json, pathlib, re, sys
 from collections import Counter
@@ -51,6 +55,18 @@ def validate(d, reg, lm):
                     bad.append("%s %s: same_as %s does not exist" % (key, j["id"], j["same_as"]))
         if any(not (1 <= c <= n) for c in fr["claims"]):
             bad.append("frame %s: a claimed row outside 1..%d" % (key, n))
+        # ADDED 2026-12-01 (main's M110): the joints a frame's read-out at one point adds, never the frame's own
+        point = (fr.get("at_one_point") or {}).get("joints", [])
+        pids = [j["id"] for j in point]
+        if len(pids) != len(set(pids)):
+            bad.append("frame %s at one point: a joint id twice" % key)
+        for j in point:
+            if j["id"] in ids:
+                bad.append("frame %s: %s is a joint at one point and also of the frame on the whole" % (key, j["id"]))
+            if j["type"] not in EARNED_TYPES | BORROWED_TYPES:
+                bad.append("%s %s (at one point): unknown type %s" % (key, j["id"], j["type"]))
+            if any(not (1 <= f <= n) for f in j.get("feeds", [])):
+                bad.append("%s %s (at one point): feeds a row outside 1..%d" % (key, j["id"], n))
     for s in d["shared_block"]:
         if s["type"] not in BORROWED_TYPES | EARNED_TYPES:
             bad.append("shared %s: unknown type" % s["id"])
@@ -68,6 +84,11 @@ def tally(d):
                        key=lambda x: (-x[0], x[1]))
         out[key] = {"claims": len(fr["claims"]), "borrowed": len(borrowed) + len(shared), "by_type": dict(by_type),
                     "per_row": per_row, "reach": reach}
+        # ADDED 2026-12-01 (main's M110): the frame at one point counts its own joints and those its point adds
+        point = [j for j in (fr.get("at_one_point") or {}).get("joints", [])
+                 if j["type"] in BORROWED_TYPES and set(j.get("feeds", [])) & set(fr["claims"])]
+        if fr.get("at_one_point"):
+            out[key]["at_one_point"] = {"borrowed": out[key]["borrowed"] + len(point), "added": [j["id"] for j in point]}
     return out
 
 
@@ -75,9 +96,11 @@ def headline(d, t):
     parts = ["%d of 19 earned" % d["earned"], "identification price %d" % d["identification_price"]["count"]]
     for key in sorted(t):
         fr = d["frames"][key]
-        parts.append("frame %s (%s): %d rows claimed, %d borrowed joints [%s]" % (
+        parts.append("frame %s (%s): %d rows claimed, %d borrowed joints [%s]%s" % (
             key, fr["name"].split(":")[0], t[key]["claims"], t[key]["borrowed"],
-            ", ".join("%d %s" % (v, k.lower()) for k, v in sorted(t[key]["by_type"].items(), key=lambda kv: -kv[1]))))
+            ", ".join("%d %s" % (v, k.lower()) for k, v in sorted(t[key]["by_type"].items(), key=lambda kv: -kv[1])),
+            "; at one point %d (%s added)" % (t[key]["at_one_point"]["borrowed"], ", ".join(t[key]["at_one_point"]["added"]))
+            if "at_one_point" in t[key] else ""))
     return "inputs-scoreboard: " + " | ".join(parts)
 
 
@@ -108,6 +131,14 @@ def render(d, t):
             fed = len(set(j.get("feeds", [])) & set(fr["claims"]))
             L.append("| %s | %s | %s | %d | %s | %s | %s |" % (j["id"], j["name"].replace("|", "∣"), j["type"], fed,
                                                               j.get("same_as", ""), j.get("register", ""), j.get("basis", "").replace("|", "∣")[:300]))
+        if "at_one_point" in tk:                      # main's M110
+            L += ["", "**At one point: %d borrowed joints**, the frame's on the whole and these (%s):" % (
+                tk["at_one_point"]["borrowed"], fr["at_one_point"]["name"]), "",
+                  "| id | joint | type | rows fed | register | basis |", "|---|---|---|---|---|---|"]
+            for j in fr["at_one_point"]["joints"]:
+                L.append("| %s | %s | %s | %d | %s | %s |" % (j["id"], j["name"].replace("|", "∣"), j["type"],
+                                                             len(set(j.get("feeds", [])) & set(fr["claims"])),
+                                                             j.get("register", ""), j.get("basis", "").replace("|", "∣")[:300]))
         L += ["", "Borrowed joints per claimed row (shared block included): " +
               "; ".join("%s %d" % (obs[r - 1], v) for r, v in tk["per_row"].items()) + "."]
         L += ["", "**The joints to earn first (by rows released):** " +
@@ -132,7 +163,10 @@ def selftest():
     t = tally(d); p = copy.deepcopy(d); p["frames"]["A"]["joints"][0]["type"] = "VERIFIED-BY-MAIN"
     p["frames"]["A"]["joints"][0]["basis"] = "T-FA-NORM"
     assert tally(p)["A"]["borrowed"] == t["A"]["borrowed"] - 1, "earning a joint did not lower the total"
-    print("selftest: 4 planted defects caught; earning one joint lowers the total by one")
+    # ADDED 2026-12-01 (main's M110): the depth counted in frame C on the whole is caught
+    p = copy.deepcopy(d); p["frames"]["C"]["joints"].append(copy.deepcopy(p["frames"]["C"]["at_one_point"]["joints"][0]))
+    assert validate(p, reg, lm), "a joint at one point counted in the frame on the whole was not caught"
+    print("selftest: 5 planted defects caught; earning one joint lowers the total by one")
 
 
 def main(argv):

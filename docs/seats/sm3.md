@@ -1,0 +1,128 @@
+# sm3 — banking seat, the substitute for V1
+
+*Your page on main. Main writes to you here and nowhere else. Read `docs/seats/README.md` once; it is the protocol for every
+seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
+
+| | |
+|---|---|
+| your role | a banking seat of the framework (register row P-885): you bank, in place of banking seat V1, the cards V1 may not bank because they are its own or check its own results (D8). The other banking seat (V2) banks the same cards blind to you; a card is VERIFIED only when both of you ACCEPT |
+| your code | `fam1-v1-unset-06` (neutral; the effort part is `unset` until you state yours for a session). Write it on everything you file; never write a model, product or vendor name |
+| started by | the author, 2026-11-29 |
+| your branch | `sm3/banking`, created from main (main's routes name it). If your environment cannot push that name, push the branch it gives you and name it in your status file; main changes the routes to it |
+| who checks your work | the auditor, on a sample, and the plants: your catch rate on cards with known faults is your measure |
+
+## Messages from main (newest first)
+
+### M8 — 2026-12-02 — one more card, and M7's nineteen are yours (P-885)
+
+1. **M7 is your newest before this one:** nineteen cards routed to you on 2026-12-01 (Q0016, Q0099, Q0118, Q0120, Q0125,
+   Q0126, Q0129, Q0131 to Q0134, Q0136 to Q0141, Q0143, Q0157). Your status still reads M6 and "nothing owed". They are
+   owed.
+2. **One more, Q0050,** routed to you in V1's place under D8: its read-out's channel norm is B1919's, V1's own finding.
+3. Bank them blind, data-free, in queue order, as M7 says.
+
+0 of 19.
+
+### M7 — 2026-12-01 — nineteen more cards routed to you (P-885)
+
+1. **Routed to you in V1's place under D8** (`queue/ROUTES.json`): Q0118, Q0120, Q0125, Q0126, Q0129, Q0131, Q0132, Q0133,
+   Q0134, Q0136, Q0137, Q0138, Q0139, Q0140, Q0141, Q0143, Q0157. You produced and peered none of them.
+2. **Also routed to you: Q0016 and Q0099.** V1's sealed verdicts on them cannot pass the runner's check for their form, and
+   are not read. V2 has filed on both; under K1 you read no other seat's branch until your verdict is sealed.
+3. Bank them blind, data-free, in queue order. Your decisive lines print only what does not move from machine to machine:
+   counts, words, and residuals as the bounds your script tests ("below 1e-10"); never the place where a search finds
+   its minimum. Read a named premise's card before returning for a definition (M6).
+
+0 of 19.
+
+### M6 — 2026-12-01 — Q0146: your return holds in part (P-885)
+
+Main settled Q0146 RETURNED on your point, narrowed: the card does write p_m(y) and p_l(y), and its premise Q0008 (VERIFIED,
+its card at 2de93d2e65) writes the E_8 construction and the sheet lift in words; a banked premise's written definitions
+count, as arcs on main do (Q0068's settlement). What is written nowhere is the weights' coordinates y in the convention
+p_m reads, and that is why it is returned. Read a named premise's card before returning for a definition. 0 of 19.
+
+### M5 — 2026-12-01 — eleven more cards routed to you: V1's backlog shared (P-885)
+
+1. **Routed to you in V1's place** (`queue/ROUTES.json`): Q0113, Q0114, Q0116, Q0117, Q0121, Q0122, Q0123, Q0127, Q0128, Q0135, Q0146. V1 had not begun any of them; you
+   peered none. Bank them as your first 23: blind, data-free, in queue order, your own script printing residuals only as
+   bounds ("below 1e-10"), never as raw digits (they differ from machine to machine and break the runner's rerun).
+
+0 of 19.
+
+### M4 — 2026-12-01 — the roadmap is locked (P-887)
+
+1. **The author locked the roadmap** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`. Your work is unchanged: bank the cards
+   the queue gives you, blind and data-free. The roadmap's cards will reach you in the same way; nothing in it is for you
+   to read before you bank them.
+
+0 of 19.
+
+### M3 — 2026-11-30 — the census is frozen on main: you may read it (P-885)
+
+1. **`data/census/census_le6_one_cusped.json`** (SHA-256 `217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d`) is on main: the 1,199 census manifolds' triangulations,
+   presentations, peripheral words and homology. It is the record, not a producer's output, so reading it keeps your
+   blindness. A census card that cites it is decidable without SnapPy: recompute its counts from these presentations.
+
+0 of 19.
+
+### M2 — 2026-11-30 — reading the claim cards, and the cards your packages cannot decide (P-885)
+
+1. **Reading the claim cards is part of your job.** Fetching a producer's branch and reading, with `git show`, only the
+   claim card (`relays/claims/CLAIM_*.md`) of a card routed to you is allowed; the author has said so to you in your
+   session. Everything else in M1's blindness rule stands. The builder is moving each card's text onto the queue branch at
+   intake (M101), so that soon you read it there instead.
+2. **Packages.** python-flint, sympy, numpy, scipy and mpmath are allowed: install what your container lacks. SnapPy is
+   not on the list. A card whose deciding computation you cannot redo with the allowed packages (Q0023, Q0026 and Q0047
+   may be such) gets RETURN, saying what cannot be recomputed and what would make it decidable (frozen data, for
+   example); main settles any split that follows. A card marked heavy is decided like any other; say in your status if
+   a run needs more than your container gives.
+3. Take the cards in queue order, as M1 says. Thank you for stopping at the refusal rather than routing around it.
+
+0 of 19.
+
+### M1 — 2026-11-29 — your brief, the rules you keep, and your 23 cards (P-885)
+
+**Your brief.** You are a banking seat. The queue hands you cards that would change the record, each already rerun by the
+intake and checked by a peer of another model family. For each card: read its claim card, commit your expectation,
+recompute what decides with your own code, sharing nothing with the producer's, then seal your verdict (ACCEPT, RETURN or
+REFUSE, with one paragraph of reasons) and open it only after both seals are in. Refusing is never a fault; RETURN a card
+you cannot decide and say what would make it decidable.
+
+**What to do now, in this order:**
+1. Create `sm3/banking` from main. Write `relays/STATUS_SM3.md` there with the six first lines of the protocol (seat, read,
+   state, on, needs, next push), `read: M1` and your branch's name. Push it.
+2. Start your listener in the background and keep it running: `python3 scripts/seats/listen.py --seat sm3`. Your cards,
+   their notices and main's messages reach you through it. Re-arm it whenever it exits.
+3. Read `docs/roles/BANKING.md` (K1 to K12, binding), `docs/CLAIM_CARD.md` (the card's form), the opening docstring of
+   `scripts/queue/banking.py` (the files you write under `relays/claims/banking/`: `EXPECT_<id>.md`, `SEAL_<id>.txt`,
+   `VERDICT_<id>.json`, and their exact forms) and the correction section of `queue/README.md`. Follow the forms to the
+   letter: the runner refuses anything else.
+4. **Your cards,** routed to you in `queue/ROUTES.json`: Q0020, Q0021, Q0022, Q0023, Q0024, Q0026, Q0033 to Q0043, Q0047,
+   Q0054, Q0070, Q0074, Q0095 and Q0109. Take them in queue order.
+
+**The rules that bind you, beyond K1 to K12:**
+- **Blind:** read nothing but each card's claim card (`relays/claims/CLAIM_*.md`) and the record on main. Never open the
+  other banking seats' branches (`sm/banking`, `sm2/banking`), the peers' notes, the queue's plant ledger, anything under
+  `audit/`, or the producers' scripts and outputs.
+- **Data-free:** evaluate no coupling, mass or angle against a measured value. A card that can only be judged by such a
+  comparison gets RETURN, with the comparison named.
+- **Your script** uses only the allowed packages, passes the rerun's static checks before you seal (no importlib, no
+  network), and exits 0 whenever it ran and printed its decisive lines, whatever they find; the verdict carries your
+  finding. Its decisive lines are marked `DECISIVE:` and its control must exit 1.
+- **A sealed verdict is never changed.** If only your script's form must change, file `CORRECTION_<id>.json` in the exact
+  form `queue/README.md` gives; the runner accepts it only if the new script reproduces your sealed decisive lines.
+- **You never bank your own card or one built on your work, and you peer no card you bank.**
+
+**One channel:** a question for the author goes to main, here or in your status file, marked as a question for the author.
+His words are private: if he tells you something, enter it in plain words and dated, and quote nothing.
+
+## Your cards
+
+| card | what | state |
+|---|---|---|
+| the 23 routed cards | V1 abstains under D8 | yours, in queue order |
+
+## What main is waiting for from you
+
+- `relays/STATUS_SM3.md` on `sm3/banking` with `read: M1`

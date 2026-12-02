@@ -23,6 +23,9 @@ Every relay carries exactly one disposition in `docs/RELAY_LEDGER.md`:
     OPEN     — a debt, carrying an age
 
 **A relay with no row is the failure state: invisible work.** That fails the gate.
+[ADDED 2026-11-28 (main's M86 point 3): a relay that delivers claim cards is ANSWERED BY THE QUEUE, with no row, when the
+queue's branch holds a record for every card it names (`queue_places`, `answered_by_queue` below). A relay that delivers
+no card (a status, a question to main, a review) still needs its row.]
 **A debt is not an exemption** (B982): debts are listed with their age and **escalation
 is ENFORCED** (B1172): an OPEN row older than STALE_DAYS **fails the gate** unless its
 note carries an explicit `ESCALATED(YYYY-MM-DD` marker — escalation-by-name means
@@ -48,6 +51,9 @@ DISCIPLINE ON WHO MAY MARK WHAT
 A seat may seed its own relays as OPEN. **A seat may not mark its own relay BANKED** —
 that is marking your own homework. BANKED is the receiving seat's judgement and its row
 must name the arc that carries the finding, so the claim is checkable by grep.
+[CHANGED 2026-11-29 (Review 90, reader A): who marked a row is not checked by this gate, since a
+row records no marker; the rule stands as practice, and what the gate checks is that a BANKED row
+names an arc. The paragraph as it stood read as if the gate held the rule.]
 """
 from __future__ import annotations
 
@@ -119,6 +125,48 @@ def tracked_relays() -> set[str]:
     return out
 
 
+# ADDED 2026-11-28 (main's M86 point 3, the author's order that no chore waits on main): THE QUEUE'S RECORD IS THE
+# RECEIPT. A relay that delivers claim cards (it names one or more `relays/claims/CLAIM_*.md`) is answered when the queue's
+# branch holds a record for every card it delivers: the runner found and filed each, and its record says so. Main's hand
+# row stays for what the queue does not see (a seat's status, a question to main, a review). harvest_debt.py uses the same
+# reading for the relays on the seats' branches, and counts a card registered when the queue holds its record.
+QUEUE_REF = "origin/queue"
+CARD_PATH_RE = re.compile(r"relays/claims/CLAIM_[A-Za-z0-9_.\-]+\.md")
+
+
+def queue_places(ref: str = QUEUE_REF, root: pathlib.Path = ROOT) -> set:
+    """{(branch, card_path)}: every card the queue's branch holds a record of; empty when there is no queue's branch"""
+    import json
+    import subprocess
+    run = lambda *a: subprocess.run(["git", "-C", str(root), *a], capture_output=True, text=True, timeout=120)
+    r = run("ls-tree", "--name-only", "%s:queue/cards" % ref)
+    out = set()
+    for name in (r.stdout.split() if r.returncode == 0 else []):
+        s = run("show", "%s:queue/cards/%s" % (ref, name))
+        try:
+            rec = json.loads(s.stdout) if s.returncode == 0 else None
+        except ValueError:
+            rec = None
+        if isinstance(rec, dict) and rec.get("branch") and rec.get("card_path"):
+            out.add((rec["branch"], rec["card_path"]))
+    return out
+
+
+def delivered_cards(text: str, exists=None) -> set:
+    """the claim cards a relay delivers: the `relays/claims/CLAIM_*.md` paths it names (those that `exists` accepts, when
+    given: the cards on the relay's own branch)"""
+    named = set(CARD_PATH_RE.findall(text or ""))
+    return {p for p in named if exists is None or exists(p)}
+
+
+def answered_by_queue(text: str, places: set, branch: str = None, exists=None) -> bool:
+    """a card-delivery relay is answered when the queue holds a record for every card it delivers (on `branch`, when
+    given; on any branch otherwise); a relay that delivers no card is not answered by the queue"""
+    cards = delivered_cards(text, exists)
+    held = {p for b, p in places if branch is None or b == branch}
+    return bool(cards) and cards <= held
+
+
 def check() -> tuple[list[str], list[str], dict]:
     if not LEDGER.is_file():
         return ([f"{LEDGER.relative_to(ROOT)} is MISSING — the register is constitutive"], [], {})
@@ -143,21 +191,67 @@ def check() -> tuple[list[str], list[str], dict]:
                 if not escalated:
                     stale.append(f"{name}: OPEN with NO DATE and no ESCALATED marker")
             else:
-                age = (today - datetime.date.fromisoformat(m.group("date"))).days
+                # CHANGED 2026-11-29 (Review 91, reader A): a date of the right shape that is no date (2026-13-45) is the
+                # row's problem, said; it crashed the checker
+                try:
+                    age = (today - datetime.date.fromisoformat(m.group("date"))).days
+                except ValueError:
+                    fails.append(f"{name}: its date {m.group('date')} is not a date")
+                    continue
                 if age > STALE_DAYS and not escalated:
                     stale.append(f"{name}: OPEN for {age} days (> {STALE_DAYS}), no ESCALATED marker")
 
     # invisible work: a relay file present in the tree with no ledger row
-    for name in sorted(tracked_relays() - set(rows)):
+    # CHANGED 2026-11-28 (main's M86 point 3): a card-delivery relay whose cards the queue holds is answered by the queue's
+    # record, with no row. The loop as it stood: every relay with no row failed.
+    unrowed = sorted(tracked_relays() - set(rows))
+    places = queue_places() if unrowed else set()
+    counts["QUEUE"] = 0
+    for name in unrowed:
+        # CHANGED 2026-11-29 (Review 90, M88): the relay's cards are held on the relay's own branch (a seat branch whose
+        # relays/ holds the relay); a record on any other branch answers nothing. The line as it stood:
+        #     if places and answered_by_queue(_read_tracked(name), places):
+        if places and any(answered_by_queue(_read_tracked(name), places, b) for b in sorted(relay_branches(name))):
+            counts["QUEUE"] += 1
+            continue
         fails.append(f"{name}: INVISIBLE WORK — relay present with no ledger row")
     return fails, stale, counts
+
+
+def relay_branches(name: str, root: pathlib.Path = ROOT) -> set:
+    """the seat branches (queue/SEAT_CODES.json's, as origin/ refs) whose relays/ folder holds a file of this name: where
+    the relay was written, so where the cards it delivers are filed"""
+    import json
+    import subprocess
+    try:
+        codes = json.loads((root / "queue" / "SEAT_CODES.json").read_text(encoding="utf-8")).get("codes", {})
+    except (OSError, ValueError):
+        return set()
+    out = set()
+    for b in codes:
+        if b.startswith("<v>/"):
+            continue
+        r = subprocess.run(["git", "-C", str(root), "ls-tree", "-r", "--name-only", "origin/%s" % b, "--", "relays/"],
+                           capture_output=True, text=True, timeout=60)
+        if r.returncode == 0 and any(p.rsplit("/", 1)[-1] == name for p in r.stdout.split()):
+            out.add(b)
+    return out
+
+
+def _read_tracked(name: str) -> str:
+    """the text of the tracked relay file of that name (the first one git lists)"""
+    import subprocess
+    r = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--", "*/" + name, name], capture_output=True, text=True, timeout=60)
+    for rel in r.stdout.split():
+        return _read(ROOT / rel)
+    return ""
 
 
 def main() -> int:
     fails, stale, counts = check()
     if counts:
         print(f"  relay-debt: {counts['BANKED']} banked, {counts['DECLINED']} declined, "
-              f"{counts['OPEN']} open")
+              f"{counts['OPEN']} open" + (f", {counts['QUEUE']} answered by the queue's record" if counts.get("QUEUE") else ""))
     if stale:
         print(f"  relay-debt: {len(stale)} UNESCALATED STALE DEBT(S) — escalate by name or close --")
         for s in stale:

@@ -1,0 +1,5 @@
+{
+ "card": "Q0006",
+ "path": "relays/claims/CLAIM_2026-11-27_B2016_main_trial.md",
+ "why": "withdrawn by main, its own seat: Q0006 split at banking (ACCEPT and RETURN), and main's own card cannot be settled by main. It was refiled as Q0121 and then as Q0166 (relays/claims/CLAIM_2026-12-01_B2016_main_refile_defined.md), which carries the same decisive script with W, the sectors, p_neutral, d and S written into its definitions; Q0166 reproduced on the author's machine and is offered to a peer. The split card is withdrawn so that one card, Q0166, carries B2016."
+}

@@ -64,7 +64,10 @@ def _setup(tmp_path):
     assert st == 0
     (cid, rec), = cards.items()
     assert rec["status"] == "REPRODUCED", rep
-    rec["history"].append({"at": "2026-11-26T13:00:00Z", "status": "OFFERED", "by": "main", "note": "offered by hand"})
+    # CHANGED 2026-11-29 (Review 90): OFFERED is the runner's move in the schema, so the card is offered as the runner offers;
+    # it was offered "by hand" by main
+    rec["history"].append({"at": "2026-11-26T13:00:00Z", "status": "OFFERED", "by": "runner",
+                           "note": "offered to %s on seat/p (queue/OFFERS.json)" % PEER})
     rec["status"] = "OFFERED"
     IN.write(q, cards, log, att)
     return repo, q, cid, g

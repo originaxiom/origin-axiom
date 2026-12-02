@@ -10,6 +10,16 @@ seat last read it, the listener says nothing and waits.  When the page has chang
 seat has not read, remembers that it showed them, and exits with status 0: the seat's session is woken, reads, acts, and
 starts the listener again.
 
+[ADDED 2026-11-28 (main's M86 point 2, the author's order that no chore waits on main): THE QUEUE.  The seat's listener also
+fetches the queue's branch (`queue`) and wakes, printing the card ids and what is asked, when, for the seat's code (the
+table "seats" of queue/SEAT_CODES.json on main, which names each seat's code by the name of its page):
+  - a card is OFFERED to it (the card's last note names the code): its peer note is asked;
+  - a card reaches AT_BANKING and the seat is V1 or V2 in queue/BANKING_SEATS.json: its expectation and seal are asked;
+    and when the sighting log holds both banking seats' seals of the card: its verdict may now be pushed (K1);
+  - one of its own cards (its seat code the seat's) changes status, or is RETURNED with reasons.
+It remembers what it showed, as it does for the page (oa_seat_listener/<seat>.queue.json).  A clone whose remote has no
+queue's branch, or a seat that the table does not name, hears its page alone, as before.]
+
 MAIN runs:
 
     python3 scripts/seats/listen.py --main
@@ -215,6 +225,275 @@ def look_seat(seat, cwd, remote, peek):
     return 0, "\n".join(out), (None if peek else (lambda: state_file.write_text(remembered, encoding="utf-8")))
 
 
+QUEUE_BRANCH = "queue"
+RETURNED = ("RETURNED_AT_INTAKE", "RETURNED")
+
+
+def queue_asks(cards, log_entries, code, banking, routes=None):
+    """{key: line}: what the queue asks of the seat whose code is `code` (main's M86 point 2). `cards` is {id: record} of the
+    queue's branch, `log_entries` its sighting log, `banking` queue/BANKING_SEATS.json. A key names one event, so that each
+    is shown once: an offer, a card at banking, both seals in, a status of one of the seat's own cards"""
+    asks = {}
+    all_banking = banking
+    for cid in sorted(cards):
+        rec = cards[cid]
+        # CHANGED 2026-11-29 (main's M100 point 2): a card's banking seats are queue/BANKING_SEATS.json's with a route's
+        # substitute in its place (queue/ROUTES.json); the seat replaced is not asked for that card, the substitute is
+        r = (routes or {}).get(cid)
+        banking = dict(all_banking or {})
+        if isinstance(r, dict) and r.get("replaces") in ("V1", "V2") and r.get("code") and r.get("branch"):
+            banking[r["replaces"]] = {"code": r["code"], "branch": r["branch"]}
+        roles = sorted(v for v, s in banking.items() if isinstance(s, dict) and s.get("code") == code)
+        hist = rec.get("history") or [{}]
+        last, status, n = hist[-1], rec.get("status"), len(hist)
+        note = str(last.get("note") or "")
+        # CHANGED 2026-11-29 (main's M91; Review 90): the seat offered is the one the note names after "offered to", not any
+        # code the note holds (a re-offer's note names the old peer too). The line as it stood: if status == "OFFERED" and
+        # code in note:
+        if status == "OFFERED" and _offered_code(note) == code:
+            asks["offered:%s:%d" % (cid, n)] = "%s OFFERED to you (%s): your peer note is asked; the card is %s on %s" % (
+                cid, note, rec.get("card_path"), rec.get("branch"))
+        if status == "AT_BANKING" and roles:
+            # CHANGED 2026-11-30 (main's M101): the card's text is read on the queue's branch, never the producer's branch
+            asks["banking:%s" % cid] = "%s AT_BANKING, you are %s: your expectation and seal are asked, before you read the card's " \
+                                       "decisive lines (K1); the card's text is queue/claims/%s.md on the queue's branch" % (
+                                           cid, " and ".join(roles), cid)
+            seal = "SEAL_%s.txt" % cid
+            branches = {s["branch"] for s in banking.values() if isinstance(s, dict) and s.get("branch")}
+            sealed = {e.get("branch") for e in log_entries if e.get("what") == "seal" and str(e.get("path", "")).endswith("/" + seal)}
+            if len(branches) == 2 and branches <= sealed:
+                asks["seals:%s" % cid] = "%s at banking: both banking seats' seals are sighted: your verdict may now be pushed " \
+                                         "(it is refused if it was sighted before both seals were in, K1)" % cid
+        # ADDED 2026-11-29 (main's M91): the old peer of a re-offer is told its note is no longer asked
+        offers_made = [h for h in hist if h.get("status") == "OFFERED"]
+        if status == "OFFERED" and _offered_code(note) != code and any(_offered_code(h.get("note")) == code
+                                                                       for h in offers_made[:-1]):
+            asks["reoffered:%s:%d" % (cid, n)] = "%s is no longer offered to you: %s; your note is not asked" % (cid, note)
+        if rec.get("seat_code") == code and n > 1:
+            word = "RETURNED, with its reasons" if status in RETURNED else "now %s" % status
+            if status == "SPLIT":
+                word = "SPLIT: the banking seats differ, and it waits for its settlement in queue/SETTLEMENTS.json on main"
+            asks["own:%s:%d" % (cid, n)] = "%s (your card %s) is %s: %s" % (cid, rec.get("card_path"), word, note)
+        # ADDED 2026-11-28 (main's M87 D): a banking seat is told how a card it banked ended
+        if roles and status in BANKED and any(h.get("status") == "AT_BANKING" for h in hist):
+            asks["banked:%s:%s" % (cid, status)] = "%s, which you bank as %s, is now %s: %s" % (
+                cid, " and ".join(roles), status, note)
+    return asks
+
+
+BANKED = ("VERIFIED", "RETURNED", "REFUSED", "SPLIT")
+OFFERED_CODE = re.compile(r"^offered to `?([A-Za-z0-9-]+)`?(?=[\s(]|$)")
+
+
+def _offered_code(note):
+    """the seat code an offer's note names after "offered to", or None"""
+    m = OFFERED_CODE.match(str(note or ""))
+    return m.group(1) if m else None
+
+
+def notices_for(notices, cards, code, banking, branches, routes=None):
+    """{key: line}: the round's notices (queue/NOTICES.jsonl) that concern the seat (main's M87 D): those of its own cards,
+    of the cards ever offered to it, of the cards it banks, and of the card files on its branches"""
+    roles = any(isinstance(s, dict) and s.get("code") == code for s in (banking or {}).values())
+    mine = set()
+    for cid, rec in cards.items():
+        hist = rec.get("history") or []
+        # CHANGED 2026-11-29 (Review 90): an offer is the seat's when its note names the seat's whole code after "offered
+        # to"; the line as it stood matched any note holding the code as a substring
+        routed = isinstance((routes or {}).get(cid), dict) and (routes or {})[cid].get("code") == code   # main's M100
+        if rec.get("seat_code") == code or any(h.get("status") == "OFFERED" and _offered_code(h.get("note")) == code for h in hist) \
+                or ((roles or routed) and any(h.get("status") == "AT_BANKING" for h in hist)):
+            mine.add(cid)
+    out = {}
+    for e in notices:
+        if (e.get("card") in mine) or (e.get("branch") in branches):
+            import hashlib
+            # CHANGED 2026-11-29 (main's M99): a repeating notice is heard each round it is written, its round in the key
+            key = ("%s %s" % (e.get("at"), e.get("text"))) if e.get("repeat") else str(e.get("text"))
+            out["notice:%s" % hashlib.sha256(key.encode("utf-8")).hexdigest()[:16]] = \
+                "notice of the round of %s: %s" % (e.get("at"), e.get("text"))
+    return out
+
+
+def _banking():
+    """the round's own banking module, scripts/queue/banking.py of this checkout, loaded by its path (main's M104)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("banking_for_the_listener",
+                                                  pathlib.Path(__file__).resolve().parents[1] / "queue" / "banking.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def round_banking(seats_text, routes_text, cards, card_text):
+    """(main's M104 point 1) (banking seats, routes) as the round reads them: the seats by banking.seats, the routes by
+    banking.read_routes (a card routed twice is routed by neither), each route kept only where banking.route_problems
+    finds nothing, as the round keeps it; no route holds while the seats are not both named. `card_text(cid)` gives the
+    card's text, or "" """
+    BK = _banking()
+    the_seats = BK.seats(text=seats_text) if seats_text is not None else {}
+    routes = BK.read_routes(text=routes_text)[0] if routes_text is not None else {}
+    held = {}
+    for cid, route in sorted(routes.items()):
+        rec = cards.get(cid)
+        if the_seats and isinstance(rec, dict) and not BK.route_problems(rec, route, card_text(cid) or "", cards, the_seats):
+            held[cid] = route
+    return the_seats, held
+
+
+# ADDED 2026-12-01 (main's M105 point 1): the banking seats stood idle on about fifty cards while their listeners said
+# nothing waited: the listener reported new events only, so a card that went quiet (both seals in and neither verdict
+# opened, or a verdict or correction the round refused) was never shown again. Every report now carries the seat's whole
+# banking worklist, each card with what is owed from the seat now (banking.owed, as the round counts it); a change in
+# what it owes wakes the seat, and so does a worklist that still owes something REMIND_HOURS after it was last shown.
+REMIND_HOURS = 6
+
+
+def worklist(cards, log_entries, code, banking, routes=None, check_of=None):
+    """[(card, V1 or V2, kind, words)]: every card at banking that the seat whose code is `code` banks (a route's
+    substitute in its seat's place), with what it owes now (banking.owed); `check_of(card)` gives the round's last check
+    of the card's verdicts"""
+    if not banking:
+        return []
+    BK = _banking()
+    items = []
+    for cid in sorted(cards):
+        if (cards[cid] or {}).get("status") != "AT_BANKING":
+            continue
+        seats = BK.seats_for(banking, (routes or {}).get(cid))
+        for v, s in sorted(seats.items()):
+            if s.get("code") == code:
+                kind, words = BK.owed(cid, log_entries, seats, v, check_of(cid) if check_of else None)
+                items.append((cid, v, kind, words))
+    return items
+
+
+def worklist_asks(items, now):
+    """{key: line}: what the worklist adds to what wakes the seat: the set of things it owes, keyed so that a change wakes
+    it, and so that the same set wakes it again once every REMIND_HOURS"""
+    owe = sorted((cid, kind) for cid, _v, kind, _w in items if kind != "nothing")
+    if not owe:
+        return {}
+    import hashlib
+    h = hashlib.sha256(json.dumps(owe).encode("utf-8")).hexdigest()[:16]
+    return {"worklist:%s:%d" % (h, int(now // (REMIND_HOURS * 3600))):
+            "you owe %d thing(s) at banking: your worklist is below" % len(owe)}
+
+
+def worklist_text(items):
+    lines = ["YOUR BANKING WORKLIST: every card at banking you bank, and what is owed from you now (%d card(s); %d owe "
+             "something):" % (len({c for c, *_ in items}), sum(1 for i in items if i[2] != "nothing"))]
+    lines += ["  %s (you are %s): %s" % (cid, v, words) for cid, v, kind, words in items]
+    return "\n".join(lines)
+
+
+def look_queue(seat, cwd, remote, peek):
+    """(status, text, remember) for the queue's part: 0 and what is newly asked, 3 and nothing, 2 and why it could not look"""
+    rc, codes_text, _ = git("show", "%s/main:queue/SEAT_CODES.json" % remote, cwd=cwd)
+    try:
+        code = (json.loads(codes_text).get("seats") or {}).get(seat) if rc == 0 else None
+    except ValueError:
+        return 2, "main's queue/SEAT_CODES.json cannot be read", None
+    if not code:
+        return 3, "", None                              # a seat the table does not name hears its page alone
+    rc, _, err = git("fetch", "--quiet", remote, "+refs/heads/%s:refs/remotes/%s/%s" % (QUEUE_BRANCH, remote, QUEUE_BRANCH), cwd=cwd)
+    if rc != 0:
+        if "couldn't find remote ref" in err:
+            return 3, "", None                          # no queue's branch on this remote
+        return 2, "the fetch of the queue's branch failed" + (": " + err.splitlines()[-1] if err else ""), None
+    ref = "%s/%s" % (remote, QUEUE_BRANCH)
+    rc, names, err = git("ls-tree", "--name-only", "%s:queue/cards" % ref, cwd=cwd)
+    cards = {}
+    for name in (names.split() if rc == 0 else []):
+        if name.endswith(".json"):
+            rc2, text, _ = git("show", "%s:queue/cards/%s" % (ref, name), cwd=cwd)
+            try:
+                cards[name[:-5]] = json.loads(text) if rc2 == 0 else None
+            except ValueError:
+                cards[name[:-5]] = None
+            if cards[name[:-5]] is None:
+                return 2, "the queue's card %s cannot be read" % name, None
+    rc, log, _ = git("show", "%s:queue/SIGHTINGS.jsonl" % ref, cwd=cwd)
+    entries = []
+    for line in (log.splitlines() if rc == 0 else []):
+        try:
+            entries.append(json.loads(line))
+        except ValueError:
+            pass
+    # CHANGED 2026-12-01 (Review 92; main's M104 point 1): the banking seats and main's routes to a substitute (M100) are
+    # read by the round's own readers, banking.seats and banking.read_routes, and a route is kept only where the round
+    # would not refuse it (banking.route_problems), the card's text read from its copy on the queue's branch (M101). The
+    # routes were keyed by card here, so a card routed twice went to its last entry's substitute, where the round routes it
+    # to neither, and a substitute was asked for a route the round refuses. The lines as they stood:
+    #     banking = json.loads(bk) if rc == 0 else {}
+    #     routes = {r["card"]: r for r in (json.loads(rt).get("routes") or []) if isinstance(r, dict)
+    #               and isinstance(r.get("card"), str)} if rc == 0 else {}
+    rc, bk, _ = git("show", "%s/main:queue/BANKING_SEATS.json" % remote, cwd=cwd)
+    rc2, rt, _ = git("show", "%s/main:queue/ROUTES.json" % remote, cwd=cwd)
+
+    def claim(cid):
+        rc3, text, _ = git("show", "%s:queue/claims/%s.md" % (ref, cid), cwd=cwd)
+        return text if rc3 == 0 else ""
+    banking, routes = round_banking(bk if rc == 0 else None, rt if rc2 == 0 else None, cards, claim)
+    asks = queue_asks(cards, entries, code, banking, routes)
+    # main's M87 D: the round's notices that concern the seat
+    rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
+    notices = []
+    for line in (nt.splitlines() if rc == 0 else []):
+        try:
+            notices.append(json.loads(line))
+        except ValueError:
+            pass
+    try:
+        branches = {b for b, c in (json.loads(codes_text).get("codes") or {}).items() if c == code}
+    except ValueError:
+        branches = set()
+    asks.update(notices_for(notices, cards, code, banking, branches, routes))
+    # ADDED 2026-12-01 (main's M105 point 1): the seat's whole banking worklist, printed with every report
+
+    def check_of(cid):
+        rc4, ck, _ = git("show", "%s:queue/checks/%s.json" % (ref, cid), cwd=cwd)
+        try:
+            return (json.loads(ck).get("banking") or {}) if rc4 == 0 else {}
+        except (ValueError, AttributeError):
+            return {}
+    items = worklist(cards, entries, code, banking, routes, check_of)
+    asks.update(worklist_asks(items, time.time()))
+    mem = memory(cwd)
+    state_file = mem / ("%s.queue.json" % seat)
+    state, why = recall(state_file, {"shown": []})
+    if state is None:
+        return 2, why, None
+    shown = state.get("shown")
+    if not isinstance(shown, list):
+        return 2, "the listener's memory cannot be read (%s): what it holds as shown is not a list" % state_file, None
+    new = [k for k in sorted(asks) if k not in shown]
+    if not new:                                     # main's M105: the worklist goes with a wake the page alone makes
+        return 3, (worklist_text(items) if items else ""), None
+    rc, head, _ = git("rev-parse", "--short=9", ref, cwd=cwd)
+    text = "THE QUEUE ASKS SOMETHING OF YOU (%s, your code %s, the queue's branch at %s):\n" % (seat, code, head) + \
+        "\n".join("  " + asks[k] for k in new) + ("\n" + worklist_text(items) if items else "")
+    remembered = json.dumps({"shown": sorted(set(shown) | set(asks))})
+    return 0, text, (None if peek else (lambda: state_file.write_text(remembered, encoding="utf-8")))
+
+
+def look_seat_and_queue(seat, cwd, remote, peek):
+    """the page and the queue together: 0 when either has something new, with both texts and both memories"""
+    s1, t1, r1 = look_seat(seat, cwd, remote, peek)
+    if s1 == 2:
+        return s1, t1, r1
+    s2, t2, r2 = look_queue(seat, cwd, remote, peek)
+    if s2 == 2:
+        return s2, t2, None
+    if s1 == 3 and s2 == 3:
+        return 3, "", None
+    # CHANGED 2026-12-01 (main's M105 point 1): a wake by the page alone carries the seat's banking worklist too. The line
+    # as it stood: text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2 if s2 == 0 else "") if x)
+    text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2) if x)
+    both = [r for r in (r1 if s1 == 0 else None, r2 if s2 == 0 else None) if r]
+    return 0, text, ((lambda: [r() for r in both]) if both else None)
+
+
 def look_main(cwd, remote, peek):
     mem = memory(cwd)
     if mem is None:
@@ -268,7 +547,8 @@ def main(argv=None):
         return 2
     failures = 0
     while True:
-        status, text, remember = look_main(a.repo, a.remote, a.peek) if a.main else look_seat(a.seat, a.repo, a.remote, a.peek)
+        # CHANGED 2026-11-28 (main's M86 point 2): a seat hears the queue too. The call as it stood: look_seat(a.seat, ...)
+        status, text, remember = look_main(a.repo, a.remote, a.peek) if a.main else look_seat_and_queue(a.seat, a.repo, a.remote, a.peek)
         if status == 0:
             print(text, flush=True)
             if remember:

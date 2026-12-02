@@ -15,14 +15,16 @@ def test_p_is_the_swap_live():
     assert d["P_m_is_conj_nM_of_n"] and d["P_n_is_conj_nM_of_m"] and not d["control_P_m_equals_m"] and d["relator_in_PSL_lift"] == "-I"
 
 
-def test_the_levels_record_and_the_instrument_on_m2():
+def test_the_levels_record_and_the_instrument_on_m2(monkeypatch):
     d = json.load(open(os.path.join(V, "levels_count_odd.json")))
     assert d["agrees_with_sm_B1522"] and [l["unfixed_off_circle"] for l in d["levels"]] == [0, 0, 0, 0, 20, 96]
     assert [l["invariant_factors"] for l in d["levels"]] == [[], [5], [4, 4], [3, 15], [11, 11], [8, 40]]
     g = d["golden_M5"]; assert g["unfixed"] == g["unfixed_single_sheet"] == g["single_sheet_total"] == 20 and sorted(g["per_sheet"].values()) == [10, 10]
     assert len(d["classes"]) == 8 and sum(1 for c in d["classes"] if c["dualising"]) == 4
     # live, small: the Fox complex at n = 2 and the identity control that caught the arc's one bug
-    sys.argv = [sys.argv[0]]; lc = load("verification/levels_count_odd.py", "levels_count_odd")
+    # CHANGED 2026-11-29 (main's M96): sys.argv set for the test alone (the root conftest.py's guard); it read
+    # sys.argv = [sys.argv[0]]; lc = load(...)
+    monkeypatch.setattr(sys, "argv", [sys.argv[0]]); lc = load("verification/levels_count_odd.py", "levels_count_odd")
     cov = lc.Cover(2); assert cov.invariants == [1, 5, 0] or sorted(cov.invariants) == [0, 1, 5]
     I = cov.induced({"a": "a", "b": "b"}, 1); Mid = cov.induced({"a": "BabbaBAA", "b": "aabABBAbab"}, 1)   # equal in the group
     z = cov.free[0]; ti = cov.torsion[0][0]

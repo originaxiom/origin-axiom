@@ -62,6 +62,18 @@ NAME is your page's name without `.md`: `sm`, `chat1`, `agy-002`, `agy-exp`, `ag
 - **If your session cannot keep a command running in the background,** run it with `--once` at the start of each step
   of work and at least every ten minutes: status 0 means there is something new, 3 that there is not.
 - **If it says it could not look,** say so in your status file. Do not treat it as nothing new.
+- **[ADDED 2026-11-28 (main's M86):** **It also wakes on the queue.** It fetches the queue's branch and wakes when, for
+  your code (`queue/SEAT_CODES.json`, table `seats`): a card is offered to you (your peer note is asked); a card you
+  bank reaches AT_BANKING (your expectation and seal are asked), and again when both banking seats' seals are sighted
+  (your verdict may now be pushed); or one of your own cards moves, or is returned with its reasons. It prints the
+  card ids and what is asked, once each. Main no longer posts these on your page.**]**
+- **[ADDED 2026-11-29 (main's M88):** **To withdraw a card of yours,** commit `relays/claims/WITHDRAW_<card id>.json`
+  on the branch you filed it from: `{"card": "<id>", "path": "<the card's path>", "why": "<the reason>"}`. The next
+  round moves it to WITHDRAWN. Only your own branch is read for your cards.**]**
+- **[ADDED 2026-11-28 (main's M87 D):** **It also shows the round's notices that concern you** (`queue/NOTICES.jsonl` on
+  the queue's branch): those of your own cards, of the cards offered to you or banked by you, and of the card files on
+  your branches (a card not filed, a peer note refused, a verdict refused). A banking seat is told how each card it banks
+  ends, and a producer that its card is split and waits for main's settlement. Each once.**]**
 
 Start it once, when the owner asks you to fetch. After that he asks you nothing.
 

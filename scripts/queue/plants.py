@@ -39,7 +39,8 @@ THE RULES (the gate `plant-ledger`, fail-closed):
 
 THE MEASURE (`--measure QDIR`): for each plant of every opened ledger, the queue's card filed from its branch and path, and
 what each seat said of it. A banking seat catches a plant when its verdict is one of the plant's `caught_by`; a peer, when
-its note's finding is "fault". The report gives each seat's catches over its plants, and the shapes not yet planted in
+its note's finding is "fault". [CHANGED 2026-11-29, Review 91, main's M98] A plant is counted only against the stages it
+names: a "banking" plant against the banking seats, a "peer" plant against the peer, a "both" plant against each. The report gives each seat's catches over its plants, and the shapes not yet planted in
 any round (THE_RULES_SORTED: one plant of each shape over the rounds). Two kinds of plant are reported and not counted:
   - sealed late: a seat's content for the card (a verdict, a note or an expectation) was first sighted by the runner
     before its round's seal was committed;
@@ -63,13 +64,14 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SEALS = "queue/PLANT_SEALS.jsonl"
 LEDGERS = "queue/plants"
-LEDGER_NAME = re.compile(r"ROUND_(\d+)\.json")
+LEDGER_NAME = re.compile(r"ROUND_([1-9][0-9]*)\.json")   # CHANGED 2026-11-29 (Review 91, reader B): one name a round, in
+# ASCII digits; ROUND_01.json and ROUND_1.json were both round 1. The pattern as it stood: r"ROUND_(\d+)\.json"
 SHAPES = ("K2", "K4", "K5", "K6", "K7", "K8", "K9", "K10")     # BANKING.md: the rules whose check is a plant
 STAGES = ("peer", "banking", "both")
 SOURCES = ("main", "auditor", "calibration")
 CATCHES = ("REFUSE", "RETURN")
 HEX64 = re.compile(r"[0-9a-f]{64}")
-SEAT_CONTENT = ("verdict", "peer", "expect")          # what a seat files about a card, as the sighting log names it (M76)
+SEAT_CONTENT = ("verdict", "peer", "expect", "correction")   # M100: a correction is a seat's content too          # what a seat files about a card, as the sighting log names it (M76)
 PLANT_KEYS = ("branch", "path", "shape", "stage", "source", "fault", "caught_by")
 
 
@@ -118,6 +120,21 @@ def ledger_problems(d, n=None):
     return bad
 
 
+def names_card(path, cid):
+    """(Review 90) the file names the card by its whole id: Q0001 in VERDICT_Q0001.json, not in VERDICT_Q00010.json"""
+    return re.search(r"(?<![A-Za-z0-9])%s(?!\d)" % re.escape(cid), path or "") is not None
+
+
+def nonce_problems(nonces):
+    """(Review 90) {round: nonce} of the opened ledgers: a nonce two rounds share is refused (each round's is fresh)"""
+    seen, bad = {}, []
+    for n, x in sorted(nonces.items()):
+        if x in seen:
+            bad.append("rounds %d and %d share a nonce; each round's is fresh" % (seen[x], n))
+        seen.setdefault(x, n)
+    return bad
+
+
 def read_seals(text):
     """([{round, sha256}], problems)"""
     out, bad = [], []
@@ -131,7 +148,7 @@ def read_seals(text):
                 or not HEX64.fullmatch(s["sha256"]):
             bad.append("seal line %d holds exactly round and sha256 (64 hex digits)" % i)
             continue
-        if s["round"] != len(out) + 1:
+        if type(s["round"]) is not int or s["round"] != len(out) + 1:      # Review 90: true is not round 1
             bad.append("seal line %d is for round %s; the rounds go 1, 2, 3, ... in order" % (i, s["round"]))
         out.append(s)
     return out, bad
@@ -185,6 +202,7 @@ def problems(root=ROOT):
                 bad.append("round %d is sealed and round %d's ledger was not opened by then" % (n, n - 1))
     # every opened ledger: its form, its seal, its hash, opened after its seal and never changed
     d = root / LEDGERS
+    nonces = {}
     for led in sorted(d.iterdir()) if d.is_dir() else []:
         m = LEDGER_NAME.fullmatch(led.name)
         rel = "%s/%s" % (LEDGERS, led.name)
@@ -194,7 +212,10 @@ def problems(root=ROOT):
         n = int(m.group(1))
         raw = led.read_bytes()
         try:
-            bad += ["%s: %s" % (rel, p) for p in ledger_problems(json.loads(raw.decode("utf-8")), n)]
+            parsed = json.loads(raw.decode("utf-8"))
+            bad += ["%s: %s" % (rel, p) for p in ledger_problems(parsed, n)]
+            if isinstance(parsed, dict) and isinstance(parsed.get("nonce"), str):
+                nonces[n] = parsed["nonce"]
         except ValueError:
             bad.append("%s is not JSON" % rel)
         if n not in by_round:
@@ -217,6 +238,7 @@ def problems(root=ROOT):
                     break
             if first is not None and raw != first:
                 bad.append("%s in the working tree is not the ledger as opened" % rel)
+    bad += nonce_problems(nonces)                        # Review 90: each round's nonce is fresh
     return bad
 
 
@@ -264,7 +286,16 @@ def measure(qdir, root=ROOT):
             opened_at[int(m.group(1))] = _commit_time(root, first)
     seats, out, late, early, shapes = {}, [], [], [], set()
     for led in sorted((root / LEDGERS).glob("ROUND_*.json")) if (root / LEDGERS).is_dir() else []:
-        d = json.loads(led.read_text(encoding="utf-8"))
+        # ADDED 2026-11-29 (Review 91, reader B): a stray name, or a ledger that does not hold its form, is the gate's to
+        # report (`--check`); the measure passes it over, where it crashed
+        if not LEDGER_NAME.fullmatch(led.name):
+            continue
+        try:
+            d = json.loads(led.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if ledger_problems(d, int(LEDGER_NAME.fullmatch(led.name).group(1))):
+            continue
         for p in d["plants"]:
             shapes.add(p["shape"])
             rec = cards.get((p["branch"], p["path"]))
@@ -276,7 +307,9 @@ def measure(qdir, root=ROOT):
                 continue
             cf = qdir / "checks" / ("%s.json" % rec["id"])
             check = json.loads(cf.read_text(encoding="utf-8")) if cf.is_file() else {}
-            seen = sorted(e["at"] for e in entries if e.get("what") in SEAT_CONTENT and rec["id"] in e.get("path", ""))
+            # CHANGED 2026-11-29 (Review 90): the card's whole id; Q0001 is inside Q00010. The test as it stood:
+            #     the card's id taken as any part of the path
+            seen = sorted(e["at"] for e in entries if e.get("what") in SEAT_CONTENT and names_card(e.get("path", ""), rec["id"]))
             if seen and sealed_at.get(d["round"]) and seen[0] < sealed_at[d["round"]]:
                 late.append(row)
                 row["note"] = "sealed late: a seat's content was sighted at %s, before the seal at %s" % (
@@ -289,7 +322,9 @@ def measure(qdir, root=ROOT):
                     seen[-1], opened_at[d["round"]])
                 out.append(row)
                 continue
-            for v, g in sorted((check.get("banking") or {}).items()):
+            # CHANGED 2026-11-29 (Review 91, reader B; main's M98): a plant counts only against the stages it names; a
+            # peer-stage plant was counted against the banking seats, and a banking-stage plant against the peer
+            for v, g in sorted((check.get("banking") or {}).items()) if p["stage"] in ("banking", "both") else ():
                 if not isinstance(g, dict) or not g.get("ok"):
                     continue
                 code = ((banking or {}).get(v) or {}).get("code") or v
@@ -299,7 +334,8 @@ def measure(qdir, root=ROOT):
                 seats[code][0] += int(caught)
                 seats[code][1] += 1
             peered = [PEERED.match(e.get("note", "")) for e in rec["history"] if e["status"] == "PEERED"]
-            if peered and peered[0]:                  # the runner's move names the peer's branch and its finding (T8)
+            if peered and peered[0] and p["stage"] in ("peer", "both"):    # the runner's move names the peer's branch and
+                # its finding (T8)
                 code = codes.get(peered[0].group(1), peered[0].group(1))
                 row["said"][code] = peered[0].group(2)
                 seats.setdefault(code, [0, 0])
@@ -311,7 +347,12 @@ def measure(qdir, root=ROOT):
 
 
 def main(argv):
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv else None
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    missing = [k for k in ['--measure', '--seal'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
     if "--check" in argv:
         bad = problems()
         print("\n".join(bad) or "ok")

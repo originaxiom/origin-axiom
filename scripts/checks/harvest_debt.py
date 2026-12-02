@@ -27,6 +27,10 @@ branch itself. --strict (used by `gates.py review-due`) fails on ANY debt: a rev
 the number and cannot close with unread seat results. Exit 1 = instrument integrity (pins
 missing/malformed, ledger unparseable) or a --selftest control failing.
 
+[ADDED 2026-11-28 (main's M86 point 3): a seat's claim card (`relays/claims/CLAIM_*.md`) changed past the pin is an item
+of its own, REGISTERED when the queue's branch holds a record for its branch and path (or a row of the seat names it), and
+a relay on the seat's branch that delivers cards the queue holds is answered with no RELAY_LEDGER row (relay_debt.py).]
+
 The check grades nothing. It counts. Reading and grading is the harvest arcs' work.
 """
 from __future__ import annotations
@@ -295,6 +299,7 @@ def _show(ref, path):
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import commit_day  # noqa: E402  (the day is the commit's: see that module)
+import relay_debt  # noqa: E402  (main's M86 point 3: the queue's record as the receipt, read the same way in both checks)
 
 
 def _today():
@@ -676,6 +681,23 @@ def named_on_main(names, _cache={}):
     return found
 
 
+# ---------------------------------------------------------------- the queue's record as the receipt (main's M86 point 3)
+def card_receipts(cards_new, branch, places, srows):
+    """(by the queue, by a row, unregistered): the seat's claim cards changed past its pin, split by what registers each:
+    the queue's record for (branch, path), else a ledger row of the seat that names the card's file"""
+    by_queue = sorted(p for p in cards_new if (branch, p) in places)
+    # CHANGED 2026-11-29 (Review 90): the row names the card's file as a whole name, not inside a longer one. The line as it
+    # stood: ... any(pathlib.Path(p).name in r["text"] for r in srows)
+    named = lambda name, text: re.search(r"(?<![\w.-])%s(?![\w-])" % re.escape(name), text) is not None
+    by_row = sorted(p for p in cards_new if p not in by_queue and any(named(pathlib.Path(p).name, r["text"]) for r in srows))
+    return by_queue, by_row, sorted(p for p in cards_new if p not in by_queue and p not in by_row)
+
+
+def relays_answered(paths, show, on_head, places, branch):
+    """the relays of `paths` (unrowed, on the seat's branch) that deliver cards the queue holds, every one, on that branch"""
+    return [p for p in paths if relay_debt.answered_by_queue(show(p), places, branch, exists=lambda c: c in on_head)]
+
+
 # ---------------------------------------------------------------- the live run
 def run(fetch=False, strict=False):
     t0 = time.time()
@@ -714,6 +736,7 @@ def run(fetch=False, strict=False):
     main_relays = {pathlib.Path(p).name for p in _ls(main_ref, "", recursive=True) if RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)}
     today = _today()
     totals = dict(new_unrowed=0, backlog=0, stale_rows=0, relays_unrowed=0, aged=0, index=0, mirror_lag=0, skipped=0)
+    places = None                               # main's M86 point 3: the queue's records, read once when first needed
 
     for seat in SEATS:
         k = seat["key"]
@@ -773,16 +796,30 @@ def run(fetch=False, strict=False):
                 ct = int(lines[0])
                 for p in lines[1:]:
                     age_by_path[p] = max(age_by_path.get(p, 0), ct)
-        new_age, unmapped = {}, []
+        new_age, unmapped, cards_new = {}, [], {}
         for p, ct in age_by_path.items():
             ids = path_ids(seat, p, idx)
             age = (today - datetime.date.fromtimestamp(ct)).days
             if ids:
                 for i in ids:
                     new_age[i] = min(new_age.get(i, 10 ** 6), age)
+            elif relay_debt.CARD_PATH_RE.fullmatch(p):
+                cards_new[p] = age                      # main's M86 point 3: a claim card is an item of its own
             elif not RELAY_FILE_RE.fullmatch(pathlib.Path(p).name):
                 unmapped.append(p)
         rec = reconcile(set(idx), rows_ids, new_age)
+        # ADDED 2026-11-28 (main's M86 point 3): a seat's claim card changed past the pin is registered when the queue's
+        # branch holds a record for its branch and path, or a ledger row of the seat names it; else it is NEW unrowed, and
+        # aged like any item. Main's hand row is no longer needed for a card the queue has filed.
+        branch = ref.split("/", 1)[1] if ref and "/" in ref else seat["branch"]
+        if cards_new and places is None:
+            places = relay_debt.queue_places()
+        by_queue, by_row, unreg = card_receipts(cards_new, branch, places or set(), srows)
+        rec["new_rowed"] += ["card:" + p for p in by_queue + by_row]
+        rec["new_unrowed"] += ["card:" + p for p in unreg]
+        rec["aged"] += ["card:" + p for p in unreg if cards_new[p] > STALE_DAYS]
+        new_age.update({"card:" + p: cards_new[p] for p in unreg})
+        s["cards_registered_by_queue"] = len(by_queue)
         # P-541: the pin is at or past every commit the seat's rows cite on its line
         rc, after = _git("rev-list", f"{pin}..{head}")
         lag = pin_lag([c for r in srows for c in CITED_RE.findall(r["path"])], set(after.split()) if rc == 0 else set())
@@ -799,7 +836,16 @@ def run(fetch=False, strict=False):
         relays = [p for p in _ls(head, "", recursive=True) if RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)
                   and pathlib.Path(p).name not in main_relays]
         s["relays_on_branch"] = len(relays)
-        s["relays_unrowed"] = sorted(pathlib.Path(p).name for p in relays if pathlib.Path(p).name not in rnames)
+        # CHANGED 2026-11-28 (main's M86 point 3): a card-delivery relay whose cards the queue holds, on this branch, is
+        # answered by the queue's record and needs no RELAY_LEDGER row. The line as it stood:
+        # s["relays_unrowed"] = sorted(pathlib.Path(p).name for p in relays if pathlib.Path(p).name not in rnames)
+        unrowed_paths = [p for p in relays if pathlib.Path(p).name not in rnames]
+        if unrowed_paths and places is None:
+            places = relay_debt.queue_places()
+        on_head = set(_ls(head, "relays/claims/")) if unrowed_paths else set()
+        answered = relays_answered(unrowed_paths, lambda p: _show(head, p), on_head, places or set(), branch)
+        s["relays_answered_by_queue"] = sorted(pathlib.Path(p).name for p in answered)
+        s["relays_unrowed"] = sorted(pathlib.Path(p).name for p in unrowed_paths if p not in answered)
         s["relays_unrowed_named_on_main"] = sorted(n for n in s["relays_unrowed"] if n in named_on_main(s["relays_unrowed"]))
         # mirror lag
         if len(seat["remotes"]) > 1 and seat["remotes"][1] in remotes:
@@ -845,6 +891,9 @@ def print_report(rep, verbose=True):
                 print(f"             STALE rows (ids in the ledger, not in the seat's index): " + ", ".join(s["stale_rows"][:20]))
             if s["relays_unrowed"]:
                 print(f"             relays without a RELAY_LEDGER row: " + ", ".join(s["relays_unrowed"][:6]) + (" …" if len(s["relays_unrowed"]) > 6 else ""))
+            if s.get("relays_answered_by_queue") or s.get("cards_registered_by_queue"):
+                print(f"             answered by the queue's record (M86): {len(s.get('relays_answered_by_queue', []))} relay(s) "
+                      f"delivering cards, {s.get('cards_registered_by_queue', 0)} card(s) past the pin")
             if s["aged"]:
                 print(f"             AGED (unrowed > {STALE_DAYS}d): " + ", ".join(s["aged"]))
     for line in rep.get("integrity", []):

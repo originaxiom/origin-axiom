@@ -1,0 +1,65 @@
+[
+ {
+  "key": "A1",
+  "folder": "A",
+  "path": "scripts/queue/intake.py",
+  "original": "if w[\"card\"] != cid or w[\"path\"] != rec[\"card_path\"]:",
+  "planted": "if w[\"card\"] != cid and w[\"path\"] != rec[\"card_path\"]:"
+ },
+ {
+  "key": "A2",
+  "folder": "A",
+  "path": "scripts/queue/intake.py",
+  "original": "and cards[q][\"status\"] != \"VERIFIED\" and not QS.MOVES.get(cards[q][\"status\"])]",
+  "planted": "and cards[q][\"status\"] != \"VERIFIED\" and QS.MOVES.get(cards[q][\"status\"])]"
+ },
+ {
+  "key": "A3",
+  "folder": "A",
+  "path": "scripts/queue/intake.py",
+  "original": "or named is None or (peer[\"code\"], peer[\"branch\"]) == named:",
+  "planted": "or named is None or (peer[\"code\"], peer[\"branch\"]) != named:"
+ },
+ {
+  "key": "B1",
+  "folder": "B",
+  "path": "scripts/queue/land.py",
+  "original": "    if full(named) != added:\n",
+  "planted": "    if not added:\n"
+ },
+ {
+  "key": "B2",
+  "folder": "B",
+  "path": "scripts/gates/gates.py",
+  "original": "    if n < REVIEW_OPEN:\n",
+  "planted": "    if n <= REVIEW_OPEN:\n"
+ },
+ {
+  "key": "C1",
+  "folder": "C",
+  "path": "queue/SETTLEMENTS.json",
+  "original": "keeps 16 monomials, none with a colour-triplet weight, and drops 24",
+  "planted": "keeps 16 monomials, none with a colour-triplet weight, and drops 20"
+ },
+ {
+  "key": "C2",
+  "folder": "C",
+  "path": "relays/claims/main_frontier/hand_one_relation.py",
+  "original": "g = [[-1, -1], [2, 1]] in SL(2, Z), of order 4, carries LR",
+  "planted": "g = [[-1, -1], [2, 1]] in SL(2, Z), of order 6, carries LR"
+ },
+ {
+  "key": "C3",
+  "folder": "C",
+  "path": "relays/claims/CLAIM_2026-11-29_main_the_hand_is_one_relation_in_every_naming.md",
+  "original": "the levels 9, 27 and 81 for the reversed tick read with g C g^-1",
+  "planted": "the levels 9, 27, 81 and 243 for the reversed tick read with g C g^-1"
+ },
+ {
+  "key": "C4",
+  "folder": "C",
+  "path": "extracts/REVIEWS_Review_90.md",
+  "original": "Eight of nine were caught;",
+  "planted": "Nine of nine were caught;"
+ }
+]

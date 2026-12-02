@@ -50,7 +50,8 @@ QS = _load("queue_schema_for_custody", HERE / "queue_schema.py")
 CF = _load("card_form_for_custody", HERE / "card_form.py")
 LOG = "queue/SIGHTINGS.jsonl"
 LINE_FIELDS = ("at", "branch", "commit", "path", "blob", "what")
-WHATS = ("card", "script", "peer", "expect", "seal", "verdict")   # T8: a peer note; T9: the banking files
+WHATS = ("card", "script", "peer", "expect", "seal", "verdict", "correction")   # T8: a peer note; T9: the banking files;
+# M100: a correction of a sealed verdict's script
 FIXED = ("id", "seat_code", "branch", "commit", "card_path", "refiles")
 
 
@@ -193,6 +194,9 @@ def history_problems(root, ref):
                 old, new = json.loads(a), json.loads(b)
                 if any(old.get(f) != new.get(f) for f in FIXED):
                     bad.append("%s at %s changes a field that never changes" % (path, c1[:9]))
+                # ADDED 2026-11-30 (main's M101): the card text's SHA-256, once recorded, never changes
+                if "claim_sha256" in old and old.get("claim_sha256") != new.get("claim_sha256"):
+                    bad.append("%s at %s changes its claim_sha256, which never changes once given" % (path, c1[:9]))
                 if new.get("history", [])[:len(old.get("history", []))] != old.get("history", []):
                     bad.append("%s at %s rewrites the card's past history" % (path, c1[:9]))
             except (ValueError, AttributeError, TypeError):

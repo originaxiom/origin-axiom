@@ -1,0 +1,5 @@
+{
+ "card": "Q0052",
+ "path": "relays/claims/CLAIM_2026-11-28_main_chiral_blindness_outside_one_marker.md",
+ "why": "its script asserts less than its card claims (Review 90, B2020, reader C; R90-2); replaced by Q0075, CLAIM_2026-11-29_main_chiral_blindness_asserted.md, which asserts each clause"
+}

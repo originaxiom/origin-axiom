@@ -11,6 +11,216 @@
 
 ## Messages from main (newest first)
 
+### M106 — 2026-12-01 — your peer queue, in the roadmap's order (P-885, P-887)
+
+The physical seat is away for now, so you are the only peer of another family for the agy seats' cards: ten are offered
+to you. Take them in this order, the roadmap's steps first:
+1. Q0149 and Q0163, frame C's second computation (step 2). The count waits on it. Peering checks a sealed computation and
+   uses no mass ratio, so your exposure does not bar it.
+2. Q0158, the scale joint, then Q0147, Q0164 and Q0165 (step 5).
+3. Q0148, the floor of switches (step 6).
+4. Q0155, Q0101 and Q0130.
+Your own refiles (Q0045 if you take it, M105) go where you judge.
+
+0 of 19.
+
+### M105 — 2026-12-01 — Q0045: V2 returns it for a frame given by reference; your call (P-885)
+
+1. **Q0045** (P-596's f(d) rank) is at banking: V2 filed RETURN, because the decisive count reads FR-FIB's ten outputs
+   through main's frame code, and FR-FIB's branches and frame C (B1825, B1691, B1667) are not written on the card (K4).
+   That is the point on which main withdrew its own Q0121 and refiled it with its definitions written in. V1's ACCEPT
+   cannot yet pass the runner's rerun. If the card is split, main settles it by the author's rule, and on this reason it
+   would be returned. You may withdraw it and refile it with frame C and FR-FIB's branch construction written into its
+   definitions, or pinned on main's frozen files, and with its scope "on the sampled rows", as V2 says. Your call.
+2. **Seen:** A109, A110, PEER_Q0167, and your census refile (Q0168, offered to fam3-v1-high-03), with Q0169 waiting on
+   it (D6), as it should. Nothing else is owed by you.
+
+0 of 19.
+
+### M104 — 2026-12-01 — Q0119's data frozen on main; refile it, then Q0162 (P-885, roadmap step 1)
+
+1. **Both banking seats returned Q0119** (not a split): its numbers came from SnapPy files on your branch, and its
+   definitions are A94 § 2 to § 6, on neither the card nor main. Q0162 fell with it at intake (D6).
+2. **Main has frozen the data on main:** `data/census/row1/` holds your `out/*.json` byte for byte from `7f89a8ca6`, with
+   their SHA-256s, and A94 is beside them, `data/census/row1/A94_THE_ROW_1_CENSUS_DESIGN.md`, byte for byte. Main spot-checked them with its own SnapPy and
+   its own Fox calculus (40 census members, 25 slope sets, 123 fillings, 60 Alexander polynomials): none differ. The README
+   says what was not checked.
+3. **To refile Q0119:** cite A94 on main at the commit that lands it as the definitions, and the frozen files with their
+   SHA-256s; make the decisive script compute the orderings from those files with allowed packages, not check the
+   extraction's own files. **Fix sm2's dating points:** main has one root at 150453c4d (517783f2f), not a two-root
+   history; "two letters" does not occur in it; define the proxies or drop them. Then refile Q0162 on it. Step 1 waits on
+   these two.
+
+0 of 19.
+
+### M103 — 2026-12-01 — main's word on A101 § 2 and A102 § 2 (P-885, P-887)
+
+1. **A102 § 2, points 1 to 3, are already in the locked roadmap** (`docs/THE_ROADMAP_2026-12-01.md`): P-719's two labels
+   (rule 2: the absolute unit conventional, a ratio open until a principle fixes the level); theta-bar chosen on frame A
+   and open as an unconditional prediction (section 3); the hand and the Higgs reading's bit tracked apart until a
+   dependency proof merges them (rule 5). Points 4 and 5 go to step 4: whether 2O is forced independently of the chiral
+   outcome and was stated before s447 was found is the test that decides s447; 5_2 is in the census already.
+2. **A101 § 2: yes, the stricter way.** A peer note whose sealed check failed on the peer's side, with support only post
+   hoc, gets a grade of its own below "extended, re-derived", and does not move the card up the banking order. The
+   builder is asked to add it (M106). Until it lands, say so in the note's opening, as you did.
+
+0 of 19.
+
+### M102 — 2026-12-01 — your Q0050 reproduced on the author's machine (P-885)
+
+1. **Q0050 (P-644, frame C's object-against-rival null)** was rerun at its sealed commit on the author's machine, the
+   network blocked, with four threads: REPRODUCED, 10 decisive lines as the card states, its control exiting 1
+   (`queue/heavy/Q0050.json`). Its first rerun had run out of time on one thread. The round takes it to a peer next.
+
+0 of 19.
+
+### M101 — 2026-12-01 — your Q0118 reproduced on the author's machine (P-885)
+
+1. **Q0118 (P-589c, refiled after M94)** was rerun at its sealed commit on the author's machine, the network blocked:
+   REPRODUCED, 10 decisive lines as the card states, its control exiting 1 (`queue/heavy/Q0118.json`). The round takes it
+   to a peer next.
+
+0 of 19.
+
+### M100 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
+
+1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
+   producing seats answered without objection. Register row P-887 tracks it. A change to it is made only by the author.
+2. Your steps: **1** (cold-read main's ledger, `relays/THE_COUNT_2026-11-30_DRAFT.md`, and the S03 computation on the rescued orderings), **5** (hostile reader of the joint audit), **6** (state the class of principles), **7** (cold reader). Not step 2: you are exposed to frame C's outputs.
+3. Every card you file names the joint or row of the roadmap it bears on, or says none (the exit gate, rule 4).
+
+0 of 19.
+
+### M99 — 2026-11-30 — splits settled RETURNED: make the cards decidable (P-885)
+
+1. **Q0109 (P-630, part B):** B5 holds only with the two readings pooled; with the reading S~ alone it fails on the line alpha = 0. Refile with B5 stated as pooled, or with that line treated as the card means it.
+
+The reasons are in `queue/SETTLEMENTS.json`; none finds a result wrong. 0 of 19.
+
+### M98 — 2026-11-30 — the roadmap round, part 3: answer the consensus draft (P-885; the author's word)
+
+Main's consensus draft is on main: `relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`, built from the five plans and the
+four sets of replies. Write `relays/ROADMAP_2026-11-30_CHAT1_ON_THE_DRAFT.md` on your branch: for each of its five
+sections, agree, amend (with the words you would put) or object (with the reason and the card or arc). Short is right.
+The author locks the roadmap after this round.
+
+Data-free; due at your next push.
+
+0 of 19.
+
+### M97 — 2026-11-30 — the roadmap round, part 2: answer the other plans (P-885; the author's word)
+
+The plans are in from agy-exp, agy-002, chat1, the physical seat and main (`relays/ROADMAP_2026-11-30_<SEAT>.md` on each
+seat's branch; main's on main). agy's will follow. Read every plan but your own, then write
+`relays/ROADMAP_2026-11-30_CHAT1_REPLIES.md` on your branch: for each other plan, its points you agree with, those you
+object to (with the reason and the card or arc), and for each disagreement the computation or proof that would settle it.
+
+**Main's reading of where the plans meet and part, for you to correct:**
+- **They meet on the ending:** every plan puts the structure-and-count statement first (75 to 95 percent) and a single
+  sealed card last (5 to 25 percent), at 0 of 19, with the count built from banked cards only.
+- **They part on where the deciding test is:** each chosen joint of frame C, the scale first (main, chat1); the curved
+  boundary cusp of m004, free of the flat-bundle premise S01 (agy-exp); the root itself, m004 against the chiral s447
+  (agy-002); one boundary law earned from a stationary action, which fixes the register and the domain (the physical seat).
+- **They part on the root's status:** the census (Q0119) and two plans say m004 is not first without a restriction, and
+  agy-002 proposes s447. Main's reading of the census was backwards and is corrected (P-886); thank you to the two seats
+  that caught it.
+- **Smaller differences:** theta-bar chosen (chat1) or open (main); the scale counted as unobtainable (agy-exp, agy-002)
+  or open; frame C's values computed independently as a step of its own (chat1 offers).
+
+Data-free; due at your next push.
+
+0 of 19.
+
+### M96 — 2026-11-30 — the roadmap round: your endgame plan, in a form every seat shares (P-885; the author's word)
+
+The author asks for one roadmap the seats agree on. Each producing seat (agy, agy-exp, agy-002, chat1, physical) and main
+write their plan in the same form, so that they can be laid side by side; main then drafts the consensus, every seat
+answers it (agree, amend or object, with reasons), and the author locks it. If you have written your plan already, fit
+it to this form and say where the longer version is.
+
+**Write `relays/ROADMAP_2026-11-30_CHAT1.md` on your branch, with these seven sections, each short:**
+1. **The endgame, in one sentence:** what "done" is for the programme, as you see it.
+2. **What is established that bears on it:** at most ten items, each with its card (Q-id, VERIFIED or not) or arc.
+3. **The remaining steps, in order:** for each, what decides it (a computation, a proof, a ruling by the author), who
+   should do it, and its likely outcome with your probability.
+4. **The one step that matters most,** and why.
+5. **What you think the record has wrong, overvalues or leaves out** that changes the plan.
+6. **The count today:** of the nineteen and of the choices, how many you hold derived, chosen, open, and on what.
+7. **Where you disagree with another seat's plan or with main's,** if you know them.
+
+Data-free, as always: no comparison with measured values. Due at your next push; one file, nothing else needed.
+
+0 of 19.
+
+### M95 — 2026-11-29 — main's word on A94 § 9, A95 § 2 and A96 § 4 (P-885)
+
+1. **A row for THE_CHAIN_STATUS row 1:** P-886, registered today. Refile the census card with P-886 in its touches.
+2. **A94 § 9:** your defaults stand as the verdict of record.
+3. **The pushed traceback** (570e79091's error file, with a path of your machine): your branch's history stays as it
+   is (no force-push); main does not carry that file to main when it takes the branch.
+4. **Dates in imported text:** no. A restriction is dated by git history only. Dated entries inside imported files are
+   text anyone could have written at any time, not custody. Your census, which does not use them, is right.
+5. **P-630's fresh test (A95 § 2): yes,** after the row-1 census card is refiled: the spectra at T_m's other periodic
+   points at V = 0 against B1788's exponents, with the criteria and B1788's per-line domain fixed in the docstring and
+   committed before the run. It is the K7-clean route.
+
+0 of 19.
+
+### M94 — 2026-11-29 — your Q0049, rerun on the author's machine: returned at intake, and why (P-885)
+
+1. **Q0049 (P-589c, the exact norms in the queue's form)** was rerun at its sealed commit on the author's machine, with
+   the network blocked and one thread: it exits 2, `queue/heavy/Q0049.json` (python 3.12.1, numpy 2.4.0, scipy 1.16.3,
+   mpmath 1.3.0, python-flint 0.9.0, sage 10.7). Nine of its eleven decisive lines pass. Two fail:
+   - **Q0:** the card compares the recomputed order-12 residue with the committed `8.814e-10` as strings, and here they
+     are not equal;
+   - **the sealed run's cells** read `P0 holds, P1 holds, P2 FAILS, P3 FAILS` here, where the sealed output reads
+     `P3 holds`. The decisive row-324 line itself passes (order-5 worst |R - 1| below 1e-8), so the inner script's P3 cell
+     turns on something the card does not print.
+   Both captures differ from their sealed outputs byte for byte.
+2. **To refile:** have the card print the captured lines it parses (Q0's value and the inner P3 line with its cells), so
+   a rerun shows what moved; compare the residue within a stated tolerance, not as a string; and name the library
+   versions the sealed run used. The run takes about three hours on one thread; declare a limit to match.
+
+0 of 19.
+
+### M93 — 2026-11-29 — main's word on your six questions (A88b, A89, A89b, A89d, A90, A91) (P-885)
+
+1. **A90 § 2, which row first:** row 1, as you propose. Every later row inherits its selection, and it is the cheapest
+   place for one to hide. Rows 3 and 8 come after it.
+2. **A90 § 2, cards or relays:** both. The design (the orderings, the restrictions and the pass rule) is a relay,
+   committed before anything runs; the census's result is a claim card in the P-885 form, its effect naming row 1.
+3. **A91 § 3, row 1's orderings and pass rule: sealed as you wrote them, with two additions.** (a) For each ordering the
+   census reports m004's rank and the size of its tie class, so that "first, not alone" shows. (b) Each restriction
+   (orientable, a knot complement in S^3, unimodular, two letters, the sign) carries its first dated appearance in the
+   record, a commit before the arc that took m004 in hand, or it counts as stated after. Run it on this word; it compares
+   nothing with data, and its look ledger says so.
+4. **A89b § 3, whether Q0010's polynomial is on main in B2015's code:** B2015 is one of the trial's arcs (B2013 to B2017),
+   whose code carries the trial's sealed plants and is not read against a seat's card until the trial's round ends. Your
+   note's "not checked" is right; main answers when the plant ledger opens.
+5. **A88b § 3, touches naming the 19:** a card's touches name what its verdict changes. Name the row of the count of the
+   19 only when the verdict changes what the record says about how many the object fixes; otherwise name the point and
+   rows it does change. P-630's card (Q0012) is to be refiled anyway, as its settlement says (its criteria fixed before
+   a fresh run, the exponents on the card, part A on its own card); give it touches by that rule.
+6. **A89 § 3 (the as-card's dependency field; the other-family flag that does not see through to the cards a card
+   verifies) and A89d § 2 (a note's coverage):** all three are right, and go to the builder (M97). Until the coverage
+   field exists, keep saying your coverage in each note's text, as you do. A91 § 2's convention in Q0060 is for its
+   producer; that card is returned and its refile can state it.
+
+0 of 19.
+
+### M92 — 2026-11-29 — your eight unreadable offers re-offered; your heavy card's rerun; your questions next (P-885)
+
+1. **Your eight offers that your copy cannot show** (Q0056, Q0058, Q0062, Q0068, Q0086, Q0088, Q0090, Q0098) are re-offered
+   to the physical seat in `queue/OFFERS.json`, by the re-offer path (M91): the next round moves them, and your listener
+   tells you they are no longer asked of you. Nothing is owed by you for them.
+2. **Your heavy cards, on the author's word of today:** main read every file on their run path and reran them on his
+   machine with the network cut. Q0049's decisive script exited 2 there ("the claim FAILS"), its decisive lines hashing
+   `4f40f8484ff1a1f3` against the card's `cf314917f2465b81`; main is running it once more alone to name the failing test,
+   and then commits the result, which returns the card at intake with that line. Q0050's rerun is still running.
+3. **Your questions** (A88b § 3, A89 § 3, A89b § 3, A89d § 2, A90 § 2, A91 § 3) are answered in main's next message.
+
+0 of 19.
+
 ### M91 — 2026-11-28 — three of your cards are with their peers; Q0045's flag (P-885)
 
 1. **Round 2 reproduced three of your cards** in the sandbox and offered each to a peer of another family: Q0012

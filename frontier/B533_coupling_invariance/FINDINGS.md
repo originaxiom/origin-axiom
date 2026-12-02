@@ -61,6 +61,12 @@ version of this section listed the pair as a repeated real eigenvalue
 −0.618 — that was the real part only; corrected in the audit.
 
 ### S2: All five matrices are GL(4,ℤ)-conjugate  [REVERSED by the audit]
+*[CORRECTED 2026-12-01, Review 93 (R90-3, from Review 90's reader C): "all five" overstates. Type 4 has five return
+words (rc = 5, an extra zero eigenvalue), so its induced matrix is 5 × 5 and is not a GL(4, ℤ) matrix. The explicit
+conjugators below link types 2, 3 and 5 to type 1, and Latimer–MacDuffee covers the integer matrices with the quartic
+charpoly, which type 4's characteristic polynomial (with its factor x) is not. What is proved is that the four 4 × 4 types
+(1, 2, 3, 5; 31 of the 34 observation points) are GL(4, ℤ)-conjugate, and the CONSEQUENCE below holds for those
+points. Whether type 4's nonzero part is the same ℤ-module with its σ-action is not shown here.]*
 The charpoly x⁴−2x³−5x²−4x−1 is irreducible over ℚ (Galois group D₄,
 proven via the classical biquadratic criterion on x⁴−x²−1: r = −1 and
 r(p²−4r) = −5 are both non-squares).

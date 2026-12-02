@@ -1037,14 +1037,53 @@ by a gate. All three were caught by asking *what is this check actually looking 
 
 ## The review fires, and the owner alone may hold it — GATED (`review-fires`)
 
-**The rule.** Past twice its period — 40 merges on main's first-parent line since the last review's anchor — the
-decadal review is not a report but a block: `review-fires` fails the push unless `docs/progress/REVIEW_WAIVER.md`
+**The rule.** From twice its period — the 40th merge on main's first-parent line since the last review's anchor — the
+decadal review is not a report but a block [CHANGED 2026-11-29, Review 91: this read "Past twice its period — 40
+merges", and the gate fires at the 40th, not past it]: `review-fires` fails the push unless `docs/progress/REVIEW_WAIVER.md`
 carries an owner's line `- waived <date> by the owner through <N> merges: <reason>` that still reaches. The 20-merge
 counter stays as the due notice.
 
 **Why it exists.** Review 58 ran 61 merges late against a period of 20 (Review 57 ran 44 late), and the counter
 printed "DUE" through every push in between. A report nobody must act on is not a gate (the owner, 2026-09-18;
 R58-1, approved 2026-10-02).
+
+## A review is opened by the 34th merge — GATED (`review-opened`)
+
+**The rule.** From the 34th merge on main's first-parent line since the last review's anchor, a push to main is refused
+unless `docs/progress/REVIEWS.md`, after that anchor, holds the next review's block, opened:
+
+```
+## Review <n> (opened YYYY-MM-DD)
+
+- **held head:** `<the commit the readers' copy is cut at>`
+- **plants, SHA-256:** `<the SHA-256 of the sealed plant list>`
+```
+
+`<n>` is one more than the last review entered. The held head is a commit the pushed one descends from. A block followed
+by its anchor-commit is a review entered, not one open. The commit that writes the block passes, since the block is in
+its own tree, and so do the review's own commits until its entry writes the anchor. The 40 of `review-fires` stands as
+it is.
+
+**Why it exists.** Reviews 81, 84, 85, 87 and 90 were opened late, each at `review-fires`' refusal at the 40th or 41st
+landing since the anchor, though a review is to open by the 34th. The count was printed at each push, and no push had to
+read it (R90-5, main's M93, 2026-11-29).
+
+## A lock's own module is its own, and a test leaves shared state as it found it — GATED (`lock-own-modules`) and GUARDED (`conftest.py`)
+
+**The rule.** An arc's lock imports no module of its own folder by bare name when another arc defines a module of that
+name. It loads it by its path, under its arc's name (the `_own` of the seven locks mended at M96). A name only one arc
+defines may still be imported bare. And no test leaves `sys.argv`, the working directory, or an arc's module in
+`sys.modules` changed: the root `conftest.py` fails a test that does, after restoring them for the next. It restores
+mpmath's precision after every test, as `tests/conftest.py` does for the tests under it.
+
+**Why it exists.** In the full suite on a fresh clone the locks of B1965 and B1968 failed, and every landing was refused
+on them (main's M96). Both passed alone.
+- **B1968:** its `import reach` found B2003's `reach.py`, whose folder B2003's lock, collected after it, had put first on
+  `sys.path`.
+- **B1965:** its `import scan` found B1742's `scan`, already in `sys.modules`. `tests/test_b1745_the_frame_locks_on_main.py`
+  loads B1745's `frame_locks.py`, which imports B1742's `scan`.
+
+46 module names are defined by more than one arc. Eight locks imported such a name bare from their own folder.
 
 ## Carried action items age — GATED (`carry-age`)
 

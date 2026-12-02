@@ -7,7 +7,9 @@ does not hold. This page has the most rules because your independence depends on
 
 - **Only cards that decide something,** already REPRODUCED at intake: a card that moves a register row, a law-map row or a
   scoreboard code.
-- **For each card:** the card, its decisive script and output, and the intake's record check. Nothing else of the record but the arcs and rows the card names as its premises on main.
+- **For each card:** the card, its decisive script and output, and the intake's record check. [ADDED 2026-11-30, main's
+  M101] Read the card at `queue/claims/<card id>.md` on the queue's branch, the runner's copy of it at its sealed commit;
+  you never fetch the producer's branch. Nothing else of the record but the arcs and rows the card names as its premises on main.
 - **Not:** the peer's note, the other banking seat's verdict, the producer's discussion, or the plant ledger.
 
 ## What you deliver
@@ -15,7 +17,9 @@ does not hold. This page has the most rules because your independence depends on
 One verdict file per card, on your own branch:
 - **ACCEPT**, **RETURN** or **REFUSE**, with the reason in one paragraph. RETURN: the card might hold, but not as filed, or
   cannot be decided as filed; say what would make it hold or decidable. REFUSE: it does not hold;
-- your own code, sharing nothing with the producer's script, and its output;
+- your own code, sharing nothing with the producer's script, and its output. [ADDED 2026-11-29, main's M99] Your
+  script exits 0 when it ran and printed its decisive lines, whatever the verdict; non-zero only when it could not
+  compute. Say the verdict in the verdict file, never by the exit: the round refuses a run that exits non-zero;
 - your expectation, committed before you run;
 - the hash of the verdict, committed before either banking verdict on that card is opened.
 

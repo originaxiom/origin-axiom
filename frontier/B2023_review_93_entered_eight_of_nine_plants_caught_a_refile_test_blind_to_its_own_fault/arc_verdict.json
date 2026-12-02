@@ -1,0 +1,23 @@
+{
+ "id": "B2023",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2022"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the record's window aee35ccb3 to d10e0bd11",
+  "object": "the framework's landings of M103 to M108, main's settlements of six split cards, main's withdrawals and refile, the heavy reruns of Q0050, Q0118 and Q0166, row 1's census frozen on main, the routes to the third banking seat, the count's draft and main's messages to the seats",
+  "reach": "single",
+  "hypotheses": "readers of main's own model family that wrote none of it; the plants sealed by sha256 before reading, each checked to apply once; the trial's arcs and the plant ledger not read"
+ },
+ "claim_one_line": "REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with the fault it was written for (to the builder, M111); main's stale count cell and B533's 'all five' overstatement corrected",
+ "weave_or_thread": "neither (a review of the record's own window)"
+}

@@ -834,3 +834,55 @@ Touched at Review 89 (its anchor `47ece044b`). **The window (`64cc951b3` to `47e
 - **Owed from this window:** the builder's four (R89-1); 51 more law-map rows to judge at their sources (R89-2); a dated mend read clause by clause beside its source (R89-4).
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 90)
+
+Touched at Review 90 (its anchor `a2229a93f`). **The window (`47ece044b` to `a2229a93f`) holds the framework's landings and two new frontier claims:**
+- the claim queue's whole path landed: each claim rerun in a sandbox, offered to a reader of another family, banked blind by two readers, landed by one tool; a push to the record now starts a round, the round makes its own offers, a split is settled by a commit on the record, a landing no longer freezes the record, and each reader is told what concerns it;
+- nine LAW_MAP rows mended at their sources; two frontier claims filed: the whole is blind to its charged sectors outside one exceptional triple, and on the two-counts register the hand is fixed by the direction of the principle's double tick (each of the three double ticks run picks one charge rotation);
+- **Review 90 (B2020):** three cold readers caught eight of nine planted faults (the one missed had a true reading, the planter's fault); four real faults mended at once; one filed claim found to assert less than it states, said in the open; the queue's code findings sent on as patches to be tested; the trial's arcs are left to the trial (R88-2, carried).
+- **Owed from this window:** the queue's code findings and a path to withdraw a claim (R90-1); the chiral-blindness claim mended (R90-2); B533's conjugators (R90-3); plants false under every reading (R90-4); the review's count read at every push (R90-5).
+
+Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 91)
+
+Touched at Review 91 (its anchor `c2cedf651`). **The window (`a2229a93f` to `c2cedf651`) holds the framework's third landings:**
+- a claim's producer can withdraw it; a claim resting on a premise that ended unbanked is returned instead of waiting for ever; a claim can be re-offered to another reader; a split between the two blind readers is settled in the open, with its reasons, and can be landed; a heavy claim's rerun takes a longer limit; a review is opened in time by the gate itself;
+- five splits settled, four returned and one verified after its disputed points were recomputed; two filed claims withdrawn and refiled so that each asserts what it claims;
+- **Review 91 (B2021):** three cold readers caught nine of nine planted faults; the record's own faults they found (a register note never written, three settlement reasons saying more than their verdicts, a misquotation) are mended or corrected; the queue's code findings sent on as patches to be tested.
+- **Owed from this window:** the queue's code findings (R91-1); two tests that fail only inside the full suite (R91-2); a register note read against its source when the trial's ledger opens (R91-3).
+
+Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 92)
+
+Touched at Review 92 (its anchor `aee35ccb3`). **The window (`c2cedf651` to `aee35ccb3`) holds:**
+- a way to correct a checker's sealed script without changing its finding; a stand-in checker for claims a checker may
+  not judge; each claim's text kept where every checker can read it; a third checker;
+- the census of 1,199 hyperbolic manifolds frozen on the record, so census claims can be checked without the tool that
+  made them;
+- a roadmap the producers agreed among themselves and the author locked: first a cold-read statement of what the object
+  derives, chooses and leaves open, then a field and domain test before any comparison with measurement;
+- **Review 92 (B2022):** three cold readers caught nine of nine planted faults; two real faults in the checking code are
+  being mended, and a stale count in the lead's own plan is corrected.
+
+Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 93)
+
+Touched at Review 93 (its anchor `d10e0bd11`). **The window (`aee35ccb3` to `d10e0bd11`) holds:**
+- each claim now names the free choice or quantity it bears on, and the checks count claims by that effect; a checker's
+  rounding digits can be read as the bounds it tested, without changing its finding;
+- six split verdicts settled, each returned for one point, with every number reproduced; the lead's own claim on the
+  coset spaces withdrawn and refiled with its definitions written out, and rerun;
+- the extraction behind the census of the root frozen on the record, spot-checked with independent code;
+- the backlog of claims waiting for a second checker routed to a third checker;
+- the count's draft updated with twenty banked claims, none of which derives one of the nineteen. A dimension gate is
+  banked: the three-dimensional object supplies no fourth dimension and no chirality grading, and a four-dimensional
+  extension is priced as a choice;
+- **Review 93 (B2023):** three cold readers caught eight of nine planted faults. The missed one shows a test that passes
+  with the very fault it was written to stop, and it is being mended. A stale line in the count and an old overstatement
+  (B533: four of five matrices conjugate, not five) are corrected.
+
+Nothing is compared with data. 0 of 19.

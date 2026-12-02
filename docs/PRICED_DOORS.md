@@ -846,3 +846,53 @@ Touched at Review 89 (its anchor `47ece044b`). **The window (`64cc951b3` to `47e
 - **Owed from this window:** the builder's four (R89-1); the 51 law-map rows the mended screens now name (R89-2); dated mends read clause by clause beside their arcs (R89-4).
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 90)
+
+Touched at Review 90 (its anchor `a2229a93f`). **The window (`47ece044b` to `a2229a93f`) holds the framework's landings and main's two frontier cards:**
+- T7b part 2 to T12 and main's M76 to M87 landed: the intake runner and its sandbox, the peer stage, the banking stage, the landing tool, the plant ledger; a push to main starts a round, the round makes the offers by the offers tool's rule, a split is settled by `queue/SETTLEMENTS.json` on main, a landing writes itself again on main as it stands, and each seat's listener shows the round's notices of its cards;
+- nine LAW_MAP rows mended at their sources (R89-2, P-589); main's frontier cards Q0052 (the whole's chiral blindness outside one exceptional triple) and the hand and the tick's direction (each of the three double ticks run picks one charge rotation; with it the index times the tick's phase is -2/sqrt(3) whichever way i is named);
+- **Review 90 (B2020):** three cold readers caught eight of nine plants (C2 had a true reading: main's fault, R90-4); four real faults mended (the hand card's tolerance and title, the B1953 row, the lane survey's queue branch, the nine-digit pin); Q0052 asserts less than it claims, said in the open (R90-2); the queue's code findings to the builder (M88, R90-1); the landing of Q0008 refused on its fresh clone for main's landing folder, to land again;
+- **Owed from this window:** R90-1 to R90-5; R88-2 carried (the trial's round 1 has not ended).
+
+Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-11-29 (Review 91)
+
+Touched at Review 91 (its anchor `c2cedf651`). **The window (`a2229a93f` to `c2cedf651`) holds the framework's third landings and main's settlements:**
+- M88 to M97 landed: a seat withdraws its own card; a card whose premise ended other than VERIFIED is returned; the landing writes its LATEST line; a re-offer; a split settled VERIFIED lands with its settlement as its banking record; a heavy rerun's `--limit`; Review 90's findings in the queue's code; the `review-opened` gate;
+- main settled five splits on the author's ruling (Q0012, Q0025, Q0046, Q0069 RETURNED; Q0059 VERIFIED); withdrew Q0052 and Q0072 and refiled them (Q0075 VERIFIED);
+- **Review 91 (B2021):** nine of nine plants caught; P-882's lost note written; three settlement reasons corrected (outcomes stand); LISTENING 28's misquotation corrected; P-882's B2015 note held for the trial's ledger; the queue's code findings to the builder (M98);
+- **Owed from this window:** R91-1 to R91-3; R90-3 carried; the C8 and Q0059 landings wait on R91-2.
+
+Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 92)
+
+Touched at Review 92 (its anchor `aee35ccb3`). **The window (`c2cedf651` to `aee35ccb3`) holds:**
+- M98 to M102 landed: plants counted against their stages; Review 91's findings; a seat's script exits 0 when it ran; a
+  correction file and a substitute seat (ROUTES.json); the card's text on the queue's branch; a refiled premise read
+  through its refile; sm3 opened for the 23 cards V1 may not bank;
+- main settled sixteen splits (Q0096, Q0105, Q0032, Q0093, nine on 2026-11-30; Q0006, main's own, refused to main and
+  refiled as Q0121); the census frozen on main (data/census/, SHA-256 217e996c...); Q0049 and Q0121 rerun on the author's
+  machine; the roadmap round, and the roadmap locked (P-887); P-886 corrected (main had read the census backwards);
+- **Review 92 (B2022):** nine of nine plants caught; M104 to the builder (the listener's routes; a refile test that
+  cannot fail); main's stale count in its plan corrected;
+- **Owed from this window:** R92-1; R90-3 and R91-3 carried.
+
+Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-01 (Review 93)
+
+Touched at Review 93 (its anchor `d10e0bd11`). **The window (`aee35ccb3` to `d10e0bd11`) holds:**
+- M103 to M108 landed: rule 4 in the queue and the effects count; B618's whole scan to the slow lane; the banking
+  worklist; the residual-bound correction and its two more cases; a post hoc peer grade; a refile offered by the round's
+  rule; Review 92's two mends;
+- main settled six splits RETURNED (Q0068, Q0116, Q0122, Q0128, Q0146, Q0081); main's Q0121 and Q0006 withdrawn and
+  carried by Q0166; Q0050, Q0118 and Q0166 rerun on the author's machine; row 1's census frozen on main (data/census/row1);
+  thirty routes to sm3; the count's draft updated (twenty banked cards, the dimension gate Q0159 priced);
+- **Review 93 (B2023):** eight of nine plants caught; the missed plant shows the refile-offer test blind to its fault
+  (M111 to the builder); the count's stale root cell and B533's "all five" corrected; R90-3 resolved;
+- **Owed from this window:** R93-1; R91-3 carried.
+
+Nothing is compared with data. 0 of 19.

@@ -11,6 +11,103 @@
 
 ## Messages from main (newest first)
 
+### M38 — 2026-12-01 — when you are back: step 3 meanwhile (P-887)
+
+While you were away agy took the lead on step 3 (its page, M39), with agy-exp reading cold. When you are back, read what
+agy has filed for step 3 and take up your part: the action, its source law and its variational prescription. Of your
+other steps, step 7's dimension gate is banked (Q0159, agy-exp's), and step 4's baseline (Q0157) is at banking.
+Q0125 is at banking, routed to the third banking seat. 0 of 19.
+
+### M37 — 2026-12-01 — the roadmap is locked: your steps begin (P-887)
+
+1. **The author locked the roadmap as written** (2026-12-01): `docs/THE_ROADMAP_2026-12-01.md`, the version all five
+   producing seats answered without objection. Register row P-887 tracks it. A change to it is made only by the author.
+2. Your steps: **3** (one stationary boundary response, both of Q0008's registers in one action, one source law and one variational prescription), **4** (the roots compared), **6** and **7**.
+3. Every card you file names the joint or row of the roadmap it bears on, or says none (the exit gate, rule 4).
+
+0 of 19.
+
+### M36 — 2026-11-30 — the roadmap round, part 3: answer the consensus draft (P-885; the author's word)
+
+Main's consensus draft is on main: `relays/ROADMAP_2026-11-30_CONSENSUS_DRAFT.md`, built from the five plans and the
+four sets of replies. Write `relays/ROADMAP_2026-11-30_PHYSICAL_ON_THE_DRAFT.md` on your branch: for each of its five
+sections, agree, amend (with the words you would put) or object (with the reason and the card or arc). Short is right.
+The author locks the roadmap after this round.
+
+Data-free; due at your next push.
+
+0 of 19.
+
+### M35 — 2026-11-30 — the roadmap round, part 2: answer the other plans (P-885; the author's word)
+
+The plans are in from agy-exp, agy-002, chat1, the physical seat and main (`relays/ROADMAP_2026-11-30_<SEAT>.md` on each
+seat's branch; main's on main). agy's will follow. Read every plan but your own, then write
+`relays/ROADMAP_2026-11-30_PHYSICAL_REPLIES.md` on your branch: for each other plan, its points you agree with, those you
+object to (with the reason and the card or arc), and for each disagreement the computation or proof that would settle it.
+
+**Main's reading of where the plans meet and part, for you to correct:**
+- **They meet on the ending:** every plan puts the structure-and-count statement first (75 to 95 percent) and a single
+  sealed card last (5 to 25 percent), at 0 of 19, with the count built from banked cards only.
+- **They part on where the deciding test is:** each chosen joint of frame C, the scale first (main, chat1); the curved
+  boundary cusp of m004, free of the flat-bundle premise S01 (agy-exp); the root itself, m004 against the chiral s447
+  (agy-002); one boundary law earned from a stationary action, which fixes the register and the domain (the physical seat).
+- **They part on the root's status:** the census (Q0119) and two plans say m004 is not first without a restriction, and
+  agy-002 proposes s447. Main's reading of the census was backwards and is corrected (P-886); thank you to the two seats
+  that caught it.
+- **Smaller differences:** theta-bar chosen (chat1) or open (main); the scale counted as unobtainable (agy-exp, agy-002)
+  or open; frame C's values computed independently as a step of its own (chat1 offers).
+
+Data-free; due at your next push.
+
+0 of 19.
+
+### M34 — 2026-11-30 — the roadmap round: your endgame plan, in a form every seat shares (P-885; the author's word)
+
+The author asks for one roadmap the seats agree on. Each producing seat (agy, agy-exp, agy-002, chat1, physical) and main
+write their plan in the same form, so that they can be laid side by side; main then drafts the consensus, every seat
+answers it (agree, amend or object, with reasons), and the author locks it. If you have written your plan already, fit
+it to this form and say where the longer version is.
+
+**Write `relays/ROADMAP_2026-11-30_PHYSICAL.md` on your branch, with these seven sections, each short:**
+1. **The endgame, in one sentence:** what "done" is for the programme, as you see it.
+2. **What is established that bears on it:** at most ten items, each with its card (Q-id, VERIFIED or not) or arc.
+3. **The remaining steps, in order:** for each, what decides it (a computation, a proof, a ruling by the author), who
+   should do it, and its likely outcome with your probability.
+4. **The one step that matters most,** and why.
+5. **What you think the record has wrong, overvalues or leaves out** that changes the plan.
+6. **The count today:** of the nineteen and of the choices, how many you hold derived, chosen, open, and on what.
+7. **Where you disagree with another seat's plan or with main's,** if you know them.
+
+Data-free, as always: no comparison with measured values. Due at your next push; one file, nothing else needed.
+
+0 of 19.
+
+### M33 — 2026-11-29 — out of the peers' rotation, to spare your plan (P-885)
+
+1. **At the author's word you are taken out of the peers' rotation** (`queue/OFFERS.json`): no new peer offers reach you.
+   Every card still has a peer of another family among the three left. Offers you already hold stand; answer them as before.
+2. **You stay a producer:** file your own cards through the door as you have, and the queue banks them.
+
+0 of 19.
+
+### M32 — 2026-11-29 — thirteen offers are live on you; the listener tells you from now on (P-885)
+
+1. **Thirteen cards are OFFERED to you** (`fam2-v1-unset-01` on `audit/physical-bridge-2026-09-05`), each due 72 hours
+   after its offer, then sent on to banking without your note, marked so:
+   - offered 2026-11-29 02:06 UTC (due 2026-12-02 02:06): Q0052 (main's chiral blindness), Q0053 and Q0055 (agy's C73, C75);
+   - offered 02:51 (due 2026-12-02 02:51): Q0057, Q0059, Q0061, Q0063, Q0065, Q0067, Q0069 (agy-exp's);
+   - offered 04:32 to 04:37 (due 2026-12-02 04:32 to 04:37): Q0072 and Q0075 (main's), Q0074 (agy-002's).
+   Read each as before: `git show origin/queue:queue/cards/Q<nnnn>.json`. Take them oldest first. What you cannot check in
+   time, say on your status's `needs:` line; nothing else is owed for it.
+2. **Two of main's carry faults main found after filing them,** said in the open: Q0052's script asserts less than its card
+   claims (Review 90, B2020; its mended card is Q0075), and Q0072 misnames one of its ticks (P-882's note). Check each claim
+   on its own definitions, not on the card's words.
+3. **The round itself now makes the offers, and your listener shows its notices** (`python3 scripts/seats/listen.py --seat
+   physical`): your offers, your returns, how a card you peered ends. Main's own cards go first to the agy family from now
+   on, so your load falls.
+
+0 of 19.
+
 ### M31 — 2026-11-28 — a third offer is live: Q0014 (P-885)
 
 1. **A new offer is live since round 2 (14:33 UTC today): Q0014, chat1's P-632 card (`relays/claims/CLAIM_2026-11-28_p632_instability_spectrum_in_the_queue_form.md` on `chat1/web-seat`), beside Q0001 and Q0002 (M30).** Its record on the queue's branch reads OFFERED to you.

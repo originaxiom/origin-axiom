@@ -11,7 +11,8 @@ One round, in this order, for every claim card the queue's branch has not finish
   3. custody (T4): a card whose branch was rewritten past its commit, or whose script is not the one it hashes, is
      RETURNED_AT_INTAKE;
   4. the record check (T6), attached under queue/checks/: a premise arc RETRACTED or superseded returns the card; a
-     premise card not VERIFIED, or a premise arc whose own card is not (D6), keeps it FILED, waiting; the firewall's words
+     premise card not VERIFIED, or a premise arc whose own card is not (D6), keeps it FILED, waiting [CHANGED 2026-11-29,
+     main's M90: while that premise is not final; one that ended other than VERIFIED returns it at intake]; the firewall's words
      (A3) are a flag to the author, listed in the round's report;
   5. the rerun (T5, rebuilt by T7b): REPRODUCED, with `deciding` set from the record check; RETURNED_AT_INTAKE with its
      reasons; or HEAVY, when the card stays FILED, marked heavy, for the author's machine. A heavy card's rerun is the
@@ -24,8 +25,10 @@ One round, in this order, for every claim card the queue's branch has not finish
      reported and the card stays OFFERED. The offer is main's, in queue/OFFERS.json on main (main's M79): a REPRODUCED
      card whose offer holds moves to OFFERED, by the runner, its note naming the peer's code and branch; an offer to the
      card's own seat or its own family is refused and reported; a card with no offer stays REPRODUCED, and the report
-     says so. Only the offered peer's note is taken; another seat's is refused;
-  7. the end of the peer stage (T9): after the peer's note, or 72 hours after the offer with no note that holds, a card
+     says so. Only the offered peer's note is taken; another seat's is refused. [CHANGED 2026-11-29 (Review 90; M87 A,
+     M91): a REPRODUCED card the file does not offer, the round offers it itself by the offers tool's rule; and a card the
+     file offers to another peer, whose peer has sighted no note, is offered again (a re-offer), its time starting again];
+  7. the end of the peer stage (T9): after the peer's note, or 72 hours after the last offer with no note that holds, a card
      that decides something goes to AT_BANKING, and a card that decides nothing ends at NOT_BANKED;
   8. banking (T9): the cards AT_BANKING, in queue order (M64 item 13), are checked against the two banking seats'
      sealed verdicts (scripts/queue/banking.py); two verdicts that hold decide the card, as banking.outcome has it.
@@ -78,9 +81,13 @@ RC = _load("record_check_for_intake", HERE / "record_check.py")
 RR = _load("rerun_for_intake", HERE / "rerun.py")
 PN = _load("peer_note_for_intake", HERE / "peer_note.py")
 BK = _load("banking_for_intake", HERE / "banking.py")
+EF = _load("effects_for_intake", HERE / "effects.py")        # main's M103 point 1: the count by effect field
 PEER_HOURS = 72                    # § 9: an offer with no note that holds goes to banking after 72 hours, marked so
 OFFERS = ROOT / "queue" / "OFFERS.json"       # main's offers to peers (main's M79)
-OFFERED_TO = re.compile(r"offered to (\S+) on (\S+) \(queue/OFFERS\.json\)")
+# CHANGED 2026-11-28 (main's M87 A): an offer the round made by the offers tool's rule is read the same way. The pattern as
+# it stood: r"offered to (\S+) on (\S+) \(queue/OFFERS\.json\)"
+BY_THE_RULE = "the runner, by the offers tool's rule"
+OFFERED_TO = re.compile(r"offered to (\S+) on (\S+) \((?:queue/OFFERS\.json|%s)\)" % re.escape(BY_THE_RULE))
 MAX_CARDS = 3                      # cards rerun in one round, so that a round stays inside the job's time
 
 
@@ -97,6 +104,42 @@ def _card_text(root, rec):
     r = subprocess.run(["git", "show", "%s:%s" % (rec["commit"], rec["card_path"])], cwd=root, capture_output=True,
                        text=True)
     return r.stdout if r.returncode == 0 else None
+
+
+# ADDED 2026-11-30 (main's M101): each card's text, as it stands at the card's sealed commit, is copied by the runner to
+# the queue's branch, so that a banking seat reads the claim card there and never fetches a producer's branch (sm3, a
+# cloud seat, could not: its session refused the fetch as access to another seat's work). The copy's SHA-256 stands in the
+# card's record (claim_sha256); the copy is checked against the commit each round, as custody is.
+CLAIMS = "claims"
+
+
+def claim_path(cid):
+    return "queue/%s/%s.md" % (CLAIMS, cid)
+
+
+def claims_check(qdir, root, cards):
+    """(the ids held this round, report lines): each card's text read at its sealed commit, its SHA-256 recorded; a copy
+    that differs from it, or from the record's SHA-256, holds the card (it moves nothing this round) and is said, and is not
+    rewritten. A missing copy is written by `write`, after the round"""
+    held, lines = set(), []
+    for cid, rec in sorted(cards.items()):
+        text = _card_text(root, rec)
+        if text is None:
+            continue
+        sha = hashlib.sha256(text.encode("utf-8")).hexdigest()
+        f = pathlib.Path(qdir, CLAIMS, "%s.md" % cid)
+        have = hashlib.sha256(f.read_bytes()).hexdigest() if f.is_file() else None
+        if rec.get("claim_sha256") not in (None, sha):
+            held.add(cid)
+            lines.append("%s: its record's claim_sha256 is %s, and the card at its sealed commit hashes to %s: the card is "
+                         "held this round" % (cid, rec["claim_sha256"][:16], sha[:16]))
+        elif have is not None and have != sha:
+            held.add(cid)
+            lines.append("%s: its copy %s differs from the card at its sealed commit (copy %s, card %s): the card is held "
+                         "this round, and the copy is not rewritten" % (cid, claim_path(cid), have[:16], sha[:16]))
+        else:
+            rec["claim_sha256"] = sha
+    return held, lines
 
 
 def read_queue_dir(qdir):
@@ -129,6 +172,124 @@ def snapshot(qdir):
 def _hours(a, b):
     f = "%Y-%m-%dT%H:%M:%SZ"
     return (datetime.datetime.strptime(b, f) - datetime.datetime.strptime(a, f)).total_seconds() / 3600
+
+
+# ADDED 2026-11-28 (main's M87 B): a SPLIT card is settled by a commit on main, never by a hand on the queue's branch. Main
+# writes the settlement in queue/SETTLEMENTS.json; the round reads it, checks it against the card and the queue's rule of
+# who settles (main on a seat's card; the auditor or the author on main's own), and makes the move, its entry naming the
+# settler, the file and its commit. Who reads the sealed verdicts to settle is the author's question; this is the path only.
+SETTLEMENTS = ROOT / "queue" / "SETTLEMENTS.json"
+SETTLEMENTS_REL = "queue/SETTLEMENTS.json"
+SETTLE_KEYS = ("branch", "by", "card", "outcome", "path", "why")
+
+
+def read_settlements(path=SETTLEMENTS):
+    """({card id: entry}, problems): main's queue/SETTLEMENTS.json. Its form:
+    {"note": ..., "settlements": [{"card": <id>, "branch": <the card's branch>, "path": <the card's path>,
+                                   "outcome": VERIFIED | RETURNED | REFUSED, "by": main | author | auditor, "why": <text>}]}"""
+    try:
+        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except OSError:
+        return {}, []
+    except ValueError:
+        return {}, ["%s is not JSON" % SETTLEMENTS_REL]
+    out, bad, twice = {}, [], set()
+    # ADDED 2026-11-29 (Review 91, reader A; main's M98): a card named by two entries moves by neither, whether or not the
+    # first holds its form; only valid entries were counted, so a card whose first entry was invalid moved by its second
+    entries = d.get("settlements", []) if isinstance(d, dict) else []
+    named = [s.get("card") for s in entries if isinstance(s, dict) and isinstance(s.get("card"), str)]
+    twice |= {c for c in named if named.count(c) > 1}
+    for i, s in enumerate(entries, 1):
+        if not isinstance(s, dict) or tuple(sorted(s)) != SETTLE_KEYS:
+            bad.append("settlement %d holds exactly %s" % (i, ", ".join(SETTLE_KEYS)))
+            continue
+        problems = []
+        if not isinstance(s["card"], str) or not QS.ID.fullmatch(s["card"]):       # Review 90: a list crashed the check
+            bad.append("settlement %d: its card %r is not a card's id" % (i, s["card"]))
+            continue
+        if s["outcome"] not in [m for m in QS.MOVES["SPLIT"] if m != "WITHDRAWN"]:
+            problems.append("its outcome %r is not one a split may take" % (s["outcome"],))
+        if s["by"] not in ("main", "author", "auditor"):
+            problems.append("its settler %r is not main, the author or the auditor" % (s["by"],))
+        if not isinstance(s["why"], str) or len(s["why"].strip()) < 12:
+            problems.append("it says no reason")
+        if s["card"] in out or s["card"] in twice:
+            # CHANGED 2026-11-29 (Review 90, M88): a card settled twice moves by neither entry, as queue/README.md says;
+            # it moved by its first. The line as it stood: problems.append("the card is settled twice")
+            out.pop(s["card"], None)
+            twice.add(s["card"])
+            problems.append("%s is settled twice, so neither entry moves it" % s["card"])
+        if problems:
+            bad.append("settlement %d: %s" % (i, "; ".join(problems)))
+            continue
+        out[s["card"]] = dict(s)
+    return out, bad
+
+
+def settle_problems(rec, cid, s):
+    """why a settlement cannot move the SPLIT card: not the card's branch or path, or a settler the queue's rule does not
+    allow for this card (the round reads settlements for SPLIT cards alone)"""
+    bad = []
+    if (s["branch"], s["path"]) != (rec["branch"], rec["card_path"]):
+        bad.append("it names %s %s, but %s is %s %s" % (s["branch"], s["path"], cid, rec["branch"], rec["card_path"]))
+    may = ("auditor", "author") if rec["seat_code"] == QS.MAIN_CODE else ("main",)
+    if s["by"] not in may:
+        bad.append("a split on %s card is settled by %s, not %s" % (
+            "main's own" if rec["seat_code"] == QS.MAIN_CODE else "a seat's", " or ".join(may), s["by"]))
+    return bad
+
+
+def _entry_commit(root, rel, cid, entry):
+    """(Review 90) the commit that added this card's settlement as it stands: the oldest commit of the file, along its
+    history, whose settlement for the card is this one; the file's last commit if none is found"""
+    r = subprocess.run(["git", "log", "--reverse", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
+    for c in r.stdout.split():
+        s = subprocess.run(["git", "show", "%s:%s" % (c, rel)], cwd=root, capture_output=True, text=True)
+        try:
+            ss = [e for e in json.loads(s.stdout).get("settlements", []) if isinstance(e, dict) and e.get("card") == cid]
+        except (ValueError, AttributeError):
+            continue
+        if ss and ss[-1] == entry:
+            return c
+    return _file_commit(root, rel)
+
+
+def _file_commit(root, rel):
+    r = subprocess.run(["git", "log", "-1", "--format=%h", "--", rel], cwd=root, capture_output=True, text=True)
+    return r.stdout.strip() or "(no commit)"
+
+
+# ADDED 2026-11-29 (main's M88, R90-1): a seat withdraws its own card. The schema's WITHDRAWN is the card's own seat's move
+# alone, and the queue's branch is the runner's, so the seat writes its word on its own branch, the one the card was filed
+# from: relays/claims/WITHDRAW_<card id>.json, {"card", "path", "why"}. A card of main's own is withdrawn by the file on
+# main, which only main pushes to. The round reads the file at the branch's head and makes the move, its entry naming
+# the card's own seat as the one who moved it, the file and its commit; a file on any other branch is not read.
+WITHDRAW_KEYS = ("card", "path", "why")
+
+
+def withdraw_path(cid):
+    return "relays/claims/WITHDRAW_%s.json" % cid
+
+
+def withdrawal(root, rec, cid):
+    """(the seat's withdrawal of its card, read on the card's own branch, or None; its commit; problems)"""
+    rel, ref = withdraw_path(cid), "origin/%s" % rec["branch"]
+    r = subprocess.run(["git", "show", "%s:%s" % (ref, rel)], cwd=root, capture_output=True, text=True)
+    if r.returncode != 0:
+        return None, None, []
+    c = subprocess.run(["git", "log", "-1", "--format=%h", ref, "--", rel], cwd=root, capture_output=True, text=True)
+    try:
+        w = json.loads(r.stdout)
+    except ValueError:
+        return None, c.stdout.strip(), ["%s on %s is not JSON" % (rel, rec["branch"])]
+    bad = []
+    if not isinstance(w, dict) or tuple(sorted(w)) != WITHDRAW_KEYS:
+        return None, c.stdout.strip(), ["%s holds exactly %s" % (rel, ", ".join(WITHDRAW_KEYS))]
+    if w["card"] != cid or w["path"] != rec["card_path"]:
+        bad.append("it names %s %s, but %s is %s" % (w["card"], w["path"], cid, rec["card_path"]))
+    if not isinstance(w["why"], str) or len(w["why"].strip()) < 12:
+        bad.append("it says no reason")
+    return (None if bad else w), c.stdout.strip(), bad
 
 
 def read_offers(path=OFFERS):
@@ -184,6 +345,9 @@ def offered_to(rec):
 
 HEAVY_KEYS = ("at", "branch", "card", "commit", "control_exit", "decisive", "guard", "path", "reasons", "script", "status",
               "versions")
+# ADDED 2026-11-29 (main's M95): the limit a heavy rerun ran under, in seconds. Optional, since the results landed before
+# it (queue/heavy/Q0006.json, Q0036.json) do not hold it; when held, a whole number above 0
+HEAVY_OPTIONAL = ("limit",)
 
 
 def heavy_file(record_root, cid):
@@ -204,9 +368,11 @@ def heavy_problems(rec, got, card_text):
     """main's M83: the author's heavy result checked against the card, [] when it holds: the card's id, branch, path and
     sealed commit; the decisive script's path and hash as the card states them; the decisive lines' count and hash as
     the card states them; a run that reproduced, its control exiting 1"""
-    if not isinstance(got, dict) or sorted(got) != sorted(HEAVY_KEYS):
-        return ["the result file holds exactly %s" % ", ".join(HEAVY_KEYS)]
+    if not isinstance(got, dict) or sorted(k for k in got if k not in HEAVY_OPTIONAL) != sorted(HEAVY_KEYS):
+        return ["the result file holds exactly %s (and %s, if given)" % (", ".join(HEAVY_KEYS), ", ".join(HEAVY_OPTIONAL))]
     bad = []
+    if "limit" in got and (type(got["limit"]) is not int or got["limit"] <= 0):      # main's M95; true is not 1
+        bad.append("its limit %r is not a whole number of seconds above 0" % (got["limit"],))
     for key, want in (("card", rec["id"]), ("branch", rec["branch"]), ("path", rec["card_path"]), ("commit", rec["commit"])):
         if got[key] != want:
             bad.append("its %s is %r, the card's is %r" % (key, got[key], want))
@@ -218,12 +384,14 @@ def heavy_problems(rec, got, card_text):
     want_script = {"path": m.group(1), "sha256": CF.HEX16.search(f["decisive script"]).group(1)}
     if got["script"] != want_script:
         bad.append("its script %s is not the card's %s" % (got["script"], want_script))
-    if not isinstance(got["decisive"], dict) or (got["decisive"].get("lines"), got["decisive"].get("sha256")) != \
+    # CHANGED 2026-11-29 (Review 91, reader A): a count of true is not 1 (bool is an int in Python)
+    if not isinstance(got["decisive"], dict) or type(got["decisive"].get("lines")) is not int or \
+            (got["decisive"].get("lines"), got["decisive"].get("sha256")) != \
             (int(d.group(1)), d.group(2)):
         bad.append("its decisive lines %s are not the card's %s lines with hash %s" % (got["decisive"], d.group(1), d.group(2)))
     if got["status"] != "REPRODUCED" or got["reasons"]:
         bad.append("the author's rerun did not reproduce it: %s" % ("; ".join(got["reasons"]) or got["status"]))
-    if got["control_exit"] != 1:
+    if type(got["control_exit"]) is not int or got["control_exit"] != 1:   # Review 90: true is not 1
         bad.append("its failing control exited %r, not 1" % got["control_exit"])
     return bad
 
@@ -248,19 +416,66 @@ def next_round(was, cards, report):
         NEXT_ROUND, word, moved, left, waiting)
 
 
+def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None):
+    """({card id: peer}, [why a seat is left out], [the live peers found]): the offers the round makes itself (main's
+    M87 A), by the offers tool's rule, for every REPRODUCED card that queue/OFFERS.json does not offer. The rotation counts
+    every offer made already, from the file or by the round (the card's own history), so it goes on where it stands"""
+    O = _offers_tool()
+    # CHANGED 2026-12-01 (main's M108): the offers read from the cards' histories are keyed by card, not by branch and
+    # path: a refile stands at its original's path, and the original's offer counted as the refile's, which the round
+    # then left unoffered for ever. The lines as they stood:
+    #     made = dict(offers)
+    #     ... made[(rec["branch"], rec["card_path"])] = {"code": got[0], "branch": got[1]}
+    made, by_card = dict(offers), {}
+    for cid, rec in cards.items():
+        got = offered_to(rec)
+        if got and (rec["branch"], rec["card_path"]) not in made:
+            by_card[cid] = {"code": got[0], "branch": got[1]}
+    try:
+        order = json.loads(pathlib.Path(offers_file).read_text(encoding="utf-8")).get("peers")
+    except (OSError, ValueError):
+        order = None
+    the_seats = BK.seats(seats_file) if seats_file else BK.seats()
+    the_peers, why = O.peers_now(root, at, order, codes, the_seats)
+    if not the_peers:
+        return {}, why or ["no peer is live"], []
+    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",), by_card=by_card)
+    return {d["card"]: d["peer"] for d in drafts if d["peer"]}, why, list(the_peers)
+
+
+def no_peer_line(cid, rec, the_peers, why, codes):
+    """(main's M108) the round's line for a card the offers tool's rule offers to no peer: each live peer it found and why
+    each is refused for this card, and the seats it left out"""
+    found = "; ".join("%s on %s (%s)" % (code, branch, "; ".join(offer_problems(rec, {"code": code, "branch": branch},
+                                                                                  codes)) or "free")
+                      for code, branch in the_peers) or "none"
+    return "%s: the offers tool's rule offers it to no peer; the live peers it found: %s%s" % (
+        cid, found, ("; left out: %s" % "; ".join(why)) if why else "")
+
+
+def _offers_tool():
+    import importlib.util as _ilu
+    spec = _ilu.spec_from_file_location("offers_tool_for_the_round", pathlib.Path(__file__).resolve().parent / "offers.py")
+    m = _ilu.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def queue_order(cards):
     """the cards' ids in queue order: by the number of the id, Q0001 first (M64 item 13: banking takes cards so)"""
     return sorted(cards, key=lambda c: (int(c[1:]) if c[1:].isdigit() else float("inf"), c))
 
 
 def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_LIMIT, max_cards=MAX_CARDS,
-           prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None):
+           prefix=None, allow_static=False, codes=None, seats_file=None, offers_file=None, heavy_root=None,
+           settlements_file=None, routes_file=None):
     """one round: (the cards after it, the log after it, {id: attachment}, report lines, exit status). The queue's folder
     is read once, at the start; what the round decides is held in memory and written only after every rerun (main's M62)"""
     at = at or _now()
     cards, log_text = read_queue_dir(qdir)
     cards = json.loads(json.dumps(cards))
     was = {cid: rec["status"] for cid, rec in cards.items()}       # main's M83: what this round moves
+    start = json.loads(json.dumps(cards))                           # main's M101: a held card keeps its record
     old_checks = read_checks(qdir)
     entries, bad = CU.read_log(log_text)
     if bad:
@@ -300,7 +515,8 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     entries = entries + new_lines
     done = 0
     refiled = {old for r in cards.values() for old in r["refiles"]}
-    for cid in sorted(cards):
+    rule4_from = CF.rule4_required_from(record_root)       # main's M103 point 1: when the roadmap's rule 4 landed on main
+    for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
         rec = cards[cid]
         if rec["status"] != "FILED":
             continue
@@ -311,7 +527,9 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         if text is None:
             _move(rec, "RETURNED_AT_INTAKE", "the card is not at its sealed commit", at)
             continue
-        problems = CF.form_problems(text)
+        # CHANGED 2026-12-01 (main's M103 point 1): rule 4, a card names the joint or row it bears on, asked of a card filed
+        # after it landed. The line as it stood: problems = CF.form_problems(text)
+        problems = CF.form_problems(text, rule4=CF.rule4_applies(rec, rule4_from))
         if "a refile of" in rec["history"][0]["note"] and "does not declare" in rec["history"][0]["note"]:
             problems.append("it refiles a card it does not declare: write 'card id: refiles Q<nnnn>'")
         if problems:
@@ -331,9 +549,27 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
             _move(rec, "RETURNED_AT_INTAKE", "the record: " + "; ".join(check["retracted"]["premises"]), at)
             report.append("%s RETURNED_AT_INTAKE (a premise retracted or superseded)" % cid)
             continue
-        if check["waits_on"]:
-            report.append("%s waits on %s (D6)" % (cid, ", ".join(check["waits_on"])))
+        # ADDED 2026-11-29 (main's M90, the stricter ruling): a premise card that ended in a final state other than
+        # VERIFIED will never be banked, so a card waiting on it waited for ever (agy's Q0027 and Q0028 on Q0003, which
+        # ended NOT_BANKED). Such a card is returned at intake, saying which premise ended how; a premise not yet final
+        # keeps it waiting, as before. A card is never banked on a premise the door did not bank.
+        ended = [(q, cards[q]["status"]) for q in check["waits_on"]
+                 if q in cards and cards[q]["status"] != "VERIFIED" and not QS.MOVES.get(cards[q]["status"])]
+        if ended:
+            _move(rec, "RETURNED_AT_INTAKE", "the premises (D6): " + "; ".join(
+                "its premise %s ended %s" % (q, s) for q, s in ended) + "; refile without it, or with its result as a stated "
+                "import", at)
+            report.append("%s RETURNED_AT_INTAKE (D6: %s)" % (cid, ", ".join("its premise %s ended %s" % e for e in ended)
+                                                            + "".join("; %s is refiled by %s, read in its place" % (a, b)
+                                                                      for a, b in check.get("premises_refiled") or [])))
             continue
+        # CHANGED 2026-11-30 (main's M102): the line says each premise read through its refile
+        through = "; ".join("%s is refiled by %s, read in its place" % (a, b) for a, b in check.get("premises_refiled") or [])
+        if check["waits_on"]:
+            report.append("%s waits on %s (D6%s)" % (cid, ", ".join(check["waits_on"]), "; " + through if through else ""))
+            continue
+        if through:
+            report.append("%s: %s (D6)" % (cid, through))
         if rec["heavy"]:                             # main's M83: its rerun is the author's, its result file on main
             got, where = heavy_file(heavy_root or record_root, cid)
             if got is None:
@@ -371,22 +607,56 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     offers, bad = read_offers(offers_file or OFFERS)
     report += ["queue/OFFERS.json: %s" % b for b in bad]
     the_codes = codes if codes is not None else D.seat_codes()
+    # ADDED 2026-11-28 (main's M87 A, the author's order that no seat waits for main): a REPRODUCED card the file does not
+    # offer is offered by the round itself, by the offers tool's own rule (scripts/queue/offers.py: main's peers on their
+    # live branches, the rotation in queue order, main's cards in it too since M91), its note saying so. Main's file is
+    # needed only to change the peers' list, or to give a card another peer.
+    auto, auto_why, auto_peers = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
     for cid in queue_order(cards):
         rec = cards[cid]
         if rec["status"] != "REPRODUCED":
             continue
-        peer = offers.get((rec["branch"], rec["card_path"]))
+        peer, how = offers.get((rec["branch"], rec["card_path"])), "queue/OFFERS.json"
+        if peer is None:
+            peer, how = auto.get(cid), BY_THE_RULE
         if peer is None:
             report.append("%s REPRODUCED, and queue/OFFERS.json offers it to no peer yet" % cid)
+            # CHANGED 2026-12-01 (main's M108): the line names the live peers the rule found, and why each is refused,
+            # not only the first three seats it left out. The line as it stood: "%s: the offers tool's rule finds no live
+            # peer of another family (%s)" % (cid, "; ".join(auto_why[:3]))
+            report.append(no_peer_line(cid, rec, auto_peers, auto_why, the_codes))
             continue
         why = offer_problems(rec, peer, the_codes)
         if why:
-            report.append("%s: its offer in queue/OFFERS.json is refused: %s" % (cid, "; ".join(why)))
+            report.append("%s: its offer %s is refused: %s" % (
+                cid, "in queue/OFFERS.json" if how == "queue/OFFERS.json" else "by the offers tool's rule", "; ".join(why)))
             continue
-        _move(rec, "OFFERED", "offered to %s on %s (queue/OFFERS.json)" % (peer["code"], peer["branch"]), at)
-        report.append("%s OFFERED to %s on %s" % (cid, peer["code"], peer["branch"]))
+        _move(rec, "OFFERED", "offered to %s on %s (%s)" % (peer["code"], peer["branch"], how), at)
+        report.append("%s OFFERED to %s on %s%s" % (cid, peer["code"], peer["branch"],
+                                                  "" if how == "queue/OFFERS.json" else " (by the offers tool's rule)"))
+    # ADDED 2026-11-29 (main's M91): a re-offer. An OFFERED card that queue/OFFERS.json now offers to another peer is
+    # offered again, if the peer it is offered to has sighted no note for it: OFFERED to OFFERED, its 72 hours starting
+    # again (the time counts from the last offer), the old peer told by its listener. A card whose peer's note was
+    # sighted stays with that peer, and the report says so.
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        peer, named = offers.get((rec["branch"], rec["card_path"])), offered_to(rec)
+        if rec["status"] != "OFFERED" or peer is None or named is None or (peer["code"], peer["branch"]) == named:
+            continue
+        if any(e.get("what") == "peer" and e.get("branch") == named[1] and e.get("path") == PN.note_path(cid) for e in entries):
+            report.append("%s: its re-offer to %s is refused: %s's note on %s was sighted" % (cid, peer["code"], named[0],
+                                                                                              named[1]))
+            continue
+        why = offer_problems(rec, peer, the_codes)
+        if why:
+            report.append("%s: its re-offer in queue/OFFERS.json is refused: %s" % (cid, "; ".join(why)))
+            continue
+        _move(rec, "OFFERED", "offered to %s on %s (queue/OFFERS.json) again: re-offered from %s on %s, whose note was not "
+              "sighted; its %d hours start again" % (peer["code"], peer["branch"], named[0], named[1], PEER_HOURS), at)
+        report.append("%s OFFERED again, to %s on %s (from %s)" % (cid, peer["code"], peer["branch"], named[0]))
+    depends_from = PN.depends_required_from(record_root)   # main's M100 point 4: when M97 landed on main
     # T8: a card OFFERED to a peer moves to PEERED when the peer's note, on the peer's own branch, holds the runner's check
-    for cid in sorted(cards):
+    for cid in queue_order(cards):              # Review 90: queue order, not sorted() (Q10000 sorts before Q9999)
         rec = cards[cid]
         if rec["status"] != "OFFERED":
             continue
@@ -421,16 +691,34 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
                     new_lines.append(e)
                     entries = entries + [e]
             res = PN.check(root, note, commit, branch, rec, text or "", entries, limit=limit, prefix=prefix,
-                           allow_static=allow_static)
+                           allow_static=allow_static, cards=cards, depends_from=depends_from)
             if named and res["ok"] and note.get("peer_code") != named[0]:
                 res = dict(res, ok=False, reasons=["the note's peer %s is not the offered peer %s" % (
                     note.get("peer_code"), named[0])])
             attach(cid)["peer"] = dict(res, branch=branch, commit=commit)
             if res["ok"]:
-                _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s" % (
-                    branch, commit[:9], note["finding"], res["grade"],
-                    "; a check from another family" if res["other_family"] else ""), at)
-                report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
+                # CHANGED 2026-11-29 (main's M97 points 2 and 3): the line says the note's coverage of the card's decisive
+                # lines, and, for a card that verifies other seats' cards, which seats the family is held against
+                cov = res.get("covers") or {}
+                part = (" (covering %s of the card's %d decisive lines)" % (
+                    "lines " + ", ".join(map(str, cov["lines"])) if cov.get("lines") else "none stated", cov["of"])
+                    if cov and not cov.get("whole") else "")
+                seen = res.get("verified_seats") or []
+                fam = ("; a check from another family" if res["other_family"] else "") + (
+                    (" than the card's seat and %s, whose cards it verifies" % ", ".join(seen)) if res["other_family"] else
+                    ("; not a check from another family: the peer is of %s, as the card's seat or %s, whose cards it "
+                     "verifies, is" % (PN.family(note["peer_code"]), ", ".join(seen)))) if seen else (
+                    "; a check from another family" if res["other_family"] else "")
+                # main's M100 point 4: a note filed before M97 that does not state its dependencies is said so
+                fam += "; its script's dependencies not stated (filed before M97)" if res.get("depends_unstated") else ""
+                _move(rec, "PEERED", "the peer note on %s at %s: %s, graded %s%s%s" % (
+                    branch, commit[:9], note["finding"], res["grade"], part, fam), at)
+                # CHANGED 2026-12-01 (main's M106): a post hoc note's line says it moves nothing. The line as it stood:
+                #     report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]))
+                report.append("%s PEERED (%s, %s)" % (cid, note["finding"], res["grade"]) if res["grade"] != "post hoc"
+                              else "%s PEERED (%s, graded post hoc: the peer's own sealed check failed on its side and its "
+                                   "support was written after; the note does not move the card in the banking order)"
+                              % (cid, note["finding"]))
                 break
             report.append("%s: the peer note on %s is refused: %s" % (cid, ref, "; ".join(res["reasons"])))
     # T9: the end of the peer stage. A deciding card goes to banking once its peer's note holds, or when no note has held
@@ -449,11 +737,18 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
             continue
         if rec["deciding"]:
             _move(rec, "AT_BANKING", "to banking " + why if why.startswith("after") else why, at)
-            report.append("%s AT_BANKING (%s)" % (cid, why))
+            report.append("%s AT_BANKING (%s); its card's text: %s on the queue's branch" % (cid, why, claim_path(cid)))
         else:
             _move(rec, "NOT_BANKED", "it decides nothing; its peer stage is over (%s)" % why, at)
             report.append("%s NOT_BANKED (it decides nothing; %s)" % (cid, why))
     the_seats = BK.seats(seats_file) if seats_file else BK.seats()
+    # ADDED 2026-11-29 (main's M100 point 2): main's queue/ROUTES.json names a substitute banking seat for a card
+    routes, bad_routes = BK.read_routes(routes_file or BK.ROUTES_FILE)
+    report += ["%s: %s" % (BK.ROUTES_REL, b) for b in bad_routes]
+    report += ["%s: it routes %s, and the queue holds no card %s" % (BK.ROUTES_REL, c, c) for c in sorted(routes)
+               if c not in cards]
+    all_seats = the_seats
+    owing = {}                                     # main's M105 point 1: (kind, seat) -> the cards it owes them on
     waiting = [cid for cid in order if cards[cid]["status"] == "AT_BANKING"]
     if waiting:
         report.append("the banking queue, in queue order (M64 item 13): " + ", ".join(waiting))
@@ -461,9 +756,19 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         rec = cards[cid]
         if rec["status"] != "AT_BANKING":
             continue
-        if not the_seats:
+        if not all_seats:
             report.append("%s waits at banking: queue/BANKING_SEATS.json names no two seats yet" % cid)
             continue
+        the_seats = all_seats
+        route = routes.get(cid)
+        if route:
+            why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
+            if why:
+                report.append("%s: its route in %s is refused: %s" % (cid, BK.ROUTES_REL, "; ".join(why)))
+            else:
+                the_seats = BK.seats_for(all_seats, route)
+                report.append("%s at banking: %s is %s on %s in place of the seat of queue/BANKING_SEATS.json (%s)"
+                              % (cid, route["replaces"], route["code"], route["branch"], BK.ROUTES_REL))
         for e in BK.sightings(root, entries, cid, the_seats, at):
             new_lines.append(e)
             entries = entries + [e]
@@ -496,11 +801,89 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         else:
             report.append("%s at banking: %s" % (cid, "; ".join("%s: %s" % (v, "; ".join(g["reasons"]))
                                                              for v, g in sorted(got.items()) if not g["ok"])))
+        if rec["status"] == "AT_BANKING":
+            for v, s in sorted(the_seats.items()):
+                kind = BK.owed(cid, entries, the_seats, v, got)[0]
+                owing.setdefault((kind, "%s (%s)" % (s["code"], v)), []).append(cid)
+    if owing:
+        report.append(banking_count(owing))
+    # main's M88: a seat's withdrawal of its own card, read on the card's own branch
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        if "WITHDRAWN" not in QS.MOVES.get(rec["status"], ()):
+            continue
+        w, commit, why = withdrawal(root, rec, cid)
+        if why:
+            report.append("%s: its withdrawal is refused: %s" % (cid, "; ".join(why)))
+            continue
+        if w is None:
+            continue
+        rec["history"].append({"at": at, "status": "WITHDRAWN", "by": rec["seat_code"], "note": (
+            "withdrawn by its own seat in %s on %s at %s: %s" % (withdraw_path(cid), rec["branch"], commit, w["why"]))[:2000]})
+        rec["status"] = "WITHDRAWN"
+        report.append("%s WITHDRAWN by its own seat (%s on %s at %s)" % (cid, withdraw_path(cid), rec["branch"], commit))
+    # main's M87 B: a split is settled by main's file on main, the round making the move
+    settled, bad = read_settlements(settlements_file or SETTLEMENTS)
+    report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]
+    # ADDED 2026-11-29 (Review 90): a settlement for a card the queue does not hold is said, not passed over
+    report += ["%s: it settles %s, and the queue holds no card %s" % (SETTLEMENTS_REL, c, c) for c in sorted(settled)
+               if c not in cards]
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        if rec["status"] != "SPLIT":
+            continue
+        s = settled.get(cid)
+        if s is None:
+            report.append("%s SPLIT, waits for its settlement: %s on main settles it not yet" % (cid, SETTLEMENTS_REL))
+            continue
+        why = settle_problems(rec, cid, s)
+        if why:
+            report.append("%s: its settlement in %s is refused: %s" % (cid, SETTLEMENTS_REL, "; ".join(why)))
+            continue
+        # CHANGED 2026-11-29 (Review 90): the commit that added the entry, not the file's last. The line as it stood:
+        #     commit = _file_commit(record_root, SETTLEMENTS_REL)
+        commit = _entry_commit(record_root, SETTLEMENTS_REL, cid, s)
+        rec["history"].append({"at": at, "status": s["outcome"], "by": s["by"],
+                               "note": ("settled in %s at %s: %s" % (SETTLEMENTS_REL, commit, s["why"]))[:2000]})
+        rec["status"] = s["outcome"]
+        report.append("%s %s (settled by %s in %s at %s)" % (cid, s["outcome"], s["by"], SETTLEMENTS_REL, commit))
+    # main's M101: the card's text on the queue's branch; a card whose copy differs is held, its record as it was
+    held, lines = claims_check(qdir, root, cards)
+    report += lines
+    for cid in held:
+        if cid in start:
+            cards[cid] = start[cid]
+        else:
+            cards.pop(cid, None)
     log_after = CU.append(log_text, new_lines)
     problems = QS.queue_problems({k: json.dumps(v) for k, v in cards.items()}) + CU.read_log(log_after)[1]
     if problems:
         return cards, log_after, attached, report + ["the queue would not hold its schema: " + "; ".join(problems[:5])], 1
-    return cards, log_after, attached, report + [next_round(was, cards, report)], 0
+    # ADDED 2026-12-01 (main's M103 point 1): the count by effect field, before the round's last line
+    texts = {cid: _counted_text(qdir, root, rec, cid) for cid, rec in cards.items()}
+    return cards, log_after, attached, report + EF.lines(EF.count(cards, texts)) + [next_round(was, cards, report)], 0
+
+
+def _counted_text(qdir, root, rec, cid):
+    """the card's text for the count: its copy on the queue's branch (main's M101), else the card at its sealed commit"""
+    f = pathlib.Path(qdir, CLAIMS, "%s.md" % cid)
+    return f.read_text(encoding="utf-8") if f.is_file() else _card_text(root, rec)
+
+
+def banking_count(owing):
+    """(main's M105 point 1) the round's line counting the cards at banking by what each waits on: for each seat, what it
+    owes and on which cards, and the cards on which it owes nothing now"""
+    cards = sorted({c for ids in owing.values() for c in ids})
+    parts = []
+    for kind in BK.OWED:
+        for seat in sorted(s for k, s in owing if k == kind):
+            ids = owing[(kind, seat)]
+            what = "owes nothing now on" if kind == "nothing" else "owes %s on" % (
+                "a verdict or correction the round refused" if kind == "refused" else
+                "its verdict, to open," if kind == "verdict" else "its %s" % kind)
+            parts.append("%s %s %d: %s" % (seat, what, len(ids), ", ".join(ids)))
+    return "the banking queue by what each card waits on (main's M105): %d card(s) at banking; %s" % (
+        len(cards), "; ".join(parts))
 
 
 def _script_path(root, rec):
@@ -510,9 +893,40 @@ def _script_path(root, rec):
 
 
 MANIFEST = ".round_manifest.json"
+# ADDED 2026-11-28 (main's M87 D, the author's order that no notice waits for main to write a page): the round's notices,
+# kept on the queue's branch. Each line of the round's report that names a card, or a card file on a seat's branch, is
+# appended once (a line already there is not again), so a quiet round adds nothing; each seat's listener shows the notices
+# of its own cards, of the cards offered to it or banked by it, and of its branches (scripts/seats/listen.py).
+NOTICES = "NOTICES.jsonl"
+NOTICE_CARD = re.compile(r"^(Q[0-9]{4,})\b")     # CHANGED 2026-11-29 (Review 91, reader A): ASCII digits; it read \d
+NOTICE_BRANCH = re.compile(r"^origin/(\S+) (relays/claims/\S+): ")
 
 
-def write(qdir, cards, log_text, attached, before=None):
+def notices_after(old_text, report, at):
+    """the notices' file after this round: the old one, then each report line that names a card or a seat's card file and
+    is not there already, as {at, card, branch, text}"""
+    seen = set()
+    for line in (old_text or "").splitlines():
+        try:
+            seen.add(json.loads(line)["text"])
+        except (ValueError, KeyError, TypeError):
+            continue
+    new = []
+    for r in report:
+        c, b = NOTICE_CARD.match(r), NOTICE_BRANCH.match(r)
+        text = r[:2000]
+        # ADDED 2026-11-29 (main's M99): a verdict refused for its script's exit is noticed each round it holds, not once,
+        # so that the seat hears the rule until it mends the script
+        repeat = BK.EXIT_RULE in text
+        if not (c or b) or (text in seen and not repeat):
+            continue
+        seen.add(text)
+        new.append(dict({"at": at, "card": c.group(1) if c else None, "branch": b.group(1) if b else None, "text": text},
+                        **({"repeat": True} if repeat else {})))
+    return (old_text or "") + "".join(json.dumps(e, sort_keys=True, ensure_ascii=False) + "\n" for e in new)
+
+
+def write(qdir, cards, log_text, attached, before=None, notices=None, root=None):
     """write the round's queue: refused when the folder changed while the round ran (`before`, its snapshot at the start),
     and closed by a manifest of what the round wrote, which the record job checks (main's M62). -> problems, [] when done"""
     qdir = pathlib.Path(qdir)
@@ -529,6 +943,20 @@ def write(qdir, cards, log_text, attached, before=None):
         (qdir / "checks" / ("%s.json" % cid)).write_text(json.dumps(check, indent=1, ensure_ascii=False) + "\n",
                                                         encoding="utf-8")
     (qdir / "SIGHTINGS.jsonl").write_text(log_text, encoding="utf-8")
+    if root is not None:                                     # main's M101: each card's text, copied once, as recorded
+        (qdir / CLAIMS).mkdir(parents=True, exist_ok=True)
+        for cid, rec in cards.items():
+            f = qdir / CLAIMS / ("%s.md" % cid)
+            text = None if f.exists() else _card_text(root, rec)
+            if text is not None and hashlib.sha256(text.encode("utf-8")).hexdigest() == rec.get("claim_sha256"):
+                f.write_text(text, encoding="utf-8")
+    if root is not None:                                     # main's M110: the count by effect field, as a file
+        texts = {cid: (qdir / CLAIMS / ("%s.md" % cid)).read_text(encoding="utf-8")
+                 if (qdir / CLAIMS / ("%s.md" % cid)).is_file() else None for cid in cards}
+        (qdir / EF.FILE).write_text(json.dumps(EF.as_json(EF.count(cards, texts)), indent=1, sort_keys=True,
+                                               ensure_ascii=False) + "\n", encoding="utf-8")
+    if notices is not None:                                  # main's M87 D
+        (qdir / NOTICES).write_text(notices, encoding="utf-8")
     written = {k: v for k, v in snapshot(qdir).items() if k != MANIFEST}
     (qdir / MANIFEST).write_text(json.dumps(written, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     return []
@@ -550,7 +978,17 @@ def manifest_problems(qdir):
 
 
 def main(argv):
-    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv else d
+    # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+    # CHANGED 2026-11-29 (Review 91, reader A): a value that is another flag is no value (`--at --write` took "--write")
+    arg = lambda k, d=None: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
+        and not argv[argv.index(k) + 1].startswith("--") else d
+    missing = [k for k in ['--at', '--check-manifest', '--limit', '--max-cards', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+    if missing:
+        print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+        return 2
+    if arg("--at") is not None and not QS.AT.fullmatch(arg("--at")):      # Review 91, reader A
+        print("refused: --at is not a time of the form YYYY-MM-DDTHH:MM:SSZ", file=sys.stderr)
+        return 2
     if "--check-manifest" in argv:
         bad = manifest_problems(arg("--check-manifest"))
         for b in bad:
@@ -562,13 +1000,16 @@ def main(argv):
         print(__doc__)
         return 1
     before = snapshot(qdir)
+    at = arg("--at") or _now()
     cards, log_text, attached, report, status = round_(
-        qdir, at=arg("--at"), limit=int(arg("--limit", RR.TIME_LIMIT)), max_cards=int(arg("--max-cards", MAX_CARDS)),
+        qdir, at=at, limit=int(arg("--limit", RR.TIME_LIMIT)), max_cards=int(arg("--max-cards", MAX_CARDS)),
         allow_static="--allow-static-guard" in argv)
     for line in report:
         print(line)
     if status == 0 and "--write" in argv:
-        bad = write(qdir, cards, log_text, attached, before)
+        old = pathlib.Path(qdir, NOTICES)
+        notices = notices_after(old.read_text(encoding="utf-8") if old.is_file() else "", report, at)
+        bad = write(qdir, cards, log_text, attached, before, notices=notices, root=ROOT)
         for b in bad:
             print(b)
         if bad:
