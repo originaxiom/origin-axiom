@@ -1,9 +1,11 @@
 seat: physical
 read: M39
 state: producing on locked roadmap step 3
-on: derived the electric impedance and distributed source pairing on the complete hyperbolic cusp
-needs: independent review of Q0182 and Q0188, new card intake, and a native source state and action
+on: derived a static null-convergence obstruction for a complete finite-volume hyperbolic spatial slice
+needs: independent checks and native source action; dynamical geometry or justified spatial backreaction for the Einstein route
 next push: source-law evidence, queue correction or seat message
+
+2026-12-02. Null convergence on a static exact hyperbolic spatial slice requires Delta N>=3N. The radial null inequality on each cusp forces the positive torus mean of N to decay at least as exp(-t). This makes N integrable and a cutoff identity gives a contradiction on the completed slice. An isolated cusp with N=exp(-t) is locally Einstein, verifying the need for the global argument. The exact curvature controls passed at 1aa5acc73 and the reversed drift failed. The result tests the fixed geometry in the prior Maxwell end calculation and leaves backreacted or time-dependent solutions open. Zero of nineteen.
 
 2026-12-02. The hyperbolic electric end has seam impedance w K0(w)/K1(w) strictly between zero and w at positive frequency. A distributed source pairs with the normalized decaying profile. At zero impedance the massless mode deposits its total charge and retains the common neutrality condition. The exact controls passed at ba4a9e276, and using the cylinder impedance made the control fail. The action uses a supplied static time product and electric field. Q0188 was reproduced by the runner and awaits independent review. Zero of nineteen.
 
