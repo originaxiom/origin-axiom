@@ -1,0 +1,134 @@
+{
+ "terms": {
+  "codes": [
+   "P-876",
+   "P-886",
+   "P-887",
+   "S02",
+   "S03"
+  ],
+  "words": [
+   "across",
+   "boundary",
+   "domains",
+   "fibredness",
+   "finite-target",
+   "intrinsic"
+  ],
+  "words_left_out": [
+   "orbits",
+   "peripheral",
+   "stallings-brown",
+   "topology",
+   "two-register"
+  ]
+ },
+ "producer_sweep": "git grep -in -E 'm015.*s447|s447.*m015|Brown.*fibred' origin/main -- docs relays frontier returned only Consensus Roadmap Step 4 (ROADMAP_2026-11-30_FOR_LOCK.md); Q0008 computed the two-register E_8 kernel on m004 alone, and Q0119 audited Row 1 orderings without building the E_8 or 2T/2O/SL(2,25) peripheral boundary operators across (m004, m015, s447)",
+ "topic": {
+  "regex": "P\\-876|P\\-886|P\\-887|S02|S03|across|boundary|domains|fibredness|finite\\-target|intrinsic",
+  "verdict": "VERDICT topic-sweep /P\\-876|P\\-886|P\\-887|S02|S03|across|boundary|domains|fibredness|finite\\-target|intrinsic/: 226 of 1765 arcs on main match (NEGATIVE 52, OPEN 18, PROVED 155, RETRACTED 1); 62 register rows match (DECLINED 2, DONE 24, QUEUED 36)",
+  "matches": [
+   "B1724",
+   "B1868",
+   "B1881",
+   "B1915",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1982",
+   "B1999",
+   "B303",
+   "B500",
+   "B700",
+   "B884",
+   "B926",
+   "B927",
+   "B933",
+   "B936",
+   "B942",
+   "B944",
+   "B949",
+   "B957",
+   "B962",
+   "B964",
+   "B965",
+   "B967",
+   "B968",
+   "B969",
+   "B978",
+   "B979",
+   "B981",
+   "B984",
+   "B985",
+   "B986",
+   "B987",
+   "B991",
+   "B996",
+   "B997",
+   "P-335",
+   "P-574",
+   "P-640",
+   "P-667",
+   "P-710",
+   "P-716",
+   "P-720",
+   "P-723",
+   "P-769",
+   "P-776",
+   "P-778",
+   "P-788",
+   "P-795",
+   "P-811",
+   "P-821",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-854",
+   "P-860",
+   "P-872",
+   "P-882",
+   "P-884",
+   "P-887"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE INDEX ON SEVERAL BOUNDARY TORI, DERIVED FROM THE SAME PAIR SEQUENCE AND VERIFIED -- THE BLOCKER THE PAPER'S WALL NAMES IS CLEARED. Section 14 of THE PAPER states that the 54 multi-cusped chiral co",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "8805609b8d69b62065cd12e2e636496e6f9b396d",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 4.4,
+  "output_sha256": "416a2e4644f1c4cf",
+  "decisive": {
+   "lines": 4,
+   "sha256": "416a2e4644f1c4cf"
+  },
+  "control_exit": 1
+ }
+}
