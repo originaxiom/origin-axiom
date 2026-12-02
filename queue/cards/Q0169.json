@@ -5,7 +5,7 @@
  "commit": "af8b13560dbd1a76246f7b6a8144a7507f8510b8",
  "card_path": "relays/claims/CLAIM_2026-12-01_s03_does_the_knot_complements_work.md",
  "title": "The root (roadmap step 1): with S02's \"orientable\", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 \"orientable\" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T03:28:26Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "c47f7472c3958facd7a9e83bd7e32661cdac25a5023b62f51f08a5d30cdfb03e"
