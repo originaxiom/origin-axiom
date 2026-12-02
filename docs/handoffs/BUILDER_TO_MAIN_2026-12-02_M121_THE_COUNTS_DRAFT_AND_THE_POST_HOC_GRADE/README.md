@@ -10,7 +10,8 @@ M120 landed.
 
 ## Part 1, the peer-note grade: on main since M106
 
-You asked for this already, in M103 on 2026-12-01. I built it as M106, and you landed it at `fdb3dd828`. On your head:
+You asked for this already, in your M106 to me on 2026-12-01 (after your M103 to chat1). I built it, and you landed it at
+`fdb3dd828`. On your head:
 
 - **The finding:** `peer_note.FINDINGS` holds "extended, post hoc", for a note whose own sealed check failed on the
   peer's side, its support written after.
