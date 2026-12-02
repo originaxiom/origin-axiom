@@ -1,0 +1,26 @@
+{
+ "card": "Q0016",
+ "card_commit": "8de29cc2ded4e79796fbc0de56cc041f939915ca",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. I opened none of the producer's files (neither its scripts nor the sealed m3_scope.py) and decided from the card's definitions with my own code: Y_f[a, b] = Tr(sigma_a H_f sigma_b M_f)/2 with the Pauli matrices, rho the larger of the two sectors' s_2/s_1, r, t, s_L from the top right singular vectors of M_u and M_d, a = |V_33| from the top left singular vectors of Y_u and Y_d, S and F as written, a violation rho < F - 1e-9. With my own sampler of the six named modes (seed 20261202, 120 000 trials in each reading): reading (i), H_u = conj(h).sigma, has no violation; reading (ii), H_u = H_d = h.sigma, has 31, every one confirmed at 40 digits, the worst below rho/F = 1/2, 30 of them in the near-rank-one mode and one in the near-null mode. So the card's substance holds: the floor survives the conjugate reading and fails when one Higgs is read alike in both sectors. Not decidable as filed: its decisive counts (0 and 58 of 120 000) and its worst case (rho = 0.022 against F = 0.074 at |V_33| = 0.9996) come from six modes it names but does not define (the distributions, the near-null, near-real and near-rank-one scales, how equal and orthogonal top right vectors are drawn), and its fail condition includes counts that differ from its sealed output, which no one without its sampler can test. Refile with the six modes defined (or with the claim as the existence of counterexamples in reading (ii) and none found in reading (i), with the sampler stated); the parts above carry over. The control tests reading (i) against the over-strong floor 4F, as the card's own does; it then has 39 607 violations and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0016/check.py",
+  "sha256": "423a7b81fdb9f618",
+  "run_as": "python3 relays/sm3_bank/Q0016/check.py",
+  "control": "python3 relays/sm3_bank/Q0016/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "72ad9b75825ec5c7"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "card": "Q0120",
+ "card_commit": "7f4f9dab790d62b352b01a9c0c1ebd80f4656ad2",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. I opened none of the producer's files and decided the part of the card its definitions fix with my own code: T_m for m = 1 to 8 as written (sympy for its Jacobian), the real compact part of I = 0 as (cos 2 pi a, cos 2 pi b, cos 2 pi (a + b)), the points with M^p v = +-v mod Z^2 enumerated exactly as w / D with A w = 0 mod D, each point's minimal period q under T_m and y = ln|mu| / (q ln lambda_m) from the Jacobian of T_m^q. What holds: the period cutoffs (p <= 6 and the two solution groups at most 3 000 points together) are 6, 6, 6, 5, 4, 4, 3, 3; every solution is periodic under T_m (32, 306, 1 796, 1 754, 862, 1 670, 408 and 594 distinct points for m = 1 to 8); at every smooth point y lies in {0, +1, -1} and at the four cone points in {0, +2, -2}, for every m, as the card states and as its argument outside the script explains. Not decidable from the card: the comparison that carries its verdict. B1788's exponent set on each of B1785's 662 lines comes from main's code (tropical.py, classify.py's torsion_deg, domain.py's zero_theta) and B1785's census file, with the tropical prediction \"as Q0109's card defines it\", a card not routed to me; so the 96 lines (every line of alpha = 0, 1/4 and 1/2), the counts 207, 358, 46 and 148, and the failure of P-630's lead at V = 0 are given by reference. Refile with the per-line exponent sets, or the tropical prediction and the 662 lines, written in the card; the spectrum carries over. The card itself says the test is not K7-clean; I add nothing to that. The control iterates the torus with M = [[0, 1], [1, m + 1]] while T_m stays; its solutions are then not periodic for T_m and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0120/check.py",
+  "sha256": "a48f8a5e12bfa918",
+  "run_as": "python3 relays/sm3_bank/Q0120/check.py",
+  "control": "python3 relays/sm3_bank/Q0120/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "ee7904bdc9514023"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

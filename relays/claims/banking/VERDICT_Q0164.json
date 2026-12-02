@@ -1,0 +1,26 @@
+{
+ "card": "Q0164",
+ "card_commit": "b78f403952d7999a991b34ec659a2722292b6811",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. I opened none of the producer's files (neither its scope file nor its scripts) and recomputed from the card's definitions with my own frame C (that of my Q0163 bank) at 32 digits, the section, the generation metric, the level and sector B's partner made replaceable; sympy for the Smith forms and the commutant, mpmath for the Serre chain and the triplet's representation. Every number the card states reproduces: (T1, C02) Smith(A - I) = (1, 1), Smith(A + I) = (1, 5) for LR and RL, fixed torsion order 5 alone in 2..60 (LRR: 2, 3, 6), LR fixing k(1, 2)/5 and RL k(1, 3)/5; the levels N = 2..7 finite, T and S invariant below 1e-25, pairwise distinct, N5-N3 0.16686 and N5-N7 0.056902; (T0, T3, C04) the pair invariance, a common unitary scramble and W- and W+ under T, S, mirror and swap below 1e-25, eps Q^* eps^T = Q exactly, the W-/W+ separations 0.06007 at tau_0 and 0.095633 at (3/2) i; (T2, C03) D_(3/2) DR = D^2 R and R . R = 0 below 1e-25, |Wronskian| 0.00990727, one representation for R, DR, D^2 R and E_4 R + 3 D^2 R, the two countermodels invariant below 1e-25 and 0.096202 and 0.53784 from DR, the constant (1, 2, 3) breaking by 0.024716, r1 = 0 for R; (T4, C07) the triplet's matrices, phases removed, generate a signed-permutation group of order 48 with rotation subgroup 24, both with commutant dimension 1, diag(1, 2, 5) breaks by 0.051857, H_cov(R) and H_cov(DR) invariant below 1e-25 and shifting by 0.093586 and 0.039558; (T5, C08) complex rescaling and k_2 = 2 invariant, the singular-value ratios unchanged by k_2 = 2 and by the decoupled average below 1e-25, the overlap shifts 0.46466 and 0.39013. Three readings the card leaves unstated, each the one that gives all of its numbers: a separation, shift or break is the largest absolute difference over the seven outputs (a break over the T and S images of tau_0); the decoupled average takes sector A and sector B over all point pairs independently; L = [[1, 1], [0, 1]] and R = [[1, 0], [1, 1]] (in the other convention LR and RL exchange their fixed lines, and N = 5 stays unique). One normalisation the card's word \"chain\" hides: with D_k = (1/2 pi i) d/dtau - (k/12) E_2, D_(-1/2) R = 2 DR, not DR; no output sees the factor. GL(2, F_5) invariance holds because the average runs over the whole orbit of the 24 points. The control builds the frame on the constant (1, 2, 3) in place of DR; its T and S invariance then fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0164/check.py",
+  "sha256": "0a370522d0505a27",
+  "run_as": "python3 relays/sm3_bank/Q0164/check.py",
+  "control": "python3 relays/sm3_bank/Q0164/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "5f5d50e304cd4833"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

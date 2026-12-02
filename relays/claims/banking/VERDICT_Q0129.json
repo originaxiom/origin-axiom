@@ -1,0 +1,25 @@
+{
+ "card": "Q0129",
+ "card_commit": "7096e99c95e6e579bb76fb2febab4aa021e8d213",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation agrees with every decisive statement. The presentations are the card's, each equal to its record in main's census file. Alexander degrees [2, 40, 24, 18, 30, 12], monic and palindromic with Delta(1) = +-1; |Delta(-1)| = [5, 5, 5, 15, 15, 5]; only m004 has degree 2 and the factor t^2 - 3t + 1; 2T counts all 2; m003 has torsion 5 and 2T count 2; obstruction primes [None, 17, 17, 13, 13, 11], so m004 is the only survivor; m004's non-abelian parabolic branch x1 = -1, x2 = 1 - x3, x3^2 - x3 + 1 = 0, longitude -[[1, tau], [0, 1]], tau^2 = -12. The card's u_can, v_can are a Bezout basis (w(lon) is not 0 on the five chiral members); the scan does not depend on the Bezout choice.",
+ "script": {
+  "path": "relays/sm3_bank/Q0129/check.py",
+  "sha256": "1a23f1c0c0730893",
+  "run_as": "python3 relays/sm3_bank/Q0129/check.py",
+  "control": "python3 relays/sm3_bank/Q0129/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "f84a6f3a71a4bed3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

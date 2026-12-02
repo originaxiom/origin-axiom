@@ -1,0 +1,26 @@
+{
+ "card": "Q0165",
+ "card_commit": "40d8bdc936a140361a16eb2992521c56577cc6df",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. I opened none of the producer's files (neither its scope file nor its scripts) and decided from the card's definitions with my own uniformising end of Q0163 (double precision) and its monodromy, and my own frame C at 32 digits with the channel weight's form made replaceable. What holds: the maximal cusp A = lambda min|c| (the puncture commutator conjugated to a translation) is 4 sqrt 2 at i and 6 at omega to 1e-11; L_2(i) = 2.7192576281, which the card's 2.719257651 misses by 2.3e-8, the size of its own stated covariance residual; covariance and mirror invariance of the end at 1/4 + (3/2) i below 1e-10; on the 80 degree ray, with d_k = L-tilde(1 + k h) - L-tilde(1) and h = 1/100, L_max's ratios 1.9924 and 1.9850 (a corner) and L_2's 3.9608 and 3.9231 (smooth; the card's 3.9606 is within its end's precision); frame C over ell in {1/2, 1, 2, 3} invariant under T, S, mirror and swap below 1e-25, with separations from ell = 2 of 0.087965, 0.069484 and 0.13818; the truncated weight's shift 0.0016642; N^gamma for gamma = 0 and 1 invariant below 1e-25 and shifting by 0.19609 and 0.12105; the Jacobian [dF/dL, dF/dgamma] at (5/2, 1/2) with |cos| 0.998865 and angle 2.7302 degrees (central differences, h = 1/100); the iso-slope pair's separation 0.043361. These hold under readings the card leaves unstated, each the one that gives its numbers: a separation or shift is the largest absolute difference over the seven outputs; the arc ratios as above; and the frame's ell family is based at the card's stated L_0 = 5/2, not at the canonical L_2(tau_0) = 2.5755 (where the separations come out about 3 % lower), so the card's \"ell = 2\" in the frame is its chosen L_0, not the canonical end. Not decidable from the card or its named premises (B1656, B1667, B1838, B1927, B1928, B1932, B1937 read for this): U2's twisted Szego kernel identity |P_s/R_s - K_s| = 7.708e-22 (P_s, R_s, K_s and B1656's bil() are named, not defined), and the exact horoball norm N_exact = int |K_s|^2 dA over the cell minus {ln(1/r) - Re g(z) > L_h} (K_s and g(z) not defined), so its 2.2236e-6, 5.6965e-4, 3.941e-12, 4.4399e-7 and the 256-fold sharpening. Refile with K_s, g and the identity's terms defined, the frame's L_0 named as a choice, and the readings above stated; the parts above carry over. The control bases the ell family at the canonical L_2(tau_0); its separations then miss the card's and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0165/check.py",
+  "sha256": "f82b75713ebe340a",
+  "run_as": "python3 relays/sm3_bank/Q0165/check.py",
+  "control": "python3 relays/sm3_bank/Q0165/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "a5da465f06bcdc41"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

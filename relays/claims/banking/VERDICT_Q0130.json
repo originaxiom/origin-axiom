@@ -1,0 +1,25 @@
+{
+ "card": "Q0130",
+ "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation agrees with both decisive halves, on the frame C of my Q0020 bank, which is term for term the card's written definition (dual basis, Higgs triplet, sector twists, residues, F_u, a_0, c_val with the end, sqrt(2 pi L + c_val), the block contraction in reading S). SM-C23 at 60 digits: the 180 named cases (3 moduli with their own L_0, the 12-point M-orbit of (4/15, 1/30), the four k(1, 2)/5, the four named order-6 points; T, S, M) all hold below 1e-40, five U(3)^4 scrambles below 1e-45; the plants break by the card's three numbers, 0.387 (point unmoved, S), 9.88e-3 (end unshifted, S) and 0.139 (action v g, M), read at the card's first case (13/100 + 6/5 i, (4/15, 1/30), 2.66); the card does not say where its plants are read, and this is the reading that gives them. SM-C24 at 30 + 2y digits, L = 22493/10000: 240 of 240 pairs with a 5-part aligned, hierarchical and converged on the 1/60 grid, largest distances to the grid 9.57e-4 and 1.16e-4; the 12 classes of the act's line, the 240 five times each; 0 of the 48 pairs without a 5-part converge to 1e-3 on both intervals. Not checked: the card's statements on its own script (float literals, planted controls, custody). The control plants the unmoved point as SM-C23's law and the point read transposed in SM-C24; both halves fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0130/check.py",
+  "sha256": "027748560afff52a",
+  "run_as": "python3 relays/sm3_bank/Q0130/check.py",
+  "control": "python3 relays/sm3_bank/Q0130/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "059e3a62c38d8f20"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
