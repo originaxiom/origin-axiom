@@ -1,0 +1,6 @@
+Milne = e^(2 eta) g_0: True; Milne Ricci-flat: True; Maxwell density unchanged: True; Clifford relations: True
+D_g(a^-3/2 psi) = a^-5/2 D_g0 psi (generic psi, a): True; extra connection term / ((a'/a^2) gamma^0) = [3/2, 3/2, 3/2, 3/2]
+weights: sqrt|g| J^eta a^0, Dirac norm a^0, unit-normal flux a^0, orthonormal F a^-2, energy density a^-4, energy a^-1: True; T_00 > 0 for a nonzero field on a Ricci-flat metric: True
+DECISIVE: the Milne metric is e^(2 eta)(-d eta^2 + h) and Ricci-flat; the 4D Maxwell density is conformally unchanged, and with the Cartan spin connection D_g(a^-3/2 psi) = a^-5/2 D_g0 psi, the extra term being (3/2)(a'/a) gamma^0 a^-1: True
+DECISIVE: the Gauss source density, the Dirac norm and the unit-normal flux are unchanged, the proper energy scales as a^-1, and a nonzero field's stress is incompatible with the vacuum Milne metric: True
+RESULT: ACCEPT: every claim reproduces
