@@ -48,10 +48,11 @@
    "banked": {
     "supports": 2
    },
-   "bear_on_a_joint_or_row": 3,
-   "cards": 3,
+   "bear_on_a_joint_or_row": 5,
+   "cards": 5,
    "effects": {
     "adds": 1,
+    "conditions": 2,
     "supports": 2
    },
    "unread": []
@@ -107,10 +108,10 @@
    "refutes": 1,
    "supports": 6
   },
-  "cards": 122,
+  "cards": 124,
   "effects": {
    "adds": 8,
-   "conditions": 84,
+   "conditions": 86,
    "irreducible": 5,
    "none": 1,
    "refutes": 2,

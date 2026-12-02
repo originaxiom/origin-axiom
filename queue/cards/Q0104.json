@@ -5,7 +5,7 @@
  "commit": "4d6a18967d28ea18c925badc93944f26ec52202c",
  "card_path": "relays/claims/CLAIM_2026-11-29_agy_c85_refile_q0027_exact_b2017_mod81_census_b2016_subgroups_mod243_ceiling_and_cusp_quotient.md",
  "title": "Exact B2017 census closure and mod-81 off-cusp halving orbits, B2016 subgroup-lattice theorems, B2015 mod-243 new-fiber minimal polynomial, and honeycomb quotient law (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T08:13:04Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 14ee08283: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T08:13:04Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "400939c84746886a2f45844ae001b8a6d594885c9707b9793ed13492bf5df3c1"

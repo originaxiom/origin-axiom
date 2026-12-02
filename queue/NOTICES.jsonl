@@ -1592,3 +1592,15 @@
 {"at": "2026-12-02T07:15:24Z", "branch": null, "card": "Q0180", "text": "Q0180 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-02T07:15:24Z", "branch": null, "card": "Q0155", "text": "Q0155 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-02T07:49:20Z", "branch": null, "card": "Q0017", "text": "Q0017 at banking: seals sighted: V1 at 2026-12-02T07:49:20Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0182", "text": "Q0182: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-02_physical_free_source_on_lifted_seam.md (found on its branch)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0183", "text": "Q0183: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-02_physical_sheet_current_polarization.md (found on its branch)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0182", "text": "Q0182 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0183", "text": "Q0183 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0182", "text": "Q0182 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0183", "text": "Q0183 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0104", "text": "Q0104 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0104", "text": "Q0104 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0104.md on the queue's branch"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0104", "text": "Q0104 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0104", "text": "Q0104 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0178", "text": "Q0178 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-02T08:13:04Z", "branch": null, "card": "Q0178", "text": "Q0178 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
