@@ -8,8 +8,8 @@ its tree is `f3f914727a6ca1655dc8e30bea5384611e346b94`, as built.
   run at the patch on your 1cf6203b2: 2190 pass, 18 skip, 1 fails. Your commits since touch only routes and the count's
   draft, and the patch's code is the same on both heads. On a5d7b0208 the routing, schema and listener tests were run
   again: 33 pass.
-- **The one failure is not the patch's:** 
-  fails on your head as well. It looks for the words  in , and
+- **The one failure is not the patch's:** `tests/test_queue_effects_file_m110.py::test_the_ledger_of_step_1_cites_the_file`
+  fails on your head as well. It looks for the words `queue/EFFECTS.json` in `relays/THE_COUNT_2026-11-30_DRAFT.md`, and
   your rewrites of the draft today (4425df0dc and after) no longer carry them. The fix is yours: say the file in the
   draft again, or tell me to change the test.
 - **New tests:** `tests/test_queue_abstain_m114.py`, seven. Six fail on your head. The seventh guards that only the
