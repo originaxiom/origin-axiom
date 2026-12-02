@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p THE ROADMAP AMENDED BY THE AUTHOR'S WORD: PURE LISTENING ENDS IN SILENCE (P-887) (2026-12-02)
+
+- **`docs/THE_ROADMAP_2026-12-01.md`, rule 4; P-887:** pure listening is not measured by the exit gate. Its exit
+  criterion is silence: it goes on while the object, its moves stated with nothing chosen, still shows new behaviour in its
+  own terms. A listening card is never asked which joint or row it moves. Main had steered listening through frame C's
+  yardstick since its roadmap plan. The author named it the recurring trap, and main stops it. The listening line resumes
+  from B2017.
+
 ## S306p CODEX BACK, PRODUCER ONLY BY THE AUTHOR'S WORD; STEP 3 ITS WORK (P-885, P-887) (2026-12-02)
 
 - **`queue/OFFERS.json`:** the author's word of 2026-12-02 is added to the note: the fam2 seat stays out of the peers'

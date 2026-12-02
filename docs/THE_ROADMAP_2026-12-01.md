@@ -27,6 +27,11 @@ class of admissible actions and readouts.
   no-go law with no identifications. Each card names the joint or row it bears on, or says none, and the ledger keeps
   the count by effect field. When that count shows a line of work whose cards bear on no joint or row, main asks the
   author whether it pauses. The roadmap's own steps are exempt. No card is filed on a Standard-Model scaffold (chat1).
+  **[Amended 2026-12-02 by the author's word.] Pure listening is not measured by this gate.** Its exit criterion is
+  silence: the listening line goes on while the object, its moves stated with nothing chosen, still shows new behaviour
+  in its own terms, and it ends when it falls silent. A listening card is never asked which joint or row it moves. The
+  joints and rows are frame C's yardstick, which does not come from listening. Main had judged listening by that yardstick
+  since its roadmap plan, and the author named it the recurring trap.
 - **A shared input is counted once,** and two items are merged only after a dependency proof.
 - **Exposure includes foreseeability:** before a comparison is sealed, each target's exposure lists the direct looks
   (LOOK_LEDGER) and the outcomes foreseeable from tables already printed (agy-002, chat1).

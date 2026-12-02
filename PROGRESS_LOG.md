@@ -21669,3 +21669,9 @@ and a warning whenever the count's draft has not yet carried one. Main had misse
 
 The physical seat is back and has filed its step-3 card. By the author's word it stays a producer and is not asked to check
 other seats' cards; two refiles that only it could check keep waiting.
+
+## 2026-12-02 — Listening resumes; it ends only in silence (S306p)
+
+The author ruled that pure listening has its own exit: silence. It goes on while the object keeps showing new behaviour in
+its own terms. It is never measured by whether it moves one of the nineteen numbers or one of frame C's chosen joints. Main
+had been doing exactly that, and has stopped. The listening line resumes where it paused.
