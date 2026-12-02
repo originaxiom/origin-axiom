@@ -1711,3 +1711,5 @@
 {"at": "2026-12-02T16:28:54Z", "branch": null, "card": "Q0194", "text": "Q0194 at banking: both seals first sighted by 2026-12-02T16:28:54Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-02T16:28:54Z", "branch": null, "card": "Q0195", "text": "Q0195 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-02T16:28:54Z", "branch": null, "card": "Q0195", "text": "Q0195 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T17:00:54Z", "branch": null, "card": "Q0194", "text": "Q0194 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-02T17:00:54Z", "branch": null, "card": "Q0195", "text": "Q0195 at banking: seals sighted: V1 at 2026-12-02T17:00:54Z, V2 not yet; no verdict may be opened yet (K1)"}

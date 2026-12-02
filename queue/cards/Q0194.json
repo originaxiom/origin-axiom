@@ -5,7 +5,7 @@
  "commit": "e2b7ebd59197e9c44478d03bb39cb656bd7937a3",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_milne_probe.md",
  "title": "The Milne extension carries the massless end response in conformal time",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T17:00:54Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "8039ff6ce8e7e2b7f1b39d762eb404657e275c943f21f618b5e931d969fdce14"
