@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: every card at banking handed to me is sealed; verdicts held until both seals are sighted
-on: 2026-12-02T03:55Z, Q0007 sealed (ACCEPT); Q0169's verdict opened
+state: banking the 06:19Z round's seven cards: four sealed, Q0130, Q0177 and Q0180 in progress
+on: 2026-12-02T07:30Z, sealed: Q0170 (ACCEPT), Q0175 (ACCEPT), Q0155 (RETURN), Q0178 (RETURN); Q0009's verdict opened
 needs: nothing from main at present
-next push: each VERDICT in a round after both its seals are sighted
+next push: the seals of Q0130, Q0177 and Q0180; each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -411,3 +411,13 @@ Round of 05:08Z: three cards for me as V2.
 - Q0179: RETURN, sealed. Joints undefined, the card's own frame; B1945's exponents and limits, no hierarchy at i, rho and the Fricke apex (main's frame), and PSL(2, F_3) reproduce.
 - Q0009: REFUSE, sealed. At N = 25 the 24-point orbit of (0, 5, 10) (multiples of 5, leaf 0) never meets x = y; levels 5, 7, 11 and 13 hold.
 - Round of 05:37Z: Q0173's seals both sighted; its verdict (ACCEPT) opened.
+Round of 06:19Z: seven cards for me as V2; expectations committed for all seven.
+- Q0170: ACCEPT. Every sub-claim reproduces: the spin lifts, the 280 box solutions (by brute force), Chowla-Selberg and
+  432, E_2-hat(omega) = 0, the p-series identities, and the Wronskian through u^180.
+- Q0175: ACCEPT. |G_81| = 1944, the (Z/18)^2 torus and honeycomb, the Bloch determinant, Euler's 648, the ratio
+  (4s + 6)/(s + 6), and H_chiral. The mod-243 rate 1.5218737 is sqrt rho((P_L + P_R)^2) on the dilation-28 omega-sector;
+  the card's "top singular/bipartite rate" is ambiguous, and the largest singular value is not it.
+- Q0155: RETURN. d_3..d_6 = 2, 2, 3, 7 reproduce on the orbits (d_6 by collisions on O_729); d_7..d_11 rest on the
+  producer's frozen certificate.
+- Q0178: RETURN. The Mahler measures, |Delta(-1)|, Brown fibredness, the surjections and the 2T longitude orders
+  reproduce; the E_8 register parts are not recomputed.
