@@ -5,7 +5,7 @@
  "commit": "8934ed20f086265e86b3969d4b24821aa19bc28d",
  "card_path": "relays/claims/CLAIM_2026-12-01_agy_c106_refile_q0128_cusp_spin_bijection_chowla_selberg_and_jacobi_wronskian.md",
  "title": "Spin-structure 1 + 3 bijection and unconditional Z^3 mixed-sign Markoff orbit proof (B1993), Chowla-Selberg 432 spin-cube law and systole-vs-nome scale separation (B1992), C-symmetry vanishing E_2_hat(omega) = 0 vs P-631 y^1 obstruction, an",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -30,6 +30,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T06:03:08Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 073e059cc: extended, graded re-derived in part (covering lines 1, 2, 3 of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T06:03:08Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "8ab3a1e097af37b8d080458412a9eb9b367991b98e079a54a7a6e5885126b1d6"

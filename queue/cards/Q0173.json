@@ -5,7 +5,7 @@
  "commit": "c7c79fb590d27b92b8aa3aad32b08fac5c61da21",
  "card_path": "relays/claims/CLAIM_2026-12-01_agy_c107_refile_q0154_fixc_schur_propagator_and_collar_scaling.md",
  "title": "Universal 3-point Fix(C) anchor across O_{3^k}, Neumann Green's bound, zero-parameter 3x3 bulk-eliminated Schur complement (flat symmetric vs curved Q_216 chiral vorticity), and all-N symbolic collar Sym^2((L R)^n) vs bidirectional Cesaro w",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T06:03:08Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "daca1597e6fe7154883b087a33a8d78d242f1a331c17604e4ce2f9ebc21bba11"
