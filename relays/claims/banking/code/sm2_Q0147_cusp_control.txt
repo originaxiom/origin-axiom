@@ -1,0 +1,7 @@
+information: on Re tau = 0 itself B1667's continuation stops at a c whose traces miss Markoff's relation x^2 + y^2 + z^2 - xyz = 0 by more than 1e-4: True
+DECISIVE: at tau_c = 2 i sqrt(3) the Fuchsian accessory parameter, read as Re c at Re tau = 0.0025 (stable below 1e-6 over 0.01, 0.005, 0.0025), is the card's c* = 0.69067511757 (within 1e-9): False
+DECISIVE: its monodromy's Fricke traces are the card's (within 1e-8) and satisfy Markoff's x^2 + y^2 + z^2 = xyz (within 1e-10): False
+DECISIVE: the horocycle of length 2 sits at the card's L_2 = 2.3137988 (within 1e-6): False
+NOT RECOMPUTED: the conformal factors, K_L and the Bargmann invariant (the producer's frozen certificate)
+NOT DEFINED ON THE CARD: a joint, its count, and the 'net unconditional joint reduction'
+RESULT: the checks do not reproduce: ['c*', 'traces', 'L_2']
