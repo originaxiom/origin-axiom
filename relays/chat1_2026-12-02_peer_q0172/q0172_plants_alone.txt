@@ -1,0 +1,3 @@
+--plant K2 (K2 exit 1): K2 A_G: det -1 and A_G^2 = R L; one eigenline mod 5, shared, (1, 3); -R L's eigenvalue +1 there; torsions {'R L': 5, '-R L': 1, 'R L^2': 6, 'R^3 L': 7}; discriminants {'R L^2': 12, 'R^3 L': 21}; double eigenvalues mod 3 and 7: False | plants ['K2'] caught: True
+--plant K1 (K1 exit 1): K1 the curved frame at tau_0, tau_1, tau_2: invariance under T, S, TS and the mirror to 2.8e-01; separations from the flat frame 0.177055, 0.032625, 0.093159 (the card's 0.060668, 0.104331, 0.064813): False | plants ['K1'] caught: True
+--plant K3 (K3 exit 1): K3 at tau_0: levels 3, 5, 7 invariant under T and S to 1.3e-02; separations from level 5: 0.197220 and 0.04995973 (the card's 0.19722, 0.0618821): False | plants ['K3'] caught: True
