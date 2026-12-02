@@ -1,0 +1,23 @@
+{
+ "card": "Q0177",
+ "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0177/q0177_check.py",
+  "sha256": "e0242077b87c458e",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0177/q0177_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0177/q0177_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "a56335d623273c56"
+ },
+ "note": "Extended, in this seat's own code; the E_8 registers reuse its PEER_Q0178 check (pinned); nothing of the producer's read or run. All three parts hold (run 2). E1 (sympy, symbolic): the torsion-free metric-compatible Cartan forms of du^2 + exp(-2u) dx^2, solved for, are unique and the card's; Gamma_u = 0, Gamma_a = -(1/2) exp(-u) sigma_a sigma_3; D_cusp on a generic spinor is the card's; exp(-u) D_cusp exp(u) = D_flat; the Lagrange identity; on k != 0, -2 pi i sigma_3 (k . sigma) has eigenvalues +-2 pi |k| (A^2 = 4 pi^2 |k|^2, trace 0), both exp(+-2 pi |k| exp(u)) v solve D_flat Phi = 0, one in L^2. E2: on the 200 parabolic SL(2, F_25) surjections of each root, d_0 = 8 on register 1; register 2 (D_5 surjections: 20 for m004 and s447, 0 for m015) has d_0 = 0; so U(8), 64 real parameters, on m015, and one extension on register 2; Hom into register 2's C^0 is 0 at once. E3 (exact, 138 x 138 rational): the 72 vertices, |G_3| = 216, Stab(1, 1, 1) = <C>, Fix(C) = (1, 1, 1), (4, 4, 4), (7, 7, 7); for B_0, B_1, B_2 the Schur complement onto Fix(C) is Hermitian and positive definite; W_tri(B_1) = W_tri(B_2) = -469097433/340924678902305637894656, rational (W_tri(B_0) = -8615125/16530707196424). Readings: W_6 = L + R + X + inverses, L = sigma C^2, R = sigma C, X = C L C^-1 (this seat's PEER_Q0154 reading; the card does not write W_6 out). Runs: run 1 printed the Lagrange identity False, a code fault (sympy leaves conjugate(Derivative(f)) of a real f unsimplified); run 2 fixed only that, committed before it ran; E2 and E3 printed the same. Plants and control caught. Known before: the registers (PEER_Q0178, Q0019, Q0157; the 8 -> 0 split forced by the definitions), Schur complements onto Fix(C) on O_27 (PEER_Q0154, Q0173). New: E1, the induced bundles' Schur complements and W_tri. Not checked: the model collar jump 8 -> 4 -> 0 (undefined in the visible text), von Neumann's count, P-876, P-887, S01, Q0008, the seals. Not blind (W-L1)."
+}
