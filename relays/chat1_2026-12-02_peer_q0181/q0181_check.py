@@ -79,6 +79,10 @@ thrice-punctured sphere's). H5: the Heegner-Stark list with the four non-maximal
 at rho is zero (to be seen). H7: unknown; the peaks are reachable at x = 0 (E_2*(i) = 0). H8: the classical values; the
 Farey reading is this seat's.
 
+RUN 2. Run 1 (outputs q0181_run1_*) printed H1 to H3 and H5 to H7 and was stopped by this seat in H8: mpmath's lerchphi
+at 80 digits took 0.13 s a call, about 170 s an operator. Run 2 sums the same Lerch series directly (lerch_vec), for
+speed only; the condition is unchanged.
+
 PLANTS (--control: all at once; --plant H#: one alone; exit 1 if caught): H1 M = L R^2 in place of L R; H2 ST replaced
 by S^2 in the elliptic classes; H3 R(X, Y, Z) = (Z, Y, Y Z + X); H4 A read as pi min |M_21|; H5 the forms counted with
 a = c counted for b < 0 too; H6 E(tau, 2)'s constant term doubled; H7 E_2* = E_2 - 6 / (pi y); H8 the
@@ -711,6 +715,25 @@ def collocation(n):
     return nodes, coef
 
 
+def lerch_vec(z, sig, a, M):
+    """[sum_{k >= 0} z^k (a + k)^-(sig + m) for m = 0 .. M - 1], 0 < z < 1, by direct summation"""
+    out = [mpm.mpf(0)] * M
+    tol = mpm.mpf(10) ** -(mpm.mp.dps + 5)
+    k = 0
+    zk = mpm.mpf(1)
+    while True:
+        b = 1 / (a + k)
+        t = zk * b ** sig
+        for m in range(M):
+            out[m] += t
+            t *= b
+        if zk * b ** sig < tol or k > 200000:
+            break
+        k += 1
+        zk *= z
+    return out
+
+
 def operator(s, r, nodes, coef):
     n = len(nodes)
     sig = (s if "H8" in PLANT else 2 * s)
@@ -720,8 +743,9 @@ def operator(s, r, nodes, coef):
         for m in range(n):
             if r == 1:
                 sums.append(mpm.zeta(sig + m, u + 1))
-            else:
-                sums.append(mpm.lerchphi(1 / r, sig + m, u + 1) / r)
+        if r != 1:
+            sums = lerch_vec(1 / r, sig, u + 1, n)
+            sums = [v / r for v in sums]
         for j in range(n):
             A[i, j] = mpm.fsum(coef[j][m] * sums[m] for m in range(n))
     return A
