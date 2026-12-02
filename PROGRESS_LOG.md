@@ -21562,3 +21562,8 @@ offered to a checking seat that has left the rotation is now offered to a seat s
 has already sent its note. Three resubmitted cards stuck with the absent seat are freed by this.
 
 0 of 19.
+
+## 2026-12-02 — The scale joint's card to the third banking seat (S306p)
+
+The first banking seat stands aside from the scale joint's card, which rests on its own finding. The card goes to the
+third banking seat.

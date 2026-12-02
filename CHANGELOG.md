@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p Q0158 ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
+
+- **`queue/ROUTES.json`:** Q0158, step 5's scale joint, routed to sm3 under D8, since its channel norm is B1919's. The
+  route was checked against the runner's refusals. sm3 told (M10), sm told (M80).
+
 ## S306p AN OFFER BINDS ONE CARD; A CARD OFFERED TO A SEAT OUT OF THE ROTATION IS DRAFTED AGAIN (the framework's thin path; P-885; main's M113) (2026-12-02)
 
 - **Found (main, 2026-12-02):** the rounds of 2026-12-01 at 23:20 and 23:35 UTC offered three refiles, Q0171, Q0174 and

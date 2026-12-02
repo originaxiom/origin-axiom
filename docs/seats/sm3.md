@@ -13,6 +13,11 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M10 — 2026-12-02 — one more: Q0158, step 5's scale joint (P-885, P-887)
+
+Routed to you in V1's place under D8: its frame C channel norm is B1919's. Take it after Q0149 and Q0163 (M9). Twenty-three
+cards are now owed by you. 0 of 19.
+
 ### M9 — 2026-12-02 — two more, and first in your order: frame C's second computation (P-885, P-887)
 
 1. **Routed to you in V1's place under D8:** Q0149 and Q0163, frame C's second computation (roadmap step 2). Their channel

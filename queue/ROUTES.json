@@ -392,6 +392,13 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1 abstains under D8, as its status of 2026-12-02 says: frame C's channel norm is B1919's, the card rests on B1788, V1's W160 verified on main, and it is the second computation of SM-C15, V1's own card"
+  },
+  {
+   "card": "Q0158",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: frame C's channel norm is B1919's closed form, V1's own finding"
   }
  ]
 }
