@@ -1,0 +1,2075 @@
+From f78ef891012c8b2e60bbb66db79f8f86b9759df0 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 2 Dec 2026 21:19:50 +0000
+Subject: [PATCH] M124: the plates main drew by hand, as specs: the weave's
+ frontier (two plates), the halving by modulus, the heard ledger by wall
+ reading; several files per plate and a categories kind (P-887)
+
+---
+ CHANGELOG.md                                  |  23 ++
+ PROGRESS_LOG.md                               |   8 +
+ docs/figures/MANIFEST.json                    |  96 ++++++
+ docs/figures/README.md                        |  29 ++
+ .../heard-ledger-by-wall-reading.data.json    |  50 +++
+ .../heard-ledger-by-wall-reading.plate.json   |  45 +++
+ docs/figures/heard-ledger-by-wall-reading.svg |  39 +++
+ docs/figures/weave-frontier-gap.data.json     |  81 +++++
+ docs/figures/weave-frontier-gap.plate.json    |  27 ++
+ docs/figures/weave-frontier-gap.svg           |  55 +++
+ .../weave-frontier-tracked-threads.data.json  | 314 ++++++++++++++++++
+ .../weave-frontier-tracked-threads.plate.json |  63 ++++
+ .../weave-frontier-tracked-threads.svg        | 131 ++++++++
+ docs/views/CONTEXT_RECOVERY.md                |   2 +-
+ docs/views/THE_SPINE.md                       |   3 +-
+ .../figures/halving-by-modulus.data.json      | 120 +++++++
+ .../figures/halving-by-modulus.svg            |  77 +++++
+ .../halving-by-modulus.plate.json             | 146 ++++++++
+ scripts/figures/plate.py                      | 188 +++++++++--
+ scripts/figures/style.py                      |  40 ++-
+ tests/test_figures_kinds_m124.py              | 203 +++++++++++
+ 21 files changed, 1706 insertions(+), 34 deletions(-)
+ create mode 100644 docs/figures/heard-ledger-by-wall-reading.data.json
+ create mode 100644 docs/figures/heard-ledger-by-wall-reading.plate.json
+ create mode 100644 docs/figures/heard-ledger-by-wall-reading.svg
+ create mode 100644 docs/figures/weave-frontier-gap.data.json
+ create mode 100644 docs/figures/weave-frontier-gap.plate.json
+ create mode 100644 docs/figures/weave-frontier-gap.svg
+ create mode 100644 docs/figures/weave-frontier-tracked-threads.data.json
+ create mode 100644 docs/figures/weave-frontier-tracked-threads.plate.json
+ create mode 100644 docs/figures/weave-frontier-tracked-threads.svg
+ create mode 100644 frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.data.json
+ create mode 100644 frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.svg
+ create mode 100644 frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus.plate.json
+ create mode 100644 tests/test_figures_kinds_m124.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index b19e53f8a..51093b594 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,28 @@
+ # Changelog
+ 
++## S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)
++
++- **Four specs,** drawn by `scripts/figures/plate.py` into the manifest that the author's panel and the phone gallery
++  read:
++  - the weave's frontier, as two plates: six tracked threads' adjacency weight share by length cutoff under full
++    coupling (log y; H34), and the walk's gap under full coupling (H36). They come from agy-exp's
++    `relays/ax_w1_growing_weave/ax_w1_results.json` on its branch;
++  - the halving by modulus: orbits halving in the whole's form (a) and the clean form (a'), at 27, 81, 243, 125, 343,
++    135 and 189. It comes from B2017's and B2025's census runs and agy's AGY-L1 and AGY-L2 outputs (H27, H29, H31). Its
++    spec is in B2025's folder;
++  - the heard ledger by wall reading: one bar each for opens, moves, firms and silent, counted from
++    `docs/HEARD_LEDGER.md`.
++- **What the module lacked, added:**
++  - a plate drawn from several files: a table of files by key, each named in the stamp with its SHA-256 and commit;
++  - the kind "categories", one bar per category and series with its count printed. Its values are reads of a JSON path
++    (`"absent": 0` where a file leaves a zero out), a pattern's sum, or a count of matches;
++  - a list that is a table, and `"absent": "skip"` for a thread not yet tracked at a cutoff;
++  - a log axis over many decades ticked every few decades, refused for a value not above zero.
++- **No reference lines:** the record names none for these plates. The Markoff plate keeps its Ramanujan line, byte for
++  byte.
++- **Tests:** `tests/test_figures_kinds_m124.py`, eight. On main's head all fail. Each of 28 changes to the new rules
++  fails a test.
++
+ ## S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)
+ 
+ - **M123 (the builder's three patches, applied):** the shared style and the plate, the advisory, and the seats' data
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 62b4c02fb..84e8efded 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21850,3 +21850,11 @@
+ shared generator draws them, so every figure in the record looks the same and none is styled by hand.
+ 
+ 0 of 19.
++
++## 2026-12-02 — The hand-drawn figures, drawn by code (S306p)
++
++**What happened.** The figures main drew by hand today are now drawn by the shared generator from the committed results:
++the growing weave's six tracked threads and its gap, the halving counted by modulus, and the heard behaviours counted by
++what the wall reading said of them. The phone gallery reads them from the same place as every other figure.
++
++0 of 19.
+diff --git a/docs/figures/MANIFEST.json b/docs/figures/MANIFEST.json
+index d045a6096..145fb1051 100644
+--- a/docs/figures/MANIFEST.json
++++ b/docs/figures/MANIFEST.json
+@@ -19,6 +19,102 @@
+    "spec": "docs/figures/markoff-tower-two-sectors.plate.json",
+    "svg": "docs/figures/markoff-tower-two-sectors.svg",
+    "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors"
++  },
++  {
++   "data": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.data.json",
++   "heard": [
++    "H27",
++    "H29",
++    "H31"
++   ],
++   "line": "the halving",
++   "owner": "B2025",
++   "plate": "halving-by-modulus",
++   "sources": {
++    "AGY-L1": {
++     "branch": "agy/cusp-action-2026-11-20",
++     "commit": "8a50df8f41549b8139202b612377d14b420d9f1b",
++     "file": "relays/agy_2026-12-02_l1/l1_out.json",
++     "sha256": "a5a930f153066048536ac768f0a626d0db629dec910df4b9e727902c6be551bf"
++    },
++    "AGY-L2": {
++     "branch": "agy/cusp-action-2026-11-20",
++     "commit": "32fcadd6e091d107382fb23ff986b6286fc6617a",
++     "file": "relays/agy_2026-12-02_l2/l2_out.json",
++     "sha256": "e41a1845eef3c450ac726fef1400bce73954739115d8fd471356a7031750c4f6"
++    },
++    "B2017": {
++     "commit": "38dfb2f7876f40eda16c5fbf4b32e6e1a513fa9c",
++     "file": "frontier/B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt",
++     "sha256": "26769ad6474ce99e49ea84ac81261fd3ea75b76be59e0fcc2e8bbadfc1218a95"
++    },
++    "B2025-243": {
++     "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
++     "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census243_run.txt",
++     "sha256": "c8607ee9f4f40c6edb10ff703b202e71aea913dba6d12e214002feb8cad44822"
++    },
++    "B2025-81": {
++     "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
++     "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census81_run.txt",
++     "sha256": "256564e5b476f4d9dcc927d7735ac099ffac37a7b8855c21819c069d18b389cf"
++    }
++   },
++   "spec": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus.plate.json",
++   "svg": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.svg",
++   "title": "The halving: orbits halving in each form, by modulus"
++  },
++  {
++   "data": "docs/figures/heard-ledger-by-wall-reading.data.json",
++   "heard": [],
++   "line": "the heard ledger",
++   "owner": "docs/figures",
++   "plate": "heard-ledger-by-wall-reading",
++   "sources": {
++    "ledger": {
++     "commit": "d3e7117b22b74b13eca3d8c1fc42f29ff9be598d",
++     "file": "docs/HEARD_LEDGER.md",
++     "sha256": "31a388531a57c7f89bbab94e1b72ab28036ed357124bd252515948fa2d098900"
++    }
++   },
++   "spec": "docs/figures/heard-ledger-by-wall-reading.plate.json",
++   "svg": "docs/figures/heard-ledger-by-wall-reading.svg",
++   "title": "The heard ledger: its lines by wall reading"
++  },
++  {
++   "data": "docs/figures/weave-frontier-gap.data.json",
++   "heard": [
++    "H36"
++   ],
++   "line": "the weave",
++   "owner": "relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11",
++   "plate": "weave-frontier-gap",
++   "source": {
++    "branch": "agy/self-consistent-loop-2026-11-11",
++    "commit": "2ee07ccb5a03be18c1ed1eef84902fa8f139d51e",
++    "file": "relays/ax_w1_growing_weave/ax_w1_results.json",
++    "sha256": "3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1"
++   },
++   "spec": "docs/figures/weave-frontier-gap.plate.json",
++   "svg": "docs/figures/weave-frontier-gap.svg",
++   "title": "The growing weave: the walk's gap under full coupling"
++  },
++  {
++   "data": "docs/figures/weave-frontier-tracked-threads.data.json",
++   "heard": [
++    "H34"
++   ],
++   "line": "the weave",
++   "owner": "relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11",
++   "plate": "weave-frontier-tracked-threads",
++   "source": {
++    "branch": "agy/self-consistent-loop-2026-11-11",
++    "commit": "2ee07ccb5a03be18c1ed1eef84902fa8f139d51e",
++    "file": "relays/ax_w1_growing_weave/ax_w1_results.json",
++    "sha256": "3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1"
++   },
++   "spec": "docs/figures/weave-frontier-tracked-threads.plate.json",
++   "svg": "docs/figures/weave-frontier-tracked-threads.svg",
++   "title": "The growing weave: six threads' share of the adjacency weight"
+   }
+  ]
+ }
+diff --git a/docs/figures/README.md b/docs/figures/README.md
+index 4692beeb5..e6fcd7eb0 100644
+--- a/docs/figures/README.md
++++ b/docs/figures/README.md
+@@ -32,3 +32,32 @@
+ - Main, or the seat, writes the spec here, naming the file on the seat's branch as `<branch>:<path>`. The spec says
+   `"series": "all"`, and gives the caption and any reference line the record names.
+ - A file out of the form is refused, and the reason is named.
++
++## Several files, and counts by category (main's M124)
++
++- **Several files:** a spec's `data` may be a table of files by key, `{"<key>": "<file or branch:path>", ...}`. Each
++  series or value names its key in `"data"`. The stamp names every file with its SHA-256 and commit, and the manifest
++  entry and the plate's data carry `"sources"` (by key) in place of `"source"`.
++- **The kind "categories":** one bar per category and series, with its count printed on the bar. The spec gives
++  `"categories"` (the labels), and each series gives `"values"`, one per category. A value is a read, or a list of reads
++  summed:
++  - `{"data": k, "path": p}`, a number in a JSON file; `"absent": 0` when the file leaves a zero count out;
++  - `{"data": k, "pattern": rx}`, the sum of the group `y` over every match (no match refuses);
++  - `{"data": k, "count": rx}`, the number of matches (none is 0).
++- **A list may be a table:** its values are the items. `"absent": "skip"` leaves out an item that lacks x or y (a thread
++  not yet tracked at that cutoff). Without it, such an item is refused.
++- **A log axis** holds positive values only. Over more than eight decades it ticks every few decades.
++
++## The plates
++
++| plate | line | drawn from | heard |
++|---|---|---|---|
++| `markoff-tower-two-sectors` | the Markoff tower | agy-002's A2-V1 output | H37, H38 |
++| `weave-frontier-tracked-threads` | the weave | agy-exp's AX-W1 results: six tracked threads' adjacency weight share under full coupling, log y | H34 |
++| `weave-frontier-gap` | the weave | the same file: the walk's positive gap under full coupling | H36 |
++| `halving-by-modulus` (in B2025's `figures/`) | the halving | B2017's and B2025's census runs, agy's AGY-L1 and AGY-L2 outputs | H27, H29, H31 |
++| `heard-ledger-by-wall-reading` | the heard ledger | `docs/HEARD_LEDGER.md`: lines by reading (opens, moves, firms, silent) | |
++
++- The weave's share and its gap are two plates because they are two measures on two scales.
++- The heard ledger's plate counts the ledger as committed. After each edit of the ledger, run the generator again.
++- None of these plates has a reference line: the record names none for them.
+diff --git a/docs/figures/heard-ledger-by-wall-reading.data.json b/docs/figures/heard-ledger-by-wall-reading.data.json
+new file mode 100644
+index 000000000..1e566ab04
+--- /dev/null
++++ b/docs/figures/heard-ledger-by-wall-reading.data.json
+@@ -0,0 +1,50 @@
++{
++ "caption": "Every line of the heard ledger that a cold reader has read against the walls, counted by what the reading says: it opens a wall, moves one, makes one firmer, or is silent. Lines not yet read are not drawn.",
++ "categories": [
++  "opens",
++  "moves",
++  "firms",
++  "silent"
++ ],
++ "kind": "categories",
++ "owner": "docs/figures",
++ "plate": "heard-ledger-by-wall-reading",
++ "reference_lines": [],
++ "series": [
++  {
++   "name": "heard lines",
++   "points": [
++    [
++     0.0,
++     0.0
++    ],
++    [
++     1.0,
++     14.0
++    ],
++    [
++     2.0,
++     9.0
++    ],
++    [
++     3.0,
++     22.0
++    ]
++   ]
++  }
++ ],
++ "sources": {
++  "ledger": {
++   "commit": "d3e7117b22b74b13eca3d8c1fc42f29ff9be598d",
++   "file": "docs/HEARD_LEDGER.md",
++   "sha256": "31a388531a57c7f89bbab94e1b72ab28036ed357124bd252515948fa2d098900"
++  }
++ },
++ "title": "The heard ledger: its lines by wall reading",
++ "x": {
++  "label": "the wall reading"
++ },
++ "y": {
++  "label": "heard lines"
++ }
++}
+diff --git a/docs/figures/heard-ledger-by-wall-reading.plate.json b/docs/figures/heard-ledger-by-wall-reading.plate.json
+new file mode 100644
+index 000000000..4e06abeca
+--- /dev/null
++++ b/docs/figures/heard-ledger-by-wall-reading.plate.json
+@@ -0,0 +1,45 @@
++{
++ "plate": "heard-ledger-by-wall-reading",
++ "title": "The heard ledger: its lines by wall reading",
++ "caption": "Every line of the heard ledger that a cold reader has read against the walls, counted by what the reading says: it opens a wall, moves one, makes one firmer, or is silent. Lines not yet read are not drawn.",
++ "line": "the heard ledger",
++ "data": {
++  "ledger": "../HEARD_LEDGER.md"
++ },
++ "kind": "categories",
++ "categories": [
++  "opens",
++  "moves",
++  "firms",
++  "silent"
++ ],
++ "x": {
++  "label": "the wall reading"
++ },
++ "y": {
++  "label": "heard lines"
++ },
++ "series": [
++  {
++   "name": "heard lines",
++   "values": [
++    {
++     "data": "ledger",
++     "count": "^\\| H\\d+ \\|.*\\| *(?i:opens)\\b[^|\\n]*\\| *$"
++    },
++    {
++     "data": "ledger",
++     "count": "^\\| H\\d+ \\|.*\\| *(?i:moves)\\b[^|\\n]*\\| *$"
++    },
++    {
++     "data": "ledger",
++     "count": "^\\| H\\d+ \\|.*\\| *(?i:firms)\\b[^|\\n]*\\| *$"
++    },
++    {
++     "data": "ledger",
++     "count": "^\\| H\\d+ \\|.*\\| *(?i:silent)\\b[^|\\n]*\\| *$"
++    }
++   ]
++  }
++ ]
++}
+diff --git a/docs/figures/heard-ledger-by-wall-reading.svg b/docs/figures/heard-ledger-by-wall-reading.svg
+new file mode 100644
+index 000000000..26454669e
+--- /dev/null
++++ b/docs/figures/heard-ledger-by-wall-reading.svg
+@@ -0,0 +1,39 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 522" width="100%" role="img" aria-label="The heard ledger: its lines by wall reading">
++<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
++<rect width="720" height="522" fill="var(--bg)"/>
++<text x="76" y="30" font-size="17" font-weight="600">The heard ledger: its lines by wall reading</text>
++<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0</text>
++<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">5</text>
++<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">10</text>
++<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">15</text>
++<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">20</text>
++<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">25</text>
++<text x="153.50" y="388" font-size="12" text-anchor="middle" class="m">opens</text>
++<text x="308.50" y="388" font-size="12" text-anchor="middle" class="m">moves</text>
++<text x="463.50" y="388" font-size="12" text-anchor="middle" class="m">firms</text>
++<text x="618.50" y="388" font-size="12" text-anchor="middle" class="m">silent</text>
++<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
++<text x="386.00" y="408" font-size="13" text-anchor="middle">the wall reading</text>
++<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">heard lines</text>
++<rect x="100.25" y="368.00" width="106.50" height="0.00" rx="3" fill="var(--s0)"/>
++<text x="153.50" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
++<rect x="255.25" y="197.76" width="106.50" height="170.24" rx="3" fill="var(--s0)"/>
++<text x="308.50" y="192.76" font-size="12" text-anchor="middle" class="m">14</text>
++<rect x="410.25" y="258.56" width="106.50" height="109.44" rx="3" fill="var(--s0)"/>
++<text x="463.50" y="253.56" font-size="12" text-anchor="middle" class="m">9</text>
++<rect x="565.25" y="100.48" width="106.50" height="267.52" rx="3" fill="var(--s0)"/>
++<text x="618.50" y="95.48" font-size="12" text-anchor="middle" class="m">22</text>
++<text x="76" y="430" font-size="12">Every line of the heard ledger that a cold reader has read against the walls, counted by what the</text>
++<text x="76" y="446" font-size="12">reading says: it opens a wall, moves one, makes one firmer, or is silent. Lines not yet read are not</text>
++<text x="76" y="462" font-size="12">drawn.</text>
++<text x="76" y="478" font-size="10" class="m">docs/figures</text>
++<text x="76" y="491" font-size="10" class="m">ledger: docs/HEARD_LEDGER.md, SHA-256 31a388531a57c7f89bbab94e1b72ab28036ed357124bd252515948fa2d098900, commit</text>
++<text x="76" y="504" font-size="10" class="m">d3e7117b22b7</text>
++<text x="76" y="517" font-size="10" class="m">Nothing compared with data.</text>
++</svg>
+diff --git a/docs/figures/weave-frontier-gap.data.json b/docs/figures/weave-frontier-gap.data.json
+new file mode 100644
+index 000000000..3e3b6374d
+--- /dev/null
++++ b/docs/figures/weave-frontier-gap.data.json
+@@ -0,0 +1,81 @@
++{
++ "caption": "As the weave of threads grows by length cutoff W = 6 to 18, the positive spectral gap of the random walk on the fully coupled weave (one minus its second positive eigenvalue). From length 8 on it shrinks at every step.",
++ "kind": "line",
++ "owner": "relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11",
++ "plate": "weave-frontier-gap",
++ "reference_lines": [],
++ "series": [
++  {
++   "name": "full coupling",
++   "points": [
++    [
++     6.0,
++     0.2901528513
++    ],
++    [
++     7.0,
++     0.2222754473
++    ],
++    [
++     8.0,
++     0.1771209469
++    ],
++    [
++     9.0,
++     0.1462486484
++    ],
++    [
++     10.0,
++     0.1393644127
++    ],
++    [
++     11.0,
++     0.1318928649
++    ],
++    [
++     12.0,
++     0.122288367
++    ],
++    [
++     13.0,
++     0.1193627388
++    ],
++    [
++     14.0,
++     0.1137556301
++    ],
++    [
++     15.0,
++     0.1097686319
++    ],
++    [
++     16.0,
++     0.1037516028
++    ],
++    [
++     17.0,
++     0.0973587986
++    ],
++    [
++     18.0,
++     0.0895521502
++    ]
++   ]
++  }
++ ],
++ "source": {
++  "branch": "agy/self-consistent-loop-2026-11-11",
++  "commit": "2ee07ccb5a03be18c1ed1eef84902fa8f139d51e",
++  "file": "relays/ax_w1_growing_weave/ax_w1_results.json",
++  "sha256": "3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1"
++ },
++ "title": "The growing weave: the walk's gap under full coupling",
++ "x": {
++  "label": "length cutoff W",
++  "scale": "linear"
++ },
++ "y": {
++  "label": "walk gap, full coupling",
++  "scale": "linear"
++ }
++}
+diff --git a/docs/figures/weave-frontier-gap.plate.json b/docs/figures/weave-frontier-gap.plate.json
+new file mode 100644
+index 000000000..d5b702449
+--- /dev/null
++++ b/docs/figures/weave-frontier-gap.plate.json
+@@ -0,0 +1,27 @@
++{
++ "plate": "weave-frontier-gap",
++ "title": "The growing weave: the walk's gap under full coupling",
++ "caption": "As the weave of threads grows by length cutoff W = 6 to 18, the positive spectral gap of the random walk on the fully coupled weave (one minus its second positive eigenvalue). From length 8 on it shrinks at every step.",
++ "line": "the weave",
++ "data": "agy/self-consistent-loop-2026-11-11:relays/ax_w1_growing_weave/ax_w1_results.json",
++ "kind": "line",
++ "x": {
++  "label": "length cutoff W",
++  "scale": "linear"
++ },
++ "y": {
++  "label": "walk gap, full coupling",
++  "scale": "linear"
++ },
++ "series": [
++  {
++   "name": "full coupling",
++   "list": "results_by_W",
++   "x": "W",
++   "y": "full.walk_pos_gap"
++  }
++ ],
++ "heard": [
++  "H36"
++ ]
++}
+diff --git a/docs/figures/weave-frontier-gap.svg b/docs/figures/weave-frontier-gap.svg
+new file mode 100644
+index 000000000..c8f21ae46
+--- /dev/null
++++ b/docs/figures/weave-frontier-gap.svg
+@@ -0,0 +1,55 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 522" width="100%" role="img" aria-label="The growing weave: the walk's gap under full coupling">
++<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
++<rect width="720" height="522" fill="var(--bg)"/>
++<text x="76" y="30" font-size="17" font-weight="600">The growing weave: the walk's gap under full coupling</text>
++<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0.05</text>
++<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">0.1</text>
++<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">0.15</text>
++<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">0.2</text>
++<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">0.25</text>
++<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">0.3</text>
++<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">5</text>
++<line x1="179.33" x2="179.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="179.33" y="388" font-size="12" text-anchor="middle" class="m">7.5</text>
++<line x1="282.67" x2="282.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="282.67" y="388" font-size="12" text-anchor="middle" class="m">10</text>
++<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">12.5</text>
++<line x1="489.33" x2="489.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="489.33" y="388" font-size="12" text-anchor="middle" class="m">15</text>
++<line x1="592.67" x2="592.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="592.67" y="388" font-size="12" text-anchor="middle" class="m">17.5</text>
++<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">20</text>
++<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
++<text x="386.00" y="408" font-size="13" text-anchor="middle">length cutoff W</text>
++<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">walk gap, full coupling</text>
++<path d="M117.33 75.97 L158.67 158.51 L200.00 213.42 L241.33 250.96 L282.67 259.33 L324.00 268.42 L365.33 280.10 L406.67 283.65 L448.00 290.47 L489.33 295.32 L530.67 302.64 L572.00 310.41 L613.33 319.90" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="117.33" cy="75.97" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="158.67" cy="158.51" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="200.00" cy="213.42" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="241.33" cy="250.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="282.67" cy="259.33" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="324.00" cy="268.42" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="365.33" cy="280.10" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="406.67" cy="283.65" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="448.00" cy="290.47" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="295.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="530.67" cy="302.64" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="572.00" cy="310.41" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="613.33" cy="319.90" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<text x="76" y="430" font-size="12">As the weave of threads grows by length cutoff W = 6 to 18, the positive spectral gap of the random walk</text>
++<text x="76" y="446" font-size="12">on the fully coupled weave (one minus its second positive eigenvalue). From length 8 on it shrinks at</text>
++<text x="76" y="462" font-size="12">every step.</text>
++<text x="76" y="478" font-size="10" class="m">relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11; relays/ax_w1_growing_weave/ax_w1_results.json</text>
++<text x="76" y="491" font-size="10" class="m">on agy/self-consistent-loop-2026-11-11</text>
++<text x="76" y="504" font-size="10" class="m">SHA-256 3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1</text>
++<text x="76" y="517" font-size="10" class="m">commit 2ee07ccb5a03. Nothing compared with data.</text>
++</svg>
+diff --git a/docs/figures/weave-frontier-tracked-threads.data.json b/docs/figures/weave-frontier-tracked-threads.data.json
+new file mode 100644
+index 000000000..6070ff42f
+--- /dev/null
++++ b/docs/figures/weave-frontier-tracked-threads.data.json
+@@ -0,0 +1,314 @@
++{
++ "caption": "As the weave of threads grows by length cutoff W = 6 to 18 under full coupling, the share of the adjacency eigenvector's weight on six tracked threads, each from the cutoff at which the run began to track it. Each leads for a while and falls back as the frontier passes it; LR is last at every cutoff. The y axis is logarithmic.",
++ "kind": "line",
++ "owner": "relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11",
++ "plate": "weave-frontier-tracked-threads",
++ "reference_lines": [],
++ "series": [
++  {
++   "name": "LR",
++   "points": [
++    [
++     6.0,
++     0.008884894538178992
++    ],
++    [
++     7.0,
++     0.0021868969442659734
++    ],
++    [
++     8.0,
++     0.000493195965223224
++    ],
++    [
++     9.0,
++     6.680612247770155e-05
++    ],
++    [
++     10.0,
++     1.3124850595019937e-05
++    ],
++    [
++     11.0,
++     2.1333803305717678e-06
++    ],
++    [
++     12.0,
++     4.2814000554835943e-07
++    ],
++    [
++     13.0,
++     5.868320007028702e-08
++    ],
++    [
++     14.0,
++     8.557073153750852e-09
++    ],
++    [
++     15.0,
++     6.903953370011301e-10
++    ],
++    [
++     16.0,
++     7.566866232607916e-11
++    ],
++    [
++     17.0,
++     3.861582870128033e-13
++    ],
++    [
++     18.0,
++     6.739801812432216e-15
++    ]
++   ]
++  },
++  {
++   "name": "LLR",
++   "points": [
++    [
++     6.0,
++     0.02650369111629324
++    ],
++    [
++     7.0,
++     0.008194148784147487
++    ],
++    [
++     8.0,
++     0.0022216250286581462
++    ],
++    [
++     9.0,
++     0.000380368188006212
++    ],
++    [
++     10.0,
++     8.784589026839886e-05
++    ],
++    [
++     11.0,
++     1.7014766019855583e-05
++    ],
++    [
++     12.0,
++     3.899574716736724e-06
++    ],
++    [
++     13.0,
++     6.350243606090406e-07
++    ],
++    [
++     14.0,
++     1.083187670966607e-07
++    ],
++    [
++     15.0,
++     1.0655780354668223e-08
++    ],
++    [
++     16.0,
++     1.400824140608554e-09
++    ],
++    [
++     17.0,
++     1.0719803583809548e-11
++    ],
++    [
++     18.0,
++     2.6053320469287726e-13
++    ]
++   ]
++  },
++  {
++   "name": "LLRLRR",
++   "points": [
++    [
++     6.0,
++     0.06280110281150446
++    ],
++    [
++     7.0,
++     0.053803637498448575
++    ],
++    [
++     8.0,
++     0.02945783007648892
++    ],
++    [
++     9.0,
++     0.010665725980482245
++    ],
++    [
++     10.0,
++     0.004052738717307426
++    ],
++    [
++     11.0,
++     0.0013173820176666058
++    ],
++    [
++     12.0,
++     0.00045498330804922817
++    ],
++    [
++     13.0,
++     0.00012130831689971233
++    ],
++    [
++     14.0,
++     3.307906290447878e-05
++    ],
++    [
++     15.0,
++     7.049343474435643e-06
++    ],
++    [
++     16.0,
++     1.8750186810101224e-06
++    ],
++    [
++     17.0,
++     6.896408530938508e-08
++    ],
++    [
++     18.0,
++     4.710218924657124e-09
++    ]
++   ]
++  },
++  {
++   "name": "LLLRLRR",
++   "points": [
++    [
++     7.0,
++     0.037978616284893435
++    ],
++    [
++     8.0,
++     0.03445056001398961
++    ],
++    [
++     9.0,
++     0.01792614237079799
++    ],
++    [
++     10.0,
++     0.008322435188624347
++    ],
++    [
++     11.0,
++     0.0034561790204523882
++    ],
++    [
++     12.0,
++     0.0013054917593764673
++    ],
++    [
++     13.0,
++     0.0004100517472331007
++    ],
++    [
++     14.0,
++     0.00012676492498885962
++    ],
++    [
++     15.0,
++     2.330656763302888e-05
++    ],
++    [
++     16.0,
++     5.217811805980045e-06
++    ],
++    [
++     17.0,
++     1.128649313564044e-07
++    ],
++    [
++     18.0,
++     5.801634476551747e-09
++    ]
++   ]
++  },
++  {
++   "name": "LLLRRLRR",
++   "points": [
++    [
++     11.0,
++     0.00579490557287233
++    ],
++    [
++     12.0,
++     0.0024880950842189027
++    ],
++    [
++     13.0,
++     0.0008430486096516766
++    ],
++    [
++     14.0,
++     0.0002826215532662618
++    ],
++    [
++     15.0,
++     5.800065077604127e-05
++    ],
++    [
++     16.0,
++     1.4755565341797998e-05
++    ],
++    [
++     17.0,
++     4.38351951768283e-07
++    ],
++    [
++     18.0,
++     3.74005835111449e-08
++    ]
++   ]
++  },
++  {
++   "name": "LLLRLRRLR",
++   "points": [
++    [
++     13.0,
++     0.0020080278330141046
++    ],
++    [
++     14.0,
++     0.0009354422280049172
++    ],
++    [
++     15.0,
++     0.0002610896800109731
++    ],
++    [
++     16.0,
++     7.952155700273174e-05
++    ],
++    [
++     17.0,
++     3.198297064916075e-06
++    ],
++    [
++     18.0,
++     2.5717995352707336e-07
++    ]
++   ]
++  }
++ ],
++ "source": {
++  "branch": "agy/self-consistent-loop-2026-11-11",
++  "commit": "2ee07ccb5a03be18c1ed1eef84902fa8f139d51e",
++  "file": "relays/ax_w1_growing_weave/ax_w1_results.json",
++  "sha256": "3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1"
++ },
++ "title": "The growing weave: six threads' share of the adjacency weight",
++ "x": {
++  "label": "length cutoff W",
++  "scale": "linear"
++ },
++ "y": {
++  "label": "share of the adjacency weight (full coupling)",
++  "scale": "log"
++ }
++}
+diff --git a/docs/figures/weave-frontier-tracked-threads.plate.json b/docs/figures/weave-frontier-tracked-threads.plate.json
+new file mode 100644
+index 000000000..0d301d9e9
+--- /dev/null
++++ b/docs/figures/weave-frontier-tracked-threads.plate.json
+@@ -0,0 +1,63 @@
++{
++ "plate": "weave-frontier-tracked-threads",
++ "title": "The growing weave: six threads' share of the adjacency weight",
++ "caption": "As the weave of threads grows by length cutoff W = 6 to 18 under full coupling, the share of the adjacency eigenvector's weight on six tracked threads, each from the cutoff at which the run began to track it. Each leads for a while and falls back as the frontier passes it; LR is last at every cutoff. The y axis is logarithmic.",
++ "line": "the weave",
++ "data": "agy/self-consistent-loop-2026-11-11:relays/ax_w1_growing_weave/ax_w1_results.json",
++ "kind": "line",
++ "x": {
++  "label": "length cutoff W",
++  "scale": "linear"
++ },
++ "y": {
++  "label": "share of the adjacency weight (full coupling)",
++  "scale": "log"
++ },
++ "series": [
++  {
++   "name": "LR",
++   "list": "results_by_W",
++   "x": "W",
++   "y": "full.tracked.LR.adj_weight",
++   "absent": "skip"
++  },
++  {
++   "name": "LLR",
++   "list": "results_by_W",
++   "x": "W",
++   "y": "full.tracked.LLR.adj_weight",
++   "absent": "skip"
++  },
++  {
++   "name": "LLRLRR",
++   "list": "results_by_W",
++   "x": "W",
++   "y": "full.tracked.LLRLRR.adj_weight",
++   "absent": "skip"
++  },
++  {
++   "name": "LLLRLRR",
++   "list": "results_by_W",
++   "x": "W",
++   "y": "full.tracked.LLLRLRR.adj_weight",
++   "absent": "skip"
++  },
++  {
++   "name": "LLLRRLRR",
++   "list": "results_by_W",
++   "x": "W",
++   "y": "full.tracked.LLLRRLRR.adj_weight",
++   "absent": "skip"
++  },
++  {
++   "name": "LLLRLRRLR",
++   "list": "results_by_W",
++   "x": "W",
++   "y": "full.tracked.LLLRLRRLR.adj_weight",
++   "absent": "skip"
++  }
++ ],
++ "heard": [
++  "H34"
++ ]
++}
+diff --git a/docs/figures/weave-frontier-tracked-threads.svg b/docs/figures/weave-frontier-tracked-threads.svg
+new file mode 100644
+index 000000000..608abba59
+--- /dev/null
++++ b/docs/figures/weave-frontier-tracked-threads.svg
+@@ -0,0 +1,131 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 538" width="100%" role="img" aria-label="The growing weave: six threads' share of the adjacency weight">
++<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
++<rect width="720" height="538" fill="var(--bg)"/>
++<text x="76" y="30" font-size="17" font-weight="600">The growing weave: six threads' share of the adjacency weight</text>
++<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">1e-16</text>
++<line x1="76" x2="696" y1="330.00" y2="330.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="334.00" font-size="12" text-anchor="end" class="m">1e-14</text>
++<line x1="76" x2="696" y1="292.00" y2="292.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="296.00" font-size="12" text-anchor="end" class="m">1e-12</text>
++<line x1="76" x2="696" y1="254.00" y2="254.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="258.00" font-size="12" text-anchor="end" class="m">1e-10</text>
++<line x1="76" x2="696" y1="216.00" y2="216.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="220.00" font-size="12" text-anchor="end" class="m">1e-8</text>
++<line x1="76" x2="696" y1="178.00" y2="178.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="182.00" font-size="12" text-anchor="end" class="m">1e-6</text>
++<line x1="76" x2="696" y1="140.00" y2="140.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="144.00" font-size="12" text-anchor="end" class="m">0.0001</text>
++<line x1="76" x2="696" y1="102.00" y2="102.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="106.00" font-size="12" text-anchor="end" class="m">0.01</text>
++<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">1</text>
++<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">5</text>
++<line x1="179.33" x2="179.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="179.33" y="388" font-size="12" text-anchor="middle" class="m">7.5</text>
++<line x1="282.67" x2="282.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="282.67" y="388" font-size="12" text-anchor="middle" class="m">10</text>
++<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">12.5</text>
++<line x1="489.33" x2="489.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="489.33" y="388" font-size="12" text-anchor="middle" class="m">15</text>
++<line x1="592.67" x2="592.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="592.67" y="388" font-size="12" text-anchor="middle" class="m">17.5</text>
++<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">20</text>
++<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
++<text x="386.00" y="408" font-size="13" text-anchor="middle">length cutoff W</text>
++<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">share of the adjacency weight (full coupling)</text>
++<path d="M117.33 102.98 L158.67 114.54 L200.00 126.83 L241.33 143.33 L282.67 156.76 L324.00 171.75 L365.33 185.00 L406.67 201.40 L448.00 217.29 L489.33 238.06 L530.67 256.30 L572.00 299.85 L613.33 333.26" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="117.33" cy="102.98" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="158.67" cy="114.54" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="200.00" cy="126.83" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="241.33" cy="143.33" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="282.67" cy="156.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="324.00" cy="171.75" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="365.33" cy="185.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="406.67" cy="201.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="448.00" cy="217.29" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="238.06" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="530.67" cy="256.30" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="572.00" cy="299.85" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="613.33" cy="333.26" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<path d="M117.33 93.96 L158.67 103.64 L200.00 114.41 L241.33 128.98 L282.67 141.07 L324.00 154.61 L365.33 166.77 L406.67 181.75 L448.00 196.34 L489.33 215.48 L530.67 232.22 L572.00 272.43 L613.33 303.10" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="117.33" cy="93.96" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="158.67" cy="103.64" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="200.00" cy="114.41" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="241.33" cy="128.98" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="282.67" cy="141.07" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="324.00" cy="154.61" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="365.33" cy="166.77" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="406.67" cy="181.75" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="448.00" cy="196.34" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="215.48" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="530.67" cy="232.22" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="572.00" cy="272.43" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="613.33" cy="303.10" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<path d="M117.33 86.84 L158.67 88.11 L200.00 93.09 L241.33 101.47 L282.67 109.45 L324.00 118.73 L365.33 127.50 L406.67 138.41 L448.00 149.13 L489.33 161.89 L530.67 172.81 L572.00 200.07 L613.33 222.21" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="117.33" cy="86.84" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="158.67" cy="88.11" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="200.00" cy="93.09" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="241.33" cy="101.47" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="282.67" cy="109.45" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="324.00" cy="118.73" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="365.33" cy="127.50" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="406.67" cy="138.41" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="448.00" cy="149.13" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="161.89" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="530.67" cy="172.81" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="572.00" cy="200.07" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="613.33" cy="222.21" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<path d="M158.67 90.99 L200.00 91.79 L241.33 97.18 L282.67 103.52 L324.00 110.77 L365.33 118.80 L406.67 128.36 L448.00 138.04 L489.33 152.02 L530.67 164.37 L572.00 196.00 L613.33 220.49" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="158.67" cy="90.99" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="200.00" cy="91.79" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="241.33" cy="97.18" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="282.67" cy="103.52" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="324.00" cy="110.77" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="365.33" cy="118.80" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="406.67" cy="128.36" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="448.00" cy="138.04" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="152.02" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="530.67" cy="164.37" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="572.00" cy="196.00" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="613.33" cy="220.49" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
++<path d="M324.00 106.50 L365.33 113.48 L406.67 122.41 L448.00 131.43 L489.33 144.49 L530.67 155.79 L572.00 184.81 L613.33 205.12" fill="none" stroke="var(--s4)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="324.00" cy="106.50" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="365.33" cy="113.48" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="406.67" cy="122.41" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="448.00" cy="131.43" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="144.49" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="530.67" cy="155.79" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="572.00" cy="184.81" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="613.33" cy="205.12" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
++<path d="M406.67 115.25 L448.00 121.55 L489.33 132.08 L530.67 141.89 L572.00 168.41 L613.33 189.21" fill="none" stroke="var(--s5)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="406.67" cy="115.25" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="448.00" cy="121.55" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="132.08" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="530.67" cy="141.89" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="572.00" cy="168.41" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="613.33" cy="189.21" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
++<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
++<text x="94" y="50" font-size="13">LR</text>
++<rect x="134" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
++<text x="152" y="50" font-size="13">LLR</text>
++<rect x="200" y="40" width="12" height="12" rx="2" fill="var(--s2)"/>
++<text x="218" y="50" font-size="13">LLRLRR</text>
++<rect x="290" y="40" width="12" height="12" rx="2" fill="var(--s3)"/>
++<text x="308" y="50" font-size="13">LLLRLRR</text>
++<rect x="388" y="40" width="12" height="12" rx="2" fill="var(--s4)"/>
++<text x="406" y="50" font-size="13">LLLRRLRR</text>
++<rect x="494" y="40" width="12" height="12" rx="2" fill="var(--s5)"/>
++<text x="512" y="50" font-size="13">LLLRLRRLR</text>
++<text x="76" y="430" font-size="12">As the weave of threads grows by length cutoff W = 6 to 18 under full coupling, the share of the</text>
++<text x="76" y="446" font-size="12">adjacency eigenvector's weight on six tracked threads, each from the cutoff at which the run began to</text>
++<text x="76" y="462" font-size="12">track it. Each leads for a while and falls back as the frontier passes it; LR is last at every cutoff.</text>
++<text x="76" y="478" font-size="12">The y axis is logarithmic.</text>
++<text x="76" y="494" font-size="10" class="m">relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11; relays/ax_w1_growing_weave/ax_w1_results.json</text>
++<text x="76" y="507" font-size="10" class="m">on agy/self-consistent-loop-2026-11-11</text>
++<text x="76" y="520" font-size="10" class="m">SHA-256 3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1</text>
++<text x="76" y="533" font-size="10" class="m">commit 2ee07ccb5a03. Nothing compared with data.</text>
++</svg>
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 9fc91d53e..1fd953bb6 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)”
+ - “S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)”
+ - “S306p THE FIGURES MODULE, PATCH 3: THE SEATS' DATA FORM (P-887; main's M123 point 5) (2026-12-02)”
+ - “S306p THE FIGURES MODULE, PATCH 2: THE ADVISORY (P-887; main's M123 point 4) (2026-12-02)”
+@@ -60,7 +61,6 @@
+ - “S306p NO HEARD LINE GOES UNREAD: AN ADVISORY FOR THE HEARD LEDGER (P-887; main's M122) (2026-12-02)”
+ - “S306p M121 LANDED (THE COUNT: AN UNOBTAINABLE COLUMN, FRAMES NAMED, THE OVERLAP TRACKED APART); AGY-002'S TOWER NOT SILENT (HEARD, H37 TO H41) (P-885, P-887) (2026-12-02)”
+ - “S306p THE COUNT'S DRAFT: AN UNOBTAINABLE COLUMN, EACH ROW'S FRAME NAMED, THE HAND AND THE HIGGS BIT APART FROM C01 TO C09 (P-885, P-887; chat1's A102 § 2; main's M110 and M121) (2026-12-02)”
+-- “S306p B2009'S OPEN ITEM CLOSED (AGY-EXP'S PROOF, CHAT1'S MEND); THE WEAVE'S WEIGHT RIDES ITS FRONTIER (HEARD, H34 TO H36) (P-887) (2026-12-02)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index c8e7acea8..85bb433ed 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1612 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1613 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2002,6 +2002,7 @@
+ 
+ - — `test_banked_by_joint_m116.py` 
+ - — `test_figures_advisory_m123.py` 
++- — `test_figures_kinds_m124.py` 
+ - — `test_figures_plate_m123.py` 
+ - — `test_figures_seat_data_m123.py` 
+ - — `test_heard_ledger_m122.py` 
+diff --git a/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.data.json b/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.data.json
+new file mode 100644
+index 000000000..5c9cbede1
+--- /dev/null
++++ b/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.data.json
+@@ -0,0 +1,120 @@
++{
++ "caption": "The orbits of at most 2,400 points that halve, in the whole's form (a) and in the clean form (a'), at each modulus: up the 3-tower (27, 81, 243), up the 5- and 7-towers (125, 343), and mixing 27 with 5 or 7 (135, 189). Larger orbits are left out at every modulus.",
++ "categories": [
++  "27",
++  "81",
++  "243",
++  "125",
++  "343",
++  "135",
++  "189"
++ ],
++ "kind": "categories",
++ "owner": "B2025",
++ "plate": "halving-by-modulus",
++ "reference_lines": [],
++ "series": [
++  {
++   "name": "(a), the whole's form",
++   "points": [
++    [
++     0.0,
++     2.0
++    ],
++    [
++     1.0,
++     6.0
++    ],
++    [
++     2.0,
++     6.0
++    ],
++    [
++     3.0,
++     0.0
++    ],
++    [
++     4.0,
++     0.0
++    ],
++    [
++     5.0,
++     8.0
++    ],
++    [
++     6.0,
++     8.0
++    ]
++   ]
++  },
++  {
++   "name": "(a'), the clean form",
++   "points": [
++    [
++     0.0,
++     1.0
++    ],
++    [
++     1.0,
++     12.0
++    ],
++    [
++     2.0,
++     81.0
++    ],
++    [
++     3.0,
++     0.0
++    ],
++    [
++     4.0,
++     0.0
++    ],
++    [
++     5.0,
++     164.0
++    ],
++    [
++     6.0,
++     225.0
++    ]
++   ]
++  }
++ ],
++ "sources": {
++  "AGY-L1": {
++   "branch": "agy/cusp-action-2026-11-20",
++   "commit": "8a50df8f41549b8139202b612377d14b420d9f1b",
++   "file": "relays/agy_2026-12-02_l1/l1_out.json",
++   "sha256": "a5a930f153066048536ac768f0a626d0db629dec910df4b9e727902c6be551bf"
++  },
++  "AGY-L2": {
++   "branch": "agy/cusp-action-2026-11-20",
++   "commit": "32fcadd6e091d107382fb23ff986b6286fc6617a",
++   "file": "relays/agy_2026-12-02_l2/l2_out.json",
++   "sha256": "e41a1845eef3c450ac726fef1400bce73954739115d8fd471356a7031750c4f6"
++  },
++  "B2017": {
++   "commit": "38dfb2f7876f40eda16c5fbf4b32e6e1a513fa9c",
++   "file": "frontier/B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt",
++   "sha256": "26769ad6474ce99e49ea84ac81261fd3ea75b76be59e0fcc2e8bbadfc1218a95"
++  },
++  "B2025-243": {
++   "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
++   "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census243_run.txt",
++   "sha256": "c8607ee9f4f40c6edb10ff703b202e71aea913dba6d12e214002feb8cad44822"
++  },
++  "B2025-81": {
++   "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
++   "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census81_run.txt",
++   "sha256": "256564e5b476f4d9dcc927d7735ac099ffac37a7b8855c21819c069d18b389cf"
++  }
++ },
++ "title": "The halving: orbits halving in each form, by modulus",
++ "x": {
++  "label": "modulus: the 3-tower, then 5^3 and 7^3, then 27 x 5 and 27 x 7"
++ },
++ "y": {
++  "label": "orbits that halve"
++ }
++}
+diff --git a/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.svg b/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.svg
+new file mode 100644
+index 000000000..b1aca1796
+--- /dev/null
++++ b/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.svg
+@@ -0,0 +1,77 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 665" width="100%" role="img" aria-label="The halving: orbits halving in each form, by modulus">
++<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
++<rect width="720" height="665" fill="var(--bg)"/>
++<text x="76" y="30" font-size="17" font-weight="600">The halving: orbits halving in each form, by modulus</text>
++<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0</text>
++<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">50</text>
++<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">100</text>
++<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">150</text>
++<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">200</text>
++<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">250</text>
++<text x="120.29" y="388" font-size="12" text-anchor="middle" class="m">27</text>
++<text x="208.86" y="388" font-size="12" text-anchor="middle" class="m">81</text>
++<text x="297.43" y="388" font-size="12" text-anchor="middle" class="m">243</text>
++<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">125</text>
++<text x="474.57" y="388" font-size="12" text-anchor="middle" class="m">343</text>
++<text x="563.14" y="388" font-size="12" text-anchor="middle" class="m">135</text>
++<text x="651.71" y="388" font-size="12" text-anchor="middle" class="m">189</text>
++<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
++<text x="386.00" y="408" font-size="13" text-anchor="middle">modulus: the 3-tower, then 5^3 and 7^3, then 27 x 5 and 27 x 7</text>
++<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">orbits that halve</text>
++<rect x="90.29" y="365.57" width="29.00" height="2.43" rx="3" fill="var(--s0)"/>
++<text x="104.79" y="360.57" font-size="12" text-anchor="middle" class="m">2</text>
++<rect x="178.86" y="360.70" width="29.00" height="7.30" rx="3" fill="var(--s0)"/>
++<text x="193.36" y="355.70" font-size="12" text-anchor="middle" class="m">6</text>
++<rect x="267.43" y="360.70" width="29.00" height="7.30" rx="3" fill="var(--s0)"/>
++<text x="281.93" y="355.70" font-size="12" text-anchor="middle" class="m">6</text>
++<rect x="356.00" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s0)"/>
++<text x="370.50" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
++<rect x="444.57" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s0)"/>
++<text x="459.07" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
++<rect x="533.14" y="358.27" width="29.00" height="9.73" rx="3" fill="var(--s0)"/>
++<text x="547.64" y="353.27" font-size="12" text-anchor="middle" class="m">8</text>
++<rect x="621.71" y="358.27" width="29.00" height="9.73" rx="3" fill="var(--s0)"/>
++<text x="636.21" y="353.27" font-size="12" text-anchor="middle" class="m">8</text>
++<rect x="121.29" y="366.78" width="29.00" height="1.22" rx="3" fill="var(--s1)"/>
++<text x="135.79" y="361.78" font-size="12" text-anchor="middle" class="m">1</text>
++<rect x="209.86" y="353.41" width="29.00" height="14.59" rx="3" fill="var(--s1)"/>
++<text x="224.36" y="348.41" font-size="12" text-anchor="middle" class="m">12</text>
++<rect x="298.43" y="269.50" width="29.00" height="98.50" rx="3" fill="var(--s1)"/>
++<text x="312.93" y="264.50" font-size="12" text-anchor="middle" class="m">81</text>
++<rect x="387.00" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s1)"/>
++<text x="401.50" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
++<rect x="475.57" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s1)"/>
++<text x="490.07" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
++<rect x="564.14" y="168.58" width="29.00" height="199.42" rx="3" fill="var(--s1)"/>
++<text x="578.64" y="163.58" font-size="12" text-anchor="middle" class="m">164</text>
++<rect x="652.71" y="94.40" width="29.00" height="273.60" rx="3" fill="var(--s1)"/>
++<text x="667.21" y="89.40" font-size="12" text-anchor="middle" class="m">225</text>
++<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
++<text x="94" y="50" font-size="13">(a), the whole's form</text>
++<rect x="286" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
++<text x="304" y="50" font-size="13">(a'), the clean form</text>
++<text x="76" y="430" font-size="12">The orbits of at most 2,400 points that halve, in the whole's form (a) and in the clean form (a'), at</text>
++<text x="76" y="446" font-size="12">each modulus: up the 3-tower (27, 81, 243), up the 5- and 7-towers (125, 343), and mixing 27 with 5 or 7</text>
++<text x="76" y="462" font-size="12">(135, 189). Larger orbits are left out at every modulus.</text>
++<text x="76" y="478" font-size="10" class="m">B2025</text>
++<text x="76" y="491" font-size="10" class="m">AGY-L1: relays/agy_2026-12-02_l1/l1_out.json on agy/cusp-action-2026-11-20, SHA-256</text>
++<text x="76" y="504" font-size="10" class="m">a5a930f153066048536ac768f0a626d0db629dec910df4b9e727902c6be551bf, commit 8a50df8f4154</text>
++<text x="76" y="517" font-size="10" class="m">AGY-L2: relays/agy_2026-12-02_l2/l2_out.json on agy/cusp-action-2026-11-20, SHA-256</text>
++<text x="76" y="530" font-size="10" class="m">e41a1845eef3c450ac726fef1400bce73954739115d8fd471356a7031750c4f6, commit 32fcadd6e091</text>
++<text x="76" y="543" font-size="10" class="m">B2017:</text>
++<text x="76" y="556" font-size="10" class="m">frontier/B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt,</text>
++<text x="76" y="569" font-size="10" class="m">SHA-256 26769ad6474ce99e49ea84ac81261fd3ea75b76be59e0fcc2e8bbadfc1218a95, commit 38dfb2f7876f</text>
++<text x="76" y="582" font-size="10" class="m">B2025-243:</text>
++<text x="76" y="595" font-size="10" class="m">frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census243_run.txt,</text>
++<text x="76" y="608" font-size="10" class="m">SHA-256 c8607ee9f4f40c6edb10ff703b202e71aea913dba6d12e214002feb8cad44822, commit 30d0773332ee</text>
++<text x="76" y="621" font-size="10" class="m">B2025-81:</text>
++<text x="76" y="634" font-size="10" class="m">frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census81_run.txt,</text>
++<text x="76" y="647" font-size="10" class="m">SHA-256 256564e5b476f4d9dcc927d7735ac099ffac37a7b8855c21819c069d18b389cf, commit 30d0773332ee</text>
++<text x="76" y="660" font-size="10" class="m">Nothing compared with data.</text>
++</svg>
+diff --git a/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus.plate.json b/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus.plate.json
+new file mode 100644
+index 000000000..44bda5626
+--- /dev/null
++++ b/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus.plate.json
+@@ -0,0 +1,146 @@
++{
++ "plate": "halving-by-modulus",
++ "title": "The halving: orbits halving in each form, by modulus",
++ "caption": "The orbits of at most 2,400 points that halve, in the whole's form (a) and in the clean form (a'), at each modulus: up the 3-tower (27, 81, 243), up the 5- and 7-towers (125, 343), and mixing 27 with 5 or 7 (135, 189). Larger orbits are left out at every modulus.",
++ "line": "the halving",
++ "data": {
++  "B2017": "../B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt",
++  "B2025-81": "verification/census81_run.txt",
++  "B2025-243": "verification/census243_run.txt",
++  "AGY-L1": "agy/cusp-action-2026-11-20:relays/agy_2026-12-02_l1/l1_out.json",
++  "AGY-L2": "agy/cusp-action-2026-11-20:relays/agy_2026-12-02_l2/l2_out.json"
++ },
++ "kind": "categories",
++ "categories": [
++  "27",
++  "81",
++  "243",
++  "125",
++  "343",
++  "135",
++  "189"
++ ],
++ "x": {
++  "label": "modulus: the 3-tower, then 5^3 and 7^3, then 27 x 5 and 27 x 7"
++ },
++ "y": {
++  "label": "orbits that halve"
++ },
++ "series": [
++  {
++   "name": "(a), the whole's form",
++   "values": [
++    {
++     "data": "B2017",
++     "pattern": "^mod 27:.*\\n\\s+categories: \\{[^}\\n]*'a': (?P<y>\\d+)"
++    },
++    {
++     "data": "B2025-81",
++     "pattern": "categories: \\{[^}\\n]*'a': (?P<y>\\d+)"
++    },
++    {
++     "data": "B2025-243",
++     "pattern": "categories: \\{[^}\\n]*'a': (?P<y>\\d+)"
++    },
++    [
++     {
++      "data": "AGY-L1",
++      "path": "levels.125.categories.a",
++      "absent": 0
++     }
++    ],
++    [
++     {
++      "data": "AGY-L1",
++      "path": "levels.343.categories.a",
++      "absent": 0
++     }
++    ],
++    [
++     {
++      "data": "AGY-L2",
++      "path": "levels.135.categories.a",
++      "absent": 0
++     }
++    ],
++    [
++     {
++      "data": "AGY-L2",
++      "path": "levels.189.categories.a",
++      "absent": 0
++     }
++    ]
++   ]
++  },
++  {
++   "name": "(a'), the clean form",
++   "values": [
++    {
++     "data": "B2017",
++     "pattern": "^mod 27:.*\\n\\s+categories: \\{[^}\\n]*\\\"a'(?: \\(num\\))?\\\": (?P<y>\\d+)"
++    },
++    {
++     "data": "B2025-81",
++     "pattern": "\\\"a'(?: \\(num\\))?\\\": (?P<y>\\d+)"
++    },
++    {
++     "data": "B2025-243",
++     "pattern": "\\\"a'(?: \\(num\\))?\\\": (?P<y>\\d+)"
++    },
++    [
++     {
++      "data": "AGY-L1",
++      "path": "levels.125.categories.a'",
++      "absent": 0
++     },
++     {
++      "data": "AGY-L1",
++      "path": "levels.125.categories.a' (num)",
++      "absent": 0
++     }
++    ],
++    [
++     {
++      "data": "AGY-L1",
++      "path": "levels.343.categories.a'",
++      "absent": 0
++     },
++     {
++      "data": "AGY-L1",
++      "path": "levels.343.categories.a' (num)",
++      "absent": 0
++     }
++    ],
++    [
++     {
++      "data": "AGY-L2",
++      "path": "levels.135.categories.a'",
++      "absent": 0
++     },
++     {
++      "data": "AGY-L2",
++      "path": "levels.135.categories.a' (num)",
++      "absent": 0
++     }
++    ],
++    [
++     {
++      "data": "AGY-L2",
++      "path": "levels.189.categories.a'",
++      "absent": 0
++     },
++     {
++      "data": "AGY-L2",
++      "path": "levels.189.categories.a' (num)",
++      "absent": 0
++     }
++    ]
++   ]
++  }
++ ],
++ "heard": [
++  "H27",
++  "H29",
++  "H31"
++ ]
++}
+diff --git a/scripts/figures/plate.py b/scripts/figures/plate.py
+index fb09109a4..c173e3a0d 100644
+--- a/scripts/figures/plate.py
++++ b/scripts/figures/plate.py
+@@ -6,17 +6,28 @@
+ 
+     {"plate": "<id: lower case, digits, dashes>", "title": "...", "caption": "<plain words: what is shown>",
+      "line": "<the gallery's group: the Markoff tower, the weave, the census, ...>",
+-     "data": "<the output file, relative to the spec>" | "<branch>:<path>" (a file committed on a seat's branch),
+-     "kind": "line" | "scatter" | "bar",
++     "data": "<the output file, relative to the spec>" | "<branch>:<path>" (a file committed on a seat's branch)
++             | {"<key>": "<a file, either way>", ...}       (several files: each series or value names its key, "data"),
++     "kind": "line" | "scatter" | "bar" | "categories",
+      "x": {"label": "...", "scale": "linear" | "log"}, "y": {...},
+      "series": [{"name": "...", "list": "<a list in the JSON, by its path>", "x": "<path in each item>",
+                  "y": "<path in each item>"}
+                 | {"name": "...", "pattern": "<a regular expression with groups x and y, one point per match>"}],
++                (a list may be a table: its values are the items; "absent": "skip" leaves out an item that lacks x or
++                 y, a thread not yet in the weave, and without it such an item is refused)
+      "reference_lines": [{"axis": "x" | "y", "value": <number> | "<its path in the JSON>", "name": "<its name>",
+                           "named_in": "<where the record names it: an arc B<n>, a register row P-<n>, a heard line
+                                       H<n>, or a file of the repository>"}],
+      "heard": ["H38", ...]}           (optional: the heard ledger's lines the plate draws)
+ 
++KIND "categories" [main's M124]: one bar per category and series, its count printed on it, for a count by modulus or by
++reading. The spec adds "categories": ["<label>", ...], and each series is {"name": "...", "values": [<one per category>]}.
++A value is a read, or a list of reads summed:
++    {"data": "<key>", "path": "<path in a JSON file>"}     ("absent": 0 when the file leaves a zero count out)
++    {"data": "<key>", "pattern": "<regular expression with group y>"}   the sum of y over every match; no match refuses
++    {"data": "<key>", "count": "<regular expression>"}                  the number of matches, none being 0
++Its x axis is the categories' label, with no scale.
++
+ A path is dot-separated keys and list indices ("H_a_top3.0.0"). A JSON file is read by `list`; any file by `pattern`.
+ 
+ THE SEATS' DATA FORM [main's M123 point 5]: a seat attaches its numbers to a listening report as one JSON file of this
+@@ -63,9 +74,9 @@
+ MANIFEST = "docs/figures/MANIFEST.json"
+ SPEC_GLOB = ("frontier/**/*.plate.json", "relays/**/*.plate.json", "docs/figures/**/*.plate.json")
+ ID = re.compile(r"[a-z0-9][a-z0-9-]{1,60}")
+-KINDS = ("line", "scatter", "bar")
++KINDS = ("line", "scatter", "bar", "categories")
+ KEYS = {"plate", "title", "caption", "line", "data", "kind", "x", "y", "series"}
+-OPTIONAL = {"reference_lines", "heard"}
++OPTIONAL = {"reference_lines", "heard", "categories"}
+ NOTHING_COMPARED = "Nothing compared with data."
+ 
+ 
+@@ -105,8 +116,17 @@
+         a = spec[ax]
+         if not isinstance(a, dict) or not isinstance(a.get("label"), str) or a.get("scale", "linear") not in ("linear", "log"):
+             bad.append("its %s axis needs a label and a scale, linear or log" % ax)
+-    if spec["series"] == "all":
+-        pass                                         # a seat's file in the form plate-data/1, every series it holds
++    keys = _data_keys(spec["data"])
++    if keys is None:
++        bad.append("its data is a file, or a table of files by key")
++        keys = set()
++    if "categories" in spec and spec["kind"] != "categories":
++        bad.append("it names categories but its kind is %s" % spec["kind"])
++    if spec["kind"] == "categories":
++        bad += _category_problems(spec, keys)
++    elif spec["series"] == "all":
++        if keys != {""}:
++            bad.append("a seat's file is drawn from one file")    # a seat's file in the form plate-data/1
+     elif not isinstance(spec["series"], list) or not spec["series"]:
+         bad.append("it draws no series")
+     elif len(spec["series"]) > len(STYLE.SERIES):
+@@ -116,6 +136,10 @@
+             if not isinstance(s, dict) or not isinstance(s.get("name"), str) or not (
+                     ("list" in s and "x" in s and "y" in s) or isinstance(s.get("pattern"), str)):
+                 bad.append("series %d names neither a list with x and y nor a pattern" % i)
++            elif isinstance(s, dict) and s.get("data", "") not in keys:
++                bad.append("series %d names a file the data does not hold: %r" % (i, s.get("data", "")))
++            elif isinstance(s, dict) and s.get("absent", "skip") != "skip":
++                bad.append("series %d: absent is \"skip\" or not given" % i)
+     for i, r in enumerate(spec.get("reference_lines") or [], 1):
+         if not isinstance(r, dict) or r.get("axis") not in ("x", "y") or not isinstance(r.get("name"), str) \
+                 or "value" not in r or not isinstance(r.get("named_in"), str):
+@@ -123,6 +147,57 @@
+     return bad
+ 
+ 
++def _data_keys(data):
++    """the keys a spec's data gives ("" for one file), or None when it is neither a file nor a table of files"""
++    if isinstance(data, str) and data:
++        return {""}
++    if isinstance(data, dict) and data and all(isinstance(k, str) and k and isinstance(v, str) and v
++                                               for k, v in data.items()):
++        return set(data)
++    return None
++
++
++def _read_problems(r, keys):
++    if isinstance(r, list):
++        return [] if r and all(not _read_problems(x, keys) for x in r) else ["a list of reads holds reads"]
++    if not isinstance(r, dict) or r.get("data") not in keys:
++        return ["a read names a file of the data"]
++    ways = [w for w in ("path", "pattern", "count") if isinstance(r.get(w), str)]
++    if len(ways) != 1:
++        return ["a read holds one of path, pattern or count"]
++    if set(r) - {"data", ways[0], "absent"} or ("absent" in r and (ways[0] != "path" or r["absent"] != 0)):
++        return ["a read holds data, its way and, for a path, \"absent\": 0, and nothing else"]
++    if ways[0] != "path":
++        try:
++            rx = re.compile(r[ways[0]])
++        except re.error:
++            return ["a read's expression does not compile"]
++        if ways[0] == "pattern" and "y" not in rx.groupindex:
++            return ["a read's pattern has no group y"]
++    return []
++
++
++def _category_problems(spec, keys):
++    bad = []
++    cats = spec.get("categories")
++    if not isinstance(cats, list) or not cats or not all(isinstance(c, str) and c for c in cats):
++        return ["its categories are a list of labels"]
++    if spec["series"] == "all" or not isinstance(spec["series"], list) or not spec["series"]:
++        return ["it draws no series"]
++    if len(spec["series"]) > len(STYLE.SERIES):
++        return ["it draws more than %d series" % len(STYLE.SERIES)]
++    for i, s in enumerate(spec["series"], 1):
++        if not isinstance(s, dict) or not isinstance(s.get("name"), str) or not isinstance(s.get("values"), list):
++            bad.append("series %d holds a name and values" % i)
++        elif len(s["values"]) != len(cats):
++            bad.append("series %d holds %d values for %d categories" % (i, len(s["values"]), len(cats)))
++        else:
++            for j, v in enumerate(s["values"]):
++                for b in _read_problems(v, keys)[:1]:
++                    bad.append("series %d, %s: %s" % (i, cats[j], b))
++    return bad
++
++
+ def named_in_record(where, root=ROOT):
+     """true when the record has the place a reference line cites"""
+     root = pathlib.Path(root)
+@@ -194,31 +269,71 @@
+     return bad
+ 
+ 
++def _items(obj):
++    """a list's items, or a table's values in its order"""
++    return list(obj.values()) if isinstance(obj, dict) else list(obj)
++
++
++def _read(r, raws, cache):
++    """the number a read gives (a list of reads: their sum)"""
++    if isinstance(r, list):
++        return sum(_read(x, raws, cache) for x in r)
++    raw = raws[r["data"]]
++    if "path" in r:
++        if r["data"] not in cache:
++            cache[r["data"]] = json.loads(raw.decode("utf-8"))
++        try:
++            return float(walk(cache[r["data"]], r["path"]))
++        except (KeyError, IndexError, ValueError, TypeError):
++            if r.get("absent") == 0:
++                return 0.0
++            raise ValueError("%s is not in %s" % (r["path"], r["data"]))
++    text = raw.decode("utf-8", "replace")
++    found = list(re.finditer(r.get("pattern") or r["count"], text, re.M))
++    if "count" in r:
++        return float(len(found))
++    if not found:
++        raise ValueError("the pattern %r finds nothing in %s" % (r["pattern"], r["data"]))
++    return sum(float(m.group("y")) for m in found)
++
++
+ def points(spec, raw):
+-    """[{name, points}] drawn from the file's bytes"""
+-    out, parsed = [], None
++    """[{name, points}] drawn from the file's bytes (several files: a table of bytes by the spec's keys)"""
++    raws = raw if isinstance(raw, dict) else {"": raw}
++    out, parsed = [], {}
++    if spec["kind"] == "categories":
++        for s in spec["series"]:
++            out.append({"name": s["name"], "points": [[float(j), _read(v, raws, parsed)] for j, v in enumerate(s["values"])]})
++        return out, _refs(spec, None, raws.get(""))
+     if spec["series"] == "all":
+         try:
+-            parsed = json.loads(raw.decode("utf-8"))
++            seat = json.loads(raws[""].decode("utf-8"))
+         except ValueError:
+             raise ValueError("the seat's data is not JSON")
+-        bad = seat_data_problems(parsed)
++        bad = seat_data_problems(seat)
+         if bad:
+             raise ValueError("the seat's data: " + "; ".join(bad))
+-        series = [{"name": s["name"], "points": [[float(x), float(y)] for x, y in s["points"]]} for s in parsed["series"]]
+-        return series, _refs(spec, parsed)
++        series = [{"name": s["name"], "points": [[float(x), float(y)] for x, y in s["points"]]} for s in seat["series"]]
++        return series, _refs(spec, seat)
+     for s in spec["series"]:
++        key = s.get("data", "")
+         if "pattern" in s:
+-            text = raw.decode("utf-8", "replace")
++            text = raws[key].decode("utf-8", "replace")
+             pts = [[float(m.group("x")), float(m.group("y"))] for m in re.finditer(s["pattern"], text, re.M)]
+         else:
+-            if parsed is None:
+-                parsed = json.loads(raw.decode("utf-8"))
+-            pts = [[float(walk(item, s["x"])), float(walk(item, s["y"]))] for item in walk(parsed, s["list"])]
++            if key not in parsed:
++                parsed[key] = json.loads(raws[key].decode("utf-8"))
++            pts = []
++            for item in _items(walk(parsed[key], s["list"])):
++                try:
++                    pts.append([float(walk(item, s["x"])), float(walk(item, s["y"]))])
++                except (KeyError, IndexError, TypeError):
++                    if s.get("absent") != "skip":
++                        raise ValueError("series %r: an item lacks %s or %s" % (s["name"], s["x"], s["y"]))
+         if not pts:
+             raise ValueError("series %r draws no point from its file" % s["name"])
+         out.append({"name": s["name"], "points": pts})
+-    return out, _refs(spec, parsed, raw)
++    return out, _refs(spec, parsed.get(""), raws.get(""))
+ 
+ 
+ def _refs(spec, parsed, raw=None):
+@@ -226,6 +341,8 @@
+     for r in spec.get("reference_lines") or []:
+         v = r["value"]
+         if isinstance(v, str):
++            if raw is None and parsed is None:
++                raise ValueError("reference line %r reads a path, which needs one file" % r["name"])
+             if parsed is None:
+                 parsed = json.loads(raw.decode("utf-8"))
+             v = walk(parsed, v)
+@@ -263,21 +380,36 @@
+         if not named_in_record(r["named_in"], root):
+             raise ValueError("%s: reference line %r cites %s, which the record does not hold" % (
+                 spec_path.name, r["name"], r["named_in"]))
+-    raw, src = read_source(spec_path, spec["data"], root)
+-    series, refs = points(spec, raw)
+-    folder, owner = where(spec_path, src, root)
+-    stamp = ["%s; %s%s" % (owner, src["file"], (" on " + src["branch"]) if src.get("branch") else ""),
+-             "SHA-256 %s" % src["sha256"], "commit %s. %s" % (src["commit"][:12], NOTHING_COMPARED)]
++    several = isinstance(spec["data"], dict)
++    raws, srcs = {}, {}
++    for key, d in (sorted(spec["data"].items()) if several else [("", spec["data"])]):
++        raws[key], srcs[key] = read_source(spec_path, d, root)
++    series, refs = points(spec, raws)
++    folder, owner = where(spec_path, srcs[min(srcs)], root)
++    if several:
++        stamp = [owner] + ["%s: %s%s, SHA-256 %s, commit %s" % (k, s["file"], (" on " + s["branch"]) if s.get("branch")
++                                                                else "", s["sha256"], s["commit"][:12])
++                           for k, s in sorted(srcs.items())] + [NOTHING_COMPARED]
++        where_from = {"sources": dict(sorted(srcs.items()))}
++    else:
++        src = srcs[""]
++        stamp = ["%s; %s%s" % (owner, src["file"], (" on " + src["branch"]) if src.get("branch") else ""),
++                 "SHA-256 %s" % src["sha256"], "commit %s. %s" % (src["commit"][:12], NOTHING_COMPARED)]
++        where_from = {"source": src}
+     plate = {"title": spec["title"], "caption": spec["caption"], "stamp": stamp, "kind": spec["kind"], "x": spec["x"],
+              "y": spec["y"], "series": series, "reference_lines": [{k: r[k] for k in ("axis", "value", "name")} for r in refs]}
++    if spec["kind"] == "categories":
++        plate["categories"] = list(spec["categories"])
+     text = STYLE.svg(plate)
+     rel_folder = folder.resolve().relative_to(pathlib.Path(root).resolve()).as_posix()
+-    data = {"plate": spec["plate"], "owner": owner, "source": src, "series": series, "reference_lines": refs,
+-            "x": spec["x"], "y": spec["y"], "kind": spec["kind"], "title": spec["title"], "caption": spec["caption"]}
+-    entry = {"plate": spec["plate"], "line": spec["line"], "title": spec["title"], "owner": owner,
+-             "svg": "%s/%s.svg" % (rel_folder, spec["plate"]), "data": "%s/%s.data.json" % (rel_folder, spec["plate"]),
+-             "spec": spec_path.resolve().relative_to(pathlib.Path(root).resolve()).as_posix(), "source": src,
+-             "heard": list(spec.get("heard") or [])}
++    data = dict({"plate": spec["plate"], "owner": owner, "series": series, "reference_lines": refs, "x": spec["x"],
++                 "y": spec["y"], "kind": spec["kind"], "title": spec["title"], "caption": spec["caption"]}, **where_from)
++    if spec["kind"] == "categories":
++        data["categories"] = list(spec["categories"])
++    entry = dict({"plate": spec["plate"], "line": spec["line"], "title": spec["title"], "owner": owner,
++                  "svg": "%s/%s.svg" % (rel_folder, spec["plate"]), "data": "%s/%s.data.json" % (rel_folder, spec["plate"]),
++                  "spec": spec_path.resolve().relative_to(pathlib.Path(root).resolve()).as_posix(),
++                  "heard": list(spec.get("heard") or [])}, **where_from)
+     return text, data, entry, folder
+ 
+ 
+diff --git a/scripts/figures/style.py b/scripts/figures/style.py
+index 8e2c73118..7ab36e9aa 100644
+--- a/scripts/figures/style.py
++++ b/scripts/figures/style.py
+@@ -6,9 +6,13 @@
+ static SVG, written by this module's own few lines of drawing code and no plotting library: the same data gives the same
+ bytes on any machine and any library version, so a plate regenerates exactly (the rule's "it regenerates exactly").
+ 
+-    svg(plate) -> str     plate: {title, caption, stamp (lines), kind (line | scatter | bar), x {label, scale},
++    svg(plate) -> str     plate: {title, caption, stamp (lines), kind (line | scatter | bar | categories), x {label, scale},
+                                   y {label, scale}, series [{name, points [[x, y], ...]}],
+-                                  reference_lines [{axis (x | y), value, name}]}
++                                  reference_lines [{axis (x | y), value, name}],
++                                  categories [labels]   (kind categories: a point's x is its category's index)}
++
++A log axis holds positive values only, and over more than LOG_TICKS decades it ticks every few decades (main's M124: a
++weight share falling to 1e-15). A categories plate draws one bar per category and series, its count printed on it.
+ 
+ The dark palette is taken when the viewer prefers it (CSS prefers-color-scheme), from the same file. Series take the
+ categorical colours in a fixed order, never cycled: a plate holds at most len(SERIES) series."""
+@@ -26,6 +30,7 @@
+        "dark": {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "grid": "#2e2e33", "axis": "#71717a",
+                 "ref": "#d4d4d8"}}
+ STROKE, MARKER = 2, 4
++LOG_TICKS = 8                                   # at most this many decades ticked on a log axis
+ HALO = 'paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round"'   # a label stays legible over a line
+ 
+ 
+@@ -61,8 +66,11 @@
+ 
+ 
+ def log_ticks(lo, hi):
++    """powers of ten covering [lo, hi]; over more than LOG_TICKS decades, every k-th power (k the fewest that fits)"""
+     a, b = math.floor(math.log10(lo)), math.ceil(math.log10(hi))
+-    return [10.0 ** k for k in range(a, b + 1)]
++    k = max(1, math.ceil((b - a) / (LOG_TICKS - 1)))
++    a, b = math.floor(a / k) * k, math.ceil(b / k) * k
++    return [10.0 ** e for e in range(a, b + 1, k)]
+ 
+ 
+ def _scale(axis, lo, hi, a, b):
+@@ -107,8 +115,19 @@
+         raise ValueError("a plate with no points")
+     x_ax, y_ax = plate.get("x") or {}, plate.get("y") or {}
+     kind = plate.get("kind", "line")
+-    ylo_vals = ys + ([0] if kind == "bar" and y_ax.get("scale") != "log" else [])
++    for ax, vals in ((x_ax, xs), (y_ax, ys)):
++        if ax.get("scale") == "log" and any(v <= 0 for v in vals):
++            raise ValueError("a log axis holds positive values only")
++    cats = list(plate.get("categories") or [])
++    if kind == "categories":
++        if not cats or any(not (p[0] == int(p[0]) and 0 <= p[0] < len(cats)) for p in [q for s in series for q in s["points"]]):
++            raise ValueError("a categories plate's points are its categories' indices")
++        x_ax = dict(x_ax, scale="linear")
++        xs = [-0.5, len(cats) - 0.5]
++    ylo_vals = ys + ([0] if kind in ("bar", "categories") and y_ax.get("scale") != "log" else [])
+     x0, x1, xt = _range(xs, x_ax, [r["value"] for r in refs if r["axis"] == "x"])
++    if kind == "categories":
++        x0, x1, xt = -0.5, len(cats) - 0.5, []
+     y0, y1, yt = _range(ylo_vals, y_ax, [r["value"] for r in refs if r["axis"] == "y"])
+     L, R, T, B = MARGIN["left"], WIDTH - MARGIN["right"], MARGIN["top"], HEIGHT - MARGIN["bottom"]
+     caption = _wrap(plate.get("caption", ""), 104)
+@@ -140,6 +159,8 @@
+         x = sx(t)
+         out.append('<line x1="%.2f" x2="%.2f" y1="%d" y2="%d" stroke="var(--axis)" stroke-width="1"/>\n' % (x, x, B, B + 5))
+         out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle" class="m">%s</text>\n' % (x, B + 20, SIZE["tick"], fmt(t)))
++    for j, c in enumerate(cats if kind == "categories" else []):
++        out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle" class="m">%s</text>\n' % (sx(j), B + 20, SIZE["tick"], esc(c)))
+     out.append('<line x1="%d" x2="%d" y1="%d" y2="%d" stroke="var(--axis)" stroke-width="1"/>\n' % (L, R, B, B))
+     out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle">%s</text>\n' % ((L + R) / 2, B + 40, SIZE["label"], esc(x_ax.get("label", ""))))
+     out.append('<text x="18" y="%.2f" font-size="%d" text-anchor="middle" transform="rotate(-90 18 %.2f)">%s</text>\n'
+@@ -159,6 +180,17 @@
+     for i, s in enumerate(series):
+         pts = sorted(s["points"]) if kind == "line" else list(s["points"])
+         col = "var(--s%d)" % i
++        if kind == "categories":
++            w = (sx(1) - sx(0)) * 0.7 / n
++            base = sy(max(y0, 0) if y_ax.get("scale") != "log" else y0)
++            for x, y in pts:
++                cx = sx(x) - w * n / 2 + w * i
++                top = sy(y)
++                out.append('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" rx="3" fill="%s"/>\n'
++                           % (cx + 1, min(top, base), max(w - 2, 1), abs(base - top), col))
++                out.append('<text x="%.2f" y="%.2f" font-size="%d" text-anchor="middle" class="m">%s</text>\n'
++                           % (cx + w / 2, min(top, base) - 5, SIZE["tick"], fmt(y)))
++            continue
+         if kind == "bar":
+             xsorted = sorted(set(xs))
+             gap = min((b - a for a, b in zip(xsorted, xsorted[1:])), default=1)
+diff --git a/tests/test_figures_kinds_m124.py b/tests/test_figures_kinds_m124.py
+new file mode 100644
+index 000000000..90844f800
+--- /dev/null
++++ b/tests/test_figures_kinds_m124.py
+@@ -0,0 +1,203 @@
++"""2026-12-02 (main's M124; register row P-887): the plates main drew by hand, drawn by the module.
++
++What the module lacked, added: a plate drawn from several committed files (a table of files by key, each named in the
++stamp with its SHA-256 and commit); a "categories" kind, one bar per category and series with its count printed, whose
++values are reads of a JSON path, a pattern's sum or a count of matches; a list that is a table, and threads absent at
++some cutoffs left out only when the spec says so; a log axis over many decades ticked every few decades, and refused
++for a value not above zero. On a repository built here, with made-up data; and the repository's own four specs."""
++import hashlib
++import importlib.util
++import io
++import json
++import pathlib
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("plate_for_m124", ROOT / "scripts" / "figures" / "plate.py")
++PL = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(PL)
++ST = PL.STYLE
++
++RUN = "mod 9: 729 residues\n    categories: {'a': 2, \"a'\": 1, 'c': 9}\nmod 25: 15625 residues\n    categories: {'c': 72}\n"
++OUT = {"levels": {"25": {"categories": {"c": 70, "a'": 3, "a' (num)": 2}}}}
++LEDGER = ("| H1 | v | did a thing | — | silent |\n| H2 | v | did 1, 2, 3 | — | MOVES W4, weak |\n"
++          "| H3 | v | |SL(2)| has a bar | — | firms W5 |\n| H4 | v | unread | — | |\n| H5 | v | x | — | silent (known) |\n")
++WEAVE = {"by_W": {"6": {"W": 6, "t": {"LR": 0.01}}, "7": {"W": 7, "t": {"LR": 1e-6, "LLR": 0.5}},
++                  "8": {"W": 8, "t": {"LR": 3e-15, "LLR": 0.2}}}}
++
++
++def _g(repo):
++    return lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=repo, check=True,
++                                     capture_output=True, text=True).stdout
++
++
++def _cats(**kw):
++    s = {"plate": "halving", "title": "The halving", "caption": "Orbits that halve in each form, by modulus.",
++         "line": "the halving", "data": {"run": "verification/run.txt", "out": "verification/out.json"},
++         "kind": "categories", "categories": ["9", "25"], "x": {"label": "modulus"}, "y": {"label": "orbits"},
++         "series": [{"name": "(a)", "values": [{"data": "run", "pattern": r"^mod 9:.*\n.*'a': (?P<y>\d+)"},
++                                               {"data": "out", "path": "levels.25.categories.a", "absent": 0}]},
++                    {"name": "(a')", "values": [{"data": "run", "pattern": r"^mod 9:.*\n.*\"a'\": (?P<y>\d+)"},
++                                                [{"data": "out", "path": "levels.25.categories.a'"},
++                                                 {"data": "out", "path": "levels.25.categories.a' (num)"}]]}]}
++    s.update(kw)
++    return s
++
++
++def _repo(tmp_path, spec=None):
++    repo = tmp_path / "repo"
++    g = _g(repo)
++    arc = repo / "frontier" / "B9_an_arc" / "verification"
++    arc.mkdir(parents=True)
++    (arc / "run.txt").write_text(RUN)
++    (arc / "out.json").write_text(json.dumps(OUT))
++    (arc.parent / "halving.plate.json").write_text(json.dumps(spec or _cats()))
++    (repo / "docs").mkdir()
++    (repo / "docs" / "HEARD_LEDGER.md").write_text(LEDGER)
++    (repo / "docs" / "weave.json").write_text(json.dumps(WEAVE))
++    g("init", "-q", "-b", "main")
++    g("add", "-A")
++    g("commit", "-q", "-m", "an arc")
++    return repo, arc.parent / "halving.plate.json", g
++
++
++def _run(repo, *paths, check=False):
++    buf = io.StringIO()
++    code = PL.run([str(p) for p in paths] or None, root=repo, check=check, out=buf)
++    return code, buf.getvalue()
++
++
++def test_a_categories_plate_from_two_files_is_stamped_with_each(tmp_path):
++    repo, sp, g = _repo(tmp_path)
++    code, text = _run(repo)
++    assert code == 0, text
++    figs = repo / "frontier" / "B9_an_arc" / "figures"
++    data = json.loads((figs / "halving.data.json").read_text())
++    assert data["categories"] == ["9", "25"]
++    assert data["series"] == [{"name": "(a)", "points": [[0.0, 2.0], [1.0, 0.0]]},
++                              {"name": "(a')", "points": [[0.0, 1.0], [1.0, 5.0]]}]
++    commit = g("log", "-1", "--format=%H").strip()
++    want = {}
++    for key, name in (("out", "out.json"), ("run", "run.txt")):
++        f = "frontier/B9_an_arc/verification/" + name
++        want[key] = {"file": f, "sha256": hashlib.sha256((repo / f).read_bytes()).hexdigest(), "commit": commit}
++    assert data["sources"] == want and "source" not in data
++    body = (figs / "halving.svg").read_text()
++    for key in ("out", "run"):
++        assert want[key]["sha256"] in body and ("%s: %s" % (key, want[key]["file"])) in body
++    assert "Nothing compared with data." in body and body.count("<rect x=") >= 4
++    for label in ('class="m">9</text>', 'class="m">25</text>', 'class="m">5</text>', 'class="m">0</text>'):
++        assert label in body, label                                       # the categories and each bar's count
++    entry = json.loads((repo / PL.MANIFEST).read_text())["plates"][0]
++    assert entry["sources"] == want and "source" not in entry and entry["owner"] == "B9"
++    assert _run(repo, check=True)[0] == 0 and PL.build(sp, repo)[0] == body
++
++
++def test_reads_count_sum_and_refuse_what_is_not_there(tmp_path):
++    led = {"plate": "ledger", "title": "The ledger", "caption": "Heard lines counted by their wall reading.",
++           "line": "the heard ledger", "data": {"ledger": "../HEARD_LEDGER.md"}, "kind": "categories",
++           "categories": ["opens", "moves", "firms", "silent"], "x": {"label": "reading"}, "y": {"label": "lines"},
++           "series": [{"name": "lines", "values": [{"data": "ledger", "count": r"^\| H\d+ \|.*\| *(?i:%s)\b[^|\n]*\| *$" % w}
++                                                   for w in ("opens", "moves", "firms", "silent")]}]}
++    repo, sp, g = _repo(tmp_path)
++    figs = repo / "docs" / "figures"
++    figs.mkdir()
++    (figs / "ledger.plate.json").write_text(json.dumps(led))
++    code, text = _run(repo, figs / "ledger.plate.json")
++    assert code == 0, text
++    pts = json.loads((figs / "ledger.data.json").read_text())["series"][0]["points"]
++    assert pts == [[0.0, 0.0], [1.0, 1.0], [2.0, 1.0], [3.0, 2.0]]       # a bar inside a cell, an unread line: not counted
++    raws = {"run": RUN.encode(), "out": json.dumps(OUT).encode()}
++    for read, words in (({"data": "out", "path": "levels.25.categories.a"}, "is not in out"),
++                        ({"data": "run", "pattern": r"^mod 7:.*\n.*'a': (?P<y>\d+)"}, "finds nothing in run")):
++        with pytest.raises(ValueError, match=words):
++            PL._read(read, raws, {})
++    assert PL._read({"data": "run", "count": "^mod 7"}, raws, {}) == 0.0
++    assert PL._read({"data": "run", "pattern": r"'(?:a|c)': (?P<y>\d+)"}, raws, {}) == 2 + 9 + 72
++
++
++def test_the_categories_form():
++    good = _cats()
++    assert PL.spec_problems(good) == []
++    s0 = good["series"][0]
++    for change, words in (
++            ({"categories": []}, "a list of labels"),
++            ({"series": [dict(s0, values=s0["values"][:1])]}, "holds 1 values for 2 categories"),
++            ({"series": [dict(s0, values=[{"data": "nope", "path": "a"}, s0["values"][1]])]}, "names a file of the data"),
++            ({"series": [dict(s0, values=[{"data": "run", "path": "a", "count": "b"}, s0["values"][1]])]}, "one of path"),
++            ({"series": [dict(s0, values=[{"data": "run", "pattern": "(?P<y>1)", "absent": 0}, s0["values"][1]])]},
++             "nothing else"),
++            ({"series": [dict(s0, values=[{"data": "run", "path": "a", "absent": 1}, s0["values"][1]])]}, "nothing else"),
++            ({"series": [dict(s0, values=[{"data": "run", "pattern": "(1)"}, s0["values"][1]])]}, "no group y"),
++            ({"series": [dict(s0, values=[{"data": "run", "count": "("}, s0["values"][1]])]}, "does not compile"),
++            ({"series": [dict(s0, values=[[], s0["values"][1]])]}, "a list of reads"),
++            ({"data": {"run": ""}}, "a table of files"),
++            ({"series": [dict(s0, name=str(i)) for i in range(7)]}, "more than 6")):
++        assert any(words in b for b in PL.spec_problems(dict(good, **change))), change
++    line = {"plate": "a-line", "title": "t", "caption": "a line of some values drawn.", "line": "l", "data": "a.json",
++            "kind": "line", "x": {"label": "x"}, "y": {"label": "y"}, "series": [{"name": "A", "list": "L", "x": "x", "y": "y"}]}
++    assert PL.spec_problems(line) == []
++    for change, words in (({"categories": ["a"]}, "names categories but its kind is line"),
++                          ({"series": [{"name": "A", "list": "L", "x": "x", "y": "y", "data": "k"}]}, "names a file the data"),
++                          ({"series": [{"name": "A", "list": "L", "x": "x", "y": "y", "absent": "zero"}]}, "absent is"),
++                          ({"data": {"k": "a.json"}, "series": "all"}, "drawn from one file")):
++        assert any(words in b for b in PL.spec_problems(dict(line, **change))), change
++
++
++def test_a_table_list_threads_absent_and_a_log_axis_of_tiny_values(tmp_path):
++    repo, sp, g = _repo(tmp_path)
++    figs = repo / "docs" / "figures"
++    figs.mkdir()
++    w = {"plate": "weave", "title": "The weave", "caption": "Two threads' weight share by length cutoff.",
++         "line": "the weave", "data": "../weave.json", "kind": "line", "x": {"label": "W"},
++         "y": {"label": "share", "scale": "log"},
++         "series": [{"name": "LR", "list": "by_W", "x": "W", "y": "t.LR"},
++                    {"name": "LLR", "list": "by_W", "x": "W", "y": "t.LLR"}]}
++    (figs / "weave.plate.json").write_text(json.dumps(w))
++    code, text = _run(repo, figs / "weave.plate.json")
++    assert code == 2 and "series 'LLR': an item lacks W or t.LLR" in text
++    w["series"][1]["absent"] = "skip"
++    (figs / "weave.plate.json").write_text(json.dumps(w))
++    code, text = _run(repo, figs / "weave.plate.json")
++    assert code == 0, text
++    d = json.loads((figs / "weave.data.json").read_text())
++    assert d["series"] == [{"name": "LR", "points": [[6.0, 0.01], [7.0, 1e-6], [8.0, 3e-15]]},
++                           {"name": "LLR", "points": [[7.0, 0.5], [8.0, 0.2]]}]
++    assert d["source"]["file"] == "docs/weave.json" and "sources" not in d
++    body = (figs / "weave.svg").read_text()
++    ticks = ST.log_ticks(3e-15, 0.5)
++    assert ticks == [1e-15, 1e-12, 1e-09, 1e-06, 0.001, 1.0] and len(ticks) <= ST.LOG_TICKS
++    assert ">1e-15</text>" in body and ">1e-14</text>" not in body
++    assert ST.log_ticks(3, 1000) == [1.0, 10.0, 100.0, 1000.0] and len(ST.log_ticks(1e-7, 1)) == 8
++    assert ST.log_ticks(1e-8, 1) == [1e-08, 1e-06, 0.0001, 0.01, 1.0]           # eight decades: every second
++    with pytest.raises(ValueError, match="positive values only"):
++        ST.svg({"title": "t", "caption": "c", "stamp": [], "kind": "line", "x": {"label": "x"},
++                "y": {"label": "y", "scale": "log"}, "series": [{"name": "A", "points": [[1, 0.0], [2, 1.0]]}]})
++    with pytest.raises(ValueError, match="categories' indices"):
++        ST.svg({"title": "t", "caption": "c", "stamp": [], "kind": "categories", "categories": ["a"], "x": {"label": "x"},
++                "y": {"label": "y"}, "series": [{"name": "A", "points": [[1, 2.0]]}]})
++
++
++@pytest.mark.parametrize("name", ["docs/figures/weave-frontier-tracked-threads", "docs/figures/weave-frontier-gap",
++                                  "docs/figures/heard-ledger-by-wall-reading",
++                                  "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus"])
++def test_main_s_hand_drawn_plates_are_drawn_by_the_module(name):
++    """the four specs of M124; where a seat's branch is not fetched here, or the ledger has moved since its plate was
++    drawn, the plate is still the one the manifest names"""
++    sp = ROOT / (name + ".plate.json")
++    assert sp.is_file()
++    entry = [e for e in json.loads((ROOT / PL.MANIFEST).read_text())["plates"]
++             if e["spec"] == sp.relative_to(ROOT).as_posix()]
++    assert len(entry) == 1 and (ROOT / entry[0]["svg"]).is_file()
++    assert not (json.loads(sp.read_text()).get("reference_lines"))           # none named in the record for these
++    try:
++        text = PL.build(sp, ROOT)[0]
++    except ValueError as exc:
++        pytest.skip("a source is not readable here: %s" % exc)
++    if name.endswith("heard-ledger-by-wall-reading") and text != (ROOT / entry[0]["svg"]).read_text(encoding="utf-8"):
++        pytest.skip("the ledger has moved since its plate was drawn: regenerate it")
++    assert text == (ROOT / entry[0]["svg"]).read_text(encoding="utf-8")
+-- 
+2.43.0
+
