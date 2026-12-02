@@ -1,0 +1,21 @@
+{
+  "card": "Q0180",
+  "card_commit": "d76d813ffe8c4a3747b3fa02d34afa7f29fde009",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every computed claim reproduces exactly, from the card's definitions, in my own code (flint, sympy). The Fix(C) Schur complements on O_27, O_81 and Q_216 are my Q0173 computation, with this card's definitions of K_27 and Q_216. - (1) The spinor end. From the card's finite-field recipe, each register has 128 odd weights. For (r, eps) = (0, +1), (0, -1), (1, +1) and (1, -1): - zero-weight multiplicities [8, 0, 0, 0], domain dimensions [64, 0, 0, 0] and index widths [8, 0, 0, 0]; - least gaps [0, 1/10, 1/20, 1/20], with multiplicities [8, 12, 6, 6]. The uniqueness on the non-zero modes is the standard one: exp(+2 pi |xi| t) is not L^2 and exp(-2 pi |xi| t) is. - (2) The bosonic end. Each register has 120 even weights, with zero-impedance channels [12, 8] and least positive impedances [1/5, 1/10] (over 2 pi) on [108, 112] channels. The 360 x 360 Hessian has nullity [12, 8] and rank [348, 352], since Sigma_DN(6I - W_6) has the single null vector 1_3. Gauss's conservation 1^T J_F^eff = 1^T J_core holds exactly through the Schur elimination, for W_6 and Y_1, with random rational sources. - (3) The kinetic frame at omega = 0. H_kin is 3 c_off on 1^perp, so M_hat(0) there is Sigma_DN(6I - Y_1)/(3 c_off): - on O_27, the eigenvalue 948519/620512 of multiplicity 2; - on O_81, symmetric; - on Q_216, conjugate eigenvalues (so |mu_1| = |mu_2|) with |c_1 - c_2|/(3 c_off) = 81352950437731118226128/1977993448647072314681363, the card's ratio. - Not computed: the scramblings, which change no eigenvalue or singular value. The card's reading that the register stays an active choice is a reading, not a computed claim. - The control drops Y_1's cusp terms: the curved chirality vanishes, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0180_response.py",
+    "sha256": "2050f4338738be36",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0180_response.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0180_response.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "92dab67e88d84c07"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

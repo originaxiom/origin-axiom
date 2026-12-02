@@ -1,0 +1,21 @@
+{
+  "card": "Q0175",
+  "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every claim reproduces, from the card's definitions, in my own code (numpy permutations, exact sympy). - (1) O_81 has 648 points and |G_81| = |<L, R>| = 1944. T = <L^2, R^2> is abelian of order 324, with L^2 and R^2 of order 18 meeting trivially, so (Z/18)^2. The Klein group <L^18, R^18> has order 4, and L^18(3, 3, 3) = (3, -3, -3) mod 81. (par, a, b) -> L^2a R^2b r_par is a bijection onto O_81, under which L and R act exactly by the card's four affine formulas. - (2) From the card's M_10 and M_01(phi), det(mu I - W_+^2) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2, symbolically in z = e^{i phi}. At phi = pi/9 the largest sqrt|mu| is 1.915298165. - (3) V_3 = 0 mod 3 on {1, 2}^3. The normal closure of (LR)^3 and (R^-1 L)^3 has 648 orbits on O_243's 5832 points. The rate 1.5218737 reproduces under one reading of an underspecified construction: - on O_243, v -> 28v has order 3 and commutes with L and R; - on its omega-sector (1944 dimensions), sqrt of the spectral radius of (P_L + P_R)^2 is 1.5218737; - the largest singular value is not. The card should say which it means. - (4) The rotation average of S_cov has neutral eigenvalue (4s + 6)/3 and charged eigenvalue (s + 6)/3: the ratio is (4s + 6)/(s + 6), which tends to 4. - (5) A C-averaged real matrix has conjugate eigenvalues on the two charged sectors, hence equal moduli. H_chiral at (3, 3, 3) has C-sector eigenvalues [66, 30 + 7 sqrt 3, 30 - 7 sqrt 3]. - The control drops M_01's phases, and the Bloch identity fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0175_honeycomb.py",
+    "sha256": "fc92b99cb178824e",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0175_honeycomb.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0175_honeycomb.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "17e7faaf51c667d7"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
