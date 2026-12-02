@@ -1,0 +1,15 @@
+option (b): 576 evaluations of F-bar; the area's normalisation (3/pi) x measure of the domain = 1 checked: True
+W-|a: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: True (7 of 7)
+W-|b: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: False (4 of 7)
+W+|a: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: True (7 of 7)
+W+|b: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: False (6 of 7)
+information, W-|b: my d ln against v2 [-0.0002, 0.0002, -0.002, -0.0015, -0.0029, 0.0016, -0.0039]; my relative errors [0.0051, 0.0003, 0.0002, 0.0002, 0.0015, 0.0018, 0.0023] (below 6 [0.0051, 0.0003, 0.0002, 0.0002, 0.0015, 0.0018, 0.0023], above 6 [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], the end [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]); ratios against B1932's file [0.01, 0.01, 0.12, 0.09, 2.29, 1.18, 2.99]
+information, W+|b: my d ln against v2 [-0.0012, -0.002, -0.0018, -0.002, -0.0018, -0.0012, 0.0013]; my relative errors [0.002, 0.0012, 0.0006, 0.0008, 0.0007, 0.0018, 0.002] (below 6 [0.002, 0.0012, 0.0006, 0.0008, 0.0001, 0.0018, 0.002], above 6 [0.0, 0.0, 0.0, 0.0, 0.0007, 0.0, 0.0], the end [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0001]); ratios against B1932's file [0.07, 0.12, 0.11, 0.12, 0.6, 0.25, 1.77]
+information: the largest A15 ratio of B1932's area file against my area values: W-|b 2.99, W+|b 1.77; float64 deviations at 45, 55, 65 above 0.15: [True, True, True]
+DECISIVE: my four options agree with BIG_RUN_VALUES_v2.json under A15 on 28 of 28 entries: True
+DECISIVE: B1932's float64 area file exceeds 1.5 times the A15 bar against my area values: on W-|b True, on W+|b True
+DECISIVE: at tau = 1/7 + 80i the cusp limits (0,0,0,0,5/12,5/12,7/12) for W- and (0,0,0,0,7/12,7/12,5/12) for W+ hold within 1e-9: True
+DECISIVE: C3 = (-3, 6)'s coupling is C2 = (1, 2)'s transposed up to diagonal phases, moduli and singular values equal, to 1e-35 at all 24 points and both readings: True
+DECISIVE: the 15-digit 7-vector departs from the extended-precision one by more than 0.15 at Im tau = 45, 55 and 65: True
+NOT DEFINED ON THE CARD: the Abramov entropies h_flow(mu_move) < 0.90 < 1 = h_flow(mu_area), and the Lyndon (|w| <= 10, 177) against trace (tr <= 15, 37) bifurcation of the 7-vector by more than 30 %: no normalisation, no rule for the words, no measure of the shift
+RESULT: RETURN: the defined parts are checked as above; the C01 bifurcation and the entropies are not defined on the card

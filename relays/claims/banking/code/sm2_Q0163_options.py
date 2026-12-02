@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 r"""sm2 (fam1-v1-unset-05): card Q0163, frame C's four declared options recomputed by my own driver around main's own
 instrument, and compared with B1940's BIG_RUN_VALUES_v2.json and B1932's BIG_RUN_VALUES.json under B1937's tolerance.
-Standard library, mpmath, numpy and scipy (main's code, loaded from main's tree unchanged).
+Standard library, mpmath, numpy and scipy (main's code, written in beside this script as sm2_frame_kernel.py, since the runner refuses importlib).
 
     python3 relays/claims/banking/code/sm2_Q0163_options.py            # the comparison
-    python3 relays/claims/banking/code/sm2_Q0163_options.py --control  # the area options read with B1932's double frame above height 6: they must fail, exit 1
+    python3 relays/claims/banking/code/sm2_Q0163_options.py --control  # the area options read at 15 digits above height 6: they must fail, exit 1
 
 The instrument (main's, not the producer's):
   * F-bar(tau), the 24-point average of the frame with the exact weight and the canonical end: B1940's frame_mp.fbar
@@ -21,21 +21,14 @@ My own choices, made here:
     1924), each word's thread average of F-bar weighted by the geodesic's length; error: a 20-block jackknife.
   * B1937's rule: entry j agrees when |ln s_j - ln m_j| <= 3 sqrt((e_s/s)^2 + (e_m/m)^2 + 0.0054^2).
 """
-import importlib.util, json, math, pathlib, random, sys
+import json, math, pathlib, random, sys
 import numpy as np
+import sm2_frame_kernel as K          # main's frame and threads, written in beside this script
 
 CONTROL = "--control" in sys.argv
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 FR = ROOT / "frontier"
-def load(name, path):
-    spec = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m); return m
-_argv = sys.argv; sys.argv = [_argv[0]]
-FM = load("frame_mp", next(FR.glob("B1940_*")) / "verification" / "frame_mp.py")
-EB = FM.EB
-ERG = load("ergodic_both_worlds", EB / "ergodic_both_worlds.py")
-sys.argv = _argv
-G90 = FM.G90
+EB = next(FR.glob("B1932_*")) / "verification"
 W = {"W-": ["up|L_2|St", "down|L_2|S", "ckm|L_2|St|S"], "W+": ["up|L_2|S", "down|L_2|St", "ckm|L_2|S|St"]}
 def vec(f, world): return np.array([float(v) for k in W[world] for v in f[k]])
 v2 = json.loads((next(FR.glob("B1940_*")) / "verification" / "BIG_RUN_VALUES_v2.json").read_text())
@@ -43,16 +36,16 @@ v1 = json.loads((EB / "BIG_RUN_VALUES.json").read_text())
 OPT = {"W-|a": "W-|a (move count)", "W-|b": "W-|b (area)", "W+|a": "W+|a (move count)", "W+|b": "W+|b (area)"}
 
 # ------------------------------------------------------------------ option (b): the area
-ys_fit = np.array([3.0, 3.5, 4.0, 4.5, 5.0, 6.0]); L2s = np.array([FM.CR.canon(complex(0.0, y))["L_2"] for y in ys_fit])
+ys_fit = np.array([3.0, 3.5, 4.0, 4.5, 5.0, 6.0]); L2s = np.array([K.canon_L2(complex(0.0, y)) for y in ys_fit])
 (ta, tb), *_ = np.linalg.lstsq(np.vstack([np.ones_like(ys_fit), 1 / ys_fit]).T, L2s, rcond=None)
 CACHE = {}
 def F(x, y, bracket="held"):
     key = (round(x, 15), round(y, 15), bracket)
     if key not in CACHE:
         if CONTROL and y > 6:
-            f = G90.fbar_t90(complex(x, y))               # the double frame high in the cusp (B1940's defect)
+            f = K.fbar(x, y, dps=15)                        # 15 digits high in the cusp (B1940's planted run V3)
         else:
-            f = FM.fbar(x, y, L2=None if bracket == "held" or y <= 6 else ta + tb / y)
+            f = K.fbar(x, y, L2=None if bracket == "held" or y <= 6 else ta + tb / y)
         CACHE[key] = {w: vec(f, w) for w in W}
     return CACHE[key]
 def gl(n, a, b):
@@ -92,14 +85,14 @@ print("option (b): %d evaluations of F-bar; the area's normalisation (3/pi) x me
       % (len(CACHE), abs(3 / math.pi * (sum(gl(12, -0.5, 0.5)[1][i] * (1 / math.sqrt(1 - x * x) - 1 / 6) for i, x in enumerate(gl(12, -0.5, 0.5)[0])) + 1 / 6) - 1) < 1e-9))
 
 # ------------------------------------------------------------------ option (a): the move count
-I1 = ERG.build(EB / "fiber_grid_t90.json")
+I1 = K.build(K.GRID_T90)
 rng = random.Random(20261202); words = []
 while len(words) < 2000:
     w_ = "".join(rng.choice("LR") for _ in range(40))
     if "L" in w_ and "R" in w_: words.append(w_)
 A, wts = [], []
 for w_ in words:
-    pts, ell = ERG.thread(w_); A.append(ERG.interp(I1, pts).mean(0)); wts.append(ell)
+    pts, ell = K.thread(w_); A.append(K.interp(I1, pts).mean(0)); wts.append(ell)
 A, wts = np.array(A), np.array(wts)
 Rv = (wts[:, None] * A).sum(0) / wts.sum()
 jk = []
