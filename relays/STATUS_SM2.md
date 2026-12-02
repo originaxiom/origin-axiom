@@ -448,3 +448,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0184's and Q0185's seals both sighted; their verdicts (ACCEPT, ACCEPT) opened.
 - Q0187: ACCEPT, sealed. The refile of Q0017 restricts B1 to k = 3, 4 and defines I_6^gold on E_{phi^2}; everything reproduces (exact Delta_2m, [W_+, W_-] = 0, 11/90 as the circle's maximum).
 - Q0187's seals both sighted; its verdict (ACCEPT) opened.
+- Q0190: ACCEPT, sealed. On the frozen census: 384/1199 surject onto 2T (m004: 2 classes), the plants hold, B993's 400 rows agree, and the steps after E_6 are manifold-independent (Z_6, diag(2,2,2,-3,-3), 3/8).
