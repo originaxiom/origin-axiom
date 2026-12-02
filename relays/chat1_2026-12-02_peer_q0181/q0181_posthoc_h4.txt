@@ -1,0 +1,24 @@
+x = 0.0, y = 1.25: spread with the check's solver 1.5e-01, with all three traces 9.6e-35
+x = 0.0, y = 1.5: spread with the check's solver 3.2e-01, with all three traces 1.6e-34
+x = 0.0, y = 2.0: spread with the check's solver 2.1e+00, with all three traces 3.8e-31
+x = 0.0, y = 3.0: spread with the check's solver 6.2e+00, with all three traces 6.7e-34
+x = 0.0, y = 4.0: spread with the check's solver 2.3e-01, with all three traces 1.8e-33
+x = 0.0, y = 6.0: spread with the check's solver 1.4e+01, with all three traces 9.9e-31
+x = 0.0, y = 8.0: spread with the check's solver 6.1e-02, with all three traces 2.8e-31
+x = 0.0, L2: decreasing and above the limit True; gap at y = 4 8.538e-02, at y = 8 2.637e-02, ratio 0.309
+x = 0.0, Lmax: decreasing and above the limit True; gap at y = 4 6.966e-03, at y = 8 2.100e-03, ratio 0.301
+x = 0.0, A: decreasing and above the limit True; gap at y = 4 2.102e-01, at y = 8 6.278e-02, ratio 0.299
+x = 0.0: L~_2 increasing True
+x = 0.5, y = 1.25: spread with the check's solver 3.4e-34, with all three traces 3.2e-33
+x = 0.5, y = 1.5: spread with the check's solver 1.3e-34, with all three traces 2.9e-34
+x = 0.5, y = 2.0: spread with the check's solver 1.5e-29, with all three traces 9.4e-32
+x = 0.5, y = 3.0: spread with the check's solver 1.1e-33, with all three traces 6.3e-34
+x = 0.5, y = 4.0: spread with the check's solver 6.7e-34, with all three traces 1.3e-33
+x = 0.5, y = 6.0: spread with the check's solver 2.5e-30, with all three traces 2.4e-32
+x = 0.5, y = 8.0: spread with the check's solver 2.8e-31, with all three traces 3.0e-31
+x = 0.5, L2: decreasing and above the limit True; gap at y = 4 8.538e-02, at y = 8 2.637e-02, ratio 0.309
+x = 0.5, Lmax: decreasing and above the limit True; gap at y = 4 6.966e-03, at y = 8 2.100e-03, ratio 0.301
+x = 0.5, A: decreasing and above the limit True; gap at y = 4 2.102e-01, at y = 8 6.278e-02, ratio 0.299
+x = 0.5: L~_2 increasing True
+H4's second clause with all three traces real: True
+exit 0

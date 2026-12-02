@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0181/q0181_check.py", line 303, in h3
+    sols = [tuple(s_) for s_ in (sp.solve_poly_system(list(G.exprs), X, Y, Z) or [])]
+                                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/solvers/polysys.py", line 98, in solve_poly_system
+    return solve_generic(polys, opt, strict=strict)
+  File "/usr/local/lib/python3.13/site-packages/sympy/solvers/polysys.py", line 353, in solve_generic
+    result = _solve_reduced_system(polys, opt.gens, entry=True)
+  File "/usr/local/lib/python3.13/site-packages/sympy/solvers/polysys.py", line 312, in _solve_reduced_system
+    raise NotImplementedError(filldedent('''
+    ...<2 lines>...
+        '''))
+NotImplementedError: 
+only zero-dimensional systems supported (finite number of solutions)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0181/q0181_check.py", line 807, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0181/q0181_check.py", line 796, in main
+    res[p] = bool(f())
+                  ~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0181/q0181_check.py", line 305, in h3
+    sols = [(d[X], d[Y], d[Z]) for d in sp.solve(list(G.exprs), [X, Y, Z], dict=True)]
+                         ~^^^
+KeyError: Z
