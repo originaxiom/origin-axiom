@@ -1,0 +1,22 @@
+  (information) wp at 0.11 + 0.07i, theta form against Laurent series: 1.3e-33
+  (information) traces' |Im| 3.6e-35; M_P error 6.8e-34; fixed points' spread 6.0e-35; pair error 4.8e-35; |tr M_a M_b| - {4 or 3, 6}: 0.0e+00; A_cusp error 9.6e-35 (words <= 6: 9.6e-35)
+  (information) traces' |Im| 8.4e-35; M_P error 3.3e-34; fixed points' spread 2.3e-34; pair error 9.6e-35; |tr M_a M_b| - {4 or 3, 6}: 0.0e+00; A_cusp error 5.3e-33 (words <= 6: 1.7e-33)
+DECISIVE: E1 at i and e^(i pi/3), c = 0: real traces, M_P, one invariant line, the trace pairs, A_cusp = 4 sqrt 2 and 6 (errors 9.6e-35, 5.3e-33): True
+  (information) L_2 - L_max - pi (1 - 2 / A_cusp) at i: 0.0e+00 (an identity of the definitions)
+DECISIVE: E2 L_2(i) minus the card's 2.719257651: -2.290e-08: False
+  (information) L_2(i) minus main's B1667 value 2.7192576281085956: -7.16e-12
+DECISIVE: E3 at tau_a: traces' |Im| 3.9e-34, spread 3.0e-34; covariance 3.0e-35, mirror 9.6e-35: True
+  (information) c_*(-conj tau) - conj c_*(tau): 2.0e-35; c_*(-1/tau) - tau^2 c_*(tau): 2.0e-34
+DECISIVE: E4 on the 80-degree ray, h = 1/100: L~_max ratios 2.0023, 2.0046; L~_2 ratios 4.0001, 4.0005: True
+  (information) the ray's fixed points' largest spread 2.6e-29
+DECISIVE: E5 at i, 168 non-zero channels: max |P_s / R_s - K_s| / |K_s| 1.6e-28: True
+  (information) the residues against this seat's closed form R_s: largest relative difference 1.4e-28
+  (information) (Fraction(1, 5), Fraction(2, 5)) up: ell = 2 gap 8.11231e-03, residual 3.16655e-05; ell = 1 residual 1.0814e-10, gap 1.50902e-05; e^(2 pi) gap1 / gap2 0.996104; quadrature 64 -> 96 nodes: 1.3e-29, 3.2e-29
+  (information) (Fraction(1, 5), Fraction(2, 5)) down: ell = 2 gap 8.11231e-03, residual 3.16655e-05; ell = 1 residual 1.0814e-10, gap 1.50902e-05; e^(2 pi) gap1 / gap2 0.996104
+  (information) (Fraction(1, 5), Fraction(3, 5)) up: ell = 2 gap 8.11231e-03, residual 3.16655e-05; ell = 1 residual 1.0814e-10, gap 1.50902e-05; e^(2 pi) gap1 / gap2 0.996104
+  (information) (Fraction(1, 5), Fraction(3, 5)) down: ell = 2 gap 8.11231e-03, residual 3.16655e-05; ell = 1 residual 1.0814e-10, gap 1.50902e-05; e^(2 pi) gap1 / gap2 0.996104
+DECISIVE: E6 at i: a unit-i channel at (1/5, 2/5) or (1/5, 3/5) with the card's ell = 2 gap and residual and ell = 1 residual: False (0); with its ell = 1 gap too: False: False
+DECISIVE: E7 at tau_0, ell in {1/2, 1, 2, 3} and gamma in {0, 1}: under T and S, largest difference 3.4e-41: True
+  (information) separations: ell = 2 against 1 0.087965, 3 0.069484, 1/2 0.13818; gamma = 1/2 against 0 0.196091, 1 0.121045
+  (information) the frame with against without the Theorem 90 term at tau_0, L = 5/2: 0.0016642
+DECISIVE: VERDICT: the card holds where this seat checks it (E1-E7): False; {'E1': True, 'E2': False, 'E3': True, 'E4': True, 'E5': True, 'E6': False, 'E7': True}
