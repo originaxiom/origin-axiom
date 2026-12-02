@@ -1,0 +1,29 @@
+{
+  "card": "Q0009",
+  "card_commit": "ba8eaf8b88b810c0858ab6431bb2736b906e7efa",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "fault",
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0009/verify_q0009.py",
+    "sha256": "2c5bae66b8238f89",
+    "depends": [
+      "the standard library",
+      "sympy"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0009/verify_q0009.py",
+    "control": "python3 relays/claims/peer/peer_q0009/control_q0009.py"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "46999fb44c83cdc7"
+  },
+  "note": "Independent zero-shared-code peer re-derivation of Q0009 (whether every {L, R, L^-1, R^-1}-orbit on (Z/N)^3 meets the plane x = y at N = 5, 7, 11, 13, and 25) in stdlib + sympy (under 1 second; planted-fault control catches all 3 faults with exit 1 and zero stderr). Finding: FAULT at N = 25 (triggering the card's stated failure condition: an orbit at one of the five levels with no reading on the plane x = y). Specifically: (1) lines 1..4 HOLD at prime levels N = 5 (10/10 orbits, 125 pts), N = 7 (15/15 orbits, 343 pts), N = 11 (26/26 orbits, 1331 pts), and N = 13 (27/27 orbits, 2197 pts); (2) lines 5 and 6 FAIL at N = 25: partitioning all 25^3 = 15625 triples yields 72 orbits, of which only 71 orbits (15601 points) meet x = y, while the 24-element orbit of (0, 5, 10) mod 25 on cusp leaf k = 0 consists of all 24 permutations of {0} x {5, 20} x {10, 15} and has (x - y)(y - z)(z - x) != 0 mod 25 at all 24 points (missing x = y, y = z, and z = x by universal cyclic symmetry R^-1 o L = C). Diagnosis of the card's bug: seeding BFS exclusively from {(x, x, z)} without asserting covered_points == N^3 tautologically checks only the 71 plane-seeded orbits and misses the 24 uncovered points (15625 - 15601 = 24). General prime vs prime-power theorem proved in verify_q0009.py: for every prime p >= 5, on (p Z / p^2 Z)^3 subset (Z / p^2 Z)^3 the nonlinear term (p a)(p c) == 0 mod p^2 vanishes, reducing the moves to the 24-element chiral octahedral group S_4 subset SO(3, Z) and creating M_lin(p) = C((p-1)/2, 2) + 2 C((p-1)/2, 3) >= 1 size-24 orbits disjoint from x = y (1 at N = 25, 5 at N = 49, alongside 2 at N = 8 and 10 at N = 27), whereas across all primes p in (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31) zero orbits miss x = y (rescuing the N^2 plane reduction when restricted to prime levels). 0 of 19."
+}
