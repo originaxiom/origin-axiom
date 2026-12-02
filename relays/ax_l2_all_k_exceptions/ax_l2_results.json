@@ -1,0 +1,916 @@
+{
+  "expectations_bytes": 7214,
+  "expectations_sha256": "df5b2ffb63ae18f803f64cf7e314e22947a04c4994de521155e151e1bbc0fd6d",
+  "mod243_total_rho_factoring_a_orbits": 24,
+  "literal_mod27_failures_at_mod243": [
+    {
+      "seed": [
+        9,
+        9,
+        9
+      ],
+      "size": 72,
+      "p_cf": [
+        9,
+        9,
+        9
+      ],
+      "v3_p_cf": 2,
+      "mod27_image_size": 8,
+      "rho_factors_at_literal_mod27": false,
+      "intrinsic_base_modulus": 243
+    },
+    {
+      "seed": [
+        9,
+        9,
+        90
+      ],
+      "size": 72,
+      "p_cf": [
+        72,
+        72,
+        72
+      ],
+      "v3_p_cf": 2,
+      "mod27_image_size": 8,
+      "rho_factors_at_literal_mod27": false,
+      "intrinsic_base_modulus": 243
+    },
+    {
+      "seed": [
+        18,
+        18,
+        18
+      ],
+      "size": 72,
+      "p_cf": [
+        18,
+        18,
+        18
+      ],
+      "v3_p_cf": 2,
+      "mod27_image_size": 8,
+      "rho_factors_at_literal_mod27": false,
+      "intrinsic_base_modulus": 243
+    },
+    {
+      "seed": [
+        18,
+        18,
+        99
+      ],
+      "size": 72,
+      "p_cf": [
+        63,
+        63,
+        63
+      ],
+      "v3_p_cf": 2,
+      "mod27_image_size": 8,
+      "rho_factors_at_literal_mod27": false,
+      "intrinsic_base_modulus": 243
+    },
+    {
+      "seed": [
+        36,
+        36,
+        36
+      ],
+      "size": 72,
+      "p_cf": [
+        36,
+        36,
+        36
+      ],
+      "v3_p_cf": 2,
+      "mod27_image_size": 8,
+      "rho_factors_at_literal_mod27": false,
+      "intrinsic_base_modulus": 243
+    },
+    {
+      "seed": [
+        36,
+        36,
+        117
+      ],
+      "size": 72,
+      "p_cf": [
+        45,
+        45,
+        45
+      ],
+      "v3_p_cf": 2,
+      "mod27_image_size": 8,
+      "rho_factors_at_literal_mod27": false,
+      "intrinsic_base_modulus": 243
+    }
+  ],
+  "all_24_mod243_have_cfix_korbs_eq_3": true,
+  "all_24_mod243_match_b2009_six": true,
+  "mod243_records": [
+    {
+      "seed": [
+        9,
+        9,
+        9
+      ],
+      "leaf_243": 0,
+      "orbit_size": 72,
+      "p_cf": [
+        9,
+        9,
+        9
+      ],
+      "v3_p_cf": 2,
+      "intrinsic_base_mod": 243,
+      "literal_mod27_pts": 8,
+      "literal_mod27_rho_factors": false,
+      "G_order": 216,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 72,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": true,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        9,
+        9,
+        90
+      ],
+      "leaf_243": 0,
+      "orbit_size": 72,
+      "p_cf": [
+        72,
+        72,
+        72
+      ],
+      "v3_p_cf": 2,
+      "intrinsic_base_mod": 243,
+      "literal_mod27_pts": 8,
+      "literal_mod27_rho_factors": false,
+      "G_order": 216,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 72,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": true,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        18,
+        18,
+        18
+      ],
+      "leaf_243": 0,
+      "orbit_size": 72,
+      "p_cf": [
+        18,
+        18,
+        18
+      ],
+      "v3_p_cf": 2,
+      "intrinsic_base_mod": 243,
+      "literal_mod27_pts": 8,
+      "literal_mod27_rho_factors": false,
+      "G_order": 216,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 72,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": true,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        18,
+        18,
+        99
+      ],
+      "leaf_243": 0,
+      "orbit_size": 72,
+      "p_cf": [
+        63,
+        63,
+        63
+      ],
+      "v3_p_cf": 2,
+      "intrinsic_base_mod": 243,
+      "literal_mod27_pts": 8,
+      "literal_mod27_rho_factors": false,
+      "G_order": 216,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 72,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": true,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        36,
+        36,
+        36
+      ],
+      "leaf_243": 0,
+      "orbit_size": 72,
+      "p_cf": [
+        36,
+        36,
+        36
+      ],
+      "v3_p_cf": 2,
+      "intrinsic_base_mod": 243,
+      "literal_mod27_pts": 8,
+      "literal_mod27_rho_factors": false,
+      "G_order": 216,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 72,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": true,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        36,
+        36,
+        117
+      ],
+      "leaf_243": 0,
+      "orbit_size": 72,
+      "p_cf": [
+        45,
+        45,
+        45
+      ],
+      "v3_p_cf": 2,
+      "intrinsic_base_mod": 243,
+      "literal_mod27_pts": 8,
+      "literal_mod27_rho_factors": false,
+      "G_order": 216,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 72,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": true,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        3
+      ],
+      "leaf_243": 0,
+      "orbit_size": 5832,
+      "p_cf": [
+        3,
+        3,
+        3
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        84
+      ],
+      "leaf_243": 0,
+      "orbit_size": 5832,
+      "p_cf": [
+        30,
+        30,
+        30
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        87
+      ],
+      "leaf_243": 0,
+      "orbit_size": 5832,
+      "p_cf": [
+        57,
+        57,
+        57
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        12
+      ],
+      "leaf_243": 54,
+      "orbit_size": 5832,
+      "p_cf": [
+        78,
+        78,
+        78
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        78
+      ],
+      "leaf_243": 54,
+      "orbit_size": 5832,
+      "p_cf": [
+        24,
+        24,
+        24
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        93
+      ],
+      "leaf_243": 54,
+      "orbit_size": 5832,
+      "p_cf": [
+        51,
+        51,
+        51
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        33
+      ],
+      "leaf_243": 81,
+      "orbit_size": 5832,
+      "p_cf": [
+        21,
+        21,
+        21
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        57
+      ],
+      "leaf_243": 81,
+      "orbit_size": 5832,
+      "p_cf": [
+        48,
+        48,
+        48
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        114
+      ],
+      "leaf_243": 81,
+      "orbit_size": 5832,
+      "p_cf": [
+        75,
+        75,
+        75
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        24
+      ],
+      "leaf_243": 135,
+      "orbit_size": 5832,
+      "p_cf": [
+        60,
+        60,
+        60
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        66
+      ],
+      "leaf_243": 135,
+      "orbit_size": 5832,
+      "p_cf": [
+        33,
+        33,
+        33
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        105
+      ],
+      "leaf_243": 135,
+      "orbit_size": 5832,
+      "p_cf": [
+        6,
+        6,
+        6
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        30
+      ],
+      "leaf_243": 162,
+      "orbit_size": 5832,
+      "p_cf": [
+        39,
+        39,
+        39
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        60
+      ],
+      "leaf_243": 162,
+      "orbit_size": 5832,
+      "p_cf": [
+        12,
+        12,
+        12
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        111
+      ],
+      "leaf_243": 162,
+      "orbit_size": 5832,
+      "p_cf": [
+        66,
+        66,
+        66
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        39
+      ],
+      "leaf_243": 216,
+      "orbit_size": 5832,
+      "p_cf": [
+        42,
+        42,
+        42
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        51
+      ],
+      "leaf_243": 216,
+      "orbit_size": 5832,
+      "p_cf": [
+        69,
+        69,
+        69
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    },
+    {
+      "seed": [
+        3,
+        3,
+        120
+      ],
+      "leaf_243": 216,
+      "orbit_size": 5832,
+      "p_cf": [
+        15,
+        15,
+        15
+      ],
+      "v3_p_cf": 1,
+      "intrinsic_base_mod": 27,
+      "literal_mod27_pts": 72,
+      "literal_mod27_rho_factors": true,
+      "G_order": 52488,
+      "S_order": 9,
+      "Kpsi_order": 3,
+      "num_Kpsi_orbits": 2592,
+      "c_fixed_Kpsi_orbits": 3,
+      "S_minus_Kpsi_fixed_pt_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_S_minus_Kpsi_conjugate_to_C": false,
+      "exceptions_match_b2009_six": true
+    }
+  ],
+  "mod729_omega_orbit": {
+    "orbit_size": 52488,
+    "c_fixed_points": [
+      [
+        3,
+        3,
+        3
+      ],
+      [
+        246,
+        246,
+        246
+      ],
+      [
+        489,
+        489,
+        489
+      ]
+    ],
+    "rho_factors": true,
+    "G_order": 114791256,
+    "S_order": 2187,
+    "Kpsi_order": 729,
+    "Kpsi_is_abelian": true,
+    "Kpsi_exponent": 9,
+    "num_Kpsi_orbits": 3888,
+    "c_fixed_Kpsi_orbits": 3,
+    "c_fixed_Kpsi_orbit_sizes": [
+      1,
+      1,
+      1
+    ],
+    "sum_sq_m_minus_mprime": 6,
+    "exact_b2009_six_proved_at_mod729": true
+  }
+}

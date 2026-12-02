@@ -1,0 +1,37 @@
+EXPECTATIONS.md pre-registered check: 7214 bytes, sha256=df5b2ffb63ae18f803f64cf7e314e22947a04c4994de521155e151e1bbc0fd6d (matches committed 62ec0703c)
+mod 243 total (L, R)-orbits: 1971 [80.4s]
+mod 243 orbits with (C fixes >0 points, cheap image==3): 28 total -> 24 with rho factoring, 4 where rho does NOT factor (sizes of non-factoring: [8, 8, 8, 8], seeds: [(27, 27, 27), (54, 54, 54), (81, 81, 81), (108, 108, 108)])
+  [01/24] seed=(9, 9, 9) (|O|=72, v3=2, base_mod=243, mod27_pts=8, mod27_rho=False): |G|=216, |S|=3, |K_psi|=1, |O/K_psi|=72, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3], conj_to_C=True, B2009_six=True
+  [02/24] seed=(9, 9, 90) (|O|=72, v3=2, base_mod=243, mod27_pts=8, mod27_rho=False): |G|=216, |S|=3, |K_psi|=1, |O/K_psi|=72, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3], conj_to_C=True, B2009_six=True
+  [03/24] seed=(18, 18, 18) (|O|=72, v3=2, base_mod=243, mod27_pts=8, mod27_rho=False): |G|=216, |S|=3, |K_psi|=1, |O/K_psi|=72, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3], conj_to_C=True, B2009_six=True
+  [04/24] seed=(18, 18, 99) (|O|=72, v3=2, base_mod=243, mod27_pts=8, mod27_rho=False): |G|=216, |S|=3, |K_psi|=1, |O/K_psi|=72, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3], conj_to_C=True, B2009_six=True
+  [05/24] seed=(36, 36, 36) (|O|=72, v3=2, base_mod=243, mod27_pts=8, mod27_rho=False): |G|=216, |S|=3, |K_psi|=1, |O/K_psi|=72, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3], conj_to_C=True, B2009_six=True
+  [06/24] seed=(36, 36, 117) (|O|=72, v3=2, base_mod=243, mod27_pts=8, mod27_rho=False): |G|=216, |S|=3, |K_psi|=1, |O/K_psi|=72, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3], conj_to_C=True, B2009_six=True
+  [07/24] seed=(3, 3, 3) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [08/24] seed=(3, 3, 84) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [09/24] seed=(3, 3, 87) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [10/24] seed=(3, 3, 12) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [11/24] seed=(3, 3, 78) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [12/24] seed=(3, 3, 93) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [13/24] seed=(3, 3, 33) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [14/24] seed=(3, 3, 57) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [15/24] seed=(3, 3, 114) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [16/24] seed=(3, 3, 24) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [17/24] seed=(3, 3, 66) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [18/24] seed=(3, 3, 105) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [19/24] seed=(3, 3, 30) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [20/24] seed=(3, 3, 60) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [21/24] seed=(3, 3, 111) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [22/24] seed=(3, 3, 39) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [23/24] seed=(3, 3, 51) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+  [24/24] seed=(3, 3, 120) (|O|=5832, v3=1, base_mod=27, mod27_pts=72, mod27_rho=True): |G|=52488, |S|=9, |K_psi|=3, |O/K_psi|=2592, |Fix_C(O/K_psi)|=3, Fix_counts(S\K_psi)=[3, 3, 3, 3, 3, 3], conj_to_C=False, B2009_six=True
+
+=== PART 2: DECISIVE MOD-729 TEST ON (3, 3, 3) (|O| = 52,488) ===
+mod 729 (3,3,3) orbit enumerated: |O|=52488, image=3, C-fixed pts=[(3, 3, 3), (246, 246, 246), (489, 489, 489)] [0.3s]
+mod 729 (3,3,3) EXACT BURNSIDE-MACKEY RESULT [39.3s]:
+  rho_factors = True
+  |G_729| = 114791256, |S_729| = 2187, |K_psi| = 729 (abelian=True, exp=9)
+  total K_psi-orbits |O_729 / K_psi| = 3888
+  C-fixed K_psi-orbits |Fix_C(O_729 / K_psi)| = 3 (sizes of C-fixed K_psi-orbits: [1, 1, 1])
+  => sum_{chi in Irr(G_729)} (m(chi) - m'(chi))^2 = 6
+  => B2009's six exceptions are the ONLY exceptions at mod 729: True
