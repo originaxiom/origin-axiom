@@ -1,0 +1,311 @@
+{
+  "E1_triad_selberg_mayer": {
+    "L1_lam1_perron": "0.999999999997664",
+    "L1_lam2_gkw": "-0.30366300288837",
+    "counts_T_3_to_15": {
+      "10": 6,
+      "11": 3,
+      "12": 4,
+      "13": 4,
+      "14": 6,
+      "15": 4,
+      "3": 1,
+      "4": 2,
+      "5": 2,
+      "6": 3,
+      "7": 2,
+      "8": 4,
+      "9": 2
+    },
+    "det_even_at_s1": "2.80853e-12",
+    "det_odd_at_s1": "1.4925761454856",
+    "euler_vs_mayer_checks": [
+      {
+        "Z_euler_T_le_50": "0.95384062665099",
+        "Z_mayer_product": "0.95379960253097",
+        "det_I_minus_L_even": "0.84308679917429",
+        "det_I_plus_L_odd": "1.1313183926793",
+        "rel_diff": "4.30113e-5",
+        "s": 2
+      },
+      {
+        "Z_euler_T_le_50": "0.99526693045516",
+        "Z_mayer_product": "0.99526692254666",
+        "det_I_minus_L_even": "0.95309528405639",
+        "det_I_plus_L_odd": "1.0442470330047",
+        "rel_diff": "7.94611e-9",
+        "s": 3
+      },
+      {
+        "Z_euler_T_le_50": "0.99940161303531",
+        "Z_mayer_product": "0.9994016131665",
+        "det_I_minus_L_even": "0.98361397231776",
+        "det_I_plus_L_odd": "1.016050647198",
+        "rel_diff": "1.31276e-10",
+        "s": 4
+      }
+    ],
+    "first_non_p_self_dual": {
+      "cf": [
+        1,
+        2
+      ],
+      "cf_len": 2,
+      "chiral_both": true,
+      "disc": 12,
+      "p_self_dual": false,
+      "reciprocal": false,
+      "trace": 4
+    },
+    "first_non_reciprocal": {
+      "cf": [
+        1,
+        2
+      ],
+      "cf_len": 2,
+      "chiral_both": true,
+      "disc": 12,
+      "p_self_dual": false,
+      "reciprocal": false,
+      "trace": 4
+    },
+    "maass_first_even_r2": "13.779750879111",
+    "maass_first_even_res_even": "3.25016e-7",
+    "maass_first_even_res_odd": "2.19021",
+    "maass_first_odd_r1": "9.5336952613397",
+    "maass_first_odd_res_even": "1.81119",
+    "maass_first_odd_res_odd": "8.23213e-11",
+    "non_reciprocal_chiral_count": 348,
+    "p_self_dual_count": 7,
+    "primitive_psl2_count_T_le_50": 363,
+    "reciprocal_count": 15,
+    "riemann_zero1_im_half": "7.0673625708673",
+    "riemann_zero1_res_even": "1.9205e-13",
+    "riemann_zero1_res_odd": "1.68095"
+  },
+  "E2_nonorientable_and_signed_seeds": {
+    "det_minus1_count_tr_le_30": 79,
+    "det_minus1_with_sq_tr_le_50": 7,
+    "first_10_det_minus1": [
+      {
+        "cf_odd": [
+          1
+        ],
+        "h1_torsion_nonorient": 1,
+        "odd_len": 1,
+        "square_cf_even": [
+          1,
+          1
+        ],
+        "square_trace": 3,
+        "trace": 1
+      },
+      {
+        "cf_odd": [
+          2
+        ],
+        "h1_torsion_nonorient": 2,
+        "odd_len": 1,
+        "square_cf_even": [
+          2,
+          2
+        ],
+        "square_trace": 6,
+        "trace": 2
+      },
+      {
+        "cf_odd": [
+          3
+        ],
+        "h1_torsion_nonorient": 3,
+        "odd_len": 1,
+        "square_cf_even": [
+          3,
+          3
+        ],
+        "square_trace": 11,
+        "trace": 3
+      },
+      {
+        "cf_odd": [
+          4
+        ],
+        "h1_torsion_nonorient": 4,
+        "odd_len": 1,
+        "square_cf_even": [
+          4,
+          4
+        ],
+        "square_trace": 18,
+        "trace": 4
+      },
+      {
+        "cf_odd": [
+          5
+        ],
+        "h1_torsion_nonorient": 5,
+        "odd_len": 1,
+        "square_cf_even": [
+          5,
+          5
+        ],
+        "square_trace": 27,
+        "trace": 5
+      },
+      {
+        "cf_odd": [
+          6
+        ],
+        "h1_torsion_nonorient": 6,
+        "odd_len": 1,
+        "square_cf_even": [
+          6,
+          6
+        ],
+        "square_trace": 38,
+        "trace": 6
+      },
+      {
+        "cf_odd": [
+          1,
+          1,
+          2
+        ],
+        "h1_torsion_nonorient": 6,
+        "odd_len": 3,
+        "square_cf_even": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "square_trace": 38,
+        "trace": 6
+      },
+      {
+        "cf_odd": [
+          7
+        ],
+        "h1_torsion_nonorient": 7,
+        "odd_len": 1,
+        "square_cf_even": [
+          7,
+          7
+        ],
+        "square_trace": 51,
+        "trace": 7
+      },
+      {
+        "cf_odd": [
+          8
+        ],
+        "h1_torsion_nonorient": 8,
+        "odd_len": 1,
+        "square_cf_even": [
+          8,
+          8
+        ],
+        "square_trace": 66,
+        "trace": 8
+      },
+      {
+        "cf_odd": [
+          1,
+          1,
+          3
+        ],
+        "h1_torsion_nonorient": 8,
+        "odd_len": 3,
+        "square_cf_even": [
+          1,
+          1,
+          3,
+          1,
+          1,
+          3
+        ],
+        "square_trace": 66,
+        "trace": 8
+      }
+    ],
+    "signed_seed_bundles": [
+      {
+        "bundle": "m004_+LR",
+        "epi_2T_mod_Aut2T": 2,
+        "epi_onto_2T": 48,
+        "h1_torsion_invariants": [],
+        "trace": 3
+      },
+      {
+        "bundle": "m003_-LR",
+        "epi_2T_mod_Aut2T": 2,
+        "epi_onto_2T": 48,
+        "h1_torsion_invariants": [
+          5
+        ],
+        "trace": -3
+      },
+      {
+        "bundle": "m207_-(LR)^2",
+        "epi_2T_mod_Aut2T": 10,
+        "epi_onto_2T": 240,
+        "h1_torsion_invariants": [
+          3,
+          3
+        ],
+        "trace": -7
+      },
+      {
+        "bundle": "+(LR)^2",
+        "epi_2T_mod_Aut2T": 2,
+        "epi_onto_2T": 48,
+        "h1_torsion_invariants": [
+          5
+        ],
+        "trace": 7
+      },
+      {
+        "bundle": "-(LR)^4",
+        "epi_2T_mod_Aut2T": 2,
+        "epi_onto_2T": 48,
+        "h1_torsion_invariants": [
+          7,
+          7
+        ],
+        "trace": -47
+      },
+      {
+        "bundle": "-(LLR)^2",
+        "epi_2T_mod_Aut2T": 0,
+        "epi_onto_2T": 0,
+        "h1_torsion_invariants": [
+          4,
+          4
+        ],
+        "trace": -14
+      },
+      {
+        "bundle": "-(LLRR)^2",
+        "epi_2T_mod_Aut2T": 0,
+        "epi_onto_2T": 0,
+        "h1_torsion_invariants": [
+          6,
+          6
+        ],
+        "trace": -34
+      }
+    ],
+    "sq_in_psl_reciprocal_matches": 7
+  },
+  "arc": "ArcE_triad_selberg_nonorientable",
+  "ast_hygiene": {
+    "bad_imports": 0,
+    "casts": 0,
+    "clean": true,
+    "complex_literals": 0,
+    "float_literals": 0
+  },
+  "firewall": "0 of 19"
+}

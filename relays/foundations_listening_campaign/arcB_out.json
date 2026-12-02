@@ -1,0 +1,399 @@
+{
+  "B1_symplectic_weaves": {
+    "f2_commutation_graphs": [
+      {
+        "commuting_degree": 0,
+        "g": 1,
+        "isotropic_lines": 0,
+        "points": 3,
+        "spectrum_exact": {
+          "0": 3
+        },
+        "srg_exact": true,
+        "srg_params": [
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "commuting_degree": 6,
+        "g": 2,
+        "isotropic_lines": 15,
+        "points": 15,
+        "spectrum_exact": {
+          "-3": 5,
+          "1": 9,
+          "6": 1
+        },
+        "srg_exact": true,
+        "srg_params": [
+          15,
+          6,
+          1,
+          3
+        ]
+      },
+      {
+        "commuting_degree": 30,
+        "g": 3,
+        "isotropic_lines": 315,
+        "points": 63,
+        "spectrum_exact": {
+          "-5": 27,
+          "3": 35,
+          "30": 1
+        },
+        "srg_exact": true,
+        "srg_params": [
+          63,
+          30,
+          13,
+          15
+        ]
+      }
+    ],
+    "heisenberg_invariance": [
+      {
+        "all_symp_gens_preserve_heisenberg": true,
+        "explicit_clifford_intertwiner_verified": true,
+        "g": 1,
+        "n_gens": 2,
+        "n_records": 2,
+        "non_symplectic_SL_control_preserves": null,
+        "p": 2,
+        "schrodinger_dim": 2
+      },
+      {
+        "all_symp_gens_preserve_heisenberg": true,
+        "explicit_clifford_intertwiner_verified": true,
+        "g": 2,
+        "n_gens": 7,
+        "n_records": 4,
+        "non_symplectic_SL_control_preserves": false,
+        "p": 2,
+        "schrodinger_dim": 4
+      },
+      {
+        "all_symp_gens_preserve_heisenberg": true,
+        "explicit_clifford_intertwiner_verified": true,
+        "g": 1,
+        "n_gens": 2,
+        "n_records": 2,
+        "non_symplectic_SL_control_preserves": null,
+        "p": 3,
+        "schrodinger_dim": 3
+      },
+      {
+        "all_symp_gens_preserve_heisenberg": true,
+        "explicit_clifford_intertwiner_verified": true,
+        "g": 2,
+        "n_gens": 7,
+        "n_records": 4,
+        "non_symplectic_SL_control_preserves": false,
+        "p": 3,
+        "schrodinger_dim": 9
+      }
+    ],
+    "ord_Sp2_F2": 6,
+    "ord_Sp4_F2": 720,
+    "symp_g1_ok": true,
+    "symp_g2_ok": true
+  },
+  "B2_product_replacement": {
+    "graphs": [
+      {
+        "aut_classes": 3,
+        "aut_order": 6,
+        "epi_count": 18,
+        "group": "S3",
+        "has_fixed_class": false,
+        "n_rank": 2,
+        "n_t_systems": 1,
+        "order": 6,
+        "t_system_diameters": [
+          1
+        ],
+        "t_system_sizes": [
+          3
+        ]
+      },
+      {
+        "aut_classes": 1,
+        "aut_order": 24,
+        "epi_count": 24,
+        "group": "Q8",
+        "has_fixed_class": true,
+        "n_rank": 2,
+        "n_t_systems": 1,
+        "order": 8,
+        "t_system_diameters": [
+          0
+        ],
+        "t_system_sizes": [
+          1
+        ]
+      },
+      {
+        "aut_classes": 3,
+        "aut_order": 8,
+        "epi_count": 24,
+        "group": "D4",
+        "has_fixed_class": false,
+        "n_rank": 2,
+        "n_t_systems": 1,
+        "order": 8,
+        "t_system_diameters": [
+          1
+        ],
+        "t_system_sizes": [
+          3
+        ]
+      },
+      {
+        "aut_classes": 4,
+        "aut_order": 24,
+        "epi_count": 96,
+        "group": "A4",
+        "has_fixed_class": false,
+        "n_rank": 2,
+        "n_t_systems": 1,
+        "order": 12,
+        "t_system_diameters": [
+          1
+        ],
+        "t_system_sizes": [
+          4
+        ]
+      },
+      {
+        "aut_classes": 16,
+        "aut_order": 24,
+        "epi_count": 384,
+        "group": "2T",
+        "has_fixed_class": false,
+        "n_rank": 2,
+        "n_t_systems": 1,
+        "order": 24,
+        "t_system_diameters": [
+          3
+        ],
+        "t_system_sizes": [
+          16
+        ]
+      },
+      {
+        "aut_classes": 9,
+        "aut_order": 24,
+        "epi_count": 216,
+        "group": "S4",
+        "has_fixed_class": false,
+        "n_rank": 2,
+        "n_t_systems": 1,
+        "order": 24,
+        "t_system_diameters": [
+          2
+        ],
+        "t_system_sizes": [
+          9
+        ]
+      },
+      {
+        "aut_classes": 19,
+        "aut_order": 120,
+        "epi_count": 2280,
+        "group": "A5",
+        "has_fixed_class": false,
+        "n_rank": 2,
+        "n_t_systems": 2,
+        "order": 60,
+        "t_system_diameters": [
+          3,
+          2
+        ],
+        "t_system_sizes": [
+          10,
+          9
+        ]
+      },
+      {
+        "aut_classes": 28,
+        "aut_order": 6,
+        "epi_count": 168,
+        "group": "S3",
+        "has_fixed_class": false,
+        "n_rank": 3,
+        "n_t_systems": 1,
+        "order": 6,
+        "t_system_diameters": [
+          3
+        ],
+        "t_system_sizes": [
+          28
+        ]
+      },
+      {
+        "aut_classes": 14,
+        "aut_order": 24,
+        "epi_count": 336,
+        "group": "Q8",
+        "has_fixed_class": false,
+        "n_rank": 3,
+        "n_t_systems": 1,
+        "order": 8,
+        "t_system_diameters": [
+          2
+        ],
+        "t_system_sizes": [
+          14
+        ]
+      },
+      {
+        "aut_classes": 42,
+        "aut_order": 8,
+        "epi_count": 336,
+        "group": "D4",
+        "has_fixed_class": false,
+        "n_rank": 3,
+        "n_t_systems": 1,
+        "order": 8,
+        "t_system_diameters": [
+          4
+        ],
+        "t_system_sizes": [
+          42
+        ]
+      },
+      {
+        "aut_classes": 65,
+        "aut_order": 24,
+        "epi_count": 1560,
+        "group": "A4",
+        "has_fixed_class": false,
+        "n_rank": 3,
+        "n_t_systems": 1,
+        "order": 12,
+        "t_system_diameters": [
+          4
+        ],
+        "t_system_sizes": [
+          65
+        ]
+      },
+      {
+        "aut_classes": 520,
+        "aut_order": 24,
+        "epi_count": 12480,
+        "group": "2T",
+        "has_fixed_class": false,
+        "n_rank": 3,
+        "n_t_systems": 1,
+        "order": 24,
+        "t_system_diameters": [
+          5
+        ],
+        "t_system_sizes": [
+          520
+        ]
+      }
+    ]
+  },
+  "B3_heisenberg_prime_tower": {
+    "primes": [
+      {
+        "c3_orbits_free": 1,
+        "comm_Wp_Wm_zero": true,
+        "fix_C3": 0,
+        "halving_trace_defects": {
+          "2m_2": "36",
+          "2m_4": "1296",
+          "2m_6": "46656"
+        },
+        "noncentral_dirs": 3,
+        "p": 2,
+        "sl2_fp_order": 6,
+        "weil_irrep_dims": [
+          2
+        ]
+      },
+      {
+        "c3_orbits_free": 2,
+        "comm_Wp_Wm_zero": true,
+        "fix_C3": 2,
+        "halving_trace_defects": {
+          "2m_2": "0",
+          "2m_4": "0",
+          "2m_6": "0"
+        },
+        "noncentral_dirs": 8,
+        "p": 3,
+        "sl2_fp_order": 24,
+        "weil_irrep_dims": [
+          1,
+          2
+        ]
+      },
+      {
+        "c3_orbits_free": 8,
+        "comm_Wp_Wm_zero": true,
+        "fix_C3": 0,
+        "halving_trace_defects": {
+          "2m_2": "-96",
+          "2m_4": "-5760",
+          "2m_6": "-347904"
+        },
+        "noncentral_dirs": 24,
+        "p": 5,
+        "sl2_fp_order": 120,
+        "weil_irrep_dims": [
+          2,
+          3
+        ]
+      },
+      {
+        "c3_orbits_free": 16,
+        "comm_Wp_Wm_zero": true,
+        "fix_C3": 0,
+        "halving_trace_defects": {
+          "2m_2": "-288",
+          "2m_4": "-16704",
+          "2m_6": "-1123200"
+        },
+        "noncentral_dirs": 48,
+        "p": 7,
+        "sl2_fp_order": 336,
+        "weil_irrep_dims": [
+          3,
+          4
+        ]
+      },
+      {
+        "c3_orbits_free": 40,
+        "comm_Wp_Wm_zero": true,
+        "fix_C3": 0,
+        "halving_trace_defects": {
+          "2m_2": "-720",
+          "2m_4": "-46080",
+          "2m_6": "-3381120"
+        },
+        "noncentral_dirs": 120,
+        "p": 11,
+        "sl2_fp_order": 1320,
+        "weil_irrep_dims": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "arc": "ArcB_higher_rank_weaves",
+  "ast_hygiene": {
+    "bad_imports": 0,
+    "casts": 0,
+    "clean": true,
+    "complex_literals": 0,
+    "float_literals": 0
+  },
+  "firewall": "0 of 19"
+}

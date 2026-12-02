@@ -1,0 +1,744 @@
+{
+  "A1_substitutions": {
+    "ar_word_order_same_matrix_diff_complexity": true,
+    "count": 11,
+    "linear_complexity_names": [
+      "d2_Fibonacci",
+      "d2_Silver",
+      "d2_Bronze",
+      "d3_Tribonacci",
+      "d3_SilverTribo",
+      "d4_Tetranacci"
+    ],
+    "pisot_unimod_names": [
+      "d2_Fibonacci",
+      "d2_Silver",
+      "d2_Bronze",
+      "d3_Tribonacci",
+      "d3_ArnouxRauzy_alt",
+      "d3_SilverTribo",
+      "d4_Tetranacci"
+    ],
+    "rows": [
+      {
+        "charpoly": "x**2 - x - 1",
+        "complexity_stable": true,
+        "d": 2,
+        "det": -1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": true,
+        "is_pisot": true,
+        "lam1": "1.61803398875",
+        "lambda2_det": -1,
+        "lambda2_dim": 1,
+        "lambda2_rank": 1,
+        "name": "d2_Fibonacci",
+        "p_1_to_12": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.6180339887",
+        "unimodular": true
+      },
+      {
+        "charpoly": "x**2 - 2*x - 1",
+        "complexity_stable": true,
+        "d": 2,
+        "det": -1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": true,
+        "is_pisot": true,
+        "lam1": "2.41421356237",
+        "lambda2_det": -1,
+        "lambda2_dim": 1,
+        "lambda2_rank": 1,
+        "name": "d2_Silver",
+        "p_1_to_12": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.4142135624",
+        "unimodular": true
+      },
+      {
+        "charpoly": "x**2 - 3*x - 1",
+        "complexity_stable": true,
+        "d": 2,
+        "det": -1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": true,
+        "is_pisot": true,
+        "lam1": "3.30277563773",
+        "lambda2_det": -1,
+        "lambda2_dim": 1,
+        "lambda2_rank": 1,
+        "name": "d2_Bronze",
+        "p_1_to_12": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.3027756377",
+        "unimodular": true
+      },
+      {
+        "charpoly": "(x - 2)*(x + 1)",
+        "complexity_stable": true,
+        "d": 2,
+        "det": -2,
+        "irreducible": false,
+        "is_linear_dm1_k_plus_1": false,
+        "is_pisot": false,
+        "lam1": "2.0",
+        "lambda2_det": -2,
+        "lambda2_dim": 1,
+        "lambda2_rank": 1,
+        "name": "d2_PeriodDoubling",
+        "p_1_to_12": [
+          2,
+          3,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "primitive": true,
+        "roots_ge_1": 2,
+        "roots_gt_1": 1,
+        "second_mod": "1.0",
+        "unimodular": false
+      },
+      {
+        "charpoly": "x*(x - 2)",
+        "complexity_stable": true,
+        "d": 2,
+        "det": 0,
+        "irreducible": false,
+        "is_linear_dm1_k_plus_1": false,
+        "is_pisot": false,
+        "lam1": "2.0",
+        "lambda2_det": 0,
+        "lambda2_dim": 1,
+        "lambda2_rank": 0,
+        "name": "d2_ThueMorse",
+        "p_1_to_12": [
+          2,
+          4,
+          6,
+          10,
+          12,
+          16,
+          20,
+          22,
+          24,
+          28,
+          32,
+          36
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.0",
+        "unimodular": false
+      },
+      {
+        "charpoly": "x**3 - x**2 - x - 1",
+        "complexity_stable": true,
+        "d": 3,
+        "det": 1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": true,
+        "is_pisot": true,
+        "lam1": "1.83928675521",
+        "lambda2_det": 1,
+        "lambda2_dim": 3,
+        "lambda2_rank": 3,
+        "name": "d3_Tribonacci",
+        "p_1_to_12": [
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.7373527058",
+        "unimodular": true
+      },
+      {
+        "charpoly": "x**3 - x**2 - x - 1",
+        "complexity_stable": true,
+        "d": 3,
+        "det": 1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": false,
+        "is_pisot": true,
+        "lam1": "1.83928675521",
+        "lambda2_det": 1,
+        "lambda2_dim": 3,
+        "lambda2_rank": 3,
+        "name": "d3_ArnouxRauzy_alt",
+        "p_1_to_12": [
+          3,
+          5,
+          7,
+          10,
+          12,
+          14,
+          17,
+          20,
+          22,
+          24,
+          27,
+          30
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.7373527058",
+        "unimodular": true
+      },
+      {
+        "charpoly": "x**3 - 2*x**2 - x - 1",
+        "complexity_stable": true,
+        "d": 3,
+        "det": 1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": true,
+        "is_pisot": true,
+        "lam1": "2.54681827688",
+        "lambda2_det": 1,
+        "lambda2_dim": 3,
+        "lambda2_rank": 3,
+        "name": "d3_SilverTribo",
+        "p_1_to_12": [
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.6266153379",
+        "unimodular": true
+      },
+      {
+        "charpoly": "x**3 - 2*x**2 - 3*x + 1",
+        "complexity_stable": true,
+        "d": 3,
+        "det": -1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": false,
+        "is_pisot": false,
+        "lam1": "2.91222917848",
+        "lambda2_det": 1,
+        "lambda2_dim": 3,
+        "lambda2_rank": 3,
+        "name": "d3_NonPisot_Unimod",
+        "p_1_to_12": [
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          16,
+          19,
+          21,
+          23,
+          25,
+          27
+        ],
+        "primitive": true,
+        "roots_ge_1": 2,
+        "roots_gt_1": 2,
+        "second_mod": "1.198691244",
+        "unimodular": true
+      },
+      {
+        "charpoly": "x**4 - x**3 - x**2 - x - 1",
+        "complexity_stable": true,
+        "d": 4,
+        "det": -1,
+        "irreducible": true,
+        "is_linear_dm1_k_plus_1": true,
+        "is_pisot": true,
+        "lam1": "1.92756197548",
+        "lambda2_det": -1,
+        "lambda2_dim": 6,
+        "lambda2_rank": 6,
+        "name": "d4_Tetranacci",
+        "p_1_to_12": [
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          22,
+          25,
+          28,
+          31,
+          34,
+          37
+        ],
+        "primitive": true,
+        "roots_ge_1": 1,
+        "roots_gt_1": 1,
+        "second_mod": "0.8182760988",
+        "unimodular": true
+      },
+      {
+        "charpoly": "x*(x - 2)*(x**2 - 2)",
+        "complexity_stable": true,
+        "d": 4,
+        "det": 0,
+        "irreducible": false,
+        "is_linear_dm1_k_plus_1": false,
+        "is_pisot": false,
+        "lam1": "2.0",
+        "lambda2_det": 0,
+        "lambda2_dim": 6,
+        "lambda2_rank": 3,
+        "name": "d4_RudinShapiro",
+        "p_1_to_12": [
+          4,
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          72,
+          80,
+          88
+        ],
+        "primitive": true,
+        "roots_ge_1": 3,
+        "roots_gt_1": 3,
+        "second_mod": "1.414213562",
+        "unimodular": false
+      }
+    ]
+  },
+  "A2_cayley_dickson": {
+    "der_dims": [
+      0,
+      0,
+      3,
+      14,
+      14
+    ],
+    "tower": [
+      {
+        "all_kill_e0": true,
+        "all_skew_symmetric": true,
+        "alt_fail": 0,
+        "dim": 1,
+        "dim_der": 0,
+        "killing_neg_definite_compact_semisimple": false,
+        "killing_rank": 0,
+        "moufang_fail": 0,
+        "non_assoc_frac": "0",
+        "non_assoc_triples": 0,
+        "non_comm_frac": "0",
+        "non_comm_pairs": 0,
+        "total_pairs": 1,
+        "total_triples": 1,
+        "zero_divisors_2term": 0
+      },
+      {
+        "all_kill_e0": true,
+        "all_skew_symmetric": true,
+        "alt_fail": 0,
+        "dim": 2,
+        "dim_der": 0,
+        "killing_neg_definite_compact_semisimple": false,
+        "killing_rank": 0,
+        "moufang_fail": 0,
+        "non_assoc_frac": "0",
+        "non_assoc_triples": 0,
+        "non_comm_frac": "0",
+        "non_comm_pairs": 0,
+        "total_pairs": 4,
+        "total_triples": 8,
+        "zero_divisors_2term": 0
+      },
+      {
+        "all_kill_e0": true,
+        "all_skew_symmetric": true,
+        "alt_fail": 0,
+        "dim": 4,
+        "dim_der": 3,
+        "killing_neg_definite_compact_semisimple": true,
+        "killing_rank": 3,
+        "moufang_fail": 0,
+        "non_assoc_frac": "0",
+        "non_assoc_triples": 0,
+        "non_comm_frac": "3/8",
+        "non_comm_pairs": 6,
+        "total_pairs": 16,
+        "total_triples": 64,
+        "zero_divisors_2term": 0
+      },
+      {
+        "all_kill_e0": true,
+        "all_skew_symmetric": true,
+        "alt_fail": 0,
+        "dim": 8,
+        "dim_der": 14,
+        "killing_neg_definite_compact_semisimple": true,
+        "killing_rank": 14,
+        "moufang_fail": 0,
+        "non_assoc_frac": "21/64",
+        "non_assoc_triples": 168,
+        "non_comm_frac": "21/32",
+        "non_comm_pairs": 42,
+        "total_pairs": 64,
+        "total_triples": 512,
+        "zero_divisors_2term": 0
+      },
+      {
+        "all_kill_e0": true,
+        "all_skew_symmetric": true,
+        "alt_fail": 0,
+        "dim": 16,
+        "dim_der": 14,
+        "killing_neg_definite_compact_semisimple": true,
+        "killing_rank": 14,
+        "moufang_fail": 672,
+        "non_assoc_frac": "231/512",
+        "non_assoc_triples": 1848,
+        "non_comm_frac": "105/128",
+        "non_comm_pairs": 210,
+        "total_pairs": 256,
+        "total_triples": 4096,
+        "zero_divisors_2term": 168
+      }
+    ],
+    "zd_counts": [
+      0,
+      0,
+      0,
+      0,
+      168
+    ]
+  },
+  "A3_artin_braids": {
+    "braids": [
+      {
+        "braid_relations_ok": true,
+        "burau_dim": 1,
+        "coxeter_charpoly": "t + x",
+        "delta_sq_at_t_minus1_diag": 1,
+        "delta_sq_central": true,
+        "delta_sq_scalar": "t**2",
+        "garside_word_len": 1,
+        "gens_at_t_minus1": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "n": 2,
+        "squier_det": "t + 1",
+        "squier_det_at_t_minus1": 0,
+        "squier_form_invariant": true
+      },
+      {
+        "braid_relations_ok": true,
+        "burau_dim": 2,
+        "coxeter_charpoly": "t**2 + t*x + x**2",
+        "delta_sq_at_t_minus1_diag": -1,
+        "delta_sq_central": true,
+        "delta_sq_scalar": "t**3",
+        "garside_word_len": 3,
+        "gens_at_t_minus1": [
+          [
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "n": 3,
+        "squier_det": "t**2 + t + 1",
+        "squier_det_at_t_minus1": 1,
+        "squier_form_invariant": true
+      },
+      {
+        "braid_relations_ok": true,
+        "burau_dim": 3,
+        "coxeter_charpoly": "(t + x)*(t**2 + x**2)",
+        "delta_sq_at_t_minus1_diag": 1,
+        "delta_sq_central": true,
+        "delta_sq_scalar": "t**4",
+        "garside_word_len": 6,
+        "gens_at_t_minus1": [
+          [
+            [
+              1,
+              -1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "n": 4,
+        "squier_det": "(t + 1)*(t**2 + 1)",
+        "squier_det_at_t_minus1": 0,
+        "squier_form_invariant": true
+      },
+      {
+        "braid_relations_ok": true,
+        "burau_dim": 4,
+        "coxeter_charpoly": "t**4 + t**3*x + t**2*x**2 + t*x**3 + x**4",
+        "delta_sq_at_t_minus1_diag": -1,
+        "delta_sq_central": true,
+        "delta_sq_scalar": "t**5",
+        "garside_word_len": 10,
+        "gens_at_t_minus1": [
+          [
+            [
+              1,
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              -1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "n": 5,
+        "squier_det": "t**4 + t**3 + t**2 + t + 1",
+        "squier_det_at_t_minus1": 1,
+        "squier_form_invariant": true
+      }
+    ]
+  },
+  "arc": "ArcA_prematrix_foundations",
+  "ast_hygiene": {
+    "bad_imports": 0,
+    "casts": 0,
+    "clean": true,
+    "complex_literals": 0,
+    "float_literals": 0
+  },
+  "firewall": "0 of 19"
+}

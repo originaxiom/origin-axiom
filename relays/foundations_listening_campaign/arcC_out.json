@@ -1,0 +1,333 @@
+{
+  "C1_whole_weave_Xgen": {
+    "counts_by_length": {
+      "10": 99,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 6,
+      "6": 9,
+      "7": 18,
+      "8": 30,
+      "9": 56
+    },
+    "coupled_extension_graph": {
+      "adj_LR_rank": 67,
+      "adj_LR_weight": "0.0007547063973",
+      "adj_gap": "2.06795153138e-25",
+      "adj_lam1": "7.14538293788",
+      "adj_lam2": "7.14538293788",
+      "adj_top5": [
+        [
+          "LLRRLR",
+          15,
+          "0.034843807"
+        ],
+        [
+          "LLRLRR",
+          15,
+          "0.034843807"
+        ],
+        [
+          "LLLRLRR",
+          20,
+          "0.031968906"
+        ],
+        [
+          "LLLRRLR",
+          20,
+          "0.031968906"
+        ],
+        [
+          "LLRLRRR",
+          20,
+          "0.031968906"
+        ]
+      ],
+      "connected": true,
+      "label": "X_gen_L<=8_word_extension",
+      "n_edges": 194,
+      "n_nodes": 69,
+      "walk_LR_rank": 62,
+      "walk_LR_weight": "1/194",
+      "walk_lam1": "1.0",
+      "walk_lam2": "1.0",
+      "walk_pi_err_vs_deg": "0.00698491",
+      "walk_spectral_gap": "2.58493941423e-26",
+      "walk_top5": [
+        [
+          "LLLRLRR",
+          20,
+          11,
+          "11/388"
+        ],
+        [
+          "LLLRRLR",
+          20,
+          11,
+          "11/388"
+        ],
+        [
+          "LLRLRRR",
+          20,
+          11,
+          "11/388"
+        ],
+        [
+          "LLRRRLR",
+          20,
+          11,
+          "11/388"
+        ],
+        [
+          "LLRLRR",
+          15,
+          10,
+          "5/194"
+        ]
+      ]
+    },
+    "coupled_full_graph": {
+      "adj_LR_rank": 69,
+      "adj_LR_weight": "0.0004931959652",
+      "adj_gap": "2.66616722188",
+      "adj_lam1": "9.00909652678",
+      "adj_lam2": "6.3429293049",
+      "adj_top5": [
+        [
+          "LLLRRLR",
+          20,
+          "0.03445056"
+        ],
+        [
+          "LLRRRLR",
+          20,
+          "0.03445056"
+        ],
+        [
+          "LLLRLRR",
+          20,
+          "0.03445056"
+        ],
+        [
+          "LLRLRRR",
+          20,
+          "0.03445056"
+        ],
+        [
+          "LLRLRR",
+          15,
+          "0.02945783"
+        ]
+      ],
+      "connected": true,
+      "label": "X_gen_L<=8_extension_swap_isotrace",
+      "n_edges": 258,
+      "n_nodes": 69,
+      "walk_LR_rank": 67,
+      "walk_LR_weight": "1/258",
+      "walk_lam1": "1.0",
+      "walk_lam2": "0.8228790531",
+      "walk_pi_err_vs_deg": "3.51992e-13",
+      "walk_spectral_gap": "0.1771209469",
+      "walk_top5": [
+        [
+          "LLLRLRR",
+          20,
+          14,
+          "7/258"
+        ],
+        [
+          "LLLRRLR",
+          20,
+          14,
+          "7/258"
+        ],
+        [
+          "LLRLRRR",
+          20,
+          14,
+          "7/258"
+        ],
+        [
+          "LLRRRLR",
+          20,
+          14,
+          "7/258"
+        ],
+        [
+          "LLLLRRR",
+          14,
+          12,
+          "1/43"
+        ]
+      ]
+    },
+    "even_trace_count_L_le_10": 126,
+    "odd_trace_count_L_le_10": 98,
+    "signed_seeds_L_le_8_count": 7,
+    "signed_seeds_first6": [
+      {
+        "h1_torsion": 9,
+        "seed": "-(LR)^2",
+        "total_len": 4,
+        "trace": -7
+      },
+      {
+        "h1_torsion": 49,
+        "seed": "-(LR)^4",
+        "total_len": 8,
+        "trace": -47
+      },
+      {
+        "h1_torsion": 16,
+        "seed": "-(LLR)^2",
+        "total_len": 6,
+        "trace": -14
+      },
+      {
+        "h1_torsion": 16,
+        "seed": "-(LRR)^2",
+        "total_len": 6,
+        "trace": -14
+      },
+      {
+        "h1_torsion": 25,
+        "seed": "-(LLLR)^2",
+        "total_len": 8,
+        "trace": -23
+      },
+      {
+        "h1_torsion": 25,
+        "seed": "-(LRRR)^2",
+        "total_len": 8,
+        "trace": -23
+      }
+    ],
+    "total_classes_L_le_10": 224
+  },
+  "C2_pf5_self_consistency": {
+    "replicator_fixed_points": [
+      {
+        "fixed_points_by_support_size": {
+          "2": 1
+        },
+        "graph": "K2_pure_mirror_swap",
+        "n_vertices": 2,
+        "stable_fixed_points_by_support_size": {
+          "2": 1
+        },
+        "total_stable_fps": 1,
+        "total_subset_fps": 1
+      },
+      {
+        "fixed_points_by_support_size": {
+          "1": 2,
+          "2": 1
+        },
+        "graph": "K2_self_reinforced_FK16",
+        "n_vertices": 2,
+        "stable_fixed_points_by_support_size": {
+          "1": 2
+        },
+        "total_stable_fps": 2,
+        "total_subset_fps": 3
+      },
+      {
+        "fixed_points_by_support_size": {
+          "2": 3,
+          "3": 1
+        },
+        "graph": "K3_three_parities_pure",
+        "n_vertices": 3,
+        "stable_fixed_points_by_support_size": {
+          "3": 1
+        },
+        "total_stable_fps": 1,
+        "total_subset_fps": 4
+      },
+      {
+        "fixed_points_by_support_size": {
+          "1": 3,
+          "2": 3,
+          "3": 1
+        },
+        "graph": "K3_self_reinforced",
+        "n_vertices": 3,
+        "stable_fixed_points_by_support_size": {
+          "1": 3
+        },
+        "total_stable_fps": 3,
+        "total_subset_fps": 7
+      },
+      {
+        "fixed_points_by_support_size": {
+          "2": 4,
+          "4": 1
+        },
+        "graph": "C4_cycle",
+        "n_vertices": 4,
+        "stable_fixed_points_by_support_size": {},
+        "total_stable_fps": 0,
+        "total_subset_fps": 5
+      },
+      {
+        "fixed_points_by_support_size": {
+          "2": 6,
+          "3": 4,
+          "4": 1
+        },
+        "graph": "K4_A4_orbit_pure",
+        "n_vertices": 4,
+        "stable_fixed_points_by_support_size": {
+          "4": 1
+        },
+        "total_stable_fps": 1,
+        "total_subset_fps": 11
+      }
+    ],
+    "s3_distinct_conjugacy_orbits_of_fps": 4,
+    "s3_distinct_pf5_fixed_points": 6,
+    "s3_subgroup_projector_fixed_points": [
+      {
+        "is_ortho_projector": true,
+        "is_pf5_fixed_point": true,
+        "order": 1
+      },
+      {
+        "is_ortho_projector": true,
+        "is_pf5_fixed_point": true,
+        "order": 2
+      },
+      {
+        "is_ortho_projector": true,
+        "is_pf5_fixed_point": true,
+        "order": 2
+      },
+      {
+        "is_ortho_projector": true,
+        "is_pf5_fixed_point": true,
+        "order": 3
+      },
+      {
+        "is_ortho_projector": true,
+        "is_pf5_fixed_point": true,
+        "order": 2
+      },
+      {
+        "is_ortho_projector": true,
+        "is_pf5_fixed_point": true,
+        "order": 6
+      }
+    ]
+  },
+  "arc": "ArcC_whole_weave_pf5",
+  "ast_hygiene": {
+    "bad_imports": 0,
+    "casts": 0,
+    "clean": true,
+    "complex_literals": 0,
+    "float_literals": 0
+  },
+  "firewall": "0 of 19"
+}

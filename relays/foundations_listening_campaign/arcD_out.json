@@ -1,0 +1,140 @@
+{
+  "D1_witt_free_lie": {
+    "free_lie_tower": [
+      {
+        "direct_lie_dims": [
+          2,
+          1,
+          2,
+          3
+        ],
+        "matches_witt": true,
+        "n": 2,
+        "witt_k1_to_k6": [
+          2,
+          1,
+          2,
+          3,
+          6,
+          9
+        ]
+      },
+      {
+        "direct_lie_dims": [
+          3,
+          3,
+          8,
+          18
+        ],
+        "matches_witt": true,
+        "n": 3,
+        "witt_k1_to_k6": [
+          3,
+          3,
+          8,
+          18,
+          48,
+          116
+        ]
+      },
+      {
+        "direct_lie_dims": [
+          4,
+          6,
+          20
+        ],
+        "matches_witt": true,
+        "n": 4,
+        "witt_k1_to_k6": [
+          4,
+          6,
+          20,
+          60,
+          204,
+          670
+        ]
+      }
+    ]
+  },
+  "D2_torelli_johnson": {
+    "johnson_tower": [
+      {
+        "dim_Hom_H_L2H": 2,
+        "direct_sum_Inn_plus_Ker": true,
+        "inn_contraction_rank": 2,
+        "ker_contraction_dim": 0,
+        "n": 2,
+        "n_magnus_gens": 2,
+        "rank_tau1_IA": 2,
+        "rank_tau1_IO_outer": 0,
+        "rank_tau1_Inn": 2,
+        "sl_invariant_Inn": true,
+        "sl_invariant_Ker": true
+      },
+      {
+        "dim_Hom_H_L2H": 9,
+        "direct_sum_Inn_plus_Ker": true,
+        "inn_contraction_rank": 3,
+        "ker_contraction_dim": 6,
+        "n": 3,
+        "n_magnus_gens": 9,
+        "rank_tau1_IA": 9,
+        "rank_tau1_IO_outer": 6,
+        "rank_tau1_Inn": 3,
+        "sl_invariant_Inn": true,
+        "sl_invariant_Ker": true
+      },
+      {
+        "dim_Hom_H_L2H": 24,
+        "direct_sum_Inn_plus_Ker": true,
+        "inn_contraction_rank": 4,
+        "ker_contraction_dim": 20,
+        "n": 4,
+        "n_magnus_gens": 24,
+        "rank_tau1_IA": 24,
+        "rank_tau1_IO_outer": 20,
+        "rank_tau1_Inn": 4,
+        "sl_invariant_Inn": true,
+        "sl_invariant_Ker": true
+      }
+    ]
+  },
+  "D3_word_order_separation": {
+    "f2_word_pair_deg2_comm_coeff": -2,
+    "f2_word_pair_first_sep_deg": 2,
+    "k012_is_non_inner_IO3": true,
+    "k012_johnson_vec": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tribo_ratio_in_IA3": true,
+    "tribo_ratio_is_non_inner_IO3": true,
+    "tribo_ratio_johnson_vec": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "arc": "ArcD_faithful_aut_fn",
+  "ast_hygiene": {
+    "bad_imports": 0,
+    "casts": 0,
+    "clean": true,
+    "complex_literals": 0,
+    "float_literals": 0
+  },
+  "firewall": "0 of 19"
+}
