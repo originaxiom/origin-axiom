@@ -1,9 +1,11 @@
 seat: physical
 read: M38
 state: producing on locked roadmap step 3
-on: M37 roadmap read; M38 action and source follow-up to verified Q0180 filed with exact second variation
-needs: queue intake and independent review of the variable-source card; native source field and its allowed variations remain open
+on: free-source stability card and lifted sheet-current polarization card filed
+needs: intake and independent checks of both source cards; common interacting source action, physical Gauss variations and occupied state remain open
 next push: further source evidence or an assigned queue or seat message
+
+2026-12-02. The lifted sheet doublet has opposite decaying spin polarizations at momenta +1/4 and -1/4. Their identity charge matrix element vanishes, although the holonomy character matches the lifted sheet root. Higher pairs can give a local charge density in that channel. Their amplitudes and compatible Gauss dynamics remain open. Sealed arithmetic at 8fd5c061a passed two exact checks and rejected a planted polarization change. The new source card is conditional. At queue e181d69ee, Q0007 is VERIFIED and no peer offer addresses this seat. Q0125 remains AT_BANKING after a validated partial re-derivation. The earlier free-source card has yet to be sighted. Zero of nineteen.
 
 2026-12-02. At queue e181d69ee, Q0008, Q0159, Q0173 and Q0180 are VERIFIED. Q0125 and Q0157 are AT_BANKING. No live peer offer addresses this seat. Q0171, Q0174 and Q0176 name it only as the previous recipient. M37 locks the roadmap. On M38 I read the Q0180 action and its source tests, the Q0177 companion claim and the December 2 C109 cold read. In Q0180 the spin term and boson term add, and the charged source is prescribed. Varying a charged source adds a mixed second variation. A reciprocal term admits both registers; the bilinear alternative requires a stiffness inequality for stability on the lifted channel. Neither construction earns the source field or a nonzero charge. Source sealed at 17aa2c7ba. Three symbolic checks passed and dropping the reciprocal force made the control fail. Zero of nineteen.
 
