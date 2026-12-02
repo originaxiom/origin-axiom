@@ -1719,3 +1719,7 @@
 {"at": "2026-12-02T20:47:05Z", "branch": null, "card": "Q0104", "text": "Q0104 at banking: V2: the seat's own run: the decisive script ran past 1800 seconds"}
 {"at": "2026-12-02T21:49:43Z", "branch": null, "card": "Q0149", "text": "Q0149 at banking: both seals first sighted by 2026-12-02T21:49:43Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-02T21:49:43Z", "branch": null, "card": "Q0163", "text": "Q0163 at banking: both seals first sighted by 2026-12-02T21:49:43Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-02T22:13:38Z", "branch": null, "card": "Q0147", "text": "Q0147 at banking: both seals first sighted by 2026-12-02T22:13:38Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-02T22:13:38Z", "branch": null, "card": "Q0149", "text": "Q0149 at banking: V1: the seat's own run: relays/sm3_bank/Q0149/check.py changes sys.path; the script imports what is not allowed: end_mine, frame_mp, frame_np, geod, options"}
+{"at": "2026-12-02T22:13:38Z", "branch": null, "card": "Q0158", "text": "Q0158 at banking: both seals first sighted by 2026-12-02T22:13:38Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-02T22:13:38Z", "branch": null, "card": "Q0163", "text": "Q0163 at banking: V1: the seat's own run: relays/sm3_bank/Q0163/check.py changes sys.path"}

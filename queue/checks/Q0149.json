@@ -179,19 +179,71 @@
  "banking": {
   "V1": {
    "ok": false,
-   "verdict": null,
+   "verdict": "RETURN",
    "reasons": [
-    "no verdict opened yet"
+    "the seat's own run: relays/sm3_bank/Q0149/check.py changes sys.path; the script imports what is not allowed: end_mine, frame_mp, frame_np, geod, options"
    ],
-   "rerun": null
+   "rerun": {
+    "status": "RETURNED_AT_INTAKE",
+    "reasons": [
+     "relays/sm3_bank/Q0149/check.py changes sys.path",
+     "the script imports what is not allowed: end_mine, frame_mp, frame_np, geod, options"
+    ],
+    "commit": "ea16aedd1eb4073b42bd140467c0c2003e040eb7",
+    "guard": null,
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": []
+   },
+   "key": [
+    "490a720e7128e24782e54b110435da8bea4de1d4",
+    "f15249bb4ba82b5ec54d0ec07a62a28ebad28214",
+    "0eb0990c2069de0353b4416c2c0b3a884c322e0f",
+    "2026-12-02T02:30:49Z",
+    "sandbox",
+    null
+   ]
   },
   "V2": {
-   "ok": false,
-   "verdict": null,
-   "reasons": [
-    "no verdict opened yet"
-   ],
-   "rerun": null
+   "ok": true,
+   "verdict": "RETURN",
+   "reasons": [],
+   "rerun": {
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "4fe197248e28f748da36d0a3e2f9c0485df6b82b",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/usr/local/share/vcpkg\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/share\", \"/usr/lib/jvm\", \"/var/crash\", \"/var/tmp\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/tmp\", \"/opt\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\", \"/dev/mqueue\", \"/dev/shm\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 573.1,
+    "output_sha256": "bb5b07ad1bdb7c94",
+    "decisive": {
+     "lines": 5,
+     "sha256": "faaa52a1b4dbfeff"
+    },
+    "control_exit": 1
+   },
+   "key": [
+    "1b9440af513d6480069af56650b33fe0ecd29758",
+    "6fbddc4f73f4d7204a54df15f475ba9a085fe448",
+    "95a25aa1f78a32027fab2e02845088695b2eaa64",
+    "2026-12-02T21:49:43Z",
+    "sandbox",
+    null
+   ]
   }
  }
 }
