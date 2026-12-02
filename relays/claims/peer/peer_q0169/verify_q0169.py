@@ -739,8 +739,9 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
     d4_first = sorted(nm for v, nm in d4_pt_kept if v == d4_vals[0])
     ch_roots = [abs(rt) for rt in mp.polyroots([1, -1, -1, -1, 1])]
     phi_sq = (mp.mpf(3) + mp.sqrt(5)) / 2
+    lit_min = min(max(ch_roots), phi_sq)
     d4_dropped_lit = d4_first == [m004_name]
-    d4_kept_lit = d4_dropped_lit and (max(ch_roots) > phi_sq) is False and False
+    d4_kept_lit = d4_dropped_lit and (phi_sq < lit_min)
 
     # D5 live full length-12 Cayley BFS + completeness check + dynamic ranking over D4 orientable S03 domain:
     d5_bfs = enumerate_d5_words_live()
