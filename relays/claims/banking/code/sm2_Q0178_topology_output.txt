@@ -1,0 +1,8 @@
+m004: alpha (0, 1), (alpha(mer), alpha(lon)) (1, 0); Delta [1, -3, 1] (symmetric True, exact division True), |Delta(-1)| 5, Mahler 2.618033988749895; levels span 2, endpoint counts (1, 1), fibred True, genus 1; surjections onto D_5, 2T, 2O, 2I: [20, 48, 0, 0]; 2T longitude orders [2]
+m015: alpha (-1, 0), (alpha(mer), alpha(lon)) (1, 2); Delta [2, -3, 2] (symmetric True, exact division True), |Delta(-1)| 7, Mahler 2.0; levels span 2, endpoint counts (2, 2), fibred False, genus -1; surjections onto D_5, 2T, 2O, 2I: [0, 0, 0, 240]; 2T longitude orders []
+s447: alpha (9, -2), (alpha(mer), alpha(lon)) (11, 13); Delta [1, -1, 1, -1, 1, -1, 1, -1, 0, 1, 0, -1, 1, -1, 1, -1, 1, -1, 1] (symmetric True, exact division True), |Delta(-1)| 15, Mahler 1.447258819735331; levels span 18, endpoint counts (1, 1), fibred True, genus 9; surjections onto D_5, 2T, 2O, 2I: [20, 48, 144, 240]; 2T longitude orders [1]
+DECISIVE: inputs pinned: True; Mahler measures s447 < m015 < m004 = 1.447258819735331, 2, phi^2: True; m015's |Delta(-1)| = 7 with leading coefficient 2: True
+DECISIVE: by Brown's criterion m015 is not fibred (endpoint counts (2, 2)), s447 fibres with genus 9 and m004 with genus 1: True
+DECISIVE: m015 has no surjection onto D_5, 2T or 2O, while m004 and s447 surject onto D_5: True; s447's peripheral winding is (11, 13), and the homological longitude's 2T holonomy has order 2 on m004 and 1 on s447: True
+NOT RECOMPUTED: the parabolic SL(2, F_25) surjections and Q0008's two-register E_8 peripheral spectra and boundary domains
+RESULT: RETURN: the topology and finite-group parts reproduce; the E_8 register parts are not recomputed here
