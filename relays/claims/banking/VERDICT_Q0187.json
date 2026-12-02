@@ -1,0 +1,22 @@
+{
+ "card": "Q0187",
+ "card_commit": "d65679aa4242a9a3cf02a60270bb30a0625364df",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: one stated identity is false as written. The card extends its Level-30 halving to P^1(F_2) x O_81 x Leg(5) \"via |Fix_{O_81}(g)| = |Fix_{Q_6}(g)| over G_4\". Over G_4 = <C_tr, sigma_tr> on O_81 (order 1944, this seat's enumeration), the two counts agree at 1836 elements and differ at 108, the identity among them (648 against 6); at k = 3 they differ at 12 of 216. What does hold is the character-defect statement: chi_Vnew(g)(1 - rho(g)) = 0 at all 216 and all 1944 elements (chi = |Fix_O| - |Fix_Q6|, rho well defined), so the counts agree wherever rho(g) != 1; reading the card's equality that way is this seat's reading, not the card's, and P^1(F_2) x O_81 x Leg(5) is not computed here. To meet it: restate the ground (over g with rho(g) != 1, or as the character defect), or compute the P^1(F_2) x O_81 bundle and drop the \"via\". Everything else this seat computed holds under its own code (its Q0017 code, extended). B1: on Q_6, O_27, O_81 and O_27^(3,3,12) x Leg(5) the charged unpaired part is (y^2 - 6y + 4)^2 (y^2 + 6y + 4)^2 and the neutral leftover (y^2 - 20)^2 (y^2 - 8)^2; nothing is unpaired on O_27^(3,3,15) or P^1(F_2) x O_27; Delta_{2m} from the exact sector polynomials is 0, -1152, -48384, -1603584 on Q_6 x Leg(5) for 2m = 2..8, matched on O_27 and O_27^(3,3,12) and, for 2m = 2..6, on O_81; [W_+, W_-] = 0 on all six bundles. B2 (exact): [W_L, W_R] = 0; i(W_L - W_R) is sqrt3 phi^2 sigma_y on E_{phi^2} and sqrt3 phi^-2 sigma_y on E_{phi^-2}, both in the card's tau_mir basis. B3: the three wall reflections are tau_mir and its two C_3-conjugates, and each commutes with W_{6,om}; the Siegel map's E_{phi^2} projection has gold_frac below 1e-40 at omega_+ (||Phi(omega_+)||^2 = 0.3632875795), I_6^gold = 11/90 to 1e-35 at i, exp(5 pi i/12) and 1/2 + 3.380451106 i, is fixed by each wall's Leg(5) matrix at points on all three walls, sits at azimuth -60 degrees on Re tau = 1/2, and has I_6^gold = 1/10 on Re tau = 0 at y = 1.294560810404; the full 6D I6 on Re tau = 1/2 is 0.031 to 0.086. Equivariance holds below 1e-35 for both maps. I4_Siegel is stationary on Re tau = 1/2 at y* = 2.272675592859 with value 0.1719481244, I6_Siegel on Re tau = 0 at 2.305223081019 with value 0.0304118994, both strict 2D minima (I_xx and I_yy positive) with the card's opposite-line signs. Disclosed: this y* is 2.3052230810 to ten places, against the card's 2.3052230811. B4: psi_5, the rational I_4/I_6 values at omega_+ and i, the 0 : 0 : 4/5 : 1/5 split and V_wp(omega_+) hold. Not computed: the 5/5 planted controls and the cusp asymptotes. The control drops the Legendre signs and every B1 defect moves: exit 1. The run takes about 3 minutes.",
+ "script": {
+  "path": "relays/claims/banking/q0187_own.py",
+  "sha256": "ff6016bfb6fec052",
+  "run_as": "python3 relays/claims/banking/q0187_own.py",
+  "control": "python3 relays/claims/banking/q0187_own.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "825d199b17e837b9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
