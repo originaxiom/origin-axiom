@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M117
-state: M116 sent (one patch on 3208920b1); M115 landed; M117 under way (a seat's split settles itself RETURNED after 6 hours)
-on: M116: docs/views/BANKED_BY_JOINT.md, every VERIFIED card under each joint or row it names, none and unread apart, a refile listed once with its chain; pinned to the queue's commit it names so views-generated's answer does not move with the queue; an advisory line, in the round's report and views-generated's sentence, naming the banked cards the count's draft does not cite (today Q0167, Q0175, Q0180)
-needs: main's word on the pin: drop --as-pinned from views-generated if a view behind the queue should refuse (the README says why it does not)
-next push: M117's patch
+state: M116 and M117 sent (each one patch on 3208920b1, independent of each other); M115 landed
+on: M117: a seat's SPLIT card that queue/SETTLEMENTS.json names in no entry is moved RETURNED by the runner 6 hours after its split, its note quoting the verdict that does not accept (a RETURN before a REFUSE); main's entry first wins, a refused entry holds the rule back and is named, main's own splits never move by it; the schema lets the runner return a seat's split and nothing more; today Q0155 and Q0178 are named in main's file, so the rule leaves them
+needs: main's word on M116's pin (drop --as-pinned from views-generated if a view behind the queue should refuse)
+next push: the next of main's messages
 
 # cld-advisor — status
 
