@@ -8,7 +8,7 @@
  },
  "series": [
   {
-   "name": "(0,0,0), 2-dimensional layer",
+   "name": "(0,0,0), 2-dimensional layer, odd N",
    "points": [
     [
      3,
@@ -45,8 +45,12 @@
    ]
   },
   {
-   "name": "(0,0,0), 3-dimensional layer",
+   "name": "(0,0,0), 3-dimensional layer, odd N",
    "points": [
+    [
+     3,
+     216
+    ],
     [
      5,
      600
@@ -78,7 +82,7 @@
    ]
   },
   {
-   "name": "(2,2,2), middle split",
+   "name": "(2,2,2), middle split, odd N",
    "points": [
     [
      3,
@@ -113,12 +117,58 @@
      2448
     ]
    ]
+  },
+  {
+   "name": "(2,2,2), middle split, larger layer, even N",
+   "points": [
+    [
+     4,
+     96
+    ],
+    [
+     6,
+     288
+    ],
+    [
+     8,
+     768
+    ],
+    [
+     10,
+     1440
+    ],
+    [
+     12,
+     2304
+    ],
+    [
+     14,
+     4032
+    ]
+   ]
+  },
+  {
+   "name": "(0,0,0), even N, isotypic layer, 3-dimensional simple",
+   "points": [
+    [
+     6,
+     54
+    ],
+    [
+     10,
+     150
+    ],
+    [
+     14,
+     294
+    ]
+   ]
   }
  ],
  "source": {
-  "seat": "chat1",
-  "script": "relays/chat1_2026-12-02_chv3b/chv3b_listen.py",
+  "seat": "fam1-v1-unset-03",
+  "script": "relays/chat1_2026-12-02_chv3b/chv3b_plate_make.py",
   "report": "relays/CHAT1_TO_CC_2026-12-02_A127_CHV3B.md"
  },
- "note": "Finite groups only; layers whose group is infinite are left out."
+ "note": "Finite groups only. At N = 3 the 3-dimensional layer is the whole representation of the irreducible weight. Layers whose group is infinite are left out."
 }
