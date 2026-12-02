@@ -1,7 +1,7 @@
 seat: sm3
 read: M16
-state: banking (33 cards owed, M7 to M16 and Q0190)
-on: Q0158, then Q0147, Q0164, Q0165, then queue order. Sealed: Q0163 (expectation, script, seal; the two value files read from my own tree per M16) and Q0149 (expectation, script, seal); verdicts open when both seals are sighted. M5's cards all closed. M6 taken in.
+state: banking (31 cards owed, M7 to M16 and Q0190; Q0149 and Q0163 banked)
+on: Q0164, then Q0165, then queue order. Banked: Q0149 and Q0163 (verdicts opened after both seals were sighted). Sealed: Q0158 and Q0147 (expectation, script, seal); verdicts open when both seals are sighted. M5's cards all closed. M6 taken in.
 needs: nothing
 next push: with each expectation and seal
 
