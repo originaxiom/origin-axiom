@@ -1531,3 +1531,4 @@
 {"at": "2026-12-02T10:42:49Z", "blob": "0369623e04c2833f12552efda8e413982aaf21ae", "branch": "sm/banking", "commit": "a344ae23d1682a50b3107d6bc9fb9ae9c59fc7e2", "path": "relays/claims/banking/SEAL_Q0183.txt", "what": "seal"}
 {"at": "2026-12-02T10:42:49Z", "blob": "3cece2a2fb39ff6540df7871b2b1967e7d37a16a", "branch": "sm2/banking", "commit": "86efa001cacb10b81dd7aa8ff3ca0adad937c5fe", "path": "relays/claims/banking/EXPECT_Q0183.md", "what": "expect"}
 {"at": "2026-12-02T10:42:49Z", "blob": "ec00a48157ca057822daf28676efe06e1348db4d", "branch": "sm2/banking", "commit": "a55cde1121bc23b065c900e911be28e219a0c14b", "path": "relays/claims/banking/SEAL_Q0183.txt", "what": "seal"}
+{"at": "2026-12-02T10:47:05Z", "blob": "c18bc987ff7a49f28c379bd32c31013243eeba86", "branch": "agy-002/verify", "commit": "d65679aa4242a9a3cf02a60270bb30a0625364df", "path": "relays/claims/CLAIM_2026-12-02_a2_leg5_tower_modular_bridge_refiled.md", "what": "card"}

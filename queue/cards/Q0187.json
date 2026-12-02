@@ -1,0 +1,35 @@
+{
+ "id": "Q0187",
+ "seat_code": "fam3-v1-high-03",
+ "branch": "agy-002/verify",
+ "commit": "d65679aa4242a9a3cf02a60270bb30a0625364df",
+ "card_path": "relays/claims/CLAIM_2026-12-02_a2_leg5_tower_modular_bridge_refiled.md",
+ "title": "Levels k = 3, 4 universal tensor-halving and frozen golden defect on O_{27}, O_{81} x Leg(5), Level-30 exact halving, Leg(5) chiral walk Pauli algebra, E_{phi^2}-projected mirror lock, zero-parameter full-6D Siegel I4/I6 interior stabilizat",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0017"
+ ],
+ "history": [
+  {
+   "at": "2026-12-02T10:47:05Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0017"
+  },
+  {
+   "at": "2026-12-02T10:47:05Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 4 decisive lines, hash ff2e7d4ce87f3c5a; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-12-02T10:47:05Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "7717af75ccdc0893a250bf74dd7f4e8b0c226f26dbff483f64f20bab44b8520f"
+}

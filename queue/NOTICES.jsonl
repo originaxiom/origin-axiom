@@ -1629,3 +1629,7 @@
 {"at": "2026-12-02T10:14:16Z", "branch": null, "card": "Q0183", "text": "Q0183 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-02T10:42:49Z", "branch": null, "card": "Q0183", "text": "Q0183 at banking: both seals first sighted by 2026-12-02T10:42:49Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-02T10:42:49Z", "branch": null, "card": "Q0017", "text": "Q0017 RETURNED (settled by main in queue/SETTLEMENTS.json at b7d27cd1e)"}
+{"at": "2026-12-02T10:47:05Z", "branch": null, "card": "Q0187", "text": "Q0187: origin/agy-002/verify relays/claims/CLAIM_2026-12-02_a2_leg5_tower_modular_bridge_refiled.md (found on its branch; refiles Q0017)"}
+{"at": "2026-12-02T10:47:05Z", "branch": null, "card": "Q0017", "text": "Q0017 is refiled by Q0187, and is not taken further"}
+{"at": "2026-12-02T10:47:05Z", "branch": null, "card": "Q0187", "text": "Q0187 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T10:47:05Z", "branch": null, "card": "Q0187", "text": "Q0187 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
