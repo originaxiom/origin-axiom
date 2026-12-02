@@ -1557,3 +1557,4 @@
 {"at": "2026-12-02T12:14:55Z", "blob": "5517b3ae4957243b8afd69221e18b66296e266c1", "branch": "sm/banking", "commit": "b7eff65ecd7ed02eabbcd5977ed5b5f61aa7d6e6", "path": "relays/claims/banking/VERDICT_Q0185.json", "what": "verdict"}
 {"at": "2026-12-02T12:14:55Z", "blob": "501bcb715f27559addde1eade0d3dc3159d16bc7", "branch": "sm2/banking", "commit": "89aadc86a56922363dd412ac892d0e952c2781ae", "path": "relays/claims/banking/VERDICT_Q0185.json", "what": "verdict"}
 {"at": "2026-12-02T12:14:55Z", "blob": "1ef78f6b3d3f7674a65e69a8632c7edf6084a992", "branch": "sm/banking", "commit": "8efdbe98e8adc650897b37211cb66eb69c3bb63a", "path": "relays/claims/banking/SEAL_Q0186.txt", "what": "seal"}
+{"at": "2026-12-02T12:28:41Z", "blob": "3dbb715d7e9dd85bca3f3d9e0e8e720a754282f1", "branch": "sm2/banking", "commit": "6a13dc718496ce188c3b1cbdec1b83fd6cc5dcbc", "path": "relays/claims/banking/EXPECT_Q0187.md", "what": "expect"}
