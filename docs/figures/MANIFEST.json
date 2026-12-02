@@ -71,14 +71,50 @@
    "plate": "heard-ledger-by-wall-reading",
    "sources": {
     "ledger": {
-     "commit": "d3e7117b22b74b13eca3d8c1fc42f29ff9be598d",
+     "commit": "82f907bc0b48e361e5b7a84fb37533cf9da9b190",
      "file": "docs/HEARD_LEDGER.md",
-     "sha256": "31a388531a57c7f89bbab94e1b72ab28036ed357124bd252515948fa2d098900"
+     "sha256": "b2a0746596ac1604e39717c13b40767df04ac08331ab5eabbf0370b0c901371f"
     }
    },
    "spec": "docs/figures/heard-ledger-by-wall-reading.plate.json",
    "svg": "docs/figures/heard-ledger-by-wall-reading.svg",
    "title": "The heard ledger: its lines by wall reading"
+  },
+  {
+   "data": "docs/figures/listening-33/figures/leaves-mean-exponent.data.json",
+   "heard": [
+    "H46",
+    "H47"
+   ],
+   "line": "the leaves",
+   "owner": "docs/figures/listening-33",
+   "plate": "leaves-mean-exponent",
+   "source": {
+    "commit": "a7df9bf4c388663dbbce40207333f022982eca75",
+    "file": "docs/figures/listening-33/lyapunov_run.json",
+    "sha256": "ddb934910006cbb05b4419427dd0cc454ee72da902a1e3aa3583517af9488774"
+   },
+   "spec": "docs/figures/listening-33/leaves-mean-exponent.plate.json",
+   "svg": "docs/figures/listening-33/figures/leaves-mean-exponent.svg",
+   "title": "R o L on the SU(2) leaves: the mean finite-time Lyapunov exponent"
+  },
+  {
+   "data": "docs/figures/listening-33/figures/leaves-share-chaotic.data.json",
+   "heard": [
+    "H46",
+    "H47"
+   ],
+   "line": "the leaves",
+   "owner": "docs/figures/listening-33",
+   "plate": "leaves-share-chaotic",
+   "source": {
+    "commit": "a7df9bf4c388663dbbce40207333f022982eca75",
+    "file": "docs/figures/listening-33/lyapunov_run.json",
+    "sha256": "ddb934910006cbb05b4419427dd0cc454ee72da902a1e3aa3583517af9488774"
+   },
+   "spec": "docs/figures/listening-33/leaves-share-chaotic.plate.json",
+   "svg": "docs/figures/listening-33/figures/leaves-share-chaotic.svg",
+   "title": "R o L on the SU(2) leaves: the share of orbits that separate"
   },
   {
    "data": "docs/figures/weave-frontier-gap.data.json",

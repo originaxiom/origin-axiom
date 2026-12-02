@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 509" width="100%" role="img" aria-label="R o L on the SU(2) leaves: the share of orbits that separate">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="509" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">R o L on the SU(2) leaves: the share of orbits that separate</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0</text>
+<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">0.2</text>
+<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">0.4</text>
+<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">0.6</text>
+<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">0.8</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">1</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">-2</text>
+<line x1="231.00" x2="231.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="231.00" y="388" font-size="12" text-anchor="middle" class="m">-1</text>
+<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">0</text>
+<line x1="541.00" x2="541.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="541.00" y="388" font-size="12" text-anchor="middle" class="m">1</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">2</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">leaf kappa = tr[a,b]</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">share of orbits with exponent &gt; 0.02</text>
+<path d="M79.10 368.00 L82.20 368.00 L85.30 368.00 L88.40 368.00 L91.50 368.00 L94.60 368.00 L97.70 368.00 L100.80 368.00 L103.90 368.00 L107.00 368.00 L110.10 368.00 L113.20 368.00 L116.30 368.00 L119.40 368.00 L122.50 368.00 L125.60 368.00 L128.70 368.00 L131.80 368.00 L134.90 368.00 L138.00 368.00 L141.10 368.00 L144.20 368.00 L147.30 368.00 L150.40 368.00 L153.50 368.00 L156.60 368.00 L159.70 368.00 L162.80 368.00 L165.90 368.00 L169.00 368.00 L172.10 368.00 L175.20 368.00 L178.30 367.24 L181.40 368.00 L184.50 366.48 L187.60 365.72 L190.70 367.24 L193.80 366.48 L196.90 366.48 L200.00 363.44 L203.10 364.96 L206.20 364.96 L209.30 362.68 L212.40 359.64 L215.50 360.40 L218.60 355.08 L221.70 358.88 L224.80 356.60 L227.90 347.48 L231.00 346.72 L234.10 341.40 L237.20 343.68 L240.30 342.16 L243.40 336.08 L246.50 330.00 L249.60 324.68 L252.70 313.28 L255.80 313.28 L258.90 311.76 L262.00 299.60 L265.10 294.28 L268.20 297.32 L271.30 292.00 L274.40 283.64 L277.50 290.48 L280.60 280.60 L283.70 279.84 L286.80 262.36 L289.90 261.60 L293.00 260.08 L296.10 245.64 L299.20 221.32 L302.30 222.84 L305.40 226.64 L308.50 203.84 L311.60 209.16 L314.70 199.28 L317.80 208.40 L320.90 206.88 L324.00 205.36 L327.10 202.32 L330.20 174.96 L333.30 177.24 L336.40 189.40 L339.50 170.40 L342.60 175.72 L345.70 166.60 L348.80 160.52 L351.90 171.92 L355.00 149.12 L358.10 158.24 L361.20 154.44 L364.30 143.80 L367.40 136.96 L370.50 136.96 L373.60 133.16 L376.70 113.40 L379.80 93.64 L382.90 92.12 L386.00 84.52 L389.10 80.72 L392.20 86.04 L395.30 91.36 L398.40 79.20 L401.50 86.80 L404.60 79.96 L407.70 78.44 L410.80 80.72 L413.90 76.92 L417.00 85.28 L420.10 84.52 L423.20 86.04 L426.30 78.44 L429.40 69.32 L432.50 73.12 L435.60 69.32 L438.70 68.56 L441.80 75.40 L444.90 82.24 L448.00 77.68 L451.10 77.68 L454.20 77.68 L457.30 75.40 L460.40 64.00 L463.50 64.00 L466.60 64.00 L469.70 64.76 L472.80 65.52 L475.90 66.28 L479.00 66.28 L482.10 66.28 L485.20 69.32 L488.30 67.04 L491.40 67.04 L494.50 67.80 L497.60 67.80 L500.70 67.04 L503.80 67.80 L506.90 67.04 L510.00 65.52 L513.10 64.76 L516.20 64.76 L519.30 64.00 L522.40 64.76 L525.50 64.00 L528.60 64.00 L531.70 64.00 L534.80 64.00 L537.90 64.00 L541.00 64.00 L544.10 64.00 L547.20 65.52 L550.30 64.76 L553.40 64.00 L556.50 64.00 L559.60 64.00 L562.70 64.00 L565.80 64.00 L568.90 64.00 L572.00 64.00 L575.10 64.00 L578.20 64.00 L581.30 64.00 L584.40 64.00 L587.50 64.00 L590.60 64.00 L593.70 64.00 L596.80 64.00 L599.90 64.00 L603.00 64.00 L606.10 64.00 L609.20 64.00 L612.30 64.00 L615.40 64.00 L618.50 64.00 L621.60 64.00 L624.70 64.00 L627.80 64.00 L630.90 64.00 L634.00 64.00 L637.10 64.00 L640.20 64.00 L643.30 64.00 L646.40 64.00 L649.50 64.00 L652.60 64.00 L655.70 64.00 L658.80 64.00 L661.90 64.00 L665.00 64.00 L668.10 64.00 L671.20 64.00 L674.30 64.00 L677.40 64.00 L680.50 64.00 L683.60 64.00 L686.70 64.00 L689.80 64.00 L692.90 64.00" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="79.10" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="82.20" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="85.30" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="88.40" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="91.50" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="94.60" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="97.70" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="100.80" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="103.90" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="107.00" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="110.10" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="113.20" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="116.30" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="119.40" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="122.50" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="125.60" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="128.70" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="131.80" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="134.90" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="138.00" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="141.10" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="144.20" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="147.30" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="150.40" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="153.50" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="156.60" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="159.70" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="162.80" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="165.90" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="169.00" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="172.10" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="175.20" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="178.30" cy="367.24" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="181.40" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="184.50" cy="366.48" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="187.60" cy="365.72" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="190.70" cy="367.24" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="193.80" cy="366.48" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="196.90" cy="366.48" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="363.44" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="203.10" cy="364.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="206.20" cy="364.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="209.30" cy="362.68" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="212.40" cy="359.64" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="215.50" cy="360.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="218.60" cy="355.08" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="221.70" cy="358.88" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="224.80" cy="356.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="227.90" cy="347.48" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="346.72" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="234.10" cy="341.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="237.20" cy="343.68" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="240.30" cy="342.16" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="243.40" cy="336.08" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="246.50" cy="330.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="249.60" cy="324.68" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="252.70" cy="313.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="255.80" cy="313.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="258.90" cy="311.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="262.00" cy="299.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="265.10" cy="294.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="268.20" cy="297.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="271.30" cy="292.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="274.40" cy="283.64" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="277.50" cy="290.48" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="280.60" cy="280.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="283.70" cy="279.84" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="286.80" cy="262.36" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="289.90" cy="261.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="293.00" cy="260.08" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="296.10" cy="245.64" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="299.20" cy="221.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="302.30" cy="222.84" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="305.40" cy="226.64" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="308.50" cy="203.84" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="311.60" cy="209.16" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="314.70" cy="199.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="317.80" cy="208.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="320.90" cy="206.88" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="205.36" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="327.10" cy="202.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="330.20" cy="174.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="333.30" cy="177.24" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="336.40" cy="189.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="339.50" cy="170.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="342.60" cy="175.72" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="345.70" cy="166.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="348.80" cy="160.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="351.90" cy="171.92" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="355.00" cy="149.12" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="358.10" cy="158.24" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="361.20" cy="154.44" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="364.30" cy="143.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="367.40" cy="136.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="370.50" cy="136.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="373.60" cy="133.16" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="376.70" cy="113.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="379.80" cy="93.64" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="382.90" cy="92.12" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="84.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="389.10" cy="80.72" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="392.20" cy="86.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="395.30" cy="91.36" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="398.40" cy="79.20" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="401.50" cy="86.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="404.60" cy="79.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="407.70" cy="78.44" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="410.80" cy="80.72" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="413.90" cy="76.92" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="417.00" cy="85.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="420.10" cy="84.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="423.20" cy="86.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="426.30" cy="78.44" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="429.40" cy="69.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="432.50" cy="73.12" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="435.60" cy="69.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="438.70" cy="68.56" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="441.80" cy="75.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="444.90" cy="82.24" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="77.68" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="451.10" cy="77.68" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="454.20" cy="77.68" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="457.30" cy="75.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="460.40" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="463.50" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="466.60" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="469.70" cy="64.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="472.80" cy="65.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="475.90" cy="66.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.00" cy="66.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="482.10" cy="66.28" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="485.20" cy="69.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="488.30" cy="67.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="491.40" cy="67.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="494.50" cy="67.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="497.60" cy="67.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="500.70" cy="67.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="503.80" cy="67.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="506.90" cy="67.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="510.00" cy="65.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="513.10" cy="64.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="516.20" cy="64.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="519.30" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="522.40" cy="64.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="525.50" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="528.60" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="531.70" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="534.80" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="537.90" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="544.10" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="547.20" cy="65.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="550.30" cy="64.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="553.40" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="556.50" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="559.60" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="562.70" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="565.80" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="568.90" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="575.10" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="578.20" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="581.30" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="584.40" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="587.50" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="590.60" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="593.70" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="596.80" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="599.90" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="603.00" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="606.10" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="609.20" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="612.30" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="615.40" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="618.50" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="621.60" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="624.70" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="627.80" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="630.90" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="634.00" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="637.10" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="640.20" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="643.30" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="646.40" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="649.50" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="652.60" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="655.70" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="658.80" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="661.90" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="665.00" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="668.10" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="671.20" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="674.30" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="677.40" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="680.50" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="683.60" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="686.70" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="689.80" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="692.90" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<text x="76" y="430" font-size="12">On each leaf kappa of F_2's SU(2) characters, 400 sampled orbits of R o L, iterated 3000 times: the</text>
+<text x="76" y="446" font-size="12">share whose finite-time Lyapunov exponent exceeds 0.02. Regular near kappa = -2, rising gradually from</text>
+<text x="76" y="462" font-size="12">about -1.2 to all orbits from about +0.9.</text>
+<text x="76" y="478" font-size="10" class="m">docs/figures/listening-33; docs/figures/listening-33/lyapunov_run.json</text>
+<text x="76" y="491" font-size="10" class="m">SHA-256 ddb934910006cbb05b4419427dd0cc454ee72da902a1e3aa3583517af9488774</text>
+<text x="76" y="504" font-size="10" class="m">commit a7df9bf4c388. Nothing compared with data.</text>
+</svg>

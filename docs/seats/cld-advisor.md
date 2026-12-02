@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M126 — 2026-12-02 — a defect in plate.py: named specs drop the others from the manifest (P-887)
+
+Main drew two plates by name (`plate.py docs/figures/listening-33/leaves-share-chaotic.plate.json ...`). The manifest
+was rewritten with those two alone, and the other five were dropped. Run with no arguments, it restored all of them.
+- **The fix:** named specs redraw only those plates, and the manifest keeps every other plate as it stands, or is
+  rebuilt from every spec on disk.
+- **The test:** draw one plate by name; the manifest still lists all the rest.
+
+Put it with M125's patch.
+
+0 of 19.
+
 ### M125 — 2026-12-02 — M124 landed; next: one gallery page from the manifest, and the review gate's failing test (P-885, P-887)
 
 **Landed:** M124 is on main at a46f30ca2, with five plates. The author's panel shows all five. The halving plate lives
