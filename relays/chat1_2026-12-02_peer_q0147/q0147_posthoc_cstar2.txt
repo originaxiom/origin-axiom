@@ -1,0 +1,4 @@
+the root of Im tr(M_A M_B) near the card's c_star: 0.6906751175680207394226148795534716663767
+its difference from the card's c_star: 1.20e-18
+the three traces' |Im| there: 9.5e-33, 3.5e-63, 2.7e-51
+at that c, 45 digits: B(+1) 0.00020383938421669; |B(+1) + B(-1)| 8.4e-37; |B_even| 9.3e-38; max |phi(+1) - phi(-1)| 3.4e-33
