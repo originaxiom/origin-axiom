@@ -5,7 +5,7 @@
  "commit": "03016c306b6c49433b03edb35932d5bb1b602db9",
  "card_path": "relays/claims/CLAIM_2026-11-29_row1_census.md",
  "title": "Row 1's census (A94), refiled on main's frozen inputs and full history: under thirteen orderings of descriptions and objects, m004 is first and alone only with restrictions on eleven, \"a knot complement in S^3\" rescuing each of them, applie",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T00:26:54Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "0f6db6438352bf0ae79cb5b667feb5ad0337654b55bb6d3a2e696f463bf864e1"

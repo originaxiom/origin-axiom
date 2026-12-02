@@ -189,18 +189,14 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: the decisive lines are 10 with hash 2b487616dc471b7b; the card says 10 with a421ef3c08ccbe0d"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the decisive lines are 10 with hash 2b487616dc471b7b; the card says 10 with a421ef3c08ccbe0d"
-    ],
-    "commit": "3dc0260cf132ac16c4dbf70d7b913c5eb6cecafa",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "35174e11f2ad189f0b3d7e18427b3eb78a650f1c",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/usr/local/share/vcpkg\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/share\", \"/usr/lib/jvm\", \"/var/crash\", \"/var/tmp\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/tmp\", \"/opt\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\", \"/dev/mqueue\", \"/dev/shm\"]",
     "versions": {
      "python": "3.14.4",
      "mpmath": "1.3.0",
@@ -210,13 +206,26 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 46.8,
-    "output_sha256": "ff1d393294761d51",
+    "seconds": 41.1,
+    "output_sha256": "9e4cc82c7a991093",
     "decisive": {
      "lines": 10,
-     "sha256": "2b487616dc471b7b"
+     "sha256": "e29790dbfb5dd35e"
     },
     "decisive_lines": [
+     "DECISIVE: S1 (k, |tilde_G_k|, |K_k|, |image on the cube|, K_k a 3-group, g^(3^(k-2)) = 1 on K_k, fibre pairs checked, z in tilde_G) [(3, 432, 9, 24, True, True, 64, True), (4, 3888, 81, 24, True, True, 576, True), (5, 104976, 2187, 24, True, True, 5184, True)]",
+     "DECISIVE: S1 J_g == I_3 (mod 3) on every fibre for every g in K_3, K_4, K_5 True",
+     "DECISIVE: S1 H_3^+ relations (S^2 = (ST)^3 = -I) and dim Hom(H_3^+-, tilde_B_j) at mod 27, j = 0, 1, 2 ([('L_15', True, True), (\"L'_15\", True, True)], {'L_15 +': [0, 0, 0], 'L_15 -': [0, 0, 0], \"L'_15 +\": [0, 0, 0], \"L'_15 -\": [0, 0, 0]})",
+     "DECISIVE: S1 2O spinor multiplicities in tilde_B_j at mod 27 (j = 0, 1, 2) {0: {'2_s': 0, \"2_s'\": 0, '4_s': 2, '|tilde_G_3|': 432}, 1: {'2_s': 1, \"2_s'\": 1, '4_s': 1, '|tilde_G_3|': 432}, 2: {'2_s': 1, \"2_s'\": 1, '4_s': 1, '|tilde_G_3|': 432}}",
+     "DECISIVE: S2 max error of the six identities on tilde_B_j at mod 27 (j = 0, 1, 2) ['1e-12', '1e-12', '1e-12']",
+     "DECISIVE: S3 (k, j, halves, Gamma well defined and anticommuting, Tr_q Gamma, [T^2 = +I, [T, D] = 0, T keeps sectors at k = 3]) [(3, 0, (36, 36), True, [2, -1, -1], True, True, True), (3, 1, (36, 36), True, [-1, 2, -1], True, True, True), (3, 2, (36, 36), True, [-1, -1, 2], True, True, True), (4, 0, (324, 324), True, [2, -1, -1]), (4, 1, (324, 324), True, [-1, 2, -1]), (4, 2, (324, 324), True, [-1, -1, 2])]",
+     "DECISIVE: S3 at mod 243: ((j, m), halves, Tr_q Gamma, {Gamma, D} = 0) on the nine bundles [((0, 0), (2916, 2916), [2, -1, -1], True), ((0, 1), (2916, 2916), [2, -1, -1], True), ((0, 2), (2916, 2916), [2, -1, -1], True), ((1, 0), (2916, 2916), [-1, 2, -1], True), ((1, 1), (2916, 2916), [-1, 2, -1], True), ((1, 2), (2916, 2916), [-1, 2, -1], True), ((2, 0), (2916, 2916), [-1, -1, 2], True), ((2, 1), (2916, 2916), [-1, -1, 2], True), ((2, 2), (2916, 2916), [-1, -1, 2], True)]",
+     "DECISIVE: S4 Delta_r (r = 0..6) of D_sigma on tilde_B_{j,m} at mod 27, 81 (m = 0) and 243 {'3:0,0': [0, 0, 0, 0, 0, 0, 0], '3:1,0': [3, 0, 18, 0, 90, 0, 486], '3:2,0': [-3, 0, -18, 0, -90, 0, -486], '4:0,0': [0, 0, 0, 0, 0, 0, 0], '4:1,0': [3, 0, 18, 0, 90, 0, 486], '4:2,0': [-3, 0, -18, 0, -90, 0, -486], '5:0,0': [0, 0, 0, 0, 0, 0, 0], '5:0,1': [0, 0, 0, 0, -36, 0, -432], '5:0,2': [0, 0, 0, 0, 36, 0, 432], '5:1,0': [3, 0, 18, 0, 90, 0, 486], '5:1,1': [3, 0, 18, 0, 162, 0, 1350], '5:1,2': [3, 0, 18, 0, 126, 0, 918], '5:2,0': [-3, 0, -18, 0, -90, 0, -486], '5:2,1': [-3, 0, -18, 0, -126, 0, -918], '5:2,2': [-3, 0, -18, 0, -162, 0, -1350]}",
+     "DECISIVE: S4 duality Delta_r(tilde_B_{-j,-m}) = -Delta_r(tilde_B_{j,m}) at mod 243; C_spin(r), r = 0..10 (True, [0, 0, 0, 0, 36, 0, 432, 0, 4068, 0, 34560])",
+     "DECISIVE: S5 dims q = 1, 2; unmatched counts; |P_1 - ((u^2-6u+6)^2)^2|, |P_2 - (u(u-3)(u^2-9u+12))^2|; r = 4 moments; kappa_spin (1943, 1943, 8, 8, '1e-7', '1e-7', 96.0, 132.0, -0.157894736842)"
+    ],
+    "control_exit": 1,
+    "sealed_lines": [
      "DECISIVE: S1 (k, |tilde_G_k|, |K_k|, |image on the cube|, K_k a 3-group, g^(3^(k-2)) = 1 on K_k, fibre pairs checked, z in tilde_G) [(3, 432, 9, 24, True, True, 64, True), (4, 3888, 81, 24, True, True, 576, True), (5, 104976, 2187, 24, True, True, 5184, True)]",
      "DECISIVE: S1 J_g == I_3 (mod 3) on every fibre for every g in K_3, K_4, K_5 True",
      "DECISIVE: S1 H_3^+ relations (S^2 = (ST)^3 = -I) and dim Hom(H_3^+-, tilde_B_j) at mod 27, j = 0, 1, 2 ([('L_15', True, True), (\"L'_15\", True, True)], {'L_15 +': [0, 0, 0], 'L_15 -': [0, 0, 0], \"L'_15 +\": [0, 0, 0], \"L'_15 -\": [0, 0, 0]})",
@@ -235,8 +244,25 @@
     "4f0ef933f57b72549cbc8db6e40c448321536266",
     "2026-12-01T23:35:10Z",
     "sandbox",
-    null
-   ]
+    "dd0bd89fb7698d5792b865927d161da79ed8c11d"
+   ],
+   "corrected": {
+    "commit": "35174e11f2ad189f0b3d7e18427b3eb78a650f1c",
+    "script": {
+     "path": "relays/claims/banking/q0167_own.py",
+     "sha256": "62dd526c0cdac8f1",
+     "run_as": "python3 relays/claims/banking/q0167_own.py",
+     "control": "python3 relays/claims/banking/q0167_own.py --control"
+    },
+    "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with three residuals printed as the bounds the sealed script tests, in place of their machine digits. S2's maximal errors on tilde_B_0, tilde_B_1, tilde_B_2 (7.4e-16, 4.3e-15, 6.0e-15 in the sealed run here) are printed as the bound 1e-12; S5's two polynomial residuals (5.8e-11 and 3.6e-11 here) as the bound 1e-7. Nothing else changes; the verdict and its word stand as sealed",
+    "residual_bounds": [
+     "line 5: 7.4e-16 below 1e-12",
+     "line 5: 4.3e-15 below 1e-12",
+     "line 5: 6.0e-15 below 1e-12",
+     "line 10: 9.1e-11 below 1e-7",
+     "line 10: 1.0e-11 below 1e-7"
+    ]
+   }
   },
   "V2": {
    "ok": true,

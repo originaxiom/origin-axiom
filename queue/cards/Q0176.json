@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-12-02T00:26:54Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json) again: re-offered from fam2-v1-unset-01 on audit/physical-bridge-2026-09-05, whose note was not sighted; its 72 hours start again"
   }
  ],
  "claim_sha256": "515c5a7c0f82c11302eb7c469ac93a9d615d93b776a8b4690a2b01fea729162e"
