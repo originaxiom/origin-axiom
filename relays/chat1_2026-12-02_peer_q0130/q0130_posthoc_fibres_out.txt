@@ -1,0 +1,2 @@
+the 240: 12 classes by tuple, 12 fibres by j; the two partitions identical: True
+each act-line class within one fibre: True; act-line pairs per fibre: [2, 2, 3, 3, 3, 3, 4, 4, 6, 6, 6, 6]

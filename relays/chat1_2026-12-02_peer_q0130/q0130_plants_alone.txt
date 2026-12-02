@@ -1,0 +1,18 @@
+DECISIVE: C0 the closed form of S_mat against q dR/dq + E_2 R / 24: largest relative difference 2.0: False
+plant C0 alone, its check holds: False
+C0 exit 1
+DECISIVE: C1 covariance under T, S, M at 180 cases: largest residual 0.13: False
+plant C1 alone, its check holds: False
+C1 exit 1
+DECISIVE: C2 the broken actions at 180 cases: largest residuals {'unmoved': '0.86', 'unshifted': '0.13', 'wrong': '2.5e-54'}, cases above 1e-10 {'unmoved': 165, 'unshifted': 120, 'wrong': 0}: False
+plant C2 alone, its check holds: False
+C2 exit 1
+DECISIVE: C3 the M-orbit of (4/15, 1/30) has 12 points; order-30 points, pairs, with 5 | den(a), act-line pairs: (541, 279, 234, 48); act line within the 240: True: False
+plant C3 alone, its check holds: False
+C3 exit 1
+DECISIVE: B1 the 240 converged: 0 of 240; largest snap residual (30, 40) 0.0, (40, 50) 0.0; the 48 others converged: 0 of 48; pairs equal to -v at y = 50 to 1e-20: 288 of 288: False
+plant B1 alone, its check holds: False
+B1 exit 1
+DECISIVE: B2 classes: 12 among the 240 (sizes [30, 30, 30, 30, 20, 20, 15, 15, 15, 15, 10, 10]), 12 among the 48 act-line pairs (sizes [6, 6, 6, 5, 4, 4, 3, 3, 3, 3, 2, 2]); each 5 times: False; reported: the 240 with min |V_kk| >= 1/2, >= 9/10 at y = 50: [240, 240]; with u13 > u23 > 0 and d13 > d23 > 0: 240
+plant B2 alone, its check holds: False
+B2 exit 1
