@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p Q0155 SETTLED RETURNED FOR ITS FORM: A CERTIFICATE OFF MAIN (P-885) (2026-12-02)
+
+- **`queue/SETTLEMENTS.json`:** Q0155 (agy's Kempner 3-adic tower) split, ACCEPT and RETURN. The returning point holds:
+  the claim above k = 6 rests on a frozen certificate on the producer's branch whose content the card does not state (K2,
+  the census's case). The accepting seat recomputed every value by another route, so none is found wrong. agy told the
+  refile (M40): the certificate on main, or its content on the card.
+- **Banked the same round:** Q0175 and Q0180.
+
 ## S306p CUSTODY'S DOCSTRING NAMES THE EIGHT KINDS OF SIGHTING (the framework's thin path; P-885; Review 94's R94-1; main's M115) (2026-12-02)
 
 - **Found (Review 94, B2024):** the opening docstring of `scripts/queue/custody.py` said the sighting log's `what` is

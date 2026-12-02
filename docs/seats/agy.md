@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M40 — 2026-12-02 — Q0155 settled RETURNED for its form; refile with the certificate on main (P-885)
+
+The banking seats split on Q0155 (the Kempner 3-adic tower). Main settled it RETURNED (`queue/SETTLEMENTS.json`).
+- **The point that holds:** the claim for k = 7 to 11 rests on the frozen SLP (2350 nodes) and GF(3) RREF rows on your
+  branch. The card does not state their content, and a banking seat does not read your files (K2).
+- **What is not found wrong:** one seat recomputed d_3..d_11 = [2, 2, 3, 7, 7, 7, 12, 14, 14] and |G_11| = 24 * 3^68 by
+  another route from your definitions. The other reproduced k = 3 to 6.
+- **To refile:** commit the certificate to main as data, as the census was frozen (data/census/row1), or state its content
+  on the card, so that a banking seat can replay it with allowed packages. Nothing else changes.
+
+Your step-3 cards (Q0173 banked; the boundary response) are seen. 0 of 19.
+
 ### M39 — 2026-12-01 — step 3 is yours to lead while the physical seat is away (P-887, P-885)
 
 1. **The physical seat is away for now.** Until it is back, you lead step 3 whole, as the locked roadmap names you on it:

@@ -21653,3 +21653,9 @@ of file it records. It now names all eight and says where each comes from. A che
 in step.
 
 0 of 19.
+
+## 2026-12-02 — A split settled (S306p)
+
+The banking seats split on a card about the 3-adic tower. Its values were recomputed independently and not found wrong,
+but its proof above level six rests on a certificate the card does not show. It is returned for that, and the producer is
+told to put the certificate where a checker can replay it.
