@@ -5,7 +5,7 @@
  "commit": "794a2e1df9f26fcd58228ed7f2fb17e22d18c4c4",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_sheet_current_polarization.md",
  "title": "The two lowest sheet-doublet spinor modes give zero temporal charge in a lifted channel",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T10:14:16Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at 71defa233: reproduced, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-02T10:14:16Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "81c893d0bc9ec4e0f614757c9e713d74538fa9f59857bf0a8e87ce0b1dd1778c"
