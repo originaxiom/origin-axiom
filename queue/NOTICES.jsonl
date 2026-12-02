@@ -1470,3 +1470,4 @@
 {"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0158", "text": "Q0158 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0158", "text": "Q0158 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-02T01:14:00Z", "branch": null, "card": "Q0163", "text": "Q0163 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-02T01:18:45Z", "branch": null, "card": "Q0171", "text": "Q0171: the peer note on origin/agy-002/verify is refused: the peer's run: the decisive lines are 4 with hash 92a3fd9e56284d53; the card says 4 with 9a2eff456d3aea8c"}
