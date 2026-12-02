@@ -58,7 +58,9 @@ MOVES = {
     "REPRODUCED": ("OFFERED", "WITHDRAWN"),
     "OFFERED": ("OFFERED", "PEERED", "AT_BANKING", "NOT_BANKED", "WITHDRAWN"),   # a re-offer; a note; the time out
     "PEERED": ("AT_BANKING", "NOT_BANKED", "WITHDRAWN"),   # the peer's note is recorded and the card goes on
-    "AT_BANKING": ("VERIFIED", "RETURNED", "REFUSED", "SPLIT", "WITHDRAWN"),
+    # CHANGED 2026-12-02 (main's M114): AT_BANKING to AT_BANKING, the runner's note of a route an abstention made. It read:
+    # "AT_BANKING": ("VERIFIED", "RETURNED", "REFUSED", "SPLIT", "WITHDRAWN"),
+    "AT_BANKING": ("AT_BANKING", "VERIFIED", "RETURNED", "REFUSED", "SPLIT", "WITHDRAWN"),
     "SPLIT": ("VERIFIED", "RETURNED", "REFUSED", "WITHDRAWN"),
     "RETURNED_AT_INTAKE": (), "VERIFIED": (), "RETURNED": (), "REFUSED": (), "WITHDRAWN": (), "NOT_BANKED": (),
 }

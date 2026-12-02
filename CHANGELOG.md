@@ -1,5 +1,23 @@
 # Changelog
 
+## S306p AN ABSTENTION ROUTES ITSELF TO THE SUBSTITUTE (the framework's thin path; P-885; main's M114) (2026-12-02)
+
+- **Found (main, 2026-12-02):** V1 abstained under D8 from about twenty cards, each reason in its status line. Main routed
+  each to the substitute by hand in queue/ROUTES.json after checking `route_problems`. Every one passed, and each waited
+  on main.
+- **The file:** a banking seat that abstains writes `relays/claims/banking/ABSTAIN_<card>.json` on its banking branch,
+  `{card, seat, why}`. The round reads it for a card at banking and logs its sighting (`"what": "abstain"`).
+- **The round:** where main's file does not name the card, `queue/BANKING_SEATS.json` names a `"substitute"` (sm3 today)
+  and `route_problems` finds nothing, the card is routed to the substitute. Its history gets an AT_BANKING entry, the
+  runner's, with the why (the schema now allows AT_BANKING to AT_BANKING). Otherwise the report lists the abstention for
+  main with the problem: no substitute, a refused route, a wrong form, both seats abstaining, or a second abstention
+  after a route.
+- **Read alike:** `banking.card_routes` gives main's routes, then the routes the cards' histories keep. The round, the
+  landing tool and the listener read it, so the substitute's listener asks it. A card main's file names, once or twice,
+  is never routed by an abstention.
+- **On today's queue:** no banking branch holds an abstention yet, so nothing moves until sm and sm2 are told the form.
+- **Tests:** `tests/test_queue_abstain_m114.py`, seven; six fail on main's head, and the seventh guards the rule that
+  only the runner's AT_BANKING entry makes a route. Each of nineteen changes to the rules fails a test.
 ## S306p THE COUNT'S "BY EFFECT FIELD" SECTION RESTORED (P-887) (2026-12-02)
 
 - **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** main's rewrite of the pending list at 4425df0dc replaced the text up to the

@@ -173,6 +173,27 @@ main's M104: the listener reads the seats and the routes through the round's own
 `banking.read_routes`, and keeps a route only where `banking.route_problems` finds nothing, the card's text read on the
 queue's branch; so a card routed twice asks neither substitute, and a route the round refuses asks no one.]
 
+**[ADDED 2026-12-02 (main's M114):** **an abstention routes itself.** A banking seat that abstains under D8 writes, on its
+banking branch:
+
+    relays/claims/banking/ABSTAIN_<card>.json    {"card": <id>, "seat": <its own code>, "why": <the premise of its own the card rests on>}
+
+Each round reads it, for a card at banking, on V1's and V2's branches, and logs its sighting (`"what": "abstain"`).
+
+- **Main's file names the card** (one route or two): main's route stands, and the abstention routes nothing.
+- **Otherwise,** where `queue/BANKING_SEATS.json` names a `"substitute": {code, branch}` (today sm3, `fam1-v1-unset-06`
+  on `sm3/banking`) and `route_problems` finds nothing, the round routes the card to it, as a route of main's would be.
+  - The card's history gets an AT_BANKING entry, the runner's: "routed by an abstention: V1 is <code> on <branch> in place
+    of <code>, which abstains (<file> on <branch>): <why>". The report says so.
+  - The round, the landing tool and the listener read the route from that entry (`banking.card_routes`), main's own
+    winning, so the substitute's listener asks it.
+- **Else the report lists the abstention for main**, with the problem:
+  - no substitute is named;
+  - the route is refused, for any of the four reasons above;
+  - the file's form is wrong (not JSON, another card, another seat, no reason);
+  - V1 and V2 both abstain, so neither seat banks the card;
+  - the other seat abstains after a route was made.**]**
+
 **`depends` required after M97.** A peer note first sighted after M97 landed on main gives `script.depends`, or it is
 refused. When M97 landed is read from main's history: the first-parent commit that brought M97's optional `depends`. A
 note filed before it holds, and the round's line says its dependencies are not stated.

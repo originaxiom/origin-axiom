@@ -855,6 +855,61 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     waiting = [cid for cid in order if cards[cid]["status"] == "AT_BANKING"]
     if waiting:
         report.append("the banking queue, in queue order (M64 item 13): " + ", ".join(waiting))
+    # ADDED 2026-12-02 (main's M114): a banking seat that abstains under D8 writes relays/claims/banking/ABSTAIN_<card>.json
+    # on its banking branch. A card main's queue/ROUTES.json does not name is routed by the round to the substitute of
+    # queue/BANKING_SEATS.json, as a route of main's would be, where route_problems finds nothing; its history keeps the
+    # route. Otherwise the report lists the abstention for main, with the problem. Two abstentions: neither seat banks it.
+    named = BK.named_in_routes(routes_file or BK.ROUTES_FILE)
+    sub = BK.substitute(seats_file) if seats_file else BK.substitute()
+    for cid in waiting if all_seats else []:
+        rec = cards[cid]
+        held, abstains = BK.abstention_route(rec), {}
+        for v, s in sorted(all_seats.items()):
+            path = BK.abstain_path(cid)
+            commit, _ = BK._at(root, "origin/" + s["branch"], path)
+            if not commit:
+                continue
+            e = CU.sight(root, entries + new_lines, s["branch"], commit, path, "abstain", at)
+            if e:
+                new_lines.append(e)
+                entries = entries + [e]
+            shown = subprocess.run(["git", "show", "%s:%s" % (commit, path)], cwd=root, capture_output=True, text=True)
+            try:
+                d = json.loads(shown.stdout) if shown.returncode == 0 else None
+            except ValueError:
+                d = None
+            why = BK.abstain_problems(d, cid, s["code"]) if d is not None else ["it is not JSON"]
+            if why:
+                report.append("%s: %s's abstention on %s is refused: %s" % (cid, v, s["branch"], "; ".join(why)))
+                continue
+            abstains[v] = d
+        if not abstains or cid in named:
+            continue
+        if held:
+            for v in sorted(set(abstains) - {held["replaces"]}):
+                report.append("%s: %s abstains too, where %s's abstention routed the card: for main" % (
+                    cid, v, held["replaces"]))
+            continue
+        if len(abstains) == 2:
+            report.append("%s: V1 and V2 both abstain (%s), so neither seat banks it: for main" % (
+                cid, "; ".join("%s: %s" % (v, " ".join(abstains[v]["why"].split())) for v in sorted(abstains))))
+            continue
+        (v, d), = abstains.items()
+        if sub is None:
+            report.append("%s: %s abstains (%s), and queue/BANKING_SEATS.json names no substitute: for main" % (
+                cid, v, " ".join(d["why"].split())))
+            continue
+        route = {"card": cid, "replaces": v, "code": sub["code"], "branch": sub["branch"], "why": d["why"]}
+        why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
+        if why:
+            report.append("%s: %s abstains (%s), and its route to %s on %s is refused: %s: for main" % (
+                cid, v, " ".join(d["why"].split()), sub["code"], sub["branch"], "; ".join(why)))
+            continue
+        _move(rec, "AT_BANKING", BK.routed_note(cid, v, sub, all_seats[v], d["why"]), at)
+        report.append("%s routed by %s's abstention to %s on %s, in its place (%s)" % (
+            cid, v, sub["code"], sub["branch"], " ".join(d["why"].split())))
+    # main's route wins; else the route an abstention made, from the card's history (main's M114)
+    routes = BK.card_routes(routes, cards, named)
     for cid in waiting:
         rec = cards[cid]
         if rec["status"] != "AT_BANKING":

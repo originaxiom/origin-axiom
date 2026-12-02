@@ -333,6 +333,9 @@ def round_banking(seats_text, routes_text, cards, card_text):
     BK = _banking()
     the_seats = BK.seats(text=seats_text) if seats_text is not None else {}
     routes = BK.read_routes(text=routes_text)[0] if routes_text is not None else {}
+    # CHANGED 2026-12-02 (main's M114): the routes an abstention made, kept in the cards' histories, are read as the round
+    # reads them, main's own winning. The line read only main's file
+    routes = BK.card_routes(routes, cards, BK.named_in_routes(text=routes_text) if routes_text is not None else set())
     held = {}
     for cid, route in sorted(routes.items()):
         rec = cards.get(cid)

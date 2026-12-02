@@ -21620,3 +21620,11 @@ Three more cards that rest on the first banking seat's own work go to the third 
 
 Rewriting part of the count's draft, main removed a short section the builder had added, and the test that reads it began
 to fail. The builder noticed. The section is back, with a note saying how it went missing.
+## 2026-12-02 — A checking seat that steps aside now hands its card on by itself (S306p)
+
+**What happened.** When one of the two checking seats steps aside from a card because the card rests on its own earlier
+work, it now leaves a short file saying so. The queue then hands the card to the stand-in checking seat by itself, if
+the stand-in has no tie to the card, and records why. Main no longer has to do this by hand for each card, and it still
+decides when something is wrong or when it has routed the card itself.
+
+0 of 19.

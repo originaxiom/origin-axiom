@@ -50,7 +50,9 @@ QS = _load("queue_schema_for_custody", HERE / "queue_schema.py")
 CF = _load("card_form_for_custody", HERE / "card_form.py")
 LOG = "queue/SIGHTINGS.jsonl"
 LINE_FIELDS = ("at", "branch", "commit", "path", "blob", "what")
-WHATS = ("card", "script", "peer", "expect", "seal", "verdict", "correction")   # T8: a peer note; T9: the banking files;
+# CHANGED 2026-12-02 (main's M114): "abstain", a banking seat's abstention. It read:
+# WHATS = ("card", "script", "peer", "expect", "seal", "verdict", "correction")
+WHATS = ("card", "script", "peer", "expect", "seal", "verdict", "correction", "abstain")   # T8: a peer note; T9: the banking files;
 # M100: a correction of a sealed verdict's script
 FIXED = ("id", "seat_code", "branch", "commit", "card_path", "refiles")
 

@@ -25,6 +25,10 @@ THE FILES, on each banking seat's own branch, under `relays/claims/banking/`:
                        script's own output on the runner: every token the same, except numbers whose absolute value is
                        below the bound the new line prints at that place. The verdict's word cannot move.
 
+  ABSTAIN_<card>.json  [ADDED 2026-12-02, main's M114] {card, seat, why}: the seat abstains under D8; the round routes the
+                       card to the substitute queue/BANKING_SEATS.json names, where route_problems finds nothing and main's
+                       queue/ROUTES.json does not name the card; queue/README.md gives the rule.
+
 THE RUNNER'S CHECK of one verdict:
   - the verdict hashes to its seal, and is the seat's (its code and the card's id and commit);
   - the expectation was sighted no later than the seal (K3);
@@ -364,6 +368,90 @@ def route_problems(rec, route, card_text, cards, the_seats):
     if code == other.get("code") or branch == other.get("branch"):
         bad.append("its substitute is the other banking seat")
     return bad
+
+
+# ADDED 2026-12-02 (main's M114): a banking seat that abstains under D8 says so in a file of its own, on its banking
+# branch, and the round routes the card to the substitute that queue/BANKING_SEATS.json names, as a route in
+# queue/ROUTES.json would, where route_problems finds nothing. Main's route wins; the route made is kept in the card's
+# history, so that the round, the landing and the listener read it alike.
+ABSTAIN_KEYS = ("card", "seat", "why")
+ABSTAINED = re.compile(r"routed by an abstention: (V1|V2) is (\S+) on (\S+) in place of (\S+), which abstains "
+                       r"\((\S+) on (\S+)\): (.*)", re.S)
+
+
+def abstain_path(cid):
+    return "%sABSTAIN_%s.json" % (DIR, cid)
+
+
+def abstain_problems(d, cid, code):
+    """what is wrong with a seat's abstention from card `cid`, the seat's code being `code`: its form {card, seat, why},
+    the card's id, the seat's own code, and a why that names its reason (the premise of the seat's own the card rests on)"""
+    if not isinstance(d, dict) or tuple(sorted(d)) != ABSTAIN_KEYS:
+        return ["the abstention holds exactly %s" % ", ".join(ABSTAIN_KEYS)]
+    bad = []
+    if d["card"] != cid:
+        bad.append("its card %r is not %s" % (d["card"], cid))
+    if d["seat"] != code:
+        bad.append("its seat %r is not the banking seat %s" % (d["seat"], code))
+    if not isinstance(d["why"], str) or len(d["why"].strip()) < 12:
+        bad.append("it says no reason")
+    return bad
+
+
+def substitute(path=SEATS_FILE, text=None):
+    """{"code", "branch"} of the substitute banking seat queue/BANKING_SEATS.json names under "substitute", or None"""
+    try:
+        d = json.loads(text if text is not None else pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    s = d.get("substitute") if isinstance(d, dict) else None
+    if isinstance(s, dict) and sorted(s) == ["branch", "code"] and not QS.code_problems(s["code"]) \
+            and QS.branch_ok(s["branch"]):
+        return {"code": s["code"], "branch": s["branch"]}
+    return None
+
+
+def routed_note(cid, v, sub, abstainer, why):
+    """the history's note of a route made by an abstention, read back by `abstention_route`"""
+    return "routed by an abstention: %s is %s on %s in place of %s, which abstains (%s on %s): %s" % (
+        v, sub["code"], sub["branch"], abstainer["code"], abstain_path(cid), abstainer["branch"], " ".join(why.split()))
+
+
+def abstention_route(rec):
+    """the route an abstention made for this card, as its history keeps it (the last such entry, the runner's, at
+    AT_BANKING: a note of another status or by another hand routes nothing), in the form of a route of queue/ROUTES.json,
+    or None"""
+    for e in reversed(rec.get("history") or []):
+        m = ABSTAINED.match(str(e.get("note") or "")) if e.get("status") == "AT_BANKING" and e.get("by") == "runner" \
+            else None
+        if m:
+            return {"card": rec.get("id"), "replaces": m.group(1), "code": m.group(2), "branch": m.group(3),
+                    "why": "%s abstains: %s" % (m.group(1), m.group(7))}
+    return None
+
+
+def named_in_routes(path=ROUTES_FILE, text=None):
+    """the cards queue/ROUTES.json names in any entry, a card routed twice among them: main's file speaks for them, so an
+    abstention routes none of them"""
+    try:
+        d = json.loads(text if text is not None else pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    entries = d.get("routes", []) if isinstance(d, dict) else []
+    return {r.get("card") for r in entries if isinstance(r, dict) and isinstance(r.get("card"), str)}
+
+
+def card_routes(routes, cards, named=None):
+    """{card id: route}: main's routes (queue/ROUTES.json, as read_routes keeps them), then, for a card main's file does
+    not name, the route an abstention made, from the card's history (main's M114). Main's route wins"""
+    named = set(routes) | set(named or ())
+    out = dict(routes)
+    for cid, rec in cards.items():
+        if cid not in named and isinstance(rec, dict):
+            r = abstention_route(rec)
+            if r:
+                out[cid] = r
+    return out
 
 
 def seats_for(the_seats, route):

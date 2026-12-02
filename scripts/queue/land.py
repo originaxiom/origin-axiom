@@ -298,10 +298,15 @@ def derive(clone, rec, cid, queue_dir=None):
         return ["queue/BANKING_SEATS.json on main names no two banking seats"], None
     # ADDED 2026-11-29 (main's M100 point 2): a card routed to a substitute banking seat is derived with that seat, as the
     # round banked it; a route the round would refuse is refused here too
-    route = BK.read_routes(pathlib.Path(clone, BK.ROUTES_REL))[0].get(cid)
+    # CHANGED 2026-12-02 (main's M114): a route an abstention made, kept in the card's history, is read as the round reads
+    # it, main's own winning. The line read only main's file:
+    #     route = BK.read_routes(pathlib.Path(clone, BK.ROUTES_REL))[0].get(cid)
+    all_cards = _queue_cards(clone, queue_dir)
+    route = BK.card_routes(BK.read_routes(pathlib.Path(clone, BK.ROUTES_REL))[0], {cid: rec},
+                           BK.named_in_routes(pathlib.Path(clone, BK.ROUTES_REL))).get(cid)
     if route:
         text0 = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"])) or ""
-        why = BK.route_problems(rec, route, text0, _queue_cards(clone, queue_dir), seats)
+        why = BK.route_problems(rec, route, text0, all_cards, seats)
         if why:
             return ["its route in %s does not stand: %s" % (BK.ROUTES_REL, "; ".join(why))], None
         seats = BK.seats_for(seats, route)

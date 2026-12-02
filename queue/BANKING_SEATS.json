@@ -1,5 +1,5 @@
 {
- "note": "The two banking seats (the framework's thin path, T9; register row P-885): each by its seat code and its branch, never a name. Main and the author fill this; while it names no two seats, the runner banks nothing. Filled by main on 2026-11-28 with the seats the author started as V1 and V2 on 2026-11-26 (P-885; their pages docs/seats/sm.md and docs/seats/sm2.md).",
+ "note": "The two banking seats (the framework's thin path, T9; register row P-885): each by its seat code and its branch, never a name. Main and the author fill this; while it names no two seats, the runner banks nothing. Filled by main on 2026-11-28 with the seats the author started as V1 and V2 on 2026-11-26 (P-885; their pages docs/seats/sm.md and docs/seats/sm2.md). ADDED 2026-12-02 (main's M114): \"substitute\" names the seat a card goes to when V1 or V2 abstains under D8 in relays/claims/banking/ABSTAIN_<card>.json on its banking branch: sm3 (docs/seats/sm3.md).",
  "V1": {
   "code": "fam1-v1-unset-04",
   "branch": "sm/banking"
@@ -7,5 +7,9 @@
  "V2": {
   "code": "fam1-v1-unset-05",
   "branch": "sm2/banking"
+ },
+ "substitute": {
+  "code": "fam1-v1-unset-06",
+  "branch": "sm3/banking"
  }
 }
