@@ -21827,3 +21827,12 @@ what each one means for the known walls. The repository's checks now name any li
 entered, and count the lines no one has followed further. They remind; they never block.
 
 0 of 19.
+
+## 2026-12-02 — The first generated figure: the Markoff tower's two sectors (S306p)
+
+**What happened.** Results whose numbers vary now get figures drawn by code from the files that hold them, all in one
+style and readable on a phone. Each figure names its source file and states that nothing in it is compared with
+experiment. The first one shows, level by level up the Markoff tower, how the leading value of two sectors passes back
+and forth around a known bound.
+
+0 of 19.

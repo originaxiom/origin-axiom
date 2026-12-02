@@ -1,0 +1,24 @@
+{
+ "note": "every plate of the record (scripts/figures/plate.py; main's M123): its line, its owner, its SVG and data, its spec and its committed source. Generated: do not edit by hand.",
+ "plates": [
+  {
+   "data": "docs/figures/markoff-tower-two-sectors.data.json",
+   "heard": [
+    "H37",
+    "H38"
+   ],
+   "line": "the Markoff tower",
+   "owner": "relays/a2_v1_voice1_tower on agy-002/verify",
+   "plate": "markoff-tower-two-sectors",
+   "source": {
+    "branch": "agy-002/verify",
+    "commit": "0ca025e8e83ba25bd75ab1a51f0fe899f317b8a2",
+    "file": "relays/a2_v1_voice1_tower/a2_v1_out.json",
+    "sha256": "756edd4e511df657bbc8abbc6ed0869a0a0b217273f8ede5072108072bc67c98"
+   },
+   "spec": "docs/figures/markoff-tower-two-sectors.plate.json",
+   "svg": "docs/figures/markoff-tower-two-sectors.svg",
+   "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors"
+  }
+ ]
+}

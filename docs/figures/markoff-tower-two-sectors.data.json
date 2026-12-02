@@ -1,0 +1,97 @@
+{
+ "caption": "Up the Markoff tower, level n = 2 to 8, the leading eigenvalue of the new fibre in each of its two sectors: the three isomorphic O(2) bundles and the mixed U(1) bundle. The dashed line is the 3-regular Ramanujan bound. The lead passes between the sectors at n = 7 and back at n = 8.",
+ "kind": "line",
+ "owner": "relays/a2_v1_voice1_tower on agy-002/verify",
+ "plate": "markoff-tower-two-sectors",
+ "reference_lines": [
+  {
+   "axis": "y",
+   "name": "Ramanujan bound 2 sqrt 2 / 3",
+   "named_in": "H3",
+   "value": 0.942809041582
+  }
+ ],
+ "series": [
+  {
+   "name": "O(2) sector",
+   "points": [
+    [
+     2.0,
+     0.8819171
+    ],
+    [
+     3.0,
+     0.98650733
+    ],
+    [
+     4.0,
+     0.94534774
+    ],
+    [
+     5.0,
+     0.93674103
+    ],
+    [
+     6.0,
+     0.94919752
+    ],
+    [
+     7.0,
+     0.94620361
+    ],
+    [
+     8.0,
+     0.9476889
+    ]
+   ]
+  },
+  {
+   "name": "U(1) sector",
+   "points": [
+    [
+     2.0,
+     0.66666667
+    ],
+    [
+     3.0,
+     0.95979508
+    ],
+    [
+     4.0,
+     0.84220663
+    ],
+    [
+     5.0,
+     0.92824023
+    ],
+    [
+     6.0,
+     0.93742678
+    ],
+    [
+     7.0,
+     0.95102495
+    ],
+    [
+     8.0,
+     0.94321308
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "branch": "agy-002/verify",
+  "commit": "0ca025e8e83ba25bd75ab1a51f0fe899f317b8a2",
+  "file": "relays/a2_v1_voice1_tower/a2_v1_out.json",
+  "sha256": "756edd4e511df657bbc8abbc6ed0869a0a0b217273f8ede5072108072bc67c98"
+ },
+ "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors",
+ "x": {
+  "label": "level n (the Markoff orbit mod 3^n)",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "leading eigenvalue of the new fibre",
+  "scale": "linear"
+ }
+}

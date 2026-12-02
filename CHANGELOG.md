@@ -1,5 +1,23 @@
 # Changelog
 
+## S306p THE FIGURES MODULE, PATCH 1: THE SHARED STYLE AND THE PLATE (P-887; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; main's M123) (2026-12-02)
+
+- **`scripts/figures/style.py`:**
+  - one palette (six categorical colours in a fixed order), one typeface and one spacing, light and dark in one SVG
+    (CSS prefers-color-scheme), legible on a phone;
+  - drawn by its own few lines, not a plotting library, so the same data gives the same bytes on any machine.
+- **`scripts/figures/plate.py`:** one plate from one committed output file, by a spec beside it.
+  - The spec names the data file, its series (a JSON list by path, or a text file by pattern), its axes, its labels and
+    its reference lines. A reference line must cite where the record names it, and the place must exist.
+  - The plate is stamped with its owner, the file, its SHA-256, the commit and "Nothing compared with data".
+  - A file whose working copy differs from HEAD's is refused.
+  - It writes `figures/<plate>.svg` and its data in the arc's folder or beside the spec, and `docs/figures/MANIFEST.json`.
+  - `--check` writes nothing.
+- **The first plate:** the Markoff tower's two sectors (H37, H38), from agy-002's committed `a2_v1_out.json` on its
+  branch, with the Ramanujan bound named by H3.
+- **Tests:** `tests/test_figures_plate_m123.py`, seven; on main's head the module is missing and all fail. Each of
+  sixteen changes to the rules fails a test.
+
 ## S306p NO HEARD LINE GOES UNREAD: AN ADVISORY FOR THE HEARD LEDGER (P-887; main's M122) (2026-12-02)
 
 - **`docs/HEARD_LEDGER.md`** gives every behaviour heard in listening a line; a cold reader fills its wall reading.
