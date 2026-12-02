@@ -29,9 +29,16 @@ def check(use_absolute_polarization):
             raise ValueError("same-polarization pair lost")
         if abs(plus) + abs(minus) != 2 * abs(integer):
             raise ValueError("wrong radial exponent")
-    if overlap(-quarter, quarter) != 0:
-        raise ValueError("conjugate root has a lowest-pair source")
-    print("DECISIVE: first nonvanishing test pair for either lowest sheet-current Fourier mode has total absolute momentum 2")
+    # At the same complex sheet root, the other half-frequency has
+    # p=m+1/4 and q=m+3/4, so the smallest exponent is 1.
+    for integer in range(-3, 4):
+        plus, minus = near[0] + integer, near[1] + integer + 1
+        if plus - minus != -half or overlap(plus, minus) != 1:
+            raise ValueError("second half-frequency has wrong polarization")
+        expected = 2 * integer + 1 if integer >= 0 else -(2 * integer + 1)
+        if abs(plus) + abs(minus) != expected:
+            raise ValueError("second half-frequency has wrong exponent")
+    print("DECISIVE: at a fixed sheet root the two half-frequency modes have first nonzero total absolute momenta 2 and 1")
 
 
 if __name__ == "__main__":
