@@ -84,8 +84,9 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 
-- **No line opens a wall.** Eleven move one, all conditional and none a pick: H8, H9, H16, H17, H18, H21, H22, H23,
-  H26, H27, H28 and H29. Seven make a wall firmer: H3, H4, H5, H10, H12, H15, H19. The rest are silent, or known
+- **No line opens a wall.** Twelve move one, all conditional and none a pick: H8, H9, H16, H17, H18, H21, H22, H23,
+  H26, H27, H28 and H29. [CORRECTED 2026-12-02: it said eleven; the reader's own summary said eleven and its table had
+  twelve.] Seven make a wall firmer: H3, H4, H5, H10, H12, H15, H19. The rest are silent, or known
   mathematics.
 - **What each move would need before it counts:**
   - **H9 (with H10), W1: a chiral pair at rank 2, ramified only at 3.** The pair must be distinct points of the
