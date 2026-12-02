@@ -21756,3 +21756,9 @@ also found nine orbits main's sample had missed, which corrects one line of main
 
 A refiled card fixed both earlier faults but stated one counting identity that fails at its very first element. It is
 returned to say what actually holds there.
+
+## 2026-12-02 — The halving's reach at every level comes down to one count (B2025)
+
+A seat showed that whether the halving keeps its form at every level of the tower is decided by a single number of
+fixed points, which must be three. It proved that number is at least three at every level and found exactly three at
+mod 729. Main checked the identity by hand. What remains is an upper bound.

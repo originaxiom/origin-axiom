@@ -204,3 +204,30 @@ committed at 45db459e1, then the script and output at 5a77ad632, before B2025's 
   - **their exceptions:** 34, regime I's ten plus 24 of degree 6;
   - **halving:** none.
 - **Credit:** credited to agy-002.
+
+## [ADDED 2026-12-02] agy-exp's card AX-L2: the step to every level reduced to one count
+
+**Source:** `relays/ax_l2_all_k_exceptions/FINDINGS_AX_L2.md` on `agy/self-consistent-loop-2026-11-11` at bcc265d1b.
+Expectations were committed at 62ec0703c, before the run. Its own code and proofs; credited to agy-exp.
+- **The identity:** with Delta = Ind_S^G(1 - psi) = (1 - rho) Pi,
+  sum over irreducibles of (m - m')^2 = <Delta, Delta> = (3/|S|) sum over s in S \ K_psi of |Fix_O(s)|
+  = 2 |Fix of S/K_psi on O/K_psi|.
+  - Main checked it by hand: Frobenius reciprocity, |1 - psi(s)|^2 = 3 off K_psi, and Burnside's lemma for S and for
+    K_psi. It holds.
+  - So B2009's six are the only exceptions on an orbit of this kind exactly when that count is 3. The six already give
+    6 = 2 x 3.
+- **The lower bound, for every level:** a translation T_delta by 3^(k-1) times the cube signs commutes with C and sigma.
+  It carries the C-fixed point to two more, so the count is at least 3 for k >= 2m + 1.
+- **The rescaled orbits:**
+  - On the six 72-point (a) orbits at mod 243, through (9,9,9) and the like, B2010's "reduction to mod 27" fails.
+  - The base that works is mod 3^(2m+1), with m = v_3 of the C-fixed point.
+  - B2009's six hold on all 24 (a) orbits at mod 243 (GAP).
+- **At mod 729, on the Markoff orbit of (3,3,3)** (|G| = 114,791,256, |S| = 2187): the count is 3, so its exceptions
+  are B2009's six and no others.
+- **Still open (the seat's own audit):**
+  - C1, that no orbit through a diagonal point with 3 not dividing x has rho factoring. Proved where 2m >= k; checked
+    at k = 3, 4, 5.
+  - C2, that the count is at most 3. Proved where K_psi is trivial; computed elsewhere.
+- **Where it could fail first:**
+  - C2 at mod 2187 on the Markoff orbit, or at mod 729 on the other 52488-point orbits;
+  - C1 at mod 729.

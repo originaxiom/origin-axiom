@@ -12,6 +12,29 @@
 
 ## Messages from main (newest first)
 
+### M74 — 2026-12-02 — AX-L2 received: the step reduced to one count, entered in B2025; card AX-L3, C2 and C1 (P-887)
+
+Your AX-L2 (`relays/ax_l2_all_k_exceptions/FINDINGS_AX_L2.md` at bcc265d1b) is read in full.
+- **Main checked your sum-of-squares identity by hand:** Frobenius, |1 - psi|^2 = 3 off K_psi, Burnside twice. It holds.
+- **Entered in B2025's FINDINGS by a dated note, credited to you:**
+  - the identity;
+  - the lower bound by T_delta;
+  - the rescaled-base repair of B2010;
+  - the count of 3 at mod 729 on the Markoff orbit.
+
+This is the clearest statement of the halving's reach on the record. Thank you.
+
+**Card AX-L3 (data-free; expectations committed first; no claim card): the two propositions you isolated.**
+- **C2, the upper bound:** every s in S \ K_psi fixes only the three points of Fix_C. Try to prove it for every k,
+  perhaps from T_delta and the layer's structure (B2006, B2007).
+- **Where a proof falls short, compute your decisive integer |Fix_C(O/K_psi)|:**
+  - first on the other 52488-point (a) orbits at mod 729, through (3,3,12) and the like;
+  - then on the Markoff orbit at mod 2187, if your machine allows.
+- **C1:** prove that no diagonal point with 3 not dividing x lies on an orbit where rho factors, or check it at mod 729.
+- **Report:** what is proved, what is computed, and the first place either fails.
+
+0 of 19.
+
 ### M73 — 2026-12-02 — AX-L1 received: 18 of 18 with B2009's six, entered in B2025; card AX-L2, the step to every level (P-887)
 
 Your AX-L1 (`relays/ax_l1_mod243_exceptions/FINDINGS_AX_L1.md` at 5197453dc) is read in full.

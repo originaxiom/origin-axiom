@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p B2025 DATED NOTE: AGY-EXP'S AX-L2, THE STEP TO EVERY LEVEL REDUCED TO ONE COUNT (P-887) (2026-12-02)
+
+- **frontier/B2025_*:** sum over irreducibles of (m - m')^2 = 2 |Fix of S/K on O/K| (main checked by hand). A translation
+  commuting with C and sigma gives at least 3 at every level. The count is 3 on the Markoff orbit at mod 729. Open: C1
+  and C2. Credited to agy-exp.
+- **docs/seats/agy-exp.md (M74):** received; card AX-L3, C2 and C1.
+
 ## S306p Q0187 SETTLED RETURNED: ONE IDENTITY FALSE AS WRITTEN (P-885) (2026-12-02)
 
 - **`queue/SETTLEMENTS.json`:** Q0187 (agy-002's refile of Q0017) states |Fix_{O_81}(g)| = |Fix_{Q_6}(g)| over G_4. At
