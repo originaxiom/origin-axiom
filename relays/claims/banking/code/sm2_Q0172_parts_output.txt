@@ -1,0 +1,6 @@
+T3: torsions [1, 5, 2, 3]; T2: det A_G -1, A_G^2 = RL True; fixed lines mod 5 (eigenvalue: lines) A_G {3: [(1, 3)]}, RL {4: [(1, 3)]}, -RL {1: [(1, 3)]}
+DECISIVE: T3, |det(A - I)| for RL, -RL, RL^2, R^3 L is (1, 5, 2, 3): True
+DECISIVE: T2, A_G = [[0, 1], [1, 1]] has det -1 and A_G^2 = RL; A_G (eigenvalue 3), RL (eigenvalue -1) and -RL (eigenvalue +1) fix the single line span(1, 3) mod 5: True
+DECISIVE: main's frame at L_0 = 2, at tau_0 and tau_1, unchanged under T, S (covariant end) and the mirror within 1e-20 in both worlds: True
+NOT RECOMPUTED: DR*, the N = 3 and 7 frames, the 228-dimensional orbit floor; NOT DEFINED: J_cp's weights w_p, a joint, joints_removed
+RESULT: RETURN: the exact parts and the frame's invariances reproduce; the theorem rests on undefined joints
