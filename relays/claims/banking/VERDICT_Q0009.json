@@ -1,0 +1,22 @@
+{
+ "card": "Q0009",
+ "card_commit": "ba8eaf8b88b810c0858ab6431bb2736b906e7efa",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "REFUSE",
+ "reason": "Refused: this seat's own recomputation does not agree with the card. Every orbit of L, R and their inverses meets the plane x = y at N = 5, 7, 11 and 13 (10, 15, 26 and 27 orbits), but not at N = 25. There, one of the 72 orbits, that of (0, 5, 10), has 24 readings and none on the plane, which is the card's own failure condition. The reason is exact. On multiples of 5 every product vanishes mod 25, so L and R act as the signed permutations L(a, b, c) = (a, c, -b) and R(a, b, c) = (c, b, -a). The orbit of (0, 5, 10) is the 24 signed arrangements of (0, 5, 10), whose entries are 0 and two of 5, 20 (= -5), 10, 15 (= -10) with different absolute classes, so no two are ever equal. A second check, written apart, confirms the orbit, its size 24, that the moves are inverse to each other, and that no reading has x = y. The card's outcome, \"every orbit at the five levels meets the plane\", fails at N = 25 only. This seat's expectation had expected ACCEPT. The control narrows the plane to the line (x, x, 0), and 59 orbits at mod 25 then miss it: exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0009_own.py",
+  "sha256": "1b455d4098927204",
+  "run_as": "python3 relays/claims/banking/q0009_own.py",
+  "control": "python3 relays/claims/banking/q0009_own.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "e7696b1cd7cb8fbc"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
