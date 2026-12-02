@@ -21,7 +21,7 @@ passes.
 **Two follow-ups, one patch.**
 1. **The page contract, in gallery.py.** Main had to adapt the page by hand to publish it:
    - the published page is wrapped in its own document skeleton, so the script writes only `<title>`,
-     `<meta name="claude:viewport-fit-sides" content="cover">`, the `<style>`, and the body's content, with no
+     the host's viewport-fit-sides meta tag (its exact name is in main's gallery note, `scratchpad` copy; it carries the host's prefix, kept out of the record), the `<style>`, and the body's content, with no
      doctype, html, head or body;
    - the viewer sets `data-theme="dark"` or `"light"` on the root, so under `:root[data-theme="dark"]` and
      `:root[data-theme="light"]` redefine every colour token the page and the plates' SVGs use. That includes the
