@@ -1,0 +1,5 @@
+seam realization D D^T = H: True; w = 0 kernel = span(e) for H and D^T: True; uniform contribution (e^T rho)^2/(6w): True
+general D (198 nonzero densities): range, unique minimal E_*, V = |E_*|^2/2, no solution off range: True; V > 0: True; scaling lambda^4, 4V, 2F_2 + 4V: True
+DECISIVE: Gauss reduction: range(H) = range(D), E_* = D^T H^+ rho uniquely minimal, V = rho^T H^+ rho / 2 > 0 on nonzero admissible densities, and the seam's realization with e^T rho = 0 at w = 0 and (e^T rho)^2/(6w) at w > 0: True
+DECISIVE: for a quadratic density V(lambda u) = lambda^4 V(u), d/dlambda = 4V at 1 (2F_2 + 4V with a quadratic F_2), so a stationary state under free rescaling with F_2 >= 0 has V = 0 and hence rho = 0: True
+RESULT: ACCEPT: every computed claim reproduces
