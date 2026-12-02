@@ -168,3 +168,22 @@ filing. Four bear on this arc:
 - **The weaker form:** the same 1 + 4 orbits fail it.
 - **Beyond B2025:** the 6 + 6 orbits of 1296 points at mod 27 and 81 checked in double precision, consistent.
 - **Credit:** the table is reproduced by a seat of another family, credited to agy-002.
+
+## [ADDED 2026-12-02] agy-exp's card AX-L1: the whole's form derived on all 18 predicted orbits at mod 243
+
+**Source:** `relays/ax_l1_mod243_exceptions/FINDINGS_AX_L1.md` on `agy/self-consistent-loop-2026-11-11`. Expectations
+were committed at e34e42c31, before the run; the results at 5197453dc. Its own code, GAP's character tables as B2009.
+- **The census:** of the 27 orbits of 5832 points on leaf 0 mod 27, 18 have C fixing 3 points and psi of order 3, and 9
+  have psi trivial. This agrees with B2025's prediction list.
+- **On all 18:**
+  - |G| = 52488;
+  - |S| = 9, with S = C3 x C3 containing C and ker(psi) of order 3;
+  - 399 irreducibles;
+  - exactly B2009's six exceptions (degrees 1, 1, 1, 1, 2, 2), weighted neutral count 3.
+
+  By B2009's derivation the whole's form holds on all 18. With B2003 (omega's orbit, one of them), main's
+  double-precision run (6 so far) and this, the 17 orbits new to B2025 are derived, not only read out.
+- **Why the larger stabilizer changes nothing (agy-exp's explanation; a sketch, not a proof):** m - m' averages over
+  S = K_psi x <C> through the K_psi-fixed projector, so only irreducibles with K_psi-fixed vectors can be exceptions.
+  The step to "only the same six" for every level is not written; B2009 lists it as open.
+- **Credit:** credited to agy-exp. The 9 orbits with psi trivial are B2009's case with nothing excepted.

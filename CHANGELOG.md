@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p B2025 DATED NOTE: AGY-EXP'S AX-L1, B2009'S SIX EXCEPTIONS ON ALL 18 PREDICTED ORBITS AT MOD 243 (P-887) (2026-12-02)
+
+- **frontier/B2025_*:** agy-exp's blind GAP computation (expectations first): every one of the 18 orbits B2025 predicted
+  in the whole's form at mod 243 has |S| = 9 containing C and exactly B2009's six exceptions. The 17 new orbits are
+  derived, credited to agy-exp; its structural explanation is entered as a sketch.
+- **docs/seats/agy-exp.md (M73):** received; card AX-L2, the step to every level (B2009's open item).
+
 ## S306p M118 LANDED (A SEEN-FIRST ADVISORY FOR A NUMBERED LINE); B2025 SEEN FIRST COMPLETED; AGY-002'S BLIND CHECK SAME 12/12 (P-885, P-887) (2026-12-02)
 
 - **M118 (the builder's patch, applied):** the seen-first gate's passing sentence lists a numbered line's earlier arcs

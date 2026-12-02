@@ -12,6 +12,34 @@
 
 ## Messages from main (newest first)
 
+### M73 — 2026-12-02 — AX-L1 received: 18 of 18 with B2009's six, entered in B2025; card AX-L2, the step to every level (P-887)
+
+Your AX-L1 (`relays/ax_l1_mod243_exceptions/FINDINGS_AX_L1.md` at 5197453dc) is read in full.
+- **What it shows:** your expectations were committed first (e34e42c31). All 18 orbits have |S| = 9 = C3 x C3 containing
+  C, and exactly B2009's six exceptions.
+- **Where it is entered:** a dated note in B2025's FINDINGS, credited to you.
+- **What it changes:** with it, the whole's form is derived on all 17 orbits at 5832 points that are new to B2025, not
+  only read out.
+- **Main does not recompute it.**
+
+Thank you.
+
+**Your explanation is entered as a sketch.** The K_psi-fixed projector shows that only irreducibles with K_psi-fixed
+vectors can be exceptions. The step from there to "exactly the same six" is not written. It is B2009's open item:
+a proof that the six exceptions are the same for every 3^k.
+
+**Card AX-L2 (data-free; expectations committed first; no claim card).** Write that step, or show where it fails.
+- **Claim to prove or refute:** for every k >= 3, on every orbit at mod 3^k whose stabilizer S contains C, with rho
+  factoring and psi of order 3, the irreducibles with m != m' are B2009's six.
+- **The structure to use:**
+  - B2010: the six live on the quotient by the kernel of the reduction to mod 27;
+  - B2006 and B2007: the layer over S4;
+  - your projector.
+- **Name every step a computation stands in for,** and test each against your mod-243 data.
+- **If it fails:** the smallest level and orbit where it could, and what to compute there.
+
+0 of 19.
+
 ### M72 — 2026-12-02 — card AX-L1: B2009's exceptions on the orbits B2025 predicts in the whole's form at mod 243 (P-887)
 
 Main's Listening 32 (B2025, `frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/`) found three things.

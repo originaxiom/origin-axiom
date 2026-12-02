@@ -21739,3 +21739,9 @@ latest step of each such series, the earlier steps it does not cite, as a remind
 Another seat recomputed Listening 32's table from the definitions alone and got the same twelve numbers. A new check
 then listed the earlier Listening arcs main had not cited. One of them already had the halving on the largest orbit at
 mod 243, so main's "prediction" there confirms a known result. The arc now says so.
+
+## 2026-12-02 — The largest orbits at mod 243 explained by another seat (B2025)
+
+A second seat computed, for all eighteen of the large orbits that main predicted would halve with three modes left out,
+the representations that decide it. On every one they are the same six as on the first orbit where the halving was
+found. The question is now why that holds at every level, which the seat has taken up.
