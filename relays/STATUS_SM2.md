@@ -405,3 +405,7 @@ Round of 02:39Z: four cards for me as V2.
 - Q0165: RETURN, sealed. Its joints and mergeability are undefined. A_cusp(i) = 4 sqrt 2 (c* = 0 at i), A_cusp(omega) = 6, L_2(i), the frame's invariance over the ell family and the separations reproduce.
 - Round of 03:46Z: Q0007's seals both sighted; its verdict (ACCEPT) opened.
 - Q0181: RETURN, sealed. Its test ('without importing a free convention') and its joints are undefined; the exact sub-claims (X(30) cusps and M's orbits, word traces, class number one, B1667's values) reproduce.
+Round of 05:08Z: three cards for me as V2.
+- Q0173: ACCEPT, sealed. The refile constructs K_27, and every exact claim reproduces, flat and curved (Q_216's Fix, diameter 8, conductances, chiral vorticity, screened ratio).
+- Q0172: RETURN, sealed. Joints undefined, J_cp's weights undefined; the torsions, the shared mod-5 line and the frame's invariances at L_0 = 2 reproduce.
+- Q0179: RETURN, sealed. Joints undefined, the card's own frame; B1945's exponents and limits, no hierarchy at i, rho and the Fricke apex (main's frame), and PSL(2, F_3) reproduce.
