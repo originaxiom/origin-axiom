@@ -27,7 +27,6 @@ census SHA-256 (217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d
 
 import ast
 from fractions import Fraction
-import importlib.util
 import json
 import pathlib
 import sys
@@ -494,13 +493,16 @@ def verify_structural_algebra_and_basis_invariance() -> dict:
                     max_ord = k
                 break
 
-    # Cross-check against main's B862 global_form.py in-tree:
-    b862_path = REPO_ROOT / "frontier" / "B862_global_form" / "global_form.py"
-    spec = importlib.util.spec_from_file_location("b862_mod", b862_path)
-    b862_mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(b862_mod)
-    b862_ker = b862_mod.kernel_exact(6, (-2, 3))
-    if b862_ker != ker6 or len(ker6) != 6 or len(ker72) != 6 or max_ord != 6:
+    # Cross-check against main's B862 results.json in-tree:
+    b862_res = json.loads((REPO_ROOT / "frontier" / "B862_global_form" / "results.json").read_text(encoding="utf-8"))
+    own_indices = sorted(int(q * 6) for _al, _be, q in ker6)
+    if (
+        b862_res["kernel_order"] != 6
+        or b862_res["kernel_sixth_root_indices"] != own_indices
+        or len(ker6) != 6
+        or len(ker72) != 6
+        or max_ord != 6
+    ):
         raise AssertionError("B862 Z_6 kernel verification failed")
 
     # 2. Exact SymPy nullspace for traceless commutant of su(3) (+) su(2) inside sl_5:

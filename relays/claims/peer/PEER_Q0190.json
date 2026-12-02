@@ -25,7 +25,7 @@
   ],
   "script": {
     "path": "relays/claims/peer/peer_q0190/verify_q0190.py",
-    "sha256": "4610518946b98785",
+    "sha256": "541da48174f2e983",
     "depends": [
       "the standard library",
       "numpy",
