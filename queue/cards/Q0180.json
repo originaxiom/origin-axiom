@@ -5,7 +5,7 @@
  "commit": "d76d813ffe8c4a3747b3fa02d34afa7f29fde009",
  "card_path": "relays/claims/CLAIM_2026-12-01_agy_c109_step3_boundary_response_and_fixc_schur.md",
  "title": "Roadmap Step 3 stationary boundary response with both Q0008 registers in one total action S_tot = S_bos + S_spin, Calderon / J-Lagrangian boundary-flux domain, Gauss-flux stationarity and second variation, and kinetic-normalized Fix(C) Schu",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T07:15:24Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "5df47fd2c4fe68be9c61e8485d7d4d2c1af6781673cedace63cfb8ced0de949c"

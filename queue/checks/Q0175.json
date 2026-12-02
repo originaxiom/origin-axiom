@@ -209,20 +209,74 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
-   "verdict": null,
-   "reasons": [
-    "no verdict opened yet"
-   ],
-   "rerun": null
+   "ok": true,
+   "verdict": "ACCEPT",
+   "reasons": [],
+   "rerun": {
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "75a350ca1cae8bdfd547e2834d567f21614eee01",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 9.3,
+    "output_sha256": "e29b0eb29bbd5e0c",
+    "decisive": {
+     "lines": 5,
+     "sha256": "b7400b4df9539369"
+    },
+    "control_exit": 1
+   },
+   "key": [
+    "0b078b11419d72337adc5c4b28a28a4161454117",
+    "f01aea0a7f220bb3ed6f23fea4524e8a4afdd070",
+    "39bd7c48d602bd3da8bca23481ef3ba6e9948153",
+    "2026-12-02T06:43:58Z",
+    "sandbox",
+    null
+   ]
   },
   "V2": {
-   "ok": false,
-   "verdict": null,
-   "reasons": [
-    "no verdict opened yet"
-   ],
-   "rerun": null
+   "ok": true,
+   "verdict": "ACCEPT",
+   "reasons": [],
+   "rerun": {
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "f2441607b9acf757b6f01800099a36ba8c8768f3",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": [],
+    "seconds": 7.8,
+    "output_sha256": "bf358326ce5eb868",
+    "decisive": {
+     "lines": 3,
+     "sha256": "17e7faaf51c667d7"
+    },
+    "control_exit": 1
+   },
+   "key": [
+    "5be28382761af939598430c51b16e07939100b86",
+    "1aabcb124fef5246e9c60ac2e8f699c2b91e4f5a",
+    "92f638d8377b140e9c2dacfa3b0992c6e762c621",
+    "2026-12-02T06:51:14Z",
+    "sandbox",
+    null
+   ]
   }
  }
 }

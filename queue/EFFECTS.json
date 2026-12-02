@@ -58,7 +58,7 @@
   },
   "fam3-v1-high-01": {
    "banked": {
-    "conditions": 8
+    "conditions": 9
    },
    "bear_on_a_joint_or_row": 21,
    "cards": 21,
@@ -71,7 +71,7 @@
   },
   "fam3-v1-high-02": {
    "banked": {
-    "conditions": 9,
+    "conditions": 10,
     "refutes": 1,
     "supports": 1
    },
@@ -103,7 +103,7 @@
  "total": {
   "banked": {
    "adds": 5,
-   "conditions": 37,
+   "conditions": 39,
    "refutes": 1,
    "supports": 6
   },
