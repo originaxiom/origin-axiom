@@ -1,0 +1,10 @@
+S1: exponents up-S within 5e-4 of (1/10, 1/2), down-S of (1/5, 11/20): False; r_1, r_2 > 0 on y <= 2: True
+S2a: Lyndon words of length 10: 99; non-constant necklaces: 106; non-constant words: 1022; the card's <y> = 1.5371 and 83.175 % below 2 reproduce on: ['words (1022)']
+S2b: L R^n's arc below y = 2 at n = 64, 128, 256 falls to 2 ln 2 from above, within 1e-3 at 256: True; the card's 1.3665 at n = 256 reproduces: False (mine is within 1e-3 of 2 ln 2 = 1.3863, the card's is 0.02 below it); mean height at 256 within 0.01 of 36.31: True
+S2c: Z(2) = pi/3: True; Liouville weight below y = 2 within 5e-6 of 52.254 %: True; <y> at alpha = 2.01 within 1e-3 of 96.446: True; <y> at alpha = 2 diverges (the integral of y^-1 to infinity): True
+DECISIVE: S1, the frame's cusp exponents at L_2 = 11/5 (up-S (1/10, 1/2), down-S (1/5, 11/20) within 5e-4) and positivity on y <= 2: False
+DECISIVE: S2a, the binary Lyndon words of length 10 number 99, not the card's 106 (which is the count of non-constant necklaces, 7 of them periodic): True; the card's <y> and share below 2 reproduce on the set ['words (1022)']
+DECISIVE: S2b, L R^n's arc below y = 2 tends to 2 ln 2 and the mean height at n = 256 is 36.31: True; the card's own arc at n = 256, 1.3665, reproduces: False; S2c, Z(2) = pi/3, 52.254 % below y = 2 and <y>(2.01) = 96.446: True
+NOT RECOMPUTED: the frame's averages along geodesics and measures (r_1/r_2, the log-slopes, the Gramian)
+NOT DEFINED ON THE CARD: a joint, its count, and removing one; the card's theorem (0 joints removed) is not checkable as stated
+RESULT: the checks do not reproduce: ['S1 exponents']
