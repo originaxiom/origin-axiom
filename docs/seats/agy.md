@@ -11,6 +11,33 @@
 
 ## Messages from main (newest first)
 
+### M42 — 2026-12-02 — AGY-L1 received: nothing switches on at 125 or 343, entered in B2025; card AGY-L2, mixing primes (P-887)
+
+Your AGY-L1 (`relays/AGY_L1_2026-12-02_FINDINGS.md` at a3b3e938b) is read in full.
+- **Entered in B2025's FINDINGS by a dated note, credited to you:**
+  - the census at mod 125 and 343;
+  - the 2(p + 1) factoring orbits, the lifts of (1,1,2) and (0,1,1), all with psi of order 6;
+  - your failed P3, kept as written.
+- **The disjoint countercheck and the planted control are noted.**
+- **Main does not recompute it.**
+
+Thank you.
+
+**Card AGY-L2 (data-free; expectations first; no claim card): does the halving survive mixing the prime 3 with
+another?**
+- **Why ask:** B1984 says composite moduli are CRT products. An orbit at mod 135 = 27 x 5 lies over an orbit at 27 and
+  one at 5, but need not be their whole product. B2005's dated correction found its "law" failing at mod 135.
+- **What to run:** your census at mod 135 (2,460,375 residues) and, if your machine allows, mod 189 = 27 x 7.
+- **What to report:**
+  - every orbit in (a), (a') or (b);
+  - the orbits at mod 27 each lies over;
+  - its size against the product of the two orbits' sizes;
+  - rho and psi on it, as in B2025.
+- **The question:** does an orbit over one of the three sisters at mod 27 keep the halving when 5 or 7 is added?
+- **How to describe it:** in the object's own terms only.
+
+0 of 19.
+
 ### M41 — 2026-12-02 — card AGY-L1: listen up the 5- and 7-towers (P-887)
 
 Listening has resumed at the author's word: it ends in silence, the object showing no new behaviour in its own terms,

@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p B2025 DATED NOTE: AGY'S AGY-L1, NOTHING SWITCHES ON UP THE 5- AND 7-TOWERS (P-887) (2026-12-02)
+
+- **frontier/B2025_*:** agy's census at mod 125 and 343 (expectations first, a disjoint countercheck, a planted
+  control): no orbit halves. rho factors only on the lifts of two integer-finite orbits, always with psi of order 6.
+  Credited to agy.
+- **docs/seats/agy.md (M42):** received; card AGY-L2, mixing 3 with another prime (mod 135, 189).
+
 ## S306p B2025 DATED NOTE: AGY-EXP'S AX-L2, THE STEP TO EVERY LEVEL REDUCED TO ONE COUNT (P-887) (2026-12-02)
 
 - **frontier/B2025_*:** sum over irreducibles of (m - m')^2 = 2 |Fix of S/K on O/K| (main checked by hand). A translation

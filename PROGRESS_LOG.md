@@ -21762,3 +21762,9 @@ returned to say what actually holds there.
 A seat showed that whether the halving keeps its form at every level of the tower is decided by a single number of
 fixed points, which must be three. It proved that number is at least three at every level and found exactly three at
 mod 729. Main checked the identity by hand. What remains is an upper bound.
+
+## 2026-12-02 — The halving belongs to the prime 3 (B2025)
+
+A seat ran the same census up the towers of 5 and 7 and found the halving nowhere. Where the decisive character
+survives there at all, it never goes quiet at a point, as the rule found at 3 says it must not. The next question is
+whether the halving survives when 3 is mixed with another prime.

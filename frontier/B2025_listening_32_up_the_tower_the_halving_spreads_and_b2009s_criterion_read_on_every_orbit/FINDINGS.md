@@ -231,3 +231,21 @@ Expectations were committed at 62ec0703c, before the run. Its own code and proof
 - **Where it could fail first:**
   - C2 at mod 2187 on the Markoff orbit, or at mod 729 on the other 52488-point orbits;
   - C1 at mod 729.
+
+## [ADDED 2026-12-02] agy's card AGY-L1: nothing switches on up the 5- and 7-towers
+
+**Source:** `relays/AGY_L1_2026-12-02_FINDINGS.md` on `agy/cusp-action-2026-11-20` at a3b3e938b. Expectations were
+committed at 7b4bfe026, before any script. A disjoint countercheck was sealed before the run, and a planted-fault control
+was run. Its own code; credited to agy.
+- **Mod 125 and mod 343 (every orbit up to 2400 points):** no orbit in (a), (a') or (b). Mod 27 was rerun as a control
+  and recovers B2017.
+  - At mod 125: 352 of 522 orbits classified, 170 larger ones left out.
+  - At mod 343: 989 of 1654 classified, 665 left out.
+- **The criterion read at those levels:**
+  - rho factors only on 2(p + 1) orbits: 12 at mod 125, 16 at 343.
+  - Those orbits are the p-adic lifts of two orbits already finite over the integers: (1,1,2) on the Cayley cubic's leaf
+    k = 4, and (0,1,1) on the octahedral leaf k = 2.
+  - On every one of them psi has order 6, and none halves, as the read-out says.
+  - agy's P3, which expected no factoring orbit there, failed and is kept as written.
+- **In the object's terms:** up to the cube of each prime run, the halving is the prime 3's. On the other primes the
+  character survives only on the integer-finite orbits, and there it is never quiet on a stabilizer.
