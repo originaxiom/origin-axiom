@@ -1,0 +1,21 @@
+{
+  "card": "Q0184",
+  "card_commit": "71cb26d1117ab9a115d5e5ca7e57d59a30c27b21",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every claim reproduces exactly from the card's definitions (sympy). - The seam: D = [sqrt(c) B, sqrt(w) I], with B the cyclic incidence, gives D D^T = c(3I - ee^T) + wI. - At w = 0, ker H = ker D^T = span(e), so Gauss needs e^T rho = 0. - At w > 0, the e-component contributes exactly (e^T rho)^2/(6w) to V, with no cross term. - On 198 random integer D, rank-deficient ones included: - range(DD^T) = range(D); - E_* = D^T H^+ rho solves Gauss and is orthogonal to ker D, so it is the unique minimal-norm solution; - V = |E_*|^2/2 = rho^T H^+ rho/2 > 0 on every nonzero admissible rho; - a density off range(D) has no solution. - For a quadratic density, V(lambda u) = lambda^4 V(u), with derivative 4V at 1, and 2F_2 + 4V with a quadratic F_2. So stationarity under free rescaling with F_2 >= 0 forces V = 0, and hence rho = 0. - The electrostatic reading, Gauss as a multiplier, is the card's stated hypothesis. - Control: the reduced energy with its sign flipped. Positivity fails, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0184_gauss.py",
+    "sha256": "36560d6335b3addd",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0184_gauss.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0184_gauss.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "f9441a03416d3c36"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

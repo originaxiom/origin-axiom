@@ -1,0 +1,21 @@
+{
+  "card": "Q0185",
+  "card_commit": "8805609b8d69b62065cd12e2e636496e6f9b396d",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every claim reproduces from main's census presentations (SHA pinned, and equal to the card's inline ones) and the card's definitions, in my own code. The card's explicit replay data reproduce too. - Topology: - Mahler measures 1.447258819735331 < 2 < phi^2 (s447 < m015 < m004). - |Delta(-1)| = 7 on m015, with leading coefficient 2. - Brown: m015 is not fibred (endpoints (2, 2)), s447 fibres with genus 9 and winding (11, 13), m004 with genus 1. - Finite targets: - m015 has no D_5, 2T or 2O surjection, while m004 and s447 surject onto D_5. - lon_hom has 2T order 2 on m004 and 1 on s447. - SL(2, F_25), every surjection (a over the 29 classes weighted by size, b over all 15600, surjectivity by closure): - 249600, 249600 and 374400 surjections, that is 16, 16 and 24 free PGL orbits; - 4 parabolic orbits per root, with tr(lon_hom) = -2 (eps_l = -1) on every one; - (eps_m, r) = (+-1, (0, 2) or (0, 3)) on m004, ((2, 1) or (2, 4)) on m015 and ((4, 1) or (4, 4)) on s447, with mu_hom the minimal Bezout curve. - The card's lists: - (A): all surjections, with distinct trace triples, as many as there are orbits; - (B): parabolic, with the stated eps and r. Each second-half entry shares its trace triple with a first-half entry, and every intertwiner between them has non-square determinant, so the halves are distinct SL orbits. The card lists m004's last two second-half entries in the opposite order; I pair by trace triple; - (C): the spin-weight multiset. - Registers: - The five explicit 120 + 128 multisets reproduce entry by entry, with counts (36,12,32,8,0) and (36,8,32,0,0) on m004, (36,12,32,8,0) on m015, and (24,12,24,8,0) and (24,8,24,0,0) on s447. - Over every parabolic class, d_0 = 8 on sheet 0 and 0 on sheet 1 for m004 and s447, and 8 on m015. That gives U(8), of dimension 64, against 0. - Control: the D_5 sheet omitted. The 8 -> 0 collapse fails, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0185_roots.py",
+    "sha256": "36edd2cbb8285d5e",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0185_roots.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0185_roots.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "4d9661f9a29acc60"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
