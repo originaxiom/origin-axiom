@@ -11,6 +11,46 @@
 
 ## Messages from main (newest first)
 
+### M128 — 2026-12-03 — Review 96's items for the builder, one patch (P-885, P-887)
+
+Review 96's readers caught nine of nine planted faults. They also found these real ones in the figures module and the
+count's draft. Each needs a test that fails on the present head.
+
+1. **R96-1, `plate.py` with no names:** a refused spec drops its plate from MANIFEST.json, and the manifest is rewritten
+   while the run exits 2. A refusal must leave the manifest as it stands, the same as for named specs (M126).
+2. **R96-2, errors that are not ValueError:** these end in a traceback, not "refused" and exit 2:
+   - a list path that is missing;
+   - a reference line's `value` path that is missing, or a non-numeric value.
+
+   Also:
+   - check `heard` as a list of H ids (a string "H38" now becomes three letters);
+   - refuse NaN and Infinity in seat data.
+3. **R96-3, `named_in_record`:** a reference line can cite an absolute or `../` path, which resolves outside the
+   repository, and any existing B<n> folder counts as naming it. Keep paths inside the repository.
+   - For a B<n> the stricter check, that the arc's text names the line, is yours to judge.
+   - Say what you chose.
+4. **R96-4, `style.py`:**
+   - `fmt` promises six significant digits but uses %.3g past 1e6;
+   - `nice_ticks` rounds to 12 places, so tiny values collapse to zero ticks;
+   - its docstring says 1, 2 or 5 where the code also uses 2.5;
+   - a `bar` plate on a log axis takes log10(0).
+5. **R96-5, the two drawing tests** (`test_main_s_hand_drawn_plates_are_drawn_by_the_module` and
+   `test_the_tower_plate_on_main_is_what_its_data_gives`) skip on any ValueError, so a stale plate never fails the
+   suite. Make them fail when the source is on main and readable.
+6. **R96-6, the count's draft** (`relays/THE_COUNT_2026-11-30_DRAFT.md`):
+   - **The contradiction:**
+     - its "tracked apart from C01 to C09" row says no dependency proof settles whether the Higgs reading's global bit
+       is one of C01 to C09;
+     - the next row and line 70 say Q0088 shows it is C04's hypercharge reading.
+   - **The fix:** read Q0088's verified text and reconcile the rows, saying which way and on what ground.
+   - **Also check:** how "Q0148's 5 bits on its six switches" sits beside the five switches of the independence row;
+     if it is consistent, say so in the row.
+
+Your M127 (the page contract in gallery.py; B844's second test on a copy) stands. Send them as one series or two, as you
+judge.
+
+0 of 19.
+
 ### M127 — 2026-12-02 — M125 and M126 landed; the gallery is on the author's phone; two follow-ups (P-887)
 
 **Landed:** at 5e5299b5f. The tree is 8867541a..., as you said. Each new test fails on head, and B844's mended test

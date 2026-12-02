@@ -28,13 +28,13 @@ referees)
 | id | voice | what the object did | followed | wall reading |
 |---|---|---|---|---|
 | H1 | Voice 1 | The real Markoff tree (12,286 nodes to depth 12) lies on the 3-adic sphere v_3 = (1,1,1) with gcd 1. p = 3 has no smooth unit points at any depth; p = 2 kills inner shells. | — | silent |
-| H2 | Voice 1 | The Markoff orbit mod 3^n has 8, 72, 648, 5832, 52488 points. The one-coordinate chain closes in exact cycles C2, C6, C18 through mod 27, then branches uniformly 4 ways (1:2:2:1) at mod 81 and 8 ways at 243. The eccentricity freezes (24, 24, 25). | A2-V1 (agy-002, M95) | silent |
+| H2 | Voice 1 | The Markoff orbit mod 3^n has 8, 72, 648, 5832, 52488 points. The one-coordinate chain closes in exact cycles C2, C6, C18 through mod 27, then branches uniformly 4 ways (1:2:2:1) at mod 81 and 8 ways at 243. The eccentricity freezes (24, 24, 25). | A2-V1 (agy-002, M95): it does not freeze further up (H40) | silent |
 | H3 | Voice 1 | The new fibre's eigenvalue falls 0.986507, 0.945348, 0.936741, below the 3-regular Ramanujan bound 2 sqrt 2 / 3; the global lambda_2 stays pinned at mod 27's value 0.9865073342. The primes p >= 5 form a flat expander family. | A2-V1: the dip was a one-level transient (H38) | firms W5 |
 | H4 | Voice 2 | All 8 non-invertible endomorphisms of F_2 shear the kappa-foliation: kappa' - 2 = (kappa - 2) Q_phi. (0,0,0) is fixed exactly when det M_phi is odd. | — | firms W3 |
 | H5 | Voice 2 | Under Haar measure on SU(2), the expected kappa flows irreversibly. Period doubling goes up, 1/2 -> 1 -> 4/3 -> 3/2 -> 54/35; Thue-Morse goes 1/2 -> 1/3 -> 5/6 -> 25/21; (a^2 b, a b^2) goes down across zero, 1/2 -> 1/6 -> -1/15. Opposite arrows of time coexist. | — | firms the dynamics wall (unnamed), W2 |
 | H6 | Voice 3 | Quantized (the skein algebra at odd N = 3, 5, 7), the smooth rays stay irreducible. Only the singular nodes (0,0,0) and (2,2,2) collapse; (0,0,0) splits as a non-split extension of algebra dimension N^2 - N + 1. | CH-V3: (N - 1)/2 splits; the voice's is t = 1 (H42) | silent (N chosen) |
 | H7 | Voice 3 | On the quotient V_{N-1} the quantum SL(2,Z) acts with vanishing braid cocycle. At N = 3 it gives the binary octahedral group 2O (order 48) over S_4. | CH-V3: S_4 recurs at each odd N from 3 to 17 on the 2-dimensional layer (H44, H48) [corrected 2026-12-02 at chat1's word: it said "every odd N"] | silent (N chosen) |
-| H8 | Voice 4 | The Goldman area is exactly 2 pi (pi - theta), with a round 2-sphere pinch as kappa -> -2. An order-to-chaos transition for R o L runs across kappa in [-0.618, 0], from the cat map (2 ln phi) at the pillowcase to an order-3 rotation (0) at (0,0,0). | Listening 33 (main): gradual, not sharp (H46, H47) | MOVES W3, conditional |
+| H8 | Voice 4 | The Goldman area is exactly 2 pi (pi - theta), with a round 2-sphere pinch as kappa -> -2. An order-to-chaos transition for R o L runs across kappa in [-0.618, 0], from the cat map (2 ln phi) at the pillowcase to an order-3 rotation (0) at (0,0,0). | Listening 33 (main): gradual, not sharp (H46, H47) | MOVES W3, conditional; [2026-12-03, the fourth reading: its condition, a window that narrows to one value, is answered no by H46 and H47, so the move falls] |
 | H9 | Voice 5 | At rank 2 (SL(3) characters of F_2), the achiral point (0,0,0) splits into a chiral pair 0+ and 0- with [A,B] = omega^(-+1) I. It is ramified only at p = 3, first split over F_7, and its orbits over F_p are disjoint. | — | MOVES W1, conditional |
 | H10 | Voice 5 | The tangent space at 0+- is permutation matrices on F_3^2 minus 0, generating 2T = SL(2,F_3) under <L, R>, and GL(2,F_3) with CP. It decomposes as 8 = (1 + 3) even + (2' + 2'') odd, with CP fusing 2' + 2'' into one 4. | — | firms W1 |
 | H11 | Voice 6 | Over all 701 census manifolds with H_1 = Z: 689 fail Fox-Milnor; m137 is alone Alexander-trivial; m016 and m119 are the Lehmer minimum. In the spotlight seven, m004 is alone amphichiral (non-slice by Arf = 1) and m032 alone Fox-Milnor slice. Vol(m015) = Vol(m016) while their 4D invariants differ. | — | silent |
@@ -83,18 +83,18 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 | H41 | agy-002 (A2-V1) | Exact laws at every level: the one-coordinate chain's degree is 2 S(n-1), and a new weight tier appears at every even n (3 tiers at n = 6, 4 at n = 8, 5 at n = 10). Its new-fibre spectrum sits at 2/3 +- 3^(-(n-1)/2). A (3 lambda +- 1)/4 map carries the walk's spectrum onto the symmetric six-move sum's. | A2-V1b | silent (known in kind) |
 | H42 | chat1 (CH-V3; `relays/CHAT1_TO_CC_2026-12-02_A126_CHV3_THE_NODES_AS_N_RUNS.md` on `chat1/web-seat`) | Quantized (the skein algebra of the once-punctured torus at N = 2 to 12), at odd N: smooth points stay irreducible. At both nodes (0,0,0) and (2,2,2), one puncture weight keeps the representation irreducible, and every other gives a non-split two-layer module (t, N - t) with t fixed by the weight. Weights h and 1/h give the same pair in the other order; there are (N - 1)/2 splits. | CH-V3b (chat1, M113) | silent (N chosen; partly known) |
 | H43 | chat1 (CH-V3) | At even N the two nodes part. (2,2,2) keeps the odd shape with only the splits where t + N/2 is odd. At (0,0,0) the algebra shrinks to (N/2)^2 at every weight and point, and no layer is simple. | CH-V3b | silent (N chosen; known in kind) |
-| H44 | chat1 (CH-V3) | The quantum SL(2,Z) acts projectively on every simple layer; the layers do not move along the fibre curve. At (0,0,0) the 2-dimensional layer carries S_4 (preimage 2O) at every odd N from 3 to 9, so N = 3 is not singled out. The 3-dimensional layer gives a finite group of order 24 N^2. From dimension 4 up the group is infinite, and T stays semisimple, of order 4N. | CH-V3b | firms W4, weakly |
+| H44 | chat1 (CH-V3) | The quantum SL(2,Z) acts projectively on every simple layer; the layers do not move along the fibre curve. At (0,0,0) the 2-dimensional layer carries S_4 (preimage 2O) at every odd N from 3 to 9, so N = 3 is not singled out. The 3-dimensional layer gives a finite group of order 24 N^2 [from N = 5 (H48); at N = 3 the 3-dimensional module is the unsplit one]. From dimension 4 up the group is infinite, and T stays semisimple, of order 4N. | CH-V3b | firms W4, weakly |
 | H45 | chat1 (CH-V3) | At (2,2,2) the middle split's two layers carry finite groups of orders 12, 60, 168, 324 at N = 3, 5, 7, 9 (chat1: A_4, A_5, PSL(2,7), and 324 = |SL(2,Z/9)|/2), with T of order N. Main's reading, not chat1's claim: these are the orders of PSL(2,Z/N). Above dimension floor(N/2) + 1, T has a Jordan block. | CH-V3b | silent (known in kind: the level-N congruence quotient) |
-| H46 | main (Listening 33; `docs/figures/listening-33/`, script, output and expectations committed together) | On F_2's SU(2) leaves (kappa in (-2, 2)), R o L is regular near kappa = -2: every sampled orbit's finite-time exponent is about 0.002. Orbits that separate appear from about kappa = -1.2. Their share rises gradually: 5 percent at -1.02, half at -0.5, 95 percent at +0.14, all from about +0.9. Voice 4's "sharp transition across [-0.618, 0]" is the middle of a gradual mixed regime. Known in kind (main recalls R. Brown, 1998, on Anosov mapping classes on SU(2) characters of the punctured torus; not read here). | — | |
-| H47 | main (Listening 33) | The mean finite-time exponent of R o L rises smoothly with the leaf, from about 0.002 near kappa = -2 to 0.917 at kappa = 1.98, toward the cat map's 2 ln phi = 0.962 at the pillowcase. No leaf stands out along the way. | — | |
-| H48 | chat1 (CH-V3b; `relays/CHAT1_TO_CC_2026-12-02_A127_CHV3B.md` on `chat1/web-seat`) | Quantized, odd N = 11 to 17: the nodes' modules show nothing new past N = 9 (one irreducible weight, every split (t, N - t) by the same rule, on 1,064 representations), and N = 15 behaves like the primes. S_4 on the 2-dimensional layer at (0,0,0) at each odd N from 3 to 17, and the 3-dimensional layer's group of order 24 N^2 from 5 to 17. | CH-V3c (chat1, M114) | |
-| H49 | chat1 (CH-V3b) | At (2,2,2) the middle split's groups have orders 12, 60, 168, 324, 660, 1092, 1440, 2448 for N = 3 to 17, the orders of PSL(2,Z/N) (main's reading, confirmed in element orders at N = 11, 13, 17). At even N = 4 to 14 the middle split's larger layer has order 96, 288, 768, 1440, 2304, 4032, twice |SL(2,Z/N)| (chat1's reading of the outputs). | CH-V3c | |
-| H50 | chat1 (CH-V3b) | New: on every odd layer of dimension d >= 5 at (0,0,0), the quantum SL(2,Z) acts semisimply with two non-isomorphic irreducible pieces. The larger has dimension 3, 6, 6, 9, 9, 12, 12 for d = 5 to 17, always a multiple of 3 (3 floor((d+1)/4), a fit). Every other layer there is irreducible. At (2,2,2) only the middle split at composite N splits ((4,1) at N = 9; (4,3) and (6,2) at N = 15). | CH-V3c | |
-| H51 | chat1 (CH-V3b) | New: which layers keep a definite (compact) form depends on the embedding of A. Only the 2- and 3-dimensional layers at (0,0,0) are compact at every embedding. Every larger layer is compact at some embeddings and hyperbolic at others. The line d = (N + 3)/2 seen at A = e(1/2N) belongs to that embedding, not to the object. | CH-V3c | |
+| H46 | main (Listening 33; `docs/figures/listening-33/`, script, output and expectations committed together) | On F_2's SU(2) leaves (kappa in (-2, 2)), R o L is regular near kappa = -2: every sampled orbit's finite-time exponent is about 0.002. Orbits that separate appear from about kappa = -1.2. Their share rises gradually: 5 percent at -1.02, half at -0.5, 95 percent at +0.14, first all at +0.48, and all above about +1.06 [corrected 2026-12-03, Review 96: it said "all from about +0.9"]. Voice 4's "sharp transition across [-0.618, 0]" (Voice 4's word, in its referee script) is the middle of a gradual mixed regime. Known in kind (main recalls R. Brown, 1998, on Anosov mapping classes on SU(2) characters of the punctured torus; not read here). | — | firms W3 and the dynamics wall (known in kind) |
+| H47 | main (Listening 33) | The mean finite-time exponent of R o L rises smoothly with the leaf, from about 0.002 near kappa = -2 to 0.917 at kappa = 1.98, toward the cat map's 2 ln phi = 0.962 at the pillowcase. No leaf stands out along the way. | — | firms W3 and the dynamics wall (known in kind) |
+| H48 | chat1 (CH-V3b; `relays/CHAT1_TO_CC_2026-12-02_A127_CHV3B.md` on `chat1/web-seat`) | Quantized, odd N = 11 to 17: the nodes' modules show nothing new past N = 9 (one irreducible weight, every split (t, N - t) by the same rule, on 1,064 representations), and N = 15 behaves like the primes. S_4 on the 2-dimensional layer at (0,0,0) at each odd N from 3 to 17, and the 3-dimensional layer's group of order 24 N^2 from 5 to 17. | CH-V3c (chat1, M114) | firms W3 and W4, weakly |
+| H49 | chat1 (CH-V3b) | At (2,2,2) the middle split's groups have orders 12, 60, 168, 324, 660, 1092, 1440, 2448 for N = 3 to 17, the orders of PSL(2,Z/N) (main's reading, confirmed in element orders at N = 11, 13, 17). [Here PSL(2,Z/N) means SL(2,Z/N)/{+-1}; at N = 15 that is 1440.] At even N = 4 to 14 the group on the middle split (N/2 - 1, N/2 + 1)'s larger layer has order 96, 288, 768, 1440, 2304, 4032, twice |SL(2,Z/N)| (chat1's reading of the outputs). | CH-V3c | silent (known: the finite Weil representation) |
+| H50 | chat1 (CH-V3b) | New: on every odd layer of dimension d >= 5 at (0,0,0), the quantum SL(2,Z) acts semisimply with two non-isomorphic irreducible pieces. The larger has dimension 3, 6, 6, 9, 9, 12, 12 for d = 5 to 17, always a multiple of 3 (3 floor((d+1)/4), a fit). All the remaining layers there are irreducible. At (2,2,2) only the middle split at composite N splits ((4,1) at N = 9; (4,3) and (6,2) at N = 15). | CH-V3c | silent ((2,2,2): known; (0,0,0): not identified) |
+| H51 | chat1 (CH-V3b) | New: which layers keep a definite (compact) form depends on the embedding of A. Only the 2- and 3-dimensional layers at (0,0,0) are compact at every embedding. Every larger layer at (0,0,0) is compact at some embeddings and hyperbolic at others [scope made explicit 2026-12-03, at the fourth reading: at (2,2,2) the middle split carries a finite group, so it is compact at every embedding]. The line d = (N + 3)/2 seen at A = e(1/2N) belongs to that embedding, not to the object. | CH-V3c | firms W7 (known in kind) |
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 
-- **No line opens a wall.** Twelve move one, all conditional and none a pick: H8, H9, H16, H17, H18, H21, H22, H23,
+- **No line opens a wall.** Twelve move one, all conditional and none a pick [Review 96: the reader's summary; on their lines H16 and H27 say "weak", H21 and H23 "known", and H29 has no qualifier]: H8, H9, H16, H17, H18, H21, H22, H23,
   H26, H27, H28 and H29. [CORRECTED 2026-12-02: it said eleven; the reader's own summary said eleven and its table had
   twelve.] Seven make a wall firmer: H3, H4, H5, H10, H12, H15, H19. The rest are silent, or known
   mathematics.
@@ -137,13 +137,47 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 
 ## The third wall reading (2026-12-02; H42 to H45; a cold reader as before)
 
-- **No line opens or moves a wall.** H44 makes W4 a little firmer: S_4 on the 2-dimensional layer at every odd N means
+- **No line opens or moves a wall.** H44 makes W4 a little firmer: S_4 on the 2-dimensional layer at every odd N [corrected 2026-12-03, Review 96: at each odd N from 3 to 9 when read, and to 17 since (H48)] means
   N = 3 is not singled out. The rest are silent.
 - **What it is to the walls:** the quantized object's structure depends on N, and N is chosen by hand. Its layers and
   groups are partly known mathematics:
   - the skein algebra at roots of unity (Frohman, Kania-Bartoszynska and Le; Bonahon and Wong);
   - the level-N congruence quotient, for the PSL(2,Z/N) orders.
 - **What would change that:** a native source for N, from the object itself rather than chosen.
+
+## The fourth wall reading (2026-12-03; H46 to H51; a cold reader as before)
+
+- **No line opens or moves a wall, and one earlier move falls.**
+  - H46 and H47 make W3 and the dynamics wall firmer. They answer the first reading's condition on H8 ("must be
+    derived ... does it narrow to one value?") with no, so H8's conditional move of W3 no longer stands.
+  - H48 makes W3 and W4 a little firmer: no N between 3 and 17 is singled out.
+  - H51 makes W7 firmer: which layers are compact is a property of the chosen embedding, not a read-out.
+  - H49 and H50 are silent.
+- **What they are to known mathematics:**
+  - **H46 and H47:** in kind, Anosov mapping classes on SU(2) characters of the punctured torus (R. Brown, 1998, recalled
+    by the reader). The map is near a finite-order rotation at the quaternion point, KAM curves persist there, and it
+    approaches the linear map at the pillowcase. A mixed regime between the two is generic.
+  - **H49, and the (2,2,2) half of H50:** the finite Weil representation of SL(2,Z/N) and the congruence property. The
+    reader checked the composite cases by hand: W_15 = W_3 (x) W_5 gives 8 = 6 + 2 and 7 = 4 + 3, and at N = 9 the
+    indicator of 3Z/9Z gives 5 = 4 + 1.
+  - **H51:** Galois conjugates of quantum representations (Funar; Masbaum and Reid; Gilmer and Masbaum).
+  - **H48:** possibly Aut(Q_8) = S_4, which would explain its independence of N (moderate confidence).
+  - **Not identified:** the (0,0,0) half of H50, and H48's group of order 24 N^2. The reader's guess for H50's 3 (the
+    index-3 action on H_1(T; Z/2)) is low to moderate, unchecked.
+- **What would change that:**
+  - for W3 from the dynamics: a jump in an exponent at some leaf that survives changes of the time cutoff, the threshold
+    and the sampling measure;
+  - for H50's 3 to bear on W4: a multiplicity the object forces, not the index-3 action every once-punctured torus has,
+    and then W6;
+  - for H48 to H51: a native source for N and for the embedding.
+- **The reader's notes on wording, taken up the same day:**
+  - H51 is scoped to (0,0,0);
+  - H49 says which group, and which split at even N;
+  - H50's "every other layer" now reads "all the remaining layers";
+  - H44's 24 N^2 range is stated.
+
+The closed-doors view truncates its claims, and 531 doors carry no text, so "no closed door covers it" means none among
+those whose text is visible.
 
 ## What has not been heard yet (named so it is not forgotten)
 

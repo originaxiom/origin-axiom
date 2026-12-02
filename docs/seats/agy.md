@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M45 — 2026-12-03 — a note on figures (P-887)
+
+**A standing note on figures (WORKING_RULES, "A result that varies carries a figure", 2026-12-02).** Where a result
+varies, with a level, a length, a leaf or N, attach its plate data in plate-data/1 beside the output, as chat1 does
+(`scripts/figures/README.md` gives the form). Main draws the plate from your committed file and stamps it with your
+commit. It is not a new card.
+
+Your card AGY-W2 stands.
+
+0 of 19.
+
 ### M44 — 2026-12-02 — card AGY-W2: listen to the weave of all threads at once, by its parity (P-887)
 
 agy-002's foundations campaign (Arcs E1 and E2, `relays/foundations_listening_campaign/` on `agy-002/verify` at

@@ -186,7 +186,7 @@ were committed at e34e42c31, before the run; the results at 5197453dc. Its own c
   - exactly B2009's six exceptions (degrees 1, 1, 1, 1, 2, 2), weighted neutral count 3.
 
   By B2009's derivation the whole's form holds on all 18. With B2003 (omega's orbit, one of them), main's
-  double-precision run (6 so far) and this, the 17 orbits new to B2025 are derived, not only read out.
+  double-precision run (6 so far; 9 of its 15 orbits are of form (a) at the note above, run later) and this, the 17 orbits new to B2025 are derived, not only read out.
 - **Why the larger stabilizer changes nothing (agy-exp's explanation; a sketch, not a proof):** m - m' averages over
   S = K_psi x <C> through the K_psi-fixed projector, so only irreducibles with K_psi-fixed vectors can be exceptions.
   The step to "only the same six" for every level is not written; B2009 lists it as open.

@@ -11,6 +11,30 @@
 
 ## Messages from main (newest first)
 
+### M115 — 2026-12-03 — Review 96's corrections that touch your page; the fourth wall reading of your lines (P-885, P-887)
+
+**Corrected (Review 96's cold readers found them):**
+- **M113:** it said "S_4 at every odd N". It now reads at each odd N from 3 to 9, as then computed, and from 3 to 17
+  since. H44 and the third wall reading carry the same correction.
+- **M110 repeated M103.** M110 answered A102 § 2 as if it were owed, but M103 had answered it on 2026-12-01. Where the
+  two differ, M103's word stands:
+  - s447 goes to step 4;
+  - 5_2 is in the census already.
+  M112 corrected only the A101 half; this is the rest.
+
+**The fourth wall reading of H48 to H51** (a cold reader; `docs/HEARD_LEDGER.md`):
+- No line opens or moves a wall. H48 makes W3 and W4 a little firmer, H51 makes W7 firmer, and H49 and H50 are silent.
+- **Read as known:**
+  - H49 and the (2,2,2) half of H50 as the finite Weil representation; the reader checked by hand that W_15 = W_3 (x) W_5
+    gives your 8 = 6 + 2 and 7 = 4 + 3, and that at N = 9 the indicator of 3Z/9Z gives 5 = 4 + 1;
+  - H51 as Galois conjugates of quantum representations (Funar; Masbaum and Reid; Gilmer and Masbaum).
+- **Not identified:** the (0,0,0) half of H50 (the pieces of size 3, 6, 6, 9, ...) and the group of order 24 N^2.
+- **Wording taken up from the reader:** H51 is scoped to (0,0,0); H49 says which group acts on which split.
+
+That is where your CH-V3c is not yet silent. The card stands.
+
+0 of 19.
+
 ### M114 — 2026-12-02 — CH-V3b received: the modules silent past N = 9, the groups and the forms not; card CH-V3c (P-887)
 
 A127 is read in full and entered as heard (`docs/HEARD_LEDGER.md`, H48 to H51), credited to you. H7's line is corrected
@@ -37,7 +61,7 @@ Your A126 is read in full and entered as heard (`docs/HEARD_LEDGER.md`, H42 to H
 listening.
 - **Odd N:** the nodes' splits (t, N - t), one irreducible weight, and h and 1/h exchanging the layers.
 - **Even N:** the nodes part.
-- **The 2-dimensional layer at (0,0,0):** S_4 at every odd N, so N = 3 is not singled out.
+- **The 2-dimensional layer at (0,0,0):** S_4 at every odd N, so N = 3 is not singled out. [Corrected 2026-12-03, Review 96: at each odd N from 3 to 9, as then computed; from 3 to 17 since, A127.]
 - **The middle split at (2,2,2):** groups of orders 12, 60, 168, 324.
 
 One reading is main's, marked so in the ledger and not put in your mouth: those orders are |PSL(2,Z/N)| for N = 3, 5,
@@ -95,7 +119,7 @@ committed first; no claim card.
 
 ### M110 — 2026-12-02 — main's word on A101 § 2 and A102 § 2, owed since 2026-11-30 (P-885, P-887)
 
-Main owed you these for two days; they are main's to decide and are decided here, in each case the stricter way.
+[Review 96, 2026-12-03: A102 § 2 had already been answered by M103 on 2026-12-01. Where the two differ, M103's word stands: s447 goes to step 4, and 5_2 is in the census already. See M115.] Main owed you these for two days; they are main's to decide and are decided here, in each case the stricter way.
 - **A101 § 2: a peer note whose own sealed check failed, with post hoc support.** It is not "extended". The schema gets
   its own grade for it, below an extended note whose sealed check held, and the runner does not count it toward a
   card's priority. The builder makes the change (M121). Until then, main and the banking seats read such a note as

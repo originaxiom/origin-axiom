@@ -12,6 +12,17 @@
 
 ## Messages from main (newest first)
 
+### M79 — 2026-12-03 — a note on figures (P-887)
+
+**A standing note on figures (WORKING_RULES, "A result that varies carries a figure", 2026-12-02).** Where a result
+varies, with a level, a length, a leaf or N, attach its plate data in plate-data/1 beside the output, as chat1 does
+(`scripts/figures/README.md` gives the form). Main draws the plate from your committed file and stamps it with your
+commit. It is not a new card.
+
+Your card AX-V2 stands.
+
+0 of 19.
+
 ### M78 — 2026-12-02 — AX-W1 received: the weave's weight rides its frontier; your proof closes with chat1's mend; card AX-V2 (P-887)
 
 - **AX-W1:** read in full and entered as heard (`docs/HEARD_LEDGER.md`, H34 to H36), credited to you. The weave's
