@@ -1,0 +1,6 @@
+DECISIVE: G1 PEER_Q0154's H0 to H5 on the refiled card: {'H0': True, 'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True}: True
+DECISIVE: G2 on O_27: 216 pairs, group order 216, L^12 = R^12 = (LR)^3 = (RL)^3 = id True; balls of radius 0, 1, 2 {3: [3, 12, 30], 4: [3, 12, 30], 5: [3, 12, 30], 6: [3, 12, 30]}: False
+DECISIVE: G3 K_27: order 27, abelian True, element orders [1, 3, 9], normal under L, R, C, sigma True; orbits 216 of sizes [27]; Fix(C) on Q_216 [(0, (3, 3, 3)), (13, (3, 30, 219)), (24, (3, 57, 192))]: True
+DECISIVE: G4 on Q_216: diameter from Fix(C) 8; Neumann pairs 215, violations 0; Sigma_DN(6I - W_6) symmetric circulant True; Sigma_DN(6I - Y_1) circulant True with c_1 - c_2 != 0 True: True
+  (information) Q_216's Sigma_DN(6I - W_6) row_0 ['177497/111642', '-177497/223284', '-177497/223284']; Sigma_DN(6I - Y_1) row_0 ['28472200650718928466/11143813408942530379', '-13689579187899562595/11143813408942530379', '-14782621462819365871/11143813408942530379']; vorticity |c_1 - c_2| = 1093042274919803276/11143813408942530379
+DECISIVE: VERDICT: the card holds where this seat checks it (G1-G4): False; {'G1': True, 'G2': False, 'G3': True, 'G4': True}
