@@ -1,0 +1,12 @@
+DECISIVE: plant V0 alone, its check holds: False
+V0 exit 1
+DECISIVE: plant V1 alone, its check holds: False
+V1 exit 1
+DECISIVE: plant V2 alone, its check holds: False
+V2 exit 1
+DECISIVE: plant V3 alone, its check holds: False
+V3 exit 1
+DECISIVE: plant V4 alone, its check holds: False
+V4 exit 1
+DECISIVE: plant V5 alone, its check holds: False
+V5 exit 1
