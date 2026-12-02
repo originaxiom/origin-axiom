@@ -1,0 +1,21 @@
+{
+  "card": "Q0125",
+  "card_commit": "2a924c215b9a158edf802fa4a4280aff98bca375",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: with the two gaps my Q0095 verdict named now closed on the card (F_u defined, L_2(i) frozen), every failure condition comes out, and so do the card's readouts. Recomputed with my own code from the card's definitions (mpmath at 34 digits), reading nothing of the producer's files or its referee's. 576 exact-order-30 points; ord(M) = 60; min_cover_deg = 12, whose fixed set is P96 (96 points) in 8 orbits of 12 with the stated seeds; |<W(T), W(S)>| = 48, 24 modulo +-I_3, ord W(M) = 3. Building S(t), r_s, F_u, C_s, M_W and Y_hat_sec as defined (theta[u, v] summed as sum_m exp(i pi (m + u)^2 t + 2 pi i (m + u) v), the card's product term by term), Y_hat_sec(gamma t, p gamma^-1; L + ln|C t + D|) = e^(i phi) W(gamma) Y_hat_sec(t, p; L) W(gamma)^T holds to 1e-28 at t = 23/100 + 147i/100 with the frozen L, for gamma = T and S, on three points of Orbit 0 in all three sectors (for T only in the card's reading, p gamma^-1 with W(gamma)). The nodes tau(ln phi) = 1 + i and tau(3 ln phi) = (3 + i)/2; on Orbit 0, with the 24 slices, links and collar as stated, the cut-free Floquet tensor gives orb0_ckm_diag = 0.98344 and up_r = 0.20276 > 0.20, the card's values; p -> -p pairs the orbits as (0~2, 1~6, 3~4, 5~7) with equal singular-value ratios to 1e-25. On 8^3_4: the relator and p_l = id on the sheets, cusps (0, 1), (1, 2), (2, 2), im_tau_F = 2 sqrt 3, sqrt 3, sqrt 3, spin traces rho_0 [[-2, -2], [2, -2], [2, -2]] and rho_1 [[2, -2], [2, -2], [2, -2]], decay on all three, hol_orders [3, 3]. Not checked: the 72-matrix Haar scrambling (an invariance of the construction) and the 8-orbit shell value 0.51448, which the card does not define. The control links the slices by W(T) in place of W(M) and moves the collar by 1: orb0_ckm_diag becomes 0.7939 and up_r 0.1687 < 0.20, and it exits 1. My decisive lines print booleans and five-digit values from mpmath only.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0125_frameC.py",
+    "sha256": "d6118715f1f375ca",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0125_frameC.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0125_frameC.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "7d7eef017c8836dd"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

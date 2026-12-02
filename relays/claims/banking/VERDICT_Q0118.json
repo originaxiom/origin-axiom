@@ -1,0 +1,21 @@
+{
+  "card": "Q0118",
+  "card_commit": "a751f6978bfaeb0a7274a9d633026f92ae0eecb0",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: one of the card's four rows cannot be rebuilt from the card. Row 324 is read on a sample, 'at most 16 lines each, seed 1729', on 7 of B1729's orders at B1729's two points moved into the cell. That sample is drawn by the producer's own script: B1729 on main uses every line, and nothing on main or on the card names the generator or the drawing rule, so I cannot decide row 324's medians or its order-5 bound on the card's sample. Everything else the card defines reproduces on main's own instrument. Main's B1838 exact_end_web_seat.py, with B1667's accessory parameter and B1726's census (B1656's channels, B1691's Higgs), unchanged on this branch since 88a1e9474, is loaded from main's tree, not from the card's folder: - On Re tau = 0, track() returns the stuck c, 8.19e-4. c* = Re c reached from Re tau = 0.01, 0.005, 0.0025 is stable, with spreads 2e-10 at 3.1i, 1e-11 at 3.5i and 2e-6 at 1.6i (the card reports 5e-5 at 1.6i). All are below 1e-4. - Order 12 at 3.1i, all 48 lines of exact order 12 up to sign, both horocycles and both readings, exact twisted norms: every lepton m1/m3 is at most 1e-12 at c*. At the stuck c the largest is within 1% of 8.814e-10 (Q0). - Order 9 at 3.5i, all 36 lines: every lepton m1/m3 is above 1e-12 at c*, and some fall below the sealed 1e-6 bar, as the card says. - Row 315, on the first nine of B1701's 27 tied lines in B1701's own order on main, with the tied unit Higgs, all sectors and B1701's readings, at 1.6i (c*) and 0.5 + 2.4i, both horocycles, exact and small-cut (B1667's column) norms: max |m2/m3 - 1| is below 1e-12. Not decided here: P2, which the card reads from the sealed output. The card's thresholds are its own, set with the outputs known; the readings clear them widely, except Q0's 1% band, which is a choice. Fix: state row 324's sample on the card (its lines, or its generator and draw), or read row 324 on every line of the seven orders.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0118_exact.py",
+    "sha256": "7d2de52dfdec02fb",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0118_exact.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0118_exact.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "43f6eba496b43233"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

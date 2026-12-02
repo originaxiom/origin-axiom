@@ -1,0 +1,21 @@
+{
+  "card": "Q0126",
+  "card_commit": "071244c86df98c6beba3967486bd9f01ae98fcaa",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: what the card defines comes out in my own recomputation, but two of its four parts rest on objects or inputs a banking seat does not have. Recomputed with my own code (my Q0116 construction, with 2T = SL(2, F_3) added), reading nothing of the producer's files, its scope card, its input file or its referees; the 14 presentations from main's frozen census (M13, checked by its hash). C1: T_S^2 = T_C^3 = (T_S T_C)^3 = -I; |Im(SL(2, Z) -> 2O x 2T)| = 1152, R = S C has order 8 in 2O and 6 in 2T, R^12 -> (-1, +I); |tilde_G_k| = 432, 3888, 104976 and |hat_G_k| = 3456, 31104, 839808, |hat_H_k| = 48, 48, 144, with ker(hat_G_k -> tilde_G_k) a Q_8 inside hat_H_k; hat_H_3 has commutator subgroup 8, abelianisation 6, centre 4, 14 classes, z_2T in the commutator and z_2O not. C2, as defined: the six characters of hat_H_3 are trivial on z_2T and give dim Hom(H_3^+, Ind chi) = 0 for L_15 and L'_15 (Frobenius reciprocity); K_p maps to +1 in 2O and to ((1, 1), (1, 2)) of order 4 in 2T, has order 3 in tilde_G_5 and 12 in hat_G_5, and N = <<K_p^4>> has 27 elements, all in the kernel to O_81 and to 2O x 2T. C3: #2O = 0 on the twelve named manifolds other than s447 (144) and s560 (48); every 2O surjection of those two has 27 valid and 18 surjective lifts of 81 to tilde_G_3 (2592 and 864 surjections); from one, 27 of 81 lifts through the kernel of order 9 are valid at tilde_G_4 and generate it, and 6561 = 27 x 243 of 59049 through the kernel of order 243 at tilde_G_5, generating all 104976. Not decidable: C2's rank-2 unlock ([1, 0, 0] and [0, 1, 0] on the s = 0 branch, [0, 0, 0] on s = 1), one of its failure conditions, because the card does not define the branches s, the bundles B_{j,0}^(s) or the push-pull; and C4, the Jarlskog values at tau_FD(M), because the cusp shapes are not on the card and not in main's census record (they come from the producer's input file, which I did not read). A refile that defines the s-branches and states the seven cusp shapes (or how to obtain them from the census triangulations) would let both be checked. The control takes T_C = [[0, 2], [1, 2]] and drops the last letter of s447's relator: the 2T relations fail and s447's #2O falls to 0, and it exits 1. My decisive lines print counts and booleans and hash the same with AVX-512 off.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0126_cover.py",
+    "sha256": "c00cce9abb3f313d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0126_cover.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0126_cover.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "e7ce077eb2201e64"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

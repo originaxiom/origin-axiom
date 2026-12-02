@@ -1,0 +1,21 @@
+{
+  "card": "Q0129",
+  "card_commit": "7096e99c95e6e579bb76fb2febab4aa021e8d213",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement the card decides comes out in my own recomputation from its definitions (sympy and the standard library), reading nothing of the producer's files or its referee's. The card's inline relators, meridians and longitudes for m004, m266, s136, s447, s560, s850 and m003 are those of main's frozen census (checked by its hash), and the six have H_1 = Z. Each of the six, and m003, has 48 surjections onto 2T = SL(2, F_3), so 2 after dividing by 24; m003's torsion is gcd(0, 5) = 5. By Fox calculus with the card's abelianisation and normalisation, the Alexander polynomials are monic and palindromic of degrees 2, 40, 24, 18, 30, 12 with |Delta(-1)| = 5, 5, 5, 15, 15, 5, all divisible by 5; only m004 has degree 2 and only m004's shares a factor with t^2 - 3t + 1. The PSL(2, F_p) test as the card defines it (canonical Bezout words, the signed trace key, all pairs with rel = +-I, the slopes k up to lcm(p, (p - 1)/2, (p + 1)/2)), run over pairs whose first member is one of the p + 4 class representatives of SL(2, F_p) (every pair is conjugate to one, and the keys are traces), gives the smallest obstruction primes [None, 17, 17, 13, 13, 11], so m004 alone survives as amphicheiral. For m004, the branch x_1 = -1, x_2 = 1 - x_3, x_3^2 - x_3 + 1 = 0 satisfies the lex Groebner basis of rel(a, b) = I with det a = 1, mer = a b = [[1, 1], [0, 1]], and lon reduces to -[[1, 4 x_3 - 2], [0, 1]], so tau_cusp^2 = (4 x_3 - 2)^2 = -12. This also closes what my Q0070 verdict left unchecked (the obstruction primes and tau^2 = -12). The control flips the sign of w(b) and drops the key's sign minimisation: the Alexander polynomials and the obstruction primes then change, and it exits 1. Pure Python, no numerical noise.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0129_alexander.py",
+    "sha256": "1d89ec713bd22517",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0129_alexander.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0129_alexander.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "db9db89db1b80174"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

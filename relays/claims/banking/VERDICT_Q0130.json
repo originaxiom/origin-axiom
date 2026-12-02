@@ -1,0 +1,21 @@
+{
+  "card": "Q0130",
+  "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: both claims reproduce in my own evaluation of frame C as the card defines it (mpmath; main's frame code written in beside the script for the thetas, F_u and the units). - SM-C23: covariance under T, S and M holds at all 180 named cases (3 moduli x 20 points, with M's 12-point orbit), with worst deviation 1.6188e-53 at 55 digits, against the card's 1.61e-53. The plants break: the unmoved point by 0.090, the unshifted end by 0.029 and the wrong action by 0.087. - SM-C24: all 240 order-30 pairs with 5 | den(a) converge on the 1/60 grid and are aligned and hierarchical, in 12 classes of sizes 5 x [6,6,6,6,4,4,3,3,3,3,2,2]; none of the 48 act-line pairs converges. - Disclosed: my first run failed SM-C23 at 1e-40 (worst 1e-22) because of two faults in my evaluation, not the card's: - Main's frame code computes the triplet from a q-series truncated at q^30. - mpmath's jtheta(2) takes the principal q^(1/4), which differs from the card's exp(i pi tau/4) once |Re tau| > 1. With the card's own (2), written as the card writes it, the claim holds to 1.6e-53. - The control reads M's covariance with v g in place of v g^-1, and exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0130_frame.py",
+    "sha256": "4e46c339fe26c9a9",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0130_frame.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0130_frame.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "53fb0338a9001823"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "card": "Q0164",
+  "card_commit": "b78f403952d7999a991b34ec659a2722292b6811",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's theorem rests on terms it does not define. Its effect is 'irreducible' for C02, C03, C04, C07 and C08, with 'joints_removed = 0'. A joint, its removal and how an exhibited countermodel proves irreducibility are not defined on the card. A countermodel shows that one rescue fails, not that none can succeed. The parts the card does define reproduce, in my own code with main's frame written in beside it (B1940's frame_mp and its sources): - T1: B1943's lock holds. Smith(LR - I) = (1, 1) and Smith(LR + I) = (1, 5). Over N = 2..60, LR and RL fix points up to sign only at N = 5, on the lines k(1, 2)/5 and k(1, 3)/5, and LRR at {2, 3, 6}. - T3: eps Q_a^* eps^T = +Q_a for a = i, j, k, exactly. - T0: at the card's L_0 = 5/2 and tau_0 = 23/100 + 137i/100, both worlds' 7-vectors are unchanged under T, under S with the covariant end L_0 + ln|tau_0|, and under the mirror, within 1e-20. - T4: the W-/W+ separations, read as the largest difference of the two 7-vectors (the card does not define them), are the card's 0.06007 at tau_0 and 0.095633 at 3i/2. - Not recomputed: the levels N = 2..7, the covariant-section countermodels (D^2 R and E_4 R + 3 D^2 R), the covariant Kahler metrics, the k_2 = 2 partner and the commutants. Fix: define a joint, its removal and the irreducibility claimed. If the claim is only that these countermodels exist and preserve the invariances, state it so.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0164_parts.py",
+    "sha256": "a99bb19482ed677b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0164_parts.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0164_parts.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "8cd23f30db3c2d27"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

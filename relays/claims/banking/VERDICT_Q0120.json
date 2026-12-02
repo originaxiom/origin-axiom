@@ -1,0 +1,21 @@
+{
+  "card": "Q0120",
+  "card_commit": "7f4f9dab790d62b352b01a9c0c1ebd80f4656ad2",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: what the card decides comes out in my own recomputation, reading nothing of the producer's files, info script or referee. B1788's torsion_deg and zero_theta, which the card names on main (88a1e947, hashes as pinned) without defining, I read for their definitions only and re-implemented; the tropical prediction is written from Q0109's definitions, as in my Q0109 script. S1: the torus solutions of M^p v = +-v mod Z^2, for the card's periods 6, 6, 6, 5, 4, 4, 3, 3 (which are p <= 6 with the 3000-point rule), give 32, 306, 1796, 1754, 862, 1670, 408 and 594 points up to sign for m = 1 to 8, each periodic in (x, y, z) to 1e-40 with its minimal period. S2: all four cone points appear for every m. The spectra are y = -1, 0, 1 at every smooth point and -2, 0, 2 at the cone points, for every m. S3: on the 1904 tropical line-sectors, m2/m3 equals the closed form. The 662 lines hash 388810db7649c422 as the card pins; the domain has 66 degenerate line-sectors on 54 lines and 16 excluded on 8. Lines whose positive exponents lie in u{1, 2} and in u{1, 2} or u{1, 2, 3, 6}: m2/m3 207 and 358, with m1/m3 46 and 96; read per slope with no domain 207, 358, 41, 96. The 96 are every line of alpha = 0, 1/4 and 1/2 (41, 32 and 23 lines), and no single unit serves all lines, so the lead fails at V = 0 by the card's rule. The card says itself that the test is not K7-clean; I bank the computation, not the foresight. My own first check applied the 3000-point rule without the card's cap p <= 6; corrected before sealing. The control computes y with ln lambda_(m+1) and drops the domain: the spectra stop being integers at every point and the counts become 207, 358, 41, 96 with no degenerate or excluded sector; both checks fail and it exits 1. My decisive lines hash the same from an exported tree, without .git, with -I and with AVX-512 off.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0120_periodic.py",
+    "sha256": "5f3c0527ccd8e097",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0120_periodic.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0120_periodic.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "892b25f603bab1a0"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

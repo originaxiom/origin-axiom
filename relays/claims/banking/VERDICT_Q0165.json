@@ -1,0 +1,21 @@
+{
+  "card": "Q0165",
+  "card_commit": "40d8bdc936a140361a16eb2992521c56577cc6df",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's theorem rests on terms it does not define. Its effect is 'irreducible' for C05 and C06, with 'joints_removed = 0' and 'strictly non-mergeable under Roadmap Rule 5'. A joint, its removal and mergeability are not defined on the card as statements that can be checked. The parts the card does define reproduce, in my own code with main's B1667, B1838 and B1940 written in beside it: - A_cusp(i) = 4 sqrt(2), A_cusp(omega) = 6 and L_2(i) = 2.7192576, all within 1e-6. - Disclosed: at tau = i, Newton from c = 0 gives the Fuchsian c* = 0 (residual 1.6e-15). The continuation from B1838's control point lands on a spurious c = 0.046 there, as on Re tau = 0 in my Q0118 and Q0147. - L_2 - L_max = pi (1 - 2/A_cusp) holds within 1e-9, as it must: it is an identity of B1838's definitions of L_max, L_2 and A_cusp, not a finding. - At tau_0 = 23/100 + 137i/100, for the horocycle family L = 5/2 + 2 pi (1/ell - 1/2) at ell = 1/2, 1, 2 and 3, main's frame is unchanged under T, S (with the covariant end) and the mirror within 1e-20. - The card's separations, 0.087965, 0.069484 and 0.13818, reproduce as the largest difference of the W- 7-vector (the card does not define them). - Not recomputed: the power-law weights N_s^gamma, the 2-D horoball quadrature N_exact, the Jacobian and the L_max corner along the 80-degree ray. Fix: define a joint, its removal and Rule 5's mergeability. If the claim is that these families exist and keep the invariances, state it so.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0165_parts.py",
+    "sha256": "ed01f6ebe8b0ad13",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0165_parts.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0165_parts.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "f9c75e7d6a3f48f3"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

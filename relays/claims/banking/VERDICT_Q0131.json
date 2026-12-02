@@ -1,0 +1,21 @@
+{
+  "card": "Q0131",
+  "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the split card's lines come out, but two of its failure conditions cannot be decided from the card, and one reads false taken literally. Recomputed with my own exact code (Fractions; my Q0022 V1, rewritten to the card's now explicit definitions), reading nothing of the producer's files or of sm/cards: 266 lines of (Q/Z)^2/{+-1} of order <= 12 and 36 of order 10; K = {(2/5, odd/10)} and K' = {(1/5, odd/10)} have 5 lines each and each is one <T, -I>-cusp under T(a, b) = (a, b - a); K is not unit-closed, 3K = K', and K's unit closure is K u K' of 10 lines; least_level is 10 by the card's explicit test; Pi = K and Pi_inv = K u K' as sets. Not decidable: \"0 of 14 natural unit-invariant rules select K\", because U01..U14 are described (\"combinations of ...\") but not listed, so which predicates are meant is not fixed by the card. And \"minimum size 10 among all unit-invariant rules containing both carriers\" does not hold if a rule may be any unit-closed set of lines: the smallest unit-closed set containing (2/5, 1/10) and (2/5, 1/2) has 4 lines, {(2/5, 1/10), (1/5, 3/10), (2/5, 1/2), (1/5, 1/2)}. A refile that lists the 14 rules and says over which class the minimum is taken would let both be checked (my Q0022 verdict asked for the list too). The control takes u = 1 in place of 3, so 3K = K' fails and it exits 1 (the T it also plants still leaves K one orbit, so that part of the control does not bite). Exact arithmetic, no numerical noise.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0131_lines.py",
+    "sha256": "85322db94eaaf0ac",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0131_lines.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0131_lines.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "939e1257790dac46"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
