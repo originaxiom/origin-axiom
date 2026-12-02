@@ -5,7 +5,7 @@
  "commit": "cf197020529eec3990acc948e034d833146c556a",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_step5d_step6_shared_block_and_8switch_floor.md",
  "title": "Locked Roadmap Step 5D & Step 6: shared-block irreducibility (S01, S02, S03) completing 12-of-12 Frame C borrowed joints, and complete 8-switch common-system floor on H_228 (256 -> 128 unitary R = I_7 -> 96 antiunitary orbits via Gamma(3) c",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T05:00:16Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at fa7c9624f: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T05:00:16Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "63361149bab5e7b54ba4ed7a2a6e945cdb0d34ad2a42c6ed688fff79ab5def47"

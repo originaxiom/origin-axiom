@@ -5,7 +5,7 @@
  "commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md",
  "title": "Frame-C 8-joint countermodel irreducibility theorem, single-point cusp-depth algebraic type constraint, and 3-choice Gamma(3) bridge pricing (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T05:00:16Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at f99731e0f: extended, graded re-derived in part (covering none stated of the card's 3 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T05:00:16Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "00f82592fc530577d6bce0b1cc6a92abdaa1406a081f95db2512010717085f01"
