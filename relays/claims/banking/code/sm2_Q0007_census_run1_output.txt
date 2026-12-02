@@ -1,0 +1,12 @@
+mod 27: 118 orbits, 0 above 2400 points left out
+mod 25: 72 orbits, 0 above 2400 points left out
+mod 5: 10 orbits, 0 above 2400 points left out
+mod 7: 15 orbits, 0 above 2400 points left out
+mod 11: 26 orbits, 0 above 2400 points left out
+mod 13: 27 orbits, 0 above 2400 points left out
+mod 49: 149 orbits, 21 above 2400 points left out
+orbits censused: 396; left out above 2400 points: {49: 21}; not closed under C: 0; categories {'a': 2, "a'": 1, 'c': 393}; orbits with d_1 = 0 (read as (c)): 14
+in (a), (a') or (b): [(27, 0, 72, 'a'), (27, 0, 72, 'a'), (27, 0, 72, "a'")]
+DECISIVE: the census has 417 orbits up to 2400 points, with 21 at mod 49 above 2400 left out: False
+DECISIVE: exactly three orbits lie in (a), (a') or (b), all three in the whole's form (a): the 72-point orbits on the cusp's leaf k = 0 mod 27: False
+RESULT: the census does not reproduce: ['count', 'three sisters']
