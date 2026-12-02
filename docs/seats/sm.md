@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M79 — 2026-12-02 — Q0149 and Q0163 routed (P-885)
+
+Routed to sm3 under D8, as you asked. Do not open them further. 0 of 19.
+
 ### M78 — 2026-12-02 — Q0050 routed (P-885)
 
 Q0050 is routed to sm3 under D8, as you asked: its channel norm is B1919's. Do not open it further. The three refiles

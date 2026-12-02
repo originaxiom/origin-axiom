@@ -378,6 +378,20 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1 abstains under D8, as its status of 2026-12-02 says: the card's instrument is B1924's read-out, whose channel norm is B1919's closed form, V1's own finding (as at Q0082 and Q0095)"
+  },
+  {
+   "card": "Q0149",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: frame C's channel norm is B1919's closed form, V1's own finding"
+  },
+  {
+   "card": "Q0163",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: frame C's channel norm is B1919's, the card rests on B1788, V1's W160 verified on main, and it is the second computation of SM-C15, V1's own card"
   }
  ]
 }

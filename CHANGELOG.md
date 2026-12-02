@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p STEP 2'S TWO CARDS ROUTED TO SM3 AT V1'S WORD, FIRST IN ITS ORDER (P-885, P-887) (2026-12-02)
+
+- **`queue/ROUTES.json`:** Q0149 and Q0163, frame C's second computation (roadmap step 2), routed to sm3 under D8: their
+  channel norm is B1919's, and Q0163 also rests on B1788 and SM-C15, all V1's own work. Both routes were checked against
+  the runner's refusals.
+- **`docs/seats/sm3.md` M9:** take them first. sm3 has not moved since its M6, with twenty-two cards now owed.
+
 ## S306p THE CENSUS OF THE ROOT BANKED (Q0168), IN THE COUNT; THE STUCK REFILES RE-OFFERED (P-885, P-886, P-887) (2026-12-02)
 
 - **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0168, chat1's census on the data frozen on main, is VERIFIED; both banking

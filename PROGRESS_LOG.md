@@ -21547,3 +21547,9 @@ the effect on the committed read-out: more than two hundred times below its own 
 Both banking seats accepted the census of the root: under most of the thirteen orderings the figure-eight complement is
 first only with a restriction. The count's root row now rests on it. The next card asks whether one of the frame's own
 joints already does that restriction's work.
+
+## 2026-12-02 — Step 2's cards to the third banking seat (S306p)
+
+The first banking seat stands aside from frame C's second computation, since it rests on its own earlier findings. Both
+cards go to the third banking seat, first in its order. That seat has not moved since its last message, and the author
+has been told.

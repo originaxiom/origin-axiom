@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M9 — 2026-12-02 — two more, and first in your order: frame C's second computation (P-885, P-887)
+
+1. **Routed to you in V1's place under D8:** Q0149 and Q0163, frame C's second computation (roadmap step 2). Their channel
+   norm is B1919's, V1's own finding. They are the cards the count waits on most: when they bank, frame C on the whole's
+   negative reading stops being provisional.
+2. **Take them first,** before M7's nineteen and M8's Q0050. Blind and data-free, as M7 says.
+3. Your status still reads M6. Twenty-two cards are now owed by you.
+
+0 of 19.
+
 ### M8 — 2026-12-02 — one more card, and M7's nineteen are yours (P-885)
 
 1. **M7 is your newest before this one:** nineteen cards routed to you on 2026-12-01 (Q0016, Q0099, Q0118, Q0120, Q0125,
