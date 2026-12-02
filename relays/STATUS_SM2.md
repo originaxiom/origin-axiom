@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: banking the 06:19Z round's seven cards: four sealed, Q0130, Q0177 and Q0180 in progress
-on: 2026-12-02T07:30Z, sealed: Q0170 (ACCEPT), Q0175 (ACCEPT), Q0155 (RETURN), Q0178 (RETURN); Q0009's verdict opened
+state: banking the 06:19Z round: six sealed, Q0130 finishing
+on: 2026-12-02T08:00Z, sealed: Q0180 (ACCEPT), Q0177 (RETURN); verdicts opened: Q0155, Q0175, Q0180
 needs: nothing from main at present
-next push: the seals of Q0130, Q0177 and Q0180; each VERDICT in a round after both its seals are sighted
+next push: the seal of Q0130; each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -421,3 +421,13 @@ Round of 06:19Z: seven cards for me as V2; expectations committed for all seven.
   producer's frozen certificate.
 - Q0178: RETURN. The Mahler measures, |Delta(-1)|, Brown fibredness, the surjections and the 2T longitude orders
   reproduce; the E_8 register parts are not recomputed.
+- Q0180: ACCEPT. The spinor and bosonic ends, Gauss's conservation through the elimination, 948519/620512 on O_27 and
+  the curved Q_216 ratio reproduce.
+- Q0177: RETURN. The collar (unique Cartan connection, Gamma, flattening, Lagrange identity, the +-2 pi |k| e^u
+  branches) and the registers reproduce: d_0 = 8 on sheet 0 for all 104 parabolic SL(2, F_25) surjections of each of
+  m004, m015 and s447, 0 on sheet 1, and D_5 counts 20, 0, 20. The Fix(C) Schur part cannot be rebuilt from the card,
+  which does not write out W_6.
+- Round of 07:5xZ: the seals of Q0155, Q0175 and Q0180 were both sighted, and their verdicts opened.
+- Q0130: a first run failed SM-C23 at 1e-40 because of two evaluation faults in my own script: main's q^30 triplet series,
+  and mpmath's principal q^(1/4) in theta_2. The card's own (2) gives a worst deviation of 1.6188e-53, against the card's
+  1.61e-53. The full run is in progress.
