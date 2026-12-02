@@ -1,0 +1,11 @@
+DECISIVE: H0 main's six input files match their SHA-256s: False
+DECISIVE: H1 the frame against main's committed frame: 60 grid points, max |d ln| 9.8e+00; heights 6, 10, 22, 45, max |d ln| 1.1e+02: False
+  (information) W-|a (move count) against v2: |d ln| / tolerance per position ['1.72', '13.84', '0.41', '10.81', '7.45', '1.50', '2.12']
+  (information) W-|b (area) against v2: |d ln| / tolerance per position ['3.87', '23.87', '0.67', '20.66', '9.52', '3.41', '4.20']
+  (information) W+|a (move count) against v2: |d ln| / tolerance per position ['1.87', '14.82', '0.55', '10.39', '7.15', '1.47', '3.02']
+  (information) W+|b (area) against v2: |d ln| / tolerance per position ['4.05', '24.18', '0.92', '20.88', '8.89', '2.94', '5.94']
+DECISIVE: H2 the 28 values against BIG_RUN_VALUES_v2.json within B1937's tolerance: largest ratio 24.18: False
+DECISIVE: H3 at Im tau = 80, the largest deviation from the rational cusp limits: W- 1.7e-01, W+ 1.7e-01: False
+DECISIVE: H4 the double-precision frame against the extended one at Im tau = 20, 30, 45: max |d ln| 0.00e+00, 0.00e+00, 0.00e+00: False
+DECISIVE: H5 B1932's uncorrected area options against this computation: largest ratio to the tolerance 0.13: False
+CONTROL: plants caught {'H0': True, 'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True}

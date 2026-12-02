@@ -1,0 +1,6 @@
+--plant H0: exit 1; CONTROL: plants caught {'H0': True}
+--plant H1: exit 1; CONTROL: plants caught {'H1': True}
+--plant H2: exit 1; CONTROL: plants caught {'H2': True}
+--plant H3: exit 1; CONTROL: plants caught {'H3': True}
+--plant H4: exit 1; CONTROL: plants caught {'H4': True}
+--plant H5: exit 1; CONTROL: plants caught {'H5': True}
