@@ -21810,3 +21810,12 @@ The proof that the halving keeps its form at every level of the tower was read c
 missing step was found and supplied, and the proof closes; main's own note had credited the wrong step and is
 corrected. Separately, the whole weave of threads, grown to thirty thousand, keeps sending its weight to its newest
 edge and favours no thread for long: past length twelve it repeats itself, and that voice is silent.
+
+## 2026-12-02 — The count's draft states what can never be derived, and under which frame each entry stands (S306p)
+
+**What happened.** The draft count of the nineteen numbers now gives one of them, the absolute scale, a column of its
+own: no theory can supply it. A table now states each number's standing, and names the frame wherever the standing
+depends on one. Two choices whose overlap with the frame's joints is not yet proved are kept apart, with the reason
+stated.
+
+0 of 19.

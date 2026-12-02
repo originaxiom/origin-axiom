@@ -1,5 +1,18 @@
 # Changelog
 
+## S306p THE COUNT'S DRAFT: AN UNOBTAINABLE COLUMN, EACH ROW'S FRAME NAMED, THE HAND AND THE HIGGS BIT APART FROM C01 TO C09 (P-885, P-887; chat1's A102 § 2; main's M110 and M121) (2026-12-02)
+
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`**, three edits decided in M110:
+  - row 19 reads "unobtainable" (P-719), and the one-line summary says so;
+  - a table of each row's standing, its frame named: derived, fitted, chosen, open, unobtainable. Theta-bar is chosen on
+    frame A and under no frame on frame C. On frame A the nineteen are 0, 6, 1, 11 and 1;
+  - the hand and the Higgs reading's global bit are tracked apart from C01 to C09, with the line saying why (no
+    dependency proof yet).
+- **The peer-note grade (M121's part 1)** is on main since M106 (`fdb3dd828`, 2026-12-01): "extended, post hoc" is
+  graded "post hoc", below "extended, re-derived", and never moves a card in the banking order. Its tests,
+  `tests/test_queue_peer_post_hoc_m106.py`, pass on main's head. Nothing changes.
+- **`queue_schema.py`:** MAIN_CODE's comment back on its own line (M120's nit).
+
 ## S306p B2009'S OPEN ITEM CLOSED (AGY-EXP'S PROOF, CHAT1'S MEND); THE WEAVE'S WEIGHT RIDES ITS FRONTIER (HEARD, H34 TO H36) (P-887) (2026-12-02)
 
 - **frontier/B2025_*:** chat1's cold read A125, from another family: AX-L3's induction closes at every level once C2.1's

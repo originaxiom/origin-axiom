@@ -70,8 +70,8 @@ MOVES = {
 RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED", "OFFERED", "PEERED", "AT_BANKING")
 BANKING = ("AT_BANKING", "SPLIT", "VERIFIED", "RETURNED", "REFUSED")
 UNDECIDED_ALLOWED = ("FILED", "RETURNED_AT_INTAKE", "WITHDRAWN")
-MAIN_CODE = "fam1-v1-unset-01"
-SPLIT_HOURS = 6                       # main's M117: the author's rule returns a seat's split this long after it (M120: held here)        # main's seat code until the author's identity table exists (main's M57)
+MAIN_CODE = "fam1-v1-unset-01"        # main's seat code until the author's identity table exists (main's M57)
+SPLIT_HOURS = 6                       # main's M117: the author's rule returns a seat's split this long after it (M120: held here)
 FIELDS = ("id", "seat_code", "branch", "commit", "card_path", "title", "status", "deciding", "heavy", "refiles",
           "history")
 ENTRY_FIELDS = ("at", "status", "by", "note")

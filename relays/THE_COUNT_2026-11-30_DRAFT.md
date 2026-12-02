@@ -1,4 +1,4 @@
-# THE COUNT, draft for step 1 of the roadmap (main, 2026-11-30; updated 2026-12-01 for the cards banked that day, and again late that day for twenty cards it had not yet carried; for chat1's cold read; the roadmap locked 2026-12-01, P-887)
+# THE COUNT, draft for step 1 of the roadmap (main, 2026-11-30; updated 2026-12-01 for the cards banked that day, and again late that day for twenty cards it had not yet carried; on 2026-12-02 an unobtainable column, the frames named and the hand and the Higgs bit apart from C01 to C09, main's M121; for chat1's cold read; the roadmap locked 2026-12-01, P-887)
 
 *The record's count in the two columns the roadmap's rules ask for: what holds unconditionally, and what holds on each
 frame. Each entry names its evidence and whether it is banked (a VERIFIED queue card), an arc on main from before the
@@ -18,11 +18,31 @@ queue, or pending. Built on THE_COUNT of 2026-11-06 (Review 75), the scoreboard,
 | 14-16 | the gauge couplings | open | no frame; structure only (the order dictionary's patterns, FK11) | no frame | no frame | |
 | 17 | theta-bar | open as an unconditional prediction | chosen (Review 74); an invariant rule fixes it only on the mirror's fixed set, where J = 0 (B1831) | no frame | no frame | arcs on main |
 | 18 | m_H | open | no frame | no frame | no frame | |
-| 19 | v | the absolute unit is conventional: no theory supplies it (B660, P-719) | no frame | no frame | no frame | arcs on main |
+| 19 | v | unobtainable: the absolute unit is conventional, no theory supplies it (B660, P-719) | no frame | no frame | no frame | arcs on main |
 
-**In one line:** 0 of 19 derived, 0 earned. One absolute unit is conventional. The other 18 are open unconditionally.
-On frame A six are fitted, by fits that fail P-706's specificity, and theta-bar is chosen. Frame C on the whole is read
-negative, provisionally. The neutrino quantities (P-638) are listed apart.
+**In one line:** 0 of 19 derived, 0 earned. One is unobtainable: the absolute unit (P-719). The other 18 are open
+unconditionally. On frame A six are fitted, by fits that fail P-706's specificity, and theta-bar is chosen. Frame C on
+the whole is read negative, provisionally. The neutrino quantities (P-638) are listed apart.
+
+### Each row's standing, its frame named
+
+[2026-12-02, the builder at main's M121, carrying main's word of M110 on chat1's A102 § 2: an unobtainable column of its
+own, and the frame named wherever a row's standing depends on it.]
+
+| row | quantity | derived | fitted | chosen | open | unobtainable |
+|---|---|---|---|---|---|---|
+| 1-4 | the four quark ratios | | on frame A (P-706: not specific) | | unconditionally, and on frame C (on the whole read NEGATIVE, provisionally) | |
+| 5-6 | the two lepton ratios | | on frame A (one fitted number c) | | unconditionally, and on frame C | |
+| 7-9 | the CKM moduli | | | | unconditionally, and on frames A and C | |
+| 10 | J | | | | unconditionally, and on frames A and C | |
+| 11 | m_b/m_t | | | | held out (P-709), on every frame | |
+| 12 | m_tau/m_b | | | | held, on every frame | |
+| 13 | y_t | | | | under no frame | |
+| 14-16 | the gauge couplings | | | | under no frame | |
+| 17 | theta-bar | | | on frame A (Review 74); under no frame on frame C | as an unconditional prediction | |
+| 18 | m_H | | | | under no frame | |
+| 19 | v | | | | | the absolute unit (P-719) |
+| | **the nineteen, on frame A** | **0** | **6** | **1** | **11** | **1** |
 
 ## The choices
 
@@ -33,6 +53,7 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
 | frame A | nine A-joints, S02, S03 chosen; A01, A10 fitted; S01 an ansatz | 14 | the scoreboard |
 | the identification price | the words that name the object's structures as physical ones | 13 | B1266, P-418 |
 | the root | the choice of ordering among the census's thirteen, and the restriction ("a knot complement in S^3") counted once | 1 on nine orderings: with built-ins only on M4 and M8; with the frame's own S02 ("orientable") and S03 (torsion-free H_1) doing the restriction's work on D1, D2, D5, M1, M2, M3 and M5 (on D1 and D2 "orientable" alone). 2 on D4 and M6, where S03 does not do it (two-cusped members with H_1 = Z + Z tie m004; D4 printed undecided by its rule and is no post hoc). On D3 and M7 m004 is not first under any restriction. | Q0168 (the census) and Q0169 (S03), both VERIFIED 2026-12-02; P-886 |
+| tracked apart from C01 to C09 | the hand, and the Higgs reading's global bit. [2026-12-02, the builder at main's M121, carrying main's word of M110 on the physical seat's overlap caution (chat1's A102 § 2).] Why apart: no dependency proof yet settles whether either is one of C01 to C09 or independent of them, and counting them inside frame C's twelve, or adding them to it, would each assume the answer | 2, apart from frame C's joints | Q0076, Q0088 (banked); chat1's A102 § 2 |
 | tracked apart until a dependency proof merges them | the hand and the single tick's direction, one entry since Q0076 (on the register the hand is one relation that holds in every naming; what is left is the single tick's direction, trace 1 against -1, which the double tick does not see); the Higgs reading's global bit, which Q0088 shows is C04's hypercharge reading and an exact Z_2 torsor; the parity filter's bit; the Galois sign (one chosen bit, Q0042); the reduction to Gamma(3) the chiral bridge carries; the CP moment's channel; the choice between the two level-5 Weil classes | 7, some possibly the same | Q0076, Q0088, Q0042 (banked); Q0059, Q0075, Q0078 (banked); P-847; agy's C87 |
 | the fourth dimension | the stationary object supplies none: bulk, collar and boundary cylinder are 3-dimensional, Cl(3, 0) has no chirality grading, and so(1, 3) has no nonzero map to u(N) or compact e_6; over warped extensions of the hyperbolic 3-manifold, four of the six signature and Lambda cells admit Einstein solutions, and the card prices the extension at 4 unforced structural choices. Frames A and C build no 4D extension, so these choices enter only a reading that does (milestone 2) | 4, on the warped class only | Q0159 (banked; roadmap step 7, a proved obstruction over a stated class) |
 | the cusp's end condition | FL-08 prices the two line classes only. With the boundary free, the frame's flat Q_8 bundle has three moduli (P-635), and all three move the cusp; holding the cusp at -1 is one discrete end condition that removes them. S01, a flat bundle with no continuous moduli (FL-02), is that condition on the punctured fibre, so it is counted inside S01, not as a new entry: main's reading, for chat1's cold read | 0 new (inside S01) | Q0034 (banked); P-635; FL-02 |
