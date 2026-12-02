@@ -11,24 +11,60 @@ ITS FORM: light and dark by the viewer's preference; legible at 400 px (the text
 its own labels can be read and scrolls sideways inside its frame); nothing loaded from outside the page.
 The same manifest, plates and data give the same bytes: nothing in it is a date or a clock.
 
-    python3 scripts/figures/gallery.py OUT.html      # exit 0 written; 2 refused (a plate or its data missing, or
-                                                      # OUT inside the repository)"""
+THE HOST'S PAGE CONTRACT (main's M127 point 1): a host that wraps the page in its own document skeleton takes
+`--fragment`. The script then writes only the <title>, the <meta> tags given with `--meta NAME=CONTENT` (the host's
+own tags, named by whoever publishes; none is kept in the record), the <style> and the body's content: no doctype, html,
+head or body. Without it, a whole document. Either way the viewer's choice of theme wins over the system's: a root
+marked data-theme="dark" or "light" redefines every colour token, the page's and the plates' own (--bg, --text,
+--muted, --grid, --axis, --ref, --s0 to --s5, from style.py), and an unmarked root follows prefers-color-scheme.
+
+    python3 scripts/figures/gallery.py OUT.html [--fragment] [--meta NAME=CONTENT ...]
+                                                      # exit 0 written; 2 refused (a plate or its data missing, or
+                                                      # OUT inside the repository, or an option out of its form)"""
 import hashlib
 import html
 import json
 import pathlib
 import re
+import importlib.util
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+_spec = importlib.util.spec_from_file_location("figures_style_for_gallery", pathlib.Path(__file__).resolve().parent / "style.py")
+STYLE = importlib.util.module_from_spec(_spec)
+sys.dont_write_bytecode = True
+_spec.loader.exec_module(STYLE)
 MANIFEST = "docs/figures/MANIFEST.json"
 NOTHING_COMPARED = "Nothing compared with data."
 PLATE_MIN_WIDTH = 600          # px: below this a plate's 12 px labels shrink past reading; its frame scrolls instead
 
-CSS = """
-:root{--page:#ffffff;--ink:#1c1c1e;--ink2:#5b5b60;--rule:#e4e4e7;--card:#fafafa}
-@media (prefers-color-scheme: dark){:root{--page:#111114;--ink:#f2f2f5;--ink2:#a1a1aa;--rule:#2e2e33;--card:#18181b}}
-*{box-sizing:border-box}
+PAGE = {"light": {"page": "#ffffff", "ink": "#1c1c1e", "ink2": "#5b5b60", "rule": "#e4e4e7", "card": "#fafafa"},
+        "dark": {"page": "#111114", "ink": "#f2f2f5", "ink2": "#a1a1aa", "rule": "#2e2e33", "card": "#18181b"}}
+
+
+def plate_tokens(theme):
+    """the plates' own colour tokens in a theme, as style.py draws them"""
+    toks = dict(STYLE.INK[theme])
+    for i, pair in enumerate(STYLE.SERIES):
+        toks["s%d" % i] = pair[0 if theme == "light" else 1]
+    return toks
+
+
+def _decl(toks):
+    return "".join("--%s:%s;" % kv for kv in toks.items())
+
+
+def theme_css():
+    """the page's tokens by the system's preference, and every token (the page's and the plates') by the viewer's
+    choice, which wins: an attribute on the root outranks the plates' own :root rules"""
+    return "".join([
+        ":root{%s}\n" % _decl(PAGE["light"]),
+        '@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){%s}}\n' % _decl(PAGE["dark"]),
+        ':root[data-theme="dark"]{%s%s}\n' % (_decl(PAGE["dark"]), _decl(plate_tokens("dark"))),
+        ':root[data-theme="light"]{%s%s}\n' % (_decl(PAGE["light"]), _decl(plate_tokens("light")))])
+
+
+CSS = theme_css() + """*{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);
  font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
 main{max-width:880px;margin:0 auto;padding:16px}
@@ -89,8 +125,15 @@ def plate_html(entry, svg, data):
     return "".join(out)
 
 
-def build(root=ROOT):
-    """the page's text; raises ValueError when a plate or its data cannot be read"""
+META_NAME = re.compile(r"[A-Za-z][A-Za-z0-9:._-]{0,63}")
+
+
+def build(root=ROOT, fragment=False, metas=()):
+    """the page's text: a whole document, or with fragment the parts a host's skeleton takes (title, the given metas,
+    style, the body's content); raises ValueError when a plate or its data cannot be read"""
+    for name, _ in metas:
+        if not META_NAME.fullmatch(name or ""):
+            raise ValueError("a meta name is letters, digits and :._- : %r" % name)
     root = pathlib.Path(root)
     mf = root / MANIFEST
     try:
@@ -117,11 +160,18 @@ def build(root=ROOT):
             body.append(plate_html(e, svg, data))
         body.append("</section>\n")
     n = len(plates)
+    given = "".join('<meta name="%s" content="%s">\n' % (esc(k), esc(v)) for k, v in metas)
+    if fragment:
+        head = "<title>The plates</title>\n%s<style>%s</style>\n<main>\n" % (given, CSS)
+        tail = "</main>\n"
+    else:
+        head = "".join(["<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n",
+                        '<meta name="viewport" content="width=device-width, initial-scale=1">\n',
+                        '<meta name="color-scheme" content="light dark">\n', given,
+                        "<title>The plates</title>\n<style>%s</style>\n</head>\n<body>\n<main>\n" % CSS])
+        tail = "</main>\n</body>\n</html>\n"
     return "".join([
-        "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n",
-        '<meta name="viewport" content="width=device-width, initial-scale=1">\n',
-        '<meta name="color-scheme" content="light dark">\n',
-        "<title>The plates</title>\n<style>%s</style>\n</head>\n<body>\n<main>\n" % CSS,
+        head,
         "<h1>The plates</h1>\n",
         '<p class="lead">%d plate%s from the record, drawn by code from committed outputs. '
         "Each names its source, its SHA-256 and its commit.</p>\n" % (n, "" if n == 1 else "s"),
@@ -129,30 +179,49 @@ def build(root=ROOT):
         "".join(body),
         "<footer>From %s, SHA-256 <code>%s</code>. %s</footer>\n" % (MANIFEST, hashlib.sha256(raw).hexdigest(),
                                                                        NOTHING_COMPARED),
-        "</main>\n</body>\n</html>\n"])
+        tail])
 
 
-def write(out, root=ROOT):
+def write(out, root=ROOT, fragment=False, metas=()):
     out = pathlib.Path(out).resolve()
     r = pathlib.Path(root).resolve()
     if out == r or r in out.parents:
         raise ValueError("%s is inside the repository: the gallery is written outside it" % out)
-    text = build(root)
+    text = build(root, fragment=fragment, metas=metas)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text, encoding="utf-8")
     return text
 
 
+def _args(argv):
+    """(the output path, fragment, [(name, content)]) or None when the arguments are out of their form"""
+    paths, fragment, metas, i = [], False, [], 0
+    while i < len(argv):
+        a = argv[i]
+        if a == "--fragment":
+            fragment = True
+        elif a == "--meta" and i + 1 < len(argv) and "=" in argv[i + 1]:
+            metas.append(tuple(argv[i + 1].split("=", 1)))
+            i += 1
+        elif a.startswith("--"):
+            return None
+        else:
+            paths.append(a)
+        i += 1
+    return (paths[0], fragment, metas) if len(paths) == 1 else None
+
+
 def main(argv):
-    if len(argv) != 1:
+    args = _args(argv)
+    if args is None:
         print(__doc__.split("\n\n")[-1])
         return 2
     try:
-        text = write(argv[0])
+        text = write(args[0], fragment=args[1], metas=args[2])
     except ValueError as exc:
         print("refused: %s" % exc)
         return 2
-    print("gallery written: %s (%d plates, %d bytes)" % (argv[0], text.count("<article "), len(text.encode("utf-8"))))
+    print("gallery written: %s (%d plates, %d bytes)" % (args[0], text.count("<article "), len(text.encode("utf-8"))))
     return 0
 
 

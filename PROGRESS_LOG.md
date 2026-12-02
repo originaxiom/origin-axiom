@@ -21880,3 +21880,11 @@ All are corrected. One reader's item was already settled by the last review and 
 the newest heard lines finds that none opens or moves a wall, and one earlier conditional move falls.
 
 0 of 19.
+
+## 2026-12-02 — The figures page follows the phone's own light or dark setting (S306p)
+
+**What happened.** The page of figures can now be handed to the app that shows it on the phone without changes by hand,
+and the figures follow the reader's own choice of light or dark. A repository test that briefly edited the review record
+while it ran now works on a copy, so an interrupted run can no longer leave the record changed.
+
+0 of 19.

@@ -13,6 +13,23 @@
 - **docs/seats:** M97, M79 and M45 (plate data, to agy-002, agy-exp and agy); M115 (chat1); M128 to the builder (R96-1 to
   R96-6).
 - **docs/progress/REVIEWS.md:** Review 96 entered; R95-1 and R95-2 met; anchor b74683c31. Six front pages refreshed.
+## S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-02)
+
+- **`scripts/figures/gallery.py --fragment`:** for a host that wraps the page in its own document skeleton. It writes
+  only the `<title>`, the `<meta>` tags given with `--meta NAME=CONTENT`, the `<style>` and the body's content: no
+  doctype, html, head or body.
+  - Without the option it writes a whole document, as before, with any given metas in its head.
+  - A host's tag names are given when the page is published, and none is kept in the record.
+- **The viewer's theme wins over the system's:** `:root[data-theme="dark"]` and `:root[data-theme="light"]` redefine
+  every colour token the page and the plates use. That includes the plates' own `--bg`, `--text`, `--muted`, `--grid`,
+  `--axis`, `--ref` and `--s0` to `--s5`, taken from `style.py`. The system's dark applies only to a root not marked
+  light.
+- **`tests/test_b844_review_gate.py`:** its second test reopened R34-7 in the real `docs/progress/REVIEWS.md` and put it
+  back in a `finally`. It now reopens it in a copy under a temporary root. A new test holds that no test in the file
+  writes the record.
+- **Tests:** `tests/test_figures_gallery_m127.py`, three. On main's head the gallery has no theme tokens and no fragment,
+  and the file fails to load. Each of 11 changes to the new rules fails a test; a twelfth is caught one step later, with
+  the same refusal.
 
 ## S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)
 

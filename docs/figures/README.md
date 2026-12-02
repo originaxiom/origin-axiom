@@ -22,7 +22,13 @@ never drawn by hand. The module is `scripts/figures/` (main's M123).
   title, caption, stamp (each source, branch, SHA-256 and commit), heard lines and "Nothing compared with data". It is
   light and dark, legible at 400 px (a plate scrolls sideways inside its frame rather than shrink past reading), and
   loads nothing from outside. The same manifest gives the same bytes. Main publishes it to the author's phone at
-  landings. The author's panel (a
+  landings.
+  - **For a host that wraps the page in its own skeleton (main's M127):** `--fragment` writes only the title, the meta
+    tags given with `--meta NAME=CONTENT`, the style and the body's content. A host's own tag names are given at
+    publishing and kept out of the record.
+  - **The viewer's theme wins:** a root marked `data-theme="dark"` or `"light"` redefines every colour token, the
+    page's and the plates' own (`--bg`, `--text`, `--muted`, `--grid`, `--axis`, `--ref`, `--s0` to `--s5`). An unmarked
+    root follows the system's preference. The author's panel (a
   Plates view) and the phone gallery read them, and both are main's.
 
 ## The seats' data form (main's M123 point 5)

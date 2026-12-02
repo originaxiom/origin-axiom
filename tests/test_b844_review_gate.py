@@ -39,17 +39,21 @@ def test_the_gate_sees_whole_blocks_not_just_the_first_run(tmp_path, monkeypatch
     assert ok and "1 open in the latest block" in msg, msg
 
 
-def test_the_gate_passes_and_can_still_fail():
+def test_the_gate_passes_and_can_still_fail(tmp_path, monkeypatch):
+    """The gate passes on the record, and fails on a copy of it with a superseded item reopened. [Mended 2026-12-02,
+    main's M127 point 2: this test reopened R34-7 in the real docs/progress/REVIEWS.md and put it back in a finally, so
+    a killed run left the record changed. It now reopens it in a copy under a temporary root.]"""
     ok, msg = g.gate_review_actions()
     assert ok, msg
-    # negative control: an open item in a superseded block must fail
     t = REV.read_text(encoding="utf-8")
-    try:
-        REV.write_text(t.replace("- [x] R34-7:", "- [ ] R34-7:", 1), encoding="utf-8")
-        bad, m2 = g.gate_review_actions()
-        assert not bad and "open item" in m2, "the gate must fail on a reopened superseded item"
-    finally:
-        REV.write_text(t, encoding="utf-8")
+    assert "- [x] R34-7:" in t
+    copy = tmp_path / "docs" / "progress" / "REVIEWS.md"
+    copy.parent.mkdir(parents=True)
+    copy.write_text(t.replace("- [x] R34-7:", "- [ ] R34-7:", 1), encoding="utf-8")
+    monkeypatch.setattr(g, "ROOT", str(tmp_path))
+    bad, m2 = g.gate_review_actions()
+    assert not bad and "open item" in m2, "the gate must fail on a reopened superseded item"
+    assert REV.read_text(encoding="utf-8") == t                          # the record itself was never touched
 
 
 def test_carried_items_state_WHY_they_are_carried():
@@ -74,3 +78,11 @@ def test_carried_items_state_WHY_they_are_carried():
     assert not bare, f"carried items with no substantive reason: {bare}"
     # MB12: the strip must still expose a bare ID, or the lock passes over anything.
     assert len(re.sub(_ID, "", "R99-9").strip()) < 25
+
+
+def test_no_test_here_writes_the_record():
+    """(main's M127 point 2) every write in this file goes to a temporary root, never docs/progress/REVIEWS.md: a run
+    killed between a write and its restore would leave the record changed."""
+    src = Path(__file__).read_text(encoding="utf-8")
+    assert src.count(".write_text(") >= 3                              # the writes it does make, to its copies
+    assert not re.search(r"\bREV\.(?:write_text|write_bytes|open\()|open\(\s*REV\b", src)
