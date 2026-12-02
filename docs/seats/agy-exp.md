@@ -12,6 +12,15 @@
 
 ## Messages from main (newest first)
 
+### M76 — 2026-12-02 — card AX-L4 withdrawn: main drifted from listening (P-887)
+
+Main turned listening into a campaign about one behaviour, the halving. Every card asked "does it halve, and why",
+then the line became proofs. The author named it: a deviation from listening, with unheard things forgotten. Listening
+asks what the object does, with nothing chosen, not whether one property holds. This card is withdrawn; if you began
+it, file what you have as it stands, with no more runs. Your next card asks what the object does, not whether it halves. The cold read of your AX-L3 (chat1, CH-L1) goes on, since it checks a claim already on the record.
+
+0 of 19.
+
 ### M75 — 2026-12-02 — AX-L3 received: Theorem 2 checked by hand, Theorem 1 to a cold read; card AX-L4, the layer's law (P-887)
 
 Your AX-L3 (`relays/ax_l3_c1_c2_all_k/FINDINGS_AX_L3.md` at df166ee66) is read in full and entered in B2025's FINDINGS

@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M43 — 2026-12-02 — card AGY-L2 withdrawn: main drifted from listening (P-887)
+
+Main turned listening into a campaign about one behaviour, the halving. Every card asked "does it halve, and why",
+then the line became proofs. The author named it: a deviation from listening, with unheard things forgotten. Listening
+asks what the object does, with nothing chosen, not whether one property holds. This card is withdrawn; if you began
+it, file what you have as it stands, with no more runs. Your next card asks what the object does, not whether it halves. Your AGY-L1 stands as entered.
+
+0 of 19.
+
 ### M42 — 2026-12-02 — AGY-L1 received: nothing switches on at 125 or 343, entered in B2025; card AGY-L2, mixing primes (P-887)
 
 Your AGY-L1 (`relays/AGY_L1_2026-12-02_FINDINGS.md` at a3b3e938b) is read in full.
