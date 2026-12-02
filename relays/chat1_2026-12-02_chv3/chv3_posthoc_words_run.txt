@@ -1,0 +1,64 @@
+run at commit 14815fd3c
+done N=3 (0 s)
+done N=5 (2 s)
+done N=7 (7 s)
+done N=9 (15 s)
+done N=4 (15 s)
+done N=6 (16 s)
+done N=8 (17 s)
+SUMMARY (orders at three primes; None = beyond 9 million)
+N=3 primes [16777441, 16785361, 16788241]
+   ('000', 2, (1, 3)): T 4; S tau 4; S tau S tau^2 3; S tau S tau S tau^2 2; (S tau)^2 (S tau^2)^2 2 -> all equal
+   ('000', 3, (0, 1)): T 12; S tau 12; S tau S tau^2 3; S tau S tau S tau^2 6; (S tau)^2 (S tau^2)^2 6 -> all equal
+   ('222', 2, (1, 6)): T 3; S tau 3; S tau S tau^2 2; S tau S tau S tau^2 3; (S tau)^2 (S tau^2)^2 2 -> all equal
+   ('222', 3, (1, 2)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 6; S tau S tau S tau^2 [None, None, 2798040] (differ); (S tau)^2 (S tau^2)^2 6 -> INFINITE
+N=5 primes [16778401, 16780801, 16782001]
+   ('000', 2, (2, 5)): T 4; S tau 4; S tau S tau^2 3; S tau S tau S tau^2 2; (S tau)^2 (S tau^2)^2 2 -> all equal
+   ('000', 3, (2, 5)): T 20; S tau 20; S tau S tau^2 3; S tau S tau S tau^2 10; (S tau)^2 (S tau^2)^2 10 -> all equal
+   ('000', 4, (1, 5)): T 20; S tau 20; S tau S tau^2 [1677840, 8390400, 4195500] (differ); S tau S tau S tau^2 [55928, 2097600, None] (differ); (S tau)^2 (S tau^2)^2 [None, 8390400, 2097750] (differ) -> INFINITE
+   ('000', 5, (0, 1)): T 20; S tau 20; S tau S tau^2 [None, 3356160, 2097750] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [3355680, 1118720, 2097750] (differ) -> INFINITE
+   ('222', 2, (3, 10)): T 5; S tau 5; S tau S tau^2 5; S tau S tau S tau^2 3; (S tau)^2 (S tau^2)^2 3 -> all equal
+   ('222', 3, (3, 10)): T 5; S tau 5; S tau S tau^2 5; S tau S tau S tau^2 3; (S tau)^2 (S tau^2)^2 3 -> all equal
+   ('222', 4, (1, 10)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, 8391001] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, 8391001] (differ) -> INFINITE
+   ('222', 5, (1, 2)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+N=7 primes [16788241, 16791601, 16793281]
+   ('000', 2, (2, 7)): T 4; S tau 4; S tau S tau^2 3; S tau S tau S tau^2 2; (S tau)^2 (S tau^2)^2 2 -> all equal
+   ('000', 3, (3, 7)): T 28; S tau 28; S tau S tau^2 3; S tau S tau S tau^2 14; (S tau)^2 (S tau^2)^2 14 -> all equal
+   ('000', 4, (3, 7)): T 28; S tau 28; S tau S tau^2 [839412, None, 8396640] (differ); S tau S tau S tau^2 [186536, 1679160, 171360] (differ); (S tau)^2 (S tau^2)^2 [None, 4197900, 8396640] (differ) -> INFINITE
+   ('000', 5, (2, 7)): T 28; S tau 28; S tau S tau^2 [None, None, 2099160] (differ); S tau S tau S tau^2 [2098530, None, None] (differ); (S tau)^2 (S tau^2)^2 [1678824, 2798600, 4704] (differ) -> INFINITE
+   ('000', 6, (1, 7)): T 28; S tau 28; S tau S tau^2 [8394120, 4197900, None] (differ); S tau S tau S tau^2 [5596080, 5597200, None] (differ); (S tau)^2 (S tau^2)^2 [559608, None, 5597760] (differ) -> INFINITE
+   ('000', 7, (0, 1)): T 28; S tau 28; S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('222', 2, (1, 14)): T 7; S tau 7; S tau S tau^2 [8394121, 1399300, 8396640] (differ); S tau S tau S tau^2 [8394121, 1399300, 8396640] (differ); (S tau)^2 (S tau^2)^2 [8394121, 8395801, 763331] (differ) -> INFINITE
+   ('222', 3, (5, 14)): T 7; S tau 7; S tau S tau^2 4; S tau S tau S tau^2 4; (S tau)^2 (S tau^2)^2 3 -> all equal
+   ('222', 4, (5, 14)): T 7; S tau 7; S tau S tau^2 4; S tau S tau S tau^2 4; (S tau)^2 (S tau^2)^2 3 -> all equal
+   ('222', 5, (1, 14)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('222', 6, (3, 14)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('222', 7, (1, 2)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+N=9 primes [16785361, 16789681, 16796161]
+   ('000', 2, (2, 9)): T 4; S tau 4; S tau S tau^2 3; S tau S tau S tau^2 2; (S tau)^2 (S tau^2)^2 2 -> all equal
+   ('000', 3, (1, 3)): T 36; S tau 36; S tau S tau^2 3; S tau S tau S tau^2 18; (S tau)^2 (S tau^2)^2 18 -> all equal
+   ('000', 4, (4, 9)): T 36; S tau 36; S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [839268, 2398526, 8398080] (differ); (S tau)^2 (S tau^2)^2 [2797560, None, 839808] (differ) -> INFINITE
+   ('000', 5, (4, 9)): T 36; S tau 36; S tau S tau^2 [None, 4197420, None] (differ); S tau S tau S tau^2 [None, None, 4199040] (differ); (S tau)^2 (S tau^2)^2 [None, 8394840, None] (differ) -> INFINITE
+   ('000', 6, (1, 3)): T 36; S tau 36; S tau S tau^2 [5595120, None, 1679616] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, 1678968, None] (differ) -> INFINITE
+   ('000', 7, (2, 9)): T 36; S tau 36; S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('000', 8, (1, 9)): T 36; S tau 36; S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('000', 9, (0, 1)): T 36; S tau 36; S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('222', 2, (1, 18)): T 9; S tau 9; S tau S tau^2 [8392681, 419742, 8398081] (differ); S tau S tau S tau^2 [2797560, 4197420, 8398080] (differ); (S tau)^2 (S tau^2)^2 [2797560, 8394841, 8398081] (differ) -> INFINITE
+   ('222', 3, (1, 6)): T 9; S tau 9; S tau S tau^2 18; S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 18 -> INFINITE
+   ('222', 4, (7, 18)): T 9; S tau 9; S tau S tau^2 6; S tau S tau S tau^2 9; (S tau)^2 (S tau^2)^2 6 -> all equal
+   ('222', 5, (7, 18)): T 9; S tau 9; S tau S tau^2 6; S tau S tau S tau^2 9; (S tau)^2 (S tau^2)^2 6 -> all equal
+   ('222', 6, (1, 6)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('222', 7, (1, 18)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('222', 8, (5, 18)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+   ('222', 9, (1, 2)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, None, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+N=4 primes [16780801, 16793281, 16796161]
+   ('222', 3, (1, 4)): T 8; S tau 8; S tau S tau^2 3; S tau S tau S tau^2 4; (S tau)^2 (S tau^2)^2 4 -> all equal
+N=6 primes [16777441, 16793281, 16796161]
+   ('222', 2, (1, 3)): T 4; S tau 4; S tau S tau^2 3; S tau S tau S tau^2 2; (S tau)^2 (S tau^2)^2 2 -> all equal
+   ('222', 4, (1, 3)): T 12; S tau 12; S tau S tau^2 6; S tau S tau S tau^2 6; (S tau)^2 (S tau^2)^2 2 -> all equal
+   ('222', 6, (0, 1)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 6; S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 6 -> INFINITE
+N=8 primes [16780801, 16796161, 16798081]
+   ('222', 3, (3, 8)): T 16; S tau 16; S tau S tau^2 3; S tau S tau S tau^2 8; (S tau)^2 (S tau^2)^2 8 -> all equal
+   ('222', 5, (3, 8)): T 16; S tau 16; S tau S tau^2 6; S tau S tau S tau^2 8; (S tau)^2 (S tau^2)^2 8 -> all equal
+   ('222', 7, (1, 8)): T [None, None, None] (differ); S tau [None, None, None] (differ); S tau S tau^2 [None, 5038848, None] (differ); S tau S tau S tau^2 [None, None, None] (differ); (S tau)^2 (S tau^2)^2 [None, None, None] (differ) -> INFINITE
+time 17 s

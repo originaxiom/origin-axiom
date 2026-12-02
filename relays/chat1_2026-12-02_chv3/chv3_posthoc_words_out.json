@@ -1,0 +1,1108 @@
+{
+ "3": [
+  [
+   16777441,
+   {
+    "('000', 2, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 12,
+     "S tau S tau S tau^2": 6,
+     "S tau S tau^2": 3,
+     "T": 12
+    },
+    "('222', 2, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 3,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 2,
+     "T": 3
+    },
+    "('222', 3, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 6,
+     "T": null
+    }
+   }
+  ],
+  [
+   16785361,
+   {
+    "('000', 2, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 12,
+     "S tau S tau S tau^2": 6,
+     "S tau S tau^2": 3,
+     "T": 12
+    },
+    "('222', 2, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 3,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 2,
+     "T": 3
+    },
+    "('222', 3, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 6,
+     "T": null
+    }
+   }
+  ],
+  [
+   16788241,
+   {
+    "('000', 2, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 12,
+     "S tau S tau S tau^2": 6,
+     "S tau S tau^2": 3,
+     "T": 12
+    },
+    "('222', 2, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 3,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 2,
+     "T": 3
+    },
+    "('222', 3, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": null,
+     "S tau S tau S tau^2": 2798040,
+     "S tau S tau^2": 6,
+     "T": null
+    }
+   }
+  ]
+ ],
+ "4": [
+  [
+   16780801,
+   {
+    "('222', 3, (1, 4))": {
+     "(S tau)^2 (S tau^2)^2": 4,
+     "S tau": 8,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 3,
+     "T": 8
+    }
+   }
+  ],
+  [
+   16793281,
+   {
+    "('222', 3, (1, 4))": {
+     "(S tau)^2 (S tau^2)^2": 4,
+     "S tau": 8,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 3,
+     "T": 8
+    }
+   }
+  ],
+  [
+   16796161,
+   {
+    "('222', 3, (1, 4))": {
+     "(S tau)^2 (S tau^2)^2": 4,
+     "S tau": 8,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 3,
+     "T": 8
+    }
+   }
+  ]
+ ],
+ "5": [
+  [
+   16778401,
+   {
+    "('000', 2, (2, 5))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (2, 5))": {
+     "(S tau)^2 (S tau^2)^2": 10,
+     "S tau": 20,
+     "S tau S tau S tau^2": 10,
+     "S tau S tau^2": 3,
+     "T": 20
+    },
+    "('000', 4, (1, 5))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 20,
+     "S tau S tau S tau^2": 55928,
+     "S tau S tau^2": 1677840,
+     "T": 20
+    },
+    "('000', 5, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 3355680,
+     "S tau": 20,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 20
+    },
+    "('222', 2, (3, 10))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 5,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 5,
+     "T": 5
+    },
+    "('222', 3, (3, 10))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 5,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 5,
+     "T": 5
+    },
+    "('222', 4, (1, 10))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 5, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ],
+  [
+   16780801,
+   {
+    "('000', 2, (2, 5))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (2, 5))": {
+     "(S tau)^2 (S tau^2)^2": 10,
+     "S tau": 20,
+     "S tau S tau S tau^2": 10,
+     "S tau S tau^2": 3,
+     "T": 20
+    },
+    "('000', 4, (1, 5))": {
+     "(S tau)^2 (S tau^2)^2": 8390400,
+     "S tau": 20,
+     "S tau S tau S tau^2": 2097600,
+     "S tau S tau^2": 8390400,
+     "T": 20
+    },
+    "('000', 5, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 1118720,
+     "S tau": 20,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 3356160,
+     "T": 20
+    },
+    "('222', 2, (3, 10))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 5,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 5,
+     "T": 5
+    },
+    "('222', 3, (3, 10))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 5,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 5,
+     "T": 5
+    },
+    "('222', 4, (1, 10))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 5, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ],
+  [
+   16782001,
+   {
+    "('000', 2, (2, 5))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (2, 5))": {
+     "(S tau)^2 (S tau^2)^2": 10,
+     "S tau": 20,
+     "S tau S tau S tau^2": 10,
+     "S tau S tau^2": 3,
+     "T": 20
+    },
+    "('000', 4, (1, 5))": {
+     "(S tau)^2 (S tau^2)^2": 2097750,
+     "S tau": 20,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 4195500,
+     "T": 20
+    },
+    "('000', 5, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 2097750,
+     "S tau": 20,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 2097750,
+     "T": 20
+    },
+    "('222', 2, (3, 10))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 5,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 5,
+     "T": 5
+    },
+    "('222', 3, (3, 10))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 5,
+     "S tau S tau S tau^2": 3,
+     "S tau S tau^2": 5,
+     "T": 5
+    },
+    "('222', 4, (1, 10))": {
+     "(S tau)^2 (S tau^2)^2": 8391001,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 8391001,
+     "T": null
+    },
+    "('222', 5, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ]
+ ],
+ "6": [
+  [
+   16777441,
+   {
+    "('222', 2, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('222', 4, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 12,
+     "S tau S tau S tau^2": 6,
+     "S tau S tau^2": 6,
+     "T": 12
+    },
+    "('222', 6, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 6,
+     "T": null
+    }
+   }
+  ],
+  [
+   16793281,
+   {
+    "('222', 2, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('222', 4, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 12,
+     "S tau S tau S tau^2": 6,
+     "S tau S tau^2": 6,
+     "T": 12
+    },
+    "('222', 6, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 6,
+     "T": null
+    }
+   }
+  ],
+  [
+   16796161,
+   {
+    "('222', 2, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('222', 4, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 12,
+     "S tau S tau S tau^2": 6,
+     "S tau S tau^2": 6,
+     "T": 12
+    },
+    "('222', 6, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 6,
+     "T": null
+    }
+   }
+  ]
+ ],
+ "7": [
+  [
+   16788241,
+   {
+    "('000', 2, (2, 7))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (3, 7))": {
+     "(S tau)^2 (S tau^2)^2": 14,
+     "S tau": 28,
+     "S tau S tau S tau^2": 14,
+     "S tau S tau^2": 3,
+     "T": 28
+    },
+    "('000', 4, (3, 7))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 28,
+     "S tau S tau S tau^2": 186536,
+     "S tau S tau^2": 839412,
+     "T": 28
+    },
+    "('000', 5, (2, 7))": {
+     "(S tau)^2 (S tau^2)^2": 1678824,
+     "S tau": 28,
+     "S tau S tau S tau^2": 2098530,
+     "S tau S tau^2": null,
+     "T": 28
+    },
+    "('000', 6, (1, 7))": {
+     "(S tau)^2 (S tau^2)^2": 559608,
+     "S tau": 28,
+     "S tau S tau S tau^2": 5596080,
+     "S tau S tau^2": 8394120,
+     "T": 28
+    },
+    "('000', 7, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 28,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 28
+    },
+    "('222', 2, (1, 14))": {
+     "(S tau)^2 (S tau^2)^2": 8394121,
+     "S tau": 7,
+     "S tau S tau S tau^2": 8394121,
+     "S tau S tau^2": 8394121,
+     "T": 7
+    },
+    "('222', 3, (5, 14))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 7,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 4,
+     "T": 7
+    },
+    "('222', 4, (5, 14))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 7,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 4,
+     "T": 7
+    },
+    "('222', 5, (1, 14))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 6, (3, 14))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 7, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ],
+  [
+   16791601,
+   {
+    "('000', 2, (2, 7))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (3, 7))": {
+     "(S tau)^2 (S tau^2)^2": 14,
+     "S tau": 28,
+     "S tau S tau S tau^2": 14,
+     "S tau S tau^2": 3,
+     "T": 28
+    },
+    "('000', 4, (3, 7))": {
+     "(S tau)^2 (S tau^2)^2": 4197900,
+     "S tau": 28,
+     "S tau S tau S tau^2": 1679160,
+     "S tau S tau^2": null,
+     "T": 28
+    },
+    "('000', 5, (2, 7))": {
+     "(S tau)^2 (S tau^2)^2": 2798600,
+     "S tau": 28,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 28
+    },
+    "('000', 6, (1, 7))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 28,
+     "S tau S tau S tau^2": 5597200,
+     "S tau S tau^2": 4197900,
+     "T": 28
+    },
+    "('000', 7, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 28,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 28
+    },
+    "('222', 2, (1, 14))": {
+     "(S tau)^2 (S tau^2)^2": 8395801,
+     "S tau": 7,
+     "S tau S tau S tau^2": 1399300,
+     "S tau S tau^2": 1399300,
+     "T": 7
+    },
+    "('222', 3, (5, 14))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 7,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 4,
+     "T": 7
+    },
+    "('222', 4, (5, 14))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 7,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 4,
+     "T": 7
+    },
+    "('222', 5, (1, 14))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 6, (3, 14))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 7, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ],
+  [
+   16793281,
+   {
+    "('000', 2, (2, 7))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (3, 7))": {
+     "(S tau)^2 (S tau^2)^2": 14,
+     "S tau": 28,
+     "S tau S tau S tau^2": 14,
+     "S tau S tau^2": 3,
+     "T": 28
+    },
+    "('000', 4, (3, 7))": {
+     "(S tau)^2 (S tau^2)^2": 8396640,
+     "S tau": 28,
+     "S tau S tau S tau^2": 171360,
+     "S tau S tau^2": 8396640,
+     "T": 28
+    },
+    "('000', 5, (2, 7))": {
+     "(S tau)^2 (S tau^2)^2": 4704,
+     "S tau": 28,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 2099160,
+     "T": 28
+    },
+    "('000', 6, (1, 7))": {
+     "(S tau)^2 (S tau^2)^2": 5597760,
+     "S tau": 28,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 28
+    },
+    "('000', 7, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 28,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 28
+    },
+    "('222', 2, (1, 14))": {
+     "(S tau)^2 (S tau^2)^2": 763331,
+     "S tau": 7,
+     "S tau S tau S tau^2": 8396640,
+     "S tau S tau^2": 8396640,
+     "T": 7
+    },
+    "('222', 3, (5, 14))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 7,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 4,
+     "T": 7
+    },
+    "('222', 4, (5, 14))": {
+     "(S tau)^2 (S tau^2)^2": 3,
+     "S tau": 7,
+     "S tau S tau S tau^2": 4,
+     "S tau S tau^2": 4,
+     "T": 7
+    },
+    "('222', 5, (1, 14))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 6, (3, 14))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 7, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ]
+ ],
+ "8": [
+  [
+   16780801,
+   {
+    "('222', 3, (3, 8))": {
+     "(S tau)^2 (S tau^2)^2": 8,
+     "S tau": 16,
+     "S tau S tau S tau^2": 8,
+     "S tau S tau^2": 3,
+     "T": 16
+    },
+    "('222', 5, (3, 8))": {
+     "(S tau)^2 (S tau^2)^2": 8,
+     "S tau": 16,
+     "S tau S tau S tau^2": 8,
+     "S tau S tau^2": 6,
+     "T": 16
+    },
+    "('222', 7, (1, 8))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ],
+  [
+   16796161,
+   {
+    "('222', 3, (3, 8))": {
+     "(S tau)^2 (S tau^2)^2": 8,
+     "S tau": 16,
+     "S tau S tau S tau^2": 8,
+     "S tau S tau^2": 3,
+     "T": 16
+    },
+    "('222', 5, (3, 8))": {
+     "(S tau)^2 (S tau^2)^2": 8,
+     "S tau": 16,
+     "S tau S tau S tau^2": 8,
+     "S tau S tau^2": 6,
+     "T": 16
+    },
+    "('222', 7, (1, 8))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 5038848,
+     "T": null
+    }
+   }
+  ],
+  [
+   16798081,
+   {
+    "('222', 3, (3, 8))": {
+     "(S tau)^2 (S tau^2)^2": 8,
+     "S tau": 16,
+     "S tau S tau S tau^2": 8,
+     "S tau S tau^2": 3,
+     "T": 16
+    },
+    "('222', 5, (3, 8))": {
+     "(S tau)^2 (S tau^2)^2": 8,
+     "S tau": 16,
+     "S tau S tau S tau^2": 8,
+     "S tau S tau^2": 6,
+     "T": 16
+    },
+    "('222', 7, (1, 8))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ]
+ ],
+ "9": [
+  [
+   16785361,
+   {
+    "('000', 2, (2, 9))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 18,
+     "S tau": 36,
+     "S tau S tau S tau^2": 18,
+     "S tau S tau^2": 3,
+     "T": 36
+    },
+    "('000', 4, (4, 9))": {
+     "(S tau)^2 (S tau^2)^2": 2797560,
+     "S tau": 36,
+     "S tau S tau S tau^2": 839268,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 5, (4, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 6, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 5595120,
+     "T": 36
+    },
+    "('000', 7, (2, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 8, (1, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 9, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('222', 2, (1, 18))": {
+     "(S tau)^2 (S tau^2)^2": 2797560,
+     "S tau": 9,
+     "S tau S tau S tau^2": 2797560,
+     "S tau S tau^2": 8392681,
+     "T": 9
+    },
+    "('222', 3, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": 18,
+     "S tau": 9,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 18,
+     "T": 9
+    },
+    "('222', 4, (7, 18))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 9,
+     "S tau S tau S tau^2": 9,
+     "S tau S tau^2": 6,
+     "T": 9
+    },
+    "('222', 5, (7, 18))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 9,
+     "S tau S tau S tau^2": 9,
+     "S tau S tau^2": 6,
+     "T": 9
+    },
+    "('222', 6, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 7, (1, 18))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 8, (5, 18))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 9, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ],
+  [
+   16789681,
+   {
+    "('000', 2, (2, 9))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 18,
+     "S tau": 36,
+     "S tau S tau S tau^2": 18,
+     "S tau S tau^2": 3,
+     "T": 36
+    },
+    "('000', 4, (4, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": 2398526,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 5, (4, 9))": {
+     "(S tau)^2 (S tau^2)^2": 8394840,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 4197420,
+     "T": 36
+    },
+    "('000', 6, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 1678968,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 7, (2, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 8, (1, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 9, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('222', 2, (1, 18))": {
+     "(S tau)^2 (S tau^2)^2": 8394841,
+     "S tau": 9,
+     "S tau S tau S tau^2": 4197420,
+     "S tau S tau^2": 419742,
+     "T": 9
+    },
+    "('222', 3, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": 18,
+     "S tau": 9,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 18,
+     "T": 9
+    },
+    "('222', 4, (7, 18))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 9,
+     "S tau S tau S tau^2": 9,
+     "S tau S tau^2": 6,
+     "T": 9
+    },
+    "('222', 5, (7, 18))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 9,
+     "S tau S tau S tau^2": 9,
+     "S tau S tau^2": 6,
+     "T": 9
+    },
+    "('222', 6, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 7, (1, 18))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 8, (5, 18))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 9, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ],
+  [
+   16796161,
+   {
+    "('000', 2, (2, 9))": {
+     "(S tau)^2 (S tau^2)^2": 2,
+     "S tau": 4,
+     "S tau S tau S tau^2": 2,
+     "S tau S tau^2": 3,
+     "T": 4
+    },
+    "('000', 3, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": 18,
+     "S tau": 36,
+     "S tau S tau S tau^2": 18,
+     "S tau S tau^2": 3,
+     "T": 36
+    },
+    "('000', 4, (4, 9))": {
+     "(S tau)^2 (S tau^2)^2": 839808,
+     "S tau": 36,
+     "S tau S tau S tau^2": 8398080,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 5, (4, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": 4199040,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 6, (1, 3))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 1679616,
+     "T": 36
+    },
+    "('000', 7, (2, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 8, (1, 9))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('000', 9, (0, 1))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": 36,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": 36
+    },
+    "('222', 2, (1, 18))": {
+     "(S tau)^2 (S tau^2)^2": 8398081,
+     "S tau": 9,
+     "S tau S tau S tau^2": 8398080,
+     "S tau S tau^2": 8398081,
+     "T": 9
+    },
+    "('222', 3, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": 18,
+     "S tau": 9,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": 18,
+     "T": 9
+    },
+    "('222', 4, (7, 18))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 9,
+     "S tau S tau S tau^2": 9,
+     "S tau S tau^2": 6,
+     "T": 9
+    },
+    "('222', 5, (7, 18))": {
+     "(S tau)^2 (S tau^2)^2": 6,
+     "S tau": 9,
+     "S tau S tau S tau^2": 9,
+     "S tau S tau^2": 6,
+     "T": 9
+    },
+    "('222', 6, (1, 6))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 7, (1, 18))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 8, (5, 18))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    },
+    "('222', 9, (1, 2))": {
+     "(S tau)^2 (S tau^2)^2": null,
+     "S tau": null,
+     "S tau S tau S tau^2": null,
+     "S tau S tau^2": null,
+     "T": null
+    }
+   }
+  ]
+ ]
+}
