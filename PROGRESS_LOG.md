@@ -21719,3 +21719,9 @@ Up the tower of powers of 3 the halving does not fall silent. It holds on 3 orbi
 each level replays the one below at three times the scale. Which orbits halve, and in which form, is decided by the
 modular group's order-6 character read on each orbit: B2009's criterion, now read on every orbit. Main re-derived two
 earlier results before reading them; the arc says so.
+
+## 2026-12-02 — The whole's form of the halving, derived on its orbits at 27 and 81 (B2025, dated note)
+
+On every orbit where the halving leaves three modes out, the reason is now computed, not only observed. It is the same
+small set of exceptions as on the orbit where it was first found. Orbits with the same group but a different stabilizer
+do not halve, and the computation shows why.

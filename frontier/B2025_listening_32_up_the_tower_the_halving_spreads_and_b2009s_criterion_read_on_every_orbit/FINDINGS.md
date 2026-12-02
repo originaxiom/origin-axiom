@@ -118,6 +118,28 @@ Two read-outs of that criterion, on every orbit of at most 1200 points at mod 27
 ## What is open
 
 - **The (a) case off omega's orbit:** why psi of order 3 with C fixing 3 points gives exactly the three left-out modes on
-  every such orbit (B2009's six exceptions, shown on omega's orbit only).
+  every such orbit (B2009's six exceptions, shown on omega's orbit only). [ADDED 2026-12-02: derived on all 8 (a) orbits
+  at mod 27 and 81, see the dated note below; open at 243 and for every level.]
 - **Whether the read-out holds on the large orbits:** the left-out run's remainder, and the orbits above 5832 points.
 - **A blind check:** agy-002's card A2-L32 checks the table above from B2017's definitions alone.
+
+## [ADDED 2026-12-02, after filing] B2009's exceptions on the other orbits (`exceptions.py`, `exceptions_run.txt`)
+
+Predicted before the run (X1 to X3, hashed at byte 9714 of `EXPECTATIONS.md`) and computed with GAP's character tables
+as B2009 does.
+- **X1 held: the (a) halving is now derived on all 8 (a) orbits at mod 27 and 81,** omega's among them.
+  - |S| = 3 on every one.
+  - Each has B2009's six exceptions, of degrees 1, 1, 1, 1, 2, 2.
+  - The three with m > m' carry one neutral line each, the three left-out modes.
+  - The three with m' > m carry none and add nothing to the charged side.
+- **X2: same group, no halving.** On the orbits where psi has order 3 and C fixes nothing (3 at 27; 9 of 36 at 81),
+  |G| = 216 and |S| = 3, as on the mod-27 sisters, but S is not C's group. Ten exceptions; three of them ((2,0,2,1) and
+  (3,0,3,1) twice) put blocks on the charged side that nothing on the neutral side meets.
+- **X3: no halving.** On a sample with psi of order 6 or 2 (8 orbits each kind), exceptions with m' > m carry a neutral
+  line, so there is no halving.
+- **In the object's terms:** "C fixes points" in the read-out is "the stabilizer is C's own group". There the
+  character's twist leaves only the constant, the alternation and one null mode unpaired.
+
+## [ADDED 2026-12-02] The left-out run at mod 243, continued
+
+- **At this note:** 15 orbits run, 0 disagreeing with the prediction.

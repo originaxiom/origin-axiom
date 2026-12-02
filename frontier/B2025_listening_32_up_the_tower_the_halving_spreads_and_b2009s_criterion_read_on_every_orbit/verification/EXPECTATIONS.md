@@ -114,3 +114,33 @@ otherwise no halving), checked numerically (B2017's double-precision classifier)
   |1 + 1| / |w + w^2|.
 - Not proved: the halving with left-out modes (a), where C fixes 3 points and the character fits with image of order 3 on
   the stabilizer; the parity part alone gives each sector a spectrum symmetric about 0.
+
+## Expected before B2009's exceptions are computed on other orbits (exceptions.py; after B2025 was filed)
+
+B2009's derivation holds on any orbit where rho factors through G: the charged spectrum is half the neutral one except on
+the irreducibles chi with m = <chi|S, 1> != m' = <chi|S, psi>. Computed by GAP's character tables, as B2009, on:
+- X1. every orbit in the whole's form (a) at mod 27 and 81 (2 + 6): the exceptions are six, of degrees 1, 1, 1, 1, 2, 2,
+  and their count weighted by C's neutral dimension, sum of (m - m') dim_0, is 3 (the three left-out modes), as on
+  omega's orbit.
+- X2. the orbits where rho factors, psi has order 3 and C fixes nothing (3 at 27; the 27 + 9 at 81): a question; what
+  distinguishes them from X1 in the exceptions is what is asked.
+- X3. a sample of the orbits where rho factors with psi of order 2 or 6: a question.
+
+## B2009's exceptions on other orbits, read (exceptions_run.txt)
+
+- X1 HELD on all 8 orbits in (a) at mod 27 (2) and 81 (6), omega's among them:
+  - |S| = 3 on every one;
+  - six exceptions of degrees 1, 1, 1, 1, 2, 2, the same as on omega's orbit in B2009;
+  - the three with m > m' have a neutral dimension of 1 each (weighted count 3);
+  - the three with m' > m have none, so they add nothing to the charged side.
+
+  By B2009's derivation the (a) halving on these 8 orbits is derived, not only read out.
+- X2: on the orbits where psi has order 3 and C fixes nothing (3 at 27, 9 of 36 at 81), |G| = 216 and |S| = 3 as on
+  the mod-27 sisters, but S is not C's. The exceptions are ten: (1,0,1,0) x2, (1,1,0,1) x2, (2,0,2,1), (2,2,0,0),
+  (3,0,3,1) x2, (3,3,0,1) x2. Three of them, (2,0,2,1) and (3,0,3,1) x2, put blocks on the charged side that nothing
+  on the neutral side meets, so there is no halving.
+- X3: psi of order 6 (4 + 4 orbits, |G| = 72, |S| = 6) and psi of order 2 (4 + 4 orbits, |S| = 4 or 2). Each has
+  exceptions with m' > m and a neutral dimension of 1, which put unmatched blocks on the charged side, so there is no
+  halving.
+- So, in B2009's terms, the form (a) is: every exception with m' > m has no neutral line, and those with m > m' carry
+  exactly three. It holds exactly where the stabilizer is C's own group (C fixes points).

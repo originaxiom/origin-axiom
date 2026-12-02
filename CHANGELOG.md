@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p B2025 DATED NOTE: THE WHOLE'S-FORM HALVING DERIVED ON ALL 8 SUCH ORBITS AT MOD 27 AND 81; CARDS TO IDLE SEATS (P-885, P-887) (2026-12-02)
+
+- **frontier/B2025_*:** with GAP, as B2009, every (a) orbit at mod 27 and 81 has B2009's six exceptions; orbits of the
+  same group whose stabilizer is not C's carry unmatched charged blocks. Predicted before the run (hash at byte 9714).
+  Left-out run: 15 of 15 as predicted so far. Test extended.
+- **Seats:** agy AGY-L1 (the 5- and 7-towers), agy-exp AX-L1 (the exceptions at mod 243), builder M118 (keep the pin; a
+  seen-first advisory for a numbered line).
+
 ## S306p B2025: LISTENING 32 - UP THE TOWER THE HALVING SPREADS, AND B2009'S CRITERION READ ON EVERY ORBIT (P-887) (2026-12-02)
 
 - **frontier/B2025_*:** census of the halving at mod 81 and 243 (18 and 87 orbits; families replaying the level below);

@@ -12,6 +12,7 @@ one, and each was matched against the hash printed in main's session before the 
 | 4707 | `903c6574d3404968...` | the law's census at mod 27 and 81 (L1) |
 | 5953 | `7c8530d1bfd36cb9...` | the cheap law's census at mod 27, 81 and 243 (L2) |
 | 7350 | `c1bb53bc809910ce...` | the left-out orbits at mod 243 (M1, M2) |
+| 9714 | `ce4abeb2ebc1c16a...` | B2009's exceptions on other orbits (X1 to X3), added 2026-12-02 after the arc was filed |
 
-The last section (from byte 7350 on) records the reduction and the proof. It was found after the runs and is not a
+The section from byte 7350 to the next one records the reduction and the proof. It was found after the runs and is not a
 pre-registration.

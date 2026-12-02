@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1722** |
-| words of findings prose | **1,586,543** |
+| words of findings prose | **1,586,831** |
 | test lock files referenced | **950** |
 | arcs carrying an authored verdict | **1722** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2025`** (1447 words, 0 locks)  
+**PROVED — `B2025`** (1735 words, 0 locks)  
 “LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 never halve; read orbit by orbit, B2009's criterion sorts every orbit classified: clean halving exactly where the order-6 character is trivial on the stabilizer, the whole's form where it factors with psi of order 3 and C fixes points, none elsewhere; a cheap form without the group fails on the 8-point orbits; the reduction and the clean case are B2004's and B2009's, re-derived by main before it read them (disclosed)”  
 `B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/FINDINGS.md`
 
