@@ -1,0 +1,22 @@
+{
+ "card": "Q0169",
+ "card_commit": "af8b13560dbd1a76246f7b6a8144a7507f8510b8",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code, built on its q0168_own.py, reads main's frozen row-1 files from this tree, each matching its SHA-256. It computes S03, torsion-free H_1, by abelianising each C5 member's and each knot's presentation (Smith normal form of the relators' exponent sums), and from |det(A - I)| = 1 for torus bundles outside C5. K1: on the 26 C5 objects that are census torus bundles, the presentation's H_1 agrees with |det(A - I)| = 1 on all. K2: S03 on the census's hyperbolic torus bundle classes selects exactly two, m004's and m000's. Under each ordering's own built-ins, with \"orientable\" and S03 and no other knot restriction, m004 is first and alone on D1, D2, D5, M1, M2, M3 and M5, and on D1 and D2 with \"orientable\" alone. On M6 it ties with m202 and m203. On D4 the pre-registered rule reads \"undecided\": m004 is first and alone with both literature surfaces dropped, and not with both kept. It is not first and alone on D3 or M7. Scope: SnapPy's H_1 file is not used; this seat's H_1 comes from the frozen presentations. The post hoc readings (m203 as the four-punctured sphere's bundle, S02 read whole with amphicheirality) need SnapPy and are not recomputed. The control reads m003's H_1 as torsion-free: K1 and K2 both fail, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0169_own.py",
+  "sha256": "78da529ca9732568",
+  "run_as": "python3 relays/claims/banking/q0169_own.py",
+  "control": "python3 relays/claims/banking/q0169_own.py --control"
+ },
+ "decisive": {
+  "lines": 19,
+  "sha256": "8aa9e5ed08069570"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
