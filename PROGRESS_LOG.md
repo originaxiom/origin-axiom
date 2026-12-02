@@ -21640,3 +21640,9 @@ Three cold readers caught all nine faults planted in a copy of the record. They 
 writing: a sentence saying no value had been committed, carried into a new note though frame C's values were; the agreed
 floor of independent switches missing from the count; and a settled message still listed as open. All three are
 corrected, and one stale docstring goes to the builder.
+
+## 2026-12-02 — The message ledger clear for the week (S306p)
+
+Main read the thirteen remaining messages that would have aged out by 2026-12-08. Nine are the builder's patch series
+parked behind the framework, marked as owed on the register rows that carry them. Four are settled on their evidence:
+one declined because its own check was never run, three banked. One owed note, on an old arc, was finally written.

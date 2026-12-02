@@ -28,6 +28,13 @@ description (the scripts were not shipped):
 
 ## The honest verdict: INCONCLUSIVE-AT-BOUND
 
+*[Dated note 2026-12-02, owed by P-332 since 2026-11-14 and found missing by the builder's relay-ledger reading (M112):
+the inconclusive verdict below was the bound of a {-1, 0, 1}^8 search box. Two readers since built explicit integral
+automorphisms carrying pairs to the canonical pair (378 basis pairs; a 120-case census), and agy-002's A2-P332 verified
+them exactly in F4(Z), with an unconditional Peirce-zero reduction (harvest row 1791;
+relays/AGY002_TO_CC_2026-11-14_M22_P332_F4Z_TRANSITIVITY.md). What that settles, and what stays for Eichler's criterion,
+is as P-332 records. This arc's verdict, OPEN at its bound, is left as it was.]*
+
 Neither outcome was reached within the search bound:
 - **NOT proven PAIR-TRANSITIVE**: the BFS did not connect the hand-built orthogonal
   pair seed D to the automorphism-derived seed orbit {A,B,C} within the depth/pool/

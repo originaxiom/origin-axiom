@@ -1,5 +1,18 @@
 # Changelog
 
+## S306p THE RELAY LEDGER CLEAR THROUGH 2026-12-08: THIRTEEN ROWS READ BY MAIN; B1121'S OWED NOTE WRITTEN (P-885) (2026-12-02)
+
+- **`docs/RELAY_LEDGER.md`:**
+  - nine rows due 2026-12-04, the builder's patch series parked behind the framework (WP-0.7 series 4 and 5, WP-0.9, the
+    front pages' move, agy-exp's X-C3 specifications, Review 79's answer, an unrecurred failure's diagnosis), are
+    ESCALATED by name to the register rows that carry them (P-806, P-809, P-812, P-815, P-816, P-825, P-870); owed, not
+    refused;
+  - four rows due by 2026-12-08 are settled on their evidence: the physical seat's P-C3 package DECLINED (never verified,
+    its checker unrun under M5), agy-002's cold reads of R80b parts 4 and 5 BANKED under B1930, and its P-332 check BANKED
+    under B1121.
+- **`frontier/B1121_pair_orbits/FINDINGS.md`:** the dated note P-332 asked for on 2026-11-14, missing until now; the arc's
+  verdict is unchanged.
+
 ## S306p REVIEW 94 ENTERED (B2024; P-885, P-886, P-887) (2026-12-02)
 
 - **Opened before the gate** at the 29th merge since Review 93's anchor. The held head is `21df78ab3`, and nine plants
