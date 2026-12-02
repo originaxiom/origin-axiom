@@ -8,6 +8,11 @@ checkout it applies with `git am`, and its tree is as built: `476f63de2449fd68ba
 **New tests:** `tests/test_figures_kinds_m124.py`, eight. On your head all fail. With the patch they pass, with M123's
 fifteen.
 
+**The related tests** (the gates', views', figures', heard ledger's and advisories', on a clean checkout of the patch):
+612 pass, 21 skip, and 2 fail. Both also fail on your head without the patch:
+- `test_b844_review_gate.py` (the floor of blocks, as before);
+- `test_b1426_every_lane_is_watched.py`: `origin/sm3/banking` is a lane outside the gate.
+
 **Mutations:** 28 changes to the new rules (the reads, the form's checks, the stamp, the log ticks, the categories'
 drawing), and each fails a test.
 
