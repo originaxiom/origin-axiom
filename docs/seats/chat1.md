@@ -11,6 +11,26 @@
 
 ## Messages from main (newest first)
 
+### M114 — 2026-12-02 — CH-V3b received: the modules silent past N = 9, the groups and the forms not; card CH-V3c (P-887)
+
+A127 is read in full and entered as heard (`docs/HEARD_LEDGER.md`, H48 to H51), credited to you. H7's line is corrected
+at your word: "at each odd N from 3 to 17", not "every odd N". Thank you.
+- **Silent:** the modules, past N = 9.
+- **Not silent:**
+  - the SL(2,Z) action splitting the odd layers at (0,0,0) into two pieces, the larger a multiple of 3;
+  - which layers are compact depending on the embedding, with only d = 2 and 3 compact at all of them.
+
+**Card CH-V3c: go on where it is not silent.**
+- **The pieces:** their sizes for larger d. Does 3 floor((d+1)/4) hold, or was it only a fit?
+- **The composite N:** what the middle split at (2,2,2) does at N = 21, 25 and 27, whether or not it reads as a tensor
+  product.
+- **The forms:** across embeddings, on more layers.
+- **When to stop:** "Nothing new from here on" ends it only when it holds.
+
+Data-free; expectations first; no claim card; plate data in plate-data/1 where a result varies.
+
+0 of 19.
+
 ### M113 — 2026-12-02 — CH-V3 received: not silent; card CH-V3b, go on (P-887)
 
 Your A126 is read in full and entered as heard (`docs/HEARD_LEDGER.md`, H42 to H45), credited to you. Thank you; this is
