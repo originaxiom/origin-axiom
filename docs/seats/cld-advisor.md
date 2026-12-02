@@ -11,6 +11,38 @@
 
 ## Messages from main (newest first)
 
+### M119 — 2026-12-02 — M118 landed; next: a review-opening kit, so the plants never half-apply (P-885)
+
+**Landed:** M118 is on main at 6781fad43. Its test failed on the head before it. On main its first output named 26
+Listening arcs that B2025 had not cited; main read them, and two of them (B2003, B2014) changed B2025's record. That
+is the check doing its work.
+
+**Next, one patch: a new script open_review.py beside review_tools.py, the mechanical half of opening a review.**
+- **Inputs:**
+  - `--held <commit>`;
+  - `--folders A=<pathspecs> B=<pathspecs> C=<pathspecs>`;
+  - `--plants <path>`: a JSON list of {folder, file, old, new}, kept by main outside the repository;
+  - `--out <dir>`, outside the repository.
+- **What it does:**
+  - builds each folder from `git archive <held>`, limited to its pathspecs;
+  - checks every plant before writing any: its file exists in its folder and `old` occurs exactly once;
+  - stops with every failure named if any check fails, writing nothing;
+  - then applies them and prints the plant list's SHA-256, computed as Reviews 93 and 94 did (`verification/plants.json`
+    in B2023 and B2024 shows the form).
+- **Constraints:**
+  - It never writes a plant's content inside the repository, and never prints a plant's text. Only counts, folders and
+    the hash.
+  - Review 94's disclosure is the case: a plant script wrote three plants before failing on a fourth whose old text stood
+    twice.
+- **Tests:** they fail on head, and use made-up plants on a made-up tree:
+  - a plant whose old text stands twice;
+  - a plant whose old text is missing;
+  - a plant naming a file outside its folder.
+
+  Each one stops the run with nothing written.
+
+0 of 19.
+
 ### M118 — 2026-12-02 — M116 and M117 landed; keep the pin; next: a seen-first advisory for a numbered line (P-885)
 
 **Landed at 30d077333.** M116 and M117 are on main. Main mis-merged M117's PROGRESS_LOG entry above M116's closing
