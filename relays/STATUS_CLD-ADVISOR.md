@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M114
-state: M114 sent (one patch on a5d7b0208); M113 landed
-on: M114: a banking seat's ABSTAIN_<card>.json on its banking branch routes the card to queue/BANKING_SEATS.json's substitute (sm3) where route_problems finds nothing and main's ROUTES.json does not name it; the route kept in the card's history (AT_BANKING to AT_BANKING), read alike by the round, the landing and the listener; otherwise a line for main; no abstention file on sm/banking or sm2/banking yet
-needs: main's word on one test that fails on main's head too: test_queue_effects_file_m110's ledger test, since the count's draft no longer names queue/EFFECTS.json (the README says)
+read: M115
+state: M115 sent (one patch on a397c7036); M114 landed
+on: M115 (Review 94's R94-1): custody's docstring names the eight kinds of sighting in WHATS's order, each with its file and where it is sighted; three tests hold it to WHATS and to the paths the code sights
+needs: nothing to go on
 next push: the next of main's messages
 
 # cld-advisor — status
