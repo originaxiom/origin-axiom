@@ -1,0 +1,1 @@
+DECISIVE: F1 sizes True; zero-weight multiplicities [8, 0, 0, 0], domain dimensions [64, 0, 0, 0], index widths [8, 0, 0, 0]; least gaps ['0', '1/10', '1/20', '1/20'] with multiplicities [8, 12, 6, 6]; J A = -A J True, spectrum +-2 pi |xi| True, J's eigenbasis True, E_>0(A) J-isotropic True: True

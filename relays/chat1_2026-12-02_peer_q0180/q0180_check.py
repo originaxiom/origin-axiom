@@ -58,6 +58,10 @@ on Q_216, its zero-frequency ratio |c_1 - c_2| / (3 c_off).
 PLANTS (--plant F# runs that part alone, exits 1 if caught; --control runs each alone in turn): F1 s_1(-1) = 5; F2 L =
 7I - W_6 in the Gauss identity; F3 Y_1 replaced by W_6 on Q_216.
 
+RUN 2 (2026-12-02). Run 1 printed F1 and stopped in F2 with a TypeError: mpmath cannot make an mpf from python-flint's
+integer type (a code fault). Run 2 converts with int() at the two places that read a rational into mpmath. Nothing else
+changed; the condition is as written.
+
 NOT CHECKED HERE: the action's variation and the Calderon / generalized-APS selection as analysis (F1 checks the
 algebra it rests on); the masked counts and impedances of the effect line; the Haar scramblings; A07, A08, C05, C07,
 P-630, P-876, P-882, P-887, S01; the card's control and seals.
@@ -250,7 +254,7 @@ def f2(plant=None):
         jeff = flint.fmpq_mat(3, 1, [1, 1, 1]) - LFB * LBB.solve(flint.fmpq_mat(len(B), 1, [1] * len(B)))
         total = sum(jeff[i, 0] for i in range(3))
         mp.mp.dps = 60
-        Hpi = mp.matrix([[mp.mpf(SW[i][j].p) / mp.mpf(SW[i][j].q) + (mp.pi if i == j else 0) for j in range(3)]
+        Hpi = mp.matrix([[mp.mpf(int(SW[i][j].p)) / int(SW[i][j].q) + (mp.pi if i == j else 0) for j in range(3)]
                          for i in range(3)])
         pd = min(mp.eigsy(Hpi)[0]) > 0
         out[name] = {"Gauss": gauss, "Sigma_DN(6I - W_6) PSD, kernel 1": psd, "nullities": [null[0], null[1]],
@@ -281,7 +285,7 @@ def f3(plant=None):
         else:
             ok = ok and circ and c[1] != c[2]
             mp.mp.dps = 60
-            fl = lambda q: mp.mpf(q.p) / mp.mpf(q.q)  # noqa: E731
+            fl = lambda q: mp.mpf(int(q.p)) / int(q.q)  # noqa: E731
             SWm = mp.matrix([[fl(SW[i][j]) for j in range(3)] for i in range(3)])
             SYm = mp.matrix([[fl(SY[i][j]) for j in range(3)] for i in range(3)])
             dc, co = abs(fl(c[1]) - fl(c[2])), fl(c_off)

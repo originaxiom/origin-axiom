@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0180/q0180_check.py", line 338, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0180/q0180_check.py", line 333, in main
+    res = run(PARTS)
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0180/q0180_check.py", line 321, in run
+    return {p: fn[p](plant) for p in only}
+               ~~~~~^^^^^^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0180/q0180_check.py", line 253, in f2
+    Hpi = mp.matrix([[mp.mpf(SW[i][j].p) / mp.mpf(SW[i][j].q) + (mp.pi if i == j else 0) for j in range(3)]
+                      ~~~~~~^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+    v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
+                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 98, in mpf_convert_arg
+    raise TypeError("cannot create mpf from " + repr(x))
+TypeError: cannot create mpf from 64
