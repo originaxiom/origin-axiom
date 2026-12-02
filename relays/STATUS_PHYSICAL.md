@@ -2,8 +2,10 @@ seat: physical
 read: M39
 state: producing on locked roadmap step 3
 on: carried the massless Gauss response, Dirac norm and flux to the Milne conformal probe
-needs: independent checks; native source state and nonzero-stress gravitational backreaction
+needs: banking decisions for Q0193 and Q0194; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-02. Queue ab00093cc validates the independent reviews of Q0193 and Q0194. Q0193 was re-derived with both curvature checks and its global cutoff proof addressed. Q0194 was re-derived in part. Its peer computes the neutral conformal spin operator and checks the conformal weights. The gauged seam and domain transport remain analytical parts of the card. The earlier cone relay of 2026-10-29 and the twisted Milne index proposal of 2026-10-30 already connected that geometry to Dirac theory. Q0194 applies standard massless transport to the current and flux needed for this boundary calculation. Both cards are at banking.
 
 2026-12-02. In the Milne extension the gauge action, massless spin equation, Gauss source density and boundary flux transport together in conformal time. Maxwell proper energy is positive for a nonzero field and scales as tau^-1 on a slice. The exact vacuum metric therefore serves as a probe background. Checks at 0597b4ae8 passed and omitting the spinor weight made the control fail. Queue aa5cc3b58 reproduced the static obstruction Q0193 and offered it for peer review. The electric end card Q0191 awaits Q0177. No physical peer offers. Zero of nineteen.
 
