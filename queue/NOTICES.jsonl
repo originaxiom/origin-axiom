@@ -1454,3 +1454,6 @@
 {"at": "2026-12-02T00:26:54Z", "branch": null, "card": "Q0163", "text": "Q0163 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-02T00:26:54Z", "branch": null, "card": "Q0167", "text": "Q0167 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-02T00:26:54Z", "branch": null, "card": "Q0168", "text": "Q0168 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-02T00:42:03Z", "branch": null, "card": "Q0169", "text": "Q0169: Q0119 is refiled by Q0168, read in its place (D6)"}
+{"at": "2026-12-02T00:42:03Z", "branch": null, "card": "Q0169", "text": "Q0169 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T00:42:03Z", "branch": null, "card": "Q0169", "text": "Q0169 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}

@@ -5,8 +5,8 @@
  "commit": "af8b13560dbd1a76246f7b6a8144a7507f8510b8",
  "card_path": "relays/claims/CLAIM_2026-12-01_s03_does_the_knot_complements_work.md",
  "title": "The root (roadmap step 1): with S02's \"orientable\", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 \"orientable\" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and",
- "status": "FILED",
- "deciding": null,
+ "status": "OFFERED",
+ "deciding": true,
  "heavy": false,
  "refiles": [
   "Q0162"
@@ -17,6 +17,18 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0162"
+  },
+  {
+   "at": "2026-12-02T00:42:03Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 16 decisive lines, hash cd53a1ed9af6160f; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-12-02T00:42:03Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
   }
  ],
  "claim_sha256": "c47f7472c3958facd7a9e83bd7e32661cdac25a5023b62f51f08a5d30cdfb03e"
