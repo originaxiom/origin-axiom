@@ -9656,3 +9656,27 @@ ledger are not read.
 - [ ] R93-1: the builder's batch from Review 93 (M111): an offers test with a card holding both its own offer and a path-keyed offer at the same branch and path, naming another peer, which fails when the path-keyed offer is read first; confirmed failing with the fault before it is mended (owner: the builder, then cc to land; source: B2023, plant A2's miss)
 
 **anchor-commit: `d10e0bd11`**
+
+## Review 94 (opened 2026-12-02)
+
+- **held head:** `21df78ab3`
+- **plants, SHA-256:** `ddfb8fe10ff4a855e3fa6c25a0fc99406094f576b77c348cac10ea65de3828e6`
+
+Opened at the 29th merge since Review 93's anchor `d10e0bd11`, before the gate. The window holds:
+- Review 93's opening and entry (B2023);
+- the framework's landings M110 to M114: the depth's code C10 at one point only; the effects count as a file; the
+  runner's decisive lines kept; the offers test that sees its own fault; an offer binding one card; a card offered out of
+  the rotation drafted again; an abstention that routes itself;
+- the relay ledger's 92 coming rows, 76 settled by the builder's evidence and two by main, with main's own stale relays
+  escalated;
+- the routes to sm3 at V1's word, the re-pointed offers, and the dated note on B1932's four edge points;
+- B533's correction and the SM ledger's currency note;
+- the count's draft brought up to date with the banked census (Q0168, Q0169), the dimension gate, step 3's Schur
+  complement and the restored effects section;
+- main's messages to the seats.
+
+Three cold readers read a git-archive copy of the held head in three folders, with nine sealed plants: A, the queue's code
+and the scoreboard check changed in the window, with their tests; B, the routes, the offers, the banking seats, the relay
+ledger and B1932's edge-point evidence; C, main's prose: the count's draft with the cards it cites, B2023, B533's
+correction, the SM ledger's note and main's messages. The trial's arcs and the plant ledger are not read.
+
