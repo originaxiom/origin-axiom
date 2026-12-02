@@ -1,0 +1,22 @@
+{
+ "card": "Q0104",
+ "card_commit": "4d6a18967d28ea18c925badc93944f26ec52202c",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code works from the card's definitions, reusing its own Q0007 and Q0166 code. Census, with W_6 = sum_j C^j (L + R) C^-j: (Z/N)^3 has 24, 118, 149 and 489 orbits at N = 9, 27, 49 and 81. An orbit is (c) when its top charged eigenvalue lambda has no neutral eigenvalue within 1e-6 of 2 lambda (Lanczos and shift-invert), or when the doubled charged spectrum is not a sub-multiset of the neutral one (dense spectra, tolerance 1e-7). These two numeric screens settle 21, 112, 146 and 468 orbits; every other orbit is decided exactly (p_neutral over Z, S by GF(p) charpolys joined by CRT). At mod 27 the halving holds only on the three 72-point sisters on the cusp leaf. At mod 49 no orbit halves, the 21 that B2017 left out included. At mod 81 exactly 18 orbits halve, 6 in (a) and 12 in (a'). Three of them are on the cusp leaf and 15 off it, on k = 9, 27, 36, 54 and 63. Lattice, by this seat's Q0166 class search with the card's W_6: on all 45 and 100 classes of G_3 and G_4, (a') holds exactly when H <= ker rho and (a) exactly when [<C>, M_6], read as the card's own equivalent: H contains a conjugate of C and 6 | [G : H]. There is no strict (b), with (a) on 4 and 8 classes. Cusp cones: |C_{N,ab}| and the order of L^2 give M_ab = 3, 9, 9, 5, 25 and 7 for N = 27, 81, 243, 125, 625 and 343. At 625 the 600-point quotient's W_6 is symmetric, and the degree-10 minpoly of 20 + 16 cos(pi/25) divides det(u I - W_6^2) there in Z[u]. The gap's series is (2/3) pi^2 M^-2 - (1/54) pi^4 M^-4 (sympy). Mod 243: the new-fiber complement has 5184 dimensions, and its largest W_6 eigenvalue (Lanczos) is 5.67208641029159, f_new's largest real root. x_max^2 lies in the card's interval, f_new is irreducible of degree 36 over Z, so it is x_max's minimal polynomial. Delta_64, from the neutral spectra with an explicit error bound, is 0.711 of 35^32. Scope: the (c) verdicts of the two screens are numerical, not exact. The card's M_6 uniqueness is not checked apart from the equivalent it states. The control puts 4 for 9 in x(x^2 - 9): the (a) classes become strict (b) at both levels, and the run exits 1. The run takes about 4.5 minutes.",
+ "script": {
+  "path": "relays/claims/banking/q0104_own.py",
+  "sha256": "b1c3a42e81e4a0e4",
+  "run_as": "python3 relays/claims/banking/q0104_own.py",
+  "control": "python3 relays/claims/banking/q0104_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "5db33d33e8bddbf9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
