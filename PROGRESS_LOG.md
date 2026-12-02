@@ -21584,3 +21584,8 @@ for the count.
 The second census card is banked. Under nine of the thirteen orderings, the frame's own two conditions, orientability and
 torsion-free first homology, already make the figure-eight complement first and alone, so the root costs one free choice:
 which ordering. Under two orderings it costs a second choice, and under two more it is not first at all.
+
+## 2026-12-02 — Another step-5 card to the third banking seat (S306p)
+
+The first banking seat stands aside from one more card of step 5, which rests on its own finding, and the card goes to
+the third banking seat.

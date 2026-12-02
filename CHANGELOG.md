@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p Q0165 (STEP 5) ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
+
+- **`queue/ROUTES.json`:** Q0165, frame C's end and weight joints, routed to sm3 under D8 (B1919's channel weight), the
+  route checked against the runner's refusals. sm3 told (M12; twenty-six cards owed), sm told (M82).
+
 ## S306p THE ROOT'S PRICE SETTLED IN THE COUNT: Q0169 BANKED (P-886, P-887) (2026-12-02)
 
 - **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0169 is VERIFIED (ACCEPT and ACCEPT). With the frame's own S02 and S03 in
