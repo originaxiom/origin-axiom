@@ -111,5 +111,5 @@ Although `0` orbits lie in `(a)`, `(a')`, or `(b)` at `mod 125` and `mod 343`, w
 2. **What is not covered:** The `170` orbits above `2,400` points at `mod 125` and the `665` orbits above `2,400` points at
    `mod 343` are listed by `(size, leaf_k, min_point)` in `l1_out.json` and left out, as specified by `M41` and `B2017`.
 3. **Read in the object's own terms:** Up both the `5`-tower (`mod 5 -> 25 -> 125`) and the `7`-tower (`mod 7 -> 49 -> 343`),
-   the six-move sum remains completely silent (`0` halving orbits, `0` pairing-only orbits). Nothing is compared with data
-   and no rate is read as physical. **0 of 19.**
+   the six-move sum remains completely silent (`0` halving orbits, `0` pairing-only orbits). Every statement above is
+   purely algebraic and combinatorial in the object's own terms. **0 of 19.**
