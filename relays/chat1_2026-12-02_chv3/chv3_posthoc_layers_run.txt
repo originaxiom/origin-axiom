@@ -1,0 +1,176 @@
+run at commit 504146b0a
+done N=3 prime0 (5 s)
+done N=5 prime0 (24 s)
+done N=7 prime0 (66 s)
+done N=9 prime0 (139 s)
+done N=4 prime0 (139 s)
+done N=6 prime0 (145 s)
+done N=8 prime0 (153 s)
+done N=3 prime1 (158 s)
+done N=5 prime1 (178 s)
+done N=7 prime1 (220 s)
+done N=9 prime1 (297 s)
+done N=4 prime1 (297 s)
+done N=6 prime1 (303 s)
+done N=8 prime1 (311 s)
+SUMMARY
+N=3 p=16777441
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 000: [((0, 1), 'whole', 3), ((1, 3), 'radical', 2), ((1, 3), 'top', 1), ((2, 3), 'radical', 1), ((2, 3), 'top', 2)]
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 222: [((1, 2), 'whole', 3), ((1, 6), 'radical', 2), ((1, 6), 'top', 1), ((5, 6), 'radical', 1), ((5, 6), 'top', 2)]
+   simple layers: (P, d, dim Int S, tau, T) ('000', 2, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 3, 1, 1, 1) x12
+   simple layers: (P, d, dim Int S, tau, T) ('222', 2, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 3, 1, 1, 1) x8
+   across the fibre: (P, d, dim Hom) ('000', 2, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 3, 1) x11
+   across the fibre: (P, d, dim Hom) ('222', 2, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 3, 1) x7
+   group P=000 d=2 m/D=+-(1, 3): |PG| = 24 (second prime 24); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 4}; T in <S,tau>: True; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   group P=000 d=3 m/D=+-(0, 1): |PG| = 216 (second prime 216); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 12}; T in <S,tau>: True; element orders {1: 1, 2: 21, 3: 80, 4: 18, 6: 60, 12: 36}
+   group P=222 d=2 m/D=+-(1, 6): |PG| = 12 (second prime 12); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 3}; T in <S,tau>: True; element orders {1: 1, 2: 3, 3: 8}
+   group P=222 d=3 m/D=+-(1, 2): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+N=5 p=16778401
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 000: [((0, 1), 'whole', 5), ((1, 5), 'radical', 4), ((1, 5), 'top', 1), ((2, 5), 'radical', 3), ((2, 5), 'top', 2), ((3, 5), 'radical', 2), ((3, 5), 'top', 3), ((4, 5), 'radical', 1), ((4, 5), 'top', 4)]
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 222: [((1, 2), 'whole', 5), ((1, 10), 'radical', 1), ((1, 10), 'top', 4), ((3, 10), 'radical', 3), ((3, 10), 'top', 2), ((7, 10), 'radical', 2), ((7, 10), 'top', 3), ((9, 10), 'radical', 4), ((9, 10), 'top', 1)]
+   simple layers: (P, d, dim Int S, tau, T) ('000', 2, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 3, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 4, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 5, 1, 1, 1) x12
+   simple layers: (P, d, dim Int S, tau, T) ('222', 2, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 3, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 4, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 5, 1, 1, 1) x8
+   across the fibre: (P, d, dim Hom) ('000', 2, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 3, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 4, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 5, 1) x11
+   across the fibre: (P, d, dim Hom) ('222', 2, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 3, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 4, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 5, 1) x7
+   group P=000 d=2 m/D=+-(2, 5): |PG| = 24 (second prime 24); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 4}; T in <S,tau>: True; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   group P=000 d=3 m/D=+-(2, 5): |PG| = 600 (second prime 600); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 20}; T in <S,tau>: True; element orders {1: 1, 2: 33, 3: 200, 4: 30, 5: 24, 10: 192, 20: 120}
+   group P=000 d=4 m/D=+-(1, 5): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 20}; T in <S,tau>: None; element orders None
+   group P=000 d=5 m/D=+-(0, 1): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 20}; T in <S,tau>: None; element orders None
+   group P=222 d=2 m/D=+-(3, 10): |PG| = 60 (second prime 60); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 5}; T in <S,tau>: True; element orders {1: 1, 2: 15, 3: 20, 5: 24}
+   group P=222 d=3 m/D=+-(3, 10): |PG| = 60 (second prime 60); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 5}; T in <S,tau>: True; element orders {1: 1, 2: 15, 3: 20, 5: 24}
+   group P=222 d=4 m/D=+-(1, 10): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+   group P=222 d=5 m/D=+-(1, 2): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+N=7 p=16788241
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 000: [((0, 1), 'whole', 7), ((1, 7), 'radical', 6), ((1, 7), 'top', 1), ((2, 7), 'radical', 5), ((2, 7), 'top', 2), ((3, 7), 'radical', 4), ((3, 7), 'top', 3), ((4, 7), 'radical', 3), ((4, 7), 'top', 4), ((5, 7), 'radical', 2), ((5, 7), 'top', 5), ((6, 7), 'radical', 1), ((6, 7), 'top', 6)]
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 222: [((1, 2), 'whole', 7), ((1, 14), 'radical', 5), ((1, 14), 'top', 2), ((3, 14), 'radical', 1), ((3, 14), 'top', 6), ((5, 14), 'radical', 4), ((5, 14), 'top', 3), ((9, 14), 'radical', 3), ((9, 14), 'top', 4), ((11, 14), 'radical', 6), ((11, 14), 'top', 1), ((13, 14), 'radical', 2), ((13, 14), 'top', 5)]
+   simple layers: (P, d, dim Int S, tau, T) ('000', 2, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 3, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 4, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 5, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 6, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 7, 1, 1, 1) x12
+   simple layers: (P, d, dim Int S, tau, T) ('222', 2, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 3, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 4, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 5, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 6, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 7, 1, 1, 1) x8
+   across the fibre: (P, d, dim Hom) ('000', 2, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 3, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 4, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 5, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 6, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 7, 1) x11
+   across the fibre: (P, d, dim Hom) ('222', 2, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 3, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 4, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 5, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 6, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 7, 1) x7
+   group P=000 d=2 m/D=+-(2, 7): |PG| = 24 (second prime 24); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 4}; T in <S,tau>: True; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   group P=000 d=3 m/D=+-(3, 7): |PG| = 1176 (second prime 1176); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 28}; T in <S,tau>: True; element orders {1: 1, 2: 45, 3: 392, 4: 42, 7: 48, 14: 396, 28: 252}
+   group P=000 d=4 m/D=+-(3, 7): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 28}; T in <S,tau>: None; element orders None
+   group P=000 d=5 m/D=+-(2, 7): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 28}; T in <S,tau>: None; element orders None
+   group P=000 d=6 m/D=+-(1, 7): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 28}; T in <S,tau>: None; element orders None
+   group P=000 d=7 m/D=+-(0, 1): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 28}; T in <S,tau>: None; element orders None
+   group P=222 d=2 m/D=+-(1, 14): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 7}; T in <S,tau>: None; element orders None
+   group P=222 d=3 m/D=+-(5, 14): |PG| = 168 (second prime 168); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 7}; T in <S,tau>: True; element orders {1: 1, 2: 21, 3: 56, 4: 42, 7: 48}
+   group P=222 d=4 m/D=+-(5, 14): |PG| = 168 (second prime 168); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 7}; T in <S,tau>: True; element orders {1: 1, 2: 21, 3: 56, 4: 42, 7: 48}
+   group P=222 d=5 m/D=+-(1, 14): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+   group P=222 d=6 m/D=+-(3, 14): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+   group P=222 d=7 m/D=+-(1, 2): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+N=9 p=16785361
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 000: [((0, 1), 'whole', 9), ((1, 3), 'radical', 6), ((1, 3), 'top', 3), ((1, 9), 'radical', 8), ((1, 9), 'top', 1), ((2, 3), 'radical', 3), ((2, 3), 'top', 6), ((2, 9), 'radical', 7), ((2, 9), 'top', 2), ((4, 9), 'radical', 5), ((4, 9), 'top', 4), ((5, 9), 'radical', 4), ((5, 9), 'top', 5), ((7, 9), 'radical', 2), ((7, 9), 'top', 7), ((8, 9), 'radical', 1), ((8, 9), 'top', 8)]
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 222: [((1, 2), 'whole', 9), ((1, 6), 'radical', 6), ((1, 6), 'top', 3), ((1, 18), 'radical', 2), ((1, 18), 'top', 7), ((5, 6), 'radical', 3), ((5, 6), 'top', 6), ((5, 18), 'radical', 1), ((5, 18), 'top', 8), ((7, 18), 'radical', 5), ((7, 18), 'top', 4), ((11, 18), 'radical', 4), ((11, 18), 'top', 5), ((13, 18), 'radical', 8), ((13, 18), 'top', 1), ((17, 18), 'radical', 7), ((17, 18), 'top', 2)]
+   simple layers: (P, d, dim Int S, tau, T) ('000', 2, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 3, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 4, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 5, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 6, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 7, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 8, 1, 1, 1) x24
+   simple layers: (P, d, dim Int S, tau, T) ('000', 9, 1, 1, 1) x12
+   simple layers: (P, d, dim Int S, tau, T) ('222', 2, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 3, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 4, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 5, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 6, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 7, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 8, 1, 1, 1) x16
+   simple layers: (P, d, dim Int S, tau, T) ('222', 9, 1, 1, 1) x8
+   across the fibre: (P, d, dim Hom) ('000', 2, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 3, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 4, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 5, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 6, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 7, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 8, 1) x23
+   across the fibre: (P, d, dim Hom) ('000', 9, 1) x11
+   across the fibre: (P, d, dim Hom) ('222', 2, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 3, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 4, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 5, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 6, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 7, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 8, 1) x15
+   across the fibre: (P, d, dim Hom) ('222', 9, 1) x7
+   group P=000 d=2 m/D=+-(2, 9): |PG| = 24 (second prime 24); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 4}; T in <S,tau>: True; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   group P=000 d=3 m/D=+-(1, 3): |PG| = 1944 (second prime 1944); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 36}; T in <S,tau>: True; element orders {1: 1, 2: 57, 3: 656, 4: 54, 6: 132, 9: 72, 12: 108, 18: 540, 36: 324}
+   group P=000 d=4 m/D=+-(4, 9): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 36}; T in <S,tau>: None; element orders None
+   group P=000 d=5 m/D=+-(4, 9): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 36}; T in <S,tau>: None; element orders None
+   group P=000 d=6 m/D=+-(1, 3): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 36}; T in <S,tau>: None; element orders None
+   group P=000 d=7 m/D=+-(2, 9): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 36}; T in <S,tau>: None; element orders None
+   group P=000 d=8 m/D=+-(1, 9): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 36}; T in <S,tau>: None; element orders None
+   group P=000 d=9 m/D=+-(0, 1): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 36}; T in <S,tau>: None; element orders None
+   group P=222 d=2 m/D=+-(1, 18): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 9}; T in <S,tau>: None; element orders None
+   group P=222 d=3 m/D=+-(1, 6): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 9}; T in <S,tau>: None; element orders None
+   group P=222 d=4 m/D=+-(7, 18): |PG| = 324 (second prime 324); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 9}; T in <S,tau>: True; element orders {1: 1, 2: 27, 3: 98, 6: 54, 9: 144}
+   group P=222 d=5 m/D=+-(7, 18): |PG| = 324 (second prime 324); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 9}; T in <S,tau>: True; element orders {1: 1, 2: 27, 3: 98, 6: 54, 9: 144}
+   group P=222 d=6 m/D=+-(1, 6): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+   group P=222 d=7 m/D=+-(1, 18): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+   group P=222 d=8 m/D=+-(5, 18): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+   group P=222 d=9 m/D=+-(1, 2): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+N=4 p=16780801
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 222: [((1, 4), 'radical', 3), ((1, 4), 'top', 1), ((3, 4), 'radical', 1), ((3, 4), 'top', 3)]
+   simple layers: (P, d, dim Int S, tau, T) ('222', 3, 1, 1, 1) x32
+   across the fibre: (P, d, dim Hom) ('222', 3, 1) x31
+   group P=222 d=3 m/D=+-(1, 4): |PG| = 96 (second prime 96); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 8}; T in <S,tau>: True; element orders {1: 1, 2: 15, 3: 32, 4: 24, 8: 24}
+N=6 p=16777441
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 222: [((0, 1), 'whole', 6), ((1, 3), 'radical', 4), ((1, 3), 'top', 2), ((2, 3), 'radical', 2), ((2, 3), 'top', 4)]
+   simple layers: (P, d, dim Int S, tau, T) ('222', 2, 1, 1, 1) x32
+   simple layers: (P, d, dim Int S, tau, T) ('222', 4, 1, 1, 1) x32
+   simple layers: (P, d, dim Int S, tau, T) ('222', 6, 1, 1, 1) x16
+   across the fibre: (P, d, dim Hom) ('222', 2, 1) x31
+   across the fibre: (P, d, dim Hom) ('222', 4, 1) x31
+   across the fibre: (P, d, dim Hom) ('222', 6, 1) x15
+   group P=222 d=2 m/D=+-(1, 3): |PG| = 24 (second prime 24); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 4}; T in <S,tau>: True; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   group P=222 d=4 m/D=+-(1, 3): |PG| = 288 (second prime 288); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 12}; T in <S,tau>: True; element orders {1: 1, 2: 39, 3: 80, 4: 24, 6: 96, 12: 48}
+   group P=222 d=6 m/D=+-(0, 1): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+N=8 p=16780801
+   weight (m, D) (H^2 = e(m/D)) -> layers at the first ray point, 222: [((1, 8), 'radical', 7), ((1, 8), 'top', 1), ((3, 8), 'radical', 5), ((3, 8), 'top', 3), ((5, 8), 'radical', 3), ((5, 8), 'top', 5), ((7, 8), 'radical', 1), ((7, 8), 'top', 7)]
+   simple layers: (P, d, dim Int S, tau, T) ('222', 3, 1, 1, 1) x32
+   simple layers: (P, d, dim Int S, tau, T) ('222', 5, 1, 1, 1) x32
+   simple layers: (P, d, dim Int S, tau, T) ('222', 7, 1, 1, 1) x32
+   across the fibre: (P, d, dim Hom) ('222', 3, 1) x31
+   across the fibre: (P, d, dim Hom) ('222', 5, 1) x31
+   across the fibre: (P, d, dim Hom) ('222', 7, 1) x31
+   group P=222 d=3 m/D=+-(3, 8): |PG| = 384 (second prime 384); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 16}; T in <S,tau>: True; element orders {1: 1, 2: 27, 3: 128, 4: 36, 8: 96, 16: 96}
+   group P=222 d=5 m/D=+-(3, 8): |PG| = 768 (second prime 768); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': 16}; T in <S,tau>: True; element orders {1: 1, 2: 55, 3: 128, 4: 72, 6: 128, 8: 192, 16: 192}
+   group P=222 d=7 m/D=+-(1, 8): |PG| = None (second prime None); proj orders S, tau, T = {'S': 2, 'tau': 3, 'T': None}; T in <S,tau>: None; element orders None
+time 311 s

@@ -464,3 +464,26 @@ def proj_closure(F, gens, cap=300000):
                         return None, elems
         frontier = new
     return len(seen), elems
+
+
+def proj_order_bsgs(F, g, B=3000, imax=3000):
+    """exact projective order of g in PGL(d, F_p) if it is at most B * imax, else None (baby-step giant-step)."""
+    P = proj_norm(F, g)
+    n = len(g)
+    base = {}
+    cur = proj_norm(F, eye(n))
+    for j in range(B):
+        key = cur.tobytes()
+        if key in base:
+            return j - base[key] if base[key] == 0 else None
+        base[key] = j
+        cur = proj_norm(F, mmul(F, cur, P))
+    # cur = g^B (projectively); giant steps g^(iB)
+    GB = cur
+    cur = GB
+    for i in range(1, imax + 1):
+        key = cur.tobytes()
+        if key in base:
+            return i * B - base[key]
+        cur = proj_norm(F, mmul(F, cur, GB))
+    return None
