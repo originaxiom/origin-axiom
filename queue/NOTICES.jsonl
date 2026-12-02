@@ -1622,3 +1622,4 @@
 {"at": "2026-12-02T09:25:54Z", "branch": null, "card": "Q0017", "text": "Q0017 at banking: V1: no verdict opened yet"}
 {"at": "2026-12-02T09:41:01Z", "branch": null, "card": "Q0017", "text": "Q0017 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
 {"at": "2026-12-02T09:41:01Z", "branch": null, "card": "Q0017", "text": "Q0017 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-02T09:50:15Z", "branch": null, "card": "Q0104", "text": "Q0104 at banking: seals sighted: V1 at 2026-12-02T09:50:15Z, V2 not yet; no verdict may be opened yet (K1)"}
