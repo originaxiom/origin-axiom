@@ -1,0 +1,352 @@
+run at commit 86e0cdebd
+A done (411 s)
+B N=3 done (412 s)
+B N=5 done (414 s)
+B N=7 done (420 s)
+B N=9 done (435 s)
+B N=11 done (463 s)
+B N=13 done (506 s)
+B N=15 done (581 s)
+B N=17 done (716 s)
+B N=10 done (720 s)
+B N=12 done (727 s)
+B N=14 done (740 s)
+C done (1418 s)
+SUMMARY
+A. Modules at odd N (threading family; ray points and one point per branch; every weight)
+N=11 p=16800961: 209 representations; relations or threading failing 0; weight rule failing 0; skipped points 0
+   (P, layer dims, all simple) ('000', (1, 10), True) x16
+   (P, layer dims, all simple) ('000', (11,), True) x8
+   (P, layer dims, all simple) ('000', (2, 9), True) x16
+   (P, layer dims, all simple) ('000', (3, 8), True) x16
+   (P, layer dims, all simple) ('000', (4, 7), True) x16
+   (P, layer dims, all simple) ('000', (5, 6), True) x16
+   (P, layer dims, all simple) ('222', (1, 10), True) x12
+   (P, layer dims, all simple) ('222', (11,), True) x6
+   (P, layer dims, all simple) ('222', (2, 9), True) x12
+   (P, layer dims, all simple) ('222', (3, 8), True) x12
+   (P, layer dims, all simple) ('222', (4, 7), True) x12
+   (P, layer dims, all simple) ('222', (5, 6), True) x12
+   (P, layer dims, all simple) ('333', (11,), True) x22
+   (P, layer dims, all simple) ('generic', (11,), True) x33
+N=13 p=16779361: 247 representations; relations or threading failing 0; weight rule failing 0; skipped points 0
+   (P, layer dims, all simple) ('000', (1, 12), True) x16
+   (P, layer dims, all simple) ('000', (13,), True) x8
+   (P, layer dims, all simple) ('000', (2, 11), True) x16
+   (P, layer dims, all simple) ('000', (3, 10), True) x16
+   (P, layer dims, all simple) ('000', (4, 9), True) x16
+   (P, layer dims, all simple) ('000', (5, 8), True) x16
+   (P, layer dims, all simple) ('000', (6, 7), True) x16
+   (P, layer dims, all simple) ('222', (1, 12), True) x12
+   (P, layer dims, all simple) ('222', (13,), True) x6
+   (P, layer dims, all simple) ('222', (2, 11), True) x12
+   (P, layer dims, all simple) ('222', (3, 10), True) x12
+   (P, layer dims, all simple) ('222', (4, 9), True) x12
+   (P, layer dims, all simple) ('222', (5, 8), True) x12
+   (P, layer dims, all simple) ('222', (6, 7), True) x12
+   (P, layer dims, all simple) ('333', (13,), True) x26
+   (P, layer dims, all simple) ('generic', (13,), True) x39
+N=15 p=16826401: 285 representations; relations or threading failing 0; weight rule failing 0; skipped points 0
+   (P, layer dims, all simple) ('000', (1, 14), True) x16
+   (P, layer dims, all simple) ('000', (15,), True) x8
+   (P, layer dims, all simple) ('000', (2, 13), True) x16
+   (P, layer dims, all simple) ('000', (3, 12), True) x16
+   (P, layer dims, all simple) ('000', (4, 11), True) x16
+   (P, layer dims, all simple) ('000', (5, 10), True) x16
+   (P, layer dims, all simple) ('000', (6, 9), True) x16
+   (P, layer dims, all simple) ('000', (7, 8), True) x16
+   (P, layer dims, all simple) ('222', (1, 14), True) x12
+   (P, layer dims, all simple) ('222', (15,), True) x6
+   (P, layer dims, all simple) ('222', (2, 13), True) x12
+   (P, layer dims, all simple) ('222', (3, 12), True) x12
+   (P, layer dims, all simple) ('222', (4, 11), True) x12
+   (P, layer dims, all simple) ('222', (5, 10), True) x12
+   (P, layer dims, all simple) ('222', (6, 9), True) x12
+   (P, layer dims, all simple) ('222', (7, 8), True) x12
+   (P, layer dims, all simple) ('333', (15,), True) x30
+   (P, layer dims, all simple) ('generic', (15,), True) x45
+N=17 p=16793281: 323 representations; relations or threading failing 0; weight rule failing 0; skipped points 0
+   (P, layer dims, all simple) ('000', (1, 16), True) x16
+   (P, layer dims, all simple) ('000', (17,), True) x8
+   (P, layer dims, all simple) ('000', (2, 15), True) x16
+   (P, layer dims, all simple) ('000', (3, 14), True) x16
+   (P, layer dims, all simple) ('000', (4, 13), True) x16
+   (P, layer dims, all simple) ('000', (5, 12), True) x16
+   (P, layer dims, all simple) ('000', (6, 11), True) x16
+   (P, layer dims, all simple) ('000', (7, 10), True) x16
+   (P, layer dims, all simple) ('000', (8, 9), True) x16
+   (P, layer dims, all simple) ('222', (1, 16), True) x12
+   (P, layer dims, all simple) ('222', (17,), True) x6
+   (P, layer dims, all simple) ('222', (2, 15), True) x12
+   (P, layer dims, all simple) ('222', (3, 14), True) x12
+   (P, layer dims, all simple) ('222', (4, 13), True) x12
+   (P, layer dims, all simple) ('222', (5, 12), True) x12
+   (P, layer dims, all simple) ('222', (6, 11), True) x12
+   (P, layer dims, all simple) ('222', (7, 10), True) x12
+   (P, layer dims, all simple) ('222', (8, 9), True) x12
+   (P, layer dims, all simple) ('333', (17,), True) x34
+   (P, layer dims, all simple) ('generic', (17,), True) x51
+B. Groups on the simple layers (first ray point; orders at three primes; None = beyond 9 million)
+N=3
+   000 d=2 m=(1, 3) split [1, 2]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(0, 1) split [3]: T order [12, 12, 12] semisimple [True, True, True]; finite, order 216; element orders {1: 1, 2: 21, 3: 80, 4: 18, 6: 60, 12: 36}
+   222 d=2 m=(1, 6) split [1, 2]: T order [3, 3, 3] semisimple [True, True, True]; finite, order 12; element orders {1: 1, 2: 3, 3: 8}
+   222 d=3 m=(1, 2) split [3]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=5
+   000 d=2 m=(2, 5) split [2, 3]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(2, 5) split [2, 3]: T order [20, 20, 20] semisimple [True, True, True]; finite, order 600; element orders {1: 1, 2: 33, 3: 200, 4: 30, 5: 24, 10: 192, 20: 120}
+   000 d=4 m=(1, 5) split [1, 4]: T order [20, 20, 20] semisimple [True, True, True]; infinite (word orders differ between primes)
+   000 d=5 m=(0, 1) split [5]: T order [20, 20, 20] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=2 m=(3, 10) split [2, 3]: T order [5, 5, 5] semisimple [True, True, True]; finite, order 60; element orders {1: 1, 2: 15, 3: 20, 5: 24}
+   222 d=3 m=(3, 10) split [2, 3]: T order [5, 5, 5] semisimple [True, True, True]; finite, order 60; element orders {1: 1, 2: 15, 3: 20, 5: 24}
+   222 d=4 m=(1, 10) split [1, 4]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=5 m=(1, 2) split [5]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=7
+   000 d=2 m=(2, 7) split [2, 5]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(3, 7) split [3, 4]: T order [28, 28, 28] semisimple [True, True, True]; finite, order 1176; element orders {1: 1, 2: 45, 3: 392, 4: 42, 7: 48, 14: 396, 28: 252}
+   000 d=4 m=(3, 7) split [3, 4]: T order [28, 28, 28] semisimple [True, True, True]; infinite (word orders differ between primes)
+   000 d=5 m=(2, 7) split [2, 5]: T order [28, 28, 28] semisimple [True, True, True]; infinite (word orders differ between primes)
+   000 d=6 m=(1, 7) split [1, 6]: T order [28, 28, 28] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: []
+   000 d=7 m=(0, 1) split [7]: T order [28, 28, 28] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=2 m=(1, 14) split [2, 5]: T order [7, 7, 7] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=3 m=(5, 14) split [3, 4]: T order [7, 7, 7] semisimple [True, True, True]; finite, order 168; element orders {1: 1, 2: 21, 3: 56, 4: 42, 7: 48}
+   222 d=4 m=(5, 14) split [3, 4]: T order [7, 7, 7] semisimple [True, True, True]; finite, order 168; element orders {1: 1, 2: 21, 3: 56, 4: 42, 7: 48}
+   222 d=5 m=(1, 14) split [2, 5]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=6 m=(3, 14) split [1, 6]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=7 m=(1, 2) split [7]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=9
+   000 d=2 m=(2, 9) split [2, 7]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(1, 3) split [3, 6]: T order [36, 36, 36] semisimple [True, True, True]; finite, order 1944; element orders {1: 1, 2: 57, 3: 656, 4: 54, 6: 132, 9: 72, 12: 108, 18: 540, 36: 324}
+   000 d=4 m=(4, 9) split [4, 5]: T order [36, 36, 36] semisimple [True, True, True]; infinite (word orders differ between primes)
+   000 d=5 m=(4, 9) split [4, 5]: T order [36, 36, 36] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: []
+   000 d=6 m=(1, 3) split [3, 6]: T order [36, 36, 36] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2']
+   000 d=7 m=(2, 9) split [2, 7]: T order [36, 36, 36] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=8 m=(1, 9) split [1, 8]: T order [36, 36, 36] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=9 m=(0, 1) split [9]: T order [36, 36, 36] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=2 m=(1, 18) split [2, 7]: T order [9, 9, 9] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=3 m=(1, 6) split [3, 6]: T order [9, 9, 9] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2']
+   222 d=4 m=(7, 18) split [4, 5]: T order [9, 9, 9] semisimple [True, True, True]; finite, order 324; element orders {1: 1, 2: 27, 3: 98, 6: 54, 9: 144}
+   222 d=5 m=(7, 18) split [4, 5]: T order [9, 9, 9] semisimple [True, True, True]; finite, order 324; element orders {1: 1, 2: 27, 3: 98, 6: 54, 9: 144}
+   222 d=6 m=(1, 6) split [3, 6]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=7 m=(1, 18) split [2, 7]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=8 m=(5, 18) split [1, 8]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=9 m=(1, 2) split [9]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=11
+   000 d=10 m=(1, 11) split [1, 10]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2']
+   000 d=11 m=(0, 1) split [11]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=2 m=(2, 11) split [2, 9]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(3, 11) split [3, 8]: T order [44, 44, 44] semisimple [True, True, True]; finite, order 2904; element orders {1: 1, 2: 69, 3: 968, 4: 66, 11: 120, 22: 1020, 44: 660}
+   000 d=4 m=(4, 11) split [4, 7]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: []
+   000 d=5 m=(5, 11) split [5, 6]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: []
+   000 d=6 m=(5, 11) split [5, 6]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2']
+   000 d=7 m=(4, 11) split [4, 7]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=8 m=(3, 11) split [3, 8]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=9 m=(2, 11) split [2, 9]: T order [44, 44, 44] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=10 m=(7, 22) split [1, 10]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=11 m=(1, 2) split [11]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=2 m=(3, 22) split [2, 9]: T order [11, 11, 11] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=3 m=(1, 22) split [3, 8]: T order [11, 11, 11] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2']
+   222 d=4 m=(5, 22) split [4, 7]: T order [11, 11, 11] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=5 m=(9, 22) split [5, 6]: T order [11, 11, 11] semisimple [True, True, True]; finite, order 660; element orders {1: 1, 2: 55, 3: 110, 5: 264, 6: 110, 11: 120}
+   222 d=6 m=(9, 22) split [5, 6]: T order [11, 11, 11] semisimple [True, True, True]; finite, order 660; element orders {1: 1, 2: 55, 3: 110, 5: 264, 6: 110, 11: 120}
+   222 d=7 m=(5, 22) split [4, 7]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=8 m=(1, 22) split [3, 8]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=9 m=(3, 22) split [2, 9]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=13
+   000 d=10 m=(3, 13) split [3, 10]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=11 m=(2, 13) split [2, 11]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=12 m=(1, 13) split [1, 12]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=13 m=(0, 1) split [13]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=2 m=(2, 13) split [2, 11]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(3, 13) split [3, 10]: T order [52, 52, 52] semisimple [True, True, True]; finite, order 4056; element orders {1: 1, 2: 81, 3: 1352, 4: 78, 13: 168, 26: 1440, 52: 936}
+   000 d=4 m=(4, 13) split [4, 9]: T order [52, 52, 52] semisimple [True, True, True]; infinite (word orders differ between primes)
+   000 d=5 m=(5, 13) split [5, 8]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: []
+   000 d=6 m=(6, 13) split [6, 7]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['(S tau)^2 (S tau^2)^2']
+   000 d=7 m=(6, 13) split [6, 7]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=8 m=(5, 13) split [5, 8]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=9 m=(4, 13) split [4, 9]: T order [52, 52, 52] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=10 m=(1, 26) split [3, 10]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=11 m=(5, 26) split [2, 11]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=12 m=(9, 26) split [1, 12]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=13 m=(1, 2) split [13]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=2 m=(5, 26) split [2, 11]: T order [13, 13, 13] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=3 m=(1, 26) split [3, 10]: T order [13, 13, 13] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=4 m=(3, 26) split [4, 9]: T order [13, 13, 13] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=5 m=(7, 26) split [5, 8]: T order [13, 13, 13] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=6 m=(11, 26) split [6, 7]: T order [13, 13, 13] semisimple [True, True, True]; finite, order 1092; element orders {1: 1, 2: 91, 3: 182, 6: 182, 7: 468, 13: 168}
+   222 d=7 m=(11, 26) split [6, 7]: T order [13, 13, 13] semisimple [True, True, True]; finite, order 1092; element orders {1: 1, 2: 91, 3: 182, 6: 182, 7: 468, 13: 168}
+   222 d=8 m=(7, 26) split [5, 8]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=9 m=(3, 26) split [4, 9]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=15
+   000 d=10 m=(1, 3) split [5, 10]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=11 m=(4, 15) split [4, 11]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=12 m=(1, 5) split [3, 12]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=13 m=(2, 15) split [2, 13]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=14 m=(1, 15) split [1, 14]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=15 m=(0, 1) split [15]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=2 m=(2, 15) split [2, 13]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(1, 5) split [3, 12]: T order [60, 60, 60] semisimple [True, True, True]; finite, order 5400
+   000 d=4 m=(4, 15) split [4, 11]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2']
+   000 d=5 m=(1, 3) split [5, 10]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['(S tau)^2 (S tau^2)^2']
+   000 d=6 m=(2, 5) split [6, 9]: T order [60, 60, 60] semisimple [True, True, True]; infinite (word orders differ between primes)
+   000 d=7 m=(7, 15) split [7, 8]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=8 m=(7, 15) split [7, 8]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=9 m=(2, 5) split [6, 9]: T order [60, 60, 60] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=10 m=(1, 6) split [5, 10]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=11 m=(1, 30) split [4, 11]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=12 m=(1, 10) split [3, 12]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=13 m=(7, 30) split [2, 13]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=14 m=(11, 30) split [1, 14]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=15 m=(1, 2) split [15]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=2 m=(7, 30) split [2, 13]: T order [15, 15, 15] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=3 m=(1, 10) split [3, 12]: T order [15, 15, 15] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=4 m=(1, 30) split [4, 11]: T order [15, 15, 15] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2']
+   222 d=5 m=(1, 6) split [5, 10]: T order [15, 15, 15] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2']
+   222 d=6 m=(3, 10) split [6, 9]: T order [15, 15, 15] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2']
+   222 d=7 m=(13, 30) split [7, 8]: T order [15, 15, 15] semisimple [True, True, True]; finite, order 1440; element orders {1: 1, 2: 91, 3: 188, 4: 36, 5: 24, 6: 188, 10: 24, 12: 360, 15: 192, 20: 144, 30: 192}
+   222 d=8 m=(13, 30) split [7, 8]: T order [15, 15, 15] semisimple [True, True, True]; finite, order 1440; element orders {1: 1, 2: 91, 3: 188, 4: 36, 5: 24, 6: 188, 10: 24, 12: 360, 15: 192, 20: 144, 30: 192}
+   222 d=9 m=(3, 10) split [6, 9]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=17
+   000 d=10 m=(7, 17) split [7, 10]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=11 m=(6, 17) split [6, 11]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=12 m=(5, 17) split [5, 12]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=13 m=(4, 17) split [4, 13]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=14 m=(3, 17) split [3, 14]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=15 m=(2, 17) split [2, 15]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=16 m=(1, 17) split [1, 16]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=17 m=(0, 1) split [17]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=2 m=(2, 17) split [2, 15]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   000 d=3 m=(3, 17) split [3, 14]: T order [68, 68, 68] semisimple [True, True, True]; finite, order 6936
+   000 d=4 m=(4, 17) split [4, 13]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: []
+   000 d=5 m=(5, 17) split [5, 12]: T order [68, 68, 68] semisimple [True, True, True]; infinite (word orders differ between primes)
+   000 d=6 m=(6, 17) split [6, 11]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau S tau^2']
+   000 d=7 m=(7, 17) split [7, 10]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=8 m=(8, 17) split [8, 9]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   000 d=9 m=(8, 17) split [8, 9]: T order [68, 68, 68] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=10 m=(11, 34) split [7, 10]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=11 m=(7, 34) split [6, 11]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=12 m=(3, 34) split [5, 12]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=13 m=(1, 34) split [4, 13]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=14 m=(5, 34) split [3, 14]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=15 m=(9, 34) split [2, 15]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=16 m=(13, 34) split [1, 16]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=17 m=(1, 2) split [17]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=2 m=(9, 34) split [2, 15]: T order [17, 17, 17] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=3 m=(5, 34) split [3, 14]: T order [17, 17, 17] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=4 m=(1, 34) split [4, 13]: T order [17, 17, 17] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=5 m=(3, 34) split [5, 12]: T order [17, 17, 17] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2']
+   222 d=6 m=(7, 34) split [6, 11]: T order [17, 17, 17] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=7 m=(11, 34) split [7, 10]: T order [17, 17, 17] semisimple [True, True, True]; closure past the cap; words beyond 9 million at three primes: ['S tau S tau^2', 'S tau S tau S tau^2', '(S tau)^2 (S tau^2)^2']
+   222 d=8 m=(15, 34) split [8, 9]: T order [17, 17, 17] semisimple [True, True, True]; finite, order 2448; element orders {1: 1, 2: 153, 3: 272, 4: 306, 8: 612, 9: 816, 17: 288}
+   222 d=9 m=(15, 34) split [8, 9]: T order [17, 17, 17] semisimple [True, True, True]; finite, order 2448; element orders {1: 1, 2: 153, 3: 272, 4: 306, 8: 612, 9: 816, 17: 288}
+N=10
+   222 d=10 m=(0, 1) split [10]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=2 m=(1, 5) split [2, 8]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   222 d=4 m=(2, 5) split [4, 6]: T order [20, 20, 20] semisimple [True, True, True]; finite, order 1440; element orders {1: 1, 2: 159, 3: 188, 4: 96, 5: 24, 6: 300, 10: 216, 12: 120, 15: 192, 20: 144}
+   222 d=6 m=(2, 5) split [4, 6]: T order [20, 20, 20] semisimple [True, True, True]; finite, order 1440; element orders {1: 1, 2: 159, 3: 188, 4: 96, 5: 24, 6: 300, 10: 216, 12: 120, 15: 192, 20: 144}
+   222 d=8 m=(1, 5) split [2, 8]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=12
+   222 d=11 m=(1, 12) split [1, 11]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=3 m=(1, 4) split [3, 9]: T order [24, 24, 24] semisimple [True, True, True]; finite, order 864; element orders {1: 1, 2: 39, 3: 296, 4: 48, 6: 96, 8: 72, 12: 168, 24: 144}
+   222 d=5 m=(5, 12) split [5, 7]: T order [24, 24, 24] semisimple [True, True, True]; finite, order 2304; element orders {1: 1, 2: 79, 3: 296, 4: 240, 6: 344, 8: 192, 12: 768, 24: 384}
+   222 d=7 m=(5, 12) split [5, 7]: T order [24, 24, 24] semisimple [True, True, True]; finite, order 2304; element orders {1: 1, 2: 79, 3: 296, 4: 240, 6: 344, 8: 192, 12: 768, 24: 384}
+   222 d=9 m=(1, 4) split [3, 9]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+N=14
+   222 d=10 m=(2, 7) split [4, 10]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=12 m=(1, 7) split [2, 12]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=14 m=(0, 1) split [14]: T order [None, None, None] semisimple [False, False, False]; infinite (T not semisimple)
+   222 d=2 m=(1, 7) split [2, 12]: T order [4, 4, 4] semisimple [True, True, True]; finite, order 24; element orders {1: 1, 2: 9, 3: 8, 4: 6}
+   222 d=4 m=(2, 7) split [4, 10]: T order [28, 28, 28] semisimple [True, True, True]; infinite (word orders differ between primes)
+   222 d=6 m=(3, 7) split [6, 8]: T order [28, 28, 28] semisimple [True, True, True]; finite, order 4032; element orders {1: 1, 2: 219, 3: 512, 4: 804, 6: 672, 7: 48, 12: 672, 14: 432, 21: 384, 28: 288}
+   222 d=8 m=(3, 7) split [6, 8]: T order [28, 28, 28] semisimple [True, True, True]; finite, order 4032; element orders {1: 1, 2: 219, 3: 512, 4: 804, 6: 672, 7: 48, 12: 672, 14: 432, 21: 384, 28: 288}
+C. Even-N layers at (0,0,0), split into simples
+N=2 p=16777441 (layer dim, centre dim, (d, mult) parts, parts cover the layer, type permutations by S, tau, T, groups on types fixed by all three (d, order, T order, T semisimple))
+   (2, 1, ((1, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ()) x4
+N=4 p=16780801 (layer dim, centre dim, (d, mult) parts, parts cover the layer, type permutations by S, tau, T, groups on types fixed by all three (d, order, T order, T semisimple))
+   (4, 1, ((2, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((2, 24, 4, True),)) x4
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (2, 1, 3, 0)), ('T', (2, 1, 0, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (3, 1, 0, 2)), ('T', (3, 1, 2, 0))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 1, 3, 0)), ('T', (3, 1, 2, 0))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (3, 0, 2, 1)), ('T', (1, 0, 2, 3))), ()) x1
+N=6 p=16777441 (layer dim, centre dim, (d, mult) parts, parts cover the layer, type permutations by S, tau, T, groups on types fixed by all three (d, order, T order, T semisimple))
+   (2, 1, ((1, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ()) x8
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 2, 1, 3)), ('tau', (1, 2, 0, 3)), ('T', (1, 0, 2, 3))), ()) x2
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (1, 3, 2, 0)), ('T', (3, 1, 2, 0))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (3, 0, 2, 1)), ('T', (0, 3, 2, 1))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (1, 2, 0, 3)), ('T', (0, 2, 1, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 1, 3, 0)), ('T', (3, 1, 2, 0))), ()) x2
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (3, 1, 0, 2)), ('T', (2, 1, 0, 3))), ()) x1
+   (6, 1, ((3, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((3, 54, 6, True),)) x4
+N=8 p=16780801 (layer dim, centre dim, (d, mult) parts, parts cover the layer, type permutations by S, tau, T, groups on types fixed by all three (d, order, T order, T semisimple))
+   (4, 1, ((2, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((2, 24, 4, True),)) x8
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (0, 3, 1, 2)), ('T', (0, 3, 2, 1))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 2, 1, 3)), ('tau', (2, 0, 1, 3)), ('T', (2, 1, 0, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (0, 3, 1, 2)), ('T', (0, 2, 1, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (1, 3, 2, 0)), ('T', (3, 1, 2, 0))), ()) x2
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (2, 0, 1, 3)), ('T', (0, 2, 1, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (3, 1, 0, 2)), ('T', (0, 1, 3, 2))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (3, 0, 2, 1)), ('T', (1, 0, 2, 3))), ()) x1
+   (8, 1, ((4, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((4, None, 8, True),)) x4
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 2, 1, 3)), ('tau', (0, 3, 1, 2)), ('T', (0, 1, 3, 2))), ((2, None, 8, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (1, 3, 2, 0)), ('T', (1, 0, 2, 3))), ((2, None, 8, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 0, 1, 3)), ('T', (1, 0, 2, 3))), ((2, None, 8, True),)) x2
+N=10 p=16778401 (layer dim, centre dim, (d, mult) parts, parts cover the layer, type permutations by S, tau, T, groups on types fixed by all three (d, order, T order, T semisimple))
+   (10, 1, ((5, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((5, None, 10, True),)) x4
+   (2, 1, ((1, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ()) x8
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (3, 1, 0, 2)), ('T', (3, 1, 2, 0))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 2, 1, 3)), ('tau', (0, 2, 3, 1)), ('T', (0, 3, 2, 1))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (1, 2, 0, 3)), ('T', (2, 1, 0, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (1, 3, 2, 0)), ('T', (3, 1, 2, 0))), ()) x3
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (1, 2, 0, 3)), ('T', (0, 2, 1, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 1, 3, 0)), ('T', (3, 1, 2, 0))), ()) x1
+   (6, 1, ((3, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((3, 150, 10, True),)) x8
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (0, 2, 3, 1)), ('T', (0, 1, 3, 2))), ((2, None, 10, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (1, 3, 2, 0)), ('T', (1, 0, 2, 3))), ((2, None, 10, True),)) x2
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (3, 0, 2, 1)), ('T', (0, 3, 2, 1))), ((2, None, 10, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 0, 1, 3)), ('T', (1, 0, 2, 3))), ((2, None, 10, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (2, 1, 3, 0)), ('T', (0, 1, 3, 2))), ((2, None, 10, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (3, 0, 2, 1)), ('T', (1, 0, 2, 3))), ((2, None, 10, True),)) x2
+N=12 p=16793281 (layer dim, centre dim, (d, mult) parts, parts cover the layer, type permutations by S, tau, T, groups on types fixed by all three (d, order, T order, T semisimple))
+   (12, 1, ((6, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((6, None, 12, True),)) x4
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (1, 3, 2, 0)), ('T', (3, 1, 2, 0))), ((3, None, 12, True),)) x1
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (1, 2, 0, 3)), ('T', (0, 2, 1, 3))), ((3, None, 12, True),)) x1
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 1, 3, 0)), ('T', (3, 1, 2, 0))), ((3, None, 12, True),)) x2
+   (4, 1, ((2, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((2, 24, 4, True),)) x8
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (0, 3, 1, 2)), ('T', (0, 3, 2, 1))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (2, 1, 3, 0)), ('T', (2, 1, 0, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (0, 2, 3, 1)), ('T', (0, 1, 3, 2))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (3, 0, 2, 1)), ('T', (3, 1, 2, 0))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (1, 2, 0, 3)), ('T', (0, 2, 1, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 0, 1, 3)), ('T', (1, 0, 2, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 1, 3, 0)), ('T', (3, 1, 2, 0))), ()) x2
+   (8, 1, ((4, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((4, None, 12, True),)) x8
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (0, 2, 3, 1)), ('T', (0, 2, 1, 3))), ((2, None, 12, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (2, 1, 3, 0)), ('T', (2, 1, 0, 3))), ((2, None, 12, True),)) x2
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (1, 2, 0, 3)), ('T', (2, 1, 0, 3))), ((2, None, 12, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 1, 3, 0)), ('T', (3, 1, 2, 0))), ((2, None, 12, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (1, 3, 2, 0)), ('T', (0, 3, 2, 1))), ((2, None, 12, True),)) x2
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (3, 0, 2, 1)), ('T', (1, 0, 2, 3))), ((2, None, 12, True),)) x1
+N=14 p=16793281 (layer dim, centre dim, (d, mult) parts, parts cover the layer, type permutations by S, tau, T, groups on types fixed by all three (d, order, T order, T semisimple))
+   (10, 1, ((5, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((5, None, 14, True),)) x8
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (0, 2, 3, 1)), ('T', (0, 2, 1, 3))), ((3, None, 14, True),)) x1
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (0, 3, 1, 2)), ('T', (0, 3, 2, 1))), ((3, None, 14, True),)) x1
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (1, 2, 0, 3)), ('T', (0, 2, 1, 3))), ((3, None, 14, True),)) x1
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 0, 1, 3)), ('T', (1, 0, 2, 3))), ((3, None, 14, True),)) x2
+   (12, 4, ((3, 1), (3, 1), (3, 1), (3, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (1, 3, 2, 0)), ('T', (0, 3, 2, 1))), ((3, None, 14, True),)) x3
+   (14, 1, ((7, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((7, None, 14, True),)) x4
+   (2, 1, ((1, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ()) x8
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (2, 1, 3, 0)), ('T', (2, 1, 0, 3))), ()) x2
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 2, 1, 3)), ('tau', (0, 2, 3, 1)), ('T', (0, 3, 2, 1))), ()) x2
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (0, 2, 1, 3)), ('tau', (2, 0, 1, 3)), ('T', (2, 1, 0, 3))), ()) x1
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (1, 2, 0, 3)), ('T', (2, 1, 0, 3))), ()) x2
+   (4, 4, ((1, 1), (1, 1), (1, 1), (1, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (2, 0, 1, 3)), ('T', (0, 2, 1, 3))), ()) x1
+   (6, 1, ((3, 2),), True, (('S', (0,)), ('tau', (0,)), ('T', (0,))), ((3, 294, 14, True),)) x8
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 1, 3, 2)), ('tau', (3, 1, 0, 2)), ('T', (3, 1, 2, 0))), ((2, None, 14, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 2, 1, 3)), ('tau', (1, 2, 0, 3)), ('T', (1, 0, 2, 3))), ((2, None, 14, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (0, 2, 3, 1)), ('T', (0, 1, 3, 2))), ((2, None, 14, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (0, 3, 2, 1)), ('tau', (0, 3, 1, 2)), ('T', (0, 2, 1, 3))), ((2, None, 14, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (1, 0, 2, 3)), ('tau', (2, 0, 1, 3)), ('T', (0, 2, 1, 3))), ((2, None, 14, True),)) x1
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (2, 1, 0, 3)), ('tau', (2, 1, 3, 0)), ('T', (3, 1, 2, 0))), ((2, None, 14, True),)) x2
+   (8, 4, ((2, 1), (2, 1), (2, 1), (2, 1)), True, (('S', (3, 1, 2, 0)), ('tau', (1, 3, 2, 0)), ('T', (0, 3, 2, 1))), ((2, None, 14, True),)) x1
+D. plate data: [{"name": "(0,0,0), 2-dimensional layer", "points": [[3, 24], [5, 24], [7, 24], [9, 24], [11, 24], [13, 24], [15, 24], [17, 24]]}, {"name": "(0,0,0), 3-dimensional layer", "points": [[5, 600], [7, 1176], [9, 1944], [11, 2904], [13, 4056], [15, 5400], [17, 6936]]}, {"name": "(2,2,2), middle split", "points": [[3, 12], [5, 60], [7, 168], [9, 324], [11, 660], [13, 1092], [15, 1440], [17, 2448]]}]
+time 1418 s

@@ -1,0 +1,124 @@
+{
+ "format": "plate-data/1",
+ "x": {
+  "label": "N (A a primitive 2N-th root of unity)"
+ },
+ "y": {
+  "label": "order of the projective group of S and tau on the layer"
+ },
+ "series": [
+  {
+   "name": "(0,0,0), 2-dimensional layer",
+   "points": [
+    [
+     3,
+     24
+    ],
+    [
+     5,
+     24
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     9,
+     24
+    ],
+    [
+     11,
+     24
+    ],
+    [
+     13,
+     24
+    ],
+    [
+     15,
+     24
+    ],
+    [
+     17,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "(0,0,0), 3-dimensional layer",
+   "points": [
+    [
+     5,
+     600
+    ],
+    [
+     7,
+     1176
+    ],
+    [
+     9,
+     1944
+    ],
+    [
+     11,
+     2904
+    ],
+    [
+     13,
+     4056
+    ],
+    [
+     15,
+     5400
+    ],
+    [
+     17,
+     6936
+    ]
+   ]
+  },
+  {
+   "name": "(2,2,2), middle split",
+   "points": [
+    [
+     3,
+     12
+    ],
+    [
+     5,
+     60
+    ],
+    [
+     7,
+     168
+    ],
+    [
+     9,
+     324
+    ],
+    [
+     11,
+     660
+    ],
+    [
+     13,
+     1092
+    ],
+    [
+     15,
+     1440
+    ],
+    [
+     17,
+     2448
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "seat": "chat1",
+  "script": "relays/chat1_2026-12-02_chv3b/chv3b_listen.py",
+  "report": "relays/CHAT1_TO_CC_2026-12-02_A127_CHV3B.md"
+ },
+ "note": "Finite groups only; layers whose group is infinite are left out."
+}
