@@ -29,7 +29,7 @@ referees)
 |---|---|---|---|---|
 | H1 | Voice 1 | The real Markoff tree (12,286 nodes to depth 12) lies on the 3-adic sphere v_3 = (1,1,1) with gcd 1. p = 3 has no smooth unit points at any depth; p = 2 kills inner shells. | — || silent |
 | H2 | Voice 1 | The Markoff orbit mod 3^n has 8, 72, 648, 5832, 52488 points. The one-coordinate chain closes in exact cycles C2, C6, C18 through mod 27, then branches uniformly 4 ways (1:2:2:1) at mod 81 and 8 ways at 243. The eccentricity freezes (24, 24, 25). | A2-V1 (agy-002, M95) || silent |
-| H3 | Voice 1 | The new fibre's eigenvalue falls 0.986507, 0.945348, 0.936741, below the 3-regular Ramanujan bound 2 sqrt 2 / 3; the global lambda_2 stays pinned at mod 27's value 0.9865073342. The primes p >= 5 form a flat expander family. | A2-V1 || firms W5 |
+| H3 | Voice 1 | The new fibre's eigenvalue falls 0.986507, 0.945348, 0.936741, below the 3-regular Ramanujan bound 2 sqrt 2 / 3; the global lambda_2 stays pinned at mod 27's value 0.9865073342. The primes p >= 5 form a flat expander family. | A2-V1: the dip was a one-level transient (H38) || firms W5 |
 | H4 | Voice 2 | All 8 non-invertible endomorphisms of F_2 shear the kappa-foliation: kappa' - 2 = (kappa - 2) Q_phi. (0,0,0) is fixed exactly when det M_phi is odd. | — || firms W3 |
 | H5 | Voice 2 | Under Haar measure on SU(2), the expected kappa flows irreversibly. Period doubling goes up, 1/2 -> 1 -> 4/3 -> 3/2 -> 54/35; Thue-Morse goes 1/2 -> 1/3 -> 5/6 -> 25/21; (a^2 b, a b^2) goes down across zero, 1/2 -> 1/6 -> -1/15. Opposite arrows of time coexist. | — || firms the dynamics wall (unnamed), W2 |
 | H6 | Voice 3 | Quantized (the skein algebra at odd N = 3, 5, 7), the smooth rays stay irreducible. Only the singular nodes (0,0,0) and (2,2,2) collapse; (0,0,0) splits as a non-split extension of algebra dimension N^2 - N + 1. | — || silent (N chosen) |
@@ -70,12 +70,17 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 | H28 | main, agy-002, agy-exp (B2025) | Where the halving holds, and in which form, follows the order-6 character on each orbit's stabilizer. The whole's form appears exactly where the stabilizer is C's own group. agy-exp's proof for every level is claimed, and half of it is checked by main. | CH-L1: the proof closes at every level, with chat1's mend of its base (A125; B2025's note); the line is paused || MOVES W2 / W4, conditional |
 | H29 | agy (B2025) | Up the 5- and 7-towers (mod 125, 343) nothing halves. The character survives only on the lifts of two orbits finite over the integers, and never quietly on a stabilizer. | — || MOVES W4 |
 | H30 | agy-exp (B2025) | On a diagonal point not divisible by 3: if x = 2 mod 3, C sigma to the power 3^k is the identity on the whole orbit while the character gives it -1. If x = 1 mod 3, the character's image on the stabilizer has order 6 (checked by main by hand). | — || silent |
-| H31 | agy (AGY-L2; `relays/AGY_L2_2026-12-02_FINDINGS.md` on `agy/cusp-action-2026-11-20` at 2f3fc9020) | Mixing 27 with 5 or 7 (mod 135, 189): the clean halving switches on widely (164 orbits at 135, 225 at 189, all with the character trivial on the stabilizer), including out of two non-halving parents, by fibre-product splitting. | — | |
-| H32 | agy (AGY-L2) | Over a mod-p partner where C fixes nothing, the whole's form (a) of the mod-27 sisters turns into the clean form (a'). It stays (a) only over four integer-finite partners. | — | |
-| H33 | agy (AGY-L2) | Over (1,1,4) mod 7 (28 points), the orbits through (3,3,3) and (3,3,24) mod 189 do not halve, though the character fits, its image on the stabilizer has order 3 and C fixes 3 points: the mod-27 and mod-81 read-out of the whole's form does not carry to mixed moduli. | — | |
-| H34 | agy-exp (AX-W1; `relays/ax_w1_growing_weave/FINDINGS_AX_W1.md` on `agy/self-consistent-loop-2026-11-11`) | As the unweighted weave grows from length 6 to 18 (21 to 31,040 threads), its weight rides outward on the frontier: the outer two shells carry 65 to 69 percent at every cutoff. Each length's leading thread falls back as the frontier passes it; no finite thread keeps any weight. LR, self-dual and alone at trace 3, keeps degree 2 and is last at every cutoff. | silent from about length 12 (the pattern repeats) | |
-| H35 | agy-exp (AX-W1) | Under extension alone the weave is bipartite by length parity at every cutoff. Swaps add nothing beyond equal-trace edges. Under full coupling the parity-crossing equal-trace edges grow to 26 percent of them by length 18. | silent from about length 12 | |
-| H36 | agy-exp (AX-W1) | Under full coupling the gap is set by the parity mode up to length 7. A positive bottleneck mode takes over at length 8 (0.1771), and the gap then shrinks at every step, to 0.0896 at length 18, driven by equal-trace cliques that grow exponentially (largest 4, 8, 12, ..., 78). | silent from about length 12 | |
+| H31 | agy (AGY-L2; `relays/AGY_L2_2026-12-02_FINDINGS.md` on `agy/cusp-action-2026-11-20` at 2f3fc9020) | Mixing 27 with 5 or 7 (mod 135, 189): the clean halving switches on widely (164 orbits at 135, 225 at 189, all with the character trivial on the stabilizer), including out of two non-halving parents, by fibre-product splitting. | — || MOVES W4, weak (leans generic) |
+| H32 | agy (AGY-L2) | Over a mod-p partner where C fixes nothing, the whole's form (a) of the mod-27 sisters turns into the clean form (a'). It stays (a) only over four integer-finite partners. | — || silent |
+| H33 | agy (AGY-L2) | Over (1,1,4) mod 7 (28 points), the orbits through (3,3,3) and (3,3,24) mod 189 do not halve, though the character fits, its image on the stabilizer has order 3 and C fixes 3 points: the mod-27 and mod-81 read-out of the whole's form does not carry to mixed moduli. | — || firms W7 |
+| H34 | agy-exp (AX-W1; `relays/ax_w1_growing_weave/FINDINGS_AX_W1.md` on `agy/self-consistent-loop-2026-11-11`) | As the unweighted weave grows from length 6 to 18 (21 to 31,040 threads), its weight rides outward on the frontier: the outer two shells carry 65 to 69 percent at every cutoff. Each length's leading thread falls back as the frontier passes it; no finite thread keeps any weight. LR, self-dual and alone at trace 3, keeps degree 2 and is last at every cutoff. | silent from about length 12 (the pattern repeats) || MOVES the measure wall, conditional |
+| H35 | agy-exp (AX-W1) | Under extension alone the weave is bipartite by length parity at every cutoff. Swaps add nothing beyond equal-trace edges. Under full coupling the parity-crossing equal-trace edges grow to 26 percent of them by length 18. | silent from about length 12 || silent |
+| H36 | agy-exp (AX-W1) | Under full coupling the gap is set by the parity mode up to length 7. A positive bottleneck mode takes over at length 8 (0.1771), and the gap then shrinks at every step, to 0.0896 at length 18, driven by equal-trace cliques that grow exponentially (largest 4, 8, 12, ..., 78). | silent from about length 12 || silent |
+| H37 | agy-002 (A2-V1; `relays/a2_v1_voice1_tower/REPORT_A2_V1.md` on `agy-002/verify`) | Up the Markoff tower to n = 8 (38,263,752 points), the new fibre splits exactly at every level into three isomorphic one-trit O(2) bundles (6/9) and one mixed U(1) bundle (2/9), on which every flip acts by a pure phase. | A2-V1b (agy-002, M96) || silent (known in kind) |
+| H38 | agy-002 (A2-V1) | The new fibre's leading eigenvalue: the dip below the Ramanujan bound at n = 5 (0.93674) was a one-level transient. At n = 6 the O(2) sector rebounds above it (0.94920). At n = 7 the U(1) sector takes the lead (0.95102), and at n = 8 the O(2) sector takes it back (0.94769), the U(1) sector sitting on the bound (+0.0004). The global bottleneck stays frozen at its n = 3 value (0.98650733). | A2-V1b || silent |
+| H39 | agy-002 (A2-V1) | Local girth splits at n = 6: through (1,1,1) the shortest cycle grows 4, 6, 12, 18 (jumping at even levels), while at its neighbour (2,1,1) a 12-cycle survives to n = 8 and breaks only at n = 9. | A2-V1b || silent |
+| H40 | agy-002 (A2-V1) | The eccentricity does not freeze: it climbs 24, 24, 25, 27, 28 (n = 3 to 7), and the mean distance's steps accelerate toward log_2 9 as the volume outgrows the mod-27 bottleneck. | A2-V1b || silent |
+| H41 | agy-002 (A2-V1) | Exact laws at every level: the one-coordinate chain's degree is 2 S(n-1), and a new weight tier appears at every even n (3 tiers at n = 6, 4 at n = 8, 5 at n = 10). Its new-fibre spectrum sits at 2/3 +- 3^(-(n-1)/2). A (3 lambda +- 1)/4 map carries the walk's spectrum onto the symmetric six-move sum's. | A2-V1b || silent (known in kind) |
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 
@@ -104,6 +109,20 @@ the seat's own referees; much of it restates known mathematics, marked "known")
   - **The landing site or dictionary from a group's shape to its content.** It is close to W6. The closed doors have 30
     "no-landing-site" and 51 "kind-mismatch" closures.
 - **None of this steers the listening.** The cards stay as written; these readings go to the author.
+
+## The second wall reading (2026-12-02; H31 to H41; a cold reader as before, with the three walls the first reading named)
+
+- **No line opens a wall.** Two move one and one makes one firmer; the rest are silent, and two are known in kind.
+  - H34, the measure wall, moves. For it to count:
+    - it must hold as a limit at every length;
+    - it must not be the generic effect of counting a growing set by a cutoff, which always loads the outer shells;
+    - it must survive a differently motivated weighting, LR's last place included;
+    - it must pick a weight the object itself privileges.
+  - H31, W4, moves weakly. The clean halving at mixed moduli, coming out of fibre products, leans toward generic Markoff
+    arithmetic. It needs a control group or character that is not the object's.
+  - H33 firms W7. The whole's-form read-out changes with the modulus, so no read-out is shown to be forced.
+- **agy-002's tower (H37 to H41) is silent on every wall:** representation splits, spectral and girth behaviour, and
+  exact laws of a known kind. It is new behaviour of the object, and it bears on no wall.
 
 ## What has not been heard yet (named so it is not forgotten)
 
