@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0165/q0165_check.py", line 653, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0165/q0165_check.py", line 622, in main
+    cases = [("ell", e, L0 + 2 * mpm.pi * (1 / mpm.mpf(e) - mpm.mpf(1) / 2), mpm.mpf(1) / 2)
+                                               ~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+    v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
+                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 98, in mpf_convert_arg
+    raise TypeError("cannot create mpf from " + repr(x))
+TypeError: cannot create mpf from Fraction(1, 2)
