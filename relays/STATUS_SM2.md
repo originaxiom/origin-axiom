@@ -440,3 +440,5 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
   primes, and B2 to B4 (Pauli identity, equivariance, mirror reflections, y*, psi_5, I_4 and I_6 at omega_+ and i, V_wp)
   reproduce. "All k" and the "I_6 = 11/90" lock are not pinned by the card.
 - Q0017's seals both sighted; its verdict (RETURN) opened.
+- Q0183: ACCEPT, sealed. The end equation's sign(a) polarization, the zero overlap at (1/4, -1/4) and the half-frequency
+  minima 2 and 1 reproduce exactly.
