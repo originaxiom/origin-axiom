@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p M118 LANDED (A SEEN-FIRST ADVISORY FOR A NUMBERED LINE); B2025 SEEN FIRST COMPLETED; AGY-002'S BLIND CHECK SAME 12/12 (P-885, P-887) (2026-12-02)
+
+- **M118 (the builder's patch, applied):** the seen-first gate's passing sentence lists a numbered line's earlier arcs
+  that its newest arc does not name. Its test fails on the head before it and passes after. On main it names 26 Listening
+  arcs that B2025 does not cite.
+- **B2025, dated note:** of those, B2003 already had the Markoff orbit's halving at 243, so B2025's run confirms it;
+  B2014 has the reduction too; B2016 is the closest relative. depends_on extended.
+- **agy-002's blind check A2-L32:** SAME on 12 of 12 cells, entered and credited. Its next card is A2-L33 (M91).
+
 ## S306p A SEEN-FIRST ADVISORY FOR AN ARC IN A NUMBERED LINE (the framework's thin path; P-885; main's M118) (2026-12-02)
 
 - **Found (main, 2026-12-02):** B2025 (Listening 32) cited B2017, B2011 and B2005 as seen first. B2004 and B2009, the same

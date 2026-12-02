@@ -21733,3 +21733,9 @@ steps of the same series already held, because it had not read them first. The r
 latest step of each such series, the earlier steps it does not cite, as a reminder and never as a block.
 
 0 of 19.
+
+## 2026-12-02 — A blind check agrees; and two more earlier results found (B2025)
+
+Another seat recomputed Listening 32's table from the definitions alone and got the same twelve numbers. A new check
+then listed the earlier Listening arcs main had not cited. One of them already had the halving on the largest orbit at
+mod 243, so main's "prediction" there confirms a known result. The arc now says so.

@@ -143,3 +143,28 @@ as B2009 does.
 ## [ADDED 2026-12-02] The left-out run at mod 243, continued
 
 - **At this note:** 15 orbits run, 0 disagreeing with the prediction.
+
+## [ADDED 2026-12-02] Seen first, completed after M118's advisory; agy-002's blind check
+
+**The line's earlier arcs (M118's advisory named 26 that B2025 did not).** Their one-line claims were read after
+filing. Four bear on this arc:
+- **B2003: B2025's "prediction" on the Markoff orbit is known, not new.** B2003 already showed the halving on omega's
+  orbit, the Markoff orbit of (3,3,3), up the 3-tower: exact at 27 and 81, to 1e-8 at 243, with C fixing three points.
+  B2025's left-out run confirms it on that orbit; the new orbits in that run are the other 17 at 5832 points.
+- **B2014: the reduction again.** B2014 has the six moves as two walks W+ and W-, with W+ = 3 w^(...) sigma in each
+  charge sector. With B2004, this is the reduction main re-derived.
+- **B2016: the closest relative of the read-out.** B2016 is the null control. The whole's small group, acting on the
+  cosets of each class of its subgroups, halves in the whole's form on 4 of 45 at 27 and 8 of 100 at 81.
+- **B2025's read-out differs in what it ranges over.** It covers every orbit of the moves on every leaf, each with its
+  own group, not the coset spaces of one group.
+- **B2006 to B2010 (the small group's layers, the mirror, the exceptions at the bottom of the tower)** are context for
+  the dated note above and are not restated.
+
+**agy-002's blind check (card A2-L32; `relays/a2_l32_halving_criterion/REPORT_A2_L32.md` on `agy-002/verify` at
+87e9cf68e).**
+- **Custody:** its expectations were committed before its run, and its script and output before it opened B2025. It
+  used only M89, M90, B2017 and B2011, and its own code (libgap).
+- **SAME on all 12 cells of the criterion table** at mod 27 and 81.
+- **The weaker form:** the same 1 + 4 orbits fail it.
+- **Beyond B2025:** the 6 + 6 orbits of 1296 points at mod 27 and 81 checked in double precision, consistent.
+- **Credit:** the table is reproduced by a seat of another family, credited to agy-002.
