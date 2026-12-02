@@ -2814,7 +2814,8 @@
    ],
    "refs": [
     "L176",
-    "P3"
+    "P3",
+    "P332"
    ],
    "obstacle": "spacetime_3p1",
    "obstacle_conf": 4,

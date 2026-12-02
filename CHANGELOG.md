@@ -5,6 +5,19 @@
 - **`queue/SETTLEMENTS.json`:** both banking seats found the card's mirror lock (I_6 = 11/90, vanishing at omega_+) false
   for the full Siegel map; it holds only for an unnamed component. The all-k step is unwritten. Every other number
   reproduces. Signed by main and checked with the runner's own reader before the commit. agy-002 told (M88).
+## S306p THE BANKED CARDS BY JOINT, GENERATED, AND AN ADVISORY CHECK OF THE COUNT'S DRAFT (the framework's thin path; P-885, P-887; main's M116) (2026-12-02)
+
+- **Found (main, 2026-12-01):** the hand-kept count draft had missed three banked cards for days (Q0001, Q0010, Q0034).
+- **`docs/views/BANKED_BY_JOINT.md`** (`scripts/queue/banked.py`, written by `scripts/views/generate.py`):
+  - every VERIFIED card on the queue's branch, with its title, `touches` and the first word of its `effect`;
+  - grouped under each joint or row it names, with "none" and "unread";
+  - a refile chain on its newest banked card, so that a refiled card is listed once;
+  - the queue's commit it was built from named in its header. The gate rebuilds it from that commit (`--as-pinned`).
+- **The check, advisory:** each listed card but those under "none" is cited in `relays/THE_COUNT_*.md`, by its id or
+  its chain's. The uncited are named in the round's report and in `views-generated`'s passing sentence, which now
+  prints. Today: Q0167, Q0175 and Q0180.
+- **Tests:** `tests/test_banked_by_joint_m116.py`, nine; on main's head the module is missing and all fail. Each of
+  fifteen changes to the rules fails a test.
 
 ## S306p M117 TO THE BUILDER: A SEAT'S SPLIT SETTLES ITSELF BY THE AUTHOR'S RULE (P-885) (2026-12-02)
 

@@ -541,6 +541,30 @@ def view_walls(ledger=None):
     return "\n".join(o) + "\n"
 
 
+def _banked():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("banked_for_views", os.path.join(ROOT, "scripts", "queue", "banked.py"))
+    m = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
+    spec.loader.exec_module(m)
+    return m
+
+
+def view_banked_by_joint(as_pinned=False):
+    """ADDED 2026-12-02 (main's M116): the banked cards by joint, from the queue's branch (scripts/queue/banked.py). Built
+    from origin/queue as fetched; with `as_pinned` (the gate views-generated), from the queue's commit the view already
+    names, so that the gate's answer for a commit of main does not move with the queue. Where neither can be read here,
+    the view stands as it is (None)"""
+    BQ = _banked()
+    p = os.path.join(OUT, BQ.VIEW)
+    old = open(p, encoding="utf-8").read() if os.path.isfile(p) else None
+    pin = BQ.pinned(old) if as_pinned else None
+    text = BQ.build(ROOT, pin)[0] if pin else None
+    if text is None:
+        text = BQ.build(ROOT)[0]
+    return text
+
+
 def main():
     arcs, kills = collect()
     os.makedirs(OUT, exist_ok=True)
@@ -550,6 +574,9 @@ def main():
              "REVIEWER.md": view_reviewer(arcs, kills),
              "CONTEXT_RECOVERY.md": view_context_recovery(arcs, kills),
              WALLS_VIEW: view_walls()}
+    banked = view_banked_by_joint("--as-pinned" in sys.argv[1:])
+    if banked is not None:                       # main's M116: none where the queue's branch cannot be read here
+        views[_banked().VIEW] = banked
     changed = []
     for name, body in views.items():
         p = os.path.join(OUT, name)

@@ -21695,3 +21695,10 @@ own settlement, so that no seat waits on main to sign one.
 
 A card's statement about where a quantity peaks held only for a part of the map the card never named. Both checkers saw
 it. The card is returned to name that part and to write out its step to every level.
+## 2026-12-02 — A generated list of the banked results, so the count misses none (S306p)
+
+**What happened.** Main keeps a hand-written count of the results that have passed both checks, and for some days it had
+missed three of them. A generated page now lists every such result under each piece of the theory it bears on. A check
+names any result the count does not yet mention, as a reminder, never as a block. Today it names three.
+
+0 of 19.

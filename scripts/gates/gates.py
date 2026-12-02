@@ -1203,7 +1203,10 @@ def gate_views_generated():
 
     try:
         for gen in gens:
-            r = subprocess.run([sys.executable, gen], capture_output=True, text=True, timeout=300)
+            # CHANGED 2026-12-02 (main's M116): generate.py runs --as-pinned, so that BANKED_BY_JOINT is rebuilt from the
+            # queue's commit it names and this gate's answer for a commit does not move with the queue. It ran [gen]
+            r = subprocess.run([sys.executable, gen] + (["--as-pinned"] if gen.endswith("generate.py") else []),
+                               capture_output=True, text=True, timeout=300)
             if r.returncode != 0:
                 return False, f"{os.path.basename(gen)} failed: {r.stderr[-200:]}"
         stale = [f for f, raw in before.items()
@@ -1216,7 +1219,33 @@ def gate_views_generated():
     if stale or new:
         return False, ("generated views out of date (regenerate: python3 scripts/views/generate.py "
                        "AND python3 scripts/views/spine.py): " + ", ".join(stale + new))
-    return True, f"ok ({len(before)} views current)"
+    return True, f"ok ({len(before)} views current)" + "".join("; advisory: " + w for w in banked_advisory())
+
+
+def banked_advisory(root=ROOT):
+    """(main's M116) the warnings of the check of the banked cards, for views-generated's passing sentence: the cards the
+    count's draft does not cite, read on the queue's branch as fetched, and the banked cards the queue holds that the view
+    does not yet list. Never a refusal: main keeps the prose"""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("banked_for_gates", os.path.join(ROOT, "scripts", "queue", "banked.py"))
+        BQ = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(BQ)
+        got = BQ.read_ref(root)
+        if got is None:
+            return []
+        commit, cards, texts = got
+        rows = BQ.entries(cards, texts)
+        out = [w for w in [BQ.advisory(rows, BQ.drafts_text(root))] if w]
+        view = pathlib.Path(root, "docs", "views", BQ.VIEW)
+        listed = set(re.findall(r"^\| (Q[0-9]{4,})", view.read_text(encoding="utf-8"), re.M)) if view.is_file() else set()
+        newer = [r["id"] for r in rows if r["id"] not in listed]
+        if newer:
+            out.append("the queue's branch holds %d banked card(s) %s does not list: %s (regenerate: python3 "
+                       "scripts/views/generate.py)" % (len(newer), "docs/views/" + BQ.VIEW, ", ".join(newer)))
+        return out
+    except Exception as exc:                      # advisory: it never turns the gate red
+        return ["the check of the banked cards did not run: %s" % exc]
 
 
 PRACTICES = "docs/PRACTICES.md"
@@ -3891,7 +3920,9 @@ def run_all():
 # advisor seat's second re-audit (its cases a2 and s5): a waiver made its violation vanish from the gate's own sentence. Main
 # found one thing more when mending it (B1874): the runner printed a bare "ok" for every pass, so a gate's sentence, waivers
 # and all, never reached the reader.
-PRINTS_ITS_SENTENCE = ("append-only", "seal-immutable", "artifact-hashes", "arrival-phrases", "harvest-debt")
+# CHANGED 2026-12-02 (main's M116): views-generated prints its sentence, which carries the advisory check of the banked
+# cards. It read: ("append-only", "seal-immutable", "artifact-hashes", "arrival-phrases", "harvest-debt")
+PRINTS_ITS_SENTENCE = ("append-only", "seal-immutable", "artifact-hashes", "arrival-phrases", "harvest-debt", "views-generated")
 
 
 def result_line(name, ok, detail):

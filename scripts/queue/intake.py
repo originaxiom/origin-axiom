@@ -1019,7 +1019,11 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         return cards, log_after, attached, report + ["the queue would not hold its schema: " + "; ".join(problems[:5])], 1
     # ADDED 2026-12-01 (main's M103 point 1): the count by effect field, before the round's last line
     texts = {cid: _counted_text(qdir, root, rec, cid) for cid, rec in cards.items()}
-    return cards, log_after, attached, report + EF.lines(EF.count(cards, texts)) + [next_round(was, cards, report)], 0
+    # ADDED 2026-12-02 (main's M116): the banked cards the count's draft on main does not cite, an advisory line
+    BQ = _load("banked_for_intake", HERE / "banked.py")
+    cite = BQ.advisory(BQ.entries(cards, texts), BQ.drafts_text(record_root))
+    return cards, log_after, attached, report + ([cite] if cite else []) + EF.lines(EF.count(cards, texts)) + \
+        [next_round(was, cards, report)], 0
 
 
 def _counted_text(qdir, root, rec, cid):
