@@ -1,0 +1,23 @@
+{
+ "card": "Q0017",
+ "card_commit": "9dfb1bef238ac9a3a8944198eb1a8e1d189a5cb7",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0017/q0017_check.py",
+  "sha256": "319a5be641a50044",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0017/q0017_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0017/q0017_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "29ecaef7a40ceb12"
+ },
+ "note": "Extended, in part, in own code; nothing of the producer's run. All four parts hold (run 3). T1: G_3 on O_27 has one six-block system, and C_tr fixes 3 of its blocks (Q_6). Reading the frozen defect as P_neu D = P_2chg N, D = (y^2 - 6y + 4)^2 (y^2 + 6y + 4)^2, N = (y^2 - 20)^2 (y^2 - 8)^2, checked as P_neu^2 D^2 = 2^(2 d_1) P_12(y/2) N^2 through H_1 + H_2: it holds exactly on Q_6 x Leg(5) and O_27 x Leg(5), and mod three 61-bit primes on O_81 x Leg(5) (3888 dims); exact halving, P_neu^2 = 2^(2 d_1) P_12(y/2), holds on O_27^(3,3,15) x Leg(5) exactly and on P^1(F_2) x O_27 x Leg(5) mod the primes. Reported: on Q_6 and O_27, P_12 is a square and the gcd-unpaired parts are exactly N (neutral) and D (charged). T2: on Leg(5), [W_L, W_R] = 0, E_{phi^2} is 2-dimensional and tau_mir-invariant, the gauge e_-4 = e_-5 holds, and i(W_L - W_R)|E = sqrt(3) phi^2 sigma_y exactly in the card's basis. T3: I4, I6 invariant under T and S to 2e-46; d/dy I4(1/2 + iy) changes sign within 1e-9 of 2.2726755929, I4_xx > 0 at x = 1/2, < 0 at x = 0; d/dy I6(iy) within 1e-9 of 2.3052230811, I6_xx > 0 at 0, < 0 at 1/2. T4: the recursion's psi_5 for Y^2 = x^3 - 1/4 is exactly 5x^12 - 95x^9 - 15x^6 + 25x^3 - 1; I_4, I_6 of Phi^wp are 1/5, 2/45 at omega_+ and 2/9, 17/288 at i, to 2e-47; reported, V_wp(omega_+) / ((27/8) 5^(1/3) |g_3|^(2/3)) = 1.0 with g_3 = (8/27) pi^6 E_6. Runs: run 1's Pauli False was sympy not denesting sqrt(21/2 + 9 sqrt(5)/2) = sqrt(3) phi^2 (post hoc); run 2 compared by square and sign; run 2's T2 plant was inert, so run 3 replaced it and bracketed T3's root search; the other lines printed the same. Plants and control caught. Known before: Leg(5) and its wp ratios at omega and i (PEER_Q0025, which left the Q_6 freezing and the Siegel ratio unchecked); the tower (PEER_Q0051, Q0155). Not checked: the character defects on G_3, G_4; k >= 5; the mirror lock and I_6 = 11/90; the norm split; the full Hessians. Not blind (W-L1)."
+}
