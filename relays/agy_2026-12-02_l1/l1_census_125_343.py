@@ -220,13 +220,12 @@ def _primes_1mod3(start_bits: int = 61):
 
 
 PRIME_STREAM_CACHE = []
+_PRIME_GEN = _primes_1mod3(61)
 
 
 def _get_primes_1mod3(count: int):
-    if len(PRIME_STREAM_CACHE) < count:
-        gen = _primes_1mod3(61)
-        while len(PRIME_STREAM_CACHE) < count:
-            PRIME_STREAM_CACHE.append(next(gen))
+    while len(PRIME_STREAM_CACHE) < count:
+        PRIME_STREAM_CACHE.append(next(_PRIME_GEN))
     return PRIME_STREAM_CACHE[:count]
 
 
