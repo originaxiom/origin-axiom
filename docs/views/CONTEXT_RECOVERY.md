@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1721 |
-| … PROVED | 1214 |
+| arcs with a verdict file | 1722 |
+| … PROVED | 1215 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2025 | PROVED | “LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 neve…” |
 | B2024 | PROVED | “REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM…” |
 | B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
 | B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
@@ -42,7 +43,6 @@
 | B2016 | PROVED | “LISTENING 30, THE NULL CONTROL (PROVED for its checks; data-free): the whole's small group with the same six moves, acting on the cosets of every class of its subgroups (45 at mod 27, 100 at mod 81), halves in the whole…” |
 | B2015 | PROVED | “LISTENING 29, THE SIX-MOVE RATE LAW, THE FREEZE AND THE FULL SPECTRUM AT MOD 729 (PROVED for its checks; data-free): on the largest orbit over the common point the six-move sum's largest eigenvalue below 6 is exactly 2…” |
 | B2014 | PROVED | “LISTENING 28, THE SEATS' CLAIMS FOR EVERY RUNG CHECKED ON MAIN (PROVED for its checks; data-free): the six moves are two walks, W+ = L + X + R^-1 (the orbit of L under omega's exchange) and W- = R + L^-1 + X^-1, which c…” |
-| B2013 | PROVED | “REVIEW 87 ENTERED (PROVED, a process arc): three cold readers caught seven of the eight plants (the miss again a number inside a dated note, uncheckable from the reader's folder) and found real faults in all ten arcs re…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p B2025: LISTENING 32 - UP THE TOWER THE HALVING SPREADS, AND B2009'S CRITERION READ ON EVERY ORBIT (P-887) (2026-12-02)”
 - “S306p Q0017 SETTLED RETURNED: THE MIRROR LOCK AS WRITTEN FAILS FOR THE FULL MAP (P-885) (2026-12-02)”
 - “S306p THE BANKED CARDS BY JOINT, GENERATED, AND AN ADVISORY CHECK OF THE COUNT'S DRAFT (the framework's thin path; P-885, P-887; main's M116) (2026-12-02)”
 - “S306p A SEAT'S SPLIT SETTLES ITSELF RETURNED BY THE AUTHOR'S RULE AFTER 6 HOURS (the framework's thin path; P-885; main's M117) (2026-12-02)”
@@ -60,11 +61,10 @@
 - “S306p TWO SETTLEMENTS MENDED: MAIN HAD SIGNED THEM WITH ITS SEAT CODE (P-885) (2026-12-02)”
 - “S306p Q0178 SETTLED RETURNED: THE E_8 PART'S DATA FOR REPLAY (P-885) (2026-12-02)”
 - “S306p THE ROADMAP AMENDED BY THE AUTHOR'S WORD: PURE LISTENING ENDS IN SILENCE (P-887) (2026-12-02)”
-- “S306p CODEX BACK, PRODUCER ONLY BY THE AUTHOR'S WORD; STEP 3 ITS WORK (P-885, P-887) (2026-12-02)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-02, S306p: REVIEW 94 ENTERED (B2024, PROVED, a process arc)).** Opened at the 29th merge since Review 93's anchor, before the gate. Three cold readers of the framework's landings M110 to M114, the relay ledger's settlements, the routes, the count's draft and main's messages caught nine of nine plants. Corrected: the SM ledger's stale "no value committed", step 6's co-signed floor missing from the count, and a banked relay still listed as open. M115 to the builder. Anchor `21df78ab3`. 0 of 19.”
+“LATEST (2026-12-02, S306p: LISTENING 32 (B2025, PROVED for its checks; a weave result; data-free)).** Listening resumed at the author's word: it ends in silence, and the object is not silent up the 3-tower. The halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 never halve. B2009's criterion read on every orbit at mod 27 and 81 sorts every orbit classified, and predicted the Markoff orbit of (3,3,3) at mod 243 (5832 points) before its run. Two predictions and one control failed, kept as written. The reduction and the clean case are B2004's and B2009's, re-derived by main before it read them (dis…”
 
 ## Completeness (nothing skipped silently)
 

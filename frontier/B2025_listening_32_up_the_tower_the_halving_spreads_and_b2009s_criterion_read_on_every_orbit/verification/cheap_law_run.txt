@@ -1,0 +1,92 @@
+mod 27: orbits whose C-sigma component differs in size from the four moves' orbit: 0
+  classified orbits, (predicted, recorded, image order, C fixes points) -> count:
+    ('a', 'a', 3, True): 2
+    ('a', 'c', 3, True): 1   <-- DISAGREES
+    ("a'", "a'", 1, False): 1
+    ('c', 'c', 2, False): 38
+    ('c', 'c', 3, False): 9
+    ('c', 'c', 6, False): 55
+    ('c', 'c', 6, True): 12
+mod 81: orbits whose C-sigma component differs in size from the four moves' orbit: 0
+  classified orbits, (predicted, recorded, image order, C fixes points) -> count:
+    ('a', 'a', 3, True): 6
+    ('a', 'c', 3, True): 4   <-- DISAGREES
+    ("a'", "a'", 1, False): 12
+    ('c', 'c', 2, False): 149
+    ('c', 'c', 3, False): 80
+    ('c', 'c', 6, False): 157
+    ('c', 'c', 6, True): 18
+  left-out orbits, PREDICTED (predicted, points, leaf mod 27, image order, C fixes) -> count:
+    ('c', 2916, 13, 2, 0): 9
+    ('c', 3888, 1, 6, 0): 3
+    ('c', 3888, 4, 6, 0): 3
+    ('c', 3888, 7, 6, 0): 3
+    ('c', 3888, 10, 6, 0): 3
+    ('c', 3888, 13, 6, 0): 3
+    ('c', 3888, 16, 6, 0): 3
+    ('c', 3888, 19, 6, 0): 3
+    ('c', 3888, 22, 6, 0): 3
+    ('c', 3888, 25, 6, 0): 3
+    ('c', 10368, 2, 6, 0): 3
+    ('c', 10368, 11, 6, 3): 3
+    ('c', 10368, 20, 6, 3): 3
+    ('c', 11664, 5, 6, 0): 3
+    ('c', 11664, 8, 6, 0): 3
+    ('c', 11664, 14, 6, 0): 3
+    ('c', 11664, 17, 6, 0): 3
+    ('c', 11664, 23, 6, 0): 3
+    ('c', 11664, 26, 6, 0): 3
+mod 243: orbits whose C-sigma component differs in size from the four moves' orbit: 0
+  classified orbits, (predicted, recorded, image order, C fixes points) -> count:
+    ('a', 'a', 3, True): 6
+    ('a', 'c', 3, True): 4   <-- DISAGREES
+    ("a'", "a'", 1, False): 81
+    ('c', 'c', 2, False): 320
+    ('c', 'c', 3, False): 539
+    ('c', 'c', 6, False): 391
+    ('c', 'c', 6, True): 27
+  left-out orbits, PREDICTED (predicted, points, leaf mod 27, image order, C fixes) -> count:
+    ('a', 5832, 0, 3, 3): 18
+    ("a'", 5832, 0, 1, 0): 9
+    ('c', 2916, 4, 2, 0): 63
+    ('c', 2916, 4, 6, 0): 18
+    ('c', 2916, 4, 6, 3): 9
+    ('c', 2916, 18, 6, 0): 27
+    ('c', 2916, 22, 2, 0): 27
+    ('c', 3888, 1, 6, 0): 9
+    ('c', 3888, 4, 6, 0): 9
+    ('c', 3888, 7, 6, 0): 9
+    ('c', 3888, 10, 6, 0): 9
+    ('c', 3888, 13, 6, 0): 9
+    ('c', 3888, 16, 6, 0): 9
+    ('c', 3888, 19, 6, 0): 9
+    ('c', 3888, 22, 6, 0): 9
+    ('c', 3888, 25, 6, 0): 9
+    ('c', 4374, 22, 2, 0): 27
+    ('c', 5832, 18, 3, 0): 27
+    ('c', 8748, 4, 6, 0): 27
+    ('c', 8748, 13, 2, 0): 27
+    ('c', 8748, 22, 2, 0): 27
+    ('c', 10368, 2, 6, 0): 3
+    ('c', 10368, 2, 6, 3): 6
+    ('c', 11664, 11, 6, 0): 9
+    ('c', 11664, 20, 6, 0): 9
+    ('c', 26244, 13, 2, 0): 27
+    ('c', 34992, 1, 6, 0): 9
+    ('c', 34992, 4, 6, 0): 9
+    ('c', 34992, 7, 6, 0): 9
+    ('c', 34992, 10, 6, 0): 9
+    ('c', 34992, 13, 6, 0): 9
+    ('c', 34992, 16, 6, 0): 9
+    ('c', 34992, 19, 6, 0): 9
+    ('c', 34992, 22, 6, 0): 9
+    ('c', 34992, 25, 6, 0): 9
+    ('c', 93312, 2, 6, 0): 9
+    ('c', 93312, 11, 6, 3): 9
+    ('c', 93312, 20, 6, 3): 9
+    ('c', 104976, 5, 6, 0): 9
+    ('c', 104976, 8, 6, 0): 9
+    ('c', 104976, 14, 6, 0): 9
+    ('c', 104976, 17, 6, 0): 9
+    ('c', 104976, 23, 6, 0): 9
+    ('c', 104976, 26, 6, 0): 9

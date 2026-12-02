@@ -1,0 +1,123 @@
+# B2025 — Listening 32: up the 3-tower the halving spreads — 3 orbits at mod 27, 18 at 81, 87 at 243 — in families that replay the level below; on every orbit classified, B2009's criterion read orbit by orbit sorts the halving
+
+**Verdict: PROVED for its checks (data-free).** Main, 2026-12-02, in the author's /loop after his ruling that listening
+ends in silence (roadmap rule 4). Six pre-registrations hashed before their runs; two predictions and one control failed,
+kept as written. Register row P-887. **0 of 19.**
+
+## Seen first (and late, disclosed)
+
+- **Read before the runs:**
+  - B2017, the census at mod 27, 25, 49 and the primes 5 to 13;
+  - B2005, rho through the small group on omega's orbit;
+  - B2011, the sector polynomials.
+- **Read only after main's last step:**
+  - B2004, W = 6 Q0 sigma Q0 on the neutral sector and -3 Qq sigma Qq on the charged ones;
+  - B2009, the halving derived on omega's orbit by twisting with rho through Ind_S^G.
+
+  Main re-derived both (`twist.py`, `twist2.py`, the last section of `EXPECTATIONS.md`) and credits them here.
+- **Swept:** `VERDICT topic-sweep /census.*(81|243)|every orbit.*(81|243)|mod 81.*every orbit|halving.*mod 243|stabili[sz]er.*character|clean halving|without left-out/: 26 of 1766 arcs on main match (NEGATIVE 3, OPEN 2, PROVED 21); 17 register rows match (DONE 9, QUEUED 8)`.
+  B2025 itself is one of the 26. No arc censuses the halving at mod 81 or 243, or reads B2009's criterion off omega's
+  orbit.
+- **The literature:** none searched or read for this arc.
+  - Used: standard representation theory (induced representations, Frobenius reciprocity), as in B2009.
+  - Known to main by name only: the Markoff graphs mod p (Bourgain, Gamburd and Sarnak; W. Chen's connectivity theorem).
+    These are about connectivity, not the spectral halving of the six-move sum, which is the record's own.
+
+## Up the tower: not silent (`census81_run.txt`, `census243_run.txt`)
+
+| level | residues | orbits | left out (above 2400 points) | (a) | (a') | (a') numerical | no halving |
+|---|---|---|---|---|---|---|---|
+| mod 27 (B2017) | 19,683 | 118 | 0 | 2 | 1 | 0 | 115 |
+| mod 81 | 531,441 | 489 | 63 | 6 | 12 | 0 | 408 |
+| mod 243 | 14,348,907 | 1,971 | 603 | 6 | 54 | 27 | 1,281 |
+
+- **Mod 81, the sisters triple.** Nine orbits of 648 points on leaves 0, 54 and 27 (three each):
+  - (3,3,3), (3,3,30), (3,3,33) and (3,3,12), (3,3,24), (3,3,39) are in the whole's form (a);
+  - (3,3,15), (3,3,21), (3,3,42) are in the clean form (a').
+- **Mod 81, a new family switches on.** Nine orbits of 216 points, all (a'), on leaves 9, 36 and 63, through (3,9,9),
+  (6,9,9), (9,9,12) and the like. At mod 27 the same leaf 9 has 24-point orbits there, which do not halve.
+- **Mod 243, the level below replays at three times the scale:**
+  - nine 72-point orbits on leaf 0, through (9,9,9), (18,18,18) and (36,36,36), each set in the forms a, a, a' like the
+    mod-27 sisters;
+  - 27 orbits of 216 points in (a'), through (3,27,27), (6,27,27) and the like, on the nine leaves k = 9 mod 27, like mod
+    81's new family with 9 replaced by 27;
+  - mod 81's family lifts to 27 orbits of 1944 points, (a') in double precision;
+  - 24 further orbits of 216 points in (a') on leaf 0, through (9,9,18), (9,18,18) and the like.
+- **No leaf with k = 18 mod 27 halves,** at mod 27, 81 or 243.
+- **P1 failed:** (27,27,27) at mod 729 has 8 points and does not halve; the sisters do not replay there.
+- **P2 held:** (3,81,81) at mod 729 has 216 points and halves in (a'); the family through (3, 3^m, 3^m) at mod 3^(m+2)
+  continues.
+
+## B2009's criterion, read on every orbit (`law_census_run.txt`, `index3_run.txt`)
+
+B2009 derived the halving on omega's orbit:
+- with rho a character of the orbit's group G, twisting by rho pairs each irreducible with another, so the charged
+  spectrum is half the neutral one;
+- the exceptions are the irreducibles where the stabilizer S sees the trivial character and psi = rho restricted to S a
+  different number of times.
+
+Two read-outs of that criterion, on every orbit of at most 1200 points at mod 27 (112) and 81 (420):
+- whether rho factors through G;
+- the order of psi's image (1, 2, 3 or 6).
+
+| (category, rho on the orbit) | mod 27 | mod 81 |
+|---|---|---|
+| (a), factors, psi of order 3 | 2 | 6 |
+| (a'), factors, psi trivial | 1 | 12 |
+| no halving, rho does not factor | 51 | 200 |
+| no halving, factors, psi of order 2 | 19 | 70 |
+| no halving, factors, psi of order 3 | 3 | 36 |
+| no halving, factors, psi of order 6 | 36 | 96 |
+
+- **Psi of order 3 splits by C.** Where C fixes 3 points of the orbit, the orbit halves in (a): 2 orbits at mod 27 and 6
+  at 81. Where C fixes none, it does not: 3 orbits (leaf 18) and 27 + 9 orbits (leaves 9 and 18).
+- **The read-out sorts every orbit classified:**
+  - (a') exactly where psi is trivial, which is B2009's derivation with nothing excepted;
+  - (a) exactly where rho factors, psi has order 3 and C fixes points;
+  - no halving everywhere else.
+  - Main's control P3 failed: on leaf 18 at mod 81, rho factors and the orbits do not halve (psi of order 6). Factoring
+    alone was not the criterion; the stabilizer's part decides.
+- **This is a read-out on the orbits run, not a law.** Why psi of order 3 with C fixing points gives exactly the three
+  left-out modes is B2009's six exceptions on omega's orbit; on the other (a) orbits it is not derived.
+
+## The group is needed (`cheap_law_run.txt`, `disagree.py`)
+
+- **The cheap form** reads psi's image along the orbit's graph (a potential in Z/6 and its defects), with no group order.
+- **L2 failed as written.** Its prediction that psi of order 3 with C fixing points gives (a) failed on 9 orbits:
+  - which ones: the 8-point orbits through (9,9,9) at 27, (9,9,9), (18,18,18), (27,27,27), (36,36,36) at 81, and four at
+    243;
+  - why: C fixes 2 points there, |G| = 24, and rho does not factor.
+- **Psi trivial gave (a') on all 94 such orbits** (1, 12, 81). As B2009's derivation requires: a trivial psi forces rho to
+  factor and C to fix nothing.
+
+## The orbits the census left out at mod 243 (`leftout243_run.txt`; partial at this commit)
+
+- **Predicted before the run (M1, M2):**
+  - the 27 orbits of 5832 points on leaf 0 (the Markoff orbit of (3,3,3) among them): (a') where psi is trivial, (a)
+    where psi has order 3, C fixes 3 points and rho factors;
+  - as controls, no halving on chosen orbits of 5832 and 2916 points.
+- **At this commit 9 have run, all as predicted,** each in double precision on B2017's classifier:
+  - the Markoff orbit of (3,3,3), 5832 points, |G| = 52488: (a);
+  - (3,3,84), (3,3,87), (3,3,12), (3,3,78), (3,3,93): (a);
+  - (3,3,21), (3,3,69), (3,3,102): (a').
+- **The run continues;** its remainder is entered by a dated note.
+
+## What the object does, read in its own terms
+
+- **It is not silent up the 3-tower.** Each step from 27 to 243 switches the halving on in new places, never off:
+  - a family through (3, 3^m, 3^m) begins at each level;
+  - the sisters' pattern reappears at three times the scale;
+  - the leaves k = 18 mod 27 stay dark.
+- **The phase that decides is the modular group's own order-6 character, read on each orbit.**
+  - Where it can be carried round the orbit as a six-colouring (C advancing the colour by 2, sigma by 3), the halving is
+    clean.
+  - Where its cube-root part is pinned by C's fixed points, the halving leaves those three modes out.
+  - Elsewhere there is no halving.
+- **Nothing is compared with data,** and no rate is read as physical.
+
+## What is open
+
+- **The (a) case off omega's orbit:** why psi of order 3 with C fixing 3 points gives exactly the three left-out modes on
+  every such orbit (B2009's six exceptions, shown on omega's orbit only).
+- **Whether the read-out holds on the large orbits:** the left-out run's remainder, and the orbits above 5832 points.
+- **A blind check:** agy-002's card A2-L32 checks the table above from B2017's definitions alone.

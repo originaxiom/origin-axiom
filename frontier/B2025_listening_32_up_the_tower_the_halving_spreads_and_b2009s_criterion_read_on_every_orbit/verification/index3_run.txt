@@ -1,0 +1,7 @@
+mod 27 index-3 orbits: (category, points, leaf mod 27, C fixes, sigma fixes, |G|, |stabilizer|) -> count
+    ('a', 72, 0, 3, 0, 216, 3): 2
+    ('c', 72, 18, 0, 0, 216, 3): 3
+mod 81 index-3 orbits: (category, points, leaf mod 27, C fixes, sigma fixes, |G|, |stabilizer|) -> count
+    ('a', 648, 0, 3, 0, 1944, 3): 6
+    ('c', 72, 9, 0, 0, 216, 3): 27
+    ('c', 648, 18, 0, 0, 5832, 9): 9

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1721** |
-| words of findings prose | **1,585,096** |
+| research arcs with findings | **1722** |
+| words of findings prose | **1,586,543** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1721** (100.0 %) |
+| arcs carrying an authored verdict | **1722** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1214 |
+| PROVED | 1215 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2024`** (966 words, 0 locks)  
-“REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM ledger, step 6's co-signed floor missing from the count and a stale open list in the relay ledger, all corrected, and a docstring behind its code (to the builder, M115)”  
-`B2024_review_94_entered_nine_of_nine_plants_caught_a_stale_sentence_and_a_missing_floor/FINDINGS.md`
+**PROVED — `B2025`** (1447 words, 0 locks)  
+“LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 never halve; read orbit by orbit, B2009's criterion sorts every orbit classified: clean halving exactly where the order-6 character is trivial on the stabilizer, the whole's form where it factors with psi of order 3 and C fixes points, none elsewhere; a cheap form without the group fails on the 8-point orbits; the reduction and the clean case are B2004's and B2009's, re-derived by main before it read them (disclosed)”  
+`B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

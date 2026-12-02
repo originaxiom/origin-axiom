@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p B2025: LISTENING 32 - UP THE TOWER THE HALVING SPREADS, AND B2009'S CRITERION READ ON EVERY ORBIT (P-887) (2026-12-02)
+
+- **frontier/B2025_*:** census of the halving at mod 81 and 243 (18 and 87 orbits; families replaying the level below);
+  B2009's criterion read on every orbit at mod 27 and 81; a cheap form without the group fails on the 8-point orbits;
+  predictions for the large orbits at mod 243 holding so far (9 of 9, the Markoff orbit among them). Six
+  pre-registrations matched to their printed hashes; two predictions and one control failed, kept. The reduction and the
+  clean case re-derive B2004 and B2009 (disclosed). Lock test in verification/.
+- **docs/LAW_MAP.md, docs/OPEN_LEADS.md, docs/CAMPAIGN_STATUS.md, the atlas:** B2025 entered.
+- **docs/seats/agy-002.md (M90):** card A2-L32 now reads the arc; the law is a read-out of B2009's criterion.
+
 ## S306p Q0017 SETTLED RETURNED: THE MIRROR LOCK AS WRITTEN FAILS FOR THE FULL MAP (P-885) (2026-12-02)
 
 - **`queue/SETTLEMENTS.json`:** both banking seats found the card's mirror lock (I_6 = 11/90, vanishing at omega_+) false

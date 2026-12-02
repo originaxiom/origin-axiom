@@ -1,0 +1,29 @@
+{
+ "id": "B2025",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2017",
+  "B2009",
+  "B2004",
+  "B2011",
+  "B2005"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: every orbit of L, R and their inverses on every leaf at mod 81 and 243; B2009's criterion read on every orbit at mod 27 and 81",
+  "object": "where the six-move sum's halving holds up the 3-tower, and the order-6 character's part on each orbit's stabilizer",
+  "reach": "class",
+  "hypotheses": "exact for orbits of at most 1200 points; 1200 to 2400 and the left-out orbits at 243 in double precision; 63 orbits at 81 and 603 at 243 above 2400 points left out of the census; the criterion is a read-out on the orbits run, not a law; the (a) case off omega's orbit not derived"
+ },
+ "claim_one_line": "LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 never halve; read orbit by orbit, B2009's criterion sorts every orbit classified: clean halving exactly where the order-6 character is trivial on the stabilizer, the whole's form where it factors with psi of order 3 and C fixes points, none elsewhere; a cheap form without the group fails on the 8-point orbits; the reduction and the clean case are B2004's and B2009's, re-derived by main before it read them (disclosed)",
+ "weave_or_thread": "weave (every move acting together, nothing chosen)"
+}

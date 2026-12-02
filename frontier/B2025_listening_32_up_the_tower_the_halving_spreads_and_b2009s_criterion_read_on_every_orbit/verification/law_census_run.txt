@@ -1,0 +1,16 @@
+mod 27: (category, the character on the orbit) -> number of orbits:
+    ('a', 'fits, index 3'): 2
+    ("a'", 'fits, index 1'): 1
+    ('c', 'does not fit'): 51
+    ('c', 'fits, index 2'): 19
+    ('c', 'fits, index 3'): 3
+    ('c', 'fits, index 6'): 36
+    ('left out', ''): 6
+mod 81: (category, the character on the orbit) -> number of orbits:
+    ('a', 'fits, index 3'): 6
+    ("a'", 'fits, index 1'): 12
+    ('c', 'does not fit'): 200
+    ('c', 'fits, index 2'): 70
+    ('c', 'fits, index 3'): 36
+    ('c', 'fits, index 6'): 96
+    ('left out', ''): 69

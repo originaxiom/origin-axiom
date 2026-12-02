@@ -21712,3 +21712,10 @@ disagreement, quoting the reason, unless main has written its own decision first
 author or the auditor.
 
 0 of 19.
+
+## 2026-12-02 — Listening 32 (B2025)
+
+Up the tower of powers of 3 the halving does not fall silent. It holds on 3 orbits at 27, 18 at 81 and 87 at 243, and
+each level replays the one below at three times the scale. Which orbits halve, and in which form, is decided by the
+modular group's order-6 character read on each orbit: B2009's criterion, now read on every orbit. Main re-derived two
+earlier results before reading them; the arc says so.
