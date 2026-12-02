@@ -1,0 +1,8 @@
+DECISIVE: C1 LR: Smith(A - I) (1, 1), Smith(A + I) (1, 11); RL: Smith(A - I) (1, 1), Smith(A + I) (1, 11); fixed levels up to sign, N = 2..60: LR [5], RL [5], LRR [2, 3, 6]: False
+DECISIVE: C2 levels 2 to 7 under T and S with the covariant end: largest difference 9.3e-02; levels pairwise apart by at least 0.029: False
+  (information) separations, largest output difference: levels 5 and 3 0.16686, 5 and 7 0.05690
+DECISIVE: C3 the Serre chain at tau_0: D_{-1/2} R - DR 1.0e+00, D_{3/2} DR - D^2 R 1.4e+01 (relative); R . R 2.4e-42: False
+DECISIVE: C4 eps conj(Q_a) eps^T = Q_a exactly True; W- under the mirror and the swap, largest difference 1.8e-02: False
+  (information) W- against W+ at tau_0, level 5, largest output difference 0.06007
+DECISIVE: C5 2O's conjugation on span(Q_j, Q_i, Q_k): 2 real matrices True; commutant dimension 5: False
+CONTROL: plants caught {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C5': True}
