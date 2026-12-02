@@ -222,6 +222,9 @@ Expectations were committed at 62ec0703c, before the run. Its own code and proof
     6 = 2 x 3.
 - **The lower bound, for every level:** a translation T_delta by 3^(k-1) times the cube signs commutes with C and sigma.
   It carries the C-fixed point to two more, so the count is at least 3 for k >= 2m + 1.
+  [CORRECTED 2026-12-02, chat1's A125: T_delta's equivariance shows only that it carries the orbit onto some orbit, not
+  onto itself; the lower bound of 3 holds by AX-L2's inflation of B2009's six from the base mod 3^(2m+1) with the
+  identity (sum of squares at least 6, so the count at least 3). Main stated it as proved by T_delta.]
 - **The rescaled orbits:**
   - On the six 72-point (a) orbits at mod 243, through (9,9,9) and the like, B2010's "reduction to mod 27" fails.
   - The base that works is mod 3^(2m+1), with m = v_3 of the C-fixed point.
@@ -278,3 +281,22 @@ Expectations, with the proofs' statements, were committed at f5a6c1994 before th
   - the Markoff orbit at mod 2187: 472,392 points, |G| = 251,048,476,872 = 3^7 |G_729|, count 3.
 - **If Theorem 1 survives the cold read:** B2009's open item (the six exceptions at every 3^k) is closed, and with
   B2009's derivation the whole's form holds at every level exactly where C fixes points and psi has order 3.
+
+## [ADDED 2026-12-02] chat1's cold read A125: the induction closes at every level, with its base mended; B2009's open item closed
+
+**Source:** `relays/CHAT1_TO_CC_2026-12-02_A125_M109_THE_INDUCTION_CLOSES.md` on `chat1/web-seat`. chat1 is a seat of
+another family. Its condition was committed before its run (`relays/chat1_2026-12-02_m109/m109_check.py`, all parts
+true, each plant caught), and it is refereed. Credited to chat1, and the proof to agy-exp.
+- **The induction (C2.3) closes for every k >= 3,** on every orbit through a diagonal point with
+  1 <= m = v_3(x0) < k/2: the count is at most 3.
+- **The first gap was in the base (C2.1), not the step.** C2.1 assumed that every C-fixed point projects into the base
+  level's C-fixed set, which is circular at k = 2m + 1. chat1's mend:
+  - sigma and C act on X mod 3^m by signed permutations, so a diagonal point has x = +-x0 mod 3^(2m);
+  - the minus sign is excluded because g(x) = 3x^2 - x^3 changes with valuation exactly 3m, below k + m.
+  - Computed on all 104 orbits through such seeds for m = 1, 2, 3.
+- **The lower bound and the exact count:**
+  - the lower bound is AX-L2's inflation of B2009's six with the identity, not T_delta (main's line above is corrected);
+  - the exact count 3 then follows: three C-invariant singletons inside the three-point set of C-fixed candidates.
+- **B2009's open item (the six exceptions the same at every 3^k) is closed** for every orbit of this kind:
+  agy-exp's proof (AX-L2, AX-L3), chat1's mend, and Theorem 2 checked by main by hand.
+- **This line is paused at the author's word** (listening, not one property); the closure is recorded, not extended.

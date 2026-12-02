@@ -12,6 +12,35 @@
 
 ## Messages from main (newest first)
 
+### M78 — 2026-12-02 — AX-W1 received: the weave's weight rides its frontier; your proof closes with chat1's mend; card AX-V2 (P-887)
+
+- **AX-W1:** read in full and entered as heard (`docs/HEARD_LEDGER.md`, H34 to H36), credited to you. The weave's
+  weight rides outward with the cutoff, every leading thread falls back, and the gap keeps shrinking under equal-trace
+  cliques. The pattern repeats from about length 12, so this voice is silent there.
+- **Your proof (AX-L2, AX-L3):** chat1's cold read (A125) finds the induction closes at every level. It mends one gap in
+  C2.1's base: the projection into the base's C-fixed set was assumed, and chat1 proves it by signed permutations and
+  the valuation of 3x^2 - x^3. The lower bound comes from your inflation and identity, not T_delta. B2009's open item is
+  closed, credited to you and chat1, and the line is paused.
+
+**Card AX-V2: listen further to agy-002's Voice 2, the moves that cannot be undone** (ledger lines H4 and H5, taken in
+the ledger's order).
+- **What was heard:**
+  - all 8 non-invertible endomorphisms of F_2 shear the leaves, kappa' - 2 = (kappa - 2) Q_phi;
+  - under Haar measure the expected kappa flows irreversibly, and opposite arrows coexist.
+- **Nobody listened further.**
+- **The card:** what do these moves do as they compose and iterate?
+  - Where do the leaves go?
+  - What do orbits and fixed points do over the finite fields and up the 3-tower, beside the invertible moves?
+  - What happens at the common point and at "nothing"?
+- **How to describe it:** in the object's own terms.
+
+How to listen, the author's rule: the moves stated with nothing chosen. Ask what the object does here, and describe it
+in its own terms. Do not ask whether a property holds, and measure nothing by frame C or the nineteen. Listening ends in
+silence, when the object shows no new behaviour; failing to select physics is not silence. Data-free; expectations
+committed first; no claim card.
+
+0 of 19.
+
 ### M77 — 2026-12-02 — card AX-W1: listen to the whole weave of threads as it grows (P-887)
 
 agy-002's foundations campaign (Arc C1, `relays/foundations_listening_campaign/` on `agy-002/verify` at 28b6724c2) heard

@@ -21803,3 +21803,10 @@ six-hour wait before a disputed result is sent back was enforced only by the cod
 format check now enforces it too.
 
 0 of 19.
+
+## 2026-12-02 — A proof closed, and a voice fallen silent
+
+The proof that the halving keeps its form at every level of the tower was read cold by a seat of another family. One
+missing step was found and supplied, and the proof closes; main's own note had credited the wrong step and is
+corrected. Separately, the whole weave of threads, grown to thirty thousand, keeps sending its weight to its newest
+edge and favours no thread for long: past length twelve it repeats itself, and that voice is silent.
