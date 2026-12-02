@@ -1,0 +1,2 @@
+POST HOC (9,9,9) k=8: {'|O|': 52488, 'points over Fix_C(O_{k-1})': 27, 'sampled': 300, 'j undetermined': 0, 'acting as C^j on them': 300, 'with s C^-j moving a probe point': 0}; C2.3's pointwise claim holds on the sample: True; non-vacuous: False
+POST HOC (3,3,3) k=6: {'|O|': 52488, 'points over Fix_C(O_{k-1})': 27, 'sampled': 300, 'j undetermined': 0, 'acting as C^j on them': 300, 'with s C^-j moving a probe point': 38}; C2.3's pointwise claim holds on the sample: True; non-vacuous: True
