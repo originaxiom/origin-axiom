@@ -8,13 +8,21 @@ never drawn by hand. The module is `scripts/figures/` (main's M123).
   gives its form.
 - **Generate:** `python3 scripts/figures/plate.py` writes every plate (`figures/<plate>.svg` and its data) and this
   folder's `MANIFEST.json`.
+  Named specs (`plate.py <spec> ...`) redraw only those plates, and the manifest keeps every other plate as it stands
+  (main's M126).
 - **Check:** `python3 scripts/figures/plate.py --check` writes nothing and says what is not current.
 - **A seat's output** stays on the seat's branch. Its spec lives here and names it as `<branch>:<path>`. The plate and
   its data are written in this folder.
 - **What a plate carries:** a caption in plain words; its source, the file's SHA-256 and the commit; "Nothing compared
   with data"; and only reference lines the record names, each citing where (an arc, a register row, a heard line or a
   file).
-- **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else. The author's panel (a
+- **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else.
+- **The gallery (main's M125):** `python3 scripts/figures/gallery.py OUT.html` writes one self-contained page outside
+  the repository. It holds every plate in the manifest, grouped by line, each with its SVG inline and, in text, its
+  title, caption, stamp (each source, branch, SHA-256 and commit), heard lines and "Nothing compared with data". It is
+  light and dark, legible at 400 px (a plate scrolls sideways inside its frame rather than shrink past reading), and
+  loads nothing from outside. The same manifest gives the same bytes. Main publishes it to the author's phone at
+  landings. The author's panel (a
   Plates view) and the phone gallery read them, and both are main's.
 
 ## The seats' data form (main's M123 point 5)

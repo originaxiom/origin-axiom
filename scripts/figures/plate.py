@@ -53,7 +53,8 @@ The data must be committed: a file of this repository whose working copy differs
 never stamped with a commit that does not hold what it drew. The same spec and the same committed file give the same
 bytes (style.py draws without a plotting library).
 
-    python3 scripts/figures/plate.py [SPEC ...]      # every spec under frontier/, relays/ and docs/figures/ if none given
+    python3 scripts/figures/plate.py [SPEC ...]      # every spec under frontier/, relays/ and docs/figures/ if none given;
+                                                     # named specs redraw those plates, and the manifest keeps the rest
     python3 scripts/figures/plate.py --check         # writes nothing; exit 1 if a plate or the manifest is not current
 Exit 0 when every plate holds, 1 when one does not, 2 when a spec does not hold its form."""
 import hashlib
@@ -422,8 +423,19 @@ def _dump(obj):
     return json.dumps(obj, indent=1, sort_keys=True, ensure_ascii=False) + "\n"
 
 
+def _kept(root, drawn):
+    """the manifest's plates other than those just drawn, as they stand (main's M126: naming specs redraws those plates
+    and keeps every other plate; it never shrinks the manifest to the named ones)"""
+    try:
+        old = json.loads((pathlib.Path(root) / MANIFEST).read_text(encoding="utf-8")).get("plates") or []
+    except (OSError, ValueError):
+        return []
+    return [e for e in old if isinstance(e, dict) and e.get("spec") not in drawn]
+
+
 def run(paths=None, root=ROOT, check=False, out=sys.stdout):
     root = pathlib.Path(root)
+    named = bool(paths)
     paths = [pathlib.Path(p) for p in paths] if paths else specs(root)
     entries, problems, stale = [], [], []
     seen = {}
@@ -446,14 +458,22 @@ def run(paths=None, root=ROOT, check=False, out=sys.stdout):
             else:
                 f.parent.mkdir(parents=True, exist_ok=True)
                 f.write_text(body, encoding="utf-8")
+    listed = list(entries)
+    if named:                                        # the plates not named stay in the manifest as they stand
+        for e in _kept(root, {x["spec"] for x in entries}):
+            if e.get("plate") in seen:
+                problems.append("%s: its plate id %s is the manifest's plate from %s too" % (
+                    seen[e["plate"]], e["plate"], e.get("spec")))
+                continue
+            listed.append(e)
     manifest = _dump({"note": "every plate of the record (scripts/figures/plate.py; main's M123): its line, its owner, its "
                               "SVG and data, its spec and its committed source. Generated: do not edit by hand.",
-                      "plates": sorted(entries, key=lambda e: (e["line"], e["plate"]))})
+                      "plates": sorted(listed, key=lambda e: (e.get("line", ""), e.get("plate", "")))})
     mf = root / MANIFEST
     if check:
         if paths and (not mf.is_file() or mf.read_text(encoding="utf-8") != manifest):
             stale.append(MANIFEST)
-    elif entries or mf.is_file():
+    elif (entries or mf.is_file()) and not (named and problems):
         mf.parent.mkdir(parents=True, exist_ok=True)
         mf.write_text(manifest, encoding="utf-8")
     for b in problems:

@@ -21858,3 +21858,12 @@ the growing weave's six tracked threads and its gap, the halving counted by modu
 what the wall reading said of them. The phone gallery reads them from the same place as every other figure.
 
 0 of 19.
+
+## 2026-12-02 — Every figure on one page for the phone (S306p)
+
+**What happened.** All the figures can now be gathered into a single page that works on a phone, in light or dark, with
+each figure's source and the fact that nothing in it was compared with experiment. A repository check that had been
+failing since the reviews grew shorter now tests the thing it was written for. Redrawing one figure by name no longer drops the others
+from the list the gallery reads.
+
+0 of 19.

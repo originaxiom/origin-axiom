@@ -1,5 +1,29 @@
 # Changelog
 
+## S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)
+
+- **`scripts/figures/gallery.py`:** one self-contained HTML page from `docs/figures/MANIFEST.json`, written outside the
+  repository to the path given, for main to publish to the author's phone at landings.
+  - **What it holds:** every plate, grouped by line, with its SVG inline. In text: the title, the caption, the stamp
+    (each source, branch, SHA-256 and commit; a plate of several files names each), the heard lines and "Nothing
+    compared with data".
+  - **Its form:** light and dark, legible at 400 px, nothing loaded from outside.
+  - **Same in, same out:** the same manifest gives the same bytes; there is no date in it.
+  - **It refuses** a plate whose SVG or data is missing, and a path inside the repository.
+- **`tests/test_b844_review_gate.py` mended:** its first test required the last five review blocks to hold four items
+  or more each. That is a fact about the reviews, not the gate. Reviews 92 to 95 hold 1 to 3, which the gate reads
+  whole, so the test failed on main's head.
+  - It now builds a register with a wrapped item before an open one. The gate must see the open one and fail, and pass
+    once it is resolved.
+  - Under the old contiguous-run reading, the test fails.
+- **M126, `plate.py` with named specs:** it redraws those plates, and the manifest keeps every other plate as it stands.
+  It had been rewritten with the named plates alone.
+  - A named plate refused, or one whose id is another plate's, leaves the manifest as it was.
+  - With no names, the manifest is rebuilt from every spec on disk, as before.
+- **Tests:** `tests/test_figures_gallery_m125.py` (four) and `tests/test_figures_named_m126.py` (two). On main's head
+  the script is missing and the named run drops plates, so all fail. Each of 15 changes to the gallery's rules and 5
+  to the manifest's fails a test.
+
 ## S306p M124 LANDED (THE HAND-DRAWN PLATES AS SPECS); SM3'S BANKING LANE WATCHED (P-885, P-887) (2026-12-02)
 
 - **M124 (the builder's patch, applied):** four plates drawn by the module from committed outputs: the weave's frontier

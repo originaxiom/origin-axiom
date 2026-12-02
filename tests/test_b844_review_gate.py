@@ -15,15 +15,28 @@ _S.loader.exec_module(g)
 REV = ROOT / "docs" / "progress" / "REVIEWS.md"
 
 
-def test_the_gate_sees_whole_blocks_not_just_the_first_run():
-    """The defect: multi-line items truncated the block. Blocks must now be many items each."""
-    t = REV.read_text(encoding="utf-8")
-    parts = re.split(r"### Action items \(Review [^)]+\)\n", t)
-    blocks = [p.split("\n## ")[0].split("anchor-commit")[0] for p in parts[1:]]
-    recent = blocks[-5:]
-    counts = [len(re.findall(r"^- \[", b, re.M)) for b in recent]
-    assert all(c >= 4 for c in counts), (
-        f"recent blocks parse to {counts} items -- the old regex saw 1 each, which is the bug")
+def test_the_gate_sees_whole_blocks_not_just_the_first_run(tmp_path, monkeypatch):
+    """The defect: a wrapped item truncated the block, so an open item after it was never seen.
+
+    On a register built here: a superseded block whose first item wraps onto a continuation line, with an open item
+    after it. The old contiguous-run reading stopped at the wrap and saw one item, none open; the gate must see the open
+    one and fail, and pass once it is resolved. [Mended 2026-12-02, main's M125 point 2: this test used to require the
+    record's last five blocks to hold four items or more each. That is a fact about the reviews, not the gate: Reviews
+    92 to 95 hold 1 to 3 items, the gate reads them whole, and the test failed on main's head.]"""
+    reg = tmp_path / "docs" / "progress"
+    reg.mkdir(parents=True)
+    text = ("## Review 1\n\n### Action items (Review 1)\n"
+            "- [x] R1-1: an item long enough that it wraps\n  onto a continuation line (owner: cc)\n"
+            "- [x] R1-2: a second item\n  wrapped too\n"
+            "- [ ] R1-3: still open, after two wrapped items\n\n"
+            "## Review 2\n\n### Action items (Review 2)\n- [ ] R2-1: the live block's item\n")
+    (reg / "REVIEWS.md").write_text(text, encoding="utf-8")
+    monkeypatch.setattr(g, "ROOT", str(tmp_path))
+    ok, msg = g.gate_review_actions()
+    assert not ok and "1 open item(s) in a superseded review's block" in msg, msg
+    (reg / "REVIEWS.md").write_text(text.replace("- [ ] R1-3", "- [x] R1-3"), encoding="utf-8")
+    ok, msg = g.gate_review_actions()
+    assert ok and "1 open in the latest block" in msg, msg
 
 
 def test_the_gate_passes_and_can_still_fail():
