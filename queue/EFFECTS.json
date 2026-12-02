@@ -46,7 +46,7 @@
   },
   "fam2-v1-unset-01": {
    "banked": {
-    "conditions": 1,
+    "conditions": 2,
     "supports": 2
    },
    "bear_on_a_joint_or_row": 6,
@@ -73,7 +73,7 @@
   },
   "fam3-v1-high-02": {
    "banked": {
-    "conditions": 10,
+    "conditions": 11,
     "refutes": 1,
     "supports": 1
    },
@@ -105,7 +105,7 @@
  "total": {
   "banked": {
    "adds": 5,
-   "conditions": 40,
+   "conditions": 42,
    "refutes": 1,
    "supports": 6
   },
