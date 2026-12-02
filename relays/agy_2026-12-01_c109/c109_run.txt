@@ -1,0 +1,4 @@
+DECISIVE: E1_SPINOR_FLUX zero_mults=[8, 0, 0, 0] domain_dims=[64, 0, 0, 0] idx_widths=[8, 0, 0, 0] gaps=['0', '1/10', '1/20', '1/20'] gap_mults=[8, 12, 6, 6]
+DECISIVE: E2_VARIATIONAL_GAUSS even_zeros=[12, 8] hess360_null=[12, 8] coercive=[348, 352] pos_gaps=['1/5', '1/10'] gauss_cons=True neutral_both_stat=True lifted4_joint_only=True
+DECISIVE: E3_TRANSPORTED_SCHUR flat_O27_mu0=948519/620512 flat_skew_zero=True curved_Q216_skew_ratio=81352950437731118226128/1977993448647072314681363 curved_skew_law=True curved_sv_equal=True
+DECISIVE: E4_SCRAMBLING_AND_CONTROLS haar_triples=12 scram_ok=True controls=6/6
