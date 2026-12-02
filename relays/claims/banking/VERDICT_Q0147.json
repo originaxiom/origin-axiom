@@ -1,0 +1,21 @@
+{
+  "card": "Q0147",
+  "card_commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's conclusion rests on a term it does not define, and its numbers on the producer's frozen certificate. The effect ends in 'net unconditional joint reduction is 0', and a joint, its count and its reduction are not defined on the card. The Kahler Gramian K_L, the conformal factors and the Bargmann invariant B(s) are taken from frozen_cusp_kahler_cert.json on the producer's branch, which a banking seat does not read (K2). The card states the method, but not every input (for example, the polar quadrature's nodes). What main's code lets me recompute reproduces. I used B1667's uniformisation and B1838's geometry, written in beside my script: - c* = 0.6906751175680 at tau_c = 2 i sqrt(3), within 1e-9. - Disclosed: on Re tau = 0 itself, B1667's continuation stops at a spurious c = 0.68861, whose traces miss Markoff's relation by 6.7e-4, as with the stuck c of my Q0118. The card's c* is the limit from Re tau > 0: Re c at Re tau = 0.0025, stable below 1e-6 over 0.01, 0.005 and 0.0025. - At that c, the Fricke traces are the card's (2.13324570636, 5.74908397765, 6.13210435542) within 1e-8, and satisfy x^2 + y^2 + z^2 = xyz within 1e-10. - L_2 = 2.3137988, the card's, within 1e-6. - The area 2 pi holds for any complete once-punctured torus. Fix: define a joint and what reducing one means. Commit the certificate's inputs to main or derive them on the card, so that K_L and B(s) can be rebuilt. State that c* is the limit from Re tau > 0.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0147_cusp.py",
+    "sha256": "d9ac973617f0f4b1",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0147_cusp.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0147_cusp.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "7b3b23774a46b635"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
