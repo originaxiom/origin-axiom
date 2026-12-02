@@ -1,0 +1,10 @@
+option (b): 576 evaluations of F-bar; the area's normalisation (3/pi) x measure of the domain = 1 checked: True
+W-|a: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: True (7 of 7)
+W-|b: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: False (4 of 7)
+W+|a: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: True (7 of 7)
+W+|b: against BIG_RUN_VALUES_v2 the largest ratio is below 1: True (entries below 1: 7 of 7); against B1932's file: False (6 of 7)
+information, W-|b: my d ln against v2 [-0.0002, 0.0002, -0.002, -0.0015, -0.0029, 0.0016, -0.0039]; my relative errors [0.0051, 0.0003, 0.0002, 0.0002, 0.0015, 0.0018, 0.0023] (below 6 [0.0051, 0.0003, 0.0002, 0.0002, 0.0015, 0.0018, 0.0023], above 6 [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], the end [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]); ratios against B1932's file [0.01, 0.01, 0.12, 0.09, 2.29, 1.18, 2.99]
+information, W+|b: my d ln against v2 [-0.0012, -0.002, -0.0018, -0.002, -0.0018, -0.0012, 0.0013]; my relative errors [0.002, 0.0012, 0.0006, 0.0008, 0.0007, 0.0018, 0.002] (below 6 [0.002, 0.0012, 0.0006, 0.0008, 0.0001, 0.0018, 0.002], above 6 [0.0, 0.0, 0.0, 0.0, 0.0007, 0.0, 0.0], the end [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0001]); ratios against B1932's file [0.07, 0.12, 0.11, 0.12, 0.6, 0.25, 1.77]
+DECISIVE: my four options agree with BIG_RUN_VALUES_v2.json under B1937's tolerance on 28 of 28 entries: True
+DECISIVE: B1932's BIG_RUN_VALUES.json agrees on the move-count options W-|a and W+|a: True, and exceeds the tolerance on both area options W-|b and W+|b: True
+RESULT: ACCEPT: both claims reproduce
