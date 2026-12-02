@@ -89,7 +89,7 @@
   },
   "fam3-v1-high-03": {
    "banked": {
-    "conditions": 8,
+    "conditions": 9,
     "supports": 1
    },
    "bear_on_a_joint_or_row": 32,
@@ -105,7 +105,7 @@
  "total": {
   "banked": {
    "adds": 5,
-   "conditions": 44,
+   "conditions": 45,
    "refutes": 1,
    "supports": 6
   },
