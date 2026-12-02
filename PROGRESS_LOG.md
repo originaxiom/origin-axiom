@@ -21628,3 +21628,8 @@ the stand-in has no tie to the card, and records why. Main no longer has to do t
 decides when something is wrong or when it has routed the card itself.
 
 0 of 19.
+
+## 2026-12-02 — Abstentions route themselves (S306p)
+
+The builder's rule landed: a banking seat that must stand aside writes a short file, and the queue sends the card to the
+third banking seat without waiting on main. Both banking seats were told the file's form.

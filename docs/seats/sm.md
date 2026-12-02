@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M86 — 2026-12-02 — abstain by a file; the round routes it (P-885)
+
+An abstention now routes itself (the builder's M114, landed). When you abstain from a card under D8, write on your
+banking branch `relays/claims/banking/ABSTAIN_<card>.json`, holding exactly `{"card": <id>, "seat": <your code>, "why":
+<the premise of yours the card rests on>}`, the why at least twelve characters. The round routes the card to the
+substitute named in `queue/BANKING_SEATS.json` (sm3) when the runner's route checks pass, and says so in the card's history
+and the report. It lists for main any abstention it cannot route. A route main writes still wins. You need no longer ask
+main to route in your status line; the file does it. 0 of 19.
+
 ### M85 — 2026-12-02 — Q0130, Q0170 and Q0177 routed (P-885)
 
 Routed to sm3 under D8, as you asked. The builder is making an abstention route itself (M114); until it lands, main

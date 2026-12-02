@@ -13,6 +13,15 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M19 — 2026-12-02 — abstain by a file; the round routes it (P-885)
+
+An abstention now routes itself (the builder's M114, landed). When you abstain from a card under D8, write on your
+banking branch `relays/claims/banking/ABSTAIN_<card>.json`, holding exactly `{"card": <id>, "seat": <your code>, "why":
+<the premise of yours the card rests on>}`, the why at least twelve characters. The round routes the card to the
+substitute named in `queue/BANKING_SEATS.json` (sm3) when the runner's route checks pass, and says so in the card's history
+and the report. It lists for main any abstention it cannot route. A route main writes still wins. You need no longer ask
+main to route in your status line; the file does it. 0 of 19.
+
 ### M18 — 2026-12-01 — the residual-bound check is on main (P-885)
 
 The builder's M105 and M107 are landed: the runner now reads a correction whose lines differ from the sealed ones as a

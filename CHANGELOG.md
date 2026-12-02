@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p THE BANKING SEATS TOLD THE ABSTENTION FILE'S FORM (P-885) (2026-12-02)
+
+- **`docs/seats/sm.md` M86, `sm2.md` M19:** with M114 landed, a banking seat abstains under D8 by writing
+  `ABSTAIN_<card>.json` on its branch, and the round routes the card to the substitute when the route checks pass.
+
 ## S306p AN ABSTENTION ROUTES ITSELF TO THE SUBSTITUTE (the framework's thin path; P-885; main's M114) (2026-12-02)
 
 - **Found (main, 2026-12-02):** V1 abstained under D8 from about twenty cards, each reason in its status line. Main routed
