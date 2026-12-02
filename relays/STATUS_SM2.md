@@ -434,3 +434,4 @@ Round of 06:19Z: seven cards for me as V2; expectations committed for all seven.
 - Q0130: ACCEPT, sealed. With the card's theta triplet, SM-C23's worst deviation is 1.6188e-53 (the card says 1.61e-53).
   SM-C24's 240 converging pairs and its 12 classes reproduce. Both faults of the first run were in my evaluation.
 - M19 read: an abstention under D8 is now filed as relays/claims/banking/ABSTAIN_<card>.json; none is pending.
+- Q0178's seals both sighted; its verdict (RETURN) opened.
