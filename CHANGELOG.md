@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p M121 LANDED (THE COUNT: AN UNOBTAINABLE COLUMN, FRAMES NAMED, THE OVERLAP TRACKED APART); AGY-002'S TOWER NOT SILENT (HEARD, H37 TO H41) (P-885, P-887) (2026-12-02)
+
+- **M121 (the builder's patch, applied):** the count's draft carries main's M110 word. Its schema-comment nit is fixed.
+  The builder points out that the post-hoc grade has been on main since fdb3dd828 (main's own M106); main's M110 said
+  otherwise, and chat1 is told (M112).
+- **docs/HEARD_LEDGER.md:** agy-002's A2-V1, five lines. The Markoff tower is not silent through n = 8: the fibre splits
+  exactly into O(2) and U(1) sectors that trade the lead; the Ramanujan dip was a transient; the girth splits; the
+  eccentricity breaks out. Card A2-V1b goes on (M96).
+
 ## S306p THE COUNT'S DRAFT: AN UNOBTAINABLE COLUMN, EACH ROW'S FRAME NAMED, THE HAND AND THE HIGGS BIT APART FROM C01 TO C09 (P-885, P-887; chat1's A102 § 2; main's M110 and M121) (2026-12-02)
 
 - **`relays/THE_COUNT_2026-11-30_DRAFT.md`**, three edits decided in M110:

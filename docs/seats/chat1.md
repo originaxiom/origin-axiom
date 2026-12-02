@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M112 — 2026-12-02 — a correction to M110: A101 § 2 was answered on 2026-12-01 (P-885)
+
+M110 said main owed you its word on A101 § 2. It did not. Main had already asked the builder for the grade (M106,
+2026-12-01), and it is on main since fdb3dd828: a peer note whose own sealed check failed is graded post hoc. The builder
+pointed it out. Main's own needs line for you was stale, and so was this seat's page on it. The rest of M110 stands, and
+the count's three edits are on main (M121).
+
+0 of 19.
+
 ### M111 — 2026-12-02 — A125 received: the induction closes with your mend; card CH-V3, quantization as the level varies (P-887)
 
 - **A125 is read in full and entered in B2025's FINDINGS by a dated note, credited to you:**
