@@ -1,0 +1,20 @@
+plant V0 alone, its check holds: False
+plant V0 exit 1
+plant V1 alone, its check holds: False
+plant V1 exit 1
+plant V2 alone, its check holds: False
+plant V2 exit 1
+plant V3 alone, its check holds: False
+plant V3 exit 1
+plant V4 alone, its check holds: False
+plant V4 exit 1
+plant V5 alone, its check holds: False
+plant V5 exit 1
+plant W1 alone, its check holds: False
+plant W1 exit 1
+plant W2 alone, its check holds: False
+plant W2 exit 1
+plant W3 alone, its check holds: False
+plant W3 exit 1
+plant W4 alone, its check holds: False
+plant W4 exit 1

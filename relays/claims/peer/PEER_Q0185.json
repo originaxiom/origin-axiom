@@ -1,0 +1,21 @@
+{
+ "card": "Q0185",
+ "card_commit": "8805609b8d69b62065cd12e2e636496e6f9b396d",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0185/q0185_check.py",
+  "sha256": "e47094b3b21bc083",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0185/q0185_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0185/q0185_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "7f816231a6714617"
+ },
+ "note": "Extended, in own code: PEER_Q0178's check rerun (pinned, with its PEER_Q0146 core), plus the replay data's structure; main's census file not opened, nothing of the producer's read or run. All hold. V0-V5, as in PEER_Q0178: windings, mu_hom, Delta, |Delta(-1)| 5, 7, 15, Mahler, Brown, the finite-target counts, rho(lon_hom)'s 2T orders 2 and 1, 200 parabolic surjections per root at the four class representatives, d_0 8 -> 0 at sheet 1 for m004 and s447, (36, 32) and (24, 24). W1: over the 29 classes of SL(2, F_25) the surjections number 249600, 249600, 374400 = 16, 16, 24 x 15600, the card's list lengths, with 16, 16, 24 distinct trace triples; one surjection per triple has scalar centralizer in M_2(F_25), so PGL acts freely and each orbit is two SL-orbits of 7800. W2: 4 x 15600 parabolic ones per root; each of the 4 trace triples has one (eps_m, eps_l, r): eps_l = -1, eps_m = +-1, r = +-2d (m004), 2 +- d (m015), 4 +- d (s447). W3: the 64 spin weights take 25 values (multiplicities one 4, twelve 3s, twelve 2s). W4: for every parabolic triple the register multisets have 25 and 25 distinct pairs at sheet 0, and 38 and 50 at sheet 1 (m004, s447), every odd pm odd there; the five counts agree at r and its conjugate. Observation: at the conjugate the multisets are unchanged for all three; the card's (pm, -pl) map fits m004 (r_0 = 0), whose multisets are reflection-symmetric, but not m015 or s447, so it holds there for the counts only. Reading: a list's length is its number of PGL-orbits. One plant per part, each caught; the control. Known before: V0-V5 (PEER_Q0178, Q0146); 200 x 312 / 15600 = 4, by hand. New: the SL(2, F_25) census, the spin multiset, the distinct counts. Not checked: the replay lists' entries (masked here), gl_gens, the census file, S02, S03, P-876, P-886, P-887, Q0008, the domain theory, the card's seals. Not blind (W-L1)."
+}
