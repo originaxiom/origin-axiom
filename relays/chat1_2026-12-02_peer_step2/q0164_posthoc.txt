@@ -1,0 +1,8 @@
+level 2 (3 points): under T 6.6e-02, under S 4.2e-41
+level 3 (8 points): under T 3.7e-02, under S 5.9e-41
+level 4 (15 points): under T 9.3e-02, under S 2.3e-41
+level 5 (24 points): under T 5.1e-02, under S 3.4e-41
+level 6 (35 points): under T 9.5e-03, under S 2.9e-41
+level 7 (48 points): under T 2.5e-02, under S 1.7e-41
+D_{-1/2} R / DR with the card's R: (2.0 - 6.19985151924e-42j), (2.0 + 4.26701054096e-43j), (2.0 + 2.31852135319e-41j)
+D_{-1/2} R / DR with B1691's R (the card's / 2): (1.0 - 3.09992575962e-42j), (1.0 + 2.13350527048e-43j), (1.0 + 1.1592606766e-41j)
