@@ -1,0 +1,21 @@
+{
+  "card": "Q0169",
+  "card_commit": "af8b13560dbd1a76246f7b6a8144a7507f8510b8",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the card's census with S03 reproduces. It is my own Q0168 census code on main's frozen inputs (data/census/row1/ at ccccefbf4), with 'orientable' and S03 applied in place of 'a knot complement in S^3', which stays only where an ordering builds it in. - How I got H_1, without the producer's SnapPy file: for C5 members, from the presentations in main's frozen c5.json (the Smith normal form of the abelianised relators); for knot complements outside C5, Z; for torus bundles, Z + coker(A - I). - K1 holds: my presentation H_1, my coker(A - I) and the frozen bundles.json h1 agree. - K2 holds: S03 on the hyperbolic bundles selects exactly m004's and m000's classes. - m004 is first and alone on D1, D2, D5, M1, M2, M3 and M5. On D1 and D2, 'orientable' alone does it. M4 and M8 are moot, since every member there is a knot complement. - It is not first and alone on M6: m202 and m203 (two cusps, torsion-free H_1, |d_K| = 3) tie with it. D3 and M7 stay unrescued. - D4 is undecided by the card's rule: alone with both literature surfaces dropped, not with both kept. - Not checked: the post hoc reading of D4 (the four-punctured sphere's mapping torus as m203, by SnapPy) and the amphicheirality reading. Both are information on the card, not its claim. - The control reads m003's H_1 as torsion-free: K1 fails, and the outcomes move.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0169_s03.py",
+    "sha256": "7deb76090b9bd7b2",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0169_s03.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0169_s03.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "9632a2ae873b9114"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
