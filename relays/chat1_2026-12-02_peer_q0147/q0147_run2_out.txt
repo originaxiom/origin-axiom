@@ -1,0 +1,7 @@
+  (information) wp(z) - 1/z^2 at z = 1e-8: 1.78e-15
+  (information) wp'^2 - (4 wp^3 - g2 wp - g3) at 0.3 + 0.7i: 1.56e-28
+DECISIVE: P1 at c_star: max |Im tr| 1.5e-17; max relative difference from the card's |traces| 1.5e-18; Markoff residual 3.8e-29; at c_star +- 1e-6, max |Im tr| 1.3e-05 and 1.3e-05: True
+  (information) det M_A - 1 = 2.0e-31, det M_B - 1 = 8.9e-31
+  (information) the invariant form: null singular value ratio 3.1e-20, det (-0.12954 - 2.1814e-68j)
+DECISIVE: P2 the nine conformal factors against the card's: max relative difference 6.2e-15: True
+DECISIVE: P3 cond(K_L) 2.092352908; ||[K_L, J_3]||_F 0.968375551; B(+1) 0.000203839384217 (the card's 0.000203839384); |B(+1) + B(-1)| 4.6e-22; |B(0)| 1.8e-65; |B_even| 5.1e-23: False

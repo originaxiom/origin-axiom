@@ -53,7 +53,8 @@ RUN 2 (after run 1, before its run): run 1 integrated Lame's equation with mpmat
 after about 15 minutes, having printed only the two information lines, as too slow for main's 30-minute limit. Run 2
 integrates by Taylor series in steps: wp's coefficients at each centre from wp'' = 6 wp^2 - g2/2 (wp and wp' from theta
 functions), the solutions' from the equation, order 80, each step within 0.3 of the distance to the nearest pole.
-Nothing else changes; the condition stands as written.
+Nothing else changes; the condition stands as written. RUN 3 (after run 2, before its run): run 2 stopped at P4 on an
+unpacking error (H_1, H_2 taken from the three pencils of a mirror value); fixed in that one line. Nothing else changes.
 
 PLANTS (--control: all at once; --plant P#: one alone; exit 1 if caught): P1 c_star + 1e-6 used as c_star; P2 the
 invariant form replaced by a non-invariant one (H + 0.01 I); P3 K_L's k12 sign flipped; P4 the discriminant of H_1
@@ -330,7 +331,7 @@ def main():
                                     float(abs(B0)), float(abs(Be)), res["P3"]))
     worst4 = 0
     for s, Bv, e1v, e2v in ((1, Bp, ev1p, ev2p), (-1, Bm, ev1m, ev2m)):
-        H1, H2 = Hs[s]
+        H1, H2 = Hs[s][0], Hs[s][1]
         C = 1j * (H1 * H2 - H2 * H1)
         d1 = disc(e1v) / (2 if "P4" in PLANT else 1)
         rhs = mp.re(mp.det(C)) ** 2 / (4 * d1 * disc(e2v))
