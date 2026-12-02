@@ -1,0 +1,6 @@
+=== AGY-W2 DISJOINT COUNTERCHECK ===
+Verdict: PASS (discrepancies: 0)
+PSL(2, Z) reduced-form cycles (T <= 200): 4186
+PGL(2, Z) det=-1 reduced-form cycles (t <= 50): 184 (non-palindromic: 80)
+Mayer N=28 ratio checks: [{'s': 3, 'even_T200_neg_log10_err': 6, 'odd_T200_neg_log10_err': 6, 'ratio_t50_neg_log10_err': 8}, {'s': 4, 'even_T200_neg_log10_err': 8, 'odd_T200_neg_log10_err': 8, 'ratio_t50_neg_log10_err': 9}]
+FreeGroup relator bundles verified (2T & 2O): 178

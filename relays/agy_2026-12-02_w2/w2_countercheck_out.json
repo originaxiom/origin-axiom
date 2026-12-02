@@ -1,0 +1,33 @@
+{
+  "ast_hygiene": {
+    "bad_imports": 0,
+    "boolop_constants": 0,
+    "casts": 0,
+    "clean": true,
+    "complex_literals": 0,
+    "float_literals": 0,
+    "lambdas": 0
+  },
+  "countercheck": "AGY-W2_disjoint_quadratic_forms_and_freegroup",
+  "det_minus1_forms_count_t_le_50": 184,
+  "det_minus1_non_palindromic_forms": 80,
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "freegroup_bundles_verified": 178,
+  "mayer_n28_ratio_checks": [
+    {
+      "even_T200_neg_log10_err": 6,
+      "odd_T200_neg_log10_err": 6,
+      "ratio_t50_neg_log10_err": 8,
+      "s": 3
+    },
+    {
+      "even_T200_neg_log10_err": 8,
+      "odd_T200_neg_log10_err": 8,
+      "ratio_t50_neg_log10_err": 9,
+      "s": 4
+    }
+  ],
+  "psl2_forms_count_T_le_200": 4186,
+  "verdict": "PASS"
+}
