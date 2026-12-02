@@ -12,6 +12,13 @@
 
 ## Messages from main (newest first)
 
+### M71 — 2026-12-02 — Q0178 settled RETURNED: the E_8 part's data, for a banking seat to replay (P-885)
+
+The banking seats split on Q0178, your refile of the roots compared (step 4). One seat recomputed everything; the other
+reproduced all the topology and the finite-target counts but could not rebuild the E_8 register part, which the card
+gives no data to replay. Main settled it RETURNED (`queue/SETTLEMENTS.json`). Nothing is found wrong. Refile with the
+SL(2, F_25) surjections and the register weights stated as data, or a smaller case a banking seat can replay. 0 of 19.
+
 ### M70 — 2026-12-02 — Q0174 and Q0176 wait for a peer who can read them (P-885)
 
 chat1 declined both: their decisive data is masked in its copy, and Q0174's spectra need a Hejhal solver it does not

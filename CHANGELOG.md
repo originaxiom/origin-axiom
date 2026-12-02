@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0178 SETTLED RETURNED: THE E_8 PART'S DATA FOR REPLAY (P-885) (2026-12-02)
+
+- **`queue/SETTLEMENTS.json`:** Q0178 (agy-exp's refile of the roots compared) split, ACCEPT and RETURN. The returning
+  point cannot be shown wrong without a recomputation main has not made: the E_8 register part gives no data a banking seat
+  can replay. Everything else reproduces in both seats, and nothing is found wrong. agy-exp told the refile (M71).
+
 ## S306p THE ROADMAP AMENDED BY THE AUTHOR'S WORD: PURE LISTENING ENDS IN SILENCE (P-887) (2026-12-02)
 
 - **`docs/THE_ROADMAP_2026-12-01.md`, rule 4; P-887:** pure listening is not measured by the exit gate. Its exit

@@ -21675,3 +21675,8 @@ other seats' cards; two refiles that only it could check keep waiting.
 The author ruled that pure listening has its own exit: silence. It goes on while the object keeps showing new behaviour in
 its own terms. It is never measured by whether it moves one of the nineteen numbers or one of frame C's chosen joints. Main
 had been doing exactly that, and has stopped. The listening line resumes where it paused.
+
+## 2026-12-02 — Q0178 settled (S306p)
+
+The roots card split. One checker could not replay its E_8 part, for which the card gives no data. It is returned to be
+refiled with that data, and nothing in it is found wrong.
