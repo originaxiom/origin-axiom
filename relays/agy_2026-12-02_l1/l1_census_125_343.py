@@ -364,33 +364,64 @@ def classify_num_b2017_with_modp_crosscheck(data: dict) -> tuple:
     return cat_num, div_both_primes
 
 
+def _perm_order(perm_list: list) -> int:
+    seen = [0] * len(perm_list)
+    ord_val = 1
+    for i in range(len(perm_list)):
+        if not seen[i]:
+            ln = 0
+            cur = i
+            while not seen[cur]:
+                seen[cur] = 1
+                cur = perm_list[cur]
+                ln += 1
+            # lcm(ord_val, ln):
+            a_g, b_g = ord_val, ln
+            while b_g:
+                a_g, b_g = b_g, a_g % b_g
+            ord_val = (ord_val // a_g) * ln
+    return ord_val
+
+
 def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple) -> dict:
-    """Exact B2025 law_census.py check: whether rho (C -> E(3), sigma -> -1) factors through G, and |im(psi)|."""
+    """Exact B2025 check: whether rho (C -> E(3), sigma -> -1) factors through G, and |im(psi)|."""
     idx = {pt: i for i, pt in enumerate(pts)}
     n_pts = len(pts)
     try:
         pc = [idx[(b, c, a)] for (a, b, c) in pts]
         ps = [idx[(b, a, (a * b - c) % n_mod)] for (a, b, c) in pts]
+        pl = [idx[(a, c, (a * c - b) % n_mod)] for (a, b, c) in pts]
+        pr = [idx[(c, b, (b * c - a) % n_mod)] for (a, b, c) in pts]
     except KeyError:
-        return {"closed": 0, "factors": 0, "h_over_g": 0, "psi_order": 0, "label": "not closed under C and sigma"}
+        return {"closed": 0, "factors": 0, "psi_order": 0, "label": "not closed under C and sigma"}
 
-    # Fast exact pre-check: on O x Z/6Z, compute the H-orbit of (v0, 0).
-    # Note: K_H = ker(H -> G) <= {id} x Z/6Z acts semiregularly on fibers, and H.(v0, 0) intersect ({v0} x Z/6Z)
-    # has size m_fiber = |K_H . im(psi)|. Still, to know |H| / |G| = |K_H| unconditionally, run PermutationGroup!
+    # Exact algebraic kernel witness: L = sigma C^(-1) has hat_L(i, j) = (p_L(i), (j + 1) mod 6),
+    # so hat_L^(ord(p_L)) = (id_O, ord(p_L) mod 6) in ker(H -> G). If ord(p_L) % 6 != 0 (or ord(p_R) % 6 != 0),
+    # ker(H -> G) is strictly non-trivial, proving |H| > |G| directly in O(|O|) time:
+    ord_l = _perm_order(pl)
+    ord_r = _perm_order(pr)
+    if (ord_l % 6) != 0 or (ord_r % 6) != 0:
+        return {
+            "closed": 1,
+            "factors": 0,
+            "ord_L": ord_l,
+            "ord_R": ord_r,
+            "psi_order": 0,
+            "label": "does not factor",
+        }
+
     g_grp = PermutationGroup([Permutation(pc), Permutation(ps)])
     hc = [6 * pc[i] + (j + 2) % 6 for i in range(n_pts) for j in range(6)]
     hs = [6 * ps[i] + (j + 3) % 6 for i in range(n_pts) for j in range(6)]
     h_grp = PermutationGroup([Permutation(hc), Permutation(hs)])
     g_ord = int(g_grp.order())
     h_ord = int(h_grp.order())
-    ratio = h_ord // g_ord
     if g_ord != h_ord:
         return {
             "closed": 1,
             "factors": 0,
             "g_order": g_ord,
             "h_order": h_ord,
-            "h_over_g": ratio,
             "psi_order": 0,
             "label": "does not factor",
         }
@@ -400,7 +431,6 @@ def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple) -> dict:
         "factors": 1,
         "g_order": g_ord,
         "h_order": h_ord,
-        "h_over_g": 1,
         "psi_order": int(psi_ord),
         "label": f"factors, psi order {psi_ord}",
     }
@@ -432,8 +462,9 @@ def run_level_census(n_mod: int, t0: int) -> dict:
 
         if sz <= 1200:
             cat = classify_exact_b2017(sdata)
-            rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min)
-            law_tally[f"{cat} | {rho_info['label']}"] += 1
+            if n_mod != 27 or cat in ("a", "a'", "b"):
+                rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min)
+                law_tally[f"{cat} | {rho_info['label']}"] += 1
         else:
             cat, div_p = classify_num_b2017_with_modp_crosscheck(sdata)
             if (cat in ("a (num)", "a' (num)", "b (num)")) != (div_p == 1):
