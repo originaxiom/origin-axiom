@@ -1,0 +1,50 @@
+B1 O_27 (3, 3, 3): dim 432, H_0 144, H_1 144; H_1 rational True; neutral surplus {'x': 2, 'x + (-6)': 1, 'x + 6': 1, 'x + (-4)': 1, 'x + 4': 1, 'x + (-2)': 1, 'x + 2': 1}, charged surplus {'x^2 + 2*x + (-12)': 2, 'x^2 + (-2)*x + (-12)': 2}; Delta_2,4,6 [0, 1152, 62208]
+B1 O_27 (3, 3, 12): dim 432, H_0 144, H_1 144; H_1 rational True; neutral surplus {'x': 2, 'x + (-6)': 1, 'x + 6': 1, 'x + (-4)': 1, 'x + 4': 1, 'x + (-2)': 1, 'x + 2': 1}, charged surplus {'x^2 + 2*x + (-12)': 2, 'x^2 + (-2)*x + (-12)': 2}; Delta_2,4,6 [0, 1152, 62208]
+B1 O_27 (3, 3, 15): dim 432, H_0 144, H_1 144; H_1 rational True; neutral surplus {}, charged surplus {}; Delta_2,4,6 [0, 0, 0]
+B1 Level30 O_27 (3, 3, 3): dim 1296, H_0 432, H_1 432; H_1 rational True; neutral surplus {}, charged surplus {}; Delta_2,4,6 [0, 0, 0]
+B1 Q_6 : dim 36, H_0 12, H_1 12; H_1 rational True; neutral surplus {'x': 2, 'x + (-6)': 1, 'x + 6': 1, 'x + (-2)': 1, 'x + 2': 1, 'x + (-4)': 1, 'x + 4': 1}, charged surplus {'x^2 + 2*x + (-12)': 2, 'x^2 + (-2)*x + (-12)': 2}; Delta_2,4,6 [0, 1152, 62208]
+B1 k = 4 O_81: dim 3888, H_0 1296, H_1 1296; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 4 primes: [True, True, True, True]
+B1 k = 4 O_81 sister: dim 3888, H_0 1296, H_1 1296; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 2 primes: [True, True]
+B1 k = 4 Level30 O_81: dim 11664, H_0 3888, H_1 3888; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 2 primes: [True, True]
+B1 |G_3| 216, |G_4| 1944; 6-block systems of O_27^(3,3,3): 1, with |Fix(C_tr)| = 3: 1  (633s)
+B3 equivariance under S, T (Siegel weight 0, wp weight 2): worst 16.271; the three reflections are the C_3-conjugates of tau_mir: True; Phi(r tau) = rho(r) Phi(tau): 0.53365; on each line rho(r) Phi = Phi: 0.11641
+B3 y* of I4 on Re tau = 1/2: 2.27267559286; of I6 on Re tau = 0: 2.30522308102; I4_xx(1/2), I4_xx(0), I6_xx(0), I6_xx(1/2) at y*: ['1.39236e-5', '-1.39237e-5', '1.19857e-5', '-1.19861e-5']
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/matrices/sdm.py", line 90, in getitem
+    return self[i][j]
+           ~~~~^^^
+KeyError: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/sympy/matrices/repmatrix.py", line 987, in _getitem_RepMatrix
+    return self._rep.getitem_sympy(index_(i), index_(j))
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/matrices/domainmatrix.py", line 211, in getitem_sympy
+    return self.domain.to_sympy(self.rep.getitem(i, j))
+                                ~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/matrices/sdm.py", line 99, in getitem
+    raise IndexError("index out of range")
+IndexError: index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/origin-axiom/relays/claims/banking/code/sm2_Q0017_leg5.py", line 367, in <module>
+    Ps = [proj(e) for e in evs]
+          ~~~~^^^
+  File "/home/user/origin-axiom/relays/claims/banking/code/sm2_Q0017_leg5.py", line 366, in proj
+    return mp.matrix([[mp.mpf(sp.N(Pm[i, j], 60)) for j in range(6)] for i in range(6)])
+                                   ~~^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/matrices/repmatrix.py", line 336, in __getitem__
+    return _getitem_RepMatrix(self, key)
+  File "/usr/local/lib/python3.13/site-packages/sympy/matrices/repmatrix.py", line 1008, in _getitem_RepMatrix
+    return self.extract(i, j)
+           ~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/matrices/matrixbase.py", line 435, in extract
+    rowsList = [a2idx(k, self.rows) for k in rowsList]
+                ~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/matrices/matrixbase.py", line 5396, in a2idx
+    raise IndexError("Index out of range: a[%s]" % (j,))
+IndexError: Index out of range: a[0]
