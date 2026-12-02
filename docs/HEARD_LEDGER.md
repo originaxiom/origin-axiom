@@ -1,0 +1,107 @@
+# The ledger of heard behaviour
+
+Every behaviour the object has shown in listening gets one line here: in its own terms, credited to the voice that heard
+it, with where it is recorded. A line is entered when the voice reports it, whether anyone follows it or not. This is so
+that nothing heard drops out of sight again, as agy-002's thirteen voices did on 2026-12-02 (P-887).
+
+**The wall reading is a separate act.** After a batch of lines is entered, a cold reader reads them against the ledger
+of walls (`docs/views/LEDGER_OF_WALLS.md`) and the closed doors (`docs/views/CLOSED_DOORS.md`). The reader is a session
+that neither listened nor is main. For each line it says whether the behaviour opens a wall, moves it, makes it firmer,
+or says nothing about any wall. It also flags a wall the ledger does not name. Main gives any line marked "opens" or
+"moves" to the author before anyone works on it. Listening itself is never steered by the walls: a listening card asks
+what the object does, with nothing chosen.
+
+**Columns:**
+- **voice:** who heard it, and where it is recorded;
+- **what the object did:** the reporter's words, shortened;
+- **followed:** a later listening step, if any;
+- **wall reading:** filled only by the cold reader.
+
+None of these lines is verified on main unless the line says so.
+
+## The first batch (entered 2026-12-02)
+
+### agy-002's first campaign: six voices
+(`relays/pure_listening_campaign/EXHAUSTION_ATLAS.md` on `agy-002/verify` at 5204162b6; refereed by the seat's own
+referees)
+
+| id | voice | what the object did | followed | wall reading |
+|---|---|---|---|---|
+| H1 | Voice 1 | The real Markoff tree (12,286 nodes to depth 12) lies on the 3-adic sphere v_3 = (1,1,1) with gcd 1. p = 3 has no smooth unit points at any depth; p = 2 kills inner shells. | — || silent |
+| H2 | Voice 1 | The Markoff orbit mod 3^n has 8, 72, 648, 5832, 52488 points. The one-coordinate chain closes in exact cycles C2, C6, C18 through mod 27, then branches uniformly 4 ways (1:2:2:1) at mod 81 and 8 ways at 243. The eccentricity freezes (24, 24, 25). | A2-V1 (agy-002, M95) || silent |
+| H3 | Voice 1 | The new fibre's eigenvalue falls 0.986507, 0.945348, 0.936741, below the 3-regular Ramanujan bound 2 sqrt 2 / 3; the global lambda_2 stays pinned at mod 27's value 0.9865073342. The primes p >= 5 form a flat expander family. | A2-V1 || firms W5 |
+| H4 | Voice 2 | All 8 non-invertible endomorphisms of F_2 shear the kappa-foliation: kappa' - 2 = (kappa - 2) Q_phi. (0,0,0) is fixed exactly when det M_phi is odd. | — || firms W3 |
+| H5 | Voice 2 | Under Haar measure on SU(2), the expected kappa flows irreversibly. Period doubling goes up, 1/2 -> 1 -> 4/3 -> 3/2 -> 54/35; Thue-Morse goes 1/2 -> 1/3 -> 5/6 -> 25/21; (a^2 b, a b^2) goes down across zero, 1/2 -> 1/6 -> -1/15. Opposite arrows of time coexist. | — || firms the dynamics wall (unnamed), W2 |
+| H6 | Voice 3 | Quantized (the skein algebra at odd N = 3, 5, 7), the smooth rays stay irreducible. Only the singular nodes (0,0,0) and (2,2,2) collapse; (0,0,0) splits as a non-split extension of algebra dimension N^2 - N + 1. | — || silent (N chosen) |
+| H7 | Voice 3 | On the quotient V_{N-1} the quantum SL(2,Z) acts with vanishing braid cocycle. At N = 3 it gives the binary octahedral group 2O (order 48) over S_4. | — || silent (N chosen) |
+| H8 | Voice 4 | The Goldman area is exactly 2 pi (pi - theta), with a round 2-sphere pinch as kappa -> -2. An order-to-chaos transition for R o L runs across kappa in [-0.618, 0], from the cat map (2 ln phi) at the pillowcase to an order-3 rotation (0) at (0,0,0). | — || MOVES W3, conditional |
+| H9 | Voice 5 | At rank 2 (SL(3) characters of F_2), the achiral point (0,0,0) splits into a chiral pair 0+ and 0- with [A,B] = omega^(-+1) I. It is ramified only at p = 3, first split over F_7, and its orbits over F_p are disjoint. | — || MOVES W1, conditional |
+| H10 | Voice 5 | The tangent space at 0+- is permutation matrices on F_3^2 minus 0, generating 2T = SL(2,F_3) under <L, R>, and GL(2,F_3) with CP. It decomposes as 8 = (1 + 3) even + (2' + 2'') odd, with CP fusing 2' + 2'' into one 4. | — || firms W1 |
+| H11 | Voice 6 | Over all 701 census manifolds with H_1 = Z: 689 fail Fox-Milnor; m137 is alone Alexander-trivial; m016 and m119 are the Lehmer minimum. In the spotlight seven, m004 is alone amphichiral (non-slice by Arf = 1) and m032 alone Fox-Milnor slice. Vol(m015) = Vol(m016) while their 4D invariants differ. | — || silent |
+
+### agy-002's second campaign: seven arcs
+(`relays/foundations_listening_campaign/FOUNDATIONS_EXHAUSTION_ATLAS.md` on `agy-002/verify` at 28b6724c2; refereed by
+the seat's own referees; much of it restates known mathematics, marked "known")
+
+| id | voice | what the object did | followed | wall reading |
+|---|---|---|---|---|
+| H12 | Arc A1 | Unimodular Pisot substitutions of minimal complexity exist at every alphabet size 2, 3, 4 (known). Two Tribonacci substitutions with the same matrix differ in complexity (3,5,7,9,... against 3,5,7,10,...): word order matters beyond the matrix. | — || firms W7 |
+| H13 | Arc A2 | The Cayley-Dickson tower (known): Moufang holds through the octonions and breaks at the sedenions (672 failing triples, 168 zero-divisor lines). The derivation algebra freezes at G_2 (dim 14) from dimension 8 on. | — || silent (known) |
+| H14 | Arc A3 | Positive braid monoids (known forms): at t = -1 the Squier form is degenerate for even n and unimodular for odd n. B_3 at t = -1 gives SL(2,Z) with Delta^2 = -I. | — || silent (known) |
+| H15 | Arc B1 | Under symplectic moves Sp(2g, Z), every even record count n = 2g keeps an exact common Heisenberg point (g = 1, 2 at p = 2, 3). Non-symplectic SL(4, Z) breaks it. This refines B1680 (only n = 2 under SL(n, Z)). | — || firms W4 |
+| H16 | Arc B2 | Product replacement graphs: only (Q_8, n = 2) has a one-point fixed class; A_5 at n = 2 splits into two T-systems (10 + 9), separated by the order of [a,b] (known invariant). | — || MOVES W2, weak |
+| H17 | Arc B3 | In the Heisenberg prime tower at n = 2, [W+, W-] = 0 at every prime. Only p = 3 has C-fixed points (2), and only p = 3 has the exact even-moment halving (spectra {6, -2, 0, 0} and {3, 1}). | — || MOVES W4, conditional |
+| H18 | Arc C1 | The whole weave of threads coupled with nothing weighted (224 classes to length 10; a 69-node graph to length 8) is bipartite by word-length parity under extension alone. Swaps and isotrace edges open a spectral gap 0.1771. The weight goes to bulk threads (length 7, trace 20); LR sits last (69 of 69). | AX-W1 (agy-exp, M77) || MOVES W2, conditional |
+| H19 | Arc C2 | Under the zero-parameter spectral-projector self-map on a finite group, every subgroup gives a fixed projector (6 on S_3, in 4 classes): self-consistency alone does not pick one. | — || firms W2 |
+| H20 | Arc D1, D2, D3 | Free Lie ranks (known). The first Johnson image of the outer Torelli group is 0 at n = 2, 6 at n = 3, 20 at n = 4: word-order automorphisms beyond the matrix turn on at n = 3. They separate the two Tribonacci substitutions of H12. | — || silent (known) |
+| H21 | Arc E1 | All hyperbolic threads at once are one operator: the Mayer pair det(1 - L_s) det(1 + L_s), matched to the Euler product over 363 threads (known form). The P-even sector holds the Gauss measure, the even Maass forms and the first scattering zero; the P-odd sector holds the odd Maass forms (r = 9.5337). Chiral non-reciprocal threads begin at trace 4. | AGY-W2 (agy, M44) || MOVES W2 (known form) |
+| H22 | Arc E2 | The 7 primitive det -1 classes with square trace up to 50 match one-to-one the 7 P-self-dual classes. Among signed seeds, m207 = -(LR)^2 has Epi(2T) = 240 against 48 for m004, m003, (LR)^2 and -(LR)^4. | AGY-W2 || MOVES W2, conditional |
+| H23 | Arc F1 | Subgroups of PSL(2,Z) up to conjugacy, index 1 to 8 (known counts): no chiral dessin below index 7. Chirality and non-trivial Galois orbits begin together at index 7, with monodromy PSL(2,7). | — || MOVES W1 (known) |
+| H24 | Arc F2 | Over the finite rungs (C_1 to A_5) the covers have genus 0 and no homology. Homology appears from N >= 6 (X(6), Bolza, Klein) and only while the deck group is kept; quotienting by it kills all of it (known). | — || silent (known) |
+| H25 | Arc G1 | Pisot substitutions give K_0 = Z^d with a unique KMS state at beta = ln lambda; the automatic sequences lock to ln 2 with 2-adic localization (known forms). | — || silent (known) |
+| H26 | Arc G2 | Non-invertible integer updates M_n^+(Z)/GL_n(Z) give partition function zeta(b) zeta(b-1) ... zeta(b-n+1), a critical inverse temperature b_c = n, and spontaneous symmetry breaking above it. This happens with no manifold or action assumed (Bost-Connes, Connes-Marcolli; known). | — || MOVES W5 / the dynamics wall (known; not the object) |
+
+### Main's Listening 32 and the seats' cards entered in it
+(`frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/`)
+
+| id | voice | what the object did | followed | wall reading |
+|---|---|---|---|---|
+| H27 | main (B2025) | Up the 3-tower the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale. The leaves k = 18 mod 27 never halve. | the halving line, stopped 2026-12-02 || MOVES W4, weak |
+| H28 | main, agy-002, agy-exp (B2025) | Where the halving holds, and in which form, follows the order-6 character on each orbit's stabilizer. The whole's form appears exactly where the stabilizer is C's own group. agy-exp's proof for every level is claimed, and half of it is checked by main. | CH-L1 (chat1, cold read) || MOVES W2 / W4, conditional |
+| H29 | agy (B2025) | Up the 5- and 7-towers (mod 125, 343) nothing halves. The character survives only on the lifts of two orbits finite over the integers, and never quietly on a stabilizer. | — || MOVES W4 |
+| H30 | agy-exp (B2025) | On a diagonal point not divisible by 3: if x = 2 mod 3, C sigma to the power 3^k is the identity on the whole orbit while the character gives it -1. If x = 1 mod 3, the character's image on the stabilizer has order 6 (checked by main by hand). | — || silent |
+
+## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
+
+- **No line opens a wall.** Eleven move one, all conditional and none a pick: H8, H9, H16, H17, H18, H21, H22, H23,
+  H26, H27, H28 and H29. Seven make a wall firmer: H3, H4, H5, H10, H12, H15, H19. The rest are silent, or known
+  mathematics.
+- **What each move would need before it counts:**
+  - **H9 (with H10), W1: a chiral pair at rank 2, ramified only at 3.** The pair must be distinct points of the
+    character scheme, not a choice of generator. It must appear for the object's own representations, not only F_2's.
+    And something native must tell its two members apart; H10, CP fusing them, says probably not.
+  - **H17, H27, H28, H29, W4: the prime 3.** It needs H28's proof checked (the cold read CH-L1 is running), and the
+    halving shown to be the object's and not generic Markoff arithmetic. A link from the prime 3 to "three" of anything
+    is a borrowed identification (W6) and is not to be assumed.
+  - **H8, W3: a window of the leaf.** The window [-0.618, 0] (note -0.618 = -1/phi) must be derived, not read off a
+    plot. Does it narrow to one value?
+  - **H22 and H16, W2.** Is Epi(2T), or the one-point class, an invariant the object itself privileges? If not, they
+    only say which member scores highest.
+  - **H18 and H21, W2: all threads at once.** Does anything native then discriminate? A uniform measure discriminates
+    nothing.
+  - **H26 and H5, the dynamics wall.** Does the object's own group, not another integer semigroup, carry a dynamics
+    with a transition?
+- **Walls the ledger of walls does not name as its own:**
+  - **Dynamics, time or an arrow entering from outside the object.** It is met in the closed doors B167, B181, B811
+    and B719, filed under W5 or W8. It is the wall H5, H8 and H26 touch.
+  - **A measure or weight on the weave that is not canonical.**
+  - **The landing site or dictionary from a group's shape to its content.** It is close to W6. The closed doors have 30
+    "no-landing-site" and 51 "kind-mismatch" closures.
+- **None of this steers the listening.** The cards stay as written; these readings go to the author.
+
+## What has not been heard yet (named so it is not forgotten)
+
+- **The rest of each orbit in main's census.** About 4,000 orbits at mod 27, 81 and 243 were asked one yes/no question
+  (does the halving hold). Their spectra, decay and structure beyond it are unheard.
+- **The 666 orbits too large for the census** (63 at mod 81, 603 at 243), apart from the 27 read later.
+- **Every voice above whose "followed" column is empty.**

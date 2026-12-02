@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p THE LEDGER OF HEARD BEHAVIOUR, AND ITS FIRST WALL READING (P-887) (2026-12-02)
+
+- **docs/HEARD_LEDGER.md (new):** every behaviour heard in listening, one line each, credited, with where it is
+  recorded: agy-002's thirteen voices, main's Listening 32 and the seats' cards in it; 30 lines. The unheard is named.
+- **The first wall reading:** a cold reader against the ledger of walls and the closed doors. No line opens a wall;
+  eleven move one, conditionally; three walls the ledger does not name (dynamics from outside, a measure not canonical,
+  the landing site). The listening cards are unchanged.
+
 ## S306p M119 LANDED (A REVIEW-OPENING KIT); B2025 DATED NOTE: AGY-EXP'S AX-L3, A PROOF FOR EVERY LEVEL CLAIMED (P-885, P-887) (2026-12-02)
 
 - **M119 (the builder's patch, applied):** a script opens a review's folders from the held commit and applies the plants

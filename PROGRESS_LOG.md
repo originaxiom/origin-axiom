@@ -21788,3 +21788,9 @@ faults themselves in its output.
 
 A seat sent a proof that the halving keeps its form at every level of the tower of 3. Main checked one half by hand and
 it holds. The other half, an induction, goes to a seat of another family to read cold before it is relied on.
+
+## 2026-12-02 — Nothing heard is to be dropped again
+
+What the object did in every listening voice is now written in one place, a line each. A reader who did none of the
+work then read those lines against the known walls. None opens a wall. Eleven shift one a little, each on a condition
+still to be checked. Three obstacles the record keeps meeting have no wall of their own in its ledger, and are named.
