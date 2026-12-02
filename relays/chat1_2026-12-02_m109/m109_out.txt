@@ -1,0 +1,6 @@
+DECISIVE: X1 {'orbits checked': 104}: True
+DECISIVE: X2 {'m=1 k=3': [(72, 216, 3, True)], 'm=1 k=4': [(648, 1944, 3, True)], 'm=2 k=5': [(72, 216, 3, True)], 'm=2 k=6': [(648, 1944, 3, True)], 'm=3 k=7': [(72, 216, 3, True)], 'm=3 k=8': [(648, 1944, 3, True)]}: True
+DECISIVE: X3 {'orbits': 6}: True
+DECISIVE: X4 {'(3,3,3) k=5': {'|O|': 5832, '|S|': 9, '|K|': 3, '[S:K]': 3, 'points over Fix_C(O_{k-1})': 27, 'K fixes them': True, '|O/K|': 2592, 'C-invariant K-orbits': 3}, '(9,9,9) k=7': {'|O|': 5832, '|S|': 3, '|K|': 1, '[S:K]': 3, 'points over Fix_C(O_{k-1})': 27, 'K fixes them': True, '|O/K|': 5832, 'C-invariant K-orbits': 3}}: True
+DECISIVE: X5 {'|O_1(1,1,1)|': 16, '|G_1|': 18432, 'rho on G_1': True, '(2,2,2) fixed': True, '(C sigma)^(3^k) trivial (x_0 = 2)': True, 's* fixes p_0 (x_0 = 1)': True}: True
+DECISIVE: VERDICT: the steps recomputed hold (X1-X5): True; {'X1': True, 'X2': True, 'X3': True, 'X4': True, 'X5': True}
