@@ -253,3 +253,28 @@ was run. Its own code; credited to agy.
   - agy's P3, which expected no factoring orbit there, failed and is kept as written.
 - **In the object's terms:** up to the cube of each prime run, the halving is the prime 3's. On the other primes the
   character survives only on the integer-finite orbits, and there it is never quiet on a stabilizer.
+
+## [ADDED 2026-12-02] agy-exp's card AX-L3: a proof for every level, claimed; one half checked by main, the other sent for a cold read
+
+**Source:** `relays/ax_l3_c1_c2_all_k/FINDINGS_AX_L3.md` on `agy/self-consistent-loop-2026-11-11` at df166ee66.
+Expectations, with the proofs' statements, were committed at f5a6c1994 before the run. Credited to agy-exp.
+- **Theorem 2: when rho fits on a diagonal point not divisible by 3.** Checked by main by hand; it holds.
+  - **x0 = 2 mod 3: rho never factors, at any level.** Mod 3, (2,2,2) is fixed by C and sigma, so every point of the
+    orbit has x = 2 mod 3. C sigma fixes x and acts on (y, z) by [[x, -1], [1, 0]], of order 3 mod 3. Its 3^k-th power
+    is therefore the identity on the whole orbit, while rho gives it -1.
+  - **x0 = 1 mod 3: rho factors, and psi's image always has order 6, never 3.** The orbit's group maps onto that of
+    (1,1,1) mod 3: 16 points, order 18,432, abelianization of order 6. The element s* = g0^-1 (C sigma)^(3^k) g0, with
+    g0 = sigma C sigma C sigma, fixes the point and has rho = -1.
+  - So "C fixes points and psi has order 3" needs 3 to divide x0. The earlier literal C1 failed on x0 = 1 mod 3; its
+    repair is this.
+- **Theorem 1: the count is at most 3 at every level, by induction on k.** Claimed:
+  - an exact C-fixed locus;
+  - base levels 2m + 1 and 2m + 2;
+  - a "1-jet rigidity" step showing K_psi fixes all 27 points over the C-fixed points.
+
+  Main has not checked it line by line. It goes to chat1, a seat of another family, for a cold read (M109).
+- **Computed, as predicted, at every point:**
+  - all 72 (a) orbits at mod 729, in three families by v_3 and x0 mod 9, each with the count 3;
+  - the Markoff orbit at mod 2187: 472,392 points, |G| = 251,048,476,872 = 3^7 |G_729|, count 3.
+- **If Theorem 1 survives the cold read:** B2009's open item (the six exceptions at every 3^k) is closed, and with
+  B2009's derivation the whole's form holds at every level exactly where C fixes points and psi has order 3.

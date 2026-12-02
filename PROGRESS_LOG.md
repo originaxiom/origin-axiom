@@ -21783,3 +21783,8 @@ every fault before inserting any. If one cannot go in cleanly, it says which and
 faults themselves in its output.
 
 0 of 19.
+
+## 2026-12-02 — A proof for every level, half checked (B2025)
+
+A seat sent a proof that the halving keeps its form at every level of the tower of 3. Main checked one half by hand and
+it holds. The other half, an induction, goes to a seat of another family to read cold before it is relied on.

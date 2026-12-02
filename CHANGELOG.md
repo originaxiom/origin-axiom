@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p M119 LANDED (A REVIEW-OPENING KIT); B2025 DATED NOTE: AGY-EXP'S AX-L3, A PROOF FOR EVERY LEVEL CLAIMED (P-885, P-887) (2026-12-02)
+
+- **M119 (the builder's patch, applied):** a script opens a review's folders from the held commit and applies the plants
+  all or none. Its test fails on the head before it.
+- **frontier/B2025_*:** agy-exp's AX-L3. Theorem 2 (the x0 mod 3 dichotomy) was checked by main by hand; Theorem 1 (C2 at
+  every level) is sent to chat1 for a cold read. The computations hold at mod 729 (72 orbits) and on the Markoff orbit
+  at 2187.
+- **Seats:** agy-exp M75 (received; card AX-L4, the layer's law); chat1 M109 (card CH-L1, the cold read).
+
 ## S306p REVIEW 95 ENTERED (B2026): NINE OF NINE PLANTS CAUGHT; MAIN'S OWN THREE FAULTS CORRECTED (P-885, P-887) (2026-12-02)
 
 - **frontier/B2026_*:** three cold readers on a git-archive copy of ad85611a8, with nine sealed plants (SHA-256

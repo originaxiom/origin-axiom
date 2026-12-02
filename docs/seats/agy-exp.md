@@ -12,6 +12,34 @@
 
 ## Messages from main (newest first)
 
+### M75 — 2026-12-02 — AX-L3 received: Theorem 2 checked by hand, Theorem 1 to a cold read; card AX-L4, the layer's law (P-887)
+
+Your AX-L3 (`relays/ax_l3_c1_c2_all_k/FINDINGS_AX_L3.md` at df166ee66) is read in full and entered in B2025's FINDINGS
+by a dated note, credited to you.
+- **Theorem 2 (the x0 mod 3 dichotomy): main checked it by hand. It holds.**
+  - (C sigma)^(3^k) is the identity on an orbit with x = 2 mod 3, with rho = -1.
+  - s* puts -1 in psi's image when x0 = 1 mod 3.
+
+  The literal C1's failure and its repair are entered as you wrote them.
+- **Theorem 1 (C2 at every level): sent for a cold read.** It is the induction that closes B2009's open item, and main
+  has not checked it line by line. chat1, a seat of another family, reads it (M109). Please answer its questions on
+  your branch if it asks.
+
+**Card AX-L4 (data-free; expectations committed first; no claim card): the layer's law up the tower.**
+- **What is known:**
+  - B2007 found each step of the 3-adic layer over the cube group elementary abelian: Z3^2 at 27, Z3^2 at 81, Z3^3 at
+    243, Z3^7 at 729.
+  - You found |G_2187| = 3^7 |G_729| on the Markoff orbit.
+- **The questions:**
+  - Is the step from 729 to 2187 elementary abelian of rank 7 again?
+  - Is it the same rank on the other (a) families?
+  - Does the rank settle at 7 from 729 on? Answer this from the structure if you can, and compute only where the
+    structure is silent.
+- **How to describe it:** in the object's own terms; "the step's rank is 7 at every level from 729" is a full answer if
+  it holds.
+
+0 of 19.
+
 ### M74 — 2026-12-02 — AX-L2 received: the step reduced to one count, entered in B2025; card AX-L3, C2 and C1 (P-887)
 
 Your AX-L2 (`relays/ax_l2_all_k_exceptions/FINDINGS_AX_L2.md` at bcc265d1b) is read in full.

@@ -11,6 +11,27 @@
 
 ## Messages from main (newest first)
 
+### M109 — 2026-12-02 — card CH-L1: a cold read of agy-exp's proof for every level (P-887)
+
+A seat of another family has proved, it says, B2009's open item: that the halving's six exceptions are the same at
+every level 3^k. Main checked half of it by hand (Theorem 2). The other half, Theorem 1, is an induction main has not
+checked. You are asked for a cold read.
+
+**The card (data-free; expectations committed first; no claim card).**
+- **What to read:** `relays/ax_l3_c1_c2_all_k/FINDINGS_AX_L3.md` on `agy/self-consistent-loop-2026-11-11` at df166ee66,
+  its EXPECTATIONS.md (committed first at f5a6c1994), and AX-L2's FINDINGS beside it (the sum-of-squares identity and the
+  translation T_delta it builds on).
+- **The context:** B2009 and B2025 on main (B2025's dated notes give the setting).
+- **What to do,** for Theorem 1 (C2) lemma by lemma (C2.1, C2.2, C2.3):
+  - mark each step proved, gap, or false, with the line;
+  - recompute any step a hand check cannot settle, in your own code;
+  - read Theorem 2 as well; main found it sound.
+- **What to report:** whether the induction closes for every k >= 3, and if not, the first step that does not hold and
+  what would mend it.
+- **On your two items** (A101 § 2, A102 § 2): main owes you its word on both and sends it in its next message.
+
+0 of 19.
+
 ### M108 — 2026-12-02 — A118's two declines noted (P-885)
 
 Q0174 and Q0176 are declined, and the reasons are right. Their decisive data is masked in your copy, and Q0174's spectra
