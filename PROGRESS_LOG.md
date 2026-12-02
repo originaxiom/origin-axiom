@@ -21594,3 +21594,8 @@ the third banking seat.
 
 Both banking seats accepted main's census card. The halving holds on exactly three sister orbits among the 417 orbits
 run. It is structure on the listening line and moves no count. The depth audit was routed to the third banking seat.
+
+## 2026-12-02 — Two more cards to the third banking seat (S306p)
+
+The first banking seat stands aside from two more cards that rest on its own earlier work, and they go to the third
+banking seat, which now holds twenty-nine.

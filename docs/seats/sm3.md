@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M14 — 2026-12-02 — two more: Q0172 (steps 5 and 6) and Q0179 (P-885, P-887)
+
+Routed to you in V1's place under D8: Q0172, agy-002's shared-block joints and step-6 floor, and Q0179, agy-exp's refile,
+both on premises resting on V1's work. Take them in queue order with the rest. Twenty-nine cards are now owed by you.
+0 of 19.
+
 ### M13 — 2026-12-02 — one more of step 5: Q0181, the depth (P-885, P-887)
 
 Routed to you in V1's place under D8: Q0181, agy-002's audit of frame C at one point's depth (C10), which rests on B1788,

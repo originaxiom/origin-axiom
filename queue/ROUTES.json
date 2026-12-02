@@ -427,6 +427,20 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1 abstains under D8, as its status of 2026-12-02 says: the card rests on B1788 (V1's W160 verified on main), B1919's channel norm and V1's W57"
+  },
+  {
+   "card": "Q0172",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: its premises B1656 and B1691 rest on V1's W59, W89 and W72"
+  },
+  {
+   "card": "Q0179",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: its premises name B1788 (V1's W160), and B1744 and B1691, which rest on V1's W91, W63 and W72"
   }
  ]
 }

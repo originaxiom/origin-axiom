@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0172 AND Q0179 ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
+
+- **`queue/ROUTES.json`:** Q0172 (premises on V1's W59, W89 and W72) and Q0179 (premises on V1's W160, W91, W63 and W72)
+  routed to sm3 under D8, each route checked against the runner's refusals. sm3 told (M14; twenty-nine cards owed), sm
+  told (M84).
+
 ## S306p MAIN'S Q0007 BANKED; Q0181 (THE DEPTH) ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
 
 - **The queue:** main's Q0007, B2017's census of the halving, is VERIFIED (ACCEPT and ACCEPT). It is in the count's banked
