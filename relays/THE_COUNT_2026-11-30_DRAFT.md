@@ -32,7 +32,7 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
 | frame C at one point | the above, and the cusp depth (C10; the scoreboard counts it at one point only, 2026-12-01, M110) | 13 | B1945, the scoreboard |
 | frame A | nine A-joints, S02, S03 chosen; A01, A10 fitted; S01 an ansatz | 14 | the scoreboard |
 | the identification price | the words that name the object's structures as physical ones | 13 | B1266, P-418 |
-| the root | the choice of ordering, and the restriction ("a knot complement in S^3"), counted once: as its own entry, or inside S02 and S03 if they do its work (on D1 and D2 S02 does; S03 on the rest is chat1's computation) | 1 or 2, pending | Q0168 (refiles Q0119, which both banking seats returned; peered 2026-12-01, at banking), P-886 [corrected 2026-12-01, Review 93, reader C: this cell cited Q0119 as REPRODUCED after it was returned and refiled] |
+| the root | the choice of ordering, and the restriction ("a knot complement in S^3"), counted once: as its own entry, or inside S02 and S03 if they do its work (on D1 and D2 S02 does; S03 on the rest is chat1's computation) | 1 or 2, pending on Q0169 | Q0168, VERIFIED 2026-12-02 (refiles Q0119, which both banking seats returned): with built-ins only, m004 is first and alone under M4 and M8; 'orientable' alone rescues it under D1 and D2; 'a knot complement in S^3' rescues it under D4, D5, M1, M2, M3, M5 and M6. Whether S03 does that restriction's work is Q0169, now free to move. P-886 [corrected 2026-12-01, Review 93, reader C: this cell cited Q0119 as REPRODUCED after it was returned and refiled] |
 | tracked apart until a dependency proof merges them | the hand and the single tick's direction, one entry since Q0076 (on the register the hand is one relation that holds in every naming; what is left is the single tick's direction, trace 1 against -1, which the double tick does not see); the Higgs reading's global bit, which Q0088 shows is C04's hypercharge reading and an exact Z_2 torsor; the parity filter's bit; the Galois sign (one chosen bit, Q0042); the reduction to Gamma(3) the chiral bridge carries; the CP moment's channel; the choice between the two level-5 Weil classes | 7, some possibly the same | Q0076, Q0088, Q0042 (banked); Q0059, Q0075, Q0078 (banked); P-847; agy's C87 |
 | the fourth dimension | the stationary object supplies none: bulk, collar and boundary cylinder are 3-dimensional, Cl(3, 0) has no chirality grading, and so(1, 3) has no nonzero map to u(N) or compact e_6; over warped extensions of the hyperbolic 3-manifold, four of the six signature and Lambda cells admit Einstein solutions, and the card prices the extension at 4 unforced structural choices. Frames A and C build no 4D extension, so these choices enter only a reading that does (milestone 2) | 4, on the warped class only | Q0159 (banked; roadmap step 7, a proved obstruction over a stated class) |
 | the cusp's end condition | FL-08 prices the two line classes only. With the boundary free, the frame's flat Q_8 bundle has three moduli (P-635), and all three move the cusp; holding the cusp at -1 is one discrete end condition that removes them. S01, a flat bundle with no continuous moduli (FL-02), is that condition on the punctured fibre, so it is counted inside S01, not as a new entry: main's reading, for chat1's cold read | 0 new (inside S01) | Q0034 (banked); P-635; FL-02 |
@@ -70,20 +70,17 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
     spaces: the halving holds on 4 of 45 and 8 of 100, so it is a property of the whole's own orbit; the listening line).
     With Q0166 banked, Q0007 (B2017's census of the halving) is free to move.
   - None moves a row of the nineteen.
+- **Banked 2026-12-02:** the census of the root (Q0168; the root's row above).
 - **Not yet banked, and the count waits on them:**
-  - The census: refiled as Q0168 on the census data frozen on main, and peered by agy-002 (extended) late on 2026-12-01.
-    With it comes whether S03 does the knot complement's work: Q0169, which refiles Q0162 and waits on Q0168 (D6).
-  - Frame C's second computation (SM-C15, Q0149: 28 of 28 entries agree) and agy's (Q0163).
-  - The scale joint (Q0158) and the six switches in one operator (Q0148). These four are offered, all to chat1, the only
-    peer of another family while the physical seat is silent.
+  - Whether S03 does the knot complement's work: Q0169, which refiles Q0162. It was freed by Q0168's banking.
+  - Frame C's second computation (SM-C15): Q0149 and Q0163, both peered by chat1 on 2026-12-02 (extended: the 28
+    values reproduced in its own code within B1937's tolerance, largest ratio 0.13). They go to banking. When they bank,
+    frame C on the whole's NEGATIVE reading (B1944) is no longer provisional.
+  - The scale joint (Q0158) and the six switches in one operator (Q0148): offered to chat1.
   - The roots (Q0157): at banking, routed to the third banking seat.
-  - The bulk-eliminated Schur complement (Q0154): returned by both seats for undefined objects; a refile is owed.
-
-## The count by effect field
-
-[2026-12-01, the builder at main's M110] The roadmap's rule 4 keeps the count by effect field. Each round of the queue
-writes it to the queue's branch as `queue/EFFECTS.json`: per seat, its cards by the first word of their effect, the banked
-ones apart, and how many bear on a joint or row. This ledger cites that file for the count; the rows above cite cards.
+  - The bulk-eliminated Schur complement: Q0154, returned by both seats for undefined objects, refiled by agy with O_{3^k}
+    and K_27 constructed (AGY-C107).
+  - The depth, C10: agy-002's audit (its page, M86).
 
 ## Disclosed
 

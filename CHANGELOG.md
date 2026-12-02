@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p THE CENSUS OF THE ROOT BANKED (Q0168), IN THE COUNT; THE STUCK REFILES RE-OFFERED (P-885, P-886, P-887) (2026-12-02)
+
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0168, chat1's census on the data frozen on main, is VERIFIED; both banking
+  seats accepted it. The root's row now reads from it. With built-ins only, m004 is first and alone under M4 and M8;
+  "orientable" alone rescues it under D1 and D2; "a knot complement in S^3" rescues it under D4, D5, M1 to M3, M5 and M6.
+  Whether S03 does that restriction's work is Q0169, now free to move. The pending list is brought current: step 2 is
+  peered, and Q0154 is refiled.
+- **The queue:** Q0171, Q0174 and Q0176 were offered again to live peers after main's re-pointing of their file offers.
+  Q0167 is VERIFIED.
+
 ## S306p B1932'S FOUR EDGE POINTS MEASURED: A SCIPY TIE THAT DOES NOT MOVE THE VALUES (P-887; chat1's A112) (2026-12-02)
 
 - **`frontier/B1932_.../verification/edge_ties/`:** chat1's peer checks of step 2 found four edge points of B1932's frame

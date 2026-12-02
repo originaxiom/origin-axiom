@@ -21541,3 +21541,9 @@ they fall due. The three refiles stuck with the absent seat were offered again, 
 A peer checking frame C's second computation found four edge points of main's grid that a different library build
 computes differently. Each lies exactly midway between two rows of a table, and the build decides the tie. Main measured
 the effect on the committed read-out: more than two hundred times below its own sampling error. The values stand.
+
+## 2026-12-02 — The census of the root banked (S306p)
+
+Both banking seats accepted the census of the root: under most of the thirteen orderings the figure-eight complement is
+first only with a restriction. The count's root row now rests on it. The next card asks whether one of the frame's own
+joints already does that restriction's work.
