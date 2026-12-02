@@ -1,0 +1,21 @@
+{
+  "card": "Q0193",
+  "card_commit": "4c9d55a898d41f6003a86d2a63109fa158080da1",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the local identities hold exactly, and the global argument is sound under the card's stated hypotheses. - Computed (sympy, full 4D Ricci from Christoffels), for g = -N^2 ds^2 + h, h = dt^2 + e^-2t (dx^2 + dy^2), and arbitrary N(t, x, y): - Ric_h = -2h. - Ric_ss = N Delta_h N, Ric_si = 0, and Ric_ij = Ric_h,ij - Hess_h,ij N / N. - For null k = N^-1 d_s + v, with v h-unit along e_t, e_x and e_y: Ric(k, k) = -2 + (Delta N - Hess N(v, v))/N. The sum is -6 + 2 Delta N / N, so null convergence gives Delta N >= 3N. - Delta_h N = N_tt - 2N_t + e^2t Delta_flat N. - Radially, -2N_t + e^2t Delta_flat N >= 2N. - A radial cutoff has Delta chi = chi'' - 2 chi'. - N = e^-t gives Ric_g = -3g. - Read and checked: - Averaging the radial inequality over the cusp torus with the flat measure removes the flat Laplacian (the torus is closed), so mean' <= -mean. The mean is then at most its seam value times e^-(t - t_0), and with the volume element e^-2t dt dvol_flat, N is in L^1 on each cusp, hence on the whole manifold (the core is compact). - With chi_R = 1 through depth R and 0 beyond R + 1, built from translates of one cutoff, Delta chi_R is uniformly bounded and supported in [R, R + 1]. - Green's identity with compact support gives 3 int chi_R N <= int chi_R Delta N = int N Delta chi_R. The right side is bounded by C int over [R, R+1] of N, which tends to 0 by the L^1 bound, while the left tends to 3 int N > 0. That is a contradiction. - The compact case takes chi = 1. - Hypotheses used are only the card's: exact curvature -1, C^2 positive lapse, zero shift, and a complete slice with torus cusps. The physical reading (Einstein gravity, NEC) is optional, as the card says. - Control: the cusp read as dt^2 + e^(+2t) h_flat, which is still hyperbolic. The cusp Laplacian, the radial form, the cutoff Laplacian and the control lapse fail, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0193_lapse.py",
+    "sha256": "d16e887d53077d70",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0193_lapse.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0193_lapse.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "48d079116394c245"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
