@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """The web seat's peer check of queue card Q0165 (fam3-v1-high-03; roadmap step 5C, frame C's joints C05, the end, and
 C06, the channel weights), in part: a second computation in this seat's own code. It imports this seat's frame C
-(frame_c_peer.py, written for its step 2 notes) and, for E5 only, four functions of main's B1656 (th_mp, thc_mp, bil_mp,
-pair_mp, with the constants they use), taken by their syntax tree from a copy of main's file pinned by SHA-256 in
-main_frame/. Nothing of the producer's is read or imported. No value of the frame's outputs is printed: only residuals,
-separations, ratios and counts. Nothing is compared with any measured value.
+(frame_c_peer.py, written for its step 2 notes; since run 3 a byte-for-byte copy beside this script, with the two end
+tables it reads in main_inputs/, all three pinned by SHA-256) and, for E5 only, four functions of main's B1656 (th_mp,
+thc_mp, bil_mp, pair_mp, with the constants they use), copied verbatim into b1656_bil.py and checked statement by
+statement against the syntax tree of a copy of main's file pinned by SHA-256 in main_frame/. Nothing of the producer's
+is read or imported. No value of the frame's outputs is printed: only residuals, separations, ratios and counts. Nothing
+is compared with any measured value.
 
     python3 relays/chat1_2026-12-02_peer_q0165/q0165_check.py              # the check; prints the verdict, exits 0
     python3 relays/chat1_2026-12-02_peer_q0165/q0165_check.py --control    # every plant at once; exits 1 if all caught
@@ -86,6 +88,11 @@ should fail, unless this seat misreads the quantity. E7 holds (N_s is a modular 
 RUN 2. Run 1 (outputs q0165_run1_*) printed E1 to E6 and stopped in E7 at a conversion error (mpf of a Fraction, in the
 ends L_ell). Run 2 changes that one expression and nothing else; the condition above is unchanged.
 
+RUN 3. Main's sandboxed rerun returned run 2's script at intake: it changed sys.path, called exec and compile (to take
+main's B1656 functions), and imported frame_c_peer from another folder. Run 3 changes only that: frame_c_peer.py and its
+two tables are copied beside this script and pinned, and the B1656 statements are copied verbatim into b1656_bil.py and
+checked against the pinned file's syntax tree. The computation and the condition are unchanged.
+
 PLANTS (--control: all at once; --plant E#: one alone; exit 1 if caught): E1 c = 1/100 at tau = i; E2 L_2 read from
 rho + pi in place of pi - rho; E3 the S image's end shifted by -ln|tau_a|; E4 the corner ratios taken from L~_2; E5
 K_s built with beta + 1/5; E6 the Theorem 90 term with exp(-L) in place of exp(-2 L); E7 the end not shifted under S.
@@ -97,11 +104,17 @@ import sys
 from fractions import Fraction as Fr
 
 import mpmath as mpm
-import numpy as np
+
+import b1656_bil
+import frame_c_peer as F
 
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "chat1_2026-12-02_peer_step2"))
-import frame_c_peer as F  # noqa: E402
+PINS = {"frame_c_peer.py": "07bddfd37603ed492e32441983c7278ea614d2fd40aafcb85e1b155be2d89bbf",
+        "main_inputs/grid.json": "11d822f4357d1cb562078b3673826b228ab43ed3547bb414c7282d7b88b1dc29",
+        "main_inputs/the_canonical_cusp.json": "688152749777970f21a85b3278a39ae33884b9ae99623d5eec541f41de34a774"}
+for _name, _sha in PINS.items():
+    if hashlib.sha256((HERE / _name).read_bytes()).hexdigest() != _sha:
+        raise SystemExit("%s does not match its pin" % _name)
 
 PARTS = ["E1", "E2", "E3", "E4", "E5", "E6", "E7"]
 if "--control" in sys.argv:
@@ -357,22 +370,24 @@ def horoball_N(K, gco, L, n):
 
 # ---------------------------------------------------------------- main's B1656 functions, by their syntax tree
 def load_b1656():
+    """b1656_bil's statements, each checked verbatim against the pinned main file's syntax tree"""
     raw = MAIN_B1656.read_bytes()
     if hashlib.sha256(raw).hexdigest() != MAIN_B1656_SHA:
         raise SystemExit("main's B1656 copy does not match its pin")
-    tree = ast.parse(raw.decode())
+    text = raw.decode()
+    tree = ast.parse(text)
     keep_names = {"QI", "QJ", "QK", "EPS", "UNITS", "I", "EC"}
     keep_defs = {"th_mp", "thc_mp", "bil_mp", "pair_mp"}
-    body = []
+    segs = []
     for node in tree.body:
         if isinstance(node, ast.Assign) and all(isinstance(t, ast.Name) and t.id in keep_names for t in node.targets):
-            body.append(node)
+            segs.append(ast.get_source_segment(text, node))
         elif isinstance(node, ast.FunctionDef) and node.name in keep_defs:
-            body.append(node)
-    mod = ast.Module(body=body, type_ignores=[])
-    ns = {"np": np, "mp": mpm}
-    exec(compile(mod, str(MAIN_B1656), "exec"), ns)
-    return ns
+            segs.append(ast.get_source_segment(text, node))
+    copy = (HERE / "b1656_bil.py").read_text()
+    if len(segs) != 11 or not copy.endswith("\n".join(segs) + "\n"):
+        raise SystemExit("b1656_bil.py is not the pinned file's statements verbatim")
+    return vars(b1656_bil)
 
 
 # ---------------------------------------------------------------- frame C, extended
