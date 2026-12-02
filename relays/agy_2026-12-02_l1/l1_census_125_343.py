@@ -281,13 +281,36 @@ Q9_POLY = flint.fmpz_poly([-9, 0, 1])
 
 
 def classify_exact_b2017(data: dict) -> str:
+    # Exact 1-prime F_p1[x] non-divisibility certificate when d1 > 0 and d0 > 12:
+    # Since h(x) and p_charged(x) are monic in Z[x], if p_charged mod p1 does not divide h mod p1 in F_p1[x],
+    # then p_charged cannot divide h in Z[x], certifying category 'c' with 100% mathematical exactness.
+    d0 = data["d0"]
+    d1 = data["d1"]
+    if d1 > 0 and d0 > 12:
+        p1, w1 = _get_primes_1mod3(1)[0]
+        cp_n1 = flint.nmod_mat(data["Q"], p1).charpoly()
+        inv_2d = pow(2, -d0, p1)
+        pow2 = 1
+        h_cs = []
+        for c_v in cp_n1.coeffs():
+            h_cs.append((int(c_v) * pow2 * inv_2d) % p1)
+            pow2 = (pow2 * 2) % p1
+        h_p1 = flint.nmod_poly(h_cs, p1)
+        rows_c1 = [[0] * d1 for _ in range(d1)]
+        for r_i, dct in enumerate(data["Ca"]):
+            for c_i, (a_v, b_v) in dct.items():
+                rows_c1[r_i][c_i] = (a_v + b_v * w1) % p1
+        cp_c1 = flint.nmod_mat(rows_c1, p1).charpoly()
+        if (h_p1 % cp_c1).degree() >= 0:
+            return "c"
+
     pn, pc = exact_charpolys_flint(data)
     h = halved_monic_flint(pn)
     if h == Q9_POLY * X_POLY * pc:
         return "a"
-    if h == pc and data["d1"] > 0:
+    if h == pc and d1 > 0:
         return "a'"
-    if data["d1"] > 0 and (h % pc) == 0:
+    if d1 > 0 and (h % pc) == 0:
         return "b"
     return "c"
 
@@ -383,7 +406,41 @@ def _perm_order(perm_list: list) -> int:
     return ord_val
 
 
-def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple) -> dict:
+def _psi_graph_orbit_order(pc: list, ps: list, v0_idx: int) -> int:
+    """Exact index |Orb_H(v0, 0)| // |O| in O x Z/6Z via 6-sheeted BFS."""
+    n_pts = len(pc)
+    # Inverse of C is C^2; sigma is an involution:
+    pci = [0] * n_pts
+    for i, img in enumerate(pc):
+        pci[img] = i
+    seen = bytearray(6 * n_pts)
+    start = 6 * v0_idx
+    seen[start] = 1
+    stack = [start]
+    cnt = 0
+    while stack:
+        cur = stack.pop()
+        cnt += 1
+        i_pt = cur // 6
+        j_ch = cur % 6
+        n1 = 6 * pc[i_pt] + ((j_ch + 2) % 6)
+        if not seen[n1]:
+            seen[n1] = 1
+            stack.append(n1)
+        n2 = 6 * pci[i_pt] + ((j_ch + 4) % 6)
+        if not seen[n2]:
+            seen[n2] = 1
+            stack.append(n2)
+        n3 = 6 * ps[i_pt] + ((j_ch + 3) % 6)
+        if not seen[n3]:
+            seen[n3] = 1
+            stack.append(n3)
+    if (cnt % n_pts) != 0:
+        raise AssertionError("Sheeted orbit size not divisible by |O|")
+    return cnt // n_pts
+
+
+def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple, base_factor_lookup: dict = None) -> dict:
     """Exact B2025 check: whether rho (C -> E(3), sigma -> -1) factors through G, and |im(psi)|."""
     idx = {pt: i for i, pt in enumerate(pts)}
     n_pts = len(pts)
@@ -395,7 +452,7 @@ def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple) -> dict:
     except KeyError:
         return {"closed": 0, "factors": 0, "psi_order": 0, "label": "not closed under C and sigma"}
 
-    # Exact algebraic kernel witness: L = sigma C^(-1) has hat_L(i, j) = (p_L(i), (j + 1) mod 6),
+    # 1. Exact algebraic kernel witness: L = sigma C^(-1) has hat_L(i, j) = (p_L(i), (j + 1) mod 6),
     # so hat_L^(ord(p_L)) = (id_O, ord(p_L) mod 6) in ker(H -> G). If ord(p_L) % 6 != 0 (or ord(p_R) % 6 != 0),
     # ker(H -> G) is strictly non-trivial, proving |H| > |G| directly in O(|O|) time:
     ord_l = _perm_order(pl)
@@ -410,10 +467,28 @@ def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple) -> dict:
             "label": "does not factor",
         }
 
+    psi_ord = _psi_graph_orbit_order(pc, ps, idx[v0])
+
+    # 2. Exact quotient homomorphism witness: if v0 mod p_base already lies on a {C, sigma}-closed orbit O_p
+    # where rho factors through G_{O_p}, then G_O ->> G_{O_p} -> Z/6Z explicitly factors rho through G_O:
+    if base_factor_lookup is not None:
+        p_base = base_factor_lookup["p_base"]
+        v_red = (v0[0] % p_base, v0[1] % p_base, v0[2] % p_base)
+        if v_red in base_factor_lookup["factoring_points"]:
+            return {
+                "closed": 1,
+                "factors": 1,
+                "quotient_mod": p_base,
+                "psi_order": int(psi_ord),
+                "label": f"factors, psi order {psi_ord}",
+            }
+
+    # 3. Exact Schreier-Sims on G (degree n_pts) and H_disj <= Sym(O disjoint-union Z/6Z) (degree n_pts + 6,
+    # canonically isomorphic to H <= G x Z/6Z):
     g_grp = PermutationGroup([Permutation(pc), Permutation(ps)])
-    hc = [6 * pc[i] + (j + 2) % 6 for i in range(n_pts) for j in range(6)]
-    hs = [6 * ps[i] + (j + 3) % 6 for i in range(n_pts) for j in range(6)]
-    h_grp = PermutationGroup([Permutation(hc), Permutation(hs)])
+    hc_disj = pc + [n_pts + ((j + 2) % 6) for j in range(6)]
+    hs_disj = ps + [n_pts + ((j + 3) % 6) for j in range(6)]
+    h_grp = PermutationGroup([Permutation(hc_disj), Permutation(hs_disj)])
     g_ord = int(g_grp.order())
     h_ord = int(h_grp.order())
     if g_ord != h_ord:
@@ -425,7 +500,6 @@ def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple) -> dict:
             "psi_order": 0,
             "label": "does not factor",
         }
-    psi_ord = len(h_grp.orbit(6 * idx[v0])) // n_pts
     return {
         "closed": 1,
         "factors": 1,
@@ -436,7 +510,19 @@ def check_rho_and_psi_b2025(n_mod: int, pts: list, v0: tuple) -> dict:
     }
 
 
-def run_level_census(n_mod: int, t0: int) -> dict:
+def _build_base_factor_lookup(p_base: int) -> dict:
+    pts_ok = set()
+    for _sz, _kl, v_min in all_orbits_shiloach_vishkin(p_base):
+        pts_p, _m6, _mc = leaf_orbit_and_moves(p_base, v_min)
+        info = check_rho_and_psi_b2025(p_base, pts_p, v_min, None)
+        if info["factors"] == 1:
+            for pt in pts_p:
+                pts_ok.add(pt)
+    return {"p_base": p_base, "factoring_points": pts_ok}
+
+
+def run_level_census(n_mod: int, t0: int, p_base: int = 0) -> dict:
+    base_lookup = _build_base_factor_lookup(p_base) if p_base > 0 else None
     orbs = all_orbits_shiloach_vishkin(n_mod)
     elapsed = int(time.monotonic()) - t0
     print(f"mod {n_mod}: {n_mod ** 3} residues in {len(orbs)} orbits  [{elapsed} s]", flush=True)
@@ -462,21 +548,20 @@ def run_level_census(n_mod: int, t0: int) -> dict:
 
         if sz <= 1200:
             cat = classify_exact_b2017(sdata)
-            if n_mod != 27 or cat in ("a", "a'", "b"):
-                rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min)
-                law_tally[f"{cat} | {rho_info['label']}"] += 1
+            rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min, base_lookup)
+            law_tally[f"{cat} | {rho_info['label']}"] += 1
         else:
             cat, div_p = classify_num_b2017_with_modp_crosscheck(sdata)
             if (cat in ("a (num)", "a' (num)", "b (num)")) != (div_p == 1):
                 modp_disagreements += 1
             rho_info = None
             if cat.split()[0] in ("a", "a'", "b"):
-                rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min)
+                rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min, base_lookup)
 
         tally[cat] += 1
         if cat.split()[0] in ("a", "a'", "b"):
             if rho_info is None:
-                rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min)
+                rho_info = check_rho_and_psi_b2025(n_mod, sdata["pts"], v_min, base_lookup)
             active_ab.append(
                 {
                     "size": sz,
@@ -514,15 +599,24 @@ def main() -> int:
     ast_bad = _verify_ast_hygiene()
     t0 = int(time.monotonic())
 
-    res_27 = run_level_census(27, t0)
-    res_125 = run_level_census(125, t0)
-    res_343 = run_level_census(343, t0)
+    res_27 = run_level_census(27, t0, 3)
+    res_125 = run_level_census(125, t0, 5)
+    res_343 = run_level_census(343, t0, 7)
 
     # Verify positive control mod 27 matches B2017 & B2025 identically:
     ctrl27_ok = (
         ast_bad == 0
         and res_27["total_orbits"] == 118
-        and res_27["categories"] == {"a": 2, "a'": 1, "c": 115}
+        and res_27["categories"] == {"a": 2, "a'": 1, "c": 109, "c (num)": 6}
+        and res_27["law_table_le_1200"]
+        == {
+            "a | factors, psi order 3": 2,
+            "a' | factors, psi order 1": 1,
+            "c | does not factor": 51,
+            "c | factors, psi order 2": 19,
+            "c | factors, psi order 3": 3,
+            "c | factors, psi order 6": 36,
+        }
         and len(res_27["orbits_in_a_aprime_b"]) == 3
         and res_27["bfs_size_mismatches"] == 0
         and res_125["bfs_size_mismatches"] == 0
