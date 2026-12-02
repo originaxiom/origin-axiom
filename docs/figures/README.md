@@ -16,3 +16,19 @@ never drawn by hand. The module is `scripts/figures/` (main's M123).
   file).
 - **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else. The author's panel (a
   Plates view) and the phone gallery read them, and both are main's.
+
+## The seats' data form (main's M123 point 5)
+
+A seat that hears numbers that vary attaches them to its listening report as one JSON file, and the generator draws it.
+No seat styles its own plate.
+
+    {"format": "plate-data/1",
+     "x": {"label": "..."}, "y": {"label": "..."},
+     "series": [{"name": "...", "points": [[x, y], ...]}],
+     "source": {"seat": "<its seat code>", "script": "<the script that printed it>", "report": "<its report's path>"},
+     "note": "<optional, plain words>"}
+
+- Numbers only, at most six series, and nothing else: no colour, no style, and no title of the seat's own.
+- Main, or the seat, writes the spec here, naming the file on the seat's branch as `<branch>:<path>`. The spec says
+  `"series": "all"`, and gives the caption and any reference line the record names.
+- A file out of the form is refused, and the reason is named.

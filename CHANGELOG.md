@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p THE FIGURES MODULE, PATCH 3: THE SEATS' DATA FORM (P-887; main's M123 point 5) (2026-12-02)
+
+- **`plate-data/1`:** one JSON form a seat attaches to a listening report: x and y labels, series of named points, and
+  its source (the seat, its script, its report). Nothing else, so no seat styles its own plate.
+- **The generator draws it:** a spec says `"series": "all"`. A file out of the form is refused with its reason.
+  `docs/figures/README.md` documents the form.
+- **Tests:** `tests/test_figures_seat_data_m123.py`, three; on main's head the module is missing and all fail. Each of
+  nine changes to the form's rules fails a test.
+
 ## S306p THE FIGURES MODULE, PATCH 2: THE ADVISORY (P-887; main's M123 point 4) (2026-12-02)
 
 - **`scripts/figures/advisory.py`,** in `views-generated`'s passing sentence, never a refusal: the arcs and the heard

@@ -21843,3 +21843,10 @@ and forth around a known bound.
 no figure yet: today one study, the halving up the tower, and fourteen heard behaviours. They never block.
 
 0 of 19.
+
+## 2026-12-02 — One data form for the seats' figures (S306p)
+
+**What happened.** The working sessions now hand over the numbers behind a figure in one simple file format, and the
+shared generator draws them, so every figure in the record looks the same and none is styled by hand.
+
+0 of 19.

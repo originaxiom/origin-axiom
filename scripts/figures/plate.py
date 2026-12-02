@@ -19,6 +19,17 @@ THE SPEC, a small declarative file `<name>.plate.json` beside the output it draw
 
 A path is dot-separated keys and list indices ("H_a_top3.0.0"). A JSON file is read by `list`; any file by `pattern`.
 
+THE SEATS' DATA FORM [main's M123 point 5]: a seat attaches its numbers to a listening report as one JSON file of this
+form, and the generator draws it; no seat styles its own plate.
+
+    {"format": "plate-data/1",
+     "x": {"label": "..."}, "y": {"label": "..."},
+     "series": [{"name": "...", "points": [[x, y], ...]}, ...],          (numbers only; at most six series)
+     "source": {"seat": "<its seat code>", "script": "<the script that printed it>", "report": "<its report's path>"},
+     "note": "<optional, plain words>"}
+
+Nothing else: no colour, no style, no title of its own. A spec draws every series of such a file with "series": "all".
+
 WHAT A PLATE CARRIES (the rule): its caption in plain words; its stamp, naming the arc or relay, the file, the file's
 SHA-256 and the commit that holds it; and "Nothing compared with data". Its reference lines are only those the record
 names: each says where, and the place must exist. No annotation, no colour of its own: the shared style draws it.
@@ -94,7 +105,9 @@ def spec_problems(spec):
         a = spec[ax]
         if not isinstance(a, dict) or not isinstance(a.get("label"), str) or a.get("scale", "linear") not in ("linear", "log"):
             bad.append("its %s axis needs a label and a scale, linear or log" % ax)
-    if not isinstance(spec["series"], list) or not spec["series"]:
+    if spec["series"] == "all":
+        pass                                         # a seat's file in the form plate-data/1, every series it holds
+    elif not isinstance(spec["series"], list) or not spec["series"]:
         bad.append("it draws no series")
     elif len(spec["series"]) > len(STYLE.SERIES):
         bad.append("it draws more than %d series" % len(STYLE.SERIES))
@@ -147,9 +160,53 @@ def read_source(spec_path, data, root=ROOT):
     return head, {"file": rel, "sha256": hashlib.sha256(head).hexdigest(), "commit": commit.strip()}
 
 
+SEAT_FORM = "plate-data/1"
+SEAT_KEYS = {"format", "x", "y", "series", "source"}
+
+
+def seat_data_problems(d):
+    """what is wrong with a seat's data file (the form plate-data/1)"""
+    if not isinstance(d, dict) or d.get("format") != SEAT_FORM:
+        return ["it is not in the form %s" % SEAT_FORM]
+    bad = []
+    missing, extra = sorted(SEAT_KEYS - set(d)), sorted(set(d) - SEAT_KEYS - {"note"})
+    if missing:
+        bad.append("fields missing: " + ", ".join(missing))
+    if extra:
+        bad.append("fields not in the form (a seat does not style its own plate): " + ", ".join(extra))
+    for ax in ("x", "y"):
+        if ax in d and (not isinstance(d[ax], dict) or set(d[ax]) != {"label"} or not isinstance(d[ax]["label"], str)):
+            bad.append("its %s holds a label and nothing else" % ax)
+    series = d.get("series")
+    if not isinstance(series, list) or not series or len(series) > len(STYLE.SERIES):
+        bad.append("it holds one to %d series" % len(STYLE.SERIES))
+    else:
+        for i, s in enumerate(series, 1):
+            ok = isinstance(s, dict) and set(s) == {"name", "points"} and isinstance(s["name"], str) and \
+                isinstance(s["points"], list) and s["points"] and all(
+                    isinstance(p, list) and len(p) == 2 and all(isinstance(v, (int, float)) and not isinstance(v, bool)
+                                                                for v in p) for p in s["points"])
+            if not ok:
+                bad.append("series %d holds a name and points [[x, y], ...] of numbers, and nothing else" % i)
+    src = d.get("source")
+    if "source" in d and (not isinstance(src, dict) or not isinstance(src.get("seat"), str) or not src.get("seat")):
+        bad.append("its source names the seat")
+    return bad
+
+
 def points(spec, raw):
     """[{name, points}] drawn from the file's bytes"""
     out, parsed = [], None
+    if spec["series"] == "all":
+        try:
+            parsed = json.loads(raw.decode("utf-8"))
+        except ValueError:
+            raise ValueError("the seat's data is not JSON")
+        bad = seat_data_problems(parsed)
+        if bad:
+            raise ValueError("the seat's data: " + "; ".join(bad))
+        series = [{"name": s["name"], "points": [[float(x), float(y)] for x, y in s["points"]]} for s in parsed["series"]]
+        return series, _refs(spec, parsed)
     for s in spec["series"]:
         if "pattern" in s:
             text = raw.decode("utf-8", "replace")
@@ -161,6 +218,10 @@ def points(spec, raw):
         if not pts:
             raise ValueError("series %r draws no point from its file" % s["name"])
         out.append({"name": s["name"], "points": pts})
+    return out, _refs(spec, parsed, raw)
+
+
+def _refs(spec, parsed, raw=None):
     refs = []
     for r in spec.get("reference_lines") or []:
         v = r["value"]
@@ -169,7 +230,7 @@ def points(spec, raw):
                 parsed = json.loads(raw.decode("utf-8"))
             v = walk(parsed, v)
         refs.append({"axis": r["axis"], "value": float(v), "name": r["name"], "named_in": r["named_in"]})
-    return out, refs
+    return refs
 
 
 def where(spec_path, src, root=ROOT):
