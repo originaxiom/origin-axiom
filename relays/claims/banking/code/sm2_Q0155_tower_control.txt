@@ -1,0 +1,6 @@
+|G_k| for k = 2..5: [24, 216, 1944, 52488]; d_3, d_4, d_5 = [2, 2, 3]
+k = 6: 2061 collisions on O_81 from 3000 random words, 1962 non-trivial; F_3-rank of their translations on O_729: 3
+DECISIVE: |G_3|, |G_4|, |G_5| = 216, 1944, 52488 by closure, so d_3, d_4, d_5 = 2, 2, 3: True
+DECISIVE: on O_729, kernel elements of G_6 ->> G_5 found by collision span an F_3-space of dimension 7 (d_6 = 7), from at least 30 collisions: False
+NOT COMPUTED: d_7 .. d_11, the cubing ranks above k = 6 and |G_11| = 24 * 3^68 (the producer's frozen certificate, not on main)
+RESULT: the checks do not reproduce: ['d_6']
