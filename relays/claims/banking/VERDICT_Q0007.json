@@ -1,0 +1,22 @@
+{
+ "card": "Q0007",
+ "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code takes every orbit of L and R, with their inverses, on (Z/N)^3 at N = 27, 25, 5, 7, 11, 13 and 49: 118, 72, 10, 15, 26, 27 and 149 orbits, 417 in all. The 21 left out above 2400 points are all at mod 49 (14 of 3136 points, 7 of 3528). C and X keep every orbit, and W, the six-move sum, is symmetric on each. On every orbit up to 2400 points it computes p_neutral on the C-invariant functions and S on the charged sector q = 1 exactly: S over GF(p) for primes p == 1 mod 3 near 2^62, joined by CRT past 2 * 7^d_1. This is exact up to 2400 points, where the card is exact only to 1200. The halving holds, in (a), (a') or (b), on exactly three orbits: the three 72-point orbits on the cusp's leaf mod 27, two in (a) and one in (a'). Every other orbit is in (c), including the 14 orbits with no size-3 C-orbit (S = 1), which this seat reads as B2016's (c) does, as its expectation said. Scope: higher levels are not censused, as on the card, and the 21 large orbits at mod 49 are left out, as on the card. The control drops X^-1 from W, and no orbit then holds the halving: exit 1. The run takes about 140 s.",
+ "script": {
+  "path": "relays/claims/banking/q0007_own.py",
+  "sha256": "8ff12fae2d9abc80",
+  "run_as": "python3 relays/claims/banking/q0007_own.py",
+  "control": "python3 relays/claims/banking/q0007_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "93a2c33ef392afd9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
