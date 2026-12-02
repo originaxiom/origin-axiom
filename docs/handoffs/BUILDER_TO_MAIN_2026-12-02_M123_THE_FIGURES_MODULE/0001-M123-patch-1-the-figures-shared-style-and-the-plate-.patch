@@ -1,0 +1,1163 @@
+From 4b148554ba7214fc0e148a1aacf3ec0a0d92d9ac Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 2 Dec 2026 20:00:59 +0000
+Subject: [PATCH 1/3] M123, patch 1: the figures' shared style and the plate,
+ with the Markoff tower's two sectors (P-887)
+
+---
+ CHANGELOG.md                                  |  18 ++
+ PROGRESS_LOG.md                               |   9 +
+ docs/figures/MANIFEST.json                    |  24 ++
+ docs/figures/README.md                        |  18 ++
+ .../markoff-tower-two-sectors.data.json       |  97 ++++++
+ .../markoff-tower-two-sectors.plate.json      |  18 ++
+ docs/figures/markoff-tower-two-sectors.svg    |  54 ++++
+ docs/views/BANKED_BY_JOINT.md                 |  32 +-
+ docs/views/CONTEXT_RECOVERY.md                |   2 +-
+ docs/views/THE_SPINE.md                       |   3 +-
+ scripts/figures/plate.py                      | 280 ++++++++++++++++++
+ scripts/figures/style.py                      | 193 ++++++++++++
+ tests/test_figures_plate_m123.py              | 177 +++++++++++
+ 13 files changed, 901 insertions(+), 24 deletions(-)
+ create mode 100644 docs/figures/MANIFEST.json
+ create mode 100644 docs/figures/README.md
+ create mode 100644 docs/figures/markoff-tower-two-sectors.data.json
+ create mode 100644 docs/figures/markoff-tower-two-sectors.plate.json
+ create mode 100644 docs/figures/markoff-tower-two-sectors.svg
+ create mode 100644 scripts/figures/plate.py
+ create mode 100644 scripts/figures/style.py
+ create mode 100644 tests/test_figures_plate_m123.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 1aaefd2c7..18defce39 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,23 @@
+ # Changelog
+ 
++## S306p THE FIGURES MODULE, PATCH 1: THE SHARED STYLE AND THE PLATE (P-887; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; main's M123) (2026-12-02)
++
++- **`scripts/figures/style.py`:**
++  - one palette (six categorical colours in a fixed order), one typeface and one spacing, light and dark in one SVG
++    (CSS prefers-color-scheme), legible on a phone;
++  - drawn by its own few lines, not a plotting library, so the same data gives the same bytes on any machine.
++- **`scripts/figures/plate.py`:** one plate from one committed output file, by a spec beside it.
++  - The spec names the data file, its series (a JSON list by path, or a text file by pattern), its axes, its labels and
++    its reference lines. A reference line must cite where the record names it, and the place must exist.
++  - The plate is stamped with its owner, the file, its SHA-256, the commit and "Nothing compared with data".
++  - A file whose working copy differs from HEAD's is refused.
++  - It writes `figures/<plate>.svg` and its data in the arc's folder or beside the spec, and `docs/figures/MANIFEST.json`.
++  - `--check` writes nothing.
++- **The first plate:** the Markoff tower's two sectors (H37, H38), from agy-002's committed `a2_v1_out.json` on its
++  branch, with the Ramanujan bound named by H3.
++- **Tests:** `tests/test_figures_plate_m123.py`, seven; on main's head the module is missing and all fail. Each of
++  sixteen changes to the rules fails a test.
++
+ ## S306p NO HEARD LINE GOES UNREAD: AN ADVISORY FOR THE HEARD LEDGER (P-887; main's M122) (2026-12-02)
+ 
+ - **`docs/HEARD_LEDGER.md`** gives every behaviour heard in listening a line; a cold reader fills its wall reading.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 6c35f928e..246203a9c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21827,3 +21827,12 @@
+ entered, and count the lines no one has followed further. They remind; they never block.
+ 
+ 0 of 19.
++
++## 2026-12-02 — The first generated figure: the Markoff tower's two sectors (S306p)
++
++**What happened.** Results whose numbers vary now get figures drawn by code from the files that hold them, all in one
++style and readable on a phone. Each figure names its source file and states that nothing in it is compared with
++experiment. The first one shows, level by level up the Markoff tower, how the leading value of two sectors passes back
++and forth around a known bound.
++
++0 of 19.
+diff --git a/docs/figures/MANIFEST.json b/docs/figures/MANIFEST.json
+new file mode 100644
+index 000000000..d045a6096
+--- /dev/null
++++ b/docs/figures/MANIFEST.json
+@@ -0,0 +1,24 @@
++{
++ "note": "every plate of the record (scripts/figures/plate.py; main's M123): its line, its owner, its SVG and data, its spec and its committed source. Generated: do not edit by hand.",
++ "plates": [
++  {
++   "data": "docs/figures/markoff-tower-two-sectors.data.json",
++   "heard": [
++    "H37",
++    "H38"
++   ],
++   "line": "the Markoff tower",
++   "owner": "relays/a2_v1_voice1_tower on agy-002/verify",
++   "plate": "markoff-tower-two-sectors",
++   "source": {
++    "branch": "agy-002/verify",
++    "commit": "0ca025e8e83ba25bd75ab1a51f0fe899f317b8a2",
++    "file": "relays/a2_v1_voice1_tower/a2_v1_out.json",
++    "sha256": "756edd4e511df657bbc8abbc6ed0869a0a0b217273f8ede5072108072bc67c98"
++   },
++   "spec": "docs/figures/markoff-tower-two-sectors.plate.json",
++   "svg": "docs/figures/markoff-tower-two-sectors.svg",
++   "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors"
++  }
++ ]
++}
+diff --git a/docs/figures/README.md b/docs/figures/README.md
+new file mode 100644
+index 000000000..d808c9059
+--- /dev/null
++++ b/docs/figures/README.md
+@@ -0,0 +1,18 @@
++# Figures
++
++The author's rule (`WORKING_RULES.md`, "A RESULT THAT VARIES CARRIES A FIGURE", 2026-12-02): a result whose numbers
++change with something carries at least one plate, generated by code from the committed output file in the shared style,
++never drawn by hand. The module is `scripts/figures/` (main's M123).
++
++- **A plate's spec** is a small JSON file, `<name>.plate.json`, beside the output it draws. `scripts/figures/plate.py`
++  gives its form.
++- **Generate:** `python3 scripts/figures/plate.py` writes every plate (`figures/<plate>.svg` and its data) and this
++  folder's `MANIFEST.json`.
++- **Check:** `python3 scripts/figures/plate.py --check` writes nothing and says what is not current.
++- **A seat's output** stays on the seat's branch. Its spec lives here and names it as `<branch>:<path>`. The plate and
++  its data are written in this folder.
++- **What a plate carries:** a caption in plain words; its source, the file's SHA-256 and the commit; "Nothing compared
++  with data"; and only reference lines the record names, each citing where (an arc, a register row, a heard line or a
++  file).
++- **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else. The author's panel (a
++  Plates view) and the phone gallery read them, and both are main's.
+diff --git a/docs/figures/markoff-tower-two-sectors.data.json b/docs/figures/markoff-tower-two-sectors.data.json
+new file mode 100644
+index 000000000..b7bf22cdb
+--- /dev/null
++++ b/docs/figures/markoff-tower-two-sectors.data.json
+@@ -0,0 +1,97 @@
++{
++ "caption": "Up the Markoff tower, level n = 2 to 8, the leading eigenvalue of the new fibre in each of its two sectors: the three isomorphic O(2) bundles and the mixed U(1) bundle. The dashed line is the 3-regular Ramanujan bound. The lead passes between the sectors at n = 7 and back at n = 8.",
++ "kind": "line",
++ "owner": "relays/a2_v1_voice1_tower on agy-002/verify",
++ "plate": "markoff-tower-two-sectors",
++ "reference_lines": [
++  {
++   "axis": "y",
++   "name": "Ramanujan bound 2 sqrt 2 / 3",
++   "named_in": "H3",
++   "value": 0.942809041582
++  }
++ ],
++ "series": [
++  {
++   "name": "O(2) sector",
++   "points": [
++    [
++     2.0,
++     0.8819171
++    ],
++    [
++     3.0,
++     0.98650733
++    ],
++    [
++     4.0,
++     0.94534774
++    ],
++    [
++     5.0,
++     0.93674103
++    ],
++    [
++     6.0,
++     0.94919752
++    ],
++    [
++     7.0,
++     0.94620361
++    ],
++    [
++     8.0,
++     0.9476889
++    ]
++   ]
++  },
++  {
++   "name": "U(1) sector",
++   "points": [
++    [
++     2.0,
++     0.66666667
++    ],
++    [
++     3.0,
++     0.95979508
++    ],
++    [
++     4.0,
++     0.84220663
++    ],
++    [
++     5.0,
++     0.92824023
++    ],
++    [
++     6.0,
++     0.93742678
++    ],
++    [
++     7.0,
++     0.95102495
++    ],
++    [
++     8.0,
++     0.94321308
++    ]
++   ]
++  }
++ ],
++ "source": {
++  "branch": "agy-002/verify",
++  "commit": "0ca025e8e83ba25bd75ab1a51f0fe899f317b8a2",
++  "file": "relays/a2_v1_voice1_tower/a2_v1_out.json",
++  "sha256": "756edd4e511df657bbc8abbc6ed0869a0a0b217273f8ede5072108072bc67c98"
++ },
++ "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors",
++ "x": {
++  "label": "level n (the Markoff orbit mod 3^n)",
++  "scale": "linear"
++ },
++ "y": {
++  "label": "leading eigenvalue of the new fibre",
++  "scale": "linear"
++ }
++}
+diff --git a/docs/figures/markoff-tower-two-sectors.plate.json b/docs/figures/markoff-tower-two-sectors.plate.json
+new file mode 100644
+index 000000000..8d64bc411
+--- /dev/null
++++ b/docs/figures/markoff-tower-two-sectors.plate.json
+@@ -0,0 +1,18 @@
++{
++ "plate": "markoff-tower-two-sectors",
++ "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors",
++ "caption": "Up the Markoff tower, level n = 2 to 8, the leading eigenvalue of the new fibre in each of its two sectors: the three isomorphic O(2) bundles and the mixed U(1) bundle. The dashed line is the 3-regular Ramanujan bound. The lead passes between the sectors at n = 7 and back at n = 8.",
++ "line": "the Markoff tower",
++ "data": "agy-002/verify:relays/a2_v1_voice1_tower/a2_v1_out.json",
++ "kind": "line",
++ "x": {"label": "level n (the Markoff orbit mod 3^n)", "scale": "linear"},
++ "y": {"label": "leading eigenvalue of the new fibre", "scale": "linear"},
++ "series": [
++  {"name": "O(2) sector", "list": "gauge_sector_decomposition_n2_to_n8", "x": "n", "y": "H_a_top3.0.0"},
++  {"name": "U(1) sector", "list": "gauge_sector_decomposition_n2_to_n8", "x": "n", "y": "H_mix_top3.0.0"}
++ ],
++ "reference_lines": [
++  {"axis": "y", "value": "ramanujan_3reg", "name": "Ramanujan bound 2 sqrt 2 / 3", "named_in": "H3"}
++ ],
++ "heard": ["H37", "H38"]
++}
+diff --git a/docs/figures/markoff-tower-two-sectors.svg b/docs/figures/markoff-tower-two-sectors.svg
+new file mode 100644
+index 000000000..972033ea1
+--- /dev/null
++++ b/docs/figures/markoff-tower-two-sectors.svg
+@@ -0,0 +1,54 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 509" width="100%" role="img" aria-label="The Markoff tower: the new fibre's leading eigenvalue in its two sectors">
++<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
++<rect width="720" height="509" fill="var(--bg)"/>
++<text x="76" y="30" font-size="17" font-weight="600">The Markoff tower: the new fibre's leading eigenvalue in its two sectors</text>
++<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0.6</text>
++<line x1="76" x2="696" y1="292.00" y2="292.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="296.00" font-size="12" text-anchor="end" class="m">0.7</text>
++<line x1="76" x2="696" y1="216.00" y2="216.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="220.00" font-size="12" text-anchor="end" class="m">0.8</text>
++<line x1="76" x2="696" y1="140.00" y2="140.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="144.00" font-size="12" text-anchor="end" class="m">0.9</text>
++<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
++<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">1</text>
++<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">2</text>
++<line x1="282.67" x2="282.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="282.67" y="388" font-size="12" text-anchor="middle" class="m">4</text>
++<line x1="489.33" x2="489.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="489.33" y="388" font-size="12" text-anchor="middle" class="m">6</text>
++<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
++<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">8</text>
++<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
++<text x="386.00" y="408" font-size="13" text-anchor="middle">level n (the Markoff orbit mod 3^n)</text>
++<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">leading eigenvalue of the new fibre</text>
++<line x1="76" x2="696" y1="107.47" y2="107.47" stroke="var(--ref)" stroke-width="1" stroke-dasharray="5 4"/>
++<text x="82" y="101.47" font-size="12" class="m" paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round">Ramanujan bound 2 sqrt 2 / 3</text>
++<path d="M76.00 153.74 L179.33 74.25 L282.67 105.54 L386.00 112.08 L489.33 102.61 L592.67 104.89 L696.00 103.76" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="76.00" cy="153.74" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="179.33" cy="74.25" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="282.67" cy="105.54" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="386.00" cy="112.08" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="102.61" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="592.67" cy="104.89" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="696.00" cy="103.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<path d="M76.00 317.33 L179.33 94.56 L282.67 183.92 L386.00 118.54 L489.33 111.56 L592.67 101.22 L696.00 107.16" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
++<circle cx="76.00" cy="317.33" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="179.33" cy="94.56" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="282.67" cy="183.92" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="386.00" cy="118.54" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="489.33" cy="111.56" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="592.67" cy="101.22" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="696.00" cy="107.16" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
++<text x="94" y="50" font-size="13">O(2) sector</text>
++<rect x="206" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
++<text x="224" y="50" font-size="13">U(1) sector</text>
++<text x="76" y="430" font-size="12">Up the Markoff tower, level n = 2 to 8, the leading eigenvalue of the new fibre in each of its two</text>
++<text x="76" y="446" font-size="12">sectors: the three isomorphic O(2) bundles and the mixed U(1) bundle. The dashed line is the 3-regular</text>
++<text x="76" y="462" font-size="12">Ramanujan bound. The lead passes between the sectors at n = 7 and back at n = 8.</text>
++<text x="76" y="478" font-size="10" class="m">relays/a2_v1_voice1_tower on agy-002/verify; relays/a2_v1_voice1_tower/a2_v1_out.json on agy-002/verify</text>
++<text x="76" y="491" font-size="10" class="m">SHA-256 756edd4e511df657bbc8abbc6ed0869a0a0b217273f8ede5072108072bc67c98</text>
++<text x="76" y="504" font-size="10" class="m">commit 0ca025e8e83b. Nothing compared with data.</text>
++</svg>
+diff --git a/docs/views/BANKED_BY_JOINT.md b/docs/views/BANKED_BY_JOINT.md
+index 0772b98da..a7eb8430f 100644
+--- a/docs/views/BANKED_BY_JOINT.md
++++ b/docs/views/BANKED_BY_JOINT.md
+@@ -1,10 +1,10 @@
+ <!-- GENERATED by scripts/views/generate.py (scripts/queue/banked.py) -- DO NOT EDIT BY HAND.
+-     Source of truth: the cards on the queue's branch, built from the queue's branch at 60b6eaae17234f4dcaab7c70fdd5f89e3fe3190d.
++     Source of truth: the cards on the queue's branch, built from the queue's branch at e24dd6918cab1cb3988b4808f0d20e9023af75ae.
+      Hand-editing a generated view reintroduces exactly the drift it prevents. -->
+ 
+ # The banked cards by joint
+ 
+-Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 57 card(s) listed; 0 under none, 0 unread.
++Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 51 card(s) listed; 0 under none, 0 unread.
+ 
+ ## A01 (7)
+ 
+@@ -247,7 +247,7 @@
+ |---|---|---|---|
+ | Q0037 | conditions | P-614 (with P-414 and P-157, as the row cites them); GENESIS v1.12's "Dirac against Majorana … which no arc computes" (§8, computed nowhere yet) | “on the root, breaking U1-η by a 27 singlet vev leaves no discrete symmetry beyond the SM” |
+ 
+-## P-629 (8)
++## P-629 (7)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+@@ -258,7 +258,6 @@
+ | Q0106 (refiles Q0063 ← Q0094 ← Q0080) | conditions | A01, A03, S01, P-629, P-630, P-694, P-845, P-882, mass, mixing | “Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization” |
+ | Q0113 | conditions | P-629, P-845, P-882 | “SL(2, Z)-equivariant rank-2 lattice Weil-theta forms L_N (N in {3, 7, 11, 15, 19}) and L'_15: equianharmonic chiral-sector locking at omega_+ and zero-parameter boundary-to-interior stabilization of V_odd(tau) (0 of 19)” |
+ | Q0175 (refiles Q0064 ← Q0081) | conditions | P-882, P-630, P-629, A01, A03 | “Exact (Z/18Z)^2 \|x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting” |
+-| Q0195 (refiles Q0017 ← Q0187) | conditions | P-629, P-845, P-882 | “Levels k = 3, 4 universal tensor-halving and frozen golden defect on O_{27}, O_{81} x Leg(5), Level-30 exact halving, Leg(5) chiral walk Pauli algebra, E_{phi^2}-projected mirror lock, zero-parameter full-6D Siegel I4/I6 interior stabilizat” |
+ 
+ ## P-630 (15)
+ 
+@@ -328,7 +327,7 @@
+ |---|---|---|---|
+ | Q0150 (refiles Q0051) | conditions | P-755, P-882 | “All-odd-prime branchless quadratic-character point-count law #X_kappa(F_p) = p^2 + ((kappa - 2)/p)(3 + ((kappa + 2)/p)) p + 1 via affine conic fibration (B1990) (P-755, P-882) (0 of 19)” |
+ 
+-## P-845 (10)
++## P-845 (9)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+@@ -341,7 +340,6 @@
+ | Q0113 | conditions | P-629, P-845, P-882 | “SL(2, Z)-equivariant rank-2 lattice Weil-theta forms L_N (N in {3, 7, 11, 15, 19}) and L'_15: equianharmonic chiral-sector locking at omega_+ and zero-parameter boundary-to-interior stabilization of V_odd(tau) (0 of 19)” |
+ | Q0114 | conditions | P-630, P-845, P-882 | “Explicit PSL(2, F_5) central-sum K_5 unitary intertwiner Leg(5) ~= H_{5,2}^even (+) H_{5,1}^even and exact SL(2, Z)-invariant Weierstrass/Siegel Weil-triplet ratios R_5^wp(omega_+) = 1/4 and R_5^wp(i) = 7/23 (0 of 19)” |
+ | Q0117 (refiles Q0115 ← Q0025) | conditions | S02, P-845, P-882 | “All-odd-N Weil chiral-index, universal flip-trace, spinor-parity, mod-4 mirror dichotomy, and CRT 15 = 3 x 5 factorization theorem (refiles Q0115 / Q0025 with exact integer DECISIVE formatting and complete algebraic proof on the card, 0 of” |
+-| Q0195 (refiles Q0017 ← Q0187) | conditions | P-629, P-845, P-882 | “Levels k = 3, 4 universal tensor-halving and frozen golden defect on O_{27}, O_{81} x Leg(5), Level-30 exact halving, Leg(5) chiral walk Pauli algebra, E_{phi^2}-projected mirror lock, zero-parameter full-6D Siegel I4/I6 interior stabilizat” |
+ 
+ ## P-847 (3)
+ 
+@@ -351,7 +349,7 @@
+ | Q0088 | conditions | I-37, I-35, A04, A05, Higgs, Yukawa, P-847 | “E_8 -> Spin(10)\|_{+P_5} x SU(3)_fam x U(1)_q filters [480 -> 192] Yukawa root triples onto one shared family triplet (P1), Dolbeault Weitzenbock closure forces holomorphy (P2), and B1744 Szego oddness makes C04 hypercharge reading a Z_2 tor” |
+ | Q0090 | conditions | S01, S02, A01, A04, A05, I-35, I-37, Higgs, Yukawa, P-374, P-847 | “Explicit operator countermodels certify the 5x5 identity response matrix R = I_5 (F_2-rank 5, det 1) across the five structural switches (S02 orientation, C04 hypercharge reading, +P_5 doublet parity, P_M matter parity, and boundary cusp lo” |
+ 
+-## P-876 (5)
++## P-876 (4)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+@@ -359,9 +357,8 @@
+ | Q0019 | supports | P-876 | “Blind cross-family second computation verifying physical's C8 two-register E_8 theorem (SL(2, F_25) 13+3 in Ss(16) subset E_8 and commuting BD_5 dihedral sheet lift collapse the peripheral adjoint spin kernel from 8 to 0) (0 of 19)” |
+ | Q0156 (refiles Q0142 ← Q0048) | conditions | P-882, P-876, P-374 | “Coupled E_8 two-register group G_E8 (order 156,000, abelianization Z/2), complete 15,625-point F_25 Markoff variety with cusp-leaf 4-orbit subgroup and Frobenius/swap partition, Q_3/2T/BD_5 Hom table and Lagrange obstruction, and B704 Q-irr” |
+ | Q0180 | conditions | A07, A08, C05, C07, P-630, P-876, P-882, P-887, S01 | “Roadmap Step 3 stationary boundary response with both Q0008 registers in one total action S_tot = S_bos + S_spin, Calderon / J-Lagrangian boundary-flux domain, Gauss-flux stationarity and second variation, and kinetic-normalized Fix(C) Schu” |
+-| Q0185 (refiles Q0146 ← Q0178) | conditions | P-887, S02, S03, P-876, P-886 | “Intrinsic topology, Stallings-Brown fibredness, finite-target orbits, and two-register E8 peripheral boundary domains across m004, m015 (knot 5_2), and s447 (0 of 19)” |
+ 
+-## P-882 (33)
++## P-882 (32)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+@@ -397,7 +394,6 @@
+ | Q0173 (refiles Q0154) | conditions | P-630, P-882, P-887, S01 | “Universal 3-point Fix(C) anchor across O_{3^k}, Neumann Green's bound, zero-parameter 3x3 bulk-eliminated Schur complement (flat symmetric vs curved Q_216 chiral vorticity), and all-N symbolic collar Sym^2((L R)^n) vs bidirectional Cesaro w” |
+ | Q0175 (refiles Q0064 ← Q0081) | conditions | P-882, P-630, P-629, A01, A03 | “Exact (Z/18Z)^2 \|x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting” |
+ | Q0180 | conditions | A07, A08, C05, C07, P-630, P-876, P-882, P-887, S01 | “Roadmap Step 3 stationary boundary response with both Q0008 registers in one total action S_tot = S_bos + S_spin, Calderon / J-Lagrangian boundary-flux domain, Gauss-flux stationarity and second variation, and kinetic-normalized Fix(C) Schu” |
+-| Q0195 (refiles Q0017 ← Q0187) | conditions | P-629, P-845, P-882 | “Levels k = 3, 4 universal tensor-halving and frozen golden defect on O_{27}, O_{81} x Leg(5), Level-30 exact halving, Leg(5) chiral walk Pauli algebra, E_{phi^2}-projected mirror lock, zero-parameter full-6D Siegel I4/I6 interior stabilizat” |
+ 
+ ## P-884 (1)
+ 
+@@ -405,15 +401,14 @@
+ |---|---|---|---|
+ | Q0085 (refiles Q0071) | conditions | A01, A02, A03, S01, S02, P-373, P-374, P-845, P-884 | “Cl(-15) Gauss genus Weil separation and prime-2 Level-30 alignment, homogeneous SL(2,Z) x Gamma_0(2) parity wall, Jacobi-Heisenberg 1-bit Galois torsor, and Cl(16)/E_8 Spin(13) x Spin(3) bridge (0 of 19)” |
+ 
+-## P-886 (3)
++## P-886 (2)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+ | Q0168 (refiles Q0119 ← Q0110) | conditions | P-886 (THE_CHAIN_STATUS row 1, registered by main's M95) | “Row 1's census (A94), refiled on main's frozen inputs and full history: under thirteen orderings of descriptions and objects, m004 is first and alone only with restrictions on eleven, "a knot complement in S^3" rescuing each of them, applie” |
+ | Q0169 (refiles Q0162 ← Q0160 ← Q0161) | conditions | P-886, P-887 (the roadmap's root: S02, S03 and the restriction "a knot complement in S^3"; step 1) | “The root (roadmap step 1): with S02's "orientable", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 "orientable" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and” |
+-| Q0185 (refiles Q0146 ← Q0178) | conditions | P-887, S02, S03, P-876, P-886 | “Intrinsic topology, Stallings-Brown fibredness, finite-target orbits, and two-register E8 peripheral boundary domains across m004, m015 (knot 5_2), and s447 (0 of 19)” |
+ 
+-## P-887 (9)
++## P-887 (4)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+@@ -421,11 +416,6 @@
+ | Q0169 (refiles Q0162 ← Q0160 ← Q0161) | conditions | P-886, P-887 (the roadmap's root: S02, S03 and the restriction "a knot complement in S^3"; step 1) | “The root (roadmap step 1): with S02's "orientable", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 "orientable" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and” |
+ | Q0173 (refiles Q0154) | conditions | P-630, P-882, P-887, S01 | “Universal 3-point Fix(C) anchor across O_{3^k}, Neumann Green's bound, zero-parameter 3x3 bulk-eliminated Schur complement (flat symmetric vs curved Q_216 chiral vorticity), and all-N symbolic collar Sym^2((L R)^n) vs bidirectional Cesaro w” |
+ | Q0180 | conditions | A07, A08, C05, C07, P-630, P-876, P-882, P-887, S01 | “Roadmap Step 3 stationary boundary response with both Q0008 registers in one total action S_tot = S_bos + S_spin, Calderon / J-Lagrangian boundary-flux domain, Gauss-flux stationarity and second variation, and kinetic-normalized Fix(C) Schu” |
+-| Q0183 | conditions | P-887 (Step 3 source law on the lifted sheet channels) | “The two lowest sheet-doublet spinor modes give zero temporal charge in a lifted channel” |
+-| Q0184 | conditions | P-887 (Step 3 constrained variations of the electric source) | “Gauss reduction gives a positive source quartic on the two-register seam” |
+-| Q0185 (refiles Q0146 ← Q0178) | conditions | P-887, S02, S03, P-876, P-886 | “Intrinsic topology, Stallings-Brown fibredness, finite-target orbits, and two-register E8 peripheral boundary domains across m004, m015 (knot 5_2), and s447 (0 of 19)” |
+-| Q0193 | conditions | P-887 (Step 3 static action with gravity and Step 7 dimension gate) | “A positive static lapse cannot sustain a complete finite-volume hyperbolic slice under null convergence” |
+-| Q0194 | conditions | P-887 (Step 3, transport of the source and physical domain; Step 7, time extension) | “The Milne extension carries the massless end response in conformal time” |
+ 
+ ## S01 (5)
+ 
+@@ -437,7 +427,7 @@
+ | Q0173 (refiles Q0154) | conditions | P-630, P-882, P-887, S01 | “Universal 3-point Fix(C) anchor across O_{3^k}, Neumann Green's bound, zero-parameter 3x3 bulk-eliminated Schur complement (flat symmetric vs curved Q_216 chiral vorticity), and all-N symbolic collar Sym^2((L R)^n) vs bidirectional Cesaro w” |
+ | Q0180 | conditions | A07, A08, C05, C07, P-630, P-876, P-882, P-887, S01 | “Roadmap Step 3 stationary boundary response with both Q0008 registers in one total action S_tot = S_bos + S_spin, Calderon / J-Lagrangian boundary-flux domain, Gauss-flux stationarity and second variation, and kinetic-normalized Fix(C) Schu” |
+ 
+-## S02 (11)
++## S02 (10)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+@@ -451,15 +441,13 @@
+ | Q0117 (refiles Q0115 ← Q0025) | conditions | S02, P-845, P-882 | “All-odd-N Weil chiral-index, universal flip-trace, spinor-parity, mod-4 mirror dichotomy, and CRT 15 = 3 x 5 factorization theorem (refiles Q0115 / Q0025 with exact integer DECISIVE formatting and complete algebraic proof on the card, 0 of” |
+ | Q0167 (refiles Q0116) | conditions | P-882, P-374, P-630, S02 | “Canonical metaplectic spin double cover tilde_G_k = G_k x_{S_4} 2O of the pure 3-adic Markoff tower: proved all-k 3-group theorem and 2O-vs-2T obstruction against H_3^+, single-tick Dirac-Lichnerowicz factorization D_sigma^2 = 3 I + T_cat,” |
+ | Q0169 (refiles Q0162 ← Q0160 ← Q0161) | conditions | P-886, P-887 (the roadmap's root: S02, S03 and the restriction "a knot complement in S^3"; step 1) | “The root (roadmap step 1): with S02's "orientable", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 "orientable" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and” |
+-| Q0185 (refiles Q0146 ← Q0178) | conditions | P-887, S02, S03, P-876, P-886 | “Intrinsic topology, Stallings-Brown fibredness, finite-target orbits, and two-register E8 peripheral boundary domains across m004, m015 (knot 5_2), and s447 (0 of 19)” |
+ 
+-## S03 (3)
++## S03 (2)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+ | Q0078 (refiles Q0060) | refutes | P-642, S02, S03, CKM, theta | “Finite composite-level model (N = 15, 105) refutes the single-Z/2 laundering conjecture on P-642 and proves the faithful group is elementary abelian (Z/2Z)^r (r = 2 on K020/B446 tower moments, r = 3 with B786 matrix reversal)” |
+ | Q0169 (refiles Q0162 ← Q0160 ← Q0161) | conditions | P-886, P-887 (the roadmap's root: S02, S03 and the restriction "a knot complement in S^3"; step 1) | “The root (roadmap step 1): with S02's "orientable", S03 (H_1 torsion-free) does the knot complement's work on D5, M1, M2, M3 and M5 (on D1 and D2 "orientable" alone does it), not on M6 (two two-cusped members tie); D4 printed undecided, and” |
+-| Q0185 (refiles Q0146 ← Q0178) | conditions | P-887, S02, S03, P-876, P-886 | “Intrinsic topology, Stallings-Brown fibredness, finite-target orbits, and two-register E8 peripheral boundary domains across m004, m015 (knot 5_2), and s447 (0 of 19)” |
+ 
+ ## the 19: ckm (1)
+ 
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index a22173353..2ea42a6da 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p THE FIGURES MODULE, PATCH 1: THE SHARED STYLE AND THE PLATE (P-887; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; main's M123) (2026-12-02)”
+ - “S306p NO HEARD LINE GOES UNREAD: AN ADVISORY FOR THE HEARD LEDGER (P-887; main's M122) (2026-12-02)”
+ - “S306p M121 LANDED (THE COUNT: AN UNOBTAINABLE COLUMN, FRAMES NAMED, THE OVERLAP TRACKED APART); AGY-002'S TOWER NOT SILENT (HEARD, H37 TO H41) (P-885, P-887) (2026-12-02)”
+ - “S306p THE COUNT'S DRAFT: AN UNOBTAINABLE COLUMN, EACH ROW'S FRAME NAMED, THE HAND AND THE HIGGS BIT APART FROM C01 TO C09 (P-885, P-887; chat1's A102 § 2; main's M110 and M121) (2026-12-02)”
+@@ -60,7 +61,6 @@
+ - “S306p HEARD LEDGER H31 TO H33 (MIXED MODULI); CHAT1'S A101 AND A102 ANSWERED; M121 TO THE BUILDER (P-885, P-887) (2026-12-02)”
+ - “S306p THE LEDGER OF HEARD BEHAVIOUR, AND ITS FIRST WALL READING (P-887) (2026-12-02)”
+ - “S306p REVIEW 95'S TWO ITEMS: THE PINNED VIEW KEEPS ITSELF, AND THE SCHEMA HOLDS THE SIX HOURS (the framework's thin path; P-885; R95-1, R95-2; main's M120) (2026-12-02)”
+-- “S306p M119 LANDED (A REVIEW-OPENING KIT); B2025 DATED NOTE: AGY-EXP'S AX-L3, A PROOF FOR EVERY LEVEL CLAIMED (P-885, P-887) (2026-12-02)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index e66a101c1..7462da9dd 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1609 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1610 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2001,6 +2001,7 @@
+ ## 2026-12-02
+ 
+ - — `test_banked_by_joint_m116.py` 
++- — `test_figures_plate_m123.py` 
+ - — `test_heard_ledger_m122.py` 
+ - — `test_open_review_m119.py` 
+ - — `test_queue_abstain_m114.py` 
+diff --git a/scripts/figures/plate.py b/scripts/figures/plate.py
+new file mode 100644
+index 000000000..d94fe41c9
+--- /dev/null
++++ b/scripts/figures/plate.py
+@@ -0,0 +1,280 @@
++#!/usr/bin/env python3
++"""A plate: one figure from one committed output file (main's M123 point 2; WORKING_RULES "A RESULT THAT VARIES CARRIES
++A FIGURE", 2026-12-02; register row P-887).
++
++THE SPEC, a small declarative file `<name>.plate.json` beside the output it draws:
++
++    {"plate": "<id: lower case, digits, dashes>", "title": "...", "caption": "<plain words: what is shown>",
++     "line": "<the gallery's group: the Markoff tower, the weave, the census, ...>",
++     "data": "<the output file, relative to the spec>" | "<branch>:<path>" (a file committed on a seat's branch),
++     "kind": "line" | "scatter" | "bar",
++     "x": {"label": "...", "scale": "linear" | "log"}, "y": {...},
++     "series": [{"name": "...", "list": "<a list in the JSON, by its path>", "x": "<path in each item>",
++                 "y": "<path in each item>"}
++                | {"name": "...", "pattern": "<a regular expression with groups x and y, one point per match>"}],
++     "reference_lines": [{"axis": "x" | "y", "value": <number> | "<its path in the JSON>", "name": "<its name>",
++                          "named_in": "<where the record names it: an arc B<n>, a register row P-<n>, a heard line
++                                      H<n>, or a file of the repository>"}],
++     "heard": ["H38", ...]}           (optional: the heard ledger's lines the plate draws)
++
++A path is dot-separated keys and list indices ("H_a_top3.0.0"). A JSON file is read by `list`; any file by `pattern`.
++
++WHAT A PLATE CARRIES (the rule): its caption in plain words; its stamp, naming the arc or relay, the file, the file's
++SHA-256 and the commit that holds it; and "Nothing compared with data". Its reference lines are only those the record
++names: each says where, and the place must exist. No annotation, no colour of its own: the shared style draws it.
++
++WHAT IS WRITTEN, and nothing else: `figures/<plate>.svg` and `figures/<plate>.data.json` (the points drawn, with the
++stamp) in the arc's folder (for a spec under frontier/B<n>_*/) or beside the spec; and `docs/figures/MANIFEST.json`, every
++plate in one list. The author's panel and the phone gallery read these; they are main's to build (M123, amended).
++
++The data must be committed: a file of this repository whose working copy differs from HEAD's is refused, so a plate is
++never stamped with a commit that does not hold what it drew. The same spec and the same committed file give the same
++bytes (style.py draws without a plotting library).
++
++    python3 scripts/figures/plate.py [SPEC ...]      # every spec under frontier/, relays/ and docs/figures/ if none given
++    python3 scripts/figures/plate.py --check         # writes nothing; exit 1 if a plate or the manifest is not current
++Exit 0 when every plate holds, 1 when one does not, 2 when a spec does not hold its form."""
++import hashlib
++import importlib.util
++import json
++import pathlib
++import re
++import subprocess
++import sys
++
++HERE = pathlib.Path(__file__).resolve().parent
++ROOT = HERE.parents[1]
++_spec = importlib.util.spec_from_file_location("figures_style", HERE / "style.py")
++STYLE = importlib.util.module_from_spec(_spec)
++sys.dont_write_bytecode = True
++_spec.loader.exec_module(STYLE)
++
++MANIFEST = "docs/figures/MANIFEST.json"
++SPEC_GLOB = ("frontier/**/*.plate.json", "relays/**/*.plate.json", "docs/figures/**/*.plate.json")
++ID = re.compile(r"[a-z0-9][a-z0-9-]{1,60}")
++KINDS = ("line", "scatter", "bar")
++KEYS = {"plate", "title", "caption", "line", "data", "kind", "x", "y", "series"}
++OPTIONAL = {"reference_lines", "heard"}
++NOTHING_COMPARED = "Nothing compared with data."
++
++
++def _git(root, *args, text=True):
++    r = subprocess.run(["git", *args], cwd=root, capture_output=True, text=text)
++    return r.returncode, r.stdout
++
++
++def walk(obj, path):
++    """the value at a dot-separated path of keys and list indices"""
++    for part in [p for p in str(path).split(".") if p != ""]:
++        if isinstance(obj, list):
++            obj = obj[int(part)]
++        else:
++            obj = obj[part]
++    return obj
++
++
++def spec_problems(spec):
++    if not isinstance(spec, dict):
++        return ["the spec is not a table"]
++    bad = []
++    missing, extra = sorted(KEYS - set(spec)), sorted(set(spec) - KEYS - OPTIONAL)
++    if missing:
++        bad.append("fields missing: " + ", ".join(missing))
++    if extra:
++        bad.append("fields not in the form: " + ", ".join(extra))
++    if missing:
++        return bad
++    if not isinstance(spec["plate"], str) or not ID.fullmatch(spec["plate"]):
++        bad.append("its plate id is not lower case letters, digits and dashes")
++    if spec["kind"] not in KINDS:
++        bad.append("its kind is not one of " + ", ".join(KINDS))
++    if not isinstance(spec["caption"], str) or len(spec["caption"].split()) < 5:
++        bad.append("its caption does not say in plain words what is shown")
++    for ax in ("x", "y"):
++        a = spec[ax]
++        if not isinstance(a, dict) or not isinstance(a.get("label"), str) or a.get("scale", "linear") not in ("linear", "log"):
++            bad.append("its %s axis needs a label and a scale, linear or log" % ax)
++    if not isinstance(spec["series"], list) or not spec["series"]:
++        bad.append("it draws no series")
++    elif len(spec["series"]) > len(STYLE.SERIES):
++        bad.append("it draws more than %d series" % len(STYLE.SERIES))
++    else:
++        for i, s in enumerate(spec["series"], 1):
++            if not isinstance(s, dict) or not isinstance(s.get("name"), str) or not (
++                    ("list" in s and "x" in s and "y" in s) or isinstance(s.get("pattern"), str)):
++                bad.append("series %d names neither a list with x and y nor a pattern" % i)
++    for i, r in enumerate(spec.get("reference_lines") or [], 1):
++        if not isinstance(r, dict) or r.get("axis") not in ("x", "y") or not isinstance(r.get("name"), str) \
++                or "value" not in r or not isinstance(r.get("named_in"), str):
++            bad.append("reference line %d holds axis, value, name and named_in" % i)
++    return bad
++
++
++def named_in_record(where, root=ROOT):
++    """true when the record has the place a reference line cites"""
++    root = pathlib.Path(root)
++    m = re.fullmatch(r"B(\d+)", where)
++    if m:
++        return any(root.glob("frontier/B%s_*" % m.group(1)))
++    if re.fullmatch(r"P-\d+", where):
++        reg = root / "docs" / "POINT_REGISTER.md"
++        return reg.is_file() and ("| %s |" % where) in reg.read_text(encoding="utf-8", errors="replace")
++    if re.fullmatch(r"H\d+", where):
++        led = root / "docs" / "HEARD_LEDGER.md"
++        return led.is_file() and ("| %s |" % where) in led.read_text(encoding="utf-8", errors="replace")
++    return (root / where).is_file()
++
++
++def read_source(spec_path, data, root=ROOT):
++    """(bytes, {"file", "sha256", "commit", "branch"?}) of the committed output, or raises ValueError"""
++    root = pathlib.Path(root)
++    if re.fullmatch(r"[A-Za-z0-9._/-]+:[^:]+", data) and not (spec_path.parent / data).exists():
++        branch, path = data.split(":", 1)
++        ref = "origin/" + branch
++        rc, raw = _git(root, "show", "%s:%s" % (ref, path), text=False)
++        if rc != 0:
++            raise ValueError("%s cannot be read on %s" % (path, ref))
++        _, commit = _git(root, "log", "-1", "--format=%H", ref, "--", path)
++        return raw, {"file": path, "branch": branch, "sha256": hashlib.sha256(raw).hexdigest(), "commit": commit.strip()}
++    f = (spec_path.parent / data).resolve()
++    rel = f.relative_to(root.resolve()).as_posix()
++    rc, head = _git(root, "show", "HEAD:%s" % rel, text=False)
++    if rc != 0:
++        raise ValueError("%s is not committed" % rel)
++    if not f.is_file() or f.read_bytes() != head:
++        raise ValueError("%s differs from HEAD's: commit it before its plate" % rel)
++    _, commit = _git(root, "log", "-1", "--format=%H", "--", rel)
++    return head, {"file": rel, "sha256": hashlib.sha256(head).hexdigest(), "commit": commit.strip()}
++
++
++def points(spec, raw):
++    """[{name, points}] drawn from the file's bytes"""
++    out, parsed = [], None
++    for s in spec["series"]:
++        if "pattern" in s:
++            text = raw.decode("utf-8", "replace")
++            pts = [[float(m.group("x")), float(m.group("y"))] for m in re.finditer(s["pattern"], text, re.M)]
++        else:
++            if parsed is None:
++                parsed = json.loads(raw.decode("utf-8"))
++            pts = [[float(walk(item, s["x"])), float(walk(item, s["y"]))] for item in walk(parsed, s["list"])]
++        if not pts:
++            raise ValueError("series %r draws no point from its file" % s["name"])
++        out.append({"name": s["name"], "points": pts})
++    refs = []
++    for r in spec.get("reference_lines") or []:
++        v = r["value"]
++        if isinstance(v, str):
++            if parsed is None:
++                parsed = json.loads(raw.decode("utf-8"))
++            v = walk(parsed, v)
++        refs.append({"axis": r["axis"], "value": float(v), "name": r["name"], "named_in": r["named_in"]})
++    return out, refs
++
++
++def where(spec_path, src, root=ROOT):
++    """(the folder the plate is written in, the arc or relay it belongs to): an arc's own figures/ for a spec in its
++    folder; a spec already in a folder named figures (docs/figures/, for a seat's file) writes beside itself"""
++    rel = spec_path.resolve().relative_to(pathlib.Path(root).resolve())
++    parts = rel.parts
++    if src.get("branch"):
++        owner = "%s on %s" % (pathlib.PurePosixPath(src["file"]).parent.as_posix(), src["branch"])
++    else:
++        owner = rel.parent.as_posix()
++    if len(parts) > 1 and parts[0] == "frontier" and re.match(r"B\d+", parts[1]):
++        return pathlib.Path(root) / parts[0] / parts[1] / "figures", parts[1].split("_")[0]
++    if spec_path.parent.name == "figures":
++        return spec_path.parent, owner
++    return spec_path.parent / "figures", owner
++
++
++def build(spec_path, root=ROOT):
++    """(svg text, data table, manifest entry, folder) of one spec; raises ValueError when it does not hold"""
++    spec_path = pathlib.Path(spec_path)
++    try:
++        spec = json.loads(spec_path.read_text(encoding="utf-8"))
++    except (OSError, ValueError) as exc:
++        raise ValueError("%s: not a readable spec (%s)" % (spec_path.name, exc))
++    bad = spec_problems(spec)
++    if bad:
++        raise ValueError("%s: %s" % (spec_path.name, "; ".join(bad)))
++    for r in spec.get("reference_lines") or []:
++        if not named_in_record(r["named_in"], root):
++            raise ValueError("%s: reference line %r cites %s, which the record does not hold" % (
++                spec_path.name, r["name"], r["named_in"]))
++    raw, src = read_source(spec_path, spec["data"], root)
++    series, refs = points(spec, raw)
++    folder, owner = where(spec_path, src, root)
++    stamp = ["%s; %s%s" % (owner, src["file"], (" on " + src["branch"]) if src.get("branch") else ""),
++             "SHA-256 %s" % src["sha256"], "commit %s. %s" % (src["commit"][:12], NOTHING_COMPARED)]
++    plate = {"title": spec["title"], "caption": spec["caption"], "stamp": stamp, "kind": spec["kind"], "x": spec["x"],
++             "y": spec["y"], "series": series, "reference_lines": [{k: r[k] for k in ("axis", "value", "name")} for r in refs]}
++    text = STYLE.svg(plate)
++    rel_folder = folder.resolve().relative_to(pathlib.Path(root).resolve()).as_posix()
++    data = {"plate": spec["plate"], "owner": owner, "source": src, "series": series, "reference_lines": refs,
++            "x": spec["x"], "y": spec["y"], "kind": spec["kind"], "title": spec["title"], "caption": spec["caption"]}
++    entry = {"plate": spec["plate"], "line": spec["line"], "title": spec["title"], "owner": owner,
++             "svg": "%s/%s.svg" % (rel_folder, spec["plate"]), "data": "%s/%s.data.json" % (rel_folder, spec["plate"]),
++             "spec": spec_path.resolve().relative_to(pathlib.Path(root).resolve()).as_posix(), "source": src,
++             "heard": list(spec.get("heard") or [])}
++    return text, data, entry, folder
++
++
++def specs(root=ROOT):
++    root = pathlib.Path(root)
++    return sorted({p for g in SPEC_GLOB for p in root.glob(g)})
++
++
++def _dump(obj):
++    return json.dumps(obj, indent=1, sort_keys=True, ensure_ascii=False) + "\n"
++
++
++def run(paths=None, root=ROOT, check=False, out=sys.stdout):
++    root = pathlib.Path(root)
++    paths = [pathlib.Path(p) for p in paths] if paths else specs(root)
++    entries, problems, stale = [], [], []
++    seen = {}
++    for p in paths:
++        try:
++            text, data, entry, folder = build(p, root)
++        except ValueError as exc:
++            problems.append(str(exc))
++            continue
++        if entry["plate"] in seen:
++            problems.append("%s: its plate id %s is %s's too" % (p.name, entry["plate"], seen[entry["plate"]]))
++            continue
++        seen[entry["plate"]] = p.name
++        entries.append(entry)
++        for name, body in ((entry["svg"], text), (entry["data"], _dump(data))):
++            f = root / name
++            if check:
++                if not f.is_file() or f.read_text(encoding="utf-8") != body:
++                    stale.append(name)
++            else:
++                f.parent.mkdir(parents=True, exist_ok=True)
++                f.write_text(body, encoding="utf-8")
++    manifest = _dump({"note": "every plate of the record (scripts/figures/plate.py; main's M123): its line, its owner, its "
++                              "SVG and data, its spec and its committed source. Generated: do not edit by hand.",
++                      "plates": sorted(entries, key=lambda e: (e["line"], e["plate"]))})
++    mf = root / MANIFEST
++    if check:
++        if paths and (not mf.is_file() or mf.read_text(encoding="utf-8") != manifest):
++            stale.append(MANIFEST)
++    elif entries or mf.is_file():
++        mf.parent.mkdir(parents=True, exist_ok=True)
++        mf.write_text(manifest, encoding="utf-8")
++    for b in problems:
++        print("refused: " + b, file=out)
++    for s in stale:
++        print("not current: " + s, file=out)
++    print("%d plate(s)%s" % (len(entries), " checked" if check else " written"), file=out)
++    return 2 if problems else (1 if stale else 0)
++
++
++def main(argv):
++    check = "--check" in argv
++    return run([a for a in argv if a != "--check"] or None, check=check)
++
++
++if __name__ == "__main__":
++    sys.exit(main(sys.argv[1:]))
+diff --git a/scripts/figures/style.py b/scripts/figures/style.py
+new file mode 100644
+index 000000000..8e2c73118
+--- /dev/null
++++ b/scripts/figures/style.py
+@@ -0,0 +1,193 @@
++#!/usr/bin/env python3
++"""The figures' shared style (main's M123; the author's rule of 2026-12-02, WORKING_RULES "A RESULT THAT VARIES CARRIES A
++FIGURE"; register row P-887).
++
++One palette, one typeface and one spacing for every plate, light and dark in one file, legible on a phone. Plates are
++static SVG, written by this module's own few lines of drawing code and no plotting library: the same data gives the same
++bytes on any machine and any library version, so a plate regenerates exactly (the rule's "it regenerates exactly").
++
++    svg(plate) -> str     plate: {title, caption, stamp (lines), kind (line | scatter | bar), x {label, scale},
++                                  y {label, scale}, series [{name, points [[x, y], ...]}],
++                                  reference_lines [{axis (x | y), value, name}]}
++
++The dark palette is taken when the viewer prefers it (CSS prefers-color-scheme), from the same file. Series take the
++categorical colours in a fixed order, never cycled: a plate holds at most len(SERIES) series."""
++import math
++
++WIDTH, HEIGHT = 720, 480
++MARGIN = {"left": 76, "right": 24, "top": 64, "bottom": 112}
++FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
++SIZE = {"title": 17, "label": 13, "tick": 12, "caption": 12, "stamp": 10}
++# categorical colours, light and dark, in a fixed order (each pair legible on its own background)
++SERIES = (("#1f5fbf", "#6ea8ff"), ("#c2410c", "#fb923c"), ("#047857", "#34d399"), ("#7c3aed", "#c4b5fd"),
++          ("#a16207", "#facc15"), ("#be185d", "#f9a8d4"))
++INK = {"light": {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "grid": "#e4e4e7", "axis": "#8e8e93",
++                 "ref": "#3f3f46"},
++       "dark": {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "grid": "#2e2e33", "axis": "#71717a",
++                "ref": "#d4d4d8"}}
++STROKE, MARKER = 2, 4
++HALO = 'paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round"'   # a label stays legible over a line
++
++
++def fmt(v):
++    """a number as a plate prints it: at most six significant digits, no trailing zeros, no exponent below 1e6"""
++    if v == 0:
++        return "0"
++    if abs(v) >= 1e6 or abs(v) < 1e-4:
++        return ("%.3g" % v).replace("e+0", "e").replace("e-0", "e-").replace("e+", "e")
++    s = "%.6g" % v
++    return s
++
++
++def esc(s):
++    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
++
++
++def nice_ticks(lo, hi, n=6):
++    """ticks at 1, 2 or 5 times a power of ten covering [lo, hi]"""
++    if hi == lo:
++        hi, lo = hi + (abs(hi) or 1) * 0.5, lo - (abs(lo) or 1) * 0.5
++    raw = (hi - lo) / max(1, n - 1)
++    mag = 10 ** math.floor(math.log10(raw))
++    step = next(m * mag for m in (1, 2, 2.5, 5, 10) if m * mag >= raw)
++    start = math.floor(lo / step) * step
++    ticks, t = [], start
++    while t <= hi + step * 1e-9:
++        ticks.append(round(t, 12))
++        t += step
++    if ticks[-1] < hi:
++        ticks.append(round(t, 12))
++    return ticks
++
++
++def log_ticks(lo, hi):
++    a, b = math.floor(math.log10(lo)), math.ceil(math.log10(hi))
++    return [10.0 ** k for k in range(a, b + 1)]
++
++
++def _scale(axis, lo, hi, a, b):
++    if axis.get("scale") == "log":
++        llo, lhi = math.log10(lo), math.log10(hi)
++        return lambda v: a + (math.log10(v) - llo) / ((lhi - llo) or 1) * (b - a)
++    return lambda v: a + (v - lo) / ((hi - lo) or 1) * (b - a)
++
++
++def _range(values, axis, refs, pad=True):
++    vals = list(values) + list(refs)
++    if axis.get("scale") == "log":
++        vals = [v for v in vals if v > 0]
++        t = log_ticks(min(vals), max(vals))
++        return t[0], t[-1], t
++    t = nice_ticks(min(vals), max(vals))
++    return t[0], t[-1], t
++
++
++def _wrap(text, width):
++    words, lines, cur = str(text).split(), [], ""
++    for w in words:
++        if cur and len(cur) + 1 + len(w) > width:
++            lines.append(cur)
++            cur = w
++        else:
++            cur = (cur + " " + w) if cur else w
++    if cur:
++        lines.append(cur)
++    return lines
++
++
++def svg(plate):
++    """the plate as SVG text"""
++    series = plate["series"]
++    if len(series) > len(SERIES):
++        raise ValueError("a plate holds at most %d series; fold the rest or make small multiples" % len(SERIES))
++    refs = plate.get("reference_lines") or []
++    xs = [p[0] for s in series for p in s["points"]]
++    ys = [p[1] for s in series for p in s["points"]]
++    if not xs:
++        raise ValueError("a plate with no points")
++    x_ax, y_ax = plate.get("x") or {}, plate.get("y") or {}
++    kind = plate.get("kind", "line")
++    ylo_vals = ys + ([0] if kind == "bar" and y_ax.get("scale") != "log" else [])
++    x0, x1, xt = _range(xs, x_ax, [r["value"] for r in refs if r["axis"] == "x"])
++    y0, y1, yt = _range(ylo_vals, y_ax, [r["value"] for r in refs if r["axis"] == "y"])
++    L, R, T, B = MARGIN["left"], WIDTH - MARGIN["right"], MARGIN["top"], HEIGHT - MARGIN["bottom"]
++    caption = _wrap(plate.get("caption", ""), 104)
++    stamp = [w for s in plate.get("stamp") or [] for w in _wrap(s, 112)]
++    height = HEIGHT + 16 * max(0, len(caption) - 2) + 13 * max(0, len(stamp) - 2)
++    sx, sy = _scale(x_ax, x0, x1, L, R), _scale(y_ax, y0, y1, B, T)
++    out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="100%%" role="img" aria-label="%s">\n'
++           % (WIDTH, height, esc(plate.get("title", "")))]
++    css = [":root{"]
++    for k, v in INK["light"].items():
++        css.append("--%s:%s;" % (k, v))
++    for i, (lc, _) in enumerate(SERIES):
++        css.append("--s%d:%s;" % (i, lc))
++    css.append("}@media (prefers-color-scheme: dark){:root{")
++    for k, v in INK["dark"].items():
++        css.append("--%s:%s;" % (k, v))
++    for i, (_, dc) in enumerate(SERIES):
++        css.append("--s%d:%s;" % (i, dc))
++    css.append("}}text{font-family:%s;fill:var(--text)}.m{fill:var(--muted)}" % FONT)
++    out.append("<style>%s</style>\n" % "".join(css))
++    out.append('<rect width="%d" height="%d" fill="var(--bg)"/>\n' % (WIDTH, height))
++    out.append('<text x="%d" y="30" font-size="%d" font-weight="600">%s</text>\n' % (L, SIZE["title"], esc(plate.get("title", ""))))
++    # grid and ticks
++    for t in yt:
++        y = sy(t)
++        out.append('<line x1="%d" x2="%d" y1="%.2f" y2="%.2f" stroke="var(--grid)" stroke-width="1"/>\n' % (L, R, y, y))
++        out.append('<text x="%d" y="%.2f" font-size="%d" text-anchor="end" class="m">%s</text>\n' % (L - 8, y + 4, SIZE["tick"], fmt(t)))
++    for t in xt:
++        x = sx(t)
++        out.append('<line x1="%.2f" x2="%.2f" y1="%d" y2="%d" stroke="var(--axis)" stroke-width="1"/>\n' % (x, x, B, B + 5))
++        out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle" class="m">%s</text>\n' % (x, B + 20, SIZE["tick"], fmt(t)))
++    out.append('<line x1="%d" x2="%d" y1="%d" y2="%d" stroke="var(--axis)" stroke-width="1"/>\n' % (L, R, B, B))
++    out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle">%s</text>\n' % ((L + R) / 2, B + 40, SIZE["label"], esc(x_ax.get("label", ""))))
++    out.append('<text x="18" y="%.2f" font-size="%d" text-anchor="middle" transform="rotate(-90 18 %.2f)">%s</text>\n'
++               % ((T + B) / 2, SIZE["label"], (T + B) / 2, esc(y_ax.get("label", ""))))
++    # reference lines, each with its name
++    for r in refs:
++        if r["axis"] == "y":
++            y = sy(r["value"])
++            out.append('<line x1="%d" x2="%d" y1="%.2f" y2="%.2f" stroke="var(--ref)" stroke-width="1" stroke-dasharray="5 4"/>\n' % (L, R, y, y))
++            out.append('<text x="%d" y="%.2f" font-size="%d" class="m" %s>%s</text>\n' % (L + 6, y - 6, SIZE["tick"], HALO, esc(r["name"])))
++        else:
++            x = sx(r["value"])
++            out.append('<line x1="%.2f" x2="%.2f" y1="%d" y2="%d" stroke="var(--ref)" stroke-width="1" stroke-dasharray="5 4"/>\n' % (x, x, T, B))
++            out.append('<text x="%.2f" y="%d" font-size="%d" class="m" %s>%s</text>\n' % (x + 4, T + 12, SIZE["tick"], HALO, esc(r["name"])))
++    # the series
++    n = len(series)
++    for i, s in enumerate(series):
++        pts = sorted(s["points"]) if kind == "line" else list(s["points"])
++        col = "var(--s%d)" % i
++        if kind == "bar":
++            xsorted = sorted(set(xs))
++            gap = min((b - a for a, b in zip(xsorted, xsorted[1:])), default=1)
++            w = abs(sx(gap) - sx(0)) * 0.7 / n if len(xsorted) > 1 else 24
++            for x, y in pts:
++                cx = sx(x) - w * n / 2 + w * i
++                top, base = sy(y), sy(max(y0, 0) if y_ax.get("scale") != "log" else y0)
++                out.append('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" rx="3" fill="%s"/>\n'
++                           % (cx + 1, min(top, base), max(w - 2, 1), abs(base - top), col))
++            continue
++        if kind == "line" and len(pts) > 1:
++            d = " ".join("%s%.2f %.2f" % ("M" if j == 0 else "L", sx(x), sy(y)) for j, (x, y) in enumerate(pts))
++            out.append('<path d="%s" fill="none" stroke="%s" stroke-width="%d" stroke-linejoin="round"/>\n' % (d, col, STROKE))
++        for x, y in pts:
++            out.append('<circle cx="%.2f" cy="%.2f" r="%d" fill="%s" stroke="var(--bg)" stroke-width="2"/>\n' % (sx(x), sy(y), MARKER, col))
++    # legend, above the plot area, for two series or more
++    if n > 1:
++        lx = L
++        for i, s in enumerate(series):
++            out.append('<rect x="%d" y="40" width="12" height="12" rx="2" fill="var(--s%d)"/>\n' % (lx, i))
++            out.append('<text x="%d" y="50" font-size="%d">%s</text>\n' % (lx + 18, SIZE["label"], esc(s["name"])))
++            lx += 18 + 8 * len(s["name"]) + 24
++    # caption and stamp
++    y = B + 62
++    for line in caption:
++        out.append('<text x="%d" y="%d" font-size="%d">%s</text>\n' % (L, y, SIZE["caption"], esc(line)))
++        y += 16
++    for line in stamp:
++        out.append('<text x="%d" y="%d" font-size="%d" class="m">%s</text>\n' % (L, y, SIZE["stamp"], esc(line)))
++        y += 13
++    out.append("</svg>\n")
++    return "".join(out)
+diff --git a/tests/test_figures_plate_m123.py b/tests/test_figures_plate_m123.py
+new file mode 100644
+index 000000000..273948d25
+--- /dev/null
++++ b/tests/test_figures_plate_m123.py
+@@ -0,0 +1,177 @@
++"""2026-12-02 (main's M123, patch 1; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; register row P-887): the
++figures' shared style and the plate.
++
++A plate is one figure from one committed output file, by a small spec beside it. It is stamped with its owner, the file,
++the file's SHA-256 and the commit, and "Nothing compared with data"; it draws only reference lines the record names; it
++regenerates byte for byte; and the module writes the plate, its data and the manifest, nothing else. On a repository
++built here, with made-up data."""
++import hashlib
++import importlib.util
++import io
++import json
++import pathlib
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("plate_for_m123", ROOT / "scripts" / "figures" / "plate.py")
++PL = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(PL)
++ST = PL.STYLE
++
++DATA = {"levels": [{"n": 2, "a": [[0.88, 0]], "b": [[0.67, 0]]}, {"n": 3, "a": [[0.99, 0]], "b": [[0.96, 0]]},
++                   {"n": 4, "a": [[0.95, 0]], "b": [[0.84, 0]]}], "bound": 0.9428}
++
++
++def _g(repo):
++    return lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=repo, check=True,
++                                     capture_output=True, text=True).stdout
++
++
++def _spec(**kw):
++    s = {"plate": "two-sectors", "title": "Two sectors", "caption": "The leading value of two sectors, level by level.",
++         "line": "the tower", "data": "out.json", "kind": "line", "x": {"label": "level n"}, "y": {"label": "value"},
++         "series": [{"name": "A", "list": "levels", "x": "n", "y": "a.0.0"},
++                    {"name": "B", "list": "levels", "x": "n", "y": "b.0.0"}],
++         "reference_lines": [{"axis": "y", "value": "bound", "name": "the bound", "named_in": "B7"}]}
++    s.update(kw)
++    return s
++
++
++def _repo(tmp_path, spec=None, data=None, commit=True):
++    repo = tmp_path / "repo"
++    g = _g(repo)
++    arc = repo / "frontier" / "B7_an_arc" / "verification"
++    arc.mkdir(parents=True)
++    (repo / "frontier" / "B7_an_arc" / "FINDINGS.md").write_text("# B7 — an arc\n")
++    (arc / "out.json").write_text(json.dumps(data or DATA))
++    (arc / "run.txt").write_text("level 2: 0.88\nlevel 3: 0.99\nlevel 4: 0.95\nnoise 9: 9\n")
++    (arc / "two.plate.json").write_text(json.dumps(spec or _spec()))
++    g("init", "-q", "-b", "main")
++    if commit:
++        g("add", "-A")
++        g("commit", "-q", "-m", "an arc")
++    return repo, arc / "two.plate.json", g
++
++
++def _run(repo, *paths, check=False):
++    buf = io.StringIO()
++    code = PL.run([str(p) for p in paths] or None, root=repo, check=check, out=buf)
++    return code, buf.getvalue()
++
++
++def test_a_plate_is_written_stamped_and_regenerates_byte_for_byte(tmp_path):
++    repo, sp, g = _repo(tmp_path)
++    code, text = _run(repo)
++    assert code == 0, text
++    svg = repo / "frontier" / "B7_an_arc" / "figures" / "two-sectors.svg"
++    data = json.loads((svg.parent / "two-sectors.data.json").read_text())
++    body = svg.read_text()
++    raw = (repo / "frontier" / "B7_an_arc" / "verification" / "out.json").read_bytes()
++    commit = g("log", "-1", "--format=%H").strip()
++    assert data["source"] == {"file": "frontier/B7_an_arc/verification/out.json", "sha256": hashlib.sha256(raw).hexdigest(),
++                              "commit": commit}
++    assert data["series"] == [{"name": "A", "points": [[2.0, 0.88], [3.0, 0.99], [4.0, 0.95]]},
++                              {"name": "B", "points": [[2.0, 0.67], [3.0, 0.96], [4.0, 0.84]]}]
++    for words in ("B7; frontier/B7_an_arc/verification/out.json", hashlib.sha256(raw).hexdigest(), commit[:12],
++                  "Nothing compared with data.", "the bound", "prefers-color-scheme: dark"):
++        assert words in body, words
++    manifest = json.loads((repo / PL.MANIFEST).read_text())["plates"]
++    assert [m["plate"] for m in manifest] == ["two-sectors"] and manifest[0]["svg"] == "frontier/B7_an_arc/figures/two-sectors.svg"
++    assert _run(repo, check=True)[0] == 0
++    assert PL.build(sp, repo)[0] == body                                  # the same bytes again
++    svg.write_text(body.replace("the bound", "a bound"))
++    code, text = _run(repo, check=True)
++    assert code == 1 and "not current: frontier/B7_an_arc/figures/two-sectors.svg" in text
++
++
++def test_only_lines_the_record_names(tmp_path):
++    repo, sp, g = _repo(tmp_path, spec=_spec(reference_lines=[{"axis": "y", "value": 1.0, "name": "a physical line",
++                                                               "named_in": "B999"}]))
++    code, text = _run(repo)
++    assert code == 2 and "cites B999, which the record does not hold" in text
++    assert not (repo / "frontier" / "B7_an_arc" / "figures").exists()
++    (repo / "docs").mkdir()
++    (repo / "docs" / "POINT_REGISTER.md").write_text("| P-719 | 2026-11-06 | the scale |\n")
++    (repo / "docs" / "HEARD_LEDGER.md").write_text("| H3 | V1 | a bound | — || silent |\n")
++    for where, ok in (("P-719", True), ("P-720", False), ("H3", True), ("H4", False), ("B7", True),
++                      ("docs/POINT_REGISTER.md", True), ("docs/nothing.md", False)):
++        assert PL.named_in_record(where, repo) is ok, where
++
++
++def test_the_data_must_be_committed(tmp_path):
++    repo, sp, g = _repo(tmp_path, commit=False)
++    code, text = _run(repo)
++    assert code == 2 and "out.json is not committed" in text
++    g("add", "-A")
++    g("commit", "-q", "-m", "now")
++    (repo / "frontier" / "B7_an_arc" / "verification" / "out.json").write_text(json.dumps(dict(DATA, bound=0.5)))
++    code, text = _run(repo)
++    assert code == 2 and "differs from HEAD's: commit it before its plate" in text
++
++
++def test_the_specs_form(tmp_path):
++    good = _spec()
++    assert PL.spec_problems(good) == []
++    for change, words in (({"plate": "Two Sectors"}, "plate id"), ({"kind": "pie"}, "kind"), ({"caption": "a plot"}, "plain words"),
++                          ({"x": {"scale": "log"}}, "x axis"), ({"series": []}, "no series"),
++                          ({"series": [{"name": "A"}]}, "neither a list"), ({"colour": "red"}, "not in the form"),
++                          ({"series": [dict(good["series"][0], name=str(i)) for i in range(7)]}, "more than 6"),
++                          ({"reference_lines": [{"axis": "y", "value": 1, "name": "x"}]}, "named_in")):
++        assert any(words in b for b in PL.spec_problems(dict(good, **change))), change
++    assert any("fields missing: data" in b for b in PL.spec_problems({k: v for k, v in good.items() if k != "data"}))
++
++
++def test_a_text_output_by_pattern_and_a_file_on_a_seats_branch(tmp_path):
++    repo, sp, g = _repo(tmp_path, spec=_spec(data="run.txt", reference_lines=[], kind="scatter",
++                                              series=[{"name": "A", "pattern": r"^level (?P<x>\d+): (?P<y>[0-9.]+)$"}]))
++    code, text = _run(repo)
++    assert code == 0, text
++    data = json.loads((repo / "frontier" / "B7_an_arc" / "figures" / "two-sectors.data.json").read_text())
++    assert data["series"][0]["points"] == [[2.0, 0.88], [3.0, 0.99], [4.0, 0.95]]
++    # a file committed on a seat's branch, read as origin/<branch>
++    g("checkout", "-q", "-b", "seat/x")
++    (repo / "relays").mkdir()
++    (repo / "relays" / "out.json").write_text(json.dumps(DATA))
++    g("add", "-A")
++    g("commit", "-q", "-m", "the seat's output")
++    g("update-ref", "refs/remotes/origin/seat/x", "HEAD")
++    seat_commit = g("rev-parse", "HEAD").strip()
++    g("checkout", "-q", "main")
++    figs = repo / "docs" / "figures"
++    figs.mkdir(parents=True)
++    (figs / "seat.plate.json").write_text(json.dumps(_spec(plate="seat-plate", data="seat/x:relays/out.json")))
++    g("add", "-A")
++    g("commit", "-q", "-m", "a spec")
++    code, text = _run(repo, figs / "seat.plate.json")
++    assert code == 0, text
++    data = json.loads((figs / "seat-plate.data.json").read_text())
++    assert data["owner"] == "relays on seat/x" and data["source"]["branch"] == "seat/x"
++    assert data["source"]["commit"] == seat_commit and (figs / "seat-plate.svg").is_file()
++    assert not (figs / "figures").exists()                               # beside the spec, in docs/figures
++
++
++def test_the_style_draws_the_same_bytes_and_holds_its_order():
++    plate = {"title": "t", "caption": "c", "stamp": ["s"], "kind": "bar", "x": {"label": "x"}, "y": {"label": "y", "scale": "log"},
++             "series": [{"name": "A", "points": [[1, 10], [2, 1000]]}, {"name": "B", "points": [[1, 3], [2, 30]]}]}
++    a, b = ST.svg(plate), ST.svg(json.loads(json.dumps(plate)))
++    assert a == b and "var(--s0)" in a and "var(--s1)" in a and a.index("var(--s0)") < a.index("var(--s1)")
++    assert ST.log_ticks(3, 1000) == [1.0, 10.0, 100.0, 1000.0] and ST.nice_ticks(0.66, 0.99) == [0.6, 0.7, 0.8, 0.9, 1.0]
++    with pytest.raises(ValueError):
++        ST.svg(dict(plate, series=[{"name": str(i), "points": [[1, 1]]} for i in range(7)]))
++
++
++def test_the_tower_plate_on_main_is_what_its_data_gives():
++    """main's first case, the Markoff tower's two sectors, from agy-002's committed output; where that branch is not
++    fetched here, the plate on main is still the one its manifest names"""
++    sp = ROOT / "docs" / "figures" / "markoff-tower-two-sectors.plate.json"
++    svg = ROOT / "docs" / "figures" / "markoff-tower-two-sectors.svg"
++    assert sp.is_file() and svg.is_file()
++    try:
++        text = PL.build(sp, ROOT)[0]
++    except ValueError as exc:
++        pytest.skip("the seat's branch is not fetched here: %s" % exc)
++    assert text == svg.read_text(encoding="utf-8")
+-- 
+2.43.0
+
