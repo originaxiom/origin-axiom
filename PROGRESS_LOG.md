@@ -21819,3 +21819,11 @@ depends on one. Two choices whose overlap with the frame's joints is not yet pro
 stated.
 
 0 of 19.
+
+## 2026-12-02 — The checks name any heard behaviour left unread (S306p)
+
+**What happened.** Every behaviour heard in listening now gets a line in a ledger, and a reader who did not listen marks
+what each one means for the known walls. The repository's checks now name any line still unread a day after it was
+entered, and count the lines no one has followed further. They remind; they never block.
+
+0 of 19.

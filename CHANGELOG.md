@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p NO HEARD LINE GOES UNREAD: AN ADVISORY FOR THE HEARD LEDGER (P-887; main's M122) (2026-12-02)
+
+- **`docs/HEARD_LEDGER.md`** gives every behaviour heard in listening a line; a cold reader fills its wall reading.
+- **The advisory,** in the gate `seen-first`'s passing sentence, never a refusal:
+  - it names the lines with no wall reading more than a day after entry. A line's entry is the first commit of the
+    ledger that holds it; "now" is the HEAD commit, so the answer for a commit does not move with the clock;
+  - it counts the lines whose "followed" column is empty.
+- **On main today:** every line has its wall reading; 26 of the 41 lines are not followed.
+- **Tests:** `tests/test_heard_ledger_m122.py`, four; all fail on main's head. Each of eight changes to the rules fails a
+  test.
+
 ## S306p M121 LANDED (THE COUNT: AN UNOBTAINABLE COLUMN, FRAMES NAMED, THE OVERLAP TRACKED APART); AGY-002'S TOWER NOT SILENT (HEARD, H37 TO H41) (P-885, P-887) (2026-12-02)
 
 - **M121 (the builder's patch, applied):** the count's draft carries main's M110 word. Its schema-comment nit is fixed.

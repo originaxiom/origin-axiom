@@ -78,6 +78,8 @@ def test_b2025_as_it_stood_before_its_disclosure_would_have_been_told_b2004_and_
 def test_the_gate_says_it_and_never_refuses(monkeypatch):
     ok, detail = G.gate_seen_first()
     assert ok and detail.startswith("ok")
+    # CHANGED 2026-12-02 (main's M122): the heard ledger's advisory shares the sentence, so it is held quiet here
+    monkeypatch.setattr(G, "heard_ledger_advisory", lambda root=None, now=None: [])
     monkeypatch.setattr(G, "seen_first_line_advisory", lambda root=None: ["listening 9 (B9) names 0 of 8"])
     ok, detail = G.gate_seen_first()
     assert ok and detail == "ok; advisory: listening 9 (B9) names 0 of 8"

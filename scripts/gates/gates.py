@@ -2480,6 +2480,68 @@ def seen_first_line_advisory(root=None):
     return out
 
 
+# ADDED 2026-12-02 (main's M122): the ledger of heard behaviour, docs/HEARD_LEDGER.md. Every behaviour heard in listening
+# gets a line (H1, H2, ...); a cold reader fills its wall reading, and its "followed" column says whether anyone listened
+# further. The advisory names the lines whose wall reading is empty more than a day after the line was entered (the first
+# commit of the ledger that holds the line; "now" is the checkout's HEAD commit, so the answer for a commit does not move
+# with the clock), and counts the lines no one has followed. It is said in seen-first's passing sentence, never a refusal.
+HEARD_LEDGER = "docs/HEARD_LEDGER.md"
+HEARD_ROW = re.compile(r"^\| (H\d+) \|")
+HEARD_EMPTY = ("", "\u2014", "\u2013", "-")
+HEARD_DAY = 86400
+
+
+def heard_rows(text):
+    """{line id: (followed, wall reading)} of the ledger's rows. The rows carry an empty cell before the wall reading
+    ("| \u2014 || silent |"), so the wall reading is read as the row's last cell and "followed" as its fourth"""
+    out = {}
+    for line in (text or "").splitlines():
+        m = HEARD_ROW.match(line)
+        if m:
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            out[m.group(1)] = (cells[3] if len(cells) > 3 else "", cells[-1] if len(cells) > 4 else "")
+    return out
+
+
+def heard_entered(root=None, rel=HEARD_LEDGER):
+    """{line id: the time (seconds) of the first commit of the ledger that holds the line}"""
+    root = str(root or ROOT)
+    r = subprocess.run(["git", "log", "--reverse", "--format=%H %ct", "--", rel], cwd=root, capture_output=True, text=True)
+    out = {}
+    for row in r.stdout.split("\n"):
+        if not row.strip():
+            continue
+        commit, when = row.split()
+        s = subprocess.run(["git", "show", "%s:%s" % (commit, rel)], cwd=root, capture_output=True, text=True)
+        for h in heard_rows(s.stdout if s.returncode == 0 else ""):
+            out.setdefault(h, int(when))
+    return out
+
+
+def heard_ledger_advisory(root=None, now=None):
+    """(main's M122) the clauses of the heard ledger's advisory: the lines unread more than a day after entry, and how
+    many lines no one has followed"""
+    root = str(root or ROOT)
+    p = os.path.join(root, HEARD_LEDGER)
+    if not os.path.isfile(p):
+        return []
+    rows = heard_rows(open(p, encoding="utf-8", errors="replace").read())
+    if now is None:
+        r = subprocess.run(["git", "log", "-1", "--format=%ct", "HEAD"], cwd=root, capture_output=True, text=True)
+        now = int(r.stdout.strip()) if r.returncode == 0 and r.stdout.strip() else None
+    entered = heard_entered(root)
+    out = []
+    unread = [h for h, (_, wall) in rows.items()
+              if wall in HEARD_EMPTY and now is not None and h in entered and now - entered[h] > HEARD_DAY]
+    if unread:
+        out.append("the heard ledger has %d line(s) with no wall reading more than a day after entry: %s"
+                   % (len(unread), ", ".join(unread)))
+    unfollowed = [h for h, (followed, _) in rows.items() if followed in HEARD_EMPTY]
+    if unfollowed:
+        out.append("the heard ledger: %d of its %d lines not followed" % (len(unfollowed), len(rows)))
+    return out
+
+
 def gate_seen_first():
     """2026-10-02, the owner: "make a rule to see the repo first and literature". From B1454 on, an arc's FINDINGS carries a
     section "Seen first" citing the repo sweep it ran and what of the literature it searched and read (WORKING_RULES)."""
@@ -2491,6 +2553,11 @@ def gate_seen_first():
         notes = seen_first_line_advisory()
     except Exception as exc:                        # advisory: it never turns the gate red
         notes = ["the check of the numbered lines did not run: %s" % exc]
+    # ADDED 2026-12-02 (main's M122): the heard ledger's advisory, in the same sentence
+    try:
+        notes += heard_ledger_advisory()
+    except Exception as exc:
+        notes += ["the check of the heard ledger did not run: %s" % exc]
     return True, "ok" + "".join("; advisory: " + n for n in notes)
 
 
