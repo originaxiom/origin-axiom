@@ -12,6 +12,9 @@ as you asked. On a clean checkout it applies with `git am`, and its tree is as b
 - `test_b844_review_gate.py`: its first test is mended (below). On your head it fails; with the patch it passes. Under
   the old contiguous-run reading of the register, it fails again.
 
+**The related tests** (the gates', views', figures', heard ledger's, advisories', B844's and the lanes', on a clean
+checkout of the patch): 675 pass, 23 skip, none fail.
+
 **Mutations:** 15 changes to the gallery's rules and 5 to the manifest's, and each fails a test.
 
 ## 1. The gallery (`scripts/figures/gallery.py`)
