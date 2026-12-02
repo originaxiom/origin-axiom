@@ -1,0 +1,94 @@
+read at commit 9345ce5e9
+R1. Part B re-read (layers past the cap or not decided by the run)
+   N=7 000 d=6: differing words 3 of 5; all beyond 9 million 0 of 5 -> infinite
+   N=7 000 d=7: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=9 000 d=5: differing words 3 of 5; all beyond 9 million 0 of 5 -> infinite
+   N=9 000 d=6: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=9 000 d=7: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=9 000 d=8: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=9 000 d=9: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=9 222 d=3: differing words 0 of 5; all beyond 9 million 1 of 5 -> not decided
+   N=11 000 d=10: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=11 000 d=11: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=11 000 d=4: differing words 3 of 5; all beyond 9 million 0 of 5 -> infinite
+   N=11 000 d=5: differing words 3 of 5; all beyond 9 million 0 of 5 -> infinite
+   N=11 000 d=6: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=11 000 d=7: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=11 000 d=8: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=11 000 d=9: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=11 222 d=3: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=11 222 d=4: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=13 000 d=10: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=13 000 d=11: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=13 000 d=12: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=13 000 d=13: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=13 000 d=5: differing words 3 of 5; all beyond 9 million 0 of 5 -> infinite
+   N=13 000 d=6: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=13 000 d=7: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=13 000 d=8: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=13 000 d=9: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=13 222 d=4: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=13 222 d=5: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 000 d=10: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 000 d=11: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=15 000 d=12: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 000 d=13: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 000 d=14: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 000 d=15: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 000 d=4: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=15 000 d=5: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=15 000 d=7: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=15 000 d=8: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 000 d=9: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=15 222 d=4: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=15 222 d=5: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=15 222 d=6: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=17 000 d=10: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=11: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=12: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=13: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=14: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=15: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=16: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=17: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=4: differing words 3 of 5; all beyond 9 million 0 of 5 -> infinite
+   N=17 000 d=6: differing words 2 of 5; all beyond 9 million 1 of 5 -> infinite
+   N=17 000 d=7: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=8: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 000 d=9: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 222 d=4: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 222 d=5: differing words 1 of 5; all beyond 9 million 2 of 5 -> infinite
+   N=17 222 d=6: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+   N=17 222 d=7: differing words 0 of 5; all beyond 9 million 3 of 5 -> not decided
+R2. Part C: layers with four simple types
+   N=4 layer dim 4: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x4
+   N=6 layer dim 4: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=8 layer dim 4: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=8 layer dim 8: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x4
+   N=10 layer dim 4: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=10 layer dim 8: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=12 layer dim 4: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=12 layer dim 8: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=12 layer dim 12: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x4
+   N=14 layer dim 4: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=14 layer dim 8: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+   N=14 layer dim 12: one type fixed, tau a 3-cycle, S and T transpositions on the rest: True  x8
+R3. Part C: groups on the simples of the isotypic layers and on the fixed type of four-type layers
+   N=10 four types: simple dim 2, projective order None (None = past 100,000), T order 10, T semisimple True  x8
+   N=10 isotypic: simple dim 3, projective order 150 (None = past 100,000), T order 10, T semisimple True  x8
+   N=10 isotypic: simple dim 5, projective order None (None = past 100,000), T order 10, T semisimple True  x4
+   N=12 four types: simple dim 2, projective order None (None = past 100,000), T order 12, T semisimple True  x8
+   N=12 four types: simple dim 3, projective order None (None = past 100,000), T order 12, T semisimple True  x4
+   N=12 isotypic: simple dim 2, projective order 24 (None = past 100,000), T order 4, T semisimple True  x8
+   N=12 isotypic: simple dim 4, projective order None (None = past 100,000), T order 12, T semisimple True  x8
+   N=12 isotypic: simple dim 6, projective order None (None = past 100,000), T order 12, T semisimple True  x4
+   N=14 four types: simple dim 2, projective order None (None = past 100,000), T order 14, T semisimple True  x8
+   N=14 four types: simple dim 3, projective order None (None = past 100,000), T order 14, T semisimple True  x8
+   N=14 isotypic: simple dim 3, projective order 294 (None = past 100,000), T order 14, T semisimple True  x8
+   N=14 isotypic: simple dim 5, projective order None (None = past 100,000), T order 14, T semisimple True  x8
+   N=14 isotypic: simple dim 7, projective order None (None = past 100,000), T order 14, T semisimple True  x4
+   N=4 isotypic: simple dim 2, projective order 24 (None = past 100,000), T order 4, T semisimple True  x4
+   N=6 isotypic: simple dim 3, projective order 54 (None = past 100,000), T order 6, T semisimple True  x4
+   N=8 four types: simple dim 2, projective order None (None = past 100,000), T order 8, T semisimple True  x4
+   N=8 isotypic: simple dim 2, projective order 24 (None = past 100,000), T order 4, T semisimple True  x8
+   N=8 isotypic: simple dim 4, projective order None (None = past 100,000), T order 8, T semisimple True  x4
