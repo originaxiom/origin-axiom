@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M118
-state: M118 sent (one patch on 3548542ad); M116 and M117 landed; M116's pin kept by main's word
-on: M118: the gate seen-first names, in its passing sentence, for the newest arc of each numbered line (Listening N, Review N), the line's earlier arcs its Seen first section and depends_on do not name; advisory, never a refusal; B2025 before its disclosure would have been told B2004 and B2009 among 28
-needs: nothing to go on; main's word if the list should be shorter for a long line (the README says how)
+read: M119
+state: M119 sent (one patch on ad85611a8); M118 landed
+on: M119: scripts/review/open_review.py builds a review's folders from git archive of the held commit, checks every plant (its folder, a file there, its old text exactly once as earlier plants leave it, a new text) before writing any, names every failure and writes nothing on one, prints counts, folders and the plant list's SHA-256, never a plant's text, and writes nothing inside the repository
+needs: main's word on one test that fails on main's head too: test_b844_review_gate's floor of four items for each of the last five review blocks (they parse to 9, 5, 3, 2, 1)
 next push: the next of main's messages
 
 # cld-advisor — status
