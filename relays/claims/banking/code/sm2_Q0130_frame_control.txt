@@ -1,0 +1,5 @@
+SM-C23: 20 points (orbit 12), 180 cases, worst deviation 0.62562, covariance within 1e-40: False; plants break by more than 1e-3: {'unmoved': True, 'unshifted': True, 'wrong': True}
+SM-C24: 288 pairs, 240 with 5 | den(a), 48 act-line; all 240 converged True, aligned True, hierarchical True; class sizes 5-part [30, 30, 30, 30, 20, 20, 15, 15, 15, 15, 10, 10], act-line [6, 6, 6, 6, 4, 4, 3, 3, 3, 3, 2, 2], same classes x5 True; non-5-part pairs converging: 0
+DECISIVE: SM-C23, frame C's 15 invariants are covariant under T, S and M at the 180 named cases within 1e-40, and the unmoved-point, unshifted-end and wrong-action plants break: False
+DECISIVE: SM-C24, all 240 order-30 pairs with 5 | den(a) are aligned, hierarchical and converged on the 1/60 grid, in the act line's 12 classes at 5 times their sizes [6,6,6,6,4,4,3,3,3,3,2,2], and none of the 48 others converges: True
+RESULT: the checks do not reproduce: ['SM-C23']
