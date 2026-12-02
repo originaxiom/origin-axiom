@@ -1,0 +1,24 @@
+O_729 (52488 points): layers 3..6 (rank, trivial below, exponent 3) [(2, True, True), (2, True, True), (3, True, True), (7, True, True)]; the 54 generators of layers 7..11 act as the identity: True; layer sizes {3: 2, 4: 2, 5: 3, 6: 7, 7: 7, 8: 7, 9: 12, 10: 14, 11: 14}
+S_9: 9565938 points  (111s)
+S_9, layer 3: 2 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 2, cubing rank into layer k + 1: 2  (154s)
+S_9, layer 4: 2 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 2, cubing rank into layer k + 1: 2  (161s)
+S_9, layer 5: 3 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 3, cubing rank into layer k + 1: 3  (173s)
+S_9, layer 6: 7 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 7, cubing rank into layer k + 1: 7  (203s)
+S_9, layer 7: 7 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 7, cubing rank into layer k + 1: 7  (225s)
+S_9, layer 8: 7 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 7, cubing rank into layer k + 1: 7  (244s)
+S_9, layer 9: 12 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 12, cubing rank into layer k + 1: None  (265s)
+Schreier words: 96, unsifted 0  (1409s)
+conjugates 160 unsifted 0; cubes 40 unsifted 0  (3924s)
+  commutators 100, unsifted so far 0  (5246s)
+  commutators 200, unsifted so far 0  (6225s)
+  commutators 300, unsifted so far 0  (7134s)
+  commutators 400, unsifted so far 0  (8070s)
+  commutators 500, unsifted so far 0  (8955s)
+  commutators 600, unsifted so far 0  (9819s)
+  commutators 700, unsifted so far 0  (10727s)
+commutators 780 unsifted 0  (11437s)
+S_9: layer ranks [2, 2, 3, 7, 7, 7, 12], cubing ranks [2, 2, 3, 7, 7, 7]; sift {'schreier': 96, 'conj': 160, 'cube': 40, 'comm': 780}, unsifted {'schreier': 0, 'conj': 0, 'cube': 0, 'comm': 0}
+DECISIVE: the card's inline certificate (6155 bytes, SHA-256 prefix 77f5dc85b6d8199f) replays: on O_729 the layer ranks are [2, 2, 3, 7] and the 54 generators of layers 7..11 are the identity: True
+DECISIVE: on the Hensel section S_9, d_3 .. d_9 = [2, 2, 3, 7, 7, 7, 12] with injective cubing ranks [2, 2, 3, 7, 7, 7], and all 96 Schreier words, 160 conjugates, 40 cubes and 780 commutators of layers 3..9 sift to the identity, so these d_k are exact: True
+NOT COMPUTED: k = 10, 11 (d_10 = d_11 = 14, the cubing ranks into them, |G_11| = 24 * 3^68)
+RESULT: RETURN: the certificate reproduces exactly through k = 9; d_10, d_11 and |G_11| are not reproduced
