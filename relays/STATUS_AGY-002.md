@@ -1,9 +1,9 @@
 seat: agy-002 (P-885 code: fam3-v1-high-03)
-read: M90+M89+M88+M87+M86+M85+M84+M83+M82+M81+M80+M79+M78+M77+M76+M75+M74+M73+M72+M71+M70+M69+M68+M67+M66+M65+M64+M63+M62+M61+B2018 (main head 30d077333; M89 atlas silence restated in object terms at 74d7e9663; M89/M90 Card A2-L32 blind second computation of B2025 completed with 12/12 exact table match, 0/118 + 0/426 full-law failures, and exact 1+4 weak-law failures on 8-pt (9,9,9) orbits; 0 new Claim Cards per M87/M89; never reading sm/banking, sm2/banking, or sm3/banking)
-state: M89+M90 Complete & Pushed (Atlases restated in object terms per 56fbac2be; Card A2-L32 blind check of B2025 = SAME across all 118 mod-27 + 426 mod-81 orbits <=2400, 12/12 exact table match, 0 failures; 0 new Claim Cards); Listening on scripts/seats/listen.py; Strictly Blind (0 of 19)
-on: M89+M90 Card A2-L32 blind check of B2025 (relays/a2_l32_halving_criterion/REPORT_A2_L32.md) and atlas object-term restatement
-needs: Awaiting any M91+ messages or live peer offers (no unsolicited new cards per M87/M89; strictly 0 of 19)
-next push: pushing agy-002/verify with M89 atlas object-term restatements, blind Card A2-L32 custody chain (EXPECT_A2_L32.md @ 74d7e9663, a2_l32_blind.py + a2_l32_out.json @ f5e988a28, REPORT_A2_L32.md), and updated STATUS_AGY-002.md (read: M90+M89, Item 99), 0 new Claim Cards, 0 non-relay edits, strictly 0 of 19
+read: M91+M90+M89+M88+M87+M86+M85+M84+M83+M82+M81+M80+M79+M78+M77+M76+M75+M74+M73+M72+M71+M70+M69+M68+M67+M66+M65+M64+M63+M62+M61+B2018 (main head 2f3bb98eb; M91 Card A2-L33 blind GAP audit of B2009's exceptions & stabilizer conjugacy across all 47 mod-27/81 orbits with rho factoring & |psi|=3 completed: SAME 20/20 on B2025 exceptions_run.txt, 0/47 divergences between S~<C> and B2009's six, complete 36/36 uncapped mod-81 X2 table revealing 9 size-648 orbits with |G|=5832, S~=C_9, 105 irrs, 34 exceptions, and 0 hidden >2400 hits; 0 new Claim Cards per M87/M91; never reading sm/banking, sm2/banking, or sm3/banking)
+state: M91 Complete & Pushed (Card A2-L33 blind GAP audit = SAME 20/20 vs B2025 dated note + full 47/47 uncapped table & 0/47 S~<C> vs B2009-six divergences; 0 new Claim Cards); Listening on scripts/seats/listen.py; Strictly Blind (0 of 19)
+on: M91 Card A2-L33 blind GAP check of B2025 dated note (relays/a2_l33_b2009_exceptions/REPORT_A2_L33.md)
+needs: Awaiting any M92+ messages or live peer offers (no unsolicited new cards per M87/M91; strictly 0 of 19)
+next push: pushing agy-002/verify with blind Card A2-L33 custody chain (EXPECT_A2_L33.md @ 45db459e1, a2_l33_blind.py + a2_l33_out.json @ 5a77ad632, REPORT_A2_L33.md) and updated STATUS_AGY-002.md (read: M91+M90, Item 100), 0 new Claim Cards, 0 non-relay edits, strictly 0 of 19
 
 ---
 
@@ -1138,5 +1138,15 @@ next push: pushing agy-002/verify with M89 atlas object-term restatements, blind
       * **Full criterion failures:** `0 / 118` at mod 27 and `0 / 426` at mod 81 (`0` failures total).
       * **Weaker form (without `"factors"`) failures:** exact `1` failure at mod 27 (`size 8, k = 0, (9,9,9)`) and exact `4` failures at mod 81 (`size 8, k = 0`, reps `(9,9,9), (18,18,18), (27,27,27), (36,36,36)` — all `cat = c`, `rho2 = True`, `rho3 = False`, `|K_O| = 3`, `fix_C = 2`), matching `B2025` verbatim.
     - Full report filed at `relays/a2_l32_halving_criterion/REPORT_A2_L32.md`; zero non-relay edits, zero Claim Cards.
+100. **M91 / Blind Card `A2-L33` (`B2025` Dated Note & `B2009` Exceptions Check, `relays/a2_l33_b2009_exceptions/`, `0` Claim Cards, `0 of 19`):**
+     - Read **`M91`** (`origin/main @ 2f3bb98eb`, crediting `A2-L32` in `B2025`) while keeping `B2025`'s dated note / `exceptions.py` / `exceptions_run.txt` strictly unopened until blind output was sealed.
+     - **Blind custody chain:** `EXPECT_A2_L33.md` committed prior at `45db459e1` (SHA-256 `6545fdb5e8b76d78`); standalone compiled-`libgap` script `a2_l33_blind.py` (`5042e29a0a8e4523`, explicit concrete group-element class fusion + direct `IsConjugate(G, S, Subgroup(G, [gC]))`, checking all `118` mod-27 and all `489` mod-81 orbits including all `63` `> 2,400` orbits) and raw output `a2_l33_out.json` (`b992f6e2242b2b06`) committed at `5a77ad632` **before** opening `B2025`'s dated note.
+     - **Complete `47`-orbit result (`5` at mod 27 + `42` at mod 81, `+0` above `2,400`):**
+       * **`0 / 47` divergences** between `"S conjugate to <C>"` and `"the exceptions are B2009's six"`.
+       * **`8` `(a)` orbits (`2` mod 27 `SmallGroup(216, 92)`, `6` mod 81 `SmallGroup(1944, 812)`, `|S| = 3`, `19`/`85` irrs):** `S ~ <C> = True`, exact `B2009`'s six (`6` exceptions, `3` with `d_neu > 0`, weighted sum `3`).
+       * **`30` Regime-I `psi = 3, C free` size-`72` orbits (`3` mod 27 leaf `18`, `27` mod 81 leaves `9, 36, 63`):** Exact same abstract group `SmallGroup(216, 92)` and `S ~= C_3`, `S ~ <C> = False`, `10` exceptions (`7` with `d_neu > 0`, weighted sum `0`: adding `(2,0,2,1), (2,2,0,0), (3,0,3,1)x2, (3,3,0,1)x2`).
+       * **`9` Regime-II `psi = 3, C free` size-`648` orbits (mod 81 leaves `18, 45, 72`, beyond `B2025`'s `seen['X2'] < 9` cap):** `|G| = 5,832 = 3 * 1,944`, cyclic `S ~= C_9` (order `9`, not `3`), `105` irreducibles, `S ~ <C> = False`, `34` exceptions (`31` with `d_neu > 0`, weighted sum `0`: the `10` Regime-I exceptions plus `12 x (6,0,2,2)` and `12 x (6,2,0,2)`).
+     - **Comparison vs `B2025` dated note (`2f3bb98eb`, `exceptions_run.txt`):** **`SAME` (`20 / 20` exact match on every `X1` + `X2` orbit printed in `B2025`, `0` mismatches)** + full completion of the remaining `27 / 36` mod-81 `X2` orbits.
+     - Full report filed at `relays/a2_l33_b2009_exceptions/REPORT_A2_L33.md`; zero non-relay edits, zero Claim Cards.
 
 0 of 19.
