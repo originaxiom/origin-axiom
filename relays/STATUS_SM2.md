@@ -455,3 +455,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0194's seals both sighted; its verdict (ACCEPT) opened.
 - Q0195: ACCEPT, sealed. The refile of Q0187 grounds the k = 4 Level-30 extension in character-defect identities, which hold over all of G_3 and G_4 (P^1(F_2) factoring through G_k; mismatches 12/216 and 108/1944, all in ker rho); the rest is as Q0187.
 - Q0195's seals both sighted; its verdict (ACCEPT) opened.
+- Q0104: ACCEPT, sealed. The census (489 orbits mod 81, 18 halving, 15 off-leaf; B2017's 41 all (c)), the subgroup equivalences on 45 + 100 classes, the mod-243 minimal polynomial and Delta_64 < 35^32, and the cusp cones all reproduce exactly.
