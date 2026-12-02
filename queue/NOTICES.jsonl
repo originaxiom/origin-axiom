@@ -1627,3 +1627,5 @@
 {"at": "2026-12-02T10:14:16Z", "branch": null, "card": "Q0183", "text": "Q0183 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0183.md on the queue's branch"}
 {"at": "2026-12-02T10:14:16Z", "branch": null, "card": "Q0183", "text": "Q0183 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-02T10:14:16Z", "branch": null, "card": "Q0183", "text": "Q0183 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T10:42:49Z", "branch": null, "card": "Q0183", "text": "Q0183 at banking: both seals first sighted by 2026-12-02T10:42:49Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-02T10:42:49Z", "branch": null, "card": "Q0017", "text": "Q0017 RETURNED (settled by main in queue/SETTLEMENTS.json at b7d27cd1e)"}
