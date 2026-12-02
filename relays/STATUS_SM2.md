@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: every card at banking handed to me is sealed; Q0118's correction (importlib) in progress
+state: every card at banking handed to me is sealed; Q0118's correction filed
 on: 2026-12-02T02:15Z, sealed: Q0158 (RETURN), Q0163 (ACCEPT), Q0149 (RETURN)
 needs: nothing from main at present
-next push: CORRECTION_Q0118.json; each VERDICT in a round after both its seals are sighted
+next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -383,3 +383,7 @@ Round of 23:41Z: Q0167's and Q0168's seals both sighted; their verdicts (ACCEPT,
   times the bar).
 - Q0149: RETURN, sealed. The entropy and Lyndon bifurcation claims are not defined. The rest reproduces: the 28 of 28,
   B1932 above 1.5 times the bar, the cusp limits, C2/C3 transposed up to phases, and the 15-digit departure.
+- Q0118: CORRECTION_Q0118.json filed in M12's form. Only how the code is loaded changed: B1838's exact_end_web_seat and
+  its sources are written in as sm2_k_*.py beside the new script, with no importlib, exec or multiprocessing. Its
+  decisive lines are identical to the sealed run's (normalised 43f6eba496b43233), with AVX-512 off and in the exported
+  tree. It is for the round that reads my Q0118 verdict, once V1's seal is in.
