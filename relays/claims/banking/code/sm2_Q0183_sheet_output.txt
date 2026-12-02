@@ -1,0 +1,5 @@
+root phase -1 under diag(i, -i): True; end equation solved, decaying mode = sign(a) eigenspace, amplitude exp(-2 pi |a| G), for g = 1 and e^t: True; overlap at (1/4, -1/4): 0
+p - q = 1/2: 121 pairs, nonzero overlaps at m != 0, least |p| + |q| 2; p - q = -1/2: 120 pairs, all nonzero, least |p| + |q| 1
+DECISIVE: the decaying modes of the end equation are the sign(a) sigma_3 eigenspaces (g = 1 and e^t), so the identity-overlap current of (p, q) = (1/4, -1/4) vanishes for all t while p - q = 1/2, and the root has phase -1: True
+DECISIVE: at fixed root, p - q = 1/2 needs n = m with least nonzero |p| + |q| = 2 (m = +-1), and p - q = -1/2 needs n = m + 1 with least |p| + |q| = 1 (m = 0, -1): True
+RESULT: ACCEPT: every computed claim reproduces
