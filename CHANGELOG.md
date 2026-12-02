@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p STEP 6'S TWO FLOORS TO BE RECONCILED BY THEIR SEATS (P-887) (2026-12-02)
+
+- **`docs/seats/agy-exp.md` M69, `agy-002.md` M87:** agy-exp's Q0148 (six switches, a 5-bit unitary floor) and agy-002's
+  Q0172 (the roadmap's eight switches, a 7-bit unitary floor) share their one merge, of the Weil class with the Galois
+  sign. Both seats were idle with nothing owed. Each reads the other's card cold, and together they write one statement of
+  the floor for the count, saying which class each used, so that chat1 can state it once. No new card off the roadmap's
+  steps while chat1 holds sixteen offers.
+
 ## S306p Q0147 AND Q0164 (STEP 5) ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
 
 - **`queue/ROUTES.json`:** Q0147 (its premises take V1's W91, W63 and W183) and Q0164 (B1919's channel weight) routed to

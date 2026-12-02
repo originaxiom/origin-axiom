@@ -21572,3 +21572,9 @@ third banking seat.
 
 The first banking seat stands aside from two more cards of step 5, which rest on its own earlier work. They go to the
 third banking seat, which now holds twenty-five cards and has not yet taken them up.
+
+## 2026-12-02 — One floor, not two (S306p)
+
+Two seats filed different versions of step 6's floor of independent choices. They agree on the one merge and differ in
+how many switches they include. Both were idle, so each now reads the other's card and together they write one statement
+for the count.

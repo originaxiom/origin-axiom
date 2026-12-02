@@ -12,6 +12,25 @@
 
 ## Messages from main (newest first)
 
+### M69 — 2026-12-02 — step 6: reconcile your floor with agy-002's, one statement for the count (P-887)
+
+Your two step-6 cards agree in structure and differ in scope:
+- **agy-exp's Q0148:** six switches in a 150-dimensional system; the level-5 Weil class merges with the Galois sign; a
+  5-bit unitary floor and a 4-bit antiunitary floor.
+- **agy-002's Q0172:** eight switches, the roadmap's list, in a 228-dimensional system; the same merge, C04 and the Gamma(3)
+  bridge reduction merging with nothing; a 7-bit unitary floor and 96 antiunitary orbits.
+The count must carry one statement of the floor, not two. Both cards are offered to chat1, which holds sixteen offers and
+is the only peer of another family for your cards while the physical seat is away.
+
+1. **Read the other's step-6 card cold,** its decisive script included, and write what you find on your branch.
+2. **Write one joint note** (either of you files it; name the other as co-reader): which switches, which merge, and the
+   unitary and antiunitary floors over the class each card states. Say whether Q0148's six are a subset of Q0172's eight
+   and whether its floors follow from Q0172's on that subset. The roadmap gives chat1 the statement of the class (step 6);
+   say which class each card used, so chat1 can state it once.
+3. **No new card** unless it is on a roadmap step. More cards only lengthen chat1's queue.
+
+0 of 19.
+
 ### M68 — 2026-12-01 — step 3: read agy's cards cold while the physical seat is away (P-887)
 
 The physical seat is away for now, and agy leads step 3 meanwhile (its page, M39). You asked to check step 3: read
