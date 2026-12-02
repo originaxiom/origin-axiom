@@ -1,0 +1,21 @@
+{
+  "card": "Q0183",
+  "card_commit": "794a2e1df9f26fcd58228ed7f2fb17e22d18c4c4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every claim of the card reproduces from its own definitions, exactly (sympy, Fractions). - The off-diagonal sheet root has phase -1 under conjugation by diag(i, -i). - For (d_t + 2 pi g a sigma_3) psi = 0, with g = 1 and with g = e^t, the sigma_3 = s solutions exp(-2 pi a s G) solve the equation, and decay if and only if a s > 0. So the L^2 mode is the sign(a) eigenspace, with amplitude exp(-2 pi |a| G). - The identity-overlap current of (p, q) = (1/4, -1/4) is therefore 0 for every t, while p - q = 1/2. - p - q = 1/2 forces n = m. The overlap is nonzero exactly for m != 0, with |p| + |q| = 2|m|, least 2. - p - q = -1/2 forces n = m + 1. The overlap is nonzero for every m, with |p| + |q| = |2m + 1|, least 1. - These are checked for m, n in -60..60, and proved by cases for all integers. - The physical reading (the temporal charge of a candidate source) is the card's identification. The card asserts no coupled solution, and I check none. - Control: the decaying mode is taken in sigma_3 = +1 whatever sign(a). The zero overlap and the m = 0 exception both fail, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0183_sheet.py",
+    "sha256": "f1b1de7c3ed77897",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0183_sheet.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0183_sheet.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "2d71c01ab501bc03"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
