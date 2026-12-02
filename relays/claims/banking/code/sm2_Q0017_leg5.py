@@ -362,7 +362,9 @@ wplus = mp.exp(I * mp.pi / 3)
 vw = Phi(wp, wplus); i4, i6 = I46(vw)
 evs = [-2 * sp.sqrt(5), 2 * sp.sqrt(5), phi ** 2, phi ** -2]
 def proj(e):
-    ns = (Wom - e * sp.eye(6)).nullspace(); Bm = sp.Matrix.hstack(*ns); Pm = Bm * (Bm.T * Bm).inv() * Bm.T
+    ns = (Wom - e * sp.eye(6)).nullspace()
+    if not ns: return mp.zeros(6, 6)                  # an empty eigenspace (as under the control)
+    Bm = sp.Matrix.hstack(*ns); Pm = Bm * (Bm.T * Bm).inv() * Bm.T
     return mp.matrix([[mp.mpf(sp.N(Pm[i, j], 60)) for j in range(6)] for i in range(6)])
 Ps = [proj(e) for e in evs]
 nv = sum(abs(x) ** 2 for x in vw); split = [sum(abs(x) ** 2 for x in (P * vw)) / nv for P in Ps]

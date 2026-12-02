@@ -6,7 +6,7 @@ B1 Q_6 : dim 36, H_0 12, H_1 12; H_1 rational True; neutral surplus {'x^2 + (-20
 B1 k = 4 O_81: dim 3888, H_0 1296, H_1 1296; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 4 primes: [True, True, True, True]
 B1 k = 4 O_81 sister: dim 3888, H_0 1296, H_1 1296; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 2 primes: [True, True]
 B1 k = 4 Level30 O_81: dim 11664, H_0 3888, H_1 3888; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 2 primes: [True, True]
-B1 |G_3| 216, |G_4| 1944; 6-block systems of O_27^(3,3,3): 1, with |Fix(C_tr)| = 3: 1  (616s)
+B1 |G_3| 216, |G_4| 1944; 6-block systems of O_27^(3,3,3): 1, with |Fix(C_tr)| = 3: 1  (643s)
 B2 [W_L, W_R] = 0: True; W_{6,om} eigenvalues [(-2*sqrt(5), 1), (3/2 - sqrt(5)/2, 2), (sqrt(5)/2 + 3/2, 2), (2*sqrt(5), 1)]; i(W_L - W_R) on (e_+, e_-) = [[0, I*(-sqrt(30) - sqrt(6))/(2*sqrt(3 - sqrt(5)))], [I*(sqrt(6) + sqrt(30))/(2*sqrt(3 - sqrt(5))), 0]]
 B3 equivariance under S, T (Siegel weight 0, wp weight 2): worst 8.6666e-45; the three reflections are the C_3-conjugates of tau_mir: True; Phi(r tau) = rho(r) Phi(tau): 7.4444e-46; on each line rho(r) Phi = Phi: 6.3496e-46
 B3 y* of I4 on Re tau = 1/2: 2.27267559286; of I6 on Re tau = 0: 2.30522308102; I4_xx(1/2), I4_xx(0), I6_xx(0), I6_xx(1/2) at y*: ['1.39236e-5', '-1.39237e-5', '1.19857e-5', '-1.19861e-5']
