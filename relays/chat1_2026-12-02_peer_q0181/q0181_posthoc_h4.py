@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Post hoc, after run 2 of q0181_check.py printed H4 False: on the column x = 0 the cusp area A rose from y = 4 to 8
 (gap 1.16 to 1.53) and L_2 converged slowly, while x = 1/2 converged at a ratio near 0.3. Information only; it changes
-nothing in the check or its verdict. The cause, by hand: on Re tau = 0 the lattice is its own mirror image, so the traces
-of M_a and M_b are real for every real c, and the check's solve_c, which asks only those two traces to be real, returned
-its starting value c = 0 at once; c = 0 is Fuchsian only at y = 1 (the same pitfall as this seat's P-589 (c) of November
-and PEER_Q0147's first post hoc). This script repeats H4 with a solver that asks all three traces (M_a, M_b, M_a M_b) to
-be real (Gauss-Newton on the three imaginary parts), and prints for each point the fixed points' spread (one invariant
-line) under both solvers, then H4's monotonicity and gaps.
+nothing in the check or its verdict. The cause, by hand: on Re tau = 0 the lattice is its own mirror image, so the
+traces of M_a and M_b are real for every real c, and the check's solve_c, which asks only those two traces to be real,
+returned its starting value c = 0 at once; c = 0 is Fuchsian only at y = 1 (the same pitfall as this seat's P-589 (c) of
+November and PEER_Q0147's first post hoc). This script repeats H4 with a solver that asks all three traces (M_a, M_b,
+M_a M_b) to be real (Gauss-Newton on the three imaginary parts), and prints for each point the fixed points' spread (one
+invariant line) under both solvers, then H4's monotonicity and gaps.
 
     python3 relays/chat1_2026-12-02_peer_q0181/q0181_posthoc_h4.py
 """
