@@ -1,0 +1,10 @@
+M1a: 288 cusps of X(30); M of order 2 in PSL(2, Z/30); orbit sizes [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]; fixed cusps {1: 0, 12: 288, 24: 288, 36: 288, 48: 288}; tr(M^k) mod 5 takes [0, 2, 3]
+M2b: 2046 positive words of length 1..10: {'elliptic': 0, 'parabolic': 20, 'hyperbolic': 2026}
+M5e: class number one for -200 <= D <= -3: [-3, -4, -7, -8, -11, -12, -16, -19, -27, -28, -43, -67, -163] (13)
+M4a: L_2(rho), L_max(rho) by main's uniformisation within 1e-6 of B1667's eta^4 closed form (2.786475, 0.692080), A_cusp(rho) = 6, A_cusp(i) = 4 sqrt(2), pi - ln(8/pi) = 2.206881: True
+DECISIVE: M1a, X(30) has 288 cusps; M = LR has order 60 in PSL(2, Z/30), four orbits of 12 and four of 60 on the cusps, fixes none and its 12th, 24th, 36th and 48th powers fix 48 each; tr(M^k) mod 5 is only 2 or 3: False
+DECISIVE: M2b, the 2046 positive words of length 1 to 10 are 0 elliptic, 20 parabolic, 2026 hyperbolic: True; M5e, 13 discriminants -200 <= D <= -3 have class number one: True
+DECISIVE: M4a, B1667's L_2(rho) = 2.786475 and L_max(rho) = 0.692080, A_cusp(rho) = 6 and A_cusp(i) = 4 sqrt(2) by main's uniformisation, and L_2(inf) = pi - ln(8/pi) = 2.206881: True
+NOT RECOMPUTED: Farey and Mayer operators, Groebner bases and Sturm chains, the potentials, the Petersson ladder, the 3-D heights
+NOT DEFINED ON THE CARD: the test 'without importing a free convention', a joint, and a class of principles beyond the thirteen
+RESULT: the checks do not reproduce: ['M1a']
