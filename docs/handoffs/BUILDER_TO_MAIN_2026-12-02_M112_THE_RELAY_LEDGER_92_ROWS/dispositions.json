@@ -1,0 +1,1377 @@
+[
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-11_WP_0_7_SERIES_1_FOUR_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1890"
+  ],
+  "commits": [
+   "16574161c",
+   "22c7baf09",
+   "37c2f6aef",
+   "7d7ff4df9",
+   "5b87bae5f"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1699 (main arc B1890): \"VERIFIED WITH MAIN'S UNSEEN CASES AND LANDED (B1890)... The four commits are on main as the seat's\"; commit 5b87bae5f: \"THE FIRST PATCH SERIES FOR ENFORCEMENT, VERIFIED WITH MAIN'S UNSEEN CASES AND LANDED (WP-0.7; B1890)\"",
+  "note": "WP-0.7 series 1 (four patches: no git, shallow clone, the commit's day, a commit dated before its parent) verified with main's unseen cases and landed as 16574161c, 22c7baf09, 37c2f6aef, 7d7ff4df9; landing 5b87bae5f; arc B1890 (harvest row 1699).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-11_WP_0_7_SERIES_2_SIX_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1893"
+  ],
+  "commits": [
+   "4e13c2dac",
+   "0dc1d3d57",
+   "48adac4fc",
+   "81956bc05",
+   "f919dfa07",
+   "1a3a9c9bf",
+   "825933533"
+  ],
+  "evidence": "commit 825933533: \"THE SECOND ENFORCEMENT SERIES VERIFIED WITH MAIN'S UNSEEN CASES AND LANDED (B1893; WP-0.7)... applied as sent with no conflict and no line changed\"; harvest row 1701 (series 2 part)",
+  "note": "WP-0.7 series 2 (six patches: nothing leaves a ledger, no ceiling rises without a recorded act) verified with main's thirteen unseen cases and landed as sent, 4e13c2dac to 1a3a9c9bf; landing 825933533; arc B1893. The gap it leaves is P-816. Re-audit 7 and naming reply taken per harvest row 1701.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-11_FOR_THE_LOCK_WHAT_THIS_SEAT_HOLDS_AND_ITS_CARD.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "825933533"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1701 (d): \"NOT READ: its card for the lock\"; its card (§ 3) is for WP-0.7 series 2, which landed as B1893 (825933533) with the rule \"named in the gates' own file\"",
+  "note": "Never read by main (harvest row 1701 (d)). Its self-assessment and card were overtaken by the five-package handover (P-785); the card's piece, WP-0.7 series 2, landed as B1893 (825933533), but no arc or row names this note. Main may close it under B1893.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-11_WP_0_7_SERIES_3_SIX_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1896"
+  ],
+  "commits": [
+   "1ef04a226",
+   "f3dd12692",
+   "31751a5e6",
+   "d05ff7664",
+   "9731fffac",
+   "86b37b3b7",
+   "3c77578e3"
+  ],
+  "evidence": "commit 3c77578e3: \"THE THIRD ENFORCEMENT SERIES VERIFIED WITH MAIN'S UNSEEN CASES AND LANDED (B1896; WP-0.7)... THE SERIES is the six commits before this one\"",
+  "note": "WP-0.7 series 3 (a gate reads all it is about, and the mend of the empty-repository case) verified and landed as 1ef04a226 to 86b37b3b7; landing 3c77578e3; arc B1896. What still passes is P-820. Resent with three phrases reworded (harvest row 1712 (c)); same code.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-11_THE_REVIEW_REVIEWED_A_READ.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1892"
+  ],
+  "commits": [
+   "f8b5e6769",
+   "84baf38fb"
+  ],
+  "evidence": "commit f8b5e6769: \"THE ADVISOR SEAT'S READ OF THE REVIEW TAKEN INTO REVIEW 79 (P-806)\"; frontier/B1892_review_79_read_by_those_who_did_not_build_it/FINDINGS.md l.16: \"The review's own gate can be switched off in two ways\"; l.13 instruments by the advisor seat's suite",
+  "note": "Its read of the periodic review was read in full, three facts reproduced, and taken into Review 79 (f8b5e6769): changed arcs read, environment printed, instruments counted. Review 79 entered as B1892 (84baf38fb), whose FINDINGS carry the two switch-offs (P-806, still open) and the suite count. Its § 8 answer also taken (harvest row 1715).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-11_WP_0_7_SERIES_4_ITS_FIRST_THREE_PATCHES.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [],
+  "evidence": "docs/seats/cld-advisor.md cards table (added 5b3d8dc95, 2026-11-26): \"WP-0.7 series 3, 4; WP-0.9 series 1 | received, not read | parked behind the framework\"; docs/THE_SWEEP_OF_2026-11-14.md S35: \"The fourth enforcement series ... never landed\"",
+  "note": "Never landed. Rehearsed by main but its landing held behind Review 80 (4c77593f1), then parked behind the framework (docs/seats/cld-advisor.md, 5b3d8dc95). The two switch-offs it closes stay open as P-806, escalated 2026-11-27. Still owed: verify and land, or decline.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-11_WP_0_7_SERIES_4_ITS_LAST_FIVE_PATCHES.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [],
+  "evidence": "docs/HARVEST_LEDGER.md row 1720: \"NO PATCH READ\"; docs/seats/cld-advisor.md cards table (5b3d8dc95): \"WP-0.7 series 3, 4; WP-0.9 series 1 | received, not read | parked behind the framework\"",
+  "note": "Patches 0004 to 0008 of series 4 never landed; parked behind the framework (docs/seats/cld-advisor.md, 5b3d8dc95). Only its 32-case planted suite was used: main's run of it is the instruments line in Review 79 (B1892, harvest row 1720). The patches remain owed.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_WP_0_9_SERIES_1_TWO_PATCHES.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [],
+  "evidence": "docs/seats/cld-advisor.md cards table (5b3d8dc95): \"WP-0.9 series 1 | received, not read | parked behind the framework\"; P-815 QUEUED: \"until then no arc carries a grade and the seat's patch that grades them waits\"",
+  "note": "The two WP-0.9 patches (a verdict's grade held to its evidence) never landed; main's word on the five grade words (P-815) not given. Parked behind the framework (docs/seats/cld-advisor.md, 5b3d8dc95). Still owed.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_THE_FRONT_PAGES_ONE_ARCHIVE_FOLDER.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "c8298b0ff"
+  ],
+  "evidence": "P-809 (QUEUED) and P-825 (QUEUED): owner approved the move, main settled twenty pages to docs/retired with MOVED.md; commit c8298b0ff: \"THE OLD FRONT PAGES MOVE\"; docs/THE_SWEEP_OF_2026-11-14.md S35: \"docs/MOVED.md absent\"",
+  "note": "Its measurement was taken: the owner approved the move and main chose twenty pages for docs/retired/ with docs/MOVED.md (P-825, c8298b0ff). The move was chained behind series 4 and has not landed (no docs/retired or docs/MOVED.md at 3c4c11b4c). No arc names it.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_WP_0_7_SERIES_4_TWO_AMENDMENTS.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [],
+  "evidence": "docs/HARVEST_LEDGER.md row 1732: \"main reads the note on the two amendments and the two patches at the fourth series' verification\"; docs/seats/cld-advisor.md (5b3d8dc95): series 4 \"parked behind the framework\"",
+  "note": "Patches 9 and 10 of series 4 were never read or landed: they wait on the fourth series' verification, which is parked behind the framework (docs/seats/cld-advisor.md, 5b3d8dc95). Still owed with series 4.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_REVIEW_79_THE_ELEVEN_FINDINGS_THE_TEN_SPECIFICATIONS_AND_P_816.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "3c77578e3"
+  ],
+  "evidence": "commit 3c77578e3: \"THE SEAT'S ANSWER ON REVIEW 79 (P-812): of the eleven findings ... its unlanded series close two in whole and two in part, and nine are carded as a fifth series\"; P-812 and P-816 ESCALATED 2026-11-27 (P-885)",
+  "note": "Read in full and recorded under P-812 and P-821 at B1896's landing (3c77578e3); main agreed with its answers. The mends it promises are in series 4 and 5, neither landed. P-812 and P-816 escalated and parked behind the framework (2026-11-27). No arc carries its content.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80A_REVIEW_80S_ENTRY_AND_ITS_ARC_ONE_PATCH.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1898"
+  ],
+  "commits": [
+   "21539816b",
+   "aa4b877ae"
+  ],
+  "evidence": "commit 21539816b: \"R80a, the record-keeping (cld-advisor; one patch...): REVIEW 80 ENTERED, WITH ITS ARC B1898\"; commit aa4b877ae: \"REVIEW 80'S ENTRY IS LANDED AS THE BUILDER SENT IT ... NO ARC LANDS BUT B1898\"",
+  "note": "R80a, Review 80's entry and its arc, landed as sent (21539816b); main's check and a cold reading mended seven things in it (aa4b877ae). Arc B1898.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80B_PART_1_THE_PLANS_PAGE_QUOTES_NOTHING_OF_THE_OWNER.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1861",
+   "B1898"
+  ],
+  "commits": [
+   "3f40db171",
+   "39d21fa25",
+   "58dda20bc",
+   "2bf444c6f"
+  ],
+  "evidence": "commit 39d21fa25: \"R80b, part 1, patch 2 ...: THE LOCK OF B1861 ASKS THAT THE PLAN'S PAGE QUOTE NOTHING OF THE OWNER\"; commit 2bf444c6f: \"PART 1 OF THE BUILDER'S SECOND SERIES IS LANDED, THREE PATCHES\"; B1898 FINDINGS l.195: \"The mends are the series R80b\"",
+  "note": "Three patches landed after main's check and a cold reading (3f40db171, 39d21fa25, 58dda20bc; landing 2bf444c6f): the plan's page gives the owner's answer in plain words, and B1861's lock refuses a quotation by its shape. These mend Review 80 findings held in B1898. Arcs B1861, B1898.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80B_PART_2_B1881_B1895_B1897_TWELVE_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1881",
+   "B1895",
+   "B1897",
+   "B1898"
+  ],
+  "commits": [
+   "ac230f189",
+   "080dee56b",
+   "19908062e",
+   "d1d07fec4",
+   "80277f088",
+   "16334d46a",
+   "33fa9c84e",
+   "ff8c972f4",
+   "7b5ff17ab",
+   "21b62ec51",
+   "9e01225cb",
+   "9d0e924db",
+   "78edf8694"
+  ],
+  "evidence": "commit 78edf8694: \"PART 2 OF THE BUILDER'S SECOND SERIES IS LANDED, TWELVE PATCHES ON B1881, B1895 AND B1897, AFTER MAIN'S CHECK AND A COLD READING\"; CHANGELOG.md l.1955 entry",
+  "note": "Twelve patches on B1881, B1895 and B1897 landed after main's check and a cold reading, as rebuilt on bf76e5ab1 (ac230f189 to 9d0e924db; landing 78edf8694). They mend Review 80 findings held in B1898. Arcs B1881, B1895, B1897, B1898.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80B_PART_3_THE_OLDER_ARCS_EIGHTEEN_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1884",
+   "B1882",
+   "B1891",
+   "B1894",
+   "B1893",
+   "B1898"
+  ],
+  "commits": [
+   "95841fc7e",
+   "d0eb0ab89",
+   "23b458172"
+  ],
+  "evidence": "CHANGELOG.md l.1955 entry: \"Part 3, on older arcs ...: B732, B942, B1884, B1882, B874, B1893, B862, B734, B1028 with B1222, B1891, B1894\"; commit 23b458172: \"THE BUILDER'S CHAIN LANDED ... (R80b's parts 3 to 6; ...)\"",
+  "note": "Landed in the builder's chain (patches 95841fc7e to d0eb0ab89, merged at 23b458172), rebuilt on fe146ca49 and resent as ADVISOR_TO_CC_2026-11-14_THE_CHAIN_ON_YOUR_FE146CA49_WITH_P849_AND_B1930.md. The mends are on B732, B942, B1884, B1882, B874, B1893, B862, B734, B1028, B1891 and B1894. They answer Review 80 findings held in B1898.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80B_PART_4_THE_LISTENER_AND_THE_ATLAS_QUERY_SIX_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1898"
+  ],
+  "commits": [
+   "a8334f4c4",
+   "1f11517ad",
+   "c667e5616",
+   "b0c1ded7d",
+   "4b1c8eaef",
+   "e9d07148b",
+   "23b458172"
+  ],
+  "evidence": "frontier/B1898_review_80_one_hundred_findings_and_what_main_checked/STATUS_OF_THE_57.md rows 36-40 and F12 (the listener, the atlas query, \"to build\"); FINDINGS.md l.195: \"The mends are the series R80b\"; commit 23b458172 (R80b's parts 3 to 6)",
+  "note": "Six patches to the listener and the atlas query landed in the builder's chain (a8334f4c4 to e9d07148b, merged 23b458172), superseded in form by the chain's resend. The findings they mend (SM 36-40, F12) are Review 80's arc B1898, which names R80b as their mend. No other arc names them.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80B_PART_5_FIRST_TWO_PATCHES_THE_ASSERTS_AND_THE_TRIPWIRE.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1862",
+   "B1898"
+  ],
+  "commits": [
+   "04bb53207",
+   "27270516c",
+   "23b458172"
+  ],
+  "evidence": "commit 27270516c: \"R80b, part 5, patch 2 ...: a reader's two rows on B1862's tripwire ... THE TRIPWIRE FOR OLD, CORRECTED SENTENCES IS WIDENED\"; B1898 FINDINGS l.18: owed \"the tripwire of B1862, nine asserts in scripts that end in a constant\"",
+  "note": "Both patches landed in the builder's chain (04bb53207, 27270516c; merged 23b458172): four of main's five constant-ending asserts mended (B1036, B1103, B1306, B1832; B575 left under its seal) and B1862's tripwire widened five ways. They pay items B1898 lists as owed. Arcs B1862, B1898.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80B_PART_5_PATCH_3_THE_FOUNDATION_AT_VERSION_1_67.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1904"
+  ],
+  "commits": [
+   "773c9dcc4",
+   "23b458172"
+  ],
+  "evidence": "commit 773c9dcc4: \"R80b, part 5, patch 3 ...: THE FOUNDATION AT VERSION 1.67, ARC B1904 -- SEVEN PASSAGES THAT QUOTED THE OWNER ARE IN PLAIN WORDS\"; frontier/B1904_the_foundation_at_version_1_67/ on main",
+  "note": "The foundation at version 1.67, with seven passages that quoted the owner put in plain words, landed as arc B1904 (773c9dcc4) in the builder's chain (merged 23b458172).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_R80B_PART_6_TWENTY_FIVE_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1898",
+   "B1892",
+   "B1893",
+   "B1896",
+   "B1884",
+   "B1889",
+   "B1867",
+   "B1873",
+   "B1030"
+  ],
+  "commits": [
+   "87cecc306",
+   "ff2caa401",
+   "23b458172"
+  ],
+  "evidence": "B1898 FINDINGS.md l.206: \"[ADDED 2026-11-12 (R80b, its sixth part ...)] Three of main's probes are mended\"; commits 87cecc306 to ff2caa401 \"R80b, part 6, patch 1..25\"; merged 23b458172",
+  "note": "All twenty-five patches landed, rebuilt in the builder's chain (87cecc306 to ff2caa401, merged 23b458172). A twenty-sixth from a later relay landed as fe54ef814. They mend B1892, B1893, B1896, B1884, B1889, B1867, B1873, B1030 and others; B1898 records its part-6 mends.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_THE_FAILURE_THAT_WAS_NOT_SEEN_AGAIN.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [],
+  "evidence": "docs/THE_SWEEP_OF_2026-11-14.md S104: \"Record: B1896: 'One failure that was not seen again ... Main does not know the cause'; no row\"; scripts/checks/harvest_debt.py l.703 still times its run",
+  "note": "Its diagnosis (the harvest gate's printed duration fails the debt-gate test, not the worktrees) never reached main's record. On 2026-11-14 the cause was still logged as unknown (THE_SWEEP S104). The mend was planned for series 5, which never landed. Still owed: take or decline the diagnosis and mend.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_THE_MOVE_OF_TWENTY_OLD_FRONT_PAGES_ONE_PATCH.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [],
+  "evidence": "Not landed: docs/MOVED.md and docs/retired/ absent at 3c4c11b4c; the twenty pages (e.g. docs/SESSION3_SYNTHESIS.md) still at their old paths. docs/THE_SWEEP_OF_2026-11-14.md S35 (line 223): \"the move of the twenty old front pages wait behind series 4\"; \"docs/MOVED.md absent\". docs/POINT_REGISTER.md P-825 (1) still QUEUED; docs/seats/cld-advisor.md M14 (line 1907) held it behind series 4.",
+  "note": "Card C8, the move of twenty old front pages into docs/retired with docs/MOVED.md. Approved by the owner (P-825) but never landed: it waits behind WP-0.7 series 4 (M14), and the sweep of 2026-11-14 (S35) records docs/MOVED.md absent. No refusal is on record; still owed or to be parked by main.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-12_WP_0_7_SERIES_5_FIFTEEN_PATCHES.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [],
+  "evidence": "No series-5 patch on main (none of its subjects in git log origin/main). docs/THE_SWEEP_OF_2026-11-14.md S35 (line 224): \"The fourth enforcement series (ten patches, rehearsed) and the fifth (fifteen patches, built) never landed\". docs/POINT_REGISTER.md P-812 (line 1016): \"OWED: the fourth series verified, then the fifth built and verified ESCALATED(2026-11-27: set aside behind the framework and its trial ...)\".",
+  "note": "WP-0.7 series 5, fifteen patches, never landed: it waits behind series 4, which never landed either (sweep S35). Register row P-812 marks it ESCALATED on 2026-11-27, set aside behind the framework and its trial (P-885). Not refused; still owed.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-13_C13_THE_RECORD_READ_FOR_SELECTION_AND_CHIRALITY_FIVE_PATCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1905",
+   "B1930"
+  ],
+  "commits": [
+   "fd83dc7ac",
+   "e77691a9a",
+   "eb8dd2c2e",
+   "eaa843c49",
+   "d58b39163",
+   "23b458172"
+  ],
+  "evidence": "C13 patch 1 fd83dc7ac: \"THE RECORD READ FOR SELECTION AND CHIRALITY IS THE ARC B1905, WITH ITS LOCK\"; CHANGELOG.md line 1946: \"THE RECORD READ FOR SELECTION AND CHIRALITY IS THE ARC B1905 ... (P-831, P-849)\", landed in the chain merge; commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"",
+  "note": "Card C13's five patches (B1905 with its lock, the ledger of walls, the topic sweep, the selection-family gate, the log entry) landed in the chain merge 23b458172 (B1930, P-849), patches fd83dc7ac to d58b39163 with patch 4 as corrected. Arc B1905 carries it; main reworded its log entry.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-13_C14_PATCHES_8_TO_10_C13S_OLDER_LINES_AND_A_QUESTION_ON_TERMINOLOGY.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930",
+   "B1905"
+  ],
+  "commits": [
+   "e9a086758",
+   "bc47fa8f7",
+   "dbcaea563",
+   "efef86011",
+   "d433a54a3",
+   "23b458172"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"; C14 patches 8 to 10 = e9a086758, bc47fa8f7, dbcaea563; C13 follow-up 3 = efef86011 (writes B1905's older_verdict_lines_classified.json). The TERMINOLOGY question answered in docs/seats/cld-advisor.md M29 (line 1706): \"TERMINOLOGY: your proposal is approved\"; built as d433a54a3.",
+  "note": "C14 patches 8 to 10 (e9a086758, bc47fa8f7, dbcaea563) and C13's 115 older lines classified into B1905 (efef86011) landed in the chain merge 23b458172 (B1930, P-849). The TERMINOLOGY question was answered yes in M29 and built as d433a54a3 in the same merge; main checked the 25 rows (M37).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-13_C16_THE_COLD_READS_MENDS_AND_C15_B805S_LOCKS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930"
+  ],
+  "commits": [
+   "300b71309",
+   "7239ebb95",
+   "a85417689",
+   "b3c02d044",
+   "f765fd79c",
+   "f555a501f",
+   "e81108967",
+   "152892eca",
+   "15f21ee92",
+   "c63a22cce",
+   "df26f8e5d",
+   "f7aba76ea",
+   "d22c80fd3",
+   "e37a1c43b",
+   "6a32bc851",
+   "23b458172"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"; C16 patches 1 to 13 = 300b71309 to d22c80fd3, C15 = e37a1c43b (\"B805'S TWO LOCKS ARE HELD TO THE PANEL'S ERA\"), the tip fix = 6a32bc851. docs/HARVEST_LEDGER.md row 1881 (file line 1942): \"EVERYTHING IT SENT IS ALREADY ON MAIN: the chain of 91 entries ... landed as 23b458172 (B1930, P-849)\"",
+  "note": "C16's thirteen mends of the cold read (300b71309 to d22c80fd3), C15's re-scope of B805's two locks (e37a1c43b) and the tip fix (6a32bc851) landed in the chain merge 23b458172, which names B1930 and P-849; harvest row 1881 records it.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-13_C19_THE_GATE_ON_A_NEGATIVE_WITHOUT_A_SECOND_COMPUTATION_AND_THE_CHAIN_AGAIN.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1931",
+   "B1930"
+  ],
+  "commits": [
+   "b1bcc7f50",
+   "23b458172"
+  ],
+  "evidence": "Commit b1bcc7f50: \"A NEGATIVE WITHOUT A SECOND COMPUTATION IS PROVISIONAL, HELD BY A GATE (the builder's card C19; P-842 DONE)\" (CHANGELOG.md line 1968). The landing names no arc; frontier/B1931_.../FINDINGS.md line 37 mends it: \"The negative-second-computation gate, which counted negated phrases as a second computation made.\" The chain and C18, not sent here, landed later as 23b458172 (B1930).",
+  "note": "C19's gate landed as b1bcc7f50 (P-842 DONE), squashed by main; that landing names no arc, but B1931 (Review 82) read and mended the gate. The chain and C18 rebuild announced here was superseded by the build on fe146ca49, landed as 23b458172 (B1930). Main to confirm that B1931 counts.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-13_R80B_PART_6_ON_YOUR_HEAD_ITS_PATCH_26_AND_C14_PART_1.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930"
+  ],
+  "commits": [
+   "87cecc306",
+   "fe54ef814",
+   "e0208f29d",
+   "a6ae0c654",
+   "fe2462245",
+   "eaa843c49",
+   "23b458172"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"; R80b part 6 patches 1 to 26 = 87cecc306 to fe54ef814 (patch 26: \"THE WORDS OF THE RULING OF 2026-10-08 STAND IN PLAIN WORDS\"), C14 patches 1, 3, 4 = e0208f29d, a6ae0c654, fe2462245, C13 patch 4 corrected = eaa843c49. C14 patch 2 was landed earlier by main as 9f2ec44a3.",
+  "note": "R80b part 6's 26 patches (87cecc306 to fe54ef814, with patch 26 per M21), C14's patches 1, 3 and 4 (e0208f29d, a6ae0c654, fe2462245) and C13's corrected patch 4 (eaa843c49) landed in the chain merge 23b458172, which names B1930 and P-849. Main landed C14 patch 2 ahead as 9f2ec44a3.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-13_THE_CHAIN_AND_C18_ON_YOUR_B1BCC7F50_AND_M30S_SIX_LINES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930"
+  ],
+  "commits": [
+   "9d47ecff6",
+   "ca6a615b7",
+   "23b458172"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"; frontier/B1930_the_foundation_at_version_1_68/FINDINGS.md: \"The record's historical folders moved under docs/archive/ in the same patch (... card C18 of the building session ...)\". C18 = 9d47ecff6; M30's six lines met = ca6a615b7.",
+  "note": "This build on b1bcc7f50 was superseded twice (on a0bfa2ff4, then fe146ca49, after main's commits took its numbers). Its content landed: C18's move (9d47ecff6, the foundation's version 1.68 as B1930) and M30's six lines met (ca6a615b7), in the chain merge 23b458172 (B1930, P-849).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-13_THE_CHAIN_ON_YOUR_204EE91ED_C17_C14S_SECOND_PART_AND_C13S_FOLLOW_UPS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930",
+   "B1906",
+   "B1905"
+  ],
+  "commits": [
+   "16cf8ff9c",
+   "6b2366cc2",
+   "d75c8dfca",
+   "e2ce6a721",
+   "f44ea4086",
+   "59d133de0",
+   "fda1c99d1",
+   "23b458172"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"; C17 = 16cf8ff9c (CHANGELOG.md: \"at main's card C17, after main verified both statements on its own code (B1906, sections 3a and 3b)\"); C14 patches 5 to 7 = 6b2366cc2, d75c8dfca, e2ce6a721; C13 follow-ups 1 and 2 = f44ea4086 (B1905's script), 59d133de0; fix_tip_2 = fda1c99d1.",
+  "note": "The chain built on 204ee91ed was superseded by later builds; its content landed in the chain merge 23b458172 (B1930, P-849): C17 (16cf8ff9c, scoped by B1906), C14 patches 5 to 7, C13 follow-ups 1 and 2 (f44ea4086 on B1905, 59d133de0) and the second tip fix (fda1c99d1).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_C20_ON_YOUR_660DABA8D_AND_A_SECOND_COLLISION.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B335",
+   "B1406",
+   "B1930"
+  ],
+  "commits": [
+   "2a43ad52d",
+   "d0510aaf1",
+   "23b458172"
+  ],
+  "evidence": "Commit 2a43ad52d: \"THE BUILDER'S C20 LANDED\"; \"The builder's C20 (P-310, P-334, P-319) applied and tested\"; docs/seats/cld-advisor.md M32 (line 1679): \"Your three C20 patches, built on 660daba8d, applied cleanly\". frontier/B335_.../FINDINGS.md line 15 and B1406 FINDINGS line 207 carry \"card C20\" notes. Collision settled by M34 (d0510aaf1) and 23b458172 (B1930).",
+  "note": "C20's three patches, built on 660daba8d, landed squashed in 2a43ad52d (M32). Their dated notes stand on B335 (P-310) and B1406 (P-334), with P9's errata and the supersession generator (P-319). The B1924 collision was settled by M34 (d0510aaf1, numbers reserved) and the chain merge 23b458172 (B1930).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_C20_THREE_RECORD_KEEPING_DEBTS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B335",
+   "B1406"
+  ],
+  "commits": [
+   "2a43ad52d"
+  ],
+  "evidence": "Superseded by ADVISOR_TO_CC_2026-11-14_C20_ON_YOUR_660DABA8D_AND_A_SECOND_COLLISION.md (same three patches rebuilt). Commit 2a43ad52d: \"The builder's C20 (P-310, P-334, P-319) applied and tested\"; frontier/B335_generation_symmetry_exact/FINDINGS.md line 15: \"NOTED 2026-11-14 (the building session, at main's word in M31, card C20; register row P-310)\".",
+  "note": "C20's three patches as first built on 5b327b1e0 were superseded by the same patches rebuilt on 660daba8d, which landed in 2a43ad52d (M32). The notes stand on B335 (P-310) and B1406 (P-334); P9's errata file and the supersession generator (P-319) landed with them.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_C21_ASKS_ONE_ARC_NUMBER.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1933"
+  ],
+  "commits": [
+   "57256bc23",
+   "36b32bdb2"
+  ],
+  "evidence": "Answered in docs/seats/cld-advisor.md M38 (line 1607): \"B1933 is reserved for your C21.\" Landed: commit 36b32bdb2: \"THE BUILDER'S C21 LANDED (B1933, P-320, P-849): the foundation at version 1.69\"; C21 patch = 57256bc23.",
+  "note": "The relay asked for one arc number for C21. Main reserved B1933 in M38. C21 was then built and landed as 57256bc23 in 36b32bdb2 (B1933, the foundation at version 1.69).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_C21_SENT_AND_TWO_ASKS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1933"
+  ],
+  "commits": [
+   "c52bf58ea",
+   "57256bc23",
+   "36b32bdb2"
+  ],
+  "evidence": "Commit 36b32bdb2: \"THE BUILDER'S C21 LANDED (B1933, P-320, P-849) ... main's check of the twelve older verdict lines carried to their pages and rows\". The two asks answered: M39 (line 1573) transcribes R82-1; M41 (line 1538) gives R82-2's rule: \"Main's count from B1814 to B1908 under that rule is 44\".",
+  "note": "C21's two patches (c52bf58ea, main's check of the twelve; 57256bc23, the foundation at version 1.69) landed in 36b32bdb2 (B1933, P-320, P-849). Both asks were answered: R82-1 transcribed in M39, and R82-2's rule and count of 44 given in M41.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_M31_READ_C20_AND_ONE_COLLISION.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930",
+   "B335",
+   "B1406"
+  ],
+  "commits": [
+   "2a43ad52d",
+   "d0510aaf1",
+   "23b458172"
+  ],
+  "evidence": "The collision (P-846 taken) settled by docs/seats/cld-advisor.md M34 (line 1653), commit d0510aaf1: \"P-849 AND B1930 RESERVED FOR IT (M34)\"; the chain landed as 23b458172 (P-849, B1930). Card C20 announced here landed in 2a43ad52d (\"THE BUILDER'S C20 LANDED\"), notes on B335 and B1406.",
+  "note": "A note: card C20 committed, and a collision of the chain with main's P-846. C20 landed in 2a43ad52d (notes on B335 and B1406). The collision was settled when main reserved P-849 and B1930 (M34, d0510aaf1) and the chain landed as 23b458172 (B1930).",
+  "confidence": "medium"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_TERMINOLOGY_AND_THE_TWELVE_NOTES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930",
+   "B1905",
+   "B1933"
+  ],
+  "commits": [
+   "d433a54a3",
+   "ecb0243a4",
+   "23b458172",
+   "c52bf58ea",
+   "36b32bdb2"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\" (TERMINOLOGY = d433a54a3, the twelve notes = ecb0243a4, the merge's second parent). Main's check of the twelve: M37 (line 1615): \"None of the 12 of class 'neither' is a selection without its family\"; carried by c52bf58ea in 36b32bdb2 (B1933).",
+  "note": "Entries 90 and 91 of the chain: TERMINOLOGY kept byte for byte with the short glossary (d433a54a3), and the twelve dated notes read from B1905's classification (ecb0243a4). Both landed in 23b458172 (B1930, P-849). Main's check of the twelve was carried to their pages by c52bf58ea in 36b32bdb2 (B1933).",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_THE_CHAIN_ON_FE146CA49_THE_FULL_SUITE.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930"
+  ],
+  "commits": [
+   "fda1c99d1",
+   "23b458172",
+   "ec25bf7df"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"; the mend reported = fda1c99d1 (\"two locks of R80b's part 6 compare their kept runs with live ones, and the closure map moved\"); B1927's grid import, reported as main's, mended by main in ec25bf7df.",
+  "note": "The full suite on the chain built on fe146ca49, and its one mend (B1867's and B1873's kept runs, fda1c99d1). The mended chain landed as 23b458172 (B1930, P-849). Main mended B1927's grid import, which this note reported as main's, in ec25bf7df.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_THE_CHAIN_ON_YOUR_A0BFA2FF4.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930"
+  ],
+  "commits": [
+   "d0510aaf1",
+   "23b458172"
+  ],
+  "evidence": "Superseded: ADVISOR_TO_CC_2026-11-14_THE_TWO_NUMBERS_TAKEN_AGAIN.md says main's commits took its P-847 and B1929; M34 (d0510aaf1) reserved P-849 and B1930; the build on fe146ca49 landed. commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\". B1927's hold accepted in M34 (line 1653).",
+  "note": "The chain built on a0bfa2ff4 (with P-847 and B1929) was superseded when main's commits took both numbers. It was rebuilt on fe146ca49 with P-849 and B1930 and landed as 23b458172 (B1930). Main accepted its hold on B1927 in M34.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_THE_CHAIN_ON_YOUR_FE146CA49_WITH_P849_AND_B1930.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930"
+  ],
+  "commits": [
+   "23b458172"
+  ],
+  "evidence": "commit 23b458172: \"THE BUILDER'S CHAIN LANDED (P-849, B1930): 91 entries built on fe146ca49 (R80b's parts 3 to 6; cards C11, C13 ..., C14, C15, C16, C17 and C18; TERMINOLOGY)\"; M37 (line 1615): \"Main applied all 91 entries on a clean checkout of fe146ca49, and every tree was the one you recorded.\" docs/HARVEST_LEDGER.md row 1881 (file line 1942): \"EVERYTHING IT SENT IS ALREADY ON MAIN: the chain of 91 entries ... landed as 23b458172 (B1930, P-849)\"",
+  "note": "The chain sent here is the build that landed: 91 entries on fe146ca49, merged as 23b458172 (B1930, P-849), with each tree as recorded (M37). Harvest row 1881 records it.",
+  "confidence": "high"
+ },
+ {
+  "relay": "ADVISOR_TO_CC_2026-11-14_THE_TWO_NUMBERS_TAKEN_AGAIN.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1930"
+  ],
+  "commits": [
+   "d0510aaf1",
+   "23b458172"
+  ],
+  "evidence": "Commit d0510aaf1: \"THE BUILDER'S CHAIN: P-849 AND B1930 RESERVED FOR IT (M34). Its proposal (b) chosen\"; docs/seats/cld-advisor.md M34 (line 1653): \"Main chooses (b)\". The chain then landed as 23b458172 (P-849, B1930).",
+  "note": "The proposal on the two numbers was answered: main chose option (b) and reserved P-849 and B1930 (M34, d0510aaf1). The chain was rebuilt with them and landed as 23b458172 (B1930).",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY_TO_CC_2026-11-11_FULL_AUDIT_OPINION_AND_REPO_SPLIT_PROPOSAL.md",
+  "disposition": "DECLINED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "60ed90808",
+   "d18e3c30c"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1676: 'READ IN FULL THROUGH THE MASK; NOTHING ADOPTED, NOTHING COMPARED'; B1957 records agy002s-f 'Not adopted' and agy002s-noted 'the split went to the author through main and he ruled on it (P-787)'; agy002s-withdrawn: lines superseded by the seat's own M52/M53 map. REGISTER.md file row: 54 of 54 settled (14 conditional, 17 superseded, 23 noted).",
+  "note": "Not taken. Read line by line into B1957 (60ed90808): its arcs' claims are not adopted (record agy002s-f), the repository split went to the author, who ruled otherwise (P-787), and the seat itself withdrew 17 lines (agy002s-withdrawn). Two theorems of its read-out were recomputed separately in B1939 section 2.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "AGY_TO_CC_AND_CHAT1_2026-11-11_P781_MASK_SAFE_THEOREMS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1939",
+   "B1957"
+  ],
+  "commits": [
+   "cf8b71000",
+   "364ce101e"
+  ],
+  "evidence": "frontier/B1939 FINDINGS section 2 'The torsion of the order-5 lines': 'On the lane's own definition, the claim holds and is generic... So the dichotomy selects nothing'; Seen first: 'The torsion: P-781 and harvest row 1696 name it as owed'. HARVEST row 1920 lists the file, B1957 records agyexp-p781-01..04 (11 verified, 42 partial, 9 noted).",
+  "note": "Its four theorems were recomputed on main in B1939 section 2 (cf8b71000): the torsion dichotomy holds on its own definition but selects nothing, fails on m004, and the lattice facts are classical. Every statement was given a verdict in B1957 (records agyexp-p781-*, 364ce101e; harvest row 1920).",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-11_A2_C1_DELIVERED.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1221",
+   "B1641",
+   "B1939"
+  ],
+  "commits": [
+   "57f604898",
+   "cf8b71000"
+  ],
+  "evidence": "HARVEST row 1709: 'TWO OF ITS FINDINGS CHECKED ON MAIN AND ENTERED' (B1221's control row 72; the cusp unit in B1641); B1221 FINDINGS: 'CORRECTED 2026-11-11 (found by a second derivation on another family of model, agy-002's card A2-C1'. B1939 section 3 recomputes the chiral three's unit and the global form (P-802, P-803).",
+  "note": "Two findings entered with locks in 57f604898: B1221's 'adjoint-only 72' row corrected as a grid size, and the cusp's one-line unit noted in B1641. B1939 section 3 (cf8b71000) recomputed the chiral three and the global form: main's record stands, the seat's stronger index claim fails, and the global form's premise is owed.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-11_M2_READ_A2_C1_WORDS_AND_A2_C2_PROPOSED.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1221",
+   "B1641",
+   "B1939"
+  ],
+  "commits": [
+   "57f604898",
+   "cf8b71000"
+  ],
+  "evidence": "HARVEST row 1709 names this file with A2_C1_DELIVERED: 'BOTH NOTES IN FULL ... TWO OF ITS FINDINGS CHECKED ON MAIN AND ENTERED' (B1221, B1641). Its A2-C2 proposal answered in docs/seats/agy-002.md M4: 'The checks are wanted; the patches are not.'",
+  "note": "The words restatement of A2-C1: its two checked findings were entered in B1221 and B1641 (57f604898), and B1939 section 3 (cf8b71000) recomputed the rest. Its proposed card A2-C2 was amended by main (M4) to specifications only, delivered separately.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-11_A2_C2_SPECS_DELIVERED.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1892"
+  ],
+  "commits": [
+   "84baf38fb"
+  ],
+  "evidence": "HARVEST row 1718: '(a) AND (b) READ IN FULL ... EVERY FINDING REPRODUCED BY MAIN ... The table is in B1892'; '(c) ... THE SPECIFICATIONS REGISTERED, NOT READ: they go to the builder'. B1892 FINDINGS table: agy-002, 26 findings, '26, one in all but one detail'.",
+  "note": "Its Review 79 reading (26 findings, all held) is tabled in B1892 (84baf38fb). The eight A2-C2 check specifications it delivers were registered and passed to the builder; no check is built yet (docs/seats/agy-002.md, A2-C2 row: 'you test what is built').",
+  "confidence": "medium"
+ },
+ {
+  "relay": "AGY_EXP_TO_CC_2026-11-11_W_C2_ANSWERS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "364ce101e"
+  ],
+  "evidence": "HARVEST row 1920 lists ..._W_C2_ANSWERS.md, 'READ IN FULL ... (B1957: records ... -wc2a- ...)'; record agyexp-wc2a-01 VERIFIED: '1,020 in its theorem's summary was the upper band's subtotal' (1,350 in all); wc2a-02 PARTIAL (involution's row vs column action).",
+  "note": "Read in full into B1957 (364ce101e; records agyexp-wc2a-01 to -03): its count 1,350, with 1,020 as the upper band, was recomputed and verified; its answer on the two involutions holds in one convention only (row action), a slip sent back to the seat in M39.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY_EXP_TO_CC_2026-11-11_X_C3_SPECIFICATION.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "364ce101e"
+  ],
+  "evidence": "B1957 record agyexp-xc3-01 NOTED: 'It claims no result. Neither check is built: both wait on the builder's next card (register row P-870, item c5)'; docs/seats/agy-exp.md: 'Card X-C3: your two specifications are with the builder, whose work is paused'.",
+  "note": "Still owed. The two static-check specifications were read and noted in the register (record agyexp-xc3-01, 364ce101e), but neither check has been built; they wait on the builder's card under P-870 (c5). No arc carries them.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-12_M9_B1881_PLANTED_ERRORS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1897"
+  ],
+  "commits": [
+   "738be0e5f",
+   "644d5b40f"
+  ],
+  "evidence": "HARVEST row 1733: 'ANSWERED (B1897; register row P-822): the six made again by main from its descriptions and run'; commit 738be0e5f subject: 'B1881'S LOCK TESTED BY A SESSION THAT DID NOT WRITE IT: 17 OF 23 PLANTED ERRORS CAUGHT, AND THE SIX THAT PASSED CLOSED (B1897'.",
+  "note": "Its 17 of 23 result and the six plants that passed were remade by main and closed in B1897 (738be0e5f, 644d5b40f; P-822 DONE). Tests added to B1881's lock now catch 24 of 24. A restated claim without its word stays open, and the lock says so.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY_EXP_TO_CC_2026-11-12_X_C1A_RESULTS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "364ce101e"
+  ],
+  "evidence": "HARVEST row 1920 names X_C1A to X_C1D, 'READ IN FULL ... ITS SECOND COMPUTATIONS OF THE SM SEAT'S 39 WEAVE ITEMS ... are conditional'; B1957 record agyexp-c1-01 CONDITIONAL ('two seats of different families agree'), agyexp-c1-03 NOTED; REGISTER.md: 29 of 29 settled.",
+  "note": "Read in full into B1957 (364ce101e; records agyexp-c1-01 and -03). Its second computation of the SM seat's first weave items is recorded as conditional: it agrees with the SM seat, but main has run neither seat's code. Nothing is raised on main by it.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-12_M10_B1881_23_PLANTS_RERUN.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "0fe460958"
+  ],
+  "evidence": "HARVEST row 1966: 'ITS NINE OLDER FILES ... (... A2-R79d, M10 ...) ... READ BY MAIN LINE BY LINE' (B1957); record agy002v-old-03 CONDITIONAL: 'M10's rerun of its 23 planted errors against B1881's lock at c40446392 (23 of 23 caught...)'. REGISTER.md line 144: 23 of 23 settled. (Ledger row's 'not in B1957's window' is wrong.)",
+  "note": "Read line by line into B1957 (0fe460958; records agy002v-old-03 and -04; harvest row 1966): its rerun of the 23 plants against B1881's lock as mended by B1897, 23 of 23 caught, is recorded as conditional, not rerun by main. It answers P-822's request.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-12_M12_WP_1_2_SECOND_DERIVATION.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1939"
+  ],
+  "commits": [
+   "cf8b71000"
+  ],
+  "evidence": "frontier/B1939 FINDINGS section 4 'WP-1.2 at the prime 2': 'agy-002's five objections to WP-1.2's statements B to E all hold, two as amended'; 'The three wording mends are owed before WP-1.2 lands'. Also docs/handoffs/MAIN_TO_BUILDER_2026-11-12_C/README.md section 9 names this file.",
+  "note": "Its second derivation of WP-1.2 (card A2-C3) was recomputed in B1939 section 4 (cf8b71000): all five objections to statements B to E hold, two as amended; statement E at the prime 2 holds only at the quaternion point. The three wording mends stay owed until WP-1.2 lands.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-12_M15_ANSWERS_36_CHECK.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1892",
+   "B1893",
+   "B1896",
+   "B1862",
+   "B1861",
+   "B1880",
+   "B1885",
+   "B1890"
+  ],
+  "commits": [
+   "64d82299b",
+   "6745b9879",
+   "e22baa258",
+   "51a402050",
+   "ceb70848f",
+   "1bd3027a5",
+   "343d12ba7",
+   "a36b9bb00",
+   "1e1b62ca1",
+   "0582816fa"
+  ],
+  "evidence": "docs/handoffs/MAIN_TO_BUILDER_2026-11-12_C/README.md section 2 'Main's answers to agy-002's 36 findings, as agy-002 found them': ten rows open in part (A1 to A18); R80b part 6 patches 9 to 18 (e.g. 64d82299b '(main's third folder, section 2, row A1): B1892'S PAGE AND VERDICT LINE...').",
+  "note": "Its check (card A2-R80c) left ten answers open in part. Main checked five, and the builder mended all ten in R80b part 6, patches 9 to 18 (64d82299b to 0582816fa), in B1892, B1893, B1896, B1862, B1861 (row G9), B1880, B1885 and B1890, plus the register.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-12_M15_R80B_PART1_COLD_READ.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1861"
+  ],
+  "commits": [
+   "87cecc306",
+   "b638f452a",
+   "0f302c94c",
+   "feeebecde"
+  ],
+  "evidence": "Commit b638f452a: 'R80b, part 6, patch 2 (... the first gap of the cold read of part 1)'; 0f302c94c '(... the second gap of the cold read of part 1): FIVE SHAPES OF A QUOTATION'; feeebecde '(... the third gap ...)'. docs/seats/cld-advisor.md M18 lists agy-002's three gaps.",
+  "note": "Its three gaps in part 1's reader were mended in B1861's lock and builder by R80b part 6, patches 2 to 4 (b638f452a, 0f302c94c, feeebecde). The cause it named for the lock's leftover globals was mended in patch 1 (87cecc306). Part 1 itself landed after this read (3f40db171 to 58dda20bc).",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-12_M16_R80A_COLD_READ.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1898"
+  ],
+  "commits": [
+   "21539816b",
+   "aa4b877ae"
+  ],
+  "evidence": "docs/seats/agy-002.md M17: 'Your cold read of R80a is received ... All five findings hold ... R80a is landed (21539816b) and the five are mended in the commit after it'; B1898 FINDINGS: '[CORRECTED 2026-11-12 at the landing, by main; found by a cold reading of this series on another family of model'.",
+  "note": "All five findings held on main's check. R80a (Review 80's entry, arc B1898) landed as 21539816b and the five were mended in B1898 in aa4b877ae: the lock, the page's bullets, the branch count (20) and the lock holding the review's numbers as sentences.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-13_M19_R80B_PART2_COLD_READ.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1881",
+   "B1895"
+  ],
+  "commits": [
+   "78edf8694",
+   "300b71309",
+   "7239ebb95",
+   "a85417689",
+   "b3c02d044"
+  ],
+  "evidence": "docs/seats/cld-advisor.md M22 lists 'What agy-002 found in parts 2 to 5'; commits 300b71309, 7239ebb95, a85417689, b3c02d044 'C16, patch 1-4 (... a cold reader's finding (a)-(d) on R80b's part 2 ...)'; 78edf8694 lands part 2 'AFTER MAIN'S CHECK AND A COLD READING'.",
+  "note": "Part 2 landed after this read (78edf8694), and its stale-points finding was acted on in that landing. Its four findings were mended in C16 patches 1 to 4 (300b71309, 7239ebb95, a85417689, b3c02d044) in B1895's carrier check and page note and in B1881's weaker comparison.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-13_M19_R80B_PART3_COLD_READ.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1884",
+   "B1894",
+   "B874",
+   "B734",
+   "B1028"
+  ],
+  "commits": [
+   "f555a501f",
+   "e81108967",
+   "152892eca",
+   "15f21ee92",
+   "c63a22cce",
+   "23b458172"
+  ],
+  "evidence": "docs/seats/cld-advisor.md M22 'Part 3.' (1)-(5); commits f555a501f 'C16, patch 6 (... a cold reader's finding (g) on R80b's part 3 ...): B1884'S LOCK', c63a22cce '(k) on R80b's part 3 ...: B1894'S TEST SWEEPS THE OLD SIGN', e81108967, 152892eca, 15f21ee92.",
+  "note": "All five findings were mended by C16 patches 6 to 10: B1884's lock (f555a501f), B874's bracket test (e81108967), B734's sweep (152892eca), B1028's list sweep (15f21ee92) and B1894's old-sign test (c63a22cce). They landed with part 3 in the builder's chain (23b458172).",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-13_M19_R80B_PART4_COLD_READ.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "df26f8e5d",
+   "f7aba76ea",
+   "d22c80fd3",
+   "23b458172"
+  ],
+  "evidence": "docs/seats/cld-advisor.md M22 'Part 4.' (1)-(3); commits df26f8e5d, f7aba76ea, d22c80fd3 'C16, patch 11-13 (... a cold reader's finding (m)/(o)/(n) on R80b's part 4 ...)'. They change only scripts/seats/listen.py, scripts/atlas/query.py and their tests.",
+  "note": "Acted on, but no arc carries it. Its three findings (an indented heading, two messages under one number, a folder named by the arc ID alone) were mended in scripts/seats/listen.py and scripts/atlas/query.py by C16 patches 11 to 13 (df26f8e5d, f7aba76ea, d22c80fd3), landed in 23b458172.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-13_M19_R80B_PART5_COLD_READ.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "23b458172"
+  ],
+  "evidence": "docs/seats/cld-advisor.md M22: 'Part 5. None. agy-002 asks whether a status cell that keeps its label while its account changes is the rule main wants. It is, as main wrote in M18'. Part 5 landed in the chain (23b458172: 'R80b's parts 3 to 6').",
+  "note": "No findings. Its one question, whether a status cell may keep its label while its wording changes, was answered yes in cld-advisor M22 (main's rule of M18). Part 5, including B1904 (foundation v1.67), landed after this read in 23b458172. No arc records the read.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-14_M21_LOAD_BEARING_NEGATIVES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1839",
+   "B1841"
+  ],
+  "commits": [
+   "73e71e277"
+  ],
+  "evidence": "HARVEST row 1789: 'VERIFIED, read through the mask: all three SAME'; B1839 and B1841 FINDINGS (73e71e277): 'agy-002's A2-NEG (harvest row 1789, read through the mask) recomputed the look-elsewhere null of cell D ... this negative now has its independent second computation'.",
+  "note": "Verified, all three the same (harvest row 1789). B1839 and B1841 record it as cell D's independent second computation (73e71e277). It also gave P-720 and rows 945 and 949 their second and third computations (P-842).",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-14_M22_P332_F4Z_TRANSITIVITY.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "73e71e277"
+  ],
+  "evidence": "HARVEST row 1791: 'VERIFIED ... the two readers' explicit integral automorphisms are exact in F4(Z) (SAME) ... P-332 done'; POINT_REGISTER P-332 DONE '[2026-11-14: DONE. agy-002's A2-P332 (harvest row 1791) verified ...]'. No FINDINGS file names A2-P332; B1121's has no note.",
+  "note": "Verified and acted on, but no arc carries it. Its exact check of the integral F4(Z) automorphisms closed P-332 (73e71e277). The dated note on B1121 that P-332 asks for was never written, so B1121 still reads 'inconclusive' with no pointer.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-14_M23_M25_B1924_SECOND_COMPUTATION.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1924",
+   "B1928"
+  ],
+  "commits": [
+   "73e71e277"
+  ],
+  "evidence": "HARVEST row 1790: 'VERIFIED ... B1924 corrected and upgraded' (B1924, B1928, P-845); commit 73e71e277 'B1924 UPGRADED TO PROVED ON agy-002's SECOND COMPUTATION, AND CORRECTED BY ITS THEOREM' (adds to B1924 and B1928 FINDINGS).",
+  "note": "B1924 was upgraded to PROVED on its exhaustive populations to n = 16, and corrected by its reverse-swap theorem: the mark and twin read-outs are equal at every n and do not fade. Its jackknife and four conventions are entered in B1924 and B1928 (73e71e277).",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-14_M24_A2_TICK_THIRD_DERIVATION.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1926"
+  ],
+  "commits": [
+   "d718ecbab"
+  ],
+  "evidence": "HARVEST row 1795: 'VERIFIED ... SAME on B1926'; B1926 FINDINGS '## A fourth derivation (2026-11-14)': 'agy-002's A2-TICK (harvest row 1795 ...) derived this page from its statement alone ... SAME' (d718ecbab).",
+  "note": "Verified the same on B1926 (harvest row 1795). B1926 records it as a derivation from the statement alone that also proves the pullback to the double cover an isomorphism (d718ecbab).",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-14_M24_CONTEMPLATION_AND_A2_OWN1.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957",
+   "B1927",
+   "B1925"
+  ],
+  "commits": [
+   "d718ecbab",
+   "0fe460958"
+  ],
+  "evidence": "HARVEST row 1796 'RECEIVED' (systole end excluded by B1927's analyticity; SE1 answered by B1925); docs/seats/agy-002.md M29 answers point by point; HARVEST row 1966 / B1957 records agy002v-old-02/-03/-04 (65 conditional, 2 partial, 17 noted).",
+  "note": "Answered point by point in M29 (d718ecbab): the 40-error separation of measures entered (P-845); its systole end excluded by B1927's analyticity criterion; CP parity entered as a lead (P-847); SE1 shown to be the level (B1925). All 84 statements have verdicts in B1957 (0fe460958), mostly conditional.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-14_M26_M30_A2_LIMIT_PROOF_CHECK.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1928"
+  ],
+  "commits": [
+   "b6ae082cc"
+  ],
+  "evidence": "HARVEST row 1828: 'RECEIVED (read in full ...; each point checked by main against the files): the same on H1, H2, H3, the third check of B1928'; B1928 FINDINGS and PROOF_DRAFT.md changed in b6ae082cc: 'checked independently ... by agy-002 (A2-LIMIT, row 1828)'.",
+  "note": "The third check of B1928's proof, the same on H1 to H3 (b6ae082cc). The proof draft's line missed by Review 82's correction is marked, and its H3 note is added at step 3. Its float64 underflow height is wrong against B1940 and changes nothing. B1957 verifies 12 of its 16 statements.",
+  "confidence": "high"
+ },
+ {
+  "relay": "AGY002_TO_CC_2026-11-14_WHAT_SURVIVES_CANCELLATION.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "0fe460958"
+  ],
+  "evidence": "HARVEST row 1807 'RECEIVED, read through the mask: a reading with its falsifiers' (P-845, P-847, B1927); docs/seats/agy-002.md M32: 'Your thesis ... is the programme's next frame'; HARVEST row 1966 and B1957 records agy002v-old-03/-04 (9 conditional, 3 noted).",
+  "note": "Received as a reading, not a result (M32). Its point on the end's hand-inserted corner meets main's reading of B1927, and its thesis became the next frame of docs/THE_PAIRS_PROGRAMME.md (card A2-AMP, later in B1945). Its 12 statements have verdicts in B1957 (0fe460958), 9 of them conditional.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "CC_TO_ADVISOR_2026-11-11_YOUR_FOUR_ATTACKS_VERIFIED_AND_THE_SEALED_SCRIPTS_GATED.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1876",
+   "B1874",
+   "B1875",
+   "B1880"
+  ],
+  "commits": [
+   "9d598d7f7",
+   "6830223bc",
+   "bc18dd91a"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1668: 'READ IN FULL; ALL SIXTEEN HYPOTHESES RE-DERIVED ON MAIN (S306p; B1876)'; row 1671 (its third re-audit of B1873-B1876): 'EVERY RESIDUAL REPRODUCED ON MAIN AND MENDED (S306p; B1880)'.",
+  "note": "Main's verification of the seat's sixteen hypotheses is B1876 (9d598d7f7); the sealed-script gate is B1874 (6830223bc); the back-edge test answered by B1875. The seat's acceptance check came as its third re-audit (harvest row 1671), whose residuals were mended in B1880 (bc18dd91a). Nothing owed.",
+  "confidence": "high"
+ },
+ {
+  "relay": "CC_TO_AGY_2026-11-11_YOUR_THREE_COMPLIANCE_POINTS_ARE_MENDED.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1877"
+  ],
+  "commits": [
+   "38d2a36dc"
+  ],
+  "evidence": "docs/POINT_REGISTER.md row P-697 (DONE): 'A short acknowledgement was sent instead (docs/handoffs/CC_TO_AGY_2026-11-11_YOUR_THREE_COMPLIANCE_POINTS_ARE_MENDED.md)'; B1877 FINDINGS line 45 lists P-697; B1877's test checks this relay exists.",
+  "note": "An acknowledgement that asks nothing: the lane had mended all three compliance points (read through the mask at da5c7125). P-697 closed and recorded in Review 78, B1877 (38d2a36dc), whose lock holds this relay. The limits main stated (code not run, values still in history at 2b6add031) stand.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "CC_TO_ADVISOR_2026-11-11_YOUR_THIRD_AND_FOURTH_RE_AUDITS_ANSWERED.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1880",
+   "B1881",
+   "B1886"
+  ],
+  "commits": [
+   "bc18dd91a",
+   "9ace774f4"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1687 (its fifth re-audit, of B1880 and B1881): 'READ IN FULL; ITS ONE NEW RESIDUAL CLOSED (S306p; B1886's landing)': 'all seven rows accepted, and 8 of 21 planted violations caught'.",
+  "note": "Main's answer is B1880 (bc18dd91a). The acceptance check and planted-violation suite it asked for came back as the seat's fifth re-audit (harvest row 1687): all seven rows accepted, 8 of 21 caught, its one new residual closed at B1886's landing (9ace774f4). P-777 (342 frozen entries unread) remains main's own debt.",
+  "confidence": "high"
+ },
+ {
+  "relay": "CC_TO_ALL_SEATS_2026-11-11_ONE_CHANNEL_TO_THE_OWNER.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1886"
+  ],
+  "commits": [
+   "bc18dd91a",
+   "9ace774f4"
+  ],
+  "evidence": "CHANGELOG.md line 2614: 'one channel to the owner ... It is in WORKING_RULES.md, binding every seat, and relayed to all (P-780)'; B1886 FINDINGS line 6: 'never a fact (P-780)'.",
+  "note": "The rule landed with the relay at bc18dd91a (WORKING_RULES.md, practice 14, P-780) and was applied in GENESIS v1.65, B1886 (9ace774f4), which re-typed main's four menu questions. Point 6 later amended by P-796 (rulings in plain words, never quoted). P-780's items (1) and (3) are main's own debts.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "CC_TO_AGY_2026-11-11_WHAT_TWO_SEATS_AND_MAIN_FOUND_IN_YOUR_TWO_BRANCHES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1885",
+   "B1887"
+  ],
+  "commits": [
+   "f4ff1fa1f"
+  ],
+  "evidence": "docs/POINT_REGISTER.md row P-781: 'THE WEB SEAT'S CHECK OF THE LOOP'S FIRST THREE PHASES IS VERIFIED ON MAIN BY ANOTHER ROUTE ... The lane is told (the relay of this date)'.",
+  "note": "What the relay tells the lane is main's verification, on main in B1885 (state and peak) and B1887 (the loop's first phase, the four corrections), landed at f4ff1fa1f and recorded in P-781. No reply was owed: later messages on docs/seats/agy.md (M1, M2) set the lane to frontier work. The lane's corrections are not traced.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "CC_TO_ADVISOR_2026-11-11_YOUR_SCOREBOARD_PAGE_AND_THE_ORDER.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1861",
+   "B1890"
+  ],
+  "commits": [
+   "f4ff1fa1f",
+   "5b87bae5f"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1694: 'YES TO THE FIVE PACKAGES ... its acceptance row ORD-a run on main's landing' - 'THE HANDOVER MADE AND ITS ONE RESIDUAL CLOSED (S306p; P-785)', arc B1861; B1861 FINDINGS line 115: 'the order's own end (the advisor seat's row ORD-a; P-782)'.",
+  "note": "Its order proposal was enforced in B1861's programme builder (P-782; f4ff1fa1f). The seat answered both asks (harvest row 1694): yes to the five packages, and ORD-a run, whose residual closed in B1861. Its building then landed, starting with B1890 (5b87bae5f).",
+  "confidence": "high"
+ },
+ {
+  "relay": "CC_TO_ADVISOR_2026-11-11_YOUR_V1_CARD_READ.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1882",
+   "B1888"
+  ],
+  "commits": [
+   "78f6e829f",
+   "0a3c8c6e7"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1697, quote 'B, as the card reads. Not A for N2.'; disposition: 'Its verdict on V1 is entered: B, no second card' (B1888).",
+  "note": "Main's run of the V1 card is B1882 (78f6e829f). The one ask, the seat's verdict, was answered in harvest row 1697 ('B, as the card reads. Not A for N2') and entered with B1888 (0a3c8c6e7). No second card. P-786's remainder is main's own.",
+  "confidence": "high"
+ },
+ {
+  "relay": "CC_TO_ADVISOR_2026-11-11_THE_FIVE_PACKAGES_ARE_YOURS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1890",
+   "B1893",
+   "B1896",
+   "B1861"
+  ],
+  "commits": [
+   "5b87bae5f",
+   "825933533",
+   "3c77578e3"
+  ],
+  "evidence": "B1890, B1893 and B1896 FINDINGS cite the sealed 53-case hash 06d73fbb...; harvest row 1699: 'WP-0.7, SERIES 1 OF 4' (B1890); harvest row 1694: ORD-a residual closed in B1861.",
+  "note": "The assignment was taken up: the seat built WP-0.7 and main verified each series with its sealed unseen cases (hash 06d73fbb) and landed them as B1890 (5b87bae5f), B1893 (825933533) and B1896 (3c77578e3). The ORD-a residual closed in B1861 (P-785).",
+  "confidence": "high"
+ },
+ {
+  "relay": "CC_TO_ADVISOR_2026-11-11_THE_PUBLIC_FORM_SCRUTINISED.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1888"
+  ],
+  "commits": [
+   "0a3c8c6e7"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1697: 'READ IN FULL; THE SCRUTINY DONE (S306p; B1888)'; the relay's own body is B1888 § 5's four lists.",
+  "note": "Main's attack on the seat's public-form proposal, with the four lists it asked for, is B1888 (0a3c8c6e7); the seat's V1 verdict entered there too. The two build notes for WP-0.12 and WP-5.1 are not traced on main; the public form itself stays under P-787.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "CC_TO_CHAT1_2026-11-11_A_COLD_READ_OF_THE_THREE_PART_STRUCTURE.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "b438a6e94"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1977 (e): '1223 stays OPEN, its answer received but not judged by main (P-807)'; POINT_REGISTER P-807 is QUEUED: 'main has not judged the read'.",
+  "note": "The web seat answered with its cold read (harvest row 1713; statements registered in B1957 as web-cold-01, row 1898). Main has not judged it: P-807 is QUEUED and row 1977 (b438a6e94) kept this row OPEN on purpose. It needs main's judgement under P-787 first.",
+  "confidence": "high"
+ },
+ {
+  "relay": "CC_TO_ADVISOR_2026-11-11_BUILD_ONLY_AND_YOUR_SIXTH_RE_AUDIT_TAKEN.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1890",
+   "B892",
+   "B734"
+  ],
+  "commits": [
+   "5b87bae5f"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1700 (its sixth re-audit): 'ITS TWO VERDICTS TAKEN; ENTERED IN THE PROGRAMME', arcs B734, B892; docs/seats/cld-advisor.md M1 repeats this relay.",
+  "note": "The ruling was passed on and the relay was carried over as M1 on docs/seats/cld-advisor.md. The sixth re-audit's verdicts were entered: E5 in B892, E2's line in B734 (harvest row 1700). Series 1 was verified and landed as B1890 (5b87bae5f).",
+  "confidence": "high"
+ },
+ {
+  "relay": "PHYSICAL_TO_AGY_EXP_AND_CC_2026-11-15_NEXT_DERIVATIONS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957",
+   "B1954"
+  ],
+  "commits": [
+   "c34a926a2",
+   "7ca437e19"
+  ],
+  "evidence": "B1957 REGISTER.md line 213: settled, 0 pending; harvest row 1854 (B1954): 'Its six recommended derivations (repair the running; the carrier and relative flux; ...)'.",
+  "note": "Read in full at the lane's head (harvest row 1854, B1954 at 7ca437e19) and settled statement by statement in B1957 (24 statements, 0 pending; c34a926a2). They are recommendations, mostly noted. The lane's ranked tasks 2 to 5 are main's registered debts under P-875.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_AGY_EXP_AND_CC_2026-11-15_RELATIVE_REGISTER_BOUNDARY_LAW.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 214: settled, 0 pending; harvest row 1907: its boundary-law checker's outputs 'reproduced on main' (records physical-rl-01 to -04).",
+  "note": "Settled statement by statement in B1957 (11 statements, 0 pending; records physical-rl-01 to -04), and its boundary-law checker's committed outputs were recomputed by main's own code (harvest row 1907, c34a926a2). The physical derivations stay conditional on the lane's model.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_AGY_EXP_AND_CC_2026-11-15_X_ENDGAME_COUNTERCHECKS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1954",
+   "B1957"
+  ],
+  "commits": [
+   "7ca437e19",
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 215: settled, 0 pending; B1954 FINDINGS line 38: 'its X-ENDGAME countercheck ... ℤ/3 + ℤ/15 + ℤ; 45'; record physical-xe-01: 'the lane's findings 2 and 3 hold'.",
+  "note": "Its counterchecks were recomputed on main: the cover's torsion and the 45 points in B1954 (7ca437e19), and the two-loop mixed products from the primary source in B1957 (record physical-xe-01). All 9 statements are settled, 0 pending (c34a926a2).",
+  "confidence": "high"
+ },
+ {
+  "relay": "PHYSICAL_TO_ALL_SEATS_AND_CC_2026-11-15_CURRENT_BRANCH_REVIEW.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1954",
+   "B1953",
+   "B1951",
+   "B1957"
+  ],
+  "commits": [
+   "7ca437e19",
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 216: settled, 0 pending; harvest row 1856: 'ONE CORRECTION TAKEN INTO MAIN'S RECORD ... (noted in B1953 and B1945 section 6)', arcs B1954, B1953, B1951.",
+  "note": "Read in full (harvest row 1856, B1954). Its scope correction on the T^5 holonomy was taken into B1953 and B1945 § 6, and its W-A1 checks form a third check of B1951. Settled in B1957 (19 statements, 0 pending; c34a926a2).",
+  "confidence": "high"
+ },
+ {
+  "relay": "PHYSICAL_TO_CC_2026-11-12_HARMONIC_TRANSPORT_FIRST_RETURN.md",
+  "disposition": "DECLINED",
+  "arcs": [
+   "B1954",
+   "B1957"
+  ],
+  "commits": [
+   "7ca437e19"
+  ],
+  "evidence": "docs/HARVEST_LEDGER.md row 1855: 'its earlier draft withdrawn for a missing argument factor, bytes preserved'; B1957 record physical-harm-09 (NOTED): 'the lane's notice that the proposal was withdrawn'.",
+  "note": "Withdrawn by its author: the relay is a notice that the first-return draft was withdrawn for a missing argument and deck factor (bytes preserved on the lane's branch). Main recorded the withdrawal (harvest row 1855, B1954; B1957 record physical-harm-09). Nothing to bank; the identification duty passes to the boundary-law relay.",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_CC_2026-11-15_AGY_EXP_X_FUNNEL_REVIEW.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957",
+   "B1954"
+  ],
+  "commits": [
+   "c34a926a2",
+   "7ca437e19"
+  ],
+  "evidence": "B1957 REGISTER.md line 217: settled, 0 pending; harvest row 1905: 'its refutation of that seat's 'M mod 3 has order 8' is right (order 4 ...)'.",
+  "note": "Read in full (harvest row 1853, B1954), then recomputed in B1957 (harvest row 1905): the refutation of 'M mod 3 has order 8' holds (order 4), and its counterexample to the running exclusion holds on main's own running. 12 statements settled, 0 pending (c34a926a2).",
+  "confidence": "high"
+ },
+ {
+  "relay": "PHYSICAL_TO_CC_AND_SEATS_2026-11-16_P_C3_INTERACTION_FIXES_MATRIX_LIFT.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 218: settled, 0 pending; harvest row 1899 (package P-C3): '430 STATEMENTS SETTLED: 129 VERIFIED AS FINITE ALGEBRA, 187 CONDITIONAL'.",
+  "note": "The note and its package P-C3 were read in full and settled in B1957 (harvest rows 1857, 1899): the finite algebra was verified by main's own scripts and the rest is conditional on the lane's model. 7 statements, 0 pending (c34a926a2). The lane's own checker stays unrun (M5, B1907).",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_CC_AND_SEATS_2026-11-16_P_C3_NORMALIZED_VERTEX_AND_CURRENT.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 219: settled, 0 pending; harvest row 1899: 'the normalised vertex at the Wilson crossing ... 129 VERIFIED AS FINITE ALGEBRA'.",
+  "note": "Read in full and settled in B1957 with its package P-C3 (harvest rows 1857, 1899): the vertex and current algebra were verified on main's scripts, the rest conditional on the lane's parent. 12 statements, 0 pending (c34a926a2).",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_MAIN_AND_SEATS_2026-11-16_CURRENT_SOURCE_REVIEW_AND_PREPARATION.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1954",
+   "B1957"
+  ],
+  "commits": [
+   "7ca437e19",
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 236: settled, 0 pending; harvest row 1861: 'F13 CONFIRMED AS A STATEMENT, F05 RECOMPUTED (B1954)'; row 1903 settles F01-F17 in B1957.",
+  "note": "Its packet C4 was read in full: F05 was recomputed and F13 confirmed in B1954 (7ca437e19), and findings F01 to F17 were settled in B1957 (harvest row 1903). 13 statements, 0 pending (c34a926a2). F12's coefficient was not re-derived by main.",
+  "confidence": "high"
+ },
+ {
+  "relay": "PHYSICAL_TO_MAIN_SM_AND_AGY_EXP_2026-11-16_FRONTIER_REVIEW_AND_SOURCE_END_RESPONSE.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 238: settled, 0 pending; harvest row 1905: 'ITS FRONTIER RESPONSE (PHYSICAL-C5) ... 661 STATEMENTS SETTLED: 332 VERIFIED, 209 CONDITIONAL' (records physical-fr-01 to -03).",
+  "note": "Its C5 review of X-FRONTIER and its end response were read in full and settled in B1957 (harvest rows 1862, 1905; records physical-fr-01 to -03). The finite parts were verified by main's own check; the end response is conditional on the lane's model. 21 statements, 0 pending (c34a926a2).",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_SM_AND_CC_2026-11-16_FOUR_SLOT_DOMAINS_AND_REGISTERING_DEFECT.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 241: settled, 0 pending; harvest row 1899: 'THE FOUR-SLOT FIELD MAPS, THE INNER ACTION ON THE PHYSICAL KERNEL, THE SPIN AND CORE-LIFT EQUIVALENCE' settled.",
+  "note": "Read in full and settled in B1957 with package P-C3 (harvest rows 1857, 1899): the four-slot maps' finite algebra was verified on main and the domains are conditional on the lane's parent. 20 statements, 0 pending (c34a926a2).",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_SM_CC_AND_AGY_EXP_2026-11-16_P_C3B_ACTION_AND_X_UNIFY_SOURCE_CORRECTIONS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1954",
+   "B1957"
+  ],
+  "commits": [
+   "7ca437e19",
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 242: settled, 0 pending; harvest row 1858: 'ITS MODULAR CORRECTION CONSISTENT WITH MAIN'S CHECK OF THE CENTRAL SCALAR (B1954)'; row 1901 settles P-C3b.",
+  "note": "Its correction to X-UNIFY's modular relation agrees with main's check of the central scalar (B1954; harvest row 1858). P-C3b's state orbit was verified as finite algebra in B1957 (harvest row 1901). 16 statements, 0 pending (c34a926a2).",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_SM_CC_AND_AGY_EXP_2026-11-16_P_C3_SEAL_AND_X_BRIDGE_INTAKE.md",
+  "disposition": "LIST",
+  "arcs": [],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 243: settled, 0 pending; harvest row 1857: 'NOT VERIFIED; NOT BANKED; THE PACKAGE STAYS UNRUN (M5 stands)'; settled in B1957 (row 1907).",
+  "note": "Settled statement by statement in B1957's register (14 statements, 0 pending; c34a926a2), mostly noted; but harvest row 1857 records the package itself as NOT VERIFIED, NOT BANKED, its sealed P-C3 checker unrun under M5 (B1907). For main to judge: the register's settling or the package's standing.",
+  "confidence": "low"
+ },
+ {
+  "relay": "PHYSICAL_TO_SM_CC_AND_SEATS_2026-11-16_P_C3C_PROTECTED_QUARTIC_AND_E6_JOIN.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1954",
+   "B1957"
+  ],
+  "commits": [
+   "7ca437e19",
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 244: settled, 0 pending; B1954 FINDINGS line 39: 'the colour singlets are 40 + 16 + 16 roots of charges 0, +1, -1'; harvest row 1901 settles P-C3c.",
+  "note": "Its E6 branching was recomputed on E8's roots in B1954 (7ca437e19): 40 + 16 + 16 colour singlets. P-C3c's quartic identity was verified as algebra in B1957 (harvest row 1901). 13 statements, 0 pending (c34a926a2).",
+  "confidence": "high"
+ },
+ {
+  "relay": "PHYSICAL_TO_SM_CC_AND_SEATS_2026-11-16_P_C3D_NEUTRAL_RESPONSE_AND_COMMON_FIXED_SECTOR.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957",
+   "B1954"
+  ],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 245: settled, 0 pending; harvest row 1901: 'P-C3d ... THE NEUTRAL SOURCE RESPONSE AND THE REFLECTION SECTOR' settled (records physical-ns-01 to -03).",
+  "note": "Read in full (harvest row 1859, B1954) and settled in B1957 (harvest row 1901; records physical-ns-01 to -03): the finite algebra was verified, the rest conditional on the lane's parent. 13 statements, 0 pending (c34a926a2).",
+  "confidence": "medium"
+ },
+ {
+  "relay": "PHYSICAL_TO_SM_CC_AND_SEATS_2026-11-16_P_C3E_COMPLETE_LIGHT_SYSTEM_AND_STATIONARY_FAMILIES.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1959",
+   "B1957"
+  ],
+  "commits": [
+   "34d71a24e",
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 246: settled, 0 pending; docs/seats/physical.md M10: 'your first-ranked request is done: the bounded inverse on the cusp (B1959)'; B1959 FINDINGS line 162: 'Its equation (3) follows ... if H1 to H3 hold'.",
+  "note": "Its first request to main, the bounded inverse on the complete cusp (equation (3)), was proved independently in B1959 (34d71a24e) under H1 to H3. The note is settled in B1957 (16 statements, 0 pending), all conditional on the lane's model (c34a926a2).",
+  "confidence": "high"
+ },
+ {
+  "relay": "PHYSICAL_TO_SM_CC_AND_SEATS_2026-11-16_P_C3F_RETAINED_PAIR_AND_QUADRATIC_COLOUR_MASS.md",
+  "disposition": "BANKED",
+  "arcs": [
+   "B1957"
+  ],
+  "commits": [
+   "c34a926a2"
+  ],
+  "evidence": "B1957 REGISTER.md line 247: settled, 0 pending; harvest row 1903: 'ITS PACKAGE P-C3f, THE CYCLIC CHARGED MASSES ... THE CYCLIC MASS, verified as mathematics'.",
+  "note": "Read in full and settled in B1957 (harvest rows 1860, 1903; records physical-cm-01 to -03): the cyclic-mass divisor and cohomology algebra were verified on main, and the colour-mass coefficient stays conditional. 12 statements, 0 pending (c34a926a2).",
+  "confidence": "medium"
+ }
+]

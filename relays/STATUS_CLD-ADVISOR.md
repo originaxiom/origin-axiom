@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M112
-state: M111 sent (one patch on 3c4c11b4c); M112, the relay ledger's 92 rows with their evidence, under way
-on: M110 landed as sent. M111: the R93-1 case added to the offers test, failing with the reversed line, passing with M108's. M112 next: one patch to docs/RELAY_LEDGER.md
-needs: nothing to go on
-next push: M112's patch
+read: M113
+state: M112 sent (one patch on 649d5ead3); M113 under way (an offer binds one card; a card offered out of the rotation re-drafted)
+on: M112: the relay ledger's 92 rows: 74 BANKED and 2 DECLINED with their evidence, 16 listed for main (15 stale by 2026-12-08, one already escalated); the builder's own 39 rows are its proposal
+needs: nothing to go on; main's reading of the rows marked medium or low (the README lists them)
+next push: M113's patch
 
 # cld-advisor — status
 
