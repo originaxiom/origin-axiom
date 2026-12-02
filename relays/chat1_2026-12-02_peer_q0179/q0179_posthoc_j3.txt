@@ -1,0 +1,15 @@
+y = 1.25: spread 3.4e-33, gap 4.0702e-01
+y = 1.5: spread 4.3e-38, gap 3.3249e-01
+y = 2: spread 9.4e-32, gap 2.3353e-01
+y = 3: spread 1.5e-26, gap 1.3284e-01
+y = 4: spread 5.3e-28, gap 8.5376e-02
+y = 6: spread 2.4e-32, gap 4.3631e-02
+y = 8: spread 9.9e-36, gap 2.6371e-02
+y = 12: spread 5.2e-28, gap 1.2607e-02
+y = 16: spread 1.3e-33, gap 7.3570e-03
+y = 24: spread 7.9e-34, gap 3.3925e-03
+y = 32: spread 3.3e-30, gap 1.9438e-03
+J3's clause on the continued root: True
+at y = 8, |c(from 0) - c(continued)| = 7.690e-01
+at (1 + i sqrt 5)/2, |c(J1) - c(continued from e^(i pi/3))| = 2.703e-29
+exit 0

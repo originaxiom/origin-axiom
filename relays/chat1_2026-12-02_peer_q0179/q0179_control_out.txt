@@ -1,0 +1,9 @@
+DECISIVE: J1 at i, e^(i pi/3), (1 + i sqrt 5)/2: invariant lines to 9.1e-30; every s_min/s_max above 3/100: False
+  (information) the smallest s_min/s_max over J1, over 3/100: 0.000
+DECISIVE: J3 on x = 1/2: invariant lines to 2.2e-32; the gap to pi - ln(8/pi) positive and falling, a tenth by y = 32: False
+  (information) gaps at y = 8, 16, 32: -1.707e-01, -2.177e-01, -2.423e-01
+DECISIVE: J2 on x = 0: the exponents' largest error 1.0e-01; the overlaps' deviation at Im tau = 100 2.3e-14: False
+  (information) up S (0.200000, 0.550000), down S (0.200000, 0.550000); up St (0.200000, 0.500000), down St (0.200000, 0.500000)
+  (information) the overlaps' deviation at Im tau = 60 6.5e-09, 80 1.2e-11
+DECISIVE: VERDICT: the card holds where this seat checks it (J1-J3): False; {'J1': False, 'J2': False, 'J3': False}
+plants ['J1', 'J2', 'J3'] caught: True

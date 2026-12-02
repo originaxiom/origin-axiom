@@ -1,0 +1,3 @@
+--plant J1 (J1 exit 1): J1 at i, e^(i pi/3), (1 + i sqrt 5)/2: invariant lines to 9.1e-30; every s_min/s_max above 3/100: False | plants ['J1'] caught: True
+--plant J3 (J3 exit 1): J3 on x = 1/2: invariant lines to 2.2e-32; the gap to pi - ln(8/pi) positive and falling, a tenth by y = 32: False | plants ['J3'] caught: True
+--plant J2 (J2 exit 1): J2 on x = 0: the exponents' largest error 1.0e-01; the overlaps' deviation at Im tau = 100 2.3e-14: False | plants ['J2'] caught: True
