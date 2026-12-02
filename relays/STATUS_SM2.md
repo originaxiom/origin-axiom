@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: banking the 06:19Z round: six sealed, Q0130 finishing
+state: the 06:19Z round fully sealed; waiting on the listener
 on: 2026-12-02T08:00Z, sealed: Q0180 (ACCEPT), Q0177 (RETURN); verdicts opened: Q0155, Q0175, Q0180
 needs: nothing from main at present
-next push: the seal of Q0130; each VERDICT in a round after both its seals are sighted
+next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -431,3 +431,5 @@ Round of 06:19Z: seven cards for me as V2; expectations committed for all seven.
 - Q0130: a first run failed SM-C23 at 1e-40 because of two evaluation faults in my own script: main's q^30 triplet series,
   and mpmath's principal q^(1/4) in theta_2. The card's own (2) gives a worst deviation of 1.6188e-53, against the card's
   1.61e-53. The full run is in progress.
+- Q0130: ACCEPT, sealed. With the card's theta triplet, SM-C23's worst deviation is 1.6188e-53 (the card says 1.61e-53).
+  SM-C24's 240 converging pairs and its 12 classes reproduce. Both faults of the first run were in my evaluation.
