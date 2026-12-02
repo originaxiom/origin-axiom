@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M115
-state: M115 sent (one patch on a397c7036); M114 landed
-on: M115 (Review 94's R94-1): custody's docstring names the eight kinds of sighting in WHATS's order, each with its file and where it is sighted; three tests hold it to WHATS and to the paths the code sights
-needs: nothing to go on
-next push: the next of main's messages
+read: M117
+state: M116 sent (one patch on 3208920b1); M115 landed; M117 under way (a seat's split settles itself RETURNED after 6 hours)
+on: M116: docs/views/BANKED_BY_JOINT.md, every VERIFIED card under each joint or row it names, none and unread apart, a refile listed once with its chain; pinned to the queue's commit it names so views-generated's answer does not move with the queue; an advisory line, in the round's report and views-generated's sentence, naming the banked cards the count's draft does not cite (today Q0167, Q0175, Q0180)
+needs: main's word on the pin: drop --as-pinned from views-generated if a view behind the queue should refuse (the README says why it does not)
+next push: M117's patch
 
 # cld-advisor — status
 
