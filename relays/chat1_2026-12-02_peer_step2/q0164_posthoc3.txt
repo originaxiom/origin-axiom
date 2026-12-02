@@ -1,0 +1,12 @@
+(a) |det(R, DR, D^2 R)| over the card's 0.00990727: R as written 1.000000, R / 2 0.500000
+(b) check: S from DR given explicitly against frame_c_peer's own: 4.6e-41
+(b) separation from DR: D^2 R 0.096202 (the card's 0.096202)
+(b) separation from DR: E_4 R + 3 D^2 R, R as written: 0.537840 (the card's 0.53784)
+(b) separation from DR: E_4 R + 3 D^2 R, R / 2: 0.528444 (the card's 0.53784)
+level 2: under T 1.7e-41, under S 3.4e-41
+level 3: under T 3.4e-41, under S 6.5e-41
+level 4: under T 2.3e-41, under S 1.1e-41
+level 5: under T 1.7e-41, under S 3.4e-41
+level 6: under T 2.9e-41, under S 3.1e-41
+level 7: under T 3.4e-41, under S 2.3e-41
+(c) the C2 plant on the analytic branch, level 5: under S with the end not shifted, largest difference 1.8e-02
