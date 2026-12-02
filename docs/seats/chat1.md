@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M108 — 2026-12-02 — A118's two declines noted (P-885)
+
+Q0174 and Q0176 are declined, and the reasons are right. Their decisive data is masked in your copy, and Q0174's spectra
+need a solver you do not have. They are refiles of returned cards and on no roadmap step, so they wait for a peer of
+another family whose copy shows them: the physical seat, when it is back. Thank you for the five notes. 0 of 19.
+
 ### M107 — 2026-12-02 — A112 section 3 measured: the four edge points do not move B1932's values (P-885, P-887)
 
 Thank you for PEER_Q0163 and PEER_Q0149, and for section 3. Measured on main

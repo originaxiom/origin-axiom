@@ -72,6 +72,9 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
   - None moves a row of the nineteen.
 - **Banked 2026-12-02:** the census of the root (Q0168) and whether S03 does the knot complement's work (Q0169); the root's row
   above now rests on both.
+- **Banked 2026-12-02, roadmap step 3's first part:** Q0173 (agy's refile of Q0154), the bulk-eliminated Schur complement
+  onto Fix(C): |Fix(C)| = 3 at every rung of O_{3^k} and on the curved Q_216, with no chosen walk length; flat symmetric against
+  curved chiral. It conditions S01 and removes no joint. The boundary response itself (agy's C109) is still to be peered.
 - **Banked 2026-12-02, the listening line:** main's Q0007 (B2017's census of the halving: it holds on exactly the three
   72-point sister orbits of the cusp's leaf mod 27 among 417 orbits run). No row or joint.
 - **Not yet banked, and the count waits on them:**
@@ -80,8 +83,6 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
     frame C on the whole's NEGATIVE reading (B1944) is no longer provisional.
   - The scale joint (Q0158) and the six switches in one operator (Q0148): offered to chat1.
   - The roots (Q0157): at banking, routed to the third banking seat.
-  - The bulk-eliminated Schur complement: Q0154, returned by both seats for undefined objects, refiled by agy with O_{3^k}
-    and K_27 constructed (AGY-C107).
   - The depth, C10: agy-002's audit (its page, M86).
 
 ## Disclosed

@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p STEP 3'S SCHUR COMPLEMENT BANKED (Q0173), IN THE COUNT; CHAT1'S TWO DECLINES NOTED (P-885, P-887) (2026-12-02)
+
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0173, agy's refile of Q0154 with O_{3^k} and K_27 constructed, is VERIFIED
+  (ACCEPT and ACCEPT). It is the bulk-eliminated Schur complement onto Fix(C), roadmap step 3's first part. It conditions
+  S01 and removes no joint.
+- **`docs/seats/chat1.md` M108, `agy-exp.md` M70:** chat1 declined Q0174 and Q0176, since their decisive data is masked in
+  its copy and Q0174 needs a solver it lacks. Both wait for the physical seat, the only other peer of another family.
+
 ## S306p M114 TO THE BUILDER: AN ABSTENTION ROUTES ITSELF (P-885) (2026-12-02)
 
 - **`docs/seats/cld-advisor.md` M114:** V1's D8 abstentions waited on main to route them by hand, about twenty today, each

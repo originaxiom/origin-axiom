@@ -21605,3 +21605,9 @@ banking seat, which now holds twenty-nine.
 The first banking seat stood aside from about twenty cards today, and each waited for main to send it to the third banking
 seat by hand, though every case passed the same mechanical check. The builder will make a seat's stated abstention route
 the card itself, with main's own routes still taking precedence.
+
+## 2026-12-02 — Step 3's first part banked (S306p)
+
+The bulk-eliminated Schur complement onto the fixed locus is banked: three fixed points at every level and on the curved
+quotient, with no chosen length. It removes no free choice. Two refiled cards wait for a peer who can read them, the
+physical seat, when it is back.
