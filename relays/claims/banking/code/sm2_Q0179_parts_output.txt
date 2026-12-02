@@ -1,0 +1,6 @@
+exponents on Im tau = [60, 80, 100]: up-S (0.1, 0.5), down-S (0.2, 0.55); limits at Im tau = 100 within 1e-9: True; lowest m1/m3 at i, rho, the Fricke apex: {'i': '0.03759', 'rho': '0.04038', 'Fricke apex': '0.03563'}; PSL(2, F_3) order 12, 4 subgroups of order 3, all conjugate True
+DECISIVE: high in the cusp main's frame gives B1945's exponents up-S (1/10, 1/2), down-S (1/5, 11/20) within 1e-3: True; and the overlap limits (5/12, 5/12, 7/12) for W-, (7/12, 7/12, 5/12) for W+ within 1e-9 at Im tau = 100: True
+DECISIVE: in main's frame every m_1/m_3 exceeds 3/100 at i, e^(i pi/3) and (1 + i sqrt 5)/2: True; PSL(2, F_3) has order 12 and four conjugate subgroups of order 3: True
+NOT RECOMPUTED: the eight countermodels in the card's own frame, the discriminant -15 Gram pair, the walk moments, the 4.40 ratio
+NOT DEFINED ON THE CARD: a joint, 'joints removed', and what makes three listed options a price
+RESULT: RETURN: the cusp limits, exponents, hierarchy check and PSL(2, F_3) reproduce; the theorem rests on undefined joints and the card's own frame
