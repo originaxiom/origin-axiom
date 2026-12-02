@@ -172,6 +172,12 @@ def snapshot(qdir):
             for f in sorted(qdir.rglob("*")) if f.is_file()}
 
 
+def _later(a, hours):
+    """the time `hours` after `a`, in the queue's form"""
+    f = "%Y-%m-%dT%H:%M:%SZ"
+    return (datetime.datetime.strptime(a, f) + datetime.timedelta(hours=hours)).strftime(f)
+
+
 def _hours(a, b):
     f = "%Y-%m-%dT%H:%M:%SZ"
     return (datetime.datetime.strptime(b, f) - datetime.datetime.strptime(a, f)).total_seconds() / 3600
@@ -227,6 +233,48 @@ def read_settlements(path=SETTLEMENTS):
             continue
         out[s["card"]] = dict(s)
     return out, bad
+
+
+# ADDED 2026-12-02 (main's M117): the author's rule for a seat's split. RETURNED when the returning reason holds or cannot
+# be shown wrong; VERIFIED only after main recomputes the disputed point. A SPLIT card of a seat's that queue/SETTLEMENTS.json
+# names in no entry SPLIT_HOURS after the round that split it is moved RETURNED by the round, its history quoting the
+# returning verdict's reason. Main's own cards stay with the author or the auditor.
+SPLIT_HOURS = 6
+BY_THE_RULE_SPLIT = "settled by the author's rule (main wrote no VERIFIED after a recomputation)"
+
+
+def named_in_settlements(path=SETTLEMENTS):
+    """the cards queue/SETTLEMENTS.json names in any entry, a refused or doubled one among them: main's file speaks for
+    them, so the author's rule moves none of them"""
+    try:
+        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    entries = d.get("settlements", []) if isinstance(d, dict) else []
+    return {s.get("card") for s in entries if isinstance(s, dict) and isinstance(s.get("card"), str)}
+
+
+def split_at(rec):
+    """the time of the card's last move to SPLIT, or None"""
+    at = [e["at"] for e in rec.get("history") or [] if e.get("status") == "SPLIT"]
+    return at[-1] if at else None
+
+
+def returning_reason(root, cid, the_seats):
+    """(V1 or V2, its word, its reason) of the verdict that does not accept, read on its seat's branch: a RETURN before
+    a REFUSE; or None when neither can be read"""
+    found = []
+    for v, s in sorted(the_seats.items()):
+        commit, _ = BK._at(root, "origin/" + s["branch"], BK.paths(cid)["verdict"])
+        r = subprocess.run(["git", "show", "%s:%s" % (commit, BK.paths(cid)["verdict"])], cwd=root, capture_output=True,
+                           text=True) if commit else None
+        try:
+            d = json.loads(r.stdout) if r is not None and r.returncode == 0 else None
+        except ValueError:
+            d = None
+        if isinstance(d, dict) and d.get("verdict") in ("RETURN", "REFUSE"):
+            found.append(((0 if d["verdict"] == "RETURN" else 1), v, d["verdict"], " ".join(str(d.get("reason") or "").split())))
+    return min(found)[1:] if found else None
 
 
 def settle_problems(rec, cid, s):
@@ -982,6 +1030,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         report.append("%s WITHDRAWN by its own seat (%s on %s at %s)" % (cid, withdraw_path(cid), rec["branch"], commit))
     # main's M87 B: a split is settled by main's file on main, the round making the move
     settled, bad = read_settlements(settlements_file or SETTLEMENTS)
+    in_file = named_in_settlements(settlements_file or SETTLEMENTS)        # main's M117
     report += ["%s: %s" % (SETTLEMENTS_REL, b) for b in bad]
     # ADDED 2026-11-29 (Review 90): a settlement for a card the queue does not hold is said, not passed over
     report += ["%s: it settles %s, and the queue holds no card %s" % (SETTLEMENTS_REL, c, c) for c in sorted(settled)
@@ -991,8 +1040,31 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         if rec["status"] != "SPLIT":
             continue
         s = settled.get(cid)
+        # ADDED 2026-12-02 (main's M117): the author's rule, for a seat's card main's file names in no entry
+        since = split_at(rec)
+        if s is None and rec["seat_code"] != QS.MAIN_CODE and cid not in in_file and since:
+            if _hours(since, at) >= SPLIT_HOURS:
+                route = routes.get(cid)
+                seats = BK.seats_for(all_seats, route) if route and all_seats and not BK.route_problems(
+                    rec, route, _card_text(root, rec) or "", cards, all_seats) else all_seats
+                got = returning_reason(root, cid, seats or {})
+                quoted = ("%s's %s: %s" % got) if got else "the returning verdict could not be read on its branch"
+                _move(rec, "RETURNED", ("%s: %d hours after the split of %s, %s names no settlement; %s" % (
+                    BY_THE_RULE_SPLIT, SPLIT_HOURS, since, SETTLEMENTS_REL, quoted))[:2000], at)
+                report.append("%s RETURNED (%s; %s)" % (cid, BY_THE_RULE_SPLIT, quoted[:300]))
+                continue
+            report.append("%s SPLIT, waits for its settlement: %s on main settles it not yet" % (cid, SETTLEMENTS_REL))
+            report.append("%s: by the author's rule the round returns it from %s, %d hours after its split, unless main "
+                          "settles it first" % (cid, _later(since, SPLIT_HOURS), SPLIT_HOURS))
+            continue
         if s is None:
             report.append("%s SPLIT, waits for its settlement: %s on main settles it not yet" % (cid, SETTLEMENTS_REL))
+            if rec["seat_code"] == QS.MAIN_CODE:
+                report.append("%s: a split on main's own card waits for the author or the auditor; the author's rule does "
+                              "not move it" % cid)
+            elif cid in in_file:
+                report.append("%s: the author's rule waits: %s names %s in an entry the round does not take (said above)"
+                              % (cid, SETTLEMENTS_REL, cid))
             continue
         why = settle_problems(rec, cid, s)
         if why:

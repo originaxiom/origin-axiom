@@ -18,6 +18,22 @@
   prints. Today: Q0167, Q0175 and Q0180.
 - **Tests:** `tests/test_banked_by_joint_m116.py`, nine; on main's head the module is missing and all fail. Each of
   fifteen changes to the rules fails a test.
+## S306p A SEAT'S SPLIT SETTLES ITSELF RETURNED BY THE AUTHOR'S RULE AFTER 6 HOURS (the framework's thin path; P-885; main's M117) (2026-12-02)
+
+- **Found (main, 2026-12-02):** main settled a seat's splits RETURNED by hand, and seats waited. Q0155 waited three rounds
+  after main thought it settled, because its entry was signed with main's seat code.
+- **The rule in the round:** a seat's SPLIT card that `queue/SETTLEMENTS.json` names in no entry 6 hours after its split
+  is moved RETURNED by the runner.
+  - The note says "settled by the author's rule (main wrote no VERIFIED after a recomputation)" and quotes the verdict
+    that does not accept, a RETURN before a REFUSE, read on its seat's branch.
+  - Until then each round says when the rule returns it. The producer's listener is told.
+- **What stays main's:**
+  - main's entry in the file first wins;
+  - an entry the round refuses holds the rule back, and is named;
+  - main's own splits stay with the author or the auditor.
+- **The schema:** the runner may move a seat's SPLIT to RETURNED, and to nothing else.
+- **Tests:** `tests/test_queue_split_rule_m117.py`, seven (one in three cases); all fail on main's head. Each of twelve
+  changes to the rules fails a test.
 
 ## S306p M117 TO THE BUILDER: A SEAT'S SPLIT SETTLES ITSELF BY THE AUTHOR'S RULE (P-885) (2026-12-02)
 

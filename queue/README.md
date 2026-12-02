@@ -269,6 +269,21 @@ once. Who reads the sealed verdicts to settle is the author's question; this is 
 The text as it stood: "The landing tool still banks only a card with two banking ACCEPTs, so a split settled VERIFIED is
 not landed by it."**]**
 
+**[ADDED 2026-12-02 (main's M117):** **the author's rule for a seat's split.** The rule: RETURNED when the returning
+reason holds or cannot be shown wrong; VERIFIED only after main recomputes the disputed point.
+
+- **The round applies it:** a SPLIT card of a seat's that `queue/SETTLEMENTS.json` names in no entry, 6 hours after the
+  round that split it (its last SPLIT entry), is moved RETURNED by the runner.
+  - The note reads: "settled by the author's rule (main wrote no VERIFIED after a recomputation): 6 hours after the split
+    of <time>, queue/SETTLEMENTS.json names no settlement; V2's RETURN: <its reason>".
+  - It quotes the verdict that does not accept, read on its seat's branch, a RETURN before a REFUSE.
+  - The report says so, and the producer's listener is told. Until then each round says when the rule returns it.
+- **Main's entry wins** when it is in the file first: VERIFIED after a recomputation, or RETURNED earlier. An entry the
+  round refuses (a settler signed with a seat's code, a card settled twice) also holds the rule back, and the report says
+  the rule waits on it.
+- **Main's own cards** stay with the author or the auditor, and the report says the rule does not move them.
+- **The schema:** for a seat's card, the runner may move SPLIT to RETURNED, and to nothing else.**]**
+
 **The rounds dispatch the next** (main's M83): a round that moved a card or left one for later dispatches the next
 round itself, by a job that holds only the right to dispatch; a round with nothing to do ends the chain, and the hourly
 cron stays as the fallback.

@@ -21702,3 +21702,13 @@ missed three of them. A generated page now lists every such result under each pi
 names any result the count does not yet mention, as a reminder, never as a block. Today it names three.
 
 0 of 19.
+
+## 2026-12-02 — A disputed check on a seat's result now resolves itself after six hours (S306p)
+
+**What happened.** When the two checking seats disagree on a seat's result, the author's rule is to send it back unless
+main recomputes the disputed point and finds it holds. Main had been applying that rule by hand, and seats waited, once
+for three rounds because of a mistyped signature. The queue now sends such a result back by itself six hours after the
+disagreement, quoting the reason, unless main has written its own decision first. Main's own results still wait for the
+author or the auditor.
+
+0 of 19.

@@ -228,7 +228,10 @@ def history_problems(history, status, seat_code=None):
                        % (i, b["status"], b["by"]))
         if a["status"] == "SPLIT":
             may = ("auditor", "author") if seat_code == MAIN_CODE else ("main",)
-            if b["by"] not in may:
+            # CHANGED 2026-12-02 (main's M117): on a seat's card the runner may move a split RETURNED, by the author's rule
+            # (scripts/queue/intake.py, SPLIT_HOURS). It read: if b["by"] not in may:
+            by_rule = seat_code != MAIN_CODE and b["by"] == "runner" and b["status"] == "RETURNED"
+            if b["by"] not in may and not by_rule:
                 bad.append("history entry %d: a split on %s card is settled by %s, not %r"
                            % (i, "main's own" if seat_code == MAIN_CODE else "a seat's", " or ".join(may), b["by"]))
     if history[-1]["status"] != status:
