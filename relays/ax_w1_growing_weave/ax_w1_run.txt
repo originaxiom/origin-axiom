@@ -1,0 +1,17 @@
+[1/4] Generating primitive hyperbolic cyclic classes up to W = 18 ...
+      Generated 31040 classes up to W=18 in 17.83s (Witt verified!).
+  W= 6 | N=   21 | E_full=     53 | max_iso=  4 (tr=10) | walk_gap(full)=0.218508 | walk_gap(ext+sw)=0.127050 | top_adj=LLRLR (L=5, tr=10) | LR_adj_rk=21/21 [0.07s]
+  W= 7 | N=   39 | E_full=    118 | max_iso=  4 (tr=8) | walk_gap(full)=0.177328 | walk_gap(ext+sw)=0.097957 | top_adj=LLRLRR (L=6, tr=15) | LR_adj_rk=39/39 [23.6s]
+  W= 8 | N=   69 | E_full=    258 | max_iso=  4 (tr=8) | walk_gap(full)=0.177121 | walk_gap(ext+sw)=0.084339 | top_adj=LLLRLRR (L=7, tr=20) | LR_adj_rk=69/69 [0.14s]
+  W= 9 | N=  125 | E_full=    606 | max_iso=  8 (tr=22) | walk_gap(full)=0.146249 | walk_gap(ext+sw)=0.071314 | top_adj=LLRRRLR (L=7, tr=20) | LR_adj_rk=125/125 [0.19s]
+  W=10 | N=  224 | E_full=   1250 | max_iso=  8 (tr=22) | walk_gap(full)=0.139364 | walk_gap(ext+sw)=0.061900 | top_adj=LLLRRLRR (L=8, tr=30) | LR_adj_rk=224/224 [0.2s]
+  W=11 | N=  410 | E_full=   2753 | max_iso= 12 (tr=50) | walk_gap(full)=0.131893 | walk_gap(ext+sw)=0.054160 | top_adj=LLLRLRRLR (L=9, tr=50) | LR_adj_rk=410/410 [0.28s]
+  W=12 | N=  745 | E_full=   5684 | max_iso= 12 (tr=50) | walk_gap(full)=0.122288 | walk_gap(ext+sw)=0.048323 | top_adj=LLLRLRRLR (L=9, tr=50) | LR_adj_rk=745/745 [0.43s]
+  W=13 | N= 1375 | E_full=  12609 | max_iso= 18 (tr=70) | walk_gap(full)=0.119363 | walk_gap(ext+sw)=0.043631 | top_adj=LLLLLRLLRLR (L=11, tr=70) | LR_adj_rk=1375/1375 [0.76s]
+  W=14 | N= 2536 | E_full=  25425 | max_iso= 24 (tr=110) | walk_gap(full)=0.113756 | walk_gap(ext+sw)=0.039758 | top_adj=LLRLLRRRLRR (L=11, tr=110) | LR_adj_rk=2536/2536 [1.38s]
+  W=15 | N= 4718 | E_full=  56996 | max_iso= 30 (tr=202) | walk_gap(full)=0.109769 | walk_gap(ext+sw)=0.036589 | top_adj=LLLRRLLRLRLR (L=12, tr=202) | LR_adj_rk=4718/4718 [2.84s]
+  W=16 | N= 8798 | E_full= 118235 | max_iso= 36 (tr=178) | walk_gap(full)=0.103752 | walk_gap(ext+sw)=0.033927 | top_adj=LRLRRLRRRLRR (L=12, tr=178) | LR_adj_rk=8798/8798 [5.21s]
+  W=17 | N=16508 | E_full= 266182 | max_iso= 56 (tr=470) | walk_gap(full)=0.097359 | walk_gap(ext+sw)=0.031667 | top_adj=LLLRLLRLLRLRLR (L=14, tr=470) | LR_adj_rk=16508/16508 [11.11s]
+  W=18 | N=31040 | E_full= 546236 | max_iso= 78 (tr=610) | walk_gap(full)=0.089552 | walk_gap(ext+sw)=0.029709 | top_adj=LLLRLRLLRRRLLRR (L=15, tr=610) | LR_adj_rk=31040/31040 [31.11s]
+
+DONE in 95.18s -> relays/ax_w1_growing_weave/ax_w1_results.json
