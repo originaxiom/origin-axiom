@@ -1,0 +1,11 @@
+{
+ "card": "Q0167",
+ "verdict_sha256": "c45e720a27e6874903b10ad3aa8113cda232d73dff49062b1fc5550b3ebcfe7e",
+ "script": {
+  "path": "relays/claims/banking/q0167_own.py",
+  "sha256": "62dd526c0cdac8f1",
+  "run_as": "python3 relays/claims/banking/q0167_own.py",
+  "control": "python3 relays/claims/banking/q0167_own.py --control"
+ },
+ "reason": "residual-bound correction (main's M105, M107): the new script is the sealed script with three residuals printed as the bounds the sealed script tests, in place of their machine digits. S2's maximal errors on tilde_B_0, tilde_B_1, tilde_B_2 (7.4e-16, 4.3e-15, 6.0e-15 in the sealed run here) are printed as the bound 1e-12; S5's two polynomial residuals (5.8e-11 and 3.6e-11 here) as the bound 1e-7. Nothing else changes; the verdict and its word stand as sealed"
+}

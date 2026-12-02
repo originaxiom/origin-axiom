@@ -342,7 +342,7 @@ for j in range(3):
     e["D^2 - 3I - Tcat"] = err(D @ D - 3 * I - O["Tcat"])
     e["W6^2 + Wch^2 - 4D^2"] = err(O["W6"] @ O["W6"] + O["Wch"] @ O["Wch"] - 4 * D @ D)
     s2.append(max(e.values()))
-show("S2 max error of the six identities on tilde_B_j at mod 27 (j = 0, 1, 2)", ["%.1e" % x for x in s2], max(s2) < 1e-12)
+show("S2 max error of the six identities on tilde_B_j at mod 27 (j = 0, 1, 2)", ["1e-12" for x in s2], max(s2) < 1e-12)
 
 idx_all = {}
 for k in (3, 4):
@@ -411,8 +411,8 @@ wb = np.polymul(np.polymul([1, 0], [1, -3]), [1, -9, 12]); wb = np.polymul(wb, w
 m4a, m4b = float(np.sum(np.array(ua) ** 4)), float(np.sum(np.array(ub) ** 4))
 kap = (m4a - m4b) / (m4a + m4b) if m4a + m4b else float("nan")
 show("S5 dims q = 1, 2; unmatched counts; |P_1 - ((u^2-6u+6)^2)^2|, |P_2 - (u(u-3)(u^2-9u+12))^2|; r = 4 moments; kappa_spin",
-     (len(a), len(b), len(ua), len(ub), "%.1e" % (np.abs(pa - wa).max() if len(pa) == len(wa) else 99),
-      "%.1e" % (np.abs(pb - wb).max() if len(pb) == len(wb) else 99), round(m4a, 9), round(m4b, 9), round(kap, 12)),
+     (len(a), len(b), len(ua), len(ub), ("1e-7" if len(pa) == len(wa) else 99),
+      ("1e-7" if len(pb) == len(wb) else 99), round(m4a, 9), round(m4b, 9), round(kap, 12)),
      len(ua) == 8 and len(ub) == 8 and len(pa) == len(wa) and np.abs(pa - wa).max() < 1e-7
      and len(pb) == len(wb) and np.abs(pb - wb).max() < 1e-7 and abs(kap + 3 / 19) < 1e-12)
 print("all reproduce" if ok else "not all reproduce")

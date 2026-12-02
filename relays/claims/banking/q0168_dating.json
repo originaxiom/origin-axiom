@@ -1,0 +1,12 @@
+{
+ "head": "150453c4d",
+ "root": "517783f2fe602b2f677e70b6452a9d86899355e1",
+ "commits": 4687,
+ "non_merges": 3953,
+ "m004_files_in_root": 0,
+ "arcs": 252,
+ "arcs_in_root": 1,
+ "arcs_in_root_names": [
+  "frontier/B2_moduli_evolution"
+ ]
+}

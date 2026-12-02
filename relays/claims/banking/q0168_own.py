@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Banking seat V1 (fam1-v1-unset-04), Q0168: an own re-ranking of A94's thirteen orderings from main's frozen row-1
-files (data/census/row1/ at ccccefbf4, read through git and checked against their SHA-256), sharing nothing with the
+files (data/census/row1/ at ccccefbf4, read from this tree, main's freeze merged in, and checked against their SHA-256), sharing nothing with the
 producer's code. Recomputed here: D1's lengths, D2's Perron-Frobenius roots, D3's Mahler measures (and the seven torus
 knots), D4's dilatations from the bundle names, M7's exceptional counts; read as the producer's SnapPy data: tetrahedra,
 volumes, cusp volumes, presentations, signatures, hyperbolicity, D5's word lengths, M6's fields. Then every subset of the
@@ -8,7 +8,7 @@ applicable restrictions, the minimal rescuing sets, A94 section 6's verdict, and
     python3 relays/claims/banking/q0168_own.py             the decisive run
     python3 relays/claims/banking/q0168_own.py --control   the failing control: M7 ranked most first
 Exit 0 when the run computed (its findings are in the decisive lines); with --control, 1 when the card's outcome is lost."""
-import hashlib, itertools, json, re, subprocess, sys
+import hashlib, itertools, json, pathlib, re, sys
 import mpmath as mp
 import sympy as sp
 
@@ -27,7 +27,6 @@ def show(label, got, good):
         ok = False
 
 
-FROZEN = "ccccefbf46ad8fe086d9e4754d38c10ff7ecba5d"
 SHA = {"arith": "103d24b0f08802e218b205f6a22aab58ea76e9c0f61a6f1e4553c2faded8d9b0",
        "bundles": "a46b52abb23b1e9ee20b54148dfaf12af23f1aad6e9632af670a1c705a8fa065",
        "c5": "450313cfb19f2163979ba41ef21285cc295209047c30ea74e941ae7823e60df2",
@@ -40,14 +39,11 @@ SHA = {"arith": "103d24b0f08802e218b205f6a22aab58ea76e9c0f61a6f1e4553c2faded8d9b
        "words": "0d5af95d682b9cb9e8dd167c69ad2f084c2c80e28d9533c224d25ef0e906ca17"}
 
 
-def git(*a):
-    return subprocess.run(["git", *a], capture_output=True, check=True).stdout
-
-
+ROOT = pathlib.Path(__file__).resolve().parents[3]                # the frozen files, at main's ccccefbf4, in this tree
 D = {}
 sha_ok = True
 for f, h in SHA.items():
-    b = git("show", "%s:data/census/row1/%s.json" % (FROZEN, f))
+    b = (ROOT / "data" / "census" / "row1" / ("%s.json" % f)).read_bytes()
     sha_ok &= hashlib.sha256(b).hexdigest() == h
     D[f] = json.loads(b)
 show("the ten frozen files read (A94's twelve less the closed census, which is information only) match their SHA-256", sha_ok, sha_ok)
@@ -304,44 +300,15 @@ for nm in ("D1", "D2", "D3", "D4", "D5", "M1", "M2", "M3", "M4", "M5", "M6", "M7
          % (nm, o["applicable"], o["builtin"], o["rank"], o["n"], o["outcome"], o["rescuing"]), "", True)
 
 # ---------------- the dating ----------------
-HEAD = "150453c4d"
-root = git("rev-list", "--max-parents=0", HEAD).decode().split()
-ncom = int(git("rev-list", "--count", HEAD).decode()); nnm = int(git("rev-list", "--count", "--no-merges", HEAD).decode())
-LEFT = re.compile(r"(?i)(mass|target|data)")
-def kept(p):
-    segs = p.split("/")
-    if any(LEFT.search(s) for s in segs):
-        return False
-    if p.startswith("queue/") or re.match(r"frontier/B201[3-7]", p) or "blind_predictions_" in p:
-        return False
-    if "agy_" in p or "FRAMING_LEDGER" in p or "LOOK_LEDGER" in p or re.search(r"B1637.*received/", p):
-        return False
-    return p.endswith(".py") or p.endswith(".json")
-hits = []
-if len(root) == 1:
-    out = subprocess.run(["git", "grep", "-l", "-E", r"\bm004\b", root[0], "--", "frontier", "scripts"], capture_output=True).stdout
-    hits = [l.split(":", 1)[1] for l in out.decode().split("\n") if l and kept(l.split(":", 1)[1])]
-# the arc proxy: arcs at 150453c4d whose arc_verdict.json claim_one_line names m004, the figure-eight or 4_1; is the arc's
-# directory already in the root (then its first commit adding a file under it is the root)?
-PAT = re.compile(r"(?i)m004|figure[- ]eight|\b4_1\b")
-names = git("ls-tree", "-r", "--name-only", HEAD, "--", "frontier").decode().split("\n")
-arcs = sorted({n.rsplit("/", 1)[0] for n in names if re.fullmatch(r"frontier/[^/]+/arc_verdict\.json", n)})
-arc_hits = []
-for a in arcs:
-    if not kept(a + "/arc_verdict.json"):
-        continue
-    try:
-        cl = json.loads(git("show", "%s:%s/arc_verdict.json" % (HEAD, a))).get("claim_one_line", "")
-    except Exception:
-        continue
-    if isinstance(cl, str) and PAT.search(cl):
-        arc_hits.append(a)
-in_root = [a for a in arc_hits if git("ls-tree", "--name-only", root[0], "--", a + "/").strip()] if len(root) == 1 else []
+# Read from relays/claims/banking/q0168_dating.json, which this seat's q0168_dating.py computes from main's history at
+# 150453c4d with the same rule (the runner's sandbox holds the commit's files, not its history).
+DT = json.loads((ROOT / "relays" / "claims" / "banking" / "q0168_dating.json").read_text())
 show("dating: root of main at 150453c4d, its commits and non-merges; root files (.py, .json under frontier/, scripts/) "
      "with \\bm004\\b; arcs whose claim names m004, and how many of them the root already holds",
-     (root[0][:9] if root else None, ncom, nnm, len(hits), len(arc_hits), len(in_root)),
-     bool(root) and root[0].startswith("517783f2f") and (ncom, nnm) == (4687, 3953))
-deciding_is_root = len(hits) > 0 or len(in_root) > 0
+     (DT["root"][:9] if DT["root"] else None, DT["commits"], DT["non_merges"], DT["m004_files_in_root"], DT["arcs"],
+      DT["arcs_in_root"]),
+     bool(DT["root"]) and DT["root"].startswith("517783f2f") and (DT["commits"], DT["non_merges"]) == (4687, 3953))
+deciding_is_root = DT["m004_files_in_root"] > 0 or DT["arcs_in_root"] > 0
 
 # ---------------- the verdict (A94 section 6) ----------------
 unres = [n for n, o in ORD.items() if o["outcome"] == "unrescued"]

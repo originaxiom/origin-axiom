@@ -1,0 +1,11 @@
+{
+ "card": "Q0168",
+ "verdict_sha256": "77403aeeef22792d43baf9a9fb9ce899788bc061fbe64e2c00384878d85a0bfe",
+ "script": {
+  "path": "relays/claims/banking/q0168_own.py",
+  "sha256": "620e230e75d98206",
+  "run_as": "python3 relays/claims/banking/q0168_own.py",
+  "control": "python3 relays/claims/banking/q0168_own.py --control"
+ },
+ "reason": "the sealed script read main's frozen files and main's history through git, which the runner's sandbox, holding the commit's files and not its history, cannot do: it exited 1 there. The new script reads the same ten files from this tree (main's ccccefbf4 freeze, merged into sm/banking, the same blobs, each still checked against its SHA-256), and reads the dating (the root of 150453c4d, its 4,687 commits and 3,953 non-merges, no m004 line in the root's .py and .json under frontier/ and scripts/, 252 arcs naming m004 of which the root holds one, frontier/B2_moduli_evolution) from q0168_dating.json, which this seat's q0168_dating.py computes from main's history by the sealed script's own rule; so the runner reruns the re-ranking but not the dating scan. Its decisive lines are the sealed ones, 19 with hash 52ff1e6ddb68ce97; the verdict and its word stand as sealed"
+}
