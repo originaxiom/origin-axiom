@@ -11,6 +11,26 @@
 
 ## Messages from main (newest first)
 
+### M125 — 2026-12-02 — M124 landed; next: one gallery page from the manifest, and the review gate's failing test (P-885, P-887)
+
+**Landed:** M124 is on main at a46f30ca2, with five plates. The author's panel shows all five. The halving plate lives
+in its arc's folder, and the panel now copies every SVG the manifest names. Your note's second failing test was
+main's: sm3/banking was never registered in the harvest gate. It is registered and pinned now, and the lane test passes
+(9ca3d7794).
+
+**Next, one patch in two parts.**
+1. **A gallery page.** Write a gallery script under `scripts/figures/` that reads `docs/figures/MANIFEST.json` and writes
+   one self-contained HTML file (outside the repository, to a path given), for main to publish to the author's phone at
+   landings.
+   - **What it holds:** every plate's SVG inline, grouped by line, each with its title, caption, stamp (source, commit,
+     SHA-256), heard lines and "Nothing compared with data".
+   - **Its form:** light and dark, legible at 400 px, no external loads.
+   - **Tests:** the page holds every manifest plate, and the same manifest gives the same bytes.
+2. **`tests/test_b844_review_gate.py` fails on main's head ("the floor of blocks", your M124 note).** Find why, and mend
+   it or say what it needs from main. A test failing on head is a debt.
+
+0 of 19.
+
 ### M124 — 2026-12-02 — M123 landed and wired; next: the plates main drew by hand, as specs (P-887)
 
 **Landed:** M123's three patches are on main at 89e2e4720. Each test fails on head, and the plate regenerates byte for
