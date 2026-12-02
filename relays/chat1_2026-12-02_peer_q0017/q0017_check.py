@@ -59,6 +59,11 @@ PLANTS (--plant T# runs that part alone, exits 1 if caught; --control runs each 
 of (L_tr, L) taken as R; T2 W_R built with C_om^2 in place of C_om; T3 B_2(u) = u^2 + 1/6 (the -u dropped); T4 the
 card's x^3 coefficient 24.
 
+RUN 2 (2026-12-02). Run 1 printed T2's Pauli identity False: the off-diagonal entries came out as sqrt(21/2 + 9
+sqrt(5)/2), which is sqrt(3) phi^2, and sympy's simplify did not denest the difference to 0 (a code fault, shown by the
+post hoc q0017_posthoc_t2.py). Run 2 compares each entry by its square and its sign (t > 0, so o^2 = t^2 and o > 0
+give o = t exactly). Nothing else changed; the condition is as written.
+
 NOT CHECKED HERE: the character-defect vanishing on G_3, G_4 and V_new ~ rho (x) V_new; k >= 5; Level-30 bundles with
 other W; the mirror-lock theorem and I_6 = 11/90; the norm split 0:0:4/5:1/5 (its four parts are not defined in the
 visible text); the 2D Hessians beyond the two second x-derivatives; the card's control and seals.
@@ -450,8 +455,10 @@ def t2(plant=None):
             K = sp.I * (WL - WR)
             basis = [ep, em]
             A = sp.Matrix(2, 2, lambda a, b: sp.simplify((basis[a].T * K * basis[b])[0]))
-            target = sp.sqrt(3) * sp.expand(phi ** 2) * sp.Matrix([[0, -sp.I], [sp.I, 0]])
-            pauli = sp.simplify(A - target) == sp.zeros(2, 2)
+            t = sp.sqrt(3) * sp.expand(phi ** 2)                     # sqrt(3) phi^2 sigma_y = [[0, -i t], [i t, 0]]
+            offs = [sp.simplify(A[1, 0] / sp.I), sp.simplify(A[0, 1] / (-sp.I))]
+            pauli = sp.simplify(A[0, 0]) == 0 and sp.simplify(A[1, 1]) == 0 and \
+                all(sp.simplify(sp.expand(o ** 2 - t ** 2)) == 0 and sp.N(o, 50) > 0 for o in offs)
             out.update({"tau-invariant": inv_ok, "e_-4 = e_-5": gauge, "Pauli": pauli})
             ok = ok and gauge and pauli
         else:

@@ -1,0 +1,4 @@
+reading: column action, basis (e_+, e_-): A = [[0, -I*sqrt(9*sqrt(5)/2 + 21/2)], [I*sqrt(9*sqrt(5)/2 + 21/2), 0]]; A = +target False, A = -target False; e_-4 = e_-5 True
+reading: column action, basis (e_-, e_+): A = [[0, I*sqrt(9*sqrt(5)/2 + 21/2)], [-I*sqrt(9*sqrt(5)/2 + 21/2), 0]]; A = +target False, A = -target False; e_-4 = e_-5 True
+reading: transposed action, basis (e_+, e_-): A = [[0, I*sqrt(9*sqrt(5)/2 + 21/2)], [-I*sqrt(9*sqrt(5)/2 + 21/2), 0]]; A = +target False, A = -target False; e_-4 = e_-5 True
+reading: transposed action, basis (e_-, e_+): A = [[0, -I*sqrt(9*sqrt(5)/2 + 21/2)], [I*sqrt(9*sqrt(5)/2 + 21/2), 0]]; A = +target False, A = -target False; e_-4 = e_-5 True
