@@ -426,10 +426,11 @@ mp.mp.dps = 30
 v4 = I46(Phi(Fs, mp.mpc(mp.mpf(1) / 2, ys4)))[0]; v6 = I46(Phi(Fs, mp.mpc(0, ys6)))[1]
 yy = [mp.diff(lambda yv: I46(Phi(Fs, mp.mpc(mp.mpf(1) / 2, yv)))[0], ys4, 2), mp.diff(lambda yv: I46(Phi(Fs, mp.mpc(0, yv)))[1], ys6, 2)]
 min_ok = abs(v4 - mp.mpf("0.1719481244")) < mp.mpf(10) ** -10 and abs(v6 - mp.mpf("0.0304118994")) < mp.mpf(10) ** -10 and yy[0] > 0 and yy[1] > 0
-print("B3 golden projection: gold_frac(omega_+) %s with ||Phi(omega_+)||^2 %s; I_6^gold %s; azimuths %s; I_6^gold at i y_odd* %s;"
-      " max of I_6 on E_{phi^2}'s circle %s against 11/90"
-      % (mp.nstr(g_om[1], 5), mp.nstr(g_om[0], 12), {k: mp.nstr(v[2], 20) for k, v in gn.items()}, {k: mp.nstr(v[3], 12) for k, v in gn.items()},
-         mp.nstr(g_odd[2], 15), mp.nstr(cmax, 45)))
+if isinstance(ep, sp.MatrixBase) and isinstance(em, sp.MatrixBase):
+    print("B3 golden projection: gold_frac(omega_+) %s with ||Phi(omega_+)||^2 %s; I_6^gold %s; azimuths %s; I_6^gold at i y_odd* %s;"
+          " max of I_6 on E_{phi^2}'s circle %s against 11/90"
+          % (mp.nstr(g_om[1], 5), mp.nstr(g_om[0], 12), {k: mp.nstr(v[2], 20) for k, v in gn.items()}, {k: mp.nstr(v[3], 12) for k, v in gn.items()},
+             mp.nstr(g_odd[2], 15), mp.nstr(cmax, 45)))
 print("B3 full-6D minima: I4_Siegel(1/2 + i y*) %s, I6_Siegel(i y*) %s, I_yy %s" % (mp.nstr(v4, 12), mp.nstr(v6, 12), [mp.nstr(x, 6) for x in yy]))
 ok["B3"] = ok["B3"] and gold_ok and min_ok
 mp.mp.dps = 45
