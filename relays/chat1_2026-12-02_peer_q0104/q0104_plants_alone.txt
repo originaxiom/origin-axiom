@@ -1,0 +1,9 @@
+DECISIVE: U1 |G_3| = 216, C and sigma in it True, rho well defined True, |ker rho| = 72; 270 subgroups in 45 classes; index-6 classes over <C>: 1; categories {"a'": 10, 'a': 4, 'c': 31}; H <= ker rho iff (a') and [<C>, M_6] iff (a), class by class: False; strict (b): 0: False
+plant U1 alone, its check holds: False
+U1 exit 1
+DECISIVE: U2 O_27 is a; 190 orbits mod 81: False
+plant U2 alone, its check holds: False
+U2 exit 1
+DECISIVE: U3 {125: {'|C_N|': 120, 'F(seed)': 0, 'quotient': 6, 'M_ab': 0.5}, 625: {'|C_N|': 3000, 'F(seed)': 0, 'quotient': 6, 'M_ab': 0.5, 'minpoly divides': False, 'minpoly degree': 10}, 343: {'|C_N|': 1176, 'F(seed)': 0, 'quotient': 6, 'M_ab': 0.5}, 'series': True}: False
+plant U3 alone, its check holds: False
+U3 exit 1
