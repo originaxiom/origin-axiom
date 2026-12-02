@@ -1,0 +1,21 @@
+DECISIVE: H1 X(30): 288 cusps; M's order in PSL(2, Z/30) 6; orbit sizes [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]; k with fixed cusps {6: 288, 12: 288, 18: 288, 24: 288, 30: 288, 36: 288, 42: 288, 48: 288, 54: 288}: False
+DECISIVE: H2 elliptic lifts of M^k by level {2: [1, 2, 3], 3: [1, 2], 5: [5], 6: [6], 10: [15], 15: [20], 30: [60]} (orders {2: 3, 3: 2, 5: 5, 6: 6, 10: 15, 15: 20, 30: 60}); tr M^k mod 5 [2, 3]; mod 6 hits at [2, 3, 4]: False
+DECISIVE: H3 traces of the 2046 positive words: 2 for 20, >= 3 for 2026, other 0; the three fixed triples [True, False, True]; length <= 4: finite 26, positive-dimensional ['LLL', 'LLLL', 'RR', 'RRRR']; real fixed points with X, Y, Z > 2 among the eight: unsolved: False
+DECISIVE: H5 h(D) = 1 for D in [-200, -3]: [-163, -67, -43, -19, -11, -8, -7, -4, -3]; heights 0.866025 to 6.383573; j's distance from integers 1.6e-30; Fricke heights 8 (top 5.477226); apexes 1.118034, 6.928203: False
+  (information) |j|^2's Hessian at rho: 1.2e-117, 0.0e+00, 6.2e-117
+DECISIVE: H6 S-invariance (relative) {'V_eta': '2e-31', 'E2': '8e-02', 'E3': '3e-31', '|j|^2': '4e-31'}; minimum at rho {'V_eta': True, 'E2': True, 'E3': True, '|j|^2': True}; Hessian determinant at i {'V_eta': '-9.68e-02', 'E2': '-6.79e+01', 'E3': '-2.57e+02', '|j|^2': '-2.94e+16'}; d/dy > 0 on the grid True: False
+DECISIVE: H7 S-invariance 2.1e-01; columns matching the card's y*(1) and y*(6) with a decreasing ladder: []: False
+  (information) x = 0.0: y*(m) = 6.3995204, 0.3490642, 0.4487185, 0.5230648, 0.5801722, 0.6250656
+  (information) x = 0.5: y*(m) = 6.3995204, 4.3559621, 0.6956151, 0.7012282, 0.7066740, 0.7119365
+DECISIVE: H8 Mayer at s = 1: leading - 1 nan, second + 0.3036630029 nan, slope + pi^2/(6 ln 2) 1.0e+24; Farey r(0) - 2 2.4e-59, r(1/2) - 1.365112277 2.8e-01, decreasing False: False
+  (information) r(s) at s = 0, 1/4, 1/2, 3/4: 2.0, 1.81271487611, 1.64566902033, 1.49698663202
+DECISIVE: H4 at rho: L_2 - 2.786475 1.4e-07, L_max - 0.692080 1.0e+00, L~_2 - 0.992609 7.4e-08, A - 6 -3.0e+00; A(i) - 4 sqrt 2 -2.8e+00; the columns x = 0, 1/2 monotone and above the limits: False: False
+  (information) x = 0.0, A: gap to the limit at y = 4 -1.419e+00, at y = 8 -1.236e+00, ratio 0.871
+  (information) x = 0.0, L2: gap to the limit at y = 4 7.511e-01, at y = 8 4.742e-01, ratio 0.631
+  (information) x = 0.0, Lmax: gap to the limit at y = 4 1.615e+00, at y = 8 1.177e+00, ratio 0.729
+  (information) x = 0.5, A: gap to the limit at y = 4 -1.895e+00, at y = 8 -1.969e+00, ratio 1.039
+  (information) x = 0.5, L2: gap to the limit at y = 4 8.538e-02, at y = 8 2.637e-02, ratio 0.309
+  (information) x = 0.5, Lmax: gap to the limit at y = 4 1.499e+00, at y = 8 1.549e+00, ratio 1.033
+  (information) L~_2 at i minus at rho: 0.004703
+DECISIVE: VERDICT: the card holds where this seat checks it (H1-H8): False; {'H1': False, 'H2': False, 'H3': False, 'H4': False, 'H5': False, 'H6': False, 'H7': False, 'H8': False}
+plants ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H8'] caught: True
