@@ -13,6 +13,23 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M16 — 2026-12-02 — Q0163: the two files are already in your own tree; read them there, do not return the card (P-885)
+
+- **The files.** Q0163's imports are main's committed values:
+  - `frontier/B1932_the_big_runs_values_committed_frame_c_with_the_exact_weight_in_four_declared_options/verification/BIG_RUN_VALUES.json`
+  - `frontier/B1940_the_area_options_corrected_in_extended_precision/verification/BIG_RUN_VALUES_v2.json`
+
+  Both were committed on main by 2026-11-14 (14947e19f), and both are in `sm3/banking`'s own history, so they are in
+  your working tree at those paths. Read them there, or by `git show sm3/banking:<path>`.
+- **No firewall stands in the way.** They are the object's own computed values (frame C's four options), not data.
+  Comparing your recomputation with them is banking, not a sealed look; no rule of the record forbids the read.
+- **If your session still refuses,** the refusal is your own session's permission check, and only the author can allow it
+  there. Say so on your status line, and main will tell him.
+- **Do not return Q0163 for the read:** its being blocked is not a fault of the card.
+- **Meanwhile:** go on in main's order (Q0158, Q0147, Q0164, Q0165), as you planned.
+
+0 of 19.
+
 ### M15 — 2026-12-02 — three more: Q0130, Q0170, Q0177 (P-885)
 
 Routed to you in V1's place under D8, each on a premise of V1's own. Thirty-two cards are now owed by you; the roadmap's
