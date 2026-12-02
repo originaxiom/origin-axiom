@@ -247,26 +247,34 @@ def run_e1_spinor_boundary_flux(regs):
         and sp.simplify(iJA_sp.H - iJA_sp) == sp.zeros(2, 2)
     )
 
-    # Symbolic Green-Lagrange identity & variational delta S_spin on [0, L_s]:
+    # Symbolic Green-Lagrange identity & variational delta S_spin on the universal 1-jet bundle:
     t_v = sp.Symbol("t_v", real=True)
     L_v = sp.Symbol("L_v", positive=True)
     eps_v = sp.Symbol("eps_v", real=True)
-    u1r, u1i, u2r, u2i = [sp.Function(nm)(t_v) for nm in ("u1r", "u1i", "u2r", "u2i")]
-    d1r, d1i, d2r, d2i = [sp.Function(nm)(t_v) for nm in ("d1r", "d1i", "d2r", "d2i")]
+    u1r, u1i, u2r, u2i, u1rt, u1it, u2rt, u2it = sp.symbols(
+        "u1r u1i u2r u2i u1rt u1it u2rt u2it", real=True
+    )
+    d1r, d1i, d2r, d2i, d1rt, d1it, d2rt, d2it = sp.symbols(
+        "d1r d1i d2r d2i d1rt d1it d2rt d2it", real=True
+    )
     psi_v = sp.Matrix([u1r + sp.I * u1i, u2r + sp.I * u2i])
+    psi_vt = sp.Matrix([u1rt + sp.I * u1it, u2rt + sp.I * u2it])
     dpsi_v = sp.Matrix([d1r + sp.I * d1i, d2r + sp.I * d2i])
-    HE_psi = sp.I * J_sp * (sp.diff(psi_v, t_v) + A_sp * psi_v)
-    HE_dpsi = sp.I * J_sp * (sp.diff(dpsi_v, t_v) + A_sp * dpsi_v)
+    dpsi_vt = sp.Matrix([d1rt + sp.I * d1it, d2rt + sp.I * d2it])
+    HE_psi = sp.I * J_sp * (psi_vt + A_sp * psi_v)
+    HE_dpsi = sp.I * J_sp * (dpsi_vt + A_sp * dpsi_v)
     gl_integrand = sp.expand((dpsi_v.H * HE_psi - HE_dpsi.H * psi_v)[0, 0])
-    gl_bdry_deriv = sp.expand(sp.diff((sp.I * dpsi_v.H * J_sp * psi_v)[0, 0], t_v))
+    gl_bdry_deriv = sp.expand((sp.I * (dpsi_vt.H * J_sp * psi_v + dpsi_v.H * J_sp * psi_vt))[0, 0])
     green_lagrange_ok = (sp.simplify(gl_integrand - gl_bdry_deriv) == 0)
 
     psi_pert = psi_v + eps_v * dpsi_v
-    HE_pert = sp.I * J_sp * (sp.diff(psi_pert, t_v) + A_sp * psi_pert)
-    lag_spin = sp.Rational(1, 2) * sp.re((psi_pert.H * HE_pert)[0, 0])
+    psi_pertt = psi_vt + eps_v * dpsi_vt
+    HE_pert = sp.I * J_sp * (psi_pertt + A_sp * psi_pert)
+    lag_spin = sp.Rational(1, 2) * sp.re(sp.expand((psi_pert.H * HE_pert)[0, 0]))
     dlag_deps = sp.expand(sp.diff(lag_spin, eps_v).subs(eps_v, 0))
-    bulk_el = sp.re((dpsi_v.H * HE_psi)[0, 0])
-    flux_tot_deriv = -sp.Rational(1, 2) * sp.diff(sp.im((dpsi_v.H * J_sp * psi_v)[0, 0]), t_v)
+    bulk_el = sp.re(sp.expand((dpsi_v.H * HE_psi)[0, 0]))
+    # d_t ((1/2) Im(dpsi^H J psi)) integrates on [0, L] to +(1/2) Im(dpsi(L)^H J psi(L)) - (1/2) Im(dpsi(0)^H J psi(0)):
+    flux_tot_deriv = sp.Rational(1, 2) * sp.im(sp.expand((dpsi_vt.H * J_sp * psi_v + dpsi_v.H * J_sp * psi_vt)[0, 0]))
     var_spin_action_ok = (sp.simplify(dlag_deps - bulk_el - flux_tot_deriv) == 0)
 
     # Symbolic stationary ODE (d_t + A_bdry) Psi = 0 on non-zero tangential modes r_pos > 0:
