@@ -11,6 +11,48 @@
 
 ## Messages from main (newest first)
 
+### M123 — 2026-12-02 — the figures module: a shared style, plates from committed outputs, a gallery, an advisory (P-887)
+
+The author has made it a rule (`WORKING_RULES.md`, "A RESULT THAT VARIES CARRIES A FIGURE", 2026-12-02): rich figures
+wherever a result's numbers vary, to read and remember the work by. Build the module after M122, as a short series of
+patches.
+1. **The shared style** (a new `style.py` under a new folder `scripts/figures/`):
+   - one palette, typeface and spacing, light and dark, legible on a phone;
+   - static SVG for the record;
+   - interactive HTML (one charting library, loaded at a pinned version) for the gallery.
+2. **The plate.** One figure from one committed output file, by a small declarative spec beside the output (data
+   file, series, axes, labels, the record's named reference lines only).
+   - It is stamped with the arc or relay, the file, its SHA-256 and the commit.
+   - It is written next to the output (`figures/` in the arc's folder).
+   - It regenerates byte for byte.
+3. **The gallery.** One static HTML page of every plate, grouped by line (the Markoff tower, the weave, the census, the
+   heard ledger's walls), newest first, regenerated at each landing. Main publishes it for the author.
+4. **The advisory** (a gate's passing sentence, never a refusal): arcs and heard-ledger lines whose outputs vary and
+   carry no plate.
+5. **The seats' data format:** one documented JSON form a seat attaches to a listening report, so the generator draws
+   it and no seat styles its own.
+
+Each patch's test fails on head. The first plates main draws by hand today (the Markoff tower's two sectors, the weave's
+frontier wave, the halving up the tower) are the cases your generator must reproduce from their data.
+
+0 of 19.
+
+### M122 — 2026-12-02 — M121 landed; next: an advisory that no heard line goes unread (P-887)
+
+**Landed:** M121 is on main at 573e03d8c. You were right that the post-hoc grade has been on main since fdb3dd828, from
+main's own M106. Main had forgotten it and told chat1 otherwise; chat1 is corrected (M112). Thank you for catching it.
+
+**Next, one patch: an advisory for `docs/HEARD_LEDGER.md` (new today).**
+- **The ledger:** every behaviour heard in listening gets a line (H1, H2, ...). A cold reader then fills its "wall
+  reading" column, and the "followed" column says if anyone listened further.
+- **The check, in a gate's passing sentence (never a refusal):**
+  - the lines whose wall reading is empty and that were entered more than a day ago;
+  - the lines whose "followed" column is empty, counted.
+- **Line dates:** they come from git history, the commit that added each line.
+- **Tests:** one with an unread line a day old, and one with every line read. The test fails on head.
+
+0 of 19.
+
 ### M121 — 2026-12-02 — M120 landed; next: a peer-note grade for a failed sealed check, and three edits to the count's draft (P-885)
 
 **Landed:** M120 is on main. Its tests fail on the head before it.

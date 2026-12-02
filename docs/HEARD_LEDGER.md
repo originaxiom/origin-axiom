@@ -127,6 +127,9 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 ## What has not been heard yet (named so it is not forgotten)
 
 - **The rest of each orbit in main's census.** About 4,000 orbits at mod 27, 81 and 243 were asked one yes/no question
-  (does the halving hold). Their spectra, decay and structure beyond it are unheard.
+  (does the halving hold). Partly heard before: B1987 heard the two undamped modes on every orbit at mod 27, 81, 125
+  and 343; B2001 the charge sectors' slowest modes on every leaf; B2015 the full spectrum of the largest orbit only.
+  Unheard: each orbit's spectrum beyond those modes, and at 243 beyond the halving. [Narrowed 2026-12-02 after reading
+  B1987, B2001 and B2015.]
 - **The 666 orbits too large for the census** (63 at mod 81, 603 at 243), apart from the 27 read later.
 - **Every voice above whose "followed" column is empty.**
