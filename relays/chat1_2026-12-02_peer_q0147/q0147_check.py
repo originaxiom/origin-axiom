@@ -49,6 +49,12 @@ Information: the Wronskians (1), the Laurent constant of wp and the residual of 
 PRIOR, by hand: P1 likely (the card's traces satisfy the Markoff relation as printed); P2 and P3 uncertain (they rest on
 readings of Psi, K_L's pattern and the order of the product M_A M_B); P4 holds as an identity for 3 x 3 hermitian pairs.
 
+RUN 2 (after run 1, before its run): run 1 integrated Lame's equation with mpmath's odefun and was stopped by this seat
+after about 15 minutes, having printed only the two information lines, as too slow for main's 30-minute limit. Run 2
+integrates by Taylor series in steps: wp's coefficients at each centre from wp'' = 6 wp^2 - g2/2 (wp and wp' from theta
+functions), the solutions' from the equation, order 80, each step within 0.3 of the distance to the nearest pole.
+Nothing else changes; the condition stands as written.
+
 PLANTS (--control: all at once; --plant P#: one alone; exit 1 if caught): P1 c_star + 1e-6 used as c_star; P2 the
 invariant form replaced by a non-invariant one (H + 0.01 I); P3 K_L's k12 sign flipped; P4 the discriminant of H_1
 halved.
@@ -92,13 +98,61 @@ def wp(z):
     return -mp.pi ** 2 * (t2 * t0 - t1 ** 2) / t0 ** 2 - mp.pi ** 2 * E2 / 3
 
 
+def wp1(z):
+    t = [mp.jtheta(1, mp.pi * z, Q0, d) for d in range(4)]
+    return -mp.pi ** 3 * (t[3] * t[0] ** 2 - 3 * t[2] * t[1] * t[0] + 2 * t[1] ** 3) / t[0] ** 3
+
+
+_E = [None]
+
+
+def g2():
+    if _E[0] is None:
+        e1, e2, e3 = wp(mp.mpf(1) / 2), wp(TAU / 2), wp((1 + TAU) / 2)
+        _E[0] = -4 * (e1 * e2 + e2 * e3 + e3 * e1)
+    return _E[0]
+
+
+def pole_distance(z):
+    n = int(mp.nint(mp.im(z) / mp.im(TAU)))
+    best = mp.inf
+    for nn in (n - 1, n, n + 1):
+        for m in range(int(mp.floor(mp.re(z))) - 1, int(mp.floor(mp.re(z))) + 3):
+            best = min(best, abs(z - (m + nn * TAU)))
+    return best
+
+
+def step(c, a, h, Y, N=80):
+    """the solutions (y, y') of two columns, from a to a + h by Taylor series"""
+    p = [wp(a), wp1(a)]
+    G = g2()
+    for n in range(N - 1):
+        conv = mp.fsum(p[k] * p[n - k] for k in range(n + 1))
+        p.append((6 * conv - (G / 2 if n == 0 else 0)) / ((n + 2) * (n + 1)))
+    qk = [pk / 4 for pk in p]
+    qk[0] += c
+    out = mp.matrix(2, 2)
+    for col in range(2):
+        y = [Y[0, col], Y[1, col]]
+        for n in range(N - 1):
+            y.append(-mp.fsum(qk[k] * y[n - k] for k in range(n + 1)) / ((n + 2) * (n + 1)))
+        out[0, col] = mp.fsum(y[n] * h ** n for n in range(N + 1))
+        out[1, col] = mp.fsum(n * y[n] * h ** (n - 1) for n in range(1, N + 1))
+    return out
+
+
 def transport(c, z1, z0=Z0):
     """the fundamental matrix [[y1, y2], [y1', y2']] at z1, from the identity at z0, along the straight path"""
-    om = z1 - z0
-    f = lambda t, Y: [om * Y[1], -om * (wp(z0 + om * t) / 4 + c) * Y[0],
-                      om * Y[3], -om * (wp(z0 + om * t) / 4 + c) * Y[2]]
-    Y = mp.odefun(f, 0, [mp.mpf(1), mp.mpf(0), mp.mpf(0), mp.mpf(1)])(1)
-    return mp.matrix([[Y[0], Y[2]], [Y[1], Y[3]]])
+    Y = mp.eye(2)
+    a = z0
+    while abs(z1 - a) > mp.mpf(10) ** (-mp.mp.dps + 5):
+        hmax = mp.mpf("0.3") * pole_distance(a)
+        h = z1 - a
+        if abs(h) > hmax:
+            h = h / abs(h) * hmax
+        Y = step(c, a, h, Y)
+        a = a + h
+    return Y
 
 
 def monodromy(c):

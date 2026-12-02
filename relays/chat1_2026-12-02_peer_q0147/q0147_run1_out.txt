@@ -1,0 +1,2 @@
+  (information) wp(z) - 1/z^2 at z = 1e-8: 1.78e-15
+  (information) wp'^2 - (4 wp^3 - g2 wp - g3) at 0.3 + 0.7i: 1.56e-28
