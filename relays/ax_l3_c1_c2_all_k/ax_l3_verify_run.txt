@@ -1,0 +1,110 @@
+EXPECTATIONS.md pre-registered check: 11975 bytes, sha256=e139ca72f01459d07693050776ebc012803306662562cd66780d53d254369581 (matches committed f5a6c1994)
+
+=== PART 1: L1 — PROPOSITION C1 & EXHAUSTIVE v3=0 DICHOTOMY AT MOD 729 ===
+C1 & v3=0 dichotomy results [10.9s]:
+  (1,1,1) mod 3:  |O|=16, |G|=18432, ab=[2, 3], rho_factors=True, |psi(S)|=6
+  (4,4,4) mod 9:  |O|=128, |G|=2038431744, ab=[2, 3], rho_factors=True, |psi(S)|=6
+  (4,4,4) mod 27: |O|=1152, |G|=46632779941092192681984, ab=[2, 3], rho_factors=True, |psi(S)|=6
+  (5,5,5) mod 9:  |O|=4, |G|=12, ab=[3], rho_factors=False, |psi(S)|=6
+  mod 729 spot-checks:
+    (1,1,1)   mod 729: |O|=16, rho=True, |psi(S)|=6
+    (244,244,244) r=5: |O|=128, rho=True, |psi(S)|=6
+    (82,82,82)    r=4: |O|=1152, rho=True, |psi(S)|=6
+    (245,245,245) r=5: |O|=4, rho=False
+    (83,83,83)    r=4: |O|=36, rho=False
+  mod 729 exhaustive 486 v3=0 diagonal seeds:
+    - x0 == 2 mod 3 (243 seeds): all A_x^729 == I_2: True, explicit traj fixed=243/243 -> rho_729 factors on 0 / 243
+    - x0 == 1 mod 3 (243 seeds): rho_729 factors on 243 / 243, explicit s_*=g0^-1(C*sigma)^729 g0 fixes p0 on 243 / 243 -> |psi_729(S)|=6 on 243 / 243
+    => Total v3=0 seeds where rho_729 factors: 243 / 486 (LITERAL L1/C1 REFUTED ON x0 == 1 mod 3!)
+    => Total v3=0 seeds with BOTH rho_729 factoring AND |psi_729(S)| == 3: 0 / 486
+mod 729 multiples-of-3 diagonal sweep [15.0s]:
+  v3 in {1,2}: 216 diagonal points across 72 (a) orbits (v3=1 count=54, v3=2 count=18)
+  v3 >= 3: 27 diagonal points across 14 orbits -> 0 factor rho_729 (sizes: [(1, 1), (8, 13)])
+
+=== PART 2: L2 & L3 — PARALLEL GAP VERIFICATION OF ALL 72 MOD-729 (a) ORBITS ===
+  [01/72] seed=(9, 9, 9) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [02/72] seed=(18, 18, 18) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [03/72] seed=(36, 36, 36) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [04/72] seed=(45, 45, 45) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [05/72] seed=(63, 63, 63) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [06/72] seed=(72, 72, 72) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [07/72] seed=(90, 90, 90) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [08/72] seed=(99, 99, 99) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [09/72] seed=(117, 117, 117) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [10/72] seed=(126, 126, 126) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [11/72] seed=(144, 144, 144) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [12/72] seed=(153, 153, 153) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [13/72] seed=(171, 171, 171) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [14/72] seed=(180, 180, 180) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [15/72] seed=(198, 198, 198) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [16/72] seed=(207, 207, 207) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [17/72] seed=(225, 225, 225) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [18/72] seed=(234, 234, 234) (|O|=648, v3=2): rho=True, |G|=1944, |S|=3, |K_psi|=1, |O/K_psi|=648, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [19/72] seed=(3, 3, 3) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [20/72] seed=(6, 6, 6) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [21/72] seed=(12, 12, 12) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [22/72] seed=(15, 15, 15) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [23/72] seed=(21, 21, 21) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [24/72] seed=(24, 24, 24) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [25/72] seed=(30, 30, 30) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [26/72] seed=(33, 33, 33) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [27/72] seed=(39, 39, 39) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [28/72] seed=(42, 42, 42) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [29/72] seed=(48, 48, 48) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [30/72] seed=(51, 51, 51) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [31/72] seed=(57, 57, 57) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [32/72] seed=(60, 60, 60) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [33/72] seed=(66, 66, 66) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [34/72] seed=(69, 69, 69) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [35/72] seed=(75, 75, 75) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [36/72] seed=(78, 78, 78) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [37/72] seed=(84, 84, 84) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [38/72] seed=(87, 87, 87) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [39/72] seed=(93, 93, 93) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [40/72] seed=(96, 96, 96) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [41/72] seed=(102, 102, 102) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [42/72] seed=(105, 105, 105) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [43/72] seed=(111, 111, 111) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [44/72] seed=(114, 114, 114) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [45/72] seed=(120, 120, 120) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [46/72] seed=(123, 123, 123) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [47/72] seed=(129, 129, 129) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [48/72] seed=(132, 132, 132) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [49/72] seed=(138, 138, 138) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [50/72] seed=(141, 141, 141) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [51/72] seed=(147, 147, 147) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [52/72] seed=(150, 150, 150) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [53/72] seed=(156, 156, 156) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [54/72] seed=(159, 159, 159) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [55/72] seed=(165, 165, 165) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [56/72] seed=(168, 168, 168) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [57/72] seed=(174, 174, 174) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [58/72] seed=(177, 177, 177) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [59/72] seed=(183, 183, 183) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [60/72] seed=(186, 186, 186) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [61/72] seed=(192, 192, 192) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [62/72] seed=(195, 195, 195) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [63/72] seed=(201, 201, 201) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [64/72] seed=(204, 204, 204) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [65/72] seed=(210, 210, 210) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [66/72] seed=(213, 213, 213) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [67/72] seed=(219, 219, 219) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [68/72] seed=(222, 222, 222) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [69/72] seed=(228, 228, 228) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [70/72] seed=(231, 231, 231) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [71/72] seed=(237, 237, 237) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=3888, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+  [72/72] seed=(240, 240, 240) (|O|=52488, v3=1): rho=True, |G|=114791256, |S|=2187, |K_psi|=729, |O/K_psi|=5184, |Fix_C(O/K_psi)|=3 [1, 1, 1], fib27_moved=0
+mod 729 all-72 (a)-orbit summary [150.4s]:
+  v3=1 (52,488 pts): 54 orbits, all rho_factors=True, all |Fix_C(O/K_psi)|==3: True, all fib27_moved==0: True, (|G|,|S|,|K_psi|,|O/K_psi|) distribution={(114791256, 2187, 729, 3888): 27, (114791256, 2187, 729, 5184): 27}
+  v3=2 (648 pts):    18 orbits, all rho_factors=True, all |Fix_C(O/K_psi)|==3: True, all fib27_moved==0: True, (|G|,|S|,|K_psi|,|O/K_psi|) distribution={(1944, 3, 1, 648): 18}
+mod 243 (3,3,3) fib27_moved check: {'Kpsi_order': 3, 'fib27_size': 27, 'fib27_moved_points': 0}
+
+=== PART 3: L4 — MARKOFF ORBIT (3, 3, 3) AT MOD 2,187 (|O| = 472,392) ===
+mod 2187 (3,3,3) EXACT BURNSIDE-MACKEY RESULT [enum=8.07s, gap=140.96s]:
+  rho_factors = True
+  |G_2187| = 251048476872, |S_2187| = 531441, |K_psi| = 177147
+  total K_psi-orbits |O_2187 / K_psi| = 5184
+  fib27_moved_points (Lemma C2.3 check) = 0 / 27
+  C-fixed K_psi-orbits |Fix_C(O_2187 / K_psi)| = 3 (sizes: [1, 1, 1])
+  => sum_{chi in Irr(G_2187)} (m(chi) - m'(chi))^2 = 6
+  => B2009's six exceptions are the ONLY exceptions at mod 2187: True

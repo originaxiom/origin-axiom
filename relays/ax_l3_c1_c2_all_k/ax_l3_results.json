@@ -1,0 +1,3363 @@
+{
+  "expectations_bytes": 11975,
+  "expectations_sha256": "e139ca72f01459d07693050776ebc012803306662562cd66780d53d254369581",
+  "c1_and_v0_dichotomy": {
+    "cs_lin_cube_is_identity_mod3": true,
+    "m6_444_mod9_point": [
+      4,
+      1,
+      7
+    ],
+    "m6_444_tangent_vector": [
+      1,
+      0,
+      2
+    ],
+    "spans_tangent_plane_at_111": true,
+    "mod3_111": {
+      "seed": [
+        1,
+        1,
+        1
+      ],
+      "modulus": 3,
+      "orbit_size": 16,
+      "G_order": "18432",
+      "S_order": "1152",
+      "abelian_invariants": [
+        2,
+        3
+      ],
+      "rho_factors": true,
+      "phase_defect_order": 1,
+      "psi_S_order": 6
+    },
+    "mod9_444": {
+      "seed": [
+        4,
+        4,
+        4
+      ],
+      "modulus": 9,
+      "orbit_size": 128,
+      "G_order": "2038431744",
+      "S_order": "15925248",
+      "abelian_invariants": [
+        2,
+        3
+      ],
+      "rho_factors": true,
+      "phase_defect_order": 1,
+      "psi_S_order": 6
+    },
+    "mod27_444": {
+      "seed": [
+        4,
+        4,
+        4
+      ],
+      "modulus": 27,
+      "orbit_size": 1152,
+      "G_order": "46632779941092192681984",
+      "S_order": "40479843698864750592",
+      "abelian_invariants": [
+        2,
+        3
+      ],
+      "rho_factors": true,
+      "phase_defect_order": 1,
+      "psi_S_order": 6
+    },
+    "mod9_555": {
+      "seed": [
+        5,
+        5,
+        5
+      ],
+      "modulus": 9,
+      "orbit_size": 4,
+      "G_order": "12",
+      "S_order": "3",
+      "abelian_invariants": [
+        3
+      ],
+      "rho_factors": false,
+      "phase_defect_order": 2,
+      "psi_S_order": 6
+    },
+    "mod729_spot_checks": {
+      "111": {
+        "seed": [
+          1,
+          1,
+          1
+        ],
+        "modulus": 729,
+        "orbit_size": 16,
+        "G_order": "18432",
+        "S_order": "1152",
+        "abelian_invariants": [
+          2,
+          3
+        ],
+        "rho_factors": true,
+        "phase_defect_order": 1,
+        "psi_S_order": 6
+      },
+      "244_r5": {
+        "seed": [
+          244,
+          244,
+          244
+        ],
+        "modulus": 729,
+        "orbit_size": 128,
+        "G_order": "2038431744",
+        "S_order": "15925248",
+        "abelian_invariants": [
+          2,
+          3
+        ],
+        "rho_factors": true,
+        "phase_defect_order": 1,
+        "psi_S_order": 6
+      },
+      "82_r4": {
+        "seed": [
+          82,
+          82,
+          82
+        ],
+        "modulus": 729,
+        "orbit_size": 1152,
+        "G_order": "7107572007482425344",
+        "S_order": "6169767367606272",
+        "abelian_invariants": [
+          2,
+          3
+        ],
+        "rho_factors": true,
+        "phase_defect_order": 1,
+        "psi_S_order": 6
+      },
+      "245_r5_x2": {
+        "seed": [
+          245,
+          245,
+          245
+        ],
+        "modulus": 729,
+        "orbit_size": 4,
+        "G_order": "12",
+        "S_order": "3",
+        "abelian_invariants": [
+          3
+        ],
+        "rho_factors": false,
+        "phase_defect_order": 2,
+        "psi_S_order": 6
+      },
+      "83_r4_x2": {
+        "seed": [
+          83,
+          83,
+          83
+        ],
+        "modulus": 729,
+        "orbit_size": 36,
+        "G_order": "324",
+        "S_order": "9",
+        "abelian_invariants": [
+          3
+        ],
+        "rho_factors": false,
+        "phase_defect_order": 2,
+        "psi_S_order": 6
+      }
+    },
+    "mod729_x2_count": 243,
+    "mod729_x2_all_Ax729_eq_I2": true,
+    "mod729_x2_explicit_traj_id_count": 243,
+    "mod729_x2_rho_factoring_count": 0,
+    "mod729_x1_count": 243,
+    "mod729_x1_rho_factoring_count": 243,
+    "mod729_x1_g0_first_coord_mod3_eq_2_count": 243,
+    "mod729_x1_s_star_fixes_p0_count": 243,
+    "mod729_x1_psi_eq_6_count": 243,
+    "mod729_total_v0_seeds": 486,
+    "mod729_v0_rho_factoring_seeds": 243,
+    "mod729_v0_rho_factoring_and_psi3_seeds": 0
+  },
+  "mod729_v3plus_diagonal_points": 27,
+  "mod729_v3plus_rho_factoring_count": 0,
+  "mod729_v3plus_orbits": [
+    {
+      "diag_seeds": [
+        0
+      ],
+      "v3": 6,
+      "orbit_size": 1,
+      "rho_factors": false,
+      "abelian_invariants": []
+    },
+    {
+      "diag_seeds": [
+        27,
+        702
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        54,
+        675
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        81,
+        648
+      ],
+      "v3": 4,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        108,
+        621
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        135,
+        594
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        162,
+        567
+      ],
+      "v3": 4,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        189,
+        540
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        216,
+        513
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        243,
+        486
+      ],
+      "v3": 5,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        270,
+        459
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        297,
+        432
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        324,
+        405
+      ],
+      "v3": 4,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    },
+    {
+      "diag_seeds": [
+        351,
+        378
+      ],
+      "v3": 3,
+      "orbit_size": 8,
+      "rho_factors": false,
+      "abelian_invariants": [
+        2
+      ]
+    }
+  ],
+  "mod729_a_orbits_total": 72,
+  "mod729_a_v1_52488_count": 54,
+  "mod729_a_v2_648_count": 18,
+  "all_72_mod729_a_have_cfix_korbs_eq_3": true,
+  "all_72_mod729_a_have_fib27_moved_eq_0": true,
+  "mod243_markoff_fib27_check": {
+    "Kpsi_order": 3,
+    "fib27_size": 27,
+    "fib27_moved_points": 0
+  },
+  "mod729_a_records": [
+    {
+      "index": 1,
+      "seed": [
+        9,
+        9,
+        9
+      ],
+      "c_fixed_points": [
+        [
+          9,
+          9,
+          9
+        ],
+        [
+          252,
+          252,
+          252
+        ],
+        [
+          495,
+          495,
+          495
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 2,
+      "seed": [
+        18,
+        18,
+        18
+      ],
+      "c_fixed_points": [
+        [
+          18,
+          18,
+          18
+        ],
+        [
+          261,
+          261,
+          261
+        ],
+        [
+          504,
+          504,
+          504
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 3,
+      "seed": [
+        36,
+        36,
+        36
+      ],
+      "c_fixed_points": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          279,
+          279,
+          279
+        ],
+        [
+          522,
+          522,
+          522
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 4,
+      "seed": [
+        45,
+        45,
+        45
+      ],
+      "c_fixed_points": [
+        [
+          45,
+          45,
+          45
+        ],
+        [
+          288,
+          288,
+          288
+        ],
+        [
+          531,
+          531,
+          531
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 5,
+      "seed": [
+        63,
+        63,
+        63
+      ],
+      "c_fixed_points": [
+        [
+          63,
+          63,
+          63
+        ],
+        [
+          306,
+          306,
+          306
+        ],
+        [
+          549,
+          549,
+          549
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 6,
+      "seed": [
+        72,
+        72,
+        72
+      ],
+      "c_fixed_points": [
+        [
+          72,
+          72,
+          72
+        ],
+        [
+          315,
+          315,
+          315
+        ],
+        [
+          558,
+          558,
+          558
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 7,
+      "seed": [
+        90,
+        90,
+        90
+      ],
+      "c_fixed_points": [
+        [
+          90,
+          90,
+          90
+        ],
+        [
+          333,
+          333,
+          333
+        ],
+        [
+          576,
+          576,
+          576
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 8,
+      "seed": [
+        99,
+        99,
+        99
+      ],
+      "c_fixed_points": [
+        [
+          99,
+          99,
+          99
+        ],
+        [
+          342,
+          342,
+          342
+        ],
+        [
+          585,
+          585,
+          585
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 9,
+      "seed": [
+        117,
+        117,
+        117
+      ],
+      "c_fixed_points": [
+        [
+          117,
+          117,
+          117
+        ],
+        [
+          360,
+          360,
+          360
+        ],
+        [
+          603,
+          603,
+          603
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 10,
+      "seed": [
+        126,
+        126,
+        126
+      ],
+      "c_fixed_points": [
+        [
+          126,
+          126,
+          126
+        ],
+        [
+          369,
+          369,
+          369
+        ],
+        [
+          612,
+          612,
+          612
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 11,
+      "seed": [
+        144,
+        144,
+        144
+      ],
+      "c_fixed_points": [
+        [
+          144,
+          144,
+          144
+        ],
+        [
+          387,
+          387,
+          387
+        ],
+        [
+          630,
+          630,
+          630
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 12,
+      "seed": [
+        153,
+        153,
+        153
+      ],
+      "c_fixed_points": [
+        [
+          153,
+          153,
+          153
+        ],
+        [
+          396,
+          396,
+          396
+        ],
+        [
+          639,
+          639,
+          639
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 13,
+      "seed": [
+        171,
+        171,
+        171
+      ],
+      "c_fixed_points": [
+        [
+          171,
+          171,
+          171
+        ],
+        [
+          414,
+          414,
+          414
+        ],
+        [
+          657,
+          657,
+          657
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 14,
+      "seed": [
+        180,
+        180,
+        180
+      ],
+      "c_fixed_points": [
+        [
+          180,
+          180,
+          180
+        ],
+        [
+          423,
+          423,
+          423
+        ],
+        [
+          666,
+          666,
+          666
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 15,
+      "seed": [
+        198,
+        198,
+        198
+      ],
+      "c_fixed_points": [
+        [
+          198,
+          198,
+          198
+        ],
+        [
+          441,
+          441,
+          441
+        ],
+        [
+          684,
+          684,
+          684
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 16,
+      "seed": [
+        207,
+        207,
+        207
+      ],
+      "c_fixed_points": [
+        [
+          207,
+          207,
+          207
+        ],
+        [
+          450,
+          450,
+          450
+        ],
+        [
+          693,
+          693,
+          693
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 17,
+      "seed": [
+        225,
+        225,
+        225
+      ],
+      "c_fixed_points": [
+        [
+          225,
+          225,
+          225
+        ],
+        [
+          468,
+          468,
+          468
+        ],
+        [
+          711,
+          711,
+          711
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 18,
+      "seed": [
+        234,
+        234,
+        234
+      ],
+      "c_fixed_points": [
+        [
+          234,
+          234,
+          234
+        ],
+        [
+          477,
+          477,
+          477
+        ],
+        [
+          720,
+          720,
+          720
+        ]
+      ],
+      "v3": 2,
+      "base_mod": 243,
+      "orbit_size": 648,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 1944,
+      "S_order": 3,
+      "Kpsi_order": 1,
+      "num_Kpsi_orbits": 648,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 19,
+      "seed": [
+        3,
+        3,
+        3
+      ],
+      "c_fixed_points": [
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          246,
+          246,
+          246
+        ],
+        [
+          489,
+          489,
+          489
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 20,
+      "seed": [
+        6,
+        6,
+        6
+      ],
+      "c_fixed_points": [
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          249,
+          249,
+          249
+        ],
+        [
+          492,
+          492,
+          492
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 21,
+      "seed": [
+        12,
+        12,
+        12
+      ],
+      "c_fixed_points": [
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          498,
+          498,
+          498
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 22,
+      "seed": [
+        15,
+        15,
+        15
+      ],
+      "c_fixed_points": [
+        [
+          15,
+          15,
+          15
+        ],
+        [
+          258,
+          258,
+          258
+        ],
+        [
+          501,
+          501,
+          501
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 23,
+      "seed": [
+        21,
+        21,
+        21
+      ],
+      "c_fixed_points": [
+        [
+          21,
+          21,
+          21
+        ],
+        [
+          264,
+          264,
+          264
+        ],
+        [
+          507,
+          507,
+          507
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 24,
+      "seed": [
+        24,
+        24,
+        24
+      ],
+      "c_fixed_points": [
+        [
+          24,
+          24,
+          24
+        ],
+        [
+          267,
+          267,
+          267
+        ],
+        [
+          510,
+          510,
+          510
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 25,
+      "seed": [
+        30,
+        30,
+        30
+      ],
+      "c_fixed_points": [
+        [
+          30,
+          30,
+          30
+        ],
+        [
+          273,
+          273,
+          273
+        ],
+        [
+          516,
+          516,
+          516
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 26,
+      "seed": [
+        33,
+        33,
+        33
+      ],
+      "c_fixed_points": [
+        [
+          33,
+          33,
+          33
+        ],
+        [
+          276,
+          276,
+          276
+        ],
+        [
+          519,
+          519,
+          519
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 27,
+      "seed": [
+        39,
+        39,
+        39
+      ],
+      "c_fixed_points": [
+        [
+          39,
+          39,
+          39
+        ],
+        [
+          282,
+          282,
+          282
+        ],
+        [
+          525,
+          525,
+          525
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 28,
+      "seed": [
+        42,
+        42,
+        42
+      ],
+      "c_fixed_points": [
+        [
+          42,
+          42,
+          42
+        ],
+        [
+          285,
+          285,
+          285
+        ],
+        [
+          528,
+          528,
+          528
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 29,
+      "seed": [
+        48,
+        48,
+        48
+      ],
+      "c_fixed_points": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          291,
+          291,
+          291
+        ],
+        [
+          534,
+          534,
+          534
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 30,
+      "seed": [
+        51,
+        51,
+        51
+      ],
+      "c_fixed_points": [
+        [
+          51,
+          51,
+          51
+        ],
+        [
+          294,
+          294,
+          294
+        ],
+        [
+          537,
+          537,
+          537
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 31,
+      "seed": [
+        57,
+        57,
+        57
+      ],
+      "c_fixed_points": [
+        [
+          57,
+          57,
+          57
+        ],
+        [
+          300,
+          300,
+          300
+        ],
+        [
+          543,
+          543,
+          543
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 32,
+      "seed": [
+        60,
+        60,
+        60
+      ],
+      "c_fixed_points": [
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          303,
+          303,
+          303
+        ],
+        [
+          546,
+          546,
+          546
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 33,
+      "seed": [
+        66,
+        66,
+        66
+      ],
+      "c_fixed_points": [
+        [
+          66,
+          66,
+          66
+        ],
+        [
+          309,
+          309,
+          309
+        ],
+        [
+          552,
+          552,
+          552
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 34,
+      "seed": [
+        69,
+        69,
+        69
+      ],
+      "c_fixed_points": [
+        [
+          69,
+          69,
+          69
+        ],
+        [
+          312,
+          312,
+          312
+        ],
+        [
+          555,
+          555,
+          555
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 35,
+      "seed": [
+        75,
+        75,
+        75
+      ],
+      "c_fixed_points": [
+        [
+          75,
+          75,
+          75
+        ],
+        [
+          318,
+          318,
+          318
+        ],
+        [
+          561,
+          561,
+          561
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 36,
+      "seed": [
+        78,
+        78,
+        78
+      ],
+      "c_fixed_points": [
+        [
+          78,
+          78,
+          78
+        ],
+        [
+          321,
+          321,
+          321
+        ],
+        [
+          564,
+          564,
+          564
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 37,
+      "seed": [
+        84,
+        84,
+        84
+      ],
+      "c_fixed_points": [
+        [
+          84,
+          84,
+          84
+        ],
+        [
+          327,
+          327,
+          327
+        ],
+        [
+          570,
+          570,
+          570
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 38,
+      "seed": [
+        87,
+        87,
+        87
+      ],
+      "c_fixed_points": [
+        [
+          87,
+          87,
+          87
+        ],
+        [
+          330,
+          330,
+          330
+        ],
+        [
+          573,
+          573,
+          573
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 39,
+      "seed": [
+        93,
+        93,
+        93
+      ],
+      "c_fixed_points": [
+        [
+          93,
+          93,
+          93
+        ],
+        [
+          336,
+          336,
+          336
+        ],
+        [
+          579,
+          579,
+          579
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 40,
+      "seed": [
+        96,
+        96,
+        96
+      ],
+      "c_fixed_points": [
+        [
+          96,
+          96,
+          96
+        ],
+        [
+          339,
+          339,
+          339
+        ],
+        [
+          582,
+          582,
+          582
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 41,
+      "seed": [
+        102,
+        102,
+        102
+      ],
+      "c_fixed_points": [
+        [
+          102,
+          102,
+          102
+        ],
+        [
+          345,
+          345,
+          345
+        ],
+        [
+          588,
+          588,
+          588
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 42,
+      "seed": [
+        105,
+        105,
+        105
+      ],
+      "c_fixed_points": [
+        [
+          105,
+          105,
+          105
+        ],
+        [
+          348,
+          348,
+          348
+        ],
+        [
+          591,
+          591,
+          591
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 43,
+      "seed": [
+        111,
+        111,
+        111
+      ],
+      "c_fixed_points": [
+        [
+          111,
+          111,
+          111
+        ],
+        [
+          354,
+          354,
+          354
+        ],
+        [
+          597,
+          597,
+          597
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 44,
+      "seed": [
+        114,
+        114,
+        114
+      ],
+      "c_fixed_points": [
+        [
+          114,
+          114,
+          114
+        ],
+        [
+          357,
+          357,
+          357
+        ],
+        [
+          600,
+          600,
+          600
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 45,
+      "seed": [
+        120,
+        120,
+        120
+      ],
+      "c_fixed_points": [
+        [
+          120,
+          120,
+          120
+        ],
+        [
+          363,
+          363,
+          363
+        ],
+        [
+          606,
+          606,
+          606
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 46,
+      "seed": [
+        123,
+        123,
+        123
+      ],
+      "c_fixed_points": [
+        [
+          123,
+          123,
+          123
+        ],
+        [
+          366,
+          366,
+          366
+        ],
+        [
+          609,
+          609,
+          609
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 47,
+      "seed": [
+        129,
+        129,
+        129
+      ],
+      "c_fixed_points": [
+        [
+          129,
+          129,
+          129
+        ],
+        [
+          372,
+          372,
+          372
+        ],
+        [
+          615,
+          615,
+          615
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 48,
+      "seed": [
+        132,
+        132,
+        132
+      ],
+      "c_fixed_points": [
+        [
+          132,
+          132,
+          132
+        ],
+        [
+          375,
+          375,
+          375
+        ],
+        [
+          618,
+          618,
+          618
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 49,
+      "seed": [
+        138,
+        138,
+        138
+      ],
+      "c_fixed_points": [
+        [
+          138,
+          138,
+          138
+        ],
+        [
+          381,
+          381,
+          381
+        ],
+        [
+          624,
+          624,
+          624
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 50,
+      "seed": [
+        141,
+        141,
+        141
+      ],
+      "c_fixed_points": [
+        [
+          141,
+          141,
+          141
+        ],
+        [
+          384,
+          384,
+          384
+        ],
+        [
+          627,
+          627,
+          627
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 51,
+      "seed": [
+        147,
+        147,
+        147
+      ],
+      "c_fixed_points": [
+        [
+          147,
+          147,
+          147
+        ],
+        [
+          390,
+          390,
+          390
+        ],
+        [
+          633,
+          633,
+          633
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 52,
+      "seed": [
+        150,
+        150,
+        150
+      ],
+      "c_fixed_points": [
+        [
+          150,
+          150,
+          150
+        ],
+        [
+          393,
+          393,
+          393
+        ],
+        [
+          636,
+          636,
+          636
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 53,
+      "seed": [
+        156,
+        156,
+        156
+      ],
+      "c_fixed_points": [
+        [
+          156,
+          156,
+          156
+        ],
+        [
+          399,
+          399,
+          399
+        ],
+        [
+          642,
+          642,
+          642
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 54,
+      "seed": [
+        159,
+        159,
+        159
+      ],
+      "c_fixed_points": [
+        [
+          159,
+          159,
+          159
+        ],
+        [
+          402,
+          402,
+          402
+        ],
+        [
+          645,
+          645,
+          645
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 55,
+      "seed": [
+        165,
+        165,
+        165
+      ],
+      "c_fixed_points": [
+        [
+          165,
+          165,
+          165
+        ],
+        [
+          408,
+          408,
+          408
+        ],
+        [
+          651,
+          651,
+          651
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 56,
+      "seed": [
+        168,
+        168,
+        168
+      ],
+      "c_fixed_points": [
+        [
+          168,
+          168,
+          168
+        ],
+        [
+          411,
+          411,
+          411
+        ],
+        [
+          654,
+          654,
+          654
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 57,
+      "seed": [
+        174,
+        174,
+        174
+      ],
+      "c_fixed_points": [
+        [
+          174,
+          174,
+          174
+        ],
+        [
+          417,
+          417,
+          417
+        ],
+        [
+          660,
+          660,
+          660
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 58,
+      "seed": [
+        177,
+        177,
+        177
+      ],
+      "c_fixed_points": [
+        [
+          177,
+          177,
+          177
+        ],
+        [
+          420,
+          420,
+          420
+        ],
+        [
+          663,
+          663,
+          663
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 59,
+      "seed": [
+        183,
+        183,
+        183
+      ],
+      "c_fixed_points": [
+        [
+          183,
+          183,
+          183
+        ],
+        [
+          426,
+          426,
+          426
+        ],
+        [
+          669,
+          669,
+          669
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 60,
+      "seed": [
+        186,
+        186,
+        186
+      ],
+      "c_fixed_points": [
+        [
+          186,
+          186,
+          186
+        ],
+        [
+          429,
+          429,
+          429
+        ],
+        [
+          672,
+          672,
+          672
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 61,
+      "seed": [
+        192,
+        192,
+        192
+      ],
+      "c_fixed_points": [
+        [
+          192,
+          192,
+          192
+        ],
+        [
+          435,
+          435,
+          435
+        ],
+        [
+          678,
+          678,
+          678
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 62,
+      "seed": [
+        195,
+        195,
+        195
+      ],
+      "c_fixed_points": [
+        [
+          195,
+          195,
+          195
+        ],
+        [
+          438,
+          438,
+          438
+        ],
+        [
+          681,
+          681,
+          681
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 63,
+      "seed": [
+        201,
+        201,
+        201
+      ],
+      "c_fixed_points": [
+        [
+          201,
+          201,
+          201
+        ],
+        [
+          444,
+          444,
+          444
+        ],
+        [
+          687,
+          687,
+          687
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 64,
+      "seed": [
+        204,
+        204,
+        204
+      ],
+      "c_fixed_points": [
+        [
+          204,
+          204,
+          204
+        ],
+        [
+          447,
+          447,
+          447
+        ],
+        [
+          690,
+          690,
+          690
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 65,
+      "seed": [
+        210,
+        210,
+        210
+      ],
+      "c_fixed_points": [
+        [
+          210,
+          210,
+          210
+        ],
+        [
+          453,
+          453,
+          453
+        ],
+        [
+          696,
+          696,
+          696
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 66,
+      "seed": [
+        213,
+        213,
+        213
+      ],
+      "c_fixed_points": [
+        [
+          213,
+          213,
+          213
+        ],
+        [
+          456,
+          456,
+          456
+        ],
+        [
+          699,
+          699,
+          699
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 67,
+      "seed": [
+        219,
+        219,
+        219
+      ],
+      "c_fixed_points": [
+        [
+          219,
+          219,
+          219
+        ],
+        [
+          462,
+          462,
+          462
+        ],
+        [
+          705,
+          705,
+          705
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 68,
+      "seed": [
+        222,
+        222,
+        222
+      ],
+      "c_fixed_points": [
+        [
+          222,
+          222,
+          222
+        ],
+        [
+          465,
+          465,
+          465
+        ],
+        [
+          708,
+          708,
+          708
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 69,
+      "seed": [
+        228,
+        228,
+        228
+      ],
+      "c_fixed_points": [
+        [
+          228,
+          228,
+          228
+        ],
+        [
+          471,
+          471,
+          471
+        ],
+        [
+          714,
+          714,
+          714
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 70,
+      "seed": [
+        231,
+        231,
+        231
+      ],
+      "c_fixed_points": [
+        [
+          231,
+          231,
+          231
+        ],
+        [
+          474,
+          474,
+          474
+        ],
+        [
+          717,
+          717,
+          717
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 71,
+      "seed": [
+        237,
+        237,
+        237
+      ],
+      "c_fixed_points": [
+        [
+          237,
+          237,
+          237
+        ],
+        [
+          480,
+          480,
+          480
+        ],
+        [
+          723,
+          723,
+          723
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 3888,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    },
+    {
+      "index": 72,
+      "seed": [
+        240,
+        240,
+        240
+      ],
+      "c_fixed_points": [
+        [
+          240,
+          240,
+          240
+        ],
+        [
+          483,
+          483,
+          483
+        ],
+        [
+          726,
+          726,
+          726
+        ]
+      ],
+      "v3": 1,
+      "base_mod": 27,
+      "orbit_size": 52488,
+      "fib27_size": 27,
+      "rho_factors": true,
+      "G_order": 114791256,
+      "S_order": 2187,
+      "Kpsi_order": 729,
+      "num_Kpsi_orbits": 5184,
+      "c_fixed_Kpsi_orbits": 3,
+      "c_fixed_Kpsi_orbit_sizes": [
+        1,
+        1,
+        1
+      ],
+      "fib27_moved_points": 0
+    }
+  ],
+  "mod2187_markoff_orbit": {
+    "z6_fixed_on_N": true,
+    "G_order": "251048476872",
+    "S_order": "531441",
+    "Kpsi_order": "177147",
+    "num_Kpsi_orbits": 5184,
+    "c_fixed_Kpsi_orbits": 3,
+    "c_fixed_Kpsi_orbit_sizes": [
+      1,
+      1,
+      1
+    ],
+    "fib27_moved_points": 0,
+    "rho_factors": true,
+    "orbit_size": 472392,
+    "c_fixed_points": [
+      [
+        3,
+        3,
+        3
+      ],
+      [
+        732,
+        732,
+        732
+      ],
+      [
+        1461,
+        1461,
+        1461
+      ]
+    ],
+    "fib27_size": 27,
+    "enum_seconds": 8.07,
+    "gap_seconds": 140.96,
+    "sum_sq_m_minus_mprime": 6,
+    "exact_b2009_six_proved_at_mod2187": true
+  },
+  "total_wall_seconds": 327.42
+}
