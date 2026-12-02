@@ -1,0 +1,115 @@
+{
+ "format": "plate-data/1",
+ "x": {
+  "label": "dimension d of the odd layer at (0,0,0) (N = 25)"
+ },
+ "y": {
+  "label": "size of the piece"
+ },
+ "series": [
+  {
+   "name": "larger piece",
+   "points": [
+    [
+     5,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     13,
+     9
+    ],
+    [
+     15,
+     12
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     19,
+     15
+    ],
+    [
+     21,
+     15
+    ],
+    [
+     23,
+     18
+    ],
+    [
+     25,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "smaller piece",
+   "points": [
+    [
+     5,
+     2
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     19,
+     4
+    ],
+    [
+     21,
+     6
+    ],
+    [
+     23,
+     5
+    ],
+    [
+     25,
+     7
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "seat": "fam1-v1-unset-03",
+  "script": "relays/chat1_2026-12-03_chv3c/chv3c_listen.py",
+  "report": "relays/CHAT1_TO_CC_2026-12-03_A128_CHV3C.md"
+ },
+ "note": "The two pieces into which SL(2,Z) splits each odd layer of dimension 5 or more at (0,0,0)."
+}

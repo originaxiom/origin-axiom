@@ -1,0 +1,175 @@
+run at commit 134d42b39
+   P: N=25 weight done (2 layers so far)
+   P: N=25 weight done (4 layers so far)
+   P: N=25 weight done (6 layers so far)
+   P: N=25 weight done (8 layers so far)
+   P: N=25 weight done (10 layers so far)
+   P: N=25 weight done (12 layers so far)
+   P: N=25 weight done (14 layers so far)
+   P: N=25 weight done (16 layers so far)
+   P: N=25 weight done (16 layers so far)
+   P: N=25 weight done (17 layers so far)
+   P: N=25 weight done (19 layers so far)
+   P: N=25 weight done (19 layers so far)
+   P: N=25 weight done (21 layers so far)
+   P: N=25 weight done (21 layers so far)
+   P: N=25 weight done (21 layers so far)
+   P: N=25 weight done (23 layers so far)
+   P: N=25 weight done (23 layers so far)
+   P: N=25 weight done (23 layers so far)
+   P: N=25 weight done (24 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (0 layers so far)
+   P: N=23 weight done (1 layers so far)
+   P: N=23 weight done (2 layers so far)
+   P: N=23 weight done (2 layers so far)
+   P: N=23 weight done (2 layers so far)
+   P: N=23 weight done (2 layers so far)
+   P: N=23 weight done (3 layers so far)
+P done (268 s)
+   C: N=9 done
+   C: N=15 done
+   C: N=21 done
+   C: N=25 done
+   C: N=27 done
+C done (330 s)
+   F: 000 N=13 done
+   F: 000 N=15 done
+   F: 000 N=17 done
+   F: 222 N=5 done
+   F: 222 N=7 done
+   F: 222 N=9 done
+   F: 222 N=11 done
+   F: 222 N=13 done
+F done (383 s)
+SUMMARY
+P. The pieces at (0,0,0) (first ray point, one prime per N)
+   N=25 d=2: algebra 4 of 4, irreducible; T order 4
+   N=25 d=3: algebra 9 of 9, irreducible; T order 100
+   N=25 d=4: algebra 16 of 16, irreducible; T order 100
+   N=25 d=5: algebra 13 of 25; pieces [3, 2] (3 floor((d+1)/4) = 3); centre 2, covered 5; orders of S, tau, T on the pieces [[2, 3, 100], [2, 3, 50]]
+   N=25 d=6: algebra 36 of 36, irreducible; T order 100
+   N=25 d=7: algebra 37 of 49; pieces [6, 1] (3 floor((d+1)/4) = 6); centre 2, covered 7; orders of S, tau, T on the pieces [[2, 3, 100], [1, 1, 1]]
+   N=25 d=8: algebra 64 of 64, irreducible; T order 100
+   N=25 d=9: algebra 45 of 81; pieces [6, 3] (3 floor((d+1)/4) = 6); centre 2, covered 9; orders of S, tau, T on the pieces [[2, 3, 100], [2, 3, 50]]
+   N=25 d=10: algebra 100 of 100, irreducible; T order 100
+   N=25 d=11: algebra 85 of 121; pieces [9, 2] (3 floor((d+1)/4) = 9); centre 2, covered 11; orders of S, tau, T on the pieces [[2, 3, 50], [2, 3, 100]]
+   N=25 d=12: algebra 144 of 144, irreducible; T order 100
+   N=25 d=13: algebra 97 of 169; pieces [9, 4] (3 floor((d+1)/4) = 9); centre 2, covered 13; orders of S, tau, T on the pieces [[2, 3, 50], [2, 3, 100]]
+   N=25 d=14: algebra 196 of 196, irreducible; T order 100
+   N=25 d=15: algebra 153 of 225; pieces [12, 3] (3 floor((d+1)/4) = 12); centre 2, covered 15; orders of S, tau, T on the pieces [[2, 3, 100], [2, 3, 50]]
+   N=25 d=16: algebra 256 of 256, irreducible; T order 100
+   N=25 d=17: algebra 169 of 289; pieces [12, 5] (3 floor((d+1)/4) = 12); centre 2, covered 17; orders of S, tau, T on the pieces [[2, 3, 50], [2, 3, 100]]
+   N=25 d=18: algebra 324 of 324, irreducible; T order 100
+   N=25 d=19: algebra 241 of 361; pieces [15, 4] (3 floor((d+1)/4) = 15); centre 2, covered 19; orders of S, tau, T on the pieces [[2, 3, 100], [2, 3, 50]]
+   N=25 d=20: algebra 400 of 400, irreducible; T order 100
+   N=25 d=21: algebra 261 of 441; pieces [15, 6] (3 floor((d+1)/4) = 15); centre 2, covered 21; orders of S, tau, T on the pieces [[2, 3, 100], [2, 3, 50]]
+   N=25 d=22: algebra 484 of 484, irreducible; T order 100
+   N=25 d=23: algebra 349 of 529; pieces [18, 5] (3 floor((d+1)/4) = 18); centre 2, covered 23; orders of S, tau, T on the pieces [[2, 3, 100], [2, 3, 50]]
+   N=25 d=24: algebra 576 of 576, irreducible; T order 100
+   N=25 d=25: algebra 373 of 625; pieces [18, 7] (3 floor((d+1)/4) = 18); centre 2, covered 25; orders of S, tau, T on the pieces [[2, 3, 50], [2, 3, 100]]
+   N=23 d=19: algebra 241 of 361; pieces [15, 4] (3 floor((d+1)/4) = 15); centre 2, covered 19; orders of S, tau, T on the pieces [[2, 3, 92], [2, 3, 46]]
+   N=23 d=21: algebra 261 of 441; pieces [15, 6] (3 floor((d+1)/4) = 15); centre 2, covered 21; orders of S, tau, T on the pieces [[2, 3, 92], [2, 3, 46]]
+   N=23 d=23: algebra 349 of 529; pieces [18, 5] (3 floor((d+1)/4) = 18); centre 2, covered 23; orders of S, tau, T on the pieces [[2, 3, 46], [2, 3, 92]]
+C. The middle split at (2,2,2)
+   N=9 d=4: |PG| = 324 (second prime 324); T order 9; irreducible; element orders {1: 1, 2: 27, 3: 98, 6: 54, 9: 144}
+   N=9 d=5: |PG| = 324 (second prime 324); T order 9; pieces [4, 1]; element orders {1: 1, 2: 27, 3: 98, 6: 54, 9: 144}
+   N=15 d=7: |PG| = 1440 (second prime 1440); T order 15; pieces [4, 3]; element orders {1: 1, 2: 91, 3: 188, 4: 36, 5: 24, 6: 188, 10: 24, 12: 360, 15: 192, 20: 144, 30: 192}
+   N=15 d=8: |PG| = 1440 (second prime 1440); T order 15; pieces [6, 2]; element orders {1: 1, 2: 91, 3: 188, 4: 36, 5: 24, 6: 188, 10: 24, 12: 360, 15: 192, 20: 144, 30: 192}
+   N=21 d=10: |PG| = 4032 (second prime 4032); T order 21; pieces [6, 4]; element orders {1: 1, 2: 127, 3: 512, 4: 48, 6: 512, 7: 48, 8: 336, 12: 672, 14: 48, 21: 384, 24: 672, 28: 288, 42: 384}
+   N=21 d=11: |PG| = 4032 (second prime 4032); T order 21; pieces [8, 3]; element orders {1: 1, 2: 127, 3: 512, 4: 48, 6: 512, 7: 48, 8: 336, 12: 672, 14: 48, 21: 384, 24: 672, 28: 288, 42: 384}
+   N=25 d=12: |PG| = 7500 (second prime 7500); T order 25; irreducible; element orders {1: 1, 2: 375, 3: 500, 5: 124, 10: 1500, 15: 2000, 25: 3000}
+   N=25 d=13: |PG| = 7500 (second prime 7500); T order 25; pieces [12, 1]; element orders {1: 1, 2: 375, 3: 500, 5: 124, 10: 1500, 15: 2000, 25: 3000}
+   N=27 d=13: |PG| = 8748 (second prime 8748); T order 27; pieces [12, 1]; element orders {1: 1, 2: 243, 3: 674, 6: 486, 9: 1998, 18: 1458, 27: 3888}
+   N=27 d=14: |PG| = 8748 (second prime 8748); T order 27; pieces [12, 2]; element orders {1: 1, 2: 243, 3: 674, 6: 486, 9: 1998, 18: 1458, 27: 3888}
+F. Compact (no word with unequal moduli) at which embeddings u
+   000 N=13 d=2: compact at [1, 5, 7, 11, 17, 19, 23, 25]; not at []; not found at []; forms ['[0, 2]', '[2, 0]']
+   000 N=13 d=3: compact at [1, 5, 7, 11, 17, 19, 23, 25]; not at []; not found at []; forms ['[0, 3]', '[3, 0]']
+   000 N=13 d=4: compact at [1, 11, 17, 23, 25]; not at [5, 7, 19]; not found at []; forms ['[0, 4]', '[2, 2]', '[4, 0]']
+   000 N=13 d=5: compact at [1, 5, 7, 11, 19, 25]; not at [17, 23]; not found at []; forms ['2 forms']
+   000 N=13 d=6: compact at [1, 17, 23, 25]; not at [5, 7, 11, 19]; not found at []; forms ['[0, 6]', '[2, 4]', '[4, 2]']
+   000 N=13 d=7: compact at [1, 7, 17, 19, 25]; not at [5, 11, 23]; not found at []; forms ['2 forms']
+   000 N=13 d=8: compact at [1, 5, 23, 25]; not at [7, 11, 17, 19]; not found at []; forms ['[0, 8]', '[4, 4]', '[6, 2]', '[8, 0]']
+   000 N=13 d=9: compact at [7, 11, 17, 19]; not at [1, 5, 23, 25]; not found at []; forms ['2 forms']
+   000 N=13 d=10: compact at [5, 23]; not at [1, 7, 11, 17, 19, 25]; not found at []; forms ['[0, 10]', '[10, 0]', '[4, 6]', '[6, 4]']
+   000 N=13 d=11: compact at [7, 11, 19]; not at [1, 5, 17, 23, 25]; not found at []; forms ['2 forms']
+   000 N=13 d=12: compact at [23]; not at [1, 5, 7, 11, 17, 19, 25]; not found at []; forms ['[0, 12]', '[4, 8]', '[6, 6]', '[8, 4]']
+   000 N=13 d=13: compact at [7, 19]; not at [1, 5, 11, 17, 23, 25]; not found at []; forms ['2 forms']
+   000 N=15 d=2: compact at [1, 7, 11, 13, 17, 19, 23, 29]; not at []; not found at []; forms ['[0, 2]', '[2, 0]']
+   000 N=15 d=3: compact at [1, 7, 11, 13, 17, 19, 23, 29]; not at []; not found at []; forms ['[0, 3]', '[3, 0]']
+   000 N=15 d=4: compact at [1, 11, 13, 17, 19, 29]; not at [7, 23]; not found at []; forms ['[0, 4]', '[2, 2]', '[4, 0]']
+   000 N=15 d=5: compact at [1, 7, 13, 17, 23, 29]; not at [11, 19]; not found at []; forms ['2 forms']
+   000 N=15 d=6: compact at [1, 11, 19, 29]; not at [7, 13, 17, 23]; not found at []; forms ['[0, 6]', '[2, 4]', '[4, 2]', '[6, 0]']
+   000 N=15 d=7: compact at [1, 7, 23, 29]; not at [11, 13, 17, 19]; not found at []; forms ['2 forms']
+   000 N=15 d=8: compact at [1, 11, 19, 29]; not at [7, 13, 17, 23]; not found at []; forms ['[0, 8]', '[4, 4]', '[8, 0]']
+   000 N=15 d=9: compact at [1, 7, 23, 29]; not at [11, 13, 17, 19]; not found at []; forms ['2 forms']
+   000 N=15 d=10: compact at [11, 13, 17, 19]; not at [1, 7, 23, 29]; not found at []; forms ['[0, 10]', '[10, 0]', '[4, 6]', '[6, 4]']
+   000 N=15 d=11: compact at [7, 23]; not at [1, 11, 13, 17, 19, 29]; not found at []; forms ['2 forms']
+   000 N=15 d=12: compact at [11, 13, 17, 19]; not at [1, 7, 23, 29]; not found at []; forms ['[0, 12]', '[12, 0]', '[4, 8]', '[6, 6]']
+   000 N=15 d=13: compact at [7, 23]; not at [1, 11, 13, 17, 19, 29]; not found at []; forms ['2 forms']
+   000 N=15 d=14: compact at [11, 19]; not at [1, 7, 13, 17, 23, 29]; not found at []; forms ['[0, 14]', '[14, 0]', '[6, 8]', '[8, 6]']
+   000 N=15 d=15: compact at [7, 23]; not at [1, 11, 13, 17, 19, 29]; not found at []; forms ['2 forms', '3 forms']
+   000 N=17 d=2: compact at [1, 5, 7, 11, 13, 19, 23, 25, 29, 31]; not at []; not found at []; forms ['[0, 2]', '[2, 0]']
+   000 N=17 d=3: compact at [1, 5, 7, 11, 13, 19, 23, 25, 29, 31]; not at []; not found at []; forms ['[0, 3]', '[3, 0]']
+   000 N=17 d=4: compact at [1, 5, 13, 19, 29, 31]; not at [7, 11, 23, 25]; not found at []; forms ['[0, 4]', '[2, 2]', '[4, 0]']
+   000 N=17 d=5: compact at [1, 7, 11, 19, 23, 25]; not at [5, 13, 29, 31]; not found at []; forms ['2 forms']
+   000 N=17 d=6: compact at [1, 5, 11, 13, 19, 23, 29]; not at [7, 25, 31]; not found at []; forms ['[0, 6]', '[2, 4]', '[6, 0]']
+   000 N=17 d=7: compact at [1, 7, 25, 31]; not at [5, 11, 13, 19, 23, 29]; not found at []; forms ['2 forms']
+   000 N=17 d=8: compact at [1, 11, 13, 23]; not at [5, 7, 19, 25, 29, 31]; not found at []; forms ['[0, 8]', '[2, 6]', '[4, 4]', '[6, 2]', '[8, 0]']
+   000 N=17 d=9: compact at [1, 11, 23, 25, 31]; not at [5, 7, 13, 19, 29]; not found at []; forms ['2 forms']
+   000 N=17 d=10: compact at [1, 7, 13]; not at [5, 11, 19, 23, 25, 29, 31]; not found at []; forms ['[0, 10]', '[10, 0]', '[4, 6]', '[6, 4]']
+   000 N=17 d=11: compact at [5, 11, 23, 25, 29]; not at [1, 7, 13, 19, 31]; not found at []; forms ['2 forms']
+   000 N=17 d=12: compact at [7, 13, 19]; not at [1, 5, 11, 23, 25, 29, 31]; not found at []; forms ['[0, 12]', '[12, 0]', '[4, 8]', '[6, 6]', '[8, 4]']
+   000 N=17 d=13: compact at [5, 25, 29, 31]; not at [1, 7, 11, 13, 19, 23]; not found at []; forms ['2 forms']
+   000 N=17 d=14: compact at [13, 19]; not at [1, 5, 7, 11, 23, 25, 29, 31]; not found at []; forms ['[10, 4]', '[14, 0]', '[4, 10]', '[6, 8]', '[8, 6]']
+   000 N=17 d=15: compact at [25, 31]; not at [1, 5, 7, 11, 13, 19, 23, 29]; not found at []; forms ['2 forms', '3 forms']
+   000 N=17 d=16: compact at [13]; not at [1, 5, 7, 11, 19, 23, 25, 29, 31]; not found at []; forms ['[10, 6]', '[16, 0]', '[6, 10]', '[8, 8]']
+   000 N=17 d=17: compact at [25]; not at [1, 5, 7, 11, 13, 19, 23, 29, 31]; not found at []; forms ['17 forms', '2 forms']
+   222 N=5 d=2: compact at [1, 7]; not at []; not found at []; forms ['[0, 2]', '[2, 0]']
+   222 N=5 d=3: compact at [1, 7]; not at []; not found at []; forms ['[0, 3]', '[3, 0]']
+   222 N=5 d=4: compact at []; not at [1, 7]; not found at []; forms ['[1, 3]', '[2, 2]']
+   222 N=5 d=5: compact at []; not at [1, 7]; not found at []; forms ['[2, 3]', '[3, 2]']
+   222 N=7 d=2: compact at [5, 11]; not at [1, 13]; not found at []; forms ['[0, 2]', '[1, 1]', '[2, 0]']
+   222 N=7 d=3: compact at [1, 5, 11, 13]; not at []; not found at []; forms ['[0, 3]', '[3, 0]']
+   222 N=7 d=4: compact at [1, 5, 11, 13]; not at []; not found at []; forms ['[0, 4]', '[4, 0]']
+   222 N=7 d=5: compact at []; not at [1, 5, 11, 13]; not found at []; forms ['[1, 4]', '[2, 3]', '[3, 2]']
+   222 N=7 d=6: compact at []; not at [1, 5, 11, 13]; not found at []; forms ['[2, 4]', '[3, 3]', '[4, 2]']
+   222 N=7 d=7: compact at []; not at [1, 5, 11, 13]; not found at []; forms ['[3, 4]', '[4, 3]']
+   222 N=9 d=2: compact at [5, 7, 11, 13]; not at [1, 17]; not found at []; forms ['[0, 2]', '[1, 1]', '[2, 0]']
+   222 N=9 d=3: compact at [5, 7, 11, 13]; not at [1, 17]; not found at []; forms ['[0, 3]', '[1, 2]', '[3, 0]']
+   222 N=9 d=4: compact at [1, 5, 7, 11, 13, 17]; not at []; not found at []; forms ['[0, 4]', '[4, 0]']
+   222 N=9 d=5: compact at [1, 5, 7, 11, 13, 17]; not at []; not found at []; forms ['2 forms']
+   222 N=9 d=6: compact at []; not at [1, 5, 7, 11, 13, 17]; not found at []; forms ['[1, 5]', '[2, 4]', '[3, 3]', '[5, 1]']
+   222 N=9 d=7: compact at []; not at [1, 5, 7, 11, 13, 17]; not found at []; forms ['[2, 5]', '[3, 4]', '[4, 3]', '[5, 2]']
+   222 N=9 d=8: compact at []; not at [1, 5, 7, 11, 13, 17]; not found at []; forms ['[3, 5]', '[4, 4]', '[5, 3]']
+   222 N=9 d=9: compact at []; not at [1, 5, 7, 11, 13, 17]; not found at []; forms ['[4, 5]', '[5, 4]']
+   222 N=11 d=2: compact at [5, 7, 13, 17, 19]; not at [1]; not found at []; forms ['[0, 2]', '[1, 1]', '[2, 0]']
+   222 N=11 d=3: compact at [5, 13, 17, 19]; not at [1, 7]; not found at []; forms ['[0, 3]', '[1, 2]', '[2, 1]', '[3, 0]']
+   222 N=11 d=4: compact at [5, 17, 19]; not at [1, 7, 13]; not found at []; forms ['[0, 4]', '[1, 3]', '[2, 2]', '[3, 1]', '[4, 0]']
+   222 N=11 d=5: compact at [1, 5, 7, 13, 17, 19]; not at []; not found at []; forms ['[0, 5]', '[5, 0]']
+   222 N=11 d=6: compact at [1, 5, 7, 13, 17, 19]; not at []; not found at []; forms ['[0, 6]', '[6, 0]']
+   222 N=11 d=7: compact at []; not at [1, 5, 7, 13, 17, 19]; not found at []; forms ['[1, 6]', '[2, 5]', '[3, 4]', '[4, 3]', '[5, 2]']
+   222 N=11 d=8: compact at []; not at [1, 5, 7, 13, 17, 19]; not found at []; forms ['[3, 5]', '[5, 3]', '[6, 2]']
+   222 N=11 d=9: compact at []; not at [1, 5, 7, 13, 17, 19]; not found at []; forms ['[4, 5]', '[5, 4]', '[6, 3]']
+   222 N=11 d=10: compact at []; not at [1, 5, 7, 13, 17, 19]; not found at []; forms ['[4, 6]', '[5, 5]', '[6, 4]']
+   222 N=11 d=11: compact at []; not at [1, 5, 7, 13, 17, 19]; not found at []; forms ['[5, 6]', '[6, 5]']
+   222 N=13 d=2: compact at [5, 7, 17, 19, 23]; not at [1, 11, 25]; not found at []; forms ['[0, 2]', '[1, 1]', '[2, 0]']
+   222 N=13 d=3: compact at [5, 7, 11, 19, 23]; not at [1, 17, 25]; not found at []; forms ['[0, 3]', '[1, 2]', '[2, 1]', '[3, 0]']
+   222 N=13 d=4: compact at [7, 11, 19, 23]; not at [1, 5, 17, 25]; not found at []; forms ['[0, 4]', '[1, 3]', '[2, 2]', '[3, 1]', '[4, 0]']
+   222 N=13 d=5: compact at [7, 19, 23]; not at [1, 5, 11, 17, 25]; not found at []; forms ['[0, 5]', '[1, 4]', '[3, 2]', '[4, 1]']
+   222 N=13 d=6: compact at [1, 5, 7, 11, 17, 19, 23, 25]; not at []; not found at []; forms ['[0, 6]', '[6, 0]']
+   222 N=13 d=7: compact at [1, 5, 7, 11, 17, 19, 23, 25]; not at []; not found at []; forms ['[0, 7]', '[7, 0]']
+   222 N=13 d=8: compact at []; not at [1, 5, 7, 11, 17, 19, 23, 25]; not found at []; forms ['[4, 4]', '[5, 3]', '[6, 2]', '[7, 1]']
+   222 N=13 d=9: compact at []; not at [1, 5, 7, 11, 17, 19, 23, 25]; not found at []; forms ['[2, 7]', '[3, 6]', '[4, 5]', '[6, 3]', '[7, 2]']
+   222 N=13 d=10: compact at []; not at [1, 5, 7, 11, 17, 19, 23, 25]; not found at []; forms ['[3, 7]', '[4, 6]', '[6, 4]']
+   222 N=13 d=11: compact at []; not at [1, 5, 7, 11, 17, 19, 23, 25]; not found at []; forms ['[4, 7]', '[5, 6]', '[6, 5]', '[7, 4]']
+   222 N=13 d=12: compact at []; not at [1, 5, 7, 11, 17, 19, 23, 25]; not found at []; forms ['[5, 7]', '[6, 6]', '[7, 5]']
+   222 N=13 d=13: compact at []; not at [1, 5, 7, 11, 17, 19, 23, 25]; not found at []; forms ['[6, 7]', '[7, 6]']
+D. plate: [{"name": "larger piece", "points": [[5, 3], [7, 6], [9, 6], [11, 9], [13, 9], [15, 12], [17, 12], [19, 15], [21, 15], [23, 18], [25, 18]]}, {"name": "smaller piece", "points": [[5, 2], [7, 1], [9, 3], [11, 2], [13, 4], [15, 3], [17, 5], [19, 4], [21, 6], [23, 5], [25, 7]]}]
+time 383 s
