@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M113
-state: M112 sent (one patch on 649d5ead3); M113 under way (an offer binds one card; a card offered out of the rotation re-drafted)
-on: M112: the relay ledger's 92 rows: 74 BANKED and 2 DECLINED with their evidence, 16 listed for main (15 stale by 2026-12-08, one already escalated); the builder's own 39 rows are its proposal
-needs: nothing to go on; main's reading of the rows marked medium or low (the README lists them)
-next push: M113's patch
+state: M113 sent (one patch on c742deb52); M112 landed
+on: M113: an offer of queue/OFFERS.json binds one card (the first that took it, read from the cards' histories, or an offer naming its card); a card OFFERED to a seat out of the peers' list is drafted again by the rotation, unless its note was sighted or a live offer of the file binds it; today no card moves, 37 offers to fam2-v1-unset-01 not followed
+needs: nothing to go on; main's word on whether the file's offers to a seat out of the peers' list should still be followed for new cards (the README says why not)
+next push: the next of main's messages
 
 # cld-advisor — status
 
