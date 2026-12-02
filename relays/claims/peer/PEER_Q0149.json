@@ -1,0 +1,23 @@
+{
+ "card": "Q0149",
+ "card_commit": "4d11ff4892bbc6170a933a4983687c7606ea0cda",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_step2/q0149_check.py",
+  "sha256": "faf74f64db3338b4",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_step2/q0149_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_step2/q0149_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "baeb1eecd40ae039"
+ },
+ "note": "Sealed verdict False on this seat's side, on its own H1 only, at PEER_Q0163's G1 point; the explanation came from exploration after the run, scripted afterwards (q0163_posthoc_g1.py): the point (-1/2, 1.05) lies outside the canonical end's table, three rows tie as nearest, and main's construction under the pinned scipy returns the row this seat's does, while main's grid matches another tied row (to 1.6e-15), so it was made with another scipy build. Over all 1046 grid points (the referee's count) four edge points behave so; the rest agree to 1.6e-9. The options use no grid point. Every claim of the card checked here holds; several of its numbers are masked and read here. Shared with PEER_Q0163. Not blind: W-F18 (2026-11-14) saw by a firewall slip B1932's W-|a values (v2 keeps them) and part of W-|b; W-F24 computed frame C's move-count read-out of the ratios in a near-equivalent form; W-F18, W-F21, W-F23 reviewed B1937's tolerance; W-F25, W-F26 the cusp at 4 of the 24 points. The area options and the mixings were not computed before. H0: inputs pinned. H2: the 28 values within B1937's tolerance (read as A15's bar), largest ratio 0.13, and within 3 delta alone. H3: at Im tau = 80, x = 0 (the card's real part masked), the rational cusp limits within 6.1e-12 (W-) and 1.2e-11 (W+). H4: heights 20, 30, 45 and the threshold 1/50 chosen here (both masked): off by 26.7, 61.6, 112; the referee finds the reading holds from height 12 up, not at 11 or below. H5, per option (the referee's run): W- 2.84, W+ 1.89, both above 1.5. Disclosed: the area above 6 at x = 0 alone; 8 columns move it by 7.8e-7. H1's plant is caught trivially (its effect shows); H4's sets the deviation to 0. Not checked: the L_2 ODE checkpoint (the record's table used), B1934's transpose (masked pairs), the Lyndon C01 bifurcation, the Abramov entropy ordering, the bulk hierarchy wash-out, the card's control and referee."
+}
