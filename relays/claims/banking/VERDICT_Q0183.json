@@ -1,0 +1,22 @@
+{
+ "card": "Q0183",
+ "card_commit": "794a2e1df9f26fcd58228ed7f2fb17e22d18c4c4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code integrates the card's free end equation (d_t + 2 pi g(t) a sigma_3) psi = 0 (mpmath ODE) for g = 1 and for g = exp t. The decaying mode for a > 0 lies in sigma_3's +1 eigenspace and for a < 0 in its -1 eigenspace. So the overlap j = psi_-^* psi_+ of the modes at (p, q) = (1/4, -1/4) is exactly 0 for both g, though p - q = 1/2. The sheet root's meridian phase under conjugation by diag(i, -i) is -1, and e^(2 pi i (p - q)) = -1 at p - q = +-1/2. Over all m, n in [-60, 60] with p = m + 1/4 and q = n - 1/4, exact rationals: at p - q = 1/2 the least |p| + |q| with a nonzero overlap is 2, and m = 0 gives 0; at p - q = -1/2 it is 1, and every pair there has equal polarizations. The all-integer statement is the card's argument, checked here on that window. Disclosed: the card imports Q0177's collar equation, and this seat abstained from Q0177 under D8. That equation is used here only as the card writes it, and the overlap does not depend on g. The card's own premises (P-887, Q0008) are not this seat's work. The control erases the polarization: the (1/4, -1/4) overlap becomes nonzero and the minimum 1/2, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0183_own.py",
+  "sha256": "81ba660abffbd036",
+  "run_as": "python3 relays/claims/banking/q0183_own.py",
+  "control": "python3 relays/claims/banking/q0183_own.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "6a335c34846e1cc7"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
