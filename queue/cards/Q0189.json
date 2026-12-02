@@ -1,0 +1,29 @@
+{
+ "id": "Q0189",
+ "seat_code": "fam1-v1-unset-04",
+ "branch": "sm/banking",
+ "commit": "a7d2a3a062a42cd4ef54e93011c7db0a3f2914e1",
+ "card_path": "relays/claims/CLAIM_2026-12-02_frame_c_joint_covariance_refiled_pinned.md",
+ "title": "frame C, read with its canonical end, is covariant under T, S and the act M acting on the modulus and the point together, the point carried as (a, b)g^-1, so the act's change of rate class is a change of cusp",
+ "status": "RETURNED_AT_INTAKE",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0038"
+ ],
+ "history": [
+  {
+   "at": "2026-12-02T13:20:21Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0038"
+  },
+  {
+   "at": "2026-12-02T13:20:21Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the rerun: relays/claims/sm_refile/c23_decisive.py changes sys.path"
+  }
+ ],
+ "claim_sha256": "f739b46003d00a74cf609fb76b2ebb0a3695b52fb6b35ff5becd5cd00c9ded4d"
+}

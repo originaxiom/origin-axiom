@@ -1659,3 +1659,10 @@
 {"at": "2026-12-02T12:52:20Z", "branch": null, "card": "Q0188", "text": "Q0188 REPRODUCED (deciding: True)"}
 {"at": "2026-12-02T12:52:20Z", "branch": null, "card": "Q0188", "text": "Q0188 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
 {"at": "2026-12-02T12:52:20Z", "branch": null, "card": "Q0187", "text": "Q0187 at banking: seals sighted: V1 at 2026-12-02T12:52:20Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0189", "text": "Q0189: origin/sm/banking relays/claims/CLAIM_2026-12-02_frame_c_joint_covariance_refiled_pinned.md (found on its branch; refiles Q0038)"}
+{"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0038", "text": "Q0038 is refiled by Q0189, and is not taken further"}
+{"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0190", "text": "Q0190: origin/sm/banking relays/claims/CLAIM_2026-12-02_one_class_structural_package_refiled_census.md (found on its branch; refiles Q0040)"}
+{"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0040", "text": "Q0040 is refiled by Q0190, and is not taken further"}
+{"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0189", "text": "Q0189 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0190", "text": "Q0190 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0190", "text": "Q0190 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
