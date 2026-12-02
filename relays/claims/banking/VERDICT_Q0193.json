@@ -1,0 +1,22 @@
+{
+ "card": "Q0193",
+ "card_commit": "4c9d55a898d41f6003a86d2a63109fa158080da1",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code (sympy) works from the card's definitions on the cusp, g = -N^2 ds^2 + h with h = dt^2 + exp(-2t)(dx^2 + dy^2) and N(t, x, y) general, computing the 4D Ricci tensor from the metric. Delta_h N = N_tt - 2N_t + exp(2t) Delta_flat N; Ric_ss = N Delta_h N, Ric_si = 0 and Ric_ij = -2h_ij - Hess_ij N / N (Ric_h = -2h). For k = N^-1 d_s + v, which is null for every h-unit v, Ric_g(k, k) = -2 + (Delta_h N - Hess N(v, v)) / N at the three frame directions and at a rotated direction; the sum over three orthonormal v is 2 Delta_h N / N - 6, so null convergence gives Delta_h N >= 3N. The radial case reads -2N_t + exp(2t) Delta_flat N >= 2N; the flat torus mean removes the tangential Laplacian, giving m' <= -m, so m <= m0 exp(-(t - t0)), whose integral against exp(-2t) is m0 exp(-2t0)/3: N is integrable on each cusp and, with the compact core, on the manifold. Delta_h chi(t) = chi'' - 2chi', and exp(-2t) Delta_h is in divergence form, so the pairing integrates by parts against compactly supported cutoffs. N = exp(-t) gives Ric_g = -3g, saturating null convergence. The global step was read line by line and has no gap this seat can name: from Delta_h N >= 3N and chi_R >= 0, 3 int chi_R N <= int chi_R Delta_h N = int N Delta_h chi_R, which is at most sup|Delta_h chi_R| times the integral of N over the depths R to R + 1 of the cusps, and so tends to 0 by integrability, while the left side tends to 3 int N > 0. The coordinate computation is done on the cusp chart. The core is used only through compactness and the trace inequality, both of which are coordinate-free. The control flips the drift sign in Delta_h (N_tt + 2N_t): the null contraction, the trace and the radial identity fail, exit 1. The run takes a few seconds.",
+ "script": {
+  "path": "relays/claims/banking/q0193_own.py",
+  "sha256": "aa0e2d1e5fbf3048",
+  "run_as": "python3 relays/claims/banking/q0193_own.py",
+  "control": "python3 relays/claims/banking/q0193_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "671bc256b48ee527"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
