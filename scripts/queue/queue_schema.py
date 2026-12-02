@@ -70,7 +70,8 @@ MOVES = {
 RUNNER_ONLY = ("FILED", "REPRODUCED", "RETURNED_AT_INTAKE", "NOT_BANKED", "OFFERED", "PEERED", "AT_BANKING")
 BANKING = ("AT_BANKING", "SPLIT", "VERIFIED", "RETURNED", "REFUSED")
 UNDECIDED_ALLOWED = ("FILED", "RETURNED_AT_INTAKE", "WITHDRAWN")
-MAIN_CODE = "fam1-v1-unset-01"        # main's seat code until the author's identity table exists (main's M57)
+MAIN_CODE = "fam1-v1-unset-01"
+SPLIT_HOURS = 6                       # main's M117: the author's rule returns a seat's split this long after it (M120: held here)        # main's seat code until the author's identity table exists (main's M57)
 FIELDS = ("id", "seat_code", "branch", "commit", "card_path", "title", "status", "deciding", "heavy", "refiles",
           "history")
 ENTRY_FIELDS = ("at", "status", "by", "note")
@@ -85,6 +86,13 @@ ID = re.compile(r"Q[0-9]{4,}")
 SEAT_CODE = re.compile(r"fam[0-9]{1,2}-v[0-9]{1,2}(?:\.[0-9]{1,2})?-(?:low|medium|high|xhigh|max|unset)-[0-9]{2,3}")
 BY_OTHER = ("runner", "main", "author", "auditor")
 AT = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z")
+
+
+def _later_than(a, b):
+    """hours from the queue's time a to b"""
+    f = "%Y-%m-%dT%H:%M:%SZ"
+    dt = __import__("datetime").datetime
+    return (dt.strptime(b, f) - dt.strptime(a, f)).total_seconds() / 3600
 
 
 def at_ok(value):
@@ -231,6 +239,11 @@ def history_problems(history, status, seat_code=None):
             # CHANGED 2026-12-02 (main's M117): on a seat's card the runner may move a split RETURNED, by the author's rule
             # (scripts/queue/intake.py, SPLIT_HOURS). It read: if b["by"] not in may:
             by_rule = seat_code != MAIN_CODE and b["by"] == "runner" and b["status"] == "RETURNED"
+            # ADDED 2026-12-02 (Review 95's R95-2, main's M120): and only SPLIT_HOURS after the split's entry, so that the
+            # rule's guarantee does not rest on the runner alone
+            if by_rule and b["by"] not in may and _later_than(a["at"], b["at"]) < SPLIT_HOURS:
+                bad.append("history entry %d: the runner returns a split by the author's rule %d hours after the split (%s), "
+                           "not at %s" % (i, SPLIT_HOURS, a["at"], b["at"]))
             if b["by"] not in may and not by_rule:
                 bad.append("history entry %d: a split on %s card is settled by %s, not %r"
                            % (i, "main's own" if seat_code == MAIN_CODE else "a seat's", " or ".join(may), b["by"]))

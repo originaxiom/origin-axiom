@@ -239,7 +239,7 @@ def read_settlements(path=SETTLEMENTS):
 # be shown wrong; VERIFIED only after main recomputes the disputed point. A SPLIT card of a seat's that queue/SETTLEMENTS.json
 # names in no entry SPLIT_HOURS after the round that split it is moved RETURNED by the round, its history quoting the
 # returning verdict's reason. Main's own cards stay with the author or the auditor.
-SPLIT_HOURS = 6
+SPLIT_HOURS = QS.SPLIT_HOURS        # CHANGED 2026-12-02 (main's M120): one number, the schema's. It read: SPLIT_HOURS = 6
 BY_THE_RULE_SPLIT = "settled by the author's rule (main wrote no VERIFIED after a recomputation)"
 
 

@@ -7,6 +7,17 @@
 - **The first wall reading:** a cold reader against the ledger of walls and the closed doors. No line opens a wall;
   eleven move one, conditionally; three walls the ledger does not name (dynamics from outside, a measure not canonical,
   the landing site). The listening cards are unchanged.
+## S306p REVIEW 95'S TWO ITEMS: THE PINNED VIEW KEEPS ITSELF, AND THE SCHEMA HOLDS THE SIX HOURS (the framework's thin path; P-885; R95-1, R95-2; main's M120) (2026-12-02)
+
+- **R95-1:** under `--as-pinned`, `view_banked_by_joint` built from `origin/queue` when its pinned commit could not be
+  read, so the gate's answer for a commit moved with the queue. It now keeps the view as it stands, and the passing
+  sentence of `views-generated` says the view was not rebuilt and why.
+- **R95-2:** the schema admitted a runner's RETURNED on a seat's split at any time. It now holds the author's rule: the
+  move comes `SPLIT_HOURS` (6) or more after the split's entry. The number is the schema's, and the round reads it from
+  there.
+- **Tests:** `tests/test_review95_m120.py`, three: a pin naming a missing commit, in the generator and in the gate's
+  sentence; a runner RETURNED one minute early refused, one at exactly six hours taken. All fail without the patch. Each
+  of eight changes to the rules fails a test.
 
 ## S306p M119 LANDED (A REVIEW-OPENING KIT); B2025 DATED NOTE: AGY-EXP'S AX-L3, A PROOF FOR EVERY LEVEL CLAIMED (P-885, P-887) (2026-12-02)
 

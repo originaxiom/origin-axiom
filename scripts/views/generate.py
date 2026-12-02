@@ -559,10 +559,15 @@ def view_banked_by_joint(as_pinned=False):
     p = os.path.join(OUT, BQ.VIEW)
     old = open(p, encoding="utf-8").read() if os.path.isfile(p) else None
     pin = BQ.pinned(old) if as_pinned else None
-    text = BQ.build(ROOT, pin)[0] if pin else None
-    if text is None:
-        text = BQ.build(ROOT)[0]
-    return text
+    # CHANGED 2026-12-02 (Review 95's R95-1, main's M120): a pin that cannot be read here (a shallow clone, a pruned ref)
+    # keeps the view as it stands, and the gate's sentence says so (gates.banked_advisory). It fell back to origin/queue,
+    # and the gate's answer for a commit moved with the queue. The lines as they stood:
+    #     text = BQ.build(ROOT, pin)[0] if pin else None
+    #     if text is None:
+    #         text = BQ.build(ROOT)[0]
+    if pin:
+        return BQ.build(ROOT, pin)[0]
+    return BQ.build(ROOT)[0]
 
 
 def main():

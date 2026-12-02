@@ -19107,6 +19107,7 @@
    "refs": [
     "L1",
     "L2",
+    "L3",
     "L32",
     "L33",
     "P1",
@@ -19114,7 +19115,26 @@
     "P3"
    ],
    "obstacle": "observable",
-   "obstacle_conf": 5,
+   "obstacle_conf": 6,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2026": {
+   "slug": "review 95 entered nine of nine plants caught a scope widened a miscount and a coming date",
+   "motifs": [
+    "eisenstein",
+    "lorentzian"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "L2",
+    "P1",
+    "P3"
+   ],
+   "obstacle": "observable",
+   "obstacle_conf": 3,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -38126,23 +38146,6 @@
    "obstacle_conf": 3,
    "status": "banked",
    "domain": "physics"
-  },
-  "B2026": {
-   "slug": "review 95 entered nine of nine plants caught a scope widened a miscount and a coming date",
-   "motifs": [
-    "closing"
-   ],
-   "refs": [
-    "B1",
-    "B2",
-    "B3",
-    "B533",
-    "V2"
-   ],
-   "obstacle": null,
-   "obstacle_conf": 0,
-   "status": "banked",
-   "domain": "topology"
   }
  }
 }

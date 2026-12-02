@@ -1231,13 +1231,19 @@ def banked_advisory(root=ROOT):
         spec = importlib.util.spec_from_file_location("banked_for_gates", os.path.join(ROOT, "scripts", "queue", "banked.py"))
         BQ = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(BQ)
+        # ADDED 2026-12-02 (Review 95's R95-1, main's M120): a view whose pinned commit cannot be read here is kept as it
+        # stands, not rebuilt; the sentence says so
+        view = pathlib.Path(root, "docs", "views", BQ.VIEW)
+        pin = BQ.pinned(view.read_text(encoding="utf-8")) if view.is_file() else None
+        kept = ["%s was not rebuilt: the queue's commit it names, %s, cannot be read here (a shallow clone or a pruned ref), "
+                "so the view stands as it is" % ("docs/views/" + BQ.VIEW, pin[:9])] if pin and BQ.read_ref(root, pin) is None \
+            else []
         got = BQ.read_ref(root)
         if got is None:
-            return []
+            return kept
         commit, cards, texts = got
         rows = BQ.entries(cards, texts)
-        out = [w for w in [BQ.advisory(rows, BQ.drafts_text(root))] if w]
-        view = pathlib.Path(root, "docs", "views", BQ.VIEW)
+        out = kept + [w for w in [BQ.advisory(rows, BQ.drafts_text(root))] if w]
         listed = set(re.findall(r"^\| (Q[0-9]{4,})", view.read_text(encoding="utf-8"), re.M)) if view.is_file() else set()
         newer = [r["id"] for r in rows if r["id"] not in listed]
         if newer:

@@ -21794,3 +21794,12 @@ it holds. The other half, an induction, goes to a seat of another family to read
 What the object did in every listening voice is now written in one place, a line each. A reader who did none of the
 work then read those lines against the known walls. None opens a wall. Eleven shift one a little, each on a condition
 still to be checked. Three obstacles the record keeps meeting have no wall of their own in its ledger, and are named.
+
+## 2026-12-02 — Two gaps the review found, closed (S306p)
+
+**What happened.** The review found two small gaps in the newest tooling. The generated list of banked results could
+quietly rebuild itself from a newer queue when its own snapshot was missing; it now keeps itself and says why. And the
+six-hour wait before a disputed result is sent back was enforced only by the code that sends it; the record's own
+format check now enforces it too.
+
+0 of 19.
