@@ -1,0 +1,21 @@
+{
+  "card": "Q0187",
+  "card_commit": "d65679aa4242a9a3cf02a60270bb30a0625364df",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the refile answers both reasons I returned Q0017. B1 is now claimed at the checked levels k = 3 and 4 only, and the 11/90 is now I_6 of the projection onto E_{phi^2}. Every claim reproduces from the card's definitions, in my own code (flint, numpy, sympy, mpmath). - B1: - k = 3, exact: the golden defect (charged (y^2 -+ 6y + 4)^2, neutral (y^2 - 20)^2 (y^2 - 8)^2) on O_27 (3,3,3), (3,3,12) and Q_6; the sister (3,3,15) and Level 30 halve exactly. - Exact integer Delta_2m = 0, -1152, -48384, -1603584 (2m = 2..8) on O_27 (3,3,3), (3,3,12) and Q_6, and 0, -1152, -48384 on O_81; 0 on the sister and Level 30. - [W_+, W_-] = 0 on all six bundles. - At k = 4, the halving identities hold mod four primes (two for the sister and Level 30). - |G_3| = 216 and |G_4| = 1944, and Q_6 is unique. - B2: [W_L, W_R] = 0, and i(W_L - W_R) = sqrt(3) phi^(+-2) sigma_y on E_{phi^(+-2)}, exactly. - B3: - Equivariance holds to 9e-45, the three walls are the C_3-conjugates of tau_mir, and the Siegel lock holds. - gold_frac(omega_+) = 3.2e-91, with ||Phi||^2 = 0.363287579492. - I_6^gold = 11/90 to 1e-35 at i, exp(5 pi i/12), 1/2 + 3.380451106 i, and points on all three walls. - 11/90 is the maximum of I_6 on E_{phi^2}'s unit circle (to 1e-40). - I_6^gold = 1/10 at y_odd*, and the azimuth is -60 degrees on Re tau = 1/2. - The full-6D minima: I4 = 0.1719481244 at 1/2 + 2.27267559 i and I6 = 0.0304118994 at 2.30522308 i, with I_xx and I_yy of the stated signs. - B4: psi_5; Phi^wp(omega_+) at 1/5, 2/45 with the 0:0:4/5:1/5 split; V_wp; and (2/9, 17/288) at i. - Not computed: the cusp asymptotes named with the azimuth, which are descriptive. - Disclosed: the k = 4 polynomial identities are checked mod primes, but the k = 4 Delta moments are exact. - Control: Leg(5) without its Legendre signs. All four modules fail, and it exits 1 with no traceback.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0187_leg5.py",
+    "sha256": "6395564e5e719739",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0187_leg5.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0187_leg5.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "ee2a98f5ed0cc8ee"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
