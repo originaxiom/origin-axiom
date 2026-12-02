@@ -5,7 +5,7 @@
  "commit": "5f2576a2d84739d202110f2b8c9cb815cd4d4eae",
  "card_path": "relays/claims/CLAIM_2026-12-02_agy_c110_refile_q0155_kempner_3adic_tower_inline_slp.md",
  "title": "Kempner 3-adic congruence tower law d_3..d_11 = [2, 2, 3, 7, 7, 7, 12, 14, 14] through mod 177147 = 3^11 with inline group-SLP and sparse GF(3)-RREF layer certificate stated on the card (B2007, B2014) (P-630, P-882) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T11:20:42Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 68a349aaa: extended, graded re-derived in part (covering lines 2 of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T11:20:42Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "93f0e4efb165445e1feb718174ec23ac4c9548ca6b91c08c8bb0e29598e191f5"

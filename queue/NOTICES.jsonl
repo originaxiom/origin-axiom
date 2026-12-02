@@ -1634,3 +1634,15 @@
 {"at": "2026-12-02T10:47:05Z", "branch": null, "card": "Q0187", "text": "Q0187 REPRODUCED (deciding: True)"}
 {"at": "2026-12-02T10:47:05Z", "branch": null, "card": "Q0187", "text": "Q0187 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-02T10:51:44Z", "branch": null, "card": "Q0183", "text": "Q0183 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0184", "text": "Q0184 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0185", "text": "Q0185 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0186", "text": "Q0186 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0184", "text": "Q0184 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0184.md on the queue's branch"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0185", "text": "Q0185 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0185.md on the queue's branch"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0186", "text": "Q0186 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0186.md on the queue's branch"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0184", "text": "Q0184 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0184", "text": "Q0184 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0185", "text": "Q0185 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0185", "text": "Q0185 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0186", "text": "Q0186 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T11:20:42Z", "branch": null, "card": "Q0186", "text": "Q0186 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

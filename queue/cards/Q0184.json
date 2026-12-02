@@ -5,7 +5,7 @@
  "commit": "71cb26d1117ab9a115d5e5ca7e57d59a30c27b21",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_gauss_reduced_quartic.md",
  "title": "Gauss reduction gives a positive source quartic on the two-register seam",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T11:20:42Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at a87873c0f: extended, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T11:20:42Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "900130cfe682556627e15d8d4c890c33ee6aca91682d44c53f7519bada9d78ae"
