@@ -1,0 +1,259 @@
+{
+  "all_pass": true,
+  "checks": {
+    "CP_extended_tangent_group_is_exact_GL2F3": true,
+    "all_Fp_chiral_orbits_strictly_preserve_t9_and_separate_hands": true,
+    "chiral_pair_0pm_exact_discriminant_m27": true,
+    "lawton_P_exact_over_Z_all_15_pairs": true,
+    "orientable_tangent_group_is_exact_2T_SL2F3": true,
+    "prime_dichotomy_p3_unique_ramified_p7_first_chiral_split": true,
+    "tangent_8D_irrep_split_and_CP_fusion_exact": true,
+    "tangent_descent_exact_permutation_matrices": true
+  },
+  "chiral_existence_tangent": {
+    "G_CP_order": 48,
+    "G_CP_profile": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        12
+      ]
+    ],
+    "G_orient_minus_order": 24,
+    "G_orient_order": 24,
+    "G_orient_profile": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "J_chi_comm_errs": [
+      7.517785961089008e-15,
+      8.509639176617697e-15
+    ],
+    "J_chi_in_2T_err": 4.57145931408906e-15,
+    "P0_real": -3.0,
+    "Q0_real": 9.0,
+    "char_table_ortho_err": 1.5700924586837752e-16,
+    "cp_preserves_hand_err": 0.0,
+    "discriminant_0": -27.0,
+    "gauge_res": [
+      4.309785278418375e-15,
+      4.323269188374115e-15,
+      4.31097544788248e-15
+    ],
+    "iota_swaps_hand_err": 0.0,
+    "mult_2T_even_4D": {
+      "1": 1.0,
+      "1'": 0.0,
+      "1''": 0.0,
+      "2": 0.0,
+      "2'": -0.0,
+      "2''": -0.0,
+      "3": 1.0
+    },
+    "mult_2T_odd_4D": {
+      "1": -0.0,
+      "1'": 0.0,
+      "1''": 0.0,
+      "2": -0.0,
+      "2'": 1.0,
+      "2''": 1.0,
+      "3": 0.0
+    },
+    "perm_err": [
+      2.4176327359193366e-15,
+      2.0925702036268736e-15,
+      1.9056056755486877e-15
+    ],
+    "schur_ip_2T_even_odd": [
+      2.0,
+      2.0
+    ],
+    "schur_ip_GL2F3_even_odd": [
+      2.0,
+      1.0
+    ],
+    "tau_swaps_hand_err": 0.0,
+    "zero8_err": 5.661048867003676e-16
+  },
+  "control_mode": false,
+  "finite_field_census": {
+    "chiral_orbit_tests": [
+      {
+        "chiral_t9_distinct": true,
+        "complete_orbit": true,
+        "iota_disjoint_from_orbit": true,
+        "label": "generic_chiral_p2",
+        "orbit_size_capped": 8,
+        "p": 2,
+        "t9": 0,
+        "t9_invariant_violations": 0,
+        "t9_iota": 1
+      },
+      {
+        "chiral_t9_distinct": true,
+        "complete_orbit": true,
+        "iota_disjoint_from_orbit": true,
+        "label": "generic_chiral_p3",
+        "orbit_size_capped": 364,
+        "p": 3,
+        "t9": 1,
+        "t9_invariant_violations": 0,
+        "t9_iota": 2
+      },
+      {
+        "chiral_t9_distinct": true,
+        "complete_orbit": false,
+        "iota_disjoint_from_orbit": true,
+        "label": "generic_chiral_p5",
+        "orbit_size_capped": 400,
+        "p": 5,
+        "t9": 4,
+        "t9_invariant_violations": 0,
+        "t9_iota": 0
+      },
+      {
+        "chiral_t9_distinct": true,
+        "complete_orbit": false,
+        "iota_disjoint_from_orbit": true,
+        "label": "generic_chiral_p7",
+        "orbit_size_capped": 401,
+        "p": 7,
+        "t9": 4,
+        "t9_invariant_violations": 0,
+        "t9_iota": 5
+      },
+      {
+        "chiral_t9_distinct": true,
+        "complete_orbit": true,
+        "iota_disjoint_from_orbit": true,
+        "label": "F7_chiral_existence_0plus",
+        "orbit_size_capped": 1,
+        "p": 7,
+        "t9": 5,
+        "t9_invariant_violations": 0,
+        "t9_iota": 6
+      }
+    ],
+    "prime_root_dichotomy": [
+      {
+        "kind": "inert",
+        "p": 2,
+        "p_mod_3": 2,
+        "roots": []
+      },
+      {
+        "kind": "ramified_collision",
+        "p": 3,
+        "p_mod_3": 0,
+        "roots": [
+          0
+        ]
+      },
+      {
+        "kind": "inert",
+        "p": 5,
+        "p_mod_3": 2,
+        "roots": []
+      },
+      {
+        "kind": "split_chiral_pair",
+        "p": 7,
+        "p_mod_3": 1,
+        "roots": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "inert",
+        "p": 11,
+        "p_mod_3": 2,
+        "roots": []
+      },
+      {
+        "kind": "split_chiral_pair",
+        "p": 13,
+        "p_mod_3": 1,
+        "roots": [
+          1,
+          9
+        ]
+      },
+      {
+        "kind": "inert",
+        "p": 17,
+        "p_mod_3": 2,
+        "roots": []
+      },
+      {
+        "kind": "split_chiral_pair",
+        "p": 19,
+        "p_mod_3": 1,
+        "roots": [
+          2,
+          14
+        ]
+      },
+      {
+        "kind": "inert",
+        "p": 23,
+        "p_mod_3": 2,
+        "roots": []
+      },
+      {
+        "kind": "inert",
+        "p": 29,
+        "p_mod_3": 2,
+        "roots": []
+      }
+    ]
+  },
+  "lawton_exact_Z": {
+    "chiral_t9_ne_t9bar_witness": true,
+    "max_CP_preserve_err": 0,
+    "max_L_t9_err": 0,
+    "max_R_t9_err": 0,
+    "max_iota_swap_err": 0,
+    "max_lawton_P_int_err": 0,
+    "max_tau_swap_err": 0,
+    "pairs_tested": 15
+  },
+  "voice": "Voice 5 \u2014 Higher-Rank Bare Characters: SL(3) on F_2 (Native Chirality & 2T/GL(2,F_3) Tangent Theorem)"
+}

@@ -1,0 +1,261 @@
+{
+  "action_angle_periods": {
+    "max_period_minus_2pi_err": 4.6035744201931147e-32,
+    "tests_count": 35
+  },
+  "all_pass": true,
+  "checks": {
+    "global_action_angle_period_2pi_all_35_tests": true,
+    "goldman_volume_2pi_pi_minus_theta_exact_1e20": true,
+    "linearized_RL_at_000_exact_order3_rotation": true,
+    "lyapunov_endpoints_match_cat_map_and_integrable_000": true,
+    "lyapunov_symplectic_sum_zero_and_surface_preserved": true,
+    "pillowcase_volume_limit_2pi2": true,
+    "pinch_to_000_exact_round_2sphere_asymptotics": true,
+    "symplectic_pullbacks_exact_to_1e25": true
+  },
+  "control_mode": false,
+  "lyapunov_chaos_curve": {
+    "T_steps": 2500,
+    "curve": [
+      {
+        "kappa": 1.99605346,
+        "lambda1_mean": 0.94336528,
+        "lambda1_std_across_8_orbits": 0.00149636,
+        "lambda2_mean": -0.94329264,
+        "sum_l1_l2": 7.26401e-05,
+        "theta_over_pi": "1/50"
+      },
+      {
+        "kappa": 1.97537668,
+        "lambda1_mean": 0.90957415,
+        "lambda1_std_across_8_orbits": 0.00379423,
+        "lambda2_mean": -0.90970604,
+        "sum_l1_l2": -0.0001318874,
+        "theta_over_pi": "1/20"
+      },
+      {
+        "kappa": 1.90211303,
+        "lambda1_mean": 0.85721698,
+        "lambda1_std_across_8_orbits": 0.00686894,
+        "lambda2_mean": -0.85715086,
+        "sum_l1_l2": 6.61124e-05,
+        "theta_over_pi": "1/10"
+      },
+      {
+        "kappa": 1.61803399,
+        "lambda1_mean": 0.73220555,
+        "lambda1_std_across_8_orbits": 0.00490075,
+        "lambda2_mean": -0.73212912,
+        "sum_l1_l2": 7.64304e-05,
+        "theta_over_pi": "1/5"
+      },
+      {
+        "kappa": 1.1755705,
+        "lambda1_mean": 0.57561286,
+        "lambda1_std_across_8_orbits": 0.01029522,
+        "lambda2_mean": -0.57560987,
+        "sum_l1_l2": 2.9925e-06,
+        "theta_over_pi": "3/10"
+      },
+      {
+        "kappa": 0.61803399,
+        "lambda1_mean": 0.41593624,
+        "lambda1_std_across_8_orbits": 0.01087126,
+        "lambda2_mean": -0.41585876,
+        "sum_l1_l2": 7.74784e-05,
+        "theta_over_pi": "2/5"
+      },
+      {
+        "kappa": 0.0,
+        "lambda1_mean": 0.16652362,
+        "lambda1_std_across_8_orbits": 0.06999047,
+        "lambda2_mean": -0.16653097,
+        "sum_l1_l2": -7.349e-06,
+        "theta_over_pi": "1/2"
+      },
+      {
+        "kappa": -0.61803399,
+        "lambda1_mean": 0.01216881,
+        "lambda1_std_across_8_orbits": 0.02874362,
+        "lambda2_mean": -0.01216711,
+        "sum_l1_l2": 1.7035e-06,
+        "theta_over_pi": "3/5"
+      },
+      {
+        "kappa": -1.1755705,
+        "lambda1_mean": 0.00155181,
+        "lambda1_std_across_8_orbits": 0.00059759,
+        "lambda2_mean": -0.00154627,
+        "sum_l1_l2": 5.541e-06,
+        "theta_over_pi": "7/10"
+      },
+      {
+        "kappa": -1.61803399,
+        "lambda1_mean": 0.00171415,
+        "lambda1_std_across_8_orbits": 0.00040225,
+        "lambda2_mean": -0.00172192,
+        "sum_l1_l2": -7.7693e-06,
+        "theta_over_pi": "4/5"
+      },
+      {
+        "kappa": -1.78201305,
+        "lambda1_mean": 0.00145631,
+        "lambda1_std_across_8_orbits": 0.00033335,
+        "lambda2_mean": -0.00145601,
+        "sum_l1_l2": 2.963e-07,
+        "theta_over_pi": "17/20"
+      },
+      {
+        "kappa": -1.90211303,
+        "lambda1_mean": 0.00114449,
+        "lambda1_std_across_8_orbits": 0.00043318,
+        "lambda2_mean": -0.00114532,
+        "sum_l1_l2": -8.229e-07,
+        "theta_over_pi": "9/10"
+      },
+      {
+        "kappa": -1.97537668,
+        "lambda1_mean": 0.00060239,
+        "lambda1_std_across_8_orbits": 0.00035916,
+        "lambda2_mean": -0.00060244,
+        "sum_l1_l2": -4.48e-08,
+        "theta_over_pi": "19/20"
+      },
+      {
+        "kappa": -1.99605346,
+        "lambda1_mean": 7.833e-05,
+        "lambda1_std_across_8_orbits": 0.00021988,
+        "lambda2_mean": -7.834e-05,
+        "sum_l1_l2": -1.04e-08,
+        "theta_over_pi": "49/50"
+      },
+      {
+        "kappa": -1.99901312,
+        "lambda1_mean": -2.69e-05,
+        "lambda1_std_across_8_orbits": 0.00014444,
+        "lambda2_mean": 2.69e-05,
+        "sum_l1_l2": -5.9e-09,
+        "theta_over_pi": "99/100"
+      },
+      {
+        "kappa": -1.99975326,
+        "lambda1_mean": -7.22e-06,
+        "lambda1_std_across_8_orbits": 3.543e-05,
+        "lambda2_mean": 7.22e-06,
+        "sum_l1_l2": -6e-10,
+        "theta_over_pi": "199/200"
+      }
+    ],
+    "exact_cat_map_2ln_phi": 0.962423650119,
+    "linearized_RL_at_000_order3_err": 0.0,
+    "max_surface_drift": 2.7533531010703882e-14,
+    "max_symplectic_sum_err": 0.0006461692369316152,
+    "orbits_per_leaf": 8
+  },
+  "symplectic_pullbacks": {
+    "max_L_pullback_err": 1.1846438440209913e-32,
+    "max_R_pullback_err": 4.7338786089253954e-32,
+    "max_tau_pullback_err": 2.51069260233041e-34
+  },
+  "voice": "Voice 4 \u2014 Canonical Goldman Symplectic Geometry on Compact SU(2) Leaves",
+  "volume_and_pinch": {
+    "max_volume_law_err": 3.8678165727348297e-25,
+    "pillowcase_1e3_rel_gap": 0.00031830988618379065,
+    "pinch_to_000": [
+      {
+        "A_eucl_over_4pi_2pk": 1.000002857146,
+        "V_over_2pi_sqrt_2pk": 1.000004166679,
+        "pi_minus_theta": "1/100",
+        "round_sphere_rel_err": 2.8571459373770023e-06,
+        "symp_over_eucl_ratio": 50.00027381
+      },
+      {
+        "A_eucl_over_4pi_2pk": 1.000000028571,
+        "V_over_2pi_sqrt_2pk": 1.000000041667,
+        "pi_minus_theta": "1/1000",
+        "round_sphere_rel_err": 2.8571428879444894e-08,
+        "symp_over_eucl_ratio": 500.00002738
+      }
+    ],
+    "volume_table": [
+      {
+        "V_exact_2pi_pi_minus_theta": 18.09427473533049,
+        "V_numeric": 18.09427473533049,
+        "abs_err": 9.693522803355793e-27,
+        "kappa": 1.9318516526,
+        "theta_over_pi": "1/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 16.44934066848226,
+        "V_numeric": 16.44934066848226,
+        "abs_err": 1.9790942390184744e-26,
+        "kappa": 1.7320508076,
+        "theta_over_pi": "2/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 14.80440660163404,
+        "V_numeric": 14.80440660163404,
+        "abs_err": 9.693522803355793e-27,
+        "kappa": 1.4142135624,
+        "theta_over_pi": "3/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 13.15947253478581,
+        "V_numeric": 13.15947253478581,
+        "abs_err": 2.7666929667911326e-26,
+        "kappa": 1.0,
+        "theta_over_pi": "4/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 11.51453846793759,
+        "V_numeric": 11.51453846793759,
+        "abs_err": 3.0292258760486853e-27,
+        "kappa": 0.5176380902,
+        "theta_over_pi": "5/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 9.86960440108936,
+        "V_numeric": 9.86960440108936,
+        "abs_err": 1.5751974555453164e-26,
+        "kappa": -0.0,
+        "theta_over_pi": "6/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 8.22467033424113,
+        "V_numeric": 8.22467033424113,
+        "abs_err": 8.724170523020214e-26,
+        "kappa": -0.5176380902,
+        "theta_over_pi": "7/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 6.57973626739291,
+        "V_numeric": 6.57973626739291,
+        "abs_err": 2.3627961833179746e-26,
+        "kappa": -1.0,
+        "theta_over_pi": "8/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 4.93480220054468,
+        "V_numeric": 4.93480220054468,
+        "abs_err": 1.0632582824930886e-25,
+        "kappa": -1.4142135624,
+        "theta_over_pi": "9/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 3.28986813369645,
+        "V_numeric": 3.28986813369645,
+        "abs_err": 3.407879110554771e-26,
+        "kappa": -1.7320508076,
+        "theta_over_pi": "10/12"
+      },
+      {
+        "V_exact_2pi_pi_minus_theta": 1.64493406684823,
+        "V_numeric": 1.64493406684823,
+        "abs_err": 3.8678165727348297e-25,
+        "kappa": -1.9318516526,
+        "theta_over_pi": "11/12"
+      }
+    ]
+  }
+}
