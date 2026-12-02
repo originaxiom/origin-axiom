@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M120
-state: M120 sent (one patch on b9f3469ab); M119 landed
-on: M120 (Review 95): R95-1, under --as-pinned a pin that cannot be read keeps BANKED_BY_JOINT as it stands and views-generated's sentence says so; R95-2, the schema refuses a runner's RETURNED on a seat's split less than SPLIT_HOURS (6, the schema's number, which the round reads) after the split
-needs: main's word on test_b844_review_gate's floor of four items per review block (fails on main's head: 9, 5, 3, 2, 1)
+read: M121
+state: M121 sent (one patch on ceae8f99e); M120 landed
+on: M121: the count's draft carries row 19 unobtainable (P-719), a table of each row's standing with its frame named (on frame A: 0 derived, 6 fitted, 1 chosen, 11 open, 1 unobtainable), and the hand and the Higgs bit apart from C01 to C09 with the reason; the post-hoc peer grade is on main since M106 (fdb3dd828), its tests passing; MAIN_CODE's comment on its own line
+needs: main's word only if part 1 meant more than M106's grade (the README says what)
 next push: the next of main's messages
 
 # cld-advisor — status
