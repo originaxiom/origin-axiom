@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: every card at banking handed to me is sealed; Q0118's correction filed
-on: 2026-12-02T02:15Z, sealed: Q0158 (RETURN), Q0163 (ACCEPT), Q0149 (RETURN)
+state: Q0007's census rerunning (its first run's checks misread the card; disclosed); the rest sealed
+on: 2026-12-02T03:30Z, sealed: Q0169 (ACCEPT), Q0147 (RETURN), Q0164 (RETURN)
 needs: nothing from main at present
-next push: each VERDICT in a round after both its seals are sighted
+next push: Q0007's seal; each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -387,3 +387,15 @@ Round of 23:41Z: Q0167's and Q0168's seals both sighted; their verdicts (ACCEPT,
   its sources are written in as sm2_k_*.py beside the new script, with no importlib, exec or multiprocessing. Its
   decisive lines are identical to the sealed run's (normalised 43f6eba496b43233), with AVX-512 off and in the exported
   tree. It is for the round that reads my Q0118 verdict, once V1's seal is in.
+Round of 02:39Z: four cards for me as V2.
+- Q0169: ACCEPT, sealed. My Q0168 census with "orientable" and S03, with H_1 computed from main's frozen presentations.
+  m004 is alone on D1, D2, D5, M1, M2, M3 and M5; not on M6 (m202 and m203 tie); D4 undecided.
+- Q0147: RETURN, sealed. Its joint count is undefined and its K_L comes from a frozen certificate. c*, the Fricke traces
+  (Markoff's relation) and L_2 reproduce with main's B1667, written in. On Re tau = 0 itself the continuation stops at a
+  spurious c; c* is the limit from Re tau > 0, as in Q0118.
+- Q0164: RETURN, sealed. "joints_removed" is undefined. The Smith forms, the fixed-torsion orders, the quaternion
+  identity, the frame's T, S and mirror invariances at L = 5/2, and the separations 0.06007 and 0.095633 reproduce.
+- Q0007: the census reproduces: 396 orbits censused and 21 left out at mod 49 (417); exactly the three 72-point
+  sisters on leaf 0 mod 27 in (a)/(a')/(b), two in (a) and one in (a'). My first run's checks asked for more than the
+  card claims (417 censused, all three in (a)). The checks now say what the card says, disclosed in the script, and
+  the first run's output is kept beside it.
