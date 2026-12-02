@@ -67,8 +67,13 @@ Reported, not judged: this seat's count of compositions in the SLP (the card's s
 how many LAYERS entries match under the other column order (pair-major, column 4 x pair + block).
 
 PLANTS (--plant K# runs that part alone, exits 1 if caught; --control runs each alone in turn): K1 the last RREF step
-dropped; K2 the coset word RRLL as RRLR; K3 R and r swapped in the permutation replay; K4 the Kempner exponent e = m
-(no v_3(i!) + v_3(j!)); K5 g63 dropped from layer 11's basis (the card's own control does the same).
+dropped; K2 the coset word RRLL as RRLR; K3 R and r swapped in the permutation replay; K4 (run 2) the component order
+(1, 1), (1, 2), (2, 1), (2, 2); K5 g63 dropped from layer 11's basis (the card's own control does the same).
+
+RUN 2 (2026-12-02). Run 1 printed K1 to K5 all True, but its control failed: run 1's K4 plant (the Kempner exponent
+e = m, without v_3(i!) + v_3(j!)) was not caught, because every LAYERS vector lies on pairs with i, j <= 2, where the
+factorial correction is 0, and the higher pairs' coefficients of these elements happen to meet the stricter test.
+Run 2 replaces that plant with the component order above; nothing else changed; the condition is as written.
 
 NOT CHECKED HERE: the 3-adic series bound as a theorem (only on the maps computed), the pure mod-9 translation
 structure of L_4, the countercheck's chart S'_11, the card's control, its custody and seals, P-630, P-882, B2006,
@@ -505,7 +510,7 @@ def residues(F, c, m, plant=None):
     for d in range(m + 1):
         for i in range(d + 1):
             j = d - i
-            e = m if plant == "K4" else m - VF[i] - VF[j]
+            e = m - VF[i] - VF[j]
             out[(i, j)] = (int(C[i, j]), e)
     return out
 
@@ -517,7 +522,8 @@ def coords(g, m, plant=None):
         return False, None, None
     P = (m + 1) * (m + 2) // 2
     triv, vec, alt = True, {}, {}
-    for blk, (c, eps) in enumerate(((1, 1), (2, 1), (1, 2), (2, 2))):
+    order = ((1, 1), (1, 2), (2, 1), (2, 2)) if plant == "K4" else ((1, 1), (2, 1), (1, 2), (2, 2))
+    for blk, (c, eps) in enumerate(order):
         res = residues(polys[eps][c - 1], c, m, plant)
         for (i, j), (cij, e) in res.items():
             if e <= 0:

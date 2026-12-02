@@ -1,0 +1,6 @@
+DECISIVE: K1 the transcription {'bytes': 6155, 'sha': '77f5dc85b6d8199f', 'cosets': 24, 'gens': 68, 'rref': 154, 'layers': [2, 2, 3, 7, 7, 7, 12, 14, 14]}: True
+DECISIVE: K2 G_2 on O_9 {'|<L, R> on O_9|': 24, 'distinct coset words': 24}: True
+DECISIVE: K3 literal permutations of O_2187 {'|O_2187|': 472392, 'fix O_9': True, 'g o g^-1': True, 'trivial below': True, 'cubes': True, 'ranks k = 3..7': [2, 2, 3, 7, 7], 'layers 8..11 identity': True}: True
+DECISIVE: K4 the chart at k = 11 and LAYERS {'Hensel': np.True_, 'maps well defined': True, 'l o L etc. identity': True, 'v_3 bound': True, 'g o g^-1': True, 'sheets fixed': True, 'trivial below': True, 'LAYERS match': True, 'RREF': True, 'ranks': [2, 2, 3, 7, 7, 7, 12, 14, 14], 'SLP compositions': 1162, 'matches under pair-major order': 6}: True
+DECISIVE: K5 the sifting and the cubing {'sifted': {'Reidemeister-Schreier': 96, 'conjugates': 272, 'cubes': 68, 'commutators': 2278}, 'unsifted': {'Reidemeister-Schreier': 0, 'conjugates': 0, 'cubes': 0, 'commutators': 0}, 'cubes trivial at level k': True, 'cubing ranks': [2, 2, 3, 7, 7, 7, 12, 14], 'sum': 68, '|G_11|': 6675081346648644270174858629562264}: True
+DECISIVE: VERDICT: the card holds where this seat checks it (K1-K5): True; {'K1': True, 'K2': True, 'K3': True, 'K4': True, 'K5': True}
