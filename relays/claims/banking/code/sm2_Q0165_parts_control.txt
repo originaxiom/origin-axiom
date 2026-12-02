@@ -1,0 +1,7 @@
+U1: A_cusp(i) within 1e-6 of 4 sqrt(2): False; A_cusp(omega) within 1e-6 of 6: True; L_2(i) within 1e-6 of 2.719257651: False; L_2 - L_max = pi (1 - 2/A_cusp) within 1e-9 at both: True
+family: both worlds unchanged under T, S and the mirror within 1e-20 for ell = 1/2, 1, 2, 3: True; the W- separations, read as the largest difference, within 5e-6 of the card's 0.087965, 0.069484, 0.13818: True
+DECISIVE: U1, A_cusp(i) = 4 sqrt(2) and A_cusp(omega) = 6 (within 1e-6), L_2(i) = 2.719257651 (within 1e-6), and L_2 - L_max = pi (1 - 2/A_cusp), an identity of B1838's definitions: False
+DECISIVE: main's frame keeps T, S and mirror invariance at every ell in {1/2, 1, 2, 3} within 1e-20: True; the card's separations 0.087965, 0.069484, 0.13818 reproduce as the largest difference of the W- 7-vector: True
+NOT RECOMPUTED: the power-law weights, N_exact by 2-D horoball quadrature, the Jacobian, the L_max corner on the 80-degree ray
+NOT DEFINED ON THE CARD: a joint, joints_removed, and Roadmap Rule 5's mergeability
+RESULT: the checks do not reproduce: ['A_cusp(i)', 'L_2(i)']
