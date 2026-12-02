@@ -83,10 +83,17 @@ RUN 2. Run 1 (outputs q0181_run1_*) printed H1 to H3 and H5 to H7 and was stoppe
 at 80 digits took 0.13 s a call, about 170 s an operator. Run 2 sums the same Lerch series directly (lerch_vec), for
 speed only; the condition is unchanged.
 
+RUN 3. Run 2 printed H4 False (this seat's solver; see q0181_posthoc_h4.py). Its control exited 1 by a crash, not a
+catch: the H3 plant made a fixed set among the eight words positive-dimensional, which sympy's solver returned without
+Z, and the H8 plant made mpmath's eig fail to converge; the H5 plant (forms with a = c counted for b < 0) was inert,
+there being no such form at a class-number-one discriminant. Run 3 changes only the plants' paths: H3 counts an
+unsolvable system as a failure, a failed eig gives nan, and the H5 plant now counts imprimitive forms. The unplanted
+computation and the condition are unchanged.
+
 PLANTS (--control: all at once; --plant H#: one alone; exit 1 if caught): H1 M = L R^2 in place of L R; H2 ST replaced
-by S^2 in the elliptic classes; H3 R(X, Y, Z) = (Z, Y, Y Z + X); H4 A read as pi min |M_21|; H5 the forms counted with
-a = c counted for b < 0 too; H6 E(tau, 2)'s constant term doubled; H7 E_2* = E_2 - 6 / (pi y); H8 the
-collocation's operator with (u + k)^(-s) in place of (u + k)^(-2s).
+by S^2 in the elliptic classes; H3 R(X, Y, Z) = (Z, Y, Y Z + X); H4 A read as pi min |M_21|; H5 imprimitive forms
+counted too (since run 3; run 2's H5 plant was inert); H6 E(tau, 2)'s constant term doubled; H7 E_2* = E_2 - 6 / (pi y);
+H8 the collocation's operator with (u + k)^(-s) in place of (u + k)^(-2s).
 """
 import itertools
 import math
@@ -302,15 +309,20 @@ def h3():
         try:
             sols = [tuple(s_) for s_ in (sp.solve_poly_system(list(G.exprs), X, Y, Z) or [])]
         except Exception:
-            sols = [(d[X], d[Y], d[Z]) for d in sp.solve(list(G.exprs), [X, Y, Z], dict=True)]
+            try:
+                sols = [(d[X], d[Y], d[Z]) for d in sp.solve(list(G.exprs), [X, Y, Z], dict=True)]
+            except Exception:
+                fuchs = None
+                break
         for s_ in sols:
             vals = [complex(sp.N(v, 40)) for v in s_]
             if all(abs(v.imag) < 1e-25 and v.real > 2 for v in vals):
                 fuchs += 1
     ok = (cnt2 == 20 and cnt3 == 2026 and other == 0 and all(trip) and finite == 26
           and sorted(pos_dim) == sorted(["LLL", "RRR", "LLLL", "RRRR"]) and fuchs == 0)
+    fuchs = "unsolved" if fuchs is None else fuchs
     say("H3 traces of the 2046 positive words: 2 for %d, >= 3 for %d, other %d; the three fixed triples %s; "
-        "length <= 4: finite %d, positive-dimensional %s; real fixed points with X, Y, Z > 2 among the eight: %d: %s"
+        "length <= 4: finite %d, positive-dimensional %s; real fixed points with X, Y, Z > 2 among the eight: %s: %s"
         % (cnt2, cnt3, other, trip, finite, sorted(pos_dim), fuchs, ok))
     return ok
 
@@ -541,9 +553,9 @@ def class_number(D):
             c = (b * b - D) // (4 * a)
             if c < a:
                 continue
-            if b < 0 and (a == c) and "H5" not in PLANT:
+            if b < 0 and (a == c):
                 continue
-            if math.gcd(math.gcd(a, abs(b)), c) != 1:
+            if math.gcd(math.gcd(a, abs(b)), c) != 1 and "H5" not in PLANT:
                 continue
             h += 1
             forms.append((a, b, c))
@@ -752,7 +764,10 @@ def operator(s, r, nodes, coef):
 
 
 def spectrum(A):
-    ev = mpm.eig(A, left=False, right=False)
+    try:
+        ev = mpm.eig(A, left=False, right=False)
+    except RuntimeError:
+        return [mpm.nan, mpm.nan]
     return sorted(ev, key=lambda v: -abs(v))
 
 
