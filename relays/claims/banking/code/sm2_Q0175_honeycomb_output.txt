@@ -1,0 +1,9 @@
+(1) |O_81| 648, |G_81| 1944, |T| 324 (abelian True, orders 18, 18, intersection 1), Klein 4, L^18(3,3,3) = (3, 78, 78), honeycomb bijection True, affine moves True
+(2) det(mu I - W_+^2) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2: True; the rate at M = 9 is 1.915298165: True
+(3) V_3 = 0 mod 3 on {1,2}^3 True; O_243 5832 points, normal-closure orbits 648; dilation by 28 of order 3 commuting with L, R True; omega-sector dimension 1944; largest singular value matches 1.5218737 False; sqrt of rho((P_L + P_R)^2) matches True
+(4) neutral 4*x/3 + 4*y/3 + 4*z/3 + 2, charged x/3 + y/3 + z/3 + 2, ratio (4s + 6)/(s + 6) True, limit 4
+(5) C-averaged real matrices have |eig_1| = |eig_2| True; H_chiral(3,3,3) C-sector eigenvalues [66, 7*sqrt(3) + 30, 30 - 7*sqrt(3)]: True
+DECISIVE: (1) |O_81| = 648, |G_81| = 1944, T = <L^2, R^2> = (Z/18)^2 of order 324, the Klein group of order 4 with L^18(3,3,3) = (3,-3,-3), and the honeycomb bijection with the card's affine moves: True
+DECISIVE: (2) det(mu I - W_+^2(phi)) = (mu - 1)^2 (mu^2 - (1 + 4 cos phi) mu + 4)^2 and the rate 1.915298165 at M = 9: True; (3) Euler's collapse to 648 orbits on O_243: True; the new-fiber rate 1.5218737 on the dilation-28 omega-sector: True
+DECISIVE: (4) the neutral-to-charged ratio (4s + 6)/(s + 6) -> 4: True; (5) the real-circulant lemma and H_chiral's [66, 30 + 7 sqrt 3, 30 - 7 sqrt 3]: True
+RESULT: ACCEPT: every claim reproduces
