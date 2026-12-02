@@ -21836,3 +21836,10 @@ experiment. The first one shows, level by level up the Markoff tower, how the le
 and forth around a known bound.
 
 0 of 19.
+
+## 2026-12-02 — The checks name results that vary and have no figure yet (S306p)
+
+**What happened.** The repository's checks now name, as a reminder, the recent results whose numbers vary and that have
+no figure yet: today one study, the halving up the tower, and fourteen heard behaviours. They never block.
+
+0 of 19.

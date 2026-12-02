@@ -165,6 +165,8 @@ def test_the_view_on_main_is_what_its_queue_commit_gives():
 def test_views_generated_carries_the_advisory_in_its_passing_sentence(monkeypatch):
     G = _load("gates_for_m116_sentence", "scripts/gates/gates.py")
     monkeypatch.setattr(G, "banked_advisory", lambda root=None: ["the count's draft does not cite Q9999"])
+    # CHANGED 2026-12-02 (main's M123): the figures' advisory shares the sentence, so it is held quiet here
+    monkeypatch.setattr(G, "figures_advisory", lambda root=None: [])
     ok, detail = G.gate_views_generated()
     assert ok and detail.endswith("; advisory: the count's draft does not cite Q9999"), detail
 

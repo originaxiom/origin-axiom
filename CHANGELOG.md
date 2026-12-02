@@ -1,5 +1,19 @@
 # Changelog
 
+## S306p THE FIGURES MODULE, PATCH 2: THE ADVISORY (P-887; main's M123 point 4) (2026-12-02)
+
+- **`scripts/figures/advisory.py`,** in `views-generated`'s passing sentence, never a refusal: the arcs and the heard
+  ledger's lines whose outputs vary and carry no plate.
+- **"Varies" is read by form:**
+  - an arc from B2025 on whose committed JSON holds a list of three numbers or more, or of three tables sharing a
+    numeric field; or whose text runs, read together, hold three lines or more of one form "<words> <n>: ... <number>"
+    with n differing;
+  - a heard line whose words hold a run of three numbers or more.
+- **"Carries a plate":** `docs/figures/MANIFEST.json` names a plate owned by the arc, or drawing the line.
+- **On main today:** B2025 (the halving up the tower) and fourteen heard lines; H37 and H38 are drawn by the tower's plate.
+- **Tests:** `tests/test_figures_advisory_m123.py`, five; on main's head the module is missing and all fail. Each of nine
+  changes to the rules fails a test.
+
 ## S306p THE FIGURES MODULE, PATCH 1: THE SHARED STYLE AND THE PLATE (P-887; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; main's M123) (2026-12-02)
 
 - **`scripts/figures/style.py`:**

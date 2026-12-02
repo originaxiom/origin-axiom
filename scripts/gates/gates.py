@@ -1219,7 +1219,21 @@ def gate_views_generated():
     if stale or new:
         return False, ("generated views out of date (regenerate: python3 scripts/views/generate.py "
                        "AND python3 scripts/views/spine.py): " + ", ".join(stale + new))
-    return True, f"ok ({len(before)} views current)" + "".join("; advisory: " + w for w in banked_advisory())
+    return True, f"ok ({len(before)} views current)" + "".join("; advisory: " + w for w in banked_advisory() + figures_advisory())
+
+
+def figures_advisory(root=ROOT):
+    """(main's M123 point 4) the arcs and heard lines whose outputs vary and carry no plate (scripts/figures/advisory.py);
+    never a refusal"""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("figures_advisory_for_gates",
+                                                      os.path.join(ROOT, "scripts", "figures", "advisory.py"))
+        FA = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(FA)
+        return FA.clauses(root)
+    except Exception as exc:                      # advisory: it never turns the gate red
+        return ["the check of the figures did not run: %s" % exc]
 
 
 def banked_advisory(root=ROOT):
