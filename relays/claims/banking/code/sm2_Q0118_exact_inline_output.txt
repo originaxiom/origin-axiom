@@ -1,0 +1,10 @@
+c* = Re c at Re tau = 0.0025: spread over Re tau = 0.01, 0.005, 0.0025 at 3.1i, 3.5i, 1.6i: ['2e-10', '1e-11', '2e-06'] (the card: 5e-5 at 1.6i); below 1e-4 at all three: True; the stuck c at 3.1i (track on Re tau = 0) within 1% of 8.19e-4: True
+order 12 at 3.1i: 48 lines, 192 readings (2 horocycles x 2 readings); every lepton m1/m3 at most 1e-12 at c*: True; at the stuck c the largest is within 1% of 8.814e-10 (Q0): True, so above 1e-12: True
+order 9 at 3.5i: 36 lines, 144 readings; every lepton m1/m3 above 1e-12: True; some below the sealed 1e-6 bar: True
+row 315: B1701's first nine tied lines [('0', '1/6'), ('0', '1/2'), ('0', '5/6'), ('1/6', '0'), ('1/6', '1/6'), ('1/6', '1/3'), ('1/6', '1/2'), ('1/6', '2/3'), ('1/6', '5/6')] at 1.6i (c*) and 0.5 + 2.4i, all sectors and B1701's readings, both horocycles, exact and small-cut norms: max |m2/m3 - 1| below 1e-12: True
+DECISIVE: on Re tau = 0, track() returns the stuck c (8.19e-4) and c* = lim Re c from Re tau > 0 is stable below 1e-4: True
+DECISIVE: order 12 at 3.1i, all 48 lines, both horocycles and readings: lepton m1/m3 at most 1e-12 at c*, and Q0 = the largest at the stuck c within 1% of 8.814e-10: True
+DECISIVE: order 9 at 3.5i, all 36 lines: lepton m1/m3 above 1e-12 everywhere at c*, and below the sealed 1e-6 bar somewhere: True
+DECISIVE: row 315 on B1701's first nine tied lines, exact and small-cut norms: max |m2/m3 - 1| below 1e-12: True
+NOT DECIDABLE FROM THE CARD: row 324, whose sample (at most 16 lines per order, seed 1729) is drawn by the producer's own script
+RESULT: RETURN: the defined readings hold; row 324's sample is not on the card
