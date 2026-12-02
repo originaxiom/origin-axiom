@@ -1,0 +1,22 @@
+{
+ "card": "Q0173",
+ "card_commit": "c7c79fb590d27b92b8aa3aad32b08fac5c61da21",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The refile writes out what this seat's return of Q0154 asked for: O_{3^k}, the six moves as maps on triples, K_27 and Q_216. This seat's own code computes it exactly (python-flint rationals, sympy over Q(sqrt5)). E1: O_{3^k} has 72, 648, 5832 and 52488 triples at k = 3..6. Fix(C) is the card's three triples (3 + m 3^(k-1)) x 3 at every rung, at indices [0, 28, 57], [0, 228, 457], [0, 1980, 3961] and [0, 17604, 35209]. K_27 from g_1 and g_2 has order 27, with element orders 1 x 1, 3 x 8 and 9 x 18 (Z/9 x Z/3). It acts freely and is normal under L, R, C and sigma, and its induced maps are well defined. Q_216 has 216 classes, with Fix_Q(C) at indices [0, 13, 24]: [(3, 3, 3)], [(3, 30, 219)] and [(3, 57, 192)]. The 6-move diameters from Fix(C) are [4, 12, 24, 24, 8], and the Green's bound has 0 violations in 933 pairs. E2: Sigma_DN(6I - W_6) is a symmetric Z/3 circulant with row sum 0 and conductances 32/33, 6988510688/10378932597 and 177497/223284. Sigma_eff(7I - W_6) gives the card's three conductances exactly. Sigma_DN(6I - Y_1) has O_27's row as written, vorticity 0 on O_27 and O_81, and Q_216's row as written, with vorticity 1093042274919803276/11143813408942530379. On Q_216, Sigma_eff(10I - Y_1) is a circulant with c_2/c_1 the card's ratio 15945645957636443157477050046095568726491/782434023953311476366082730840268452111. E3: Sym^2((LR)^n) has spectrum (phi^(4n), 1, phi^(-4n)) and the condition numbers as written for n = 1..4. The bidirectional Cesaro average has eigenvalues (Lambda_N, 2N + 1, Lambda_N)/(2N + 1), with Lambda_N - (2N + 1) = sum (phi^(2k) - phi^(-2k))^2, for N = 1..6. Scope: the all-N statement is checked for N = 1..6, not proved; E4's Haar scrambling is not recomputed. The control drops the K_cusp terms from Y_1: Q_216's vorticity falls to 0, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0173_own.py",
+  "sha256": "c41015bbb21285d9",
+  "run_as": "python3 relays/claims/banking/q0173_own.py",
+  "control": "python3 relays/claims/banking/q0173_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "62ef05b63bcb97d1"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
