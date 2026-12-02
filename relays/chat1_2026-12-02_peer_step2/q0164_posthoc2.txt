@@ -1,0 +1,6 @@
+level 2: under T 1.7e-41, under S 3.4e-41
+level 3: under T 3.4e-41, under S 6.5e-41
+level 4: under T 2.3e-41, under S 1.1e-41
+level 5: under T 1.7e-41, under S 3.4e-41
+level 6: under T 2.9e-41, under S 3.1e-41
+level 7: under T 3.4e-41, under S 2.3e-41
