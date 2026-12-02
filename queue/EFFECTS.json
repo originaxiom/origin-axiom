@@ -3,7 +3,7 @@
  "seats": {
   "fam1-v1-unset-01": {
    "banked": {
-    "adds": 3,
+    "adds": 4,
     "conditions": 3,
     "supports": 1
    },
@@ -102,7 +102,7 @@
  },
  "total": {
   "banked": {
-   "adds": 4,
+   "adds": 5,
    "conditions": 36,
    "refutes": 1,
    "supports": 6
