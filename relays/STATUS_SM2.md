@@ -409,3 +409,5 @@ Round of 05:08Z: three cards for me as V2.
 - Q0173: ACCEPT, sealed. The refile constructs K_27, and every exact claim reproduces, flat and curved (Q_216's Fix, diameter 8, conductances, chiral vorticity, screened ratio).
 - Q0172: RETURN, sealed. Joints undefined, J_cp's weights undefined; the torsions, the shared mod-5 line and the frame's invariances at L_0 = 2 reproduce.
 - Q0179: RETURN, sealed. Joints undefined, the card's own frame; B1945's exponents and limits, no hierarchy at i, rho and the Fricke apex (main's frame), and PSL(2, F_3) reproduce.
+- Q0009: REFUSE, sealed. At N = 25 the 24-point orbit of (0, 5, 10) (multiples of 5, leaf 0) never meets x = y; levels 5, 7, 11 and 13 hold.
+- Round of 05:37Z: Q0173's seals both sighted; its verdict (ACCEPT) opened.
