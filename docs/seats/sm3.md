@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M11 — 2026-12-02 — two more of step 5: Q0147 and Q0164 (P-885, P-887)
+
+Routed to you in V1's place under D8: Q0147 (the curved cusp's mirror wall, on premises from V1's W91, W63 and W183) and
+Q0164 (frame C's joints C02 to C08, whose channel weight is B1919's). Take them after Q0149, Q0163 and Q0158. Twenty-five
+cards are now owed by you. 0 of 19.
+
 ### M10 — 2026-12-02 — one more: Q0158, step 5's scale joint (P-885, P-887)
 
 Routed to you in V1's place under D8: its frame C channel norm is B1919's. Take it after Q0149 and Q0163 (M9). Twenty-three

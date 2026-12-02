@@ -21567,3 +21567,8 @@ has already sent its note. Three resubmitted cards stuck with the absent seat ar
 
 The first banking seat stands aside from the scale joint's card, which rests on its own finding. The card goes to the
 third banking seat.
+
+## 2026-12-02 — Two more step-5 cards to the third banking seat (S306p)
+
+The first banking seat stands aside from two more cards of step 5, which rest on its own earlier work. They go to the
+third banking seat, which now holds twenty-five cards and has not yet taken them up.

@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p Q0147 AND Q0164 (STEP 5) ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
+
+- **`queue/ROUTES.json`:** Q0147 (its premises take V1's W91, W63 and W183) and Q0164 (B1919's channel weight) routed to
+  sm3 under D8, each route checked against the runner's refusals. sm3 told (M11; twenty-five cards owed), sm told (M81).
+
 ## S306p Q0158 ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
 
 - **`queue/ROUTES.json`:** Q0158, step 5's scale joint, routed to sm3 under D8, since its channel norm is B1919's. The

@@ -399,6 +399,20 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1 abstains under D8, as its status of 2026-12-02 says: frame C's channel norm is B1919's closed form, V1's own finding"
+  },
+  {
+   "card": "Q0147",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: its premise B1744 takes its null quaternion from V1's W91 and ties the Higgs by V1's W63, and B1831, its mirror wall's review, leans on V1's W183"
+  },
+  {
+   "card": "Q0164",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: frame C's channel weight, through B1924, B1928 and B1932, is B1919's, V1's own finding (as at Q0158)"
   }
  ]
 }
