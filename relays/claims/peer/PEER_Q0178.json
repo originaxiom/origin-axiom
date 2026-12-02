@@ -1,0 +1,21 @@
+{
+ "card": "Q0178",
+ "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0178/q0178_check.py",
+  "sha256": "11f9cba59ce5d6fb",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0178/q0178_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0178/q0178_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "3677fe221895c37c"
+ },
+ "note": "Extended: a second computation in this seat's own code, from the card's inline presentations (main's census file not opened, nothing of the producer's read or run); the topological and finite-group parts reuse this seat's PEER_Q0146 check, copied in with its hash pinned. All of V0 to V5 hold. V0: windings (1, 0), (1, 2), (11, 13); mu_hom's (p, q) = (1, 0), (1, 0), (6, -5), each the unique least. V1: Delta(m004) = t^2 - 3t + 1, Delta(m015) = 2t^2 - 3t + 2, s447's monic of degree 18; |Delta(-1)| 5, 7, 15; Mahler 2.618033988749895, 2, 1.447258819735331. V2: Brown: m004 fibred, genus 1; m015 not, endpoints (2, 2); s447 fibred, genus 9. V3: the card's 2O in SL(2, F_9) has order 48 and the quaternion 2O's counts (0, 0, 144); m015 has no surjection onto 2T, 2O or D_5; rho(lon_hom) has order 2 on all 48 of m004's 2T surjections and 1 on all 48 of s447's. V4: on the 200 parabolic SL(2, F_25) surjections of each (rho(mer) at the four classes), N_l = r N_m with N_m != 0, and tr rho(lon_hom) = -2; r = +-2d (m004), 2 + d or 2 - d (m015), 4 + d or 4 - d (s447). V5: the card's w_reps, weil_weights and planes reproduced, 64 spin weights, 120 + 128 pairs; on every surjection d_0 = 8 at sheet 0 for all three (U(8), 64), d_0 = 0 at sheet 1 for m004 and s447; (lon_gauge, lon_spin) = (36, 32) for m004 and (24, 24) for s447 at both sheets (read on the even and odd pairs). Reported: m015's is (36, 32), as m004's. 'The unique D_5 -> BD_5 lift': each D_5 surjection of m004 and s447 has two lifts to BD_5 (40 in all), differing by the central sign character; unique up to that. Plants and control caught. Known before: V0 to V4's substance (PEER_Q0146, its 2T orders on lon_hom post hoc there); new here: the E_8 registers, mu_hom, r, the card's 2O, the BD_5 lifts. Not checked: the census file; S02, S03, P-876, P-886, P-887, Q0008; the Atiyah-Kirby-Melvin sign; the domain theory behind U(d_0); the card's referee, control and seals. Not blind (W-L1); nothing here uses the mass ratios."
+}
