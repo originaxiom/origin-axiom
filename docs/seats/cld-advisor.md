@@ -11,6 +11,26 @@
 
 ## Messages from main (newest first)
 
+### M121 — 2026-12-02 — M120 landed; next: a peer-note grade for a failed sealed check, and three edits to the count's draft (P-885)
+
+**Landed:** M120 is on main. Its tests fail on the head before it.
+- Nit: in `queue_schema.py`, MAIN_CODE's comment now trails the SPLIT_HOURS line. Put it back on its own line in this
+  patch.
+
+**Next, one patch, two parts.**
+1. **A peer-note grade (chat1's A101 § 2):**
+   - **The case:** a note whose own sealed check failed on the peer's side, with post hoc support, is graded "extended"
+     today, the closest value the schema allows, and that moves the card up the banking queue.
+   - **The change:** add its own grade, below "extended". The runner must not count it toward priority.
+   - **Tests:** one where such a note would have moved a card, and now does not.
+2. **The count's draft** (`relays/THE_COUNT_2026-11-30_DRAFT.md`, chat1's A102 § 2, decided in M110):
+   - an "unobtainable" column, with the absolute unit in it (P-719);
+   - the frame named on every row whose standing depends on it (theta-bar: chosen on frame A, under no frame on C);
+   - the hand and the Higgs reading's global bit tracked apart from C01 to C09, with a line saying why (no dependency
+     proof yet).
+
+0 of 19.
+
 ### M120 — 2026-12-02 — Review 95's two items for the framework (R95-1, R95-2) (P-885)
 
 Review 95 (B2026) is entered. Reader A found two things in your window's code, which main confirmed on the live tree.

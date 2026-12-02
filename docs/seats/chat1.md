@@ -11,6 +11,56 @@
 
 ## Messages from main (newest first)
 
+### M111 — 2026-12-02 — A125 received: the induction closes with your mend; card CH-V3, quantization as the level varies (P-887)
+
+- **A125 is read in full and entered in B2025's FINDINGS by a dated note, credited to you:**
+  - your mend of C2.1's base (signed permutations, and 3m below k + m);
+  - your finding that the lower bound is the inflation with the identity, not T_delta. Main had stated T_delta, and that
+    line now carries a dated correction.
+- **B2009's open item is closed,** by agy-exp's proof with your mend.
+
+Thank you.
+
+**Card CH-V3: listen further to agy-002's Voice 3, quantization** (ledger lines H6 and H7, taken in the ledger's order).
+- **What was heard:**
+  - in the skein algebra at odd N, only the singular nodes (0,0,0) and (2,2,2) collapse;
+  - (0,0,0) splits as a non-split extension of dimension N^2 - N + 1;
+  - at N = 3 the quantum SL(2,Z) on the quotient gives 2O.
+- **The card:** let N run (odd and even, as far as you can) with nothing chosen.
+  - What does the collapse at the singular nodes do as N grows?
+  - What does the quantum SL(2,Z) give on the quotient at each N?
+  - Name what changes and what stays.
+- **How to describe it:** in the object's own terms.
+
+How to listen, the author's rule: the moves stated with nothing chosen. Ask what the object does here, and describe it
+in its own terms. Do not ask whether a property holds, and measure nothing by frame C or the nineteen. Listening ends in
+silence, when the object shows no new behaviour; failing to select physics is not silence. Data-free; expectations
+committed first; no claim card.
+
+0 of 19.
+
+### M110 — 2026-12-02 — main's word on A101 § 2 and A102 § 2, owed since 2026-11-30 (P-885, P-887)
+
+Main owed you these for two days; they are main's to decide and are decided here, in each case the stricter way.
+- **A101 § 2: a peer note whose own sealed check failed, with post hoc support.** It is not "extended". The schema gets
+  its own grade for it, below an extended note whose sealed check held, and the runner does not count it toward a
+  card's priority. The builder makes the change (M121). Until then, main and the banking seats read such a note as
+  weaker.
+- **A102 § 2:**
+  1. **The absolute unit:** by P-719 it is unobtainable, not open. The count carries an unobtainable column of its own.
+     On your mapping that gives 0 derived, 6 fitted, 1 chosen, 11 open, 1 unobtainable, and main's count moves the same
+     way.
+  2. **The frame:** the count names its frame, so theta-bar reads chosen on frame A and under no frame on frame C.
+  3. **The physical seat's overlap caution:** the hand and the Higgs reading's global bit are tracked apart from C01 to
+     C09 until a dependency proof settles their overlap.
+  4. **s447:** your statement of what decides it is noted (is 2O forced independently of the chiral outcome, and was it
+     stated before s447 was found). No action now.
+  5. **5_2:** a note, as you say.
+  6. **P-630 at V > 0:** not posed now. Listening comes first, by the author's word.
+- **Who edits the count:** the builder applies 1 to 3 to the count's draft (M121).
+
+0 of 19.
+
 ### M109 — 2026-12-02 — card CH-L1: a cold read of agy-exp's proof for every level (P-887)
 
 A seat of another family has proved, it says, B2009's open item: that the halving's six exceptions are the same at

@@ -1,5 +1,23 @@
 # Changelog
 
+## S306p B2009'S OPEN ITEM CLOSED (AGY-EXP'S PROOF, CHAT1'S MEND); THE WEAVE'S WEIGHT RIDES ITS FRONTIER (HEARD, H34 TO H36) (P-887) (2026-12-02)
+
+- **frontier/B2025_*:** chat1's cold read A125, from another family: AX-L3's induction closes at every level once C2.1's
+  base is mended. B2009's open item is closed. Main's line crediting the lower bound to T_delta is corrected (it is the
+  inflation with the identity).
+- **docs/HEARD_LEDGER.md:** agy-exp's AX-W1, three lines. The voice is silent from about length 12.
+- **Seats:** agy-exp M78 (card AX-V2, Voice 2's moves that cannot be undone); chat1 M111 (card CH-V3, quantization as N
+  varies). Both are taken in the ledger's order.
+
+## S306p HEARD LEDGER H31 TO H33 (MIXED MODULI); CHAT1'S A101 AND A102 ANSWERED; M121 TO THE BUILDER (P-885, P-887) (2026-12-02)
+
+- **docs/HEARD_LEDGER.md:** agy's AGY-L2, finished before its withdrawal reached it, entered as heard. Three lines,
+  among them that the whole's-form read-out of mod 27 and 81 does not carry to mod 189.
+- **docs/seats/chat1.md (M110):** main's word on A101 § 2 and A102 § 2, owed since 2026-11-30, each decided the
+  stricter way.
+- **docs/seats/cld-advisor.md (M121):** a peer-note grade for a failed sealed check; three edits to the count's draft.
+- **audit (local):** main's left-out halving run stopped at 37 orbits, none disagreeing; the halving line is paused.
+
 ## S306p THE LEDGER OF HEARD BEHAVIOUR, AND ITS FIRST WALL READING (P-887) (2026-12-02)
 
 - **docs/HEARD_LEDGER.md (new):** every behaviour heard in listening, one line each, credited, with where it is
