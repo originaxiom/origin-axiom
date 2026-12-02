@@ -228,14 +228,13 @@ def enumerate_det_minus1_geodesics(max_abs_trace: int = 50) -> List[Dict[str, An
         r, s = M[1]
         g_content = math.gcd(math.gcd(abs(r), abs(s - p)), abs(q))
         order_disc = (tr * tr + 4) // (g_content * g_content)
-        fund_disc = int(sp.core.numbers.ilcm(1, 1))
         # Compute squarefree core of tr^2 + 4
         core = 1
         for pr, exp in sp.factorint(tr * tr + 4).items():
             if exp % 2 == 1:
                 core *= pr
         fund_disc = core if (core % 4 == 1) else (4 * core)
-        conductor = int(sp.isqrt(order_disc // fund_disc))
+        conductor = math.isqrt(order_disc // fund_disc)
         rows.append({
             "cf_odd": list(c),
             "odd_len": len(c),

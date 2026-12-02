@@ -84,7 +84,7 @@ Form = Tuple[int, int, int]
 
 
 def isqrt_floor(n: int) -> int:
-    return int(sp.isqrt(n))
+    return math.isqrt(n)
 
 
 def reduced_forms_of_disc(delta: int) -> List[Form]:
