@@ -282,7 +282,8 @@ reason holds or cannot be shown wrong; VERIFIED only after main recomputes the d
   round refuses (a settler signed with a seat's code, a card settled twice) also holds the rule back, and the report says
   the rule waits on it.
 - **Main's own cards** stay with the author or the auditor, and the report says the rule does not move them.
-- **The schema:** for a seat's card, the runner may move SPLIT to RETURNED, and to nothing else.**]**
+- **The schema:** for a seat's card, the runner may move SPLIT to RETURNED, and to nothing else; and only 6 hours or
+  more after the split's entry (`queue_schema.SPLIT_HOURS`, the one number the round reads too; Review 95's R95-2).**]**
 
 **The rounds dispatch the next** (main's M83): a round that moved a card or left one for later dispatches the next
 round itself, by a job that holds only the right to dispatch; a round with nothing to do ends the chain, and the hourly
@@ -388,7 +389,9 @@ On 2026-12-01 main's hand-kept count draft had missed three banked cards for day
 - **Refiles:** a card refiled by a banked card is shown once, on its refile's row, as "Q0119 (refiles Q0110 ← Q0045)".
 - **The commit:** the view names the queue's commit it was built from. The gate `views-generated` rebuilds it from that
   commit (`generate.py --as-pinned`), so its answer for a commit of main does not move with the queue. Regenerating
-  (`python3 scripts/views/generate.py`) builds it from `origin/queue` as fetched.
+  (`python3 scripts/views/generate.py`) builds it from `origin/queue` as fetched. Where the commit it names cannot be
+  read (a shallow clone, a pruned ref), the gate keeps the view as it stands and its sentence says so (Review 95's
+  R95-1).
 
 **The check, advisory.** Each card the view lists, but those under "none", must be cited in the count's draft
 (`relays/THE_COUNT_*.md` on main), by its id or the id of a card its chain names. The uncited ones are named on two
