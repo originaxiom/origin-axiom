@@ -1,0 +1,22 @@
+{
+ "card": "Q0184",
+ "card_commit": "71cb26d1117ab9a115d5e5ca7e57d59a30c27b21",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code checks the card's displayed functional exactly (sympy). For the cyclic triangle incidence, B B^T = 3I - e e^T. D = [sqrt(c) B, sqrt(w) I] gives D D^T = c(3I - e e^T) + w I symbolically. At w = 0 (with B alone), at w = 2/5 and at w = 1: ker H = ker D^T and range H = range D. Gauss is solvable exactly on the admissible densities, e^T rho = 0 at w = 0 and every density at w > 0. E_* = D^T H^+ rho solves it and is orthogonal to ker D, so it has the least norm. V = rho^T H^+ rho / 2 > 0 on every nonzero admissible density tested. At w > 0 the uniform part of V is (e^T rho)^2 / (6w). For a homogeneous quadratic density, V(lambda u) = lambda^4 V(u) and dV/dlambda at 1 is 4V; with a quadratic F_2 the derivative is 2 F_2 + 4V. Scope: the card's general statements (positivity on every admissible density; the stationarity consequence) are checked on symbolic c, w and on rational instances, not proved; the electric interpretation is the card's hypothesis. The control flips the Coulomb sign: positivity fails, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0184_own.py",
+  "sha256": "401a6322a1921f29",
+  "run_as": "python3 relays/claims/banking/q0184_own.py",
+  "control": "python3 relays/claims/banking/q0184_own.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "576b010cdf2a09c9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0185",
+ "card_commit": "8805609b8d69b62065cd12e2e636496e6f9b396d",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The refile supplies what main's settlement of Q0178 asked for: the SL(2, F_25) surjections and the register weights stated as replayable data. This seat replays them against its own code from Q0178, which recomputes, from the inline presentations (equal to main's census records): Mahler measures s447 < m015 < m004; |Delta(-1)| = 5, 7 and 15; HNN fibredness (m004 genus 1, m015 not fibred with endpoints (2, 2), s447 genus 9); and the finite-target surjections (m015 none onto 2T, 2O or D_5; 2T holonomy of lon_hom of order 2 and 1). Onto SL(2, F_25) there are 8 SL-orbits of parabolic surjections per manifold, all with tr(rho(lon_hom)) = -2. The spinor kernel goes from 8 to 0 under the sheet lift on m004 and s447, and m015 keeps 8. The longitudinal (gauge, spinor) multiplicities are (36, 32) and (24, 24). Replay of the card's data: each listed PGL(2, F_25)-orbit representative (16 on m004, 16 on m015, 24 on s447) is a surjection onto SL(2, F_25), with pairwise distinct trace triples. Counting every surjection here, grouped by trace triple (one generation test per absolutely irreducible triple, tr[a, b] != 2), gives exactly 16, 16 and 24 orbits of size 15600 with the same triples, so the lists are complete. Each listed parabolic representative, in both SL-halves, gives its stated (eps_m, eps_l, r), and their set equals this seat's. The spin_weights multiset and all five 248-mode multisets (m004 with sheet 0 and 1, m015 with sheet 0, s447 with sheet 0 and 1) equal this seat's weights exactly. Scope: Brown's and Stallings' theorems, Atiyah-Kirby-Melvin's sign and Q0008's branching are read from the card. The control omits the sheet lift: m004's kernel stays at 8, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0185_own.py",
+  "sha256": "4403b6adc1269cf9",
+  "run_as": "python3 relays/claims/banking/q0185_own.py",
+  "control": "python3 relays/claims/banking/q0185_own.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "beef8fce4231ed9c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
