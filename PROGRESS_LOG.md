@@ -21680,3 +21680,8 @@ had been doing exactly that, and has stopped. The listening line resumes where i
 
 The roots card split. One checker could not replay its E_8 part, for which the card gives no data. It is returned to be
 refiled with that data, and nothing in it is found wrong.
+
+## 2026-12-02 — A signing mistake that held two cards (S306p)
+
+Main had signed two settlements with its seat code instead of "main", so the queue refused them and one card sat split for
+three rounds after main thought it settled. Both are corrected.

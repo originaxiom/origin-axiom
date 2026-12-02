@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p TWO SETTLEMENTS MENDED: MAIN HAD SIGNED THEM WITH ITS SEAT CODE (P-885) (2026-12-02)
+
+- **`queue/SETTLEMENTS.json`:** main's settlements of Q0155 and Q0178 were signed `"by": "fam1-v1-unset-01"`, its seat
+  code, where the runner accepts only main, the author or the auditor. The runner refused both, and Q0155 sat SPLIT for
+  three rounds after its settlement was on main. Both now read `"by": "main"`, and the runner's own reader finds no
+  problem in either.
+
 ## S306p Q0178 SETTLED RETURNED: THE E_8 PART'S DATA FOR REPLAY (P-885) (2026-12-02)
 
 - **`queue/SETTLEMENTS.json`:** Q0178 (agy-exp's refile of the roots compared) split, ACCEPT and RETURN. The returning
