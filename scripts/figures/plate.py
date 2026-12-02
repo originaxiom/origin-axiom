@@ -6,16 +6,27 @@ THE SPEC, a small declarative file `<name>.plate.json` beside the output it draw
 
     {"plate": "<id: lower case, digits, dashes>", "title": "...", "caption": "<plain words: what is shown>",
      "line": "<the gallery's group: the Markoff tower, the weave, the census, ...>",
-     "data": "<the output file, relative to the spec>" | "<branch>:<path>" (a file committed on a seat's branch),
-     "kind": "line" | "scatter" | "bar",
+     "data": "<the output file, relative to the spec>" | "<branch>:<path>" (a file committed on a seat's branch)
+             | {"<key>": "<a file, either way>", ...}       (several files: each series or value names its key, "data"),
+     "kind": "line" | "scatter" | "bar" | "categories",
      "x": {"label": "...", "scale": "linear" | "log"}, "y": {...},
      "series": [{"name": "...", "list": "<a list in the JSON, by its path>", "x": "<path in each item>",
                  "y": "<path in each item>"}
                 | {"name": "...", "pattern": "<a regular expression with groups x and y, one point per match>"}],
+                (a list may be a table: its values are the items; "absent": "skip" leaves out an item that lacks x or
+                 y, a thread not yet in the weave, and without it such an item is refused)
      "reference_lines": [{"axis": "x" | "y", "value": <number> | "<its path in the JSON>", "name": "<its name>",
                           "named_in": "<where the record names it: an arc B<n>, a register row P-<n>, a heard line
                                       H<n>, or a file of the repository>"}],
      "heard": ["H38", ...]}           (optional: the heard ledger's lines the plate draws)
+
+KIND "categories" [main's M124]: one bar per category and series, its count printed on it, for a count by modulus or by
+reading. The spec adds "categories": ["<label>", ...], and each series is {"name": "...", "values": [<one per category>]}.
+A value is a read, or a list of reads summed:
+    {"data": "<key>", "path": "<path in a JSON file>"}     ("absent": 0 when the file leaves a zero count out)
+    {"data": "<key>", "pattern": "<regular expression with group y>"}   the sum of y over every match; no match refuses
+    {"data": "<key>", "count": "<regular expression>"}                  the number of matches, none being 0
+Its x axis is the categories' label, with no scale.
 
 A path is dot-separated keys and list indices ("H_a_top3.0.0"). A JSON file is read by `list`; any file by `pattern`.
 
@@ -63,9 +74,9 @@ _spec.loader.exec_module(STYLE)
 MANIFEST = "docs/figures/MANIFEST.json"
 SPEC_GLOB = ("frontier/**/*.plate.json", "relays/**/*.plate.json", "docs/figures/**/*.plate.json")
 ID = re.compile(r"[a-z0-9][a-z0-9-]{1,60}")
-KINDS = ("line", "scatter", "bar")
+KINDS = ("line", "scatter", "bar", "categories")
 KEYS = {"plate", "title", "caption", "line", "data", "kind", "x", "y", "series"}
-OPTIONAL = {"reference_lines", "heard"}
+OPTIONAL = {"reference_lines", "heard", "categories"}
 NOTHING_COMPARED = "Nothing compared with data."
 
 
@@ -105,8 +116,17 @@ def spec_problems(spec):
         a = spec[ax]
         if not isinstance(a, dict) or not isinstance(a.get("label"), str) or a.get("scale", "linear") not in ("linear", "log"):
             bad.append("its %s axis needs a label and a scale, linear or log" % ax)
-    if spec["series"] == "all":
-        pass                                         # a seat's file in the form plate-data/1, every series it holds
+    keys = _data_keys(spec["data"])
+    if keys is None:
+        bad.append("its data is a file, or a table of files by key")
+        keys = set()
+    if "categories" in spec and spec["kind"] != "categories":
+        bad.append("it names categories but its kind is %s" % spec["kind"])
+    if spec["kind"] == "categories":
+        bad += _category_problems(spec, keys)
+    elif spec["series"] == "all":
+        if keys != {""}:
+            bad.append("a seat's file is drawn from one file")    # a seat's file in the form plate-data/1
     elif not isinstance(spec["series"], list) or not spec["series"]:
         bad.append("it draws no series")
     elif len(spec["series"]) > len(STYLE.SERIES):
@@ -116,10 +136,65 @@ def spec_problems(spec):
             if not isinstance(s, dict) or not isinstance(s.get("name"), str) or not (
                     ("list" in s and "x" in s and "y" in s) or isinstance(s.get("pattern"), str)):
                 bad.append("series %d names neither a list with x and y nor a pattern" % i)
+            elif isinstance(s, dict) and s.get("data", "") not in keys:
+                bad.append("series %d names a file the data does not hold: %r" % (i, s.get("data", "")))
+            elif isinstance(s, dict) and s.get("absent", "skip") != "skip":
+                bad.append("series %d: absent is \"skip\" or not given" % i)
     for i, r in enumerate(spec.get("reference_lines") or [], 1):
         if not isinstance(r, dict) or r.get("axis") not in ("x", "y") or not isinstance(r.get("name"), str) \
                 or "value" not in r or not isinstance(r.get("named_in"), str):
             bad.append("reference line %d holds axis, value, name and named_in" % i)
+    return bad
+
+
+def _data_keys(data):
+    """the keys a spec's data gives ("" for one file), or None when it is neither a file nor a table of files"""
+    if isinstance(data, str) and data:
+        return {""}
+    if isinstance(data, dict) and data and all(isinstance(k, str) and k and isinstance(v, str) and v
+                                               for k, v in data.items()):
+        return set(data)
+    return None
+
+
+def _read_problems(r, keys):
+    if isinstance(r, list):
+        return [] if r and all(not _read_problems(x, keys) for x in r) else ["a list of reads holds reads"]
+    if not isinstance(r, dict) or r.get("data") not in keys:
+        return ["a read names a file of the data"]
+    ways = [w for w in ("path", "pattern", "count") if isinstance(r.get(w), str)]
+    if len(ways) != 1:
+        return ["a read holds one of path, pattern or count"]
+    if set(r) - {"data", ways[0], "absent"} or ("absent" in r and (ways[0] != "path" or r["absent"] != 0)):
+        return ["a read holds data, its way and, for a path, \"absent\": 0, and nothing else"]
+    if ways[0] != "path":
+        try:
+            rx = re.compile(r[ways[0]])
+        except re.error:
+            return ["a read's expression does not compile"]
+        if ways[0] == "pattern" and "y" not in rx.groupindex:
+            return ["a read's pattern has no group y"]
+    return []
+
+
+def _category_problems(spec, keys):
+    bad = []
+    cats = spec.get("categories")
+    if not isinstance(cats, list) or not cats or not all(isinstance(c, str) and c for c in cats):
+        return ["its categories are a list of labels"]
+    if spec["series"] == "all" or not isinstance(spec["series"], list) or not spec["series"]:
+        return ["it draws no series"]
+    if len(spec["series"]) > len(STYLE.SERIES):
+        return ["it draws more than %d series" % len(STYLE.SERIES)]
+    for i, s in enumerate(spec["series"], 1):
+        if not isinstance(s, dict) or not isinstance(s.get("name"), str) or not isinstance(s.get("values"), list):
+            bad.append("series %d holds a name and values" % i)
+        elif len(s["values"]) != len(cats):
+            bad.append("series %d holds %d values for %d categories" % (i, len(s["values"]), len(cats)))
+        else:
+            for j, v in enumerate(s["values"]):
+                for b in _read_problems(v, keys)[:1]:
+                    bad.append("series %d, %s: %s" % (i, cats[j], b))
     return bad
 
 
@@ -194,31 +269,71 @@ def seat_data_problems(d):
     return bad
 
 
+def _items(obj):
+    """a list's items, or a table's values in its order"""
+    return list(obj.values()) if isinstance(obj, dict) else list(obj)
+
+
+def _read(r, raws, cache):
+    """the number a read gives (a list of reads: their sum)"""
+    if isinstance(r, list):
+        return sum(_read(x, raws, cache) for x in r)
+    raw = raws[r["data"]]
+    if "path" in r:
+        if r["data"] not in cache:
+            cache[r["data"]] = json.loads(raw.decode("utf-8"))
+        try:
+            return float(walk(cache[r["data"]], r["path"]))
+        except (KeyError, IndexError, ValueError, TypeError):
+            if r.get("absent") == 0:
+                return 0.0
+            raise ValueError("%s is not in %s" % (r["path"], r["data"]))
+    text = raw.decode("utf-8", "replace")
+    found = list(re.finditer(r.get("pattern") or r["count"], text, re.M))
+    if "count" in r:
+        return float(len(found))
+    if not found:
+        raise ValueError("the pattern %r finds nothing in %s" % (r["pattern"], r["data"]))
+    return sum(float(m.group("y")) for m in found)
+
+
 def points(spec, raw):
-    """[{name, points}] drawn from the file's bytes"""
-    out, parsed = [], None
+    """[{name, points}] drawn from the file's bytes (several files: a table of bytes by the spec's keys)"""
+    raws = raw if isinstance(raw, dict) else {"": raw}
+    out, parsed = [], {}
+    if spec["kind"] == "categories":
+        for s in spec["series"]:
+            out.append({"name": s["name"], "points": [[float(j), _read(v, raws, parsed)] for j, v in enumerate(s["values"])]})
+        return out, _refs(spec, None, raws.get(""))
     if spec["series"] == "all":
         try:
-            parsed = json.loads(raw.decode("utf-8"))
+            seat = json.loads(raws[""].decode("utf-8"))
         except ValueError:
             raise ValueError("the seat's data is not JSON")
-        bad = seat_data_problems(parsed)
+        bad = seat_data_problems(seat)
         if bad:
             raise ValueError("the seat's data: " + "; ".join(bad))
-        series = [{"name": s["name"], "points": [[float(x), float(y)] for x, y in s["points"]]} for s in parsed["series"]]
-        return series, _refs(spec, parsed)
+        series = [{"name": s["name"], "points": [[float(x), float(y)] for x, y in s["points"]]} for s in seat["series"]]
+        return series, _refs(spec, seat)
     for s in spec["series"]:
+        key = s.get("data", "")
         if "pattern" in s:
-            text = raw.decode("utf-8", "replace")
+            text = raws[key].decode("utf-8", "replace")
             pts = [[float(m.group("x")), float(m.group("y"))] for m in re.finditer(s["pattern"], text, re.M)]
         else:
-            if parsed is None:
-                parsed = json.loads(raw.decode("utf-8"))
-            pts = [[float(walk(item, s["x"])), float(walk(item, s["y"]))] for item in walk(parsed, s["list"])]
+            if key not in parsed:
+                parsed[key] = json.loads(raws[key].decode("utf-8"))
+            pts = []
+            for item in _items(walk(parsed[key], s["list"])):
+                try:
+                    pts.append([float(walk(item, s["x"])), float(walk(item, s["y"]))])
+                except (KeyError, IndexError, TypeError):
+                    if s.get("absent") != "skip":
+                        raise ValueError("series %r: an item lacks %s or %s" % (s["name"], s["x"], s["y"]))
         if not pts:
             raise ValueError("series %r draws no point from its file" % s["name"])
         out.append({"name": s["name"], "points": pts})
-    return out, _refs(spec, parsed, raw)
+    return out, _refs(spec, parsed.get(""), raws.get(""))
 
 
 def _refs(spec, parsed, raw=None):
@@ -226,6 +341,8 @@ def _refs(spec, parsed, raw=None):
     for r in spec.get("reference_lines") or []:
         v = r["value"]
         if isinstance(v, str):
+            if raw is None and parsed is None:
+                raise ValueError("reference line %r reads a path, which needs one file" % r["name"])
             if parsed is None:
                 parsed = json.loads(raw.decode("utf-8"))
             v = walk(parsed, v)
@@ -263,21 +380,36 @@ def build(spec_path, root=ROOT):
         if not named_in_record(r["named_in"], root):
             raise ValueError("%s: reference line %r cites %s, which the record does not hold" % (
                 spec_path.name, r["name"], r["named_in"]))
-    raw, src = read_source(spec_path, spec["data"], root)
-    series, refs = points(spec, raw)
-    folder, owner = where(spec_path, src, root)
-    stamp = ["%s; %s%s" % (owner, src["file"], (" on " + src["branch"]) if src.get("branch") else ""),
-             "SHA-256 %s" % src["sha256"], "commit %s. %s" % (src["commit"][:12], NOTHING_COMPARED)]
+    several = isinstance(spec["data"], dict)
+    raws, srcs = {}, {}
+    for key, d in (sorted(spec["data"].items()) if several else [("", spec["data"])]):
+        raws[key], srcs[key] = read_source(spec_path, d, root)
+    series, refs = points(spec, raws)
+    folder, owner = where(spec_path, srcs[min(srcs)], root)
+    if several:
+        stamp = [owner] + ["%s: %s%s, SHA-256 %s, commit %s" % (k, s["file"], (" on " + s["branch"]) if s.get("branch")
+                                                                else "", s["sha256"], s["commit"][:12])
+                           for k, s in sorted(srcs.items())] + [NOTHING_COMPARED]
+        where_from = {"sources": dict(sorted(srcs.items()))}
+    else:
+        src = srcs[""]
+        stamp = ["%s; %s%s" % (owner, src["file"], (" on " + src["branch"]) if src.get("branch") else ""),
+                 "SHA-256 %s" % src["sha256"], "commit %s. %s" % (src["commit"][:12], NOTHING_COMPARED)]
+        where_from = {"source": src}
     plate = {"title": spec["title"], "caption": spec["caption"], "stamp": stamp, "kind": spec["kind"], "x": spec["x"],
              "y": spec["y"], "series": series, "reference_lines": [{k: r[k] for k in ("axis", "value", "name")} for r in refs]}
+    if spec["kind"] == "categories":
+        plate["categories"] = list(spec["categories"])
     text = STYLE.svg(plate)
     rel_folder = folder.resolve().relative_to(pathlib.Path(root).resolve()).as_posix()
-    data = {"plate": spec["plate"], "owner": owner, "source": src, "series": series, "reference_lines": refs,
-            "x": spec["x"], "y": spec["y"], "kind": spec["kind"], "title": spec["title"], "caption": spec["caption"]}
-    entry = {"plate": spec["plate"], "line": spec["line"], "title": spec["title"], "owner": owner,
-             "svg": "%s/%s.svg" % (rel_folder, spec["plate"]), "data": "%s/%s.data.json" % (rel_folder, spec["plate"]),
-             "spec": spec_path.resolve().relative_to(pathlib.Path(root).resolve()).as_posix(), "source": src,
-             "heard": list(spec.get("heard") or [])}
+    data = dict({"plate": spec["plate"], "owner": owner, "series": series, "reference_lines": refs, "x": spec["x"],
+                 "y": spec["y"], "kind": spec["kind"], "title": spec["title"], "caption": spec["caption"]}, **where_from)
+    if spec["kind"] == "categories":
+        data["categories"] = list(spec["categories"])
+    entry = dict({"plate": spec["plate"], "line": spec["line"], "title": spec["title"], "owner": owner,
+                  "svg": "%s/%s.svg" % (rel_folder, spec["plate"]), "data": "%s/%s.data.json" % (rel_folder, spec["plate"]),
+                  "spec": spec_path.resolve().relative_to(pathlib.Path(root).resolve()).as_posix(),
+                  "heard": list(spec.get("heard") or [])}, **where_from)
     return text, data, entry, folder
 
 

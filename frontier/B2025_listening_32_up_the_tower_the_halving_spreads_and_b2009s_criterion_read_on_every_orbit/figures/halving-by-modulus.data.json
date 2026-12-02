@@ -1,0 +1,120 @@
+{
+ "caption": "The orbits of at most 2,400 points that halve, in the whole's form (a) and in the clean form (a'), at each modulus: up the 3-tower (27, 81, 243), up the 5- and 7-towers (125, 343), and mixing 27 with 5 or 7 (135, 189). Larger orbits are left out at every modulus.",
+ "categories": [
+  "27",
+  "81",
+  "243",
+  "125",
+  "343",
+  "135",
+  "189"
+ ],
+ "kind": "categories",
+ "owner": "B2025",
+ "plate": "halving-by-modulus",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "(a), the whole's form",
+   "points": [
+    [
+     0.0,
+     2.0
+    ],
+    [
+     1.0,
+     6.0
+    ],
+    [
+     2.0,
+     6.0
+    ],
+    [
+     3.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.0
+    ],
+    [
+     5.0,
+     8.0
+    ],
+    [
+     6.0,
+     8.0
+    ]
+   ]
+  },
+  {
+   "name": "(a'), the clean form",
+   "points": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     12.0
+    ],
+    [
+     2.0,
+     81.0
+    ],
+    [
+     3.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.0
+    ],
+    [
+     5.0,
+     164.0
+    ],
+    [
+     6.0,
+     225.0
+    ]
+   ]
+  }
+ ],
+ "sources": {
+  "AGY-L1": {
+   "branch": "agy/cusp-action-2026-11-20",
+   "commit": "8a50df8f41549b8139202b612377d14b420d9f1b",
+   "file": "relays/agy_2026-12-02_l1/l1_out.json",
+   "sha256": "a5a930f153066048536ac768f0a626d0db629dec910df4b9e727902c6be551bf"
+  },
+  "AGY-L2": {
+   "branch": "agy/cusp-action-2026-11-20",
+   "commit": "32fcadd6e091d107382fb23ff986b6286fc6617a",
+   "file": "relays/agy_2026-12-02_l2/l2_out.json",
+   "sha256": "e41a1845eef3c450ac726fef1400bce73954739115d8fd471356a7031750c4f6"
+  },
+  "B2017": {
+   "commit": "38dfb2f7876f40eda16c5fbf4b32e6e1a513fa9c",
+   "file": "frontier/B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt",
+   "sha256": "26769ad6474ce99e49ea84ac81261fd3ea75b76be59e0fcc2e8bbadfc1218a95"
+  },
+  "B2025-243": {
+   "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
+   "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census243_run.txt",
+   "sha256": "c8607ee9f4f40c6edb10ff703b202e71aea913dba6d12e214002feb8cad44822"
+  },
+  "B2025-81": {
+   "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
+   "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census81_run.txt",
+   "sha256": "256564e5b476f4d9dcc927d7735ac099ffac37a7b8855c21819c069d18b389cf"
+  }
+ },
+ "title": "The halving: orbits halving in each form, by modulus",
+ "x": {
+  "label": "modulus: the 3-tower, then 5^3 and 7^3, then 27 x 5 and 27 x 7"
+ },
+ "y": {
+  "label": "orbits that halve"
+ }
+}

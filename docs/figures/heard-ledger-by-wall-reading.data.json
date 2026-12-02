@@ -1,0 +1,50 @@
+{
+ "caption": "Every line of the heard ledger that a cold reader has read against the walls, counted by what the reading says: it opens a wall, moves one, makes one firmer, or is silent. Lines not yet read are not drawn.",
+ "categories": [
+  "opens",
+  "moves",
+  "firms",
+  "silent"
+ ],
+ "kind": "categories",
+ "owner": "docs/figures",
+ "plate": "heard-ledger-by-wall-reading",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "heard lines",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     14.0
+    ],
+    [
+     2.0,
+     9.0
+    ],
+    [
+     3.0,
+     22.0
+    ]
+   ]
+  }
+ ],
+ "sources": {
+  "ledger": {
+   "commit": "d3e7117b22b74b13eca3d8c1fc42f29ff9be598d",
+   "file": "docs/HEARD_LEDGER.md",
+   "sha256": "31a388531a57c7f89bbab94e1b72ab28036ed357124bd252515948fa2d098900"
+  }
+ },
+ "title": "The heard ledger: its lines by wall reading",
+ "x": {
+  "label": "the wall reading"
+ },
+ "y": {
+  "label": "heard lines"
+ }
+}

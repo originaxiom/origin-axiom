@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 538" width="100%" role="img" aria-label="The growing weave: six threads' share of the adjacency weight">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="538" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">The growing weave: six threads' share of the adjacency weight</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">1e-16</text>
+<line x1="76" x2="696" y1="330.00" y2="330.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="334.00" font-size="12" text-anchor="end" class="m">1e-14</text>
+<line x1="76" x2="696" y1="292.00" y2="292.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="296.00" font-size="12" text-anchor="end" class="m">1e-12</text>
+<line x1="76" x2="696" y1="254.00" y2="254.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="258.00" font-size="12" text-anchor="end" class="m">1e-10</text>
+<line x1="76" x2="696" y1="216.00" y2="216.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="220.00" font-size="12" text-anchor="end" class="m">1e-8</text>
+<line x1="76" x2="696" y1="178.00" y2="178.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="182.00" font-size="12" text-anchor="end" class="m">1e-6</text>
+<line x1="76" x2="696" y1="140.00" y2="140.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="144.00" font-size="12" text-anchor="end" class="m">0.0001</text>
+<line x1="76" x2="696" y1="102.00" y2="102.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="106.00" font-size="12" text-anchor="end" class="m">0.01</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">1</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">5</text>
+<line x1="179.33" x2="179.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="179.33" y="388" font-size="12" text-anchor="middle" class="m">7.5</text>
+<line x1="282.67" x2="282.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="282.67" y="388" font-size="12" text-anchor="middle" class="m">10</text>
+<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">12.5</text>
+<line x1="489.33" x2="489.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="489.33" y="388" font-size="12" text-anchor="middle" class="m">15</text>
+<line x1="592.67" x2="592.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="592.67" y="388" font-size="12" text-anchor="middle" class="m">17.5</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">20</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">length cutoff W</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">share of the adjacency weight (full coupling)</text>
+<path d="M117.33 102.98 L158.67 114.54 L200.00 126.83 L241.33 143.33 L282.67 156.76 L324.00 171.75 L365.33 185.00 L406.67 201.40 L448.00 217.29 L489.33 238.06 L530.67 256.30 L572.00 299.85 L613.33 333.26" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="117.33" cy="102.98" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="158.67" cy="114.54" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="126.83" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="241.33" cy="143.33" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="156.76" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="171.75" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="365.33" cy="185.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="406.67" cy="201.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="217.29" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="238.06" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="530.67" cy="256.30" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="299.85" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="613.33" cy="333.26" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M117.33 93.96 L158.67 103.64 L200.00 114.41 L241.33 128.98 L282.67 141.07 L324.00 154.61 L365.33 166.77 L406.67 181.75 L448.00 196.34 L489.33 215.48 L530.67 232.22 L572.00 272.43 L613.33 303.10" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="117.33" cy="93.96" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="158.67" cy="103.64" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="114.41" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="241.33" cy="128.98" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="141.07" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="154.61" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="365.33" cy="166.77" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="406.67" cy="181.75" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="196.34" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="215.48" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="530.67" cy="232.22" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="272.43" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="613.33" cy="303.10" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M117.33 86.84 L158.67 88.11 L200.00 93.09 L241.33 101.47 L282.67 109.45 L324.00 118.73 L365.33 127.50 L406.67 138.41 L448.00 149.13 L489.33 161.89 L530.67 172.81 L572.00 200.07 L613.33 222.21" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="117.33" cy="86.84" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="158.67" cy="88.11" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="93.09" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="241.33" cy="101.47" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="109.45" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="118.73" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="365.33" cy="127.50" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="406.67" cy="138.41" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="149.13" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="161.89" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="530.67" cy="172.81" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="200.07" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="613.33" cy="222.21" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M158.67 90.99 L200.00 91.79 L241.33 97.18 L282.67 103.52 L324.00 110.77 L365.33 118.80 L406.67 128.36 L448.00 138.04 L489.33 152.02 L530.67 164.37 L572.00 196.00 L613.33 220.49" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="158.67" cy="90.99" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="91.79" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="241.33" cy="97.18" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="103.52" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="110.77" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="365.33" cy="118.80" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="406.67" cy="128.36" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="138.04" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="152.02" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="530.67" cy="164.37" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="196.00" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="613.33" cy="220.49" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M324.00 106.50 L365.33 113.48 L406.67 122.41 L448.00 131.43 L489.33 144.49 L530.67 155.79 L572.00 184.81 L613.33 205.12" fill="none" stroke="var(--s4)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="324.00" cy="106.50" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="365.33" cy="113.48" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="406.67" cy="122.41" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="131.43" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="144.49" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="530.67" cy="155.79" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="184.81" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="613.33" cy="205.12" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M406.67 115.25 L448.00 121.55 L489.33 132.08 L530.67 141.89 L572.00 168.41 L613.33 189.21" fill="none" stroke="var(--s5)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="406.67" cy="115.25" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="121.55" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="132.08" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="530.67" cy="141.89" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="168.41" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="613.33" cy="189.21" r="4" fill="var(--s5)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">LR</text>
+<rect x="134" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="152" y="50" font-size="13">LLR</text>
+<rect x="200" y="40" width="12" height="12" rx="2" fill="var(--s2)"/>
+<text x="218" y="50" font-size="13">LLRLRR</text>
+<rect x="290" y="40" width="12" height="12" rx="2" fill="var(--s3)"/>
+<text x="308" y="50" font-size="13">LLLRLRR</text>
+<rect x="388" y="40" width="12" height="12" rx="2" fill="var(--s4)"/>
+<text x="406" y="50" font-size="13">LLLRRLRR</text>
+<rect x="494" y="40" width="12" height="12" rx="2" fill="var(--s5)"/>
+<text x="512" y="50" font-size="13">LLLRLRRLR</text>
+<text x="76" y="430" font-size="12">As the weave of threads grows by length cutoff W = 6 to 18 under full coupling, the share of the</text>
+<text x="76" y="446" font-size="12">adjacency eigenvector's weight on six tracked threads, each from the cutoff at which the run began to</text>
+<text x="76" y="462" font-size="12">track it. Each leads for a while and falls back as the frontier passes it; LR is last at every cutoff.</text>
+<text x="76" y="478" font-size="12">The y axis is logarithmic.</text>
+<text x="76" y="494" font-size="10" class="m">relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11; relays/ax_w1_growing_weave/ax_w1_results.json</text>
+<text x="76" y="507" font-size="10" class="m">on agy/self-consistent-loop-2026-11-11</text>
+<text x="76" y="520" font-size="10" class="m">SHA-256 3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1</text>
+<text x="76" y="533" font-size="10" class="m">commit 2ee07ccb5a03. Nothing compared with data.</text>
+</svg>

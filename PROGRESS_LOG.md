@@ -21850,3 +21850,11 @@ no figure yet: today one study, the halving up the tower, and fourteen heard beh
 shared generator draws them, so every figure in the record looks the same and none is styled by hand.
 
 0 of 19.
+
+## 2026-12-02 — The hand-drawn figures, drawn by code (S306p)
+
+**What happened.** The figures main drew by hand today are now drawn by the shared generator from the committed results:
+the growing weave's six tracked threads and its gap, the halving counted by modulus, and the heard behaviours counted by
+what the wall reading said of them. The phone gallery reads them from the same place as every other figure.
+
+0 of 19.

@@ -19,6 +19,102 @@
    "spec": "docs/figures/markoff-tower-two-sectors.plate.json",
    "svg": "docs/figures/markoff-tower-two-sectors.svg",
    "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors"
+  },
+  {
+   "data": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.data.json",
+   "heard": [
+    "H27",
+    "H29",
+    "H31"
+   ],
+   "line": "the halving",
+   "owner": "B2025",
+   "plate": "halving-by-modulus",
+   "sources": {
+    "AGY-L1": {
+     "branch": "agy/cusp-action-2026-11-20",
+     "commit": "8a50df8f41549b8139202b612377d14b420d9f1b",
+     "file": "relays/agy_2026-12-02_l1/l1_out.json",
+     "sha256": "a5a930f153066048536ac768f0a626d0db629dec910df4b9e727902c6be551bf"
+    },
+    "AGY-L2": {
+     "branch": "agy/cusp-action-2026-11-20",
+     "commit": "32fcadd6e091d107382fb23ff986b6286fc6617a",
+     "file": "relays/agy_2026-12-02_l2/l2_out.json",
+     "sha256": "e41a1845eef3c450ac726fef1400bce73954739115d8fd471356a7031750c4f6"
+    },
+    "B2017": {
+     "commit": "38dfb2f7876f40eda16c5fbf4b32e6e1a513fa9c",
+     "file": "frontier/B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt",
+     "sha256": "26769ad6474ce99e49ea84ac81261fd3ea75b76be59e0fcc2e8bbadfc1218a95"
+    },
+    "B2025-243": {
+     "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
+     "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census243_run.txt",
+     "sha256": "c8607ee9f4f40c6edb10ff703b202e71aea913dba6d12e214002feb8cad44822"
+    },
+    "B2025-81": {
+     "commit": "30d0773332eed701a81fd5a87a1a9edde4f5a011",
+     "file": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census81_run.txt",
+     "sha256": "256564e5b476f4d9dcc927d7735ac099ffac37a7b8855c21819c069d18b389cf"
+    }
+   },
+   "spec": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus.plate.json",
+   "svg": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.svg",
+   "title": "The halving: orbits halving in each form, by modulus"
+  },
+  {
+   "data": "docs/figures/heard-ledger-by-wall-reading.data.json",
+   "heard": [],
+   "line": "the heard ledger",
+   "owner": "docs/figures",
+   "plate": "heard-ledger-by-wall-reading",
+   "sources": {
+    "ledger": {
+     "commit": "d3e7117b22b74b13eca3d8c1fc42f29ff9be598d",
+     "file": "docs/HEARD_LEDGER.md",
+     "sha256": "31a388531a57c7f89bbab94e1b72ab28036ed357124bd252515948fa2d098900"
+    }
+   },
+   "spec": "docs/figures/heard-ledger-by-wall-reading.plate.json",
+   "svg": "docs/figures/heard-ledger-by-wall-reading.svg",
+   "title": "The heard ledger: its lines by wall reading"
+  },
+  {
+   "data": "docs/figures/weave-frontier-gap.data.json",
+   "heard": [
+    "H36"
+   ],
+   "line": "the weave",
+   "owner": "relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11",
+   "plate": "weave-frontier-gap",
+   "source": {
+    "branch": "agy/self-consistent-loop-2026-11-11",
+    "commit": "2ee07ccb5a03be18c1ed1eef84902fa8f139d51e",
+    "file": "relays/ax_w1_growing_weave/ax_w1_results.json",
+    "sha256": "3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1"
+   },
+   "spec": "docs/figures/weave-frontier-gap.plate.json",
+   "svg": "docs/figures/weave-frontier-gap.svg",
+   "title": "The growing weave: the walk's gap under full coupling"
+  },
+  {
+   "data": "docs/figures/weave-frontier-tracked-threads.data.json",
+   "heard": [
+    "H34"
+   ],
+   "line": "the weave",
+   "owner": "relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11",
+   "plate": "weave-frontier-tracked-threads",
+   "source": {
+    "branch": "agy/self-consistent-loop-2026-11-11",
+    "commit": "2ee07ccb5a03be18c1ed1eef84902fa8f139d51e",
+    "file": "relays/ax_w1_growing_weave/ax_w1_results.json",
+    "sha256": "3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1"
+   },
+   "spec": "docs/figures/weave-frontier-tracked-threads.plate.json",
+   "svg": "docs/figures/weave-frontier-tracked-threads.svg",
+   "title": "The growing weave: six threads' share of the adjacency weight"
   }
  ]
 }

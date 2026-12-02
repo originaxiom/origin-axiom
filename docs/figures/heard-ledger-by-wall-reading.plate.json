@@ -1,0 +1,45 @@
+{
+ "plate": "heard-ledger-by-wall-reading",
+ "title": "The heard ledger: its lines by wall reading",
+ "caption": "Every line of the heard ledger that a cold reader has read against the walls, counted by what the reading says: it opens a wall, moves one, makes one firmer, or is silent. Lines not yet read are not drawn.",
+ "line": "the heard ledger",
+ "data": {
+  "ledger": "../HEARD_LEDGER.md"
+ },
+ "kind": "categories",
+ "categories": [
+  "opens",
+  "moves",
+  "firms",
+  "silent"
+ ],
+ "x": {
+  "label": "the wall reading"
+ },
+ "y": {
+  "label": "heard lines"
+ },
+ "series": [
+  {
+   "name": "heard lines",
+   "values": [
+    {
+     "data": "ledger",
+     "count": "^\\| H\\d+ \\|.*\\| *(?i:opens)\\b[^|\\n]*\\| *$"
+    },
+    {
+     "data": "ledger",
+     "count": "^\\| H\\d+ \\|.*\\| *(?i:moves)\\b[^|\\n]*\\| *$"
+    },
+    {
+     "data": "ledger",
+     "count": "^\\| H\\d+ \\|.*\\| *(?i:firms)\\b[^|\\n]*\\| *$"
+    },
+    {
+     "data": "ledger",
+     "count": "^\\| H\\d+ \\|.*\\| *(?i:silent)\\b[^|\\n]*\\| *$"
+    }
+   ]
+  }
+ ]
+}

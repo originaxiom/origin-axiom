@@ -1,0 +1,63 @@
+{
+ "plate": "weave-frontier-tracked-threads",
+ "title": "The growing weave: six threads' share of the adjacency weight",
+ "caption": "As the weave of threads grows by length cutoff W = 6 to 18 under full coupling, the share of the adjacency eigenvector's weight on six tracked threads, each from the cutoff at which the run began to track it. Each leads for a while and falls back as the frontier passes it; LR is last at every cutoff. The y axis is logarithmic.",
+ "line": "the weave",
+ "data": "agy/self-consistent-loop-2026-11-11:relays/ax_w1_growing_weave/ax_w1_results.json",
+ "kind": "line",
+ "x": {
+  "label": "length cutoff W",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "share of the adjacency weight (full coupling)",
+  "scale": "log"
+ },
+ "series": [
+  {
+   "name": "LR",
+   "list": "results_by_W",
+   "x": "W",
+   "y": "full.tracked.LR.adj_weight",
+   "absent": "skip"
+  },
+  {
+   "name": "LLR",
+   "list": "results_by_W",
+   "x": "W",
+   "y": "full.tracked.LLR.adj_weight",
+   "absent": "skip"
+  },
+  {
+   "name": "LLRLRR",
+   "list": "results_by_W",
+   "x": "W",
+   "y": "full.tracked.LLRLRR.adj_weight",
+   "absent": "skip"
+  },
+  {
+   "name": "LLLRLRR",
+   "list": "results_by_W",
+   "x": "W",
+   "y": "full.tracked.LLLRLRR.adj_weight",
+   "absent": "skip"
+  },
+  {
+   "name": "LLLRRLRR",
+   "list": "results_by_W",
+   "x": "W",
+   "y": "full.tracked.LLLRRLRR.adj_weight",
+   "absent": "skip"
+  },
+  {
+   "name": "LLLRLRRLR",
+   "list": "results_by_W",
+   "x": "W",
+   "y": "full.tracked.LLLRLRRLR.adj_weight",
+   "absent": "skip"
+  }
+ ],
+ "heard": [
+  "H34"
+ ]
+}

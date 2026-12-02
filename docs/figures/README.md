@@ -32,3 +32,32 @@ No seat styles its own plate.
 - Main, or the seat, writes the spec here, naming the file on the seat's branch as `<branch>:<path>`. The spec says
   `"series": "all"`, and gives the caption and any reference line the record names.
 - A file out of the form is refused, and the reason is named.
+
+## Several files, and counts by category (main's M124)
+
+- **Several files:** a spec's `data` may be a table of files by key, `{"<key>": "<file or branch:path>", ...}`. Each
+  series or value names its key in `"data"`. The stamp names every file with its SHA-256 and commit, and the manifest
+  entry and the plate's data carry `"sources"` (by key) in place of `"source"`.
+- **The kind "categories":** one bar per category and series, with its count printed on the bar. The spec gives
+  `"categories"` (the labels), and each series gives `"values"`, one per category. A value is a read, or a list of reads
+  summed:
+  - `{"data": k, "path": p}`, a number in a JSON file; `"absent": 0` when the file leaves a zero count out;
+  - `{"data": k, "pattern": rx}`, the sum of the group `y` over every match (no match refuses);
+  - `{"data": k, "count": rx}`, the number of matches (none is 0).
+- **A list may be a table:** its values are the items. `"absent": "skip"` leaves out an item that lacks x or y (a thread
+  not yet tracked at that cutoff). Without it, such an item is refused.
+- **A log axis** holds positive values only. Over more than eight decades it ticks every few decades.
+
+## The plates
+
+| plate | line | drawn from | heard |
+|---|---|---|---|
+| `markoff-tower-two-sectors` | the Markoff tower | agy-002's A2-V1 output | H37, H38 |
+| `weave-frontier-tracked-threads` | the weave | agy-exp's AX-W1 results: six tracked threads' adjacency weight share under full coupling, log y | H34 |
+| `weave-frontier-gap` | the weave | the same file: the walk's positive gap under full coupling | H36 |
+| `halving-by-modulus` (in B2025's `figures/`) | the halving | B2017's and B2025's census runs, agy's AGY-L1 and AGY-L2 outputs | H27, H29, H31 |
+| `heard-ledger-by-wall-reading` | the heard ledger | `docs/HEARD_LEDGER.md`: lines by reading (opens, moves, firms, silent) | |
+
+- The weave's share and its gap are two plates because they are two measures on two scales.
+- The heard ledger's plate counts the ledger as committed. After each edit of the ledger, run the generator again.
+- None of these plates has a reference line: the record names none for them.

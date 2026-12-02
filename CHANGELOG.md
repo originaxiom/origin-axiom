@@ -1,5 +1,28 @@
 # Changelog
 
+## S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)
+
+- **Four specs,** drawn by `scripts/figures/plate.py` into the manifest that the author's panel and the phone gallery
+  read:
+  - the weave's frontier, as two plates: six tracked threads' adjacency weight share by length cutoff under full
+    coupling (log y; H34), and the walk's gap under full coupling (H36). They come from agy-exp's
+    `relays/ax_w1_growing_weave/ax_w1_results.json` on its branch;
+  - the halving by modulus: orbits halving in the whole's form (a) and the clean form (a'), at 27, 81, 243, 125, 343,
+    135 and 189. It comes from B2017's and B2025's census runs and agy's AGY-L1 and AGY-L2 outputs (H27, H29, H31). Its
+    spec is in B2025's folder;
+  - the heard ledger by wall reading: one bar each for opens, moves, firms and silent, counted from
+    `docs/HEARD_LEDGER.md`.
+- **What the module lacked, added:**
+  - a plate drawn from several files: a table of files by key, each named in the stamp with its SHA-256 and commit;
+  - the kind "categories", one bar per category and series with its count printed. Its values are reads of a JSON path
+    (`"absent": 0` where a file leaves a zero out), a pattern's sum, or a count of matches;
+  - a list that is a table, and `"absent": "skip"` for a thread not yet tracked at a cutoff;
+  - a log axis over many decades ticked every few decades, refused for a value not above zero.
+- **No reference lines:** the record names none for these plates. The Markoff plate keeps its Ramanujan line, byte for
+  byte.
+- **Tests:** `tests/test_figures_kinds_m124.py`, eight. On main's head all fail. Each of 28 changes to the new rules
+  fails a test.
+
 ## S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)
 
 - **M123 (the builder's three patches, applied):** the shared style and the plate, the advisory, and the seats' data

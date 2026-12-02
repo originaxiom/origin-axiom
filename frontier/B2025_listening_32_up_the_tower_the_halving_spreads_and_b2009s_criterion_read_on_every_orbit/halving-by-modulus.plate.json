@@ -1,0 +1,146 @@
+{
+ "plate": "halving-by-modulus",
+ "title": "The halving: orbits halving in each form, by modulus",
+ "caption": "The orbits of at most 2,400 points that halve, in the whole's form (a) and in the clean form (a'), at each modulus: up the 3-tower (27, 81, 243), up the 5- and 7-towers (125, 343), and mixing 27 with 5 or 7 (135, 189). Larger orbits are left out at every modulus.",
+ "line": "the halving",
+ "data": {
+  "B2017": "../B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt",
+  "B2025-81": "verification/census81_run.txt",
+  "B2025-243": "verification/census243_run.txt",
+  "AGY-L1": "agy/cusp-action-2026-11-20:relays/agy_2026-12-02_l1/l1_out.json",
+  "AGY-L2": "agy/cusp-action-2026-11-20:relays/agy_2026-12-02_l2/l2_out.json"
+ },
+ "kind": "categories",
+ "categories": [
+  "27",
+  "81",
+  "243",
+  "125",
+  "343",
+  "135",
+  "189"
+ ],
+ "x": {
+  "label": "modulus: the 3-tower, then 5^3 and 7^3, then 27 x 5 and 27 x 7"
+ },
+ "y": {
+  "label": "orbits that halve"
+ },
+ "series": [
+  {
+   "name": "(a), the whole's form",
+   "values": [
+    {
+     "data": "B2017",
+     "pattern": "^mod 27:.*\\n\\s+categories: \\{[^}\\n]*'a': (?P<y>\\d+)"
+    },
+    {
+     "data": "B2025-81",
+     "pattern": "categories: \\{[^}\\n]*'a': (?P<y>\\d+)"
+    },
+    {
+     "data": "B2025-243",
+     "pattern": "categories: \\{[^}\\n]*'a': (?P<y>\\d+)"
+    },
+    [
+     {
+      "data": "AGY-L1",
+      "path": "levels.125.categories.a",
+      "absent": 0
+     }
+    ],
+    [
+     {
+      "data": "AGY-L1",
+      "path": "levels.343.categories.a",
+      "absent": 0
+     }
+    ],
+    [
+     {
+      "data": "AGY-L2",
+      "path": "levels.135.categories.a",
+      "absent": 0
+     }
+    ],
+    [
+     {
+      "data": "AGY-L2",
+      "path": "levels.189.categories.a",
+      "absent": 0
+     }
+    ]
+   ]
+  },
+  {
+   "name": "(a'), the clean form",
+   "values": [
+    {
+     "data": "B2017",
+     "pattern": "^mod 27:.*\\n\\s+categories: \\{[^}\\n]*\\\"a'(?: \\(num\\))?\\\": (?P<y>\\d+)"
+    },
+    {
+     "data": "B2025-81",
+     "pattern": "\\\"a'(?: \\(num\\))?\\\": (?P<y>\\d+)"
+    },
+    {
+     "data": "B2025-243",
+     "pattern": "\\\"a'(?: \\(num\\))?\\\": (?P<y>\\d+)"
+    },
+    [
+     {
+      "data": "AGY-L1",
+      "path": "levels.125.categories.a'",
+      "absent": 0
+     },
+     {
+      "data": "AGY-L1",
+      "path": "levels.125.categories.a' (num)",
+      "absent": 0
+     }
+    ],
+    [
+     {
+      "data": "AGY-L1",
+      "path": "levels.343.categories.a'",
+      "absent": 0
+     },
+     {
+      "data": "AGY-L1",
+      "path": "levels.343.categories.a' (num)",
+      "absent": 0
+     }
+    ],
+    [
+     {
+      "data": "AGY-L2",
+      "path": "levels.135.categories.a'",
+      "absent": 0
+     },
+     {
+      "data": "AGY-L2",
+      "path": "levels.135.categories.a' (num)",
+      "absent": 0
+     }
+    ],
+    [
+     {
+      "data": "AGY-L2",
+      "path": "levels.189.categories.a'",
+      "absent": 0
+     },
+     {
+      "data": "AGY-L2",
+      "path": "levels.189.categories.a' (num)",
+      "absent": 0
+     }
+    ]
+   ]
+  }
+ ],
+ "heard": [
+  "H27",
+  "H29",
+  "H31"
+ ]
+}

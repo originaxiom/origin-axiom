@@ -1,0 +1,27 @@
+{
+ "plate": "weave-frontier-gap",
+ "title": "The growing weave: the walk's gap under full coupling",
+ "caption": "As the weave of threads grows by length cutoff W = 6 to 18, the positive spectral gap of the random walk on the fully coupled weave (one minus its second positive eigenvalue). From length 8 on it shrinks at every step.",
+ "line": "the weave",
+ "data": "agy/self-consistent-loop-2026-11-11:relays/ax_w1_growing_weave/ax_w1_results.json",
+ "kind": "line",
+ "x": {
+  "label": "length cutoff W",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "walk gap, full coupling",
+  "scale": "linear"
+ },
+ "series": [
+  {
+   "name": "full coupling",
+   "list": "results_by_W",
+   "x": "W",
+   "y": "full.walk_pos_gap"
+  }
+ ],
+ "heard": [
+  "H36"
+ ]
+}

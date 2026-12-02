@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 665" width="100%" role="img" aria-label="The halving: orbits halving in each form, by modulus">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="665" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">The halving: orbits halving in each form, by modulus</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0</text>
+<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">50</text>
+<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">100</text>
+<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">150</text>
+<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">200</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">250</text>
+<text x="120.29" y="388" font-size="12" text-anchor="middle" class="m">27</text>
+<text x="208.86" y="388" font-size="12" text-anchor="middle" class="m">81</text>
+<text x="297.43" y="388" font-size="12" text-anchor="middle" class="m">243</text>
+<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">125</text>
+<text x="474.57" y="388" font-size="12" text-anchor="middle" class="m">343</text>
+<text x="563.14" y="388" font-size="12" text-anchor="middle" class="m">135</text>
+<text x="651.71" y="388" font-size="12" text-anchor="middle" class="m">189</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">modulus: the 3-tower, then 5^3 and 7^3, then 27 x 5 and 27 x 7</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">orbits that halve</text>
+<rect x="90.29" y="365.57" width="29.00" height="2.43" rx="3" fill="var(--s0)"/>
+<text x="104.79" y="360.57" font-size="12" text-anchor="middle" class="m">2</text>
+<rect x="178.86" y="360.70" width="29.00" height="7.30" rx="3" fill="var(--s0)"/>
+<text x="193.36" y="355.70" font-size="12" text-anchor="middle" class="m">6</text>
+<rect x="267.43" y="360.70" width="29.00" height="7.30" rx="3" fill="var(--s0)"/>
+<text x="281.93" y="355.70" font-size="12" text-anchor="middle" class="m">6</text>
+<rect x="356.00" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s0)"/>
+<text x="370.50" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
+<rect x="444.57" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s0)"/>
+<text x="459.07" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
+<rect x="533.14" y="358.27" width="29.00" height="9.73" rx="3" fill="var(--s0)"/>
+<text x="547.64" y="353.27" font-size="12" text-anchor="middle" class="m">8</text>
+<rect x="621.71" y="358.27" width="29.00" height="9.73" rx="3" fill="var(--s0)"/>
+<text x="636.21" y="353.27" font-size="12" text-anchor="middle" class="m">8</text>
+<rect x="121.29" y="366.78" width="29.00" height="1.22" rx="3" fill="var(--s1)"/>
+<text x="135.79" y="361.78" font-size="12" text-anchor="middle" class="m">1</text>
+<rect x="209.86" y="353.41" width="29.00" height="14.59" rx="3" fill="var(--s1)"/>
+<text x="224.36" y="348.41" font-size="12" text-anchor="middle" class="m">12</text>
+<rect x="298.43" y="269.50" width="29.00" height="98.50" rx="3" fill="var(--s1)"/>
+<text x="312.93" y="264.50" font-size="12" text-anchor="middle" class="m">81</text>
+<rect x="387.00" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s1)"/>
+<text x="401.50" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
+<rect x="475.57" y="368.00" width="29.00" height="0.00" rx="3" fill="var(--s1)"/>
+<text x="490.07" y="363.00" font-size="12" text-anchor="middle" class="m">0</text>
+<rect x="564.14" y="168.58" width="29.00" height="199.42" rx="3" fill="var(--s1)"/>
+<text x="578.64" y="163.58" font-size="12" text-anchor="middle" class="m">164</text>
+<rect x="652.71" y="94.40" width="29.00" height="273.60" rx="3" fill="var(--s1)"/>
+<text x="667.21" y="89.40" font-size="12" text-anchor="middle" class="m">225</text>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">(a), the whole's form</text>
+<rect x="286" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="304" y="50" font-size="13">(a'), the clean form</text>
+<text x="76" y="430" font-size="12">The orbits of at most 2,400 points that halve, in the whole's form (a) and in the clean form (a'), at</text>
+<text x="76" y="446" font-size="12">each modulus: up the 3-tower (27, 81, 243), up the 5- and 7-towers (125, 343), and mixing 27 with 5 or 7</text>
+<text x="76" y="462" font-size="12">(135, 189). Larger orbits are left out at every modulus.</text>
+<text x="76" y="478" font-size="10" class="m">B2025</text>
+<text x="76" y="491" font-size="10" class="m">AGY-L1: relays/agy_2026-12-02_l1/l1_out.json on agy/cusp-action-2026-11-20, SHA-256</text>
+<text x="76" y="504" font-size="10" class="m">a5a930f153066048536ac768f0a626d0db629dec910df4b9e727902c6be551bf, commit 8a50df8f4154</text>
+<text x="76" y="517" font-size="10" class="m">AGY-L2: relays/agy_2026-12-02_l2/l2_out.json on agy/cusp-action-2026-11-20, SHA-256</text>
+<text x="76" y="530" font-size="10" class="m">e41a1845eef3c450ac726fef1400bce73954739115d8fd471356a7031750c4f6, commit 32fcadd6e091</text>
+<text x="76" y="543" font-size="10" class="m">B2017:</text>
+<text x="76" y="556" font-size="10" class="m">frontier/B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census_run.txt,</text>
+<text x="76" y="569" font-size="10" class="m">SHA-256 26769ad6474ce99e49ea84ac81261fd3ea75b76be59e0fcc2e8bbadfc1218a95, commit 38dfb2f7876f</text>
+<text x="76" y="582" font-size="10" class="m">B2025-243:</text>
+<text x="76" y="595" font-size="10" class="m">frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census243_run.txt,</text>
+<text x="76" y="608" font-size="10" class="m">SHA-256 c8607ee9f4f40c6edb10ff703b202e71aea913dba6d12e214002feb8cad44822, commit 30d0773332ee</text>
+<text x="76" y="621" font-size="10" class="m">B2025-81:</text>
+<text x="76" y="634" font-size="10" class="m">frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/census81_run.txt,</text>
+<text x="76" y="647" font-size="10" class="m">SHA-256 256564e5b476f4d9dcc927d7735ac099ffac37a7b8855c21819c069d18b389cf, commit 30d0773332ee</text>
+<text x="76" y="660" font-size="10" class="m">Nothing compared with data.</text>
+</svg>

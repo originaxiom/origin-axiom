@@ -6,9 +6,13 @@ One palette, one typeface and one spacing for every plate, light and dark in one
 static SVG, written by this module's own few lines of drawing code and no plotting library: the same data gives the same
 bytes on any machine and any library version, so a plate regenerates exactly (the rule's "it regenerates exactly").
 
-    svg(plate) -> str     plate: {title, caption, stamp (lines), kind (line | scatter | bar), x {label, scale},
+    svg(plate) -> str     plate: {title, caption, stamp (lines), kind (line | scatter | bar | categories), x {label, scale},
                                   y {label, scale}, series [{name, points [[x, y], ...]}],
-                                  reference_lines [{axis (x | y), value, name}]}
+                                  reference_lines [{axis (x | y), value, name}],
+                                  categories [labels]   (kind categories: a point's x is its category's index)}
+
+A log axis holds positive values only, and over more than LOG_TICKS decades it ticks every few decades (main's M124: a
+weight share falling to 1e-15). A categories plate draws one bar per category and series, its count printed on it.
 
 The dark palette is taken when the viewer prefers it (CSS prefers-color-scheme), from the same file. Series take the
 categorical colours in a fixed order, never cycled: a plate holds at most len(SERIES) series."""
@@ -26,6 +30,7 @@ INK = {"light": {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "grid":
        "dark": {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "grid": "#2e2e33", "axis": "#71717a",
                 "ref": "#d4d4d8"}}
 STROKE, MARKER = 2, 4
+LOG_TICKS = 8                                   # at most this many decades ticked on a log axis
 HALO = 'paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round"'   # a label stays legible over a line
 
 
@@ -61,8 +66,11 @@ def nice_ticks(lo, hi, n=6):
 
 
 def log_ticks(lo, hi):
+    """powers of ten covering [lo, hi]; over more than LOG_TICKS decades, every k-th power (k the fewest that fits)"""
     a, b = math.floor(math.log10(lo)), math.ceil(math.log10(hi))
-    return [10.0 ** k for k in range(a, b + 1)]
+    k = max(1, math.ceil((b - a) / (LOG_TICKS - 1)))
+    a, b = math.floor(a / k) * k, math.ceil(b / k) * k
+    return [10.0 ** e for e in range(a, b + 1, k)]
 
 
 def _scale(axis, lo, hi, a, b):
@@ -107,8 +115,19 @@ def svg(plate):
         raise ValueError("a plate with no points")
     x_ax, y_ax = plate.get("x") or {}, plate.get("y") or {}
     kind = plate.get("kind", "line")
-    ylo_vals = ys + ([0] if kind == "bar" and y_ax.get("scale") != "log" else [])
+    for ax, vals in ((x_ax, xs), (y_ax, ys)):
+        if ax.get("scale") == "log" and any(v <= 0 for v in vals):
+            raise ValueError("a log axis holds positive values only")
+    cats = list(plate.get("categories") or [])
+    if kind == "categories":
+        if not cats or any(not (p[0] == int(p[0]) and 0 <= p[0] < len(cats)) for p in [q for s in series for q in s["points"]]):
+            raise ValueError("a categories plate's points are its categories' indices")
+        x_ax = dict(x_ax, scale="linear")
+        xs = [-0.5, len(cats) - 0.5]
+    ylo_vals = ys + ([0] if kind in ("bar", "categories") and y_ax.get("scale") != "log" else [])
     x0, x1, xt = _range(xs, x_ax, [r["value"] for r in refs if r["axis"] == "x"])
+    if kind == "categories":
+        x0, x1, xt = -0.5, len(cats) - 0.5, []
     y0, y1, yt = _range(ylo_vals, y_ax, [r["value"] for r in refs if r["axis"] == "y"])
     L, R, T, B = MARGIN["left"], WIDTH - MARGIN["right"], MARGIN["top"], HEIGHT - MARGIN["bottom"]
     caption = _wrap(plate.get("caption", ""), 104)
@@ -140,6 +159,8 @@ def svg(plate):
         x = sx(t)
         out.append('<line x1="%.2f" x2="%.2f" y1="%d" y2="%d" stroke="var(--axis)" stroke-width="1"/>\n' % (x, x, B, B + 5))
         out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle" class="m">%s</text>\n' % (x, B + 20, SIZE["tick"], fmt(t)))
+    for j, c in enumerate(cats if kind == "categories" else []):
+        out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle" class="m">%s</text>\n' % (sx(j), B + 20, SIZE["tick"], esc(c)))
     out.append('<line x1="%d" x2="%d" y1="%d" y2="%d" stroke="var(--axis)" stroke-width="1"/>\n' % (L, R, B, B))
     out.append('<text x="%.2f" y="%d" font-size="%d" text-anchor="middle">%s</text>\n' % ((L + R) / 2, B + 40, SIZE["label"], esc(x_ax.get("label", ""))))
     out.append('<text x="18" y="%.2f" font-size="%d" text-anchor="middle" transform="rotate(-90 18 %.2f)">%s</text>\n'
@@ -159,6 +180,17 @@ def svg(plate):
     for i, s in enumerate(series):
         pts = sorted(s["points"]) if kind == "line" else list(s["points"])
         col = "var(--s%d)" % i
+        if kind == "categories":
+            w = (sx(1) - sx(0)) * 0.7 / n
+            base = sy(max(y0, 0) if y_ax.get("scale") != "log" else y0)
+            for x, y in pts:
+                cx = sx(x) - w * n / 2 + w * i
+                top = sy(y)
+                out.append('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" rx="3" fill="%s"/>\n'
+                           % (cx + 1, min(top, base), max(w - 2, 1), abs(base - top), col))
+                out.append('<text x="%.2f" y="%.2f" font-size="%d" text-anchor="middle" class="m">%s</text>\n'
+                           % (cx + w / 2, min(top, base) - 5, SIZE["tick"], fmt(y)))
+            continue
         if kind == "bar":
             xsorted = sorted(set(xs))
             gap = min((b - a for a, b in zip(xsorted, xsorted[1:])), default=1)

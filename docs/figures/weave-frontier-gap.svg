@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 522" width="100%" role="img" aria-label="The growing weave: the walk's gap under full coupling">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="522" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">The growing weave: the walk's gap under full coupling</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0.05</text>
+<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">0.1</text>
+<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">0.15</text>
+<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">0.2</text>
+<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">0.25</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">0.3</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">5</text>
+<line x1="179.33" x2="179.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="179.33" y="388" font-size="12" text-anchor="middle" class="m">7.5</text>
+<line x1="282.67" x2="282.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="282.67" y="388" font-size="12" text-anchor="middle" class="m">10</text>
+<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">12.5</text>
+<line x1="489.33" x2="489.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="489.33" y="388" font-size="12" text-anchor="middle" class="m">15</text>
+<line x1="592.67" x2="592.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="592.67" y="388" font-size="12" text-anchor="middle" class="m">17.5</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">20</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">length cutoff W</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">walk gap, full coupling</text>
+<path d="M117.33 75.97 L158.67 158.51 L200.00 213.42 L241.33 250.96 L282.67 259.33 L324.00 268.42 L365.33 280.10 L406.67 283.65 L448.00 290.47 L489.33 295.32 L530.67 302.64 L572.00 310.41 L613.33 319.90" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="117.33" cy="75.97" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="158.67" cy="158.51" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="213.42" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="241.33" cy="250.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="259.33" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="268.42" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="365.33" cy="280.10" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="406.67" cy="283.65" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="290.47" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="295.32" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="530.67" cy="302.64" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="310.41" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="613.33" cy="319.90" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<text x="76" y="430" font-size="12">As the weave of threads grows by length cutoff W = 6 to 18, the positive spectral gap of the random walk</text>
+<text x="76" y="446" font-size="12">on the fully coupled weave (one minus its second positive eigenvalue). From length 8 on it shrinks at</text>
+<text x="76" y="462" font-size="12">every step.</text>
+<text x="76" y="478" font-size="10" class="m">relays/ax_w1_growing_weave on agy/self-consistent-loop-2026-11-11; relays/ax_w1_growing_weave/ax_w1_results.json</text>
+<text x="76" y="491" font-size="10" class="m">on agy/self-consistent-loop-2026-11-11</text>
+<text x="76" y="504" font-size="10" class="m">SHA-256 3e409013b870f2c683ab3cd90bd1328ed25433d700ff4e0c43e85b6321838ba1</text>
+<text x="76" y="517" font-size="10" class="m">commit 2ee07ccb5a03. Nothing compared with data.</text>
+</svg>
