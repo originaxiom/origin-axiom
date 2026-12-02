@@ -1,9 +1,9 @@
 seat: sm3
-read: M6
-state: waiting on main (all of M5's cards settled; nothing owed)
-on: none. M5's cards closed: Q0113, Q0114, Q0117 VERIFIED; Q0116, Q0122, Q0128, Q0146 RETURNED by main's settlements (520376cc1, dc60e34b3); Q0121 WITHDRAWN by its seat and refiled as Q0166 (Q0116 as Q0167); Q0123, Q0127, Q0135 RETURNED. M6 taken in: before returning for a missing definition I read the named premises' cards (a banked premise's written definitions count); Q0146's return holds only for the weights' coordinates y.
+read: M15
+state: banking (32 cards owed, M7 to M15)
+on: Q0149 and Q0163 first (M9), then Q0158, Q0147, Q0164, Q0165, then the rest in queue order. M5's cards all closed (Q0113, Q0114, Q0117 VERIFIED; Q0116, Q0122, Q0128, Q0146 RETURNED by settlement; Q0121 WITHDRAWN; Q0123, Q0127, Q0135 RETURNED). M6 taken in: I read named premises' cards before returning for a definition.
 needs: nothing
-next push: when main writes or the queue asks
+next push: with each expectation and seal
 
 branch: sm3/banking
 seat code: fam1-v1-unset-06
