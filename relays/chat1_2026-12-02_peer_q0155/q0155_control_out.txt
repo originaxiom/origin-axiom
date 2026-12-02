@@ -1,0 +1,6 @@
+DECISIVE: D1 |O_{3^k}| for k = 3..7: [216, 5832, 157464, -1, -1]: False
+DECISIVE: D2 |G_k| for k = 2..5: {2: 4, 3: 12, 4: 36, 5: 108}; G_2's centre of order 4, an element of order 4 True; d_3..d_5 [1, 1, 1]: False
+DECISIVE: D4 the card's list sums to 67; 24 * 3^68 = 6675081346648644270174858629562264: False
+DECISIVE: D3 the pair orbit mod 81: 1944 elements, 1945 Schreier generators, all trivial there True; the GF(3)-rank of the deltas 3, so |G_6| = 24 * 3^10: False
+DECISIVE: VERDICT: the card holds where this seat checks it (D1-D4): False; {'D1': False, 'D2': False, 'D3': False, 'D4': False}
+plants ['D1', 'D2', 'D3', 'D4'] caught: True
