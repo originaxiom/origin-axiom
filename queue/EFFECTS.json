@@ -49,11 +49,11 @@
     "conditions": 2,
     "supports": 2
    },
-   "bear_on_a_joint_or_row": 6,
-   "cards": 6,
+   "bear_on_a_joint_or_row": 7,
+   "cards": 7,
    "effects": {
     "adds": 1,
-    "conditions": 3,
+    "conditions": 4,
     "supports": 2
    },
    "unread": []
@@ -109,10 +109,10 @@
    "refutes": 1,
    "supports": 6
   },
-  "cards": 125,
+  "cards": 126,
   "effects": {
    "adds": 8,
-   "conditions": 87,
+   "conditions": 88,
    "irreducible": 5,
    "none": 1,
    "refutes": 2,

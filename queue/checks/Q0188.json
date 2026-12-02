@@ -1,0 +1,123 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "banked",
+   "current",
+   "cylinder",
+   "distributed",
+   "loads",
+   "pairing"
+  ],
+  "words_left_out": [
+   "poisson",
+   "through"
+  ]
+ },
+ "producer_sweep": "Q0180's cylinder has zero volume forcing and its external current is on the core. Q0183 computes local bilinears without their load on the reduced seam. Q0184 gives the electric sign on the three-site seam without the grounded end energy. The present card joins those dependencies on the same cylindrical-end prescription.",
+ "topic": {
+  "regex": "P\\-887|banked|current|cylinder|distributed|loads|pairing",
+  "verdict": "VERDICT topic-sweep /P\\-887|banked|current|cylinder|distributed|loads|pairing/: 424 of 1766 arcs on main match (NEGATIVE 75, OPEN 36, PROVED 311, RETRACTED 2); 109 register rows match (DECLINED 1, DONE 66, QUEUED 42)",
+  "matches": [
+   "B1724",
+   "B1897",
+   "B1918",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1951",
+   "B1952",
+   "B1959",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B500",
+   "B862",
+   "B869",
+   "B884",
+   "B947",
+   "B949",
+   "B970",
+   "B971",
+   "B972",
+   "B973",
+   "B974",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B981",
+   "B983",
+   "B984",
+   "B985",
+   "B986",
+   "B987",
+   "B988",
+   "B989",
+   "B990",
+   "B993",
+   "B994",
+   "P-788",
+   "P-790",
+   "P-805",
+   "P-809",
+   "P-815",
+   "P-823",
+   "P-825",
+   "P-842",
+   "P-846",
+   "P-847",
+   "P-857",
+   "P-863",
+   "P-864",
+   "P-865",
+   "P-866",
+   "P-868",
+   "P-875",
+   "P-879",
+   "P-882",
+   "P-886"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE SEALED LISTENER (sealed 2026-08-19 pre-compute; three independent re-implementations, no code reuse from the exploration cell, 0 errors): ALL THREE CLAIMS HOLD — C1 the orbit backbone (projective ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "7274b3fddbeb36bb945f8336878d70cfd8ce0918",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.4,
+  "output_sha256": "1861cf9fe327ef03",
+  "decisive": {
+   "lines": 2,
+   "sha256": "1861cf9fe327ef03"
+  },
+  "control_exit": 1
+ }
+}
