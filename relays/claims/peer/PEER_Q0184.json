@@ -1,0 +1,21 @@
+{
+ "card": "Q0184",
+ "card_commit": "71cb26d1117ab9a115d5e5ca7e57d59a30c27b21",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0184/q0184_check.py",
+  "sha256": "aa9700ffa5e10c73",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0184/q0184_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0184/q0184_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "b7d9d4f884e1ab76"
+ },
+ "note": "Extended, in own code (sympy, exact); nothing of the producer's read or run. All three parts hold. G1: on six seeded rational D (3x5, 4x6 of rank 2, 5x3, 2x2, 1x4, 6x4 of rank 3), ker H = ker D^T and range H = range D; for 3 seeded rho in range D each, E_* = D^T H^+ rho solves Gauss, is orthogonal to ker D (so of least norm), has E_*^T E_* / 2 = V, and is the functional's stationary point (E = D^T x, D D^T x = rho); seeded rho off range D (on the three D where it is proper) have no solution; H^+ on a basis of range D has positive leading minors, so V > 0 on every nonzero admissible rho. G2 (symbols c, w > 0): D = [sqrt(c) B, sqrt(w) I] gives H = c (3I - e e^T) + w I, H e = w e, and V = (e^T rho)^2 / (6w) + |rho_perp|^2 / (2 (3c + w)); at w = 0 (zero columns dropped) range H = e^perp, so Gauss needs e^T rho = 0, and there V = |rho|^2 / (6c). G3: for rho = D q(u), q quadratic (seeded, u in R^4), V(lambda u) = lambda^4 V(u), the lambda-derivative at 1 of lambda^2 F_2 + lambda^4 V is 2 F_2 + 4V, and V > 0 at a seeded u; so stationarity with F_2 >= 0 forces rho = 0. Readings: most digits of the definitions are masked here; the 2s, the 3 of 3I - e e^T, the 6 of 6w, the 4 and c > 0 are read as the card's own statements need, and B's columns as (1, -1, 0), (0, 1, -1), (-1, 0, 1). One plant per part, each caught, and the control. G1 and G3 are checks on instances, not proofs for every D; G2 is symbolic. Known before: PEER_Q0180 (on Fix(C) the seam matrix c (3I - J) + omega I, kernel 1_3 at omega = 0, the uniform source unsolvable there). New: nothing as mathematics. Not checked: the electric reading (the seam scalar as a Gauss multiplier), whether the native source action is in this class, P-887, Q0008, the card's control and seals. Not blind (W-L1)."
+}

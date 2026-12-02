@@ -1,0 +1,6 @@
+plant G1 alone, its check holds: False
+plant G1 exit 1
+plant G2 alone, its check holds: False
+plant G2 exit 1
+plant G3 alone, its check holds: False
+plant G3 exit 1
