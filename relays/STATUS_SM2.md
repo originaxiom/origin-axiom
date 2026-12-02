@@ -439,3 +439,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0017: RETURN, sealed. B1 at k = 3 (exact: the golden defect, the sister's and Level 30's halving, Q_6), at k = 4 mod
   primes, and B2 to B4 (Pauli identity, equivariance, mirror reflections, y*, psi_5, I_4 and I_6 at omega_+ and i, V_wp)
   reproduce. "All k" and the "I_6 = 11/90" lock are not pinned by the card.
+- Q0017's seals both sighted; its verdict (RETURN) opened.
