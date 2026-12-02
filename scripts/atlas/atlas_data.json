@@ -19101,17 +19101,20 @@
    "motifs": [
     "metallic",
     "eisenstein",
+    "amphichiral_cp",
     "wrt_quantum"
    ],
    "refs": [
+    "L1",
     "L2",
     "L32",
+    "L33",
     "P1",
     "P2",
     "P3"
    ],
    "obstacle": "observable",
-   "obstacle_conf": 3,
+   "obstacle_conf": 5,
    "status": "banked",
    "domain": "arithmetic"
   },

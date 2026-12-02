@@ -8,6 +8,21 @@
   pre-registrations; docs/RELAY_LEDGER.md, eleven escalations ("would age past").
 - **docs/seats/cld-advisor.md (M120):** R95-1, the pinned view's fallback; R95-2, the schema's six hours.
 - **docs/progress/REVIEWS.md:** Review 95 entered; R94-1 met; anchor ad85611a8. Six front pages refreshed.
+## S306p A REVIEW-OPENING KIT: THE PLANTS ALL APPLY OR NONE DOES (the framework's thin path; P-885; main's M119) (2026-12-02)
+
+- **Found (Review 94's disclosure):** a plant script wrote three plants before failing on a fourth whose old text stood
+  twice.
+- **`scripts/review/open_review.py`:**
+  - builds each reviewer's folder from `git archive <held>`, limited to its pathspecs;
+  - checks every plant before writing any: its folder, a file that folder holds, its old text exactly once (as the
+    plants before it leave the file), a new text that differs;
+  - on any failure, names every failure and writes nothing;
+  - otherwise writes the folders and prints counts, folders and the plant list's SHA-256 (the file's bytes, as Reviews
+    93 and 94 sealed it), never a plant's text or its file;
+  - refuses a plant list or an output folder inside the repository, and an output folder that is not empty.
+- **It reads** main's `{folder, file, old, new}` list and the form of Reviews 93 and 94's `verification/plants.json`.
+- **Tests:** `tests/test_open_review_m119.py`, eight, on a made-up tree; on main's head the script is missing and all
+  fail. Each of fourteen changes to the script fails a test.
 
 ## S306p B2025 DATED NOTE: AGY'S AGY-L1, NOTHING SWITCHES ON UP THE 5- AND 7-TOWERS (P-887) (2026-12-02)
 

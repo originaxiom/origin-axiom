@@ -17,6 +17,9 @@ Template sections covered (docs/progress/REVIEW_TEMPLATE.md):
   +  gates               gate_controls      every gate has a test that names it (a gate nobody tests can be inert)
   +  relays              relay_split        the open rows by direction (R55-3)
   +  fresh-clone suite   fresh_clone_suite  the FULL suite in a fresh clone, a separate step: --fresh-clone-suite <log> [--head <c>] (R73-7)
+
+Opening a review, its folders and its plants, is scripts/review/open_review.py (main's M119, 2026-12-02): every plant
+checked before any is written.
 """
 import os, sys, re, json, hashlib, subprocess, pathlib, random, collections
 

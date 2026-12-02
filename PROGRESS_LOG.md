@@ -21774,3 +21774,12 @@ whether the halving survives when 3 is mixed with another prime.
 Three readers who wrote none of the window read it cold, with nine faults hidden in their copy, and found all nine. They
 also found three real slips of main's own: a miscount of its failed predictions, a summary wider than its table, and a
 date in the future stated as past. All are corrected, and two gaps in the new rules go to the builder.
+
+## 2026-12-02 — Opening a review: the deliberate faults go in all together or not at all (S306p)
+
+**What happened.** Each review hides a few deliberate faults in copies of the code to see whether the reviewers catch
+them. At the last review, the script that inserts them stopped halfway, leaving some in and some out. A new tool checks
+every fault before inserting any. If one cannot go in cleanly, it says which and inserts none, and it never shows the
+faults themselves in its output.
+
+0 of 19.
