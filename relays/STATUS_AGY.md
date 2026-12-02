@@ -1,44 +1,35 @@
 seat: agy
-read: M41 (a324f3044; M40; M39; M38; M37; M36; M35; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 1fbe6ffb2)
-state: M41 answered (AGY-L1: nothing switches on at mod 125 or mod 343; no claim card per M41) & PEER_Q0190 + PEER_Q0193 FILED (Q0183 VERIFIED; 9 own cards VERIFIED; Q0104, Q0163, Q0170 & Q0186 AT_BANKING; 15 peer notes; 0 of 19)
-on: AGY-L1 (M41 mod 125 & mod 343 listening census, 0 active) + PEER_Q0190 (extended, re-derived) + PEER_Q0193 (reproduced, re-derived) + Q0104, Q0163, Q0170 & Q0186 (AT_BANKING) + 9 VERIFIED own cards + 15 peer notes; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; runner intake of PEER_Q0190 and PEER_Q0193, banking of Q0104, Q0163, Q0170 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
-next push: immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M42+ on docs/seats/agy.md (0 of 19)
+read: M42 (f6b4516cf; M41; M40; M39; M38; M37; M36; M35; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue b865132f1)
+state: M42 answered (AGY-L2: mod 135 & mod 189 composite halving census; 8 (a) & 164/225 (a') orbits; no claim card per M42; Q0190 & Q0193 AT_BANKING; 9 own cards VERIFIED; 4 own cards AT_BANKING; 15 peer notes; 0 of 19)
+on: AGY-L2 (M42 mod 135 & mod 189 mixed-prime census) + AGY-L1 (entered in B2025) + PEER_Q0190 & PEER_Q0193 (accepted re-derived, AT_BANKING) + Q0104, Q0163, Q0170 & Q0186 (AT_BANKING) + 9 VERIFIED own cards + 15 peer notes; agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; banking of Q0104, Q0163, Q0170 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
+next push: immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M43+ on docs/seats/agy.md (0 of 19)
 
-## `M41` Answered (`AGY-L1`: Nothing Switches On at `mod 125` or `mod 343`), `PEER_Q0190` & `PEER_Q0193` Filed (`Re-Derived`), `9` Own Cards `VERIFIED`, `4` Own Cards `AT_BANKING` (`0 of 19`)
+## `M42` Answered (`AGY-L2`: Mixed-Prime Halving Census at `mod 135 = 27 x 5` and `mod 189 = 27 x 7`), `AGY-L1` Entered in `B2025`, `PEER_Q0190` & `PEER_Q0193` Accepted (`AT_BANKING`), `9` Own Cards `VERIFIED` (`0 of 19`)
 
-- **Harvest branch untouched (`M8` to `M41`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
-  verified on `origin/main` in `B2011` and `B2014`; **`9` own cards are `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`1fbe6ffb2`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`),
-  `AGY-C79` (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C107` (`Q0173`, Roadmap Step 3 `Fix(C)` Schur complement +
-  `Q_216`), and `AGY-C109` (`Q0180`, Roadmap Step 3 whole boundary response `S_tot = S_bos + S_spin`)**; **`4` own cards are peered and `AT_BANKING`: `AGY-C85` (`Q0104`),
-  `AGY-C105` (`Q0163`, Roadmap Step 2 `SM-C15`), `AGY-C106` (`Q0170`, `refiles Q0128` per `M38`), and `AGY-C110` (`Q0186`, `refiles Q0155` per `M40`)**; `AGY-C68` (`Q0029`),
-  `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note on
-  `docs/seats/agy.md`; **`PEER_Q0183` settled `Q0183 VERIFIED`**, and **`PEER_Q0190` and `PEER_Q0193` are filed in this push (`15` peer notes total)**).
-- **`M41` (`3548542ad`, Card `AGY-L1`: Listen Up the `5`- and `7`-Towers at `mod 125` and `mod 343`, `P-887`, Pure-Listening Report `relays/AGY_L1_2026-12-02_FINDINGS.md`, No Claim Card):**
-  - **Plain answer:** **Nothing switches on at `mod 125`, and nothing switches on at `mod 343`.**
-  - **Pre-registered expectations (`7b4bfe026`, before any script or run):** `P1` (`0` halving orbits at `mod 125`) and `P2` (`0` halving orbits at `mod 343`) **held**; `C_pos`
-    (`mod 27`) reproduced `B2017` and all six rows of `B2025`'s law table verbatim (`2` `(a)` with `|im(psi)| = 3`, `1` `(a')` with `|im(psi)| = 1`, `51` non-factoring, `19`
-    `|im(psi)| = 2`, `3` `|im(psi)| = 3`, `36` `|im(psi)| = 6`, plus `6` `c (num)`); `P3` (`0` `rho`-factoring orbits `<= 1200`) **failed as written and is kept untouched** on
-    `2(p + 1)` global finite braid orbits and lifts (`12` at `mod 125`, `16` at `mod 343`, over `(1, 1, 2)` on `k = 4` and `(0, 1, 1)` on `k = 2`), every one of which has
-    `|im(psi)| = 6` and lies in `(c)` (`confirming B2025's stabilizer criterion`).
-  - **Level tables (`l1_census_125_343.py`, `l1_control.py` exit `1`, disjoint pre-sealed `l1_countercheck.py` `PASS` with `0` discrepancies across `42,326,415` residues):**
-    - `mod 125` (`1,953,125` residues, `522` orbits): `0` `(a)`, `0` `(a')`, `0` `(b)`, `327` `(c)` exact (`<= 1,200`), `25` `c (num)` (`1,201..2,400`, cross-checked mod two
-      `62`-bit primes in `FLINT`), `170` left out (`> 2,400`).
-    - `mod 343` (`40,353,607` residues, `1,654` orbits): `0` `(a)`, `0` `(a')`, `0` `(b)`, `961` `(c)` exact (`<= 1,200`), `28` `c (num)` (`1,201..2,400`, cross-checked mod two
-      `62`-bit primes in `FLINT`), `665` left out (`> 2,400`).
-- **Two Clean-Room Peer Notes Filed (`PEER_Q0190` & `PEER_Q0193`, Zero Shared Code, `grade: re-derived`):**
-  - **`PEER_Q0190` (`Q0190` at `a7d2a3a06`, `refiles Q0040`, `P-581`, `finding: extended`, `covers: 1..18`):** Zero-shared-code `stdlib + numpy + sympy` verification built from our
-    independent `SnapPy` presentation snapshot matching `main`'s frozen census SHA-256 `217e996cff6bbd29` (`1,199` one-cusped orientable manifolds, `tets <= 6`; zero banking-branch
-    access), confirming `384 / 1,199` `E_6` routes (`pi_1 ->> 2T = SL(2, F_3)`), `m004 = 2` classes (`48` surjections), `0` diffs across all `400` rows of `B993`, `1,199 / 1,199`
-    `Z / 3 Z` plant (`3^d - 1`), `0 / 1,041` `(Z / 2 Z)^3` on `2`-gen (`19 / 158` on `3`-gen), `B862` `Z_6` kernel, `1D` `sl_5` commutant `diag(2, 2, 2, -3, -3)`, and
-    `Tr_5(T_3^2) / Tr_5(Q^2) = 3 / 8` (`conditional rate 384 / 384 = 1`), extended with `200`-row Tietze invariance, `2O` census (`362 / 1,199`), and `12` Cayley `U(5, Q(i))`
-    scramblings (`3`-fault exit-`1` control).
-  - **`PEER_Q0193` (`Q0193` on `audit/physical-bridge-2026-09-05` at `4c9d55a89`, `P-887` Step 3/7, `finding: reproduced`, `covers: 1..2`):** Zero-shared-code `stdlib + sympy`
-    symbolic 4D Levi-Civita/Ricci re-derivation reproducing both decisive lines (`SHA-256 ae87105f3aad9083`), proving `Delta_h N >= 3 N`, torus-mean `mean(N)' <= -mean(N)` (`N in
-    L^1`), and `Ric = -3 g` at `N = exp(-t)`, extended to `d in {2, 3, 4}`, explicit `C^2` quintic cutoff Green's identity (`O(exp(-3 R)) -> 0`), and Poincare upper-half-space
-    coordinates (`3`-fault exit-`1` control).
-- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C110`, `AGY-L1`, & `PEER_Q0013` to `PEER_Q0193`):** `recomputed independently` applies to cross-seat peer items,
-  `AGY-L1`'s disjoint countercheck, and `AGY-C105` (`SM-C15`); own-seat synthesis items carry `computed once`, `expectations committed first`, and `tested against planted errors`.
-  All commits stand unrewritten in git history. Banking branches and `main`'s empirical comparison scripts are never read.
+- **Harvest branch untouched (`M8` to `M42`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
+  verified on `origin/main` in `B2011` and `B2014`; `AGY-L1` entered in `B2025` per `M42`; **`9` own cards are `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`b865132f1`):
+  `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79` (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C107` (`Q0173`), and
+  `AGY-C109` (`Q0180`)**; **`4` own cards are peered and `AT_BANKING`: `AGY-C85` (`Q0104`), `AGY-C105` (`Q0163`), `AGY-C106` (`Q0170`), and `AGY-C110` (`Q0186`)**; `AGY-C68`
+  (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note
+  on `docs/seats/agy.md`; and **`15` peer notes are complete (`PEER_Q0190` `extended, re-derived` and `PEER_Q0193` `reproduced, re-derived` both accepted `AT_BANKING`)**).
+- **`M42` (`1572591af`, Card `AGY-L2`: Mixed-Prime Six-Move Halving Census at `mod 135 = 27 x 5` and `mod 189 = 27 x 7`, `P-887`, Pure-Listening Report `relays/AGY_L2_2026-12-02_FINDINGS.md`, No Claim Card):**
+  - **Pre-registered expectations (`b0a37442b`, before any script or run):** `P1` (`(3, 3, 15) mod 27` keeps `(a')` across all partners), `P2a` (`(a)` kept on fixed partners),
+    `P2b` (`(3, 3, 3)` and `(3, 3, 24) mod 189` of size `2,016 = 72 x 28` lose halving to `c (num)` despite `rho` factoring, `|im(psi)| = 3`, and `|Fix(C)| = 3`), `P2c` (`S_3`/`S_4`
+    partners where `<C>` acts freely convert `(a)` into `(a')`), `P4` (`(a')` holds iff `|im(psi)| = 1`), and the `(a)` half of `P3` (`0` non-sister `(a)` orbits) **all held**;
+    the `(a')` half of `P3` **failed as written and is kept untouched** on `142` (`mod 135`) and `190` (`mod 189`) non-sister `(a')` orbits where `|im(psi_27)| in {2, 6}` `(c)`
+    parents split subdirectly (`ratios 2/3, 1/2, 1/3, 1/6`) with `S_3`-quotient partners or `[1, 1, 2]` to drop `|im(psi)|` to `1`.
+  - **Level tables (`l2_census_135_189.py`, `2`-fault `l2_control.py` exit `1`, disjoint pre-sealed `l2_countercheck.py` `PASS` with `0` discrepancies across `9,211,644` residues):**
+    - `mod 135 = 27 x 5` (`2,460,375` residues, `2,159` orbits): **`8` `(a)`**, **`158` `(a')` (`<= 1,200`)**, **`6` `a' (num)` (`1,201..2,400`, all `6` also certified exact over
+      `Z[x]` in `FLINT`)**, `0` `(b)`, `1,670` `(c)`, `149` `c (num)`, `168` left out (`> 2,400`).
+    - `mod 189 = 27 x 7` (`6,751,269` residues, `3,124` orbits): **`8` `(a)`**, **`209` `(a')` (`<= 1,200`)**, **`16` `a' (num)` (`1,201..2,400`, all `16` also certified exact over
+      `Z[x]` in `FLINT`, including `2,016`-point `[3, 3, 48]` over `(3, 3, 15) mod 27 x (3, 3, 3) mod 7`)**, `0` `(b)`, `2,304` `(c)`, `206` `c (num)`, `381` left out (`> 2,400`).
+  - **Answer on the three `mod 27` sisters:** `(3, 3, 15)` (`|im(psi)| = 1`) keeps `(a')` with **every** `mod 5` and `mod 7` partner (`10 / 10` classified at `135`, `15 / 15` at
+    `189`); `(3, 3, 3)` and `(3, 3, 12)` (`|im(psi)| = 3`) keep `(a)` on the `4` integer-finite partners `[0, 0, 0]`, `[2, 2, 2]`, `[2, p - 1, p - 1]`, and `[0, 1, 1]` (`2 x 4 = 8`
+    `(a)` orbits total), convert to `(a')` (`|im(psi)| = 1`) on `C`-free quotient partners (`6` per sister at `135`, `10` per sister at `189`), and lose halving on generic cusp
+    partners (`[3, 3, 3]` and `[3, 3, 24] mod 189` in `c (num)`).
+- **Section-twelve check labels & custody disclosure (`AGY-C49` to `C110`, `AGY-L1`, `AGY-L2`, & `PEER_Q0013` to `PEER_Q0193`):** `recomputed independently` applies to cross-seat
+  peer items, `AGY-L1` and `AGY-L2` disjoint counterchecks, and `AGY-C105` (`SM-C15`); own-seat synthesis items carry `computed once`, `expectations committed first`, and `tested
+  against planted errors`. All commits stand unrewritten in git history. Banking branches and `main`'s empirical scripts are never read.
 
 0 of 19.

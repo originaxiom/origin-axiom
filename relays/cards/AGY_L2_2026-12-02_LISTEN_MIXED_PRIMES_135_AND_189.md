@@ -7,7 +7,7 @@
 
 ## Question Asked by `M42`
 
-Does the six-move halving of `B2017` and `B2025` survive mixing the prime `3` with another prime (`5` or `7`)?
+Does the six-move halving of `B2017` and `B2025` survive combining the prime `3` with another prime (`5` or `7`)?
 - Run the full orbit census across **every `{L, R, L^(-1), R^(-1)}`-orbit** at **`mod 135 = 27 x 5` (`2,460,375` triples)**
   and **`mod 189 = 27 x 7` (`6,751,269` triples)**:
   - Exact (`FLINT` CRT characteristic polynomials over primes `p == 1 mod 3`) for orbits of at most `1,200` points;
