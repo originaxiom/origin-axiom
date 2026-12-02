@@ -441,6 +441,27 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1 abstains under D8, as its status of 2026-12-02 says: its premises name B1788 (V1's W160), and B1744 and B1691, which rest on V1's W91, W63 and W72"
+  },
+  {
+   "card": "Q0130",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: the card refiles Q0020 and verifies SM-C23 and SM-C24, V1's own"
+  },
+  {
+   "card": "Q0170",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: its premise B1607 credits V1's W26"
+  },
+  {
+   "card": "Q0177",
+   "replaces": "V1",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V1 abstains under D8, as its status of 2026-12-02 says: its premise B1708 is V1's W120 and W121 on main"
   }
  ]
 }

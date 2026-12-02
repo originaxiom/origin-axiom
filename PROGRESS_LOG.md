@@ -21611,3 +21611,7 @@ the card itself, with main's own routes still taking precedence.
 The bulk-eliminated Schur complement onto the fixed locus is banked: three fixed points at every level and on the curved
 quotient, with no chosen length. It removes no free choice. Two refiled cards wait for a peer who can read them, the
 physical seat, when it is back.
+
+## 2026-12-02 — Three more routes (S306p)
+
+Three more cards that rest on the first banking seat's own work go to the third banking seat.

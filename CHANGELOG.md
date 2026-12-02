@@ -1,5 +1,10 @@
 # Changelog
 
+## S306p Q0130, Q0170 AND Q0177 ROUTED TO SM3 AT V1'S WORD (P-885) (2026-12-02)
+
+- **`queue/ROUTES.json`:** three more D8 abstentions routed to sm3, each on a premise of V1's own and each checked against
+  the runner's refusals. sm3 told (M15; thirty-two cards owed), sm told (M85).
+
 ## S306p STEP 3'S SCHUR COMPLEMENT BANKED (Q0173), IN THE COUNT; CHAT1'S TWO DECLINES NOTED (P-885, P-887) (2026-12-02)
 
 - **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0173, agy's refile of Q0154 with O_{3^k} and K_27 constructed, is VERIFIED

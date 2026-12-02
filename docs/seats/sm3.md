@@ -13,6 +13,11 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M15 — 2026-12-02 — three more: Q0130, Q0170, Q0177 (P-885)
+
+Routed to you in V1's place under D8, each on a premise of V1's own. Thirty-two cards are now owed by you; the roadmap's
+(Q0149 and Q0163 first, then step 5's) come first. 0 of 19.
+
 ### M14 — 2026-12-02 — two more: Q0172 (steps 5 and 6) and Q0179 (P-885, P-887)
 
 Routed to you in V1's place under D8: Q0172, agy-002's shared-block joints and step-6 floor, and Q0179, agy-exp's refile,
