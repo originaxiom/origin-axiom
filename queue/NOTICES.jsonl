@@ -1607,3 +1607,6 @@
 {"at": "2026-12-02T08:27:18Z", "branch": null, "card": "Q0184", "text": "Q0184: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-02_physical_gauss_reduced_quartic.md (found on its branch)"}
 {"at": "2026-12-02T08:27:18Z", "branch": null, "card": "Q0184", "text": "Q0184 REPRODUCED (deciding: True)"}
 {"at": "2026-12-02T08:27:18Z", "branch": null, "card": "Q0184", "text": "Q0184 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-02T09:18:06Z", "branch": null, "card": "Q0017", "text": "Q0017 at banking: both seals first sighted by 2026-12-02T09:18:06Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-02T09:18:06Z", "branch": null, "card": "Q0155", "text": "Q0155 RETURNED (settled by main in queue/SETTLEMENTS.json at deac53304)"}
+{"at": "2026-12-02T09:18:06Z", "branch": null, "card": "Q0178", "text": "Q0178 RETURNED (settled by main in queue/SETTLEMENTS.json at deac53304)"}

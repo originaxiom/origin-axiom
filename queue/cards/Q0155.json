@@ -5,7 +5,7 @@
  "commit": "ea0b8023f6c2e279d042d8be66ddf7ee23f4ca18",
  "card_path": "relays/claims/CLAIM_2026-11-30_agy_c99_kempner_3adic_tower_frozen_certificates.md",
  "title": "Kempner 3-adic congruence tower law d_3..d_11 = [2, 2, 3, 7, 7, 7, 12, 14, 14] through mod 177147 = 3^11 with frozen 2350-node SLP and GF(3)-RREF layer certificates (B2007, B2014) (P-630, P-882) (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-02T09:18:06Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at deac53304: RETURNED: the returning verdict's point holds. The card's claim for k = 7 to 11 (d_7..d_11 = [7, 7, 12, 14, 14], the cubing ranks above k = 6 and |G_11| = 24 * 3^68) is proved through a frozen SLP of 2350 nodes and GF(3) RREF rows kept on the producer's branch, whose content the card does not state; a banking seat does not read the producer's files (K2), and the card checks orbits directly only to k = 6. This is the census's case of 2026-12-01 (Q0119), whose data main froze on main. The accepting seat recomputed d_3..d_11 and |G_11| by another route from the card's definitions (a polycyclic closure on the Hensel sheets), so the values are not found wrong; the returning seat reproduced k = 3 to 6. Refile with the certificate committed to main, or its content stated on the card, so that a banking seat can replay it with allowed packages."
   }
  ],
  "claim_sha256": "2177eaaa8344b67c667a3dd6dc6ae0519ad2427e56b3a0a1960110fac2266c6d"
