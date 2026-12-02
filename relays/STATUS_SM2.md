@@ -1,9 +1,9 @@
 seat: sm2
 read: M19
-state: the 06:19Z round fully sealed; waiting on the listener
+state: Q0017 sealed; Q0104 being banked (the mod-81 census running)
 on: 2026-12-02T08:00Z, sealed: Q0180 (ACCEPT), Q0177 (RETURN); verdicts opened: Q0155, Q0175, Q0180
 needs: nothing from main at present
-next push: each VERDICT in a round after both its seals are sighted
+next push: the seal of Q0104; each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -435,3 +435,7 @@ Round of 06:19Z: seven cards for me as V2; expectations committed for all seven.
   SM-C24's 240 converging pairs and its 12 classes reproduce. Both faults of the first run were in my evaluation.
 - M19 read: an abstention under D8 is now filed as relays/claims/banking/ABSTAIN_<card>.json; none is pending.
 - Q0178's seals both sighted; its verdict (RETURN) opened.
+Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for both.
+- Q0017: RETURN, sealed. B1 at k = 3 (exact: the golden defect, the sister's and Level 30's halving, Q_6), at k = 4 mod
+  primes, and B2 to B4 (Pauli identity, equivariance, mirror reflections, y*, psi_5, I_4 and I_6 at omega_+ and i, V_wp)
+  reproduce. "All k" and the "I_6 = 11/90" lock are not pinned by the card.
