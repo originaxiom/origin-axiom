@@ -21553,3 +21553,12 @@ joints already does that restriction's work.
 The first banking seat stands aside from frame C's second computation, since it rests on its own earlier findings. Both
 cards go to the third banking seat, first in its order. That seat has not moved since its last message, and the author
 has been told.
+
+## 2026-12-02 — An offer counts for one card, and a seat that left stops getting cards (S306p)
+
+**What happened.** An offer main writes for a card on the queue now counts once. A card resubmitted in the same place
+no longer inherits the offer made for the card it replaces; it is drafted by the rotation like any other card. A card
+offered to a checking seat that has left the rotation is now offered to a seat still in it, unless the seat that left
+has already sent its note. Three resubmitted cards stuck with the absent seat are freed by this.
+
+0 of 19.

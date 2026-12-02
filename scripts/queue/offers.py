@@ -21,6 +21,10 @@ and a draft offer for each. The same rule drafts every card's offer, so that no 
     it took the first peer of another family, not moving the rotation (main's M24, for the trial), and one seat took them
     all.] A card for which no peer of another family is live is listed with no draft, and said.
 
+[ADDED 2026-12-02 (main's M113): an offer of the file binds one card (`intake.file_offers`): the card that first took it,
+or while none has, the first card waiting at its path. A drafted offer names its card ("card") where the file holds an
+offer at its path already.]
+
 The draft is a whole `queue/OFFERS.json`: the offers already there, then the new ones. Nothing is written: main reads
 it, and commits the file itself. Every drafted offer is one the runner's own check (`intake.offer_problems`) accepts.
 
@@ -104,20 +108,26 @@ def peers(order, live):
     return [(code, live[code]) for code in (order if order is not None else sorted(live)) if code in live]
 
 
-def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",), by_card=None):
+def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",), by_card=None, again=()):
     """(the cards with no offer, [{card, peer or None, why}], the drafted file's new offers). The rotation walks every
     card in queue order: a card offered already moves it past its peer, where it stands, so a draft does not hang on the
     file's order or on when a card was offered. `by_card` (main's M108) is {card id: peer} for offers read from the cards'
-    own histories: such an offer is its card's alone, where `offers` (queue/OFFERS.json) is keyed by branch and path"""
+    own histories: such an offer is its card's alone, where `offers` (queue/OFFERS.json) is keyed by branch and path.
+    [ADDED 2026-12-02 (main's M113): a file offer binds one card (`intake.file_offers`); `again` names cards drafted
+    again whatever offer they hold, their peer having left the peers' list; a drafted offer names its card when the
+    file holds an offer at its path already, since the file holds one offer for each key.]"""
     start = 0
     unoffered, drafts = [], []
+    bound = IN.file_offers(offers, cards)
     for cid in IN.queue_order(cards):
         rec = cards[cid]
         # CHANGED 2026-12-01 (main's M108): an offer from a card's history is that card's alone. A refile stands at its
         # original's branch and path, so the original's offer, keyed by branch and path, counted as the refile's, and
         # the refile was passed over (Q0101, Q0119, Q0136). The line as it stood:
         #     have = offers.get((rec["branch"], rec["card_path"]))
-        have = (by_card or {}).get(cid) or offers.get((rec["branch"], rec["card_path"]))
+        # CHANGED 2026-12-02 (main's M113): the file's offer that binds this card, not any offer at its path. It read:
+        #     have = (by_card or {}).get(cid) or offers.get((rec["branch"], rec["card_path"]))
+        have = None if cid in again else (by_card or {}).get(cid) or bound.get(cid)
         if have is not None:
             idx = [i for i, p in enumerate(the_peers) if p[0] == have.get("code")]
             # CHANGED 2026-11-29 (main's M91): main's cards are rotated as the others' are, so an offer made for one moves
@@ -125,7 +135,7 @@ def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",), by_card=Non
             if idx:
                 start = (idx[0] + 1) % len(the_peers)
             continue
-        if rec.get("status") not in statuses:
+        if rec.get("status") not in statuses and cid not in again:
             continue
         unoffered.append({"id": cid, "branch": rec["branch"], "path": rec["card_path"], "seat_code": rec["seat_code"]})
         # CHANGED 2026-11-29 (main's M91): every card of main's went to the first peer of another family, so one seat
@@ -140,7 +150,10 @@ def draft(cards, offers, the_peers, codes, statuses=("REPRODUCED",), by_card=Non
                 start = (i + 1) % len(the_peers)
                 break
         drafts.append({"card": cid, "peer": got, "why": None if got else "no live peer of another family"})
-    new = [{"branch": cards[d["card"]]["branch"], "path": cards[d["card"]]["card_path"], "peer": d["peer"]}
+    # CHANGED 2026-12-02 (main's M113): an offer drafted at a path the file holds an offer for names its card. It read:
+    # new = [{"branch": ..., "path": ..., "peer": d["peer"]} for d in drafts if d["peer"]]
+    new = [dict({"branch": cards[d["card"]]["branch"], "path": cards[d["card"]]["card_path"], "peer": d["peer"]},
+                **({"card": d["card"]} if (cards[d["card"]]["branch"], cards[d["card"]]["card_path"]) in offers else {}))
            for d in drafts if d["peer"]]
     return unoffered, drafts, new
 

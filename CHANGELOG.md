@@ -1,5 +1,23 @@
 # Changelog
 
+## S306p AN OFFER BINDS ONE CARD; A CARD OFFERED TO A SEAT OUT OF THE ROTATION IS DRAFTED AGAIN (the framework's thin path; P-885; main's M113) (2026-12-02)
+
+- **Found (main, 2026-12-02):** the rounds of 2026-12-01 at 23:20 and 23:35 UTC offered three refiles, Q0171, Q0174 and
+  Q0176, to fam2-v1-unset-01, out of the peers' list since 2026-11-29. Each stands at its original's branch and path, and
+  queue/OFFERS.json's offer for that path, spent by the original, bound the refile too.
+- **Point 1, `intake.file_offers`:** an offer keyed by branch and path binds the card that first took it from the file
+  (the cards' histories), or while none has, the first card waiting at its path. Every other card there is the
+  rotation's. An offer may name its card (`"card"`), and binds it alone. The round, the re-offer and the offers tool's
+  draft read it; the draft names the card where the file holds an offer at the path already.
+- **Point 2:** a card OFFERED to a seat not under the file's `"peers"` is drafted again by the rotation, its note saying
+  why, unless that seat's note for it was sighted. A card that a live offer of the file binds is re-offered by the file
+  instead (M91), once. The file's offers to a seat not under `"peers"` are not followed, and the report counts them.
+- **On today's queue** (main's `18a685271`, the queue as fetched): main's re-pointed offers already moved Q0171, Q0174
+  and Q0176, and no card stands OFFERED to a seat out of the rotation, so no card moves. Main's offers still bind Q0101,
+  Q0119 and Q0136. 37 offers to fam2-v1-unset-01 are not followed.
+- **Tests:** `tests/test_queue_offers_one_card_m113.py`, eight; six fail on main's head. Each of sixteen changes to
+  the rules fails a test.
+
 ## S306p STEP 2'S TWO CARDS ROUTED TO SM3 AT V1'S WORD, FIRST IN ITS ORDER (P-885, P-887) (2026-12-02)
 
 - **`queue/ROUTES.json`:** Q0149 and Q0163, frame C's second computation (roadmap step 2), routed to sm3 under D8: their

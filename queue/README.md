@@ -217,6 +217,24 @@ starting again, a peer note held to that last offer, and the old peer told by it
 asked. A card whose peer's note was sighted stays with that peer, and the report says so. **Main's own cards** take
 the rotation over the peers of another family, as every card does; they all went to the first peer.**]**
 
+**[ADDED 2026-12-02 (main's M113):** **an offer binds one card.** A refile stands at its original's branch and path, so an
+offer keyed by branch and path bound every later card there: on 2026-12-01 Q0171, Q0174 and Q0176 took main's old offers
+for their originals, to a seat out of the rotation.
+
+- **Which card an offer binds.** An offer keyed by branch and path binds the card that first took it from the file (its
+  history says so; the first in time). While none has, it binds the first card at that branch and path, in queue order,
+  that is REPRODUCED or OFFERED, else the first that is FILED. Every other card at that path is drafted by the rotation.
+  So main's offer written for a refile after its original ended binds the refile (Q0101, Q0119, Q0136), and an offer to
+  the peer the original took from the file is spent.
+- **An offer may name its card:** `{"branch", "path", "card": "Q0119", "peer"}` binds that card alone, whatever took the
+  path before. It is the way to give a refile its original's peer again. The offers tool drafts such an offer for a card
+  at a path the file holds an offer for, since the file holds one offer for each key.
+- **A seat taken out of the rotation.** A card OFFERED to a seat that is not under the file's `"peers"` is drafted again
+  by the rotation, OFFERED to OFFERED, its note saying it was drafted again and why, its 72 hours starting again and the
+  old peer told by its listener. A card whose peer's note was sighted stays with that peer, and the report says so. A
+  card that a live offer of the file binds is re-offered by the file instead, as above (M91). The
+  file's offers to a seat not under `"peers"` are not followed, and the report says how many there are.**]**
+
 ## A split, settled by a commit on main (main's M87 B)
 
 The queue's branch is the runner's alone, so a SPLIT card is settled in main's own file, `queue/SETTLEMENTS.json`: each

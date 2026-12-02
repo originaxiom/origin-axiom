@@ -88,6 +88,9 @@ OFFERS = ROOT / "queue" / "OFFERS.json"       # main's offers to peers (main's M
 # it stood: r"offered to (\S+) on (\S+) \(queue/OFFERS\.json\)"
 BY_THE_RULE = "the runner, by the offers tool's rule"
 OFFERED_TO = re.compile(r"offered to (\S+) on (\S+) \((?:queue/OFFERS\.json|%s)\)" % re.escape(BY_THE_RULE))
+# ADDED 2026-12-02 (main's M113): an offer taken from queue/OFFERS.json, as a card's history records it
+FROM_FILE = re.compile(r"offered to (\S+) on (\S+) \(queue/OFFERS\.json\)")
+OUT_OF_ROTATION = "is not in queue/OFFERS.json's peers (taken out of the rotation)"
 MAX_CARDS = 3                      # cards rerun in one round, so that a round stays inside the job's time
 
 
@@ -295,7 +298,9 @@ def withdrawal(root, rec, cid):
 def read_offers(path=OFFERS):
     """({(the card's branch, its path): {"code", "branch"} of the peer}, problems): main's queue/OFFERS.json. Its form:
     {"note": ..., "offers": [{"branch": <the card's branch>, "path": <the card's path>,
-                              "peer": {"code": <the peer's seat code>, "branch": <the peer's branch>}}]}"""
+                              "peer": {"code": <the peer's seat code>, "branch": <the peer's branch>}}]}
+    [ADDED 2026-12-02 (main's M113): an offer may also name its card, "card": "Q0119"; it is then keyed (branch, path,
+    card) and binds that card alone. Which card an offer keyed by branch and path binds is `file_offers`'s to say.]"""
     try:
         d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     except OSError:
@@ -305,22 +310,71 @@ def read_offers(path=OFFERS):
     offers, bad = {}, []
     for i, o in enumerate(d.get("offers", []) if isinstance(d, dict) else [], 1):
         peer = o.get("peer") if isinstance(o, dict) else None
-        if not isinstance(o, dict) or sorted(o) != ["branch", "path", "peer"] or not isinstance(peer, dict) \
+        # CHANGED 2026-12-02 (main's M113): "card" is allowed. The test as it stood: sorted(o) != ["branch", "path", "peer"]
+        if not isinstance(o, dict) or sorted(set(o) - {"card"}) != ["branch", "path", "peer"] or not isinstance(peer, dict) \
                 or sorted(peer) != ["branch", "code"]:
-            bad.append("offer %d holds exactly branch, path and peer {code, branch}" % i)
+            bad.append("offer %d holds exactly branch, path and peer {code, branch}, and may name its card" % i)
             continue
         problems = QS.code_problems(peer["code"], "the peer's code") + \
             ([] if QS.branch_ok(o["branch"]) else ["the card's branch is not a branch's name"]) + \
             ([] if QS.branch_ok(peer["branch"]) else ["the peer's branch is not a branch's name"])
         if not isinstance(o["path"], str) or not o["path"].startswith("relays/claims/"):
             problems.append("the card's path is not under relays/claims/")
-        if (o["branch"], o["path"]) in offers:
+        if "card" in o and not (isinstance(o["card"], str) and re.fullmatch(r"Q\d{4,}", o["card"])):
+            problems.append("its card is not a card's id (Q and four digits or more)")
+        key = (o["branch"], o["path"]) + ((o["card"],) if "card" in o else ())
+        if key in offers:
             problems.append("the card is offered twice")
         if problems:
             bad.append("offer %d: %s" % (i, "; ".join(problems)))
             continue
-        offers[(o["branch"], o["path"])] = dict(peer)
+        offers[key] = dict(peer)
     return offers, bad
+
+
+def file_offers(offers, cards):
+    """{card id: peer}: the card each offer of queue/OFFERS.json binds (main's M113). An offer naming its card binds that
+    card. An offer keyed by branch and path binds one card: the first that took it from the file (the cards' histories say
+    so; the first in time), or, while none has, the first card at that branch and path in queue order that is REPRODUCED
+    or OFFERED, else the first that is FILED. Every other card at that path is the rotation's. A refile stands at its original's path, and an offer for
+    the original bound it too (Q0171, Q0174 and Q0176 took main's old offers to fam2-v1-unset-01)"""
+    took = {}
+    for cid, rec in cards.items():
+        for e in rec.get("history") or []:
+            m = FROM_FILE.match(str(e.get("note") or "")) if e.get("status") == "OFFERED" else None
+            if m:
+                took.setdefault((rec["branch"], rec["card_path"], m.group(1)), []).append((str(e.get("at") or ""), cid))
+    order = {cid: i for i, cid in enumerate(queue_order(cards))}
+    waiting = {}
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        rank = {"REPRODUCED": 0, "OFFERED": 0, "FILED": 1}.get(rec.get("status"))
+        if rank is not None:
+            waiting.setdefault((rec["branch"], rec["card_path"]), []).append((rank, order[cid], cid))
+    out = {}
+    for cid in queue_order(cards):
+        rec = cards[cid]
+        at = (rec["branch"], rec["card_path"])
+        if at + (cid,) in offers:
+            out[cid] = offers[at + (cid,)]
+            continue
+        peer = offers.get(at)
+        if peer is None:
+            continue
+        takers = sorted(took.get(at + (peer["code"],), []), key=lambda t: (t[0], order[t[1]]))
+        first = takers[0][1] if takers else (min(waiting[at])[2] if waiting.get(at) else None)
+        if first == cid:
+            out[cid] = peer
+    return out
+
+
+def peers_order(path=OFFERS):
+    """the peers' list of queue/OFFERS.json (main's choice of the seats that serve as peers), or None if it has none"""
+    try:
+        order = json.loads(pathlib.Path(path).read_text(encoding="utf-8")).get("peers")
+    except (OSError, ValueError, AttributeError):
+        return None
+    return order if isinstance(order, list) else None
 
 
 def offer_problems(rec, peer, codes):
@@ -416,20 +470,26 @@ def next_round(was, cards, report):
         NEXT_ROUND, word, moved, left, waiting)
 
 
-def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None):
+def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None, again=()):
     """({card id: peer}, [why a seat is left out], [the live peers found]): the offers the round makes itself (main's
     M87 A), by the offers tool's rule, for every REPRODUCED card that queue/OFFERS.json does not offer. The rotation counts
-    every offer made already, from the file or by the round (the card's own history), so it goes on where it stands"""
+    every offer made already, from the file or by the round (the card's own history), so it goes on where it stands.
+    [ADDED 2026-12-02 (main's M113): `again`, the OFFERED cards the rotation drafts again, their peer having left the
+    peers' list.]"""
     O = _offers_tool()
     # CHANGED 2026-12-01 (main's M108): the offers read from the cards' histories are keyed by card, not by branch and
     # path: a refile stands at its original's path, and the original's offer counted as the refile's, which the round
     # then left unoffered for ever. The lines as they stood:
     #     made = dict(offers)
     #     ... made[(rec["branch"], rec["card_path"])] = {"code": got[0], "branch": got[1]}
+    # CHANGED 2026-12-02 (main's M113): every card's own offer is read, the file's offers bind one card each
+    # (`file_offers`, applied by the offers tool's draft). The lines as they stood:
+    #     made, by_card = dict(offers), {}
+    #     ... if got and (rec["branch"], rec["card_path"]) not in made:
     made, by_card = dict(offers), {}
     for cid, rec in cards.items():
         got = offered_to(rec)
-        if got and (rec["branch"], rec["card_path"]) not in made:
+        if got:
             by_card[cid] = {"code": got[0], "branch": got[1]}
     try:
         order = json.loads(pathlib.Path(offers_file).read_text(encoding="utf-8")).get("peers")
@@ -439,7 +499,7 @@ def by_the_rule(cards, offers, codes, root, at, offers_file, seats_file=None):
     the_peers, why = O.peers_now(root, at, order, codes, the_seats)
     if not the_peers:
         return {}, why or ["no peer is live"], []
-    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",), by_card=by_card)
+    _, drafts, _ = O.draft(cards, made, the_peers, codes, statuses=("REPRODUCED",), by_card=by_card, again=again)
     return {d["card"]: d["peer"] for d in drafts if d["peer"]}, why, list(the_peers)
 
 
@@ -611,12 +671,53 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     # offer is offered by the round itself, by the offers tool's own rule (scripts/queue/offers.py: main's peers on their
     # live branches, the rotation in queue order, main's cards in it too since M91), its note saying so. Main's file is
     # needed only to change the peers' list, or to give a card another peer.
-    auto, auto_why, auto_peers = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file)
+    # ADDED 2026-12-02 (main's M113, point 2): a card OFFERED to a seat that is not in the file's peers' list (taken out of
+    # the rotation) is drafted again by the rotation, unless that seat's note for it was sighted, or a live offer of the
+    # file binds it (main's file decides: the re-offer below makes it). An offer of the file to such a seat is not
+    # followed, or the next round would draft the card again.
+    order = peers_order(offers_file or OFFERS)
+    out_of = (lambda code: order is not None and code not in order)
+    dead = sorted(k for k, p in offers.items() if out_of(p["code"]))
+    if dead:
+        report.append("queue/OFFERS.json: %d offer(s) name a seat not in its peers (%s), and are not followed" % (
+            len(dead), ", ".join(sorted({offers[k]["code"] for k in dead}))))
+        offers = {k: p for k, p in offers.items() if not out_of(p["code"])}
+    # CHANGED 2026-12-02 (main's M113, point 1): the file's offer binds one card (`file_offers`). It was read by the card's
+    # branch and path: peer, how = offers.get((rec["branch"], rec["card_path"])), "queue/OFFERS.json"
+    bound = file_offers(offers, cards)
+    again, kept = set(), []
+    for cid in queue_order(cards):
+        rec, named = cards[cid], offered_to(cards[cid])
+        if rec["status"] != "OFFERED" or named is None or not out_of(named[0]) or cid in bound:
+            continue
+        if any(e.get("what") == "peer" and e.get("branch") == named[1] and e.get("path") == PN.note_path(cid) for e in entries):
+            kept.append("%s stays with %s, which %s: its note on %s was sighted" % (cid, named[0], OUT_OF_ROTATION, named[1]))
+            continue
+        again.add(cid)
+    report += kept
+    auto, auto_why, auto_peers = by_the_rule(cards, offers, the_codes, root, at, offers_file or OFFERS, seats_file,
+                                             again=again)
     for cid in queue_order(cards):
         rec = cards[cid]
+        if cid in again:
+            named, peer = offered_to(rec), auto.get(cid)
+            if peer is None:
+                report.append("%s: it is offered to %s, which %s, and the rule finds no peer for it yet" % (
+                    cid, named[0], OUT_OF_ROTATION))
+                report.append(no_peer_line(cid, rec, auto_peers, auto_why, the_codes))
+                continue
+            why = offer_problems(rec, peer, the_codes)
+            if why:
+                report.append("%s: its offer by the offers tool's rule is refused: %s" % (cid, "; ".join(why)))
+                continue
+            _move(rec, "OFFERED", "offered to %s on %s (%s) again: drafted again from %s on %s, which %s" % (
+                peer["code"], peer["branch"], BY_THE_RULE, named[0], named[1], OUT_OF_ROTATION), at)
+            report.append("%s OFFERED again, to %s on %s (from %s, which %s; by the offers tool's rule)" % (
+                cid, peer["code"], peer["branch"], named[0], OUT_OF_ROTATION))
+            continue
         if rec["status"] != "REPRODUCED":
             continue
-        peer, how = offers.get((rec["branch"], rec["card_path"])), "queue/OFFERS.json"
+        peer, how = bound.get(cid), "queue/OFFERS.json"
         if peer is None:
             peer, how = auto.get(cid), BY_THE_RULE
         if peer is None:
@@ -640,7 +741,9 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
     # sighted stays with that peer, and the report says so.
     for cid in queue_order(cards):
         rec = cards[cid]
-        peer, named = offers.get((rec["branch"], rec["card_path"])), offered_to(rec)
+        # CHANGED 2026-12-02 (main's M113): the offer that binds this card, not any offer at its path. It read:
+        # peer, named = offers.get((rec["branch"], rec["card_path"])), offered_to(rec)
+        peer, named = bound.get(cid), offered_to(rec)
         if rec["status"] != "OFFERED" or peer is None or named is None or (peer["code"], peer["branch"]) == named:
             continue
         if any(e.get("what") == "peer" and e.get("branch") == named[1] and e.get("path") == PN.note_path(cid) for e in entries):
