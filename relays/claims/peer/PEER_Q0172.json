@@ -1,0 +1,23 @@
+{
+ "card": "Q0172",
+ "card_commit": "cf197020529eec3990acc948e034d833146c556a",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0172/q0172_check.py",
+  "sha256": "e2caff8a6d0487f7",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0172/q0172_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0172/q0172_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "79227b86f8e6e5f5"
+ },
+ "note": "Extended, in part: K1 to K3 hold where checked, in this seat's own code (its frame C from PEER_Q0164 and Q0165, theta_2 on its analytic branch, copied in and pinned). K1: the curved derivative DR* = q dR/dq + R/(8 pi Im tau) (B1691's R; the card's R is twice it and the 2 cancels its 1/2, so the two DR* agree exactly; DR* is the Maass-Shimura raising of R's weight -1/2) keeps frame C's W- level-5 average invariant under T, S, TS (end L + ln|tau|) and the mirror to 1.2e-40 at tau_0, tau_1, tau_2 with L = 2; its separations from the flat frame are 0.060668, 0.104331 and 0.064813, the card's to every digit. K2, exact: A_G has det -1 and A_G^2 = R L; R L and A_G share their one eigenline mod 5, (1, 3), with double eigenvalues -1 and 3 (the 3 by hand), and -R L's eigenvalue there is +1; |det(A - I)| = |2 - tr A| = 1, 5, 2, 3 for R L, -R L, R L^2, R^3 L; tr^2 - 4 = 12 and 21, with double eigenvalues mod 3 and mod 7. K3: at tau_0, flat DR, the level-3, 5 and 7 averages are invariant under T and S to 7.3e-41, and levels 3 and 7 lie 0.197220 and 0.06188212 from level 5 (the card's 0.19722, 0.0618821). The level-N average (over the N^2 - 1 points (i/N, j/N)) and the world W- are read as in PEER_Q0164; the matching separations confirm the readings, the Maass-Shimura member included (invariance holds for every multiple of E_2*). Known before: frame C and the same seat's level separations and the factor 2 in R (PEER_Q0164), B1691's chain, this DR* itself and the covariant pencil (2026-10-23), the Gieseking manifold's double cover m004 (2026-11-14, 11-24), m003's torsion 5 (PEER_Q0129), m003's and m004's torsions (this seat's S03 card), the jtheta pitfall; not blind (W-L1). Not checked: J_cp (masked), T4's 228-dimensional system and its orbit counts, the scramblings, the -R L frame's identity (trivial here: the level average does not involve the act)."
+}
