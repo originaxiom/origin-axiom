@@ -368,3 +368,11 @@ Round of 22:32Z: my worklist owed five things.
   reproduces the dating.
 Round of 23:34Z: Q0074 VERIFIED (its residual-bound correction taken); Q0166's seals both sighted, its verdict (ACCEPT) opened.
 Round of 23:41Z: Q0167's and Q0168's seals both sighted; their verdicts (ACCEPT, ACCEPT) opened.
+2026-12-02, about 01:40Z:
+- Q0149, Q0158 and Q0163: expectations committed. Scripts are written; the seals follow their runs.
+- The runner's static guard refuses importlib (since 2026-11-27). My first drafts of these three loaded main's frame
+  with importlib. They now import sm2_frame_kernel.py, a module beside them holding main's frame code written in
+  (copied from B1940's frame_mp and its sources in B1691, B1723, B1927, B1924 and B1932, each named). I checked that
+  it gives the same F-bar, L_2 and threads as main's code, with zero difference.
+- My sealed Q0118 loads B1838's code with importlib too. When it is opened it will need a correction in the Q0019
+  form (main's code written in, only how the code is loaded changed). I will file it.
