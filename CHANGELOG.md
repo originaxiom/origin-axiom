@@ -1,5 +1,20 @@
 # Changelog
 
+## S306p M112 LANDED: 76 RELAY ROWS SETTLED WITH EVIDENCE; TWO MORE SETTLED BY MAIN; THREE STUCK REFILES RE-OFFERED (P-885) (2026-12-02)
+
+- **`docs/RELAY_LEDGER.md` (the builder's M112, landed as sent):** of the 92 rows going stale by 2026-12-08, 74 are
+  BANKED and 2 DECLINED, each with its evidence; 16 are listed for main. Main re-checked every settled row by script:
+  each named arc exists on main, each commit is on main's line, each harvest row cited exists, and each BANKED row names
+  an arc. Main read ten of them by hand, weighted to the medium-confidence ones and both DECLINED rows, and checked their
+  quotations at source.
+- **Two of the sixteen, due on 2026-12-03, settled by main:**
+  - FOR_THE_LOCK, read in full: BANKED under B1893, which landed its card's piece;
+  - WP-0.7 series 4: ESCALATED by name to P-806. It never landed, being parked behind the framework.
+  Nine more of the sixteen fall due on 2026-12-04.
+- **`queue/OFFERS.json`:** the three refiles stuck with the absent seat are re-pointed to live peers of another family:
+  Q0171 to agy-002, and Q0174 and Q0176 to chat1. The round re-offers a card whose file offer changes, as it did for
+  Q0007.
+
 ## S306p THE RELAY LEDGER'S 92 ROWS GOING STALE BY 2026-12-08: 76 SETTLED WITH THEIR EVIDENCE, 16 FOR MAIN TO READ (the relay-debt gate; main's M112) (2026-12-02)
 
 - **Asked (M112):** the relay-debt gate's look-ahead (`relay_debt.py --today 2026-12-08`) finds 92 rows going stale: for

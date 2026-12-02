@@ -90,8 +90,8 @@
    "branch": "chat1/web-seat",
    "path": "relays/claims/CLAIM_2026-11-28_p596_fd_rank_in_the_queue_form.md",
    "peer": {
-    "code": "fam2-v1-unset-01",
-    "branch": "audit/physical-bridge-2026-09-05"
+    "code": "fam3-v1-high-03",
+    "branch": "agy-002/verify"
    }
   },
   {
@@ -466,8 +466,8 @@
    "branch": "agy/self-consistent-loop-2026-11-11",
    "path": "relays/claims/CLAIM_2026-11-24_p649_m003_dirac_control_and_dirac_laplace_check.md",
    "peer": {
-    "code": "fam2-v1-unset-01",
-    "branch": "audit/physical-bridge-2026-09-05"
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
    }
   },
   {
@@ -562,8 +562,8 @@
    "branch": "agy/self-consistent-loop-2026-11-11",
    "path": "relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md",
    "peer": {
-    "code": "fam2-v1-unset-01",
-    "branch": "audit/physical-bridge-2026-09-05"
+    "code": "fam1-v1-unset-03",
+    "branch": "chat1/web-seat"
    }
   },
   {

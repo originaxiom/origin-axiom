@@ -21529,3 +21529,9 @@ each naming where; two as not taken, with the reason; and sixteen, where nothing
 main to decide. Main checks each before it lands.
 
 0 of 19.
+
+## 2026-12-02 — The relay ledger brought current (S306p)
+
+The builder dispositioned 76 of the 92 relay rows about to age out, each with its evidence. Main re-checked all of them
+by script and ten by hand before landing them. Main settled two more by reading them, and keeps fourteen to read before
+they fall due. The three refiles stuck with the absent seat were offered again, to live peers.
