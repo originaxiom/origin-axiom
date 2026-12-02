@@ -1,0 +1,11 @@
+{
+ "card": "Q0187",
+ "verdict_sha256": "b63103bb15d2883c04e940bdb4ffce78d3020f87428583c1585b4e958cd3a688",
+ "script": {
+  "path": "relays/claims/banking/q0187_own.py",
+  "sha256": "cce5ea10af888db7",
+  "run_as": "python3 relays/claims/banking/q0187_own.py",
+  "control": "python3 relays/claims/banking/q0187_own.py --control"
+ },
+ "reason": "the sealed script's control exited 1 through a traceback: with the Legendre signs dropped, E_{phi^2}'s basis is not built, its projection is the zero vector, and I_4/I_6 divided by zero. The new script returns no shape (NaN) for a zero vector, so the control's checks fail and it exits 1 with no traceback. The decisive run is unchanged: 8 lines with hash 825d199b17e837b9, as sealed; the verdict and its word stand as sealed"
+}

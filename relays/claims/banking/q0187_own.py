@@ -357,7 +357,10 @@ def Phi(F, tau):
     v = vec(F, tau)
     return [sum(int(LS[i, j]) * v[j] for j in range(6)) for i in range(6)]
 def I46(P):
-    w = [abs(z) ** 2 for z in P]; S = sum(w); p = [t / S for t in w]
+    w = [abs(z) ** 2 for z in P]; S = sum(w)
+    if S == 0:                                                    # a zero vector has no shape (the control can make one)
+        return mp.nan, mp.nan, []
+    p = [t / S for t in w]
     return sum(t ** 2 for t in p), sum(t ** 3 for t in p), sorted(p)
 
 tau0 = mp.mpc("0.31", "1.27")
