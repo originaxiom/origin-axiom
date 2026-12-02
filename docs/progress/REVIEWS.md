@@ -9754,3 +9754,34 @@ The plant ledger is not read.
 - [ ] R95-2: the builder's M120: the schema checks that a runner-made RETURNED on a seat's split comes at least SPLIT_HOURS after the split and names no settlement (owner: the builder, then cc to land; source: B2026, reader A)
 
 **anchor-commit: `ad85611a8`**
+
+## Review 96 (opened 2026-12-03)
+
+- **held head:** `b74683c31`
+- **plants, SHA-256:** `637a728a65a06cef16864de8fdc2ff97f2e041be34d54b68d80bd5a3d4fcda9f`
+
+Opened when the gate refused the 34th landing since Review 95's anchor `ad85611a8`; main should have opened it some
+landings earlier. The window holds:
+- Review 95's entry (B2026);
+- the framework's landings M120 to M126:
+  - the pinned view that keeps itself;
+  - the schema's six hours;
+  - the count's three edits;
+  - the heard ledger's advisory;
+  - the figures module (style, plate, advisory, the seats' data form, the kinds);
+  - the gallery page;
+  - B844's mended test;
+  - named plates that keep the manifest;
+- the ledger of heard behaviour, its three cold wall readings, and the listening cards and withdrawals;
+- Listening 33 and its plates;
+- sm3's lane registered;
+- the figures rule in WORKING_RULES;
+- main's messages to the seats.
+
+Three cold readers read the held head in three folders, built by the review-opening kit (M119), every plant checked
+before any was written:
+- A: the code and tests changed in the window;
+- B: the heard ledger, WORKING_RULES, the seats' pages, the count's draft and the ledger of walls;
+- C: the figures (specs, plates, data, manifest), B2025 with its dated notes, and B2026 as the seeded sample.
+
+The plant ledger is not read.
