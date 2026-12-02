@@ -1,0 +1,27 @@
+{
+ "card": "Q0149",
+ "card_commit": "4d11ff4892bbc6170a933a4983687c7606ea0cda",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. Much of the card holds on my own recomputation, but several of its decisive statements rest on objects the card does not define, and a bundle with undecidable parts is returned whole (the settled reading of K4). I opened none of the producer's files, its frozen L_2 Chebyshev patches included (K2); the two value files are the card's imports, read from my own branch's tree (M16). What holds, with my own end, frame and tables (built for Q0163; see that verdict): at tau = 1/7 + 80 i, my end continued to height 80, the 7-vectors are within 1e-9 of (0, 0, 0, 0, 5/12, 5/12, 7/12) for W- and (0, 0, 0, 0, 7/12, 7/12, 5/12) for W+; the four options satisfy rule A15 against BIG_RUN_VALUES_v2.json (largest ratio 0.16, with my own errors in place of e_s), and B1932's uncorrected area options exceed 1.5 times the bar (2.89 on W-|b, 1.51 on W+|b); C2 = (1, 2) and C3 = (-3, 6) give equal singular values at all 24 points; and the uniform-letter word measure on 40-letter words has flow entropy ln 2 over the mean length per letter, between 0.80 and 0.90, against 1 for the area measure. What is not decidable from the card, and what would make it so: (1) the \"level-5 {L, R}^+ monoid\" and which words it holds; (2) the Lyndon set (|w| <= 10, 177 geodesics) and the trace set (tr <= 15, 37 geodesics): by my count there are 106 rotation classes of length exactly 10 (Q0158's figure) and 224 primitive Lyndon words of length 1 to 10 other than L and R, so the card must say which identifications give 177; and how frame C's 7-vector is formed on each set and what \"> 30%\" bifurcation measures; (3) the float64 cusp underflow \"> 0.15\" (of which quantity, against what); (4) e_s in A15; (5) the \"exact transpose equality\" between C2 and C3: the couplings are plain transposes only at the 8 axis points, so the card must name the object (singular values, or a matrix after a stated permutation or unitary). Refile with these written, or with the decidable parts alone. The control plants C3 = (-3, 5); the singular values then differ and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0149/check.py",
+  "sha256": "0e4eacd69a2e5c30",
+  "run_as": "python3 relays/sm3_bank/Q0149/check.py",
+  "control": "python3 relays/sm3_bank/Q0149/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "ab1fa01692c913ed"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

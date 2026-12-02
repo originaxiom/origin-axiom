@@ -1,0 +1,27 @@
+{
+ "card": "Q0163",
+ "card_commit": "cdb9cecdb752eb0a9b0a4d7b98fe1918fd8c4d8d",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. I opened none of the producer's files. I decided from the card's definitions and its premises' written definitions on main, with my own code; the two value files are the card's named imports, read from my own branch's tree (M16) with their SHA-256 checked. The canonical end L_2 = pi - (2 pi / lambda) Im B is my own solver of the punctured torus's uniformising equation y'' + (wp/4 + c) y = 0: Frobenius series at the puncture, transport along the two cycles, the accessory parameter by real traces and equal Im B on both cycles (the third condition is needed on Re tau = 0 and 1/2, where real c makes every trace real). It meets the record's 2.78647514 at e^(i pi/3), 2.7193 at i and W100's 2.600537462313 at 0.137 + 1.291 i, and card Q0147's c* = 0.6906751175680 and L_2 = 2.313798784635 at 2 i sqrt 3 to 3e-13; its covariance holds to 1e-14, its x-dependence at height 3 is 1.3e-8, and it tends to 2.2079 at height 45 with c tending to pi^2/12. The frame is built from the card's definitions; the card's Serre-form Higgs equals the theta form exactly, S~ has conjugated coefficients, and F-bar is invariant under tau + 1, -1/tau and the mirror to 1e-15; above height 8 it is computed at 30 + 2 Im tau digits. At height 45 the mixing is (5/12, 5/12, 7/12) for W- and (7/12, 7/12, 5/12) for W+ to 1e-5, the mass ratios below 1e-12. Option (b) is the area integral over F_+ with my end everywhere, not bracketed, and the tail above 45 held; option (a) is the length-weighted average over closed geodesics of 20,000 random words in {L, R}^40 (L^40 and R^40 excluded), each geodesic cut letter by letter onto its rotations' axes so every piece stays at moderate height. My errors: (a)'s jackknife (2e-4 to 8e-4 in ln) and, for both options, the interpolation's bias measured on 600 area-drawn points computed directly. Under B1937's rule all 28 entries of BIG_RUN_VALUES_v2.json hold, the largest ratio 0.16; against B1932's uncorrected file the move-count options hold on all 14 and the area options fail (largest ratios 2.89 on W-|b and 1.51 on W+|b), as the card says. Scope: the end and F-bar tables took an hour on four cores and are committed with the script, pinned by hash and spot-checked live; my option (a) uses my own words and seed, and the per-word mean differs from the length-weighted one by about 0.006 in ln, so I read the card's \"by hyperbolic length\" as the length-weighted mean. The card's other listed failure conditions (B1659's determinant, B1656's E7 vector, its planted faults and referee) are not among its decisive lines, and I did not check them. The control swaps the two Higgs worlds; 24 of the 28 entries then fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0163/check.py",
+  "sha256": "a0f58a464c623da4",
+  "run_as": "python3 relays/sm3_bank/Q0163/check.py",
+  "control": "python3 relays/sm3_bank/Q0163/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "4ce32eb06c9905d9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
