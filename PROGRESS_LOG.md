@@ -21690,3 +21690,8 @@ three rounds after main thought it settled. Both are corrected.
 
 Split verdicts on the seats' cards will settle themselves by the author's rule after six hours unless main has written its
 own settlement, so that no seat waits on main to sign one.
+
+## 2026-12-02 — Q0017 settled (S306p)
+
+A card's statement about where a quantity peaks held only for a part of the map the card never named. Both checkers saw
+it. The card is returned to name that part and to write out its step to every level.

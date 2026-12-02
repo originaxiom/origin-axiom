@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0017 SETTLED RETURNED: THE MIRROR LOCK AS WRITTEN FAILS FOR THE FULL MAP (P-885) (2026-12-02)
+
+- **`queue/SETTLEMENTS.json`:** both banking seats found the card's mirror lock (I_6 = 11/90, vanishing at omega_+) false
+  for the full Siegel map; it holds only for an unnamed component. The all-k step is unwritten. Every other number
+  reproduces. Signed by main and checked with the runner's own reader before the commit. agy-002 told (M88).
+
 ## S306p M117 TO THE BUILDER: A SEAT'S SPLIT SETTLES ITSELF BY THE AUTHOR'S RULE (P-885) (2026-12-02)
 
 - **`docs/seats/cld-advisor.md` M117:** a seat's split with no settlement from main 6 hours after it split is moved

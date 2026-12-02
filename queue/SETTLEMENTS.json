@@ -216,6 +216,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point cannot be shown wrong without a recomputation main has not made. Its point: the card's E_8 register claims (the 8 -> 0 peripheral spinor collapse on m004 and s447, m015's 64-parameter U(8) domain, the multiplicities (36, 32) and (24, 24), the parabolic SL(2, F_25) surjections) need Q0008's two-register machinery over SL(2, F_25) on three groups, and the card gives neither those surjections nor the register weights as data a banking seat can replay. The accepting seat recomputed them, so none is found wrong. Everything else reproduces in both seats: the Mahler measures, |Delta(-1)| = 5, 7 and 15, fibredness and genus (m004 genus 1, m015 not fibred, s447 genus 9) and the finite-target counts. Refile with the SL(2, F_25) surjections and the register weights stated as data, or a smaller case a banking seat can replay, as the returning seat asks."
+  },
+  {
+   "card": "Q0017",
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-11-27_a2_leg5_tower_modular_bridge.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds, and the accepting seat found the same fault. The mirror lock as written, I_6 = 11/90 as the global maximum on Re tau = 1/2 and vanishing at omega_+, is false for the full Siegel map: both seats find its I_6 there between 0.03 and 0.09 and its norm at omega_+ 0.60. The accepting seat recovered 11/90 only by reading the map's component in the plane E_{phi^2}, which the card names nowhere, after its run. The step from G_3 and G_4 to every k >= 3 is also not written out; k = 3 is exact and k = 4 holds mod primes. Every other number reproduces in both seats. Refile with the component and plane named in the mirror lock's statement, and the all-k step written out or the claim limited to the levels checked."
   }
  ]
 }
