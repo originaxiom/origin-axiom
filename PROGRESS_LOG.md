@@ -21745,3 +21745,9 @@ mod 243, so main's "prediction" there confirms a known result. The arc now says 
 A second seat computed, for all eighteen of the large orbits that main predicted would halve with three modes left out,
 the representations that decide it. On every one they are the same six as on the first orbit where the halving was
 found. The question is now why that holds at every level, which the seat has taken up.
+
+## 2026-12-02 — The rule for the halving's whole form, checked on every orbit it could apply to (B2025)
+
+A seat checked every orbit at mod 27 and 81 where the character could leave three modes out. The halving takes that
+form exactly where the point's stabilizer is the cyclic exchange's own group, on all forty-seven, and nowhere else. It
+also found nine orbits main's sample had missed, which corrects one line of main's note.

@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p B2025 DATED NOTE: AGY-002'S A2-L33, THE STABILIZER IS C'S OWN GROUP EXACTLY WHERE B2009'S SIX APPEAR, ON ALL 47 ORBITS (P-887) (2026-12-02)
+
+- **frontier/B2025_*:** agy-002's blind GAP audit (expectations, then script, then comparison): SAME on 20 of 20 and,
+  on all 47 orbits at mod 27 and 81 with psi of order 3, "S conjugate to <C>" coincides with B2009's six. Its regime II
+  (9 orbits, |G| = 5832, S = C9) corrects main's capped note. Credited.
+- **docs/seats/agy-002.md (M92):** received; card A2-L34, why the leaves k = 18 mod 27 stay dark.
+
 ## S306p B2025 DATED NOTE: AGY-EXP'S AX-L1, B2009'S SIX EXCEPTIONS ON ALL 18 PREDICTED ORBITS AT MOD 243 (P-887) (2026-12-02)
 
 - **frontier/B2025_*:** agy-exp's blind GAP computation (expectations first): every one of the 18 orbits B2025 predicted

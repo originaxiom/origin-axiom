@@ -187,3 +187,20 @@ were committed at e34e42c31, before the run; the results at 5197453dc. Its own c
   S = K_psi x <C> through the K_psi-fixed projector, so only irreducibles with K_psi-fixed vectors can be exceptions.
   The step to "only the same six" for every level is not written; B2009 lists it as open.
 - **Credit:** credited to agy-exp. The 9 orbits with psi trivial are B2009's case with nothing excepted.
+
+## [ADDED 2026-12-02] agy-002's card A2-L33: the stabilizer is C's own group exactly where B2009's six appear (all 47 orbits)
+
+**Source:** `relays/a2_l33_b2009_exceptions/REPORT_A2_L33.md` on `agy-002/verify` at cd51e66a3. Expectations were
+committed at 45db459e1, then the script and output at 5a77ad632, before B2025's note was opened. Its own GAP code.
+- **SAME on all 20 lines** of B2025's exceptions run (X1 and X2).
+- **Extended to every orbit at mod 27 and 81 where rho factors with psi of order 3:** 47 orbits, the 63 above 2400
+  points at 81 included (none of those qualify).
+  - On all 47, "S is conjugate to <C>" and "the exceptions are B2009's six" coincide: both hold on the 8 (a) orbits, and
+    both fail on the other 39.
+- **A correction to the dated note above.** Its X2 line ("|G| = 216 and |S| = 3, as on the sisters") holds for the 30
+  orbits agy-002 calls regime I. It does not hold for 9 orbits at mod 81 that B2025's sample of 9 did not reach:
+  - **where:** 648 points on leaves 18, 45 and 72;
+  - **their group:** |G| = 5832, with S cyclic of order 9 (containing ker psi of order 3);
+  - **their exceptions:** 34, regime I's ten plus 24 of degree 6;
+  - **halving:** none.
+- **Credit:** credited to agy-002.
