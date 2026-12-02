@@ -1,0 +1,14 @@
+O_729 (52488 points): layers 3..6 (rank, trivial below, exponent 3) [(2, True, True), (2, True, True), (3, True, True), (7, True, True)]; the 54 generators of layers 7..11 act as the identity: True; layer sizes {3: 2, 4: 2, 5: 3, 6: 7, 7: 7, 8: 7, 9: 12, 10: 14, 11: 14}
+S_6: 13122 points  (1s)
+S_6, layer 3: 2 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 2, cubing rank into layer k + 1: 2  (1s)
+S_6, layer 4: 2 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 2, cubing rank into layer k + 1: 2  (1s)
+S_6, layer 5: 3 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 3, cubing rank into layer k + 1: 3  (1s)
+S_6, layer 6: 6 generators, trivial mod 3^(k-2) True, exponent 3 True, F_3-rank 6, cubing rank into layer k + 1: None  (1s)
+Schreier words: 96, unsifted 23  (1s)
+conjugates 52 unsifted 23; cubes 13 unsifted 3  (1s)
+commutators 78 unsifted 13  (2s)
+S_6: layer ranks [2, 2, 3, 6], cubing ranks [2, 2, 3]; sift {'schreier': 96, 'conj': 52, 'cube': 13, 'comm': 78}, unsifted {'schreier': 23, 'conj': 23, 'cube': 3, 'comm': 13}
+DECISIVE: the card's inline certificate (6155 bytes, SHA-256 prefix 77f5dc85b6d8199f) replays: on O_729 the layer ranks are [2, 2, 3, 7] and the 54 generators of layers 7..11 are the identity: True
+DECISIVE: on the Hensel section S_9, d_3 .. d_9 = [2, 2, 3, 7, 7, 7, 12] with injective cubing ranks [2, 2, 3, 7, 7, 7], and all 96 Schreier words, 160 conjugates, 40 cubes and 780 commutators of layers 3..9 sift to the identity, so these d_k are exact: False
+NOT COMPUTED: k = 10, 11 (d_10 = d_11 = 14, the cubing ranks into them, |G_11| = 24 * 3^68)
+RESULT: the checks do not reproduce: ['layers', 'sift']
