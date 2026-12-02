@@ -1,0 +1,5 @@
+Ric_h = -2h: True; Ric_ss = N Delta N: True; Ric_si = 0: True; Ric_ij = Ric_h - Hess N / N: True; Delta_h N = N_tt - 2N_t + e^2t Delta_flat N: True
+Ric(k, k) = -2 + (Delta N - Hess N(v, v))/N for k null along e_t, e_x, e_y: True; their sum -6 + 2 Delta N / N: True; radial form -2N_t + e^2t Delta_flat N - 2N: True; Delta chi = chi'' - 2chi': True; N = e^-t gives Ric = -3g: True
+DECISIVE: for g = -N^2 ds^2 + h on a hyperbolic cusp, Ric_ss = N Delta N, Ric_si = 0, Ric_ij = Ric_h - Hess N / N, Ric(k, k) = -2 + (Delta N - Hess N(v, v))/N, so null convergence forces Delta N >= 3N and, radially, -2N_t + e^2t Delta_flat N >= 2N (mean' <= -mean): True
+DECISIVE: the cutoff Laplacian is chi'' - 2chi', and the isolated cusp with N = e^-t has Ric = -3g (saturating null convergence): True
+RESULT: ACCEPT: the local identities hold exactly; the global argument is checked in the reason
