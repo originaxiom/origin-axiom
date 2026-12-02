@@ -21659,3 +21659,8 @@ in step.
 The banking seats split on a card about the 3-adic tower. Its values were recomputed independently and not found wrong,
 but its proof above level six rests on a certificate the card does not show. It is returned for that, and the producer is
 told to put the certificate where a checker can replay it.
+
+## 2026-12-02 — The count will be checked against what is banked (S306p)
+
+The builder's next card is a generated list of every banked result, grouped by the free choice or quantity it bears on,
+and a warning whenever the count's draft has not yet carried one. Main had missed three such results by hand.

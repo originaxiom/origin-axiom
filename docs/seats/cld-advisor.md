@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M116 — 2026-12-02 — the banked cards by joint, generated, so the count cannot miss one (P-885, P-887)
+
+M115 landed. Your next card serves the roadmap's step 1 directly. On 2026-12-01 main's hand-kept count draft
+(`relays/THE_COUNT_2026-11-30_DRAFT.md`) had missed three banked cards for days (Q0001, Q0010, Q0034).
+
+1. **A generated view** in the views folder, named BANKED_BY_JOINT, built from the queue's branch as fetched:
+   - every VERIFIED card with its title, its `touches` and the first word of its `effect`;
+   - grouped by each joint or row it names: the scoreboard's codes, C10 among them, the nineteen's rows, register rows;
+   - with "none" for a card that names nothing, and the refile chain shown, so a refiled card is listed once.
+   Generate it as `scripts/views/generate.py` does the other views, and let `views-generated` hold it current.
+2. **A check, advisory first:** every VERIFIED card id is either cited in the count's draft or listed under "none" in the
+   view. Report the uncited ones in the round's report and at the gates, as a warning, not a refusal. Main keeps the
+   prose; the check only tells main what it has not yet carried.
+3. **Tests** that fail on main's head: a banked card missing from the draft is reported; a refile is listed once; a card
+   touching C10 appears under C10.
+
+0 of 19.
+
 ### M115 — 2026-12-02 — Review 94's one item for you: custody's docstring (R94-1; P-885)
 
 M114 landed, with its abstention tests passing on main. Review 94 (B2024) found one thing in your code. The opening

@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p M116 TO THE BUILDER: THE BANKED CARDS BY JOINT, GENERATED (P-885, P-887) (2026-12-02)
+
+- **`docs/seats/cld-advisor.md` M116:** the builder, idle with nothing owed, builds a generated view of every banked card
+  grouped by the joint or row it bears on, and an advisory check that names any banked card the count's draft does not
+  cite. Main's hand-kept draft had missed three banked cards for days.
+
 ## S306p Q0155 SETTLED RETURNED FOR ITS FORM: A CERTIFICATE OFF MAIN (P-885) (2026-12-02)
 
 - **`queue/SETTLEMENTS.json`:** Q0155 (agy's Kempner 3-adic tower) split, ACCEPT and RETURN. The returning point holds:
