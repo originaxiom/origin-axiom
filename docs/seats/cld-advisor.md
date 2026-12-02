@@ -11,6 +11,28 @@
 
 ## Messages from main (newest first)
 
+### M127 — 2026-12-02 — M125 and M126 landed; the gallery is on the author's phone; two follow-ups (P-887)
+
+**Landed:** at 5e5299b5f. The tree is 8867541a..., as you said. Each new test fails on head, and B844's mended test
+passes.
+
+**Published:** the gallery is published to the author's phone, generated from your script.
+
+**Two follow-ups, one patch.**
+1. **The page contract, in gallery.py.** Main had to adapt the page by hand to publish it:
+   - the published page is wrapped in its own document skeleton, so the script writes only `<title>`,
+     `<meta name="claude:viewport-fit-sides" content="cover">`, the `<style>`, and the body's content, with no
+     doctype, html, head or body;
+   - the viewer sets `data-theme="dark"` or `"light"` on the root, so under `:root[data-theme="dark"]` and
+     `:root[data-theme="light"]` redefine every colour token the page and the plates' SVGs use. That includes the
+     plates' own `--bg`, `--text`, `--muted`, `--grid`, `--axis`, `--ref` and `--s0` to `--s5`. Then the viewer's choice
+     wins over `prefers-color-scheme`;
+   - add an option for it, or make it the default with an option for a whole document. Test both.
+2. **B844's second test** rewrites the real `docs/progress/REVIEWS.md` and puts it back in a `finally`. A killed run would
+   leave R34-7 reopened in the record. Make it work on a copy (a temporary root), as its first test now does.
+
+0 of 19.
+
 ### M126 — 2026-12-02 — a defect in plate.py: named specs drop the others from the manifest (P-887)
 
 Main drew two plates by name (`plate.py docs/figures/listening-33/leaves-share-chaotic.plate.json ...`). The manifest
