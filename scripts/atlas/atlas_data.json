@@ -19096,6 +19096,25 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2025": {
+   "slug": "listening 32 up the tower the halving spreads and b2009s criterion read on every orbit",
+   "motifs": [
+    "metallic",
+    "eisenstein",
+    "wrt_quantum"
+   ],
+   "refs": [
+    "L2",
+    "L32",
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "obstacle": "observable",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B202": {
    "slug": "silver avariety",
    "motifs": [
@@ -38104,18 +38123,6 @@
    "obstacle_conf": 3,
    "status": "banked",
    "domain": "physics"
-  },
-  "B2025": {
-   "slug": "listening 32 up the tower the halving spreads and b2009s criterion read on every orbit",
-   "motifs": [
-    "closing",
-    "eisenstein"
-   ],
-   "refs": [],
-   "obstacle": null,
-   "obstacle_conf": 0,
-   "status": "banked",
-   "domain": "arithmetic"
   }
  }
 }

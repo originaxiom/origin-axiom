@@ -1,5 +1,18 @@
 # Changelog
 
+## S306p A SEEN-FIRST ADVISORY FOR AN ARC IN A NUMBERED LINE (the framework's thin path; P-885; main's M118) (2026-12-02)
+
+- **Found (main, 2026-12-02):** B2025 (Listening 32) cited B2017, B2011 and B2005 as seen first. B2004 and B2009, the same
+  line's earlier arcs, already held its reduction and its clean case; main re-derived both and disclosed it.
+- **The check:** an arc whose FINDINGS title names a numbered line ("Listening 32:", "Review 77 —") is read against the
+  line's earlier arcs. For the newest arc of each line (from B1454, where the Seen first rule begins), the gate
+  `seen-first` names the earlier arcs that its "Seen first" section and its `depends_on` do not name.
+- **Form:** advisory, in the gate's passing sentence, which now prints; never a refusal.
+- **On main today:** Listening 32 (B2025) names 5 of the line's 31 earlier arcs; Review 81 (B1916) names 2 of 14. Had
+  B2025 named only what main read before its runs, the check would have listed B2004 and B2009 among 28.
+- **Tests:** `tests/test_seen_first_line_m118.py`, five; all fail on main's head. Each of ten changes to the rules fails
+  a test.
+
 ## S306p B2025 DATED NOTE: THE WHOLE'S-FORM HALVING DERIVED ON ALL 8 SUCH ORBITS AT MOD 27 AND 81; CARDS TO IDLE SEATS (P-885, P-887) (2026-12-02)
 
 - **frontier/B2025_*:** with GAP, as B2009, every (a) orbit at mod 27 and 81 has B2009's six exceptions; orbits of the

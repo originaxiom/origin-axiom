@@ -2411,13 +2411,81 @@ def seen_first_missing(root=None, start=SEEN_FIRST_FROM):
     return bad
 
 
+# ADDED 2026-12-02 (main's M118): an arc in a numbered line (its title "Listening 32: ...", "Review 77 — ...") is read
+# against the line's earlier arcs. B2025 (Listening 32) cited B2017, B2011 and B2005 as seen first; main had not read
+# B2004 or B2009, the same line's earlier arcs, which already held its reduction and its clean case. The check lists, for
+# the newest arc of each line, the line's earlier arcs that its "Seen first" section and its arc_verdict.json's
+# depends_on do not name. It is advisory: said in the gate's passing sentence, never a refusal.
+LINE_TITLE = re.compile(r"^#\s*(B\d+)[a-zA-Z]?\s*[\u2014\u2013:-]+\s*([A-Za-z][A-Za-z' -]{1,40}?)\s+(\d+)(?![\d.])\s*[:\u2014\u2013(,]")
+
+
+def _seen_first_section(text):
+    sec = re.search(r"(?ms)^##[^\n]*Seen first[^\n]*\n(.*?)(?=^## |\Z)", text or "")
+    return sec.group(1) if sec else ""
+
+
+def numbered_lines(root=None):
+    """{line name, lower case: [(number in the line, arc id, its folder)]}: the arcs whose FINDINGS title names a numbered
+    line, for every line two arcs or more name"""
+    import glob
+    root = str(root or ROOT)
+    lines = {}
+    for d in sorted(glob.glob(os.path.join(root, "frontier", "B*"))):
+        f = next((os.path.join(d, n) for n in ("FINDINGS.md", "VERDICT.md") if os.path.isfile(os.path.join(d, n))), None)
+        if not f:
+            continue
+        with open(f, errors="replace") as fh:
+            m = LINE_TITLE.match(fh.readline())
+        if m and m.group(1) == os.path.basename(d).split("_")[0].rstrip("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"):
+            lines.setdefault(" ".join(m.group(2).lower().split()), []).append((int(m.group(3)), m.group(1), d))
+    return {k: sorted(v) for k, v in lines.items() if len({n for n, _, _ in v}) > 1}
+
+
+def line_gaps(arc_dir, line, findings_text=None, depends_on=None):
+    """the arc ids of `line`'s arcs numbered below this arc's that its "Seen first" section and its depends_on do not name;
+    `findings_text` and `depends_on` stand in for the arc's own (the check of a past version)"""
+    me = next(((n, a) for n, a, d in line if os.path.normpath(d) == os.path.normpath(arc_dir)), None)
+    if me is None:
+        return []
+    if findings_text is None:
+        f = next((os.path.join(arc_dir, n) for n in ("FINDINGS.md", "VERDICT.md") if os.path.isfile(os.path.join(arc_dir, n))), None)
+        findings_text = open(f, errors="replace").read() if f else ""
+    if depends_on is None:
+        try:
+            depends_on = json.loads(open(os.path.join(arc_dir, "arc_verdict.json"), encoding="utf-8").read()).get("depends_on") or []
+        except (OSError, ValueError, AttributeError):
+            depends_on = []
+    named = set(re.findall(r"\bB\d+\b", _seen_first_section(findings_text))) | {str(x) for x in depends_on}
+    return [a for n, a, _ in line if n < me[0] and a != me[1] and a not in named]
+
+
+def seen_first_line_advisory(root=None):
+    """(main's M118) one clause per numbered line, for its newest arc: the line's earlier arcs it does not name"""
+    out = []
+    for name, line in sorted(numbered_lines(root).items()):
+        n, arc, d = line[-1]
+        if int(arc[1:]) < SEEN_FIRST_FROM:              # before the rule, no arc carries a Seen first section
+            continue
+        gaps = line_gaps(d, line)
+        if gaps:
+            earlier = sum(1 for m, a, _ in line if m < n and a != arc)
+            out.append("%s %d (%s) names %d of its line's %d earlier arcs in its Seen first or depends_on; not named: %s"
+                       % (name, n, arc, earlier - len(gaps), earlier, ", ".join(gaps)))
+    return out
+
+
 def gate_seen_first():
     """2026-10-02, the owner: "make a rule to see the repo first and literature". From B1454 on, an arc's FINDINGS carries a
     section "Seen first" citing the repo sweep it ran and what of the literature it searched and read (WORKING_RULES)."""
     bad = seen_first_missing()
     if bad:
         return False, "arcs without a complete 'Seen first' section: " + "; ".join(bad[:8])
-    return True, "ok"
+    # CHANGED 2026-12-02 (main's M118): the advisory of the numbered lines in the passing sentence. It returned "ok"
+    try:
+        notes = seen_first_line_advisory()
+    except Exception as exc:                        # advisory: it never turns the gate red
+        notes = ["the check of the numbered lines did not run: %s" % exc]
+    return True, "ok" + "".join("; advisory: " + n for n in notes)
 
 
 GENESIS_POINTERS = ("README.md", "docs/UNIQUENESS_THEOREM.md", "docs/THEOREM_LEDGER.md", "docs/THE_FRAMEWORK.md", "docs/THE_CLAIM.md",
@@ -3922,7 +3990,9 @@ def run_all():
 # and all, never reached the reader.
 # CHANGED 2026-12-02 (main's M116): views-generated prints its sentence, which carries the advisory check of the banked
 # cards. It read: ("append-only", "seal-immutable", "artifact-hashes", "arrival-phrases", "harvest-debt")
-PRINTS_ITS_SENTENCE = ("append-only", "seal-immutable", "artifact-hashes", "arrival-phrases", "harvest-debt", "views-generated")
+# CHANGED 2026-12-02 (main's M118): seen-first too, for its advisory of the numbered lines. It ended at "views-generated"
+PRINTS_ITS_SENTENCE = ("append-only", "seal-immutable", "artifact-hashes", "arrival-phrases", "harvest-debt", "views-generated",
+                       "seen-first")
 
 
 def result_line(name, ok, detail):

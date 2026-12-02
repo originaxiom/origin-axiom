@@ -21725,3 +21725,11 @@ earlier results before reading them; the arc says so.
 On every orbit where the halving leaves three modes out, the reason is now computed, not only observed. It is the same
 small set of exceptions as on the orbit where it was first found. Orbits with the same group but a different stabilizer
 do not halve, and the computation shows why.
+
+## 2026-12-02 — A reminder of the earlier steps in a numbered series (S306p)
+
+**What happened.** Some lines of work come in numbered steps. Main's latest step re-derived two results that earlier
+steps of the same series already held, because it had not read them first. The repository's checks now name, for the
+latest step of each such series, the earlier steps it does not cite, as a reminder and never as a block.
+
+0 of 19.
