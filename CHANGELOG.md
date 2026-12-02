@@ -1,5 +1,20 @@
 # Changelog
 
+## S306p THE RELAY LEDGER'S 92 ROWS GOING STALE BY 2026-12-08: 76 SETTLED WITH THEIR EVIDENCE, 16 FOR MAIN TO READ (the relay-debt gate; main's M112) (2026-12-02)
+
+- **Asked (M112):** the relay-debt gate's look-ahead (`relay_debt.py --today 2026-12-08`) finds 92 rows going stale: for
+  each, its disposition with the evidence, BANKED naming the landing or arc, DECLINED with the reason on record, or a plain
+  list where nothing on main settles it; one patch to `docs/RELAY_LEDGER.md`; nothing marked without its evidence.
+- **The rows:** 74 BANKED and 2 DECLINED, each row's disposition and date changed and its note kept, with a dated bracket
+  giving the arcs, commits and record. The 16 that nothing on main settles stay OPEN, untouched, and are listed for main.
+- **The evidence:** a new closing section of `docs/RELAY_LEDGER.md`, one line per settled row (arcs, commits, where the
+  record says so: harvest rows, register rows, landing commits, arcs' FINDINGS, main's messages). Every arc named has its
+  folder on main, every commit is on main's line, every BANKED note names an arc (the gate's rule).
+- **The builder's own relays** (39 of the 92) are its proposal; BANKED is the receiving seat's word, which main gives by
+  landing this.
+- **The gate:** today 804 banked, 72 declined, 175 open (from 730, 70, 251), no stale debt; on 2026-12-08, 15 stale
+  rows, the list's, one of the 16 already escalated by main.
+
 ## S306p Q0050 ROUTED TO SM3; SM3 TOLD M7'S NINETEEN ARE OWED; Q0166 IN THE COUNT (P-885) (2026-12-02)
 
 - **`queue/ROUTES.json`:** Q0050 routed to sm3 under D8, at V1's word: its channel norm is B1919's, V1's own finding.
