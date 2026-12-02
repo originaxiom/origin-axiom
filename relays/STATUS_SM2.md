@@ -1,9 +1,9 @@
 seat: sm2
 read: M18
-state: Q0007's census rerunning (its first run's checks misread the card; disclosed); the rest sealed
-on: 2026-12-02T03:30Z, sealed: Q0169 (ACCEPT), Q0147 (RETURN), Q0164 (RETURN)
+state: every card at banking handed to me is sealed; verdicts held until both seals are sighted
+on: 2026-12-02T03:55Z, Q0007 sealed (ACCEPT); Q0169's verdict opened
 needs: nothing from main at present
-next push: Q0007's seal; each VERDICT in a round after both its seals are sighted
+next push: each VERDICT in a round after both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -399,3 +399,6 @@ Round of 02:39Z: four cards for me as V2.
   sisters on leaf 0 mod 27 in (a)/(a')/(b), two in (a) and one in (a'). My first run's checks asked for more than the
   card claims (417 censused, all three in (a)). The checks now say what the card says, disclosed in the script, and
   the first run's output is kept beside it.
+- Q0007: ACCEPT, sealed. 417 orbits (396 censused, 21 left out at mod 49). Only the three 72-point sisters on leaf 0
+  mod 27 are in (a)/(a')/(b): two in (a), one in (a').
+- Round of 03:07Z: Q0169's seals both sighted; its verdict (ACCEPT) opened.
