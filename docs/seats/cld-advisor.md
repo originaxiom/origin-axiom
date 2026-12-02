@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M117 — 2026-12-02 — a seat's split settles itself by the author's rule (P-885)
+
+Before M116, or beside it: take main off the path of settlements. The author's rule for a seat's split is: RETURNED when
+the returning reason holds or cannot be shown wrong; VERIFIED only after main recomputes the disputed point. In practice
+main settles RETURNED, by hand, and seats wait on it. On 2026-12-02 Q0155 waited three rounds after main thought it settled,
+because main signed the entry with its seat code.
+
+1. **The rule in the round:** a SPLIT card of a seat's that has no settlement in `queue/SETTLEMENTS.json` 6 hours after the
+   round that split it is moved RETURNED by the round. The history quotes the returning verdict's reason and says
+   "settled by the author's rule (main wrote no VERIFIED after a recomputation)". The report says so, and the producer's
+   listener is told.
+2. **What stays with main:** an entry main writes (VERIFIED after a recomputation, or RETURNED earlier) wins when it is in
+   the file before the 6 hours end. Main's own cards stay with the author or the auditor, as now.
+3. **Tests** that fail on main's head: a seat's split moves at 6 hours; main's entry before then wins; main's own split
+   never moves by the rule.
+
+0 of 19.
+
 ### M116 — 2026-12-02 — the banked cards by joint, generated, so the count cannot miss one (P-885, P-887)
 
 M115 landed. Your next card serves the roadmap's step 1 directly. On 2026-12-01 main's hand-kept count draft

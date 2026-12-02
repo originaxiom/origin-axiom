@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p M117 TO THE BUILDER: A SEAT'S SPLIT SETTLES ITSELF BY THE AUTHOR'S RULE (P-885) (2026-12-02)
+
+- **`docs/seats/cld-advisor.md` M117:** a seat's split with no settlement from main 6 hours after it split is moved
+  RETURNED by the round, quoting the returning reason, as the author's rule settles it. Main's own entry, written earlier,
+  still wins, and main's own cards stay with the author or the auditor. This takes main off the path that held Q0155.
+
 ## S306p TWO SETTLEMENTS MENDED: MAIN HAD SIGNED THEM WITH ITS SEAT CODE (P-885) (2026-12-02)
 
 - **`queue/SETTLEMENTS.json`:** main's settlements of Q0155 and Q0178 were signed `"by": "fam1-v1-unset-01"`, its seat

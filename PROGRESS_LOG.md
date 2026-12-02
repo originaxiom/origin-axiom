@@ -21685,3 +21685,8 @@ refiled with that data, and nothing in it is found wrong.
 
 Main had signed two settlements with its seat code instead of "main", so the queue refused them and one card sat split for
 three rounds after main thought it settled. Both are corrected.
+
+## 2026-12-02 — Settling without waiting on main (S306p)
+
+Split verdicts on the seats' cards will settle themselves by the author's rule after six hours unless main has written its
+own settlement, so that no seat waits on main to sign one.
