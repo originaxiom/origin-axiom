@@ -1,0 +1,32 @@
+run at commit 3f17fbfd9
+post hoc 2 (characteristic 0, validated)
+REDO (invalid in post hoc 1)
+   N=13 000 d=10: form top, invariance 1.4e-14, relations 6.1e-15, intertwiner gaps {'S': '(6e-15, 3.9e-01)', 'tau': '(7e-15, 7.1e-01)', 'T': '(6e-15, 3.9e-01)'}; words with ratio > 1: 43 of 65, largest ratio 44.61 -> infinite
+   N=13 000 d=12: form top, invariance 1.7e-14, relations 5.5e-15, intertwiner gaps {'S': '(7e-15, 2.3e-01)', 'tau': '(8e-15, 3.0e-01)', 'T': '(7e-15, 2.3e-01)'}; words with ratio > 1: 41 of 65, largest ratio 2215 -> infinite
+   N=15 000 d=9: form top, invariance 2.7e-14, relations 7.7e-15, intertwiner gaps {'S': '(1e-14, 4.6e-01)', 'tau': '(1e-14, 9.3e-01)', 'T': '(1e-14, 4.6e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=15 000 d=10: form top, invariance 4.2e-14, relations 8.0e-15, intertwiner gaps {'S': '(2e-14, 4.0e-01)', 'tau': '(2e-14, 7.5e-01)', 'T': '(2e-14, 4.0e-01)'}; words with ratio > 1: 49 of 65, largest ratio 7.764 -> infinite
+   N=15 000 d=12: form top, invariance 1.8e-14, relations 8.5e-15, intertwiner gaps {'S': '(8e-15, 3.0e-01)', 'tau': '(1e-14, 5.1e-01)', 'T': '(9e-15, 3.0e-01)'}; words with ratio > 1: 46 of 65, largest ratio 396.5 -> infinite
+   N=15 000 d=13: form top, invariance 1.0e-14, relations 7.6e-15, intertwiner gaps {'S': '(5e-15, 2.0e-01)', 'tau': '(4e-15, 3.7e-01)', 'T': '(4e-15, 2.0e-01)'}; words with ratio > 1: 51 of 65, largest ratio 2288 -> infinite
+   N=15 000 d=14: form top, invariance 1.5e-14, relations 7.8e-15, intertwiner gaps {'S': '(8e-15, 1.6e-01)', 'tau': '(1e-14, 2.5e-01)', 'T': '(7e-15, 1.6e-01)'}; words with ratio > 1: 48 of 65, largest ratio 7349 -> infinite
+   N=17 000 d=10: form top, invariance 3.9e-14, relations 4.0e-15, intertwiner gaps {'S': '(2e-14, 3.5e-01)', 'tau': '(2e-14, 8.5e-01)', 'T': '(2e-14, 3.5e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=17 000 d=11: form top, invariance 3.7e-14, relations 3.8e-15, intertwiner gaps {'S': '(2e-14, 3.2e-01)', 'tau': '(2e-14, 7.5e-01)', 'T': '(2e-14, 3.2e-01)'}; words with ratio > 1: 49 of 65, largest ratio 11.28 -> infinite
+   N=17 000 d=12: form top, invariance 2.6e-14, relations 3.7e-15, intertwiner gaps {'S': '(1e-14, 2.9e-01)', 'tau': '(9e-15, 6.5e-01)', 'T': '(9e-15, 2.9e-01)'}; words with ratio > 1: 41 of 65, largest ratio 58.66 -> infinite
+   N=17 000 d=13: form top, invariance 1.1e-14, relations 3.9e-15, intertwiner gaps {'S': '(5e-15, 2.5e-01)', 'tau': '(4e-15, 4.8e-01)', 'T': '(5e-15, 2.5e-01)'}; words with ratio > 1: 45 of 65, largest ratio 338.6 -> infinite
+   N=17 000 d=14: form top, invariance 1.9e-14, relations 4.1e-15, intertwiner gaps {'S': '(7e-15, 2.0e-01)', 'tau': '(8e-15, 4.5e-01)', 'T': '(7e-15, 2.0e-01)'}; words with ratio > 1: 43 of 65, largest ratio 3389 -> infinite
+   N=17 000 d=15: form top, invariance 5.1e-15, relations 4.0e-15, intertwiner gaps {'S': '(4e-15, 1.8e-01)', 'tau': '(3e-15, 3.3e-01)', 'T': '(3e-15, 1.8e-01)'}; words with ratio > 1: 49 of 65, largest ratio 1.686e+04 -> infinite
+   N=17 000 d=16: form top, invariance 3.9e-15, relations 3.8e-15, intertwiner gaps {'S': '(3e-15, 1.3e-01)', 'tau': '(3e-15, 2.1e-01)', 'T': '(3e-15, 1.3e-01)'}; words with ratio > 1: 52 of 65, largest ratio 4.532e+04 -> infinite
+   N=17 222 d=6: INVALID in both forms
+   N=17 222 d=7: INVALID in both forms
+STILL OPEN after post hoc 1
+   N=11 000 d=7: form radical, invariance 4.7e-14, relations 4.6e-15, intertwiner gaps {'S': '(3e-14, 1.0e+00)', 'tau': '(3e-14, 1.2e+00)', 'T': '(3e-14, 1.0e+00)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=13 000 d=8: form radical, invariance 1.7e-14, relations 6.1e-15, intertwiner gaps {'S': '(9e-15, 8.2e-01)', 'tau': '(7e-15, 1.0e+00)', 'T': '(9e-15, 8.2e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=15 000 d=8: form radical, invariance 3.9e-14, relations 7.7e-15, intertwiner gaps {'S': '(2e-14, 7.9e-01)', 'tau': '(2e-14, 9.8e-01)', 'T': '(2e-14, 7.9e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=17 000 d=7: form radical, invariance 3.9e-14, relations 4.0e-15, intertwiner gaps {'S': '(2e-14, 7.9e-01)', 'tau': '(2e-14, 9.7e-01)', 'T': '(2e-14, 7.9e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=17 000 d=8: form radical, invariance 2.4e-14, relations 3.8e-15, intertwiner gaps {'S': '(1e-14, 7.0e-01)', 'tau': '(1e-14, 9.4e-01)', 'T': '(1e-14, 7.0e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=17 000 d=9: form radical, invariance 3.1e-14, relations 3.7e-15, intertwiner gaps {'S': '(2e-14, 6.4e-01)', 'tau': '(1e-14, 8.9e-01)', 'T': '(2e-14, 6.4e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+CONTROLS (infinite by word orders: 3; finite: 2)
+   N=5 000 d=4: form radical, invariance 8.9e-15, relations 2.1e-15, intertwiner gaps {'S': '(1e-14, 1.4e+00)', 'tau': '(1e-14, 1.1e+00)', 'T': '(1e-14, 1.4e+00)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=7 000 d=5: form radical, invariance 5.7e-15, relations 2.0e-15, intertwiner gaps {'S': '(5e-15, 1.3e+00)', 'tau': '(4e-15, 1.3e+00)', 'T': '(4e-15, 1.3e+00)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=13 000 d=5: form radical, invariance 3.3e-14, relations 5.6e-15, intertwiner gaps {'S': '(2e-14, 1.1e+00)', 'tau': '(2e-14, 1.2e+00)', 'T': '(2e-14, 1.1e+00)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=7 000 d=3: form radical, invariance 5.5e-15, relations 2.5e-15, intertwiner gaps {'S': '(5e-15, 2.1e+00)', 'tau': '(5e-15, 2.0e+00)', 'T': '(4e-15, 2.1e+00)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
+   N=13 222 d=7: form radical, invariance 5.8e-14, relations 5.7e-15, intertwiner gaps {'S': '(2e-14, 8.9e-01)', 'tau': '(2e-14, 1.1e+00)', 'T': '(2e-14, 8.9e-01)'}; words with ratio > 1: 0 of 65, largest ratio 1 -> all 65 words have equal moduli
