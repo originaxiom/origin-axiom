@@ -1,0 +1,19 @@
+B1 O_27 (3, 3, 3): dim 432, H_0 144, H_1 144; H_1 rational True; neutral surplus {'x': 2, 'x + (-6)': 1, 'x + 6': 1, 'x + (-4)': 1, 'x + 4': 1, 'x + (-2)': 1, 'x + 2': 1}, charged surplus {'x^2 + 2*x + (-12)': 2, 'x^2 + (-2)*x + (-12)': 2}; Delta_2,4,6 [0, 1152, 62208]
+B1 O_27 (3, 3, 12): dim 432, H_0 144, H_1 144; H_1 rational True; neutral surplus {'x': 2, 'x + (-6)': 1, 'x + 6': 1, 'x + (-4)': 1, 'x + 4': 1, 'x + (-2)': 1, 'x + 2': 1}, charged surplus {'x^2 + 2*x + (-12)': 2, 'x^2 + (-2)*x + (-12)': 2}; Delta_2,4,6 [0, 1152, 62208]
+B1 O_27 (3, 3, 15): dim 432, H_0 144, H_1 144; H_1 rational True; neutral surplus {}, charged surplus {}; Delta_2,4,6 [0, 0, 0]
+B1 Level30 O_27 (3, 3, 3): dim 1296, H_0 432, H_1 432; H_1 rational True; neutral surplus {}, charged surplus {}; Delta_2,4,6 [0, 0, 0]
+B1 Q_6 : dim 36, H_0 12, H_1 12; H_1 rational True; neutral surplus {'x': 2, 'x + (-6)': 1, 'x + 6': 1, 'x + (-2)': 1, 'x + 2': 1, 'x + (-4)': 1, 'x + 4': 1}, charged surplus {'x^2 + 2*x + (-12)': 2, 'x^2 + (-2)*x + (-12)': 2}; Delta_2,4,6 [0, 1152, 62208]
+B1 k = 4 O_81: dim 3888, H_0 1296, H_1 1296; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 4 primes: [True, True, True, True]
+B1 k = 4 O_81 sister: dim 3888, H_0 1296, H_1 1296; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 2 primes: [True, True]
+B1 k = 4 Level30 O_81: dim 11664, H_0 3888, H_1 3888; P_neu * charged = P_{2,chg} * neutral (the k = 3 surpluses: golden for O_81, none for the sister and Level 30) mod 2 primes: [True, True]
+B1 |G_3| 216, |G_4| 1944; 6-block systems of O_27^(3,3,3): 1, with |Fix(C_tr)| = 3: 1  (655s)
+B1 exact Delta_2m (2m = 2, 4, 6, 8; 2, 4, 6 on O_81) and H_1 + H_2 traces even: {'O_27 (3,3,3)': ([0, 1152, 62208, 2672640], True), 'O_27 (3,3,12)': ([0, 1152, 62208, 2672640], True), 'Q_6': ([0, 1152, 62208, 2672640], True), 'O_81 (3,3,3)': ([0, 1152, 62208], True), 'O_27 (3,3,15)': ([0, 0, 0, 0], True), 'Level30 O_27': ([0, 0, 0, 0], True)}
+B1 [W_+, W_-] = 0 on the six bundles: {'Q_6': True, 'O_27 (3,3,3)': True, 'O_27 (3,3,12)': True, 'O_27 (3,3,15)': True, 'Level30 O_27': True, 'O_81 (3,3,3)': True}  (663s)
+B3 equivariance under S, T (Siegel weight 0, wp weight 2): worst 16.271; the three reflections are the C_3-conjugates of tau_mir: True; Phi(r tau) = rho(r) Phi(tau): 0.53365; on each line rho(r) Phi = Phi: 0.11641
+B3 y* of I4 on Re tau = 1/2: 2.27267559286; of I6 on Re tau = 0: 2.30522308102; I4_xx(1/2), I4_xx(0), I6_xx(0), I6_xx(1/2) at y*: ['1.39236e-5', '-1.39237e-5', '1.19857e-5', '-1.19861e-5']
+B3 golden projection: E_{phi^2} has no tau_mir basis
+Traceback (most recent call last):
+  File "/home/user/origin-axiom/relays/claims/banking/code/sm2_Q0187_leg5.py", line 431, in <module>
+    % (mp.nstr(g_om[1], 5), mp.nstr(g_om[0], 12), {k: mp.nstr(v[2], 20) for k, v in gn.items()}, {k: mp.nstr(v[3], 12) for k, v in gn.items()},
+               ^^^^
+NameError: name 'g_om' is not defined
