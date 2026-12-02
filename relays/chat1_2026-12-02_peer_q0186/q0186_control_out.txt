@@ -1,0 +1,1 @@
+CONTROL: each planted check fails: True ({'K1': True, 'K2': True, 'K3': True, 'K4': True, 'K5': True})
