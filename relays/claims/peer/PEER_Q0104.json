@@ -1,0 +1,22 @@
+{
+ "card": "Q0104",
+ "card_commit": "4d6a18967d28ea18c925badc93944f26ec52202c",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0104/q0104_check.py",
+  "sha256": "1f6e6d51f904557a",
+  "depends": [
+   "the standard library",
+   "sympy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0104/q0104_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0104/q0104_check.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "535fe5f9bc1bd4c5"
+ },
+ "note": "Extended, in part, in own code (python-flint, sympy); nothing of the producer's read or run, no code of B2013 to B2017 read. All three parts hold. U1 (exact): G_3 = <L, R> on O_27 has order 216 and holds C and sigma; rho (C -> omega, sigma -> -1) is well defined, |ker rho| = 36; its 270 subgroups fall into 45 classes, exactly one index-6 class over <C> (M_6); on each class's coset space, H <= ker rho iff (a') and [<C>, M_6] iff (a), and none is strict (b) (categories: 10 (a'), 4 (a), 31 (c)). U2: O_27 is (a); (Z/81)^3 has 489 <L, R>-orbits. The rule set before the run (categories mod 2^61 - 1 for orbits with d_1 <= 1500) left 27 orbits uncomputed (10368 or 11664 points), so the halving count was not judged; among the other 462, 18 are halving and 6 are (a). Post hoc (q0104_posthoc_census.py, committed before its run): those 18 lie on k = 0, 9, 27, 36, 54, 63, three each, so 15 off the cusp leaf on {9, 27, 36, 54, 63} and the 6 (a) on k = 0 and 54; and a trace screen (closed walks, m <= 4) excludes all 27 large orbits from halving (all on k = 2 mod 3). So the census claim holds, post hoc. U3: M_ab = 5, 25, 7 at N = 125, 625, 343 with the card's seeds (|C_N| = 120, 3000, 1176, F = 0); C_{625,ab} has 600 points; the minimal polynomial of 20 + 16 cos(pi/25) (degree 10) divides det(u - W_6^2) there; the gap series (sympy). Readings: the masked 2s of h(x) and W_6's range; halving as (a) or (a'); S tested through its square (S real, as the card says). Plants and control caught. Known before: G_3, O_27, O_81 and halving defects (PEER_Q0051, Q0155, Q0017); not Q0027. New: the subgroup classes and their categories, the census, M_ab. Not checked: G_4's 100 classes; B2017's mod-27 and mod-49 orbits as such; the mod-243 new fibre, its minimal polynomial (masked here) and Delta_64; the cusp cones at 27, 81, 243 (seeds masked). Not blind (W-L1)."
+}
