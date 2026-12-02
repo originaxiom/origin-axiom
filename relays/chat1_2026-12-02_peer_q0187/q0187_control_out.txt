@@ -1,0 +1,5 @@
+DECISIVE: T1 six-block systems of G_3 1, with |Fix(C_tr)| = 3: 1; (dim, d_0, d_1, identity) {'Q6': (36, 12, 12, False), 'O27': (432, 144, 144, False), 'O27s': (432, 144, 144, False), 'O81': (3888, 1296, 1296, False), 'L30': (1296, 432, 432, False)}; reported {'Q6': {'P_12 a square': False}, 'O27': {'P_12 a square': False}}: False
+DECISIVE: T2 {'[W_L, W_R] = 0': True, 'dim E': 0}: False
+DECISIVE: T3 {'invariance': '0.15', 'I4': {'y*': None, 'within 1e-9': False, 'xx on its line > 0': True, 'xx on the other < 0': True}, 'I6': {'y*': None, 'within 1e-9': False, 'xx on its line > 0': False, 'xx on the other < 0': False}}: False
+DECISIVE: T4 the card's psi_5 a constant times the recursion's False (ratio (-5*x**12 + 95*x**9 + 15*x**6 - 25*x**3 + 1)/(-5*x**12 + 95*x**9 + 15*x**6 - 24*x**3 + 1)); |I - card| {'omega_+': '2.2e-47', 'sorted p at omega_+': ['0.092131067', '0.092131067', '0.092131067', '0.24120227', '0.24120227', '0.24120227'], 'V_wp ratio': '1.0', 'i': '8.8e-47'}: False
+CONTROL: each planted check fails: True ({'T1': True, 'T2': True, 'T3': True, 'T4': True, 'U1': True, 'U2': True, 'U3': True, 'U4': True, 'U5': True})

@@ -1,0 +1,18 @@
+plant T1 alone, its check holds: False
+plant T1 exit 1
+plant T2 alone, its check holds: False
+plant T2 exit 1
+plant T3 alone, its check holds: False
+plant T3 exit 1
+plant T4 alone, its check holds: False
+plant T4 exit 1
+plant U1 alone, its check holds: False
+plant U1 exit 1
+plant U2 alone, its check holds: False
+plant U2 exit 1
+plant U3 alone, its check holds: False
+plant U3 exit 1
+plant U4 alone, its check holds: False
+plant U4 exit 1
+plant U5 alone, its check holds: False
+plant U5 exit 1

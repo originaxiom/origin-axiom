@@ -1,0 +1,6 @@
+at y_odd* = 1.2945608104: a = 0.225028034343, b = -0.129919996201, azimuth -29.9999999997 deg, I_6^gold - 1/10 = 5.90043e-24
+sign changes of a on [0.90, 4.00]: []
+sign changes of b on [0.90, 4.00]: ['1.0']
+sign changes of I_6^gold - 1/10 on [0.90, 4.00]: []
+I_6 over the circle of E_{phi^2}: min 0.1, max 0.122222222222
+POST HOC: R1: the card's 1/10 holds at its point; the odd reading was wrong
