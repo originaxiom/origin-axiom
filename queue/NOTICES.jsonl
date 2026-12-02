@@ -1432,3 +1432,9 @@
 {"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0178", "text": "Q0178 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0179", "text": "Q0179 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-01T23:43:10Z", "branch": null, "card": "Q0166", "text": "Q0166 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-01T23:49:32Z", "branch": null, "card": "Q0007", "text": "Q0007 REPRODUCED (deciding: True)"}
+{"at": "2026-12-01T23:49:32Z", "branch": null, "card": "Q0017", "text": "Q0017 waits on Q0007 (D6)"}
+{"at": "2026-12-01T23:49:32Z", "branch": null, "card": "Q0104", "text": "Q0104 waits on Q0007 (D6)"}
+{"at": "2026-12-01T23:49:32Z", "branch": null, "card": "Q0007", "text": "Q0007 OFFERED to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05"}
+{"at": "2026-12-01T23:49:32Z", "branch": null, "card": "Q0167", "text": "Q0167 at banking: V1: the seat's own run: the decisive lines are 10 with hash 2b487616dc471b7b; the card says 10 with a421ef3c08ccbe0d"}
+{"at": "2026-12-01T23:49:32Z", "branch": null, "card": "Q0168", "repeat": true, "text": "Q0168 at banking: V1: the seat's own run exited 1: a verdict's own script exits 0 when it ran and printed its decisive lines, whatever the verdict (ACCEPT, RETURN or REFUSE); non-zero only when it could not compute; the verdict is said in VERDICT_<card>.json, not by the exit (queue/README.md)"}
