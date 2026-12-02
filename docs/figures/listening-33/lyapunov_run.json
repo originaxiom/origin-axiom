@@ -1,0 +1,1601 @@
+{
+ "note": "Listening 33: finite-time Lyapunov exponents of R o L by leaf; data-free",
+ "seed": 20261202,
+ "iterations": 3000,
+ "points_per_leaf": 400,
+ "threshold": 0.02,
+ "rows": [
+  {
+   "kappa": -1.98,
+   "points": 27,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0006140489532131385,
+   "median_exponent": 0.0006851529730812026,
+   "max_exponent": 0.0009280844255228471
+  },
+  {
+   "kappa": -1.96,
+   "points": 74,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0009264129330636186,
+   "median_exponent": 0.0009929122933132768,
+   "max_exponent": 0.001561613639432435
+  },
+  {
+   "kappa": -1.94,
+   "points": 94,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0010220333982491677,
+   "median_exponent": 0.001091444953385535,
+   "max_exponent": 0.0022427227411835446
+  },
+  {
+   "kappa": -1.92,
+   "points": 138,
+   "share_positive": 0.0,
+   "mean_exponent": 0.00116055385853027,
+   "median_exponent": 0.0011761794702550349,
+   "max_exponent": 0.0024028695454495377
+  },
+  {
+   "kappa": -1.9,
+   "points": 153,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0011877060978218422,
+   "median_exponent": 0.001236906622931113,
+   "max_exponent": 0.0022706033534061814
+  },
+  {
+   "kappa": -1.88,
+   "points": 196,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0012541111798837308,
+   "median_exponent": 0.0013212520918099327,
+   "max_exponent": 0.0019706486925078165
+  },
+  {
+   "kappa": -1.86,
+   "points": 214,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001310021511431546,
+   "median_exponent": 0.0013622726596037038,
+   "max_exponent": 0.002083326706785266
+  },
+  {
+   "kappa": -1.84,
+   "points": 266,
+   "share_positive": 0.0,
+   "mean_exponent": 0.00133557537069858,
+   "median_exponent": 0.001408216044123006,
+   "max_exponent": 0.0024863176301221143
+  },
+  {
+   "kappa": -1.82,
+   "points": 265,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0013441163477442548,
+   "median_exponent": 0.0014373828996947478,
+   "max_exponent": 0.0026755109412879064
+  },
+  {
+   "kappa": -1.8,
+   "points": 277,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0014094875825992762,
+   "median_exponent": 0.001494512037124988,
+   "max_exponent": 0.003048326899150709
+  },
+  {
+   "kappa": -1.78,
+   "points": 331,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001429789666805448,
+   "median_exponent": 0.0014933862342375729,
+   "max_exponent": 0.002465334832278078
+  },
+  {
+   "kappa": -1.76,
+   "points": 365,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001477035130509743,
+   "median_exponent": 0.0015222038903824826,
+   "max_exponent": 0.002505076918295932
+  },
+  {
+   "kappa": -1.74,
+   "points": 373,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0015356781772468862,
+   "median_exponent": 0.0015687514150907462,
+   "max_exponent": 0.0030071014534317425
+  },
+  {
+   "kappa": -1.72,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001534296084609914,
+   "median_exponent": 0.0015968274589373502,
+   "max_exponent": 0.003196216435022956
+  },
+  {
+   "kappa": -1.7,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001575115277820946,
+   "median_exponent": 0.0016323035321489923,
+   "max_exponent": 0.0027030905661440197
+  },
+  {
+   "kappa": -1.68,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001553150230168467,
+   "median_exponent": 0.0016089607240200037,
+   "max_exponent": 0.0027691524054272274
+  },
+  {
+   "kappa": -1.66,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0015918838287592785,
+   "median_exponent": 0.0016450468622416904,
+   "max_exponent": 0.0033884337896461845
+  },
+  {
+   "kappa": -1.64,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0015961358222622032,
+   "median_exponent": 0.0016702397448815783,
+   "max_exponent": 0.0025882571049421483
+  },
+  {
+   "kappa": -1.62,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0016199757061319347,
+   "median_exponent": 0.001687082933673955,
+   "max_exponent": 0.00315061018750598
+  },
+  {
+   "kappa": -1.6,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0016444122535332229,
+   "median_exponent": 0.0017039477524347542,
+   "max_exponent": 0.0034334499878795437
+  },
+  {
+   "kappa": -1.58,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0016055212488577152,
+   "median_exponent": 0.0016964574096995759,
+   "max_exponent": 0.003034173094064122
+  },
+  {
+   "kappa": -1.56,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001666196888050496,
+   "median_exponent": 0.0017485742686794937,
+   "max_exponent": 0.002535370123691232
+  },
+  {
+   "kappa": -1.54,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0017046606851913182,
+   "median_exponent": 0.0017689052061854564,
+   "max_exponent": 0.0026342143046876633
+  },
+  {
+   "kappa": -1.52,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001707478531252497,
+   "median_exponent": 0.0017660077211523878,
+   "max_exponent": 0.0027326197620324896
+  },
+  {
+   "kappa": -1.5,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0017151148754334033,
+   "median_exponent": 0.0017941759722516345,
+   "max_exponent": 0.0030226102299523838
+  },
+  {
+   "kappa": -1.48,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0017706808532645466,
+   "median_exponent": 0.0018072818169145035,
+   "max_exponent": 0.002984486781623635
+  },
+  {
+   "kappa": -1.46,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0017661194372536476,
+   "median_exponent": 0.0018230396255793794,
+   "max_exponent": 0.0039084866530323835
+  },
+  {
+   "kappa": -1.44,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0017527217922730892,
+   "median_exponent": 0.0018052063792114703,
+   "max_exponent": 0.0027492060081019533
+  },
+  {
+   "kappa": -1.42,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0018044597782126664,
+   "median_exponent": 0.0018531411272860038,
+   "max_exponent": 0.0029412212051561047
+  },
+  {
+   "kappa": -1.4,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.001825946828594291,
+   "median_exponent": 0.0019013774279192765,
+   "max_exponent": 0.0028827352441672762
+  },
+  {
+   "kappa": -1.38,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0018246983340636516,
+   "median_exponent": 0.0018931901963150928,
+   "max_exponent": 0.004111400739447821
+  },
+  {
+   "kappa": -1.36,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0018275595642920398,
+   "median_exponent": 0.0018627242713661952,
+   "max_exponent": 0.010702766874383722
+  },
+  {
+   "kappa": -1.34,
+   "points": 400,
+   "share_positive": 0.0025,
+   "mean_exponent": 0.0018365954050526662,
+   "median_exponent": 0.0018418996793272031,
+   "max_exponent": 0.024708320384061698
+  },
+  {
+   "kappa": -1.32,
+   "points": 400,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0018145360967150807,
+   "median_exponent": 0.0018720416667491091,
+   "max_exponent": 0.006197795590881802
+  },
+  {
+   "kappa": -1.3,
+   "points": 400,
+   "share_positive": 0.005,
+   "mean_exponent": 0.0020076524382487385,
+   "median_exponent": 0.0018891489491229695,
+   "max_exponent": 0.03241549202236768
+  },
+  {
+   "kappa": -1.28,
+   "points": 400,
+   "share_positive": 0.0075,
+   "mean_exponent": 0.002044439869981992,
+   "median_exponent": 0.0019232972261706538,
+   "max_exponent": 0.036928867733148865
+  },
+  {
+   "kappa": -1.26,
+   "points": 400,
+   "share_positive": 0.0025,
+   "mean_exponent": 0.001963387011789571,
+   "median_exponent": 0.0019051903991773693,
+   "max_exponent": 0.02731158155915026
+  },
+  {
+   "kappa": -1.24,
+   "points": 400,
+   "share_positive": 0.005,
+   "mean_exponent": 0.0020924467379609527,
+   "median_exponent": 0.0019565481843517155,
+   "max_exponent": 0.04162945553783972
+  },
+  {
+   "kappa": -1.22,
+   "points": 400,
+   "share_positive": 0.005,
+   "mean_exponent": 0.002147002245231276,
+   "median_exponent": 0.0019355055749987037,
+   "max_exponent": 0.05205804217025281
+  },
+  {
+   "kappa": -1.2,
+   "points": 400,
+   "share_positive": 0.015,
+   "mean_exponent": 0.002502482238895882,
+   "median_exponent": 0.0019671656265994727,
+   "max_exponent": 0.05328457405891631
+  },
+  {
+   "kappa": -1.18,
+   "points": 400,
+   "share_positive": 0.01,
+   "mean_exponent": 0.0023204968454970383,
+   "median_exponent": 0.0019467003498737905,
+   "max_exponent": 0.05007804499788094
+  },
+  {
+   "kappa": -1.16,
+   "points": 400,
+   "share_positive": 0.01,
+   "mean_exponent": 0.002321989605987027,
+   "median_exponent": 0.0019700039497504347,
+   "max_exponent": 0.04828549940288115
+  },
+  {
+   "kappa": -1.14,
+   "points": 400,
+   "share_positive": 0.0175,
+   "mean_exponent": 0.002662885183152874,
+   "median_exponent": 0.001966387402112662,
+   "max_exponent": 0.057360602191324384
+  },
+  {
+   "kappa": -1.12,
+   "points": 400,
+   "share_positive": 0.0275,
+   "mean_exponent": 0.002912560927084239,
+   "median_exponent": 0.0019595186295110097,
+   "max_exponent": 0.06615460719864354
+  },
+  {
+   "kappa": -1.1,
+   "points": 400,
+   "share_positive": 0.025,
+   "mean_exponent": 0.0030836054605003116,
+   "median_exponent": 0.0019773626894757914,
+   "max_exponent": 0.06587577247260133
+  },
+  {
+   "kappa": -1.08,
+   "points": 400,
+   "share_positive": 0.0425,
+   "mean_exponent": 0.003992405920792802,
+   "median_exponent": 0.002008619125548552,
+   "max_exponent": 0.068910549388446
+  },
+  {
+   "kappa": -1.06,
+   "points": 400,
+   "share_positive": 0.03,
+   "mean_exponent": 0.0033395893137889987,
+   "median_exponent": 0.0019847452053489865,
+   "max_exponent": 0.06699678405612196
+  },
+  {
+   "kappa": -1.04,
+   "points": 400,
+   "share_positive": 0.0375,
+   "mean_exponent": 0.003784803729627364,
+   "median_exponent": 0.0019751894693134098,
+   "max_exponent": 0.06840683849751626
+  },
+  {
+   "kappa": -1.02,
+   "points": 400,
+   "share_positive": 0.0675,
+   "mean_exponent": 0.005432486151227137,
+   "median_exponent": 0.0020046911133653313,
+   "max_exponent": 0.07876169470344292
+  },
+  {
+   "kappa": -1.0,
+   "points": 400,
+   "share_positive": 0.07,
+   "mean_exponent": 0.005614541728550708,
+   "median_exponent": 0.0020388399022045305,
+   "max_exponent": 0.08454952173463885
+  },
+  {
+   "kappa": -0.98,
+   "points": 400,
+   "share_positive": 0.0875,
+   "mean_exponent": 0.006350215585539589,
+   "median_exponent": 0.0020544728991274113,
+   "max_exponent": 0.08222983169490765
+  },
+  {
+   "kappa": -0.96,
+   "points": 400,
+   "share_positive": 0.08,
+   "mean_exponent": 0.006043719844724098,
+   "median_exponent": 0.0020001098110388146,
+   "max_exponent": 0.08625152356735907
+  },
+  {
+   "kappa": -0.94,
+   "points": 400,
+   "share_positive": 0.085,
+   "mean_exponent": 0.007086382565770977,
+   "median_exponent": 0.0020340275937258496,
+   "max_exponent": 0.0839533794074653
+  },
+  {
+   "kappa": -0.92,
+   "points": 400,
+   "share_positive": 0.105,
+   "mean_exponent": 0.008261493647671446,
+   "median_exponent": 0.0020383616244374677,
+   "max_exponent": 0.08734236950211448
+  },
+  {
+   "kappa": -0.9,
+   "points": 400,
+   "share_positive": 0.125,
+   "mean_exponent": 0.00929169657575889,
+   "median_exponent": 0.002102278284003133,
+   "max_exponent": 0.08714347012665455
+  },
+  {
+   "kappa": -0.88,
+   "points": 400,
+   "share_positive": 0.1425,
+   "mean_exponent": 0.010434910305239652,
+   "median_exponent": 0.0020991407004401098,
+   "max_exponent": 0.09239199520298567
+  },
+  {
+   "kappa": -0.86,
+   "points": 400,
+   "share_positive": 0.18,
+   "mean_exponent": 0.013160055383823272,
+   "median_exponent": 0.002110319097021399,
+   "max_exponent": 0.0983714968967247
+  },
+  {
+   "kappa": -0.84,
+   "points": 400,
+   "share_positive": 0.18,
+   "mean_exponent": 0.01442790038141104,
+   "median_exponent": 0.0020796481212721797,
+   "max_exponent": 0.1089031011176116
+  },
+  {
+   "kappa": -0.82,
+   "points": 400,
+   "share_positive": 0.185,
+   "mean_exponent": 0.015195137576192246,
+   "median_exponent": 0.002118145564580662,
+   "max_exponent": 0.10924711018841012
+  },
+  {
+   "kappa": -0.8,
+   "points": 400,
+   "share_positive": 0.225,
+   "mean_exponent": 0.018151980677057908,
+   "median_exponent": 0.0021837916696983086,
+   "max_exponent": 0.10802047539968157
+  },
+  {
+   "kappa": -0.78,
+   "points": 400,
+   "share_positive": 0.2425,
+   "mean_exponent": 0.018990617973797058,
+   "median_exponent": 0.0021060132456248585,
+   "max_exponent": 0.11194534961996203
+  },
+  {
+   "kappa": -0.76,
+   "points": 400,
+   "share_positive": 0.2325,
+   "mean_exponent": 0.01792787400504704,
+   "median_exponent": 0.002202275932955559,
+   "max_exponent": 0.11723573183661497
+  },
+  {
+   "kappa": -0.74,
+   "points": 400,
+   "share_positive": 0.25,
+   "mean_exponent": 0.020085418085436797,
+   "median_exponent": 0.002211782840646693,
+   "max_exponent": 0.10876493950709497
+  },
+  {
+   "kappa": -0.72,
+   "points": 400,
+   "share_positive": 0.2775,
+   "mean_exponent": 0.02407033850890035,
+   "median_exponent": 0.002231989956352867,
+   "max_exponent": 0.11531682515982104
+  },
+  {
+   "kappa": -0.7,
+   "points": 400,
+   "share_positive": 0.255,
+   "mean_exponent": 0.02293578328033657,
+   "median_exponent": 0.002147182058178868,
+   "max_exponent": 0.12328073377467863
+  },
+  {
+   "kappa": -0.68,
+   "points": 400,
+   "share_positive": 0.2875,
+   "mean_exponent": 0.026050543439384982,
+   "median_exponent": 0.002243952878329302,
+   "max_exponent": 0.12526871457009123
+  },
+  {
+   "kappa": -0.66,
+   "points": 400,
+   "share_positive": 0.29,
+   "mean_exponent": 0.02883791939336925,
+   "median_exponent": 0.0022049764186105898,
+   "max_exponent": 0.13092817556879355
+  },
+  {
+   "kappa": -0.64,
+   "points": 400,
+   "share_positive": 0.3475,
+   "mean_exponent": 0.03349788393470823,
+   "median_exponent": 0.0023382727684087765,
+   "max_exponent": 0.1274528373176457
+  },
+  {
+   "kappa": -0.62,
+   "points": 400,
+   "share_positive": 0.35,
+   "mean_exponent": 0.03485831655222226,
+   "median_exponent": 0.00227933416068898,
+   "max_exponent": 0.14924666002616985
+  },
+  {
+   "kappa": -0.6,
+   "points": 400,
+   "share_positive": 0.355,
+   "mean_exponent": 0.03576917115731718,
+   "median_exponent": 0.0024123878309375434,
+   "max_exponent": 0.1394826719365193
+  },
+  {
+   "kappa": -0.58,
+   "points": 400,
+   "share_positive": 0.4025,
+   "mean_exponent": 0.03883487995882168,
+   "median_exponent": 0.0031483843134136225,
+   "max_exponent": 0.14804142479981022
+  },
+  {
+   "kappa": -0.56,
+   "points": 400,
+   "share_positive": 0.4825,
+   "mean_exponent": 0.04461438245033216,
+   "median_exponent": 0.008886605484734161,
+   "max_exponent": 0.1509996864130953
+  },
+  {
+   "kappa": -0.54,
+   "points": 400,
+   "share_positive": 0.4775,
+   "mean_exponent": 0.045956138681891294,
+   "median_exponent": 0.007900851308986752,
+   "max_exponent": 0.1450462598180596
+  },
+  {
+   "kappa": -0.52,
+   "points": 400,
+   "share_positive": 0.465,
+   "mean_exponent": 0.04639712202800532,
+   "median_exponent": 0.002526874618711898,
+   "max_exponent": 0.14514626577741113
+  },
+  {
+   "kappa": -0.5,
+   "points": 400,
+   "share_positive": 0.54,
+   "mean_exponent": 0.05556310050957995,
+   "median_exponent": 0.04121248891063069,
+   "max_exponent": 0.14841421554697512
+  },
+  {
+   "kappa": -0.48,
+   "points": 400,
+   "share_positive": 0.5225,
+   "mean_exponent": 0.059733593831368316,
+   "median_exponent": 0.05384085209703586,
+   "max_exponent": 0.15557849602429244
+  },
+  {
+   "kappa": -0.46,
+   "points": 400,
+   "share_positive": 0.555,
+   "mean_exponent": 0.06623143412281311,
+   "median_exponent": 0.08409914552707334,
+   "max_exponent": 0.15789954253980282
+  },
+  {
+   "kappa": -0.44,
+   "points": 400,
+   "share_positive": 0.525,
+   "mean_exponent": 0.06310603176652775,
+   "median_exponent": 0.058701032064870234,
+   "max_exponent": 0.16839590491749717
+  },
+  {
+   "kappa": -0.42,
+   "points": 400,
+   "share_positive": 0.53,
+   "mean_exponent": 0.06997776286059676,
+   "median_exponent": 0.08880706697579266,
+   "max_exponent": 0.17696188733054605
+  },
+  {
+   "kappa": -0.4,
+   "points": 400,
+   "share_positive": 0.535,
+   "mean_exponent": 0.0724545115330612,
+   "median_exponent": 0.09129885100782878,
+   "max_exponent": 0.17764666196323223
+  },
+  {
+   "kappa": -0.38,
+   "points": 400,
+   "share_positive": 0.545,
+   "mean_exponent": 0.0758987830813005,
+   "median_exponent": 0.10137260666568167,
+   "max_exponent": 0.18798713278266535
+  },
+  {
+   "kappa": -0.36,
+   "points": 400,
+   "share_positive": 0.635,
+   "mean_exponent": 0.09052197734737445,
+   "median_exponent": 0.12807427498162152,
+   "max_exponent": 0.19147561367422558
+  },
+  {
+   "kappa": -0.34,
+   "points": 400,
+   "share_positive": 0.6275,
+   "mean_exponent": 0.0930049962283332,
+   "median_exponent": 0.13205059858990814,
+   "max_exponent": 0.19145967049014181
+  },
+  {
+   "kappa": -0.32,
+   "points": 400,
+   "share_positive": 0.5875,
+   "mean_exponent": 0.0853565076913438,
+   "median_exponent": 0.11591836865485733,
+   "max_exponent": 0.18572454215766418
+  },
+  {
+   "kappa": -0.3,
+   "points": 400,
+   "share_positive": 0.65,
+   "mean_exponent": 0.09908465472270794,
+   "median_exponent": 0.14043915072629423,
+   "max_exponent": 0.18992475488753754
+  },
+  {
+   "kappa": -0.28,
+   "points": 400,
+   "share_positive": 0.6325,
+   "mean_exponent": 0.09900891910238627,
+   "median_exponent": 0.14243167440421667,
+   "max_exponent": 0.19772755635735428
+  },
+  {
+   "kappa": -0.26,
+   "points": 400,
+   "share_positive": 0.6625,
+   "mean_exponent": 0.10555030372684195,
+   "median_exponent": 0.14941875968810997,
+   "max_exponent": 0.21276578986822567
+  },
+  {
+   "kappa": -0.24,
+   "points": 400,
+   "share_positive": 0.6825,
+   "mean_exponent": 0.10620895964661262,
+   "median_exponent": 0.14897424816822596,
+   "max_exponent": 0.2051474381277745
+  },
+  {
+   "kappa": -0.22,
+   "points": 400,
+   "share_positive": 0.645,
+   "mean_exponent": 0.10298725963163158,
+   "median_exponent": 0.1475113443141588,
+   "max_exponent": 0.20805470624234682
+  },
+  {
+   "kappa": -0.2,
+   "points": 400,
+   "share_positive": 0.72,
+   "mean_exponent": 0.11507473112150325,
+   "median_exponent": 0.1564211810106506,
+   "max_exponent": 0.21199707633964102
+  },
+  {
+   "kappa": -0.18,
+   "points": 400,
+   "share_positive": 0.69,
+   "mean_exponent": 0.11551270365619011,
+   "median_exponent": 0.16211158886909732,
+   "max_exponent": 0.21378597290916568
+  },
+  {
+   "kappa": -0.16,
+   "points": 400,
+   "share_positive": 0.7025,
+   "mean_exponent": 0.12154666825455605,
+   "median_exponent": 0.1682337155629245,
+   "max_exponent": 0.21171223922972737
+  },
+  {
+   "kappa": -0.14,
+   "points": 400,
+   "share_positive": 0.7375,
+   "mean_exponent": 0.12869902777752132,
+   "median_exponent": 0.1695255216152058,
+   "max_exponent": 0.22169266999841514
+  },
+  {
+   "kappa": -0.12,
+   "points": 400,
+   "share_positive": 0.76,
+   "mean_exponent": 0.13395186566348805,
+   "median_exponent": 0.17429187441037464,
+   "max_exponent": 0.22157423218451383
+  },
+  {
+   "kappa": -0.1,
+   "points": 400,
+   "share_positive": 0.76,
+   "mean_exponent": 0.13483902222321073,
+   "median_exponent": 0.1724654247169627,
+   "max_exponent": 0.22740332903211494
+  },
+  {
+   "kappa": -0.08,
+   "points": 400,
+   "share_positive": 0.7725,
+   "mean_exponent": 0.1380921506722283,
+   "median_exponent": 0.18122806341720532,
+   "max_exponent": 0.2329131927694035
+  },
+  {
+   "kappa": -0.06,
+   "points": 400,
+   "share_positive": 0.8375,
+   "mean_exponent": 0.14975069445248124,
+   "median_exponent": 0.18675605950954643,
+   "max_exponent": 0.23301701160647875
+  },
+  {
+   "kappa": -0.04,
+   "points": 400,
+   "share_positive": 0.9025,
+   "mean_exponent": 0.160626764375002,
+   "median_exponent": 0.19195921713967184,
+   "max_exponent": 0.23603727861626195
+  },
+  {
+   "kappa": -0.02,
+   "points": 400,
+   "share_positive": 0.9075,
+   "mean_exponent": 0.16750096119384267,
+   "median_exponent": 0.19713163070310008,
+   "max_exponent": 0.24329990111658178
+  },
+  {
+   "kappa": 0.0,
+   "points": 400,
+   "share_positive": 0.9325,
+   "mean_exponent": 0.1788553747362696,
+   "median_exponent": 0.1991742553823424,
+   "max_exponent": 0.24844339572662547
+  },
+  {
+   "kappa": 0.02,
+   "points": 400,
+   "share_positive": 0.945,
+   "mean_exponent": 0.18779692445323626,
+   "median_exponent": 0.2070969428156036,
+   "max_exponent": 0.25284038187314234
+  },
+  {
+   "kappa": 0.04,
+   "points": 400,
+   "share_positive": 0.9275,
+   "mean_exponent": 0.19149278966690203,
+   "median_exponent": 0.2106074272068965,
+   "max_exponent": 0.25406758616885783
+  },
+  {
+   "kappa": 0.06,
+   "points": 400,
+   "share_positive": 0.91,
+   "mean_exponent": 0.19926585392010715,
+   "median_exponent": 0.21985427511080552,
+   "max_exponent": 0.2724332208120554
+  },
+  {
+   "kappa": 0.08,
+   "points": 400,
+   "share_positive": 0.95,
+   "mean_exponent": 0.21419214178857918,
+   "median_exponent": 0.2298796996312753,
+   "max_exponent": 0.2724491603858862
+  },
+  {
+   "kappa": 0.1,
+   "points": 400,
+   "share_positive": 0.925,
+   "mean_exponent": 0.21810131135814145,
+   "median_exponent": 0.23909035855257615,
+   "max_exponent": 0.28333004377753535
+  },
+  {
+   "kappa": 0.12,
+   "points": 400,
+   "share_positive": 0.9475,
+   "mean_exponent": 0.23197832638032928,
+   "median_exponent": 0.24641996646138084,
+   "max_exponent": 0.2900414996805416
+  },
+  {
+   "kappa": 0.14,
+   "points": 400,
+   "share_positive": 0.9525,
+   "mean_exponent": 0.23961029927015481,
+   "median_exponent": 0.2530514285085215,
+   "max_exponent": 0.2982693280746212
+  },
+  {
+   "kappa": 0.16,
+   "points": 400,
+   "share_positive": 0.945,
+   "mean_exponent": 0.24626487884096426,
+   "median_exponent": 0.2645799370657351,
+   "max_exponent": 0.3035356434159129
+  },
+  {
+   "kappa": 0.18,
+   "points": 400,
+   "share_positive": 0.9575,
+   "mean_exponent": 0.2563975199559199,
+   "median_exponent": 0.2705148531892261,
+   "max_exponent": 0.3031731375327101
+  },
+  {
+   "kappa": 0.2,
+   "points": 400,
+   "share_positive": 0.93,
+   "mean_exponent": 0.2578305027168149,
+   "median_exponent": 0.2769867538195772,
+   "max_exponent": 0.31273634892681307
+  },
+  {
+   "kappa": 0.22,
+   "points": 400,
+   "share_positive": 0.9325,
+   "mean_exponent": 0.26352215878815544,
+   "median_exponent": 0.28629871746564495,
+   "max_exponent": 0.32402781929307534
+  },
+  {
+   "kappa": 0.24,
+   "points": 400,
+   "share_positive": 0.9275,
+   "mean_exponent": 0.27223076073145247,
+   "median_exponent": 0.2936956889773543,
+   "max_exponent": 0.3271289057929029
+  },
+  {
+   "kappa": 0.26,
+   "points": 400,
+   "share_positive": 0.9525,
+   "mean_exponent": 0.28371300724932136,
+   "median_exponent": 0.300672280064746,
+   "max_exponent": 0.336352971700854
+  },
+  {
+   "kappa": 0.28,
+   "points": 400,
+   "share_positive": 0.9825,
+   "mean_exponent": 0.2936236328818605,
+   "median_exponent": 0.30676625733374396,
+   "max_exponent": 0.34611424289776127
+  },
+  {
+   "kappa": 0.3,
+   "points": 400,
+   "share_positive": 0.97,
+   "mean_exponent": 0.2992035410177066,
+   "median_exponent": 0.3105766191586139,
+   "max_exponent": 0.3457675857306017
+  },
+  {
+   "kappa": 0.32,
+   "points": 400,
+   "share_positive": 0.9825,
+   "mean_exponent": 0.31218266841377734,
+   "median_exponent": 0.31715544306160415,
+   "max_exponent": 0.3568426167473873
+  },
+  {
+   "kappa": 0.34,
+   "points": 400,
+   "share_positive": 0.985,
+   "mean_exponent": 0.32187892430443965,
+   "median_exponent": 0.3265606941355306,
+   "max_exponent": 0.35816174608731033
+  },
+  {
+   "kappa": 0.36,
+   "points": 400,
+   "share_positive": 0.9625,
+   "mean_exponent": 0.32308484583628494,
+   "median_exponent": 0.3361395545991617,
+   "max_exponent": 0.3651947079509101
+  },
+  {
+   "kappa": 0.38,
+   "points": 400,
+   "share_positive": 0.94,
+   "mean_exponent": 0.3221325632338617,
+   "median_exponent": 0.34364817023288047,
+   "max_exponent": 0.37315244841019557
+  },
+  {
+   "kappa": 0.4,
+   "points": 400,
+   "share_positive": 0.955,
+   "mean_exponent": 0.3306365055601725,
+   "median_exponent": 0.3492583743320196,
+   "max_exponent": 0.37811932904783474
+  },
+  {
+   "kappa": 0.42,
+   "points": 400,
+   "share_positive": 0.955,
+   "mean_exponent": 0.3369193983838801,
+   "median_exponent": 0.3541469234255092,
+   "max_exponent": 0.3813231907581709
+  },
+  {
+   "kappa": 0.44,
+   "points": 400,
+   "share_positive": 0.955,
+   "mean_exponent": 0.3427303958254972,
+   "median_exponent": 0.3609303207650175,
+   "max_exponent": 0.39085206214481105
+  },
+  {
+   "kappa": 0.46,
+   "points": 400,
+   "share_positive": 0.9625,
+   "mean_exponent": 0.34952160861262194,
+   "median_exponent": 0.36697936334918935,
+   "max_exponent": 0.40269307934614557
+  },
+  {
+   "kappa": 0.48,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.3637759107447063,
+   "median_exponent": 0.370994445956473,
+   "max_exponent": 0.4073155843149791
+  },
+  {
+   "kappa": 0.5,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.3674045973631867,
+   "median_exponent": 0.37069591845182437,
+   "max_exponent": 0.40734906639833796
+  },
+  {
+   "kappa": 0.52,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.37651416154918294,
+   "median_exponent": 0.377676400237659,
+   "max_exponent": 0.4089368466021937
+  },
+  {
+   "kappa": 0.54,
+   "points": 400,
+   "share_positive": 0.9975,
+   "mean_exponent": 0.3840220592594153,
+   "median_exponent": 0.3853591189458826,
+   "max_exponent": 0.4200795631327345
+  },
+  {
+   "kappa": 0.56,
+   "points": 400,
+   "share_positive": 0.995,
+   "mean_exponent": 0.3909799131397707,
+   "median_exponent": 0.3930028592288801,
+   "max_exponent": 0.4211041091266213
+  },
+  {
+   "kappa": 0.58,
+   "points": 400,
+   "share_positive": 0.9925,
+   "mean_exponent": 0.3972908471168706,
+   "median_exponent": 0.4003416028130147,
+   "max_exponent": 0.42753747472121095
+  },
+  {
+   "kappa": 0.6,
+   "points": 400,
+   "share_positive": 0.9925,
+   "mean_exponent": 0.40492656677768096,
+   "median_exponent": 0.4080016345420943,
+   "max_exponent": 0.4375304978537845
+  },
+  {
+   "kappa": 0.62,
+   "points": 400,
+   "share_positive": 0.9925,
+   "mean_exponent": 0.41145373039476424,
+   "median_exponent": 0.41478149747772075,
+   "max_exponent": 0.44279013687172786
+  },
+  {
+   "kappa": 0.64,
+   "points": 400,
+   "share_positive": 0.9825,
+   "mean_exponent": 0.4134821042247597,
+   "median_exponent": 0.42130790348214076,
+   "max_exponent": 0.44666755010411063
+  },
+  {
+   "kappa": 0.66,
+   "points": 400,
+   "share_positive": 0.99,
+   "mean_exponent": 0.42342141600673655,
+   "median_exponent": 0.4293694371347049,
+   "max_exponent": 0.4517797038874447
+  },
+  {
+   "kappa": 0.68,
+   "points": 400,
+   "share_positive": 0.99,
+   "mean_exponent": 0.42885468815072614,
+   "median_exponent": 0.4344283965575553,
+   "max_exponent": 0.46413773856857476
+  },
+  {
+   "kappa": 0.7,
+   "points": 400,
+   "share_positive": 0.9875,
+   "mean_exponent": 0.43350737574131143,
+   "median_exponent": 0.4414712885783002,
+   "max_exponent": 0.46885974161504274
+  },
+  {
+   "kappa": 0.72,
+   "points": 400,
+   "share_positive": 0.9875,
+   "mean_exponent": 0.43793308537353354,
+   "median_exponent": 0.4446955554140569,
+   "max_exponent": 0.4739375697291153
+  },
+  {
+   "kappa": 0.74,
+   "points": 400,
+   "share_positive": 0.99,
+   "mean_exponent": 0.4444331090239102,
+   "median_exponent": 0.4501035226638084,
+   "max_exponent": 0.47478620230157104
+  },
+  {
+   "kappa": 0.76,
+   "points": 400,
+   "share_positive": 0.9875,
+   "mean_exponent": 0.44678224083305457,
+   "median_exponent": 0.4549162621538376,
+   "max_exponent": 0.4844144426909133
+  },
+  {
+   "kappa": 0.78,
+   "points": 400,
+   "share_positive": 0.99,
+   "mean_exponent": 0.45312636055061234,
+   "median_exponent": 0.46045720747312213,
+   "max_exponent": 0.48964950395671086
+  },
+  {
+   "kappa": 0.8,
+   "points": 400,
+   "share_positive": 0.995,
+   "mean_exponent": 0.45932282833458643,
+   "median_exponent": 0.46480581285797595,
+   "max_exponent": 0.4935603122127311
+  },
+  {
+   "kappa": 0.82,
+   "points": 400,
+   "share_positive": 0.9975,
+   "mean_exponent": 0.4666565222159914,
+   "median_exponent": 0.46903881535821224,
+   "max_exponent": 0.49767396532635605
+  },
+  {
+   "kappa": 0.84,
+   "points": 400,
+   "share_positive": 0.9975,
+   "mean_exponent": 0.47294740579448,
+   "median_exponent": 0.4749666644271887,
+   "max_exponent": 0.5034021845109949
+  },
+  {
+   "kappa": 0.86,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.48006315009343,
+   "median_exponent": 0.48080670853765994,
+   "max_exponent": 0.5118973308613833
+  },
+  {
+   "kappa": 0.88,
+   "points": 400,
+   "share_positive": 0.9975,
+   "mean_exponent": 0.4840473914408206,
+   "median_exponent": 0.4860859826919968,
+   "max_exponent": 0.5161919888933841
+  },
+  {
+   "kappa": 0.9,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.49123219253607703,
+   "median_exponent": 0.49139503578455734,
+   "max_exponent": 0.5148853736324427
+  },
+  {
+   "kappa": 0.92,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.49774095587774775,
+   "median_exponent": 0.4976894093667505,
+   "max_exponent": 0.5199230736195226
+  },
+  {
+   "kappa": 0.94,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5034442514531302,
+   "median_exponent": 0.5032711494158659,
+   "max_exponent": 0.5316027840406805
+  },
+  {
+   "kappa": 0.96,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5099433276170531,
+   "median_exponent": 0.509962650235223,
+   "max_exponent": 0.5358143129169781
+  },
+  {
+   "kappa": 0.98,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.516005291123312,
+   "median_exponent": 0.5159327058614227,
+   "max_exponent": 0.5402764278039285
+  },
+  {
+   "kappa": 1.0,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5213791732789024,
+   "median_exponent": 0.5212414068336862,
+   "max_exponent": 0.546715772439951
+  },
+  {
+   "kappa": 1.02,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.527573877608854,
+   "median_exponent": 0.5268781047276864,
+   "max_exponent": 0.554775893823298
+  },
+  {
+   "kappa": 1.04,
+   "points": 400,
+   "share_positive": 0.995,
+   "mean_exponent": 0.5321538501572544,
+   "median_exponent": 0.5349275264589226,
+   "max_exponent": 0.5638794760883822
+  },
+  {
+   "kappa": 1.06,
+   "points": 400,
+   "share_positive": 0.9975,
+   "mean_exponent": 0.5407608921465458,
+   "median_exponent": 0.5425124699722947,
+   "max_exponent": 0.5717627591458881
+  },
+  {
+   "kappa": 1.08,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.547201898907798,
+   "median_exponent": 0.5488070394582552,
+   "max_exponent": 0.5775153247177718
+  },
+  {
+   "kappa": 1.1,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5532638077384732,
+   "median_exponent": 0.5534409447560712,
+   "max_exponent": 0.5792142745976234
+  },
+  {
+   "kappa": 1.12,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5593393791888616,
+   "median_exponent": 0.5599466596180565,
+   "max_exponent": 0.58120325119719
+  },
+  {
+   "kappa": 1.14,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5658364045514334,
+   "median_exponent": 0.5661783134352187,
+   "max_exponent": 0.5883539756450722
+  },
+  {
+   "kappa": 1.16,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5720910237388863,
+   "median_exponent": 0.572127016941218,
+   "max_exponent": 0.5968010289919455
+  },
+  {
+   "kappa": 1.18,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5793002451429637,
+   "median_exponent": 0.5793411718079402,
+   "max_exponent": 0.604167816731514
+  },
+  {
+   "kappa": 1.2,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5856220473640409,
+   "median_exponent": 0.5861809337627485,
+   "max_exponent": 0.6089199975672526
+  },
+  {
+   "kappa": 1.22,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5914793027813573,
+   "median_exponent": 0.5918683044440984,
+   "max_exponent": 0.615786038062715
+  },
+  {
+   "kappa": 1.24,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.5985151487772222,
+   "median_exponent": 0.5987274601638617,
+   "max_exponent": 0.6268913001230404
+  },
+  {
+   "kappa": 1.26,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6052405300229582,
+   "median_exponent": 0.6052495124855859,
+   "max_exponent": 0.6284827267661893
+  },
+  {
+   "kappa": 1.28,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6109663465362608,
+   "median_exponent": 0.6108326570810795,
+   "max_exponent": 0.6347669502078446
+  },
+  {
+   "kappa": 1.3,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6177629913021984,
+   "median_exponent": 0.6173928458913016,
+   "max_exponent": 0.6406933756393083
+  },
+  {
+   "kappa": 1.32,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6242865593502043,
+   "median_exponent": 0.623966486183792,
+   "max_exponent": 0.6445538777174366
+  },
+  {
+   "kappa": 1.34,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6309524558005876,
+   "median_exponent": 0.6303241140414403,
+   "max_exponent": 0.6574259378057317
+  },
+  {
+   "kappa": 1.36,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6380109389549081,
+   "median_exponent": 0.6411508800557898,
+   "max_exponent": 0.6670287775476693
+  },
+  {
+   "kappa": 1.38,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6431030197646441,
+   "median_exponent": 0.6432757097119192,
+   "max_exponent": 0.6700681229105658
+  },
+  {
+   "kappa": 1.4,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6518320258202596,
+   "median_exponent": 0.6520289286588705,
+   "max_exponent": 0.6759040371229765
+  },
+  {
+   "kappa": 1.42,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6578283009456107,
+   "median_exponent": 0.658146026226633,
+   "max_exponent": 0.6839474923369769
+  },
+  {
+   "kappa": 1.44,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6646928775763528,
+   "median_exponent": 0.6643537942027611,
+   "max_exponent": 0.6889233484658791
+  },
+  {
+   "kappa": 1.46,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6712541437903923,
+   "median_exponent": 0.6704822790386746,
+   "max_exponent": 0.693509084609469
+  },
+  {
+   "kappa": 1.48,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6788506082227826,
+   "median_exponent": 0.6786888395558999,
+   "max_exponent": 0.7060639618896726
+  },
+  {
+   "kappa": 1.5,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6856272550160106,
+   "median_exponent": 0.6853600436795346,
+   "max_exponent": 0.7083994831557571
+  },
+  {
+   "kappa": 1.52,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6927773219583295,
+   "median_exponent": 0.6928943158240857,
+   "max_exponent": 0.714119533801349
+  },
+  {
+   "kappa": 1.54,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.6997529200924173,
+   "median_exponent": 0.6991986642727136,
+   "max_exponent": 0.7249212784405956
+  },
+  {
+   "kappa": 1.56,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7075724859823264,
+   "median_exponent": 0.7077453817162098,
+   "max_exponent": 0.7272376097389305
+  },
+  {
+   "kappa": 1.58,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7139664430496456,
+   "median_exponent": 0.7137498843889041,
+   "max_exponent": 0.7337110555461713
+  },
+  {
+   "kappa": 1.6,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.721421103722411,
+   "median_exponent": 0.721599669733646,
+   "max_exponent": 0.7450065665031613
+  },
+  {
+   "kappa": 1.62,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.728868122607014,
+   "median_exponent": 0.7292100765564855,
+   "max_exponent": 0.7521858783083178
+  },
+  {
+   "kappa": 1.64,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7365195143439727,
+   "median_exponent": 0.7359922135231871,
+   "max_exponent": 0.756745204097618
+  },
+  {
+   "kappa": 1.66,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7440877139614096,
+   "median_exponent": 0.7440453572293309,
+   "max_exponent": 0.767505555733713
+  },
+  {
+   "kappa": 1.68,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7529705681254322,
+   "median_exponent": 0.7533953048057773,
+   "max_exponent": 0.773450433915978
+  },
+  {
+   "kappa": 1.7,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7600372652871904,
+   "median_exponent": 0.7603293223991008,
+   "max_exponent": 0.7844779880917605
+  },
+  {
+   "kappa": 1.72,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7679412867732285,
+   "median_exponent": 0.7680082263138462,
+   "max_exponent": 0.7917603391219086
+  },
+  {
+   "kappa": 1.74,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7772109639854705,
+   "median_exponent": 0.7773952438412545,
+   "max_exponent": 0.7994030087194564
+  },
+  {
+   "kappa": 1.76,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7856832244961134,
+   "median_exponent": 0.785502603730692,
+   "max_exponent": 0.8071744902875129
+  },
+  {
+   "kappa": 1.78,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7939482333661553,
+   "median_exponent": 0.7940622220744359,
+   "max_exponent": 0.8167416731125107
+  },
+  {
+   "kappa": 1.8,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8041400134298083,
+   "median_exponent": 0.8044980300525867,
+   "max_exponent": 0.822730948705162
+  },
+  {
+   "kappa": 1.82,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8126349252900303,
+   "median_exponent": 0.8128660665421457,
+   "max_exponent": 0.8338642786148337
+  },
+  {
+   "kappa": 1.84,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8224957180419536,
+   "median_exponent": 0.8227204998199384,
+   "max_exponent": 0.8417544944703763
+  },
+  {
+   "kappa": 1.86,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8327933343352689,
+   "median_exponent": 0.8332958122991659,
+   "max_exponent": 0.8499764486425755
+  },
+  {
+   "kappa": 1.88,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8430329845943646,
+   "median_exponent": 0.8432217815303535,
+   "max_exponent": 0.8598433170050821
+  },
+  {
+   "kappa": 1.9,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8550511569413337,
+   "median_exponent": 0.8553539309141679,
+   "max_exponent": 0.8703347778437058
+  },
+  {
+   "kappa": 1.92,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.867151004394255,
+   "median_exponent": 0.8673880794157309,
+   "max_exponent": 0.8807309631163887
+  },
+  {
+   "kappa": 1.94,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8809189731603811,
+   "median_exponent": 0.8809761185777645,
+   "max_exponent": 0.8983097811697118
+  },
+  {
+   "kappa": 1.96,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8973725271938637,
+   "median_exponent": 0.8975754631468513,
+   "max_exponent": 0.9103348905302087
+  },
+  {
+   "kappa": 1.98,
+   "points": 400,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9172231846752772,
+   "median_exponent": 0.9172085485535973,
+   "max_exponent": 0.927582192468846
+  }
+ ]
+}
