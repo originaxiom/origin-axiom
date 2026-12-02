@@ -1,0 +1,37 @@
+{
+  "card": "AGY-L1",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "levels_verified": {
+    "125": {
+      "categories": {
+        "c": 327,
+        "c (num)": 25,
+        "left out": 170
+      },
+      "total_orbits": 522
+    },
+    "27": {
+      "categories": {
+        "a": 2,
+        "a'": 1,
+        "c": 109,
+        "c (num)": 6
+      },
+      "total_orbits": 118
+    },
+    "343": {
+      "categories": {
+        "c": 961,
+        "c (num)": 28,
+        "left out": 665
+      },
+      "total_orbits": 1654
+    }
+  },
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_and_3_independent_seeded_bfs_and_direct_fp0_sectors": true
+  }
+}

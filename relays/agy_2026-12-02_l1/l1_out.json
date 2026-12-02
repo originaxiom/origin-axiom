@@ -1,0 +1,7789 @@
+{
+  "answering": "M41",
+  "card": "AGY-L1",
+  "levels": {
+    "125": {
+      "bfs_size_mismatches": 0,
+      "categories": {
+        "c": 327,
+        "c (num)": 25,
+        "left out": 170
+      },
+      "law_table_le_1200": {
+        "c | does not factor": 315,
+        "c | factors, psi order 6": 12
+      },
+      "left_out_count": 170,
+      "left_out_orbits": [
+        {
+          "leaf_k": 9,
+          "min_point": [
+            4,
+            4,
+            62
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 14,
+          "min_point": [
+            4,
+            4,
+            44
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 19,
+          "min_point": [
+            4,
+            4,
+            34
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 24,
+          "min_point": [
+            4,
+            4,
+            49
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 34,
+          "min_point": [
+            4,
+            4,
+            29
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 39,
+          "min_point": [
+            4,
+            4,
+            22
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 44,
+          "min_point": [
+            4,
+            4,
+            32
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 49,
+          "min_point": [
+            4,
+            4,
+            17
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 59,
+          "min_point": [
+            4,
+            4,
+            37
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 64,
+          "min_point": [
+            4,
+            4,
+            69
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 69,
+          "min_point": [
+            4,
+            4,
+            59
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 74,
+          "min_point": [
+            4,
+            4,
+            67
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 84,
+          "min_point": [
+            4,
+            4,
+            54
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 89,
+          "min_point": [
+            4,
+            4,
+            19
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 94,
+          "min_point": [
+            4,
+            4,
+            7
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 99,
+          "min_point": [
+            4,
+            4,
+            24
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 109,
+          "min_point": [
+            4,
+            4,
+            4
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 114,
+          "min_point": [
+            4,
+            4,
+            47
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 119,
+          "min_point": [
+            4,
+            4,
+            57
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 124,
+          "min_point": [
+            4,
+            4,
+            42
+          ],
+          "size": 2500
+        },
+        {
+          "leaf_k": 1,
+          "min_point": [
+            0,
+            5,
+            51
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            0,
+            5,
+            27
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 6,
+          "min_point": [
+            0,
+            5,
+            59
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 9,
+          "min_point": [
+            0,
+            5,
+            22
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 11,
+          "min_point": [
+            0,
+            5,
+            19
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 14,
+          "min_point": [
+            0,
+            5,
+            58
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 16,
+          "min_point": [
+            0,
+            5,
+            46
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 19,
+          "min_point": [
+            0,
+            5,
+            37
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 21,
+          "min_point": [
+            0,
+            5,
+            11
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 24,
+          "min_point": [
+            0,
+            5,
+            57
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 26,
+          "min_point": [
+            0,
+            1,
+            5
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 29,
+          "min_point": [
+            0,
+            2,
+            5
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 31,
+          "min_point": [
+            0,
+            5,
+            16
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 34,
+          "min_point": [
+            0,
+            3,
+            5
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 36,
+          "min_point": [
+            0,
+            5,
+            56
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 39,
+          "min_point": [
+            0,
+            5,
+            42
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 41,
+          "min_point": [
+            0,
+            4,
+            5
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 44,
+          "min_point": [
+            0,
+            5,
+            12
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 46,
+          "min_point": [
+            0,
+            5,
+            39
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 49,
+          "min_point": [
+            0,
+            5,
+            32
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 51,
+          "min_point": [
+            0,
+            5,
+            49
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 54,
+          "min_point": [
+            0,
+            5,
+            23
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 56,
+          "min_point": [
+            0,
+            5,
+            34
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 59,
+          "min_point": [
+            0,
+            5,
+            28
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 61,
+          "min_point": [
+            0,
+            5,
+            6
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 64,
+          "min_point": [
+            0,
+            5,
+            17
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 66,
+          "min_point": [
+            0,
+            5,
+            54
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 69,
+          "min_point": [
+            0,
+            5,
+            13
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 71,
+          "min_point": [
+            0,
+            5,
+            36
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 74,
+          "min_point": [
+            0,
+            5,
+            7
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 76,
+          "min_point": [
+            0,
+            5,
+            26
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 79,
+          "min_point": [
+            0,
+            5,
+            48
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 81,
+          "min_point": [
+            0,
+            5,
+            41
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 84,
+          "min_point": [
+            0,
+            5,
+            53
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 86,
+          "min_point": [
+            0,
+            5,
+            44
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 89,
+          "min_point": [
+            0,
+            5,
+            8
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 91,
+          "min_point": [
+            0,
+            5,
+            21
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 94,
+          "min_point": [
+            0,
+            5,
+            38
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 96,
+          "min_point": [
+            0,
+            5,
+            14
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 99,
+          "min_point": [
+            0,
+            5,
+            18
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 101,
+          "min_point": [
+            0,
+            1,
+            10
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 104,
+          "min_point": [
+            0,
+            2,
+            10
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 106,
+          "min_point": [
+            0,
+            5,
+            9
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 109,
+          "min_point": [
+            0,
+            3,
+            10
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 111,
+          "min_point": [
+            0,
+            5,
+            31
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 114,
+          "min_point": [
+            0,
+            5,
+            33
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 116,
+          "min_point": [
+            0,
+            4,
+            10
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 119,
+          "min_point": [
+            0,
+            5,
+            62
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 121,
+          "min_point": [
+            0,
+            5,
+            61
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 124,
+          "min_point": [
+            0,
+            5,
+            43
+          ],
+          "size": 3600
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            1,
+            4,
+            48
+          ],
+          "size": 7200
+        },
+        {
+          "leaf_k": 29,
+          "min_point": [
+            1,
+            2,
+            6
+          ],
+          "size": 7200
+        },
+        {
+          "leaf_k": 54,
+          "min_point": [
+            1,
+            4,
+            56
+          ],
+          "size": 7200
+        },
+        {
+          "leaf_k": 79,
+          "min_point": [
+            1,
+            4,
+            23
+          ],
+          "size": 7200
+        },
+        {
+          "leaf_k": 104,
+          "min_point": [
+            1,
+            2,
+            11
+          ],
+          "size": 7200
+        },
+        {
+          "leaf_k": 9,
+          "min_point": [
+            1,
+            1,
+            12
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 14,
+          "min_point": [
+            1,
+            1,
+            4
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 19,
+          "min_point": [
+            1,
+            1,
+            44
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 24,
+          "min_point": [
+            1,
+            1,
+            17
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 34,
+          "min_point": [
+            1,
+            1,
+            62
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 39,
+          "min_point": [
+            1,
+            1,
+            47
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 44,
+          "min_point": [
+            1,
+            1,
+            7
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 49,
+          "min_point": [
+            1,
+            1,
+            59
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 59,
+          "min_point": [
+            1,
+            1,
+            14
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 64,
+          "min_point": [
+            1,
+            1,
+            29
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 69,
+          "min_point": [
+            1,
+            1,
+            57
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 74,
+          "min_point": [
+            1,
+            1,
+            9
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 84,
+          "min_point": [
+            1,
+            1,
+            37
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 89,
+          "min_point": [
+            1,
+            1,
+            22
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 94,
+          "min_point": [
+            1,
+            1,
+            19
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 99,
+          "min_point": [
+            1,
+            1,
+            42
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 109,
+          "min_point": [
+            1,
+            1,
+            39
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 114,
+          "min_point": [
+            1,
+            1,
+            54
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 119,
+          "min_point": [
+            1,
+            1,
+            32
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 124,
+          "min_point": [
+            1,
+            1,
+            34
+          ],
+          "size": 7500
+        },
+        {
+          "leaf_k": 2,
+          "min_point": [
+            0,
+            4,
+            19
+          ],
+          "size": 9600
+        },
+        {
+          "leaf_k": 27,
+          "min_point": [
+            0,
+            4,
+            56
+          ],
+          "size": 9600
+        },
+        {
+          "leaf_k": 52,
+          "min_point": [
+            0,
+            4,
+            6
+          ],
+          "size": 9600
+        },
+        {
+          "leaf_k": 77,
+          "min_point": [
+            0,
+            4,
+            44
+          ],
+          "size": 9600
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            0,
+            4,
+            31
+          ],
+          "size": 9600
+        },
+        {
+          "leaf_k": 7,
+          "min_point": [
+            0,
+            1,
+            16
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 12,
+          "min_point": [
+            0,
+            1,
+            56
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 17,
+          "min_point": [
+            0,
+            1,
+            4
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 22,
+          "min_point": [
+            0,
+            1,
+            39
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 32,
+          "min_point": [
+            0,
+            1,
+            34
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 37,
+          "min_point": [
+            0,
+            1,
+            6
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 42,
+          "min_point": [
+            0,
+            1,
+            54
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 47,
+          "min_point": [
+            0,
+            1,
+            36
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 57,
+          "min_point": [
+            0,
+            1,
+            41
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 62,
+          "min_point": [
+            0,
+            1,
+            44
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 67,
+          "min_point": [
+            0,
+            1,
+            21
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 72,
+          "min_point": [
+            0,
+            1,
+            14
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 82,
+          "min_point": [
+            0,
+            1,
+            9
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 87,
+          "min_point": [
+            0,
+            1,
+            31
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 92,
+          "min_point": [
+            0,
+            1,
+            29
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 97,
+          "min_point": [
+            0,
+            1,
+            61
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 107,
+          "min_point": [
+            0,
+            1,
+            59
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 112,
+          "min_point": [
+            0,
+            1,
+            19
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 117,
+          "min_point": [
+            0,
+            1,
+            46
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 122,
+          "min_point": [
+            0,
+            1,
+            11
+          ],
+          "size": 10000
+        },
+        {
+          "leaf_k": 3,
+          "min_point": [
+            0,
+            2,
+            57
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 8,
+          "min_point": [
+            0,
+            2,
+            2
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 13,
+          "min_point": [
+            0,
+            2,
+            3
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 18,
+          "min_point": [
+            0,
+            2,
+            42
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 23,
+          "min_point": [
+            0,
+            2,
+            12
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 28,
+          "min_point": [
+            0,
+            2,
+            32
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 33,
+          "min_point": [
+            0,
+            2,
+            23
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 38,
+          "min_point": [
+            0,
+            2,
+            28
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 43,
+          "min_point": [
+            0,
+            2,
+            17
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 48,
+          "min_point": [
+            0,
+            2,
+            13
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            0,
+            2,
+            7
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 58,
+          "min_point": [
+            0,
+            2,
+            48
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 63,
+          "min_point": [
+            0,
+            2,
+            53
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 68,
+          "min_point": [
+            0,
+            2,
+            8
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 73,
+          "min_point": [
+            0,
+            2,
+            38
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 78,
+          "min_point": [
+            0,
+            2,
+            18
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 83,
+          "min_point": [
+            0,
+            2,
+            52
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 88,
+          "min_point": [
+            0,
+            2,
+            47
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 93,
+          "min_point": [
+            0,
+            2,
+            33
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 98,
+          "min_point": [
+            0,
+            2,
+            62
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 103,
+          "min_point": [
+            0,
+            2,
+            43
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 108,
+          "min_point": [
+            0,
+            2,
+            27
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 113,
+          "min_point": [
+            0,
+            2,
+            22
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 118,
+          "min_point": [
+            0,
+            2,
+            58
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 123,
+          "min_point": [
+            0,
+            2,
+            37
+          ],
+          "size": 22500
+        },
+        {
+          "leaf_k": 0,
+          "min_point": [
+            0,
+            1,
+            57
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 5,
+          "min_point": [
+            0,
+            1,
+            2
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 10,
+          "min_point": [
+            0,
+            1,
+            3
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 15,
+          "min_point": [
+            0,
+            1,
+            42
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 20,
+          "min_point": [
+            0,
+            1,
+            12
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 25,
+          "min_point": [
+            0,
+            1,
+            32
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 30,
+          "min_point": [
+            0,
+            1,
+            23
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 35,
+          "min_point": [
+            0,
+            1,
+            28
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 40,
+          "min_point": [
+            0,
+            1,
+            17
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 45,
+          "min_point": [
+            0,
+            1,
+            13
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 50,
+          "min_point": [
+            0,
+            1,
+            7
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 55,
+          "min_point": [
+            0,
+            1,
+            48
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 60,
+          "min_point": [
+            0,
+            1,
+            53
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 65,
+          "min_point": [
+            0,
+            1,
+            8
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 70,
+          "min_point": [
+            0,
+            1,
+            38
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 75,
+          "min_point": [
+            0,
+            1,
+            18
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 80,
+          "min_point": [
+            0,
+            1,
+            52
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 85,
+          "min_point": [
+            0,
+            1,
+            47
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 90,
+          "min_point": [
+            0,
+            1,
+            33
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 95,
+          "min_point": [
+            0,
+            1,
+            62
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 100,
+          "min_point": [
+            0,
+            1,
+            43
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 105,
+          "min_point": [
+            0,
+            1,
+            27
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 110,
+          "min_point": [
+            0,
+            1,
+            22
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 115,
+          "min_point": [
+            0,
+            1,
+            58
+          ],
+          "size": 25000
+        },
+        {
+          "leaf_k": 120,
+          "min_point": [
+            0,
+            1,
+            37
+          ],
+          "size": 25000
+        }
+      ],
+      "left_out_size_histogram": {
+        "10000": 20,
+        "22500": 25,
+        "2500": 20,
+        "25000": 25,
+        "3600": 50,
+        "7200": 5,
+        "7500": 20,
+        "9600": 5
+      },
+      "level": 125,
+      "modp_num_disagreements": 0,
+      "orbit_size_histogram": {
+        "1": 2,
+        "100": 4,
+        "10000": 20,
+        "12": 5,
+        "120": 45,
+        "144": 50,
+        "1500": 10,
+        "16": 1,
+        "20": 2,
+        "200": 10,
+        "2250": 10,
+        "22500": 25,
+        "24": 63,
+        "2400": 5,
+        "2500": 20,
+        "25000": 25,
+        "288": 1,
+        "3": 1,
+        "30": 2,
+        "300": 14,
+        "36": 2,
+        "3600": 50,
+        "384": 1,
+        "4": 1,
+        "400": 4,
+        "500": 10,
+        "6": 62,
+        "60": 12,
+        "600": 10,
+        "7200": 5,
+        "750": 10,
+        "7500": 20,
+        "8": 2,
+        "90": 2,
+        "900": 10,
+        "96": 1,
+        "9600": 5
+      },
+      "orbits_in_a_aprime_b": [],
+      "residues": 1953125,
+      "total_orbits": 522
+    },
+    "27": {
+      "bfs_size_mismatches": 0,
+      "categories": {
+        "a": 2,
+        "a'": 1,
+        "c": 109,
+        "c (num)": 6
+      },
+      "law_table_le_1200": {
+        "a | factors, psi order 3": 2,
+        "a' | factors, psi order 1": 1,
+        "c | does not factor": 51,
+        "c | factors, psi order 2": 19,
+        "c | factors, psi order 3": 3,
+        "c | factors, psi order 6": 36
+      },
+      "left_out_count": 0,
+      "left_out_orbits": [],
+      "left_out_size_histogram": {},
+      "level": 27,
+      "modp_num_disagreements": 0,
+      "orbit_size_histogram": {
+        "1": 2,
+        "108": 9,
+        "1152": 3,
+        "12": 15,
+        "128": 1,
+        "1296": 6,
+        "144": 2,
+        "16": 1,
+        "18": 4,
+        "24": 6,
+        "3": 1,
+        "324": 3,
+        "36": 18,
+        "4": 5,
+        "432": 9,
+        "48": 9,
+        "54": 3,
+        "6": 14,
+        "72": 6,
+        "8": 1
+      },
+      "orbits_in_a_aprime_b": [
+        {
+          "category": "a",
+          "fix_C": 3,
+          "leaf_k": 0,
+          "min_point": [
+            3,
+            3,
+            3
+          ],
+          "rho": {
+            "closed": 1,
+            "factors": 1,
+            "g_order": 216,
+            "h_order": 216,
+            "label": "factors, psi order 3",
+            "psi_order": 3
+          },
+          "size": 72
+        },
+        {
+          "category": "a",
+          "fix_C": 3,
+          "leaf_k": 0,
+          "min_point": [
+            3,
+            3,
+            12
+          ],
+          "rho": {
+            "closed": 1,
+            "factors": 1,
+            "g_order": 216,
+            "h_order": 216,
+            "label": "factors, psi order 3",
+            "psi_order": 3
+          },
+          "size": 72
+        },
+        {
+          "category": "a'",
+          "fix_C": 0,
+          "leaf_k": 0,
+          "min_point": [
+            3,
+            3,
+            15
+          ],
+          "rho": {
+            "closed": 1,
+            "factors": 1,
+            "g_order": 216,
+            "h_order": 216,
+            "label": "factors, psi order 1",
+            "psi_order": 1
+          },
+          "size": 72
+        }
+      ],
+      "residues": 19683,
+      "total_orbits": 118
+    },
+    "343": {
+      "bfs_size_mismatches": 0,
+      "categories": {
+        "c": 961,
+        "c (num)": 28,
+        "left out": 665
+      },
+      "law_table_le_1200": {
+        "c | does not factor": 945,
+        "c | factors, psi order 6": 16
+      },
+      "left_out_count": 665,
+      "left_out_orbits": [
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            2,
+            9
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            2,
+            44
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            2,
+            58
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            2,
+            93
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            2,
+            107
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            2,
+            142
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            2,
+            156
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            2,
+            23
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            2,
+            30
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            2,
+            72
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            2,
+            79
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            2,
+            121
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            2,
+            128
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            2,
+            170
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            2,
+            16
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            2,
+            37
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            2,
+            65
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            2,
+            86
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            2,
+            114
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            2,
+            135
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            2,
+            163
+          ],
+          "size": 2744
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            2,
+            5,
+            5
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            2,
+            19,
+            19
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            5,
+            5,
+            51
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            5,
+            5,
+            72
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            5,
+            5,
+            100
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            5,
+            5,
+            121
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            5,
+            5,
+            149
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            5,
+            5,
+            170
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            9,
+            19,
+            33
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            9,
+            19,
+            82
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            9,
+            19,
+            180
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            9,
+            19,
+            187
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            9,
+            19,
+            229
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            9,
+            19,
+            236
+          ],
+          "size": 3528
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            5,
+            5,
+            37
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            5,
+            12,
+            16
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            5,
+            12,
+            93
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            5,
+            12,
+            114
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            5,
+            12,
+            142
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            5,
+            12,
+            163
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            5,
+            12,
+            191
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            5,
+            5,
+            9
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            5,
+            5,
+            58
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            5,
+            5,
+            65
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            5,
+            5,
+            107
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            5,
+            5,
+            114
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            5,
+            5,
+            156
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            5,
+            5,
+            163
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            5,
+            9,
+            19
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            5,
+            9,
+            68
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            5,
+            9,
+            75
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            5,
+            9,
+            117
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            5,
+            9,
+            124
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            5,
+            9,
+            166
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            5,
+            9,
+            173
+          ],
+          "size": 6174
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            5,
+            12
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            5,
+            47
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            5,
+            61
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            5,
+            96
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            5,
+            110
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            5,
+            145
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            5,
+            159
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            5,
+            26
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            5,
+            33
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            5,
+            75
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            5,
+            82
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            5,
+            124
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            5,
+            131
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            5,
+            173
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            5,
+            19
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            5,
+            40
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            5,
+            68
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            5,
+            89
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            5,
+            117
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            5,
+            138
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            5,
+            166
+          ],
+          "size": 8232
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            2,
+            6,
+            6
+          ],
+          "size": 9408
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            2,
+            6,
+            13
+          ],
+          "size": 9408
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            2,
+            6,
+            27
+          ],
+          "size": 9408
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            6,
+            6,
+            51
+          ],
+          "size": 9408
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            2,
+            6,
+            20
+          ],
+          "size": 9408
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            6,
+            6,
+            181
+          ],
+          "size": 9408
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            6,
+            6,
+            100
+          ],
+          "size": 9408
+        },
+        {
+          "leaf_k": 11,
+          "min_point": [
+            6,
+            6,
+            146
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 18,
+          "min_point": [
+            6,
+            6,
+            160
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 25,
+          "min_point": [
+            6,
+            6,
+            76
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 32,
+          "min_point": [
+            6,
+            6,
+            142
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 39,
+          "min_point": [
+            6,
+            6,
+            79
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 46,
+          "min_point": [
+            6,
+            6,
+            114
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 60,
+          "min_point": [
+            6,
+            6,
+            135
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 67,
+          "min_point": [
+            6,
+            6,
+            121
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 74,
+          "min_point": [
+            6,
+            6,
+            174
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 81,
+          "min_point": [
+            6,
+            6,
+            44
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 88,
+          "min_point": [
+            6,
+            6,
+            55
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 95,
+          "min_point": [
+            6,
+            6,
+            16
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 109,
+          "min_point": [
+            6,
+            6,
+            37
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 116,
+          "min_point": [
+            6,
+            6,
+            13
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 123,
+          "min_point": [
+            6,
+            6,
+            107
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 130,
+          "min_point": [
+            6,
+            6,
+            90
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 137,
+          "min_point": [
+            6,
+            6,
+            153
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 144,
+          "min_point": [
+            6,
+            6,
+            118
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 158,
+          "min_point": [
+            6,
+            6,
+            97
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 165,
+          "min_point": [
+            6,
+            6,
+            111
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 172,
+          "min_point": [
+            6,
+            6,
+            9
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 179,
+          "min_point": [
+            6,
+            6,
+            188
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 186,
+          "min_point": [
+            6,
+            6,
+            128
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 193,
+          "min_point": [
+            6,
+            6,
+            163
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 207,
+          "min_point": [
+            6,
+            6,
+            184
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 214,
+          "min_point": [
+            6,
+            6,
+            170
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 221,
+          "min_point": [
+            6,
+            6,
+            125
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 228,
+          "min_point": [
+            6,
+            6,
+            93
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 235,
+          "min_point": [
+            6,
+            6,
+            6
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 242,
+          "min_point": [
+            6,
+            6,
+            65
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 256,
+          "min_point": [
+            6,
+            6,
+            86
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 263,
+          "min_point": [
+            6,
+            6,
+            72
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 270,
+          "min_point": [
+            6,
+            6,
+            156
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 277,
+          "min_point": [
+            6,
+            6,
+            41
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 284,
+          "min_point": [
+            6,
+            6,
+            104
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 291,
+          "min_point": [
+            6,
+            6,
+            69
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 305,
+          "min_point": [
+            6,
+            6,
+            48
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 312,
+          "min_point": [
+            6,
+            6,
+            62
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 319,
+          "min_point": [
+            6,
+            6,
+            58
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 326,
+          "min_point": [
+            6,
+            6,
+            139
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 333,
+          "min_point": [
+            6,
+            6,
+            177
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 340,
+          "min_point": [
+            6,
+            6,
+            167
+          ],
+          "size": 9604
+        },
+        {
+          "leaf_k": 1,
+          "min_point": [
+            0,
+            7,
+            148
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 2,
+          "min_point": [
+            0,
+            7,
+            157
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            0,
+            7,
+            96
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 8,
+          "min_point": [
+            0,
+            7,
+            69
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 9,
+          "min_point": [
+            0,
+            7,
+            52
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 11,
+          "min_point": [
+            0,
+            7,
+            114
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 15,
+          "min_point": [
+            0,
+            7,
+            41
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 16,
+          "min_point": [
+            0,
+            7,
+            45
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 18,
+          "min_point": [
+            0,
+            7,
+            117
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 22,
+          "min_point": [
+            0,
+            7,
+            111
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 23,
+          "min_point": [
+            0,
+            7,
+            136
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 25,
+          "min_point": [
+            0,
+            7,
+            103
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 29,
+          "min_point": [
+            0,
+            7,
+            64
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 30,
+          "min_point": [
+            0,
+            7,
+            18
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 32,
+          "min_point": [
+            0,
+            7,
+            156
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 36,
+          "min_point": [
+            0,
+            7,
+            141
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 37,
+          "min_point": [
+            0,
+            7,
+            74
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 39,
+          "min_point": [
+            0,
+            7,
+            26
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 43,
+          "min_point": [
+            0,
+            7,
+            120
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 44,
+          "min_point": [
+            0,
+            7,
+            32
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 46,
+          "min_point": [
+            0,
+            7,
+            37
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 50,
+          "min_point": [
+            0,
+            1,
+            7
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 51,
+          "min_point": [
+            0,
+            7,
+            108
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            0,
+            2,
+            7
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 57,
+          "min_point": [
+            0,
+            7,
+            127
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 58,
+          "min_point": [
+            0,
+            3,
+            7
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 60,
+          "min_point": [
+            0,
+            7,
+            131
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 64,
+          "min_point": [
+            0,
+            7,
+            155
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 65,
+          "min_point": [
+            0,
+            4,
+            7
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 67,
+          "min_point": [
+            0,
+            7,
+            19
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 71,
+          "min_point": [
+            0,
+            7,
+            85
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 72,
+          "min_point": [
+            0,
+            7,
+            87
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 74,
+          "min_point": [
+            0,
+            5,
+            7
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 78,
+          "min_point": [
+            0,
+            7,
+            83
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 79,
+          "min_point": [
+            0,
+            7,
+            67
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 81,
+          "min_point": [
+            0,
+            7,
+            89
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 85,
+          "min_point": [
+            0,
+            6,
+            7
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 86,
+          "min_point": [
+            0,
+            7,
+            123
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 88,
+          "min_point": [
+            0,
+            7,
+            72
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 92,
+          "min_point": [
+            0,
+            7,
+            27
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 93,
+          "min_point": [
+            0,
+            7,
+            81
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 95,
+          "min_point": [
+            0,
+            7,
+            135
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 99,
+          "min_point": [
+            0,
+            1,
+            21
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 100,
+          "min_point": [
+            0,
+            7,
+            59
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            0,
+            2,
+            21
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 106,
+          "min_point": [
+            0,
+            7,
+            20
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 107,
+          "min_point": [
+            0,
+            3,
+            21
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 109,
+          "min_point": [
+            0,
+            7,
+            33
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 113,
+          "min_point": [
+            0,
+            7,
+            8
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 114,
+          "min_point": [
+            0,
+            4,
+            21
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 116,
+          "min_point": [
+            0,
+            7,
+            79
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 120,
+          "min_point": [
+            0,
+            7,
+            62
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 121,
+          "min_point": [
+            0,
+            7,
+            38
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 123,
+          "min_point": [
+            0,
+            5,
+            21
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 127,
+          "min_point": [
+            0,
+            7,
+            113
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 128,
+          "min_point": [
+            0,
+            7,
+            116
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 130,
+          "min_point": [
+            0,
+            7,
+            9
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 134,
+          "min_point": [
+            0,
+            6,
+            21
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 135,
+          "min_point": [
+            0,
+            7,
+            171
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 137,
+          "min_point": [
+            0,
+            7,
+            170
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 141,
+          "min_point": [
+            0,
+            7,
+            169
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 142,
+          "min_point": [
+            0,
+            7,
+            130
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 144,
+          "min_point": [
+            0,
+            7,
+            110
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 148,
+          "min_point": [
+            0,
+            7,
+            50
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 149,
+          "min_point": [
+            0,
+            7,
+            10
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            0,
+            7,
+            145
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 155,
+          "min_point": [
+            0,
+            7,
+            167
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 156,
+          "min_point": [
+            0,
+            7,
+            95
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 158,
+          "min_point": [
+            0,
+            7,
+            65
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 162,
+          "min_point": [
+            0,
+            7,
+            139
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 163,
+          "min_point": [
+            0,
+            7,
+            102
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 165,
+          "min_point": [
+            0,
+            7,
+            166
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 169,
+          "min_point": [
+            0,
+            7,
+            134
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 170,
+          "min_point": [
+            0,
+            7,
+            11
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 172,
+          "min_point": [
+            0,
+            7,
+            152
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 176,
+          "min_point": [
+            0,
+            7,
+            34
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 177,
+          "min_point": [
+            0,
+            7,
+            165
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 179,
+          "min_point": [
+            0,
+            7,
+            107
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 183,
+          "min_point": [
+            0,
+            7,
+            43
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 184,
+          "min_point": [
+            0,
+            7,
+            122
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 186,
+          "min_point": [
+            0,
+            7,
+            75
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 190,
+          "min_point": [
+            0,
+            7,
+            22
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 191,
+          "min_point": [
+            0,
+            7,
+            164
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 193,
+          "min_point": [
+            0,
+            7,
+            12
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 197,
+          "min_point": [
+            0,
+            1,
+            14
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 198,
+          "min_point": [
+            0,
+            7,
+            39
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            0,
+            2,
+            14
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 204,
+          "min_point": [
+            0,
+            7,
+            29
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 205,
+          "min_point": [
+            0,
+            3,
+            14
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 207,
+          "min_point": [
+            0,
+            7,
+            163
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 211,
+          "min_point": [
+            0,
+            7,
+            57
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 212,
+          "min_point": [
+            0,
+            4,
+            14
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 214,
+          "min_point": [
+            0,
+            7,
+            68
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 218,
+          "min_point": [
+            0,
+            7,
+            13
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 219,
+          "min_point": [
+            0,
+            7,
+            60
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 221,
+          "min_point": [
+            0,
+            5,
+            14
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 225,
+          "min_point": [
+            0,
+            7,
+            162
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 226,
+          "min_point": [
+            0,
+            7,
+            129
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 228,
+          "min_point": [
+            0,
+            7,
+            138
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 232,
+          "min_point": [
+            0,
+            6,
+            14
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 233,
+          "min_point": [
+            0,
+            7,
+            73
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 235,
+          "min_point": [
+            0,
+            7,
+            23
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 239,
+          "min_point": [
+            0,
+            7,
+            125
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 240,
+          "min_point": [
+            0,
+            7,
+            115
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 242,
+          "min_point": [
+            0,
+            7,
+            86
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 246,
+          "min_point": [
+            0,
+            7,
+            99
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 247,
+          "min_point": [
+            0,
+            7,
+            88
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            0,
+            7,
+            51
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 253,
+          "min_point": [
+            0,
+            7,
+            118
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 254,
+          "min_point": [
+            0,
+            7,
+            150
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 256,
+          "min_point": [
+            0,
+            7,
+            82
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 260,
+          "min_point": [
+            0,
+            7,
+            90
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 261,
+          "min_point": [
+            0,
+            7,
+            143
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 263,
+          "min_point": [
+            0,
+            7,
+            30
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 267,
+          "min_point": [
+            0,
+            7,
+            160
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 268,
+          "min_point": [
+            0,
+            7,
+            109
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 270,
+          "min_point": [
+            0,
+            7,
+            44
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 274,
+          "min_point": [
+            0,
+            7,
+            15
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 275,
+          "min_point": [
+            0,
+            7,
+            80
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 277,
+          "min_point": [
+            0,
+            7,
+            40
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 281,
+          "min_point": [
+            0,
+            7,
+            92
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 282,
+          "min_point": [
+            0,
+            7,
+            24
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 284,
+          "min_point": [
+            0,
+            7,
+            121
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 288,
+          "min_point": [
+            0,
+            7,
+            71
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 289,
+          "min_point": [
+            0,
+            7,
+            66
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 291,
+          "min_point": [
+            0,
+            7,
+            159
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 295,
+          "min_point": [
+            0,
+            7,
+            48
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 296,
+          "min_point": [
+            0,
+            7,
+            137
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            0,
+            7,
+            149
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 302,
+          "min_point": [
+            0,
+            7,
+            78
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 303,
+          "min_point": [
+            0,
+            7,
+            101
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 305,
+          "min_point": [
+            0,
+            7,
+            16
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 309,
+          "min_point": [
+            0,
+            7,
+            106
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 310,
+          "min_point": [
+            0,
+            7,
+            94
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 312,
+          "min_point": [
+            0,
+            7,
+            128
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 316,
+          "min_point": [
+            0,
+            7,
+            36
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 317,
+          "min_point": [
+            0,
+            7,
+            158
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 319,
+          "min_point": [
+            0,
+            7,
+            142
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 323,
+          "min_point": [
+            0,
+            7,
+            132
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 324,
+          "min_point": [
+            0,
+            7,
+            31
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 326,
+          "min_point": [
+            0,
+            7,
+            58
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 330,
+          "min_point": [
+            0,
+            7,
+            55
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 331,
+          "min_point": [
+            0,
+            7,
+            25
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 333,
+          "min_point": [
+            0,
+            7,
+            124
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 337,
+          "min_point": [
+            0,
+            7,
+            76
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 338,
+          "min_point": [
+            0,
+            7,
+            17
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 340,
+          "min_point": [
+            0,
+            7,
+            61
+          ],
+          "size": 14112
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            1,
+            6,
+            106
+          ],
+          "size": 28224
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            1,
+            2,
+            8
+          ],
+          "size": 28224
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            1,
+            2,
+            22
+          ],
+          "size": 28224
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            1,
+            6,
+            155
+          ],
+          "size": 28224
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            1,
+            2,
+            15
+          ],
+          "size": 28224
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            1,
+            6,
+            47
+          ],
+          "size": 28224
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            1,
+            6,
+            145
+          ],
+          "size": 28224
+        },
+        {
+          "leaf_k": 11,
+          "min_point": [
+            1,
+            1,
+            62
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 18,
+          "min_point": [
+            1,
+            1,
+            27
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 25,
+          "min_point": [
+            1,
+            1,
+            107
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 32,
+          "min_point": [
+            1,
+            1,
+            6
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 39,
+          "min_point": [
+            1,
+            1,
+            20
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 46,
+          "min_point": [
+            1,
+            1,
+            65
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 60,
+          "min_point": [
+            1,
+            1,
+            160
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 67,
+          "min_point": [
+            1,
+            1,
+            125
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 74,
+          "min_point": [
+            1,
+            1,
+            9
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 81,
+          "min_point": [
+            1,
+            1,
+            104
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 88,
+          "min_point": [
+            1,
+            1,
+            118
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 95,
+          "min_point": [
+            1,
+            1,
+            34
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 109,
+          "min_point": [
+            1,
+            1,
+            86
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 116,
+          "min_point": [
+            1,
+            1,
+            121
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 123,
+          "min_point": [
+            1,
+            1,
+            90
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 130,
+          "min_point": [
+            1,
+            1,
+            142
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 137,
+          "min_point": [
+            1,
+            1,
+            128
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 144,
+          "min_point": [
+            1,
+            1,
+            132
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 158,
+          "min_point": [
+            1,
+            1,
+            13
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 165,
+          "min_point": [
+            1,
+            1,
+            23
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 172,
+          "min_point": [
+            1,
+            1,
+            156
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 179,
+          "min_point": [
+            1,
+            1,
+            44
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 186,
+          "min_point": [
+            1,
+            1,
+            30
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 193,
+          "min_point": [
+            1,
+            1,
+            114
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 207,
+          "min_point": [
+            1,
+            1,
+            111
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 214,
+          "min_point": [
+            1,
+            1,
+            76
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 221,
+          "min_point": [
+            1,
+            1,
+            58
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 228,
+          "min_point": [
+            1,
+            1,
+            55
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 235,
+          "min_point": [
+            1,
+            1,
+            69
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 242,
+          "min_point": [
+            1,
+            1,
+            16
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 256,
+          "min_point": [
+            1,
+            1,
+            135
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 263,
+          "min_point": [
+            1,
+            1,
+            170
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 270,
+          "min_point": [
+            1,
+            1,
+            41
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 277,
+          "min_point": [
+            1,
+            1,
+            153
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 284,
+          "min_point": [
+            1,
+            1,
+            167
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 291,
+          "min_point": [
+            1,
+            1,
+            83
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 305,
+          "min_point": [
+            1,
+            1,
+            37
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 312,
+          "min_point": [
+            1,
+            1,
+            72
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 319,
+          "min_point": [
+            1,
+            1,
+            139
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 326,
+          "min_point": [
+            1,
+            1,
+            93
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 333,
+          "min_point": [
+            1,
+            1,
+            79
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 340,
+          "min_point": [
+            1,
+            1,
+            163
+          ],
+          "size": 28812
+        },
+        {
+          "leaf_k": 2,
+          "min_point": [
+            0,
+            6,
+            41
+          ],
+          "size": 37632
+        },
+        {
+          "leaf_k": 51,
+          "min_point": [
+            0,
+            6,
+            155
+          ],
+          "size": 37632
+        },
+        {
+          "leaf_k": 100,
+          "min_point": [
+            0,
+            6,
+            8
+          ],
+          "size": 37632
+        },
+        {
+          "leaf_k": 149,
+          "min_point": [
+            0,
+            6,
+            139
+          ],
+          "size": 37632
+        },
+        {
+          "leaf_k": 198,
+          "min_point": [
+            0,
+            6,
+            57
+          ],
+          "size": 37632
+        },
+        {
+          "leaf_k": 247,
+          "min_point": [
+            0,
+            6,
+            90
+          ],
+          "size": 37632
+        },
+        {
+          "leaf_k": 296,
+          "min_point": [
+            0,
+            6,
+            106
+          ],
+          "size": 37632
+        },
+        {
+          "leaf_k": 9,
+          "min_point": [
+            0,
+            1,
+            127
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 16,
+          "min_point": [
+            0,
+            1,
+            155
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 23,
+          "min_point": [
+            0,
+            1,
+            85
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 30,
+          "min_point": [
+            0,
+            1,
+            83
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 37,
+          "min_point": [
+            0,
+            1,
+            6
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 44,
+          "min_point": [
+            0,
+            1,
+            27
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 58,
+          "min_point": [
+            0,
+            1,
+            20
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 65,
+          "min_point": [
+            0,
+            1,
+            8
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 72,
+          "min_point": [
+            0,
+            1,
+            62
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 79,
+          "min_point": [
+            0,
+            1,
+            113
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 86,
+          "min_point": [
+            0,
+            1,
+            153
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 93,
+          "min_point": [
+            0,
+            1,
+            169
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 107,
+          "min_point": [
+            0,
+            1,
+            167
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 114,
+          "min_point": [
+            0,
+            1,
+            139
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 121,
+          "min_point": [
+            0,
+            1,
+            134
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 128,
+          "min_point": [
+            0,
+            1,
+            34
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 135,
+          "min_point": [
+            0,
+            1,
+            43
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 142,
+          "min_point": [
+            0,
+            1,
+            22
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 156,
+          "min_point": [
+            0,
+            1,
+            29
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 163,
+          "min_point": [
+            0,
+            1,
+            57
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 170,
+          "min_point": [
+            0,
+            1,
+            13
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 177,
+          "min_point": [
+            0,
+            1,
+            162
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 184,
+          "min_point": [
+            0,
+            1,
+            104
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 191,
+          "min_point": [
+            0,
+            1,
+            125
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 205,
+          "min_point": [
+            0,
+            1,
+            118
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 212,
+          "min_point": [
+            0,
+            1,
+            90
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 219,
+          "min_point": [
+            0,
+            1,
+            160
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 226,
+          "min_point": [
+            0,
+            1,
+            15
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 233,
+          "min_point": [
+            0,
+            1,
+            92
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 240,
+          "min_point": [
+            0,
+            1,
+            71
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 254,
+          "min_point": [
+            0,
+            1,
+            78
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 261,
+          "min_point": [
+            0,
+            1,
+            106
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 268,
+          "min_point": [
+            0,
+            1,
+            36
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 275,
+          "min_point": [
+            0,
+            1,
+            132
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 282,
+          "min_point": [
+            0,
+            1,
+            55
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 289,
+          "min_point": [
+            0,
+            1,
+            76
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 303,
+          "min_point": [
+            0,
+            1,
+            69
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 310,
+          "min_point": [
+            0,
+            1,
+            41
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 317,
+          "min_point": [
+            0,
+            1,
+            111
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 324,
+          "min_point": [
+            0,
+            1,
+            64
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 331,
+          "min_point": [
+            0,
+            1,
+            141
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 338,
+          "min_point": [
+            0,
+            1,
+            120
+          ],
+          "size": 38416
+        },
+        {
+          "leaf_k": 4,
+          "min_point": [
+            0,
+            3,
+            32
+          ],
+          "size": 56448
+        },
+        {
+          "leaf_k": 53,
+          "min_point": [
+            0,
+            3,
+            81
+          ],
+          "size": 56448
+        },
+        {
+          "leaf_k": 102,
+          "min_point": [
+            0,
+            3,
+            130
+          ],
+          "size": 56448
+        },
+        {
+          "leaf_k": 151,
+          "min_point": [
+            0,
+            3,
+            164
+          ],
+          "size": 56448
+        },
+        {
+          "leaf_k": 200,
+          "min_point": [
+            0,
+            3,
+            115
+          ],
+          "size": 56448
+        },
+        {
+          "leaf_k": 249,
+          "min_point": [
+            0,
+            3,
+            66
+          ],
+          "size": 56448
+        },
+        {
+          "leaf_k": 298,
+          "min_point": [
+            0,
+            3,
+            17
+          ],
+          "size": 56448
+        },
+        {
+          "leaf_k": 11,
+          "min_point": [
+            0,
+            3,
+            108
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 18,
+          "min_point": [
+            0,
+            3,
+            3
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 25,
+          "min_point": [
+            0,
+            3,
+            4
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 32,
+          "min_point": [
+            0,
+            3,
+            87
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 39,
+          "min_point": [
+            0,
+            3,
+            67
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 46,
+          "min_point": [
+            0,
+            3,
+            123
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 60,
+          "min_point": [
+            0,
+            3,
+            59
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 67,
+          "min_point": [
+            0,
+            3,
+            46
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 74,
+          "min_point": [
+            0,
+            3,
+            53
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 81,
+          "min_point": [
+            0,
+            3,
+            38
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 88,
+          "min_point": [
+            0,
+            3,
+            116
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 95,
+          "min_point": [
+            0,
+            3,
+            171
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 109,
+          "min_point": [
+            0,
+            3,
+            10
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 116,
+          "min_point": [
+            0,
+            3,
+            95
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 123,
+          "min_point": [
+            0,
+            3,
+            102
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 130,
+          "min_point": [
+            0,
+            3,
+            11
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 137,
+          "min_point": [
+            0,
+            3,
+            165
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 144,
+          "min_point": [
+            0,
+            3,
+            122
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 158,
+          "min_point": [
+            0,
+            3,
+            39
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 165,
+          "min_point": [
+            0,
+            3,
+            144
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 172,
+          "min_point": [
+            0,
+            3,
+            151
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 179,
+          "min_point": [
+            0,
+            3,
+            60
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 186,
+          "min_point": [
+            0,
+            3,
+            129
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 193,
+          "min_point": [
+            0,
+            3,
+            73
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 207,
+          "min_point": [
+            0,
+            3,
+            88
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 214,
+          "min_point": [
+            0,
+            3,
+            150
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 221,
+          "min_point": [
+            0,
+            3,
+            143
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 228,
+          "min_point": [
+            0,
+            3,
+            109
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 235,
+          "min_point": [
+            0,
+            3,
+            80
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 242,
+          "min_point": [
+            0,
+            3,
+            24
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 256,
+          "min_point": [
+            0,
+            3,
+            137
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 263,
+          "min_point": [
+            0,
+            3,
+            101
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 270,
+          "min_point": [
+            0,
+            3,
+            94
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 277,
+          "min_point": [
+            0,
+            3,
+            158
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 284,
+          "min_point": [
+            0,
+            3,
+            31
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 291,
+          "min_point": [
+            0,
+            3,
+            25
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 305,
+          "min_point": [
+            0,
+            3,
+            157
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 312,
+          "min_point": [
+            0,
+            3,
+            52
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 319,
+          "min_point": [
+            0,
+            3,
+            45
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 326,
+          "min_point": [
+            0,
+            3,
+            136
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 333,
+          "min_point": [
+            0,
+            3,
+            18
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 340,
+          "min_point": [
+            0,
+            3,
+            74
+          ],
+          "size": 57624
+        },
+        {
+          "leaf_k": 0,
+          "min_point": [
+            1,
+            3,
+            60
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 7,
+          "min_point": [
+            1,
+            3,
+            20
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 14,
+          "min_point": [
+            1,
+            1,
+            4
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 21,
+          "min_point": [
+            1,
+            3,
+            123
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 28,
+          "min_point": [
+            1,
+            3,
+            6
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 35,
+          "min_point": [
+            1,
+            3,
+            34
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 42,
+          "min_point": [
+            1,
+            3,
+            39
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 49,
+          "min_point": [
+            1,
+            3,
+            139
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 56,
+          "min_point": [
+            1,
+            3,
+            130
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 63,
+          "min_point": [
+            1,
+            3,
+            151
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 70,
+          "min_point": [
+            1,
+            3,
+            76
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 77,
+          "min_point": [
+            1,
+            3,
+            144
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 84,
+          "min_point": [
+            1,
+            3,
+            116
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 91,
+          "min_point": [
+            1,
+            3,
+            160
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 98,
+          "min_point": [
+            1,
+            3,
+            11
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 105,
+          "min_point": [
+            1,
+            3,
+            69
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 112,
+          "min_point": [
+            1,
+            1,
+            11
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 119,
+          "min_point": [
+            1,
+            3,
+            74
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 126,
+          "min_point": [
+            1,
+            3,
+            55
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 133,
+          "min_point": [
+            1,
+            3,
+            83
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 140,
+          "min_point": [
+            1,
+            3,
+            13
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 147,
+          "min_point": [
+            1,
+            3,
+            158
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 154,
+          "min_point": [
+            1,
+            3,
+            81
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 161,
+          "min_point": [
+            1,
+            3,
+            102
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 168,
+          "min_point": [
+            1,
+            3,
+            125
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 175,
+          "min_point": [
+            1,
+            3,
+            95
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 182,
+          "min_point": [
+            1,
+            3,
+            67
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 189,
+          "min_point": [
+            1,
+            3,
+            137
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 196,
+          "min_point": [
+            1,
+            3,
+            41
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 203,
+          "min_point": [
+            1,
+            3,
+            118
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 210,
+          "min_point": [
+            1,
+            3,
+            97
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 217,
+          "min_point": [
+            1,
+            3,
+            25
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 224,
+          "min_point": [
+            1,
+            3,
+            104
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 231,
+          "min_point": [
+            1,
+            3,
+            132
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 238,
+          "min_point": [
+            1,
+            3,
+            62
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 245,
+          "min_point": [
+            1,
+            3,
+            109
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 252,
+          "min_point": [
+            1,
+            3,
+            32
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 259,
+          "min_point": [
+            1,
+            1,
+            25
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 266,
+          "min_point": [
+            1,
+            3,
+            172
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 273,
+          "min_point": [
+            1,
+            3,
+            46
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 280,
+          "min_point": [
+            1,
+            3,
+            18
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 287,
+          "min_point": [
+            1,
+            3,
+            88
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 294,
+          "min_point": [
+            1,
+            3,
+            90
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 301,
+          "min_point": [
+            1,
+            3,
+            167
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 308,
+          "min_point": [
+            1,
+            1,
+            18
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 315,
+          "min_point": [
+            1,
+            3,
+            27
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 322,
+          "min_point": [
+            1,
+            3,
+            153
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 329,
+          "min_point": [
+            1,
+            3,
+            165
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 336,
+          "min_point": [
+            1,
+            3,
+            111
+          ],
+          "size": 67228
+        },
+        {
+          "leaf_k": 3,
+          "min_point": [
+            0,
+            3,
+            120
+          ],
+          "size": 84672
+        },
+        {
+          "leaf_k": 52,
+          "min_point": [
+            0,
+            3,
+            27
+          ],
+          "size": 84672
+        },
+        {
+          "leaf_k": 101,
+          "min_point": [
+            0,
+            3,
+            169
+          ],
+          "size": 84672
+        },
+        {
+          "leaf_k": 150,
+          "min_point": [
+            0,
+            3,
+            22
+          ],
+          "size": 84672
+        },
+        {
+          "leaf_k": 199,
+          "min_point": [
+            0,
+            3,
+            125
+          ],
+          "size": 84672
+        },
+        {
+          "leaf_k": 248,
+          "min_point": [
+            0,
+            3,
+            71
+          ],
+          "size": 84672
+        },
+        {
+          "leaf_k": 297,
+          "min_point": [
+            0,
+            3,
+            76
+          ],
+          "size": 84672
+        },
+        {
+          "leaf_k": 10,
+          "min_point": [
+            0,
+            1,
+            3
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 17,
+          "min_point": [
+            0,
+            1,
+            4
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 24,
+          "min_point": [
+            0,
+            1,
+            87
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 31,
+          "min_point": [
+            0,
+            1,
+            67
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 38,
+          "min_point": [
+            0,
+            1,
+            123
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 45,
+          "min_point": [
+            0,
+            1,
+            81
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 59,
+          "min_point": [
+            0,
+            1,
+            46
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 66,
+          "min_point": [
+            0,
+            1,
+            53
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 73,
+          "min_point": [
+            0,
+            1,
+            38
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 80,
+          "min_point": [
+            0,
+            1,
+            116
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 87,
+          "min_point": [
+            0,
+            1,
+            171
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 94,
+          "min_point": [
+            0,
+            1,
+            130
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 108,
+          "min_point": [
+            0,
+            1,
+            95
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 115,
+          "min_point": [
+            0,
+            1,
+            102
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 122,
+          "min_point": [
+            0,
+            1,
+            11
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 129,
+          "min_point": [
+            0,
+            1,
+            165
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 136,
+          "min_point": [
+            0,
+            1,
+            122
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 143,
+          "min_point": [
+            0,
+            1,
+            164
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 157,
+          "min_point": [
+            0,
+            1,
+            144
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 164,
+          "min_point": [
+            0,
+            1,
+            151
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 171,
+          "min_point": [
+            0,
+            1,
+            60
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 178,
+          "min_point": [
+            0,
+            1,
+            129
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 185,
+          "min_point": [
+            0,
+            1,
+            73
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 192,
+          "min_point": [
+            0,
+            1,
+            115
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 206,
+          "min_point": [
+            0,
+            1,
+            150
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 213,
+          "min_point": [
+            0,
+            1,
+            143
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 220,
+          "min_point": [
+            0,
+            1,
+            109
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 227,
+          "min_point": [
+            0,
+            1,
+            80
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 234,
+          "min_point": [
+            0,
+            1,
+            24
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 241,
+          "min_point": [
+            0,
+            1,
+            66
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 255,
+          "min_point": [
+            0,
+            1,
+            101
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 262,
+          "min_point": [
+            0,
+            1,
+            94
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 269,
+          "min_point": [
+            0,
+            1,
+            158
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 276,
+          "min_point": [
+            0,
+            1,
+            31
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 283,
+          "min_point": [
+            0,
+            1,
+            25
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 290,
+          "min_point": [
+            0,
+            1,
+            17
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 304,
+          "min_point": [
+            0,
+            1,
+            52
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 311,
+          "min_point": [
+            0,
+            1,
+            45
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 318,
+          "min_point": [
+            0,
+            1,
+            136
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 325,
+          "min_point": [
+            0,
+            1,
+            18
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 332,
+          "min_point": [
+            0,
+            1,
+            74
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 339,
+          "min_point": [
+            0,
+            1,
+            32
+          ],
+          "size": 86436
+        },
+        {
+          "leaf_k": 5,
+          "min_point": [
+            0,
+            1,
+            2
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 6,
+          "min_point": [
+            0,
+            2,
+            108
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 12,
+          "min_point": [
+            0,
+            1,
+            131
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 13,
+          "min_point": [
+            0,
+            2,
+            3
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 19,
+          "min_point": [
+            0,
+            1,
+            19
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 20,
+          "min_point": [
+            0,
+            2,
+            4
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 26,
+          "min_point": [
+            0,
+            1,
+            5
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 27,
+          "min_point": [
+            0,
+            2,
+            87
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 33,
+          "min_point": [
+            0,
+            1,
+            89
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 34,
+          "min_point": [
+            0,
+            2,
+            67
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 40,
+          "min_point": [
+            0,
+            1,
+            72
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 41,
+          "min_point": [
+            0,
+            2,
+            123
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 47,
+          "min_point": [
+            0,
+            1,
+            135
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 48,
+          "min_point": [
+            0,
+            2,
+            81
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 54,
+          "min_point": [
+            0,
+            1,
+            100
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 55,
+          "min_point": [
+            0,
+            2,
+            59
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 61,
+          "min_point": [
+            0,
+            1,
+            33
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 62,
+          "min_point": [
+            0,
+            2,
+            46
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 68,
+          "min_point": [
+            0,
+            1,
+            79
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 69,
+          "min_point": [
+            0,
+            2,
+            53
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 75,
+          "min_point": [
+            0,
+            1,
+            93
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 76,
+          "min_point": [
+            0,
+            2,
+            38
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 82,
+          "min_point": [
+            0,
+            1,
+            9
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 83,
+          "min_point": [
+            0,
+            2,
+            116
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 89,
+          "min_point": [
+            0,
+            1,
+            170
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 90,
+          "min_point": [
+            0,
+            2,
+            171
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 96,
+          "min_point": [
+            0,
+            1,
+            110
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 97,
+          "min_point": [
+            0,
+            2,
+            130
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 103,
+          "min_point": [
+            0,
+            1,
+            145
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 104,
+          "min_point": [
+            0,
+            2,
+            10
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 110,
+          "min_point": [
+            0,
+            1,
+            65
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 111,
+          "min_point": [
+            0,
+            2,
+            95
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 117,
+          "min_point": [
+            0,
+            1,
+            166
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 118,
+          "min_point": [
+            0,
+            2,
+            102
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 124,
+          "min_point": [
+            0,
+            1,
+            152
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 125,
+          "min_point": [
+            0,
+            2,
+            11
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 131,
+          "min_point": [
+            0,
+            1,
+            107
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 132,
+          "min_point": [
+            0,
+            2,
+            165
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 138,
+          "min_point": [
+            0,
+            1,
+            75
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 139,
+          "min_point": [
+            0,
+            2,
+            122
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 145,
+          "min_point": [
+            0,
+            1,
+            12
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 146,
+          "min_point": [
+            0,
+            2,
+            164
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 152,
+          "min_point": [
+            0,
+            1,
+            47
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 153,
+          "min_point": [
+            0,
+            2,
+            39
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 159,
+          "min_point": [
+            0,
+            1,
+            163
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 160,
+          "min_point": [
+            0,
+            2,
+            144
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 166,
+          "min_point": [
+            0,
+            1,
+            68
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 167,
+          "min_point": [
+            0,
+            2,
+            151
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 173,
+          "min_point": [
+            0,
+            1,
+            54
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 174,
+          "min_point": [
+            0,
+            2,
+            60
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 180,
+          "min_point": [
+            0,
+            1,
+            138
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 181,
+          "min_point": [
+            0,
+            2,
+            129
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 187,
+          "min_point": [
+            0,
+            1,
+            23
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 188,
+          "min_point": [
+            0,
+            2,
+            73
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 194,
+          "min_point": [
+            0,
+            1,
+            86
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 195,
+          "min_point": [
+            0,
+            2,
+            115
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 201,
+          "min_point": [
+            0,
+            1,
+            51
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 202,
+          "min_point": [
+            0,
+            2,
+            88
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 208,
+          "min_point": [
+            0,
+            1,
+            82
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 209,
+          "min_point": [
+            0,
+            2,
+            150
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 215,
+          "min_point": [
+            0,
+            1,
+            30
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 216,
+          "min_point": [
+            0,
+            2,
+            143
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 222,
+          "min_point": [
+            0,
+            1,
+            44
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 223,
+          "min_point": [
+            0,
+            2,
+            109
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 229,
+          "min_point": [
+            0,
+            1,
+            40
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 230,
+          "min_point": [
+            0,
+            2,
+            80
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 236,
+          "min_point": [
+            0,
+            1,
+            121
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 237,
+          "min_point": [
+            0,
+            2,
+            24
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 243,
+          "min_point": [
+            0,
+            1,
+            159
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 244,
+          "min_point": [
+            0,
+            2,
+            66
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 250,
+          "min_point": [
+            0,
+            1,
+            149
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 251,
+          "min_point": [
+            0,
+            2,
+            137
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 257,
+          "min_point": [
+            0,
+            1,
+            16
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 258,
+          "min_point": [
+            0,
+            2,
+            101
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 264,
+          "min_point": [
+            0,
+            1,
+            128
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 265,
+          "min_point": [
+            0,
+            2,
+            94
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 271,
+          "min_point": [
+            0,
+            1,
+            142
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 272,
+          "min_point": [
+            0,
+            2,
+            158
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 278,
+          "min_point": [
+            0,
+            1,
+            58
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 279,
+          "min_point": [
+            0,
+            2,
+            31
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 285,
+          "min_point": [
+            0,
+            1,
+            124
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 286,
+          "min_point": [
+            0,
+            2,
+            25
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 292,
+          "min_point": [
+            0,
+            1,
+            61
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 293,
+          "min_point": [
+            0,
+            2,
+            17
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 299,
+          "min_point": [
+            0,
+            1,
+            96
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 300,
+          "min_point": [
+            0,
+            2,
+            157
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 306,
+          "min_point": [
+            0,
+            1,
+            114
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 307,
+          "min_point": [
+            0,
+            2,
+            52
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 313,
+          "min_point": [
+            0,
+            1,
+            117
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 314,
+          "min_point": [
+            0,
+            2,
+            45
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 320,
+          "min_point": [
+            0,
+            1,
+            103
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 321,
+          "min_point": [
+            0,
+            2,
+            136
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 327,
+          "min_point": [
+            0,
+            1,
+            156
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 328,
+          "min_point": [
+            0,
+            2,
+            18
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 334,
+          "min_point": [
+            0,
+            1,
+            26
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 335,
+          "min_point": [
+            0,
+            2,
+            74
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 341,
+          "min_point": [
+            0,
+            1,
+            37
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 342,
+          "min_point": [
+            0,
+            2,
+            32
+          ],
+          "size": 153664
+        },
+        {
+          "leaf_k": 1,
+          "min_point": [
+            0,
+            2,
+            37
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 8,
+          "min_point": [
+            0,
+            2,
+            2
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 15,
+          "min_point": [
+            0,
+            2,
+            131
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 22,
+          "min_point": [
+            0,
+            2,
+            19
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 29,
+          "min_point": [
+            0,
+            2,
+            5
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 36,
+          "min_point": [
+            0,
+            2,
+            89
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 43,
+          "min_point": [
+            0,
+            2,
+            72
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 50,
+          "min_point": [
+            0,
+            2,
+            135
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 57,
+          "min_point": [
+            0,
+            2,
+            100
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 64,
+          "min_point": [
+            0,
+            2,
+            33
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 71,
+          "min_point": [
+            0,
+            2,
+            79
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 78,
+          "min_point": [
+            0,
+            2,
+            93
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 85,
+          "min_point": [
+            0,
+            2,
+            9
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 92,
+          "min_point": [
+            0,
+            2,
+            170
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 99,
+          "min_point": [
+            0,
+            2,
+            110
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 106,
+          "min_point": [
+            0,
+            2,
+            145
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 113,
+          "min_point": [
+            0,
+            2,
+            65
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 120,
+          "min_point": [
+            0,
+            2,
+            166
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 127,
+          "min_point": [
+            0,
+            2,
+            152
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 134,
+          "min_point": [
+            0,
+            2,
+            107
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 141,
+          "min_point": [
+            0,
+            2,
+            75
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 148,
+          "min_point": [
+            0,
+            2,
+            12
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 155,
+          "min_point": [
+            0,
+            2,
+            47
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 162,
+          "min_point": [
+            0,
+            2,
+            163
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 169,
+          "min_point": [
+            0,
+            2,
+            68
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 176,
+          "min_point": [
+            0,
+            2,
+            54
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 183,
+          "min_point": [
+            0,
+            2,
+            138
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 190,
+          "min_point": [
+            0,
+            2,
+            23
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 197,
+          "min_point": [
+            0,
+            2,
+            86
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 204,
+          "min_point": [
+            0,
+            2,
+            51
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 211,
+          "min_point": [
+            0,
+            2,
+            82
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 218,
+          "min_point": [
+            0,
+            2,
+            30
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 225,
+          "min_point": [
+            0,
+            2,
+            44
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 232,
+          "min_point": [
+            0,
+            2,
+            40
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 239,
+          "min_point": [
+            0,
+            2,
+            121
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 246,
+          "min_point": [
+            0,
+            2,
+            159
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 253,
+          "min_point": [
+            0,
+            2,
+            149
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 260,
+          "min_point": [
+            0,
+            2,
+            16
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 267,
+          "min_point": [
+            0,
+            2,
+            128
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 274,
+          "min_point": [
+            0,
+            2,
+            142
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 281,
+          "min_point": [
+            0,
+            2,
+            58
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 288,
+          "min_point": [
+            0,
+            2,
+            124
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 295,
+          "min_point": [
+            0,
+            2,
+            61
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 302,
+          "min_point": [
+            0,
+            2,
+            96
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 309,
+          "min_point": [
+            0,
+            2,
+            114
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 316,
+          "min_point": [
+            0,
+            2,
+            117
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 323,
+          "min_point": [
+            0,
+            2,
+            103
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 330,
+          "min_point": [
+            0,
+            2,
+            156
+          ],
+          "size": 172872
+        },
+        {
+          "leaf_k": 337,
+          "min_point": [
+            0,
+            2,
+            26
+          ],
+          "size": 172872
+        }
+      ],
+      "left_out_size_histogram": {
+        "14112": 147,
+        "153664": 98,
+        "172872": 49,
+        "2744": 21,
+        "28224": 7,
+        "28812": 42,
+        "3528": 14,
+        "37632": 7,
+        "38416": 42,
+        "56448": 7,
+        "57624": 42,
+        "6174": 21,
+        "67228": 49,
+        "8232": 21,
+        "84672": 7,
+        "86436": 42,
+        "9408": 7,
+        "9604": 42
+      },
+      "level": 343,
+      "modp_num_disagreements": 0,
+      "orbit_size_histogram": {
+        "1": 2,
+        "1152": 1,
+        "1176": 76,
+        "12": 4,
+        "126": 3,
+        "14112": 147,
+        "153664": 98,
+        "16": 1,
+        "168": 213,
+        "1728": 1,
+        "172872": 49,
+        "1764": 6,
+        "192": 1,
+        "196": 6,
+        "2058": 21,
+        "24": 266,
+        "2744": 21,
+        "28224": 7,
+        "288": 147,
+        "28812": 42,
+        "3": 1,
+        "3528": 14,
+        "36": 1,
+        "37632": 7,
+        "38416": 42,
+        "392": 21,
+        "4": 1,
+        "42": 3,
+        "56": 3,
+        "56448": 7,
+        "576": 1,
+        "57624": 42,
+        "588": 6,
+        "6": 171,
+        "6174": 21,
+        "67228": 49,
+        "72": 2,
+        "768": 1,
+        "784": 6,
+        "8": 3,
+        "8232": 21,
+        "84": 21,
+        "84672": 7,
+        "86436": 42,
+        "9408": 7,
+        "9604": 42
+      },
+      "orbits_in_a_aprime_b": [],
+      "residues": 40353607,
+      "total_orbits": 1654
+    }
+  },
+  "predictions_evaluated": {
+    "C_pos_mod_27_reproduces_b2017_b2025": true,
+    "P1_nothing_switches_on_mod_125": true,
+    "P2_nothing_switches_on_mod_343": true,
+    "P3_rho_never_factors_le_1200_at_125_and_343": false
+  }
+}

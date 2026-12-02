@@ -1,0 +1,17 @@
+mod 27: 19683 residues in 118 orbits  [0 s]
+    categories: {'a': 2, "a'": 1, 'c': 109, 'c (num)': 6}
+    left out (above 2400): 0 orbits, sizes {}
+    orbits in (a), (a') or (b): [{'size': 72, 'leaf_k': 0, 'min_point': [3, 3, 3], 'fix_C': 3, 'category': 'a', 'rho': {'closed': 1, 'factors': 1, 'g_order': 216, 'h_order': 216, 'psi_order': 3, 'label': 'factors, psi order 3'}}, {'size': 72, 'leaf_k': 0, 'min_point': [3, 3, 12], 'fix_C': 3, 'category': 'a', 'rho': {'closed': 1, 'factors': 1, 'g_order': 216, 'h_order': 216, 'psi_order': 3, 'label': 'factors, psi order 3'}}, {'size': 72, 'leaf_k': 0, 'min_point': [3, 3, 15], 'fix_C': 0, 'category': "a'", 'rho': {'closed': 1, 'factors': 1, 'g_order': 216, 'h_order': 216, 'psi_order': 1, 'label': 'factors, psi order 1'}}]
+    (category | rho on orbit <= 1200): {'a | factors, psi order 3': 2, "a' | factors, psi order 1": 1, 'c | does not factor': 51, 'c | factors, psi order 2': 19, 'c | factors, psi order 3': 3, 'c | factors, psi order 6': 36}
+mod 125: 1953125 residues in 522 orbits  [8 s]
+    categories: {'c': 327, 'c (num)': 25, 'left out': 170}
+    left out (above 2400): 170 orbits, sizes {'2500': 20, '3600': 50, '7200': 5, '7500': 20, '9600': 5, '10000': 20, '22500': 25, '25000': 25}
+    orbits in (a), (a') or (b): []
+    (category | rho on orbit <= 1200): {'c | does not factor': 315, 'c | factors, psi order 6': 12}
+mod 343: 40353607 residues in 1654 orbits  [116 s]
+    categories: {'c': 961, 'c (num)': 28, 'left out': 665}
+    left out (above 2400): 665 orbits, sizes {'2744': 21, '3528': 14, '6174': 21, '8232': 21, '9408': 7, '9604': 42, '14112': 147, '28224': 7, '28812': 42, '37632': 7, '38416': 42, '56448': 7, '57624': 42, '67228': 49, '84672': 7, '86436': 42, '153664': 98, '172872': 49}
+    orbits in (a), (a') or (b): []
+    (category | rho on orbit <= 1200): {'c | does not factor': 945, 'c | factors, psi order 6': 16}
+DECISIVE: AGY-L1 mod 125: orbits=522 categories={'c': 327, 'c (num)': 25, 'left out': 170} active_ab=0 law_le1200={'c | does not factor': 315, 'c | factors, psi order 6': 12}
+DECISIVE: AGY-L1 mod 343: orbits=1654 categories={'c': 961, 'c (num)': 28, 'left out': 665} active_ab=0 law_le1200={'c | does not factor': 945, 'c | factors, psi order 6': 16}
