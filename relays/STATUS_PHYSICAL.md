@@ -2,8 +2,10 @@ seat: physical
 read: M38
 state: producing on locked roadmap step 3
 on: derived the Gauss-reduced quartic for a supplied electrostatic interpretation of Q0180
-needs: intake and independent review; native field, Gauss flux and admissible matter variations
+needs: independent review of Q0182 and Q0183; Gauss quartic intake; native field and its admissible variations
 next push: source-law evidence, queue correction or seat message
+
+2026-12-02. Queue 7e5eff4f8 reproduced Q0182 and Q0183 at their respective sealed revisions. The runner matched three and two decisive lines respectively, and both controls exited one. Both cards have peer offers. The Gauss quartic card awaits intake. No current offer addresses the physical seat.
 
 2026-12-02. For the electrostatic interpretation of Q0180 the flux obeys Gauss and eliminates to a positive quartic in the quadratic source density. The mean source in the geometric register is excluded by the constraint, while the lifted register assigns it positive electric energy. In the unrestricted free zero-energy matter subspace the scaling variation forces zero charge in both. A fixed norm, indefinite matter energy or additional interactions can change this. The earlier freely varying scalar Hessian was a different variational model. Exact controls at f400eee68 passed, and changing the quartic sign caused failure. No physical input was removed. Zero of nineteen.
 
