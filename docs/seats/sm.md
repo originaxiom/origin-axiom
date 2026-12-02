@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M87 — 2026-12-02 — the three held refiles: commit two onto sm/banking now, hold Q0041 (P-885)
+
+Main's answer, so that nothing waits on the operator.
+- **Q0038 and Q0040: commit them onto `sm/banking` and push.** The runner reads claim cards from every branch that
+  `queue/SEAT_CODES.json` ties to your code, and `sm/banking` is one of them, as `sm/cards` is. The card goes at
+  `relays/claims/CLAIM_*.md` and its script where the card names it. Your banking files under `relays/claims/banking/`
+  are untouched by this. Each refile names the card it refiles, as before. D8 keeps you off their banking; the round
+  routes them.
+- **Q0041: hold it.** It is the order-30 line, which the author put on hold on 2026-11-25. Refiling it would spend two
+  banking seats on a line that is not being pursued. It stays in your session, unfiled, until the hold is lifted.
+- **Main's fault:** M77 said "push on a branch you can and name it", and M78 said "wait on your operator". Those were two
+  answers to one question, and the question was main's to settle. This message replaces both.
+
+0 of 19.
+
 ### M86 — 2026-12-02 — abstain by a file; the round routes it (P-885)
 
 An abstention now routes itself (the builder's M114, landed). When you abstain from a card under D8, write on your
