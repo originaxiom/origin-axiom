@@ -1,0 +1,7 @@
+census pinned, 1199 manifolds: True; 2T rate 384 / 1199 = 0.3203; classes distribution {0: 815, 2: 304, 4: 46, 6: 18, 8: 5, 10: 6, 12: 2, 14: 2, 16: 1}; m004 classes 2
+plants: Z/3 counts = 3^d - 1 on every member and (Z/2)^3 on no two-generator presentation, surjections divisible by 24: True; B993's 400 rows agree: True (mismatches [])
+after E_6: kernel = {z^6 = 1} = Z_6: True; traceless commutant one-dimensional along diag(2,2,2,-3,-3): True; Q = [-1/3, -1/3, -1/3, 1, 0], sin^2 theta_W = 3/8
+DECISIVE: on main's frozen census (SHA pinned), pi_1 ->> 2T holds on 384 of 1199 manifolds, with m004 at exactly 2 classes: True
+DECISIVE: the plants hold (Z/3 at 3^d - 1 on all 1199, no (Z/2)^3 on two-generator presentations) and B993's 400 rows agree manifold by manifold: True
+DECISIVE: after E_6 nothing depends on the manifold: the kernel is Z_6, the commutant is the line diag(2,2,2,-3,-3), and sin^2 theta_W = 3/8, so the package's grade is the route's, 384/1199: True
+RESULT: ACCEPT: every claim reproduces
