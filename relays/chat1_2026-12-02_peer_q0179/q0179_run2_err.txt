@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0179/q0179_check.py", line 423, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0179/q0179_check.py", line 412, in main
+    res[p] = bool(f())
+                  ~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0179/q0179_check.py", line 396, in j3
+    L, sp_, c = end_L2(mpm.mpc(mpm.mpf(1) / 2, y), c, dps=44)
+                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0179/q0179_check.py", line 334, in end_L2
+    U = uniformise(T, c)
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0179/q0179_check.py", line 170, in uniformise
+    Pa = T.transport(c, B0, B0 + 1)
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0179/q0179_check.py", line 153, in transport
+    Y = self.step(c, a, h, Y)
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-02_peer_q0179/q0179_check.py", line 135, in step
+    qk[0] += c
+TypeError: unsupported operand type(s) for +=: 'mpc' and 'NoneType'
