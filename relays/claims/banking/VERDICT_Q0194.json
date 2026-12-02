@@ -1,0 +1,22 @@
+{
+ "card": "Q0194",
+ "card_commit": "e2b7ebd59197e9c44478d03bb39cb656bd7937a3",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code (sympy) works from the card's definitions on the Milne metric over the hyperbolic cusp chart h = dt^2 + exp(-2t)(dx^2 + dy^2). With tau = exp(eta), -dtau^2 + tau^2 h = a^2 g_0 (a = exp(eta), g_0 = -deta^2 + h), and g is Ricci-flat (Ricci tensor from the metric). For a generic two-form F, sqrt|g| F_mn F^mn and the Hodge star on two-forms are unchanged. With gamma matrices obeying the Clifford relations for diag(-1, 1, 1, 1), the spin connection is built from the coframe scaled by a and from the Christoffels, with a general U(1) connection A. Then D_g Psi = a^-1 (D_0 Psi + (3/2)(a'/a) gamma^0 Psi), and D_g(a^(-3/2) psi) = a^(-5/2) D_0 psi for general psi. The current J^mu = Psibar gamma^mu Psi of Psi = a^(-3/2) psi is a^-4 times the reference in every component. So sqrt|g| J^eta is unchanged, and so are the unit-normal fluxes through eta = const and t = const (covector a, area a^3) and the Dirac norm with proper volume a^3. In the orthonormal frame, E and B are a^-2 times the reference, the energy density a^-4 times, and the total proper energy a^-1 times. T_00 = (E^2 + B^2)/2 is positive for a nonzero field, so a nonzero Maxwell field cannot sit on this Ricci-flat metric under the coupled vacuum Einstein equation. The computation uses one chart of the hyperbolic slice; the identities are local and the weights are those of any chart. The control omits the spin weight (Psi = a^-1 psi): the Dirac identity fails, the current scales as a^-3, and the Gauss density, the fluxes and the norm all change, exit 1. The run takes a few seconds.",
+ "script": {
+  "path": "relays/claims/banking/q0194_own.py",
+  "sha256": "e3d870503ebdc379",
+  "run_as": "python3 relays/claims/banking/q0194_own.py",
+  "control": "python3 relays/claims/banking/q0194_own.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "001fff7143d89c73"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
