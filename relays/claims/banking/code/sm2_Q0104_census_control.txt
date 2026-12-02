@@ -1,0 +1,5 @@
+1. mod 27: 118 orbits, {'c': 115, 'b': 2, "a'": 1}; halving (a)/(a') orbits (seed, size, F, category): [((3, 3, 15), 72, 0, "a'")]  (1s)
+1. (control) the 18 mod-81 orbits: {"a'": 12, 'b': 6}
+2. G_3: |G| 216, 45 subgroup classes, rho well defined True, M_6 classes 1; categories {"a'": 10, 'c': 31, 'b': 4}; H <= ker(rho) <=> (a'): True; [<C>, M_6] <=> (a): False; the card's equivalent form: True  (6s)
+2. G_4: |G| 1944, 100 subgroup classes, rho well defined True, M_6 classes 1; categories {"a'": 28, 'c': 64, 'b': 8}; H <= ker(rho) <=> (a'): True; [<C>, M_6] <=> (a): False; the card's equivalent form: True  (106s)
+RESULT: the checks do not reproduce: ['census', 'subgroups']
