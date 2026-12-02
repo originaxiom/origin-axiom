@@ -36,7 +36,7 @@
   },
   "decisive": {
     "lines": 5,
-    "sha256": "20b745f3c1d74fd7"
+    "sha256": "bc49615f2b78a535"
   },
   "note": "Zero-shared-code peer re-derivation and extension of Q0190 in stdlib + numpy + sympy (3-fault control exits 1, 0 stderr) from our SnapPy extract matching frozen census SHA-256 217e996cff6bbd29 (1199 manifolds, tets <= 6). Verifies all 18 decisive lines: 384/1199 admit pi_1 ->> 2T = SL(2,F_3), m004 has 2 Aut(2T)-classes (48 surj), 0 diffs on all 400 B993 rows, Z/3Z plant 1199/1199 matching 3^d - 1, (Z/2Z)^3 0/1041 on 2-gen (19/158 on 3-gen), B862 kernel Z_6, 1D sl_5 commutant diag(2,2,2,-3,-3), and Tr_5(T_3^2)/Tr_5(Q^2) = 3/8 (rate 384/384 = 1). Extensions: 200-row Tietze invariance, 2O census (362/1199), 12 Cayley U(5,Q(i)) scramblings. 0 of 19."
 }

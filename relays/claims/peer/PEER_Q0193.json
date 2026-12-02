@@ -1,0 +1,25 @@
+{
+  "card": "Q0193",
+  "card_commit": "4c9d55a898d41f6003a86d2a63109fa158080da1",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "reproduced",
+  "covers": [
+    1,
+    2
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0193/verify_q0193.py",
+    "sha256": "47c6f71c737e16b8",
+    "depends": [
+      "the standard library",
+      "sympy"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0193/verify_q0193.py",
+    "control": "python3 relays/claims/peer/peer_q0193/control_q0193.py"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "ae87105f3aad9083"
+  },
+  "note": "Zero-shared-code peer re-derivation of Q0193 in stdlib + sympy (3-fault control exits 1, 0 stderr), reproducing both decisive lines (SHA-256 ae87105f3aad9083): 4D symbolic Levi-Civita/Ricci on g = -N(t,x,y)^2 ds^2 + dt^2 + e^(-2t)(dx^2+dy^2) proves Ric_ss = N Delta_h N, Ric_si = 0, Ric_ij = -2 h_ij - Hess_ij N / N, triad null trace => Delta_h N >= 3 N, torus-mean radial null Ricci => mean(N)' <= -mean(N) (N in L^1(M, dvol_h)), and local cusp N = e^(-t) gives Ric = -3 g. Extensions: (1) all-d in {2,3,4} cusp proof; (2) C^2 quintic cutoff Green identity & O(e^(-3R)) tail limit; (3) Poincare upper-half-space check. 0 of 19."
+}
