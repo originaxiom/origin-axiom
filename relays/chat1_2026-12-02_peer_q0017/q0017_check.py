@@ -55,14 +55,20 @@ Reported, not judged: whether P_12 is a square on Q_6 x Leg(5) and O_27 x Leg(5)
 P_neu and P_2chg; V_wp(omega_+) / ((27/8) 5^(1/3) |g_3(omega_+)|^(2/3)) with g_3 = (8/27) pi^6 E_6; the sorted p_i at
 omega_+.
 
-PLANTS (--plant T# runs that part alone, exits 1 if caught; --control runs each alone in turn): T1 the Leg(5) factor
-of (L_tr, L) taken as R; T2 W_R built with C_om^2 in place of C_om; T3 B_2(u) = u^2 + 1/6 (the -u dropped); T4 the
-card's x^3 coefficient 24.
+PLANTS (--plant T# runs that part alone, exits 1 if caught; --control runs each alone in turn): T1 the Leg(5) factor of
+(L_tr, L) taken as R; T2 W_R built with L in place of R (run 3; run 2's C_om^2 was inert); T3 B_2(u) = u^2 + 1/6 (the -u
+dropped); T4 the card's x^3 coefficient 24.
 
 RUN 2 (2026-12-02). Run 1 printed T2's Pauli identity False: the off-diagonal entries came out as sqrt(21/2 + 9
 sqrt(5)/2), which is sqrt(3) phi^2, and sympy's simplify did not denest the difference to 0 (a code fault, shown by the
 post hoc q0017_posthoc_t2.py). Run 2 compares each entry by its square and its sign (t > 0, so o^2 = t^2 and o > 0
 give o = t exactly). Nothing else changed; the condition is as written.
+
+RUN 3 (2026-12-02). Run 2's control missed T2's plant: conjugating by C_om^2 gives the same three conjugates as C_om,
+since C_om^3 = -I acts trivially on Leg(5). The plant is now W_R built with L in place of R. And T3's root search, which
+under its plant could leave the upper half plane and not return, is now a sign test of d/dy on [y* - 1e-9, y* + 1e-9]
+(the condition's "within 1e-9"), refined by a bracketing solver, with tau checked to lie in H. The condition is as
+written.
 
 NOT CHECKED HERE: the character-defect vanishing on G_3, G_4 and V_new ~ rho (x) V_new; k >= 5; Level-30 bundles with
 other W; the mirror-lock theorem and I_6 = 11/90; the norm split 0:0:4/5:1/5 (its four parts are not defined in the
@@ -415,9 +421,8 @@ def minv(A):
 def t2(plant=None):
     Ci = minv(C_om)
     WL = sum((smat5(mmul(mpow(C_om, j), mmul(Lm, mpow(Ci, j)))) for j in range(3)), sp.zeros(6, 6))
-    cr = mmul(C_om, C_om) if plant == "T2" else C_om
-    cri = minv(cr)
-    WR = sum((smat5(mmul(mpow(cr, j), mmul(Rm, mpow(cri, j)))) for j in range(3)), sp.zeros(6, 6))
+    gen = Lm if plant == "T2" else Rm
+    WR = sum((smat5(mmul(mpow(C_om, j), mmul(gen, mpow(Ci, j)))) for j in range(3)), sp.zeros(6, 6))
     comm = (WL * WR - WR * WL) == sp.zeros(6, 6)
     phi = (1 + sp.sqrt(5)) / 2
     W6 = WL + WR
@@ -475,6 +480,8 @@ def B2(u, plant=None):
 
 def ln_g(a, b, t, plant=None):
     y = mp.im(t)
+    if y <= 0:
+        raise ValueError("tau off the upper half plane")
     q = mp.exp(2j * mp.pi * t)
     qz = mp.exp(2j * mp.pi * (a * t + b))
     s = -mp.pi * y * B2(a % 1, plant) + mp.log(abs(1 - qz))
@@ -526,11 +533,9 @@ def t3(plant=None):
                                               (1, mp.mpf(0), mp.mpf(1) / 2, mp.mpf("2.3052230811"), 1)):
         mp.mp.dps = 30
         dy = lambda y: mp.diff(lambda yy: F(k, xline, yy), y)  # noqa: E731
-        try:
-            root = mp.findroot(dy, ystar)
-        except (ValueError, ZeroDivisionError):
-            root = None
-        near = root is not None and abs(root - ystar) < mp.mpf(10) ** -9
+        lo, hi = ystar - mp.mpf(10) ** -9, ystar + mp.mpf(10) ** -9
+        near = dy(lo) * dy(hi) < 0                   # a sign change: a zero within 1e-9 of y*
+        root = mp.findroot(dy, (lo, hi), solver="anderson") if near else None
         yy = root if near else ystar
         xx_line = mp.diff(lambda x: F(k, x, yy), xline, 2)
         xx_other = mp.diff(lambda x: F(k, x, yy), xother, 2)
