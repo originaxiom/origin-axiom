@@ -2,9 +2,23 @@
 """Custody: the sighting log and the custody check (the framework's thin path, patch T4; draft 1 § 9; M54; P-885).
 
 THE SIGHTING LOG, `queue/SIGHTINGS.jsonl`, on the queue's branch: one line for each file version the runner has seen, the
-first time it sees it: {at, branch, commit, path, blob, what}, `what` being "card" or "script". The log is the runner's own
-clock. A commit's date is written by whoever commits and can be anything; the time at which the runner first saw a blob
+first time it sees it: {at, branch, commit, path, blob, what}. The log is the runner's own clock. A commit's date is written by whoever commits and can be anything; the time at which the runner first saw a blob
 cannot be set by a seat. The log is append-only: every version of it on the queue's branch begins with the version before.
+
+THE KINDS, `what`, each one of WHATS below, in its order, with the file it names and where the round sights it
+[CHANGED 2026-12-02, Review 94's R94-1 (main's M115): this said "card" or "script", and the log had held eight kinds since
+M114; a test holds this list to WHATS]:
+    "card"        the claim card, relays/claims/CLAIM_*.md, on its seat's branch at the sealed commit, when discovery
+                  files it (T4; scripts/queue/intake.py)
+    "script"      the card's decisive script, at the same commit and in the same round (T4); and the script a peer note
+                  names, on the peer's branch (T8)
+    "peer"        a peer note, relays/claims/peer/PEER_<card>.json, on the offered peer's branch (T8)
+    "expect"      a banking seat's expectation, relays/claims/banking/EXPECT_<card>.md, on its banking branch (T9;
+                  scripts/queue/banking.py)
+    "seal"        a banking seat's seal, SEAL_<card>.txt, there (T9)
+    "verdict"     a banking seat's verdict, VERDICT_<card>.json, there (T9)
+    "correction"  a correction of a sealed verdict's script, CORRECTION_<card>.json, there (main's M100)
+    "abstain"     a banking seat's abstention under D8, ABSTAIN_<card>.json, on V1's or V2's banking branch (main's M114)
 
 THE CUSTODY CHECK, on a filed card, before its rerun:
   1. the card's sealed commit is still on its branch (a branch rewritten past it returns the card);

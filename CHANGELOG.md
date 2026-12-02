@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p CUSTODY'S DOCSTRING NAMES THE EIGHT KINDS OF SIGHTING (the framework's thin path; P-885; Review 94's R94-1; main's M115) (2026-12-02)
+
+- **Found (Review 94, B2024):** the opening docstring of `scripts/queue/custody.py` said the sighting log's `what` is
+  "card" or "script". `WHATS` admits eight kinds: card, script, peer, expect, seal, verdict, correction and abstain.
+- **Now:** the docstring names each kind in `WHATS`'s order, with the file it names and where the round sights it. The
+  code is unchanged.
+- **Tests:** `tests/test_queue_custody_kinds_m115.py`, three.
+  - The docstring's list is `WHATS`, in its order.
+  - Each kind names the file the code sights (`peer_note.note_path`, `banking.paths`, `banking.abstain_path`).
+  - Every kind the round logs is in `WHATS`.
+  - The first two fail on main's head. Each of seven changes to the docstring or to `WHATS` fails a test.
 ## S306p THE RELAY LEDGER CLEAR THROUGH 2026-12-08: THIRTEEN ROWS READ BY MAIN; B1121'S OWED NOTE WRITTEN (P-885) (2026-12-02)
 
 - **`docs/RELAY_LEDGER.md`:**
