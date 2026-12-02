@@ -54,6 +54,10 @@ Reported, not judged: W_tri for j = 0, 1, 2.
 PLANTS (--plant E# runs that part alone, exits 1 if caught; --control runs each alone in turn): E1 the coframe e^1 =
 exp(+u) dx_1; E2 the sheet's spinor shift 10 in place of 5; E3 L_j = -8 I - W_6 (not positive).
 
+RUN 2 (2026-12-02). Run 1 printed E1's Lagrange identity False: sympy leaves conjugate(Derivative(f)) unsimplified for
+a real function f, so the difference did not cancel (a code fault, diagnosed after the run). Run 2 replaces conjugate(z)
+by z inside the inner product, every function there being real. Nothing else changed; the condition is as written.
+
 NOT CHECKED HERE: the model collar zero-mode jump 8 -> 4 -> 0 (not defined in the visible text); von Neumann's
 classification itself (U(d_0) of dimension d_0^2 is taken as the standard count); the census file; P-876, P-887, S01,
 Q0008; the card's referee, control and seals.
@@ -151,7 +155,8 @@ def e1(plant=None):
     P1, P2 = sp.Matrix(f[0]), sp.Matrix(f[1])
 
     def ip(A, B):
-        return (A.H * B)[0, 0]
+        # every function here is real, so conjugate(Derivative(f)) = Derivative(f); sympy leaves it unsimplified (run 1)
+        return (A.H * B)[0, 0].replace(sp.conjugate, lambda z: z)
     lhs = ip(D_flat(P1), P2) - ip(P1, D_flat(P2))
     rhs = -sp.I * sp.diff(ip(P1, s3 * P2), u) - sp.I * sp.exp(u) * (sp.diff(ip(P1, s1 * P2), x1) +
                                                                     sp.diff(ip(P1, s2 * P2), x2))
