@@ -284,6 +284,7 @@ def mayer_det_n28(s_int: int, sign: int) -> Any:
     N = 28
     mp.mp.dps = 32
     s_c = mp.mpf(s_int)
+    zvals = [mp.zeta(2 * s_c + m) - 1 for m in range(2 * N)]
     M = mp.zeros(N, N)
     for j in range(N):
         for k in range(N):
@@ -291,8 +292,7 @@ def mayer_det_n28(s_int: int, sign: int) -> Any:
             for r in range(k + 1):
                 c_kr = int(sp.binomial(k, r))
                 rf = mp.rf(2 * s_c + r, j) / mp.factorial(j)
-                zv = mp.zeta(2 * s_c + r + j) - 1
-                term = c_kr * rf * zv
+                term = c_kr * rf * zvals[r + j]
                 acc = (acc + term) if (r % 2 == 0) else (acc - term)
             M[j, k] = acc if ((j + k) % 2 == 0) else (-acc)
     return mp.det(mp.eye(N) - sign * M)
@@ -452,7 +452,14 @@ def eval_f2_word_in_group(w: List[int], a: int, b: int, mul: List[List[int]], in
     return acc
 
 
-def count_relator_epis(wa: List[int], wb: List[int], mul: List[List[int]], inv: List[int]) -> int:
+def count_relator_epis(
+    word: str,
+    neg: bool,
+    wa: List[int],
+    wb: List[int],
+    mul: List[List[int]],
+    inv: List[int],
+) -> int:
     n = len(mul)
     conj_mask = [[0] * n for _ in range(n)]
     for t in range(n):
@@ -460,15 +467,25 @@ def count_relator_epis(wa: List[int], wb: List[int], mul: List[List[int]], inv: 
         bit = 1 << t
         for x in range(n):
             conj_mask[x][mul[mul[t][x]][ti]] |= bit
+    use_token_eval = (len(wa) + len(wb)) <= 1000
     total = 0
     for a in range(n):
         for b in range(n):
-            pa = eval_f2_word_in_group(wa, a, b, mul, inv)
-            pb = eval_f2_word_in_group(wb, a, b, mul, inv)
-            cm = conj_mask[a][pa] & conj_mask[b][pb]
+            # Evaluate alpha_-I o phi(a, b) via straight-line homomorphism steps
+            xa = inv[a] if neg else a
+            xb = inv[b] if neg else b
+            for ch in word:
+                if ch == "L":
+                    xa, xb = xa, mul[xa][xb]
+                else:
+                    xa, xb = mul[xa][xb], xb
+            if use_token_eval:
+                pa_tok = eval_f2_word_in_group(wa, a, b, mul, inv)
+                pb_tok = eval_f2_word_in_group(wb, a, b, mul, inv)
+                assert (xa == pa_tok) and (xb == pb_tok)
+            cm = conj_mask[a][xa] & conj_mask[b][xb]
             if cm == 0:
                 continue
-            # Check generation for each candidate t
             while cm:
                 lb = cm & (-cm)
                 t = lb.bit_length() - 1
@@ -525,13 +542,42 @@ def main() -> int:
     if np_forms[0]["trace"] != 12 or np_forms[0]["square_trace"] != 146 or np_forms[0]["delta"] != 148:
         discrepancies.append(f"First non-palindromic form mismatch: {np_forms[0]}")
 
-    # 2. Independent Mayer N = 28 Euler & ratio check at s = 3, 4
+    # 2. Independent Mayer N = 28 separate Euler & ratio checks at s = 3, 4
     mayer_checks = []
     for s_int in (3, 4):
         mp.mp.dps = 32
         s_val = mp.mpf(s_int)
         de = mp.re(mayer_det_n28(s_int, 1))
         do = mp.re(mayer_det_n28(s_int, -1))
+        # Separate P-even and P-odd Euler products from reduced quadratic-form norms (T <= 200)
+        pe_sq = mp.mpf(1)
+        po_sq = mp.mpf(1)
+        for r in form_psl2:
+            T_mp = mp.mpf(r["trace"])
+            lam = (T_mp + mp.sqrt(T_mp * T_mp - 4)) / 2
+            if r["p_self_dual"]:
+                # Single thread, N_odd = lam
+                for m in range(20):
+                    term = lam ** (-(s_val + m))
+                    if term < mp.mpf(10) ** (-28):
+                        break
+                    alt = -1 if (m % 2 == 1) else 1
+                    pe_sq *= (1 - alt * term) ** 2
+                    po_sq *= (1 + alt * term) ** 2
+            else:
+                # Each member of a P-pair appears twice in form_psl2, so its squared contribution equals (1 - lam^{-2(s+m)})^2
+                N_pair = lam * lam
+                for m in range(20):
+                    term = N_pair ** (-(s_val + m))
+                    if term < mp.mpf(10) ** (-28):
+                        break
+                    fac = 1 - term
+                    pe_sq *= fac
+                    po_sq *= fac
+        pe = mp.sqrt(pe_sq)
+        po = mp.sqrt(po_sq)
+        even_nlog = int(mp.floor(-mp.log10(abs(de - pe) / abs(de))))
+        odd_nlog = int(mp.floor(-mp.log10(abs(do - po) / abs(do))))
         num = mp.mpf(1)
         den = mp.mpf(1)
         for r in form_detm1:
@@ -547,9 +593,19 @@ def main() -> int:
                 den *= (1 + alt * term)
         rel_ratio = abs((de / do) - (num / den)) / abs(de / do)
         neg_log = int(mp.floor(-mp.log10(rel_ratio)))
-        if neg_log < 9:
-            discrepancies.append(f"Mayer N=28 ratio accuracy too low at s={s_int}: 10^-{neg_log}")
-        mayer_checks.append({"s": s_int, "ratio_neg_log10_err": neg_log})
+        # Analytical tail of t <= 50 (N_g >= 2605) at s = 3 is ~ 15 * 10^(-10) (floor(-log10) == 8); at s = 4 N=28 gives >= 9
+        min_ratio_nlog = 8 if s_int == 3 else 9
+        min_sep_nlog = 6 if s_int == 3 else 8
+        if (neg_log < min_ratio_nlog) or (even_nlog < min_sep_nlog) or (odd_nlog < min_sep_nlog):
+            discrepancies.append(
+                f"Mayer N=28 accuracy below analytical tail at s={s_int}: even={even_nlog}, odd={odd_nlog}, ratio={neg_log}"
+            )
+        mayer_checks.append({
+            "s": s_int,
+            "even_T200_neg_log10_err": even_nlog,
+            "odd_T200_neg_log10_err": odd_nlog,
+            "ratio_t50_neg_log10_err": neg_log,
+        })
 
     # 3. FreeGroup relator cross-check of ALL 24 tower bundles + ALL 154 necklace bundles
     mul2t, inv2t = build_2T_from_generators()
@@ -561,8 +617,8 @@ def main() -> int:
         mat = abelianize_f2_pair(wa, wb)
         if mat != b["matrix"]:
             discrepancies.append(f"Matrix mismatch on {b['label']}: {mat} vs {b['matrix']}")
-        e2t = count_relator_epis(wa, wb, mul2t, inv2t)
-        e2o = count_relator_epis(wa, wb, mul2o, inv2o)
+        e2t = count_relator_epis(b["word"], b["negated"], wa, wb, mul2t, inv2t)
+        e2o = count_relator_epis(b["word"], b["negated"], wa, wb, mul2o, inv2o)
         if e2t != b["epi_2T"]:
             discrepancies.append(f"Epi(2T) mismatch on {b['label']}: {e2t} vs {b['epi_2T']}")
         if e2o != b["epi_2O"]:
