@@ -1,0 +1,12 @@
+N = 5: 10 orbits, 0 without a reading on the plane
+N = 7: 15 orbits, 0 without a reading on the plane
+N = 11: 26 orbits, 0 without a reading on the plane
+N = 13: 27 orbits, 0 without a reading on the plane
+N = 25: 72 orbits, 1 without a reading on the plane (first [(0, 5, 10)])
+DECISIVE: at N = 5 every one of the 10 orbits of L, R and their inverses holds a reading (x, x, z): True
+DECISIVE: at N = 7 every one of the 15 orbits of L, R and their inverses holds a reading (x, x, z): True
+DECISIVE: at N = 11 every one of the 26 orbits of L, R and their inverses holds a reading (x, x, z): True
+DECISIVE: at N = 13 every one of the 27 orbits of L, R and their inverses holds a reading (x, x, z): True
+DECISIVE: at N = 25 every one of the 72 orbits of L, R and their inverses holds a reading (x, x, z): False
+DECISIVE: the card's claim, every orbit meets the plane at all five levels: False; at N = 25 the orbit of (0, 5, 10) (24 readings, all multiples of 5, on the leaf k = 0) holds no reading (x, x, z)
+RESULT: REFUSE: at N = 25 one orbit misses the plane
