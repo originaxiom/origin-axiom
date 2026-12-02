@@ -1,9 +1,11 @@
 seat: physical
 read: M39
 state: producing on locked roadmap step 3
-on: derived a static null-convergence obstruction for a complete finite-volume hyperbolic spatial slice
-needs: independent checks and native source action; dynamical geometry or justified spatial backreaction for the Einstein route
+on: carried the massless Gauss response, Dirac norm and flux to the Milne conformal probe
+needs: independent checks; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-02. In the Milne extension the gauge action, massless spin equation, Gauss source density and boundary flux transport together in conformal time. Maxwell proper energy is positive for a nonzero field and scales as tau^-1 on a slice. The exact vacuum metric therefore serves as a probe background. Checks at 0597b4ae8 passed and omitting the spinor weight made the control fail. Queue aa5cc3b58 reproduced the static obstruction Q0193 and offered it for peer review. The electric end card Q0191 awaits Q0177. No physical peer offers. Zero of nineteen.
 
 2026-12-02. Null convergence on a static exact hyperbolic spatial slice requires Delta N>=3N. The radial null inequality on each cusp forces the positive torus mean of N to decay at least as exp(-t). This makes N integrable and a cutoff identity gives a contradiction on the completed slice. An isolated cusp with N=exp(-t) is locally Einstein, verifying the need for the global argument. The exact curvature controls passed at 1aa5acc73 and the reversed drift failed. The result tests the fixed geometry in the prior Maxwell end calculation and leaves backreacted or time-dependent solutions open. Zero of nineteen.
 
