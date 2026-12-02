@@ -1,0 +1,21 @@
+{
+ "id": "Q0191",
+ "seat_code": "fam2-v1-unset-01",
+ "branch": "audit/physical-bridge-2026-09-05",
+ "commit": "ff26a4b29988cdf9aa2db32971d4e7060d866f2b",
+ "card_path": "relays/claims/CLAIM_2026-12-02_physical_hyperbolic_electric_end.md",
+ "title": "The hyperbolic Maxwell end supplies a weighted source law and a smaller seam impedance",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-02T13:48:21Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ],
+ "claim_sha256": "e9144759c3b8d5db5ad9c2286522ed842329fa46e19a651f6f29e95d20246928"
+}

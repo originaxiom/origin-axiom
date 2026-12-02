@@ -1,0 +1,101 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "hyperbolic",
+   "impedance",
+   "maxwell",
+   "smaller",
+   "source",
+   "supplies"
+  ],
+  "words_left_out": [
+   "weighted"
+  ]
+ },
+ "producer_sweep": "Q0180 uses a product cylinder. Q0177 derives the hyperbolic spinor equation. The C109 cold read identifies a modified-Bessel correction to the cylinder impedance but does not give the electric flux or distributed forcing law. Q0188 checks the distributed source on the cylinder.",
+ "topic": {
+  "regex": "P\\-887|hyperbolic|impedance|maxwell|smaller|source|supplies",
+  "verdict": "VERDICT topic-sweep /P\\-887|hyperbolic|impedance|maxwell|smaller|source|supplies/: 229 of 1766 arcs on main match (NEGATIVE 32, OPEN 23, PROVED 172, RETRACTED 2); 120 register rows match (DECLINED 3, DONE 54, QUEUED 63)",
+  "matches": [
+   "B1724",
+   "B1839",
+   "B1868",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1951",
+   "B1952",
+   "B1959",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B884",
+   "B909",
+   "B945",
+   "B949",
+   "B950",
+   "B955",
+   "B956",
+   "B958",
+   "B961",
+   "B962",
+   "B963",
+   "B964",
+   "B965",
+   "B967",
+   "B968",
+   "B969",
+   "B978",
+   "B981",
+   "B982",
+   "B987",
+   "B990",
+   "B993",
+   "P-720",
+   "P-776",
+   "P-810",
+   "P-812",
+   "P-823",
+   "P-824",
+   "P-844",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-849",
+   "P-851",
+   "P-863",
+   "P-865",
+   "P-866",
+   "P-868",
+   "P-871",
+   "P-872",
+   "P-875",
+   "P-876",
+   "P-879",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "C5 CLOSED NEGATIVE (harvest of the audit seat's B8115 reading + the banking seat's independent source verification, arXiv:1905.13610: coefficients Z/nZ finite cyclic, compact-support cohomology for re",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [
+  "Q0177"
+ ],
+ "premises_refiled": [],
+ "firewall": []
+}

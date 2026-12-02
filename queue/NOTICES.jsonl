@@ -1666,3 +1666,10 @@
 {"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0189", "text": "Q0189 RETURNED_AT_INTAKE (rerun)"}
 {"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0190", "text": "Q0190 REPRODUCED (deciding: True)"}
 {"at": "2026-12-02T13:20:21Z", "branch": null, "card": "Q0190", "text": "Q0190 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-12-02T13:48:21Z", "branch": null, "card": "Q0191", "text": "Q0191: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-02_physical_hyperbolic_electric_end.md (found on its branch)"}
+{"at": "2026-12-02T13:48:21Z", "branch": null, "card": "Q0192", "text": "Q0192: origin/sm/banking relays/claims/CLAIM_2026-12-02_frame_c_joint_covariance_refiled_pinned_2.md (found on its branch; refiles Q0189)"}
+{"at": "2026-12-02T13:48:21Z", "branch": null, "card": "Q0189", "text": "Q0189 is refiled by Q0192, and is not taken further"}
+{"at": "2026-12-02T13:48:21Z", "branch": null, "card": "Q0191", "text": "Q0191 waits on Q0177 (D6)"}
+{"at": "2026-12-02T13:48:21Z", "branch": null, "card": "Q0192", "text": "Q0192 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T13:48:21Z", "branch": null, "card": "Q0192", "text": "Q0192 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-02T13:48:21Z", "branch": null, "card": "Q0187", "text": "Q0187 at banking: both seals first sighted by 2026-12-02T13:48:21Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
