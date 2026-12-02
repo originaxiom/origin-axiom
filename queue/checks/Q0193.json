@@ -1,0 +1,122 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "cannot",
+   "complete",
+   "convergence",
+   "finite-volume",
+   "hyperbolic",
+   "lapse"
+  ],
+  "words_left_out": [
+   "positive",
+   "slice",
+   "static",
+   "sustain"
+  ]
+ },
+ "producer_sweep": "Q0159 checks an unwarped time product in vacuum and warps depending on time. This result allows arbitrary spatial static lapse and nonvacuum matter satisfying null convergence. The coordinate check verifies the two local curvature identities and the local cusp control. The global integrability and cutoff argument are above.",
+ "topic": {
+  "regex": "P\\-887|cannot|complete|convergence|finite\\-volume|hyperbolic|lapse",
+  "verdict": "VERDICT topic-sweep /P\\-887|cannot|complete|convergence|finite\\-volume|hyperbolic|lapse/: 394 of 1766 arcs on main match (NEGATIVE 76, OPEN 37, PROVED 278, RETRACTED 3); 155 register rows match (DECLINED 2, DONE 79, QUEUED 74)",
+  "matches": [
+   "B1724",
+   "B1868",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1951",
+   "B1959",
+   "B500",
+   "B862",
+   "B869",
+   "B949",
+   "B96",
+   "B962",
+   "B968",
+   "B969",
+   "B971",
+   "B973",
+   "B975",
+   "B976",
+   "B978",
+   "B979",
+   "B981",
+   "B982",
+   "B984",
+   "B986",
+   "B988",
+   "B990",
+   "B991",
+   "B992",
+   "B993",
+   "B994",
+   "B997",
+   "P-720",
+   "P-776",
+   "P-814",
+   "P-817",
+   "P-823",
+   "P-825",
+   "P-831",
+   "P-835",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-849",
+   "P-856",
+   "P-863",
+   "P-865",
+   "P-868",
+   "P-870",
+   "P-871",
+   "P-872",
+   "P-873",
+   "P-874",
+   "P-881"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE MODULI CROSSING (the fourth sealed crossing; sealed 64414dbf pre-execution, owner-worded; the kind-correct coupling-to-moduli pairing, never before contacted; executed same-day against NuFIT 6.1 v",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "4c9d55a898d41f6003a86d2a63109fa158080da1",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.2,
+  "output_sha256": "ae87105f3aad9083",
+  "decisive": {
+   "lines": 2,
+   "sha256": "ae87105f3aad9083"
+  },
+  "control_exit": 1
+ }
+}
