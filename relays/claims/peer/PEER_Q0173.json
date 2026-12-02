@@ -1,0 +1,27 @@
+{
+ "card": "Q0173",
+ "card_commit": "c7c79fb590d27b92b8aa3aad32b08fac5c61da21",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0173/q0173_check.py",
+  "sha256": "9674e0bf5873c240",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "sympy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0173/q0173_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0173/q0173_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "9be609058ebfe82b"
+ },
+ "note": "Sealed verdict False on this seat's side, on G2's last clause, through its own misreading: it read the card's bracketed lists ([3, 12, 21] on O_27 to [3, 246, 489] on O_729) as ball sizes around Fix(C) (here [3, 12, 30] at every level). The card defines them (line 10) as Fix(C)'s t = 3 + m 3^(k-1), which G1 checks (PEER_Q0154's H0 printed the same lists). Otherwise the card holds where checked, in this seat's code. G1: PEER_Q0154's H0 to H5 hold again (H3's chiral rows hold in the map reading alone, which the card now states). G2: <L, R> on O_27 has order 216, its pair orbit 216 pairs; L^12 = R^12 = (LR)^3 = (RL)^3 = id. G3: K_27 = <g_1, g_2> on O_243 has order 27, abelian, element orders 1, 3, 9 (Z/9 x Z/3), normalised by L, R, C and sigma, free with 216 orbits; on Q_216, Fix(C) is the classes of (3, 3, 3), (3, 30, 219), (3, 57, 192), at indices 0, 13, 24. G4: on Q_216 the largest distance from Fix(C) is 8; the Neumann bound holds at all 215 pairs; Sigma_DN(6I - W_6) is a symmetric circulant (row_0 177497/111642, -177497/223284 twice; masked on the card, reported) and Sigma_DN(6I - Y_1) an asymmetric circulant with vorticity 1093042274919803276/11143813408942530379, whose two integers stand in the card's own search line and agree (noticed post hoc, outside the condition). Known before: K_27 itself (this seat's PEER_Q0092, V4: order 27, normal, free, 216 orbits), so Q_216's classes; PEER_Q0154; the towers and |G_5| = 52488; new here: Z/9 x Z/3, normality under C and sigma, C's fixed classes, the diameter, the Neumann bound and the Schur rows on Q_216; not blind (W-L1). The G2 plant's catch is trivial. Not checked: the deck group's commutators generating K_27, Sigma_eff and the tunnelling asymmetry, the all-N symbolic claims beyond N = 6, the 85-digit scramblings, O_243's and O_729's Schur complements, the card's countercheck.",
+ "covers": [
+  1,
+  3
+ ]
+}
