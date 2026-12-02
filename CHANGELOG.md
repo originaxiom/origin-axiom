@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p M124 LANDED (THE HAND-DRAWN PLATES AS SPECS); SM3'S BANKING LANE WATCHED (P-885, P-887) (2026-12-02)
+
+- **M124 (the builder's patch, applied):** four plates drawn by the module from committed outputs: the weave's frontier
+  share, the weave's gap, the halving by modulus, and the heard ledger by wall reading. With the Markoff plate, five.
+  Its tests fail on the head before it, and `plate.py --check` passes.
+- **scripts/checks/harvest_debt.py, docs/HARVEST_LEDGER.md:** sm3/banking, opened at M114, was outside the harvest gate.
+  The builder's run found `test_b1426_every_lane_is_watched` failing on main's head. sm3's lane is now registered and
+  pinned at its head (bc69623c1); its banking files are the runner's, not harvest items. The gate is green and the test
+  passes.
+
 ## S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)
 
 - **Four specs,** drawn by `scripts/figures/plate.py` into the manifest that the author's panel and the phone gallery

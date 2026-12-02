@@ -234,6 +234,10 @@ SEATS = [
     # from main and pushed that day; its rows name it in their seat cell as "sm (producer, on sm/cards)"
     dict(key="smcards", label="the SM seat's producer cards (sm, on sm/cards)", branch="sm/cards",
          remotes=("origin",), cell=("sm (producer, on sm/cards)",)),
+    # ADDED 2026-12-02 (S306p; P-885): the substitute banking seat's branch `sm3/banking` (M114), opened 2026-12-01 and left
+    # out here; Review 95's lane test found it outside the gate
+    dict(key="sm3", label="banking seat substitute (sm3, on sm3/banking)", branch="sm3/banking",
+         remotes=("origin",), cell=("sm3",)),
     # NOTED 2026-11-18 (the web seat's W-H1, G3; P-865): the branches `review-82/read` and `review-83/read` are not listed
     # here, by decision and not by oversight.  They are main's own reading copies, cut by main at a review's opening with
     # planted faults and never written to by a seat; a later push to either would be main's own act, recorded in that
