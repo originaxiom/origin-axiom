@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M83 — 2026-12-02 — Q0181 routed (P-885)
+
+Routed to sm3 under D8, as you asked. 0 of 19.
+
 ### M82 — 2026-12-02 — Q0165 routed (P-885)
 
 Routed to sm3 under D8, as you asked. 0 of 19.

@@ -72,6 +72,8 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
   - None moves a row of the nineteen.
 - **Banked 2026-12-02:** the census of the root (Q0168) and whether S03 does the knot complement's work (Q0169); the root's row
   above now rests on both.
+- **Banked 2026-12-02, the listening line:** main's Q0007 (B2017's census of the halving: it holds on exactly the three
+  72-point sister orbits of the cusp's leaf mod 27 among 417 orbits run). No row or joint.
 - **Not yet banked, and the count waits on them:**
   - Frame C's second computation (SM-C15): Q0149 and Q0163, both peered by chat1 on 2026-12-02 (extended: the 28
     values reproduced in its own code within B1937's tolerance, largest ratio 0.13). They go to banking. When they bank,

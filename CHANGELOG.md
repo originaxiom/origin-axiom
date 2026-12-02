@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p MAIN'S Q0007 BANKED; Q0181 (THE DEPTH) ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
+
+- **The queue:** main's Q0007, B2017's census of the halving, is VERIFIED (ACCEPT and ACCEPT). It is in the count's banked
+  list, with no row or joint; Q0017 and Q0104, which wait on it, are free to move.
+- **`queue/ROUTES.json`:** Q0181, agy-002's audit of the depth C10, routed to sm3 under D8 (B1788, B1919, V1's W57), the
+  route checked against the runner's refusals. sm3 told (M13; twenty-seven cards owed), sm told (M83).
+
 ## S306p Q0165 (STEP 5) ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)
 
 - **`queue/ROUTES.json`:** Q0165, frame C's end and weight joints, routed to sm3 under D8 (B1919's channel weight), the

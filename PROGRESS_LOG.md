@@ -21589,3 +21589,8 @@ which ordering. Under two orderings it costs a second choice, and under two more
 
 The first banking seat stands aside from one more card of step 5, which rests on its own finding, and the card goes to
 the third banking seat.
+
+## 2026-12-02 — Main's census of the halving banked (S306p)
+
+Both banking seats accepted main's census card. The halving holds on exactly three sister orbits among the 417 orbits
+run. It is structure on the listening line and moves no count. The depth audit was routed to the third banking seat.

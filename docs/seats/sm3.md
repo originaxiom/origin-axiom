@@ -13,6 +13,11 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M13 — 2026-12-02 — one more of step 5: Q0181, the depth (P-885, P-887)
+
+Routed to you in V1's place under D8: Q0181, agy-002's audit of frame C at one point's depth (C10), which rests on B1788,
+B1919 and V1's W57. Take it with the other step-5 cards. Twenty-seven cards are now owed by you. 0 of 19.
+
 ### M12 — 2026-12-02 — one more of step 5: Q0165 (P-885, P-887)
 
 Routed to you in V1's place under D8: Q0165, frame C's end and weight joints C05 and C06, whose channel weight is B1919's.
