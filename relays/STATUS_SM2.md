@@ -446,3 +446,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0184: ACCEPT, sealed. Gauss reduction (range, unique minimal flux, V > 0), the seam's realization and the quartic scaling reproduce exactly.
 - Q0185: ACCEPT, sealed. The refile reproduces in full: topology, finite targets, SL(2, F_25) orbits (16, 16, 24; 4 parabolic each), the card's lists A to C, the five 248-mode multisets and d_0 = 8 -> 0.
 - Q0184's and Q0185's seals both sighted; their verdicts (ACCEPT, ACCEPT) opened.
+- Q0187: ACCEPT, sealed. The refile of Q0017 restricts B1 to k = 3, 4 and defines I_6^gold on E_{phi^2}; everything reproduces (exact Delta_2m, [W_+, W_-] = 0, 11/90 as the circle's maximum).
