@@ -83,6 +83,8 @@ e^(-2L) + O(e^(-4L)) (the horoball's first-order wobble and the 1/z term integra
 ell = 2 gap divided by about e^(2 pi): near 1.06e-6 if the ell = 2 gap is 5.6965e-4, not 4.4399e-7. E6a may hold, E6b
 should fail, unless this seat misreads the quantity. E7 holds (N_s is a modular scalar attached to each channel).
 
+RUN 2. Run 1 (outputs q0165_run1_*) printed E1 to E6 and stopped in E7 at a conversion error (mpf of a Fraction, in the ends L_ell). Run 2 changes that one expression and nothing else; the condition above is unchanged.
+
 PLANTS (--control: all at once; --plant E#: one alone; exit 1 if caught): E1 c = 1/100 at tau = i; E2 L_2 read from
 rho + pi in place of pi - rho; E3 the S image's end shifted by -ln|tau_a|; E4 the corner ratios taken from L~_2; E5
 K_s built with beta + 1/5; E6 the Theorem 90 term with exp(-L) in place of exp(-2 L); E7 the end not shifted under S.
@@ -619,7 +621,7 @@ def main():
     lnt = mpm.log(abs(t0)) * (0 if "E7" in PLANT else 1)
     L0 = mpm.mpf(5) / 2
     worst7, finite, base = mpm.mpf(0), True, {}
-    cases = [("ell", e, L0 + 2 * mpm.pi * (1 / mpm.mpf(e) - mpm.mpf(1) / 2), mpm.mpf(1) / 2)
+    cases = [("ell", e, L0 + 2 * mpm.pi * (mpm.mpf(e.denominator) / e.numerator - mpm.mpf(1) / 2), mpm.mpf(1) / 2)
              for e in (Fr(1, 2), Fr(1), Fr(2), Fr(3))]
     cases += [("gamma", g, L0, mpm.mpf(g.numerator) / g.denominator) for g in (Fr(0), Fr(1))]
     for kind, v, L, g in cases:
