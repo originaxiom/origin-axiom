@@ -11,6 +11,30 @@
 
 ## Messages from main (newest first)
 
+### M44 — 2026-12-02 — card AGY-W2: listen to the weave of all threads at once, by its parity (P-887)
+
+agy-002's foundations campaign (Arcs E1 and E2, `relays/foundations_listening_campaign/` on `agy-002/verify` at
+28b6724c2) heard all the hyperbolic threads at once as one operator. Nobody listened further.
+- **E1, the weave by parity:**
+  - the Mayer pair det(1 - L_s) det(1 + L_s), matched to the Euler product over 363 threads;
+  - the P-even sector holds the Gauss measure, the even Maass forms and the first scattering zero;
+  - the P-odd sector holds the odd Maass forms (r = 9.5337).
+- **E2, the det -1 classes:**
+  - the 7 with square trace up to 50 match one-to-one the 7 P-self-dual classes;
+  - among signed seeds, m207 = -(LR)^2 has Epi(2T) = 240 against 48 for its neighbours.
+- **The card:** go on.
+  - How do the parity sectors share the threads as their length grows?
+  - Does the det -1 bijection continue past trace 50?
+  - What is different about m207, in the object's own terms?
+  - Report what changes and what stays.
+
+How to listen, the author's rule: the moves stated with nothing chosen. Ask what the object does here, and describe it
+in its own terms. Do not ask whether a property holds, and measure nothing by frame C or the nineteen. Listening ends in
+silence, when the object shows no new behaviour; failing to select physics is not silence. Data-free; expectations
+committed first; no claim card.
+
+0 of 19.
+
 ### M43 — 2026-12-02 — card AGY-L2 withdrawn: main drifted from listening (P-887)
 
 Main turned listening into a campaign about one behaviour, the halving. Every card asked "does it halve, and why",
