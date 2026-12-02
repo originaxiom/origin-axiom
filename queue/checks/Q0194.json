@@ -1,0 +1,127 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "carries",
+   "conformal",
+   "extension",
+   "massless",
+   "milne",
+   "response"
+  ],
+  "words_left_out": []
+ },
+ "producer_sweep": "Q0159 supplies the four-dimensional Ricci-flat cone. The static hyperbolic gravity card addresses exact stationary geometry. Q0180 uses a prescribed static end and Q0184 eliminates Gauss in its seam model. They do not transport the massless source, flux and proper energy into the expanding geometry.",
+ "topic": {
+  "regex": "P\\-887|carries|conformal|extension|massless|milne|response",
+  "verdict": "VERDICT topic-sweep /P\\-887|carries|conformal|extension|massless|milne|response/: 264 of 1766 arcs on main match (NEGATIVE 51, OPEN 22, PROVED 191); 182 register rows match (DECLINED 5, DONE 94, LEAD 3, QUEUED 80)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1724",
+   "B1868",
+   "B1918",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1952",
+   "B1962",
+   "B1982",
+   "B3",
+   "B500",
+   "B884",
+   "B942",
+   "B946",
+   "B947",
+   "B948",
+   "B949",
+   "B951",
+   "B962",
+   "B964",
+   "B965",
+   "B966",
+   "B968",
+   "B969",
+   "B970",
+   "B971",
+   "B972",
+   "B973",
+   "B974",
+   "B975",
+   "B978",
+   "B979",
+   "B98",
+   "B986",
+   "B987",
+   "B992",
+   "B995",
+   "B998",
+   "P-720",
+   "P-776",
+   "P-842",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-849",
+   "P-851",
+   "P-854",
+   "P-860",
+   "P-861",
+   "P-863",
+   "P-866",
+   "P-869",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-876",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-887"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE DIRECTION IS THE MASS MATRIX (sealed 0bbbb6cab; PROVED -- every cell holds as sealed): in the unitary frame (R/|R|, conj(R)/|R|, n) fixed by tau, a Higgs in M couples by Y(a) = 0 on R and the comp",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "e2b7ebd59197e9c44478d03bb39cb656bd7937a3",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.1,
+  "output_sha256": "df5cf2983378078b",
+  "decisive": {
+   "lines": 2,
+   "sha256": "df5cf2983378078b"
+  },
+  "control_exit": 1
+ }
+}

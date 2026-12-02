@@ -187,17 +187,13 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the seat's own run: the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"
-    ],
-    "commit": "c0345912bd9fdc18637bdbe4b863859c2035168e",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "5069fc1ae1961a8c5b8085cc3b03ce9f9ab82e0b",
     "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
@@ -208,7 +204,7 @@
      "python-flint": "0.9.0"
     },
     "pins_differ": [],
-    "seconds": 128.4,
+    "seconds": 160.7,
     "output_sha256": "1dce5cbd094c7cef",
     "decisive": {
      "lines": 8,
@@ -222,8 +218,18 @@
     "5c6fa9a411fbd950d96b75ad57674b518b604016",
     "2026-12-02T13:48:21Z",
     "sandbox",
-    null
-   ]
+    "c4d75ceb59428f2c516e1b717d84ff0e9aed50e0"
+   ],
+   "corrected": {
+    "commit": "5069fc1ae1961a8c5b8085cc3b03ce9f9ab82e0b",
+    "script": {
+     "path": "relays/claims/banking/q0187_own.py",
+     "sha256": "cce5ea10af888db7",
+     "run_as": "python3 relays/claims/banking/q0187_own.py",
+     "control": "python3 relays/claims/banking/q0187_own.py --control"
+    },
+    "reason": "the sealed script's control exited 1 through a traceback: with the Legendre signs dropped, E_{phi^2}'s basis is not built, its projection is the zero vector, and I_4/I_6 divided by zero. The new script returns no shape (NaN) for a zero vector, so the control's checks fail and it exits 1 with no traceback. The decisive run is unchanged: 8 lines with hash 825d199b17e837b9, as sealed; the verdict and its word stand as sealed"
+   }
   },
   "V2": {
    "ok": true,

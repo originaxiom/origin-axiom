@@ -1677,3 +1677,9 @@
 {"at": "2026-12-02T13:54:37Z", "branch": null, "card": "Q0193", "text": "Q0193 REPRODUCED (deciding: True)"}
 {"at": "2026-12-02T13:54:37Z", "branch": null, "card": "Q0193", "text": "Q0193 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
 {"at": "2026-12-02T13:58:26Z", "branch": null, "card": "Q0187", "text": "Q0187 at banking: V1: the seat's own run: the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"}
+{"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0194", "text": "Q0194: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-02_physical_milne_probe.md (found on its branch)"}
+{"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0194", "text": "Q0194 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0194", "text": "Q0194 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0187", "text": "Q0187 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0187", "text": "Q0187 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0187", "text": "Q0187: by the author's rule the round returns it from 2026-12-02T20:33:56Z, 6 hours after its split, unless main settles it first"}
