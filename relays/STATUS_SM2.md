@@ -452,3 +452,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0193: ACCEPT, sealed. The static-lapse Ricci identities, Delta N >= 3N, the cusp radial form, the cutoff Laplacian and the N = e^-t control hold exactly; the L^1 and cutoff argument checks.
 - Q0193's seals both sighted; its verdict (ACCEPT) opened.
 - Q0194: ACCEPT, sealed. Milne = e^(2 eta) g_0 and Ricci-flat, Maxwell conformal, D_g(a^-3/2 psi) = a^-5/2 D_g0 psi with the (3/2)(a'/a) term, the weights and the a^-1 energy reproduce.
+- Q0194's seals both sighted; its verdict (ACCEPT) opened.

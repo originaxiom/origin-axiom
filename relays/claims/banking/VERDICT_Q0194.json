@@ -1,0 +1,21 @@
+{
+  "card": "Q0194",
+  "card_commit": "e2b7ebd59197e9c44478d03bb39cb656bd7937a3",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every claim reproduces exactly from the card's definitions (sympy). - The Milne metric -dtau^2 + tau^2 h equals e^(2 eta)(-d eta^2 + h) with tau = e^eta, and its full 4D Ricci tensor is zero for h hyperbolic (upper half-space). - The 4D Maxwell density sqrt|g| g^.. g^.. is unchanged under g = a^2 g_0. - Dirac: - the spin connection is solved from Cartan's equations for the frames a(dt, dx/z, dy/z, dz/z); - Clifford gammas are built for diag(-1, 1, 1, 1); - D_g(a^-3/2 psi) = a^-5/2 D_g0 psi holds for a generic 4-spinor psi(eta, x, y, z) and a generic a(eta); - the extra connection term is exactly (3/2)(a'/a) a^-1 gamma^0. - The weights: - sqrt|g| J^eta, the Dirac norm and the unit-normal flux are unchanged (a^0); - orthonormal F goes as a^-2, the energy density as a^-4, and the proper energy as a^-1; - a nonzero field has T_00 > 0 on the Ricci-flat Milne metric, so it cannot solve vacuum Einstein there. - The time extension, the massless action and the marked transport are the card's supplied hypotheses. - Control: the spinor transported with a^-1, the spin weight omitted. The Dirac covariance fails, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0194_milne.py",
+    "sha256": "bf906f3de11c70eb",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0194_milne.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0194_milne.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "dad05c12763ad617"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
