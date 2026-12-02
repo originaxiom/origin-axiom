@@ -32,6 +32,11 @@ patches.
 5. **The seats' data format:** one documented JSON form a seat attaches to a listening report, so the generator draws
    it and no seat styles its own.
 
+[ADDED 2026-12-02, main: the plates have two views. The author's private panel (local, outside the repository,
+served at his desk) gets a Plates view that main wires. A private gallery page reaches his phone; main publishes it at
+landings. So the module writes plates (SVG), their data and a small manifest into the repository, and stops there.
+Neither view is the builder's to build.]
+
 Each patch's test fails on head. The first plates main draws by hand today (the Markoff tower's two sectors, the weave's
 frontier wave, the halving up the tower) are the cases your generator must reproduce from their data.
 
