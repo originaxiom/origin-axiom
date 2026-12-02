@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1720 |
-| … PROVED | 1213 |
+| arcs with a verdict file | 1721 |
+| … PROVED | 1214 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2024 | PROVED | “REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM…” |
 | B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
 | B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
 | B2021 | PROVED | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under eve…” |
@@ -42,7 +43,6 @@
 | B2015 | PROVED | “LISTENING 29, THE SIX-MOVE RATE LAW, THE FREEZE AND THE FULL SPECTRUM AT MOD 729 (PROVED for its checks; data-free): on the largest orbit over the common point the six-move sum's largest eigenvalue below 6 is exactly 2…” |
 | B2014 | PROVED | “LISTENING 28, THE SEATS' CLAIMS FOR EVERY RUNG CHECKED ON MAIN (PROVED for its checks; data-free): the six moves are two walks, W+ = L + X + R^-1 (the orbit of L under omega's exchange) and W- = R + L^-1 + X^-1, which c…” |
 | B2013 | PROVED | “REVIEW 87 ENTERED (PROVED, a process arc): three cold readers caught seven of the eight plants (the miss again a number inside a dated note, uncheckable from the reader's folder) and found real faults in all ten arcs re…” |
-| B2012 | PROVED | “LISTENING 27, THE BLIND RE-LISTEN COMPARED WITH THE RECORD (PROVED for its checks; data-free): of a blind listener's twenty observations four were on the record (B1989's five finite orbits found again independently), si…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p REVIEW 94 ENTERED (B2024; P-885, P-886, P-887) (2026-12-02)”
 - “S306p THE BANKING SEATS TOLD THE ABSTENTION FILE'S FORM (P-885) (2026-12-02)”
 - “S306p AN ABSTENTION ROUTES ITSELF TO THE SUBSTITUTE (the framework's thin path; P-885; main's M114) (2026-12-02)”
 - “S306p THE COUNT'S "BY EFFECT FIELD" SECTION RESTORED (P-887) (2026-12-02)”
@@ -60,11 +61,10 @@
 - “S306p STEP 3'S SCHUR COMPLEMENT BANKED (Q0173), IN THE COUNT; CHAT1'S TWO DECLINES NOTED (P-885, P-887) (2026-12-02)”
 - “S306p M114 TO THE BUILDER: AN ABSTENTION ROUTES ITSELF (P-885) (2026-12-02)”
 - “S306p Q0172 AND Q0179 ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)”
-- “S306p MAIN'S Q0007 BANKED; Q0181 (THE DEPTH) ROUTED TO SM3 AT V1'S WORD (P-885, P-887) (2026-12-02)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-01, S306p: REVIEW 93 ENTERED (B2023, PROVED, a process arc)).** Opened at the 26th merge since Review 92's anchor, before the gate. Three cold readers of the framework's landings M103 to M108, main's six settlements, the census frozen on main, the routes and the count's draft caught eight of nine plants. The missed plant shows the refile-offer test passing with the fault it was written for (M111 to the builder, R93-1). The count's stale root cell and B533's "all five" are corrected, and R90-3 is resolved. Anchor `d10e0bd11`. 0 of 19.”
+“LATEST (2026-12-02, S306p: REVIEW 94 ENTERED (B2024, PROVED, a process arc)).** Opened at the 29th merge since Review 93's anchor, before the gate. Three cold readers of the framework's landings M110 to M114, the relay ledger's settlements, the routes, the count's draft and main's messages caught nine of nine plants. Corrected: the SM ledger's stale "no value committed", step 6's co-signed floor missing from the count, and a banked relay still listed as open. M115 to the builder. Anchor `21df78ab3`. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

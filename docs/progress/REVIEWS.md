@@ -9652,12 +9652,12 @@ ledger are not read.
 - 62 gates, each named by a test.
 
 ### Action items (Review 93)
-- [>] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C) [carried at Review 92, 2026-12-01: the trial's ledger has not opened] [carried at Review 93, 2026-12-01: the trial's ledger has not opened; its second carry]
-- [ ] R93-1: the builder's batch from Review 93 (M111): an offers test with a card holding both its own offer and a path-keyed offer at the same branch and path, naming another peer, which fails when the path-keyed offer is read first; confirmed failing with the fault before it is mended (owner: the builder, then cc to land; source: B2023, plant A2's miss)
+- [x] R91-3: P-882's note for B2015 (the rate exact at 625) set beside B2011's corrected note (625 modulo three primes) when the trial's plant ledger opens (owner: cc; source: B2021, reader C) [carried at Review 92, 2026-12-01: the trial's ledger has not opened] [carried at Review 93, 2026-12-01: the trial's ledger has not opened; its second carry] [moved whole to P-882 at Review 94, 2026-12-02: its third carry; it waits on the trial's plant ledger opening, an event, not work (B2024)]
+- [x] R93-1: the builder's batch from Review 93 (M111): an offers test with a card holding both its own offer and a path-keyed offer at the same branch and path, naming another peer, which fails when the path-keyed offer is read first; confirmed failing with the fault before it is mended (owner: the builder, then cc to land; source: B2023, plant A2's miss) [met at 798dc26a4, 2026-12-02: the new case fails with the reversed line and passes with M108's]
 
 **anchor-commit: `d10e0bd11`**
 
-## Review 94 (opened 2026-12-02)
+## Review 94 (entered 2026-12-02; B2024)
 
 - **held head:** `21df78ab3`
 - **plants, SHA-256:** `ddfb8fe10ff4a855e3fa6c25a0fc99406094f576b77c348cac10ea65de3828e6`
@@ -9679,4 +9679,27 @@ Three cold readers read a git-archive copy of the held head in three folders, wi
 and the scoreboard check changed in the window, with their tests; B, the routes, the offers, the banking seats, the relay
 ledger and B1932's edge-point evidence; C, main's prose: the count's draft with the cards it cites, B2023, B533's
 correction, the SM ledger's note and main's messages. The trial's arcs and the plant ledger are not read.
+
+## In one minute
+- **Before the gate:** opened at the 29th merge since Review 93's anchor `d10e0bd11`.
+- **The readers:** three sessions of main's own model family that wrote none of it read a git-archive copy of
+  `21df78ab3`, cut into three folders, with nine planted faults, all checked before any was written. **Nine of nine were
+  caught**, and no clean part was reported as planted.
+- **Main's own, corrected:**
+  - the SM ledger's "no value committed", carried into main's own note of the day;
+  - step 6's co-signed floor, missing from the count;
+  - a banked relay still listed as open.
+- **To the builder (M115):** a docstring of `custody.py` behind its code (R94-1).
+- **The loop:** R93-1 met; R91-3 moved whole to P-882 at its third carry, since it waits on an event.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window d10e0bd11 to the opening's 52291a101, 30 commits on the first-parent line;
+- 1 arc with a verdict (B2023), the seeded sample;
+- 0 seals in the window; provenance 1,232 lines, 0 hits; LAW_MAP +0 rows; no new unglossed word pair;
+- 62 gates, each named by a test.
+
+### Action items (Review 94)
+- [ ] R94-1: the builder's M115: `scripts/queue/custody.py`'s opening docstring names every kind `WHATS` admits (owner: the builder, then cc to land; source: B2024, reader A)
+
+**anchor-commit: `21df78ab3`**
 

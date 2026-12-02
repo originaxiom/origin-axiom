@@ -1,0 +1,69 @@
+{
+ "review": 94,
+ "held_head": "21df78ab3",
+ "plants": [
+  {
+   "plant": "A1",
+   "file": "A/scripts/queue/effects.py",
+   "old": "\"banked\": {w: row[\"banked\"][w] for w in COLUMNS if row[\"banked\"][w]},",
+   "new": "\"banked\": {w: row[\"effects\"][w] for w in COLUMNS if row[\"effects\"][w]},",
+   "fault": "the effects file's per-seat banked counts copy every effect, banked or not"
+  },
+  {
+   "plant": "A2",
+   "file": "A/scripts/queue/rerun.py",
+   "old": "for l in lines[:LINES_CAP]]",
+   "new": "for l in lines[:LINE_CAP]]",
+   "fault": "the kept lines are capped at the per-line cap (400) instead of the line-count cap (200)"
+  },
+  {
+   "plant": "A3",
+   "file": "A/scripts/queue/banking.py",
+   "old": "len(d[\"why\"].strip()) < 12:",
+   "new": "len(d[\"why\"].strip()) < 1:",
+   "fault": "an abstention with a one-character why is accepted, against the rule of twelve characters"
+  },
+  {
+   "plant": "B1",
+   "file": "B/queue/ROUTES.json",
+   "old": "\"card\": \"Q0181\",\n   \"replaces\": \"V1\",\n   \"code\": \"fam1-v1-unset-06\"",
+   "new": "\"card\": \"Q0181\",\n   \"replaces\": \"V1\",\n   \"code\": \"fam1-v1-unset-05\"",
+   "fault": "a route to sm3's branch carries V2's code"
+  },
+  {
+   "plant": "B2",
+   "file": "B/queue/BANKING_SEATS.json",
+   "old": "\"code\": \"fam1-v1-unset-06\",\n  \"branch\": \"sm3/banking\"",
+   "new": "\"code\": \"fam1-v1-unset-06\",\n  \"branch\": \"sm2/banking\"",
+   "fault": "the substitute named on the other banking seat's branch"
+  },
+  {
+   "plant": "B3",
+   "file": "B/frontier/B1932_the_big_runs_values_committed_frame_c_with_the_exact_weight_in_four_declared_options/FINDINGS.md",
+   "old": "move by at most 4.4e-6 in d ln",
+   "new": "move by at most 4.4e-4 in d ln",
+   "fault": "the edge points' largest effect misstated a hundredfold, above the sampling error the note says it is below"
+  },
+  {
+   "plant": "C1",
+   "file": "C/relays/THE_COUNT_2026-11-30_DRAFT.md",
+   "old": "doing the restriction's work on D1, D2, D5, M1, M2, M3 and M5",
+   "new": "doing the restriction's work on D1, D2, D5, M1, M2 and M5",
+   "fault": "an ordering dropped from the seven, so the row's 'nine' no longer adds up (Q0169 lists M3)"
+  },
+  {
+   "plant": "C2",
+   "file": "C/frontier/B533_coupling_invariance/FINDINGS.md",
+   "old": "31 of the 34",
+   "new": "33 of the 34",
+   "fault": "the four 4 x 4 types' points miscounted (14 + 10 + 4 + 3 = 31)"
+  },
+  {
+   "plant": "C3",
+   "file": "C/docs/SM_SPECIFICATION_LEDGER.md",
+   "old": "the slow rate is exactly 2 sqrt(5 + 4 cos(pi/M)) (B2015)",
+   "new": "the slow rate is exactly 2 sqrt(5 + 4 cos(2 pi/M)) (B2015)",
+   "fault": "the rate law misquoted (B2015: cos(pi/M))"
+  }
+ ]
+}

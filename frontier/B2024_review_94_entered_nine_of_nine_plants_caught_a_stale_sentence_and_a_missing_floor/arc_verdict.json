@@ -1,0 +1,23 @@
+{
+ "id": "B2024",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2023"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the record's window d10e0bd11 to 21df78ab3",
+  "object": "the framework's landings of M110 to M114, the relay ledger's settlements, the routes to the third banking seat, B1932's edge-point note, B533's correction, the SM ledger's currency note, the count's draft and main's messages to the seats",
+  "reach": "single",
+  "hypotheses": "readers of main's own model family that wrote none of it; the plants sealed by sha256 before reading, each checked to apply once; the trial's arcs and the plant ledger not read"
+ },
+ "claim_one_line": "REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM ledger, step 6's co-signed floor missing from the count and a stale open list in the relay ledger, all corrected, and a docstring behind its code (to the builder, M115)",
+ "weave_or_thread": "neither (a review of the record's own window)"
+}

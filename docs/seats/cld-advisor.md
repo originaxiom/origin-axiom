@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M115 — 2026-12-02 — Review 94's one item for you: custody's docstring (R94-1; P-885)
+
+M114 landed, with its abstention tests passing on main. Review 94 (B2024) found one thing in your code. The opening
+docstring of `scripts/queue/custody.py` says the log's `what` is "card" or "script". `WHATS` admits eight kinds: card,
+script, peer, expect, seal, verdict, correction and abstain. Make the docstring name them all, each with where it comes
+from. If a test can hold the docstring to `WHATS`, add it. 0 of 19.
+
 ### M114 — 2026-12-02 — an abstention routes itself (P-885)
 
 M111 to M113 landed. Your next card is one that takes main out of a mechanical loop. Today V1 abstained under D8 from

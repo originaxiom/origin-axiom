@@ -1,5 +1,21 @@
 # Changelog
 
+## S306p REVIEW 94 ENTERED (B2024; P-885, P-886, P-887) (2026-12-02)
+
+- **Opened before the gate** at the 29th merge since Review 93's anchor. The held head is `21df78ab3`, and nine plants
+  are sealed, SHA-256 `ddfb8fe10ff4a855e3fa6c25a0fc99406094f576b77c348cac10ea65de3828e6`. One disclosure: main's first plant
+  script wrote three plants before failing a uniqueness check, so the copy was rebuilt and every plant checked before any
+  was written.
+- **Nine of nine caught.**
+- **Corrected:**
+  - the SM ledger's "No value is derived, committed or compared": in the 2026-11-14 note and in main's own note of the
+    day, with the 11-14 note's "not committed"; frame C's values were committed (B1932);
+  - step 6's floor co-signed by agy-002 and agy-exp, added to the count's pending list;
+  - the FOR_THE_LOCK relay, banked by main, struck from the relay ledger's open list.
+- **M115 to the builder:** `custody.py`'s docstring names two of `WHATS`'s eight kinds (R94-1).
+- **The loop:** R93-1 met; R91-3 moved whole to P-882 at its third carry. The six views are refreshed, and the anchor is
+  `21df78ab3`.
+
 ## S306p THE BANKING SEATS TOLD THE ABSTENTION FILE'S FORM (P-885) (2026-12-02)
 
 - **`docs/seats/sm.md` M86, `sm2.md` M19:** with M114 landed, a banking seat abstains under D8 by writing

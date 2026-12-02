@@ -896,3 +896,17 @@ Touched at Review 93 (its anchor `d10e0bd11`). **The window (`aee35ccb3` to `d10
 - **Owed from this window:** R93-1; R91-3 carried.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-02 (Review 94)
+
+Touched at Review 94 (its anchor `21df78ab3`). **The window (`d10e0bd11` to `21df78ab3`) holds:**
+- M110 to M114 landed: C10 at one point only; queue/EFFECTS.json; the runner's lines kept; the offers test that sees its
+  fault; an offer binds one card; a re-draft out of the rotation; an abstention routes itself (ABSTAIN_<card>.json);
+- the relay ledger's 92 coming rows (76 by the builder's evidence, 2 by main; main's own stale relays escalated); forty
+  routes to sm3 at V1's word; the re-pointed offers; B1932's edge-point note; B533's correction; the SM ledger's note;
+- banked: Q0166, Q0167, Q0168, Q0169, Q0173, Q0007; the count's root row and step 3's first part written in;
+- **Review 94 (B2024):** nine of nine plants caught; the SM ledger's stale sentence, step 6's co-signed floor and the
+  relay ledger's open list corrected; M115 to the builder; R91-3 moved whole to P-882.
+- **Owed from this window:** R94-1.
+
+Nothing is compared with data. 0 of 19.

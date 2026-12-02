@@ -21633,3 +21633,10 @@ decides when something is wrong or when it has routed the card itself.
 
 The builder's rule landed: a banking seat that must stand aside writes a short file, and the queue sends the card to the
 third banking seat without waiting on main. Both banking seats were told the file's form.
+
+## 2026-12-02 — Review 94 entered (S306p, B2024)
+
+Three cold readers caught all nine faults planted in a copy of the record. They also found three faults in main's own
+writing: a sentence saying no value had been committed, carried into a new note though frame C's values were; the agreed
+floor of independent switches missing from the count; and a settled message still listed as open. All three are
+corrected, and one stale docstring goes to the builder.

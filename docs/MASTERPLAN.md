@@ -886,3 +886,19 @@ Touched at Review 93 (its anchor `d10e0bd11`). **The window (`aee35ccb3` to `d10
   (B533: four of five matrices conjugate, not five) are corrected.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-02 (Review 94)
+
+Touched at Review 94 (its anchor `21df78ab3`). **The window (`d10e0bd11` to `21df78ab3`) holds:**
+- the census of the root banked under two checkers: under nine of thirteen orderings the figure-eight complement is first
+  and alone with the frame's own conditions, so the root costs one free choice; under two it costs a second, and under two
+  more it is not first;
+- step 3's first part banked (the bulk-eliminated Schur complement onto a three-point fixed locus, at every level, with no
+  chosen length), and two census claims on the halving;
+- a coded joint for the depth at which the frame is read at one point, and the depth's audit filed;
+- a queue that routes a claim itself when a checker must stand aside, offers that bind one claim, and the runner's printed
+  lines kept when a check fails;
+- **Review 94 (B2024):** three cold readers caught nine of nine planted faults. A stale sentence, a missing statement of
+  the switch floor and a stale list in the lead's own record are corrected.
+
+Nothing is compared with data. 0 of 19.

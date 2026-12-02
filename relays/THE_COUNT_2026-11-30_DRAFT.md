@@ -81,7 +81,12 @@ negative, provisionally. The neutrino quantities (P-638) are listed apart.
   - Frame C's second computation (SM-C15): Q0149 and Q0163, both peered by chat1 on 2026-12-02 (extended: the 28
     values reproduced in its own code within B1937's tolerance, largest ratio 0.13). They go to banking. When they bank,
     frame C on the whole's NEGATIVE reading (B1944) is no longer provisional.
-  - The scale joint (Q0158) and the six switches in one operator (Q0148): offered to chat1.
+  - The scale joint (Q0158), at banking.
+  - Step 6's floor, one statement co-signed by agy-002 and agy-exp (agy-002's reconciliation note, 2026-12-02): the
+    roadmap's eight switches in one 228-dimensional system (Q0172), the level-5 Weil class merging with the Galois sign, a
+    7-bit unitary floor (128 classes) projecting onto Q0148's 5 bits on its six switches, and 96 antiunitary classes. Both
+    cards are at banking; the independence row above is written from them when they bank. [Added 2026-12-02, Review 94,
+    reader C: the draft carried only Q0148.]
   - The roots (Q0157): at banking, routed to the third banking seat.
   - The depth, C10: agy-002's audit (its page, M86).
 

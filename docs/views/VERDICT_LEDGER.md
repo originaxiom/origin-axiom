@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1720 of 1720 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1721 of 1721 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1213)
+## PROVED (1214)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1225,6 +1225,7 @@
 | `B2021` | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under every reading before the seal (R90-4 met); main's own faults found and mended or corrected: P-882's note on Q0072 never written (written now), three settlement reasons saying more than their verdicts (Q0025, Q0069, Q0059; outcomes stand), the chiral cards' misquote of LISTENING 28; held for the trial's ledger: P-882's B2015 note against B2011's; to the builder (M98): a card settled twice moving by its second entry, plants.measure ignoring a plant's stage, a rebased landing rechecking neither its settlement nor 'landed already', and the rest” |  | 0 |
 | `B2022` | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the queue's code (the listener's routes; a refile test that cannot fail) and a stale count in main's roadmap plan, mended or sent to the builder” |  | 1 |
 | `B2023` | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with the fault it was written for (to the builder, M111); main's stale count cell and B533's 'all five' overstatement corrected” |  | 1 |
+| `B2024` | “REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM ledger, step 6's co-signed floor missing from the count and a stale open list in the relay ledger, all corrected, and a docstring behind its code (to the builder, M115)” |  | 0 |
 
 ## NEGATIVE (388)
 

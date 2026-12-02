@@ -843,12 +843,12 @@ this ledger's rows. Most of its arcs are about how the record is kept and checke
 *Added at the landing of the building session's chain (the doc-currency gate: this ledger lagged 31 arcs). The window
 is B1895–B1930, read against this ledger's rows.*
 
-- **Still none of the nineteen.** No value is derived, committed or compared. 0 of 19.
+- **Still none of the nineteen.** No value is derived, committed or compared. 0 of 19. *[Corrected 2026-12-02, Review 94 (reader C): frame C's values were committed and sealed (B1932) and read NEGATIVE (B1944), provisional until their second computation; none of the nineteen is derived and none compared with data.]*
 - **The read-out on the whole.** What is read from all histories together is stated (register row P-845) and computed.
   Its limit is proved: one average of the frame over the 24 points of order 5, against the measure of the moves, the
   same at every reading point (B1928, on two independent proofs). The cusp's end is fixed by the geometry, and the
   requirement that it be real-analytic picks the horocycle of length 2 (B1927). So the modulus τ and the reading point
-  are not inputs of it. Its values are computed and are not committed: one independent computation of them is owed
+  are not inputs of it. Its values are computed and are not committed: one independent computation of them is owed *[Corrected 2026-12-02, Review 94: they were committed (B1932); main wrote this in error, as the roadmap's section 6 records.]*
   first.
 - **Its inputs, counted.** The scoreboard's third frame claims seven rows (the four quark ratios and the three mixing
   moduli) with eleven borrowed joints, nine of them chosen, and no fitted input. The chosen ones include the measure of
@@ -875,7 +875,7 @@ is B1895–B1930, read against this ledger's rows.*
 their one-line claims against this ledger's rows; the queue's banked cards of the same days are counted in the count's
 draft (`relays/THE_COUNT_2026-11-30_DRAFT.md`), not here.*
 
-- **Still none of the nineteen.** No value is derived, committed or compared. 0 of 19.
+- **Still none of the nineteen.** No value is derived, committed or compared. 0 of 19. *[Corrected 2026-12-02, Review 94 (reader C): frame C's values were committed and sealed (B1932) and read NEGATIVE (B1944), provisional until their second computation; none of the nineteen is derived and none compared with data.]*
 - **The listening line (B1993–B1998, B2000–B2012, B2014–B2017).** These arcs describe the whole's own action at its prime 3,
   with nothing chosen and no Standard Model criterion:
   - every integer reading of the cusp's leaf is 0 mod 3 (B1993);
