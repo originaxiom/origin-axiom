@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam2-v1-unset-01 on audit/physical-bridge-2026-09-05 (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-12-02T00:03:24Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (queue/OFFERS.json) again: re-offered from fam2-v1-unset-01 on audit/physical-bridge-2026-09-05, whose note was not sighted; its 72 hours start again"
   }
  ],
  "claim_sha256": "70d1a49dd4d04420f15e54ce2ada3f2f3014454e668a2d51c8be697e1b2aea11"
