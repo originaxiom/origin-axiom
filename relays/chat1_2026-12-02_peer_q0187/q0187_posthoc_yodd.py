@@ -4,15 +4,15 @@ y_odd* = 1.2945608104 on Re tau = 0.
 
 Run 1's U5 failed on one item only: under this seat's reading of y_odd* (the point of Re tau = 0 where the
 E_{phi^2}-projection of Phi^Siegel is odd under tau_mir, its e_+ component zero), e_+^T Phi(iy) has no sign change
-within 1e-9 of 1.2945608104. Every other U5 item held. This script asks which reading, if any, fits the card's sentence ("vs
-I_6^gold = 1/10 at y_odd* = 1.2945608104 on Re(tau) = 0").
+within 1e-9 of 1.2945608104. Every other U5 item held. This script asks which reading, if any, fits the card's sentence
+("vs I_6^gold = 1/10 at y_odd* = 1.2945608104 on Re(tau) = 0").
 
     python3 relays/chat1_2026-12-02_peer_q0187/q0187_posthoc_yodd.py
 
 WHAT IT COMPUTES (45 digits; the check's own Phi^Siegel and golden basis, imported): on Re tau = 0, a(y) = e_+^T
-Phi(iy), b(y) = e_-^T Phi(iy), the azimuth atan2(b, a) and I_6^gold(iy); at y = 1.2945608104 exactly; the sign changes of a, of b
-and of I_6^gold - 1/10 on y = 0.90, 0.91, ..., 4.00, each refined by a bracketing solver; the range of I_6 over the
-circle of E_{phi^2} (its minimum and maximum, by the azimuth).
+Phi(iy), b(y) = e_-^T Phi(iy), the azimuth atan2(b, a) and I_6^gold(iy); at y = 1.2945608104 exactly; the sign changes
+of a, of b and of I_6^gold - 1/10 on y = 0.90, 0.91, ..., 4.00, each refined by a bracketing solver; the range of I_6
+over the circle of E_{phi^2} (its minimum and maximum, by the azimuth).
 
 HOW IT IS READ (set before its run):
   R1. If |I_6^gold(1.2945608104 i) - 1/10| < 1e-9, the card's value holds at the card's point, and this seat's "odd"
