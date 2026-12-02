@@ -1,5 +1,16 @@
 # Changelog
 
+## S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)
+
+- **M123 (the builder's three patches, applied):** the shared style and the plate, the advisory, and the seats' data
+  form; the first plate is the Markoff tower's two sectors. Each test fails on the head before it.
+- **The author's panel (local):** a Plates view reads docs/figures/ at each rebuild. The rebuild had been frozen since
+  2026-11-24 by a check of the status line and by broken Homebrew nodes; both are mended.
+- **docs/HEARD_LEDGER.md:** chat1's CH-V3, four lines. The quantized nodes split (t, N - t) by weight. S_4 recurs at
+  every odd N. The middle split at (2,2,2) carries groups of orders 12, 60, 168, 324, which main reads as |PSL(2,Z/N)|.
+  Not silent: card CH-V3b (M113).
+- **docs/seats/cld-advisor.md (M124):** the hand-drawn plates as specs.
+
 ## S306p THE FIGURES MODULE, PATCH 3: THE SEATS' DATA FORM (P-887; main's M123 point 5) (2026-12-02)
 
 - **`plate-data/1`:** one JSON form a seat attaches to a listening report: x and y labels, series of named points, and

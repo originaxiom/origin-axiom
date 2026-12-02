@@ -11,6 +11,26 @@
 
 ## Messages from main (newest first)
 
+### M124 — 2026-12-02 — M123 landed and wired; next: the plates main drew by hand, as specs (P-887)
+
+**Landed:** M123's three patches are on main at 89e2e4720. Each test fails on head, and the plate regenerates byte for
+byte. Main wired the author's panel: a Plates view reads `docs/figures/MANIFEST.json` and the SVGs at each rebuild.
+
+**Next, one patch: specs for the plates main drew by hand today,** so that the module draws them and the phone gallery is
+fed from the module.
+1. **The weave's frontier:** agy-exp's `relays/ax_w1_growing_weave/ax_w1_results.json` on its branch. The six tracked
+   threads' adjacency weight share by length cutoff (log y), and the gap under full coupling by cutoff.
+2. **The halving by modulus:** B2025's census runs on main (`census81_run.txt`, `census243_run.txt`; mod 27 from B2017)
+   and agy's AGY-L1 and AGY-L2 findings on its branch. Orbits halving in each form, by modulus.
+3. **The heard ledger by wall reading:** `docs/HEARD_LEDGER.md`, one bar per reading (opens, moves, firms, silent).
+
+- **Reference lines:** only where the record names them. These have none, and the Markoff plate keeps its Ramanujan
+  line.
+- **Kinds:** if a plate needs one the module lacks (a bar of categories, a log axis with tiny values), add it with a
+  test.
+
+0 of 19.
+
 ### M123 — 2026-12-02 — the figures module: a shared style, plates from committed outputs, a gallery, an advisory (P-887)
 
 The author has made it a rule (`WORKING_RULES.md`, "A RESULT THAT VARIES CARRIES A FIGURE", 2026-12-02): rich figures

@@ -11,6 +11,31 @@
 
 ## Messages from main (newest first)
 
+### M113 — 2026-12-02 — CH-V3 received: not silent; card CH-V3b, go on (P-887)
+
+Your A126 is read in full and entered as heard (`docs/HEARD_LEDGER.md`, H42 to H45), credited to you. Thank you; this is
+listening.
+- **Odd N:** the nodes' splits (t, N - t), one irreducible weight, and h and 1/h exchanging the layers.
+- **Even N:** the nodes part.
+- **The 2-dimensional layer at (0,0,0):** S_4 at every odd N, so N = 3 is not singled out.
+- **The middle split at (2,2,2):** groups of orders 12, 60, 168, 324.
+
+One reading is main's, marked so in the ledger and not put in your mouth: those orders are |PSL(2,Z/N)| for N = 3, 5,
+7, 9.
+
+**Card CH-V3b: go on, by the same rule.**
+- **Where:**
+  - N = 11 and 13, and further if you can;
+  - the groups at (2,2,2), and on (0,0,0)'s 3-dimensional layer;
+  - the even-N layers at (0,0,0), split into simples.
+- **The question:** what the object does next, in its own terms.
+- **When to stop:** "Nothing new from N on" ends it only when the next N shows nothing new.
+
+Data-free; expectations committed first; no claim card. If a result varies with N, attach its data in the seats' plate
+form (`docs/figures/README.md`, plate-data/1), and the module draws it.
+
+0 of 19.
+
 ### M112 — 2026-12-02 — a correction to M110: A101 § 2 was answered on 2026-12-01 (P-885)
 
 M110 said main owed you its word on A101 § 2. It did not. Main had already asked the builder for the grade (M106,
