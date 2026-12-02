@@ -1,0 +1,2 @@
+DECISIVE: J1 at i, e^(i pi/3), (1 + i sqrt 5)/2: invariant lines to 9.1e-30; every s_min/s_max above 3/100: True
+  (information) the smallest s_min/s_max over J1, over 3/100: 1.191
