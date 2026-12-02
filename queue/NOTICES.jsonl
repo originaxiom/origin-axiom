@@ -1683,3 +1683,17 @@
 {"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0187", "text": "Q0187 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
 {"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0187", "text": "Q0187 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-02T14:33:56Z", "branch": null, "card": "Q0187", "text": "Q0187: by the author's rule the round returns it from 2026-12-02T20:33:56Z, 6 hours after its split, unless main settles it first"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0195", "text": "Q0195: origin/agy-002/verify relays/claims/CLAIM_2026-12-02_a2_leg5_tower_modular_bridge_refiled_v2.md (found on its branch; refiles Q0017, Q0187)"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0017", "text": "Q0017 is refiled by Q0195, and is not taken further"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0187", "text": "Q0187 is refiled by Q0195, and is not taken further"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0195", "text": "Q0195 REPRODUCED (deciding: True)"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0195", "text": "Q0195 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0190", "text": "Q0190 PEERED (extended, re-derived)"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0193", "text": "Q0193 PEERED (reproduced, re-derived)"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0190", "text": "Q0190 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0190.md on the queue's branch"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0193", "text": "Q0193 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0193.md on the queue's branch"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0190", "text": "Q0190 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0190", "text": "Q0190 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0193", "text": "Q0193 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0193", "text": "Q0193 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T15:31:16Z", "branch": null, "card": "Q0187", "text": "Q0187 RETURNED (settled by main in queue/SETTLEMENTS.json at 4d932cf01)"}

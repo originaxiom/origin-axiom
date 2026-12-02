@@ -5,7 +5,7 @@
  "commit": "a7d2a3a062a42cd4ef54e93011c7db0a3f2914e1",
  "card_path": "relays/claims/CLAIM_2026-12-02_one_class_structural_package_refiled_census.md",
  "title": "under one comparison class the structural package (ℤ₆, Y, 3/8) has one grade: the E₆ route's, 384/1199",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T15:31:16Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at 1a39579c0: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-02T15:31:16Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "7f5c7a0f963de05f51fd42a0be543ec5addd3b1eaef7b046e941b8af7247c258"

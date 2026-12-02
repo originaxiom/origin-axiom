@@ -5,7 +5,7 @@
  "commit": "4c9d55a898d41f6003a86d2a63109fa158080da1",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_static_nec.md",
  "title": "A positive static lapse cannot sustain a complete finite-volume hyperbolic slice under null convergence",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T15:31:16Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at 1a39579c0: reproduced, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-02T15:31:16Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "f3af3b958defb4bcbf16a164265229810269e6c3470a6c5dcf109e3444e357e4"

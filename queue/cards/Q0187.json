@@ -5,7 +5,7 @@
  "commit": "d65679aa4242a9a3cf02a60270bb30a0625364df",
  "card_path": "relays/claims/CLAIM_2026-12-02_a2_leg5_tower_modular_bridge_refiled.md",
  "title": "Levels k = 3, 4 universal tensor-halving and frozen golden defect on O_{27}, O_{81} x Leg(5), Level-30 exact halving, Leg(5) chiral walk Pauli algebra, E_{phi^2}-projected mirror lock, zero-parameter full-6D Siegel I4/I6 interior stabilizat",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-02T15:31:16Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 4d932cf01: RETURNED: the returning verdict's point holds by inspection. The card extends the Level-30 halving to P^1(F_2) x O_81 x Leg(5) 'via |Fix_{O_81}(g)| = |Fix_{Q_6}(g)| over G_4'; at the identity of G_4 the two counts are 648 (the points of O_81) and 6 (the blocks of Q_6), so the identity as written is false; V1 finds them different at 108 of 1944 elements (12 of 216 at k = 3). What V1 finds holding is the character-defect form, chi(g)(1 - rho(g)) = 0, so the counts agree where rho(g) != 1. Both seats reproduce everything else, and the refile answers Q0017's two reasons (the projection onto E_{phi^2} named, B1 limited to k = 3, 4). Refile with the ground restated as the character defect, or with P^1(F_2) x O_81 x Leg(5) computed and the 'via' dropped."
   }
  ],
  "claim_sha256": "7717af75ccdc0893a250bf74dd7f4e8b0c226f26dbff483f64f20bab44b8520f"
