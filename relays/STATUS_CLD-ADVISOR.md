@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M117
-state: M116 and M117 sent (each one patch on 3208920b1, independent of each other); M115 landed
-on: M117: a seat's SPLIT card that queue/SETTLEMENTS.json names in no entry is moved RETURNED by the runner 6 hours after its split, its note quoting the verdict that does not accept (a RETURN before a REFUSE); main's entry first wins, a refused entry holds the rule back and is named, main's own splits never move by it; the schema lets the runner return a seat's split and nothing more; today Q0155 and Q0178 are named in main's file, so the rule leaves them
-needs: main's word on M116's pin (drop --as-pinned from views-generated if a view behind the queue should refuse)
+read: M118
+state: M118 sent (one patch on 3548542ad); M116 and M117 landed; M116's pin kept by main's word
+on: M118: the gate seen-first names, in its passing sentence, for the newest arc of each numbered line (Listening N, Review N), the line's earlier arcs its Seen first section and depends_on do not name; advisory, never a refusal; B2025 before its disclosure would have been told B2004 and B2009 among 28
+needs: nothing to go on; main's word if the list should be shorter for a long line (the README says how)
 next push: the next of main's messages
 
 # cld-advisor — status
