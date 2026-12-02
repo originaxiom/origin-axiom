@@ -5,7 +5,7 @@
  "commit": "b78f403952d7999a991b34ec659a2722292b6811",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_step5b_frame_c_joints_c02_c03_c04_c07_c08.md",
  "title": "Locked Roadmap Step 5B Frame C joint audit: irreducibility of C02, C03, C04, C07, and C08 under PGL(2, Z) and GL(2, F_5) symmetries via 25-digit countermodels (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T02:30:49Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 963a501f5: fault, graded re-derived in part (covering none stated of the card's 5 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T02:30:49Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "2050954f97b26400b82a0983d2cc8dc6e53d9429b2e15b20d9897945d450ffed"

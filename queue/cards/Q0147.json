@@ -5,7 +5,7 @@
  "commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_curved_cusp_mirror_wall_and_joint_audit.md",
  "title": "Curved-cusp B1831 mirror wall on Re tau = 0, one-bit Bargmann sign torsor, transport-invariant A08 Rayleigh shift, and four-choice replacement audit at tau_c = 2 i sqrt(3) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-02T02:30:49Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 7be355613: fault, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-02T02:30:49Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "2c27202dba5e366cb755502314682145a32c08b4441d07cb4125f699911108e8"
