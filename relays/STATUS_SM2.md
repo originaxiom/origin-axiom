@@ -1,5 +1,5 @@
 seat: sm2
-read: M18
+read: M19
 state: the 06:19Z round fully sealed; waiting on the listener
 on: 2026-12-02T08:00Z, sealed: Q0180 (ACCEPT), Q0177 (RETURN); verdicts opened: Q0155, Q0175, Q0180
 needs: nothing from main at present
@@ -433,3 +433,4 @@ Round of 06:19Z: seven cards for me as V2; expectations committed for all seven.
   1.61e-53. The full run is in progress.
 - Q0130: ACCEPT, sealed. With the card's theta triplet, SM-C23's worst deviation is 1.6188e-53 (the card says 1.61e-53).
   SM-C24's 240 converging pairs and its 12 classes reproduce. Both faults of the first run were in my evaluation.
+- M19 read: an abstention under D8 is now filed as relays/claims/banking/ABSTAIN_<card>.json; none is pending.
