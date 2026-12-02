@@ -116,22 +116,16 @@
 
 ---
 
-## 3. Synthesis: Complete Foundations-Wide Listening Verdict (`EARNED SILENCE`)
+## 3. Last Word Per Arc in the Object's Own Terms (Author's Criterion, `56fbac2be` / `M89`)
 
-Across both campaigns — the 6-Voice `m004`/Markoff/census campaign (`relays/pure_listening_campaign/`, `6/6 PASS`) and this 7-Arc Foundations-Wide campaign (`relays/foundations_listening_campaign/`, `7/7 PASS`, `2,238/2,238` checks) — **all 13 independent mathematical axes emerging from `GENESIS.md` have now been listened to without bias, without Frame C, and without `m004` anchoring, and every single departure has been traced to its exact pure-mathematical theorem:**
+Restated strictly in each object's own terms (no physics-selection yardstick):
 
-1. **Where the `n = 2` / `m004` assumptions broke under pure listening:**
-   - $d = 2$ is **not** unique for unimodular Pisot linear-complexity remainders (`Arc A1`, `Arc G1`).
-   - $n = 2$ is **not** unique for common Heisenberg points once the symplectic move group $\mathrm{Sp}(2g, \mathbb{Z})$ is used (`Arc B1` refines `B1680`: every even $n = 2g$ preserves $H_g(p)$!).
-   - In the Heisenberg prime tower at $n = 2$, $p = 3$ — not $p = 2$ — is the unique prime with `fix_C3 > 0` and exact even-moment halving (`Arc B3`).
-   - In the coupled whole weave $X_{\text{gen}}$, `LR` (`m004`) is **never** a dynamical attractor — it sits dead last (`69/69`) in global Perron weight (`Arc C1`).
-   - `PF5` self-consistency alone does **not** force a unique outcome: every subgroup conjugacy class of $G$ is a `PF5` projector fixed point (`Arc C2`).
-   - Pure word-order outer automorphisms (`IO_n`) are **trivial at $n = 2$** and turn on only at **$n \ge 3$** (`Arc D2`: `0 -> 6 -> 20`).
-   - The finite-rung ladder $\Delta(2,3,2..5)$ has **zero** homology (`g = 0`); chirality and nontrivial Galois orbits in dessins turn on at **`d = 7` (`PSL(2, 7)`)**, and regular-cover homology turns on at **$N \ge 6$ (`X(6), Bolza, Klein`)** ONLY when the deck group is kept (`Arc F1–F2`).
-2. **Where genuine zero-parameter structure *does* emerge straight from the foundations:**
-   - Non-associative frustrated cancellation freezes compact derivation symmetry uniquely at **`G_2` (`dim 14`)** from $d = 8$ onward with `168` zero divisors at $d = 16$ (`Arc A2`).
-   - Odd braid ranks $B_{2k+1}$ (`B_3, B_5, ...`) yield unimodular $t = -1$ forms (`B_3 -> SL(2, Z)` directly from braids, `Arc A3`).
-   - The entire hyperbolic weave of ALL threads simultaneously IS ONE nuclear operator $\det(1 - \mathcal{L}_s)\det(1 + \mathcal{L}_s)$, splitting natively into **$P$-even** (Gauss measure + Riemann zeros + even Maass) and **$P$-odd** (odd Maass) sectors (`Arc E1`).
-   - Non-invertible integer update semigroups $M_n^+(\mathbb{Z})$ natively generate **zero-parameter thermal KMS phase transitions** at $\beta_c = n$ with exact zeta-product partition functions and spontaneous symmetry breaking (`Arc G2`), **without assuming any manifold or action**.
+- **Arc A:** **No new behaviour from $d = 2$ on** for unimodular Pisot linear-complexity $(d-1)k+1$ substitutions (all ranks $d = 2, 3, 4$ support them); **new behaviour at $d = 3$** (matrix-identical substitutions split by word order); **new behaviour at $d = 8$ and $d = 16$** in Cayley–Dickson (`G_2` derivation lock from $d = 8$ on, Moufang/alternativity failure + `168` zero divisors at $d = 16$, no new derivation dim from $d = 8$ on by Schafer); **no new behaviour from $n = 2$ on** in the braid even/odd unimodularity dichotomy ($\det H_n(-1) = 0$ even, $1$ odd).
+- **Arc B:** **No new behaviour from $g = 1$ on** in symplectic Heisenberg preservation ($\mathrm{Sp}(2g, \mathbb{Z})$ fixes $H_g(p)$ at every even $n = 2g$, refining `B1680`); **new behaviour at $G = A_5$ ($n = 2$)** in product replacement (`19 = 10 + 9` split by Higman commutator order); **no new behaviour from $p = 5$ on** in the $H(p)$ prime tower (`fix_C3 = 0` and negative halving defects for all $p \ge 5$, uniquely vanishing at $p = 3$).
+- **Arc C:** **New behaviour on adding swap/isotrace edges** to the coupled $X_{\text{gen}}$ graph (breaking length-parity bipartiteness and opening walk gap `0.17712`, with `LR` at rank `69/69`); **no new behaviour from $S_3$ on** in subgroup-projector `PF5` multiplicity (every subgroup conjugacy class yields an exact fixed point).
+- **Arc D:** **New behaviour at $n = 3$** (outer Torelli $\tau_1(\mathrm{IO}_n)$ turns on from `0` at $n = 2$ to `6` at $n = 3$ and `20` at $n = 4$, separating matrix-identical $d = 3$ substitutions); **no new behaviour from $n = 3$ on** in the $\mathrm{Hom}(H, \Lambda^2 H) = \mathrm{Inn} \oplus \ker(\mathrm{tr})$ direct-sum split.
+- **Arc E:** **New behaviour at $T = 4$ ($D = 12$)** (first chiral non-reciprocal geodesic pair in $\mathrm{PSL}(2,\mathbb{Z})$) and at **$m207 = -(LR)^2$** (`Epi(2T)` jumps `48 -> 240`); **no new behaviour from $s = 1$ on** in Mayer's exact $P$-even/$P$-odd factorization $\det(1 - \mathcal{L}_s)\det(1 + \mathcal{L}_s)$ across the tested range.
+- **Arc F:** **New behaviour at $d = 6$** (first $g = 1$ and clean dessins), **at $d = 7$** (first chiral dessins and nontrivial $\mathrm{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$ orbits, led by `PSL(2, 7)`), and **at $N \ge 6$** in regular covers ($H_1 = \rho \oplus \bar{\rho}$ turns on as `1+1bar`, `2+2bar`, `3+3bar` while deck-gauged $H_1^G = 0$ identically across all 10 covers); **higher degrees $d \ge 9$ and covers $N \ge 9$ remain open**.
+- **Arc G:** **No new behaviour from $d = 2$ on** for unimodular Pisot $K_0 = \mathbb{Z}^d$ (`inf_rk = 0`, unique KMS $\beta_c = \ln\lambda_{\text{PF}}$); **new behaviour on non-unimodular/singular substitutions** (2-adic localization and nonzero infinitesimal rank `1, 2`, with SNF refining `PeriodDoubling` to $\mathbb{Z}[1/2]\oplus\mathbb{Z}$); **no new behaviour from $n = 1$ on** in the $\mathrm{GL}_n$-Hecke partition-function law $Z_{\mathrm{GL}_n}(\beta) = \prod_{j=0}^{n-1}\zeta(\beta - j)$ with critical pole $\beta_c = n$.
 
-All 7 arcs have reached **`EARNED SILENCE`** at **`0 of 19`**.
+0 of 19.
