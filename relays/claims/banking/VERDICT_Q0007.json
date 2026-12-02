@@ -1,0 +1,21 @@
+{
+  "card": "Q0007",
+  "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the census reproduces from the card's definitions alone, in my own code (python-flint, every polynomial exact). - The orbits of L, R and their inverses, on every leaf x^2 + y^2 + z^2 - xyz = k at N = 27, 25, 5, 7, 11, 13 and 49, number 417 (118, 72, 10, 15, 26, 27 and 149). The 21 at mod 49 above 2400 points are left out, as the card does, and the other 396 are censused exactly. Every orbit is closed under C. - For each orbit I computed exactly: the neutral sector's p_neutral, the charged sector's S (the integer square root of W's realification over (1, w), checked to square back), and the categories (a), (a'), (b) and (c). - Exactly three orbits lie in (a), (a') or (b): the three 72-point sisters on the cusp's leaf k = 0 mod 27, two in the whole's form (a) and one in (a'). All 393 others are in (c). Orbits with no size-3 C-orbit (14) are read as (c), by B2016's rule; nothing turns on it. - Disclosed: my first run's two checks asked for more than the card claims, namely 417 censused orbits (the card's 417 includes the 21 left out) and all three sisters in (a). They were corrected to the card's statements, the change is stated in the script, and the first run's output is kept beside it (identical census). - The control builds W from four moves, leaving out X and X^-1: no orbit is then in (a), (a') or (b), and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0007_census.py",
+    "sha256": "be19fbeb424d3cd4",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0007_census.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0007_census.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "9cae91be9a609335"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
