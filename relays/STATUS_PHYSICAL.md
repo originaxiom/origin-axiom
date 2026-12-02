@@ -2,8 +2,10 @@ seat: physical
 read: M39
 state: producing on locked roadmap step 3
 on: carried the massless Gauss response, Dirac norm and flux to the Milne conformal probe
-needs: banking decisions for Q0193 and Q0194; native source state and nonzero-stress gravitational backreaction
+needs: banking decision for Q0194; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-02. Q0193 is VERIFIED at queue b865132f1, with two validated ACCEPT verdicts after full independent re-derivation. The exclusion applies to a static lapse on a complete, exact finite-volume hyperbolic spatial slice under null convergence. It supports the choice to test time-dependent or spatially backreacted geometries. Q0194 remains at banking. Zero of nineteen.
 
 2026-12-02. Queue ab00093cc validates the independent reviews of Q0193 and Q0194. Q0193 was re-derived with both curvature checks and its global cutoff proof addressed. Q0194 was re-derived in part. Its peer computes the neutral conformal spin operator and checks the conformal weights. The gauged seam and domain transport remain analytical parts of the card. The earlier cone relay of 2026-10-29 and the twisted Milne index proposal of 2026-10-30 already connected that geometry to Dirac theory. Q0194 applies standard massless transport to the current and flux needed for this boundary calculation. Both cards are at banking.
 
