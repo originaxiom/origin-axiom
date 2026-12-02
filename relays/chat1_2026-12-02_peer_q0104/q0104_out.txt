@@ -1,0 +1,4 @@
+DECISIVE: U1 |G_3| = 216, C and sigma in it True, rho well defined True, |ker rho| = 36; 270 subgroups in 45 classes; index-6 classes over <C>: 1; categories {"a'": 10, 'a': 4, 'c': 31}; H <= ker rho iff (a') and [<C>, M_6] iff (a), class by class: True; strict (b): 0: True
+DECISIVE: U2 {'O_27': 'a', 'orbits': 489, 'largest orbit': 11664, 'orbits with d_1 > 1500': 27, 'categories': {'c': 444, 'not computed': 27, 'a': 6, "a'": 12}, 'halving judged': False}: True
+DECISIVE: U3 {125: {'|C_N|': 120, 'F(seed)': 0, 'quotient': 120, 'M_ab': 5.0}, 625: {'|C_N|': 3000, 'F(seed)': 0, 'quotient': 600, 'M_ab': 25.0, 'minpoly divides': True, 'minpoly degree': 10}, 343: {'|C_N|': 1176, 'F(seed)': 0, 'quotient': 1176, 'M_ab': 7.0}, 'series': True}: True
+DECISIVE: VERDICT: the card holds where this seat checks it (U1-U3): True; {'U1': True, 'U2': True, 'U3': True}
