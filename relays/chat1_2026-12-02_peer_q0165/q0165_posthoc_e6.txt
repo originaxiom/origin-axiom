@@ -1,0 +1,2 @@
+(A) (alpha, beta) = (1/5, 2/5): ell = 2 gap 1.26807e-02, residual 1.26098e-04; ell = 1 residual 4.3742e-10, gap 2.34455e-05; e^(2 pi) gap1 / gap2 0.990074
+(B) characteristics (alpha, beta) mod 1 with the Theorem 90 term within 1 % of 5.6965e-4: 0
