@@ -23,7 +23,7 @@
   ],
   "script": {
     "path": "relays/claims/peer/peer_q0169/verify_q0169.py",
-    "sha256": "1518ee627409b250",
+    "sha256": "07c4eecbb33be0e3",
     "depends": [
       "the standard library",
       "mpmath",

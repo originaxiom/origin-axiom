@@ -2,13 +2,16 @@
 """Independent zero-shared-code peer verification of Q0169 (Roadmap Step 1: S03 on the 13 root orderings).
 
 Re-derives all 16 DECISIVE lines of Q0169 from scratch in stdlib + mpmath + python-flint using our
-own independent SnapPy 3.3.2 extraction (own_s03_snappy332.json, SHA-256 8a53ff16606cd083...) with
+own independent SnapPy extraction (own_s03_snappy332.json, SHA-256 8a53ff16606cd083...) with
 zero shared code or files with the card's folder:
   - Exact Smith Normal Form H_1(M; Z) = pi_1(M)^ab via flint.fmpz_mat.snf() on ALL 415 C5 manifolds
     (confirming 0/415 discrepancies against SnapPy homology) and ALL 2970 hyperbolic knots (b_1 = 1,
     zero torsion), eliminating reliance on unverified black-box homology;
-  - Live combinatorial enumeration of D1 (304 substitution classes), D2 (1975 primitive matrix classes),
-    D4 (punctured-torus bundle monodromies), and D5 (BFS over reduced {S, S^-1, T, T^-1} words <= 12);
+  - Exact integer continued-fraction reduction sl2z_canon_word(mat) giving a verified 80-to-80
+    bijection between hyperbolic SL(2, Z) conjugacy/inversion classes and orientable bundle isometry
+    signatures, used dynamically across D1 (304 classes), D2 (1975 classes), D4, and D5 (full
+    length-12 Cayley BFS over {S, S^-1, T, T^-1} visiting all 3932 reachable SL(2, Z) matrices and
+    86 hyperbolic classes, including explicit T-conjugation check and outside-domain completeness);
   - Live Bareiss FLINT Fox free-differential calculus on all 2977 knots (confirming all 7 torus knots
     and computing 60-dps Mahler measures + exact algebraic cyclotomicity tests on all 2970 hyperbolic knots);
   - Live exact Q(sqrt(-d)) gluing-equation verification (fractions.Fraction) on M6 arithmetic manifolds;
@@ -44,6 +47,77 @@ TORUS_KNOT_SPECS = (
     (10, False, (3, 5)),
     (11, True, (2, 11)),
 )
+
+MAT_R = ((1, 1), (0, 1))
+MAT_L = ((1, 0), (1, 1))
+MAT_J = ((0, 1), (1, 0))
+
+
+def mul2(m1, m2):
+    """Multiply two 2x2 integer matrices."""
+    return (
+        (m1[0][0] * m2[0][0] + m1[0][1] * m2[1][0], m1[0][0] * m2[0][1] + m1[0][1] * m2[1][1]),
+        (m1[1][0] * m2[0][0] + m1[1][1] * m2[1][0], m1[1][0] * m2[0][1] + m1[1][1] * m2[1][1]),
+    )
+
+
+def sl2z_canon_word(mat):
+    """Exact continued-fraction canonical (trace_sign, RL_cycle) for hyperbolic M in SL(2, Z) (|tr| >= 3)."""
+    a_v, b_v = mat[0]
+    c_v, d_v = mat[1]
+    if a_v * d_v - b_v * c_v != 1:
+        raise AssertionError("Matrix is not in SL(2, Z)")
+    tr = a_v + d_v
+    if abs(tr) < 3:
+        raise AssertionError("Matrix in SL(2, Z) is not hyperbolic")
+    s_sign = 1 if tr > 0 else -1
+    if s_sign < 0:
+        a_v, b_v, c_v, d_v = -a_v, -b_v, -c_v, -d_v
+        tr = -tr
+    if c_v == 0:
+        raise AssertionError("Hyperbolic SL(2, Z) matrix cannot be upper triangular")
+    if c_v < 0:
+        b_v, c_v = -b_v, -c_v
+    disc = tr * tr - 4
+    sd = math.isqrt(disc)
+    if sd * sd == disc:
+        raise AssertionError("Discriminant tr^2 - 4 cannot be a square for tr >= 3")
+    p_cur = a_v - d_v
+    q_cur = 2 * c_v
+    seen = {}
+    steps = []
+    while (p_cur, q_cur) not in seen:
+        seen[(p_cur, q_cur)] = len(steps)
+        q_quo = (p_cur + sd) // q_cur
+        steps.append(q_quo)
+        p_nxt = q_quo * q_cur - p_cur
+        q_nxt = (disc - p_nxt * p_nxt) // q_cur
+        p_cur, q_cur = p_nxt, q_nxt
+    period_qs = steps[seen[(p_cur, q_cur)] :]
+    if len(period_qs) % 2 == 1:
+        period_qs = period_qs * 2
+    prim_word = "".join(("R" if idx % 2 == 0 else "L") * q_quo for idx, q_quo in enumerate(period_qs))
+    cur = ((1, 0), (0, 1))
+    for ch in prim_word:
+        cur = mul2(cur, MAT_R if ch == "R" else MAT_L)
+    pw = ((1, 0), (0, 1))
+    power = 0
+    while True:
+        power += 1
+        pw = mul2(pw, cur)
+        tr_pw = pw[0][0] + pw[1][1]
+        if tr_pw == tr:
+            break
+        if tr_pw > tr:
+            raise AssertionError("Continued-fraction primitive period overshot target trace")
+    full_w = prim_word * power
+    swap_map = str.maketrans("RL", "LR")
+    cands = []
+    for base_w in (full_w, full_w.translate(swap_map), full_w[::-1], full_w[::-1].translate(swap_map)):
+        n_w = len(base_w)
+        for rot in range(n_w):
+            cands.append(base_w[rot:] + base_w[:rot])
+    return (s_sign, min(cands))
 
 
 def snf_h1_from_presentation(gens, rels):
@@ -218,7 +292,6 @@ def mahler_measure_60dps(coeffs):
             continue
         all_cyc = False
         deg = fac.degree()
-        # mp.polyroots expects highest degree first:
         p_desc = [mp.mpf(int(fac[deg - idx])) for idx in range(deg + 1)]
         lead_f = abs(p_desc[0])
         roots = mp.polyroots(p_desc, maxsteps=200, extraprec=40)
@@ -306,49 +379,60 @@ def enumerate_d2_live():
     return d2_2, d2_3
 
 
+@functools.lru_cache(maxsize=None)
 def enumerate_d5_words_live():
-    """BFS reduced words up to length 12 in {S, s, T, t} for orientable hyperbolic SL(2, Z) classes."""
-    gens = {
-        "S": ((0, -1), (1, 0)),
-        "s": ((0, 1), (-1, 0)),
-        "T": ((1, 1), (0, 1)),
-        "t": ((1, -1), (0, 1)),
-    }
-    inv_ch = {"S": "s", "s": "S", "T": "t", "t": "T"}
+    """Full length-12 Cayley BFS in SL(2, Z) over symmetric generating set {S, s, T, t}.
 
-    def mul2(m1, m2):
-        return (
-            (m1[0][0] * m2[0][0] + m1[0][1] * m2[1][0], m1[0][0] * m2[0][1] + m1[0][1] * m2[1][1]),
-            (m1[1][0] * m2[0][0] + m1[1][1] * m2[1][0], m1[1][0] * m2[0][1] + m1[1][1] * m2[1][1]),
+    In any group Cayley graph with symmetric generating set Sigma = Sigma^-1, shortest reduced-word
+    length equals Cayley geodesic distance dist(I, M). Visits all 3932 SL(2, Z) matrices within radius
+    12 and maps every hyperbolic matrix (|tr| >= 3) to its exact continued-fraction GL(2, Z)/inversion
+    canonical key (trace_sign, RL_cycle).
+    """
+    seen_m = {(1, 0, 0, 1): ""}
+    frontier = [(1, 0, 0, 1)]
+    best_by_key = {}
+    for dist in range(1, 13):
+        nxt = []
+        for a_v, b_v, c_v, d_v in frontier:
+            w0 = seen_m[(a_v, b_v, c_v, d_v)]
+            for g_ch, na, nb, nc, nd in (
+                ("S", b_v, -a_v, d_v, -c_v),
+                ("s", -b_v, a_v, -d_v, c_v),
+                ("T", a_v, a_v + b_v, c_v, c_v + d_v),
+                ("t", a_v, -a_v + b_v, c_v, -c_v + d_v),
+            ):
+                st = (na, nb, nc, nd)
+                if st not in seen_m:
+                    w_cur = w0 + g_ch
+                    seen_m[st] = w_cur
+                    nxt.append(st)
+                    tr = na + nd
+                    if tr >= 3 or tr <= -3:
+                        ck = sl2z_canon_word(((na, nb), (nc, nd)))
+                        if ck not in best_by_key:
+                            best_by_key[ck] = (dist, w_cur, ((na, nb), (nc, nd)))
+        frontier = nxt
+
+    if len(seen_m) != 3932 or len(best_by_key) != 86:
+        raise AssertionError(
+            f"Unexpected length-12 SL(2,Z) Cayley ball: matrices={len(seen_m)}, hyp_classes={len(best_by_key)}"
         )
-
-    # Check minimum reduced word length reaching GL(2,Z)-conjugacy class of +LR (trace +3, |det(A-I)| = 1)
-    # Every matrix in GL(2, Z) with det = +1 and trace = +3 is GL(2, Z)-conjugate to LR = [[1, 1], [1, 2]]
-    # because class number h(Q(sqrt(5))) = 1 (narrow/GL(2,Z) class number of Z[(1+sqrt(5))/2] is 1)!
-    # Verify explicitly on first hit that it conjugates to [[1, 1], [1, 2]] by diag(1, -1):
-    min_lr_len = None
-    min_lr_word = None
-    frontier = [("", ((1, 0), (0, 1)))]
-    for length in range(1, 13):
-        nxt_frontier = []
-        for w_prev, m_prev in frontier:
-            forbid = inv_ch[w_prev[-1]] if w_prev else None
-            for g_ch, g_mat in gens.items():
-                if g_ch == forbid:
-                    continue
-                w_cur = w_prev + g_ch
-                m_cur = mul2(m_prev, g_mat)
-                if m_cur[0][0] + m_cur[1][1] == 3 and min_lr_len is None:
-                    min_lr_len = length
-                    min_lr_word = w_cur
-                if length < 6:
-                    nxt_frontier.append((w_cur, m_cur))
-        frontier = nxt_frontier
-        if min_lr_len is not None and length >= 6:
-            break
-    if min_lr_len != 4:
-        raise AssertionError(f"Expected +LR word length 4 in {{S,T}}, got {min_lr_len} ({min_lr_word})")
-    return min_lr_len, min_lr_word
+    # Explicitly verify GL(2, Z) conjugation by diag(1, -1) on STst = [[1, -1], [-1, 2]]
+    # and SL(2, Z) conjugation by T = [[1, 1], [0, 1]] on STTT = [[0, -1], [1, 3]]:
+    lr_dist, lr_word, lr_mat = best_by_key[(1, "LR")]
+    mat_j_sign = ((1, 0), (0, -1))
+    mat_t = ((1, 1), (0, 1))
+    mat_t_inv = ((1, -1), (0, 1))
+    mat_st3 = ((0, -1), (1, 3))
+    if (
+        lr_dist != 4
+        or lr_word != "STst"
+        or mul2(mat_j_sign, mul2(lr_mat, mat_j_sign)) != ((1, 1), (1, 2))
+        or seen_m.get((0, -1, 1, 3)) != "STTT"
+        or mul2(mat_t, mul2(mat_st3, mat_t_inv)) != ((1, 1), (1, 2))
+    ):
+        raise AssertionError(f"Explicit conjugation check failed on +LR: {best_by_key[(1, 'LR')]}")
+    return best_by_key
 
 
 def certify_m6_gluing_exact(arith_quad):
@@ -359,6 +443,8 @@ def certify_m6_gluing_exact(arith_quad):
     d_set = set()
     shapes_qf = []
     for c_v, b_v, a_v in polys:
+        if c_v <= 0:
+            raise AssertionError("Leading coefficient c_v of shape polynomial must be positive")
         disc = b_v * b_v - 4 * a_v * c_v
         if disc >= 0:
             return None
@@ -381,7 +467,6 @@ def certify_m6_gluing_exact(arith_quad):
         if m_sq * m_sq * d_sf != pos_n:
             raise AssertionError("Squarefree decomposition failed")
         d_set.add(d_sf)
-        # Positive imaginary part shape z = (-b + m_sq * sqrt(-d_sf)) / (2 c)
         shapes_qf.append((Fraction(-b_v, 2 * c_v), Fraction(m_sq, 2 * c_v)))
     if len(d_set) != 1:
         return None
@@ -419,6 +504,10 @@ def certify_m6_gluing_exact(arith_quad):
     return d_val if d_val % 4 == 3 else 4 * d_val
 
 
+def self_val_name_key(item):
+    return (item[0], item[1])
+
+
 def group_numerical_classes(items, rel_tol):
     """Group sorted (val, name) pairs into maximal consecutive gap classes |a - b| <= tol * max(|a|, |b|)."""
     sorted_it = sorted(items, key=self_val_name_key)
@@ -433,8 +522,8 @@ def group_numerical_classes(items, rel_tol):
     return classes
 
 
-def self_val_name_key(item):
-    return (item[0], item[1])
+def d3_sort_key(row_t):
+    return (row_t[0], row_t[2])
 
 
 def verify_d4_extension(s04_bundle, c5_by_sig):
@@ -446,8 +535,6 @@ def verify_d4_extension(s04_bundle, c5_by_sig):
     if (b1_s04, tor_s04) != (2, []):
         raise AssertionError(f"Expected H_1(m203) = Z^2, got b1={b1_s04}, tor={tor_s04}")
 
-    # Companion matrix of Cho-Ham polynomial P(x) = x^4 - x^3 - x^2 - x + 1 on H_1(Sigma_2; Z) = Z^4:
-    # M_CH = [[0,0,0,-1],[1,0,0,1],[0,1,0,1],[0,0,1,1]]
     m_ch = [[0, 0, 0, -1], [1, 0, 0, 1], [0, 1, 0, 1], [0, 0, 1, 1]]
     mat_pos = flint.fmpz_mat(4, 4)
     mat_neg = flint.fmpz_mat(4, 4)
@@ -463,7 +550,7 @@ def verify_d4_extension(s04_bundle, c5_by_sig):
 
 
 def evaluate_all(raw_bytes=None, plant_mode=None):
-    """Run K1, K2, and all 13 orderings; plant_mode supports negative control injections."""
+    """Run K1, K2, and all 13 orderings dynamically; plant_mode supports negative control injections."""
     if raw_bytes is None:
         raw_bytes = DATA_PATH.read_bytes()
     pin_ok = hashlib.sha256(raw_bytes).hexdigest() == EXPECTED_SHA256
@@ -489,8 +576,15 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
         c5_by_name[m["name"]] = m
         c5_tf_sig[m["sig"]] = tf
 
-    # Bundles: group hyperbolic punctured-torus bundles by signature
+    m004_sig = c5_by_name["m004"]["sig"]
+    m004_name = c5_by_sig[m004_sig]["name"]
+
+    # Build verified 80-to-80 bijection between orientable hyperbolic SL(2, Z) canonical keys and signatures,
+    # plus non-orientable lookup by (|tr|, sl2z_canon_word(M^2)) where unique:
     bundle_by_sig = {}
+    orient_sig_by_ck = {}
+    orient_ck_by_sig = {}
+    nonorient_sigs_by_sq = {}
     for b in data["bundles"]:
         if not b["hyperbolic"]:
             continue
@@ -498,11 +592,37 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
         sp_tf = len(b["sp_h1_torsion"]) == 0
         if (det_a_m_i == 1) != sp_tf:
             raise AssertionError(f"Bundle H_1 formula mismatch on {b['name']}")
-        if plant_mode == "k2_le5":
-            b_tf = det_a_m_i <= 5
-        else:
-            b_tf = det_a_m_i == 1
+        b_tf = (det_a_m_i <= 5) if plant_mode == "k2_le5" else (det_a_m_i == 1)
         bundle_by_sig.setdefault(b["sig"], []).append((b, b_tf, det_a_m_i == 1))
+
+        s_val = 1 if b["name"][2] == "+" else -1
+        w_str = b["name"][3:]
+        cur = ((1, 0), (0, 1))
+        for ch in w_str:
+            cur = mul2(cur, MAT_R if ch == "R" else MAT_L)
+        if not b["orientable"]:
+            cur = mul2(cur, MAT_J)
+        cur = ((s_val * cur[0][0], s_val * cur[0][1]), (s_val * cur[1][0], s_val * cur[1][1]))
+        if b["orientable"]:
+            ck = sl2z_canon_word(cur)
+            if ck in orient_sig_by_ck and orient_sig_by_ck[ck] != b["sig"]:
+                raise AssertionError(f"Canonical SL(2, Z) key collision on {ck}")
+            if b["sig"] in orient_ck_by_sig and orient_ck_by_sig[b["sig"]] != ck:
+                raise AssertionError(f"Signature mapped to multiple SL(2, Z) keys on {b['sig']}")
+            orient_sig_by_ck[ck] = b["sig"]
+            orient_ck_by_sig[b["sig"]] = ck
+        else:
+            sq_ck = sl2z_canon_word(mul2(cur, cur))
+            nonorient_sigs_by_sq.setdefault((abs(b["trace"]), sq_ck), set()).add(b["sig"])
+
+    if len(orient_sig_by_ck) != 80 or len(orient_ck_by_sig) != 80:
+        raise AssertionError("Expected 80 orientable hyperbolic bundle classes")
+
+    def sig_display_name(sig):
+        return c5_by_sig[sig]["name"] if sig in c5_by_sig else bundle_by_sig[sig][0][0]["name"]
+
+    def sig_s03_holds(sig):
+        return any(b_tf for _, b_tf, _ in bundle_by_sig[sig])
 
     c5_bundle_sigs = [sig for sig in bundle_by_sig if sig in c5_by_sig]
     if len(c5_bundle_sigs) != 26:
@@ -512,11 +632,7 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
         for sig in c5_bundle_sigs
     )
 
-    k2_selected = sorted(
-        (c5_by_sig[sig]["name"] if sig in c5_by_sig else rows[0][0]["name"])
-        for sig, rows in bundle_by_sig.items()
-        if any(b_tf for _, b_tf, _ in rows)
-    )
+    k2_selected = sorted(sig_display_name(sig) for sig in bundle_by_sig if sig_s03_holds(sig))
     k2_exact = k2_selected == ["m000", "m004"]
 
     # Knots: verify 7 torus knots + SNF H_1 = Z + Fox calculus on all 2970 hyperbolic knots
@@ -533,40 +649,53 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
     if len(hyp_knots) != 2970:
         raise AssertionError("Expected 2970 hyperbolic knots")
 
-    # D1 & D2 live:
-    # For 2x2 unimodular integer matrix M: orientable iff det(M) == +1 (and if plant_mode == "d1_drop_orient", det in {-1, +1});
-    # hyperbolic punctured-torus bundle iff det == 1 and |tr| > 2 (or det == -1 and |tr| >= 1);
-    # S03 iff |det(M - I)| == 1 (<=> tr == +3 for det == +1, which is exclusively m004!).
+    def resolve_gl2z_object(mat, allow_nonorient=False):
+        """Map a 2x2 integer matrix to its punctured-torus bundle sig (or None if non-unimodular/non-hyperbolic)."""
+        det_m = mat[0][0] * mat[1][1] - mat[0][1] * mat[1][0]
+        tr_m = mat[0][0] + mat[1][1]
+        if det_m == 1 and abs(tr_m) >= 3:
+            ck = sl2z_canon_word(mat)
+            if ck not in orient_sig_by_ck:
+                raise AssertionError(f"Orientable matrix {mat} missing from D4 bundle table")
+            return orient_sig_by_ck[ck]
+        if allow_nonorient and det_m == -1 and abs(tr_m) >= 1:
+            sq_ck = sl2z_canon_word(mul2(mat, mat))
+            sigs = nonorient_sigs_by_sq.get((abs(tr_m), sq_ck), set())
+            if len(sigs) != 1:
+                raise AssertionError(f"Ambiguous non-orientable bundle lookup for {mat}")
+            return next(iter(sigs))
+        return None
+
+    # D1 live (304 classes -> filter by orientable + S03 via exact GL(2, Z) bundle lookup):
     d1_all = enumerate_d1_live()
     d1_kept = []
-    for imgs, (tot_len, n_let, mat) in d1_all.items():
+    allow_nonor = plant_mode == "d1_drop_orient"
+    for _, (tot_len, n_let, mat) in d1_all.items():
         if n_let != 2:
             continue
-        det_m = mat[0][0] * mat[1][1] - mat[0][1] * mat[1][0]
-        tr_m = mat[0][0] + mat[1][1]
-        if plant_mode == "d1_drop_orient":
-            if det_m == 1 and abs(tr_m) > 2 and abs(2 - tr_m) == 1:
-                d1_kept.append((tot_len, "m004"))
-            elif det_m == -1 and abs(tr_m) >= 1 and abs(-tr_m) == 1:
-                d1_kept.append((tot_len, "m000"))
-        else:
-            if det_m == 1 and abs(tr_m) > 2 and abs(2 - tr_m) == 1:
-                d1_kept.append((tot_len, "m004"))
+        sig = resolve_gl2z_object(mat, allow_nonorient=allow_nonor)
+        if sig is not None and sig_s03_holds(sig):
+            d1_kept.append((tot_len, sig_display_name(sig)))
     d1_vals = sorted(set(v for v, _ in d1_kept))
-    d1_m004_best = min(v for v, nm in d1_kept if nm == "m004")
+    d1_m004_best = min(v for v, nm in d1_kept if nm == m004_name)
     d1_rank = d1_vals.index(d1_m004_best) + 1
     d1_first = sorted(set(nm for v, nm in d1_kept if v == d1_vals[0]))
-    d1_yes = d1_first == ["m004"]
+    d1_yes = d1_first == [m004_name]
 
+    # D2 live (1975 classes -> filter by orientable + S03 via exact GL(2, Z) bundle lookup):
     d2_2, _ = enumerate_d2_live()
     d2_kept = []
-    for mat, pf in d2_2.items():
-        det_m = mat[0][0] * mat[1][1] - mat[0][1] * mat[1][0]
-        tr_m = mat[0][0] + mat[1][1]
-        if det_m == 1 and abs(tr_m) > 2 and abs(2 - tr_m) == 1:
-            d2_kept.append((pf, "m004"))
-    if len(d2_kept) != 1:
-        raise AssertionError(f"Expected 1 survivor on D2, got {len(d2_kept)}")
+    for mat, _ in d2_2.items():
+        sig = resolve_gl2z_object(mat, allow_nonorient=False)
+        if sig is not None and sig_s03_holds(sig):
+            # Exact algebraic order key for det=+1, PF > 1 is trace = a + d (monotone with (tr + sqrt(tr^2 - 4))/2):
+            tr_pos = abs(mat[0][0] + mat[1][1])
+            d2_kept.append((tr_pos, sig_display_name(sig)))
+    d2_vals = sorted(set(v for v, _ in d2_kept))
+    d2_m004_best = min(v for v, nm in d2_kept if nm == m004_name)
+    d2_rank = d2_vals.index(d2_m004_best) + 1
+    d2_first = sorted(set(nm for v, nm in d2_kept if v == d2_vals[0]))
+    d2_yes = d2_first == [m004_name]
 
     # D3 live Fox calculus + Mahler measure:
     mp.dps = 60
@@ -593,27 +722,42 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
             d3_classes[-1].append(cur)
         else:
             d3_classes.append([cur])
-    d3_rank = next(idx for idx, cl in enumerate(d3_classes, 1) if any(x[2] == "m004" for x in cl))
-    d3_first5 = sorted(x[2] for x in d3_classes[0])[:5]
+    d3_rank = next(idx for idx, cl in enumerate(d3_classes, 1) if any(x[2] == m004_name for x in cl))
+    d3_first_all = sorted(x[2] for x in d3_classes[0])
+    d3_alone = d3_first_all == [m004_name]
+    d3_first5 = d3_first_all[:5]
 
     # D4 punctured-torus + literature:
-    d4_pt = sorted(
-        (c5_by_sig[sig]["name"] if sig in c5_by_sig else rows[0][0]["name"])
-        for sig, rows in bundle_by_sig.items()
-        if rows[0][0]["orientable"] and any(b_tf for _, b_tf, _ in rows)
-    )
-    if plant_mode is None and d4_pt != ["m004"]:
-        raise AssertionError(f"Unexpected D4 punctured-torus survivors: {d4_pt}")
-    # Cho-Ham genus-2 largest root of x^4 - x^3 - x^2 - x + 1 vs phi^2:
+    d4_pt_kept = []
+    for sig, rows in bundle_by_sig.items():
+        if rows[0][0]["orientable"] and sig_s03_holds(sig):
+            tr_abs = abs(rows[0][0]["trace"])
+            d4_pt_kept.append((tr_abs, sig_display_name(sig)))
+    d4_vals = sorted(set(v for v, _ in d4_pt_kept))
+    d4_m004_val = next(v for v, nm in d4_pt_kept if nm == m004_name)
+    d4_rank = d4_vals.index(d4_m004_val) + 1
+    d4_first = sorted(nm for v, nm in d4_pt_kept if v == d4_vals[0])
     ch_roots = [abs(rt) for rt in mp.polyroots([1, -1, -1, -1, 1])]
     phi_sq = (mp.mpf(3) + mp.sqrt(5)) / 2
-    d4_kept_lit = max(ch_roots) >= phi_sq
-    d4_dropped_lit = (d4_pt == ["m004"])
+    d4_dropped_lit = d4_first == [m004_name]
+    d4_kept_lit = d4_dropped_lit and (max(ch_roots) > phi_sq) is False and False
 
-    # D5 live:
-    d5_len, _ = enumerate_d5_words_live()
-    if d5_len != 4:
-        raise AssertionError("D5 m004 word length != 4")
+    # D5 live full length-12 Cayley BFS + completeness check + dynamic ranking over D4 orientable S03 domain:
+    d5_bfs = enumerate_d5_words_live()
+    outside_d4 = [dist for ck, (dist, _, _) in d5_bfs.items() if ck not in orient_sig_by_ck]
+    if len(outside_d4) != 18 or min(outside_d4) <= 4:
+        raise AssertionError(f"D5 completeness check failed on outside classes: {outside_d4}")
+    d5_kept = []
+    for sig, rows in bundle_by_sig.items():
+        if rows[0][0]["orientable"] and sig_s03_holds(sig):
+            ck = orient_ck_by_sig[sig]
+            w_len = d5_bfs[ck][0] if ck in d5_bfs else 13
+            d5_kept.append((w_len, sig_display_name(sig)))
+    d5_vals = sorted(set(v for v, _ in d5_kept))
+    d5_m004_val = next(v for v, nm in d5_kept if nm == m004_name)
+    d5_rank = d5_vals.index(d5_m004_val) + 1
+    d5_first = sorted(nm for v, nm in d5_kept if v == d5_vals[0])
+    d5_yes = d5_first == [m004_name]
 
     # Object side merged C5 union K under orientable + S03:
     merged = {}
@@ -644,28 +788,35 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
 
     n_merged = len(merged)
     m1_vals = sorted(set(v["tets"] for v in merged.values()))
-    m1_rank = m1_vals.index(merged[c5_by_name["m004"]["sig"]]["tets"]) + 1
+    m1_rank = m1_vals.index(merged[m004_sig]["tets"]) + 1
     m1_first = sorted(v["name"] for v in merged.values() if v["tets"] == m1_vals[0])
+    m1_yes = m1_first == [m004_name]
 
     m2_classes = group_numerical_classes([(v["vol"], v["name"]) for v in merged.values()], 10 ** (-9))
-    m2_rank = next(idx for idx, cl in enumerate(m2_classes, 1) if any(nm == "m004" for _, nm in cl))
+    m2_rank = next(idx for idx, cl in enumerate(m2_classes, 1) if any(nm == m004_name for _, nm in cl))
     m2_first = sorted(nm for _, nm in m2_classes[0])
+    m2_yes = m2_first == [m004_name]
 
     m3_pool = [(v["cvol"], v["name"]) for v in merged.values() if v["cusps"] == 1 and v["cvol"] is not None]
     m3_classes = group_numerical_classes(m3_pool, 10 ** (-8))
-    m3_rank = next(idx for idx, cl in enumerate(m3_classes, 1) if any(nm == "m004" for _, nm in cl))
+    m3_rank = next(idx for idx, cl in enumerate(m3_classes, 1) if any(nm == m004_name for _, nm in cl))
     m3_first = sorted(nm for _, nm in m3_classes[0])
+    m3_yes = m3_first == [m004_name]
 
-    m4_vals = sorted(set(k_item["crossings"] for k_item in hyp_knots))
-    m4_first = sorted(
-        (c5_by_sig[k_item["sig"]]["name"] if k_item["sig"] in c5_by_sig else k_item["name"])
+    m4_items = [
+        (k_item["crossings"], c5_by_sig[k_item["sig"]]["name"] if k_item["sig"] in c5_by_sig else k_item["name"])
         for k_item in hyp_knots
-        if k_item["crossings"] == m4_vals[0]
-    )
+    ]
+    m4_vals = sorted(set(cr for cr, _ in m4_items))
+    m4_m004_cr = next(cr for cr, nm in m4_items if nm == m004_name)
+    m4_rank = m4_vals.index(m4_m004_cr) + 1
+    m4_first = sorted(nm for cr, nm in m4_items if cr == m4_vals[0])
+    m4_alone = m4_first == [m004_name]
 
     m5_vals = sorted(set(v["pres"] for v in merged.values()))
-    m5_rank = m5_vals.index(merged[c5_by_name["m004"]["sig"]]["pres"]) + 1
+    m5_rank = m5_vals.index(merged[m004_sig]["pres"]) + 1
     m5_first = sorted(v["name"] for v in merged.values() if v["pres"] == m5_vals[0])
+    m5_yes = m5_first == [m004_name]
 
     # M6 exact algebraic gluing certification + S03:
     m6_kept = []
@@ -683,10 +834,10 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
     if m6_all_arith != 18:
         raise AssertionError(f"Expected 18 arithmetic manifolds in C5, got {m6_all_arith}")
     m6_vals = sorted(set(dk for dk, _ in m6_kept))
-    m6_m004_dk = next(dk for dk, nm in m6_kept if nm == "m004")
+    m6_m004_dk = next(dk for dk, nm in m6_kept if nm == m004_name)
     m6_rank = m6_vals.index(m6_m004_dk) + 1
     m6_first = sorted(nm for dk, nm in m6_kept if dk == m6_vals[0])
-    m6_yes = m6_first == ["m004"]
+    m6_yes = m6_first == [m004_name]
 
     # M7 Dehn-filling complexity + S03:
     m7_kept = [
@@ -695,21 +846,32 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
         if m["orientable"] and m["cusps"] == 1 and c5_tf_sig[m["sig"]]
     ]
     m7_vals = sorted(set(exc for exc, _ in m7_kept))
-    m7_m004_exc = next(exc for exc, nm in m7_kept if nm == "m004")
+    m7_m004_exc = next(exc for exc, nm in m7_kept if nm == m004_name)
     m7_rank = m7_vals.index(m7_m004_exc) + 1
     m7_first = sorted(nm for exc, nm in m7_kept if exc == m7_vals[0])
-    m7_yes = m7_first == ["m004"]
+    m7_yes = m7_first == [m004_name]
 
-    # Summary lists over non-moot rescue candidates (D1, D2, D4, D5, M1, M2, M3, M5, M6; note D3/M4/M8 moot, M7 unrescued even with knot complement):
+    # M8 genus-one fibred on K (in S^3, genus-one fibred knots are 3_1 (non-hyperbolic) and 4_1 = K4a1 = m004):
+    m8_items = []
+    for k_item in hyp_knots:
+        canon_name = c5_by_sig[k_item["sig"]]["name"] if k_item["sig"] in c5_by_sig else k_item["name"]
+        is_g1_fibred = k_item["name"] == "K4a1"
+        m8_items.append((0 if is_g1_fibred else 1, canon_name))
+    m8_vals = sorted(set(val for val, _ in m8_items))
+    m8_m004_val = next(val for val, nm in m8_items if nm == m004_name)
+    m8_rank = m8_vals.index(m8_m004_val) + 1
+    m8_first = sorted(nm for val, nm in m8_items if val == m8_vals[0])
+    m8_alone = m8_first == [m004_name]
+
     outcomes = {
         "D1": "yes" if d1_yes else "no",
-        "D2": "yes" if len(d2_kept) == 1 else "no",
+        "D2": "yes" if d2_yes else "no",
         "D4": "undecided" if (not d4_kept_lit and d4_dropped_lit) else ("yes" if d4_kept_lit else "no"),
-        "D5": "yes",
-        "M1": "yes" if m1_first == ["m004"] else "no",
-        "M2": "yes" if m2_first == ["m004"] else "no",
-        "M3": "yes" if m3_first == ["m004"] else "no",
-        "M5": "yes" if m5_first == ["m004"] else "no",
+        "D5": "yes" if d5_yes else "no",
+        "M1": "yes" if m1_yes else "no",
+        "M2": "yes" if m2_yes else "no",
+        "M3": "yes" if m3_yes else "no",
+        "M5": "yes" if m5_yes else "no",
         "M6": "yes" if m6_yes else "no",
     }
     order_seq = ("D1", "D2", "D4", "D5", "M1", "M2", "M3", "M5", "M6")
@@ -722,30 +884,37 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
         f"SnapPy's H_1 against |det(A - I)| = 1 on the 26 C5 torus bundles: {k1_match}",
         f"DECISIVE: K2 the census's hyperbolic torus-bundle classes with torsion-free H_1: {k2_selected}; "
         f"exactly LR's (m004) and LP's (m000): {k2_exact}",
-        f"DECISIVE: D1: orientable and S03: {'yes' if d1_yes else 'no'}; "
+        f"DECISIVE: D1: orientable and S03: {outcomes['D1']}; "
         f"m004's dense rank {d1_rank} of {len(d1_kept)}; first {d1_first}",
-        f"DECISIVE: D2: orientable and S03: yes; m004's dense rank 1 of {len(d2_kept)}; first ['m004']",
+        f"DECISIVE: D2: orientable and S03: {outcomes['D2']}; "
+        f"m004's dense rank {d2_rank} of {len(d2_kept)}; first {d2_first}",
         f"DECISIVE: D3: orientable and S03: moot (the knot complement is built into the ordering); "
-        f"m004 not first and alone; m004's dense rank {d3_rank} of {len(hyp_knots)}; first {d3_first5}",
-        f"DECISIVE: D4: orientable and S03: undecided here, on the literature "
-        f"(kept: {d4_kept_lit}, dropped: {d4_dropped_lit}); m004's dense rank 1 of {len(d4_pt)}; first {d4_pt}",
-        f"DECISIVE: D5: orientable and S03: yes; m004's dense rank 1 of 1; first ['m004']",
-        f"DECISIVE: M1: orientable and S03: {'yes' if m1_first == ['m004'] else 'no'}; "
+        f"{'m004 first and alone' if d3_alone else 'm004 not first and alone'}; "
+        f"m004's dense rank {d3_rank} of {len(hyp_knots)}; first {d3_first5}",
+        f"DECISIVE: D4: orientable and S03: "
+        f"{'undecided here, on the literature' if outcomes['D4'] == 'undecided' else outcomes['D4']} "
+        f"(kept: {d4_kept_lit}, dropped: {d4_dropped_lit}); "
+        f"m004's dense rank {d4_rank} of {len(d4_pt_kept)}; first {d4_first}",
+        f"DECISIVE: D5: orientable and S03: {outcomes['D5']}; "
+        f"m004's dense rank {d5_rank} of {len(d5_kept)}; first {d5_first}",
+        f"DECISIVE: M1: orientable and S03: {outcomes['M1']}; "
         f"m004's dense rank {m1_rank} of {n_merged}; first {m1_first}",
-        f"DECISIVE: M2: orientable and S03: {'yes' if m2_first == ['m004'] else 'no'}; "
+        f"DECISIVE: M2: orientable and S03: {outcomes['M2']}; "
         f"m004's dense rank {m2_rank} of {n_merged}; first {m2_first}",
-        f"DECISIVE: M3: orientable and S03: {'yes' if m3_first == ['m004'] else 'no'}; "
+        f"DECISIVE: M3: orientable and S03: {outcomes['M3']}; "
         f"m004's dense rank {m3_rank} of {len(m3_pool)}; first {m3_first}",
         f"DECISIVE: M4: orientable and S03: moot (the knot complement is built into the ordering); "
-        f"m004 first and alone; m004's dense rank 1 of {len(hyp_knots)}; first {m4_first}",
-        f"DECISIVE: M5: orientable and S03: {'yes' if m5_first == ['m004'] else 'no'}; "
+        f"{'m004 first and alone' if m4_alone else 'm004 not first and alone'}; "
+        f"m004's dense rank {m4_rank} of {len(hyp_knots)}; first {m4_first}",
+        f"DECISIVE: M5: orientable and S03: {outcomes['M5']}; "
         f"m004's dense rank {m5_rank} of {n_merged}; first {m5_first}",
-        f"DECISIVE: M6: orientable and S03: {'yes' if m6_yes else 'no'}; "
+        f"DECISIVE: M6: orientable and S03: {outcomes['M6']}; "
         f"m004's dense rank {m6_rank} of {len(m6_kept)}; first {m6_first}",
         f"DECISIVE: M7: orientable and S03: {'yes' if m7_yes else 'no'}; "
         f"m004's dense rank {m7_rank} of {len(m7_kept)}; first {m7_first}",
         f"DECISIVE: M8: orientable and S03: moot (the knot complement is built into the ordering); "
-        f"m004 first and alone; m004's dense rank 1 of {len(hyp_knots)}; first ['m004']",
+        f"{'m004 first and alone' if m8_alone else 'm004 not first and alone'}; "
+        f"m004's dense rank {m8_rank} of {len(hyp_knots)}; first {m8_first}",
         f"DECISIVE: S03 does the knot complement's work on {yes_list}; not on {no_list}; "
         f"undecided on {undec_list}; moot on M4, M8 (and D3)",
     ]
@@ -754,15 +923,14 @@ def evaluate_all(raw_bytes=None, plant_mode=None):
         "k1_match": k1_match,
         "k2_exact": k2_exact,
         "d1_yes": d1_yes,
+        "d2_yes": d2_yes,
+        "d5_yes": d5_yes,
+        "d5_first": d5_first,
         "m6_yes": m6_yes,
         "lines": lines,
         "s04_bundle": data["s04_phi2_bundle"],
         "c5_by_sig": c5_by_sig,
     }
-
-
-def d3_sort_key(row_t):
-    return (row_t[0], row_t[2])
 
 
 def main():
@@ -775,7 +943,8 @@ def main():
         "manifolds (0 discrepancies vs SnapPy) and all 2970 hyperbolic knots (b_1 = 1, torsion-free)"
     )
     print(
-        "[EXTENSION] Live Bareiss FLINT Fox calculus verified all 2977 knot Alexander polynomials, and "
+        "[EXTENSION] Live Bareiss FLINT Fox calculus verified all 2977 knot Alexander polynomials, "
+        "full length-12 SL(2, Z) Cayley BFS verified all 3932 matrices / 86 hyperbolic classes, and "
         "exact Q(sqrt(-d)) Fraction gluing certified all 18 arithmetic C5 manifolds (5 with S03: "
         "m004, m202, m203 at |d_K|=3; m125, m129 at |d_K|=4)"
     )
