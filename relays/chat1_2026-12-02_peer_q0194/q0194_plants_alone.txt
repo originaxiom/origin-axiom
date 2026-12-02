@@ -1,0 +1,10 @@
+plant H1 alone, its check holds: False
+plant H1 exit 1
+plant H2 alone, its check holds: False
+plant H2 exit 1
+plant H3 alone, its check holds: False
+plant H3 exit 1
+plant H4 alone, its check holds: False
+plant H4 exit 1
+plant H5 alone, its check holds: False
+plant H5 exit 1

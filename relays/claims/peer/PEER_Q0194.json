@@ -1,0 +1,21 @@
+{
+ "card": "Q0194",
+ "card_commit": "e2b7ebd59197e9c44478d03bb39cb656bd7937a3",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0194/q0194_check.py",
+  "sha256": "486beddf773caba3",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0194/q0194_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0194/q0194_check.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "901a22eca2567c74"
+ },
+ "note": "Extended, in own code (sympy, symbolic); nothing of the producer's read or run. All five parts hold. H1: with tau = e^eta, -d tau^2 + tau^2 h = e^(2 eta)(-d eta^2 + h); for h the unit hyperbolic metric the Milne metric is Ricci-flat. H2: for g = a(eta)^2 g_0, sqrt|g| g^{mu alpha} g^{nu beta} equals g_0's (diagonal h of free functions), so the Maxwell density is unchanged. H3: with the tetrad e^0 = a d eta, e^i = a dx^i / z and the Levi-Civita spin connection, D_g = a^-1 (D_{g_0} + (3/2)(a'/a) gamma^0) on a symbolic spinor, D_g (a^-3/2 psi) = a^-5/2 D_{g_0} psi, and the action density is unchanged. H4: for Psi = a^-3/2 psi, J^mu is a^-4 times g_0's; sqrt|g| J^eta, the unit-normal flux on eta = const and on z = const (a timelike boundary), and the norm density sqrt(h) a^3 Psi^dag Psi are all unchanged. H5: orthonormal F_ab scale as a^-2, the energy density as a^-4 and the total over the proper volume as a^-1; the density is a sum of squares, so a nonzero field has nonzero stress on the Ricci-flat Milne metric. Readings: the masked exponents as the 4D conformal weights give them (a^2 g_0, a^4, a^-4, a^-3/2, a^-5/2, a^-4, a^-2, a^-4, a^-1); the spin term's coefficient judged up to sign (+3/2 here, with gamma^0 squaring to -1 and the spinor connection fixed by gamma-compatibility); h hyperbolic in the upper half space. One plant per part, each caught (H3's omits the spin weight, as the card's control does); the control. These are standard conformal facts, checked symbolically on this chart. Known before: PEER_Q0159 (the Milne cone flat for hyperbolic slices), this seat's relays on the Milne cone (2026-10-29), PEER_Q0180, Q0184. New: nothing as mathematics. Not checked: the conformal bundle identification and domains as analysis, finite-energy integrability, the internal holonomy beyond a being constant on slices, scale-carrying boundary conditions, the core-and-end seam statement, P-887, Q0159, Q0008, the card's control and seals. Not blind (W-L1)."
+}

@@ -1,0 +1,6 @@
+DECISIVE: H1 {'conformal form': True, 'Ricci zero': True}: True
+DECISIVE: H2 {'weights cancel': True}: True
+DECISIVE: H3 {'spin term c': '3/2', '|c| = 3/2': True, 'covariance': True, 'action weights cancel': True}: True
+DECISIVE: H4 {'J^mu ~ a^-4': True, 'Gauss density': True, 'flux on eta = const': True, 'flux on z = const': True, 'norm density': True}: True
+DECISIVE: H5 {'F_ab ~ a^-2': True, 'energy density ~ a^-4': True, 'total ~ a^-1': True, 'density a sum of squares': True}: True
+DECISIVE: VERDICT: the card holds where this seat checks it (H1-H5): True; {'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True}
