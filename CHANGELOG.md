@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p THE ROOT'S PRICE SETTLED IN THE COUNT: Q0169 BANKED (P-886, P-887) (2026-12-02)
+
+- **`relays/THE_COUNT_2026-11-30_DRAFT.md`:** Q0169 is VERIFIED (ACCEPT and ACCEPT). With the frame's own S02 and S03 in
+  place of "a knot complement in S^3", m004 is first and alone on D1, D2, D5, M1, M2, M3 and M5, and on M4 and M8 with
+  built-ins only. On M6 two two-cusped members tie it, and on D4 it is undecided by the card's rule and no post hoc. On D3
+  and M7 nothing rescues it. The root's row now reads: one choice, the ordering, on nine orderings; two on D4 and M6; not
+  first on D3 and M7.
+
 ## S306p STEP 6'S TWO FLOORS TO BE RECONCILED BY THEIR SEATS (P-887) (2026-12-02)
 
 - **`docs/seats/agy-exp.md` M69, `agy-002.md` M87:** agy-exp's Q0148 (six switches, a 5-bit unitary floor) and agy-002's

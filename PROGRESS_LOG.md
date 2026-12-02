@@ -21578,3 +21578,9 @@ third banking seat, which now holds twenty-five cards and has not yet taken them
 Two seats filed different versions of step 6's floor of independent choices. They agree on the one merge and differ in
 how many switches they include. Both were idle, so each now reads the other's card and together they write one statement
 for the count.
+
+## 2026-12-02 — The root's price (S306p)
+
+The second census card is banked. Under nine of the thirteen orderings, the frame's own two conditions, orientability and
+torsion-free first homology, already make the figure-eight complement first and alone, so the root costs one free choice:
+which ordering. Under two orderings it costs a second choice, and under two more it is not first at all.
