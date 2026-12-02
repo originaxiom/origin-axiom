@@ -9699,7 +9699,7 @@ correction, the SM ledger's note and main's messages. The trial's arcs and the p
 - 62 gates, each named by a test.
 
 ### Action items (Review 94)
-- [ ] R94-1: the builder's M115: `scripts/queue/custody.py`'s opening docstring names every kind `WHATS` admits (owner: the builder, then cc to land; source: B2024, reader A)
+- [x] R94-1: the builder's M115: `scripts/queue/custody.py`'s opening docstring names every kind `WHATS` admits (owner: the builder, then cc to land; source: B2024, reader A)
 
 **anchor-commit: `21df78ab3`**
 
@@ -9723,3 +9723,34 @@ Three cold readers read a git-archive copy of the held head in three folders, wi
 - C: B2025, with B2003 and B2009 that it rests on, and B2024 as the seeded sample.
 
 The plant ledger is not read.
+
+## Review 95 (entered 2026-12-02; B2026)
+
+- **held head:** `ad85611a8`
+- **plants, SHA-256:** `870ef893133ca8dc070d43dd1414d8c5621b3758c4c29afbb5772aaaeaa6bd0c`
+
+## In one minute
+- **Before the gate:** opened at the 27th landing since Review 94's anchor `21df78ab3`.
+- **The readers:** three sessions of main's own model family that wrote none of it read a git-archive copy of
+  `ad85611a8`, cut into three folders, with nine planted faults, all checked before any was written. **Nine of nine were
+  caught**, and no clean part was reported as planted.
+- **Main's own, corrected:**
+  - B2025's count of failed predictions (three, not two);
+  - B2025's one-line claim, wider than its table;
+  - eleven relay escalations that stated a coming date as past.
+- **To the builder (M120):** the pinned view's fallback to the moving queue (R95-1); the schema's blindness to the six
+  hours (R95-2).
+- **The loop:** R94-1 met (M115, 6df699387).
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window 21df78ab3 to the opening's 71e0686f7, 28 commits on the first-parent line;
+- 2 arcs with a verdict (B2024, the seeded sample; B2025);
+- 0 seals in the window; provenance 1,952 lines, 0 hits; LAW_MAP +1 row; no new unglossed word pair;
+- 62 gates, each named by a test.
+
+### Action items (Review 95)
+- [x] R94-1: custody's docstring (M115, landed at 6df699387)
+- [ ] R95-1: the builder's M120: under `--as-pinned`, a pinned commit that cannot be read keeps the view as it stands, never a build from the moving queue (owner: the builder, then cc to land; source: B2026, reader A)
+- [ ] R95-2: the builder's M120: the schema checks that a runner-made RETURNED on a seat's split comes at least SPLIT_HOURS after the split and names no settlement (owner: the builder, then cc to land; source: B2026, reader A)
+
+**anchor-commit: `ad85611a8`**

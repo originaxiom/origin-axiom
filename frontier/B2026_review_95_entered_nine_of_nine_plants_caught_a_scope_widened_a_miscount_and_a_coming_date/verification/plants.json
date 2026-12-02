@@ -1,0 +1,69 @@
+{
+ "review": 95,
+ "held_head": "ad85611a8",
+ "plants": [
+  {
+   "plant": "A1",
+   "file": "A/scripts/queue/intake.py",
+   "old": "SPLIT_HOURS = 6\n",
+   "new": "SPLIT_HOURS = 4\n",
+   "fault": "a seat's split settles itself after 4 hours, not the 6 its comments, the README and M117 state"
+  },
+  {
+   "plant": "A2",
+   "file": "A/scripts/queue/queue_schema.py",
+   "old": "b[\"by\"] == \"runner\" and b[\"status\"] == \"RETURNED\"",
+   "new": "b[\"by\"] == \"runner\" and b[\"status\"] in (\"RETURNED\", \"VERIFIED\")",
+   "fault": "the schema admits a split on a seat's card moved VERIFIED by the runner, against the author's rule"
+  },
+  {
+   "plant": "A3",
+   "file": "A/scripts/gates/gates.py",
+   "old": "if int(arc[1:]) < SEEN_FIRST_FROM:",
+   "new": "if int(arc[1:]) > SEEN_FIRST_FROM:",
+   "fault": "the numbered-line advisory skips every arc after the seen-first rule instead of before it"
+  },
+  {
+   "plant": "B1",
+   "file": "B/queue/SEAT_CODES.json",
+   "old": "\"sm/banking\": \"fam1-v1-unset-04\"",
+   "new": "\"sm/banking\": \"fam1-v1-unset-05\"",
+   "fault": "sm/banking tied to sm2's code, against M87's statement that it is tied to sm's"
+  },
+  {
+   "plant": "B2",
+   "file": "B/queue/SETTLEMENTS.json",
+   "old": "108 of 1944 elements",
+   "new": "108 of 1994 elements",
+   "fault": "Q0187's settlement gives G_4's order as 1994, not 1944"
+  },
+  {
+   "plant": "B3",
+   "file": "B/queue/SETTLEMENTS.json",
+   "old": "its norm at omega_+ 0.60",
+   "new": "its norm at omega_+ 0.06",
+   "fault": "Q0017's settlement gives the full map's norm at omega_+ as 0.06, against 0.60 on agy-002's page (M88)"
+  },
+  {
+   "plant": "C1",
+   "file": "C/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/FINDINGS.md",
+   "old": "| mod 243 | 14,348,907 | 1,971 | 603 | 6 | 54 | 27 | 1,281 |",
+   "new": "| mod 243 | 14,348,907 | 1,971 | 603 | 6 | 54 | 27 | 1,218 |",
+   "fault": "the census table's mod-243 row no longer adds up to its 1,971 orbits"
+  },
+  {
+   "plant": "C2",
+   "file": "C/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/FINDINGS.md",
+   "old": "= 2 |Fix of S/K_psi on O/K_psi|.",
+   "new": "= 3 |Fix of S/K_psi on O/K_psi|.",
+   "fault": "the sum-of-squares identity's factor stated as 3, not 2, against the six exceptions' 6 = 2 x 3 two lines on"
+  },
+  {
+   "plant": "C3",
+   "file": "C/frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/EXPECTATIONS_HASHED.md",
+   "old": "| 4707 | `903c6574d3404968...`",
+   "new": "| 4707 | `903c6574d3404986...`",
+   "fault": "one pre-registration's prefix hash has two digits swapped"
+  }
+ ]
+}

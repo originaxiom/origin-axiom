@@ -1,4 +1,4 @@
-"""B2025's lock (seconds): the expectations' six prefix hashes; the committed census and criterion tables; no
+"""B2025's lock (seconds): the expectations' seven prefix hashes (six before filing, one after); the committed census and criterion tables; no
 disagreement in the left-out run; and B2004's reduction rechecked on two 72-point orbits."""
 import ast, hashlib, pathlib, re, sys
 import numpy as np

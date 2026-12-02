@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1722 |
-| … PROVED | 1215 |
+| arcs with a verdict file | 1723 |
+| … PROVED | 1216 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2026 | PROVED | “REVIEW 95 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own B2025 miscount of failed predictions, its widened one-line scope and eleven relay escalations stating a coming…” |
 | B2025 | PROVED | “LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 neve…” |
 | B2024 | PROVED | “REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM…” |
 | B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
@@ -42,7 +43,6 @@
 | B2017 | PROVED | “LISTENING 31, THE CENSUS (PROVED for its checks; data-free): over every orbit of the moves on every leaf at mod 27, 25, 49 and the primes 5 to 13 (417 orbits; 21 at mod 49 above 2400 points left out), the six-move sum's…” |
 | B2016 | PROVED | “LISTENING 30, THE NULL CONTROL (PROVED for its checks; data-free): the whole's small group with the same six moves, acting on the cosets of every class of its subgroups (45 at mod 27, 100 at mod 81), halves in the whole…” |
 | B2015 | PROVED | “LISTENING 29, THE SIX-MOVE RATE LAW, THE FREEZE AND THE FULL SPECTRUM AT MOD 729 (PROVED for its checks; data-free): on the largest orbit over the common point the six-move sum's largest eigenvalue below 6 is exactly 2…” |
-| B2014 | PROVED | “LISTENING 28, THE SEATS' CLAIMS FOR EVERY RUNG CHECKED ON MAIN (PROVED for its checks; data-free): the six moves are two walks, W+ = L + X + R^-1 (the orbit of L under omega's exchange) and W- = R + L^-1 + X^-1, which c…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p REVIEW 95 ENTERED (B2026): NINE OF NINE PLANTS CAUGHT; MAIN'S OWN THREE FAULTS CORRECTED (P-885, P-887) (2026-12-02)”
 - “S306p B2025 DATED NOTE: AGY'S AGY-L1, NOTHING SWITCHES ON UP THE 5- AND 7-TOWERS (P-887) (2026-12-02)”
 - “S306p B2025 DATED NOTE: AGY-EXP'S AX-L2, THE STEP TO EVERY LEVEL REDUCED TO ONE COUNT (P-887) (2026-12-02)”
 - “S306p Q0187 SETTLED RETURNED: ONE IDENTITY FALSE AS WRITTEN (P-885) (2026-12-02)”
@@ -60,11 +61,10 @@
 - “S306p B2025 DATED NOTE: AGY-EXP'S AX-L1, B2009'S SIX EXCEPTIONS ON ALL 18 PREDICTED ORBITS AT MOD 243 (P-887) (2026-12-02)”
 - “S306p M118 LANDED (A SEEN-FIRST ADVISORY FOR A NUMBERED LINE); B2025 SEEN FIRST COMPLETED; AGY-002'S BLIND CHECK SAME 12/12 (P-885, P-887) (2026-12-02)”
 - “S306p A SEEN-FIRST ADVISORY FOR AN ARC IN A NUMBERED LINE (the framework's thin path; P-885; main's M118) (2026-12-02)”
-- “S306p B2025 DATED NOTE: THE WHOLE'S-FORM HALVING DERIVED ON ALL 8 SUCH ORBITS AT MOD 27 AND 81; CARDS TO IDLE SEATS (P-885, P-887) (2026-12-02)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-02, S306p: LISTENING 32 (B2025, PROVED for its checks; a weave result; data-free)).** Listening resumed at the author's word: it ends in silence, and the object is not silent up the 3-tower. The halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 never halve. B2009's criterion read on every orbit at mod 27 and 81 sorts every orbit classified, and predicted the Markoff orbit of (3,3,3) at mod 243 (5832 points) before its run. Two predictions and one control failed, kept as written. The reduction and the clean case are B2004's and B2009's, re-derived by main before it read them (dis…”
+“LATEST (2026-12-02, S306p: REVIEW 95 ENTERED (B2026, PROVED, a process arc)).** Three cold readers of the window from Review 94's anchor caught nine of nine planted faults. They also found three faults of main's own: a miscount of B2025's failed predictions, its one-line claim wider than its table, and eleven relay escalations stating a coming date as past. All three are corrected. Two items go to the builder: the pinned view's fallback and the schema's six hours.”
 
 ## Completeness (nothing skipped silently)
 

@@ -2,7 +2,8 @@
 
 **Verdict: PROVED for its checks (data-free).** Main, 2026-12-02, in the author's /loop after his ruling that listening
 ends in silence (roadmap rule 4). Six pre-registrations hashed before their runs; two predictions and one control failed,
-kept as written. Register row P-887. **0 of 19.**
+kept as written. [CORRECTED 2026-12-02, Review 95 (reader C): three predictions failed, E3 (mod 81 is not silent), P1
+and L2, and one control, P3; E3's failure is the census's own news, reported below as "not silent".] Register row P-887. **0 of 19.**
 
 ## Seen first (and late, disclosed)
 
@@ -75,7 +76,10 @@ Two read-outs of that criterion, on every orbit of at most 1200 points at mod 27
   - (a') exactly where psi is trivial, which is B2009's derivation with nothing excepted;
   - (a) exactly where rho factors, psi has order 3 and C fixes points;
   - no halving everywhere else.
-  - Main's control P3 failed: on leaf 18 at mod 81, rho factors and the orbits do not halve (psi of order 6). Factoring
+  - Main's control P3 failed: on leaf 18 at mod 81, rho factors and the orbits do not halve (psi of order 6).
+    [ADDED 2026-12-02, Review 95: the control's orbits are the 324-point ones through (0,3,3), (0,3,24), (0,3,30)
+    (`targeted.py`, `stabilizer.py`); leaf 18 at mod 81 also holds 648-point orbits with psi of order 3, agy-002's
+    regime II.] Factoring
     alone was not the criterion; the stabilizer's part decides.
 - **This is a read-out on the orbits run, not a law.** Why psi of order 3 with C fixing points gives exactly the three
   left-out modes is B2009's six exceptions on omega's orbit; on the other (a) orbits it is not derived.

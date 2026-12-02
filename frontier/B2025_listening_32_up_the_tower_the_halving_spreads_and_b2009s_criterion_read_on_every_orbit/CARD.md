@@ -7,7 +7,9 @@ Written 2026-12-02, after the runs. Data-free. 0 of 19.
 The line was run in main's drafts, one step at a time. Each step's expectation was written into one file and hashed
 before its run, and the file was only appended to. That file is carried here verbatim (`verification/EXPECTATIONS.md`).
 Its six pre-registrations are matched to the hashes printed before each run in `EXPECTATIONS_HASHED.md`. Two predictions
-failed and one control failed; all three are kept as written.
+failed and one control failed; all three are kept as written. [CORRECTED 2026-12-02, Review 95 (reader C): three
+predictions failed (E3, P1, L2) and one control (P3); a seventh pre-registration, for B2009's exceptions on other
+orbits, was added after filing and is labelled so in `EXPECTATIONS_HASHED.md`.]
 
 ## Seen first, and seen late (disclosed)
 

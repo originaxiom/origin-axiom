@@ -21768,3 +21768,9 @@ mod 729. Main checked the identity by hand. What remains is an upper bound.
 A seat ran the same census up the towers of 5 and 7 and found the halving nowhere. Where the decisive character
 survives there at all, it never goes quiet at a point, as the rule found at 3 says it must not. The next question is
 whether the halving survives when 3 is mixed with another prime.
+
+## 2026-12-02 — Review 95 (B2026)
+
+Three readers who wrote none of the window read it cold, with nine faults hidden in their copy, and found all nine. They
+also found three real slips of main's own: a miscount of its failed predictions, a summary wider than its table, and a
+date in the future stated as past. All are corrected, and two gaps in the new rules go to the builder.

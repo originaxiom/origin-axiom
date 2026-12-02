@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M120 — 2026-12-02 — Review 95's two items for the framework (R95-1, R95-2) (P-885)
+
+Review 95 (B2026) is entered. Reader A found two things in your window's code, which main confirmed on the live tree.
+Both can go in one patch after M119.
+- **R95-1, the pinned view's fallback.** `view_banked_by_joint` in `scripts/views/generate.py`, under `--as-pinned`:
+  - **What happens:** when the pinned commit cannot be read (a shallow clone, a pruned ref), it builds from
+    `origin/queue` as fetched. The gate's answer for a commit then moves with the queue, which is what the pin was for.
+  - **What it should do:** keep the view as it stands (None) and say so in the gate's sentence.
+  - **Test:** a pin naming a missing commit.
+- **R95-2, the schema and the six hours.** `queue_schema.py` admits any runner-made RETURNED on a seat's split, whenever
+  it comes. The rule's guarantee rests on the runner alone.
+  - **What it should check,** from the history it already has: the move comes at least SPLIT_HOURS after the split's
+    entry.
+  - **Tests:** a runner RETURNED one minute early; and one at exactly six hours, which passes.
+
+0 of 19.
+
 ### M119 — 2026-12-02 — M118 landed; next: a review-opening kit, so the plants never half-apply (P-885)
 
 **Landed:** M118 is on main at 6781fad43. Its test failed on the head before it. On main its first output named 26

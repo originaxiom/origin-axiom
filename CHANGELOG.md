@@ -1,5 +1,14 @@
 # Changelog
 
+## S306p REVIEW 95 ENTERED (B2026): NINE OF NINE PLANTS CAUGHT; MAIN'S OWN THREE FAULTS CORRECTED (P-885, P-887) (2026-12-02)
+
+- **frontier/B2026_*:** three cold readers on a git-archive copy of ad85611a8, with nine sealed plants (SHA-256
+  870ef893...bd0c), caught all nine. Lock test in verification/.
+- **Corrected:** B2025's failed predictions (three: E3, P1, L2), its one-line scope (mod 27 and 81), its seven
+  pre-registrations; docs/RELAY_LEDGER.md, eleven escalations ("would age past").
+- **docs/seats/cld-advisor.md (M120):** R95-1, the pinned view's fallback; R95-2, the schema's six hours.
+- **docs/progress/REVIEWS.md:** Review 95 entered; R94-1 met; anchor ad85611a8. Six front pages refreshed.
+
 ## S306p B2025 DATED NOTE: AGY'S AGY-L1, NOTHING SWITCHES ON UP THE 5- AND 7-TOWERS (P-887) (2026-12-02)
 
 - **frontier/B2025_*:** agy's census at mod 125 and 343 (expectations first, a disjoint countercheck, a planted

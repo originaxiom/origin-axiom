@@ -1,0 +1,24 @@
+{
+ "id": "B2026",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2024",
+  "B2025"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 21df78ab3..ad85611a8",
+  "object": "the window's code, queue files, messages and Listening 32, read by three cold readers with nine sealed plants",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the trial's arcs and the plant ledger not read"
+ },
+ "claim_one_line": "REVIEW 95 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own B2025 miscount of failed predictions, its widened one-line scope and eleven relay escalations stating a coming date as past were corrected; two items to the builder (the pinned view's fallback, the schema's six hours)",
+ "weave_or_thread": "thread (a process review)"
+}

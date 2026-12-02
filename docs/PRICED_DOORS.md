@@ -910,3 +910,19 @@ Touched at Review 94 (its anchor `21df78ab3`). **The window (`d10e0bd11` to `21d
 - **Owed from this window:** R94-1.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-02 (Review 95)
+
+Touched at Review 95 (its anchor `ad85611a8`). **The window (`21df78ab3` to `ad85611a8`) holds:**
+- listening resumed at the author's word, ending in silence and not at an exit gate. Up the 3-tower the halving spreads
+  (3, 18 and 87 orbits at mod 27, 81 and 243) in families that replay the level below, and stays dark on the leaves
+  k = 18 mod 27 (B2025);
+- read on every orbit at mod 27 and 81, the earlier derivation's criterion (B2009) sorts where the halving holds. The
+  whole's form is derived on all its orbits at 27, 81 and 243, and its reach at every level is reduced to one count,
+  checked to mod 729. Nothing switches on up the 5- and 7-towers;
+- four disputed claims settled returned, each for a fault found plainly; a disputed claim now settles itself after six
+  hours if the lead writes nothing;
+- **Review 95 (B2026):** three cold readers caught nine of nine planted faults. A miscount of failed predictions, a
+  one-line claim wider than its table and eleven escalations stating a coming date as past are corrected.
+
+Nothing is compared with data. 0 of 19.
