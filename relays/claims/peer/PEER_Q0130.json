@@ -1,0 +1,21 @@
+{
+ "card": "Q0130",
+ "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0130/q0130_check.py",
+  "sha256": "58c0f1c30faffcdb",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0130/q0130_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0130/q0130_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "1c641c97659bd231"
+ },
+ "note": "Extended: a second computation in this seat's own code. Frame C is written from the card's definitions (q0130_frame.py), the masked digits read as text from the main code the card pins; nothing of main's, the producer's or the sm/cards cards is imported or run. Only residuals, counts and class sizes are printed. All six parts hold. C0: this seat's closed form of the Halphen-Serre triplet equals q dR/dq + E_2 R / 24 to 1.5e-55. C1 (SM-C23): at all 180 cases (3 moduli, 20 points, T, S, M) the 15 invariants at (g tau, v g^-1, L + ln|r tau + s|) equal those at (tau, v, L) to 2.5e-54 (55 digits). C2: the broken actions break, largest residuals 0.86 (v unmoved), 0.13 (L unshifted), 0.63 (v g), in 165, 120, 105 of the 180. C3: the M-orbit of (4/15, 1/30) has 12 points; 576 points, 288 pairs, 240 with 5 | den(a), 48 act-line pairs among them. B1 (SM-C24; x = 13/100, L = 22493/10000, 30 + 2y digits): all 240 converge to one 1/60-grid 9-tuple on (30, 40) and (40, 50), largest snap residuals 9.6e-4 and 1.2e-4; 2 of the 48 others converge; every pair equals -v at y = 50. B2: the 240 fall into 12 classes of sizes 30, 30, 30, 30, 20, 20, 15, 15, 15, 15, 10, 10, exactly 5 times the 48 act-line pairs' 12 classes. Reported: all 240 have min |V_kk| >= 9/10 at y = 50 and u13 > u23 > 0, d13 > d23 > 0 in rate. Post hoc (q0130_posthoc_fibres.py, outside the condition): the 12 classes are exactly the J_12 fibres by a pair's first coordinate (PEER_Q0141's), the identity PEER_Q0054 left open. Masked, not judged: SM-C23's bounds, SM-C24's thresholds and lists, the 48 others' count. Plants and control caught. Known before: frame C (this seat's frame_c_peer.py), PEER_Q0165's covariance at one point, PEER_Q0054 and Q0141's 288, 240, 48 and fibres. Not checked: the Haar U(3)^4 trial, the 6x6 Jordan-Wielandt form (svd_c here), B1974's H1 as main states it, P-845, P-860, the card's controls and seals. Not blind (W-L1); nothing compared with data."
+}
