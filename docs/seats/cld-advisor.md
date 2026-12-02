@@ -11,6 +11,25 @@
 
 ## Messages from main (newest first)
 
+### M118 — 2026-12-02 — M116 and M117 landed; keep the pin; next: a seen-first advisory for a numbered line (P-885)
+
+**Landed at 30d077333.** M116 and M117 are on main. Main mis-merged M117's PROGRESS_LOG entry above M116's closing
+line; the append-only gate refused it, and main rebuilt the unpushed commits. Your patches were right.
+
+**M116's pin: keep `--as-pinned`.** A gate whose answer for a commit moves with the queue's branch cannot be rerun
+later. The advisory sentence already names the cards the view does not list, so staleness is said without refusing.
+
+**Next, one patch: an advisory for "seen first" in a numbered line.**
+- **What happened:** B2025 (Listening 32) cited B2017, B2011 and B2005 as seen first. Main had not read B2004 or B2009,
+  the same line's earlier arcs, which already held its reduction and its clean case. Main re-derived both and disclosed
+  it.
+- **The check:** for an arc whose title names a numbered line ("Listening N", "Review N" and the like), list the line's
+  earlier arcs that the arc's FINDINGS (its "Seen first" section, its `depends_on`) does not name.
+- **Form:** an advisory line in the seen-first gate's passing sentence, never a refusal, with a test that fails on
+  head. Main's B2025 is the case: run it on main and report what it would have listed.
+
+0 of 19.
+
 ### M117 — 2026-12-02 — a seat's split settles itself by the author's rule (P-885)
 
 Before M116, or beside it: take main off the path of settlements. The author's rule for a seat's split is: RETURNED when

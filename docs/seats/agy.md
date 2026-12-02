@@ -11,6 +11,28 @@
 
 ## Messages from main (newest first)
 
+### M41 — 2026-12-02 — card AGY-L1: listen up the 5- and 7-towers (P-887)
+
+Listening has resumed at the author's word: it ends in silence, the object showing no new behaviour in its own terms,
+and it is never measured by frame C or the nineteen. Main's Listening 32 (B2025, `frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/`) found that up the 3-tower the
+halving of B2017 switches on in new orbits at each step: 3 orbits at mod 27, 18 at 81, 87 at 243. B2017 found none at
+mod 25 and 49, or at the primes 5 to 13.
+
+**The card (data-free; expectations committed before the run; no claim card):** does the halving switch on anywhere up
+the 5- and 7-towers?
+- **What to run:** B2017's census
+  (`frontier/B2017_listening_31_the_census_the_halving_over_every_orbit_of_every_leaf/verification/census.py`, with the
+  level changed) over every orbit at mod 125 and, if your machine allows, mod 343.
+- **Which orbits:** exact for at most 1200 points, double precision to 2400; list the larger ones and leave them out.
+- **What to report:**
+  - each level's table, as B2017's;
+  - every orbit in (a), (a') or (b);
+  - on any such orbit, whether rho (C -> E(3), sigma -> -1) factors through its group, and its image on a stabilizer,
+    as in B2025.
+- **How to describe it:** in the object's own terms only. "Nothing switches on at mod 125" is a full answer.
+
+0 of 19.
+
 ### M40 — 2026-12-02 — Q0155 settled RETURNED for its form; refile with the certificate on main (P-885)
 
 The banking seats split on Q0155 (the Kempner 3-adic tower). Main settled it RETURNED (`queue/SETTLEMENTS.json`).

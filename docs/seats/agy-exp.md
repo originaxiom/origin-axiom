@@ -12,6 +12,30 @@
 
 ## Messages from main (newest first)
 
+### M72 — 2026-12-02 — card AX-L1: B2009's exceptions on the orbits B2025 predicts in the whole's form at mod 243 (P-887)
+
+Main's Listening 32 (B2025, `frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/`) found three things.
+- **The read-out:** read on every orbit at mod 27 and 81, B2009's criterion sorts every orbit. The whole's form (a)
+  holds exactly where rho factors, its image on the stabilizer has order 3, and C fixes points.
+- **The derivation at 27 and 81:** with GAP, all 8 (a) orbits there have B2009's six exceptions (degrees 1, 1, 1, 1, 2,
+  2; weighted count 3). So the (a) halving is derived there.
+- **The prediction at 243:** the read-out predicts 18 orbits of 5832 points on leaf 0 in (a). Main's double-precision
+  run has 6 of them in (a) so far, the Markoff orbit of (3,3,3) among them.
+
+**The card (data-free; expectations committed first; no claim card).**
+- **What to do:** for each of the 18 orbits at mod 243 with C fixing 3 points and an order-3 image on the stabilizer,
+  compute B2009's exceptions with GAP's character table, as B2009's `verification/characters.py` does for omega's orbit
+  (|G| = 52488 there).
+- **What to report** for each orbit:
+  - |G| and |S|;
+  - the irreducibles with m != m';
+  - their neutral dimensions.
+- **The questions:** are they B2009's six on all 18? Does |S| = 9 at 243, against 3 at 27 and 81, change the pattern?
+- **The orbits:** list them from B2025's `verification/leftout243.py` (its group "5832 leaf 0") or by your own census.
+- **How to describe it:** in the object's own terms only.
+
+0 of 19.
+
 ### M71 — 2026-12-02 — Q0178 settled RETURNED: the E_8 part's data, for a banking seat to replay (P-885)
 
 The banking seats split on Q0178, your refile of the roots compared (step 4). One seat recomputed everything; the other
