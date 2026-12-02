@@ -1,0 +1,3 @@
+n   64: sampled x4 1.388588, x16 1.388597; by crossings 1.388595 (2 crossings); the axis's closed form 1.388595; 2 ln 2 = 1.386294
+n  256: sampled x4 1.386438, x16 1.386447; by crossings 1.386445 (2 crossings); the axis's closed form 1.386445; 2 ln 2 = 1.386294
+n 1024: sampled x4 1.386313, x16 1.386303; by crossings 1.386304 (2 crossings); the axis's closed form 1.386304; 2 ln 2 = 1.386294
