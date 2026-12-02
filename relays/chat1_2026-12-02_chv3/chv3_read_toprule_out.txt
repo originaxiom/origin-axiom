@@ -1,0 +1,5 @@
+read at commit 16e4f686c
+N=3: rule failures {'000': 0, '222': 0} of top layers {'000': 24, '222': 16}
+N=5: rule failures {'000': 0, '222': 0} of top layers {'000': 48, '222': 32}
+N=7: rule failures {'000': 0, '222': 0} of top layers {'000': 72, '222': 48}
+N=9: rule failures {'000': 0, '222': 0} of top layers {'000': 96, '222': 64}
