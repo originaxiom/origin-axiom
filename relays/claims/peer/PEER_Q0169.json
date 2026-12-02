@@ -1,0 +1,40 @@
+{
+  "card": "Q0169",
+  "card_commit": "af8b13560dbd1a76246f7b6a8144a7507f8510b8",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "reproduced",
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0169/verify_q0169.py",
+    "sha256": "1518ee627409b250",
+    "depends": [
+      "the standard library",
+      "mpmath",
+      "python-flint"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0169/verify_q0169.py",
+    "control": "python3 relays/claims/peer/peer_q0169/control_q0169.py"
+  },
+  "decisive": {
+    "lines": 16,
+    "sha256": "cd53a1ed9af6160f"
+  },
+  "note": "Independent zero-shared-code peer re-derivation of Q0169 (Roadmap Step 1: whether S03 with orientability does the knot complement's work across the thirteen root orderings) in stdlib + mpmath + python-flint (23 seconds; planted-fault control catches all 5 faults covering input pin, K1, K2, D1 orientability, and M6 two-cusp tie with exit 1 and zero stderr). Built on our own independent SnapPy extraction own_s03_snappy332.json (SHA-256 8a53ff16606cd083; zero shared files with the card's folder or frozen data/). Reproduces all 16 decisive lines verbatim (SHA-256 cd53a1ed9af6160f): K1 and K2 both True ({m000, m004} alone selected among all 122 hyperbolic torus-bundle classes); S03 + orientability rescues D1, D2, D5, M1, M2, M3, and M5, fails on M6 (m202 and m203 have two cusps, H_1 = Z + Z, and |d_K| = 3 tying m004), prints undecided on D4 under the pre-registered literature rule, is moot on M4, M8, and D3, and leaves M7 unrescued (rank 7 of 168). Three algebraic upgrades proved live in verify_q0169.py: (1) exact FLINT Smith Normal Form of pi_1(M)^ab from group presentations certifies H_1(M; Z) across all 415 C5 manifolds (zero discrepancies vs SnapPy) and all 2970 hyperbolic knots (b_1 = 1, torsion-free), removing reliance on unverified black-box homology; (2) live combinatorics for D1 (304 classes), D2 (1975 classes), and D5, live Bareiss FLINT Fox calculus + algebraic cyclotomicity + 60-digit Mahler measures on all 2977 knots, and exact Q(sqrt(-d)) Fraction gluing verification of all 18 arithmetic C5 manifolds; (3) exact SNF proof that the four-punctured sphere 3-braid mapping torus matches m203 with H_1 = Z^2 (resolving D4 to no) while the Cho-Ham genus-two companion matrix gives SNF [1, 1, 1, 1] (+ sign, H_1 = Z) vs [1, 1, 1, 3] (- sign, H_1 = Z + Z/3Z). 0 of 19."
+}

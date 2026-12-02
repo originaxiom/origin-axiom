@@ -1,0 +1,47 @@
+{
+  "card": "Q0007",
+  "card_commit": "0fd0a70f43722056a17992667016a31b34cfb1d3",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "reproduced",
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0007/verify_q0007.py",
+    "sha256": "383d37a29b18c150",
+    "depends": [
+      "the standard library",
+      "numpy",
+      "python-flint",
+      "sympy"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0007/verify_q0007.py",
+    "control": "python3 relays/claims/peer/peer_q0007/control_q0007.py"
+  },
+  "decisive": {
+    "lines": 22,
+    "sha256": "2c0c673075f3382e"
+  },
+  "note": "Independent zero-shared-code peer re-derivation of Q0007 (six-move sum halving census across mod 27, 25, 5, 7, 11, 13, and 49) in stdlib + numpy + python-flint + sympy (139 seconds; planted-fault control catches all 3 faults with exit 1 and zero stderr). Reproduces all 22 decisive lines verbatim (SHA-256 2c0c673075f3382e): out of 417 total {L, R, L^-1, R^-1}-orbits across the seven levels, halving holds on and only on the three 72-point sisters on the cusp leaf k = 0 mod 27, namely (3, 3, 3) and (3, 3, 12) in category 'a' (|Fix(C)| = 3, d = 26, d_3 = 23) and (3, 3, 15) in category \"a'\" (|Fix(C)| = 0, d = 24, d_3 = 24), with zero orbits in category 'b'. Three algebraic clarifications proved in verify_q0007.py: (1) symbolic polynomial identities R^-1(L(x, y, z)) = (y, z, x) = C(x, y, z), sigma = R(L^-1(R(x, y, z))), and {L, R, L^-1, R^-1, X, X^-1} = {L, R, C L C^-1, C R C^-1, C^-1 L C, C^-1 R C} in Z[x, y, z], establishing universal C-closure and self-adjointness on every leaf; (2) exact characteristic-polynomial non-divisibility over F_p[x] at p_1 = 1000003 (and p_2 = 1000033 on all 41 orbits above 1200 points) plus exact Z[x] monic polynomial factorization of S(x)^2 on the three sisters closes all 417 / 417 orbits algebraically (eliminating double-precision reliance on the 20 orbits in 1201..2400 and proving all 21 left-out mod-49 orbits up to size 3528 lie strictly in category 'c', alongside documenting the 14 d_3 = 0 singleton orbits (0, 0, 0) and (2, 2, 2)); (3) 6-trial Haar U(d) x U(d_3) basis-scrambling confirms spectral invariance below 10^-12. 0 of 19."
+}
