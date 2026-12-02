@@ -430,8 +430,8 @@ def _psi_graph_orbit_order(pc: list, ps: list, v0_idx: int) -> int:
     return cnt // n_pts
 
 
-def _base_char_components_schreier(n_mod: int, pts: list) -> tuple:
-    """Exact (chi2_factors, rho3_factors) on a base orbit at mod 27, mod 5, or mod 7."""
+def _base_char_components_schreier(n_mod: int, pts: list, sub_index: dict = None) -> tuple:
+    """Exact (chi2_factors, rho3_factors) on a base orbit at mod 27 (using mod 3 witness), mod 5, or mod 7."""
     idx = {pt: i for i, pt in enumerate(pts)}
     n_pts = len(pts)
     pc = [idx[(b, c, a)] for (a, b, c) in pts]
@@ -439,10 +439,17 @@ def _base_char_components_schreier(n_mod: int, pts: list) -> tuple:
     pl = [idx[(a, c, (a * c - b) % n_mod)] for (a, b, c) in pts]
     ord_l = _perm_order(pl)
 
-    # Check chi_2 (C -> 0, sigma -> 1 mod 2): if ps is an odd permutation in Sym(O), sgn factors chi_2 directly!
-    # Count 2-cycles of involution ps:
+    sub_chi2 = 0
+    sub_rho3 = 0
+    if sub_index is not None:
+        s_mod = sub_index["n_mod"]
+        v0 = pts[0]
+        s_rec = sub_index["point_to_meta"][(v0[0] % s_mod, v0[1] % s_mod, v0[2] % s_mod)]
+        sub_chi2 = s_rec["chi2_factors"]
+        sub_rho3 = s_rec["rho3_factors"]
+
     two_cycles = sum(1 for i, img in enumerate(ps) if i < img)
-    if (two_cycles % 2) == 1:
+    if sub_chi2 == 1 or (two_cycles % 2) == 1:
         chi2 = 1
     elif (ord_l % 2) != 0:
         chi2 = 0
@@ -451,7 +458,9 @@ def _base_char_components_schreier(n_mod: int, pts: list) -> tuple:
         h2 = PermutationGroup([Permutation(pc + [n_pts, n_pts + 1]), Permutation(ps + [n_pts + 1, n_pts])])
         chi2 = 1 if int(g_grp.order()) == int(h2.order()) else 0
 
-    if (ord_l % 3) != 0:
+    if sub_rho3 == 1:
+        rho3 = 1
+    elif (ord_l % 3) != 0:
         rho3 = 0
     else:
         g_grp = PermutationGroup([Permutation(pc), Permutation(ps)])
@@ -465,7 +474,7 @@ def _base_char_components_schreier(n_mod: int, pts: list) -> tuple:
     return chi2, rho3
 
 
-def build_base_level_index(n_mod: int) -> dict:
+def build_base_level_index(n_mod: int, sub_index: dict = None) -> dict:
     """Indexes every point of (Z / n_mod Z)^3 by its base orbit metadata and exact (chi2, rho3) factoring."""
     orbs = all_orbits_shiloach_vishkin(n_mod)
     point_to_meta = {}
@@ -474,12 +483,14 @@ def build_base_level_index(n_mod: int) -> dict:
         sdata = build_sector_data(n_mod, v_min)
         if sz <= 1200:
             cat = classify_exact_b2017(sdata)
+            chi2, rho3 = _base_char_components_schreier(n_mod, sdata["pts"], sub_index)
+            idx_map = {pt: i for i, pt in enumerate(sdata["pts"])}
+            pc = [idx_map[(b, c, a)] for (a, b, c) in sdata["pts"]]
+            ps = [idx_map[(b, a, (a * b - c) % n_mod)] for (a, b, c) in sdata["pts"]]
+            psi_ord = _psi_graph_orbit_order(pc, ps, 0) if (chi2 == 1 and rho3 == 1) else 0
         else:
             cat, _dp, _eu = classify_num_b2017_with_modp_crosscheck(sdata)
-        chi2, rho3 = _base_char_components_schreier(n_mod, sdata["pts"])
-        pc = [{pt: i for i, pt in enumerate(sdata["pts"])}[(b, c, a)] for (a, b, c) in sdata["pts"]]
-        ps = [{pt: i for i, pt in enumerate(sdata["pts"])}[(b, a, (a * b - c) % n_mod)] for (a, b, c) in sdata["pts"]]
-        psi_ord = _psi_graph_orbit_order(pc, ps, 0) if (chi2 == 1 and rho3 == 1) else 0
+            chi2, rho3, psi_ord = 0, 0, 0
         rec = {
             "min_point": list(v_min),
             "size": sz,
@@ -627,15 +638,16 @@ def run_composite_census(n_mod: int, p_other: int, idx27: dict, idxp: dict, t0: 
             bfs_size_mismatches += 1
 
         exact_upgrade = None
+        rho_info = None
         if sz <= 1200:
             cat = classify_exact_b2017(sdata)
-            rho_info = check_rho_and_psi_composite(n_mod, sdata["pts"], v_min, m27, mp)
-            law_tally[f"{cat} | {rho_info['label']}"] += 1
+            if cat in ("a", "a'", "b") or over_sister == 1:
+                rho_info = check_rho_and_psi_composite(n_mod, sdata["pts"], v_min, m27, mp)
+                law_tally[f"{cat} | {rho_info['label']}"] += 1
         else:
             cat, div_p, exact_upgrade = classify_num_b2017_with_modp_crosscheck(sdata)
             if (cat in ("a (num)", "a' (num)", "b (num)")) != (div_p == 1):
                 modp_disagreements += 1
-            rho_info = None
             if cat.split()[0] in ("a", "a'", "b") or over_sister == 1:
                 rho_info = check_rho_and_psi_composite(n_mod, sdata["pts"], v_min, m27, mp)
 
@@ -701,7 +713,9 @@ def main() -> int:
     ast_bad = _verify_ast_hygiene()
     t0 = int(time.monotonic())
 
-    idx27 = build_base_level_index(27)
+    idx3 = build_base_level_index(3)
+    idx9 = build_base_level_index(9, idx3)
+    idx27 = build_base_level_index(27, idx9)
     idx5 = build_base_level_index(5)
     idx7 = build_base_level_index(7)
 
