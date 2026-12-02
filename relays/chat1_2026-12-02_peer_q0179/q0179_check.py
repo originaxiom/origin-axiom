@@ -54,6 +54,10 @@ RUN 2. Run 1 (outputs q0179_run1_*) printed J1 and crashed in J3: the solver's t
 reach at y = 32 at 34 digits (a diagnostic after the crash: at y = 16 the residual reached 1e-30, at y = 8 1e-35), so it
 returned None. Run 2 runs J3's uniformiser at 44 digits; nothing else changes, and the condition is unchanged.
 
+RUN 3. Run 2 (outputs q0179_run2_*) crashed in J3 again: a diagnostic after it showed the residual at y = 32 stalling at
+1.3e-33 at 44 digits (the long path's rounding), above the tolerance 1e-38. Run 3 gives J3's solver the tolerance 1e-25
+(the invariant line's 1e-20 remains the test); nothing else changes, and the condition is unchanged.
+
 PLANTS (--control: all at once; --plant J#: one alone, running its part alone; exit 1 if caught): J1 the point i
 replaced by 10 i (with L_2's limit); J2 the up sector's charges (1, 2) in place of (1, -4); J3 the limit taken as pi -
 ln(4/pi).
@@ -213,8 +217,8 @@ def uniformise(T, c, maxlen=8):
 
 
 
-def solve_c3(T, c0=0):
-    tol = mpm.mpf(10) ** -(mpm.mp.dps - 6)
+def solve_c3(T, c0=0, tol=None):
+    tol = tol or mpm.mpf(10) ** -(mpm.mp.dps - 6)
     c = mpm.mpc(c0)
     B0 = -(1 + T.tau) / 2
     h = mpm.mpf(10) ** -12
@@ -327,10 +331,10 @@ def series(co, z, der=False):
     return v, d
 
 
-def end_L2(tau, c0=0, dps=DPS_U):
+def end_L2(tau, c0=0, dps=DPS_U, tol=None):
     mpm.mp.dps = dps
     T = Torus(tau)
-    c = solve_c3(T, c0)
+    c = solve_c3(T, c0, tol)
     U = uniformise(T, c)
     return U["L2"], U["spread"], c
 
@@ -393,7 +397,7 @@ def j3():
     c = mpm.mpc(0)
     spread = mpm.mpf(0)
     for y in (8, 16, 32):
-        L, sp_, c = end_L2(mpm.mpc(mpm.mpf(1) / 2, y), c, dps=44)
+        L, sp_, c = end_L2(mpm.mpc(mpm.mpf(1) / 2, y), c, dps=44, tol=mpm.mpf("1e-25"))
         spread = max(spread, sp_)
         gaps.append(L - lim)
     ok = bool(spread < mpm.mpf("1e-20") and all(g > 0 for g in gaps) and gaps[0] > gaps[1] > gaps[2]
