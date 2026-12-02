@@ -1,0 +1,22 @@
+{
+ "card": "Q0178",
+ "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own code works from the card's inline presentations, which equal main's frozen census records (file SHA-256 as the card gives). alpha, w_mer and w_lon are (0, 1) with (1, 0) on m004, (-1, 0) with (1, 2) on m015, and (9, -2) with (11, 13) on s447. The Crowell-Fox Alexander polynomials are t^2 - 3t + 1, 2t^2 - 3t + 2 and s447's degree-18 polynomial, with |Delta(-1)| = 5, 7 and 15, and Mahler measures 2.618033988749895, 2 and 1.447258819735331, so s447 < m015 < m004. The Nielsen reduction and HNN endpoint counts give m004 fibred of genus 1; m015 non-fibred, with endpoints (2, 2) and c_top = 2; and s447 fibred of rank 18 and genus 9. By enumeration, the surjections (and conjugacy orbits) are, for m004, m015 and s447 in turn: onto 2T, 48 (4), 0 and 48 (4); onto 2O, as the card generates it in SL(2, F_9), 0, 0 and 144 (6); onto D_5, 20 (2), 0 and 20 (2); onto 2I, 0, 240 (4) and 240 (4). So m015 has no 2T, 2O or D_5 surjection. The 2T orders of rho(lon_hom) are 2 on m004 and 1 on s447. Onto SL(2, F_25) each manifold has 8 orbits of parabolic surjections, with tr(rho(lon_hom)) = -2 mod 5 and N_l = r N_m on all. On them the 248 weights give a geometric spinor kernel d_0 = 8 everywhere. The sheet lift, applied where |Delta(-1)| == 0 mod 5 (m004 and s447), takes it to 0. m015 keeps 8, a 64-parameter U(8) domain. The longitudinal (gauge, spinor) multiplicities are (36, 32) on m004 and (24, 24) on s447. Scope: Brown's and Stallings' theorems, Atiyah-Kirby-Melvin's sign and Q0008's branching are read from the card, not re-proved. The card's \"unique D_5 -> BD_5 sheet lift\" is taken as its sheet rule; this seat counts 2 D_5 orbits on m004 and s447. Where several surjection orbits exist, every one gives the same counts. The control omits the sheet lift: m004's spinor kernel stays at 8, exit 1.",
+ "script": {
+  "path": "relays/claims/banking/q0178_own.py",
+  "sha256": "40c67e4e2eda5bda",
+  "run_as": "python3 relays/claims/banking/q0178_own.py",
+  "control": "python3 relays/claims/banking/q0178_own.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "92d864c482f74293"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
