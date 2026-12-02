@@ -1,0 +1,44 @@
+{
+  "card": "Q0171",
+  "card_commit": "d865a5f86589a9fdf0590869b952ed74872b022d",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0171/verify_q0171.py",
+    "sha256": "e5595b713dbbac30",
+    "run_as": "python3 relays/claims/peer/peer_q0171/verify_q0171.py",
+    "control": "python3 relays/claims/peer/peer_q0171/verify_q0171.py --control",
+    "depends": [
+      "the standard library",
+      "mpmath",
+      "numpy"
+    ]
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "9a2eff456d3aea8c"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "note": "Independent zero-shared-code re-derivation and extension of Q0171 (P-596 / P-568 first half, refiling Q0045) in stdlib + mpmath + numpy (11.30s main, 0.69s 0-stderr exit-1 frozen-Re(tau) control catching 416/416 rank-1 rows; zero RNG, zero shared code with fd_rank.py or main's b1656_funcs.py/qseries.py). Independently verified all 5 pinned SHA-256 blobs directly against origin/main (qseries.py, the_exponents.py, b1656_funcs.py, cm_zero_line.py, the_canonical_cusp.json: 5/5 byte-for-byte match). Replaces B1656's 96x64 polar Gauss-Legendre quadrature with exact analytic Kronecker-limit closed-form channel norms c_s = F_u + pi ln y - 2 pi (gamma_E + ln pi) and closed-form theta-product residues, and replaces q-series polynomial arithmetic with direct Jacobi theta constants and complex-step Serre derivatives D_{-1/2}, D_{3/2} for R, DR, a0, t=-5/288 and F_n. Reproduces all 16 (line, tau) samples across all 3,328 rows to every reported digit: 208 branches per sample, 1,284 rows with an output below 1e-6 dropped, global least largest |sin| = 0.043354 (matching 0.043), 26 rows below 0.1 (8, 2, 8, 8 on the exact four samples), and 0 rows at or below 1e-3, confirming f(d) = 2 and 10 - 2 = 8 relations per branch. Note on direction R: B1659's exact zero law gives s_0 = 0 identically, so |V_02| ~ 1e-16 (already dropped by < 1e-6) can round to exact 0.0 in float64 without quadrature floor noise; guarding > 1e-300 on kept outputs (>= 1e-6) cleanly avoids spurious drops. Extensions: (1) step-size stability h = 1e-6 vs h = 1e-5 across all 3,328 rows agrees to max_h5_h6_diff = 2.221e-7 with 0 rows <= 1e-3; (2) independent full normalized-Jacobian singular-value ratio confirms rank 2 with glob_min_sv_ratio = 0.017979; (3) 832 out-of-sample rows on two new lines ((1/5, 2/5), (2/7, 3/7)) and new tau = 0.21 + 2.60i give 832/832 rank 2 (oos_min_sin = 0.252787, oos_min_sv_ratio = 0.089352, 0 below 1e-3). 0 of 19."
+}
