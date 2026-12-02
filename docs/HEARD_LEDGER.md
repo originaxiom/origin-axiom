@@ -81,10 +81,10 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 | H39 | agy-002 (A2-V1) | Local girth splits at n = 6: through (1,1,1) the shortest cycle grows 4, 6, 12, 18 (jumping at even levels), while at its neighbour (2,1,1) a 12-cycle survives to n = 8 and breaks only at n = 9. | A2-V1b | silent |
 | H40 | agy-002 (A2-V1) | The eccentricity does not freeze: it climbs 24, 24, 25, 27, 28 (n = 3 to 7), and the mean distance's steps accelerate toward log_2 9 as the volume outgrows the mod-27 bottleneck. | A2-V1b | silent |
 | H41 | agy-002 (A2-V1) | Exact laws at every level: the one-coordinate chain's degree is 2 S(n-1), and a new weight tier appears at every even n (3 tiers at n = 6, 4 at n = 8, 5 at n = 10). Its new-fibre spectrum sits at 2/3 +- 3^(-(n-1)/2). A (3 lambda +- 1)/4 map carries the walk's spectrum onto the symmetric six-move sum's. | A2-V1b | silent (known in kind) |
-| H42 | chat1 (CH-V3; `relays/CHAT1_TO_CC_2026-12-02_A126_CHV3_THE_NODES_AS_N_RUNS.md` on `chat1/web-seat`) | Quantized (the skein algebra of the once-punctured torus at N = 2 to 12), at odd N: smooth points stay irreducible. At both nodes (0,0,0) and (2,2,2), one puncture weight keeps the representation irreducible, and every other gives a non-split two-layer module (t, N - t) with t fixed by the weight. Weights h and 1/h give the same pair in the other order; there are (N - 1)/2 splits. | CH-V3b (chat1, M113) | |
-| H43 | chat1 (CH-V3) | At even N the two nodes part. (2,2,2) keeps the odd shape with only the splits where t + N/2 is odd. At (0,0,0) the algebra shrinks to (N/2)^2 at every weight and point, and no layer is simple. | CH-V3b | |
-| H44 | chat1 (CH-V3) | The quantum SL(2,Z) acts projectively on every simple layer; the layers do not move along the fibre curve. At (0,0,0) the 2-dimensional layer carries S_4 (preimage 2O) at every odd N from 3 to 9, so N = 3 is not singled out. The 3-dimensional layer gives a finite group of order 24 N^2. From dimension 4 up the group is infinite, and T stays semisimple, of order 4N. | CH-V3b | |
-| H45 | chat1 (CH-V3) | At (2,2,2) the middle split's two layers carry finite groups of orders 12, 60, 168, 324 at N = 3, 5, 7, 9 (chat1: A_4, A_5, PSL(2,7), and 324 = |SL(2,Z/9)|/2), with T of order N. Main's reading, not chat1's claim: these are the orders of PSL(2,Z/N). Above dimension floor(N/2) + 1, T has a Jordan block. | CH-V3b | |
+| H42 | chat1 (CH-V3; `relays/CHAT1_TO_CC_2026-12-02_A126_CHV3_THE_NODES_AS_N_RUNS.md` on `chat1/web-seat`) | Quantized (the skein algebra of the once-punctured torus at N = 2 to 12), at odd N: smooth points stay irreducible. At both nodes (0,0,0) and (2,2,2), one puncture weight keeps the representation irreducible, and every other gives a non-split two-layer module (t, N - t) with t fixed by the weight. Weights h and 1/h give the same pair in the other order; there are (N - 1)/2 splits. | CH-V3b (chat1, M113) | silent (N chosen; partly known) |
+| H43 | chat1 (CH-V3) | At even N the two nodes part. (2,2,2) keeps the odd shape with only the splits where t + N/2 is odd. At (0,0,0) the algebra shrinks to (N/2)^2 at every weight and point, and no layer is simple. | CH-V3b | silent (N chosen; known in kind) |
+| H44 | chat1 (CH-V3) | The quantum SL(2,Z) acts projectively on every simple layer; the layers do not move along the fibre curve. At (0,0,0) the 2-dimensional layer carries S_4 (preimage 2O) at every odd N from 3 to 9, so N = 3 is not singled out. The 3-dimensional layer gives a finite group of order 24 N^2. From dimension 4 up the group is infinite, and T stays semisimple, of order 4N. | CH-V3b | firms W4, weakly |
+| H45 | chat1 (CH-V3) | At (2,2,2) the middle split's two layers carry finite groups of orders 12, 60, 168, 324 at N = 3, 5, 7, 9 (chat1: A_4, A_5, PSL(2,7), and 324 = |SL(2,Z/9)|/2), with T of order N. Main's reading, not chat1's claim: these are the orders of PSL(2,Z/N). Above dimension floor(N/2) + 1, T has a Jordan block. | CH-V3b | silent (known in kind: the level-N congruence quotient) |
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 
@@ -128,6 +128,16 @@ the seat's own referees; much of it restates known mathematics, marked "known")
   - H33 firms W7. The whole's-form read-out changes with the modulus, so no read-out is shown to be forced.
 - **agy-002's tower (H37 to H41) is silent on every wall:** representation splits, spectral and girth behaviour, and
   exact laws of a known kind. It is new behaviour of the object, and it bears on no wall.
+
+## The third wall reading (2026-12-02; H42 to H45; a cold reader as before)
+
+- **No line opens or moves a wall.** H44 makes W4 a little firmer: S_4 on the 2-dimensional layer at every odd N means
+  N = 3 is not singled out. The rest are silent.
+- **What it is to the walls:** the quantized object's structure depends on N, and N is chosen by hand. Its layers and
+  groups are partly known mathematics:
+  - the skein algebra at roots of unity (Frohman, Kania-Bartoszynska and Le; Bonahon and Wong);
+  - the level-N congruence quotient, for the PSL(2,Z/N) orders.
+- **What would change that:** a native source for N, from the object itself rather than chosen.
 
 ## What has not been heard yet (named so it is not forgotten)
 
