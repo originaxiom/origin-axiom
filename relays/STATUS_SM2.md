@@ -404,3 +404,4 @@ Round of 02:39Z: four cards for me as V2.
 - Round of 03:07Z: Q0169's seals both sighted; its verdict (ACCEPT) opened.
 - Q0165: RETURN, sealed. Its joints and mergeability are undefined. A_cusp(i) = 4 sqrt 2 (c* = 0 at i), A_cusp(omega) = 6, L_2(i), the frame's invariance over the ell family and the separations reproduce.
 - Round of 03:46Z: Q0007's seals both sighted; its verdict (ACCEPT) opened.
+- Q0181: RETURN, sealed. Its test ('without importing a free convention') and its joints are undefined; the exact sub-claims (X(30) cusps and M's orbits, word traces, class number one, B1667's values) reproduce.
