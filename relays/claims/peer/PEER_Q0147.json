@@ -1,0 +1,21 @@
+{
+ "card": "Q0147",
+ "card_commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-12-02_peer_q0147/q0147_check.py",
+  "sha256": "b05eb3ce7bdbac5b",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-02_peer_q0147/q0147_check.py",
+  "control": "python3 relays/chat1_2026-12-02_peer_q0147/q0147_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "c010bf5431f854fa"
+ },
+ "note": "Fault, in the certificate's digits: c_star = 0.6906751175680207382202541909713659 is the Fuchsian parameter to 17 decimals and wrong from the 18th. Im tr(M_A M_B) vanishes at 0.690675117568020739422614879553467, 1.2024e-18 above (secant at 50 digits, q0147_posthoc_cstar3.py; post hoc 2 lost precision to a default bound at import, post hoc 1 rooted Im tr M_A, real for all real c). The printed c_star passes the card's own fail clause (|Im tr(M_A M_B)| 1.5e-17 < 1e-16); the fault is in its 34 certified digits, in the printed traces (at the root y and z differ from them by 3.3e-17 and 2.4e-17), and in the decisive 1e-40 clauses on P3's mirror sums: at the printed c_star |B(+1) + B(-1)| and |B_even| are 4.6e-22 and 5.1e-23 (30 and 45 digits), at the root 6.5e-45 and 1.6e-47. So the theorem holds at the true root, and the card's 1e-40 at its printed c_star only if s = +1 and -1 share conformal factors (it lists them once). The sealed P3 printed False on those sums (bound 1e-25); the rest of P3 holds. A partial check in this seat's own code: wp from theta functions, Lame's equation by Taylor steps (run 1, by odefun, stopped as too slow; run 2 stopped at an unpacking error, fixed in run 3). P1: at c_star the traces are real to 1.5e-17 and equal the card's to 1.5e-18 (relative); not real at c_star +- 1e-6 (1.3e-5); Markoff residual 3.8e-29 (an integration check, true for every c). P2: the nine conformal factors |u'|/Im u equal the card's to 6.2e-15 (a print slip). P3, K_L read as [[k00, k01, k01], [k01, k11, k12], [k01, k12, k11]]: cond 2.092352908, ||[K_L, J_3]||_F 0.968375551, B(+1) = 0.00020383938421669 as the card's, B(0) to 1e-65. P4: B^2 = det(i[H_1, H_2])^2 / (4 disc disc) to 8.1e-22. Known before: Lame's equation, Fricke and Markoff traces, the cusp at 2 sqrt(3) i (October), accessory parameters near 0.69 (P-589 (c)). The P3 plant's catch is trivial. Not checked: K_L's entries, the area, the collar, the Rayleigh shift, the 72 trials, the four countermodels."
+}
