@@ -1528,3 +1528,5 @@
 {"at": "2026-12-02T05:00:16Z", "branch": null, "card": "Q0173", "text": "Q0173 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-02T05:00:16Z", "branch": null, "card": "Q0179", "text": "Q0179 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-02T05:00:16Z", "branch": null, "card": "Q0179", "text": "Q0179 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-02T05:10:13Z", "branch": null, "card": "Q0181", "text": "Q0181 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-02T05:10:13Z", "branch": null, "card": "Q0181", "text": "Q0181 at banking: seals sighted: V1 not yet, V2 at 2026-12-02T05:10:13Z; no verdict may be opened yet (K1)"}
