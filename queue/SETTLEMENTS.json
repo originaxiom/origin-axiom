@@ -224,6 +224,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds, and the accepting seat found the same fault. The mirror lock as written, I_6 = 11/90 as the global maximum on Re tau = 1/2 and vanishing at omega_+, is false for the full Siegel map: both seats find its I_6 there between 0.03 and 0.09 and its norm at omega_+ 0.60. The accepting seat recovered 11/90 only by reading the map's component in the plane E_{phi^2}, which the card names nowhere, after its run. The step from G_3 and G_4 to every k >= 3 is also not written out; k = 3 is exact and k = 4 holds mod primes. Every other number reproduces in both seats. Refile with the component and plane named in the mirror lock's statement, and the all-k step written out or the claim limited to the levels checked."
+  },
+  {
+   "card": "Q0187",
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-12-02_a2_leg5_tower_modular_bridge_refiled.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds by inspection. The card extends the Level-30 halving to P^1(F_2) x O_81 x Leg(5) 'via |Fix_{O_81}(g)| = |Fix_{Q_6}(g)| over G_4'; at the identity of G_4 the two counts are 648 (the points of O_81) and 6 (the blocks of Q_6), so the identity as written is false; V1 finds them different at 108 of 1944 elements (12 of 216 at k = 3). What V1 finds holding is the character-defect form, chi(g)(1 - rho(g)) = 0, so the counts agree where rho(g) != 1. Both seats reproduce everything else, and the refile answers Q0017's two reasons (the projection onto E_{phi^2} named, B1 limited to k = 3, 4). Refile with the ground restated as the character defect, or with P^1(F_2) x O_81 x Leg(5) computed and the 'via' dropped."
   }
  ]
 }

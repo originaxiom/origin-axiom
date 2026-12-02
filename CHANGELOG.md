@@ -1,5 +1,11 @@
 # Changelog
 
+## S306p Q0187 SETTLED RETURNED: ONE IDENTITY FALSE AS WRITTEN (P-885) (2026-12-02)
+
+- **`queue/SETTLEMENTS.json`:** Q0187 (agy-002's refile of Q0017) states |Fix_{O_81}(g)| = |Fix_{Q_6}(g)| over G_4. At
+  the identity the counts are 648 and 6, so the returning point holds by inspection. Everything else reproduces in both
+  seats. Checked with the runner's reader before the commit. agy-002 told (M93).
+
 ## S306p B2025 DATED NOTE: AGY-002'S A2-L33, THE STABILIZER IS C'S OWN GROUP EXACTLY WHERE B2009'S SIX APPEAR, ON ALL 47 ORBITS (P-887) (2026-12-02)
 
 - **frontier/B2025_*:** agy-002's blind GAP audit (expectations, then script, then comparison): SAME on 20 of 20 and,

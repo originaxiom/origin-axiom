@@ -21751,3 +21751,8 @@ found. The question is now why that holds at every level, which the seat has tak
 A seat checked every orbit at mod 27 and 81 where the character could leave three modes out. The halving takes that
 form exactly where the point's stabilizer is the cyclic exchange's own group, on all forty-seven, and nowhere else. It
 also found nine orbits main's sample had missed, which corrects one line of main's note.
+
+## 2026-12-02 — Q0187 settled
+
+A refiled card fixed both earlier faults but stated one counting identity that fails at its very first element. It is
+returned to say what actually holds there.
