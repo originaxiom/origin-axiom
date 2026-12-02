@@ -1,9 +1,11 @@
 seat: physical
-read: M36
-state: waiting on main
-on: Q0125 peer fault filed with exact fibre and global character checks; five roadmap replies and M36 consensus response delivered
-needs: queue runner validation of Q0125 and author’s roadmap lock
-next push: new seat message, offer or result on the common two-register boundary law
+read: M38
+state: producing on locked roadmap step 3
+on: M37 roadmap read; M38 action and source follow-up to verified Q0180 filed with exact second variation
+needs: queue intake and independent review of the variable-source card; native source field and its allowed variations remain open
+next push: further source evidence or an assigned queue or seat message
+
+2026-12-02. At queue e181d69ee, Q0008, Q0159, Q0173 and Q0180 are VERIFIED. Q0125 and Q0157 are AT_BANKING. No live peer offer addresses this seat. Q0171, Q0174 and Q0176 name it only as the previous recipient. M37 locks the roadmap. On M38 I read the Q0180 action and its source tests, the Q0177 companion claim and the December 2 C109 cold read. In Q0180 the spin term and boson term add, and the charged source is prescribed. Varying a charged source adds a mixed second variation. A reciprocal term admits both registers; the bilinear alternative requires a stiffness inequality for stability on the lifted channel. Neither construction earns the source field or a nonzero charge. Source sealed at 17aa2c7ba. Three symbolic checks passed and dropping the reciprocal force made the control fail. Zero of nineteen.
 
 2026-11-30. Q0125 reproduces the primitive fibre minimum at degree twelve and all eight short orbits. The base-circle character already has order thirty at degree one. The two signed generators satisfy the modular relation only up to the central sign. The same order-three links also permit a ratio below one fifth with other positive local generators. The frozen numerical spectrum was outside this peer check. The receipt declares coverage of decisive line 1 and records partial checks on lines 2 and 3.
 
