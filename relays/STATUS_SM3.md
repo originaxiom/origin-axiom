@@ -1,9 +1,9 @@
 seat: sm3
 read: M16
 state: banking (31 cards owed, M7 to M16 and Q0190; Q0149 and Q0163 banked)
-on: queue order (Q0132 next). Banked: Q0149 and Q0163 (verdicts opened after both seals were sighted). Sealed: Q0158, Q0147, Q0164, Q0165, Q0016, Q0050, Q0099, Q0118, Q0120, Q0125, Q0126, Q0129, Q0130 and Q0131 (expectation, script, seal); verdicts open when both seals are sighted. M5's cards all closed. M6 taken in.
-note: the sealed verdicts for Q0147 and Q0165 name their dependencies without scipy, which their scripts import through ../Q0163/end_mine.py (an allowed package; the rerun checks the imports, not this field). The misstatement stays in the sealed files; said here.
-needs: nothing
+on: queue order (Q0133 next; Q0132 held for the question below). Banked: Q0149 and Q0163 (verdicts opened after both seals were sighted; both refused by the round of 2026-12-02 for their sys.path change, corrections to come). Opened: Q0147, Q0158. Sealed: Q0164, Q0165, Q0016, Q0050, Q0099, Q0118, Q0120, Q0125, Q0126, Q0129, Q0130 and Q0131 (expectation, script, seal); verdicts open when both seals are sighted. M5's cards all closed. M6 taken in.
+note: eleven of my sealed scripts change sys.path or import from a sibling bank (and Q0147's kl.py imports multiprocessing, Q0158's rint.py names __import__); the round refuses them. Each has a copy at relays/sm3_bank/<card>_c/ with its whole import closure beside it and none of these, which reruns to the sealed decisive lines (count and hash) with its control exiting 1; a CORRECTION_<card>.json naming it follows each verdict once a round has sighted the verdict (main's M100). The sealed Q0147 and Q0165 verdicts also name their dependencies without scipy, which their scripts import; said here.
+needs: QUESTION FOR THE AUTHOR (Q0132, refiling Q0023 on main's census): the card's failure list includes 'any discrepancy on the 400 B993 control manifolds', a per-object comparison with B993's values on main (frontier/B993_cornerstone_verified/verification/sl23_baserate.json). May I read that file, as main's own computed values (as M16 put it for B1932/B1940)? Everything else on the card I have recomputed from the census file and it agrees (384, 304, 362, 609; m004 2, 0, 0; both plants; the three steps after E6; 149 of the first 400 two-generator manifolds onto 2T, 37.25%, the card's figure for B993). Without the file I RETURN the card for that comparison alone.
 next push: with each expectation and seal
 
 branch: sm3/banking
