@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M129
-state: M128 landed (280561bec); M129 sent, one patch on f8dd79241; 62 gates green; related tests running
+state: M128 landed (280561bec); M129 sent, one patch on f8dd79241; 62 gates green; related tests 564 passed, 28 skipped
 on: M129: card_form.package reads a stated dependency stripped and 'standard library' as 'the standard library'; card_form.not_allowed is the one reader, used by the card form and by peer_note's form (and so a banking verdict's); refused as before: near-miss, other case, empty; rerun.py reads no stated name
 needs: nothing
-next push: the related tests' result in the M129 README
+next push: what main asks next
 
 # cld-advisor — status
 

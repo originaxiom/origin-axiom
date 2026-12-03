@@ -48,6 +48,6 @@ the run's card text. Nothing in the verdicts changes.
 ## Gates and related tests
 
 - **Gates:** 62 on `fea74497e`, the patch applied to `f8dd79241`; none red.
-- **Related tests** (`-k "queue or card or peer or bank or rerun or intake or m12"`): running; added when the run ends.
+- **Related tests** (`-k "queue or card or peer or bank or rerun or intake or m12"`): 564 passed, 28 skipped, none failed. Run on the patch's first build (`8fb275a8d`, on `b83861035`), whose code is the same as this one's; only main's commits between the two bases differ.
 
 0 of 19.
