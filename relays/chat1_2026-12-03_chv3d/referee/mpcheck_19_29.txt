@@ -1,0 +1,1 @@
+N=19 d=19 u=29 (lift 29): relations 4.5e-59; largest (ratio - 1) over 19 words: 1.8626e-51

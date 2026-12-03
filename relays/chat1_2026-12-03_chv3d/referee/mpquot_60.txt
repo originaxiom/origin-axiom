@@ -1,0 +1,19 @@
+mp.dps = 60
+N=23 d=21 u=11 (lift 11)
+   radical: eigenvector pair (0, 13), invariance residual 7.15e-58
+   tau: compressed closed form, relation residual 2.41e-58
+   S: refined, log10 residual [-13.2, -27.6, -41.9, -56.3]; double gap 2.5e-02
+   T: refined, log10 residual [-13.2, -28.1, -42.4, -56.9]; double gap 2.5e-02
+   largest (ratio - 1) over 19 words: 4.211e-50
+N=23 d=21 u=35 (lift 35)
+   radical: eigenvector pair (0, 17), invariance residual 3.36e-58
+   tau: compressed closed form, relation residual 6.16e-58
+   S: refined, log10 residual [-12.5, -27.0, -41.4, -55.7]; double gap 2.6e-02
+   T: refined, log10 residual [-13.3, -28.0, -42.3, -56.7]; double gap 2.6e-02
+   largest (ratio - 1) over 19 words: 1.1633e-49
+N=23 d=21 u=1 (lift 1)
+   radical: eigenvector pair (14, 17), invariance residual 3.66e-59
+   tau: compressed closed form, relation residual 7.13e-59
+   S: refined, log10 residual [-13.8, -28.2, -42.5, -56.7]; double gap 7.7e-03
+   T: refined, log10 residual [-13.3, -27.6, -41.9, -56.2]; double gap 7.7e-03
+   largest (ratio - 1) over 19 words: 23128.0

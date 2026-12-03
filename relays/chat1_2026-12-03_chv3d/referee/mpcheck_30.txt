@@ -1,0 +1,12 @@
+N=19 d=19 u=9 (lift 47): skein relations 2.46e-29, weight match 5.37e-31
+   largest (ratio - 1) over 19 words: 1.8795e-22
+N=21 d=21 u=11 (lift 11): skein relations 6.28e-30, weight match 6.64e-31
+   largest (ratio - 1) over 19 words: 1.9104e-21
+N=21 d=21 u=31 (lift 31): skein relations 7.4e-29, weight match 4.57e-31
+   largest (ratio - 1) over 19 words: 4.7929e-21
+N=23 d=23 u=11 (lift 11): skein relations 1.3e-29, weight match 4.03e-31
+   largest (ratio - 1) over 19 words: 2.1495e-19
+N=23 d=23 u=35 (lift 35): skein relations 3.1e-29, weight match 9.1e-31
+   largest (ratio - 1) over 19 words: 2.3618e-19
+N=21 d=21 u=1 (lift 1): skein relations 4.3e-30, weight match 3.95e-31
+   largest (ratio - 1) over 19 words: 13823.0

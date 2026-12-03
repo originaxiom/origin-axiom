@@ -1,0 +1,31 @@
+mp.dps = 60; words: ['T', 'S', 't', 'St', 'StStt', 'StStStt', 'StStSttStt', 'STSTT', 'StSST', 'TTSTS', 'SSTtT', 'tSSSSttT', 'SSTTTTStSt', 'STtSttS', 'TtTtSS', 'SSSTTtT', 'SSTTSTtSST', 'STSttTTSt', 'StTTTSSTtt']
+N=19 d=19 u=9 (lift 47): skein relations 3.71e-59, weight match 2.0e-61
+   tau: closed form, check 2.99e-58; relation residual 3.99e-58
+   S: refined, log10 residual [-13.6, -28.4, -42.8, -57.2]; double gap 3.1e-02
+   T: refined, log10 residual [-13.5, -27.9, -42.3, -56.5]; double gap 3.1e-02
+   largest (ratio - 1) over 19 words: 1.1984e-51; per word: [('T', '2.11e-52'), ('S', '8.87e-53'), ('t', '2.82e-59'), ('St', '1.44e-52'), ('StStt', '3.15e-52'), ('StStStt', '2.95e-52'), ('StStSttStt', '5.46e-52'), ('STSTT', '1.12e-51'), ('StSST', '4.51e-52'), ('TTSTS', '1.12e-51'), ('SSTtT', '7.07e-52'), ('tSSSSttT', '4.76e-52'), ('SSTTTTStSt', '1.15e-51'), ('STtSttS', '9.0e-52'), ('TtTtSS', '4.22e-52'), ('SSSTTtT', '1.2e-51'), ('SSTTSTtSST', '1.12e-51'), ('STSttTTSt', '1.06e-51'), ('StTTTSSTtt', '7.53e-52')]
+N=21 d=21 u=11 (lift 11): skein relations 1.58e-59, weight match 1.55e-61
+   tau: closed form, check 1.53e-58; relation residual 1.98e-58
+   S: refined, log10 residual [-13.6, -28.0, -42.5, -56.8]; double gap 2.9e-02
+   T: refined, log10 residual [-13.4, -27.9, -42.4, -56.8]; double gap 2.9e-02
+   largest (ratio - 1) over 19 words: 3.6313e-50; per word: [('T', '2.06e-51'), ('S', '6.65e-51'), ('t', '4.67e-59'), ('St', '5.7e-51'), ('StStt', '5.22e-51'), ('StStStt', '8.96e-51'), ('StStSttStt', '1.13e-50'), ('STSTT', '3.02e-50'), ('StSST', '2.5e-50'), ('TTSTS', '3.02e-50'), ('SSTtT', '9.54e-51'), ('tSSSSttT', '1.4e-50'), ('SSTTTTStSt', '1.83e-50'), ('STtSttS', '1.1e-50'), ('TtTtSS', '1.45e-50'), ('SSSTTtT', '1.32e-50'), ('SSTTSTtSST', '2.49e-50'), ('STSttTTSt', '3.63e-50'), ('StTTTSSTtt', '1.17e-50')]
+N=21 d=21 u=31 (lift 31): skein relations 4.6e-59, weight match 1.75e-61
+   tau: closed form, check 3.58e-58; relation residual 7.65e-58
+   S: refined, log10 residual [-13.1, -27.5, -41.9, -56.3]; double gap 2.9e-02
+   T: refined, log10 residual [-13.5, -28.1, -42.6, -56.9]; double gap 2.9e-02
+   largest (ratio - 1) over 19 words: 1.0966e-49; per word: [('T', '1.01e-51'), ('S', '1.85e-50'), ('t', '1.43e-59'), ('St', '1.59e-50'), ('StStt', '1.67e-50'), ('StStStt', '2.08e-50'), ('StStSttStt', '3.51e-50'), ('STSTT', '6.56e-50'), ('StSST', '7.82e-50'), ('TTSTS', '6.56e-50'), ('SSTtT', '4.2e-50'), ('tSSSSttT', '4.3e-50'), ('SSTTTTStSt', '4.26e-50'), ('STtSttS', '3.05e-50'), ('TtTtSS', '3.96e-50'), ('SSSTTtT', '3.98e-50'), ('SSTTSTtSST', '7.66e-50'), ('STSttTTSt', '1.1e-49'), ('StTTTSSTtt', '2.62e-50')]
+N=23 d=23 u=11 (lift 11): skein relations 1.13e-59, weight match 2.72e-61
+   tau: closed form, check 1.53e-58; relation residual 1.94e-58
+   S: refined, log10 residual [-12.8, -27.3, -41.7, -55.9]; double gap 2.5e-02
+   T: refined, log10 residual [-12.5, -27.0, -41.4, -55.8]; double gap 2.5e-02
+   largest (ratio - 1) over 19 words: 6.8019e-48; per word: [('T', '6.2e-49'), ('S', '9.37e-49'), ('t', '3.47e-59'), ('St', '6.36e-49'), ('StStt', '8.08e-49'), ('StStStt', '1.39e-48'), ('StStSttStt', '1.87e-48'), ('STSTT', '6.11e-48'), ('StSST', '3.86e-48'), ('TTSTS', '6.11e-48'), ('SSTtT', '1.56e-48'), ('tSSSSttT', '2.25e-48'), ('SSTTTTStSt', '1.7e-48'), ('STtSttS', '1.57e-48'), ('TtTtSS', '1.67e-48'), ('SSSTTtT', '2.64e-48'), ('SSTTSTtSST', '5.24e-48'), ('STSttTTSt', '6.8e-48'), ('StTTTSSTtt', '1.5e-48')]
+N=23 d=23 u=35 (lift 35): skein relations 4.5e-59, weight match 6.4e-61
+   tau: closed form, check 4.02e-58; relation residual 8.52e-58
+   S: refined, log10 residual [-13.7, -28.4, -42.8, -57.1]; double gap 2.6e-02
+   T: refined, log10 residual [-12.5, -26.8, -41.3, -55.6]; double gap 2.6e-02
+   largest (ratio - 1) over 19 words: 5.6891e-48; per word: [('T', '9.45e-49'), ('S', '2.79e-50'), ('t', '1.45e-59'), ('St', '3.99e-50'), ('StStt', '9.66e-50'), ('StStStt', '1.1e-49'), ('StStSttStt', '1.07e-49'), ('STSTT', '5.59e-48'), ('StSST', '2.24e-48'), ('TTSTS', '5.59e-48'), ('SSTtT', '2.32e-48'), ('tSSSSttT', '9.3e-49'), ('SSTTTTStSt', '3.78e-48'), ('STtSttS', '9.8e-49'), ('TtTtSS', '2.27e-48'), ('SSSTTtT', '2.41e-48'), ('SSTTSTtSST', '5.59e-48'), ('STSttTTSt', '5.69e-48'), ('StTTTSSTtt', '2.4e-48')]
+N=21 d=21 u=1 (lift 1): skein relations 6.94e-60, weight match 5.23e-61
+   tau: closed form, check 5.49e-59; relation residual 1.17e-58
+   S: refined, log10 residual [-13.9, -28.3, -42.1, -56.6]; double gap 5.9e-03
+   T: refined, log10 residual [-13.3, -27.4, -41.3, -55.5]; double gap 5.9e-03
+   largest (ratio - 1) over 19 words: 13823.0; per word: [('T', '6.55e-56'), ('S', '2.33e-57'), ('t', '1.68e-59'), ('St', '1.57e-56'), ('StStt', '200.0'), ('StStStt', '918.0'), ('StStSttStt', '1.38e+4'), ('STSTT', '3.81e-56'), ('StSST', '1.57e-56'), ('TTSTS', '3.81e-56'), ('SSTtT', '2.07e-56'), ('tSSSSttT', '3.17e-55'), ('SSTTTTStSt', '2.88e-55'), ('STtSttS', '1.11e-55'), ('TtTtSS', '2.91e-56'), ('SSSTTtT', '1.02e-55'), ('SSTTSTtSST', '6.56e-56'), ('STSttTTSt', '3.81e-56'), ('StTTTSSTtt', '918.0')]

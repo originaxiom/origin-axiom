@@ -1,0 +1,12 @@
+N=9 p=8388901 (p-1 = 1620 mod 240N): proper spins found of sizes [5]
+   sub (radical) d=5: skein algebra dim 25 (d^2 = 25, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 9; commutant of S,tau,T dim 2; pieces (size, absolutely irreducible, T order) [(1, True, 1), (4, True, 9)]
+   quotient (top) d=4: skein algebra dim 16 (d^2 = 16, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 9; commutant of S,tau,T dim 1; pieces (size, absolutely irreducible, T order) [(4, True, 9)]
+   time 0 s
+N=27 p=8389657 (p-1 = 4536 mod 240N): proper spins found of sizes [14]
+   sub (radical) d=14: skein algebra dim 196 (d^2 = 196, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 27; commutant of S,tau,T dim 2; pieces (size, absolutely irreducible, T order) [(2, True, 3), (12, True, 27)]
+   quotient (top) d=13: skein algebra dim 169 (d^2 = 169, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 27; commutant of S,tau,T dim 2; pieces (size, absolutely irreducible, T order) [(1, True, 1), (12, True, 27)]
+   time 1 s
+N=49 p=8391349 (p-1 = 6468 mod 240N): proper spins found of sizes [25]
+   sub (radical) d=25: skein algebra dim 625 (d^2 = 625, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 49; commutant of S,tau,T dim 2; pieces (size, absolutely irreducible, T order) [(1, True, 1), (24, True, 49)]
+   quotient (top) d=24: skein algebra dim 576 (d^2 = 576, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 49; commutant of S,tau,T dim 1; pieces (size, absolutely irreducible, T order) [(24, True, 49)]
+   time 24 s

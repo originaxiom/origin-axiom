@@ -1,0 +1,4 @@
+N=81 p=8406829 (p-1 = 8748 mod 240N): proper spins found of sizes [41]
+   sub (radical) d=41: skein algebra dim 1681 (d^2 = 1681, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 81; commutant of S,tau,T dim 3; pieces (size, absolutely irreducible, T order) [(1, True, 1), (4, True, 9), (36, True, 81)]
+   quotient (top) d=40: skein algebra dim 1600 (d^2 = 1600, absolutely irreducible True); intertwiners ['checked', 'checked', 'checked']; T order 81; commutant of S,tau,T dim 2; pieces (size, absolutely irreducible, T order) [(4, True, 9), (36, True, 81)]
+   time 533 s
