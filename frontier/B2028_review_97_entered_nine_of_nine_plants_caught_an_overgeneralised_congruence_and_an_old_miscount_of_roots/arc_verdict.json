@@ -1,0 +1,23 @@
+{
+ "id": "B2028",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2027"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window b74683c31..9731bb07e",
+  "object": "the window's code, queue files and tests (M127 to M130, Q0120's settlement), the heard ledger with its fourth to sixth wall readings, the seats' pages, the settlements, and Listenings 34 to 37, read by three cold readers with nine sealed plants",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the trial's arcs and the plant ledger not read"
+ },
+ "claim_one_line": "REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37, three older ledger lines, a stale pointer and an older settlement's count of E_8 roots were corrected; four items to the builder (the gallery's refusals and anchors, a docstring, a silent scope entry)",
+ "weave_or_thread": "thread (a process review)"
+}

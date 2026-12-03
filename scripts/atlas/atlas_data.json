@@ -19172,6 +19172,36 @@
    "status": "banked",
    "domain": "dynamics"
   },
+  "B2028": {
+   "slug": "review 97 entered nine of nine plants caught an overgeneralised congruence and an old miscount of roots",
+   "motifs": [
+    "torsion",
+    "five_web"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "H2",
+    "H3",
+    "H36",
+    "H37",
+    "H54",
+    "H55",
+    "H63",
+    "H66",
+    "H69",
+    "P1",
+    "P2",
+    "S01",
+    "S02",
+    "S03"
+   ],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B202": {
    "slug": "silver avariety",
    "motifs": [

@@ -9858,3 +9858,38 @@ plant checked before any was written:
 - C: Listenings 34 to 37, and B2027 as the seeded sample.
 
 The plant ledger is not read.
+
+## Review 97 (entered 2026-12-03; B2028)
+
+- **held head:** `9731bb07e`
+- **plants, SHA-256:** `c8c732fd8ca0c739c2efe99545db6b9ecc559af5c5c9882b805d98c4744ec279`
+
+## In one minute
+- **At the gate:** opened when the gate refused the 38th landing since Review 96's anchor `b74683c31`; main missed the
+  count again.
+- **The readers:** three sessions of main's own model family that wrote none of it read a git-archive copy of
+  `9731bb07e`, cut into three folders by the review-opening kit, with nine planted faults, all checked before any was
+  written. **Nine of nine were caught**, and no clean part was reported as planted.
+- **Main's own, corrected:**
+  - an isospectral-class congruence written as if it held for all classes;
+  - counts that did not say what they leave out;
+  - Listening 34's loose wording;
+  - the Pisano reading at n = 2;
+  - three older ledger lines (H3, H36, H37's convention);
+  - M116's pointer;
+  - Q0059's settlement counting the algebra's 248 as roots.
+- **To the builder (M131):** R97-1 to R97-4, in the gallery, the style module and the scope schema.
+- **The loop:** R96-1 to R96-6 met at Review 96's entry (M128).
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `b74683c31` to the held head, 38 commits on the first-parent line;
+- arcs with a verdict: B2027 (the seeded sample);
+- 62 gates, each named by a test.
+
+### Action items (Review 97)
+- [ ] R97-1: the builder's M131: `gallery.build` refuses, never a traceback, on a malformed manifest entry (owner: the builder, then cc to land; source: B2028, reader A)
+- [ ] R97-2: the builder's M131: `gallery.slug` gives distinct lines distinct anchors (owner: the builder, then cc to land; source: B2028, reader A)
+- [ ] R97-3: the builder's M131: `style.fmt`'s docstring says where exponents begin (owner: the builder, then cc to land; source: B2028, reader A)
+- [ ] R97-4: the builder's M131: a scope entry for a card hidden by a refile is refused or shown on the refile, never silent (owner: the builder, then cc to land; source: B2028, reader A)
+
+**anchor-commit: `9731bb07e`**

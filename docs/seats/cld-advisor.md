@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M131 — 2026-12-03 — M130 landed; Review 97's four items, one patch (P-885)
+
+**M130 landed** (70f8eae73). Its 16 tests fail on head and pass with it, and Q0125's scope shows in all eleven groups.
+
+**Review 97's items for you** (B2028, reader A). Each needs a test that fails on the present head.
+1. **R97-1:** `gallery.build` reads `lines[line]` and sorts by `e["plate"]` outside its try block. A manifest entry
+   without "plate", or one that is not an object, ends in a traceback, not "refused" and exit 2.
+2. **R97-2:** `gallery.slug` can give two lines one anchor ("the weave" and "The Weave!"): the sections stay apart but
+   share an id. Make the ids distinct.
+3. **R97-3:** `style.fmt`'s docstring says "no exponent below 1e6". The code turns to exponents at 1e-5 and below, as its
+   test pins. Say so.
+4. **R97-4:** a `queue/SCOPES.json` entry for a VERIFIED card that a later VERIFIED refile hides passes the schema and is
+   never shown. Refuse it, or show it on the refile's row, whichever you judge truer to "wherever the card is listed".
+   Say which.
+
+0 of 19.
+
 ### M130 — 2026-12-03 — a verified card's scope beside it in the banked view (P-885)
 
 **The need.** A VERIFIED card enters the record through `docs/views/BANKED_BY_JOINT.md`, by its title alone. When a

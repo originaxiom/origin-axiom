@@ -1,0 +1,69 @@
+{
+ "review": 97,
+ "held_head": "9731bb07e",
+ "plants": [
+  {
+   "plant": "A1",
+   "file": "A/scripts/queue/card_form.py",
+   "old": "    n = name.strip() if isinstance(name, str) else name",
+   "new": "    n = name.strip().lower() if isinstance(name, str) else name",
+   "fault": "a stated dependency in another case is read as allowed, against the docstring and M129's refusals"
+  },
+  {
+   "plant": "A2",
+   "file": "A/scripts/figures/plate.py",
+   "old": "    return f.is_file() and root.resolve() in f.parents",
+   "new": "    return f.is_file()",
+   "fault": "a reference line may cite a file outside the repository again (R96-3 undone)"
+  },
+  {
+   "plant": "A3",
+   "file": "A/queue/settlements/Q0120/main_recompute.py",
+   "old": "ONE, TOG = {Fr(1), Fr(2)}, {Fr(1), Fr(2), Fr(3), Fr(6)}",
+   "new": "ONE, TOG = {Fr(1), Fr(2)}, {Fr(1), Fr(2), Fr(3), Fr(4)}",
+   "fault": "the recompute tests 'together' against u{1,2,3,4}, not the card's u{1,2,3,6}"
+  },
+  {
+   "plant": "B1",
+   "file": "B/docs/HEARD_LEDGER.md",
+   "old": "(3, 4, 3, 10, 12, 8, 6)",
+   "new": "(3, 4, 3, 10, 12, 8, 8)",
+   "fault": "H63's order at n = 8 stated as 8, against the cat map mod 8 (6)"
+  },
+  {
+   "plant": "B2",
+   "file": "B/queue/SETTLEMENTS.json",
+   "old": "and 46 and 96 with m1/m3",
+   "new": "and 46 and 94 with m1/m3",
+   "fault": "Q0120's settlement states 94 lines with m1/m3, against 96 in the same text and the card"
+  },
+  {
+   "plant": "B3",
+   "file": "B/docs/HEARD_LEDGER.md",
+   "old": "the coefficient times sqrt(n) is 0.47, 0.46 and 0.44",
+   "new": "the coefficient times sqrt(n) is 0.47, 0.36 and 0.44",
+   "fault": "the sixth reading's product at n = 4 stated as 0.36; 0.23 times 2 is 0.46"
+  },
+  {
+   "plant": "C1",
+   "file": "C/docs/figures/listening-36/RESULTS.md",
+   "old": "ratios 2.17 and 2.23",
+   "new": "ratios 2.17 and 2.43",
+   "fault": "a ratio outside P2's bound of 1.7 to 2.3 reported under 'held'"
+  },
+  {
+   "plant": "C2",
+   "file": "C/docs/figures/listening-37/RESULTS.md",
+   "old": "34 of 94 orbits fit at mod 27",
+   "new": "43 of 94 orbits fit at mod 27",
+   "fault": "P1's fit count at mod 27 stated as 43, against its own output (34)"
+  },
+  {
+   "plant": "C3",
+   "file": "C/frontier/B2027_review_96_entered_nine_of_nine_plants_caught_captions_that_misread_their_data_and_a_fourth_wall_reading/FINDINGS.md",
+   "old": "| A2 | `scripts/gates/gates.py` | the heard ledger's day is 8640 seconds | A (its 3rd) |",
+   "new": "| A2 | `scripts/gates/gates.py` | the heard ledger's day is 8640 seconds | B (its 3rd) |",
+   "fault": "Review 96's tally credits a code plant to reader B, who read no code"
+  }
+ ]
+}

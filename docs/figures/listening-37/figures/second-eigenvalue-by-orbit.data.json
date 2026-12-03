@@ -1,5 +1,5 @@
 {
- "caption": "Every orbit of the census at mod 27 and mod 81 with at most 1200 points, by its size and the six-move sum's largest eigenvalue below 6. Marked apart: the orbits where that eigenvalue has B2015's form 2 sqrt(5 + 4 cos(pi a/b)), b dividing 2N (34 of 94 at mod 27, 180 of 402 at mod 81, all at theta = pi, pi/3 or pi/9), and the rest, among them the 15 orbits at each level with exactly 4 and every 48-point orbit at 1 + sqrt 17. The x axis is logarithmic.",
+ "caption": "Every orbit of the census at mod 27 and mod 81 with at most 1200 points, by its size (the two one-point orbits at each level have no eigenvalue below 6 and are not drawn) and the six-move sum's largest eigenvalue below 6. Marked apart: the orbits where that eigenvalue has B2015's form 2 sqrt(5 + 4 cos(pi a/b)), b dividing 2N (34 of 94 at mod 27, 180 of 402 at mod 81, all at theta = pi, pi/3 or pi/9), and the rest, among them the 15 orbits at each level with exactly 4 and every 48-point orbit at 1 + sqrt 17. The x axis is logarithmic.",
  "kind": "scatter",
  "owner": "docs/figures/listening-37",
  "plate": "second-eigenvalue-by-orbit",

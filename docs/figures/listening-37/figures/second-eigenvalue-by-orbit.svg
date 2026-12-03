@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 541" width="100%" role="img" aria-label="The six-move sum on every census orbit: its largest eigenvalue below 6">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 557" width="100%" role="img" aria-label="The six-move sum on every census orbit: its largest eigenvalue below 6">
 <style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
-<rect width="720" height="541" fill="var(--bg)"/>
+<rect width="720" height="557" fill="var(--bg)"/>
 <text x="76" y="30" font-size="17" font-weight="600">The six-move sum on every census orbit: its largest eigenvalue below 6</text>
 <line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
 <text x="68" y="372.00" font-size="12" text-anchor="end" class="m">-2</text>
@@ -561,12 +561,13 @@
 <text x="442" y="50" font-size="13">mod 81, B2015's form</text>
 <rect x="626" y="40" width="12" height="12" rx="2" fill="var(--s3)"/>
 <text x="644" y="50" font-size="13">mod 81, other</text>
-<text x="76" y="430" font-size="12">Every orbit of the census at mod 27 and mod 81 with at most 1200 points, by its size and the six-move</text>
-<text x="76" y="446" font-size="12">sum's largest eigenvalue below 6. Marked apart: the orbits where that eigenvalue has B2015's form 2</text>
-<text x="76" y="462" font-size="12">sqrt(5 + 4 cos(pi a/b)), b dividing 2N (34 of 94 at mod 27, 180 of 402 at mod 81, all at theta = pi,</text>
-<text x="76" y="478" font-size="12">pi/3 or pi/9), and the rest, among them the 15 orbits at each level with exactly 4 and every 48-point</text>
-<text x="76" y="494" font-size="12">orbit at 1 + sqrt 17. The x axis is logarithmic.</text>
-<text x="76" y="510" font-size="10" class="m">docs/figures/listening-37; docs/figures/listening-37/listen37_summary.json</text>
-<text x="76" y="523" font-size="10" class="m">SHA-256 665dbcfc99c7cb1a2658802186883e497c74689f2d4f5eb99632ce65a0b13d2c</text>
-<text x="76" y="536" font-size="10" class="m">commit 5efd262b3d56. Nothing compared with data.</text>
+<text x="76" y="430" font-size="12">Every orbit of the census at mod 27 and mod 81 with at most 1200 points, by its size (the two one-point</text>
+<text x="76" y="446" font-size="12">orbits at each level have no eigenvalue below 6 and are not drawn) and the six-move sum's largest</text>
+<text x="76" y="462" font-size="12">eigenvalue below 6. Marked apart: the orbits where that eigenvalue has B2015's form 2 sqrt(5 + 4 cos(pi</text>
+<text x="76" y="478" font-size="12">a/b)), b dividing 2N (34 of 94 at mod 27, 180 of 402 at mod 81, all at theta = pi, pi/3 or pi/9), and</text>
+<text x="76" y="494" font-size="12">the rest, among them the 15 orbits at each level with exactly 4 and every 48-point orbit at 1 + sqrt 17.</text>
+<text x="76" y="510" font-size="12">The x axis is logarithmic.</text>
+<text x="76" y="526" font-size="10" class="m">docs/figures/listening-37; docs/figures/listening-37/listen37_summary.json</text>
+<text x="76" y="539" font-size="10" class="m">SHA-256 665dbcfc99c7cb1a2658802186883e497c74689f2d4f5eb99632ce65a0b13d2c</text>
+<text x="76" y="552" font-size="10" class="m">commit 5efd262b3d56. Nothing compared with data.</text>
 </svg>

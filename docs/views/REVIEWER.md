@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1724** |
-| words of findings prose | **1,591,313** |
+| research arcs with findings | **1725** |
+| words of findings prose | **1,592,564** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1724** (100.0 %) |
+| arcs carrying an authored verdict | **1725** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1217 |
+| PROVED | 1218 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2027`** (1397 words, 0 locks)  
-“REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, and a repeated answer to chat1 were corrected; one reader's item was withdrawn as already settled; six items to the builder (the figures module's refusals, paths and tests; the count draft's Higgs-bit rows)”  
-`B2027_review_96_entered_nine_of_nine_plants_caught_captions_that_misread_their_data_and_a_fourth_wall_reading/FINDINGS.md`
+**PROVED — `B2028`** (1251 words, 0 locks)  
+“REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37, three older ledger lines, a stale pointer and an older settlement's count of E_8 roots were corrected; four items to the builder (the gallery's refusals and anchors, a docstring, a silent scope entry)”  
+`B2028_review_97_entered_nine_of_nine_plants_caught_an_overgeneralised_congruence_and_an_old_miscount_of_roots/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

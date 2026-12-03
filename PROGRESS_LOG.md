@@ -21986,3 +21986,16 @@ An entry must say where the narrowing came from, and only a verified card may ca
 - **A dispute settled:** the disputed check settled earlier was applied by the queue.
 
 0 of 19.
+
+## 2026-12-03 — Review 97 (B2028)
+
+**What happened.**
+- **The review:** three readers who wrote none of the window read it cold, with nine faults hidden in their copy, and
+  found all nine.
+- **Main's own slips** were mostly in summaries: a pattern seen in some cases written as if it held in all, and counts
+  given without saying what they leave out.
+- **Older slips:** in lines and in one settlement, among them a count of an algebra's dimensions given as its count of
+  roots.
+- **All are corrected,** and four small items go to the builder.
+
+0 of 19.

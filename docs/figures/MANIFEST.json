@@ -89,9 +89,9 @@
    "plate": "heard-ledger-by-wall-reading",
    "sources": {
     "ledger": {
-     "commit": "1c12ca23559110ebc9723e2a4263e2dd41814fc0",
+     "commit": "f1c5992c9d7c69f9af4f4f8def2fd3201be06fe5",
      "file": "docs/HEARD_LEDGER.md",
-     "sha256": "d2508e28df4e40809ed515cef2c566bbaaaac7178c0b375894478c1d1805e45a"
+     "sha256": "11b1597c523a8921b6ec06f74cc1f582943ab83865982077712e8a5179151409"
     }
    },
    "spec": "docs/figures/heard-ledger-by-wall-reading.plate.json",

@@ -13,8 +13,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1724 |
-| … PROVED | 1217 |
+| arcs with a verdict file | 1725 |
+| … PROVED | 1218 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -31,6 +31,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2028 | PROVED | “REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37…” |
 | B2027 | PROVED | “REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, an…” |
 | B2026 | PROVED | “REVIEW 95 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own B2025 miscount of failed predictions, its widened one-line scope and eleven relay escalations stating a coming…” |
 | B2025 | PROVED | “LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 neve…” |
@@ -42,7 +43,6 @@
 | B2019 | PROVED | “REVIEW 89 ENTERED (PROVED, a process arc): opened at the 20th landing since Review 88's anchor; the trial's arcs left to the trial again (R88-2 carried to Review 90); three cold readers caught six of eight plants, missi…” |
 | B2018 | PROVED | “REVIEW 88 ENTERED (PROVED, a process arc): opened at the 28th landing (R87-1 met); the window's five arcs are the trial's and are left to its two blind banking seats; three cold readers of the window's process work caug…” |
 | B2017 | PROVED | “LISTENING 31, THE CENSUS (PROVED for its checks; data-free): over every orbit of the moves on every leaf at mod 27, 25, 49 and the primes 5 to 13 (417 orbits; 21 at mod 49 above 2400 points left out), the six-move sum's…” |
-| B2016 | PROVED | “LISTENING 30, THE NULL CONTROL (PROVED for its checks; data-free): the whole's small group with the same six moves, acting on the cosets of every class of its subgroups (45 at mod 27, 100 at mod 81), halves in the whole…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -53,6 +53,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306p REVIEW 97 ENTERED (B2028): NINE OF NINE PLANTS CAUGHT; AN OVERGENERALISED CONGRUENCE AND AN OLD MISCOUNT OF ROOTS CORRECTED (P-885, P-887) (2026-12-03)”
 - “S306p M130 LANDED (A VERIFIED CARD'S SCOPE BESIDE IT); Q0120 APPLIED; LISTENING 37'S POST HOC (H69) (P-885, P-887) (2026-12-03)”
 - “S306p A VERIFIED CARD'S SCOPE BESIDE IT IN THE BANKED VIEW (P-885; main's M130) (2026-12-03)”
 - “S306p LISTENING 37: THE FULL SPECTRUM ON EVERY CENSUS ORBIT AT MOD 27 AND 81 (H66-H68) (P-887) (2026-12-03)”
@@ -60,11 +61,10 @@
 - “S306p LISTENING 36: THE ORDER LAW TO n = 8; AT SU(6) THE SPECIAL VALUES SORT BY PRIMITIVITY (H63-H65); CHAT1'S A129 (H62) (P-887) (2026-12-03)”
 - “S306p A STATED DEPENDENCY READ AS THE ALLOWED LIST READS IT (P-885; main's M129) (2026-12-03)”
 - “S306p LISTENING 35: H9'S VOICE AT SU(4) AND SU(5) (H59-H61); M128 LANDED; THE FIFTH WALL READING; SM3 ANSWERED (P-885, P-887) (2026-12-03)”
-- “S306p REVIEW 96'S ITEMS FOR THE BUILDER: THE FIGURES MODULE'S REFUSALS, NUMBERS AND TESTS; THE COUNT HOLDS THE HIGGS BIT ONCE, AS C04 (P-885, P-887; main's M128) (2026-12-03)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-03, S306p: REVIEW 96 ENTERED (B2027, PROVED, a process arc)).** Three cold readers of the window from Review 95's anchor caught nine of nine planted faults. They also found faults of main's own: four plate captions that misread their data, S_4 "at every odd N" in three places, M110 repeating M103 with different words, and a stale count and missing citation in B2025. All are corrected. One reader's item was withdrawn as already settled. Six items go to the builder (M128). The fourth wall reading of H46 to H51 is entered with it: none opens or moves a wall, and H8's conditional move falls.”
+“LATEST (2026-12-03, S306p: REVIEW 97 ENTERED (B2028, PROVED, a process arc)).** Three cold readers of the window from Review 96's anchor caught nine of nine planted faults. They also found main's own: an isospectral-class congruence written as if it held for all classes, counts that did not say what they leave out, loose wording in Listenings 34 and 37, three older ledger lines, a stale pointer, and an older settlement (Q0059) counting the algebra's 248 dimensions as E_8's roots. All are corrected. Four items go to the builder (M131).”
 
 ## Completeness (nothing skipped silently)
 

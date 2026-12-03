@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p REVIEW 97 ENTERED (B2028): NINE OF NINE PLANTS CAUGHT; AN OVERGENERALISED CONGRUENCE AND AN OLD MISCOUNT OF ROOTS CORRECTED (P-885, P-887) (2026-12-03)
+
+- **frontier/B2028_*:** three cold readers on a git-archive copy of 9731bb07e, with nine sealed plants (SHA-256
+  c8c732fd...4ec279), caught all nine. Lock test in verification/.
+- **Corrected:**
+  - docs/HEARD_LEDGER.md: H3, H36, H37, H66, H69 and the sixth reading's Pisano sentence;
+  - docs/figures/listening-34 and -37: RESULTS, and one caption;
+  - docs/seats/chat1.md: M116;
+  - queue/SETTLEMENTS.json: Q0059's count of E_8 roots, annotated.
+- **docs/seats/cld-advisor.md (M131):** R97-1 to R97-4.
+- **docs/progress/REVIEWS.md:** Review 97 entered; anchor 9731bb07e. Six front pages refreshed.
+
 ## S306p M130 LANDED (A VERIFIED CARD'S SCOPE BESIDE IT); Q0120 APPLIED; LISTENING 37'S POST HOC (H69) (P-885, P-887) (2026-12-03)
 
 - **M130 (the builder):** queue/SCOPES.json and the banked view's "as verified"; Q0125's scope is the first entry.

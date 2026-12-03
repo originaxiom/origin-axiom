@@ -859,3 +859,18 @@ Touched at Review 96 (its anchor `b74683c31`). **The window (`ad85611a8` to `b74
   S_4 overstated in three places, and an answer given twice in different words are corrected.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-03 (Review 97)
+
+Touched at Review 97 (its anchor `9731bb07e`). **The window (`b74683c31` to `9731bb07e`) holds:**
+- the listening carried H9's voice up the ranks. At every special point of SU(n), n = 2 to 8, the motion's linear part
+  has the order of one 2 x 2 matrix mod n (half the Pisano period, a theorem); near the chiral pair from rank 2 on the
+  motion is slowly chaotic, and at every other special value it is the cat map on a commuting factor. Cold readings
+  name all of it as known mathematics;
+- the census heard in full at mod 27 and 81: the rate form belongs to particular orbits; spectra are shared widely
+  across leaves, and orbits sharing one are the same action of the moves;
+- a disputed check settled by recomputing it independently, and a verified result's scope now shown beside it;
+- **Review 97 (B2028):** three cold readers caught nine of nine planted faults. An overgeneralised congruence, counts
+  that did not say what they left out, older ledger slips and an old miscount of E_8 roots are corrected.
+
+Nothing is compared with data. 0 of 19.
