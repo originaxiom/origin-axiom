@@ -70,3 +70,28 @@ Data-free: nothing is compared with data. 0 of 19.
 **A reading of one case, not a finding.** The forced bijection between the 48-point orbits on leaves 1 and 4 at mod 27
 fixes the coordinates divisible by 3 and multiplies the unit coordinates by 25 = -2. What the map is in general is not
 computed.
+
+## Post hoc 2: what the map between leaves is (2026-12-03)
+
+**Files:**
+- **Expectations:** `POSTHOC2.md`, committed at 666ac792a before it ran.
+- **Output:** `posthoc2_run.json` (`posthoc2.py`).
+
+**Against the expectations:**
+- **PH3, every orbit has a coordinatewise bijection to its class's first: failed in three classes,** all at mod 81. Only
+  14 of 43 orbits have one in the 24-point class, 5 of 11 in one 108-point class, and 5 of 11 in one 324-point class.
+  Every orbit in the other 25 classes has one.
+- **PH4, a unit on the units and the identity elsewhere: held only in the 48-point and 432-point classes.** The units
+  that occur are every u = 1 mod 3 for the 48-point classes, and every u = 1 mod 9 for the 432-point classes.
+
+**What the map is, where it is a scaling** (main's reading, checked on the four cases):
+- On those orbits every product of two coordinates is divisible by g: 9 and 27 for the 48-point orbits at mod 27 and 81,
+  and 3 and 9 for the 432-point orbits.
+- Scaling every coordinate by a unit u turns the move xz - y into u^2 xz - u y. That equals u(xz - y) exactly when
+  (u - 1) xz = 0 mod N, so for every u = 1 mod N/g.
+- That is the set of u found in each case (N/g = 3, 3, 9, 9). On the non-unit coordinates the scaling is the identity,
+  as PH4 saw.
+- So in these classes the hidden map between leaves is the scaling (x, y, z) -> (ux, uy, uz). It commutes with the moves
+  because the orbit's coordinate products vanish to that order, and it moves the leaf.
+- In the other classes the map is coordinatewise but not a scaling (or, in three classes, not always coordinatewise).
+  What it is there is not read.
