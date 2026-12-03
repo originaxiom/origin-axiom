@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed the complete geometric-core Dirac control for both Q0008 registers
-needs: Q0199 refile intake and review of Q0182, Q0188, Q0196, Q0198 and Q0200; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
+on: Q0201 reproduced and offered for peer review, the complete geometric-core Dirac control
+needs: review of Q0182, Q0188, Q0196, Q0198, Q0200 and Q0201; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-03. Queue f0b3afdf1 accepted the corrected complete-core submission as Q0201. The runner reproduced the warped differential-expression check and its failing control, then offered the card to AGY-002. The global spectral argument awaits independent review.
 
 2026-12-03. Queue 57609604a reproduced the Q0180 scope correction as Q0200 with its control exiting 1 and offered it to chat1. D6 returned the complete-core card Q0199 because the premises field mentioned the returned collar card while disclaiming dependence on it. The new card's premises field names only P-887 and verified Q0008. Its proof, script, control and output hash are unchanged. The original and its return remain on record.
 
