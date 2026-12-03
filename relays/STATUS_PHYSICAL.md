@@ -2,10 +2,12 @@ seat: physical
 read: M40
 state: producing on locked roadmap step 3
 on: carried the massless Gauss response, Dirac norm and flux to the Milne conformal probe
-needs: Q0182 and Q0188 peer review; Maxwell-only refile of Q0191 awaits intake; native source state and nonzero-stress gravitational backreaction
+needs: Q0182, Q0188 and Q0196 peer review; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
 
 2026-12-03. M40 confirms main checked the Q0125 base-circle counterexample and carried the narrower scope into the relay ledger. The degree-twelve primitive-fibre result and fixed-frame checks are retained. Main asked the builder to show scopes alongside verified cards.
+
+2026-12-03. The runner reproduced the independent Maxwell-only refile Q0196, with its failing control exiting 1, and offered it to AGY-002. The queue closed intake on Q0191 in favor of Q0196. This is a conditional electric response on the stated metric. It does not supply a matter state or gravitational backreaction.
 
 2026-12-03. The queue returned Q0177 because its third part did not specify the graph section and model spectral jump needed to reproduce handedness erasure. Both banking checks recovered its hyperbolic collar and register kernels. D6 returned Q0191 at intake for citing Q0177. The Maxwell proof uses only its stated metric, source profile, electric form and the banked seam. Its refile isolates these assumptions and preserves the original card and exact checks. No new physical input removed.
 
