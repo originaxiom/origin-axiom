@@ -1,0 +1,15 @@
+read at commit 9e98b3248
+000: 712 rows (N, d, u) from 70 layers
+   no rule in the family fits every row; the best five:
+     220 misses: k in odd 1..2d-3, q = A^2; first misses (N, d, u, compact) [(5, 3, 7, True), (5, 3, 3, True), (5, 4, 1, True), (5, 4, 9, True), (5, 5, 7, True), (5, 5, 3, True)]
+     220 misses: k in odd 1..2d-2, q = A^2; first misses (N, d, u, compact) [(5, 3, 7, True), (5, 3, 3, True), (5, 4, 1, True), (5, 4, 9, True), (5, 5, 7, True), (5, 5, 3, True)]
+     250 misses: k in 1..2d-3, q = A^2; first misses (N, d, u, compact) [(5, 3, 7, True), (5, 3, 3, True), (5, 4, 1, True), (5, 4, 9, True), (5, 5, 7, True), (5, 5, 3, True)]
+     253 misses: k in 1..d-2, A; first misses (N, d, u, compact) [(5, 4, 9, True), (5, 4, 3, False), (5, 5, 7, True), (5, 5, 1, False), (7, 4, 13, True), (7, 4, 9, True)]
+     262 misses: k in 1..d-2, q = A^2; first misses (N, d, u, compact) [(5, 5, 7, True), (5, 5, 1, False), (5, 5, 3, True), (5, 5, 9, False), (7, 4, 5, True), (7, 4, 11, False)]
+222: 344 rows (N, d, u) from 40 layers
+   no rule in the family fits every row; the best five:
+     98 misses: k in odd 1..2d-3, q = A^2; first misses (N, d, u, compact) [(5, 3, 7, True), (5, 3, 3, True), (7, 2, 1, False), (7, 2, 13, False), (7, 3, 11, True), (7, 3, 3, True)]
+     98 misses: k in odd 1..2d-2, q = A^2; first misses (N, d, u, compact) [(5, 3, 7, True), (5, 3, 3, True), (7, 2, 1, False), (7, 2, 13, False), (7, 3, 11, True), (7, 3, 3, True)]
+     104 misses: k in 1..2d-3, q = A^2; first misses (N, d, u, compact) [(5, 3, 7, True), (5, 3, 3, True), (7, 2, 1, False), (7, 2, 13, False), (7, 3, 5, True), (7, 3, 11, True)]
+     106 misses: k in 1..d-2, A; first misses (N, d, u, compact) [(5, 4, 1, False), (5, 4, 3, False), (5, 5, 1, False), (5, 5, 3, False), (7, 2, 1, False), (7, 2, 13, False)]
+     116 misses: k in 1..d-2, q = A^2; first misses (N, d, u, compact) [(5, 4, 1, False), (5, 4, 9, False), (5, 5, 1, False), (5, 5, 9, False), (7, 2, 1, False), (7, 2, 13, False)]
