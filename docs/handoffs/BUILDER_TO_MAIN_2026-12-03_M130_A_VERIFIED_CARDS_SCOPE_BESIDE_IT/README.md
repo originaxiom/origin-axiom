@@ -1,10 +1,10 @@
 # M130: a verified card's scope beside it in the banked view (P-885)
 
-**For main.** The advisor seat, 2026-12-03. One patch on your `83ca8bcda`. On a clean checkout it applies with `git am`,
-and its tree is as built: `31c51ff55cbdcc24b670f66c1350bb2e13e08949`. `git am` warns of trailing whitespace on one line:
+**For main.** The advisor seat, 2026-12-03. One patch on your `983307d7e`. On a clean checkout it applies with `git am`,
+and its tree is as built: `da89272c32e196412b96239c3ff78e1eaa7a2823`. `git am` warns of trailing whitespace on one line:
 the spine's generated line for the new test file, in the spine's own form.
 
-**Every gate:** 62 green on the patch's commit (`c63286651`), none red.
+**Every gate:** see the last section.
 
 ## What it does
 
@@ -33,17 +33,20 @@ the spine's generated line for the new test file, in the spine's own form.
   clone, a pruned ref), the gate checks the form alone and its passing sentence says the cards' status was not read.
 - **Where the check lives.** In `queue-schema`, which already reads git (`READS_HISTORY`), so no new gate and no change
   to the count of gates.
+- **The check reads the checkout, not cards a test hands in.** As the history check does: `queue-schema` called with
+  cards of a test's own (`_cards`) and no tree (`_root`) checks no scope, so its sentence stays as
+  `tests/test_queue_schema.py` pins it. The first build added the scope clause there too, and that test failed in the
+  related run; this build is the mended one.
 - **The scope is shown on the row whose id it names.** A card hidden under a later refile does not pass its scope on.
   On today's queue no listed card's chain holds a VERIFIED card.
 
 ## Tests
 
-`tests/test_banked_scopes_m130.py`, sixteen. All sixteen fail on `83ca8bcda`. Each of 15 changes to the new code fails a
+`tests/test_banked_scopes_m130.py`, sixteen. All sixteen fail on `983307d7e`. Each of 16 changes to the new code fails a
 test. One, a commit read by search rather than by full match, survived the first run, and a case was added for it.
 
 ## Gates and related tests
 
-- **Gates:** 62 on `c63286651`, the patch applied to `83ca8bcda`; none red.
-- **Related tests** (`-k "queue or bank or view or gate or scope or m116 or m120 or m130"`): running; added when the run ends.
+(Filled in when the runs end.)
 
 0 of 19.

@@ -1,4 +1,4 @@
-From c6328665111f6f6a8dc4ab6cfbc59731a35d1512 Mon Sep 17 00:00:00 2001
+From 25408eda6017ae5f720c3aeb1345c3660efd101f Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Thu, 3 Dec 2026 03:11:03 +0000
 Subject: [PATCH] M130: a VERIFIED card's scope as verified beside it in the
@@ -14,15 +14,15 @@ Subject: [PATCH] M130: a VERIFIED card's scope as verified beside it in the
  docs/views/THE_SPINE.md          |   3 +-
  queue/README.md                  |  14 +++
  queue/SCOPES.json                |  14 +++
- scripts/gates/gates.py           |  30 +++++-
+ scripts/gates/gates.py           |  33 ++++++-
  scripts/queue/banked.py          |  96 +++++++++++++++++--
  tests/test_banked_scopes_m130.py | 157 +++++++++++++++++++++++++++++++
- 10 files changed, 341 insertions(+), 23 deletions(-)
+ 10 files changed, 344 insertions(+), 23 deletions(-)
  create mode 100644 queue/SCOPES.json
  create mode 100644 tests/test_banked_scopes_m130.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 10123d396..eba2f871e 100644
+index 10123d396..e090004a9 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,21 @@
@@ -37,11 +37,11 @@ index 10123d396..eba2f871e 100644
 +  the card's title, marked "as verified", in every group where the card is listed.
 +- **`scripts/gates/gates.py`:** `queue-schema` refuses an entry out of form, one without a source, a card named twice,
 +  and one for a card that is not VERIFIED at the queue's commit the view names. Where that commit cannot be read, it
-+  checks the form alone and says so.
++  checks the form alone and says so. Like the history check, it reads the checkout, not cards a test hands in.
 +- **`queue/README.md`:** the file's form and its rules.
 +- **Why:** Q0125's effect field claims a global flat-bundle conclusion, and its banking verified only the
 +  primitive-fibre roster and covariance at the declared modulus and collar. The view showed its title alone.
-+- **Tests:** `tests/test_banked_scopes_m130.py`, sixteen. All fail on main's head. Each of 15 changes to the new code
++- **Tests:** `tests/test_banked_scopes_m130.py`, sixteen. All fail on main's head. Each of 16 changes to the new code
 +  fails a test.
 +
  ## S306p LISTENING 37: THE FULL SPECTRUM ON EVERY CENSUS ORBIT AT MOD 27 AND 81 (H66-H68) (P-887) (2026-12-03)
@@ -254,7 +254,7 @@ index 000000000..6146710ed
 + ]
 +}
 diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
-index d1dd05292..d3316bc47 100644
+index d1dd05292..94632bdf6 100644
 --- a/scripts/gates/gates.py
 +++ b/scripts/gates/gates.py
 @@ -3884,11 +3884,29 @@
@@ -289,22 +289,25 @@ index d1dd05292..d3316bc47 100644
      try:
          qs = _queue_schema()
          cards = qs.read_dir(os.path.join(ROOT, qs.CARDS)) if _cards is None else _cards
-@@ -3899,11 +3917,17 @@
+@@ -3899,11 +3917,20 @@
          bad += ["%s: %s" % (cu.LOG, b) for b in cu.read_log(log)[1]]
          if _cards is None:
              bad += cu.history_problems(ROOT, _ref)
-+        # ADDED 2026-12-03 (main's M130): main's scopes as verified, beside the banked view's cards
-+        scope_bad, statuses_read, n_scopes = scope_problems(_root or ROOT)
++        # ADDED 2026-12-03 (main's M130): main's scopes as verified, beside the banked view's cards; read on the checkout,
++        # as the history is, or on the tree a test gives (_root), not when a test hands in cards of its own
++        scope_bad, statuses_read, n_scopes = scope_problems(_root or ROOT) if (_cards is None or _root) else ([], None, None)
 +        bad += scope_bad
      except Exception as exc:                              # FAIL-CLOSED: a schema that cannot be loaded checks nothing
          return False, "the queue's schema cannot be loaded: %s" % exc
      if bad:
          return False, "%d problem(s) in the queue: " % len(bad) + "; ".join(bad[:5])
 -    return True, "ok (%d card(s) in the queue hold its schema)" % len([n for n in cards if n != "(strays)"])
-+    return True, "ok (%d card(s) in the queue hold its schema; %d scope(s) in queue/SCOPES.json hold theirs%s)" % (
-+        len([n for n in cards if n != "(strays)"]), n_scopes,
-+        ", each on a VERIFIED card" if statuses_read else ", their cards' status not read: the queue's commit the banked "
-+        "view names cannot be read here")
++    held = "%d card(s) in the queue hold its schema" % len([n for n in cards if n != "(strays)"])
++    if n_scopes is None:
++        return True, "ok (%s)" % held
++    return True, "ok (%s; %d scope(s) in queue/SCOPES.json hold theirs%s)" % (
++        held, n_scopes, ", each on a VERIFIED card" if statuses_read else ", their cards' status not read: the queue's "
++        "commit the banked view names cannot be read here")
  
  
  def gate_known_failures(_d=None, _root=None):
