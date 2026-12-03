@@ -1,0 +1,611 @@
+From c6328665111f6f6a8dc4ab6cfbc59731a35d1512 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Thu, 3 Dec 2026 03:11:03 +0000
+Subject: [PATCH] M130: a VERIFIED card's scope as verified beside it in the
+ banked view: queue/SCOPES.json on main (card, scope, source, commit), shown
+ beside the card's title wherever it is listed; queue-schema refuses an entry
+ for a card not VERIFIED and one without a source; Q0125's the first (P-885)
+
+---
+ CHANGELOG.md                     |  16 ++++
+ PROGRESS_LOG.md                  |   8 ++
+ docs/views/BANKED_BY_JOINT.md    |  24 ++---
+ docs/views/CONTEXT_RECOVERY.md   |   2 +-
+ docs/views/THE_SPINE.md          |   3 +-
+ queue/README.md                  |  14 +++
+ queue/SCOPES.json                |  14 +++
+ scripts/gates/gates.py           |  30 +++++-
+ scripts/queue/banked.py          |  96 +++++++++++++++++--
+ tests/test_banked_scopes_m130.py | 157 +++++++++++++++++++++++++++++++
+ 10 files changed, 341 insertions(+), 23 deletions(-)
+ create mode 100644 queue/SCOPES.json
+ create mode 100644 tests/test_banked_scopes_m130.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 10123d396..eba2f871e 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,21 @@
+ # Changelog
+ 
++## S306p A VERIFIED CARD'S SCOPE BESIDE IT IN THE BANKED VIEW (P-885; main's M130) (2026-12-03)
++
++- **`queue/SCOPES.json` (new, on main):** main's scope as verified for a VERIFIED card, one entry per card: the card,
++  the scope, its source (a peer note, a banking verdict or a relay, with its path) and the commit that holds the
++  source. The first entry is Q0125's, carried from its row in `docs/RELAY_LEDGER.md` (983307d7e).
++- **`scripts/queue/banked.py`:** `read_scopes` reads the file. `docs/views/BANKED_BY_JOINT.md` shows each scope beside
++  the card's title, marked "as verified", in every group where the card is listed.
++- **`scripts/gates/gates.py`:** `queue-schema` refuses an entry out of form, one without a source, a card named twice,
++  and one for a card that is not VERIFIED at the queue's commit the view names. Where that commit cannot be read, it
++  checks the form alone and says so.
++- **`queue/README.md`:** the file's form and its rules.
++- **Why:** Q0125's effect field claims a global flat-bundle conclusion, and its banking verified only the
++  primitive-fibre roster and covariance at the declared modulus and collar. The view showed its title alone.
++- **Tests:** `tests/test_banked_scopes_m130.py`, sixteen. All fail on main's head. Each of 15 changes to the new code
++  fails a test.
++
+ ## S306p LISTENING 37: THE FULL SPECTRUM ON EVERY CENSUS ORBIT AT MOD 27 AND 81 (H66-H68) (P-887) (2026-12-03)
+ 
+ - **docs/figures/listening-37/:** the script (the census and the operator taken unchanged from their committed
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 195261795..d28367fc2 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21967,3 +21967,11 @@
+ and it still failed.
+ 
+ 0 of 19.
++
++## 2026-12-03 — A banked card now shows what was actually checked (S306p)
++
++**What happened.** One banked result claimed more than its checkers had verified. Its list entry showed only its
++title. Main now writes the narrower scope in one file, and the list shows it beside the title, marked "as verified".
++An entry must say where the narrowing came from, and only a verified card may carry one.
++
++0 of 19.
+diff --git a/docs/views/BANKED_BY_JOINT.md b/docs/views/BANKED_BY_JOINT.md
+index 376bca31d..1d28a8d98 100644
+--- a/docs/views/BANKED_BY_JOINT.md
++++ b/docs/views/BANKED_BY_JOINT.md
+@@ -4,7 +4,7 @@
+ 
+ # The banked cards by joint
+ 
+-Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 65 card(s) listed; 0 under none, 0 unread.
++Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 65 card(s) listed; 0 under none, 0 unread. A card whose scope main has narrowed in queue/SCOPES.json carries it beside its title, "as verified" (1 card(s)).
+ 
+ ## A01 (9)
+ 
+@@ -16,7 +16,7 @@
+ | Q0103 (refiles Q0028) | conditions | A01, A03, P-374, P-630, P-845, P-882 | “Two-counts all-prime P^1(F_p) classification, unique p = 5 parabolic (3, 3, 3) systole split and Leg(5) golden walk, diagonal O_27 x Fiber_p bundles, and full-Bloch-sphere PF5 SOS systole selection (0 of 19)” |
+ | Q0106 (refiles Q0063 ← Q0094 ← Q0080) | conditions | A01, A03, S01, P-629, P-630, P-694, P-845, P-882, mass, mixing | “Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization” |
+ | Q0107 (refiles Q0097 ← Q0067 ← Q0084) | conditions | A01, A03, P-882 | “All-k 3-adic and 2-adic Chebyshev cover-fibre transitivity, universal 3^k * 2^m base-6 halving, 2-adic frustration bit on k == 5 mod 8, and adelic Mordell-Markoff Hasse proof (0 of 19)” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ | Q0129 (refiles Q0070) | conditions | A01, A02, P-330, P-540, P-845, P-882 | “Exact Fox-determinant 5-divisibility, degree-2 monic Alexander uniqueness, and finite-field PSL(2,F_p) amphicheirality classification across the six explicit H_1 = Z, 2T = 2 presentations m004, m266, s136, s447, s560, s850 (0 of 19)” |
+ | Q0175 (refiles Q0064 ← Q0081) | conditions | P-882, P-630, P-629, A01, A03 | “Exact (Z/18Z)^2 \|x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting” |
+ 
+@@ -36,7 +36,7 @@
+ | Q0103 (refiles Q0028) | conditions | A01, A03, P-374, P-630, P-845, P-882 | “Two-counts all-prime P^1(F_p) classification, unique p = 5 parabolic (3, 3, 3) systole split and Leg(5) golden walk, diagonal O_27 x Fiber_p bundles, and full-Bloch-sphere PF5 SOS systole selection (0 of 19)” |
+ | Q0106 (refiles Q0063 ← Q0094 ← Q0080) | conditions | A01, A03, S01, P-629, P-630, P-694, P-845, P-882, mass, mixing | “Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization” |
+ | Q0107 (refiles Q0097 ← Q0067 ← Q0084) | conditions | A01, A03, P-882 | “All-k 3-adic and 2-adic Chebyshev cover-fibre transitivity, universal 3^k * 2^m base-6 halving, 2-adic frustration bit on k == 5 mod 8, and adelic Mordell-Markoff Hasse proof (0 of 19)” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ | Q0175 (refiles Q0064 ← Q0081) | conditions | P-882, P-630, P-629, A01, A03 | “Exact (Z/18Z)^2 \|x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting” |
+ 
+ ## A04 (3)
+@@ -302,7 +302,7 @@
+ | Q0074 | conditions | P-845, P-629, P-882, P-384 | “Zero-parameter native Kronecker-limit Ray-Singer analytic torsion on all 12 order-30 chords (composite-level vanishing, Bernoulli cusp slopes breaking SM-R384's u=3 twin, universal Z_3 omega_+ locking with bosonic winner j=8 = 4/15) and exa” |
+ | Q0106 (refiles Q0063 ← Q0094 ← Q0080) | conditions | A01, A03, S01, P-629, P-630, P-694, P-845, P-882, mass, mixing | “Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization” |
+ | Q0113 | conditions | P-629, P-845, P-882 | “SL(2, Z)-equivariant rank-2 lattice Weil-theta forms L_N (N in {3, 7, 11, 15, 19}) and L'_15: equianharmonic chiral-sector locking at omega_+ and zero-parameter boundary-to-interior stabilization of V_odd(tau) (0 of 19)” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ | Q0175 (refiles Q0064 ← Q0081) | conditions | P-882, P-630, P-629, A01, A03 | “Exact (Z/18Z)^2 \|x S_3 honeycomb derivation of B1997's ninth-root rate, universal odd-prime honeycomb law and p=3 Euler collapse, outward Markoff 14:5->4:1 flow, and real circulant conjugacy vs joint (P,T) splitting” |
+ | Q0195 (refiles Q0017 ← Q0187) | conditions | P-629, P-845, P-882 | “Levels k = 3, 4 universal tensor-halving and frozen golden defect on O_{27}, O_{81} x Leg(5), Level-30 exact halving, Leg(5) chiral walk Pauli algebra, E_{phi^2}-projected mirror lock, zero-parameter full-6D Siegel I4/I6 interior stabilizat” |
+ 
+@@ -389,7 +389,7 @@
+ | Q0113 | conditions | P-629, P-845, P-882 | “SL(2, Z)-equivariant rank-2 lattice Weil-theta forms L_N (N in {3, 7, 11, 15, 19}) and L'_15: equianharmonic chiral-sector locking at omega_+ and zero-parameter boundary-to-interior stabilization of V_odd(tau) (0 of 19)” |
+ | Q0114 | conditions | P-630, P-845, P-882 | “Explicit PSL(2, F_5) central-sum K_5 unitary intertwiner Leg(5) ~= H_{5,2}^even (+) H_{5,1}^even and exact SL(2, Z)-invariant Weierstrass/Siegel Weil-triplet ratios R_5^wp(omega_+) = 1/4 and R_5^wp(i) = 7/23 (0 of 19)” |
+ | Q0117 (refiles Q0115 ← Q0025) | conditions | S02, P-845, P-882 | “All-odd-N Weil chiral-index, universal flip-trace, spinor-parity, mod-4 mirror dichotomy, and CRT 15 = 3 x 5 factorization theorem (refiles Q0115 / Q0025 with exact integer DECISIVE formatting and complete algebraic proof on the card, 0 of” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ | Q0129 (refiles Q0070) | conditions | A01, A02, P-330, P-540, P-845, P-882 | “Exact Fox-determinant 5-divisibility, degree-2 monic Alexander uniqueness, and finite-field PSL(2,F_p) amphicheirality classification across the six explicit H_1 = Z, 2T = 2 presentations m004, m266, s136, s447, s560, s850 (0 of 19)” |
+ | Q0130 (refiles Q0020) | supports | P-845, P-860 | “Refiled blind cross-family verification of SM-C23 (55-digit Frame C T, S, M joint covariance computed across 180 named cases) and SM-C24 (all 240 order-30 5-part pairs aligned, hierarchical, converged on 1/60 grid in the act line's 12 class” |
+ | Q0163 | supports | C01, C04, C05, C06, P-845, P-850, P-853, P-887, S01 | “Clean-room extended-precision second computation of Frame C's four declared whole-surface options against B1940 BIG_RUN_VALUES_v2 (Roadmap Step 2, SM-C15) (C01, C04, C05, C06, P-845, P-850, P-853, P-887, S01) (0 of 19)” |
+@@ -459,7 +459,7 @@
+ | Q0113 | conditions | P-629, P-845, P-882 | “SL(2, Z)-equivariant rank-2 lattice Weil-theta forms L_N (N in {3, 7, 11, 15, 19}) and L'_15: equianharmonic chiral-sector locking at omega_+ and zero-parameter boundary-to-interior stabilization of V_odd(tau) (0 of 19)” |
+ | Q0114 | conditions | P-630, P-845, P-882 | “Explicit PSL(2, F_5) central-sum K_5 unitary intertwiner Leg(5) ~= H_{5,2}^even (+) H_{5,1}^even and exact SL(2, Z)-invariant Weierstrass/Siegel Weil-triplet ratios R_5^wp(omega_+) = 1/4 and R_5^wp(i) = 7/23 (0 of 19)” |
+ | Q0117 (refiles Q0115 ← Q0025) | conditions | S02, P-845, P-882 | “All-odd-N Weil chiral-index, universal flip-trace, spinor-parity, mod-4 mirror dichotomy, and CRT 15 = 3 x 5 factorization theorem (refiles Q0115 / Q0025 with exact integer DECISIVE formatting and complete algebraic proof on the card, 0 of” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ | Q0129 (refiles Q0070) | conditions | A01, A02, P-330, P-540, P-845, P-882 | “Exact Fox-determinant 5-divisibility, degree-2 monic Alexander uniqueness, and finite-field PSL(2,F_p) amphicheirality classification across the six explicit H_1 = Z, 2T = 2 presentations m004, m266, s136, s447, s560, s850 (0 of 19)” |
+ | Q0150 (refiles Q0051) | conditions | P-755, P-882 | “All-odd-prime branchless quadratic-character point-count law #X_kappa(F_p) = p^2 + ((kappa - 2)/p)(3 + ((kappa + 2)/p)) p + 1 via affine conic fibration (B1990) (P-755, P-882) (0 of 19)” |
+ | Q0151 (refiles Q0051) | conditions | P-630, P-882 | “Q_6 = O_27 / N_3 character cancellation and Goursat composite 2x halving-defect stabilization (10 unpaired at p = 5, 8 unpaired at p = 7 for all k >= 3) (B2003, B2010, B2011) (P-630, P-882) (0 of 19)” |
+@@ -508,7 +508,7 @@
+ | Q0085 (refiles Q0071) | conditions | A01, A02, A03, S01, S02, P-373, P-374, P-845, P-884 | “Cl(-15) Gauss genus Weil separation and prime-2 Level-30 alignment, homogeneous SL(2,Z) x Gamma_0(2) parity wall, Jacobi-Heisenberg 1-bit Galois torsor, and Cl(16)/E_8 Spin(13) x Spin(3) bridge (0 of 19)” |
+ | Q0090 | conditions | S01, S02, A01, A04, A05, I-35, I-37, Higgs, Yukawa, P-374, P-847 | “Explicit operator countermodels certify the 5x5 identity response matrix R = I_5 (F_2-rank 5, det 1) across the five structural switches (S02 orientation, C04 hypercharge reading, +P_5 doublet parity, P_M matter parity, and boundary cusp lo” |
+ | Q0106 (refiles Q0063 ← Q0094 ← Q0080) | conditions | A01, A03, S01, P-629, P-630, P-694, P-845, P-882, mass, mixing | “Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ | Q0163 | supports | C01, C04, C05, C06, P-845, P-850, P-853, P-887, S01 | “Clean-room extended-precision second computation of Frame C's four declared whole-surface options against B1940 BIG_RUN_VALUES_v2 (Roadmap Step 2, SM-C15) (C01, C04, C05, C06, P-845, P-850, P-853, P-887, S01) (0 of 19)” |
+ | Q0173 (refiles Q0154) | conditions | P-630, P-882, P-887, S01 | “Universal 3-point Fix(C) anchor across O_{3^k}, Neumann Green's bound, zero-parameter 3x3 bulk-eliminated Schur complement (flat symmetric vs curved Q_216 chiral vorticity), and all-N symbolic collar Sym^2((L R)^n) vs bidirectional Cesaro w” |
+ | Q0180 | conditions | A07, A08, C05, C07, P-630, P-876, P-882, P-887, S01 | “Roadmap Step 3 stationary boundary response with both Q0008 registers in one total action S_tot = S_bos + S_spin, Calderon / J-Lagrangian boundary-flux domain, Gauss-flux stationarity and second variation, and kinetic-normalized Fix(C) Schu” |
+@@ -542,7 +542,7 @@
+ | card | effect | touches | title |
+ |---|---|---|---|
+ | Q0078 (refiles Q0060) | refutes | P-642, S02, S03, CKM, theta | “Finite composite-level model (N = 15, 105) refutes the single-Z/2 laundering conjecture on P-642 and proves the faithful group is elementary abelian (Z/2Z)^r (r = 2 on K020/B446 tower moments, r = 3 with B786 matrix reversal)” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ 
+ ## the 19: higgs (3)
+ 
+@@ -556,21 +556,21 @@
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ 
+ ## the 19: mass (2)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+ | Q0106 (refiles Q0063 ← Q0094 ← Q0080) | conditions | A01, A03, S01, P-629, P-630, P-694, P-845, P-882, mass, mixing | “Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ 
+ ## the 19: mixing (2)
+ 
+ | card | effect | touches | title |
+ |---|---|---|---|
+ | Q0106 (refiles Q0063 ← Q0094 ← Q0080) | conditions | A01, A03, S01, P-629, P-630, P-694, P-845, P-882, mass, mixing | “Native interactions without SM scaffolding: all-integers 1+3 spin split and ambient Jacobian diagonal at omega, exact Markov criticality (1/8), 5-cube sector fusion, frame-free X_omega overlaps, and m004 neck localization” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ 
+ ## the 19: theta (1)
+ 
+@@ -585,5 +585,5 @@
+ | Q0059 | supports | I-37, A04, Higgs, Yukawa, P-847 | “Kawamura +P_5 = +1 filters B1253's 40 Spin(10) trilinears to the 16 SM Yukawas (priced at 1 bit), synced with B1974's X_0(2) valence proof and E_8 SU(5)_perp branching” |
+ | Q0088 | conditions | I-37, I-35, A04, A05, Higgs, Yukawa, P-847 | “E_8 -> Spin(10)\|_{+P_5} x SU(3)_fam x U(1)_q filters [480 -> 192] Yukawa root triples onto one shared family triplet (P1), Dolbeault Weitzenbock closure forces holomorphy (P2), and B1744 Szego oddness makes C04 hypercharge reading a Z_2 tor” |
+ | Q0090 | conditions | S01, S02, A01, A04, A05, I-35, I-37, Higgs, Yukawa, P-374, P-847 | “Explicit operator countermodels certify the 5x5 identity response matrix R = I_5 (F_2-rank 5, det 1) across the five structural switches (S02 orientation, C04 hypercharge reading, +P_5 doublet parity, P_M matter parity, and boundary cusp lo” |
+-| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” |
++| Q0125 (refiles Q0065 ← Q0095 ← Q0082) | conditions | A01, A03, S01, P-629, P-845, P-882, mass, mixing, CKM, Yukawa, lepton factor | “M_12 cohomological origin of P96, exact weight-0 matrix SL(2,Z) cube covariance, parameter-free 3D mapping-torus readouts, and cube-rotation churn theorem” — **as verified:** the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles (source: relay, docs/RELAY_LEDGER.md at 983307d7e) |
+ 
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 6e74a4f04..8ebef3bc4 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p A VERIFIED CARD'S SCOPE BESIDE IT IN THE BANKED VIEW (P-885; main's M130) (2026-12-03)”
+ - “S306p LISTENING 37: THE FULL SPECTRUM ON EVERY CENSUS ORBIT AT MOD 27 AND 81 (H66-H68) (P-887) (2026-12-03)”
+ - “S306p Q0120 SETTLED VERIFIED BY MAIN'S OWN RECOMPUTATION; M129 LANDED; THE SIXTH WALL READING (P-885, P-887) (2026-12-03)”
+ - “S306p LISTENING 36: THE ORDER LAW TO n = 8; AT SU(6) THE SPECIAL VALUES SORT BY PRIMITIVITY (H63-H65); CHAT1'S A129 (H62) (P-887) (2026-12-03)”
+@@ -60,7 +61,6 @@
+ - “S306p LISTENING 35: H9'S VOICE AT SU(4) AND SU(5) (H59-H61); M128 LANDED; THE FIFTH WALL READING; SM3 ANSWERED (P-885, P-887) (2026-12-03)”
+ - “S306p REVIEW 96'S ITEMS FOR THE BUILDER: THE FIGURES MODULE'S REFUSALS, NUMBERS AND TESTS; THE COUNT HOLDS THE HIGGS BIT ONCE, AS C04 (P-885, P-887; main's M128) (2026-12-03)”
+ - “S306p LISTENING 34: R o L ON THE SU(3) LEAVES, AT THE CHIRAL PAIR (H9, H10 followed; H56-H58); M127 LANDED; CHAT1'S CH-V3c HEARD (P-887) (2026-12-03)”
+-- “S306p REVIEW 96 ENTERED (B2027): NINE OF NINE PLANTS CAUGHT; MAIN'S CAPTIONS AND OVERSTATED LINES CORRECTED; THE FOURTH WALL READING (P-885, P-887) (2026-12-03)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 0770ff1bb..7f734aac1 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1618 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1619 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2019,5 +2019,6 @@
+ 
+ ## 2026-12-03
+ 
++- — `test_banked_scopes_m130.py` 
+ - — `test_figures_review96_m128.py` 
+ - — `test_queue_dependency_names_m129.py` 
+diff --git a/queue/README.md b/queue/README.md
+index 1fbd997c9..617702db5 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -400,3 +400,17 @@
+ - the round's report, before the count by effect field;
+ - the passing sentence of `views-generated`, with the banked cards the queue holds that the view does not yet list.
+ 
++
++**[ADDED 2026-12-03 (main's M130):** **A card's scope as verified.** When a peer note, a banking verdict or a relay
++narrows what a VERIFIED card's banking actually verified, main writes the narrowing in `queue/SCOPES.json` on main, one
++entry per card:
++
++    {"card": "Q0125", "scope": <the scope as verified>,
++     "source": {"kind": "peer note" | "banking verdict" | "relay", "path": <where it is read>},
++     "commit": <the commit that holds the source>}
++
++The view shows the scope beside the card's title, marked "as verified", wherever the card is listed. The gate
++`queue-schema` refuses an entry out of that form, an entry without a source, a card named by two entries (neither is
++shown), and an entry for a card that is not VERIFIED at the queue's commit the view names. Where that commit cannot be
++read here, the form alone is checked and the gate's sentence says so. The first entry is Q0125's, carried from its row
++in `docs/RELAY_LEDGER.md`.**]**
+diff --git a/queue/SCOPES.json b/queue/SCOPES.json
+new file mode 100644
+index 000000000..6146710ed
+--- /dev/null
++++ b/queue/SCOPES.json
+@@ -0,0 +1,14 @@
++{
++ "note": "Main's scopes as verified (the framework's thin path; register row P-885; main's M130). When a peer note, a banking verdict or a relay narrows what a VERIFIED card's banking actually verified, main writes the narrowing here: the card, the scope as verified, its source (its kind, peer note, banking verdict or relay, and its path) and the commit that holds the source. The banked view (docs/views/BANKED_BY_JOINT.md) shows the scope beside the card's title, marked \"as verified\", wherever the card is listed. The gate queue-schema refuses an entry for a card that is not VERIFIED and an entry without a source.",
++ "scopes": [
++  {
++   "card": "Q0125",
++   "scope": "the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles",
++   "source": {
++    "kind": "relay",
++    "path": "docs/RELAY_LEDGER.md"
++   },
++   "commit": "983307d7eedc9bcb2923d3f7e3da36acc4bffdc0"
++  }
++ ]
++}
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index d1dd05292..d3316bc47 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -3884,11 +3884,29 @@
+     return m
+ 
+ 
+-def gate_queue_schema(_cards=None, _log=None, _ref="HEAD"):
++def scope_problems(root=ROOT):
++    """(main's M130) (problems, read): queue/SCOPES.json on main, each entry in its form and with its source, and for a
++    card that is VERIFIED at the queue's commit the banked view names. `read` is False where that commit cannot be read
++    here (a shallow clone, a pruned ref): the form alone is checked then, and the gate's sentence says so"""
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("banked_for_scopes", os.path.join(ROOT, "scripts", "queue", "banked.py"))
++    BQ = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(BQ)
++    view = pathlib.Path(root, "docs", "views", BQ.VIEW)
++    pin = BQ.pinned(view.read_text(encoding="utf-8")) if view.is_file() else None
++    got = BQ.read_ref(root, pin) if pin else None
++    statuses = {c: r.get("status") for c, r in got[1].items()} if got else None
++    scopes, bad = BQ.read_scopes(root, statuses)
++    return ["%s: %s" % (BQ.SCOPES_REL, b) for b in bad], statuses is not None, len(scopes)
++
++
++def gate_queue_schema(_cards=None, _log=None, _ref="HEAD", _root=None):
+     """the framework's thin path, T1 (P-885): every card file of the queue holds the queue's schema: its fields, its seat
+     code (never a name, never a scoreboard code), and a history of allowed moves, the intake's made by the runner alone.
+     T4: the sighting log holds its form, and along the checkout's history the log is only appended to and no card's fixed
+-    fields or past history change"""
++    fields or past history change. M130: main's queue/SCOPES.json holds its form, each entry with its source and for a
++    card VERIFIED at the queue's commit the banked view names"""
+     try:
+         qs = _queue_schema()
+         cards = qs.read_dir(os.path.join(ROOT, qs.CARDS)) if _cards is None else _cards
+@@ -3899,11 +3917,17 @@
+         bad += ["%s: %s" % (cu.LOG, b) for b in cu.read_log(log)[1]]
+         if _cards is None:
+             bad += cu.history_problems(ROOT, _ref)
++        # ADDED 2026-12-03 (main's M130): main's scopes as verified, beside the banked view's cards
++        scope_bad, statuses_read, n_scopes = scope_problems(_root or ROOT)
++        bad += scope_bad
+     except Exception as exc:                              # FAIL-CLOSED: a schema that cannot be loaded checks nothing
+         return False, "the queue's schema cannot be loaded: %s" % exc
+     if bad:
+         return False, "%d problem(s) in the queue: " % len(bad) + "; ".join(bad[:5])
+-    return True, "ok (%d card(s) in the queue hold its schema)" % len([n for n in cards if n != "(strays)"])
++    return True, "ok (%d card(s) in the queue hold its schema; %d scope(s) in queue/SCOPES.json hold theirs%s)" % (
++        len([n for n in cards if n != "(strays)"]), n_scopes,
++        ", each on a VERIFIED card" if statuses_read else ", their cards' status not read: the queue's commit the banked "
++        "view names cannot be read here")
+ 
+ 
+ def gate_known_failures(_d=None, _root=None):
+diff --git a/scripts/queue/banked.py b/scripts/queue/banked.py
+index e5333d0f8..731281639 100644
+--- a/scripts/queue/banked.py
++++ b/scripts/queue/banked.py
+@@ -16,6 +16,12 @@
+ report and in the passing sentence of the gate views-generated, as a warning: main keeps the prose, and the check only
+ tells main what it has not yet carried.
+ 
++THE SCOPE AS VERIFIED (main's M130): when a peer note, a banking verdict or a relay narrows what was verified, main writes
++the narrowing in queue/SCOPES.json on main, one entry per card: {"card", "scope", "source": {"kind": peer note | banking
++verdict | relay, "path"}, "commit"}. The view shows it beside the card's title, marked "as verified", wherever the card is
++listed. The gate queue-schema refuses an entry out of that form, one without a source, and one for a card that is not
++VERIFIED at the queue's commit the view names.
++
+ The view names the queue's commit it was built from. `scripts/views/generate.py` builds it from the queue's branch as
+ fetched (origin/queue); the gate views-generated rebuilds it from the commit the view names (generate.py --as-pinned),
+ so that the gate's answer for a commit of main does not change when the queue moves, and says in its passing sentence
+@@ -80,6 +86,70 @@
+     return commit, cards, texts
+ 
+ 
++# ADDED 2026-12-03 (main's M130): a VERIFIED card's scope as verified, written by main on main
++SCOPES_REL = "queue/SCOPES.json"
++SCOPE_KEYS = ("card", "commit", "scope", "source")
++SOURCE_KINDS = ("peer note", "banking verdict", "relay")
++COMMIT = re.compile(r"[0-9a-f]{7,40}")
++
++
++def _source_problems(src):
++    """what is wrong with an entry's source, or [] when it names one: its kind, one of SOURCE_KINDS, and its path"""
++    if src in (None, "", {}, []):
++        return ["it names no source"]
++    if not isinstance(src, dict) or tuple(sorted(src)) != ("kind", "path"):
++        return ["its source holds exactly kind and path"]
++    out = []
++    if src["kind"] not in SOURCE_KINDS:
++        out.append("its source's kind %r is not %s" % (src["kind"], ", ".join(SOURCE_KINDS[:-1]) + " or " + SOURCE_KINDS[-1]))
++    if not isinstance(src["path"], str) or not src["path"].strip():
++        out.append("its source names no path")
++    return out
++
++
++def read_scopes(root=ROOT, statuses=None):
++    """({card id: entry}, problems): main's queue/SCOPES.json, {"note": ..., "scopes": [entry, ...]}, each entry holding
++    exactly card, scope, source and commit. `statuses` is {card id: status} on the queue's branch; given, an entry for a
++    card that is not VERIFIED there is refused; None (the queue's commit cannot be read here), the form alone is read.
++    A card named by two entries takes neither. No file, no scopes"""
++    path = pathlib.Path(root, SCOPES_REL)
++    try:
++        d = json.loads(path.read_text(encoding="utf-8"))
++    except OSError:
++        return {}, []
++    except ValueError:
++        return {}, ["%s is not JSON" % SCOPES_REL]
++    if not isinstance(d, dict) or not isinstance(d.get("scopes"), list):
++        return {}, ["%s holds a list under \"scopes\"" % SCOPES_REL]
++    named = [s.get("card") for s in d["scopes"] if isinstance(s, dict) and isinstance(s.get("card"), str)]
++    out, bad = {}, []
++    for i, s in enumerate(d["scopes"], 1):
++        if not isinstance(s, dict):
++            bad.append("scope %d is not an entry" % i)
++            continue
++        extra = sorted(set(s) - set(SCOPE_KEYS))
++        problems = ["it holds only %s, not %s" % (", ".join(SCOPE_KEYS), ", ".join(extra))] if extra else []
++        problems += _source_problems(s.get("source"))      # an entry without a source is refused
++        cid = s.get("card")
++        if not isinstance(cid, str) or not re.fullmatch(r"Q[0-9]{4,}", cid):
++            bad.append("scope %d: its card %r is not a card's id" % (i, cid))
++            continue
++        if not isinstance(s.get("scope"), str) or len(s["scope"].strip()) < 12:
++            problems.append("it states no scope")
++        if not isinstance(s.get("commit"), str) or not COMMIT.fullmatch(s["commit"]):
++            problems.append("its commit %r is not a commit's hash" % (s.get("commit"),))
++        if named.count(cid) > 1:
++            problems.append("%s has two entries, so neither is shown" % cid)
++        if statuses is not None and statuses.get(cid) != EF.BANKED:
++            problems.append("%s is %s on the queue's branch, not %s" % (
++                cid, statuses[cid] if cid in statuses else "not a card", EF.BANKED))
++        if problems:
++            bad.append("scope %d (%s): %s" % (i, cid, "; ".join(problems)))
++            continue
++        out[cid] = dict(s)
++    return out, bad
++
++
+ def _ancestors(cid, cards, seen=None):
+     """the cards `cid` refiles, directly or through its refiles, newest first"""
+     seen = set() if seen is None else seen
+@@ -130,18 +200,31 @@
+     return s.replace("|", "\\|")
+ 
+ 
+-def render(commit, rows):
+-    """the view's text"""
++def _title(r, scopes):
++    """the title cell: the card's title, and beside it main's scope as verified when queue/SCOPES.json gives one (M130)"""
++    s = (scopes or {}).get(r["id"])
++    cell = "“%s”" % r["title"]
++    if s:
++        cell += " — **as verified:** %s (source: %s, %s at %s)" % (" ".join(s["scope"].split()), s["source"]["kind"],
++                                                          s["source"]["path"], s["commit"][:9])
++    return _cell(cell)
++
++
++def render(commit, rows, scopes=None):
++    """the view's text; `scopes` is {card id: entry} of queue/SCOPES.json as read_scopes keeps it"""
+     g = groups(rows)
+     out = [HEADER % commit, "# The banked cards by joint\n\n",
+            "Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a "
+-           "banked card is shown on its refile. %d card(s) listed; %d under none, %d unread.\n\n" % (
+-               len(rows), len(g.get(NONE, [])), len(g.get(UNREAD, [])))]
++           "banked card is shown on its refile. %d card(s) listed; %d under none, %d unread.%s\n\n" % (
++               len(rows), len(g.get(NONE, [])), len(g.get(UNREAD, [])),
++               # ADDED 2026-12-03 (main's M130): the scopes main has written beside cards
++               " A card whose scope main has narrowed in %s carries it beside its title, \"as verified\" (%d card(s))." % (
++                   SCOPES_REL, len([r for r in rows if r["id"] in (scopes or {})])) if scopes else "")]
+     for key in sorted(g, key=_order):
+         out.append("## %s (%d)\n\n| card | effect | touches | title |\n|---|---|---|---|\n" % (key, len(g[key])))
+         for r in g[key]:
+             out.append("| %s | %s | %s | %s |\n" % (_card(r), r["effect"], _cell(r["touches"] or "-"),
+-                                                    _cell("“%s”" % r["title"])))
++                                                    _title(r, scopes)))
+         out.append("\n")
+     return "".join(out)
+ 
+@@ -181,7 +264,8 @@
+         return None, None
+     commit, cards, texts = got
+     rows = entries(cards, texts)
+-    return render(commit, rows), rows
++    scopes = read_scopes(root, {c: r.get("status") for c, r in cards.items()})[0]      # main's M130
++    return render(commit, rows, scopes), rows
+ 
+ 
+ def main(argv):
+diff --git a/tests/test_banked_scopes_m130.py b/tests/test_banked_scopes_m130.py
+new file mode 100644
+index 000000000..43b459c94
+--- /dev/null
++++ b/tests/test_banked_scopes_m130.py
+@@ -0,0 +1,157 @@
++"""2026-12-03 (main's M130; register row P-885): a VERIFIED card's scope as verified, beside it in the banked view.
++
++A VERIFIED card entered the record through docs/views/BANKED_BY_JOINT.md by its title alone; when a peer note, a banking
++verdict or a relay narrowed what was verified, nothing carried the narrowing beside the card. Q0125's effect field claims
++a global flat-bundle conclusion, and its banking verified only the primitive-fibre roster and covariance at the declared
++modulus and collar; main carried the scope into docs/RELAY_LEDGER.md by hand. Now main writes it in queue/SCOPES.json,
++the view shows it beside the card's title, "as verified", wherever the card is listed, and the gate queue-schema refuses
++an entry for a card that is not VERIFIED and an entry without a source."""
++import copy
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++BQ = _load("banked_for_m130", "scripts/queue/banked.py")
++sys.path.insert(0, str(ROOT / "scripts" / "gates"))
++import gates as G  # noqa: E402
++
++GOOD = {"card": "Q0002", "scope": "the roster at the declared modulus only, not the global reading",
++        "source": {"kind": "banking verdict", "path": "relays/banking/Q0002.json"}, "commit": "a" * 40}
++
++
++def _g(repo, *a):
++    return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=repo, check=True,
++                          capture_output=True, text=True).stdout.strip()
++
++
++def _card(cid, status, touches):
++    return ({"id": cid, "status": status, "title": "the card %s" % cid, "refiles": [], "seat_code": "fam2-v5-high-01"},
++            "# CLAIM CARD — t\n\n- card id: new\n- touches: %s\n- effect: conditions — the row\n" % touches)
++
++
++def _repo(tmp_path, scopes, cards=(("Q0001", "VERIFIED", "A01"), ("Q0002", "VERIFIED", "A01; P-882"),
++                                   ("Q0003", "AT_BANKING", "A02"))):
++    """a repository with a queue's branch holding `cards`, and on main queue/SCOPES.json and the banked view built from
++    the queue's commit; (repo, the queue's commit)"""
++    repo = tmp_path / "repo"
++    (repo / "queue" / "cards").mkdir(parents=True)
++    (repo / "queue" / "claims").mkdir()
++    for cid, status, touches in cards:
++        rec, text = _card(cid, status, touches)
++        (repo / "queue" / "cards" / ("%s.json" % cid)).write_text(json.dumps(rec))
++        (repo / "queue" / "claims" / ("%s.md" % cid)).write_text(text)
++    _g(repo, "init", "-q", "-b", "queue")
++    _g(repo, "add", "-A")
++    _g(repo, "commit", "-q", "-m", "the queue")
++    commit = _g(repo, "rev-parse", "HEAD")
++    _g(repo, "checkout", "-q", "--orphan", "main")
++    _g(repo, "rm", "-rq", "--cached", ".")
++    for p in (repo / "queue").rglob("*.md"):
++        p.unlink()
++    for p in (repo / "queue" / "cards").glob("*.json"):
++        p.unlink()
++    (repo / "queue" / "SCOPES.json").write_text(json.dumps({"note": "n", "scopes": scopes}))
++    (repo / "docs" / "views").mkdir(parents=True)
++    (repo / "docs" / "views" / BQ.VIEW).write_text(BQ.build(repo, commit)[0])
++    return repo, commit
++
++
++def test_the_view_shows_a_scope_beside_the_title_wherever_the_card_is_listed(tmp_path):
++    repo, commit = _repo(tmp_path, [GOOD])
++    text = BQ.build(repo, commit)[0]
++    rows = [ln for ln in text.splitlines() if ln.startswith("| Q0002 |")]
++    assert len(rows) == 2                                   # under A01 and under P-882
++    for ln in rows:                                         # on main's head the title stands alone
++        assert ln.endswith("“the card Q0002” — **as verified:** the roster at the declared modulus only, not the global "
++                           "reading (source: banking verdict, relays/banking/Q0002.json at aaaaaaaaa) |"), ln
++    assert [ln for ln in text.splitlines() if ln.startswith("| Q0001 |")] == ["| Q0001 | conditions | A01 | “the card Q0001” |"]
++    assert "carries it beside its title, \"as verified\" (1 card(s))" in text
++    # no file, or no entry: the view as it was
++    (repo / "queue" / "SCOPES.json").unlink()
++    assert "as verified" not in BQ.build(repo, commit)[0]
++
++
++@pytest.mark.parametrize("change, words", [
++    ({"card": "Q0003"}, "Q0003 is AT_BANKING on the queue's branch, not VERIFIED"),
++    ({"card": "Q0009"}, "Q0009 is not a card on the queue's branch, not VERIFIED"),
++    ({"source": None}, "it names no source"),
++    ({"source": ""}, "it names no source"),
++    ({"source": {}}, "it names no source"),
++    ({"source": "relays/banking/Q0002.json"}, "its source holds exactly kind and path"),
++    ({"source": {"kind": "a hunch", "path": "x"}}, "is not peer note, banking verdict or relay"),
++    ({"source": {"kind": "relay", "path": "  "}}, "its source names no path"),
++    ({"scope": "narrow"}, "it states no scope"),
++    ({"commit": "main"}, "is not a commit's hash"),
++    ({"commit": "983307d7e on main"}, "is not a commit's hash"),
++    ({"why": "x"}, "it holds only card, commit, scope, source, not why"),
++])
++def test_an_entry_out_of_form_without_a_source_or_for_a_card_not_verified_is_refused(tmp_path, change, words):
++    entry = dict(copy.deepcopy(GOOD), **change)
++    repo, commit = _repo(tmp_path, [entry])
++    statuses = {"Q0001": "VERIFIED", "Q0002": "VERIFIED", "Q0003": "AT_BANKING"}
++    scopes, bad = BQ.read_scopes(repo, statuses)
++    assert scopes == {} and len(bad) == 1 and words in bad[0], bad
++    assert "as verified" not in BQ.build(repo, commit)[0]             # a refused entry is never shown
++    ok, sentence = G.gate_queue_schema(_cards={}, _log="", _root=repo)
++    assert not ok and "queue/SCOPES.json" in sentence and words in sentence, sentence
++
++
++def test_the_gate_passes_a_good_entry_and_says_when_it_cannot_read_the_cards_status(tmp_path):
++    repo, commit = _repo(tmp_path, [GOOD])
++    ok, sentence = G.gate_queue_schema(_cards={}, _log="", _root=repo)
++    assert ok and "1 scope(s) in queue/SCOPES.json hold theirs, each on a VERIFIED card" in sentence, sentence
++    # the queue's commit the view names cannot be read here: the form alone is checked, and the sentence says so
++    view = repo / "docs" / "views" / BQ.VIEW
++    view.write_text(view.read_text().replace(commit, "f" * 40))
++    (repo / "queue" / "SCOPES.json").write_text(json.dumps({"note": "n", "scopes": [dict(GOOD, card="Q0003")]}))
++    ok, sentence = G.gate_queue_schema(_cards={}, _log="", _root=repo)
++    assert ok and "their cards' status not read" in sentence, sentence
++    (repo / "queue" / "SCOPES.json").write_text(json.dumps({"note": "n", "scopes": [dict(GOOD, source=None)]}))
++    assert not G.gate_queue_schema(_cards={}, _log="", _root=repo)[0]          # the form is read all the same
++
++
++def test_a_card_with_two_entries_shows_neither_and_a_file_out_of_form_is_refused(tmp_path):
++    repo, commit = _repo(tmp_path, [GOOD, dict(GOOD, scope="another reading of the same banking, longer")])
++    scopes, bad = BQ.read_scopes(repo, {"Q0002": "VERIFIED"})
++    assert scopes == {} and len(bad) == 2 and all("two entries, so neither is shown" in b for b in bad)
++    (repo / "queue" / "SCOPES.json").write_text("{")
++    assert BQ.read_scopes(repo, {}) == ({}, ["queue/SCOPES.json is not JSON"])
++    (repo / "queue" / "SCOPES.json").write_text(json.dumps({"scopes": {"Q0002": GOOD}}))
++    assert BQ.read_scopes(repo, {})[1] == ['queue/SCOPES.json holds a list under "scopes"']
++    (repo / "queue" / "SCOPES.json").write_text(json.dumps({"scopes": [["Q0002"], dict(GOOD, card="0002")]}))
++    assert BQ.read_scopes(repo, None)[1] == ["scope 1 is not an entry", "scope 2: its card '0002' is not a card's id"]
++
++
++def test_main_s_first_entry_is_q0125_s_from_the_relay_ledger():
++    d = json.loads((ROOT / "queue" / "SCOPES.json").read_text(encoding="utf-8"))
++    scopes, bad = BQ.read_scopes(ROOT, None)
++    assert bad == [] and list(scopes) == ["Q0125"]
++    e = scopes["Q0125"]
++    assert e["source"] == {"kind": "relay", "path": "docs/RELAY_LEDGER.md"} and d["scopes"][0] == e
++    for words in ("primitive-fibre roster", "declared modulus and collar only", "global conclusion about flat bundles"):
++        assert words in e["scope"]
++    # the commit holds the relay ledger's row the scope was carried from
++    r = subprocess.run(["git", "show", "%s:docs/RELAY_LEDGER.md" % e["commit"]], cwd=ROOT, capture_output=True, text=True)
++    if r.returncode != 0:
++        pytest.skip("the commit %s is not in this clone" % e["commit"][:9])
++    row = [ln for ln in r.stdout.splitlines() if "Q0125_BANKING_SCOPE" in ln]
++    assert len(row) == 1 and "primitive-fibre roster" in row[0] and "declared modulus and collar only" in row[0]
++    # and the view on main carries it on every row of Q0125
++    view = (ROOT / "docs" / "views" / BQ.VIEW).read_text(encoding="utf-8")
++    rows = [ln for ln in view.splitlines() if ln.startswith("| Q0125 ")]
++    assert rows and all("— **as verified:** the finite primitive-fibre roster" in ln for ln in rows)
+-- 
+2.43.0
+
