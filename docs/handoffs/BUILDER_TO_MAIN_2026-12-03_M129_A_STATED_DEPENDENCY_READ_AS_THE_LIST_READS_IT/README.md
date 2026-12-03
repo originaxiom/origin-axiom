@@ -4,7 +4,7 @@
 and its tree is as built: `fb8d51e9b1e8c5bfea3f364c1cc289c72570c09f`. `git am` warns of trailing whitespace on one line:
 the spine's generated line for the new test file, in the spine's own form.
 
-**Every gate:** see the last section.
+**Every gate:** 62 green on the patch's commit (`fea74497e`), none red.
 
 **Tests:** `tests/test_queue_dependency_names_m129.py`, thirteen. Eight fail on your head. The other five are refusals
 that already held there, and they still hold.
@@ -47,6 +47,7 @@ the run's card text. Nothing in the verdicts changes.
 
 ## Gates and related tests
 
-(Filled in when the runs end.)
+- **Gates:** 62 on `fea74497e`, the patch applied to `f8dd79241`; none red.
+- **Related tests** (`-k "queue or card or peer or bank or rerun or intake or m12"`): running; added when the run ends.
 
 0 of 19.
