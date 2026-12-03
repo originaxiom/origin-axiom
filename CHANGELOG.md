@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p THREE SPLITS SETTLED (Q0133 REFUSED, Q0138 AND Q0164 RETURNED); M131 LANDED (P-885) (2026-12-03)
+
+- **queue/SETTLEMENTS.json:** Q0133 REFUSED; Q0138 RETURNED; Q0164 RETURNED (one half of its returning point does not
+  hold; the other stands until main recomputes).
+- **docs/seats/agy-002.md (M98):** the three, with what a refile needs.
+- **M131 (the builder):** Review 97's R97-1 to R97-4, all met.
+
 ## S306p REVIEW 97'S FOUR ITEMS FOR THE BUILDER (P-885, P-887; main's M131) (2026-12-03)
 
 - **R97-1, `scripts/figures/gallery.py`:** each manifest entry's form is read before any is grouped or drawn. It must be

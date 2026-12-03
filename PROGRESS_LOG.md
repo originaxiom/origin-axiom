@@ -22017,3 +22017,15 @@ than the code does. A narrowed scope on an older result was hidden when a newer 
 is mended, with a test that failed before.
 
 0 of 19.
+
+## 2026-12-03 — Three disputed checks settled (S306p)
+
+**What happened.**
+- **One refused:** both checking seats found the same count wrong, by the card's own definition.
+- **Two returned:**
+  - one leaves its equations undefined;
+  - in the other, part of the dispute rests on a recomputation not yet made here. The reason given for returning it
+    was itself only half right, and the record says which half.
+- **The builder's fixes from the last review all landed.**
+
+0 of 19.

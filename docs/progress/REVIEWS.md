@@ -9887,9 +9887,10 @@ The plant ledger is not read.
 - 62 gates, each named by a test.
 
 ### Action items (Review 97)
-- [ ] R97-1: the builder's M131: `gallery.build` refuses, never a traceback, on a malformed manifest entry (owner: the builder, then cc to land; source: B2028, reader A)
-- [ ] R97-2: the builder's M131: `gallery.slug` gives distinct lines distinct anchors (owner: the builder, then cc to land; source: B2028, reader A)
-- [ ] R97-3: the builder's M131: `style.fmt`'s docstring says where exponents begin (owner: the builder, then cc to land; source: B2028, reader A)
-- [ ] R97-4: the builder's M131: a scope entry for a card hidden by a refile is refused or shown on the refile, never silent (owner: the builder, then cc to land; source: B2028, reader A)
+- [x] R97-1: the builder's M131: `gallery.build` refuses, never a traceback, on a malformed manifest entry (owner: the builder, then cc to land; source: B2028, reader A)
+- [x] R97-2: the builder's M131: `gallery.slug` gives distinct lines distinct anchors (owner: the builder, then cc to land; source: B2028, reader A)
+- [x] R97-3: the builder's M131: `style.fmt`'s docstring says where exponents begin (owner: the builder, then cc to land; source: B2028, reader A)
+- [x] R97-4: the builder's M131: a scope entry for a card hidden by a refile is refused or shown on the refile, never silent (owner: the builder, then cc to land; source: B2028, reader A)
+- R97-1 to R97-4 met: M131, landed at a090f603f (2026-12-03).
 
 **anchor-commit: `9731bb07e`**
