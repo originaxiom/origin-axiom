@@ -1817,3 +1817,7 @@
 {"at": "2026-12-03T06:10:44Z", "branch": null, "card": "Q0164", "text": "Q0164 RETURNED (settled by main in queue/SETTLEMENTS.json at 520b7511d)"}
 {"at": "2026-12-03T11:51:16Z", "branch": null, "card": "Q0197", "text": "Q0197: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-03_physical_equivariant_zero_domain.md (found on its branch)"}
 {"at": "2026-12-03T11:51:16Z", "branch": null, "card": "Q0197", "text": "Q0197 RETURNED_AT_INTAKE (form)"}
+{"at": "2026-12-03T12:18:33Z", "branch": null, "card": "Q0198", "text": "Q0198: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-03_physical_equivariant_zero_domain_refile.md (found on its branch; refiles Q0197)"}
+{"at": "2026-12-03T12:18:33Z", "branch": null, "card": "Q0197", "text": "Q0197 is refiled by Q0198, and is not taken further"}
+{"at": "2026-12-03T12:18:33Z", "branch": null, "card": "Q0198", "text": "Q0198 REPRODUCED (deciding: True)"}
+{"at": "2026-12-03T12:18:33Z", "branch": null, "card": "Q0198", "text": "Q0198 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
