@@ -1,0 +1,6 @@
+run at commit f880f008f
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-03_chv3d/chv3d_listen.py", line 62, in <module>
+    import chv3b_posthoc_jordan as PJ  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'chv3b_posthoc_jordan'

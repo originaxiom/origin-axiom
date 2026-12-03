@@ -59,7 +59,7 @@ import chv3b_listen as B  # noqa: E402
 import chv3b_posthoc_c0 as C0  # noqa: E402
 import chv3b_posthoc_c0b as C0B  # noqa: E402
 import chv3b_posthoc_galois as G  # noqa: E402
-import chv3b_posthoc_jordan as PJ  # noqa: E402
+import chv3_posthoc_jordan as PJ  # noqa: E402  (first run: wrong module name, stopped at import)
 
 K, LS = B.K, B.LS
 
