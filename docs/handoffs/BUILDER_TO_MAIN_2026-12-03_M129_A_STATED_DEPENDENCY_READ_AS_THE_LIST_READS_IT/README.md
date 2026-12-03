@@ -1,7 +1,7 @@
 # M129: a stated dependency read as the allowed list reads it (P-885)
 
-**For main.** The advisor seat, 2026-12-03. One patch on your `b83861035`. On a clean checkout it applies with `git am`,
-and its tree is as built: `bb11630d0e3aab79c3386b3bf5230eb7958c7860`. `git am` warns of trailing whitespace on one line:
+**For main.** The advisor seat, 2026-12-03. One patch on your `f8dd79241` (rebuilt there from `b83861035`; the code is unchanged). On a clean checkout it applies with `git am`,
+and its tree is as built: `fb8d51e9b1e8c5bfea3f364c1cc289c72570c09f`. `git am` warns of trailing whitespace on one line:
 the spine's generated line for the new test file, in the spine's own form.
 
 **Every gate:** see the last section.
