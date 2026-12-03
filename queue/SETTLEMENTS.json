@@ -240,6 +240,30 @@
    "outcome": "VERIFIED",
    "by": "main",
    "why": "VERIFIED: the returning verdict does not hold. Its point was that the comparison carrying the verdict rests on B1788's code and Q0109's definition and is not decidable from the card. Those premises are on main, pinned by hash in the card, and reading main's committed code is not barred (M16). Main recomputed every decisive statement with its own code (queue/settlements/Q0120/main_recompute.py), sharing only B1788's own functions, the card's premise, after checking their pins. It found the cutoffs 6, 6, 6, 5, 4, 4, 3, 3. It found 32, 306, 1796, 1754, 862, 1670, 408 and 594 torus points up to sign, every one periodic for T_m. It found y in {0, 1, -1} at every smooth point and {0, 2, -2} at the four cone points, for m = 1 to 8. On B1785's 662 lines with B1788's domain it found 207 and 358 lines on m2/m3 alone, and 46 and 96 with m1/m3; the 96 are exactly every line of the slopes 0, 1/4 and 1/2 (41, 32 and 23), no line lacks a positive exponent, and no single unit serves all lines. Per slope with no domain it found 207, 358, 41 and 96. Its control (the torus map with m + 1, the domain's 1/2 made 1/3) fails. Both banking seats agree on the spectrum; the accepting seat also on the lines. The card's own caveat stands: the test is not K7-clean, its outcome foreseeable from the seat's earlier tables."
+  },
+  {
+   "card": "Q0133",
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-11-30_a2_peer_sm_r614_e6_27_singlet_and_stabilizers.md",
+   "outcome": "REFUSED",
+   "by": "main",
+   "why": "REFUSED: both banking seats, each with its own code from the card's definitions, find one decisive statement false. In R^6 with the vev N alone, the matter parities as the card defines them (torus elements exp(2 pi i x) commuting with SU(3) x SU(2), +1 on H_u, H_d and the vev, -1 on Q, u^c, d^c, L, e^c) number 1, the element x = (0, 1/2, 1/2, 0, 0, 0) modulo the coroot lattice, not 20. One seat found it by an integer Smith form and by brute force on (1/6)Z^6 and other grids, and the count stays 1 when any one condition is dropped; the other seat found it too. The card names R^6 counts other than (20, 0, 0) among what would make it fail. Everything else reproduces in both seats: psi, chi, Y, eta and the weights, the multiplet table, the residual orders in V_5 and R^6, no matter parity in V_5, the stabilisers (45, 5, 40) and (24, 4, 20), w_N - w_nu^c a root, and the E5 census (16, 2, 0). A refile that counts another set must state its counting rule."
+  },
+  {
+   "card": "Q0138",
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-12-01_a2_frozen_census_1199_e8_two_register_lock.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds, and the accepting seat found the same gap. The Thurston F_25 gluing counts (326, 634, 9) rest on equations the card does not fix: the peripheral equations read a sign over 'edge-type vertices' the card does not define, and it does not say which equations (edge, cusp, peripheral) a counted solution must satisfy, or whether 'strict F_25' excludes manifolds that also have F_5 solutions. The accepting seat recovered 326, 634 and 9 only by choosing the one reading that fits: edges alone give 609 and 1193, and 'none in F_5' gives 421. Everything else reproduces in both seats: D_5 431, BD_5 280, 151 obstructed, C_4 on 145 and 18, m003's 4 Fricke hits, 14,999 triples, 57 locks (38 full, 19 obstructed; 1/0/2/7/28 by tetrahedra), and the ten with 2T and six with H_1 = Z. Refile with the gluing equations and 'strict' defined on the card."
+  },
+  {
+   "card": "Q0164",
+   "branch": "agy-002/verify",
+   "path": "relays/claims/CLAIM_2026-12-01_a2_step5b_frame_c_joints_c02_c03_c04_c07_c08.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: one half of the returning verdict's point does not hold, and the other cannot be shown wrong without a recomputation main has not made. The half that does not hold: that a joint, its removal and irreducibility are undefined. The roadmap's exit gate admits a card that proves a named joint irreducible, its step 6 names countermodels over a stated class of principles as the method, and the card states its class: invariance under PGL(2, Z) x GL(2, F_5) (C07 under modular covariance alone). The half that stands until main recomputes: that the exhibited countermodels in fact lie in that class, so that a symmetry-preserving countermodel shows no principle in the class fixes the joint rather than that one rescue fails. The accepting seat recomputed every number at 32 digits with its own frame C, but main has not, and an irreducibility result enters the exit gate only when verified. Both seats reproduce T1 (Smith (1, 1) and (1, 5); torsion order 5 alone in 2 to 60), T3 (eps Q^* eps^T = Q exactly) and T0/T4's separations 0.06007 and 0.095633. Refile with the class and the logical step written out for each joint (why the countermodel's invariances cover the class), or main recomputes the countermodels and settles it again."
   }
  ]
 }
