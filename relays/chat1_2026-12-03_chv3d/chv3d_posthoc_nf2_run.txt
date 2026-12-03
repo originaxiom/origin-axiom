@@ -1,0 +1,12 @@
+run at commit f3a36d504
+post hoc 2: ratios to ten digits (relative thresholds; tau next / largest > 1e-7)
+   N=21 d=21 u=11: relative singular values {'S': '(5.2e-16, 2.9e-02)', 'tau': '(4.3e-16, 3.1e-06)', 'T': '(5.1e-16, 2.9e-02)'}; ratios: largest 1.0000058980, median 1.0000020697
+   N=21 d=21 u=31: relative singular values {'S': '(5.8e-15, 2.9e-02)', 'tau': '(3.4e-15, 3.1e-06)', 'T': '(6.1e-15, 2.9e-02)'}; ratios: largest 1.0000260344, median 1.0000097084
+   N=23 d=21 u=11: relative singular values {'S': '(1.5e-14, 2.5e-02)', 'tau': '(7.0e-15, 5.1e-06)', 'T': '(1.4e-14, 2.5e-02)'}; ratios: largest 1.0000241967, median 1.0000119860
+   N=23 d=21 u=35: relative singular values {'S': '(5.3e-15, 2.6e-02)', 'tau': '(2.8e-15, 5.2e-06)', 'T': '(5.0e-15, 2.6e-02)'}; ratios: largest 1.0000278713, median 1.0000154750
+   N=23 d=23 u=11: relative singular values {'S': '(3.6e-15, 2.5e-02)', 'tau': '(1.1e-15, 8.6e-07)', 'T': '(3.3e-15, 2.5e-02)'}; ratios: largest 1.0002393134, median 1.0001289397
+   N=23 d=23 u=35: relative singular values {'S': '(1.6e-15, 2.6e-02)', 'tau': '(1.0e-15, 8.6e-07)', 'T': '(1.6e-15, 2.6e-02)'}; ratios: largest 1.0008024239, median 1.0003070883
+   N=21 d=21 u=1: relative singular values {'S': '(2.1e-16, 5.9e-03)', 'tau': '(2.7e-16, 1.1e-02)', 'T': '(1.8e-16, 5.9e-03)'}; ratios: largest 845027.7682631661, median 919.2539193766
+   N=23 d=23 u=1: relative singular values {'S': '(2.0e-16, 4.8e-03)', 'tau': '(2.8e-16, 9.2e-03)', 'T': '(1.8e-16, 4.8e-03)'}; ratios: largest 54525658.9594817832, median 2032.8487188031
+   N=21 d=20 u=5: relative singular values {'S': '(3.6e-15, 2.6e-02)', 'tau': '(1.6e-15, 1.1e-03)', 'T': '(3.8e-15, 2.6e-02)'}; ratios: largest 1.0000000000, median 1.0000000000
+   N=23 d=22 u=17: relative singular values {'S': '(3.3e-15, 2.4e-02)', 'tau': '(2.2e-15, 5.6e-04)', 'T': '(3.3e-15, 2.4e-02)'}; ratios: largest 1.0000000000, median 1.0000000000
