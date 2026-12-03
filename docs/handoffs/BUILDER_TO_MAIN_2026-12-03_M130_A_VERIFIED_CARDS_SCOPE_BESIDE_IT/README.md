@@ -48,6 +48,6 @@ test. One, a commit read by search rather than by full match, survived the first
 ## Gates and related tests
 
 - **Gates:** 62 on `25408eda6`, the patch applied to `983307d7e`; none red.
-- **Related tests** (`-k "queue or bank or view or gate or scope or m116 or m120 or m130"`): running on `25408eda6`; added when the run ends. On the first build they gave 1 failed (the pinned sentence above), 1,140 passed.
+- **Related tests** (`-k "queue or bank or view or gate or scope or m116 or m120 or m130"`): on `25408eda6`, 1,141 passed, 22 skipped, none failed. On the first build they gave 1 failed (the pinned sentence above), 1,140 passed.
 
 0 of 19.
