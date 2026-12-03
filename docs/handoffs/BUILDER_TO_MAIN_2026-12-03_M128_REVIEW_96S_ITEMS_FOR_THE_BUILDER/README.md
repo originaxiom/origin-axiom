@@ -5,7 +5,7 @@ two-patch handoff sent earlier today is replaced by this one. On a clean checkou
 tree is as built: `b374689fdbc572565de66a77e2e74ebe13101d03`. `git am` warns of trailing whitespace on one line: the
 spine's generated line for the new test file, in the spine's own form.
 
-**Every gate:** see the last section.
+**Every gate:** 62, all green, at the patch.
 
 ## M128: Review 96's items
 
@@ -73,6 +73,8 @@ the root, so a mutant without it survived.
 
 ## Gates and related tests
 
-(Filled in when the runs end.)
+- **Every gate** on a clean checkout of the patch: 62 of 62 green.
+- **Related tests** at the patch on a clean checkout: 871 passed, 27 skipped, none failed. The run takes the figures,
+  gate, heard, views, seen-first, banked, M12x, B844, lane, count and effects tests.
 
 0 of 19.
