@@ -4,7 +4,7 @@
 and its tree is as built: `dbfea83db6fd2103b78fc831097d081aba00da1f`. `git am` warns of trailing whitespace on one
 line: the spine's generated line for the new test file, in the spine's own form.
 
-**Every gate:** see the last section.
+**Every gate:** 62 green on the patch's commit (`0f8fb00fa`), none red.
 
 ## The four items
 
@@ -36,7 +36,7 @@ added for it.
 
 ## Gates and related tests
 
-- **Gates:** 62 on `379cc80f5`, the first build on `8b3fd9a4f`, none red; on the rebuild `0f8fb00fa`, running.
+- **Gates:** 62 on `379cc80f5`, the first build on `8b3fd9a4f`, none red; on the rebuild `0f8fb00fa`, 62, none red.
 - **Related tests** (`-k "figure or gallery or plate or style or bank or scope or queue or view or gate or m12 or m13"`): on `379cc80f5`, the first build, 1,248 passed, 22 skipped, none failed. The rebuild differs only in main's logs and plates.
 
 0 of 19.
