@@ -1,0 +1,24 @@
+{
+ "card": "Q0143",
+ "card_commit": "679438cd7f6510afd6d4aa67b5fcedf6e199bd27",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "Every decisive statement agrees with my own code (mpmath and the standard library, from the card's definitions): |G_T| = 96 with scalar subgroup mu_4, det rho_T = chi_eta^9 on t and s, (st)^3 = s^2, s^8 = 1, s^2 central (exact, over mu_24); R_T and R_S from my own branch-free theta series fit five rational points of my own (the card's five are not written) to below 1e-50, the intertwiner space is one-dimensional and its unitary U meets ||U rho_T(g) U^H - rho_H(g)|| < 1e-30 on t and s; SU(3)^2-free 16/64, SU(2)^2-free 0/64 with values {6, 12, 18}, gravity-free 4 of those 16 (0 without nu^c), F_c 8/64, F_S cubic zero 4/64; I-31 with n_SU3 = 12, m_det = 12, K_W = 2 mod 4, F_c free, A = 16. Realizability is not written on the card; I read it as an element of the centres of SU(3), SU(2) and U(1)_Y acting on each field f as zeta^{s_f}, and the largest order of zeta is 1 on all 64 dictionaries with and without nu^c, as the card says. The control takes chi_eta^20; the group has order 144 with no intertwiner, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0143/check.py",
+  "sha256": "648e48323e3cc314",
+  "run_as": "python3 relays/sm3_bank/Q0143/check.py",
+  "control": "python3 relays/sm3_bank/Q0143/check.py --control",
+  "depends": [
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "9cc833d2387b6a4b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

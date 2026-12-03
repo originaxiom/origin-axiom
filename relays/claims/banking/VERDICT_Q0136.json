@@ -1,0 +1,26 @@
+{
+ "card": "Q0136",
+ "card_commit": "6e86d93141cac8c8ebc7ea3d5da7d1b4f808a049",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation (the code of my Q0109 bank, sympy exact and mpmath, sharing nothing with the producer's or with B1788's tropical.py, which I did not read) agrees with B1 to B3. B1: for every m from 1 to 8, T_m preserves I identically, fixes (1, 1, 1), and its Jacobian there has exponents -2, 0, +2. B2: T_1's orbit of (0, 0, sqrt(1 + V)) has period six, the Jacobian of T_1^6 has the eigenvalue 1, the multiplier at V = 0 is phi^6 to 4e-40, and it increases on a grid of V in [0, 10]. B3: B1788's rule as the card writes it gives m2/m3's exponent equal to the closed form in all three sectors and both readings on every slope k/n with n <= 120 (4386 slopes, 26316 cases). I could not read B1785's pinned list of 41 slopes, so B3 is decided for it if its slopes have denominators at most 120. The counts the card prints as information outside its verdict (B4, B5), m1/m3's exponents, and its statements on its own script are not checked. The control plants T_(m+1) for T_m in B1's Jacobian; the spectrum check fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0136/check.py",
+  "sha256": "00dddf68e10761b2",
+  "run_as": "python3 relays/sm3_bank/Q0136/check.py",
+  "control": "python3 relays/sm3_bank/Q0136/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "e4e9c5d3b807ae4b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

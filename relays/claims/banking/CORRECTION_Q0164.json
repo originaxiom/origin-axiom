@@ -1,0 +1,11 @@
+{
+ "card": "Q0164",
+ "verdict_sha256": "dbb061c268b2eeccb93ce86df6c3b18779fc3a886691d0e7b9b730dd7ff489a3",
+ "script": {
+  "path": "relays/sm3_bank/Q0164_c/check.py",
+  "sha256": "3ba772e780fd060a",
+  "run_as": "python3 relays/sm3_bank/Q0164_c/check.py",
+  "control": "python3 relays/sm3_bank/Q0164_c/check.py --control"
+ },
+ "reason": "The round refused the sealed script (relays/sm3_bank/Q0164/check.py) because it changes sys.path. The new script is the sealed one with its whole import closure copied beside it and every sys.path change removed; nothing else changes. Rerun, it prints the sealed decisive lines (5 lines, hash 5f5d50e304cd4833) and its control exits 1 with no stderr."
+}

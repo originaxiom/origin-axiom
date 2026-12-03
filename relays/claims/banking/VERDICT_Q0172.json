@@ -1,0 +1,24 @@
+{
+ "card": "Q0172",
+ "card_commit": "cf197020529eec3990acc948e034d833146c556a",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "Not decidable as filed: the decisive statements read Frame C through \"B1656's four-channel matrix M_w(a, b; tau, L)\", a frame given by reference and not written on the card (K4), and further objects are named but not defined: the level-5 pairs (Y_1, Y_2), the weights w_p and 24 points behind J_cp and G_s, W_- and W_+ behind D_C04, the mod-27 metaplectic spinorial Markoff operators D_sigma(tilde_B_j) and tilde_C(tilde_B_j), and the Weil blocks U_T, U_S on C^150. T1's separations, T2's Frame C and J_cp values, T3's 7-vectors and every T4 invariant, witness and orbit count rest on them. What the card does fix agrees with my own code (mpmath at 40 digits): DR - (E_2*/48) R = (1/2)((1/(2 pi i)) R' + (1/(8 pi Im tau)) R) at tau_0, tau_1, tau_2 to below 1e-35; A_G^2 = R L with det A_G = -1; A_G's double eigenvalue 3 mod 5 on span(1, 3), R L's -1 and -R L's +1 on the same line; torsion orders (1, 5, 2, 3) and discriminants (5, 5, 12, 21). The control uses the non-modular E_2; the identity fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0172/check.py",
+  "sha256": "a06694a8eb4a573f",
+  "run_as": "python3 relays/sm3_bank/Q0172/check.py",
+  "control": "python3 relays/sm3_bank/Q0172/check.py --control",
+  "depends": [
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "40cf1a72139fba62"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

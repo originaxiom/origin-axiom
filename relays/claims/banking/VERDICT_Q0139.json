@@ -1,0 +1,24 @@
+{
+ "card": "Q0139",
+ "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "Every decisive statement agrees with my own code (numpy, from the card's definitions, over the census file with its SHA-256 checked): the eighteen three-generator BD_5 C_4 manifolds as listed; 10 with 2T, 4 with H_1 = Z, 3 with both (s573, s754, s890); SL(2, F_25) of 15 600 elements in 672 orbits under unipotent conjugation; in the card's gauge, with a over every element, b and c from the peripheral words (every square root for s754; every conjugator for s890, found from my own class conjugators and centralisers, not the card's solver), relators and peripheral words checked exactly and |<a, b, c>| > 240 by closure: s573 0 hits, s890 0 hits, s754 4 (100 solutions in 4 orbits) with sign pairs (-1, -1), (1, -1), alpha_Z != beta_j = (1, 0), so kills_128 and kills_248; its taus {2 + d, 2 - d} go to {3 + d, 3 - d} under tau -> -Frob(tau), so the reflection is broken. I read the \"cusp spectrum\" as the set of taus over the hits. The control lets tau range over F_5 as well; s890 then gains 4 and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0139/check.py",
+  "sha256": "6a4a8f1dfcb1f1af",
+  "run_as": "python3 relays/sm3_bank/Q0139/check.py",
+  "control": "python3 relays/sm3_bank/Q0139/check.py --control",
+  "depends": [
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 1,
+  "sha256": "fb977869f460b136"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "card": "Q0134",
+ "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "My own recomputation (sympy, exact, from the card's definitions) agrees with every decisive statement: rho(c) = -I; (H^0, H^1(Z^2), H^1(F_2), H^1_par) = (0, 0, 3, 0); R_bdry of rank 3 on ad Q_8 and 0 on the u(1) lines, with H^1(F_2; u(1)) = 2; kappa(0) = -2, gradient (0, 0, 0), Hessian diag(8, 8, 8); four signed permutation conjugators of det +1, each descending to Phi on H^1 with characteristic polynomial t^3 - 1 and dim ker(Phi - I) = 1; exactly one of them lifts to SU(2) with g rho(phi(x)) g^-1 = +rho(x) for both generators, which is how I read \"lifts with positive signs\". Not checked: the card's statements on its own script (float literals, planted controls, custody). The control plants phi(b) = ba; no conjugator exists and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0134/check.py",
+  "sha256": "de943f13fbbd2afa",
+  "run_as": "python3 relays/sm3_bank/Q0134/check.py",
+  "control": "python3 relays/sm3_bank/Q0134/check.py --control",
+  "depends": [
+   "the standard library",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "03531fdaa48bf76a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
