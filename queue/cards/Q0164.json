@@ -5,7 +5,7 @@
  "commit": "b78f403952d7999a991b34ec659a2722292b6811",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_step5b_frame_c_joints_c02_c03_c04_c07_c08.md",
  "title": "Locked Roadmap Step 5B Frame C joint audit: irreducibility of C02, C03, C04, C07, and C08 under PGL(2, Z) and GL(2, F_5) symmetries via 25-digit countermodels (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-03T06:10:44Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 520b7511d: RETURNED: one half of the returning verdict's point does not hold, and the other cannot be shown wrong without a recomputation main has not made. The half that does not hold: that a joint, its removal and irreducibility are undefined. The roadmap's exit gate admits a card that proves a named joint irreducible, its step 6 names countermodels over a stated class of principles as the method, and the card states its class: invariance under PGL(2, Z) x GL(2, F_5) (C07 under modular covariance alone). The half that stands until main recomputes: that the exhibited countermodels in fact lie in that class, so that a symmetry-preserving countermodel shows no principle in the class fixes the joint rather than that one rescue fails. The accepting seat recomputed every number at 32 digits with its own frame C, but main has not, and an irreducibility result enters the exit gate only when verified. Both seats reproduce T1 (Smith (1, 1) and (1, 5); torsion order 5 alone in 2 to 60), T3 (eps Q^* eps^T = Q exactly) and T0/T4's separations 0.06007 and 0.095633. Refile with the class and the logical step written out for each joint (why the countermodel's invariances cover the class), or main recomputes the countermodels and settles it again."
   }
  ],
  "claim_sha256": "2050954f97b26400b82a0983d2cc8dc6e53d9429b2e15b20d9897945d450ffed"

@@ -5,7 +5,7 @@
  "commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
  "card_path": "relays/claims/CLAIM_2026-11-30_a2_peer_sm_r614_e6_27_singlet_and_stabilizers.md",
  "title": "Blind cross-family verification of SM-R614 (explicit Bourbaki E_6 27 embedding, SNF trivial discrete remnant in V_5 and R^6, matter parity, compact Spin(10)/SU(5) stabilizers, and E5 mod-2 census) (0 of 19)",
- "status": "SPLIT",
+ "status": "REFUSED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: REFUSE and RETURN"
+  },
+  {
+   "at": "2026-12-03T06:10:44Z",
+   "status": "REFUSED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 520b7511d: REFUSED: both banking seats, each with its own code from the card's definitions, find one decisive statement false. In R^6 with the vev N alone, the matter parities as the card defines them (torus elements exp(2 pi i x) commuting with SU(3) x SU(2), +1 on H_u, H_d and the vev, -1 on Q, u^c, d^c, L, e^c) number 1, the element x = (0, 1/2, 1/2, 0, 0, 0) modulo the coroot lattice, not 20. One seat found it by an integer Smith form and by brute force on (1/6)Z^6 and other grids, and the count stays 1 when any one condition is dropped; the other seat found it too. The card names R^6 counts other than (20, 0, 0) among what would make it fail. Everything else reproduces in both seats: psi, chi, Y, eta and the weights, the multiplet table, the residual orders in V_5 and R^6, no matter parity in V_5, the stabilisers (45, 5, 40) and (24, 4, 20), w_N - w_nu^c a root, and the E5 census (16, 2, 0). A refile that counts another set must state its counting rule."
   }
  ],
  "claim_sha256": "9a68d206b9e2e9fd277f5f6ee5a81e6b6dd24c5a9f4d68714c241d8d16ddc544"

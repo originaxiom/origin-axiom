@@ -409,7 +409,10 @@ entry per card:
      "source": {"kind": "peer note" | "banking verdict" | "relay", "path": <where it is read>},
      "commit": <the commit that holds the source>}
 
-The view shows the scope beside the card's title, marked "as verified", wherever the card is listed. The gate
+The view shows the scope beside the card's title, marked "as verified", wherever the card is listed. **[ADDED
+2026-12-03 (Review 97's R97-4, main's M131):** a VERIFIED card that a later VERIFIED refile hides is listed in that
+refile's chain, so its scope is shown on the refile's row, "as verified for <its id>", after the row's own. Its entry
+passed the schema and was shown nowhere.**]** The gate
 `queue-schema` refuses an entry out of that form, an entry without a source, a card named by two entries (neither is
 shown), and an entry for a card that is not VERIFIED at the queue's commit the view names. Where that commit cannot be
 read here, the form alone is checked and the gate's sentence says so. The first entry is Q0125's, carried from its row

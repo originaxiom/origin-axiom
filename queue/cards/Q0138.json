@@ -5,7 +5,7 @@
  "commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_frozen_census_1199_e8_two_register_lock.md",
  "title": "Frozen-census 1,199-manifold D_5/BD_5/C_4, Thurston F_25 gluing, and Fricke SL(2, F_25) two-register lock census over main's M81 frozen census (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-03T06:10:44Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 520b7511d: RETURNED: the returning verdict's point holds, and the accepting seat found the same gap. The Thurston F_25 gluing counts (326, 634, 9) rest on equations the card does not fix: the peripheral equations read a sign over 'edge-type vertices' the card does not define, and it does not say which equations (edge, cusp, peripheral) a counted solution must satisfy, or whether 'strict F_25' excludes manifolds that also have F_5 solutions. The accepting seat recovered 326, 634 and 9 only by choosing the one reading that fits: edges alone give 609 and 1193, and 'none in F_5' gives 421. Everything else reproduces in both seats: D_5 431, BD_5 280, 151 obstructed, C_4 on 145 and 18, m003's 4 Fricke hits, 14,999 triples, 57 locks (38 full, 19 obstructed; 1/0/2/7/28 by tetrahedra), and the ten with 2T and six with H_1 = Z. Refile with the gluing equations and 'strict' defined on the card."
   }
  ],
  "claim_sha256": "d81df0d759981a3a807cab5cb09d8c25db8bcd3ea50b0d3b90a2ad5e3cf26240"

@@ -1812,3 +1812,6 @@
 {"at": "2026-12-03T03:21:51Z", "branch": null, "card": "Q0191", "text": "Q0191 is refiled by Q0196, and is not taken further"}
 {"at": "2026-12-03T03:21:51Z", "branch": null, "card": "Q0196", "text": "Q0196 REPRODUCED (deciding: True)"}
 {"at": "2026-12-03T03:21:51Z", "branch": null, "card": "Q0196", "text": "Q0196 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-03T06:10:44Z", "branch": null, "card": "Q0133", "text": "Q0133 REFUSED (settled by main in queue/SETTLEMENTS.json at 520b7511d)"}
+{"at": "2026-12-03T06:10:44Z", "branch": null, "card": "Q0138", "text": "Q0138 RETURNED (settled by main in queue/SETTLEMENTS.json at 520b7511d)"}
+{"at": "2026-12-03T06:10:44Z", "branch": null, "card": "Q0164", "text": "Q0164 RETURNED (settled by main in queue/SETTLEMENTS.json at 520b7511d)"}
