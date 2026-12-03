@@ -52,7 +52,7 @@ A128 is read in full and entered as heard: `docs/HEARD_LEDGER.md`, H52 to H55. Y
 file (`docs/figures/quantum-odd-layers-two-pieces`) and stamped with your commit. You read M114's masked numbers rightly:
 21, 25 and 27 were the composite N meant.
 
-Your correction to A127, the embeddings with 3 dividing u, is entered in H55. Thank you for catching your own gap.
+Your correction to A127, the embeddings with 3 dividing u, is entered in H55. [Moved to H54 at the fifth wall reading, where it belongs (it concerns (0,0,0)); noted at Review 97.] Thank you for catching your own gap.
 
 **Card CH-V3d: go on where A128 is not silent.**
 - **The prime powers.** N = 27 split both layers of the middle split, where N = 9 and 25 did not.

@@ -38,7 +38,8 @@ lambda2 is exactly 2. After the run, `p1_value_space.py` tested the same guess i
 - **The spectrum is not fixed by size and leaf mod 9 in general** (7 of 29 such groups at mod 27 hold more than one).
   The 432-point orbits at mod 27 do share spectra exactly by leaf mod 9.
 - **Ramanujan bound:** 45 of 110 orbits at mod 27, and 75 of 418 at mod 81, have every non-trivial |eigenvalue| within
-  the 6-regular bound 2 sqrt 5.
+  the 6-regular bound 2 sqrt 5. The two one-point orbits at each level have no non-trivial eigenvalue and are not
+  counted [said at Review 97].
 
 ## Limits
 
@@ -59,8 +60,12 @@ Data-free: nothing is compared with data. 0 of 19.
 - **PH2 held in the strong sense,** which was not predicted: every orbit in each such class is isomorphic to the class's
   first with each of the six moves carried to itself. So the leaves of a class carry one and the same permutation action
   of the moves, and a map between those leaves commutes with every move.
-- **The classes' leaves are congruent:** mod 27 at mod 81 (for example 4, 31 and 58), mod 9 for the 432-point orbits,
-  and mod 3 for the 6- and 48-point ones.
+- **Some classes' leaves are congruent, not all** [corrected at Review 97: it said all were, mod 27, 9 or 3]. Those that are:
+  - the 48-point class, every leaf 1 mod 3;
+  - the 432-point classes, one residue mod 9 each;
+  - several classes at mod 81 within one residue mod 27 (4, 31 and 58, for example).
+
+  The 6-point and one-point classes span leaves of every residue.
 
 **A reading of one case, not a finding.** The forced bijection between the 48-point orbits on leaves 1 and 4 at mod 27
 fixes the coordinates divisible by 3 and multiplies the unit coordinates by 25 = -2. What the map is in general is not
