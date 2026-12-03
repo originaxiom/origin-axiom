@@ -91,13 +91,13 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 | H49 | chat1 (CH-V3b) | At (2,2,2) the middle split's groups have orders 12, 60, 168, 324, 660, 1092, 1440, 2448 for N = 3 to 17, the orders of PSL(2,Z/N) (main's reading, confirmed in element orders at N = 11, 13, 17). [Here PSL(2,Z/N) means SL(2,Z/N)/{+-1}; at N = 15 that is 1440.] At even N = 4 to 14 the group on the middle split (N/2 - 1, N/2 + 1)'s larger layer has order 96, 288, 768, 1440, 2304, 4032, twice |SL(2,Z/N)| (chat1's reading of the outputs). | CH-V3c | silent (known: the finite Weil representation) |
 | H50 | chat1 (CH-V3b) | New: on every odd layer of dimension d >= 5 at (0,0,0), the quantum SL(2,Z) acts semisimply with two non-isomorphic irreducible pieces. The larger has dimension 3, 6, 6, 9, 9, 12, 12 for d = 5 to 17, always a multiple of 3 (3 floor((d+1)/4), a fit). All the remaining layers there are irreducible. At (2,2,2) only the middle split at composite N splits ((4,1) at N = 9; (4,3) and (6,2) at N = 15). | CH-V3c | silent ((2,2,2): known; (0,0,0): not identified) |
 | H51 | chat1 (CH-V3b) | New: which layers keep a definite (compact) form depends on the embedding of A. Only the 2- and 3-dimensional layers at (0,0,0) are compact at every embedding. Every larger layer at (0,0,0) is compact at some embeddings and hyperbolic at others [scope made explicit 2026-12-03, at the fourth reading: at (2,2,2) the middle split carries a finite group, so it is compact at every embedding]. The line d = (N + 3)/2 seen at A = e(1/2N) belongs to that embedding, not to the object. | CH-V3c | firms W7 (known in kind) |
-| H52 | chat1 (CH-V3c; `relays/CHAT1_TO_CC_2026-12-03_A128_CHV3C.md` on `chat1/web-seat`) | Quantized, (0,0,0), N = 25 exactly (N = 23 agreeing): every odd layer d = 5 to 25 splits in two, and the larger piece is 3 floor((d+1)/4) at every d (3, 6, 6, 9, 9, 12, 12, 15, 15, 18, 18); d = 2, 3 and every even layer stay whole. Nothing new past d = 17. Plate: `quantum-odd-layers-two-pieces`. | CH-V3d (chat1, M116) | |
-| H53 | chat1 (CH-V3c) | At (2,2,2) the middle split's groups have the orders and the element orders of PSL(2,Z/N) at the composite N = 9, 15, 21, 25, 27 (324, 1440, 4032, 7500, 8748). At N = 21 the pieces are the tensor reading's (2 + 1 by 4 + 3), as at 15. At prime powers the shape differs: at N = 9 and 25 one layer is whole and the other is it plus a 1-piece; new, at N = 27 both layers split (12 + 1 and 12 + 2). | CH-V3d | |
-| H54 | chat1 (CH-V3c) | Across every embedding A = e(u/2N), at (0,0,0): d = 2 and 3 are compact at all; every larger layer at some, the count falling broadly with d (at N = 17: 16, 16, 10, 10, 10, 8, 6, 8, 6, 6, 6, 6, 4, 4, 2, 2 of 16 for d = 2 to 17). New: the two largest layers, d = N - 1 and N, are compact at exactly one complex-conjugate pair of embeddings at every N from 5 to 17. Where it sits is chat1's reading of seven values, not a finding: for d = N, q = A^2 nearest -1; for d = N - 1, nearest +-i. | CH-V3d | |
-| H55 | chat1 (CH-V3c) | Across every embedding, at (2,2,2): the middle split is compact at all (its group is finite); the layers above it at none (a Jordan T); the layers below at some, with no rise toward the middle. A127's "only at" for N = 7 d = 6 and N = 11 d = 10 is corrected: each is compact at one conjugate pair (u = 5, 9 and u = 3, 19), once the embeddings with 3 dividing u are included. | CH-V3d | |
-| H56 | main (Listening 34; `docs/figures/listening-34/`, expectations and post hoc committed before their runs) | At rank 2 (F_2's SU(3) characters), R o L's linear map at each point of the chiral pair 0+- has order 4, with eigenvalues 1, 1, -1, -1, i, i, -i, -i. At rank 1's achiral point (0,0,0) it has order 3. | — | |
-| H57 | main (Listening 34) | Near the chiral pair the orbits are slowly chaotic, not regular: the exponent of R o L is about 0.27 eps for a pair a distance eps from 0+- (eps = 0.8 down to 0.01; runs ten times longer do not lower it). That is about the square root of the leaf's distance. At rank 1 the same instrument finds regular orbits from kappa = -2 to about -1.2. Plate: `near-the-chiral-pair`. | — | |
-| H58 | main (Listening 34) | Over the deltoid of SU(3) leaves c = tr[A, B], 99.99 percent of 24000 Haar-random pairs are chaotic. The mean exponent rises monotonically from 0.17 near the chiral pair to 0.83 near the commuting cusp, toward the cat map's 0.962 there, with no regular or mixed cell, and symmetric under c -> conj(c). Plate: `exponent-across-the-leaves`. | — | |
+| H52 | chat1 (CH-V3c; `relays/CHAT1_TO_CC_2026-12-03_A128_CHV3C.md` on `chat1/web-seat`) | Quantized, (0,0,0), N = 25 exactly (N = 23 agreeing): every odd layer d = 5 to 25 splits in two, and the larger piece is 3 floor((d+1)/4) at every d (3, 6, 6, 9, 9, 12, 12, 15, 15, 18, 18); d = 2, 3 and every even layer stay whole. Nothing new past d = 17. Plate: `quantum-odd-layers-two-pieces`. | CH-V3d (chat1, M116) | silent (known, probably: the three non-trivial classes of H_1(T; Z/2)) |
+| H53 | chat1 (CH-V3c) | At (2,2,2) the middle split's groups have the orders and the element orders of PSL(2,Z/N) at the composite N = 9, 15, 21, 25, 27 (324, 1440, 4032, 7500, 8748). At N = 21 the pieces are the tensor reading's (2 + 1 by 4 + 3), as at 15. At prime powers the shape differs: at N = 9 and 25 one layer is whole and the other is a piece of the same dimension plus a 1-piece; new, at N = 27 both layers split (12 + 1 and 12 + 2). | CH-V3d | silent (known: the finite Weil representation, prime powers included) |
+| H54 | chat1 (CH-V3c) | Across every embedding A = e(u/2N), at (0,0,0): d = 2 and 3 are compact at all; every larger layer at some, the count falling broadly with d (at N = 17: 16, 16, 10, 10, 10, 8, 6, 8, 6, 6, 6, 6, 4, 4, 2, 2 of 16 for d = 2 to 17). New: the two largest layers, d = N - 1 and N, are compact at exactly one complex-conjugate pair of embeddings at every N from 5 to 17. Where it sits is chat1's reading of seven values, not a finding: for d = N, q = A^2 nearest -1; for d = N - 1, nearest +-i. A127's "only at" for N = 7 d = 6 and N = 11 d = 10 is corrected: each is compact at one conjugate pair (u = 5, 9 and u = 3, 19), once the embeddings with 3 dividing u are included. | CH-V3d | firms W7 (known in kind) |
+| H55 | chat1 (CH-V3c) | Across every embedding, at (2,2,2): the middle split is compact at all (its group is finite); the layers above it at none (a Jordan T); the layers below at some, with no rise toward the middle. [The correction of A127 entered here first belongs to (0,0,0); it is now in H54, moved at the fifth reading.] | CH-V3d | silent (known in kind) |
+| H56 | main (Listening 34; `docs/figures/listening-34/`, expectations and post hoc committed before their runs) | At rank 2 (F_2's SU(3) characters), R o L's linear map at each point of the chiral pair 0+- has order 4, with eigenvalues 1, 1, -1, -1, i, i, -i, -i. At rank 1's achiral point (0,0,0) it has order 3. | — | silent (known: the cat map mod n on (Z/n)^2 minus 0) |
+| H57 | main (Listening 34) | Near the chiral pair the orbits are slowly chaotic, not regular: the exponent of R o L is about 0.27 eps for a point (A, B) = (A_0 exp(eps X), B_0 exp(eps Y)) moved from 0+- = (A_0, B_0), with X and Y of unit Frobenius norm in su(3) (eps = 0.8 down to 0.01; runs ten times longer do not lower it). The leaf's distance |c - 3 w^-+1| grows as eps^2, so the exponent is about its square root; the 0.27 depends on that metric, the proportional law does not. At rank 1 the same instrument finds regular orbits from kappa = -2 to about -1.2. Plate: `near-the-chiral-pair`. | — | firms the dynamics wall and W3, weakly (known in kind) |
+| H58 | main (Listening 34) | Over the deltoid of SU(3) leaves c = tr[A, B], 99.99 percent of 24000 Haar-random pairs are chaotic. In bands of 0.25 the mean exponent rises monotonically with the distance from the chiral pair, from 0.17 at the nearest band sampled (0.875 away; it tends to 0 at the pair, H57), and falls monotonically with the distance from the commuting cusp, from 0.83 at 0.375 (0.962 at the cusp). No cell is regular or mixed, and symmetric under c -> conj(c). Plate: `exponent-across-the-leaves`. | — | firms W3 and the dynamics wall (known in kind) |
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 
@@ -185,6 +185,45 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 
 The closed-doors view truncates its claims, and 531 doors carry no text, so "no closed door covers it" means none among
 those whose text is visible.
+
+## The fifth wall reading (2026-12-03; H52 to H58; a cold reader as before)
+
+- **No line opens or moves a wall.**
+  - H58 makes W3 and the dynamics wall firmer at rank 2, and H57 does so weakly. There is no regular zone near the pair
+    and no mixed regime, so no leaf value is there to read.
+  - H54 makes W7 firmer: the compact embeddings come in conjugate pairs, and no single embedding makes every layer
+    compact.
+  - H52, H53, H55 and H56 are silent.
+  - H9's conditional move of W1 neither falls nor gains. Nothing built from R o L and Haar measure can tell 0+ from 0-,
+    because complex conjugation swaps them and commutes with both (B760 in kind).
+- **Which known mathematics they are:**
+  - **H53:** the finite Weil representation of SL(2,Z/N), at prime powers included (Tanaka; Nobs and Wolfart; Cliff,
+    McNeilly and Szechtman). At p^n it is a primitive part plus a copy pulled back from p^(n-2). At 27 that gives
+    12 + 2 and 12 + 1; at 9 and 25 the pulled-back piece is the trivial 1. The reader checked all five orders.
+  - **H56:** the cat map mod n acting on (Z/n)^2 minus 0, which follows from H10 in two lines; mod 2 the same matrix
+    has order 3, rank 1's.
+  - **H57:** the resonant normal form near a finite-order elliptic point. It is integrable with one degree of freedom,
+    generically not with three, and homogeneity makes the exponent linear in eps. The 0.27 is not known to the reader.
+  - **H58:** in kind, Anosov dynamics between that point and the linear map on the maximal torus.
+  - **H52, probably (moderate confidence):** the larger piece is the three non-trivial characters of H^1(T; Z/2) =
+    (Z/2)^2, which SL(2,Z) permutes through SL(2,Z/2) = S_3.
+    - The reader's dimension check gives 3 floor((d+1)/4) at all eleven d from 5 to 25.
+    - Every once-punctured torus has this 3.
+  - **H54 and H55:** Galois conjugates of quantum representations.
+  - **Not identified:** why d = N - 1 is compact near q = +-i.
+- **What would change that:**
+  - for W1, a native operation that does not commute with complex conjugation of characters;
+  - for W3, a jump in an exponent that survives changes of cutoff, threshold and measure;
+  - for W4 through H52, a 3 that is not the three classes of H_1(T; Z/2), and then W6;
+  - for W7, a native reason for a layer to be compact.
+- **A hand choice no wall names: the rank.**
+  - At rank 2, the prime 3 follows from choosing n = 3: H9's ramification, H10's SL(2,F_3) and H56's order 4.
+  - The nearest wall is W2.
+- **The reader's notes on wording, taken up the same day:**
+  - A127's correction moved from H55 to H54, where it belongs (main had placed it wrongly);
+  - H57's eps and leaf distance defined;
+  - H58's "monotone" said along which distance;
+  - H53's "it plus a 1-piece" made precise.
 
 ## What has not been heard yet (named so it is not forgotten)
 
