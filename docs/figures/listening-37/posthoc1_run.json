@@ -1,0 +1,456 @@
+{
+ "note": "Listening 37 post hoc 1 (amended method; see POSTHOC.md); data-free",
+ "levels": [
+  {
+   "N": 27,
+   "classes": [
+    {
+     "size": 1,
+     "orbits": 2,
+     "leaves": [
+      0,
+      4
+     ],
+     "compared": 1,
+     "isomorphic_by_move": 1,
+     "isomorphic_unlabelled": 1,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 6,
+     "orbits": 13,
+     "leaves": [
+      0,
+      1,
+      4,
+      7,
+      9,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25
+     ],
+     "compared": 12,
+     "isomorphic_by_move": 12,
+     "isomorphic_unlabelled": 12,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 48,
+     "orbits": 9,
+     "leaves": [
+      1,
+      4,
+      7,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 144,
+     "orbits": 2,
+     "leaves": [
+      11,
+      20
+     ],
+     "compared": 1,
+     "isomorphic_by_move": 1,
+     "isomorphic_unlabelled": 1,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 432,
+     "orbits": 3,
+     "leaves": [
+      1,
+      10,
+      19
+     ],
+     "compared": 2,
+     "isomorphic_by_move": 2,
+     "isomorphic_unlabelled": 2,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 432,
+     "orbits": 3,
+     "leaves": [
+      4,
+      13,
+      22
+     ],
+     "compared": 2,
+     "isomorphic_by_move": 2,
+     "isomorphic_unlabelled": 2,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 432,
+     "orbits": 3,
+     "leaves": [
+      7,
+      16,
+      25
+     ],
+     "compared": 2,
+     "isomorphic_by_move": 2,
+     "isomorphic_unlabelled": 2,
+     "unlabelled_undecided": 0
+    }
+   ]
+  },
+  {
+   "N": 81,
+   "classes": [
+    {
+     "size": 1,
+     "orbits": 2,
+     "leaves": [
+      0,
+      4
+     ],
+     "compared": 1,
+     "isomorphic_by_move": 1,
+     "isomorphic_unlabelled": 1,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 6,
+     "orbits": 40,
+     "leaves": [
+      0,
+      1,
+      4,
+      7,
+      9,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31,
+      34,
+      36,
+      37,
+      40,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      61,
+      63,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79
+     ],
+     "compared": 39,
+     "isomorphic_by_move": 39,
+     "isomorphic_unlabelled": 39,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 24,
+     "orbits": 44,
+     "leaves": [
+      0,
+      9,
+      36,
+      63
+     ],
+     "compared": 43,
+     "isomorphic_by_move": 43,
+     "isomorphic_unlabelled": 43,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 36,
+     "orbits": 18,
+     "leaves": [
+      31,
+      58
+     ],
+     "compared": 17,
+     "isomorphic_by_move": 17,
+     "isomorphic_unlabelled": 17,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 48,
+     "orbits": 27,
+     "leaves": [
+      1,
+      4,
+      7,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31,
+      34,
+      37,
+      40,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79
+     ],
+     "compared": 26,
+     "isomorphic_by_move": 26,
+     "isomorphic_unlabelled": 26,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 72,
+     "orbits": 27,
+     "leaves": [
+      9,
+      36,
+      63
+     ],
+     "compared": 26,
+     "isomorphic_by_move": 26,
+     "isomorphic_unlabelled": 26,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 108,
+     "orbits": 9,
+     "leaves": [
+      4,
+      31,
+      58
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 108,
+     "orbits": 12,
+     "leaves": [
+      4,
+      31,
+      58
+     ],
+     "compared": 11,
+     "isomorphic_by_move": 11,
+     "isomorphic_unlabelled": 11,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 108,
+     "orbits": 18,
+     "leaves": [
+      31,
+      58
+     ],
+     "compared": 17,
+     "isomorphic_by_move": 17,
+     "isomorphic_unlabelled": 17,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 144,
+     "orbits": 2,
+     "leaves": [
+      29,
+      56
+     ],
+     "compared": 1,
+     "isomorphic_by_move": 1,
+     "isomorphic_unlabelled": 1,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 216,
+     "orbits": 9,
+     "leaves": [
+      9,
+      36,
+      63
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 324,
+     "orbits": 12,
+     "leaves": [
+      4,
+      31,
+      58
+     ],
+     "compared": 11,
+     "isomorphic_by_move": 11,
+     "isomorphic_unlabelled": 11,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 324,
+     "orbits": 9,
+     "leaves": [
+      4,
+      31,
+      58
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 324,
+     "orbits": 9,
+     "leaves": [
+      18,
+      45,
+      72
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 432,
+     "orbits": 9,
+     "leaves": [
+      1,
+      10,
+      19,
+      28,
+      37,
+      46,
+      55,
+      64,
+      73
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 432,
+     "orbits": 9,
+     "leaves": [
+      4,
+      13,
+      22,
+      31,
+      40,
+      49,
+      58,
+      67,
+      76
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 432,
+     "orbits": 9,
+     "leaves": [
+      7,
+      16,
+      25,
+      34,
+      43,
+      52,
+      61,
+      70,
+      79
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 648,
+     "orbits": 6,
+     "leaves": [
+      0,
+      54
+     ],
+     "compared": 5,
+     "isomorphic_by_move": 5,
+     "isomorphic_unlabelled": 5,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 648,
+     "orbits": 9,
+     "leaves": [
+      18,
+      45,
+      72
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 972,
+     "orbits": 9,
+     "leaves": [
+      13,
+      40,
+      67
+     ],
+     "compared": 8,
+     "isomorphic_by_move": 8,
+     "isomorphic_unlabelled": 8,
+     "unlabelled_undecided": 0
+    },
+    {
+     "size": 1152,
+     "orbits": 2,
+     "leaves": [
+      29,
+      56
+     ],
+     "compared": 1,
+     "isomorphic_by_move": 1,
+     "isomorphic_unlabelled": 1,
+     "unlabelled_undecided": 0
+    }
+   ]
+  }
+ ]
+}

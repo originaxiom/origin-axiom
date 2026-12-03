@@ -46,3 +46,22 @@ lambda2 is exactly 2. After the run, `p1_value_space.py` tested the same guess i
 - The isospectral classes are by a hash of the spectrum rounded to 1e-8, not by graph isomorphism.
 
 Data-free: nothing is compared with data. 0 of 19.
+
+## Post hoc 1: the shared spectra are the same action (2026-12-03)
+
+**Files:**
+- **Expectations:** `POSTHOC.md`, committed at 3aa26da84 before it ran. The method was amended at 5d3fd682d before any
+  output: the first version's unlabelled VF2 ran 30 minutes on large regular graphs without a line.
+- **Output:** `posthoc1_run.json` (`posthoc1.py`).
+
+**What it found:**
+- **PH1 held:** every class that crosses leaves (7 at mod 27, 21 at mod 81) consists of isomorphic graphs.
+- **PH2 held in the strong sense,** which was not predicted: every orbit in each such class is isomorphic to the class's
+  first with each of the six moves carried to itself. So the leaves of a class carry one and the same permutation action
+  of the moves, and a map between those leaves commutes with every move.
+- **The classes' leaves are congruent:** mod 27 at mod 81 (for example 4, 31 and 58), mod 9 for the 432-point orbits,
+  and mod 3 for the 6- and 48-point ones.
+
+**A reading of one case, not a finding.** The forced bijection between the 48-point orbits on leaves 1 and 4 at mod 27
+fixes the coordinates divisible by 3 and multiplies the unit coordinates by 25 = -2. What the map is in general is not
+computed.
