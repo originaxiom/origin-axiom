@@ -21956,3 +21956,14 @@ as meant and still refuses any name not on the list, so the six checks can be op
 - **Six other checks** held back for a formatting slip can now go ahead.
 
 0 of 19.
+
+## 2026-12-03 — Listening 37: every orbit's full spectrum, the first unheard item (S306p)
+
+**What happened.** The first item on the list of what had not been heard was taken up. Each of about 500 small orbits
+had been asked one yes-or-no question; now its whole spectrum was heard. A guess written down first failed: a formula
+that held on the largest orbits does not hold on most of the small ones. The orbits' spectra turn out to be widely
+shared across different leaves, and one kind of symmetry appears only on every third leaf. A test written before the
+run proved numerically unsuited where an angle nears its limit; the same guess was retested properly after the run,
+and it still failed.
+
+0 of 19.

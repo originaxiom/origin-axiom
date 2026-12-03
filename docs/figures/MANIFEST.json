@@ -21,6 +21,24 @@
    "title": "The Markoff tower: the new fibre's leading eigenvalue in its two sectors"
   },
   {
+   "data": "docs/figures/listening-37/figures/second-eigenvalue-by-orbit.data.json",
+   "heard": [
+    "H66",
+    "H67"
+   ],
+   "line": "the census",
+   "owner": "docs/figures/listening-37",
+   "plate": "second-eigenvalue-by-orbit",
+   "source": {
+    "commit": "5efd262b3d5699368c0a5baabacd03642d2c79d9",
+    "file": "docs/figures/listening-37/listen37_summary.json",
+    "sha256": "665dbcfc99c7cb1a2658802186883e497c74689f2d4f5eb99632ce65a0b13d2c"
+   },
+   "spec": "docs/figures/listening-37/second-eigenvalue-by-orbit.plate.json",
+   "svg": "docs/figures/listening-37/figures/second-eigenvalue-by-orbit.svg",
+   "title": "The six-move sum on every census orbit: its largest eigenvalue below 6"
+  },
+  {
    "data": "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/figures/halving-by-modulus.data.json",
    "heard": [
     "H27",
@@ -71,9 +89,9 @@
    "plate": "heard-ledger-by-wall-reading",
    "sources": {
     "ledger": {
-     "commit": "7cd5a6e74cad9274c74a480ee4f72cd87d4f023f",
+     "commit": "5efd262b3d5699368c0a5baabacd03642d2c79d9",
      "file": "docs/HEARD_LEDGER.md",
-     "sha256": "f5b45ef9f1884dd8b50f1d9aa336913f82619c9a259f4cf796917c564dd483e2"
+     "sha256": "b94afe63693f69bbc230a06c0bcfa3f3af8b4aee858484df7fb7d74ef5730699"
     }
    },
    "spec": "docs/figures/heard-ledger-by-wall-reading.plate.json",

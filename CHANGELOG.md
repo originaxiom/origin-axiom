@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p LISTENING 37: THE FULL SPECTRUM ON EVERY CENSUS ORBIT AT MOD 27 AND 81 (H66-H68) (P-887) (2026-12-03)
+
+- **docs/figures/listening-37/:** the script (the census and the operator taken unchanged from their committed
+  scripts), expectations (committed before the run), outputs, p1_value_space.py (run after the run), summary,
+  RESULTS.md, and one plate: second-eigenvalue-by-orbit.
+- **What it found:**
+  - the controls held;
+  - P1 failed: B2015's rate form belongs to particular orbits;
+  - the spectra are shared widely across leaves;
+  - -6 occurs only on leaves divisible by 3.
+- **docs/HEARD_LEDGER.md:** H66 to H68; the unheard list's first item narrowed.
+
 ## S306p Q0120 SETTLED VERIFIED BY MAIN'S OWN RECOMPUTATION; M129 LANDED; THE SIXTH WALL READING (P-885, P-887) (2026-12-03)
 
 - **queue/SETTLEMENTS.json:** Q0120 VERIFIED, by main. The returning point, that the card's premises on main are not
