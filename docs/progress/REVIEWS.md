@@ -9827,3 +9827,34 @@ The plant ledger is not read.
 - R96-1 to R96-6 met: M128, landed at 280561bec (2026-12-03).
 
 **anchor-commit: `b74683c31`**
+
+## Review 97 (opened 2026-12-03)
+
+- **held head:** `9731bb07e`
+- **plants, SHA-256:** `c8c732fd8ca0c739c2efe99545db6b9ecc559af5c5c9882b805d98c4744ec279`
+
+Opened when the gate refused the 38th landing since Review 96's anchor `b74683c31`. Main missed the count again, and
+should have opened it by the 34th.
+
+**The window holds:**
+- Review 96's entry (B2027);
+- the framework's landings:
+  - M127, the gallery's page contract;
+  - M128, Review 96's items;
+  - M129, stated dependencies read stripped;
+  - M130, a verified card's scope beside it;
+- the fourth, fifth and sixth cold wall readings;
+- Listenings 34 to 37, with their plates and post hocs;
+- Q0120 settled VERIFIED by main's own recomputation;
+- sm3's questions answered;
+- the physical seat's Q0125 scope carried;
+- chat1's CH-V3b, CH-V3c and A129 entered;
+- main's messages to the seats.
+
+**The readers.** Three cold readers read the held head in three folders, built by the review-opening kit, with every
+plant checked before any was written:
+- A: the code, the queue files and the tests changed in the window;
+- B: the heard ledger, the seats' pages, the settlements, the count's draft and the ledger of walls;
+- C: Listenings 34 to 37, and B2027 as the seeded sample.
+
+The plant ledger is not read.
