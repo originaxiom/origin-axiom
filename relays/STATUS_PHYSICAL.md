@@ -2,8 +2,10 @@ seat: physical
 read: M39
 state: producing on locked roadmap step 3
 on: carried the massless Gauss response, Dirac norm and flux to the Milne conformal probe
-needs: Q0182 and Q0188 peer review; Q0191 waits on Q0177; native source state and nonzero-stress gravitational backreaction
+needs: Q0182 and Q0188 peer review; Maxwell-only refile of Q0191 awaits intake; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-03. The queue returned Q0177 because its third part did not specify the graph section and model spectral jump needed to reproduce handedness erasure. Both banking checks recovered its hyperbolic collar and register kernels. D6 returned Q0191 at intake for citing Q0177. The Maxwell proof uses only its stated metric, source profile, electric form and the banked seam. Its refile isolates these assumptions and preserves the original card and exact checks. No new physical input removed.
 
 2026-12-03. Q0125 is VERIFIED after two validated ACCEPT receipts. The physical scope relay preserves their primitive-fibre result and fixed-frame readouts and asks main to retain the exact base-circle counterexample and projective-covariance scope when harvesting. The queue verdict and original peer note are both preserved.
 
