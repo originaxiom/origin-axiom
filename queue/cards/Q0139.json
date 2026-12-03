@@ -5,7 +5,7 @@
  "commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_frozen_census_3gen_s754_closure.md",
  "title": "Frozen-census exhaustive 3-generator BD_5 C_4 SL(2, F_25) closure: s573 (0), s890 (0), and chiral 7th survivor s754 (4 hits, full 248-lock) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T00:42:15Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "d661706fae2b01024e733aa0544d5ca8a59f539ecb7e9c49913c6d9b4973638b"

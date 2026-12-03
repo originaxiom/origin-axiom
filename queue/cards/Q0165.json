@@ -5,7 +5,7 @@
  "commit": "40d8bdc936a140361a16eb2992521c56577cc6df",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_step5c_frame_c_end_and_weight_c05_c06.md",
  "title": "Locked Roadmap Step 5C Frame C horocycle-end (C05) and channel-weight (C06) audit: continuous analytic covariant family, exact 2D horoball quadrature, and Roadmap Rule 5 rank-2 non-mergeability (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T00:42:15Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "4acab75626aa25b7ebd04be1c39c715f7c1ecea4a065bf90c40142b0efa86e90"

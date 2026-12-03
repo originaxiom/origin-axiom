@@ -175,18 +175,14 @@
  },
  "banking": {
   "V1": {
-   "ok": false,
+   "ok": true,
    "verdict": "ACCEPT",
-   "reasons": [
-    "the seat's own run: relays/sm3_bank/Q0129/check.py changes sys.path"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "relays/sm3_bank/Q0129/check.py changes sys.path"
-    ],
-    "commit": "dfa1ff9407819880a15e9d9f94c89dab35275bcd",
-    "guard": null,
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "6286c5dc792d6f52e459364a0f3df7225ff8aff5",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
     "versions": {
      "python": "3.14.4",
      "mpmath": "1.3.0",
@@ -195,7 +191,14 @@
      "scipy": "1.18.1",
      "python-flint": "0.9.0"
     },
-    "pins_differ": []
+    "pins_differ": [],
+    "seconds": 8.9,
+    "output_sha256": "f84a6f3a71a4bed3",
+    "decisive": {
+     "lines": 4,
+     "sha256": "f84a6f3a71a4bed3"
+    },
+    "control_exit": 1
    },
    "key": [
     "e61087be257ec22f5ea83f1d5cac2d19f6926b96",
@@ -203,8 +206,18 @@
     "c9f44f762e4dce8a95a8c6044f11a87f4c2abf2f",
     "2026-11-30T07:17:50Z",
     "sandbox",
-    null
-   ]
+    "626b123cd46966d567443f796f5909bf4d503a97"
+   ],
+   "corrected": {
+    "commit": "6286c5dc792d6f52e459364a0f3df7225ff8aff5",
+    "script": {
+     "path": "relays/sm3_bank/Q0129_c/check.py",
+     "sha256": "593e7151a3b0ccb6",
+     "run_as": "python3 relays/sm3_bank/Q0129_c/check.py",
+     "control": "python3 relays/sm3_bank/Q0129_c/check.py --control"
+    },
+    "reason": "The round refused the sealed script (relays/sm3_bank/Q0129/check.py) because it changes sys.path. The new script is the sealed one with its whole import closure copied beside it and every sys.path change removed; nothing else changes. Rerun, it prints the sealed decisive lines (4 lines, hash f84a6f3a71a4bed3) and its control exits 1 with no stderr."
+   }
   },
   "V2": {
    "ok": true,

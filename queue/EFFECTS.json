@@ -20,7 +20,7 @@
   "fam1-v1-unset-03": {
    "banked": {
     "adds": 1,
-    "conditions": 4,
+    "conditions": 5,
     "supports": 1
    },
    "bear_on_a_joint_or_row": 15,
@@ -74,7 +74,7 @@
   },
   "fam3-v1-high-02": {
    "banked": {
-    "conditions": 11,
+    "conditions": 13,
     "refutes": 1,
     "supports": 1
    },
@@ -91,7 +91,7 @@
   "fam3-v1-high-03": {
    "banked": {
     "conditions": 9,
-    "supports": 2
+    "supports": 5
    },
    "bear_on_a_joint_or_row": 32,
    "cards": 32,
@@ -106,9 +106,9 @@
  "total": {
   "banked": {
    "adds": 5,
-   "conditions": 45,
+   "conditions": 48,
    "refutes": 1,
-   "supports": 8
+   "supports": 11
   },
   "cards": 130,
   "effects": {

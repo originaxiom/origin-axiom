@@ -5,7 +5,7 @@
  "commit": "679438cd7f6510afd6d4aa67b5fcedf6e199bd27",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_sm_c11_gt_anomalies_refiled.md",
  "title": "Finite modular triplet G_T (order 96, Z = mu_4), explicit unitary equivalence rho_H ~= rho_T, exhaustive 64-dictionary anomaly sweep across F_all/F_c/F_S, and uniform-scalar realizability on I-31 (refiles Q0021, 0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T00:42:15Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "d57c6238bb22d77f20ee3b6c317fc10793261dae48c5b3bf8d996b6a196b67d1"

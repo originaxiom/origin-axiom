@@ -5,7 +5,7 @@
  "commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
  "card_path": "relays/claims/CLAIM_2026-11-30_a2_peer_sm_r635_ad_q8_cohomology_and_monodromy.md",
  "title": "Blind cross-family verification of SM-R635 (boundary-free ad Q_8 cohomology on Z^2 and F_2, symbolic kappa Hessian diag(8, 8, 8), and all-4-lift m004 monodromy charpoly t^3 - 1) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T00:42:15Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "2f0bd28ef693c7d8a4e5544377c05c4ea892624ce70fed28ac1827dc9d920e94"
