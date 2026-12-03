@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 573" width="100%" role="img" aria-label="R o L on the SU(3) leaves: slow chaos reaches into the chiral pair">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="573" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">R o L on the SU(3) leaves: slow chaos reaches into the chiral pair</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0.001</text>
+<line x1="76" x2="696" y1="266.67" y2="266.67" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="270.67" font-size="12" text-anchor="end" class="m">0.01</text>
+<line x1="76" x2="696" y1="165.33" y2="165.33" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="169.33" font-size="12" text-anchor="end" class="m">0.1</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">1</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">0.01</text>
+<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">0.1</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">1</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">eps, the pair's distance from the cusp</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">mean finite-time Lyapunov exponent</text>
+<line x1="76" x2="696" y1="236.16" y2="236.16" stroke="var(--ref)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="82" y="230.16" font-size="12" class="m" paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round">threshold 0.02</text>
+<path d="M76.00 304.01 L223.91 268.71 L386.00 223.39 L479.32 191.49 L572.64 163.01 L665.96 131.00" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="304.01" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="223.91" cy="268.71" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="223.39" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="191.49" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.64" cy="163.01" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="665.96" cy="131.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M76.00 304.99 L223.91 271.87 L386.00 225.13 L479.32 192.79 L572.64 163.45 L665.96 131.14" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="304.99" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="223.91" cy="271.87" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="225.13" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="192.79" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.64" cy="163.45" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="665.96" cy="131.14" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M76.00 322.76 L223.91 275.78 L386.00 225.97 L479.32 195.09" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="322.76" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="223.91" cy="275.78" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="225.97" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="195.09" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M76.00 65.79 L223.91 65.96 L386.00 66.62 L479.32 67.54 L572.64 69.92 L665.96 74.89" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="65.79" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="223.91" cy="65.96" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="66.62" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="67.54" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.64" cy="69.92" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="665.96" cy="74.89" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">0- (chiral)</text>
+<rect x="206" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="224" y="50" font-size="13">0+ (chiral)</text>
+<rect x="336" y="40" width="12" height="12" rx="2" fill="var(--s2)"/>
+<text x="354" y="50" font-size="13">0-, 30000 iterations</text>
+<rect x="538" y="40" width="12" height="12" rx="2" fill="var(--s3)"/>
+<text x="556" y="50" font-size="13">commuting cusp</text>
+<text x="76" y="430" font-size="12">Pairs in SU(3)^2 moved a distance eps from each cusp of the deltoid of leaves (200 per point), and the</text>
+<text x="76" y="446" font-size="12">mean finite-time Lyapunov exponent of R o L over 3000 iterations. At the chiral pair 0- and 0+ the</text>
+<text x="76" y="462" font-size="12">exponent is about 0.27 eps: 0.22 at eps = 0.8 and 0.027 at 0.1. Below 0.1 the 3000-iteration values sit</text>
+<text x="76" y="478" font-size="12">above that line, at the finite-time floor; runs ten times longer at 0- (30000 iterations, post hoc 1)</text>
+<text x="76" y="494" font-size="12">keep the values at 0.1 and 0.2 and bring 0.03 and 0.01 onto the line (0.0081 and 0.0028), so it is slow</text>
+<text x="76" y="510" font-size="12">chaos, not the floor. At the commuting cusp it tends to the cat map's 2 ln phi = 0.962. The dashed line</text>
+<text x="76" y="526" font-size="12">is the threshold Listening 33 and 34 call regular below. Both axes are logarithmic.</text>
+<text x="76" y="542" font-size="10" class="m">docs/figures/listening-34; docs/figures/listening-34/listen34_summary.json</text>
+<text x="76" y="555" font-size="10" class="m">SHA-256 82913dc292bdf4357af036cfd9bcce0a3854c50f6720664576ac319be1cd6767</text>
+<text x="76" y="568" font-size="10" class="m">commit 423b39ace11d. Nothing compared with data.</text>
+</svg>

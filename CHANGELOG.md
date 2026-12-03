@@ -1,5 +1,20 @@
 # Changelog
 
+## S306p LISTENING 34: R o L ON THE SU(3) LEAVES, AT THE CHIRAL PAIR (H9, H10 followed; H56-H58); M127 LANDED; CHAT1'S CH-V3c HEARD (P-887) (2026-12-03)
+
+- **docs/figures/listening-34/:** the script, expectations (committed before the run), post hoc 1 (committed before it
+  ran), outputs, summary, RESULTS.md, and two plates:
+  - near-the-chiral-pair;
+  - exponent-across-the-leaves.
+- **What it found:** three controls held; P1 and P3 held; P2 failed; post hoc 1 held.
+- **docs/HEARD_LEDGER.md:**
+  - H56 to H58 (Listening 34);
+  - H52 to H55 (chat1's CH-V3c);
+  - H9 and H10 marked followed.
+- **docs/figures/quantum-odd-layers-two-pieces:** drawn from chat1's plate data at its commit.
+- **docs/seats/chat1.md (M116):** card CH-V3d.
+- **M127 (the builder):** the gallery's `--fragment` and `--meta`, and the viewer's theme; B844's second test on a copy.
+
 ## S306p REVIEW 96 ENTERED (B2027): NINE OF NINE PLANTS CAUGHT; MAIN'S CAPTIONS AND OVERSTATED LINES CORRECTED; THE FOURTH WALL READING (P-885, P-887) (2026-12-03)
 
 - **frontier/B2027_*:** three cold readers on a git-archive copy of b74683c31, with nine sealed plants (SHA-256

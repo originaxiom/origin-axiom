@@ -1,0 +1,138 @@
+{
+ "caption": "Pairs in SU(3)^2 moved a distance eps from each cusp of the deltoid of leaves (200 per point), and the mean finite-time Lyapunov exponent of R o L over 3000 iterations. At the chiral pair 0- and 0+ the exponent is about 0.27 eps: 0.22 at eps = 0.8 and 0.027 at 0.1. Below 0.1 the 3000-iteration values sit above that line, at the finite-time floor; runs ten times longer at 0- (30000 iterations, post hoc 1) keep the values at 0.1 and 0.2 and bring 0.03 and 0.01 onto the line (0.0081 and 0.0028), so it is slow chaos, not the floor. At the commuting cusp it tends to the cat map's 2 ln phi = 0.962. The dashed line is the threshold Listening 33 and 34 call regular below. Both axes are logarithmic.",
+ "kind": "line",
+ "owner": "docs/figures/listening-34",
+ "plate": "near-the-chiral-pair",
+ "reference_lines": [
+  {
+   "axis": "y",
+   "name": "threshold 0.02",
+   "named_in": "docs/figures/listening-34/EXPECTATIONS.md",
+   "value": 0.02
+  }
+ ],
+ "series": [
+  {
+   "name": "0- (chiral)",
+   "points": [
+    [
+     0.01,
+     0.0042806114703705985
+    ],
+    [
+     0.03,
+     0.009545348604938997
+    ],
+    [
+     0.1,
+     0.026735934970082056
+    ],
+    [
+     0.2,
+     0.05518830921258715
+    ],
+    [
+     0.4,
+     0.1054106396748142
+    ],
+    [
+     0.8,
+     0.21818728476571891
+    ]
+   ]
+  },
+  {
+   "name": "0+ (chiral)",
+   "points": [
+    [
+     0.01,
+     0.00418572766633628
+    ],
+    [
+     0.03,
+     0.008883966477323457
+    ],
+    [
+     0.1,
+     0.025695717994761245
+    ],
+    [
+     0.2,
+     0.05358573236667261
+    ],
+    [
+     0.4,
+     0.1043626363918986
+    ],
+    [
+     0.8,
+     0.21747729252036066
+    ]
+   ]
+  },
+  {
+   "name": "0-, 30000 iterations",
+   "points": [
+    [
+     0.01,
+     0.0027951769097009204
+    ],
+    [
+     0.03,
+     0.008129633983165255
+    ],
+    [
+     0.1,
+     0.025214570564617844
+    ],
+    [
+     0.2,
+     0.050854329745665686
+    ]
+   ]
+  },
+  {
+   "name": "commuting cusp",
+   "points": [
+    [
+     0.01,
+     0.9601528313601224
+    ],
+    [
+     0.03,
+     0.9565147113232335
+    ],
+    [
+     0.1,
+     0.942263089814769
+    ],
+    [
+     0.2,
+     0.9226270878025683
+    ],
+    [
+     0.4,
+     0.8741178598796108
+    ],
+    [
+     0.8,
+     0.780777022407668
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "423b39ace11d06526cdcb2444b6bee9206e47ef2",
+  "file": "docs/figures/listening-34/listen34_summary.json",
+  "sha256": "82913dc292bdf4357af036cfd9bcce0a3854c50f6720664576ac319be1cd6767"
+ },
+ "title": "R o L on the SU(3) leaves: slow chaos reaches into the chiral pair",
+ "x": {
+  "label": "eps, the pair's distance from the cusp",
+  "scale": "log"
+ },
+ "y": {
+  "label": "mean finite-time Lyapunov exponent",
+  "scale": "log"
+ }
+}

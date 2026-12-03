@@ -21888,3 +21888,17 @@ and the figures follow the reader's own choice of light or dark. A repository te
 while it ran now works on a copy, so an interrupted run can no longer leave the record changed.
 
 0 of 19.
+
+## 2026-12-03 — Listening 34: at the chiral pair, the motion does not settle (S306p)
+
+**What happened.** One step up in rank, the special point of the simplest case splits into a mirror pair. Listening
+with the same instrument as the day before:
+- **One expectation failed.** The motion near the pair does not settle into order, as it does near the single point
+  one rank down. It stays chaotic, slowly, right up to the pair.
+- **A check written down before it ran** showed this is real and not an artefact of running too briefly.
+- **Over all the leaves** almost every orbit is chaotic.
+
+The web seat's quantization was heard further, and a phone page of the figures now follows the reader's light or dark
+choice.
+
+0 of 19.

@@ -71,14 +71,31 @@
    "plate": "heard-ledger-by-wall-reading",
    "sources": {
     "ledger": {
-     "commit": "bbd2d23970ad0acc14e06bf12582c20114b1fe2f",
+     "commit": "423b39ace11d06526cdcb2444b6bee9206e47ef2",
      "file": "docs/HEARD_LEDGER.md",
-     "sha256": "1feef5b236eeb7113120a7f6f767fbca2a29a5f0a00e8e22a56b7c453e7e596c"
+     "sha256": "7d0828e3c0055bdad7b373e4d48b15fd8fd6b35a66f907940c17d5b39f639d2c"
     }
    },
    "spec": "docs/figures/heard-ledger-by-wall-reading.plate.json",
    "svg": "docs/figures/heard-ledger-by-wall-reading.svg",
    "title": "The heard ledger: its lines by wall reading"
+  },
+  {
+   "data": "docs/figures/listening-34/figures/exponent-across-the-leaves.data.json",
+   "heard": [
+    "H58"
+   ],
+   "line": "the leaves",
+   "owner": "docs/figures/listening-34",
+   "plate": "exponent-across-the-leaves",
+   "source": {
+    "commit": "423b39ace11d06526cdcb2444b6bee9206e47ef2",
+    "file": "docs/figures/listening-34/listen34_summary.json",
+    "sha256": "82913dc292bdf4357af036cfd9bcce0a3854c50f6720664576ac319be1cd6767"
+   },
+   "spec": "docs/figures/listening-34/exponent-across-the-leaves.plate.json",
+   "svg": "docs/figures/listening-34/figures/exponent-across-the-leaves.svg",
+   "title": "R o L on the SU(3) leaves: the exponent from the chiral pair to the commuting cusp"
   },
   {
    "data": "docs/figures/listening-33/figures/leaves-mean-exponent.data.json",
@@ -115,6 +132,24 @@
    "spec": "docs/figures/listening-33/leaves-share-chaotic.plate.json",
    "svg": "docs/figures/listening-33/figures/leaves-share-chaotic.svg",
    "title": "R o L on the SU(2) leaves: the share of orbits that separate"
+  },
+  {
+   "data": "docs/figures/listening-34/figures/near-the-chiral-pair.data.json",
+   "heard": [
+    "H56",
+    "H57"
+   ],
+   "line": "the leaves",
+   "owner": "docs/figures/listening-34",
+   "plate": "near-the-chiral-pair",
+   "source": {
+    "commit": "423b39ace11d06526cdcb2444b6bee9206e47ef2",
+    "file": "docs/figures/listening-34/listen34_summary.json",
+    "sha256": "82913dc292bdf4357af036cfd9bcce0a3854c50f6720664576ac319be1cd6767"
+   },
+   "spec": "docs/figures/listening-34/near-the-chiral-pair.plate.json",
+   "svg": "docs/figures/listening-34/figures/near-the-chiral-pair.svg",
+   "title": "R o L on the SU(3) leaves: slow chaos reaches into the chiral pair"
   },
   {
    "data": "docs/figures/quantum-odd-layers-two-pieces.data.json",
