@@ -21975,3 +21975,14 @@ title. Main now writes the narrower scope in one file, and the list shows it bes
 An entry must say where the narrowing came from, and only a verified card may carry one.
 
 0 of 19.
+
+## 2026-12-03 — Orbits on different leaves turn out to be the same (S306p)
+
+**What happened.**
+- **The same object:** the small orbits that share a spectrum across different leaves are the same object. Their moves
+  act identically, point for point, so some hidden map carries one leaf onto another without disturbing the moves.
+  One example of that map was read; the general map is not yet known.
+- **A card's scope:** a verified card now shows beside its title exactly what was verified.
+- **A dispute settled:** the disputed check settled earlier was applied by the queue.
+
+0 of 19.

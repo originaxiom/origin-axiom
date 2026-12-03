@@ -1,5 +1,13 @@
 # Changelog
 
+## S306p M130 LANDED (A VERIFIED CARD'S SCOPE BESIDE IT); Q0120 APPLIED; LISTENING 37'S POST HOC (H69) (P-885, P-887) (2026-12-03)
+
+- **M130 (the builder):** queue/SCOPES.json and the banked view's "as verified"; Q0125's scope is the first entry.
+- **Q0120:** VERIFIED by the round of 03:28Z, on main's settlement.
+- **docs/figures/listening-37/:** post hoc 1, amended before any output. The orbits sharing a spectrum across leaves
+  are the same action of the moves.
+- **docs/HEARD_LEDGER.md:** H69.
+
 ## S306p A VERIFIED CARD'S SCOPE BESIDE IT IN THE BANKED VIEW (P-885; main's M130) (2026-12-03)
 
 - **`queue/SCOPES.json` (new, on main):** main's scope as verified for a VERIFIED card, one entry per card: the card,
