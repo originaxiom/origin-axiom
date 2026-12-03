@@ -1,0 +1,21 @@
+{
+  "card": "Q0181",
+  "card_commit": "40ec7a2e4b60fb522ead51424f20a743249d47b3",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's conclusion, 'C10 irreducible, 0 of 13 principles remove C10, 0 joints removed', rests on a test it does not define. Whether a principle 'uniquely selects a finite height without importing a free discrete or continuous convention' is judged principle by principle, and the class of principles is the card's own list of thirteen. Thirteen failures do not show that no principle succeeds, and a joint is not defined. The card's exact sub-claims reproduce, in my own code, with main's B1667 and B1838 written in for the cusp areas: - M1a: X(30) has 288 cusps. M = LR has order 60 in PSL(2, Z/30), with four orbits of 12 and four of 60 on the cusps. It fixes none, and M^12, M^24, M^36 and M^48 fix 48 each. tr(M^k) mod 5 takes only 2 and 3. - M2b: the 2046 positive words of length 1 to 10 are 0 elliptic, 20 parabolic and 2026 hyperbolic. - M5e: 13 discriminants -200 <= D <= -3 have class number one (reduced primitive forms), as the card says. - M4a: main's uniformisation gives L_2(rho) = 2.786475 and L_max(rho) = 0.692080, B1667's eta^4 closed form, and A_cusp(rho) = 6 and A_cusp(i) = 4 sqrt(2) (c* = 0 at i). pi - ln(8/pi) = 2.206881. - Not recomputed: the Farey and Mayer operators, the Groebner bases and Sturm chains, the potentials' Hessians, the Petersson ladder and the 3-D holonomy heights. Fix: state the test a principle must pass in terms that can be checked, and either define the class of principles the conclusion ranges over or state the conclusion for the thirteen alone.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0181_exact.py",
+    "sha256": "624adddfff876780",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0181_exact.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0181_exact.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "34abafcd89f776f4"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

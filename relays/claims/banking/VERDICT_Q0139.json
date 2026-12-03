@@ -1,0 +1,21 @@
+{
+  "card": "Q0139",
+  "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the card's computation reproduces in full in my own recomputation (standard library, exact integers), reading nothing of the producer's folder: only main's frozen census (SHA-256 217e996c...). Of the 158 three-generator presentations, exactly 18 admit a BD_5 surjection whose peripheral image is cyclic of order 4, and they are the card's 18 (m201 ... s961). 10 of them have 2T surjections, 4 have H_1 = Z (m201, s573, s754, s890), and s573, s754 and s890 have both. SL(2, F_25) search: M = s_m [[1, 1], [0, 1]], L = s_l [[1, tau], [0, 1]], with tau in F_25 \\ F_5 and every a in SL(2, F_25). The other generators come from the census peripheral words, solved by hand: for s754, b runs over all square roots of a^-5 L^-1; for s890, c runs over the det-1 kernel of a^-1 c = c X, a linear solver checked against a brute-force scan of all 390625 matrices. Both relators must give I. s573 and s890 have no solutions at all. s754 has 100 solutions, 4 orbits under conjugation by the upper unipotents. Each generates all of SL(2, F_25): I computed the image by closure, 15600 elements, rather than relying on the card's |<a, b, c>| > 240 test, which a Borel subgroup of order 600 would also pass. Each has alpha_Z non-trivial and != beta_j (beta_j = (1, 0) on (m, l) for every BD_5 C_4 surjection of s754), sign pairs (-1, -1) and (1, -1), and tau = 2 +- d, where tau -> -Frob(tau) is broken. This agrees with my Q0140 work, where s754's cusp shape reduces mod 5 to the roots 2 +- d of x^2 + x + 2. Not recomputed: the 672-orbit bookkeeping on the card's route, which my route does not need; and the two-generator half of the count of 7, which this card cites from elsewhere. Labels: 'proves' fits an exhaustive finite search.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0139_closure.py",
+    "sha256": "715441b053e291c1",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0139_closure.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0139_closure.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "4032cdce7755a0b0"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

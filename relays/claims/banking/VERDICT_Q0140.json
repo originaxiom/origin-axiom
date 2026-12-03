@@ -1,0 +1,21 @@
+{
+  "card": "Q0140",
+  "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: part (4) is false as filed. The other three parts hold. My own recomputation uses sympy and mpmath and reads nothing of the producer's folder. It parses main's frozen .tri strings (census SHA-256 217e996c...) into edge and cusp equations by union-find over the face gluings (checked offline against SnapPy's gluing equations on all 12 manifolds), solves the complete structure at 1200 digits from the shapes printed in the .tri, and takes the cusp modulus tau = d log H(l) / d log H(m) along the edge variety. Exact polynomials found offline are certified in the script as irreducible and vanishing below 1e-1000. Part 1 holds: shape-field degrees m004 2 (units of Q(sqrt(-3))), m266 15, s136 13, s447 14, s560 14, s850 10, s754 27, and m247 5, s070 15, s099 14, s820 8, so m004 is the only arithmetic one. Part 2 holds: every non-m004 survivor has gap > 1/100 (least is s099 at 0.01704), and m004 = 2 i sqrt(3) and m003 = 1/2 + i sqrt(3)/2 lie on the boundary. Part 3 holds: on all 11 two-generator manifolds, every Aut(2T)-orbit (|Aut| = 24 by search) gives (0, 1, 0), and |<rho(m), rho(l)>| per orbit is [6, 3] on s447 and s850 and [6, 6] on m004, m266, s136 and s560. Part 4: tau's minimal polynomial is squarefree mod 5 on all six, so 5 does not divide its index. By Dedekind, tau's residues at the primes above 5 of degree at most 2 are exactly the F_25-roots of that polynomial mod 5, and they all give the same answer on a manifold. The roots satisfy -Frob(r) = r on m004 (x^2 + 2, roots 2d and 3d) and on s136 (x^2 + 2), and fail on m266 (x^2 + 3x + 4, roots 1 + d and 1 + 4d), s447, s560 and s850. The same holds for tau_FD, under its exactly transformed polynomial. So the reflection is preserved on m004 and s136 and broken on m266, s447, s560 and s850. The count of 4 broken out of 6 matches the card, but m266 and s136 are swapped, which is one of the card's own failure conditions. To fix: correct part 4's sets, or define the reduction the card means. Not checked: the 420-digit QQ[X]/(P) gluing certificate as the card builds it, and the 10 SL(3, Z) scramblings (Fox ranks are basis-invariant).",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0140_frozen.py",
+    "sha256": "037a794c98ff3888",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0140_frozen.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0140_frozen.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "cf7cca80fa5cbcf2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

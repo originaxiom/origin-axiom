@@ -1,0 +1,21 @@
+{
+  "card": "Q0143",
+  "card_commit": "679438cd7f6510afd6d4aa67b5fcedf6e199bd27",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement the card decides comes out in my own recomputation from its definitions (exact integers for G_T, mpmath at 40 digits for the triplet), reading nothing of the producer's files or of sm/cards' SM-C11. rho_T = chi_eta^21 (x) rho_u has monomial generators with entries in mu_24, so G_T is closed exactly: det rho_T = chi_eta^9 on t and s, s^2 = (s t)^3 and s^8 = 1 (s^4 a central scalar), |G_T| = 96, and its scalar subgroup is mu_4. The Halphen-Serre triplet c(tau), with theta_2, theta_3, theta_4 summed explicitly in tau, gives R_T and R_S from five rational points to residuals below 1e-30, and averaging over G_T gives a unitary U with U rho_T(t) U^H = rho_H(t) and U rho_T(s) U^H = rho_H(s) to 1e-30. Over the 64 dictionaries: SU(3)^2-free 16, SU(2)^2-free 0 (n_SU2 in {6, 12, 18} mod 24), gravity-free 4 of those 16 and 0 without nu^c, F_c Z-anomaly-free 8, F_S cubic-zero 4; on I-31, n_SU3 = 12 mod 24, 6 K_W = m_det forces K_W = 2 mod 4, F_c is anomaly-free and A = 16. Uniform scalars, which the card describes but whose test it does not spell out: reading one as an element (w^a I_3, (-1)^b I_2, e^(i theta Y)) of SU(3) x SU(2) x U(1)_Y acting on every field f as zeta^(s_f) for one zeta in mu_4 other than 1 (theta then in mu_24, by e^(6 i theta) in mu_4), no dictionary admits one, with nu^c or without, as the card states. The control takes chi_eta^20 and Q's gravity weight 5: det, the group, the intertwiner and the sweep then fail, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0143_triplet.py",
+    "sha256": "067d07679e3674d7",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0143_triplet.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0143_triplet.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "448dfc76a9b88e31"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

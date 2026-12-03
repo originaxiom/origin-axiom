@@ -1,0 +1,21 @@
+{
+  "card": "Q0170",
+  "card_commit": "8934ed20f086265e86b3969d4b24821aa19bc28d",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every sub-claim reproduces, from the card's definitions alone, in my own code (sympy, mpmath at 80 digits, exact integer series). - E1: - K = [A_0, B_0] = [[-1, -6], [0, -1]], and all four spin lifts keep it. Their trace triples split into (3, 3, 3) and three mixed. - Phi intertwines the Vieta moves on sign triples with theta_L and theta_R. L and R generate S_3 (order 6) on the mixed lifts, and C = v_R^-1 o v_L cycles them. - The solutions of x^2 + y^2 + z^2 = xyz with 0 < |entries| <= 3000 number 70 positive and 210 mixed, 280 in all. I counted them by brute force over every (x, y), and got the same set as Vieta's tree. - The descent's algebra holds: (3a - 2)(9b^2 - 3a - 2) = 4 is the tie case, f(b) = P(b), and P(b) < 0 off (1, 1). - E2: at omega, |theta_00| = |theta_01| = |theta_10|, ((sum |theta|^4)/|eta|^4)^3 = 432 and |eta| = 3^(1/8) Gamma(1/3)^(3/2)/(2 pi), all within 1e-70. The brackets [145898, 145899], [4333, 4334] and [33, 34] hold. theta_00^4 theta_01^4 theta_10^4 = 16 p prod (1 - p^2n)^12 holds through p^60. - E3: the y^1 coefficient of c_0(2; y)^2 is 2 pi zeta(3)/45. E_2(omega) = 2 sqrt 3/pi, so E_2-hat(omega) = 0. The spin cancellation holds through p^60. - E4: det J_Theta = 2 u^2 theta_00(u^3) prod (1 - u^6n)^8 through u^180, exactly. (|det J_Theta(omega)|/|eta|^9)^3 = 16, and sigma_2/sigma_1 and sigma_3/sigma_1 lie in [481251, 481252] and [412668, 412669] (/10^6). The bi-unitary scramblings change no singular value, so I did not run them. - The control flips one spin assignment and drops E_2-hat's -3/(pi y): E1 and E3 fail, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0170_identities.py",
+    "sha256": "e5fe1f27cdbeaaab",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0170_identities.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0170_identities.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "1d41564c3870f0f6"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

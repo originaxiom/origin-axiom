@@ -1,0 +1,21 @@
+{
+  "card": "Q0157",
+  "card_commit": "787d3f29894ee224c230e59418cdad0d65566774",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: one column of the card cannot be rebuilt from the card. The mod-27 metaplectic-spin lifts, tilde_G_3 (order 432) and hat_G_3 (order 3456), with s447's 54 lifts and 1296 surjections, are named on the card with their orders but never constructed, and main does not define them. Everything else the card defines reproduces in my own recomputation (standard library, sympy, mpmath), which reads only main's frozen census and nothing of the producer's folder: - Topology: the Alexander polynomials, the Mahler ordering, and Brown's endpoint counts (m004 genus 1, 5_2 not fibred (2, 2), s447 genus 9). - Branched covers |Res(Delta, t^k - 1)|, k = 2..7: m004 [5, 16, 45, 121, 320, 841], 5_2 [7, 25, 63, 121, 175, 169], s447 [15, 16, 15, 121, infinite, 1]. Delta_s447 = (t^2 - t + 1)(t^16 - t^13 + t^10 - t^8 + t^6 - t^3 + 1) exactly. For a monic Delta, the abelianized monodromy's characteristic polynomial is Delta, since the module is Z[t]/(Delta). - (D_p, BD_p) surjections for p = 3, 5, 7: m004 (0/0, 20/40, 0/0), 5_2 (0/0, 0/0, 42/84), s447 (6/12, 20/40, 0/0). Every BD_p peripheral image is C_4, with lambda_0 trivial there. - Aut-classes (surjections / |Aut|, with |Aut| = 24, 48, 120 by search): 2T (2, 0, 2), 2O (0, 0, 3), 2I (0, 2, 2). Ad(2T) per class: m004 [(0, 1, 0, 6), (0, 1, 0, 6)], s447 [(0, 1, 0, 3), (0, 1, 0, 6)]. - SL(2, F_25): four (eps(mu_0), tau) parabolic hits on each manifold, with tau = +-2d, 2 +- d and 4 +- d; s(lambda_0) = -1 on all. lock_248 is (True, False, True). - Geometry from the frozen .tri at 1200 digits: - shape fields of degree 2, 3 and 14 with r_1 = 0, 1, 2 (5_2's is x^3 - 4x + 8, discriminant -23 * 64); - m004 on the mirror wall (gap < 1e-200); 5_2 and s447 chiral, with gaps 0.00976 and 0.0579; - Bloch-Wigner volumes 2.02988321282, 2.82812208833 and 4.76570899853. Fix: construct tilde_G_3 and hat_G_3 on the card, or drop that column.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0157_baseline.py",
+    "sha256": "7c718f9e08564439",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0157_baseline.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0157_baseline.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "0cd8ae2287b35761"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

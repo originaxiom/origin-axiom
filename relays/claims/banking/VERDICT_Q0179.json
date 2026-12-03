@@ -1,0 +1,21 @@
+{
+  "card": "Q0179",
+  "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's theorem rests on terms it does not define, in a frame of its own. Its effect is 'irreducible' for C01 to C08, with 'joints removed: none'. A joint and its removal are not defined, and countermodels that move the 7-vector by more than 1e-3 show that particular rescues fail, not that none exists. Its frame is its own variant: 2 pi tilde-L_2 in the channel weight, and its own Lame solver. The 'three choices' of the Gamma(3) bridge are the card's own enumeration, and its discriminant -15 coset Gram matrices are not fully constructed on it. What can be checked reproduces, in my own code with main's frame written in beside it: - High in the cusp (Im tau = 60, 80, 100), main's frame gives B1945's exponents within 1e-3: up-S (1/10, 1/2), down-S (1/5, 11/20). - At Im tau = 100 the overlap limits are (5/12, 5/12, 7/12) for W- and (7/12, 7/12, 5/12) for W+, within 1e-9. - In main's frame, every m_1/m_3 of both sectors and both worlds exceeds 3/100 at i, e^(i pi/3) and (1 + i sqrt 5)/2; the lowest is 0.036. The card claims this for its own frame. - PSL(2, F_3) has order 12 and four conjugate subgroups of order 3, the card's four T-axes. - Not recomputed: the eight countermodels in the card's frame, the -15 Gram pair, the Z[omega] walk moments and the 4.40 ratio. Fix: define a joint and its removal, and what makes three listed options a price. Construct the Gram matrices on the card, and use main's frame or state the variant as a hypothesis.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0179_parts.py",
+    "sha256": "1b036f3f0f7daf6a",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0179_parts.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0179_parts.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "1890f89d85cc0823"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

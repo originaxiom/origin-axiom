@@ -462,3 +462,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0186: RETURN, sealed. The inline certificate replays exactly through k = 9 (d_3..d_9 = 2, 2, 3, 7, 7, 7, 12 with a complete sift on the Hensel section S_9); d_10, d_11 and |G_11| are not reproduced.
 - The seals of Q0050 Q0118 Q0120 Q0125 Q0126 Q0129 Q0130 Q0131 Q0164 Q0165 both sighted (sm3 as substitute); their verdicts opened.
 - The seals of Q0133 Q0134 Q0136 Q0137 Q0138 Q0186 both sighted (sm3 as substitute for the first five); their verdicts opened.
+- The seals of Q0139 Q0140 Q0141 Q0143 Q0157 Q0170 Q0172 Q0177 Q0179 Q0181 both sighted (sm3 as substitute); their verdicts opened.

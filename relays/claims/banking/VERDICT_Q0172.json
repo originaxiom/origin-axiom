@@ -1,0 +1,21 @@
+{
+  "card": "Q0172",
+  "card_commit": "cf197020529eec3990acc948e034d833146c556a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's theorem rests on terms it does not define. Its effect is 'irreducible' for S01, S02, S03 and C04, with 'joints_removed = 0'. A joint and its removal are not defined, and the 8-switch floor counts orbits of a 228-dimensional family built by the card; what that shows about the roadmap's switches is a reading, not a theorem. J_cp's weights w_p are not defined either. The parts the card does define reproduce, in my own code with main's frame written in beside it: - T3: |det(A - I)| is (1, 5, 2, 3) for RL, -RL, RL^2 and R^3 L. - T2: A_G = [[0, 1], [1, 1]] has det -1 and A_G^2 = RL. A_G (eigenvalue 3), RL (eigenvalue -1) and -RL (eigenvalue +1) fix the single line span(1, 3) mod 5. - At the card's L_0 = 2, at tau_0 = 1/5 + 13i/10 and tau_1 = -17/100 + 161i/100, main's frame is unchanged under T, S (with the end L_0 + ln|tau|) and the mirror, within 1e-20, in both worlds. - Not recomputed: DR*, which changes main's triplet; the N = 3 and N = 7 frames (main's frame is the order-5 one); J_cp; the 228-dimensional orbit counts. Fix: define a joint and its removal, define J_cp's weights, and state what the orbit floor is claimed to prove.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0172_parts.py",
+    "sha256": "1b3073d55ea22be0",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0172_parts.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0172_parts.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "6d0aad657193359e"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
