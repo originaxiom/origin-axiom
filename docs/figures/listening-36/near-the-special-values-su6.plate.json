@@ -1,0 +1,22 @@
+{
+ "plate": "near-the-special-values-su6",
+ "title": "R o L on SU(6) characters: slow chaos at the chiral pair, the cat map at every other special value",
+ "caption": "Pairs in SU(6)^2 moved a distance eps from each special value of the commutator z^k I, z = e(1/6) (100 per point), and the mean finite-time Lyapunov exponent of R o L over 3000 iterations. At the primitive values z^1 and z^5 (the chiral pair) it is about 0.18 eps, slow chaos. At z^2 and z^4 (an SU(3) Heisenberg pair tensored with a commuting SU(2) pair), at z^3 (a quaternion pair tensored with a commuting SU(3) pair) and at commuting pairs, it is near the cat map's 2 ln phi = 0.962. The dashed line is the threshold called regular below. Both axes are logarithmic.",
+ "line": "the leaves",
+ "data": "listen36_summary.json",
+ "kind": "line",
+ "x": {"label": "eps, the pair's distance from the point", "scale": "log"},
+ "y": {"label": "mean finite-time Lyapunov exponent", "scale": "log"},
+ "series": [
+  {"name": "chiral z^1", "list": "near_chiral_z1", "x": "eps", "y": "mean_exponent"},
+  {"name": "chiral z^5", "list": "near_chiral_z5", "x": "eps", "y": "mean_exponent"},
+  {"name": "z^2 leaf", "list": "near_z2", "x": "eps", "y": "mean_exponent"},
+  {"name": "z^4 leaf", "list": "near_z4", "x": "eps", "y": "mean_exponent"},
+  {"name": "z^3 leaf", "list": "near_z3", "x": "eps", "y": "mean_exponent"},
+  {"name": "commuting", "list": "near_commuting", "x": "eps", "y": "mean_exponent"}
+ ],
+ "reference_lines": [
+  {"axis": "y", "value": 0.02, "name": "threshold 0.02", "named_in": "docs/figures/listening-36/EXPECTATIONS.md"}
+ ],
+ "heard": ["H64", "H65"]
+}

@@ -1,0 +1,15 @@
+{
+ "plate": "orders-to-eight",
+ "title": "R o L at the Heisenberg points of SU(n), n = 2 to 8: the order of its linear map",
+ "caption": "At all 21 Heisenberg points of F_2's SU(n) characters read from n = 2 to 8 (the commutator a primitive n-th root of unity times I; several points coincide on the plate), the order of R o L's linear map on the tangent of the character variety, against the order of the cat map [[2, 1], [1, 1]] mod n, computed: 3, 4, 3, 10, 12, 8, 6. They agree at every point. n = 2 to 5 were predicted before Listening 35's run, and n = 6 to 8 before Listening 36's.",
+ "line": "the leaves",
+ "data": "listen36_summary.json",
+ "kind": "scatter",
+ "x": {"label": "rank n of SU(n)", "scale": "linear"},
+ "y": {"label": "order", "scale": "linear"},
+ "series": [
+  {"name": "order of the linear map", "list": "orders", "x": "n", "y": "order"},
+  {"name": "order of [[2,1],[1,1]] mod n", "list": "cat_mod_n", "x": "n", "y": "order"}
+ ],
+ "heard": ["H59", "H63"]
+}

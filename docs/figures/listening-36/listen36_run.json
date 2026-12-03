@@ -1,0 +1,961 @@
+{
+ "note": "Listening 36: Listening 35's reading at SU(6); data-free",
+ "seed": 20261207,
+ "iterations": 3000,
+ "threshold": 0.02,
+ "P1": [
+  {
+   "n": 4,
+   "k": 1,
+   "order": 3,
+   "conjugator_residual": 2.638379803796628e-15,
+   "conjugator_second_singular_value": 1.4142135623730943,
+   "angles_over_2pi": [
+    [
+     0.0,
+     5
+    ],
+    [
+     0.333333,
+     5
+    ],
+    [
+     0.666667,
+     5
+    ]
+   ],
+   "max_off_circle": 1.4432899320127035e-15
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "order": 3,
+   "conjugator_residual": 3.773198016972391e-15,
+   "conjugator_second_singular_value": 1.4142135623730945,
+   "angles_over_2pi": [
+    [
+     0.0,
+     5
+    ],
+    [
+     0.333333,
+     5
+    ],
+    [
+     0.666667,
+     5
+    ]
+   ],
+   "max_off_circle": 1.9984014443252818e-15
+  },
+  {
+   "n": 6,
+   "k": 1,
+   "order": 12,
+   "conjugator_residual": 7.485005149111434e-16,
+   "conjugator_second_singular_value": 0.9999999999999994,
+   "angles_over_2pi": [
+    [
+     0.0,
+     5
+    ],
+    [
+     0.083333,
+     2
+    ],
+    [
+     0.166667,
+     2
+    ],
+    [
+     0.25,
+     4
+    ],
+    [
+     0.333333,
+     3
+    ],
+    [
+     0.416667,
+     2
+    ],
+    [
+     0.5,
+     4
+    ],
+    [
+     0.583333,
+     2
+    ],
+    [
+     0.666667,
+     3
+    ],
+    [
+     0.75,
+     4
+    ],
+    [
+     0.833333,
+     2
+    ],
+    [
+     0.916667,
+     2
+    ]
+   ],
+   "max_off_circle": 2.6645352591003757e-15
+  },
+  {
+   "n": 6,
+   "k": 5,
+   "order": 12,
+   "conjugator_residual": 2.132668787380004e-15,
+   "conjugator_second_singular_value": 0.999999999999999,
+   "angles_over_2pi": [
+    [
+     0.0,
+     5
+    ],
+    [
+     0.083333,
+     2
+    ],
+    [
+     0.166667,
+     2
+    ],
+    [
+     0.25,
+     4
+    ],
+    [
+     0.333333,
+     3
+    ],
+    [
+     0.416667,
+     2
+    ],
+    [
+     0.5,
+     4
+    ],
+    [
+     0.583333,
+     2
+    ],
+    [
+     0.666667,
+     3
+    ],
+    [
+     0.75,
+     4
+    ],
+    [
+     0.833333,
+     2
+    ],
+    [
+     0.916667,
+     2
+    ]
+   ],
+   "max_off_circle": 2.55351295663786e-15
+  },
+  {
+   "n": 7,
+   "k": 1,
+   "order": 8,
+   "conjugator_residual": 8.496108186436517e-16,
+   "conjugator_second_singular_value": 0.8677674782351149,
+   "angles_over_2pi": [
+    [
+     0.0,
+     6
+    ],
+    [
+     0.125,
+     6
+    ],
+    [
+     0.25,
+     6
+    ],
+    [
+     0.375,
+     6
+    ],
+    [
+     0.5,
+     6
+    ],
+    [
+     0.625,
+     6
+    ],
+    [
+     0.75,
+     6
+    ],
+    [
+     0.875,
+     6
+    ]
+   ],
+   "max_off_circle": 3.3306690738754696e-15
+  },
+  {
+   "n": 7,
+   "k": 2,
+   "order": 8,
+   "conjugator_residual": 1.0555332646714722e-15,
+   "conjugator_second_singular_value": 0.8677674782351159,
+   "angles_over_2pi": [
+    [
+     0.0,
+     6
+    ],
+    [
+     0.125,
+     6
+    ],
+    [
+     0.25,
+     6
+    ],
+    [
+     0.375,
+     6
+    ],
+    [
+     0.5,
+     6
+    ],
+    [
+     0.625,
+     6
+    ],
+    [
+     0.75,
+     6
+    ],
+    [
+     0.875,
+     6
+    ]
+   ],
+   "max_off_circle": 2.886579864025407e-15
+  },
+  {
+   "n": 7,
+   "k": 3,
+   "order": 8,
+   "conjugator_residual": 1.2658490090568385e-15,
+   "conjugator_second_singular_value": 0.8677674782351159,
+   "angles_over_2pi": [
+    [
+     0.0,
+     6
+    ],
+    [
+     0.125,
+     6
+    ],
+    [
+     0.25,
+     6
+    ],
+    [
+     0.375,
+     6
+    ],
+    [
+     0.5,
+     6
+    ],
+    [
+     0.625,
+     6
+    ],
+    [
+     0.75,
+     6
+    ],
+    [
+     0.875,
+     6
+    ]
+   ],
+   "max_off_circle": 1.7763568394002505e-15
+  },
+  {
+   "n": 7,
+   "k": 4,
+   "order": 8,
+   "conjugator_residual": 1.679511902819258e-15,
+   "conjugator_second_singular_value": 0.8677674782351149,
+   "angles_over_2pi": [
+    [
+     0.0,
+     6
+    ],
+    [
+     0.125,
+     6
+    ],
+    [
+     0.25,
+     6
+    ],
+    [
+     0.375,
+     6
+    ],
+    [
+     0.5,
+     6
+    ],
+    [
+     0.625,
+     6
+    ],
+    [
+     0.75,
+     6
+    ],
+    [
+     0.875,
+     6
+    ]
+   ],
+   "max_off_circle": 2.4424906541753444e-15
+  },
+  {
+   "n": 7,
+   "k": 5,
+   "order": 8,
+   "conjugator_residual": 1.882133319990865e-15,
+   "conjugator_second_singular_value": 0.8677674782351155,
+   "angles_over_2pi": [
+    [
+     0.0,
+     6
+    ],
+    [
+     0.125,
+     6
+    ],
+    [
+     0.25,
+     6
+    ],
+    [
+     0.375,
+     6
+    ],
+    [
+     0.5,
+     6
+    ],
+    [
+     0.625,
+     6
+    ],
+    [
+     0.75,
+     6
+    ],
+    [
+     0.875,
+     6
+    ]
+   ],
+   "max_off_circle": 2.4424906541753444e-15
+  },
+  {
+   "n": 7,
+   "k": 6,
+   "order": 8,
+   "conjugator_residual": 2.3525204118543076e-15,
+   "conjugator_second_singular_value": 0.8677674782351161,
+   "angles_over_2pi": [
+    [
+     0.0,
+     6
+    ],
+    [
+     0.125,
+     6
+    ],
+    [
+     0.25,
+     6
+    ],
+    [
+     0.375,
+     6
+    ],
+    [
+     0.5,
+     6
+    ],
+    [
+     0.625,
+     6
+    ],
+    [
+     0.75,
+     6
+    ],
+    [
+     0.875,
+     6
+    ]
+   ],
+   "max_off_circle": 2.3314683517128287e-15
+  },
+  {
+   "n": 8,
+   "k": 1,
+   "order": 6,
+   "conjugator_residual": 9.694605782913356e-16,
+   "conjugator_second_singular_value": 0.7653668647301787,
+   "angles_over_2pi": [
+    [
+     0.0,
+     13
+    ],
+    [
+     0.166667,
+     8
+    ],
+    [
+     0.333333,
+     13
+    ],
+    [
+     0.5,
+     8
+    ],
+    [
+     0.666667,
+     13
+    ],
+    [
+     0.833333,
+     8
+    ]
+   ],
+   "max_off_circle": 2.7755575615628914e-15
+  },
+  {
+   "n": 8,
+   "k": 3,
+   "order": 6,
+   "conjugator_residual": 1.191874962812805e-15,
+   "conjugator_second_singular_value": 0.765366864730179,
+   "angles_over_2pi": [
+    [
+     0.0,
+     13
+    ],
+    [
+     0.166667,
+     8
+    ],
+    [
+     0.333333,
+     13
+    ],
+    [
+     0.5,
+     8
+    ],
+    [
+     0.666667,
+     13
+    ],
+    [
+     0.833333,
+     8
+    ]
+   ],
+   "max_off_circle": 2.6645352591003757e-15
+  },
+  {
+   "n": 8,
+   "k": 5,
+   "order": 6,
+   "conjugator_residual": 2.041120196288908e-15,
+   "conjugator_second_singular_value": 0.7653668647301789,
+   "angles_over_2pi": [
+    [
+     0.0,
+     13
+    ],
+    [
+     0.166667,
+     8
+    ],
+    [
+     0.333333,
+     13
+    ],
+    [
+     0.5,
+     8
+    ],
+    [
+     0.666667,
+     13
+    ],
+    [
+     0.833333,
+     8
+    ]
+   ],
+   "max_off_circle": 2.886579864025407e-15
+  },
+  {
+   "n": 8,
+   "k": 7,
+   "order": 6,
+   "conjugator_residual": 2.9816258355621153e-15,
+   "conjugator_second_singular_value": 0.7653668647301791,
+   "angles_over_2pi": [
+    [
+     0.0,
+     13
+    ],
+    [
+     0.166667,
+     8
+    ],
+    [
+     0.333333,
+     13
+    ],
+    [
+     0.5,
+     8
+    ],
+    [
+     0.666667,
+     13
+    ],
+    [
+     0.833333,
+     8
+    ]
+   ],
+   "max_off_circle": 5.10702591327572e-15
+  }
+ ],
+ "C2": {
+  "n": 4,
+  "eps": 0.03,
+  "points": 100,
+  "mean_exponent": 0.9488900517517448,
+  "max_c_drift": 4.4412282731532144e-15
+ },
+ "K": [
+  {
+   "base": "chiral z^1",
+   "eps": 0.03,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    5.196152422706632
+   ],
+   "median_distance": 0.0017557297392624962,
+   "share_positive": 0.0,
+   "mean_exponent": 0.006189361895584968,
+   "median_exponent": 0.006059558714872738,
+   "max_exponent": 0.007929616949081855,
+   "max_c_drift": 6.169484474161016e-15
+  },
+  {
+   "base": "chiral z^1",
+   "eps": 0.1,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    5.196152422706632
+   ],
+   "median_distance": 0.021848290683456742,
+   "share_positive": 0.12,
+   "mean_exponent": 0.01730132145679856,
+   "median_exponent": 0.01741073718834612,
+   "max_exponent": 0.02328800066075938,
+   "max_c_drift": 6.169484474161016e-15
+  },
+  {
+   "base": "chiral z^1",
+   "eps": 0.2,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    5.196152422706632
+   ],
+   "median_distance": 0.08007547672467497,
+   "share_positive": 1.0,
+   "mean_exponent": 0.03470231007188743,
+   "median_exponent": 0.03485660502896247,
+   "max_exponent": 0.04362031035592513,
+   "max_c_drift": 7.944109290391274e-15
+  },
+  {
+   "base": "chiral z^1",
+   "eps": 0.4,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    5.196152422706632
+   ],
+   "median_distance": 0.3143500189307076,
+   "share_positive": 1.0,
+   "mean_exponent": 0.07538204415065593,
+   "median_exponent": 0.07503307247314299,
+   "max_exponent": 0.10570368850899103,
+   "max_c_drift": 1.708445301822023e-14
+  },
+  {
+   "base": "chiral z^5",
+   "eps": 0.03,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    -5.196152422706632
+   ],
+   "median_distance": 0.0017683018684459134,
+   "share_positive": 0.0,
+   "mean_exponent": 0.006152532187607817,
+   "median_exponent": 0.006115563295753291,
+   "max_exponent": 0.007850847218367929,
+   "max_c_drift": 6.6018607235733855e-15
+  },
+  {
+   "base": "chiral z^5",
+   "eps": 0.1,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    -5.196152422706632
+   ],
+   "median_distance": 0.020895715913393925,
+   "share_positive": 0.11,
+   "mean_exponent": 0.017262688607955858,
+   "median_exponent": 0.017271345502717375,
+   "max_exponent": 0.024334557136936774,
+   "max_c_drift": 6.764165321960921e-15
+  },
+  {
+   "base": "chiral z^5",
+   "eps": 0.2,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    -5.196152422706632
+   ],
+   "median_distance": 0.07895395633772165,
+   "share_positive": 1.0,
+   "mean_exponent": 0.03436899272221652,
+   "median_exponent": 0.0341943105371785,
+   "max_exponent": 0.0473924091156844,
+   "max_c_drift": 7.944109290391274e-15
+  },
+  {
+   "base": "chiral z^5",
+   "eps": 0.4,
+   "points": 100,
+   "base_commutator_trace": [
+    3.0000000000000004,
+    -5.196152422706632
+   ],
+   "median_distance": 0.326952946179353,
+   "share_positive": 1.0,
+   "mean_exponent": 0.07676418557378291,
+   "median_exponent": 0.07596640289620332,
+   "max_exponent": 0.12757696094792875,
+   "max_c_drift": 1.553677691793345e-14
+  },
+  {
+   "base": "z^2 leaf (SU(3) Heisenberg (x) SU(2) commuting)",
+   "eps": 0.03,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.0000000000000004,
+    5.196152422706633
+   ],
+   "median_distance": 0.0017980938941428949,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9464639461675647,
+   "median_exponent": 0.9467921530322496,
+   "max_exponent": 0.9538822622420288,
+   "max_c_drift": 6.764165321960921e-15
+  },
+  {
+   "base": "z^2 leaf (SU(3) Heisenberg (x) SU(2) commuting)",
+   "eps": 0.1,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.0000000000000004,
+    5.196152422706632
+   ],
+   "median_distance": 0.020352025291822555,
+   "share_positive": 1.0,
+   "mean_exponent": 0.910153078419217,
+   "median_exponent": 0.9102962061577138,
+   "max_exponent": 0.9248747950574056,
+   "max_c_drift": 6.404745667978754e-15
+  },
+  {
+   "base": "z^2 leaf (SU(3) Heisenberg (x) SU(2) commuting)",
+   "eps": 0.2,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.000000000000001,
+    5.196152422706634
+   ],
+   "median_distance": 0.0818720596886423,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8526015427088803,
+   "median_exponent": 0.8509276122469298,
+   "max_exponent": 0.8813896739571953,
+   "max_c_drift": 8.152394204457378e-15
+  },
+  {
+   "base": "z^2 leaf (SU(3) Heisenberg (x) SU(2) commuting)",
+   "eps": 0.4,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.000000000000001,
+    5.196152422706633
+   ],
+   "median_distance": 0.332974183997756,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7251023231971468,
+   "median_exponent": 0.7220266822527045,
+   "max_exponent": 0.7845638004696699,
+   "max_c_drift": 1.4300775841839746e-14
+  },
+  {
+   "base": "z^4 leaf (its mirror)",
+   "eps": 0.03,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.0000000000000004,
+    -5.196152422706633
+   ],
+   "median_distance": 0.0018501527653678042,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9469591995965875,
+   "median_exponent": 0.9471431382973488,
+   "max_exponent": 0.9538149702569881,
+   "max_c_drift": 6.951095629092365e-15
+  },
+  {
+   "base": "z^4 leaf (its mirror)",
+   "eps": 0.1,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.000000000000001,
+    -5.196152422706634
+   ],
+   "median_distance": 0.01965415287989424,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9097196611214495,
+   "median_exponent": 0.9108787029883305,
+   "max_exponent": 0.9319630550667931,
+   "max_c_drift": 5.9580819677934555e-15
+  },
+  {
+   "base": "z^4 leaf (its mirror)",
+   "eps": 0.2,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.000000000000001,
+    -5.196152422706632
+   ],
+   "median_distance": 0.07734048956860659,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8547510998191494,
+   "median_exponent": 0.8549410287383211,
+   "max_exponent": 0.8813133970442436,
+   "max_c_drift": 8.937122951690183e-15
+  },
+  {
+   "base": "z^4 leaf (its mirror)",
+   "eps": 0.4,
+   "points": 100,
+   "base_commutator_trace": [
+    -3.0,
+    -5.196152422706632
+   ],
+   "median_distance": 0.2969789423274142,
+   "share_positive": 1.0,
+   "mean_exponent": 0.7352930245135848,
+   "median_exponent": 0.7398472599004898,
+   "max_exponent": 0.7819190135350118,
+   "max_c_drift": 1.4546887564889487e-14
+  },
+  {
+   "base": "z^3 leaf (quaternion (x) SU(3) commuting)",
+   "eps": 0.03,
+   "points": 100,
+   "base_commutator_trace": [
+    -6.0,
+    2.7755575615628914e-17
+   ],
+   "median_distance": 0.001820672072043297,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9532630545363241,
+   "median_exponent": 0.953284240844845,
+   "max_exponent": 0.9569658016967255,
+   "max_c_drift": 6.217310892002051e-15
+  },
+  {
+   "base": "z^3 leaf (quaternion (x) SU(3) commuting)",
+   "eps": 0.1,
+   "points": 100,
+   "base_commutator_trace": [
+    -6.0,
+    -2.0816681711721685e-17
+   ],
+   "median_distance": 0.020205664087635862,
+   "share_positive": 1.0,
+   "mean_exponent": 0.930904441261026,
+   "median_exponent": 0.9308807416138348,
+   "max_exponent": 0.9383532687136278,
+   "max_c_drift": 6.223754619338912e-15
+  },
+  {
+   "base": "z^3 leaf (quaternion (x) SU(3) commuting)",
+   "eps": 0.2,
+   "points": 100,
+   "base_commutator_trace": [
+    -6.0,
+    1.5959455978986625e-16
+   ],
+   "median_distance": 0.08497872921423186,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8965316649000801,
+   "median_exponent": 0.8962365908704799,
+   "max_exponent": 0.9129150810586055,
+   "max_c_drift": 7.993753347901337e-15
+  },
+  {
+   "base": "z^3 leaf (quaternion (x) SU(3) commuting)",
+   "eps": 0.4,
+   "points": 100,
+   "base_commutator_trace": [
+    -6.0,
+    1.1102230246251565e-16
+   ],
+   "median_distance": 0.3131099175723753,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8247084772177495,
+   "median_exponent": 0.8250051450273943,
+   "max_exponent": 0.8624189169520294,
+   "max_c_drift": 1.423687884359495e-14
+  },
+  {
+   "base": "commuting",
+   "eps": 0.03,
+   "points": 100,
+   "base_commutator_trace": [
+    6.0,
+    -1.1102230246251565e-16
+   ],
+   "median_distance": 0.0015722560787894187,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9574378130332386,
+   "median_exponent": 0.9574572858015314,
+   "max_exponent": 0.9591570179335603,
+   "max_c_drift": 5.360101293131364e-15
+  },
+  {
+   "base": "commuting",
+   "eps": 0.1,
+   "points": 100,
+   "base_commutator_trace": [
+    6.0,
+    -3.469446951953614e-18
+   ],
+   "median_distance": 0.017599905254269632,
+   "share_positive": 1.0,
+   "mean_exponent": 0.946523862183088,
+   "median_exponent": 0.9467275345170316,
+   "max_exponent": 0.9526359028070569,
+   "max_c_drift": 6.218007833105155e-15
+  },
+  {
+   "base": "commuting",
+   "eps": 0.2,
+   "points": 100,
+   "base_commutator_trace": [
+    6.0,
+    1.8041124150158794e-16
+   ],
+   "median_distance": 0.06602378368186226,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9302722643154323,
+   "median_exponent": 0.9303338193557754,
+   "max_exponent": 0.9461831338919512,
+   "max_c_drift": 7.11662055199731e-15
+  },
+  {
+   "base": "commuting",
+   "eps": 0.4,
+   "points": 100,
+   "base_commutator_trace": [
+    6.0,
+    -1.3877787807814457e-17
+   ],
+   "median_distance": 0.2640134610006628,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8945744636520878,
+   "median_exponent": 0.8951871932453919,
+   "max_exponent": 0.9196428558475436,
+   "max_c_drift": 1.1559655780924143e-14
+  }
+ ],
+ "P4": [
+  {
+   "leaf": "z^2",
+   "points": 100,
+   "commutator_trace": [
+    -3.000000000000001,
+    5.196152422706632
+   ],
+   "conjugator_gap": 1.7320508075688772,
+   "max_matrix_difference": 1.1801832636420706e-15,
+   "control_wrong_map_difference": 1.9996275854698813,
+   "mean_exponent": 0.9615464047640646,
+   "min_exponent": 0.9602471799382054,
+   "max_exponent": 0.9620067665046598,
+   "max_c_drift": 4.189529226675416e-15
+  },
+  {
+   "leaf": "z^3",
+   "points": 100,
+   "commutator_trace": [
+    -6.0,
+    -2.7755575615628914e-16
+   ],
+   "conjugator_gap": 1.9999999999999996,
+   "max_matrix_difference": 6.237289866329941e-16,
+   "control_wrong_map_difference": 1.9999996920414436,
+   "mean_exponent": 0.9617141508186893,
+   "min_exponent": 0.961036529466761,
+   "max_exponent": 0.962101084124075,
+   "max_c_drift": 5.374055737899751e-15
+  }
+ ],
+ "C1": {
+  "max_c_drift": 1.708445301822023e-14
+ },
+ "seconds": 126
+}
