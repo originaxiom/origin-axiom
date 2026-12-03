@@ -1,0 +1,37 @@
+run at commit 3b370e484
+post hoc 1: the not-found rows with relative thresholds
+   N=19 d=19 u=9: found (('radical', "invariance 0.0e+00; relative singular values {'S': '(4.4e-15, 3.1e-02)', 'tau': '(3.6e-15, 1.1e-05)', 'T': '(4.4e-15, 3.1e-02)'}")); largest word ratio 1 -> compact
+   N=19 d=19 u=29: found (('radical', "invariance 0.0e+00; relative singular values {'S': '(3.6e-15, 3.2e-02)', 'tau': '(3.6e-15, 1.1e-05)', 'T': '(3.6e-15, 3.2e-02)'}")); largest word ratio 1 -> compact
+   N=21 d=21 u=11: found (('radical', "invariance 0.0e+00; relative singular values {'S': '(5.2e-16, 2.9e-02)', 'tau': '(4.3e-16, 3.1e-06)', 'T': '(5.1e-16, 2.9e-02)'}")); largest word ratio 1 -> not compact
+   N=21 d=21 u=31: found (('radical', "invariance 0.0e+00; relative singular values {'S': '(5.8e-15, 2.9e-02)', 'tau': '(3.4e-15, 3.1e-06)', 'T': '(6.1e-15, 2.9e-02)'}")); largest word ratio 1 -> not compact
+   N=23 d=23 u=11: still not found; [('radical', "invariance 0.0e+00; relative singular values {'S': '(3.6e-15, 2.5e-02)', 'tau': '(1.1e-15, 8.6e-07)', 'T': '(3.3e-15, 2.5e-02)'}")]
+   N=23 d=23 u=35: still not found; [('radical', "invariance 0.0e+00; relative singular values {'S': '(1.6e-15, 2.6e-02)', 'tau': '(1.0e-15, 8.6e-07)', 'T': '(1.6e-15, 2.6e-02)'}")]
+   N=23 d=21 u=11: found (('top', "invariance 2.5e-13; relative singular values {'S': '(1.5e-14, 2.5e-02)', 'tau': '(7.0e-15, 5.1e-06)', 'T': '(1.4e-14, 2.5e-02)'}")); largest word ratio 1 -> not compact
+   N=23 d=21 u=35: found (('top', "invariance 9.1e-14; relative singular values {'S': '(5.3e-15, 2.6e-02)', 'tau': '(2.8e-15, 5.2e-06)', 'T': '(5.0e-15, 2.6e-02)'}")); largest word ratio 1 -> not compact
+   N=19 d=9 u=1: still not found; [('radical', 'invariance 1.2e+00 (scale 1.8e+00)'), ('top', 'invariance 1.3e+00 (scale 1.1e+00)')]
+   N=19 d=9 u=37: still not found; [('radical', 'invariance 1.3e+00 (scale 1.6e+00)'), ('top', 'invariance 1.2e+00 (scale 1.3e+00)')]
+   N=19 d=10 u=1: still not found; [('radical', 'invariance 1.3e+00 (scale 1.7e+00)'), ('top', 'invariance 1.2e+00 (scale 1.3e+00)')]
+   N=19 d=10 u=37: still not found; [('radical', 'invariance 1.2e+00 (scale 1.9e+00)'), ('top', 'invariance 1.3e+00 (scale 1.2e+00)')]
+   N=21 d=8 u=1: still not found; [('radical', 'invariance 1.1e+00 (scale 1.6e+00)'), ('top', 'invariance 1.6e+00 (scale 1.2e+00)')]
+   N=21 d=8 u=41: still not found; [('radical', 'invariance 1.4e+00 (scale 1.6e+00)'), ('top', 'invariance 1.6e+00 (scale 1.1e+00)')]
+   N=21 d=9 u=1: still not found; [('radical', 'invariance 1.1e+00 (scale 1.3e+00)'), ('top', 'invariance 1.5e+00 (scale 1.0e+00)')]
+   N=21 d=9 u=41: still not found; [('radical', 'invariance 1.1e+00 (scale 1.5e+00)'), ('top', 'invariance 1.7e+00 (scale 1.1e+00)')]
+   N=21 d=10 u=1: still not found; [('radical', 'invariance 1.3e+00 (scale 1.6e+00)'), ('top', 'invariance 1.3e+00 (scale 1.0e+00)')]
+   N=21 d=10 u=41: still not found; [('radical', 'invariance 1.3e+00 (scale 1.6e+00)'), ('top', 'invariance 1.3e+00 (scale 1.4e+00)')]
+   N=21 d=11 u=1: still not found; [('radical', 'invariance 1.3e+00 (scale 1.9e+00)'), ('top', 'invariance 1.3e+00 (scale 1.1e+00)')]
+   N=21 d=11 u=41: still not found; [('radical', 'invariance 1.3e+00 (scale 1.9e+00)'), ('top', 'invariance 1.3e+00 (scale 1.3e+00)')]
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-03_chv3d/chv3d_posthoc_nf.py", line 102, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-03_chv3d/chv3d_posthoc_nf.py", line 90, in main
+    Ls, rep = layer_rel(N, d, v)
+              ~~~~~~~~~^^^^^^^^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-03_chv3d/chv3d_posthoc_nf.py", line 67, in layer_rel
+    scale = max(np.abs(Gm).max() for Gm in sig)
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-03_chv3d/chv3d_posthoc_nf.py", line 67, in <genexpr>
+    scale = max(np.abs(Gm).max() for Gm in sig)
+                ~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
