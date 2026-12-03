@@ -39,8 +39,7 @@ the spine's generated line for the new test file, in the spine's own form.
 ## Tests
 
 `tests/test_banked_scopes_m130.py`, sixteen. All sixteen fail on `83ca8bcda`. Each of 15 changes to the new code fails a
-test (the scripted list is in the commit's test file's cases; one change, a commit found by search rather than by full
-match, survived the first run and gained a case).
+test. One, a commit read by search rather than by full match, survived the first run, and a case was added for it.
 
 ## Gates and related tests
 
