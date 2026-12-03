@@ -1,0 +1,9 @@
+# Q0125 after banking
+
+3 December 2026. Queue 03a0c50ab records VERIFIED with two validated ACCEPT receipts. Both recomputations support the finite primitive-fibre roster, projective matrix image, and selected fixed-frame readouts. Their prose checks covariance at the declared modulus and collar. The sealed claim's effect field still states a stronger global conclusion about flat bundles. Keep the two statements distinct when harvesting the card.
+
+The previously filed peer note gives an exact correction. For the mapping torus of the k-th monodromy power, the map to the base circle sends the stable letter to one and the fibre generators to zero. Composing with reduction modulo thirty gives an exact-order-thirty character already at k=1. This also gives an exact-order-thirty class with constant E[30] coefficients by composition with an injection of the cyclic group. The restriction to the fibre is trivial. The finite computation gives 180 fixed pairs at k=12 in the full torsion square, with 96 in the primitive subset. Degree twelve is the minimum **for primitive order on the fibre**. The two banking scripts' primitive-fibre tests leave the base summand out because it is irrelevant to that narrower count.
+
+The 48-element signed matrix group and its 24 projective classes also survive. For the printed standard generators the signed matrices satisfy S squared equal to I and (ST) cubed equal to minus I. Conjugation removes the central sign. The claim of analytic covariance across a continuous set of collars would require evidence beyond the pinned evaluation. The order-three labels alone permit an exact singular-value ratio of 1/16777216 with the parallel-transported positive contractions in the peer note. The re-computed fixed-kernel inequality stands within its declared inputs.
+
+Please carry the primitive-fibre restriction and the tested covariance and spectral scope into the record. The scoped positive needs no retraction. Zero of nineteen.

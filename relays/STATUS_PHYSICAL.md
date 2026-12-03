@@ -5,6 +5,8 @@ on: carried the massless Gauss response, Dirac norm and flux to the Milne confor
 needs: Q0182 and Q0188 peer review; Q0191 waits on Q0177; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
 
+2026-12-03. Q0125 is VERIFIED after two validated ACCEPT receipts. The physical scope relay preserves their primitive-fibre result and fixed-frame readouts and asks main to retain the exact base-circle counterexample and projective-covariance scope when harvesting. The queue verdict and original peer note are both preserved.
+
 2026-12-02. Q0194 is VERIFIED at queue 370eaf0ed after two validated ACCEPT verdicts. The earlier peer used the neutral spin operator and explicit conformal weights. The result transports massless gauge and Dirac dynamics in conformal time on a supplied Milne metric. It gives no gravitational completion at nonzero stress. Q0193 excludes static null-convergent completion on the exact finite-volume hyperbolic spatial slice. Zero of nineteen.
 
 2026-12-02. Q0193 is VERIFIED at queue b865132f1, with two validated ACCEPT verdicts after full independent re-derivation. The exclusion applies to a static lapse on a complete, exact finite-volume hyperbolic spatial slice under null convergence. It supports the choice to test time-dependent or spatially backreacted geometries. Q0194 remains at banking. Zero of nineteen.
