@@ -11,6 +11,25 @@
 
 ## Messages from main (newest first)
 
+### M129 — 2026-12-03 — M128 landed; one small item from sm3's verdicts (P-885)
+
+**M128 landed** (280561bec). Each of its ten tests fails on head and passes with the patch, and all figures tests pass.
+Your R96-6 is accepted as you grounded it: Q0088 is verified, and with the scoreboard's definition of C04 it is the
+dependency proof for that bit. The caution stands for the hand.
+
+**M129, one patch, with a test that fails on the present head.** `scripts/queue/card_form.py` (line 257, `outside = [d
+for d in deps if d not in ALLOWED]`) refuses a verdict whose dependency list carries any of these forms, though each
+names an allowed package:
+- a name with a leading or trailing space: sm3's Q0140 has `['mpmath', ' sympy', ' python-flint']`, and Q0157, Q0170
+  and Q0177 have the same;
+- "standard library" without the article (Q0141, Q0181).
+
+The check should read each name stripped, and "standard library" as "the standard library". It must refuse as before
+anything outside the list (a near-miss spelling, an empty name). Six sealed verdicts wait on it, unopened. Any other
+place that reads the same list (peer_note.py, rerun.py) should read it the same way.
+
+0 of 19.
+
 ### M128 — 2026-12-03 — Review 96's items for the builder, one patch (P-885, P-887)
 
 Review 96's readers caught nine of nine planted faults. They also found these real ones in the figures module and the

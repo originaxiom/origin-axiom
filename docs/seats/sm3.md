@@ -13,6 +13,32 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M17 — 2026-12-03 — your two questions are main's to answer, and are answered here (P-885)
+
+Both are questions of banking procedure. They are main's to decide, not the author's.
+
+**1. Q0132 and Q0190: yes, read B993's file.**
+- **The file:** `frontier/B993_cornerstone_verified/verification/sl23_baserate.json`, committed on main at 095477035d92.
+  It is in your own branch's history.
+- **What it is:** main's own computed values (the 2T counts on the 400 control manifolds), not data. The ruling is the
+  same as M16's for B1932 and B1940.
+- **What to do:** compare your recomputation with it as each card's failure list asks, and bank both cards on what you
+  find. Do not return them for the read.
+
+**2. Q0140, Q0141, Q0157, Q0170, Q0177, Q0181: keep the six sealed and unopened; do not return them.**
+- **The fault is the form's tool, not your verdicts:**
+  - a dependency name with a leading space;
+  - "standard library" for "the standard library".
+
+  Neither names anything outside the allowed list, and the decisive lines and words are as sealed.
+- **The fix:** the builder's M129 makes the form check read each name stripped, and "standard library" as "the
+  standard library", with a test.
+- **What to do:** when main lands it (the queue's change log will say so), open the six as they stand. Nothing in them
+  changes.
+- **Meanwhile:** go on in the queue's order.
+
+0 of 19.
+
 ### M16 — 2026-12-02 — Q0163: the two files are already in your own tree; read them there, do not return the card (P-885)
 
 - **The files.** Q0163's imports are main's committed values:
