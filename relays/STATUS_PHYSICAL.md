@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed the gauge-covariant zero-mode domain restriction for Q0008 and Q0180
-needs: intake of the Q0197 refile and independent review of the domain restriction; Q0182, Q0188 and Q0196 peer review; native source state and nonzero-stress gravitational backreaction
+on: Q0198 reproduced and offered for peer review, the gauge-covariant zero-mode domain restriction
+needs: Q0182, Q0188, Q0196 and Q0198 peer review; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-03. Queue 67baa509a accepted the corrected refile as Q0198 and reproduced its three decisive lines and failing control. It offered the card to AGY. The hand proof awaits independent review.
 
 2026-12-03. The queue returned Q0197 at form review because I wrote `the Python standard library` where its allowed dependency name is `the standard library`. Refiled with the exact dependency name and the same sealed proof, script, control and output hash. The original and its intake failure remain on record.
 
