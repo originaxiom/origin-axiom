@@ -1,0 +1,20 @@
+{
+ "plate": "near-the-special-points-su4",
+ "title": "R o L on SU(4) characters: near the chiral pair slow chaos, near the -1 leaf the cat map",
+ "caption": "Pairs in SU(4)^2 moved a distance eps from each special value of the commutator (150 per point), and the mean finite-time Lyapunov exponent of R o L over 3000 iterations. Near the chiral pair (commutator i I and -i I) it is about 0.23 eps, slow chaos as at SU(3). Near the -1 leaf (a quaternion pair doubled) and near commuting pairs it is close to the cat map's 2 ln phi = 0.962: on the -1 leaf the pair factors as a quaternion pair tensored with a commuting pair, and R o L is the cat map on the commuting factor. The dashed line is the threshold called regular below. Both axes are logarithmic.",
+ "line": "the leaves",
+ "data": "listen35_summary.json",
+ "kind": "line",
+ "x": {"label": "eps, the pair's distance from the point", "scale": "log"},
+ "y": {"label": "mean finite-time Lyapunov exponent", "scale": "log"},
+ "series": [
+  {"name": "chiral, commutator i I", "list": "near_chiral_i", "x": "eps", "y": "mean_exponent"},
+  {"name": "chiral, commutator -i I", "list": "near_chiral_minus_i", "x": "eps", "y": "mean_exponent"},
+  {"name": "the -1 leaf", "list": "near_minus_one", "x": "eps", "y": "mean_exponent"},
+  {"name": "commuting", "list": "near_commuting", "x": "eps", "y": "mean_exponent"}
+ ],
+ "reference_lines": [
+  {"axis": "y", "value": 0.02, "name": "threshold 0.02", "named_in": "docs/figures/listening-35/EXPECTATIONS.md"}
+ ],
+ "heard": ["H60", "H61"]
+}

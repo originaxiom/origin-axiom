@@ -4,6 +4,7 @@
   by_<value>    the Haar pairs at n = 4 by the distance of c = tr[A, B] from each special value 4i^k (k = 0..3),
                 in bands of 0.25 with at least 40 pairs: mean exponent and share above the threshold
   orders        P1: n, k and the linear map's order at each Heisenberg point
+  cat_mod_n     the order of [[2, 1], [1, 1]] mod n, n = 2 to 5, computed here
     python3 -B summarize.py"""
 import json, pathlib
 import numpy as np
@@ -35,6 +36,17 @@ out = {"note": "Listening 35's read-out; data-free", "source": "listen35_run.jso
 for key, v in values.items():
     out["by_" + key] = profile(np.abs(c - v))
     out["haar_overall"]["min_distance_" + key] = round(float(np.abs(c - v).min()), 4)
+def cat_order(n):
+    """the order of [[2, 1], [1, 1]] mod n, computed"""
+    M = P = [[2 % n, 1 % n], [1 % n, 1 % n]]
+    for k in range(1, 500):
+        if P == [[1 % n, 0], [0, 1 % n]]:
+            return k
+        P = [[(P[0][0] * M[0][0] + P[0][1] * M[1][0]) % n, (P[0][0] * M[0][1] + P[0][1] * M[1][1]) % n],
+             [(P[1][0] * M[0][0] + P[1][1] * M[1][0]) % n, (P[1][0] * M[0][1] + P[1][1] * M[1][1]) % n]]
+
+
+out["cat_mod_n"] = [{"n": n, "order": cat_order(n)} for n in range(2, 6)]
 names = {"near_chiral_i": "chiral, commutator i I", "near_chiral_minus_i": "chiral, commutator -i I",
          "near_minus_one": "the -1 leaf", "near_commuting": "commuting"}
 for key, name in names.items():

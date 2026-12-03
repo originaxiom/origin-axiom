@@ -1,0 +1,15 @@
+{
+ "note": "Listening 35 post hoc 1; data-free",
+ "seed": 20261206,
+ "points": 200,
+ "PH1_max_abs_c_plus_4": 1.3322676295501878e-15,
+ "PH2_max_trace_difference": 0.0,
+ "PH3_mean_exponent": 0.9616824777475332,
+ "PH3_min": 0.9598628833705181,
+ "PH3_max": 0.9621874764803188,
+ "max_c_drift": 3.552713678800501e-15,
+ "PH2_note": "as written, vacuous: every trace compared is 0 (tr q = tr j = tr k = 0); replaced by PH2b, run after",
+ "PH2b_conjugator_residual": 4.996003610813204e-16,
+ "PH2b_max_matrix_difference": 6.087272963323594e-16,
+ "PH2b_control_wrong_map_difference": 0.778836684617301
+}
