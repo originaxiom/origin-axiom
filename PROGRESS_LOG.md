@@ -21967,3 +21967,11 @@ run proved numerically unsuited where an angle nears its limit; the same guess w
 and it still failed.
 
 0 of 19.
+
+## 2026-12-03 — A banked card now shows what was actually checked (S306p)
+
+**What happened.** One banked result claimed more than its checkers had verified. Its list entry showed only its
+title. Main now writes the narrower scope in one file, and the list shows it beside the title, marked "as verified".
+An entry must say where the narrowing came from, and only a verified card may carry one.
+
+0 of 19.

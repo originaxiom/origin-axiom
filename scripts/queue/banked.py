@@ -16,6 +16,12 @@ THE CHECK (advisory): each card the view lists, but those under "none", is cited
 report and in the passing sentence of the gate views-generated, as a warning: main keeps the prose, and the check only
 tells main what it has not yet carried.
 
+THE SCOPE AS VERIFIED (main's M130): when a peer note, a banking verdict or a relay narrows what was verified, main writes
+the narrowing in queue/SCOPES.json on main, one entry per card: {"card", "scope", "source": {"kind": peer note | banking
+verdict | relay, "path"}, "commit"}. The view shows it beside the card's title, marked "as verified", wherever the card is
+listed. The gate queue-schema refuses an entry out of that form, one without a source, and one for a card that is not
+VERIFIED at the queue's commit the view names.
+
 The view names the queue's commit it was built from. `scripts/views/generate.py` builds it from the queue's branch as
 fetched (origin/queue); the gate views-generated rebuilds it from the commit the view names (generate.py --as-pinned),
 so that the gate's answer for a commit of main does not change when the queue moves, and says in its passing sentence
@@ -80,6 +86,70 @@ def read_ref(root=ROOT, ref=REF):
     return commit, cards, texts
 
 
+# ADDED 2026-12-03 (main's M130): a VERIFIED card's scope as verified, written by main on main
+SCOPES_REL = "queue/SCOPES.json"
+SCOPE_KEYS = ("card", "commit", "scope", "source")
+SOURCE_KINDS = ("peer note", "banking verdict", "relay")
+COMMIT = re.compile(r"[0-9a-f]{7,40}")
+
+
+def _source_problems(src):
+    """what is wrong with an entry's source, or [] when it names one: its kind, one of SOURCE_KINDS, and its path"""
+    if src in (None, "", {}, []):
+        return ["it names no source"]
+    if not isinstance(src, dict) or tuple(sorted(src)) != ("kind", "path"):
+        return ["its source holds exactly kind and path"]
+    out = []
+    if src["kind"] not in SOURCE_KINDS:
+        out.append("its source's kind %r is not %s" % (src["kind"], ", ".join(SOURCE_KINDS[:-1]) + " or " + SOURCE_KINDS[-1]))
+    if not isinstance(src["path"], str) or not src["path"].strip():
+        out.append("its source names no path")
+    return out
+
+
+def read_scopes(root=ROOT, statuses=None):
+    """({card id: entry}, problems): main's queue/SCOPES.json, {"note": ..., "scopes": [entry, ...]}, each entry holding
+    exactly card, scope, source and commit. `statuses` is {card id: status} on the queue's branch; given, an entry for a
+    card that is not VERIFIED there is refused; None (the queue's commit cannot be read here), the form alone is read.
+    A card named by two entries takes neither. No file, no scopes"""
+    path = pathlib.Path(root, SCOPES_REL)
+    try:
+        d = json.loads(path.read_text(encoding="utf-8"))
+    except OSError:
+        return {}, []
+    except ValueError:
+        return {}, ["%s is not JSON" % SCOPES_REL]
+    if not isinstance(d, dict) or not isinstance(d.get("scopes"), list):
+        return {}, ["%s holds a list under \"scopes\"" % SCOPES_REL]
+    named = [s.get("card") for s in d["scopes"] if isinstance(s, dict) and isinstance(s.get("card"), str)]
+    out, bad = {}, []
+    for i, s in enumerate(d["scopes"], 1):
+        if not isinstance(s, dict):
+            bad.append("scope %d is not an entry" % i)
+            continue
+        extra = sorted(set(s) - set(SCOPE_KEYS))
+        problems = ["it holds only %s, not %s" % (", ".join(SCOPE_KEYS), ", ".join(extra))] if extra else []
+        problems += _source_problems(s.get("source"))      # an entry without a source is refused
+        cid = s.get("card")
+        if not isinstance(cid, str) or not re.fullmatch(r"Q[0-9]{4,}", cid):
+            bad.append("scope %d: its card %r is not a card's id" % (i, cid))
+            continue
+        if not isinstance(s.get("scope"), str) or len(s["scope"].strip()) < 12:
+            problems.append("it states no scope")
+        if not isinstance(s.get("commit"), str) or not COMMIT.fullmatch(s["commit"]):
+            problems.append("its commit %r is not a commit's hash" % (s.get("commit"),))
+        if named.count(cid) > 1:
+            problems.append("%s has two entries, so neither is shown" % cid)
+        if statuses is not None and statuses.get(cid) != EF.BANKED:
+            problems.append("%s is %s on the queue's branch, not %s" % (
+                cid, statuses[cid] if cid in statuses else "not a card", EF.BANKED))
+        if problems:
+            bad.append("scope %d (%s): %s" % (i, cid, "; ".join(problems)))
+            continue
+        out[cid] = dict(s)
+    return out, bad
+
+
 def _ancestors(cid, cards, seen=None):
     """the cards `cid` refiles, directly or through its refiles, newest first"""
     seen = set() if seen is None else seen
@@ -130,18 +200,31 @@ def _cell(s):
     return s.replace("|", "\\|")
 
 
-def render(commit, rows):
-    """the view's text"""
+def _title(r, scopes):
+    """the title cell: the card's title, and beside it main's scope as verified when queue/SCOPES.json gives one (M130)"""
+    s = (scopes or {}).get(r["id"])
+    cell = "“%s”" % r["title"]
+    if s:
+        cell += " — **as verified:** %s (source: %s, %s at %s)" % (" ".join(s["scope"].split()), s["source"]["kind"],
+                                                          s["source"]["path"], s["commit"][:9])
+    return _cell(cell)
+
+
+def render(commit, rows, scopes=None):
+    """the view's text; `scopes` is {card id: entry} of queue/SCOPES.json as read_scopes keeps it"""
     g = groups(rows)
     out = [HEADER % commit, "# The banked cards by joint\n\n",
            "Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a "
-           "banked card is shown on its refile. %d card(s) listed; %d under none, %d unread.\n\n" % (
-               len(rows), len(g.get(NONE, [])), len(g.get(UNREAD, [])))]
+           "banked card is shown on its refile. %d card(s) listed; %d under none, %d unread.%s\n\n" % (
+               len(rows), len(g.get(NONE, [])), len(g.get(UNREAD, [])),
+               # ADDED 2026-12-03 (main's M130): the scopes main has written beside cards
+               " A card whose scope main has narrowed in %s carries it beside its title, \"as verified\" (%d card(s))." % (
+                   SCOPES_REL, len([r for r in rows if r["id"] in (scopes or {})])) if scopes else "")]
     for key in sorted(g, key=_order):
         out.append("## %s (%d)\n\n| card | effect | touches | title |\n|---|---|---|---|\n" % (key, len(g[key])))
         for r in g[key]:
             out.append("| %s | %s | %s | %s |\n" % (_card(r), r["effect"], _cell(r["touches"] or "-"),
-                                                    _cell("“%s”" % r["title"])))
+                                                    _title(r, scopes)))
         out.append("\n")
     return "".join(out)
 
@@ -181,7 +264,8 @@ def build(root=ROOT, ref=REF):
         return None, None
     commit, cards, texts = got
     rows = entries(cards, texts)
-    return render(commit, rows), rows
+    scopes = read_scopes(root, {c: r.get("status") for c, r in cards.items()})[0]      # main's M130
+    return render(commit, rows, scopes), rows
 
 
 def main(argv):

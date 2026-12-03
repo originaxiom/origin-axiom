@@ -3884,11 +3884,29 @@ def _queue_custody():
     return m
 
 
-def gate_queue_schema(_cards=None, _log=None, _ref="HEAD"):
+def scope_problems(root=ROOT):
+    """(main's M130) (problems, read): queue/SCOPES.json on main, each entry in its form and with its source, and for a
+    card that is VERIFIED at the queue's commit the banked view names. `read` is False where that commit cannot be read
+    here (a shallow clone, a pruned ref): the form alone is checked then, and the gate's sentence says so"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("banked_for_scopes", os.path.join(ROOT, "scripts", "queue", "banked.py"))
+    BQ = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
+    spec.loader.exec_module(BQ)
+    view = pathlib.Path(root, "docs", "views", BQ.VIEW)
+    pin = BQ.pinned(view.read_text(encoding="utf-8")) if view.is_file() else None
+    got = BQ.read_ref(root, pin) if pin else None
+    statuses = {c: r.get("status") for c, r in got[1].items()} if got else None
+    scopes, bad = BQ.read_scopes(root, statuses)
+    return ["%s: %s" % (BQ.SCOPES_REL, b) for b in bad], statuses is not None, len(scopes)
+
+
+def gate_queue_schema(_cards=None, _log=None, _ref="HEAD", _root=None):
     """the framework's thin path, T1 (P-885): every card file of the queue holds the queue's schema: its fields, its seat
     code (never a name, never a scoreboard code), and a history of allowed moves, the intake's made by the runner alone.
     T4: the sighting log holds its form, and along the checkout's history the log is only appended to and no card's fixed
-    fields or past history change"""
+    fields or past history change. M130: main's queue/SCOPES.json holds its form, each entry with its source and for a
+    card VERIFIED at the queue's commit the banked view names"""
     try:
         qs = _queue_schema()
         cards = qs.read_dir(os.path.join(ROOT, qs.CARDS)) if _cards is None else _cards
@@ -3899,11 +3917,20 @@ def gate_queue_schema(_cards=None, _log=None, _ref="HEAD"):
         bad += ["%s: %s" % (cu.LOG, b) for b in cu.read_log(log)[1]]
         if _cards is None:
             bad += cu.history_problems(ROOT, _ref)
+        # ADDED 2026-12-03 (main's M130): main's scopes as verified, beside the banked view's cards; read on the checkout,
+        # as the history is, or on the tree a test gives (_root), not when a test hands in cards of its own
+        scope_bad, statuses_read, n_scopes = scope_problems(_root or ROOT) if (_cards is None or _root) else ([], None, None)
+        bad += scope_bad
     except Exception as exc:                              # FAIL-CLOSED: a schema that cannot be loaded checks nothing
         return False, "the queue's schema cannot be loaded: %s" % exc
     if bad:
         return False, "%d problem(s) in the queue: " % len(bad) + "; ".join(bad[:5])
-    return True, "ok (%d card(s) in the queue hold its schema)" % len([n for n in cards if n != "(strays)"])
+    held = "%d card(s) in the queue hold its schema" % len([n for n in cards if n != "(strays)"])
+    if n_scopes is None:
+        return True, "ok (%s)" % held
+    return True, "ok (%s; %d scope(s) in queue/SCOPES.json hold theirs%s)" % (
+        held, n_scopes, ", each on a VERIFIED card" if statuses_read else ", their cards' status not read: the queue's "
+        "commit the banked view names cannot be read here")
 
 
 def gate_known_failures(_d=None, _root=None):

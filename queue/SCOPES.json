@@ -1,0 +1,14 @@
+{
+ "note": "Main's scopes as verified (the framework's thin path; register row P-885; main's M130). When a peer note, a banking verdict or a relay narrows what a VERIFIED card's banking actually verified, main writes the narrowing here: the card, the scope as verified, its source (its kind, peer note, banking verdict or relay, and its path) and the commit that holds the source. The banked view (docs/views/BANKED_BY_JOINT.md) shows the scope beside the card's title, marked \"as verified\", wherever the card is listed. The gate queue-schema refuses an entry for a card that is not VERIFIED and an entry without a source.",
+ "scopes": [
+  {
+   "card": "Q0125",
+   "scope": "the finite primitive-fibre roster, the projective matrix image (the 48-element signed matrix group and its 24 projective classes) and the selected fixed-frame readouts, with covariance tested at the declared modulus and collar only; not the effect field's global conclusion about flat bundles",
+   "source": {
+    "kind": "relay",
+    "path": "docs/RELAY_LEDGER.md"
+   },
+   "commit": "983307d7eedc9bcb2923d3f7e3da36acc4bffdc0"
+  }
+ ]
+}

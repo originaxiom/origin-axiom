@@ -1,5 +1,21 @@
 # Changelog
 
+## S306p A VERIFIED CARD'S SCOPE BESIDE IT IN THE BANKED VIEW (P-885; main's M130) (2026-12-03)
+
+- **`queue/SCOPES.json` (new, on main):** main's scope as verified for a VERIFIED card, one entry per card: the card,
+  the scope, its source (a peer note, a banking verdict or a relay, with its path) and the commit that holds the
+  source. The first entry is Q0125's, carried from its row in `docs/RELAY_LEDGER.md` (983307d7e).
+- **`scripts/queue/banked.py`:** `read_scopes` reads the file. `docs/views/BANKED_BY_JOINT.md` shows each scope beside
+  the card's title, marked "as verified", in every group where the card is listed.
+- **`scripts/gates/gates.py`:** `queue-schema` refuses an entry out of form, one without a source, a card named twice,
+  and one for a card that is not VERIFIED at the queue's commit the view names. Where that commit cannot be read, it
+  checks the form alone and says so. Like the history check, it reads the checkout, not cards a test hands in.
+- **`queue/README.md`:** the file's form and its rules.
+- **Why:** Q0125's effect field claims a global flat-bundle conclusion, and its banking verified only the
+  primitive-fibre roster and covariance at the declared modulus and collar. The view showed its title alone.
+- **Tests:** `tests/test_banked_scopes_m130.py`, sixteen. All fail on main's head. Each of 16 changes to the new code
+  fails a test.
+
 ## S306p LISTENING 37: THE FULL SPECTRUM ON EVERY CENSUS ORBIT AT MOD 27 AND 81 (H66-H68) (P-887) (2026-12-03)
 
 - **docs/figures/listening-37/:** the script (the census and the operator taken unchanged from their committed
