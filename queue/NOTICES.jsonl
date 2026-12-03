@@ -1807,3 +1807,4 @@
 {"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0177", "text": "Q0177 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0181", "text": "Q0181 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0120", "text": "Q0120 VERIFIED (settled by main in queue/SETTLEMENTS.json at 4861ecc85)"}
+{"at": "2026-12-03T02:54:52Z", "branch": null, "card": "Q0191", "text": "Q0191 RETURNED_AT_INTAKE (D6: its premise Q0177 ended RETURNED)"}

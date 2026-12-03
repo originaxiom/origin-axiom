@@ -5,7 +5,7 @@
  "commit": "ff26a4b29988cdf9aa2db32971d4e7060d866f2b",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_hyperbolic_electric_end.md",
  "title": "The hyperbolic Maxwell end supplies a weighted source law and a smaller seam impedance",
- "status": "FILED",
+ "status": "RETURNED_AT_INTAKE",
  "deciding": null,
  "heavy": false,
  "refiles": [],
@@ -15,6 +15,12 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-03T02:54:52Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the premises (D6): its premise Q0177 ended RETURNED; refile without it, or with its result as a stated import"
   }
  ],
  "claim_sha256": "e9144759c3b8d5db5ad9c2286522ed842329fa46e19a651f6f29e95d20246928"
