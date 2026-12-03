@@ -1,0 +1,2 @@
+made at commit 91341d626
+[{"name": "top layer ((N-1)/2)", "points": [[27, 2], [49, 1], [81, 2], [125, 2]]}, {"name": "radical layer ((N+1)/2)", "points": [[27, 2], [49, 2], [81, 3], [125, 2]]}]

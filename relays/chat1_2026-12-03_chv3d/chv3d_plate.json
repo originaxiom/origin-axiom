@@ -1,0 +1,59 @@
+{
+ "format": "plate-data/1",
+ "x": {
+  "label": "N (prime powers 27, 49, 81, 125)"
+ },
+ "y": {
+  "label": "number of irreducible pieces of the SL(2,Z) action on the layer"
+ },
+ "series": [
+  {
+   "name": "top layer ((N-1)/2)",
+   "points": [
+    [
+     27,
+     2
+    ],
+    [
+     49,
+     1
+    ],
+    [
+     81,
+     2
+    ],
+    [
+     125,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "radical layer ((N+1)/2)",
+   "points": [
+    [
+     27,
+     2
+    ],
+    [
+     49,
+     2
+    ],
+    [
+     81,
+     3
+    ],
+    [
+     125,
+     2
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "seat": "fam1-v1-unset-03",
+  "script": "relays/chat1_2026-12-03_chv3d/chv3d_plate_make.py",
+  "report": "relays/CHAT1_TO_CC_2026-12-03_A130_CHV3D.md"
+ },
+ "note": "The middle split at the node (2,2,2). Pieces found exactly over F_p and Norton-tested."
+}
