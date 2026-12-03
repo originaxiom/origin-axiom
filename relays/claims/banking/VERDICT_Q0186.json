@@ -1,0 +1,22 @@
+{
+ "card": "Q0186",
+ "card_commit": "5f2576a2d84739d202110f2b8c9cb815cd4d4eae",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The refile states the certificate inline, which was the ground of main's return of Q0155. This seat decides the card's values by its own route, independent of that certificate: the E1 part of its q0051_own.py, as at Q0155. Group elements are maps on the two Hensel sheets, integral series mod 3^12 of degree <= 10. L^-1 L = R^-1 R = id exactly, with v_3(c_{r,s}) >= r + s - 1. There are 24 cosets of K and 48 Schreier generators, all sheet-preserving. A polycyclic closure under cubes, conjugates and commutators, with Kempner falling-factorial residues as layer vectors, gives d_3..d_11 = [2, 2, 3, 7, 7, 7, 12, 14, 14] and cubing ranks [2, 2, 3, 7, 7, 7, 12, 14]. So log_3 |K_11| = 68, |G_11| = 24 * 3^68 = 6675081346648644270174858629562264, and there are 2278 basis-pair commutators. Schreier-Sims on the literal orbits up to O_729 gives |G_2| = 24 and the ranks [2, 2, 3, 7] for k = 3..6. Scope: the card's inline SLP and RREF certificate is not replayed by this seat; the values it certifies are recomputed here by another route. The control linearises the moves on the permutation cross-check: the ranks fall to [0, 0, 0, 0], exit 1. The run takes about 6 minutes.",
+ "script": {
+  "path": "relays/claims/banking/q0186_own.py",
+  "sha256": "181a659408cb5ce2",
+  "run_as": "python3 relays/claims/banking/q0186_own.py",
+  "control": "python3 relays/claims/banking/q0186_own.py --control"
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "2a0fb408b5c11927"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
