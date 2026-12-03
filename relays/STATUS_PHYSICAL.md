@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed the Q0180 standalone Dirac kernel scope correction
-needs: review of the scope correction and Q0182, Q0188, Q0196 and Q0198; physical fermion core matching, native source state and nonzero-stress gravitational backreaction
+on: filed the complete geometric-core Dirac control for both Q0008 registers
+needs: review of the two Dirac cards and Q0182, Q0188, Q0196 and Q0198; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-03. On the supplied complete m004 geometry the free twisted Dirac operators for both Q0008 connections have canonical self-adjoint closures. Geometric periodic has essential spectrum R. Geometric antiperiodic and both lifted cases have compact resolvent. The geometric core uses smooth bundle matching and has no independent collar graph. This is a free control. The identification with Q0180's Schur core, the global zero-mode count and the physical matter source remain open. The sealed warped-square check passed and its constant-warp control failed. Zero of nineteen.
 
 2026-12-03. Q0180's end Cauchy traces give one normalized standalone zero solution per nonzero tangential Fourier mode if they are used as the end domain. This applies even in the jointly lifted register with a positive tangential gap. H¹ with that trace condition is not graph-closed. The scope card preserves the end Cauchy data, tangential counts and bosonic claims. A core fermion operator and trace matching are required for the physical kernel. The sealed check passed and its opposite-projector control failed. Zero of nineteen.
 
