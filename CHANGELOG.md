@@ -1,5 +1,17 @@
 # Changelog
 
+## S306p A WARNING BEFORE THE REVIEW GATE REFUSES (P-885; main's M132) (2026-12-03)
+
+- **`scripts/gates/gates.py`:** from `REVIEW_WARN = REVIEW_OPEN - 4` merges since the last anchor, while no review is
+  open, the gate runner prints one line after the gates' own, a warning and never a failure: "review due in N landings:
+  open it now (python3 -B scripts/review/open_review.py ...)", where N is the landings left before REVIEW_OPEN. It comes
+  from the runner's advisory list (`ADVISORIES`, read by `advisory_lines`), so it shows at every push
+  (`scripts/gates/prepush.py` prints what `gates.py` prints) and in `gates.py`'s own run. An advisory that crashes is a
+  warning too. Nothing is printed below 30, when the anchor cannot be read, or once the next review is opened. The gate
+  `review-opened` still refuses at 34.
+- **Tests:** `tests/test_review_warning_m132.py`, five. All fail on main's head. Each of 8 changes to the new code fails
+  a test.
+
 ## S306p THREE SPLITS SETTLED (Q0133 REFUSED, Q0138 AND Q0164 RETURNED); M131 LANDED (P-885) (2026-12-03)
 
 - **queue/SETTLEMENTS.json:** Q0133 REFUSED; Q0138 RETURNED; Q0164 RETURNED (one half of its returning point does not

@@ -22029,3 +22029,11 @@ is mended, with a test that failed before.
 - **The builder's fixes from the last review all landed.**
 
 0 of 19.
+
+## 2026-12-03 — A warning before the review is due (S306p)
+
+**What happened.** Twice main opened a review only when the checks refused a push, after many small landings in one
+night. Now, four landings before that point, every push prints a one-line reminder that a review is due soon and how to
+open it. It is a reminder, not a refusal; the refusal comes where it always did.
+
+0 of 19.

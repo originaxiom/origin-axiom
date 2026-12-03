@@ -2993,6 +2993,49 @@ def gate_review_opened():
     return True, f"{n} merges since the last review; Review {num} is open"
 
 
+# ADDED 2026-12-03 (main's M132): a warning before the gate refuses. Reviews 96 and 97 were opened only at the gate's
+# refusal, at the 34th and the 38th landing since the anchor, in nights of many small landings; nothing warned before 34.
+# From REVIEW_WARN merges since the last anchor, while no review is open, the runner prints one line, a warning and never
+# a failure, at every push and in gates.py's own run. The threshold is read from REVIEW_OPEN, so the two cannot drift.
+REVIEW_WARN = REVIEW_OPEN - 4
+OPEN_REVIEW_COMMAND = "python3 -B scripts/review/open_review.py ..."
+
+
+def review_warning():
+    """the line that warns a review is due within REVIEW_OPEN - REVIEW_WARN landings, or None: below REVIEW_WARN, at or past
+    REVIEW_OPEN (the gate review-opened speaks there), with no anchor or one that does not resolve, or with the next review
+    already open in REVIEWS.md. OA_REVIEW_MERGES overrides the count, as the review gates read it"""
+    n, _due = review_status()
+    if os.environ.get("OA_REVIEW_MERGES"):
+        n = int(os.environ["OA_REVIEW_MERGES"])
+    elif review_anchor_unresolved():
+        return None
+    if n is None or not REVIEW_WARN <= n < REVIEW_OPEN:
+        return None
+    text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
+    if review_opened(text)[0] is not None:
+        return None
+    return "review due in %d landings: open it now (%s)" % (REVIEW_OPEN - n, OPEN_REVIEW_COMMAND)
+
+
+# The gate runner's advisory list (main's M132): each returns a line or None. The runner prints each line as a warning
+# after the gates, at every push (scripts/gates/prepush.py runs this file) and in this file's own run. Never a failure.
+ADVISORIES = (review_warning,)
+
+
+def advisory_lines():
+    """the advisory list's lines, in order; one that crashes says so, as a warning too"""
+    out = []
+    for fn in ADVISORIES:
+        try:
+            line = fn()
+        except Exception as exc:                  # advisory: it never fails the run
+            line = "%s did not run: %s" % (fn.__name__, exc)
+        if line:
+            out.append(line)
+    return out
+
+
 def gate_lock_own_modules():
     """main's M96 (P-885): no arc's lock imports, by bare name, a module of its own folder that another arc also defines.
     In the full suite such an import took the other arc's module: B1968's `import reach` ran B2003's reach, and every
@@ -4121,6 +4164,12 @@ def result_line(name, ok, detail):
     return f"  {'PASS' if ok else 'FAIL'}  {name}: {detail if not ok else 'ok'}"
 
 
+def warn_line(line):
+    """how the runner prints a line of the advisory list, after the gates' own lines: a warning, never a failure
+    (main's M132)"""
+    return "  WARN  " + line
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "review-due":
         n, due = review_status()
@@ -4136,6 +4185,8 @@ if __name__ == "__main__":
     for name, (ok, detail) in res.items():
         print(result_line(name, ok, detail))
         worst = max(worst, 0 if ok else 1)
+    for line in advisory_lines():                 # ADDED 2026-12-03 (main's M132): warnings, never a failure
+        print(warn_line(line))
     n, due = review_status()
     print(f"  review-due: {n} merges since last review "
           f"({'DUE — run the decadal review' if due else 'not due'})")
