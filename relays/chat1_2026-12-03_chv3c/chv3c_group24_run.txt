@@ -1,0 +1,7 @@
+run at commit 40718eef1
+the group of order 24 N^2 on (0,0,0)'s 3-dimensional layer, against S_4 on the 2-dimensional one
+   N=5: |G3| = 600, |G2| = 24, graph 600 -> S3,tau3 -> S2,tau2 is a homomorphism; kernel 25; |K| = 25 (N^2 = 25), closed True, normal True, abelian True, exponent 5; kernel = K: True; |G3/K| = 24, its element-order counts {1: 1, 2: 9, 3: 8, 4: 6}
+   N=7: |G3| = 1176, |G2| = 24, graph 1176 -> S3,tau3 -> S2,tau2 is a homomorphism; kernel 49; |K| = 49 (N^2 = 49), closed True, normal True, abelian True, exponent 7; kernel = K: True; |G3/K| = 24, its element-order counts {1: 1, 2: 9, 3: 8, 4: 6}
+   N=9: |G3| = 1944, |G2| = 24, graph 1944 -> S3,tau3 -> S2,tau2 is a homomorphism; kernel 81; |K| = 729 (N^2 = 81), closed False, normal True, abelian False, exponent 9; kernel = K: False; |G3/K| = 2, its element-order counts {1: 1, 2: 1, 4: 0}
+   N=11: |G3| = 2904, |G2| = 24, graph 2904 -> S3,tau3 -> S2,tau2 is a homomorphism; kernel 121; |K| = 121 (N^2 = 121), closed True, normal True, abelian True, exponent 11; kernel = K: True; |G3/K| = 24, its element-order counts {1: 1, 2: 9, 3: 8, 4: 6}
+   N=13: |G3| = 4056, |G2| = 24, graph 4056 -> S3,tau3 -> S2,tau2 is a homomorphism; kernel 169; |K| = 169 (N^2 = 169), closed True, normal True, abelian True, exponent 13; kernel = K: True; |G3/K| = 24, its element-order counts {1: 1, 2: 9, 3: 8, 4: 6}
