@@ -21926,3 +21926,14 @@ for this turned out to be unable to fail, so it was replaced by one that can, an
 The builder's fixes from the last review all landed.
 
 0 of 19.
+
+## 2026-12-03 — Listening 36: every prediction held (S306p)
+
+**What happened.** The law found at the special points held at the three larger sizes it predicted before the run.
+At the first size where every kind of special point meets, each did what the previous listening said it would:
+- the points of one kind stay near order, with slow chaos around them;
+- the others split into simpler pieces and carry the simplest chaotic map on one of them.
+
+The web seat identified the one group the cold readings could not name.
+
+0 of 19.

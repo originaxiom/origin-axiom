@@ -1,0 +1,156 @@
+{
+ "caption": "Pairs in SU(6)^2 moved a distance eps from each special value of the commutator z^k I, z = e(1/6) (100 per point), and the mean finite-time Lyapunov exponent of R o L over 3000 iterations. At the primitive values z^1 and z^5 (the chiral pair) it is about 0.18 eps, slow chaos. At z^2 and z^4 (an SU(3) Heisenberg pair tensored with a commuting SU(2) pair), at z^3 (a quaternion pair tensored with a commuting SU(3) pair) and at commuting pairs, it is near the cat map's 2 ln phi = 0.962. The dashed line is the threshold called regular below. Both axes are logarithmic.",
+ "kind": "line",
+ "owner": "docs/figures/listening-36",
+ "plate": "near-the-special-values-su6",
+ "reference_lines": [
+  {
+   "axis": "y",
+   "name": "threshold 0.02",
+   "named_in": "docs/figures/listening-36/EXPECTATIONS.md",
+   "value": 0.02
+  }
+ ],
+ "series": [
+  {
+   "name": "chiral z^1",
+   "points": [
+    [
+     0.03,
+     0.006189361895584968
+    ],
+    [
+     0.1,
+     0.01730132145679856
+    ],
+    [
+     0.2,
+     0.03470231007188743
+    ],
+    [
+     0.4,
+     0.07538204415065593
+    ]
+   ]
+  },
+  {
+   "name": "chiral z^5",
+   "points": [
+    [
+     0.03,
+     0.006152532187607817
+    ],
+    [
+     0.1,
+     0.017262688607955858
+    ],
+    [
+     0.2,
+     0.03436899272221652
+    ],
+    [
+     0.4,
+     0.07676418557378291
+    ]
+   ]
+  },
+  {
+   "name": "z^2 leaf",
+   "points": [
+    [
+     0.03,
+     0.9464639461675647
+    ],
+    [
+     0.1,
+     0.910153078419217
+    ],
+    [
+     0.2,
+     0.8526015427088803
+    ],
+    [
+     0.4,
+     0.7251023231971468
+    ]
+   ]
+  },
+  {
+   "name": "z^4 leaf",
+   "points": [
+    [
+     0.03,
+     0.9469591995965875
+    ],
+    [
+     0.1,
+     0.9097196611214495
+    ],
+    [
+     0.2,
+     0.8547510998191494
+    ],
+    [
+     0.4,
+     0.7352930245135848
+    ]
+   ]
+  },
+  {
+   "name": "z^3 leaf",
+   "points": [
+    [
+     0.03,
+     0.9532630545363241
+    ],
+    [
+     0.1,
+     0.930904441261026
+    ],
+    [
+     0.2,
+     0.8965316649000801
+    ],
+    [
+     0.4,
+     0.8247084772177495
+    ]
+   ]
+  },
+  {
+   "name": "commuting",
+   "points": [
+    [
+     0.03,
+     0.9574378130332386
+    ],
+    [
+     0.1,
+     0.946523862183088
+    ],
+    [
+     0.2,
+     0.9302722643154323
+    ],
+    [
+     0.4,
+     0.8945744636520878
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "c9ae3d22f8da2179c01c81199e1ec3d656eb1a0b",
+  "file": "docs/figures/listening-36/listen36_summary.json",
+  "sha256": "8df157ea496d0ed9ddd97dc398b864c0a7c430eac8e5ad94dd6060b4fbf6b248"
+ },
+ "title": "R o L on SU(6) characters: slow chaos at the chiral pair, the cat map at every other special value",
+ "x": {
+  "label": "eps, the pair's distance from the point",
+  "scale": "log"
+ },
+ "y": {
+  "label": "mean finite-time Lyapunov exponent",
+  "scale": "log"
+ }
+}

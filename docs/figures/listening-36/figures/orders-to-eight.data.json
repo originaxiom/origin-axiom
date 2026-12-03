@@ -1,0 +1,145 @@
+{
+ "caption": "At all 21 Heisenberg points of F_2's SU(n) characters read from n = 2 to 8 (the commutator a primitive n-th root of unity times I; several points coincide on the plate), the order of R o L's linear map on the tangent of the character variety, against the order of the cat map [[2, 1], [1, 1]] mod n, computed: 3, 4, 3, 10, 12, 8, 6. They agree at every point. n = 2 to 5 were predicted before Listening 35's run, and n = 6 to 8 before Listening 36's.",
+ "kind": "scatter",
+ "owner": "docs/figures/listening-36",
+ "plate": "orders-to-eight",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "order of the linear map",
+   "points": [
+    [
+     2.0,
+     3.0
+    ],
+    [
+     3.0,
+     4.0
+    ],
+    [
+     3.0,
+     4.0
+    ],
+    [
+     4.0,
+     3.0
+    ],
+    [
+     4.0,
+     3.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     6.0,
+     12.0
+    ],
+    [
+     6.0,
+     12.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     6.0
+    ],
+    [
+     8.0,
+     6.0
+    ],
+    [
+     8.0,
+     6.0
+    ],
+    [
+     8.0,
+     6.0
+    ]
+   ]
+  },
+  {
+   "name": "order of [[2,1],[1,1]] mod n",
+   "points": [
+    [
+     2.0,
+     3.0
+    ],
+    [
+     3.0,
+     4.0
+    ],
+    [
+     4.0,
+     3.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     6.0,
+     12.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     6.0
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "c9ae3d22f8da2179c01c81199e1ec3d656eb1a0b",
+  "file": "docs/figures/listening-36/listen36_summary.json",
+  "sha256": "8df157ea496d0ed9ddd97dc398b864c0a7c430eac8e5ad94dd6060b4fbf6b248"
+ },
+ "title": "R o L at the Heisenberg points of SU(n), n = 2 to 8: the order of its linear map",
+ "x": {
+  "label": "rank n of SU(n)",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "order",
+  "scale": "linear"
+ }
+}

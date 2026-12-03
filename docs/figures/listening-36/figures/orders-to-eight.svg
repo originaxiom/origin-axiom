@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 541" width="100%" role="img" aria-label="R o L at the Heisenberg points of SU(n), n = 2 to 8: the order of its linear map">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="541" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">R o L at the Heisenberg points of SU(n), n = 2 to 8: the order of its linear map</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">2</text>
+<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">4</text>
+<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">6</text>
+<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">8</text>
+<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">10</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">12</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">2</text>
+<line x1="282.67" x2="282.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="282.67" y="388" font-size="12" text-anchor="middle" class="m">4</text>
+<line x1="489.33" x2="489.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="489.33" y="388" font-size="12" text-anchor="middle" class="m">6</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">8</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">rank n of SU(n)</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">order</text>
+<circle cx="76.00" cy="337.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="179.33" cy="307.20" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="179.33" cy="307.20" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="337.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="337.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="124.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="124.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="124.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="124.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="64.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="185.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="185.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="185.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="185.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="185.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="185.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="246.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="246.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="246.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="246.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="76.00" cy="337.60" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="179.33" cy="307.20" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="337.60" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="124.80" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="64.00" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="185.60" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="246.40" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">order of the linear map</text>
+<rect x="302" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="320" y="50" font-size="13">order of [[2,1],[1,1]] mod n</text>
+<text x="76" y="430" font-size="12">At all 21 Heisenberg points of F_2's SU(n) characters read from n = 2 to 8 (the commutator a primitive</text>
+<text x="76" y="446" font-size="12">n-th root of unity times I; several points coincide on the plate), the order of R o L's linear map on</text>
+<text x="76" y="462" font-size="12">the tangent of the character variety, against the order of the cat map [[2, 1], [1, 1]] mod n, computed:</text>
+<text x="76" y="478" font-size="12">3, 4, 3, 10, 12, 8, 6. They agree at every point. n = 2 to 5 were predicted before Listening 35's run,</text>
+<text x="76" y="494" font-size="12">and n = 6 to 8 before Listening 36's.</text>
+<text x="76" y="510" font-size="10" class="m">docs/figures/listening-36; docs/figures/listening-36/listen36_summary.json</text>
+<text x="76" y="523" font-size="10" class="m">SHA-256 8df157ea496d0ed9ddd97dc398b864c0a7c430eac8e5ad94dd6060b4fbf6b248</text>
+<text x="76" y="536" font-size="10" class="m">commit c9ae3d22f8da. Nothing compared with data.</text>
+</svg>

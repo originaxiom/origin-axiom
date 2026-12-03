@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p LISTENING 36: THE ORDER LAW TO n = 8; AT SU(6) THE SPECIAL VALUES SORT BY PRIMITIVITY (H63-H65); CHAT1'S A129 (H62) (P-887) (2026-12-03)
+
+- **docs/figures/listening-36/:** the script, expectations (committed before the run), outputs, summary, RESULTS.md,
+  and two plates:
+  - orders-to-eight;
+  - near-the-special-values-su6.
+- **What it found:** every expectation held.
+- **docs/HEARD_LEDGER.md:** H62 (chat1's group of order 24 N^2); H63 to H65.
+- **docs/seats/chat1.md:** M117.
+
 ## S306p LISTENING 35: H9'S VOICE AT SU(4) AND SU(5) (H59-H61); M128 LANDED; THE FIFTH WALL READING; SM3 ANSWERED (P-885, P-887) (2026-12-03)
 
 - **docs/figures/listening-35/:** the script, expectations (committed before the run), post hoc 1 (committed before it
