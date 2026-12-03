@@ -18,3 +18,14 @@ VF2. For (ii) the edges are coloured by the move.
   between those leaves is to be looked for. If it fails while (i) holds, the graphs agree but the moves are relabelled.
 
 0 of 19.
+
+**Amended before any output (2026-12-03).** The first version used networkx's VF2 for both senses. It ran 30 minutes
+without printing a line, since VF2 can take exponentially long on large regular graphs, and was stopped. Before any
+result, the method was changed:
+- **Sense (ii):** checked directly. An orbit is a transitive action of the moves, so a move-preserving bijection is
+  forced once the image of one base point is chosen. Every image is tried, and the forced map is checked on every point
+  and move.
+- **Sense (i):** decided first by (ii) where (ii) holds. Otherwise VF2, only on orbits of at most 200 points; larger pairs
+  that fail (ii) are reported undecided for (i).
+
+The expectations are unchanged.
