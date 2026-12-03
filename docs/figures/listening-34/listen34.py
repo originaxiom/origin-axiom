@@ -194,11 +194,17 @@ def main():
            "threshold": THR}
     t0 = time.time()
     # P1
+    # clock and shift give [A, B] = w I, which is 0- in H9's convention; 0+ is its complex conjugate
+    # (labels fixed after the expectations' commit and before the run; the computation is unchanged)
+    out["P1"] = {}
     A, B, k = chiral_pair()
-    ev, order, resid, gap = derivative_at(A, B)
-    out["P1"] = {"commutator_scalar": [k.real, k.imag], "eigenvalues": sorted([[round(e.real, 9), round(e.imag, 9)]
-                 for e in ev]), "order": order, "conjugator_residual": resid, "conjugator_second_singular_value": gap}
-    print("P1", out["P1"], flush=True)
+    for name, (a, b) in (("0- ([A,B] = w I)", (A, B)), ("0+ ([A,B] = w^-1 I)", (np.conj(A), np.conj(B)))):
+        ev, order, resid, gap = derivative_at(a, b)
+        kk = np.trace(a @ b @ dag(a) @ dag(b)) / 3
+        out["P1"][name] = {"commutator_scalar": [kk.real, kk.imag], "eigenvalues": sorted([[round(e.real, 9),
+                           round(e.imag, 9)] for e in ev]), "order": order, "conjugator_residual": resid,
+                           "conjugator_second_singular_value": gap}
+        print("P1", name, out["P1"][name], flush=True)
     # C2: rank 1 against Listening 33's code
     rows = []
     for kappa in (-1.5, 0.0, 1.5):
@@ -224,7 +230,7 @@ def main():
     print("H done", NH, "max drift", float(drift.max()), round(time.time() - t0), "s", flush=True)
     # K: near each cusp
     A0c, B0c, _ = chiral_pair()
-    cusps = {"0+ (chiral)": (A0c, B0c), "0- (chiral)": (np.conj(A0c), np.conj(B0c))}
+    cusps = {"0- (chiral, [A,B] = w I)": (A0c, B0c), "0+ (chiral, [A,B] = w^-1 I)": (np.conj(A0c), np.conj(B0c))}
     rowsK = []
     for name in list(cusps) + ["abelian"]:
         for eps in (0.01, 0.03, 0.1, 0.2, 0.4, 0.8):
