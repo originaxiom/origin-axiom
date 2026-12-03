@@ -33,7 +33,7 @@
 <text x="76" y="446" font-size="12">reading says: it opens a wall, moves one, makes one firmer, or is silent. Lines not yet read are not</text>
 <text x="76" y="462" font-size="12">drawn.</text>
 <text x="76" y="478" font-size="10" class="m">docs/figures</text>
-<text x="76" y="491" font-size="10" class="m">ledger: docs/HEARD_LEDGER.md, SHA-256 25a4d5dc2b7710368c69ffbfaab4f46fc6261a76ba53d424bdcc009a3b9cf5a4, commit</text>
-<text x="76" y="504" font-size="10" class="m">6acb48554a22</text>
+<text x="76" y="491" font-size="10" class="m">ledger: docs/HEARD_LEDGER.md, SHA-256 1feef5b236eeb7113120a7f6f767fbca2a29a5f0a00e8e22a56b7c453e7e596c, commit</text>
+<text x="76" y="504" font-size="10" class="m">bbd2d23970ad</text>
 <text x="76" y="517" font-size="10" class="m">Nothing compared with data.</text>
 </svg>
