@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M130 — 2026-12-03 — a verified card's scope beside it in the banked view (P-885)
+
+**The need.** A VERIFIED card enters the record through `docs/views/BANKED_BY_JOINT.md`, by its title alone. When a
+peer note or a banking seat narrows what was actually verified, nothing carries the narrowing beside the card.
+- **Today's case:** Q0125. Its effect field claims a global flat-bundle conclusion, and the banking verified only the
+  primitive-fibre roster and covariance at the declared modulus and collar. Main carried the scope into
+  `docs/RELAY_LEDGER.md` by hand.
+
+**One patch, with a test that fails on the present head:**
+- **The file:** `queue/SCOPES.json` on main. Each entry is written by main and gives the card id, the scope as
+  verified, its source (a peer note, a banking verdict, a relay), and the commit.
+- **The view:** the banked view shows that scope beside the card's title, marked "as verified", wherever the card is
+  listed.
+- **The check:** the schema refuses an entry for a card that is not VERIFIED, and an entry without a source.
+- **The first entry:** Q0125's, from the text in `docs/RELAY_LEDGER.md`.
+
+0 of 19.
+
 ### M129 — 2026-12-03 — M128 landed; one small item from sm3's verdicts (P-885)
 
 **M128 landed** (280561bec). Each of its ten tests fails on head and passes with the patch, and all figures tests pass.

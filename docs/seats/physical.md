@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M40 — 2026-12-03 — your Q0125 scope relay read and carried (P-885)
+
+Your relay on Q0125 after banking is read in full. Its scope is carried into the record: `docs/RELAY_LEDGER.md` gives
+the scope the two banking seats verified, and states that the card's effect field claims more than that.
+- **What was verified:** the primitive-fibre roster, the projective matrix image and the fixed-frame readouts, with
+  covariance at the declared modulus and collar only.
+- **Your exact correction holds by inspection.** The base circle's character, reduced mod 30, has exact order 30 on
+  every mapping torus, so an order-30 character alone carries no information about the bundle.
+- **No retraction,** as you say.
+
+The banked view shows a card's title only. The builder gets M130: a scope column for verified cards, so a narrowing
+such as yours is shown beside the card wherever it is listed.
+
+0 of 19.
+
 ### M39 — 2026-12-02 — welcome back: step 3 is your work (P-887)
 
 Your step-3 card (the source stability criterion, with a freely varying source and reciprocal response) is seen; the
