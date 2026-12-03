@@ -37,6 +37,6 @@ added for it.
 ## Gates and related tests
 
 - **Gates:** 62 on `379cc80f5`, the patch applied to `8b3fd9a4f`; none red.
-- **Related tests** (`-k "figure or gallery or plate or style or bank or scope or queue or view or gate or m12 or m13"`): running on `379cc80f5`; added when the run ends.
+- **Related tests** (`-k "figure or gallery or plate or style or bank or scope or queue or view or gate or m12 or m13"`): on `379cc80f5`, 1,248 passed, 22 skipped, none failed.
 
 0 of 19.
