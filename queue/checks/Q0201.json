@@ -1,0 +1,125 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "complete",
+   "different",
+   "dirac",
+   "domains",
+   "essential",
+   "registers"
+  ],
+  "words_left_out": [
+   "spectra",
+   "unique"
+  ]
+ },
+ "producer_sweep": "A sweep of main, the queue, AGY and AGY-002 for Q0008 or m004 with compact resolvent and essential spectrum found no complete Dirac comparison for these two flat connections. Q0180 derives product Cauchy data. Q0177 separately discussed the hyperbolic collar. The October weave graded condensate proof uses the same general spectral method for a supplied mass system on a hyperbolic surface. This applies it to the verified flat registers on the complete knot exterior.",
+ "topic": {
+  "regex": "P\\-887|complete|different|dirac|domains|essential|registers",
+  "verdict": "VERDICT topic-sweep /P\\-887|complete|different|dirac|domains|essential|registers/: 266 of 1769 arcs on main match (NEGATIVE 32, OPEN 23, PROVED 210, RETRACTED 1); 99 register rows match (DONE 55, QUEUED 44)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1868",
+   "B1880",
+   "B1881",
+   "B1895",
+   "B1922",
+   "B1923",
+   "B1945",
+   "B1946",
+   "B1959",
+   "B1962",
+   "B1999",
+   "B3",
+   "B500",
+   "B869",
+   "B9",
+   "B955",
+   "B956",
+   "B959",
+   "B96",
+   "B960",
+   "B962",
+   "B963",
+   "B967",
+   "B968",
+   "B971",
+   "B975",
+   "B978",
+   "B982",
+   "B984",
+   "B986",
+   "B988",
+   "B99",
+   "B993",
+   "B994",
+   "B996",
+   "B997",
+   "B998",
+   "P-720",
+   "P-771",
+   "P-775",
+   "P-776",
+   "P-781",
+   "P-796",
+   "P-797",
+   "P-810",
+   "P-814",
+   "P-817",
+   "P-819",
+   "P-825",
+   "P-845",
+   "P-846",
+   "P-860",
+   "P-861",
+   "P-862",
+   "P-865",
+   "P-868",
+   "P-870",
+   "P-873",
+   "P-884"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "WHICH sl2? THE PRINCIPAL EMBEDDING WAS NEVER DERIVED. B1253 priced the generation count as a TYPING failure (h^1 = 3 matches but types as 2 chiral + 1 ABELIAN), and B1255 closed the other route perman",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "942787e103d5e246605c859fead0fdc5c8ab2757",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.7,
+  "output_sha256": "42d8dff9c4b09072",
+  "decisive": {
+   "lines": 3,
+   "sha256": "42d8dff9c4b09072"
+  },
+  "control_exit": 1
+ }
+}
