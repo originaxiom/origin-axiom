@@ -1,0 +1,33 @@
+{
+ "id": "Q0200",
+ "seat_code": "fam2-v1-unset-01",
+ "branch": "audit/physical-bridge-2026-09-05",
+ "commit": "8f6461e4c07de258900c13d8e4137e882aeb15ef",
+ "card_path": "relays/claims/CLAIM_2026-12-03_physical_end_cauchy_scope.md",
+ "title": "The standalone Q0180 Dirac end has infinitely many zero modes under its decaying Cauchy condition",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-03T14:42:16Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-03T14:42:16Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 3 decisive lines, hash 31d1a4a2753741e8; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-12-03T14:42:16Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "838b5cf2b0cd385da535dba6f46bcee57f903f19685936ef7784c530b2adbb7b"
+}

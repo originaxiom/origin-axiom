@@ -1,0 +1,27 @@
+{
+ "id": "Q0199",
+ "seat_code": "fam2-v1-unset-01",
+ "branch": "audit/physical-bridge-2026-09-05",
+ "commit": "ce7816991a44b000d958bbd5f73f01073f13cc4d",
+ "card_path": "relays/claims/CLAIM_2026-12-03_physical_complete_cusp_dirac.md",
+ "title": "On complete m004 the Q0008 flat registers give unique Dirac domains and different essential spectra",
+ "status": "RETURNED_AT_INTAKE",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-03T14:42:16Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-03T14:42:16Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the premises (D6): its premise Q0177 ended RETURNED; refile without it, or with its result as a stated import"
+  }
+ ],
+ "claim_sha256": "1ac1b4548b1f2dd626d7f61c75b913258d011113da00a7fb8336bec30664cf27"
+}

@@ -1,0 +1,122 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "cauchy",
+   "condition",
+   "decaying",
+   "dirac",
+   "infinitely",
+   "modes"
+  ],
+  "words_left_out": [
+   "standalone"
+  ]
+ },
+ "producer_sweep": "Q0180 derives the Cauchy boundary space and the tangential kernel. A sweep of the queue claims, main and physical relays for Calderon and Fredholm, infinite kernel, and the complementary sign found no application of the standalone infinite-kernel argument to Q0180. Q0198 concerns the finite tangential-zero trace factor.",
+ "topic": {
+  "regex": "P\\-887|cauchy|condition|decaying|dirac|infinitely|modes",
+  "verdict": "VERDICT topic-sweep /P\\-887|cauchy|condition|decaying|dirac|infinitely|modes/ (aliases: the cusp's unit): 270 of 1769 arcs on main match (NEGATIVE 37, OPEN 25, PROVED 208); 184 register rows match (DECLINED 1, DONE 104, LEAD 2, QUEUED 77)",
+  "matches": [
+   "B1724",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1951",
+   "B1952",
+   "B1959",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1999",
+   "B862",
+   "B922",
+   "B925",
+   "B926",
+   "B927",
+   "B93",
+   "B933",
+   "B940",
+   "B942",
+   "B943",
+   "B949",
+   "B950",
+   "B951",
+   "B958",
+   "B964",
+   "B965",
+   "B966",
+   "B975",
+   "B976",
+   "B978",
+   "B979",
+   "B989",
+   "B990",
+   "B991",
+   "P-720",
+   "P-776",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-850",
+   "P-851",
+   "P-854",
+   "P-862",
+   "P-863",
+   "P-865",
+   "P-866",
+   "P-868",
+   "P-872",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-876",
+   "P-879",
+   "P-882",
+   "P-883",
+   "P-884"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "W121'S INDEX LAW ON MAIN (P-255; given the seat's Leray reduction): rho_T(T)'s exponents are 1/8, 3/8, 7/8 (sum 11/8) and its conjugate's 1/8, 5/8, 7/8 (sum 13/8), none an integer, so the canonical ex",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "8f6461e4c07de258900c13d8e4137e882aeb15ef",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.6,
+  "output_sha256": "31d1a4a2753741e8",
+  "decisive": {
+   "lines": 3,
+   "sha256": "31d1a4a2753741e8"
+  },
+  "control_exit": 1
+ }
+}

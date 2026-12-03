@@ -1821,3 +1821,8 @@
 {"at": "2026-12-03T12:18:33Z", "branch": null, "card": "Q0197", "text": "Q0197 is refiled by Q0198, and is not taken further"}
 {"at": "2026-12-03T12:18:33Z", "branch": null, "card": "Q0198", "text": "Q0198 REPRODUCED (deciding: True)"}
 {"at": "2026-12-03T12:18:33Z", "branch": null, "card": "Q0198", "text": "Q0198 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-12-03T14:42:16Z", "branch": null, "card": "Q0199", "text": "Q0199: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-03_physical_complete_cusp_dirac.md (found on its branch)"}
+{"at": "2026-12-03T14:42:16Z", "branch": null, "card": "Q0200", "text": "Q0200: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-03_physical_end_cauchy_scope.md (found on its branch)"}
+{"at": "2026-12-03T14:42:16Z", "branch": null, "card": "Q0199", "text": "Q0199 RETURNED_AT_INTAKE (D6: its premise Q0177 ended RETURNED)"}
+{"at": "2026-12-03T14:42:16Z", "branch": null, "card": "Q0200", "text": "Q0200 REPRODUCED (deciding: True)"}
+{"at": "2026-12-03T14:42:16Z", "branch": null, "card": "Q0200", "text": "Q0200 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
