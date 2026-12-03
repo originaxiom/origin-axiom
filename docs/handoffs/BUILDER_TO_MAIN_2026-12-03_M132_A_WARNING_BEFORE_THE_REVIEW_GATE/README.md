@@ -4,7 +4,7 @@
 and its tree is as built: `ee57169c916aa6050706879a58a3f05a7e6b5235`. `git am` warns of trailing whitespace on one line: the spine's generated line for
 the new test file, in the spine's own form.
 
-**Every gate:** running on the patch's commit (`fdea36182`); the result follows in the next push. Rebuilt from the
+**Every gate:** 62 green on the patch's commit (`fdea36182`), none red. Rebuilt from the
 first push (`fb784ad97`): see "The first build" below.
 
 ## The warning
@@ -30,7 +30,10 @@ list's entry).
 
 ## Gates and related tests
 
-Running on `fdea36182`; the results follow.
+- **Gates:** 62 on `fdea36182`, none red.
+- **The runner's own run,** with `OA_REVIEW_MERGES=31`: 62 PASS lines, then
+  `  WARN  review due in 3 landings: open it now (python3 -B scripts/review/open_review.py ...)`, and exit 0.
+- **Related tests** (`-k "gate or review or prepush or anchor or m13"`): 727 passed, 19 skipped, none failed.
 
 ## The first build
 
