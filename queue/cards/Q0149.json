@@ -5,7 +5,7 @@
  "commit": "4d11ff4892bbc6170a933a4983687c7606ea0cda",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step2_frame_c_four_options_and_c01_bifurcation.md",
  "title": "Live Frame C second computation across all four declared options (28/28 A15 agreement, float64 cusp-underflow rejection, rational cusp limit, and Lyndon C01 measure bifurcation) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T23:46:15Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "94c2e9572ffb85ae1b4c98ebb09509c97d7d32dc6916633bf62dc9488dd108ec"

@@ -60,7 +60,8 @@
   },
   "fam3-v1-high-01": {
    "banked": {
-    "conditions": 9
+    "conditions": 9,
+    "supports": 1
    },
    "bear_on_a_joint_or_row": 21,
    "cards": 21,
@@ -90,7 +91,7 @@
   "fam3-v1-high-03": {
    "banked": {
     "conditions": 9,
-    "supports": 1
+    "supports": 2
    },
    "bear_on_a_joint_or_row": 32,
    "cards": 32,
@@ -107,7 +108,7 @@
    "adds": 5,
    "conditions": 45,
    "refutes": 1,
-   "supports": 6
+   "supports": 8
   },
   "cards": 130,
   "effects": {

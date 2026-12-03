@@ -166,11 +166,35 @@
  "banking": {
   "V1": {
    "ok": false,
-   "verdict": null,
+   "verdict": "RETURN",
    "reasons": [
-    "no verdict opened yet"
+    "the seat's own run: relays/sm3_bank/Q0016/check.py changes sys.path"
    ],
-   "rerun": null
+   "rerun": {
+    "status": "RETURNED_AT_INTAKE",
+    "reasons": [
+     "relays/sm3_bank/Q0016/check.py changes sys.path"
+    ],
+    "commit": "dfa1ff9407819880a15e9d9f94c89dab35275bcd",
+    "guard": null,
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": []
+   },
+   "key": [
+    "26cf6259d102c41519c327709912f6273d0f9288",
+    "a1e8d9a312094dac72a6ba9e5b126dcb97a3a586",
+    "5f60a01de459d79b544457d8fc0608005d9df872",
+    "2026-11-28T19:33:31Z",
+    "sandbox",
+    null
+   ]
   },
   "V2": {
    "ok": false,

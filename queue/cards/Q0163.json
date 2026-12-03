@@ -5,7 +5,7 @@
  "commit": "cdb9cecdb752eb0a9b0a4d7b98fe1918fd8c4d8d",
  "card_path": "relays/claims/CLAIM_2026-12-01_agy_c105_frame_c_four_options_second_computation.md",
  "title": "Clean-room extended-precision second computation of Frame C's four declared whole-surface options against B1940 BIG_RUN_VALUES_v2 (Roadmap Step 2, SM-C15) (C01, C04, C05, C06, P-845, P-850, P-853, P-887, S01) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T23:46:15Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "c26bf71736062b704ce11aa313b52c3ab038a9d69adf2a4f484e6e9ede73321c"

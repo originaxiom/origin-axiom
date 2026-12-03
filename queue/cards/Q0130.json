@@ -5,7 +5,7 @@
  "commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
  "card_path": "relays/claims/CLAIM_2026-11-30_a2_peer_sm_fc2_c23_and_c24_refiled.md",
  "title": "Refiled blind cross-family verification of SM-C23 (55-digit Frame C T, S, M joint covariance computed across 180 named cases) and SM-C24 (all 240 order-30 5-part pairs aligned, hierarchical, converged on 1/60 grid in the act line's 12 class",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-02T23:46:15Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "a209b6aa8c1d48dcf8fc116e23190b2193b97c0722c3355f7491f0fe7080f719"

@@ -207,19 +207,52 @@
  "banking": {
   "V1": {
    "ok": false,
-   "verdict": null,
+   "verdict": "RETURN",
    "reasons": [
-    "no verdict opened yet"
+    "the seat's own run: relays/sm3_bank/Q0118/check.py changes sys.path; the script imports what is not allowed: end_mine"
    ],
-   "rerun": null
+   "rerun": {
+    "status": "RETURNED_AT_INTAKE",
+    "reasons": [
+     "relays/sm3_bank/Q0118/check.py changes sys.path",
+     "the script imports what is not allowed: end_mine"
+    ],
+    "commit": "dfa1ff9407819880a15e9d9f94c89dab35275bcd",
+    "guard": null,
+    "versions": {
+     "python": "3.14.4",
+     "mpmath": "1.3.0",
+     "sympy": "1.14.0",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "python-flint": "0.9.0"
+    },
+    "pins_differ": []
+   },
+   "key": [
+    "9c73aae68750178ab0ec371e145bee4fd1785bc4",
+    "40a386936986c06ce8d6e93e1a47926c540104ff",
+    "bb6e25ff61988aae43279453e6400febf5317a24",
+    "2026-12-01T18:08:49Z",
+    "sandbox",
+    null
+   ]
   },
   "V2": {
    "ok": false,
-   "verdict": null,
+   "verdict": "RETURN",
    "reasons": [
-    "no verdict opened yet"
+    "the correction relays/claims/banking/CORRECTION_Q0118.json is refused: it was not sighted after the verdict it corrects"
    ],
-   "rerun": null
+   "rerun": null,
+   "key": [
+    "bc25d3bc25f48a2a69658e9c0c6130b6b1eac9d2",
+    "6fc267c7f20dd53083846b9077313ab3ab475165",
+    "c45dc2877fbc85720b00394fe67996303d45d529",
+    "2026-12-02T23:15:35Z",
+    "sandbox",
+    "6f04712f3c507e392919d5782c275b27af0ded99"
+   ]
   }
  }
 }
