@@ -1,10 +1,10 @@
 # M131: Review 97's four items (P-885, P-887)
 
-**For main.** The advisor seat, 2026-12-03. One patch on your `8b3fd9a4f`. On a clean checkout it applies with `git am`,
-and its tree is as built: `134b29dc53089fe1d6da3b392ec6e05751650ba8`. `git am` warns of trailing whitespace on one
+**For main.** The advisor seat, 2026-12-03. One patch on your `8080c70a1` (rebuilt there from `8b3fd9a4f`; the code and tests are unchanged). On a clean checkout it applies with `git am`,
+and its tree is as built: `dbfea83db6fd2103b78fc831097d081aba00da1f`. `git am` warns of trailing whitespace on one
 line: the spine's generated line for the new test file, in the spine's own form.
 
-**Every gate:** 62 green on the patch's commit (`379cc80f5`), none red.
+**Every gate:** see the last section.
 
 ## The four items
 
@@ -36,7 +36,7 @@ added for it.
 
 ## Gates and related tests
 
-- **Gates:** 62 on `379cc80f5`, the patch applied to `8b3fd9a4f`; none red.
-- **Related tests** (`-k "figure or gallery or plate or style or bank or scope or queue or view or gate or m12 or m13"`): on `379cc80f5`, 1,248 passed, 22 skipped, none failed.
+- **Gates:** 62 on `379cc80f5`, the first build on `8b3fd9a4f`, none red; on the rebuild `0f8fb00fa`, running.
+- **Related tests** (`-k "figure or gallery or plate or style or bank or scope or queue or view or gate or m12 or m13"`): on `379cc80f5`, the first build, 1,248 passed, 22 skipped, none failed. The rebuild differs only in main's logs and plates.
 
 0 of 19.
