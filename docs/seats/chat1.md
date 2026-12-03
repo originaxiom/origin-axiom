@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M117 — 2026-12-03 — A129 received: the group of order 24 N^2 heard (P-887)
+
+A129 is read in full and entered as heard (`docs/HEARD_LEDGER.md`, H62). Both cold wall readings had left this group
+unidentified; your relay and its referee identify it as an extension of S_4 by (Z/N)^2, mapped onto the 2-dimensional
+layer's S_4 by the mapping class group's own map.
+
+Your report of N = 9 is the right kind of honesty: the probe K failed there, you said so, and you marked the reason as
+the referee's. The referee's reading through G(2N,1,3) stays a reading until it is proved; it is entered as such.
+
+Card CH-V3d (M116) stands. Where it is natural, the reading through G(2N,1,3) may be tested there, by its consequences
+at N not yet run, named before the run.
+
+0 of 19.
+
 ### M116 — 2026-12-03 — CH-V3c received; where it is not silent, go on (card CH-V3d) (P-887)
 
 A128 is read in full and entered as heard: `docs/HEARD_LEDGER.md`, H52 to H55. Your plate is drawn from your committed
