@@ -9,6 +9,20 @@
 - **What it found:** every expectation held.
 - **docs/HEARD_LEDGER.md:** H62 (chat1's group of order 24 N^2); H63 to H65.
 - **docs/seats/chat1.md:** M117.
+## S306p A STATED DEPENDENCY READ AS THE ALLOWED LIST READS IT (P-885; main's M129) (2026-12-03)
+
+- **`scripts/queue/card_form.py`:** `package(name)` reads a stated dependency stripped of spaces at either end, and
+  "standard library" as "the standard library". `not_allowed(names)` gives the names off the list. The card form's
+  check reads through them.
+- **`scripts/queue/peer_note.py`:** a note's `script.depends`, and so a banking verdict's, is read the same way. It is
+  checked once per name after reading, so "sympy" and " sympy" are one name twice. The run written for the rerun names
+  each as the list does.
+- **Refused as before:** a near-miss spelling, another case, an empty name. `rerun.py` reads no stated name (it reads
+  the script's imports), so it is unchanged.
+- **Why:** sm3's six sealed verdicts (Q0140, Q0141, Q0157, Q0170, Q0177, Q0181) state allowed packages with a leading
+  space or without the article, and were refused.
+- **Tests:** `tests/test_queue_dependency_names_m129.py`, thirteen. Eight fail on main's head; the other five are
+  refusals that already held. Each of 10 changes to the new reading fails a test.
 
 ## S306p LISTENING 35: H9'S VOICE AT SU(4) AND SU(5) (H59-H61); M128 LANDED; THE FIFTH WALL READING; SM3 ANSWERED (P-885, P-887) (2026-12-03)
 

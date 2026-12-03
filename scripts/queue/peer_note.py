@@ -116,11 +116,14 @@ def form_problems(note, rec=None):
         bad.append("script is not {path, sha256 (16 hex), run_as, control} (and depends, if given)")
     # ADDED 2026-11-29 (main's M97 point 1): the packages the note states its script depends on, each an allowed one
     elif "depends" in s and (not isinstance(s["depends"], list) or not s["depends"]
-                             or not all(isinstance(x, str) for x in s["depends"]) or len(set(s["depends"])) != len(s["depends"])):
+                             or not all(isinstance(x, str) for x in s["depends"])
+                             or len({CF.package(x) for x in s["depends"]}) != len(s["depends"])):
         bad.append("script's depends is not a list of the packages it depends on, each named once")
-    elif "depends" in s and [x for x in s["depends"] if x not in CF.ALLOWED]:
+    # CHANGED 2026-12-03 (main's M129): each name read as the form reads it, stripped, "standard library" as "the
+    # standard library" (sm3's sealed verdicts Q0140, Q0141, Q0157, Q0170, Q0177, Q0181)
+    elif "depends" in s and CF.not_allowed(s["depends"]):
         bad.append("script depends on what is not allowed: %s (allowed: %s)" % (
-            ", ".join(x for x in s["depends"] if x not in CF.ALLOWED), ", ".join(CF.ALLOWED)))
+            ", ".join(CF.not_allowed(s["depends"])), ", ".join(CF.ALLOWED)))
     # ADDED 2026-11-29 (Review 90, M88): the script's fields are written into the card text the rerun reads, so each is one
     # line (a newline added a field), and its path a relative one inside the repository
     elif any(not isinstance(s[k], str) or not s[k].strip() or re.search(r"[\r\n]", s[k]) for k in ("path", "run_as", "control")):
@@ -220,7 +223,7 @@ def _as_card(note):
     s, d = note["script"], note["decisive"]
     # CHANGED 2026-11-29 (main's M97 point 1): the note's own stated dependencies, which the rerun does not read (it reads
     # the script's imports); the run as it stood said "the standard library" whatever the script imports
-    depends = " and ".join(s["depends"]) if s.get("depends") else "what the note does not state"
+    depends = " and ".join(CF.package(x) for x in s["depends"]) if s.get("depends") else "what the note does not state"
     return ("# CLAIM CARD — the peer's run\n\n"
             "- decisive script: %s, SHA-256 %s, depends on %s, run as %s, output SHA-256 %s\n"
             "- decisive lines: %d lines marked \"DECISIVE:\", SHA-256 %s\n- failing control: %s\n"

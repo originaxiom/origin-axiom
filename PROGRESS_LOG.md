@@ -21937,3 +21937,11 @@ At the first size where every kind of special point meets, each did what the pre
 The web seat identified the one group the cold readings could not name.
 
 0 of 19.
+
+## 2026-12-03 — Six sealed bank checks no longer refused over a space (S306p)
+
+**What happened.** A checking seat wrote the names of the software its checks use with a stray space, or without
+"the" before "standard library". The form refused them, though every name was allowed. The form now reads such a name
+as meant and still refuses any name not on the list, so the six checks can be opened as they stand.
+
+0 of 19.

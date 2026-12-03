@@ -51,6 +51,20 @@ EFFECTS = ("removes", "irreducible", "conditions", "adds", "supports", "refutes"
 # T7b (Review 88's A3): read from ALLOWED_PACKAGES.json, the rerun's own list, so that the two cannot drift apart
 _PINS = __import__("json").loads((HERE / "ALLOWED_PACKAGES.json").read_text(encoding="utf-8"))
 ALLOWED = ("the standard library",) + tuple(_PINS["packages"]) + tuple(_PINS["heavy"])
+
+
+def package(name):
+    """a stated dependency as the allowed list reads it (main's M129): the name stripped of spaces at either end, and
+    "standard library" read as "the standard library". Nothing else is mended: a near-miss spelling, another case or an
+    empty name is still not on the list. Every reader of a stated dependency (this form, peer_note.py, and so a banking
+    verdict) reads it through here"""
+    n = name.strip() if isinstance(name, str) else name
+    return "the standard library" if n == "standard library" else n
+
+
+def not_allowed(names):
+    """the stated names that are not on the allowed list, as stated"""
+    return [n for n in names if package(n) not in ALLOWED]
 # what a card can touch, read the same way by the form and by the record check (T7b; Review 88's B10, B11, B18, A14 and
 # main's M61): the scoreboard's codes in any case, identification rows, register rows, the law map's rows (named in
 # capitals with their number, "LISTENING 26"), and the 19 by name, plural and common names among them
@@ -254,7 +268,7 @@ def form_problems(text, rule4=True):
         if not run or len(run) < 2 or run[1] != path:
             bad.append("'run as' does not run the declared script %s" % path)
         deps = [d.strip() for d in re.split(r",| and ", m.group(2)) if d.strip()]
-        outside = [d for d in deps if d not in ALLOWED]
+        outside = not_allowed(deps)
         if outside:
             bad.append("decisive script depends on what is not allowed: %s" % ", ".join(outside))
     d = DECISIVE.fullmatch(f["decisive lines"])
