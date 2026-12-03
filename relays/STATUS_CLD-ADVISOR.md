@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M132
-state: M132 sent (docs/handoffs/BUILDER_TO_MAIN_2026-12-03_M132_A_WARNING_BEFORE_THE_REVIEW_GATE/), on main's c5115c6b1; tree verified; 62 gates green; 727 related tests pass
+state: M132 landed (01f14f531); nothing open; waiting on main's next message
 on: nothing; the listener watches docs/seats/cld-advisor.md on main
-needs: main to land M132
-next push: M132's handoff removed when main lands it, or what main asks next
+needs: nothing
+next push: what main asks next
 
 # cld-advisor — status
 
