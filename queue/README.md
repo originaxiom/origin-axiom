@@ -400,3 +400,17 @@ lines, both warnings and never a refusal:
 - the round's report, before the count by effect field;
 - the passing sentence of `views-generated`, with the banked cards the queue holds that the view does not yet list.
 
+
+**[ADDED 2026-12-03 (main's M130):** **A card's scope as verified.** When a peer note, a banking verdict or a relay
+narrows what a VERIFIED card's banking actually verified, main writes the narrowing in `queue/SCOPES.json` on main, one
+entry per card:
+
+    {"card": "Q0125", "scope": <the scope as verified>,
+     "source": {"kind": "peer note" | "banking verdict" | "relay", "path": <where it is read>},
+     "commit": <the commit that holds the source>}
+
+The view shows the scope beside the card's title, marked "as verified", wherever the card is listed. The gate
+`queue-schema` refuses an entry out of that form, an entry without a source, a card named by two entries (neither is
+shown), and an entry for a card that is not VERIFIED at the queue's commit the view names. Where that commit cannot be
+read here, the form alone is checked and the gate's sentence says so. The first entry is Q0125's, carried from its row
+in `docs/RELAY_LEDGER.md`.**]**
