@@ -1815,3 +1815,5 @@
 {"at": "2026-12-03T06:10:44Z", "branch": null, "card": "Q0133", "text": "Q0133 REFUSED (settled by main in queue/SETTLEMENTS.json at 520b7511d)"}
 {"at": "2026-12-03T06:10:44Z", "branch": null, "card": "Q0138", "text": "Q0138 RETURNED (settled by main in queue/SETTLEMENTS.json at 520b7511d)"}
 {"at": "2026-12-03T06:10:44Z", "branch": null, "card": "Q0164", "text": "Q0164 RETURNED (settled by main in queue/SETTLEMENTS.json at 520b7511d)"}
+{"at": "2026-12-03T11:51:16Z", "branch": null, "card": "Q0197", "text": "Q0197: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-03_physical_equivariant_zero_domain.md (found on its branch)"}
+{"at": "2026-12-03T11:51:16Z", "branch": null, "card": "Q0197", "text": "Q0197 RETURNED_AT_INTAKE (form)"}

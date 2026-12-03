@@ -1,0 +1,27 @@
+{
+ "id": "Q0197",
+ "seat_code": "fam2-v1-unset-01",
+ "branch": "audit/physical-bridge-2026-09-05",
+ "commit": "947817bd4f4895316ce02e2efc48bd49946f509a",
+ "card_path": "relays/claims/CLAIM_2026-12-03_physical_equivariant_zero_domain.md",
+ "title": "Full residual gauge covariance narrows the geometric zero-mode domain from U(8) to U(4)",
+ "status": "RETURNED_AT_INTAKE",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-03T11:51:16Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-03T11:51:16Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the form: decisive script depends on what is not allowed: the Python standard library"
+  }
+ ],
+ "claim_sha256": "03761dd23d666cdb502b756c3eddf89c51e313a6043af5cd98712c8f5597447d"
+}
