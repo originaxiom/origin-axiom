@@ -1,0 +1,26 @@
+{
+ "card": "Q0140",
+ "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "Not decidable as filed in one part: part (4), the F_25 cusp reflection on the six H_1 = Z survivors. The card defines Frobenius and tau -> -Frob(tau) but neither the \"F_25 parabolic cusp spectrum\" nor its tau, and the two taus of its sibling cards disagree here: with L - s_l I = tau (M - s_m I) (Q0138's Fricke definition) the reflection is preserved on m004 and s136; with L = s_l [[1, tau], [0, 1]] against M = s_m [[1, 1], [0, 1]] (Q0139's gauge) on m004 and m266, the card's figure. The card is one bundle, so it is returned whole. Everything else agrees with my own code (mpmath, sympy, python-flint, from the census file with its SHA-256 checked; my own corner-flow convention for the peripheral arrays, the card's sgn(v, u_0, u_1, u_2) not being needed for invariants): all twelve shape fields certified exactly in Q[X]/(P); degrees m004 2 (X^2 - X + 1, no real root, unit shapes), m266 15, s136 13, s447 14, s560 14, s850 10, s754 27, and m247 5, s070 15, s099 14, s820 8, so m004 is the only arithmetic survivor; tau_FD of m004 2 sqrt(3) i and of m003 1/2 + i sqrt(3)/2 on the boundary to below 1e-100, the ten others' gaps from 0.0170 to 0.188, all > 1/100; (h^0, h^1, h^1_par) = (0, 1, 0) on every Aut(2T)-orbit of the eleven two-generator manifolds, unchanged under 10 unimodular basis changes of my own (the card's 10 are not written); peripheral image orders [6, 3] on s447 and s850, [6, 6] on m004, m266, s136, s560. The control flips one edge equation's sign before the exact certification; nothing certifies and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0140/check.py",
+  "sha256": "10b83c6cdf2ac6f3",
+  "run_as": "python3 relays/sm3_bank/Q0140/check.py",
+  "control": "python3 relays/sm3_bank/Q0140/check.py --control",
+  "depends": [
+   "mpmath",
+   " sympy",
+   " python-flint"
+  ]
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "403fc05f2ad112bf"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

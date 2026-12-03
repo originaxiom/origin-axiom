@@ -1,0 +1,25 @@
+{
+ "card": "Q0170",
+ "card_commit": "8934ed20f086265e86b3969d4b24821aa19bc28d",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "Every decisive statement agrees with my own code (standard library, sympy, mpmath at 100 digits, from the card's definitions): K_bdry = [[-1, -6], [0, -1]] on all four lifts with traces (3 e_1, 3 e_2, 3 e_1 e_2); Phi equivariant under L and R, and theta_L, theta_R confirmed on the theta functions themselves at points of my own; the mixed triples permuted as S_3; 70 positive, 210 mixed, 280 solutions in the box, all divisible by 3 and all descending by Vieta moves to the four base triples; the tie identity and P(b) as the Vieta quadratic at b; the spin sum zero and the triple product exact through p^60, det J_Theta = 2 u^2 theta_00(u^3) prod (1 - u^6n)^8 through u^180, in integers; at omega the equal moduli, 432, Chowla-Selberg, mu_L^2 - mu_L + 1 = 0, E_2 = 2 sqrt 3 / pi and E_2_hat = 0, 16, the y^1 coefficient 2 pi zeta(3) / 45, all to below 1e-90; the brackets [145898, 145899], [4333, 4334], [33, 34], [481251, 481252], [412668, 412669]. The card's step P(b) <= 0 follows from a <= b: P(b) <= 3 b^2 (1 - a). The control drops E_2_hat's connection term and flips the spin sum's sign; both fail and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0170/check.py",
+  "sha256": "68be00ee52682389",
+  "run_as": "python3 relays/sm3_bank/Q0170/check.py",
+  "control": "python3 relays/sm3_bank/Q0170/check.py --control",
+  "depends": [
+   "sympy",
+   " mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "f8be97f5631f51e9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

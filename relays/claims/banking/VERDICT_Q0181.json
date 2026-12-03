@@ -1,0 +1,24 @@
+{
+ "card": "Q0181",
+ "card_commit": "40ec7a2e4b60fb522ead51424f20a743249d47b3",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "Not decidable as filed: the verdict \"0 of 13 principles select a unique finite height\" rests on every module, and several are given by reference or left undefined (K4): M3a runs on \"B1813's s-family\" with G_{s, r} but fixes neither r for the Farey branch (on which the eigenvalues 2.0, 1.365112277, 1.0 depend) nor the discretization; M4a's L_2 = pi - 2 pi Im(B/w), L_max and A_max = min|c_0| use B, w, c_0 from a Frobenius connection the card does not write out, so its benchmarks cannot be rebuilt; M3c does not say along which locus the peaks y*(m) are taken; M4b's six heights follow no stated rule; M6 tests \"B1945's asymptotic power laws\", by reference. What the card fixes agrees with my own code (standard library integers): M = L R of order 60 in PSL(2, Z/30); 288 cusps of X(30) in four 12-orbits and four 60-orbits, none fixed by M and 48 by each of M^12, M^24, M^36, M^48; tr(M^k) mod 5 in {2, 3}; no elliptic lift of any M^k on Y(N) for N = 5, 6, 10, 15, 30, with trace hits only on Y(6) at k = 2, 3, 4; 2 046 positive words of length <= 10, 20 parabolic, 2 026 hyperbolic, 0 elliptic; 13 class-number-one discriminants in [-200, -3] with heights 0.866025 to 6.383573; 8 Fricke heights sqrt(N); apex heights 1.118034 (n = 1) to 6.928203 (n = 12). The control replaces M by S, which is elliptic, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0181/check.py",
+  "sha256": "c96bedc9f591a9cb",
+  "run_as": "python3 relays/sm3_bank/Q0181/check.py",
+  "control": "python3 relays/sm3_bank/Q0181/check.py --control",
+  "depends": [
+   "standard library"
+  ]
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "3af4d45acab9344c"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

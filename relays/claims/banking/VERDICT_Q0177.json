@@ -1,0 +1,25 @@
+{
+ "card": "Q0177",
+ "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "Not decidable as filed in one part: the O_27 Schur-complement statement. \"Normalized O_27\" with its 72 vertices is not defined (x^2 + y^2 + z^2 - 3xyz == 0 mod 9 has 99 solutions, so the normalization matters), and W_6(B_j), on which L_j = 8 I_72 - W_6(B_j), every Schur complement S_{Fix(C)}(B_j) and W_tri rest, is never defined; nor is the \"model collar spectral zero-mode jump 8 -> 4 -> 0 across k = 0, 1, 2\". The card is one bundle, so it is returned whole. The rest agrees with my own code (sympy; numpy with my F_25 code; census SHA-256 checked): the collar is torsion-free with the card's omega, Gamma_u = 0, Gamma_a = -(1/2) exp(-u) sigma_a sigma_3, D_cusp as written and exp(-u) D_cusp exp(u) = D_flat, the mode equation's exponents +-2 pi |k| exp(u) with one L^2 branch; w_reps, weil_weights and planes exactly as printed; four hits on each root with d_0 = 8 on register 1 and 0 on register 2, so [8] -> [0] on m004 and s447 (20 D_5 surjections each) and [8] on m015 (none), with m_hom read as m^a l^c, a chi(m) + c chi(l) = 1, |a| + |c| least; the Hom into C^0 is 0. The control drops the reflection shift on register 2, which then keeps 8, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0177/check.py",
+  "sha256": "cfd494cb217041fa",
+  "run_as": "python3 relays/sm3_bank/Q0177/check.py",
+  "control": "python3 relays/sm3_bank/Q0177/check.py --control",
+  "depends": [
+   "sympy",
+   " numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 2,
+  "sha256": "490aa3c20440660e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

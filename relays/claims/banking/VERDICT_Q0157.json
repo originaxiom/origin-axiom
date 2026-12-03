@@ -1,0 +1,27 @@
+{
+ "card": "Q0157",
+ "card_commit": "787d3f29894ee224c230e59418cdad0d65566774",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "Not decidable as filed in one part: tilde_G_3 (order 432) and hat_G_3 (order 3 456), the \"mod-27 metaplectic-spin lifts\" counted 0/0/54 and 1 296, are named by order only; the card defines neither group nor what a lift is. The card is one bundle, so it is returned whole. Everything else I computed agrees with my own code (sympy, mpmath, python-flint, from the census file with its SHA-256 checked): Delta m004 t^2 - 3t + 1, m015 2t^2 - 3t + 2, s447 (t^2 - t + 1)(t^16 - t^13 + t^10 - t^8 + t^6 - t^3 + 1), Mahler 2.6180339887499, 2.0, 1.4472588197353; covers [5, 16, 45, 121, 320, 841], [7, 25, 63, 121, 175, 169], [15, 16, 15, 121, 0, 1]; b = 1 on all three; m004 fibred g = 1 and s447 fibred g = 9, each with the abelianised monodromy's characteristic polynomial equal to Delta; m015 not fibred (LC 2, occurrences (2, 2)); D/BD (0/0, 20/40, 0/0), (0/0, 0/0, 42/84), (6/12, 20/40, 0/0); 2T classes (2, 0, 2), 2O (0, 0, 3), 2I (0, 2, 2) over |Aut| = 24, 48, 120; Ad(2T) m004 [(0,1,0,6), (0,1,0,6)], s447 [(0,1,0,6), (0,1,0,3)]; four Fricke hits on each with the sign of rho(lambda_0) = -1 on all twelve (my reading of s(lambda_0)); shape fields of degree 2, 3, 14 with r_1 = 0, 1, 2, certified exactly; volumes 2.02988321282, 2.82812208833, 4.76570899853; m004 on the mirror boundary, gaps 0.0098 (m015) and 0.0579 (s447). Not computed: H_per of m015's BD_7 surjections. The control drops the Fox shift on inverse letters; Delta then differs from the monodromy's polynomial and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0157/check.py",
+  "sha256": "da8bb9de5320181b",
+  "run_as": "python3 relays/sm3_bank/Q0157/check.py",
+  "control": "python3 relays/sm3_bank/Q0157/check.py --control",
+  "depends": [
+   "sympy",
+   " mpmath",
+   " python-flint",
+   " numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "331f5063389ac138"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
