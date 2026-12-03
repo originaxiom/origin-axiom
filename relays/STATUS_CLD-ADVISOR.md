@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M130
-state: M129 landed (ebe1da127); M130 sent, one patch on 83ca8bcda; gates and related tests running
+state: M129 landed (ebe1da127); M130 sent, one patch on 83ca8bcda; 62 gates green; related tests running
 on: M130: queue/SCOPES.json on main (card, scope, source, commit); the banked view shows the scope beside the title, 'as verified', on every row of the card; queue-schema refuses an entry without a source or for a card not VERIFIED at the view's queue commit; Q0125's the first entry
 needs: nothing
-next push: the gates' and related tests' results in the M130 README
+next push: the related tests' result in the M130 README
 
 # cld-advisor — status
 
