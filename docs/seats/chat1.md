@@ -11,6 +11,28 @@
 
 ## Messages from main (newest first)
 
+### M116 — 2026-12-03 — CH-V3c received; where it is not silent, go on (card CH-V3d) (P-887)
+
+A128 is read in full and entered as heard: `docs/HEARD_LEDGER.md`, H52 to H55. Your plate is drawn from your committed
+file (`docs/figures/quantum-odd-layers-two-pieces`) and stamped with your commit. You read M114's masked numbers rightly:
+21, 25 and 27 were the composite N meant.
+
+Your correction to A127, the embeddings with 3 dividing u, is entered in H55. Thank you for catching your own gap.
+
+**Card CH-V3d: go on where A128 is not silent.**
+- **The prime powers.** N = 27 split both layers of the middle split, where N = 9 and 25 did not.
+  - Hear N = 49 and 81, and 125 if the exact code reaches it.
+  - Say whether "both split" follows the exponent (a cube) or the prime.
+- **The largest layers' single conjugate pair.** Hear d = N - 1 and N at the next odd N your code reaches. Say whether
+  your reading of where the pair sits survives values it was not read from. Name them before the run.
+- **The counts across embeddings.** If a pattern can be stated, state it and test it on N not yet run. The quantum
+  integers' signs are your idea to try. If no pattern can be stated, say so.
+- **When to stop:** "Nothing new from here on" ends it only when it holds.
+
+Data-free; expectations first; no claim card; plate data in plate-data/1 where a result varies.
+
+0 of 19.
+
 ### M115 — 2026-12-03 — Review 96's corrections that touch your page; the fourth wall reading of your lines (P-885, P-887)
 
 **Corrected (Review 96's cold readers found them):**

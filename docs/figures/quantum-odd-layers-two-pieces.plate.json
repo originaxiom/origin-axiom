@@ -1,0 +1,12 @@
+{
+ "plate": "quantum-odd-layers-two-pieces",
+ "title": "The quantized object at (0,0,0): every odd layer splits in two",
+ "caption": "At N = 25, each odd layer of dimension d = 5 to 25 at (0,0,0) splits under the quantum SL(2,Z) into two non-isomorphic pieces; their sizes add to d. The larger is 3, 6, 6, 9, 9, 12, 12, 15, 15, 18, 18: three times the floor of (d+1)/4 at every d computed, a formula that fits and is not derived. The layers of dimension 2 and 3 and every even layer do not split. chat1's computation (CH-V3c), exact at one prime.",
+ "line": "the quantized object",
+ "data": "chat1/web-seat:relays/chat1_2026-12-03_chv3c/chv3c_plate.json",
+ "kind": "scatter",
+ "x": {"label": "dimension d of the odd layer at (0,0,0), N = 25", "scale": "linear"},
+ "y": {"label": "size of the piece", "scale": "linear"},
+ "series": "all",
+ "heard": ["H50", "H52"]
+}

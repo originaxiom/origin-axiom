@@ -117,6 +117,25 @@
    "title": "R o L on the SU(2) leaves: the share of orbits that separate"
   },
   {
+   "data": "docs/figures/quantum-odd-layers-two-pieces.data.json",
+   "heard": [
+    "H50",
+    "H52"
+   ],
+   "line": "the quantized object",
+   "owner": "relays/chat1_2026-12-03_chv3c on chat1/web-seat",
+   "plate": "quantum-odd-layers-two-pieces",
+   "source": {
+    "branch": "chat1/web-seat",
+    "commit": "b244c8fc68c70c229de68f82cb18d128ea4249dd",
+    "file": "relays/chat1_2026-12-03_chv3c/chv3c_plate.json",
+    "sha256": "8d6e68a9c0c0264920b3cef54dc82c3741c252eecb6cb3d7762e60a5fdac7aa5"
+   },
+   "spec": "docs/figures/quantum-odd-layers-two-pieces.plate.json",
+   "svg": "docs/figures/quantum-odd-layers-two-pieces.svg",
+   "title": "The quantized object at (0,0,0): every odd layer splits in two"
+  },
+  {
    "data": "docs/figures/weave-frontier-gap.data.json",
    "heard": [
     "H36"

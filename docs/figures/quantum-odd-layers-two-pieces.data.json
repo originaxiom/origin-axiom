@@ -1,0 +1,122 @@
+{
+ "caption": "At N = 25, each odd layer of dimension d = 5 to 25 at (0,0,0) splits under the quantum SL(2,Z) into two non-isomorphic pieces; their sizes add to d. The larger is 3, 6, 6, 9, 9, 12, 12, 15, 15, 18, 18: three times the floor of (d+1)/4 at every d computed, a formula that fits and is not derived. The layers of dimension 2 and 3 and every even layer do not split. chat1's computation (CH-V3c), exact at one prime.",
+ "kind": "scatter",
+ "owner": "relays/chat1_2026-12-03_chv3c on chat1/web-seat",
+ "plate": "quantum-odd-layers-two-pieces",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "larger piece",
+   "points": [
+    [
+     5.0,
+     3.0
+    ],
+    [
+     7.0,
+     6.0
+    ],
+    [
+     9.0,
+     6.0
+    ],
+    [
+     11.0,
+     9.0
+    ],
+    [
+     13.0,
+     9.0
+    ],
+    [
+     15.0,
+     12.0
+    ],
+    [
+     17.0,
+     12.0
+    ],
+    [
+     19.0,
+     15.0
+    ],
+    [
+     21.0,
+     15.0
+    ],
+    [
+     23.0,
+     18.0
+    ],
+    [
+     25.0,
+     18.0
+    ]
+   ]
+  },
+  {
+   "name": "smaller piece",
+   "points": [
+    [
+     5.0,
+     2.0
+    ],
+    [
+     7.0,
+     1.0
+    ],
+    [
+     9.0,
+     3.0
+    ],
+    [
+     11.0,
+     2.0
+    ],
+    [
+     13.0,
+     4.0
+    ],
+    [
+     15.0,
+     3.0
+    ],
+    [
+     17.0,
+     5.0
+    ],
+    [
+     19.0,
+     4.0
+    ],
+    [
+     21.0,
+     6.0
+    ],
+    [
+     23.0,
+     5.0
+    ],
+    [
+     25.0,
+     7.0
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "branch": "chat1/web-seat",
+  "commit": "b244c8fc68c70c229de68f82cb18d128ea4249dd",
+  "file": "relays/chat1_2026-12-03_chv3c/chv3c_plate.json",
+  "sha256": "8d6e68a9c0c0264920b3cef54dc82c3741c252eecb6cb3d7762e60a5fdac7aa5"
+ },
+ "title": "The quantized object at (0,0,0): every odd layer splits in two",
+ "x": {
+  "label": "dimension d of the odd layer at (0,0,0), N = 25",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "size of the piece",
+  "scale": "linear"
+ }
+}
