@@ -4,7 +4,7 @@
 and its tree is as built: `134b29dc53089fe1d6da3b392ec6e05751650ba8`. `git am` warns of trailing whitespace on one
 line: the spine's generated line for the new test file, in the spine's own form.
 
-**Every gate:** see the last section.
+**Every gate:** 62 green on the patch's commit (`379cc80f5`), none red.
 
 ## The four items
 
@@ -36,6 +36,7 @@ added for it.
 
 ## Gates and related tests
 
-(Filled in when the runs end.)
+- **Gates:** 62 on `379cc80f5`, the patch applied to `8b3fd9a4f`; none red.
+- **Related tests** (`-k "figure or gallery or plate or style or bank or scope or queue or view or gate or m12 or m13"`): running on `379cc80f5`; added when the run ends.
 
 0 of 19.

@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M131
-state: M130 landed (70f8eae73); M131 sent, one patch on 8b3fd9a4f; gates and related tests running
+state: M130 landed (70f8eae73); M131 sent, one patch on 8b3fd9a4f; 62 gates green; related tests running
 on: M131: Review 97's four items: gallery manifest entries refused not a traceback (R97-1); distinct line anchors (R97-2); fmt's docstring at both ends (R97-3); a hidden card's scope shown on its refile's row, named (R97-4)
 needs: nothing
-next push: the gates' and related tests' results in the M131 README
+next push: the related tests' result in the M131 README
 
 # cld-advisor — status
 
