@@ -1,0 +1,121 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "hyperbolic",
+   "impedance",
+   "maxwell",
+   "smaller",
+   "source",
+   "supplies"
+  ],
+  "words_left_out": [
+   "weighted"
+  ]
+ },
+ "producer_sweep": "Q0180 supplies the product-cylinder comparison. This card independently derives the static electric operator, its impedance and its distributed source pairing on the declared hyperbolic metric. The prior filing named a separate hyperbolic spinor package. Neither its operator nor its spectral and handedness statements enter the refile's Maxwell proof. The earlier card and its returned intake are preserved.",
+ "topic": {
+  "regex": "P\\-887|hyperbolic|impedance|maxwell|smaller|source|supplies",
+  "verdict": "VERDICT topic-sweep /P\\-887|hyperbolic|impedance|maxwell|smaller|source|supplies/: 229 of 1768 arcs on main match (NEGATIVE 32, OPEN 23, PROVED 172, RETRACTED 2); 120 register rows match (DECLINED 3, DONE 54, QUEUED 63)",
+  "matches": [
+   "B1724",
+   "B1839",
+   "B1868",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1951",
+   "B1952",
+   "B1959",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B884",
+   "B909",
+   "B945",
+   "B949",
+   "B950",
+   "B955",
+   "B956",
+   "B958",
+   "B961",
+   "B962",
+   "B963",
+   "B964",
+   "B965",
+   "B967",
+   "B968",
+   "B969",
+   "B978",
+   "B981",
+   "B982",
+   "B987",
+   "B990",
+   "B993",
+   "P-720",
+   "P-776",
+   "P-810",
+   "P-812",
+   "P-823",
+   "P-824",
+   "P-844",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-849",
+   "P-851",
+   "P-863",
+   "P-865",
+   "P-866",
+   "P-868",
+   "P-871",
+   "P-872",
+   "P-875",
+   "P-876",
+   "P-879",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "C5 CLOSED NEGATIVE (harvest of the audit seat's B8115 reading + the banking seat's independent source verification, arXiv:1905.13610: coefficients Z/nZ finite cyclic, compact-support cohomology for re",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "9744e9beb09a42e36defc1398ddf42adcb6bf86b",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.4,
+  "output_sha256": "03f7d31cd57d9ef5",
+  "decisive": {
+   "lines": 2,
+   "sha256": "03f7d31cd57d9ef5"
+  },
+  "control_exit": 1
+ }
+}

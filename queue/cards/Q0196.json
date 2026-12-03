@@ -1,0 +1,35 @@
+{
+ "id": "Q0196",
+ "seat_code": "fam2-v1-unset-01",
+ "branch": "audit/physical-bridge-2026-09-05",
+ "commit": "9744e9beb09a42e36defc1398ddf42adcb6bf86b",
+ "card_path": "relays/claims/CLAIM_2026-12-03_physical_hyperbolic_maxwell_only.md",
+ "title": "The hyperbolic Maxwell end supplies a weighted source law and a smaller seam impedance",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0191"
+ ],
+ "history": [
+  {
+   "at": "2026-12-03T03:21:51Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0191"
+  },
+  {
+   "at": "2026-12-03T03:21:51Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 2 decisive lines, hash 03f7d31cd57d9ef5; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-12-03T03:21:51Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "4820c8eeba7b24b376895d333cf904f6038e47dcf4c42ddb7aef08ad26593101"
+}
