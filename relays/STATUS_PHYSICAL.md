@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: carried the massless Gauss response, Dirac norm and flux to the Milne conformal probe
-needs: Q0182, Q0188 and Q0196 peer review; native source state and nonzero-stress gravitational backreaction
+on: filed the gauge-covariant zero-mode domain restriction for Q0008 and Q0180
+needs: intake and independent review of the domain restriction; Q0182, Q0188 and Q0196 peer review; native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-03. The geometric connection's parallel Spin(3) acts on its eight complex internal torus zero modes as four doublets. Requiring the Q0180 self-adjoint domain to preserve that group restricts its zero-mode graph to U(4) from U(8); the other three spin and register cases retain their zero count. The torus-only control gives dimension 32, and the first exact-check failure is preserved with its rank-loop fix. The full group is a conditional boundary prescription and a continuous domain choice remains. Filed for independent review; zero of nineteen.
 
 2026-12-03. M40 confirms main checked the Q0125 base-circle counterexample and carried the narrower scope into the relay ledger. The degree-twelve primitive-fibre result and fixed-frame checks are retained. Main asked the builder to show scopes alongside verified cards.
 
