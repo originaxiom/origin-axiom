@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M128
-state: M127 landed (5c4a6c838); M128 sent, one patch on 29297f6ca; 62 gates green; related tests 871 passed
-on: M128: Review 96's items: plate.py refuses (named, exit 2) instead of crashing and keeps the manifest on a refusal; heard a list of H ids; NaN and Infinity refused; named_in files inside the repository, an arc names the line in its own text; style.py fmt, nice_ticks, bar on log x; the drawing tests skip only for an unfetched branch; the count holds the Higgs reading's global bit once, as C04 (Q0088, the scoreboard)
-needs: main's word if chat1's overlap caution should still keep the Higgs bit apart (revert two cells)
-next push: the next of main's messages
+read: M129
+state: M128 landed (280561bec); M129 sent, one patch on b83861035; gates and related tests running
+on: M129: card_form.package reads a stated dependency stripped and 'standard library' as 'the standard library'; card_form.not_allowed is the one reader, used by the card form and by peer_note's form (and so a banking verdict's); refused as before: near-miss, other case, empty; rerun.py reads no stated name
+needs: nothing
+next push: the gates' and related tests' results in the M129 README
 
 # cld-advisor — status
 
