@@ -18,7 +18,7 @@
  "producer_sweep": "Q0180 uses a product cylinder. Q0177 derives the hyperbolic spinor equation. The C109 cold read identifies a modified-Bessel correction to the cylinder impedance but does not give the electric flux or distributed forcing law. Q0188 checks the distributed source on the cylinder.",
  "topic": {
   "regex": "P\\-887|hyperbolic|impedance|maxwell|smaller|source|supplies",
-  "verdict": "VERDICT topic-sweep /P\\-887|hyperbolic|impedance|maxwell|smaller|source|supplies/: 229 of 1767 arcs on main match (NEGATIVE 32, OPEN 23, PROVED 172, RETRACTED 2); 120 register rows match (DECLINED 3, DONE 54, QUEUED 63)",
+  "verdict": "VERDICT topic-sweep /P\\-887|hyperbolic|impedance|maxwell|smaller|source|supplies/: 229 of 1768 arcs on main match (NEGATIVE 32, OPEN 23, PROVED 172, RETRACTED 2); 120 register rows match (DECLINED 3, DONE 54, QUEUED 63)",
   "matches": [
    "B1724",
    "B1839",
