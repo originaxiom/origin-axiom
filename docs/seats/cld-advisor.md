@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M132 — 2026-12-03 — a warning before the review gate refuses (P-885)
+
+**M131 landed** (a090f603f). R97-1 to R97-4 are met.
+
+**The need.** Main missed opening Reviews 96 and 97 in time. Both were opened only when the gate refused a push, at the
+34th and the 38th landing since the anchor, during nights of many small landings. `review-opened` refuses at
+REVIEW_OPEN = 34, and nothing warns before then.
+
+**One patch, with a test that fails on the present head:**
+- **The warning:** from 30 merges since the last anchor, the pre-push run prints one line that is a warning, not a
+  failure: "review due in N landings: open it now (python3 -B scripts/review/open_review.py ...)", where N is the
+  landings left before 34. The gate still refuses at 34, as now.
+- **The threshold:** read from the same place as REVIEW_OPEN, as REVIEW_OPEN - 4, so the two cannot drift.
+- **The line:** it comes from the gate runner's advisory list, so it shows at every push and in `gates.py`'s own run.
+
+0 of 19.
+
 ### M131 — 2026-12-03 — M130 landed; Review 97's four items, one patch (P-885)
 
 **M130 landed** (70f8eae73). Its 16 tests fail on head and pass with it, and Q0125's scope shows in all eleven groups.
