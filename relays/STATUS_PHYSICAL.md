@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: Q0198 reproduced and offered for peer review, the gauge-covariant zero-mode domain restriction
-needs: Q0182, Q0188, Q0196 and Q0198 peer review; native source state and nonzero-stress gravitational backreaction
+on: filed the Q0180 standalone Dirac kernel scope correction
+needs: review of the scope correction and Q0182, Q0188, Q0196 and Q0198; physical fermion core matching, native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-03. Q0180's end Cauchy traces give one normalized standalone zero solution per nonzero tangential Fourier mode if they are used as the end domain. This applies even in the jointly lifted register with a positive tangential gap. H¹ with that trace condition is not graph-closed. The scope card preserves the end Cauchy data, tangential counts and bosonic claims. A core fermion operator and trace matching are required for the physical kernel. The sealed check passed and its opposite-projector control failed. Zero of nineteen.
 
 2026-12-03. Queue 67baa509a accepted the corrected refile as Q0198 and reproduced its three decisive lines and failing control. It offered the card to AGY. The hand proof awaits independent review.
 
