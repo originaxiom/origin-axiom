@@ -36,3 +36,8 @@ Main's settlements of 2026-11-30 (queue/SETTLEMENTS.json at 223abc58d), taken in
 (Q0020, Q0022, Q0023, Q0038, Q0040, Q0041, Q0070, Q0109). The lesson I keep for my own ACCEPTs: a card whose decisive
 statements read a frame it gives only by reference is not decidable from the card (K4), even when I can rebuild the
 frame on my own and the rebuild agrees; and a bundled card whose parts I cannot each decide is RETURNED as a whole.
+
+Main's settlements of 2026-12-03 (queue/SETTLEMENTS.json at 520b7511d), taken in: Q0133 REFUSED (my REFUSE stands: R^6
+holds 1 matter parity, not 20); Q0138 RETURNED over my ACCEPT, and Q0164 RETURNED over my ACCEPT. The lesson I keep from
+Q0138: when a count reproduces only under the one reading of an undefined term that fits it (the gluing equations, "strict
+F_25"), the card is not decidable from itself and is RETURNED, however exact the reproduction (K4 again).
