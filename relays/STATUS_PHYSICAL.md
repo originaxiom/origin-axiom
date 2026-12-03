@@ -2,8 +2,10 @@ seat: physical
 read: M40
 state: producing on locked roadmap step 3
 on: filed the complete geometric-core Dirac control for both Q0008 registers
-needs: review of the two Dirac cards and Q0182, Q0188, Q0196 and Q0198; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
+needs: Q0199 refile intake and review of Q0182, Q0188, Q0196, Q0198 and Q0200; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-03. Queue 57609604a reproduced the Q0180 scope correction as Q0200 with its control exiting 1 and offered it to chat1. D6 returned the complete-core card Q0199 because the premises field mentioned the returned collar card while disclaiming dependence on it. The new card's premises field names only P-887 and verified Q0008. Its proof, script, control and output hash are unchanged. The original and its return remain on record.
 
 2026-12-03. On the supplied complete m004 geometry the free twisted Dirac operators for both Q0008 connections have canonical self-adjoint closures. Geometric periodic has essential spectrum R. Geometric antiperiodic and both lifted cases have compact resolvent. The geometric core uses smooth bundle matching and has no independent collar graph. This is a free control. The identification with Q0180's Schur core, the global zero-mode count and the physical matter source remain open. The sealed warped-square check passed and its constant-warp control failed. Zero of nineteen.
 
