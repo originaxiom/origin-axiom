@@ -186,18 +186,16 @@ def test_a_table_list_threads_absent_and_a_log_axis_of_tiny_values(tmp_path):
                                   "docs/figures/heard-ledger-by-wall-reading",
                                   "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus"])
 def test_main_s_hand_drawn_plates_are_drawn_by_the_module(name):
-    """the four specs of M124; where a seat's branch is not fetched here, or the ledger has moved since its plate was
-    drawn, the plate is still the one the manifest names"""
+    """the four specs of M124. Each skips only where a seat's branch it reads is not fetched here; a source on main that
+    does not draw, or a plate that is stale (the ledger moved since it was drawn), fails (Review 96, R96-5)"""
     sp = ROOT / (name + ".plate.json")
     assert sp.is_file()
     entry = [e for e in json.loads((ROOT / PL.MANIFEST).read_text())["plates"]
              if e["spec"] == sp.relative_to(ROOT).as_posix()]
     assert len(entry) == 1 and (ROOT / entry[0]["svg"]).is_file()
     assert not (json.loads(sp.read_text()).get("reference_lines"))           # none named in the record for these
-    try:
-        text = PL.build(sp, ROOT)[0]
-    except ValueError as exc:
-        pytest.skip("a source is not readable here: %s" % exc)
-    if name.endswith("heard-ledger-by-wall-reading") and text != (ROOT / entry[0]["svg"]).read_text(encoding="utf-8"):
-        pytest.skip("the ledger has moved since its plate was drawn: regenerate it")
-    assert text == (ROOT / entry[0]["svg"]).read_text(encoding="utf-8")
+    missing = PL.unfetched(sp, ROOT)
+    if missing:
+        pytest.skip("a seat's branch is not fetched here: %s" % ", ".join(missing))
+    assert PL.build(sp, ROOT)[0] == (ROOT / entry[0]["svg"]).read_text(encoding="utf-8"), \
+        "the plate is stale: run plate.py on its spec"

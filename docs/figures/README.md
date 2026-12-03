@@ -10,12 +10,17 @@ never drawn by hand. The module is `scripts/figures/` (main's M123).
   folder's `MANIFEST.json`.
   Named specs (`plate.py <spec> ...`) redraw only those plates, and the manifest keeps every other plate as it stands
   (main's M126).
+  A refused spec, named or not, leaves the manifest as it stands, and the run exits 2. A path not in the file, a value
+  that is not a finite number, or a pattern without its groups is a refusal naming the spec, never a traceback
+  (Review 96).
 - **Check:** `python3 scripts/figures/plate.py --check` writes nothing and says what is not current.
 - **A seat's output** stays on the seat's branch. Its spec lives here and names it as `<branch>:<path>`. The plate and
   its data are written in this folder.
 - **What a plate carries:** a caption in plain words; its source, the file's SHA-256 and the commit; "Nothing compared
   with data"; and only reference lines the record names, each citing where (an arc, a register row, a heard line or a
   file).
+  - An arc names the line when its own Markdown holds the line's name.
+  - A file is one inside the repository: an absolute path, `../` or a link out is refused.
 - **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else.
 - **The gallery (main's M125):** `python3 scripts/figures/gallery.py OUT.html` writes one self-contained page outside
   the repository. It holds every plate in the manifest, grouped by line, each with its SVG inline and, in text, its

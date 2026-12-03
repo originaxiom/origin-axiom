@@ -1,5 +1,37 @@
 # Changelog
 
+## S306p REVIEW 96'S ITEMS FOR THE BUILDER: THE FIGURES MODULE'S REFUSALS, NUMBERS AND TESTS; THE COUNT HOLDS THE HIGGS BIT ONCE, AS C04 (P-885, P-887; main's M128) (2026-12-03)
+
+- **R96-1, `scripts/figures/plate.py`:** a refused spec leaves `MANIFEST.json` as it stands with no names given, as it
+  already did for named specs (M126). Before, the refused plate was dropped from the manifest while the run exited 2.
+- **R96-2, refusals, not tracebacks:**
+  - a series' list path that is missing, and a reference line's path that is missing or whose value is not a number,
+    are refused and name the spec;
+  - `heard` must be a list of the ledger's ids (a string "H38" is refused);
+  - NaN and Infinity are refused, in a seat's file and in any value drawn;
+  - a series' pattern is checked for its groups x and y with the spec's form.
+- **R96-3, `named_in_record`:**
+  - a file is one that resolves inside the repository, so an absolute path, `../` or a link out is refused;
+  - an arc B<n> must name the line: its own Markdown files (the folder's top level) hold the line's name, case and
+    spacing aside. M123's test fixture now names its line.
+- **R96-4, `scripts/figures/style.py`:**
+  - `fmt` keeps six significant digits past 1e6 and below 1e-4;
+  - `nice_ticks` takes each tick as a whole multiple of the step to twelve significant digits, so ticks at 1e-15 no
+    longer collapse to 0;
+  - its docstring names 2.5;
+  - a `bar` plate on a log x axis takes its bar width from the narrowest gap on the page, not log10(0).
+
+  Every plate on main draws the same bytes as before.
+- **R96-5, the two drawing tests** skip only when a seat's branch they read is not fetched (`plate.unfetched`). A source
+  on main that does not draw, or a stale plate, fails.
+- **R96-6, `relays/THE_COUNT_2026-11-30_DRAFT.md`:**
+  - the Higgs reading's global bit leaves both tracked-apart rows (2 to 1, 7 to 6). The scoreboard's C04 is that bit,
+    and Q0088 (VERIFIED) shows the global reading is C04's hypercharge reading, an exact Z_2 torsor;
+  - the independence row says how Q0148's 5 bits sit beside its five switches: another set, sharing two by the cards'
+    definitions, so the floors are consistent.
+- **Tests:** `tests/test_figures_review96_m128.py`, ten, each failing on main's head with M127. Each of 20 changes to
+  the new rules fails a test.
+
 ## S306p LISTENING 34: R o L ON THE SU(3) LEAVES, AT THE CHIRAL PAIR (H9, H10 followed; H56-H58); M127 LANDED; CHAT1'S CH-V3c HEARD (P-887) (2026-12-03)
 
 - **docs/figures/listening-34/:** the script, expectations (committed before the run), post hoc 1 (committed before it

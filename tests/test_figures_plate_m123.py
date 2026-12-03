@@ -46,7 +46,7 @@ def _repo(tmp_path, spec=None, data=None, commit=True):
     g = _g(repo)
     arc = repo / "frontier" / "B7_an_arc" / "verification"
     arc.mkdir(parents=True)
-    (repo / "frontier" / "B7_an_arc" / "FINDINGS.md").write_text("# B7 — an arc\n")
+    (repo / "frontier" / "B7_an_arc" / "FINDINGS.md").write_text("# B7 — an arc\n\nThe bound is 0.9428.\n")   # names the line (R96-3)
     (arc / "out.json").write_text(json.dumps(data or DATA))
     (arc / "run.txt").write_text("level 2: 0.88\nlevel 3: 0.99\nlevel 4: 0.95\nnoise 9: 9\n")
     (arc / "two.plate.json").write_text(json.dumps(spec or _spec()))
@@ -165,13 +165,13 @@ def test_the_style_draws_the_same_bytes_and_holds_its_order():
 
 
 def test_the_tower_plate_on_main_is_what_its_data_gives():
-    """main's first case, the Markoff tower's two sectors, from agy-002's committed output; where that branch is not
-    fetched here, the plate on main is still the one its manifest names"""
+    """main's first case, the Markoff tower's two sectors, from agy-002's committed output. It skips only where that
+    branch is not fetched here; with the source readable, a plate that does not draw, or draws other bytes, fails
+    (Review 96, R96-5)"""
     sp = ROOT / "docs" / "figures" / "markoff-tower-two-sectors.plate.json"
     svg = ROOT / "docs" / "figures" / "markoff-tower-two-sectors.svg"
     assert sp.is_file() and svg.is_file()
-    try:
-        text = PL.build(sp, ROOT)[0]
-    except ValueError as exc:
-        pytest.skip("the seat's branch is not fetched here: %s" % exc)
-    assert text == svg.read_text(encoding="utf-8")
+    missing = PL.unfetched(sp, ROOT)
+    if missing:
+        pytest.skip("the seat's branch is not fetched here: %s" % ", ".join(missing))
+    assert PL.build(sp, ROOT)[0] == svg.read_text(encoding="utf-8"), "the plate is stale: run plate.py on its spec"

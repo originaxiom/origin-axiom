@@ -21902,3 +21902,13 @@ The web seat's quantization was heard further, and a phone page of the figures n
 choice.
 
 0 of 19.
+
+## 2026-12-03 — The figures' last review findings mended, and the count holds one bit once (S306p)
+
+**What happened.** The last review's readers found faults in the code that draws the figures. A figure that could not
+be drawn could drop out of the list of figures, or stop the run with a crash instead of a plain refusal. Some numbers
+printed with too few digits, and very small scales lost their ticks. These are mended, each with a test. In the count
+of choices, one bit was listed twice: once as a choice of its own and once as the joint it has been shown to be. It
+is now counted once.
+
+0 of 19.

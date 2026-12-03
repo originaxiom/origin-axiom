@@ -38,9 +38,10 @@ def fmt(v):
     """a number as a plate prints it: at most six significant digits, no trailing zeros, no exponent below 1e6"""
     if v == 0:
         return "0"
-    if abs(v) >= 1e6 or abs(v) < 1e-4:
-        return ("%.3g" % v).replace("e+0", "e").replace("e-0", "e-").replace("e+", "e")
-    s = "%.6g" % v
+    s = "%.6g" % v                              # past 1e6 and below 1e-4 this is already an exponent form
+    if "e" in s:
+        mant, exp = s.split("e")
+        return "%se%d" % (mant, int(exp))       # 1.5e-05 -> 1.5e-5, 1.23457e+06 -> 1.23457e6
     return s
 
 
@@ -49,20 +50,15 @@ def esc(s):
 
 
 def nice_ticks(lo, hi, n=6):
-    """ticks at 1, 2 or 5 times a power of ten covering [lo, hi]"""
+    """ticks at 1, 2, 2.5 or 5 times a power of ten covering [lo, hi]. Each tick is a whole multiple of the step, kept to
+    twelve significant digits (not twelve decimal places: a range of 1e-15 keeps its ticks)"""
     if hi == lo:
         hi, lo = hi + (abs(hi) or 1) * 0.5, lo - (abs(lo) or 1) * 0.5
     raw = (hi - lo) / max(1, n - 1)
     mag = 10 ** math.floor(math.log10(raw))
     step = next(m * mag for m in (1, 2, 2.5, 5, 10) if m * mag >= raw)
-    start = math.floor(lo / step) * step
-    ticks, t = [], start
-    while t <= hi + step * 1e-9:
-        ticks.append(round(t, 12))
-        t += step
-    if ticks[-1] < hi:
-        ticks.append(round(t, 12))
-    return ticks
+    k0, k1 = math.floor(lo / step), math.ceil(hi / step - 1e-9)
+    return [float("%.12g" % (k * step)) for k in range(k0, k1 + 1)]
 
 
 def log_ticks(lo, hi):
@@ -192,9 +188,8 @@ def svg(plate):
                            % (cx + w / 2, min(top, base) - 5, SIZE["tick"], fmt(y)))
             continue
         if kind == "bar":
-            xsorted = sorted(set(xs))
-            gap = min((b - a for a, b in zip(xsorted, xsorted[1:])), default=1)
-            w = abs(sx(gap) - sx(0)) * 0.7 / n if len(xsorted) > 1 else 24
+            xsorted = sorted(set(xs))           # the narrowest gap on the page, so a log x axis never takes log10(0)
+            w = min(sx(b) - sx(a) for a, b in zip(xsorted, xsorted[1:])) * 0.7 / n if len(xsorted) > 1 else 24
             for x, y in pts:
                 cx = sx(x) - w * n / 2 + w * i
                 top, base = sy(y), sy(max(y0, 0) if y_ax.get("scale") != "log" else y0)

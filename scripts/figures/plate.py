@@ -16,8 +16,8 @@ THE SPEC, a small declarative file `<name>.plate.json` beside the output it draw
                 (a list may be a table: its values are the items; "absent": "skip" leaves out an item that lacks x or
                  y, a thread not yet in the weave, and without it such an item is refused)
      "reference_lines": [{"axis": "x" | "y", "value": <number> | "<its path in the JSON>", "name": "<its name>",
-                          "named_in": "<where the record names it: an arc B<n>, a register row P-<n>, a heard line
-                                      H<n>, or a file of the repository>"}],
+                          "named_in": "<where the record names it: an arc B<n> whose own Markdown holds the line's
+                                      name, a register row P-<n>, a heard line H<n>, or a file inside the repository>"}],
      "heard": ["H38", ...]}           (optional: the heard ledger's lines the plate draws)
 
 KIND "categories" [main's M124]: one bar per category and series, its count printed on it, for a count by modulus or by
@@ -54,12 +54,15 @@ never stamped with a commit that does not hold what it drew. The same spec and t
 bytes (style.py draws without a plotting library).
 
     python3 scripts/figures/plate.py [SPEC ...]      # every spec under frontier/, relays/ and docs/figures/ if none given;
-                                                     # named specs redraw those plates, and the manifest keeps the rest
+                                                     # named specs redraw those plates, and the manifest keeps the rest;
+                                                     # a refusal leaves the manifest as it stands
     python3 scripts/figures/plate.py --check         # writes nothing; exit 1 if a plate or the manifest is not current
-Exit 0 when every plate holds, 1 when one does not, 2 when a spec does not hold its form."""
+Exit 0 when every plate holds, 1 when one does not, 2 when a spec does not hold its form or its data cannot be drawn
+(a path not in the file, a value that is not a finite number): a refusal, never a traceback."""
 import hashlib
 import importlib.util
 import json
+import math
 import pathlib
 import re
 import subprocess
@@ -78,6 +81,7 @@ ID = re.compile(r"[a-z0-9][a-z0-9-]{1,60}")
 KINDS = ("line", "scatter", "bar", "categories")
 KEYS = {"plate", "title", "caption", "line", "data", "kind", "x", "y", "series"}
 OPTIONAL = {"reference_lines", "heard", "categories"}
+HEARD_ID = re.compile(r"H\d+")
 NOTHING_COMPARED = "Nothing compared with data."
 
 
@@ -141,11 +145,24 @@ def spec_problems(spec):
                 bad.append("series %d names a file the data does not hold: %r" % (i, s.get("data", "")))
             elif isinstance(s, dict) and s.get("absent", "skip") != "skip":
                 bad.append("series %d: absent is \"skip\" or not given" % i)
+            elif isinstance(s, dict) and "pattern" in s and not _groups(s["pattern"], ("x", "y")):
+                bad.append("series %d: its pattern does not compile with groups x and y" % i)
+    heard = spec.get("heard", [])
+    if not isinstance(heard, list) or not all(isinstance(h, str) and HEARD_ID.fullmatch(h) for h in heard):
+        bad.append("its heard lines are a list of the ledger's ids (H<n>)")
     for i, r in enumerate(spec.get("reference_lines") or [], 1):
         if not isinstance(r, dict) or r.get("axis") not in ("x", "y") or not isinstance(r.get("name"), str) \
                 or "value" not in r or not isinstance(r.get("named_in"), str):
             bad.append("reference line %d holds axis, value, name and named_in" % i)
     return bad
+
+
+def _groups(rx, names):
+    """true when the expression compiles and holds every named group"""
+    try:
+        return set(names) <= set(re.compile(rx).groupindex)
+    except (re.error, TypeError):
+        return False
 
 
 def _data_keys(data):
@@ -199,25 +216,54 @@ def _category_problems(spec, keys):
     return bad
 
 
-def named_in_record(where, root=ROOT):
-    """true when the record has the place a reference line cites"""
+def _words(text):
+    return " ".join(str(text).lower().split())
+
+
+def named_in_record(where, root=ROOT, name=None):
+    """true when the record has the place a reference line cites. An arc B<n> must also name the line: with the line's
+    name given, the text of the arc's own Markdown files (its folder's top level) holds that name, case and spacing
+    aside (Review 96, R96-3). A file is one inside the repository: an absolute path, one that climbs out with ../,
+    or a link that leads out is not the record's"""
     root = pathlib.Path(root)
     m = re.fullmatch(r"B(\d+)", where)
     if m:
-        return any(root.glob("frontier/B%s_*" % m.group(1)))
+        arcs = [a for a in root.glob("frontier/B%s_*" % m.group(1)) if a.is_dir()]
+        if name is None:
+            return bool(arcs)
+        return any(_words(name) in _words(f.read_text(encoding="utf-8", errors="replace"))
+                   for a in arcs for f in sorted(a.glob("*.md")) if f.is_file())
     if re.fullmatch(r"P-\d+", where):
         reg = root / "docs" / "POINT_REGISTER.md"
         return reg.is_file() and ("| %s |" % where) in reg.read_text(encoding="utf-8", errors="replace")
     if re.fullmatch(r"H\d+", where):
         led = root / "docs" / "HEARD_LEDGER.md"
         return led.is_file() and ("| %s |" % where) in led.read_text(encoding="utf-8", errors="replace")
-    return (root / where).is_file()
+    f = (root / where).resolve()                     # an absolute path, ../ or a link out all resolve outside the root
+    return f.is_file() and root.resolve() in f.parents
+
+
+def _on_branch(spec_path, data):
+    """true when a spec's data names a file on a seat's branch ("<branch>:<path>"), not one of this tree"""
+    return bool(re.fullmatch(r"[A-Za-z0-9._/-]+:[^:]+", data)) and not (pathlib.Path(spec_path).parent / data).exists()
+
+
+def unfetched(spec_path, root=ROOT):
+    """the seats' branches a spec reads that this clone has not fetched (no origin/<branch>): the only reason a plate
+    on main may go undrawn here (Review 96, R96-5). Every other source is on main and must draw"""
+    try:
+        data = json.loads(pathlib.Path(spec_path).read_text(encoding="utf-8"))["data"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+    files = list(data.values()) if isinstance(data, dict) else [data]
+    branches = sorted({d.split(":", 1)[0] for d in files if isinstance(d, str) and _on_branch(spec_path, d)})
+    return [b for b in branches if _git(root, "rev-parse", "--verify", "-q", "origin/%s^{commit}" % b)[0] != 0]
 
 
 def read_source(spec_path, data, root=ROOT):
     """(bytes, {"file", "sha256", "commit", "branch"?}) of the committed output, or raises ValueError"""
     root = pathlib.Path(root)
-    if re.fullmatch(r"[A-Za-z0-9._/-]+:[^:]+", data) and not (spec_path.parent / data).exists():
+    if _on_branch(spec_path, data):
         branch, path = data.split(":", 1)
         ref = "origin/" + branch
         rc, raw = _git(root, "show", "%s:%s" % (ref, path), text=False)
@@ -261,9 +307,9 @@ def seat_data_problems(d):
             ok = isinstance(s, dict) and set(s) == {"name", "points"} and isinstance(s["name"], str) and \
                 isinstance(s["points"], list) and s["points"] and all(
                     isinstance(p, list) and len(p) == 2 and all(isinstance(v, (int, float)) and not isinstance(v, bool)
-                                                                for v in p) for p in s["points"])
+                                                                and math.isfinite(v) for v in p) for p in s["points"])
             if not ok:
-                bad.append("series %d holds a name and points [[x, y], ...] of numbers, and nothing else" % i)
+                bad.append("series %d holds a name and points [[x, y], ...] of numbers, each finite, and nothing else" % i)
     src = d.get("source")
     if "source" in d and (not isinstance(src, dict) or not isinstance(src.get("seat"), str) or not src.get("seat")):
         bad.append("its source names the seat")
@@ -324,8 +370,12 @@ def points(spec, raw):
         else:
             if key not in parsed:
                 parsed[key] = json.loads(raws[key].decode("utf-8"))
+            try:
+                items = _items(walk(parsed[key], s["list"]))
+            except (KeyError, IndexError, TypeError, ValueError, AttributeError):
+                raise ValueError("series %r: its list %s is not in its file" % (s["name"], s["list"]))
             pts = []
-            for item in _items(walk(parsed[key], s["list"])):
+            for item in items:
                 try:
                     pts.append([float(walk(item, s["x"])), float(walk(item, s["y"]))])
                 except (KeyError, IndexError, TypeError):
@@ -346,8 +396,17 @@ def _refs(spec, parsed, raw=None):
                 raise ValueError("reference line %r reads a path, which needs one file" % r["name"])
             if parsed is None:
                 parsed = json.loads(raw.decode("utf-8"))
-            v = walk(parsed, v)
-        refs.append({"axis": r["axis"], "value": float(v), "name": r["name"], "named_in": r["named_in"]})
+            try:
+                v = walk(parsed, v)
+            except (KeyError, IndexError, TypeError, ValueError, AttributeError):
+                raise ValueError("reference line %r: %s is not in its file" % (r["name"], r["value"]))
+        if isinstance(v, bool) or not isinstance(v, (int, float, str)):
+            raise ValueError("reference line %r: its value is not a number" % r["name"])
+        try:
+            v = float(v)
+        except ValueError:
+            raise ValueError("reference line %r: its value %r is not a number" % (r["name"], v))
+        refs.append({"axis": r["axis"], "value": v, "name": r["name"], "named_in": r["named_in"]})
     return refs
 
 
@@ -378,14 +437,20 @@ def build(spec_path, root=ROOT):
     if bad:
         raise ValueError("%s: %s" % (spec_path.name, "; ".join(bad)))
     for r in spec.get("reference_lines") or []:
-        if not named_in_record(r["named_in"], root):
+        if not named_in_record(r["named_in"], root, r["name"]):
             raise ValueError("%s: reference line %r cites %s, which the record does not hold" % (
                 spec_path.name, r["name"], r["named_in"]))
     several = isinstance(spec["data"], dict)
     raws, srcs = {}, {}
     for key, d in (sorted(spec["data"].items()) if several else [("", spec["data"])]):
         raws[key], srcs[key] = read_source(spec_path, d, root)
-    series, refs = points(spec, raws)
+    try:
+        series, refs = points(spec, raws)
+    except ValueError as exc:                        # every refusal names its spec
+        raise ValueError("%s: %s" % (spec_path.name, exc))
+    if not all(math.isfinite(v) for s in series for p in s["points"] for v in p) or \
+            not all(math.isfinite(r["value"]) for r in refs):
+        raise ValueError("%s: a value drawn is not a finite number (NaN or Infinity)" % spec_path.name)
     folder, owner = where(spec_path, srcs[min(srcs)], root)
     if several:
         stamp = [owner] + ["%s: %s%s, SHA-256 %s, commit %s" % (k, s["file"], (" on " + s["branch"]) if s.get("branch")
@@ -473,7 +538,7 @@ def run(paths=None, root=ROOT, check=False, out=sys.stdout):
     if check:
         if paths and (not mf.is_file() or mf.read_text(encoding="utf-8") != manifest):
             stale.append(MANIFEST)
-    elif (entries or mf.is_file()) and not (named and problems):
+    elif (entries or mf.is_file()) and not problems:      # a refusal leaves the manifest as it stands (R96-1)
         mf.parent.mkdir(parents=True, exist_ok=True)
         mf.write_text(manifest, encoding="utf-8")
     for b in problems:
