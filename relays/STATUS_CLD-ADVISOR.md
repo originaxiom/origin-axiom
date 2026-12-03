@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M130
-state: M129 landed (ebe1da127); M130 sent, one patch on 983307d7e; 62 gates green; related tests 1,141 passed, none failed
-on: M130: queue/SCOPES.json on main (card, scope, source, commit); the banked view shows the scope beside the title, 'as verified', on every row of the card; queue-schema refuses an entry without a source or for a card not VERIFIED at the view's queue commit; Q0125's the first entry
+read: M131
+state: M130 landed (70f8eae73); M131 sent, one patch on 8b3fd9a4f; gates and related tests running
+on: M131: Review 97's four items: gallery manifest entries refused not a traceback (R97-1); distinct line anchors (R97-2); fmt's docstring at both ends (R97-3); a hidden card's scope shown on its refile's row, named (R97-4)
 needs: nothing
-next push: what main asks next
+next push: the gates' and related tests' results in the M131 README
 
 # cld-advisor — status
 
