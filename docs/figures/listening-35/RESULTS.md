@@ -13,7 +13,7 @@
 | C1 | c conserved to 1e-9 | held: largest drift 3.5e-14 |
 | C2 | n = 3 gives Listening 34's values | held: order 4 at both Heisenberg points; near 0- at eps = 0.2 the mean is 0.0534 against 0.055 |
 | C3 | n = 2 gives order 3 | held |
-| P1 | the order of [[2,1],[1,1]] mod n at every Heisenberg point: 3 at n = 4, 10 at n = 5; at n = 4 the eigenvalues 1, w, w^2 five times each | held at all eight points (n = 2 to 5, every primitive k), with the multiplicities a pure permutation gives; at n = 5 the angles are 0 and 1/2 four times each and every other tenth twice |
+| P1 | the order of [[2,1],[1,1]] mod n at every Heisenberg point: 3 at n = 4, 10 at n = 5; at n = 4 the eigenvalues 1, w, w^2 five times each | held at all nine points (n = 2 to 5, every primitive k; corrected at the sixth wall reading, it said eight), with the multiplicities a pure permutation gives; at n = 5 the angles are 0 and 1/2 four times each and every other tenth twice |
 | P2 | near the n = 4 chiral pair, at least half above 0.02 at eps = 0.1 | held: 81 and 76 percent; 100 percent from eps = 0.2 |
 | PH1 | c = -4 on the family (q (x) X, j (x) Y) | held, to 1.3e-15 |
 | PH2 | M maps the family to itself, by traces | **cannot fail as written**: every trace it compares is 0 (tr q = tr j = tr k = 0). Replaced after the run by PH2b |

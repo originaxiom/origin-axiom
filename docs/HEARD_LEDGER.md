@@ -98,13 +98,13 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 | H56 | main (Listening 34; `docs/figures/listening-34/`, expectations and post hoc committed before their runs) | At rank 2 (F_2's SU(3) characters), R o L's linear map at each point of the chiral pair 0+- has order 4, with eigenvalues 1, 1, -1, -1, i, i, -i, -i. At rank 1's achiral point (0,0,0) it has order 3. | — | silent (known: the cat map mod n on (Z/n)^2 minus 0) |
 | H57 | main (Listening 34) | Near the chiral pair the orbits are slowly chaotic, not regular: the exponent of R o L is about 0.27 eps for a point (A, B) = (A_0 exp(eps X), B_0 exp(eps Y)) moved from 0+- = (A_0, B_0), with X and Y of unit Frobenius norm in su(3) (eps = 0.8 down to 0.01; runs ten times longer do not lower it). The leaf's distance |c - 3 w^-+1| grows as eps^2, so the exponent is about its square root; the 0.27 depends on that metric, the proportional law does not. At rank 1 the same instrument finds regular orbits from kappa = -2 to about -1.2. Plate: `near-the-chiral-pair`. | — | firms the dynamics wall and W3, weakly (known in kind) |
 | H58 | main (Listening 34) | Over the deltoid of SU(3) leaves c = tr[A, B], 99.99 percent of 24000 Haar-random pairs are chaotic. In bands of 0.25 the mean exponent rises monotonically with the distance from the chiral pair, from 0.17 at the nearest band sampled (0.875 away; it tends to 0 at the pair, H57), and falls monotonically with the distance from the commuting cusp, from 0.83 at 0.375 (0.962 at the cusp). No cell is regular or mixed, and symmetric under c -> conj(c). Plate: `exponent-across-the-leaves`. | — | firms W3 and the dynamics wall (known in kind) |
-| H59 | main (Listening 35; `docs/figures/listening-35/`, expectations and post hoc committed before their runs) | At every Heisenberg point of F_2's SU(n) characters (commutator a primitive n-th root of unity times I), R o L's linear map has the order of the cat map [[2,1],[1,1]] mod n: 3, 4, 3, 10 for n = 2 to 5, at all eight points, acting as a permutation of the clock-and-shift labels (Z/n)^2 minus 0. Predicted before the run. Plate: `orders-at-the-heisenberg-points`. | — | |
-| H60 | main (Listening 35) | Near the SU(4) chiral pair (commutator +-i I) the motion is slowly chaotic, as at SU(3): about 0.23 eps (0.27 eps at SU(3)), with eps as in H57. Plate: `near-the-special-points-su4`. | — | |
-| H61 | main (Listening 35) | The SU(4) commutator value -1, which is not a primitive root, is not a quiet point. Near the doubled quaternion pair the exponent is the cat map's (0.949 at eps = 0.03). On the family (q (x) X, j (x) Y) with X, Y commuting, R o L is exactly the cat map on (X, Y) once the quaternion factor is conjugated back (to 6e-16; exponent 0.962). A non-primitive central commutator factors as a smaller Heisenberg pair tensored with a commuting pair, and carries the commuting cusp's Anosov map. | — | |
-| H62 | chat1 (CH-V3c, A129; `relays/CHAT1_TO_CC_2026-12-03_A129_M115_THE_GROUP_24N2.md` on `chat1/web-seat`) | The 3-dimensional layer's group at (0,0,0), of order 24 N^2, maps onto the 2-dimensional layer's S_4 by the map the mapping class group itself induces (S to S, tau to tau), with kernel (Z/N)^2: 1 -> (Z/N)^2 -> G3 -> S_4 -> 1, exact at prime N = 5 to 13 and, by the referee's own code, at N = 3 and 9. The extension splits; S_4 acts on (Z/N)^2 through S_3; G3 is monomial. The referee's reading, not proved: G3 is the image in PGL(3) of the reflection group G(2N,1,3). | CH-V3d | |
-| H63 | main (Listening 36; `docs/figures/listening-36/`, expectations committed before the run) | The order law holds through n = 8: at all 21 Heisenberg points read from n = 2 to 8, R o L's linear map has the order of [[2,1],[1,1]] mod n (3, 4, 3, 10, 12, 8, 6). n = 6 to 8 predicted before the run. Plate: `orders-to-eight`. | — | |
-| H64 | main (Listening 36) | At SU(6) the chiral pair (z^1, z^5) is slowly chaotic, about 0.18 eps. Across ranks the coefficient falls, 0.27, 0.23 and 0.18 at n = 3, 4 and 6, roughly as 1/sqrt(n); eps's unit Frobenius norm may account for it, so it is not read as the object's. Plate: `near-the-special-values-su6`. | — | |
-| H65 | main (Listening 36) | At SU(6), where every kind of central commutator meets, each value that is not primitive (z^2, z^4 of order 3; z^3 = -1) is a leaf of a smaller Heisenberg pair tensored with a commuting pair, and carries the cat map exactly on the commuting factor (to 1e-15; exponent 0.962; a wrong-map control fails by 2.0). So the special values sort by primitivity: primitive ones are elliptic, with slow chaos; the others carry the commuting cusp's Anosov map. | — | |
+| H59 | main (Listening 35; `docs/figures/listening-35/`, expectations and post hoc committed before their runs) | At every Heisenberg point of F_2's SU(n) characters (commutator a primitive n-th root of unity times I), R o L's linear map has the order of the cat map [[2,1],[1,1]] mod n: 3, 4, 3, 10 for n = 2 to 5, at all nine points [corrected 2026-12-03 at the sixth reading: it said "eight"; one point per primitive root, 1 + 2 + 2 + 4], acting monomially (a permutation of the clock-and-shift labels (Z/n)^2 minus 0, up to roots of unity, whose order is the cat map's). Predicted before the run. Plate: `orders-at-the-heisenberg-points`. | — | silent (known: half the Pisano period; the finite Heisenberg group under SL(2,Z/n)) |
+| H60 | main (Listening 35) | Near the SU(4) chiral pair (commutator +-i I) the motion is slowly chaotic, as at SU(3): about 0.23 eps (0.27 eps at SU(3)), with eps as in H57. Plate: `near-the-special-points-su4`. | — | firms W3 and the dynamics wall, weakly (known in kind) |
+| H61 | main (Listening 35) | The SU(4) commutator value -1, which is not a primitive root, is not a quiet point. Near the doubled quaternion pair (q (x) I, j (x) I), with q and j the quaternion units i and j in SU(2), the exponent is the cat map's (0.949 at eps = 0.03); -1 labels a leaf of positive dimension, not a point. On the family (q (x) X, j (x) Y) with X, Y commuting, R o L is exactly the cat map on (X, Y) once the quaternion factor is conjugated back (to 6e-16; exponent 0.962). A non-primitive central commutator factors as a smaller Heisenberg pair tensored with a commuting pair, and carries the commuting cusp's Anosov map. | — | silent (known: almost-commuting pairs, 't Hooft flux) |
+| H62 | chat1 (CH-V3c, A129; `relays/CHAT1_TO_CC_2026-12-03_A129_M115_THE_GROUP_24N2.md` on `chat1/web-seat`) | The 3-dimensional layer's group at (0,0,0), of order 24 N^2, maps onto the 2-dimensional layer's S_4 by the map the mapping class group itself induces (S to S, tau to tau), with kernel (Z/N)^2: 1 -> (Z/N)^2 -> G3 -> S_4 -> 1, exact at prime N = 5 to 13 and, by the referee's own code, at N = 3 and 9 (at N = 3 on the whole 3-dimensional module, which does not split there, of order 216 = 24 x 9). The extension splits; S_4 acts on (Z/N)^2 through S_3; G3 is monomial. The referee's reading, not proved: G3 is the image in PGL(3) of the reflection group G(2N,1,3). | CH-V3d | silent (known in kind: G(2N,1,3) in PGL(3)) |
+| H63 | main (Listening 36; `docs/figures/listening-36/`, expectations committed before the run) | The order law holds through n = 8: at all 21 Heisenberg points read from n = 2 to 8, R o L's linear map has the order of [[2,1],[1,1]] mod n (3, 4, 3, 10, 12, 8, 6). n = 6 to 8 predicted before the run. Plate: `orders-to-eight`. | — | silent (known: as H59) |
+| H64 | main (Listening 36) | At SU(6) the chiral pair (z^1, z^5) is slowly chaotic, about 0.18 eps. Across ranks the coefficient falls, 0.27, 0.23 and 0.18 at n = 3, 4 and 6, roughly as 1/sqrt(n); eps's unit Frobenius norm may account for it, so it is not read as the object's. Plate: `near-the-special-values-su6`. | — | firms W3 and the dynamics wall, weakly; the rank trend silent (the metric) |
+| H65 | main (Listening 36) | At SU(6), where every kind of central commutator meets, each value that is not primitive (z^2, z^4 of order 3; z^3 = -1) is a leaf of a smaller Heisenberg pair tensored with a commuting pair, and carries the cat map exactly on the commuting factor (to 1e-15; exponent 0.962; a wrong-map control fails by 2.0). So at SU(6), and at every n >= 3 read, the special values sort by primitivity: primitive ones are elliptic, with slow chaos; the others, the commuting value 1 among them, carry the commuting cusp's Anosov map. At n = 2 the primitive point has a regular zone instead (H46). [Scope stated at the sixth reading.] | — | silent (known: 't Hooft flux sorting) |
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 
@@ -231,6 +231,42 @@ those whose text is visible.
   - H57's eps and leaf distance defined;
   - H58's "monotone" said along which distance;
   - H53's "it plus a 1-piece" made precise.
+
+## The sixth wall reading (2026-12-03; H59 to H65; a cold reader as before)
+
+- **No line opens or moves a wall.**
+  - H60 and H64 make W3 and the dynamics wall firmer, weakly: near the primitive points at ranks 4 and 6 there is no
+    threshold, so no leaf value is picked. That is the generic expectation holding again at ranks chosen by hand.
+  - The other five are known mathematics and silent.
+  - Every reading is unchanged by swapping a value and its complex conjugate, so W1 is untouched (B760 in kind).
+  - Every count is a function of the chosen n or N, so W4 is untouched.
+- **Which known mathematics they are:**
+  - **H59 and H63 (high confidence):** the finite Heisenberg group and SL(2,Z/n) acting on it. A pair whose commutator
+    is a primitive root is the clock-and-shift pair, unique up to conjugation, so every mapping class fixes it. The order
+    of [[2,1],[1,1]] mod n is half the Pisano period (D. D. Wall, 1960), and the reader checked all seven. This is a
+    theorem, not a read-out.
+  - **H61 and H65 (high):** almost-commuting pairs and 't Hooft flux (Borel, Friedman and Morgan; Schweigert). A
+    central commutator of order d dividing n is a Heisenberg pair of size d tensored with a commuting pair of size n/d,
+    and the mapping class acts on the commuting factor by its own matrix: the cat map.
+  - **H60 and H64 (moderate):** the resonant normal form at a finite-order elliptic point. H64's fall is the metric's:
+    the coefficient times sqrt(n) is 0.47, 0.46 and 0.44, nearly constant.
+  - **H62 (moderate to high):**
+    - the referee's G(2N,1,3) reading follows from the stated facts, up to how S_3 is lifted;
+    - that S_3 is SL(2,Z/2), permuting the three non-zero classes of H_1(T; Z/2);
+    - by Mackey, the 3-dimensional layer is induced from Gamma_0(2).
+- **What would change that:**
+  - for W3: a regular zone or threshold near a primitive point at n >= 3 that survives changes of metric, cutoff and
+    measure;
+  - for the rank: a native source for n. Every number here follows from the chosen n, and reading any of them as
+    "three" of anything is W6;
+  - for H64's trend to bear on W5: a coefficient in a metric the object itself fixes.
+- **The reader's notes on wording, taken up the same day:**
+  - H59's "eight points" was main's miscount, corrected to nine in H59, in Listening 35's RESULTS.md and in its plate's
+    caption;
+  - H59 says "monomially";
+  - H61 defines q, j and the doubled pair, and says -1 labels a leaf;
+  - H62 says which module at N = 3;
+  - H65 is scoped to n >= 3, with n = 2's regular zone named.
 
 ## What has not been heard yet (named so it is not forgotten)
 
