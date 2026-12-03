@@ -41,7 +41,7 @@
 <rect x="302" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
 <text x="320" y="50" font-size="13">order of [[2,1],[1,1]] mod n</text>
 <text x="76" y="430" font-size="12">At every Heisenberg point of F_2's SU(n) characters (the commutator a primitive n-th root of unity times</text>
-<text x="76" y="446" font-size="12">I), the order of R o L's linear map on the tangent of the character variety, n = 2 to 5 (all eight</text>
+<text x="76" y="446" font-size="12">I), the order of R o L's linear map on the tangent of the character variety, n = 2 to 5 (all nine</text>
 <text x="76" y="462" font-size="12">points; several coincide), against the order of the cat map [[2, 1], [1, 1]] mod n, computed: 3, 4, 3,</text>
 <text x="76" y="478" font-size="12">10. They agree at every point, as predicted before the run.</text>
 <text x="76" y="494" font-size="10" class="m">docs/figures/listening-35; docs/figures/listening-35/listen35_summary.json</text>

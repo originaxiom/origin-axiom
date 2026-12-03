@@ -24,20 +24,20 @@
     ],
     [
      2.0,
-     16.0
+     18.0
     ],
     [
      3.0,
-     29.0
+     34.0
     ]
    ]
   }
  ],
  "sources": {
   "ledger": {
-   "commit": "c9ae3d22f8da2179c01c81199e1ec3d656eb1a0b",
+   "commit": "7cd5a6e74cad9274c74a480ee4f72cd87d4f023f",
    "file": "docs/HEARD_LEDGER.md",
-   "sha256": "df1e79eb3f4aff4dbb045d40d75f8138c817041feb822d006fda7573bfd9ddbc"
+   "sha256": "f5b45ef9f1884dd8b50f1d9aa336913f82619c9a259f4cf796917c564dd483e2"
   }
  },
  "title": "The heard ledger: its lines by wall reading",

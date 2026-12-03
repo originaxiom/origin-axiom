@@ -1,5 +1,5 @@
 {
- "caption": "At every Heisenberg point of F_2's SU(n) characters (the commutator a primitive n-th root of unity times I), the order of R o L's linear map on the tangent of the character variety, n = 2 to 5 (all eight points; several coincide), against the order of the cat map [[2, 1], [1, 1]] mod n, computed: 3, 4, 3, 10. They agree at every point, as predicted before the run.",
+ "caption": "At every Heisenberg point of F_2's SU(n) characters (the commutator a primitive n-th root of unity times I), the order of R o L's linear map on the tangent of the character variety, n = 2 to 5 (all nine points; several coincide), against the order of the cat map [[2, 1], [1, 1]] mod n, computed: 3, 4, 3, 10. They agree at every point, as predicted before the run.",
  "kind": "scatter",
  "owner": "docs/figures/listening-35",
  "plate": "orders-at-the-heisenberg-points",
