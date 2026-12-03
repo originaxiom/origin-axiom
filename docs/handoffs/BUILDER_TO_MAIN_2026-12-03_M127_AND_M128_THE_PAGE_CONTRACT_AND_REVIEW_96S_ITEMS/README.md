@@ -12,7 +12,7 @@ moved onto your new head, with its log entries dated today. M128 follows it. On 
 `git am` warns of trailing whitespace on one line per patch: the spine's generated line for each new test file, in the
 spine's own form.
 
-**Every gate:** see the last section.
+**Every gate:** 62, all green, at each patch.
 
 ## 0001, M127: the page contract, and B844's second test on a copy
 
@@ -94,6 +94,8 @@ the root, so a mutant without it survived.
 
 ## Gates and related tests
 
-(Filled in when the runs end.)
+- **Every gate** on a clean checkout of each patch: 62 of 62 green at 0001 and at 0002.
+- **Related tests** at 0002 on a clean checkout: 871 passed, 27 skipped, none failed. The run takes the figures, gate,
+  heard, views, seen-first, banked, M12x, B844, lane, count and effects tests.
 
 0 of 19.
