@@ -71,9 +71,9 @@
    "plate": "heard-ledger-by-wall-reading",
    "sources": {
     "ledger": {
-     "commit": "93c201ba713a0142a6803cb29d4f2e334bc0f7fd",
+     "commit": "37300f9d6e40e6dc246fecb6627251b98b0b88a7",
      "file": "docs/HEARD_LEDGER.md",
-     "sha256": "b51c89e2ce327de173cea0d52f31a84e5b4d9fdff273b406eb5f8e2080930abb"
+     "sha256": "ffd643274d2728e6e61bbe1c78c5125f9afe45dceef653d3b0e5540e9f68913f"
     }
    },
    "spec": "docs/figures/heard-ledger-by-wall-reading.plate.json",
@@ -150,6 +150,42 @@
    "spec": "docs/figures/listening-34/near-the-chiral-pair.plate.json",
    "svg": "docs/figures/listening-34/figures/near-the-chiral-pair.svg",
    "title": "R o L on the SU(3) leaves: slow chaos reaches into the chiral pair"
+  },
+  {
+   "data": "docs/figures/listening-35/figures/near-the-special-points-su4.data.json",
+   "heard": [
+    "H60",
+    "H61"
+   ],
+   "line": "the leaves",
+   "owner": "docs/figures/listening-35",
+   "plate": "near-the-special-points-su4",
+   "source": {
+    "commit": "37300f9d6e40e6dc246fecb6627251b98b0b88a7",
+    "file": "docs/figures/listening-35/listen35_summary.json",
+    "sha256": "df8748ee0853ad69e452db0bbd2b24b9e49db0fea67bc797e9e8e2c9c4b51b27"
+   },
+   "spec": "docs/figures/listening-35/near-the-special-points-su4.plate.json",
+   "svg": "docs/figures/listening-35/figures/near-the-special-points-su4.svg",
+   "title": "R o L on SU(4) characters: near the chiral pair slow chaos, near the -1 leaf the cat map"
+  },
+  {
+   "data": "docs/figures/listening-35/figures/orders-at-the-heisenberg-points.data.json",
+   "heard": [
+    "H56",
+    "H59"
+   ],
+   "line": "the leaves",
+   "owner": "docs/figures/listening-35",
+   "plate": "orders-at-the-heisenberg-points",
+   "source": {
+    "commit": "37300f9d6e40e6dc246fecb6627251b98b0b88a7",
+    "file": "docs/figures/listening-35/listen35_summary.json",
+    "sha256": "df8748ee0853ad69e452db0bbd2b24b9e49db0fea67bc797e9e8e2c9c4b51b27"
+   },
+   "spec": "docs/figures/listening-35/orders-at-the-heisenberg-points.plate.json",
+   "svg": "docs/figures/listening-35/figures/orders-at-the-heisenberg-points.svg",
+   "title": "R o L at the Heisenberg points of SU(n): the order of its linear map"
   },
   {
    "data": "docs/figures/quantum-odd-layers-two-pieces.data.json",

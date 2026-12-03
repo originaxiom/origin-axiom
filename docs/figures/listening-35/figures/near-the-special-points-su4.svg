@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 557" width="100%" role="img" aria-label="R o L on SU(4) characters: near the chiral pair slow chaos, near the -1 leaf the cat map">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="557" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">R o L on SU(4) characters: near the chiral pair slow chaos, near the -1 leaf the cat map</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0.001</text>
+<line x1="76" x2="696" y1="266.67" y2="266.67" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="270.67" font-size="12" text-anchor="end" class="m">0.01</text>
+<line x1="76" x2="696" y1="165.33" y2="165.33" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="169.33" font-size="12" text-anchor="end" class="m">0.1</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">1</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">0.01</text>
+<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">0.1</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">1</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">eps, the pair's distance from the point</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">mean finite-time Lyapunov exponent</text>
+<line x1="76" x2="696" y1="236.16" y2="236.16" stroke="var(--ref)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="82" y="230.16" font-size="12" class="m" paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round">threshold 0.02</text>
+<path d="M223.91 275.21 L386.00 229.37 L479.32 199.53 L572.64 168.92" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="223.91" cy="275.21" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="229.37" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="199.53" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.64" cy="168.92" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M223.91 276.19 L386.00 230.40 L479.32 200.62 L572.64 169.78" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="223.91" cy="276.19" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="230.40" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="200.62" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.64" cy="169.78" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M223.91 66.30 L386.00 67.73 L479.32 70.10 L572.64 75.95" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="223.91" cy="66.30" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="67.73" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="70.10" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.64" cy="75.95" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M223.91 65.93 L386.00 66.51 L479.32 67.30 L572.64 69.30" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="223.91" cy="65.93" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="66.51" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.32" cy="67.30" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.64" cy="69.30" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">chiral, commutator i I</text>
+<rect x="294" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="312" y="50" font-size="13">chiral, commutator -i I</text>
+<rect x="520" y="40" width="12" height="12" rx="2" fill="var(--s2)"/>
+<text x="538" y="50" font-size="13">the -1 leaf</text>
+<rect x="650" y="40" width="12" height="12" rx="2" fill="var(--s3)"/>
+<text x="668" y="50" font-size="13">commuting</text>
+<text x="76" y="430" font-size="12">Pairs in SU(4)^2 moved a distance eps from each special value of the commutator (150 per point), and the</text>
+<text x="76" y="446" font-size="12">mean finite-time Lyapunov exponent of R o L over 3000 iterations. Near the chiral pair (commutator i I</text>
+<text x="76" y="462" font-size="12">and -i I) it is about 0.23 eps, slow chaos as at SU(3). Near the -1 leaf (a quaternion pair doubled) and</text>
+<text x="76" y="478" font-size="12">near commuting pairs it is close to the cat map's 2 ln phi = 0.962: on the -1 leaf the pair factors as a</text>
+<text x="76" y="494" font-size="12">quaternion pair tensored with a commuting pair, and R o L is the cat map on the commuting factor. The</text>
+<text x="76" y="510" font-size="12">dashed line is the threshold called regular below. Both axes are logarithmic.</text>
+<text x="76" y="526" font-size="10" class="m">docs/figures/listening-35; docs/figures/listening-35/listen35_summary.json</text>
+<text x="76" y="539" font-size="10" class="m">SHA-256 df8748ee0853ad69e452db0bbd2b24b9e49db0fea67bc797e9e8e2c9c4b51b27</text>
+<text x="76" y="552" font-size="10" class="m">commit 37300f9d6e40. Nothing compared with data.</text>
+</svg>

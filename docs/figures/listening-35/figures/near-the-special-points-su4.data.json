@@ -1,0 +1,114 @@
+{
+ "caption": "Pairs in SU(4)^2 moved a distance eps from each special value of the commutator (150 per point), and the mean finite-time Lyapunov exponent of R o L over 3000 iterations. Near the chiral pair (commutator i I and -i I) it is about 0.23 eps, slow chaos as at SU(3). Near the -1 leaf (a quaternion pair doubled) and near commuting pairs it is close to the cat map's 2 ln phi = 0.962: on the -1 leaf the pair factors as a quaternion pair tensored with a commuting pair, and R o L is the cat map on the commuting factor. The dashed line is the threshold called regular below. Both axes are logarithmic.",
+ "kind": "line",
+ "owner": "docs/figures/listening-35",
+ "plate": "near-the-special-points-su4",
+ "reference_lines": [
+  {
+   "axis": "y",
+   "name": "threshold 0.02",
+   "named_in": "docs/figures/listening-35/EXPECTATIONS.md",
+   "value": 0.02
+  }
+ ],
+ "series": [
+  {
+   "name": "chiral, commutator i I",
+   "points": [
+    [
+     0.03,
+     0.008235870298535872
+    ],
+    [
+     0.1,
+     0.023336555457401865
+    ],
+    [
+     0.2,
+     0.0459738844550883
+    ],
+    [
+     0.4,
+     0.09217190182939662
+    ]
+   ]
+  },
+  {
+   "name": "chiral, commutator -i I",
+   "points": [
+    [
+     0.03,
+     0.008054609644744299
+    ],
+    [
+     0.1,
+     0.022795651513771158
+    ],
+    [
+     0.2,
+     0.04484757914985833
+    ],
+    [
+     0.4,
+     0.09038500188495156
+    ]
+   ]
+  },
+  {
+   "name": "the -1 leaf",
+   "points": [
+    [
+     0.03,
+     0.948976418870061
+    ],
+    [
+     0.1,
+     0.9186581777084367
+    ],
+    [
+     0.2,
+     0.8705938660369138
+    ],
+    [
+     0.4,
+     0.7622080894482097
+    ]
+   ]
+  },
+  {
+   "name": "commuting",
+   "points": [
+    [
+     0.03,
+     0.9571381351220933
+    ],
+    [
+     0.1,
+     0.9445658306487698
+    ],
+    [
+     0.2,
+     0.9276559263294268
+    ],
+    [
+     0.4,
+     0.8865732123646379
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "37300f9d6e40e6dc246fecb6627251b98b0b88a7",
+  "file": "docs/figures/listening-35/listen35_summary.json",
+  "sha256": "df8748ee0853ad69e452db0bbd2b24b9e49db0fea67bc797e9e8e2c9c4b51b27"
+ },
+ "title": "R o L on SU(4) characters: near the chiral pair slow chaos, near the -1 leaf the cat map",
+ "x": {
+  "label": "eps, the pair's distance from the point",
+  "scale": "log"
+ },
+ "y": {
+  "label": "mean finite-time Lyapunov exponent",
+  "scale": "log"
+ }
+}

@@ -21912,3 +21912,17 @@ of choices, one bit was listed twice: once as a choice of its own and once as th
 is now counted once.
 
 0 of 19.
+
+## 2026-12-03 — Listening 35: one rank higher still, and a law for the special points (S306p)
+
+**What happened.** The listening went one rank higher, and its prediction, written down first, held at every point
+tested. At each of the special points the motion's linear part repeats after a number of steps, and that number is
+the order of one simple two-by-two matrix taken modulo the rank.
+
+Something unexpected also showed up. A second kind of special point is not quiet at all: there the object splits into
+a product of two simpler pieces, and on one of them the motion is the simplest chaotic map there is. A check written
+for this turned out to be unable to fail, so it was replaced by one that can, and that one held.
+
+The builder's fixes from the last review all landed.
+
+0 of 19.

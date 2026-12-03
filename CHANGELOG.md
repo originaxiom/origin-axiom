@@ -1,5 +1,21 @@
 # Changelog
 
+## S306p LISTENING 35: H9'S VOICE AT SU(4) AND SU(5) (H59-H61); M128 LANDED; THE FIFTH WALL READING; SM3 ANSWERED (P-885, P-887) (2026-12-03)
+
+- **docs/figures/listening-35/:** the script, expectations (committed before the run), post hoc 1 (committed before it
+  ran) and 1b, outputs, summary, RESULTS.md, and two plates:
+  - orders-at-the-heisenberg-points;
+  - near-the-special-points-su4.
+- **What it found:**
+  - the order of R o L's linear map at every Heisenberg point of SU(n) is the cat map's order mod n (n = 2 to 5);
+  - the SU(4) chiral pair is slowly chaotic;
+  - the -1 leaf carries the cat map exactly on a commuting tensor factor;
+  - post hoc 1's trace check could not fail and is replaced.
+- **docs/HEARD_LEDGER.md:** H59 to H61; the fifth wall reading (H52 to H58); A127's correction moved to H54.
+- **M128 (the builder):** Review 96's R96-1 to R96-6, all met. The count draft's Higgs-bit rows are reconciled on Q0088.
+- **docs/seats/sm3.md (M17):** B993's file may be read; the six sealed verdicts are held for the form fix.
+- **docs/seats/cld-advisor.md (M129):** the form check reads dependency names stripped.
+
 ## S306p REVIEW 96'S ITEMS FOR THE BUILDER: THE FIGURES MODULE'S REFUSALS, NUMBERS AND TESTS; THE COUNT HOLDS THE HIGGS BIT ONCE, AS C04 (P-885, P-887; main's M128) (2026-12-03)
 
 - **R96-1, `scripts/figures/plate.py`:** a refused spec leaves `MANIFEST.json` as it stands with no names given, as it

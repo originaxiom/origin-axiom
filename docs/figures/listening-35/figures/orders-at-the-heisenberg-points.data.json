@@ -1,0 +1,85 @@
+{
+ "caption": "At every Heisenberg point of F_2's SU(n) characters (the commutator a primitive n-th root of unity times I), the order of R o L's linear map on the tangent of the character variety, n = 2 to 5 (all eight points; several coincide), against the order of the cat map [[2, 1], [1, 1]] mod n, computed: 3, 4, 3, 10. They agree at every point, as predicted before the run.",
+ "kind": "scatter",
+ "owner": "docs/figures/listening-35",
+ "plate": "orders-at-the-heisenberg-points",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "order of the linear map",
+   "points": [
+    [
+     2.0,
+     3.0
+    ],
+    [
+     3.0,
+     4.0
+    ],
+    [
+     3.0,
+     4.0
+    ],
+    [
+     4.0,
+     3.0
+    ],
+    [
+     4.0,
+     3.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     5.0,
+     10.0
+    ]
+   ]
+  },
+  {
+   "name": "order of [[2,1],[1,1]] mod n",
+   "points": [
+    [
+     2.0,
+     3.0
+    ],
+    [
+     3.0,
+     4.0
+    ],
+    [
+     4.0,
+     3.0
+    ],
+    [
+     5.0,
+     10.0
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "37300f9d6e40e6dc246fecb6627251b98b0b88a7",
+  "file": "docs/figures/listening-35/listen35_summary.json",
+  "sha256": "df8748ee0853ad69e452db0bbd2b24b9e49db0fea67bc797e9e8e2c9c4b51b27"
+ },
+ "title": "R o L at the Heisenberg points of SU(n): the order of its linear map",
+ "x": {
+  "label": "rank n of SU(n)",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "order",
+  "scale": "linear"
+ }
+}
