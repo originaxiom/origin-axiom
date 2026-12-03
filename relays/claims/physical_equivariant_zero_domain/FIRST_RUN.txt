@@ -1,0 +1,17 @@
+Sealed source e14ea5168. Recorded in stdout-then-stderr order.
+
+python3 relays/claims/physical_equivariant_zero_domain/check.py
+exit 1
+DECISIVE: unconstrained unitary domain dimension 64
+DECISIVE: torus-covariant unitary domain dimension 32
+FAIL Spin(3)-covariant: observed 0, expected 16
+
+python3 relays/claims/physical_equivariant_zero_domain/check.py --omit-off-diagonal
+exit 1
+DECISIVE: unconstrained unitary domain dimension 64
+DECISIVE: torus-covariant unitary domain dimension 32
+FAIL Spin(3)-covariant: observed 32, expected 16
+
+The rank loop iterated over the old row object after elimination assigned
+a new row. Its next pivot read a stale value. Read each value from the
+current row after elimination. The proof, dimensions and control are unchanged.

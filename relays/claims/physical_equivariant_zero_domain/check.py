@@ -20,7 +20,8 @@ def rational_rank(rows):
     pivots = {}
     for coefficients in rows:
         row = [Fraction(coefficient) for coefficient in coefficients]
-        for column, value in enumerate(row):
+        for column in range(len(row)):
+            value = row[column]
             if not value:
                 continue
             if column in pivots:
