@@ -1,0 +1,686 @@
+From f79461656f17414f7fd77da18cea64895b91beed Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Thu, 3 Dec 2026 00:10:10 +0000
+Subject: [PATCH 2/2] M128: Review 96's items for the builder: the figures
+ module refuses instead of crashing and keeps the manifest, its numbers
+ mended, the drawing tests skip only for an unfetched branch; the count holds
+ the Higgs reading's global bit once, as C04 (P-885, P-887)
+
+---
+ CHANGELOG.md                         |  32 +++++
+ PROGRESS_LOG.md                      |  10 ++
+ docs/figures/README.md               |   5 +
+ docs/views/CONTEXT_RECOVERY.md       |   2 +-
+ docs/views/THE_SPINE.md              |   6 +-
+ relays/THE_COUNT_2026-11-30_DRAFT.md |   6 +-
+ scripts/figures/plate.py             |  99 +++++++++++---
+ scripts/figures/style.py             |  25 ++--
+ tests/test_figures_kinds_m124.py     |  16 +--
+ tests/test_figures_plate_m123.py     |  16 +--
+ tests/test_figures_review96_m128.py  | 187 +++++++++++++++++++++++++++
+ 11 files changed, 350 insertions(+), 54 deletions(-)
+ create mode 100644 tests/test_figures_review96_m128.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 2d2044ec4..5d16b5fda 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,37 @@
+ # Changelog
+ 
++## S306p REVIEW 96'S ITEMS FOR THE BUILDER: THE FIGURES MODULE'S REFUSALS, NUMBERS AND TESTS; THE COUNT HOLDS THE HIGGS BIT ONCE, AS C04 (P-885, P-887; main's M128) (2026-12-03)
++
++- **R96-1, `scripts/figures/plate.py`:** a refused spec leaves `MANIFEST.json` as it stands with no names given, as it
++  already did for named specs (M126). Before, the refused plate was dropped from the manifest while the run exited 2.
++- **R96-2, refusals, not tracebacks:**
++  - a series' list path that is missing, and a reference line's path that is missing or whose value is not a number,
++    are refused and name the spec;
++  - `heard` must be a list of the ledger's ids (a string "H38" is refused);
++  - NaN and Infinity are refused, in a seat's file and in any value drawn;
++  - a series' pattern is checked for its groups x and y with the spec's form.
++- **R96-3, `named_in_record`:**
++  - a file is one that resolves inside the repository, so an absolute path, `../` or a link out is refused;
++  - an arc B<n> must name the line: its own Markdown files (the folder's top level) hold the line's name, case and
++    spacing aside. M123's test fixture now names its line.
++- **R96-4, `scripts/figures/style.py`:**
++  - `fmt` keeps six significant digits past 1e6 and below 1e-4;
++  - `nice_ticks` takes each tick as a whole multiple of the step to twelve significant digits, so ticks at 1e-15 no
++    longer collapse to 0;
++  - its docstring names 2.5;
++  - a `bar` plate on a log x axis takes its bar width from the narrowest gap on the page, not log10(0).
++
++  Every plate on main draws the same bytes as before.
++- **R96-5, the two drawing tests** skip only when a seat's branch they read is not fetched (`plate.unfetched`). A source
++  on main that does not draw, or a stale plate, fails.
++- **R96-6, `relays/THE_COUNT_2026-11-30_DRAFT.md`:**
++  - the Higgs reading's global bit leaves both tracked-apart rows (2 to 1, 7 to 6). The scoreboard's C04 is that bit,
++    and Q0088 (VERIFIED) shows the global reading is C04's hypercharge reading, an exact Z_2 torsor;
++  - the independence row says how Q0148's 5 bits sit beside its five switches: another set, sharing two by the cards'
++    definitions, so the floors are consistent.
++- **Tests:** `tests/test_figures_review96_m128.py`, ten, each failing on main's head with M127. Each of 20 changes to
++  the new rules fails a test.
++
+ ## S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-03)
+ 
+ - **`scripts/figures/gallery.py --fragment`:** for a host that wraps the page in its own document skeleton. It writes
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 3540ed194..edd06b572 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -21888,3 +21888,13 @@
+ while it ran now works on a copy, so an interrupted run can no longer leave the record changed.
+ 
+ 0 of 19.
++
++## 2026-12-03 — The figures' last review findings mended, and the count holds one bit once (S306p)
++
++**What happened.** The last review's readers found faults in the code that draws the figures. A figure that could not
++be drawn could drop out of the list of figures, or stop the run with a crash instead of a plain refusal. Some numbers
++printed with too few digits, and very small scales lost their ticks. These are mended, each with a test. In the count
++of choices, one bit was listed twice: once as a choice of its own and once as the joint it has been shown to be. It
++is now counted once.
++
++0 of 19.
+diff --git a/docs/figures/README.md b/docs/figures/README.md
+index 0f5014705..65ad1c76e 100644
+--- a/docs/figures/README.md
++++ b/docs/figures/README.md
+@@ -10,12 +10,17 @@
+   folder's `MANIFEST.json`.
+   Named specs (`plate.py <spec> ...`) redraw only those plates, and the manifest keeps every other plate as it stands
+   (main's M126).
++  A refused spec, named or not, leaves the manifest as it stands, and the run exits 2. A path not in the file, a value
++  that is not a finite number, or a pattern without its groups is a refusal naming the spec, never a traceback
++  (Review 96).
+ - **Check:** `python3 scripts/figures/plate.py --check` writes nothing and says what is not current.
+ - **A seat's output** stays on the seat's branch. Its spec lives here and names it as `<branch>:<path>`. The plate and
+   its data are written in this folder.
+ - **What a plate carries:** a caption in plain words; its source, the file's SHA-256 and the commit; "Nothing compared
+   with data"; and only reference lines the record names, each citing where (an arc, a register row, a heard line or a
+   file).
++  - An arc names the line when its own Markdown holds the line's name.
++  - A file is one inside the repository: an absolute path, `../` or a link out is refused.
+ - **What the module writes:** the SVG plates, their data and `MANIFEST.json`, and nothing else.
+ - **The gallery (main's M125):** `python3 scripts/figures/gallery.py OUT.html` writes one self-contained page outside
+   the repository. It holds every plate in the manifest, grouped by line, each with its SVG inline and, in text, its
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 2b39c32a2..9063551ec 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -53,6 +53,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S306p REVIEW 96'S ITEMS FOR THE BUILDER: THE FIGURES MODULE'S REFUSALS, NUMBERS AND TESTS; THE COUNT HOLDS THE HIGGS BIT ONCE, AS C04 (P-885, P-887; main's M128) (2026-12-03)”
+ - “S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-03)”
+ - “S306p REVIEW 96 ENTERED (B2027): NINE OF NINE PLANTS CAUGHT; MAIN'S CAPTIONS AND OVERSTATED LINES CORRECTED; THE FOURTH WALL READING (P-885, P-887) (2026-12-03)”
+ - “S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)”
+@@ -60,7 +61,6 @@
+ - “S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)”
+ - “S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)”
+ - “S306p THE FIGURES MODULE, PATCH 3: THE SEATS' DATA FORM (P-887; main's M123 point 5) (2026-12-02)”
+-- “S306p THE FIGURES MODULE, PATCH 2: THE ADVISORY (P-887; main's M123 point 4) (2026-12-02)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index f6ca67862..416934b9a 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1616 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1617 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2016,3 +2016,7 @@
+ - — `test_queue_split_rule_m117.py` 
+ - — `test_review95_m120.py` 
+ - — `test_seen_first_line_m118.py` 
++
++## 2026-12-03
++
++- — `test_figures_review96_m128.py` 
+diff --git a/relays/THE_COUNT_2026-11-30_DRAFT.md b/relays/THE_COUNT_2026-11-30_DRAFT.md
+index cd0e86308..bc5e0051e 100644
+--- a/relays/THE_COUNT_2026-11-30_DRAFT.md
++++ b/relays/THE_COUNT_2026-11-30_DRAFT.md
+@@ -53,11 +53,11 @@
+ | frame A | nine A-joints, S02, S03 chosen; A01, A10 fitted; S01 an ansatz | 14 | the scoreboard |
+ | the identification price | the words that name the object's structures as physical ones | 13 | B1266, P-418 |
+ | the root | the choice of ordering among the census's thirteen, and the restriction ("a knot complement in S^3") counted once | 1 on nine orderings: with built-ins only on M4 and M8; with the frame's own S02 ("orientable") and S03 (torsion-free H_1) doing the restriction's work on D1, D2, D5, M1, M2, M3 and M5 (on D1 and D2 "orientable" alone). 2 on D4 and M6, where S03 does not do it (two-cusped members with H_1 = Z + Z tie m004; D4 printed undecided by its rule and is no post hoc). On D3 and M7 m004 is not first under any restriction. | Q0168 (the census) and Q0169 (S03), both VERIFIED 2026-12-02; P-886 |
+-| tracked apart from C01 to C09 | the hand, and the Higgs reading's global bit. [2026-12-02, the builder at main's M121, carrying main's word of M110 on the physical seat's overlap caution (chat1's A102 § 2).] Why apart: no dependency proof yet settles whether either is one of C01 to C09 or independent of them, and counting them inside frame C's twelve, or adding them to it, would each assume the answer | 2, apart from frame C's joints | Q0076, Q0088 (banked); chat1's A102 § 2 |
+-| tracked apart until a dependency proof merges them | the hand and the single tick's direction, one entry since Q0076 (on the register the hand is one relation that holds in every naming; what is left is the single tick's direction, trace 1 against -1, which the double tick does not see); the Higgs reading's global bit, which Q0088 shows is C04's hypercharge reading and an exact Z_2 torsor; the parity filter's bit; the Galois sign (one chosen bit, Q0042); the reduction to Gamma(3) the chiral bridge carries; the CP moment's channel; the choice between the two level-5 Weil classes | 7, some possibly the same | Q0076, Q0088, Q0042 (banked); Q0059, Q0075, Q0078 (banked); P-847; agy's C87 |
++| tracked apart from C01 to C09 | the hand. [2026-12-02, the builder at main's M121, carrying main's word of M110 on the physical seat's overlap caution (chat1's A102 § 2).] Why apart: no dependency proof yet settles whether it is one of C01 to C09 or independent of them, and counting it inside frame C's twelve, or adding it to it, would each assume the answer. [2026-12-03, Review 96, R96-6.] The Higgs reading's global bit has left this row, because it is C04 itself. The scoreboard's C04 is "the Higgs reading (S~, S, S): its global bit", CHOSEN. Q0088 (VERIFIED) shows that this global reading is C04's hypercharge reading and an exact Z_2 torsor, while the relative reading (up opposite to down and lepton) is forced at no bit. It is counted once, as C04, inside frame C's twelve | 1, apart from frame C's joints | Q0076, Q0088 (banked); chat1's A102 § 2; the scoreboard's C04 |
++| tracked apart until a dependency proof merges them | the hand and the single tick's direction, one entry since Q0076 (on the register the hand is one relation that holds in every naming; what is left is the single tick's direction, trace 1 against -1, which the double tick does not see); the parity filter's bit; the Galois sign (one chosen bit, Q0042); the reduction to Gamma(3) the chiral bridge carries; the CP moment's channel; the choice between the two level-5 Weil classes. [2026-12-03, Review 96, R96-6.] The Higgs reading's global bit, listed here until now, is merged: by Q0088 and the scoreboard it is C04, counted in frame C, not here | 6, some possibly the same | Q0076, Q0088, Q0042 (banked); Q0059, Q0075, Q0078 (banked); P-847; agy's C87 |
+ | the fourth dimension | the stationary object supplies none: bulk, collar and boundary cylinder are 3-dimensional, Cl(3, 0) has no chirality grading, and so(1, 3) has no nonzero map to u(N) or compact e_6; over warped extensions of the hyperbolic 3-manifold, four of the six signature and Lambda cells admit Einstein solutions, and the card prices the extension at 4 unforced structural choices. Frames A and C build no 4D extension, so these choices enter only a reading that does (milestone 2) | 4, on the warped class only | Q0159 (banked; roadmap step 7, a proved obstruction over a stated class) |
+ | the cusp's end condition | FL-08 prices the two line classes only. With the boundary free, the frame's flat Q_8 bundle has three moduli (P-635), and all three move the cusp; holding the cusp at -1 is one discrete end condition that removes them. S01, a flat bundle with no continuous moduli (FL-02), is that condition on the punctured fibre, so it is counted inside S01, not as a new entry: main's reading, for chat1's cold read | 0 new (inside S01) | Q0034 (banked); P-635; FL-02 |
+-| independence, on one joint ledger | five switches, each seen by an invariant of its own and none implied by the other four: S02's orientation, C04's hypercharge reading, the doublet parity +P_5, the matter parity P_M, the boundary cusp's localization (R = I_5 over F_2) | at least 5 independent | Q0090 (banked). The five operators sit side by side, not in one system; step 6's floor, in one common system and over a stated class of principles, is still owed (Q0148 offered) |
++| independence, on one joint ledger | five switches, each seen by an invariant of its own and none implied by the other four: S02's orientation, C04's hypercharge reading, the doublet parity +P_5, the matter parity P_M, the boundary cusp's localization (R = I_5 over F_2) | at least 5 independent | Q0090 (banked). The five operators sit side by side, not in one system; step 6's floor, in one common system and over a stated class of principles, is still owed (Q0148 offered). [2026-12-03, Review 96, R96-6.] Q0148's 5 bits are consistent with this row: they count another set of switches, six in one 150-dimensional system. By the two cards' definitions they share two switches with this row: S02's orientation (both the choice r = 1 or 2 of the level-3 Weil representation) and the doublet parity (both the projector on P_5 = diag(-1, -1, -1, +1, +1)). Q0148's other four are the single tick's direction, the monodromy pencil's sign, and the Galois sign and the level-5 Weil class, which merge into one bit. Each floor bounds its own set and neither bounds the other's; a floor on their union needs one common system (Q0172, at banking) |
+ 
+ ## What is banked since the 2026-11-06 count, and what it changes
+ 
+diff --git a/scripts/figures/plate.py b/scripts/figures/plate.py
+index cc49165e6..9b9481152 100644
+--- a/scripts/figures/plate.py
++++ b/scripts/figures/plate.py
+@@ -16,8 +16,8 @@
+                 (a list may be a table: its values are the items; "absent": "skip" leaves out an item that lacks x or
+                  y, a thread not yet in the weave, and without it such an item is refused)
+      "reference_lines": [{"axis": "x" | "y", "value": <number> | "<its path in the JSON>", "name": "<its name>",
+-                          "named_in": "<where the record names it: an arc B<n>, a register row P-<n>, a heard line
+-                                      H<n>, or a file of the repository>"}],
++                          "named_in": "<where the record names it: an arc B<n> whose own Markdown holds the line's
++                                      name, a register row P-<n>, a heard line H<n>, or a file inside the repository>"}],
+      "heard": ["H38", ...]}           (optional: the heard ledger's lines the plate draws)
+ 
+ KIND "categories" [main's M124]: one bar per category and series, its count printed on it, for a count by modulus or by
+@@ -54,12 +54,15 @@
+ bytes (style.py draws without a plotting library).
+ 
+     python3 scripts/figures/plate.py [SPEC ...]      # every spec under frontier/, relays/ and docs/figures/ if none given;
+-                                                     # named specs redraw those plates, and the manifest keeps the rest
++                                                     # named specs redraw those plates, and the manifest keeps the rest;
++                                                     # a refusal leaves the manifest as it stands
+     python3 scripts/figures/plate.py --check         # writes nothing; exit 1 if a plate or the manifest is not current
+-Exit 0 when every plate holds, 1 when one does not, 2 when a spec does not hold its form."""
++Exit 0 when every plate holds, 1 when one does not, 2 when a spec does not hold its form or its data cannot be drawn
++(a path not in the file, a value that is not a finite number): a refusal, never a traceback."""
+ import hashlib
+ import importlib.util
+ import json
++import math
+ import pathlib
+ import re
+ import subprocess
+@@ -78,6 +81,7 @@
+ KINDS = ("line", "scatter", "bar", "categories")
+ KEYS = {"plate", "title", "caption", "line", "data", "kind", "x", "y", "series"}
+ OPTIONAL = {"reference_lines", "heard", "categories"}
++HEARD_ID = re.compile(r"H\d+")
+ NOTHING_COMPARED = "Nothing compared with data."
+ 
+ 
+@@ -141,6 +145,11 @@
+                 bad.append("series %d names a file the data does not hold: %r" % (i, s.get("data", "")))
+             elif isinstance(s, dict) and s.get("absent", "skip") != "skip":
+                 bad.append("series %d: absent is \"skip\" or not given" % i)
++            elif isinstance(s, dict) and "pattern" in s and not _groups(s["pattern"], ("x", "y")):
++                bad.append("series %d: its pattern does not compile with groups x and y" % i)
++    heard = spec.get("heard", [])
++    if not isinstance(heard, list) or not all(isinstance(h, str) and HEARD_ID.fullmatch(h) for h in heard):
++        bad.append("its heard lines are a list of the ledger's ids (H<n>)")
+     for i, r in enumerate(spec.get("reference_lines") or [], 1):
+         if not isinstance(r, dict) or r.get("axis") not in ("x", "y") or not isinstance(r.get("name"), str) \
+                 or "value" not in r or not isinstance(r.get("named_in"), str):
+@@ -148,6 +157,14 @@
+     return bad
+ 
+ 
++def _groups(rx, names):
++    """true when the expression compiles and holds every named group"""
++    try:
++        return set(names) <= set(re.compile(rx).groupindex)
++    except (re.error, TypeError):
++        return False
++
++
+ def _data_keys(data):
+     """the keys a spec's data gives ("" for one file), or None when it is neither a file nor a table of files"""
+     if isinstance(data, str) and data:
+@@ -199,25 +216,54 @@
+     return bad
+ 
+ 
+-def named_in_record(where, root=ROOT):
+-    """true when the record has the place a reference line cites"""
++def _words(text):
++    return " ".join(str(text).lower().split())
++
++
++def named_in_record(where, root=ROOT, name=None):
++    """true when the record has the place a reference line cites. An arc B<n> must also name the line: with the line's
++    name given, the text of the arc's own Markdown files (its folder's top level) holds that name, case and spacing
++    aside (Review 96, R96-3). A file is one inside the repository: an absolute path, one that climbs out with ../,
++    or a link that leads out is not the record's"""
+     root = pathlib.Path(root)
+     m = re.fullmatch(r"B(\d+)", where)
+     if m:
+-        return any(root.glob("frontier/B%s_*" % m.group(1)))
++        arcs = [a for a in root.glob("frontier/B%s_*" % m.group(1)) if a.is_dir()]
++        if name is None:
++            return bool(arcs)
++        return any(_words(name) in _words(f.read_text(encoding="utf-8", errors="replace"))
++                   for a in arcs for f in sorted(a.glob("*.md")) if f.is_file())
+     if re.fullmatch(r"P-\d+", where):
+         reg = root / "docs" / "POINT_REGISTER.md"
+         return reg.is_file() and ("| %s |" % where) in reg.read_text(encoding="utf-8", errors="replace")
+     if re.fullmatch(r"H\d+", where):
+         led = root / "docs" / "HEARD_LEDGER.md"
+         return led.is_file() and ("| %s |" % where) in led.read_text(encoding="utf-8", errors="replace")
+-    return (root / where).is_file()
++    f = (root / where).resolve()                     # an absolute path, ../ or a link out all resolve outside the root
++    return f.is_file() and root.resolve() in f.parents
++
++
++def _on_branch(spec_path, data):
++    """true when a spec's data names a file on a seat's branch ("<branch>:<path>"), not one of this tree"""
++    return bool(re.fullmatch(r"[A-Za-z0-9._/-]+:[^:]+", data)) and not (pathlib.Path(spec_path).parent / data).exists()
++
++
++def unfetched(spec_path, root=ROOT):
++    """the seats' branches a spec reads that this clone has not fetched (no origin/<branch>): the only reason a plate
++    on main may go undrawn here (Review 96, R96-5). Every other source is on main and must draw"""
++    try:
++        data = json.loads(pathlib.Path(spec_path).read_text(encoding="utf-8"))["data"]
++    except (OSError, ValueError, KeyError, TypeError):
++        return []
++    files = list(data.values()) if isinstance(data, dict) else [data]
++    branches = sorted({d.split(":", 1)[0] for d in files if isinstance(d, str) and _on_branch(spec_path, d)})
++    return [b for b in branches if _git(root, "rev-parse", "--verify", "-q", "origin/%s^{commit}" % b)[0] != 0]
+ 
+ 
+ def read_source(spec_path, data, root=ROOT):
+     """(bytes, {"file", "sha256", "commit", "branch"?}) of the committed output, or raises ValueError"""
+     root = pathlib.Path(root)
+-    if re.fullmatch(r"[A-Za-z0-9._/-]+:[^:]+", data) and not (spec_path.parent / data).exists():
++    if _on_branch(spec_path, data):
+         branch, path = data.split(":", 1)
+         ref = "origin/" + branch
+         rc, raw = _git(root, "show", "%s:%s" % (ref, path), text=False)
+@@ -261,9 +307,9 @@
+             ok = isinstance(s, dict) and set(s) == {"name", "points"} and isinstance(s["name"], str) and \
+                 isinstance(s["points"], list) and s["points"] and all(
+                     isinstance(p, list) and len(p) == 2 and all(isinstance(v, (int, float)) and not isinstance(v, bool)
+-                                                                for v in p) for p in s["points"])
++                                                                and math.isfinite(v) for v in p) for p in s["points"])
+             if not ok:
+-                bad.append("series %d holds a name and points [[x, y], ...] of numbers, and nothing else" % i)
++                bad.append("series %d holds a name and points [[x, y], ...] of numbers, each finite, and nothing else" % i)
+     src = d.get("source")
+     if "source" in d and (not isinstance(src, dict) or not isinstance(src.get("seat"), str) or not src.get("seat")):
+         bad.append("its source names the seat")
+@@ -324,8 +370,12 @@
+         else:
+             if key not in parsed:
+                 parsed[key] = json.loads(raws[key].decode("utf-8"))
++            try:
++                items = _items(walk(parsed[key], s["list"]))
++            except (KeyError, IndexError, TypeError, ValueError, AttributeError):
++                raise ValueError("series %r: its list %s is not in its file" % (s["name"], s["list"]))
+             pts = []
+-            for item in _items(walk(parsed[key], s["list"])):
++            for item in items:
+                 try:
+                     pts.append([float(walk(item, s["x"])), float(walk(item, s["y"]))])
+                 except (KeyError, IndexError, TypeError):
+@@ -346,8 +396,17 @@
+                 raise ValueError("reference line %r reads a path, which needs one file" % r["name"])
+             if parsed is None:
+                 parsed = json.loads(raw.decode("utf-8"))
+-            v = walk(parsed, v)
+-        refs.append({"axis": r["axis"], "value": float(v), "name": r["name"], "named_in": r["named_in"]})
++            try:
++                v = walk(parsed, v)
++            except (KeyError, IndexError, TypeError, ValueError, AttributeError):
++                raise ValueError("reference line %r: %s is not in its file" % (r["name"], r["value"]))
++        if isinstance(v, bool) or not isinstance(v, (int, float, str)):
++            raise ValueError("reference line %r: its value is not a number" % r["name"])
++        try:
++            v = float(v)
++        except ValueError:
++            raise ValueError("reference line %r: its value %r is not a number" % (r["name"], v))
++        refs.append({"axis": r["axis"], "value": v, "name": r["name"], "named_in": r["named_in"]})
+     return refs
+ 
+ 
+@@ -378,14 +437,20 @@
+     if bad:
+         raise ValueError("%s: %s" % (spec_path.name, "; ".join(bad)))
+     for r in spec.get("reference_lines") or []:
+-        if not named_in_record(r["named_in"], root):
++        if not named_in_record(r["named_in"], root, r["name"]):
+             raise ValueError("%s: reference line %r cites %s, which the record does not hold" % (
+                 spec_path.name, r["name"], r["named_in"]))
+     several = isinstance(spec["data"], dict)
+     raws, srcs = {}, {}
+     for key, d in (sorted(spec["data"].items()) if several else [("", spec["data"])]):
+         raws[key], srcs[key] = read_source(spec_path, d, root)
+-    series, refs = points(spec, raws)
++    try:
++        series, refs = points(spec, raws)
++    except ValueError as exc:                        # every refusal names its spec
++        raise ValueError("%s: %s" % (spec_path.name, exc))
++    if not all(math.isfinite(v) for s in series for p in s["points"] for v in p) or \
++            not all(math.isfinite(r["value"]) for r in refs):
++        raise ValueError("%s: a value drawn is not a finite number (NaN or Infinity)" % spec_path.name)
+     folder, owner = where(spec_path, srcs[min(srcs)], root)
+     if several:
+         stamp = [owner] + ["%s: %s%s, SHA-256 %s, commit %s" % (k, s["file"], (" on " + s["branch"]) if s.get("branch")
+@@ -473,7 +538,7 @@
+     if check:
+         if paths and (not mf.is_file() or mf.read_text(encoding="utf-8") != manifest):
+             stale.append(MANIFEST)
+-    elif (entries or mf.is_file()) and not (named and problems):
++    elif (entries or mf.is_file()) and not problems:      # a refusal leaves the manifest as it stands (R96-1)
+         mf.parent.mkdir(parents=True, exist_ok=True)
+         mf.write_text(manifest, encoding="utf-8")
+     for b in problems:
+diff --git a/scripts/figures/style.py b/scripts/figures/style.py
+index 7ab36e9aa..c2c329150 100644
+--- a/scripts/figures/style.py
++++ b/scripts/figures/style.py
+@@ -38,9 +38,10 @@
+     """a number as a plate prints it: at most six significant digits, no trailing zeros, no exponent below 1e6"""
+     if v == 0:
+         return "0"
+-    if abs(v) >= 1e6 or abs(v) < 1e-4:
+-        return ("%.3g" % v).replace("e+0", "e").replace("e-0", "e-").replace("e+", "e")
+-    s = "%.6g" % v
++    s = "%.6g" % v                              # past 1e6 and below 1e-4 this is already an exponent form
++    if "e" in s:
++        mant, exp = s.split("e")
++        return "%se%d" % (mant, int(exp))       # 1.5e-05 -> 1.5e-5, 1.23457e+06 -> 1.23457e6
+     return s
+ 
+ 
+@@ -49,20 +50,15 @@
+ 
+ 
+ def nice_ticks(lo, hi, n=6):
+-    """ticks at 1, 2 or 5 times a power of ten covering [lo, hi]"""
++    """ticks at 1, 2, 2.5 or 5 times a power of ten covering [lo, hi]. Each tick is a whole multiple of the step, kept to
++    twelve significant digits (not twelve decimal places: a range of 1e-15 keeps its ticks)"""
+     if hi == lo:
+         hi, lo = hi + (abs(hi) or 1) * 0.5, lo - (abs(lo) or 1) * 0.5
+     raw = (hi - lo) / max(1, n - 1)
+     mag = 10 ** math.floor(math.log10(raw))
+     step = next(m * mag for m in (1, 2, 2.5, 5, 10) if m * mag >= raw)
+-    start = math.floor(lo / step) * step
+-    ticks, t = [], start
+-    while t <= hi + step * 1e-9:
+-        ticks.append(round(t, 12))
+-        t += step
+-    if ticks[-1] < hi:
+-        ticks.append(round(t, 12))
+-    return ticks
++    k0, k1 = math.floor(lo / step), math.ceil(hi / step - 1e-9)
++    return [float("%.12g" % (k * step)) for k in range(k0, k1 + 1)]
+ 
+ 
+ def log_ticks(lo, hi):
+@@ -192,9 +188,8 @@
+                            % (cx + w / 2, min(top, base) - 5, SIZE["tick"], fmt(y)))
+             continue
+         if kind == "bar":
+-            xsorted = sorted(set(xs))
+-            gap = min((b - a for a, b in zip(xsorted, xsorted[1:])), default=1)
+-            w = abs(sx(gap) - sx(0)) * 0.7 / n if len(xsorted) > 1 else 24
++            xsorted = sorted(set(xs))           # the narrowest gap on the page, so a log x axis never takes log10(0)
++            w = min(sx(b) - sx(a) for a, b in zip(xsorted, xsorted[1:])) * 0.7 / n if len(xsorted) > 1 else 24
+             for x, y in pts:
+                 cx = sx(x) - w * n / 2 + w * i
+                 top, base = sy(y), sy(max(y0, 0) if y_ax.get("scale") != "log" else y0)
+diff --git a/tests/test_figures_kinds_m124.py b/tests/test_figures_kinds_m124.py
+index 90844f800..d43d48c8a 100644
+--- a/tests/test_figures_kinds_m124.py
++++ b/tests/test_figures_kinds_m124.py
+@@ -186,18 +186,16 @@
+                                   "docs/figures/heard-ledger-by-wall-reading",
+                                   "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/halving-by-modulus"])
+ def test_main_s_hand_drawn_plates_are_drawn_by_the_module(name):
+-    """the four specs of M124; where a seat's branch is not fetched here, or the ledger has moved since its plate was
+-    drawn, the plate is still the one the manifest names"""
++    """the four specs of M124. Each skips only where a seat's branch it reads is not fetched here; a source on main that
++    does not draw, or a plate that is stale (the ledger moved since it was drawn), fails (Review 96, R96-5)"""
+     sp = ROOT / (name + ".plate.json")
+     assert sp.is_file()
+     entry = [e for e in json.loads((ROOT / PL.MANIFEST).read_text())["plates"]
+              if e["spec"] == sp.relative_to(ROOT).as_posix()]
+     assert len(entry) == 1 and (ROOT / entry[0]["svg"]).is_file()
+     assert not (json.loads(sp.read_text()).get("reference_lines"))           # none named in the record for these
+-    try:
+-        text = PL.build(sp, ROOT)[0]
+-    except ValueError as exc:
+-        pytest.skip("a source is not readable here: %s" % exc)
+-    if name.endswith("heard-ledger-by-wall-reading") and text != (ROOT / entry[0]["svg"]).read_text(encoding="utf-8"):
+-        pytest.skip("the ledger has moved since its plate was drawn: regenerate it")
+-    assert text == (ROOT / entry[0]["svg"]).read_text(encoding="utf-8")
++    missing = PL.unfetched(sp, ROOT)
++    if missing:
++        pytest.skip("a seat's branch is not fetched here: %s" % ", ".join(missing))
++    assert PL.build(sp, ROOT)[0] == (ROOT / entry[0]["svg"]).read_text(encoding="utf-8"), \
++        "the plate is stale: run plate.py on its spec"
+diff --git a/tests/test_figures_plate_m123.py b/tests/test_figures_plate_m123.py
+index 273948d25..5f54248da 100644
+--- a/tests/test_figures_plate_m123.py
++++ b/tests/test_figures_plate_m123.py
+@@ -46,7 +46,7 @@
+     g = _g(repo)
+     arc = repo / "frontier" / "B7_an_arc" / "verification"
+     arc.mkdir(parents=True)
+-    (repo / "frontier" / "B7_an_arc" / "FINDINGS.md").write_text("# B7 — an arc\n")
++    (repo / "frontier" / "B7_an_arc" / "FINDINGS.md").write_text("# B7 — an arc\n\nThe bound is 0.9428.\n")   # names the line (R96-3)
+     (arc / "out.json").write_text(json.dumps(data or DATA))
+     (arc / "run.txt").write_text("level 2: 0.88\nlevel 3: 0.99\nlevel 4: 0.95\nnoise 9: 9\n")
+     (arc / "two.plate.json").write_text(json.dumps(spec or _spec()))
+@@ -165,13 +165,13 @@
+ 
+ 
+ def test_the_tower_plate_on_main_is_what_its_data_gives():
+-    """main's first case, the Markoff tower's two sectors, from agy-002's committed output; where that branch is not
+-    fetched here, the plate on main is still the one its manifest names"""
++    """main's first case, the Markoff tower's two sectors, from agy-002's committed output. It skips only where that
++    branch is not fetched here; with the source readable, a plate that does not draw, or draws other bytes, fails
++    (Review 96, R96-5)"""
+     sp = ROOT / "docs" / "figures" / "markoff-tower-two-sectors.plate.json"
+     svg = ROOT / "docs" / "figures" / "markoff-tower-two-sectors.svg"
+     assert sp.is_file() and svg.is_file()
+-    try:
+-        text = PL.build(sp, ROOT)[0]
+-    except ValueError as exc:
+-        pytest.skip("the seat's branch is not fetched here: %s" % exc)
+-    assert text == svg.read_text(encoding="utf-8")
++    missing = PL.unfetched(sp, ROOT)
++    if missing:
++        pytest.skip("the seat's branch is not fetched here: %s" % ", ".join(missing))
++    assert PL.build(sp, ROOT)[0] == svg.read_text(encoding="utf-8"), "the plate is stale: run plate.py on its spec"
+diff --git a/tests/test_figures_review96_m128.py b/tests/test_figures_review96_m128.py
+new file mode 100644
+index 000000000..9c6f8f183
+--- /dev/null
++++ b/tests/test_figures_review96_m128.py
+@@ -0,0 +1,187 @@
++"""2026-12-03 (main's M128; Review 96, B2027; register rows P-885, P-887): the real faults Review 96's readers found in
++the figures module and in the count's draft, each with a test that fails on main's head before this patch.
++
++R96-1 a refusal leaves the manifest as it stands, with no names as with names; R96-2 a path not in the file, a value that
++is not a number, a heard id that is not a list, NaN and Infinity end in "refused" and exit 2, never a traceback; R96-3 a
++reference line's file is inside the repository, and an arc B<n> names the line in its own text; R96-4 the style's
++numbers; R96-5 a plate on main may go undrawn only for a seat's branch not fetched here; R96-6 the count's draft holds
++the Higgs reading's global bit once, as C04. On repositories built here, with made-up data, except R96-5 and R96-6."""
++import importlib.util
++import inspect
++import io
++import json
++import pathlib
++import re
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++spec = importlib.util.spec_from_file_location("plate_for_m128", ROOT / "scripts" / "figures" / "plate.py")
++PL = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(PL)
++ST = PL.STYLE
++COUNT = ROOT / "relays" / "THE_COUNT_2026-11-30_DRAFT.md"
++
++DATA = {"levels": [{"n": 2, "a": 0.88}, {"n": 3, "a": 0.99}, {"n": 4, "a": 0.95}], "bound": 0.9428, "word": "high"}
++
++
++def _g(repo):
++    return lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=repo, check=True,
++                                     capture_output=True, text=True).stdout
++
++
++def _spec(**kw):
++    s = {"plate": "the-tower", "title": "The tower", "caption": "The leading value, level by level, of one sector.",
++         "line": "the tower", "data": "out.json", "kind": "line", "x": {"label": "level n"}, "y": {"label": "value"},
++         "series": [{"name": "A", "list": "levels", "x": "n", "y": "a"}]}
++    s.update(kw)
++    return s
++
++
++def _repo(tmp_path, specs, data=None, findings="# B7 — an arc\n\nThe bound is 0.9428.\n"):
++    """an arc B7 with one output and the specs given ({file name: spec})"""
++    repo = tmp_path / "repo"
++    arc = repo / "frontier" / "B7_an_arc"
++    (arc / "verification").mkdir(parents=True)
++    (arc / "FINDINGS.md").write_text(findings)
++    (arc / "verification" / "out.json").write_text(data if isinstance(data, str) else json.dumps(data or DATA))
++    for name, s in specs.items():
++        (arc / "verification" / name).write_text(json.dumps(s))
++    g = _g(repo)
++    g("init", "-q", "-b", "main")
++    g("add", "-A")
++    g("commit", "-q", "-m", "an arc")
++    return repo, arc / "verification"
++
++
++def _run(repo, *paths):
++    buf = io.StringIO()
++    code = PL.run([str(p) for p in paths] or None, root=repo, out=buf)
++    return code, buf.getvalue()
++
++
++def test_r96_1_a_refusal_with_no_names_leaves_the_manifest_as_it_stands(tmp_path):
++    repo, v = _repo(tmp_path, {"a.plate.json": _spec(), "b.plate.json": _spec(plate="the-other")})
++    assert _run(repo)[0] == 0
++    mf = repo / PL.MANIFEST
++    before = mf.read_bytes()
++    assert [e["plate"] for e in json.loads(before)["plates"]] == ["the-other", "the-tower"]
++    (v / "b.plate.json").write_text(json.dumps(_spec(plate="the-other", kind="pie")))      # b now refused
++    code, text = _run(repo)
++    assert code == 2 and "refused: b.plate.json" in text
++    assert mf.read_bytes() == before                  # the refused plate is not dropped from the manifest
++
++
++@pytest.mark.parametrize("change, words", [
++    ({"series": [{"name": "A", "list": "rungs", "x": "n", "y": "a"}]}, "its list rungs is not in its file"),
++    ({"reference_lines": [{"axis": "y", "value": "ceiling", "name": "the bound", "named_in": "B7"}]},
++     "ceiling is not in its file"),
++    ({"reference_lines": [{"axis": "y", "value": "word", "name": "the bound", "named_in": "B7"}]}, "is not a number"),
++    ({"reference_lines": [{"axis": "y", "value": "levels", "name": "the bound", "named_in": "B7"}]}, "is not a number"),
++])
++def test_r96_2_a_path_not_in_the_file_or_a_value_not_a_number_is_refused(tmp_path, change, words):
++    repo, v = _repo(tmp_path, {"a.plate.json": _spec(**change)})
++    code, text = _run(repo)                           # on main's head: a KeyError or ValueError traceback
++    assert code == 2 and "refused: a.plate.json" in text and words in text, text
++    assert not (repo / PL.MANIFEST).exists()
++
++
++def test_r96_2_heard_is_a_list_of_ids_and_nan_or_infinity_is_refused(tmp_path):
++    for heard in ("H38", "", ["H38", "38"], [38], {"H38": 1}):
++        assert any("heard lines are a list" in b for b in PL.spec_problems(_spec(heard=heard))), heard
++    assert PL.spec_problems(_spec(heard=["H38", "H5"])) == [] and PL.spec_problems(_spec()) == []
++    # a seat's file in the form plate-data/1
++    good = {"format": "plate-data/1", "x": {"label": "x"}, "y": {"label": "y"}, "source": {"seat": "agy-002"},
++            "series": [{"name": "a", "points": [[1, 2.0], [2, 3.0]]}]}
++    assert PL.seat_data_problems(good) == []
++    for bad in (float("nan"), float("inf"), float("-inf")):
++        seat = json.loads(json.dumps(good))
++        seat["series"][0]["points"][1][1] = bad
++        assert any("each finite" in b for b in PL.seat_data_problems(seat)), bad
++    # the same in any JSON output: Python's reader takes NaN and Infinity, so the plate refuses them
++    repo, v = _repo(tmp_path, {"a.plate.json": _spec()}, data=json.dumps(DATA).replace("0.99", "NaN"))
++    code, text = _run(repo)
++    assert code == 2 and "not a finite number" in text, text
++    # a series' pattern is read for its groups x and y, not at drawing time
++    assert any("groups x and y" in b for b in PL.spec_problems(_spec(series=[{"name": "A", "pattern": r"(?P<y>\d)"}])))
++    assert any("groups x and y" in b for b in PL.spec_problems(_spec(series=[{"name": "A", "pattern": "("}])))
++
++
++def test_r96_3_a_cited_file_is_inside_the_repository_and_an_arc_names_the_line(tmp_path):
++    repo, v = _repo(tmp_path, {"a.plate.json": _spec()}, findings="# B7 — an arc\n\nThe   Bound is 0.9428.\n")
++    outside = tmp_path / "outside.md"
++    outside.write_text("anything\n")
++    (repo / "docs").mkdir()
++    (repo / "docs" / "note.md").write_text("a note\n")
++    (repo / "docs" / "link.md").symlink_to(outside)                        # a link inside that leads out
++    for where, ok in (("docs/note.md", True), (str(outside), False), ("../outside.md", False),
++                      ("docs/../../outside.md", False), ("docs/link.md", False), ("docs/nothing.md", False),
++                      ("", False)):
++        assert PL.named_in_record(where, repo) is ok, where
++    # an arc: its own Markdown holds the line's name, case and spacing aside
++    assert PL.named_in_record("B7", repo, "the bound") is True
++    assert PL.named_in_record("B7", repo, "the ceiling") is False
++    assert PL.named_in_record("B8", repo, "the bound") is False
++    s = _spec(reference_lines=[{"axis": "y", "value": "bound", "name": "the ceiling", "named_in": "B7"}])
++    (v / "a.plate.json").write_text(json.dumps(s))
++    code, text = _run(repo)
++    assert code == 2 and "cites B7, which the record does not hold" in text
++    s["reference_lines"][0].update(name="the outside", named_in=str(outside))
++    (v / "a.plate.json").write_text(json.dumps(s))
++    code, text = _run(repo)
++    assert code == 2 and "which the record does not hold" in text
++
++
++def test_r96_4_the_styles_numbers():
++    assert ST.fmt(1234567) == "1.23457e6" and ST.fmt(-2.5e7) == "-2.5e7" and ST.fmt(1e6) == "1e6"
++    assert ST.fmt(1.5e-5) == "1.5e-5" and ST.fmt(1e-15) == "1e-15" and ST.fmt(0.123456789) == "0.123457"
++    assert ST.fmt(12) == "12" and ST.fmt(0) == "0"
++    ticks = ST.nice_ticks(1e-15, 3e-15)
++    assert ticks == [1e-15, 1.5e-15, 2e-15, 2.5e-15, 3e-15] and len(set(ticks)) == 5     # none collapses to 0
++    assert ST.nice_ticks(0.66, 0.99) == [0.6, 0.7, 0.8, 0.9, 1.0] and ST.nice_ticks(5, 5)[0] == 2.0
++    assert "1, 2, 2.5 or 5" in ST.nice_ticks.__doc__
++    bar = {"title": "t", "caption": "c", "stamp": [], "kind": "bar", "x": {"label": "x", "scale": "log"},
++           "y": {"label": "y"}, "series": [{"name": "A", "points": [[1, 1.0], [10, 2.0], [100, 3.0]]}]}
++    body = ST.svg(bar)                                # on main's head: math domain error, log10(0)
++    assert body.count("<rect x=") == 3 and ST.svg(dict(bar, series=[{"name": "A", "points": [[10, 1.0]]}]))
++
++
++def test_r96_5_a_plate_on_main_goes_undrawn_only_for_a_branch_not_fetched(tmp_path):
++    repo, v = _repo(tmp_path, {"a.plate.json": _spec(), "b.plate.json": _spec(plate="b", data="seat/x:relays/out.json")})
++    assert PL.unfetched(v / "a.plate.json", repo) == []                    # on main: it must draw
++    assert PL.unfetched(v / "b.plate.json", repo) == ["seat/x"]
++    g = _g(repo)
++    g("update-ref", "refs/remotes/origin/seat/x", "HEAD")
++    assert PL.unfetched(v / "b.plate.json", repo) == []
++    # the two drawing tests skip on that alone, not on any ValueError
++    for path, name in (("tests/test_figures_plate_m123.py", "test_the_tower_plate_on_main_is_what_its_data_gives"),
++                       ("tests/test_figures_kinds_m124.py", "test_main_s_hand_drawn_plates_are_drawn_by_the_module")):
++        src = (ROOT / path).read_text(encoding="utf-8")
++        body = src[src.index("def %s(" % name):]
++        body = body[:body.find("\ndef ", 1) if "\ndef " in body[1:] else len(body)]
++        assert "except ValueError" not in body and body.count("pytest.skip(") == 1, name
++        assert "PL.unfetched(" in body, name
++
++
++def _row(head):
++    rows = [ln for ln in COUNT.read_text(encoding="utf-8").splitlines() if ln.startswith("| %s |" % head)]
++    assert len(rows) == 1, head
++    return [c.strip() for c in rows[0].strip("|").split(" | ")]
++
++
++def test_r96_6_the_count_holds_the_higgs_reading_s_global_bit_once_as_c04():
++    apart = _row("tracked apart from C01 to C09")
++    assert apart[1].startswith("the hand. ") and apart[2].startswith("1, ")
++    assert "is C04 itself" in apart[1] and "Q0088" in apart[1]
++    until = _row("tracked apart until a dependency proof merges them")
++    listed = until[1].split("[2026-12-03")[0]
++    assert "Higgs" not in listed and until[2].startswith("6, ")
++    assert "is merged" in until[1]
++    indep = _row("independence, on one joint ledger")
++    assert "Q0148's 5 bits are consistent with this row" in indep[3] and "share two switches" in indep[3]
++    # the scoreboard's C04 is the bit itself
++    board = (ROOT / "docs" / "TOTAL_INPUTS_SCOREBOARD.md").read_text(encoding="utf-8")
++    assert re.search(r"^\| C04 \| the Higgs reading \(S~, S, S\): its global bit \|", board, re.M)
+-- 
+2.43.0
+

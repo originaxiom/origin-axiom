@@ -1,7 +1,7 @@
-From 1b2d4b1faa8a77953580fbe3d8210f3d03f2eef0 Mon Sep 17 00:00:00 2001
+From 450c473e65745c0d6dcda7b7eb0c279de90d0a78 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 2 Dec 2026 23:17:23 +0000
-Subject: [PATCH] M127: the gallery follows the host's page contract
+Subject: [PATCH 1/2] M127: the gallery follows the host's page contract
  (--fragment, --meta) and the viewer's data-theme over the system's; B844's
  second test works on a copy of the review record (P-885, P-887)
 
@@ -18,13 +18,13 @@ Subject: [PATCH] M127: the gallery follows the host's page contract
  create mode 100644 tests/test_figures_gallery_m127.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 9bac35f54..ba389a6b8 100644
+index d2dd25b1f..2d2044ec4 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,23 @@
  # Changelog
  
-+## S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-02)
++## S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-03)
 +
 +- **`scripts/figures/gallery.py --fragment`:** for a host that wraps the page in its own document skeleton. It writes
 +  only the `<title>`, the `<meta>` tags given with `--meta NAME=CONTENT`, the `<style>` and the body's content: no
@@ -42,19 +42,19 @@ index 9bac35f54..ba389a6b8 100644
 +  and the file fails to load. Each of 11 changes to the new rules fails a test; a twelfth is caught one step later, with
 +  the same refusal.
 +
- ## S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)
+ ## S306p REVIEW 96 ENTERED (B2027): NINE OF NINE PLANTS CAUGHT; MAIN'S CAPTIONS AND OVERSTATED LINES CORRECTED; THE FOURTH WALL READING (P-885, P-887) (2026-12-03)
  
- - **`scripts/figures/gallery.py`:** one self-contained HTML page from `docs/figures/MANIFEST.json`, written outside the
+ - **frontier/B2027_*:** three cold readers on a git-archive copy of b74683c31, with nine sealed plants (SHA-256
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 662835b7c..4236c7e79 100644
+index 69238da4c..3540ed194 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -21867,3 +21867,11 @@
- from the list the gallery reads.
+@@ -21880,3 +21880,11 @@
+ the newest heard lines finds that none opens or moves a wall, and one earlier conditional move falls.
  
  0 of 19.
 +
-+## 2026-12-02 — The figures page follows the phone's own light or dark setting (S306p)
++## 2026-12-03 — The figures page follows the phone's own light or dark setting (S306p)
 +
 +**What happened.** The page of figures can now be handed to the app that shows it on the phone without changes by hand,
 +and the figures follow the reader's own choice of light or dark. A repository test that briefly edited the review record
@@ -81,22 +81,22 @@ index cbd099a55..0f5014705 100644
  
  ## The seats' data form (main's M123 point 5)
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 4f08cb159..f9b38647d 100644
+index 106355516..2b39c32a2 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-02)”
++- “S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-03)”
+ - “S306p REVIEW 96 ENTERED (B2027): NINE OF NINE PLANTS CAUGHT; MAIN'S CAPTIONS AND OVERSTATED LINES CORRECTED; THE FOURTH WALL READING (P-885, P-887) (2026-12-03)”
  - “S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)”
  - “S306p M124 LANDED (THE HAND-DRAWN PLATES AS SPECS); SM3'S BANKING LANE WATCHED (P-885, P-887) (2026-12-02)”
- - “S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)”
 @@ -60,7 +61,6 @@
+ - “S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)”
  - “S306p THE FIGURES MODULE, PATCH 3: THE SEATS' DATA FORM (P-887; main's M123 point 5) (2026-12-02)”
  - “S306p THE FIGURES MODULE, PATCH 2: THE ADVISORY (P-887; main's M123 point 4) (2026-12-02)”
- - “S306p THE FIGURES MODULE, PATCH 1: THE SHARED STYLE AND THE PLATE (P-887; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; main's M123) (2026-12-02)”
--- “S306p NO HEARD LINE GOES UNREAD: AN ADVISORY FOR THE HEARD LEDGER (P-887; main's M122) (2026-12-02)”
+-- “S306p THE FIGURES MODULE, PATCH 1: THE SHARED STYLE AND THE PLATE (P-887; WORKING_RULES "A RESULT THAT VARIES CARRIES A FIGURE"; main's M123) (2026-12-02)”
  
  ## The latest campaign line
  

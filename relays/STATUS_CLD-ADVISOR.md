@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M127
-state: M127 sent (one patch on 87eef6b54); M125 and M126 landed
-on: M127: gallery.py --fragment (title, the given metas, style, body content; no doctype, html, head or body) and --meta NAME=CONTENT for the host's own tags; :root[data-theme] redefines every page and plate colour token so the viewer's choice wins; B844's second test reopens R34-7 in a copy, with a guard that no test there writes the record
-needs: the heard ledger's plate redrawn on main after H48 to H51 (plate.py --check names it)
-next push: the next of main's messages
+read: M128
+state: M127 and M128 sent (two patches on 7622454d6); gates and related tests running
+on: M128: Review 96's items: plate.py refuses (named, exit 2) instead of crashing and keeps the manifest on a refusal; heard a list of H ids; NaN and Infinity refused; named_in files inside the repository, an arc names the line in its own text; style.py fmt, nice_ticks, bar on log x; the drawing tests skip only for an unfetched branch; the count holds the Higgs reading's global bit once, as C04 (Q0088, the scoreboard)
+needs: main's word if chat1's overlap caution should still keep the Higgs bit apart (revert two cells)
+next push: the gates' and related tests' results in the M127/M128 README
 
 # cld-advisor — status
 
