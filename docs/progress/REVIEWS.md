@@ -9818,11 +9818,12 @@ The plant ledger is not read.
 ### Action items (Review 96)
 - [x] R95-1: the pinned view keeps itself (M120, landed at f571a6953)
 - [x] R95-2: the schema holds the six hours (M120, landed at f571a6953)
-- [ ] R96-1: the builder's M128: `plate.py` with no names keeps the manifest whole when a spec is refused (owner: the builder, then cc to land; source: B2027, reader A)
-- [ ] R96-2: the builder's M128: `plate.py` refuses, never a traceback, on errors that are not ValueError; `heard` and seat data checked for type and NaN (owner: the builder, then cc to land; source: B2027, reader A)
-- [ ] R96-3: the builder's M128: `named_in_record` keeps paths inside the repository (owner: the builder, then cc to land; source: B2027, reader A)
-- [ ] R96-4: the builder's M128: `style.py`'s digits, tiny ticks, docstring and log-axis bars (owner: the builder, then cc to land; source: B2027, reader A)
-- [ ] R96-5: the builder's M128: the two drawing tests fail on a stale plate whose source is readable on main (owner: the builder, then cc to land; source: B2027, reader A)
-- [ ] R96-6: the builder's M128: the count's draft reconciles its Higgs-bit rows against Q0088 and states Q0148's bits against its switches (owner: the builder, then cc to land; source: B2027, reader B)
+- [x] R96-1: the builder's M128: `plate.py` with no names keeps the manifest whole when a spec is refused (owner: the builder, then cc to land; source: B2027, reader A)
+- [x] R96-2: the builder's M128: `plate.py` refuses, never a traceback, on errors that are not ValueError; `heard` and seat data checked for type and NaN (owner: the builder, then cc to land; source: B2027, reader A)
+- [x] R96-3: the builder's M128: `named_in_record` keeps paths inside the repository (owner: the builder, then cc to land; source: B2027, reader A)
+- [x] R96-4: the builder's M128: `style.py`'s digits, tiny ticks, docstring and log-axis bars (owner: the builder, then cc to land; source: B2027, reader A)
+- [x] R96-5: the builder's M128: the two drawing tests fail on a stale plate whose source is readable on main (owner: the builder, then cc to land; source: B2027, reader A)
+- [x] R96-6: the builder's M128: the count's draft reconciles its Higgs-bit rows against Q0088 and states Q0148's bits against its switches (owner: the builder, then cc to land; source: B2027, reader B)
+- R96-1 to R96-6 met: M128, landed at 280561bec (2026-12-03).
 
 **anchor-commit: `b74683c31`**
