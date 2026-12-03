@@ -105,6 +105,9 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 | H63 | main (Listening 36; `docs/figures/listening-36/`, expectations committed before the run) | The order law holds through n = 8: at all 21 Heisenberg points read from n = 2 to 8, R o L's linear map has the order of [[2,1],[1,1]] mod n (3, 4, 3, 10, 12, 8, 6). n = 6 to 8 predicted before the run. Plate: `orders-to-eight`. | — | silent (known: as H59) |
 | H64 | main (Listening 36) | At SU(6) the chiral pair (z^1, z^5) is slowly chaotic, about 0.18 eps. Across ranks the coefficient falls, 0.27, 0.23 and 0.18 at n = 3, 4 and 6, roughly as 1/sqrt(n); eps's unit Frobenius norm may account for it, so it is not read as the object's. Plate: `near-the-special-values-su6`. | — | firms W3 and the dynamics wall, weakly; the rank trend silent (the metric) |
 | H65 | main (Listening 36) | At SU(6), where every kind of central commutator meets, each value that is not primitive (z^2, z^4 of order 3; z^3 = -1) is a leaf of a smaller Heisenberg pair tensored with a commuting pair, and carries the cat map exactly on the commuting factor (to 1e-15; exponent 0.962; a wrong-map control fails by 2.0). So at SU(6), and at every n >= 3 read, the special values sort by primitivity: primitive ones are elliptic, with slow chaos; the others, the commuting value 1 among them, carry the commuting cusp's Anosov map. At n = 2 the primitive point has a regular zone instead (H46). [Scope stated at the sixth reading.] | — | silent (known: 't Hooft flux sorting) |
+| H66 | main (Listening 37; `docs/figures/listening-37/`, expectations committed before the run) | The full spectrum of the six-move sum on every census orbit at mod 27 and 81 (at most 1200 points): B2015's rate form 2 sqrt(5 + 4 cos theta), theta a rational multiple of pi, holds on only 34 of 94 orbits at mod 27 and 180 of 402 at mod 81 (theta = pi, pi/3, pi/9). Fifteen orbits at each level have exactly 4 (cos theta = -1/4), and every 48-point orbit has 1 + sqrt 17. The guess that the form is universal failed. Plate: `second-eigenvalue-by-orbit`. | — | |
+| H67 | main (Listening 37) | The orbits' spectra are widely shared across leaves: 38 distinct spectra among 112 orbits at mod 27, 64 among 420 at mod 81; every 48-point orbit, on all 27 leaves k = 1 mod 3 at mod 81, has one spectrum. Up the tower the small orbits recur unchanged. The spectrum is not fixed by size and leaf mod 9 in general (classes by a rounded-spectrum hash, not by graph isomorphism). | — | |
+| H68 | main (Listening 37) | The eigenvalue -6 (a bipartite orbit) occurs only on leaves k = 0 mod 3: 13 orbits at mod 27 and 102 at mod 81, none on other leaves; the converse fails (9 and 27 orbits on those leaves lack it). | — | |
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 
@@ -270,7 +273,8 @@ those whose text is visible.
 
 ## What has not been heard yet (named so it is not forgotten)
 
-- **The rest of each orbit in main's census.** About 4,000 orbits at mod 27, 81 and 243 were asked one yes/no question
+- **The rest of each orbit in main's census.** [Partly heard 2026-12-03, Listening 37 (H66 to H68): every orbit's full
+  spectrum at mod 27 and 81 up to 1200 points. Still unheard: mod 243, and the orbits above 1200 points.] About 4,000 orbits at mod 27, 81 and 243 were asked one yes/no question
   (does the halving hold). Partly heard before: B1987 heard the two undamped modes on every orbit at mod 27, 81, 125
   and 343; B2001 the charge sectors' slowest modes on every leaf; B2015 the full spectrum of the largest orbit only.
   Unheard: each orbit's spectrum beyond those modes, and at 243 beyond the halving. [Narrowed 2026-12-02 after reading

@@ -1,0 +1,17 @@
+{
+ "plate": "second-eigenvalue-by-orbit",
+ "title": "The six-move sum on every census orbit: its largest eigenvalue below 6",
+ "caption": "Every orbit of the census at mod 27 and mod 81 with at most 1200 points, by its size and the six-move sum's largest eigenvalue below 6. Marked apart: the orbits where that eigenvalue has B2015's form 2 sqrt(5 + 4 cos(pi a/b)), b dividing 2N (34 of 94 at mod 27, 180 of 402 at mod 81, all at theta = pi, pi/3 or pi/9), and the rest, among them the 15 orbits at each level with exactly 4 and every 48-point orbit at 1 + sqrt 17. The x axis is logarithmic.",
+ "line": "the census",
+ "data": "listen37_summary.json",
+ "kind": "scatter",
+ "x": {"label": "orbit size (points)", "scale": "log"},
+ "y": {"label": "largest eigenvalue below 6", "scale": "linear"},
+ "series": [
+  {"name": "mod 27, B2015's form", "list": "scatter_27_form", "x": "size", "y": "lambda2"},
+  {"name": "mod 27, other", "list": "scatter_27_other", "x": "size", "y": "lambda2"},
+  {"name": "mod 81, B2015's form", "list": "scatter_81_form", "x": "size", "y": "lambda2"},
+  {"name": "mod 81, other", "list": "scatter_81_other", "x": "size", "y": "lambda2"}
+ ],
+ "heard": ["H66", "H67"]
+}
