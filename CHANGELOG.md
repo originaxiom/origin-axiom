@@ -1,5 +1,15 @@
 # Changelog
 
+## S306p Q0120 SETTLED VERIFIED BY MAIN'S OWN RECOMPUTATION; M129 LANDED; THE SIXTH WALL READING (P-885, P-887) (2026-12-03)
+
+- **queue/SETTLEMENTS.json:** Q0120 VERIFIED, by main. The returning point, that the card's premises on main are not
+  decidable from it, does not hold (M16).
+- **queue/settlements/Q0120/:** main's recomputation (main_recompute.py, its output, and its failing control). It
+  shares only B1788's pin-checked functions; every decisive statement reproduces.
+- **M129 (the builder):** a stated dependency read as the allowed list reads it.
+- **docs/HEARD_LEDGER.md:** the sixth wall reading (H59 to H65), and main's miscount of Heisenberg points corrected.
+- **docs/seats:** M118 (chat1), M18 (sm3).
+
 ## S306p LISTENING 36: THE ORDER LAW TO n = 8; AT SU(6) THE SPECIAL VALUES SORT BY PRIMITIVITY (H63-H65); CHAT1'S A129 (H62) (P-887) (2026-12-03)
 
 - **docs/figures/listening-36/:** the script, expectations (committed before the run), outputs, summary, RESULTS.md,

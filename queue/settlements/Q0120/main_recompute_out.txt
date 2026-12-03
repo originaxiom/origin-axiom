@@ -1,0 +1,11 @@
+DECISIVE: A cutoffs p by m (the 3000-point rule): {1: 6, 2: 6, 3: 6, 4: 5, 5: 4, 6: 4, 7: 3, 8: 3} against the card's {1: 6, 2: 6, 3: 6, 4: 5, 5: 4, 6: 4, 7: 3, 8: 3} -> True
+DECISIVE: A torus points up to +- by m: {1: 32, 2: 306, 3: 1796, 4: 1754, 5: 862, 6: 1670, 7: 408, 8: 594}
+DECISIVE: A points not periodic within 400 steps: 0
+DECISIVE: A spectra y (smooth; cone) by m: {1: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0]), 2: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0]), 3: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0]), 4: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0]), 5: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0]), 6: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0]), 7: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0]), 8: ([-1.0, 0.0, 1.0], [-2.0, 0.0, 2.0])}
+DECISIVE: A counts equal the card's: True
+DECISIVE: B lines: 662 ; lines with no positive exponent: 0
+DECISIVE: B counts (one direction, together): m2/m3 alone (207, 358) ; with m1/m3 (46, 96) ; per slope with no domain (207, 358) (41, 96)
+DECISIVE: B the lines that pass together: their slopes ['0', '1/4', '1/2'] with {'0': 41, '1/4': 32, '1/2': 23} lines; every line of each: True
+DECISIVE: B one unit for all lines (the union of every line's set in u {1, 2, 3, 6}): False
+DECISIVE: pins hold
+RESULT: spectrum holds ; lines hold

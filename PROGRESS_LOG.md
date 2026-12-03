@@ -21945,3 +21945,14 @@ The web seat identified the one group the cold readings could not name.
 as meant and still refuses any name not on the list, so the six checks can be opened as they stand.
 
 0 of 19.
+
+## 2026-12-03 — A disputed check settled by recomputing it (S306p)
+
+**What happened.**
+- **A disputed check:** two checking seats disagreed on one of the web seat's results. One declined it because part of
+  the check leaned on the record's own code, which it had not read.
+- **Settled by recomputation:** the record's own computation was redone independently, every number came out the
+  same, and a deliberate error made it fail. The result is accepted.
+- **Six other checks** held back for a formatting slip can now go ahead.
+
+0 of 19.

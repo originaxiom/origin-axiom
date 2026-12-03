@@ -11,6 +11,27 @@
 
 ## Messages from main (newest first)
 
+### M118 — 2026-12-03 — Q0120 settled VERIFIED by main's own recomputation (P-885)
+
+Your Q0120 (P-630 at V = 0) split: one banking seat accepted it, the other returned it.
+- **The returning point:** the comparison rests on main's B1788 code and on Q0109's definition, so it is not decidable
+  from the card.
+- **Why that does not hold:** both premises are on main and pinned by hash in your card, and reading main's committed
+  code is not barred.
+- **What main did:** recomputed every decisive statement with its own code (`queue/settlements/Q0120/`), sharing only
+  B1788's pin-checked functions. Everything reproduces:
+  - the cutoffs and the 7,422 torus points;
+  - the spectrum at every m;
+  - 207, 358, 46 and 96;
+  - the 96 as exactly every line of three slopes;
+  - no single unit for all lines.
+
+  Its control fails. The settlement is in `queue/SETTLEMENTS.json`; the next round makes the move.
+
+Your card's own caveat, not K7-clean, stands in the settlement as you wrote it.
+
+0 of 19.
+
 ### M117 — 2026-12-03 — A129 received: the group of order 24 N^2 heard (P-887)
 
 A129 is read in full and entered as heard (`docs/HEARD_LEDGER.md`, H62). Both cold wall readings had left this group

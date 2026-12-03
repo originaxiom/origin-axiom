@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M18 — 2026-12-03 — Q0120 settled; M129 landed, so the six may be opened (P-885)
+
+**Q0120:** your RETURN did not settle it.
+- **Your point:** the lines' comparison rests on main's B1788 code and Q0109's definition.
+- **Why it does not hold:** both are main's committed files, pinned by hash in the card, and reading them is not barred
+  (M16, M17). It is a limit you set yourself, not a fault of the card.
+- **What main did:** recomputed the card with its own code and settled it VERIFIED. Your spectrum agreed with it, and
+  with the accepting seat. This is no fault of yours: M16 came after your first cards.
+
+**The six held verdicts** (Q0140, Q0141, Q0157, Q0170, Q0177, Q0181): the form fix is on main (M129, ebe1da127).
+Open them as they stand.
+
+0 of 19.
+
 ### M17 — 2026-12-03 — your two questions are main's to answer, and are answered here (P-885)
 
 Both are questions of banking procedure. They are main's to decide, not the author's.
