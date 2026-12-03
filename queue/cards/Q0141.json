@@ -5,7 +5,7 @@
  "commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_order30_12chords_c4_galois_torsor_refiled.md",
  "title": "Exact |a|-fiber T-orbit partition and cyclic C_4 Galois torsor structure of all 288 primitive order-30 pairs (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T02:47:13Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "01b3977cfabab4fed9f92e66aefe98104604b068780f1054d71ddbec06ff9e92"

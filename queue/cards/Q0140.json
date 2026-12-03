@@ -5,7 +5,7 @@
  "commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_frozen_census_arithmeticity_chirality_and_ad2t_refiled.md",
  "title": "Frozen-triangulation shape fields, arithmeticity-vs-Mostow-chirality, rational Ad(2T) parabolic rigidity, and mod-5 cusp reflection breaking across the lock_248_2T census survivors (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T02:47:13Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "0368b2ea9d2549cb64d8c055240eea625d396fe6e21fadd907adf69bc75b980d"

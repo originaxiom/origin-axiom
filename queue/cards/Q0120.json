@@ -5,7 +5,7 @@
  "commit": "7f4f9dab790d62b352b01a9c0c1ebd80f4656ad2",
  "card_path": "relays/claims/CLAIM_2026-11-29_p630_the_periodic_points_test.md",
  "title": "P-630 at V = 0 (M95 § 5), not K7-clean: the periodic points of the metallic trace maps T_1 to T_8 found on the real surface I = 0 have the spectrum y = 0, ±1, and the four cone points y = 0, ±2; B1788's exponents, line by line on its own do",
- "status": "SPLIT",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -45,6 +45,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-03T02:47:13Z",
+   "status": "VERIFIED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 4861ecc85: VERIFIED: the returning verdict does not hold. Its point was that the comparison carrying the verdict rests on B1788's code and Q0109's definition and is not decidable from the card. Those premises are on main, pinned by hash in the card, and reading main's committed code is not barred (M16). Main recomputed every decisive statement with its own code (queue/settlements/Q0120/main_recompute.py), sharing only B1788's own functions, the card's premise, after checking their pins. It found the cutoffs 6, 6, 6, 5, 4, 4, 3, 3. It found 32, 306, 1796, 1754, 862, 1670, 408 and 594 torus points up to sign, every one periodic for T_m. It found y in {0, 1, -1} at every smooth point and {0, 2, -2} at the four cone points, for m = 1 to 8. On B1785's 662 lines with B1788's domain it found 207 and 358 lines on m2/m3 alone, and 46 and 96 with m1/m3; the 96 are exactly every line of the slopes 0, 1/4 and 1/2 (41, 32 and 23), no line lacks a positive exponent, and no single unit serves all lines. Per slope with no domain it found 207, 358, 41 and 96. Its control (the torus map with m + 1, the domain's 1/2 made 1/3) fails. Both banking seats agree on the spectrum; the accepting seat also on the lines. The card's own caveat stands: the test is not K7-clean, its outcome foreseeable from the seat's earlier tables."
   }
  ],
  "claim_sha256": "e690c6e299299578ce0e4e480f3733747e6df790506d91b17d7f8ba67090d915"

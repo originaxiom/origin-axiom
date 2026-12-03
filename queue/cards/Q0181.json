@@ -5,7 +5,7 @@
  "commit": "40ec7a2e4b60fb522ead51424f20a743249d47b3",
  "card_path": "relays/claims/CLAIM_2026-12-02_a2_step5e_depth_c10_audit.md",
  "title": "Locked Roadmap Step 5 (M86): Comprehensive data-free audit of Frame C's single-point cusp depth C10 (B1945, P-859) across thirteen height-selection principles — C10 is irreducible (0 of 13 remove C10; strictly P-709 pure, zero read-out valu",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T02:47:13Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "91c093611502e2a82de94b25f6d660eeef96dd4aec99a08604e0eeb6a9b491fc"

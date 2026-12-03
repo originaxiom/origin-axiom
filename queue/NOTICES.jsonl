@@ -1800,3 +1800,10 @@
 {"at": "2026-12-03T00:42:15Z", "branch": null, "card": "Q0138", "text": "Q0138: by the author's rule the round returns it from 2026-12-03T06:42:15Z, 6 hours after its split, unless main settles it first"}
 {"at": "2026-12-03T00:42:15Z", "branch": null, "card": "Q0164", "text": "Q0164 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-03T00:42:15Z", "branch": null, "card": "Q0164", "text": "Q0164: by the author's rule the round returns it from 2026-12-03T06:42:15Z, 6 hours after its split, unless main settles it first"}
+{"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0140", "text": "Q0140 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0141", "text": "Q0141 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0157", "text": "Q0157 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0170", "text": "Q0170 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0177", "text": "Q0177 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0181", "text": "Q0181 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-03T02:47:13Z", "branch": null, "card": "Q0120", "text": "Q0120 VERIFIED (settled by main in queue/SETTLEMENTS.json at 4861ecc85)"}

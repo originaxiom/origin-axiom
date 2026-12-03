@@ -5,7 +5,7 @@
  "commit": "787d3f29894ee224c230e59418cdad0d65566774",
  "card_path": "relays/claims/CLAIM_2026-12-01_a2_step4_intrinsic_three_root_baseline_refiled.md",
  "title": "Locked Roadmap Step 4 pre-Step-3 intrinsic three-root topological, fibredness, representation-spin, and frozen-.tri geometric baseline comparing m004, 5_2 (m015), and s447 (refiles Q0144, 0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-03T02:47:13Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "b8c7722f354d2efa77b05c7d20d293ef45c552c982f27be7f2aa29ead80d7a38"
