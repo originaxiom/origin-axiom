@@ -21999,3 +21999,12 @@ An entry must say where the narrowing came from, and only a verified card may ca
 - **All are corrected,** and four small items go to the builder.
 
 0 of 19.
+
+## 2026-12-03 — The hidden map between leaves, where it is a scaling (S306p)
+
+**What happened.** The hidden map that carries one leaf onto another without disturbing the moves was looked for. In
+two families of orbits it is simply multiplying every coordinate by one number. That works because on those orbits the
+products of coordinates vanish to just the right order. In the other families the map is something else, not yet read;
+one guess written down first failed there.
+
+0 of 19.

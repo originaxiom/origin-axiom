@@ -1,5 +1,12 @@
 # Changelog
 
+## S306p LISTENING 37'S POST HOC 2: THE MAP BETWEEN LEAVES IS A SCALING WHERE THE PRODUCTS VANISH (H70) (P-887) (2026-12-03)
+
+- **docs/figures/listening-37/:** POSTHOC2.md (committed before it ran), posthoc2.py, posthoc2_run.json, RESULTS.md.
+- **What it found:** in the 48- and 432-point classes the map between leaves is the scaling by every unit
+  u = 1 mod N/g. PH3 failed in three classes, and PH4 held only in those two sizes.
+- **docs/HEARD_LEDGER.md:** H70.
+
 ## S306p REVIEW 97 ENTERED (B2028): NINE OF NINE PLANTS CAUGHT; AN OVERGENERALISED CONGRUENCE AND AN OLD MISCOUNT OF ROOTS CORRECTED (P-885, P-887) (2026-12-03)
 
 - **frontier/B2028_*:** three cold readers on a git-archive copy of 9731bb07e, with nine sealed plants (SHA-256
