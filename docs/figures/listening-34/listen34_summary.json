@@ -1224,6 +1224,274 @@
   "min_distance_to_chiral": 0.2794,
   "min_distance_to_abelian": 0.0765
  },
+ "near_0minus": [
+  {
+   "cusp": "0- (chiral, [A,B] = w I)",
+   "eps": 0.01,
+   "points": 200,
+   "median_distance": 0.00023006623742957306,
+   "max_distance": 0.0004745554069648332,
+   "share_positive": 0.0,
+   "mean_exponent": 0.0042806114703705985,
+   "median_exponent": 0.004253941989499289,
+   "max_exponent": 0.007450401075138196,
+   "max_c_drift": 3.820199830714189e-15
+  },
+  {
+   "cusp": "0- (chiral, [A,B] = w I)",
+   "eps": 0.03,
+   "points": 200,
+   "median_distance": 0.002103165128680048,
+   "max_distance": 0.004086949805121238,
+   "share_positive": 0.0,
+   "mean_exponent": 0.009545348604938997,
+   "median_exponent": 0.009503955305501634,
+   "max_exponent": 0.0159193962483412,
+   "max_c_drift": 4.311326371230795e-15
+  },
+  {
+   "cusp": "0- (chiral, [A,B] = w I)",
+   "eps": 0.1,
+   "points": 200,
+   "median_distance": 0.02236597409453906,
+   "max_distance": 0.04870739546343885,
+   "share_positive": 0.8,
+   "mean_exponent": 0.026735934970082056,
+   "median_exponent": 0.02635452781281009,
+   "max_exponent": 0.047589538619519825,
+   "max_c_drift": 5.296590029624932e-15
+  },
+  {
+   "cusp": "0- (chiral, [A,B] = w I)",
+   "eps": 0.2,
+   "points": 200,
+   "median_distance": 0.09287644752519829,
+   "max_distance": 0.20169684835688978,
+   "share_positive": 0.995,
+   "mean_exponent": 0.05518830921258715,
+   "median_exponent": 0.05425700478650716,
+   "max_exponent": 0.097497810867081,
+   "max_c_drift": 9.254226711241523e-15
+  },
+  {
+   "cusp": "0- (chiral, [A,B] = w I)",
+   "eps": 0.4,
+   "points": 200,
+   "median_distance": 0.3396427013140062,
+   "max_distance": 0.6933709950170407,
+   "share_positive": 0.995,
+   "mean_exponent": 0.1054106396748142,
+   "median_exponent": 0.10063501043916231,
+   "max_exponent": 0.25585151637265624,
+   "max_c_drift": 2.0658503085281066e-14
+  },
+  {
+   "cusp": "0- (chiral, [A,B] = w I)",
+   "eps": 0.8,
+   "points": 200,
+   "median_distance": 1.193976396414815,
+   "max_distance": 2.3414570488878,
+   "share_positive": 0.99,
+   "mean_exponent": 0.21818728476571891,
+   "median_exponent": 0.21774299833052418,
+   "max_exponent": 0.4742711198111668,
+   "max_c_drift": 2.4264152164858354e-14
+  }
+ ],
+ "near_0plus": [
+  {
+   "cusp": "0+ (chiral, [A,B] = w^-1 I)",
+   "eps": 0.01,
+   "points": 200,
+   "median_distance": 0.0002130984730129271,
+   "max_distance": 0.00046754121505620416,
+   "share_positive": 0.0,
+   "mean_exponent": 0.00418572766633628,
+   "median_exponent": 0.004122222667989801,
+   "max_exponent": 0.006283405323105604,
+   "max_c_drift": 4.189529226675416e-15
+  },
+  {
+   "cusp": "0+ (chiral, [A,B] = w^-1 I)",
+   "eps": 0.03,
+   "points": 200,
+   "median_distance": 0.001969129618635072,
+   "max_distance": 0.004376324685173606,
+   "share_positive": 0.0,
+   "mean_exponent": 0.008883966477323457,
+   "median_exponent": 0.008680686922468539,
+   "max_exponent": 0.017456384701764176,
+   "max_c_drift": 3.695558742820734e-15
+  },
+  {
+   "cusp": "0+ (chiral, [A,B] = w^-1 I)",
+   "eps": 0.1,
+   "points": 200,
+   "median_distance": 0.02224690942021825,
+   "max_distance": 0.04748482876993135,
+   "share_positive": 0.73,
+   "mean_exponent": 0.025695717994761245,
+   "median_exponent": 0.026013059158116962,
+   "max_exponent": 0.051297567842551066,
+   "max_c_drift": 4.6840360722841785e-15
+  },
+  {
+   "cusp": "0+ (chiral, [A,B] = w^-1 I)",
+   "eps": 0.2,
+   "points": 200,
+   "median_distance": 0.08581738956135311,
+   "max_distance": 0.1723666004503209,
+   "share_positive": 0.98,
+   "mean_exponent": 0.05358573236667261,
+   "median_exponent": 0.05361857764132924,
+   "max_exponent": 0.10432154779919219,
+   "max_c_drift": 9.53499970250244e-15
+  },
+  {
+   "cusp": "0+ (chiral, [A,B] = w^-1 I)",
+   "eps": 0.4,
+   "points": 200,
+   "median_distance": 0.350773563552517,
+   "max_distance": 0.6533828638721006,
+   "share_positive": 0.99,
+   "mean_exponent": 0.1043626363918986,
+   "median_exponent": 0.10233273108512644,
+   "max_exponent": 0.23991471528976285,
+   "max_c_drift": 1.4170899907392043e-14
+  },
+  {
+   "cusp": "0+ (chiral, [A,B] = w^-1 I)",
+   "eps": 0.8,
+   "points": 200,
+   "median_distance": 1.1919675525285252,
+   "max_distance": 2.180114398839124,
+   "share_positive": 1.0,
+   "mean_exponent": 0.21747729252036066,
+   "median_exponent": 0.20949888149731277,
+   "max_exponent": 0.42294151518974354,
+   "max_c_drift": 2.5857845623346654e-14
+  }
+ ],
+ "near_abelian": [
+  {
+   "cusp": "abelian",
+   "eps": 0.01,
+   "points": 200,
+   "median_distance": 0.00014205961465420087,
+   "max_distance": 0.000503236302724359,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9601528313601224,
+   "median_exponent": 0.96022421608825,
+   "max_exponent": 0.9617576644162968,
+   "max_c_drift": 4.007694575304822e-15
+  },
+  {
+   "cusp": "abelian",
+   "eps": 0.03,
+   "points": 200,
+   "median_distance": 0.0011921254376385654,
+   "max_distance": 0.00452870155987773,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9565147113232335,
+   "median_exponent": 0.9566266631875961,
+   "max_exponent": 0.9609403107310646,
+   "max_c_drift": 3.5569370738365764e-15
+  },
+  {
+   "cusp": "abelian",
+   "eps": 0.1,
+   "points": 200,
+   "median_distance": 0.013482594380651023,
+   "max_distance": 0.036193937616953546,
+   "share_positive": 1.0,
+   "mean_exponent": 0.942263089814769,
+   "median_exponent": 0.9423632494407909,
+   "max_exponent": 0.9542192577859482,
+   "max_c_drift": 4.886667690873021e-15
+  },
+  {
+   "cusp": "abelian",
+   "eps": 0.2,
+   "points": 200,
+   "median_distance": 0.053051391535874626,
+   "max_distance": 0.15956664315188482,
+   "share_positive": 1.0,
+   "mean_exponent": 0.9226270878025683,
+   "median_exponent": 0.9236440055710546,
+   "max_exponent": 0.9490444270420669,
+   "max_c_drift": 8.912330733872111e-15
+  },
+  {
+   "cusp": "abelian",
+   "eps": 0.4,
+   "points": 200,
+   "median_distance": 0.21680768246335586,
+   "max_distance": 0.8690388127101368,
+   "share_positive": 1.0,
+   "mean_exponent": 0.8741178598796108,
+   "median_exponent": 0.8763683228045636,
+   "max_exponent": 0.9401676061674079,
+   "max_c_drift": 1.3799071797973686e-14
+  },
+  {
+   "cusp": "abelian",
+   "eps": 0.8,
+   "points": 200,
+   "median_distance": 0.7554958985289472,
+   "max_distance": 2.344439777828283,
+   "share_positive": 1.0,
+   "mean_exponent": 0.780777022407668,
+   "median_exponent": 0.7910653424758972,
+   "max_exponent": 0.9292938370788555,
+   "max_c_drift": 2.98898684249737e-14
+  }
+ ],
+ "posthoc1": [
+  {
+   "eps": 0.01,
+   "points": 100,
+   "median_leaf_distance": 0.0002183005909312719,
+   "mean_3000": 0.004242105603174317,
+   "mean_30000": 0.0027951769097009204,
+   "median_30000": 0.0027598801151894224,
+   "min_30000": 0.0011202497392788033,
+   "max_30000": 0.005155522701043268,
+   "max_c_drift": 4.572178254219406e-15
+  },
+  {
+   "eps": 0.03,
+   "points": 100,
+   "median_leaf_distance": 0.0021622068723417326,
+   "mean_3000": 0.00937561971490454,
+   "mean_30000": 0.008129633983165255,
+   "median_30000": 0.008087795481189012,
+   "min_30000": 0.003579441378085212,
+   "max_30000": 0.015122231827351767,
+   "max_c_drift": 5.7902148899581444e-15
+  },
+  {
+   "eps": 0.1,
+   "points": 100,
+   "median_leaf_distance": 0.020860772961730778,
+   "mean_3000": 0.02622410879633804,
+   "mean_30000": 0.025214570564617844,
+   "median_30000": 0.023729754623899636,
+   "min_30000": 0.009455745466573583,
+   "max_30000": 0.04875028088365505,
+   "max_c_drift": 1.1625047691329038e-14
+  },
+  {
+   "eps": 0.2,
+   "points": 100,
+   "median_leaf_distance": 0.08305551119722768,
+   "mean_3000": 0.05159018770116897,
+   "mean_30000": 0.050854329745665686,
+   "median_30000": 0.05116449903415787,
+   "min_30000": 0.022664430476185052,
+   "max_30000": 0.09886077342557834,
+   "max_c_drift": 2.0830813754583204e-14
+  }
+ ],
  "landscape_regular": [],
  "landscape_mixed": [],
  "landscape_chaotic": [

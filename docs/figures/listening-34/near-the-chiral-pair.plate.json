@@ -1,0 +1,20 @@
+{
+ "plate": "near-the-chiral-pair",
+ "title": "R o L on the SU(3) leaves: slow chaos reaches into the chiral pair",
+ "caption": "Pairs in SU(3)^2 moved a distance eps from each cusp of the deltoid of leaves (200 per point), and the mean finite-time Lyapunov exponent of R o L over 3000 iterations. At the chiral pair 0- and 0+ the exponent is about 0.27 eps: 0.22 at eps = 0.8 and 0.027 at 0.1. Below 0.1 the 3000-iteration values sit above that line, at the finite-time floor; runs ten times longer at 0- (30000 iterations, post hoc 1) keep the values at 0.1 and 0.2 and bring 0.03 and 0.01 onto the line (0.0081 and 0.0028), so it is slow chaos, not the floor. At the commuting cusp it tends to the cat map's 2 ln phi = 0.962. The dashed line is the threshold Listening 33 and 34 call regular below. Both axes are logarithmic.",
+ "line": "the leaves",
+ "data": "listen34_summary.json",
+ "kind": "line",
+ "x": {"label": "eps, the pair's distance from the cusp", "scale": "log"},
+ "y": {"label": "mean finite-time Lyapunov exponent", "scale": "log"},
+ "series": [
+  {"name": "0- (chiral)", "list": "near_0minus", "x": "eps", "y": "mean_exponent"},
+  {"name": "0+ (chiral)", "list": "near_0plus", "x": "eps", "y": "mean_exponent"},
+  {"name": "0-, 30000 iterations", "list": "posthoc1", "x": "eps", "y": "mean_30000"},
+  {"name": "commuting cusp", "list": "near_abelian", "x": "eps", "y": "mean_exponent"}
+ ],
+ "reference_lines": [
+  {"axis": "y", "value": 0.02, "name": "threshold 0.02", "named_in": "docs/figures/listening-34/EXPECTATIONS.md"}
+ ],
+ "heard": ["H56", "H57"]
+}

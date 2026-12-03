@@ -5,7 +5,8 @@
               chaotic above 0.9, mixed between)
   by_chiral   the Haar points by distance from the nearer chiral cusp, in steps of 0.25: mean exponent and share
   by_abelian  the same by distance from the commuting cusp c = 3
-  near        the perturbed points near each cusp (part K), as run
+  near        the perturbed points near each cusp (part K), as run; also split by cusp (near_0minus, near_0plus,
+              near_abelian), and post hoc 1's long runs (posthoc1) when its output is present
   symmetry    C3: the mean exponent of the cells above the real axis against their mirror cells
     python3 -B summarize.py"""
 import json, pathlib
@@ -67,6 +68,11 @@ out = {
                      "min_distance_to_chiral": round(float(d_ch.min()), 4),
                      "min_distance_to_abelian": round(float(d_ab.min()), 4)},
 }
+for key, name in (("near_0minus", "0- (chiral"), ("near_0plus", "0+ (chiral"), ("near_abelian", "abelian")):
+    out[key] = [r for r in run["K"] if r["cusp"].startswith(name)]
+ph = HERE / "posthoc1_run.json"
+if ph.exists():
+    out["posthoc1"] = json.loads(ph.read_text())["rows"]
 for band in ("regular", "mixed", "chaotic"):
     out["landscape_" + band] = [r for r in land if r["band"] == band]
 (HERE / "listen34_summary.json").write_text(json.dumps(out, indent=1) + "\n")

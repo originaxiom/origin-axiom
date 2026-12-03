@@ -1,0 +1,15 @@
+{
+ "plate": "exponent-across-the-leaves",
+ "title": "R o L on the SU(3) leaves: the exponent from the chiral pair to the commuting cusp",
+ "caption": "24000 Haar-random pairs in SU(3)^2, each iterated 3000 times, grouped by the distance of their leaf c = tr[A, B] from the nearer chiral cusp and from the commuting cusp c = 3 (bands of 0.25 with at least 40 pairs). The mean exponent rises smoothly from 0.17 near the chiral pair to 0.83 near the commuting cusp, and no band stands out; 99.99 percent of the pairs are above the threshold. No sampled pair lies closer than 0.28 to the chiral pair; how the exponent behaves closer in is the other plate.",
+ "line": "the leaves",
+ "data": "listen34_summary.json",
+ "kind": "line",
+ "x": {"label": "distance of the leaf from the cusp", "scale": "linear"},
+ "y": {"label": "mean finite-time Lyapunov exponent", "scale": "linear"},
+ "series": [
+  {"name": "from the chiral pair", "list": "by_chiral", "x": "distance", "y": "mean_exponent"},
+  {"name": "from the commuting cusp", "list": "by_abelian", "x": "distance", "y": "mean_exponent"}
+ ],
+ "heard": ["H58"]
+}
