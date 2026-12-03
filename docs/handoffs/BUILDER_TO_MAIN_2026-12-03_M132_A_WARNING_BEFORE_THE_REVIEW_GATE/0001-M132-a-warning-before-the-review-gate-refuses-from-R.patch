@@ -1,4 +1,4 @@
-From fb784ad97dccc3b7f44f53a61e64ac40a15c5bd9 Mon Sep 17 00:00:00 2001
+From fdea361820dc3a0d1119b7fe5eab9330085299d2 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Thu, 3 Dec 2026 07:14:17 +0000
 Subject: [PATCH] M132: a warning before the review gate refuses: from
@@ -11,9 +11,9 @@ Subject: [PATCH] M132: a warning before the review gate refuses: from
  PROGRESS_LOG.md                   |  8 ++++
  docs/views/CONTEXT_RECOVERY.md    |  2 +-
  docs/views/THE_SPINE.md           |  3 +-
- scripts/gates/gates.py            | 55 ++++++++++++++++++++++-
- tests/test_review_warning_m132.py | 75 +++++++++++++++++++++++++++++++
- 6 files changed, 152 insertions(+), 3 deletions(-)
+ scripts/gates/gates.py            | 51 ++++++++++++++++++++
+ tests/test_review_warning_m132.py | 77 +++++++++++++++++++++++++++++++
+ 6 files changed, 151 insertions(+), 2 deletions(-)
  create mode 100644 tests/test_review_warning_m132.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
@@ -93,7 +93,7 @@ index 11535dcb2..08fceea6c 100644
  - — `test_review97_m131.py` 
 +- — `test_review_warning_m132.py` 
 diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
-index 94632bdf6..e6adce900 100644
+index 94632bdf6..85ebb4a60 100644
 --- a/scripts/gates/gates.py
 +++ b/scripts/gates/gates.py
 @@ -2993,6 +2993,49 @@
@@ -146,39 +146,34 @@ index 94632bdf6..e6adce900 100644
  def gate_lock_own_modules():
      """main's M96 (P-885): no arc's lock imports, by bare name, a module of its own folder that another arc also defines.
      In the full suite such an import took the other arc's module: B1968's `import reach` ran B2003's reach, and every
-@@ -4121,6 +4164,13 @@
+@@ -4121,6 +4164,12 @@
      return f"  {'PASS' if ok else 'FAIL'}  {name}: {detail if not ok else 'ok'}"
  
  
-+def runner_lines(res):
-+    """the lines the runner prints for its results: each gate's line, then each line of the advisory list as a warning
++def warn_line(line):
++    """how the runner prints a line of the advisory list, after the gates' own lines: a warning, never a failure
 +    (main's M132)"""
-+    return [result_line(name, ok, detail) for name, (ok, detail) in res.items()] + [
-+        f"  WARN  {line}" for line in advisory_lines()]
++    return "  WARN  " + line
 +
 +
  if __name__ == "__main__":
      if len(sys.argv) > 1 and sys.argv[1] == "review-due":
          n, due = review_status()
-@@ -4133,8 +4183,11 @@
-         sys.exit(r.returncode)
-     res = run_all()
-     worst = 0
-+    # CHANGED 2026-12-03 (main's M132): the gates' lines, then the advisory list's warnings, never a failure. It printed
-+    # result_line(name, ok, detail) for each gate here
-+    for line in runner_lines(res):
-+        print(line)
+@@ -4136,6 +4185,8 @@
      for name, (ok, detail) in res.items():
--        print(result_line(name, ok, detail))
+         print(result_line(name, ok, detail))
          worst = max(worst, 0 if ok else 1)
++    for line in advisory_lines():                 # ADDED 2026-12-03 (main's M132): warnings, never a failure
++        print(warn_line(line))
      n, due = review_status()
      print(f"  review-due: {n} merges since last review "
+           f"({'DUE — run the decadal review' if due else 'not due'})")
 diff --git a/tests/test_review_warning_m132.py b/tests/test_review_warning_m132.py
 new file mode 100644
-index 000000000..144b5aa30
+index 000000000..e3b5c4334
 --- /dev/null
 +++ b/tests/test_review_warning_m132.py
-@@ -0,0 +1,75 @@
+@@ -0,0 +1,77 @@
 +"""2026-12-03 (main's M132; register row P-885): a warning before the review gate refuses.
 +
 +Main missed opening Reviews 96 and 97 in time: both were opened only when the gate review-opened refused a push, at the
@@ -221,8 +216,7 @@ index 000000000..144b5aa30
 +        line = "review due in %d landings: open it now (python3 -B scripts/review/open_review.py ...)" % left
 +        assert gates.review_warning() == line, n                          # on main's head: no such line
 +        assert gates.advisory_lines() == [line]
-+        assert gates.runner_lines({"review-opened": gates.gate_review_opened()}) == [
-+            "  PASS  review-opened: ok", "  WARN  " + line]
++        assert gates.warn_line(line) == "  WARN  " + line
 +        assert gates.gate_review_opened()[0] is True                      # a warning, never a failure
 +
 +
@@ -244,13 +238,16 @@ index 000000000..144b5aa30
 +        raise RuntimeError("no count")
 +    monkeypatch.setattr(gates, "ADVISORIES", (boom, lambda: None, lambda: "a line"))
 +    assert gates.advisory_lines() == ["boom did not run: no count", "a line"]
-+    assert gates.runner_lines({}) == ["  WARN  boom did not run: no count", "  WARN  a line"]
++    lines = [gates.warn_line(x) for x in gates.advisory_lines()]
++    assert lines == ["  WARN  boom did not run: no count", "  WARN  a line"]
 +
 +
 +def test_the_runner_prints_the_advisory_list_and_prepush_shows_it():
 +    src = open(os.path.join(ROOT, "scripts", "gates", "gates.py"), encoding="utf-8").read()
 +    main = src[src.index('if __name__ == "__main__":'):]
-+    assert "for line in runner_lines(res):" in main and "print(line)" in main
++    gates_loop = main.index("print(result_line(name, ok, detail))")              # the gates' lines, as before
++    warn_loop = main.index("for line in advisory_lines():")
++    assert gates_loop < warn_loop and main.index("print(warn_line(line))", warn_loop) < main.index("sys.exit(worst)")
 +    assert gates.review_warning in gates.ADVISORIES
 +    pre = open(os.path.join(ROOT, "scripts", "gates", "prepush.py"), encoding="utf-8").read()
 +    assert 'subprocess.run(cmd, cwd=cwd).returncode' in pre                # gates.py's output is not captured

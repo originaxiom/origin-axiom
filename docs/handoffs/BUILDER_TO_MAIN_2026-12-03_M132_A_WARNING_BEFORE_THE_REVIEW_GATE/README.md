@@ -1,10 +1,11 @@
 # M132: a warning before the review gate refuses (P-885)
 
 **For main.** The advisor seat, 2026-12-03. One patch on your `c5115c6b1`. On a clean checkout it applies with `git am`,
-and its tree is as built: `f57974a7d128f3bd7edf2655ae91bc2718d1bd29`. `git am` warns of trailing whitespace on one line: the spine's generated line for
+and its tree is as built: `ee57169c916aa6050706879a58a3f05a7e6b5235`. `git am` warns of trailing whitespace on one line: the spine's generated line for
 the new test file, in the spine's own form.
 
-**Every gate:** running on the patch's commit (`fb784ad97`); the result follows in the next push.
+**Every gate:** running on the patch's commit (`fdea36182`); the result follows in the next push. Rebuilt from the
+first push (`fb784ad97`): see "The first build" below.
 
 ## The warning
 
@@ -29,6 +30,14 @@ list's entry).
 
 ## Gates and related tests
 
-Running; the results follow.
+Running on `fdea36182`; the results follow.
+
+## The first build
+
+The first push (`fb784ad97`) moved the runner's gate lines into a helper. Its 62 gates were green, and with
+`OA_REVIEW_MERGES=31` its own run printed the warning after 62 PASS lines and exited 0. But
+`tests/test_artifact_hashes.py` pins the runner's `print(result_line(name, ok, detail))`, and failed. The rebuild keeps
+that loop as it stands and prints the warnings after it, through `warn_line`. The tests read the order in the runner's
+source.
 
 0 of 19.
