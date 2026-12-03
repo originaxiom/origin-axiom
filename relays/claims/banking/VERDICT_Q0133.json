@@ -1,0 +1,21 @@
+{
+  "card": "Q0133",
+  "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: with the embedding now written out, every statement comes out in my own exact recomputation except one count, which I get as 1 where the card says 20 and whose counting rule the card does not state. Recomputed with my own code (sympy, Fractions), reading nothing of the producer's files, of sm/cards or of B1303's script. The Bourbaki Cartan matrix gives 72 roots and the 27 weights of V(omega_1); psi = 3 A^-1 e_1 = (4, 3, 5, 6, 4, 2) takes the values -2, 1, 4, with w_N = (1, 0, 0, 0, 0, 0); chi = (0, 5, 3, 6, 4, 2), Y = (0, 0, -1/2, -1, -2/3, -1/3) and eta = (-5, 0, -4, -3, -2, -1) are the unique solutions as defined, with w_nu^c = (1, -1, 0, 0, 0, 0) and w_e^c = (1, 1, 0, -1, 0, 0); the 27 split into the card's 11 multiplets with their dimensions; eta = -5 on nu^c and N, and eta/5 - ((3/5) Y - e_3/2) = -e_1. The Smith-form residuals have order 1 in V_5 and R^6 for {nu^c}, {N} and both; in V_5, L and H_d pair identically with every basis vector, so there is no matter parity there; the compact stabilisers are (45, 5, 40) for N and for nu^c and (24, 4, 20) for both, and w_N - w_nu^c = (0, 1, 0, 0, 0, 0) is a root; the E5 census is (16, 2, 0). The count that does not come out: matter parity in R^6, read as the card defines it (a torus element exp(2 pi i x) commuting with SU(3) x SU(2), +1 on H_u, H_d and the vev set, -1 on Q, u^c, d^c, L, e^c), counted in R^6/Z^6 (the 27 span Z^6, so exp(2 pi i x) = 1 exactly on Z^6). The constraint matrices have full rank with every Smith invariant 1, so there is exactly one such element for {N} and none for {nu^c} or both: (1, 0, 0), against the card's (20, 0, 0); finer grids, to 1/12, find the same. If the card's 20 counts something else (lifts in a box, or another lattice), the refile should say what. The control takes eta = (3 chi + 5 psi)/4: the vectors, the table, the residuals and the V_5 parity check then fail, and it exits 1. My main script exits 0 on these findings. Exact arithmetic, no numerical noise.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0133_e6.py",
+    "sha256": "7e362c2613f96504",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0133_e6.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0133_e6.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "4b065ba06ae82458"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

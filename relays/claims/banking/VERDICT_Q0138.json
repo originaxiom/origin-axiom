@@ -1,0 +1,21 @@
+{
+  "card": "Q0138",
+  "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every count reproduces in my own recomputation (standard library, numpy integer arrays, mpmath for the sign of each gluing equation), which reads only main's frozen census (SHA-256 217e996c...) and nothing of the producer's folder. Group counts: of the 1199 manifolds, 431 admit D_5, 280 admit BD_5, and 151 have D_5 without BD_5, all with even H_1 torsion. 163 have H_per = C_4 (145 two-generator, 18 three-generator). m003 has neither, but has 4 full-2D SL(2, F_25) hits. These match my own Q0026 run. Fricke search: all 14999 irreducible triples are realised in SL(2, F_25) and tested on the 235 BD_5 two-generator manifolds. Surjectivity is taken by closure, which is stronger than the card's |<A, B>| > 240 since a Borel image of order 600 passes that test; on this census the two agree. The result is 57 128-locks: 38 full-248 locks (1/0/2/7/28 for t = 2..6) and 19 obstructed. Exactly 10 full-248 locks have 2T (m004, m247, m266, s070, s099, s136, s447, s560, s820, s850). 6 of them have H_1 = Z (m004, m266, s136, s447, s560, s850), each with 2 Aut(2T)-classes. Gluing: the edge and cusp equations come from my own .tri parser, with each sign read at the .tri's shapes. They are solved over F_25 by discrete logs mod 24 and meet-in-the-middle. The card leaves open whether its gluing counts include the cusp equations, and whether 'strict F_25 solutions' excludes manifolds that also have F_5 ones. On the reading that includes the cusp equations (which the card defines) and takes 'strict' as 'some z outside F_5', the result is 326 with F_5 solutions, 634 with strict ones, and 9 of the 18 three-generator C_4 manifolds. No other reading gives these numbers: edges alone give 609 and 1193, and 'none in F_5' gives 421. Labels: 'computed across all 1199' fits.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0138_census.py",
+    "sha256": "1c8cbe56b5deda3c",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0138_census.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0138_census.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "a7c2ef5c840705a2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

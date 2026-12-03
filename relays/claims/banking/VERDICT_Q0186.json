@@ -1,0 +1,21 @@
+{
+  "card": "Q0186",
+  "card_commit": "5f2576a2d84739d202110f2b8c9cb815cd4d4eae",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the card's inline certificate reproduces exactly through k = 9; k = 10 and 11 are beyond what I can check here. Q0155 was returned because the certificate lived on the producer's branch. This refile puts it on the card, and it replays from the card alone. - The certificate is the BEGIN_SLP ... END_SLP block: 6155 non-space bytes, SHA-256 prefix 77f5dc85b6d8199f, as stated. - It is replayed as permutations: - the coset words, with w(c) found on O_9; - the seeds u/cb/cj/cm, the p/m steps and the n inversion; - then the 154 RREF updates. - On the full orbit O_729 (52488 points): - layers 3..6 are trivial mod 3^(k-1), have exponent 3 mod 3^k, and have translation F_3-ranks [2, 2, 3, 7]; - the 54 generators of layers 7..11 act as the identity. - On the card's Hensel section S_9 (the V_4-representatives with a_1 = a_2 = 1 mod 3, 9565938 points, with the card's sign normalization; validated against the full orbit at k = 6 and k = 8): - d_3 .. d_9 = [2, 2, 3, 7, 7, 7, 12], each layer trivial mod 3^(k-2) in a with exponent 3; - injective cubing ranks [2, 2, 3, 7, 7, 7]; - the upper bound: all 96 Schreier words, 160 conjugates by L, R, l, r, 40 cubes and 780 commutators of the 40 generators of layers 3..9 sift to the identity, 0 unsifted. The sift solves for F_3 coefficients on chosen coordinates, multiplies, and requires triviality at each power, so a wrong solve cannot pass. So the generators span K_9, and d_3 .. d_9 are exact. The card's claim that the naive k = 8 prediction of 8 is refuted is borne out: d_8 = 7. - Not reproduced: - d_10 = d_11 = 14, the cubing ranks into layers 10 and 11, and |G_11| = 24 * 3^68. S_10 and S_11 have 86 million and 775 million points, beyond permutations here, and I did not build the card's degree-truncated series chart. - The upper bound at k = 10 and 11 therefore rests on the producer's chart computation, which I have not reproduced. - Control: g61, a layer-6 generator, dropped, at k = 6. 62 elements stay unsifted and the layer-6 rank falls to 6, and it exits 1. - Run time: about 3 hours (the k = 9 sift).",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0186_tower.py",
+    "sha256": "acc0f011959cfe39",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0186_tower.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0186_tower.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "3cf941ee46dd89be"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

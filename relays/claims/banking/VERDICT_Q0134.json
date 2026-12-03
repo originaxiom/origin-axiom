@@ -1,0 +1,21 @@
+{
+  "card": "Q0134",
+  "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement the card decides comes out in my own exact recomputation (sympy), written to this card's definitions and reading nothing of the producer's files or of sm/cards. rho(c) = rho(a b a^-1 b^-1) = -I_2; with Ad in the basis (Q_I, Q_J, Q_K), d^0 has rank 3, so dim H^0 = 0 and dim H^1(F_2; ad Q_8) = 3; R_bdry annihilates B^1 and has rank 3, so dim H^1(Z^2; ad Q_8) = 0 and, Ad_c being I_3, dim H^1_par = 0; on u(1) lines dim H^1(F_2) = 2 with R_bdry of rank 0. kappa(s) = tr(A B A^-1 B^-1) along the stated A(s), B(s) has kappa(0) = -2, zero gradient and Hessian diag(8, 8, 8). For phi(a) = ab, phi(b) = bab, the signed permutations P of determinant 1 with P Ad(rho(phi(x))) P^T = Ad(rho(x)) for x = a, b are 4, of which exactly 1 lifts to an SU(2) element g with g rho(phi(x)) g^-1 = rho(x) (not -rho(x)) for both x, which is how I read \"lifts with positive signs\". For each of the 4, diag(P, P) F_phi descends uniquely to Phi_{H^1} through R_bdry, with characteristic polynomial t^3 - 1 = (t - 1)(t^2 + t + 1) and dim ker(phi^* - I) = 1. This agrees with my Q0022 and Q0034 verdicts. The control takes phi(b) = ba (with its Fox Jacobian): no conjugator P then exists, the monodromy check fails, and it exits 1 (the cohomology and kappa checks, which do not use phi, still hold). Exact arithmetic, no numerical noise.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0134_adq8.py",
+    "sha256": "30c2ae37c5c73ad7",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0134_adq8.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0134_adq8.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "1530f630db5403f1"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

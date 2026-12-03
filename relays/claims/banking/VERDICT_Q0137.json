@@ -1,0 +1,21 @@
+{
+  "card": "Q0137",
+  "card_commit": "b58c324a6b3064448c62596a974ad37bf6108d85",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: clause (d) of the effect is false as stated. Clauses (a) to (c) hold. Disclosure (K3): my EXPECT for this card was written after my first exploratory run, not before, and says so. My own recomputation uses the standard library and exact integers, from the card's definitions alone, reading nothing of the producer's folder. (a) All 480 ordered F_5-bases of F_25 give the 64-weight histogram {2: 12, 3: 12, 4: 1}. The six planes pair {+-x} with {+-2x}, since 2 = sqrt(-1) in F_5. (b) There are 160 commuting pairs in BD_5 (100 in C_10, 60 in the five C_4). Over all bases and the 3 alpha_Z, k_128 = 0 on all 4 spin structures exactly when <h_1, h_2> = C_4. Summed over the 4 structures it is 8 on C_1 and C_2 and 4 or 6 on C_5 and C_10. Under twelve SL(2, Z) basis changes of my own (the card does not list its twelve), with v, (a, e), p, s and sigma moved alike, k_128 per structure and the type of <h_1, h_2> are unchanged. (c) On C_4, k_120 = (8, 4, 0, 0) on (0, beta_j, sigma_1, sigma_2) for every basis, the 128 is silent, and the 248 vanishes on alpha_Z and both v_0-antiperiodic structures iff alpha_Z != beta_j. (d) The card says degenerate 1D F_5 cusp lattices yield 24 geometric spinor modes against 0 under C_4. I read the modes as the total of k_128 over the 4 structures, the count (b) uses. C_4 gives 0 on every degenerate lattice. With C_1 or C_2, the count is 24 only when the line is spanned by a square of F_25^* (12 of the 24 directions) and 32 when it is spanned by a non-square. C_5 and C_10 give 0, 24 or 26. So 'yield 24' fails on half the lines, which is the card's own fail condition 'degenerate 1D F_5 deviating from (24, 0)'. Fix: restrict (d) to square directions, or say which 1D lattice and which H_per are meant, and define the mode count. Labels: (a) to (c) are exhaustive finite checks, and 'proves' fits them.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0137_e8.py",
+    "sha256": "d8f9774a44f60e7d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0137_e8.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0137_e8.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "322326dcd6b9783c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
