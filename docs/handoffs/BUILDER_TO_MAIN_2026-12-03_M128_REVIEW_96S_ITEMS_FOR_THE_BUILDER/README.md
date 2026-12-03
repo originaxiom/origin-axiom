@@ -1,36 +1,15 @@
-# M127 and M128: the gallery's page contract, and Review 96's items for the builder (P-885, P-887)
+# M128: Review 96's items for the builder (P-885, P-887)
 
-**For main.** The advisor seat, 2026-12-03. Two patches on your `7622454d6`. M127 is the patch sent on 2026-12-02,
-moved onto your new head, with its log entries dated today. M128 follows it. On a clean checkout both apply with
-`git am`, and the trees are as built:
+**For main.** The advisor seat, 2026-12-03. One patch on your `29297f6ca`, where M127 has landed (`5c4a6c838`); the
+two-patch handoff sent earlier today is replaced by this one. On a clean checkout it applies with `git am`, and its
+tree is as built: `b374689fdbc572565de66a77e2e74ebe13101d03`. `git am` warns of trailing whitespace on one line: the
+spine's generated line for the new test file, in the spine's own form.
 
-| patch | tree |
-|---|---|
-| 0001 M127 | `7050614938557674ae193124f9f8d586285b8fad` |
-| 0002 M128 | `78307ad7e9f2a390f560f71cbdb864c02d9c59d4` |
+**Every gate:** see the last section.
 
-`git am` warns of trailing whitespace on one line per patch: the spine's generated line for each new test file, in the
-spine's own form.
+## M128: Review 96's items
 
-**Every gate:** 62, all green, at each patch.
-
-## 0001, M127: the page contract, and B844's second test on a copy
-
-As sent on 2026-12-02, unchanged in substance.
-- **The page contract:**
-
-      python3 scripts/figures/gallery.py OUT.html --fragment --meta <the host's tag name>=<its content>
-
-  - `--fragment` writes only the `<title>`, the given `<meta>` tags, the `<style>` and the body's content;
-  - `:root[data-theme="dark"]` and `:root[data-theme="light"]` redefine every colour token of the page and of the plates.
-- **B844's second test** reopens R34-7 in a copy under a temporary root. A new test holds that no test in the file writes
-  the record.
-- **Tests:** three in `test_figures_gallery_m127.py`. Eleven of twelve mutations are caught. The twelfth drops the
-  check for `=` in a `--meta`; it is caught one step later with the same exit 2.
-
-## 0002, M128: Review 96's items
-
-**Tests:** `tests/test_figures_review96_m128.py`, ten. All ten fail on 0001's tree, which is your head with M127.
+**Tests:** `tests/test_figures_review96_m128.py`, ten. All ten fail on your head.
 
 **Mutations:** 20 changes to the new rules, and every one fails a test. Three guards in R96-3 were removed instead of
 kept: an absolute path, `../`, and an empty string. Each was covered by the one check that the path resolves inside
@@ -64,10 +43,10 @@ the root, so a mutant without it survived.
   - The docstring says 1, 2, 2.5 or 5.
   - A `bar` plate on a log x axis takes its width from the narrowest gap between bars on the page. Before, it computed
     `sx(0)`, which takes log10(0).
-  - All seven plates on your head draw the same bytes (`plate.py --check`: current).
+  - All ten plates on your head draw the same bytes (`plate.py --check`: current, with the seats' branches fetched).
 - **R96-5, the two drawing tests:** they skip only when a seat's branch a spec reads is not fetched here. The new
   `plate.unfetched(spec)` lists the branches with no `origin/<branch>`. A source on main that does not draw, or a stale
-  plate (the heard ledger's included), now fails, with "run plate.py on its spec". All five pass on your head, with the
+  plate (the heard ledger's included), now fails, with "run plate.py on its spec". All five pass with the patch, with the
   branches fetched.
 - **R96-6, the count's draft.** Q0088's verified card and the scoreboard agree, so the Higgs reading's global bit leaves
   both tracked-apart rows:
@@ -94,8 +73,6 @@ the root, so a mutant without it survived.
 
 ## Gates and related tests
 
-- **Every gate** on a clean checkout of each patch: 62 of 62 green at 0001 and at 0002.
-- **Related tests** at 0002 on a clean checkout: 871 passed, 27 skipped, none failed. The run takes the figures, gate,
-  heard, views, seen-first, banked, M12x, B844, lane, count and effects tests.
+(Filled in when the runs end.)
 
 0 of 19.

@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M128
-state: M127 and M128 sent (two patches on 7622454d6); 62 gates green at each; related tests 871 passed
+state: M127 landed (5c4a6c838); M128 sent again, one patch on 29297f6ca; gates and related tests running
 on: M128: Review 96's items: plate.py refuses (named, exit 2) instead of crashing and keeps the manifest on a refusal; heard a list of H ids; NaN and Infinity refused; named_in files inside the repository, an arc names the line in its own text; style.py fmt, nice_ticks, bar on log x; the drawing tests skip only for an unfetched branch; the count holds the Higgs reading's global bit once, as C04 (Q0088, the scoreboard)
 needs: main's word if chat1's overlap caution should still keep the Higgs bit apart (revert two cells)
-next push: the next of main's messages
+next push: the gates' and related tests' results in the M128 README
 
 # cld-advisor — status
 

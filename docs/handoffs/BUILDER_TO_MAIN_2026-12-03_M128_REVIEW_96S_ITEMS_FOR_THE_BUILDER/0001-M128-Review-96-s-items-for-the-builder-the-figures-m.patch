@@ -1,10 +1,10 @@
-From f79461656f17414f7fd77da18cea64895b91beed Mon Sep 17 00:00:00 2001
+From c823883b01037d71c18e7764908961510550a9e7 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Thu, 3 Dec 2026 00:10:10 +0000
-Subject: [PATCH 2/2] M128: Review 96's items for the builder: the figures
- module refuses instead of crashing and keeps the manifest, its numbers
- mended, the drawing tests skip only for an unfetched branch; the count holds
- the Higgs reading's global bit once, as C04 (P-885, P-887)
+Subject: [PATCH] M128: Review 96's items for the builder: the figures module
+ refuses instead of crashing and keeps the manifest, its numbers mended, the
+ drawing tests skip only for an unfetched branch; the count holds the Higgs
+ reading's global bit once, as C04 (P-885, P-887)
 
 ---
  CHANGELOG.md                         |  32 +++++
@@ -22,7 +22,7 @@ Subject: [PATCH 2/2] M128: Review 96's items for the builder: the figures
  create mode 100644 tests/test_figures_review96_m128.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 2d2044ec4..5d16b5fda 100644
+index 369691d96..a91fbba6d 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,37 @@
@@ -60,15 +60,15 @@ index 2d2044ec4..5d16b5fda 100644
 +- **Tests:** `tests/test_figures_review96_m128.py`, ten, each failing on main's head with M127. Each of 20 changes to
 +  the new rules fails a test.
 +
- ## S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-03)
+ ## S306p LISTENING 34: R o L ON THE SU(3) LEAVES, AT THE CHIRAL PAIR (H9, H10 followed; H56-H58); M127 LANDED; CHAT1'S CH-V3c HEARD (P-887) (2026-12-03)
  
- - **`scripts/figures/gallery.py --fragment`:** for a host that wraps the page in its own document skeleton. It writes
+ - **docs/figures/listening-34/:** the script, expectations (committed before the run), post hoc 1 (committed before it
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 3540ed194..edd06b572 100644
+index 6819568fe..5681cfc8a 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -21888,3 +21888,13 @@
- while it ran now works on a copy, so an interrupted run can no longer leave the record changed.
+@@ -21902,3 +21902,13 @@
+ choice.
  
  0 of 19.
 +
@@ -104,7 +104,7 @@ index 0f5014705..65ad1c76e 100644
  - **The gallery (main's M125):** `python3 scripts/figures/gallery.py OUT.html` writes one self-contained page outside
    the repository. It holds every plate in the manifest, grouped by line, each with its SVG inline and, in text, its
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 2b39c32a2..9063551ec 100644
+index 3d0c8f606..b61acd496 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -53,6 +53,7 @@
@@ -112,14 +112,14 @@ index 2b39c32a2..9063551ec 100644
  ## The last landings (CHANGELOG)
  
 +- “S306p REVIEW 96'S ITEMS FOR THE BUILDER: THE FIGURES MODULE'S REFUSALS, NUMBERS AND TESTS; THE COUNT HOLDS THE HIGGS BIT ONCE, AS C04 (P-885, P-887; main's M128) (2026-12-03)”
- - “S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-03)”
+ - “S306p LISTENING 34: R o L ON THE SU(3) LEAVES, AT THE CHIRAL PAIR (H9, H10 followed; H56-H58); M127 LANDED; CHAT1'S CH-V3c HEARD (P-887) (2026-12-03)”
  - “S306p REVIEW 96 ENTERED (B2027): NINE OF NINE PLANTS CAUGHT; MAIN'S CAPTIONS AND OVERSTATED LINES CORRECTED; THE FOURTH WALL READING (P-885, P-887) (2026-12-03)”
- - “S306p THE GALLERY PAGE, B844'S TEST MENDED, AND NAMED PLATES KEEP THE MANIFEST (P-885, P-887; main's M125, M126) (2026-12-02)”
+ - “S306p THE GALLERY FOLLOWS THE HOST'S PAGE CONTRACT; B844'S SECOND TEST ON A COPY (P-885, P-887; main's M127) (2026-12-02)”
 @@ -60,7 +61,6 @@
+ - “S306p M124 LANDED (THE HAND-DRAWN PLATES AS SPECS); SM3'S BANKING LANE WATCHED (P-885, P-887) (2026-12-02)”
  - “S306p THE PLATES MAIN DREW BY HAND, AS SPECS (P-887; main's M124) (2026-12-02)”
  - “S306p M123 LANDED (THE FIGURES MODULE, THREE PATCHES); CHAT1'S QUANTIZATION HEARD (H42 TO H45) (P-887) (2026-12-02)”
- - “S306p THE FIGURES MODULE, PATCH 3: THE SEATS' DATA FORM (P-887; main's M123 point 5) (2026-12-02)”
--- “S306p THE FIGURES MODULE, PATCH 2: THE ADVISORY (P-887; main's M123 point 4) (2026-12-02)”
+-- “S306p THE FIGURES MODULE, PATCH 3: THE SEATS' DATA FORM (P-887; main's M123 point 5) (2026-12-02)”
  
  ## The latest campaign line
  
