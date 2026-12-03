@@ -94,6 +94,39 @@ def slug(s):
     return "line-" + (re.sub(r"[^a-z0-9]+", "-", str(s).lower()).strip("-") or "plates")
 
 
+def anchors(names):
+    """{line: its section's id}, each distinct (Review 97's R97-2, main's M131): a line keeps its slug when no other line
+    before it in order has it; a later one takes the slug with -2, -3, ... the first that is no line's slug and not taken.
+    "the weave" and "The Weave!" had one id between them"""
+    names = sorted(names)
+    natural = {slug(n) for n in names}
+    out, taken = {}, set()
+    for n in names:
+        base = slug(n)
+        a, k = base, 1
+        while a in taken or (a != base and a in natural):
+            k += 1
+            a = "%s-%d" % (base, k)
+        out[n] = a
+        taken.add(a)
+    return out
+
+
+def entry_problems(i, e):
+    """what keeps manifest entry `i` from being drawn, or [] (Review 97's R97-1, main's M131): an object, its plate a
+    name, its line (when given) a name, its svg and data paths. They were read outside the try block, so an entry without
+    a plate, or one not an object, ended in a traceback"""
+    if not isinstance(e, dict):
+        return ["%s entry %d is not an object" % (MANIFEST, i)]
+    out = []
+    for key in ("plate", "svg", "data"):
+        if not isinstance(e.get(key), str) or not e[key].strip():
+            out.append("%s entry %d has no %s" % (MANIFEST, i, key))
+    if e.get("line") is not None and not isinstance(e["line"], str):
+        out.append("%s entry %d: its line is not a name" % (MANIFEST, i))
+    return out
+
+
 def _sources(entry, data):
     """[(key or "", source table)] of a plate: one file ("source") or several by key ("sources", M124)"""
     if isinstance(data.get("sources"), dict):
@@ -139,16 +172,23 @@ def build(root=ROOT, fragment=False, metas=()):
     try:
         raw = mf.read_bytes()
         plates = json.loads(raw.decode("utf-8"))["plates"]
-    except (OSError, ValueError, KeyError) as exc:
+    except (OSError, ValueError, KeyError, TypeError) as exc:
         raise ValueError("%s cannot be read (%s)" % (MANIFEST, exc))
+    # ADDED 2026-12-03 (Review 97's R97-1, main's M131): each entry's form before any is read
+    if not isinstance(plates, list):
+        raise ValueError("%s: its plates are not a list" % MANIFEST)
+    bad = [b for i, e in enumerate(plates, 1) for b in entry_problems(i, e)]
+    if bad:
+        raise ValueError("; ".join(bad))
     lines = {}
     for e in plates:
         lines.setdefault(e.get("line") or "plates", []).append(e)
+    ids = anchors(lines)                     # CHANGED 2026-12-03 (R97-2, M131): one id per line; it was slug(line)
     body, toc = [], []
     for line in sorted(lines):
         entries = sorted(lines[line], key=lambda e: e["plate"])
-        toc.append('<li><a href="#%s">%s</a> (%d)</li>\n' % (slug(line), esc(line), len(entries)))
-        body.append('<section id="%s">\n<h2>%s</h2>\n' % (slug(line), esc(line)))
+        toc.append('<li><a href="#%s">%s</a> (%d)</li>\n' % (ids[line], esc(line), len(entries)))
+        body.append('<section id="%s">\n<h2>%s</h2>\n' % (ids[line], esc(line)))
         for e in entries:
             try:
                 svg = (root / e["svg"]).read_text(encoding="utf-8")

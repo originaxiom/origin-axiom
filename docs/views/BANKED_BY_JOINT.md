@@ -4,7 +4,7 @@
 
 # The banked cards by joint
 
-Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 68 card(s) listed; 0 under none, 0 unread. A card whose scope main has narrowed in queue/SCOPES.json carries it beside its title, "as verified" (1 card(s)).
+Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 68 card(s) listed; 0 under none, 0 unread. A card whose scope main has narrowed in queue/SCOPES.json carries it beside its title, "as verified" (1 card(s)); a card a later refile hides carries it on the refile's row, named.
 
 ## A01 (9)
 

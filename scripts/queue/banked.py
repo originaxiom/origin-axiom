@@ -19,7 +19,8 @@ tells main what it has not yet carried.
 THE SCOPE AS VERIFIED (main's M130): when a peer note, a banking verdict or a relay narrows what was verified, main writes
 the narrowing in queue/SCOPES.json on main, one entry per card: {"card", "scope", "source": {"kind": peer note | banking
 verdict | relay, "path"}, "commit"}. The view shows it beside the card's title, marked "as verified", wherever the card is
-listed. The gate queue-schema refuses an entry out of that form, one without a source, and one for a card that is not
+listed; a card a later VERIFIED refile hides is listed in the refile's chain, so its scope stands on the refile's row,
+"as verified for <its id>" (Review 97's R97-4). The gate queue-schema refuses an entry out of that form, one without a source, and one for a card that is not
 VERIFIED at the queue's commit the view names.
 
 The view names the queue's commit it was built from. `scripts/views/generate.py` builds it from the queue's branch as
@@ -200,13 +201,22 @@ def _cell(s):
     return s.replace("|", "\\|")
 
 
+def _scoped(r, scopes):
+    """the cards of a row that carry a scope: the row's own card, then each card of its chain, in the chain's order"""
+    return [c for c in [r["id"], *r["chain"]] if c in (scopes or {})]
+
+
 def _title(r, scopes):
-    """the title cell: the card's title, and beside it main's scope as verified when queue/SCOPES.json gives one (M130)"""
-    s = (scopes or {}).get(r["id"])
+    """the title cell: the card's title, and beside it main's scope as verified when queue/SCOPES.json gives one (M130).
+    CHANGED 2026-12-03 (Review 97's R97-4, main's M131): a VERIFIED card a later VERIFIED refile hides is listed on the
+    refile's row, in its chain, and its scope is shown there, naming the card ("as verified for Q0110"). Its entry passed
+    the schema and was never shown"""
     cell = "“%s”" % r["title"]
-    if s:
-        cell += " — **as verified:** %s (source: %s, %s at %s)" % (" ".join(s["scope"].split()), s["source"]["kind"],
-                                                          s["source"]["path"], s["commit"][:9])
+    for c in _scoped(r, scopes):
+        s = scopes[c]
+        cell += " — **as verified%s:** %s (source: %s, %s at %s)" % (
+            "" if c == r["id"] else " for %s" % c, " ".join(s["scope"].split()), s["source"]["kind"],
+            s["source"]["path"], s["commit"][:9])
     return _cell(cell)
 
 
@@ -218,8 +228,9 @@ def render(commit, rows, scopes=None):
            "banked card is shown on its refile. %d card(s) listed; %d under none, %d unread.%s\n\n" % (
                len(rows), len(g.get(NONE, [])), len(g.get(UNREAD, [])),
                # ADDED 2026-12-03 (main's M130): the scopes main has written beside cards
-               " A card whose scope main has narrowed in %s carries it beside its title, \"as verified\" (%d card(s))." % (
-                   SCOPES_REL, len([r for r in rows if r["id"] in (scopes or {})])) if scopes else "")]
+               " A card whose scope main has narrowed in %s carries it beside its title, \"as verified\" (%d card(s)); "
+               "a card a later refile hides carries it on the refile's row, named." % (
+                   SCOPES_REL, len([r for r in rows if _scoped(r, scopes)])) if scopes else "")]
     for key in sorted(g, key=_order):
         out.append("## %s (%d)\n\n| card | effect | touches | title |\n|---|---|---|---|\n" % (key, len(g[key])))
         for r in g[key]:

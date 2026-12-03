@@ -1,5 +1,21 @@
 # Changelog
 
+## S306p REVIEW 97'S FOUR ITEMS FOR THE BUILDER (P-885, P-887; main's M131) (2026-12-03)
+
+- **R97-1, `scripts/figures/gallery.py`:** each manifest entry's form is read before any is grouped or drawn. It must be
+  an object, with a plate, an svg and a data path, and a line that is a name when given. The plates must be a list. A
+  manifest entry out of form ended in a traceback; it now ends in "refused" and exit 2.
+- **R97-2, the gallery's anchors:** `anchors` gives each line a distinct id. A line keeps its slug when no line before
+  it in order has it, and a later one takes the first free `-2`, `-3`, ... that is no other line's slug. "the weave" and
+  "The Weave!" shared one id.
+- **R97-3, `scripts/figures/style.py`:** `fmt`'s docstring now says where exponents start: at 1e6 and up, and below
+  1e-4 (rounded to six digits). It said the exponent began at 1e6.
+- **R97-4, `scripts/queue/banked.py`:** a `queue/SCOPES.json` entry for a VERIFIED card that a later VERIFIED refile
+  hides is shown on the refile's row, "as verified for <its id>", after the row's own. The card is listed there, in the
+  refile's chain, so this is "wherever the card is listed". The entry passed the schema and was shown nowhere.
+- **Tests:** `tests/test_review97_m131.py`, fourteen. All fail on main's head. Each of 12 changes to the new code fails
+  a test.
+
 ## S306p LISTENING 37'S POST HOC 2: THE MAP BETWEEN LEAVES IS A SCALING WHERE THE PRODUCTS VANISH (H70) (P-887) (2026-12-03)
 
 - **docs/figures/listening-37/:** POSTHOC2.md (committed before it ran), posthoc2.py, posthoc2_run.json, RESULTS.md.

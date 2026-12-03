@@ -35,7 +35,10 @@ HALO = 'paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin
 
 
 def fmt(v):
-    """a number as a plate prints it: at most six significant digits, no trailing zeros, no exponent below 1e6"""
+    """a number as a plate prints it: at most six significant digits, no trailing zeros. A number whose size, rounded to
+    six digits, is 1e6 or more, or below 1e-4, is written with an exponent and no padding (1.23457e6, 1.5e-5); between,
+    without one (0.0001, 999999). CHANGED 2026-12-03 (Review 97's R97-3, main's M131): it said the exponent began at
+    1e6, though the small numbers took one too"""
     if v == 0:
         return "0"
     s = "%.6g" % v                              # past 1e6 and below 1e-4 this is already an exponent form

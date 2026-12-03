@@ -22008,3 +22008,12 @@ products of coordinates vanish to just the right order. In the other families th
 one guess written down first failed there.
 
 0 of 19.
+
+## 2026-12-03 — Four small faults from the review mended (S306p)
+
+**What happened.** The latest review found four faults in the builder's recent work. The picture gallery crashed on a
+badly formed entry instead of refusing it. Two section names could share one link. A number-format note said less
+than the code does. A narrowed scope on an older result was hidden when a newer result replaced it on the list. Each
+is mended, with a test that failed before.
+
+0 of 19.
