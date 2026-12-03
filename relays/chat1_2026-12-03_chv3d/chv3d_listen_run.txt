@@ -1,0 +1,52 @@
+run at commit c237ec366
+R on the committed data (N <= 17), then the new N
+   R: N=19 done
+   R: N=21 done
+   R: N=23 done
+   PL: N=19 d=18 done
+   PL: N=19 d=19 done
+   PL: N=21 d=20 done
+   PL: N=21 d=21 done
+   PL: N=23 d=22 done
+   PL: N=23 d=23 done
+complex parts done (315 s)
+   PP: N=27 done (0 s)
+   PP: N=49 done (1 s)
+   PP: N=81 done (3 s)
+   PP: N=125 done (12 s)
+SUMMARY
+R. Readings at the special embeddings (committed data N <= 17):
+   u = +-1: 140 of 140 rows as predicted; misses []
+   u = +-1/2: 140 of 140 rows as predicted; misses []
+   u = +-1/4: 140 of 140 rows as predicted; misses []
+R. At the new N:
+   N=19 u = +-1: 36 rows, 0 not as predicted []; not found [(9, 1), (9, 37), (10, 1), (10, 37)]
+   N=19 u = +-1/2: 36 rows, 0 not as predicted []; not found [(19, 9), (19, 29)]
+   N=19 u = +-1/4: 36 rows, 0 not as predicted []; not found []
+   N=21 u = +-1: 40 rows, 0 not as predicted []; not found [(8, 1), (8, 41), (9, 1), (9, 41), (10, 1), (10, 41), (11, 1), (11, 41)]
+   N=21 u = +-1/2: 40 rows, 0 not as predicted []; not found [(21, 11), (21, 31)]
+   N=21 u = +-1/4: 40 rows, 0 not as predicted []; not found []
+   N=23 u = +-1: 44 rows, 0 not as predicted []; not found [(7, 1), (8, 1), (8, 45), (9, 1), (9, 45), (10, 1), (10, 45), (11, 1)]
+   N=23 u = +-1/2: 44 rows, 0 not as predicted []; not found [(21, 11), (21, 35), (23, 11), (23, 35)]
+   N=23 u = +-1/4: 44 rows, 0 not as predicted []; not found []
+PL. The largest layers at every embedding
+   N=19 d=18: compact at [5, 33] of 18 embeddings; not found at []
+   N=19 d=19: compact at [] of 18 embeddings; not found at [9, 29]
+   N=21 d=20: compact at [5, 37] of 12 embeddings; not found at []
+   N=21 d=21: compact at [] of 12 embeddings; not found at [11, 31]
+   N=23 d=22: compact at [17, 29] of 22 embeddings; not found at []
+   N=23 d=23: compact at [] of 22 embeddings; not found at [11, 35]
+PP. The middle split at (2,2,2), prime powers
+   N=27 p=16789681: relations True; radical dim 14 (invariant True)
+      top d=13: simple (Norton) True; T order 27; intertwiners all three found; pieces [(1, True, 1), (12, True, 27)]; whole action irreducible None
+      radical d=14: simple (Norton) True; T order 27; intertwiners all three found; pieces [(2, True, 3), (12, True, 27)]; whole action irreducible None
+   N=49 p=16793281: relations True; radical dim 25 (invariant True)
+      top d=24: simple (Norton) True; T order 49; intertwiners all three found; pieces []; whole action irreducible True
+      radical d=25: simple (Norton) True; T order 49; intertwiners all three found; pieces [(1, True, 1), (24, True, 49)]; whole action irreducible None
+   N=81 p=16796161: relations True; radical dim 41 (invariant True)
+      top d=40: simple (Norton) True; T order 81; intertwiners all three found; pieces [(4, True, 9), (36, True, 81)]; whole action irreducible None
+      radical d=41: simple (Norton) True; T order 81; intertwiners all three found; pieces [(1, True, 1), (4, True, 9), (36, True, 81)]; whole action irreducible None
+   N=125 p=16890001: relations True; radical dim 63 (invariant True)
+      top d=62: simple (Norton) True; T order 125; intertwiners all three found; pieces [(2, True, 5), (60, True, 125)]; whole action irreducible None
+      radical d=63: simple (Norton) True; T order 125; intertwiners all three found; pieces [(3, True, 5), (60, True, 125)]; whole action irreducible None
+time 331 s
