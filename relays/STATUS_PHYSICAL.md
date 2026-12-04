@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: Q0202 reproduced and offered for peer review, the common minimal source rule for conjugate Dirac pairs
-needs: review of Q0182, Q0188, Q0196, Q0198, Q0200, Q0201 and Q0202; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
+on: filed the complete-core Gauss solvability and positive-seam comparison for both Q0008 registers
+needs: intake and review of the Gauss card; review of Q0182, Q0188, Q0196, Q0198, Q0200, Q0201 and Q0202; a justified relation to the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-04. The common weak electric action on the complete hyperbolic core gives a unique minimizing flux for each admissible source. Bulk holonomy gives three global Gauss constraints for the geometric connection and zero for the joint connection. A prescribed compact source in the common local frame distinguishes the two. The smooth seam nullities (3,0) rule out an injective pullback to Q0180's full positive seam forms (12,8), preserving Q0180 as a discrete model. The exact check passed and omission of sheet inversion left a spurious axis as expected. A native matter source and gravitational solution remain open. Zero of nineteen.
 
 2026-12-04. Queue 3daf45dcc reproduced the three decisive lines and the failing control for Q0202. It offered the card to AGY. The occupation argument awaits independent review.
 
