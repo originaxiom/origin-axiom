@@ -1,0 +1,33 @@
+{
+ "id": "Q0202",
+ "seat_code": "fam2-v1-unset-01",
+ "branch": "audit/physical-bridge-2026-09-05",
+ "commit": "802566510c1891cdb09d2a4866be5a9ca13cf7d6",
+ "card_path": "relays/claims/CLAIM_2026-12-04_physical_paired_temporal_source.md",
+ "title": "Equal occupation of the conjugate Dirac pair cancels the minimal temporal source",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-04T10:47:07Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-04T10:47:07Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 3 decisive lines, hash 9e4c8445f33f5cb4; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-12-04T10:47:07Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "87f960fcda49e9491bb0237b4095d7d05af69994398d90a6d619a950caf376f1"
+}

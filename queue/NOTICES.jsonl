@@ -1830,3 +1830,6 @@
 {"at": "2026-12-03T15:09:59Z", "branch": null, "card": "Q0199", "text": "Q0199 is refiled by Q0201, and is not taken further"}
 {"at": "2026-12-03T15:09:59Z", "branch": null, "card": "Q0201", "text": "Q0201 REPRODUCED (deciding: True)"}
 {"at": "2026-12-03T15:09:59Z", "branch": null, "card": "Q0201", "text": "Q0201 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-04T10:47:07Z", "branch": null, "card": "Q0202", "text": "Q0202: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-04_physical_paired_temporal_source.md (found on its branch)"}
+{"at": "2026-12-04T10:47:07Z", "branch": null, "card": "Q0202", "text": "Q0202 REPRODUCED (deciding: True)"}
+{"at": "2026-12-04T10:47:07Z", "branch": null, "card": "Q0202", "text": "Q0202 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
