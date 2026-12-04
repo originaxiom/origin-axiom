@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: Q0201 reproduced and offered for peer review, the complete geometric-core Dirac control
-needs: review of Q0182, Q0188, Q0196, Q0198, Q0200 and Q0201; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
+on: filed the common minimal source law for conjugate Dirac pairs in both registers
+needs: intake and review of the source-law card; review of Q0182, Q0188, Q0196, Q0198, Q0200 and Q0201; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-04. With the supplied minimal coupling on either Q0008 register, the spin and internal real conjugations make the temporal vertex odd and the spatial vertex even. A conjugation-invariant finite occupied state therefore has zero electric density pointwise, so this state class cannot supply the lifted non-neutral electric load. Local paired amplitudes can give a spatial current, and unequal occupation can give electric density. The exact sign check and failure control were sealed and run. The state itself and its physical action remain to be derived. Zero of nineteen.
 
 2026-12-03. Queue f0b3afdf1 accepted the corrected complete-core submission as Q0201. The runner reproduced the warped differential-expression check and its failing control, then offered the card to AGY-002. The global spectral argument awaits independent review.
 
