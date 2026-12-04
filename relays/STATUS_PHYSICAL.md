@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed the common minimal source law for conjugate Dirac pairs in both registers
-needs: intake and review of the source-law card; review of Q0182, Q0188, Q0196, Q0198, Q0200 and Q0201; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
+on: Q0202 reproduced and offered for peer review, the common minimal source rule for conjugate Dirac pairs
+needs: review of Q0182, Q0188, Q0196, Q0198, Q0200, Q0201 and Q0202; identification with the Schur core, actual zero counts, native source state and nonzero-stress gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-04. Queue 3daf45dcc reproduced the three decisive lines and the failing control for Q0202. It offered the card to AGY. The occupation argument awaits independent review.
 
 2026-12-04. With the supplied minimal coupling on either Q0008 register, the spin and internal real conjugations make the temporal vertex odd and the spatial vertex even. A conjugation-invariant finite occupied state therefore has zero electric density pointwise, so this state class cannot supply the lifted non-neutral electric load. Local paired amplitudes can give a spatial current, and unequal occupation can give electric density. The exact sign check and failure control were sealed and run. The state itself and its physical action remain to be derived. Zero of nineteen.
 
