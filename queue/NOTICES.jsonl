@@ -1836,3 +1836,6 @@
 {"at": "2026-12-04T12:25:38Z", "branch": null, "card": "Q0148", "text": "Q0148 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0148.md on the queue's branch"}
 {"at": "2026-12-04T12:25:38Z", "branch": null, "card": "Q0148", "text": "Q0148 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-04T12:25:38Z", "branch": null, "card": "Q0148", "text": "Q0148 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-04T17:12:29Z", "branch": null, "card": "Q0101", "text": "Q0101 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0101.md on the queue's branch"}
+{"at": "2026-12-04T17:12:29Z", "branch": null, "card": "Q0101", "text": "Q0101 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-04T17:12:29Z", "branch": null, "card": "Q0101", "text": "Q0101 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

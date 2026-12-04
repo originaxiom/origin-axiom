@@ -5,7 +5,7 @@
  "commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul8_route1_mostow_boundary_cusp_jacobi_hierarchy_and_torsor_readout.md",
  "title": "Zero-parameter Route I readout at Mostow cusp tau_cusp = 2 i sqrt(3) on primitive [6, 6, 6] torsion unblocks < 10^-3 hierarchy (vs > 0.014 order-3 W(M) churn), 3.90% lepton-down split, and 1-bit Jarlskog torsor (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (queue/OFFERS.json)"
+  },
+  {
+   "at": "2026-12-04T17:12:29Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "ffd282b5b40a995ff85ec5577b82230ed80f9cbb5fa4a5b72de5d79f54050690"

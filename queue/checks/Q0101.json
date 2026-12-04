@@ -140,5 +140,23 @@
    "sha256": "19fa7165b4f223ec"
   },
   "control_exit": 1
+ },
+ "banking": {
+  "V1": {
+   "ok": false,
+   "verdict": null,
+   "reasons": [
+    "no verdict opened yet"
+   ],
+   "rerun": null
+  },
+  "V2": {
+   "ok": false,
+   "verdict": null,
+   "reasons": [
+    "no verdict opened yet"
+   ],
+   "rerun": null
+  }
  }
 }
