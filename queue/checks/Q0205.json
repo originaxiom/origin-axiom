@@ -1,0 +1,128 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "admits",
+   "dirac",
+   "gauss",
+   "joined",
+   "matter",
+   "model"
+  ],
+  "words_left_out": [
+   "nonzero",
+   "small",
+   "states",
+   "stationary"
+  ]
+ },
+ "producer_sweep": "The preceding physical cards derive the supplied electrostatic model, its constrained Hessian, and the joined free cusp domain. A sweep of main, queue claims and the physical and AGY branches for spectral-band stationary states, twisted Sobolev multiplication and Lyapunov–Schmidt found no fixed-norm existence theorem near each joined eigenspace or an exact criterion in terms of its pointwise charge matrices.",
+ "topic": {
+  "regex": "P\\-887|admits|dirac|gauss|joined|matter|model",
+  "verdict": "VERDICT topic-sweep /P\\-887|admits|dirac|gauss|joined|matter|model/ (aliases: the point i): 317 of 1769 arcs on main match (NEGATIVE 57, OPEN 20, PROVED 239, RETRACTED 1); 172 register rows match (DECLINED 6, DONE 102, LEAD 1, QUEUED 63)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1724",
+   "B1881",
+   "B1897",
+   "B1917",
+   "B1927",
+   "B1928",
+   "B1929",
+   "B1946",
+   "B1951",
+   "B1959",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1999",
+   "B3",
+   "B862",
+   "B869",
+   "B884",
+   "B9",
+   "B955",
+   "B956",
+   "B959",
+   "B960",
+   "B962",
+   "B963",
+   "B967",
+   "B969",
+   "B975",
+   "B976",
+   "B978",
+   "B981",
+   "B983",
+   "B987",
+   "B989",
+   "B991",
+   "B993",
+   "B994",
+   "B996",
+   "B997",
+   "B998",
+   "P-822",
+   "P-824",
+   "P-825",
+   "P-828",
+   "P-837",
+   "P-846",
+   "P-847",
+   "P-848",
+   "P-858",
+   "P-861",
+   "P-862",
+   "P-863",
+   "P-865",
+   "P-868",
+   "P-870",
+   "P-874",
+   "P-879",
+   "P-881",
+   "P-884",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, one of my own candidates convicted of vacuity). (1",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "97327040b86a7c6979b38d5930fcf07af933cf0b",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.6,
+  "output_sha256": "17b68a96bcdcf9dd",
+  "decisive": {
+   "lines": 3,
+   "sha256": "17b68a96bcdcf9dd"
+  },
+  "control_exit": 1
+ }
+}
