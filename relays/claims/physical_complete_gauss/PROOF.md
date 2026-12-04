@@ -131,6 +131,6 @@ global upper bounds with the verified Schur nullities. Omitting the
 sheet inversion must leave a spurious parallel axis and fail the
 global comparison. The full-domain existence and matching are
 proved above. The ordinary untwisted scalar cusp threshold agrees
-with the spectral description in §2.2 of [Garoufalidis and Reid,
+with the spectral description in §2.1 of [Garoufalidis and Reid,
 Constructing 1-cusped isospectral non-isometric hyperbolic
 3-manifolds](https://web.ma.utexas.edu/users/areid/isospectral_final.pdf).

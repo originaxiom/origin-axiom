@@ -42,7 +42,7 @@ def main():
     excess = tuple(graph - bulk for graph, bulk in zip(schur, complete))
     if excess != (9, 8):
         raise SystemExit(f"FAIL Schur nullity excess {excess}")
-    print(f"DECISIVE: Schur nullity excess over any injective pullback {excess}")
+    print(f"DECISIVE: lower bounds on Schur nullity excess {excess}")
 
 
 if __name__ == "__main__":
