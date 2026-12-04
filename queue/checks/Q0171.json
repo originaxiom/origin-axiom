@@ -141,12 +141,12 @@
   "ok": false,
   "grade": null,
   "reasons": [
-   "the peer's run: the decisive lines are 4 with hash 5dbec13c0d89b812; the card says 4 with 9a2eff456d3aea8c"
+   "the peer's run: the decisive lines are 4 with hash 92a3fd9e56284d53; the card says 4 with 9a2eff456d3aea8c"
   ],
   "rerun": {
    "status": "RETURNED_AT_INTAKE",
    "reasons": [
-    "the decisive lines are 4 with hash 5dbec13c0d89b812; the card says 4 with 9a2eff456d3aea8c"
+    "the decisive lines are 4 with hash 92a3fd9e56284d53; the card says 4 with 9a2eff456d3aea8c"
    ],
    "commit": "8f69f6c7df5f1e44feef1a0429274cd0ef5a266e",
    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
@@ -159,15 +159,15 @@
     "python-flint": "0.9.0"
    },
    "pins_differ": [],
-   "seconds": 5.1,
-   "output_sha256": "5f94a8eda11d6440",
+   "seconds": 7.5,
+   "output_sha256": "9fef1119e424cfbc",
    "decisive": {
     "lines": 4,
-    "sha256": "5dbec13c0d89b812"
+    "sha256": "92a3fd9e56284d53"
    },
    "decisive_lines": [
     "DECISIVE: Q0171_REPRO samples=16/16 rows=3328 dropped=1284 glob_min_sin=0.043354 below_01=26 below_1e3=0",
-    "DECISIVE: Q0171_EXT_STEP_AND_SV max_h5_h6_diff=2.049e-07 glob_min_sv_ratio=0.017979",
+    "DECISIVE: Q0171_EXT_STEP_AND_SV max_h5_h6_diff=1.482e-07 glob_min_sv_ratio=0.017979",
     "DECISIVE: Q0171_EXT_OOS oos_rows=832 oos_below_1e3=0 oos_min_sin=0.252787 oos_min_sv_ratio=0.089352",
     "DECISIVE: Q0171_VERDICT finding=extended rank_f_d=2 relations_per_branch=8"
    ]
