@@ -5,7 +5,7 @@
  "commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step6_common_system_switch_floor_and_weil_merge.md",
  "title": "Common 150-dimensional operator realization of six structural switches: exact 64-to-32 level-5 Weil/Galois merge, 5-bit U(150) quotient floor, and 4-bit antiunitary floor (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-04T12:25:38Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "88e9f39593dd748649dee3bc99ca9ed0030625ae17e77e2181ea303cf3c89a1b"
