@@ -79,6 +79,23 @@ The positive electric contribution is a fourth-order function of
 the matter amplitude. This positivity alone does not determine the
 sign of the coupled second variation.
 
+## The zero-frequency source test
+
+Test the stationary matter equation against the matter profile, or
+differentiate `F-omega||psi||²` under real amplitude scaling. The
+exact identity is
+
+    omega ||psi||² = <psi,D_A psi> + <rho,G rho>.
+
+The parallel part of `a` makes no contribution by the Gauss
+constraint. A nonzero source at `omega=0` therefore requires a
+strictly negative free Dirac expectation. If the candidate state is
+in the nonnegative free spectral subspace, the same equation forces
+zero source and places the state in the free kernel. This is the
+continuum version of the scaling test in Q0184. It concerns
+zero frequency and the stated positive electric energy. It leaves
+nonzero-frequency stationary states and the indefinite branch open.
+
 ## The negative directions remain exactly Gauss-compatible
 
 Fix any smooth stationary profile `psi` of finite graph norm and L²

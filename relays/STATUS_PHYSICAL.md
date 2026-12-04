@@ -5,6 +5,8 @@ on: filed the coupled complete-core electrostatic Dirac action with its Gauss-co
 needs: intake and review of the coupled card; review of Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202 and Q0203; selection of a nonzero stationary matter state, the Schur-core relation and gravitational backreaction
 next push: source-law evidence, queue correction or seat message
 
+2026-12-04. The coupled stationarity equation also rules out a nonzero zero-frequency source in the nonnegative free Dirac spectral subspace of this electrostatic model. Its positive electric expectation and nonnegative kinetic expectation must both vanish. A zero-frequency charged solution would require negative free kinetic expectation. This is an analytical corollary of the filed action and the continuum analogue of Q0184's finite scaling test.
+
 2026-12-04. Both Q0008 connections can be tested in one supplied complete-core electrostatic Dirac action. Variations derive the matter charge in Gauss's equation and its reciprocal potential in the Dirac equation. The zero-field solution is stationary. At any smooth stationary profile, exactly compatible compact perturbations give both signs of second variation, even at fixed matter norm. This rules out minimization in the declared classical model while leaving stationary saddles and the question of a physical occupation rule open. The sealed exact control passed and the positive-only plant failed. Zero of nineteen.
 
 2026-12-04. Queue 7ee9b27fc reproduced the three decisive lines for Q0203 and recorded its control exiting 1. It offered the complete-core Gauss proof to chat1 for independent review. The card remains a prescribed-source electric calculation on the supplied geometry.
