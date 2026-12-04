@@ -1,0 +1,138 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "admits",
+   "charge",
+   "charged",
+   "connection",
+   "gauss",
+   "geometric"
+  ],
+  "words_left_out": [
+   "integrated",
+   "matter",
+   "stationary"
+  ]
+ },
+ "producer_sweep": "Q0008 gives the flat representation, and Q0180's discrete electrostatic source is prescribed. The physical branch has the frozen continuum Gauss inverse and the stationary-band calculation in the joined sector. A sweep for spectator Gram constraints and a Grassmann reduction on the geometric connection found no such stationary state or distinct-eigenvalue charge proof.",
+ "topic": {
+  "regex": "P\\-887|admits|charge|charged|connection|gauss|geometric",
+  "verdict": "VERDICT topic-sweep /P\\-887|admits|charge|charged|connection|gauss|geometric/ (aliases: the point i): 425 of 1769 arcs on main match (NEGATIVE 69, OPEN 36, PROVED 318, RETRACTED 2); 145 register rows match (DECLINED 3, DONE 94, QUEUED 48)",
+  "matches": [
+   "B1171",
+   "B1172",
+   "B1173",
+   "B1176",
+   "B1177",
+   "B1178",
+   "B1179",
+   "B1724",
+   "B1839",
+   "B1855",
+   "B1856",
+   "B1868",
+   "B1869",
+   "B1881",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B3",
+   "B700",
+   "B862",
+   "B909",
+   "B942",
+   "B949",
+   "B955",
+   "B956",
+   "B957",
+   "B958",
+   "B961",
+   "B962",
+   "B963",
+   "B968",
+   "B969",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B98",
+   "B982",
+   "B983",
+   "B99",
+   "B991",
+   "B996",
+   "B997",
+   "P-720",
+   "P-738",
+   "P-741",
+   "P-745",
+   "P-746",
+   "P-747",
+   "P-749",
+   "P-756",
+   "P-762",
+   "P-775",
+   "P-776",
+   "P-844",
+   "P-845",
+   "P-847",
+   "P-860",
+   "P-861",
+   "P-863",
+   "P-871",
+   "P-874",
+   "P-875",
+   "P-879",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CELL-9 RECEIPT: THE PARENT MAASS EIGENVALUE ENTERS MAIN AT 31 FIGURES, AND THE VALUE WALL'S NULL NOW STANDS ON TWO CERTIFIED EIGENVALUES. Receipt per the B922 pattern (the 89.7 h run not rerun). R",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "e74960ce4b6640d92d0584d3775fdb1737ed9b85",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.4,
+  "output_sha256": "5bdf417839c614d0",
+  "decisive": {
+   "lines": 3,
+   "sha256": "5bdf417839c614d0"
+  },
+  "control_exit": 1
+ }
+}

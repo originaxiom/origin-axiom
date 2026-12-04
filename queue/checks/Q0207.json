@@ -1,0 +1,134 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "charge",
+   "conjugate",
+   "dirac",
+   "eigenpair",
+   "forces",
+   "holonomy"
+  ],
+  "words_left_out": [
+   "matrix",
+   "nonzero",
+   "temporal"
+  ]
+ },
+ "producer_sweep": "B933 distinguishes the same-energy spin conjugation from a spectral reflection. Q0008 gives holonomy and torus counts. The earlier physical stationary-band result leaves the full charge matrix uncomputed. A sweep of the physical branch, main, AGY and queue claims for conjugate Dirac pairs with commuting real coefficients and charge compression found no fixed-subspace obstruction connecting them.",
+ "topic": {
+  "regex": "P\\-887|charge|conjugate|dirac|eigenpair|forces|holonomy",
+  "verdict": "VERDICT topic-sweep /P\\-887|charge|conjugate|dirac|eigenpair|forces|holonomy/: 420 of 1769 arcs on main match (NEGATIVE 64, OPEN 33, PROVED 323); 167 register rows match (DECLINED 3, DONE 100, QUEUED 64)",
+  "matches": [
+   "B1724",
+   "B1839",
+   "B1868",
+   "B1869",
+   "B1880",
+   "B1881",
+   "B1895",
+   "B1915",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1999",
+   "B3",
+   "B700",
+   "B862",
+   "B869",
+   "B9",
+   "B909",
+   "B942",
+   "B949",
+   "B957",
+   "B958",
+   "B959",
+   "B960",
+   "B961",
+   "B962",
+   "B963",
+   "B966",
+   "B967",
+   "B968",
+   "B969",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B982",
+   "B983",
+   "B991",
+   "B994",
+   "P-720",
+   "P-755",
+   "P-762",
+   "P-769",
+   "P-771",
+   "P-776",
+   "P-781",
+   "P-784",
+   "P-818",
+   "P-843",
+   "P-844",
+   "P-845",
+   "P-847",
+   "P-854",
+   "P-860",
+   "P-861",
+   "P-863",
+   "P-875",
+   "P-879",
+   "P-882",
+   "P-884"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE SM VERDICT CRYSTALLISED (owner directive, before the programme turns to cosmology, gravity and other unexplained phenomena). docs/THE_SM_VERDICT.md supersedes every scattered statement about 'the ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "88a8f423d629fb41ff9eecc683196b65c5fbadb8",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.4,
+  "output_sha256": "9465c2b2389cc812",
+  "decisive": {
+   "lines": 3,
+   "sha256": "9465c2b2389cc812"
+  },
+  "control_exit": 1
+ }
+}
