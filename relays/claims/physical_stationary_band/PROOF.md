@@ -137,6 +137,26 @@ global charge constraints and requires a constrained argument of
 its own. In the periodic geometric case the free essential spectrum
 also prevents this isolated-eigenspace argument from being assumed.
 
+## The action gives no preference between opposite electric sources
+
+The real odd coefficient bundle has parallel conjugation, and the
+three-dimensional spin bundle has a parallel quaternionic
+conjugation commuting with Clifford multiplication. Their tensor
+product gives an antiunitary `J` commuting with `D` on its complete
+domain. It sends each Hermitian temporal charge vertex `T_b=i R_b`
+to `-T_b`, as `R_b` is real skew. Hence `rho(J psi)=-rho(psi)`.
+Gauss linearity then implies that if `(psi,a,E,omega)` is stationary,
+so is `(J psi,-a,-E,omega)`, with the same norm, kinetic energy
+and electric energy. This pairs any charged solutions established
+by the criterion. At fixed joined connection the globally parallel
+internal gauge group is `{±1}` by the Q0008 centralizer proof; it
+acts trivially on even electric data. Therefore the two opposite
+nonzero electric sources in this pair are distinct modulo internal
+gauge transformations preserving the fixed spatial connection.
+This statement does not identify spacetime symmetries or select
+an occupation law. The paired-state symmetry is compatible with
+individual charged solutions and with a neutral mixture.
+
 The warped-product separation is the one checked in the complete
 Dirac proof and follows the method of [Bär, The Dirac Operator on
 Hyperbolic Manifolds of Finite Volume](https://arxiv.org/abs/math/0010233).
