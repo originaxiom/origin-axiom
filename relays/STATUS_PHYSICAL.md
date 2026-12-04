@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed the pointwise charge theorem for the actual Q0008 Dirac eigenspaces
-needs: intake and independent review of the holonomy charge card and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203, Q0204 and Q0205; the constrained geometric state, the Schur-core relation and gravitational backreaction
+on: filed charged stationary states and a shared boundary response for both flat registers in the antiperiodic electrostatic model
+needs: intake and independent review of both new cards and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203, Q0204 and Q0205; Schur-core transport, a physical state selection, magnetic variation and gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-04. The geometric register's integrated Gauss condition is an orthonormal two-column constraint after norm normalization. Distinct free eigenspaces give a compact critical manifold and an invertible normal Hessian. The associated parallel temporal multiplier permits a common stationary frequency. Compact-resolvent eigenfunctions cannot all be pairwise locally orthogonal with the same nonzero norm in the 128-dimensional fiber, so some two-eigenvalue choice gives nonzero local charge despite exact global neutrality. The nonlinear correction preserves its positive electric energy. Both registers now have a charged stationary solution in the same supplied antiperiodic continuum electrostatic model, subject to independent review. The discrete-core identification, physical state selection and magnetic and gravity variations remain open. The exact multiplier control passed and omission failed. Zero of nineteen.
 
 2026-12-04. A completely neutral conjugate eigenpair would force its four real internal coordinates into a fixed abelian coefficient space on the hyperbolic cover, of dimension at most eight. The actual holonomy contains a pure SL(2,F25) factor with odd central sign. Its nonzero square orbit forces any invariant coefficient space to have dimension at least twelve. Thus the actual pointwise eigenspace charge test is positive on every nonzero eigenspace in both registers. Joined global Gauss has no charge constraints. Combined with the stationary-band proof, this gives nonzero generated electric fields at sufficiently small prescribed norm in the joined electrostatic model. Geometric global neutrality and physical state selection remain open. The exact check passed and its relative-sign plant failed. Queue d43c05247 reproduced Q0205 and offered that proof to AGY. Zero of nineteen.
 
