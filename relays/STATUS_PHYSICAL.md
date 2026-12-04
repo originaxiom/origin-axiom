@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed the coupled complete-core electrostatic Dirac action with its Gauss-compatible second variation
-needs: intake and review of the coupled card; review of Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202 and Q0203; selection of a nonzero stationary matter state, the Schur-core relation and gravitational backreaction
+on: filed nonzero small stationary states of the joined electrostatic model and their exact charge criterion
+needs: intake and independent review of the stationary-state proof and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203 and Q0204; actual joined eigenspace charge matrices, the constrained geometric state, the Schur-core relation and gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-04. On either joined spin sign, the charged-matter graph norm controls the cusp products needed in the complete electrostatic action. An isolated eigenspace has a finite-dimensional reduced stationarity equation. It gives nonzero stationary matter for every sufficiently small specified positive norm. A nonzero pointwise charge matrix on that eigenspace is necessary and sufficient for a charged small branch in its neighborhood. The actual m004 eigenspace matrix and the geometric connection's global charge constraints remain to be worked out. The finite exact branch control passed and its omitted-feedback variant failed. Queue 342963cd5 also reproduced Q0204 and offered it to AGY-002 for independent review. Zero of nineteen.
 
 2026-12-04. The coupled stationarity equation also rules out a nonzero zero-frequency source in the nonnegative free Dirac spectral subspace of this electrostatic model. Its positive electric expectation and nonnegative kinetic expectation must both vanish. A zero-frequency charged solution would require negative free kinetic expectation. This is an analytical corollary of the filed action and the continuum analogue of Q0184's finite scaling test.
 
