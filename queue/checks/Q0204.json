@@ -1,0 +1,117 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "action",
+   "common",
+   "constrained",
+   "dirac",
+   "electrostatic",
+   "second"
+  ],
+  "words_left_out": [
+   "signs",
+   "variation"
+  ]
+ },
+ "producer_sweep": "Q0180 prescribes an electric source on the discrete seam and Q0184 gives a finite positive source quartic. The physical branch separately treats the free complete operator, conjugate-pair current and prescribed-source Gauss problem. A sweep of queue claims, main and the physical and AGY branches for signed Dirac variations and Gauss compatibility found no proof that the continuum second variation retains both signs at every smooth stationary profile with these Q0008 charge constraints. The exact script is a two-cell control, not a continuum spectral computation.",
+ "topic": {
+  "regex": "P\\-887|action|common|constrained|dirac|electrostatic|second",
+  "verdict": "VERDICT topic-sweep /P\\-887|action|common|constrained|dirac|electrostatic|second/: 413 of 1769 arcs on main match (NEGATIVE 51, OPEN 35, PROVED 324, RETRACTED 3); 272 register rows match (DECLINED 5, DONE 144, LEAD 1, QUEUED 122)",
+  "matches": [
+   "B1788",
+   "B1927",
+   "B1945",
+   "B1946",
+   "B1959",
+   "B1962",
+   "B1982",
+   "B1999",
+   "B24",
+   "B3",
+   "B500",
+   "B951",
+   "B952",
+   "B953",
+   "B954",
+   "B958",
+   "B962",
+   "B964",
+   "B965",
+   "B966",
+   "B967",
+   "B969",
+   "B973",
+   "B975",
+   "B977",
+   "B978",
+   "B981",
+   "B983",
+   "B986",
+   "B989",
+   "B990",
+   "B992",
+   "B997",
+   "P-854",
+   "P-856",
+   "P-859",
+   "P-860",
+   "P-861",
+   "P-864",
+   "P-865",
+   "P-867",
+   "P-868",
+   "P-870",
+   "P-871",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-876",
+   "P-882",
+   "P-883",
+   "P-884",
+   "P-885",
+   "P-887"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE IDENTIFICATION DISCIPLINE -- the programme's dominant error mode, named, instrumented, ratcheted, and applied FIRST to this bench's own two failures. Owner-approved plan. THE DIAGNOSIS: this progr",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "346004f842f4b7e881c6cd8fa5a23e3916fa7773",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.6,
+  "output_sha256": "fd9de46e1513b380",
+  "decisive": {
+   "lines": 3,
+   "sha256": "fd9de46e1513b380"
+  },
+  "control_exit": 1
+ }
+}
