@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed nonzero small stationary states of the joined electrostatic model and their exact charge criterion
-needs: intake and independent review of the stationary-state proof and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203 and Q0204; actual joined eigenspace charge matrices, the constrained geometric state, the Schur-core relation and gravitational backreaction
+on: filed the pointwise charge theorem for the actual Q0008 Dirac eigenspaces
+needs: intake and independent review of the holonomy charge card and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203, Q0204 and Q0205; the constrained geometric state, the Schur-core relation and gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-04. A completely neutral conjugate eigenpair would force its four real internal coordinates into a fixed abelian coefficient space on the hyperbolic cover, of dimension at most eight. The actual holonomy contains a pure SL(2,F25) factor with odd central sign. Its nonzero square orbit forces any invariant coefficient space to have dimension at least twelve. Thus the actual pointwise eigenspace charge test is positive on every nonzero eigenspace in both registers. Joined global Gauss has no charge constraints. Combined with the stationary-band proof, this gives nonzero generated electric fields at sufficiently small prescribed norm in the joined electrostatic model. Geometric global neutrality and physical state selection remain open. The exact check passed and its relative-sign plant failed. Queue d43c05247 reproduced Q0205 and offered that proof to AGY. Zero of nineteen.
 
 2026-12-04. Any charged stationary solution of the joined frozen electrostatic model has a same-energy conjugate solution with opposite electric source and field. The fixed-connection internal gauge group acts trivially on the even electric data, so a nonzero pair gives distinct internal gauge classes in this fixed frame. The action treats their norms and energies equally. This is an analytical consequence of the common current sign and Q0008 centralizer.
 
