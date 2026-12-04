@@ -1,0 +1,128 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "charge",
+   "complete-core",
+   "constraints",
+   "gauss",
+   "problems",
+   "three"
+  ],
+  "words_left_out": []
+ },
+ "producer_sweep": "Q0008 distinguishes bulk and peripheral holonomy; Q0180 calculates a discrete core seam and Q0184 gives its finite constrained electric realization. The physical October surface source proof considers a different geometry and Cartan gauge field. A search for global Gauss, covariant scalar and parallel charge with the two Q0008 registers on the physical branch, main, AGY, AGY-002 and the accepted queue claims found no complete-m004 solvability theorem or comparison of its seam nullities.",
+ "topic": {
+  "regex": "P\\-887|charge|complete\\-core|constraints|gauss|problems|three",
+  "verdict": "VERDICT topic-sweep /P\\-887|charge|complete\\-core|constraints|gauss|problems|three/ (aliases: the point i): 731 of 1769 arcs on main match (NEGATIVE 109, OPEN 58, PROVED 562, RETRACTED 2); 332 register rows match (DECLINED 4, DONE 193, QUEUED 135)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1952",
+   "B1960",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1974",
+   "B1975",
+   "B1982",
+   "B3",
+   "B58",
+   "B862",
+   "B869",
+   "B884",
+   "B949",
+   "B962",
+   "B969",
+   "B970",
+   "B971",
+   "B972",
+   "B973",
+   "B974",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B981",
+   "B982",
+   "B983",
+   "B985",
+   "B987",
+   "B989",
+   "B991",
+   "B992",
+   "B993",
+   "B994",
+   "B996",
+   "B997",
+   "B998",
+   "P-517",
+   "P-540",
+   "P-542",
+   "P-857",
+   "P-860",
+   "P-861",
+   "P-862",
+   "P-863",
+   "P-865",
+   "P-866",
+   "P-867",
+   "P-870",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-876",
+   "P-877",
+   "P-879",
+   "P-880",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE GENERATION ADJUDICATION (Lane II-1, sealed 73eedc0b before the decisive computations, pushed 54059957): B897's flavor-3 ADJUDICATED AGAINST THE RESURFACED WALLS -- V1 (the exact per-vector content",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "b3ae4c5fa31a6b5c267d0a3297edc0d66584c099",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.4,
+  "output_sha256": "cbf76dd86879e074",
+  "decisive": {
+   "lines": 3,
+   "sha256": "cbf76dd86879e074"
+  },
+  "control_exit": 1
+ }
+}
