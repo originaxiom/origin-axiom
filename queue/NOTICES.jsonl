@@ -1873,3 +1873,6 @@
 {"at": "2026-12-05T12:00:49Z", "branch": null, "card": "Q0209", "text": "Q0209: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-05_physical_written_shear.md (found on its branch)"}
 {"at": "2026-12-05T12:00:49Z", "branch": null, "card": "Q0209", "text": "Q0209 REPRODUCED (deciding: False)"}
 {"at": "2026-12-05T12:00:49Z", "branch": null, "card": "Q0209", "text": "Q0209 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-05T13:14:18Z", "branch": null, "card": "Q0188", "text": "Q0188 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0188.md on the queue's branch"}
+{"at": "2026-12-05T13:14:18Z", "branch": null, "card": "Q0188", "text": "Q0188 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-05T13:14:18Z", "branch": null, "card": "Q0188", "text": "Q0188 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
