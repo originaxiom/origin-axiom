@@ -1,0 +1,2 @@
+Six labelled edges per state: 288 equivariant
+Equality at matched preparations: (False, False) fixed counts: [2, 2]

@@ -1,0 +1,3 @@
+Six labelled edges per state: 288 equivariant
+Equality at matched preparations: (False, True) fixed counts: [0, 16]
+Matrix counts fixing J (first, second): {3: [1, 1], 9: [0, 9], 27: [0, 9]}
