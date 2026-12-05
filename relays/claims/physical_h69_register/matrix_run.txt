@@ -1,0 +1,3 @@
+Trace preparation, squared, moved: (0, 25, 9) (25, 2, 25) (25, 2, 25)
+Trace preparation, squared, moved: (0, 16, 9) (25, 11, 16) (16, 11, 16)
+Orbit sizes and equality positives (4,13): [(48, 16), (48, 0)]
