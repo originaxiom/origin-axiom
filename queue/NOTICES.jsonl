@@ -1866,3 +1866,7 @@
 {"at": "2026-12-05T08:24:30Z", "branch": null, "card": "Q0182", "text": "Q0182 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0182.md on the queue's branch"}
 {"at": "2026-12-05T08:24:30Z", "branch": null, "card": "Q0182", "text": "Q0182 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-05T08:24:30Z", "branch": null, "card": "Q0182", "text": "Q0182 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-05T11:33:46Z", "branch": null, "card": "Q0208", "text": "Q0208: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-05_physical_h69_register.md (found on its branch)"}
+{"at": "2026-12-05T11:33:46Z", "branch": null, "card": "Q0208", "text": "Q0208 FLAG for the author (A3): experiment"}
+{"at": "2026-12-05T11:33:46Z", "branch": null, "card": "Q0208", "text": "Q0208 REPRODUCED (deciding: False)"}
+{"at": "2026-12-05T11:33:46Z", "branch": null, "card": "Q0208", "text": "Q0208 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
