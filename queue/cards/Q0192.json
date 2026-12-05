@@ -5,7 +5,7 @@
  "commit": "b4039b5670d26dc33e76c767033c474b55c58539",
  "card_path": "relays/claims/CLAIM_2026-12-02_frame_c_joint_covariance_refiled_pinned_2.md",
  "title": "frame C, read with its canonical end, is covariant under T, S and the act M acting on the modulus and the point together, the point carried as (a, b)g^-1, so the act's change of rate class is a change of cusp",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-05T14:03:51Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "73d7225e6678623fbf7c8e19a85966bc6e3c5f06f77282b1ded67d637e21ac7a"
