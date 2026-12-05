@@ -5,7 +5,7 @@
  "commit": "d865a5f86589a9fdf0590869b952ed74872b022d",
  "card_path": "relays/claims/CLAIM_2026-11-28_p596_fd_rank_in_the_queue_form.md",
  "title": "f(d) = 2 on FR-FIB's sampled rows, the frame written out and its code pinned on main's files: on all 3 328 rows sampled (8 lines, 2 values of τ, 208 rows each) two gradients in τ of the ten outputs are not parallel, so on those rows the ten",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -35,6 +35,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (queue/OFFERS.json) again: re-offered from fam2-v1-unset-01 on audit/physical-bridge-2026-09-05, whose note was not sighted; its 72 hours start again"
+  },
+  {
+   "at": "2026-12-05T00:36:13Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "acea33df5f81f78c83eabbab5873a257fe81b63790966f401b325298ce6beb17"

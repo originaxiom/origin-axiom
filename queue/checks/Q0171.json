@@ -159,7 +159,7 @@
     "python-flint": "0.9.0"
    },
    "pins_differ": [],
-   "seconds": 6.3,
+   "seconds": 7.5,
    "output_sha256": "9fef1119e424cfbc",
    "decisive": {
     "lines": 4,
@@ -177,5 +177,23 @@
   "covers": null,
   "branch": "agy-002/verify",
   "commit": "8f69f6c7df5f1e44feef1a0429274cd0ef5a266e"
+ },
+ "banking": {
+  "V1": {
+   "ok": false,
+   "verdict": null,
+   "reasons": [
+    "no verdict opened yet"
+   ],
+   "rerun": null
+  },
+  "V2": {
+   "ok": false,
+   "verdict": null,
+   "reasons": [
+    "no verdict opened yet"
+   ],
+   "rerun": null
+  }
  }
 }
