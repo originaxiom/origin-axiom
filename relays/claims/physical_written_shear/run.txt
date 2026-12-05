@@ -1,0 +1,3 @@
+DECISIVE: distinct positive matrices tested 510
+DECISIVE: integer register cases passing displacement and transport 32130
+DECISIVE: LR writer depths returning a fixed record in the tested interval [3]

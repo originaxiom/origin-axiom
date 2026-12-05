@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: submitted the owner-requested listening comparison on two realizable leaves; step 3 charged stationary producer results await independent review
+on: filed the common integer-register readout after a written shear; step 3 charged stationary producer results await independent review
 needs: intake and independent review of both new cards and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203, Q0204 and Q0205; Schur-core transport, a physical state selection, magnetic variation and gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-05. A writer composed of legal inverse shears sets a relative placement on the two records. A common later word and one final shear read it with no depth-dependent probe. The physical clock, schedule and detector remain open. Producer proof and control filed. Zero of nineteen.
 
 2026-12-05. A six-move equivalence survives all six labels on the tested leaves. Joint generator squaring followed by one equality test separates the matrix-realizable pair. The formal starting example has a same-ring lift obstruction. Submitted for review. A physical pointer coupling and a map into the stationary theory remain supplied or absent. Zero of nineteen.
 
