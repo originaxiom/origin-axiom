@@ -1,0 +1,3 @@
+DECISIVE: labelled edges transported 288
+DECISIVE: direct matrix equality bits on leaves 4,13 [False, False]
+DECISIVE: equality-positive states out of 48 on leaves 4,13 [2, 2]

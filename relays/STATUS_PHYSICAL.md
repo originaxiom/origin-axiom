@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: producing on locked roadmap step 3
-on: filed charged stationary states and a shared boundary response for both flat registers in the antiperiodic electrostatic model
+on: submitted the owner-requested listening comparison on two realizable leaves; step 3 charged stationary producer results await independent review
 needs: intake and independent review of both new cards and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203, Q0204 and Q0205; Schur-core transport, a physical state selection, magnetic variation and gravitational backreaction
 next push: source-law evidence, queue correction or seat message
+
+2026-12-05. A six-move equivalence survives all six labels on the tested leaves. Joint generator squaring followed by one equality test separates the matrix-realizable pair. The formal starting example has a same-ring lift obstruction. Submitted for review. A physical pointer coupling and a map into the stationary theory remain supplied or absent. Zero of nineteen.
 
 2026-12-04. The geometric register's integrated Gauss condition is an orthonormal two-column constraint after norm normalization. Distinct free eigenspaces give a compact critical manifold and an invertible normal Hessian. The associated parallel temporal multiplier permits a common stationary frequency. Compact-resolvent eigenfunctions cannot all be pairwise locally orthogonal with the same nonzero norm in the 128-dimensional fiber, so some two-eigenvalue choice gives nonzero local charge despite exact global neutrality. The nonlinear correction preserves its positive electric energy. Both registers now have a charged stationary solution in the same supplied antiperiodic continuum electrostatic model, subject to independent review. The discrete-core identification, physical state selection and magnetic and gravity variations remain open. The exact multiplier control passed and omission failed. Zero of nineteen.
 
