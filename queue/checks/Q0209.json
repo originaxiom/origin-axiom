@@ -1,0 +1,132 @@
+{
+ "terms": {
+  "codes": [
+   "P-887"
+  ],
+  "words": [
+   "common",
+   "integer-register",
+   "readout",
+   "relative",
+   "shear",
+   "written"
+  ],
+  "words_left_out": []
+ },
+ "producer_sweep": "Genesis records based LR versus RL, and B1600 records the parity action. The present test gives an integer-valued signal for a common reader after variable writer depth. No priority claim.",
+ "topic": {
+  "regex": "P\\-887|common|integer\\-register|readout|relative|shear|written",
+  "verdict": "VERDICT topic-sweep /P\\-887|common|integer\\-register|readout|relative|shear|written/: 203 of 1769 arcs on main match (NEGATIVE 27, OPEN 20, PROVED 155, RETRACTED 1); 134 register rows match (DONE 71, LEAD 1, QUEUED 62)",
+  "matches": [
+   "B1724",
+   "B1788",
+   "B1839",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1952",
+   "B1962",
+   "B1974",
+   "B1975",
+   "B1982",
+   "B1999",
+   "B500",
+   "B862",
+   "B922",
+   "B940",
+   "B942",
+   "B943",
+   "B946",
+   "B947",
+   "B948",
+   "B949",
+   "B952",
+   "B955",
+   "B956",
+   "B962",
+   "B964",
+   "B965",
+   "B968",
+   "B969",
+   "B970",
+   "B971",
+   "B972",
+   "B973",
+   "B974",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B985",
+   "B986",
+   "B988",
+   "B989",
+   "B995",
+   "B997",
+   "P-720",
+   "P-776",
+   "P-839",
+   "P-841",
+   "P-844",
+   "P-845",
+   "P-847",
+   "P-850",
+   "P-859",
+   "P-860",
+   "P-864",
+   "P-865",
+   "P-866",
+   "P-870",
+   "P-871",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-880",
+   "P-881",
+   "P-882",
+   "P-884"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "Im TAU IS NOT FOUND FORCED IN B1656'S FRAME (main's plan, step 4; data-free): the special points, cusp shapes and thread apexes are closed on record (B1691, B1696, B1702, B1699, B1720, B1722, P-350); ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "f0f7c51e69c21ad95b0c9a2073d36f6f6dc3adfd",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.7,
+  "output_sha256": "601256c79d2ac384",
+  "decisive": {
+   "lines": 3,
+   "sha256": "601256c79d2ac384"
+  },
+  "control_exit": 1
+ }
+}
