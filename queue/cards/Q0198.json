@@ -5,7 +5,7 @@
  "commit": "cd9cd0997e5d2b7aa5eaf0f560fd0fb7f8f5660f",
  "card_path": "relays/claims/CLAIM_2026-12-03_physical_equivariant_zero_domain_refile.md",
  "title": "Full residual gauge covariance narrows the geometric zero-mode domain from U(8) to U(4)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-06T12:18:54Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "8b70f9213f90829c4ff03a40a417032a15b0a67a3b59b7f01d05450f3b23b89b"
