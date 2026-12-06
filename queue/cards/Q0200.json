@@ -5,7 +5,7 @@
  "commit": "8f6461e4c07de258900c13d8e4137e882aeb15ef",
  "card_path": "relays/claims/CLAIM_2026-12-03_physical_end_cauchy_scope.md",
  "title": "The standalone Q0180 Dirac end has infinitely many zero modes under its decaying Cauchy condition",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-06T14:43:03Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "838b5cf2b0cd385da535dba6f46bcee57f903f19685936ef7784c530b2adbb7b"
