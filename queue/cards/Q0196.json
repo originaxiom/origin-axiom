@@ -5,7 +5,7 @@
  "commit": "9744e9beb09a42e36defc1398ddf42adcb6bf86b",
  "card_path": "relays/claims/CLAIM_2026-12-03_physical_hyperbolic_maxwell_only.md",
  "title": "The hyperbolic Maxwell end supplies a weighted source law and a smaller seam impedance",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-06T03:44:02Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "4820c8eeba7b24b376895d333cf904f6038e47dcf4c42ddb7aef08ad26593101"
