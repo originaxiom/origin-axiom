@@ -254,7 +254,7 @@ by [make_w2_plate_data.py](relays/agy_2026-12-02_w2/make_w2_plate_data.py)):
 
 ---
 
-## 4. Summary: What Stays and What Changes
+## 5. Summary: What Stays and What Changes
 
 | Mathematical Structure | What Stays Invariant | What Changes as Length / Complexity Grows |
 |---|---|---|
