@@ -5,7 +5,7 @@
  "commit": "942787e103d5e246605c859fead0fdc5c8ab2757",
  "card_path": "relays/claims/CLAIM_2026-12-03_physical_complete_cusp_dirac_refile.md",
  "title": "On complete m004 the Q0008 flat registers give unique Dirac domains and different essential spectra",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-06T15:33:02Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "de7de2549839d7bf8d8fe8edd61d3c2a477a0dacf5817bc9fb4951c0a9e667ab"
