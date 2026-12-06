@@ -48,8 +48,10 @@
    **What the `154`-necklace census sharpened beyond `W3`'s last clause:** outside the `(LR)^k` tower, `M in Gamma(6)` alone is
    **necessary but not sufficient** for the `768` jump — the length-`8` bundles `-LLRRLLRR` (`tr = -34`) and `+LLRLRRLR`
    (`tr = 38`) both lie in `Gamma(6)` (`and -LLRRLLRR has the exact same mod-12 matrix [[7, 0], [0, 7]] as -(LR)^6!`), yet both
-   have `Epi(2T) = 0`, because `Out^+(F_2)` acts on `Epi(F_2, 2T) / Inn(2T)` (`32` orbits) at congruence level `24 = 8 x 3`
-   rather than level `6` or `12`.
+   have `Epi(2T) = 0`, because `Out^+(F_2)` acts on `Epi(F_2, 2T) / Inn(2T)` (`32` orbits) through a **non-congruence quotient
+   of order `36,864` and Wohlfahrt cusp width `12`** (`separating -(LR)^6 [768] from -(L^2 R^2)^2 [0] via SL(2, Z / 8Z), and
+   already separating the length-14 word +RRLRLRRLLRLRLL with M = [[73, 192], [192, 505]] in Gamma(24), which fixes only 16 / 32
+   orbits for Epi(2T) = 384 != 768`).
 
 ---
 
@@ -220,7 +222,7 @@ Complete period-`12` law along the `(LR)^k` signed/unsigned tower (`k = 1..12`, 
 | `11` | `+39,603`, `[199, 199]`, generic | `48` (`48 + 0`), `0`, `0` | `-39,603`, `[89, 445]`, generic | `48` (`48 + 0`), `0`, `0` |
 | **`12`** | **`+103,682`, `[144, 720]`, `Gamma(6)`** | **`768` (`0 + 768`), `0`, `1,920`** | `-103,682`, `[322, 322]`, `Gamma(2)` | `0` (`0 + 0`), `768`, `1,920` |
 
-### 3C. Exhaustive Necklace Census (`2 <= |w| <= 8`, `154` Bundles) & the Level-`24` Non-Abelian Braid Action
+### 3C. Exhaustive Necklace Census (`2 <= |w| <= 8`, `154` Bundles) & the Non-Congruence `Out^+(F_2)` Orbit Action
 
 Across all `77` cyclic `{L, R}` necklaces of length `2 <= |w| <= 8` (`154` signed/unsigned bundles):
 - **`Epi(2T)` distribution:** `0` (`70` bundles), `48` (`43` bundles), `96` (`34` bundles, all with `dim_{F_3} H_1 = 2`), `192`
@@ -228,12 +230,27 @@ Across all `77` cyclic `{L, R}` necklaces of length `2 <= |w| <= 8` (`154` signe
   bundles), and **`240` (`3` bundles: `-LRLR` [`m207`, `tr = -7`], `+LLLRRR` [`L^3 R^3`, `tr = +11`], and `+LRLRLRLR` [`+(LR)^4`,
   `tr = +47`])**.
 - **`Epi(2O)` distribution:** `0` (`83`), `48` (`22`), `96` (`20`), `192` (`17`), `384` (`12`).
-- **Level-`24` (`mod 8 x mod 3`) distinction inside `Gamma(6)`:** Exactly `7` of the `154` bundles lie in `Gamma(3)`: `-LRLR`
-  (`240`), `+LLLRRR` (`240`), `+LRLRLRLR` (`240`), `-LLLLRLR` (`192`), `-LRLRRRR` (`192`), `+LLRLRRLR` (`0`), and `-LLRRLLRR`
-  (`0`). Remarkably, `-LLRRLLRR = -(L^2 R^2)^2 = [[-29, -12], [-12, -5]]` (`Epi(2T) = 0`) and `-(LR)^6 = [[-233, -144], [-144, -89]]`
-  (`Epi(2T) = 768`) have the **identical congruence image `[[7, 0], [0, 7]]` in `SL(2, Z / 12Z)`**, yet differ modulo `8`
-  (`[[3, 4], [4, 3]] mod 8` vs `[[7, 0], [0, 7]] mod 8`): `-(LR)^6` fixes all `384` generating pairs of `2T` modulo `Inn(2T)`
-  (`384 x 2 = 768`), whereas `-(L^2 R^2)^2` acts without fixed `Inn(2T)`-orbits (`while admitting Epi(2O) = 384`).
+- **Non-congruence `Out^+(F_2)` action on `32` `Inn(2T)`-orbits (`|G| = 36,864`, Wohlfahrt cusp width `12`):** Exactly `7` of the
+  `154` bundles lie in `Gamma(3)`: `-LRLR` (`240`), `+LLLRRR` (`240`), `+LRLRLRLR` (`240`), `-LLLLRLR` (`192`), `-LRLRRRR`
+  (`192`), `+LLRLRRLR` (`0`), and `-LLRRLLRR` (`0`). Remarkably, `-LLRRLLRR = -(L^2 R^2)^2 = [[-29, -12], [-12, -5]]`
+  (`Epi(2T) = 0`) and `-(LR)^6 = [[-233, -144], [-144, -89]]` (`Epi(2T) = 768`) have the **identical congruence image
+  `[[7, 0], [0, 7]]` in `SL(2, Z / 12Z)`**, differing modulo `8` (`[[3, 4], [4, 3]]` vs `[[7, 0], [0, 7]]`), where `-(LR)^6` fixes
+  all `32` `Inn(2T)`-orbits (`32 x 24 = 768`) while `-(L^2 R^2)^2` fixes `0`. Moreover, direct evaluation of `<p_L, p_R>` on
+  the `32` `Inn(2T)`-orbits gives permutation group order `36,864 = 2^12 x 9` with `ord(p_L) = ord(p_R) = 12` (`since exp(2T) = 12`,
+  whereas `|SL(2, Z / 12Z)| = 1,152 < 36,864`): by Wohlfahrt's theorem, the kernel is a **non-congruence subgroup of index
+  `36,864` and cusp width `12`**, confirmed directly by the length-`14` hyperbolic word `+RRLRLRRLLRLRLL` whose matrix
+  `[[73, 192], [192, 505]] == I_2 (mod 24)` lies in `Gamma(24)` yet fixes only `16 / 32` orbits (`Epi(2T) = 384 != 768`).
+
+## 4. Attached Figures Data (`M45`, `plate-data/1`) & Custody Disclosure
+
+Three `plate-data/1` JSON files attached beside [w2_out.json](relays/agy_2026-12-02_w2/w2_out.json) (`generated strictly from w2_out.json`
+by [make_w2_plate_data.py](relays/agy_2026-12-02_w2/make_w2_plate_data.py)):
+- [w2_weave_shells.plate_data.json](relays/agy_2026-12-02_w2/w2_weave_shells.plate_data.json): `PSL(2, Z)` parity and `V_4`
+  sector thread counts versus trace bound `T_max in {25, 50, 100, 150, 200}`.
+- [w2_det_minus1_shells.plate_data.json](relays/agy_2026-12-02_w2/w2_det_minus1_shells.plate_data.json): `det = -1` classes
+  (`total, palindromic V4_full, non-palindromic P_only`) versus `max |tr(g)| in {6, 11, 12, 14, 20, 30, 40, 50}`.
+- [w2_lr_tower_epi.plate_data.json](relays/agy_2026-12-02_w2/w2_lr_tower_epi.plate_data.json): `Epi(2T)` and `Epi(2O)` across
+  the `+(LR)^k` and `-(LR)^k` punctured-torus tower for `k = 1..12`.
 
 ---
 
@@ -243,6 +260,6 @@ Across all `77` cyclic `{L, R}` necklaces of length `2 <= |w| <= 8` (`154` signe
 |---|---|---|
 | **Parity weave `det(1 -+ L_s)`** | Exact `1 : 1` sharing on all `P`-paired threads; `(-1)^m` factor split on `P`-self-dual singletons; pure `det = -1` parity ratio; `0` `P`-self-dual threads at `CF_len == 0 (mod 4)`. | `P`-self-dual share decays as `O(1 / T_max)` (`22 / 4,186` at `T <= 200`); `trivial_chiral4` (`0` below `T = 20`) overtakes `P_inv_only` between `T = 150` and `T = 200`; `P_only` switches on at `T = 146`. |
 | **`det = -1` squaring `[g] -> [g^2]`** | Exact `1`-to-`1` bijection onto **`P`-self-dual** `PSL(2, Z)` classes at `T = t^2 + 2` for all traces (`0` exceptions). | `100%` reciprocity (`V4_full`) holds only up to `t = 11` (`15 / 15`), breaking at **`t = 12, T = 146`** (`[1, 2, 3], [1, 3, 2]`, `Cl(Z[sqrt(37)]) = Z / 3Z`); by `t = 50`, `80 / 184` classes are non-palindromic (`P_only` squares). |
-| **`m207` & punctured-torus `Epi(2T)`** | `Q_8`-fiber surjections equal `48` iff `tr(M)` is odd (`0` iff even); `m207 = -(LR)^2` is the unique `|w| <= 4` hyperbolic word in `Gamma(3)` (`48 + 192 = 240`). | Along `(LR)^k`, `Epi(2T)` cycles with period `12` through `{48, 240, 0, 768}` (`Gamma(3)` alternating sign mod `4`, `Gamma(2)` killing `Q_8` at `3 | k`, `768` at `-(LR)^6` and `+(LR)^12`); across general words in `Gamma(6)`, non-abelian `Out^+(F_2)` action separates `-(LR)^6` (`768`) from `-(L^2 R^2)^2` (`0`) modulo `8`. |
+| **`m207` & punctured-torus `Epi(2T)`** | `Q_8`-fiber surjections equal `48` iff `tr(M)` is odd (`0` iff even); `m207 = -(LR)^2` is the unique `|w| <= 4` hyperbolic word in `Gamma(3)` (`48 + 192 = 240`). | Along `(LR)^k`, `Epi(2T)` cycles with period `12` through `{48, 240, 0, 768}` (`Gamma(3)` alternating sign mod `4`, `Gamma(2)` killing `Q_8` at `3 | k`, `768` at `-(LR)^6` and `+(LR)^12`); across general words, `Out^+(F_2)` acts on the `32` `Inn(2T)`-orbits via a non-congruence quotient of order `36,864` and cusp width `12` (`separating -(LR)^6 from -(L^2 R^2)^2 mod 8 and fixing 16 / 32 orbits on Gamma(24) word +RRLRLRRLLRLRLL`). |
 
-0 of 19.
+`AGY-W2` (`M44`, `P-887`; figures data `M45`) — `0 of 19`.

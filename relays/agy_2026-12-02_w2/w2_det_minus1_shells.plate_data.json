@@ -1,0 +1,128 @@
+{
+  "format": "plate-data/1",
+  "note": "Non-palindromic det = -1 classes switch on at t = 12 (square trace 146)",
+  "series": [
+    {
+      "name": "total det = -1",
+      "points": [
+        [
+          6,
+          7
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          30,
+          79
+        ],
+        [
+          40,
+          128
+        ],
+        [
+          50,
+          184
+        ]
+      ]
+    },
+    {
+      "name": "palindromic (V4_full square)",
+      "points": [
+        [
+          6,
+          7
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          20,
+          32
+        ],
+        [
+          30,
+          55
+        ],
+        [
+          40,
+          78
+        ],
+        [
+          50,
+          104
+        ]
+      ]
+    },
+    {
+      "name": "non-palindromic (P_only square)",
+      "points": [
+        [
+          6,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          30,
+          24
+        ],
+        [
+          40,
+          50
+        ],
+        [
+          50,
+          80
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "report": "relays/AGY_W2_2026-12-02_FINDINGS.md",
+    "script": "relays/agy_2026-12-02_w2/w2_weave_parity_producer.py",
+    "seat": "fam3-v1-high-01"
+  },
+  "x": {
+    "label": "trace bound |tr(g)|"
+  },
+  "y": {
+    "label": "primitive det = -1 classes"
+  }
+}

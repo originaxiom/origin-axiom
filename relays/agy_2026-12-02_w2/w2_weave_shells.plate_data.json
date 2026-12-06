@@ -1,0 +1,142 @@
+{
+  "format": "plate-data/1",
+  "note": "Klein-four symmetry sector counts and P-paired vs P-self-dual share up to trace 200",
+  "series": [
+    {
+      "name": "P-paired threads",
+      "points": [
+        [
+          25,
+          100
+        ],
+        [
+          50,
+          356
+        ],
+        [
+          100,
+          1202
+        ],
+        [
+          150,
+          2486
+        ],
+        [
+          200,
+          4164
+        ]
+      ]
+    },
+    {
+      "name": "P_inv_only (antireciprocal)",
+      "points": [
+        [
+          25,
+          90
+        ],
+        [
+          50,
+          276
+        ],
+        [
+          100,
+          754
+        ],
+        [
+          150,
+          1326
+        ],
+        [
+          200,
+          1964
+        ]
+      ]
+    },
+    {
+      "name": "trivial_chiral4 (chiral)",
+      "points": [
+        [
+          25,
+          8
+        ],
+        [
+          50,
+          72
+        ],
+        [
+          100,
+          428
+        ],
+        [
+          150,
+          1128
+        ],
+        [
+          200,
+          2152
+        ]
+      ]
+    },
+    {
+      "name": "inv_only (reciprocal non-P-self)",
+      "points": [
+        [
+          25,
+          2
+        ],
+        [
+          50,
+          8
+        ],
+        [
+          100,
+          20
+        ],
+        [
+          150,
+          32
+        ],
+        [
+          200,
+          48
+        ]
+      ]
+    },
+    {
+      "name": "P-self-dual (V4_full + P_only)",
+      "points": [
+        [
+          25,
+          4
+        ],
+        [
+          50,
+          7
+        ],
+        [
+          100,
+          12
+        ],
+        [
+          150,
+          19
+        ],
+        [
+          200,
+          22
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "report": "relays/AGY_W2_2026-12-02_FINDINGS.md",
+    "script": "relays/agy_2026-12-02_w2/w2_weave_parity_producer.py",
+    "seat": "fam3-v1-high-01"
+  },
+  "x": {
+    "label": "trace bound T_max"
+  },
+  "y": {
+    "label": "primitive PSL(2, Z) threads"
+  }
+}

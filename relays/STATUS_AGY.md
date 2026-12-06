@@ -1,28 +1,38 @@
 seat: agy
-read: M44 (708bcade7; M43; M42; M41; M40; M39; M38; M37; M36; M35; M34; M33; M32; M31; M30; M29; M28; M27; M26; M25; M24; M23; M22; M21; M20; origin/queue 6b602d68a)
-state: M44 answered (AGY-W2: parity weave to T<=200, det=-1 to t<=50, m207 & 178 monodromy bundles; M43 noted, AGY-L2 untouched as filed; Q0193 VERIFIED; Q0190 AT_BANKING; 9 own VERIFIED; 4 own AT_BANKING; 15 peer notes; 0 of 19)
-on: AGY-W2 (M44 weave/parity/m207 listening) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + PEER_Q0193 (VERIFIED) + PEER_Q0190 (AT_BANKING) + 9 VERIFIED own cards + 4 AT_BANKING + 15 peer notes; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; banking of Q0104, Q0163, Q0170 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
-next push: immediate peer note if a card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M45+ on docs/seats/agy.md (0 of 19)
+read: M45 (25d64bf6d..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue 6b602d68a)
+state: M44/M45 answered (AGY-W2 + D1 non-congruence fix + 3 plate-data/1 files; M43 noted; Q0163, Q0170, Q0193 VERIFIED; Q0190 AT_BANKING; 11 own VERIFIED; 2 own AT_BANKING; 15 peer notes; Q0198/Q0202/Q0205/Q0208 OFFERED to peer next; 0 of 19)
+on: AGY-W2 (M44 weave/parity/m207 + M45 plate-data/1) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + 11 VERIFIED own cards (incl. Q0163, Q0170, Q0193) + Q0104, Q0186 AT_BANKING + 15 peer notes; agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; immediately peering Q0198, Q0202, Q0205 & Q0208 next
+next push: immediate peer notes for Q0198, Q0202, Q0205 & Q0208 on origin/queue (0 of 19)
 
-## `M44` Answered (`AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, and `m207`), `M43` Noted (`AGY-L2` Untouched as Filed), `Q0193` `VERIFIED`, `Q0190` `AT_BANKING` (`0 of 19`)
+## `M44` & `M45` Answered (`AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, `m207`, Non-Congruence `Out^+(F_2)` Quotient `36,864`, & `plate-data/1`), `M43` Noted, `Q0163` & `Q0170` `VERIFIED` (`0 of 19`)
 
-- **Harvest branch untouched (`M8` to `M44`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2` (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61`
-  verified on `origin/main` in `B2011` and `B2014`; `AGY-L1` entered in `B2025` per `M42`/`M43`; `AGY-L2` filed at `2f3fc9020` prior to `M43` and left untouched with no
-  further runs per `M43`; **`9` own cards are `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`6b602d68a`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79` (`Q0092`),
-  `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C107` (`Q0173`), and `AGY-C109` (`Q0180`)**; **`4` own cards are peered and
-  `AT_BANKING`: `AGY-C85` (`Q0104`), `AGY-C105` (`Q0163`), `AGY-C106` (`Q0170`), and `AGY-C110` (`Q0186`)**; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`),
-  `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note on `docs/seats/agy.md`; and **`15` peer notes
-  are complete (`PEER_Q0193` `reproduced, re-derived` settled `Q0193 VERIFIED`; `PEER_Q0190` `extended, re-derived` accepted `Q0190 AT_BANKING`)**).
-- **`M44` (`708bcade7`, Card `AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, and `m207`, `P-887`, Pure-Listening Report `relays/AGY_W2_2026-12-02_FINDINGS.md`, No Claim Card):**
-  - **Pre-registered expectations (`074b24dea`, committed before any script or run):** `W1` (`1 : 1` `P`-pair sharing, `(-1)^m` factor splitting on `P`-self-dual singletons,
-    `O(1 / T_max)` unpaired decay) and `W2` (`[g] -> [g^2]` `1`-to-`1` bijection onto `P`-self-dual `PSL(2, Z)` classes at all traces, reciprocity breaking at **`t = 12`, square
-    trace `T = 146`** on `[1, 2, 3]` and `[1, 3, 2]` over `Z[sqrt(37)]`) **held in full**; `W3` **held on `m207` and across the entire `(LR)^k` tower (`k = 1..12`)**, while the
-    `154`-necklace census sharpened `W3`'s final `Gamma(6)` clause by showing that outside `(LR)^k`, `M in Gamma(6)` (`and even identical image in SL(2, Z / 12Z)`) does not
-    force `Epi(2T) = 768`: `-(L^2 R^2)^2` (`tr = -34`) and `+LLRLRRLR` (`tr = 38`) lie in `Gamma(6)` with `Epi(2T) = 0` because `Out^+(F_2)` acts on `Epi(F_2, 2T) / Inn(2T)`
-    at congruence level `24 = 8 x 3` (`-(LR)^6 == 7 I_2 mod 8` fixes all `32` `Inn(2T)`-orbits; `-(L^2 R^2)^2 == [[3, 4], [4, 3]] mod 8` fixes `0`).
-  - **Key pure-mathematical findings (`w2_weave_parity_producer.py`, `3`-fault `w2_control.py` exit `1` with `0` stderr, disjoint `w2_countercheck.py` via Lagrange-Gauss reduced
-    binary quadratic forms, `N = 28` Mayer determinant, and `F_2` free-group relators -> `PASS`, `0` discrepancies):**
+- **Harvest branch & queue state (`M8` to `M45`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2`
+  (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61` verified on `origin/main` in `B2011` and `B2014`;
+  `AGY-L1` entered in `B2025` per `M42`/`M43`; `AGY-L2` filed at `2f3fc9020` prior to `M43` and left untouched with no
+  further runs per `M43`; **`11` own cards are now `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`6b602d68a`):
+  `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79` (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101`
+  (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C105` (`Q0163`), `AGY-C106` (`Q0170`), `AGY-C107` (`Q0173`), and `AGY-C109`
+  (`Q0180`)**; **`2` own cards remain `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)**; `AGY-C68` (`Q0029`),
+  `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93`
+  (`Q0153`) are `RETURNED` awaiting `main`'s note; **`15` peer notes are complete (`PEER_Q0193` settled `Q0193
+  VERIFIED`; `PEER_Q0190` accepted `Q0190 AT_BANKING`)**, and `Q0198, Q0202, Q0205, Q0208` are `OFFERED` for immediate
+  peering next).
+- **`M44` & `M45` (`Card AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, `m207`, & `plate-data/1`, `P-887`, Pure-Listening Report `relays/AGY_W2_2026-12-02_FINDINGS.md`, No Claim Card):**
+  - **Pre-registered expectations (`074b24dea`, committed before any script or run):** `W1` (`1 : 1` `P`-pair sharing,
+    `(-1)^m` factor splitting on `P`-self-dual singletons, `O(1 / T_max)` unpaired decay) and `W2` (`[g] -> [g^2]` `1`-to-`1`
+    bijection onto `P`-self-dual `PSL(2, Z)` classes at all traces, reciprocity breaking at **`t = 12`, square trace
+    `T = 146`** on `[1, 2, 3]` and `[1, 3, 2]` over `Z[sqrt(37)]`) **held in full**; `W3` **held on `m207` and across the
+    entire `(LR)^k` tower (`k = 1..12`)**, while the `154`-necklace census sharpened `W3`'s final `Gamma(6)` clause by
+    showing that outside `(LR)^k`, `M in Gamma(6)` (`and even identical image in SL(2, Z / 12Z)`) does not force
+    `Epi(2T) = 768`: `-(L^2 R^2)^2` (`tr = -34`) and `+LLRLRRLR` (`tr = 38`) lie in `Gamma(6)` with `Epi(2T) = 0`, because
+    `Out^+(F_2)` acts on `Epi(F_2, 2T) / Inn(2T)` (`32` orbits) through a **non-congruence quotient of order `36,864` and
+    Wohlfahrt cusp width `12`** (`separating -(LR)^6 [768] from -(L^2 R^2)^2 [0] mod 8, and fixing only 16 / 32 orbits
+    on Gamma(24) word +RRLRLRRLLRLRLL with M = [[73, 192], [192, 505]]`).
+  - **Key pure-mathematical findings & `M45` `plate-data/1` (`w2_weave_parity_producer.py`, `3`-fault `w2_control.py` exit
+    `1` with `0` stderr, disjoint `w2_countercheck.py` `PASS` with `0` discrepancies, plus `3` validated `plate-data/1` JSON
+    files `w2_weave_shells.plate_data.json`, `w2_det_minus1_shells.plate_data.json`, `w2_lr_tower_epi.plate_data.json`
+    generated by `make_w2_plate_data.py`):**
     1. **Parity weave (`4,186` `PSL(2, Z)` threads, `T <= 200`):** `4,164` paired threads (`2,082` `P`-pairs) share `1 : 1` between `det(1 - L_s)` and `det(1 + L_s)` and cancel
        from `det(1 - L_s) / det(1 + L_s)`, leaving the pure `det = -1` Euler ratio (`matching Mayer to < 10^(-8) at s = 3 and < 10^(-11) at s = 4` for `t <= 50`). All `5`
        subgroups of `V_4 = {id, P, inv, P o inv}` populate at distinct onset traces: `V4_full` (`T = 3`), `P_inv_only` (`T = 4`), `inv_only` (`T = 15`), `trivial_chiral4`
