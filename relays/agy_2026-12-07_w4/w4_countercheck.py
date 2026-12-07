@@ -77,7 +77,6 @@ def verify_sl2_f25_weil13_so13_commutant_is_trivial() -> int:
 
     # Also construct exact 13x13 matrix S over cyclotomic Q(zeta_5) in SymPy and verify rank([A, S]) = 12 (for diagonal A)
     import sympy as sp
-    K, z5 = sp.cyclotomic_field(5, alias="z5"), None
     z5 = sp.exp(2 * sp.I * sp.pi / 5)
     # In even Weil rep: (S f)(x) = (1/5) sum_{y in F_25} zeta_5^{Tr(2 x y)} f(y)
     # Over rep basis {x in reps}: S_{x, 0} = 1/5 for all x; for y != 0, S_{x, y} = (1/5)*(z^{Tr(2xy)} + z^{-Tr(2xy)})
