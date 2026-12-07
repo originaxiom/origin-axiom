@@ -1,0 +1,54 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "mirror-wall breaking gap d_wall(tau_cusp) in fundamental domain"
+  },
+  "y": {
+    "label": "max twisted 2T Mahler measure M(Delta_{M,rho})"
+  },
+  "series": [
+    {
+      "name": "manifolds with nonzero 2T quotient classes",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.057939637446287696,
+          1.64861781
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.11026112873695731,
+          1.7609406
+        ],
+        [
+          0.11825026873170426,
+          1.79016655
+        ],
+        [
+          0.020202816039890405,
+          1.81346625
+        ],
+        [
+          0.18832411428989373,
+          2.01559597
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_d1_quantum_action/a2_d1_quantum_action.py",
+    "report": "relays/a2_d1_quantum_action/REPORT_D1.md"
+  },
+  "note": "Intrinsic cusp mirror-wall gap vs maximal 2T twisted Alexander Mahler measure across the 2T-carrying comparator manifolds (0 of 19)."
+}
