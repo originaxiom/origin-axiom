@@ -5,7 +5,7 @@
  "commit": "1fadfeea73f2a2e9bb5937e4701b72883b6e7fee",
  "card_path": "relays/claims/CLAIM_2026-12-05_physical_h69_register.md",
  "title": "A word substitution distinguishes two six-move-equivalent realizable trace orbits",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-07T17:23:10Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at e827498b4: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-07T17:23:10Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (after the peer's note)"
   }
  ],
  "claim_sha256": "e8279789e90b59f70c61a9e435c7b85eda71d7e8a5a0b2bfc36e24d326a9dc4c"

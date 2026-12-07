@@ -1896,3 +1896,9 @@
 {"at": "2026-12-07T11:03:50Z", "branch": null, "card": "Q0202", "text": "Q0202 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-07T16:59:28Z", "branch": null, "card": "Q0205", "text": "Q0205: the peer note on origin/agy/cusp-action-2026-11-20 is refused: the peer's run: relays/claims/peer/peer_q0205/control_q0205.py changes sys.path"}
 {"at": "2026-12-07T16:59:28Z", "branch": null, "card": "Q0208", "text": "Q0208: the peer note on origin/agy/cusp-action-2026-11-20 is refused: the peer's run: relays/claims/peer/peer_q0208/control_q0208.py changes sys.path"}
+{"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0205", "text": "Q0205 PEERED (extended, re-derived)"}
+{"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0208", "text": "Q0208 PEERED (extended, re-derived)"}
+{"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0205", "text": "Q0205 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0205.md on the queue's branch"}
+{"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0208", "text": "Q0208 NOT_BANKED (it decides nothing; after the peer's note)"}
+{"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0205", "text": "Q0205 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0205", "text": "Q0205 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

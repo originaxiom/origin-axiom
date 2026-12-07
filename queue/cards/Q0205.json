@@ -5,7 +5,7 @@
  "commit": "97327040b86a7c6979b38d5930fcf07af933cf0b",
  "card_path": "relays/claims/CLAIM_2026-12-04_physical_stationary_band.md",
  "title": "The joined Dirac–Gauss model admits small nonzero stationary matter states",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-07T17:23:10Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at e827498b4: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-07T17:23:10Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "95b7d8a72da0821d43bf88c48bbdd562676a20f508b3a5ad7b08648cfe334863"
