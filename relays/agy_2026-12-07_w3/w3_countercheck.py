@@ -275,8 +275,8 @@ def main() -> int:
                     x, y = m2i[x][y], y
             if info2i["pair_to_orb"][(x, y)] == oid:
                 fixed_cnt += 1
-        if fixed_cnt * 2 != row["2I_SL2_F5"]["g_fiber_epi"]:
-            discrepancies.append(f"2I tower {lbl}: {fixed_cnt*2} != {row['2I_SL2_F5']['g_fiber_epi']}")
+        if fixed_cnt * n2i != row["2I_SL2_F5"]["g_fiber_epi"]:
+            discrepancies.append(f"2I tower {lbl}: {fixed_cnt * n2i} != {row['2I_SL2_F5']['g_fiber_epi']}")
 
     verdict = "PASS" if len(discrepancies) == 0 else "FAIL"
     out = {

@@ -32,12 +32,12 @@ def main() -> int:
     if (a4["inn_orbit_count"] != t2["inn_orbit_count"]) and (a4["t_systems"][0]["cusp_width_w"] != ts0["cusp_width_w"]):
         failures.append("FAULT2_DETECTED: projecting 2T to A4 collapses Inn-orbits (32->8) and cusp width")
 
-    # Fault 3: Dropping central |Z(2I)| = 2 undercounts G-fiber Epi(pi_1(-(LR)^2), 2I) (480 vs 240)
+    # Fault 3: Dropping central factor |Z(2I)| = 2 (using |Inn(2I)|=60 instead of |2I|=120) undercounts from 480 to 240
     tbl_2i = prod.build_sl2_mod_p(5, proj=False)
     res_2i = prod.analyze_group("2I", tbl_2i)
     internal = res_2i["_internal"]
     fixed = prod.apply_bundle_to_orbits(tbl_2i, internal["orb_reps"], internal["pair_to_orb"], "LRLR", True)
-    if (len(fixed) * tbl_2i["z_order"] == 480) and (len(fixed) != 480):
+    if (len(fixed) * tbl_2i["n"] == 480) and (len(fixed) * tbl_2i["inn_order"] == 240):
         failures.append("FAULT3_DETECTED: omitting |Z(2I)| = 2 factor undercounts 2I-fiber Epi from 480 to 240")
 
     for msg in failures:

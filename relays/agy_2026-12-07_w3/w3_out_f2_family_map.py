@@ -525,7 +525,7 @@ def main() -> int:
                 sum(1 for oid in ts["orb_indices"] if oid in fixed_oids)
                 for ts in internal["t_systems_with_indices"]
             ]
-            g_fiber_epi = len(fixed_oids) * tbl["z_order"]
+            g_fiber_epi = len(fixed_oids) * tbl["n"]
             full_fiber_key = str(tbl["n"])
             expected_fiber = int(row[f"{key_g}_by_fiber_order"].get(full_fiber_key, 0))
             assert g_fiber_epi == expected_fiber, f"Mismatch on {row['label']} {gname}: {g_fiber_epi} vs {expected_fiber}"
