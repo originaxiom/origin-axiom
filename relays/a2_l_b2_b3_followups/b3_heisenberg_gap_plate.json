@@ -1,0 +1,71 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "prime modulus p"
+  },
+  "y": {
+    "label": "spectral gap 1 - lambda_2 of symmetric symplectic walk"
+  },
+  "series": [
+    {
+      "name": "g = 1 (F_p^2 \\ {0}, p = 2..19)",
+      "points": [
+        [
+          2,
+          1.0
+        ],
+        [
+          3,
+          0.5
+        ],
+        [
+          5,
+          0.25464401
+        ],
+        [
+          7,
+          0.19526215
+        ],
+        [
+          11,
+          0.127322
+        ],
+        [
+          13,
+          0.10828971
+        ],
+        [
+          17,
+          0.09690821
+        ],
+        [
+          19,
+          0.08179831
+        ]
+      ]
+    },
+    {
+      "name": "g = 2 (F_p^4 \\ {0}, p = 2, 3, 5)",
+      "points": [
+        [
+          2,
+          0.22222222
+        ],
+        [
+          3,
+          0.18126364
+        ],
+        [
+          5,
+          0.11191114
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_l_b2_b3_followups/a2_l_b2_b3.py",
+    "report": "relays/a2_l_b2_b3_followups/REPORT_B2_B3.md"
+  },
+  "note": "Symplectic transvection walk spectral gap across primes p = 2..19 at g = 1 and p = 2, 3, 5 at g = 2."
+}

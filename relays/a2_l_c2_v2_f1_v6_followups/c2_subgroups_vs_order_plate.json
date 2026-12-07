@@ -1,0 +1,164 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "group order |G| (C2 to S4)"
+  },
+  "y": {
+    "label": "count of exact fixed points / orbits of projector self-map"
+  },
+  "series": [
+    {
+      "name": "total subgroups (all fixed points)",
+      "points": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          24,
+          30
+        ]
+      ]
+    },
+    {
+      "name": "conjugacy orbits of fixed points",
+      "points": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "linearly attracting fixed points",
+      "points": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          24,
+          30
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_l_c2_v2_f1_v6_followups/a2_l_c2_v2_f1_v6.py",
+    "report": "relays/a2_l_c2_v2_f1_v6_followups/REPORT_C2_V2_F1_V6.md"
+  },
+  "note": "Exact fixed subgroups, conjugacy orbits, and linearly stable attractors of the spectral-projector self-map across finite groups C2 to S4."
+}

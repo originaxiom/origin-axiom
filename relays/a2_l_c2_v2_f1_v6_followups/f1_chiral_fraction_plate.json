@@ -1,0 +1,70 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "degree d (sheets over P^1)"
+  },
+  "y": {
+    "label": "chiral fraction (chiral / total dessins)"
+  },
+  "series": [
+    {
+      "name": "chiral share",
+      "points": [
+        [
+          1,
+          0.0
+        ],
+        [
+          2,
+          0.0
+        ],
+        [
+          3,
+          0.0
+        ],
+        [
+          4,
+          0.0
+        ],
+        [
+          5,
+          0.0
+        ],
+        [
+          6,
+          0.0
+        ],
+        [
+          7,
+          0.666667
+        ],
+        [
+          8,
+          0.285714
+        ],
+        [
+          9,
+          0.285714
+        ],
+        [
+          10,
+          0.592593
+        ],
+        [
+          11,
+          0.769231
+        ],
+        [
+          12,
+          0.425
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_l_c2_v2_f1_v6_followups/a2_l_c2_v2_f1_v6.py",
+    "report": "relays/a2_l_c2_v2_f1_v6_followups/REPORT_C2_V2_F1_V6.md"
+  },
+  "note": "Chiral fraction turns on sharply at d = 7 and grows monotonically from 0 at d <= 6 through d = 10."
+}

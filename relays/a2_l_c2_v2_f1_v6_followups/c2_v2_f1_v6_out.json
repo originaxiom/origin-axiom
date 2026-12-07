@@ -1,0 +1,1640 @@
+{
+  "C2_projector_self_map": [
+    {
+      "group": "C2",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 2,
+      "num_stable_subgroups": 2,
+      "num_subgroups": 2,
+      "order": 2,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "C3",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 2,
+      "num_stable_subgroups": 2,
+      "num_subgroups": 2,
+      "order": 3,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "C4",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 3,
+      "num_stable_subgroups": 3,
+      "num_subgroups": 3,
+      "order": 4,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "V4",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 5,
+      "num_stable_subgroups": 5,
+      "num_subgroups": 5,
+      "order": 4,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "S3",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 4,
+      "num_stable_subgroups": 6,
+      "num_subgroups": 6,
+      "order": 6,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "Q8",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 6,
+      "num_stable_subgroups": 6,
+      "num_subgroups": 6,
+      "order": 8,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "D4",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 8,
+      "num_stable_subgroups": 10,
+      "num_subgroups": 10,
+      "order": 8,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "D5",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 4,
+      "num_stable_subgroups": 8,
+      "num_subgroups": 8,
+      "order": 10,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "A4",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 5,
+      "num_stable_subgroups": 10,
+      "num_subgroups": 10,
+      "order": 12,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "2T",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 7,
+      "num_stable_subgroups": 15,
+      "num_subgroups": 15,
+      "order": 24,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "group": "S4",
+      "non_subgroup_attractors_found": 0,
+      "num_conj_classes": 11,
+      "num_stable_subgroups": 30,
+      "num_subgroups": 30,
+      "order": 24,
+      "sample_non_sub": [],
+      "stable_orders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    }
+  ],
+  "F1_dessins_d1_to_d10": [
+    {
+      "chiral": 0,
+      "chiral_frac": 0.0,
+      "d": 1,
+      "genus_counts": {
+        "0": 1
+      },
+      "multi_dessin_passports": 0,
+      "regular": 1,
+      "seconds": 0.0,
+      "total_dessins": 1
+    },
+    {
+      "chiral": 0,
+      "chiral_frac": 0.0,
+      "d": 2,
+      "genus_counts": {
+        "0": 1
+      },
+      "multi_dessin_passports": 0,
+      "regular": 1,
+      "seconds": 0.0,
+      "total_dessins": 1
+    },
+    {
+      "chiral": 0,
+      "chiral_frac": 0.0,
+      "d": 3,
+      "genus_counts": {
+        "0": 2
+      },
+      "multi_dessin_passports": 0,
+      "regular": 1,
+      "seconds": 0.0,
+      "total_dessins": 2
+    },
+    {
+      "chiral": 0,
+      "chiral_frac": 0.0,
+      "d": 4,
+      "genus_counts": {
+        "0": 2
+      },
+      "multi_dessin_passports": 0,
+      "regular": 0,
+      "seconds": 0.0,
+      "total_dessins": 2
+    },
+    {
+      "chiral": 0,
+      "chiral_frac": 0.0,
+      "d": 5,
+      "genus_counts": {
+        "0": 1
+      },
+      "multi_dessin_passports": 0,
+      "regular": 0,
+      "seconds": 0.0,
+      "total_dessins": 1
+    },
+    {
+      "chiral": 0,
+      "chiral_frac": 0.0,
+      "d": 6,
+      "genus_counts": {
+        "0": 7,
+        "1": 1
+      },
+      "multi_dessin_passports": 0,
+      "regular": 2,
+      "seconds": 0.0,
+      "total_dessins": 8
+    },
+    {
+      "chiral": 4,
+      "chiral_frac": 0.666667,
+      "d": 7,
+      "genus_counts": {
+        "0": 6
+      },
+      "multi_dessin_passports": 2,
+      "regular": 0,
+      "seconds": 0.0,
+      "total_dessins": 6
+    },
+    {
+      "chiral": 2,
+      "chiral_frac": 0.285714,
+      "d": 8,
+      "genus_counts": {
+        "0": 7
+      },
+      "multi_dessin_passports": 1,
+      "regular": 0,
+      "seconds": 0.0,
+      "total_dessins": 7
+    },
+    {
+      "chiral": 4,
+      "chiral_frac": 0.285714,
+      "d": 9,
+      "genus_counts": {
+        "0": 13,
+        "1": 1
+      },
+      "multi_dessin_passports": 3,
+      "regular": 0,
+      "seconds": 0.01,
+      "total_dessins": 14
+    },
+    {
+      "chiral": 16,
+      "chiral_frac": 0.592593,
+      "d": 10,
+      "genus_counts": {
+        "0": 26,
+        "1": 1
+      },
+      "multi_dessin_passports": 5,
+      "regular": 0,
+      "seconds": 0.08,
+      "total_dessins": 27
+    },
+    {
+      "chiral": 20,
+      "chiral_frac": 0.769231,
+      "d": 11,
+      "genus_counts": {
+        "0": 26
+      },
+      "multi_dessin_passports": 6,
+      "regular": 0,
+      "seconds": 0.14,
+      "total_dessins": 26
+    },
+    {
+      "chiral": 34,
+      "chiral_frac": 0.425,
+      "d": 12,
+      "genus_counts": {
+        "0": 69,
+        "1": 11
+      },
+      "multi_dessin_passports": 18,
+      "regular": 1,
+      "seconds": 0.89,
+      "total_dessins": 80
+    }
+  ],
+  "V2_end_f2_extended": [
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "E_kappa_t8": 0.5,
+      "Q_deg": 0,
+      "det_abel": 1,
+      "foliation_preserved": true,
+      "img_000": [
+        0,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "L_inv",
+      "w1": "a",
+      "w2": "ab"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.0,
+        1.0,
+        0.966065,
+        1.049581,
+        0.351594,
+        1.577172,
+        1.425848,
+        1.419372
+      ],
+      "E_kappa_t8": 1.419372,
+      "Q_deg": 2,
+      "det_abel": 2,
+      "foliation_preserved": false,
+      "img_000": [
+        -2,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "sq_2_1",
+      "w1": "aa",
+      "w2": "b"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.0,
+        1.191022,
+        0.946284,
+        1.141729,
+        1.307796,
+        1.260685,
+        0.358918,
+        1.121453
+      ],
+      "E_kappa_t8": 1.121453,
+      "Q_deg": 4,
+      "det_abel": 3,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "cub_3_1",
+      "w1": "aaa",
+      "w2": "b"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.0,
+        1.049581,
+        1.577172,
+        1.419372,
+        0.657549,
+        0.776905,
+        1.141185,
+        0.389421
+      ],
+      "E_kappa_t8": 0.389421,
+      "Q_deg": 6,
+      "det_abel": 4,
+      "foliation_preserved": false,
+      "img_000": [
+        2,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "quad_4_1",
+      "w1": "aaaa",
+      "w2": "b"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.333333,
+        1.333333,
+        1.287319,
+        1.397803,
+        0.188504,
+        1.880811,
+        1.780233,
+        1.775247
+      ],
+      "E_kappa_t8": 1.775247,
+      "Q_deg": 4,
+      "det_abel": 4,
+      "foliation_preserved": false,
+      "img_000": [
+        -2,
+        -2,
+        2
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "sq_2_2",
+      "w1": "aa",
+      "w2": "bb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.333333,
+        1.460682,
+        1.273684,
+        1.456189,
+        1.239311,
+        1.791598,
+        1.371846,
+        1.659927
+      ],
+      "E_kappa_t8": 1.659927,
+      "Q_deg": 6,
+      "det_abel": 6,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        -2,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "cub_3_2",
+      "w1": "aaa",
+      "w2": "bb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.333333,
+        1.563704,
+        1.259789,
+        1.508914,
+        1.680569,
+        1.635609,
+        0.204566,
+        1.485437
+      ],
+      "E_kappa_t8": 1.485437,
+      "Q_deg": 8,
+      "det_abel": 9,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "cub_3_3",
+      "w1": "aaa",
+      "w2": "bbb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.0,
+        1.333333,
+        1.5,
+        1.542844,
+        1.564135,
+        1.493833,
+        1.552165,
+        1.59728
+      ],
+      "E_kappa_t8": 1.59728,
+      "Q_deg": 2,
+      "det_abel": -2,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        -2,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "pd_ab_aa",
+      "w1": "ab",
+      "w2": "aa"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.0,
+        1.0,
+        0.966065,
+        1.049581,
+        0.351594,
+        1.577172,
+        1.425848,
+        1.419372
+      ],
+      "E_kappa_t8": 1.419372,
+      "Q_deg": 2,
+      "det_abel": 2,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        -2,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "skew_ab_bb",
+      "w1": "ab",
+      "w2": "bb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.333333,
+        0.833333,
+        1.190506,
+        1.319239,
+        1.449234,
+        1.539175,
+        1.556446,
+        1.655203
+      ],
+      "E_kappa_t8": 1.655203,
+      "Q_deg": 3,
+      "det_abel": 0,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        0,
+        2
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "thue_ab_ba",
+      "w1": "ab",
+      "w2": "ba"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.166667,
+        -0.066667,
+        -0.176404,
+        -0.269869,
+        -0.283197,
+        -0.317318,
+        -0.25406,
+        -0.332056
+      ],
+      "E_kappa_t8": -0.332056,
+      "Q_deg": 3,
+      "det_abel": 3,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "sym_21_12",
+      "w1": "aab",
+      "w2": "abb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.0,
+        1.333333,
+        1.506601,
+        1.596775,
+        1.532721,
+        1.622054,
+        1.659503,
+        1.647349
+      ],
+      "E_kappa_t8": 1.647349,
+      "Q_deg": 4,
+      "det_abel": 3,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "skew_aaab_b",
+      "w1": "aaab",
+      "w2": "b"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.333333,
+        0.226923,
+        0.094914,
+        0.041762,
+        0.037717,
+        0.050938,
+        0.042754,
+        0.062415
+      ],
+      "E_kappa_t8": 0.062415,
+      "Q_deg": 5,
+      "det_abel": 5,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "det5_aab_abb2",
+      "w1": "aab",
+      "w2": "abbb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.333333,
+        1.546493,
+        1.562872,
+        1.650542,
+        1.517098,
+        1.883974,
+        1.842621,
+        1.831956
+      ],
+      "E_kappa_t8": 1.831956,
+      "Q_deg": 6,
+      "det_abel": 6,
+      "foliation_preserved": false,
+      "img_000": [
+        -2,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "det6_aa_abbb",
+      "w1": "aa",
+      "w2": "abbb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        1.0,
+        1.030071,
+        1.014707,
+        0.983413,
+        0.944395,
+        0.887084,
+        0.789589,
+        0.848037
+      ],
+      "E_kappa_t8": 0.848037,
+      "Q_deg": 4,
+      "det_abel": 3,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "pal_aba_bab",
+      "w1": "aba",
+      "w2": "bab"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.333333,
+        0.833333,
+        1.030574,
+        1.369325,
+        1.21725,
+        1.561947,
+        1.655895,
+        1.620777
+      ],
+      "E_kappa_t8": 1.620777,
+      "Q_deg": 3,
+      "det_abel": 0,
+      "foliation_preserved": false,
+      "img_000": [
+        -2,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "comm_abaB",
+      "w1": "abAB",
+      "w2": "a"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "E_kappa_t8": 2.0,
+      "Q_deg": 0,
+      "det_abel": 0,
+      "foliation_preserved": true,
+      "img_000": [
+        -2,
+        -2,
+        2
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "abel0_abAB_baBA",
+      "w1": "abAB",
+      "w2": "baBA"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.333333,
+        0.76667,
+        0.768182,
+        0.824733,
+        0.8399,
+        0.76721,
+        0.778554,
+        0.864964
+      ],
+      "E_kappa_t8": 0.864964,
+      "Q_deg": 4,
+      "det_abel": 0,
+      "foliation_preserved": false,
+      "img_000": [
+        -2,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "abel0_abaB_abb",
+      "w1": "abAB",
+      "w2": "abb"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.333333,
+        0.133333,
+        0.266621,
+        0.177249,
+        -0.028747,
+        0.116646,
+        0.23765,
+        0.355421
+      ],
+      "E_kappa_t8": 0.355421,
+      "Q_deg": 3,
+      "det_abel": 0,
+      "foliation_preserved": false,
+      "img_000": [
+        2,
+        0,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "mix_aabb_ab",
+      "w1": "aabb",
+      "w2": "ab"
+    },
+    {
+      "E_kappa_t0_to_t8": [
+        0.5,
+        0.833333,
+        0.979139,
+        1.138995,
+        1.094129,
+        1.172178,
+        1.174028,
+        1.229964,
+        1.194885
+      ],
+      "E_kappa_t8": 1.194885,
+      "Q_deg": 9,
+      "det_abel": 2,
+      "foliation_preserved": false,
+      "img_000": [
+        0,
+        2,
+        0
+      ],
+      "img_222": [
+        2,
+        2,
+        2
+      ],
+      "kappa_divisible": true,
+      "name": "mix_aab_bbaa",
+      "w1": "aab",
+      "w2": "bbaa"
+    }
+  ],
+  "V6_census_1199": {
+    "cross_homology_volume_twins_count": 68,
+    "distinct_torsion_types": 35,
+    "h1z_alex_computed": 701,
+    "h1z_alex_trivial_count": 10,
+    "largest_5_mahler": [
+      [
+        6.561553,
+        "s726",
+        [
+          -4,
+          9,
+          -4
+        ],
+        6
+      ],
+      [
+        6.561553,
+        "s016",
+        [
+          -4,
+          9,
+          -4
+        ],
+        6
+      ],
+      [
+        5.302776,
+        "m074",
+        [
+          -3,
+          7,
+          -3
+        ],
+        5
+      ],
+      [
+        5.0,
+        "s023",
+        [
+          5,
+          -9,
+          5
+        ],
+        6
+      ],
+      [
+        4.0,
+        "s879",
+        [
+          -2,
+          5,
+          -2
+        ],
+        6
+      ]
+    ],
+    "m004_vol_check": 2.02988321,
+    "sample_cross_homology_twins": [
+      [
+        [
+          2.02988321,
+          "m003",
+          2,
+          "Z/5 + Z"
+        ],
+        [
+          2.02988321,
+          "m004",
+          2,
+          "Z"
+        ],
+        [
+          2.02988321,
+          "s451",
+          6,
+          "Z"
+        ]
+      ],
+      [
+        [
+          2.5689706,
+          "m006",
+          3,
+          "Z/5 + Z"
+        ],
+        [
+          2.5689706,
+          "m007",
+          3,
+          "Z/3 + Z"
+        ],
+        [
+          2.5689706,
+          "s148",
+          6,
+          "Z/5 + Z"
+        ]
+      ],
+      [
+        [
+          2.66674478,
+          "m009",
+          3,
+          "Z/2 + Z"
+        ],
+        [
+          2.66674478,
+          "m010",
+          3,
+          "Z/6 + Z"
+        ]
+      ],
+      [
+        [
+          2.82812209,
+          "m015",
+          3,
+          "Z"
+        ],
+        [
+          2.82812209,
+          "m016",
+          3,
+          "Z"
+        ],
+        [
+          2.82812209,
+          "m017",
+          3,
+          "Z/7 + Z"
+        ]
+      ],
+      [
+        [
+          2.98912028,
+          "m022",
+          4,
+          "Z/7 + Z"
+        ],
+        [
+          2.98912028,
+          "m023",
+          4,
+          "Z/3 + Z"
+        ]
+      ],
+      [
+        [
+          3.14850983,
+          "m029",
+          4,
+          "Z/5 + Z"
+        ],
+        [
+          3.14850983,
+          "m030",
+          4,
+          "Z/7 + Z"
+        ]
+      ],
+      [
+        [
+          3.16396323,
+          "m032",
+          4,
+          "Z"
+        ],
+        [
+          3.16396323,
+          "m033",
+          4,
+          "Z/9 + Z"
+        ]
+      ],
+      [
+        [
+          3.27587164,
+          "m045",
+          4,
+          "Z/2 + Z"
+        ],
+        [
+          3.27587164,
+          "m046",
+          4,
+          "Z/10 + Z"
+        ],
+        [
+          3.27587164,
+          "s674",
+          6,
+          "Z/16 + Z"
+        ]
+      ]
+    ],
+    "sample_twin_clusters": [
+      [
+        [
+          2.02988321,
+          "m003",
+          2,
+          "Z/5 + Z"
+        ],
+        [
+          2.02988321,
+          "m004",
+          2,
+          "Z"
+        ],
+        [
+          2.02988321,
+          "s451",
+          6,
+          "Z"
+        ]
+      ],
+      [
+        [
+          2.5689706,
+          "m006",
+          3,
+          "Z/5 + Z"
+        ],
+        [
+          2.5689706,
+          "m007",
+          3,
+          "Z/3 + Z"
+        ],
+        [
+          2.5689706,
+          "s148",
+          6,
+          "Z/5 + Z"
+        ]
+      ],
+      [
+        [
+          2.66674478,
+          "m009",
+          3,
+          "Z/2 + Z"
+        ],
+        [
+          2.66674478,
+          "m010",
+          3,
+          "Z/6 + Z"
+        ]
+      ],
+      [
+        [
+          2.82812209,
+          "m015",
+          3,
+          "Z"
+        ],
+        [
+          2.82812209,
+          "m016",
+          3,
+          "Z"
+        ],
+        [
+          2.82812209,
+          "m017",
+          3,
+          "Z/7 + Z"
+        ]
+      ],
+      [
+        [
+          2.98912028,
+          "m022",
+          4,
+          "Z/7 + Z"
+        ],
+        [
+          2.98912028,
+          "m023",
+          4,
+          "Z/3 + Z"
+        ]
+      ],
+      [
+        [
+          3.14850983,
+          "m029",
+          4,
+          "Z/5 + Z"
+        ],
+        [
+          3.14850983,
+          "m030",
+          4,
+          "Z/7 + Z"
+        ]
+      ],
+      [
+        [
+          3.16396323,
+          "m032",
+          4,
+          "Z"
+        ],
+        [
+          3.16396323,
+          "m033",
+          4,
+          "Z/9 + Z"
+        ]
+      ],
+      [
+        [
+          3.27587164,
+          "m045",
+          4,
+          "Z/2 + Z"
+        ],
+        [
+          3.27587164,
+          "m046",
+          4,
+          "Z/10 + Z"
+        ],
+        [
+          3.27587164,
+          "s674",
+          6,
+          "Z/16 + Z"
+        ]
+      ],
+      [
+        [
+          3.33174423,
+          "m053",
+          4,
+          "Z"
+        ],
+        [
+          3.33174423,
+          "m054",
+          4,
+          "Z/11 + Z"
+        ]
+      ],
+      [
+        [
+          3.40299125,
+          "m069",
+          4,
+          "Z"
+        ],
+        [
+          3.40299125,
+          "m070",
+          4,
+          "Z"
+        ]
+      ]
+    ],
+    "smallest_5_mahler_gt_1": [
+      [
+        1.176281,
+        "m016",
+        [
+          1,
+          -1,
+          0,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          0,
+          -1,
+          1
+        ],
+        3
+      ],
+      [
+        1.176281,
+        "m119",
+        [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ],
+        4
+      ],
+      [
+        1.200027,
+        "s533",
+        [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ],
+        6
+      ],
+      [
+        1.202617,
+        "m069",
+        [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ],
+        4
+      ],
+      [
+        1.20795,
+        "m164",
+        [
+          1,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        5
+      ]
+    ],
+    "top_10_h1_torsions": [
+      [
+        "Z (torsion-free)",
+        702
+      ],
+      [
+        "[2]",
+        154
+      ],
+      [
+        "[3]",
+        68
+      ],
+      [
+        "[5]",
+        39
+      ],
+      [
+        "[4]",
+        30
+      ],
+      [
+        "[7]",
+        26
+      ],
+      [
+        "[6]",
+        24
+      ],
+      [
+        "[9]",
+        17
+      ],
+      [
+        "[11]",
+        17
+      ],
+      [
+        "[8]",
+        15
+      ],
+      [
+        "[13]",
+        15
+      ],
+      [
+        "[14]",
+        12
+      ]
+    ],
+    "total_manifolds": 1199,
+    "volume_twin_clusters_count": 92,
+    "volumes_solved": 872
+  },
+  "firewall": "0 of 19",
+  "pack": "A2-L-C2-V2-F1-V6",
+  "seconds": 771.4
+}

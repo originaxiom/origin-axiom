@@ -1,0 +1,107 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "group order |G| (log or linear census index)"
+  },
+  "y": {
+    "label": "normalized walk spectral gap 1 - lambda_2 on Gamma_n(G)"
+  },
+  "series": [
+    {
+      "name": "n = 2 largest component",
+      "points": [
+        [
+          6,
+          1.5
+        ],
+        [
+          8,
+          1.5
+        ],
+        [
+          10,
+          1.5
+        ],
+        [
+          12,
+          1.5
+        ],
+        [
+          12,
+          1.33333333
+        ],
+        [
+          24,
+          0.37380485
+        ],
+        [
+          24,
+          0.72984379
+        ],
+        [
+          60,
+          0.6
+        ],
+        [
+          120,
+          0.18828649
+        ],
+        [
+          120,
+          0.19764495
+        ],
+        [
+          168,
+          0.19302458
+        ]
+      ]
+    },
+    {
+      "name": "n = 3 largest component",
+      "points": [
+        [
+          6,
+          0.42556072
+        ],
+        [
+          8,
+          0.66666667
+        ],
+        [
+          8,
+          0.24842647
+        ],
+        [
+          10,
+          0.21430507
+        ],
+        [
+          12,
+          0.10764418
+        ],
+        [
+          12,
+          0.29187216
+        ],
+        [
+          24,
+          0.21540123
+        ],
+        [
+          24,
+          0.14903963
+        ],
+        [
+          60,
+          0.10631555
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_l_b2_b3_followups/a2_l_b2_b3.py",
+    "report": "relays/a2_l_b2_b3_followups/REPORT_B2_B3.md"
+  },
+  "note": "Normalized spectral gap 1 - lambda_2 of the largest component of Gamma_n(G) across finite groups of order 6 to 168."
+}
