@@ -1,0 +1,213 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "tower level n (Markoff mod 3^n)"
+  },
+  "y": {
+    "label": "graph distance or cycle length"
+  },
+  "series": [
+    {
+      "name": "eccentricity from (1,1,1)",
+      "points": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          24
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          6,
+          27
+        ],
+        [
+          7,
+          28
+        ],
+        [
+          8,
+          31
+        ],
+        [
+          9,
+          34
+        ],
+        [
+          10,
+          37
+        ]
+      ]
+    },
+    {
+      "name": "mean distance from (1,1,1)",
+      "points": [
+        [
+          1,
+          1.5
+        ],
+        [
+          2,
+          4.63888889
+        ],
+        [
+          3,
+          13.99074074
+        ],
+        [
+          4,
+          15.09876543
+        ],
+        [
+          5,
+          16.4488645
+        ],
+        [
+          6,
+          18.74674423
+        ],
+        [
+          7,
+          21.37469681
+        ],
+        [
+          8,
+          24.15939644
+        ],
+        [
+          9,
+          27.05207816
+        ],
+        [
+          10,
+          30.07505655
+        ]
+      ]
+    },
+    {
+      "name": "shortest cycle through (1,1,1)",
+      "points": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          9,
+          28
+        ],
+        [
+          10,
+          28
+        ],
+        [
+          11,
+          34
+        ],
+        [
+          12,
+          40
+        ]
+      ]
+    },
+    {
+      "name": "shortest cycle through (2,1,1)",
+      "points": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          26
+        ],
+        [
+          10,
+          28
+        ],
+        [
+          11,
+          30
+        ],
+        [
+          12,
+          34
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_v1b_tower_deep/a2_v1b_driver.py",
+    "report": "relays/a2_v1b_tower_deep/REPORT_A2_V1b.md"
+  },
+  "note": "Full-orbit BFS eccentricity and mean distance (n=1..10, up to 3.10B vertices) alongside local shortest simple cycles at (1,1,1) and (2,1,1) (n=1..12)."
+}

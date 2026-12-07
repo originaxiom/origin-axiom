@@ -1,0 +1,99 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "tower level n (Markoff mod 3^n)"
+  },
+  "y": {
+    "label": "new-fiber eigenvalue of 1-coordinate chain M_a"
+  },
+  "series": [
+    {
+      "name": "M_a new-fiber max",
+      "points": [
+        [
+          2,
+          0.8333333333
+        ],
+        [
+          3,
+          0.9798975403
+        ],
+        [
+          4,
+          0.8587911613
+        ],
+        [
+          5,
+          0.7776942169
+        ],
+        [
+          6,
+          0.7308153563
+        ],
+        [
+          7,
+          0.7037026088
+        ],
+        [
+          8,
+          0.6880495014
+        ],
+        [
+          9,
+          0.6790119893
+        ],
+        [
+          10,
+          0.6737942286
+        ]
+      ]
+    },
+    {
+      "name": "M_a new-fiber min",
+      "points": [
+        [
+          2,
+          0.5
+        ],
+        [
+          3,
+          0.3534357931
+        ],
+        [
+          4,
+          0.474542172
+        ],
+        [
+          5,
+          0.5556391164
+        ],
+        [
+          6,
+          0.602517977
+        ],
+        [
+          7,
+          0.6296301535
+        ],
+        [
+          8,
+          0.6452845233
+        ],
+        [
+          9,
+          0.6543213683
+        ],
+        [
+          10,
+          0.6595390936
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_v1b_tower_deep/a2_v1b_driver.py",
+    "report": "relays/a2_v1b_tower_deep/REPORT_A2_V1b.md"
+  },
+  "note": "Exact new-fiber extremes of M_a symmetric around 2/3, decaying as 2/3 +- 3^(-(n-1)/2) across n=2..10."
+}

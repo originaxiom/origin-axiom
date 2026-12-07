@@ -1,0 +1,82 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "tower level n (Markoff mod 3^n)"
+  },
+  "y": {
+    "label": "number of distinct transition weight tiers in M_a"
+  },
+  "series": [
+    {
+      "name": "weight tier count",
+      "points": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          15,
+          7
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_v1b_tower_deep/a2_v1b_driver.py",
+    "report": "relays/a2_v1b_tower_deep/REPORT_A2_V1b.md"
+  },
+  "note": "Exact number of distinct 3-adic valuation weight tiers in the branching profile from a=1 across n=1..15 (Markoff mod 14,348,907)."
+}

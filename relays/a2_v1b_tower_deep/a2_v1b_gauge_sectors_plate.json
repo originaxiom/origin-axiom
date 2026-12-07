@@ -1,0 +1,99 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "tower level n (Markoff mod 3^n)"
+  },
+  "y": {
+    "label": "new-fiber top eigenvalue in 3-regular T_V"
+  },
+  "series": [
+    {
+      "name": "H_a(n) (6/9, O(2))",
+      "points": [
+        [
+          2,
+          0.8819171037
+        ],
+        [
+          3,
+          0.9865073342
+        ],
+        [
+          4,
+          0.945347735
+        ],
+        [
+          5,
+          0.9367410336
+        ],
+        [
+          6,
+          0.949197438
+        ],
+        [
+          7,
+          0.9462036142
+        ],
+        [
+          8,
+          0.9476889355
+        ],
+        [
+          9,
+          0.9436150325
+        ],
+        [
+          10,
+          0.9429498748
+        ]
+      ]
+    },
+    {
+      "name": "H_mix(n) (2/9, U(1))",
+      "points": [
+        [
+          2,
+          0.6666666667
+        ],
+        [
+          3,
+          0.9597950805
+        ],
+        [
+          4,
+          0.8422066253
+        ],
+        [
+          5,
+          0.9282402312
+        ],
+        [
+          6,
+          0.9374267826
+        ],
+        [
+          7,
+          0.9510249459
+        ],
+        [
+          8,
+          0.9432108514
+        ],
+        [
+          9,
+          0.9432521817
+        ],
+        [
+          10,
+          0.9429401524
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_v1b_tower_deep/a2_v1b_driver.py",
+    "report": "relays/a2_v1b_tower_deep/REPORT_A2_V1b.md"
+  },
+  "note": "Exact 9x-reduced new-fiber sectors H_a(n) and H_mix(n) across Markoff mod 9 (n=2) through mod 59,049 (n=10, 3.10B pts)."
+}
