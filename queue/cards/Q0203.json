@@ -5,7 +5,7 @@
  "commit": "b3ae4c5fa31a6b5c267d0a3297edc0d66584c099",
  "card_path": "relays/claims/CLAIM_2026-12-04_physical_complete_gauss.md",
  "title": "The two complete-core Gauss problems have three and zero charge constraints",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-07T19:06:20Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "d34837e413eb28f5c1af8c416eefa153f433cbcb803a7dc7053cd4a2ad1154fa"

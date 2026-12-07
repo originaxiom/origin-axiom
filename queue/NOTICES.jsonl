@@ -1915,3 +1915,6 @@
 {"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0210", "text": "Q0210 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0211", "text": "Q0211 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0212", "text": "Q0212 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-07T19:06:20Z", "branch": null, "card": "Q0203", "text": "Q0203 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0203.md on the queue's branch"}
+{"at": "2026-12-07T19:06:20Z", "branch": null, "card": "Q0203", "text": "Q0203 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-07T19:06:20Z", "branch": null, "card": "Q0203", "text": "Q0203 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
