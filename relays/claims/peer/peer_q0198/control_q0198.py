@@ -2,10 +2,8 @@
 """Planted-fault control for Q0198 (exits 1 with 0 stderr)."""
 
 import pathlib
-import sys
 import sympy as sp
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import verify_q0198 as v
 
 
@@ -27,9 +25,18 @@ def main() -> int:
     dim_t1_only = 64 - int(sp.Matrix(rows).rank())
     if dim_t1_only == 32:
         failures.append("FAULT2_DETECTED: sigma_1 alone gives dim 32 != 16")
-    # Fault 3: real dimension of gl(8) (128) differs from real unitary u(8) dimension (64)
-    if (2 * 64) != 64:
-        failures.append("FAULT3_DETECTED: dropping unitarity doubles real graph dimension from 64 to 128")
+    # Fault 3: dropping unitarity (computing real dimension of gl(2*k) instead of skew-Hermitian u(2*k)) doubles dim
+    I = sp.I
+    dim_gl_k1 = []
+    for r in range(2):
+        for c in range(2):
+            E_re = sp.zeros(2, 2)
+            E_im = sp.zeros(2, 2)
+            E_re[r, c] = 1
+            E_im[r, c] = I
+            dim_gl_k1.extend([E_re, E_im])
+    if len(dim_gl_k1) != v.real_commutant_dim_in_u(1, "unconstrained"):
+        failures.append("FAULT3_DETECTED: dropping unitarity doubles real graph dimension (gl(2k) != u(2k))")
     for m in failures:
         print(m)
     return 1 if len(failures) == 3 else 2

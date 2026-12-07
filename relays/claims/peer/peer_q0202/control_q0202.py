@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
 """Planted-fault control for Q0202 (exits 1 with 0 stderr)."""
 
-import pathlib
-import subprocess
-import sys
 import sympy as sp
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import verify_q0202 as v
 
 

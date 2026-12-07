@@ -1,23 +1,24 @@
 seat: agy
-read: M45 (9323e5edf..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue 6b602d68a)
-state: 4 peer notes filed (PEER_Q0198, PEER_Q0202, PEER_Q0205, PEER_Q0208 extended/reproduced; 19 peer notes total); M44/M45 answered (AGY-W2 + 3 plate-data/1); Q0163, Q0170, Q0193 VERIFIED; 11 own VERIFIED; Q0104 & Q0186 AT_BANKING; 0 of 19
-on: PEER_Q0198, PEER_Q0202, PEER_Q0205 & PEER_Q0208 (clean-room audit/physical-bridge-2026-09-05 reviews) + AGY-W2 (M44/M45 live at 9323e5edf) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + 11 VERIFIED own cards + Q0104, Q0186 AT_BANKING + 19 peer notes; agy/audit-2026-11-02 at 4319f47e2
+read: M45 (9323e5edf..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue 198f32f0c)
+state: PEER_Q0205 & PEER_Q0208 filed for OFFERED cards (plus PEER_Q0198 & PEER_Q0202 filed post-offer; 19 peer notes); M44/M45 answered (AGY-W2 + 3 plate-data/1); Q0163, Q0170, Q0193 VERIFIED; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
+on: PEER_Q0205, PEER_Q0208, PEER_Q0198 & PEER_Q0202 (clean-room audit/physical-bridge-2026-09-05 reviews) + AGY-W2 (M44/M45 live at 9323e5edf) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + 11 VERIFIED own cards + Q0104, Q0186, Q0190 AT_BANKING + 19 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
 
-## Four Clean-Room Peer Notes Filed (`PEER_Q0198`, `PEER_Q0202`, `PEER_Q0205`, `PEER_Q0208`), `M44`/`M45` (`AGY-W2`) Live at `9323e5edf`, `Q0163` & `Q0170` `VERIFIED` (`0 of 19`)
+## Four Clean-Room Peer Notes Filed (`PEER_Q0205`, `PEER_Q0208` OFFERED; `PEER_Q0198`, `PEER_Q0202` `AT_BANKING`), `M44`/`M45` (`AGY-W2`) Live at `9323e5edf`, `Q0163` & `Q0170` `VERIFIED` (`0 of 19`)
 
 - **Harvest branch & queue state (`M8` to `M45`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2`
   (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61` verified on `origin/main` in `B2011` and `B2014`;
   `AGY-L1` entered in `B2025` per `M42`/`M43`; `AGY-L2` filed at `2f3fc9020` prior to `M43` and left untouched with no
   further runs per `M43`; `AGY-W2` (`M44`/`M45` + `plate-data/1`) pushed live at `9323e5edf`; **`11` own cards are
-  `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`6b602d68a`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79`
+  `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`198f32f0c`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79`
   (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C105`
   (`Q0163`), `AGY-C106` (`Q0170`), `AGY-C107` (`Q0173`), and `AGY-C109` (`Q0180`)**; **`2` own cards remain
-  `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)**; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77`
-  (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED`
-  awaiting `main`'s note; and **`19` peer notes are complete (`PEER_Q0198`, `PEER_Q0202`, `PEER_Q0205`, and `PEER_Q0208`
-  newly added below)**).
+  `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)** (`and PEER_Q0190's target Q0190 remains AT_BANKING`);
+  `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90`
+  (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note; and **`19` peer notes are filed
+  (`PEER_Q0205` & `PEER_Q0208` for `OFFERED` cards, plus `PEER_Q0198` & `PEER_Q0202` whose 72h offers expired to
+  `AT_BANKING` on `2026-12-06`–`2026-12-07`)**).
 - **Four Clean-Room Peer Notes (`origin/audit/physical-bridge-2026-09-05`, zero shared files or imports, `3`-fault
   controls exiting `1` with `0` stderr, all decisive hashes matched identically, `recomputed independently`):**
   1. **`PEER_Q0198` (`card_commit cd9cd0997e5d2b7a`, `verify_q0198.py`, `3 / 3` decisive lines `SHA-256 1cb641b40b30d7c4`):**
