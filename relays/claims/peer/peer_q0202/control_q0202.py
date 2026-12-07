@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Planted-fault control for Q0202 (exits 1 with 0 stderr)."""
 
+import sys
+
 import sympy as sp
 
 import verify_q0202 as v

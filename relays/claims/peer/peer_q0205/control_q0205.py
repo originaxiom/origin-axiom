@@ -2,6 +2,8 @@
 """Planted-fault control for Q0205 (exits 1 with 0 stderr)."""
 
 import pathlib
+import sys
+
 import sympy as sp
 
 import verify_q0205 as v
