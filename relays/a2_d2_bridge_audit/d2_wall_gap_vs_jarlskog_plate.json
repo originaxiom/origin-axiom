@@ -1,0 +1,62 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "cusp mirror-wall breaking gap d_wall(tau_cusp)"
+  },
+  "y": {
+    "label": "magnitude of intrinsic geometric Jarlskog |J_ckm| (x 1e4)"
+  },
+  "series": [
+    {
+      "name": "order-5 geometric Yukawa Jarlskog at manifold cusp holonomy",
+      "points": [
+        [
+          0.0,
+          0.224111
+        ],
+        [
+          0.009755,
+          0.025745
+        ],
+        [
+          0.21508,
+          93.26726
+        ],
+        [
+          0.05794,
+          119.8534
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.350415
+        ],
+        [
+          0.110261,
+          125.451
+        ],
+        [
+          0.11825,
+          42.13028
+        ],
+        [
+          0.020203,
+          5.992177
+        ],
+        [
+          0.188324,
+          110.3195
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_d2_bridge_audit/a2_d2_bridge_audit.py",
+    "report": "relays/a2_d2_bridge_audit/REPORT_D2.md"
+  },
+  "note": "Intrinsic 3D mirror-wall gap vs induced CKM Jarlskog invariant across all 10 comparator manifolds (0 of 19)."
+}
