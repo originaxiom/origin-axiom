@@ -5,7 +5,7 @@
  "commit": "88a8f423d629fb41ff9eecc683196b65c5fbadb8",
  "card_path": "relays/claims/CLAIM_2026-12-04_physical_holonomy_charge.md",
  "title": "The Q0008 holonomy forces a nonzero temporal charge matrix on every conjugate Dirac eigenpair",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-07T20:49:07Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "6a0aa45a1728de431981b7a0de0ec1a1bd037385b4094251678d10396b41cc1e"

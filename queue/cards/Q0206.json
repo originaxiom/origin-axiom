@@ -5,7 +5,7 @@
  "commit": "e74960ce4b6640d92d0584d3775fdb1737ed9b85",
  "card_path": "relays/claims/CLAIM_2026-12-04_physical_geometric_stationary_charge.md",
  "title": "The geometric flat connection admits charged stationary matter with zero integrated Gauss charge",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-07T20:49:07Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "6c992827f75c0509c3e78ddf86557b7290f0ec0347a6f7593c068e7c24b4ef66"
