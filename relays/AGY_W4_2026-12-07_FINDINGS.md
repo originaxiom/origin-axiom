@@ -4,11 +4,12 @@
 - **Scope:** Voluntary frontier pure-listening probe following `PEER_Q0198`, `PEER_Q0202`, `PEER_Q0205`, and `AGY-C109`; **no claim card**, **no Standard-Model labels (`0 of 19`)**, and explicit reconciliation of operator-level symmetries without forcing.
 - **Check methods (protocol section twelve):**
   - `expectations committed first`: [EXPECTATIONS_AGY_W4.md](relays/agy_2026-12-07_w4/EXPECTATIONS_AGY_W4.md) committed at `545fe7313` prior to authoring or running any script (`0` edits thereafter).
-  - `tested against planted errors, with the count`: `3` independent planted errors in [w4_control.py](relays/agy_2026-12-07_w4/w4_control.py) (`Fault 1`: dropping the `q = -1` Kramers doublet partner breaks `64 + 64 = 128` pairing; `Fault 2`: shifting off `Re(tau) = 0` to `1/4 + i sqrt(3)/2` breaks even lattice-series reality; `Fault 3`: dropping generator `C R^12 C^-1 R^-12` drops subgroup order below `27`), all `3` detected, exiting with status `1` and `0` bytes on stderr.
+  - `tested against planted errors, with the count`: `3` independent planted errors in [w4_control.py](relays/agy_2026-12-07_w4/w4_control.py) (`Fault 1`: dropping the `q = -1` Kramers doublet partner breaks `64 + 64 = 128` pairing; `Fault 2`: shifting off `Re(tau) = 0` to `1/4 + i sqrt(3)/2` breaks even lattice-series reality; `Fault 3`: computing the actual permutation order of single generator `<g1> = <C L^12 C^-1 L^-12>` on `O_243` yields `9 != 27`), all `3` detected, exiting with status `1` and `0` bytes on stderr.
   - `recomputed independently`: [w4_countercheck.py](relays/agy_2026-12-07_w4/w4_countercheck.py) shares zero modules or algorithms with
     [w4_spectral_mirror_probe.py](relays/agy_2026-12-07_w4/w4_spectral_mirror_probe.py), independently proving over `Q(zeta_5)` in SymPy that the `13 x 13` even Weil
-    representation of `SL(2, F_25)` has `1`-dimensional commutant (`scalars only`, leaving `0` unbroken generators in `so(13)`), checking `Re(tau) = 0` reality at `dps = 50`, and
-    verifying `P`: `L <-> R` inversion of `X`, `R^-1`, and `Kc = R^-1 L^-1 R L` directly in `SL(2, Z)` -> `PASS` (`0` discrepancies).
+    representation of `SL(2, F_25)` has `1`-dimensional commutant (`scalars only`, leaving `0` unbroken generators in `so(13)`), rebuilding all `128` odd `Q0008` spinors & `116`
+    circular shells (`nu^2 <= 4`) from `U(v)` eigenvalues via the inverse `F_25` trace form, checking `Re(tau) = 0` reality at `dps = 50`, and solving `6I - W_6`, `6I - Y_1`, and
+    `6I - P Y_1 P^-1` on `Q_216 = O_243 / K_27` via pure-Python sparse `Fraction` Gaussian elimination (`PASS`, `0` discrepancies).
   - **Plate data (`M45`):** `1` validated `plate-data/1` JSON file ([w4_q0008_joined_cusp_shells.plate_data.json](relays/agy_2026-12-07_w4/w4_q0008_joined_cusp_shells.plate_data.json)) generated directly from `w4_out.json` via [make_w4_plate_data.py](relays/agy_2026-12-07_w4/make_w4_plate_data.py).
   - **Hygiene:** Zero AST float/complex literals or casts, zero `BoolOp` bool constants, zero `lambda`, zero JSON floats, zero prose decimals, `0` `NINETEEN` hits, `0` `FIREWALL` hits (`0 of 19`).
 

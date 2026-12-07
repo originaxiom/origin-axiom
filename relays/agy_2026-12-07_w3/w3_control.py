@@ -2,8 +2,8 @@
 """AGY-W3 Planted-Fault Control — Detects 3 Independent Faults (Exits 1, 0 stderr).
 
   Fault 1: Assuming congruence on 2T (comparing |SL(2, Z/12Z)| = 1152 vs |G_T| = 36864).
-  Fault 2: Ignoring Inn(G) conjugacy on 2I = SL(2, F_5) merges distinct T-systems or inflates counts by |Inn| = 60.
-  Fault 3: Dropping central factor |Z(G)| = 2 on 2O or 2I undercounts G-fiber Epi(pi_1(M_phi), G) by 2x.
+  Fault 2: Projecting 2T = SL(2, F_3) to A_4 = PSL(2, F_3) collapses Inn-orbits (32 -> 8) and cusp width (12 -> 3).
+  Fault 3: Dropping central factor |Z(2I)| = 2 undercounts 2I-fiber Epi(pi_1(M_phi), 2I) by 2x (480 -> 240 on LRLR).
 
 0 of 19.
 """
