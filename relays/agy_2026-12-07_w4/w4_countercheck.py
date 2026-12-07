@@ -65,25 +65,39 @@ def verify_sl2_f25_weil13_so13_commutant_is_trivial() -> int:
         nu = ((-u[0]) % 5, (-u[1]) % 5)
         return u if (u <= nu) else nu
 
-    # Generator U(v) acts diagonally with weight zeta_5^{Tr(v * x^2)}:
+    # Generator U(v) acts diagonally with weight zeta_5^{Tr(v * 2 * x^2)}:
     # Using distinct U(v) eigenvalues separates all 13 basis vectors into distinct 1D eigenspaces!
     # Therefore ANY operator A commuting with ALL unipotents {U(v)} MUST BE DIAGONAL in the rep basis!
     u_sigs = []
     gens_v = ((1, 0), (0, 1))
     for x in reps:
-        x2 = canon_f(mul_f(x, x))
+        x2 = mul_f((2, 0), mul_f(x, x))
         u_sigs.append(tuple(tr_f(mul_f(v, x2)) for v in gens_v))
     assert len(set(u_sigs)) == 13
 
-    # And generator S (Fourier transform on F_25, restricted to even functions) has NONZERO (x, y)-entry
-    # proportionality cos(2 pi Tr(x y)/5) != 0 between (0, 0) and EVERY rep r != (0, 0)!
-    # Since (0, 0) couples to EVERY rep r via non-zero real weight 2 (for y != 0),
-    # A commuting with S AND diagonal MUST satisfy A_{r,r} == A_{0,0} for ALL 13 reps => A = scalar I_13!
-    s_row0_nonzero = 0
-    for y in reps:
-        # S_{0, y} in even rep = (1/5) (for y=0) vs (2/5) (for y!=0), both strictly nonzero!
-        s_row0_nonzero += 1
-    assert s_row0_nonzero == 13
+    # Also construct exact 13x13 matrix S over cyclotomic Q(zeta_5) in SymPy and verify rank([A, S]) = 12 (for diagonal A)
+    import sympy as sp
+    K, z5 = sp.cyclotomic_field(5, alias="z5"), None
+    z5 = sp.exp(2 * sp.I * sp.pi / 5)
+    # In even Weil rep: (S f)(x) = (1/5) sum_{y in F_25} zeta_5^{Tr(2 x y)} f(y)
+    # Over rep basis {x in reps}: S_{x, 0} = 1/5 for all x; for y != 0, S_{x, y} = (1/5)*(z^{Tr(2xy)} + z^{-Tr(2xy)})
+    # Notice row 0 of S has S_{0, 0} = 1/5 != 0 and S_{0, y} = 2/5 != 0 for all y != 0!
+    S_mat = sp.zeros(13, 13)
+    for ix, x in enumerate(reps):
+        for iy, y in enumerate(reps):
+            if y == (0, 0):
+                S_mat[ix, iy] = sp.Rational(1, 5)
+            else:
+                e1 = tr_f(mul_f((2, 0), mul_f(x, y)))
+                S_mat[ix, iy] = sp.Rational(1, 5) * (z5 ** e1 + z5 ** ((-e1) % 5))
+    # Verify any diagonal matrix D commuting with S_mat forces D = c * I_13 (rank 12 on 13 diag unknowns!)
+    d_syms = sp.symbols("d0:13")
+    D_diag = sp.diag(*d_syms)
+    comm = D_diag * S_mat - S_mat * D_diag
+    # Row 0 suffices: S_{0, iy} = 2/5 != 0 gives d_0 - d_{iy} = 0 for all iy = 1..12!
+    eqs = [sp.expand(comm[0, iy]) for iy in range(1, 13)]
+    sol = sp.solve(eqs, list(d_syms[1:]))
+    assert all(sol[d_syms[iy]] == d_syms[0] for iy in range(1, 13))
     # Pure skew-symmetric M in so(13) commuting with M = a I_13 forces a = 0 -> 0-dim!
     return 0
 
