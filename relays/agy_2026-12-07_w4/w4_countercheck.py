@@ -129,10 +129,23 @@ def main() -> int:
         if abs(mp.im(val)) >= mp.mpf(10) ** (-42):
             discrepancies.append(f"Im(theta_even(i*2sqrt3)) too large at D={D}")
 
-    # Cross-check Q0205 S1 findings
+    # Cross-check Q0205 S1 findings and Q_216 Y_1 mirror involution P:
     s1 = prod_data["S1_Q0008_Q0205_joined_cusp_charge"]
     if (s1["odd_count"] != 128) or (not s1["every_shell_nonzero_compressed_charge"]):
         discrepancies.append("S1 odd count or compressed charge check mismatch")
+    s2q = prod_data["S2_step5_mirror_wall"]["q216_mirror_symmetries"]
+    if (not s2q["p_preserves_k27"]) or (not s2q["y1_P_conj_equals_transpose"]) or (not s2q["y1_P3_action_equals_transpose"]):
+        discrepancies.append("S2b Q_216 Y_1 P-duality check mismatch")
+    # Independent check of P conjugation inversion on word moves in PSL(2, Z)/SL(2, Z) via SymPy matrices:
+    # Let S_sw = [[0, 1], [1, 0]] (orientation reversal on punctured torus basis: swaps L <-> R):
+    import sympy as sp
+    L_sl = sp.Matrix([[1, 1], [0, 1]])
+    R_sl = sp.Matrix([[1, 0], [1, 1]])
+    X_sl = L_sl * R_sl.inv()
+    Kc_sl = R_sl.inv() * L_sl.inv() * R_sl * L_sl
+    Sw = sp.Matrix([[0, 1], [1, 0]])
+    if Sw * L_sl * Sw != R_sl or Sw * R_sl.inv() * Sw != L_sl.inv() or Sw * X_sl * Sw != X_sl.inv() or Sw * Kc_sl * Sw != Kc_sl.inv():
+        discrepancies.append("Independent SL(2, Z) word P-inversion check failed")
 
     verdict = "PASS" if len(discrepancies) == 0 else "FAIL"
     out = {

@@ -1,0 +1,15 @@
+{
+  "countercheck": "AGY-W3_disjoint_perm_and_icosian",
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "groups_checked": [
+    "S3_SL2_F2",
+    "A4_PSL2_F3",
+    "2T_SL2_F3",
+    "S4_PGL2_F3",
+    "A5_PSL2_F5",
+    "2I_SL2_F5"
+  ],
+  "tower_bundles_2I_verified": 24,
+  "verdict": "PASS"
+}

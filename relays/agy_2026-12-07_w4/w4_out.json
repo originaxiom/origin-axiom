@@ -1,0 +1,306 @@
+{
+  "S1_Q0008_Q0205_joined_cusp_charge": {
+    "distinct_twists_with_q": 50,
+    "every_shell_kramers_mixed_zero": true,
+    "every_shell_nonzero_compressed_charge": true,
+    "global_unbroken_charge_generator": "T_3 = sigma_3 on S_3 doublet (since SL(2, F_25) leaves 0 in so(13), j breaks SU(2) -> U(1))",
+    "lowest_10_joined_shells": [
+      {
+        "compressed_T3_rank": 8,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          5,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 4,
+        "q_plus1_count": 4,
+        "total_degeneracy": 8
+      },
+      {
+        "compressed_T3_rank": 12,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          13,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 6,
+        "q_plus1_count": 6,
+        "total_degeneracy": 12
+      },
+      {
+        "compressed_T3_rank": 8,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          29,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 4,
+        "q_plus1_count": 4,
+        "total_degeneracy": 8
+      },
+      {
+        "compressed_T3_rank": 12,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          37,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 6,
+        "q_plus1_count": 6,
+        "total_degeneracy": 12
+      },
+      {
+        "compressed_T3_rank": 8,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          45,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 4,
+        "q_plus1_count": 4,
+        "total_degeneracy": 8
+      },
+      {
+        "compressed_T3_rank": 12,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          53,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 6,
+        "q_plus1_count": 6,
+        "total_degeneracy": 12
+      },
+      {
+        "compressed_T3_rank": 8,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          61,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 4,
+        "q_plus1_count": 4,
+        "total_degeneracy": 8
+      },
+      {
+        "compressed_T3_rank": 16,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          85,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 8,
+        "q_plus1_count": 8,
+        "total_degeneracy": 16
+      },
+      {
+        "compressed_T3_rank": 12,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          101,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 6,
+        "q_plus1_count": 6,
+        "total_degeneracy": 12
+      },
+      {
+        "compressed_T3_rank": 12,
+        "kramers_density_Tr_rho_T3": 0,
+        "nu_squared_rational": [
+          109,
+          400
+        ],
+        "pure_state_max_C": [
+          1,
+          2
+        ],
+        "q_minus1_count": 6,
+        "q_plus1_count": 6,
+        "total_degeneracy": 12
+      }
+    ],
+    "odd_count": 128,
+    "sample_pure_superposition_charges": [
+      "1",
+      "-7/25",
+      "-1/2"
+    ],
+    "total_shells_checked": 116
+  },
+  "S2_step5_mirror_wall": {
+    "q216_mirror_symmetries": {
+      "c_preserves_k27": true,
+      "c_well_defined_on_Q216": true,
+      "fix_C_count_on_Q216": 3,
+      "k27_normal_in_G": true,
+      "k27_order": 27,
+      "o243_size": 5832,
+      "p_fixes_FixC_pointwise": false,
+      "p_preserves_k27": true,
+      "p_well_defined_on_Q216": true,
+      "qP_on_FixC": [
+        0,
+        24,
+        13
+      ],
+      "sy1_row0": [
+        "28472200650718928466/11143813408942530379",
+        "-14782621462819365871/11143813408942530379",
+        "-13689579187899562595/11143813408942530379"
+      ],
+      "w6_schur_P_invariant": true,
+      "y1_P3_action_equals_transpose": true,
+      "y1_P_conj_equals_transpose": true
+    },
+    "re_tau_0_imaginary_axis_scan": [
+      {
+        "D": -3,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -3,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -4,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -4,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -7,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -7,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -8,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -8,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -11,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -11,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -12,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -12,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -15,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -15,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -19,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -19,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -20,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -20,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      },
+      {
+        "D": -24,
+        "even_series_min_neg_log10_im": 999,
+        "height": "sqrt3"
+      },
+      {
+        "D": -24,
+        "even_series_min_neg_log10_im": 999,
+        "height": "2sqrt3"
+      }
+    ]
+  },
+  "ast_hygiene": {
+    "bad_imports": 0,
+    "boolop_constants": 0,
+    "casts": 0,
+    "clean": true,
+    "complex_literals": 0,
+    "float_literals": 0,
+    "lambdas": 0
+  },
+  "card": "AGY-W4",
+  "firewall": "0 of 19"
+}

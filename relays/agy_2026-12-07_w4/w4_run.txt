@@ -1,0 +1,7 @@
+=== AGY-W4 SPECTRAL CHARGE & STEP 5 MIRROR PROBE (0 of 19) ===
+S1 (Q0008 + Q0183 + Q0205): odd_modes=128, distinct_twists=50, shells_checked=116
+  every_shell_nonzero_compressed_charge = True
+  every_shell_kramers_mixed_zero      = True
+  sample_pure_superposition_charges   = ['1', '-7/25', '-1/2']
+S2a (Re tau = 0 scan, 10 discriminants x 2 heights): min -log10 |Im(lattice_even)| = 999
+S2b (Q_216 = O_243 / K_27 mirror symmetry P: L <-> R): {'o243_size': 5832, 'k27_order': 27, 'k27_normal_in_G': True, 'p_preserves_k27': True, 'c_preserves_k27': True, 'p_well_defined_on_Q216': True, 'c_well_defined_on_Q216': True, 'fix_C_count_on_Q216': 3, 'p_fixes_FixC_pointwise': False, 'qP_on_FixC': [0, 24, 13], 'w6_schur_P_invariant': True, 'y1_P_conj_equals_transpose': True, 'y1_P3_action_equals_transpose': True, 'sy1_row0': ['28472200650718928466/11143813408942530379', '-14782621462819365871/11143813408942530379', '-13689579187899562595/11143813408942530379']}

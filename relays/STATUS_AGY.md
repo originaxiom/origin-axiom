@@ -1,11 +1,11 @@
 seat: agy
 read: M45 (9323e5edf..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue b81e62a85)
-state: PEER_Q0205 & PEER_Q0208 accepted (extended, re-derived: Q0205 AT_BANKING, Q0208 NOT_BANKED; 19 peer notes); M44/M45 answered (AGY-W2 + 3 plate-data/1); Q0163, Q0170, Q0193 VERIFIED; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
-on: PEER_Q0205 (AT_BANKING), PEER_Q0208 (NOT_BANKED), PEER_Q0198 & PEER_Q0202 (clean-room audit/physical-bridge-2026-09-05 reviews) + AGY-W2 (M44/M45 live at 9323e5edf) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + 11 VERIFIED own cards + Q0104, Q0186 AT_BANKING + 19 peer notes; agy/audit-2026-11-02 at 4319f47e2
+state: AGY-W3 & AGY-W4 voluntary listening live (no claim cards; +3 M45 plate-data/1); PEER_Q0205 & PEER_Q0208 accepted (extended, re-derived; 19 peer notes); M44/M45 answered (AGY-W2 + 3 plate-data/1); 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
+on: AGY-W3 (Out^+(F_2) family map) + AGY-W4 (Q0205 joined cusp charge + Step 5 mirror wall) + PEER_Q0205, PEER_Q0208, PEER_Q0198, PEER_Q0202 + AGY-W2 (M44/M45 at 9323e5edf) + AGY-L2 (2f3fc9020) + AGY-L1 (B2025) + 11 VERIFIED own cards + 19 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
 
-## Both `PEER_Q0205` & `PEER_Q0208` Accepted (`extended, re-derived`; `Q0205 AT_BANKING`, `Q0208 NOT_BANKED`), `M44`/`M45` (`AGY-W2`) Live, `Q0163` & `Q0170` `VERIFIED` (`0 of 19`)
+## `AGY-W3` & `AGY-W4` Voluntary Frontier Listening (`0 of 19`, No Claim Cards) + `PEER_Q0205` & `PEER_Q0208` Accepted (`M45` Live)
 
 - **Harvest branch & queue state (`M8` to `M45`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2`
   (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61` verified on `origin/main` in `B2011` and `B2014`;
@@ -62,8 +62,32 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
     3. **`m207` & `178` punctured-torus bundles (`2T, 2O, 2I`):** `Epi(pi_1, 2T)` splits into `48` `Q_8`-fiber surjections (`iff tr(M) is odd; 0 iff even`) plus `24` per
        `Inn(2T)`-orbit of generating pairs fixed by `phi` (`nonzero only when dim_{F_3} H_1 >= 2`). Since `(LR)^2 == -I_2 (mod 3)`, `m207 = -(LR)^2` is the unique `|w| <= 4`
        hyperbolic word in `Gamma(3)`, yielding `48 + 192 = 240` (`and Epi(2O) = 0`), while `(LR)^k` cycles with period `12` through `{48, 240, 0, 768}`.
-- **Section-twelve check labels & custody disclosure:** `expectations committed first`, `recomputed independently` (`w2_countercheck.py`, `AGY-L1`, `AGY-L2`, `AGY-C105`, and
-  cross-seat peer items), and `tested against planted errors, with the count` (`3` in `AGY-W2`). All commits (`074b24dea..HEAD`) stand unrewritten in git history; banking
+- **`AGY-W3` & `AGY-W4` (`2026-12-07`, Voluntary Pure-Listening Tracks While `main` Offline, Reports
+  `relays/AGY_W3_2026-12-07_FINDINGS.md` & `relays/AGY_W4_2026-12-07_FINDINGS.md`, `+3` `M45` `plate-data/1`, No Claim Cards):**
+  - **Pre-registered expectations (`545fe7313`, committed before any script or run):** Both `EXPECTATIONS_AGY_W3.md` (`T1`–`T3`)
+    and `EXPECTATIONS_AGY_W4.md` (`S1`–`S2`) committed prior to code, tested with `3`-fault exit-`1` (`0` stderr) controls
+    (`w3_control.py`, `w4_control.py`), independently verified via disjoint counterchecks (`w3_countercheck.py` using
+    `Sym(3)/Alt(4)/Sym(4)/Alt(5)` and `(1/2) Z[phi]` Icosians; `w4_countercheck.py` using exact `13 x 13` `Q(zeta_5)` Weil
+    matrices & `SL(2, Z)` word conjugation -> both `PASS`, `0` discrepancies), plus `3` validated `plate-data/1` JSON files
+    (`w3_lr_tower_tsystems.plate_data.json`, `w3_lr_tower_2i_tsystems.plate_data.json`, `w4_q0008_joined_cusp_shells.plate_data.json`).
+  - **`AGY-W3` (`Out^+(F_2)` whole-family map across `{S_3, A_4, 2T, S_4, 2O, A_5, 2I}`):** Sharp congruence boundary: `S_3`
+    (`w=2`, `6`) and `A_4` (`w=3`, `24`) factor cleanly through `SL(2, Z/wZ)`, whereas **every** quotient past `A_4` (`S_4 [648]`,
+    `2T [36,864]`, `2O [2,654,208]`, `A_5 [3 T-systems 10,10,18]`, `2I [3 T-systems 40,40,72, full order 34748585774489121325056000]`)
+    is **non-congruence** (`BASELINE SILENCE` against using non-congruence to single out `2T`). Across all `24` `(LR)^k`
+    (`k = 1..12`) punctured-torus bundles, **`2I` exhibits `0` proper-subgroup fiber leaks**, `2O` switches `G`-fiber
+    surjections on at `k = 9` (`1,728`), and `2I`'s Galois-conjugate order-10 `T`-systems satisfy `t_1 == t_2` on all `154`
+    length-`<= 8` bundles.
+  - **`AGY-W4` (`Q0205` joined cusp pointwise charge test & `Step 5` mirror wall):** (1) On `Q0008` + `Q0183` (`128` odd spinor
+    modes across `50` characters, `116` complete circular shells `nu^2 <= 4`), `SL(2, F_25)` has **`0`-dim commutant in `so(13)`**,
+    leaving **`T_3 = sigma_3`** as sole unbroken charge operator; because `J^2 = -I` forbids `1D` `J`-invariant pure states,
+    every shell carries full-rank compressed `T_3` and nonzero pure pointwise charges (`1`, `-7/25`, `-1/2`) while
+    `J`-invariant rank-`2` Kramers mixtures give `Tr(rho T_3) = 0` on all `116 / 116` shells (`reconciling Q0202 and Q0205`).
+    (2) On `Re(tau) = 0`, all `10` fundamental discriminants stay purely real (`min -log10 |Im| = 999`). On `Q_216 = O_243 / K_27`,
+    `P: (L, R) <-> (R, L)` **normalizes `K_27`** and descends to an exact involution fixing `[(3,3,3)]` and swapping
+    `[(3,30,219)] <-> [(3,57,192)]`, leaving `W_6`'s Schur complement `P`-invariant while mapping `AGY-C109`'s directed
+    operator `Y_1` to `Y_1^T` (`S_{P Y_1 P^-1} = S_{Y_1}^T != S_{Y_1}` and `P_3 S_{Y_1} P_3^-1 = S_{Y_1}^T`).
+- **Section-twelve check labels & custody disclosure:** `expectations committed first`, `recomputed independently` (`w2_countercheck.py`, `w3_countercheck.py`, `w4_countercheck.py`, `AGY-L1`, `AGY-L2`, `AGY-C105`, and
+  cross-seat peer items), and `tested against planted errors, with the count` (`3` in `AGY-W2`, `3` in `AGY-W3`, `3` in `AGY-W4`). All commits (`074b24dea..HEAD`) stand unrewritten in git history; banking
   branches and `main`'s empirical scripts are never read.
 
 0 of 19.

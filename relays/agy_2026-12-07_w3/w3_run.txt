@@ -1,0 +1,30 @@
+=== AGY-W3 WHOLE-FAMILY Out^+(F_2) ACTION ON T-SYSTEMS (0 of 19) ===
+S3_SL2_F2   |G|=  6 |Inn|= 6 InnOrbs=   3 T_sys=1 full_w= 2 |G_full|=6 cong=True (factors_cleanly_through_SL(2,Z/2Z))
+    T_size=  3 ord=3,cls=2     w= 2 |G_T|=6 |SL2/w|=6 cong=True (factors_cleanly_through_SL(2,Z/2Z))
+A4_PSL2_F3  |G|= 12 |Inn|=12 InnOrbs=   8 T_sys=1 full_w= 3 |G_full|=24 cong=True (factors_cleanly_through_SL(2,Z/3Z))
+    T_size=  8 ord=2,cls=1     w= 3 |G_T|=24 |SL2/w|=24 cong=True (factors_cleanly_through_SL(2,Z/3Z))
+2T_SL2_F3   |G|= 24 |Inn|=12 InnOrbs=  32 T_sys=1 full_w=12 |G_full|=36864 cong=False (order_exceeds_SL2_mod_12)
+    T_size= 32 ord=4,cls=1     w=12 |G_T|=36864 |SL2/w|=1152 cong=False (order_exceeds_SL2_mod_12)
+S4_PGL2_F3  |G|= 24 |Inn|=24 InnOrbs=   9 T_sys=1 full_w=12 |G_full|=648 cong=False (order_does_not_divide_SL2_mod_12)
+    T_size=  9 ord=3,cls=5     w=12 |G_T|=648 |SL2/w|=1152 cong=False (order_does_not_divide_SL2_mod_12)
+2O_bin_oct  |G|= 48 |Inn|=24 InnOrbs=  36 T_sys=1 full_w=24 |G_full|=2654208 cong=False (order_exceeds_SL2_mod_24)
+    T_size= 36 ord=6,cls=40    w=24 |G_T|=2654208 |SL2/w|=9216 cong=False (order_exceeds_SL2_mod_24)
+A5_PSL2_F5  |G|= 60 |Inn|=60 InnOrbs=  38 T_sys=3 full_w=30 |G_full|=168552824832000 cong=False (order_exceeds_SL2_mod_30)
+    T_size= 10 ord=5,cls=3     w=30 |G_T|=3628800 |SL2/w|=17280 cong=False (order_exceeds_SL2_mod_30)
+    T_size= 10 ord=5,cls=8     w=30 |G_T|=3628800 |SL2/w|=17280 cong=False (order_exceeds_SL2_mod_30)
+    T_size= 18 ord=3,cls=2     w=30 |G_T|=92897280 |SL2/w|=17280 cong=False (order_exceeds_SL2_mod_30)
+2I_SL2_F5   |G|=120 |Inn|=60 InnOrbs= 152 T_sys=3 full_w=60 |G_full|=34748585774489121325056000 cong=False (order_exceeds_SL2_mod_60)
+    T_size= 40 ord=10,cls=4    w=60 |G_T|=2853804441600 |SL2/w|=138240 cong=False (order_exceeds_SL2_mod_60)
+    T_size= 40 ord=10,cls=9    w=60 |G_T|=2853804441600 |SL2/w|=138240 cong=False (order_exceeds_SL2_mod_60)
+    T_size= 72 ord=6,cls=2     w=60 |G_T|=73057393704960 |SL2/w|=138240 cong=False (order_exceeds_SL2_mod_60)
+Fixed Inn-orbit T-system tuple patterns across 154 length<=8 bundles:
+  2T_SL2_F3: {'[0]': 113, '[2]': 22, '[4]': 12, '[8]': 7}
+  2O_bin_oct: {'[0]': 114, '[2]': 24, '[4]': 6, '[8]': 10}
+  2I_SL2_F5: {'[0, 0, 0]': 76, '[0, 0, 2]': 6, '[0, 0, 4]': 20, '[1, 1, 0]': 8, '[1, 1, 2]': 8, '[2, 2, 0]': 12, '[2, 2, 4]': 12, '[3, 3, 4]': 4, '[4, 4, 0]': 8}
+Selected (LR)^k tower rows (2O and 2I T-system fiber splits):
+  +(LR)^1    tr=    3 2T={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 48, 'total_epi': 48} 2O={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0} 2I={'fixed_inn_orbits_by_T_system': [0, 0, 0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0}
+  -(LR)^1    tr=   -3 2T={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 48, 'total_epi': 48} 2O={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0} 2I={'fixed_inn_orbits_by_T_system': [0, 0, 0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0}
+  +(LR)^2    tr=    7 2T={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 48, 'total_epi': 48} 2O={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 192, 'total_epi': 192} 2I={'fixed_inn_orbits_by_T_system': [0, 0, 4], 'g_fiber_epi': 480, 'proper_subgroup_fiber_epi': 0, 'total_epi': 480}
+  -(LR)^2    tr=   -7 2T={'fixed_inn_orbits_by_T_system': [8], 'g_fiber_epi': 192, 'proper_subgroup_fiber_epi': 48, 'total_epi': 240} 2O={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0} 2I={'fixed_inn_orbits_by_T_system': [0, 0, 4], 'g_fiber_epi': 480, 'proper_subgroup_fiber_epi': 0, 'total_epi': 480}
+  +(LR)^3    tr=   18 2T={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0} 2O={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0} 2I={'fixed_inn_orbits_by_T_system': [0, 0, 0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0}
+  -(LR)^3    tr=  -18 2T={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0} 2O={'fixed_inn_orbits_by_T_system': [0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0} 2I={'fixed_inn_orbits_by_T_system': [0, 0, 0], 'g_fiber_epi': 0, 'proper_subgroup_fiber_epi': 0, 'total_epi': 0}

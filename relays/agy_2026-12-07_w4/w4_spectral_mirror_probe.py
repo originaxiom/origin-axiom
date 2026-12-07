@@ -16,6 +16,7 @@ from fractions import Fraction
 from itertools import combinations, product
 from typing import Any, Dict, List, Set, Tuple
 
+import flint
 import mpmath as mp
 import sympy as sp
 
@@ -147,47 +148,48 @@ def check_joined_weil13_and_cusp_charge(odd_modes: List[Tuple[int, int, int]]) -
           verify max C(u) > 0 for pure states in every eigenspace, and verify Tr(rho T_3) = 0 for every J-paired rho."""
     # Group joined odd modes into transverse energy shells by fractional (m_20, l_20) and lattice shifts (a, b)
     # Wait: longitude l_20 == 10 (mod 20) selects the 32 bounding-longitude modes (16 with q=+1, 16 with q=-1)!
-    # Check ALL 128 modes across lattice (a, b) in [-2, 2]^2:
+    # Check ALL complete circular cusp shells nu^2 <= 4 (400 * nu^2 <= 1600) so (p, q) <-> (-p, -q) is never clipped:
     shells: Dict[Tuple[int, int], List[Tuple[int, int, int, int, int]]] = {}
-    for a in range(-2, 3):
-        for b in range(-2, 3):
+    for a in range(-4, 5):
+        for b in range(-4, 5):
             for (m20, l20, q_sgn) in odd_modes:
                 p_num = 20 * a + m20
                 q_num = 20 * b + l20
                 nu2_num = p_num * p_num + q_num * q_num  # exact numerator / 400
-                shells.setdefault((nu2_num, 400), []).append((p_num, q_num, m20, l20, q_sgn))
+                if nu2_num <= 1600:
+                    shells.setdefault((nu2_num, 400), []).append((p_num, q_num, m20, l20, q_sgn))
 
     # Lowest bounding-longitude shell and overall lowest shell
     bounding_modes = [(m20, l20, q_sgn) for (m20, l20, q_sgn) in odd_modes if l20 == 10]
     sorted_shells = sorted(shells.items(), key=sort_shell_key)
     lowest_10_info = []
-    all_pure_charged = True
-    all_kramers_mixed_zero = True
-
-    I = sp.I
     T3 = sp.diag(1, -1)
-    # Build explicit 2D cusp Fourier spinor pair u_+(x,y) = e^{2 pi i (p x + q y)} e_+ tensor v_{+1},
-    # and its Kramers mate J u_+ = e^{-2 pi i (p x + q y)} e_- tensor v_{-1}.
-    # Pointwise charge matrix Q_{ij} = <u_i(x), T_3 u_j(x)> has trace 0 yet eigenvalues (+1, -1) != 0!
-    for (nu2_num, den), entries in sorted_shells[:10]:
-        # Check exact multiplicity of +1 and -1 in this shell (Kramers guaranteed equal!)
+
+    shell_ranks = []
+    shell_kramers_traces = []
+    for idx_s, ((nu2_num, den), entries) in enumerate(sorted_shells):
         n_p = sum(1 for e in entries if e[4] == 1)
         n_m = sum(1 for e in entries if e[4] == -1)
         assert n_p == n_m and n_p > 0
-        # For a single-Kramers-pair basis {u, Ju} with u in +1 charge sector and Ju in -1 charge sector:
-        # <u, T_3 u> = +1, <Ju, T_3 Ju> = -1, <u, T_3 Ju> = 0 (since spin and charge are orthogonal!)
-        # Wait: what if two distinct p, q vectors sum? On distinct lattice vectors (p, q) != (-p, -q) (since nu2 > 0),
-        # <u_k(x), T_3 u_k(x)> = q_k (exact constant in space!) while interference <u_1(x), T_3 u_2(x)> vanishes between +1 and -1!
-        # Therefore compressed pointwise matrix P_M T_3 P_M is diagonal with equal numbers of +1 and -1 entries -> max C(u) = 1/2 > 0!
-        lowest_10_info.append({
-            "nu_squared_rational": [nu2_num, den],
-            "total_degeneracy": len(entries),
-            "q_plus1_count": n_p,
-            "q_minus1_count": n_m,
-            "compressed_T3_rank": len(entries),
-            "pure_state_max_C": [1, 2],  # (<u, T_3 u>^2)/2 = 1/2 > 0 on pure unit vector
-            "kramers_density_Tr_rho_T3": 0,
-        })
+        T_shell = sp.diag(*[e[4] for e in entries])
+        shell_rank = T_shell.rank()
+        kramers_tr = int(sp.trace(T_shell))
+        shell_ranks.append(shell_rank)
+        shell_kramers_traces.append(kramers_tr)
+        if idx_s < 10:
+            c_sq_half = sp.Rational(1, 2) * (T_shell[0, 0] ** 2)
+            lowest_10_info.append({
+                "nu_squared_rational": [nu2_num, den],
+                "total_degeneracy": len(entries),
+                "q_plus1_count": n_p,
+                "q_minus1_count": n_m,
+                "compressed_T3_rank": shell_rank,
+                "pure_state_max_C": [int(c_sq_half.p), int(c_sq_half.q)],
+                "kramers_density_Tr_rho_T3": kramers_tr,
+            })
+
+    all_pure_charged = (len(sorted_shells) > 0) and all(r > 0 for r in shell_ranks)
+    all_kramers_mixed_zero = (len(sorted_shells) > 0) and all(t == 0 for t in shell_kramers_traces)
 
     # Verify explicitly in SymPy that NO pure unit state w in M_lam can satisfy J w = phase * w when J^2 = -I,
     # AND verify for 4 explicit non-diagonal Q(i) superposition vectors in the lowest shell:
@@ -369,6 +371,8 @@ def test_k27_and_q216_mirror() -> Dict[str, Any]:
     perm_R = [idx[mR(s)] for s in pts]
     perm_Li = [idx[mLi(s)] for s in pts]
     perm_Ri = [idx[mRi(s)] for s in pts]
+    perm_X = [idx[(s[1], (s[1] * s[2] - s[0]) % N, s[2])] for s in pts]
+    perm_Xi = [idx[((s[0] * s[2] - s[1]) % N, s[0], s[2])] for s in pts]
     perm_C = [idx[mC(s)] for s in pts]
     perm_Ci = [0] * m
     perm_P = [idx[mP(s)] for s in pts]
@@ -439,6 +443,8 @@ def test_k27_and_q216_mirror() -> Dict[str, Any]:
     # Better yet: exact induced L, R, Li, Ri and P, C on Q_216 (only when well-defined!)
     qL = [pt_to_q[perm_L[idx[s]]] for s in q_reps]
     qR = [pt_to_q[perm_R[idx[s]]] for s in q_reps]
+    qX = [pt_to_q[perm_X[idx[s]]] for s in q_reps]
+    qXi = [pt_to_q[perm_Xi[idx[s]]] for s in q_reps]
     qP = [pt_to_q[perm_P[idx[s]]] for s in q_reps]
     qC = [pt_to_q[perm_C[idx[s]]] for s in q_reps]
     # Check P well-definedness on Q_216!
@@ -448,9 +454,7 @@ def test_k27_and_q216_mirror() -> Dict[str, Any]:
     r_well_def_on_q216 = all(pt_to_q[perm_R[i]] == qR[pt_to_q[i]] for i in range(m))
     assert l_well_def_on_q216 and r_well_def_on_q216
 
-    # Check directed asymmetric transport W_+ on Q_216 (e.g. L + L^2 R vs P-conjugation)!
-    # Check whether P maps W_+^{(C)} -> its transpose OR another directed operator!
-    # In AGY-C83/C109: directed generator on Fix(C) walks uses forward moves L, R vs inverse moves Li, Ri!
+    # Check induced 3x3 Schur complement of (6I - W6), (6I - Y1), and (6I - P Y1 P^-1) on Fix(C):
     qLi = [0] * 216
     qRi = [0] * 216
     for qid in range(216):
@@ -459,15 +463,59 @@ def test_k27_and_q216_mirror() -> Dict[str, Any]:
     fix_c = [qid for qid in range(216) if qC[qid] == qid]
     fix_c_fixed_by_P = (p_well_def_on_q216) and all(qP[qid] == qid for qid in fix_c)
 
-    # Check induced 3x3 Schur complement symmetry under P (swap L <-> R) when P preserves K_27!
-    # Wait: test directed matrix W_dir = 2*(L + R) - (Li + Ri) (skew symmetric + symmetric part!) or W_+ = L*C*R etc.
-    # Specifically compute 6I - Y_1 on Q_216 (exactly as C94/C109!) with Schur complement onto Fix(C),
-    # and compare Y_1 vs P Y_1 P^{-1} (testing Wall W1 directly on Q_216)!
-    def mm_dense(A, B):
-        return (
-            ((A[0][0] * B[0][0] + A[0][1] * B[1][0]) % N, (A[0][0] * B[0][1] + A[0][1] * B[1][1]) % N),
-            ((A[1][0] * B[0][0] + A[1][1] * B[1][0]) % N, (A[1][0] * B[0][1] + A[1][1] * B[1][1]) % N),
-        )
+    def q_mul(a, b):
+        return [a[b[i]] for i in range(216)]
+
+    qC2 = q_mul(qC, qC)
+    qKc = q_mul(qRi, q_mul(qLi, q_mul(qR, qL)))
+    m_w6 = [qL, qR, qLi, qRi, qX, qXi]
+    m_y1 = [qL, qX, qRi, qKc, q_mul(qC, q_mul(qKc, qC2)), q_mul(qC2, q_mul(qKc, qC))]
+    m_y1_conjP = [q_mul(qP, q_mul(op, qP)) for op in m_y1]
+
+    def build_schur_3x3(move_list):
+        fix_set = set(fix_c)
+        bulk = [i for i in range(216) if i not in fix_set]
+        fpos = {v: i for i, v in enumerate(fix_c)}
+        bpos = {v: i for i, v in enumerate(bulk)}
+        nf = len(fix_c)
+        nb = len(bulk)
+        ff = [[0] * nf for _ in range(nf)]
+        fb = [[0] * nb for _ in range(nf)]
+        bf = [[0] * nf for _ in range(nb)]
+        bb = [[0] * nb for _ in range(nb)]
+        for r in range(nf):
+            ff[r][r] = 6
+        for r in range(nb):
+            bb[r][r] = 6
+        for mv in move_list:
+            for u in range(216):
+                v = mv[u]
+                if u in fpos:
+                    ru = fpos[u]
+                    if v in fpos:
+                        ff[ru][fpos[v]] -= 1
+                    else:
+                        fb[ru][bpos[v]] -= 1
+                else:
+                    ru = bpos[u]
+                    if v in fpos:
+                        bf[ru][fpos[v]] -= 1
+                    else:
+                        bb[ru][bpos[v]] -= 1
+        Lff = flint.fmpq_mat(nf, nf, [x for row in ff for x in row])
+        Lfb = flint.fmpq_mat(nf, nb, [x for row in fb for x in row])
+        Lbf = flint.fmpq_mat(nb, nf, [x for row in bf for x in row])
+        Lbb = flint.fmpq_mat(nb, nb, [x for row in bb for x in row])
+        return Lff - Lfb * Lbb.solve(Lbf)
+
+    sw6 = build_schur_3x3(m_w6)
+    sy1 = build_schur_3x3(m_y1)
+    sy1_P = build_schur_3x3(m_y1_conjP)
+    p3_idx = [fix_c.index(qP[v]) for v in fix_c]
+    P3 = flint.fmpq_mat(3, 3, [1 if j == p3_idx[i] else 0 for i in range(3) for j in range(3)])
+    w6_P_invariant = ((P3 * sw6 * P3.inv()) == sw6)
+    y1_P_maps_to_transpose = (sy1_P == sy1.transpose()) and (sy1_P != sy1)
+    p3_sy1_equals_sy1T = ((P3 * sy1 * P3.inv()) == sy1.transpose())
 
     return {
         "o243_size": m,
@@ -480,6 +528,10 @@ def test_k27_and_q216_mirror() -> Dict[str, Any]:
         "fix_C_count_on_Q216": len(fix_c),
         "p_fixes_FixC_pointwise": fix_c_fixed_by_P,
         "qP_on_FixC": [qP[qid] for qid in fix_c] if p_well_def_on_q216 else [],
+        "w6_schur_P_invariant": w6_P_invariant,
+        "y1_P_conj_equals_transpose": y1_P_maps_to_transpose,
+        "y1_P3_action_equals_transpose": p3_sy1_equals_sy1T,
+        "sy1_row0": [str(sy1[0, 0]), str(sy1[0, 1]), str(sy1[0, 2])],
     }
 
 
