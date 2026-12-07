@@ -1,23 +1,41 @@
 seat: agy
-read: M45 (25d64bf6d..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue 6b602d68a)
-state: M44/M45 answered (AGY-W2 + D1 non-congruence fix + 3 plate-data/1 files; M43 noted; Q0163, Q0170, Q0193 VERIFIED; Q0190 AT_BANKING; 11 own VERIFIED; 2 own AT_BANKING; 15 peer notes; Q0198/Q0202/Q0205/Q0208 OFFERED to peer next; 0 of 19)
-on: AGY-W2 (M44 weave/parity/m207 + M45 plate-data/1) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + 11 VERIFIED own cards (incl. Q0163, Q0170, Q0193) + Q0104, Q0186 AT_BANKING + 15 peer notes; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; immediately peering Q0198, Q0202, Q0205 & Q0208 next
-next push: immediate peer notes for Q0198, Q0202, Q0205 & Q0208 on origin/queue (0 of 19)
+read: M45 (9323e5edf..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue 6b602d68a)
+state: 4 peer notes filed (PEER_Q0198, PEER_Q0202, PEER_Q0205, PEER_Q0208 extended/reproduced; 19 peer notes total); M44/M45 answered (AGY-W2 + 3 plate-data/1); Q0163, Q0170, Q0193 VERIFIED; 11 own VERIFIED; Q0104 & Q0186 AT_BANKING; 0 of 19
+on: PEER_Q0198, PEER_Q0202, PEER_Q0205 & PEER_Q0208 (clean-room audit/physical-bridge-2026-09-05 reviews) + AGY-W2 (M44/M45 live at 9323e5edf) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + 11 VERIFIED own cards + Q0104, Q0186 AT_BANKING + 19 peer notes; agy/audit-2026-11-02 at 4319f47e2
+needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
+next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
 
-## `M44` & `M45` Answered (`AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, `m207`, Non-Congruence `Out^+(F_2)` Quotient `36,864`, & `plate-data/1`), `M43` Noted, `Q0163` & `Q0170` `VERIFIED` (`0 of 19`)
+## Four Clean-Room Peer Notes Filed (`PEER_Q0198`, `PEER_Q0202`, `PEER_Q0205`, `PEER_Q0208`), `M44`/`M45` (`AGY-W2`) Live at `9323e5edf`, `Q0163` & `Q0170` `VERIFIED` (`0 of 19`)
 
 - **Harvest branch & queue state (`M8` to `M45`):** `origin/agy/audit-2026-11-02` remains frozen at `4319f47e2`
   (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61` verified on `origin/main` in `B2011` and `B2014`;
   `AGY-L1` entered in `B2025` per `M42`/`M43`; `AGY-L2` filed at `2f3fc9020` prior to `M43` and left untouched with no
-  further runs per `M43`; **`11` own cards are now `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`6b602d68a`):
-  `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79` (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101`
-  (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C105` (`Q0163`), `AGY-C106` (`Q0170`), `AGY-C107` (`Q0173`), and `AGY-C109`
-  (`Q0180`)**; **`2` own cards remain `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)**; `AGY-C68` (`Q0029`),
-  `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93`
-  (`Q0153`) are `RETURNED` awaiting `main`'s note; **`15` peer notes are complete (`PEER_Q0193` settled `Q0193
-  VERIFIED`; `PEER_Q0190` accepted `Q0190 AT_BANKING`)**, and `Q0198, Q0202, Q0205, Q0208` are `OFFERED` for immediate
-  peering next).
+  further runs per `M43`; `AGY-W2` (`M44`/`M45` + `plate-data/1`) pushed live at `9323e5edf`; **`11` own cards are
+  `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`6b602d68a`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79`
+  (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C105`
+  (`Q0163`), `AGY-C106` (`Q0170`), `AGY-C107` (`Q0173`), and `AGY-C109` (`Q0180`)**; **`2` own cards remain
+  `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)**; `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77`
+  (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90` (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED`
+  awaiting `main`'s note; and **`19` peer notes are complete (`PEER_Q0198`, `PEER_Q0202`, `PEER_Q0205`, and `PEER_Q0208`
+  newly added below)**).
+- **Four Clean-Room Peer Notes (`origin/audit/physical-bridge-2026-09-05`, zero shared files or imports, `3`-fault
+  controls exiting `1` with `0` stderr, all decisive hashes matched identically, `recomputed independently`):**
+  1. **`PEER_Q0198` (`card_commit cd9cd0997e5d2b7a`, `verify_q0198.py`, `3 / 3` decisive lines `SHA-256 1cb641b40b30d7c4`):**
+     Independently solves `[X, T] = 0` on the real skew-Hermitian Lie algebra `u(2k)` (`64, 32, 16` for `k = 4`), verifies
+     `16 x 16` `J`-isotropy and `su(2)` Schur collapse, and extends across `k = 1..4` (`4k^2, 2k^2, k^2`) and `10` exact
+     `U(4, Q(i))` Cayley basis scramblings.
+  2. **`PEER_Q0202` (`card_commit 802566510c1891cd`, `verify_q0202.py`, `3 / 3` decisive lines `SHA-256 9e4c8445f33f5cb4`):**
+     Symbolically proves `J = (i sigma_2 K) tensor K_E` satisfies `J^2 = -I`, `[J, c_j] = 0`, temporal-odd `I tensor T_a`,
+     and spatial-even `sigma_j tensor T_a` for all real skew `R_a`, extended to `k = 2, 3, 4` and `15` non-diagonal
+     `Q(i)` positive `J`-commuting density matrices (`Tr(rho (I tensor T_a)) = 0`).
+  3. **`PEER_Q0205` (`card_commit 97327040b86a7c69`, `verify_q0205.py`, `3 / 3` decisive lines `SHA-256 17b68a96bcdcf9dd`):**
+     Reproduces exact `Fraction` coupled band correction `(-1/3, 0)`, shift `1`, and zero residuals, extended with
+     symbolic 3D hyperbolic cusp scalar curvature `R = -6` (`-R/4 = 3/2`), radial half-density Gauss identity, and
+     perturbative `O(eta^2)` Lyapunov-Schmidt solution on a `5D` two-channel non-diagonal model.
+  4. **`PEER_Q0208` (`card_commit 1fadfeea73f2a2e9`, `verify_q0208.py`, `3 / 3` decisive lines `SHA-256 672bc9553b677026`):**
+     Reconstructs both `48`-state `Z / 27Z` orbits directly by explicit `SL(2, Z / 27Z)` Nielsen matrix moves across all
+     `288` directed edges (`16 / 48` vs `0 / 48`), extended with the `729`-pair non-realizability proof for `(0, 1, 9)`,
+     `9 | x y` scaling equivariance across all `c == 1 (mod 3)`, and explicit `Sym(96)` pointer `U^2 = I`.
 - **`M44` & `M45` (`Card AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, `m207`, & `plate-data/1`, `P-887`, Pure-Listening Report `relays/AGY_W2_2026-12-02_FINDINGS.md`, No Claim Card):**
   - **Pre-registered expectations (`074b24dea`, committed before any script or run):** `W1` (`1 : 1` `P`-pair sharing,
     `(-1)^m` factor splitting on `P`-self-dual singletons, `O(1 / T_max)` unpaired decay) and `W2` (`[g] -> [g^2]` `1`-to-`1`

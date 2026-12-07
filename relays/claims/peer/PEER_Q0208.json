@@ -1,0 +1,25 @@
+{
+  "card": "Q0208",
+  "card_commit": "1fadfeea73f2a2e9bb5937e4701b72883b6e7fee",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [
+    1,
+    2,
+    3
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0208/verify_q0208.py",
+    "sha256": "f46459afca3b67ef",
+    "depends": [
+      "the standard library"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0208/verify_q0208.py",
+    "control": "python3 relays/claims/peer/peer_q0208/control_q0208.py"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "672bc9553b677026"
+  },
+  "note": "Clean-room stdlib re-derivation of Q0208 (3-fault control exits 1, 0 stderr; matches all 3 decisive lines SHA-256 672bc9553b677026): rebuilds both 48-state orbits via direct SL(2, Z/27Z) Nielsen matrix moves matching all 288 trace edges and evaluates m D(s) = D(s) by matrix squaring (16/48 vs 0/48). Extensions: 729-pair proof (0,1,9) fails mod 9 sums of squares, 9 | xy equivariance for all c == 1 mod 3, and Sym(96) pointer U^2 = I. 0 of 19."
+}
