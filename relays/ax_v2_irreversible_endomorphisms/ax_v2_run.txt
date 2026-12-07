@@ -1,0 +1,31 @@
+[1/4] Symbolic Z[x,y,z] cocycle, (0,0,0)/(2,2,2), and 81 compositions ...
+      81 compositions done: noncommuting=60, cocycle=True, f000=True
+[2/4] Dual 28^3 and 36^3 SU(2) Haar matrix pushforwards t = 0..14 ...
+      Haar max grid diff = 1.470e+00
+      invertible_L    : E[k] at t=0,1,2,4,8,14 -> [0.5, 0.5, 0.5, 0.5, 0.5, 0.5]
+      pow_2_1         : E[k] at t=0,1,2,4,8,14 -> [0.5, 1.0, 1.0, 0.9999977958, 0.6664542339, 0.778670108]
+      pow_3_1         : E[k] at t=0,1,2,4,8,14 -> [0.5, 1.0, 1.0, 1.1264991503, 1.0429530253, 1.2550382132]
+      pow_2_2         : E[k] at t=0,1,2,4,8,14 -> [0.5, 1.3333333333, 1.3333333333, 1.3333303944, 0.8144371265, 1.0055688633]
+      pow_3_3         : E[k] at t=0,1,2,4,8,14 -> [0.5, 1.3333333333, 1.3333333333, 1.4913308438, 1.3893740588, 1.6300212908]
+      period_doubling : E[k] at t=0,1,2,4,8,14 -> [0.5, 1.0, 1.3333333333, 1.5428571429, 1.6149553244, 1.7276082911]
+      skew_ab_b2      : E[k] at t=0,1,2,4,8,14 -> [0.5, 1.0, 1.0, 0.9999977958, 0.6664542339, 0.778670108]
+      thue_morse      : E[k] at t=0,1,2,4,8,14 -> [0.5, 0.3333333333, 0.8333333333, 1.3681096681, 1.6273312152, 1.7030053048]
+      sym_21_12       : E[k] at t=0,1,2,4,8,14 -> [0.5, 0.1666666667, -0.0666666667, -0.215057501, -0.2609372878, -0.2567279113]
+      mix pd_o_sym  : E[k] at t=0,1,2,5,10 -> [0.5, 0.9166666667, 0.8228105241, 0.949046463, 0.9545310791]
+      mix sym_o_pd  : E[k] at t=0,1,2,5,10 -> [0.5, 0.6666666667, 0.791053391, 0.7593582778, 0.7619141052]
+      mix tm_o_sym  : E[k] at t=0,1,2,5,10 -> [0.5, 0.0666666667, 1.0113099397, 1.6322987234, 1.6703975695]
+      mix sym_o_tm  : E[k] at t=0,1,2,5,10 -> [0.5, -0.1666666667, 0.5051564761, 1.508889549, 1.59650709]
+      mix p21_o_sym : E[k] at t=0,1,2,5,10 -> [0.5, 0.9166666667, 1.1329365079, 1.4306192654, 1.4297321683]
+      mix sym_o_p21 : E[k] at t=0,1,2,5,10 -> [0.5, 0.6666666667, 0.8, 1.1298716792, 1.1755947768]
+[3/4] Functional digraphs over F_p^3 (p in {2, 3, 5, 7, 11}) ...
+      F_2 ^3 recurrent frac: invertible_L:1.000, pow_2_1:0.750, pow_3_1:0.500, pow_2_2:0.625, pow_3_3:0.250, period_doubling:0.625, skew_ab_b2:0.750, thue_morse:0.250, sym_21_12:0.625
+      F_3 ^3 recurrent frac: invertible_L:1.000, pow_2_1:0.333, pow_3_1:0.556, pow_2_2:0.111, pow_3_3:0.407, period_doubling:0.185, skew_ab_b2:0.333, thue_morse:0.074, sym_21_12:0.556
+      F_5 ^3 recurrent frac: invertible_L:1.000, pow_2_1:0.400, pow_3_1:0.600, pow_2_2:0.160, pow_3_3:0.360, period_doubling:0.152, skew_ab_b2:0.400, thue_morse:0.048, sym_21_12:0.296
+      F_7 ^3 recurrent frac: invertible_L:1.000, pow_2_1:0.286, pow_3_1:0.714, pow_2_2:0.082, pow_3_3:0.510, period_doubling:0.108, skew_ab_b2:0.286, thue_morse:0.020, sym_21_12:0.289
+      F_11^3 recurrent frac: invertible_L:1.000, pow_2_1:0.364, pow_3_1:0.636, pow_2_2:0.132, pow_3_3:0.405, period_doubling:0.091, skew_ab_b2:0.364, thue_morse:0.014, sym_21_12:0.204
+[4/4] 3-tower (3Z/3^k Z)^3 and Markoff orbit O_{3^k}(3,3,3) ...
+      sym_21_12 on O_27: stay=0/72, D_hist={'0': 72}, cyc=None
+      sym_21_12 on O_81: stay=0/648, D_hist={'27': 324, '54': 324}, cyc=None
+      sym_21_12 on O_243: stay=0/5832, D_hist={'27': 2916, '135': 2916}, cyc=None
+
+DONE in 163.1s -> relays/ax_v2_irreversible_endomorphisms/ax_v2_results.json

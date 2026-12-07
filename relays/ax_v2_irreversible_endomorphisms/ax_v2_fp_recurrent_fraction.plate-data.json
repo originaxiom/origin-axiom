@@ -1,0 +1,167 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "prime p"
+  },
+  "y": {
+    "label": "recurrent fraction |Img_inf(F_p^3)| / p^3"
+  },
+  "series": [
+    {
+      "name": "L (invertible)",
+      "points": [
+        [
+          2,
+          1.0
+        ],
+        [
+          3,
+          1.0
+        ],
+        [
+          5,
+          1.0
+        ],
+        [
+          7,
+          1.0
+        ],
+        [
+          11,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "pow_2_1",
+      "points": [
+        [
+          2,
+          0.75
+        ],
+        [
+          3,
+          0.33333333
+        ],
+        [
+          5,
+          0.4
+        ],
+        [
+          7,
+          0.28571429
+        ],
+        [
+          11,
+          0.36363636
+        ]
+      ]
+    },
+    {
+      "name": "pow_3_1",
+      "points": [
+        [
+          2,
+          0.5
+        ],
+        [
+          3,
+          0.55555556
+        ],
+        [
+          5,
+          0.6
+        ],
+        [
+          7,
+          0.71428571
+        ],
+        [
+          11,
+          0.63636364
+        ]
+      ]
+    },
+    {
+      "name": "period_doubling",
+      "points": [
+        [
+          2,
+          0.625
+        ],
+        [
+          3,
+          0.18518519
+        ],
+        [
+          5,
+          0.152
+        ],
+        [
+          7,
+          0.10787172
+        ],
+        [
+          11,
+          0.09090909
+        ]
+      ]
+    },
+    {
+      "name": "thue_morse",
+      "points": [
+        [
+          2,
+          0.25
+        ],
+        [
+          3,
+          0.07407407
+        ],
+        [
+          5,
+          0.048
+        ],
+        [
+          7,
+          0.02040816
+        ],
+        [
+          11,
+          0.01352367
+        ]
+      ]
+    },
+    {
+      "name": "sym_21_12",
+      "points": [
+        [
+          2,
+          0.625
+        ],
+        [
+          3,
+          0.55555556
+        ],
+        [
+          5,
+          0.296
+        ],
+        [
+          7,
+          0.28862974
+        ],
+        [
+          11,
+          0.20360631
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/ax_v2_irreversible_endomorphisms/ax_v2_irreversible_endomorphisms.py",
+    "report": "relays/ax_v2_irreversible_endomorphisms/FINDINGS_AX_V2.md"
+  },
+  "note": "Recurrent core fraction of F_p^3 across primes p in {2, 3, 5, 7, 11}."
+}
