@@ -1,0 +1,54 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "hyperbolic volume Vol(M)"
+  },
+  "y": {
+    "label": "Alexander Mahler measure M(Delta_M) on H_1 = Z manifolds"
+  },
+  "series": [
+    {
+      "name": "volume vs Mahler measure (indexed comparator roots)",
+      "points": [
+        [
+          2.02988321,
+          2.61803399
+        ],
+        [
+          2.82812209,
+          2.0
+        ],
+        [
+          2.82812209,
+          1.17628082
+        ],
+        [
+          4.765709,
+          1.44725882
+        ],
+        [
+          4.27416815,
+          1.32920287
+        ],
+        [
+          4.17914517,
+          1.30648454
+        ],
+        [
+          4.99558338,
+          1.37035336
+        ],
+        [
+          5.46892046,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_step4_comparator/a2_step4_comparator.py",
+    "report": "relays/a2_step4_comparator/REPORT_STEP4_COMPARATOR.md"
+  },
+  "note": "Intrinsic hyperbolic volume vs Alexander Mahler measure across the Step 4 H_1=Z comparator family (m004, m015, m016, s447, m266, s136, s560, s850)."
+}

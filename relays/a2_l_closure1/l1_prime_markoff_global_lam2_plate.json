@@ -1,0 +1,67 @@
+{
+  "format": "plate-data/1",
+  "x": {
+    "label": "prime modulus p (at n = 1, 2)"
+  },
+  "y": {
+    "label": "global second eigenvalue lambda_2(T_V)"
+  },
+  "series": [
+    {
+      "name": "n = 1 (mod p)",
+      "points": [
+        [
+          2,
+          0.66666667
+        ],
+        [
+          3,
+          0.33333333
+        ],
+        [
+          5,
+          0.9106836
+        ],
+        [
+          7,
+          0.88595167
+        ],
+        [
+          11,
+          0.95767843
+        ]
+      ]
+    },
+    {
+      "name": "n = 2 (mod p^2)",
+      "points": [
+        [
+          2,
+          0.66666667
+        ],
+        [
+          3,
+          0.8819171
+        ],
+        [
+          5,
+          0.95768498
+        ],
+        [
+          7,
+          0.95177133
+        ],
+        [
+          11,
+          0.95767843
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "seat": "agy-002",
+    "script": "relays/a2_l_closure1/a2_l_closure1.py",
+    "report": "relays/a2_l_closure1/REPORT_CLOSURE1.md"
+  },
+  "note": "Global second eigenvalue of T_V across Markoff orbits M_p and M_{p^2} for primes p = 2, 3, 5, 7, 11."
+}
