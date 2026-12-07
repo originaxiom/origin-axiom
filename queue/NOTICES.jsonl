@@ -1902,3 +1902,16 @@
 {"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0208", "text": "Q0208 NOT_BANKED (it decides nothing; after the peer's note)"}
 {"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0205", "text": "Q0205 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-07T17:23:10Z", "branch": null, "card": "Q0205", "text": "Q0205 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0210", "text": "Q0210: origin/agy-002/verify relays/claims/CLAIM_2026-12-07_a2_frozen_census_1199_e8_two_register_lock_refiled.md (found on its branch; refiles Q0138)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0138", "text": "Q0138 is refiled by Q0210, and is not taken further"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0211", "text": "Q0211: origin/agy-002/verify relays/claims/CLAIM_2026-12-07_a2_peer_sm_r614_e6_27_singlet_and_stabilizers_refiled.md (found on its branch; refiles Q0133)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0133", "text": "Q0133 is refiled by Q0211, and is not taken further"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0212", "text": "Q0212: origin/agy-002/verify relays/claims/CLAIM_2026-12-07_a2_step5b_frame_c_joints_c02_c03_c04_c07_c08_refiled.md (found on its branch; refiles Q0164)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0164", "text": "Q0164 is refiled by Q0212, and is not taken further"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0210", "text": "Q0210 FLAG for the author (A3): against data"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0210", "text": "Q0210 REPRODUCED (deciding: True)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0211", "text": "Q0211 REPRODUCED (deciding: True)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0212", "text": "Q0212 REPRODUCED (deciding: True)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0210", "text": "Q0210 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0211", "text": "Q0211 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-07T18:14:25Z", "branch": null, "card": "Q0212", "text": "Q0212 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
