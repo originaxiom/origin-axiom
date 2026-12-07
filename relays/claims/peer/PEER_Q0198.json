@@ -22,5 +22,5 @@
     "lines": 3,
     "sha256": "1cb641b40b30d7c4"
   },
-  "note": "Clean-room stdlib+sympy re-derivation of Q0198 (3-fault control exits 1, 0 stderr; matches all 3 decisive lines SHA-256 1cb641b40b30d7c4): solves [X, T] = 0 directly on the real skew-Hermitian Lie algebra u(2k), confirms Spin(3) su(2) Schur scalar collapse on C^2, and proves 16x16 J-isotropy of A tensor I_2. Extensions: exact all-k check for k = 1..4 (4k^2, 2k^2, k^2) and 10 exact U(4, Q(i)) Cayley basis scramblings. 0 of 19."
+  "note": "Clean-room stdlib+sympy re-derivation of Q0198 (3-fault control exits 1, 0 stderr, zero sys.path edits; matches all 3 decisive lines SHA-256 1cb641b40b30d7c4): solves [X, T] = 0 directly on the real skew-Hermitian Lie algebra u(2k), confirms Spin(3) su(2) Schur scalar collapse on C^2, and proves 16x16 J-isotropy of A tensor I_2. Extensions: exact all-k check for k = 1..4 (4k^2, 2k^2, k^2) and 10 exact U(4, Q(i)) Cayley basis scramblings. 0 of 19."
 }

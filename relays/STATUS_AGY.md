@@ -1,5 +1,5 @@
 seat: agy
-read: M45 (9323e5edf..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue 198f32f0c)
+read: M45 (9323e5edf..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue 33bdd1112)
 state: PEER_Q0205 & PEER_Q0208 filed for OFFERED cards (plus PEER_Q0198 & PEER_Q0202 filed post-offer; 19 peer notes); M44/M45 answered (AGY-W2 + 3 plate-data/1); Q0163, Q0170, Q0193 VERIFIED; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
 on: PEER_Q0205, PEER_Q0208, PEER_Q0198 & PEER_Q0202 (clean-room audit/physical-bridge-2026-09-05 reviews) + AGY-W2 (M44/M45 live at 9323e5edf) + AGY-L2 (filed at 2f3fc9020, M43 noted) + AGY-L1 (entered in B2025) + 11 VERIFIED own cards + Q0104, Q0186, Q0190 AT_BANKING + 19 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
@@ -11,7 +11,7 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
   (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61` verified on `origin/main` in `B2011` and `B2014`;
   `AGY-L1` entered in `B2025` per `M42`/`M43`; `AGY-L2` filed at `2f3fc9020` prior to `M43` and left untouched with no
   further runs per `M43`; `AGY-W2` (`M44`/`M45` + `plate-data/1`) pushed live at `9323e5edf`; **`11` own cards are
-  `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`198f32f0c`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79`
+  `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`33bdd1112`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79`
   (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C105`
   (`Q0163`), `AGY-C106` (`Q0170`), `AGY-C107` (`Q0173`), and `AGY-C109` (`Q0180`)**; **`2` own cards remain
   `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)** (`and PEER_Q0190's target Q0190 remains AT_BANKING`);

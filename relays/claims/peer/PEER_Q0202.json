@@ -22,5 +22,5 @@
     "lines": 3,
     "sha256": "9e4c8445f33f5cb4"
   },
-  "note": "Clean-room stdlib+sympy re-derivation of Q0202 (3-fault control exits 1, 0 stderr; matches all 3 decisive lines SHA-256 9e4c8445f33f5cb4): verifies J = (i sigma_2 K) tensor K_E satisfies J^2 = -I, [J, c_j] = 0, temporal-odd I tensor T_a, and spatial-even sigma_j tensor T_a across all real skew R_a. Extensions: symbolic k = 2,3,4 verification plus 15 general non-diagonal Q(i) J-commuting positive density matrices proving Tr(rho (I tensor T_a)) = 0. 0 of 19."
+  "note": "Clean-room stdlib+sympy re-derivation of Q0202 (3-fault control exits 1, 0 stderr, zero sys.path edits; matches all 3 decisive lines SHA-256 9e4c8445f33f5cb4): verifies J = (i sigma_2 K) tensor K_E satisfies J^2 = -I, [J, c_j] = 0, temporal-odd I tensor T_a, and spatial-even sigma_j tensor T_a across all real skew R_a. Extensions: symbolic k = 2,3,4 verification plus 15 general non-diagonal Q(i) J-commuting positive density matrices proving Tr(rho (I tensor T_a)) = 0. 0 of 19."
 }
