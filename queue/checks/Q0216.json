@@ -1,0 +1,103 @@
+{
+ "terms": {
+  "codes": [
+   "P-887",
+   "S01"
+  ],
+  "words": [
+   "freedom",
+   "geometric",
+   "globally",
+   "invariant",
+   "joined",
+   "peripheral-equal"
+  ],
+  "words_left_out": [
+   "principal-series",
+   "sectors",
+   "separated",
+   "symmetric-form"
+  ]
+ },
+ "producer_sweep": "Q0008 and Q0019 established the 13 + 3 two-register peripheral spinor kernel collapse, and Q0198-Q0207 analyzed Dirac domains and electrostatic Gauss charge constraints on m004; git grep across origin/main and origin/queue returned 0 cards proving the 15 vs 7 invariant symmetric kinetic bilinear-form dimensions, the Lambda^2 W_13 = P_2 (+) P_6 (+) P_10 decomposition, or the shortest hyperbolic relative-character witness 4 cosh(L) = 7 + sqrt(21)",
+ "topic": {
+  "regex": "P\\-887|S01|freedom|geometric|globally|invariant|joined|peripheral\\-equal",
+  "verdict": "VERDICT topic-sweep /P\\-887|S01|freedom|geometric|globally|invariant|joined|peripheral\\-equal/: 367 of 1769 arcs on main match (NEGATIVE 86, OPEN 29, PROVED 251, RETRACTED 1); 129 register rows match (DECLINED 4, DONE 71, LEAD 1, QUEUED 53)",
+  "matches": [
+   "B1028",
+   "B1724",
+   "B1839",
+   "B1868",
+   "B1881",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1952",
+   "B1965",
+   "B1967",
+   "B869",
+   "B884",
+   "B949",
+   "B952",
+   "B953",
+   "B954",
+   "B955",
+   "B96",
+   "B962",
+   "B963",
+   "B969",
+   "B975",
+   "B977",
+   "B978",
+   "B979",
+   "B98",
+   "B980",
+   "B983",
+   "B987",
+   "B99",
+   "B990",
+   "B993",
+   "B994",
+   "B995",
+   "P-720",
+   "P-775",
+   "P-776",
+   "P-781",
+   "P-789",
+   "P-793",
+   "P-804",
+   "P-808",
+   "P-811",
+   "P-820",
+   "P-822",
+   "P-828",
+   "P-844",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-854",
+   "P-866",
+   "P-873",
+   "P-875",
+   "P-879"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "The W0 construction ATTEMPT (owner: 'can we specialize ourselves and do the missing archimedean W'; WF W0-construct, 7 agents). SEAL = PARTIAL: no W0 constructed, but all three routes CONVERGE on ONE ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}

@@ -1,0 +1,138 @@
+{
+ "terms": {
+  "codes": [
+   "P-882",
+   "P-887"
+  ],
+  "words": [
+   "bisimulation",
+   "exact",
+   "infinite",
+   "markov",
+   "necklace-weave",
+   "non-lumpability"
+  ],
+  "words_left_out": [
+   "primitive",
+   "quotient",
+   "readout",
+   "trace",
+   "transience"
+  ]
+ },
+ "producer_sweep": "HEARD_LEDGER H34-H36 (from AX-W1, M77) tabulated finite word-length cutoffs W = 6..18, and AGY-W2 analyzed PGL(2, Z) det = -1 reciprocity break at T = 146; git grep across origin/main and origin/queue returned 0 cards proving infinite-graph transience of AX-W1, the trace = 6 non-lumpability witness (1/3 vs 1/4), or the [80, 245, 755] bisimulation quotient theorem",
+ "topic": {
+  "regex": "P\\-882|P\\-887|bisimulation|exact|infinite|markov|necklace\\-weave|non\\-lumpability",
+  "verdict": "VERDICT topic-sweep /P\\-882|P\\-887|bisimulation|exact|infinite|markov|necklace\\-weave|non\\-lumpability/: 828 of 1769 arcs on main match (NEGATIVE 117, OPEN 57, PROVED 650, RETRACTED 4); 221 register rows match (DECLINED 4, DONE 142, QUEUED 75)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1641",
+   "B1724",
+   "B1822",
+   "B1823",
+   "B1825",
+   "B1868",
+   "B1881",
+   "B1895",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1952",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1999",
+   "B3",
+   "B500",
+   "B869",
+   "B884",
+   "B949",
+   "B978",
+   "B979",
+   "B980",
+   "B981",
+   "B983",
+   "B984",
+   "B985",
+   "B986",
+   "B987",
+   "B988",
+   "B989",
+   "B990",
+   "B991",
+   "B992",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "B998",
+   "P-316",
+   "P-720",
+   "P-776",
+   "P-802",
+   "P-818",
+   "P-819",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-850",
+   "P-852",
+   "P-853",
+   "P-858",
+   "P-860",
+   "P-861",
+   "P-864",
+   "P-865",
+   "P-866",
+   "P-873",
+   "P-874",
+   "P-879",
+   "P-882",
+   "P-884"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE ORIENTATION CLASS HAS A DYNAMICS AND IT MOVES IN EXACTLY ONE STRATUM -- joining two things the repo already held and which had never met: B1248's det X = 2 - kappa in K*/(K*)^2 (so the orientation",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 5.1,
+  "output_sha256": "5553f7db60bc07a7",
+  "decisive": {
+   "lines": 3,
+   "sha256": "5553f7db60bc07a7"
+  },
+  "control_exit": 1
+ }
+}

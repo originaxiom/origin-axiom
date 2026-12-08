@@ -1,0 +1,138 @@
+{
+ "terms": {
+  "codes": [
+   "A04",
+   "B1974",
+   "C04",
+   "I-37",
+   "P-847",
+   "S01"
+  ],
+  "words": [
+   "closed-form",
+   "covariance",
+   "cusp-growth",
+   "dimension",
+   "exact",
+   "formula"
+  ],
+  "words_left_out": [
+   "lambda",
+   "modular",
+   "proof",
+   "reality"
+  ]
+ },
+ "producer_sweep": "frontier/B1974_the_frames_higgs_triplet_is_the_only_one_of_its_kind/FINDINGS.md explicitly records both \"'A looser P3 gives a larger space' is not computed\" and \"H3 is numerical at six points. An exact proof from H1 and the theta and eta transformations is not written\"; git grep across origin/main and origin/queue returned 0 cards proving the 1 + floor(delta + 1/4) + floor(2 delta) dimension law, the X_0(2) Vandermonde determinant, or the closed modular lambda formula for r(tau)",
+ "topic": {
+  "regex": "A04|B1974|C04|I\\-37|P\\-847|S01|closed\\-form|covariance|cusp\\-growth|dimension|exact|formula",
+  "verdict": "VERDICT topic-sweep /A04|B1974|C04|I\\-37|P\\-847|S01|closed\\-form|covariance|cusp\\-growth|dimension|exact|formula/ (aliases: the cusp's unit): 898 of 1769 arcs on main match (NEGATIVE 136, OPEN 55, PROVED 703, RETRACTED 4); 305 register rows match (DECLINED 4, DONE 195, LEAD 1, QUEUED 105)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1088",
+   "B1724",
+   "B1822",
+   "B1823",
+   "B1825",
+   "B1927",
+   "B1928",
+   "B1933",
+   "B1945",
+   "B1946",
+   "B1952",
+   "B1962",
+   "B1963",
+   "B1965",
+   "B1967",
+   "B1974",
+   "B1975",
+   "B1982",
+   "B1999",
+   "B3",
+   "B500",
+   "B869",
+   "B884",
+   "B949",
+   "B977",
+   "B978",
+   "B979",
+   "B980",
+   "B981",
+   "B983",
+   "B985",
+   "B986",
+   "B987",
+   "B988",
+   "B989",
+   "B990",
+   "B991",
+   "B992",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "B998",
+   "P-316",
+   "P-847",
+   "P-850",
+   "P-852",
+   "P-853",
+   "P-854",
+   "P-858",
+   "P-861",
+   "P-864",
+   "P-865",
+   "P-866",
+   "P-871",
+   "P-873",
+   "P-874",
+   "P-878",
+   "P-879",
+   "P-880",
+   "P-882",
+   "P-883",
+   "P-884",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "FALSIFIER 2 HAS FIRED: TIER 2 HAS NO LIVE CANDIDATE. WHAT_WOULD_COUNT section 5 falsifier 2, written 2026-08-09, said B687 had already graded 22 of 23 dimensionless invariants unreachable or base-rate",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.1,
+  "output_sha256": "9b8c37526e98ef6a",
+  "decisive": {
+   "lines": 4,
+   "sha256": "9b8c37526e98ef6a"
+  },
+  "control_exit": 1
+ }
+}

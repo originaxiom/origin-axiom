@@ -1,0 +1,21 @@
+{
+ "id": "Q0216",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+ "card_path": "relays/claims/CLAIM_2026-12-08_q0008_so16_kinetic_freedom_and_p2_p6_p10_global_separation.md",
+ "title": "Q0008 SL(2, F_25) invariant symmetric-form freedom (15 geometric, 7 joined) and peripheral-equal vs globally separated P_2, P_6, P_10 principal-series sectors on m004 (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-08T00:48:54Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ],
+ "claim_sha256": "3d05f9f158c0d0dd9d4a6bbae83589b5acb7eef0984f86a284a271a0ffc16bac"
+}

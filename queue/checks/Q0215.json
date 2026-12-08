@@ -1,0 +1,134 @@
+{
+ "terms": {
+  "codes": [
+   "P-882",
+   "P-887"
+  ],
+  "words": [
+   "algebra",
+   "characteristic-",
+   "commutator",
+   "current-algebra",
+   "frobenius-central",
+   "local"
+  ],
+  "words_left_out": [
+   "markoff",
+   "theorem"
+  ]
+ },
+ "producer_sweep": "Q0107, Q0155/Q0186, Q0167, and B2025 analyzed finite 3-adic Markoff deck groups, Kempner congruence degrees, and character halving; git grep for psl_3(F_3) or 7-to-63 Frobenius jet Lie closure across origin/main and origin/queue returned 0 matches",
+ "topic": {
+  "regex": "P\\-882|P\\-887|algebra|characteristic\\-|commutator|current\\-algebra|frobenius\\-central|local",
+  "verdict": "VERDICT topic-sweep /P\\-882|P\\-887|algebra|characteristic\\-|commutator|current\\-algebra|frobenius\\-central|local/: 238 of 1769 arcs on main match (NEGATIVE 32, OPEN 13, PROVED 192, RETRACTED 1); 64 register rows match (DECLINED 2, DONE 32, QUEUED 30)",
+  "matches": [
+   "B151",
+   "B1724",
+   "B1857",
+   "B1858",
+   "B1868",
+   "B1875",
+   "B1876",
+   "B1881",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1951",
+   "B1952",
+   "B1959",
+   "B1982",
+   "B660",
+   "B862",
+   "B884",
+   "B909",
+   "B950",
+   "B951",
+   "B953",
+   "B954",
+   "B955",
+   "B956",
+   "B958",
+   "B959",
+   "B961",
+   "B962",
+   "B964",
+   "B965",
+   "B967",
+   "B968",
+   "B969",
+   "B976",
+   "B978",
+   "B980",
+   "B987",
+   "B988",
+   "B990",
+   "B991",
+   "B992",
+   "B993",
+   "P-714",
+   "P-715",
+   "P-717",
+   "P-719",
+   "P-720",
+   "P-722",
+   "P-731",
+   "P-744",
+   "P-749",
+   "P-752",
+   "P-753",
+   "P-775",
+   "P-776",
+   "P-779",
+   "P-785",
+   "P-845",
+   "P-847",
+   "P-860",
+   "P-863",
+   "P-866",
+   "P-868",
+   "P-873",
+   "P-882",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE PHYSICAL LANE'S ELLIPTIC COMPLEX AND FERMION MASS MAP HOLD AS ALGEBRA ON MAIN'S OWN CODE (WP-2.1, its first part): the complex closes exactly when Dbar q = Dbar r = [q,r] = 0 (D1 D0 and D2 D1 are ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.8,
+  "output_sha256": "44e2fbcb36802239",
+  "decisive": {
+   "lines": 3,
+   "sha256": "44e2fbcb36802239"
+  },
+  "control_exit": 1
+ }
+}

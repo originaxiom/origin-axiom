@@ -1927,3 +1927,14 @@
 {"at": "2026-12-07T20:49:07Z", "branch": null, "card": "Q0206", "text": "Q0206 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-07T20:49:07Z", "branch": null, "card": "Q0207", "text": "Q0207 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-07T20:49:07Z", "branch": null, "card": "Q0207", "text": "Q0207 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0213", "text": "Q0213: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_ax_w1_infinite_weave_transience_and_bisimulation_quotient.md (found on its branch)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0214", "text": "Q0214: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_b1974_h3_exact_and_p3_x02_cusp_growth_irreducibility.md (found on its branch)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0215", "text": "Q0215: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_markoff_3adic_psl3_f3_jet_lie_algebra_and_frobenius_lift.md (found on its branch)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0216", "text": "Q0216: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_q0008_so16_kinetic_freedom_and_p2_p6_p10_global_separation.md (found on its branch)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0213", "text": "Q0213 REPRODUCED (deciding: True)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0214", "text": "Q0214 REPRODUCED (deciding: True)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0215", "text": "Q0215 REPRODUCED (deciding: True)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0216", "text": "Q0216 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0213", "text": "Q0213 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0214", "text": "Q0214 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0215", "text": "Q0215 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
