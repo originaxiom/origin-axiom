@@ -1941,3 +1941,25 @@
 {"at": "2026-12-08T00:52:43Z", "branch": null, "card": "Q0216", "text": "Q0216 REPRODUCED (deciding: True)"}
 {"at": "2026-12-08T00:52:43Z", "branch": null, "card": "Q0216", "text": "Q0216 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-08T12:17:07Z", "branch": null, "card": "Q0209", "text": "Q0209 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0217", "text": "Q0217: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md (found on its branch; refiles Q0123)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0123", "text": "Q0123 is refiled by Q0217, and is not taken further"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0218", "text": "Q0218: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step2_frame_c_four_options_and_c01_bifurcation.md (found on its branch; refiles Q0149)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0149", "text": "Q0149 is refiled by Q0218, and is not taken further"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0219", "text": "Q0219: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step3_two_register_boundary_domain_and_schur_obstruction.md (found on its branch; refiles Q0177)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0177", "text": "Q0177 is refiled by Q0219, and is not taken further"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0220", "text": "Q0220: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step5_curved_cusp_mirror_wall_and_joint_audit.md (found on its branch; refiles Q0147)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0147", "text": "Q0147 is refiled by Q0220, and is not taken further"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0221", "text": "Q0221: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md (found on its branch; refiles Q0179)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0179", "text": "Q0179 is refiled by Q0221, and is not taken further"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0222", "text": "Q0222: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md (found on its branch)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0223", "text": "Q0223: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_cusp_ray_singer_pitchfork_bifurcation_and_ad3_spin_rigidity.md (found on its branch)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0217", "text": "Q0217 REPRODUCED (deciding: True)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0218", "text": "Q0218 REPRODUCED (deciding: True)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0219", "text": "Q0219 REPRODUCED (deciding: True)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0220", "text": "Q0220 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0221", "text": "Q0221 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0222", "text": "Q0222 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0223", "text": "Q0223 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0217", "text": "Q0217 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0218", "text": "Q0218 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-08T17:03:39Z", "branch": null, "card": "Q0219", "text": "Q0219 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}

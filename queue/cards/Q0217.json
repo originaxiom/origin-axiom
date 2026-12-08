@@ -1,0 +1,35 @@
+{
+ "id": "Q0217",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "card_path": "relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md",
+ "title": "Live zero-certificate pro-3 Markoff congruence step filtration (2, 2, 3, 7, 7, 7, 12), degree-2 wake at 3^9, and all-3^k Clifford character halving (0 of 19)",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0123"
+ ],
+ "history": [
+  {
+   "at": "2026-12-08T17:03:39Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0123"
+  },
+  {
+   "at": "2026-12-08T17:03:39Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 3 decisive lines, hash b556b85efe3e413a; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]"
+  },
+  {
+   "at": "2026-12-08T17:03:39Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "ba92ce761258b67ffadfb3689c31b9edb07c2c8379d187b92ea63e0056d8c48e"
+}

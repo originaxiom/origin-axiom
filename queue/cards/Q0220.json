@@ -1,0 +1,23 @@
+{
+ "id": "Q0220",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_curved_cusp_mirror_wall_and_joint_audit.md",
+ "title": "Live curved-cusp B1831 mirror wall on Re tau = 0, one-bit Bargmann sign torsor, transport-invariant A08 Rayleigh shift, and four-choice replacement audit at tau_c = 2 i sqrt(3) (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0147"
+ ],
+ "history": [
+  {
+   "at": "2026-12-08T17:03:39Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0147"
+  }
+ ],
+ "claim_sha256": "6b1cad92aa32fdfd03a102bee13514c3145352d85c4ff616c682bcb6f7772052"
+}

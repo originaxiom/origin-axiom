@@ -1,0 +1,141 @@
+{
+ "terms": {
+  "codes": [
+   "A01",
+   "A03",
+   "B1996",
+   "B1997",
+   "B1998",
+   "B2007",
+   "B2008",
+   "P-882"
+  ],
+  "words": [
+   "character",
+   "clifford",
+   "congruence",
+   "degree-",
+   "filtration",
+   "halving"
+  ],
+  "words_left_out": [
+   "markoff",
+   "zero-certificate"
+  ]
+ },
+ "producer_sweep": "refiles Q0123 scoping cleanly to the cohesive EL1 + EL2 pro-3 congruence filtration and all-3^k Clifford character-halving theorem, eliminating el1_km_frozen_certificates.json and all sibling imports completely (running live polycyclic Schreier-Sims closure to k = 9 under python3 -I), and writing out the exact degree-(k - 2) Hensel polynomial chart theorem, Fix(C) dimension split [17498, 17495], and Clifford coset formulas inline",
+ "topic": {
+  "regex": "A01|A03|B1996|B1997|B1998|B2007|B2008|P\\-882|character|clifford|congruence|degree\\-|filtration|halving",
+  "verdict": "VERDICT topic-sweep /A01|A03|B1996|B1997|B1998|B2007|B2008|P\\-882|character|clifford|congruence|degree\\-|filtration|halving/: 284 of 1769 arcs on main match (NEGATIVE 35, OPEN 15, PROVED 230, RETRACTED 4); 84 register rows match (DECLINED 2, DONE 42, QUEUED 40)",
+  "matches": [
+   "B1641",
+   "B1724",
+   "B1858",
+   "B1867",
+   "B1868",
+   "B1881",
+   "B1915",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1996",
+   "B1997",
+   "B1998",
+   "B2007",
+   "B2008",
+   "B3",
+   "B500",
+   "B700",
+   "B9",
+   "B918",
+   "B923",
+   "B928",
+   "B929",
+   "B931",
+   "B933",
+   "B936",
+   "B937",
+   "B941",
+   "B942",
+   "B944",
+   "B946",
+   "B947",
+   "B948",
+   "B951",
+   "B957",
+   "B959",
+   "B960",
+   "B977",
+   "B985",
+   "B986",
+   "P-639",
+   "P-720",
+   "P-724",
+   "P-725",
+   "P-747",
+   "P-753",
+   "P-764",
+   "P-769",
+   "P-775",
+   "P-776",
+   "P-783",
+   "P-802",
+   "P-808",
+   "P-829",
+   "P-843",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-860",
+   "P-861",
+   "P-879",
+   "P-881",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE FAMILY AS THE OBJECT (DESIGN sealed f2f8686c before any cell ran; outcome B). The one-cusped chirality index I = t_0 - r_1 fires in characteristic zero for the first time on real hyperbolic manifo",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 13.3,
+  "output_sha256": "b556b85efe3e413a",
+  "decisive": {
+   "lines": 3,
+   "sha256": "b556b85efe3e413a"
+  },
+  "control_exit": 1
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "terms": {
+  "codes": [
+   "P-887",
+   "S01"
+  ],
+  "words": [
+   "bifurcation",
+   "cusp-torus",
+   "hessian",
+   "kronecker-ray-singer",
+   "manifold",
+   "maxima"
+  ],
+  "words_left_out": [
+   "off-z",
+   "pitchfork",
+   "rigidity",
+   "spin-lift",
+   "z-locked"
+  ]
+ },
+ "producer_sweep": "git grep -in -E 'pitchfork.*Ray-Singer|201466533|z2_locked=53|spin_lifts_total=36' origin/main -- docs relays frontier returned 0 matches; neither the 66-manifold cusp-torus Kronecker-Ray-Singer 53-vs-13 Hessian pitchfork bifurcation nor the 14-manifold Ad^3 right-nullity-4 / 36-spin-lift harmonic-vanishing census is on main or in the queue",
+ "topic": {
+  "regex": "P\\-887|S01|bifurcation|cusp\\-torus|hessian|kronecker\\-ray\\-singer|manifold|maxima",
+  "verdict": "VERDICT topic-sweep /P\\-887|S01|bifurcation|cusp\\-torus|hessian|kronecker\\-ray\\-singer|manifold|maxima/: 167 of 1769 arcs on main match (NEGATIVE 34, OPEN 10, PROVED 123); 32 register rows match (DECLINED 1, DONE 15, QUEUED 16)",
+  "matches": [
+   "B1656",
+   "B1667",
+   "B1801",
+   "B1804",
+   "B1839",
+   "B1868",
+   "B1887",
+   "B1892",
+   "B1922",
+   "B1923",
+   "B869",
+   "B884",
+   "B944",
+   "B945",
+   "B952",
+   "B955",
+   "B956",
+   "B959",
+   "B96",
+   "B968",
+   "B978",
+   "B980",
+   "B981",
+   "B983",
+   "B985",
+   "B987",
+   "B990",
+   "B991",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "P-323",
+   "P-365",
+   "P-402",
+   "P-403",
+   "P-405",
+   "P-410",
+   "P-419",
+   "P-421",
+   "P-425",
+   "P-437",
+   "P-438",
+   "P-439",
+   "P-581",
+   "P-588",
+   "P-589",
+   "P-651",
+   "P-694",
+   "P-720",
+   "P-755",
+   "P-756",
+   "P-776",
+   "P-803",
+   "P-813",
+   "P-845",
+   "P-846",
+   "P-854",
+   "P-872",
+   "P-873"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE RANK WALL GOES TWO-ROUTE (L167): B955's structural proof (H1 = Z cyclic => abelian holonomy centralizer contains a maximal torus) and B1079's exhaustive census (15,624 five-torsion elements, nine ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}

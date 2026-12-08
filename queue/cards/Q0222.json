@@ -1,0 +1,21 @@
+{
+ "id": "Q0222",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "card_path": "relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md",
+ "title": "Epstein-Penner concave-face-margin resolution of amphicheiral outlier s725 across all 20 <=6-tetrahedra amphicheirals and 112/112 monic 3-generator Brown cellular Morse fibredness (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-08T17:03:39Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ],
+ "claim_sha256": "fb0555a0329936d5a1dada5d01c1f226287b2ca6ef284695a1aab82c38fba6cb"
+}
