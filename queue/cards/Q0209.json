@@ -5,7 +5,7 @@
  "commit": "f0f7c51e69c21ad95b0c9a2073d36f6f6dc3adfd",
  "card_path": "relays/claims/CLAIM_2026-12-05_physical_written_shear.md",
  "title": "A written relative shear has a common integer-register readout",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-08T12:17:07Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "21c315ef15934822a0397abf3c6fd0c25acc2d0c07f9bbaa7bb75bdf4633cb42"
