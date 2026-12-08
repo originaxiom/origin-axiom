@@ -1938,3 +1938,5 @@
 {"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0213", "text": "Q0213 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0214", "text": "Q0214 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-08T00:48:54Z", "branch": null, "card": "Q0215", "text": "Q0215 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-08T00:52:43Z", "branch": null, "card": "Q0216", "text": "Q0216 REPRODUCED (deciding: True)"}
+{"at": "2026-12-08T00:52:43Z", "branch": null, "card": "Q0216", "text": "Q0216 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
