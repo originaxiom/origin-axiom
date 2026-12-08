@@ -5,8 +5,8 @@
  "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
  "card_path": "relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md",
  "title": "Epstein-Penner concave-face-margin resolution of amphicheiral outlier s725 across all 20 <=6-tetrahedra amphicheirals and 112/112 monic 3-generator Brown cellular Morse fibredness (0 of 19)",
- "status": "FILED",
- "deciding": null,
+ "status": "OFFERED",
+ "deciding": true,
  "heavy": false,
  "refiles": [],
  "history": [
@@ -15,6 +15,18 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-08T17:09:33Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 2 decisive lines, hash 5170cabcd09f2abb; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]"
+  },
+  {
+   "at": "2026-12-08T17:09:33Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
   }
  ],
  "claim_sha256": "fb0555a0329936d5a1dada5d01c1f226287b2ca6ef284695a1aab82c38fba6cb"
