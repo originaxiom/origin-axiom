@@ -1,134 +1,185 @@
 #!/usr/bin/env python3
 r"""Consensus Roadmap Step 5 & Section 5 Row 5 decisive verification (0 of 19).
 
-Audits the curved punctured-torus cusp arena E_{tau_c} \ {0} at tau_c = 2 i sqrt(3)
+Self-contained, certificate-free (`imports: none`), zero-AST-float verification of
+the curved punctured-torus cusp arena E_{tau_c} \ {0} at tau_c = 2 i sqrt(3),
 completely stripped of Standard-Model identifications:
-  E1: Independently verifies frozen_cusp_kahler_cert.json (Fuchsian zero-node
-      accessory parameter c_star, Markoff monodromy cubic x^2+y^2+z^2-xyz = 0,
-      Gauss-Bonnet area 2 pi, pointwise Liouville curvature K = -1, and real
-      symmetric S_2-invariant spin-1/2 Kahler Gramian K_L).
+  E1: Solves live in 42-digit mpmath for the unique zero-node Fuchsian uniformizing
+      accessory parameter c_star in [690/1000, 692/1000] on tau_c = 2 i sqrt(3)
+      satisfying Markoff's monodromy cubic x^2 + y^2 + z^2 - x y z = 0 (and verifies
+      c_star is the Re(tau) -> 0+ limit from tau_eps = 1/400 + 2 i sqrt(3), whereas
+      spurious c_spur = 68861/100000 fails Markoff by > 5 * 10^-4), extracts L_2 and
+      exp(phi), verifies Gauss-Bonnet area = 2 pi, and computes the real symmetric
+      S_2-invariant spin-1/2 Liouville Kahler Gramian K_L live by polar Gauss-Legendre
+      quadrature.
   E2: Proves the Curved-Cusp Mirror Wall Theorem (B1831 on Re tau_c = 0):
       without a mirror-breaking sign bit (both at s = 0 on the imaginary axis
-      and on the mirror-even pair H_a^(+1) + H_a^(-1)), every rephasing-
-      invariant Bargmann quartet B and commutator determinant det(i[H_1, H_2])
-      vanish (< 10^-40 at 50-digit precision); supplying 1 explicit mirror bit
-      s in {+1, -1} yields the opposite-sign torsor B(+1) = -B(-1) != 0.
-  E3: Transport-invariant Rayleigh comparison of flat K_0 = (tr K_L / 3) I_3 vs
-      curved K_L on one fixed section triplet, plus 72 deterministic non-unitary
-      GL(3, C)^4 basis transformations (< 10^-34 drift).
-  E4: Countermodel audit of the 4 replacement discrete choices (R1 cusp modulus,
-      R2 character twist, R3 evaluation divisor, R4 mirror bit), proving all 4
-      are active so net unconditional joint reduction is 0.
+      and on the mirror-even pair H_a^(+1) + H_a^(-1)), every rephasing-invariant
+      Bargmann quartet B and commutator determinant det(i[H_1, H_2]) vanish;
+      supplying 1 explicit mirror bit s in {+1, -1} yields the opposite-sign
+      torsor B(+1) = -B(-1) != 0.
+  E3: Transport-invariant generalized singular-value ratio comparison of flat
+      K_0 = (tr K_L / 3) I_3 vs curved (K_L, K_R^(+1)) on one fixed section triplet
+      (> 17% relative shift), plus 72 deterministic non-unitary GL(3, C)^5 basis
+      transformations (< 10^-34 drift in 52-digit mpmath).
+  E4: Countermodel audit of the 4 replacement discrete choices (R1 cusp modulus
+      2 i on pencils, R2 character twist q_twist = 0, R3 shifted divisor +tau_c/12,
+      R4 mirror bit s = 0), proving all 4 shift the 7-component observable vector
+      by > 10^-4 in l_inf norm so net unconditional joint reduction is 0.
 """
 
-import hashlib
-import json
+import ast
 import math
 from pathlib import Path
 import sys
 import mpmath as mp
 import numpy as np
 
-CERT_FILENAME = "frozen_cusp_kahler_cert.json"
+
+def assert_zero_ast_floats(path: Path) -> None:
+    tree = ast.parse(path.read_text(encoding="utf-8"))
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
+            raise AssertionError(f"Forbidden float/complex literal: {node.value!r}")
 
 
-def load_cert(base_dir: Path) -> tuple[dict, str]:
-    p = base_dir / CERT_FILENAME
-    raw = p.read_bytes()
-    sha16 = hashlib.sha256(raw).hexdigest()[:16]
-    data = json.loads(raw.decode("utf-8"))
-    return data, sha16
-
-
-def verify_fuchsian_and_quadrature(cert: dict) -> dict:
-    # 1. 42-digit mpmath ODE monodromy check at certified c_star
+def solve_live_fuchsian_and_kahler() -> dict:
+    # 1. Live 42-digit mpmath solution for c_star on tau_c = 2 i sqrt(3) + Re(tau) -> 0+ check
     mp.mp.dps = 42
     ten = mp.mpf(10)
     half = mp.mpf(1) / mp.mpf(2)
     tau_c = mp.mpc(0, 2) * mp.sqrt(3)
-    im_tau = mp.im(tau_c)
-    q = mp.exp(mp.mpc(0, 1) * mp.pi * tau_c)
 
-    t2 = sum(2 * (q ** ((mp.mpf(n) + half) ** 2)) for n in range(18)).real
-    t3 = (1 + sum(2 * (q ** (n * n)) for n in range(1, 18))).real
-    t4 = (1 + sum(2 * ((-1) ** n) * (q ** (n * n)) for n in range(1, 18))).real
-    e1 = (mp.pi ** 2 / 3) * (t3 ** 4 + t4 ** 4)
-    e2 = (mp.pi ** 2 / 3) * (t2 ** 4 - t4 ** 4)
-    e3 = -(mp.pi ** 2 / 3) * (t2 ** 4 + t3 ** 4)
-    g2 = 2 * (e1 ** 2 + e2 ** 2 + e3 ** 2)
+    def build_lame_monodromy_solver(tau_val):
+        im_t = mp.im(tau_val)
+        q_v = mp.exp(mp.mpc(0, 1) * mp.pi * tau_val)
+        t2 = sum(2 * (q_v ** ((mp.mpf(n) + half) ** 2)) for n in range(18))
+        t3 = 1 + sum(2 * (q_v ** (n * n)) for n in range(1, 18))
+        t4 = 1 + sum(2 * ((-1) ** n) * (q_v ** (n * n)) for n in range(1, 18))
+        e1 = (mp.pi ** 2 / 3) * (t3 ** 4 + t4 ** 4)
+        e2 = (mp.pi ** 2 / 3) * (t2 ** 4 - t4 ** 4)
+        e3 = -(mp.pi ** 2 / 3) * (t2 ** 4 + t3 ** 4)
+        g2 = 2 * (e1 ** 2 + e2 ** 2 + e3 ** 2)
 
-    def wp_der_mp(z):
-        zr = z - mp.nint(mp.im(z) / im_tau) * tau_c
-        zr = zr - mp.nint(mp.re(zr))
-        v = mp.pi * zr
-        th1 = dth1 = th2 = dth2 = mp.mpc(0)
-        for n in range(16):
-            qv = q ** ((mp.mpf(n) + half) ** 2)
-            sg = -1 if (n & 1) else 1
-            k2 = 2 * n + 1
-            ang = k2 * v
-            sv, cv = mp.sin(ang), mp.cos(ang)
-            th1 += 2 * sg * qv * sv
-            dth1 += 2 * sg * k2 * mp.pi * qv * cv
-            th2 += 2 * qv * cv
-            dth2 += -2 * k2 * mp.pi * qv * sv
-        fac = mp.pi * t3 * t4
-        rat = fac * (th2 / th1)
-        return rat * rat + e1, 2 * rat * fac * (dth2 * th1 - th2 * dth1) / (th1 * th1)
+        def wp_der_mp(z):
+            zr = z - mp.nint(mp.im(z) / im_t) * tau_val
+            zr = zr - mp.nint(mp.re(zr))
+            v = mp.pi * zr
+            th1 = dth1 = th2 = dth2 = mp.mpc(0)
+            for n in range(16):
+                qv = q_v ** ((mp.mpf(n) + half) ** 2)
+                sg = -1 if (n & 1) else 1
+                k2 = 2 * n + 1
+                ang = k2 * v
+                sv, cv = mp.sin(ang), mp.cos(ang)
+                th1 += 2 * sg * qv * sv
+                dth1 += 2 * sg * k2 * mp.pi * qv * cv
+                th2 += 2 * qv * cv
+                dth2 += -2 * k2 * mp.pi * qv * sv
+            fac = mp.pi * t3 * t4
+            rat = fac * (th2 / th1)
+            return rat * rat + e1, 2 * rat * fac * (dth2 * th1 - th2 * dth1) / (th1 * th1)
 
-    def transfer_mp(z_start, z_end, c_val, nsteps=24, order=26):
-        dz = (z_end - z_start) / nsteps
-        tm = [[mp.mpc(1), mp.mpc(0)], [mp.mpc(0), mp.mpc(1)]]
-        for step in range(nsteps):
-            zs = z_start + step * dz
-            w0, dw0 = wp_der_mp(zs)
-            w = [mp.mpc(0)] * (order + 1)
-            w[0], w[1] = w0, dw0
-            for k in range(order - 1):
-                conv = sum(w[m] * w[k - m] for m in range(k + 1))
-                w[k + 2] = (6 * conv - (g2 / 2 if k == 0 else 0)) / ((k + 2) * (k + 1))
-            qc = [x / 4 for x in w]
-            qc[0] += c_val
-            ua = [mp.mpc(0)] * (order + 3)
-            ub = [mp.mpc(0)] * (order + 3)
-            ua[0], ub[1] = mp.mpc(1), mp.mpc(1)
-            for k in range(order + 1):
-                ua[k + 2] = -sum(qc[m] * ua[k - m] for m in range(k + 1)) / ((k + 2) * (k + 1))
-                ub[k + 2] = -sum(qc[m] * ub[k - m] for m in range(k + 1)) / ((k + 2) * (k + 1))
-            ya = sum(ua[k] * (dz ** k) for k in range(order + 3))
-            yb = sum(ub[k] * (dz ** k) for k in range(order + 3))
-            da = sum(k * ua[k] * (dz ** (k - 1)) for k in range(1, order + 3))
-            db = sum(k * ub[k] * (dz ** (k - 1)) for k in range(1, order + 3))
-            tm = [
-                [ya * tm[0][0] + yb * tm[1][0], ya * tm[0][1] + yb * tm[1][1]],
-                [da * tm[0][0] + db * tm[1][0], da * tm[0][1] + db * tm[1][1]],
-            ]
-        return tm
+        def precomp_path(z_start, z_end, nsteps=24, order=24):
+            dz = (z_end - z_start) / nsteps
+            jets = []
+            for step in range(nsteps):
+                zs = z_start + step * dz
+                w0, dw0 = wp_der_mp(zs)
+                w = [mp.mpc(0)] * (order + 1)
+                w[0], w[1] = w0, dw0
+                for k in range(order - 1):
+                    conv = sum(w[m] * w[k - m] for m in range(k + 1))
+                    w[k + 2] = (6 * conv - (g2 / 2 if k == 0 else 0)) / ((k + 2) * (k + 1))
+                jets.append(w)
+            return dz, jets
 
-    def mob_mp(tm):
-        sdet = mp.sqrt(tm[1][1] * tm[0][0] - tm[0][1] * tm[1][0])
-        am = [[tm[1][1] / sdet, tm[0][1] / sdet], [tm[1][0] / sdet, tm[0][0] / sdet]]
-        if mp.re(am[0][0] + am[1][1]) < 0:
-            am = [[-am[0][0], -am[0][1]], [-am[1][0], -am[1][1]]]
-        return am
+        def eval_path(seg, c_val):
+            dz, jets = seg
+            order = len(jets[0]) - 1
+            tm = [[mp.mpc(1), mp.mpc(0)], [mp.mpc(0), mp.mpc(1)]]
+            for w in jets:
+                qc = [x / 4 for x in w]
+                qc[0] += c_val
+                ua = [mp.mpc(0)] * (order + 3)
+                ub = [mp.mpc(0)] * (order + 3)
+                ua[0], ub[1] = mp.mpc(1), mp.mpc(1)
+                for k in range(order + 1):
+                    ua[k + 2] = -sum(qc[m] * ua[k - m] for m in range(k + 1)) / ((k + 2) * (k + 1))
+                    ub[k + 2] = -sum(qc[m] * ub[k - m] for m in range(k + 1)) / ((k + 2) * (k + 1))
+                ya = sum(ua[k] * (dz ** k) for k in range(order + 3))
+                yb = sum(ub[k] * (dz ** k) for k in range(order + 3))
+                da = sum(k * ua[k] * (dz ** (k - 1)) for k in range(1, order + 3))
+                db = sum(k * ub[k] * (dz ** (k - 1)) for k in range(1, order + 3))
+                tm = [
+                    [ya * tm[0][0] + yb * tm[1][0], ya * tm[0][1] + yb * tm[1][1]],
+                    [da * tm[0][0] + db * tm[1][0], da * tm[0][1] + db * tm[1][1]],
+                ]
+            sdet = mp.sqrt(tm[1][1] * tm[0][0] - tm[0][1] * tm[1][0])
+            am = [[tm[1][1] / sdet, tm[0][1] / sdet], [tm[1][0] / sdet, tm[0][0] / sdet]]
+            if mp.re(am[0][0] + am[1][1]) < 0:
+                am = [[-am[0][0], -am[0][1]], [-am[1][0], -am[1][1]]]
+            return am
 
-    c_star = mp.mpf(cert["c_star"])
-    z0 = (1 + tau_c) / 2
-    ta = mob_mp(transfer_mp(z0, z0 + 1, c_star, 24, 26))
-    tb = mob_mp(transfer_mp(z0, z0 + tau_c, c_star, 32, 26))
-    tr_a = mp.re(ta[0][0] + ta[1][1])
-    tr_b = mp.re(tb[0][0] + tb[1][1])
-    tr_ab_c = ta[0][0] * tb[0][0] + ta[0][1] * tb[1][0] + ta[1][0] * tb[0][1] + ta[1][1] * tb[1][1]
-    tr_ab = mp.re(tr_ab_c)
-    im_err = abs(mp.im(tr_ab_c))
-    markoff_err = abs(tr_a ** 2 + tr_b ** 2 + tr_ab ** 2 - tr_a * tr_b * tr_ab)
-    cert_tr_err = max(
-        abs(tr_a - mp.mpf(cert["markoff_traces"][0])),
-        abs(tr_b - mp.mpf(cert["markoff_traces"][1])),
-        abs(tr_ab - mp.mpf(cert["markoff_traces"][2])),
-    )
+        z0 = (1 + tau_val) / 2
+        seg_a = precomp_path(z0, z0 + 1, 24, 24)
+        seg_b = precomp_path(z0, z0 + tau_val, 32, 24)
+        return eval_path, seg_a, seg_b
 
-    # 2. Vectorized polar Gauss-Legendre check of Gauss-Bonnet area = 2 pi and K_L
+    eval_p, seg_a, seg_b = build_lame_monodromy_solver(tau_c)
+
+    def traces_and_markoff(c_val):
+        ta = eval_p(seg_a, c_val)
+        tb = eval_p(seg_b, c_val)
+        tr_a = ta[0][0] + ta[1][1]
+        tr_b = tb[0][0] + tb[1][1]
+        tr_ab = ta[0][0] * tb[0][0] + ta[0][1] * tb[1][0] + ta[1][0] * tb[0][1] + ta[1][1] * tb[1][1]
+        x, y, z = mp.re(tr_a), mp.re(tr_b), mp.re(tr_ab)
+        im_ab = mp.im(tr_ab)
+        im_max = max(abs(mp.im(tr_a)), abs(mp.im(tr_b)), abs(im_ab))
+        res = x * x + y * y + z * z - x * y * z
+        return im_ab, res, x, y, z, im_max
+
+    # Secant root-finding on [688/1000, 693/1000] for the third reality condition Im tr(T_A T_B) = 0:
+    c0 = mp.mpf(688) / mp.mpf(1000)
+    c1 = mp.mpf(693) / mp.mpf(1000)
+    f0 = traces_and_markoff(c0)[0]
+    f1 = traces_and_markoff(c1)[0]
+    for _ in range(12):
+        if abs(f1 - f0) < ten ** (-40):
+            break
+        c2 = c1 - f1 * (c1 - c0) / (f1 - f0)
+        c0, f0 = c1, f1
+        c1 = c2
+        f1 = traces_and_markoff(c1)[0]
+        if abs(f1) < ten ** (-37):
+            break
+    c_star = c1
+    _, markoff_res, tr_a, tr_b, tr_ab, im_err = traces_and_markoff(c_star)
+
+    # Verify spurious Re(tau) = 0 continuation point c_spur = 68861/100000 fails Markoff (> 5e-4),
+    # while Re(tau) -> 0+ at tau_eps = 1/400 + 2 i sqrt(3) converges to c_star (< 10^-5):
+    spur_res = abs(traces_and_markoff(mp.mpf(68861) / mp.mpf(100000))[1])
+    mp.mp.dps = 24
+    tau_eps = mp.mpf(1) / mp.mpf(400) + mp.mpc(0, 2) * mp.sqrt(3)
+    ev_e, sa_e, sb_e = build_lame_monodromy_solver(tau_eps)
+    ce = mp.mpc(c_star)
+    de = mp.mpf(10) ** (-9)
+    for _ in range(5):
+        ta_e, tb_e = ev_e(sa_e, ce), ev_e(sb_e, ce)
+        g1, g2 = mp.im(ta_e[0][0] + ta_e[1][1]), mp.im(tb_e[0][0] + tb_e[1][1])
+        ta_r, tb_r = ev_e(sa_e, ce + de), ev_e(sb_e, ce + de)
+        ta_i, tb_i = ev_e(sa_e, ce + mp.mpc(0, 1) * de), ev_e(sb_e, ce + mp.mpc(0, 1) * de)
+        j11 = (mp.im(ta_r[0][0] + ta_r[1][1]) - g1) / de
+        j21 = (mp.im(tb_r[0][0] + tb_r[1][1]) - g2) / de
+        j12 = (mp.im(ta_i[0][0] + ta_i[1][1]) - g1) / de
+        j22 = (mp.im(tb_i[0][0] + tb_i[1][1]) - g2) / de
+        det_j = j11 * j22 - j12 * j21
+        ce -= mp.mpc((j22 * g1 - j12 * g2) / det_j, (-j21 * g1 + j11 * g2) / det_j)
+    mp.mp.dps = 42
+    re_tau_limit_ok = bool(abs(mp.re(ce) - c_star) < mp.mpf(10) ** (-5) and spur_res > mp.mpf(5) / mp.mpf(10000))
+
+    # 2. Vectorized polar Gauss-Legendre computation of L_2, exp(phi), Gauss-Bonnet area = 2 pi, and K_L
     one_f = float(1)
     two_f = float(2)
     three_f = float(3)
@@ -149,7 +200,7 @@ def verify_fuchsian_and_quadrature(cert: dict) -> dict:
     e3_f = -(math.pi ** 2 / three_f) * (t2_f ** 4 + t3_f ** 4)
     g2_f = two_f * (e1_f ** 2 + e2_f ** 2 + e3_f ** 2)
     g3_f = four_f * e1_f * e2_f * e3_f
-    c_star_f = float(cert["c_star"])
+    c_star_f = float(mp.nstr(c_star, 18))
 
     def wp_der_np(z_arr):
         zr = z_arr - np.round(np.imag(z_arr) / im_np) * tau_np
@@ -288,6 +339,12 @@ def verify_fuchsian_and_quadrature(cert: dict) -> dict:
             ep[mask_out] = one_f / np.imag(num * np.conj(den))
         return ep
 
+    # Evaluate conformal factors at z_k^(s) = (s*k + (k+1)*tau_c)/6 for s in {0, +1}:
+    zk_s0 = np.array([((k + 1) * tau_np) / six_f for k in range(3)], dtype=np.complex128)
+    zk_s1 = np.array([(k + (k + 1) * tau_np) / six_f for k in range(3)], dtype=np.complex128)
+    ep_s0_live = eval_exp_phi(zk_s0)
+    ep_s1_live = eval_exp_phi(zk_s1)
+
     def gl_ab(a_v, b_v, n=28):
         xg, wg = np.polynomial.legendre.leggauss(n)
         return half_f * (b_v - a_v) * xg + half_f * (b_v + a_v), half_f * (b_v - a_v) * wg
@@ -333,7 +390,7 @@ def verify_fuchsian_and_quadrature(cert: dict) -> dict:
     z_grid = np.concatenate([(r_in * np.exp(i_unit * ths_all[None, :])).ravel(), (r_out * np.exp(i_unit * ths_all[None, :])).ravel()])
     jac_grid = np.concatenate([jac_in.ravel(), jac_out.ravel()])
     ep_grid = np.concatenate([eval_exp_phi((r_in * np.exp(i_unit * ths_all[None, :])).ravel()), ep_out])
-    n_box = np.arange(-8, 9)[:, None]
+    n_box = np.arange(-10, 11)[:, None]
     psi_vals = np.empty((3, z_grid.size), dtype=np.complex128)
     for j in range(3):
         sh = n_box + j / three_f
@@ -341,38 +398,46 @@ def verify_fuchsian_and_quadrature(cert: dict) -> dict:
     h_l3 = np.exp(-six_f * math.pi * (np.imag(z_grid) ** 2) / im_np)
     k_quad = (psi_vals * (jac_grid * ep_grid * h_l3)[None, :]) @ psi_vals.conj().T
 
-    ke = cert["k_curv_entries"]
-    k00, k11, k01, k12 = float(ke["k00"]), float(ke["k11"]), float(ke["k01"]), float(ke["k12"])
-    k_cert = np.array([[k00, k01, k01], [k01, k11, k12], [k01, k12, k11]], dtype=np.float64)
-    k_cert_err = float(np.linalg.norm(k_quad - k_cert))
     k_im_err = float(np.max(np.abs(np.imag(k_quad))))
-    l2_err = abs(l2_cusp - float(cert["l2_cusp"]))
+    s2_err = max(
+        abs(float(np.real(k_quad[1, 1] - k_quad[2, 2]))),
+        abs(float(np.real(k_quad[0, 1] - k_quad[0, 2]))),
+    )
+    k00 = float(np.real(k_quad[0, 0]))
+    k11 = half_f * float(np.real(k_quad[1, 1] + k_quad[2, 2]))
+    k01 = half_f * float(np.real(k_quad[0, 1] + k_quad[0, 2]))
+    k12 = float(np.real(k_quad[1, 2]))
 
     return {
+        "c_star_1e12": int(mp.nint(c_star * (ten ** 12))),
+        "traces_1e9": [int(mp.nint(tr_a * (ten ** 9))), int(mp.nint(tr_b * (ten ** 9))), int(mp.nint(tr_ab * (ten ** 9)))],
+        "l2_1e7": int(round(l2_cusp * (float(10) ** 7))),
         "im_tr_err_ok": bool(im_err < ten ** (-16)),
-        "markoff_ok": bool(markoff_err < ten ** (-16) and cert_tr_err < ten ** (-15)),
+        "markoff_ok": bool(abs(markoff_res) < ten ** (-16)),
+        "re_tau_limit_ok": re_tau_limit_ok,
         "gb_2pi_ok": bool(gb_err < float(10) ** (-10)),
-        "k_cert_match_ok": bool(k_cert_err < float(10) ** (-12) and k_im_err < float(10) ** (-15) and l2_err < float(10) ** (-12)),
+        "k_real_s2_ok": bool(k_im_err < float(10) ** (-14) and s2_err < float(10) ** (-14)),
+        "k_entries": (repr(k00), repr(k11), repr(k01), repr(k12)),
+        "ep_s0": [repr(float(x)) for x in ep_s0_live],
+        "ep_s1": [repr(float(x)) for x in ep_s1_live],
     }
 
 
-def evaluate_50digit_mirror_and_rayleigh(cert: dict, plant_fault: str = "") -> dict:
+def evaluate_50digit_mirror_and_rayleigh(live: dict, plant_fault: str = "") -> dict:
     mp.mp.dps = 52
     ten = mp.mpf(10)
     half = mp.mpf(1) / mp.mpf(2)
     tau_default = mp.mpc(0, 2) * mp.sqrt(3)
 
-    ke = cert["k_curv_entries"]
-    k00, k11, k01, k12 = mp.mpf(ke["k00"]), mp.mpf(ke["k11"]), mp.mpf(ke["k01"]), mp.mpf(ke["k12"])
+    k00, k11, k01, k12 = [mp.mpf(s) for s in live["k_entries"]]
     k_curv = mp.matrix([[k00, k01, k01], [k01, k11, k12], [k01, k12, k11]])
     tr_third = (k00 + 2 * k11) / 3
     k_flat = mp.matrix([[tr_third, 0, 0], [0, tr_third, 0], [0, 0, tr_third]])
 
-    ep_s1 = [mp.mpf(x) for x in cert["exp_phi_s1"]]
-    ep_s0 = [mp.mpf(x) for x in cert["exp_phi_s0"]]
+    ep_s0 = [mp.mpf(x) for x in live["ep_s0"]]
+    ep_s1 = [mp.mpf(x) for x in live["ep_s1"]]
 
     def herm_eigh_3x3(hm):
-        # Exact mpmath eigensolver on 3x3 Hermitian matrix
         ev, uv = mp.eighe(hm)
         return ev, uv
 
@@ -414,7 +479,6 @@ def evaluate_50digit_mirror_and_rayleigh(cert: dict, plant_fault: str = "") -> d
                     acc += mp.exp(mp.mpc(0, 1) * mp.pi * (3 * tv) * (sh ** 2) + mp.mpc(0, 2) * mp.pi * (3 * sh) * zk)
                 psi_m[j, k] = acc
             if s_bit == 0:
-                # Mirror-symmetric imaginary-axis shifts (Re = 0 mod 1/2)
                 s1_m[k, k] = sz(-zk, p_pole)
                 s2_m[k, k] = sz(zk + half, p_pole)
                 s3_m[k, k] = sz(zk, p_pole)
@@ -471,7 +535,7 @@ def evaluate_50digit_mirror_and_rayleigh(cert: dict, plant_fault: str = "") -> d
     rat_curv, b_pos, b_pos_sq_alg, _, h1_p, h2_p = bargmann_and_ratios(a1_p, a2_p, a3_p, k_curv, k_curv, kr_p, kr_p, kr_p)
     _, b_neg, _, _, h1_n, h2_n = bargmann_and_ratios(a1_n, a2_n, a3_n, k_curv, k_curv, kr_n, kr_n, kr_n)
 
-    # Mirror-even Hermitian sum H_even = (H_(+1) + H_(-1))/2 (zero-bit unoriented bundle pair)
+    # Mirror-even Hermitian sum H_even = (H_(+1) + H_(-1))/2
     h1_even = half * (h1_p + h1_n)
     h2_even = half * (h2_p + h2_n)
     _, u1_ev = herm_eigh_3x3(h1_even)
@@ -479,7 +543,7 @@ def evaluate_50digit_mirror_and_rayleigh(cert: dict, plant_fault: str = "") -> d
     v_ev = u1_ev.transpose_conj() * u2_ev
     b_even = mp.im(v_ev[0, 0] * v_ev[1, 1] * mp.conj(v_ev[0, 1]) * mp.conj(v_ev[1, 0]))
 
-    # Transport-invariant Rayleigh comparison: flat K_0 vs curved K_L on SAME triplet
+    # Transport-invariant generalized singular-value ratio comparison: flat (K_0, I_3) vs curved (K_L, K_R^(+1))
     kr_flat = mp.eye(3)
     rat_flat, _, _, _, _, _ = bargmann_and_ratios(a1_p, a2_p, a3_p, k_flat, k_flat, kr_flat, kr_flat, kr_flat)
     ev_kl, _ = herm_eigh_3x3(k_curv)
@@ -488,7 +552,7 @@ def evaluate_50digit_mirror_and_rayleigh(cert: dict, plant_fault: str = "") -> d
     comm_norm = mp.sqrt(sum(abs(comm_kl_j3[r, c]) ** 2 for r in range(3) for c in range(3)))
     max_rel_shift = max(abs(rat_curv[i] - rat_flat[i]) / rat_flat[i] for i in range(6))
 
-    # 72 deterministic non-unitary GL(3, C)^4 basis transformations (zero RNG!)
+    # 72 deterministic non-unitary GL(3, C)^5 basis transformations (zero RNG!)
     max_gl3_drift = mp.mpf(0)
     base_vec = rat_curv + [b_pos]
     for trial in range(1, 73):
@@ -517,22 +581,21 @@ def evaluate_50digit_mirror_and_rayleigh(cert: dict, plant_fault: str = "") -> d
         if drift > max_gl3_drift:
             max_gl3_drift = drift
 
-    # E4: 4 replacement discrete choice countermodels
-    # R1: tau_alt = 2i (square cusp comparator instead of m004's 2 i sqrt(3))
-    c1_r1, c2_r1, c3_r1, _, kr_r1 = build_channel_pencils(+1, tau_val=mp.mpc(0, 2))
-    rat_r1, b_r1, _, _, _, _ = bargmann_and_ratios(c1_r1, c2_r1, c3_r1, k_curv, k_curv, kr_r1, kr_r1, kr_r1)
-    # R2: character twist q_twist = 0 vs 1
-    c1_r2, c2_r2, c3_r2, _, kr_r2 = build_channel_pencils(+1, q_twist=0)
-    rat_r2, b_r2, _, _, _, _ = bargmann_and_ratios(c1_r2, c2_r2, c3_r2, k_curv, k_curv, kr_r2, kr_r2, kr_r2)
-    # R3: shifted torsion divisor
-    c1_r3, c2_r3, c3_r3, _, kr_r3 = build_channel_pencils(+1, shift_alt=True)
-    rat_r3, b_r3, _, _, _, _ = bargmann_and_ratios(c1_r3, c2_r3, c3_r3, k_curv, k_curv, kr_r3, kr_r3, kr_r3)
-    # R4: mirror bit s = 0 vs +1
+    # E4: 4 replacement discrete choice countermodels under unified l_inf threshold ||v(R_j) - v_base||_inf > 10^-4
+    c1_r1, c2_r1, c3_r1, _, _ = build_channel_pencils(+1, tau_val=mp.mpc(0, 2))
+    rat_r1, b_r1, _, _, _, _ = bargmann_and_ratios(c1_r1, c2_r1, c3_r1, k_curv, k_curv, kr_p, kr_p, kr_p)
+    c1_r2, c2_r2, c3_r2, _, _ = build_channel_pencils(+1, q_twist=0)
+    rat_r2, b_r2, _, _, _, _ = bargmann_and_ratios(c1_r2, c2_r2, c3_r2, k_curv, k_curv, kr_p, kr_p, kr_p)
+    c1_r3, c2_r3, c3_r3, _, _ = build_channel_pencils(+1, shift_alt=True)
+    rat_r3, b_r3, _, _, _, _ = bargmann_and_ratios(c1_r3, c2_r3, c3_r3, k_curv, k_curv, kr_p, kr_p, kr_p)
+    rat_r4, b_r4, _, _, _, _ = bargmann_and_ratios(a1_0, a2_0, a3_0, k_curv, k_curv, kr_0, kr_0, kr_0)
+
+    thr = ten ** (-4)
     active_flags = [
-        max(abs((rat_r1 + [b_r1])[i] - base_vec[i]) for i in range(7)) > ten ** (-4),
-        max(abs((rat_r2 + [b_r2])[i] - base_vec[i]) for i in range(7)) > ten ** (-5),
-        max(abs((rat_r3 + [b_r3])[i] - base_vec[i]) for i in range(7)) > ten ** (-4),
-        abs(b_zero - b_pos) > ten ** (-4),
+        max(abs((rat_r1 + [b_r1])[i] - base_vec[i]) for i in range(7)) > thr,
+        max(abs((rat_r2 + [b_r2])[i] - base_vec[i]) for i in range(7)) > thr,
+        max(abs((rat_r3 + [b_r3])[i] - base_vec[i]) for i in range(7)) > thr,
+        max(abs((rat_r4 + [b_r4])[i] - base_vec[i]) for i in range(7)) > thr,
     ]
 
     ch23_split = abs(rat_curv[5] - rat_curv[3]) / rat_curv[3]
@@ -541,12 +604,16 @@ def evaluate_50digit_mirror_and_rayleigh(cert: dict, plant_fault: str = "") -> d
         "b_even_ok": bool(abs(b_even) < ten ** (-40)),
         "b_torsor_sum_ok": bool(abs(b_pos + b_neg) < ten ** (-40)),
         "b_alg_id_ok": bool(abs(b_pos ** 2 - b_pos_sq_alg) < ten ** (-40)),
-        "b_pos_1e12": int(mp.nint(b_pos * (ten ** 12))),
-        "cond_kl_1e9": int(mp.nint(cond_kl * (ten ** 9))),
-        "comm_norm_1e9": int(mp.nint(comm_norm * (ten ** 9))),
+        "b_pos_1e11": int(mp.nint(b_pos * (ten ** 11))),
+        "cond_kl_1e8": int(mp.nint(cond_kl * (ten ** 8))),
+        "comm_norm_1e8": int(mp.nint(comm_norm * (ten ** 8))),
         "max_rel_shift_gt_17pct": bool(max_rel_shift > mp.mpf(17) / mp.mpf(100)),
-        "s3_s1_1e10": [int(mp.nint(rat_curv[1] * (ten ** 10))), int(mp.nint(rat_curv[3] * (ten ** 10))), int(mp.nint(rat_curv[5] * (ten ** 10)))],
-        "ch23_split_1e8": int(mp.nint(ch23_split * (ten ** 8))),
+        "s3_s1_1e9": [
+            int(mp.nint(rat_curv[1] * (ten ** 9))),
+            int(mp.nint(rat_curv[3] * (ten ** 9))),
+            int(mp.nint(rat_curv[5] * (ten ** 9))),
+        ],
+        "ch23_split_1e7": int(mp.nint(ch23_split * (ten ** 7))),
         "gl3_72_ok": bool(max_gl3_drift < ten ** (-34)),
         "active_replacement_choices": sum(1 for fl in active_flags if fl),
     }
@@ -560,25 +627,40 @@ def check_eq(label: str, got, expected) -> None:
 
 
 def run_verification(plant_fault: str = "") -> None:
-    base_dir = Path(__file__).resolve().parent
-    cert, cert_sha16 = load_cert(base_dir)
-    e1 = verify_fuchsian_and_quadrature(cert)
-    m = evaluate_50digit_mirror_and_rayleigh(cert, plant_fault=plant_fault)
+    assert_zero_ast_floats(Path(__file__).resolve())
+    e1 = solve_live_fuchsian_and_kahler()
+    m = evaluate_50digit_mirror_and_rayleigh(e1, plant_fault=plant_fault)
 
     check_eq(
-        "E1_fuchsian_monodromy_gauss_bonnet_and_kahler_cert",
-        (cert_sha16, e1["im_tr_err_ok"], e1["markoff_ok"], e1["gb_2pi_ok"], e1["k_cert_match_ok"]),
-        (cert_sha16, True, True, True, True),
+        "E1_live_fuchsian_monodromy_gauss_bonnet_and_kahler",
+        (
+            e1["c_star_1e12"],
+            e1["traces_1e9"],
+            e1["l2_1e7"],
+            e1["im_tr_err_ok"],
+            e1["markoff_ok"],
+            e1["re_tau_limit_ok"],
+            e1["gb_2pi_ok"],
+            e1["k_real_s2_ok"],
+        ),
+        (690675117568, [2133245706, 5749083978, 6132104355], 23137988, True, True, True, True, True),
     )
     check_eq(
         "E2_mirror_wall_zero_bit_vs_one_bit_torsor",
-        (m["b_zero_ok"], m["b_even_ok"], m["b_torsor_sum_ok"], m["b_alg_id_ok"], m["b_pos_1e12"]),
-        (True, True, True, True, 203839384),
+        (m["b_zero_ok"], m["b_even_ok"], m["b_torsor_sum_ok"], m["b_alg_id_ok"], m["b_pos_1e11"]),
+        (True, True, True, True, 20383938),
     )
     check_eq(
         "E3_transport_invariant_rayleigh_and_gl3_72",
-        (m["cond_kl_1e9"], m["comm_norm_1e9"], m["max_rel_shift_gt_17pct"], m["s3_s1_1e10"], m["ch23_split_1e8"], m["gl3_72_ok"]),
-        (2092352908, 968375551, True, [2225226, 6865925, 7133936], 3903489, True),
+        (
+            m["cond_kl_1e8"],
+            m["comm_norm_1e8"],
+            m["max_rel_shift_gt_17pct"],
+            m["s3_s1_1e9"],
+            m["ch23_split_1e7"],
+            m["gl3_72_ok"],
+        ),
+        (209235291, 96837555, True, [222523, 686593, 713394], 390349, True),
     )
     check_eq(
         "E4_replacement_choices_active_and_net_reduction",

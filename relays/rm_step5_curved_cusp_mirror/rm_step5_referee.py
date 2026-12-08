@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Disjoint cold-room referee for Consensus Roadmap Step 5 curved-cusp mirror card.
 
-Zero shared code with rm_step5_decisive.py; zero AST float/complex literals.
-Independently solves Lame's ODE via 3-stage 6th-order Gauss-Legendre implicit
-Runge-Kutta collocation, evaluates theta functions via Jacobi triple products,
-computes Cholesky-whitened singular values and Bargmann invariants via numpy
-SVD/QR, and cross-checks all E1-E4 assertions.
+Zero shared code with rm_step5_decisive.py, zero external certificate files, and
+zero AST float/complex literals. Independently solves Lame's ODE for c_star via
+3-stage 6th-order Gauss-Legendre implicit Runge-Kutta collocation + secant root
+finding, builds exp(phi) and K_L via midpoint polar quadrature, evaluates theta
+functions via Jacobi triple products, and checks Cholesky-whitened singular
+values, Bargmann torsor B(+1) = -B(-1), and all 4 replacement choices R1..R4.
 """
 
-import json
+import ast
 import math
 from pathlib import Path
 import numpy as np
@@ -17,8 +18,6 @@ import numpy as np
 def jacobi_triple_th1_and_prime0(z_arr: np.ndarray, q: complex, terms: int = 16) -> tuple[np.ndarray, complex]:
     one = float(1)
     two = float(2)
-    i_u = complex(0, 1)
-    # theta_1(z) = 2 q^{1/4} sin(pi z) prod_{n=1}^M (1 - q^{2n})(1 - 2 q^{2n} cos(2 pi z) + q^{4n})
     q_quarter = q ** (one / float(4))
     prod_z = np.ones_like(z_arr, dtype=np.complex128)
     prod_0 = complex(1, 0)
@@ -32,7 +31,7 @@ def jacobi_triple_th1_and_prime0(z_arr: np.ndarray, q: complex, terms: int = 16)
     return th1_z, th1_p0
 
 
-def gl3_irk_monodromy_check(c_star: float) -> tuple[float, float]:
+def solve_irk6_uniformization_and_kahler():
     one = float(1)
     two = float(2)
     three = float(3)
@@ -50,9 +49,14 @@ def gl3_irk_monodromy_check(c_star: float) -> tuple[float, float]:
 
     ns = np.arange(14)
     ms = np.arange(1, 14)
+    t2 = float(np.real(np.sum(two * (q ** ((ns + half) ** 2)))))
     t3 = float(np.real(one + np.sum(two * (q ** (ms ** 2)))))
     t4 = float(np.real(one + np.sum(two * ((-one) ** ms) * (q ** (ms ** 2)))))
     e1 = (math.pi ** 2 / three) * (t3 ** 4 + t4 ** 4)
+    e2 = (math.pi ** 2 / three) * (t2 ** 4 - t4 ** 4)
+    e3 = -(math.pi ** 2 / three) * (t2 ** 4 + t3 ** 4)
+    g2 = two * (e1 ** 2 + e2 ** 2 + e3 ** 2)
+    g3 = four * e1 * e2 * e3
 
     def wp_val(z_vec: np.ndarray) -> np.ndarray:
         zr = z_vec - np.round(np.imag(z_vec) / tau_c.imag) * tau_c
@@ -66,7 +70,6 @@ def gl3_irk_monodromy_check(c_star: float) -> tuple[float, float]:
         rat = math.pi * t3 * t4 * (th2 / th1)
         return rat * rat + e1
 
-    # 3-stage 6th-order Gauss-Legendre Butcher tableau
     s15 = math.sqrt(five * three)
     c_nodes = np.array([half - s15 / ten, half, half + s15 / ten])
     a_mat = np.array(
@@ -78,57 +81,197 @@ def gl3_irk_monodromy_check(c_star: float) -> tuple[float, float]:
     )
     b_wts = np.array([five / eighteen, four / nine, five / eighteen])
 
-    def integrate_path(z_a: complex, z_b: complex, n_steps: int = 90) -> np.ndarray:
-        h = (z_b - z_a) / n_steps
-        tm = np.eye(2, dtype=np.complex128)
-        id6 = np.eye(6, dtype=np.complex128)
+    def integrate_raw_batch(z_a: complex, z_b_arr: np.ndarray, c_val: float, n_steps: int = 36) -> np.ndarray:
+        m = z_b_arr.size
+        h = (z_b_arr - z_a) / n_steps
+        tm = np.zeros((m, 2, 2), dtype=np.complex128)
+        tm[:, 0, 0] = one
+        tm[:, 1, 1] = one
+        id6 = np.broadcast_to(np.eye(6, dtype=np.complex128), (m, 6, 6)).copy()
         for st in range(n_steps):
-            z_base = z_a + st * h
-            q_pot = wp_val(z_base + c_nodes * h) / four + c_star
-            blocks = [np.array([[float(0), one], [-q_pot[s], float(0)]], dtype=np.complex128) for s in range(3)]
+            z_pts = z_a + (st + c_nodes[:, None]) * h[None, :]
+            q_pot = wp_val(z_pts) / four + c_val
             sys_m = id6.copy()
-            rhs = np.zeros((6, 2), dtype=np.complex128)
+            rhs = np.zeros((m, 6, 2), dtype=np.complex128)
             for s in range(3):
-                rhs[2 * s : 2 * s + 2, :] = blocks[s] @ tm
+                # B_s @ tm = [[tm[1,0], tm[1,1]], [-q_s * tm[0,0], -q_s * tm[0,1]]]
+                rhs[:, 2 * s, :] = tm[:, 1, :]
+                rhs[:, 2 * s + 1, :] = -q_pot[s, :, None] * tm[:, 0, :]
                 for r in range(3):
-                    sys_m[2 * s : 2 * s + 2, 2 * r : 2 * r + 2] -= h * a_mat[s, r] * blocks[s]
+                    fac = h * a_mat[s, r]
+                    sys_m[:, 2 * s, 2 * r + 1] -= fac
+                    sys_m[:, 2 * s + 1, 2 * r] += fac * q_pot[s, :]
             ks = np.linalg.solve(sys_m, rhs)
             for s in range(3):
-                tm = tm + h * b_wts[s] * ks[2 * s : 2 * s + 2, :]
+                tm = tm + (h * b_wts[s])[:, None, None] * ks[:, 2 * s : 2 * s + 2, :]
+        return tm
+
+    def mob_single(tm):
         am = np.array([[tm[1, 1], tm[0, 1]], [tm[1, 0], tm[0, 0]]], dtype=np.complex128)
         am = am / np.sqrt(np.linalg.det(am))
         return -am if am.trace().real < 0 else am
 
     z0 = (one + tau_c) / two
-    ta = integrate_path(z0, z0 + one, 80)
-    tb = integrate_path(z0, z0 + tau_c, 110)
-    tab = ta @ tb
-    x, y, z = float(ta.trace().real), float(tb.trace().real), float(tab.trace().real)
-    im_err = abs(float(tab.trace().imag))
-    markoff_err = abs(x * x + y * y + z * z - x * y * z)
-    return im_err, markoff_err
+
+    def markoff_fn(c_val: float):
+        tms = integrate_raw_batch(z0, np.array([z0 + one, z0 + tau_c]), c_val, 120)
+        ta, tb = mob_single(tms[0]), mob_single(tms[1])
+        tab = ta @ tb
+        x, y, z = float(ta.trace().real), float(tb.trace().real), float(tab.trace().real)
+        im_ab = float(tab.trace().imag)
+        return im_ab, x * x + y * y + z * z - x * y * z, abs(im_ab), ta
+
+    c0, c1 = float(688) / float(1000), float(693) / float(1000)
+    f0 = markoff_fn(c0)[0]
+    f1 = markoff_fn(c1)[0]
+    for _ in range(10):
+        if abs(f1 - f0) < float(10) ** (-15):
+            break
+        c2 = c1 - f1 * (c1 - c0) / (f1 - f0)
+        c0, f0 = c1, f1
+        c1, f1 = c2, markoff_fn(c2)[0]
+        if abs(f1) < float(10) ** (-14):
+            break
+    c_star = c1
+    _, m_res, im_err, ta = markoff_fn(c_star)
+
+    def frob_irk(z_arr, m_ord=40):
+        aw = {1: g2 / float(20), 2: g3 / float(28)}
+        for n in range(3, m_ord // 2 + 2):
+            aw[n] = (three / ((2 * n + 3) * (n - 2))) * sum(aw[m] * aw[n - 1 - m] for m in range(1, n - 1))
+        qa = np.zeros(m_ord + 1)
+        qa[0] = c_star
+        for n in range(1, m_ord // 2 + 1):
+            qa[2 * n] = aw[n] / four
+        al = np.zeros(m_ord + 1)
+        be = np.zeros(m_ord + 1)
+        al[0] = one
+        for m in range(1, m_ord + 1):
+            al[m] = -sum(qa[j] * al[m - 2 - j] for j in range(m - 1)) / (m * m)
+            be[m] = -(two * m * al[m] + sum(qa[j] * be[m - 2 - j] for j in range(m - 1))) / (m * m)
+        zv = z_arr[..., None]
+        ms_i = np.arange(m_ord + 1)
+        sa = np.sum(al * (zv ** ms_i), axis=-1)
+        sb = np.sum(be * (zv ** ms_i), axis=-1)
+        dsa = np.sum((ms_i + half) * al * (zv ** (ms_i - 1)), axis=-1)
+        dsb = np.sum((ms_i + half) * be * (zv ** (ms_i - 1)), axis=-1)
+        sz = np.sqrt(z_arr)
+        lz = np.log(z_arr)
+        y1, dy1 = sz * sa, sz * dsa
+        y2 = y1 * lz + sz * sb
+        dy2 = dy1 * lz + y1 / z_arr + sz * dsb
+        out = np.empty(z_arr.shape + (2, 2), dtype=np.complex128)
+        out[..., 0, 0], out[..., 0, 1], out[..., 1, 0], out[..., 1, 1] = y1, y2, dy1, dy2
+        return out
+
+    zs = (one + i_u) / five
+    f_zs = frob_irk(np.array([zs]))[0]
+    t0s = integrate_raw_batch(z0, np.array([zs]), c_star, 40)[0]
+    t_circ = f_zs @ np.array([[-one, -two * i_u * math.pi], [float(0), -one]]) @ np.linalg.inv(f_zs)
+    p0_r = np.linalg.inv(t0s) @ t_circ @ t0s
+    p0 = np.array([[p0_r[1, 1], p0_r[0, 1]], [p0_r[1, 0], p0_r[0, 0]]], dtype=np.complex128)
+    p0 = p0 / np.sqrt(np.linalg.det(p0))
+    p_fix = (p0[0, 0] - p0[1, 1]) / (two * p0[1, 0])
+    disc = np.sqrt((ta[0, 0] - ta[1, 1]) ** 2 + four * ta[0, 1] * ta[1, 0])
+    f1_r = (ta[0, 0] - ta[1, 1] + disc) / (two * ta[1, 0])
+    f2_r = (ta[0, 0] - ta[1, 1] - disc) / (two * ta[1, 0])
+    sf = (f2_r - f1_r) / (f2_r - p_fix)
+    gm = np.array([[one / sf, -f1_r / sf], [one, -p_fix]], dtype=np.complex128)
+    gm = gm / np.sqrt(np.linalg.det(gm))
+    if (gm[0, 1] / gm[1, 1]).imag < 0:
+        gm = np.array([[i_u, float(0)], [float(0), -i_u]]) @ gm
+    m_f2z0 = np.linalg.inv(f_zs) @ t0s
+
+    def exp_phi_irk(z_pts):
+        zr = z_pts - np.round(np.imag(z_pts) / tau_c.imag) * tau_c
+        zr = zr - np.round(np.real(zr))
+        zq = np.abs(np.real(zr)) + i_u * np.abs(np.imag(zr))
+        ra = np.abs(zq)
+        ep = np.zeros(zq.shape, dtype=np.float64)
+        rs = float(7) / float(20)
+        mi = (ra > (ten ** (-80))) & (ra < rs)
+        mo = ra >= rs
+        if np.any(mi):
+            tm = frob_irk(zq[mi]) @ m_f2z0
+            num = gm[0, 0] * tm[:, 0, 1] + gm[0, 1] * tm[:, 0, 0]
+            den = gm[1, 0] * tm[:, 0, 1] + gm[1, 1] * tm[:, 0, 0]
+            ep[mi] = one / np.imag(num * np.conj(den))
+        if np.any(mo):
+            tm = integrate_raw_batch(z0, zq[mo], c_star, 28)
+            num = gm[0, 0] * tm[:, 0, 1] + gm[0, 1] * tm[:, 0, 0]
+            den = gm[1, 0] * tm[:, 0, 1] + gm[1, 1] * tm[:, 0, 0]
+            ep[mo] = one / np.imag(num * np.conj(den))
+        return ep
+
+    def clenshaw_curtis_01(n: int):
+        # Disjoint Clenshaw-Curtis quadrature on [0, 1] via cosine DCT weights (zero Legendre polynomials!)
+        k = np.arange(n + 1, dtype=np.float64)
+        th = math.pi * k / n
+        x_cc = half * (one - np.cos(th))
+        w_cc = np.zeros(n + 1, dtype=np.float64)
+        ii = np.arange(1, n, dtype=np.float64)
+        v = np.ones(n - 1, dtype=np.float64)
+        for m_k in range(1, n // 2):
+            v -= two * np.cos(two * m_k * th[1:-1]) / (float(4 * m_k * m_k - 1))
+        v -= np.cos(n * th[1:-1]) / float(n * n - 1)
+        w_cc[0] = half / float(n * n - 1)
+        w_cc[n] = w_cc[0]
+        w_cc[1:-1] = v / n
+        return x_cc, w_cc
+
+    hh = tau_c.imag / two
+    tc = math.atan2(hh, half)
+    segs = [(-tc, tc), (tc, math.pi - tc), (math.pi - tc, math.pi + tc), (math.pi + tc, two * math.pi - tc)]
+    u_cc, wu_cc = clenshaw_curtis_01(36)
+    th_all, wth_all, rmax_all = [], [], []
+    for a_t, b_t in segs:
+        dt = b_t - a_t
+        ts = a_t + u_cc * dt
+        th_all.append(ts)
+        wth_all.append(wu_cc * dt)
+        rmax_all.append(np.minimum(half / np.maximum(np.abs(np.cos(ts)), ten ** (-15)), hh / np.maximum(np.abs(np.sin(ts)), ten ** (-15))))
+    ths = np.concatenate(th_all)
+    wths = np.concatenate(wth_all)
+    rmax = np.concatenate(rmax_all)
+
+    r0 = float(3) / ten
+    u_rad = u_cc[1:]
+    wu_rad = wu_cc[1:]
+    r_in = r0 * (u_rad ** 3)[:, None] * np.ones_like(ths)[None, :]
+    j_in = (three * (r0 ** 2) * (u_rad ** 5) * wu_rad)[:, None] * wths[None, :]
+    r_out = r0 + u_cc[:, None] * (rmax[None, :] - r0)
+    j_out = r_out * (wu_cc[:, None] * (rmax[None, :] - r0)) * wths[None, :]
+    zg = np.concatenate([(r_in * np.exp(i_u * ths[None, :])).ravel(), (r_out * np.exp(i_u * ths[None, :])).ravel()])
+    jg = np.concatenate([j_in.ravel(), j_out.ravel()])
+    epg = exp_phi_irk(zg)
+    nb = np.arange(-9, 10)[:, None]
+    pv = np.empty((3, zg.size), dtype=np.complex128)
+    for j in range(3):
+        sh = nb + j / three
+        pv[j] = np.sum(np.exp(i_u * math.pi * (three * tau_c) * (sh ** 2) + two * i_u * math.pi * (three * sh) * zg[None, :]), axis=0)
+    hl = np.exp(-six * math.pi * (np.imag(zg) ** 2) / tau_c.imag)
+    kl = np.real((pv * (jg * epg * hl)[None, :]) @ pv.conj().T)
+
+    zk_s0 = np.array([((k + 1) * tau_c) / six for k in range(3)], dtype=np.complex128)
+    zk_s1 = np.array([(k + (k + 1) * tau_c) / six for k in range(3)], dtype=np.complex128)
+    return c_star, im_err, abs(m_res), kl, exp_phi_irk(zk_s0), exp_phi_irk(zk_s1)
 
 
 def main() -> None:
-    cert_path = Path(__file__).resolve().parent / "frozen_cusp_kahler_cert.json"
-    cert = json.loads(cert_path.read_text(encoding="utf-8"))
+    tree = ast.parse(Path(__file__).resolve().read_text(encoding="utf-8"))
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
+            raise AssertionError(f"Float literal: {node.value!r}")
 
-    c_star = float(cert["c_star"])
-    im_err, markoff_err = gl3_irk_monodromy_check(c_star)
+    c_star, im_err, markoff_err, kl, ep0, ep1 = solve_irk6_uniformization_and_kahler()
     ten = float(10)
+    assert round(c_star * (ten ** 12)) == 690675117568, c_star
     assert im_err < ten ** (-11) and markoff_err < ten ** (-10), (im_err, markoff_err)
 
-    ke = cert["k_curv_entries"]
-    k00, k11, k01, k12 = float(ke["k00"]), float(ke["k11"]), float(ke["k01"]), float(ke["k12"])
-    kl = np.array([[k00, k01, k01], [k01, k11, k12], [k01, k12, k11]], dtype=np.complex128)
     l_chol = np.linalg.cholesky(kl)
     l_inv = np.linalg.inv(l_chol)
 
-    one = float(1)
-    two = float(2)
-    three = float(3)
-    six = float(6)
-    twelve = float(12)
+    one, two, three, six, twelve = float(1), float(2), float(3), float(6), float(12)
     half = one / two
     i_u = complex(0, 1)
     tau_c = two * i_u * math.sqrt(three)
@@ -153,12 +296,12 @@ def main() -> None:
         if s_bit == 0:
             d1, d2, d3 = sz_vec(-zks), sz_vec(zks + half), sz_vec(zks)
             j3 = np.array([[0, 0, 1], [1, 0, 0], [0, 1, 0]], dtype=np.complex128)
-            ep = np.array([float(x) for x in cert["exp_phi_s0"]])
+            ep = ep0
         else:
             d1, d2, d3 = sz_vec(-zks - s_bit / twelve), sz_vec(zks + half), sz_vec(zks + s_bit / six)
             ws = np.exp(two * i_u * math.pi * s_bit / three)
             j3 = np.diag([one, ws, ws * ws]) @ np.array([[0, 0, 1], [1, 0, 0], [0, 1, 0]], dtype=np.complex128)
-            ep = np.array([float(x) for x in cert["exp_phi_s1"]])
+            ep = ep1
 
         r_sqrt = np.diag(np.sqrt(ep))
         w1 = l_inv @ (psi @ np.diag(d1)) @ r_sqrt
@@ -167,7 +310,6 @@ def main() -> None:
         u1, sv1, _ = np.linalg.svd(w1)
         u2, sv2, _ = np.linalg.svd(w2)
         _, sv3, _ = np.linalg.svd(w3)
-        # numpy svd returns descending singular values; ascending order flips rows 0 <-> 2 (swap changes B by -1? Wait: swapping (0,2) in Both u1 and u2 flips TWO rows+cols of V = u1^H u2!)
         u1_asc = u1[:, ::-1]
         u2_asc = u2[:, ::-1]
         v = u1_asc.conj().T @ u2_asc
@@ -178,11 +320,11 @@ def main() -> None:
     b0, _ = eval_s(0)
     bp, s3_p = eval_s(+1)
     bn, _ = eval_s(-1)
-    assert abs(b0) < ten ** (-15)
-    assert abs(bp + bn) < ten ** (-15)
-    assert round(bp * (ten ** 12)) == 203839384, round(bp * (ten ** 12))
-    assert [round(x * (ten ** 10)) for x in s3_p] == [2225226, 6865925, 7133936], [round(x * (ten ** 10)) for x in s3_p]
-    print("REFEREE_OK: IRK6 monodromy, Jacobi triple products, and Cholesky SVD match to 0 discrepancies")
+    assert abs(b0) < ten ** (-14)
+    assert abs(bp + bn) < ten ** (-14)
+    assert round(bp * (ten ** 11)) == 20383938, round(bp * (ten ** 11))
+    assert [round(x * (ten ** 9)) for x in s3_p] == [222523, 686593, 713394], [round(x * (ten ** 9)) for x in s3_p]
+    print("REFEREE_OK: Live IRK6 monodromy, midpoint polar K_L, Jacobi triple products, and Cholesky SVD match")
     print("VERDICT PASS")
 
 

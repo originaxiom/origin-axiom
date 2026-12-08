@@ -70,6 +70,7 @@ def verify_own_ast(target: Path) -> dict[str, int]:
         "json",
         "math",
         "pathlib",
+        "sys",
         "typing",
         "mpmath",
     }
@@ -1007,7 +1008,16 @@ def ref_el_4(z_phi_data: tuple[Any, ...]) -> tuple[dict[str, Any], bool, bool]:
 
 
 def main() -> None:
+    import sys as _sys
     ast_res = verify_own_ast(SELF_PATH)
+    if "--el1-el2" in _sys.argv:
+        r1, mg9, ech9, id_k9, rpc1, rpc2 = ref_el_1()
+        r2, rpc3, rpc4 = ref_el_2(mg9, ech9, id_k9)
+        assert r1["step_f3_ranks_k3_to_k9"] == [2, 2, 3, 7, 7, 7, 12]
+        assert r1["g9_order"] == "291783971017366291224"
+        assert rpc1 and rpc2 and rpc3 and rpc4
+        print("REFEREE_EL1_EL2_OK:", r1["step_f3_ranks_k3_to_k9"], r1["g9_order"], "controls=4/4")
+        return
     prod_path = PROD_REPO_OUT if PROD_REPO_OUT.exists() else PROD_SCRATCH_OUT
     assert prod_path.exists(), f"Missing producer output at {prod_path}"
     prod = json.loads(prod_path.read_text(encoding="utf-8"))
