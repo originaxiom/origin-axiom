@@ -5,7 +5,7 @@
  "commit": "3d872e3ca3eb2e8b7eba363b7bf829aae76763a3",
  "card_path": "relays/claims/CLAIM_2026-12-07_a2_frozen_census_1199_e8_two_register_lock_refiled.md",
  "title": "Frozen-census 1,199-manifold D_5/BD_5/C_4, Thurston F_25 gluing, and Fricke SL(2, F_25) two-register lock census (definitions fixed) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-10T18:15:52Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "d22f489f03c1985abe474af281d23d332c9a231b6abe87b3dfb75c525bbd0f02"

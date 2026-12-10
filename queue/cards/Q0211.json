@@ -5,7 +5,7 @@
  "commit": "3d872e3ca3eb2e8b7eba363b7bf829aae76763a3",
  "card_path": "relays/claims/CLAIM_2026-12-07_a2_peer_sm_r614_e6_27_singlet_and_stabilizers_refiled.md",
  "title": "Corrected blind cross-family verification of SM-R614: Bourbaki E_6 27 embedding, exact R^6 / Z^6 matter-parity count (1, 0, 0), compact stabilizers, and E5 census (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-10T18:15:52Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "0623bf32acdc63c19cc5b7385b2ee6979830380aa078c27f0ae84ee20a4dcd88"

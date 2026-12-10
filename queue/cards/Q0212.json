@@ -5,7 +5,7 @@
  "commit": "3d872e3ca3eb2e8b7eba363b7bf829aae76763a3",
  "card_path": "relays/claims/CLAIM_2026-12-07_a2_step5b_frame_c_joints_c02_c03_c04_c07_c08_refiled.md",
  "title": "Locked Roadmap Step 5B Frame C joint audit: irreducibility of C02, C03, C04, C07, and C08 via explicit class-preserving countermodels (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-10T18:15:52Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "b0c5029ba26d31c2db5e0aa2c16e9863a84923a4648ed3d8f851ff0cad86f9e6"

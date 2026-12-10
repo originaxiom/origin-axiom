@@ -1971,3 +1971,12 @@
 {"at": "2026-12-08T17:09:33Z", "branch": null, "card": "Q0222", "text": "Q0222 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-08T17:14:31Z", "branch": null, "card": "Q0223", "text": "Q0223 REPRODUCED (deciding: True)"}
 {"at": "2026-12-08T17:14:31Z", "branch": null, "card": "Q0223", "text": "Q0223 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0210", "text": "Q0210 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0210.md on the queue's branch"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0211", "text": "Q0211 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0211.md on the queue's branch"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0212", "text": "Q0212 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0212.md on the queue's branch"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0210", "text": "Q0210 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0210", "text": "Q0210 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0211", "text": "Q0211 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0211", "text": "Q0211 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0212", "text": "Q0212 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0212", "text": "Q0212 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
