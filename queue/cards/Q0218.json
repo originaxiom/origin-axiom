@@ -5,7 +5,7 @@
  "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step2_frame_c_four_options_and_c01_bifurcation.md",
  "title": "Live zero-certificate Frame C second computation across all four declared options (28/28 A15 agreement, binary64 cusp-underflow rejection, rational cusp limit, and Lyndon C01 measure bifurcation) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-11T17:07:40Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "5c1f5e48859da971bf5fc9392fe39376b824bfc733a24ffb617bd3b31b1d6643"
