@@ -5,7 +5,7 @@
  "commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
  "card_path": "relays/claims/CLAIM_2026-12-08_ax_w1_infinite_weave_transience_and_bisimulation_quotient.md",
  "title": "Infinite AX-W1 primitive necklace-weave transience, trace=6 non-lumpability, and exact T<=128 Markov bisimulation readout quotient (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-11T00:59:46Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "a1ed43d2c63fcf6dd4f053beaf9eec1fd75f3586ef3d7e92397fe7b062296c56"

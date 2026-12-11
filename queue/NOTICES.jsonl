@@ -1980,3 +1980,15 @@
 {"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0211", "text": "Q0211 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0212", "text": "Q0212 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-10T18:15:52Z", "branch": null, "card": "Q0212", "text": "Q0212 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0213", "text": "Q0213 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0213.md on the queue's branch"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0214", "text": "Q0214 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0214.md on the queue's branch"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0215", "text": "Q0215 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0215.md on the queue's branch"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0216", "text": "Q0216 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0216.md on the queue's branch"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0213", "text": "Q0213 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0213", "text": "Q0213 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0214", "text": "Q0214 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0214", "text": "Q0214 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0215", "text": "Q0215 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0215", "text": "Q0215 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0216", "text": "Q0216 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-11T00:59:46Z", "branch": null, "card": "Q0216", "text": "Q0216 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
