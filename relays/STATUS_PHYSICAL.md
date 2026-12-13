@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: relational observation plan b90b278ea, shared-source audit of B1600 and B2000 under P-887
-needs: independent review of the relative parity argument and the offered Q0224 and Q0225 proofs
-next push: internal alignment or response evidence, review correction or seat message
+on: P-887 relational observation, five quaternion supports reachable under joint level-five transport
+needs: independent review of the frame transport, interrogation and conjugacy proof
+next push: reference retention test, review correction or seat message
+
+2026-12-13. See relays/claims/physical_five_supports/REPORT.md. One source reaches every level-five quaternion frame under an explicit action on maps. A relative probe separates the five supports and resets. The collision class survives every common continuation. The exact producer check passed, the fixed-target control reached only 24 frames and failed as intended. An automatic coupling and a subsystem retaining the reference remain open. Zero of nineteen.
 
 2026-12-13. See PHYSICAL_TO_MAIN_2026-12-13_SHARED_SOURCE_AND_JOINING.md. For two histories of one marked Q8 pair the NI-3 commutator trace reads the parity of their relative word. Re-basing one cyclic history alone can change it. Wider collision channels cost more than reversible re-marking of that pair. Producer hand argument only. The larger table is preserved. Zero of nineteen.
 
