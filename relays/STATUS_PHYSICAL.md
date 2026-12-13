@@ -1,9 +1,11 @@
 seat: physical
 read: M40
-state: producing on locked roadmap step 3
-on: filed the common integer-register readout after a written shear; step 3 charged stationary producer results await independent review
-needs: intake and independent review of both new cards and Q0182, Q0188, Q0196, Q0198, Q0200, Q0201, Q0202, Q0203, Q0204 and Q0205; Schur-core transport, a physical state selection, magnetic variation and gravitational backreaction
-next push: source-law evidence, queue correction or seat message
+state: working
+on: submitted three marked directions and the six Listening 37 moves for review
+needs: independent review of the new card. Q0182, Q0188, Q0196, Q0198 and Q0200 through Q0207 at banking as of queue 06185b887
+next push: response-law evidence, review correction or seat message
+
+2026-12-13. The six trace moves admit an integral description by signed exchanges of primitive directions, unique modulo common SL(2,Z) on the positive integral Markoff sector. All first moves from equal intersections double one pairwise magnitude while the total stays conjugate. The ordered factors, physical use of exchanges and scheduling remain assumptions. Q0208 was independently re-derived and extended by AGY, Q0209 had no peer note within the window. Both remain outside banking. Zero of nineteen.
 
 2026-12-05. A writer composed of legal inverse shears sets a relative placement on the two records. A common later word and one final shear read it with no depth-dependent probe. The physical clock, schedule and detector remain open. Producer proof and control filed. Zero of nineteen.
 
