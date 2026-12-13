@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, reversible receiver laws and post-reset readout
-needs: independent review of the receiver classification, frame identification and observable after reset
-next push: activation and joint dynamics audit, review correction or seat message
+on: P-887 transport and return laws, distinguishing position reset from full identity
+needs: independent review of the braid argument and the two move-sensitive loop types
+next push: test of closed records on a finer history space, review correction or seat message
+
+2026-12-13. See relays/claims/physical_return_laws/REPORT.md. Only three of 30 endpoint rules respect the letter braid and all telescope. For a full action retaining the actual move, nontrivial detection at the reference forces faithful stabilizer transport. The inactive type remains admissible. Exact reversal undoes a full update. Stationarity and idempotence give different answers for the cyclic mixture. Producer checks and failing braid control recorded. Zero of nineteen.
 
 2026-12-13. See relays/claims/physical_relational_memory/REPORT.md. Five bare positions admit only the inactive law in the tested class. A framed receiver also admits two inverse responses, with the same binary distinction after restoring the source. All 28,800 producer trials passed. Moving both frames together lost the contrast as expected. The occurrence of the interaction, preparation, relative control and time scale remain supplied. Zero of nineteen.
 
