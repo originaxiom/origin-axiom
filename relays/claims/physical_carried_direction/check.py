@@ -76,6 +76,16 @@ def pattern(t):
     return x == y, y == z, x == z
 
 
+def scalar_return(g, m):
+    h = I
+    for a in range(1, m+1):
+        h = mul(g, h, m)
+        for s in (1, -1):
+            if h == (s % m, 0, 0, s % m):
+                return a, s
+    sys.exit("FAIL: scalar return beyond predicted bound")
+
+
 def at_five(plant):
     group = words(5)
     xs = sorted({move(g, support(5)) for g in group}, key=sorted)
@@ -145,7 +155,46 @@ def at_five(plant):
     vectors = {(a, b) for a, b in product(range(5), repeat=2) if (a, b) != (0, 0)}
     check({p for p in vectors if vec(golden, p, 5) == tuple(-v % 5 for v in p)}
           == {(1, 2), (2, 4), (3, 1), (4, 3)}, "golden twins")
-    return bad, visible
+    outcomes = Counter()
+    varied = 0
+    for g, word in group.items():
+        steps, sign = scalar_return(g, 5)
+        outcomes[sign] += 1
+        # Precompute a single circuit by updating the actual subgroups.
+        circuit = {(t, p): run(word, t, p) for t in triples for p in ps}
+        for x, y in product(xs, repeat=2):
+            if x == y:
+                continue
+            outputs = set()
+            for p in ps:
+                state = ((x, y, x), p)
+                for _ in range(steps):
+                    state = circuit[state]
+                (ref, source, memory), q = state
+                check((ref, memory, q) == (x, x, p), "incomplete return")
+                check((source == y) == (sign == 1), "wrong sign response")
+                check(source == move(d[p, y, x], x) if sign < 0 else source == y,
+                      "wrong relative output")
+                outputs.add(source)
+            varied += len(outputs) > 1
+    check(outcomes == {1: 45, -1: 75} and varied > 0, "sign count or variation")
+    return bad, visible, varied
+
+
+def noncommuting():
+    # The direction is the upper line. Work in its co-moving coordinates.
+    x = support(25)
+    u, v = L, power(R, 5, 25)
+    initial = move(u, x, 25)
+    word = "LrL"*4
+    check(matrix(word, 25) == I, "twist matrix")
+    for a in reversed(word):
+        if a == "L":
+            u = mul(v, u, 25)
+        else:
+            b, c, d, e = u
+            v = mul((e, -c, -d, b), v, 25)
+    check(move(u, x, 25) != initial, "lost noncommuting witness")
 
 
 def at_depth(word, m, s):
@@ -173,12 +222,16 @@ def at_depth(word, m, s):
 
 def main():
     check(sys.argv[1:] in ([], ["--reset-at-letter"]), "unknown argument")
-    bad, visible = at_five(bool(sys.argv[1:]))
+    bad, visible, varied = at_five(bool(sys.argv[1:]))
+    noncommuting()
     total = 0
     lifts = words(25)
     check(len(lifts) == 15000, "lift size")
     for g in lifts:
         a, b, c, d = (v % 5 for v in g)
+        period, sign = scalar_return((a, b, c, d), 5)
+        period2, sign2 = scalar_return(g, 25)
+        check(period2 in (period, 5*period) and sign2 == sign, "scalar lift")
         if (a+d) % 5 not in (2, 3) or (b == c == 0 and a == d):
             continue
         s = 1 if (a+d) % 5 == 2 else -1
@@ -193,6 +246,8 @@ def main():
     print(f"DECISIVE: reset braid failures {bad}/125, equality patterns differ {visible}/125")
     print("DECISIVE: fixed lines 0:40 1:48 2:30 6:2, signed return probes 240/240")
     print("DECISIVE: lifts 6000/6000, LR negative and LR^5 positive at 25 and 125")
+    print(f"DECISIVE: 45 positive 75 negative, 14400/14400 equality probes, varied outputs {varied}/2400")
+    print("DECISIVE: scalar lift signs 15000/15000, noncommuting identity-word source moved")
 
 
 if __name__ == "__main__":
