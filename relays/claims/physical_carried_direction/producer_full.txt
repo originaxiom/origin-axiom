@@ -1,0 +1,17 @@
+Producer check of 00a4576d05030687c16cde27860d20692c3a47db
+script SHA-256 9165f0a17d647474ba4dd09ea2e66a0366834b8142024010e1ecb7ce8afcb6f1
+
+python3 relays/claims/physical_carried_direction/check.py
+DECISIVE: fixed charts 6/36 pass, carried braid 750/750, all inverse checks pass
+DECISIVE: reset braid failures 97/125, equality patterns differ 56/125
+DECISIVE: fixed lines 0:40 1:48 2:30 6:2, signed return probes 240/240
+DECISIVE: lifts 6000/6000, LR negative and LR^5 positive at 25 and 125
+DECISIVE: 45 positive 75 negative, 14400/14400 equality probes, varied outputs 1500/2400
+DECISIVE: scalar lift signs 15000/15000, noncommuting identity-word source moved
+exit 0
+stdout SHA-256 8cd9eb2a148782e49c90608aa09bad2b598fc9710bd233f89c2be81bd1ec115b
+
+python3 relays/claims/physical_carried_direction/check.py --reset-at-letter
+FAIL: letter reset violates the braid
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
