@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 transport and return laws, distinguishing position reset from full identity
-needs: independent review of the braid argument and the two move-sensitive loop types
-next push: test of closed records on a finer history space, review correction or seat message
+on: P-887 relational observation, comparing returns across powers of five
+needs: independent review of the quotient proof and paired response
+next push: test whether a generated relation supplies a relative move, review correction or seat message
+
+2026-12-13. See relays/claims/physical_quaternion_refinements/REPORT.md. Two primitive words with the same letter counts and identity action modulo five fix all versus no supports modulo 25. The construction extends to every depth. Agreement detects the difference with an equal reference, loses it with an independent uniform one. All 78125 producer displacement checks passed and the projection control failed as required. No physical preparation derived. Zero of nineteen.
 
 2026-12-13. See relays/claims/physical_return_laws/REPORT.md. Only three of 30 endpoint rules respect the letter braid and all telescope. For a full action retaining the actual move, nontrivial detection at the reference forces faithful stabilizer transport. The inactive type remains admissible. Exact reversal undoes a full update. Stationarity and idempotence give different answers for the cyclic mixture. Producer checks and failing braid control recorded. Zero of nineteen.
 
