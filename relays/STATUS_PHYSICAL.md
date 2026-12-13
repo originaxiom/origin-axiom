@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, relative transport and reversible memory
-needs: independent review of the retraction argument and conditional transfer
-next push: reciprocal dynamics test, review correction or seat message
+on: P-887 relational observation, cross-parent transport and reciprocal dynamics
+needs: independent review of the six-setting minimum and all-depth word proof
+next push: test changing directions supplied by the letters, review correction or seat message
+
+2026-12-13. See relays/claims/physical_six_directions/REPORT.md. A common mark with six settings is necessary and sufficient in the universal transporter class. Initialized transfers agree for all six. Exchange reversal and the same successful transfer allow distinct later responses. The inner kernel was checked through 125, and the direction-blind shear control failed as required. No physical dynamics selected. Zero of nineteen.
 
 2026-12-13. See relays/claims/physical_relative_transport/REPORT.md. Arrival, composition and covariance force the relative move within a common level-five parent. No extension to all parents under those conditions. A prepared third register retains a difference after source reset. Recovery and undo passed on 15625 inputs at 125, and reversed multiplication failed as intended. The interaction schedule remains supplied. Zero of nineteen.
 
