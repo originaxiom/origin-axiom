@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, five quaternion supports reachable under joint level-five transport
-needs: independent review of the frame transport, interrogation and conjugacy proof
-next push: reference retention test, review correction or seat message
+on: P-887 relational observation, reversible receiver laws and post-reset readout
+needs: independent review of the receiver classification, frame identification and observable after reset
+next push: activation and joint dynamics audit, review correction or seat message
+
+2026-12-13. See relays/claims/physical_relational_memory/REPORT.md. Five bare positions admit only the inactive law in the tested class. A framed receiver also admits two inverse responses, with the same binary distinction after restoring the source. All 28,800 producer trials passed. Moving both frames together lost the contrast as expected. The occurrence of the interaction, preparation, relative control and time scale remain supplied. Zero of nineteen.
 
 2026-12-13. See relays/claims/physical_five_supports/REPORT.md. One source reaches every level-five quaternion frame under an explicit action on maps. A relative probe separates the five supports and resets. The collision class survives every common continuation. The exact producer check passed, the fixed-target control reached only 24 frames and failed as intended. An automatic coupling and a subsystem retaining the reference remain open. Zero of nineteen.
 
