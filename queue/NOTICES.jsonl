@@ -2022,3 +2022,6 @@
 {"at": "2026-12-13T18:56:22Z", "branch": null, "card": "Q0226", "text": "Q0226: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-13_physical_five_supports.md (found on its branch)"}
 {"at": "2026-12-13T18:56:22Z", "branch": null, "card": "Q0226", "text": "Q0226 REPRODUCED (deciding: False)"}
 {"at": "2026-12-13T18:56:22Z", "branch": null, "card": "Q0226", "text": "Q0226 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-13T19:24:05Z", "branch": null, "card": "Q0227", "text": "Q0227: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-13_physical_relational_memory.md (found on its branch)"}
+{"at": "2026-12-13T19:24:05Z", "branch": null, "card": "Q0227", "text": "Q0227 REPRODUCED (deciding: False)"}
+{"at": "2026-12-13T19:24:05Z", "branch": null, "card": "Q0227", "text": "Q0227 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
