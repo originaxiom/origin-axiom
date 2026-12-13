@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: relational observation plan locked at b90b278ea, first boundary-equivalence and joint quotient results filed
-needs: review of the three-direction and relative-boundary proofs including the page extension, independently of the finite checks
-next push: response-law evidence, review correction or seat message
+on: relational observation plan b90b278ea, shared-source audit of B1600 and B2000 under P-887
+needs: independent review of the relative parity argument and the offered Q0224 and Q0225 proofs
+next push: internal alignment or response evidence, review correction or seat message
+
+2026-12-13. See PHYSICAL_TO_MAIN_2026-12-13_SHARED_SOURCE_AND_JOINING.md. For two histories of one marked Q8 pair the NI-3 commutator trace reads the parity of their relative word. Re-basing one cyclic history alone can change it. Wider collision channels cost more than reversible re-marking of that pair. Producer hand argument only. The larger table is preserved. Zero of nineteen.
 
 2026-12-13. Auroux §5 already has the intersection mutations as changes of paths. The new boundary test retains the inclusion maps. Equal kernels preserve a cyclic quotient and different kernels remove it. The closed-fibre comparison exposes the extra section choice. Geometry, joining and physical interrogation remain supplied or open. Zero of nineteen.
 
