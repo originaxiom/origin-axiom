@@ -1,0 +1,15 @@
+Producer check of 5addbd51221c07ebcf3cd495a3131042c46a31ae
+script SHA-256 47116509a5da4ed39348a37a53f0de84c75fd10280a85a045b407adac9c15fe3
+
+python3 relays/claims/physical_quaternion_refinements/check.py
+DECISIVE: G25=15000 supports=625 stabilizer=24 parents=5 children=125
+DECISIVE: shear lifts=125 same fifth power, translations decoded=78125/78125
+DECISIVE: each parent has 15 displacement orbits, all 14 nonzero orbits span
+DECISIVE: uniform marginals, paired matches 125->0/125, independent 125->125/15625
+exit 0
+stdout SHA-256 30f1216999b8a9f02944b1fc024e93effdaa4ac505862fa948e66a1310df5fdb
+
+python3 relays/claims/physical_quaternion_refinements/check.py --keep-coarse
+FAIL: expected 125 distinct children, saw 1
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
