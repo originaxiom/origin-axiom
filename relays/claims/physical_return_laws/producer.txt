@@ -1,0 +1,11 @@
+Source 9a36ceae7
+python3 -I -B relays/claims/physical_return_laws/check.py
+DECISIVE: endpoints 30 braid 3 flat 3
+DECISIVE: move 6 flat 3 faithful 3 gauge classes 2 enlarged 2
+DECISIVE: faithful return orders 1 2 3 counts 1 3 8 full reset identity
+DECISIVE: cyclic stationary 3 idempotent 1 of three tests
+exit 0
+
+python3 -I -B relays/claims/physical_return_laws/check.py --retain-plant
+FAIL: reversible endpoint plant breaks braid
+exit 1
