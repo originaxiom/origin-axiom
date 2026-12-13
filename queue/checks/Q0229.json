@@ -1,0 +1,128 @@
+{
+ "terms": {
+  "codes": [
+   "B1600"
+  ],
+  "words": [
+   "agree",
+   "coarse",
+   "equal",
+   "finer",
+   "image",
+   "letter"
+  ],
+  "words_left_out": [
+   "power",
+   "primitive",
+   "supports",
+   "totals",
+   "versus",
+   "words"
+  ]
+ },
+ "producer_sweep": "Checked accc41a68 and seat records for quaternion supports, congruence lifts, powers of five and earlier register towers. The October 18 faithful lift work treats compatible finite quotients of a different group. THE_WEAVE distinguishes the finite triangle ladder from other finite quotients.",
+ "topic": {
+  "regex": "B1600|agree|coarse|equal|finer|image|letter",
+  "verdict": "VERDICT topic-sweep /B1600|agree|coarse|equal|finer|image|letter/ (aliases: democratic): 337 of 1769 arcs on main match (NEGATIVE 48, OPEN 21, PROVED 267, RETRACTED 1); 188 register rows match (DECLINED 3, DONE 112, QUEUED 73)",
+  "matches": [
+   "B1600",
+   "B1724",
+   "B1788",
+   "B1868",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1952",
+   "B1959",
+   "B1962",
+   "B1982",
+   "B3",
+   "B9",
+   "B931",
+   "B940",
+   "B942",
+   "B944",
+   "B945",
+   "B946",
+   "B949",
+   "B955",
+   "B956",
+   "B959",
+   "B960",
+   "B962",
+   "B963",
+   "B968",
+   "B969",
+   "B978",
+   "B979",
+   "B985",
+   "B990",
+   "B993",
+   "B996",
+   "B997",
+   "P-720",
+   "P-776",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-850",
+   "P-853",
+   "P-854",
+   "P-856",
+   "P-859",
+   "P-860",
+   "P-861",
+   "P-866",
+   "P-868",
+   "P-870",
+   "P-871",
+   "P-872",
+   "P-873",
+   "P-874",
+   "P-882",
+   "P-885",
+   "P-887"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, one of my own candidates convicted of vacuity). (1",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "a412c659882d58e49e219fdbf7e1720b4495f70d",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.5,
+  "output_sha256": "30f1216999b8a9f0",
+  "decisive": {
+   "lines": 4,
+   "sha256": "30f1216999b8a9f0"
+  },
+  "control_exit": 1
+ }
+}
