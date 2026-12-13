@@ -1,0 +1,3 @@
+DECISIVE: depth-four marked endpoints and primitive continuations in box 589 3
+DECISIVE: distinct column lattices at fixed boundary 3
+DECISIVE: signed gluings of quotient order three and one 34 64
