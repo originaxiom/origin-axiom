@@ -1,0 +1,3 @@
+Reverse product at seed (-8, -9, 9, 10)
+First steps with one changed pair 6
+Second steps returning and advancing (12, 24)
