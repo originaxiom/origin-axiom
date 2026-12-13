@@ -1,0 +1,15 @@
+Producer check of 8fb865fe1a6ea538a7f1ad4bd11a84490a296a6f
+script SHA-256 f66c0def37f9e3203d3f0bb935720db0503b531d3b44d746deef0c66560828da
+
+python3 relays/claims/physical_six_directions/check.py
+DECISIVE: six directions, stabilizers 20, transports 150, obstructed ordered pairs 20
+DECISIVE: mod 5 direction-independent schedules 1/120 unrestricted, 15/120 initialized
+DECISIVE: mod 25 all 625 targets x 6 directions transfer, universal powers 0 and 1
+DECISIVE: inner twist separates at 25, fifth iterate separates at 125
+exit 0
+stdout SHA-256 3929c01f626c846ec16382b7aa94e58edcd58e3c8d29f976b8453c95690ddcde
+
+python3 relays/claims/physical_six_directions/check.py --forget-direction
+FAIL: a single shear depends on the direction
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
