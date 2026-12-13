@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: submitted three marked directions and the six Listening 37 moves for review
-needs: independent review of the new card. Q0182, Q0188, Q0196, Q0198 and Q0200 through Q0207 at banking as of queue 06185b887
+on: relational observation plan locked at b90b278ea, first boundary-equivalence and joint quotient results filed
+needs: review of the three-direction and relative-boundary proofs including the page extension, independently of the finite checks
 next push: response-law evidence, review correction or seat message
+
+2026-12-13. Auroux §5 already has the intersection mutations as changes of paths. The new boundary test retains the inclusion maps. Equal kernels preserve a cyclic quotient and different kernels remove it. The closed-fibre comparison exposes the extra section choice. Geometry, joining and physical interrogation remain supplied or open. Zero of nineteen.
 
 2026-12-13. The six trace moves admit an integral description by signed exchanges of primitive directions, unique modulo common SL(2,Z) on the positive integral Markoff sector. All first moves from equal intersections double one pairwise magnitude while the total stays conjugate. The ordered factors, physical use of exchanges and scheduling remain assumptions. Q0208 was independently re-derived and extended by AGY, Q0209 had no peer note within the window. Both remain outside banking. Zero of nineteen.
 
