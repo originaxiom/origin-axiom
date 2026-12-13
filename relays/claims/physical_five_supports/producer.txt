@@ -1,0 +1,10 @@
+Source a501f3907
+python3 -I -B relays/claims/physical_five_supports/check.py
+DECISIVE: frames 120 supports 5 ordinary 24 combined 120
+DECISIVE: writer period 5 return patterns 5 probe square identity
+DECISIVE: class counts by order 1=1920 2=960 4=1920 6=5760 10=1920 10=1920
+exit 0
+
+python3 -I -B relays/claims/physical_five_supports/check.py --omit-transport
+FAIL: combined orbit has 24 of 120 frames
+exit 1
