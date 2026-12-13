@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, cross-parent transport and reciprocal dynamics
-needs: independent review of the six-setting minimum and all-depth word proof
-next push: test changing directions supplied by the letters, review correction or seat message
+on: P-887 relational observation, carried direction and prepared comparison
+needs: independent review of the return law, braid controls and signed scope
+next push: active versus passive response test, review correction or seat message
+
+2026-12-14. See relays/claims/physical_carried_direction/REPORT.md. Letter reset fails 97 of 125 braid comparisons. Carrying the direction passes 750 of 750. All 14400 prepared comparisons at five read the same sign for a given matrix across the six directions. The full output can vary. The sign persists under lifting and was checked on all 15000 matrices at 25. The active gate remains supplied. Zero of nineteen.
 
 2026-12-13. See relays/claims/physical_six_directions/REPORT.md. A common mark with six settings is necessary and sufficient in the universal transporter class. Initialized transfers agree for all six. Exchange reversal and the same successful transfer allow distinct later responses. The inner kernel was checked through 125, and the direction-blind shear control failed as required. No physical dynamics selected. Zero of nineteen.
 
