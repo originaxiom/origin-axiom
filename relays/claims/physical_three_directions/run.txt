@@ -1,0 +1,3 @@
+DECISIVE: exact labelled steps and inverse checks 196608
+DECISIVE: unique lifts through depth four and Q0208 obstructions 46 2
+DECISIVE: integral lift criterion checks 2197
