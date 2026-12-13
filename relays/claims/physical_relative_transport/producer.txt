@@ -1,0 +1,15 @@
+Producer check of a284b4beb1176c063b47a318fba741e7e134cbb2
+script SHA-256 d8734ee85c7aee8745096e3434a9896ff88aa4f82fc18f0cfa1b1b0539ab494c
+
+python3 relays/claims/physical_relative_transport/check.py
+DECISIVE: mod 5 order-five subgroups=6 normal=0
+DECISIVE: mod 125 distinct children over one mod 5 support=15625
+DECISIVE: composition, rebasing, copy, reset, recovery and undo=15625/15625
+DECISIVE: order invisible at 25, commutator at 125=diag(26,101)
+exit 0
+stdout SHA-256 fa892aa2a267031374e66db632a7f2d8ce763127d6826f3b120568eed308795a
+
+python3 relays/claims/physical_relative_transport/check.py --reverse-product
+FAIL: reversed relative action
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
