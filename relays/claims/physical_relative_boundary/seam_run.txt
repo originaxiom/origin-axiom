@@ -1,0 +1,3 @@
+DECISIVE: transverse kernels realized 9
+DECISIVE: ordered kernel pairs of order three and one 9 72
+DECISIVE: common boundary transports 4374
