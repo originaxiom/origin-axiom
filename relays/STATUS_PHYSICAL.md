@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, comparing returns across powers of five
-needs: independent review of the quotient proof and paired response
-next push: test whether a generated relation supplies a relative move, review correction or seat message
+on: P-887 relational observation, relative transport and reversible memory
+needs: independent review of the retraction argument and conditional transfer
+next push: reciprocal dynamics test, review correction or seat message
+
+2026-12-13. See relays/claims/physical_relative_transport/REPORT.md. Arrival, composition and covariance force the relative move within a common level-five parent. No extension to all parents under those conditions. A prepared third register retains a difference after source reset. Recovery and undo passed on 15625 inputs at 125, and reversed multiplication failed as intended. The interaction schedule remains supplied. Zero of nineteen.
 
 2026-12-13. See relays/claims/physical_quaternion_refinements/REPORT.md. Two primitive words with the same letter counts and identity action modulo five fix all versus no supports modulo 25. The construction extends to every depth. Agreement detects the difference with an equal reference, loses it with an independent uniform one. All 78125 producer displacement checks passed and the projection control failed as required. No physical preparation derived. Zero of nineteen.
 
