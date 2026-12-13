@@ -1,0 +1,12 @@
+Source d95503e69
+python3 -I -B relays/claims/physical_relational_memory/check.py
+DECISIVE: bare 1 framed 3 enlarged 1
+DECISIVE: fixed 24 triples 32 spectrum 56 32 32
+DECISIVE: trials 28800 marked 5 joint 2 trace 2 -2 shear returns 1 0
+exit 0
+
+python3 -I -B relays/claims/physical_relational_memory/check.py --move-both
+DECISIVE: bare 1 framed 3 enlarged 1
+DECISIVE: fixed 24 triples 32 spectrum 56 32 32
+FAIL: departure lost after reset
+exit 1
