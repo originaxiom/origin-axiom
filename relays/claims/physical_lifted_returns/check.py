@@ -102,7 +102,7 @@ def orbits(moves, frames=None, require_phase=False):
                 continue
             blocks, lengths = [], []
             for a, b in zip(times, times[1:]+[times[0]+len(trace)]):
-                block = path(moves[trace[j]] for j in range(a, b))
+                block = path(moves[trace[j % len(trace)]] for j in range(a, b))
                 h = mul(inv(frames[trace[b % len(trace)]]), mul(block, frames[trace[a]]))
                 blocks.append(adapted(h, p))
                 lengths.append(b-a)
