@@ -1,0 +1,128 @@
+{
+ "terms": {
+  "codes": [],
+  "words": [
+   "costs",
+   "equal",
+   "exact",
+   "generation",
+   "memory",
+   "reading"
+  ],
+  "words_left_out": [
+   "return",
+   "returns",
+   "times",
+   "totals"
+  ]
+ },
+ "producer_sweep": "Searched accc41a68 and lane records for finite memory, return words, order and word area. Earlier cyclic lifts and additive registers do not decide the matched-total streaming task.",
+ "topic": {
+  "regex": "costs|equal|exact|generation|memory|reading",
+  "verdict": "VERDICT topic-sweep /costs|equal|exact|generation|memory|reading/ (aliases: democratic; the coupling tensor): 1013 of 1769 arcs on main match (NEGATIVE 162, OPEN 63, PROVED 783, RETRACTED 5); 444 register rows match (DECLINED 6, DONE 287, QUEUED 151)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1927",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1952",
+   "B1959",
+   "B1960",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1999",
+   "B3",
+   "B500",
+   "B58",
+   "B869",
+   "B884",
+   "B949",
+   "B978",
+   "B979",
+   "B980",
+   "B981",
+   "B982",
+   "B983",
+   "B984",
+   "B985",
+   "B986",
+   "B987",
+   "B988",
+   "B989",
+   "B990",
+   "B991",
+   "B992",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "B998",
+   "P-517",
+   "P-540",
+   "P-542",
+   "P-860",
+   "P-861",
+   "P-862",
+   "P-863",
+   "P-864",
+   "P-865",
+   "P-866",
+   "P-867",
+   "P-868",
+   "P-871",
+   "P-872",
+   "P-873",
+   "P-874",
+   "P-876",
+   "P-877",
+   "P-879",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-884"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "# B1832 — THE AGY LANES DIGESTED (P-621; the owner, 2026-11-04: \"please verify and digest bank all the work from agy\"): FOUR THEOREMS AND THREE EXACT IDENTITIES BANKED, MAIN'S OWN  || VERDICT: THE AGY",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "f34b40a4f3f464723059d4bc3c3b4cdc0c5a7c4d",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.6,
+  "output_sha256": "2ab1b84f5a6b177b",
+  "decisive": {
+   "lines": 4,
+   "sha256": "2ab1b84f5a6b177b"
+  },
+  "control_exit": 1
+ }
+}
