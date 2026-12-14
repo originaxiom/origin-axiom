@@ -1,0 +1,15 @@
+Producer check of af801f9113387fe8083f3a004d3dcdc07c52bb84
+script SHA-256 f3cd8ca741d5e763cb264d5abce05ed3a6ecfc1474f445e69a9b0c4cfda70d99
+
+python3 relays/claims/physical_triangle_join/check.py
+DECISIVE: 625 elements, 30625/390625 literal joins, 390625 conjugate joins
+DECISIVE: D-stable closure (size,count) [(1, 30625), (25, 2400), (125, 2400)]
+DECISIVE: mod 25 loop moves 300000 pairs, exactly the independent digit pairs
+DECISIVE: (L,R^5) loop periods [1, 5, 25, 125], relative comparison changes, carried does not
+exit 0
+stdout SHA-256 2cadfacce6b06a71aebe43ebc6e6701ebb95930314f99c22226c329e6ab4245d
+
+python3 relays/claims/physical_triangle_join/check.py --move-both
+FAIL: no contrast with the second record
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
