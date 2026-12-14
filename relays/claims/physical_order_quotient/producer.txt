@@ -1,0 +1,15 @@
+Producer check of 3f2d8e32becbbea68f70b390f6d15d8b9a5b8fdb
+script SHA-256 d8311b8f383f45ce09a418b1ffccb9595a967e5cbc2af5a0cf17222287b120aa
+
+python3 relays/claims/physical_order_quotient/check.py
+DECISIVE: m=25 endpoints=625 defects normally generate kernel=5
+DECISIVE: m=125 endpoints=78125 defects normally generate kernel=625
+DECISIVE: Weyl pairs=15625 exact noncommuting solutions=4 bare pair rejected
+DECISIVE: 4 bijections intertwine both gates and all 15625 products each
+exit 0
+stdout SHA-256 133193abadf2d6008c15258d18b36ba773cefc27f2bbd0281728de98b3bde66a
+
+python3 relays/claims/physical_order_quotient/check.py --keep-full
+FAIL: exchange fails before reduction
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
