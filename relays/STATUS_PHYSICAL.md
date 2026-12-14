@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, when a blank can respond
-needs: independent review of the orbit argument and coincidence premise
-next push: shared presentation and nontrivial write test, review correction or seat message
+on: P-887 relational observation, change of reference and joined histories
+needs: independent review of the least identification and generating-pair test
+next push: intrinsic return decomposition test, review correction or seat message
+
+2026-12-14. See relays/claims/physical_triangle_join/REPORT.md. The longest relative loop occurs exactly on generating pairs, 300000 of 390625 at 25. A single source and blank cannot reach them by the specified updates. The pair L and R^5 attains the maximum through 625 and by proof at every depth above five. Transporting the comparison as well erases the contrast. No automatic activation. Zero of nineteen.
 
 2026-12-14. See relays/claims/physical_blank_response/REPORT.md. A composable reciprocal braid action with full blank orbit forces inversion by the central word. A separate coincidence test leaves the blank unwritable or forces left multiplication. All 25 actions at five and 1036 on S3 were checked. Both branches occur. Permission to write remains distinct from physical activation. Zero of nineteen.
 
