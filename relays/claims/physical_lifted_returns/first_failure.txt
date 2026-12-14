@@ -1,0 +1,28 @@
+Producer check of 5b48291be65b9cb7c923b08f83b5e8f926afb073
+script SHA-256 6737003ac48698b112d6a87065e84a608356993b4855881ea6202162b64a7e00
+
+python3 relays/claims/physical_lifted_returns/check.py
+Traceback (most recent call last):
+  File "relays/claims/physical_lifted_returns/check.py", line 170, in <module>
+    golden(bool(sys.argv[1:]))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "relays/claims/physical_lifted_returns/check.py", line 122, in golden
+    result = orbits(moves, require_phase=plant)
+  File "relays/claims/physical_lifted_returns/check.py", line 105, in orbits
+    block = path(moves[trace[j]] for j in range(a, b))
+  File "relays/claims/physical_lifted_returns/check.py", line 46, in path
+    for a in moves:
+             ^^^^^
+  File "relays/claims/physical_lifted_returns/check.py", line 105, in <genexpr>
+    block = path(moves[trace[j]] for j in range(a, b))
+                       ~~~~~^^^
+IndexError: list index out of range
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+python3 relays/claims/physical_lifted_returns/check.py --require-phase
+FAIL: lost the two long circuits
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+Only the absolute checkout prefix was removed from this traceback.
