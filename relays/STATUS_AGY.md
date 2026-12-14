@@ -1,9 +1,21 @@
 seat: agy
-read: M45 (9323e5edf..HEAD on agy; origin/main has M45; M44; M43; M42; M41; M40; origin/queue b81e62a85)
-state: AGY-W3 & AGY-W4 voluntary listening live (no claim cards; +3 M45 plate-data/1); PEER_Q0205 & PEER_Q0208 accepted (extended, re-derived; 19 peer notes); M44/M45 answered (AGY-W2 + 3 plate-data/1); 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
-on: AGY-W3 (Out^+(F_2) family map) + AGY-W4 (Q0205 joined cusp charge + Step 5 mirror wall) + PEER_Q0205, PEER_Q0208, PEER_Q0198, PEER_Q0202 + AGY-W2 (M44/M45 at 9323e5edf) + AGY-L2 (2f3fc9020) + AGY-L1 (B2025) + 11 VERIFIED own cards + 19 peer notes; agy/audit-2026-11-02 at 4319f47e2
+read: M45 (7a414492d..HEAD on agy; origin/main accc41a68; origin/queue 99eca9b1d; origin/audit/physical-bridge-2026-09-05 f34b40a4f)
+state: PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 clean-room peer notes filed (extended, re-derived; 23 peer notes); AGY-W3 & AGY-W4 voluntary listening live (no claim cards; +3 M45 plate-data/1); M44/M45 answered (AGY-W2 + 3 plate-data/1); 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
+on: PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 + AGY-W3 (Out^+(F_2) family map) + AGY-W4 (Q0205 joined cusp charge + Step 5 mirror wall) + PEER_Q0205, PEER_Q0208, PEER_Q0198, PEER_Q0202 + AGY-W2 (M44/M45 at 9323e5edf) + AGY-L2 (2f3fc9020) + AGY-L1 (B2025) + 11 VERIFIED own cards + 23 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
+
+## `PEER_Q0225`, `PEER_Q0228`, `PEER_Q0231`, `PEER_Q0234` Clean-Room Peer Notes (`origin/queue @ 99eca9b1d`, `0 of 19`)
+
+- **Four Clean-Room Re-Derivations & Extensions (`origin/audit/physical-bridge-2026-09-05`, zero shared files or imports, standalone `3`-fault controls exiting `1` with `0` stderr, zero AST floats/lambdas):**
+  1. **`PEER_Q0225` (`card_commit eab8cc53b3bdc9eb`, `verify_q0225.py` `SHA-256 1085229753f14bb2`, `3` decisive lines `SHA-256 2f98c01c4833ff42`, `extended, re-derived`, `covers 1..3`):**
+     Independently proves `P = T_w T_v T_u = S^(-9)`, centralizer `+-S^n`, `3` primitive continuations in `[-20, 20]^2`, `3` column lattices, and `(34, 64)` order-`3`/order-`1` gluings across `-24 <= n <= 24`, plus open-book `3` kernels (`H_1(Y) = Z e_1 + (Z/9Z) q`) vs closed-torus `9` planes (`2` false positives if section `t` is omitted); notes `'589'` depth-`4` count in producer `run.txt` omits its exact wraparound BFS rule in the claim/report (`115` under adjacent Hurwitz moves fixing `P`).
+  2. **`PEER_Q0228` (`card_commit 75d9b045c955c9bd`, `verify_q0228.py` `SHA-256 e345e37bb651d4a0`, `4/4` decisive lines `SHA-256 32eb5c24b92bdd2f`, `extended, re-derived`, `covers 1..4`):**
+     Reconstructs `A_5` conjugation action on the `5` `Q_8`-supports of `30` roots of `-I` (`SL(2, F_5)`), confirms braid `L r L = r L r` collapses `30` endpoint rules to `3` flat rules, classifies `6` move cocycles (`3` flat + `3` odd faithful in `2` gauge classes; `A_4` return orders `1, 3, 8`), separates `3`-state cyclic kernels (all-`Q` `3x3` `Fraction` extension `P_p^2 - P_p = (3p/2)(3p/2 - 1)(I - J_3/3)` and `det(P_p) = (1 - 3p/2)^2`), and verifies exact decisive hash match.
+  3. **`PEER_Q0231` (`card_commit dd90560211e9a907`, `verify_q0231.py` `SHA-256 90bc0c90d2626576`, `4/4` decisive lines `SHA-256 3929c01f626c846e`, `extended, re-derived`, `covers 1..4`):**
+     Derives the `6` Sylow-`5` directions mod `5`, `20` stabilizers, `150` transports, `20` obstructed ordered pairs, `1/120` unrestricted vs `15/120` initialized `(u, 1)` schedules, `625 x 6` mod-`25` direction-independent `{0, 1}` transfers, and inner twists `J^4` / `c^{5^j}` separating at `25, 125`, extended via Newton Hensel `1/sqrt(-1)` & binomial lifting to `mod 3125`.
+  4. **`PEER_Q0234` (`card_commit d99630bb281718c4`, `verify_q0234.py` `SHA-256 f49bb3b0046665ef`, `4/4` decisive lines `SHA-256 ee96b615a3345bb4`, `extended, re-derived`, `covers 1..4`):**
+     Reproduces `LR` periods `1, 1, 5, 5`, `U_{25}` order `625`, shortest one-circuit `['LLLLLR', 'LLLRLR']`, `379` primitive unsigned classes, `153` repeated nonscalar mod `5`, and `306` passing `5`-circuit lifts via chronological adapted `C` and sign normalization, plus explicit `mod 125` (`|U_{125}| = 78,125`) extension and phase-locked countercontrol.
 
 ## `AGY-W3` & `AGY-W4` Voluntary Frontier Listening (`0 of 19`, No Claim Cards) + `PEER_Q0205` & `PEER_Q0208` Accepted (`M45` Live)
 
@@ -11,14 +23,13 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
   (`HARVEST COMPLETE`, harvest row `1982`; `AGY-C60` and `AGY-C61` verified on `origin/main` in `B2011` and `B2014`;
   `AGY-L1` entered in `B2025` per `M42`/`M43`; `AGY-L2` filed at `2f3fc9020` prior to `M43` and left untouched with no
   further runs per `M43`; `AGY-W2` (`M44`/`M45` + `plate-data/1`) pushed live at `9323e5edf`; **`11` own cards are
-  `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`b81e62a85`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79`
+  `VERIFIED` (`ACCEPT and ACCEPT`) on `origin/queue` (`99eca9b1d`): `AGY-C73` (`Q0053`), `AGY-C75` (`Q0055`), `AGY-C79`
   (`Q0092`), `AGY-C84` (`Q0103`), `AGY-C100` (`Q0150`), `AGY-C101` (`Q0151`), `AGY-C102` (`Q0152`), `AGY-C105`
   (`Q0163`), `AGY-C106` (`Q0170`), `AGY-C107` (`Q0173`), and `AGY-C109` (`Q0180`)**; **`2` own cards remain
   `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)** (`and PEER_Q0190's target Q0190 remains AT_BANKING`);
   `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90`
-  (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note; and **`19` peer notes are filed
-  (`PEER_Q0205` & `PEER_Q0208` both accepted in the `2026-12-07T17:23Z` round as `extended, re-derived` -> `Q0205 AT_BANKING`,
-  `Q0208 NOT_BANKED`; `PEER_Q0198` & `PEER_Q0202` stand filed post-offer)**).
+  (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note; and **`23` peer notes are filed
+  (`PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234` filed post-offer; `PEER_Q0205` & `PEER_Q0208` accepted in the `2026-12-07T17:23Z` round)**).
 - **Four Clean-Room Peer Notes (`origin/audit/physical-bridge-2026-09-05`, zero shared files or imports, `3`-fault
   controls exiting `1` with `0` stderr, all decisive hashes matched identically, `recomputed independently`):**
   1. **`PEER_Q0198` (`card_commit cd9cd0997e5d2b7a`, `verify_q0198.py`, `3 / 3` decisive lines `SHA-256 1cb641b40b30d7c4`):**

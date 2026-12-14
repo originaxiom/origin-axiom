@@ -1,0 +1,25 @@
+{
+  "card": "Q0225",
+  "card_commit": "eab8cc53b3bdc9eb58d285628b4e9a4eae0a4bae",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [
+    1,
+    2,
+    3
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0225/verify_q0225.py",
+    "sha256": "1085229753f14bb2",
+    "depends": [
+      "the standard library"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0225/verify_q0225.py",
+    "control": "python3 relays/claims/peer/peer_q0225/control_q0225.py"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "2f98c01c4833ff42"
+  },
+  "note": "Clean-room stdlib re-derivation of Q0225 (3-fault control exits 1, 0 stderr; covers 1..3): verifies P = S^(-9), exhaustive SL(2, Z) centralizer +-S^n, adjacent Hurwitz invariance (115 depth-4 states) & wraparound conjugation, 3 primitive continuations in [-20,20]^2, 3 column lattices Lambda, and all 98 signed gluings (-24 <= n <= 24: 34 order-3 vs 64 order-1). Extension: open-book 3 kernels vs closed-torus 9 planes (section omission gives 2 false positives). Audit note: '589' in line 1 uses an unstated wraparound BFS convention omitted from the card/preregistration text. 0 of 19."
+}

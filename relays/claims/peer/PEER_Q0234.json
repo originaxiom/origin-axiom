@@ -1,0 +1,26 @@
+{
+  "card": "Q0234",
+  "card_commit": "d99630bb281718c43fdd0602785929adafab2f52",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0234/verify_q0234.py",
+    "sha256": "f49bb3b0046665ef",
+    "depends": [
+      "the standard library"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0234/verify_q0234.py",
+    "control": "python3 relays/claims/peer/peer_q0234/control_q0234.py"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "ee96b615a3345bb4"
+  },
+  "note": "Clean-room stdlib re-derivation of Q0234 (3-fault control exits 1, 0 stderr; matches all 4 decisive lines SHA-256 ee96b615a3345bb4): verifies LR mark periods [1, 1, 5, 5] mod 5, 1+9 independent return blocks on both 5-circuit lifts spanning U_25 (order 625), phase-locked & one-circuit controls, shortest one-circuit classes ['LLLLLR', 'LLLRLR'], all 379 primitive unsigned length<=12 classes (153 repeated nonscalar -> 306 passing long lifts), plus mod-125 (|U_125|=78,125) extension. 0 of 19."
+}

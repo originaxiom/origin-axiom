@@ -1,0 +1,26 @@
+{
+  "card": "Q0231",
+  "card_commit": "dd90560211e9a907e4d3e5b0e67ec53652803dbd",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0231/verify_q0231.py",
+    "sha256": "90bc0c90d2626576",
+    "depends": [
+      "the standard library"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0231/verify_q0231.py",
+    "control": "python3 relays/claims/peer/peer_q0231/control_q0231.py"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "3929c01f626c846e"
+  },
+  "note": "Clean-room stdlib re-derivation of Q0231 (3-fault control exits 1, 0 stderr; matches all 4 decisive lines SHA-256 3929c01f626c846e): builds Newton Hensel-lifted Q_8 supports mod 5^n, 6 Sylow-5 directions (|N|=20, 150 transports, 20 obstructed ordered pairs), mod-5 direction-independent counts (1/120 unrestricted vs 15/120 prepared), mod-25 625-target regularity and universal powers {0, 1}, and J^4 / c^(5^j) inner-twist separations extended through mod 3125 (5^5). 0 of 19."
+}
