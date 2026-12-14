@@ -1,0 +1,16 @@
+Producer check of b213d99ca5a325465fecf2ca2b383d59526fe537
+script SHA-256 276df67616d4689ea2870ae759e87393469ecd661c79192bfc56d9a89fb5b8a7
+
+python3 relays/claims/physical_order_quotient/lifts.py
+DECISIVE: matrices=625 lift permutations=125
+DECISIVE: unequal ordered outputs=300000 projected differences=0
+DECISIVE: fixed lifts u=5 inverse-v=0
+DECISIVE: all four basis maps verified term by term on 25 lifts
+exit 0
+stdout SHA-256 4b778acd94f98eb3a58f4456c06b96bb7be2407fabd2e6699fdd81c1b6ccc3d0
+
+python3 relays/claims/physical_order_quotient/lifts.py --directions-only
+DECISIVE: matrices=625 lift permutations=125
+FAIL: direction forgets order
+exit 1
+stdout SHA-256 c9b1fcecaa9c457ad637f34542186e8f8778f0868fe48e11c858bd0dd18e9dad
