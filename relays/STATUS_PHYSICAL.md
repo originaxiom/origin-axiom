@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, carried direction and prepared comparison
-needs: independent review of the return law, braid controls and signed scope
-next push: active versus passive response test, review correction or seat message
+on: P-887 relational observation, when a blank can respond
+needs: independent review of the orbit argument and coincidence premise
+next push: shared presentation and nontrivial write test, review correction or seat message
+
+2026-12-14. See relays/claims/physical_blank_response/REPORT.md. A composable reciprocal braid action with full blank orbit forces inversion by the central word. A separate coincidence test leaves the blank unwritable or forces left multiplication. All 25 actions at five and 1036 on S3 were checked. Both branches occur. Permission to write remains distinct from physical activation. Zero of nineteen.
 
 2026-12-14. See relays/claims/physical_carried_direction/REPORT.md. Letter reset fails 97 of 125 braid comparisons. Carrying the direction passes 750 of 750. All 14400 prepared comparisons at five read the same sign for a given matrix across the six directions. The full output can vary. The sign persists under lifting and was checked on all 15000 matrices at 25. The active gate remains supplied. Zero of nineteen.
 
