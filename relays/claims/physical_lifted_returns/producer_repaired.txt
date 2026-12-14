@@ -1,0 +1,15 @@
+Producer check of e6c6e0ecc756df9c99fd8d2e069096cc6c33c7fe
+script SHA-256 687e43e8d7eaddc9066239dc2f7c59e3338b7f016901eed00b4c0185b7a05e3b
+
+python3 relays/claims/physical_lifted_returns/check.py
+DECISIVE: golden periods 1,1,5,5; both long lifts have two independent 1+9 pairs
+DECISIVE: golden groups at 25 order 625; phase control loses both; transported frames agree
+DECISIVE: shortest one-circuit classes through length six ['LLLLLR', 'LLLRLR']
+DECISIVE: primitive unsigned classes 379, repeated nonscalar 153, long lifts passed 306
+exit 0
+stdout SHA-256 ee96b615a3345bb43c671732c949bc0ea85f1d14261ee952cf6c5aa293f73595
+
+python3 relays/claims/physical_lifted_returns/check.py --require-phase
+FAIL: lost the two long circuits
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
