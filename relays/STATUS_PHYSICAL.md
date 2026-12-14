@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, change of reference and joined histories
-needs: independent review of the least identification and generating-pair test
-next push: intrinsic return decomposition test, review correction or seat message
+on: P-887 relational observation, independent returns from one lifted history
+needs: independent review of recognition across phases and the long-lift argument
+next push: retention and interaction of sequential returns, review correction or seat message
+
+2026-12-14. See relays/claims/physical_lifted_returns/REPORT.md. Both five-circuit lifts of LR supply two independent return factors of lengths one and nine. Requiring phase equality removes them. The argument extends to nonscalar repeated eigenvalues at five. All 306 long lifts in the through-twelve census passed after a preserved cyclic indexing repair. Sequential occurrence does not force retention or coupling. Zero of nineteen.
 
 2026-12-14. See relays/claims/physical_triangle_join/REPORT.md. The longest relative loop occurs exactly on generating pairs, 300000 of 390625 at 25. A single source and blank cannot reach them by the specified updates. The pair L and R^5 attains the maximum through 625 and by proof at every depth above five. Transporting the comparison as well erases the contrast. No automatic activation. Zero of nineteen.
 
