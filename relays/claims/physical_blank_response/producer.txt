@@ -1,0 +1,15 @@
+Producer check of 03bad089728665b5aa05f19af9cb687876d78c98
+script SHA-256 c3d914f255acf65c2530e5df5d4aca0ba4d3624e8177e41d3e2c769a7fbc1edc
+
+python3 relays/claims/physical_blank_response/check.py
+DECISIVE: counts = actions, braid, transitive braid, blank-fixed survivors, active survivors
+DECISIVE: C5 (25, 3, 2, 1, 1), S3 (1036, 15, 8, 1, 1)
+DECISIVE: controls separated, projected response fails on 16/25 inputs
+DECISIVE: upper preimage at 25 active braid 390625/390625, prepared checks 625/625
+exit 0
+stdout SHA-256 d6a6d17c5afac5986105fba627a84ef63f2464b2f07d91cdb0f73fc257bbe489
+
+python3 relays/claims/physical_blank_response/check.py --accept-inverse
+FAIL: inverse response loses a coincidence
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
