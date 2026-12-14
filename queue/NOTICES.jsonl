@@ -2052,3 +2052,11 @@
 {"at": "2026-12-14T16:02:23Z", "branch": null, "card": "Q0236", "text": "Q0236: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-14_physical_return_memory.md (found on its branch)"}
 {"at": "2026-12-14T16:02:23Z", "branch": null, "card": "Q0236", "text": "Q0236 REPRODUCED (deciding: False)"}
 {"at": "2026-12-14T16:02:23Z", "branch": null, "card": "Q0236", "text": "Q0236 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0225", "text": "Q0225 PEERED (extended, re-derived)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0228", "text": "Q0228 PEERED (extended, re-derived)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0231", "text": "Q0231 PEERED (extended, re-derived)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0234", "text": "Q0234 PEERED (extended, re-derived)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0225", "text": "Q0225 NOT_BANKED (it decides nothing; after the peer's note)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0228", "text": "Q0228 NOT_BANKED (it decides nothing; after the peer's note)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0231", "text": "Q0231 NOT_BANKED (it decides nothing; after the peer's note)"}
+{"at": "2026-12-14T16:30:33Z", "branch": null, "card": "Q0234", "text": "Q0234 NOT_BANKED (it decides nothing; after the peer's note)"}

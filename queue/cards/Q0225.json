@@ -5,7 +5,7 @@
  "commit": "eab8cc53b3bdc9eb58d285628b4e9a4eae0a4bae",
  "card_path": "relays/claims/CLAIM_2026-12-13_physical_relative_boundary.md",
  "title": "The common boundary can conceal distinct cyclic quotients of a double",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-14T16:30:33Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at ecaf45d9c: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-14T16:30:33Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (after the peer's note)"
   }
  ],
  "claim_sha256": "bd516224ffdecd69d0828813d85081bdd99419244d634d985428081793c856c0"

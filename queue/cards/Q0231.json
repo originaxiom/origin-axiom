@@ -5,7 +5,7 @@
  "commit": "dd90560211e9a907e4d3e5b0e67ec53652803dbd",
  "card_path": "relays/claims/CLAIM_2026-12-13_physical_six_directions.md",
  "title": "Six shared directions suffice minimally for cross-parent transport, while a prepared transfer agrees across directions and admits inequivalent reciprocal continuations",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-14T16:30:33Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at ecaf45d9c: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-14T16:30:33Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (after the peer's note)"
   }
  ],
  "claim_sha256": "b001f3834efb5f7b6bd9a33906785c69e2507f66e4527878177ff5c33c938ca5"
