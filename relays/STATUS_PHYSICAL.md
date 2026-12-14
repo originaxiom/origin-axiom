@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, independent returns from one lifted history
-needs: independent review of recognition across phases and the long-lift argument
-next push: retention and interaction of sequential returns, review correction or seat message
+on: P-887 relational observation, what sequential returns require
+needs: independent review of the first-return construction and memory bounds
+next push: order-sensitive quotient test, review correction or seat message
+
+2026-12-14. See relays/claims/physical_return_memory/REPORT.md. Matched totals and timings can hide generation. Seven first states suffice for the requested independence reading, 25 under group composition with access to the second input. The written count 15625 at 125 was one bin. Two producer routes find 78125. No physical readout selected. Zero of nineteen.
 
 2026-12-14. See relays/claims/physical_lifted_returns/REPORT.md. Both five-circuit lifts of LR supply two independent return factors of lengths one and nine. Requiring phase equality removes them. The argument extends to nonscalar repeated eigenvalues at five. All 306 long lifts in the through-twelve census passed after a preserved cyclic indexing repair. Sequential occurrence does not force retention or coupling. Zero of nineteen.
 
