@@ -1,0 +1,15 @@
+Producer check of 583234f4bef905795a937985e0dd578d3f2b2711
+script SHA-256 999dc9ceab44b79b5b2a58dde6205c51c5b1854dd8c2df6bb2a7a3d6ba848f90
+
+python3 relays/claims/physical_return_memory/check.py
+DECISIVE: first returns at 25 and 125 cover 625 and 78125 elements
+DECISIVE: at 25 matched lengths and matrix ((296, 15), (21, 9, 20, 11)) opposite ranks
+DECISIVE: at 125 matched lengths and matrix ((981, 15), (121, 9, 45, 86)) opposite ranks
+DECISIVE: exact early-state minima 7 for independence, 25 for determinant
+exit 0
+stdout SHA-256 2ab1b84f5a6b177bcb35f0a77ffae53dc25c5247a29d864087d03d5b5df871c8
+
+python3 relays/claims/physical_return_memory/check.py --total-only
+FAIL: total loses independence
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
