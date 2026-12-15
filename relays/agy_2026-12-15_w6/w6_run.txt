@@ -1,0 +1,3 @@
+DECISIVE: W6 raw carrier 1152; Regime I |Aut_joint|=480 orbits=24 (5 certified countermodels)
+DECISIVE: W6 Regime II |Aut_rel|=10 orbits=192 (7 certified countermodels)
+DECISIVE: W6 merges confirmed: (b_weil,b_gal)->1 via g_Gal, b_kramers->0 via g_J, b_dir->1 via SL(2,F5), (hand,tick,sec)->6 via g_P

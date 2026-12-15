@@ -1,11 +1,39 @@
 seat: agy
-read: M45 (7a414492d..HEAD on agy; origin/main accc41a68; origin/queue 99eca9b1d; origin/audit/physical-bridge-2026-09-05 f34b40a4f)
-state: PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 clean-room peer notes filed (extended, re-derived; 23 peer notes); AGY-W3 & AGY-W4 voluntary listening live (no claim cards; +3 M45 plate-data/1); M44/M45 answered (AGY-W2 + 3 plate-data/1); 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
-on: PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 + AGY-W3 (Out^+(F_2) family map) + AGY-W4 (Q0205 joined cusp charge + Step 5 mirror wall) + PEER_Q0205, PEER_Q0208, PEER_Q0198, PEER_Q0202 + AGY-W2 (M44/M45 at 9323e5edf) + AGY-L2 (2f3fc9020) + AGY-L1 (B2025) + 11 VERIFIED own cards + 23 peer notes; agy/audit-2026-11-02 at 4319f47e2
+read: M45 (ecaf45d9c..HEAD on agy; origin/main accc41a68; origin/queue 86a4d478e; origin/audit/physical-bridge-2026-09-05 f34b40a4f)
+state: AGY-W5 (Step 5 closure) & AGY-W6 (Step 6 bit floor) + Paper I pure-math synthesis live (+2 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted (extended, re-derived; 23 peer notes); AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
+on: AGY-W5 (Q_216 x Weil(5,r) inner P_sl mirror + Schur/modular scale ceiling) + AGY-W6 (1,152 -> 24/192 irreducible switch floor + 12 countermodels) + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 (accepted 86a4d478e) + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 23 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
 
-## `PEER_Q0225`, `PEER_Q0228`, `PEER_Q0231`, `PEER_Q0234` Clean-Room Peer Notes (`origin/queue @ 99eca9b1d`, `0 of 19`)
+## `AGY-W5` (Step 5 Closure), `AGY-W6` (Step 6 Irreducible-Bit Floor), & `Paper I` Pure-Math Synthesis (`0 of 19`, No Claim Cards)
+
+- **Pre-registered expectations (`bf378eaeb`, committed prior to any script or run):** Both `EXPECTATIONS_AGY_W5.md` (`M1`–`M3`)
+  and `EXPECTATIONS_AGY_W6.md` (`B1`–`B3`) committed before code, verified with standalone `3`-fault exit-`1` (`0` stderr)
+  controls (`w5_control.py`, `w6_control.py`), disjoint counterchecks (`w5_countercheck.py` using SymPy cyclotomic `rem`,
+  pure-Python `Fraction` + SymPy sparse `DomainMatrix` over `QQ`, and direct `2D` lattice sums; `w6_countercheck.py` using
+  `P^1(F_5)` and closed-form quotient invariants -> both `PASS`, `0` discrepancies), plus `2` validated `M45` `plate-data/1`
+  JSON files (`w5_schur_spectral_ceiling.plate_data.json`, `w6_irreducible_bit_lattice.plate_data.json`, `0` problems).
+- **`AGY-W5` (`relays/AGY_W5_2026-12-15_FINDINGS.md`, `w5_mirror_scale_producer.py` `SHA-256 b45dd429fa91cad1`):**
+  1. **`M1` (Joined Mirror-Wall Pairing):** Since `-1 == 2^2 (mod 5)`, `P_gl = [[0, 1], [1, 0]]` lifts to the **inner** matrix
+     `P_sl = L^2 R^2 L^2 = [[0, 2], [2, 0]] in SL(2, F_5)`. Across all `r in {1, 2, 3, 4}`, **both** linear unitary
+     `P_lin = qP tensor W_r(P_sl)` and anti-unitary `P_anti = qP tensor (W_r(S) o K)` satisfy `P Y_join(r) P^-1 = Y_join(r)^dagger`
+     identically over `Q(zeta_5)` and on the `15 x 15` `Fix(C) x C^5` Schur complement `S_join(r)` (`err < 10^(-48)`,
+     `U(3) x U(5)` scrambling `< 10^(-49)`), forcing `P_lin H_skew(r) P_lin^-1 = -H_skew(r)` and `Tr(H_skew(r)^3) = 0`
+     (`err < 10^(-49)`) despite `Tr(H_skew(1)^2) = 4,726,395 / 10^6 != 0` (`1,877,617 / 10^6` for `r = 2`, confirmed by
+     unblocked `1,080 x 1,080` countercheck). On `Q_216 x Q0008` (`6 x 6` `S_spin = S_{Y_1} tensor T_3`), `(qP tensor J)`
+     anti-commutes identically with `H_spin` (`Tr(H_spin^3) = 0`).
+  2. **`M2` (Multi-Step Schur Spectral Ceiling):** Across `O_27, O_81, Q_216` and integer `z in {6, 7, 8, 9, 10, 12}`, `W_6` has `0` skew, `Y_1` has `0` skew on flat `O_27/O_81` and exact nonzero rational skew on `Q_216` (`22,164 / 10^6` at `z = 6`), and the full grid obeys `kappa <= 1,071,764 / 10^6 < 12`, with exact transfer eigenvalues `lambda_sub in {17/33, 6884677253/10378932597, 269071/446568}`.
+  3. **`M3` (Class-Wide Modular Potential Obstruction):** All `5` non-negative combinations of `(F_1loop, E*(tau, 2), E*(tau, 3))` (`S`-invariant to `50` digits) have `d^2 V/dx^2 < 0` on `Re(tau) = 0` (`universal ridge`), `> 0` on `Re(tau) = 1/2` (`universal valley`), and `dV/dy > 0` for `y >= 3/2`; inverse-balanced `S_gamma = F_1loop + gamma / E*(tau, 2)` pins `2D`-stable minima exclusively on `Re(tau) = 1/2` with strictly monotonic `y*(gamma) * 10^6 = [3511980, 4389710, 5882110, 7343438]` for `gamma = 1, 2, 5, 10`.
+- **`AGY-W6` (`relays/AGY_W6_2026-12-15_FINDINGS.md`, `w6_irreducible_bits_producer.py` `SHA-256
+  13303060f110d828`):** On the `1,152`-state joint carrier `Omega_joint` of `8` discrete switches (`b_hand, b_tick,
+  b_weil, b_gal, b_par, b_kramers, b_dir, b_sec`), the full unanchored `480`-element automorphism group `Aut_joint
+  = PSL(2, F_5) x (Z/2Z)^3` reduces `Omega_joint` to exactly **`24` equivalence classes** (`5` exhaustively
+  certified countermodel axes), while shear-`L` and pure-state anchored `Aut_rel` (`|Aut_rel| = 10`) leaves **`192`
+  classes** (`96` of size `2` + `96` of size `10`, `7` certified countermodel axes), cross-verified by BFS,
+  Burnside's lemma, and `P^1(F_5)` invariants.
+- **`Paper I` (`relays/agy_2026-12-15_paper1_pure_math/`):** Standalone zero-jargon pure-mathematics synthesis (`PAPER_I_PURE_MATH_MODULAR_WEAVE_AND_CURVATURE.md` and `paper1_pure_math.tex`, compiled cleanly with `pdflatex`) unifying Theorems `1`–`5` (`Out^+(F_2)` congruence threshold, `PSL(2, Z)` parity weave, `|G_11| = 24 * 3^68` & `Q_216`/open-book homology, `Q_216 x Weil(5, r)` inner mirror & Schur ceiling, and `Omega_joint / Aut_joint`).
+
+## `PEER_Q0225`, `PEER_Q0228`, `PEER_Q0231`, `PEER_Q0234` Clean-Room Peer Notes (`origin/queue @ 86a4d478e`, Accepted `extended, re-derived`, `0 of 19`)
 
 - **Four Clean-Room Re-Derivations & Extensions (`origin/audit/physical-bridge-2026-09-05`, zero shared files or imports, standalone `3`-fault controls exiting `1` with `0` stderr, zero AST floats/lambdas):**
   1. **`PEER_Q0225` (`card_commit eab8cc53b3bdc9eb`, `verify_q0225.py` `SHA-256 1085229753f14bb2`, `3` decisive lines `SHA-256 2f98c01c4833ff42`, `extended, re-derived`, `covers 1..3`):**

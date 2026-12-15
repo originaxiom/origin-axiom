@@ -1,0 +1,159 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{Non-Congruence $\mathrm{Out}^+(F_2)$ Actions, Parity-Resolved $\mathrm{PSL}(2,\mathbb{Z})$ Weaves, and Curvature Quotients of the $3$-Adic Markoff Tower}
+\author{Origin Axiom Mathematical Verification Programme}
+\date{December 15, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We establish five exact computational and algebraic theorems governing the free group $F_2 = \langle L, R
+\rangle$, its outer automorphism group $\mathrm{Out}^+(F_2) \cong \mathrm{SL}(2,\mathbb{Z})$, its finite
+quotients across the polyhedral hierarchy $\{S_3, A_4, 2T, S_4, 2O, A_5, 2I\}$, and its action on the $3$-adic
+Markoff character variety $x^2 + y^2 + z^2 = xyz \pmod{3^k}$. First, we locate the exact congruence boundary
+of $\mathrm{Out}^+(F_2)$ on Nielsen $T$-systems strictly between $A_4$ (congruence, width $3$, order $24$) and
+$S_4$ (non-congruence, order $648$), and prove zero proper-subgroup fiber leaks for $2I$ across all $24$
+signed $(LR)^k$ punctured-torus bundles ($k = 1,\dots,12$). Second, we resolve the
+$\mathrm{PSL}(2,\mathbb{Z})$ geodesic weave ($4{,}186$ primitive classes, $T \le 200$) by orientation reversal
+$P: L \leftrightarrow R$, proving exact cancellation of $2{,}082$ $P$-pairs in
+$\det(1-\mathcal{L}_s)/\det(1+\mathcal{L}_s)$ and exact palindromic reciprocity breaking at $t=12$ ($T=146$,
+$\Delta=148=4\cdot 37$, $\mathrm{Cl}(\mathbb{Z}[\sqrt{37}]) \cong \mathbb{Z}/3\mathbb{Z}$). Third, we certify
+$|G_{11}| = 24 \cdot 3^{68}$ through $\bmod\,3^{11}$, the normal curvature quotient $Q_{216} =
+\mathcal{O}_{243}/K_{27}$, and the open-book versus closed-torus relative gluing homology of
+$P_{\mathrm{lift}} = T_w T_v T_u = S^{-9}$ ($3$ versus $9$ kernel planes). Fourth, we prove that $-1 = 2^2 \in
+\mathbb{F}_5^\times$ lifts $P_{\mathrm{gl}} = \begin{pmatrix}0&1\\1&0\end{pmatrix}$ to the inner element
+$P_{\mathrm{sl}} = L^2 R^2 L^2 \in \mathrm{SL}(2,\mathbb{F}_5)$, yielding an exact linear unitary intertwiner
+$P_{\mathrm{lin}} = q_P \otimes W_r(P_{\mathrm{sl}})$ mapping the coupled directed operator
+$Y_{\mathrm{join}}(r)$ on $Q_{216} \otimes \mathrm{Weil}(5,r)$ and its $15 \times 15$ $\mathrm{Fix}(C)$ Schur
+complement to their adjoints at fixed $r \in \{1,2,3,4\}$ (forcing
+$\operatorname{Tr}(H_{\mathrm{skew}}(r)^3)=0$), while bounding $\Sigma_{\mathrm{DN}}(zI - W_6)$ and
+$\Sigma_{\mathrm{DN}}(zI - Y_1)$ condition ratios below $11/10$ across
+$\mathcal{O}_{27},\mathcal{O}_{81},Q_{216}$ across all tested integer $z \in \{6,7,8,9,10,12\}$. Fifth, we
+compute the exact orbit quotient of the $1{,}152$-state joint finite switch carrier under its $480$-element
+native automorphism group $\mathrm{PSL}(2,\mathbb{F}_5) \times (\mathbb{Z}/2\mathbb{Z})^3$ ($24$ unanchored
+equivalence classes, $5$ countermodel axes; $192$ classes and $7$ axes under anchored $L$).
+Strictly data-free (0 of 19).
+\end{abstract}
+
+\section{Setup and Notation}
+Let $F_2 = \langle L, R \rangle$ be the rank-$2$ free group represented via unit shears $L =
+\begin{pmatrix}1&1\\0&1\end{pmatrix}$, $R = \begin{pmatrix}1&0\\1&1\end{pmatrix}$ in
+$\mathrm{SL}(2,\mathbb{Z})$, with cyclic element $C = R^{-1} L$, commutator $K_c = R^{-1} L^{-1} R L$, and
+orientation-reversing outer involution $P: (L, R) \leftrightarrow (R, L)$ induced by $P_{\mathrm{gl}} =
+\begin{pmatrix}0&1\\1&0\end{pmatrix}$. For $N = 3^k$, let $\mathcal{O}_N \subset (\mathbb{Z}/N\mathbb{Z})^3$
+denote the orbit of $(3,3,3) \bmod N$ under the signed Vieta--Hurwitz moves $m_L(x,y,z) = (x, z, xz - y)$,
+$m_R(x,y,z) = (z, y, yz - x)$ and their inverses, with $m_C(x,y,z) = (y,z,x)$ and $m_P(x,y,z) = (y,x,z)$
+satisfying $m_P \circ m_L \circ m_P = m_R$.
+
+\section{Non-Congruence Threshold of $\mathrm{Out}^+(F_2)$ and $2I$ Fiber Rigidity}
+\begin{theorem}[Congruence Boundary and $2I$ Rigidity]
+Consider the finite quotient family $\{S_3, A_4, 2T, S_4, 2O, A_5, 2I\}$ under the $\mathrm{Out}^+(F_2)$ action on Nielsen $T$-systems $\mathrm{Epi}(F_2, G)/\mathrm{Inn}(G)$:
+\begin{enumerate}
+\item $S_3$ (Wohlfahrt cusp width $w=2$, $|G_T|=6$) and $A_4$ ($w=3$, $|G_T|=24$) factor through
+$\mathrm{SL}(2,\mathbb{Z}/w\mathbb{Z})$. Every quotient strictly past $A_4$---namely $S_4$ ($|G_T|=648$), $2T$
+($|G_T|=36{,}864$, $32$ orbits, $w=12$), $2O$ ($|G_T|=2{,}654{,}208$), $A_5$ ($3$ $T$-systems of sizes
+$10,10,18$), and $2I$ ($3$ $T$-systems of sizes $40,40,72$, full order $34748585774489121325056000$)---is
+non-congruence. On $2T$, the $\Gamma(6)$ words $-(LR)^6$ ($\mathrm{Epi}(2T)=768$) and $-(L^2 R^2)^2$
+($\mathrm{Epi}(2T)=0$) separate modulo $8$.
+\item For any hyperbolic punctured-torus bundle $M_\phi$ with monodromy $M \in \mathrm{SL}(2,\mathbb{Z})$,
+$\mathrm{Epi}(\pi_1(M_\phi), 2T)$ splits into $48$ $Q_8$-fiber surjections (present iff $\operatorname{tr}(M)$
+is odd) plus $24$ per $\phi$-fixed $\mathrm{Inn}(2T)$-orbit (nonzero only when $\dim_{\mathbb{F}_3} H_1 \ge
+2$). On $m207 = -(LR)^2$ (unique $|w| \le 4$ hyperbolic word in $\Gamma(3)$), $\mathrm{Epi}(2T) = 48 + 192 =
+240$ and $\mathrm{Epi}(2O) = 0$; on $(LR)^k$ ($k=1,\dots,12$), $\mathrm{Epi}(2T)$ cycles with period $12$
+through $\{48, 240, 0, 768\}$.
+\item Across all $24$ signed $(LR)^k$ bundles ($k=1,\dots,12$), $2I$ exhibits $0$ proper-subgroup fiber leaks (whereas $2O$ switches on $G$-fiber surjections at $k=9$ with count $1{,}728$), and the two Galois-conjugate size-$40$ $T$-systems of $2I$ satisfy $t_1 = t_2$ across all $154$ length-$\le 8$ bundles.
+\end{enumerate}
+\end{theorem}
+
+\section{Parity-Resolved $\mathrm{PSL}(2,\mathbb{Z})$ Weave and Reciprocity Breaking}
+\begin{theorem}[Parity Weave and $\det = -1$ Bijection]
+Let $\mathcal{L}_s$ be the Mayer transfer operator on $\mathrm{PSL}(2,\mathbb{Z})$:
+\begin{enumerate}
+\item Among all $4{,}186$ primitive $\mathrm{PSL}(2,\mathbb{Z})$ classes of trace $T \le 200$, $4{,}164$ form $2{,}082$ $P$-conjugate pairs that cancel identically in $\det(1-\mathcal{L}_s)/\det(1+\mathcal{L}_s)$, leaving the pure $\det=-1$ Euler ratio (matching Mayer to $< 10^{-8}$ at $s=3$ and $< 10^{-11}$ at $s=4$ for $t \le 50$). No $P$-self-dual class occurs at continued-fraction length $0 \pmod 4$.
+\item All $5$ subgroups of $V_4 = \{\mathrm{id}, P, \mathrm{inv}, P\circ\mathrm{inv}\}$ appear at onset traces $T = 3, 4, 15, 20, 146$.
+\item Across all $184$ primitive $\det=-1$ classes with $|\operatorname{tr}| \le 50$ ($T \le 2{,}502$), $[g]
+\mapsto [g^2]$ is a $1$-to-$1$ bijection onto $P$-self-dual $\mathrm{PSL}(2,\mathbb{Z})$ classes ($22/22$ at
+$T \le 200$). Palindromic reciprocity first breaks at $t = 12$, $T = 146$ on $[1,2,3]$ and $[1,3,2]$ over
+$\mathbb{Z}[\sqrt{37}]$ ($\Delta = 148 = 4\cdot 37$, norm-$-1$ unit $6 + \sqrt{37}$ of index $1$,
+$\mathrm{Cl}(\mathbb{Z}[\sqrt{37}]) \cong \mathbb{Z}/3\mathbb{Z}$), with $80$ of $184$ classes non-palindromic
+by $t=50$.
+\end{enumerate}
+\end{theorem}
+
+\section{$3$-Adic Markoff Tower, $Q_{216}$, and Open-Book Gluing Homology}
+\begin{theorem}[$3$-Adic Kempner Tower and Relative Doubles]
+\begin{enumerate}
+\item The congruence image $G_k$ on $\mathcal{O}_{3^k}$ ($k=3,\dots,11$) has exact $\mathbb{F}_3$ layer dimensions $d_3,\dots,d_{11} = [2,2,3,7,7,7,12,14,14]$, cubing ranks $[2,2,3,7,7,7,12,14]$, and exact order $|G_{11}| = 24 \cdot 3^{68}$, verified by explicit inline straight-line programs ($68$ Hall generators, $2{,}278$ sifted commutators, $0$ residuals).
+\item On $\mathcal{O}_{243}$ ($5{,}832$ vertices), $K_{27} = \langle C L^{12} C^{-1} L^{-12}, C R^{12} C^{-1}
+R^{-12} \rangle \cong \mathbb{Z}/9\mathbb{Z} \times \mathbb{Z}/3\mathbb{Z}$ is normal under $\langle L, R, C,
+P \rangle$ and acts freely, yielding the $216$-vertex quotient $Q_{216} = \mathcal{O}_{243}/K_{27}$ with
+$|\mathrm{Fix}_{Q_{216}}(C)| = 3$. Orientation reversal descends to an exact involution $q_P$ on $Q_{216}$
+fixing $W_6$'s Schur complement and conjugating $Y_1 = L + X + R^{-1} + K_c + C K_c C^{-1} + C^{-1} K_c C$ to
+$Y_1^T$.
+\item Lifting $(3,3,3)$ to primitive columns $u=(1,0)$, $v=(1,-3)$, $w=(-2,3)$ with transvections $T_v a = a +
+\det(v,a)v$ yields $P_{\mathrm{lift}} = T_w T_v T_u = S^{-9}$ ($S = T_q$, $q=(1,-1)$), full
+$\mathrm{SL}(2,\mathbb{Z})$ centralizer $\pm S^n$, $3$ distinct index-$3$ lattices $S^n\Lambda$, and relative
+quotient $\mathbb{Z}^2/(\Lambda + S^n\Lambda) \cong \mathbb{Z}/\gcd(3,n)\mathbb{Z}$ ($34$ order-$3$ versus
+$64$ order-$1$ gluings on $-24 \le n \le 24$). Open-book boundary homology $H_1(Y) = \mathbb{Z}e_1 \oplus
+(\mathbb{Z}/9\mathbb{Z})q$ admits $3$ torsion-avoiding $\mathbb{Z}/3\mathbb{Z}$ kernels, whereas closed-torus
+homology $H_1(Y_{\mathrm{closed}}) = \mathbb{Z}e_1 \oplus (\mathbb{Z}/9\mathbb{Z})q \oplus \mathbb{Z}t$ admits
+$9$ kernel planes ($2$ false positives when $t$ is omitted).
+\end{enumerate}
+\end{theorem}
+
+\section{Inner $\mathrm{SL}(2,\mathbb{F}_5)$ Mirror Intertwining and Schur Spectral Ceiling}
+\begin{theorem}[$Q_{216} \otimes \mathrm{Weil}(5,r)$ Mirror Symmetry and Resolvent Ceiling]
+Let $W_r$ ($r \in \{1,2,3,4\}$) denote the exact $5$-dimensional unitary Weil representation of $\mathrm{SL}(2,\mathbb{F}_5)$ over $\mathbb{Q}(\zeta_5)$, and let $Y_{\mathrm{join}}(r) = \sum_{m \in Y_1} M_{Q_{216}}(m) \otimes W_r(m)$ on $Q_{216} \otimes \mathbb{C}^5$ ($\dim = 1{,}080$) with $15 \times 15$ $\mathrm{Fix}(C) \otimes \mathbb{C}^5$ Schur complement $S_{\mathrm{join}}(r)$:
+\begin{enumerate}
+\item Because $-1 \equiv 2^2 \pmod 5$, $P_{\mathrm{gl}}$ lifts to the inner matrix $P_{\mathrm{sl}} = L^2 R^2
+L^2 = \begin{pmatrix}0&2\\2&0\end{pmatrix} \in \mathrm{SL}(2,\mathbb{F}_5)$. For every $r \in \{1,2,3,4\}$,
+both the linear unitary intertwiner $P_{\mathrm{lin}} = q_P \otimes W_r(P_{\mathrm{sl}})$ and the anti-unitary
+intertwiner $P_{\mathrm{anti}} = q_P \otimes (W_r(S) \circ K)$ satisfy $P Y_{\mathrm{join}}(r) P^{-1} =
+Y_{\mathrm{join}}(r)^\dagger$ exactly over $\mathbb{Q}(\zeta_5)$ and $P S_{\mathrm{join}}(r) P^{-1} =
+S_{\mathrm{join}}(r)^\dagger$ (residual $< 10^{-48}$).
+\item Linear unitarity of $P_{\mathrm{lin}}$ forces $P_{\mathrm{lin}} H_{\mathrm{skew}}(r) P_{\mathrm{lin}}^{-1} = -H_{\mathrm{skew}}(r)$ on $H_{\mathrm{skew}}(r) = (S_{\mathrm{join}}(r) - S_{\mathrm{join}}(r)^\dagger)/(2i)$, locking $\operatorname{spec}(H_{\mathrm{skew}}(r)) = -\operatorname{spec}(H_{\mathrm{skew}}(r))$ and $\operatorname{Tr}(H_{\mathrm{skew}}(r)^3) = 0$ (error $< 10^{-49}$) while $\operatorname{Tr}(H_{\mathrm{skew}}(1)^2) = 4{,}726{,}395 / 10^6 \ne 0$ ($1{,}877{,}617/10^6$ for $r=2$).
+\item Across $\mathcal{O}_{27}$, $\mathcal{O}_{81}$, $Q_{216}$ and every integer $z \in \{6,7,8,9,10,12\}$,
+$\Sigma_{\mathrm{DN}}(zI - W_6)$ has $0$ skew, $\Sigma_{\mathrm{DN}}(zI - Y_1)$ has $0$ skew on flat
+$\mathcal{O}_{27},\mathcal{O}_{81}$ and exact nonzero rational skew on $Q_{216}$ ($22{,}164/10^6$ at $z=6$),
+and the condition ratio obeys $\kappa \le 1{,}071{,}764/10^6 < 12$. Exact rational transfer eigenvalues of $T
+= I - \Sigma_{\mathrm{DN}}(6I - W_6)/6$ are $\lambda_{\mathrm{sub}} = 17/33$ ($\mathcal{O}_{27}$),
+$6884677253/10378932597$ ($\mathcal{O}_{81}$), and $269071/446568$ ($Q_{216}$).
+\end{enumerate}
+\end{theorem}
+
+\section{Joint Automorphism Reduction of Finite-Quotient Switches}
+\begin{theorem}[Quotient Equivalence Classes and Countermodels]
+On the $1{,}152$-state finite carrier $\Omega_{\mathrm{joint}} = (\mathbb{Z}/2\mathbb{Z})^6 \times \mathrm{Syl}_5(\mathrm{SL}(2,\mathbb{F}_5)) \times (\mathbb{Z}/3\mathbb{Z})$:
+\begin{enumerate}
+\item Under the full unanchored native automorphism group $\mathrm{Aut}_{\mathrm{joint}} = \langle g_P, g_{\mathrm{Gal}}, g_J, g_L, g_R \rangle \cong \mathrm{PSL}(2,\mathbb{F}_5) \times (\mathbb{Z}/2\mathbb{Z})^3$ of order $480$, $\Omega_{\mathrm{joint}}$ splits into exactly $24$ equivalence classes (verified by BFS closure, Burnside's lemma, and closed-form $\mathbb{P}^1(\mathbb{F}_5)$ invariants) with $5$ exhaustively certified countermodel axes.
+\item Under the shear-$L$ and pure-state anchored subgroup $\mathrm{Aut}_{\mathrm{rel}} = \langle g_{\mathrm{Gal}}, g_L \rangle$ of order $10$, $\Omega_{\mathrm{joint}}$ splits into exactly $192$ equivalence classes ($96$ of size $2$ and $96$ of size $10$) with $7$ exhaustively certified countermodel axes.
+\end{enumerate}
+\end{theorem}
+
+\section{Reproducibility Verification Table}
+\begin{center}
+\small
+\begin{tabular}{lll}
+\toprule
+Result & Standalone Script (\texttt{python3 -I -B}) & SHA-256 (16 hex) \\
+\midrule
+Theorem 1 & \texttt{relays/agy\_2026-12-07\_w3/w3\_out\_f2\_family\_map.py} & \texttt{6aa5ec5d23091960} \\
+Theorem 2 & \texttt{relays/agy\_2026-12-02\_w2/w2\_weave\_parity\_producer.py} & \texttt{8a41eede1ec11844} \\
+Theorem 3a & \texttt{relays/agy\_2026-12-02\_c110/c110\_kempner\_inline\_slp\_producer.py} & \texttt{d29f1f7230a3f531} \\
+Theorem 3b & \texttt{relays/agy\_2026-12-07\_w4/w4\_spectral\_mirror\_probe.py} & \texttt{753fcf7aad488810} \\
+Theorem 3b & \texttt{relays/claims/peer/peer\_q0225/verify\_q0225.py} & \texttt{1085229753f14bb2} \\
+Theorem 4 & \texttt{relays/agy\_2026-12-15\_w5/w5\_mirror\_scale\_producer.py} & \texttt{b45dd429fa91cad1} \\
+Theorem 5 & \texttt{relays/agy\_2026-12-15\_w6/w6\_irreducible\_bits\_producer.py} & \texttt{13303060f110d828} \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{document}

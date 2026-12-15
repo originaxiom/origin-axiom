@@ -1,0 +1,162 @@
+{
+  "format": "plate-data/1",
+  "note": "Exact Fix(C) Dirichlet-to-Neumann Schur condition ratios stay bounded below 12 across O_27, O_81, and Q_216 for all tested integer z in {6, 7, 8, 9, 10, 12}",
+  "series": [
+    {
+      "name": "O_27 W_6 Schur kappa*1e6",
+      "points": [
+        [
+          6,
+          1000000
+        ],
+        [
+          7,
+          1025059
+        ],
+        [
+          8,
+          1003894
+        ],
+        [
+          9,
+          1001001
+        ],
+        [
+          10,
+          1000333
+        ],
+        [
+          12,
+          1000057
+        ]
+      ]
+    },
+    {
+      "name": "O_81 W_6 Schur kappa*1e6",
+      "points": [
+        [
+          6,
+          1000000
+        ],
+        [
+          7,
+          1000001
+        ],
+        [
+          8,
+          1000000
+        ],
+        [
+          9,
+          1000000
+        ],
+        [
+          10,
+          1000000
+        ],
+        [
+          12,
+          1000000
+        ]
+      ]
+    },
+    {
+      "name": "Q_216 W_6 Schur kappa*1e6",
+      "points": [
+        [
+          6,
+          1000000
+        ],
+        [
+          7,
+          1000576
+        ],
+        [
+          8,
+          1000024
+        ],
+        [
+          9,
+          1000002
+        ],
+        [
+          10,
+          1000000
+        ],
+        [
+          12,
+          1000000
+        ]
+      ]
+    },
+    {
+      "name": "Q_216 Y_1 Schur kappa*1e6",
+      "points": [
+        [
+          6,
+          1000000
+        ],
+        [
+          7,
+          1005366
+        ],
+        [
+          8,
+          1000654
+        ],
+        [
+          9,
+          1000156
+        ],
+        [
+          10,
+          1000052
+        ],
+        [
+          12,
+          1000010
+        ]
+      ]
+    },
+    {
+      "name": "Q_216 Y_1 skew/re*1e6",
+      "points": [
+        [
+          6,
+          22164
+        ],
+        [
+          7,
+          1419
+        ],
+        [
+          8,
+          266
+        ],
+        [
+          9,
+          75
+        ],
+        [
+          10,
+          27
+        ],
+        [
+          12,
+          5
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "report": "relays/AGY_W5_2026-12-15_FINDINGS.md",
+    "script": "relays/agy_2026-12-15_w5/w5_mirror_scale_producer.py",
+    "seat": "agy"
+  },
+  "x": {
+    "label": "integer spectral parameter z in {6, 7, 8, 9, 10, 12}"
+  },
+  "y": {
+    "label": "10^6 * kappa(Sigma_DN) condition ratio (ceiling 12,000,000)"
+  }
+}

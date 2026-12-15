@@ -1,0 +1,75 @@
+{
+  "format": "plate-data/1",
+  "note": "Exact reduction of 1,152 joint discrete switch states to 192 (L-anchored Regime II) and 24 (full Aut_joint Regime I, |Aut|=480)",
+  "series": [
+    {
+      "name": "surviving equivalence classes |Omega / Aut|",
+      "points": [
+        [
+          0,
+          1152
+        ],
+        [
+          1,
+          576
+        ],
+        [
+          2,
+          288
+        ],
+        [
+          3,
+          192
+        ],
+        [
+          4,
+          48
+        ],
+        [
+          5,
+          24
+        ]
+      ]
+    },
+    {
+      "name": "joint automorphism group order |Aut|",
+      "points": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          240
+        ],
+        [
+          5,
+          480
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "report": "relays/AGY_W6_2026-12-15_FINDINGS.md",
+    "script": "relays/agy_2026-12-15_w6/w6_irreducible_bits_producer.py",
+    "seat": "agy"
+  },
+  "x": {
+    "label": "cumulative symmetry stage index (0=raw .. 5=full Aut_joint)"
+  },
+  "y": {
+    "label": "exact count (orbits / automorphism order)"
+  }
+}

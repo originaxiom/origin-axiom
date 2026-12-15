@@ -1,0 +1,3 @@
+DECISIVE: M1 Q_216xWeil(5,r) P_lin(P_sl)=dag & P_anti(S*K)=dag exact all 4 r, schur err<1e-48, Tr(H_skew^3)=0 err<1e-49
+DECISIVE: M2 O_27 O_81 Q_216 z in {6,7,8,9,10,12} max_kappa_1e6=1071764 (<12000000), flat skew=0, Q_216 skew>0
+DECISIVE: M3 5 SL(2,Z) combos x=0 ridge x=1/2 valley all hold; S_gamma y*_1e6=[3511980, 4389710, 5882110, 7343438] strictly monotone on x=1/2
