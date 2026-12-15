@@ -1,0 +1,392 @@
+{
+  "D1_unified_warped_einstein": {
+    "R_11_formula": "-sigma*f(u)*Derivative(f(u), (u, 2)) - 2*sigma*Derivative(f(u), u)**2 - 2",
+    "R_uu_formula": "-3*Derivative(f(u), (u, 2))/f(u)",
+    "euclidean_lambda0_real_roots_count": 0,
+    "first_integral": "f'(u)^2 + sigma * (1 + Lambda * f(u)^2 / 3) = 0",
+    "milne_kretschmann": "0",
+    "milne_ricci_nonzero_components": 0,
+    "milne_riemann_nonzero_components": 0,
+    "nonzero_lambda_branches": {
+      "AdS4_lorentzian": {
+        "Lambda": "-3/L**2",
+        "f_u": "L*sin(u/L)",
+        "kretschmann": "24/L**4",
+        "ricci_residual_nonzero": 0,
+        "sigma": -1
+      },
+      "H4_euclidean": {
+        "Lambda": "-3/L**2",
+        "f_u": "L*cosh(u/L)",
+        "kretschmann": "24/L**4",
+        "ricci_residual_nonzero": 0,
+        "sigma": 1
+      },
+      "dS4_lorentzian": {
+        "Lambda": "3/L**2",
+        "f_u": "L*sinh(u/L)",
+        "kretschmann": "24/L**4",
+        "ricci_residual_nonzero": 0,
+        "sigma": -1
+      }
+    },
+    "radiation_a_t": "sqrt(2*sqrt(3)*sqrt(C_rad)*t/3 + t**2)",
+    "radiation_da_dt_sq_minus_1": "C_rad/(t*(2*sqrt(3)*sqrt(C_rad) + 3*t))",
+    "radiation_kretschmann": "216*C_rad**2/(t**4*(2*sqrt(3)*sqrt(C_rad) + 3*t)**4)",
+    "radiation_profile_crad3": [
+      {
+        "a_sq_milne": 1,
+        "a_sq_rad": 3,
+        "kret_den": 27,
+        "kret_num": 8,
+        "rho_den": 3,
+        "rho_num": 1,
+        "t": 1
+      },
+      {
+        "a_sq_milne": 4,
+        "a_sq_rad": 8,
+        "kret_den": 512,
+        "kret_num": 3,
+        "rho_den": 64,
+        "rho_num": 3,
+        "t": 2
+      },
+      {
+        "a_sq_milne": 9,
+        "a_sq_rad": 15,
+        "kret_den": 16875,
+        "kret_num": 8,
+        "rho_den": 75,
+        "rho_num": 1,
+        "t": 3
+      },
+      {
+        "a_sq_milne": 16,
+        "a_sq_rad": 24,
+        "kret_den": 13824,
+        "kret_num": 1,
+        "rho_den": 192,
+        "rho_num": 1,
+        "t": 4
+      },
+      {
+        "a_sq_milne": 25,
+        "a_sq_rad": 35,
+        "kret_den": 1500625,
+        "kret_num": 24,
+        "rho_den": 1225,
+        "rho_num": 3,
+        "t": 5
+      },
+      {
+        "a_sq_milne": 36,
+        "a_sq_rad": 48,
+        "kret_den": 221184,
+        "kret_num": 1,
+        "rho_den": 768,
+        "rho_num": 1,
+        "t": 6
+      },
+      {
+        "a_sq_milne": 49,
+        "a_sq_rad": 63,
+        "kret_den": 5250987,
+        "kret_num": 8,
+        "rho_den": 1323,
+        "rho_num": 1,
+        "t": 7
+      },
+      {
+        "a_sq_milne": 64,
+        "a_sq_rad": 80,
+        "kret_den": 5120000,
+        "kret_num": 3,
+        "rho_den": 6400,
+        "rho_num": 3,
+        "t": 8
+      },
+      {
+        "a_sq_milne": 81,
+        "a_sq_rad": 99,
+        "kret_den": 32019867,
+        "kret_num": 8,
+        "rho_den": 3267,
+        "rho_num": 1,
+        "t": 9
+      },
+      {
+        "a_sq_milne": 100,
+        "a_sq_rad": 120,
+        "kret_den": 8640000,
+        "kret_num": 1,
+        "rho_den": 4800,
+        "rho_num": 1,
+        "t": 10
+      },
+      {
+        "a_sq_milne": 121,
+        "a_sq_rad": 143,
+        "kret_den": 418161601,
+        "kret_num": 24,
+        "rho_den": 20449,
+        "rho_num": 3,
+        "t": 11
+      },
+      {
+        "a_sq_milne": 144,
+        "a_sq_rad": 168,
+        "kret_den": 33191424,
+        "kret_num": 1,
+        "rho_den": 9408,
+        "rho_num": 1,
+        "t": 12
+      }
+    ],
+    "radiation_ricci_scalar": "0",
+    "static_hyperbolic_nec_sum": "-2/a_0**2",
+    "static_hyperbolic_p": "Lambda + a_0**(-2)",
+    "static_hyperbolic_rho": "-Lambda - 3/a_0**2"
+  },
+  "D2_transverse_collar_scaling": {
+    "einstein_hilbert_density_ratio": "c**2",
+    "einstein_rescaling_diff_nonzero": 0,
+    "flat_collar_I_YM": "L_4",
+    "h4_collar_I_YM": "2*atan(tanh(L_4/(2*L)))",
+    "h4_collar_I_YM_deriv": "1/(L*cosh(L_4/L))",
+    "h4_collar_I_YM_limit": "pi/2",
+    "ricci_rescaling_diff_nonzero": 0,
+    "spatial_ym_radial_weight": "1/f(u)",
+    "yang_mills_density_ratios_all_6_pairs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "D3_q0225_topological_partition": {
+    "scale_signature_grid_diffs": 0,
+    "total_signed_gluings": 98,
+    "z_bf_eq_1_count": 34,
+    "z_bf_eq_1_over_3_count": 64,
+    "z_bf_profile_plus_S_n_neg12_to_12": [
+      {
+        "hom_count": 3,
+        "n": -12,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -11,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -10,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": -9,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -8,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -7,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": -6,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -5,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -4,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": -3,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -2,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": -1,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": 0,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 1,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 2,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": 3,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 4,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 5,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": 6,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 7,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 8,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": 9,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 10,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 1,
+        "n": 11,
+        "z_bf_den": 3,
+        "z_bf_num": 1
+      },
+      {
+        "hom_count": 3,
+        "n": 12,
+        "z_bf_den": 1,
+        "z_bf_num": 1
+      }
+    ]
+  },
+  "D4_m004_holonomy_cone": {
+    "branch_7I_discrete_bits": [
+      "cone_half_I_plus_vs_I_minus_Z2",
+      "SL2C_spin_lift_H1_m004_Z2"
+    ],
+    "branch_7I_discrete_bits_count": 2,
+    "branch_7I_structural_postulates": [
+      "cone_arena_promotion_H3_to_I_plus",
+      "scale_free_principle_Lambda_eq_0",
+      "radial_coordinate_tau_identified_as_time"
+    ],
+    "branch_7I_structural_postulates_count": 3,
+    "dilation_breaking_generators": 0,
+    "lorentz_checks": {
+      "A": {
+        "Lambda_00": "3/2",
+        "det_Lambda": 1,
+        "spin_lift_invariance_diff_zero": 1
+      },
+      "AB": {
+        "Lambda_00": "3",
+        "det_Lambda": 1,
+        "spin_lift_invariance_diff_zero": 1
+      },
+      "ABinv": {
+        "Lambda_00": "2",
+        "det_Lambda": 1,
+        "spin_lift_invariance_diff_zero": 1
+      },
+      "B": {
+        "Lambda_00": "3/2",
+        "det_Lambda": 1,
+        "spin_lift_invariance_diff_zero": 1
+      },
+      "L_lon": {
+        "Lambda_00": "7",
+        "det_Lambda": 1,
+        "spin_lift_invariance_diff_zero": 1
+      },
+      "W": {
+        "Lambda_00": "5/2",
+        "det_Lambda": 1,
+        "spin_lift_invariance_diff_zero": 1
+      }
+    },
+    "spin_lift_count": 2,
+    "spin_lifts": [
+      {
+        "sign": 1,
+        "tr_A": 2,
+        "tr_L_lon": -2
+      },
+      {
+        "sign": -1,
+        "tr_A": -2,
+        "tr_L_lon": -2
+      }
+    ],
+    "tau_cusp": "2*sqrt(3)*I",
+    "tr_A": 2,
+    "tr_L_lon": -2
+  },
+  "schema": "agy-w7/1",
+  "script_sha256": "8f93009e519b7286",
+  "status": "0 of 19"
+}

@@ -1,29 +1,78 @@
 seat: agy
 read: M45 (ecaf45d9c..HEAD on agy; origin/main accc41a68; origin/queue 86a4d478e; origin/audit/physical-bridge-2026-09-05 f34b40a4f)
-state: AGY-W5 (Step 5 closure) & AGY-W6 (Step 6 bit floor) + Paper I pure-math synthesis live (+2 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted (extended, re-derived; 23 peer notes); AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
-on: AGY-W5 (Q_216 x Weil(5,r) inner P_sl mirror + Schur/modular scale ceiling) + AGY-W6 (1,152 -> 24/192 irreducible switch floor + 12 countermodels) + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 (accepted 86a4d478e) + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 23 peer notes; agy/audit-2026-11-02 at 4319f47e2
+state: AGY-W7 (Step 7 dimension & action gate), AGY-W5 (Step 5 closure), AGY-W6 (Step 6 bit floor), & Paper I pure-math synthesis live (+3 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted (extended, re-derived; 23 peer notes); AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
+on: AGY-W7 (Step 7 unified 4D warped Einstein signature selection, static NEC no-go, radiation-Milne singularity, H^4 collar free modulus, Q0225 Z/3Z partition, m004 SL(2, Z[omega]) holonomy-cone pricing) + AGY-W5 + AGY-W6 + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 (accepted 86a4d478e) + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 23 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
 
+## `AGY-W7` (Step 7 Dimension & Action Gate, `0 of 19`, No Claim Card)
+
+- **Pre-registered expectations (`6d3907f2c`, committed prior to any script or run):** `EXPECTATIONS_AGY_W7.md`
+  (`D1`–`D4`) committed before code, verified with `w7_dimension_action_producer.py` (`SHA-256 8f93009e519b7286`,
+  `0` AST float/complex/`BoolOp`-bool/`lambda`, `0` JSON floats), standalone pure-stdlib `3`-fault exit-`1` (`0`
+  stderr) control `w7_control.py` (passing both `python3 -B` and `python3 -I -B`), disjoint countercheck
+  `w7_countercheck.py` (Cartesian `R^{1,3}` and `5D` hyperboloid immersions, conformal-time ODE, `s = sinh(u/L)`,
+  `F_3` elimination, and pure-`Fraction` `Q[w]/(w^2 + w + 1)` -> `PASS`, `0` discrepancies), plus `1` validated
+  `M45` `plate-data/1` JSON (`w7_dimension_gate_profiles.plate_data.json`, `0` problems).
+- **Two-Branch Step 7 Verdict (`relays/AGY_W7_2026-12-15_FINDINGS.md`, answering `chat1` `A107`):**
+  1. **`D1` (Unified Signature-Warped `4D` Einstein & NEC No-Go):** For `ds_4^2 = sigma du^2 + f(u)^2 h_3`
+     (`Ric(h_3) = -2 h_3`, `sigma in {-1, +1}`), exact symbolic Ricci tensors `R_{uu} = -3 f'' / f` and
+     `R_{ii}/h_{ii} = -2 - sigma (f f'' + 2 (f')^2)` yield the exact vacuum first integral `(f')^2 + sigma (1 +
+     Lambda f^2 / 3) = 0`. Scale-free vacuum `Lambda = 0` gives `(f')^2 = -sigma`, obstructing Euclidean `sigma =
+     +1` (`0` real roots for all `Lambda >= 0`) and uniquely selecting Lorentzian `sigma = -1` Milne `f(u) = +- u`
+     (`0 / 256` nonzero Riemann entries, `K = 0`). Nonzero `Lambda` leaves `L = sqrt(3/|Lambda|)` free (`dS_4`,
+     `AdS_4`, Euclidean `H^4` with `K = 24/L^4`). Static hyperbolic `a = a_0` forces `rho + p = -2/a_0^2 < 0`
+     (`Lambda`-independent NEC violation). Trace-free radiation (`p = rho/3`, `rho = C_rad / a^4`, `Lambda = 0`)
+     solves `a(t) = sqrt(t^2 + 2 sqrt(C_rad / 3) t)` (`R = 0`, `K = 8 C_rad^2 / (3 a^8)`, `a'(t) > 1` everywhere,
+     `0` equilibrium).
+  2. **`D2` (Collar Scaling & Free Modulus):** Under `g -> c^2 g`, `R_{ab}` and `G_{ab}` have weight `0`,
+     `sqrt(|g|) R` scales as `c^2`, and all `6` Yang–Mills densities scale as `1`; reduced Euclidean `H^4` collar
+     length `I_YM(L_4) = 2 atan(tanh(L_4 / (2 L)))` has strictly positive derivative `1 / (L cosh(L_4 / L))` (`0`
+     critical point fixing `L_4`).
+  3. **`D3` (`Q0225` `Z/3Z` Partition):** Across all `98` signed torus gluings `+- S^n` (`-24 <= n <= 24`), `Z_BF =
+     (1/3) |Hom(D(g), Z/3Z)|` takes `1` (`34` gluings, `3 | n`) and `1/3` (`64` gluings, `3 \nmid n`) with `0`
+     metric-scale or signature dependence.
+  4. **`D4` (`m004` Holonomy Cone & Choice Ledger):** Exact `SL(2, Z[omega])` matrices `A, B` (`W A == B W`, `L_lon
+     = [[-1, -2 i sqrt(3)], [0, -1]]`, `tr A = 2`, `tr L_lon = -2`, `tau_cusp = 2 i sqrt(3)`) act on `Herm_2(C) =
+     R^{1, 3}` as orthochronous `SO^+(1, 3)` (`Lambda_{00} in {3/2, 2, 5/2, 3, 7}`, `det = 1`), commute with
+     dilations `X -> c X` (`0` breaking generators), and leave `SO^+(1, 3)` and `tr(L_lon)` identical across both
+     `H^1(m004; Z/2Z) = Z/2Z` spin lifts. Branch 7-I prices the holonomy-cone `4D` construction at **`3` structural
+     postulates + `2` discrete bits (`0` fixed continuous scales)**.
+
 ## `AGY-W5` (Step 5 Closure), `AGY-W6` (Step 6 Irreducible-Bit Floor), & `Paper I` Pure-Math Synthesis (`0 of 19`, No Claim Cards)
 
-- **Pre-registered expectations (`bf378eaeb`, committed prior to any script or run):** Both `EXPECTATIONS_AGY_W5.md` (`M1`–`M3`)
-  and `EXPECTATIONS_AGY_W6.md` (`B1`–`B3`) committed before code, verified with standalone `3`-fault exit-`1` (`0` stderr)
-  controls (`w5_control.py`, `w6_control.py`), disjoint counterchecks (`w5_countercheck.py` using SymPy cyclotomic `rem`,
-  pure-Python `Fraction` + SymPy sparse `DomainMatrix` over `QQ`, and direct `2D` lattice sums; `w6_countercheck.py` using
-  `P^1(F_5)` and closed-form quotient invariants -> both `PASS`, `0` discrepancies), plus `2` validated `M45` `plate-data/1`
+- **Pre-registered expectations (`bf378eaeb`, committed prior to any script or run):** Both
+  `EXPECTATIONS_AGY_W5.md` (`M1`–`M3`)
+  and `EXPECTATIONS_AGY_W6.md` (`B1`–`B3`) committed before code, verified with standalone `3`-fault exit-`1` (`0`
+    stderr)
+  controls (`w5_control.py`, `w6_control.py`), disjoint counterchecks (`w5_countercheck.py` using SymPy cyclotomic
+    `rem`,
+  pure-Python `Fraction` + SymPy sparse `DomainMatrix` over `QQ`, and direct `2D` lattice sums;
+    `w6_countercheck.py` using
+  `P^1(F_5)` and closed-form quotient invariants -> both `PASS`, `0` discrepancies), plus `2` validated `M45`
+    `plate-data/1`
   JSON files (`w5_schur_spectral_ceiling.plate_data.json`, `w6_irreducible_bit_lattice.plate_data.json`, `0` problems).
 - **`AGY-W5` (`relays/AGY_W5_2026-12-15_FINDINGS.md`, `w5_mirror_scale_producer.py` `SHA-256 b45dd429fa91cad1`):**
-  1. **`M1` (Joined Mirror-Wall Pairing):** Since `-1 == 2^2 (mod 5)`, `P_gl = [[0, 1], [1, 0]]` lifts to the **inner** matrix
+  1. **`M1` (Joined Mirror-Wall Pairing):** Since `-1 == 2^2 (mod 5)`, `P_gl = [[0, 1], [1, 0]]` lifts to the
+     **inner** matrix
      `P_sl = L^2 R^2 L^2 = [[0, 2], [2, 0]] in SL(2, F_5)`. Across all `r in {1, 2, 3, 4}`, **both** linear unitary
-     `P_lin = qP tensor W_r(P_sl)` and anti-unitary `P_anti = qP tensor (W_r(S) o K)` satisfy `P Y_join(r) P^-1 = Y_join(r)^dagger`
+     `P_lin = qP tensor W_r(P_sl)` and anti-unitary `P_anti = qP tensor (W_r(S) o K)` satisfy `P Y_join(r) P^-1 =
+       Y_join(r)^dagger`
      identically over `Q(zeta_5)` and on the `15 x 15` `Fix(C) x C^5` Schur complement `S_join(r)` (`err < 10^(-48)`,
      `U(3) x U(5)` scrambling `< 10^(-49)`), forcing `P_lin H_skew(r) P_lin^-1 = -H_skew(r)` and `Tr(H_skew(r)^3) = 0`
      (`err < 10^(-49)`) despite `Tr(H_skew(1)^2) = 4,726,395 / 10^6 != 0` (`1,877,617 / 10^6` for `r = 2`, confirmed by
-     unblocked `1,080 x 1,080` countercheck). On `Q_216 x Q0008` (`6 x 6` `S_spin = S_{Y_1} tensor T_3`), `(qP tensor J)`
+     unblocked `1,080 x 1,080` countercheck). On `Q_216 x Q0008` (`6 x 6` `S_spin = S_{Y_1} tensor T_3`), `(qP
+       tensor J)`
      anti-commutes identically with `H_spin` (`Tr(H_spin^3) = 0`).
-  2. **`M2` (Multi-Step Schur Spectral Ceiling):** Across `O_27, O_81, Q_216` and integer `z in {6, 7, 8, 9, 10, 12}`, `W_6` has `0` skew, `Y_1` has `0` skew on flat `O_27/O_81` and exact nonzero rational skew on `Q_216` (`22,164 / 10^6` at `z = 6`), and the full grid obeys `kappa <= 1,071,764 / 10^6 < 12`, with exact transfer eigenvalues `lambda_sub in {17/33, 6884677253/10378932597, 269071/446568}`.
-  3. **`M3` (Class-Wide Modular Potential Obstruction):** All `5` non-negative combinations of `(F_1loop, E*(tau, 2), E*(tau, 3))` (`S`-invariant to `50` digits) have `d^2 V/dx^2 < 0` on `Re(tau) = 0` (`universal ridge`), `> 0` on `Re(tau) = 1/2` (`universal valley`), and `dV/dy > 0` for `y >= 3/2`; inverse-balanced `S_gamma = F_1loop + gamma / E*(tau, 2)` pins `2D`-stable minima exclusively on `Re(tau) = 1/2` with strictly monotonic `y*(gamma) * 10^6 = [3511980, 4389710, 5882110, 7343438]` for `gamma = 1, 2, 5, 10`.
+  2. **`M2` (Multi-Step Schur Spectral Ceiling):** Across `O_27, O_81, Q_216` and integer `z in {6, 7, 8, 9, 10,
+     12}`, `W_6` has `0` skew, `Y_1` has `0` skew on flat `O_27/O_81` and exact nonzero rational skew on `Q_216`
+     (`22,164 / 10^6` at `z = 6`), and the full grid obeys `kappa <= 1,071,764 / 10^6 < 12`, with exact transfer
+     eigenvalues `lambda_sub in {17/33, 6884677253/10378932597, 269071/446568}`.
+  3. **`M3` (Class-Wide Modular Potential Obstruction):** All `5` non-negative combinations of `(F_1loop, E*(tau,
+     2), E*(tau, 3))` (`S`-invariant to `50` digits) have `d^2 V/dx^2 < 0` on `Re(tau) = 0` (`universal ridge`), `>
+     0` on `Re(tau) = 1/2` (`universal valley`), and `dV/dy > 0` for `y >= 3/2`; inverse-balanced `S_gamma =
+     F_1loop + gamma / E*(tau, 2)` pins `2D`-stable minima exclusively on `Re(tau) = 1/2` with strictly monotonic
+     `y*(gamma) * 10^6 = [3511980, 4389710, 5882110, 7343438]` for `gamma = 1, 2, 5, 10`.
 - **`AGY-W6` (`relays/AGY_W6_2026-12-15_FINDINGS.md`, `w6_irreducible_bits_producer.py` `SHA-256
   13303060f110d828`):** On the `1,152`-state joint carrier `Omega_joint` of `8` discrete switches (`b_hand, b_tick,
   b_weil, b_gal, b_par, b_kramers, b_dir, b_sec`), the full unanchored `480`-element automorphism group `Aut_joint
@@ -31,19 +80,41 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
   certified countermodel axes), while shear-`L` and pure-state anchored `Aut_rel` (`|Aut_rel| = 10`) leaves **`192`
   classes** (`96` of size `2` + `96` of size `10`, `7` certified countermodel axes), cross-verified by BFS,
   Burnside's lemma, and `P^1(F_5)` invariants.
-- **`Paper I` (`relays/agy_2026-12-15_paper1_pure_math/`):** Standalone zero-jargon pure-mathematics synthesis (`PAPER_I_PURE_MATH_MODULAR_WEAVE_AND_CURVATURE.md` and `paper1_pure_math.tex`, compiled cleanly with `pdflatex`) unifying Theorems `1`–`5` (`Out^+(F_2)` congruence threshold, `PSL(2, Z)` parity weave, `|G_11| = 24 * 3^68` & `Q_216`/open-book homology, `Q_216 x Weil(5, r)` inner mirror & Schur ceiling, and `Omega_joint / Aut_joint`).
+- **`Paper I` (`relays/agy_2026-12-15_paper1_pure_math/`):** Standalone zero-jargon pure-mathematics synthesis
+  (`PAPER_I_PURE_MATH_MODULAR_WEAVE_AND_CURVATURE.md` and `paper1_pure_math.tex`, compiled cleanly with `pdflatex`)
+  unifying Theorems `1`–`5` (`Out^+(F_2)` congruence threshold, `PSL(2, Z)` parity weave, `|G_11| = 24 * 3^68` &
+  `Q_216`/open-book homology, `Q_216 x Weil(5, r)` inner mirror & Schur ceiling, and `Omega_joint / Aut_joint`).
 
 ## `PEER_Q0225`, `PEER_Q0228`, `PEER_Q0231`, `PEER_Q0234` Clean-Room Peer Notes (`origin/queue @ 86a4d478e`, Accepted `extended, re-derived`, `0 of 19`)
 
-- **Four Clean-Room Re-Derivations & Extensions (`origin/audit/physical-bridge-2026-09-05`, zero shared files or imports, standalone `3`-fault controls exiting `1` with `0` stderr, zero AST floats/lambdas):**
-  1. **`PEER_Q0225` (`card_commit eab8cc53b3bdc9eb`, `verify_q0225.py` `SHA-256 1085229753f14bb2`, `3` decisive lines `SHA-256 2f98c01c4833ff42`, `extended, re-derived`, `covers 1..3`):**
-     Independently proves `P = T_w T_v T_u = S^(-9)`, centralizer `+-S^n`, `3` primitive continuations in `[-20, 20]^2`, `3` column lattices, and `(34, 64)` order-`3`/order-`1` gluings across `-24 <= n <= 24`, plus open-book `3` kernels (`H_1(Y) = Z e_1 + (Z/9Z) q`) vs closed-torus `9` planes (`2` false positives if section `t` is omitted); notes `'589'` depth-`4` count in producer `run.txt` omits its exact wraparound BFS rule in the claim/report (`115` under adjacent Hurwitz moves fixing `P`).
-  2. **`PEER_Q0228` (`card_commit 75d9b045c955c9bd`, `verify_q0228.py` `SHA-256 e345e37bb651d4a0`, `4/4` decisive lines `SHA-256 32eb5c24b92bdd2f`, `extended, re-derived`, `covers 1..4`):**
-     Reconstructs `A_5` conjugation action on the `5` `Q_8`-supports of `30` roots of `-I` (`SL(2, F_5)`), confirms braid `L r L = r L r` collapses `30` endpoint rules to `3` flat rules, classifies `6` move cocycles (`3` flat + `3` odd faithful in `2` gauge classes; `A_4` return orders `1, 3, 8`), separates `3`-state cyclic kernels (all-`Q` `3x3` `Fraction` extension `P_p^2 - P_p = (3p/2)(3p/2 - 1)(I - J_3/3)` and `det(P_p) = (1 - 3p/2)^2`), and verifies exact decisive hash match.
-  3. **`PEER_Q0231` (`card_commit dd90560211e9a907`, `verify_q0231.py` `SHA-256 90bc0c90d2626576`, `4/4` decisive lines `SHA-256 3929c01f626c846e`, `extended, re-derived`, `covers 1..4`):**
-     Derives the `6` Sylow-`5` directions mod `5`, `20` stabilizers, `150` transports, `20` obstructed ordered pairs, `1/120` unrestricted vs `15/120` initialized `(u, 1)` schedules, `625 x 6` mod-`25` direction-independent `{0, 1}` transfers, and inner twists `J^4` / `c^{5^j}` separating at `25, 125`, extended via Newton Hensel `1/sqrt(-1)` & binomial lifting to `mod 3125`.
-  4. **`PEER_Q0234` (`card_commit d99630bb281718c4`, `verify_q0234.py` `SHA-256 f49bb3b0046665ef`, `4/4` decisive lines `SHA-256 ee96b615a3345bb4`, `extended, re-derived`, `covers 1..4`):**
-     Reproduces `LR` periods `1, 1, 5, 5`, `U_{25}` order `625`, shortest one-circuit `['LLLLLR', 'LLLRLR']`, `379` primitive unsigned classes, `153` repeated nonscalar mod `5`, and `306` passing `5`-circuit lifts via chronological adapted `C` and sign normalization, plus explicit `mod 125` (`|U_{125}| = 78,125`) extension and phase-locked countercontrol.
+- **Four Clean-Room Re-Derivations & Extensions (`origin/audit/physical-bridge-2026-09-05`, zero shared files or
+  imports, standalone `3`-fault controls exiting `1` with `0` stderr, zero AST floats/lambdas):**
+  1. **`PEER_Q0225` (`card_commit eab8cc53b3bdc9eb`, `verify_q0225.py` `SHA-256 1085229753f14bb2`, `3` decisive
+     lines `SHA-256 2f98c01c4833ff42`, `extended, re-derived`, `covers 1..3`):**
+     Independently proves `P = T_w T_v T_u = S^(-9)`, centralizer `+-S^n`, `3` primitive continuations in `[-20,
+       20]^2`, `3` column lattices, and `(34, 64)` order-`3`/order-`1` gluings across `-24 <= n <= 24`, plus
+       open-book `3` kernels (`H_1(Y) = Z e_1 + (Z/9Z) q`) vs closed-torus `9` planes (`2` false positives if
+       section `t` is omitted); notes `'589'` depth-`4` count in producer `run.txt` omits its exact wraparound BFS
+       rule in the claim/report (`115` under adjacent Hurwitz moves fixing `P`).
+  2. **`PEER_Q0228` (`card_commit 75d9b045c955c9bd`, `verify_q0228.py` `SHA-256 e345e37bb651d4a0`, `4/4` decisive
+     lines `SHA-256 32eb5c24b92bdd2f`, `extended, re-derived`, `covers 1..4`):**
+     Reconstructs `A_5` conjugation action on the `5` `Q_8`-supports of `30` roots of `-I` (`SL(2, F_5)`), confirms
+       braid `L r L = r L r` collapses `30` endpoint rules to `3` flat rules, classifies `6` move cocycles (`3`
+       flat + `3` odd faithful in `2` gauge classes; `A_4` return orders `1, 3, 8`), separates `3`-state cyclic
+       kernels (all-`Q` `3x3` `Fraction` extension `P_p^2 - P_p = (3p/2)(3p/2 - 1)(I - J_3/3)` and `det(P_p) = (1 -
+       3p/2)^2`), and verifies exact decisive hash match.
+  3. **`PEER_Q0231` (`card_commit dd90560211e9a907`, `verify_q0231.py` `SHA-256 90bc0c90d2626576`, `4/4` decisive
+     lines `SHA-256 3929c01f626c846e`, `extended, re-derived`, `covers 1..4`):**
+     Derives the `6` Sylow-`5` directions mod `5`, `20` stabilizers, `150` transports, `20` obstructed ordered
+       pairs, `1/120` unrestricted vs `15/120` initialized `(u, 1)` schedules, `625 x 6` mod-`25`
+       direction-independent `{0, 1}` transfers, and inner twists `J^4` / `c^{5^j}` separating at `25, 125`,
+       extended via Newton Hensel `1/sqrt(-1)` & binomial lifting to `mod 3125`.
+  4. **`PEER_Q0234` (`card_commit d99630bb281718c4`, `verify_q0234.py` `SHA-256 f49bb3b0046665ef`, `4/4` decisive
+     lines `SHA-256 ee96b615a3345bb4`, `extended, re-derived`, `covers 1..4`):**
+     Reproduces `LR` periods `1, 1, 5, 5`, `U_{25}` order `625`, shortest one-circuit `['LLLLLR', 'LLLRLR']`, `379`
+       primitive unsigned classes, `153` repeated nonscalar mod `5`, and `306` passing `5`-circuit lifts via
+       chronological adapted `C` and sign normalization, plus explicit `mod 125` (`|U_{125}| = 78,125`) extension
+       and phase-locked countercontrol.
 
 ## `AGY-W3` & `AGY-W4` Voluntary Frontier Listening (`0 of 19`, No Claim Cards) + `PEER_Q0205` & `PEER_Q0208` Accepted (`M45` Live)
 
@@ -57,76 +128,116 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
   `AT_BANKING`: `AGY-C85` (`Q0104`) and `AGY-C110` (`Q0186`)** (`and PEER_Q0190's target Q0190 remains AT_BANKING`);
   `AGY-C68` (`Q0029`), `AGY-C70` (`Q0030`), `AGY-C77` (`Q0077`), `AGY-C83` (`Q0102`), `AGY-C87` (`Q0127`), `AGY-C90`
   (`Q0135`), and `AGY-C93` (`Q0153`) are `RETURNED` awaiting `main`'s note; and **`23` peer notes are filed
-  (`PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234` filed post-offer; `PEER_Q0205` & `PEER_Q0208` accepted in the `2026-12-07T17:23Z` round)**).
+  (`PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234` filed post-offer; `PEER_Q0205` & `PEER_Q0208` accepted in the
+    `2026-12-07T17:23Z` round)**).
 - **Four Clean-Room Peer Notes (`origin/audit/physical-bridge-2026-09-05`, zero shared files or imports, `3`-fault
   controls exiting `1` with `0` stderr, all decisive hashes matched identically, `recomputed independently`):**
-  1. **`PEER_Q0198` (`card_commit cd9cd0997e5d2b7a`, `verify_q0198.py`, `3 / 3` decisive lines `SHA-256 1cb641b40b30d7c4`):**
-     Independently solves `[X, T] = 0` on the real skew-Hermitian Lie algebra `u(2k)` (`64, 32, 16` for `k = 4`), verifies
+  1. **`PEER_Q0198` (`card_commit cd9cd0997e5d2b7a`, `verify_q0198.py`, `3 / 3` decisive lines `SHA-256
+     1cb641b40b30d7c4`):**
+     Independently solves `[X, T] = 0` on the real skew-Hermitian Lie algebra `u(2k)` (`64, 32, 16` for `k = 4`),
+       verifies
      `16 x 16` `J`-isotropy and `su(2)` Schur collapse, and extends across `k = 1..4` (`4k^2, 2k^2, k^2`) and `10` exact
      `U(4, Q(i))` Cayley basis scramblings.
-  2. **`PEER_Q0202` (`card_commit 802566510c1891cd`, `verify_q0202.py`, `3 / 3` decisive lines `SHA-256 9e4c8445f33f5cb4`):**
-     Symbolically proves `J = (i sigma_2 K) tensor K_E` satisfies `J^2 = -I`, `[J, c_j] = 0`, temporal-odd `I tensor T_a`,
+  2. **`PEER_Q0202` (`card_commit 802566510c1891cd`, `verify_q0202.py`, `3 / 3` decisive lines `SHA-256
+     9e4c8445f33f5cb4`):**
+     Symbolically proves `J = (i sigma_2 K) tensor K_E` satisfies `J^2 = -I`, `[J, c_j] = 0`, temporal-odd `I
+       tensor T_a`,
      and spatial-even `sigma_j tensor T_a` for all real skew `R_a`, extended to `k = 2, 3, 4` and `15` non-diagonal
      `Q(i)` positive `J`-commuting density matrices (`Tr(rho (I tensor T_a)) = 0`).
-  3. **`PEER_Q0205` (`card_commit 97327040b86a7c69`, `verify_q0205.py`, `3 / 3` decisive lines `SHA-256 17b68a96bcdcf9dd`):**
+  3. **`PEER_Q0205` (`card_commit 97327040b86a7c69`, `verify_q0205.py`, `3 / 3` decisive lines `SHA-256
+     17b68a96bcdcf9dd`):**
      Reproduces exact `Fraction` coupled band correction `(-1/3, 0)`, shift `1`, and zero residuals, extended with
      symbolic 3D hyperbolic cusp scalar curvature `R = -6` (`-R/4 = 3/2`), radial half-density Gauss identity, and
      perturbative `O(eta^2)` Lyapunov-Schmidt solution on a `5D` two-channel non-diagonal model.
-  4. **`PEER_Q0208` (`card_commit 1fadfeea73f2a2e9`, `verify_q0208.py`, `3 / 3` decisive lines `SHA-256 672bc9553b677026`):**
+  4. **`PEER_Q0208` (`card_commit 1fadfeea73f2a2e9`, `verify_q0208.py`, `3 / 3` decisive lines `SHA-256
+     672bc9553b677026`):**
      Reconstructs both `48`-state `Z / 27Z` orbits directly by explicit `SL(2, Z / 27Z)` Nielsen matrix moves across all
      `288` directed edges (`16 / 48` vs `0 / 48`), extended with the `729`-pair non-realizability proof for `(0, 1, 9)`,
      `9 | x y` scaling equivariance across all `c == 1 (mod 3)`, and explicit `Sym(96)` pointer `U^2 = I`.
-- **`M44` & `M45` (`Card AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, `m207`, & `plate-data/1`, `P-887`, Pure-Listening Report `relays/AGY_W2_2026-12-02_FINDINGS.md`, No Claim Card):**
+- **`M44` & `M45` (`Card AGY-W2`: Parity-Resolved Weave, `det = -1` Correspondence Past Trace `50`, `m207`, &
+  `plate-data/1`, `P-887`, Pure-Listening Report `relays/AGY_W2_2026-12-02_FINDINGS.md`, No Claim Card):**
   - **Pre-registered expectations (`074b24dea`, committed before any script or run):** `W1` (`1 : 1` `P`-pair sharing,
-    `(-1)^m` factor splitting on `P`-self-dual singletons, `O(1 / T_max)` unpaired decay) and `W2` (`[g] -> [g^2]` `1`-to-`1`
+    `(-1)^m` factor splitting on `P`-self-dual singletons, `O(1 / T_max)` unpaired decay) and `W2` (`[g] -> [g^2]`
+      `1`-to-`1`
     bijection onto `P`-self-dual `PSL(2, Z)` classes at all traces, reciprocity breaking at **`t = 12`, square trace
-    `T = 146`** on `[1, 2, 3]` and `[1, 3, 2]` over `Z[sqrt(37)]`) **held in full**; `W3` **held on `m207` and across the
+    `T = 146`** on `[1, 2, 3]` and `[1, 3, 2]` over `Z[sqrt(37)]`) **held in full**; `W3` **held on `m207` and
+      across the
     entire `(LR)^k` tower (`k = 1..12`)**, while the `154`-necklace census sharpened `W3`'s final `Gamma(6)` clause by
     showing that outside `(LR)^k`, `M in Gamma(6)` (`and even identical image in SL(2, Z / 12Z)`) does not force
-    `Epi(2T) = 768`: `-(L^2 R^2)^2` (`tr = -34`) and `+LLRLRRLR` (`tr = 38`) lie in `Gamma(6)` with `Epi(2T) = 0`, because
-    `Out^+(F_2)` acts on `Epi(F_2, 2T) / Inn(2T)` (`32` orbits) through a **non-congruence quotient of order `36,864` and
+    `Epi(2T) = 768`: `-(L^2 R^2)^2` (`tr = -34`) and `+LLRLRRLR` (`tr = 38`) lie in `Gamma(6)` with `Epi(2T) = 0`,
+      because
+    `Out^+(F_2)` acts on `Epi(F_2, 2T) / Inn(2T)` (`32` orbits) through a **non-congruence quotient of order
+      `36,864` and
     Wohlfahrt cusp width `12`** (`separating -(LR)^6 [768] from -(L^2 R^2)^2 [0] mod 8, and fixing only 16 / 32 orbits
     on Gamma(24) word +RRLRLRRLLRLRLL with M = [[73, 192], [192, 505]]`).
-  - **Key pure-mathematical findings & `M45` `plate-data/1` (`w2_weave_parity_producer.py`, `3`-fault `w2_control.py` exit
-    `1` with `0` stderr, disjoint `w2_countercheck.py` `PASS` with `0` discrepancies, plus `3` validated `plate-data/1` JSON
+  - **Key pure-mathematical findings & `M45` `plate-data/1` (`w2_weave_parity_producer.py`, `3`-fault
+    `w2_control.py` exit
+    `1` with `0` stderr, disjoint `w2_countercheck.py` `PASS` with `0` discrepancies, plus `3` validated
+      `plate-data/1` JSON
     files `w2_weave_shells.plate_data.json`, `w2_det_minus1_shells.plate_data.json`, `w2_lr_tower_epi.plate_data.json`
     generated by `make_w2_plate_data.py`):**
-    1. **Parity weave (`4,186` `PSL(2, Z)` threads, `T <= 200`):** `4,164` paired threads (`2,082` `P`-pairs) share `1 : 1` between `det(1 - L_s)` and `det(1 + L_s)` and cancel
-       from `det(1 - L_s) / det(1 + L_s)`, leaving the pure `det = -1` Euler ratio (`matching Mayer to < 10^(-8) at s = 3 and < 10^(-11) at s = 4` for `t <= 50`). All `5`
-       subgroups of `V_4 = {id, P, inv, P o inv}` populate at distinct onset traces: `V4_full` (`T = 3`), `P_inv_only` (`T = 4`), `inv_only` (`T = 15`), `trivial_chiral4`
-       (`T = 20`, overtaking `P_inv_only` between `T = 150` and `T = 200`), and `P_only` (`T = 146`). Zero `P`-self-dual threads exist at `CF_len == 0 (mod 4)`.
-    2. **`det = -1` correspondence (`184` classes, `|tr| <= 50`, `T <= 2,502`):** `22 / 22` `T <= 200` squares match `P`-self-dual `PSL(2, Z)` classes `1`-to-`1`; `104` are
-       palindromic (`V4_full`) and `80` (`40` inverse pairs) are non-palindromic (`P_only`), starting at `t = 12, T = 146` (`Delta = 148 = 4 x 37`, where `6 + sqrt(37)` has
+    1. **Parity weave (`4,186` `PSL(2, Z)` threads, `T <= 200`):** `4,164` paired threads (`2,082` `P`-pairs) share
+       `1 : 1` between `det(1 - L_s)` and `det(1 + L_s)` and cancel
+       from `det(1 - L_s) / det(1 + L_s)`, leaving the pure `det = -1` Euler ratio (`matching Mayer to < 10^(-8) at
+         s = 3 and < 10^(-11) at s = 4` for `t <= 50`). All `5`
+       subgroups of `V_4 = {id, P, inv, P o inv}` populate at distinct onset traces: `V4_full` (`T = 3`),
+         `P_inv_only` (`T = 4`), `inv_only` (`T = 15`), `trivial_chiral4`
+       (`T = 20`, overtaking `P_inv_only` between `T = 150` and `T = 200`), and `P_only` (`T = 146`). Zero
+         `P`-self-dual threads exist at `CF_len == 0 (mod 4)`.
+    2. **`det = -1` correspondence (`184` classes, `|tr| <= 50`, `T <= 2,502`):** `22 / 22` `T <= 200` squares
+       match `P`-self-dual `PSL(2, Z)` classes `1`-to-`1`; `104` are
+       palindromic (`V4_full`) and `80` (`40` inverse pairs) are non-palindromic (`P_only`), starting at `t = 12, T
+         = 146` (`Delta = 148 = 4 x 37`, where `6 + sqrt(37)` has
        norm `-1` and unit index `1` in `Z[sqrt(37)]`, giving `Cl(Z[sqrt(37)]) = Z / 3Z`).
-    3. **`m207` & `178` punctured-torus bundles (`2T, 2O, 2I`):** `Epi(pi_1, 2T)` splits into `48` `Q_8`-fiber surjections (`iff tr(M) is odd; 0 iff even`) plus `24` per
-       `Inn(2T)`-orbit of generating pairs fixed by `phi` (`nonzero only when dim_{F_3} H_1 >= 2`). Since `(LR)^2 == -I_2 (mod 3)`, `m207 = -(LR)^2` is the unique `|w| <= 4`
-       hyperbolic word in `Gamma(3)`, yielding `48 + 192 = 240` (`and Epi(2O) = 0`), while `(LR)^k` cycles with period `12` through `{48, 240, 0, 768}`.
+    3. **`m207` & `178` punctured-torus bundles (`2T, 2O, 2I`):** `Epi(pi_1, 2T)` splits into `48` `Q_8`-fiber
+       surjections (`iff tr(M) is odd; 0 iff even`) plus `24` per
+       `Inn(2T)`-orbit of generating pairs fixed by `phi` (`nonzero only when dim_{F_3} H_1 >= 2`). Since `(LR)^2
+         == -I_2 (mod 3)`, `m207 = -(LR)^2` is the unique `|w| <= 4`
+       hyperbolic word in `Gamma(3)`, yielding `48 + 192 = 240` (`and Epi(2O) = 0`), while `(LR)^k` cycles with
+         period `12` through `{48, 240, 0, 768}`.
 - **`AGY-W3` & `AGY-W4` (`2026-12-07`, Voluntary Pure-Listening Tracks While `main` Offline, Reports
-  `relays/AGY_W3_2026-12-07_FINDINGS.md` & `relays/AGY_W4_2026-12-07_FINDINGS.md`, `+3` `M45` `plate-data/1`, No Claim Cards):**
-  - **Pre-registered expectations (`545fe7313`, committed before any script or run):** Both `EXPECTATIONS_AGY_W3.md` (`T1`–`T3`)
-    and `EXPECTATIONS_AGY_W4.md` (`S1`–`S2`) committed prior to code, tested with `3`-fault exit-`1` (`0` stderr) controls
+  `relays/AGY_W3_2026-12-07_FINDINGS.md` & `relays/AGY_W4_2026-12-07_FINDINGS.md`, `+3` `M45` `plate-data/1`, No
+    Claim Cards):**
+  - **Pre-registered expectations (`545fe7313`, committed before any script or run):** Both
+    `EXPECTATIONS_AGY_W3.md` (`T1`–`T3`)
+    and `EXPECTATIONS_AGY_W4.md` (`S1`–`S2`) committed prior to code, tested with `3`-fault exit-`1` (`0` stderr)
+      controls
     (`w3_control.py`, `w4_control.py`), independently verified via disjoint counterchecks (`w3_countercheck.py` using
-    `Sym(3)/Alt(4)/Sym(4)/Alt(5)` and `(1/2) Z[phi]` Icosians; `w4_countercheck.py` using exact `13 x 13` `Q(zeta_5)` Weil
-    matrices & `SL(2, Z)` word conjugation -> both `PASS`, `0` discrepancies), plus `3` validated `plate-data/1` JSON files
-    (`w3_lr_tower_tsystems.plate_data.json`, `w3_lr_tower_2i_tsystems.plate_data.json`, `w4_q0008_joined_cusp_shells.plate_data.json`).
-  - **`AGY-W3` (`Out^+(F_2)` whole-family map across `{S_3, A_4, 2T, S_4, 2O, A_5, 2I}`):** Sharp congruence boundary: `S_3`
-    (`w=2`, `6`) and `A_4` (`w=3`, `24`) factor cleanly through `SL(2, Z/wZ)`, whereas **every** quotient past `A_4` (`S_4 [648]`,
-    `2T [36,864]`, `2O [2,654,208]`, `A_5 [3 T-systems 10,10,18]`, `2I [3 T-systems 40,40,72, full order 34748585774489121325056000]`)
+    `Sym(3)/Alt(4)/Sym(4)/Alt(5)` and `(1/2) Z[phi]` Icosians; `w4_countercheck.py` using exact `13 x 13`
+      `Q(zeta_5)` Weil
+    matrices & `SL(2, Z)` word conjugation -> both `PASS`, `0` discrepancies), plus `3` validated `plate-data/1`
+      JSON files
+    (`w3_lr_tower_tsystems.plate_data.json`, `w3_lr_tower_2i_tsystems.plate_data.json`,
+      `w4_q0008_joined_cusp_shells.plate_data.json`).
+  - **`AGY-W3` (`Out^+(F_2)` whole-family map across `{S_3, A_4, 2T, S_4, 2O, A_5, 2I}`):** Sharp congruence
+    boundary: `S_3`
+    (`w=2`, `6`) and `A_4` (`w=3`, `24`) factor cleanly through `SL(2, Z/wZ)`, whereas **every** quotient past
+      `A_4` (`S_4 [648]`,
+    `2T [36,864]`, `2O [2,654,208]`, `A_5 [3 T-systems 10,10,18]`, `2I [3 T-systems 40,40,72, full order
+      34748585774489121325056000]`)
     is **non-congruence** (`BASELINE SILENCE` against using non-congruence to single out `2T`). Across all `24` `(LR)^k`
     (`k = 1..12`) punctured-torus bundles, **`2I` exhibits `0` proper-subgroup fiber leaks**, `2O` switches `G`-fiber
-    surjections on at `k = 9` (`1,728`), and `2I`'s Galois-conjugate order-10 `T`-systems satisfy `t_1 == t_2` on all `154`
+    surjections on at `k = 9` (`1,728`), and `2I`'s Galois-conjugate order-10 `T`-systems satisfy `t_1 == t_2` on
+      all `154`
     length-`<= 8` bundles.
-  - **`AGY-W4` (`Q0205` joined cusp pointwise charge test & `Step 5` mirror wall):** (1) On `Q0008` + `Q0183` (`128` odd spinor
-    modes across `50` characters, `116` complete circular shells `nu^2 <= 4`), `SL(2, F_25)` has **`0`-dim commutant in `so(13)`**,
-    leaving **`T_3 = sigma_3`** as sole unbroken charge operator; because `J^2 = -I` forbids `1D` `J`-invariant pure states,
+  - **`AGY-W4` (`Q0205` joined cusp pointwise charge test & `Step 5` mirror wall):** (1) On `Q0008` + `Q0183`
+    (`128` odd spinor
+    modes across `50` characters, `116` complete circular shells `nu^2 <= 4`), `SL(2, F_25)` has **`0`-dim
+      commutant in `so(13)`**,
+    leaving **`T_3 = sigma_3`** as sole unbroken charge operator; because `J^2 = -I` forbids `1D` `J`-invariant
+      pure states,
     every shell carries full-rank compressed `T_3` and nonzero pure pointwise charges (`1`, `-7/25`, `-1/2`) while
-    `J`-invariant rank-`2` Kramers mixtures give `Tr(rho T_3) = 0` on all `116 / 116` shells (`reconciling Q0202 and Q0205`).
-    (2) On `Re(tau) = 0`, all `10` fundamental discriminants stay purely real (`min -log10 |Im| = 999`). On `Q_216 = O_243 / K_27`,
+    `J`-invariant rank-`2` Kramers mixtures give `Tr(rho T_3) = 0` on all `116 / 116` shells (`reconciling Q0202
+      and Q0205`).
+    (2) On `Re(tau) = 0`, all `10` fundamental discriminants stay purely real (`min -log10 |Im| = 999`). On `Q_216
+      = O_243 / K_27`,
     `P: (L, R) <-> (R, L)` **normalizes `K_27`** and descends to an exact involution fixing `[(3,3,3)]` and swapping
     `[(3,30,219)] <-> [(3,57,192)]`, leaving `W_6`'s Schur complement `P`-invariant while mapping `AGY-C109`'s directed
     operator `Y_1` to `Y_1^T` (`S_{P Y_1 P^-1} = S_{Y_1}^T != S_{Y_1}` and `P_3 S_{Y_1} P_3^-1 = S_{Y_1}^T`).
-- **Section-twelve check labels & custody disclosure:** `expectations committed first`, `recomputed independently` (`w2_countercheck.py`, `w3_countercheck.py`, `w4_countercheck.py`, `AGY-L1`, `AGY-L2`, `AGY-C105`, and
-  cross-seat peer items), and `tested against planted errors, with the count` (`3` in `AGY-W2`, `3` in `AGY-W3`, `3` in `AGY-W4`). All commits (`074b24dea..HEAD`) stand unrewritten in git history; banking
+- **Section-twelve check labels & custody disclosure:** `expectations committed first`, `recomputed independently`
+  (`w2_countercheck.py`, `w3_countercheck.py`, `w4_countercheck.py`, `AGY-L1`, `AGY-L2`, `AGY-C105`, and
+  cross-seat peer items), and `tested against planted errors, with the count` (`3` in `AGY-W2`, `3` in `AGY-W3`,
+    `3` in `AGY-W4`). All commits (`074b24dea..HEAD`) stand unrewritten in git history; banking
   branches and `main`'s empirical scripts are never read.
 
 0 of 19.
