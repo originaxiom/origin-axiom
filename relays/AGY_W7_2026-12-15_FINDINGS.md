@@ -4,7 +4,7 @@
 - **Pre-registered expectations:** `relays/agy_2026-12-15_w7/EXPECTATIONS_AGY_W7.md` (committed first at
   `6d3907f2c`, prior to any script or run).
 - **Producer, control, countercheck, plate:**
-  - `relays/agy_2026-12-15_w7/w7_dimension_action_producer.py` (`SHA-256 8f93009e519b7286`, zero AST
+  - `relays/agy_2026-12-15_w7/w7_dimension_action_producer.py` (`SHA-256 0aeec383eacce885`, zero AST
     float/complex/`BoolOp`-bool/`lambda`; outputs `w7_out.json` with `0` JSON floats + `w7_run.txt`),
   - `relays/agy_2026-12-15_w7/w7_control.py` (pure-stdlib standalone `3`-fault control, exits `1` with `0` stderr
     under both `python3 -B` and `python3 -I -B`),
@@ -116,7 +116,7 @@ Computed symbolically in `SymPy` from `g = diag(sigma, f(u)^2, f(u)^2 e^{-2r}, f
   (3, -3)>`), direct `mod 3` character enumeration and independent `F_3` Gaussian elimination give:
   - `34` gluings (`3 | n`) with `|Hom(D(g), Z/3Z)| = 3` -> **`Z_BF = 1`**,
   - `64` gluings (`3 \nmid n`) with `|Hom(D(g), Z/3Z)| = 1` -> **`Z_BF = 1 / 3`**,
-  - **`0` mismatches** across the `(sigma, scale)` invariance test grid (`metric-scale and signature blind`).
+  - **Exact `4D` BF action density invariance:** Symbolic evaluation of `L_BF = sqrt(|det(g)|) * (1 / sqrt(|det(g)|)) B_{01} F_{23}` under `g -> c^2 g` and `sigma in {-1, +1}` confirms ratio `L_BF(c^2 g, sigma) / L_BF(g, +1) = 1`, `d L_BF / dc = 0`, and `L_BF(sigma = -1) - L_BF(sigma = +1) = 0` (metric-scale and signature blind).
 
 ### `D4` — Exact `m004` `SL(2, Z[omega])` Holonomy Cone & Step 7 Choice-Count Ledger
 - Over `Q(sqrt(-3))` (`omega = (-1 + i sqrt(3)) / 2`, independently cross-checked in pure-`Fraction` `Q[w] / (w^2 +

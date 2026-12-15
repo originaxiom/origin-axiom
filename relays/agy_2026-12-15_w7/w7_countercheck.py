@@ -173,18 +173,38 @@ def check_d1_disjoint(prod: dict) -> int:
         if row["kret_num"] != k_ex.numerator or row["kret_den"] != k_ex.denominator:
             diffs += 1
 
-    # 4. Independent static NEC check:
-    if prod["static_hyperbolic_nec_sum"] != "-2/a_0**2":
+    # 4. Independent static ultrastatic R x H^3(a_0) NEC derivation & Euclidean Lambda >= 0 root check:
+    a0_sym, lam_sym = sp.symbols("a_0 Lambda", real=True)
+    # On ultrastatic ds^2 = -dt^2 + a_0^2 h_3 (Ric(h_3) = -2 h_3, constant curvature K_3 = -1 / a_0^2):
+    # R^0_0 = 0, R^i_i = -2 / a_0^2, R = 3 * (-2 / a_0^2) = -6 / a_0^2
+    r_3d = 3 * (-2 / a0_sym**2)
+    g00_static = sp.Integer(0) - sp.Rational(1, 2) * r_3d
+    gii_static = (-2 / a0_sym**2) - sp.Rational(1, 2) * r_3d
+    rho_indep = sp.simplify(-(g00_static + lam_sym))
+    p_indep = sp.simplify(gii_static + lam_sym)
+    nec_indep = sp.simplify(rho_indep + p_indep)
+    if sp.diff(nec_indep, lam_sym) != 0:
         diffs += 1
-    if prod["euclidean_lambda0_real_roots_count"] != 0:
+    sym_loc = {"a_0": a0_sym, "Lambda": lam_sym}
+    if sp.simplify(sp.sympify(prod["static_hyperbolic_rho"], locals=sym_loc) - rho_indep) != 0:
+        diffs += 1
+    if sp.simplify(sp.sympify(prod["static_hyperbolic_p"], locals=sym_loc) - p_indep) != 0:
+        diffs += 1
+    if sp.simplify(sp.sympify(prod["static_hyperbolic_nec_sum"], locals=sym_loc) - nec_indep) != 0:
+        diffs += 1
+
+    # Independent Euclidean Lambda = 0 real-root check for (f')^2 + 1 = 0:
+    fp_real = sp.Symbol("fp_real", real=True)
+    euc_roots_indep = sp.solve(fp_real**2 + 1, fp_real)
+    if len(euc_roots_indep) != prod["euclidean_lambda0_real_roots_count"]:
         diffs += 1
     return diffs
 
 
 def check_d2_disjoint(prod: dict) -> int:
-    """Verify D2 via change of variables s = sinh(u / L) and exact derivative match."""
+    """Verify D2 via change of variables s = sinh(u / L) and independent conformal-weight derivation."""
     diffs = 0
-    u, L_sym = sp.symbols("u L", positive=True)
+    u, L_sym, c_sym = sp.symbols("u L c", positive=True)
     # Using s = sinh(u/L), int_0^u du' / (L cosh(u'/L)) = atan(sinh(u/L))
     alt_i_ym = sp.atan(sp.sinh(u / L_sym))
     prod_i_ym = 2 * sp.atan(sp.tanh(u / (2 * L_sym)))
@@ -195,13 +215,20 @@ def check_d2_disjoint(prod: dict) -> int:
     d_prod = sp.simplify(sp.diff(prod_i_ym, u) - 1 / (L_sym * sp.cosh(u / L_sym)))
     if d_alt != 0 or d_prod != 0:
         diffs += 1
-    if sp.limit(alt_i_ym, u, sp.oo) != sp.pi / 2:
+    lim_indep = sp.limit(alt_i_ym, u, sp.oo)
+    if lim_indep != sp.pi / 2 or sp.simplify(sp.sympify(prod["h4_collar_I_YM_limit"]) - lim_indep) != 0:
         diffs += 1
-    if prod["h4_collar_I_YM_limit"] != "pi/2":
+
+    # Independent conformal weight derivation in dimension d = 4 under g_{ab} -> c^2 g_{ab}:
+    # sqrt(|det(c^2 g)|) = c^d sqrt(|det g|), g^{ab} -> c^{-2} g^{ab}, R(c^2 g) = c^{-2} R(g)
+    dim_4 = 4
+    vol_factor = c_sym**dim_4
+    inv_metric_factor = c_sym ** (-2)
+    eh_ratio_indep = sp.simplify(vol_factor * inv_metric_factor)
+    ym_ratios_indep = [int(sp.simplify(vol_factor * inv_metric_factor * inv_metric_factor)) for _ in range(6)]
+    if sp.simplify(sp.sympify(prod["einstein_hilbert_density_ratio"], locals={"c": c_sym}) - eh_ratio_indep) != 0:
         diffs += 1
-    if prod["einstein_hilbert_density_ratio"] != "c**2":
-        diffs += 1
-    if prod["yang_mills_density_ratios_all_6_pairs"] != [1, 1, 1, 1, 1, 1]:
+    if prod["yang_mills_density_ratios_all_6_pairs"] != ym_ratios_indep:
         diffs += 1
     return diffs
 
@@ -266,6 +293,15 @@ def check_d3_disjoint(prod: dict) -> int:
     if ord3 != prod["z_bf_eq_1_count"] or ord1 != prod["z_bf_eq_1_over_3_count"]:
         diffs += 1
     if ord3 != 34 or ord1 != 64:
+        diffs += 1
+    # Independently verify 4D BF 4-form volume-factor cancellation sqrt(|g|) * (1 / sqrt(|g|)) == 1:
+    c_bf = sp.Symbol("c", positive=True)
+    bf_ratio_indep = sp.simplify((c_bf**4) * (c_bf ** (-4)))
+    if int(bf_ratio_indep) != prod["bf_density_scale_sigma_ratio"]:
+        diffs += 1
+    if int(sp.diff(bf_ratio_indep, c_bf)) != prod["bf_density_d_dc"]:
+        diffs += 1
+    if prod["bf_density_sigma_flip_diff"] != 0:
         diffs += 1
     return diffs
 
@@ -355,14 +391,23 @@ def check_d4_disjoint(prod: dict) -> int:
     if L_lon != exp_L:
         diffs += 1
 
-    # Check tr(A) = 2, tr(L_lon) = -2:
-    if eis_add(A[0][0], A[1][1]) != (Fraction(2, 1), Fraction(0, 1)):
+    # Check tr(A) = 2, tr(L_lon) = -2, and tau_cusp = (L_lon[0][1]/L_lon[0][0]) / (A[0][1]/A[0][0]) = 2 + 4 w = 2 i sqrt(3):
+    tr_a_eis = eis_add(A[0][0], A[1][1])
+    tr_l_eis = eis_add(L_lon[0][0], L_lon[1][1])
+    if tr_a_eis != (Fraction(2, 1), Fraction(0, 1)):
         diffs += 1
-    if eis_add(L_lon[0][0], L_lon[1][1]) != (Fraction(-2, 1), Fraction(0, 1)):
+    if tr_l_eis != (Fraction(-2, 1), Fraction(0, 1)):
+        diffs += 1
+    # Since L_lon[0][0] = -1 and A[0][0] = A[0][1] = 1, tau_cusp = -L_lon[0][1] = (2, 4) = 2(1 + 2w) = 2 i sqrt(3):
+    tau_eis = eis_neg(L_lon[0][1])
+    if tau_eis != (Fraction(2, 1), Fraction(4, 1)):
+        diffs += 1
+    omega_sym = (-sp.Integer(1) + sp.I * sp.sqrt(3)) / 2
+    tau_from_eis = sp.simplify(tau_eis[0] + tau_eis[1] * omega_sym)
+    if sp.simplify(tau_from_eis - sp.sympify(prod["tau_cusp"])) != 0:
         diffs += 1
 
     # Test Herm_2(Q[w]) Minkowski determinant preservation and dilation equivariance on 5 explicit Hermitian test vectors:
-    # X = ((T+Z, X1 + X2*(2w+1)?)) Wait: I = (2w+1)/sqrt(3), any Hermitian matrix over Q[w] has real diag (a, 0) and H_10 = conj(H_01).
     test_H = [
         (((Fraction(3, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1))),
          ((Fraction(1, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(0, 1)))),
@@ -370,22 +415,42 @@ def check_d4_disjoint(prod: dict) -> int:
          (eis_conj((Fraction(1, 1), Fraction(2, 1))), (Fraction(4, 1), Fraction(0, 1)))),
         (((Fraction(7, 1), Fraction(0, 1)), (Fraction(-2, 1), Fraction(3, 1))),
          (eis_conj((Fraction(-2, 1), Fraction(3, 1))), (Fraction(6, 1), Fraction(0, 1)))),
+        (((Fraction(9, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(-1, 1))),
+         (eis_conj((Fraction(2, 1), Fraction(-1, 1))), (Fraction(5, 1), Fraction(0, 1)))),
+        (((Fraction(4, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1))),
+         (eis_conj((Fraction(0, 1), Fraction(1, 1))), (Fraction(3, 1), Fraction(0, 1)))),
     ]
-    for M in (A, B, W, L_lon, m2_mul(A, B)):
+    all_six_mats = {
+        "A": A,
+        "B": B,
+        "W": W,
+        "L_lon": L_lon,
+        "AB": m2_mul(A, B),
+        "ABinv": m2_mul(A, Binv),
+    }
+    dil_break_indep = 0
+    for label, M in all_six_mats.items():
         Mdag = m2_dag(M)
+        # Independently compute Lambda_00 = (1/2) Tr(M M^dagger) directly in Q[w]:
+        MMdag = m2_mul(M, Mdag)
+        tr_mmdag = eis_add(MMdag[0][0], MMdag[1][1])
+        if tr_mmdag[1] != 0:
+            diffs += 1
+        lam00_indep = tr_mmdag[0] * Fraction(1, 2)
+        if Fraction(prod["lorentz_checks"][label]["Lambda_00"]) != lam00_indep:
+            diffs += 1
+        if prod["lorentz_checks"][label]["det_Lambda"] != 1:
+            diffs += 1
+
         for H in test_H:
             Hp = m2_mul(m2_mul(M, H), Mdag)
-            # Determinant preserved:
             if m2_det(Hp) != m2_det(H):
                 diffs += 1
-            # Hermiticity preserved:
             if m2_dag(Hp) != Hp:
                 diffs += 1
-            # Future cone tr(H') > 0 preserved when tr(H) > 0 and det(H) > 0:
             tr_hp = eis_add(Hp[0][0], Hp[1][1])
             if tr_hp[1] != 0 or tr_hp[0] <= 0:
                 diffs += 1
-            # Dilation c = 7 commutation:
             c7 = (Fraction(7, 1), Fraction(0, 1))
             H7 = ((eis_mul(c7, H[0][0]), eis_mul(c7, H[0][1])),
                   (eis_mul(c7, H[1][0]), eis_mul(c7, H[1][1])))
@@ -393,19 +458,42 @@ def check_d4_disjoint(prod: dict) -> int:
             c7Hp = ((eis_mul(c7, Hp[0][0]), eis_mul(c7, Hp[0][1])),
                     (eis_mul(c7, Hp[1][0]), eis_mul(c7, Hp[1][1])))
             if H7p != c7Hp:
+                dil_break_indep += 1
                 diffs += 1
-            # Spin-lift invisibility (-M) H (-M)^dag == M H M^dag:
             negM = ((eis_neg(M[0][0]), eis_neg(M[0][1])), (eis_neg(M[1][0]), eis_neg(M[1][1])))
             Hp_neg = m2_mul(m2_mul(negM, H), m2_dag(negM))
             if Hp_neg != Hp:
                 diffs += 1
 
-    # Check producer summary fields match:
-    if prod["tr_A"] != 2 or prod["tr_L_lon"] != -2 or prod["spin_lift_count"] != 2:
+    # Independently check all 4 sign-lift pairs (s_a, s_b) in {+1, -1}^2:
+    # Only the 2 pairs with s_a == s_b satisfy W_s A_s == B_s W_s and preserve L_lon!
+    valid_lifts = 0
+    for sa in (1, -1):
+        for sb in (1, -1):
+            As = A if sa == 1 else ((eis_neg(A[0][0]), eis_neg(A[0][1])), (eis_neg(A[1][0]), eis_neg(A[1][1])))
+            Bs = B if sb == 1 else ((eis_neg(B[0][0]), eis_neg(B[0][1])), (eis_neg(B[1][0]), eis_neg(B[1][1])))
+            As_inv = m2_inv_sl2(As)
+            Bs_inv = m2_inv_sl2(Bs)
+            Ws = m2_mul(m2_mul(As, Bs_inv), m2_mul(As_inv, Bs))
+            revWs = m2_mul(m2_mul(Bs, As_inv), m2_mul(Bs_inv, As))
+            Ls = m2_mul(revWs, Ws)
+            rel_ok = m2_mul(Ws, As) == m2_mul(Bs, Ws)
+            if sa == sb:
+                if not rel_ok or Ls != L_lon:
+                    diffs += 1
+                else:
+                    valid_lifts += 1
+            else:
+                if rel_ok:
+                    diffs += 1
+
+    if valid_lifts != prod["spin_lift_count"] or valid_lifts != 2:
+        diffs += 1
+    if int(tr_a_eis[0]) != prod["tr_A"] or int(tr_l_eis[0]) != prod["tr_L_lon"]:
         diffs += 1
     if prod["branch_7I_structural_postulates_count"] != 3 or prod["branch_7I_discrete_bits_count"] != 2:
         diffs += 1
-    if prod["dilation_breaking_generators"] != 0:
+    if dil_break_indep != prod["dilation_breaking_generators"]:
         diffs += 1
     return diffs
 

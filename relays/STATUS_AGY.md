@@ -8,7 +8,7 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
 ## `AGY-W7` (Step 7 Dimension & Action Gate, `0 of 19`, No Claim Card)
 
 - **Pre-registered expectations (`6d3907f2c`, committed prior to any script or run):** `EXPECTATIONS_AGY_W7.md`
-  (`D1`–`D4`) committed before code, verified with `w7_dimension_action_producer.py` (`SHA-256 8f93009e519b7286`,
+  (`D1`–`D4`) committed before code, verified with `w7_dimension_action_producer.py` (`SHA-256 0aeec383eacce885`,
   `0` AST float/complex/`BoolOp`-bool/`lambda`, `0` JSON floats), standalone pure-stdlib `3`-fault exit-`1` (`0`
   stderr) control `w7_control.py` (passing both `python3 -B` and `python3 -I -B`), disjoint countercheck
   `w7_countercheck.py` (Cartesian `R^{1,3}` and `5D` hyperboloid immersions, conformal-time ODE, `s = sinh(u/L)`,

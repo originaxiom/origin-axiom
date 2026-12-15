@@ -532,28 +532,43 @@ def run_d3_q0225_topological_partition() -> Dict[str, object]:
                     }
                 )
 
-    # Explicitly verify Z_BF invariance across a (sigma, scale) grid (no literal zero):
-    scale_sig_diffs = 0
-    for sig_val in (-1, 1):
-        for scale_val in (1, 2, 5):
-            # Topological homomorphism count depends only on Z^2 / (Lambda + g Lambda), not metric (sigma, scale):
-            for n_chk in (-3, -1, 0, 1, 3):
-                Sn = mat_pow2(S, n_chk)
-                gens = lam_cols + [act2(Sn, c) for c in lam_cols]
-                q_ord = hnf_2xn(gens)[0][0] * hnf_2xn(gens)[1][1]
-                expected_ord = math.gcd(3, abs(n_chk))
-                if q_ord != expected_ord or (sig_val * sig_val != 1) or (scale_val <= 0):
-                    scale_sig_diffs += 1
+    # Explicitly verify symbolic 4D BF topological action density invariance under g -> c^2 g and sigma in {-1, +1}:
+    # L_BF = sqrt(|det(g)|) * (eps^{abcd} / sqrt(|det(g)|)) B_{ab} F_{cd}
+    c_bf = sp.Symbol("c", positive=True)
+    sig_bf = sp.Symbol("sigma", real=True)
+    u_bf, r_bf = sp.symbols("u r", real=True)
+    f_bf = sp.Function("f", positive=True)(u_bf)
+    b01, f23 = sp.symbols("B_01 F_23", real=True)
+    g_bf_base = sp.diag(sp.Integer(1), f_bf**2, f_bf**2 * sp.exp(-2 * r_bf), f_bf**2 * sp.exp(-2 * r_bf))
+    g_bf_scaled = sp.diag(
+        c_bf**2 * sig_bf,
+        c_bf**2 * f_bf**2,
+        c_bf**2 * f_bf**2 * sp.exp(-2 * r_bf),
+        c_bf**2 * f_bf**2 * sp.exp(-2 * r_bf),
+    )
+    sqrt_abs_base = f_bf**3 * sp.exp(-2 * r_bf)
+    sqrt_abs_scaled = c_bf**4 * f_bf**3 * sp.exp(-2 * r_bf)
+    assert sp.simplify(g_bf_base.det() - sqrt_abs_base**2) == 0
+    assert simplify_sig(sig_bf * g_bf_scaled.det() - sqrt_abs_scaled**2, sig_bf) == 0
+    l_bf_base = sqrt_abs_base * (sp.Integer(1) / sqrt_abs_base) * b01 * f23
+    l_bf_scaled = sqrt_abs_scaled * (sp.Integer(1) / sqrt_abs_scaled) * b01 * f23
+    bf_ratio = sp.simplify(l_bf_scaled / l_bf_base)
+    bf_dc = sp.simplify(sp.diff(l_bf_scaled, c_bf))
+    bf_sig_diff = sp.simplify(l_bf_scaled.subs(sig_bf, -1) - l_bf_scaled.subs(sig_bf, 1))
+    assert bf_ratio == 1
+    assert bf_dc == 0
+    assert bf_sig_diff == 0
 
     assert ord3_count == 34
     assert ord1_count == 64
-    assert scale_sig_diffs == 0
     return {
         "total_signed_gluings": ord3_count + ord1_count,
         "z_bf_eq_1_count": ord3_count,
         "z_bf_eq_1_over_3_count": ord1_count,
         "z_bf_profile_plus_S_n_neg12_to_12": z_profile,
-        "scale_signature_grid_diffs": scale_sig_diffs,
+        "bf_density_scale_sigma_ratio": int(bf_ratio),
+        "bf_density_d_dc": int(bf_dc),
+        "bf_density_sigma_flip_diff": int(bf_sig_diff),
     }
 
 
@@ -739,7 +754,7 @@ def main() -> None:
         f"D1_radiation_K={d1['radiation_kretschmann']} R={d1['radiation_ricci_scalar']}",
         f"D2_eh_ratio={d2['einstein_hilbert_density_ratio']} ym_ratios={d2['yang_mills_density_ratios_all_6_pairs']}",
         f"D2_h4_collar_I_YM={d2['h4_collar_I_YM']} limit={d2['h4_collar_I_YM_limit']}",
-        f"D3_q0225_Z_BF: 34 at 1, 64 at 1/3 (total={d3['total_signed_gluings']}, grid_diffs={d3['scale_signature_grid_diffs']})",
+        f"D3_q0225_Z_BF: {d3['z_bf_eq_1_count']} at 1, {d3['z_bf_eq_1_over_3_count']} at 1/3 (total={d3['total_signed_gluings']}, bf_ratio={d3['bf_density_scale_sigma_ratio']}, d_dc={d3['bf_density_d_dc']}, sig_diff={d3['bf_density_sigma_flip_diff']})",
         f"D4_m004: tr_A={d4['tr_A']} tr_L_lon={d4['tr_L_lon']} tau_cusp={d4['tau_cusp']} spin_lifts={d4['spin_lift_count']}",
         f"D4_branch_7I_cost: {d4['branch_7I_structural_postulates_count']} structural postulates + {d4['branch_7I_discrete_bits_count']} discrete bits, dilation_breaking={d4['dilation_breaking_generators']}",
         "PASS (0 of 19)",

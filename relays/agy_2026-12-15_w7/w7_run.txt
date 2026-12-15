@@ -1,5 +1,5 @@
 AGY-W7 Dimension & Action Gate Producer Run (0 of 19)
-script_sha256=8f93009e519b7286
+script_sha256=0aeec383eacce885
 D1_first_integral=f'(u)^2 + sigma * (1 + Lambda * f(u)^2 / 3) = 0
 D1_milne_riemann_nonzero=0 milne_K=0
 D1_euclidean_lambda0_real_roots=0
@@ -7,7 +7,7 @@ D1_static_nec_sum=-2/a_0**2 (Lambda-independent < 0)
 D1_radiation_K=216*C_rad**2/(t**4*(2*sqrt(3)*sqrt(C_rad) + 3*t)**4) R=0
 D2_eh_ratio=c**2 ym_ratios=[1, 1, 1, 1, 1, 1]
 D2_h4_collar_I_YM=2*atan(tanh(L_4/(2*L))) limit=pi/2
-D3_q0225_Z_BF: 34 at 1, 64 at 1/3 (total=98, grid_diffs=0)
+D3_q0225_Z_BF: 34 at 1, 64 at 1/3 (total=98, bf_ratio=1, d_dc=0, sig_diff=0)
 D4_m004: tr_A=2 tr_L_lon=-2 tau_cusp=2*sqrt(3)*I spin_lifts=2
 D4_branch_7I_cost: 3 structural postulates + 2 discrete bits, dilation_breaking=0
 PASS (0 of 19)

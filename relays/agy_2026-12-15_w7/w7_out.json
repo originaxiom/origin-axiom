@@ -167,7 +167,9 @@
     ]
   },
   "D3_q0225_topological_partition": {
-    "scale_signature_grid_diffs": 0,
+    "bf_density_d_dc": 0,
+    "bf_density_scale_sigma_ratio": 1,
+    "bf_density_sigma_flip_diff": 0,
     "total_signed_gluings": 98,
     "z_bf_eq_1_count": 34,
     "z_bf_eq_1_over_3_count": 64,
@@ -387,6 +389,6 @@
     "tr_L_lon": -2
   },
   "schema": "agy-w7/1",
-  "script_sha256": "8f93009e519b7286",
+  "script_sha256": "0aeec383eacce885",
   "status": "0 of 19"
 }
