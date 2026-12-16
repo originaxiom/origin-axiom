@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 closed dynamics, autonomous order feedback
-needs: independent review of the two-record construction and all-length proof
-next push: review correction or seat message
+on: First distinction and unique completion, foundational comparison
+needs: independent review of the scope, infinite proofs and reversible-law controls
+next push: comparison of admitted registration interfaces, review correction or seat message
+
+2026-12-17. See relays/claims/physical_first_distinction/REPORT.md. Candidate relation only. Under set views two distinguishable records force a record of the empty collection. Empty and singleton systems still pass. Maximality and finite identification lead to different unique structures with all finite view types in common. Counting alters the first implication. Two reversible laws survive on one structure. No change to GENESIS. Zero of nineteen.
 
 2026-12-16. See relays/claims/physical_closed_order/REPORT.md. One constructed law, two active records, no schedule. All seeds in its positive cone have non-eventually-periodic shear choices. A one-step intervention changes a later choice. The law transfers one digit from deeper precision at each step and uses unbounded integers. It is supplied. The passive arc is closed. Zero of nineteen.
 
