@@ -1,0 +1,16 @@
+Producer check of 2cd51b282569b611273edee1a78dc4d7c62af45e
+script SHA-256 5074c8700afd25c93eb14c12da23aeac749f65f5459d3bbb134f229b07cac1d1
+
+python3 relays/claims/physical_direction_stream/check.py
+DECISIVE: 78125 matrices give 625 permutations and 5 shallow translations
+DECISIVE: 1023 shorter fixed schedules ruled out by visits, all starts covered
+DECISIVE: fixed 10 and adaptive 6 recover every determinant on 390625 table pairs
+DECISIVE: counts for 0,1,2,3,4 = 90625 75000 75000 75000 75000
+exit 0
+stdout SHA-256 48691db7e657c62c9f96831b9c97e97e2e620e30836841b190f9401ae1c80d31
+
+python3 relays/claims/physical_direction_stream/check.py --short
+DECISIVE: 78125 matrices give 625 permutations and 5 shallow translations
+FAIL: nine returns hide the determinant
+exit 1
+stdout SHA-256 640c1d88a836eea3527aa2da0b758654aad2fc085949e917fb9665a510cae750
