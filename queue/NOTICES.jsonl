@@ -2082,3 +2082,6 @@
 {"at": "2026-12-16T23:19:08Z", "branch": null, "card": "Q0241", "text": "Q0241: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-17_physical_first_distinction.md (found on its branch)"}
 {"at": "2026-12-16T23:19:08Z", "branch": null, "card": "Q0241", "text": "Q0241 REPRODUCED (deciding: False)"}
 {"at": "2026-12-16T23:19:08Z", "branch": null, "card": "Q0241", "text": "Q0241 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-16T23:47:54Z", "branch": null, "card": "Q0240", "text": "Q0240 PEERED (extended, re-derived)"}
+{"at": "2026-12-16T23:47:54Z", "branch": null, "card": "Q0232", "text": "Q0232 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
+{"at": "2026-12-16T23:47:54Z", "branch": null, "card": "Q0240", "text": "Q0240 NOT_BANKED (it decides nothing; after the peer's note)"}

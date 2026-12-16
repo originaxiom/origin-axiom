@@ -5,7 +5,7 @@
  "commit": "de369c61d3f153f30a40397ef68a9c77a27202c2",
  "card_path": "relays/claims/CLAIM_2026-12-14_physical_carried_direction.md",
  "title": "Carrying a direction respects the braid and a prepared comparison reads the same central sign for every direction at full frame return",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-16T23:47:54Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "1a4af13fe6db1df97440da734201283e47962fae73bfc66f8b71cd1b92c7d71a"
