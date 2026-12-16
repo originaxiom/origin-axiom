@@ -2063,3 +2063,12 @@
 {"at": "2026-12-16T07:05:52Z", "branch": null, "card": "Q0224", "text": "Q0224 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
 {"at": "2026-12-16T19:04:40Z", "branch": null, "card": "Q0226", "text": "Q0226 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
 {"at": "2026-12-16T19:31:59Z", "branch": null, "card": "Q0227", "text": "Q0227 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0237", "text": "Q0237: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-14_physical_order_quotient.md (found on its branch)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0238", "text": "Q0238: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-16_physical_direction_stream.md (found on its branch)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0239", "text": "Q0239: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-16_physical_induced_stream.md (found on its branch)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0237", "text": "Q0237 REPRODUCED (deciding: False)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0238", "text": "Q0238 REPRODUCED (deciding: False)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0239", "text": "Q0239 REPRODUCED (deciding: False)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0237", "text": "Q0237 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0238", "text": "Q0238 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0239", "text": "Q0239 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}

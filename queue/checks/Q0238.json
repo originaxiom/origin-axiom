@@ -1,0 +1,122 @@
+{
+ "terms": {
+  "codes": [],
+  "words": [
+   "adaptive",
+   "costs",
+   "direction",
+   "fixed",
+   "optimal",
+   "order"
+  ],
+  "words_left_out": [
+   "reads",
+   "return",
+   "single",
+   "trajectory"
+  ]
+ },
+ "producer_sweep": "Searched accc41a68 and physical reports for schedules, quadratic interpolation and prefix residues. The earlier relative loop and marked vector results use different observables.",
+ "topic": {
+  "regex": "adaptive|costs|direction|fixed|optimal|order",
+  "verdict": "VERDICT topic-sweep /adaptive|costs|direction|fixed|optimal|order/: 655 of 1769 arcs on main match (NEGATIVE 117, OPEN 38, PROVED 497, RETRACTED 3); 365 register rows match (DECLINED 5, DONE 192, LEAD 1, QUEUED 167)",
+  "matches": [
+   "B1088",
+   "B1788",
+   "B1933",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1959",
+   "B1962",
+   "B1963",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1999",
+   "B3",
+   "B862",
+   "B884",
+   "B949",
+   "B962",
+   "B969",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B980",
+   "B981",
+   "B983",
+   "B985",
+   "B987",
+   "B989",
+   "B99",
+   "B990",
+   "B991",
+   "B992",
+   "B993",
+   "B995",
+   "B996",
+   "B997",
+   "P-859",
+   "P-860",
+   "P-861",
+   "P-862",
+   "P-863",
+   "P-865",
+   "P-868",
+   "P-871",
+   "P-872",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-876",
+   "P-878",
+   "P-879",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-884",
+   "P-886"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE BACKGROUNDS ARE THE REDUCIBLE ENDS OF THE TRACE MAP'S PERIODIC CURVES. A background of the Standard-Model frame carries a reducible non-split rank-two representation with extension character l; th",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "ffa046c50b951738f861d13f4eb604709ab33408",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 3.0,
+  "output_sha256": "48691db7e657c62c",
+  "decisive": {
+   "lines": 4,
+   "sha256": "48691db7e657c62c"
+  },
+  "control_exit": 1
+ }
+}
