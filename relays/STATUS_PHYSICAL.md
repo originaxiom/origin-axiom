@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, one stream of directions
-needs: independent review of the direction decoder, lower bounds and return quotient
-next push: visits of induced return labels, review correction or seat message
+on: P-887 relational observation, induced returns on primitive Sturmian histories
+needs: independent review of induced visits, direction decoder and return quotient
+next push: retention and use without an external reader, review correction or seat message
+
+2026-12-16. See relays/claims/physical_induced_stream/REPORT.md. Every infinite Sturmian shear history supplies 13 first-return words for the mark up to sign, 25 for the exact vector, each from all directions over the mark at each finite level. No prescribed return schedule needed in this class. Preserved a failed prefix with 321 of 325 samples and confirmed six full coverage lengths by literal replay. Physical retention and use remain open. Zero of nineteen.
 
 2026-12-16. See relays/claims/physical_direction_stream/REPORT.md. A single direction trace over the mark loses order at 25 and recovers its signed determinant at 125 with ten fixed or six adaptive calls. Every Sturmian schedule of two fixed return labels eventually suffices. The return labels of a primitive shear history still need separate analysis. Zero of nineteen.
 
