@@ -2076,3 +2076,6 @@
 {"at": "2026-12-16T21:13:54Z", "branch": null, "card": "Q0229", "text": "Q0229 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
 {"at": "2026-12-16T21:13:54Z", "branch": null, "card": "Q0230", "text": "Q0230 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
 {"at": "2026-12-16T21:13:54Z", "branch": null, "card": "Q0237", "text": "Q0237 NOT_BANKED (it decides nothing; after the peer's note)"}
+{"at": "2026-12-16T22:52:14Z", "branch": null, "card": "Q0240", "text": "Q0240: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-16_physical_closed_order.md (found on its branch)"}
+{"at": "2026-12-16T22:52:14Z", "branch": null, "card": "Q0240", "text": "Q0240 REPRODUCED (deciding: False)"}
+{"at": "2026-12-16T22:52:14Z", "branch": null, "card": "Q0240", "text": "Q0240 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
