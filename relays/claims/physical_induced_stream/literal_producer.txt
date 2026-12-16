@@ -1,0 +1,3 @@
+Fibonacci first complete signed-class and exact-vector prefixes 4092874 39677980
+sqrt2 first complete signed-class and exact-vector prefixes 340479 539613
+sqrt3 first complete signed-class and exact-vector prefixes 652261 739556
