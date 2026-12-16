@@ -1,0 +1,15 @@
+Producer check of a958ce650e966d1e577f38333f9f556846be4c37
+script SHA-256 3dcbc55652ee676e737168080e85ab3f1bae6767d32b1eb5527c4e2b4572c8e7
+
+python3 relays/claims/physical_closed_order/check.py
+DECISIVE: matched next digit 2, later active 4 versus cut 3, other register 0
+DECISIVE: 22801 signed inverse checks, 2500 simultaneous matrix updates
+DECISIVE: one digit per step through depth 32, 78125 seven-step round trips
+DECISIVE: 97655 branch products through length 7 have irreducible characteristic polynomial
+exit 0
+stdout SHA-256 4e124f98e98435c7b8dced1cf66ca68f0ddd7da55037a44601aae2805384e299
+
+python3 relays/claims/physical_closed_order/check.py --cut-feedback
+FAIL: order has no delayed effect
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
