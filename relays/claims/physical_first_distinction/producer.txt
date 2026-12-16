@@ -1,0 +1,15 @@
+Producer check of 48875d32ac636c03ea8615979d81bdae126ac8d2
+script SHA-256 546c11b6f57b0af3e1f53a657bb84a25eec7fe52cbf646cad3e78bb99cf1aded
+
+python3 relays/claims/physical_first_distinction/check.py
+DECISIVE: 66067 graphs, 50977 nontrivial leafless graphs collapse, empty and singleton survive
+DECISIVE: counting separates 3, 7 and 127 records without an empty-content record
+DECISIVE: realized finite views at depths 0 through 4 = 1, 2, 4, 16, 65536
+DECISIVE: 128 finite mimics match their stated depths and separate one level later
+exit 0
+stdout SHA-256 4cac8c3d2c0c050c273edb639a9d038244fade6ce99fde7c6c9c8a1160246c90
+
+python3 relays/claims/physical_first_distinction/check.py --assume-unique
+FAIL: a finite view admits a different continuation
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
