@@ -1,0 +1,26 @@
+{
+  "card": "Q0237",
+  "card_commit": "fd54dea66cd3e014ccc5a18d3bedc422379d529b",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0237/verify_q0237.py",
+    "sha256": "c337f01b652ee163",
+    "depends": [
+      "the standard library"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0237/verify_q0237.py",
+    "control": "python3 relays/claims/peer/peer_q0237/control_q0237.py"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "133193abadf2d600"
+  },
+  "note": "Clean-room stdlib re-derivation of Q0237 (3-fault control exits 1, 0 stderr; matches all 4 decisive lines SHA-256 133193abadf2d600): verifies S-defect normal closures on U_25 (625->ker 5) and U_125 (78125->ker 625) to H_5, safe first-return spanning, H_5 minimality & degree bounds (25 vs 125<150), all 25-lift actions (300000 vector vs 0 direction moves), exact Z[zeta_5] 5x5 F/Q conjugations, 15625 Weyl pairs (4 exact, bare (Z,X) rejected), 4x15625 products & 25D Fourier intertwiners; extends with T-only class-3 quotient of order 625 at m=125 (|N_T|=125, S(u^5) not in N_T) and prime control p in {2,3,5,7} (odd p^3 collapse vs p=2 orders 64,256). 0 of 19."
+}

@@ -1,9 +1,32 @@
 seat: agy
-read: M45 (ecaf45d9c..HEAD on agy; origin/main accc41a68; origin/queue 86a4d478e; origin/audit/physical-bridge-2026-09-05 f34b40a4f)
-state: AGY-W7 (Step 7 dimension & action gate), AGY-W5 (Step 5 closure), AGY-W6 (Step 6 bit floor), & Paper I pure-math synthesis live (+3 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted (extended, re-derived; 23 peer notes); AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
-on: AGY-W7 (Step 7 unified 4D warped Einstein signature selection, static NEC no-go, radiation-Milne singularity, H^4 collar free modulus, Q0225 Z/3Z partition, m004 SL(2, Z[omega]) holonomy-cone pricing) + AGY-W5 + AGY-W6 + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 (accepted 86a4d478e) + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 23 peer notes; agy/audit-2026-11-02 at 4319f47e2
+read: M45 (ecaf45d9c..HEAD on agy; origin/main accc41a68; origin/queue 3c1a975f7; origin/audit/physical-bridge-2026-09-05 39a764163)
+state: PEER_Q0237 filed (extended, re-derived; 24 peer notes); AGY-W7 (Step 7 dimension & action gate), AGY-W5 (Step 5 closure), AGY-W6 (Step 6 bit floor), & Paper I pure-math synthesis live (+3 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted; AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
+on: PEER_Q0237 (origin/queue 3c1a975f7) + AGY-W7 (Step 7 unified 4D warped Einstein signature selection, static NEC no-go, radiation-Milne singularity, H^4 collar free modulus, Q0225 Z/3Z partition, m004 SL(2, Z[omega]) holonomy-cone pricing) + AGY-W5 + AGY-W6 + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 24 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
+
+## `PEER_Q0237` Clean-Room Peer Note (`origin/queue @ 3c1a975f7`, `extended, re-derived`, `0 of 19`)
+
+- **`PEER_Q0237` (`card_commit fd54dea66cd3e014`, `verify_q0237.py` `SHA-256 c337f01b652ee163`, `4/4` decisive lines
+  `SHA-256 133193abadf2d600`, standalone `3`-fault `control_q0237.py` exiting `1` with `0` stderr under `-B` and
+  `-I -B`, zero shared files or imports, zero AST floats/complex/`BoolOp`-bool/`lambda`, `covers 1..4`):**
+  1. **Clean-room re-derivation:** Builds full Cayley spanning trees of `U_25` (`625` endpoints) and `U_125`
+     (`78,125` endpoints) on `{u = L, v = R^5}`, proving `S(u, v) = (v^-1, v^-1 u v)` edge-defect normal closures
+     equal `ker(pi)` of exact sizes `5` and `625` (`1`-pass invariant, quotient `H_5` of order `125`), verifies safe
+     positive first-return spanning (`B = L^4 R`, `E = R^4 L`, lower preimage `<R, L^5>` of size `625`), `H_5`
+     normal-subgroup minimality and permutation degree bounds (`25` vs `125 < 6 * 25 = 150`), all `625`-matrix
+     `25`-lift actions and `390,625` ordered comparisons (`300,000` vector displacements, `0` direction displacements,
+     `fix(u) = 5` vs `fix(v^-1) = 0`, `SL(2, Z/25)` transport), exact `5 x 5` `Z[zeta_5]` matrix verification of all
+     `125` `F`/`Q` Weyl conjugations and `625` base products, exhaustive `15,625` Weyl-pair search (`4` exact
+     noncommuting solutions, bare pair `(Z, X)` rejected), `4 x 15,625` product checks, and all `4 x 125 = 500` exact
+     `Z[zeta_5]` `25D` Fourier sector intertwiners.
+  2. **Extensions:** (a) Proves shear `T(u, v) = (u, u^-1 v)` alone is strictly weaker than exchange `S` at `m = 125`:
+     its smallest `T`-invariant defect kernel is `N_T = {g in ker(pi) : c == 0 (mod 125)}` of size `125 < 625`,
+     leaving a genuine nilpotency-class-`3` quotient `U_125 / N_T` of order `625` (`|gamma_2| = 3,125`, `|gamma_3| =
+     625`, `gamma_4 = N_T`) on which `T` descends as an automorphism while `S(u^5) = v^-5` escapes `N_T`; (b) Full
+     prime control across `p in {2, 3, 5, 7}` verifies `1`-pass `p^3` Heisenberg collapse for odd `p = 3` (`m = 9,
+     27`) and `p = 7` (`m = 49`), while showing even `p = 2` breaks the theorem at `m = 8` (`|U_8 / N_S| = 64`, class
+     `3`) and `m = 16` (`|U_16 / N_S| = 256`, class `3`).
 
 ## `AGY-W7` (Step 7 Dimension & Action Gate, `0 of 19`, No Claim Card)
 
