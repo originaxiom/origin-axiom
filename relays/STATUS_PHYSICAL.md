@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, reading the next vector digit
-needs: independent review of the return quotient, lifted action and operator comparison
-next push: internal comparison without an external reference, review correction or seat message
+on: P-887 relational observation, one stream of directions
+needs: independent review of the direction decoder, lower bounds and return quotient
+next push: visits of induced return labels, review correction or seat message
+
+2026-12-16. See relays/claims/physical_direction_stream/REPORT.md. A single direction trace over the mark loses order at 25 and recovers its signed determinant at 125 with ten fixed or six adaptive calls. Every Sturmian schedule of two fixed return labels eventually suffices. The return labels of a primitive shear history still need separate analysis. Zero of nineteen.
 
 2026-12-14. See relays/claims/physical_order_quotient/REPORT.md. The 25 lifts support 125 transformations, the unique nonabelian quotient admitting the stated generator exchange. Order survives on vectors and disappears on lines. Four exact Weyl assignments, no automatic state or phase choice. Exchange on the group does not itself relabel the 25 states. Zero of nineteen.
 
