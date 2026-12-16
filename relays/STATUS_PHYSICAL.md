@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, what sequential returns require
-needs: independent review of the first-return construction and memory bounds
-next push: order-sensitive quotient test, review correction or seat message
+on: P-887 relational observation, reading the next vector digit
+needs: independent review of the return quotient, lifted action and operator comparison
+next push: internal comparison without an external reference, review correction or seat message
+
+2026-12-14. See relays/claims/physical_order_quotient/REPORT.md. The 25 lifts support 125 transformations, the unique nonabelian quotient admitting the stated generator exchange. Order survives on vectors and disappears on lines. Four exact Weyl assignments, no automatic state or phase choice. Exchange on the group does not itself relabel the 25 states. Zero of nineteen.
 
 2026-12-14. See relays/claims/physical_return_memory/REPORT.md. Matched totals and timings can hide generation. Seven first states suffice for the requested independence reading, 25 under group composition with access to the second input. The written count 15625 at 125 was one bin. Two producer routes find 78125. No physical readout selected. Zero of nineteen.
 
