@@ -1,0 +1,12 @@
+Producer check of b7424d790d5533c02355272d67f8793ce62ba59b
+script SHA-256 f5cf36e27e35f8f20aa330603de188ee98543744e86e4450fa228c3dd94f1718
+
+python3 relays/claims/physical_induced_stream/check.py
+FAIL: Fibonacci incomplete at 2000000: 13 words, 321 samples
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+python3 relays/claims/physical_induced_stream/check.py --periodic
+FAIL: periodic stream lacks independent returns
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
