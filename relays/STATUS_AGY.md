@@ -22,9 +22,9 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
      `Z[zeta_5]` `25D` Fourier sector intertwiners.
   2. **Extensions:** (a) Proves shear `T(u, v) = (u, u^-1 v)` alone is strictly weaker than exchange `S` at `m = 125`:
      its smallest `T`-invariant defect kernel is `N_T = {g in ker(pi) : c == 0 (mod 125)}` of size `125 < 625`,
-     leaving a genuine nilpotency-class-`3` quotient `U_125 / N_T` of order `625` (`|gamma_2| = 3,125`, `|gamma_3| =
-     625`, `gamma_4 = N_T`) on which `T` descends as an automorphism while `S(u^5) = v^-5` escapes `N_T`; (b) Full
-     prime control across `p in {2, 3, 5, 7}` verifies `1`-pass `p^3` Heisenberg collapse for odd `p = 3` (`m = 9,
+     leaving a genuine nilpotency-class-`3` quotient `Q = U_125 / N_T` of order `625` (`|gamma_2(Q)| = 25`,
+     `|gamma_3(Q)| = 5`, `|gamma_4(Q)| = 1`; preimages `|gamma_2 N_T| = 3,125`, `|gamma_3 N_T| = 625`, `gamma_4 N_T =
+     N_T`) on which `T` descends as an automorphism while `S(u^5) = v^-5` escapes `N_T`; (b) Full prime control across `p in {2, 3, 5, 7}` verifies `1`-pass `p^3` Heisenberg collapse for odd `p = 3` (`m = 9,
      27`) and `p = 7` (`m = 49`), while showing even `p = 2` breaks the theorem at `m = 8` (`|U_8 / N_S| = 64`, class
      `3`) and `m = 16` (`|U_16 / N_S| = 256`, class `3`).
 
