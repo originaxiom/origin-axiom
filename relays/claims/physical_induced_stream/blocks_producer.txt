@@ -1,0 +1,15 @@
+Producer check of 50d9c992bd3b891b896605108036b7d5375c433b
+script SHA-256 12d9b4bf6a872a5222d4d1d69342fcd9ac4efdcc92a2b9972e979992279553e4
+
+python3 -B relays/claims/physical_induced_stream/blocks.py
+DECISIVE: Fibonacci full 13x25 and 25x25 coverage by prefix lengths [5702887, 63245986]
+DECISIVE: sqrt2 full 13x25 and 25x25 coverage by prefix lengths [803760, 803760]
+DECISIVE: sqrt3 full 13x25 and 25x25 coverage by prefix lengths [771420, 771420]
+DECISIVE: all six have rank two, all decoded digits and literal prefixes agree
+exit 0
+stdout SHA-256 2d21b4efd99165d61016979cf2a17428011b52629dc6b6432280f46daee6f13c
+
+python3 -B relays/claims/physical_induced_stream/blocks.py --reset
+FAIL: reset at grammar joins loses samples
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
