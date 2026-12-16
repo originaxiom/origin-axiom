@@ -2072,3 +2072,7 @@
 {"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0237", "text": "Q0237 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
 {"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0238", "text": "Q0238 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-16T20:22:23Z", "branch": null, "card": "Q0239", "text": "Q0239 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-16T21:13:54Z", "branch": null, "card": "Q0237", "text": "Q0237 PEERED (extended, re-derived)"}
+{"at": "2026-12-16T21:13:54Z", "branch": null, "card": "Q0229", "text": "Q0229 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
+{"at": "2026-12-16T21:13:54Z", "branch": null, "card": "Q0230", "text": "Q0230 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
+{"at": "2026-12-16T21:13:54Z", "branch": null, "card": "Q0237", "text": "Q0237 NOT_BANKED (it decides nothing; after the peer's note)"}

@@ -5,7 +5,7 @@
  "commit": "a412c659882d58e49e219fdbf7e1720b4495f70d",
  "card_path": "relays/claims/CLAIM_2026-12-13_physical_quaternion_refinements.md",
  "title": "At every power of five two primitive words with equal letter totals agree on the full coarse image and fix all versus no supports one level finer",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-16T21:13:54Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "e38252bb1cfabfaee61ad7e23f4f63d42bdf3a703d02baffaef10072a4fa6785"
