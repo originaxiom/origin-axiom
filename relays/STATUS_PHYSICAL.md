@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: P-887 relational observation, induced returns on primitive Sturmian histories
-needs: independent review of induced visits, direction decoder and return quotient
-next push: retention and use without an external reader, review correction or seat message
+on: P-887 closed dynamics, autonomous order feedback
+needs: independent review of the two-record construction and all-length proof
+next push: review correction or seat message
+
+2026-12-16. See relays/claims/physical_closed_order/REPORT.md. One constructed law, two active records, no schedule. All seeds in its positive cone have non-eventually-periodic shear choices. A one-step intervention changes a later choice. The law transfers one digit from deeper precision at each step and uses unbounded integers. It is supplied. The passive arc is closed. Zero of nineteen.
 
 2026-12-16. See relays/claims/physical_induced_stream/REPORT.md. Every infinite Sturmian shear history supplies 13 first-return words for the mark up to sign, 25 for the exact vector, each from all directions over the mark at each finite level. No prescribed return schedule needed in this class. Preserved a failed prefix with 321 of 325 samples and confirmed six full coverage lengths by literal replay. Physical retention and use remain open. Zero of nineteen.
 
