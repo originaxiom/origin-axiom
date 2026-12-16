@@ -1,0 +1,26 @@
+{
+  "card": "Q0240",
+  "card_commit": "fe85d6d52ecef3ef8b42cf8d6a9918c9c1cba905",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0240/verify_q0240.py",
+    "sha256": "f66c80ff25811358",
+    "depends": [
+      "the standard library"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0240/verify_q0240.py",
+    "control": "python3 relays/claims/peer/peer_q0240/control_q0240.py"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "4e124f98e98435c7"
+  },
+  "note": "Clean-room stdlib re-derivation of Q0240 (3-fault control exits 1, 0 stderr; matches all 4 decisive lines SHA-256 4e124f98e98435c7): verifies AB-BA, mod-25 mark shift, 2500 SL(2,Z)-conjugated matrix updates, 22801 signed inverses, cone growth, intervention (2; 4 vs cut 3, other 0), depth-32 transfer, 78125 round trips & prefix bijection, r=0 cycling, S=diag(10,1) bound 47/10<5, and 97655 irreducible branch products; extends to all radices p>=2 (p=2 fails via period-1 ray (x0,4x0+1); prime powers 3,4,5,7,8,9 hold via S_{2p} bound p-1/2+1/p<p; composites 10,15 break irreducibility yet keep aperiodicity by q-adic divergence). 0 of 19."
+}

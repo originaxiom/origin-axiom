@@ -1,9 +1,34 @@
 seat: agy
-read: M45 (ecaf45d9c..HEAD on agy; origin/main accc41a68; origin/queue 3c1a975f7; origin/audit/physical-bridge-2026-09-05 39a764163)
-state: PEER_Q0237 filed (extended, re-derived; 24 peer notes); AGY-W7 (Step 7 dimension & action gate), AGY-W5 (Step 5 closure), AGY-W6 (Step 6 bit floor), & Paper I pure-math synthesis live (+3 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted; AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
-on: PEER_Q0237 (origin/queue 3c1a975f7) + AGY-W7 (Step 7 unified 4D warped Einstein signature selection, static NEC no-go, radiation-Milne singularity, H^4 collar free modulus, Q0225 Z/3Z partition, m004 SL(2, Z[omega]) holonomy-cone pricing) + AGY-W5 + AGY-W6 + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 24 peer notes; agy/audit-2026-11-02 at 4319f47e2
+read: M45 (ecaf45d9c..HEAD on agy; origin/main accc41a68; origin/queue 50bb52257; origin/audit/physical-bridge-2026-09-05 fe85d6d52)
+state: PEER_Q0240 filed (extended, re-derived; 25 peer notes); PEER_Q0237 accepted (extended, re-derived); AGY-W7 (Step 7 dimension & action gate), AGY-W5 (Step 5 closure), AGY-W6 (Step 6 bit floor), & Paper I pure-math synthesis live (+3 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted; AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
+on: PEER_Q0240 (origin/queue 50bb52257) + PEER_Q0237 (accepted) + AGY-W7 (Step 7 unified 4D warped Einstein signature selection, static NEC no-go, radiation-Milne singularity, H^4 collar free modulus, Q0225 Z/3Z partition, m004 SL(2, Z[omega]) holonomy-cone pricing) + AGY-W5 + AGY-W6 + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 25 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
+
+## `PEER_Q0240` Clean-Room Peer Note (`origin/queue @ 50bb52257`, `extended, re-derived`, `0 of 19`)
+
+- **`PEER_Q0240` (`card_commit fe85d6d52ecef3ef`, `verify_q0240.py` `SHA-256 f66c80ff25811358`, `4/4` decisive lines
+  `SHA-256 4e124f98e98435c7`, standalone `3`-fault `control_q0240.py` exiting `1` with `0` stderr under `-B` and
+  `-I -B`, zero shared files or imports, zero AST floats/complex/`BoolOp`-bool/`lambda`, `covers 1..4`):**
+  1. **Clean-room re-derivation:** Independently constructs `M(z) = L R^(5z)` and verifies `AB - BA = 5D[[1,-1],[0,-1]]`,
+     mod-`25` horizontal-mark order shifts `AB v == (1 + 5d) BA v (mod 25)`, `2,500` coordinate-free matrix updates
+     `N = (A^-1 B - I) / D` across distinct `SL(2, Z)` simultaneous basis conjugations, `22,801` two-sided signed `Z^2`
+     inverse checks with exact digit retention `(D' - x') mod 5 == d` and cone Lyapunov growth `(1 + 5d) k > 0`, delayed
+     active-use intervention from `(1, 6)` (`next 2`; `later 4` vs cut `3` vs `(2, 6)` `0`, plus general grid shift law),
+     exact `1`-digit precision transfer through depth `32` with the inductive `5^(r - i)` difference invariant, full
+     `5^7 = 78,125` bijection between `D mod 5^7` and `7`-step choice prefixes plus `78,125` `7`-step round trips,
+     `r = 0` finite-level cycling at `mod 5` and `mod 25`, exact `Fraction` weighted-norm bound `47/10 < 5` for
+     `S = diag(10, 1)`, and exhaustive non-square discriminant verification of all `97,655` nonempty branch products
+     through length `7` (`det == (-25)^n`, `tr == 1 (mod 5)`).
+  2. **Extensions across general integer radices `p >= 2`:** (a) Proves binary `p = 2` breaks both irreducibility and
+     cone aperiodicity (`A_{2,1}` has rational eigenvalues `2, -1/2` and every cone ray `(x_0, 4 x_0 + 1)` sustains a
+     constant period-`1` digit-`1` orbit `(2^t x_0, 4 * 2^t x_0 + 1)`), proving `p = 3` is the sharp minimal radix;
+     (b) Generalizes the weighted norm to `S_{2p} = diag(2p, 1)`, proving universal bound `max(2, p - 1/2 + 1/p) < p` and
+     exhaustive `Q`-irreducibility across prime powers `p in {3, 4, 5, 7, 8, 9}`; (c) Separates non-prime-power
+     composites `p in {10, 15}`, where `Q`-irreducibility breaks (`A_{10,2}` has roots `5/2, -2/5`; `A_{15,1}` has roots
+     `5/3, -3/5`) even while the `S_{2p}` norm bound `< p` still holds, yet cone aperiodicity survives universally via
+     `q`-adic valuation divergence of non-integer rational eigenvalues (`|a| > 1, |b| > 1`, verified on exact eigenbases
+     and integer test grids).
 
 ## `PEER_Q0237` Clean-Room Peer Note (`origin/queue @ 3c1a975f7`, `extended, re-derived`, `0 of 19`)
 
