@@ -5,7 +5,7 @@
  "commit": "a32828ed231d608131b1826cedc09063abb47b69",
  "card_path": "relays/claims/CLAIM_2026-12-13_physical_five_supports.md",
  "title": "At level five the common letters reach and distinguish all five quaternion supports under transport of source and target",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-16T19:04:40Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "b4690aefd2c6d32270419b8506ab5dfcbdc19001e9bb5a557c5151f2cd6fc582"
