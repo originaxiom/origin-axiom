@@ -5,7 +5,7 @@
  "commit": "7cfb7cc3d6d3b88a6037558d376aa098c2e3fa3e",
  "card_path": "relays/claims/CLAIM_2026-12-13_physical_three_directions.md",
  "title": "Six trace moves lift to signed exchanges of three primitive directions on the positive integral Markoff sector",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-16T07:05:52Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "0771bb1a28815151bcc62fa034ceec53a2b7c28c5deccd39910efd14dbfdbd88"
