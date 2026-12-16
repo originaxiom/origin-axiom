@@ -1,0 +1,12 @@
+Producer check of 0623fc911dfcb945b1adc0365c131a2691ba1848
+script SHA-256 4bbf1193ae0da8fb75cd0a947ec37f4a35daa766e56bbc122817b8202475b64a
+
+python3 relays/claims/physical_first_distinction/laws.py
+DECISIVE: both inverses and exchange hold on 256 inputs each, 240 distinct next states
+exit 0
+stdout SHA-256 a6dbc3559c68ddaef17cee99430dfe69c2b326f48395bbe5c1f76a5d28d602f5
+
+python3 relays/claims/physical_first_distinction/laws.py --identify
+FAIL: two laws on one architecture
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
