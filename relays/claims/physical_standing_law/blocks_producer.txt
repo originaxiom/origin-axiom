@@ -1,0 +1,12 @@
+Producer check of 58f495837f7d6b0ae835799722a708d6cc97ddbb
+script SHA-256 97d9e4aac64a2f333f5c951786388e28e6231cdc5eecabecd6f2bc36145bf889
+
+python3 relays/claims/physical_standing_law/blocks.py
+DECISIVE: 33867 paths, depth six has 32768 tips, 32768 products and 32 projections of 1024 each
+exit 0
+stdout SHA-256 4ba8f60b694ff7173a603e3d2086798e66a5632ee11cb0a81635df7401e09332
+
+python3 relays/claims/physical_standing_law/blocks.py --one-bit
+FAIL: one bit merges distinct histories
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
