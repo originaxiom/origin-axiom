@@ -1,0 +1,15 @@
+Producer check of 964e4a4ccc0811def2867802785e315849a187da
+script SHA-256 1021870ddc7d9574769349ed2e759cbfe9037c0eee0eda3e51049643f44738d0
+
+python3 relays/claims/physical_relative_choice/check.py
+DECISIVE: 58368 full response-set transports including outputs beyond the input box
+DECISIVE: 276 comparisons, disjoint labelled next sets, equal after transport
+DECISIVE: 3 small actors with two equivariant maps, tower has 8 choices and 4 swaps
+DECISIVE: 15 signed-coordinate tests, largest difference rank 8
+exit 0
+stdout SHA-256 fae1e4b8b6a48e04c29b54d0cc8dc89fbb1be17ab862f7cfac7415415cd3c92c
+
+python3 relays/claims/physical_relative_choice/check.py --prefer-direct
+FAIL: direct choice moves while the whole past stays fixed
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
