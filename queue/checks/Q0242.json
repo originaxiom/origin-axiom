@@ -1,0 +1,122 @@
+{
+ "terms": {
+  "codes": [],
+  "words": [
+   "actor",
+   "alternatives",
+   "growth",
+   "obligatory",
+   "possible",
+   "silent"
+  ],
+  "words_left_out": [
+   "standing"
+  ]
+ },
+ "producer_sweep": "Compared main accc41a68 GENESIS and B1869, B1876, B1881 and the earlier physical registration work. Prior rival deterministic updates are rederived here. This compares all admissible changes in one relation.",
+ "topic": {
+  "regex": "actor|alternatives|growth|obligatory|possible|silent",
+  "verdict": "VERDICT topic-sweep /actor|alternatives|growth|obligatory|possible|silent/: 250 of 1769 arcs on main match (NEGATIVE 53, OPEN 21, PROVED 176); 108 register rows match (DECLINED 2, DONE 66, QUEUED 40)",
+  "matches": [
+   "B1861",
+   "B1868",
+   "B1881",
+   "B1882",
+   "B1918",
+   "B1922",
+   "B1923",
+   "B1946",
+   "B1952",
+   "B1962",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B3",
+   "B500",
+   "B909",
+   "B926",
+   "B927",
+   "B929",
+   "B930",
+   "B938",
+   "B947",
+   "B95",
+   "B950",
+   "B951",
+   "B958",
+   "B961",
+   "B962",
+   "B967",
+   "B969",
+   "B975",
+   "B982",
+   "B984",
+   "B985",
+   "B986",
+   "B988",
+   "B989",
+   "B991",
+   "B992",
+   "P-720",
+   "P-757",
+   "P-765",
+   "P-773",
+   "P-775",
+   "P-776",
+   "P-786",
+   "P-795",
+   "P-801",
+   "P-803",
+   "P-808",
+   "P-824",
+   "P-842",
+   "P-845",
+   "P-850",
+   "P-861",
+   "P-862",
+   "P-866",
+   "P-872",
+   "P-879",
+   "P-881",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "2T CANNOT SELECT THE EMBEDDING, AND NEITHER CAN THE SO(10) GRADING -- two object-internal tests, both blind, one by a theorem. B1257 named a canonical selector (Brieskorn-Slodowy picks the subregular ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "76cbda84be629428b30e5dc4e29d673ab933baff",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/dev/mqueue\", \"/dev/shm\", \"/tmp\", \"/var/tmp\", \"/var/crash\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/opt\", \"/snap/core22/3129/run/lock\", \"/snap/core22/3129/tmp\", \"/snap/core22/3129/var/tmp\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.7,
+  "output_sha256": "6458bc1c7f305221",
+  "decisive": {
+   "lines": 4,
+   "sha256": "6458bc1c7f305221"
+  },
+  "control_exit": 1
+ }
+}
