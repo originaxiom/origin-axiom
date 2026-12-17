@@ -5,7 +5,7 @@
  "commit": "8968bd6efce8b0f19a597113888b42ea3f8bc101",
  "card_path": "relays/claims/CLAIM_2026-12-14_physical_blank_response.md",
  "title": "A weak coincidence test leaves the blank either unwritable or governed by left multiplication in a reciprocal braid action",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-17T08:14:57Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "e94e1412a278b3b116a06b684e55737ab1a0987200279a1d37c7a088d035ab84"

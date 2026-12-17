@@ -2085,3 +2085,5 @@
 {"at": "2026-12-16T23:47:54Z", "branch": null, "card": "Q0240", "text": "Q0240 PEERED (extended, re-derived)"}
 {"at": "2026-12-16T23:47:54Z", "branch": null, "card": "Q0232", "text": "Q0232 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
 {"at": "2026-12-16T23:47:54Z", "branch": null, "card": "Q0240", "text": "Q0240 NOT_BANKED (it decides nothing; after the peer's note)"}
+{"at": "2026-12-17T08:14:57Z", "branch": null, "card": "Q0233", "text": "Q0233 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
+{"at": "2026-12-17T08:14:57Z", "branch": null, "card": "Q0235", "text": "Q0235 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}

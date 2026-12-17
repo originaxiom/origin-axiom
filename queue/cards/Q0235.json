@@ -5,7 +5,7 @@
  "commit": "4b44ac15bfa66990a48fe15f5815d193e12155cc",
  "card_path": "relays/claims/CLAIM_2026-12-14_physical_triangle_join.md",
  "title": "The longest three-cycle return detects generating pairs of shear differences at every depth above five",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-17T08:14:57Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "56b7cff1b2b7f3bfd721287ebdbfd04457c566cf062741d2c50e7bf1ade0cdc0"
