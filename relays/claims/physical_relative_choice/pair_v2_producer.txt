@@ -1,0 +1,14 @@
+Producer check of 1f5087e1a5c7ce826b2d811422d573a0817b1df2
+script SHA-256 305bd133ad9960528fbd2ae1afebe6f1306c87a6405841c355822b282af10749
+
+python3 relays/claims/physical_relative_choice/pair_v2.py
+DECISIVE: 2,32,2048 histories all aligned including both futures, arities 4,8,32
+DECISIVE: width passed, 4096 outside ordinary menu, direct membership selects through height 9
+DECISIVE: one orbit of 8 individual records, different joint counts 16 and 32
+exit 0
+stdout SHA-256 2747d82145b7044981329e84a5d4ff2db56e67fd19e3332b8a9d85d9c37ccc23
+
+python3 relays/claims/physical_relative_choice/pair_v2.py --independent
+FAIL: independent orbit labels lose contact
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
