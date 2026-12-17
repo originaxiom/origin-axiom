@@ -1,0 +1,15 @@
+Producer check of b58a4d5b3fd3767d985120de821e142a3578e93d
+script SHA-256 c7e1a514e3f4ab020b9108d69564997390ece8bfe5f607ad05a709fe647e4dbf
+
+python3 relays/claims/physical_standing_law/check.py
+DECISIVE: 66082 nonempty families, unique live orbit for fresh actor, none for cyclic actor
+DECISIVE: actor recovery alone leaves three menus at the empty record and one elsewhere
+DECISIVE: 2224 triples over 256 ordered inputs, reversal and no local peak
+DECISIVE: 16384 distinct four-step endpoints, 16 binary words with 1024 lifts apiece
+exit 0
+stdout SHA-256 6458bc1c7f30522109ad7ffbfa82b1e2332e850ed0e22b7966ceb73b168e17c0
+
+python3 relays/claims/physical_standing_law/check.py --silent
+FAIL: silent empty actor permits a static history
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
