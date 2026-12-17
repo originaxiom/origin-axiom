@@ -1,0 +1,14 @@
+Producer check of 6e9856f485266e1878b46b0a4b86fa2fdae984e9
+script SHA-256 13a38bb8cecda89b57484e44ad38063436266d1a66f3d6d48f81d98d0ccdee46
+
+python3 relays/claims/physical_relative_choice/reach.py
+DECISIVE: 256 signed routes, 3427 edges checked in both directions
+DECISIVE: 160 signed states through depth four, siblings first at four
+DECISIVE: reached the private-parent contact, next counts 16 and 32
+exit 0
+stdout SHA-256 b7553b76abdda61c8fe26c4115130a705709d68ccf0159f3d10418c7ecfabc7b
+
+python3 relays/claims/physical_relative_choice/reach.py --forward-only
+FAIL: siblings require a reverse step
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
