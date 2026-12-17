@@ -1,0 +1,12 @@
+Producer check of 7ab3bf07b68b42045d6125118856064c3e24ec22
+script SHA-256 1e31c5210d79751ea8ae7fab291dbe7b38d32118c9165f059237243ada86edb3
+
+python3 relays/claims/physical_relative_choice/pair.py
+FAIL: width
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+python3 relays/claims/physical_relative_choice/pair.py --independent
+FAIL: independent orbit labels lose contact
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
