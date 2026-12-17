@@ -1,0 +1,12 @@
+Producer check of caecd13c315062fd6a8d6851dca959b37268066c
+script SHA-256 290649358a73286d2f27c4db0377b82f45417296a8f8bac6db75522f606c1736
+
+python3 relays/claims/physical_standing_law/overlap.py
+DECISIVE: 39 finite pauses with growing ends, static triple, four distinct signed states returning to start, undo and exchange
+exit 0
+stdout SHA-256 68356a8f61901b9f7ad1ea4655439ff4ae71cd8a82d406be10a1343e49b8f6ff
+
+python3 relays/claims/physical_standing_law/overlap.py --no-cycle
+FAIL: signed four-cycle without immediate retracing
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
