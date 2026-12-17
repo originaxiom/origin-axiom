@@ -1,0 +1,14 @@
+Producer check of 2c150166851415b173993bad429e5bca314026e7
+script SHA-256 4db7e9f1b4fc27417c1bd3bd6ff1c4f4fcc04c844ad6dac2e7cf96e3ddc7fe5e
+
+python3 relays/claims/physical_relative_choice/recovery.py
+DECISIVE: 14164 recoveries over 67 pairs, 7 partner inputs distinguish the laws
+DECISIVE: 120 nonpartner orders, swapped missing name and fixed every same-side output
+DECISIVE: successive response counts 4,8,32 versus 4,8,16
+exit 0
+stdout SHA-256 9d16317c136c66f11087ec863998dc372afd90ab434281c357dd3771d76181d9
+
+python3 relays/claims/physical_relative_choice/recovery.py --equate
+FAIL: recovery does not require both ancestors
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
