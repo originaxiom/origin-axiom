@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: First distinction and unique completion, foundational comparison
-needs: independent review of the scope, infinite proofs and reversible-law controls
-next push: comparison of admitted registration interfaces, review correction or seat message
+on: Standing law and the price of excluding a silent act
+needs: independent review of the classification, infinite proofs and controls
+next push: review correction, an independently motivated test of overlapping acts or seat message
+
+2026-12-17. See relays/claims/physical_standing_law/REPORT.md at 297c3a8cf. A symmetric condition can force two-sided growth. Actor recovery still permits silence at the empty record. The largest compatible menu there permits both stasis and growth. The composite target alone loses the distinction. Rooted binary coding does not select the grammar. Producer checks only. Zero of nineteen.
 
 2026-12-17. See relays/claims/physical_first_distinction/REPORT.md. Candidate relation only. Under set views two distinguishable records force a record of the empty collection. Empty and singleton systems still pass. Maximality and finite identification lead to different unique structures with all finite view types in common. Counting alters the first implication. Two reversible laws survive on one structure. No change to GENESIS. Zero of nineteen.
 
