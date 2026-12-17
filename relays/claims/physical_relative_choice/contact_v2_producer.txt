@@ -1,0 +1,14 @@
+Producer check of d682b90be8f3a0e0a42725fb5cb3ec7bd63e09f5
+script SHA-256 986bb1cf1415e37a70bf04ef96dd0624de9331f3a582670cd047af368468dc74
+
+python3 relays/claims/physical_relative_choice/contact_v2.py
+DECISIVE: 2,8,64 endpoints, depth three gains [(1, 512), (2, 1536), (4, 2048)], 12288 outputs
+DECISIVE: 3616 ordered reciprocal outcomes, 2048 second outcomes with gain four
+DECISIVE: unequal-height reversal can erase the actor from the past
+exit 0
+stdout SHA-256 dfe8d880dc064e6aed7e45db9e2048890c01ed7cb61545af8d0e9015b2685436
+
+python3 relays/claims/physical_relative_choice/contact_v2.py --erase
+FAIL: different earlier branches change the response count
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
