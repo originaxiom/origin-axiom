@@ -1,0 +1,121 @@
+{
+ "terms": {
+  "codes": [],
+  "words": [
+   "cannot",
+   "closure",
+   "pairs",
+   "reachable",
+   "record",
+   "select"
+  ],
+  "words_left_out": [
+   "signed",
+   "start",
+   "symmetric",
+   "through",
+   "trajectory"
+  ]
+ },
+ "producer_sweep": "Compared accc41a68, the queue through Q0242, the November full undo report and the standing-law package. The earlier study left joining, global operations and the interface open. This tests all-pair accessibility and relative choices on the relation itself.",
+ "topic": {
+  "regex": "cannot|closure|pairs|reachable|record|select",
+  "verdict": "VERDICT topic-sweep /cannot|closure|pairs|reachable|record|select/: 693 of 1769 arcs on main match (NEGATIVE 121, OPEN 63, PROVED 505, RETRACTED 4); 459 register rows match (DECLINED 8, DONE 273, LEAD 2, QUEUED 176)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1927",
+   "B1945",
+   "B1951",
+   "B1959",
+   "B1965",
+   "B1967",
+   "B1982",
+   "B1999",
+   "B4",
+   "B500",
+   "B862",
+   "B869",
+   "B884",
+   "B949",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B982",
+   "B983",
+   "B984",
+   "B985",
+   "B986",
+   "B987",
+   "B988",
+   "B989",
+   "B990",
+   "B991",
+   "B992",
+   "B994",
+   "B996",
+   "B997",
+   "B998",
+   "P-863",
+   "P-864",
+   "P-865",
+   "P-867",
+   "P-868",
+   "P-869",
+   "P-870",
+   "P-871",
+   "P-872",
+   "P-873",
+   "P-874",
+   "P-875",
+   "P-876",
+   "P-879",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-884",
+   "P-885",
+   "P-886"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "# B1296 — THE CHARGE-LOCUS PARITY LOCK: dropping θ-equivariance buys count 2 at the price of three closer's choices — and θ-evenness is NOT vector-likeness: the F₄ chamber is vecto || VERDICT: THE CHA",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "db372f906f440baf68041da17b71dc1260b15af8",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.5,
+  "output_sha256": "b7553b76abdda61c",
+  "decisive": {
+   "lines": 3,
+   "sha256": "b7553b76abdda61c"
+  },
+  "control_exit": 1
+ }
+}
