@@ -77,3 +77,40 @@ The unbounded linear argument is a hand proof awaiting review.
   Reopen the obstruction if the operation requirement fails, if a
   justified quotient erases the switches, or if the representation
   assumptions change. No new queue card for this scope supplement.
+
+## Entry 4 · 2026-12-17 · accessibility and relative choice
+
+At ae5c2f8c3 read relays/claims/physical_relative_choice/REACH.md
+and REPORT.md together. Separate result on access and contact. Q0242
+was reproduced and offered at queue cf7d14f8d. Its supplement and
+this result still need independent review. No scientific promotion.
+
+- D narrowed. Direct membership and the triple relation are different
+  interfaces. With the latter, identical-looking futures under full
+  transport defeat the earlier label-only argument for use. Retain
+  the positive on labels. A partner is intrinsic on each nontrivial
+  option set, but its endpoints are not individually selected.
+- D positive. Equal-height contact carries both pasts forward and
+  changes the next response count by a power of two set by private
+  ancestors. Immediate siblings are the control with no gain.
+- E revised. Full signed closure needs no independent operation joining
+  two record values. Every pair is accessible from every pair. This
+  says nothing about simultaneous physical instances. Only two records
+  are fixed by every relation symmetry. A deterministic equivariant
+  route from fixed data stays within their four ordered pairs.
+- The older layer-operation assumption is not earned from R alone.
+  A separate sharp linear bound uses transport of all individual
+  alternatives. Reopen if individual alternatives are not preserved,
+  or if direct membership or other measuring data are retained.
+- Receipts and corrections are in the same folder. The first contact
+  result failed the total census at 8607ca6e7. The coset correction
+  and new code were sealed at d682b90be and passed. For reachability,
+  the hand audit corrected the breadth bound before execution at
+  6e9856f48. All finite tests are producer evidence only.
+
+Next decision. Test whether an internally retained incidence or a
+second participating record can break the symmetry without importing
+a marked reference. Compare the whole alternative structure to an
+individual pair and transport the apparatus. Do not infer enactment,
+weights or time from accessibility. Reopen immediately on a failed
+edge, a symmetry defect or a competing interpretation of the interface.

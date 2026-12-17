@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: Standing law, overlap and signed operations
-needs: independent review of the classification and the signed scope supplement
-next push: review correction, decision on which global operations are earned or seat message
+on: Relative choice and signed reachability
+needs: independent review of the five-edge descent, relation symmetries and contact counts
+next push: review correction, decision on the available interface or seat message
+
+2026-12-17. See relays/claims/physical_relative_choice/{REACH,REPORT}.md at ae5c2f8c3. In the supplied pair model, all signed steps make every pair accessible. Equality and transition data alone cannot deterministically pick a sibling from symmetric data. Contact has a measurable combinatorial effect even after relabelling. Preserved a failed aggregate count and corrected it before rerun. Producer checks only. Zero of nineteen.
 
 2026-12-17. Supplement to the same review at e878389f6, relays/claims/physical_standing_law/OVERLAP.md. Full undo allows both laws. Freely alternating forward and inverse moves admits a four-cycle even without immediate retracing. If every nested distance layer is an available global toggle with undo, fixed finite linear coordinates in characteristic zero cannot faithfully carry them all. This extra operation requirement is open. Producer proof only. Zero of nineteen.
 
