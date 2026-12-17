@@ -2093,3 +2093,4 @@
 {"at": "2026-12-17T10:20:23Z", "branch": null, "card": "Q0243", "text": "Q0243: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-17_physical_relative_choice.md (found on its branch)"}
 {"at": "2026-12-17T10:20:23Z", "branch": null, "card": "Q0243", "text": "Q0243 REPRODUCED (deciding: False)"}
 {"at": "2026-12-17T10:20:23Z", "branch": null, "card": "Q0243", "text": "Q0243 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-12-17T16:23:55Z", "branch": null, "card": "Q0236", "text": "Q0236 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}

@@ -5,7 +5,7 @@
  "commit": "f34b40a4f3f464723059d4bc3c3b4cdc0c5a7c4d",
  "card_path": "relays/claims/CLAIM_2026-12-14_physical_return_memory.md",
  "title": "Equal totals and return times can hide generation, with exact memory costs for reading the two returns",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-17T16:23:55Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "dcfeb14f3cc989680ae5d7ab7b5c7bdd840154769536a402af0ce03025e56f22"
