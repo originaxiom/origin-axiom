@@ -1,0 +1,12 @@
+Producer check of 5f18955610fe8aed57aa939f693a83a41f539ef6
+script SHA-256 d2a774d96e042da5de4c235c7649047fae811b41612ea0cd271e727c32f732b3
+
+python3 relays/claims/physical_relative_choice/contact.py
+FAIL: census
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+python3 relays/claims/physical_relative_choice/contact.py --erase
+FAIL: different earlier branches change the response count
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
