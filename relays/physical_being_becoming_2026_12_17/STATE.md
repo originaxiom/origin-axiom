@@ -114,3 +114,33 @@ a marked reference. Compare the whole alternative structure to an
 individual pair and transport the apparatus. Do not infer enactment,
 weights or time from accessibility. Reopen immediately on a failed
 edge, a symmetry defect or a competing interpretation of the interface.
+
+## Entry 5 · 2026-12-17 · finite context and the meaning of retention
+
+Read PAIR.md at 6d1c12ea8, COMPOSITION.md at f4dd653cd and RECOVERY.md
+at ddc2b6c59 in relays/claims/physical_relative_choice. Supplements to
+the same review. First width failure preserved at 02b3e19d8. The
+correction at 1f5087e1a distinguishes the ordinary and actual menus.
+Recovery tests sealed 2c1501668. No independent review assumed.
+
+- Additional lower records cannot select one higher name under
+  relation-only equivariance. A growing family can remain invariant.
+- The live law has an intrinsic first unordered fork. If the two
+  participants update together and both must remain as ancestors,
+  the full product follows by symmetry. No additional assumption
+  of uncorrelated permitted outputs is needed. All reciprocal histories
+  from that fork agree up to one joint transport. Taking individual
+  orbits before composition loses even the next response count.
+- Reconstruction instead of ancestry gives the exact partner
+  exception. The largest recoverable law includes histories staying
+  paired forever or leaving at any finite step. Exit is permanent.
+  The original live law, pair capacity, the local output class, the
+  R-only interface and the meaning of registration remain priced.
+- Next compare an actual proposed register against the two tests.
+  Determine whether a hidden replacement of one input leaves a
+  locally verifiable incidence or is decoded only from a restriction
+  on admissible inputs. Inspect the native operations and all records
+  before imposing either condition. Reopen on a counterexample to
+  transport, a higher marked context, or a different domain for undo.
+  Do not infer physical actuality or a unique law from a unique orbit
+  conditional on the composition rule. Independent review remains open.

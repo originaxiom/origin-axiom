@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: Relative choice and signed reachability
-needs: independent review of the five-edge descent, relation symmetries and contact counts
-next push: review correction, decision on the available interface or seat message
+on: Which meaning of registration forces reciprocal contact
+needs: independent review of the signed descent, pair transport and recovery exception
+next push: review correction, test of the registering interface or seat message
+
+2026-12-17. Scope supplement at ddc2b6c59, relays/claims/physical_relative_choice/{PAIR,COMPOSITION,RECOVERY}.md. Under two local outputs and joint ancestral retention, symmetry forces all reciprocal choices. Histories from the canonical fork form one class under joint transport. Mere recovery leaves extra choices exactly for partner inputs, including a permanently different growth rate. No physical interpretation or banking claimed.
 
 2026-12-17. See relays/claims/physical_relative_choice/{REACH,REPORT}.md at ae5c2f8c3. In the supplied pair model, all signed steps make every pair accessible. Equality and transition data alone cannot deterministically pick a sibling from symmetric data. Contact has a measurable combinatorial effect even after relabelling. Preserved a failed aggregate count and corrected it before rerun. Producer checks only. Zero of nineteen.
 
