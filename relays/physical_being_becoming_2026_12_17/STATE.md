@@ -53,3 +53,27 @@ Reopen A–C on another admissible domain, footprint orbit or history
 profile. Reopen D–E on a merged ascending branch or an operation and
 instrument preserving translation. Do not rerun the endpoint census
 as evidence for actuality. Main review and the larger goal remain open.
+
+## Entry 3 · 2026-12-17 · undo test and scope of E
+
+Read relays/claims/physical_standing_law/OVERLAP.md at e878389f6
+alongside REPORT.md. Expectations sealed caecd13c3. Finite checks
+replayed with the same output, signed-cycle control failed as expected.
+The unbounded linear argument is a hand proof awaiting review.
+
+- Matched rivals found. Full undo and exchange alone admit both laws.
+  Preserving arbitrarily long finite pauses while excluding permanent
+  stasis needs more than forbidden finite patterns of these records.
+- C is restricted to overlapping chains. The signed walk has a four-cycle
+  even without immediate retracing. Do not export growth to free inverses.
+- E has a conditional obstruction. Admitting the direct rule and every
+  global distance-layer rule with inverses entails arbitrarily many
+  independent commuting switches. Fixed finite linear coordinates over
+  characteristic other than two cannot faithfully implement all of them.
+  This does not follow merely from a list of local alternatives.
+- Next check which of these operations can be defined and used internally
+  under the actual registering rules without an imposed depth selector.
+  Compare the action on the whole pair and its next possible responses.
+  Reopen the obstruction if the operation requirement fails, if a
+  justified quotient erases the switches, or if the representation
+  assumptions change. No new queue card for this scope supplement.

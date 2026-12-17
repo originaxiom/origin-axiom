@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: Standing law and the price of excluding a silent act
-needs: independent review of the classification, infinite proofs and controls
-next push: review correction, an independently motivated test of overlapping acts or seat message
+on: Standing law, overlap and signed operations
+needs: independent review of the classification and the signed scope supplement
+next push: review correction, decision on which global operations are earned or seat message
+
+2026-12-17. Supplement to the same review at e878389f6, relays/claims/physical_standing_law/OVERLAP.md. Full undo allows both laws. Freely alternating forward and inverse moves admits a four-cycle even without immediate retracing. If every nested distance layer is an available global toggle with undo, fixed finite linear coordinates in characteristic zero cannot faithfully carry them all. This extra operation requirement is open. Producer proof only. Zero of nineteen.
 
 2026-12-17. See relays/claims/physical_standing_law/REPORT.md at 297c3a8cf. A symmetric condition can force two-sided growth. Actor recovery still permits silence at the empty record. The largest compatible menu there permits both stasis and growth. The composite target alone loses the distinction. Rooted binary coding does not select the grammar. Producer checks only. Zero of nineteen.
 
