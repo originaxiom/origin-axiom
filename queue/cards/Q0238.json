@@ -5,7 +5,7 @@
  "commit": "ffa046c50b951738f861d13f4eb604709ab33408",
  "card_path": "relays/claims/CLAIM_2026-12-16_physical_direction_stream.md",
  "title": "A single direction trajectory reads return order at 125 with optimal fixed and adaptive costs",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-19T20:38:30Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "fad75642d30cb18fe008174534de663afd872ab1e52597c59bf380bafb9fe5ca"

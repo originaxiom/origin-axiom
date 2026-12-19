@@ -5,7 +5,7 @@
  "commit": "39a764163020ad11db80f666d17b0178a5b607fe",
  "card_path": "relays/claims/CLAIM_2026-12-16_physical_induced_stream.md",
  "title": "Every Sturmian shear history supplies its own complete first-return observations",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-19T20:38:30Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "8ce534f3f6e38085d10213efcce6036113f2be66f2334208474cc90a3a67d09b"
