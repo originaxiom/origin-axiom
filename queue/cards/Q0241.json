@@ -5,7 +5,7 @@
  "commit": "2c4ec891ad165e5fba5d1ddcb7fda6eb0cf57850",
  "card_path": "relays/claims/CLAIM_2026-12-17_physical_first_distinction.md",
  "title": "When a first distinction entails an empty-content record and which completion is unique",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-19T23:29:03Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "35e368e031c25c0b5461ec12365a2e2fcc2ae1a56460d81151e3be892740e21a"
