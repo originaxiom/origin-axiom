@@ -143,4 +143,35 @@ Recovery tests sealed 2c1501668. No independent review assumed.
   before imposing either condition. Reopen on a counterexample to
   transport, a higher marked context, or a different domain for undo.
   Do not infer physical actuality or a unique law from a unique orbit
-  conditional on the composition rule. Independent review remains open.
+conditional on the composition rule. Independent review remains open.
+
+## Entry 6 · 2026-12-20 · a transported relation can do work
+
+See relays/claims/physical_meridian_pulse/PROOF.md at f62eaaaa1.
+Design 993bc889b, checks sealed 18fc2b556 and output 16fcfdd6a.
+The exact checks and erasure control cover algebra only. Sections
+3 and 6 need independent scrutiny, especially simultaneous genericity
+and competing paths. This is a conditional test at the physical end
+of the chain, leaving the intervening map from the fork open.
+
+- A single real direction carries zero initial current. Interference
+  after transport can generate a nonzero gauge field in a common
+  evolution with a reciprocal energy balance. Neither a selected real
+  direction nor precise pulse shaping is needed for the generic onset
+  theorem. The two registers have different longest possible delays
+  in the cusp. Delay means the infimum for positive gauge energy,
+  with no threshold for human detection.
+- The old fixed-connection stationary branch is a control. A charged
+  leading profile cannot remain exactly static and spatially flat in
+  the varied joined theory under the estimates in §7.
+- Time, spacetime geometry, the selected background and action,
+  representation, coherent nonzero initial matter and its support
+  remain supplied. Exact zero persists. Baire genericity is not
+  probability. No observed number, actual observer or state is earned.
+- Next test whether the registering law specifies any state beyond
+  the invariant zero, distinguishing an equivariant vector from an
+  orbit, an even correlation and a statistical prescription. Reuse the
+  prior neutral source work before proposing an additional input.
+  Reopen on a failed lift, a tail in the free kernel, a defect in the
+  shortest pair projection or a hidden change of source under transport.
+  The earlier registration question in entry 5 remains open.

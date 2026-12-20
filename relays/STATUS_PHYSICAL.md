@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: Which meaning of registration forces reciprocal contact
-needs: independent review of the signed descent, pair transport and recovery exception
-next push: review correction, test of the registering interface or seat message
+on: When a transported distinction acts on a dynamical field
+needs: independent review of the Cauchy and first contact proofs at f62eaaaa1
+next push: review correction, test of the source state or seat message
+
+2026-12-20. relays/claims/physical_meridian_pulse/PROOF.md §§2–6. From the verified Q0008 transports in one supplied classical action, a neutral preparation can generate gauge energy. For a Baire generic envelope its onset equals half the shortest based loop length taking the polarization to a noncommuting vector, minus the support radius. The longest delay over real polarizations scales in opposite directions down the cusp. Section 7 prevents promoting a charged leading stationary profile on the fixed joined connection to a flat static solution of the varied theory. Producer controls sealed at 18fc2b556, receipt 16fcfdd6a. No physical input reduction or independent review claimed. Zero of nineteen.
 
 2026-12-17. Scope supplement at ddc2b6c59, relays/claims/physical_relative_choice/{PAIR,COMPOSITION,RECOVERY}.md. Under two local outputs and joint ancestral retention, symmetry forces all reciprocal choices. Histories from the canonical fork form one class under joint transport. Mere recovery leaves extra choices exactly for partner inputs, including a permanently different growth rate. No physical interpretation or banking claimed.
 
