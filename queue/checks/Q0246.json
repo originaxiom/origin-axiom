@@ -1,0 +1,130 @@
+{
+ "terms": {
+  "codes": [
+   "B1149",
+   "B285",
+   "B742",
+   "P-887"
+  ],
+  "words": [
+   "cancels",
+   "commuting",
+   "current",
+   "ground",
+   "spectator",
+   "twist"
+  ],
+  "words_left_out": []
+ },
+ "producer_sweep": "topic_sweep.py --full for vacuum current, Dirac sea, vacuum polarization, negative.energy projector, Hadamard state, paired spatial current, persistent current, fermion vacuum and ground.state covariance returned 0 of 1726 main arcs and 0 register rows at accc41a68. The paired temporal and band calculations use different insertions. No assertion of literature priority.",
+ "topic": {
+  "regex": "B1149|B285|B742|P\\-887|cancels|commuting|current|ground|spectator|twist",
+  "verdict": "VERDICT topic-sweep /B1149|B285|B742|P\\-887|cancels|commuting|current|ground|spectator|twist/: 291 of 1769 arcs on main match (NEGATIVE 39, OPEN 11, PROVED 238, RETRACTED 3); 137 register rows match (DECLINED 3, DONE 75, QUEUED 59)",
+  "matches": [
+   "B1149",
+   "B1641",
+   "B1724",
+   "B1868",
+   "B1881",
+   "B1895",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1946",
+   "B1951",
+   "B1952",
+   "B1962",
+   "B1982",
+   "B285",
+   "B3",
+   "B742",
+   "B862",
+   "B884",
+   "B922",
+   "B940",
+   "B941",
+   "B943",
+   "B944",
+   "B946",
+   "B947",
+   "B951",
+   "B952",
+   "B953",
+   "B959",
+   "B968",
+   "B976",
+   "B978",
+   "B980",
+   "B983",
+   "B984",
+   "B985",
+   "B987",
+   "B988",
+   "B989",
+   "B99",
+   "B995",
+   "P-720",
+   "P-776",
+   "P-795",
+   "P-802",
+   "P-803",
+   "P-809",
+   "P-818",
+   "P-819",
+   "P-825",
+   "P-845",
+   "P-846",
+   "P-847",
+   "P-854",
+   "P-860",
+   "P-861",
+   "P-863",
+   "P-865",
+   "P-866",
+   "P-867",
+   "P-873",
+   "P-876",
+   "P-882"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE FRAME TRIBUNAL (P-136; a compiled verdict on the record of 2026-10-14, attacked by both seats -- the SM seat's W82 and section 101, chat1's selection report): no frame on record is shown to satisf",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "911af8ef2b6c278bf3b64e7e2fa4945aeed3f956",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.9,
+  "output_sha256": "f05018c69460f94a",
+  "decisive": {
+   "lines": 7,
+   "sha256": "f05018c69460f94a"
+  },
+  "control_exit": 1
+ }
+}
