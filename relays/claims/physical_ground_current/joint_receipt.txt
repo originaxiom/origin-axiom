@@ -1,0 +1,24 @@
+Producer check of 25cb02e470e6b92c300c0b416c056c44a334ebe7
+script SHA-256 620aa6b8f2a95af3ea48d22a6a05f9806ced0c5e8ca98b98cd5476b1d4186d3c
+
+python3 relays/claims/physical_ground_current/verify.py
+DECISIVE: 25 full spin traces by half-weights and norm give 64 once, -1 twelve, 4 twelve
+DECISIVE: 16 spin and longitude checks, inverse insertion reverses, longitude signs cancel
+DECISIVE: box sum times 1000000000000 in [-750011429026,-750010904234], absolute tail <= 681/6800
+DECISIVE: pi^2 times scaled current for positive spin in [5523842685989/4250000000000,7226347146721/4250000000000], opposite spin negates it
+DECISIVE: geometric error <= 259576411467/1000000000000, spectator off-axis error <= 900772396691/2125000000000
+DECISIVE: 48 Bernstein coefficients, whole axis lower bound 920434061/2013249375
+DECISIVE: joint current constraints exclude every commuting twist
+exit 0
+stdout SHA-256 f05018c69460f94a64c4a6ab50215711a0ee776e62c411ff8c4d05257ff0ea72
+
+python3 relays/claims/physical_ground_current/verify.py --omit-axis
+DECISIVE: 25 full spin traces by half-weights and norm give 64 once, -1 twelve, 4 twelve
+DECISIVE: 16 spin and longitude checks, inverse insertion reverses, longitude signs cancel
+DECISIVE: box sum times 1000000000000 in [-750011429026,-750010904234], absolute tail <= 681/6800
+DECISIVE: pi^2 times scaled current for positive spin in [5523842685989/4250000000000,7226347146721/4250000000000], opposite spin negates it
+DECISIVE: geometric error <= 259576411467/1000000000000, spectator off-axis error <= 900772396691/2125000000000
+DECISIVE: 48 Bernstein coefficients, whole axis lower bound 0
+FAIL: spectator bound fails without the meridian axis
+exit 1
+stdout SHA-256 8a70b3d1500224e26676bb574a9235690076d7af347df988119eb891c82a4f12

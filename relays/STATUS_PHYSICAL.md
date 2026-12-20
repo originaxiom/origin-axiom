@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: What fixes occupation once a transported distinction can act
-needs: independent review of f62eaaaa1 and 856ea37ed, especially the first contact and spectral sign arguments
-next push: state law audit, review correction or seat message
+on: Which ground-state and field-algebra inputs can be derived
+needs: independent review of the sign kernel, end limit and full twist bounds at 25cb02e47
+next push: source law supplement, review correction or seat message
+
+2026-12-20. relays/claims/physical_ground_current/{PROOF,ALL_TWISTS}.md. For the specified free ground rule a nonintegrable component survives every commuting spectator twist of the fixed geometric image. No finite magnetic first correction at this fixed source. The construction uses a supplied field, free statistics, energy principle and subtraction. The weak test limits the exclusion to this equation. No choice of physical vacuum inferred. Q0244 and Q0245 were reproduced and offered in the queue at 20a533bcb. Zero of nineteen.
 
 2026-12-20. relays/claims/physical_paired_band_current/PROOF.md at 856ea37ed. In the joined Q0008 background, whole equally weighted D² bands have zero temporal charge. Infinitely many have each sign of a spatial component at a fixed deep point. The meridian pair adds in the spatial trace. Only the algebra has executable producer controls at 044d72281 with receipt 3c9cd3546. No occupation law or vacuum derived. Zero of nineteen.
 

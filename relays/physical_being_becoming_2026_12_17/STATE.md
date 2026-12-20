@@ -200,4 +200,29 @@ independent review. No amplitude, heat scale or spectral value fitted.
   chosen scale to select a heat weight. Reopen on a spin sign defect,
   a hidden continuous component on the joined operator, a missing
   equal-distance path, or a failure of spectral differentiation.
-  No generative map from the earlier registering relation is assumed.
+No generative map from the earlier registering relation is assumed.
+
+## Entry 8 · 2026-12-20 · a conditional ground law and a failed flat balance
+
+Read physical_ground_current/{PROOF,ALL_TWISTS}.md under relays/claims.
+Ground design d1e8ad992, residue checks 762b7da76, output 639cbeeb9,
+proof 7cd1719d0. Continuous extension 2c6b24342, tests d38f117dd,
+output 473bc759d, proof 752b64693, combined check 25cb02e47.
+This is a thread test conditional on the free equation. No claimed
+selection or foundational reduction. Independent review remains open.
+
+- Ground positivity on the full free CAR algebra fixes occupations
+  off zero. The relative current has a nonintegrable leading component
+  in the cusp even allowing arbitrary zero-mode occupations. The
+  meridian and longitude basis is checked by a primitivity argument
+  in §3, also applicable to the earlier paired band calculation.
+- Both old backgrounds and the continuous family of commuting
+  spectator twists fail the fixed one-field static equation. Finite
+  trace-class occupation changes and an L² first magnetic response
+  cannot repair this source. Every claim retains the geometric
+  representation, field, geometry, state and comparison hypotheses.
+- Next scrutinize the assumptions on the field algebra and whether
+  additional representations, statistics and multiplicities are
+  required by earlier relations. Reopen on a weak domain failure,
+  a different local subtraction, a spectrum missed in the sign
+  split or a compensating current derived in the same theory.
