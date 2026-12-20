@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: When a transported distinction acts on a dynamical field
-needs: independent review of the Cauchy and first contact proofs at f62eaaaa1
-next push: review correction, test of the source state or seat message
+on: What fixes occupation once a transported distinction can act
+needs: independent review of f62eaaaa1 and 856ea37ed, especially the first contact and spectral sign arguments
+next push: state law audit, review correction or seat message
+
+2026-12-20. relays/claims/physical_paired_band_current/PROOF.md at 856ea37ed. In the joined Q0008 background, whole equally weighted D² bands have zero temporal charge. Infinitely many have each sign of a spatial component at a fixed deep point. The meridian pair adds in the spatial trace. Only the algebra has executable producer controls at 044d72281 with receipt 3c9cd3546. No occupation law or vacuum derived. Zero of nineteen.
 
 2026-12-20. relays/claims/physical_meridian_pulse/PROOF.md §§2–6. From the verified Q0008 transports in one supplied classical action, a neutral preparation can generate gauge energy. For a Baire generic envelope its onset equals half the shortest based loop length taking the polarization to a noncommuting vector, minus the support radius. The longest delay over real polarizations scales in opposite directions down the cusp. Section 7 prevents promoting a charged leading stationary profile on the fixed joined connection to a flat static solution of the varied theory. Producer controls sealed at 18fc2b556, receipt 16fcfdd6a. No physical input reduction or independent review claimed. Zero of nineteen.
 

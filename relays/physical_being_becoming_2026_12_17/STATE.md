@@ -174,4 +174,30 @@ of the chain, leaving the intervening map from the fork open.
   prior neutral source work before proposing an additional input.
   Reopen on a failed lift, a tail in the free kernel, a defect in the
   shortest pair projection or a hidden change of source under transport.
-  The earlier registration question in entry 5 remains open.
+The earlier registration question in entry 5 remains open.
+
+## Entry 7 · 2026-12-20 · an even state can act without choosing a ray
+
+See relays/claims/physical_paired_band_current/PROOF.md at 856ea37ed.
+Design fcb77a60e, check 044d72281 and receipt 3c9cd3546. Producer
+proof only. The radial kernel and all-band sign inference require
+independent review. No amplitude, heat scale or spectral value fitted.
+
+- The central sign fixes the even data but negates an odd vector.
+  Requiring an equivariant vector rules out legitimate density
+  questions. The earlier paired temporal calculation and October heat
+  computation did not test the current of a full joined D² projector.
+- A complete equally weighted band has no electric charge density.
+  Infinitely many such bands nevertheless carry each sign of spatial
+  current in one transported component, at any chosen deep point.
+  With a supplied common classical action they can start an electric
+  field. The coherent pulse is no longer necessary as a witness.
+  The new construction supplies occupation in its place.
+- Next ask what, if anything, fixes a positive correlation or mode
+  occupation and its normalization under the same composition law.
+  Test zero and inequivalent nonzero states, and retain both current
+  signs. Do not assign probabilities from availability, or use a
+  chosen scale to select a heat weight. Reopen on a spin sign defect,
+  a hidden continuous component on the joined operator, a missing
+  equal-distance path, or a failure of spectral differentiation.
+  No generative map from the earlier registering relation is assumed.
