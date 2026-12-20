@@ -225,4 +225,36 @@ selection or foundational reduction. Independent review remains open.
   additional representations, statistics and multiplicities are
   required by earlier relations. Reopen on a weak domain failure,
   a different local subtraction, a spectrum missed in the sign
-  split or a compensating current derived in the same theory.
+split or a compensating current derived in the same theory.
+
+## Entry 9 · 2026-12-20 · what fixes the statistical rule
+
+Read physical_ground_current/ORDERING.md at c5db1f494 and
+INTEGER_INTERFACE.md at 2e1321044. Analytical supplements to the
+current question, outside the filed theorem. No executable or
+independent verification claimed for these arguments.
+
+- The completed --full --refs sweep on the vacuum topic in DESIGN.md
+  found four paths on this branch and two on the chatgpt archive.
+  Reopened the October 9 weave_end_gaussian findings. They already
+  fill a negative-energy mode in a finite two-oscillator normal
+  problem with supplied CAR. Preserve that positive. The new issue is
+  the full relative current on the complete three-dimensional spatial
+  operator, and whether the algebra is earned. The archived
+  weave_quantum_run1 parity check concerns equal insertion-free
+  determinant magnitudes for conjugate twists, not this current.
+- The energy-blind one-line quadratic rule forces the mixed fermionic
+  coefficient from the two energy signs. Full CAR needs more.
+  Under a declared counting Hilbert space the full shear action
+  leaves separate positive contractions on the two antipodal sectors
+  with arbitrary mixing between integer scales. Even the same signed
+  energy and complete-pair inclusion admit different normal fillings.
+- A fixed compact-resolvent Hamiltonian preserving all shear actions
+  cannot receive any nonzero record by a bounded linear intertwiner.
+  This is conditional on fixed symmetry, boundedness and counting
+  norm. It does not exclude transport between different backgrounds.
+- Next test what the native measurement data require to travel
+  between backgrounds. Derive the permitted inclusions and physical
+  inner product before assuming superposition on arbitrary lines.
+  Preserve the moving family counterexample. Reopen on omitted
+  energy labels, a different norm or a discarded registering relation.

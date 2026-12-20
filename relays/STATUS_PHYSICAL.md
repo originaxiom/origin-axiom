@@ -1,9 +1,11 @@
 seat: physical
 read: M40
 state: working
-on: Which ground-state and field-algebra inputs can be derived
+on: Which measuring data and Hamiltonians move under the shear action
 needs: independent review of the sign kernel, end limit and full twist bounds at 25cb02e47
-next push: source law supplement, review correction or seat message
+next push: transport test, review correction or seat message
+
+2026-12-20. Hand supplements in relays/claims/physical_ground_current/{ORDERING,INTEGER_INTERFACE}.md at c5db1f494 and 2e1321044. A common one-line reordering law and both energy signs force the mixed fermionic coefficient. Shear invariance on the counting space permits different normal correlations. Holding a compact-resolvent Hamiltonian fixed bars the bounded linear map from the nonzero record basis. Moving the instrument is a separate question. These supplements are outside the filed claim. Zero of nineteen.
 
 2026-12-20. relays/claims/physical_ground_current/{PROOF,ALL_TWISTS}.md. For the specified free ground rule a nonintegrable component survives every commuting spectator twist of the fixed geometric image. No finite magnetic first correction at this fixed source. The construction uses a supplied field, free statistics, energy principle and subtraction. The weak test limits the exclusion to this equation. No choice of physical vacuum inferred. Q0244 and Q0245 were reproduced and offered in the queue at 20a533bcb. Zero of nineteen.
 
