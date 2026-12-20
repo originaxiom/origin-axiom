@@ -5,7 +5,7 @@
  "commit": "db372f906f440baf68041da17b71dc1260b15af8",
  "card_path": "relays/claims/CLAIM_2026-12-17_physical_relative_choice.md",
  "title": "All record pairs are reachable under signed closure while a symmetric start cannot select a trajectory through them",
- "status": "OFFERED",
+ "status": "NOT_BANKED",
  "deciding": false,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-20T10:22:05Z",
+   "status": "NOT_BANKED",
+   "by": "runner",
+   "note": "it decides nothing; its peer stage is over (no peer check: no note held within 72 hours of the offer)"
   }
  ],
  "claim_sha256": "c03c21949b4c24e41be6a7e113f7bea9b54b0b45111bd795d6db7d6223d43072"
