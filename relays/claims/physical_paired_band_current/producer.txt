@@ -1,0 +1,17 @@
+Producer check of 044d72281630f7ff2d5038775656b1381fefc681
+script SHA-256 ae1aa56df65428164f3f10fd78eb1ef19342ef639babfb792afe3b13d9134ab5
+
+python3 relays/claims/physical_paired_band_current/check.py
+DECISIVE: longitude -U(-2 delta), delta squared -3, squared translation ratio 12
+DECISIVE: trace on the geometric 64 at both meridian orientations is -1
+DECISIVE: inverse currents add to absolute 24/5, temporal and geometric spectator sums zero
+DECISIVE: both polynomial residuals vanish for the radial spin heat kernel
+exit 0
+stdout SHA-256 9d8dd6f888fa81b3612d23b4e4be916c3eae253bc39b10da664b1fb719d9c6d1
+
+python3 relays/claims/physical_paired_band_current/check.py --drop-spin
+DECISIVE: longitude -U(-2 delta), delta squared -3, squared translation ratio 12
+DECISIVE: trace on the geometric 64 at both meridian orientations is -1
+FAIL: lost the spin rotation in the inverse pair
+exit 1
+stdout SHA-256 07d277aa780e85d89c63e489f22ce2de69382a8b3137b265c67dc9fbf26675c8
