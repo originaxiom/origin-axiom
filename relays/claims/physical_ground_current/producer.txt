@@ -1,0 +1,16 @@
+Producer check of 762b7da76a21bc1439699697554b692ddab4f9c7
+script SHA-256 1e0823813a0d5dc72161331760356bfdf8714fdd79ea37df16d3175b17c46427
+
+python3 relays/claims/physical_ground_current/check.py
+DECISIVE: 25 full spin traces by half-weights and norm give 64 once, -1 twelve, 4 twelve
+DECISIVE: 16 spin and longitude checks, inverse insertion reverses, longitude signs cancel
+DECISIVE: box sum times 1000000000000 in [-750011429026,-750010904234], absolute tail <= 681/6800
+DECISIVE: pi^2 times scaled current for positive spin in [5523842685989/4250000000000,7226347146721/4250000000000], opposite spin negates it
+exit 0
+stdout SHA-256 8f7084ef5691969a7f33fc13c656b6aec23013df2602f636e094abc1151ab350
+
+python3 relays/claims/physical_ground_current/check.py --erase-sheet
+DECISIVE: 25 full spin traces by half-weights and norm give 64 once, -1 twelve, 4 twelve
+FAIL: spectator insertion lost the sheet
+exit 1
+stdout SHA-256 e7c97bc67c0f18de86562bb1c71e1c40ce8bc1d286d7e210874d96a15e50f70a
