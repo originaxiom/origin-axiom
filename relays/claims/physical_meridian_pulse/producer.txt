@@ -1,0 +1,15 @@
+Producer check of 18fc2b556bdb787bd8ab138006e5d77077c05497
+script SHA-256 7515ae6618b4bd18e04d5e8d77bb0d48987f033c7205a2040140624c4c161ba9
+
+python3 relays/claims/physical_meridian_pulse/check.py
+DECISIVE: 128 odd weights, geometric scalar first at 5, joined fifth gives 64+64 quarter-turns
+DECISIVE: 48 transported plane tests, normalized absolute response 0 versus 2
+DECISIVE: 625 full current tests, spatial norm bounds temporal norm
+DECISIVE: null lines span two components with distinct directions and one when coincident
+exit 0
+stdout SHA-256 2aa8cde5747cf9b4993312f01837366abcc064279641d7f871904cbc184aceae
+
+python3 relays/claims/physical_meridian_pulse/check.py --erase-sheet
+FAIL: lost the quarter-turn on the odd bundle
+exit 1
+stdout SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
