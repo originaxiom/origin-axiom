@@ -2099,3 +2099,9 @@
 {"at": "2026-12-19T23:29:03Z", "branch": null, "card": "Q0241", "text": "Q0241 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
 {"at": "2026-12-20T09:54:52Z", "branch": null, "card": "Q0242", "text": "Q0242 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
 {"at": "2026-12-20T10:22:05Z", "branch": null, "card": "Q0243", "text": "Q0243 NOT_BANKED (it decides nothing; no peer check: no note held within 72 hours of the offer)"}
+{"at": "2026-12-20T14:31:22Z", "branch": null, "card": "Q0244", "text": "Q0244: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-20_physical_meridian_pulse.md (found on its branch)"}
+{"at": "2026-12-20T14:31:22Z", "branch": null, "card": "Q0245", "text": "Q0245: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-20_physical_paired_band_current.md (found on its branch)"}
+{"at": "2026-12-20T14:31:22Z", "branch": null, "card": "Q0244", "text": "Q0244 REPRODUCED (deciding: True)"}
+{"at": "2026-12-20T14:31:22Z", "branch": null, "card": "Q0245", "text": "Q0245 REPRODUCED (deciding: True)"}
+{"at": "2026-12-20T14:31:22Z", "branch": null, "card": "Q0244", "text": "Q0244 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-20T14:31:22Z", "branch": null, "card": "Q0245", "text": "Q0245 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}

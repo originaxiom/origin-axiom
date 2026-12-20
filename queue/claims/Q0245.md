@@ -1,0 +1,19 @@
+# CLAIM CARD — Infinitely many complete charge-neutral joined Dirac bands carry each sign of a spatial gauge current
+
+- card id: new
+- seat code: fam2-v1-unset-01
+- seat, branch, commit: fam2-v1-unset-01, audit/physical-bridge-2026-09-05, 856ea37ed2952e6ce1c88fb9aea19347dbd02e00
+- kind: theorem
+- touches: P-887 (steps 3 and 7, occupation and source response)
+- effect: conditions — P-887. Equal occupation within a complete joined D² eigenspace cancels all temporal gauge charge. At each fixed deep cusp point infinitely many complete bands contribute each sign to one spatial current component. A populated active band in a common classical action forces initial electric evolution. Neither a band nor a physical occupation law is selected. Zero of nineteen.
+- scope: frame: complete hyperbolic figure-eight exterior with the joined Q0008 transport and either extending spin sign; object: the diagonal currents of entire D² eigenspaces on the odd 128; reach: class; hypotheses: unit curvature radius, massless intrinsic spatial Dirac operator, minimal compact gauge vertices, equal weights within a band, a point with only the two meridian orientations shortest, and a specified covariantly transported vertex
+- identifications: The smoothed diagonal is a generating function only. The additional dynamical interpretation uses one classical spinor per occupied orthonormal mode sharing one Yang–Mills field. No assignment to a quantum vacuum, physical temperature or measured particle count.
+- definitions: D=i σ·∇ on the complete spatial spin bundle with real half-spin coefficient complexified. At height h in cusp units where μ translates by one, take n normal to its vertical plane, and spectator b with ad(b) on the coefficient equal to I⊗j, where μ acts as Uₛ⊗j in the 64 by 2 spin factors and j²=−I. For P_λ the full D² projector, c_λ=tr((σ(n)⊗i ad(b)) P_λ(p,p)). The temporal vertex replaces σ(n) by identity. For F(s)=Σ exp(−sλ)c_λ, the two closest images give |F(s)|/k_s(r) tending to 8 sin α, tan α=1/(2h), r=2 asinh(1/(2h)), k_s(r)=(4πs)^(−3/2)exp(−r²/(4s))(r+s tanh(r/2))/sinh r. All derivatives vanish in the small-s limit. Finite support and either eventual sign are impossible. Proof in relays/claims/physical_paired_band_current/PROOF.md.
+- imports: B285/B742 Riley presentation and B1149 longitude word, hyperbolic cusp geometry, spin connection and Lichnerowicz formula, compact spin branching, local elliptic and symmetric hyperbolic estimates, spectral theorem. Camporesi–Higuchi arXiv:gr-qc/9505009 gives the parallel transport form. The radial formula is derived directly. The finite script checks algebra only.
+- premises on main: P-887, B285, B742, B1149 and verified Q0008. The spectral and current arguments are given independently of pending cards.
+- decisive script: relays/claims/physical_paired_band_current/check.py, SHA-256 ae1aa56df6542816, depends on the standard library, run as python3 relays/claims/physical_paired_band_current/check.py, output SHA-256 9d8dd6f888fa81b3
+- decisive lines: 4 lines marked "DECISIVE:", SHA-256 9d8dd6f888fa81b3
+- failing control: python3 relays/claims/physical_paired_band_current/check.py --drop-spin
+- second computation: none
+- already on main?: git grep -inE 'spectator current|heat.kernel current|spatial current|paired temporal' origin/main -- docs relays reports returned no paths at accc41a68. Prior physical paired temporal source proved a local sign identity only. The October weave cusp heat calculation concerned a different graded trace and operator.
+- what would make it fail: If the inverse meridian canceled the spatial term, the character vanished or the radial residual failed, the exact controls would fail. The result also requires the complete cusp domain, spin transport angle, local image sum, spectral expansion and both-sign argument to withstand analytic review.

@@ -1,0 +1,133 @@
+{
+ "terms": {
+  "codes": [
+   "B1149",
+   "B285",
+   "B742",
+   "P-887"
+  ],
+  "words": [
+   "bands",
+   "carry",
+   "charge-neutral",
+   "complete",
+   "current",
+   "dirac"
+  ],
+  "words_left_out": [
+   "gauge",
+   "infinitely",
+   "joined",
+   "spatial"
+  ]
+ },
+ "producer_sweep": "git grep -inE 'spectator current|heat.kernel current|spatial current|paired temporal' origin/main -- docs relays reports returned no paths at accc41a68. Prior physical paired temporal source proved a local sign identity only. The October weave cusp heat calculation concerned a different graded trace and operator.",
+ "topic": {
+  "regex": "B1149|B285|B742|P\\-887|bands|carry|charge\\-neutral|complete|current|dirac",
+  "verdict": "VERDICT topic-sweep /B1149|B285|B742|P\\-887|bands|carry|charge\\-neutral|complete|current|dirac/: 327 of 1769 arcs on main match (NEGATIVE 47, OPEN 24, PROVED 253, RETRACTED 3); 183 register rows match (DECLINED 1, DONE 103, QUEUED 79)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1088",
+   "B1149",
+   "B1788",
+   "B1887",
+   "B1892",
+   "B1898",
+   "B1917",
+   "B1929",
+   "B1933",
+   "B1945",
+   "B1959",
+   "B1963",
+   "B1982",
+   "B1999",
+   "B285",
+   "B742",
+   "B862",
+   "B869",
+   "B884",
+   "B96",
+   "B962",
+   "B967",
+   "B968",
+   "B969",
+   "B971",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B981",
+   "B982",
+   "B984",
+   "B985",
+   "B987",
+   "B988",
+   "B989",
+   "B99",
+   "B993",
+   "B994",
+   "B997",
+   "B998",
+   "P-810",
+   "P-813",
+   "P-814",
+   "P-817",
+   "P-821",
+   "P-825",
+   "P-832",
+   "P-834",
+   "P-837",
+   "P-846",
+   "P-848",
+   "P-853",
+   "P-859",
+   "P-865",
+   "P-868",
+   "P-870",
+   "P-873",
+   "P-878",
+   "P-881",
+   "P-882",
+   "P-884"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "L184 EXECUTED (the collection lazy-fy; the E50 cost class's root fix, promised as 'the named next sitting' and delivered same-day). THE DIAGNOSIS WAS SURGICAL, NOT STRUCTURAL: the per-file sweep (1063",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "b5f7311352726a54f417e42cd118b0187f1439b4",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.4,
+  "output_sha256": "9d8dd6f888fa81b3",
+  "decisive": {
+   "lines": 4,
+   "sha256": "9d8dd6f888fa81b3"
+  },
+  "control_exit": 1
+ }
+}
