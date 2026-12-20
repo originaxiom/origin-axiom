@@ -1,0 +1,22 @@
+Producer check of d38f117dd4b716ab1b6522e75c7b27660038528f
+script SHA-256 16af87856ce701602576f0dbd83f95941f8c4be9fcec632a26300a2561d92287
+
+python3 relays/claims/physical_ground_current/twists.py
+DECISIVE: geometric error <= 259576411467/1000000000000, spectator off-axis error <= 900772396691/2125000000000
+DECISIVE: 48 Bernstein coefficients, whole axis lower bound 920434061/2013249375
+DECISIVE: if the geometric test vanishes, the spectator test cannot vanish
+exit 0
+stdout SHA-256 f0856a119bc083d1be204b30b0680abcbd9f8ca177effaa9c8856b5a36026f87
+
+python3 relays/claims/physical_ground_current/twists.py --omit-axis
+DECISIVE: geometric error <= 259576411467/1000000000000, spectator off-axis error <= 900772396691/2125000000000
+DECISIVE: 48 Bernstein coefficients, whole axis lower bound 0
+FAIL: spectator lower bound does not clear the off-axis error
+exit 1
+stdout SHA-256 a6f63af2b5cbe9204b51b084bc6444bf488f119a70fe60fbc8a1e12336786843
+
+python3 relays/claims/physical_ground_current/twists.py --omit-rotation
+DECISIVE: geometric error <= 259576411467/1000000000000, spectator off-axis error <= 900772396691/2125000000000
+FAIL: geometric first harmonic unavailable
+exit 1
+stdout SHA-256 baf6fcb184d4bfa51a3348ad65d7d7f392655b0d96d6b20d232292250dbd6273
