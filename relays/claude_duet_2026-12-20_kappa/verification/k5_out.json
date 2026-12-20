@@ -1,0 +1,109 @@
+{
+ "root_LR_mirror_fixed": true,
+ "words": [
+  {
+   "length": 2,
+   "classes": 1,
+   "mirror_fixed": 1,
+   "in_chiral_pairs": 0
+  },
+  {
+   "length": 3,
+   "classes": 2,
+   "mirror_fixed": 0,
+   "in_chiral_pairs": 2
+  },
+  {
+   "length": 4,
+   "classes": 4,
+   "mirror_fixed": 2,
+   "in_chiral_pairs": 2
+  },
+  {
+   "length": 5,
+   "classes": 6,
+   "mirror_fixed": 0,
+   "in_chiral_pairs": 6
+  },
+  {
+   "length": 6,
+   "classes": 12,
+   "mirror_fixed": 4,
+   "in_chiral_pairs": 8
+  },
+  {
+   "length": 7,
+   "classes": 18,
+   "mirror_fixed": 0,
+   "in_chiral_pairs": 18
+  },
+  {
+   "length": 8,
+   "classes": 34,
+   "mirror_fixed": 8,
+   "in_chiral_pairs": 26
+  },
+  {
+   "length": 9,
+   "classes": 58,
+   "mirror_fixed": 0,
+   "in_chiral_pairs": 58
+  },
+  {
+   "length": 10,
+   "classes": 106,
+   "mirror_fixed": 16,
+   "in_chiral_pairs": 90
+  },
+  {
+   "length": 11,
+   "classes": 186,
+   "mirror_fixed": 0,
+   "in_chiral_pairs": 186
+  },
+  {
+   "length": 12,
+   "classes": 350,
+   "mirror_fixed": 32,
+   "in_chiral_pairs": 318
+  },
+  {
+   "length": 13,
+   "classes": 630,
+   "mirror_fixed": 0,
+   "in_chiral_pairs": 630
+  },
+  {
+   "length": 14,
+   "classes": 1180,
+   "mirror_fixed": 64,
+   "in_chiral_pairs": 1116
+  }
+ ],
+ "word_set_closed_under_mirror": true,
+ "mirror_is_involution": true,
+ "trace_is_mirror_even": true,
+ "sum_of_example_odd_observable_over_all_words_n3_to_14": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "shape_roots": [
+  "(0.5+0.866025403784j)",
+  "(0.5-0.866025403784j)"
+ ],
+ "roots_are_conjugate_pair": true,
+ "volume_from_upper_root": 2.0298832128626083,
+ "volume_from_lower_root": -2.0298832128626083,
+ "m004_volume_reference": 2.029883212819307,
+ "verdict_K5": "REFUTED: the hand is one input bit"
+}

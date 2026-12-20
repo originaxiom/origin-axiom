@@ -1,0 +1,44 @@
+{
+ "2": {
+  "dim": 5,
+  "fit_residual": 1.5710734600032811e-15,
+  "group_order": 24,
+  "commutant_dim": 2,
+  "piece_dims": [
+   2,
+   3
+  ],
+  "S_real": 0.0,
+  "TstarTinv": 0.0
+ },
+ "4": {
+  "dim": 9,
+  "fit_residual": 2.921070362499911e-15,
+  "group_order": 24,
+  "commutant_dim": 4,
+  "piece_dims": [
+   1,
+   2,
+   3,
+   3
+  ],
+  "S_real": 0.0,
+  "TstarTinv": 0.0
+ },
+ "6": {
+  "dim": 13,
+  "fit_residual": 4.011832991570024e-15,
+  "group_order": 24,
+  "commutant_dim": 8,
+  "piece_dims": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3
+  ],
+  "S_real": 2e-09,
+  "TstarTinv": 1.0049875629877215e-08
+ }
+}
