@@ -1,0 +1,3 @@
+THEOREM_1: FlatT3_gt2p8=1 3A3B_lt1p8=[1,1] 3C_maxedeg=[9,9] 3C_E5=3781 3C_2p0_2p6=[1,1]
+THEOREM_2: Z3_pin=0 S3A4_pin=[1,1] E_curv=[flat:344,1def:356,8def:362] r0_8def=27/14 Pdef_lt_Pblk=[1def:1,8def:1]
+THEOREM_3: A000001_1_8=[1, 1, 1, 2, 1, 2, 1, 5] H3_pos=10/13 DW_T3_pos=1/13:['C2^3'] C2^3_T3=(exp=1,init=1,mis=0,nf=0)

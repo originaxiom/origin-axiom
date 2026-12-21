@@ -1,0 +1,402 @@
+{
+  "braided_commutators": {
+    "A_4": 11,
+    "S_3": 3,
+    "Z_3": 0
+  },
+  "scenarios": {
+    "Abelian_Z3_Recombined": {
+      "E_curv": 344,
+      "P_def_over_P_bulk_4_8_16_32": [
+        0.9985,
+        0.9882,
+        0.9688,
+        0.9845
+      ],
+      "R_int_bulk64_4_8_16_32": [
+        16536,
+        11432706,
+        9608945941694,
+        13624080970408299479129354
+      ],
+      "R_int_defect_4_8_16_32": [
+        258,
+        176526,
+        145457862608,
+        209587250567033258755458
+      ],
+      "V": 1007,
+      "chi": 0,
+      "ds_bulk_16_32": 1.9851,
+      "ds_defect_16_32": 1.9386,
+      "max_deg": 7,
+      "min_deg": 3,
+      "pinned_defect_count": 0,
+      "relax_flips": 3536,
+      "rings": {
+        "bulk_gt3": {
+          "n_verts": 959,
+          "sum_deg_minus_6": -3,
+          "sum_sq_curv": 327
+        },
+        "r0": {
+          "n_verts": 3,
+          "sum_deg_minus_6": 1,
+          "sum_sq_curv": 1
+        },
+        "r1": {
+          "n_verts": 10,
+          "sum_deg_minus_6": -1,
+          "sum_sq_curv": 5
+        },
+        "r2": {
+          "n_verts": 16,
+          "sum_deg_minus_6": -3,
+          "sum_sq_curv": 3
+        },
+        "r3": {
+          "n_verts": 19,
+          "sum_deg_minus_6": 6,
+          "sum_sq_curv": 8
+        }
+      }
+    },
+    "Flat_Baseline": {
+      "E_curv": 344,
+      "P_def_over_P_bulk_4_8_16_32": [
+        0.9985,
+        0.9882,
+        0.9688,
+        0.9845
+      ],
+      "R_int_bulk64_4_8_16_32": [
+        16536,
+        11432706,
+        9608945941694,
+        13624080970408299479129354
+      ],
+      "R_int_defect_4_8_16_32": [
+        258,
+        176526,
+        145457862608,
+        209587250567033258755458
+      ],
+      "V": 1007,
+      "chi": 0,
+      "ds_bulk_16_32": 1.9851,
+      "ds_defect_16_32": 1.9386,
+      "max_deg": 7,
+      "min_deg": 3,
+      "pinned_defect_count": 0,
+      "relax_flips": 3536,
+      "rings": {
+        "bulk_gt3": {
+          "n_verts": 959,
+          "sum_deg_minus_6": -3,
+          "sum_sq_curv": 327
+        },
+        "r0": {
+          "n_verts": 3,
+          "sum_deg_minus_6": 1,
+          "sum_sq_curv": 1
+        },
+        "r1": {
+          "n_verts": 10,
+          "sum_deg_minus_6": -1,
+          "sum_sq_curv": 5
+        },
+        "r2": {
+          "n_verts": 16,
+          "sum_deg_minus_6": -3,
+          "sum_sq_curv": 3
+        },
+        "r3": {
+          "n_verts": 19,
+          "sum_deg_minus_6": 6,
+          "sum_sq_curv": 8
+        }
+      }
+    },
+    "Multi_A4_4defects": {
+      "E_curv": 350,
+      "P_def_over_P_bulk_4_8_16_32": [
+        1.0,
+        0.9901,
+        0.9365,
+        0.8984
+      ],
+      "R_int_bulk64_4_8_16_32": [
+        16512,
+        11367252,
+        9481833617898,
+        13342273129887986141421442
+      ],
+      "R_int_defect_4_8_16_32": [
+        1032,
+        703444,
+        554989162022,
+        749161008168938418835508
+      ],
+      "V": 1007,
+      "chi": 0,
+      "ds_bulk_16_32": 2.007,
+      "ds_defect_16_32": 2.1269,
+      "max_deg": 8,
+      "min_deg": 4,
+      "pinned_defect_count": 4,
+      "relax_flips": 3521,
+      "rings": {
+        "bulk_gt3": {
+          "n_verts": 930,
+          "sum_deg_minus_6": -6,
+          "sum_sq_curv": 312
+        },
+        "r0": {
+          "n_verts": 7,
+          "sum_deg_minus_6": 7,
+          "sum_sq_curv": 9
+        },
+        "r1": {
+          "n_verts": 15,
+          "sum_deg_minus_6": 3,
+          "sum_sq_curv": 7
+        },
+        "r2": {
+          "n_verts": 24,
+          "sum_deg_minus_6": -1,
+          "sum_sq_curv": 7
+        },
+        "r3": {
+          "n_verts": 31,
+          "sum_deg_minus_6": -3,
+          "sum_sq_curv": 15
+        }
+      }
+    },
+    "Multi_A4_8defects": {
+      "E_curv": 362,
+      "P_def_over_P_bulk_4_8_16_32": [
+        1.0,
+        0.9887,
+        0.9215,
+        0.8518
+      ],
+      "R_int_bulk64_4_8_16_32": [
+        16512,
+        11383906,
+        9569635467184,
+        13756592606640719087942162
+      ],
+      "R_int_defect_4_8_16_32": [
+        2064,
+        1406888,
+        1102312788850,
+        1464814182490425194888670
+      ],
+      "V": 1007,
+      "chi": 0,
+      "ds_bulk_16_32": 1.9454,
+      "ds_defect_16_32": 2.1722,
+      "max_deg": 9,
+      "min_deg": 4,
+      "pinned_defect_count": 8,
+      "relax_flips": 3532,
+      "rings": {
+        "bulk_gt3": {
+          "n_verts": 911,
+          "sum_deg_minus_6": -26,
+          "sum_sq_curv": 308
+        },
+        "r0": {
+          "n_verts": 14,
+          "sum_deg_minus_6": 15,
+          "sum_sq_curv": 27
+        },
+        "r1": {
+          "n_verts": 22,
+          "sum_deg_minus_6": 3,
+          "sum_sq_curv": 7
+        },
+        "r2": {
+          "n_verts": 28,
+          "sum_deg_minus_6": 1,
+          "sum_sq_curv": 7
+        },
+        "r3": {
+          "n_verts": 32,
+          "sum_deg_minus_6": 7,
+          "sum_sq_curv": 13
+        }
+      }
+    },
+    "NonAbelian_A4_Cheshire": {
+      "E_curv": 356,
+      "P_def_over_P_bulk_4_8_16_32": [
+        0.9998,
+        0.9874,
+        0.9301,
+        0.8734
+      ],
+      "R_int_bulk64_4_8_16_32": [
+        16516,
+        11403934,
+        9558967306844,
+        13523913183531543385772154
+      ],
+      "R_int_defect_4_8_16_32": [
+        258,
+        175950,
+        138917934312,
+        184558315506591437885526
+      ],
+      "V": 1007,
+      "chi": 0,
+      "ds_bulk_16_32": 1.9914,
+      "ds_defect_16_32": 2.1728,
+      "max_deg": 7,
+      "min_deg": 4,
+      "pinned_defect_count": 1,
+      "relax_flips": 3542,
+      "rings": {
+        "bulk_gt3": {
+          "n_verts": 951,
+          "sum_deg_minus_6": -5,
+          "sum_sq_curv": 341
+        },
+        "r0": {
+          "n_verts": 3,
+          "sum_deg_minus_6": 2,
+          "sum_sq_curv": 2
+        },
+        "r1": {
+          "n_verts": 11,
+          "sum_deg_minus_6": -2,
+          "sum_sq_curv": 2
+        },
+        "r2": {
+          "n_verts": 17,
+          "sum_deg_minus_6": 2,
+          "sum_sq_curv": 2
+        },
+        "r3": {
+          "n_verts": 25,
+          "sum_deg_minus_6": 3,
+          "sum_sq_curv": 9
+        }
+      }
+    },
+    "NonAbelian_S3_Cheshire": {
+      "E_curv": 356,
+      "P_def_over_P_bulk_4_8_16_32": [
+        0.9998,
+        0.9874,
+        0.9301,
+        0.8734
+      ],
+      "R_int_bulk64_4_8_16_32": [
+        16516,
+        11403934,
+        9558967306844,
+        13523913183531543385772154
+      ],
+      "R_int_defect_4_8_16_32": [
+        258,
+        175950,
+        138917934312,
+        184558315506591437885526
+      ],
+      "V": 1007,
+      "chi": 0,
+      "ds_bulk_16_32": 1.9914,
+      "ds_defect_16_32": 2.1728,
+      "max_deg": 7,
+      "min_deg": 4,
+      "pinned_defect_count": 1,
+      "relax_flips": 3542,
+      "rings": {
+        "bulk_gt3": {
+          "n_verts": 951,
+          "sum_deg_minus_6": -5,
+          "sum_sq_curv": 341
+        },
+        "r0": {
+          "n_verts": 3,
+          "sum_deg_minus_6": 2,
+          "sum_sq_curv": 2
+        },
+        "r1": {
+          "n_verts": 11,
+          "sum_deg_minus_6": -2,
+          "sum_sq_curv": 2
+        },
+        "r2": {
+          "n_verts": 17,
+          "sum_deg_minus_6": 2,
+          "sum_sq_curv": 2
+        },
+        "r3": {
+          "n_verts": 25,
+          "sum_deg_minus_6": 3,
+          "sum_sq_curv": 9
+        }
+      }
+    },
+    "Static_Z3_Pinned_Control": {
+      "E_curv": 356,
+      "P_def_over_P_bulk_4_8_16_32": [
+        0.9998,
+        0.9874,
+        0.9301,
+        0.8734
+      ],
+      "R_int_bulk64_4_8_16_32": [
+        16516,
+        11403934,
+        9558967306844,
+        13523913183531543385772154
+      ],
+      "R_int_defect_4_8_16_32": [
+        258,
+        175950,
+        138917934312,
+        184558315506591437885526
+      ],
+      "V": 1007,
+      "chi": 0,
+      "ds_bulk_16_32": 1.9914,
+      "ds_defect_16_32": 2.1728,
+      "max_deg": 7,
+      "min_deg": 4,
+      "pinned_defect_count": 1,
+      "relax_flips": 3542,
+      "rings": {
+        "bulk_gt3": {
+          "n_verts": 951,
+          "sum_deg_minus_6": -5,
+          "sum_sq_curv": 341
+        },
+        "r0": {
+          "n_verts": 3,
+          "sum_deg_minus_6": 2,
+          "sum_sq_curv": 2
+        },
+        "r1": {
+          "n_verts": 11,
+          "sum_deg_minus_6": -2,
+          "sum_sq_curv": 2
+        },
+        "r2": {
+          "n_verts": 17,
+          "sum_deg_minus_6": 2,
+          "sum_sq_curv": 2
+        },
+        "r3": {
+          "n_verts": 25,
+          "sum_deg_minus_6": 3,
+          "sum_sq_curv": 9
+        }
+      }
+    }
+  },
+  "total_elapsed_ms": 110453
+}

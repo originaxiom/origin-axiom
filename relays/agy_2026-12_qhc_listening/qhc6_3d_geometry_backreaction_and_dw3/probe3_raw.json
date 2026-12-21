@@ -1,0 +1,293 @@
+{
+  "part_3a_h3_dw3_13_groups": {
+    "C2^3": {
+      "canonical_dw3_active_bundles": 168,
+      "commuting_triples": 512,
+      "dim_B3_F2": 39,
+      "dim_DW_T3_F2": 1,
+      "dim_H3_F2": 10,
+      "dim_Z3_F2": 49,
+      "flat_T3_bundles": 512,
+      "order": 8
+    },
+    "C4xC2": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 512,
+      "dim_B3_F2": 41,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 4,
+      "dim_Z3_F2": 45,
+      "flat_T3_bundles": 512,
+      "order": 8
+    },
+    "D_4": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 176,
+      "dim_B3_F2": 41,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 4,
+      "dim_Z3_F2": 45,
+      "flat_T3_bundles": 92,
+      "order": 8
+    },
+    "Q_8": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 176,
+      "dim_B3_F2": 42,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 1,
+      "dim_Z3_F2": 43,
+      "flat_T3_bundles": 92,
+      "order": 8
+    },
+    "S_3": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 48,
+      "dim_B3_F2": 20,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 1,
+      "dim_Z3_F2": 21,
+      "flat_T3_bundles": 21,
+      "order": 6
+    },
+    "V_4": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 64,
+      "dim_B3_F2": 5,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 4,
+      "dim_Z3_F2": 9,
+      "flat_T3_bundles": 64,
+      "order": 4
+    },
+    "Z_2": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 8,
+      "dim_B3_F2": 0,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 1,
+      "dim_Z3_F2": 1,
+      "flat_T3_bundles": 8,
+      "order": 2
+    },
+    "Z_3": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 27,
+      "dim_B3_F2": 2,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 0,
+      "dim_Z3_F2": 2,
+      "flat_T3_bundles": 27,
+      "order": 3
+    },
+    "Z_4": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 64,
+      "dim_B3_F2": 6,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 1,
+      "dim_Z3_F2": 7,
+      "flat_T3_bundles": 64,
+      "order": 4
+    },
+    "Z_5": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 125,
+      "dim_B3_F2": 12,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 0,
+      "dim_Z3_F2": 12,
+      "flat_T3_bundles": 125,
+      "order": 5
+    },
+    "Z_6": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 216,
+      "dim_B3_F2": 20,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 1,
+      "dim_Z3_F2": 21,
+      "flat_T3_bundles": 216,
+      "order": 6
+    },
+    "Z_7": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 343,
+      "dim_B3_F2": 30,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 0,
+      "dim_Z3_F2": 30,
+      "flat_T3_bundles": 343,
+      "order": 7
+    },
+    "Z_8": {
+      "canonical_dw3_active_bundles": 0,
+      "commuting_triples": 512,
+      "dim_B3_F2": 42,
+      "dim_DW_T3_F2": 0,
+      "dim_H3_F2": 1,
+      "dim_Z3_F2": 43,
+      "flat_T3_bundles": 512,
+      "order": 8
+    }
+  },
+  "part_3b_3d_pachner_invariance": {
+    "C2^3": {
+      "S3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 155,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      },
+      "T3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 1,
+        "final_T": 312,
+        "init_sum": 1,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      }
+    },
+    "D_4": {
+      "S3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 155,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      },
+      "T3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 312,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      }
+    },
+    "Q_8": {
+      "S3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 155,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      },
+      "T3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 312,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      }
+    },
+    "S_3": {
+      "S3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 155,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      },
+      "T3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 312,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      }
+    },
+    "V_4": {
+      "S3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 155,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      },
+      "T3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 312,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      }
+    },
+    "Z_2": {
+      "S3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 155,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      },
+      "T3": {
+        "dw3_mismatches": 0,
+        "expected_dw3": 0,
+        "final_T": 312,
+        "init_sum": 0,
+        "moves_14_23_32": [
+          50,
+          50,
+          50
+        ],
+        "nonflat_checked_sum": 0
+      }
+    }
+  },
+  "total_elapsed_ms": 575
+}
