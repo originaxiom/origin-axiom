@@ -1,0 +1,620 @@
+{
+  "theorem1": {
+    "regimes": [
+      {
+        "E": 1512,
+        "E_Regge10": 148392,
+        "E_curv_d5": 1512,
+        "F": 2592,
+        "R_int_4_8_16_32": [
+          43008,
+          79417344,
+          520180018446336,
+          51094418029245724976822648832
+        ],
+        "T": 1296,
+        "V": 216,
+        "bad_faces": 0,
+        "chi": 0,
+        "ds_16_32_gt_2p4": 1,
+        "ds_16_32_gt_2p7": 1,
+        "ds_16_32_gt_2p8": 1,
+        "m23": 0,
+        "m32": 0,
+        "m44": 0,
+        "max_edge_deg": 6,
+        "min_edge_deg": 4,
+        "name": "Flat_T3_Control"
+      },
+      {
+        "E": 3224,
+        "E_Regge10": 411544,
+        "E_curv_d5": 4122,
+        "F": 5438,
+        "R_int_4_8_16_32": [
+          43318,
+          81485562,
+          593680457563942,
+          75606823270613572558274103376
+        ],
+        "T": 2719,
+        "V": 505,
+        "bad_faces": 0,
+        "chi": 0,
+        "ds_16_32_gt_2p4": 0,
+        "ds_16_32_gt_2p7": 0,
+        "ds_16_32_gt_2p8": 0,
+        "m23": 1899,
+        "m32": 685,
+        "m44": 0,
+        "max_edge_deg": 9,
+        "min_edge_deg": 3,
+        "name": "3C_d5_no44_S3"
+      },
+      {
+        "E": 3121,
+        "E_Regge10": 251801,
+        "E_curv_d5": 2505,
+        "F": 5232,
+        "R_int_4_8_16_32": [
+          43076,
+          79240148,
+          551617701572612,
+          65985999373282676651539017454
+        ],
+        "T": 2616,
+        "V": 505,
+        "bad_faces": 0,
+        "chi": 0,
+        "ds_16_32_gt_2p4": 1,
+        "ds_16_32_gt_2p7": 0,
+        "ds_16_32_gt_2p8": 0,
+        "m23": 1470,
+        "m32": 359,
+        "m44": 763,
+        "max_edge_deg": 8,
+        "min_edge_deg": 3,
+        "name": "3D_d5_plus44_S3"
+      },
+      {
+        "E": 3121,
+        "E_Regge10": 251801,
+        "E_curv_d5": 2505,
+        "F": 5232,
+        "R_int_4_8_16_32": [
+          43076,
+          79240148,
+          551617701572612,
+          65985999373282676651539017454
+        ],
+        "T": 2616,
+        "V": 505,
+        "bad_faces": 0,
+        "chi": 0,
+        "ds_16_32_gt_2p4": 1,
+        "ds_16_32_gt_2p7": 0,
+        "ds_16_32_gt_2p8": 0,
+        "m23": 1470,
+        "m32": 359,
+        "m44": 763,
+        "max_edge_deg": 8,
+        "min_edge_deg": 3,
+        "name": "3D_Regge51_plus44_S3"
+      },
+      {
+        "E": 3397,
+        "E_Regge10": 302997,
+        "E_curv_d5": 3043,
+        "F": 5740,
+        "R_int_4_8_16_32": [
+          43294,
+          80556424,
+          564391067711400,
+          66253926462067259112124688782
+        ],
+        "T": 2870,
+        "V": 527,
+        "bad_faces": 0,
+        "chi": 0,
+        "ds_16_32_gt_2p4": 1,
+        "ds_16_32_gt_2p7": 0,
+        "ds_16_32_gt_2p8": 0,
+        "m23": 1580,
+        "m32": 372,
+        "m44": 725,
+        "max_edge_deg": 8,
+        "min_edge_deg": 3,
+        "name": "3D_Regge51_plus44_T3"
+      }
+    ],
+    "summary": {
+      "all_chi_zero": 1,
+      "all_grown_stay_below_2p7_frustration_ceiling": 1,
+      "flat_t3_gt_2p8": 1,
+      "plus44_lifts_ds_above_2p4": 1,
+      "plus44_reduces_E5_and_hub": 1,
+      "regge51_identically_matches_d5": 1
+    }
+  },
+  "theorem2": {
+    "part2a_collision_census": {
+      "A_4": {
+        "distinct_nonzero_wake_charges": 3,
+        "nontrivial_pairs": 121,
+        "nonzero_commutator_wakes": 96
+      },
+      "S_3": {
+        "distinct_nonzero_wake_charges": 2,
+        "nontrivial_pairs": 25,
+        "nonzero_commutator_wakes": 18
+      },
+      "Z_3": {
+        "distinct_nonzero_wake_charges": 0,
+        "nontrivial_pairs": 4,
+        "nonzero_commutator_wakes": 0
+      }
+    },
+    "part2a_no_signaling": {
+      "A_4": {
+        "F": 1024,
+        "V": 544,
+        "cone_vertices": 91,
+        "inside_nonflat_triangles": 2,
+        "outside_holonomy_changes": 0
+      },
+      "S_3": {
+        "F": 1024,
+        "V": 544,
+        "cone_vertices": 91,
+        "inside_nonflat_triangles": 2,
+        "outside_holonomy_changes": 0
+      },
+      "Z_3": {
+        "F": 1024,
+        "V": 544,
+        "cone_vertices": 91,
+        "inside_nonflat_triangles": 2,
+        "outside_holonomy_changes": 0
+      }
+    },
+    "part2b_scenarios": [
+      {
+        "E_curv_interior": 50,
+        "cone_interior_verts": 216,
+        "cone_sq_sum": 14,
+        "inside_cone_deg_diffs_vs_flat": 0,
+        "max_deg": 7,
+        "name": "Flat_Foliated",
+        "outside_cone_deg_diffs_vs_flat": 0,
+        "outside_interior_verts": 428,
+        "outside_sq_sum": 36,
+        "pinned_from_t": -1,
+        "total_flips": 27
+      },
+      {
+        "E_curv_interior": 50,
+        "cone_interior_verts": 216,
+        "cone_sq_sum": 14,
+        "inside_cone_deg_diffs_vs_flat": 0,
+        "max_deg": 7,
+        "name": "Abelian_Z3_Collision",
+        "outside_cone_deg_diffs_vs_flat": 0,
+        "outside_interior_verts": 428,
+        "outside_sq_sum": 36,
+        "pinned_from_t": -1,
+        "total_flips": 27
+      },
+      {
+        "E_curv_interior": 54,
+        "cone_interior_verts": 216,
+        "cone_sq_sum": 18,
+        "inside_cone_deg_diffs_vs_flat": 4,
+        "max_deg": 8,
+        "name": "NonAbelian_S3_Collision",
+        "outside_cone_deg_diffs_vs_flat": 0,
+        "outside_interior_verts": 428,
+        "outside_sq_sum": 36,
+        "pinned_from_t": 6,
+        "total_flips": 26
+      },
+      {
+        "E_curv_interior": 54,
+        "cone_interior_verts": 216,
+        "cone_sq_sum": 18,
+        "inside_cone_deg_diffs_vs_flat": 4,
+        "max_deg": 8,
+        "name": "NonAbelian_A4_Collision",
+        "outside_cone_deg_diffs_vs_flat": 0,
+        "outside_interior_verts": 428,
+        "outside_sq_sum": 36,
+        "pinned_from_t": 6,
+        "total_flips": 26
+      },
+      {
+        "E_curv_interior": 54,
+        "cone_interior_verts": 216,
+        "cone_sq_sum": 18,
+        "inside_cone_deg_diffs_vs_flat": 4,
+        "max_deg": 8,
+        "name": "Static_Z3_Worldline_Control",
+        "outside_cone_deg_diffs_vs_flat": 0,
+        "outside_interior_verts": 428,
+        "outside_sq_sum": 36,
+        "pinned_from_t": 6,
+        "total_flips": 26
+      }
+    ],
+    "summary": {
+      "abelian_matches_flat": 1,
+      "abelian_z3_zero_wakes": 1,
+      "nonabelian_matches_static_pin_and_raises_cone_curv": 1,
+      "nonabelian_s3_a4_nonzero_wakes": 1,
+      "zero_outside_cone_deg_diffs_all": 1,
+      "zero_outside_holonomy_changes_all": 1
+    }
+  },
+  "theorem3": {
+    "census_14_groups": [
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 1,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 1,
+        "dim_H3_F3": 0,
+        "group": "Z_2",
+        "order": 2,
+        "order2_elems": 1,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 1,
+        "dim_DW_RP3_F2": 0,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 0,
+        "dim_H3_F3": 1,
+        "group": "Z_3",
+        "order": 3,
+        "order2_elems": 0,
+        "order3_elems": 2
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 0,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 1,
+        "dim_H3_F3": 0,
+        "group": "Z_4",
+        "order": 4,
+        "order2_elems": 1,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 3,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 4,
+        "dim_H3_F3": 0,
+        "group": "V_4",
+        "order": 4,
+        "order2_elems": 3,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 0,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 0,
+        "dim_H3_F3": 0,
+        "group": "Z_5",
+        "order": 5,
+        "order2_elems": 0,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 1,
+        "dim_DW_RP3_F2": 1,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 1,
+        "dim_H3_F3": 1,
+        "group": "Z_6",
+        "order": 6,
+        "order2_elems": 1,
+        "order3_elems": 2
+      },
+      {
+        "dim_DW_L31_F3": 1,
+        "dim_DW_RP3_F2": 1,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 1,
+        "dim_H3_F3": 1,
+        "group": "S_3",
+        "order": 6,
+        "order2_elems": 3,
+        "order3_elems": 2
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 0,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 0,
+        "dim_H3_F3": 0,
+        "group": "Z_7",
+        "order": 7,
+        "order2_elems": 0,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 0,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 1,
+        "dim_H3_F3": 0,
+        "group": "Z_8",
+        "order": 8,
+        "order2_elems": 1,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 2,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 4,
+        "dim_H3_F3": 0,
+        "group": "C4xC2",
+        "order": 8,
+        "order2_elems": 3,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 7,
+        "dim_DW_T3_F2": 1,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 10,
+        "dim_H3_F3": 0,
+        "group": "C2^3",
+        "order": 8,
+        "order2_elems": 7,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 2,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 4,
+        "dim_H3_F3": 0,
+        "group": "D_4",
+        "order": 8,
+        "order2_elems": 5,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 0,
+        "dim_DW_RP3_F2": 0,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 1,
+        "dim_H3_F3": 0,
+        "group": "Q_8",
+        "order": 8,
+        "order2_elems": 1,
+        "order3_elems": 0
+      },
+      {
+        "dim_DW_L31_F3": 1,
+        "dim_DW_RP3_F2": 1,
+        "dim_DW_T3_F2": 0,
+        "dim_DW_T3_F3": 0,
+        "dim_H3_F2": 2,
+        "dim_H3_F3": 1,
+        "group": "A_4",
+        "order": 12,
+        "order2_elems": 3,
+        "order3_elems": 8
+      }
+    ],
+    "l31_pachner_F3": [
+      {
+        "dw_mismatches": 0,
+        "final_T": 438,
+        "final_V": 106,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "Z_3",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 3
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 438,
+        "final_V": 106,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "Z_6",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 3
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 438,
+        "final_V": 106,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "S_3",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 3
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 438,
+        "final_V": 106,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "A_4",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 3
+      }
+    ],
+    "rp3_pachner_F2": [
+      {
+        "dw_mismatches": 0,
+        "final_T": 342,
+        "final_V": 90,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "Z_2",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 2
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 342,
+        "final_V": 90,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "V_4",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 2
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 342,
+        "final_V": 90,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "S_3",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 2
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 342,
+        "final_V": 90,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "D_4",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 2
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 342,
+        "final_V": 90,
+        "final_dw_nonzero": 0,
+        "final_nonflat": 0,
+        "group": "Q_8",
+        "init_dw_nonzero": 0,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 2
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 342,
+        "final_V": 90,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "C2^3",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 2
+      },
+      {
+        "dw_mismatches": 0,
+        "final_T": 342,
+        "final_V": 90,
+        "final_dw_nonzero": 1,
+        "final_nonflat": 0,
+        "group": "A_4",
+        "init_dw_nonzero": 1,
+        "init_nonflat": 0,
+        "m14": 50,
+        "m23": 50,
+        "m32": 50,
+        "p": 2
+      }
+    ],
+    "summary": {
+      "both_rp3_and_l31_active_groups": [
+        "Z_6",
+        "S_3",
+        "A_4"
+      ],
+      "f2_h3_pos_but_rp3_zero_groups": [
+        "Z_4",
+        "Z_8",
+        "Q_8"
+      ],
+      "f2_rp3_active_groups": [
+        "Z_2",
+        "V_4",
+        "Z_6",
+        "S_3",
+        "C4xC2",
+        "C2^3",
+        "D_4",
+        "A_4"
+      ],
+      "f2_t3_active_groups": [
+        "C2^3"
+      ],
+      "f3_l31_active_groups": [
+        "Z_3",
+        "Z_6",
+        "S_3",
+        "A_4"
+      ],
+      "f3_t3_active_groups": [],
+      "pachner_zero_mismatches_all": 1,
+      "pachner_zero_nonflat_all": 1
+    }
+  }
+}

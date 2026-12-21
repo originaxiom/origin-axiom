@@ -1,0 +1,3 @@
+DECISIVE_T1: all_chi_zero=1 flat_gt_2p8=1 plus44_reduces=1 plus44_gt_2p4=1 regge_eq_d5=1 frustration_lt_2p7=1
+DECISIVE_T2: zero_out_hol=1 z3_zero_wakes=1 na_wakes=1 zero_out_deg=1 ab_eq_flat=1 na_eq_pin=1
+DECISIVE_T3: f2_t3=['C2^3'] f3_t3=[] rp3_zero_with_h3=['Z_4', 'Z_8', 'Q_8'] both_lens=['Z_6', 'S_3', 'A_4'] nf0=1 mis0=1
