@@ -1,0 +1,43 @@
+{
+  "S1_invertible_chiral": {
+    "aperiodic_at_T260": 0,
+    "max_period_observed": 13,
+    "period_histogram": {
+      "1": 476,
+      "10": 8,
+      "12": 8,
+      "13": 8,
+      "2": 516,
+      "3": 116,
+      "4": 80,
+      "5": 28,
+      "6": 176,
+      "7": 40,
+      "8": 8,
+      "9": 72
+    },
+    "steps_T": 260,
+    "strict_tail_len": 100,
+    "total_loops": 1536,
+    "unique_prefixes_evaluated": 41696
+  },
+  "S2_mixed_cancelling": {
+    "aperiodic_at_T260": 0,
+    "max_period_observed": 12,
+    "period_histogram": {
+      "1": 900,
+      "12": 4,
+      "2": 340,
+      "3": 144,
+      "4": 32,
+      "5": 8,
+      "6": 68,
+      "8": 4,
+      "9": 36
+    },
+    "steps_T": 260,
+    "strict_tail_len": 100,
+    "total_loops": 1536,
+    "unique_prefixes_evaluated": 23948
+  }
+}

@@ -1,0 +1,680 @@
+{
+  "theorem_1_symmetry_spontaneity_rivals": {
+    "oeis_A290887": [
+      2,
+      5,
+      23
+    ],
+    "strict_rev_2l_ab_sym_96": {
+      "rev_equivariant_verified": 96,
+      "sync_nonzero_chi4": 0,
+      "total": 96,
+      "trapped_count": 1,
+      "trapped_rules": [
+        {
+          "basin_size": 1,
+          "chi4_abs": 1,
+          "mirror_twin_frozen": 1,
+          "rule": [
+            "b",
+            "a",
+            "a",
+            "a"
+          ],
+          "seed": "aabbabbaa",
+          "w_neg": "aabbabbab",
+          "w_pos": "babbabbaa"
+        }
+      ]
+    },
+    "strict_rev_2l_ca_64": {
+      "rev_equivariant_verified": 64,
+      "sync_nonzero_chi4": 0,
+      "total": 64,
+      "trapped_count": 2,
+      "trapped_rules": [
+        {
+          "basin_size": 1,
+          "chi4_abs": 1,
+          "mirror_twin_frozen": 1,
+          "rule": [
+            "b",
+            "a",
+            "b",
+            "a",
+            "a",
+            "b"
+          ],
+          "seed": "aabbabbaa",
+          "w_neg": "aabbabbab",
+          "w_pos": "babbabbaa"
+        },
+        {
+          "basin_size": 1,
+          "chi4_abs": 1,
+          "mirror_twin_frozen": 1,
+          "rule": [
+            "b",
+            "a",
+            "b",
+            "b",
+            "a",
+            "b"
+          ],
+          "seed": "aabbabbaa",
+          "w_neg": "aabbabbab",
+          "w_pos": "babbabbaa"
+        }
+      ]
+    },
+    "t4_exch_trev_exclusion": {
+      "t4_exch_trev": 0,
+      "t4_group_order": 12,
+      "t4_kei_violations": 12,
+      "t4_mirror_sym": 0,
+      "t4_ybe_ok": 1
+    },
+    "v2_n4_exch_trev_rivals": {
+      "iso_summary": {
+        "exch_trev": 183,
+        "exch_trev_non_ab": 12,
+        "exch_trev_non_ab_non_inv": 12,
+        "involutive": 15,
+        "mirror_sym": 15,
+        "mirror_sym_non_ab": 0,
+        "non_ab_group_orders": {
+          "6": 8,
+          "8": 4
+        },
+        "non_abelian": 12,
+        "non_involutive": 168,
+        "total": 183
+      },
+      "labeled_count": 1272,
+      "non_ab_pairs_disagree_16_of_16": 29,
+      "non_ab_pairs_total": 66
+    },
+    "ybe_n2": {
+      "exch_trev": 4,
+      "exch_trev_non_ab": 0,
+      "exch_trev_non_ab_non_inv": 0,
+      "involutive": 2,
+      "mirror_sym": 2,
+      "mirror_sym_non_ab": 0,
+      "non_ab_group_orders": {},
+      "non_abelian": 0,
+      "non_involutive": 2,
+      "total": 4
+    },
+    "ybe_n3": {
+      "exch_trev": 20,
+      "exch_trev_non_ab": 4,
+      "exch_trev_non_ab_non_inv": 4,
+      "involutive": 5,
+      "mirror_sym": 5,
+      "mirror_sym_non_ab": 0,
+      "non_ab_group_orders": {
+        "6": 4
+      },
+      "non_abelian": 6,
+      "non_involutive": 21,
+      "total": 26
+    },
+    "ybe_n4_involutive": {
+      "exch_trev": 15,
+      "exch_trev_non_ab": 0,
+      "exch_trev_non_ab_non_inv": 0,
+      "involutive": 23,
+      "mirror_sym": 15,
+      "mirror_sym_non_ab": 0,
+      "non_ab_group_orders": {},
+      "non_abelian": 2,
+      "non_involutive": 0,
+      "total": 23
+    }
+  },
+  "theorem_2_multiway_braids_cocycle": {
+    "Cyc_3": {
+      "2": {
+        "dag_h": 1,
+        "diam": 1,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 6,
+        "sinks": 9,
+        "wcc": 6,
+        "ybe_ok": 1
+      },
+      "3": {
+        "dag_h": 1,
+        "diam": 3,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 10,
+        "sinks": 27,
+        "wcc": 10,
+        "ybe_ok": 1
+      },
+      "4": {
+        "dag_h": 1,
+        "diam": 5,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 15,
+        "sinks": 81,
+        "wcc": 15,
+        "ybe_ok": 1
+      },
+      "5": {
+        "dag_h": 1,
+        "diam": 8,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 21,
+        "sinks": 243,
+        "wcc": 21,
+        "ybe_ok": 1
+      }
+    },
+    "M_3_star_L": {
+      "2": {
+        "dag_h": 3,
+        "diam": 0,
+        "glob_exc": -1,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 0,
+        "scc": 9,
+        "sinks": 3,
+        "wcc": 3,
+        "ybe_ok": 1
+      },
+      "3": {
+        "dag_h": 8,
+        "diam": 0,
+        "glob_exc": -1,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 0,
+        "scc": 27,
+        "sinks": 3,
+        "wcc": 3,
+        "ybe_ok": 1
+      },
+      "4": {
+        "dag_h": 16,
+        "diam": 0,
+        "glob_exc": -1,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 0,
+        "scc": 81,
+        "sinks": 3,
+        "wcc": 3,
+        "ybe_ok": 1
+      },
+      "5": {
+        "dag_h": 28,
+        "diam": 0,
+        "glob_exc": -1,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 0,
+        "scc": 243,
+        "sinks": 3,
+        "wcc": 3,
+        "ybe_ok": 1
+      }
+    },
+    "M_3_star_R": {
+      "2": {
+        "dag_h": 1,
+        "diam": 3,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 5,
+        "sinks": 9,
+        "wcc": 5,
+        "ybe_ok": 1
+      },
+      "3": {
+        "dag_h": 1,
+        "diam": 6,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 7,
+        "sinks": 27,
+        "wcc": 7,
+        "ybe_ok": 1
+      },
+      "4": {
+        "dag_h": 1,
+        "diam": 9,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 9,
+        "sinks": 81,
+        "wcc": 9,
+        "ybe_ok": 1
+      },
+      "5": {
+        "dag_h": 1,
+        "diam": 12,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 11,
+        "sinks": 243,
+        "wcc": 11,
+        "ybe_ok": 1
+      }
+    },
+    "R_3": {
+      "2": {
+        "dag_h": 1,
+        "diam": 2,
+        "glob_exc": 0,
+        "ind1": 1,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 5,
+        "sinks": 9,
+        "wcc": 5,
+        "ybe_ok": 1
+      },
+      "3": {
+        "dag_h": 1,
+        "diam": 4,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 6,
+        "sinks": 27,
+        "wcc": 6,
+        "ybe_ok": 1
+      },
+      "4": {
+        "dag_h": 1,
+        "diam": 8,
+        "glob_exc": 0,
+        "ind1": 3,
+        "ind2": 1,
+        "pair_bij": 1,
+        "scc": 6,
+        "sinks": 81,
+        "wcc": 6,
+        "ybe_ok": 1
+      },
+      "5": {
+        "dag_h": 1,
+        "diam": 10,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 6,
+        "sinks": 243,
+        "wcc": 6,
+        "ybe_ok": 1
+      }
+    },
+    "T_4": {
+      "2": {
+        "dag_h": 1,
+        "diam": 2,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 8,
+        "sinks": 16,
+        "wcc": 8,
+        "ybe_ok": 1
+      },
+      "3": {
+        "dag_h": 1,
+        "diam": 4,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 11,
+        "sinks": 64,
+        "wcc": 11,
+        "ybe_ok": 1
+      },
+      "4": {
+        "dag_h": 1,
+        "diam": 8,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 12,
+        "sinks": 256,
+        "wcc": 12,
+        "ybe_ok": 1
+      }
+    },
+    "T_4_coc": {
+      "2": {
+        "base_total": 16,
+        "coc_flips": 12,
+        "dag_h": 1,
+        "diam": 5,
+        "disjoint_orbits": 4,
+        "glob_exc": 0,
+        "ind1": 4,
+        "ind2": 4,
+        "merged_orbits": 4,
+        "pair_bij": 1,
+        "scc": 12,
+        "sinks": 32,
+        "wcc": 12,
+        "ybe_ok": 1
+      },
+      "3": {
+        "base_total": 64,
+        "coc_flips": 60,
+        "dag_h": 1,
+        "diam": 7,
+        "disjoint_orbits": 4,
+        "glob_exc": 0,
+        "ind1": 4,
+        "ind2": 4,
+        "merged_orbits": 7,
+        "pair_bij": 1,
+        "scc": 15,
+        "sinks": 128,
+        "wcc": 15,
+        "ybe_ok": 1
+      },
+      "4": {
+        "base_total": 256,
+        "coc_flips": 252,
+        "dag_h": 1,
+        "diam": 10,
+        "disjoint_orbits": 4,
+        "glob_exc": 0,
+        "ind1": 4,
+        "ind2": 4,
+        "merged_orbits": 8,
+        "pair_bij": 1,
+        "scc": 16,
+        "sinks": 512,
+        "wcc": 16,
+        "ybe_ok": 1
+      }
+    },
+    "Triv_3": {
+      "2": {
+        "dag_h": 1,
+        "diam": 1,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 6,
+        "sinks": 9,
+        "wcc": 6,
+        "ybe_ok": 1
+      },
+      "3": {
+        "dag_h": 1,
+        "diam": 3,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 10,
+        "sinks": 27,
+        "wcc": 10,
+        "ybe_ok": 1
+      },
+      "4": {
+        "dag_h": 1,
+        "diam": 5,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 15,
+        "sinks": 81,
+        "wcc": 15,
+        "ybe_ok": 1
+      },
+      "5": {
+        "dag_h": 1,
+        "diam": 8,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 21,
+        "sinks": 243,
+        "wcc": 21,
+        "ybe_ok": 1
+      }
+    },
+    "Triv_4": {
+      "2": {
+        "dag_h": 1,
+        "diam": 1,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 10,
+        "sinks": 16,
+        "wcc": 10,
+        "ybe_ok": 1
+      },
+      "3": {
+        "dag_h": 1,
+        "diam": 3,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 20,
+        "sinks": 64,
+        "wcc": 20,
+        "ybe_ok": 1
+      },
+      "4": {
+        "dag_h": 1,
+        "diam": 6,
+        "glob_exc": 0,
+        "ind1": 0,
+        "ind2": 0,
+        "pair_bij": 1,
+        "scc": 35,
+        "sinks": 256,
+        "wcc": 35,
+        "ybe_ok": 1
+      }
+    },
+    "t4_cocycle": {
+      "dim_H2_Q_F2": 1,
+      "dim_Z2_Q_F2": 4,
+      "theta": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "theorem_3_loops_pachner_lafont": {
+    "lafont_4agent_2active": {
+      "exact_1step_diamond_pass": 7897,
+      "nets_tested": 7897,
+      "pair_combos": 36,
+      "plump_failures": 0
+    },
+    "loop_creating_60": {
+      "counts": {
+        "R1_PLUMP_COLLAPSE": 44,
+        "R2_PLUMP_1EDGE": 12,
+        "R2_PLUMP_2LANDMARK": 4
+      },
+      "overlaps_per_motif": {
+        "M_fork": 16,
+        "M_join": 16,
+        "M_path": 16
+      },
+      "two_landmark_witnesses": [
+        [
+          "M_fork",
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "DIVERGENT",
+          1,
+          1
+        ],
+        [
+          "M_fork",
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "DIVERGENT",
+          1,
+          1
+        ],
+        [
+          "M_join",
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "DIVERGENT",
+          1,
+          1
+        ],
+        [
+          "M_join",
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "DIVERGENT",
+          1,
+          1
+        ]
+      ]
+    },
+    "pachner_2d": {
+      "S2": {
+        "adjacent_flippable_pairs_total": 92,
+        "all_steps_manifold_chi_gb_ok": 1,
+        "final_V_E_F": [
+          24,
+          66,
+          44
+        ],
+        "final_chi": 2,
+        "final_gauss_bonnet": 12,
+        "init_chi": 2,
+        "pentagons_closed_2vs3": 79,
+        "pentagons_shattered": 0,
+        "pentagons_tested": 79,
+        "simplicial_chord_blocked_pairs": 13
+      },
+      "T2": {
+        "adjacent_flippable_pairs_total": 61,
+        "all_steps_manifold_chi_gb_ok": 1,
+        "final_V_E_F": [
+          27,
+          81,
+          54
+        ],
+        "final_chi": 0,
+        "final_gauss_bonnet": 0,
+        "init_chi": 0,
+        "pentagons_closed_2vs3": 57,
+        "pentagons_shattered": 0,
+        "pentagons_tested": 57,
+        "simplicial_chord_blocked_pairs": 4
+      }
+    }
+  }
+}

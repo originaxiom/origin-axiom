@@ -1,0 +1,1008 @@
+{
+  "elapsed_ms": {
+    "3a": 3401,
+    "3b": 184,
+    "3c": 9456,
+    "total": 13042
+  },
+  "part_3a_loop_creating_60": {
+    "by_motif": {
+      "M_fork": {
+        "R1_PLUMP_COLLAPSE": 12,
+        "R2_CHAOS_PLUMP_1EDGE": 6,
+        "R2_CHAOS_PLUMP_2LANDMARK": 2
+      },
+      "M_join": {
+        "R1_PLUMP_COLLAPSE": 12,
+        "R2_CHAOS_PLUMP_1EDGE": 6,
+        "R2_CHAOS_PLUMP_2LANDMARK": 2
+      },
+      "M_path": {
+        "R1_PLUMP_COLLAPSE": 20
+      }
+    },
+    "counts": {
+      "R1_PLUMP_COLLAPSE": 44,
+      "R2_CHAOS_PLUMP_1EDGE": 12,
+      "R2_CHAOS_PLUMP_2LANDMARK": 4
+    },
+    "overlaps_per_motif": {
+      "M_fork": 16,
+      "M_join": 16,
+      "M_path": 16
+    },
+    "r1_all_c20_betti1_hist": {
+      "0": 3,
+      "1": 29,
+      "18": 1,
+      "19": 1,
+      "2": 8,
+      "80": 1,
+      "91": 1
+    },
+    "r1_all_p20_betti1_hist": {
+      "0": 32,
+      "1": 8,
+      "18": 1,
+      "19": 1,
+      "90": 2
+    },
+    "r1_p20_active_count": 20,
+    "r1_sample_geometries": [
+      {
+        "bare_statuses": [
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN"
+        ],
+        "class": "R1_PLUMP_COLLAPSE",
+        "geometry": {
+          "C_20": {
+            "E_undir": 19,
+            "V": 20,
+            "betti_1": 0,
+            "components": 1,
+            "d_ball": {
+              "2": 4.322,
+              "3": 2.727,
+              "4": 2.161,
+              "5": 1.861
+            },
+            "dir_density_pct": 10.0,
+            "dir_edges": 38,
+            "events_executed": 90,
+            "forman_1d_mean": -16.0,
+            "forman_2d_mean": -16.0,
+            "mean_balls": {
+              "1": 2.9,
+              "2": 20.0,
+              "3": 20.0,
+              "4": 20.0,
+              "5": 20.0
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.78,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 74,
+              "r_obs": 0.7124
+            }
+          },
+          "P_20": {
+            "E_undir": 19,
+            "V": 20,
+            "betti_1": 0,
+            "components": 1,
+            "d_ball": {
+              "2": 4.322,
+              "3": 2.727,
+              "4": 2.161,
+              "5": 1.861
+            },
+            "dir_density_pct": 9.74,
+            "dir_edges": 37,
+            "events_executed": 90,
+            "forman_1d_mean": -16.0,
+            "forman_2d_mean": -16.0,
+            "mean_balls": {
+              "1": 2.9,
+              "2": 20.0,
+              "3": 20.0,
+              "4": 20.0,
+              "5": 20.0
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.78,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 74,
+              "r_obs": 0.7124
+            }
+          }
+        },
+        "motif": "M_path",
+        "plump_fail": 0,
+        "plump_reloc": 0,
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "bare_statuses": [
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN"
+        ],
+        "class": "R1_PLUMP_COLLAPSE",
+        "geometry": {
+          "C_20": {
+            "E_undir": 21,
+            "V": 20,
+            "betti_1": 2,
+            "components": 1,
+            "d_ball": {
+              "2": 2.406,
+              "3": 1.834,
+              "4": 1.639,
+              "5": 1.539
+            },
+            "dir_density_pct": 6.05,
+            "dir_edges": 23,
+            "events_executed": 90,
+            "forman_1d_mean": -0.381,
+            "forman_2d_mean": 0.048,
+            "mean_balls": {
+              "1": 3.1,
+              "2": 5.3,
+              "3": 7.5,
+              "4": 9.7,
+              "5": 11.9
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.515,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0
+            }
+          },
+          "P_20": {
+            "E_undir": 20,
+            "V": 20,
+            "betti_1": 1,
+            "components": 1,
+            "d_ball": {
+              "2": 2.263,
+              "3": 1.704,
+              "4": 1.509,
+              "5": 1.405
+            },
+            "dir_density_pct": 5.79,
+            "dir_edges": 22,
+            "events_executed": 90,
+            "forman_1d_mean": -0.1,
+            "forman_2d_mean": 0.35,
+            "mean_balls": {
+              "1": 3.0,
+              "2": 4.8,
+              "3": 6.5,
+              "4": 8.1,
+              "5": 9.6
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.515,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0
+            }
+          }
+        },
+        "motif": "M_path",
+        "plump_fail": 0,
+        "plump_reloc": 0,
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "bare_statuses": [
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN"
+        ],
+        "class": "R1_PLUMP_COLLAPSE",
+        "geometry": {
+          "C_20": {
+            "E_undir": 20,
+            "V": 20,
+            "betti_1": 1,
+            "components": 1,
+            "d_ball": {
+              "2": 2.322,
+              "3": 1.771,
+              "4": 1.585,
+              "5": 1.49
+            },
+            "dir_density_pct": 10.53,
+            "dir_edges": 40,
+            "events_executed": 20,
+            "forman_1d_mean": 0.0,
+            "forman_2d_mean": 0.0,
+            "mean_balls": {
+              "1": 3.0,
+              "2": 5.0,
+              "3": 7.0,
+              "4": 9.0,
+              "5": 11.0
+            }
+          },
+          "P_20": {
+            "E_undir": 19,
+            "V": 20,
+            "betti_1": 0,
+            "components": 1,
+            "d_ball": {
+              "2": 2.233,
+              "3": 1.69,
+              "4": 1.5,
+              "5": 1.399
+            },
+            "dir_density_pct": 9.74,
+            "dir_edges": 37,
+            "events_executed": 18,
+            "forman_1d_mean": 0.105,
+            "forman_2d_mean": 0.105,
+            "mean_balls": {
+              "1": 2.9,
+              "2": 4.7,
+              "3": 6.4,
+              "4": 8.0,
+              "5": 9.5
+            }
+          }
+        },
+        "motif": "M_path",
+        "plump_fail": 0,
+        "plump_reloc": 0,
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "bare_statuses": [
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN"
+        ],
+        "class": "R1_PLUMP_COLLAPSE",
+        "geometry": {
+          "C_20": {
+            "E_undir": 20,
+            "V": 20,
+            "betti_1": 1,
+            "components": 1,
+            "d_ball": {
+              "2": 2.322,
+              "3": 1.771,
+              "4": 1.585,
+              "5": 1.49
+            },
+            "dir_density_pct": 5.53,
+            "dir_edges": 21,
+            "events_executed": 90,
+            "forman_1d_mean": 0.0,
+            "forman_2d_mean": 0.0,
+            "mean_balls": {
+              "1": 3.0,
+              "2": 5.0,
+              "3": 7.0,
+              "4": 9.0,
+              "5": 11.0
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.479,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0
+            }
+          },
+          "P_20": {
+            "E_undir": 19,
+            "V": 20,
+            "betti_1": 0,
+            "components": 1,
+            "d_ball": {
+              "2": 2.233,
+              "3": 1.69,
+              "4": 1.5,
+              "5": 1.399
+            },
+            "dir_density_pct": 5.26,
+            "dir_edges": 20,
+            "events_executed": 90,
+            "forman_1d_mean": 0.105,
+            "forman_2d_mean": 0.105,
+            "mean_balls": {
+              "1": 2.9,
+              "2": 4.7,
+              "3": 6.4,
+              "4": 8.0,
+              "5": 9.5
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.479,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0
+            }
+          }
+        },
+        "motif": "M_path",
+        "plump_fail": 0,
+        "plump_reloc": 0,
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "bare_statuses": [
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN"
+        ],
+        "class": "R1_PLUMP_COLLAPSE",
+        "geometry": {
+          "C_20": {
+            "E_undir": 19,
+            "V": 20,
+            "betti_1": 0,
+            "components": 1,
+            "d_ball": {
+              "2": 4.322,
+              "3": 2.727,
+              "4": 2.161,
+              "5": 1.861
+            },
+            "dir_density_pct": 10.0,
+            "dir_edges": 38,
+            "events_executed": 90,
+            "forman_1d_mean": -16.0,
+            "forman_2d_mean": -16.0,
+            "mean_balls": {
+              "1": 2.9,
+              "2": 20.0,
+              "3": 20.0,
+              "4": 20.0,
+              "5": 20.0
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.879,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 73,
+              "r_obs": 0.7121
+            }
+          },
+          "P_20": {
+            "E_undir": 19,
+            "V": 20,
+            "betti_1": 0,
+            "components": 1,
+            "d_ball": {
+              "2": 4.322,
+              "3": 2.727,
+              "4": 2.161,
+              "5": 1.861
+            },
+            "dir_density_pct": 10.0,
+            "dir_edges": 38,
+            "events_executed": 90,
+            "forman_1d_mean": -16.0,
+            "forman_2d_mean": -16.0,
+            "mean_balls": {
+              "1": 2.9,
+              "2": 20.0,
+              "3": 20.0,
+              "4": 20.0,
+              "5": 20.0
+            },
+            "mm_final": {
+              "d_mm_null_mean": 3.879,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 73,
+              "r_obs": 0.7121
+            }
+          }
+        },
+        "motif": "M_path",
+        "plump_fail": 0,
+        "plump_reloc": 0,
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "bare_statuses": [
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN",
+          "LABELED_JOIN"
+        ],
+        "class": "R1_PLUMP_COLLAPSE",
+        "geometry": {
+          "C_20": {
+            "E_undir": 99,
+            "V": 20,
+            "betti_1": 80,
+            "components": 1,
+            "d_ball": {
+              "2": 4.322,
+              "3": 2.727,
+              "4": 2.161,
+              "5": 1.861
+            },
+            "dir_density_pct": 28.95,
+            "dir_edges": 110,
+            "events_executed": 90,
+            "forman_1d_mean": -21.394,
+            "forman_2d_mean": -0.485,
+            "mean_balls": {
+              "1": 10.9,
+              "2": 20.0,
+              "3": 20.0,
+              "4": 20.0,
+              "5": 20.0
+            },
+            "mm_final": {
+              "d_mm_null_mean": 4.206,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 26,
+              "r_obs": 0.6991
+            }
+          },
+          "P_20": {
+            "E_undir": 109,
+            "V": 20,
+            "betti_1": 90,
+            "components": 1,
+            "d_ball": {
+              "2": 4.322,
+              "3": 2.727,
+              "4": 2.161,
+              "5": 1.861
+            },
+            "dir_density_pct": 28.68,
+            "dir_edges": 109,
+            "events_executed": 90,
+            "forman_1d_mean": -22.459,
+            "forman_2d_mean": 1.486,
+            "mean_balls": {
+              "1": 11.9,
+              "2": 20.0,
+              "3": 20.0,
+              "4": 20.0,
+              "5": 20.0
+            },
+            "mm_final": {
+              "d_mm_null_mean": 4.242,
+              "d_mm_obs": 1.0,
+              "n_events": 90,
+              "n_layers": 22,
+              "r_obs": 0.6429
+            }
+          }
+        },
+        "motif": "M_path",
+        "plump_fail": 0,
+        "plump_reloc": 0,
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    ],
+    "r1_survivor_count": 44,
+    "r3_survivors": [],
+    "total_rules": 60,
+    "two_landmark_checks": [
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "s1": 1,
+        "s2": 1,
+        "status_2landmark": "DIVERGENT"
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "s1": 1,
+        "s2": 1,
+        "status_2landmark": "DIVERGENT"
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "s1": 1,
+        "s2": 1,
+        "status_2landmark": "DIVERGENT"
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "s1": 1,
+        "s2": 1,
+        "status_2landmark": "DIVERGENT"
+      }
+    ]
+  },
+  "part_3b_pachner_2d": {
+    "S2_sphere": {
+      "chi_preserved_all_90": true,
+      "cutoffs": {
+        "30": {
+          "E_undir": 66,
+          "F": 44,
+          "V": 24,
+          "betti_1": 43,
+          "chi": 2,
+          "components": 1,
+          "d_ball": {
+            "2": 4.285,
+            "3": 2.893,
+            "4": 2.292,
+            "5": 1.975
+          },
+          "forman_1d_mean": -10.061,
+          "forman_2d_mean": -2.697,
+          "gauss_bonnet_sum_6_minus_deg": 12,
+          "mean_balls": {
+            "1": 6.5,
+            "2": 19.5,
+            "3": 24.0,
+            "4": 24.0,
+            "5": 24.0
+          },
+          "mm": {
+            "d_mm_null_mean": 3.793,
+            "d_mm_obs": 2.841,
+            "n_events": 30,
+            "n_layers": 9,
+            "r_obs": 0.2598
+          }
+        },
+        "60": {
+          "E_undir": 126,
+          "F": 84,
+          "V": 44,
+          "betti_1": 83,
+          "chi": 2,
+          "components": 1,
+          "d_ball": {
+            "2": 4.667,
+            "3": 3.361,
+            "4": 2.73,
+            "5": 2.351
+          },
+          "forman_1d_mean": -12.444,
+          "forman_2d_mean": -4.587,
+          "gauss_bonnet_sum_6_minus_deg": 12,
+          "mean_balls": {
+            "1": 6.727,
+            "2": 25.409,
+            "3": 40.136,
+            "4": 44.0,
+            "5": 44.0
+          },
+          "mm": {
+            "d_mm_null_mean": 4.426,
+            "d_mm_obs": 3.327,
+            "n_events": 60,
+            "n_layers": 10,
+            "r_obs": 0.1751
+          }
+        },
+        "90": {
+          "E_undir": 186,
+          "F": 124,
+          "V": 64,
+          "betti_1": 123,
+          "chi": 2,
+          "components": 1,
+          "d_ball": {
+            "2": 4.838,
+            "3": 3.614,
+            "4": 2.993,
+            "5": 2.584
+          },
+          "forman_1d_mean": -13.505,
+          "forman_2d_mean": -5.376,
+          "gauss_bonnet_sum_6_minus_deg": 12,
+          "mean_balls": {
+            "1": 6.812,
+            "2": 28.594,
+            "3": 53.031,
+            "4": 63.344,
+            "5": 64.0
+          },
+          "mm": {
+            "d_mm_null_mean": 4.834,
+            "d_mm_obs": 3.557,
+            "n_events": 90,
+            "n_layers": 11,
+            "r_obs": 0.1448
+          }
+        }
+      },
+      "init": {
+        "E": 6,
+        "F": 4,
+        "V": 4,
+        "chi": 2,
+        "manifold_ok": true
+      },
+      "pentagon_checks": [
+        {
+          "adjacent_flippable_pairs_total": 0,
+          "chord_free_pentagons_tested": 0,
+          "closed_exact_2vs3": 0,
+          "plump_shattered": 0,
+          "simplicial_chord_blocked": 0,
+          "step": 0
+        },
+        {
+          "adjacent_flippable_pairs_total": 23,
+          "chord_free_pentagons_tested": 17,
+          "closed_exact_2vs3": 17,
+          "plump_shattered": 0,
+          "simplicial_chord_blocked": 6,
+          "step": 10
+        },
+        {
+          "adjacent_flippable_pairs_total": 67,
+          "chord_free_pentagons_tested": 48,
+          "closed_exact_2vs3": 48,
+          "plump_shattered": 0,
+          "simplicial_chord_blocked": 19,
+          "step": 30
+        }
+      ]
+    },
+    "T2_torus": {
+      "chi_preserved_all_90": true,
+      "cutoffs": {
+        "30": {
+          "E_undir": 81,
+          "F": 54,
+          "V": 27,
+          "betti_1": 55,
+          "chi": 0,
+          "components": 1,
+          "d_ball": {
+            "2": 4.361,
+            "3": 2.995,
+            "4": 2.377,
+            "5": 2.048
+          },
+          "forman_1d_mean": -11.704,
+          "forman_2d_mean": -2.926,
+          "gauss_bonnet_sum_6_minus_deg": 0,
+          "mean_balls": {
+            "1": 7.0,
+            "2": 20.556,
+            "3": 26.852,
+            "4": 27.0,
+            "5": 27.0
+          },
+          "mm": {
+            "d_mm_null_mean": 4.085,
+            "d_mm_obs": 3.557,
+            "n_events": 30,
+            "n_layers": 7,
+            "r_obs": 0.1448
+          }
+        },
+        "60": {
+          "E_undir": 141,
+          "F": 94,
+          "V": 47,
+          "betti_1": 95,
+          "chi": 0,
+          "components": 1,
+          "d_ball": {
+            "2": 4.887,
+            "3": 3.496,
+            "4": 2.777,
+            "5": 2.392
+          },
+          "forman_1d_mean": -14.426,
+          "forman_2d_mean": -6.128,
+          "gauss_bonnet_sum_6_minus_deg": 0,
+          "mean_balls": {
+            "1": 7.0,
+            "2": 29.596,
+            "3": 46.574,
+            "4": 47.0,
+            "5": 47.0
+          },
+          "mm": {
+            "d_mm_null_mean": 4.696,
+            "d_mm_obs": 4.041,
+            "n_events": 60,
+            "n_layers": 7,
+            "r_obs": 0.0966
+          }
+        },
+        "90": {
+          "E_undir": 201,
+          "F": 134,
+          "V": 67,
+          "betti_1": 135,
+          "chi": 0,
+          "components": 1,
+          "d_ball": {
+            "2": 5.128,
+            "3": 3.773,
+            "4": 3.032,
+            "5": 2.613
+          },
+          "forman_1d_mean": -16.418,
+          "forman_2d_mean": -7.821,
+          "gauss_bonnet_sum_6_minus_deg": 0,
+          "mean_balls": {
+            "1": 7.0,
+            "2": 34.97,
+            "3": 63.149,
+            "4": 66.94,
+            "5": 67.0
+          },
+          "mm": {
+            "d_mm_null_mean": 5.079,
+            "d_mm_obs": 4.258,
+            "n_events": 90,
+            "n_layers": 9,
+            "r_obs": 0.0804
+          }
+        }
+      },
+      "init": {
+        "E": 21,
+        "F": 14,
+        "V": 7,
+        "chi": 0,
+        "manifold_ok": true
+      },
+      "pentagon_checks": [
+        {
+          "adjacent_flippable_pairs_total": 0,
+          "chord_free_pentagons_tested": 0,
+          "closed_exact_2vs3": 0,
+          "plump_shattered": 0,
+          "simplicial_chord_blocked": 0,
+          "step": 0
+        },
+        {
+          "adjacent_flippable_pairs_total": 12,
+          "chord_free_pentagons_tested": 10,
+          "closed_exact_2vs3": 10,
+          "plump_shattered": 0,
+          "simplicial_chord_blocked": 2,
+          "step": 10
+        },
+        {
+          "adjacent_flippable_pairs_total": 66,
+          "chord_free_pentagons_tested": 52,
+          "closed_exact_2vs3": 52,
+          "plump_shattered": 0,
+          "simplicial_chord_blocked": 14,
+          "step": 30
+        }
+      ]
+    }
+  },
+  "part_3c_lafont_combinators": {
+    "boundary_interface_twists": 0,
+    "exact_1step_diamond_pass": 7897,
+    "pair_type_combinations": 36,
+    "plump_critical_failures": 0,
+    "total_4agent_2active_nets_tested": 7897
+  }
+}

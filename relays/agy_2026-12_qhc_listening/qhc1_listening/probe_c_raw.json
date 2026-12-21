@@ -1,0 +1,1209 @@
+{
+  "probe": "QHC1-C",
+  "C1_local_witness": [
+    {
+      "pool": "S1_invertible_chiral",
+      "step_shift": 0,
+      "total_loops": 1536,
+      "period_histogram": {
+        "1": 864,
+        "2": 280,
+        "3": 304,
+        "4": 72,
+        "5": 16
+      },
+      "yoneda_summary": {
+        "aper=False_mn=2": 1536
+      },
+      "aperiodic_count": 0,
+      "aperiodic_sample": [],
+      "high_period_sample": [
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 131,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 135,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 139,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 143,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 147,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 151,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 155,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 159,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0,
+            3,
+            0,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "mask": 6,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "mask": 14,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "pool": "S1_invertible_chiral",
+      "step_shift": 1,
+      "total_loops": 1536,
+      "period_histogram": {
+        "1": 884,
+        "2": 156,
+        "3": 320,
+        "4": 112,
+        "5": 32,
+        "7": 32
+      },
+      "yoneda_summary": {
+        "aper=False_mn=2": 1536
+      },
+      "aperiodic_count": 0,
+      "aperiodic_sample": [],
+      "high_period_sample": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 22,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 23,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 30,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 31,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 150,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 151,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 158,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 159,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 5,
+          "period": 7,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            0,
+            3,
+            0,
+            3,
+            0,
+            3,
+            0,
+            0,
+            3,
+            0,
+            3,
+            0,
+            3,
+            0,
+            0,
+            3,
+            0,
+            3,
+            0,
+            3,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "mask": 13,
+          "period": 7,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            0,
+            3,
+            0,
+            3,
+            0,
+            3,
+            0,
+            0,
+            3,
+            0,
+            3,
+            0,
+            3,
+            0,
+            0,
+            3,
+            0,
+            3,
+            0,
+            3,
+            0,
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "pool": "S2_mixed_cancelling",
+      "step_shift": 0,
+      "total_loops": 1536,
+      "period_histogram": {
+        "1": 1056,
+        "2": 288,
+        "3": 192
+      },
+      "yoneda_summary": {
+        "aper=False_mn=2": 1536
+      },
+      "aperiodic_count": 0,
+      "aperiodic_sample": [],
+      "high_period_sample": []
+    },
+    {
+      "pool": "S2_mixed_cancelling",
+      "step_shift": 1,
+      "total_loops": 1536,
+      "period_histogram": {
+        "1": 836,
+        "2": 360,
+        "3": 138,
+        "4": 168,
+        "5": 24,
+        "6": 8,
+        "7": 2
+      },
+      "yoneda_summary": {
+        "aper=False_mn=2": 1536
+      },
+      "aperiodic_count": 0,
+      "aperiodic_sample": [],
+      "high_period_sample": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 22,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 23,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 30,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 31,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 150,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 151,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 158,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "mask": 159,
+          "period": 5,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "mask": 22,
+          "period": 6,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "mask": 30,
+          "period": 6,
+          "yoneda_states": 2,
+          "dir_tail_24": [
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "C2_global_imbalance": [
+    {
+      "pool": "S1_invertible_chiral",
+      "modes": {
+        "sign_chiral_ab_minus_ba": {
+          "period_histogram": {
+            "1": 60
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        },
+        "sign_contrast_same_minus_diff": {
+          "period_histogram": {
+            "1": 60
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        },
+        "argmax_4pair": {
+          "period_histogram": {
+            "1": 124,
+            "2": 64,
+            "3": 64
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        },
+        "mem2_sign_contrast_same_minus_diff": {
+          "total_maps": 384,
+          "period_histogram": {
+            "1": 272,
+            "2": 64,
+            "3": 48
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        }
+      }
+    },
+    {
+      "pool": "S2_mixed_cancelling",
+      "modes": {
+        "sign_chiral_ab_minus_ba": {
+          "period_histogram": {
+            "1": 60
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        },
+        "sign_contrast_same_minus_diff": {
+          "period_histogram": {
+            "1": 59,
+            "2": 1
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        },
+        "argmax_4pair": {
+          "period_histogram": {
+            "1": 172,
+            "2": 80
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        },
+        "mem2_sign_contrast_same_minus_diff": {
+          "total_maps": 384,
+          "period_histogram": {
+            "1": 284,
+            "2": 92,
+            "3": 8
+          },
+          "aperiodic_count": 0,
+          "aperiodic_sample": []
+        }
+      }
+    }
+  ]
+}

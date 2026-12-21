@@ -1,0 +1,651 @@
+{
+  "part_3a_flux_metamorphosis_and_razor": {
+    "counts_23_groups": {
+      "F_ALL_THREE": 1,
+      "F_braid_AND_F_dw_T2": 3,
+      "F_braid_AND_F_obj_law": 3,
+      "F_braid_non_ab": 7,
+      "F_dw_T2": 7,
+      "F_obj_law_AND_F_dw_T2": 1,
+      "F_obj_law_centerless": 3,
+      "total_groups_2_to_12": 23
+    },
+    "higher_order_witness_S4": {
+      "F_all_three": 1,
+      "F_braid": 1,
+      "F_dw_T2": 1,
+      "F_obj_law": 1,
+      "comm_defect_all": 456,
+      "comm_defect_total_pairs": 576,
+      "k_classes": 5,
+      "name": "S_4",
+      "order": 24
+    },
+    "max_abelian_comm_defect": 0,
+    "min_non_ab_comm_defect_frac": [
+      24,
+      64
+    ],
+    "pachner_boundary_loop_sim": {
+      "A_4": {
+        "local_cc_preserved": 144,
+        "local_erasure_attempts": 9600,
+        "local_erasures_succeeded": 0,
+        "pairs_total": 144,
+        "residual_exact_comm_match": 144,
+        "residual_nontriv_count": 96,
+        "vacuum_before_ok": 144
+      },
+      "D_4": {
+        "local_cc_preserved": 64,
+        "local_erasure_attempts": 2400,
+        "local_erasures_succeeded": 0,
+        "pairs_total": 64,
+        "residual_exact_comm_match": 64,
+        "residual_nontriv_count": 24,
+        "vacuum_before_ok": 64
+      },
+      "Q_8": {
+        "local_cc_preserved": 64,
+        "local_erasure_attempts": 2400,
+        "local_erasures_succeeded": 0,
+        "pairs_total": 64,
+        "residual_exact_comm_match": 64,
+        "residual_nontriv_count": 24,
+        "vacuum_before_ok": 64
+      },
+      "S_3": {
+        "local_cc_preserved": 36,
+        "local_erasure_attempts": 1800,
+        "local_erasures_succeeded": 0,
+        "pairs_total": 36,
+        "residual_exact_comm_match": 36,
+        "residual_nontriv_count": 18,
+        "vacuum_before_ok": 36
+      },
+      "V_4": {
+        "local_cc_preserved": 16,
+        "local_erasure_attempts": 0,
+        "local_erasures_succeeded": 0,
+        "pairs_total": 16,
+        "residual_exact_comm_match": 16,
+        "residual_nontriv_count": 0,
+        "vacuum_before_ok": 16
+      },
+      "Z_3": {
+        "local_cc_preserved": 9,
+        "local_erasure_attempts": 0,
+        "local_erasures_succeeded": 0,
+        "pairs_total": 9,
+        "residual_exact_comm_match": 9,
+        "residual_nontriv_count": 0,
+        "vacuum_before_ok": 9
+      }
+    },
+    "razor_23_groups": [
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 4,
+        "gustafson_match": 1,
+        "k_classes": 2,
+        "name": "Z_2",
+        "order": 2
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 9,
+        "gustafson_match": 1,
+        "k_classes": 3,
+        "name": "Z_3",
+        "order": 3
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 16,
+        "gustafson_match": 1,
+        "k_classes": 4,
+        "name": "Z_4",
+        "order": 4
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 1,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 16,
+        "gustafson_match": 1,
+        "k_classes": 4,
+        "name": "V_4",
+        "order": 4
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 25,
+        "gustafson_match": 1,
+        "k_classes": 5,
+        "name": "Z_5",
+        "order": 5
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 36,
+        "gustafson_match": 1,
+        "k_classes": 6,
+        "name": "Z_6",
+        "order": 6
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 1,
+        "F_dw_T2": 0,
+        "F_obj_law": 1,
+        "comm_defect_all": 18,
+        "comm_defect_nontriv_pairs": 18,
+        "comm_defect_total_pairs": 36,
+        "gustafson_match": 1,
+        "k_classes": 3,
+        "name": "S_3",
+        "order": 6
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 49,
+        "gustafson_match": 1,
+        "k_classes": 7,
+        "name": "Z_7",
+        "order": 7
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 64,
+        "gustafson_match": 1,
+        "k_classes": 8,
+        "name": "Z_8",
+        "order": 8
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 1,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 64,
+        "gustafson_match": 1,
+        "k_classes": 8,
+        "name": "C4xC2",
+        "order": 8
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 1,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 64,
+        "gustafson_match": 1,
+        "k_classes": 8,
+        "name": "C2^3",
+        "order": 8
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 1,
+        "F_dw_T2": 1,
+        "F_obj_law": 0,
+        "comm_defect_all": 24,
+        "comm_defect_nontriv_pairs": 24,
+        "comm_defect_total_pairs": 64,
+        "gustafson_match": 1,
+        "k_classes": 5,
+        "name": "D_4",
+        "order": 8
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 1,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 24,
+        "comm_defect_nontriv_pairs": 24,
+        "comm_defect_total_pairs": 64,
+        "gustafson_match": 1,
+        "k_classes": 5,
+        "name": "Q_8",
+        "order": 8
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 81,
+        "gustafson_match": 1,
+        "k_classes": 9,
+        "name": "Z_9",
+        "order": 9
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 81,
+        "gustafson_match": 1,
+        "k_classes": 9,
+        "name": "C3^2",
+        "order": 9
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 100,
+        "gustafson_match": 1,
+        "k_classes": 10,
+        "name": "Z_10",
+        "order": 10
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 1,
+        "F_dw_T2": 0,
+        "F_obj_law": 1,
+        "comm_defect_all": 60,
+        "comm_defect_nontriv_pairs": 60,
+        "comm_defect_total_pairs": 100,
+        "gustafson_match": 1,
+        "k_classes": 4,
+        "name": "D_5",
+        "order": 10
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 121,
+        "gustafson_match": 1,
+        "k_classes": 11,
+        "name": "Z_11",
+        "order": 11
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 144,
+        "gustafson_match": 1,
+        "k_classes": 12,
+        "name": "Z_12",
+        "order": 12
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 0,
+        "F_dw_T2": 1,
+        "F_obj_law": 0,
+        "comm_defect_all": 0,
+        "comm_defect_nontriv_pairs": 0,
+        "comm_defect_total_pairs": 144,
+        "gustafson_match": 1,
+        "k_classes": 12,
+        "name": "C6xC2",
+        "order": 12
+      },
+      {
+        "F_all_three": 1,
+        "F_braid": 1,
+        "F_dw_T2": 1,
+        "F_obj_law": 1,
+        "comm_defect_all": 96,
+        "comm_defect_nontriv_pairs": 96,
+        "comm_defect_total_pairs": 144,
+        "gustafson_match": 1,
+        "k_classes": 4,
+        "name": "A_4",
+        "order": 12
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 1,
+        "F_dw_T2": 1,
+        "F_obj_law": 0,
+        "comm_defect_all": 72,
+        "comm_defect_nontriv_pairs": 72,
+        "comm_defect_total_pairs": 144,
+        "gustafson_match": 1,
+        "k_classes": 6,
+        "name": "D_6",
+        "order": 12
+      },
+      {
+        "F_all_three": 0,
+        "F_braid": 1,
+        "F_dw_T2": 0,
+        "F_obj_law": 0,
+        "comm_defect_all": 72,
+        "comm_defect_nontriv_pairs": 72,
+        "comm_defect_total_pairs": 144,
+        "gustafson_match": 1,
+        "k_classes": 6,
+        "name": "Dic_3",
+        "order": 12
+      }
+    ],
+    "survivors_all_three_le_12": [
+      "A_4"
+    ]
+  },
+  "part_3b_multiset_preserving_internal_twist": {
+    "Cyc_3": {
+      "3": {
+        "sigma1_same_ms": 9,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 27,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 27
+      },
+      "4": {
+        "sigma1_same_ms": 27,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 81,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 81
+      },
+      "5": {
+        "sigma1_same_ms": 81,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 243,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 243
+      }
+    },
+    "M_3_star_L": {
+      "3": {
+        "sigma1_same_ms": 21,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 21,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 27
+      },
+      "4": {
+        "sigma1_same_ms": 63,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 63,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 81
+      },
+      "5": {
+        "sigma1_same_ms": 189,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 189,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 243
+      }
+    },
+    "M_3_star_R": {
+      "3": {
+        "sigma1_same_ms": 9,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 21,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 27
+      },
+      "4": {
+        "sigma1_same_ms": 27,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 63,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 81
+      },
+      "5": {
+        "sigma1_same_ms": 81,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 189,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 243
+      }
+    },
+    "M_3_star_U": {
+      "3": {
+        "sigma1_same_ms": 21,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 21,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 27
+      },
+      "4": {
+        "sigma1_same_ms": 63,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 63,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 81
+      },
+      "5": {
+        "sigma1_same_ms": 189,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 189,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 243
+      }
+    },
+    "R_3": {
+      "3": {
+        "sigma1_same_ms": 9,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 9,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 27
+      },
+      "4": {
+        "sigma1_same_ms": 27,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 27,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 81
+      },
+      "5": {
+        "sigma1_same_ms": 81,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 81,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 243
+      }
+    },
+    "T_4": {
+      "3": {
+        "sigma1_same_ms": 16,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 16,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 64
+      },
+      "4": {
+        "sigma1_same_ms": 64,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 64,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 256
+      }
+    },
+    "T_4_coc": {
+      "3": {
+        "sigma1_base_unerasable": 0,
+        "sigma1_same_ms": 32,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_base_unerasable": 0,
+        "sigma1_sq_same_ms": 32,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 128
+      },
+      "4": {
+        "sigma1_base_unerasable": 0,
+        "sigma1_same_ms": 128,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_base_unerasable": 0,
+        "sigma1_sq_same_ms": 128,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 512
+      }
+    },
+    "Triv_3": {
+      "3": {
+        "sigma1_same_ms": 9,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 27,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 27
+      },
+      "4": {
+        "sigma1_same_ms": 27,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 81,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 81
+      },
+      "5": {
+        "sigma1_same_ms": 81,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 243,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 243
+      }
+    },
+    "Triv_4": {
+      "3": {
+        "sigma1_same_ms": 16,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 64,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 64
+      },
+      "4": {
+        "sigma1_same_ms": 64,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 256,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 256
+      }
+    },
+    "Z4_inv": {
+      "3": {
+        "sigma1_same_ms": 16,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 64,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 64
+      },
+      "4": {
+        "sigma1_same_ms": 64,
+        "sigma1_same_ms_changed": 0,
+        "sigma1_same_ms_unerasable": 0,
+        "sigma1_sq_same_ms": 256,
+        "sigma1_sq_same_ms_changed": 0,
+        "sigma1_sq_same_ms_unerasable": 0,
+        "total_states": 256
+      }
+    }
+  },
+  "total_elapsed_ms": 123
+}

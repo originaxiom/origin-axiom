@@ -1,0 +1,4 @@
+THEOREM_1: 2to1_semigroups=8/16 2to2_persistent_chiral=0/256 2to2_rot_shift_z2=6/6 async_Rsg_chi4_zero=1
+THEOREM_2: overlaps_path=16(10sym+6asym) overlaps_fork=16(12sym+4asym) tier2a_unique=1/102 rg1_end_id=0 rg1_plump_int_common=0 rg2_plump_int_common=0 euler_delta=0
+THEOREM_3A_BENCHMARKS: ld_iso=[6,48,720] racks=[2,6,19,74] quandles=[1,3,7,22] ybe_n2=2+2 ybe_n3=5+21
+THEOREM_3B_THRESHOLD: n2_braided=0 n2_ybe_nonab=0 n3_nonab_quandles=1 n3_braided_nonrack=1 n3_ybe_nonab=6/6 conn_nonab_quandles=[0, 1, 1, 3] h2_T4_F2=[2, 1]

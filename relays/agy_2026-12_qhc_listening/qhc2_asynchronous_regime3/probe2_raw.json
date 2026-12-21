@@ -1,0 +1,3999 @@
+{
+  "overlaps_per_motif": {
+    "M_path": 6,
+    "M_fork": 6,
+    "M_join": 6
+  },
+  "tier_2a_relinking": {
+    "total_rules": 102,
+    "counts": {
+      "R1_COLLAPSE_CAUSAL_INV": 87,
+      "R2_CHAOS_ISOLATED": 7,
+      "R2_CHAOS_PLUMP_CONTEXT": 3,
+      "R3_CAUSAL_INV_NODE_RELOCATION": 5
+    },
+    "by_motif": {
+      "M_path": {
+        "R1_COLLAPSE_CAUSAL_INV": 23,
+        "R2_CHAOS_ISOLATED": 7,
+        "R2_CHAOS_PLUMP_CONTEXT": 1,
+        "R3_CAUSAL_INV_NODE_RELOCATION": 3
+      },
+      "M_fork": {
+        "R1_COLLAPSE_CAUSAL_INV": 32,
+        "R2_CHAOS_PLUMP_CONTEXT": 1,
+        "R3_CAUSAL_INV_NODE_RELOCATION": 1
+      },
+      "M_join": {
+        "R1_COLLAPSE_CAUSAL_INV": 32,
+        "R2_CHAOS_PLUMP_CONTEXT": 1,
+        "R3_CAUSAL_INV_NODE_RELOCATION": 1
+      }
+    },
+    "r3_survivors": [
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 2,
+        "r3_witness": null,
+        "plump_witness": {
+          "n0": 5,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            2,
+            3,
+            4,
+            1
+          ]
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 1,
+        "r3_witness": null,
+        "plump_witness": {
+          "n0": 5,
+          "extra": [
+            0,
+            2
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 1,
+        "r3_witness": null,
+        "plump_witness": {
+          "n0": 5,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 5,
+        "iso_r2": 0,
+        "iso_r3": 1,
+        "plump_pass": true,
+        "plump_r3": 3,
+        "r3_witness": {
+          "n0": 3,
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "m1": [
+            0,
+            1,
+            2
+          ],
+          "m2": [
+            1,
+            2,
+            0
+          ],
+          "reloc_V0": [
+            1,
+            0,
+            2
+          ]
+        },
+        "plump_witness": {
+          "n0": 4,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            3,
+            2
+          ]
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 5,
+        "iso_r2": 0,
+        "iso_r3": 1,
+        "plump_pass": true,
+        "plump_r3": 3,
+        "r3_witness": {
+          "n0": 3,
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "m1": [
+            0,
+            1,
+            2
+          ],
+          "m2": [
+            1,
+            2,
+            0
+          ],
+          "reloc_V0": [
+            1,
+            0,
+            2
+          ]
+        },
+        "plump_witness": {
+          "n0": 4,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            3,
+            2
+          ]
+        }
+      }
+    ],
+    "r1_survivors_sample": [
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "adds_vertex": false,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null
+      }
+    ],
+    "elapsed_sec": 18.821
+  },
+  "tier_2b_growing": {
+    "total_rules": 116,
+    "counts": {
+      "R1_COLLAPSE_CAUSAL_INV": 39,
+      "R2_CHAOS_ISOLATED": 72,
+      "R2_CHAOS_PLUMP_CONTEXT": 1,
+      "R3_CAUSAL_INV_NODE_RELOCATION": 4
+    },
+    "by_motif": {
+      "M_path": {
+        "R1_COLLAPSE_CAUSAL_INV": 10,
+        "R2_CHAOS_ISOLATED": 42,
+        "R3_CAUSAL_INV_NODE_RELOCATION": 4
+      },
+      "M_fork": {
+        "R1_COLLAPSE_CAUSAL_INV": 14,
+        "R2_CHAOS_ISOLATED": 15,
+        "R2_CHAOS_PLUMP_CONTEXT": 1
+      },
+      "M_join": {
+        "R1_COLLAPSE_CAUSAL_INV": 15,
+        "R2_CHAOS_ISOLATED": 15
+      }
+    },
+    "r3_survivors": [
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 5,
+        "iso_r2": 0,
+        "iso_r3": 1,
+        "plump_pass": true,
+        "plump_r3": 3,
+        "r3_witness": {
+          "n0": 4,
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "m1": [
+            0,
+            1,
+            2
+          ],
+          "m2": [
+            1,
+            2,
+            3
+          ],
+          "reloc_V0": [
+            0,
+            6,
+            2,
+            3
+          ]
+        },
+        "plump_witness": {
+          "n0": 5,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            7,
+            3,
+            4
+          ]
+        },
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 4,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 3.0,
+            "2": 5.27,
+            "3": 8.13,
+            "4": 11.07,
+            "5": 14.4
+          },
+          "d_ball": {
+            "2": 2.397,
+            "3": 1.908,
+            "4": 1.734,
+            "5": 1.657
+          },
+          "forman_ricci": {
+            "min": -3,
+            "mean": -0.602,
+            "max": 1,
+            "pos": 15,
+            "zero": 27,
+            "neg": 51
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 12,
+              "r_obs": 0.4414,
+              "d_mm_obs": 2.165,
+              "d_mm_null_mean": 2.112,
+              "d_mm_null_std": 0.137
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 17,
+              "r_obs": 0.3232,
+              "d_mm_obs": 2.567,
+              "d_mm_null_mean": 2.479,
+              "d_mm_null_std": 0.142
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 20,
+              "r_obs": 0.2714,
+              "d_mm_obs": 2.786,
+              "d_mm_null_mean": 2.708,
+              "d_mm_null_std": 0.193
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 5,
+        "iso_r2": 0,
+        "iso_r3": 1,
+        "plump_pass": true,
+        "plump_r3": 3,
+        "r3_witness": {
+          "n0": 4,
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "m1": [
+            0,
+            1,
+            2
+          ],
+          "m2": [
+            1,
+            2,
+            3
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            5,
+            3
+          ]
+        },
+        "plump_witness": {
+          "n0": 5,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            2,
+            6,
+            4
+          ]
+        },
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 4,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.8,
+            "2": 4.67,
+            "3": 7.2,
+            "4": 10.07,
+            "5": 13.4
+          },
+          "d_ball": {
+            "2": 2.222,
+            "3": 1.797,
+            "4": 1.666,
+            "5": 1.613
+          },
+          "forman_ricci": {
+            "min": -4,
+            "mean": -0.602,
+            "max": 1,
+            "pos": 14,
+            "zero": 29,
+            "neg": 50
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 13,
+              "r_obs": 0.446,
+              "d_mm_obs": 2.151,
+              "d_mm_null_mean": 2.455,
+              "d_mm_null_std": 0.282
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 17,
+              "r_obs": 0.3599,
+              "d_mm_obs": 2.429,
+              "d_mm_null_mean": 2.516,
+              "d_mm_null_std": 0.213
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 21,
+              "r_obs": 0.2874,
+              "d_mm_obs": 2.715,
+              "d_mm_null_mean": 2.741,
+              "d_mm_null_std": 0.205
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 5,
+        "iso_r2": 0,
+        "iso_r3": 1,
+        "plump_pass": true,
+        "plump_r3": 3,
+        "r3_witness": {
+          "n0": 4,
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "m1": [
+            0,
+            1,
+            2
+          ],
+          "m2": [
+            1,
+            2,
+            3
+          ],
+          "reloc_V0": [
+            4,
+            1,
+            2,
+            3
+          ]
+        },
+        "plump_witness": {
+          "n0": 5,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            6,
+            7,
+            5
+          ]
+        },
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 4,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 3.13,
+            "2": 6.0,
+            "3": 9.47,
+            "4": 13.67,
+            "5": 18.67
+          },
+          "d_ball": {
+            "2": 2.585,
+            "3": 2.046,
+            "4": 1.886,
+            "5": 1.818
+          },
+          "forman_ricci": {
+            "min": -3,
+            "mean": -0.473,
+            "max": 1,
+            "pos": 18,
+            "zero": 29,
+            "neg": 46
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 14,
+              "r_obs": 0.6575,
+              "d_mm_obs": 1.626,
+              "d_mm_null_mean": 1.852,
+              "d_mm_null_std": 0.154
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 19,
+              "r_obs": 0.4655,
+              "d_mm_obs": 2.095,
+              "d_mm_null_mean": 2.176,
+              "d_mm_null_std": 0.147
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 22,
+              "r_obs": 0.3703,
+              "d_mm_obs": 2.393,
+              "d_mm_null_mean": 2.421,
+              "d_mm_null_std": 0.149
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R3_CAUSAL_INV_NODE_RELOCATION",
+        "peaks_checked": 6,
+        "iso_r1": 5,
+        "iso_r2": 0,
+        "iso_r3": 1,
+        "plump_pass": true,
+        "plump_r3": 3,
+        "r3_witness": {
+          "n0": 4,
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "m1": [
+            0,
+            1,
+            2
+          ],
+          "m2": [
+            1,
+            2,
+            3
+          ],
+          "reloc_V0": [
+            7,
+            4,
+            6,
+            3
+          ]
+        },
+        "plump_witness": {
+          "n0": 5,
+          "extra": [
+            0,
+            1
+          ],
+          "reloc_V0": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 4,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 3.47,
+            "2": 7.0,
+            "3": 11.13,
+            "4": 15.47,
+            "5": 20.07
+          },
+          "d_ball": {
+            "2": 2.807,
+            "3": 2.194,
+            "4": 1.976,
+            "5": 1.863
+          },
+          "forman_ricci": {
+            "min": -3,
+            "mean": -0.495,
+            "max": 1,
+            "pos": 19,
+            "zero": 28,
+            "neg": 46
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 12,
+              "r_obs": 0.4782,
+              "d_mm_obs": 2.059,
+              "d_mm_null_mean": 2.091,
+              "d_mm_null_std": 0.151
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 17,
+              "r_obs": 0.3627,
+              "d_mm_obs": 2.419,
+              "d_mm_null_mean": 2.448,
+              "d_mm_null_std": 0.199
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 20,
+              "r_obs": 0.3041,
+              "d_mm_obs": 2.643,
+              "d_mm_null_mean": 2.628,
+              "d_mm_null_std": 0.218
+            }
+          }
+        }
+      }
+    ],
+    "r1_survivors": [
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 79,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 7.2,
+            "2": 50.07,
+            "3": 83.13,
+            "4": 92.87,
+            "5": 94.0
+          },
+          "d_ball": {
+            "2": 5.646,
+            "3": 4.024,
+            "4": 3.269,
+            "5": 2.823
+          },
+          "forman_ricci": {
+            "min": -77,
+            "mean": -64.559,
+            "max": 1,
+            "pos": 13,
+            "zero": 1,
+            "neg": 79
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 13,
+              "r_obs": 0.5356,
+              "d_mm_obs": 1.908,
+              "d_mm_null_mean": 2.051,
+              "d_mm_null_std": 0.227
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 20,
+              "r_obs": 0.3718,
+              "d_mm_obs": 2.388,
+              "d_mm_null_mean": 2.524,
+              "d_mm_null_std": 0.291
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 26,
+              "r_obs": 0.3069,
+              "d_mm_obs": 2.632,
+              "d_mm_null_mean": 2.829,
+              "d_mm_null_std": 0.272
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.67,
+            "3": 6.47,
+            "4": 8.2,
+            "5": 9.87
+          },
+          "d_ball": {
+            "2": 2.222,
+            "3": 1.699,
+            "4": 1.518,
+            "5": 1.422
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.022,
+            "max": 1,
+            "pos": 2,
+            "zero": 91,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 11,
+              "r_obs": 0.4943,
+              "d_mm_obs": 2.015,
+              "d_mm_null_mean": 2.062,
+              "d_mm_null_std": 0.135
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 17,
+              "r_obs": 0.3559,
+              "d_mm_obs": 2.443,
+              "d_mm_null_mean": 2.393,
+              "d_mm_null_std": 0.192
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 19,
+              "r_obs": 0.2749,
+              "d_mm_obs": 2.77,
+              "d_mm_null_mean": 2.708,
+              "d_mm_null_std": 0.137
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 2,
+          "final_V": 6,
+          "final_E": 5,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.67,
+            "2": 4.0,
+            "3": 5.0,
+            "4": 5.67,
+            "5": 6.0
+          },
+          "d_ball": {
+            "2": 2.0,
+            "3": 1.465,
+            "4": 1.251,
+            "5": 1.113
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.4,
+            "max": 1,
+            "pos": 2,
+            "zero": 3,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 2,
+          "final_V": 6,
+          "final_E": 5,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.67,
+            "2": 4.0,
+            "3": 5.0,
+            "4": 5.67,
+            "5": 6.0
+          },
+          "d_ball": {
+            "2": 2.0,
+            "3": 1.465,
+            "4": 1.251,
+            "5": 1.113
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.4,
+            "max": 1,
+            "pos": 2,
+            "zero": 3,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.67,
+            "3": 6.47,
+            "4": 8.27,
+            "5": 10.07
+          },
+          "d_ball": {
+            "2": 2.222,
+            "3": 1.699,
+            "4": 1.524,
+            "5": 1.435
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.022,
+            "max": 1,
+            "pos": 2,
+            "zero": 91,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 14,
+              "r_obs": 0.4874,
+              "d_mm_obs": 2.034,
+              "d_mm_null_mean": 2.075,
+              "d_mm_null_std": 0.191
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 18,
+              "r_obs": 0.3435,
+              "d_mm_obs": 2.489,
+              "d_mm_null_mean": 2.223,
+              "d_mm_null_std": 0.166
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 22,
+              "r_obs": 0.2729,
+              "d_mm_obs": 2.78,
+              "d_mm_null_mean": 2.554,
+              "d_mm_null_std": 0.19
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 80,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 7.27,
+            "2": 50.6,
+            "3": 83.47,
+            "4": 92.93,
+            "5": 94.0
+          },
+          "d_ball": {
+            "2": 5.661,
+            "3": 4.027,
+            "4": 3.269,
+            "5": 2.823
+          },
+          "forman_ricci": {
+            "min": -78,
+            "mean": -66.237,
+            "max": 1,
+            "pos": 12,
+            "zero": 1,
+            "neg": 80
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 13,
+              "r_obs": 0.4644,
+              "d_mm_obs": 2.098,
+              "d_mm_null_mean": 2.022,
+              "d_mm_null_std": 0.17
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 23,
+              "r_obs": 0.3599,
+              "d_mm_obs": 2.429,
+              "d_mm_null_mean": 2.483,
+              "d_mm_null_std": 0.374
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 27,
+              "r_obs": 0.3081,
+              "d_mm_obs": 2.627,
+              "d_mm_null_mean": 2.855,
+              "d_mm_null_std": 0.371
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.0,
+            "2": 3.6,
+            "3": 5.73,
+            "4": 8.53,
+            "5": 11.73
+          },
+          "d_ball": {
+            "2": 1.848,
+            "3": 1.59,
+            "4": 1.547,
+            "5": 1.53
+          },
+          "forman_ricci": {
+            "min": -2,
+            "mean": -0.645,
+            "max": 1,
+            "pos": 10,
+            "zero": 30,
+            "neg": 53
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 18,
+              "r_obs": 0.6276,
+              "d_mm_obs": 1.691,
+              "d_mm_null_mean": 1.681,
+              "d_mm_null_std": 0.298
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 22,
+              "r_obs": 0.4412,
+              "d_mm_obs": 2.165,
+              "d_mm_null_mean": 2.031,
+              "d_mm_null_std": 0.142
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 24,
+              "r_obs": 0.3423,
+              "d_mm_obs": 2.493,
+              "d_mm_null_mean": 2.282,
+              "d_mm_null_std": 0.125
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.07,
+            "2": 3.67,
+            "3": 5.6,
+            "4": 7.73,
+            "5": 10.27
+          },
+          "d_ball": {
+            "2": 1.874,
+            "3": 1.568,
+            "4": 1.476,
+            "5": 1.447
+          },
+          "forman_ricci": {
+            "min": -2,
+            "mean": -0.645,
+            "max": 1,
+            "pos": 10,
+            "zero": 30,
+            "neg": 53
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 14,
+              "r_obs": 0.6,
+              "d_mm_obs": 1.753,
+              "d_mm_null_mean": 1.723,
+              "d_mm_null_std": 0.112
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 17,
+              "r_obs": 0.4684,
+              "d_mm_obs": 2.087,
+              "d_mm_null_mean": 2.176,
+              "d_mm_null_std": 0.147
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 21,
+              "r_obs": 0.38,
+              "d_mm_obs": 2.359,
+              "d_mm_null_mean": 2.382,
+              "d_mm_null_std": 0.123
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.13,
+            "2": 4.2,
+            "3": 6.33,
+            "4": 8.8,
+            "5": 11.4
+          },
+          "d_ball": {
+            "2": 2.07,
+            "3": 1.68,
+            "4": 1.569,
+            "5": 1.512
+          },
+          "forman_ricci": {
+            "min": -2,
+            "mean": -0.581,
+            "max": 1,
+            "pos": 5,
+            "zero": 38,
+            "neg": 50
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 16,
+              "r_obs": 0.5057,
+              "d_mm_obs": 1.985,
+              "d_mm_null_mean": 1.879,
+              "d_mm_null_std": 0.332
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 20,
+              "r_obs": 0.3571,
+              "d_mm_obs": 2.439,
+              "d_mm_null_mean": 2.257,
+              "d_mm_null_std": 0.204
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 24,
+              "r_obs": 0.2734,
+              "d_mm_obs": 2.777,
+              "d_mm_null_mean": 2.534,
+              "d_mm_null_std": 0.148
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_path",
+        "rhs": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.27,
+            "2": 4.33,
+            "3": 7.0,
+            "4": 9.93,
+            "5": 13.27
+          },
+          "d_ball": {
+            "2": 2.115,
+            "3": 1.771,
+            "4": 1.656,
+            "5": 1.606
+          },
+          "forman_ricci": {
+            "min": -2,
+            "mean": -0.602,
+            "max": 1,
+            "pos": 8,
+            "zero": 32,
+            "neg": 53
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 14,
+              "r_obs": 0.508,
+              "d_mm_obs": 1.979,
+              "d_mm_null_mean": 2.067,
+              "d_mm_null_std": 0.149
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 18,
+              "r_obs": 0.3384,
+              "d_mm_obs": 2.508,
+              "d_mm_null_mean": 2.548,
+              "d_mm_null_std": 0.126
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 20,
+              "r_obs": 0.2612,
+              "d_mm_obs": 2.834,
+              "d_mm_null_mean": 2.889,
+              "d_mm_null_std": 0.181
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.6,
+            "3": 6.27,
+            "4": 7.87,
+            "5": 9.47
+          },
+          "d_ball": {
+            "2": 2.202,
+            "3": 1.671,
+            "4": 1.488,
+            "5": 1.397
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.022,
+            "max": 1,
+            "pos": 2,
+            "zero": 91,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 10,
+              "r_obs": 0.4943,
+              "d_mm_obs": 2.015,
+              "d_mm_null_mean": 2.518,
+              "d_mm_null_std": 0.265
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 15,
+              "r_obs": 0.3559,
+              "d_mm_obs": 2.443,
+              "d_mm_null_mean": 2.875,
+              "d_mm_null_std": 0.276
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 17,
+              "r_obs": 0.2959,
+              "d_mm_obs": 2.678,
+              "d_mm_null_mean": 3.048,
+              "d_mm_null_std": 0.176
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.6,
+            "3": 6.2,
+            "4": 7.67,
+            "5": 9.0
+          },
+          "d_ball": {
+            "2": 2.202,
+            "3": 1.661,
+            "4": 1.469,
+            "5": 1.365
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.022,
+            "max": 1,
+            "pos": 2,
+            "zero": 91,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 2,
+          "final_V": 6,
+          "final_E": 5,
+          "max_undir_deg": 3,
+          "sample_max_dist": 4,
+          "mean_balls": {
+            "1": 2.67,
+            "2": 4.33,
+            "3": 5.67,
+            "4": 6.0,
+            "5": 6.0
+          },
+          "d_ball": {
+            "2": 2.115,
+            "3": 1.579,
+            "4": 1.292,
+            "5": 1.113
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 2,
+            "zero": 1,
+            "neg": 2
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 2,
+          "sample_max_dist": 4,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 3.8,
+            "3": 4.6,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 1.926,
+            "3": 1.389,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.5,
+            "max": 1,
+            "pos": 2,
+            "zero": 2,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 2,
+          "final_V": 6,
+          "final_E": 5,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.67,
+            "2": 4.0,
+            "3": 5.0,
+            "4": 5.67,
+            "5": 6.0
+          },
+          "d_ball": {
+            "2": 2.0,
+            "3": 1.465,
+            "4": 1.251,
+            "5": 1.113
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.4,
+            "max": 1,
+            "pos": 2,
+            "zero": 3,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 2,
+          "final_V": 6,
+          "final_E": 5,
+          "max_undir_deg": 3,
+          "sample_max_dist": 4,
+          "mean_balls": {
+            "1": 2.67,
+            "2": 4.33,
+            "3": 5.67,
+            "4": 6.0,
+            "5": 6.0
+          },
+          "d_ball": {
+            "2": 2.115,
+            "3": 1.579,
+            "4": 1.292,
+            "5": 1.113
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 2,
+            "zero": 1,
+            "neg": 2
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 2,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.6,
+            "3": 6.2,
+            "4": 7.67,
+            "5": 9.0
+          },
+          "d_ball": {
+            "2": 2.202,
+            "3": 1.661,
+            "4": 1.469,
+            "5": 1.365
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.022,
+            "max": 1,
+            "pos": 2,
+            "zero": 91,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 50,
+          "sample_max_dist": 4,
+          "mean_balls": {
+            "1": 8.07,
+            "2": 46.93,
+            "3": 53.87,
+            "4": 94.0,
+            "5": 94.0
+          },
+          "d_ball": {
+            "2": 5.553,
+            "3": 3.629,
+            "4": 3.277,
+            "5": 2.823
+          },
+          "forman_ricci": {
+            "min": -48,
+            "mean": -43.785,
+            "max": -40,
+            "pos": 0,
+            "zero": 0,
+            "neg": 93
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 2,
+          "final_V": 6,
+          "final_E": 5,
+          "max_undir_deg": 3,
+          "sample_max_dist": 3,
+          "mean_balls": {
+            "1": 2.67,
+            "2": 4.67,
+            "3": 6.0,
+            "4": 6.0,
+            "5": 6.0
+          },
+          "d_ball": {
+            "2": 2.222,
+            "3": 1.631,
+            "4": 1.292,
+            "5": 1.113
+          },
+          "forman_ricci": {
+            "min": -2,
+            "mean": -0.4,
+            "max": 0,
+            "pos": 0,
+            "zero": 4,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 3,
+          "sample_max_dist": 3,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 4.2,
+            "3": 5.0,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 2.07,
+            "3": 1.465,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 1,
+            "zero": 2,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.8,
+            "2": 4.6,
+            "3": 6.33,
+            "4": 7.87,
+            "5": 9.33
+          },
+          "d_ball": {
+            "2": 2.202,
+            "3": 1.68,
+            "4": 1.488,
+            "5": 1.388
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 2,
+            "zero": 89,
+            "neg": 2
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.73,
+            "2": 4.2,
+            "3": 5.4,
+            "4": 6.4,
+            "5": 7.4
+          },
+          "d_ball": {
+            "2": 2.07,
+            "3": 1.535,
+            "4": 1.339,
+            "5": 1.244
+          },
+          "forman_ricci": {
+            "min": -2,
+            "mean": -0.022,
+            "max": 1,
+            "pos": 4,
+            "zero": 84,
+            "neg": 5
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.4,
+            "2": 3.6,
+            "3": 4.87,
+            "4": 6.33,
+            "5": 8.27
+          },
+          "d_ball": {
+            "2": 1.848,
+            "3": 1.44,
+            "4": 1.331,
+            "5": 1.312
+          },
+          "forman_ricci": {
+            "min": -2,
+            "mean": -0.387,
+            "max": 1,
+            "pos": 12,
+            "zero": 36,
+            "neg": 45
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 12,
+              "r_obs": 0.5149,
+              "d_mm_obs": 1.961,
+              "d_mm_null_mean": 2.331,
+              "d_mm_null_std": 0.207
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 20,
+              "r_obs": 0.4475,
+              "d_mm_obs": 2.147,
+              "d_mm_null_mean": 2.556,
+              "d_mm_null_std": 0.311
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 24,
+              "r_obs": 0.3698,
+              "d_mm_obs": 2.394,
+              "d_mm_null_mean": 2.846,
+              "d_mm_null_std": 0.257
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_fork",
+        "rhs": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.8,
+            "2": 4.4,
+            "3": 5.8,
+            "4": 7.0,
+            "5": 8.07
+          },
+          "d_ball": {
+            "2": 2.138,
+            "3": 1.6,
+            "4": 1.404,
+            "5": 1.297
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 3,
+            "zero": 87,
+            "neg": 3
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.73,
+            "3": 6.33,
+            "4": 7.8,
+            "5": 9.13
+          },
+          "d_ball": {
+            "2": 2.243,
+            "3": 1.68,
+            "4": 1.482,
+            "5": 1.374
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 1,
+            "zero": 91,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 3,
+          "sample_max_dist": 3,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 4.2,
+            "3": 5.0,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 2.07,
+            "3": 1.465,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 1,
+            "zero": 2,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 9,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 3.93,
+            "2": 8.2,
+            "3": 14.27,
+            "4": 22.13,
+            "5": 31.13
+          },
+          "d_ball": {
+            "2": 3.036,
+            "3": 2.419,
+            "4": 2.234,
+            "5": 2.136
+          },
+          "forman_ricci": {
+            "min": -7,
+            "mean": -1.161,
+            "max": 1,
+            "pos": 19,
+            "zero": 30,
+            "neg": 44
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 15,
+              "r_obs": 0.5218,
+              "d_mm_obs": 1.943,
+              "d_mm_null_mean": 2.164,
+              "d_mm_null_std": 0.222
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 20,
+              "r_obs": 0.3492,
+              "d_mm_obs": 2.468,
+              "d_mm_null_mean": 2.634,
+              "d_mm_null_std": 0.327
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 21,
+              "r_obs": 0.2684,
+              "d_mm_obs": 2.8,
+              "d_mm_null_mean": 2.886,
+              "d_mm_null_std": 0.237
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.8,
+            "2": 4.4,
+            "3": 5.8,
+            "4": 7.0,
+            "5": 8.0
+          },
+          "d_ball": {
+            "2": 2.138,
+            "3": 1.6,
+            "4": 1.404,
+            "5": 1.292
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 3,
+            "zero": 87,
+            "neg": 3
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.8,
+            "2": 4.4,
+            "3": 5.8,
+            "4": 7.0,
+            "5": 8.0
+          },
+          "d_ball": {
+            "2": 2.138,
+            "3": 1.6,
+            "4": 1.404,
+            "5": 1.292
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 3,
+            "zero": 87,
+            "neg": 3
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 3,
+          "sample_max_dist": 3,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 4.2,
+            "3": 5.0,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 2.07,
+            "3": 1.465,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 1,
+            "zero": 2,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 50,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 8.07,
+            "2": 43.8,
+            "3": 54.13,
+            "4": 90.8,
+            "5": 94.0
+          },
+          "d_ball": {
+            "2": 5.453,
+            "3": 3.633,
+            "4": 3.252,
+            "5": 2.823
+          },
+          "forman_ricci": {
+            "min": -48,
+            "mean": -42.903,
+            "max": 1,
+            "pos": 1,
+            "zero": 0,
+            "neg": 92
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 2,
+          "sample_max_dist": 4,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 3.8,
+            "3": 4.6,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 1.926,
+            "3": 1.389,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.5,
+            "max": 1,
+            "pos": 2,
+            "zero": 2,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.6,
+            "3": 6.2,
+            "4": 7.67,
+            "5": 9.0
+          },
+          "d_ball": {
+            "2": 2.202,
+            "3": 1.661,
+            "4": 1.469,
+            "5": 1.365
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 2,
+            "zero": 89,
+            "neg": 2
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 2,
+          "sample_max_dist": 4,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 3.8,
+            "3": 4.6,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 1.926,
+            "3": 1.389,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.5,
+            "max": 1,
+            "pos": 2,
+            "zero": 2,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.87,
+            "2": 4.6,
+            "3": 6.2,
+            "4": 7.67,
+            "5": 9.0
+          },
+          "d_ball": {
+            "2": 2.202,
+            "3": 1.661,
+            "4": 1.469,
+            "5": 1.365
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 2,
+            "zero": 89,
+            "neg": 2
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 2,
+          "sample_max_dist": 4,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 3.8,
+            "3": 4.6,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 1.926,
+            "3": 1.389,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": 0,
+            "mean": 0.5,
+            "max": 1,
+            "pos": 2,
+            "zero": 2,
+            "neg": 0
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 90,
+          "final_V": 94,
+          "final_E": 93,
+          "max_undir_deg": 3,
+          "sample_max_dist": 5,
+          "mean_balls": {
+            "1": 2.8,
+            "2": 4.67,
+            "3": 6.33,
+            "4": 7.93,
+            "5": 9.47
+          },
+          "d_ball": {
+            "2": 2.222,
+            "3": 1.68,
+            "4": 1.494,
+            "5": 1.397
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 1,
+            "zero": 91,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {
+            "30": {
+              "n_events": 30,
+              "n_layers": 30,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "60": {
+              "n_events": 60,
+              "n_layers": 60,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            },
+            "90": {
+              "n_events": 90,
+              "n_layers": 90,
+              "r_obs": 1.0,
+              "d_mm_obs": 1.0,
+              "d_mm_null_mean": 1.0,
+              "d_mm_null_std": 0.0
+            }
+          }
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 3,
+          "sample_max_dist": 3,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 4.2,
+            "3": 5.0,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 2.07,
+            "3": 1.465,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 1,
+            "zero": 2,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {}
+        }
+      },
+      {
+        "motif": "M_join",
+        "rhs": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "adds_vertex": true,
+        "class": "R1_COLLAPSE_CAUSAL_INV",
+        "peaks_checked": 6,
+        "iso_r1": 6,
+        "iso_r2": 0,
+        "iso_r3": 0,
+        "plump_pass": true,
+        "plump_r3": 0,
+        "r3_witness": null,
+        "plump_witness": null,
+        "geometry": {
+          "events_executed": 1,
+          "final_V": 5,
+          "final_E": 4,
+          "max_undir_deg": 3,
+          "sample_max_dist": 3,
+          "mean_balls": {
+            "1": 2.6,
+            "2": 4.2,
+            "3": 5.0,
+            "4": 5.0,
+            "5": 5.0
+          },
+          "d_ball": {
+            "2": 2.07,
+            "3": 1.465,
+            "4": 1.161,
+            "5": 1.0
+          },
+          "forman_ricci": {
+            "min": -1,
+            "mean": 0.0,
+            "max": 1,
+            "pos": 1,
+            "zero": 2,
+            "neg": 1
+          },
+          "causal_mm_cutoffs": {}
+        }
+      }
+    ],
+    "elapsed_sec": 16.621
+  },
+  "total_elapsed_sec": 35.453
+}

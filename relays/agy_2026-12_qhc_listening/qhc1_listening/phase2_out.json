@@ -1,0 +1,200 @@
+{
+  "Theorems_A_End_F2": {
+    "chebyshev_lyapunov_ln_X2": "0",
+    "chebyshev_outside_unit_roots": 0,
+    "monomial_decoupled_count": 10,
+    "monomial_non_decoupled_count": 4,
+    "monomial_non_decoupled_rules": [
+      [
+        "ab",
+        "aa"
+      ],
+      [
+        "ba",
+        "aa"
+      ],
+      [
+        "bb",
+        "ab"
+      ],
+      [
+        "bb",
+        "ba"
+      ]
+    ],
+    "multiplier_class_counts": {
+      "0": 10,
+      "1": 10,
+      "X**2": 6,
+      "X**2 - X*Y*Z + Y**2": 2,
+      "X**2*Y**2": 2,
+      "Y**2": 6
+    },
+    "non_rank1_count": 26,
+    "origin_I_minus4_annihilated_by_non_aut": 16,
+    "origin_I_minus4_preserved_by_aut": 10,
+    "rev_sensitivity_count": 0,
+    "thue_morse_J_charpoly_at_111": "lambda*(lambda**2 - lambda + 2)",
+    "thue_morse_P_formula": "X**2 - X*Y*Z + Y**2",
+    "thue_morse_nonzero_eig_mod_sq": 2,
+    "total_rules": 36,
+    "unique_joint_P_eq_1_locus": [
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "unique_joint_locus_I_values": [
+      -2,
+      -2,
+      -2,
+      -2
+    ],
+    "zero_remainder_failures": 0
+  },
+  "Theorems_B_Context_Sensitive": {
+    "B1_flow_dims": {
+      "2": 3,
+      "3": 5,
+      "4": 9,
+      "5": 17
+    },
+    "B1_k4_unique_odd_basis": {
+      "aaba": 1,
+      "aabb": -1,
+      "abaa": -1,
+      "abab": 1,
+      "baba": -1,
+      "babb": 1,
+      "bbaa": 1,
+      "bbab": -1
+    },
+    "B1_reversal_odd_dims": {
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 3
+    },
+    "B2_0L_kill_1step": 32,
+    "B2_0L_kill_2step": 2,
+    "B2_0L_kill_2step_rules": [
+      [
+        "ab",
+        "ba"
+      ],
+      [
+        "ba",
+        "ab"
+      ]
+    ],
+    "B2_0L_preserve_perms": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "a"
+      ]
+    ],
+    "B3_R_sg_aaa_in_img": 0,
+    "B3_R_sg_charpoly": "lambda**3 - lambda**2 - 1",
+    "B3_R_sg_conjugacy_mismatches": 0,
+    "B3_R_sg_det": 1,
+    "B3_R_sg_pair_chi4_contrib": {
+      "UW": 0,
+      "VU": 0,
+      "WU": 0,
+      "WV": 1,
+      "WW": 0
+    },
+    "B3_R_sg_preds_V": [
+      "W"
+    ],
+    "B3_R_sg_psi6_minus_denom_rem": 0,
+    "B4_R_2x_chi4_ab_den": 7,
+    "B4_R_2x_chi4_ab_num": -1,
+    "B4_R_2x_chi4_pal_den": 9,
+    "B4_R_2x_chi4_pal_num": -1,
+    "B4_R_2x_eigenvalues": {
+      "-1/2 + sqrt(3)*I/2": 4,
+      "-1/2 - sqrt(3)*I/2": 4,
+      "1": 6,
+      "2": 2
+    },
+    "B4_R_2x_jordan_off_diag": 0,
+    "B5_R_lin_aa_producers": [
+      "baa"
+    ],
+    "B5_R_lin_aaa_producers_count": 0,
+    "B5_R_lin_t30_len": 41,
+    "B5_R_sym_2step_trigram_lens": {
+      "aaa": 1,
+      "aab": 2,
+      "aba": 3,
+      "abb": 4,
+      "baa": 4,
+      "bab": 3,
+      "bba": 2,
+      "bbb": 1
+    },
+    "B5_R_sym_universal_flow_residual_nonzero": 0
+  },
+  "Theorems_C_Witness_Horizon": {
+    "C1_aperiodic_count": 0,
+    "C1_max_period_observed": 7,
+    "C1_shift0_exact_state_bound": 8,
+    "C1_shift0_max_realized_period_all_8_inits": 5,
+    "C1_shift0_min_pair_image_len": 2,
+    "C1_total_local_loops_tested": 6144,
+    "C2_global_aperiodic_count": 0,
+    "C2_total_global_loops_tested": 1512,
+    "C3_comoving_aperiodic_count": 0,
+    "C3_comoving_hist_S1": {
+      "1": 476,
+      "10": 8,
+      "12": 8,
+      "13": 8,
+      "2": 516,
+      "3": 116,
+      "4": 80,
+      "5": 28,
+      "6": 176,
+      "7": 40,
+      "8": 8,
+      "9": 72
+    },
+    "C3_comoving_hist_S2": {
+      "1": 900,
+      "12": 4,
+      "2": 340,
+      "3": 144,
+      "4": 32,
+      "5": 8,
+      "6": 68,
+      "8": 4,
+      "9": 36
+    },
+    "C3_comoving_max_period_S1": 13,
+    "C3_comoving_max_period_S2": 12,
+    "C3_comoving_total_loops_tested": 3072
+  },
+  "schema": "qhc1-phase2/2",
+  "script_sha256": "dc29f4d3785e83cf"
+}

@@ -1,0 +1,557 @@
+{
+  "theorem_1_async_binary": {
+    "async_r_lin_divergence": {
+      "abb_exact_closure": [
+        "abb",
+        "bbb"
+      ],
+      "depth5_intersection": 0,
+      "max_len_abb_branch": 3,
+      "min_len_abab_branch": 4
+    },
+    "async_r_sg_witness": {
+      "all_chi4_zero": 1,
+      "breaks_aaa_avoidance": 1,
+      "chain": [
+        "ab",
+        "aab",
+        "aaab",
+        "aaaab",
+        "aaaaab",
+        "aaaaaab"
+      ]
+    },
+    "two_to_one_semigroups": {
+      "confluent_assoc": 8,
+      "divergent_nonassoc": 8,
+      "regime3": 0
+    },
+    "two_to_two_256": {
+      "cyc_counts": {
+        "CONFLUENT_MULTI_SCC": 177,
+        "CONFLUENT_ROT_SHIFT_ONLY": 6,
+        "CONFLUENT_UNIQUE_NF": 62,
+        "NONCONFLUENT": 10,
+        "TRIVIAL_ID": 1
+      },
+      "lin_counts": {
+        "CONFLUENT_MULTI_SCC": 155,
+        "CONFLUENT_UNIQUE_NF": 68,
+        "NONCONFLUENT": 32,
+        "TRIVIAL_ID": 1
+      },
+      "persistent_chiral_confluent": 0,
+      "rot_shift_only_count": 6,
+      "rot_shift_only_rules": [
+        [
+          "ab",
+          "ab",
+          "ba",
+          "aa"
+        ],
+        [
+          "ab",
+          "ab",
+          "ba",
+          "ba"
+        ],
+        [
+          "ba",
+          "ab",
+          "ba",
+          "aa"
+        ],
+        [
+          "ba",
+          "ab",
+          "ba",
+          "ab"
+        ],
+        [
+          "bb",
+          "ab",
+          "ba",
+          "ab"
+        ],
+        [
+          "bb",
+          "ab",
+          "ba",
+          "ba"
+        ]
+      ],
+      "rot_shift_z2_verified": 6
+    }
+  },
+  "theorem_2_spacefree_graphs": {
+    "euler_delta_V_minus_E": 0,
+    "overlap_partition": {
+      "M_fork": {
+        "edgeset_asymmetric": 4,
+        "edgeset_aut_conjugate": 12,
+        "ordered_asymmetric": 6,
+        "ordered_aut_conjugate": 10,
+        "total": 16
+      },
+      "M_join": {
+        "edgeset_asymmetric": 4,
+        "edgeset_aut_conjugate": 12,
+        "ordered_asymmetric": 6,
+        "ordered_aut_conjugate": 10,
+        "total": 16
+      },
+      "M_path": {
+        "edgeset_asymmetric": 6,
+        "edgeset_aut_conjugate": 10,
+        "ordered_asymmetric": 6,
+        "ordered_aut_conjugate": 10,
+        "total": 16
+      }
+    },
+    "tier2a_102_uniqueness": {
+      "labeled_intersection": 0,
+      "nonstep0_r3_survivors": [
+        {
+          "motif": "M_path",
+          "rhs": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "orb_sizes": [
+        6,
+        6
+      ],
+      "total_rules_checked": 102,
+      "unique_iso_perm_V0": [
+        1,
+        2,
+        0,
+        3
+      ]
+    },
+    "tier2b_plump_interior_obstruction": {
+      "rg1_extra_0_2_unpinned_common": 0,
+      "rg1_states_checked": [
+        600,
+        210
+      ],
+      "rg2_extra_3_0_unpinned_common": 0,
+      "rg2_states_checked": [
+        210,
+        600
+      ]
+    },
+    "tier2b_rg1_endpoint_relocation": {
+      "plump_endpoint_sink": {
+        "common_unlabeled_classes": 2,
+        "id_realized": 0,
+        "min_conv_total_depth": 8,
+        "states_g1": 500,
+        "states_g2": 500,
+        "valid_isos": 16,
+        "witness_relocation_V0": [
+          0,
+          1,
+          6,
+          3,
+          4
+        ]
+      },
+      "plump_endpoint_src": {
+        "common_unlabeled_classes": 5,
+        "id_realized": 0,
+        "min_conv_total_depth": 8,
+        "states_g1": 500,
+        "states_g2": 500,
+        "valid_isos": 48,
+        "witness_relocation_V0": [
+          0,
+          1,
+          6,
+          3,
+          4
+        ]
+      },
+      "unanchored": {
+        "common_unlabeled_classes": 3,
+        "id_realized": 0,
+        "min_conv_total_depth": 8,
+        "states_g1": 500,
+        "states_g2": 176,
+        "valid_isos": 48,
+        "witness_relocation_V0": [
+          0,
+          5,
+          2,
+          3
+        ]
+      }
+    },
+    "tier2b_rg2_endpoint_relocation": {
+      "plump_endpoint_sink": {
+        "common_unlabeled_classes": 5,
+        "id_realized": 0,
+        "min_conv_total_depth": 8,
+        "states_g1": 500,
+        "states_g2": 500,
+        "valid_isos": 48,
+        "witness_relocation_V0": [
+          0,
+          3,
+          2,
+          5,
+          4
+        ]
+      },
+      "plump_endpoint_src": {
+        "common_unlabeled_classes": 2,
+        "id_realized": 0,
+        "min_conv_total_depth": 8,
+        "states_g1": 500,
+        "states_g2": 500,
+        "valid_isos": 16,
+        "witness_relocation_V0": [
+          0,
+          1,
+          2,
+          5,
+          4
+        ]
+      },
+      "unanchored": {
+        "common_unlabeled_classes": 3,
+        "id_realized": 0,
+        "min_conv_total_depth": 8,
+        "states_g1": 176,
+        "states_g2": 500,
+        "valid_isos": 48,
+        "witness_relocation_V0": [
+          2,
+          1,
+          4,
+          3
+        ]
+      }
+    }
+  },
+  "theorem_3_comparison_algebras": {
+    "ld_magmas": {
+      "2": {
+        "braided_non_rack_count": 0,
+        "braided_ord_gt_2": 0,
+        "connected_non_abelian_quandles": [],
+        "iso_count": 6,
+        "non_abelian_quandles": 0,
+        "non_abelian_racks": 0,
+        "quandles": 1,
+        "racks": 2,
+        "total_labeled": 9
+      },
+      "3": {
+        "braided_non_rack_count": 1,
+        "braided_ord_gt_2": 3,
+        "connected_non_abelian_quandles": [
+          {
+            "h2_F2": [
+              1,
+              0
+            ],
+            "h2_F3": [
+              1,
+              0
+            ],
+            "h2_F5": [
+              1,
+              0
+            ],
+            "inn_order": 6,
+            "ord_r": 3,
+            "table": [
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                2
+              ]
+            ]
+          }
+        ],
+        "iso_count": 48,
+        "non_abelian_quandles": 1,
+        "non_abelian_racks": 1,
+        "quandles": 3,
+        "racks": 6,
+        "total_labeled": 224,
+        "unique_n3_braided_non_rack_ld": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ]
+      },
+      "4": {
+        "braided_non_rack_count": 22,
+        "braided_ord_gt_2": 28,
+        "connected_non_abelian_quandles": [
+          {
+            "h2_F2": [
+              2,
+              1
+            ],
+            "h2_F3": [
+              1,
+              0
+            ],
+            "h2_F5": [
+              1,
+              0
+            ],
+            "inn_order": 12,
+            "ord_r": 3,
+            "table": [
+              [
+                0,
+                2,
+                3,
+                1
+              ],
+              [
+                3,
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                3,
+                2,
+                0
+              ],
+              [
+                2,
+                0,
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "iso_count": 720,
+        "non_abelian_quandles": 2,
+        "non_abelian_racks": 2,
+        "quandles": 7,
+        "racks": 19,
+        "total_labeled": 14067
+      }
+    },
+    "racks_quandles_n5": {
+      "connected_non_abelian_quandles": [
+        {
+          "h2_F2": [
+            1,
+            0
+          ],
+          "h2_F3": [
+            1,
+            0
+          ],
+          "h2_F5": [
+            1,
+            0
+          ],
+          "inn_order": 10,
+          "ord_r": 4,
+          "table": [
+            [
+              0,
+              2,
+              1,
+              4,
+              3
+            ],
+            [
+              3,
+              1,
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              4,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              0,
+              3,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "h2_F2": [
+            1,
+            0
+          ],
+          "h2_F3": [
+            1,
+            0
+          ],
+          "h2_F5": [
+            1,
+            0
+          ],
+          "inn_order": 20,
+          "ord_r": 4,
+          "table": [
+            [
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            [
+              2,
+              1,
+              4,
+              0,
+              3
+            ],
+            [
+              3,
+              4,
+              2,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              1,
+              3,
+              0,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "h2_F2": [
+            1,
+            0
+          ],
+          "h2_F3": [
+            1,
+            0
+          ],
+          "h2_F5": [
+            1,
+            0
+          ],
+          "inn_order": 20,
+          "ord_r": 5,
+          "table": [
+            [
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            [
+              3,
+              1,
+              4,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              1,
+              4,
+              0,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              1,
+              0,
+              4
+            ]
+          ]
+        }
+      ],
+      "quandles": 22,
+      "racks": 74
+    },
+    "ybe_nondegenerate": {
+      "2": {
+        "involutive": 2,
+        "non_abelian": 0,
+        "non_abelian_non_involutive": 0,
+        "non_involutive": 2,
+        "total": 4
+      },
+      "3": {
+        "involutive": 5,
+        "non_abelian": 6,
+        "non_abelian_non_involutive": 6,
+        "non_involutive": 21,
+        "total": 26
+      }
+    }
+  }
+}

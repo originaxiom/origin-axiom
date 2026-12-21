@@ -1,0 +1,1187 @@
+{
+  "distinct_iso_classes_union_total": 306,
+  "families": {
+    "T_4_quandle": {
+      "family": "T_4_quandle",
+      "funnel": {
+        "C1_and_C3": 1,
+        "C1_and_indec": 1,
+        "C1_ext": 1,
+        "C1_to_C4": 1,
+        "C1_to_C4_and_indec": 1,
+        "C1_to_C5": 0,
+        "C1_to_C5_and_indec": 0,
+        "C1_to_C6": 0,
+        "C2_and_C3": 1,
+        "C2_non_ab": 1,
+        "C3_rel_r2": 1,
+        "C4_ord_sep": 1,
+        "C5_loc_ind": 0,
+        "C6_H2": 1,
+        "indecomposable": 1,
+        "total": 1,
+        "ybe_ok_count": 1
+      },
+      "n": 4,
+      "surv_C1_to_C4_pair_disagree_hist": {},
+      "surv_C1_to_C4_records": [
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 0,
+          "C6_H2": 1,
+          "det_r2_rel_left_A2": 192,
+          "det_r2_rel_left_reg0": 192,
+          "det_r2_rel_right_A2": 192,
+          "det_r2_rel_right_reg2": 192,
+          "h2_dim": 1,
+          "ind_by_m": {
+            "2": [
+              0,
+              0
+            ],
+            "3": [
+              0,
+              0
+            ],
+            "4": [
+              0,
+              0
+            ]
+          },
+          "indecomposable": 1,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "ord_l_sep": 0,
+          "ord_r": 3,
+          "ord_r_sep": 48,
+          "rho": [
+            [
+              0,
+              3,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              3,
+              0
+            ],
+            [
+              3,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              3
+            ]
+          ],
+          "ybe_ok": 1
+        }
+      ],
+      "surv_C1_to_C5_count": 0
+    },
+    "ld_n3_rL": {
+      "family": "ld_n3_rL",
+      "funnel": {
+        "C1_and_C3": 16,
+        "C1_and_indec": 15,
+        "C1_ext": 16,
+        "C1_to_C4": 1,
+        "C1_to_C4_and_indec": 1,
+        "C1_to_C5": 1,
+        "C1_to_C5_and_indec": 1,
+        "C1_to_C6": 0,
+        "C2_and_C3": 11,
+        "C2_non_ab": 11,
+        "C3_rel_r2": 41,
+        "C4_ord_sep": 1,
+        "C5_loc_ind": 2,
+        "C6_H2": 2,
+        "indecomposable": 36,
+        "total": 48,
+        "ybe_ok_count": 48
+      },
+      "n": 3,
+      "surv_C1_to_C4_pair_disagree_hist": {},
+      "surv_C1_to_C4_records": [
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 54,
+          "det_r2_rel_left_reg0": 54,
+          "det_r2_rel_right_A2": 54,
+          "det_r2_rel_right_reg2": 54,
+          "h2_dim": 0,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              0,
+              0
+            ],
+            "4": [
+              3,
+              1
+            ]
+          },
+          "indecomposable": 1,
+          "lam": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "ord_l_sep": 18,
+          "ord_r": 3,
+          "ord_r_sep": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "ybe_ok": 1
+        }
+      ],
+      "surv_C1_to_C5_count": 1
+    },
+    "ld_n3_rR": {
+      "family": "ld_n3_rR",
+      "funnel": {
+        "C1_and_C3": 16,
+        "C1_and_indec": 15,
+        "C1_ext": 16,
+        "C1_to_C4": 1,
+        "C1_to_C4_and_indec": 1,
+        "C1_to_C5": 1,
+        "C1_to_C5_and_indec": 1,
+        "C1_to_C6": 0,
+        "C2_and_C3": 11,
+        "C2_non_ab": 11,
+        "C3_rel_r2": 41,
+        "C4_ord_sep": 1,
+        "C5_loc_ind": 8,
+        "C6_H2": 2,
+        "indecomposable": 36,
+        "total": 48,
+        "ybe_ok_count": 48
+      },
+      "n": 3,
+      "surv_C1_to_C4_pair_disagree_hist": {},
+      "surv_C1_to_C4_records": [
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 54,
+          "det_r2_rel_left_reg0": 54,
+          "det_r2_rel_right_A2": 54,
+          "det_r2_rel_right_reg2": 54,
+          "h2_dim": 0,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              0,
+              0
+            ],
+            "4": [
+              3,
+              1
+            ]
+          },
+          "indecomposable": 1,
+          "lam": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "ord_l_sep": 0,
+          "ord_r": 3,
+          "ord_r_sep": 18,
+          "rho": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "ybe_ok": 1
+        }
+      ],
+      "surv_C1_to_C5_count": 1
+    },
+    "v2_n4_exch_trev": {
+      "family": "v2_n4_exch_trev",
+      "funnel": {
+        "C1_and_C3": 8,
+        "C1_and_indec": 0,
+        "C1_ext": 8,
+        "C1_to_C4": 6,
+        "C1_to_C4_and_indec": 0,
+        "C1_to_C5": 6,
+        "C1_to_C5_and_indec": 0,
+        "C1_to_C6": 2,
+        "C2_and_C3": 12,
+        "C2_non_ab": 12,
+        "C3_rel_r2": 136,
+        "C4_ord_sep": 6,
+        "C5_loc_ind": 48,
+        "C6_H2": 9,
+        "indecomposable": 7,
+        "total": 183,
+        "ybe_ok_count": 183
+      },
+      "n": 4,
+      "surv_C1_to_C4_pair_disagree_hist": {
+        "10": 4,
+        "13": 2,
+        "4": 1,
+        "6": 2,
+        "8": 6
+      },
+      "surv_C1_to_C4_records": [
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 1,
+          "det_r2_rel_left_A2": 120,
+          "det_r2_rel_left_reg0": 120,
+          "det_r2_rel_right_A2": 120,
+          "det_r2_rel_right_reg2": 120,
+          "h2_dim": 2,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              1,
+              0
+            ],
+            "4": [
+              4,
+              1
+            ]
+          },
+          "indecomposable": 0,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "ord_l_sep": 0,
+          "ord_r": 6,
+          "ord_r_sep": 18,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 120,
+          "det_r2_rel_left_reg0": 120,
+          "det_r2_rel_right_A2": 120,
+          "det_r2_rel_right_reg2": 120,
+          "h2_dim": -1,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              1,
+              0
+            ],
+            "4": [
+              4,
+              1
+            ]
+          },
+          "indecomposable": 0,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "ord_l_sep": 0,
+          "ord_r": 6,
+          "ord_r_sep": 30,
+          "rho": [
+            [
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              2,
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 1,
+          "det_r2_rel_left_A2": 120,
+          "det_r2_rel_left_reg0": 120,
+          "det_r2_rel_right_A2": 120,
+          "det_r2_rel_right_reg2": 120,
+          "h2_dim": 2,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              1,
+              0
+            ],
+            "4": [
+              4,
+              1
+            ]
+          },
+          "indecomposable": 0,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "ord_l_sep": 18,
+          "ord_r": 6,
+          "ord_r_sep": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 120,
+          "det_r2_rel_left_reg0": 120,
+          "det_r2_rel_right_A2": 120,
+          "det_r2_rel_right_reg2": 120,
+          "h2_dim": -1,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              1,
+              0
+            ],
+            "4": [
+              4,
+              1
+            ]
+          },
+          "indecomposable": 0,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              3,
+              0
+            ]
+          ],
+          "ord_l_sep": 12,
+          "ord_r": 6,
+          "ord_r_sep": 0,
+          "rho": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 120,
+          "det_r2_rel_left_reg0": 120,
+          "det_r2_rel_right_A2": 120,
+          "det_r2_rel_right_reg2": 120,
+          "h2_dim": -1,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              1,
+              0
+            ],
+            "4": [
+              4,
+              1
+            ]
+          },
+          "indecomposable": 0,
+          "lam": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ]
+          ],
+          "ord_l_sep": 0,
+          "ord_r": 6,
+          "ord_r_sep": 12,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              3,
+              0
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 120,
+          "det_r2_rel_left_reg0": 120,
+          "det_r2_rel_right_A2": 120,
+          "det_r2_rel_right_reg2": 120,
+          "h2_dim": -1,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              1,
+              0
+            ],
+            "4": [
+              4,
+              1
+            ]
+          },
+          "indecomposable": 0,
+          "lam": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "ord_l_sep": 30,
+          "ord_r": 6,
+          "ord_r_sep": 0,
+          "rho": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "ybe_ok": 1
+        }
+      ],
+      "surv_C1_to_C5_count": 6
+    },
+    "ybe_n2": {
+      "family": "ybe_n2",
+      "funnel": {
+        "C1_and_C3": 0,
+        "C1_and_indec": 0,
+        "C1_ext": 0,
+        "C1_to_C4": 0,
+        "C1_to_C4_and_indec": 0,
+        "C1_to_C5": 0,
+        "C1_to_C5_and_indec": 0,
+        "C1_to_C6": 0,
+        "C2_and_C3": 0,
+        "C2_non_ab": 0,
+        "C3_rel_r2": 0,
+        "C4_ord_sep": 0,
+        "C5_loc_ind": 0,
+        "C6_H2": 1,
+        "indecomposable": 3,
+        "total": 4,
+        "ybe_ok_count": 4
+      },
+      "n": 2,
+      "surv_C1_to_C4_pair_disagree_hist": {},
+      "surv_C1_to_C4_records": [],
+      "surv_C1_to_C5_count": 0
+    },
+    "ybe_n3": {
+      "family": "ybe_n3",
+      "funnel": {
+        "C1_and_C3": 6,
+        "C1_and_indec": 6,
+        "C1_ext": 6,
+        "C1_to_C4": 4,
+        "C1_to_C4_and_indec": 4,
+        "C1_to_C5": 4,
+        "C1_to_C5_and_indec": 4,
+        "C1_to_C6": 0,
+        "C2_and_C3": 6,
+        "C2_non_ab": 6,
+        "C3_rel_r2": 14,
+        "C4_ord_sep": 4,
+        "C5_loc_ind": 9,
+        "C6_H2": 3,
+        "indecomposable": 10,
+        "total": 26,
+        "ybe_ok_count": 26
+      },
+      "n": 3,
+      "surv_C1_to_C4_pair_disagree_hist": {
+        "6": 4,
+        "9": 2
+      },
+      "surv_C1_to_C4_records": [
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 54,
+          "det_r2_rel_left_reg0": 54,
+          "det_r2_rel_right_A2": 54,
+          "det_r2_rel_right_reg2": 54,
+          "h2_dim": 0,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              0,
+              0
+            ],
+            "4": [
+              3,
+              1
+            ]
+          },
+          "indecomposable": 1,
+          "lam": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "ord_l_sep": 0,
+          "ord_r": 3,
+          "ord_r_sep": 18,
+          "rho": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 54,
+          "det_r2_rel_left_reg0": 54,
+          "det_r2_rel_right_A2": 54,
+          "det_r2_rel_right_reg2": 54,
+          "h2_dim": 0,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              0,
+              0
+            ],
+            "4": [
+              3,
+              1
+            ]
+          },
+          "indecomposable": 1,
+          "lam": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "ord_l_sep": 18,
+          "ord_r": 3,
+          "ord_r_sep": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 54,
+          "det_r2_rel_left_reg0": 54,
+          "det_r2_rel_right_A2": 54,
+          "det_r2_rel_right_reg2": 54,
+          "h2_dim": -1,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              0,
+              0
+            ],
+            "4": [
+              3,
+              1
+            ]
+          },
+          "indecomposable": 1,
+          "lam": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "ord_l_sep": 18,
+          "ord_r": 3,
+          "ord_r_sep": 0,
+          "rho": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "ybe_ok": 1
+        },
+        {
+          "C1_ext": 1,
+          "C2_non_ab": 1,
+          "C3_rel_r2": 1,
+          "C4_ord_sep": 1,
+          "C5_loc_ind": 1,
+          "C6_H2": 0,
+          "det_r2_rel_left_A2": 54,
+          "det_r2_rel_left_reg0": 54,
+          "det_r2_rel_right_A2": 54,
+          "det_r2_rel_right_reg2": 54,
+          "h2_dim": -1,
+          "ind_by_m": {
+            "2": [
+              1,
+              0
+            ],
+            "3": [
+              0,
+              0
+            ],
+            "4": [
+              3,
+              1
+            ]
+          },
+          "indecomposable": 1,
+          "lam": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "ord_l_sep": 0,
+          "ord_r": 3,
+          "ord_r_sep": 18,
+          "rho": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "ybe_ok": 1
+        }
+      ],
+      "surv_C1_to_C5_count": 4
+    },
+    "ybe_n4_involutive": {
+      "family": "ybe_n4_involutive",
+      "funnel": {
+        "C1_and_C3": 0,
+        "C1_and_indec": 2,
+        "C1_ext": 2,
+        "C1_to_C4": 0,
+        "C1_to_C4_and_indec": 0,
+        "C1_to_C5": 0,
+        "C1_to_C5_and_indec": 0,
+        "C1_to_C6": 0,
+        "C2_and_C3": 0,
+        "C2_non_ab": 2,
+        "C3_rel_r2": 0,
+        "C4_ord_sep": 0,
+        "C5_loc_ind": 0,
+        "C6_H2": 1,
+        "indecomposable": 5,
+        "total": 23,
+        "ybe_ok_count": 23
+      },
+      "n": 4,
+      "surv_C1_to_C4_pair_disagree_hist": {},
+      "surv_C1_to_C4_records": [],
+      "surv_C1_to_C5_count": 0
+    }
+  },
+  "family_evaluations_sum": 333,
+  "total_elapsed_ms": 1665
+}

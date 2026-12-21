@@ -1,0 +1,1826 @@
+{
+  "benchmarks": {
+    "amv2022_irretractable_involutive_ybe_234": [
+      0,
+      0,
+      2
+    ],
+    "oeis_A001329_magmas_23": [
+      10,
+      3330
+    ],
+    "oeis_A226172_faithful_connected_quandles_2345": [
+      0,
+      1,
+      1,
+      3
+    ],
+    "oeis_A290887_involutive_ybe_234": [
+      2,
+      5,
+      23
+    ]
+  },
+  "part_1a_retraction_extensionality": {
+    "v2_n4_exch_trev_iso": {
+      "all_congruence_ok": true,
+      "core_size_hist": {
+        "1": 175,
+        "4": 8
+      },
+      "depth_core_hist": {
+        "d0_c4": 8,
+        "d1_c1": 11,
+        "d2_c1": 156,
+        "d3_c1": 8
+      },
+      "irretractable_abelian": 0,
+      "irretractable_involutive": 0,
+      "irretractable_non_ab": 8,
+      "irretractable_non_involutive": 8,
+      "irretractable_pair_disagree_hist": {
+        "10": 4,
+        "12": 4,
+        "13": 2,
+        "4": 1,
+        "6": 3,
+        "8": 14
+      },
+      "irretractable_records": [
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              2,
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3,
+              1
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3,
+              1
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              3,
+              0
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              1,
+              3,
+              0
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        }
+      ],
+      "irretractable_total": 8,
+      "multipermutation_total": 175,
+      "non_abelian_multipermutation": 4,
+      "non_abelian_retractable_to_core_gt1": 0,
+      "non_abelian_total": 12,
+      "total": 183
+    },
+    "v2_n4_exch_trev_labeled_irretractable": 80,
+    "v2_n4_exch_trev_labeled_irretractable_non_ab": 80,
+    "v2_n4_exch_trev_labeled_total": 1272,
+    "ybe_n2": {
+      "all_congruence_ok": true,
+      "core_size_hist": {
+        "1": 4
+      },
+      "depth_core_hist": {
+        "d1_c1": 4
+      },
+      "irretractable_abelian": 0,
+      "irretractable_involutive": 0,
+      "irretractable_non_ab": 0,
+      "irretractable_non_involutive": 0,
+      "irretractable_pair_disagree_hist": {},
+      "irretractable_records": [],
+      "irretractable_total": 0,
+      "multipermutation_total": 4,
+      "non_abelian_multipermutation": 0,
+      "non_abelian_retractable_to_core_gt1": 0,
+      "non_abelian_total": 0,
+      "total": 4
+    },
+    "ybe_n3": {
+      "all_congruence_ok": true,
+      "core_size_hist": {
+        "1": 20,
+        "3": 6
+      },
+      "depth_core_hist": {
+        "d0_c3": 6,
+        "d1_c1": 8,
+        "d2_c1": 12
+      },
+      "irretractable_abelian": 0,
+      "irretractable_involutive": 0,
+      "irretractable_non_ab": 6,
+      "irretractable_non_involutive": 6,
+      "irretractable_pair_disagree_hist": {
+        "6": 5,
+        "8": 8,
+        "9": 2
+      },
+      "irretractable_records": [
+        {
+          "congruence_ok": true,
+          "core_size": 3,
+          "first_quotient_size": 3,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "multipermutation": false,
+          "n": 3,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "sizes_chain": [
+            3
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 3,
+          "first_quotient_size": 3,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "multipermutation": false,
+          "n": 3,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "sizes_chain": [
+            3
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 3,
+          "first_quotient_size": 3,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "multipermutation": false,
+          "n": 3,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "sizes_chain": [
+            3
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 3,
+          "first_quotient_size": 3,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "multipermutation": false,
+          "n": 3,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "sizes_chain": [
+            3
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 3,
+          "first_quotient_size": 3,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "multipermutation": false,
+          "n": 3,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "sizes_chain": [
+            3
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 3,
+          "first_quotient_size": 3,
+          "group_order": 6,
+          "involutive": false,
+          "irretractable": true,
+          "lam": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "multipermutation": false,
+          "n": 3,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "sizes_chain": [
+            3
+          ]
+        }
+      ],
+      "irretractable_total": 6,
+      "multipermutation_total": 20,
+      "non_abelian_multipermutation": 0,
+      "non_abelian_retractable_to_core_gt1": 0,
+      "non_abelian_total": 6,
+      "total": 26
+    },
+    "ybe_n4_involutive": {
+      "all_congruence_ok": true,
+      "core_size_hist": {
+        "1": 21,
+        "4": 2
+      },
+      "depth_core_hist": {
+        "d0_c4": 2,
+        "d1_c1": 5,
+        "d2_c1": 14,
+        "d3_c1": 2
+      },
+      "irretractable_abelian": 0,
+      "irretractable_involutive": 2,
+      "irretractable_non_ab": 2,
+      "irretractable_non_involutive": 0,
+      "irretractable_pair_disagree_hist": {
+        "15": 1
+      },
+      "irretractable_records": [
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 24,
+          "involutive": true,
+          "irretractable": true,
+          "lam": [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              1,
+              0
+            ],
+            [
+              3,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              3
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              0,
+              3,
+              2,
+              1
+            ],
+            [
+              3,
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              3,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              3
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        },
+        {
+          "congruence_ok": true,
+          "core_size": 4,
+          "first_quotient_size": 4,
+          "group_order": 24,
+          "involutive": true,
+          "irretractable": true,
+          "lam": [
+            [
+              1,
+              0,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              2,
+              0,
+              1
+            ]
+          ],
+          "multipermutation": false,
+          "n": 4,
+          "non_abelian": true,
+          "retraction_depth": 0,
+          "rho": [
+            [
+              3,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              2,
+              0,
+              3,
+              1
+            ]
+          ],
+          "sizes_chain": [
+            4
+          ]
+        }
+      ],
+      "irretractable_total": 2,
+      "multipermutation_total": 21,
+      "non_abelian_multipermutation": 0,
+      "non_abelian_retractable_to_core_gt1": 0,
+      "non_abelian_total": 2,
+      "total": 23
+    }
+  },
+  "part_1b_self_closed_extensional_magmas": {
+    "conj_s3_n6_witness": {
+      "action_closed": true,
+      "associative": false,
+      "bijective": true,
+      "connected": false,
+      "idempotent": true,
+      "ld": true,
+      "left_ext": true,
+      "left_semigroup_size": 6,
+      "n": 6,
+      "non_comm": true,
+      "orbit_sizes": [
+        1,
+        2,
+        3
+      ],
+      "right_ext": true,
+      "two_sided_ext": true
+    },
+    "connected_quandles_n5": {
+      "candidates_checked": 6769,
+      "connected_quandles": 3,
+      "faithful_action_closed_connected_quandles": 0,
+      "faithful_connected_quandles": 3,
+      "inn_orders": [
+        10,
+        20,
+        20
+      ],
+      "n": 5,
+      "records": [
+        {
+          "action_closed": false,
+          "faithful": true,
+          "inn_order": 10,
+          "table": [
+            [
+              0,
+              2,
+              1,
+              4,
+              3
+            ],
+            [
+              3,
+              1,
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              4,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              0,
+              3,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "action_closed": false,
+          "faithful": true,
+          "inn_order": 20,
+          "table": [
+            [
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            [
+              2,
+              1,
+              4,
+              0,
+              3
+            ],
+            [
+              3,
+              4,
+              2,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              1,
+              3,
+              0,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "action_closed": false,
+          "faithful": true,
+          "inn_order": 20,
+          "table": [
+            [
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            [
+              3,
+              1,
+              4,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              1,
+              4,
+              0,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              1,
+              0,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "magma_n2": {
+      "counts": {
+        "action_closed": 7,
+        "associative": 5,
+        "bijective": 3,
+        "idempotent": 3,
+        "ld": 6,
+        "left_ext": 7,
+        "left_ext_AND_action_closed": 5,
+        "left_ext_AND_action_closed_AND_bijective": 1,
+        "left_ext_AND_action_closed_AND_ld": 3,
+        "left_ext_AND_action_closed_AND_ld_AND_idem": 2,
+        "left_ext_AND_action_closed_AND_ld_AND_non_comm": 2,
+        "left_ext_AND_action_closed_AND_non_comm": 3,
+        "left_ext_AND_associative": 3,
+        "left_ext_AND_ld": 3,
+        "left_ext_AND_ld_AND_non_comm": 2,
+        "non_comm": 6,
+        "right_ext": 7,
+        "total_iso": 10,
+        "two_sided_ext": 9
+      },
+      "ld_extensional_summary": {
+        "ld_action_closed": 5,
+        "ld_left_ext": 3,
+        "ld_left_ext_AND_action_closed": 3,
+        "ld_right_ext": 4,
+        "ld_total": 6,
+        "ld_two_sided_ext": 5
+      },
+      "left_ext_AND_action_closed_AND_ld_records": [
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 2,
+          "non_comm": false,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 2,
+          "non_comm": true,
+          "right_ext": false,
+          "table": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": false,
+          "bijective": false,
+          "idempotent": false,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 2,
+          "non_comm": true,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "two_sided_ext": true
+        }
+      ],
+      "n": 2
+    },
+    "magma_n3": {
+      "counts": {
+        "action_closed": 144,
+        "associative": 24,
+        "bijective": 44,
+        "idempotent": 138,
+        "ld": 48,
+        "left_ext": 2969,
+        "left_ext_AND_action_closed": 94,
+        "left_ext_AND_action_closed_AND_bijective": 2,
+        "left_ext_AND_action_closed_AND_ld": 11,
+        "left_ext_AND_action_closed_AND_ld_AND_idem": 7,
+        "left_ext_AND_action_closed_AND_ld_AND_non_comm": 9,
+        "left_ext_AND_action_closed_AND_non_comm": 84,
+        "left_ext_AND_associative": 12,
+        "left_ext_AND_ld": 16,
+        "left_ext_AND_ld_AND_bijective": 1,
+        "left_ext_AND_ld_AND_non_comm": 13,
+        "non_comm": 3201,
+        "right_ext": 2969,
+        "total_iso": 3330,
+        "two_sided_ext": 3290
+      },
+      "ld_extensional_summary": {
+        "ld_action_closed": 37,
+        "ld_left_ext": 16,
+        "ld_left_ext_AND_action_closed": 11,
+        "ld_right_ext": 28,
+        "ld_total": 48,
+        "ld_two_sided_ext": 37
+      },
+      "left_ext_AND_action_closed_AND_ld_records": [
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": false,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": false,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": false,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": false,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": false,
+          "bijective": false,
+          "idempotent": false,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": false,
+          "bijective": false,
+          "idempotent": false,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": true,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": false,
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": false,
+          "bijective": false,
+          "idempotent": false,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": false,
+          "bijective": false,
+          "idempotent": true,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "two_sided_ext": true
+        },
+        {
+          "action_closed": true,
+          "associative": false,
+          "bijective": false,
+          "idempotent": false,
+          "ld": true,
+          "left_ext": true,
+          "left_semigroup_size": 3,
+          "non_comm": true,
+          "right_ext": true,
+          "table": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "two_sided_ext": true
+        }
+      ],
+      "n": 3
+    },
+    "magma_n4_bijective_action_closed_extensional": {
+      "associative_count_and_records": [
+        {
+          "non_comm": false,
+          "table": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              0,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              0,
+              1
+            ],
+            [
+              3,
+              2,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "non_comm": false,
+          "table": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              0,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              1,
+              0
+            ],
+            [
+              3,
+              2,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "composition_closed_4subgroups_in_S4": 7,
+      "counts": {
+        "associative": 2,
+        "non_comm": 8,
+        "total_bijective_left_ext_action_closed_iso": 10
+      },
+      "ld_records": [],
+      "s4_4subsets_checked": 10626
+    },
+    "racks_n2_to_n4": {
+      "2": {
+        "connected_quandle_inn_orders": [],
+        "connected_quandles": 0,
+        "faithful_action_closed_racks": 0,
+        "faithful_connected_quandles": 0,
+        "faithful_quandles": 0,
+        "faithful_racks": 0,
+        "quandles": 1,
+        "total_racks": 2
+      },
+      "3": {
+        "connected_quandle_inn_orders": [
+          6
+        ],
+        "connected_quandles": 1,
+        "faithful_action_closed_racks": 0,
+        "faithful_connected_quandles": 1,
+        "faithful_quandles": 1,
+        "faithful_racks": 1,
+        "quandles": 3,
+        "total_racks": 6
+      },
+      "4": {
+        "connected_quandle_inn_orders": [
+          12
+        ],
+        "connected_quandles": 1,
+        "faithful_action_closed_racks": 0,
+        "faithful_connected_quandles": 1,
+        "faithful_quandles": 2,
+        "faithful_racks": 2,
+        "quandles": 7,
+        "total_racks": 19
+      }
+    }
+  },
+  "total_elapsed_ms": 1980
+}

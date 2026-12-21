@@ -1,0 +1,1387 @@
+{
+  "results": {
+    "Cyc_3": {
+      "2": {
+        "algebra": "Cyc_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 6,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 1,
+        "n": 3,
+        "n_nodes": 9,
+        "pair_bijective": true,
+        "scc_count": 6,
+        "scc_size_hist": {
+          "1": 3,
+          "2": 3
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 9,
+        "terminal_sink_sccs": 6,
+        "wcc_count": 6,
+        "wcc_size_hist": {
+          "1": 3,
+          "2": 3
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "Cyc_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 10,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 3,
+        "n": 3,
+        "n_nodes": 27,
+        "pair_bijective": true,
+        "scc_count": 10,
+        "scc_size_hist": {
+          "1": 3,
+          "3": 6,
+          "6": 1
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 7,
+          "states_with_complement_twist": 18
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 27,
+        "terminal_sink_sccs": 10,
+        "wcc_count": 10,
+        "wcc_size_hist": {
+          "1": 3,
+          "3": 6,
+          "6": 1
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "Cyc_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 15,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 5,
+        "n": 3,
+        "n_nodes": 81,
+        "pair_bijective": true,
+        "scc_count": 15,
+        "scc_size_hist": {
+          "1": 3,
+          "12": 3,
+          "4": 6,
+          "6": 3
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 12,
+          "states_with_complement_twist": 72
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 12,
+          "states_with_complement_twist": 54
+        },
+        "terminal_sink_nodes": 81,
+        "terminal_sink_sccs": 15,
+        "wcc_count": 15,
+        "wcc_size_hist": {
+          "1": 3,
+          "12": 3,
+          "4": 6,
+          "6": 3
+        },
+        "ybe_ok": true
+      },
+      "5": {
+        "algebra": "Cyc_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 21,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 5,
+        "max_scc_diameter": 8,
+        "n": 3,
+        "n_nodes": 243,
+        "pair_bijective": true,
+        "scc_count": 21,
+        "scc_size_hist": {
+          "1": 3,
+          "10": 6,
+          "20": 3,
+          "30": 3,
+          "5": 6
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 18,
+          "states_with_complement_twist": 234
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 18,
+          "states_with_complement_twist": 216
+        },
+        "terminal_sink_nodes": 243,
+        "terminal_sink_sccs": 21,
+        "wcc_count": 21,
+        "wcc_size_hist": {
+          "1": 3,
+          "10": 6,
+          "20": 3,
+          "30": 3,
+          "5": 6
+        },
+        "ybe_ok": true
+      }
+    },
+    "M_3_star_L": {
+      "2": {
+        "algebra": "M_3_star_L",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 3,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 9,
+        "pair_bijective": false,
+        "scc_count": 9,
+        "scc_size_hist": {
+          "1": 9
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "3": 3
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "M_3_star_L",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 8,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 27,
+        "pair_bijective": false,
+        "scc_count": 27,
+        "scc_size_hist": {
+          "1": 27
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "9": 3
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "M_3_star_L",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 16,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 81,
+        "pair_bijective": false,
+        "scc_count": 81,
+        "scc_size_hist": {
+          "1": 81
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "27": 3
+        },
+        "ybe_ok": true
+      },
+      "5": {
+        "algebra": "M_3_star_L",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 28,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 5,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 243,
+        "pair_bijective": false,
+        "scc_count": 243,
+        "scc_size_hist": {
+          "1": 243
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "81": 3
+        },
+        "ybe_ok": true
+      }
+    },
+    "M_3_star_R": {
+      "2": {
+        "algebra": "M_3_star_R",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 5,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 3,
+        "n": 3,
+        "n_nodes": 9,
+        "pair_bijective": true,
+        "scc_count": 5,
+        "scc_size_hist": {
+          "1": 3,
+          "2": 1,
+          "4": 1
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 1,
+          "states_with_complement_twist": 2
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 9,
+        "terminal_sink_sccs": 5,
+        "wcc_count": 5,
+        "wcc_size_hist": {
+          "1": 3,
+          "2": 1,
+          "4": 1
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "M_3_star_R",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 7,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 6,
+        "n": 3,
+        "n_nodes": 27,
+        "pair_bijective": true,
+        "scc_count": 7,
+        "scc_size_hist": {
+          "1": 3,
+          "12": 1,
+          "3": 2,
+          "6": 1
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 4,
+          "states_with_complement_twist": 20
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 2,
+          "states_with_complement_twist": 10
+        },
+        "terminal_sink_nodes": 27,
+        "terminal_sink_sccs": 7,
+        "wcc_count": 7,
+        "wcc_size_hist": {
+          "1": 3,
+          "12": 1,
+          "3": 2,
+          "6": 1
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "M_3_star_R",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 9,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 9,
+        "n": 3,
+        "n_nodes": 81,
+        "pair_bijective": true,
+        "scc_count": 9,
+        "scc_size_hist": {
+          "1": 3,
+          "24": 1,
+          "32": 1,
+          "4": 2,
+          "6": 1,
+          "8": 1
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 6,
+          "states_with_complement_twist": 74
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 6,
+          "states_with_complement_twist": 64
+        },
+        "terminal_sink_nodes": 81,
+        "terminal_sink_sccs": 9,
+        "wcc_count": 9,
+        "wcc_size_hist": {
+          "1": 3,
+          "24": 1,
+          "32": 1,
+          "4": 2,
+          "6": 1,
+          "8": 1
+        },
+        "ybe_ok": true
+      },
+      "5": {
+        "algebra": "M_3_star_R",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 11,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 5,
+        "max_scc_diameter": 12,
+        "n": 3,
+        "n_nodes": 243,
+        "pair_bijective": true,
+        "scc_count": 11,
+        "scc_size_hist": {
+          "1": 3,
+          "10": 3,
+          "40": 1,
+          "5": 2,
+          "80": 2
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 8,
+          "states_with_complement_twist": 236
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 8,
+          "states_with_complement_twist": 226
+        },
+        "terminal_sink_nodes": 243,
+        "terminal_sink_sccs": 11,
+        "wcc_count": 11,
+        "wcc_size_hist": {
+          "1": 3,
+          "10": 3,
+          "40": 1,
+          "5": 2,
+          "80": 2
+        },
+        "ybe_ok": true
+      }
+    },
+    "M_3_star_U": {
+      "2": {
+        "algebra": "M_3_star_U",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 3,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 9,
+        "pair_bijective": false,
+        "scc_count": 9,
+        "scc_size_hist": {
+          "1": 9
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "3": 3
+        },
+        "ybe_ok": false
+      },
+      "3": {
+        "algebra": "M_3_star_U",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 7,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 27,
+        "pair_bijective": false,
+        "scc_count": 27,
+        "scc_size_hist": {
+          "1": 27
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "9": 3
+        },
+        "ybe_ok": false
+      },
+      "4": {
+        "algebra": "M_3_star_U",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 14,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 81,
+        "pair_bijective": false,
+        "scc_count": 81,
+        "scc_size_hist": {
+          "1": 81
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "27": 3
+        },
+        "ybe_ok": false
+      },
+      "5": {
+        "algebra": "M_3_star_U",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 24,
+        "distinct_wcc_count": 3,
+        "global_reversal_exceptions": null,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 5,
+        "max_scc_diameter": 0,
+        "n": 3,
+        "n_nodes": 243,
+        "pair_bijective": false,
+        "scc_count": 243,
+        "scc_size_hist": {
+          "1": 243
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 3,
+        "terminal_sink_sccs": 3,
+        "wcc_count": 3,
+        "wcc_size_hist": {
+          "81": 3
+        },
+        "ybe_ok": false
+      }
+    },
+    "R_3": {
+      "2": {
+        "algebra": "R_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 5,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 1,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 2,
+        "n": 3,
+        "n_nodes": 9,
+        "pair_bijective": true,
+        "scc_count": 5,
+        "scc_size_hist": {
+          "1": 3,
+          "3": 2
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 9,
+        "terminal_sink_sccs": 5,
+        "wcc_count": 5,
+        "wcc_size_hist": {
+          "1": 3,
+          "3": 2
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "R_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 6,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 4,
+        "n": 3,
+        "n_nodes": 27,
+        "pair_bijective": true,
+        "scc_count": 6,
+        "scc_size_hist": {
+          "1": 3,
+          "8": 3
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 3,
+          "states_with_complement_twist": 24
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 27,
+        "terminal_sink_sccs": 6,
+        "wcc_count": 6,
+        "wcc_size_hist": {
+          "1": 3,
+          "8": 3
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "R_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 6,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 3,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 1,
+        "m": 4,
+        "max_scc_diameter": 8,
+        "n": 3,
+        "n_nodes": 81,
+        "pair_bijective": true,
+        "scc_count": 6,
+        "scc_size_hist": {
+          "1": 3,
+          "24": 1,
+          "27": 2
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 3,
+          "states_with_complement_twist": 78
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 3,
+          "states_with_complement_twist": 78
+        },
+        "terminal_sink_nodes": 81,
+        "terminal_sink_sccs": 6,
+        "wcc_count": 6,
+        "wcc_size_hist": {
+          "1": 3,
+          "24": 1,
+          "27": 2
+        },
+        "ybe_ok": true
+      },
+      "5": {
+        "algebra": "R_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 6,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 5,
+        "max_scc_diameter": 10,
+        "n": 3,
+        "n_nodes": 243,
+        "pair_bijective": true,
+        "scc_count": 6,
+        "scc_size_hist": {
+          "1": 3,
+          "80": 3
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 3,
+          "states_with_complement_twist": 240
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 3,
+          "states_with_complement_twist": 240
+        },
+        "terminal_sink_nodes": 243,
+        "terminal_sink_sccs": 6,
+        "wcc_count": 6,
+        "wcc_size_hist": {
+          "1": 3,
+          "80": 3
+        },
+        "ybe_ok": true
+      }
+    },
+    "T_4": {
+      "2": {
+        "algebra": "T_4",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 8,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 2,
+        "n": 4,
+        "n_nodes": 16,
+        "pair_bijective": true,
+        "scc_count": 8,
+        "scc_size_hist": {
+          "1": 4,
+          "3": 4
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 16,
+        "terminal_sink_sccs": 8,
+        "wcc_count": 8,
+        "wcc_size_hist": {
+          "1": 4,
+          "3": 4
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "T_4",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 11,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 4,
+        "n": 4,
+        "n_nodes": 64,
+        "pair_bijective": true,
+        "scc_count": 11,
+        "scc_size_hist": {
+          "1": 4,
+          "12": 1,
+          "8": 6
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 7,
+          "states_with_complement_twist": 48
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 64,
+        "terminal_sink_sccs": 11,
+        "wcc_count": 11,
+        "wcc_size_hist": {
+          "1": 4,
+          "12": 1,
+          "8": 6
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "T_4",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 12,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 8,
+        "n": 4,
+        "n_nodes": 256,
+        "pair_bijective": true,
+        "scc_count": 12,
+        "scc_size_hist": {
+          "1": 4,
+          "27": 4,
+          "36": 4
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 8,
+          "states_with_complement_twist": 252
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 8,
+          "states_with_complement_twist": 192
+        },
+        "terminal_sink_nodes": 256,
+        "terminal_sink_sccs": 12,
+        "wcc_count": 12,
+        "wcc_size_hist": {
+          "1": 4,
+          "27": 4,
+          "36": 4
+        },
+        "ybe_ok": true
+      }
+    },
+    "T_4_coc": {
+      "2": {
+        "algebra": "T_4_coc",
+        "cocycle_holonomy": {
+          "base_states_total": 16,
+          "disjoint_sheet_base_orbits": 4,
+          "merged_base_orbits": 4,
+          "states_with_disjoint_sheets": 4,
+          "states_with_pure_phase_flip_loop": 12
+        },
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 12,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 4,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 4,
+        "m": 2,
+        "max_scc_diameter": 5,
+        "n": 4,
+        "n_nodes": 32,
+        "pair_bijective": true,
+        "scc_count": 12,
+        "scc_size_hist": {
+          "1": 8,
+          "6": 4
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 4,
+          "states_with_complement_twist": 24
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 32,
+        "terminal_sink_sccs": 12,
+        "wcc_count": 12,
+        "wcc_size_hist": {
+          "1": 8,
+          "6": 4
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "T_4_coc",
+        "cocycle_holonomy": {
+          "base_states_total": 64,
+          "disjoint_sheet_base_orbits": 4,
+          "merged_base_orbits": 7,
+          "states_with_disjoint_sheets": 4,
+          "states_with_pure_phase_flip_loop": 60
+        },
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 15,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 4,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 4,
+        "m": 3,
+        "max_scc_diameter": 7,
+        "n": 4,
+        "n_nodes": 128,
+        "pair_bijective": true,
+        "scc_count": 15,
+        "scc_size_hist": {
+          "1": 8,
+          "16": 6,
+          "24": 1
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 7,
+          "states_with_complement_twist": 120
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 7,
+          "states_with_complement_twist": 120
+        },
+        "terminal_sink_nodes": 128,
+        "terminal_sink_sccs": 15,
+        "wcc_count": 15,
+        "wcc_size_hist": {
+          "1": 8,
+          "16": 6,
+          "24": 1
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "T_4_coc",
+        "cocycle_holonomy": {
+          "base_states_total": 256,
+          "disjoint_sheet_base_orbits": 4,
+          "merged_base_orbits": 8,
+          "states_with_disjoint_sheets": 4,
+          "states_with_pure_phase_flip_loop": 252
+        },
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 16,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 4,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 4,
+        "m": 4,
+        "max_scc_diameter": 10,
+        "n": 4,
+        "n_nodes": 512,
+        "pair_bijective": true,
+        "scc_count": 16,
+        "scc_size_hist": {
+          "1": 8,
+          "54": 4,
+          "72": 4
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 8,
+          "states_with_complement_twist": 504
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 8,
+          "states_with_complement_twist": 504
+        },
+        "terminal_sink_nodes": 512,
+        "terminal_sink_sccs": 16,
+        "wcc_count": 16,
+        "wcc_size_hist": {
+          "1": 8,
+          "54": 4,
+          "72": 4
+        },
+        "ybe_ok": true
+      }
+    },
+    "Triv_3": {
+      "2": {
+        "algebra": "Triv_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 6,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 1,
+        "n": 3,
+        "n_nodes": 9,
+        "pair_bijective": true,
+        "scc_count": 6,
+        "scc_size_hist": {
+          "1": 3,
+          "2": 3
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 9,
+        "terminal_sink_sccs": 6,
+        "wcc_count": 6,
+        "wcc_size_hist": {
+          "1": 3,
+          "2": 3
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "Triv_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 10,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 3,
+        "n": 3,
+        "n_nodes": 27,
+        "pair_bijective": true,
+        "scc_count": 10,
+        "scc_size_hist": {
+          "1": 3,
+          "3": 6,
+          "6": 1
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 7,
+          "states_with_complement_twist": 18
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 27,
+        "terminal_sink_sccs": 10,
+        "wcc_count": 10,
+        "wcc_size_hist": {
+          "1": 3,
+          "3": 6,
+          "6": 1
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "Triv_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 15,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 5,
+        "n": 3,
+        "n_nodes": 81,
+        "pair_bijective": true,
+        "scc_count": 15,
+        "scc_size_hist": {
+          "1": 3,
+          "12": 3,
+          "4": 6,
+          "6": 3
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 12,
+          "states_with_complement_twist": 72
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 12,
+          "states_with_complement_twist": 54
+        },
+        "terminal_sink_nodes": 81,
+        "terminal_sink_sccs": 15,
+        "wcc_count": 15,
+        "wcc_size_hist": {
+          "1": 3,
+          "12": 3,
+          "4": 6,
+          "6": 3
+        },
+        "ybe_ok": true
+      },
+      "5": {
+        "algebra": "Triv_3",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 21,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 5,
+        "max_scc_diameter": 8,
+        "n": 3,
+        "n_nodes": 243,
+        "pair_bijective": true,
+        "scc_count": 21,
+        "scc_size_hist": {
+          "1": 3,
+          "10": 6,
+          "20": 3,
+          "30": 3,
+          "5": 6
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 18,
+          "states_with_complement_twist": 234
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 18,
+          "states_with_complement_twist": 216
+        },
+        "terminal_sink_nodes": 243,
+        "terminal_sink_sccs": 21,
+        "wcc_count": 21,
+        "wcc_size_hist": {
+          "1": 3,
+          "10": 6,
+          "20": 3,
+          "30": 3,
+          "5": 6
+        },
+        "ybe_ok": true
+      }
+    },
+    "Triv_4": {
+      "2": {
+        "algebra": "Triv_4",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 10,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 1,
+        "n": 4,
+        "n_nodes": 16,
+        "pair_bijective": true,
+        "scc_count": 10,
+        "scc_size_hist": {
+          "1": 4,
+          "2": 6
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 16,
+        "terminal_sink_sccs": 10,
+        "wcc_count": 10,
+        "wcc_size_hist": {
+          "1": 4,
+          "2": 6
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "Triv_4",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 20,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 3,
+        "n": 4,
+        "n_nodes": 64,
+        "pair_bijective": true,
+        "scc_count": 20,
+        "scc_size_hist": {
+          "1": 4,
+          "3": 12,
+          "6": 4
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 16,
+          "states_with_complement_twist": 48
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 64,
+        "terminal_sink_sccs": 20,
+        "wcc_count": 20,
+        "wcc_size_hist": {
+          "1": 4,
+          "3": 12,
+          "6": 4
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "Triv_4",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 35,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 6,
+        "n": 4,
+        "n_nodes": 256,
+        "pair_bijective": true,
+        "scc_count": 35,
+        "scc_size_hist": {
+          "1": 4,
+          "12": 12,
+          "24": 1,
+          "4": 12,
+          "6": 6
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 31,
+          "states_with_complement_twist": 240
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 31,
+          "states_with_complement_twist": 192
+        },
+        "terminal_sink_nodes": 256,
+        "terminal_sink_sccs": 35,
+        "wcc_count": 35,
+        "wcc_size_hist": {
+          "1": 4,
+          "12": 12,
+          "24": 1,
+          "4": 12,
+          "6": 6
+        },
+        "ybe_ok": true
+      }
+    },
+    "Z4_inv": {
+      "2": {
+        "algebra": "Z4_inv",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 10,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 2,
+        "max_scc_diameter": 1,
+        "n": 4,
+        "n_nodes": 16,
+        "pair_bijective": true,
+        "scc_count": 10,
+        "scc_size_hist": {
+          "1": 4,
+          "2": 6
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 16,
+        "terminal_sink_sccs": 10,
+        "wcc_count": 10,
+        "wcc_size_hist": {
+          "1": 4,
+          "2": 6
+        },
+        "ybe_ok": true
+      },
+      "3": {
+        "algebra": "Z4_inv",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 20,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 3,
+        "max_scc_diameter": 3,
+        "n": 4,
+        "n_nodes": 64,
+        "pair_bijective": true,
+        "scc_count": 20,
+        "scc_size_hist": {
+          "1": 4,
+          "3": 12,
+          "6": 4
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 16,
+          "states_with_complement_twist": 48
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 0,
+          "states_with_complement_twist": 0
+        },
+        "terminal_sink_nodes": 64,
+        "terminal_sink_sccs": 20,
+        "wcc_count": 20,
+        "wcc_size_hist": {
+          "1": 4,
+          "3": 12,
+          "6": 4
+        },
+        "ybe_ok": true
+      },
+      "4": {
+        "algebra": "Z4_inv",
+        "cocycle_holonomy": null,
+        "condensation_dag_height": 1,
+        "distinct_wcc_count": 35,
+        "global_reversal_exceptions": 0,
+        "indistinguishable_wcc_pairs_by_x0_marginal": 0,
+        "indistinguishable_wcc_pairs_by_x0x1_marginal": 0,
+        "m": 4,
+        "max_scc_diameter": 6,
+        "n": 4,
+        "n_nodes": 256,
+        "pair_bijective": true,
+        "scc_count": 35,
+        "scc_size_hist": {
+          "1": 4,
+          "12": 12,
+          "24": 1,
+          "4": 12,
+          "6": 6
+        },
+        "sub_A1_twist": {
+          "sccs_with_complement_twist": 31,
+          "states_with_complement_twist": 240
+        },
+        "sub_A2_twist": {
+          "sccs_with_complement_twist": 31,
+          "states_with_complement_twist": 192
+        },
+        "terminal_sink_nodes": 256,
+        "terminal_sink_sccs": 35,
+        "wcc_count": 35,
+        "wcc_size_hist": {
+          "1": 4,
+          "12": 12,
+          "24": 1,
+          "4": 12,
+          "6": 6
+        },
+        "ybe_ok": true
+      }
+    }
+  },
+  "t4_cocycle_computed": {
+    "dim_H2_Q_F2": 1,
+    "dim_Z2_Q_F2": 4,
+    "theta_matrix": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "total_elapsed_ms": 81
+}

@@ -1,0 +1,3 @@
+THEOREM_1: A290887=[2, 5, 23] AMV2022_irr=[0, 0, 2] A226172=[0, 1, 1, 3] A001329=[10, 3330] v2_irr=8/183(80/1272) v2_irr_indec=0 bij_ac_ld_n234=[0,0,0] conjS3_n6=(bij=1,ext=1,ac=1,ld=1,orbs=[1, 2, 3])
+THEOREM_2: flat_r2_L=[0,0,0,0] braid_r2=[R3:54/81,M3R:24/81,M3L_L/R:0/54,T4:192/256] M3L_bisim_L/R=[(5,17)/(27,27),(5,17)/(81,81)] T4coc_bisim=(64,64)/128 delta_pent=[S2:596/596(blk=0),T2:718/718(blk=0)] M3_r3gt4=[1,1] T2_out=(all:1041/1500,sub13:709/1000) outB3_chg=[0,0]
+THEOREM_3: distinct=306/333 n2_C14=0/4 n4inv_C14=0/23 n3_C15=4/26 v2_C15=6/183 v2_C16=2/183 v2_C14_indec=0/183 T4_C14indec_H2_C5=(1,1,0) ld3_C14=[R:1/48,L:1/48] ld3_ybe=[48,48]

@@ -1,0 +1,2356 @@
+{
+  "probe_1a_async_1l": {
+    "total_rules": 1296,
+    "regime_counts": {
+      "R1_COLLAPSE_STRICT": 105,
+      "R2_CHAOS_DIVERGENT": 302,
+      "R3_CONFLUENT_TWIST_OR_SHIFT": 878,
+      "TRIVIAL_NO_OVERLAPS": 11
+    },
+    "zero_l_counts": {
+      "R1_COLLAPSE_STRICT": 12,
+      "R3_CONFLUENT_TWIST_OR_SHIFT": 23,
+      "TRIVIAL_NO_OVERLAPS": 1
+    },
+    "named_qhc1_anchors": {
+      "R_sym": {
+        "rule": [
+          "a",
+          "ba",
+          "ab",
+          "b"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 6,
+        "cyc_exact": 6,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 5,
+        "cyc_div": 0
+      },
+      "R_sg": {
+        "rule": [
+          "b",
+          "a",
+          "ab",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 4,
+        "lin_join": 4,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 8,
+        "cyc_exact": 8,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 6,
+        "cyc_div": 0
+      },
+      "R_2x": {
+        "rule": [
+          "aa",
+          "bb",
+          "ab",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 8,
+        "lin_join": 8,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 20,
+        "cyc_exact": 20,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 14,
+        "cyc_div": 0
+      },
+      "R_lin": {
+        "rule": [
+          "ab",
+          "b",
+          "a",
+          "b"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R2_CHAOS_DIVERGENT",
+        "lin_peaks": 5,
+        "lin_join": 4,
+        "lin_asym": 2,
+        "lin_div": 1,
+        "cyc_peaks": 13,
+        "cyc_exact": 11,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 4,
+        "cyc_div": 2
+      },
+      "Fib_0L": {
+        "rule": [
+          "ab",
+          "ab",
+          "a",
+          "a"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 8,
+        "lin_join": 8,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 20,
+        "cyc_exact": 20,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 15,
+        "cyc_div": 0
+      },
+      "TM_0L": {
+        "rule": [
+          "ab",
+          "ab",
+          "ba",
+          "ba"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 8,
+        "lin_join": 8,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 20,
+        "cyc_exact": 20,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 20,
+        "cyc_div": 0
+      },
+      "MirFib_0L": {
+        "rule": [
+          "ba",
+          "ba",
+          "a",
+          "a"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 8,
+        "lin_join": 8,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 20,
+        "cyc_exact": 20,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 14,
+        "cyc_div": 0
+      }
+    },
+    "confluent_growing_count": 973,
+    "confluent_growing_sample": [
+      {
+        "rule": [
+          "a",
+          "a",
+          "b",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 1,
+        "lin_join": 1,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 1,
+        "cyc_exact": 1,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "b",
+          "bb"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 1,
+        "lin_join": 1,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 1,
+        "cyc_exact": 1,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "aa",
+          "aa"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "ab",
+          "ab"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "ab",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "ba",
+          "ba"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "ba",
+          "bb"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "bb",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 3,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "bb",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "bb",
+          "bb"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "b",
+          "aa"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 2,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "b",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 4,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "b",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "b",
+          "bb"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R1_COLLAPSE_STRICT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "aa",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 3,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 3,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 5,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "aa"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 4,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 7,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 10,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 7,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "bb"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 3,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 5,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "aa"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 3,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 10,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 10,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "bb"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      }
+    ],
+    "regime3_count": 878,
+    "regime3_sample": [
+      {
+        "rule": [
+          "a",
+          "a",
+          "ab",
+          "ab"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "ba",
+          "ba"
+        ],
+        "is_0l": true,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "bb",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 3,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "a",
+          "bb",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "a",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": false,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "b",
+          "aa"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 2,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "b",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 4,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "aa",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 3,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 3,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 5,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "aa"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 4,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 7,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 10,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 7,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ab",
+          "bb"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 3,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 5,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "aa"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 3,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 10,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 10,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "ba",
+          "bb"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 0,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "bb",
+          "a"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 1,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 3,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "bb",
+          "aa"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 6,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "bb",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 3,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 11,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "b",
+          "bb",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 2,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 2,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "aa",
+          "b",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "aa",
+          "ab",
+          "b"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 6,
+        "cyc_exact": 6,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "aa",
+          "ab",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 2,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "aa",
+          "ab",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 2,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "aa",
+          "ba",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 3,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "aa",
+          "bb",
+          "ab"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 10,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "aa",
+          "bb",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 5,
+        "lin_join": 5,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 13,
+        "cyc_exact": 13,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 13,
+        "cyc_div": 0
+      },
+      {
+        "rule": [
+          "a",
+          "ab",
+          "b",
+          "ba"
+        ],
+        "is_0l": false,
+        "is_growing": true,
+        "class": "R3_CONFLUENT_TWIST_OR_SHIFT",
+        "lin_peaks": 2,
+        "lin_join": 2,
+        "lin_asym": 0,
+        "lin_div": 0,
+        "cyc_peaks": 4,
+        "cyc_exact": 4,
+        "cyc_rot_only": 0,
+        "cyc_chiral_join": 1,
+        "cyc_div": 0
+      }
+    ],
+    "elapsed_ms": 8373
+  },
+  "probe_1b_fixed_2to2": {
+    "total_rules": 256,
+    "lin_regime_counts": {
+      "R1_COLLAPSE_UNIQUE_NF": 16,
+      "R2_CHAOS_NONCONFLUENT": 32,
+      "R3_CONFLUENT_TWIST_OR_CYCLE": 207,
+      "TRIVIAL_ID": 1
+    },
+    "cyc_regime_counts": {
+      "R1_COLLAPSE_UNIQUE_NF": 62,
+      "R2_CHAOS_NONCONFLUENT": 10,
+      "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL": 183,
+      "TRIVIAL_ID": 1
+    },
+    "bijective_count": 24,
+    "bijective_summary": {
+      "TRIVIAL_ID": 1,
+      "R3_CONFLUENT_TWIST_OR_CYCLE": 23
+    },
+    "cyc_rot_shift_only_count": 6,
+    "chiral_confluent_count": 0,
+    "chiral_confluent_rules": [],
+    "regime3_count": 211,
+    "regime3_sample": [
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "aa",
+          "aa"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "ab",
+          "aa"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 5,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "ab",
+          "ab"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 4,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "ab",
+          "ba"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 4,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "ab",
+          "bb"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "bb",
+          "aa"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 5,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "bb",
+          "ab"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 3,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "bb",
+          "ba"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 16,
+        "lin_asym_diamonds": 1,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "aa",
+          "bb",
+          "bb"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R2_CHAOS_NONCONFLUENT",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": false,
+        "cyc_confluent_mod_rot": false,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ab",
+          "ab",
+          "aa"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ab",
+          "ab",
+          "ab"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ab",
+          "ab",
+          "ba"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ab",
+          "bb",
+          "ab"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 1,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 63,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ab",
+          "bb",
+          "ba"
+        ],
+        "active": 2,
+        "bijective": true,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 16,
+        "lin_asym_diamonds": 0,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 63,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "aa",
+          "aa"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 5,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "aa",
+          "ab"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 4,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "aa",
+          "ba"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 4,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "aa",
+          "bb"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "ab",
+          "aa"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 5,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "ab",
+          "ab"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 5,
+        "lin_asym_diamonds": 3,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "ab",
+          "ba"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 5,
+        "lin_asym_diamonds": 3,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "ab",
+          "bb"
+        ],
+        "active": 2,
+        "bijective": true,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 10,
+        "lin_asym_diamonds": 0,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 20,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "ba",
+          "aa"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "ba",
+          "ab"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "ba",
+          "ba"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 6,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "bb",
+          "aa"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 5,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "bb",
+          "ab"
+        ],
+        "active": 3,
+        "bijective": true,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 31,
+        "lin_asym_diamonds": 4,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 63,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "bb",
+          "ba"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R3_CONFLUENT_SHIFT_CYCLE_OR_CHIRAL",
+        "lin_max_term_scc": 16,
+        "lin_asym_diamonds": 4,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 63,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "ba",
+          "bb",
+          "bb"
+        ],
+        "active": 2,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 2,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      },
+      {
+        "rule": [
+          "aa",
+          "bb",
+          "aa",
+          "aa"
+        ],
+        "active": 3,
+        "bijective": false,
+        "lin_class": "R3_CONFLUENT_TWIST_OR_CYCLE",
+        "cyc_class": "R1_COLLAPSE_UNIQUE_NF",
+        "lin_max_term_scc": 1,
+        "lin_asym_diamonds": 5,
+        "lin_token_twist": false,
+        "cyc_confluent_exact": true,
+        "cyc_confluent_mod_rot": true,
+        "cyc_max_term_scc": 1,
+        "cyc_chiral_attractor": false
+      }
+    ],
+    "elapsed_ms": 269
+  },
+  "probe_1b_semithue": {
+    "single_pair_20": {
+      "counts": {
+        "NO_OVERLAPS": 10,
+        "R1_COLLAPSE_SYMMETRIC_JOIN": 2,
+        "R2_CHAOS_DIVERGENT": 8
+      },
+      "r3_examples": []
+    },
+    "two_pair_150": {
+      "counts": {
+        "R1_COLLAPSE_SYMMETRIC_JOIN": 31,
+        "R2_CHAOS_DIVERGENT": 79,
+        "R3_CONFLUENT_SQUIER_ASYM": 40
+      },
+      "r3_examples": [
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 1,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "b",
+            "ab": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "ab",
+            "ab": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "ba",
+            "ab": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 1,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "ba",
+            "ab": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "bb",
+            "ab": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "bb",
+            "ab": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ba": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 1,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "b",
+            "ba": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "ab",
+            "ba": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 1,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "ab",
+            "ba": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "ba",
+            "ba": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "bb",
+            "ba": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "bb",
+            "ba": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "ab",
+            "bb": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 2,
+          "exact_join": 2,
+          "asym_join": 2,
+          "diverge": 0
+        }
+      ]
+    },
+    "four_pair_625": {
+      "counts": {
+        "R1_COLLAPSE_SYMMETRIC_JOIN": 37,
+        "R2_CHAOS_DIVERGENT": 144,
+        "R3_CONFLUENT_SQUIER_ASYM": 444
+      },
+      "strictly_reducing_16_counts": {
+        "R1_COLLAPSE_SYMMETRIC_JOIN": 8,
+        "R2_CHAOS_DIVERGENT": 8
+      },
+      "r3_examples": [
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "a",
+            "bb": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "a",
+            "bb": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "a",
+            "bb": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "b",
+            "bb": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "aa",
+            "bb": "a"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 3,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "aa",
+            "bb": "b"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "aa",
+            "bb": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 4,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "aa",
+            "bb": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "aa",
+            "bb": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 3,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "ab",
+            "bb": "a"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 4,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "ab",
+            "bb": "b"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 3,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "ab",
+            "bb": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 5,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "ab",
+            "bb": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 5,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "ab",
+            "bb": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 4,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "bb",
+            "bb": "a"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 5,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "bb",
+            "bb": "b"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "bb",
+            "bb": "aa"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 6,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "bb",
+            "bb": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 5,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "a",
+            "ba": "bb",
+            "bb": "ba"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 4,
+          "diverge": 0
+        },
+        {
+          "rules": {
+            "aa": "a",
+            "ab": "b",
+            "ba": "a",
+            "bb": "ab"
+          },
+          "class": "R3_CONFLUENT_SQUIER_ASYM",
+          "strictly_reducing": false,
+          "peaks": 8,
+          "exact_join": 8,
+          "asym_join": 2,
+          "diverge": 0
+        }
+      ]
+    },
+    "elapsed_ms": 83
+  },
+  "total_elapsed_ms": 8726
+}
