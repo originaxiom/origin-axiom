@@ -38,6 +38,7 @@ statements read a frame it gives only by reference is not decidable from the car
 frame on my own and the rebuild agrees; and a bundled card whose parts I cannot each decide is RETURNED as a whole.
 
 Main's settlements of 2026-12-03 (queue/SETTLEMENTS.json at 520b7511d), taken in: Q0133 REFUSED (my REFUSE stands: R^6
-holds 1 matter parity, not 20); Q0138 RETURNED over my ACCEPT, and Q0164 RETURNED over my ACCEPT. The lesson I keep from
-Q0138: when a count reproduces only under the one reading of an undefined term that fits it (the gluing equations, "strict
-F_25"), the card is not decidable from itself and is RETURNED, however exact the reproduction (K4 again).
+holds 1 matter parity, not 20); Q0138 RETURNED (my RETURN stands: the gluing equations and "strict F_25" were not
+fixed on the card; corrected here, an earlier line of this file said wrongly that I had accepted it); Q0164 RETURNED over
+my ACCEPT (whether the countermodels lie in the card's class is not shown). The lesson, as main settled Q0138: when a
+count reproduces only under the one reading of an undefined term that fits it, the card is not decidable from itself.
