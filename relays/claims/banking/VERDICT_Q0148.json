@@ -1,0 +1,22 @@
+{
+ "card": "Q0148",
+ "card_commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat built O(b) = (U_T, U_S, D_tick, Pi_par, W_ch) on C^3 (x) C^5 (x) C^10 for all 64 b from the card's definitions with its own code and recomputed every claim. The merges hold: O(..,0,1) = O(..,1,0) and U_merge O(..,0,0) U_merge^dag = O(..,1,1) to below 1e-11 on all 16 values of (b_1..b_4), and exactly, since the 5-part depends on (b_5, b_6) only through c = r_5 e mod 5 (zeta = exp(2 pi i/5)^e), which is 2 for both (0,1) and (1,0), while P_x2 conjugation sends c = 1 to 4 (the Gauss sums agree by reindexing m -> 2m); 48 of the 64 tuples are distinct as matrices. T_1..T_5 equal the card's closed values (-+50 sqrt 3; 150, 0; 60, 90; 160, 140; -+30 sqrt 5) for all 64 b to below 1e-9; the bits (I_1..I_5) take 32 values, each fibre exactly one merge pair, R = I_5 (F_2 rank 5, det 1), so the unitary floor is 32 classes (upper bound from the merges, lower from the trace invariants). Under conjugation by four non-factorised Cayley unitaries the traces drift below 1e-9 (as conjugation invariance requires). The antiunitary U_merge o K maps every O(b) to some O(b') with b'_1 = 1 - b_1 and (b_2, b_3, b_4, b_5 xor b_6) fixed; the 32 unitary classes pair into 16, separated by (I_2..I_5); -1 is a square mod 5 and not mod 3, as the card says. The failing control (a wrong parity projector) moves T_3 and exits 1. Not redone: the card's exact Q(zeta_15) referee (this seat's exact layer is the exponent argument above, the rest numerical).",
+ "script": {
+  "path": "relays/claims/banking/q0148_own.py",
+  "sha256": "2a263388589da9a8",
+  "run_as": "python3 relays/claims/banking/q0148_own.py",
+  "control": "python3 relays/claims/banking/q0148_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "ff467e403956f895"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
