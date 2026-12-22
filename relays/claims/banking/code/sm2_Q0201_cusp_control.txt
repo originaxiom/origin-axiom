@@ -1,0 +1,7 @@
+C^2 = -1, CA = -AC, A hermitian True; e^(-t) D_warped e^t = C (d_t + e^t A) False; D^2 = -d_t^2 + e^(2t) A^2 - e^t A False
+tail bound (a^2/2) e^(2R) for a e^R >= 2, failing at a e^R = 1/2 True; quadratic form by parts True; Weyl: (D - lambda) u_n = C phi' v, ratio 39/(10*n**2) -> 0 True
+m004: aBAb a aBAb^-1 = b; longitude bABaaBAb exponent sum 0, meridian 1: the mod-2 class flips the meridian only True
+DECISIVE: the cusp Dirac conjugates to C (d_t + e^t A) with square -d_t^2 + e^(2t) A^2 - e^t A, given C^2 = -1 and CA = -AC: False
+DECISIVE: a gap a of A gives the tail form bound (a^2/2) e^(2R) once a e^R >= 2, and a zero vector with C v = s i v gives Weyl sequences at every real lambda: True
+DECISIVE: in m004's holonomy the meridians are conjugate and the longitude has exponent sum 0, so both spin signs restrict bounding on the longitude: True
+RESULT: the checks do not reproduce: ['conjugation', 'square']
