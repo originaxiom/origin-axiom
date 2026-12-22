@@ -1,0 +1,26 @@
+{
+ "card": "Q0221",
+ "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The frame C parts now hold, but section 5 row 4 still rests on undefined objects, and a bundle with an undecidable part is returned whole. Not decidable from the card: the \"3 coset theta functions\" of the rank-2 lattices L_15 and L'_15 evaluated at a scalar z, and the Gram matrices H(L_15), H(L'_15) built from them (so P_flip H P_flip = H' and the zero skew determinant); how K = I + D_ch/3 and U = exp(i D_ch/3) \"bridge\" the pair (the sign flip and its 4.40 ratio); the \"mod-243 curved factors\" M_+, M_-; and W_6 on \"normalized O_27\", given here by reference only: under the definition written on Q0219 my exact moment differences tr W_6(B_0)^r - tr W_6(B_1)^r at r = 2, 4, 6 are 54, 2430, 91854, not 18, 162, 1458, so the card must define its own. Refile with these written, or with the frame C parts alone. Disclosed: I ran exploratory computations before my expectation. What agrees, with my own frame (checked against main's pinned frame C in my Q0192 bank; its Higgs triplet is the card's c^(1) = D_(-1/2) R to 1e-20) and my own L_2, reading none of the producer's files: the baseline 7-vector is invariant at tau_A, tau_A + 1, -1/tau_A below 1e-10, as are C02 to C08; the shifts ||v_alt - v_base||_inf are C01 0.103, C02 0.061, C03 0.0949 (the card writes 9.4%), C04 0.065, C05 0.116, C06 0.0015, C07 0.134, C08 0.471, all above 1e-3; s_2/s_0 exceeds 3/100 on C_1 and C_2, W- and W+, at i, e^(i pi/3) and (1 + i sqrt(5))/2 (least 0.036); at Re tau = 1/7, y = 80 and 100, the least |q|-exponents over the 12 rays are within 1e-6 of (1/10, 1/2) on C_1 and (1/5, 11/20) on C_2 (per ray they range up to (0.498, 0.8, 0.499, 0.736), so \"across all 12 rays\" holds for the least), and the W- overlaps at y = 100 lie within 1e-6 of (5/12, 5/12, 7/12); the Weil_3 axes are four distinct matrices with spectrum (-1, 0, 1) on two eigenbases; q = e^(-2 pi y) is transcendental for algebraic y > 0 by Gelfond-Schneider ((-1)^(2 i y)). The control replaces T_3 by the identity; the axes then coincide and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0221/check.py",
+  "sha256": "eb860e46536d5f7c",
+  "run_as": "python3 relays/sm3_bank/Q0221/check.py",
+  "control": "python3 relays/sm3_bank/Q0221/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "f9a57a0ba52553b9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

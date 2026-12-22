@@ -1,0 +1,26 @@
+{
+ "card": "Q0219",
+ "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. The refile defines what made me return Q0177: O_27 as the orbit of (1, 1, 1) under C and sigma, G_3, H_3, the walk set, W_6(B_j) through a coset section and chi_j, L_j = 7 I_72 - W_6(B_j), the Schur complement onto Fix(C), W_tri, and D_model with U_0, U_1, U_2. One clause cannot hold as written: a section with r(x)(1, 1, 1) = x cannot have r(p) = id at (4, 4, 4) or (7, 7, 7); I took r(1, 1, 1) = id and three different sections (94 representatives moved), and the minors and W_tri are the same under all three, so the clause bears on no decisive number. chi_j(C^k) = omega^(jk). Recomputed with my own code, reading none of the producer's files; the census is the card's import, SHA-256 checked. Collar (sympy): torsion-free with the card's omega, Gamma_u = 0, Gamma_a = -(1/2) exp(-u) sigma_a sigma_3, exp(-u) D_cusp exp(u) = D_flat, the Lagrange identity exact, mode exponents +-2 pi |k| exp(u) with one L^2 branch for k != 0. Registers (numpy and my F_25 code, m_hom read as m^a l^c with a chi(m) + c chi(l) = 1, |a| + |c| least, as in my Q0177 verdict): w_reps, weil_weights and planes as printed; d_0 = 8 on register 1 and 0 on register 2 on m004 and s447 (20 D_5 surjections each), 8 on m015 (no D_5 surjection); the Hom into C^0 is 0. dim ker D_model = (8, 4, 0). O_27 exact in Q(omega) with Fractions: |O_27| = 72, |G_3| = 216, |H_3| = 3, Fix(C) the three diagonal points; each W_6(B_j) Hermitian; each 3 x 3 Schur complement positive definite by leading minors; W_tri has zero sqrt(-3) part, W_tri(B_1) = W_tri(B_2) = -32768/1114993129634578349 (W_tri(B_0) = -2225514479616000/37232301411275866741). The control drops the reflection shift 5 sheet from the odd weights; register 2 then keeps 8 on m004 and s447 and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0219/check.py",
+  "sha256": "a23664eb3c7b9e94",
+  "run_as": "python3 relays/sm3_bank/Q0219/check.py",
+  "control": "python3 relays/sm3_bank/Q0219/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "2b94e780f729110a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

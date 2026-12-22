@@ -1,0 +1,26 @@
+{
+ "card": "Q0220",
+ "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. One decisive statement turns on a measure the card does not give: the \"> 17%\" shift of the ratio vector r(K_L, K_R^(+1)) from the flat r(K_0, I_3). My componentwise relative shifts are (0.046, 0.148, 0.024, 0.429, 0.024, 0.429): the largest (0.43) and the mean (0.18) exceed 17%, while the smallest (0.024), ||r - r_0|| / ||r_0|| (0.035) and the inf-norm ratio (0.045) do not, so the claim holds or fails by the reading (the settled lesson of Q0138), and a bundle with an undecidable part is returned whole. Refile with the measure named; everything else carries over. Recomputed with my own code (my Q0147 bank's solver, density, polar nodes, K_L, couplings and B; added: L_2, the roots, the ratio vectors, the toggles, the transport), reading none of the producer's files. What agrees: c_star within 1e-12 of the card's, the traces real and within 1e-10, Markoff residual below 1e-10; round(1e7 L_2) = 23137988; Im tr(T_A T_B) has one root on [0.689, 0.692], at c_star to 1e-10; the 2D root at 1/400 + 2 i sqrt(3) within 1e-5 of c_star; the Gauss-Bonnet area 2 pi to 1e-10; K_L real symmetric and S_2 invariant to 1e-14; round(1e8 cond(K_L)) = 209235291 and round(1e8 ||[K_L, J_3^(+1)]||_F) = 96837555; round(1e11 B(+1)) = 20383938 and |B(+1) + B(-1)| below 1e-14 (K_L symmetrised, being symmetric to 1e-14); B(0) and the mirror-even pair vanish exactly, by structure (H^(0) real, H^(-1) = conj H^(+1)); round(1e9 s_3/s_1(W_1..3)) = (222523, 686593, 713394) and round(1e7 split) = 390349. The card does not say how its seeds become matrices; invariance under the stated GL(3, C)^5 action holds for any invertible matrices, and on 72 non-unitary quintuples of my own (Cholesky whitening) r and |B(+1)| drift below 1e-34 at 52 digits; in double precision my drift is 2.1e-13, so the card's 1e-14 double-precision bar depends on its unstated matrices and I do not decide it. Toggles (R1 read as the three pencils evaluated at 2 i and whitened with the baseline K_L and K_R^(+1)): ||v(R_j) - v_base||_inf = 0.046, 0.0098, 0.0099, 0.39, all four active, so the net unconditional reduction is 0. The control builds A_a^(+1) with J_3^(-1) in place of J_3^(+1); B(+1) then fails the card's value and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0220/check.py",
+  "sha256": "f253aa1b7d03e54a",
+  "run_as": "python3 relays/sm3_bank/Q0220/check.py",
+  "control": "python3 relays/sm3_bank/Q0220/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "85080ab96ca779fa"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
