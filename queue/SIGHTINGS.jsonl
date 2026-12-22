@@ -1863,3 +1863,5 @@
 {"at": "2026-12-22T12:49:13Z", "blob": "d271084c6d2dbe45bc525ec1296af60f00296d20", "branch": "sm2/banking", "commit": "14eaa926fe6883d9c94bb633451262fe173424fc", "path": "relays/claims/banking/EXPECT_Q0148.md", "what": "expect"}
 {"at": "2026-12-22T12:49:13Z", "blob": "e083df207b477b10473f8e590f239dce73b32dc7", "branch": "sm2/banking", "commit": "2b201ce0333d0a48defe0b7cafb1502698af98ea", "path": "relays/claims/banking/SEAL_Q0148.txt", "what": "seal"}
 {"at": "2026-12-22T12:49:13Z", "blob": "9e6dc2e22fa06591f56c4dfba5f7ed561e24d410", "branch": "sm2/banking", "commit": "1c9f2ca0cd52d492d9d6be9216071d58ab1f4bbd", "path": "relays/claims/banking/EXPECT_Q0171.md", "what": "expect"}
+{"at": "2026-12-22T13:13:33Z", "blob": "b05bbd0f5f3b7db573063e2e64e1fbaf77903207", "branch": "sm2/banking", "commit": "e4a9cdc6eee792527d8f037266bd283541fb440e", "path": "relays/claims/banking/SEAL_Q0171.txt", "what": "seal"}
+{"at": "2026-12-22T13:13:33Z", "blob": "ea1e28abd887ec41c4c5385de87ff1e7be2424e4", "branch": "sm2/banking", "commit": "d92369f4375fc13103f9fcbe09a92162b96a69f9", "path": "relays/claims/banking/EXPECT_Q0174.md", "what": "expect"}
