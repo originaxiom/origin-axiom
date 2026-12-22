@@ -1,0 +1,142 @@
+{
+ "terms": {
+  "codes": [
+   "A08",
+   "B1667",
+   "B1744",
+   "B1831",
+   "B1970",
+   "P-531",
+   "P-845",
+   "P-884",
+   "S01"
+  ],
+  "words": [
+   "audit",
+   "bargmann",
+   "componentwise",
+   "curved-cusp",
+   "four-choice",
+   "largest"
+  ],
+  "words_left_out": [
+   "mirror",
+   "one-bit",
+   "rayleigh",
+   "relative",
+   "replacement",
+   "shift",
+   "torsor"
+  ]
+ },
+ "producer_sweep": "refiles Q0220 naming the six-component ratio shift measure explicitly as the largest componentwise relative shift from the flat baseline (max_{j=1..6} |r_{curv,j} - r_{flat,j}| / r_{flat,j} = 0.42895..., ~42.9% of the flat value, vs 0.0351... in relative l_2-norm), stating explicitly that \"net unconditional reduction 0\" is this card's own accounting rule at this single modulus tau_c = 2 i sqrt(3), and spelling out the exact 72-trial GL(3, C)^5 matrix formula and binary64-compatible (< 10^-12) tolerances",
+ "topic": {
+  "regex": "A08|B1667|B1744|B1831|B1970|P\\-531|P\\-845|P\\-884|S01|audit|bargmann|componentwise|curved\\-cusp|four\\-choice|largest",
+  "verdict": "VERDICT topic-sweep /A08|B1667|B1744|B1831|B1970|P\\-531|P\\-845|P\\-884|S01|audit|bargmann|componentwise|curved\\-cusp|four\\-choice|largest/: 231 of 1774 arcs on main match (NEGATIVE 32, OPEN 16, PROVED 180, RETRACTED 3); 238 register rows match (DECLINED 2, DONE 151, QUEUED 85)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1667",
+   "B1724",
+   "B1744",
+   "B1788",
+   "B1831",
+   "B1868",
+   "B1887",
+   "B1892",
+   "B1897",
+   "B1922",
+   "B1923",
+   "B1927",
+   "B1928",
+   "B1945",
+   "B1970",
+   "B1982",
+   "B700",
+   "B862",
+   "B920",
+   "B921",
+   "B922",
+   "B942",
+   "B946",
+   "B948",
+   "B952",
+   "B955",
+   "B957",
+   "B964",
+   "B965",
+   "B966",
+   "B975",
+   "B976",
+   "B980",
+   "B981",
+   "B982",
+   "B983",
+   "B984",
+   "B985",
+   "B988",
+   "B998",
+   "P-720",
+   "P-776",
+   "P-804",
+   "P-808",
+   "P-811",
+   "P-813",
+   "P-823",
+   "P-825",
+   "P-826",
+   "P-828",
+   "P-845",
+   "P-847",
+   "P-854",
+   "P-855",
+   "P-859",
+   "P-860",
+   "P-865",
+   "P-871",
+   "P-876",
+   "P-881",
+   "P-882",
+   "P-883",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE PROOF-FORM: THE DERIVATION THEOREM CLOSED, THE ANCHOR DOCTRINE LICENSED, THE CLAIM STATED ON ONE PAGE -- executing two owner decisions (approved and confirmed). (1) PROOF-AS-DERIVATION IS CLOSED: ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "65aaafd776976aaf1143ec530874a2d3f208d038",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 5.8,
+  "output_sha256": "a33b317c6cccbba7",
+  "decisive": {
+   "lines": 4,
+   "sha256": "a33b317c6cccbba7"
+  },
+  "control_exit": 1
+ }
+}
