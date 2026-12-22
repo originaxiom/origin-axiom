@@ -1,0 +1,22 @@
+{
+ "card": "Q0223",
+ "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Recomputed by this seat's own code (standard library and mpmath; no SnapPy) from main's frozen census (SHA-256 217e996c..., checked). Part 1: on the 66 cusps (the 63 manifolds with N <= 4 plus s447, s772 and s779), the gluing and completeness equations were solved by Newton at 60 digits from the stored triangulations; each cusp torus was developed, its lattice extracted (linear parts 1, lattice residual and parallelogram-minus-triangle area below 1e-30) and tau reduced into the standard domain (m004 at 2 i sqrt(3), s772 at (1 + i sqrt(7))/2 up to SL(2, Z)). With the card's D(a, b | tau), eta taken from its q-product (checked against the theta form), Jacobi's product D(1/2,0) D(0,1/2) D(1/2,1/2) = 4 holds below 1e-30 on all 66 (it is an exact theta identity). The Hessian at the largest 2-torsion value is negative-definite on 53 and indefinite on 13, and the 13 are exactly the card's list (m003, m010, m029, m116, m118, m119, m141, m160, m170, m180, m185, s772, s779); m004 and s447 are locked; where 2-torsion values tie (hexagonal and square cusps) every tied point gives the same signature. On each of the 13, Newton from a 40 x 40 grid maximum and from the saddle displaced along its unstable eigenvector reaches a maximum above the 2-torsion value with ||grad|| < 1e-25 and negative-definite Hessian; m003's maximum is sqrt(3) to 1e-30 at a 3-torsion point, and s772's is round(1e8 D_max) = 201466533. On the 53 the grid-and-Newton search finds no value above the 2-torsion maximum (a grid search, disclosed, not a proof of globality). Part 2: on the 11 manifolds with N <= 3 plus s447, s772 and s779, this seat built its own face-pairing presentation (N + 1 generators, N edge relators) and holonomy by developing the triangulation, and Fox Jacobians for Sym^2 and for every SL(2, C) lift: ||J d_0|| < 1e-30; the right nullity of J_Ad is 4 and dim H^1(Ad) = 1 on all 14; the lifts number 36 in all, equal on each manifold to |H^1(M; Z/2)| read from the census homology; no lift has a harmonic mode (smallest singular value of d_0 and [d_0, J^H] above 1e-10, least 0.017); singular values move by < 1e-30 under Cayley unitary conjugation by U_2 and U_3. The card's presentation differs from this seat's (dual spine read independently), which these counts do not depend on. Control: asserting all 66 Z/2-locked fails the comparison and exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0223_own.py",
+  "sha256": "da2291ea960a977b",
+  "run_as": "python3 relays/claims/banking/q0223_own.py",
+  "control": "python3 relays/claims/banking/q0223_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "0c77e09dc83623e2"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

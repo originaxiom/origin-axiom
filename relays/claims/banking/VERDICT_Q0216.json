@@ -1,0 +1,22 @@
+{
+ "card": "Q0216",
+ "card_commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat recomputed every item with its own code over F_25 = F_5[d]/(d^2 - 2). SL(2, F_25) has 15,600 elements and 29 classes. The card's closed-form Weil character equals, on every element, the trace of an explicit Weil representation on C[F_25] built by this seat from generators (unipotents psi(b x^2), the torus with eta, a normalised Fourier kernel) and checked to be a representation on every edge of a breadth-first search; of the sixteen conventions tried, one is consistent and it matches. chi_W = (chi(g) + chi(-g))/2 has <chi_W, chi_W> = 1, chi_W(I) = 13, indicator +1. The principal series P_k, k = 2, 4, 6, 8, 10, by this seat's fixed-point formula on P^1(F_25), are irreducible, distinct and real (indicators 1); Lambda^2 W_13 has multiplicities 1, 0, 1, 0, 1 and equals P_2 + P_6 + P_10 exactly; the indicator sum is 3; Frobenius swaps P_2 and P_10 and fixes P_6. Lambda^2 W contains neither W nor the trivial character, so so(16) = P_2 + P_6 + P_10 + 3 W + 3 triv on the geometric register (dimension 120, commutant 21, invariant symmetric forms 15), and with R^3 = sgn + V_2 under D_5 (Lambda^2(sgn + V_2) = sgn + V_2) seven distinct real irreducibles (commutant 7, forms 7). Riley's a, b with omega -> 3 + 3d generate all of SL(2, F_25); a w = w b; the longitude is -U(3d); chi_{P_k}(U(x)) = 26, 1 for k = 2, 6, 10. Cover degrees 312, 104, 312 and cusp counts 24, 8, 24, read as the orbits of the peripheral image on G/K_k with K_k the kernel of psi_k on the Borel (the same with or without -1 in the peripheral image). Delta_chi = chi_2 + chi_10 - 2 chi_6 takes {-6: 1300, 0: 13000, 6: 1300}, vanishes on U(F_25) and is a function of the trace mod 5. Shortest witness, by this seat's own bound: a loxodromic element shorter than ab has |tr| < |lambda_ab| + 1/|lambda_ab|; of the 14 such traces in Z[omega] shorter than ab none has Delta_chi != 0, so the claim holds whichever traces occur in the group; Delta_chi(ab) = 6 and 4 cosh L(ab) = 7 + sqrt(21) with L = 2 log|lambda|. Not redone: the Cl(16) trace check (the dimension 120 is).",
+ "script": {
+  "path": "relays/claims/banking/q0216_own.py",
+  "sha256": "a8ad7228666d810c",
+  "run_as": "python3 relays/claims/banking/q0216_own.py",
+  "control": "python3 relays/claims/banking/q0216_own.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "96f293fa92e5e650"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
