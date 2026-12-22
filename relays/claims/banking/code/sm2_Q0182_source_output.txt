@@ -1,0 +1,6 @@
+E: stationary True, det w k - b^2 True, relaxed (w - b^2/k) x^2/2 True, saddle at w = 0 True, threshold w k > b^2 True, unique stationary point the origin True
+blocks: Schur complement and the negative direction (z, K^-1 B^T z) on 200 seeded cases True; Erel True; seam: H e = w e, n^T H^-1 n = 2/(3*c + w) True
+DECISIVE: E has a saddle at w = 0 for b != 0, a strict minimum exactly when w k > b^2 (degenerate at equality), and its only stationary point is the source-free origin: True
+DECISIVE: relaxing a positive-definite source block leaves H - B K^-1 B^T, and H z = 0 with B^T z != 0 gives a strictly negative direction, so stability needs B^T ker H = 0: True
+DECISIVE: Erel has a positive semidefinite Hessian with determinant w k, the zero-cost shift at w = 0, d_x Erel - w x = -b d_q Erel, relaxed energy w x^2/2, and the seam compliance is 2/(3c + w) with the quotient's limit at w = 0: True
+RESULT: ACCEPT: every claim reproduces

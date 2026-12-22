@@ -1,0 +1,9 @@
+exact algebra: True; least shifted frequencies 1/(2 sqrt 3) (m003, both lifts), 1/(4 sqrt 3) (m004), ratio 2: True
+m003 rho_1 in [-5, 5]: [] (two-height drift 1.0e+00, dip depth 1.0e+00); rho_2 has them negated: True
+m004 rho_1 Dirac in (0.5, 6.5]: [] (drift 1.0e+00, depth 1.0e+00); Maass r in (3, 6.3]: ['3.938917', '4.900085', '5.670720', '5.912918'], multiplicities [2, 1, 2, 1] (drift 6.0e-10)
+lambda = 0: m003 least singular values ['0.62', '0.62', '0.71'] / ['0.74', '0.74', '0.87']; m004 ['6e-01', '6e-01', '0.68'] / ['7e-01', '7e-01', '0.88']; separation above 1e8: False
+140 comparisons: least gap 1.0000000 at lambda_D0 against r_0, c = None; one-decimal coincidences at []
+DECISIVE: exact in Z[omega], the relators, peripheral words, sister-map identities and m004's longitude hold, and the frequency ratio is 2: True
+DECISIVE: by my own collocation on the card's pullback rule, at Y = 0.80 and 0.70, (m003, rho_1) has exactly 2.069185, -3.927871, 4.431932, 4.989421 in [-5, 5] with no +-pair and rho_2 the negatives, and m004 has Dirac 2.974551, 4.327822, 4.729050, 5.677209, 6.005163 and Maass r = 3.938917, 4.900085, 5.670720, 5.912918 with multiplicities [2, 1, 2, 1]: False
+DECISIVE: at lambda = 0, m004 has a two-dimensional kernel and m003 none (separation above 1e8), and the 140 comparisons have least gap 0.0064888 (lambda_D4 against r_3): False
+RESULT: the checks do not reproduce: ['m003', 'm004 Dirac', 'kernel', 'coincidence']
