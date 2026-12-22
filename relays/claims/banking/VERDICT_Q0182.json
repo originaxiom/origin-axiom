@@ -1,0 +1,22 @@
+{
+ "card": "Q0182",
+ "card_commit": "0f8315c5d9307bd4915e0477899e64dc09cbd9fb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Every statement on the card holds under this seat's own exact code (sympy, rational and symbolic), written from the card's definitions alone. H(w) = c(3I - ee^T) + wI has e as eigenvector with eigenvalue w and the complement (1, -1, 0), (1, 1, -2) with 3c + w, at w = 0 and pi. For E = (w x^2 + k q^2)/2 - b x q the origin is stationary, the Hessian determinant is wk - b^2 and relaxing q gives (w - b^2/k) x^2/2; on 120 seeded rational (b, k) cases (60 at w = 0, all saddles for b != 0; 60 at w = pi) the Hessian's eigenvalue class agrees with the relaxed coefficient's sign (strict minimum exactly when pi k > b^2, saddle below), and the equality case b^2 = pi k is degenerate; the only stationary point when the determinant is nonzero is the origin, so every strict minimum has zero source. The bordered statement: on 31 seeded singular PSD blocks H (2x2 and 3x3, with 1 or 2 source directions and K positive definite) the minimum of the joint form over the source equals y^T (H - B K^-1 B^T) y, and for Hz = 0 with B^T z != 0 the direction (z, K^-1 B^T z) has second variation -z^T B K^-1 B^T z < 0. The reciprocal Erel = w x^2/2 + k(q - bx)^2/2 has Hessian determinant wk, the shift (x + t, q + bt) costs nothing at w = 0, d_x Erel - w x = -b d_q Erel identically, and relaxing q leaves w x^2/2. The neutral compliance n^T H^-1 n is 2/(3c + w) for w > 0, and the pseudo-inverse value and the limit at w = 0 are both 2/(3c). The card's physical hypotheses (the existence, coupling and stiffness of the source q, and the tangent space after Gauss reduction) are supplied as the card says, not derived; this verdict banks the stated algebra under those hypotheses. Control: with the reaction term dropped from the relaxed energy the threshold check fails and the script exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0182_own.py",
+  "sha256": "6fc191134ff46963",
+  "run_as": "python3 relays/claims/banking/q0182_own.py",
+  "control": "python3 relays/claims/banking/q0182_own.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "ca8f1085a0f5d702"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
