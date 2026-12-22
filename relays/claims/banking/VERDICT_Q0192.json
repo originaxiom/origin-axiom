@@ -1,0 +1,25 @@
+{
+ "card": "Q0192",
+ "card_commit": "b4039b5670d26dc33e76c767033c474b55c58539",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. Frame C is now pinned to main's code (B1945's parts(...)[2][\"S\"] at 223abc58d), which the earlier filings lacked. I ran main's parts() myself from a checkout of main at that commit (main's committed code, M16 to M18) at 27 cases (the card's three moduli; the points (4/15, 1/30), (1/5, 2/5), (1/6, 1/3); the three sectors; main's canonical end), and my own frame C (mpmath, built for Q0038 from the definitions and checked then against B1945's published numbers) equals it entry by entry to better than 1e-15 relative (5e-17, limited by the end's double precision), after my coupling's factor sqrt(Im tau), which no invariant sees; main's 27 matrices and canonical ends are copied beside my script and checked by it. On that frame at 50 digits, with main's canonical end at each modulus, the fifteen invariants (s1/s3 and s2/s3 per sector, |V_ij| for V = U_up^H U_down from left singular vectors) at (g tau, v g^-1, L + ln|c tau + d|) equal those at (tau, v, L) to better than 1e-40 for T, S and the act M in all 180 cases: the act's twelve-point orbit of (4/15, 1/30), the four order-5 points on the act's line, and four order-6 points of my choosing, (1/6, 0), (0, 1/6), (1/6, 1/3), (1/3, 1/2), since the card names none (the law holds at every point). Both plants fail: with the point left unmoved, and with the end left unshifted, the invariants differ by more than 1e-3 under S and M. I read none of the producer's files; the card's pin check of its fourteen files is the producer's run's.",
+ "script": {
+  "path": "relays/sm3_bank/Q0192/check.py",
+  "sha256": "25944da28199bade",
+  "run_as": "python3 relays/sm3_bank/Q0192/check.py",
+  "control": "python3 relays/sm3_bank/Q0192/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "653b33a6ee870145"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
