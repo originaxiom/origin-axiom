@@ -1,0 +1,21 @@
+{
+  "card": "Q0171",
+  "card_commit": "d865a5f86589a9fdf0590869b952ed74872b022d",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed with my own evaluator from the card's definitions (1)-(8), following main's pinned code (b1656_funcs.py, cm_zero_line.py) where the card leaves a form to it, without importing it: the theta sums and bil, the residue and regularised-norm quadrature, the four q-series directions (taken analytically from mpmath theta constants and Eisenstein series, D_k = q d/dq - (k/12) E_2) and the nine F_n, the radii from the pinned json's Re tau = 1/4 column, u_s, the dual basis, the coupling and the SVDs. Checked against B1810's committed table at tau = i on the line (1/2, 1/2): 208 rows, worst relative difference 3e-6. (At omega that table's DR, F_-6, F_6, F_18 rows read s1/s2 = 1 where main's pinned cm_zero_line.py itself gives 0.50222, as mine does; so that table is not the pinned code's there, which does not bear on this card.) On the 8 lines at both tau, all 3 328 branches have V defined at tau, tau +- h, tau +- ih, and on every one, with the card's dropping rules, two kept gradients have largest |sin| above 1e-3 (least 0.04 on line (1/12, 0)): f(d) = 2 on every row, so the claim holds. One disclosure: on 1 220 of the 3 328 branches some ratio is zero to rounding (a singular Y: 1e-17 on one machine, exactly 0.0 with AVX-512 off). The card's row rule (every ratio above 1e-300) therefore counts them as rows by rounding alone, and in exact arithmetic its count would be 2 108. Its log is dropped from the gradients (below 1e-6) either way, and rank 2 holds on those branches from the remaining outputs, so the verdict is the same in either reading. The control freezes Re tau in the differences and finds rank 1 everywhere.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0171_rank.py",
+    "sha256": "013e1f29599c1b3a",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0171_rank.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0171_rank.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "bbcff5488a986cda"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

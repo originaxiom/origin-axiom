@@ -1,0 +1,21 @@
+{
+  "card": "Q0207",
+  "card_commit": "88a8f423d629fb41ff9eecc683196b65c5fbadb8",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed the finite algebra (sympy, exact). On the symmetric pair (so(5), so(4)) with T_h = i ad(h) on p_C and the spinor factor C^2: for psi = (a + i b, c + i d) and J psi = (c - i d, -a + i b), the compressed charge matrix is M11 = -M22 = -2 <h, [a,b] + [c,d]>, Re M12 = 2 <h, [a,d] + [b,c]>, Im M12 = 2 <h, [a,c] - [b,d]>. So zero charge on the two-plane for every h is exactly the card's three bracket equations. In so(5) with the invariant form, |E1|^2 + |E2|^2 + |E3|^2 equals the sum of the six |[v_i, v_j]|^2 (the cross terms cancel by Jacobi), so the equations force pairwise commuting. A family A(s) with commuting derivative and constant rank keeps its kernel projector constant, while a rotating family does not. Nonzero Clifford covectors square to -|xi|^2. In SL(2, F_25) (F_5[s]/(s^2 - 2)) the upper and lower unipotents generate all 15600 elements, and diag(x, 1/x) scales the unipotent parameter by x^2. The 12 nonzero squares carry each nonzero additive character through 12 distinct characters, so an invariant space on which the unipotents act nontrivially has dimension at least 12, against the rank bound 8. Premises: Q0008's holonomy contains this pure SL(2, F_25) with -I as -1 on the odd part; the maximum-rank ball, the joint-weight Clifford step on m004 and the analytic continuation are the card's hand proof. The control (cross sign of J reversed) breaks the compression.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0207_holonomy.py",
+    "sha256": "1ccacd0b2d399927",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0207_holonomy.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0207_holonomy.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "f121e0082463ce35"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

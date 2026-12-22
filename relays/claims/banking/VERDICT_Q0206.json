@@ -1,0 +1,21 @@
+{
+  "card": "Q0206",
+  "card_commit": "e74960ce4b6640d92d0584d3775fdb1737ed9b85",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed the finite algebra the card rests on. The spectator charges tr(g tau_b) of the 2 x 2 column Gram vanish for the three Pauli matrices exactly when g = c I (sympy), so neutral psi at norm epsilon is (epsilon/sqrt 2) Q with Q orthonormal. With D = diag(D_S, D_perp) hermitian (seeded, n = 9, dim S = 2) and P the projector on the graph of L, tr(P D) = tr[(I + L^H L)^-1 (D_S + L^H D_perp L)] for random L. The second derivative at L = 0 is 2 Re tr(L^H (D_perp L - L D_S)). The Sylvester map L -> D_perp L - L D_S is invertible for disjoint spectra; with shared eigenvalues its kernel has the dimension of the tangent of the critical manifold (3 = 2 x 1 + 1 x 1 in the test). For a frame of two eigenvectors with eigenvalues l1 != l2, the hermitian multiplier Q^H D Q is omega I plus a traceless part sum alpha_b tau_b with real alpha. Removing that part as a parallel potential acting on the frame leaves D Q - A Q = omega Q, so the common frequency is (l1 + l2)/2. The Gram of 129 vectors in C^128 has rank at most 128, so it is never c I: some pair has a non-scalar pointwise Gram. 78 + 3 + 64 x 2 + 13 x 3 = 248. Premises not recomputed: Q0008's factorization D = D13 (x) I_2, the spectator centralizer su(2), the gapped antiperiodic cusp, and the 128-dimensional fiber; the analysis on m004 (estimates, implicit function, reduced maxima) is the card's hand proof. The control (potential not absorbed) fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0206_frames.py",
+    "sha256": "719720e5235c3c1c",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0206_frames.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0206_frames.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "7afd6a57524a45e7"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

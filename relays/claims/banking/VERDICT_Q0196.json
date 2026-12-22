@@ -1,0 +1,21 @@
+{
+  "card": "Q0196",
+  "card_commit": "9744e9beb09a42e36defc1398ddf42adcb6bf86b",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed from the card's definitions (mpmath at 30 digits, sympy). The integral forms of K_0 and K_1 equal Bessel K, and K_0' = -K_1 and (z K_1)' = -z K_0 hold. h_w = e^t K_1(w e^t)/K_1(w) solves -(e^(-2t) u')' + w^2 u = 0 (residual below 1e-18 at w = 0.3, 1, 2.5), with h(0) = 1, positive, decreasing and decaying. -h_w'(0) = w K_0/K_1, and 0 < k(w) < w on a 0.05 grid of (0, 20]; for example k(1) = 0.6995 against the cylinder's 1. At w = 0 the homogeneous solutions are A + B e^(2t), and the e^(2t) mode has infinite energy, so k(0) = 0. For j = C e^(-beta (e^t - 1)), int j = C e^beta E_1(beta), and int h_w j dt equals C e^beta/K_1(w) int_1^oo K_1(w y) e^(-beta y) dy to 1e-24. Shooting (RK4) from v(0) = 0 with slope p_w ends at t = 4 at least 1e4 below slopes p_w (1 +- 1e-6), so p_w is the decaying zero-trace slope. At w = 0, v' = e^(2t) int_t^oo j solves the equation with v'(0) = p_0, vanishing far flux and finite energy. On 20 exact rational models (K a connected weighted Laplacian, symmetric with K 1 = 0), the flux balance gives (S + k I) phi = J_eff + p, and at k = 0 the seam equation is solvable exactly when the total core plus end charge is zero. The zero-trace energy (1/2) int j v (w = 1, beta = 1, Green function on a grid) is 0.0536 > 0. The cutoffs of the quadratures are stated in the script; uniqueness I take from the card's energy argument. The control (flat impedance k = w) fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0196_hyperbolic.py",
+    "sha256": "e6034285969081bd",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0196_hyperbolic.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0196_hyperbolic.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "d2b6b45338558ced"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

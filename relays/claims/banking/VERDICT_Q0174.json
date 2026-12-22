@@ -1,0 +1,21 @@
+{
+  "card": "Q0174",
+  "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed by my own code. The Z[omega] algebra is exact: the relators, the peripheral words, the sister-map identities and m004's longitude hold, and the least shifted frequencies are 1/(2 sqrt 3) for m003 (both lifts) and 1/(4 sqrt 3) for m004, ratio 2. The spectra come from my own Hejhal collocation on the card's pullback rule (words of length <= 8, 0 < |c| <= 6), with the grid sized from the frequency cutoff per axis, at two heights Y = 0.80 and 0.70. Dips were found by a 0.01 scan and refined by golden section, and agree between the heights to 6e-10. (m003, rho_1) has exactly 2.069185, -3.927871, 4.431932, 4.989421 in [-5, 5] with no +- pair, and rho_2 has the negatives. m004 has Dirac 2.974551, 4.327822, 4.729050, 5.677209, 6.005163 and Maass r = 3.938917, 4.900085, 5.670720, 5.912918 with multiplicities [2, 1, 2, 1]. At lambda = 0, m004 has two singular values about 1e-11 and the third 0.84, a two-dimensional kernel; m003's least is 0.70, so none; the separation is above 1e8. Of the 140 Dirac/Maass comparisons the least gap is 0.0064888 (lambda_D4 against r_3); the one-decimal coincidences are at 4.7, 5.7 and 6.0. The control (k_conj replaced by the identity) loses the spectra and the kernel. These are numerical eigenvalues to about 1e-8, not proofs of completeness beyond the scanned windows.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0174_hejhal.py",
+    "sha256": "25eaf1ca4179dbdd",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0174_hejhal.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0174_hejhal.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "996206de7f5ec802"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "card": "Q0203",
+  "card_commit": "b3ae4c5fa31a6b5c267d0a3297edc0d66584c099",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed (sympy, exact) what the card makes checkable, which is also the scope of its own check. With v = e^(-t) u: e^(-2t)|u'|^2 = |v'|^2 + |v|^2 + (|v|^2)', e^(-2t)|u|^2 = |v|^2 and w^2|u|^2 = w^2 e^(2t)|v|^2. On zero-trace profiles at w = 0, 1/2 and 3 the form equals int (|v'|^2 + |v|^2 + w^2 e^(2t)|v|^2) and exceeds the norm, and slow bumps approach ratio 1 (the scalar threshold). On so(3) = R^3 with exact rational rotations: the identity fixes 3; a rotation about (1, 2, 2)/3 fixes its axis; adding the rotation by pi about a perpendicular axis (reversing the axis) leaves 0. On seeded integer cases, the nullity of T^T S T for injective T is at most that of S, with equality reachable. So Q0180's nullities 12 and 8 cannot come from injective pullbacks of forms with nullity 3 and 0, and the gaps are 9 and 8. The bump (1 - r^2)^2 times a nonzero constant X pairs with X to |X|^2 * 32 pi/35 > 0, so it is not perpendicular to the parallel scalars. Premises, not recomputed: Q0008's holonomies (the geometric G's even centralizer so(3), and the joint sheet action as rotation plus inversion), which turn these fixed-space facts into the counts (3, 0); Q0180's nullities 12 and 8; and the card's hand proof of the Poincare, Riesz and seam-matching steps. The control (no axis-reversing element) gives a joined fixed space of 1 and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0203_gauss.py",
+    "sha256": "5202d7dfa4139d77",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0203_gauss.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0203_gauss.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "840c1ce278775a03"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

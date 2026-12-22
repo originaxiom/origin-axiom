@@ -1,0 +1,21 @@
+{
+  "card": "Q0205",
+  "card_commit": "97327040b86a7c6979b38d5930fcf07af933cf0b",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed the parts the card makes finite. Lichnerowicz on hyperbolic 3-space (scal = -6) gives ||nabla q||^2 = ||D q||^2 + (3/2)||q||^2. N(q) = T(G rho(q)) q is exactly the Wirtinger gradient of C = <rho, G rho>/2 (sympy). In a finite model (numpy: 4 cells, C^2 (x) C^3 with so(3), G = (path Laplacian + 1)^-1 (x) I as the joined case with no kernel, D hermitian with a double eigenvalue 0.7 isolated by 0.5), I took a band whose compressed pointwise charge matrices are nonzero (largest 0.218). From the maximiser of C on the eigensphere (C = 0.0357), Newton solves the full equation D q + eta N(q) = omega q at fixed norm, at eta = 0.02, 0.01, 0.005, with residual below 1e-14. ||v||/eta = 0.0438 at all three, (E - lambda - eta C(u))/eta^2 = -0.0003 at all three, and the charge |rho(q)| = 0.378 is nonzero. On a band spanned by real-internal vectors in separate cells, every compressed charge matrix vanishes (1.5e-18), C = 0 on M, and every u in M solves the full equation exactly with omega = lambda and v = 0. The cusp Sobolev estimates, compact resolvent, the complement inverse and the uniform eigensphere reduction on complete m004 are the card's hand proof, and Q0008's joined holonomy is a premise. The control (feedback omitted) gives v = 0 and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0205_band.py",
+    "sha256": "d977e35cc9d73d36",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0205_band.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0205_band.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "a10c44893a557afb"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

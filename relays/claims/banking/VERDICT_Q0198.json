@@ -1,0 +1,21 @@
+{
+  "card": "Q0198",
+  "card_commit": "cd9cd0997e5d2b7aa5eaf0f560fd0fb7f8f5660f",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed exactly (sympy). On End(C^8) = End(K (x) C^2) with dim K = 4, the commutator equations [U, I_4 (x) s] = 0 have nullity 16 for s in {sigma_1, i sigma_2, sigma_3} (the full Spin(3)), 32 for sigma_3 alone (the diagonal torus), and 64 with none. The generators are real, so the complex nullities are the rational ones. Each commutant is *-closed, so the real dimension of its unitary group equals these complex dimensions: U(4), U(4) x U(4), U(8). The full commutant is exactly {A (x) I_2}, and a 2 x 2 matrix commuting with sigma_1 and sigma_3 is scalar. On the Green form <,>_+ - <,>_-, a vector of V_- is never isotropic, so maximal isotropic subspaces are graphs. The graph of U is isotropic exactly when U^H U = I (the identity in general form, plus exact unitary and non-unitary samples over Q(i) in 8 dimensions). Its invariance under g (+) g is the intertwining U g = g U, and A = I and A = -I give different graphs. I took as premises, not recomputed: dim K = 4 and Spin(3) as the centralizer (Q0008), and Q0180's Green form and its other three cases (the \"zero of nineteen\" count). The control (imposing only sigma_3 for the full group) gives 32 and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0198_commutant.py",
+    "sha256": "1a8c1943baccbddc",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0198_commutant.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0198_commutant.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "1079a4a5cad85fd2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

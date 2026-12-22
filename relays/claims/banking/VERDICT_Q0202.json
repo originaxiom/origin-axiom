@@ -1,0 +1,21 @@
+{
+  "card": "Q0202",
+  "card_commit": "802566510c1891cdb09d2a4866be5a9ca13cf7d6",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed exactly (sympy, Gaussian rationals). J_s = i sigma_2 K squares to -I, flips each sigma_j and commutes with c_j = i sigma_j. In a real frame of dimension 6, K_E fixes four seeded integer skew R_a and flips T_a = i R_a (hermitian). J = J_s (x) K_E squares to -I. For 25 seeded local amplitudes psi and every generator, <J psi, (I (x) T_a) J psi> = -<psi, (I (x) T_a) psi> and <J psi, (sigma_j (x) T_a) J psi> = +<psi, (sigma_j (x) T_a) psi>, all real. So equal occupation of psi and J psi cancels the temporal source pointwise and doubles the spatial current. Densities rho = P + J P J^-1 (P = B B^H, rank 2) commute with J and have tr(rho (I (x) T_a)) = 0, and every eigenvalue has even multiplicity. In the witness, a spin-up charge-q vector (q = 1, 2) and its J image (spin down, charge -q) give temporal total 0 and sigma_3 current 2q. That the conjugation is parallel for Q0008's two flat registers (real compact holonomy), and the model's physical reading, are the card's premises, not recomputed. The control (the same matrix without the conjugation) fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0202_pairs.py",
+    "sha256": "d309b838702dce2b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0202_pairs.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0202_pairs.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "48106f9b9ad4d172"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

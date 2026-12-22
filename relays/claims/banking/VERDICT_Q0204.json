@@ -1,0 +1,21 @@
+{
+  "card": "Q0204",
+  "card_commit": "346004f842f4b7e881c6cd8fa5a23e3916fa7773",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed, as far as the card makes it finite. Exactly (sympy, two nodes, real coordinates): the variations of H = psi^H D psi + E^2/2 - (d a) E + a . rho give E = d a, d^T E = rho and (D + a T) psi. Eliminating with a = G rho + c 1 leaves psi^H D psi + rho^T G rho/2 + c 1^T rho, so F = <psi, D psi> + <rho, G rho>/2 exactly on Gauss-compatible profiles (and d^T d a = rho holds exactly then). Real internal vectors carry no charge under real skew generators. In a finite model (6 cells, spinor C^2 (x) internal C^3 with so(3), the path Laplacian with K = constants (x) R^3 of dimension 3, or Laplacian + 1 with K = 0 for the joined case): psi is a conjugate pair plus real-internal terms, so rho(psi) is perpendicular to K and <psi, sigma_3 psi> = 0. dim K + 2 packets of one spin sign with real internal vectors, combined by the null vector of the K cross charges and the norm cross term, give a v with rho(v) = 0. Then rho along psi + x v and along the fixed-norm rescaling is perpendicular to K at every x tested. The second derivative of F along that path has the packet's sign (about +-8k at k = 40, 400, 4000), while the electric part stays below 0.6 and does not grow with k. The same holds in both cases. The model's psi is not tuned to be stationary; the sign mechanism does not use it. The complete-domain, tail and bounded-G steps of the continuum are the card's hand proof, and Q0008's dim K = 3, 0 are premises. The control (positive packets only) finds no negative direction.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0204_signs.py",
+    "sha256": "9ae832f3e07614ab",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0204_signs.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0204_signs.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "3a98d7c25fb4f477"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
