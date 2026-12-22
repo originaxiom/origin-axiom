@@ -75,7 +75,7 @@
   },
   "fam3-v1-high-02": {
    "banked": {
-    "conditions": 16,
+    "conditions": 18,
     "refutes": 1,
     "supports": 1
    },
@@ -92,7 +92,8 @@
   "fam3-v1-high-03": {
    "banked": {
     "conditions": 9,
-    "supports": 7
+    "irreducible": 1,
+    "supports": 9
    },
    "bear_on_a_joint_or_row": 32,
    "cards": 32,
@@ -107,9 +108,10 @@
  "total": {
   "banked": {
    "adds": 6,
-   "conditions": 67,
+   "conditions": 69,
+   "irreducible": 1,
    "refutes": 1,
-   "supports": 13
+   "supports": 15
   },
   "cards": 170,
   "effects": {

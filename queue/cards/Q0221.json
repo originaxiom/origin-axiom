@@ -5,7 +5,7 @@
  "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md",
  "title": "Frame-C 8-joint countermodel sensitivity theorem, single-point cusp-depth algebraic type constraint, and 3-choice Gamma(3) bridge pricing (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0221.json on sm/banking): D8: refiles Q0179, from which this seat abstained: its premises name B1788 (the SM seat's W160), B1744 and B1691 (on the SM seat's W91, W63 and W72), B1656 (sealed on its W59 and W89) and frame C's channel norm through B1927, B1928 and B1940 (B1919's closed form)."
+  },
+  {
+   "at": "2026-12-22T17:37:14Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "f615ec174192f5f0f761c559753e906a4b9e96861c6fc6441fe7aeaabf765315"

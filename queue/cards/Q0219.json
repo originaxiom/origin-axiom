@@ -5,7 +5,7 @@
  "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step3_two_register_boundary_domain_and_schur_obstruction.md",
  "title": "Two-register hyperbolic cusp boundary-flux domain theorem, cross-register Hom vanishing, and Fix(C) Schur-complement handedness erasure (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0219.json on sm/banking): D8: refiles Q0177, from which this seat abstained: its premise B1708 is the SM seat's W120 and W121 verified on main."
+  },
+  {
+   "at": "2026-12-22T17:37:14Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "9a643ad61cd85bf996c5a1cb08ac43c6add72c8decc29b0f8f81c71b25f538d5"

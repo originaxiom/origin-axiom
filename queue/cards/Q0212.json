@@ -5,7 +5,7 @@
  "commit": "3d872e3ca3eb2e8b7eba363b7bf829aae76763a3",
  "card_path": "relays/claims/CLAIM_2026-12-07_a2_step5b_frame_c_joints_c02_c03_c04_c07_c08_refiled.md",
  "title": "Locked Roadmap Step 5B Frame C joint audit: irreducibility of C02, C03, C04, C07, and C08 via explicit class-preserving countermodels (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0212.json on sm/banking): D8: refiles Q0164, from which this seat abstained: frame C's channel weight through B1924, B1928 and B1932 is B1919's closed form, the SM seat's own finding; B1691 takes its Higgs mode from the SM seat's W72."
+  },
+  {
+   "at": "2026-12-22T17:37:14Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "b0c5029ba26d31c2db5e0aa2c16e9863a84923a4648ed3d8f851ff0cad86f9e6"

@@ -5,7 +5,7 @@
  "commit": "3d872e3ca3eb2e8b7eba363b7bf829aae76763a3",
  "card_path": "relays/claims/CLAIM_2026-12-07_a2_frozen_census_1199_e8_two_register_lock_refiled.md",
  "title": "Frozen-census 1,199-manifold D_5/BD_5/C_4, Thurston F_25 gluing, and Fricke SL(2, F_25) two-register lock census (definitions fixed) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0210.json on sm/banking): D8: refiles Q0138, from which this seat abstained: the frozen-census D_5/BD_5/C_4 line on P-581 and I-9 is the SM seat's census and 2T route (SM-R581), as at Q0026, Q0047 and Q0138."
+  },
+  {
+   "at": "2026-12-22T17:37:14Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "d22f489f03c1985abe474af281d23d332c9a231b6abe87b3dfb75c525bbd0f02"
