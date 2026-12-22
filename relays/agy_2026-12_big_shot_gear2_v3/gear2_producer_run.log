@@ -1,0 +1,358 @@
+
+==============================================================================
+G2-1: B940 O2 EXACT CLOSED-FORM EISENSTEIN-SQUARE WEIL THETA SPINOR (40 dps)
+==============================================================================
+  Automorphy [G0                ] (t=0.85->0.554): rel_err = 5.268e-43
+  Automorphy [G1                ] (t=0.85->0.415): rel_err = 6.565e-43
+  Automorphy [Meridian_A        ] (t=0.90->0.900): rel_err = 0.000e+00
+  Automorphy [Longitude_L       ] (t=0.90->0.900): rel_err = 4.182e-43
+  Automorphy [Word_G0_G1inv_G0  ] (t=0.28->0.277): rel_err = 9.358e-43
+  Exact 3D PDE |D Psi_+|/|Psi_+| (40 dps 4th-order FD): 3.787e-28
+  Mirror U1(Psi_+)=-i Psi_- err=8.463e-44, U1(Psi_-)=+i Psi_+ err=8.463e-44; U2 err=3.319e-43
+  Kramers orthogonality <Psi_+, Psi_->: pt=0.000e+00, 16-pt slice=0.000e+00
+  Hejhal lam=0 upper-bound certification: m004 rho1 sv0=[7.594707113842879e-13, 7.597131159824463e-13, 0.0008742165330044467] (computed dim_C=2); m004 rho2 sv0=9.823e-03 (dim_C=0)
+
+==============================================================================
+G2-2: 3D HYPERBOLIC DIRAC CHIRAL DICHOTOMY (m004, m003, m015, s136)
+==============================================================================
+  m004 (+1,-1) (CTRL): +lam=+2.974550580190 (|dY|=2.51e-11), -lam=-2.974550580220 (|lp+lm|=2.99e-11, sv(-lam)=3.39e-11)
+  m003 (-1,+1) (SPIN-SWAP): lam=+2.069185483821 (|dY|=1.15e-11) sv(lam)=9.41e-12 vs sv(-lam)=6.67e-03 (ratio=7.1e+08, sv0=6.28e-03)
+  m003 (-1,-1) (SPIN-SWAP): lam=-2.069185483811 (|dY|=6.31e-12) sv(lam)=7.86e-12 vs sv(-lam)=1.80e-01 (ratio=2.3e+10, sv0=1.76e-01)
+  => m003 exact spin-swap partner match |lam(s1) + lam(s2)| = 1.01e-11
+  m015 (+1,-1) (CHIRAL): lam=+1.564752306303 (|dY|=1.51e-11) sv=5.91e-12 | sv(-lam) self=9.11e-03, other=5.52e-03
+  m015 (+1,-1) (CHIRAL): lam=+3.057573480041 (|dY|=1.65e-11) sv=9.31e-12 | sv(-lam) self=9.35e-03, other=5.64e-03
+  m015 (+1,-1) (CHIRAL): lam=-3.671802912223 (|dY|=6.64e-11) sv=3.64e-11 | sv(-lam) self=9.47e-03, other=5.69e-03
+  m015 (-1,-1) (CHIRAL): lam=-3.217591810754 (|dY|=3.15e-12) sv=4.47e-12 | sv(-lam) self=5.64e-03, other=9.36e-03
+  m015 (-1,-1) (CHIRAL): lam=+3.494863888653 (|dY|=7.14e-12) sv=5.62e-12 | sv(-lam) self=5.69e-03, other=9.45e-03
+  s136 (+1,-1) (E8-CHIRAL): lam=+1.0973329584 (|dY|=6.19e-10) sv=1.12e-11 | sv(-lam) self=2.86e-05, other=1.21e-05
+  s136 (+1,-1) (E8-CHIRAL): lam=-2.6456250171 (|dY|=1.33e-08) sv=3.38e-11 | sv(-lam) self=2.75e-05, other=1.11e-05
+  s136 (-1,-1) (E8-CHIRAL): lam=+2.3804491250 (|dY|=4.33e-09) sv=1.74e-11 | sv(-lam) self=5.93e-06, other=2.56e-05
+  s136 (-1,-1) (E8-CHIRAL): lam=-2.5134815269 (|dY|=1.97e-08) sv=2.35e-11 | sv(-lam) self=9.71e-06, other=2.79e-05
+
+==============================================================================
+G2-3: P-458 NON-FLAT D_omega = -(*d) ON CO-CLOSED 1-FORMS + CHEEGER L^2 WINDOW
+==============================================================================
+[GATE G1: P-458 B=-(*d) FD check (mpmath 40 dps)] max |Bv - lam v|/|v| = 8.58e-15, max |d*v|/|v| = 8.26e-15
+[GATE G2b: Frame Jacobian vs SO(3) twist R(k)] |J - R(k)| = 7.13e-10, |J - R(k)^T| = 1.53e+00
+  m004 (AMPH CTRL): +lam=+4.29739152566, -lam=-4.29739152566, |lp+lm|=3.73e-14
+  m003 (AMPH CTRL): +lam=+3.65873199048, -lam=-3.65873199047, |lp+lm|=7.36e-12
+  m003 (AMPH CTRL): +lam=+3.97347473246, -lam=-3.97347473247, |lp+lm|=9.00e-12
+  m003 (AMPH CTRL): +lam=+4.71526206110, -lam=-4.71526206109, |lp+lm|=1.63e-12
+  m015 (CHIRAL P-458): lam=+0.39498344289 (|dY|=9.30e-13) sv=2.32e-12 vs sv(-lam)=9.80e-03
+  m015 (CHIRAL P-458): lam=-3.21369489946 (|dY|=3.00e-12) sv=8.01e-12 vs sv(-lam)=1.00e-02
+  m015 (CHIRAL P-458): lam=+3.55706984097 (|dY|=1.50e-12) sv=1.75e-11 vs sv(-lam)=1.03e-02
+  m015 (CHIRAL P-458): lam=-4.60683789848 (|dY|=5.75e-12) sv=4.73e-11 vs sv(-lam)=1.04e-02
+  m015 (CHIRAL P-458): lam=+4.86331690124 (|dY|=7.43e-12) sv=6.48e-11 vs sv(-lam)=1.07e-02
+  m015 (CHIRAL P-458): lam=-4.93242348329 (|dY|=2.50e-11) sv=1.00e-10 vs sv(-lam)=1.01e-02
+  m015 lam1=+0.3949834429 DIRECT 3D PDE: |(-*d)v - lam v|/|v|=1.62e-12, |d*v|/|v|=2.94e-12
+  m015 lam1=+0.3949834429 FRESH-SLICE SO(3) AUTOMORPHY (29 pts): med=1.86e-11, max=1.72e-10
+  s136 (E8-CHIRAL P-458): lam=-2.5368171276 (|dY|=3.86e-10) sv=1.12e-10 vs sv(-lam)=1.39e-04 (ratio=1.2e+06)
+  s136 (E8-CHIRAL P-458): lam=+3.9226016852 (|dY|=7.02e-10) sv=5.27e-10 vs sv(-lam)=9.34e-05 (ratio=1.8e+05)
+  s136 (E8-CHIRAL P-458): lam=+4.3445916792 (|dY|=6.39e-09) sv=8.00e-10 vs sv(-lam)=8.45e-05 (ratio=1.1e+05)
+  s136 (E8-CHIRAL P-458): lam=-4.4003266254 (|dY|=6.34e-09) sv=6.24e-10 vs sv(-lam)=1.32e-04 (ratio=2.1e+05)
+
+==============================================================================
+G2-4 .. G2-7: CERTIFYING C10/B1929, P-637/Q216, B1953/P-871/ORDER-30, HS6v/P-744
+==============================================================================
+[STAGE 1C: EXACT 4D MILNE-CONE DIRAC SEPARATION & CHEEGER-APS INDEX]
+  Clifford algebra {g^a, g^b} = -2 eta^{ab} & gamma_5 = diag(-I, +I): VERIFIED EXACT
+  Massless Lorentzian Milne separation: u_L(t) = t^{+i lam}, u_R(t) = t^{-i lam}: VERIFIED EXACT
+  Massive Lorentzian Milne ODE: u_L(t) = sqrt(t) Z_nu(m t) with exact order nu = 1/2 - i*lam (res_p=-2*I*lam*Z(t), res_m=0)
+  Euclidean cone L^2 tip window (SymPy solved): lam in (-0.5, +0.5) (eq1_E=0, eq2_E=0)
+  4D Milne Riemann tensor (all 256 components in SymPy): nonzero_R = 0 => Ahat(R_4D) = 1
+  4D spatial pullback (pi*F)^(pi*F) in SymPy: 0 => ENTIRE 4D APS index comes from 3D boundary -(eta(D_3)+h)/2!
+
+--- COHORT CHERN-SIMONS & GRAVITATIONAL ETA ASYMMETRY SCALE (SnapPy) ---
+  m004  amph=True  vol=2.029883 CS(SnapPy)=+0.00000000 | non-amph CS dist=0.000000
+  m003  amph=True  vol=2.029883 CS(SnapPy)=+0.25000000 | non-amph CS dist=0.000000
+  m015  amph=False vol=2.828122 CS(SnapPy)=-0.15320413 | non-amph CS dist=0.153204
+  m266  amph=False vol=4.274168 CS(SnapPy)=+0.18362559 | non-amph CS dist=0.183626
+  s136  amph=False vol=4.179145 CS(SnapPy)=+0.13528265 | non-amph CS dist=0.135283
+  s447  amph=False vol=4.765709 CS(SnapPy)=+0.05701703 | non-amph CS dist=0.057017
+  s560  amph=False vol=4.995583 CS(SnapPy)=-0.14958882 | non-amph CS dist=0.149589
+  s850  amph=False vol=5.468920 CS(SnapPy)=-0.04815462 | non-amph CS dist=0.048155
+
+--- B1929 EXACT TWISTED ETA INVARIANT ON CLOSED TORUS BUNDLES T^2_M ---
+  (LR)^2 [torsion 5, golden!]    nu=(0.200,0.400) -> eta_A = -0.800000000000 (im=+1.48e-36)
+  (LR)^2 [char 2]                nu=(0.400,0.800) -> eta_A = +0.800000000000 (im=-1.12e-36)
+  (LR)^{-2} [MIRROR CTRL]        nu=(0.200,0.400) -> eta_A = +0.800000000000 (im=+8.07e-36)
+  L^3 R [torsion 3]              nu=(0.000,0.333) -> eta_A = -0.666666666667 (im=+2.05e-36)
+  (L^3 R)^{-1} [MIRROR CTRL]     nu=(0.000,0.333) -> eta_A = +0.666666666667 (im=+1.09e-35)
+  L^6 R [torsion 6, k=1]         nu=(0.000,0.167) -> eta_A = -0.000000000000 (im=-1.46e-34)
+  L^6 R [torsion 6, k=2]         nu=(0.000,0.333) -> eta_A = -1.000000000000 (im=+1.53e-34)
+  (L^6 R)^{-1} [MIRROR k=1]      nu=(0.000,0.167) -> eta_A = -0.000000000000 (im=+3.50e-20)
+  (L^6 R)^{-1} [MIRROR k=2]      nu=(0.000,0.333) -> eta_A = +1.000000000000 (im=-3.50e-20)
+  [B1929 ORIENTATION-ODD (LR)^2     ] |eta(M)+eta(M^-1)| = 0.00e+00, max|Im| = 8.07e-36
+  [B1929 ORIENTATION-ODD L^3 R      ] |eta(M)+eta(M^-1)| = 0.00e+00, max|Im| = 1.09e-35
+  [B1929 ORIENTATION-ODD L^6 R (k=2)] |eta(M)+eta(M^-1)| = 0.00e+00, max|Im| = 3.50e-20
+[RGE BENCHMARK — Buttazzo arXiv:1307.3536 / Xing-Zhou arXiv:1804.01925]
+  At mu=1e17 GeV:      gY=0.4541 (ref 0.461), g2=0.5184, g3=0.5141, yt=0.4088
+  At M_Pl=1.22e19 GeV: gY=0.4750 (ref 0.475), g2=0.5056 (ref 0.506), g3=0.4873 (ref 0.487), yt=0.3821 (ref 0.382), lam=-0.01214
+  Higgs instability scale mu(lam=0) = 2.058e+10 GeV (log10 = 10.31, Buttazzo ref ~10.0)
+  Downward roundtrip error (M_Pl -> M_t): 1.38e-12
+
+[P-637 SYMBOLIC NULLSPACE PROOF AT B1644 Y(a)]
+  det Y(a) = (R_i**2 + R_j**2 + R_k**2)*(a_i**2 + a_j**2 + a_k**2)*(R_i*a_i + R_j*a_j + R_k*a_k)
+  When R.R = 0 (Jacobi), dim ker Y(a) = 1
+  Exact Higgs-INDEPENDENT null vector v0 = ['R_j', 'R_i', 'R_k']
+  Y(a) * v0 == 0 identically for ALL a = (a_i, a_j, a_k)? True
+
+============================================================================
+PART 2: P-637 RADIATIVE FLAVOUR LADDER AT B1644 RANK-2 Y_unit
+============================================================================
+  At tau=2i*sqrt(3), distinct Higgs dirs a_u != a_d:
+    Tree singular values Yu: ['1.000e+00', '5.192e-01', '2.382e-17']
+    Tree singular values Yd: ['1.000e+00', '9.287e-01', '1.344e-16']
+    |<u_null(Yu) | u_null(Yd)>| = 1.000000000000  (1.0 = SHARED LEFT NULL STATE EVEN FOR a_u != a_d!)
+  [SM 2-loop RGE (14 decades, g_UV=0.5)]:
+    Yu s1/s3 = 8.501e-17, s2/s3 = 0.574747
+    Yd s1/s3 = 1.831e-17, s2/s3 = 0.882452
+    QCD quark/lepton boost: s_d3/s_e3 = 2.0153, s_d2/s_e2 = 1.8898, (s_d2/s_d3)/(s_e2/s_e3) = 0.937733
+    Haar scrambling max_diff = 2.89e-15
+  [2HDM-II 2-loop RGE (14 decades, g_UV=0.5)]:
+    Yu s1/s3 = 2.107e-17, s2/s3 = 0.616127
+    Yd s1/s3 = 1.079e-16, s2/s3 = 0.936243
+    QCD quark/lepton boost: s_d3/s_e3 = 1.6637, s_d2/s_e2 = 1.6487, (s_d2/s_d3)/(s_e2/s_e3) = 0.991001
+    Haar scrambling max_diff = 4.55e-15
+
+============================================================================
+PART 3: ROADMAP SEC. 5 — CURVED Q_216 VORTICITY ON Re(tau)=0 MIRROR WALL
+============================================================================
+  Q_216 exact S_Y1: c0=+2.55497823, c1=-1.32653167, c2=-1.22844655, |c1-c2|=0.09808512
+  H_skew eigenvalues (Hermitian): [-8.49442056e-02  2.51136517e-17  8.49442056e-02]
+  Mirror-even B1644 check on Re(tau)=0: |Pm Yu* Pm - Yu|=0.00e+00, |Pm Yd* Pm - Yd|=0.00e+00
+  CRITICAL SYMMETRY CHECK ON Q_216:
+    |P_swap S_Y1 P_swap - S_Y1^T|   = 0.00e+00
+    |P_swap H_skew* P_swap - H_skew|= 0.00e+00  (CP-EVEN!)
+    |Pm H_skew* Pm - H_skew|        = 9.81e-02
+
+  Case                                     | s1/s3 (u)  | J_CP         | I_comm       | bar_theta  | Haar    
+  ---------------------------------------------------------------------------------------------------------
+  Case1_B1644_MirrorPm_Tree                |  0.000e+00 |  +0.0000e+00 |  +0.0000e+00 | +3.142e+00 | 1.2e-15
+  Case1_B1644_FlatO81_Sandwich             |  1.008e-01 |  -8.8981e-04 |  -4.7641e-03 | +2.541e+00 | 1.6e-15
+  Case1_B1644_CurvedQ216_Sandwich_Sy1      |  1.008e-01 |  -8.6391e-04 |  -4.5866e-03 | +2.578e+00 | 1.3e-15
+  Case1_B1644_CurvedQ216_Additive_Sy1      |  5.457e-03 |  +1.7412e-06 |  +2.3341e-06 | +2.595e+00 | 1.3e-15
+  Case2_PswapMirror_Tree                   |  2.396e-01 |  +8.2399e-18 |  +8.6808e-21 | -1.893e-17 | 2.1e-15
+  Case2_PswapMirror_FlatKinetic            |  2.096e-01 |  +2.1684e-17 |  -2.3240e-18 | +8.904e-17 | 1.3e-15
+  Case2_PswapMirror_Q216Kinetic_SameK      |  2.098e-01 |  +5.2042e-18 |  -1.5339e-17 | -5.705e-18 | 1.6e-15
+  Case2_PswapMirror_Q216Kinetic_DiffR      |  2.098e-01 |  +2.1684e-17 |  -1.6729e-17 | +3.447e-17 | 1.1e-15
+  Case2_PswapMirror_Q216Vertex_Sy1         |  2.700e-01 |  +1.5179e-18 |  -2.2208e-18 | -2.449e-17 | 5.0e-15
+  Case2_PswapMirror_Q216Vertex_AsymUD      |  2.700e-01 |  +8.2669e-05 |  +9.5366e-05 | -5.441e-18 | 4.9e-15
+  Case3_RealSym_Tree                       |  3.830e-02 |  +0.0000e+00 |  +0.0000e+00 | +3.142e+00 | 1.7e-15
+  Case3_RealSym_FlatKinetic                |  3.510e-02 |  +0.0000e+00 |  +0.0000e+00 | +3.142e+00 | 6.7e-16
+  Case3_RealSym_Q216Kinetic_SameK          |  3.510e-02 |  -7.1966e-08 |  -4.8474e-10 | +3.142e+00 | 1.2e-15
+  Case3_RealSym_Q216Kinetic_DiffR          |  3.510e-02 |  -9.5893e-09 |  -6.4590e-11 | +3.142e+00 | 1.1e-15
+  Case3_RealSym_Q216Vertex_Sy1             |  4.098e-02 |  +0.0000e+00 |  +0.0000e+00 | +3.142e+00 | 1.0e-15
+
+Saved Stage 2A results to /Users/dri/.gemini/antigravity/brain/46d6ebf2-b5fb-41b7-8919-bd11c881df95/scratch/big_shot_physics_2026-12-22/stage2a_results.json
+==============================================================================
+PART 1: B1953 BENCHMARK GATE, O_3 vs O_2, & COVARIANT PHASED SUM F(tau)
+==============================================================================
+  [B1953 BENCH 0.13+1.7i down S]
+    O_3 = (0.637479, 0.147117) [ref 0.637479, 0.147117]
+    O_2 = (0.927532, 0.071791) [ref 0.927532, 0.071791]
+    F   = (0.078732, 0.000457) [ref 0.078732, 0.000457]
+
+  tau          | O_3 (s2/s3, s1/s3)     | O_2 (s2/s3, s1/s3)     | O2/O3 (m2, m1)   | F_phased (s2/s3, s1/s3) 
+  ---------------------------------------------------------------------------------------------------------
+  i            | (0.92244, 0.73192)   | (0.88872, 0.20225)   | (0.963, 0.276)  | (1.000000, 7.010235e-17)
+  omega        | (0.92725, 0.72826)   | (0.89786, 0.19681)   | (0.968, 0.270)  | (1.000000, 9.953859e-17)
+  0.31+1.2i    | (0.70286, 0.52269)   | (0.89666, 0.17393)   | (1.276, 0.333)  | (0.401978, 2.161313e-03)
+  0.13+1.7i    | (0.63748, 0.14712)   | (0.92753, 0.07179)   | (1.455, 0.488)  | (0.078732, 4.566128e-04)
+  2i           | (0.61329, 0.05747)   | (0.95877, 0.03394)   | (1.563, 0.591)  | (0.030505, 9.889807e-05)
+  2i*sqrt(3)   | (0.38767, 0.00033)   | (0.82221, 0.00042)   | (2.121, 1.253)  | (0.000307, 1.824576e-08)
+  0.13+3.5i    | (0.38286, 0.00029)   | (0.81665, 0.00037)   | (2.133, 1.271)  | (0.000275, 1.449405e-08)
+
+==============================================================================
+PART 2: P-871(b) — UP-SECTOR LEVEL-25 COVARIANT OPERATOR & PHASE LAW
+==============================================================================
+  [UP LEVEL-5 PHASE EXACTNESS] max_T_err_vs_25th_root=1.82e-15, max_S_err_vs_25th_root=4.04e-16 (resS=7.52e-16)
+  [UP T-ORBIT SUMS mod 25] {'fixed_a0': [0, 0, 0, 0], 'orbit_a1': 10, 'orbit_a2': 15, 'orbit_a3': 15, 'orbit_a4': 10}
+  Sample turns_T (a, b) -> k (mod 25): [((0, 1), 0), ((0, 2), 0), ((1, 0), 8), ((1, 1), 8), ((1, 2), 8), ((1, 3), 8), ((1, 4), 3), ((2, 0), 7), ((2, 1), 7)]
+  Sample turns_S (a, b) -> k (mod 25): [((0, 1), 0), ((0, 2), 0), ((1, 0), 0), ((1, 1), 9), ((1, 2), 18), ((2, 0), 0), ((2, 1), 18)]
+  [UP LATTICE QUASI-PERIODICITY at (1/5, 1/5)]
+    Y(1/5, 1/5 + 1) / Y(1/5, 1/5) = 0.309017-0.951057j (turn = -0.200000)
+    Y(1/5 + 1, 1/5) / Y(1/5, 1/5) = 1.000000-0.000000j (turn = -0.000000)
+  [UP T^5 BASIS-ALIGNED PHASE at (1/5, 0) rel (0, 1)]: |c5_rel|=1.000000000000, res=4.77e-15, turn=+0.400000000000 (exact 5th root: 2/5 = 10/25)
+
+==============================================================================
+PART 3: FRAME C ORDER-30 (B1977 CHORD j=8: a=4/15) + Q_216 ON Re(tau)=0
+==============================================================================
+
+  [(4/15,1/30) @ tau=2i*sqrt(3)] (55-digit Haar err=1.6e-54, 1.2e-54)
+    FLAT  Frame C: u=(3.2509e-03, 2.274e-05), d=(2.6007e-03, 8.991e-04), e=(1.8491e-02, 5.082e-04)
+                   |V_us|=0.2140 |V_cb|=0.1434 |V_ub|=2.3331e-02 | J_CP=-2.688e-05 bar_th=+6.822e-01
+    Q216  SameDir: J_CP=-1.744e-05 bar_th=+6.822e-01
+    Q216  AsymUD : u=(3.5320e-03, 2.378e-05), d=(2.8521e-03, 9.310e-04)
+                   |V_us|=0.2074 |V_cb|=0.1593 |V_ub|=2.6758e-02 | J_CP=-9.816e-05 bar_th=+6.822e-01
+
+  [(4/15,1/30) @ tau=4i] (55-digit Haar err=4.8e-54, 5.1e-54)
+    FLAT  Frame C: u=(1.8131e-03, 2.054e-06), d=(1.3338e-03, 1.721e-04), e=(1.0086e-02, 8.102e-05)
+                   |V_us|=0.0602 |V_cb|=0.1450 |V_ub|=7.8847e-03 | J_CP=-9.226e-07 bar_th=+5.857e-01
+    Q216  SameDir: J_CP=-4.445e-07 bar_th=+5.857e-01
+    Q216  AsymUD : u=(1.9770e-03, 2.131e-06), d=(1.4601e-03, 1.783e-04)
+                   |V_us|=0.0561 |V_cb|=0.1610 |V_ub|=1.0464e-02 | J_CP=-2.380e-05 bar_th=+5.857e-01
+
+  [(4/15,1/30) @ tau=0.13+2isqrt3] (55-digit Haar err=1.9e-54, 5.3e-55)
+    FLAT  Frame C: u=(3.6213e-03, 2.223e-05), d=(2.9142e-03, 9.003e-04), e=(1.8760e-02, 5.096e-04)
+                   |V_us|=0.1776 |V_cb|=0.1437 |V_ub|=2.0905e-02 | J_CP=-8.462e-05 bar_th=+4.545e-01
+    Q216  SameDir: J_CP=-9.288e-05 bar_th=+4.545e-01
+    Q216  AsymUD : u=(3.9322e-03, 2.326e-05), d=(3.1957e-03, 9.323e-04)
+                   |V_us|=0.1712 |V_cb|=0.1595 |V_ub|=2.4923e-02 | J_CP=-1.330e-04 bar_th=+4.545e-01
+
+  [(4/15,7/10) @ tau=2i*sqrt(3)] (55-digit Haar err=1.5e-54, 6.6e-55)
+    FLAT  Frame C: u=(3.8699e-03, 1.919e-05), d=(4.4531e-03, 8.828e-04), e=(1.8491e-02, 5.082e-04)
+                   |V_us|=0.1208 |V_cb|=0.1418 |V_ub|=1.8926e-02 | J_CP=-3.681e-05 bar_th=+2.741e-01
+    Q216  SameDir: J_CP=-1.721e-05 bar_th=+2.741e-01
+    Q216  AsymUD : u=(3.5042e-03, 1.808e-05), d=(4.0149e-03, 8.343e-04)
+                   |V_us|=0.1289 |V_cb|=0.1302 |V_ub|=1.5683e-02 | J_CP=-2.665e-05 bar_th=+2.741e-01
+
+  [(4/15,7/10) @ tau=4i] (55-digit Haar err=9.1e-55, 1.3e-54)
+    FLAT  Frame C: u=(1.9971e-03, 1.795e-06), d=(2.0740e-03, 1.703e-04), e=(1.0086e-02, 8.102e-05)
+                   |V_us|=0.0468 |V_cb|=0.1441 |V_ub|=7.0515e-03 | J_CP=-2.141e-06 bar_th=+3.630e-01
+    Q216  SameDir: J_CP=-9.028e-07 bar_th=+3.630e-01
+    Q216  AsymUD : u=(1.8117e-03, 1.692e-06), d=(1.8757e-03, 1.606e-04)
+                   |V_us|=0.0518 |V_cb|=0.1324 |V_ub|=4.2243e-03 | J_CP=-4.646e-06 bar_th=+3.630e-01
+
+  [(4/15,7/10) @ tau=0.13+2isqrt3] (55-digit Haar err=8.0e-55, 1.2e-54)
+    FLAT  Frame C: u=(4.1874e-03, 1.943e-05), d=(4.4600e-03, 8.867e-04), e=(1.8760e-02, 5.096e-04)
+                   |V_us|=0.1055 |V_cb|=0.1424 |V_ub|=1.7595e-02 | J_CP=-1.739e-05 bar_th=+1.955e-01
+    Q216  SameDir: J_CP=-2.634e-06 bar_th=+1.955e-01
+    Q216  AsymUD : u=(3.7584e-03, 1.848e-05), d=(4.0252e-03, 8.377e-04)
+                   |V_us|=0.1169 |V_cb|=0.1307 |V_ub|=1.5202e-02 | J_CP=-3.168e-05 bar_th=+1.955e-01
+
+==============================================================================
+PART 4: B1800 TRUE BULK ZERO-MODE OVERLAPS (CIM) — QUADRATURE GATE & ORDER-30
+==============================================================================
+  [B1800 QUADRATURE GATE @ tau=(0.23+1.37j)]: |quad / ((Im tau)^(-1/4) theta)| = 0.999999999999999 (exact 1.0, err=5.55e-16)
+  [TRUE CIM-3 2D-Quad @ tau=2i*sqrt(3), k=0, w=(4/15,1/30)] (Haar=1.2e-14, max_offdiag(YY^dag)=3.03e-16)
+    u=(4.8904e-03, 1.021e-04), d=(3.3852e-02, 1.475e-05), e=(2.3433e-01, 2.152e-06)
+    |V_us|=0.0000 |V_cb|=0.0000 |V_ub|=3.0570e-17 | J_CP=-1.597e-46
+  [TRUE CIM-3 2D-Quad @ tau=0.13+2isqrt3, k=0, w=(4/15,1/30)] (Haar=1.3e-14, max_offdiag(YY^dag)=3.45e-16)
+    u=(4.8904e-03, 1.021e-04), d=(3.3852e-02, 1.475e-05), e=(2.3433e-01, 2.155e-06)
+    |V_us|=0.0000 |V_cb|=0.0000 |V_ub|=2.3422e-17 | J_CP=-7.922e-47
+
+Saved Stage 2B results to /Users/dri/.gemini/antigravity/brain/46d6ebf2-b5fb-41b7-8919-bd11c881df95/scratch/big_shot_physics_2026-12-22/stage2b_results.json
+==============================================================================
+PART 1: P-742 / HS6v PRE-REGISTERED VOLUME-ACTION COMPLETENESS BOUND (SnapPy)
+==============================================================================
+
+--- 1A. B1857 BENCHMARK & EXPONENTIAL CONVERGENCE CHECK ---
+  (6,)                         dV(k=6,8,10)=(1.571429, 1.571445, 1.571446) |diff|=7.3e-07 H*=3.618034 mult=1 line=True chg=True(+I:True)
+  (2, 1, 1, 1, 2)              dV(k=6,8,10)=(1.397213, 1.397218, 1.397218) |diff|=2.2e-07 H*=1.625437 mult=2 line=True chg=False(+I:False)
+  (2, 1, 2, 1, 2)              dV(k=6,8,10)=(1.985755, 1.985761, 1.985762) |diff|=2.6e-07 H*=1.723607 mult=1 line=True chg=False(+I:False)
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 2) dV(k=6,8,10)=(1.410323, 1.410312, 1.410311) |diff|=4.8e-07 H*=1.617974 mult=2 line=True chg=False(+I:False)
+
+  Order of LR in SL(2, F_5) = 10 (so gap g of 1's repeats mod 20 in letter-parity!)
+
+--- 1B. ALL 1-SYLLABLE DEPARTURES (a), a = 2..12 ---
+  ( 2)   dV=0.705023  dL=0.7393  H*=1.618034 mult=1 line=False chg=False(+I:False)
+  ( 3)   dV=1.102429  dL=1.2778  H*=2.118034 mult=1 line=False chg=False(+I:False)
+  ( 4)   dV=1.335220  dL=1.7017  H*=2.618034 mult=1 line=False chg=False(+I:False)
+  ( 5)   dV=1.478517  dL=2.0513  H*=3.118034 mult=1 line=False chg=False(+I:False)
+  ( 6)   dV=1.571443  dL=2.3487  H*=3.618034 mult=1 line=True  chg=True (+I:True)
+  ( 7)   dV=1.634610  dL=2.6076  H*=4.118034 mult=1 line=False chg=False(+I:False)
+  ( 8)   dV=1.679306  dL=2.8368  H*=4.618034 mult=1 line=False chg=False(+I:False)
+  (11)   dV=1.755606  dL=3.3993  H*=6.118034 mult=1 line=True  chg=True (+I:True)
+
+--- 1C. EXHAUSTIVE 2-SYLLABLE LEVEL-5-INVISIBLE DEPARTURES (a, 1^g, b), a,b<=8, g<=21 ---
+  Total 2-syllable line-invisible found (a,b<=8, g<=21): 74
+  Cheapest 15 line-invisible 2-syllable departures:
+    (2,1^3,2)      dV=1.397213  dL=1.4745  H*=1.625437 mult=2 chg=False(+I:False)
+    (2,1^13,2)     dV=1.410038  dL=1.4786  H*=1.618034 mult=2 chg=False(+I:False)
+    (2,1^18,2)     dV=1.410060  dL=1.4786  H*=1.618034 mult=2 chg=False(+I:False)
+    (2,1^8,2)      dV=1.410323  dL=1.4786  H*=1.617974 mult=2 chg=False(+I:False)
+    (3,1^1,3)      dV=2.067136  dL=2.4895  H*=2.200746 mult=2 chg=False(+I:False)
+    (2,1^9,5)      dV=2.183317  dL=2.7905  H*=3.118057 mult=1 chg=True (+I:True)
+    (2,1^19,5)     dV=2.183534  dL=2.7905  H*=3.118034 mult=1 chg=True (+I:True)
+    (2,1^14,5)     dV=2.183571  dL=2.7905  H*=3.118034 mult=1 chg=True (+I:True)
+    (2,1^4,5)      dV=2.195523  dL=2.7938  H*=3.115232 mult=1 chg=True (+I:True)
+    (3,1^11,3)     dV=2.204797  dL=2.5557  H*=2.118039 mult=2 chg=False(+I:False)
+    (3,1^21,3)     dV=2.204851  dL=2.5557  H*=2.118034 mult=2 chg=False(+I:False)
+    (3,1^16,3)     dV=2.204890  dL=2.5557  H*=2.118034 mult=2 chg=False(+I:False)
+    (3,1^6,3)      dV=2.207878  dL=2.5562  H*=2.117408 mult=2 chg=False(+I:False)
+    (2,1^3,7)      dV=2.314259  dL=3.3373  H*=4.125437 mult=1 chg=False(+I:False)
+    (2,1^13,7)     dV=2.339617  dL=3.3469  H*=4.118034 mult=1 chg=False(+I:False)
+
+  Minimum possible dV (ANY level-5 status!) for asymmetric 2-syllable (a < b):
+    min_g dV((2, 1^g, 3)) = 1.714902  (vs dV((6)) = 1.571443, margin = +0.143459)
+    min_g dV((2, 1^g, 4)) = 1.932044  (vs dV((6)) = 1.571443, margin = +0.360601)
+    min_g dV((2, 1^g, 5)) = 2.067165  (vs dV((6)) = 1.571443, margin = +0.495722)
+    min_g dV((3, 1^g, 4)) = 2.277547  (vs dV((6)) = 1.571443, margin = +0.706104)
+    min_g dV((3, 1^g, 5)) = 2.409424  (vs dV((6)) = 1.571443, margin = +0.837981)
+
+--- 1D. 3-SYLLABLE LOWER BOUND & LEVEL-5-INVISIBLE SEARCH (a, 1^{g1}, b, 1^{g2}, c) ---
+  Global minimum dV over ALL tested 3-syllable words (even visible!): 1.985755 at (2,1^1,2,1^1,2)
+  Cheapest 10 line-invisible 3-syllable departures (dV < 2.371):
+    (2,1^1,2,1^1,2)    dV=1.985755  dL=2.1597  H*=1.723607 mult=1 chg=False(+I:False)
+    (2,1^1,2,1^6,2)    dV=2.054790  dL=2.1900  H*=1.670789 mult=1 chg=False(+I:False)
+    (2,1^6,2,1^1,2)    dV=2.054790  dL=2.1900  H*=1.670789 mult=1 chg=False(+I:False)
+    (2,1^5,2,1^5,2)    dV=2.109699  dL=2.2167  H*=1.620182 mult=1 chg=False(+I:False)
+    (2,1^6,2,1^6,2)    dV=2.117589  dL=2.2183  H*=1.617625 mult=2 chg=False(+I:False)
+    (2,1^0,2,1^5,2)    dV=2.251514  dL=2.2890  H*=1.618919 mult=1 chg=False(+I:False)
+    (2,1^5,2,1^0,2)    dV=2.251514  dL=2.2890  H*=1.618919 mult=1 chg=False(+I:False)
+    (2,1^1,3,1^1,2)    dV=2.324606  dL=2.6691  H*=2.223607 mult=1 chg=False(+I:False)
+    (2,1^0,2,1^0,2)    dV=2.359245  dL=2.3487  H*=1.518928 mult=2 chg=False(+I:False)
+
+  4-syllable floor controls: dV((2,2,2,2)) = 3.177723, dV((2,1,2,1,2,1,2)) = 2.622653 (both >> 1.571443!)
+
+--- 1F. PRE-REGISTERED FINAL RANKING: UNIQUE-APEX LEVEL-5-INVISIBLE BY VOLUME ---
+  # 1  (6)                dV=1.571443  gap_to_#1=+0.000000  H*=3.618034  chg=True(+I:True)
+  # 2  (11)               dV=1.755606  gap_to_#1=+0.184163  H*=6.118034  chg=True(+I:True)
+  # 3  (2,1^1,2,1^1,2)    dV=1.985755  gap_to_#1=+0.414313  H*=1.723607  chg=False(+I:False)
+  # 4  (2,1^1,2,1^6,2)    dV=2.054790  gap_to_#1=+0.483347  H*=1.670789  chg=False(+I:False)
+  # 5  (2,1^6,2,1^1,2)    dV=2.054790  gap_to_#1=+0.483347  H*=1.670789  chg=False(+I:False)
+  # 6  (2,1^5,2,1^5,2)    dV=2.109699  gap_to_#1=+0.538256  H*=1.620182  chg=False(+I:False)
+  # 7  (2,1^9,5)          dV=2.183317  gap_to_#1=+0.611874  H*=3.118057  chg=True(+I:True)
+  # 8  (2,1^19,5)         dV=2.183534  gap_to_#1=+0.612092  H*=3.118034  chg=True(+I:True)
+  # 9  (2,1^14,5)         dV=2.183571  gap_to_#1=+0.612129  H*=3.118034  chg=True(+I:True)
+  #10  (2,1^4,5)          dV=2.195523  gap_to_#1=+0.624081  H*=3.115232  chg=True(+I:True)
+
+  [P-742 / HS6v VERDICT]: Winner = (6) (dV = 1.571443), Runner-up = (11) (dV = 1.755606), Exact Volume Gap = 0.184163
+
+==============================================================================
+PART 2: P-743 / P-744 HYPERBOLIC METRIC LIGHTEST-STATE LOCALIZATION & B1992 VERDICT
+==============================================================================
+
+--- 2A. B1857 SOL FLAT-FIBRE BENCHMARK REPRODUCTION (H* = 3 + 1/phi = 3.6180339887) ---
+  A=  0.0001  q=109115.663  E0(DVR)=109583.064838 (|DVR-FD|=1.99e-01)  <Im tau>/H*=0.9979 [B1857 ref=0.998]  <Im tau>=3.6103
+  A=  0.0100  q=  1091.157  E0(DVR)= 1138.120545 (|DVR-FD|=3.30e-03)  <Im tau>/H*=0.9799 [B1857 ref=0.980]  <Im tau>=3.5451
+  A=  1.0000  q=    10.912  E0(DVR)=   15.821464 (|DVR-FD|=1.08e-04)  <Im tau>/H*=0.8611 [B1857 ref=0.861]  <Im tau>=3.1154
+  A=  6.2832  q=     1.737  E0(DVR)=    3.825538 (|DVR-FD|=3.84e-05)  <Im tau>/H*=0.7583 [B1857 ref=0.758]  <Im tau>=2.7436
+
+--- 2B. EXACT 3D HYPERBOLIC MARGULIS-TUBE GEOMETRY OF L^6 R (LR)^k (SnapPy) ---
+  k=1: vol=5.586362  ell_0=0.18486980 + -0.802102i  (2*pi/ell_0 = 33.987083!)  ell_1=0.873997  cusp_tau=-0.2991+0.5762i
+  k=2: vol=7.651807  ell_0=0.18519963 + -0.813319i  (2*pi/ell_0 = 33.926554!)  ell_1=0.952063  cusp_tau=-0.3185+0.8689i
+  k=3: vol=9.689043  ell_0=0.18521766 + -0.815658i  (2*pi/ell_0 = 33.923252!)  ell_1=0.967088  cusp_tau=-0.3237+1.1594i
+  k=4: vol=11.720458  ell_0=0.18521832 + -0.816147i  (2*pi/ell_0 = 33.923131!)  ell_1=0.970171  cusp_tau=-0.3250+1.4486i
+  k=5: vol=13.750661  ell_0=0.18521828 + -0.816250i  (2*pi/ell_0 = 33.923138!)  ell_1=0.970813  cusp_tau=-0.3253+1.7375i
+
+--- 2C. EXACT HYPERBOLIC MARGULIS-TUBE LAPLACIAN ANALYSIS (P-744) ---
+  Asymptotic core geodesic length ell_0 (k=5) = 0.18521828 (torsion twist theta_0=-0.816250 rad; drops out for m=0)
+  Conformal circumference-to-length ratio 2*pi/ell_0 = 33.923138 (compare B1854 Im tau_inf = 6.0653!)
+  Exact untransformed radial winding potential (for m=0, n=1): V_wind(r) = (2*pi/ell_0)^2 / cosh^2(r)
+    -> V_wind(r=0) = +1150.779 (finite repulsive barrier peaking at core r=0, decaying to 0 as r -> inf!)
+  Exact Liouville-transformed potential u = sqrt(sinh r cosh r)*f: V_eff(r; m, n) = 1 + (m^2 - 1/4)/sinh^2(r) + ((2*pi*n/ell_0)^2 + 1/4)/cosh^2(r)
+    -> Note: at m=0, -(1/4)/sinh^2(r) -> -inf is the standard cylindrical Jacobian singularity (regular f'(0)=0),
+       while the longitudinal barrier ((2*pi*n/ell_0)^2 + 1/4)/cosh^2(r) = +1151.029 at r=0 expels n!=0 modes!
+
+--- 2D. EXACT GAUSS-BONNET AREA BOUND (P-743) & MARGULIS TUBE MODULUS MATCH ---
+  Im tau_inf(B1854) / (2*pi / ell_0) = 0.178796
+  => Exact tube radius where (2*pi/ell_0)*tanh(R) = 6.0653: R_match = 0.180738
+  => Tube boundary torus area = 0.214947, tube volume = 0.019216
+
+--- 2E. PARAMETER-FREE LOCALIZATION AT GAUSS-BONNET FIBRE AREA A in [pi, 2*pi] ---
+  Sol apex (6), A=2pi (GB max)          : E0=  3.82554 (err=3.8e-05) | <Im tau> = 2.7436 (0.7583 * H_peak)
+  Sol apex (6), A=pi  (curved)          : E0=  6.34003 (err=5.5e-05) | <Im tau> = 2.8954 (0.8003 * H_peak)
+  Sol apex (6), A=V4  (m004 vol)        : E0=  8.88858 (err=7.1e-05) | <Im tau> = 2.9845 (0.8249 * H_peak)
+  B1854 tube (6.065), A=2pi (GB max)    : E0=  2.69532 (err=3.0e-05) | <Im tau> = 4.3992 (0.7253 * H_peak)
+  B1854 tube (6.065), A=pi  (curved)    : E0=  4.33431 (err=4.2e-05) | <Im tau> = 4.6659 (0.7693 * H_peak)
+  B1854 tube (6.065), A=V4  (m004 vol)  : E0=  5.96947 (err=5.3e-05) | <Im tau> = 4.8256 (0.7956 * H_peak)
+  B1854 tube (6.065), A=1.0             : E0= 10.35238 (err=7.9e-05) | <Im tau> = 5.0654 (0.8351 * H_peak)
+
+--- 2F. DIRECT NUMERICAL PROOF: MARGULIS-TUBE WINDING MODE (n=1, m=0) EXPULSION ---
+  3D Hyperbolic Tube (ell_0=0.1852, R_max=1.5): E0(n=1,m=0) = 258.269626
+  <r> / R_max = 0.9452 | P(r < R_max/2) = 1.768e-09, P(r >= R_max/2) = 0.999999998232
+  => PROVED: Longitudinal winding mode (n=1, m=0) is overwhelmingly expelled to outer half (P_inner=1.768e-09 << 1e-4)!
+
+[GEAR 2 PRODUCER COMPLETE] Saved /Users/dri/.gemini/antigravity/brain/46d6ebf2-b5fb-41b7-8919-bd11c881df95/scratch/big_shot_physics_2026-12-22/gear2_sealed/gear2_certified_results.json in 3052.8s

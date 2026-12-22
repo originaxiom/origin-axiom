@@ -1,0 +1,10 @@
+============================================================================
+GEAR 2 ACTIVE FAULT-INJECTION CONTROL (MUST FAIL LOUDLY -> EXIT 1)
+============================================================================
+  [F1] F1_O2_WRONG_CHARACTER       : measured=1.421e-02 vs bar<1.0e-25 -> CAUGHT_FAULT (EXPECTED FAIL)
+  [F2] F2_P458_TRANSPOSED_TWIST    : measured=1.914e+00 vs bar<1.0e-06 -> CAUGHT_FAULT (EXPECTED FAIL)
+  [F3] F3_B1929_WRONG_PARITY       : measured=1.600e+00 vs bar<1.0e-12 -> CAUGHT_FAULT (EXPECTED FAIL)
+  [F4] F4_HAAR_UNPHYSICAL_OVERLAP  : measured=1.190e+00 vs bar<1.0e-12 -> CAUGHT_FAULT (EXPECTED FAIL)
+
+ALL INJECTED FAULTS CAUGHT LOUDLY — EXITING 1 AS REQUIRED FOR ACTIVE NEGATIVE CONTROL.
+EXIT_CODE=1

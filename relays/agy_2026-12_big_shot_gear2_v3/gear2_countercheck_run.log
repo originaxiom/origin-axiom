@@ -1,0 +1,46 @@
+==============================================================================
+GEAR 2 ZERO-TRUST DISJOINT COUNTERCHECK (ZERO PRODUCER/STAGE IMPORTS)
+==============================================================================
+
+--- [C1] DISJOINT VERIFICATION OF G2-1 (B940 O2 ANALYTIC THETA SPINOR) ---
+  [SymPy] Exact term-by-term Dirac harmonicity: D1=0, D2=0
+  [Disjoint G0/G1/A/L/W2] max_err=1.066e-42 (W2=1.066e-42); U1(+/-)=(1.88e-44,1.88e-44), Kramers=0.00e+00
+
+--- [C2] DISJOINT THIRD-SLICE Y3 VERIFICATION OF G2-2 (m004, m003, m015, s136) ---
+  m004 fresh Y3=0.68 (CTRL): sv(+lam)=1.95e-11, sv(-lam)=2.25e-11
+  m003 fresh Y3=0.63 (581 pts, 596 modes): sv(+lam,s1)=1.22e-11, sv(-lam,s1)=1.20e-01, sv(-lam,s2)=1.19e-11
+  m015 fresh Y3=0.61 (664 pts, 684 modes): sv(+lam,s1)=1.20e-11, sv(-lam,s1)=1.07e-01, sv(-lam,s2)=1.08e-01
+  s136 fresh Y3=0.51 (902 pts, 934 modes): sv(+lam,s1)=3.87e-11, sv(-lam,s1)=2.71e-04, sv(-lam,s2)=2.87e-04
+
+--- [C3] DISJOINT VERIFICATION OF G2-3 (P-458: mpmath PDE + m004 + m015 + s136) ---
+  [mpmath 40-dps Bessel PDE] |Bv - lam v|/|v|=2.68e-15, |d*v|/|v|=2.58e-15
+  m004 P-458 fresh Y3=0.66 (435 pts, 600 modes): sv(+4.29739153)=2.73e-11, sv(-4.29739153)=2.48e-11
+  m015 P-458 fresh Y3=0.61 (497 pts, 690 modes): sv(+0.3949834429)=8.12e-12, sv(-0.3949834429)=7.26e-02
+  s136 P-458 fresh Y3=0.52 (656 pts, 916 modes): sv(-2.53681713)=3.58e-10, sv(+2.53681713)=1.70e-03 (ratio=4.7e+06)
+
+--- [C4] DISJOINT SYMPY MILNE/CHEEGER & DIETER-MEYER DEDEKIND SUMS FOR G2-4 ---
+  [SymPy] Milne flat-Minkowski isometry g_pull=diag(-1,t^2), (pi*F)^2=0, L^2 window=(-0.5,+0.5): PROVED EXACT
+    (LR)^2            : rational= -4/5 (-0.800000000000) vs cert=-0.800000000000 (err=0.00e+00)
+    (LR)^{-2}         : rational=  4/5 (+0.800000000000) vs cert=+0.800000000000 (err=0.00e+00)
+    L^3 R             : rational= -2/3 (-0.666666666667) vs cert=-0.666666666667 (err=0.00e+00)
+    (L^3 R)^{-1}      : rational=  2/3 (+0.666666666667) vs cert=+0.666666666667 (err=0.00e+00)
+    L^6 R (k=2)       : rational=   -1 (-1.000000000000) vs cert=-1.000000000000 (err=0.00e+00)
+    (L^6 R)^{-1} (k=2): rational=    1 (+1.000000000000) vs cert=+1.000000000000 (err=0.00e+00)
+
+--- [C5] DISJOINT SYMPY P-637 + RGE + Q_216 10-HAAR SCRAMBLE FOR G2-5 ---
+  [SymPy+ODE P-637] Higgs-independent v0=(Rj,Ri,Rk) null res=0; 1L SM RGE s1/s3(M_Z)=1.55e-16
+  [SymPy Q_216] det(I+eps*S_Y1) == det(I+eps*S_Y1^T) in R[eps] & P_swap*H_skew^* *P_swap == H_skew: PROVED EXACT
+  [Disjoint P_swap+10-Haar] J_tree=-4.10e-19, J_same=+6.30e-18, J_AsymUD=-2.187309e-04, bar_theta=-1.12e-14, max_haar_err=3.55e-17
+
+--- [C6] DISJOINT VERIFICATION OF G2-6 (B1953, P-871, 55-dps ORDER-30, B1800/CIM-3) ---
+  [Disjoint B1953 F(i)] s1/s3 = 2.517e-17 (exact rank-2 elliptic lock confirmed!)
+  [Disjoint P-871(b) det-ratio] T-orbit turn sums mod 25 = {'orbit_a1': 10, 'orbit_a2': 15, 'orbit_a3': 15, 'orbit_a4': 10} (exact match; nonzero mod 25!)
+  [Disjoint 55-dps Order-30 (4/15,1/30) @ 2i*sqrt(3)] J=-2.687515e-05 (vs cert diff=0.00e+00), 5-Haar err=2.399e-54
+  [Disjoint B1800 32x32 GL] gate_err=2.22e-16; true CIM-3(k=0) offdiag(YY^dag)=3.03e-16, ru=(4.8904e-03,1.021e-04), diff=1.73e-18
+
+--- [C7] DISJOINT k=9 SNAPPY VOLUME & CHEBYSHEV COLLOCATION FOR G2-7 ---
+  [SnapPy k=9] dV((6))=1.571446, dV((11))=1.755609, dV((2,1,2,1,2))=1.985761, gap=0.184163 (vs cert 0.184163)
+  [Chebyshev Spectral B1857 A=1.0] E0_cheb=15.8214644918 vs cert=15.8214644918 (diff=2.31e-13)
+  [Chebyshev Spectral Margulis Tube] E0_cheb=258.268556 vs cert_FV=258.269626 (rel=4.14e-06), P_inner=1.747e-09
+
+[ALL 7 DISJOINT COUNTERCHECKS PASSED 100%] Saved /Users/dri/.gemini/antigravity/brain/46d6ebf2-b5fb-41b7-8919-bd11c881df95/scratch/big_shot_physics_2026-12-22/gear2_sealed/gear2_countercheck_results.json in 76.6s
