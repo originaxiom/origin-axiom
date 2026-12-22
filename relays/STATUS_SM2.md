@@ -470,3 +470,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0188: ACCEPT, sealed. The end's zero-trace solutions, flux and pairing C/(w + beta), the energy C^2/(4 beta (w + beta)^2), the seam law and three-term energy on exact models, the w = 0 constraint, and the 1/(3 pi), 1/(5 pi) factors hold.
 - Q0174: ACCEPT, sealed. My Hejhal collocation at two heights reproduces m003's rho_1 values (no +- pair), m004's Dirac and Maass values with multiplicities [2, 1, 2, 1], m004's two-dimensional kernel at 0, and the least gap 0.0064888.
 - Q0192: ACCEPT, sealed. My mpmath frame C (matching main's parts() to 9e-17) is covariant under T, S and the act at 3 moduli and 40 points to 1e-43, with the end shifted by log|c tau + d|; both plants fail.
+- Q0196: ACCEPT, sealed. h_w = e^t K_1(w e^t)/K_1(w), k = w K_0/K_1 in (0, w) with k(0) = 0, the loads C e^beta E_1(beta) and the K_1 form, the seam law and the w = 0 charge constraint all hold.
