@@ -1,0 +1,15 @@
+T0: frame invariant under T, S, mirror, swap: 2.17e-40; points inverted, scramble, scalar rescaling unchanged: 2.3e-41, 1.15e-41, 1.15e-41
+C02: level 2, invariance 1.34e-40, separation from level 5 0.166371
+C02: level 3, invariance 3.49e-40, separation from level 5 0.166861
+C02: level 4, invariance 2.86e-40, separation from level 5 0.190147
+C02: level 6, invariance 1.64e-40, separation from level 5 0.162323
+C02: level 7, invariance 2.98e-40, separation from level 5 0.0569017
+C02: smallest pairwise separation among the levels 0.02872
+C03: printed form minus 2 D^2 R 8.02e-43; with the printed form's scale the sum is invariant to 3.44e-40, separation 0.528444; D^2 R invariance 1.88e-40, separation 0.0962016; E_4 R + 3 D^2 R invariance 4.59e-40, separation 0.53784; constant (1, 2, 3) leaves by 0.0247165
+C04: W+ invariance 2.15e-40; separations 0.0600703 at tau_0 and 0.0956329 at 3i/2
+C07: rho_gen real signed permutations True, order 48, commutant dimension 1; covariance of H 3.23e-42; H_R invariance 0.0519, shift 0.11054; H_DR invariance 2.47e-40, shift 0.0395581; diag(1, 2, 5) leaves by 0.0518567
+C08: k_2 = 2 invariance 1.38e-40, shift 0.464664; decoupled invariance 8.32e-41, shift 0.390127; SV ratios unchanged 1.78e-40
+DECISIVE: T0, the frame is unchanged by T, S, mirror and swap, by inverting the points, by a unitary scramble and by scalar rescalings: True
+DECISIVE: C02, levels 2, 3, 4, 6, 7 are each invariant and pairwise separated from level 5 (0.16686 at N = 3, 0.056902 at N = 7): True; C03, D^2 R (the Serre chain's; the printed closed form is twice it) and E_4 R + 3 D^2 R are invariant and separated by 0.096202 and 0.53784, the constant (1, 2, 3) leaves the class: True
+DECISIVE: C04, W+ is invariant like W- and separated by 0.06007 and 0.095633: True; C07, rho_gen has order 48 and commutant dimension 1, H = I + u u^H/|u|^2 for R and DR is covariant and invariant with shifts 0.093586 and 0.039558, diag(1, 2, 5) leaves: False; C08, k_2 = 2 and the decoupled average are invariant with the SV ratios unchanged and overlap shifts 0.46466 and 0.39013: True
+RESULT: the checks do not reproduce: ['C07']
