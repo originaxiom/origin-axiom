@@ -1,0 +1,21 @@
+{
+  "card": "Q0192",
+  "card_commit": "b4039b5670d26dc33e76c767033c474b55c58539",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "I wrote frame C again in mpmath at 50 digits from main's files at 223abc58d (B1945's parts(...)[\"S\"] on B1940's frame_mp, and U_of), reading nothing of the producer's branch. The pieces: the triplet direction D_{-1/2} R from theta series and E2; the residues thc(cs) thc(ds)/(2 pi eta^3); a0 from th1'/th1; B1919's closed-form F_u; Theorem 90's term; the dual basis; the coupling. My values agree with main's own parts(), run outside the script and pinned, to 9e-17 relative over 15 values (main works at 32 digits at Im tau = 1.2). The direction agrees with the_exponents' ev to 4e-26. The base ends are main's canonical end at the three moduli, pinned; at the image the end is L + log|c tau + d|, as the card supplies. The points are the act's 12-point orbit of (4/15, 1/30), the four order-5 points on the act's eigenline, and all 24 points of exact order 6 (the card does not say which four), carried exactly as (a, b) g^-1. At the three moduli and 40 points, the 15 invariants (s1/s3, s2/s3 per sector up, down, lepton, and the nine |V_ij|) at (g tau, v g^-1, L + log|c tau + d|) equal those at (tau, v, L) to 3e-44 (T), 9e-44 (S) and 8e-44 (the act), against the card's 1e-15. The plants move them by order one: point unmoved under T, S, M at least 23.6, 16.4, 10.1; end unshifted under S and M at least 1.23 and 3.19. The control (point unmoved at the image) fails. The card's conclusion that the act's change of rate class is a change of cusp is the reading of this covariance; the computation is at the named cases only.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0192_covariance.py",
+    "sha256": "8329ce6371324ca1",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0192_covariance.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0192_covariance.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "c6d2189a04386709"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
