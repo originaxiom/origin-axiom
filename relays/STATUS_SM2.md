@@ -469,3 +469,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0182: ACCEPT, sealed. The saddle at w = 0, the threshold w k > b^2, the Schur-complement instability (B^T ker H = 0 needed), Erel's identities and the seam compliance 2/(3c + w) hold exactly.
 - Q0188: ACCEPT, sealed. The end's zero-trace solutions, flux and pairing C/(w + beta), the energy C^2/(4 beta (w + beta)^2), the seam law and three-term energy on exact models, the w = 0 constraint, and the 1/(3 pi), 1/(5 pi) factors hold.
 - Q0174: ACCEPT, sealed. My Hejhal collocation at two heights reproduces m003's rho_1 values (no +- pair), m004's Dirac and Maass values with multiplicities [2, 1, 2, 1], m004's two-dimensional kernel at 0, and the least gap 0.0064888.
+- Q0192: ACCEPT, sealed. My mpmath frame C (matching main's parts() to 9e-17) is covariant under T, S and the act at 3 moduli and 40 points to 1e-43, with the end shifted by log|c tau + d|; both plants fail.
