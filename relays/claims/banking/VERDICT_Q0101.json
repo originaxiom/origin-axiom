@@ -1,0 +1,27 @@
+{
+ "card": "Q0101",
+ "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. Recomputed with my own code from the card's definitions. Riley's SL(2, Z[w]) holonomy of m004 satisfies its relation; the 0-framed longitude l = b a^-1 b^-1 a^2 b^-1 a^-1 b is [[-1, -2 - 4w], [0, -1]], parabolic and commuting with a, so tau_c = 2 + 4w = 2 i sqrt 3 and tau_c^2 = -12 (exact, sympy). At 50 digits (mpmath, theta_1 with period 1 in z): the pure-imaginary wall gives |det(-i[H_u, H_d])| < 1e-40; the torsion orders are [6, 6, 6]; Y_u, Y_d, Y_e have ranks [3, 3, 3] and s3/s1 = [0.00026107, 0.00048039, 0.00049915], each below 1e-3, the same for s = -1; the lepton-down split is 0.039049; |J(+1)| = 0.00019191 with J(+1) + J(-1) below 1e-40; 72 scramblings of my own (L_q common to u and d, R_u, R_d, L_l, R_e unitary at 50 digits) move nothing by 1e-12; W(M)^3 = I and the Reynolds-averaged ratios are [0.014622, 0.015392, 0.015378], each more than 30 times the unaveraged. Two readings, named in my expectation before the run: the card writes H_f without defining it, and I read H_f = Y_f Y_f^dagger, the left-handed mass-squared matrix whose eigenbasis carries the CKM matrix and on whose index J_H and W(M) act (Y_f^dagger Y_f gives |J| = 1.4e-9); and the averaged \"s3/s1\" as the square root of bar(H)'s eigenvalue ratio. The card's scramblings are not given; invariance holds for every choice that keeps u and d in one left basis, so mine decide it.",
+ "script": {
+  "path": "relays/sm3_bank/Q0101/check.py",
+  "sha256": "3887dbe6f9228a0a",
+  "run_as": "python3 relays/sm3_bank/Q0101/check.py",
+  "control": "python3 relays/sm3_bank/Q0101/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy",
+   "sympy"
+  ]
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "b5cbaa3443be9794"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
