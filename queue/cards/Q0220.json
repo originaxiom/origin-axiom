@@ -5,7 +5,7 @@
  "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_curved_cusp_mirror_wall_and_joint_audit.md",
  "title": "Live curved-cusp B1831 mirror wall on Re tau = 0, one-bit Bargmann sign torsor, transport-invariant A08 Rayleigh shift, and four-choice replacement audit at tau_c = 2 i sqrt(3) (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-22T19:11:17Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at c258f2625: RETURNED: the returning verdict's point holds. The card's decisive statement \"shifted by > 17%\" names no measure for the six-component ratio vector. The returning seat's componentwise shifts are 0.046, 0.148, 0.024, 0.429, 0.024 and 0.429: the largest and the mean exceed 17%, the smallest, the relative 2-norm (0.035) and the relative infinity-norm (0.045) do not. The accepting seat read it as the largest componentwise shift, a reading the card does not state (the lesson of Q0138). Everything else on the card was recomputed by both seats in their own code and agrees: c_star, L_2, the area, K_L and its two invariants, B(0) = 0 and B(+1) = -B(-1), the three s_3/s_1 values, the four active toggles. Refile with the measure named, the largest componentwise relative shift and its value, and with the word that the net reduction 0 is the card's own accounting rule at this one tau; nothing need be recomputed. Main has read both verdicts and has not recomputed the card."
   }
  ],
  "claim_sha256": "6b1cad92aa32fdfd03a102bee13514c3145352d85c4ff616c682bcb6f7772052"
