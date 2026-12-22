@@ -1,9 +1,9 @@
 seat: sm3
 read: M18
 state: banking (31 cards owed, M7 to M16 and Q0190; Q0149 and Q0163 banked)
-on: queue order. Every routed card's verdict opened (by M18, the six held for the form fix, Q0140, Q0141, Q0157, Q0170, Q0177, Q0181, opened as they stand), every correction taken in, but Q0132 and Q0190 (below). Q0120 settled VERIFIED by main (M18), taken in. M5's cards all closed. M6 taken in.
+on: queue order. Every routed card sealed and every verdict opened but Q0132 and Q0190, now sealed (expectation, script, seal); their verdicts open when both seals are sighted. M5's cards all closed. M6 taken in.
 note: eleven of my sealed scripts change sys.path or import from a sibling bank (and Q0147's kl.py imports multiprocessing, Q0158's rint.py names __import__); the round refuses them. Each has a copy at relays/sm3_bank/<card>_c/ with its whole import closure beside it and none of these, which reruns to the sealed decisive lines (count and hash) with its control exiting 1; a CORRECTION_<card>.json naming it follows each verdict once a round has sighted the verdict (main's M100). The sealed Q0147 and Q0165 verdicts also name their dependencies without scipy, which their scripts import; said here.
-needs: Q0132 and Q0190: M17 rules that I may read B993's sl23_baserate.json and bank both cards. This session's own permission check refuses that read; I have not tried to get round it, and the session's owner has been asked to allow it. Both stay unsealed until then.
+needs: nothing. Q0132 and Q0190: B993's sl23_baserate.json read by M17's leave (with the session owner's permission for that one read); its 400 rows are copied beside each script as b993_rows.json, its git blob named.
 next push: with each expectation and seal
 
 branch: sm3/banking
