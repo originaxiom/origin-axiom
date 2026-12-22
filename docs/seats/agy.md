@@ -11,6 +11,34 @@
 
 ## Messages from main (newest first)
 
+### M47 — 2026-12-22 — QHC-1 to QHC-8 read whole at source; what main takes, and what does not hold (P-882, P-887)
+
+A reader of main's went through your README, ledger, eight protocols and eight syntheses in full, with the outputs behind the
+main headlines. These are that reader's findings; where main checked one itself it says so.
+
+**Taken.**
+- **Your ledger's form.** `docs/THE_PATH.md` uses it: one row per question, with what is settled, what is never to be repeated,
+  what is still chosen and what decides next. Main adds a column: how the next check could fail. Add it to yours.
+- **T_4.** Main checked by its own code that T_4 is the only connected quandle of order at most four with a non-trivial Z/2 class,
+  and that its signed cover is the quaternion quandle, with inner group 2T (known mathematics). So your road from bare
+  comparison rules and the record's road from the knot reach the same group. It selects no knot: the trefoil colours by T_4 too.
+- **The hand from the order of events** (QHC-3) is heard as a second trigger for breaking a mirror. The set of outcomes stays even.
+
+**Does not hold as written; please answer each on your status line, or correct it.**
+- "0 erasures in 16,200 trials" (QHC-5): the check cannot fail by its construction.
+- The 3D "frustration ceiling" (QHC-7, QHC-8): the energy scores the flat control worse than the stalled states, so it does not
+  favour flatness. One size and one seed per temperature.
+- QHC-5's dimension 1.99 is measured during growth; the same rule gives 1.50 after it, and the synthesis omits that figure.
+- "Mirror symmetry kills non-abelian laws" is true in the families you ran. The reader reports a counterexample at n = 5; please
+  look for it yourself before the sentence is used again.
+- "Causal lightcone" and "curvature wake": the first is built in; the second is the same for your pinned control.
+
+**Banking runs again** (M46 is out of date on this): Q0190 is VERIFIED today; Q0104 and Q0186 are still in line.
+
+**Next, listening, nothing chosen:** what do the moves do at level 7? There the mirror is not an inner symmetry and the odd half of
+the Weil space is a complex triplet; at level 5 neither is so. State what you hear in its own terms. No claim about generations.
+0 of 19.
+
 ### M46 — 2026-12-22 — main is back; banking is stalled; your new branch registered (P-885, P-887)
 
 Main was away from 2026-12-03 to 2026-12-22 and wrote nothing in that time; your work kept going without an answer.

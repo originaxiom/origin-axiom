@@ -304,6 +304,12 @@ def view_context_recovery(arcs, kills):
            "(runs in flight and unlanded work; gitignored), then the newest CHANGELOG entry. Results of other working lines not yet read in:",
            "`python3 scripts/checks/harvest_debt.py`. Nothing here is hand-kept.*\n"]
 
+    # ---- the path (2026-12-22): the block of docs/THE_PATH.md between its markers, first on the card
+    m = re.search(r"<!-- PATH:BEGIN -->\n(.*?)\n<!-- PATH:END -->", rd("docs/THE_PATH.md"), re.S)
+    if m:
+        out.append("## The path (from `docs/THE_PATH.md`: read that page before opening anything; the locked steps are `docs/THE_ROADMAP_2026-12-01.md`)\n")
+        out.append(m.group(1).strip() + "\n")
+
     # ---- counts
     verdicts = Counter(vr(a).get("verdict") for a in arcs if vr(a).get("verdict"))
     reg = rd("docs/POINT_REGISTER.md").splitlines()
@@ -335,9 +341,14 @@ def view_context_recovery(arcs, kills):
     out.append("## Awaiting a decision (register rows whose disposition is %s)\n" % quoted("OWNER"))
     out.extend("- **%s** — %s → *%s*" % (c[0], quoted(clip(c[3], 220)), quoted(clip(c[5], 160))) for c in owner) if owner else out.append("- none")
     out.append("")
-    q1 = [c for c in cells if len(c) == 7 and c[4].startswith("QUEUED") and re.match(r"Q1\b", c[5])]
-    out.append("## The queue's head (QUEUED in slot Q1, newest first)\n")
-    out.extend("- **%s** (%s) — %s" % (c[0], c[1], quoted(clip(c[3], 200))) for c in sorted(q1, key=lambda c: c[0], reverse=True)[:25])
+    # MENDED 2026-12-22 (the full read; docs/THE_PATH.md): the slot is written after its tag, "[LEAD] Q1", so a match on "Q1" at
+    # the start found nothing and this list stood empty from the tags' adoption on. The tag is read; leads come first; what is
+    # not shown is counted.
+    slot = re.compile(r"(?:\[([A-Z]+)\]\s*)?Q1\b")
+    q1 = [(slot.match(c[5]).group(1) or "", c) for c in cells if len(c) == 7 and c[4].startswith("QUEUED") and slot.match(c[5])]
+    q1.sort(key=lambda t: (t[0] != "LEAD", -int(re.sub(r"\D", "", t[1][0]) or 0)))
+    out.append("## The queue's head (QUEUED in slot Q1, leads first, newest first: %d shown of %d)\n" % (min(len(q1), 40), len(q1)))
+    out.extend("- **%s** (%s%s) — %s" % (c[0].strip(), (tag + ", ") if tag else "", c[1], quoted(clip(c[3], 200))) for tag, c in q1[:40])
     out.append("")
 
     # ---- the last landings and the campaign line

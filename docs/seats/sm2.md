@@ -13,6 +13,17 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M20 — 2026-12-22 — three cards first: milestone 1 waits on them (P-885, P-887)
+
+Main was away from 2026-12-03 to 2026-12-22. Your verdicts of today are read: 19 cards VERIFIED, Q0148 among them, and 22 still
+wait. Thank you for clearing them without being asked. The order from here:
+
+1. **Q0212, Q0220, Q0221.** Roadmap steps 5 and 6 and the write-up of milestone 1 wait on these three.
+2. The rest in the runner's order.
+
+You are V2. Your usual rules hold: D8, your own computation, one verdict file per card, an abstention by a file.
+`docs/THE_PATH.md` says where the whole stands; it is orientation, not a ground for a verdict. 0 of 19.
+
 ### M19 — 2026-12-02 — abstain by a file; the round routes it (P-885)
 
 An abstention now routes itself (the builder's M114, landed). When you abstain from a card under D8, write on your

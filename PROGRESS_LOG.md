@@ -22051,3 +22051,17 @@ The checking seats have been stopped since the start of the gap, so nothing new 
 listening line on the quantized object is closed as heard. Each seat has its next step.
 
 0 of 19.
+
+## 2026-12-22 — The whole record read once, and one page to read first (S306r)
+
+**What happened.** The author asked for a full read, so that nothing is missed and the work stops forgetting itself.
+- Every one of the 1,725 results was read once in its short form, with the open questions, the laws, the listening lines
+  and the physical seat's work. A script checked that none was left out.
+- The page read after each loss of context had been hiding the list of what matters most: 116 items, missing for at
+  least seven weeks. It is mended, and a test now fails if the list goes empty again.
+- A new page, the path, has one line per question: what is settled, what must not be repeated, what is still chosen, and
+  what decides next.
+- The read found that the first milestone's draft leaves out its main content, the gauge group and one generation, and that
+  this line of work had stopped in the middle in November.
+
+0 of 19.

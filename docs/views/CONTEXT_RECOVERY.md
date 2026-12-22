@@ -9,6 +9,21 @@
 (runs in flight and unlanded work; gitignored), then the newest CHANGELOG entry. Results of other working lines not yet read in:
 `python3 scripts/checks/harvest_debt.py`. Nothing here is hand-kept.*
 
+## The path (from `docs/THE_PATH.md`: read that page before opening anything; the locked steps are `docs/THE_ROADMAP_2026-12-01.md`)
+
+**Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
+
+1. **Close milestone 1.** Three results wait for their checks: Q0212, Q0220, Q0221 (Q0148 passed on 2026-12-22). The draft of the count (named below)
+   lacks its central content: the gauge group and one generation (B1951, B1952, B1955).
+2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22, not yet banked). Gauge
+   invariance leaves the 24 points one family matrix for down quarks and leptons, in the ratio -2 to 3, so leptons copy down
+   quarks. The zero point, left out until now, has a finite coupling; with it the two separate and stay covariant. Next: bank
+   it, a second computation, then the up sector.
+3. **The action** (roadmap step 3): solve the magnetic equation at second order around one charged stationary state. It
+   makes flatness (S01) an output or refutes it.
+4. **The sizes:** find what fixes the height of the modulus, or prove that nothing in the stated class does.
+5. **One sealed comparison,** only if 2 to 4 leave a reading with no fitted number, and only with the author's approval.
+
 ## The record's counts
 
 | what | count |
@@ -48,11 +63,52 @@
 
 - none
 
-## The queue's head (QUEUED in slot Q1, newest first)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 116)
 
+- **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
+- **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
+- **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
+- **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
+- **P-872** (LEAD, 2026-11-18) — “THE AUTHOR ASKED TWICE ABOUT THE MENGER SPONGE: WHERE IT MEETS THE PROGRAMME'S MATHEMATICS, AND WHETHER IT TEACHES ANYTHING (entered in plain words, with main's answer). WHERE IT MEETS IT: at one pla…”
+- **P-871** (LEAD, 2026-11-18) — “THE POINT'S PHASE AT LEVEL 5, AND NO PLACEMENT OF THE HIGGS ZERO CLOSES THE UP AND THE DOWN SECTOR TOGETHER (main, deciding on its own frame a statement of agy-exp's X-FOUNDATION-4 note; B1957's chec…”
+- **P-866** (LEAD, 2026-11-17) — “HYPOTHESES ON THE FLUX BIT AND ON THE COUPLINGS (main, at the author's word to break the two open items of B1952 down): (F-A) no flux is needed: the five are the five sheets of the figure-eight knot'…”
+- **P-863** (LEAD, 2026-11-17) — “THE DICTIONARY FROM THE WEIL REPRESENTATION'S CENTRE (the web seat's W-A1, recomputed on main, B1951): under one counted postulate D (the matter space is the exterior algebra of level 5's Weil space,…”
+- **P-862** (LEAD, 2026-11-15) — “THE GOAL, AT THE AUTHOR'S WORD (in plain words: set as the programme's goal): derive, without any selection, the relations among the Standard Model's parameters that hold in every allowed history, an…”
+- **P-854** (LEAD, 2026-11-14) — “THE DICTIONARY (WP-1.7; the sweep's S28): derive or price frame C's chosen joints S01 (the flat bundle), C06 (the channel weight), C07 (H = I), C08 (one coupling) and C09 (tree level), each with its…”
+- **P-847** (LEAD, 2026-11-14) — “THE HIGGS READING IS AN INDEPENDENT BIT OF THE READ-OUT (main, after B1927 and B1928): of B1724's covariant readings, S* does not repeat along a thread (B1922) and is out; S and S~ both repeat, and t…”
+- **P-846** (LEAD, 2026-11-13) — “THE ONE-TICK OBJECT AND THE FOUNDATIONAL SYSTEM (the author's thread of the evening, after the SM seat's and the agy lane's readings, which he relayed; entered in plain words: the web seat makes this…”
+- **P-845** (LEAD, 2026-11-13) — “THE WEAVE'S MEASURE OVER THREADS (B1923, from the walls of B1868 and P-720 read with B1922): no point of the modulus carries weight, and the frame is canonical as an average along a thread at its own…”
+- **P-844** (LEAD, 2026-11-13) — “THE END CARDS' LOOK-ELSEWHERE MAY HAVE COUNTED ONE FREEDOM TWICE (B1923, from the wall of B1839 cell D): the census scanned the end's level and the modulus as independent, but B1921 shows the frame d…”
+- **P-831** (LEAD, 2026-11-12) — “THE SELECTION PROBLEM, RE-EXAMINED (the owner's question of 2026-11-12, entered in plain words): whether the programme's expectation about selection is misframed; how natural selection works and what…”
+- **P-776** (LEAD, 2026-11-11) — “THE READ-OUT ON THE WHOLE, TO BE STATED BEFORE ANYTHING IS COMPUTED (Review 78; the web seat's named candidate in its closure relay @ 8718d467, § 6; B1872 § 3's missing object, after B1875 ruled out…”
+- **P-769** (LEAD, 2026-11-10) — “THE ROOT AS ONE TICK OR TWO ACTS: WHAT EACH GAINS AND BREAKS (the advisor seat's question to the owner, its QUESTIONS_AFTER_R14_R15.md @ 5ae34492, with its advice 'do not rule yet; one computation is…”
+- **P-764** (LEAD, 2026-11-10) — “THE PRINCIPLE READ TOP-DOWN: A FORCING LEDGER (the advisor seat's THE_PRINCIPLE_TOP_DOWN.md @ a13af59a; data-free; by its own label a plan and a first reading): a formal statement of the principle to…”
+- **P-761** (LEAD, 2026-11-10) — “THE CLAIM STATED AS A CLOSED LOOP (the advisor seat's THE_CLAIM_STATED_THE_CLOSED_LOOP.md @ c6c5f12e; the owner's R2 and R8 as relayed): four maps, a history to its geometry to the numbers read to wh…”
+- **P-753** (LEAD, 2026-11-10) — “THE REGISTER-TO-FIELD JOIN (B1858's one next unowned derivation; stated before computing): the lanes count three coefficient modes per representation on the punctured elliptic curve at the odd spin s…”
+- **P-748** (LEAD, 2026-11-10) — “THE EXACT MAP (the owner, 2026-11-10: 'all other seats work is our work, so doesnt matter who started it and who finishes it … The task is to harvest all the work, reflect and update the repository,…”
+- **P-739** (LEAD, 2026-11-07) — “THE TUBE'S τ BEYOND k = 1, ON MAIN (the web seat's relay 991d7e2ac, row 1614): its sealed instrument gives τ(Σ₀) for L⁶R(LR)^k, k = 1..5 (0 + 6.149, 6.082, 6.069, 6.066, 6.065 i) and the k → ∞ estima…”
+- **P-729** (LEAD, 2026-11-06) — “THE BANG AS THE MISSING DYNAMICS? (the owner, 2026-11-06: 'do we need to clarify how “bigbang” is explained through or math, calculatw the whole process in order to know the dynamics we now lack?').…”
+- **P-725** (LEAD, 2026-11-06) — “BOTH TWINS AT ONCE (the owner, 2026-11-06: 'instead of choosing one of the twins, Can Both Twins Happen Simultaneously in Our Universe?'). Main's answer: (1) the line's twin points v, 2v — yes, and n…”
+- **P-724** (LEAD, 2026-11-06) — “WHAT IF EVERY COMPATIBLE CHOICE HAPPENS AT ONCE AND INTERACTS (the owner, 2026-11-06: 'even with these reductions, some choices remain, right? and we have to make this choices for our math to be cons…”
+- **P-723** (LEAD, 2026-11-06) — “THE HYPERBOLIC METRIC'S OWN READ-OUT OF THE EXCURSION (main, data-free, SnapPy 3.3.2; audit/drafts/p723/; toward the owner's goal, seeking an object-native dynamics along the circle): the layered tri…”
+- **P-722** (LEAD, 2026-11-06) — “WHAT IS WRONG WITH OUR EXPECTATIONS ABOUT THE SCALE (the owner, 2026-11-06: 'is there somwthing wrong with ournunderatanding and expectations abou the scale?'). Main's answer: (1) an absolute energy…”
+- **P-721** (LEAD, 2026-11-06) — “THE OBJECT-NATIVE LEVEL (the owner, 2026-11-06: 'Seek object-native', keeping 'stop choosing' strict): the object's own dynamics on the fibre torus is the monodromy as a linear symplectic map (B1341'…”
+- **P-719** (LEAD, 2026-11-06) — “THE SCALE WALL TESTED (R75-7; the owner, 2026-11-06, choosing 'Test the wall' over restating the goal): main re-read B151 and B660 in full. (1) An ABSOLUTE energy cannot come from the object — topolo…”
+- **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
+- **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
+- **P-715** (LEAD, 2026-11-05) — “THE SCALE (wave 1, item 4; with P-574): which of the object's scales (B286's 2π/n, the horoball areas — E4's 4 — , Weil–Petersson's π²/12) fixes an energy scale and not only a ratio, under a rule wri…”
+- **P-714** (LEAD, 2026-11-05) — “WHAT PLACES τ (wave 1, item 3; the menu's largest cost, A01): candidate principles stated before computing (a thread selected by the action or the critical measure; a stationary point of an object-na…”
+- **P-704** (LEAD, 2026-11-05) — “A LEAD FOR THE BANG PROGRAMME (P-694) FROM THE AGY EXPLORER's NARRATIVE, the one part with ground on record: B1813's two clocks — the discrete move clock (s = 0, avoiding the cusp) and the smooth geo…”
+- **P-694** (LEAD, 2026-11-05) — “THE BANG AS THE PROGRAMME'S OWN PROCESS (the owner, 2026-11-05: 'Id like to know how what we wrongly call "bigbank" emerges from our program … the dance of notnothing the core principle to our realit…”
+- **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
+- **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
+- **P-638** (LEAD, 2026-11-04) — “U_e AND THE PMNS IN B1656's FRAME — A CANDIDATE SECOND HELD-OUT QUANTITY (the chronicle archive (web era), 2026-07-15: U_e never computed; L189 item (1), starred as one of the record's two genuine ph…”
+- **P-637** (LEAD, 2026-11-04) — “THE LOOP LIFT OF THE RANK-≤2 YUKAWA (the chronicle archive (web era), 2026-07-01: a radiative flavour ladder — third generation at tree, second at one loop, first at two — run in chat; its result and…”
+- **P-636** (LEAD, 2026-11-04) — “DERIVING THE 3 — THE ROUTES NEVER RUN: (a) 3 as the minimal n at which self-reference is structurally stable, one criterion across arenas (the chronicle archive (web era), 2026-06-29; the owner asked…”
 
 ## The last landings (CHANGELOG)
 
+- “S306r THE FULL READ, THE PATH PAGE, AND THE RECOVERY PAGE MENDED (P-506, P-863, P-866, P-885, P-887) (2026-12-22)”
 - “S306q MAIN RETURNS: NINETEEN DAYS OF SEATS' WORK READ AND REGISTERED; TWO NEW LANES; THE QUANTIZATION LINE CLOSED (P-885, P-887) (2026-12-22)”
 - “S306p A WARNING BEFORE THE REVIEW GATE REFUSES (P-885; main's M132) (2026-12-03)”
 - “S306p THREE SPLITS SETTLED (Q0133 REFUSED, Q0138 AND Q0164 RETURNED); M131 LANDED (P-885) (2026-12-03)”
@@ -60,11 +116,10 @@
 - “S306p LISTENING 37'S POST HOC 2: THE MAP BETWEEN LEAVES IS A SCALING WHERE THE PRODUCTS VANISH (H70) (P-887) (2026-12-03)”
 - “S306p REVIEW 97 ENTERED (B2028): NINE OF NINE PLANTS CAUGHT; AN OVERGENERALISED CONGRUENCE AND AN OLD MISCOUNT OF ROOTS CORRECTED (P-885, P-887) (2026-12-03)”
 - “S306p M130 LANDED (A VERIFIED CARD'S SCOPE BESIDE IT); Q0120 APPLIED; LISTENING 37'S POST HOC (H69) (P-885, P-887) (2026-12-03)”
-- “S306p A VERIFIED CARD'S SCOPE BESIDE IT IN THE BANKED VIEW (P-885; main's M130) (2026-12-03)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-03, S306p: REVIEW 97 ENTERED (B2028, PROVED, a process arc)).** Three cold readers of the window from Review 96's anchor caught nine of nine planted faults. They also found main's own: an isospectral-class congruence written as if it held for all classes, counts that did not say what they leave out, loose wording in Listenings 34 and 37, three older ledger lines, a stale pointer, and an older settlement (Q0059) counting the algebra's 248 dimensions as E_8's roots. All are corrected. Four items go to the builder (M131).”
+“LATEST (2026-12-22, S306r: THE FULL READ AND THE PATH PAGE).** Main returned after nineteen days (S306q) and read the whole record once at the author's word: 1,725 of 1,725 arcs in their claim lines, 368 open rows and leads, the laws, the listening lines and the physical lane at source. `docs/THE_PATH.md` now holds one row per question. The recovery page had hidden 116 first-slot rows; it is mended and tested. Frame C's negative is final (Q0163). The banking seats run again: 19 cards VERIFIED today, Q0148 and the physical seat's Q0201 to Q0207 among them. Milestone 1 waits on three cards at banking (Q0212, Q0220, Q0221), and its draft lacks the structure at level 5 (B1951, B1952, B1955). Th…”
 
 ## Completeness (nothing skipped silently)
 

@@ -1,5 +1,22 @@
 # Changelog
 
+## S306r THE FULL READ, THE PATH PAGE, AND THE RECOVERY PAGE MENDED (P-506, P-863, P-866, P-885, P-887) (2026-12-22)
+
+- **docs/THE_PATH.md (new):** one row per question: what is settled, what is never to be repeated, what is still chosen, what
+  decides next, and how that can fail. It changes no step of the roadmap.
+- **docs/full_read_2026-12-22/ (new):** the coverage lists of the read behind it: 1,725 of 1,725 arcs with a verdict file, the
+  313 open register rows and 55 open leads. Readers' notes, not verdicts.
+- **scripts/views/generate.py, the context-recovery page:**
+  - the list of the queue's first slot had stood empty in every version sampled since 2026-11-03, because the slot is written
+    after a tag ("[LEAD] Q1") and the match looked for "Q1" at the start; 116 rows stood behind it. It now reads the tag, puts
+    leads first, shows 40 and counts the rest;
+  - the page opens with the path's block.
+- **tests/test_context_recovery_card.py:** four tests more; the one on the list found a second fault while this was written.
+- **docs/seats:** M88 (sm), M20 (sm2) and M19 (sm3), three cards first (the banking seats run again: 19 cards
+  VERIFIED on 2026-12-22, Q0148 among them, so the previous entry's "41 now wait" is out of date); M47 (agy), the QHC campaigns read at source.
+- **docs/views:** regenerated. The previous landing's push was refused by views-generated: fourteen dated notes had moved the
+  reviewer page's word count.
+
 ## S306q MAIN RETURNS: NINETEEN DAYS OF SEATS' WORK READ AND REGISTERED; TWO NEW LANES; THE QUANTIZATION LINE CLOSED (P-885, P-887) (2026-12-22)
 
 - **Main was away from 2026-12-03 to 2026-12-22.** In that time:
