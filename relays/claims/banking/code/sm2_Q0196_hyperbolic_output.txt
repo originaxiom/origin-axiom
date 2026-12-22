@@ -1,0 +1,7 @@
+Bessel: the integral forms True, K_0' = -K_1 and (z K_1)' = -z K_0 True; h_w solves the equation True, h(0) = 1, positive, decreasing, decaying True
+impedance: -h_w'(0) = w K_0/K_1 and 0 < k < w on (0, 20], k -> 0: True (k(1) = 0.699483935594 against flat 1); w = 0: solutions C1 + C2*exp(2*t), energy of the e^(2t) mode -2*C2**2 + oo*sign(C2**2): True
+loads: p_0 = C e^beta E_1(beta) and the K_1 integral form True; shooting with v'(0) = p_w bounded, 1e-6 off ends 1e4 times larger True; massless flux True
+seam: (S + k I) phi = J_eff + p from the flux balance, and the k = 0 total-charge constraint, on 20 exact models True; zero-trace energy 0.05356696546 > 0 True
+DECISIVE: h_w = e^t K_1(w e^t)/K_1(w) is the unit-trace decaying solution and the impedance k(w) = w K_0(w)/K_1(w) satisfies 0 < k < w with k(0) = 0: True
+DECISIVE: the load is p_w = int h_w j (p_0 = C e^beta E_1(beta)), the seam law (S + k I) phi = J_eff + p holds with the w = 0 total-charge constraint, and the zero-trace energy is positive: True
+RESULT: ACCEPT: every claim reproduces
