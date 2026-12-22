@@ -5,7 +5,7 @@
  "commit": "7274b3fddbeb36bb945f8336878d70cfd8ce0918",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_end_source_transfer.md",
  "title": "A distributed cylinder current loads the banked seam through the Poisson pairing",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -33,6 +33,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T15:17:12Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "4d56a52cd155af8ce0458a2be5b2a3a2ff3577e187312dd71463dd65d811677c"

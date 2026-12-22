@@ -5,7 +5,7 @@
  "commit": "a7d2a3a062a42cd4ef54e93011c7db0a3f2914e1",
  "card_path": "relays/claims/CLAIM_2026-12-02_one_class_structural_package_refiled_census.md",
  "title": "under one comparison class the structural package (ℤ₆, Y, 3/8) has one grade: the E₆ route's, 384/1199",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0190.json on sm/banking): D8: Q0190 is this seat's own card (the refile of Q0040, filed on sm/banking); this seat may not bank it"
+  },
+  {
+   "at": "2026-12-22T15:17:12Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "7f5c7a0f963de05f51fd42a0be543ec5addd3b1eaef7b046e941b8af7247c258"

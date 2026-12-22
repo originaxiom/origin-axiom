@@ -5,7 +5,7 @@
  "commit": "b4039b5670d26dc33e76c767033c474b55c58539",
  "card_path": "relays/claims/CLAIM_2026-12-02_frame_c_joint_covariance_refiled_pinned_2.md",
  "title": "frame C, read with its canonical end, is covariant under T, S and the act M acting on the modulus and the point together, the point carried as (a, b)g^-1, so the act's change of rate class is a change of cusp",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0192.json on sm/banking): D8: this seat's own card (the refile of Q0038 and Q0189, SM-C23's frame C covariance, filed by fam1-v1-unset-04 on sm/banking)."
+  },
+  {
+   "at": "2026-12-22T15:17:12Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "73d7225e6678623fbf7c8e19a85966bc6e3c5f06f77282b1ded67d637e21ac7a"

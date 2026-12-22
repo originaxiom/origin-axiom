@@ -5,7 +5,7 @@
  "commit": "0f8315c5d9307bd4915e0477899e64dc09cbd9fb",
  "card_path": "relays/claims/CLAIM_2026-12-02_physical_free_source_on_lifted_seam.md",
  "title": "A freely varying source on the lifted seam has a sharp stability threshold and a reciprocal countermodel",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -33,6 +33,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T15:17:12Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "067bdaf228a0e5edd75baecf5951a4472312491721371071bcd3c09b9eb4dd5b"
