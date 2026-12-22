@@ -1,0 +1,37 @@
+F1. the rule on each leg: coefficients of A and of F (down | lepton)
+  the trilinear form is su(5)-invariant: |sum over the legs| 2.8e-16
+   5bar  down +1.500000 A -0.166667 F | lepton +1.500000 A +0.250000 F
+   10    down -0.500000 A -0.083333 F | lepton -0.500000 A -0.500000 F
+   both  down +1.000000 A -0.250000 F | lepton +1.000000 A -0.250000 F
+   tau_1 S  |lepton - down| / |down|: five-bar 1.271, ten 1.687, both matter legs 0.0e+00
+   tau_1 St |lepton - down| / |down|: five-bar 1.119, ten 1.594, both matter legs 0.0e+00
+   tau_2 S  |lepton - down| / |down|: five-bar 1.023, ten 1.521, both matter legs 0.0e+00
+   tau_2 St |lepton - down| / |down|: five-bar 0.996, ten 1.500, both matter legs 0.0e+00
+F2. trace of N - c on the even half: {0: 40, 2: 8, 2.5: 0.0, 3: -8, 5: -40} | on the odd half: {0: 40, 2: 8, 2.5: 0.0, 3: -8, 5: -40}
+F6. |R_1| against theta_1(x + y) theta_1(x - y)
+   tau_1 worst of six samples 5.85e-40
+   tau_2 worst of six samples 2.53e-40
+F5. the unitary of tau -> tau + 1 from the 24 points alone (the common solution of the 24 Gramian equations)
+   tau_1 S  null 2e-16 / 1e-01; signed charges [0.   0.25 0.75]
+   tau_1 St null 2e-16 / 1e-01; signed charges [0.   0.25 0.75]
+   tau_2 S  null 3e-16 / 5e-01; signed charges [0.   0.25 0.75]
+   tau_2 St null 2e-16 / 4e-01; signed charges [0.   0.25 0.75]
+F3, F4. high in the cusp (Re tau = 0.17; the end L = 3 + pi y / 12, any end obeying positivity)
+   S  y = 20: F over A on the heavy state (4.0 + 9.618693107e-55j)
+      5bar leg: lepton over down, heaviest, second, lightest: ['3.0', '1.26545', '0.0476322']
+      10   leg: lepton over down, heaviest, second, lightest: ['3.0', '2.51309', '5.08322']
+      both legs: the heaviest value over A's: 8.066e-12
+   S  y = 30: F over A on the heavy state (4.0 + 4.033054034e-82j)
+      5bar leg: lepton over down, heaviest, second, lightest: ['3.0', '1.17558', '0.0541574']
+      10   leg: lepton over down, heaviest, second, lightest: ['3.0', '2.46862', '4.32652']
+      both legs: the heaviest value over A's: 2.194e-17
+   S  powers of |q| between heights 20 and 30: {'up 2/3': '0.4994', 'up 1/2': '0.4977', '5bar down 2/3': '0.4986', '5bar down 1/2': '0.4992', '5bar V23': '0.2487', '5bar V12': '0.2484', '5bar V13': '0.4989', '10 down 2/3': '0.4998', '10 down 1/2': '0.496', '10 V23': '0.2487', '10 V12': '0.2316', '10 V13': '0.4989'}
+   St y = 20: F over A on the heavy state (4.0 + 8.064789454e-54j)
+      5bar leg: lepton over down, heaviest, second, lightest: ['3.0', '1.88', '0.284822']
+      10   leg: lepton over down, heaviest, second, lightest: ['3.0', '3.0', '2.6158']
+      both legs: the heaviest value over A's: 8.067e-12
+   St y = 30: F over A on the heavy state (4.0 + 3.641788309e-81j)
+      5bar leg: lepton over down, heaviest, second, lightest: ['3.0', '1.64193', '0.323525']
+      10   leg: lepton over down, heaviest, second, lightest: ['3.0', '3.0', '2.45891']
+      both legs: the heaviest value over A's: 2.194e-17
+   St powers of |q| between heights 20 and 30: {'up 2/3': '0.5', 'up 1/2': '-0.002015', '5bar down 2/3': '0.4978', '5bar down 1/2': '0.002155', '5bar V23': '0.7465', '5bar V12': '-1.255e-28', '5bar V13': '0.2487', '10 down 2/3': '0.5', '10 down 1/2': '-0.002028', '10 V23': '0.7465', '10 V12': '0.4963', '10 V13': '0.2487'}
