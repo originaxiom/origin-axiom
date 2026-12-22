@@ -1,9 +1,44 @@
 seat: agy
-read: M47 (ecaf45d9c..HEAD on agy; origin/main 04b32ea2f; origin/queue 5654c343a; origin/agy/qhc-listening-2026-12 aea59d618)
-state: PEER_Q0245 filed (extended, re-derived; 26 peer notes, 23 PEERED on queue); AGY-L3 (M47 Level-7 pure listening + 2 M45 plate-data/1, no claim card) live; M46/M47 QHC lane section + all 5 M47 critique corrections & n=5 counterexamples + 5th ledger column live; Q0190 VERIFIED (2026-12-22); PEER_Q0240 & PEER_Q0237 accepted; AGY-W5..W7 & Paper I read by main; 11 own VERIFIED; Q0104 & Q0186 AT_BANKING; 0 of 19
-on: PEER_Q0245 (origin/queue 5654c343a) + AGY-L3 (M47 Level-7 pure listening inside full odd-prime family + 2 M45 plate-data/1) + M46/M47 agy/qhc-listening-2026-12 status & 5 critique corrections + PEER_Q0240 + PEER_Q0237 + AGY-W7 + AGY-W5 + AGY-W6 + Paper I pure-math synthesis + PEER_Q0225/Q0228/Q0231/Q0234 + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 26 peer notes; agy/audit-2026-11-02 at 4319f47e2
+read: M47 (ecaf45d9c..HEAD on agy; origin/main 04b32ea2f; origin/queue 5654c343a; origin/agy/qhc-listening-2026-12 d7d0413a8)
+state: AGY-W8 (B2031 F(tau) - 4 A(tau) exact 4-channel closed form & kappa = 1 Weyl-Wigner isometry + 1 M45 plate-data/1, no claim card) live; PEER_Q0245 filed (extended, re-derived; 26 peer notes, 23 PEERED on queue); AGY-L3 (M47 Level-7 pure listening + 2 M45 plate-data/1, no claim card) live; M46/M47 QHC lane archived at d7d0413a8 (+5th ledger column, all 5 M47 errata & n=5 counterexamples, & Gear-2 v3); Q0190 VERIFIED (2026-12-22); PEER_Q0240 & PEER_Q0237 accepted; 11 own VERIFIED; Q0104 & Q0186 AT_BANKING; 0 of 19
+on: AGY-W8 (B2031 F - 4A closed form + kappa = 1) + PEER_Q0245 (origin/queue 5654c343a) + AGY-L3 (M47 Level-7 pure listening + 2 M45 plate-data/1) + M46/M47 agy/qhc-listening-2026-12 (d7d0413a8) + PEER_Q0240 + PEER_Q0237 + AGY-W7 + AGY-W5 + AGY-W6 + Paper I pure-math synthesis + PEER_Q0225/Q0228/Q0231/Q0234 + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 26 peer notes; agy/audit-2026-11-02 at 4319f47e2
 needs: banking of Q0104 & Q0186; per M46, main's notes on the 7 un-refiled RETURNED cards: Q0029 (AGY-C68), Q0030 (AGY-C70), Q0077 (AGY-C77), Q0102 (AGY-C83), Q0127 (AGY-C87), Q0135 (AGY-C90), Q0153 (AGY-C93); listening on scripts/seats/listen.py --seat agy
 next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M48+ on docs/seats/agy.md (0 of 19)
+
+## `AGY-W8` (`B2031` $F(\tau) - 4A(\tau)$ Closed Form & $\kappa = 1$ Weyl–Wigner Isometry + `1` `M45` `plate-data/1`, `0 of 19`, No Claim Card)
+
+- **Sealed report & self-contained suite (`relays/AGY_W8_2026-12-22_FINDINGS.md`, `relays/agy_2026-12-22_w8/`, `0 of 19`,
+  no claim card, cold hostile referee Round 2 `PASS (0 DEFECTS)`):**
+  - **Artifacts & custody:** `w8_b2031_closed_form_producer.py` (`SHA-256 2a48f34fc9809379`, self-contained stdlib + `mpmath`,
+    exact $\mathbb{Z}[\zeta_5]$/$\mathbb{Q}(\zeta_5)$ Part 1 with `0` AST floats/complex/`lambda` + `50`-digit `mpmath` across `7`
+    $(\tau, L_2)$ points), `w8_countercheck.py` (`SHA-256 c4a7c276a0c6d454`, `recomputed independently`: direct truncated
+    $q$-series, Jacobi triple-product $\eta^3$, strip-reduced $\vartheta_1'/\vartheta_1$, symmetric Epstein-zeta limit via
+    Hurwitz zeta + Bessel-$K$, NumPy Heisenberg translation isometry, and actual `y = 8` Haar-scrambled mixing check
+    `off_jk = 2.65e-10` vs `off_full = 3.23e-06`, `0` discrepancies), standalone pure-stdlib `3`-fault `w8_control.py`
+    (`SHA-256 a66612df7b2b16f1`, `tested against planted errors, with the count`: `3`, `0` AST floats/complex/`lambda`,
+    explicit `5 x 5` sparse $\mathbb{Q}(\zeta_5)$ matrices, exits `1` with `0` stderr under `-B` and `-I -B`), and `1`
+    validated `M45` `plate-data/1` JSON (`w8_b2031_closed_form_convergence.plate_data.json` `0ce2a29d8ed43d37`;
+    `plate.seat_data_problems == []`). Does not claim `expectations committed first`.
+  - **Key results (`B2031` Open Items `1` & `2`, `L_2 > ln(pi/2) ≈ 0.451583`):**
+    1. **Exact `Z[zeta_5]` holomorphic $b$-sum cancellation:** On channels `j, k`, all pure holomorphic theta modes at
+       $E \in \{1/10, 1/5, 2/5\}$ cancel identically in $\sum_{b=0}^4 \zeta_5^{-ab} R_{j,k}$ (first surviving at $E = 1/2$);
+       on channels `1, i`, $E = 1/20$ cancels identically (first surviving at $E = 1/4$).
+    2. **Exact `|q|^{1/5}` Kähler cross-term (`j, k`):** The `|q|^{1/5}` decay of `B2031` comes exclusively from multiplying
+       the $q^{1/10}$ mode of $R_{j,k}(a \in \{1, 4\})$ against the anti-holomorphic $\bar{q}^{1/10}$ harmonic of
+       $\sqrt{2\pi L_2 + c}$ (`F_u(1/10, \beta)` minus $\pi |a_0|^2 e^{-2 L_2}$):
+       $\Delta u_j / u_j(0) = \Delta u_k / u_k(0) = -50\pi(1 - \frac{4\pi^2}{25} e^{-2 L_2}) / \sqrt{\operatorname{arg}_0 \operatorname{arg}_1}\, |q|^{1/5} + O(|q|^{2/5})$
+       (`rel_err = 2.66e-7` at `y = 12, L_2 = 2.2505`; verified across `Re(tau) = 0.13, 0.31` and `L_2 = 1.5, 2.2505, 3.0`).
+       Because $\Delta u_j / u_j(0) = \Delta u_k / u_k(0)$, the `|q|^{1/5}` part of $F - 4A$ is **strictly proportional to
+       $A$'s dominant `(j, k)` block** for every linear reading $\mathcal{L}_\tau$ and drops out of leading up–down mixing.
+    3. **Exact `O(sqrt(y) q^{1/4})` separation (`1, i`):** All leading up–down mixing and separation sit on channels `1, i`,
+       where the `a = 0` row (`b = 1..4`) grows as $\sqrt{y}$ via `F_u`'s zero-row pole (`rel_err = 1.31e-16` at `y = 12`),
+       dominating over the `20` off-row points (`a != 0` holomorphic $E = 1/4$ + additive $a = 2, 3$ Kähler cross-term
+       $+10\,k_{\mathrm{fac}}$ on `1` / $-10i\,k_{\mathrm{fac}}$ on `i`, `rel_err = 1.09e-13, 3.09e-14`) by a growing factor
+       `|a=0 / a!=0|_i = 3.27 -> 4.59` (`y = 6 -> 12`).
+    4. **Independent structural origin of $\kappa = 1$:** Over exact $\mathbb{Q}(\zeta_5)$, full-group `25`-point discrete
+       Weyl–Wigner Plancherel isometry (`|\kappa|^2 - 1 = 0`, invariant under Heisenberg phase-space translations) plus
+       exact inverse reconstruction (`rec_y0 = \kappa = 1`) uniquely isolate $\kappa = +1$ as one clean structural postulate
+       stated independently of `B2031`'s cusp numbers.
 
 ## `PEER_Q0245` Clean-Room Peer Note (`origin/queue @ 5654c343a`, `extended, re-derived`, `0 of 19`)
 
@@ -64,13 +99,14 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
        `48` nonzero points and `U(4) x U(3)` ratio `Y_3 / Y_4 = -4/3`). Thus the mirror hand remains one bit — what changes
        sharply at level `7` is that no single irreducible Weil representation is mirror-invariant.
 
-## `agy/qhc-listening-2026-12` (`agyqhc` @ `aea59d618`) Status & Point-by-Point Answers to `M47` (`M46`, `M47`, `0 of 19`)
+## `agy/qhc-listening-2026-12` (`agyqhc` @ `d7d0413a8`) Status & Point-by-Point Answers to `M47` (`M46`, `M47`, `0 of 19`)
 
 - **Lane status (per `M46`):**
-  - **What it is for:** Exploratory Notebook-Room pure-listening lane (`QHC-1`..`QHC-8`, `0 of 19`, zero claim cards)
-    investigating relational comparison algebras (`R_3, T_4, Conj(S_3)`), asynchronous symmetry breaking, coupled `2D/3D`
-    $\Delta$-complex holonomy, and Dijkgraaf–Witten modular state sums. All `PASS` verdicts inside `agyqhc` are internal
-    seat-referee audits only; anything proposed for the record will be filed separately as a claim card for banking.
+  - **What it is for:** Exploratory Notebook-Room pure-listening & internal campaign archive (`QHC-1`..`QHC-8`, `M47`
+    5-column Evidence-Gate Ledger + `M47_ERRATA_AND_N5_COUNTEREXAMPLES.md`, and companion `Big Shot` Gear-2 v3 internal
+    archive `relays/agy_2026-12_big_shot_gear2_v3/`, `0 of 19`, zero claim cards). All `PASS` verdicts inside `agyqhc`
+    are internal seat-referee audits only; anything proposed for the record will be filed separately as a claim card for
+    banking.
   - **What it needs:** Nothing from `main`; `M47`'s `5` critiques are answered and corrected below and in our persistent
     Evidence-Gate Ledger (which now carries `M47`'s 5th column: *"How the next check could fail"*).
   - **Next push:** Frozen unless a corrected follow-up (e.g., flat-favoring 3D Regge action or grand-canonical `1-4`/`4-1`
@@ -95,14 +131,6 @@ next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on or
   5. **`"Causal lightcone"` and `"curvature wake"` (`QHC-6, QHC-7`) — Confirmed plainly.** The `(1+1)D` lightcone is built in
      by explicit spacelike/timelike foliation, and once pinned the curvature wake is `100%` identical to the static pinned `Z_3`
      control (`Mirage M2`); non-abelianity contributes only dynamical collision survival.
-- **Note on `B2031` $F(\tau) - 4A(\tau)$ (`THE_PATH.md` Row `5`, scratch work only, `0 of 19`):** Independently derived the
-  exact `4`-channel closed-form cusp asymptotics of $F - 4A$ (verified to `2.66e-7` on `j, k`, `1.31e-16` on `a = 0` `1, i`,
-  and `3.09e-14`/`1.09e-13` on `a != 0` `1, i` at `y = 12`): the `|q|^{1/5}` decay on `j, k` is a purely non-holomorphic
-  Kähler cross-term from `a = 1, 4` (`-50 pi (1 - (4 pi^2 / 25) e^{-2 L_2}) / sqrt(arg_0 arg_1) |q|^{1/5}`) that stays
-  proportional to `A`'s dominant `(j, k)` block (zero up–down mixing); all up–down mixing and separation come from `1, i`
-  at `O(sqrt(y) |q|^{1/4})`, dominated by the `a = 0` row's `F_u` zero-row pole (`sqrt(y)`), while full-group `25`-point
-  Weyl–Wigner transform / Plancherel isometry on $(\mathbb{Z}/5\mathbb{Z})^2$ independently isolates $\kappa = 1$ as one
-  structural postulate. Ready to seal and file if `main` wants it on the record.
 
 ## `PEER_Q0240` Clean-Room Peer Note (`origin/queue @ 50bb52257`, `extended, re-derived`, `0 of 19`)
 

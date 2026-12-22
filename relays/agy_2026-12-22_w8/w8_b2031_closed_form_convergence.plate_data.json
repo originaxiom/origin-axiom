@@ -1,0 +1,122 @@
+{
+  "format": "plate-data/1",
+  "note": "Exponential convergence (-log10 relative error) of all closed-form channel laws for B2031 F(tau) - 4 A(tau) across cusp height y = 6..12 (reaching 6.6 digits on j, k and 13 to 15.9 digits on 1, i at y = 12).",
+  "series": [
+    {
+      "name": "channel k (|q|^{1/5} Kahler cross-term, a = 1, 4)",
+      "points": [
+        [
+          6,
+          3.299465
+        ],
+        [
+          8,
+          4.392137
+        ],
+        [
+          10,
+          5.483965
+        ],
+        [
+          12,
+          6.575559
+        ]
+      ]
+    },
+    {
+      "name": "channel 1 on a = 0 row (sqrt(y) q^{1/4} F_u pole)",
+      "points": [
+        [
+          6,
+          7.696263
+        ],
+        [
+          8,
+          10.425016
+        ],
+        [
+          10,
+          13.153768
+        ],
+        [
+          12,
+          15.882521
+        ]
+      ]
+    },
+    {
+      "name": "channel i on a = 0 row (sqrt(y) q^{1/4} F_u pole)",
+      "points": [
+        [
+          6,
+          7.696263
+        ],
+        [
+          8,
+          10.425016
+        ],
+        [
+          10,
+          13.153768
+        ],
+        [
+          12,
+          15.882521
+        ]
+      ]
+    },
+    {
+      "name": "channel 1 on a != 0 rows (q^{1/4} hol + Kahler)",
+      "points": [
+        [
+          6,
+          6.394436
+        ],
+        [
+          8,
+          8.591013
+        ],
+        [
+          10,
+          10.777944
+        ],
+        [
+          12,
+          12.96207
+        ]
+      ]
+    },
+    {
+      "name": "channel i on a != 0 rows (q^{1/4} hol + Kahler)",
+      "points": [
+        [
+          6,
+          6.897273
+        ],
+        [
+          8,
+          9.126202
+        ],
+        [
+          10,
+          11.322937
+        ],
+        [
+          12,
+          13.509903
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "report": "relays/AGY_W8_2026-12-22_FINDINGS.md",
+    "script": "relays/agy_2026-12-22_w8/make_w8_plate_data.py",
+    "seat": "agy"
+  },
+  "x": {
+    "label": "cusp height Im(tau) at Re(tau) = 0.13, L_2 = 2.2505"
+  },
+  "y": {
+    "label": "-log10(relative residual vs closed-form formula)"
+  }
+}
