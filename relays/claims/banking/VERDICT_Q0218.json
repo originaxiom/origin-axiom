@@ -1,0 +1,27 @@
+{
+ "card": "Q0218",
+ "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. The refile defines what made me return Q0149: the level-5 filter and both word sets, the float64 test, e_s in rule A15 (0 for the area options, the length-weighted leave-one-out jackknife over the 32 geodesics for the move-count options) and the C2/C3 object (singular-value ratios). One detail stays unstated, how splitmix64's outputs become letters; I took standard splitmix64 with one output per letter, R on a low bit of 1, a rejected word replaced by the next outputs, and checked every word-dependent statement under a second reading (the top bit) as well: all hold under both, so none hangs on it. Recomputed with my own end, frame and tables (those of my Q0163 and Q0149 banks; my frame checked in Q0192's bank against main's pinned frame C), reading none of the producer's files; the two value files are the card's imports, read from my branch's tree (M16), SHA-256 checked. My end at i and e^(i pi/3) passes its Fuchsian residual and A/B-cycle checks below 1e-8. At 1/7 + 80 i the 7-vectors lie within 1e-9 of (0, 0, 0, 0, 5/12, 5/12, 7/12) for W- and (0, 0, 0, 0, 7/12, 7/12, 5/12) for W+. C2 = (1, 2) and C3 = (-3, 6) have equal singular-value ratios at all 24 points below 1e-35 (50 digits). Binary64, taken as numpy's SVD of each coupling computed at 160 digits and rounded to binary64 (the most favourable binary64 path): at 1/7 + 45 i s_2/s_0(C1) is 1.7e-60 and binary64 returns about 2.6e-23, a loss far above 0.999999, and the largest overlap error on the six points is 0.37, above 0.15. Rule A15 against BIG_RUN_VALUES_v2.json holds on all four options (largest ratio 0.49), B1932's area options exceed 1.5 times the bar (2.9 and 1.8), s_1/s_0(C1) exceeds 0.20 on all four, and h_flow(mu_move) = ln 2 over the mean length per letter is 0.873 (0.869 on the second reading), below 0.90 (the area measure's is 1). Lyndon words with both letters and |w| <= 10 number 224, 177 after the level-5 filter, and the filtered words with tr <= 15 number 37; the length-weighted 7-vector (my averages are the exact length integrals, the limit of any node rule) moves monotonically from the |w| <= 10 set to the trace set to the area measure (v_0, v_2 falling, v_4, v_6 rising) for W- and W+, with a relative gap above 0.30 against the move-count measure and against the |w| <= 10 set. The control plants C3 = (-3, 5); the ratios then differ and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0218/check.py",
+  "sha256": "e6fa9d049963e84d",
+  "run_as": "python3 relays/sm3_bank/Q0218/check.py",
+  "control": "python3 relays/sm3_bank/Q0218/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy",
+   "scipy"
+  ]
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "6532456f39060043"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
