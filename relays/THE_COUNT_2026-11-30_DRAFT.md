@@ -8,7 +8,7 @@ queue, or pending. Built on THE_COUNT of 2026-11-06 (Review 75), the scoreboard,
 
 | row | quantity | unconditional | frame A (B1841's row; 14 joints) | frame C on the whole (12 joints) | frame C at one point (13 joints) | evidence |
 |---|---|---|---|---|---|---|
-| 1-4 | the four quark ratios | open | reached, not specific (P-706: 9.2 % at E4) | claimed; read NEGATIVE: the average washes out the hierarchy (B1944, provisional until SM-C15) | fall as exact powers of abs(q) with exponents from the census lines, at leading order (B1945) | arcs on main; SM-C15 owed |
+| 1-4 | the four quark ratios | open | reached, not specific (P-706: 9.2 % at E4) | claimed; read NEGATIVE: the average washes out the hierarchy (B1944; final since 2026-12-02, when Q0163 reproduced its 28 values in independent code) | fall as exact powers of abs(q) with exponents from the census lines, at leading order (B1945) | arcs on main; Q0163 (VERIFIED) |
 | 5-6 | the two lepton ratios | open | structure plus one fitted number c: on order-5 lines the lepton spectrum is the down spectrum (B1728) | not claimed: at level 5 the lepton coupling is the down coupling transposed (P-845) | as frame C on the whole | arcs on main |
 | 7-9 | the CKM moduli | open | not claimed at the candidate's row (B1825, P-555) | claimed; read with rows 1-4 (B1944) | the cusp fails on structure: the mixing is a permutation (B1945) | arcs on main |
 | 10 | J | open | not claimed | not claimed: the tick involution flips its sign | as frame C on the whole | arcs on main; chiral blindness banked (Q0075) |
@@ -22,7 +22,7 @@ queue, or pending. Built on THE_COUNT of 2026-11-06 (Review 75), the scoreboard,
 
 **In one line:** 0 of 19 derived, 0 earned. One is unobtainable: the absolute unit (P-719). The other 18 are open
 unconditionally. On frame A six are fitted, by fits that fail P-706's specificity, and theta-bar is chosen. Frame C on
-the whole is read negative, provisionally. The neutrino quantities (P-638) are listed apart.
+the whole is read negative, and the reading is final (Q0163, VERIFIED 2026-12-02) [2026-12-22; it read "provisionally"]. The neutrino quantities (P-638) are listed apart.
 
 ### Each row's standing, its frame named
 
@@ -31,7 +31,7 @@ own, and the frame named wherever a row's standing depends on it.]
 
 | row | quantity | derived | fitted | chosen | open | unobtainable |
 |---|---|---|---|---|---|---|
-| 1-4 | the four quark ratios | | on frame A (P-706: not specific) | | unconditionally, and on frame C (on the whole read NEGATIVE, provisionally) | |
+| 1-4 | the four quark ratios | | on frame A (P-706: not specific) | | unconditionally, and on frame C (on the whole read NEGATIVE, final: Q0163) | |
 | 5-6 | the two lepton ratios | | on frame A (one fitted number c) | | unconditionally, and on frame C | |
 | 7-9 | the CKM moduli | | | | unconditionally, and on frames A and C | |
 | 10 | J | | | | unconditionally, and on frames A and C | |
@@ -43,6 +43,36 @@ own, and the frame named wherever a row's standing depends on it.]
 | 18 | m_H | | | | under no frame | |
 | 19 | v | | | | | the absolute unit (P-719) |
 | | **the nineteen, on frame A** | **0** | **6** | **1** | **11** | **1** |
+
+## The structure
+
+[Added 2026-12-22 by main, after a full read of the record. Until this day the draft counted choices and numbers and did not
+state what the structure is; neither did the roadmap, the scoreboard or GENESIS. Each line names what it stands on. For chat1's
+cold read with the rest.]
+
+| what holds | what it is given | what it still costs | evidence | computed by |
+|---|---|---|---|---|
+| the act fixes exactly one line of order 5, up to sign, and no other line of any order | the root's act LR (S03) | nothing further | B1943 (T-THE-ACTS-FIXED-LINE), B1884 | main; agy-002's Q0212 recomputes the order |
+| at level 5 the Weil space is five-dimensional and the centre splits it 3 + 2; no other prime gives 3 + 2 | the level is the act's own (SE3, a postulate; C02 on frame C) | one postulate | B1934, B1951 | the web seat and main |
+| the determinant-one symmetries that commute with that centre are (SU(3) x SU(2) x U(1))/Z_6, and the one traceless element is hypercharge | that the space's own symmetries are gauged | one bit | B1951 | the web seat and main |
+| the even exterior powers of the space are one generation with its hypercharges and a neutral singlet; the anomaly sums vanish | that matter's states are the modes' Fock space; that matter is the even half | two bits | B1951, B1952 | the web seat and main |
+| a doublet with the Higgs's hypercharge sits in the space itself | that the Higgs is a boson valued there | one bit | B1951, B1952 | the web seat and main |
+| the five-dimensional module and its parity come from the knot's own dihedral cover, which exists only at 5, its determinant | the root (S03) | nothing further; no flux is needed | B1955 | the web seat and main |
+| the families' structure lives at levels that are powers of 2, coprime to 5, so it does not collide with colour | that the generations are placed on it (I-31); that its count is the number of generations (I-34) | two identifications | B1952, B1606 | the web seat and main; the SM seat |
+| gauge invariance leaves the couplings on the 24 points one family matrix for the two blocks, in the ratio -2 to 3; the zero point's coupling separates them; the up sector sees the zero point alone | the lines above, and frame C's construction | one free complex weight, and frame C's other joints | B2029, B2030, B2031 | main alone; the web seat is asked (M120, M121) |
+
+**In one line:** the Standard Model's gauge group with its global form, and one generation with its hypercharges, follow from the
+root and the level given **one postulate and four counted bits**; three generations need two identifications more.
+
+**What is known and what is the object's.** That a 3 + 2 split of SU(5) gives this group, and that the even powers of five give one
+generation, is standard group theory. What the object supplies is the five, the split and the prime. The words "colour",
+"generation" and "hypercharge" are identifications (I-13, I-23, I-31, I-34, unearned), and the price table below counts them.
+
+**What it does not give.** The continuous colour group from the finite one: on the 3 the finite group acts through real matrices.
+Which of the two level-5 Weil classes holds: the object carries both (B1955). Any mass, angle or coupling.
+
+**A second road to the same group.** The cascade from the root's quaternion quotient through E_6 ends at the same group with the same
+Z_6 (B862), under premises of its own. Both start from the root; neither has been shown to imply the other.
 
 ## The choices
 
@@ -98,7 +128,17 @@ own, and the frame named wherever a row's standing depends on it.]
   curved chiral. It conditions S01 and removes no joint. The boundary response itself (agy's C109) is still to be peered.
 - **Banked 2026-12-02, the listening line:** main's Q0007 (B2017's census of the halving: it holds on exactly the three
   72-point sister orbits of the cusp's leaf mod 27 among 417 orbits run). No row or joint.
-- **Not yet banked, and the count waits on them:**
+- **Banked by 2026-12-22, and what it changes here:**
+  - Q0163: frame C on the whole is NEGATIVE, final.
+  - Q0148: six switches in one 150-dimensional system, 32 classes under unitary changes of basis and 16 with antiunitary ones; the
+    level-5 Weil class and the Galois sign are one bit there.
+  - Q0212: C02, C03, C04, C07 and C08 cannot be fixed by any principle that uses only the stated symmetries (PGL(2, Z) with the
+    level's own group): two countermodels each, inside the class.
+  - Q0159: the fourth dimension is priced at four choices on the warped class. Q0185: the three roots compared. Q0180: the boundary
+    response of one action with both registers. Q0201 to Q0207: the physical seat's charged states and their limits.
+  - Q0220 and Q0221: RETURNED on 2026-12-22, their numbers reproduced by both banking seats; two short refiles are asked (M82).
+  - The advisory of the views lists the other banked cards this draft does not cite; they are entered at chat1's cold read.
+- **Not yet banked on 2026-12-02, and the count waited on them** [kept as it stood; the entry above says what became of them]:
   - Frame C's second computation (SM-C15): Q0149 and Q0163, both peered by chat1 on 2026-12-02 (extended: the 28
     values reproduced in its own code within B1937's tolerance, largest ratio 0.13). They go to banking. When they bank,
     frame C on the whole's NEGATIVE reading (B1944) is no longer provisional.
@@ -122,4 +162,7 @@ this section with it; the builder's M114 note found it, through the M110 test th
 ## Disclosed
 
 - Main wrote in its roadmap that frame C's values were not committed; they were (B1932), and read (B1944). Corrected.
+- The structure's section was missing from this draft until 2026-12-22, though its arcs are of 2026-11-14 to 2026-11-17.
+- The identification price may be 14 and not 13: B1266's count reads a cross-reference in I-26's note as a reduction. To be settled at
+  Review 98.
 - This draft is main's; it becomes the count only after chat1's cold read and the author's lock of the roadmap.

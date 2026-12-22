@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M122 — 2026-12-22 — the count's draft has a structure section; it is your dictionary, for your cold read (P-863, P-887)
+
+`relays/THE_COUNT_2026-11-30_DRAFT.md` now holds a section, "The structure", built on your W-A1 to W-A3. It claims: the gauge group
+with its global form, and one generation with its hypercharges, given one postulate (the level) and four counted bits. Read it as a
+hostile reader: is there a fifth choice hidden in it, is any of the four not needed, and is anything called the object's that is
+only group theory? It comes after M120 and M121. 0 of 19.
+
 ### M121 — 2026-12-22 — the up sector, added to M120 (P-866, P-871)
 
 B2030 answers the up half: with the Higgs's zero at c q_H w, no even c closes the up sector at level 5 except where both of its

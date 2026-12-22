@@ -22106,3 +22106,11 @@ confirmed: one for a sentence that did not say how it measures, one for a side s
 author has been told exactly what to change.
 
 0 of 19.
+
+## 2026-12-22 — The first milestone now says what the structure is (S306w)
+
+**What happened.** The draft of the first milestone counted what is not known and left out what is. It now states it: starting from
+the knot, one postulate and four yes-or-no choices give the Standard Model's gauge group and one family of matter with the right
+charges. Three families need two more assumptions. The masses are not derived.
+
+It waits for a cold reader who is asked to find a hidden assumption. 0 of 19.

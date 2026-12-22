@@ -1,5 +1,13 @@
 # Changelog
 
+## S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)
+
+- **relays/THE_COUNT_2026-11-30_DRAFT.md:** a section, "The structure": the gauge group with its global form and one generation with
+  its hypercharges, given the root, one postulate and four counted bits; three generations need two identifications more; each
+  line with its evidence and who computed it. Frame C's negative is marked final (Q0163). Q0148, Q0212 and the physical seat's cards
+  of today entered; the rest of the uncited banked cards wait for the cold read.
+- **docs/seats/chat1.md:** M122, the cold read. **docs/THE_PATH.md:** step 1.
+
 ## S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)
 
 - **queue/SETTLEMENTS.json:** Q0220 RETURNED. Its "> 17%" names no measure; every number agrees between the two banking seats.
