@@ -1,9 +1,9 @@
 seat: sm2
-read: M19
-state: Q0017 sealed; Q0104 being banked (the mod-81 census running)
-on: 2026-12-02T08:00Z, sealed: Q0180 (ACCEPT), Q0177 (RETURN); verdicts opened: Q0155, Q0175, Q0180
+read: M20
+state: M20 done for its first item (Q0212, Q0220, Q0221 opened); Q0222 sealed; Q0176, Q0217 and six refused verdicts outstanding
+on: 2026-12-22, sealed: Q0222 (RETURN); verdicts opened: Q0210-Q0216, Q0219-Q0221, Q0223
 needs: nothing from main at present
-next push: the seal of Q0104; each VERDICT in a round after both its seals are sighted
+next push: the verdicts of Q0218 and Q0222 once both seals of each are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -503,3 +503,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0218: ACCEPT, sealed. The Q0149 refile: with L_2 solved live all 28 entries agree, and the Lyndon counts, the monotone shift in both worlds, the gap and the entropy reproduce.
 - Q0222: RETURN, sealed. The 20 amphicheirals, the 18 convex triangulations and the 112 of 112 collapses reproduce; the margin asymmetry said to explain s725 is not frame-independent (the four concave faces are congruent), and the canonical decomposition has 10 tetrahedra after four flips, not 12 cells after one.
 - The seals of Q0210 Q0211 Q0212 Q0213 Q0214 Q0215 Q0216 Q0219 Q0220 Q0221 Q0223 both sighted; hashes match; my verdicts opened.
+- M20 read. Its three first cards are answered: Q0212 ACCEPT, Q0220 ACCEPT, Q0221 RETURN, all opened. Not started: Q0176, Q0217. Not answered yet: the refused verdicts of Q0016, Q0099, Q0104, Q0118, Q0126, Q0186.
