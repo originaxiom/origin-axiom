@@ -1,0 +1,9 @@
+L_2: invariant form kept below 1e-7 True; off-node error below 1e-5 at i, rho (extended precision), 2i, 7i True; extrapolated limit within 1e-3 of pi + ln pi - 3 ln 2 True
+A15 against v2: 28 of 28 entries within the bar; B1932's area file at 2.9 (W-) and 1.7 (W+) times it; s_1/s_0(C1) [0.375, 0.36, 0.233, 0.218]
+Lyndon counts (224, 177, 37); monotone in W-, W+: [True, True]; gap 0.69, 0.60; h(move count) = 0.873
+  W- (v_0, v_2, v_4, v_6): |w| <= 10 [0.368, 0.348, 0.241, 0.165], tr <= 15 [0.274, 0.252, 0.308, 0.228], area [0.233, 0.213, 0.33, 0.273]
+  W+ (v_0, v_2, v_4, v_6): |w| <= 10 [0.354, 0.344, 0.202, 0.193], tr <= 15 [0.257, 0.248, 0.239, 0.279], area [0.218, 0.211, 0.273, 0.303]
+DECISIVE: with L_2 solved live, all 28 entries of BIG_RUN_VALUES_v2.json agree under A15: True; B1932's area file is off by more than 1.5 bars: True; s_1/s_0(C1) > 0.20 in all four options: True
+DECISIVE: the cusp limits at 1/7 + 80i hold within 1e-9: True; C2 and C3 have equal singular-value ratios within 1e-35: True; binary64 loses s_2/s_0 at height 45 and the overlaps by over 0.15: True
+DECISIVE: 224 Lyndon words, 177 and 37 geodesics; v_0, v_2 fall and v_4, v_6 rise from |w| <= 10 to tr <= 15 to the area; the gap exceeds 30 %; h(move count) < 0.90: True
+RESULT: ACCEPT: every claim reproduces
