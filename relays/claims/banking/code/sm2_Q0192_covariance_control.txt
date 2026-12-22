@@ -1,0 +1,8 @@
+my frame C against main's parts() at 223abc58d: worst relative difference 8.9e-17 over 15 pinned values; the direction against the_exponents' ev: 3.6e-26
+points: the act's orbit of (4/15, 1/30) has 12 points, the order-5 line [('1/5', '2/5'), ('2/5', '4/5'), ('3/5', '1/5'), ('4/5', '3/5')], 24 points of exact order 6; 40 points at each of 3 moduli
+largest change of the 15 invariants (6 ratios, 9 |V_ij|) at (g tau, v g^-1, L + log|c tau + d|): T 8.1e+02, S 8.5e+03, M 8.5e+03
+plants (least change over the first six points at each modulus): M/end unshifted 3.19e+00, M/point unmoved 1.01e+01, S/end unshifted 1.23e+00, S/point unmoved 1.64e+01, T/point unmoved 2.36e+01
+DECISIVE: my frame C reproduces main's parts() at 223abc58d (worst relative 9e-17) and the triplet direction to 24 digits: True
+DECISIVE: at 3 moduli and 40 points, frame C's invariants at (g tau, v g^-1, L + log|c tau + d|) equal those at (tau, v, L) within 1e-15 for T, S and the act: False
+DECISIVE: the plants (point unmoved; end unshifted) move the invariants by more than 1e-6: True
+RESULT: the checks do not reproduce: ['covariant']
