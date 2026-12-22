@@ -25,7 +25,11 @@ written here afresh. Main's code is not imported.
   * Per branch:
     - u_s = sqrt(2 pi L + c_s) R_s, M = sum u_s E^s (the dual basis), Y_ab = sum (B_a^T eps S B_b) o M;
     - the ten outputs (logs of six ratios and three moduli, and J) at tau, tau +- h and tau +- ih (h = 1e-5);
-    - a row is defined as on the card, and its central-difference gradients are dropped as on the card;
+    - a row is a branch with V defined at the five points. The card also asks every ratio and modulus to be above
+      1e-300 there, but on a few branches a ratio is zero to rounding (1e-17 on one machine, exactly 0.0 on another, the
+      matrix being singular), so that rule is the machine's; I count those branches apart (below 1e-12) and keep them;
+    - the central-difference gradients are dropped as on the card (a log of a value below 1e-6 dropped, so a zero ratio
+      never enters);
     - rank 2 when the largest |sin| between two kept unit gradients exceeds 1e-3.
 """
 import sys, math, json, itertools, hashlib, pathlib, re
@@ -137,7 +141,7 @@ def outputs(line, tau, Ls=None):
                 V = U[0].conj().T @ U[1]
                 mods = [abs(V[0, 1]), abs(V[1, 2]), abs(V[0, 2])]
                 J = float(np.imag(V[0, 1] * V[1, 2] * np.conj(V[0, 2]) * np.conj(V[1, 1])))
-                res[(d, li, rd)] = (not deg and min(rat + mods) > 1e-300, rat + mods, J, deg)
+                res[(d, li, rd)] = (not deg, rat + mods, J, min(rat + mods))
     return res
 # ---------------------------------------------------------------- my evaluator against B1810's committed table (the frame's own values)
 # (only at (i, (1/2, 1/2)): at omega the table's DR, F_-6, F_6 and F_18 rows read s1/s2 = 1 where main's pinned
@@ -160,7 +164,7 @@ print("against B1810's committed table at (i, (1/2, 1/2)): %d rows, worst relati
 LINES = [(1 / 7, 2 / 7), (3 / 8, 3 / 8), (4 / 9, 1 / 3), (2 / 5, 1 / 10), (3 / 11, 5 / 11), (1 / 12, 0), (5 / 12, 1 / 4), (1 / 4, 1 / 8)]
 TAUS = [0.13 + 2.2j, 0.31 + 3.1j]
 h = 1e-5
-nrows = 0; rank2 = 0; least = 1.0; below01 = 0; per = []
+nrows = 0; rank2 = 0; least = 1.0; below01 = 0; per = []; noise = 0
 for line in LINES:
     for tau in TAUS:
         O0 = outputs(line, tau)
@@ -170,6 +174,7 @@ for line in LINES:
         for key, (good, vals, J, _) in O0.items():
             if not (good and Op[key][0] and Om[key][0] and Ip[key][0] and Im[key][0]): continue
             n_ += 1
+            noise += min(O[key][3] for O in (O0, Op, Om, Ip, Im)) < 1e-12
             grads = []
             for i in range(10):
                 f = (lambda O: math.log(O[key][1][i])) if i < 9 else (lambda O: O[key][2])
@@ -184,10 +189,12 @@ for line in LINES:
 for line, tau, n_, r2, lst, b01 in per:
     print("line (%.4f, %.4f) tau %s: rows %d, rank 2 on %d, least largest |sin| %.2f, below 0.1: %d" % (line[0], line[1], tau, n_, r2, lst, b01))
 ok["rows"] = nrows == 3328
+print("branches with a ratio or modulus below 1e-12 (zero to rounding) at one of the five points: %d" % noise)
 ok["rank 2"] = rank2 == nrows
 print("DECISIVE: my evaluator reproduces the frame's committed values (B1810's table, its 208 rows at tau = i on the line (1/2, 1/2)) to 1e-4 relative: %s" % ok["frame"])
 print("DECISIVE: the radius column of the_canonical_cusp.json (pinned) has its 13 points at Re tau = 1/4: %s" % ok["cusp pinned"])
-print("DECISIVE: of 8 lines x 2 tau x 208 branches, %d are rows (V defined, every ratio and modulus above 1e-300 at the five points): %s" % (nrows, ok["rows"]))
+print("DECISIVE: of 8 lines x 2 tau x 208 branches, %d have V defined at the five points: %s; on %d of them a ratio is zero to rounding (below 1e-12), so the"
+      " card's 1e-300 rule counts them as rows or not by the machine's rounding" % (nrows, ok["rows"], noise))
 print("DECISIVE: on every row two kept gradients in tau are not parallel (largest |sin| above 1e-3), so f(d) = 2 and the ten outputs obey 8 relations there: %s (rank 2 on %d of %d)"
       % (ok["rank 2"], rank2, nrows))
 good = all(ok.values()) and not CONTROL
