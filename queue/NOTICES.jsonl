@@ -2108,3 +2108,5 @@
 {"at": "2026-12-20T20:10:07Z", "branch": null, "card": "Q0246", "text": "Q0246: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-20_physical_ground_current.md (found on its branch)"}
 {"at": "2026-12-20T20:10:07Z", "branch": null, "card": "Q0246", "text": "Q0246 REPRODUCED (deciding: True)"}
 {"at": "2026-12-20T20:10:07Z", "branch": null, "card": "Q0246", "text": "Q0246 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-22T12:49:13Z", "branch": null, "card": "Q0101", "text": "Q0101 at banking: seals sighted: V1 not yet, V2 at 2026-12-22T12:49:13Z; no verdict may be opened yet (K1)"}
+{"at": "2026-12-22T12:49:13Z", "branch": null, "card": "Q0148", "text": "Q0148 at banking: seals sighted: V1 not yet, V2 at 2026-12-22T12:49:13Z; no verdict may be opened yet (K1)"}
