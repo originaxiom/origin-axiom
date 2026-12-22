@@ -494,3 +494,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0213: ACCEPT, sealed. The weave's enumeration two ways, the embedded tree at every depth with energy 3, the clique spectra, 1/3 against 1/4 at trace 6, and the 80, 245, 755 partitions equal to the orbits.
 - Q0214: RETURN, sealed. The mathematics reproduces; the effect line is larger than the evidence.
 - Q0215: ACCEPT, sealed. psl_3(F_3) and its lift by an explicit isomorphism at N = 3, 6, 9; words at depths 6, 12, 13.
+- Q0216: RETURN, sealed. The mathematics reproduces; the effect line is larger than the evidence.
