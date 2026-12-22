@@ -491,3 +491,5 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0211: ACCEPT, sealed. The Q0133 refile; my Q0133 code with the explicit torus element x_N = (0, 1/2, 1/2, 0, 0, 0); count (1, 0, 0); every structural clause reproduces.
 - Q0210: ACCEPT, sealed. The Q0138 refile; my Q0138 code plus the card's cusp rule (within 1.2e-11 at the 12-digit shapes on all 1199); 326/634/9 from both row sets; all group and Fricke counts reproduce.
 - Opened (both seals in, hashes match the seals): Q0171 Q0174 Q0196 Q0198 Q0200 Q0201 Q0202 Q0203 Q0204 Q0205 Q0206 Q0207.
+- Q0213: ACCEPT, sealed. The weave's enumeration two ways, the embedded tree at every depth with energy 3, the clique spectra, 1/3 against 1/4 at trace 6, and the 80, 245, 755 partitions equal to the orbits.
+- Q0214: RETURN, sealed. The mathematics reproduces; the effect line is larger than the evidence.
