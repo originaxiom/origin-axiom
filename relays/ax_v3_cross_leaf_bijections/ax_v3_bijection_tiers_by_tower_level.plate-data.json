@@ -1,0 +1,102 @@
+{
+ "format": "plate-data/1",
+ "x": {
+  "label": "3-adic tower exponent n (modulus N = 3^n)"
+ },
+ "y": {
+  "label": "Cross-leaf orbit comparisons (size <= 1200)"
+ },
+ "series": [
+  {
+   "name": "All cross-leaf move-isomorphic pairs",
+   "points": [
+    [
+     3,
+     28
+    ],
+    [
+     4,
+     270
+    ],
+    [
+     5,
+     1136
+    ]
+   ]
+  },
+  {
+   "name": "Unit scaling on units, id on non-units (H70)",
+   "points": [
+    [
+     3,
+     14
+    ],
+    [
+     4,
+     50
+    ],
+    [
+     5,
+     158
+    ]
+   ]
+  },
+  {
+   "name": "Residue-coset 3-adic affine coordinatewise jets",
+   "points": [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     127
+    ],
+    [
+     5,
+     489
+    ]
+   ]
+  },
+  {
+   "name": "Axis, fixed-point, and nilpotent-S4 coordinatewise maps",
+   "points": [
+    [
+     3,
+     13
+    ],
+    [
+     4,
+     52
+    ],
+    [
+     5,
+     187
+    ]
+   ]
+  },
+  {
+   "name": "Non-coordinatewise coupled torsor and Heisenberg-deck maps",
+   "points": [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     41
+    ],
+    [
+     5,
+     302
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/ax_v3_cross_leaf_bijections/ax_v3_cross_leaf_maps.py",
+  "report": "relays/ax_v3_cross_leaf_bijections/FINDINGS_AX_V3.md"
+ },
+ "note": "Exact partition of all cross-leaf move-preserving bijections (size <= 1200) across mod 27 (28 pairs), mod 81 (270 pairs), and mod 243 (1136 pairs)."
+}

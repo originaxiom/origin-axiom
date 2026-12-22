@@ -1,0 +1,164 @@
+{
+ "format": "plate-data/1",
+ "x": {
+  "label": "Orbit size"
+ },
+ "y": {
+  "label": "Single-function coordinatewise share of cross-leaf pairs"
+ },
+ "series": [
+  {
+   "name": "mod 27 (size <= 1200)",
+   "points": [
+    [
+     1,
+     1.0
+    ],
+    [
+     6,
+     1.0
+    ],
+    [
+     48,
+     1.0
+    ],
+    [
+     144,
+     1.0
+    ],
+    [
+     432,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "mod 81 (size <= 1200)",
+   "points": [
+    [
+     1,
+     1.0
+    ],
+    [
+     6,
+     1.0
+    ],
+    [
+     24,
+     0.325581
+    ],
+    [
+     36,
+     1.0
+    ],
+    [
+     48,
+     1.0
+    ],
+    [
+     72,
+     1.0
+    ],
+    [
+     108,
+     0.833333
+    ],
+    [
+     144,
+     1.0
+    ],
+    [
+     216,
+     1.0
+    ],
+    [
+     324,
+     0.777778
+    ],
+    [
+     432,
+     1.0
+    ],
+    [
+     648,
+     1.0
+    ],
+    [
+     972,
+     1.0
+    ],
+    [
+     1152,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "mod 243 (size <= 1200)",
+   "points": [
+    [
+     1,
+     1.0
+    ],
+    [
+     6,
+     1.0
+    ],
+    [
+     24,
+     0.262548
+    ],
+    [
+     36,
+     1.0
+    ],
+    [
+     48,
+     1.0
+    ],
+    [
+     72,
+     0.588832
+    ],
+    [
+     108,
+     0.833333
+    ],
+    [
+     144,
+     1.0
+    ],
+    [
+     216,
+     0.88
+    ],
+    [
+     324,
+     0.934783
+    ],
+    [
+     432,
+     1.0
+    ],
+    [
+     648,
+     1.0
+    ],
+    [
+     972,
+     0.903226
+    ],
+    [
+     1152,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/ax_v3_cross_leaf_bijections/ax_v3_cross_leaf_maps.py",
+  "report": "relays/ax_v3_cross_leaf_bijections/FINDINGS_AX_V3.md"
+ },
+ "note": "Share of cross-leaf pairs admitting a single-function coordinatewise move-preserving bijection from the class representative, by orbit size across mod 27, 81, and 243."
+}
