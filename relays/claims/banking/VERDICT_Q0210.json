@@ -1,0 +1,21 @@
+{
+  "card": "Q0210",
+  "card_commit": "3d872e3ca3eb2e8b7eba363b7bf829aae76763a3",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Refile of Q0138 with the gluing equations and \"strict F_25\" fixed. I recomputed it with my own Q0138 code on main's frozen census (sha 217e996c...), reading nothing of the producer's folder, and added the card's explicit cusp rule. Groups: 431 D_5, 280 BD_5, 151 D_5 without BD_5 (all with even torsion), C_4 on 163 (145 two-generator, 18 three-generator), and m003 with none of these but 4 full-2D SL(2, F_25) hits. Fricke search: 14999 irreducible triples, 57 128-locks = 38 full-248 (1/0/2/7/28 by tetrahedra) + 19 obstructed. 10 full-248 locks have 2T, 6 of them with H_1 = Z, each with 2 Aut(2T)-classes. Gluing: the card's rule is a_t = -sum_v arr[4v + (v xor 2)] and b_t = -sum_v arr[4v + (v xor 1)] on the meridian and longitude arrays, with sign (-1)^(L + sum (a_t + b_t)) and edge signs (-1)^(sum c_2). At the .tri's geometric shapes every product is within 1.2e-11 of the card's sign on all 1199 manifolds; the shapes are printed to 12 digits, so I test within 1e-8. Solving all T + 2 equations together over F_25 \\ {0, 1} (discrete logs mod 24, meet in the middle) gives the same result from the card's rows as from mine: 326 manifolds with an all-F_5 solution, 634 with a solution having some coordinate outside F_5, and 9 of the 18 three-generator C_4 manifolds among the latter. The control (BD_5 with the inversion dropped) moves the counts.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0210_census.py",
+    "sha256": "341996a27e1290d4",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0210_census.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0210_census.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "2e4c6945528b1f63"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

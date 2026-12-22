@@ -1,0 +1,21 @@
+{
+  "card": "Q0219",
+  "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "This is the refile of Q0177, which I returned because the Fix(C) Schur complement and the model collar were not defined. Both now are, and everything reproduces in my own code (sympy, integers, Fractions). Collar: the torsion equations have a unique solution, the card's omega. Gamma_u = 0 and Gamma_a = -(1/2) e^-u sigma_a sigma_3. The half-density flattening, the Lagrange identity and the exp(+-2 pi |k| e^u) branches hold, with one L^2 branch for k != 0. Registers: the presentations are main's. D_5 surjections number 20, 0, 20 on m004, m015, s447. For all 104 parabolic SL(2, F_25) surjections of each manifold the card's recipe gives d_0 = 8 on register 1, and d_0 = 0 on register 2 for m004 and s447. So U(8), of real dimension 64, collapses there and stays on m015. The cross-register Hom vanishes because C^0 is the zero space. O_27: 72 points, |G_3| = 216, |H_3| = 3, fixing Fix(C) pointwise. Over Q(omega), exactly, 7 I - W_6(B_j) is hermitian and has positive pivots, and its 3 x 3 Schur complement is positive definite for j = 0, 1, 2. W_tri is rational and non-zero, the same for three random coset sections and both generators of H_3, and W_tri(B_1) = W_tri(B_2). Model collar: kernels 8, 4, 0. Two remarks that change no result. The card asks r(p) = id on Fix(C) as well as r(p)(1,1,1) = p; these conflict at (4,4,4) and (7,7,7), but W_tri does not depend on the section. And since chi_2 is the conjugate of chi_1, \"no sqrt(-3) part\" and \"W_tri(B_1) = W_tri(B_2)\" are one statement, not two. Scope: the erasure is shown for this plaquette of this Schur complement at shift 7, not for every handed quantity. The control (omega_{1,0} with the wrong sign) has non-zero torsion and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0219_registers.py",
+    "sha256": "505584efe4282b4b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0219_registers.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0219_registers.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "494c1b0ed4c036a2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

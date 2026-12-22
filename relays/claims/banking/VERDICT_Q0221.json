@@ -1,0 +1,21 @@
+{
+  "card": "Q0221",
+  "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the frame-C part reproduces in full, but the last part (section 5 row 4) does not hold as written. Computed in my own code, with main's frame C written in beside it and L_2 from my own solver of Lame's equation. Holds: - L_2 is live and covariant: 2.566725634 at tau_A, with L_2(-1/tau) = L_2 + ln|tau| from a second solve. - C02 to C08 are invariant under T and S below 1e-10, and all eight joints shift the 7-vector by more than 1e-3. The smallest is C06, 0.00145. C03 moves it by 0.0949 and C07 by 0.1342 (one metric for both sectors, built from c^(1) unconjugated; a metric per sector gives 0.158). - s_2/s_0 > 3/100 at i, e^(i pi/3) and the Fricke apex; the lowest is 0.0357. - The smallest slopes from Im tau = 80 to 100 are (1/10, 1/2, 1/5, 11/20) within 1e-6; the overlap limits hold. - Four distinct generators lie on two eigenbases. Does not hold as written: (1) The -15 Gram pair. The card does not say how z_k enters the theta functions of a rank-2 lattice, nor how the 3 x 3 matrix is formed. In the ten readings I tried (theta_j(z) with z coupled through five vectors, directly or through the Gram matrix; H = M M^H), P_flip H(L_15) P_flip differs from H(L'_15) by 8 % or more. That is expected: P_flip fixes the trivial coset, and x^2 + xy + 4y^2 and 2x^2 + xy + 2y^2 have different theta functions. The zero determinant would follow from the flip for any H, so it rests on this. I could not test the sign flip or the ratio 4.40: which matrix the bridge multiplies, and on which side, is not stated. (2) The walk moments. For the bundles B_j induced from Stab(1,1,1), as on Q0219, tr W_6(B_0)^r - tr W_6(B_1)^r is 54, 2430, 91854 at r = 2, 4, 6. The card's 18, 162, 1458 are the moments of W_6/2 on functions with C = 1 less those of W_6 with C = omega. The ratios depend on the degree either way. What would make it hold: define the theta functions, the Gram matrix and the bridge, and show the flip or drop it; name the C-isotypic sectors and the factor 1/2 in the moments. Without section 5 row 4, the eight-joint sensitivity statement would hold as filed. The control (C03's section taken constant) is not invariant, and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0221_joints.py",
+    "sha256": "2d8186a6d5297bc7",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0221_joints.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0221_joints.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "3ecde76d1e218919"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

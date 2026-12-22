@@ -1,0 +1,21 @@
+{
+  "card": "Q0220",
+  "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "This is the refile of Q0147, which I returned because K_L and B(s) sat in a certificate and joint reduction was undefined. Both are now on the card, and I rebuilt every number from its definitions in my own code (mpmath at 50 digits, numpy for the integrals), using neither main's code nor the producer's. Uniformisation: Im tr(T_A T_B) has one sign change on the scan of [0.689, 0.692], at c* = 0.690675117568020739. Markoff's relation holds below 1e-30. T_A and T_B keep one hermitian form at the puncture, which gives L_2 = 2.3137988. The root with both traces real at Re tau = 1/400 has Re c within 2e-12 of c*. The area is 2 pi within 1e-10. K_L: real and S_2 symmetric below 1e-13; cond = 2.09235291; ||[K_L, J_3]||_F = 0.96837555. Mirror wall: with that structure imposed, B(0), B_even and both commutator determinants vanish below 1e-40, and B(+1) = -B(-1) = 0.00020383938. The identity B^2 = det^2/(4 disc disc) holds. Metric: the three s_3/s_1 values and 0.0390349 agree. The largest shift of a ratio from the flat metric is 30 % of the curved value (43 % of the flat one), above the card's 17 %. Frames: under 12 random GL(3, C)^5 frames of my own the ratios and B do not move above 1e-34. I did not run the card's 72 seeds; the invariance is algebraic. Toggles: R1 to R4 move the vector by 0.046, 0.0098, 0.0099 and 0.39, all above 1e-4. Scope: \"net unconditional joint reduction is 0\" is true under the card's own rule, max(0, eliminated - active), with four active toggles and at most two joints in question. It is that rule's accounting, not a proof that no argument reduces S01 or A08. The effect \"conditions\" fits that reading. The reach is this one tau. The control takes the spurious root c = 0.68861: the traces miss Markoff's relation, no invariant form exists, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0220_mirror.py",
+    "sha256": "4c767381bb50bb16",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0220_mirror.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0220_mirror.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "2b71602c0ec19a2d"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

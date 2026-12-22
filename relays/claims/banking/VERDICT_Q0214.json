@@ -1,0 +1,21 @@
+{
+  "card": "Q0214",
+  "card_commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the mathematics reproduces, but the effect line claims more than the card proves (K9). What holds, in my own code: the T and S covariance p(ia, c, b) = M_T p and p(c, b, a) = M_S p exactly, and c_vec's laws with the card's phases at six points within 1e-42; p.p = 9 a^2 b^2 c^2 modulo b^2 = a^2 + c^2; the formula for r in x, equal to 1 at x = 1/2 and exp(i pi/3); t = 256(1 - x)/x^2 and its three sheets; the orders +1/8 and -1/8 of component 0, its simple zero at (1 + i)/2, and the valence sum 3/8. The zero of f_0 there is forced, since an invariant quotient has even order at an order-2 point. The law 1 + floor(delta + 1/4) + floor(2 delta) holds, with the card's table, and so does the determinant. This settles B1974's two open items. What does not hold as filed: the effect is \"irreducible\" on P-847, I-37, A04, C04 and S01. (1) S01 is the flat bundle on the fibre. The card contains no statement about it. (2) C04 / P-847 is the global bit W- against W+. The card gives neither a class of principles nor a pair of countermodels for it; r(tau) only measures how far c is from real up to a phase, and relaxing P3 changes the triplet, not the bit. (3) For A04 (the direction DR) and I-37, the relaxed space does give other sections, but only once P3 is loosened by delta >= 1/2. The card does not state the class for which this makes A04 irreducible. (4) \"P3 is load-bearing\" needs its threshold. By the card's own law the dimension stays 1 for every delta < 1/2, so the uniqueness needs only q-exponents above -5/8, not the bound -1/8. What would make it hold: file the effect as \"supports\" or \"conditions\" on B1974's rows (I-37, and A04 if wanted), drop S01, C04 and P-847 or prove each irreducible with its class and countermodels, and state the threshold delta = 1/2. The proofs need no change.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0214_triplet.py",
+    "sha256": "1bd55cfbd2e4bd6d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0214_triplet.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0214_triplet.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "87990904ebd2a159"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

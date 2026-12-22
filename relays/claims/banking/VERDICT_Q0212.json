@@ -1,0 +1,21 @@
+{
+  "card": "Q0212",
+  "card_commit": "3d872e3ca3eb2e8b7eba363b7bf829aae76763a3",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "This is the refile of Q0164. I recomputed every countermodel with my own code on main's frame C at tau_0 = 23/100 + 137i/100, L_0 = 5/2, 40 digits, taking the constructions from the card and the pre-registration it names, and reading none of the producer's code. In the class means unchanged within 1e-20 under T, S, the mirror and the swap (all came out below 1e-38). GL(2, Z/N) only permutes the points of a uniform average. Separation is the largest difference of the 7-vectors. T0: inverting the points, a unitary scramble and scalar rescalings leave the frame unchanged. C02: levels 2, 3, 4, 6, 7 are each in the class, pairwise separated by at least 0.0287, with 0.16686 (N = 3) and 0.056902 (N = 7) from level 5. C03: D^2 R and E_4 R + 3 D^2 R are in the class, separated by 0.096202 and 0.53784; the constant (1, 2, 3) leaves it by 0.024716. C04: W+ is in the class with W-, separated by 0.06007 and 0.095633. C07: rho_gen has order 48 and commutant dimension 1. H = I + u u^H/|u|^2 for R and DR is covariant and in the class, with shifts 0.093586 and 0.039558; diag(1, 2, 5) leaves it by 0.051857. C08: k_2 = 2 and the decoupled average are in the class with the singular-value ratios unchanged, and overlap shifts 0.46466 and 0.39013. The logical step holds for each joint: two models that the class cannot tell apart give different outputs, so no principle resting only on that class fixes the joint. Irreducible is meant relative to the class the card states, and not against principles outside it. One slip, in the pre-registration and not on the card: its printed closed form (-th2^10, -th4^10, i th3^10)/(96 eta^3) is D_{3/2}(D_{-1/2} R), twice the D^2 R of its own Serre chain. It affects only the sum E_4 R + 3 D^2 R, which would separate by 0.52844 instead of 0.53784 and stays in the class. The conclusion does not change. The control (a constant metric in place of the covariant one) leaves the class and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0212_joints.py",
+    "sha256": "d9c7008d2eef9717",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0212_joints.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0212_joints.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "3d2f836aa3470431"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
