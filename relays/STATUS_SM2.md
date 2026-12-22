@@ -495,3 +495,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0214: RETURN, sealed. The mathematics reproduces; the effect line is larger than the evidence.
 - Q0215: ACCEPT, sealed. psl_3(F_3) and its lift by an explicit isomorphism at N = 3, 6, 9; words at depths 6, 12, 13.
 - Q0216: RETURN, sealed. The mathematics reproduces; the effect line is larger than the evidence.
+- Q0212: ACCEPT, sealed. Every countermodel for C02, C03, C04, C07, C08 lies in its class and separates as stated; a factor-2 slip in the pre-registration's printed D^2 R is noted.
