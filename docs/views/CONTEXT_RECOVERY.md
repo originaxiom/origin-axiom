@@ -13,8 +13,8 @@
 
 **Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
 
-1. **Close milestone 1.** Three results wait for their checks: Q0212, Q0220, Q0221 (Q0148 passed on 2026-12-22). The draft of the count (named below)
-   lacks its central content: the gauge group and one generation (B1951, B1952, B1955).
+1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. Q0220 and Q0221 came back the same day, their
+   numbers confirmed, for one sentence and one side section: two short refiles. The draft of the count (named below) lacks its central content: the gauge group and one generation (B1951, B1952, B1955).
 2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22). Level 5 now leaves two family
    matrices and one free weight: the zero point's matrix A for the up quarks (B2030); a mix of A and the 24 points' matrix F for the
    down quarks and the leptons (B2029). High in the cusp F becomes 4A, so up and down align, and share their ratios (B2031). Weight 1
@@ -109,6 +109,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)”
 - “S306u B2031: THE TWO FAMILY MATRICES BECOME ONE HIGH IN THE CUSP (P-866) (2026-12-22)”
 - “S306t B2030: THE UP SECTOR SEES ONLY THE ZERO POINT; P-871 NARROWED (P-866, P-871) (2026-12-22)”
 - “S306s B2029: ONE FAMILY MATRIX ON THE 24 POINTS, AND THE ZERO POINT THAT SEPARATES (P-863, P-866) (2026-12-22)”
@@ -116,7 +117,6 @@
 - “S306q MAIN RETURNS: NINETEEN DAYS OF SEATS' WORK READ AND REGISTERED; TWO NEW LANES; THE QUANTIZATION LINE CLOSED (P-885, P-887) (2026-12-22)”
 - “S306p A WARNING BEFORE THE REVIEW GATE REFUSES (P-885; main's M132) (2026-12-03)”
 - “S306p THREE SPLITS SETTLED (Q0133 REFUSED, Q0138 AND Q0164 RETURNED); M131 LANDED (P-885) (2026-12-03)”
-- “S306p REVIEW 97'S FOUR ITEMS FOR THE BUILDER (P-885, P-887; main's M131) (2026-12-03)”
 
 ## The latest campaign line
 

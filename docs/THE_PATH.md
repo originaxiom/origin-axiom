@@ -11,8 +11,8 @@ no step of `docs/THE_ROADMAP_2026-12-01.md`, which only the author changes; it s
 <!-- PATH:BEGIN -->
 **Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
 
-1. **Close milestone 1.** Three results wait for their checks: Q0212, Q0220, Q0221 (Q0148 passed on 2026-12-22). The draft of the count (named below)
-   lacks its central content: the gauge group and one generation (B1951, B1952, B1955).
+1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. Q0220 and Q0221 came back the same day, their
+   numbers confirmed, for one sentence and one side section: two short refiles. The draft of the count (named below) lacks its central content: the gauge group and one generation (B1951, B1952, B1955).
 2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22). Level 5 now leaves two family
    matrices and one free weight: the zero point's matrix A for the up quarks (B2030); a mix of A and the 24 points' matrix F for the
    down quarks and the leptons (B2029). High in the cusp F becomes 4A, so up and down align, and share their ratios (B2031). Weight 1

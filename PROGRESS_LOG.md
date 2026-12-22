@@ -22098,3 +22098,11 @@ structure found today they do.
   noticed after the numbers were seen, so it is a lead and not a reason.
 
 No size is fixed. 0 of 19.
+
+## 2026-12-22 — Two of the four results are in (S306v)
+
+**What happened.** Of the four results the first milestone waited on, two passed today. The other two came back with their numbers
+confirmed: one for a sentence that did not say how it measures, one for a side section that did not define its objects. Their
+author has been told exactly what to change.
+
+0 of 19.

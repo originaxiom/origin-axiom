@@ -1,5 +1,11 @@
 # Changelog
 
+## S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)
+
+- **queue/SETTLEMENTS.json:** Q0220 RETURNED. Its "> 17%" names no measure; every number agrees between the two banking seats.
+- **docs/seats/agy-exp.md:** M82, Q0220 with the measure named and Q0221's frame C part alone, before anything else.
+- **docs/THE_PATH.md:** step 1. Q0148 and Q0212 are VERIFIED.
+
 ## S306u B2031: THE TWO FAMILY MATRICES BECOME ONE HIGH IN THE CUSP (P-866) (2026-12-22)
 
 - **B2031 (PROVED for its checks; data-free):** F tends to 4A on two columns and in both readings. Up and the 3 align because they
