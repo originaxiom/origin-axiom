@@ -1,0 +1,22 @@
+against B1810's committed table at (i, (1/2, 1/2)): 208 rows, worst relative difference 3.0e-06
+line (0.1429, 0.2857) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.1429, 0.2857) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.3750, 0.3750) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.3750, 0.3750) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.4444, 0.3333) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.4444, 0.3333) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.4000, 0.1000) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.4000, 0.1000) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.2727, 0.4545) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.2727, 0.4545) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.0833, 0.0000) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.0833, 0.0000) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.4167, 0.2500) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.4167, 0.2500) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.2500, 0.1250) tau (0.13+2.2j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+line (0.2500, 0.1250) tau (0.31+3.1j): rows 208, rank 2 on 0, least largest |sin| 0.00, below 0.1: 208
+DECISIVE: my evaluator reproduces the frame's committed values (B1810's table, its 208 rows at tau = i on the line (1/2, 1/2)) to 1e-4 relative: True
+DECISIVE: the radius column of the_canonical_cusp.json (pinned) has its 13 points at Re tau = 1/4: True
+DECISIVE: of 8 lines x 2 tau x 208 branches, 3328 are rows (V defined, every ratio and modulus above 1e-300 at the five points): True
+DECISIVE: on every row two kept gradients in tau are not parallel (largest |sin| above 1e-3), so f(d) = 2 and the ten outputs obey 8 relations there: False (rank 2 on 0 of 3328)
+RESULT: the checks do not reproduce: ['rank 2']
