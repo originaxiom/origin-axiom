@@ -1,0 +1,7 @@
+exact merges on the C^5 factor: True; full-tuple merge residual < 1e-10: True
+T_1..T_5 match the card's values on all 64 states: True; distinct I-vectors 32, each one class of (b1, b2, b3, b4, b5 xor b6): True; R = I_5, det 1: True; Cayley drift below 1e-9: True
+U_merge conj(O(b)) U_merge^dag = O(b') with b_1 flipped and (b2, b3, b4, b5 xor b6) kept, on all 64: True; classes of the real invariants 16
+DECISIVE: O(...,0,1) = O(...,1,0) and U_merge O(...,0,0) U_merge^dag = O(...,1,1) hold exactly on the C^5 factor and on the 150-dimensional tuple: True
+DECISIVE: the five traces take the card's values on all 64 states, their binary readings separate exactly 32 classes, R = I_5 (F_2 rank 5), and 24 Cayley conjugations leave them fixed: True
+DECISIVE: U_merge o K flips b_1 and keeps (b_2, b_3, b_4, b_5 xor b_6), and the real invariants separate 16 classes: True
+RESULT: ACCEPT: every claim reproduces
