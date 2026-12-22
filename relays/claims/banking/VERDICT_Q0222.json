@@ -1,0 +1,22 @@
+{
+ "card": "Q0222",
+ "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned. The card's decisive margin values are not defined by its own definition, and two of its claims rest on that. This seat's own code (standard library and mpmath; no SnapPy) read main's frozen census (SHA-256 217e996c..., checked) and solved all 1199 stored triangulations. Reproduced: 41 manifolds pass the cusp-mirror screen (reduced tau with Re tau in {0, +-1/2} or |tau| = 1). Exactly the card's 20 are certified amphicheiral by an orientation-reversing combinatorial automorphism, all on even N (2, 4 and 14 at N = 2, 4, 6). 18 of the other 21 are certified chiral: their canonised triangulation is strictly convex and has no such automorphism. s118, s119 and s594 are left undecided by this route (concave faces that 2-3 moves do not clear; flat faces), so the list's completeness is reproduced only to that extent. The Vogt-Fricke trace conjugacies were not recomputed. By Weeks' tilt sums (frame-free), the stored triangulations of the other 18 are strictly convex and each has an orientation-reversing automorphism. s725 and s726 each have exactly two concave faces; s725's stored triangulation has no such automorphism and s726's has one. s725 and s726 canonise by four 2-3 moves to a strictly convex 10-tetrahedron triangulation with 4 orientation-reversing automorphisms; the card speaks of 12 cells. The 158 3-generator presentations: the Smith form matches the census homology on all 158; s789 has b_1 = 2; the Fox Alexander polynomial is monic on 112 and not monic on 45. Not reproducible as written: (1) The margin det([v1 - v0, ..., v4 - v0]) / (||v1 - v0|| ... ||v4 - v0||) divides by Euclidean norms of R^{3,1} vectors, which are not Lorentz invariant, and it depends on which face vertex is v0. On s725's face its magnitude ranges from 3.9e-5 to 8.9e-2 (round(1e8 x) 3895 to 8873905) over four Moebius frames and six orders. Only its sign is fixed (concave in every frame, agreeing with the tilt sums). The card names no frame (a dual spanning tree, not given), so [-26328588, -22036223] and [-22036223, -22036223] cannot be recomputed. (2) The s725/s726 asymmetry is therefore not a property of the manifolds: the frame-free tilt sums are equal on all four concave faces (round(1e8 x) = 6880802 on each). In this seat's first frame it is s725's two faces that agree and s726's that differ, the reverse of the card's pattern. (3) The criterion of Brown's upward and downward collapse (\"an invertible 2x2 upper-triangular specialization system over F_3\") is not stated closely enough to implement; it was not recomputed, and only the necessary monic condition is confirmed on the 112. Control: planting an orientation-reversing automorphism on s725's stored triangulation fails the comparison and exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0222_own.py",
+  "sha256": "912f6a5994f135f2",
+  "run_as": "python3 relays/claims/banking/q0222_own.py",
+  "control": "python3 relays/claims/banking/q0222_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "66cbd3260ae91559"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
