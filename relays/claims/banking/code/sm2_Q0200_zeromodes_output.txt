@@ -1,0 +1,6 @@
+modes: 99 frequencies over 4 shifts; A_k^2 = lambda^2, (d_t + A) u_k = 0, norm 1 True; distinct frequencies orthogonal True; traces in E_>0 True
+norm identity ||(d_t + A) u||^2 = ||u'||^2 + ||A u||^2 - <u(0), A u(0)> True (J unitary True); non-closure: sum 1/j^2 = pi^2/6, lambda_j^2/j^2 -> 4 pi^2 True; reversed sign grows True; zero channel ||H u||^2/||u||^2 = 34/(7*R**2)
+DECISIVE: every displayed u_k is a normalized, mutually orthogonal solution of H u = 0 with positive spectral trace and no W_0 component, at 4 shifts: True
+DECISIVE: the norm identity holds, the graph-norm partial sums of u_(j,0)/j converge while their radial derivative norms diverge, and the reversed trace sign excludes them: True
+DECISIVE: on a zero tangential channel slow bumps have ||H u||^2/||u||^2 = C/R^2 -> 0: True
+RESULT: ACCEPT: every claim reproduces
