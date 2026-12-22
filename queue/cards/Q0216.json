@@ -5,7 +5,7 @@
  "commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
  "card_path": "relays/claims/CLAIM_2026-12-08_q0008_so16_kinetic_freedom_and_p2_p6_p10_global_separation.md",
  "title": "Q0008 SL(2, F_25) invariant symmetric-form freedom (15 geometric, 7 joined) and peripheral-equal vs globally separated P_2, P_6, P_10 principal-series sectors on m004 (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-22T23:38:32Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "settled by the author's rule (main wrote no VERIFIED after a recomputation): 6 hours after the split of 2026-12-22T17:37:14Z, queue/SETTLEMENTS.json names no settlement; V2's RETURN: RETURN: the mathematics reproduces, but the effect line claims more than the card proves (K9). What holds, in my own code: the Weil representation built as 25 x 25 matrices mod 1201 has the card's character on all 15600 elements. W_13 is real, and Lambda^2 W_13 = P_2 + P_6 + P_10, each real, irreducible and distinct. Averaging over the group on the 120-dimensional Lambda^2(R^13 + R^3) gives commutants 21 and 7 and invariant symmetric forms 15 (geometric) and 7 (joined). Riley's a, b satisfy the relation and generate all of SL(2, F_25), and the longitude reduces to -U(3d). The three sectors have the same spectrum 1 + reg on the peripheral unipotents, are exchanged by Frobenius as 2 <-> 10, and have covers 312, 104, 312 with 24, 8, 24 cusps. chi_2 + chi_10 - 2 chi_6 takes -6, 0, 6 on 1300, 13000, 1300 elements. It depends on the trace alone, so a finite search over Z[omega] traces is complete, and ab, with 4 cosh L = 7 + sqrt 21, is the shortest hyperbolic element where it is nonzero. What does not hold as filed: the effect is \"irreducible\" on P-887 and S01. (1) S01 on the scoreboard is \"a flat bundle on the fibre (no curvature, flux or continuous moduli from the geometry)\", an ansatz. The card counts invariant quadratic forms on two bundles that are flat by hypothesis. It gives no class of principles and no pair of models, one flat and one not, that the class fails to tell apart. So it says nothing on whether flatness can be removed. (2) P-887 is the register row of the locked roadmap, not a joint with a value that could be irreducible. What the card does prove is that holonomy invariance alone leaves the kinetic form with 15 or 7 real parameters. That is a statement about an additional freedom, before any larger invariance (for example the Killing form of e_8) is imposed. What would mak"
   }
  ],
  "claim_sha256": "3d05f9f158c0d0dd9d4a6bbae83589b5acb7eef0984f86a284a271a0ffc16bac"
