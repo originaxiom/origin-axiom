@@ -1,0 +1,6 @@
+tail: e^(-2t)|u'|^2 = |v'|^2 + |v|^2 + (|v|^2)' True; form >= norm on zero-trace profiles at w = 0, 1/2, 3 and threshold 1 True
+so(3) fixed spaces (identity, rotation, joined): (3, 1, 1) False; nullity of injective pullbacks <= original (equality reachable) True; bump pairing 96*pi/35 > 0 True
+DECISIVE: v = e^(-t) u turns the weighted tail form into int (|v'|^2 + |v|^2 + w^2 e^(2t)|v|^2), which bounds the norm (threshold 1): True
+DECISIVE: on so(3) the identity fixes 3, a rotation fixes its axis, and adding an axis-reversing element fixes 0, so the counts are 3 and 0 given Q0008's holonomies: False
+DECISIVE: an injective pullback of a positive semidefinite form has nullity at most the original's, so nullities 12 and 8 exceed 3 and 0 by 9 and 8, and the bump source is not perpendicular to the parallel scalars: True
+RESULT: the checks do not reproduce: ['fixed spaces']
