@@ -2,8 +2,10 @@
 
 This directory archives eight self-contained, pure-mathematical listening campaigns (`QHC-1` through `QHC-8`) executed under Two-Room Isolation (Guardrails 1–11 & Upgraded `v2.0` Charter Rules U1–U5), completely quarantined from `m004` / Standard Model scaffolding and containing **no** banking `CLAIM_*.md` cards.
 
-## Living Evidence-Gate Ledger
-- [`foundational_evidence_gate_ledger.md`](foundational_evidence_gate_ledger.md) — Cross-campaign anti-amnesia ledger (`F1`–`F7`: Proved / Refuted / Imported / Evidence Gate) and Upgraded `v2.0` Charter (`U1`–`U5`).
+## Living Evidence-Gate Ledger & `M47` Errata
+- [`foundational_evidence_gate_ledger.md`](foundational_evidence_gate_ledger.md) — Cross-campaign anti-amnesia ledger (`F1`–`F7`: Proved / Refuted / Imported / Evidence Gate / **How the Next Check Could Fail** [`M47` 5th column]) and Upgraded `v2.1` Charter (`U1`–`U8`).
+- [`M47_ERRATA_AND_N5_COUNTEREXAMPLES.md`](M47_ERRATA_AND_N5_COUNTEREXAMPLES.md) + [`verify_n5_mirror_ybe_counterexamples.py`](verify_n5_mirror_ybe_counterexamples.py) — Honest point-by-point concessions and corrections to `main`'s five `M47` critiques (including both involutive and non-involutive `n = 5` mirror-symmetric non-abelian `S_3` YBE counterexamples).
+- Companion sealed campaign archived beside this folder: [`../agy_2026-12_big_shot_gear2_v3/`](../agy_2026-12_big_shot_gear2_v3/) (`Big Shot at Physics` Two-Front Gear-2 v3, Round-3 internal cold-referee `PASS 0 DEFECTS`, `SHA256SUMS.txt 9/9 OK`, `0 of 19`, `B940 O3` compliant, no claim cards). All `PASS` verdicts on this branch are internal seat-referee audits only.
 
 ## Campaign Index
 
