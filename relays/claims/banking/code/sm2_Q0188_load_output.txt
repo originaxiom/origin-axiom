@@ -1,0 +1,6 @@
+zero-trace solutions (w != beta, w = beta, w = 0): True; -u'(0) = w phi - C/(w + beta) and the pairing C/(w + beta): True; end energies C^2/(4 beta (w + beta)^2): True
+seam models: 1^T S = 0, 1^T J_eff = 1^T J_core, (S + wI) phi = J_eff + p: True; minimised energy = the three positive terms: True; w = 0 constraint and pseudo-inverse: True
+sheet: least |p| + |q| with nonzero overlap {'1/2': '2', '-1/2': '1'}, (1/4, -1/4) overlap 0; transfer factors at w = pi [1/(3*pi), 1/(5*pi)]; energy quartic in the amplitudes: True
+DECISIVE: the end's zero-trace solutions, the flux -u'(0) = w phi - C/(w + beta), the pairing C/(w + beta) and the energy C^2/(4 beta (w + beta)^2) hold, and on exact seam models (S + wI) phi = J_eff + p with the three-term positive energy and the w = 0 constraint: True
+DECISIVE: the first nonzero sheet pairs have |p| + |q| = 1 and 2, so beta = 2 pi and 4 pi with transfer factors 1/(3 pi) and 1/(5 pi) at w = pi, and the energy is quartic in the amplitudes: True
+RESULT: ACCEPT: every claim reproduces
