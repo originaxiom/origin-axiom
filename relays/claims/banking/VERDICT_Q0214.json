@@ -1,0 +1,22 @@
+{
+ "card": "Q0214",
+ "card_commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat recomputed every item with its own code (sympy, mpmath at 40 digits, thetas from their series in tau with theta_2's branch transported as the card defines it). Covariance holds exactly: p(i a, c, b) = M_T p and p(c, b, a) = M_S p modulo b^2 - a^2 - c^2, which with eta(tau + 1)^3 = exp(pi i/4) eta^3 and eta(-1/tau)^3 = (-i tau)^{3/2} eta^3 gives the card's c_vec(tau + 1) = exp(-pi i/4) M_T c_vec and c_vec(-1/tau) = (-i tau)^{3/2} M_S c_vec; numerically at six tau to below 1e-30. M_T^2 = diag(-1, 1, 1), the T-eigenvalues are exp(pi i/4), exp(-pi i/4), -exp(-pi i/4), and T and S T^2 S fix component 0. p . p - 9 a^2 b^2 c^2 reduces to 0 modulo the Jacobi relation; the closed r(tau) in x = lambda matches the direct value at six tau below 1e-30 and equals 1 at x = 1/2 and exp(pi i/3). (eta(tau)/eta(2 tau))^24 = 256 (1 - x)/x^2 at six tau below 1e-30; t is invariant under x -> x/(x - 1) and S T^2 S (the latter is the identity on x); the sheets are 256 x/(x - 1)^2 and 256 x (x - 1). Own q-orders: c_0 ~ q^{1/8}, t ~ q^{-1} at infinity; at cusp 0 the slashed c_0 ~ q^{-1/8} and t ~ 4096 q^{1/2} (using lambda(-1/tau) = 1 - lambda(tau)); c_0 has a simple zero at (1 + i)/2, and the valence count 1/8 - 2/8 + 1/2 = 3/8 is weight 3/2 times index 3 over 12. The card's two inequalities, 1/8 - k >= -1/8 - delta and -1/8 + k/2 >= -1/8 - delta, count 1, 1, 2, 3, 4, 5, 7, 10 at its eight deltas, equal to 1 + floor(delta + 1/4) + floor(2 delta). The Vandermonde determinant factors exactly as the card's and is nonzero at a generic x. Read, not computed: that f_0/c_0 is a Laurent polynomial in t (f_0 vanishing at the elliptic point by parity). Disclosed: the card writes q_2 = exp(2 pi i tau) in its eta definition and writes t ~ 2^12 q_2 at cusp 0, where the exponent it uses is in q^{1/2}; its inequalities fix the condition, so no reading was needed.",
+ "script": {
+  "path": "relays/claims/banking/q0214_own.py",
+  "sha256": "72a4ecd39b6850e4",
+  "run_as": "python3 relays/claims/banking/q0214_own.py",
+  "control": "python3 relays/claims/banking/q0214_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "696060210ae118a8"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0213",
+ "card_commit": "a51e66507bdcacf37cddf1ad03f5f6c2ec26dcb4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Every decisive statement reproduces under this seat's own exact code (standard library, integers and Fractions), and the one reading the card leaves open does not matter. The mixed {L, R} words of trace <= 128 found by a trace-pruned word tree (45212) are exactly the positive SL(2, Z) matrices with a d - 1 = b c > 0 decomposed by Euclid (45212, none undecomposable), so the card's 45,212 counts the mixed positive matrices; the primitive mixed necklaces number 163, 550 and 1883 at T = 32, 64, 128. With ext(w) the distinct primitive mixed necklaces one letter inserted or deleted, C_6 = {LLLLR, LLRR, LRRRR} with |ext| = 4, 6, 4 and P_stay = 1/3, 1/4, 1/3, so the trace partition is not strongly lumpable; ext is symmetric. The tree w_s, m_s to depth 5 has 94 distinct primitive vertices and 93 edges, each an ext edge, and the unit flow's energy has partial sums 3(1 - 2^-(K+1)), limit 3. On all 125 trace cliques with m >= 2 up to t = 128 the occupation d/b solves u(I - Q) = e/b exactly, and the spectrum of Q, counted exactly by inertia (Q - cI is similar to H - cI and congruent to J - I - cD, read through the Schur complements of the bordered matrix), has its Perron root in [1 - phi_t, 1) and m - 1 eigenvalues in [-1/(m - 1), 0); at the 7 cliques whose degrees are all equal the root equals 1 - phi_t, so the card's closed bracket is needed and holds. Reversal and L <-> R are trace-preserving automorphisms of the weave on all 1883 necklaces; their orbits number 80, 245, 755 at T = 32, 64, 128, and the coarsest strongly lumpable partition refining the trace partition equals the orbit partition at each T, on the full graph and on the extension-only graph, both with the exits beyond T kept as blocks of their own trace (this seat's reading of the card's words) and with the exits dropped; the counts and the partitions are the same under both cuts. Not computed: the card's separate one-step and two-step trace readout stabilisation, which the decisive statements do not need. The control, reversal alone as the symmetry group, loses the orbit match and exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0213_own.py",
+  "sha256": "de69b35452c791c4",
+  "run_as": "python3 relays/claims/banking/q0213_own.py",
+  "control": "python3 relays/claims/banking/q0213_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "04c5a1fbbbb534b3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
