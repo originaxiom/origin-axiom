@@ -22114,3 +22114,13 @@ the knot, one postulate and four yes-or-no choices give the Standard Model's gau
 charges. Three families need two more assumptions. The masses are not derived.
 
 It waits for a cold reader who is asked to find a hidden assumption. 0 of 19.
+
+## 2026-12-22 — The free number gets a rule, and it is not the one hoped for (S306x)
+
+**What happened.** The number that says how much the left-out point counts was looked at again, this time from a rule written down first.
+- If the coupling is one operator acting on the matter states, and an empty and a full state are treated alike, the number is minus
+  three halves. The value that had looked special earlier the same day belongs to another reading and is withdrawn.
+- With it the leptons' and the down quarks' masses differ by generation, which no earlier version could give.
+- One expectation written before the test turned out wrong and is recorded so.
+
+The rule is a statement, not a result, and a hostile reader is asked to attack it. No size is fixed. 0 of 19.

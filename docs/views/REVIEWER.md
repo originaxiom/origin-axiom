@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1728** |
-| words of findings prose | **1,595,865** |
+| research arcs with findings | **1729** |
+| words of findings prose | **1,596,866** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1728** (100.0 %) |
+| arcs carrying an authored verdict | **1729** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1221 |
+| PROVED | 1222 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2031`** (756 words, 0 locks)  
-“HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two columns and in both readings; so up (A) and the 3 (kappa A + F/6) align at every weight tried because they become proportional, and share their mass ratios there; at finite height the angles are small (0.007 to 0.038 at height 1.7); at weight 1, and at no other, the 2 (kappa A - F/4) loses its leading part and the operator's limit is a projector on one state of the 3, so weight 1 is distinguished in the cusp, a lead found after the numbers were seen and not a reason for it; no size is fixed. 0 of 19.”  
-`B2031_high_in_the_cusp_the_two_matrices_become_one_so_up_and_down_align_and_at_weight_one_the_doublet_block_cancels/FINDINGS.md`
+**PROVED — `B2032`** (937 words, 0 locks)  
+“WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators, and c - 4 on the five-bar as a four-fold filled state of the Fock space with ordering constant c; c = 5/2, giving -3/2, is the only ordering the exchange of empty and full keeps and the only one that puts all 25 operators in so(10) with one norm; so B2031's lead, weight 1, does not hold for the record's own dictionary; at -3/2 the block on the 2 is 3 times the block on the 3 for the heaviest generation in the cusp, while the light generations' factors differ and still move at height 20 (an expectation of main's that they would be 3 as well FAILED); the rule is stated, not derived, and nothing fixes tau. 0 of 19.”  
+`B2032_what_could_fix_the_zero_points_weight_on_the_space_it_is_one_on_the_fock_space_matter_it_is_minus_three_halves/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

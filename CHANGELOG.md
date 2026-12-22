@@ -1,5 +1,13 @@
 # Changelog
 
+## S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)
+
+- **B2032 (PROVED for its checks; data-free):** the weight is set by what the coupling acts on: 1 on W, 0 on traceless operators, c - 4 on
+  the five-bar in the Fock space, and -3/2 with empty and full alike. At -3/2 the 2 is 3 times the 3 for the heaviest generation in the
+  cusp. Main's expectation that the light generations share the 3 failed. The rule is stated, not derived.
+- **B2031:** a dated note; its lead, weight 1, does not hold for the record's dictionary.
+- **docs/THE_PATH.md, P-866, the count's draft, docs/seats/chat1.md (M123):** updated.
+
 ## S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)
 
 - **relays/THE_COUNT_2026-11-30_DRAFT.md:** a section, "The structure": the gauge group with its global form and one generation with

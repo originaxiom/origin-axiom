@@ -59,7 +59,7 @@ cold read with the rest.]
 | a doublet with the Higgs's hypercharge sits in the space itself | that the Higgs is a boson valued there | one bit | B1951, B1952 | the web seat and main |
 | the five-dimensional module and its parity come from the knot's own dihedral cover, which exists only at 5, its determinant | the root (S03) | nothing further; no flux is needed | B1955 | the web seat and main |
 | the families' structure lives at levels that are powers of 2, coprime to 5, so it does not collide with colour | that the generations are placed on it (I-31); that its count is the number of generations (I-34) | two identifications | B1952, B1606 | the web seat and main; the SM seat |
-| gauge invariance leaves the couplings on the 24 points one family matrix for the two blocks, in the ratio -2 to 3; the zero point's coupling separates them; the up sector sees the zero point alone | the lines above, and frame C's construction | one free complex weight, and frame C's other joints | B2029, B2030, B2031 | main alone; the web seat is asked (M120, M121) |
+| gauge invariance leaves the couplings on the 24 points one family matrix for the two blocks, in the ratio -2 to 3; the zero point's coupling separates them; the up sector sees the zero point alone | the lines above, and frame C's construction | one stated rule for the zero point's weight (-3/2, B2032; a free complex number without it), and frame C's other joints | B2029 to B2032 | main alone; the web seat is asked (M120, M121) |
 
 **In one line:** the Standard Model's gauge group with its global form, and one generation with its hypercharges, follow from the
 root and the level given **one postulate and four counted bits**; three generations need two identifications more.

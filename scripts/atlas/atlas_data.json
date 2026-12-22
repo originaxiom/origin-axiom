@@ -19278,6 +19278,18 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2032": {
+   "slug": "what could fix the zero points weight on the space it is one on the fock space matter it is minus three halves",
+   "motifs": [
+    "coupling",
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 8,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B203": {
    "slug": "silver components classified",
    "motifs": [

@@ -54,3 +54,9 @@ the mixing survive high in the cusp? **0 of 19.**
    identity included, as a group average is.
 2. The part of F that dies away, in closed form: it carries every difference between up and down.
 3. Independent computation, with M120 and M121.
+
+## Dated note — 2026-12-22, later (B2032)
+
+The lead of this page, weight 1, does not hold for the record's own dictionary. Read as an operator on matter in the Fock space, with empty and
+full treated alike, the zero point's weight on the d and L states is -3/2. Weight 1 belongs to the operator on W itself. The limits proved
+here stand.

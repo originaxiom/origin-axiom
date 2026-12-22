@@ -1,0 +1,29 @@
+{
+ "id": "B2032",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2029",
+  "B2031",
+  "B1951",
+  "B1952",
+  "B1953"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "chat1"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2029's operator on families times W, read as a one-body operator on the Fock space of W with an ordering constant c, under B1951's dictionary",
+  "object": "the zero point's weight by what the operator acts on, and what the weight -3/2 does to the two blocks",
+  "reach": "class",
+  "hypotheses": "the rule that the coupling is the transform over the whole group of 25 points, stated and not derived; the Fock-space part exact; the blocks numerical at Re tau = 0.13 and 0.31 to height 8 and at 0.13 to height 20; no limit for the light generations; computed once by main"
+ },
+ "claim_one_line": "WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators, and c - 4 on the five-bar as a four-fold filled state of the Fock space with ordering constant c; c = 5/2, giving -3/2, is the only ordering the exchange of empty and full keeps and the only one that puts all 25 operators in so(10) with one norm; so B2031's lead, weight 1, does not hold for the record's own dictionary; at -3/2 the block on the 2 is 3 times the block on the 3 for the heaviest generation in the cusp, while the light generations' factors differ and still move at height 20 (an expectation of main's that they would be 3 as well FAILED); the rule is stated, not derived, and nothing fixes tau. 0 of 19.",
+ "weave_or_thread": "the weave (all 25 points of the level-5 grid; tau, the Higgs reading, the end and the rule remain)"
+}

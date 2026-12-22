@@ -1,0 +1,29 @@
+weight at c = 0 -4.0
+error at c = 0 3.510833468576701e-16
+weight at c = 2.5 -1.5
+error at c = 2.5 2.220446049250313e-16
+weight at c = 5 1.0
+error at c = 5 2.220446049250313e-16
+weight at c = 1 -3.0
+error at c = 1 2.9893669801409083e-16
+swap error, traceless T 4.440892098500626e-16
+swap error of the identity by c {'0': 5.0, '1': 2.9999999999999996, '2': 1.0, '2.5': 0.0, '3': 1.0, '4': 2.9999999999999996, '5': 5.0}
+norms of the 25 at c = 5/2, over 8 tr(D+ D) [np.float64(0.9999999999999997), np.float64(1.0)]
+norm of the identity at c = 0, over the same 6.0
+distance from so(10): the 25 at c = 5/2, the identity at c = 0 and 5 [2.2223804348565764e-15, 0.9128709291752769, 0.9128709291752769]
+Re 0.13 S  y = 1.7 | the 2 over the 3: 2.41137 | s2/s3: up 9.683e-02, the 3 1.101e-01, the 2 8.965e-02; the 2's over the 3's 0.815 | heavy states against up: 0.9991 0.9996
+Re 0.13 S  y = 3.0 | the 2 over the 3: 2.84993 | s2/s3: up 1.774e-03, the 3 2.528e-03, the 2 1.521e-03; the 2's over the 3's 0.601 | heavy states against up: 0.9999 1.0000
+Re 0.13 S  y = 5.0 | the 2 over the 3: 2.98687 | s2/s3: up 3.857e-06, the 3 7.021e-06, the 2 2.955e-06; the 2's over the 3's 0.421 | heavy states against up: 1.0000 1.0000
+Re 0.13 S  y = 8.0 | the 2 over the 3: 2.99969 | s2/s3: up 3.758e-10, the 3 8.402e-10, the 2 2.517e-10; the 2's over the 3's 0.300 | heavy states against up: 1.0000 1.0000
+Re 0.13 St y = 1.7 | the 2 over the 3: 2.23493 | s2/s3: up 2.333e-01, the 3 2.215e-01, the 2 2.418e-01; the 2's over the 3's 1.092 | heavy states against up: 0.9985 0.9993
+Re 0.13 St y = 3.0 | the 2 over the 3: 2.83277 | s2/s3: up 5.746e-03, the 3 5.715e-03, the 2 5.760e-03; the 2's over the 3's 1.008 | heavy states against up: 0.9996 0.9999
+Re 0.13 St y = 5.0 | the 2 over the 3: 2.98681 | s2/s3: up 1.085e-05, the 3 1.723e-05, the 2 1.085e-05; the 2's over the 3's 0.630 | heavy states against up: 1.0000 1.0000
+Re 0.13 St y = 8.0 | the 2 over the 3: 2.99969 | s2/s3: up 8.756e-10, the 3 2.485e-09, the 2 8.756e-10; the 2's over the 3's 0.352 | heavy states against up: 1.0000 1.0000
+Re 0.31 S  y = 1.7 | the 2 over the 3: 2.41156 | s2/s3: up 9.559e-02, the 3 1.078e-01, the 2 8.901e-02; the 2's over the 3's 0.825 | heavy states against up: 0.9991 0.9996
+Re 0.31 S  y = 3.0 | the 2 over the 3: 2.84993 | s2/s3: up 1.752e-03, the 3 2.484e-03, the 2 1.510e-03; the 2's over the 3's 0.608 | heavy states against up: 0.9999 1.0000
+Re 0.31 S  y = 5.0 | the 2 over the 3: 2.98687 | s2/s3: up 3.813e-06, the 3 6.933e-06, the 2 2.933e-06; the 2's over the 3's 0.423 | heavy states against up: 1.0000 1.0000
+Re 0.31 S  y = 8.0 | the 2 over the 3: 2.99969 | s2/s3: up 3.722e-10, the 3 8.330e-10, the 2 2.499e-10; the 2's over the 3's 0.300 | heavy states against up: 1.0000 1.0000
+Re 0.31 St y = 1.7 | the 2 over the 3: 2.23352 | s2/s3: up 2.327e-01, the 3 2.205e-01, the 2 2.412e-01; the 2's over the 3's 1.094 | heavy states against up: 0.9985 0.9992
+Re 0.31 St y = 3.0 | the 2 over the 3: 2.83277 | s2/s3: up 5.746e-03, the 3 5.715e-03, the 2 5.760e-03; the 2's over the 3's 1.008 | heavy states against up: 0.9996 0.9999
+Re 0.31 St y = 5.0 | the 2 over the 3: 2.98681 | s2/s3: up 1.085e-05, the 3 1.688e-05, the 2 1.085e-05; the 2's over the 3's 0.643 | heavy states against up: 1.0000 1.0000
+Re 0.31 St y = 8.0 | the 2 over the 3: 2.99969 | s2/s3: up 8.756e-10, the 3 2.457e-09, the 2 8.756e-10; the 2's over the 3's 0.356 | heavy states against up: 1.0000 1.0000

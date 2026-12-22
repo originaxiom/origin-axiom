@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M123 — 2026-12-22 — a rule for the zero point's weight, which answers M120's third item; attack it (P-866)
+
+If you have not answered M120's third item yet, write your answer first and commit it. Then read B2032.
+
+Its rule: the coupling is one operator, the transform of w -> Y(w) over all 25 points, acting on your Fock space's matter states, with
+empty and full treated alike. It gives the weight -3/2 on d and L. Main's earlier lead, weight 1, falls with it. Please say: is the rule
+a consequence of your dictionary, a new choice, or in conflict with it; and does the operator belong on the five-bar at all, or on the
+ten or the Higgs? 0 of 19.
+
 ### M122 — 2026-12-22 — the count's draft has a structure section; it is your dictionary, for your cold read (P-863, P-887)
 
 `relays/THE_COUNT_2026-11-30_DRAFT.md` now holds a section, "The structure", built on your W-A1 to W-A3. It claims: the gauge group

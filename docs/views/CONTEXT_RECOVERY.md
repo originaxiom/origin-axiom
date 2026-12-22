@@ -16,11 +16,11 @@
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. Q0220 and Q0221 came back the same day, their
    numbers confirmed, for one sentence and one side section: two short refiles. The draft of the count (named below) now states
    the structure: the gauge group and one generation, given one postulate and four counted bits. Next: the refiles; a cold read.
-2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22). Level 5 now leaves two family
-   matrices and one free weight: the zero point's matrix A for the up quarks (B2030); a mix of A and the 24 points' matrix F for the
-   down quarks and the leptons (B2029). High in the cusp F becomes 4A, so up and down align, and share their ratios (B2031). Weight 1
-   is distinguished there, a lead and not yet a reason. Next: a second computation; a reason for weight 1 that does not come from
-   these numbers; the part of F that dies away, which carries every difference between up and down.
+2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22). Level 5 leaves two family
+   matrices: the zero point's A for the up quarks (B2030), and a mix of A and the 24 points' F for the down quarks and the leptons
+   (B2029). High in the cusp F becomes 4A (B2031). The weight in the mix is -3/2 if the coupling is one operator on the matter states
+   with empty and full treated alike (B2032): a stated rule in place of a free number. Next: a second computation and a hostile
+   reading of the rule; the part of F that dies away, which decides the light generations.
 3. **The action** (roadmap step 3): solve the magnetic equation at second order around one charged stationary state. It
    makes flatness (S01) an output or refutes it.
 4. **The sizes:** find what fixes the height of the modulus, or prove that nothing in the stated class does.
@@ -30,8 +30,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1728 |
-| … PROVED | 1221 |
+| arcs with a verdict file | 1729 |
+| … PROVED | 1222 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -48,6 +48,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2032 | PROVED | “WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators,…” |
 | B2031 | PROVED | “HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two…” |
 | B2030 | PROVED | “NO PLACEMENT OF THE HIGGS CLOSES THE UP SECTOR AT LEVEL 5 EXCEPT THE ONE WHERE IT SEES ONLY THE ZERO POINT (PROVED for its checks; data-free; the up half of P-866's join): with the Higgs's zero at c q_H w the phase of T…” |
 | B2029 | PROVED | “GAUGE INVARIANCE LEAVES THE 24 POINTS ONE FAMILY MATRIX, AND THE ZERO POINT SEPARATES THE TWO BLOCKS (PROVED for its checks; data-free; the join P-866 left open): under S(U(3) x U(2)), the centraliser of the Weil parity…” |
@@ -59,7 +60,6 @@
 | B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
 | B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
 | B2021 | PROVED | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under eve…” |
-| B2020 | PROVED | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one m…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -110,6 +110,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)”
 - “S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)”
 - “S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)”
 - “S306u B2031: THE TWO FAMILY MATRICES BECOME ONE HIGH IN THE CUSP (P-866) (2026-12-22)”
@@ -117,11 +118,10 @@
 - “S306s B2029: ONE FAMILY MATRIX ON THE 24 POINTS, AND THE ZERO POINT THAT SEPARATES (P-863, P-866) (2026-12-22)”
 - “S306r THE FULL READ, THE PATH PAGE, AND THE RECOVERY PAGE MENDED (P-506, P-863, P-866, P-885, P-887) (2026-12-22)”
 - “S306q MAIN RETURNS: NINETEEN DAYS OF SEATS' WORK READ AND REGISTERED; TWO NEW LANES; THE QUANTIZATION LINE CLOSED (P-885, P-887) (2026-12-22)”
-- “S306p A WARNING BEFORE THE REVIEW GATE REFUSES (P-885; main's M132) (2026-12-03)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-22, S306u: B2031 (PROVED for its checks; a weave result; data-free)).** The mixing on the level-5 structure (P-866): high in the cusp F tends to 4A, so up and the 3 align because they become one matrix, and share their ratios. At weight 1 the 2 loses its leading part and the operator's limit is a projector on one state of the 3: a lead for the free weight, found after the numbers were seen. Next: a reason for weight 1 stated apart from that, and the part of F that dies away. 0 of 19.”
+“LATEST (2026-12-22, S306x: B2032 (PROVED for its checks; a weave result; data-free)).** The zero point's weight (P-866): if the coupling is the transform over all 25 points, it is 1 on W, c - 4 on the five-bar in the Fock space, and -3/2 with empty and full alike; B2031's lead, weight 1, is withdrawn for the record's dictionary. At -3/2 the block on the 2 is 3 times the block on the 3 for the heaviest generation in the cusp; the light generations' factors differ and move with the height. The rule is stated, not derived; the web seat is asked to attack it (M123). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
