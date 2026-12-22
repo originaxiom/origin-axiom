@@ -1,0 +1,218 @@
+{
+  "format": "plate-data/1",
+  "note": "For p = 3 mod 4, exact tr(W_ch^2) >= 3p - 24 exceeds the semi-definiteness ceiling 9 sqrt(3p) for all p >= 43 (odd half) and 18 sqrt(p) for all p >= 53 (even half), closing the semi-definiteness theorem for all primes to infinity.",
+  "series": [
+    {
+      "name": "exact tr(W_ch^2) on odd Weil half rho_p^-",
+      "points": [
+        [
+          3,
+          27
+        ],
+        [
+          7,
+          33
+        ],
+        [
+          11,
+          45
+        ],
+        [
+          19,
+          57
+        ],
+        [
+          23,
+          93
+        ],
+        [
+          31,
+          93
+        ],
+        [
+          43,
+          141
+        ],
+        [
+          47,
+          165
+        ],
+        [
+          59,
+          189
+        ]
+      ]
+    },
+    {
+      "name": "exact tr(W_ch^2) on even Weil half rho_p^+",
+      "points": [
+        [
+          3,
+          15
+        ],
+        [
+          7,
+          33
+        ],
+        [
+          11,
+          45
+        ],
+        [
+          19,
+          81
+        ],
+        [
+          23,
+          69
+        ],
+        [
+          31,
+          117
+        ],
+        [
+          43,
+          141
+        ],
+        [
+          47,
+          141
+        ],
+        [
+          59,
+          189
+        ]
+      ]
+    },
+    {
+      "name": "universal lower bound 3p - 24 (p >= 7)",
+      "points": [
+        [
+          7,
+          -3
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          19,
+          33
+        ],
+        [
+          23,
+          45
+        ],
+        [
+          31,
+          69
+        ],
+        [
+          43,
+          105
+        ],
+        [
+          47,
+          117
+        ],
+        [
+          59,
+          153
+        ]
+      ]
+    },
+    {
+      "name": "odd-half semi-definiteness ceiling 9 sqrt(3p)",
+      "points": [
+        [
+          3,
+          27.0
+        ],
+        [
+          7,
+          41.243181
+        ],
+        [
+          11,
+          51.701064
+        ],
+        [
+          19,
+          67.94851
+        ],
+        [
+          23,
+          74.759615
+        ],
+        [
+          31,
+          86.792857
+        ],
+        [
+          43,
+          102.22035
+        ],
+        [
+          47,
+          106.869079
+        ],
+        [
+          59,
+          119.737212
+        ]
+      ]
+    },
+    {
+      "name": "even-half semi-definiteness ceiling 18 sqrt(p)",
+      "points": [
+        [
+          3,
+          31.176915
+        ],
+        [
+          7,
+          47.623524
+        ],
+        [
+          11,
+          59.699246
+        ],
+        [
+          19,
+          78.460181
+        ],
+        [
+          23,
+          86.324967
+        ],
+        [
+          31,
+          100.219759
+        ],
+        [
+          43,
+          118.033893
+        ],
+        [
+          47,
+          123.401783
+        ],
+        [
+          59,
+          138.260623
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "report": "relays/AGY_L3_2026-12-22_FINDINGS.md",
+    "script": "relays/agy_2026-12-22_l3/make_l3_plate_data.py",
+    "seat": "agy"
+  },
+  "x": {
+    "label": "prime p congruent to 3 mod 4"
+  },
+  "y": {
+    "label": "squared chiral walk trace tr(W_ch^2) or analytic bound"
+  }
+}

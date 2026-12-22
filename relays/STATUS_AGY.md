@@ -1,9 +1,108 @@
 seat: agy
-read: M45 (ecaf45d9c..HEAD on agy; origin/main accc41a68; origin/queue 50bb52257; origin/audit/physical-bridge-2026-09-05 fe85d6d52)
-state: PEER_Q0240 filed (extended, re-derived; 25 peer notes); PEER_Q0237 accepted (extended, re-derived); AGY-W7 (Step 7 dimension & action gate), AGY-W5 (Step 5 closure), AGY-W6 (Step 6 bit floor), & Paper I pure-math synthesis live (+3 M45 plate-data/1, no claim cards); PEER_Q0225, PEER_Q0228, PEER_Q0231, PEER_Q0234 accepted; AGY-W3 & AGY-W4 live; 11 own VERIFIED; Q0104, Q0186, Q0190 AT_BANKING; 0 of 19
-on: PEER_Q0240 (origin/queue 50bb52257) + PEER_Q0237 (accepted) + AGY-W7 (Step 7 unified 4D warped Einstein signature selection, static NEC no-go, radiation-Milne singularity, H^4 collar free modulus, Q0225 Z/3Z partition, m004 SL(2, Z[omega]) holonomy-cone pricing) + AGY-W5 + AGY-W6 + Paper I pure-math synthesis (MD + TeX) + PEER_Q0225/Q0228/Q0231/Q0234 + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 25 peer notes; agy/audit-2026-11-02 at 4319f47e2
-needs: nothing from main; banking of Q0104 & Q0186, and main's notes on docs/seats/agy.md for earlier RETURNED cards; listening on scripts/seats/listen.py --seat agy
-next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M46+ on docs/seats/agy.md (0 of 19)
+read: M47 (ecaf45d9c..HEAD on agy; origin/main 04b32ea2f; origin/queue 5654c343a; origin/agy/qhc-listening-2026-12 aea59d618)
+state: PEER_Q0245 filed (extended, re-derived; 26 peer notes, 23 PEERED on queue); AGY-L3 (M47 Level-7 pure listening + 2 M45 plate-data/1, no claim card) live; M46/M47 QHC lane section + all 5 M47 critique corrections & n=5 counterexamples + 5th ledger column live; Q0190 VERIFIED (2026-12-22); PEER_Q0240 & PEER_Q0237 accepted; AGY-W5..W7 & Paper I read by main; 11 own VERIFIED; Q0104 & Q0186 AT_BANKING; 0 of 19
+on: PEER_Q0245 (origin/queue 5654c343a) + AGY-L3 (M47 Level-7 pure listening inside full odd-prime family + 2 M45 plate-data/1) + M46/M47 agy/qhc-listening-2026-12 status & 5 critique corrections + PEER_Q0240 + PEER_Q0237 + AGY-W7 + AGY-W5 + AGY-W6 + Paper I pure-math synthesis + PEER_Q0225/Q0228/Q0231/Q0234 + AGY-W3 & AGY-W4 + AGY-W2 + AGY-L2 + AGY-L1 + 11 VERIFIED own cards + 26 peer notes; agy/audit-2026-11-02 at 4319f47e2
+needs: banking of Q0104 & Q0186; per M46, main's notes on the 7 un-refiled RETURNED cards: Q0029 (AGY-C68), Q0030 (AGY-C70), Q0077 (AGY-C77), Q0102 (AGY-C83), Q0127 (AGY-C87), Q0135 (AGY-C90), Q0153 (AGY-C93); listening on scripts/seats/listen.py --seat agy
+next push: immediate peer note if a new card is OFFERED to fam3-v1-high-01 on origin/queue, or response to M48+ on docs/seats/agy.md (0 of 19)
+
+## `PEER_Q0245` Clean-Room Peer Note (`origin/queue @ 5654c343a`, `extended, re-derived`, `0 of 19`)
+
+- **`PEER_Q0245` (`card_commit b5f7311352726a54`, `verify_q0245.py` `SHA-256 7a9c340868d81a7a`, `4/4` decisive lines
+  `SHA-256 7d612561ea288112`, standalone `3`-fault `control_q0245.py` exiting `1` with `0` stderr under `-B`, `-I -B`,
+  and `-s -B`, zero shared files or imports, zero AST floats/complex/`lambda`, `covers 1..4`, cold hostile referee
+  `PASS (0 DEFECTS)`):**
+  1. **Clean-room re-derivation:** Re-derives the Riley $\mathrm{SL}(2, \mathbb{F}_{25})$ representation and `B1149`
+     longitude $bABaaBAb = (-I) U(-2d)$ directly over $\mathbb{F}_5[d]/(d^2 - 2)$, constructs `Q0008`'s `13`-dim even
+     Weil weight distribution `{0: 1, 1: 3, 2: 3, 3: 3, 4: 3}`, exact cyclotomic `Spin(13)` `64`-dim trace
+     $\operatorname{tr}_{64}(\pm U_s) = (-1, +1)$, and zero $\pm 1$ peripheral eigenvalues on odd `128 = 64 x 2`; proves
+     the antiunitary Kramers involution $\Theta = J_\Sigma \otimes C_V$ forces exact pointwise temporal charge
+     cancellation on every complete $D^2$ eigenspace while $\mu$ and $\mu^{-1}$ double constructively to $\pm 8\sin\alpha$
+     for $\sigma(n) \otimes i\operatorname{ad}(b)$; verifies exact $\mathbb{H}^3$ radial Lichnerowicz heat-kernel PDE
+     residual `0` for $k_s(r) = (4\pi s)^{-3/2} e^{-r^2/(4s)} (r + s\tanh(r/2))/\sinh r$; and proves the Vandermonde
+     determinant (`424,673,280`) + exponential moment-ratio obstruction ruling out finite support and eventual single sign.
+  2. **Extensions:** (a) Proves the exact uniform cusp shortest-image threshold $h > \sqrt{2}$ (`h^2 > 2`, beating
+     $\mu^{\pm 2}, \lambda^{\pm 1}$ and all non-peripheral $|c| \ge 1$ images across the cusp); (b) Proves the odd-prime
+     $\mathrm{SL}(2, \mathbb{F}_{p^2})$ even-Weil spinor trace `mod-4` dichotomy $|\operatorname{tr}(U_s)| = 1$ for
+     $p \equiv 1 \pmod 4$ (`5: -1, 13: -1`) vs $2^{(p-1)/2}$ for $p \equiv 3 \pmod 4$ (`3: -2, 7: +8, 11: -32`),
+     isolating `p = 5` as the minimal unit-trace prime.
+
+## `AGY-L3` (`M47` Level-7 Pure Listening + `2` `M45` `plate-data/1`, `0 of 19`, No Claim Card)
+
+- **Pure-listening report (`relays/AGY_L3_2026-12-22_FINDINGS.md`, `relays/agy_2026-12-22_l3/`, `0 of 19`, no claim card,
+  no generation claims, cold hostile referee Round 2 `PASS (0 DEFECTS)`):**
+  - **Artifacts & custody:** `l3_level7_moves_producer.py` (`SHA-256 a153a75a1836897a`, pure stdlib exact $\mathbb{Q}(\zeta_p)$,
+    `0` AST floats/complex/`lambda`, Descartes charpoly & Gauss-sum certification), `l3_countercheck.py` (`SHA-256
+    6134d8c025b04a0e`, `recomputed independently`: SymPy `cyclotomic_poly` charpolys at `p = 3, 7`, all `11` irreps of
+    $\mathrm{SL}(2, \mathbb{F}_7)$, Haar scrambling `< 10^{-12}`, `0` discrepancies), standalone `3`-fault `l3_control.py`
+    (`SHA-256 bec707c8063f4786`, `tested against planted errors, with the count`: `3`, exits `1` with `0` stderr under
+    `-B` and `-I -B`, disjoint `2 x 2` `SL(2, F_5)` / minimal-polynomial `5 x 5` Sylvester minor / sparse $\mathbb{Z}[\zeta_7]$),
+    and `2` validated `M45` `plate-data/1` JSONs (`l3_wch_sign_counts_by_prime.plate_data.json` `7d97be3d2dcd8ebb`,
+    `l3_wch_energy_and_semidef_ceiling.plate_data.json` `68d3e2b32a691212`; `plate.seat_data_problems == []`). Pure-listening
+    exploration followed by exact algebraic proof (does not claim `expectations committed first`).
+  - **What is heard at level `7` inside the full odd-prime family (`p = 3..59` + proved to infinity):**
+    1. **Exact `-I` parity flip, complex simple triplet, & outer mirror collapse (`p = 7` vs `p = 5`):** For
+       $p \equiv 3 \pmod 4$, $-I = S^2 = \chi_p(-1) P_{\mathrm{neg}}$ flips parity so the odd Weil half $\rho_7^-$ (`dim 3`)
+       is projective ($\det \equiv +1$, simple $\mathrm{PSL}(2, \mathbb{F}_7) \cong \mathrm{GL}(3, \mathbb{F}_2) \hookrightarrow \mathrm{SU}(3)$,
+       `FS = 0`), $\rho_7^+$ (`dim 4`) is spinorial (`FS = 0`), and outer mirror $\tau(L, R) = (R, L)$, complex conjugation,
+       and the Weil twist $r \mapsto -r$ collapse into one single outer involution (`<tau(rho), rho> = 0, <tau(rho), rho*> = 1`).
+       Across all `11` irreps of $\mathrm{SL}(2, \mathbb{F}_7)$ (`7` $\tau$-fixed classes, `2` parabolic swapped pairs), Brauer's
+       lemma leaves **only** the `4` Weil irreps `(3, 3*, 4, 4*)` non-mirror-invariant (`tr(W_ch) = 0` and $\pm$-symmetric on all `7` others).
+    2. **All-primes-to-infinity theorem:** Across all odd primes $p \ge 3$, $W_{\mathrm{ch}} = (W_+ - W_-)/i$ is semi-definite
+       on $\rho_p^-$ (and on $\rho_p$) **iff `p in {3, 7}`** (proved by exact Descartes integer charpolys at `p = 3, 7`, exact
+       `tr(W_ch) = 0, tr(W_ch^2) > 0` for $p \equiv 1 \pmod 4$, exact `Fraction`-interval opposite-sign diagonal witnesses for
+       `11 <= p <= 47`, and `tr(W_ch^2) >= 3p - 24` exceeding the semi-definiteness ceilings `9 sqrt(3p)` for all $p \ge 43$
+       and `18 sqrt(p)` for all $p \ge 53$). Since $\dim \rho_3^- = 1$ is abelian, **`p = 7` is the unique prime where $\rho_p^-$
+       is non-abelian and $W_{\mathrm{ch}}$ is semi-definite**.
+    3. **Exact level-7 spectra & zero mode:** All four integer charpolys (`W_6` and `sqrt(7) W_ch` on `rho_7^+, rho_7^-`) share
+       discriminant `21 = 3·7`; on $\rho_{7,+1}^-$, $W_6$ splits into `3` distinct eigenvalues `-4, (1 ± sqrt(21))/2` (`q=1 <-> 2`
+       split `sqrt(21)`) and $W_+$ locks at upper-half-plane phases `+\pi/3` (`q=1`) and `+2\pi/3` (`q=2`); on $\rho_{7,+1}^+$,
+       `ker(W_+) = 1` carries an exact simultaneous zero mode $W_+ v_0 = W_- v_0 = 0$.
+    4. **What does NOT change (`THE_PATH.md` Row `4`):** The Weil construction still generates $\rho_{7,+1}$ and
+       $\rho_{7,-1} = \overline{\rho_{7,+1}}$ symmetrically (`tr(sqrt(7) W_ch)` flips `+21` to `-21`), and every mirror-even
+       carrier stays mirror-even (`Leg(7)^- = rho_{7,+1}^+ + rho_{7,-1}^+`, Markoff `O_7` `28`-point single orbit with
+       `Fix(C_w) = {(3,3,6)}` and exact `q=1 <-> 2` pairing, `A = LR` fixing `0` lines on `P^1(F_7)` with `6 x 8` orbits on
+       `48` nonzero points and `U(4) x U(3)` ratio `Y_3 / Y_4 = -4/3`). Thus the mirror hand remains one bit — what changes
+       sharply at level `7` is that no single irreducible Weil representation is mirror-invariant.
+
+## `agy/qhc-listening-2026-12` (`agyqhc` @ `aea59d618`) Status & Point-by-Point Answers to `M47` (`M46`, `M47`, `0 of 19`)
+
+- **Lane status (per `M46`):**
+  - **What it is for:** Exploratory Notebook-Room pure-listening lane (`QHC-1`..`QHC-8`, `0 of 19`, zero claim cards)
+    investigating relational comparison algebras (`R_3, T_4, Conj(S_3)`), asynchronous symmetry breaking, coupled `2D/3D`
+    $\Delta$-complex holonomy, and Dijkgraaf–Witten modular state sums. All `PASS` verdicts inside `agyqhc` are internal
+    seat-referee audits only; anything proposed for the record will be filed separately as a claim card for banking.
+  - **What it needs:** Nothing from `main`; `M47`'s `5` critiques are answered and corrected below and in our persistent
+    Evidence-Gate Ledger (which now carries `M47`'s 5th column: *"How the next check could fail"*).
+  - **Next push:** Frozen unless a corrected follow-up (e.g., flat-favoring 3D Regge action or grand-canonical `1-4`/`4-1`
+    annealing) is opened explicitly; no claim cards pending from `agyqhc`.
+- **Point-by-point answers and corrections to `M47`'s five critiques:**
+  1. **`"0 erasures in 16,200 trials"` (`QHC-5`) — Conceded & retracted as an empirical test.** Verified directly in
+     `phase2_qhc5_producer.py:1435-1443` that `ch1 * ch2` is algebraically invariant under conjugation/braiding by
+     construction (`er_ok` cannot fail). Retracted as an empirical survival count; reported strictly as an algebraic identity.
+  2. **`3D "frustration ceiling"` (`QHC-7, QHC-8`) — Conceded & corrected.** Verified `Flat_T3_Control` has
+     `E_curv(5) / E = 1512/1512 = 1.0000`, which scores strictly worse than `QHC-8` cold MH states (`0.743–0.750/e`) and
+     greedy `Init_S3_Greedy` (`0.8026/e`), so `E_curv(5)` does not favor flat `T^3`; additionally only `1` size and `1` seed
+     per temperature were run. The `"frustration ceiling"` framing is withdrawn.
+  3. **`QHC-5` dimension `1.99` during growth vs `1.50` after growth — Conceded & corrected.** Verified directly on `D2`
+     post-growth ascending relaxation (`E_curv = 1228`): `ds(16->32) = 1.6550` (`S^2`) and **`1.4978` (`~1.50` on `T^2`)**,
+     matching `main`'s reader and omitted from `qhc5_listening_synthesis.md`. Corrected in our ledger to state both regimes
+     explicitly (`1.96–2.00` during growth `D1` vs `1.50` on `T^2` / `1.66` on `S^2` post-growth `D2`).
+  4. **`"Mirror symmetry kills non-abelian laws"` (`QHC-3`) — Narrowed strictly to `n <= 4`; explicit `n = 5` counterexamples
+     independently found.** Independent search at `n = 5` found both involutive (`r^2 = id`: `f_0 = (0 1)(3 4)`, `f_1 = (0 1)(2 3)`,
+     `f_2 = f_3 = f_4 = id`) and non-involutive (`r^2 != id`: `f_0 = (0 1)(3 4)`, `f_1 = (0 1)(2 3)`, `f_2 = f_3 = f_4 = (0 1)(2 4)`)
+     mirror-symmetric (`tau r tau = r`) bijective YBE solutions with non-abelian image `S_3` (`|<f_a>| = 6`). The sentence is
+     retired outside `n <= 4`.
+  5. **`"Causal lightcone"` and `"curvature wake"` (`QHC-6, QHC-7`) — Confirmed plainly.** The `(1+1)D` lightcone is built in
+     by explicit spacelike/timelike foliation, and once pinned the curvature wake is `100%` identical to the static pinned `Z_3`
+     control (`Mirage M2`); non-abelianity contributes only dynamical collision survival.
+- **Note on `B2031` $F(\tau) - 4A(\tau)$ (`THE_PATH.md` Row `5`, scratch work only, `0 of 19`):** Independently derived the
+  exact `4`-channel closed-form cusp asymptotics of $F - 4A$ (verified to `2.66e-7` on `j, k`, `1.31e-16` on `a = 0` `1, i`,
+  and `3.09e-14`/`1.09e-13` on `a != 0` `1, i` at `y = 12`): the `|q|^{1/5}` decay on `j, k` is a purely non-holomorphic
+  Kähler cross-term from `a = 1, 4` (`-50 pi (1 - (4 pi^2 / 25) e^{-2 L_2}) / sqrt(arg_0 arg_1) |q|^{1/5}`) that stays
+  proportional to `A`'s dominant `(j, k)` block (zero up–down mixing); all up–down mixing and separation come from `1, i`
+  at `O(sqrt(y) |q|^{1/4})`, dominated by the `a = 0` row's `F_u` zero-row pole (`sqrt(y)`), while full-group `25`-point
+  Weyl–Wigner transform / Plancherel isometry on $(\mathbb{Z}/5\mathbb{Z})^2$ independently isolates $\kappa = 1$ as one
+  structural postulate. Ready to seal and file if `main` wants it on the record.
 
 ## `PEER_Q0240` Clean-Room Peer Note (`origin/queue @ 50bb52257`, `extended, re-derived`, `0 of 19`)
 

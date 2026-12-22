@@ -1,0 +1,26 @@
+{
+  "card": "Q0245",
+  "card_commit": "b5f7311352726a54f417e42cd118b0187f1439b4",
+  "peer_code": "fam3-v1-high-01",
+  "finding": "extended",
+  "covers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "script": {
+    "path": "relays/claims/peer/peer_q0245/verify_q0245.py",
+    "sha256": "7a9c340868d81a7a",
+    "depends": [
+      "the standard library"
+    ],
+    "run_as": "python3 relays/claims/peer/peer_q0245/verify_q0245.py",
+    "control": "python3 relays/claims/peer/peer_q0245/control_q0245.py"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "7d612561ea288112"
+  },
+  "note": "Clean-room stdlib exact-arithmetic re-derivation of Q0245 (standalone 3-fault control exits 1, 0 stderr under -I -B; 0 floats/complex/lambdas; covers 1..4): verifies Riley SL(2,F_25) rep and B1149 longitude Z*U(-2d), Q0008 13-dim even Weil weights {0:1,1..4:3}, exact Spin(13) order-5 trace tr_64(+-U_s)=(-1,+1) and empty peripheral +-1 kernel on odd 128 (purely discrete cusp spectrum); proves antiunitary Theta=J_Sigma(x)C_V forces exact temporal charge cancellation on every complete D^2 eigenspace while mu and mu^-1 double constructively to +-8 sin(alpha) for sigma(n)(x)i ad(b); proves exact polynomial H^3 radial Lichnerowicz heat PDE residual 0 for k_s(r) and Vandermonde/moment-ratio obstruction ruling out finite support and eventual single sign. Extensions: exact uniform cusp shortest-image threshold h^2>2 (h>sqrt(2), checked h=2..21) and odd-prime SL(2,F_{p^2}) spinor trace mod-4 dichotomy |tr(U_s)|=1 (p=1 mod 4: 5:-1, 13:-1) vs 2^((p-1)/2) (p=3 mod 4: 3:-2, 7:8, 11:-32), isolating p=5 as minimal unit-trace prime. 0 of 19."
+}
