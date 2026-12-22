@@ -1,0 +1,6 @@
+spin conjugation: J_s^2 = -I, flips sigma_j, commutes with i sigma_j True; internal: K_E fixes R_a, flips T_a True; J^2 = -I True
+25 local amplitudes, 4 generators: temporal vertex odd under J True, spatial vertices even True, expectations real True; densities P + J P J^-1: commute, tr(rho T^0) = 0, even multiplicities True; witness totals (0, 2q) True
+DECISIVE: J = (i sigma_2 K) (x) K_E squares to -I, flips sigma_j, commutes with c_j = i sigma_j and R_a, and flips T_a: True
+DECISIVE: under J the temporal vertex I (x) T_a changes sign and the spatial vertices sigma_j (x) T_a do not, so equal occupation cancels j^0 pointwise and doubles the spatial current: True
+DECISIVE: J-invariant positive densities have zero temporal source and even multiplicities, and the witness gives temporal 0 and sigma_3 current 2q: True
+RESULT: ACCEPT: every claim reproduces
