@@ -15,10 +15,10 @@
 
 1. **Close milestone 1.** Three results wait for their checks: Q0212, Q0220, Q0221 (Q0148 passed on 2026-12-22). The draft of the count (named below)
    lacks its central content: the gauge group and one generation (B1951, B1952, B1955).
-2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22, not yet banked). Gauge
-   invariance leaves the 24 points one family matrix for down quarks and leptons, in the ratio -2 to 3, so leptons copy down
-   quarks. The zero point, left out until now, has a finite coupling; with it the two separate and stay covariant. Next: bank
-   it, a second computation, then the up sector.
+2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22). B2029: gauge invariance
+   leaves the 24 points one family matrix for down quarks and leptons, in the ratio -2 to 3, so leptons copy down quarks
+   whatever is chosen. The zero point, left out until now, separates them, at the price of one free weight. Next: a second
+   computation; a rule that fixes the weight, stated before it is computed; the up sector.
 3. **The action** (roadmap step 3): solve the magnetic equation at second order around one charged stationary state. It
    makes flatness (S01) an output or refutes it.
 4. **The sizes:** find what fixes the height of the modulus, or prove that nothing in the stated class does.
@@ -28,8 +28,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1725 |
-| … PROVED | 1218 |
+| arcs with a verdict file | 1726 |
+| … PROVED | 1219 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -46,6 +46,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2029 | PROVED | “GAUGE INVARIANCE LEAVES THE 24 POINTS ONE FAMILY MATRIX, AND THE ZERO POINT SEPARATES THE TWO BLOCKS (PROVED for its checks; data-free; the join P-866 left open): under S(U(3) x U(2)), the centraliser of the Weil parity…” |
 | B2028 | PROVED | “REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37…” |
 | B2027 | PROVED | “REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, an…” |
 | B2026 | PROVED | “REVIEW 95 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own B2025 miscount of failed predictions, its widened one-line scope and eleven relay escalations stating a coming…” |
@@ -57,7 +58,6 @@
 | B2020 | PROVED | “REVIEW 90 ENTERED (PROVED, a process arc): opened late, at the gate's refusal of the 41st landing since Review 89's anchor (a fifth time the count was not read); three cold readers caught eight of nine plants, the one m…” |
 | B2019 | PROVED | “REVIEW 89 ENTERED (PROVED, a process arc): opened at the 20th landing since Review 88's anchor; the trial's arcs left to the trial again (R88-2 carried to Review 90); three cold readers caught six of eight plants, missi…” |
 | B2018 | PROVED | “REVIEW 88 ENTERED (PROVED, a process arc): opened at the 28th landing (R87-1 met); the window's five arcs are the trial's and are left to its two blind banking seats; three cold readers of the window's process work caug…” |
-| B2017 | PROVED | “LISTENING 31, THE CENSUS (PROVED for its checks; data-free): over every orbit of the moves on every leaf at mod 27, 25, 49 and the primes 5 to 13 (417 orbits; 21 at mod 49 above 2400 points left out), the six-move sum's…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -108,6 +108,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306s B2029: ONE FAMILY MATRIX ON THE 24 POINTS, AND THE ZERO POINT THAT SEPARATES (P-863, P-866) (2026-12-22)”
 - “S306r THE FULL READ, THE PATH PAGE, AND THE RECOVERY PAGE MENDED (P-506, P-863, P-866, P-885, P-887) (2026-12-22)”
 - “S306q MAIN RETURNS: NINETEEN DAYS OF SEATS' WORK READ AND REGISTERED; TWO NEW LANES; THE QUANTIZATION LINE CLOSED (P-885, P-887) (2026-12-22)”
 - “S306p A WARNING BEFORE THE REVIEW GATE REFUSES (P-885; main's M132) (2026-12-03)”
@@ -115,11 +116,10 @@
 - “S306p REVIEW 97'S FOUR ITEMS FOR THE BUILDER (P-885, P-887; main's M131) (2026-12-03)”
 - “S306p LISTENING 37'S POST HOC 2: THE MAP BETWEEN LEAVES IS A SCALING WHERE THE PRODUCTS VANISH (H70) (P-887) (2026-12-03)”
 - “S306p REVIEW 97 ENTERED (B2028): NINE OF NINE PLANTS CAUGHT; AN OVERGENERALISED CONGRUENCE AND AN OLD MISCOUNT OF ROOTS CORRECTED (P-885, P-887) (2026-12-03)”
-- “S306p M130 LANDED (A VERIFIED CARD'S SCOPE BESIDE IT); Q0120 APPLIED; LISTENING 37'S POST HOC (H69) (P-885, P-887) (2026-12-03)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-22, S306r: THE FULL READ AND THE PATH PAGE).** Main returned after nineteen days (S306q) and read the whole record once at the author's word: 1,725 of 1,725 arcs in their claim lines, 368 open rows and leads, the laws, the listening lines and the physical lane at source. `docs/THE_PATH.md` now holds one row per question. The recovery page had hidden 116 first-slot rows; it is mended and tested. Frame C's negative is final (Q0163). The banking seats run again: 19 cards VERIFIED today, Q0148 and the physical seat's Q0201 to Q0207 among them. Milestone 1 waits on three cards at banking (Q0212, Q0220, Q0221), and its draft lacks the structure at level 5 (B1951, B1952, B1955). Th…”
+“LATEST (2026-12-22, S306s: B2029 (PROVED for its checks; a weave result; data-free)).** The join of the couplings to the level-5 structure is resumed (P-863, P-866). Under S(U(3) x U(2)) the invariant part of any operator on the 24 points of order 5 is one family matrix, in the ratio -2 to 3, so leptons copy down quarks whatever is chosen. The frame's coupling at the zero point is finite, obeys the same law and separates them. Covariance leaves its weight free: one new choice. The web seat is asked for an independent computation (M120). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

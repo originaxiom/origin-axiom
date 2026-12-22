@@ -22065,3 +22065,14 @@ listening line on the quantized object is closed as heard. Each seat has its nex
   this line of work had stopped in the middle in November.
 
 0 of 19.
+
+## 2026-12-22 — Why the leptons copied the down quarks (S306s)
+
+**What happened.** A line of work that had stopped in November was taken up again. It joins the masses to the structure that gives
+the Standard Model's group.
+- In every version so far, the electron's family came out as a copy of the down quark's. This is now understood: on the 24 points
+  the frame uses, the group's symmetry forces it, whatever else is chosen.
+- One point had been left out. When it is included, the two families separate and everything stays consistent.
+- The cost is one new free number: how much that point counts. Nothing found so far fixes it.
+
+It has been computed once and still needs an independent check. 0 of 19.

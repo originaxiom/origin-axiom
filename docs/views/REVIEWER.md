@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1725** |
-| words of findings prose | **1,593,054** |
+| research arcs with findings | **1726** |
+| words of findings prose | **1,594,066** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1725** (100.0 %) |
+| arcs carrying an authored verdict | **1726** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1218 |
+| PROVED | 1219 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2028`** (1251 words, 0 locks)  
-“REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37, three older ledger lines, a stale pointer and an older settlement's count of E_8 roots were corrected; four items to the builder (the gallery's refusals and anchors, a docstring, a silent scope entry)”  
-`B2028_review_97_entered_nine_of_nine_plants_caught_an_overgeneralised_congruence_and_an_old_miscount_of_roots/FINDINGS.md`
+**PROVED — `B2029`** (1012 words, 0 locks)  
+“GAUGE INVARIANCE LEAVES THE 24 POINTS ONE FAMILY MATRIX, AND THE ZERO POINT SEPARATES THE TWO BLOCKS (PROVED for its checks; data-free; the join P-866 left open): under S(U(3) x U(2)), the centraliser of the Weil parity, the invariant part of any operator built on the 24 points of order 5 is one family matrix in the ratio -2 on the 3 to 3 on the 2, so the two blocks have the same mass ratios whatever the couplings, the point, the average or the Higgs direction; the frame's coupling at the zero point is finite and obeys the same law with the same unitaries and phase (2e-15), and with it the two blocks separate and stay covariant under T and S; covariance does not fix the zero point's weight, one complex number, which is a new choice; the up sector is not touched. 0 of 19.”  
+`B2029_gauge_invariance_leaves_the_24_points_one_family_matrix_and_the_zero_point_separates_leptons_from_down_quarks/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

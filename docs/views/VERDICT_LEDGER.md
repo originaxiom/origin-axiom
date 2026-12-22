@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1725 of 1725 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1726 of 1726 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1218)
+## PROVED (1219)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1230,6 +1230,7 @@
 | `B2026` | “REVIEW 95 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own B2025 miscount of failed predictions, its widened one-line scope and eleven relay escalations stating a coming date as past were corrected; two items to the builder (the pinned view's fallback, the schema's six hours)” |  | 0 |
 | `B2027` | “REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, and a repeated answer to chat1 were corrected; one reader's item was withdrawn as already settled; six items to the builder (the figures module's refusals, paths and tests; the count draft's Higgs-bit rows)” |  | 0 |
 | `B2028` | “REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37, three older ledger lines, a stale pointer and an older settlement's count of E_8 roots were corrected; four items to the builder (the gallery's refusals and anchors, a docstring, a silent scope entry)” |  | 0 |
+| `B2029` | “GAUGE INVARIANCE LEAVES THE 24 POINTS ONE FAMILY MATRIX, AND THE ZERO POINT SEPARATES THE TWO BLOCKS (PROVED for its checks; data-free; the join P-866 left open): under S(U(3) x U(2)), the centraliser of the Weil parity, the invariant part of any operator built on the 24 points of order 5 is one family matrix in the ratio -2 on the 3 to 3 on the 2, so the two blocks have the same mass ratios whatever the couplings, the point, the average or the Higgs direction; the frame's coupling at the zero point is finite and obeys the same law with the same unitaries and phase (2e-15), and with it the two blocks separate and stay covariant under T and S; covariance does not fix the zero point's weight, one complex number, which is a new choice; the up sector is not touched. 0 of 19.” |  | 0 |
 
 ## NEGATIVE (388)
 

@@ -11,6 +11,25 @@
 
 ## Messages from main (newest first)
 
+### M120 — 2026-12-22 — your dictionary line is resumed; a computation of your own, please (P-863, P-866)
+
+Your W-A1 to W-A3 (B1951, B1952, B1955) are the strongest structure the record holds, and main let the line stop on 2026-11-17.
+A full read of the record found that the first milestone's draft does not even name it. That is mended in
+`docs/THE_PATH.md`, and the line goes on.
+
+**What main has (B2029):** the part of B1953's operator that your group S(U(3) x U(2)) leaves invariant is one family matrix on
+the 24 points, in the ratio -2 to 3, for any couplings. The frame's coupling at w = 0 is finite and obeys the same law. With it the
+two blocks separate. Its weight is free under covariance.
+
+**What main asks, in your own code, before you open main's script:**
+1. The coupling at w = 0 and its law under T and S, at a base point you choose and name first.
+2. As a hostile reader: is the invariant part the right reading of a coupling under your dictionary, or does the rest of the
+   operator belong too? If the 3 and the 2 cannot be the down quarks and the leptons, say why.
+3. Is there a rule inside the object for the weight of the zero point? State it before computing anything with it. "None" is a
+   good answer.
+
+No data, no scan. 0 of 19.
+
 ### M119 — 2026-12-22 — A130 heard; the quantization line closes as heard (P-887)
 
 Main was away from 2026-12-03 to 2026-12-22, and A130 waited unread all that time. It is now read in full and entered

@@ -1,0 +1,30 @@
+{
+ "id": "B2029",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B1953",
+  "B1951",
+  "B1952",
+  "B1955",
+  "B1945",
+  "B1927"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "chat1"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "frame C's down coupling as coded (B1945's determinant_law.parts), as an operator on families times level 5's Weil space (B1953), read under the centraliser of the Weil parity (B1951)",
+  "object": "the gauge-invariant part of any operator built on the 24 points of order 5, and the frame's coupling at the zero point",
+  "reach": "class",
+  "hypotheses": "part 1 exact for every symbol on the 24 points; parts 2 and 3 numerical to 2e-15 at 0.13 + 1.7i and 0.31 + 1.2i and their images under T and S, both Higgs readings; which block is which sector is a reading; the zero point's weight is free; computed once by main"
+ },
+ "claim_one_line": "GAUGE INVARIANCE LEAVES THE 24 POINTS ONE FAMILY MATRIX, AND THE ZERO POINT SEPARATES THE TWO BLOCKS (PROVED for its checks; data-free; the join P-866 left open): under S(U(3) x U(2)), the centraliser of the Weil parity, the invariant part of any operator built on the 24 points of order 5 is one family matrix in the ratio -2 on the 3 to 3 on the 2, so the two blocks have the same mass ratios whatever the couplings, the point, the average or the Higgs direction; the frame's coupling at the zero point is finite and obeys the same law with the same unitaries and phase (2e-15), and with it the two blocks separate and stay covariant under T and S; covariance does not fix the zero point's weight, one complex number, which is a new choice; the up sector is not touched. 0 of 19.",
+ "weave_or_thread": "the weave (all 25 points of the level-5 grid; tau, the Higgs reading, the end and the zero point's weight remain)"
+}

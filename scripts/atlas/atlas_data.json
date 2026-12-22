@@ -19202,6 +19202,21 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2029": {
+   "slug": "gauge invariance leaves the 24 points one family matrix and the zero point separates leptons from down quarks",
+   "motifs": [
+    "coupling",
+    "kappa",
+    "golden",
+    "z3_generation",
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "gauge_dict",
+   "obstacle_conf": 8,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B202": {
    "slug": "silver avariety",
    "motifs": [

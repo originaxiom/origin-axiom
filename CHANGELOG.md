@@ -1,5 +1,13 @@
 # Changelog
 
+## S306s B2029: ONE FAMILY MATRIX ON THE 24 POINTS, AND THE ZERO POINT THAT SEPARATES (P-863, P-866) (2026-12-22)
+
+- **B2029 (PROVED for its checks; data-free):** the join P-866 left open on 2026-11-17, first half. Under B1951's group the
+  invariant part of any operator on the 24 points is one family matrix, in the ratio -2 on the 3 to 3 on the 2. The coupling at the
+  zero point is finite and obeys the same law; with it the blocks separate. Covariance does not fix its weight: a new choice.
+- **docs/THE_PATH.md, docs/POINT_REGISTER.md (P-866), docs/OPEN_LEADS.md:** updated.
+- **docs/seats/chat1.md:** M120, an independent computation and a hostile reading.
+
 ## S306r THE FULL READ, THE PATH PAGE, AND THE RECOVERY PAGE MENDED (P-506, P-863, P-866, P-885, P-887) (2026-12-22)
 
 - **docs/THE_PATH.md (new):** one row per question: what is settled, what is never to be repeated, what is still chosen, what
