@@ -5,7 +5,7 @@
  "commit": "b5f7311352726a54f417e42cd118b0187f1439b4",
  "card_path": "relays/claims/CLAIM_2026-12-20_physical_paired_band_current.md",
  "title": "Infinitely many complete charge-neutral joined Dirac bands carry each sign of a spatial gauge current",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-22T21:09:59Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on agy/cusp-action-2026-11-20 at d92d17dcd: extended, graded re-derived; a check from another family"
+  },
+  {
+   "at": "2026-12-22T21:09:59Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "2618e3686f8b86cb8f91c259f4475b06a4daaba12574233730e84441375cff19"
