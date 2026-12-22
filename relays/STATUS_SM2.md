@@ -467,3 +467,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0148: ACCEPT, sealed. The 64-to-32 merges hold exactly (C^5 factor) and on the 150-dimensional tuple; the traces separate 32 classes with R = I_5; U_merge o K flips b_1 and leaves 16 classes.
 - Q0171: ACCEPT, sealed. My own evaluator (checked against B1810's table at (i, (1/2, 1/2))) finds f(d) = 2 on all 3 328 branches; 1 220 of them carry a ratio zero to rounding, which the card's 1e-300 row rule counts only by rounding (disclosed).
 - Q0182: ACCEPT, sealed. The saddle at w = 0, the threshold w k > b^2, the Schur-complement instability (B^T ker H = 0 needed), Erel's identities and the seam compliance 2/(3c + w) hold exactly.
+- Q0188: ACCEPT, sealed. The end's zero-trace solutions, flux and pairing C/(w + beta), the energy C^2/(4 beta (w + beta)^2), the seam law and three-term energy on exact models, the w = 0 constraint, and the 1/(3 pi), 1/(5 pi) factors hold.
