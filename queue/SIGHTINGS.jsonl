@@ -2060,3 +2060,5 @@
 {"at": "2026-12-22T20:23:25Z", "blob": "969a0cbcd7382b979e2e8a9f08c079d3d112c229", "branch": "sm2/banking", "commit": "f3958b216cb925dc5882e1c7764e16fbe2df5a23", "path": "relays/claims/banking/EXPECT_Q0176.md", "what": "expect"}
 {"at": "2026-12-22T21:09:59Z", "blob": "e3dad8194eddd8879160c3e7d1fa9bd87bce1f55", "branch": "agy/cusp-action-2026-11-20", "commit": "d92d17dcd8743229b62a1f4636305b9449404cbf", "path": "relays/claims/peer/PEER_Q0245.json", "what": "peer"}
 {"at": "2026-12-22T21:09:59Z", "blob": "b4b00a6635b5e0c7ef3023f518b2022e3b8fdc3c", "branch": "agy/cusp-action-2026-11-20", "commit": "d92d17dcd8743229b62a1f4636305b9449404cbf", "path": "relays/claims/peer/peer_q0245/verify_q0245.py", "what": "script"}
+{"at": "2026-12-22T21:36:32Z", "blob": "b85f05ede93ac7dc76d2921504c8b9c920a9ca41", "branch": "sm/banking", "commit": "9c31490d711e8c7ee7ce486cd1274da810b8b381", "path": "relays/claims/banking/EXPECT_Q0245.md", "what": "expect"}
+{"at": "2026-12-22T21:36:32Z", "blob": "99f1f24988c25bd9a98542673e878af6abbaf071", "branch": "sm/banking", "commit": "7523e8c279bd733245423ee276213afa8f54df27", "path": "relays/claims/banking/SEAL_Q0245.txt", "what": "seal"}
