@@ -1,0 +1,6 @@
+Gram: tr(g tau_b) = 0 for b = 1, 2, 3 iff g = c I True; graph chart tr(P D) = tr[(I + L^H L)^-1 (D_S + L^H D_perp L)] True; second order 2 Re tr(L^H (D_perp L - L D_S)) True
+Sylvester map invertible for disjoint spectra True, kernel dimension 3 = 2 x 1 + 1 x 1 with shared eigenvalues True; multiplier omega I + traceless, absorbed by the parallel potential True; 129 in C^128 and 248 True
+DECISIVE: integrated spectator neutrality is a scalar Gram, so psi = (epsilon/sqrt 2) Q with Q an orthonormal frame: True
+DECISIVE: in the graph chart the kinetic trace is tr[(I + L*L)^-1 (D_S + L* D_perp L)] with Hessian D_perp L - L D_S, invertible off the critical manifold's tangent: True
+DECISIVE: the hermitian multiplier is a common frequency plus a traceless part carried by the parallel temporal potential, and 129 distinct-eigenvalue modes cannot all have scalar pointwise Grams in a 128-dimensional fiber: True
+RESULT: ACCEPT: every claim reproduces
