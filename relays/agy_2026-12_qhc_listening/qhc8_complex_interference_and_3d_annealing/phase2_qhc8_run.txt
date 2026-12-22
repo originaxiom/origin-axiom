@@ -1,0 +1,2 @@
+DECISIVE_T1: rp3_tri=7/7 l31_tri=4/4 rp3_zero=['Z_2', 'Z_6', 'C4xC2'] rp3_neg=['V_4', 'S_3', 'C2^3', 'D_4', 'A_4'] l31_nonreal=['Z_3', 'Z_6', 'S_3', 'A_4'] mod7_ok=1 c23_eq_d4=1
+DECISIVE_T2: all16_valid=1 hot_expands=1 gt_2p6=['S3_Unconst_b0.2', 'S3_Unconst_b0.5', 'T3_SimAnneal_Quench'] cold_lowers_E5=1 none_gt_2p8=1
