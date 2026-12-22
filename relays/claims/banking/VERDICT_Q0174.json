@@ -1,0 +1,22 @@
+{
+ "card": "Q0174",
+ "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own collocation (relays/claims/banking/q0174_own.py: its Q0079 and Q0105 code on its own grid, not the card's truncation) finds every value the refiled card states. It also finds the two new decisive items: the Maass multiplicities [2, 1, 2, 1] and the written pullback rule. Exact over Z[w]: det A_3 = det B_3 = 1, and the m003 relator holds on rho_1 and rho_2. The peripheral words give (+[[1, 2w], [0, 1]], -[[1, 2], [0, 1]]) on rho_1 and (-[[1, 2w], [0, 1]], -[[1, 2], [0, 1]]) on rho_2. Phi_3's conjugation identities and inverse words hold, and m004's l_4 = -[[1, 2 + 4w], [0, 1]]. The dual bases are (i/sqrt 3, 1/2 + i/(2 sqrt 3)) for 2 Z[w] and (1, i/(2 sqrt 3)) for m004; the shifted minima are 1/(2 sqrt 3) and 1/(4 sqrt 3), ratio 2 (to < 1e-12). Pullback: every sample point, pulled into the Ford domain by this seat's word set, was checked against the card's set of freely reduced words of length <= 8 with 0 < |c| <= 6. No element of it raises a pulled-back point, and no point failed to rise above its horoball. At lambda = 0 (height 0.72): sigma_1(m003, rho_1) > 0.5; for (m004, rho_1), sigma_1 and sigma_2 are below 1e-10 and sigma_3 > 0.2; the separation exceeds 1e8. Disclosed: m004's two smallest values fall below 1e-10 only on the finer truncation |mu| <= 6.5 (3.4e-13 there); at |mu| <= 5.6 they are 1.7e-10, so the card's 1e-10 bound depends on the truncation. On (m003, rho_1), exactly four dips certify at both heights in [-5, 5]: 2.069185, -3.927871, 4.431932 and 4.989421, each within 2e-9 of the card's ten digits. rho_2 carries their negatives, and no +- pair lies within rho_1. On (m004, rho_1) the five Dirac eigenvalues in (0.5, 6.5] are 2.974551, 4.327822, 4.729050, 5.677209 and 6.005163 (within 5e-8 of the card's). m004's Maass cusp values in (3, 6.3] are 3.938917, 4.900085, 5.670720 and 5.912918 (within 2e-9, two-height drift < 5e-7). Their multiplicities, counted as singular values below 1e-5 at both heights, are [2, 1, 2, 1], as the card states. Of the 140 gaps |lambda_D - sqrt(r^2 + c)|, the closest is |lambda_{D,4} - r_3| = 0.0064888 at c = 0, and the closest gap is not a coincidence. Of the one-decimal coincidences the card names (5.7 and 6.0), this seat compared lambda_D with r alone and found 5.7. It did not check 6.0, which needs a shifted sqrt(r^2 + c). Values are printed to seven significant figures. Control: with k in place of conj(k) in the spinor law, m004's kernel at lambda = 0 is lost and the script exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0174_own.py",
+  "sha256": "089bc3359849ce3b",
+  "run_as": "python3 relays/claims/banking/q0174_own.py",
+  "control": "python3 relays/claims/banking/q0174_own.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "68ae13d81e9767df"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0201",
+ "card_commit": "942787e103d5e246605c859fead0fdc5c8ab2757",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own script (q0201_own.py, sympy) recomputes the cusp operator from the metric. For dt^2 + exp(-2t)(dx^2 + dy^2), the frame (d_t, e^t d_x, e^t d_y), the Koszul formula and the spin connection whose sign is fixed by compatibility with Clifford multiplication (gamma_a = i sigma_a, gamma^2 = -1), the Dirac operator on psi = e^t u exp(2 pi i xi.x) gives D psi = e^t C (d_t + e^t A) u, that is C (d_t + e^t A) after the unitary conjugation u = e^{-t} psi, with C = gamma_0, C^2 = -1, CA + AC = 0 and A Hermitian, linear in xi with A^2 = 4 pi^2 |xi|^2; its square is exactly -d_t^2 + e^{2t} A^2 - e^t A, as the card says. The tail bound follows from s^2 - s - s^2/2 = s (s - 2)/2 with s = e^t |mu|: for |mu| >= a and a e^R >= 2 the form is at least (a^2/2) e^{2R}, checked exactly at a = 1/20. On a tangential zero with C v = i v, moving cutoffs chi((t - c_n)/n) exp(-i lambda t) v have (C d_t - lambda) u_n = i chi'(...) exp(-i lambda t) v, of relative norm (sqrt(238)/7) / n, giving Weyl sequences at every real lambda. In the figure-eight group <a, b | a b^-1 a^-1 b a = b a b^-1 a^-1 b> (the relation holds exactly in the parabolic representation over Z[w]), H_1 = Z with a = b, and every word up to length 8 commuting with a that is not +-a^m has exponent sum 0 (for example b a^-1 b^-1 a a b^-1 a^-1 b), so the nonzero mod-2 class flips the meridian only, as the card says. Read, not computed: essential self-adjointness by completeness, the Rellich compactness step, and that the bounding longitude extends over the filling; Q0008's compensated zero counts [8, 0, 0, 0] (as carried in Q0180), read with the first case as geometric periodic, give essential spectrum R there and compact resolvent in the other three. The control freezes the warp, the square loses its e^t A term and the tail bound fails at a e^R = 2, and it exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0201_own.py",
+  "sha256": "65cf3ed3270c1c9d",
+  "run_as": "python3 relays/claims/banking/q0201_own.py",
+  "control": "python3 relays/claims/banking/q0201_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "f265a3496f8881c2"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

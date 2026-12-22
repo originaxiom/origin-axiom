@@ -1,0 +1,22 @@
+{
+ "card": "Q0198",
+ "card_commit": "cd9cd0997e5d2b7aa5eaf0f560fd0fb7f8f5660f",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own exact linear algebra (q0198_own.py, sympy over Q(i)) reproduces the card's count. On V_+ (+) V_- with V_+- = K (x) C^2, dim K = 4, the gauge acting as I_4 (x) g on both Green-form eigenspaces as the card identifies, a maximal isotropic subspace of diag(I_8, -I_8) is the graph of a unitary U: V_+ -> V_- (a Cayley-transform unitary A (x) I_2 gives an isotropic graph of dimension 8; the graph of 2I is not isotropic), and covariance is U g = g U. The commutant of the Spin(3) action (generators i sigma_1, i sigma_3; the same with i sigma_2 added) has complex dimension 16 and equals M_4 (x) I_2; the skew-Hermitian commutant has real dimension 16, so the covariant graphs form U(4) (x) I_2 of real dimension 16. With the diagonal torus alone the dimensions are 32 and 32, and with no covariance 64, as the card says. Every 2 x 2 matrix commuting with sigma_1 and sigma_3 is scalar (commutant dimension 1), and A = I and A = -I give distinct graphs. Read, not recomputed: the multiplicity 8 = 4 x 2 and the Spin(3) centralizer (Q0008, verified) and Q0180's zero-weight multiplicities [8, 0, 0, 0] across the four register and spin cases, from which the three cases with no zero weight have no graph freedom (free dimensions [64, 0, 0, 0], covariant [16, 0, 0, 0]). The control drops sigma_1 from the generators while expecting 16, finds 32 and exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0198_own.py",
+  "sha256": "3bb08afbe44fd77c",
+  "run_as": "python3 relays/claims/banking/q0198_own.py",
+  "control": "python3 relays/claims/banking/q0198_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "72ac673e1acc3625"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

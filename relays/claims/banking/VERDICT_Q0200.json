@@ -1,0 +1,22 @@
+{
+ "card": "Q0200",
+ "card_commit": "8f6461e4c07de258900c13d8e4137e882aeb15ef",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat's own script (q0200_own.py, sympy and mpmath) recomputes the card's items on Q0180's end H = i J (d_t + A), J = sigma_2. A_k = 2 pi ((k_1 + a_1) sigma_3 + (k_2 + a_2) sigma_1) is Hermitian, anticommutes with J and squares to lambda_k^2. For shifts with minimal |k + a| equal to Q0180's gaps 0, 1/10, 1/20, 1/20 (this seat's representatives; the argument holds for any shift), every one of the 195 modes with |k_i| <= 3 and k + a != 0 gives u_k = sqrt(2 lambda_k) exp(-lambda_k t) v_k with (d_t + A_k) u_k = 0, unit L^2 norm, Pi_{<0} u_k(0) = 0 (admitted by the Cauchy rule, and orthogonal to the tangential kernel, so to any W_0) and Pi_{>0} u_k(0) = u_k(0) (excluded by the reversed rule), exactly; the twisted Fourier modes are orthonormal on the unit torus, and the count grows without bound in every case (gapped or not), so a standalone domain containing them has infinite-dimensional kernel. On k_j = (j, 0) the partial sums of u_j / j converge in graph norm (sum of ||u_j/j||^2 = pi^2/6, H u_j = 0) while sum over j <= M of ||d_t u_j / j||^2 = 4 pi^2 M diverges, so the H^1 domain with the trace condition alone is not closed. The norm identity ||Hu||^2 = ||u'||^2 + ||Au||^2 - <u(0), A u(0)> holds on a decaying two-component test section with residual below 1e-30, and on a zero channel a bump of width L at t ~ L^2 has ||Hu|| / ||u|| = (sqrt(238)/7) / L. The card's scope note (a core operator and matching are still required for a physical spectrum) is read, not computed. The control takes the negative eigenvector, the modes fail the equation and the trace rule, and it exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0200_own.py",
+  "sha256": "f7a53e186feb4f7d",
+  "run_as": "python3 relays/claims/banking/q0200_own.py",
+  "control": "python3 relays/claims/banking/q0200_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "60ac0b34176808c5"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0171",
+ "card_commit": "d865a5f86589a9fdf0590869b952ed74872b022d",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The refile gives the frame on the card and pins main's code; its computation is Q0045's, which this seat accepted with its own code, and this seat reruns that code (relays/claims/banking/q0171_own.py) with the pins added. Nothing is compared with data: the card's lines and this seat's report only the rank measure of the outputs' gradients, never an output's value. Pins: main's five files in this tree (B1691's qseries.py, the_exponents.py and correction/b1656_funcs.py; B1821's cm_zero_line.py; B1667's the_canonical_cusp.json) match the card's SHA-256, 5 of 5. The frame, read against the card's written definitions: units, the charges up (1, -4), down (1, 2) and lepton (-3, 6), the twist t(v), the 13 directions (R, DR, a0, t=-5/288 and F_n for the nine n, e_n not on the third component), the radius rule linear in Im tau on B1667's 13 points at Re tau = 1/4, the readings S and S~, u_s, M, Y, V and the ten outputs. This seat's code differs from the card's wording in two places, disclosed: it evaluates the sections analytically (thetas and Eisenstein series in mpmath, with Serre derivatives taken numerically), not as q-series to q^30, which at Im tau >= 2.2 differ beyond double precision; and it sums its thetas over |n| <= 30, not 24. Neither moves a rank. On the 8 lines at tau = 0.13 + 2.2i and 0.31 + 3.1i, all 3328 rows are defined (208 per line and tau), and all 3328 have a largest |sin| between two kept unit gradients above 1e-3. So f(d) = 2 on every sampled row, leaving 10 - 2 = 8 relations per branch. The gradients are central differences at step 1e-5, with a log of a value below 1e-6 dropped and a gradient below 1e-8 dropped. The least largest |sin| lies in [0.04, 0.05) (0.043 at Q0045), on line (1/12, 0) at 0.13 + 2.2i. Twenty-six rows lie below 0.1, all on lines (1/12, 0) and (5/12, 1/4). Every row's measure lies more than 1e-6 from 1e-3, from 0.1 and from the printed floors, so the counts do not depend on machine digits. The decisive lines print the least values as floors to two places, not to Q0045's three. Control: with Re tau frozen in every evaluation, every row has rank one (largest |sin| 0), and the script exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0171_own.py",
+  "sha256": "e15391d4a9ccceac",
+  "run_as": "python3 relays/claims/banking/q0171_own.py",
+  "control": "python3 relays/claims/banking/q0171_own.py --control"
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "82d728a752151c08"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

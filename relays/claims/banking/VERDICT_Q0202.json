@@ -1,0 +1,22 @@
+{
+ "card": "Q0202",
+ "card_commit": "802566510c1891cdb09d2a4866be5a9ca13cf7d6",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Every item holds under this seat's own code (relays/claims/banking/q0202_own.py, numpy). The spin conjugation J_s = i sigma_2 K squares to -I, commutes with c_j = i sigma_j and flips each sigma_j. For the odd coefficient space this seat built real symmetric gamma matrices of Cl(16) from seven anticommuting real 8 x 8 matrices and took one chirality: the semispin 128 of Spin(16) with a real orthonormal frame, 120 real skew generators R_ab of rank 120 and closed under commutators. T_ab = i R_ab is Hermitian and K_E T K_E = -T. With J = J_s x K_E, on random spinors in C^2 x C^128 and on a generic real skew generator in dimension 5 (the card's reach is a class), the temporal vertex I x T_a changes sign under J and each spatial vertex sigma_j x T_a keeps its sign, to 1e-10, for 24 generators. So equal occupation of a conjugate pair cancels the temporal source pointwise and doubles the spatial one. J-invariant finite-rank densities, sum n_i (P_i + J P_i J^-1), have zero temporal charge in every tested channel. The card's witness holds: spin +, charge q (the top eigenvalue of one T_a) pairs with spin -, charge -q; the total temporal charge is 0 and the spatial third component is 2q. Read, not computed: that the odd representation is the complexified real E8 summand (Q0008, imported), and the variation giving the vertices, which the card displays and this seat checked by hand. The control drops the conjugation from J (J becomes linear); the sign laws then fail and the script exits 1 with no traceback.",
+ "script": {
+  "path": "relays/claims/banking/q0202_own.py",
+  "sha256": "44d180fa1221bfa9",
+  "run_as": "python3 relays/claims/banking/q0202_own.py",
+  "control": "python3 relays/claims/banking/q0202_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "03baf4adfb97554b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
