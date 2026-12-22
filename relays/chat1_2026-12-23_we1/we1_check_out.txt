@@ -1,0 +1,29 @@
+S1, S2. all directed graphs on 1 to 4 records
+  plain    views, 1 records:      2 graphs; with a distinction      0, of those with no empty record      0; fully separated     0, of those with no empty record    0, with two or more 0
+  plain    views, 2 records:     16 graphs; with a distinction      6, of those with no empty record      0; fully separated     6, of those with no empty record    0, with two or more 0
+  plain    views, 3 records:    512 graphs; with a distinction    168, of those with no empty record      0; fully separated    90, of those with no empty record    0, with two or more 0
+  plain    views, 4 records:  65536 graphs; with a distinction  14910, of those with no empty record      0; fully separated  6936, of those with no empty record    0, with two or more 0
+  counting views, 1 records:      2 graphs; with a distinction      0, of those with no empty record      0; fully separated     0, of those with no empty record    0, with two or more 0
+  counting views, 2 records:     16 graphs; with a distinction     10, of those with no empty record      4; fully separated    10, of those with no empty record    4, with two or more 0
+  counting views, 3 records:    512 graphs; with a distinction    456, of those with no empty record    288; fully separated   264, of those with no empty record  150, with two or more 0
+  counting views, 4 records:  65536 graphs; with a distinction  63726, of those with no empty record  48816; fully separated 34776, of those with no empty record 25104, with two or more 0
+  plant: 3 records, none empty, one coloured by hand: a plain distinction in 343 of 343
+S3. A = {B}, B = {C}, C = {A, B}, closed in stages (counting views)
+  plain views separate it into 1 class(es), counting views into 3
+  stage 0:     3 records, empty records 0, separated True; records sharing a depth-1 view: least 1; a depth-2 view: least 1, most 1
+     records by size, sizes 1 to 4: [2, 1] | the three first records share their depth-2 view with [1, 1, 1]
+  stage 1:     7 records, empty records 0, separated True; records sharing a depth-1 view: least 1; a depth-2 view: least 1, most 2
+     records by size, sizes 1 to 4: [3, 3, 1] | the three first records share their depth-2 view with [2, 1, 1]
+  stage 2:    63 records, empty records 0, separated True; records sharing a depth-1 view: least 7; a depth-2 view: least 1, most 9
+     records by size, sizes 1 to 4: [7, 21, 35] | the three first records share their depth-2 view with [3, 3, 3]
+  (stage 2 adds only the sets of at most 3 of stage 1's records, a sample of the full stage)
+S4. the hereditarily finite sets of rank up to 4: the depth at which each is identified against the rest
+  plain    views, 698 sets (all of rank up to 3, and those of rank 4 with at most 3 members): each identified by depth rank + 1: True
+  counting views, 698 sets (all of rank up to 3, and those of rank 4 with at most 3 members): each identified by depth rank + 1: True
+  plain view types present at depths 1, 2, 3: [2, 4, 16]
+S5. leafless records, distinct by counting and equal by plain views
+  separated, leafless graphs by number of records (each has one plain class): [(2, 4), (3, 150), (4, 25104)]
+  a second such graph sharing no record with the first: ((0,), (0, 1), (1,)); together: 6 counting classes, 1 plain class
+S6. two laws on H, and the toggle
+  on the 256 pairs of sets of rank up to 3 the laws differ on 240; exactly those with a non-empty second entry: True; both inverses hold: True
+  equivariant, injective, always-changing responses that add no outside token (5 tokens): 64 found, all equal to the toggle: True
