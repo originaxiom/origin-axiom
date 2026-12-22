@@ -19,8 +19,9 @@
 2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22). Level 5 leaves two family
    matrices: the zero point's A for the up quarks (B2030), and a mix of A and the 24 points' F for the down quarks and the leptons
    (B2029). High in the cusp F becomes 4A (B2031). The weight in the mix is -3/2 if the coupling is one operator on the matter states
-   with empty and full treated alike (B2032): a stated rule in place of a free number. Next: a second computation and a hostile
-   reading of the rule; the part of F that dies away, which decides the light generations.
+   with empty and full treated alike (B2032): a stated rule in place of a free number. The generations' charges
+   under tau + 1, 0, 1/4 and 1/2, set every power: each neighbouring angle goes as the root of a mass ratio (B2033). Next: a second
+   computation and a hostile reading of the rule; the coefficients.
 3. **The action** (roadmap step 3): solve the magnetic equation at second order around one charged stationary state. It
    makes flatness (S01) an output or refutes it.
 4. **The sizes:** find what fixes the height of the modulus, or prove that nothing in the stated class does.
@@ -30,8 +31,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1729 |
-| … PROVED | 1222 |
+| arcs with a verdict file | 1730 |
+| … PROVED | 1223 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -48,6 +49,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2033 | PROVED | “THE MASSES AND ANGLES FALL BY THE GENERATIONS' CHARGES UNDER ONE SHIFT OF THE MODULUS (PROVED for its checks; data-free): the zero point's matrix and the 24 points' carry one pair of unitaries under tau -> tau + 1, with…” |
 | B2032 | PROVED | “WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators,…” |
 | B2031 | PROVED | “HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two…” |
 | B2030 | PROVED | “NO PLACEMENT OF THE HIGGS CLOSES THE UP SECTOR AT LEVEL 5 EXCEPT THE ONE WHERE IT SEES ONLY THE ZERO POINT (PROVED for its checks; data-free; the up half of P-866's join): with the Higgs's zero at c q_H w the phase of T…” |
@@ -59,7 +61,6 @@
 | B2024 | PROVED | “REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM…” |
 | B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
 | B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
-| B2021 | PROVED | “REVIEW 91 ENTERED (PROVED, a process arc): opened in time at the 28th merge since Review 90's anchor, before the review-opened gate's 34; three cold readers caught nine of nine plants, each plant checked false under eve…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -110,6 +111,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)”
 - “S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)”
 - “S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)”
 - “S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)”
@@ -117,11 +119,10 @@
 - “S306t B2030: THE UP SECTOR SEES ONLY THE ZERO POINT; P-871 NARROWED (P-866, P-871) (2026-12-22)”
 - “S306s B2029: ONE FAMILY MATRIX ON THE 24 POINTS, AND THE ZERO POINT THAT SEPARATES (P-863, P-866) (2026-12-22)”
 - “S306r THE FULL READ, THE PATH PAGE, AND THE RECOVERY PAGE MENDED (P-506, P-863, P-866, P-885, P-887) (2026-12-22)”
-- “S306q MAIN RETURNS: NINETEEN DAYS OF SEATS' WORK READ AND REGISTERED; TWO NEW LANES; THE QUANTIZATION LINE CLOSED (P-885, P-887) (2026-12-22)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-22, S306x: B2032 (PROVED for its checks; a weave result; data-free)).** The zero point's weight (P-866): if the coupling is the transform over all 25 points, it is 1 on W, c - 4 on the five-bar in the Fock space, and -3/2 with empty and full alike; B2031's lead, weight 1, is withdrawn for the record's dictionary. At -3/2 the block on the 2 is 3 times the block on the 3 for the heaviest generation in the cusp; the light generations' factors differ and move with the height. The rule is stated, not derived; the web seat is asked to attack it (M123). 0 of 19.”
+“LATEST (2026-12-22, S306y: B2033 (PROVED for its checks; a weave result; data-free)).** The powers on the level-5 structure are charges (P-866): under tau + 1 the generations carry 0, 1/4 and 1/2 in reading S, so neighbouring mass ratios go as |q|^(1/2), neighbouring angles as |q|^(1/4) and the far angle as |q|^(1/2), at every weight tried. Reading S~ gives its light pair one charge and cannot order it. Up and down carry the same powers, which is where the structure can be wrong. Open: the coefficients, and the independent computation (M120 to M124). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

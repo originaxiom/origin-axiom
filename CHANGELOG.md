@@ -1,5 +1,12 @@
 # Changelog
 
+## S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)
+
+- **B2033 (PROVED for its checks; data-free):** under tau + 1 the generations carry charges 0, 1/4 and 1/2 in reading S. They set the powers of
+  every mass ratio and angle, at every weight tried: each neighbouring angle goes as the root of a mass ratio. Reading S~ cannot order its
+  light generations. Two of main's five expectations failed as worded. Up and down carry the same powers.
+- **docs/THE_PATH.md, P-866, docs/seats/chat1.md (M124):** updated.
+
 ## S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)
 
 - **B2032 (PROVED for its checks; data-free):** the weight is set by what the coupling acts on: 1 on W, 0 on traceless operators, c - 4 on

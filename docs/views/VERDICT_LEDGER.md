@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1729 of 1729 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1730 of 1730 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1222)
+## PROVED (1223)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1234,6 +1234,7 @@
 | `B2030` | “NO PLACEMENT OF THE HIGGS CLOSES THE UP SECTOR AT LEVEL 5 EXCEPT THE ONE WHERE IT SEES ONLY THE ZERO POINT (PROVED for its checks; data-free; the up half of P-866's join): with the Higgs's zero at c q_H w the phase of T^5 at row 5a is zeta^(E'(5a)^2), E' = q'_L^2 + q'_R^2 mod 5 at charges q' = q - c q_H/2, and no phases on the points can change it; measured in nine cases (up, down, leptons; c = 0, 2, 4), a covariant sum exists exactly where E' = 0; for up the two charges are equal mod 5, so E' = 2(1 - s)^2 vanishes only where both charges vanish and the coupling at every point is the zero point's; one placement per doublet (up at c = 2) does not close, which narrows P-871 to tau + 5 in the holomorphic frame; with B2029 level 5 leaves two family matrices and one free weight for the three sectors. 0 of 19.” |  | 0 |
 | `B2031` | “HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two columns and in both readings; so up (A) and the 3 (kappa A + F/6) align at every weight tried because they become proportional, and share their mass ratios there; at finite height the angles are small (0.007 to 0.038 at height 1.7); at weight 1, and at no other, the 2 (kappa A - F/4) loses its leading part and the operator's limit is a projector on one state of the 3, so weight 1 is distinguished in the cusp, a lead found after the numbers were seen and not a reason for it; no size is fixed. 0 of 19.” |  | 0 |
 | `B2032` | “WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators, and c - 4 on the five-bar as a four-fold filled state of the Fock space with ordering constant c; c = 5/2, giving -3/2, is the only ordering the exchange of empty and full keeps and the only one that puts all 25 operators in so(10) with one norm; so B2031's lead, weight 1, does not hold for the record's own dictionary; at -3/2 the block on the 2 is 3 times the block on the 3 for the heaviest generation in the cusp, while the light generations' factors differ and still move at height 20 (an expectation of main's that they would be 3 as well FAILED); the rule is stated, not derived, and nothing fixes tau. 0 of 19.” |  | 0 |
+| `B2033` | “THE MASSES AND ANGLES FALL BY THE GENERATIONS' CHARGES UNDER ONE SHIFT OF THE MODULUS (PROVED for its checks; data-free): the zero point's matrix and the 24 points' carry one pair of unitaries under tau -> tau + 1, with charges 0, 1/4, 1/2 in reading S and 0, 1/4, 1/4 in reading S~; so in reading S, at every weight tried, neighbouring mass ratios go as |q|^(1/2), neighbouring angles of up against the 3 as |q|^(1/4) and the far angle as |q|^(1/2): each neighbouring angle goes as the root of a mass ratio, with coefficients that move slowly with the height; in reading S~ the two light states share a charge and nothing fixes their order; two of main's five expectations failed as worded; up and down carry the same powers; nothing fixes |q|. 0 of 19.” |  | 0 |
 
 ## NEGATIVE (388)
 

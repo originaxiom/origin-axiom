@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1729** |
-| words of findings prose | **1,596,866** |
+| research arcs with findings | **1730** |
+| words of findings prose | **1,597,700** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1729** (100.0 %) |
+| arcs carrying an authored verdict | **1730** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1222 |
+| PROVED | 1223 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2032`** (937 words, 0 locks)  
-“WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators, and c - 4 on the five-bar as a four-fold filled state of the Fock space with ordering constant c; c = 5/2, giving -3/2, is the only ordering the exchange of empty and full keeps and the only one that puts all 25 operators in so(10) with one norm; so B2031's lead, weight 1, does not hold for the record's own dictionary; at -3/2 the block on the 2 is 3 times the block on the 3 for the heaviest generation in the cusp, while the light generations' factors differ and still move at height 20 (an expectation of main's that they would be 3 as well FAILED); the rule is stated, not derived, and nothing fixes tau. 0 of 19.”  
-`B2032_what_could_fix_the_zero_points_weight_on_the_space_it_is_one_on_the_fock_space_matter_it_is_minus_three_halves/FINDINGS.md`
+**PROVED — `B2033`** (834 words, 0 locks)  
+“THE MASSES AND ANGLES FALL BY THE GENERATIONS' CHARGES UNDER ONE SHIFT OF THE MODULUS (PROVED for its checks; data-free): the zero point's matrix and the 24 points' carry one pair of unitaries under tau -> tau + 1, with charges 0, 1/4, 1/2 in reading S and 0, 1/4, 1/4 in reading S~; so in reading S, at every weight tried, neighbouring mass ratios go as |q|^(1/2), neighbouring angles of up against the 3 as |q|^(1/4) and the far angle as |q|^(1/2): each neighbouring angle goes as the root of a mass ratio, with coefficients that move slowly with the height; in reading S~ the two light states share a charge and nothing fixes their order; two of main's five expectations failed as worded; up and down carry the same powers; nothing fixes |q|. 0 of 19.”  
+`B2033_the_masses_and_angles_fall_by_the_generations_charges_under_one_shift_of_the_modulus_so_each_angle_goes_as_the_root_of_a_mass_ratio/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

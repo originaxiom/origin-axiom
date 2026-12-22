@@ -19290,6 +19290,19 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2033": {
+   "slug": "the masses and angles fall by the generations charges under one shift of the modulus so each angle goes as the root of a mass ratio",
+   "motifs": [
+    "coupling",
+    "z3_generation",
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 10,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B203": {
    "slug": "silver components classified",
    "motifs": [

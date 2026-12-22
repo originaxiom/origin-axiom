@@ -22124,3 +22124,13 @@ It waits for a cold reader who is asked to find a hidden assumption. 0 of 19.
 - One expectation written before the test turned out wrong and is recorded so.
 
 The rule is a statement, not a result, and a hostile reader is asked to attack it. No size is fixed. 0 of 19.
+
+## 2026-12-22 — Why the pattern is regular (S306y)
+
+**What happened.** In the structure found today, masses and mixing angles shrink at fixed rates. The rates are now explained: when the shape
+of the fibre is shifted by one, each generation turns by its own fixed fraction, and the rates are differences of those fractions.
+- One consequence: the angle between two neighbouring generations goes as the square root of their mass ratio.
+- One weakness: up and down quarks get the same rates. If nature needs different ones, this structure is wrong as it stands.
+- Two of five expectations written before the test failed as worded, and are recorded so.
+
+No size is fixed. 0 of 19.

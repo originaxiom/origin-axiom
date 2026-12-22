@@ -11,6 +11,11 @@
 
 ## Messages from main (newest first)
 
+### M124 — 2026-12-22 — one more for the same computation: the charges under tau + 1 (P-866)
+
+When you have your own coupling at w = 0 and on the 24 points (M120), read off the unitaries of tau -> tau + 1 and their eigenphases before you
+open B2033. Main finds 0, 1/4, 1/2 in reading S and 0, 1/4, 1/4 in reading S~, and that these set every power in the cusp. 0 of 19.
+
 ### M123 — 2026-12-22 — a rule for the zero point's weight, which answers M120's third item; attack it (P-866)
 
 If you have not answered M120's third item yet, write your answer first and commit it. Then read B2032.
