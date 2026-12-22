@@ -1,0 +1,5 @@
+nullities on End(C^8): full Spin(3) 32, torus 32, none 64; commutant {A (x) I_2}: False; 2 x 2 commuting with sigma_1, sigma_3 scalar: True
+Green form: graph of U isotropic iff U^H U = I True, 8-dimensional exact samples True, maximal isotropic subspaces are graphs True, covariance is intertwining True, A = +-I distinct True
+DECISIVE: the Spin(3) commutant on K (x) C^2 with dim K = 4 is {A (x) I_2}: real dimension 16 (U(4)), against 32 for the torus and 64 unconstrained: False
+DECISIVE: maximal isotropic graphs of the Green form are graphs of unitaries, covariant exactly when U intertwines, and A = I, -I are distinct domains: True
+RESULT: the checks do not reproduce: ['dimensions', 'A (x) I']
