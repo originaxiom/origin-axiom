@@ -35,6 +35,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T13:37:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0218.json on sm/banking): D8: refiles Q0149, from which this seat abstained: it imports B1932's and B1940's big-run values, and both compute frame C's channel norm by B1919's closed form, the SM seat's own finding."
   }
  ],
  "claim_sha256": "5c1f5e48859da971bf5fc9392fe39376b824bfc733a24ffb617bd3b31b1d6643"

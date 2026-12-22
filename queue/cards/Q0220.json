@@ -35,6 +35,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T13:37:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0220.json on sm/banking): D8: refiles Q0147, from which this seat abstained: its premise B1744 takes its null quaternion from the SM seat's W91 and ties the Higgs by its W63; B1831 leans on the SM seat's W183; B1667 was replicated by its W100."
   }
  ],
  "claim_sha256": "6b1cad92aa32fdfd03a102bee13514c3145352d85c4ff616c682bcb6f7772052"

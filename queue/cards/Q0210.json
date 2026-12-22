@@ -35,6 +35,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T13:37:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0210.json on sm/banking): D8: refiles Q0138, from which this seat abstained: the frozen-census D_5/BD_5/C_4 line on P-581 and I-9 is the SM seat's census and 2T route (SM-R581), as at Q0026, Q0047 and Q0138."
   }
  ],
  "claim_sha256": "d22f489f03c1985abe474af281d23d332c9a231b6abe87b3dfb75c525bbd0f02"

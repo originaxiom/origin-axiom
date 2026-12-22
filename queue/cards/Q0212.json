@@ -35,6 +35,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T13:37:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0212.json on sm/banking): D8: refiles Q0164, from which this seat abstained: frame C's channel weight through B1924, B1928 and B1932 is B1919's closed form, the SM seat's own finding; B1691 takes its Higgs mode from the SM seat's W72."
   }
  ],
  "claim_sha256": "b0c5029ba26d31c2db5e0aa2c16e9863a84923a4648ed3d8f851ff0cad86f9e6"

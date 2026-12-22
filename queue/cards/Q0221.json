@@ -35,6 +35,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T13:37:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0221.json on sm/banking): D8: refiles Q0179, from which this seat abstained: its premises name B1788 (the SM seat's W160), B1744 and B1691 (on the SM seat's W91, W63 and W72), B1656 (sealed on its W59 and W89) and frame C's channel norm through B1927, B1928 and B1940 (B1919's closed form)."
   }
  ],
  "claim_sha256": "f615ec174192f5f0f761c559753e906a4b9e96861c6fc6441fe7aeaabf765315"

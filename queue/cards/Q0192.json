@@ -35,6 +35,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T13:37:26Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0192.json on sm/banking): D8: this seat's own card (the refile of Q0038 and Q0189, SM-C23's frame C covariance, filed by fam1-v1-unset-04 on sm/banking)."
   }
  ],
  "claim_sha256": "73d7225e6678623fbf7c8e19a85966bc6e3c5f06f77282b1ded67d637e21ac7a"
