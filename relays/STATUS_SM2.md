@@ -499,3 +499,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0219: ACCEPT, sealed. The Q0177 refile: the collar, the registers, and now the Fix(C) Schur complements and the model collar, all reproduce.
 - Q0223: RETURN, sealed. The counts, lists, maxima and cochains reproduce; the clause that all 13 saddle cusps have |Re tau| >= 0.4499 is false for m141, m170 and m185.
 - Q0220: ACCEPT, sealed. c*, L_2, K_L, B(+-1), the wall at s = 0, the metric shift and the four toggles reproduce from the card's definitions alone; 'net reduction 0' is the card's own accounting rule.
+- Q0221: RETURN, sealed. The eight countermodels, the cusp exponents and the limits reproduce; the discriminant -15 Gram pair is not defined and its flip fails in every reading tried, and the walk moments are not those of the traces printed.
