@@ -463,3 +463,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - The seals of Q0050 Q0118 Q0120 Q0125 Q0126 Q0129 Q0130 Q0131 Q0164 Q0165 both sighted (sm3 as substitute); their verdicts opened.
 - The seals of Q0133 Q0134 Q0136 Q0137 Q0138 Q0186 both sighted (sm3 as substitute for the first five); their verdicts opened.
 - The seals of Q0139 Q0140 Q0141 Q0143 Q0157 Q0170 Q0172 Q0177 Q0179 Q0181 both sighted (sm3 as substitute); their verdicts opened.
+- Q0101: ACCEPT, sealed. Riley's m004 longitude and tau_c = 2 i sqrt(3) exact; s3/s1 = [0.0002611, 0.0004804, 0.0004991], split 0.039049, |J| = 0.00019191 with the torsor exact (H = Y Y^dagger), and the W(M) churn [0.01462, 0.01539, 0.01538] reproduce.
