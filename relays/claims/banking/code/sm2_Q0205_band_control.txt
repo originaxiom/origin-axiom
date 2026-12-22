@@ -1,0 +1,10 @@
+Lichnerowicz scal/4 = -3/2 True; N = Wirtinger gradient of C True
+charged band: largest compressed pointwise charge 0.218, max C on M 0.035688
+  eta 0.020: residual 2.9e-16, ||v||/eta 0.0000, (E - lambda - eta C(u))/eta^2 -0.0000, |rho(q)| 0.3782
+  eta 0.010: residual 2.9e-16, ||v||/eta 0.0000, (E - lambda - eta C(u))/eta^2 -0.0000, |rho(q)| 0.3782
+  eta 0.005: residual 2.9e-16, ||v||/eta 0.0000, (E - lambda - eta C(u))/eta^2 -0.0000, |rho(q)| 0.3782
+neutral band: largest compressed pointwise charge 1.5e-18; C = 0 on M and every u in M solves exactly with v = 0, omega = lambda: True
+DECISIVE: Lichnerowicz gives ||nabla q||^2 = ||D q||^2 + (3/2)||q||^2, and N(q) = T(G rho(q)) q is the gradient of C = <rho, G rho>/2: True
+DECISIVE: near a band with a nonzero compressed charge matrix, the fixed-norm stationary states exist at small eta with v = O(eta), energy lambda + eta C(u) + O(eta^2) and nonzero charge: False
+DECISIVE: on a band whose compressed charge matrices all vanish, C = 0 and the local solutions are the neutral free modes: True
+RESULT: the checks do not reproduce: ['charged band']
