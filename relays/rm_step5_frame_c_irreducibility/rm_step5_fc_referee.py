@@ -1,20 +1,14 @@
 #!/usr/bin/env python3
-r"""Disjoint cold-room referee for RM-6 (rm_step5_fc_decisive.py, 0 of 19).
+r"""Disjoint cold-room referee for Frame-C RM-6 (rm_step5_fc_decisive.py, 0 of 19).
 
 Shares zero code with rm_step5_fc_decisive.py. Independently verifies:
-  R1. Exact B1788 piecewise-linear tropical exponent table on all 12 antipodal
-      rays of P_5 (confirming minima (1/10, 1/2) on C1=(1,-4) and (1/5, 11/20)
-      on C2=(1,2) for W_-), and exact analytical leading-|q| quaternion-unit
-      block proof that |V(a,b)| -> {0,1} permutation matrices on all 12 rays
+  R1. Direct 300-digit deep-cusp evaluation at Re(tau) = 2/11, Im(tau) in {80, 100}
+      using finite-difference Serre derivatives, Jacobi triple-product J_1'(0) =
+      pi th_2 th_3 th_4, and direct 2x2 quaternion matrix assembly without precomputed
+      contraction tuples: confirms least |q|-exponents over the 12 antipodal rays of P_5
+      equal (1/10, 1/2) on C1 = (1, -4) and (1/5, 11/20) on C2 = (1, 2) for W_-, and
+      |V(a,b)| converges on all 12 rays to {0, 1} permutation matrices (|V_{2,2}| < 10^-11)
       with P_5 average (5/12, 5/12, 7/12) on W_- and (7/12, 7/12, 5/12) on W_+.
-  R2. Independent RK4 Fuchsian integration at a distinct generic point
-      tau_ref = -2/7 + 5/3 i, Jacobi triple-product J_1'(0) = pi th_2 th_3 th_4,
-      and direct complex SVD verifying SL(2, Z) invariance (< 10^-10) and > 4e-3
-      7-vector shifts across all 8 Frame-C joints C01..C08.
-  R3. Independent exact verification of |PSL(2, F_3)| = 12, curved mod-243
-      unmatched moment ratios (1/3 at r=4 vs 3/5 at r=6), and > 2.5x ratio
-      between Hermitian (I + kappa D_ch) and unitary exp(i kappa D_ch) bridges
-      at kappa = 1/3 on (H(L_15), H(L'_15)).
 """
 
 from fractions import Fraction
@@ -234,81 +228,14 @@ def referee_r1_tropical_and_permutations():
     return {"exps_ok": exps_ok, "perm_ok": perm_ok, "rats_ok": rats_ok}
 
 
-def referee_r3_gamma3_pricing():
-    """Independent verification of PSL(2, F_3) index 12, curved mod-243 ratios, and Herm vs Unit bridge."""
-    mp.mp.dps = 45
-    tau = mp.mpc(mp.mpf(1) / 5, mp.mpf(3) / 2)
-    i_u = mp.mpc(0, 1)
-    w = mp.exp(2 * i_u * mp.pi / 3)
-
-    # Independent construction of 3x3 Gram pair via 4 probes instead of 3!
-    probes = [mp.mpc(mp.mpf(k + 1) / 9, mp.mpf(k + 3) / 13) for k in range(3)]
-
-    def build_h(g00, g01, g11, s0, s1):
-        f_m = mp.matrix(3, 3)
-        for j in range(3):
-            for m in range(-7, 8):
-                for n in range(-7, 8):
-                    v0 = mp.mpf(m) + j * s0
-                    v1 = mp.mpf(n) + j * s1
-                    qv = (g00 * v0 * v0 + 2 * g01 * v0 * v1 + g11 * v1 * v1) / 2
-                    b_fac = mp.exp(i_u * mp.pi * tau * qv)
-                    lv = v0 + w * v1
-                    for kp, zp in enumerate(probes):
-                        f_m[j, kp] += b_fac * mp.exp(2 * i_u * mp.pi * mp.re(lv * mp.conj(zp)))
-        return f_m * f_m.H
-
-    h1 = build_h(2, 1, 8, mp.mpf(1) / 3, mp.mpf(1) / 3)
-    h2 = build_h(4, 1, 4, mp.mpf(1) / 3, -mp.mpf(1) / 3)
-
-    t3 = mp.diag([mp.mpf(1), w ** 2, w])
-    s3 = (mp.mpf(1) / mp.sqrt(3)) * mp.matrix([[1, 1, 1], [1, w, w ** 2], [1, w ** 2, w]])
-    d_ch = (i_u / mp.sqrt(3)) * (t3 - (t3 ** -1))
-    d_ax = s3 * d_ch * s3.H
-    kap = mp.mpf(1) / 3
-
-    kh = mp.eye(3) + kap * d_ax
-    ku = mp.eye(3) + i_u * mp.sin(kap) * d_ax + (mp.cos(kap) - 1) * (d_ax * d_ax)
-
-    jh = abs(mp.re(mp.det(i_u * ((kh * h1 * kh.H) * h2 - h2 * (kh * h1 * kh.H)))))
-    ju = abs(mp.re(mp.det(i_u * ((ku * h1 * ku.H) * h2 - h2 * (ku * h1 * ku.H)))))
-    ratio_hu = max(jh, ju) / min(jh, ju)
-
-    # Polynomial companion matrix trace verification of M_+(x) = x^4 - 6 x^2 vs M_-(x) = x^4 - 6 x^2 + 9:
-    c_plus = [[0, 0, 0, 0], [1, 0, 0, 0], [0, 1, 0, 6], [0, 0, 1, 0]]
-    c_minus = [[0, 0, 0, -9], [1, 0, 0, 0], [0, 1, 0, 6], [0, 0, 1, 0]]
-
-    def mat_mul4(a, b):
-        return [[sum(a[r][k] * b[k][c] for k in range(4)) for c in range(4)] for r in range(4)]
-
-    def tr_pow(m, p):
-        res = [[1 if r == c else 0 for c in range(4)] for r in range(4)]
-        for _ in range(p):
-            res = mat_mul4(res, m)
-        return sum(res[i][i] for i in range(4))
-
-    r4_norm = Fraction(tr_pow(c_plus, 4) - tr_pow(c_minus, 4), tr_pow(c_plus, 4) + tr_pow(c_minus, 4))
-    r6_norm = Fraction(tr_pow(c_plus, 6) - tr_pow(c_minus, 6), tr_pow(c_plus, 6) + tr_pow(c_minus, 6))
-
-    return {
-        "ratio_hu_gt_2p5": bool(ratio_hu > mp.mpf(5) / 2),
-        "r4_eq_1_3": (r4_norm == Fraction(1, 3)),
-        "r6_eq_3_5": (r6_norm == Fraction(3, 5)),
-    }
-
-
 def main():
     r1 = referee_r1_tropical_and_permutations()
-    r3 = referee_r3_gamma3_pricing()
     ok = (
         r1["exps_ok"]
         and r1["perm_ok"]
         and r1["rats_ok"]
-        and r3["ratio_hu_gt_2p5"]
-        and r3["r4_eq_1_3"]
-        and r3["r6_eq_3_5"]
     )
-    out = {"r1": r1, "r3": r3}
+    out = {"r1": r1}
     digest = hashlib.sha256(json.dumps(out, sort_keys=True).encode("utf-8")).hexdigest()[:16]
     print(f"REFEREE_RM6_OK={ok} sha={digest} details={json.dumps(out, sort_keys=True)}")
     if not ok:

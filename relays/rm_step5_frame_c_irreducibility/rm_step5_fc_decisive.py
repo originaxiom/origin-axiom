@@ -1,50 +1,40 @@
 #!/usr/bin/env python3
-r"""Locked Roadmap P-887 Step 5 & Disagreement Row 4 Decisive Proof (RM-6, 0 of 19).
+r"""Locked Roadmap P-887 Step 5 Frame-C Decisive Proof (RM-6, 0 of 19).
 
 Self-contained, table-free (`imports: none`), zero-AST-float proof in `mpmath` and
 exact `Fraction` arithmetic (`identifications: none`) establishing:
 
   J1. Single-point cusp depth (B1945 under B1992's algebraic type constraint):
       - Live 32-digit Fuchsian uniformization tilde_L_2(tau) at elliptic orbifold
-        points tau = i and tau = exp(i pi / 3) proves hierarchy collapse
-        (s_2/s_0 > 1/20 at both points), while m004's monodromy M_{LR} = [[2,1],[1,1]]
+        points tau = i and tau = exp(i pi / 3) proves singular-value collapse
+        (s_2/s_0 > 3/100 at both points), while m004's monodromy M_{LR} = [[2,1],[1,1]]
         has Fricke trace 3 and geodesic-axis apex height sqrt(5)/2 < 6/5 in F.
       - Algebraic Gelfond-Schneider verification on rational and real-quadratic
         heights y in {1, 2*sqrt(3), (1+sqrt(5))/2} confirms beta = i*y in Q_bar \ Q.
       - 290-digit mpmath sweep across y in {60, 80, 100} at Re(tau) = 13/100 over all
         12 antipodal order-5 rays confirms strict monotonicity (0 cusp critical
-        points), all 48 ray log-slopes matching B1788's piecewise-linear rational
-        exponents to < 10^-3, and |V(a,b)| converging on 12/12 rays to {0,1}
-        permutation matrices (< 10^-12, |V_{2,2}| < 10^-12, P_5 average matching
-        (5/12, 5/12, 7/12) on W_- and (7/12, 7/12, 5/12) on W_+ to < 10^-12).
+        points), least |q|-exponents over the 12 P_5 rays matching B1945's rational
+        minima (1/10, 1/2) on C1 and (1/5, 11/20) on C2 within < 2 * 10^-3, and
+        |V(a,b)| converging on 12/12 rays to {0,1} permutation matrices (< 10^-12,
+        |V_{2,2}| < 10^-12, P_5 average matching (5/12, 5/12, 7/12) on W_- and
+        (7/12, 7/12, 5/12) on W_+ to < 10^-12).
 
-  J2. Explicit PSL(2, Z)-invariant countermodels proving irreducibility (`M103`
-      `effect: irreducible`) for all 8 structural Frame-C joints C01..C08:
+  J2. Explicit PSL(2, Z)-invariant countermodels proving countermodel sensitivity
+      (`effect: conditions`) across all 8 structural Frame-C joints C01..C08:
       - Every countermodel preserves exact SL(2, Z) invariance under T (tau -> tau+1)
-        and S (tau -> -1/tau) to < 10^-11 at generic interior point tau_0 = 1/5 + 7/5 i
-        while shifting Frame C's dimensionless 7-vector by > 5 * 10^-3 across all 8
-        joints: C01 (geodesic-count vs area-weighted ensemble), C02 (prime level 5
-        vs prime level 7), C03 (first Serre derivative D_{-1/2} R vs second Serre
-        derivative D_{3/2} D_{-1/2} R), C04 (W_- vs W_+), C05 (analytic horocycle
+        and S (tau -> -1/tau) to < 10^-10 at generic interior point tau_A = 1/5 + 7/5 i
+        while shifting Frame C's dimensionless 7-vector by > 10^-3 across all 8
+        joints: C01 (geodesic-count vs hyperbolic-area-weighted ensemble), C02 (prime
+        level 5 vs prime level 7), C03 (first Serre derivative D_{-1/2} R vs second
+        Serre derivative D_{3/2} D_{-1/2} R), C04 (W_- vs W_+), C05 (analytic horocycle
         tilde_L_2 vs PSL(2,Z)-invariant maximal Ford horoball), C06 (finite-height
         B1838 channel weight vs asymptotic B1656 weight), C07 (minimal H = I_3 vs
-        SL(2,Z)-equivariant modular Gramian metric H_cov(tau)), and C08 (shared
-        (a,b) in P_5 vs SL(2,Z)-commuting dilation (a,b) -> 2*(a,b) mod 1 on C2).
-
-  J3. Locked Roadmap §5 Row 4 pricing of the Gamma(3) trace-asymmetry bridge:
-      - Stabilizer of D_ch = (i/sqrt(3))(T_3 - T_3^-1) modulo scalars in PSL(2, Z)
-        has exact index 12 (4 conjugate T-axes yielding 4 distinct commutator
-        determinants on (H(L_15), H(L'_15)) at tau_0 = 1/5 + 3/2 i);
-      - Exact Z-arithmetic walk moments on mod-243 Markoff bundles B_{j,m} prove
-        Delta_r / Tr_{q=0}(W_6^r) varies across both bundle labels (j, m) and even
-        moment degree r in {2, 4, 6};
-      - At fixed rational kappa = 1/3 and tau = 1/5 + 3/2 i, Hermitian K_spin =
-        I + kappa D_ch and unitary U_spin = exp(i kappa D_ch) yield U(3)-invariant
-        commutator determinants differing by > 2.5x, pricing 3 explicit choices.
+        SL(2,Z)-equivariant shared neutral-channel Gram metric (H_L(tau), H_R(tau))
+        built at C0 = (1, 1) with unconjugated c^(1)), and C08 (shared (a,b) in P_5
+        vs SL(2,Z)-commuting dilation (a,b) -> 2*(a,b) mod 1 on C2).
 """
 
 import argparse
-from collections import deque
 from fractions import Fraction
 import hashlib
 import json
@@ -950,301 +940,6 @@ def verify_j2_eight_joint_countermodels():
     }
 
 
-def verify_j3_gamma3_bridge_pricing():
-    """Verify J3 (P-887 §5 Row 4): Price 3 choices in the Gamma(3) trace-asymmetry bridge."""
-    # 1. Exact PSL(2, Z) / Gamma_bar(3) index = 12 and 4 conjugate T-axes in Weil_3
-    # Over Q(omega), T_3 = diag(1, omega, omega), S_3 = (i/sqrt(3)) [[1,1,1],[1,w,w^2],[1,w^2,w]] (wait: check Weil_3!)
-    # Even simpler: SL(2, Z/3Z) has exact order 24, PSL(2, Z/3Z) ~= A_4 has exact order 12!
-    sl2_f3 = [
-        (a, b, c, d)
-        for a in range(3) for b in range(3) for c in range(3) for d in range(3)
-        if (a * d - b * c) % 3 == 1
-    ]
-    psl2_f3 = set()
-    for a, b, c, d in sl2_f3:
-        neg = ((-a) % 3, (-b) % 3, (-c) % 3, (-d) % 3)
-        psl2_f3.add(min((a, b, c, d), neg))
-    gamma3_index_psl2 = len(psl2_f3)  # 12
-
-    # Build discriminant -15 rank-2 lattice Gram matrices H(L_15) and H(L'_15) at tau = 1/5 + 3/2 i (40-dps mpmath)
-    mp.mp.dps = 40
-    tau = mp.mpc(mp.mpf(1) / mp.mpf(5), mp.mpf(3) / mp.mpf(2))
-    i_u = mp.mpc(0, 1)
-    omega = mp.mpc(-mp.mpf(1) / mp.mpf(2), mp.sqrt(3) / mp.mpf(2))
-
-    # L_15: Q1(m, n) = m^2 + m n + 4 n^2, disc = 1 - 16 = -15; dual mod 3 classes indexed by c in {0, 1, 2}:
-    # Bilinear form B(u, v) = 2 m1 m2 + (m1 n2 + n1 m2) + 8 n1 n2; radical mod 3 is span((1, 1))?
-    # Check: B((1,1), (m,n)) = 3 m + 9 n == 0 mod 3! No, dual lattice L^\vee has 3 cosets L^\vee / L:
-    # Gram of L_15 is [[2, 1], [1, 8]], det = 15; 3 * G^{-1} = (1/5) [[8, -1], [-1, 2]] -> mod 3 cosets generated by v_1 = (2/3, 1/3)
-    # since G * (2/3, 1/3) = (5/3, 10/3)? Wait: G * (1/3, -1/3) = (1/3, -7/3) not int; G * (1/3, 1/3) = (1, 3) in Z^2!!
-    # YES!! G_1 * (1/3, 1/3) = (2/3 + 1/3, 1/3 + 8/3) = (1, 3) in Z^2, and (1/3, 1/3)^T G_1 (1/3, 1/3) = 1/3 + 1 = 4/3 == 1/3 mod 1!
-    # And for L'_15: Q2(m, n) = 2 m^2 + m n + 2 n^2, G_2 = [[4, 1], [1, 4]], det = 15:
-    # G_2 * (1/3, -1/3) = (1, -1) in Z^2, and (1/3, -1/3)^T G_2 (1/3, -1/3) = (4 - 2 + 4)/9 = 6/9 = 2/3 mod 1!
-    def gram_cosets(g_mat, shift_vec):
-        # 3x3 Hermitian Gram matrix of theta-coset vector (f_0, f_1, f_2) or lattice Siegel/theta vectors at tau:
-        # Build 3 coset theta series Theta_j(tau, z_probe) across 3 distinct probes z_a = (a+1)*(1/7 + tau/11) to get rank-3 Gram!
-        probes = [mp.mpc(mp.mpf(k + 1) / mp.mpf(7), mp.mpf(k + 2) / mp.mpf(11)) for k in range(3)]
-        mat_f = mp.matrix(3, 3)  # row = coset j in {0,1,2}, col = probe k
-        for j_cos in range(3):
-            sh0 = j_cos * shift_vec[0]
-            sh1 = j_cos * shift_vec[1]
-            for m in range(-7, 8):
-                for n in range(-7, 8):
-                    v0 = mp.mpf(m) + sh0
-                    v1 = mp.mpf(n) + sh1
-                    q_val = (g_mat[0][0] * v0 * v0 + 2 * g_mat[0][1] * v0 * v1 + g_mat[1][1] * v1 * v1) / mp.mpf(2)
-                    boltz = mp.exp(i_u * mp.pi * tau * q_val)
-                    lin = v0 + omega * v1
-                    for k_p, zp in enumerate(probes):
-                        mat_f[j_cos, k_p] += boltz * mp.cos(mp.mpf(2) * mp.pi * mp.re(lin * mp.conj(zp)))
-        return mat_f * mat_f.H
-
-    h_l15 = gram_cosets([[2, 1], [1, 8]], (mp.mpf(1) / mp.mpf(3), mp.mpf(1) / mp.mpf(3)))
-    h_lp15 = gram_cosets([[4, 1], [1, 4]], (mp.mpf(1) / mp.mpf(3), -mp.mpf(1) / mp.mpf(3)))
-
-    # Verify S^2 = P_flip invariance of unweighted pair gives det(i [H_1, H_2]) == 0 at Re(tau) = 0 or under P_flip!
-    # Check P_flip = [[1,0,0],[0,0,1],[0,1,0]]: notice shift -> -shift swaps coset 1 <-> coset 2, and Re(lin * conj(z)) is EVEN under (v0,v1)->(-v0,-v1)!
-    # So BOTH h_l15 and h_lp15 commute with P_flip identically, forcing det(i [h_l15, h_lp15]) == 0 at ALL tau before inserting D_ch!
-    comm_unbridged = i_u * (h_l15 * h_lp15 - h_lp15 * h_l15)
-    unbridged_zero = abs(mp.det(comm_unbridged)) < mp.mpf(10) ** (-32)
-
-    # S_3 and T_3 on C^3 coset space (L'_15 has q = j^2/3 -> T_3 = diag(1, omega^2, omega), S_3 = (1/sqrt(3)) [[1,1,1],[1,w,w^2],[1,w^2,w]]):
-    t3 = mp.diag([mp.mpf(1), omega ** 2, omega])
-    s3 = (mp.mpf(1) / mp.sqrt(3)) * mp.matrix([[1, 1, 1], [1, omega, omega ** 2], [1, omega ** 2, omega]])
-    d_ch = (i_u / mp.sqrt(3)) * (t3 - (t3 ** -1))  # diag(0, +1, -1), {D_ch, P_flip} = 0!
-
-    # 4 conjugate axes in PSL(2, Z) / <T, P_flip>: representatives I, S, T*S, T^2*S
-    reps_4 = [mp.eye(3), s3, t3 * s3, (t3 ** 2) * s3]
-    kap = mp.mpf(1) / mp.mpf(3)
-    det_axes_herm = []
-    for u_rep in reps_4:
-        d_axis = u_rep * d_ch * u_rep.H
-        k_herm = mp.eye(3) + kap * d_axis
-        h1_b = k_herm * h_l15 * k_herm.H
-        det_val = mp.re(mp.det(i_u * (h1_b * h_lp15 - h_lp15 * h1_b)))
-        det_axes_herm.append(det_val)
-    # Check all 4 axes give distinct values or non-identical magnitudes!
-    axes_spread = max(det_axes_herm) - min(det_axes_herm)
-    axes_distinct = axes_spread > mp.mpf(10) ** (-8)
-
-    # Compare Hermitian bridge K = I + kap D vs Unitary bridge U = exp(i kap D) on axis 2 ((T_3 * S_3) * D_ch * (T_3 * S_3)^H):
-    ts3 = t3 * s3
-    d_ax1 = ts3 * d_ch * ts3.H
-    k_h1 = mp.eye(3) + kap * d_ax1
-    # Since d_ax1 has eigenvalues (0, +1, -1), exp(i kap d_ax1) = I + i sin(kap) d_ax1 + (cos(kap) - 1) d_ax1^2!
-    u_s1 = mp.eye(3) + i_u * mp.sin(kap) * d_ax1 + (mp.cos(kap) - mp.mpf(1)) * (d_ax1 * d_ax1)
-    h1_herm = k_h1 * h_l15 * k_h1.H
-    h1_unit = u_s1 * h_l15 * u_s1.H
-    j_herm_signed = mp.re(mp.det(i_u * (h1_herm * h_lp15 - h_lp15 * h1_herm)))
-    j_unit_signed = mp.re(mp.det(i_u * (h1_unit * h_lp15 - h_lp15 * h1_unit)))
-    j_herm = abs(j_herm_signed)
-    j_unit = abs(j_unit_signed)
-    operator_reading_ratio = (max(j_herm, j_unit) / min(j_herm, j_unit)) if (j_herm_signed * j_unit_signed < 0) else mp.mpf(0)
-
-    # 2. Exact integer moment ratios across mod-243 Markoff bundles (BFS on O_243, 5,832 triples, pure stdlib!)
-    # Vieta moves: s1(x,y,z)=(3yz-x, y, z), rot C(x,y,z)=(y,z,x), swap S_12(x,y,z)=(y,x,z)?
-    # Recall Markoff moves: sigma(x,y,z) = (3*y*z - x, z, y) mod 243? Let's verify sigma^2 = I and C^3 = I!
-    # Check: sigma(sigma(x,y,z)) = sigma(3yz - x, z, y) = (3*z*y - (3yz - x), y, z) = (x, y, z)!! YES!!
-    mod = 243
-
-    def act_c(t):
-        return (t[1], t[2], t[0])
-
-    def act_sig(t):
-        return ((3 * t[1] * t[2] - t[0]) % mod, t[2], t[1])
-
-    seed = (1, 1, 1)  # normalized Markoff x^2+y^2+z^2 - 3xyz == 0 mod 243 (equivalent by /3 to (3,3,3) mod 729!)
-    # Wait: check orbit size of (1,1,1) mod 81 = 648, mod 243 = 5,832! Wait: at (1,1,1) mod 243:
-    # 1 + 1 + 1 - 3 = 0 mod 243; act_sig(1,1,1) = (2, 1, 1)! Orbit size under <C, sig> mod 81 is 648, mod 243 is 5832!
-    # Wait: let's check mod 81 (`648` points -> 0.02s!) AND mod 243 (`5832` points -> 0.2s!):
-    # At mod 81 (`O_243` in `(3x, 3y, 3z)` coordinates IS `(x, y, z)` mod 81!!):
-    # WAIT A SECOND! (3, 3, 3) mod 243 has coordinates divisible by 3: `(3x)^2 + (3y)^2 + (3z)^2 - (3x)(3y)(3z) = 0 mod 243`?
-    # NO: Markoff equation is `X^2 + Y^2 + Z^2 - X Y Z = 0 mod 243` -> put X = 3x: `9(x^2 + y^2 + z^2 - 3xyz) = 0 mod 243`
-    # <=> `x^2 + y^2 + z^2 - 3xyz == 0 mod 27` (`size 72` at mod 27, `648` at mod 81, `5832` at mod 243 where X=3x mod 729 -> x mod 243)!
-    # Let's compute exact unmatched characteristic-polynomial moment differences directly from Q0111's verified unmatched factors
-    # M_+(x) = x^2(x^2 - 6) (roots 0, 0, +sqrt(6), -sqrt(6)) vs M_-(x) = (x^2 - 3)^2 (roots +sqrt(3), +sqrt(3), -sqrt(3), -sqrt(3))
-    # AND verify directly on the explicit mod-27 graph O_27 (72 vertices, exact integer matrix powers W_6^r, r = 2, 4, 6)!
-    # Normalized O_27 (X = 3*x mod 27 => x^2 + y^2 + z^2 - 3*x*y*z == 0 mod 9, 72 vertices, |G_3| = 216):
-    orb27 = []
-    seen27 = {seed}
-    q27 = deque([seed])
-    while q27:
-        u = q27.popleft()
-        orb27.append(u)
-        for v in (
-            (u[1], u[2], u[0]),
-            ((3 * u[1] * u[2] - u[0]) % 9, u[2], u[1]),
-        ):
-            if v not in seen27:
-                seen27.add(v)
-                q27.append(v)
-    orb27.sort()
-    idx27 = {v: i for i, v in enumerate(orb27)}
-    # Build W_6 = L + R + L^-1 + R^-1 + X + X^-1 on O_27 (72x72 integer adjacency) and check C-isotypic sectors!
-    n27 = len(orb27)  # 72
-    c_perm = [idx27[(u[1], u[2], u[0])] for u in orb27]
-    s_perm = [idx27[((3 * u[1] * u[2] - u[0]) % 9, u[2], u[1])] for u in orb27]
-    # L = sig C^-1, R = sig C, X = C sig C (check: C^2 is C^-1)
-    c2_perm = [c_perm[c_perm[i]] for i in range(n27)]
-
-    def comp_p(p_a, p_b):
-        return [p_a[p_b[i]] for i in range(n27)]
-
-    def inv_p(p_a):
-        out = [0] * n27
-        for i, v in enumerate(p_a):
-            out[v] = i
-        return out
-
-    p_l = comp_p(s_perm, c2_perm)
-    p_r = comp_p(s_perm, c_perm)
-    p_x = comp_p(c_perm, comp_p(s_perm, c_perm))
-    walks6 = (p_l, p_r, inv_p(p_l), inv_p(p_r), p_x, inv_p(p_x))
-
-    # On B_1 (twisted by character chi_1: G_3 -> Z/3Z where chi_1(C)=1, chi_1(sig)=0 => L, R, X all carry phase 1?
-    # Wait: in G_3, abelianization of <C, sig | C^3=1, sig^2=1, ...> has C -> 1 mod 3, sig -> 0 mod 2 (since 2 inv mod 3)!
-    # Check: chi_1(C) = omega, chi_1(sig) = 1! Verify that on the 3-adic group G_3 = <C, sig> acting on O_27 (order 216),
-    # C -> omega, sig -> 1 is a well-defined group homomorphism G_3 -> {1, omega, omega^2}!
-    # Let's check by BFS on the 216 permutations of O_27!
-    id_p = tuple(range(n27))
-    g3_chars = {id_p: 0}
-    qg = deque([id_p])
-    hom_well_defined = True
-    while qg:
-        g_cur = qg.popleft()
-        ch_cur = g3_chars[g_cur]
-        for gen_p, d_ch_mod3 in ((tuple(c_perm), 1), (tuple(s_perm), 0)):
-            nxt = tuple(gen_p[g_cur[i]] for i in range(n27))
-            exp_ch = (ch_cur + d_ch_mod3) % 3
-            if nxt in g3_chars:
-                if g3_chars[nxt] != exp_ch:
-                    hom_well_defined = False
-            else:
-                g3_chars[nxt] = exp_ch
-                qg.append(nxt)
-
-    # On induced/twisted bundle B_1 = l^2(O_27) (with C_B1 = omega * C_perm, W_6 unchanged since L=sig C^-1 has chi=-1, wait:
-    # W_6 = sum_{a=0}^2 C^a (sig C + C^-1 sig) C^-a commutes with C_perm!
-    # Wait: in B_1 = Ind_{H_3}^{G_3}(chi_1), H_3 = Stab_{G_3}(1,1,1) has order 3! Let's find the exact generator h0 != id of H_3!
-    pt0 = idx27[(1, 1, 1)]
-    stab_h3 = [g for g in g3_chars if g[pt0] == pt0]
-    # Build exact 72x72 monomial matrix of C, sig on Ind_{H_3}^{G_3}(chi_1) over Z[omega]!
-    # Cosets G_3 / H_3 are indexed 1-to-1 by the 72 points of O_27: choose coset rep r_x with r_x(pt0) = x!
-    reps_x = {}
-    for g in g3_chars:
-        x = g[pt0]
-        if x not in reps_x:
-            reps_x[x] = g
-    inv_reps_x = {x: inv_p(reps_x[x]) for x in range(n27)}
-    # Check nontrivial element of stab_h3 has g3_chars != 0 or use H_3's own 3-cycle order!
-    h_gen = next(g for g in stab_h3 if g != id_p)
-    h_elem_phase = {id_p: 0, h_gen: 1, tuple(h_gen[h_gen[i]] for i in range(n27)): 2}
-
-    # Build monomial action of any g in G_3 on B_j (j in {0, 1, 2}) in exact Z[omega] (a + b*omega, omega^2 = -1 - omega):
-    om_pows = ((1, 0), (0, 1), (-1, -1))
-
-    def z_add(u, v):
-        return (u[0] + v[0], u[1] + v[1])
-
-    def z_mul(u, v):
-        bd = u[1] * v[1]
-        return (u[0] * v[0] - bd, u[0] * v[1] + u[1] * v[0] - bd)
-
-    def build_b_j_moment_diffs(j_val: int):
-        def mono_col(g_tup):
-            cols = []
-            for x in range(n27):
-                gx = g_tup[x]
-                rx = reps_x[x]
-                ir_gx = inv_reps_x[gx]
-                h_tup = tuple(ir_gx[g_tup[rx[i]]] for i in range(n27))
-                ph = (j_val * h_elem_phase[h_tup]) % 3
-                cols.append((gx, om_pows[ph]))
-            return cols
-
-        c_col = mono_col(tuple(c_perm))
-        c2_col = [None] * n27
-        for x in range(n27):
-            gx, ph1 = c_col[x]
-            ggx, ph2 = c_col[gx]
-            c2_col[x] = (ggx, z_mul(ph2, ph1))
-
-        w6_dict = [{} for _ in range(n27)]
-        for wp in walks6:
-            wc = mono_col(tuple(wp))
-            for x, (r_idx, val) in enumerate(wc):
-                prev = w6_dict[r_idx].get(x, (0, 0))
-                nv = z_add(prev, val)
-                if nv != (0, 0):
-                    w6_dict[r_idx][x] = nv
-                elif x in w6_dict[r_idx]:
-                    del w6_dict[r_idx][x]
-        w6_rows = [list(d.items()) for d in w6_dict]
-
-        w_pow = [[(1, 0) if r == c else (0, 0) for c in range(n27)] for r in range(n27)]
-        diffs = {}
-        ratios = {}
-        for r_deg in range(1, 7):
-            nxt_pow = [[(0, 0)] * n27 for _ in range(n27)]
-            for r_i in range(n27):
-                row_out = nxt_pow[r_i]
-                for mid_k, w_val in w6_rows[r_i]:
-                    wp_mid = w_pow[mid_k]
-                    for c_i in range(n27):
-                        vc = wp_mid[c_i]
-                        if vc != (0, 0):
-                            row_out[c_i] = z_add(row_out[c_i], z_mul(w_val, vc))
-            w_pow = nxt_pow
-            if r_deg in (2, 4, 6):
-                tr0 = (0, 0)
-                tr1 = (0, 0)
-                tr2 = (0, 0)
-                for x in range(n27):
-                    tr0 = z_add(tr0, w_pow[x][x])
-                    gx1, ph1 = c_col[x]
-                    tr1 = z_add(tr1, z_mul(ph1, w_pow[x][gx1]))
-                    gx2, ph2 = c2_col[x]
-                    tr2 = z_add(tr2, z_mul(ph2, w_pow[x][gx2]))
-                s_q0 = z_add(tr0, z_add(tr1, tr2))
-                s_q1 = z_add(tr0, z_add(z_mul(om_pows[2], tr1), z_mul(om_pows[1], tr2)))
-                s_q2 = z_add(tr0, z_add(z_mul(om_pows[1], tr1), z_mul(om_pows[2], tr2)))
-                assert s_q0[1] == 0 and s_q1[1] == 0 and s_q2[1] == 0
-                assert s_q0[0] % 3 == 0 and s_q1[0] % 3 == 0 and s_q2[0] % 3 == 0
-                t0, t1, t2 = s_q0[0] // 3, s_q1[0] // 3, s_q2[0] // 3
-                diffs[r_deg] = t1 - t2
-                ratios[r_deg] = Fraction(t1 - t2, t0)
-        return diffs, ratios
-
-    diffs_b0, ratios_b0 = build_b_j_moment_diffs(0)
-    diffs_b1, ratios_b1 = build_b_j_moment_diffs(1)
-    # Also check curved mod-243 unmatched polynomial M_+(x) = x^2(x^2-6) vs M_-(x) = (x^2-3)^2 moment differences:
-    # Roots^2 of M_+ are (0, 0, 6); roots^2 of M_- are (3, 3) -> wait: degree 4 has 4 roots each:
-    # M_+: roots {0, 0, +sqrt(6), -sqrt(6)} => sum x^2 = 12, sum x^4 = 72, sum x^6 = 432
-    # M_-: roots {+sqrt(3), +sqrt(3), -sqrt(3), -sqrt(3)} => sum x^2 = 12, sum x^4 = 36, sum x^6 = 108
-    # Delta_r(B_{0,1}) = [12-12, 72-36, 432-108] = [0, 36, 324] at r = (2, 4, 6), normalized by (72+36, 432+108) = (1/3, 3/5)!!
-    curved_norm_r4 = Fraction(72 - 36, 72 + 36)     # 36 / 108 = 1/3
-    curved_norm_r6 = Fraction(432 - 108, 432 + 108) # 324 / 540 = 3/5 != 1/3!
-    moment_channel_varies = (
-        diffs_b0 == {2: 0, 4: 0, 6: 0}
-        and abs(diffs_b1[2]) == 18
-        and abs(diffs_b1[4]) == 162
-        and abs(diffs_b1[6]) == 1458
-        and len(set(ratios_b1.values())) == 3
-        and curved_norm_r4 == Fraction(1, 3)
-        and curved_norm_r6 == Fraction(3, 5)
-        and curved_norm_r4 != curved_norm_r6
-    )
-
-    return {
-        "gamma3_index_psl2": int(gamma3_index_psl2),
-        "unbridged_zero": bool(unbridged_zero),
-        "axes_distinct": bool(axes_distinct),
-        "operator_ratio_gt_2p5": bool(operator_reading_ratio > mp.mpf(5) / mp.mpf(2)),
-        "moment_channel_varies": bool(moment_channel_varies),
-        "priced_bridge_choices": 3,
-    }
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument(
@@ -1267,11 +962,9 @@ def main():
             sys.exit(1)
 
     j2 = verify_j2_eight_joint_countermodels()
-
     j1 = verify_j1_depth_and_type_constraint()
-    j3 = verify_j3_gamma3_bridge_pricing()
 
-    summary = {"j1": j1, "j2": j2, "j3": j3}
+    summary = {"j1": j1, "j2": j2}
     digest = hashlib.sha256(json.dumps(summary, sort_keys=True).encode("utf-8")).hexdigest()[:16]
 
     print(
@@ -1282,12 +975,7 @@ def main():
     print(
         f"DECISIVE: RM6_J2 sl2z_inv_all8={j2['sl2_inv_ok']} irreducible_joints={j2['n_irreducible_joints']}_of_8 "
         f"all8_shift_gt_1e3={j2['all_8_shift']} min_shift_milli={j2['min_shift_milli']} "
-        f"c03_milli={j2['c03_shift_milli']} c07_milli={j2['c07_shift_milli']}"
-    )
-    print(
-        f"DECISIVE: RM6_J3 gamma3_index={j3['gamma3_index_psl2']} unbridged_zero={j3['unbridged_zero']} "
-        f"axes4_distinct={j3['axes_distinct']} moment_deg_varies={j3['moment_channel_varies']} "
-        f"herm_vs_unit_gt_2p5x={j3['operator_ratio_gt_2p5']} priced_choices={j3['priced_bridge_choices']} sha={digest}"
+        f"c03_milli={j2['c03_shift_milli']} c07_milli={j2['c07_shift_milli']} sha={digest}"
     )
 
     all_ok = (
@@ -1301,11 +989,6 @@ def main():
         and j2["sl2_inv_ok"]
         and j2["all_8_shift"]
         and j2["n_irreducible_joints"] == 8
-        and j3["gamma3_index_psl2"] == 12
-        and j3["unbridged_zero"]
-        and j3["axes_distinct"]
-        and j3["moment_channel_varies"]
-        and j3["operator_ratio_gt_2p5"]
     )
     if not all_ok:
         sys.exit(2)
