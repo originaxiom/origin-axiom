@@ -5,7 +5,7 @@
  "commit": "802566510c1891cdb09d2a4866be5a9ca13cf7d6",
  "card_path": "relays/claims/CLAIM_2026-12-04_physical_paired_temporal_source.md",
  "title": "Equal occupation of the conjugate Dirac pair cancels the minimal temporal source",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -33,6 +33,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-22T15:58:08Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "87f960fcda49e9491bb0237b4095d7d05af69994398d90a6d619a950caf376f1"

@@ -5,7 +5,7 @@
  "commit": "97327040b86a7c6979b38d5930fcf07af933cf0b",
  "card_path": "relays/claims/CLAIM_2026-12-04_physical_stationary_band.md",
  "title": "The joined Dirac–Gauss model admits small nonzero stationary matter states",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-22T15:58:08Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "95b7d8a72da0821d43bf88c48bbdd562676a20f508b3a5ad7b08648cfe334863"
