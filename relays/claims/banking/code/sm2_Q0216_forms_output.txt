@@ -1,0 +1,8 @@
+invariant (commutant, symmetric forms): geometric (21, 15), joined (7, 7)
+sectors: Lambda^2 W_13 = P_2 + P_6 + P_10, all real and distinct True; covers (index, cusps) [(312, 24), (104, 8), (312, 24)]; relative character {-6: 1300, 0: 13000, 6: 1300}
+hyperbolic traces in Z[omega] shorter than 4 cosh L = 7 + sqrt 21: 14, all with relative character 0: True
+DECISIVE: the Weil character on all 15600 elements, Lambda^2 W_13 = P_2 + P_6 + P_10 real and distinct, and 15 and 7 invariant symmetric forms (commutants 21 and 7): True
+DECISIVE: Riley's a, b generate SL(2, F_25); the three sectors have equal peripheral spectra 1 + reg, exchanged by Frobenius as 2 <-> 10, with covers 312, 104, 312 and cusps 24, 8, 24: True
+DECISIVE: chi_2 + chi_10 - 2 chi_6 takes -6, 0, 6 on 1300, 13000, 1300 elements, and ab with 4 cosh L = 7 + sqrt 21 is the shortest hyperbolic element where it is nonzero: True
+NOT ON THE CARD: a class of principles or a pair of countermodels for S01 (a flat bundle on the fibre); both registers are flat by hypothesis
+RESULT: RETURN: the mathematics reproduces; the effect 'irreducible' is not proved for S01 or P-887
