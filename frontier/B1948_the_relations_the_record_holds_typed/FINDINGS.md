@@ -78,3 +78,8 @@ no measured number is newly compared, and every data status is the record's own.
 
 - That the inventory is complete beyond the record's governing tables and the arcs named.
 - Any new comparison with data.
+
+## Dated note — 2026-12-22 (S306q)
+
+ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
+Review 98, its next step run or the arc closed with a dated verdict).

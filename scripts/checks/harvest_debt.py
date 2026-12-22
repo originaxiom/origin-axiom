@@ -238,6 +238,14 @@ SEATS = [
     # out here; Review 95's lane test found it outside the gate
     dict(key="sm3", label="banking seat substitute (sm3, on sm3/banking)", branch="sm3/banking",
          remotes=("origin",), cell=("sm3",)),
+    # ADDED 2026-12-22 (S306q; P-887): two branches that appeared while main was away (2026-12-03 to 2026-12-22). The agy
+    # seat's pure-listening campaigns QHC-1 to QHC-8, cut from main at accc41a68 (no status file of its own), and a one-off
+    # assistant session run for the author on 2026-12-20 that calls itself "a relay for main to harvest or reject" (its
+    # branch is found by its last path segment, as `_resolve_branch` does)
+    dict(key="agyqhc", label="the agy seat's QHC listening campaigns (on agy/qhc-listening-2026-12)",
+         branch="agy/qhc-listening-2026-12", remotes=("origin",), cell=("agyqhc",)),
+    dict(key="kappa", label="the author's assistant session of 2026-12-20 (on kappa-obstruction-attack-2026-12-20)",
+         branch="kappa-obstruction-attack-2026-12-20", remotes=("origin",), cell=("kappa",)),
     # NOTED 2026-11-18 (the web seat's W-H1, G3; P-865): the branches `review-82/read` and `review-83/read` are not listed
     # here, by decision and not by oversight.  They are main's own reading copies, cut by main at a review's opening with
     # planted faults and never written to by a seat; a later push to either would be main's own act, recorded in that

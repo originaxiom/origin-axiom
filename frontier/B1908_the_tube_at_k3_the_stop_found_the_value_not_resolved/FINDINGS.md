@@ -83,3 +83,8 @@ python3 -B monodromy_exact.py          # seconds
 python3 -B k3_extrapolation.py         # reads runs/
 python3 -B tube_driver_k3.py 3 120     # k and the grid; the mesher takes an hour and more per member, setup included
 ```
+
+## Dated note — 2026-12-22 (S306q)
+
+ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
+Review 98, its next step run or the arc closed with a dated verdict).

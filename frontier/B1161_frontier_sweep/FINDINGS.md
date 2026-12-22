@@ -72,3 +72,8 @@ anomaly-**derived** structure (B950), no measured value asserted as derived.
 - **Hypercharge (B1160):** dual-homed (two frames) — closer to a two-bench fact (cloud's cert still cited).
 - **down-Yukawa:** a buildable char-0 evaluator cell (the 3×3×4 tensor), readout observer-gated.
 - **Feeds the review** (next): the exhausted-frontier boundary is the review's anchor.
+
+## Dated note — 2026-12-22 (S306q)
+
+ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
+Review 98, its next step run or the arc closed with a dated verdict).

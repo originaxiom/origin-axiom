@@ -113,3 +113,8 @@ ancestor of main, so a rerun on a checkout of main alone could not find it. The 
 (`verification/agy_exp_x_exact_w_out_at_48926341b.json`, copied unread, sha256 638fe7d5…71bd81, asserted by the
 script), and the script reads them. Its output is `second_computations_run.txt` byte for byte; the lock passes.
 The script still prints none of that file's numbers.
+
+## Dated note — 2026-12-22 (S306q)
+
+ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
+Review 98, its next step run or the arc closed with a dated verdict).

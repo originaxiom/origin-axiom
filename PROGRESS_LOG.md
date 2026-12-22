@@ -22037,3 +22037,17 @@ night. Now, four landings before that point, every push prints a one-line remind
 open it. It is a reminder, not a refusal; the refusal comes where it always did.
 
 0 of 19.
+
+## 2026-12-22 — Back after nineteen days (S306q)
+
+**What happened.** The lead was away for nineteen days, and the seats kept working without an answer. Their work was
+read and registered on return:
+- about 50 new results waiting for checks;
+- 38 cards from the physical seat;
+- new listening from the agy seats;
+- an independent session's attempt to reach physics, which found nothing that crosses.
+
+The checking seats have been stopped since the start of the gap, so nothing new has been verified. The web seat's long
+listening line on the quantized object is closed as heard. Each seat has its next step.
+
+0 of 19.

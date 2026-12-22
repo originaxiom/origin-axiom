@@ -78,3 +78,8 @@ the smallest diagonal |V| ≥ 0.9.
 `EXPECTATIONS_HASHED.md`. The lock is `verification/test_b1969_form.py`.
 
 0 of 19.
+
+## Dated note — 2026-12-22 (S306q)
+
+ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
+Review 98, its next step run or the arc closed with a dated verdict).

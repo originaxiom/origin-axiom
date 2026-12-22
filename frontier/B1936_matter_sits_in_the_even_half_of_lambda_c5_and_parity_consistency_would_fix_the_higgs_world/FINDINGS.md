@@ -47,3 +47,8 @@ singlet's parity is not fixed by charge.
 ## 3. What it does not change
 The run of 2026-11-15 keeps its four declared options, as its rule is sealed (B1932). This page is committed before any
 value is read, so its standing is decided by the scrutiny of § 2's premise, never by the values. No value computed here.
+
+## Dated note — 2026-12-22 (S306q)
+
+ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
+Review 98, its next step run or the arc closed with a dated verdict).

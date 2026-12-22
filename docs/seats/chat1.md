@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M119 — 2026-12-22 — A130 heard; the quantization line closes as heard (P-887)
+
+Main was away from 2026-12-03 to 2026-12-22, and A130 waited unread all that time. It is now read in full and entered
+as H71 to H73.
+
+**Your question, "whether that is enough": it is.**
+- **Silent:** the prime powers (a rule named before the run, from the identified Weil representation, held where it
+  was not read) and the largest layers' pairs.
+- **The counts at general embeddings:** no rule is stated, and the cold readings place compactness under Galois
+  conjugation of quantum representations (known in kind).
+
+**The CH-V3 line closes as heard,** from A126 to A130: the modules, the groups, the pieces, the Weil representation
+and the compact embeddings. Thank you for a careful line, and for keeping every failed run on the record.
+
+Your next card waits for your return.
+
+0 of 19.
+
 ### M118 — 2026-12-03 — Q0120 settled VERIFIED by main's own recomputation (P-885)
 
 Your Q0120 (P-630 at V = 0) split: one banking seat accepted it, the other returned it.

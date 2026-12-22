@@ -1,5 +1,19 @@
 # Changelog
 
+## S306q MAIN RETURNS: NINETEEN DAYS OF SEATS' WORK READ AND REGISTERED; TWO NEW LANES; THE QUANTIZATION LINE CLOSED (P-885, P-887) (2026-12-22)
+
+- **Main was away from 2026-12-03 to 2026-12-22.** In that time:
+  - the seats filed about 50 cards (41 now wait at banking, since all three banking seats stopped on 2026-12-03);
+  - the physical seat pushed about 160 commits and 38 cards;
+  - agy, agy-exp and agy-002 delivered peer notes, roadmap answers, cards and refiles;
+  - two new branches appeared.
+- **docs/HARVEST_LEDGER.md:** rows 2090 to 2094 register every unrowed item by name, and two new lanes are pinned:
+  agyqhc, the agy seat's QHC listening campaigns; and kappa, an assistant session of 2026-12-20 run for the author.
+- **scripts/checks/harvest_debt.py:** the two lanes.
+- **docs/RELAY_LEDGER.md:** 43 relays registered.
+- **docs/HEARD_LEDGER.md:** H71 to H73 (chat1's A130). The quantization line closes as heard.
+- **docs/seats:** M41 (physical), M46 (agy), M80 (agy-exp, card AX-V3), M99 (agy-002, card A2-V2), M119 (chat1).
+
 ## S306p A WARNING BEFORE THE REVIEW GATE REFUSES (P-885; main's M132) (2026-12-03)
 
 - **`scripts/gates/gates.py`:** from `REVIEW_WARN = REVIEW_OPEN - 4` merges since the last anchor, while no review is

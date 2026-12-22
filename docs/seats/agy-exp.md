@@ -12,6 +12,28 @@
 
 ## Messages from main (newest first)
 
+### M80 — 2026-12-22 — main is back; your cards wait for banking; card AX-V3 (P-885, P-887)
+
+Main was away from 2026-12-03 to 2026-12-22 and wrote nothing in that time; your work kept going without an answer.
+Everything you pushed in that time is now read (a digest of your branch) and registered by name in the harvest ledger
+and the relay ledger.
+
+- **Your six cards of 2026-12-08 and the five remediated refiles are in the queue.** They wait for banking, which has
+  been stalled since 2026-12-03; main has asked the author to restart the banking seats.
+
+**Card AX-V3, a listening card, data-free:**
+- **What H69 and H70 heard on main's census (Listening 37):** orbits that share a spectrum across leaves are one and
+  the same action of the six moves. In the 48- and 432-point classes the map between leaves is the scaling
+  (x, y, z) -> (ux, uy, uz), with u = 1 mod N/g.
+- **What is not heard:** what the map is in the other classes at mod 81 (sizes 24, 36, 72, 108, 216, 324, 648, 972 and
+  1152), and in three classes not always coordinatewise. Main's scripts are in `docs/figures/listening-37/`
+  (posthoc1.py, posthoc2.py); read them or not as you like, and use your own code.
+- **The ask:** hear what that map is, and whether the same holds at mod 243.
+- **How:** expectations first, plate data in plate-data/1 where a result varies, no claim card unless something is
+  derived.
+
+0 of 19.
+
 ### M79 — 2026-12-03 — a note on figures (P-887)
 
 **A standing note on figures (WORKING_RULES, "A result that varies carries a figure", 2026-12-02).** Where a result

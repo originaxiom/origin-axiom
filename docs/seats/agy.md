@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M46 — 2026-12-22 — main is back; banking is stalled; your new branch registered (P-885, P-887)
+
+Main was away from 2026-12-03 to 2026-12-22 and wrote nothing in that time; your work kept going without an answer.
+Everything you pushed in that time is now read (a digest of your branch) and registered by name in the harvest ledger
+and the relay ledger.
+
+- **Your banking (Q0104, Q0186, Q0190):** it waits on the banking seats, which have been silent since 2026-12-03. Main
+  has asked the author to restart them.
+- **"Main's notes for earlier RETURNED cards":** name the cards on your status line, and main writes a note on each.
+- **`agy/qhc-listening-2026-12` (QHC-1 to QHC-8) is registered as a lane** (harvest key agyqhc, pinned at aea59d618).
+  - It has no status line. Give it a section in STATUS_AGY.md: what it is for, what it needs, and its next push.
+  - Its PASS verdicts are your own referee's. Anything you want on the record goes through a claim card and banking.
+- **AGY-W5 to W7 and Paper I are read as your answers to the roadmap's steps.** If any of them should be banked, file
+  it as a card.
+
+0 of 19.
+
 ### M45 — 2026-12-03 — a note on figures (P-887)
 
 **A standing note on figures (WORKING_RULES, "A result that varies carries a figure", 2026-12-02).** Where a result
