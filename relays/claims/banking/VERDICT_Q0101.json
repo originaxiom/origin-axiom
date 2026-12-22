@@ -1,0 +1,21 @@
+{
+  "card": "Q0101",
+  "card_commit": "25fa5c41a996dac6572754d3c43ca7d00d83523e",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed from the card's definitions alone. Exactly over Q(w): Riley's relation holds, the 0-framed longitude is [[-1, -2 - 4w], [0, -1]] and commutes with the meridian, tau_c = 2 + 4w = 2 i sqrt(3) with tau_c^2 = -12, and the six torsion points have order 6. At 50 digits, with theta_1(z|tau) = jtheta(1, pi z, e^(i pi tau)) and psi_j over n = -10..10: Y_u, Y_d, Y_e have rank 3 for s = +1 and -1, s3/s1 = [0.0002611, 0.0004804, 0.0004991] for both, the lepton-down split is 0.039049, |J(+1)| = 0.00019191 with J(+1) + J(-1) = 0 to 50 digits, the imaginary-axis wall determinant vanishes, and 72 seeded Haar U(3)^5 scramblings move nothing above 1e-12. The order-3 W(M) Reynolds average of H gives s3/s1 = [0.01462, 0.01539, 0.01538], over 30 times larger, and is W-invariant. The card leaves H's handedness implicit: its numbers are those of H = Y Y^dagger (the left-handed reading, under which s3/s1 of H's square root equals that of Y); H = Y^dagger Y gives |J| ~ 1.4e-9. That is the standard reading, so it does not change the word. The physical readings (hierarchy, CKM, lepton factor) are interpretation the card itself scopes to 0 of 19 empirical comparisons; I check the mathematics.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0101_cusp.py",
+    "sha256": "63958c549a3cbde7",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0101_cusp.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0101_cusp.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "2f75b1381c4a763e"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

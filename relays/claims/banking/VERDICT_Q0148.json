@@ -1,0 +1,21 @@
+{
+  "card": "Q0148",
+  "card_commit": "d7ffcf0ef9cc7b5f284a2f100fbb5cbbac8f60d2",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed from the card's definitions alone. The C^5 factor alone carries b_5 and b_6, and on it the merges hold exactly (sympy over exact roots of unity): (U_T5, U_S5) agree at (0, 1) and (1, 0), and P_x2 conjugates the (0, 0) pair to the (1, 1) pair, so with U_merge = I_3 (x) P_x2 (x) I_10 the tuple identities follow; numerically on the full 150x150 tuple they hold to below 1e-10 for all 16 settings of b_1..b_4. On all 64 states the five traces take the card's closed-form values (T_1 = -+50 sqrt 3, T_2 = 150 or 0, T_3 = 60 or 90, T_4 = 160 or 140, T_5 = -+30 sqrt 5), their binary readings give exactly 32 distinct vectors, each one class of (b_1, b_2, b_3, b_4, b_5 xor b_6), and the unit-flip matrix is I_5 with determinant 1. Under 24 seeded Cayley unitaries the traces drift by at most 2e-13 (the card states below 1e-11; the script tests 1e-9). For every b, U_merge conj(O(b)) U_merge^dag equals O(b') with b_1 flipped and (b_2, b_3, b_4, b_5 xor b_6) kept, T_1 changes sign under the conjugation while T_2..T_5 are real and fixed, and they separate 16 classes. The physical readings (Weil class, Galois sign) are names; the theorem is about the explicit operators and holds.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0148_switches.py",
+    "sha256": "9b29485b85e02d6a",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0148_switches.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0148_switches.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "ef25d5c857fbea6b"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

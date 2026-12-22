@@ -1,0 +1,21 @@
+{
+  "card": "Q0132",
+  "card_commit": "ba4c4a1fa4e859fce1b039916940efad380fd00a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every count the card states comes out, now over main's frozen census. Recomputed with my own code (my Q0023 script, reading data/census/census_le6_one_cusped.json from the tree, checked by its SHA-256), reading nothing of the producer's files, its presentations JSON or sm/cards. Main's census is identical, name by name, in generators and relators, to my own SnapPy 3.3.2 extraction for Q0023: 1,199 manifolds, 1,041 two-generator and 158 three-generator. With exact tables for 2T = SL(2, F_3), 2O (unit quaternions over Q(sqrt 2)) and 2I = SL(2, F_5) and exhaustive search, surjections divided by |Aut(G)| = 24, 48, 120: 384 of 1,199 surject onto 2T, 304 with exactly 2 classes, 362 onto 2O, 609 onto 2I, and m004 has (2, 0, 0). B993's 400 controls, from its record on main (sl23_baserate.json, hash checked): my 2T class count equals B993's on all 400. Those 400 are 372 two-generator and 28 three-generator, 145 with a surjection (36.25 %); the card's phrase \"the first 400 2-generator manifolds only, 37.2 %\" is the rate on the first 400 two-generator manifolds (149, 37.2 %), not B993's set, which is a description only and not a failure condition. The plants: 3^d - 1 homomorphisms onto Z/3 on all 1,199; dim H_1(F_2) >= 3 on none of the 1,041 two-generator presentations. The post-E_6 steps: Z_6 with element orders [1, 2, 3, 3, 6, 6], the traceless commutant spanned by diag(2, 2, 2, -3, -3), Tr(T_3^2)/Tr(Q^2) = 3/8. The control cuts every relator by its last letter: the counts move and it exits 1. I-9's identification stays a hypothesis, as in my Q0023 verdict.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0132_census.py",
+    "sha256": "6cd47b6f79edea86",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0132_census.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0132_census.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "6e99cc194b77c792"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

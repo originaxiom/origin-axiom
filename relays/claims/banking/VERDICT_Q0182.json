@@ -1,0 +1,21 @@
+{
+  "card": "Q0182",
+  "card_commit": "0f8315c5d9307bd4915e0477899e64dc09cbd9fb",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed from the card's displayed forms alone (sympy). E = (w x^2 + k q^2)/2 - b x q is stationary at the origin with Hessian determinant w k - b^2, relaxing q gives (w - b^2/k) x^2/2, at w = 0 with b != 0 the origin is a saddle, with w > 0 it is a strict minimum exactly when w k > b^2 (degenerate at equality, a saddle below), and the only stationary point is the source-free origin. For blocks [H, -B; -B^T, K] with K positive definite, minimising over the source leaves H - B K^-1 B^T, and for H z = 0 with B^T z != 0 the direction (z, K^-1 B^T z) has second variation -z^T B K^-1 B^T z < 0: checked exactly on 200 seeded rational cases (H positive semidefinite with a kernel; K positive definite; 1 and 2 source dimensions). Erel = w x^2/2 + k (q - b x)^2/2 has a positive semidefinite Hessian with determinant w k, the zero-cost shift (x + t, q + b t) at w = 0, d_x Erel - w x = -b d_q Erel identically, and relaxed energy w x^2/2. On the seam, H e = w e and n^T H^-1 n = 2/(3c + w) for n = (1, -1, 0), whose limit at w = 0 is n^T H(0)^+ n. The card's conclusions are its stated algebra; whether a physical source tangent exists, and its k and b, are hypotheses the card names, not checked here.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0182_source.py",
+    "sha256": "4566868272ac312a",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0182_source.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0182_source.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "a062cd5eff002fed"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

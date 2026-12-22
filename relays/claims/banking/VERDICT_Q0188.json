@@ -1,0 +1,21 @@
+{
+  "card": "Q0188",
+  "card_commit": "7274b3fddbeb36bb945f8336878d70cfd8ce0918",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "Recomputed from the card's definitions alone. On the end (sympy): the three zero-trace solutions (w != beta, w = beta, w = 0) solve -u'' + w^2 u = C e^(-beta t), vanish at t = 0, have u' -> 0 and finite Dirichlet energy; with u = phi e^(-wt) + u_0, -u'(0) = w phi - C/(w + beta) and int e^(-wt) j = C/(w + beta); and (1/2) int j u_0 = C^2/(4 beta (w + beta)^2) (C^2/(16 w^3) at w = beta, C^2/(4 beta^3) at w = 0). On 30 seeded exact models (K a connected weighted Laplacian, so symmetric with K 1 = 0 as 6I - W_6 is on a 6-regular weave; three seam sites, the rest bulk): 1^T S = 0, 1^T J_eff = 1^T J_core, the stationary point of the joined action satisfies (S + wI) phi_F = J_eff + p, and the minimised energy, (1/2) times the pairing of all sources with the solution, equals (1/2) J_B^T K_BB^-1 J_B + the end terms + (1/2)(J_eff + p)^T (S + wI)^-1 (J_eff + p), positive. At w = 0 the seam equation is solvable exactly when 1^T (J_eff + p) = 0, and then by the pseudo-inverse. On the sheet, by Q0183's rule, the least |p| + |q| with nonzero overlap is 1 at p - q = -1/2 and 2 at +1/2, with (1/4, -1/4) at zero overlap, so beta = 2 pi and 4 pi and the transfer factors at w = pi are 1/(3 pi) and 1/(5 pi); the end energy is homogeneous of degree 2 in C, so quartic in the amplitudes. The general seam identities hold for any symmetric K with K 1 = 0; I did not rebuild a Q0173 core, which they do not need. The physical join is the card's stated model.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0188_load.py",
+    "sha256": "2c1532dd34922f72",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0188_load.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0188_load.py --control"
+  },
+  "decisive": {
+    "lines": 2,
+    "sha256": "f43b55cf18de8f48"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

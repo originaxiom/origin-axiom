@@ -473,3 +473,9 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0196: ACCEPT, sealed. h_w = e^t K_1(w e^t)/K_1(w), k = w K_0/K_1 in (0, w) with k(0) = 0, the loads C e^beta E_1(beta) and the K_1 form, the seam law and the w = 0 charge constraint all hold.
 - Q0198: ACCEPT, sealed. Spin(3) commutant {A (x) I_2}, dimension 16 against 32 for the torus and 64 unconstrained; isotropic graphs are unitaries, covariant when they intertwine. Q0008's and Q0180's premises taken as given.
 - Q0192: verdict opened (ACCEPT), both seals in.
+- Q0101: verdict opened (ACCEPT), both seals in.
+- Q0132: verdict opened (ACCEPT), both seals in.
+- Q0148: verdict opened (ACCEPT), both seals in.
+- Q0182: verdict opened (ACCEPT), both seals in.
+- Q0188: verdict opened (ACCEPT), both seals in.
+- Q0190: verdict opened (ACCEPT), both seals in.

@@ -1,0 +1,21 @@
+{
+  "card": "Q0190",
+  "card_commit": "a7d2a3a062a42cd4ef54e93011c7db0a3f2914e1",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the refile cites main's frozen census, the reason Q0040 was returned, and every claim reproduces from that census (SHA pinned, 1199 manifolds in file order) in my own code. I did not read the seat's presentation file. - Surjections pi_1 ->> 2T = SL(2, 3), by every tuple of generator images satisfying all relators and generating 2T: - 384 of 1199 manifolds (0.3203) admit one, and m004 has exactly 2 classes (48 / |Aut(2T)| = 24). - Every count is divisible by 24. - The class distribution is {0: 815, 2: 304, 4: 46, 6: 18, 8: 5, 10: 6, 12: 2, 14: 2, 16: 1}. - The plants: - pi_1 ->> Z/3 on all 1199, with the count equal to 3^d - 1 (d from the relator matrix mod 3). - No two-generator presentation surjects onto (Z/2)^3. - B993's 400 rows on main agree manifold by manifold, by name, surjection count and classes. - After E_6, nothing depends on the manifold: - the kernel of (A, B, z) -> diag(z^2 A, z^-3 B) is {z^6 = 1} = Z_6; - the traceless commutant of su(3) + su(2) in gl(5) is the line diag(2,2,2,-3,-3); - Tr T_3^2 / Tr Q^2 = 3/8. So the package's grade is the route's, 384/1199. - Control: the relators are not checked. The rate and B993's agreement both fail, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0190_route.py",
+    "sha256": "3a91f37903bd7931",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0190_route.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0190_route.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "5069888a19c9cd9a"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
