@@ -1,0 +1,22 @@
+{
+ "card": "Q0206",
+ "card_commit": "e74960ce4b6640d92d0584d3775fdb1737ed9b85",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The card's finite steps hold under this seat's own code, in finite models of its own construction; the analytic estimates and Q0008's factorization were read or taken as premises, not recomputed. (1) For psi in H tensor C^2, integrated spectator neutrality at norm eps holds exactly for psi = (eps/sqrt 2) q with orthonormal columns (non-scalar integrated Gram gives nonzero charge), and the pointwise spectator charges vanish exactly when the pointwise Gram matrix is scalar. (2) At a D-invariant plane S with one line in each of two doubly degenerate eigenspaces, the kinetic trace of the orthonormalised columns of I + L equals (1/2) tr[(I + L*L)^(-1)(D_S + L* D_perp L)] (below 1e-10); its second derivative in the real Hilbert-Schmidt pairing is Re tr(L*(D_perp L - L D_S)) (below 1e-5), whose complex kernel has dimension 2, the tangent of CP^1 x CP^1, and which is invertible on the normal fibre with least singular value the spectral gap 0.7. (3) With a spectator charge source and a bounded Gauss inverse on the complement of the parallel scalars: max C over CP^1 x CP^1 is positive (0.034); Newton for the critical point of H_eta(Q) = (1/2) tr(Q*DQ) + eta C in a Grassmann chart from the base maximiser, at eta = 2e-2 and 1e-2, gives a plane at distance 0.10 eta from the base, an energy (lambda_1 + lambda_2)/2 + eta C + O(eta^2) (deviation/eta below 3e-4, tested below 100), a Hermitian multiplier Lambda with (D + eta N)Q = Q Lambda (residual/eta below 3e-7) whose traceless part (0.35) is absorbed by the parallel spectator potential, leaving one common frequency (residual/eta below 3e-7, tested below 1e-4), with integrated charge below 1e-10 and local charge 0.2; without the parallel potential the common-frequency equation fails, which is the control. (4) The odd fibre is 2 x 64 = 128 (the semispin 128 of Spin(16) is 64 x 2 under Spin(13) x Spin(3)), and 129 vectors in C^128 cannot be pairwise orthogonal with one positive norm, so some pair of distinct eigenvalues is locally charged. Disclosed: the stationary plane is found by Newton on a full Grassmann chart from the base maximiser, not by first solving the normal equation over every base plane as the proof does; the object found is the same, a constrained critical point O(eta) from the maximiser with the stated expansion. Read, not computed: the cusp gap, L6/L4 and Gauss-inverse estimates, compact resolvent, the implicit function step, and Q0008's D13 tensor I_2 factorization with the spectator su(2) as the whole global parallel algebra.",
+ "script": {
+  "path": "relays/claims/banking/q0206_own.py",
+  "sha256": "3dcbd0937b548cf6",
+  "run_as": "python3 relays/claims/banking/q0206_own.py",
+  "control": "python3 relays/claims/banking/q0206_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "30ae90ac7070502e"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

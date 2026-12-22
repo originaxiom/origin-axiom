@@ -1,0 +1,22 @@
+{
+ "card": "Q0205",
+ "card_commit": "97327040b86a7c6979b38d5930fcf07af933cf0b",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The card's finite claims hold under this seat's own code, and its reduction reads without a gap in its PROOF.md; the analytic estimates were read, not recomputed. (1) The scalar curvature of the hyperbolic 3-metric (dx^2+dy^2+dz^2)/z^2 is -6 (sympy, from the metric), so with a flat twist ||nabla q||^2 = ||D q||^2 + (3/2)||q||^2, the card's constant. (2) In a finite model of this seat's own construction (five points with fibre C^3, three Hermitian even vertices, a positive injective Gauss inverse, a Hermitian D with a doubly degenerate eigenvalue), the card's complement equation (D - lambda)v + eta[P_perp N(q) - Re<N(q),u> v/sqrt(1-||v||^2)] = 0 is exactly the chart gradient of F_eta = <q,Dq> + eta C(q) (finite differences, below 1e-6). Solving it by Newton and maximising the reduced energy over the eigensphere at eta = 1e-2, 5e-3 and 2.5e-3: ||v||/eta stays below 0.3, (E - lambda)/eta - max C is O(eta) (ratio to eta below 0.1, tested below 50), the maximiser solves full constrained stationarity D q + eta N(q) = omega q (residual/eta below 1e-6, tested below 1e-4), and it carries a nonzero charge (above 0.8, tested above 1e-3). (3) Polarization: on a band built neutral (every <u_i(x), T_b u_j(x)> zero), C vanishes on the eigensphere, v = 0 solves the complement equation and the stationary state is an uncharged free mode; the charged band has a nonzero compressed matrix and charged maximisers, as the criterion says; C > 0 exactly when rho is nonzero, by the injectivity of G. Read, not computed: the cusp graph estimate ||e^t psi|| <= C||psi||_X from Q0008's absence of compensated torus characters (taken as premise), the cellwise L6/L4 bounds, the bounded positive Gauss inverse on the joined register, compact resolvent, and the Banach implicit function theorem on the graph complement. Disclosed: the expectation said the control (feedback dropped from the complement equation) would break the eta-coefficient; with N dropped v = 0 and the coefficient still equals C(u), so the control instead fails the full stationarity check (P_perp N(q) is not zero on the charged band) and exits 1. The card selects no eigenvalue or norm, and none is needed.",
+ "script": {
+  "path": "relays/claims/banking/q0205_own.py",
+  "sha256": "1d54cacaa7bf7222",
+  "run_as": "python3 relays/claims/banking/q0205_own.py",
+  "control": "python3 relays/claims/banking/q0205_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "ec8ee9c36df3da60"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

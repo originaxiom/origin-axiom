@@ -1,0 +1,22 @@
+{
+ "card": "Q0207",
+ "card_commit": "88a8f423d629fb41ff9eecc683196b65c5fbadb8",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The card's four checkable steps hold under this seat's own code; its analytic steps were read in its PROOF.md, not recomputed. (1) Charge compression: in the compact symmetric pairs so(4), so(5), so(6) and so(7) (k + p), with T_h = i ad(h) on p complexified, psi = (a + ib, c + id) and J psi = (c - id, -a + ib) as the card writes them, the real functionals of h in k given by the charge matrix on span{psi, J psi} span exactly R1 = [a,b]+[c,d], R2 = [a,c]-[b,d] and R3 = [a,d]+[b,c] (rank 3; residual below 1e-10 on random vectors both ways), so zero charge on the conjugate two-plane is exactly the card's three relations, with the card's signs; with the cross sign reversed ([a,c]+[b,d]) the equivalence fails, which is this seat's control. (2) The Jacobi pairing <[a,b],[c,d]> + <[b,c],[a,d]> + <[c,a],[b,d]> vanishes for all a, b, c, d (below 1e-10), and under the three relations it is minus the sum of the three squared brackets, so the four real coefficients commute. (3) On a constant-rank family z(t) with z' in ker ad z, the kernel projector is constant and (dA)P = 0 (below 1e-6), the identities the proof differentiates. (4) Over F_25 = F_5[d]/(d^2 - 2), the upper and lower unipotents generate a group of order 15600 = |SL(2, F_25)| containing -I; the trace pairing is nondegenerate; the torus acts on the nonzero additive-character labels through the 12 nonzero squares, freely, with two orbits of size 12; so any representation in which -I acts as -1 (U then acts nontrivially, since U and its transpose generate the group) has dimension at least 12, more than 8. Read, not computed: the maximum-rank ball and generic combination, the Clifford invertibility forcing d_j z into the centralizer, the analytic continuation by Morrey-Nirenberg, deck equivariance making W monodromy invariant, and the bound dim W <= 8 from an abelian subalgebra of compact E8 having dimension at most its rank (a standard fact, checked here only in the so(n) models). Taken from Q0008 as the card says: the pure SL(2, F_25) factor in both holonomies and -I acting as minus the identity on the odd coefficient bundle. No step needed a reading the card leaves open.",
+ "script": {
+  "path": "relays/claims/banking/q0207_own.py",
+  "sha256": "06b5d921abd37f9d",
+  "run_as": "python3 relays/claims/banking/q0207_own.py",
+  "control": "python3 relays/claims/banking/q0207_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "2a64ba2365d046c1"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0204",
+ "card_commit": "346004f842f4b7e881c6cd8fa5a23e3916fa7773",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The card's argument closes on what it states, and its finite content reproduces under this seat's own code (relays/claims/banking/q0204_own.py, numpy and sympy). (1) In a finite model (random Hermitian D, real skew charges, a discrete d with a one-dimensional kernel K), the stationary equations hold: E = d a and d* E = rho on K perp. The reduced value is <rho, G rho>/2, and the conj(psi) gradient of <psi, D psi> + <a, rho(psi)> is (D + T(a)) psi, checked against finite differences to 1e-5. (2) For real internal vectors e and real skew R, the charge <e, i R e> vanishes identically (exact). So compact packets with real parallel internal parts have zero charge pointwise. (3) The symbol i c(d phi) = -sigma.k has eigenvalues +|k| and -|k|. On a 96^3 grid, the compact packets chi exp(i lambda x) xi give <v, -i sigma.grad v>/||v||^2 = +lambda and -lambda for the two signs at lambda = 4, 8, 16 (relative residual < 1e-6). Along them the electric second variation <f, G f> with f = 2 Re(psi^dagger T v), for a fixed smooth psi and a bounded positive G, stays below 2 per unit norm and decreases with lambda. (4) With dim K + 2 balls (dim K = 3 and 0), the dim K + 1 real conditions (the cross charges against K and the norm cross term) leave a nonzero real coefficient vector, so psi + s v is exactly Gauss-compatible. At lambda = 16 the constrained second variation is positive along one symbol sign and negative along the other. Read, not computed: the complete closure of D_A, the cusp tail bound, the bounded inverse G on K perp, and dim K = 3 and 0 (Q0008, as at Q0203). This seat's G is a stand-in (the inverse of -Laplacian + 1) for the bounded inverse the card proves; the continuum statement rests on the card's hand argument, which this seat read and found complete. The control keeps one symbol sign only; the both-signs checks then fail, and the script exits 1 with no traceback.",
+ "script": {
+  "path": "relays/claims/banking/q0204_own.py",
+  "sha256": "def905cc9805de9b",
+  "run_as": "python3 relays/claims/banking/q0204_own.py",
+  "control": "python3 relays/claims/banking/q0204_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "2fad3bc322666505"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
