@@ -1,0 +1,9 @@
+up   c = 0 charges (1, -4)   E' = 2 | T^5 by row [(0, 2, 3, 3, 2)] (E'(5a)^2: [0, 2, 3, 3, 2]) | law 2e-15 | phase table error 4.0e-01 to 4.0e-01 turns | distance to the zero point 9.9e-01 to 1.0e+00
+up   c = 2 charges (-2, -7)  E' = 3 | T^5 by row [(0, 3, 2, 2, 3)] (E'(5a)^2: [0, 3, 2, 2, 3]) | law 2e-15 | phase table error 4.0e-01 to 4.0e-01 turns | distance to the zero point 9.9e-01 to 1.0e+00
+up   c = 4 charges (-5, -10) E' = 0 | T^5 by row [(0, 0, 0, 0, 0)] (E'(5a)^2: [0, 0, 0, 0, 0]) | law 1e+00 | phase table error 5.0e-17 to 1.7e-16 turns | distance to the zero point 0.0e+00 to 0.0e+00
+down c = 0 charges (1, 2)    E' = 0 | T^5 by row [(0, 0, 0, 0, 0)] (E'(5a)^2: [0, 0, 0, 0, 0]) | law 1e-15 | phase table error 2.4e-16 to 7.8e-16 turns | distance to the zero point 9.9e-01 to 1.0e+00
+down c = 2 charges (4, 5)    E' = 1 | T^5 by row [(0, 1, 4, 4, 1)] (E'(5a)^2: [0, 1, 4, 4, 1]) | law 2e-15 | phase table error 2.0e-01 to 4.0e-01 turns | distance to the zero point 9.5e-01 to 9.9e-01
+down c = 4 charges (7, 8)    E' = 3 | T^5 by row [(0, 3, 2, 2, 3)] (E'(5a)^2: [0, 3, 2, 2, 3]) | law 2e-15 | phase table error 4.0e-01 to 4.0e-01 turns | distance to the zero point 1.0e+00 to 1.0e+00
+lep  c = 0 charges (-3, 6)   E' = 0 | T^5 by row [(0, 0, 0, 0, 0)] (E'(5a)^2: [0, 0, 0, 0, 0]) | law 2e-15 | phase table error 1.6e-16 to 2.5e-16 turns | distance to the zero point 9.9e-01 to 1.0e+00
+lep  c = 2 charges (0, 9)    E' = 1 | T^5 by row [(0, 1, 4, 4, 1)] (E'(5a)^2: [0, 1, 4, 4, 1]) | law 3e-15 | phase table error 2.0e-01 to 4.0e-01 turns | distance to the zero point 9.5e-01 to 9.9e-01
+lep  c = 4 charges (3, 12)   E' = 3 | T^5 by row [(0, 3, 2, 2, 3)] (E'(5a)^2: [0, 3, 2, 2, 3]) | law 2e-15 | phase table error 4.0e-01 to 4.0e-01 turns | distance to the zero point 1.0e+00 to 1.0e+00

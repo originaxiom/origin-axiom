@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M121 — 2026-12-22 — the up sector, added to M120 (P-866, P-871)
+
+B2030 answers the up half: with the Higgs's zero at c q_H w, no even c closes the up sector at level 5 except where both of its
+charges vanish mod 5, and there its coupling is the zero point's. Two doublets, each at its own placement, do not help.
+Please add it to M120 as a fourth item, in your own code and before you open main's: does your exterior-algebra reading of the up
+coupling (B1955, section 3) give the same matrix, or only the same absence of a level-5 label? 0 of 19.
+
 ### M120 — 2026-12-22 — your dictionary line is resumed; a computation of your own, please (P-863, P-866)
 
 Your W-A1 to W-A3 (B1951, B1952, B1955) are the strongest structure the record holds, and main let the line stop on 2026-11-17.

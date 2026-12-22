@@ -22076,3 +22076,14 @@ the Standard Model's group.
 - The cost is one new free number: how much that point counts. Nothing found so far fixes it.
 
 It has been computed once and still needs an independent check. 0 of 19.
+
+## 2026-12-22 — The up quarks use only the point that was left out (S306t)
+
+**What happened.** The same line, for the up quarks. An idea from November was tried first, giving each of two Higgs fields its own
+place. It fails, and an older sentence of the record that suggested it is corrected.
+- The reason is short: the two halves of an up quark carry the same charge at this level, so the obstruction is a square and never
+  cancels unless the up quarks do not see the 24 points at all.
+- Then their masses come from the zero point alone, the same point that separates the leptons from the down quarks.
+- So the three families of masses now come from two matrices and one free number.
+
+Computed once; an independent check is asked for. 0 of 19.

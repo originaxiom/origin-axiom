@@ -1,5 +1,14 @@
 # Changelog
 
+## S306t B2030: THE UP SECTOR SEES ONLY THE ZERO POINT; P-871 NARROWED (P-866, P-871) (2026-12-22)
+
+- **B2030 (PROVED for its checks; data-free):** no even placement of the Higgs closes the up sector at level 5 except the one where both
+  its charges vanish mod 5, and there its coupling is the zero point's. With B2029, level 5 leaves two family matrices and one free
+  weight for the three sectors. One placement per doublet was tried first and fails.
+- **docs/POINT_REGISTER.md:** P-866 updated; P-871 narrowed (its c = 2 closing holds under tau + 5 only).
+- **docs/THE_PATH.md:** step 2 and row 5.
+- **docs/seats:** M121 (chat1), M81 (agy-exp).
+
 ## S306s B2029: ONE FAMILY MATRIX ON THE 24 POINTS, AND THE ZERO POINT THAT SEPARATES (P-863, P-866) (2026-12-22)
 
 - **B2029 (PROVED for its checks; data-free):** the join P-866 left open on 2026-11-17, first half. Under B1951's group the

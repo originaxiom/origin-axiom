@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1726 of 1726 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1727 of 1727 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1219)
+## PROVED (1220)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1231,6 +1231,7 @@
 | `B2027` | “REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, and a repeated answer to chat1 were corrected; one reader's item was withdrawn as already settled; six items to the builder (the figures module's refusals, paths and tests; the count draft's Higgs-bit rows)” |  | 0 |
 | `B2028` | “REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37, three older ledger lines, a stale pointer and an older settlement's count of E_8 roots were corrected; four items to the builder (the gallery's refusals and anchors, a docstring, a silent scope entry)” |  | 0 |
 | `B2029` | “GAUGE INVARIANCE LEAVES THE 24 POINTS ONE FAMILY MATRIX, AND THE ZERO POINT SEPARATES THE TWO BLOCKS (PROVED for its checks; data-free; the join P-866 left open): under S(U(3) x U(2)), the centraliser of the Weil parity, the invariant part of any operator built on the 24 points of order 5 is one family matrix in the ratio -2 on the 3 to 3 on the 2, so the two blocks have the same mass ratios whatever the couplings, the point, the average or the Higgs direction; the frame's coupling at the zero point is finite and obeys the same law with the same unitaries and phase (2e-15), and with it the two blocks separate and stay covariant under T and S; covariance does not fix the zero point's weight, one complex number, which is a new choice; the up sector is not touched. 0 of 19.” |  | 0 |
+| `B2030` | “NO PLACEMENT OF THE HIGGS CLOSES THE UP SECTOR AT LEVEL 5 EXCEPT THE ONE WHERE IT SEES ONLY THE ZERO POINT (PROVED for its checks; data-free; the up half of P-866's join): with the Higgs's zero at c q_H w the phase of T^5 at row 5a is zeta^(E'(5a)^2), E' = q'_L^2 + q'_R^2 mod 5 at charges q' = q - c q_H/2, and no phases on the points can change it; measured in nine cases (up, down, leptons; c = 0, 2, 4), a covariant sum exists exactly where E' = 0; for up the two charges are equal mod 5, so E' = 2(1 - s)^2 vanishes only where both charges vanish and the coupling at every point is the zero point's; one placement per doublet (up at c = 2) does not close, which narrows P-871 to tau + 5 in the holomorphic frame; with B2029 level 5 leaves two family matrices and one free weight for the three sectors. 0 of 19.” |  | 0 |
 
 ## NEGATIVE (388)
 

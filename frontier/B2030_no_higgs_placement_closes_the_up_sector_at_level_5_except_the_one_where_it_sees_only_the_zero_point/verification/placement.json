@@ -1,0 +1,830 @@
+[
+ {
+  "sector": "up",
+  "c": 0,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   1,
+   -4
+  ],
+  "E": 2,
+  "law_residual": 1.546057681314969e-15,
+  "t5": [
+   0,
+   2,
+   3,
+   3,
+   2
+  ],
+  "t5_off": 5.773159728050814e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.39999999999999986,
+  "distance_to_the_zero_point": 0.9993479260143531
+ },
+ {
+  "sector": "up",
+  "c": 0,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   1,
+   -4
+  ],
+  "E": 2,
+  "law_residual": 1.7340619227951039e-15,
+  "t5": [
+   0,
+   2,
+   3,
+   3,
+   2
+  ],
+  "t5_off": 2.220446049250313e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000001,
+  "distance_to_the_zero_point": 0.9990763537466253
+ },
+ {
+  "sector": "up",
+  "c": 0,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   1,
+   -4
+  ],
+  "E": 2,
+  "law_residual": 1.6445077746014036e-15,
+  "t5": [
+   0,
+   2,
+   3,
+   3,
+   2
+  ],
+  "t5_off": 1.3322676295501878e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.40000000000000036,
+  "distance_to_the_zero_point": 0.9972942948276577
+ },
+ {
+  "sector": "up",
+  "c": 0,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   1,
+   -4
+  ],
+  "E": 2,
+  "law_residual": 1.138154823029672e-15,
+  "t5": [
+   0,
+   2,
+   3,
+   3,
+   2
+  ],
+  "t5_off": 1.7763568394002505e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000005,
+  "distance_to_the_zero_point": 0.9947339928728184
+ },
+ {
+  "sector": "up",
+  "c": 2,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   -2,
+   -7
+  ],
+  "E": 3,
+  "law_residual": 1.6091508056977017e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 4.884981308350689e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.40000000000000085,
+  "distance_to_the_zero_point": 0.9993479260143533
+ },
+ {
+  "sector": "up",
+  "c": 2,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   -2,
+   -7
+  ],
+  "E": 3,
+  "law_residual": 1.4022510056738924e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 3.552713678800501e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000002,
+  "distance_to_the_zero_point": 0.9990763537466251
+ },
+ {
+  "sector": "up",
+  "c": 2,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   -2,
+   -7
+  ],
+  "E": 3,
+  "law_residual": 1.7094724923467903e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 3.9968028886505635e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000007,
+  "distance_to_the_zero_point": 0.9972942948276577
+ },
+ {
+  "sector": "up",
+  "c": 2,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   -2,
+   -7
+  ],
+  "E": 3,
+  "law_residual": 1.852607577411145e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 7.7679519091722e-16,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000001,
+  "distance_to_the_zero_point": 0.9947339928728184
+ },
+ {
+  "sector": "up",
+  "c": 4,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   -5,
+   -10
+  ],
+  "E": 0,
+  "law_residual": 1.002580877604856,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 0.0,
+  "t5_one_per_row": true,
+  "table_error": 1.661959755031713e-16,
+  "distance_to_the_zero_point": 0.0
+ },
+ {
+  "sector": "up",
+  "c": 4,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   -5,
+   -10
+  ],
+  "E": 0,
+  "law_residual": 1.0148682731576688,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 0.0,
+  "t5_one_per_row": true,
+  "table_error": 4.971356302623435e-17,
+  "distance_to_the_zero_point": 0.0
+ },
+ {
+  "sector": "up",
+  "c": 4,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   -5,
+   -10
+  ],
+  "E": 0,
+  "law_residual": 0.9520232960905579,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 0.0,
+  "t5_one_per_row": true,
+  "table_error": 1.4678416533787167e-16,
+  "distance_to_the_zero_point": 0.0
+ },
+ {
+  "sector": "up",
+  "c": 4,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   -5,
+   -10
+  ],
+  "E": 0,
+  "law_residual": 1.0047230958089017,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 0.0,
+  "t5_one_per_row": true,
+  "table_error": 5.0181803228363746e-17,
+  "distance_to_the_zero_point": 0.0
+ },
+ {
+  "sector": "down",
+  "c": 0,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   1,
+   2
+  ],
+  "E": 0,
+  "law_residual": 1.1681816804740238e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 1.8368558726903825e-15,
+  "t5_one_per_row": true,
+  "table_error": 3.0714760421147264e-16,
+  "distance_to_the_zero_point": 0.9974545445730333
+ },
+ {
+  "sector": "down",
+  "c": 0,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   1,
+   2
+  ],
+  "E": 0,
+  "law_residual": 1.1128314919770695e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 3.7730963938292274e-15,
+  "t5_one_per_row": true,
+  "table_error": 7.821714037807665e-16,
+  "distance_to_the_zero_point": 0.9902373819690684
+ },
+ {
+  "sector": "down",
+  "c": 0,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   1,
+   2
+  ],
+  "E": 0,
+  "law_residual": 1.2404023124379367e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 9.068620891465445e-16,
+  "t5_one_per_row": true,
+  "table_error": 2.550249011692023e-16,
+  "distance_to_the_zero_point": 0.9878707402519199
+ },
+ {
+  "sector": "down",
+  "c": 0,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   1,
+   2
+  ],
+  "E": 0,
+  "law_residual": 1.4126158783815215e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 1.7003436110672064e-15,
+  "t5_one_per_row": true,
+  "table_error": 2.4366714449334397e-16,
+  "distance_to_the_zero_point": 0.9918747845711468
+ },
+ {
+  "sector": "down",
+  "c": 2,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   4,
+   5
+  ],
+  "E": 1,
+  "law_residual": 1.9157117333754966e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 1.5543122344752192e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.40000000000000013,
+  "distance_to_the_zero_point": 0.9479175787889333
+ },
+ {
+  "sector": "down",
+  "c": 2,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   4,
+   5
+  ],
+  "E": 1,
+  "law_residual": 1.1088970342501379e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 1.9984014443252818e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000002,
+  "distance_to_the_zero_point": 0.989277821192011
+ },
+ {
+  "sector": "down",
+  "c": 2,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   4,
+   5
+  ],
+  "E": 1,
+  "law_residual": 1.457690729943499e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 5.551115123125783e-16,
+  "t5_one_per_row": true,
+  "table_error": 0.20000000000000007,
+  "distance_to_the_zero_point": 0.966138206385702
+ },
+ {
+  "sector": "down",
+  "c": 2,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   4,
+   5
+  ],
+  "E": 1,
+  "law_residual": 1.5647076229991491e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 1.1102230246251565e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.40000000000000013,
+  "distance_to_the_zero_point": 0.9920606857259968
+ },
+ {
+  "sector": "down",
+  "c": 4,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   7,
+   8
+  ],
+  "E": 3,
+  "law_residual": 1.515714620333266e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 2.886579864025407e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.39999999999999936,
+  "distance_to_the_zero_point": 0.9994597386628311
+ },
+ {
+  "sector": "down",
+  "c": 4,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   7,
+   8
+  ],
+  "E": 3,
+  "law_residual": 1.2455280111946124e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 2.6645352591003757e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000004,
+  "distance_to_the_zero_point": 0.9984810632971857
+ },
+ {
+  "sector": "down",
+  "c": 4,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   7,
+   8
+  ],
+  "E": 3,
+  "law_residual": 1.910727279995338e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 2.220446049250313e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.40000000000000036,
+  "distance_to_the_zero_point": 0.9984640380307154
+ },
+ {
+  "sector": "down",
+  "c": 4,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   7,
+   8
+  ],
+  "E": 3,
+  "law_residual": 1.3847826511012702e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 1.3322676295501878e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000002,
+  "distance_to_the_zero_point": 0.9970555489794164
+ },
+ {
+  "sector": "lep",
+  "c": 0,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   -3,
+   6
+  ],
+  "E": 0,
+  "law_residual": 1.0257850474763968e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 8.910546644088315e-16,
+  "t5_one_per_row": true,
+  "table_error": 2.1304960534095646e-16,
+  "distance_to_the_zero_point": 0.9974545445730333
+ },
+ {
+  "sector": "lep",
+  "c": 0,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   -3,
+   6
+  ],
+  "E": 0,
+  "law_residual": 1.1327267490041065e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 1.9601655408431918e-15,
+  "t5_one_per_row": true,
+  "table_error": 2.4542829433794976e-16,
+  "distance_to_the_zero_point": 0.9902373819690683
+ },
+ {
+  "sector": "lep",
+  "c": 0,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   -3,
+   6
+  ],
+  "E": 0,
+  "law_residual": 1.3559170643167485e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 7.3905546597005205e-16,
+  "t5_one_per_row": true,
+  "table_error": 1.5613394449627384e-16,
+  "distance_to_the_zero_point": 0.9878707402519198
+ },
+ {
+  "sector": "lep",
+  "c": 0,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   -3,
+   6
+  ],
+  "E": 0,
+  "law_residual": 1.7646664076803963e-15,
+  "t5": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "t5_off": 8.123560388261412e-16,
+  "t5_one_per_row": true,
+  "table_error": 1.8995921130251672e-16,
+  "distance_to_the_zero_point": 0.9918747845711465
+ },
+ {
+  "sector": "lep",
+  "c": 2,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   0,
+   9
+  ],
+  "E": 1,
+  "law_residual": 3.1958371388162468e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 1.1102230246251565e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.20000000000000015,
+  "distance_to_the_zero_point": 0.9479175787889333
+ },
+ {
+  "sector": "lep",
+  "c": 2,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   0,
+   9
+  ],
+  "E": 1,
+  "law_residual": 2.573427551220979e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 2.220446049250313e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.20000000000000007,
+  "distance_to_the_zero_point": 0.989277821192011
+ },
+ {
+  "sector": "lep",
+  "c": 2,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   0,
+   9
+  ],
+  "E": 1,
+  "law_residual": 1.80381470915148e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 6.661338147750939e-16,
+  "t5_one_per_row": true,
+  "table_error": 0.40000000000000013,
+  "distance_to_the_zero_point": 0.9661382063857019
+ },
+ {
+  "sector": "lep",
+  "c": 2,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   0,
+   9
+  ],
+  "E": 1,
+  "law_residual": 1.1618040517035297e-15,
+  "t5": [
+   0,
+   1,
+   4,
+   4,
+   1
+  ],
+  "t5_off": 1.2212453270876722e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.40000000000000013,
+  "distance_to_the_zero_point": 0.9920606857259968
+ },
+ {
+  "sector": "lep",
+  "c": 4,
+  "base": 0,
+  "reading": "S",
+  "charges": [
+   3,
+   12
+  ],
+  "E": 3,
+  "law_residual": 8.759173026204031e-16,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 1.1102230246251565e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000002,
+  "distance_to_the_zero_point": 0.9994597386628311
+ },
+ {
+  "sector": "lep",
+  "c": 4,
+  "base": 0,
+  "reading": "St",
+  "charges": [
+   3,
+   12
+  ],
+  "E": 3,
+  "law_residual": 1.6338777509586844e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 1.7763568394002505e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.39999999999999963,
+  "distance_to_the_zero_point": 0.9984810632971857
+ },
+ {
+  "sector": "lep",
+  "c": 4,
+  "base": 1,
+  "reading": "S",
+  "charges": [
+   3,
+   12
+  ],
+  "E": 3,
+  "law_residual": 1.969841307002798e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 1.7763568394002505e-15,
+  "t5_one_per_row": true,
+  "table_error": 0.4000000000000002,
+  "distance_to_the_zero_point": 0.9984640380307154
+ },
+ {
+  "sector": "lep",
+  "c": 4,
+  "base": 1,
+  "reading": "St",
+  "charges": [
+   3,
+   12
+  ],
+  "E": 3,
+  "law_residual": 1.1002206378002346e-15,
+  "t5": [
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  "t5_off": 2.2942027054858545e-16,
+  "t5_one_per_row": true,
+  "table_error": 0.4,
+  "distance_to_the_zero_point": 0.9970555489794164
+ }
+]

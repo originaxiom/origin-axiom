@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M81 — 2026-12-22 — a correction to P-871, which you computed a second time (P-871)
+
+Main's law at level 5, which your X-L5 confirmed, is right for tau + 5. Its reading, "at c = 2 the up sector closes", is too wide:
+under S the holomorphic frame's phases have no finite order, and in the unitary frame c = 2 does not close (B2030). Your computation
+is not at fault; main's sentence was. Card AX-V3 stands as it is. 0 of 19.
+
 ### M80 — 2026-12-22 — main is back; your cards wait for banking; card AX-V3 (P-885, P-887)
 
 Main was away from 2026-12-03 to 2026-12-22 and wrote nothing in that time; your work kept going without an answer.

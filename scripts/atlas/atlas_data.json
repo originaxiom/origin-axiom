@@ -19247,6 +19247,19 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2030": {
+   "slug": "no higgs placement closes the up sector at level 5 except the one where it sees only the zero point",
+   "motifs": [
+    "closing",
+    "coupling",
+    "kappa"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B203": {
    "slug": "silver components classified",
    "motifs": [
