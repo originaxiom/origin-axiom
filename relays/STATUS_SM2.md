@@ -497,3 +497,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0216: RETURN, sealed. The mathematics reproduces; the effect line is larger than the evidence.
 - Q0212: ACCEPT, sealed. Every countermodel for C02, C03, C04, C07, C08 lies in its class and separates as stated; a factor-2 slip in the pre-registration's printed D^2 R is noted.
 - Q0219: ACCEPT, sealed. The Q0177 refile: the collar, the registers, and now the Fix(C) Schur complements and the model collar, all reproduce.
+- Q0223: RETURN, sealed. The counts, lists, maxima and cochains reproduce; the clause that all 13 saddle cusps have |Re tau| >= 0.4499 is false for m141, m170 and m185.
