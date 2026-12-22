@@ -480,3 +480,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Q0188: verdict opened (ACCEPT), both seals in.
 - Q0190: verdict opened (ACCEPT), both seals in.
 - Q0200: ACCEPT, sealed. The decaying modes are normalized, orthogonal, killed by H with positive trace at four shifts; the norm identity, the H^1 non-closure, the reversed-sign exclusion and the zero-channel bumps (34/(7 R^2)) hold.
+- Q0201: ACCEPT, sealed. The cusp Dirac C (d_t + e^t A), its square with the -e^t A term, the tail bound, the Weyl sequences, and in m004's holonomy the conjugate meridians with longitude exponent sum 0. Q0008's counts taken as premises.
