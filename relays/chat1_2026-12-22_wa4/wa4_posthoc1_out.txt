@@ -1,0 +1,35 @@
+PH1. the antisymmetric channel
+  tau_1 up   |R_1| / max |R_ijk| over the 24 points: 0.0 to 8.51e-41; asymmetry of Y there 0.0 to 0.0; at w = (0.13, 0.29): 1.301
+  tau_1 down |R_1| / max |R_ijk| over the 24 points: 0.227 to 1.3; asymmetry of Y there 0.284 to 1.23; at w = (0.13, 0.29): 0.7487
+  tau_1 |R_1| / |theta_1(x + y) theta_1(x - y) x its unitary factor|, six samples: ['0.33830287', '0.055703282', '0.13430654', '0.00029137515', '0.18273988', '0.001678528'] (theta_1'(0)^-1 = 0.49713678)
+  tau_2 up   |R_1| / max |R_ijk| over the 24 points: 0.0 to 1.5e-40; asymmetry of Y there 0.0 to 0.0; at w = (0.13, 0.29): 1.296
+  tau_2 down |R_1| / max |R_ijk| over the 24 points: 0.402 to 1.48; asymmetry of Y there 0.477 to 1.2; at w = (0.13, 0.29): 0.7604
+  tau_2 |R_1| / |theta_1(x + y) theta_1(x - y) x its unitary factor|, six samples: ['0.27881784', '0.072745155', '0.14011653', '0.0014538961', '0.17623809', '0.0053574352'] (theta_1'(0)^-1 = 0.37139285)
+
+PH2. the powers, with the two charges kept apart
+  S  <0|Y|0>: power 0.2495, least of the terms 0.25
+  S  <0|Y|1/4>: power -0.0006992, least of the terms 0.0
+  S  <0|Y|3/4>: power 0.4995, least of the terms 0.5
+  S  <1/4|Y|0>: power 0.4995, least of the terms 0.5
+  S  <1/4|Y|1/4>: power 0.2495, least of the terms 0.25
+  S  <1/4|Y|3/4>: power 0.75, least of the terms 0.75
+  S  <3/4|Y|0>: power -0.0006992, least of the terms 0.0
+  S  <3/4|Y|1/4>: power -0.25, least of the terms -0.25
+  S  <3/4|Y|3/4>: power 0.2495, least of the terms 0.25
+  St <0|Y|0>: power -0.25, least of the terms -0.25
+  St <0|Y|1/4>: power -4.578e-138, least of the terms 0.0
+  St <0|Y|3/4>: power -0.0005487, least of the terms 0.0
+  St <1/4|Y|0>: power -0.0005487, least of the terms 0.0
+  St <1/4|Y|1/4>: power 0.2495, least of the terms -0.25   (leading terms cancel; all terms ['0.75', '-0.25', '-0.25'])
+  St <1/4|Y|3/4>: power 0.25, least of the terms 0.25
+  St <3/4|Y|0>: power -4.578e-138, least of the terms 0.0
+  St <3/4|Y|1/4>: power 0.25, least of the terms 0.25
+  St <3/4|Y|3/4>: power 0.2495, least of the terms -0.25   (leading terms cancel; all terms ['-0.25', '0.75', '-0.25'])
+
+PH3. random splits of C^5 into a 3 and a 2
+  tau_1 split 0: ratio of the 2-block to the 3-block -1.500000, off proportional 5.3e-16; its family matrix against Ysum: off 0.987; rho(S) moves the split by 0.45
+  tau_1 split 1: ratio of the 2-block to the 3-block -1.500000, off proportional 4.6e-16; its family matrix against Ysum: off 0.936; rho(S) moves the split by 0.65
+  tau_1 split 2: ratio of the 2-block to the 3-block -1.500000, off proportional 6.8e-16; its family matrix against Ysum: off 0.897; rho(S) moves the split by 0.58
+  tau_2 split 0: ratio of the 2-block to the 3-block -1.500000, off proportional 3.7e-16; its family matrix against Ysum: off 0.957; rho(S) moves the split by 0.61
+  tau_2 split 1: ratio of the 2-block to the 3-block -1.500000, off proportional 3.9e-16; its family matrix against Ysum: off 0.772; rho(S) moves the split by 0.50
+  tau_2 split 2: ratio of the 2-block to the 3-block -1.500000, off proportional 4.0e-16; its family matrix against Ysum: off 1.117; rho(S) moves the split by 0.63
