@@ -1,0 +1,17 @@
+variations E = d a, d^T E = rho, (D + a T) psi True; reduction to <psi, D psi> + <rho, G rho>/2 on 1^T rho = 0 True; real internal vectors uncharged True
+  geometric sign -1 k    40: compatible True, second derivative -8.210e+01, electric part 2.589e-01
+  geometric sign -1 k   400: compatible True, second derivative -8.021e+02, electric part 1.503e-01
+  geometric sign -1 k  4000: compatible True, second derivative -8.000e+03, electric part 1.449e-01
+  geometric sign +1 k    40: compatible True, second derivative 8.115e+01, electric part 2.785e-01
+  geometric sign +1 k   400: compatible True, second derivative 8.001e+02, electric part 3.523e-01
+  geometric sign +1 k  4000: compatible True, second derivative 8.000e+03, electric part 3.212e-01
+  joined sign -1 k    40: compatible True, second derivative -8.063e+01, electric part 1.955e-01
+  joined sign -1 k   400: compatible True, second derivative -7.998e+02, electric part 3.929e-02
+  joined sign -1 k  4000: compatible True, second derivative -7.999e+03, electric part 4.166e-02
+  joined sign +1 k    40: compatible True, second derivative 7.957e+01, electric part 3.285e-01
+  joined sign +1 k   400: compatible True, second derivative 7.997e+02, electric part 2.706e-01
+  joined sign +1 k  4000: compatible True, second derivative 8.000e+03, electric part 3.233e-01
+DECISIVE: the action's variations give E = d_A a, d_A* E = rho(psi) and (D_A + T(a)) psi, and eliminating the field leaves F = <psi, D psi> + <rho, G rho>/2 on Gauss-compatible profiles: True
+DECISIVE: real internal packets carry no charge, and dim K + 2 of them combine into an exactly Gauss-compatible fixed-norm path (dim K = 3 and 0): True
+DECISIVE: along such paths the second variation takes the packet's sign at large frequency in both cases, the electric part staying bounded: True
+RESULT: ACCEPT: every claim reproduces
