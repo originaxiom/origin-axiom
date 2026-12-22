@@ -1,0 +1,27 @@
+{
+ "id": "B2031",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2029",
+  "B2030",
+  "B1953",
+  "B1945",
+  "B1970"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the two family matrices of B2029 and B2030 on frame C's construction, both Higgs readings, the same reading in every sector",
+  "object": "their limit high in the cusp, the mixing of up against the 3, and the weight at which the 2 loses its leading part",
+  "reach": "class",
+  "hypotheses": "numerical at Re tau = 0.13 and 0.31, heights 1.7, 3, 5 and 8; the projector identity exact; which block is which sector is a reading; the distinction of weight 1 found after the first column was seen; computed once by main"
+ },
+ "claim_one_line": "HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two columns and in both readings; so up (A) and the 3 (kappa A + F/6) align at every weight tried because they become proportional, and share their mass ratios there; at finite height the angles are small (0.007 to 0.038 at height 1.7); at weight 1, and at no other, the 2 (kappa A - F/4) loses its leading part and the operator's limit is a projector on one state of the 3, so weight 1 is distinguished in the cusp, a lead found after the numbers were seen and not a reason for it; no size is fixed. 0 of 19.",
+ "weave_or_thread": "the weave (all 25 points of the level-5 grid; tau, the Higgs reading, the end and the zero point's weight remain)"
+}

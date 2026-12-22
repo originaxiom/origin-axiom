@@ -19260,6 +19260,24 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2031": {
+   "slug": "high in the cusp the two matrices become one so up and down align and at weight one the doublet block cancels",
+   "motifs": [
+    "coupling",
+    "kappa"
+   ],
+   "refs": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B203": {
    "slug": "silver components classified",
    "motifs": [

@@ -22087,3 +22087,14 @@ place. It fails, and an older sentence of the record that suggested it is correc
 - So the three families of masses now come from two matrices and one free number.
 
 Computed once; an independent check is asked for. 0 of 19.
+
+## 2026-12-22 — The mixing test, and why it passes (S306u)
+
+**What happened.** The earlier frames failed when the up and down quarks were compared: their heavy states did not line up. In the
+structure found today they do.
+- The reason is simple. In the region where masses are very unequal, the two matrices turn into the same matrix. So the quarks line
+  up, but they also get the same pattern of masses there.
+- One value of the free number stands out: when all 25 points count alike, the leptons' leading part cancels exactly. That was
+  noticed after the numbers were seen, so it is a lead and not a reason.
+
+No size is fixed. 0 of 19.

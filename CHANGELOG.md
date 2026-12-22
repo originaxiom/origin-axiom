@@ -1,5 +1,12 @@
 # Changelog
 
+## S306u B2031: THE TWO FAMILY MATRICES BECOME ONE HIGH IN THE CUSP (P-866) (2026-12-22)
+
+- **B2031 (PROVED for its checks; data-free):** F tends to 4A on two columns and in both readings. Up and the 3 align because they
+  become proportional, and share their mass ratios there. At weight 1 the 2 loses its leading part and the operator's limit is a
+  projector: a lead for the free weight, found after the numbers were seen.
+- **docs/THE_PATH.md, docs/POINT_REGISTER.md (P-866):** updated.
+
 ## S306t B2030: THE UP SECTOR SEES ONLY THE ZERO POINT; P-871 NARROWED (P-866, P-871) (2026-12-22)
 
 - **B2030 (PROVED for its checks; data-free):** no even placement of the Higgs closes the up sector at level 5 except the one where both

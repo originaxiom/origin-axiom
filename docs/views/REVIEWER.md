@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1727** |
-| words of findings prose | **1,595,109** |
+| research arcs with findings | **1728** |
+| words of findings prose | **1,595,865** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1727** (100.0 %) |
+| arcs carrying an authored verdict | **1728** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1220 |
+| PROVED | 1221 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2030`** (1043 words, 0 locks)  
-“NO PLACEMENT OF THE HIGGS CLOSES THE UP SECTOR AT LEVEL 5 EXCEPT THE ONE WHERE IT SEES ONLY THE ZERO POINT (PROVED for its checks; data-free; the up half of P-866's join): with the Higgs's zero at c q_H w the phase of T^5 at row 5a is zeta^(E'(5a)^2), E' = q'_L^2 + q'_R^2 mod 5 at charges q' = q - c q_H/2, and no phases on the points can change it; measured in nine cases (up, down, leptons; c = 0, 2, 4), a covariant sum exists exactly where E' = 0; for up the two charges are equal mod 5, so E' = 2(1 - s)^2 vanishes only where both charges vanish and the coupling at every point is the zero point's; one placement per doublet (up at c = 2) does not close, which narrows P-871 to tau + 5 in the holomorphic frame; with B2029 level 5 leaves two family matrices and one free weight for the three sectors. 0 of 19.”  
-`B2030_no_higgs_placement_closes_the_up_sector_at_level_5_except_the_one_where_it_sees_only_the_zero_point/FINDINGS.md`
+**PROVED — `B2031`** (756 words, 0 locks)  
+“HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two columns and in both readings; so up (A) and the 3 (kappa A + F/6) align at every weight tried because they become proportional, and share their mass ratios there; at finite height the angles are small (0.007 to 0.038 at height 1.7); at weight 1, and at no other, the 2 (kappa A - F/4) loses its leading part and the operator's limit is a projector on one state of the 3, so weight 1 is distinguished in the cusp, a lead found after the numbers were seen and not a reason for it; no size is fixed. 0 of 19.”  
+`B2031_high_in_the_cusp_the_two_matrices_become_one_so_up_and_down_align_and_at_weight_one_the_doublet_block_cancels/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  
