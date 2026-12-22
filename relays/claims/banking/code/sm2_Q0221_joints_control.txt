@@ -1,0 +1,14 @@
+L_2: {'i': '2.719257628', 'rho': '2.786475143', 'Fricke apex': '2.663586687', 'A': '2.566725634', 'B': '2.357737673', 'SA': '2.913299224'}; one form kept by both monodromies below 1e-14 and L_2(-1/tau) = L_2 + ln|tau|: True
+invariance under T and S below 1e-10: {'base': True, 'C02': True, 'C03': False, 'C04': True, 'C05': True, 'C06': True, 'C07': True, 'C07, a metric per sector': True, 'C08': True}; largest shift: {'C01': '0.1028', 'C02': '0.06091', 'C03': '0.3415', 'C04': '0.06512', 'C05': '0.1162', 'C06': '0.001453', 'C07': '0.1342', 'C07, a metric per sector': '0.1581', 'C08': '0.4714'}
+C03 and C07 against 9.4 % and 13.4 % (largest entrywise shift): False; relative shifts 0.9518, 0.404
+lowest s_2/s_0 at the special points: W- {'i': '0.03759', 'rho': '0.04038', 'Fricke apex': '0.04036'}, W+ {'i': '0.03759', 'rho': '0.04038', 'Fricke apex': '0.03572'}
+smallest slopes over the 12 rays, 80 to 100: ['0.1', '0.5', '0.2', '0.55']; distance from (1/10, 1/2, 1/5, 11/20): ['1.62e-24', '8.11e-25', '1.71e-24', '8.54e-25']; all below 1e-6: True; per-ray slopes of s_1/s_0(C1): ['0.1', '0.3', '0.498214', '0.498218']
+overlap limits at 100 within 1e-9: True
+tr W_6(B_0)^r - tr W_6(B_1)^r, r = 2, 4, 6, for the bundles induced from Stab(1,1,1): [54, 2430, 91854]; tr (W_6/2)^r on C = 1 less tr W_6^r on C = omega: [18, 162, 1458]
+P H(L_15) P against H(L'_15), relative distance by coupling: {"((1, 0), '1')": '0.103', "((1, 0), 'G')": '0.286', "((0, 1), '1')": '0.102', "((0, 1), 'G')": '0.915', "((1, 1), '1')": '0.079', "((1, 1), 'G')": '97.634', "((1, -1), '1')": '0.167', "((1, -1), 'G')": '0.889', "((0, 0), '1')": '0.079', "((0, 0), 'G')": '0.079'}
+DECISIVE: L_2 is live and covariant; the frame and the countermodels C02 to C08 are invariant under T and S and all eight shift the 7-vector by more than 1e-3; C03 and C07 by 9.4 % and 13.4 %: False, False
+DECISIVE: s_2/s_0 exceeds 3/100 at i, rho and the Fricke apex; the overlap limits hold; four generators on two eigenbases: True
+DECISIVE: 18, 162, 1458 are the moments of W_6/2 on C = 1 less those of W_6 on C = omega; the induced bundles' trace differences are 54, 2430, 91854: True
+DECISIVE: the smallest slopes from 80 to 100 agree with (1/10, 1/2, 1/5, 11/20) within 1e-6: True
+DECISIVE: P H(L_15) P = H(L'_15) fails in every reading tried: True
+RESULT: the checks do not reproduce: ['invariance', '9.4 and 13.4 %']
