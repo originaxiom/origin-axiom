@@ -111,13 +111,15 @@ def build_ford_spheres(max_len=8, max_c2=5):
     return list(spheres.values())
 
 
-def _build_phi_w_arrays(R_cut=15):
+def _build_phi_w_arrays(R_cut=16):
     xs_l, n2_l, x2r_l, x2i_l, amp_l = [], [], [], [], []
     for u in range(-R_cut, R_cut + 1):
         if u % 2 == 0:
             continue
         amp = 1.0 if (u % 4 == 1) else -1.0
-        for v in range(-R_cut, R_cut + 1, 2):
+        for v in range(-R_cut, R_cut + 1):
+            if v % 2 != 0:
+                continue
             norm2 = u * u - u * v + v * v
             if norm2 == 0 or norm2 > R_cut * R_cut:
                 continue
@@ -137,7 +139,7 @@ def _build_phi_w_arrays(R_cut=15):
     )
 
 
-_PHI_W_ARR = _build_phi_w_arrays(15)
+_PHI_W_ARR = _build_phi_w_arrays(16)
 
 
 def eval_phi_w_spinor(z, t, R_cut=15):
@@ -263,13 +265,20 @@ def solve_harmonic_1form_F(K_cut=3.2, M_pts=140):
 def main():
     print("=== M101 Question 2: Its Flow (<J, omega_fib> / ||Psi||^2 on m004) ===")
 
-    # 1. Verify div_{H^3}(J) = 0 identically on random point
+    # 1. Verify BOTH a and b_0 automorphy AND div_{H^3}(J) = 0 identically on random point
     s1 = np.array([[0, 1], [1, 0]], dtype=np.complex128)
     s2 = np.array([[0, -1j], [1j, 0]], dtype=np.complex128)
     s3 = np.array([[1, 0], [0, -1]], dtype=np.complex128)
     sigmas = [s1, s2, s3]
 
     z_p, t_p = 0.23 + 0.41j, 0.92
+    b0_c = (1.0 + 0j, 0j, 1.0 + W_C, 1.0 + 0j)
+    zi_b, ti_b, Ub = act_h3_u(b0_c, z_p, t_p)
+    p_ref = eval_phi_w_spinor(z_p, t_p)
+    err_a = float(np.linalg.norm(eval_phi_w_spinor(z_p + 1.0, t_p) - p_ref) / np.linalg.norm(p_ref))
+    err_b0 = float(np.linalg.norm(eval_phi_w_spinor(zi_b, ti_b) - Ub @ p_ref) / np.linalg.norm(p_ref))
+    assert err_a < 1e-13 and err_b0 < 1e-13, f"Automorphy failed: err_a={err_a}, err_b0={err_b0}"
+    print(f"Control automorphy (a, b_0): err_a={err_a:.2e}, err_b0={err_b0:.2e}")
     eps = 1e-6
     def J_vec(z, t):
         p = eval_phi_w_spinor(z, t)
@@ -374,10 +383,11 @@ def main():
         cr_ratio = cross_re_flow / norm2_plus
         ci_ratio = cross_im_flow / norm2_plus
         lmax = math.hypot(ratio_flow, math.hypot(cr_ratio, ci_ratio))
+        closed_val = 3.0 * (math.gamma(1.0 / 3.0) ** 6) / (8.0 * (2.0 ** (2.0 / 3.0)) * (math.pi ** 3) * V3_exact)
         print(f"\nQuadrature ({Nx}x{Ny}x{Nt}):")
-        print(f"  ||Psi_+||^2_L2    = {norm2_plus:.8f}")
+        print(f"  ||Psi_+||^2_L2    = {norm2_plus:.8f} (4*N0 = {4.0*V3_exact*SQ3/(2*math.pi):.8f})")
         print(f"  int <J_+, w_fib>  = {num_flow:.8e}")
-        print(f"  R(Psi_+) = flow / ||Psi_+||^2 = {ratio_flow:.8e} (lambda_max={lmax:.8f})")
+        print(f"  R(Psi_+) = flow / ||Psi_+||^2 = {ratio_flow:.8f} (B2037 closed = {closed_val:.8f}, diff = {abs(ratio_flow-closed_val):.2e}, lambda_max={lmax:.8f})")
         print(f"  Stokes exactness int <J_+, d(cos(2pi F))> / ||Psi_+||^2 = {stokes_eta/norm2_plus:.4e}")
         print(f"  Kramers cross-terms (Re, Im) / ||Psi_+||^2 = ({cr_ratio:.4e}, {ci_ratio:.4e})")
         print(f"  Raw <J, dx>, <J, dy>, <J, dt> / ||Psi_+||^2 = ({j1_int/norm2_plus:.4e}, {j2_int/norm2_plus:.4e}, {j3_int/norm2_plus:.4e})")

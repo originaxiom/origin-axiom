@@ -18,7 +18,9 @@
 
 ---
 
-## Question 2 — Its Flow ([`m101_q2_flow.py`](./m101_q2_flow.py))
+## Question 2 — Its Flow ([`m101_q2_flow.py`](./m101_q2_flow.py)) — *[M102 Reconciliation: see `RECONCILE_M102.md`]*
+
+> **[Corrected under `M102`, `2026-12-23`]:** The initial `M101` run (`R = -0.613450`, `lambda_max = +-0.851391`) had a parity-stride bug in `_build_phi_w_arrays` (`range(-15, 16, 2)` selected odd `v` instead of even `v`, passing `b_0`-automorphy while breaking `a`-automorphy). Fixing `v % 2 == 0` (`err_a = 0.00e+00`, `err_b0 = 2.98e-16`) recovers `B2037`'s exact closed form **`R(Psi_+) = +1.387260` (`24x42x24`) / `+1.387166` (`48x84x28`)** vs **`3 Gamma(1/3)^6 / (8 * 2^(2/3) * pi^3 * vol) = +1.387396`**, with vanishing off-diagonal Kramers term `|C_x| ~ 1e-6` (`lambda_max = +-1.3872`, `Stokes = -1.85e-06`). See [`RECONCILE_M102.md`](./RECONCILE_M102.md).
 
 - **Local Conservation & Fundamental Domain:**
   - Verified analytically and numerically that $J = \Psi_+^\dagger \sigma \Psi_+$ is identically divergence-free in $\mathbb{H}^3$ (`div_{H^3}(J) = -4.63e-10`), and invariant as a 1-form $J^\flat = J_k e^k$ under $\pi_1(m004)$ (`|Psi_+|^2` invariance under `b_0`: `<= 4.71e-16`).
