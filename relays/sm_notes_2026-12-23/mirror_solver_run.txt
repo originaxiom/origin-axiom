@@ -1,0 +1,6 @@
+s is the least singular value of the Dirac operator less E: a level is where it falls to the solver's floor
+   kept     2   x no. 0, turn 0.11: level +1.83033 (s = 5e-05), at -1.83033 s = 5e-05; level +2.25237 (s = 4e-05), at -2.25237 s = 4e-05
+   kept     2'' x no. 2, turn 0.03: level +2.21287 (s = 4e-05), at -2.21287 s = 4e-05; level +3.11103 (s = 1e-04), at -3.11103 s = 1e-04
+   not kept 1   x no. 4, turn 0.11: level +1.76497 (s = 3e-05), at -1.76497 s = 5e-01; level +2.25826 (s = 5e-05), at -2.25826 s = 3e-01
+   not kept 1   x no. 6, turn 0.03: level +2.95538 (s = 1e-04), at -2.95538 s = 2e-01; level +3.31803 (s = 1e-04), at -3.31803 s = 2e-01
+all as the note says: True

@@ -1,0 +1,20 @@
+1. words and the exceptional series
+True   L R^0 (trace 2) is conjugate in SL(2, Z) to the total of the E_9 row, 11 branes; by (-3, 8, 1, -3)
+True   L R^1 (trace 3) is conjugate in SL(2, Z) to the total of the E_10 row, 12 branes; by (-1, 2, 2, -5)
+True   L R^2 (trace 4) is conjugate in SL(2, Z) to the total of the E_11 row, 13 branes; by (-1, 2, 3, -7)
+True   L R^3 (trace 5) is conjugate in SL(2, Z) to the total of the E_12 row, 14 branes; by (-1, 7, -1, 6)
+2. what twelve can fail to cancel
+True   the group of words in LR and RL is kept by the moves (it is SL(2, Z)'s commutator subgroup, free on the two; classical, main's B1667)
+True   the remainder of twelve branes is a word in LR and RL: 200 draws of twelve random charges, each written out
+True   control: the remainder of 10, 11, 13 or 14 branes never is (200 draws)
+True   twelve and twelve, each an E_10 row, have total 1: one half leaves LR, the other its inverse, which is the same class
+3. E_10 from the branes, and from supergravity near a spacelike singularity
+True   ten strings with no charge, and the ten walls of D = 11 supergravity's billiard (nine from the metric, one from the three-form): one and the same 10 x 10 matrix, T(2,3,7), determinant -1
+True   each of the ten reflections is a sequence of brane moves that returns the row and keeps the total LR (moves needed to bring the pair together: [0, 0, 0, 0, 0, 0, 0, 0, 3, 0])
+True   every single move keeps the total act
+4. forces on the pieces, matter between them: strings with no charge and self-intersection -2 inside LR's own twelve branes
+True   on a piece of three equal branes 6 strings (with its two diagonal ones, su(3)); on a piece of two, 2 (su(2))
+       between the five and the pair B C (ends on three, ends on two, charge): count {(2, 0, '2/3'): 3, (1, 1, '-1/6'): 6, (0, 2, '-1'): 1}
+       between the five and one more A: {(1, 0, '1/3'): 3, (0, 1, '-1/2'): 2}
+True   together 10 + 5 strings with the charges of one family, up to hand; every string also runs the other way, so no hand is chosen here
+all as the note says: True

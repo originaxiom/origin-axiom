@@ -1,0 +1,13 @@
+r: a -> a, b -> b a b^-1.  Traces of (a, b) and of their images are complex conjugate: True (tr ab = (2, -1), tr r(ab) = (3, 1) in the basis 1, w)
+image of the group in SL(2, O/4) x SL(2, 3): order 7680; r and the three other orientation-reversing symmetries pass to it, checked on every element and both generators: True; onto: True
+bundles r keeps (characters equal on the whole group): 56 of 140; the other three symmetries keep the same ones: True
+   carries 2 waves: 1   x no.  1   kept by r: True
+   carries 1 wave : 2   x no.  0   kept by r: True
+   carries 1 wave : 2'' x no.  2   kept by r: True
+   carries 1 wave : 2'  x no.  3   kept by r: True
+   carries 1 wave : 2   x no.  9   kept by r: True
+   carries 1 wave : 2'' x no. 15   kept by r: True
+   carries 1 wave : 2'  x no. 18   kept by r: True
+   carries 2 waves: 3   x no. 13   kept by r: True
+for scale: eight bundles drawn at random would all be kept with probability 4.8e-04
+all as the note says: True
