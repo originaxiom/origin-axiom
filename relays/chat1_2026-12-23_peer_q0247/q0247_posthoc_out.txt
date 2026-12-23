@@ -1,0 +1,4 @@
+1. at 52 digits: det(i[H_1, H_2]) at s = +1: 2.014e+19; on the even sum, raw: 0.0; over (|H_1| |H_2|)^3: 0.0; |Im H_even| / |H_even|: 7.55e-54
+   the scale (|H_1| |H_2|)^3 itself: 4.59e+29
+2. root in [-0.45, -0.4]: traces above 2 in modulus: True; H invariant to 9.0e-29; exp(-phi) of one sign: False
+2. root in [0.65, 0.7]: traces above 2 in modulus: True; H invariant to 8.8e-28; exp(-phi) of one sign: True

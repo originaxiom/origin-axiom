@@ -26,7 +26,12 @@ THE CONDITION, written before the first run at tau_c. The card holds where this 
   D5. s_3/s_1 of W_1, W_2, W_3 round to 222523, 686593, 713394 e-9; the relative gap of the last two to 390349e-7.
   D6. Over the 72 frame quintuples the ratio vector and B drift by < 1e-12.
   D7. The four toggles R1 to R4 each move (r, |B|) by more than 1e-4 (R3 read both with and without moving K_R's points).
-  Reported, not judged: the largest componentwise relative shift from the flat baseline, and its l2 form.
+  Reported, not judged: the l2 form of the shift from the flat baseline.
+  D8, ADDED AFTER THE FIRST RUN (output committed before it, q0247_out_first_run.txt; there the shift was reported, not
+      judged). The card prints its headline measure, the largest componentwise relative shift from the flat baseline
+      r(K_0, I_3), as 0.42895..., and over the curved value 0.30019.... D8 holds iff this seat's values start with those
+      digits. It is also tested from the card's own numbers: its s_3/s_1(W_2) = 686593e-9, over the baseline, which needs only
+      the sections and no integration.
 READINGS. The psi sum runs over n = -10..10 as written; the card's "net unconditional reduction" is its own bookkeeping and
 is not judged beyond D7. The interval on which the card calls its root unique is not used; [-1, 2] is this seat's.
 BEFORE THE RUN. The code was debugged at tau = 3i only; D1's test of the roots and D4's scaling were settled there, since two
@@ -420,6 +425,10 @@ def rest(T, c, ab, C, F0, lock, plant, res, rep):
     flat = np.trace(KL).real / 3 * np.eye(3)
     rf = reading(A1, (flat, flat), (np.eye(3),) * 3)[0]
     rep["shift"] = (float(np.max(np.abs(r1 - rf) / rf)), float(np.linalg.norm(r1 - rf) / np.linalg.norm(rf)), float(np.max(np.abs(r1 - rf) / r1)))
+    own = (np.array([686592.5, 686593.5]) * 1e-9 / rf[3] - 1) if lock else (0, 0)
+    rep["D8"] = "largest shift %.7f, over the curved value %.7f; from the card's own rounding of s_3/s_1(W_2) it lies in [%.6f, %.6f]" % (
+        rep["shift"][0], rep["shift"][2], own[0], own[1])
+    res["D8"] = int(rep["shift"][0] * 1e5) == 42895 and int(rep["shift"][2] * 1e5) == 30019
     rep["raw"] = dict(c=mp.nstr(c, 16), L2=mp.nstr(L2, 10), cond=cond, comm=comm, B=B1, s3=s3, gap=gap)
     return res, rep
 
@@ -437,7 +446,10 @@ def main():
         print("  report %s: %s" % (d, rep[d]))
     print("  report: largest componentwise relative shift from the flat baseline %.10f; relative l2 shift %.10f; over the curved value %.10f" % rep["shift"])
     print("  report: raw det(i[H_1, H_2]) at s = 0, on the even sum, at s = +1: %.1e, %.1e, %.1e" % rep["raw det"])
-    say("VERDICT: the card holds where this seat checks it (D1 to D7): %s" % all(res.values()))
+    print("  report D8: " + rep["D8"])
+    say("D8 (added after the first run) holds: %s | the card's printed value of its headline shift" % bool(res["D8"]))
+    say("VERDICT: D1 to D7 hold: %s; D8, the printed value of the largest componentwise relative shift, holds: %s" % (
+        all(res["D%d" % k] for k in range(1, 8)), bool(res["D8"])))
 
 
 if __name__ == "__main__":
