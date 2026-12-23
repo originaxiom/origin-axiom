@@ -1,5 +1,15 @@
 # Changelog
 
+## S307h M135 LANDED: THE GATE seen-first READS THE HISTORY, AND SAYS SO (P-885; main's M135) (2026-12-23)
+
+- **`scripts/gates/gates.py`:** `seen-first` is listed in `READS_HISTORY`. Since M122 its passing sentence dates the heard
+  ledger's lines by the ledger's history; with no git it passed and left the unread lines out, and a shallow clone dates
+  every line from its cut. It is now refused there, in the table's words, as `views-generated` is. In a full clone it
+  answers as before.
+- **Tests:** `tests/test_seen_first_reads_git_m135.py`, two: the gate refused without git and on a shallow clone (fails on
+  main's head), and a shallow clone that hides an unread line (the reason, and it holds on both).
+  `tests/test_gates_are_a_function_of_the_commit.py`, red on main's head since M122, is green.
+
 ## S307g THE BUILDER'S M134 LANDED; THE WEB SEAT'S A137 REGISTERED (P-885) (2026-12-23)
 
 - **M134** landed with a planted check of the tick cap over 20000 random ranges; M136 to the builder. **A137** (three peer notes, one narrow fault in Q0255's proof) registered: harvest rows 2108 and 2109, relay row A137.

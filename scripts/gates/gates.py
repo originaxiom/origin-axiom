@@ -2499,6 +2499,8 @@ def seen_first_line_advisory(root=None):
 # further. The advisory names the lines whose wall reading is empty more than a day after the line was entered (the first
 # commit of the ledger that holds the line; "now" is the checkout's HEAD commit, so the answer for a commit does not move
 # with the clock), and counts the lines no one has followed. It is said in seen-first's passing sentence, never a refusal.
+# ADDED 2026-12-23 (main's M135): the dates are the history's, so the gate is listed in READS_HISTORY below and is refused where
+# the history is absent or cut. It passed there and left the unread lines out, or, on a shallow clone, dated them too late.
 HEARD_LEDGER = "docs/HEARD_LEDGER.md"
 HEARD_ROW = re.compile(r"^\| (H\d+) \|")
 HEARD_EMPTY = ("", "\u2014", "\u2013", "-")
@@ -4099,6 +4101,7 @@ READS_HISTORY = frozenset({                       # reads commits before HEAD, o
     "path-refs",                                  # 2026-11-13: a removed file resolves at the commit the move log names (git ls-tree)
     "queue-schema",                               # 2026-11-26 (T4): the sighting log and the cards, along the checkout's history
     "known-failures",                             # 2026-11-26 (T10): the baseline only shrinks, along the history
+    "seen-first",                                 # 2026-12-23 (main's M135): since M122 its sentence dates the heard ledger's lines
     "plant-ledger"})                              # 2026-11-28 (T12): the seals only appended to; a ledger opened after its seal
 READS_GIT = READS_TRACKED | READS_HISTORY
 

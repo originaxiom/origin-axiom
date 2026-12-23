@@ -22211,3 +22211,11 @@ main did. A test claimed to read a file and did not. Each is mended, with a test
 **What happened.** The builder's mends for the review's three code items are in, each checked against cases it had not seen. The web seat's three new checks of the queue's cards are registered; one found a false step in a card's proof whose numbers still hold.
 
 0 of 19.
+
+## 2026-12-23 — A check that says when it cannot look (S307h, the builder's M135)
+
+**What happened.** One of the project's checks also reports which listening notes have waited too long to be read, using
+the dates in the project's history. Where that history was missing it passed and left the report out, without a word. It
+now says it cannot look, as the other checks of that kind do.
+
+0 of 19.
