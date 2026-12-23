@@ -1,0 +1,13 @@
+input: the figure-eight's relation holds up to a scalar in one of its forms: True | odd lines 6
+the knot's group: order 5120 (the wave fixed exactly), abelian quotient Z/4, orbits [1, 5, 5, 5], character norms of the pieces {5: [np.float64(1.0), np.float64(1.0), np.float64(1.0)]}
+   matchings (five, character s) with s^2 = det F: [] ; with s free: [] ; by intertwiners, s free: []
+CONTROL, the bare lift: order 10 (the wave fixed exactly), abelian quotient Z/2, orbits [1, 5, 5, 5], character norms of the pieces {5: [np.float64(3.0), np.float64(3.0), np.float64(3.0)]}
+   matchings (five, character s) with s^2 = det F: [(2, 0)] ; with s free: [] ; by intertwiners, s free: [(2, 0)]
+PLANT, one phase of the control turned by a quarter: order 10240 (the wave fixed exactly), abelian quotient Z/2, orbits [1, 5, 5, 5], character norms of the pieces {5: [np.float64(3.0), np.float64(1.0), np.float64(3.0)]}
+   matchings (five, character s) with s^2 = det F: [] ; with s free: [] ; by intertwiners, s free: []
+the control passes: True ; the plant fails: True
+the fives: ['even five', 'even five', 'odd five']
+   0: equal to its own dual times a character: [] ; against 1: the same up to a character [], dual up to a character [] ; against 2: the same up to a character [], dual up to a character [] ; image of order 5120, 2560 up to scalars, determinants (eighths of a turn) [0, 2, 4, 6]
+   1: equal to its own dual times a character: [] ; against 2: the same up to a character [], dual up to a character [] ; image of order 5120, 2560 up to scalars, determinants (eighths of a turn) [0, 2, 4, 6]
+   2: equal to its own dual times a character: [] ; image of order 2560, 2560 up to scalars, determinants (eighths of a turn) [0]
+invariant bilinear forms on the sixteen, by character (symmetric, antisymmetric): [(0, 1, 0)]
