@@ -1,0 +1,35 @@
+{
+ "id": "Q0254",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "1bab4c87fa22afe1e8d2fb0c8642c2f71056c374",
+ "card_path": "relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md",
+ "title": "SL_2(GF(5)) perfection and exterior Fock Ext^even(Weil_5) unify up and down/lepton Yukawa contractions (ranks [3, 3, 2] vs 0/1000 on linear 5+5*) and force minimal level N = 30 = 2 x 3 x 5 (0 of 19)",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0099"
+ ],
+ "history": [
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0099"
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 3 decisive lines, hash 5e36e2af983df218; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]"
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "8f7cbb1ddb5e6bf03cf31fa7409040949653b387dabd78fc25babfeab55b78e0"
+}

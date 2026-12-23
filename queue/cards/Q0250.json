@@ -5,7 +5,7 @@
  "commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
  "card_path": "relays/claims/CLAIM_2026-12-08_cusp_ray_singer_pitchfork_bifurcation_and_ad3_spin_rigidity.md",
  "title": "66-manifold cusp-torus Kronecker-Ray-Singer Hessian pitchfork bifurcation (53 Z/2Z-locked vs 13 off-Z/2Z maxima) and 14-manifold Ad^3 / SL(2, C) spin-lift rigidity (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 4053b97a4: fault, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "cf48a6303c35157eedfd4d5a33d6d22cf04e0c12904738bd0ae842c5ffc039eb"

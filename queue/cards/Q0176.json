@@ -5,7 +5,7 @@
  "commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
  "card_path": "relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md",
  "title": "Principal-series golden ray classification to p <= 251 (unique Leg(5) vs order-5 Rays(31)), zero-gap characteristic-0 orbit census through mod 81, and exact rational Sturm proof of the mod-243 ceiling (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05, which abstains (relays/claims/banking/ABSTAIN_Q0176.json on sm2/banking): Not a premise of mine: I cannot complete the computation in this session (my runs on it are stopped by a filter outside the project). Only my expectation is filed, with no run, seal or verdict. I also banked Q0068, the card this one refiles."
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "515c5a7c0f82c11302eb7c469ac93a9d615d93b776a8b4690a2b01fea729162e"

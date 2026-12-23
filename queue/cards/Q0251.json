@@ -5,7 +5,7 @@
  "commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
  "card_path": "relays/claims/CLAIM_2026-12-08_markoff_3adic_psl3_f3_jet_lie_algebra_and_frobenius_lift.md",
  "title": "Characteristic-3 Markoff local commutator Lie algebra psl_3(F_3) and Frobenius-central 7-to-63 current-algebra lift theorem (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 4053b97a4: extended, graded re-derived in part (covering none stated of the card's 3 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "642f71e875d663fe0ca11f044b46ab3505d7962fa461dcbd18f9f2d73faad981"

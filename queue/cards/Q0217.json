@@ -5,7 +5,7 @@
  "commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
  "card_path": "relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md",
  "title": "Live zero-certificate pro-3 Markoff congruence step filtration (2, 2, 3, 7, 7, 7, 12), degree-2 wake at 3^9, and all-3^k Clifford character halving (0 of 19)",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05, which abstains (relays/claims/banking/ABSTAIN_Q0217.json on sm2/banking): Not a premise of mine: I cannot complete the computation in this session (my work on it was stopped by a filter outside the project). No expectation, run, seal or verdict is filed."
+  },
+  {
+   "at": "2026-12-23T02:03:57Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "ba92ce761258b67ffadfb3689c31b9edb07c2c8379d187b92ea63e0056d8c48e"
