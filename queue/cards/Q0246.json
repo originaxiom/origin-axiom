@@ -5,7 +5,7 @@
  "commit": "911af8ef2b6c278bf3b64e7e2fa4945aeed3f956",
  "card_path": "relays/claims/CLAIM_2026-12-20_physical_ground_current.md",
  "title": "No commuting spectator twist cancels the full free ground current on this end",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-23T20:21:35Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "d4d4e234a22381a70568c907c4fda3bd8671a6f971d86cdff0d42ebad7f33cd4"

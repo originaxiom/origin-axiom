@@ -170,5 +170,23 @@
   "covers": null,
   "branch": "agy-002/verify",
   "commit": "2c9b6007ab2b285fe73b9b5f7721099640c3f6ec"
+ },
+ "banking": {
+  "V1": {
+   "ok": false,
+   "verdict": null,
+   "reasons": [
+    "no verdict opened yet"
+   ],
+   "rerun": null
+  },
+  "V2": {
+   "ok": false,
+   "verdict": null,
+   "reasons": [
+    "no verdict opened yet"
+   ],
+   "rerun": null
+  }
  }
 }

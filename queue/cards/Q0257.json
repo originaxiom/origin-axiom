@@ -5,7 +5,7 @@
  "commit": "1ca8e6709dbc6813518e75a1c3a0156d9ee32521",
  "card_path": "relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md",
  "title": "Epstein-Penner 10-tetrahedron canonicalization of amphicheiral outlier s725 across all 20 <=6-tetrahedra amphicheirals and 112/112 monic 3-generator Fox-Novikov fibredness (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-23T20:21:35Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at a831bd580: RETURNED: the returning verdict's point holds (K9). The card's effect conditions S03, the root (the first homology torsion-free), and S03 appears on the card only in its touches and effect lines; for P-882 and P-887 it does not say what the result changes. Every number and both new definitions reproduce in both seats' own code. Refile with S03 dropped and, for each row that stays, one clause saying what is conditioned; nothing else needs to change."
   }
  ],
  "claim_sha256": "0fb8f2ce05a1c6a073e57f48cb49bfe1244a9e53191b426f5fc5457906451543"

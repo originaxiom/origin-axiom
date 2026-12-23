@@ -5,7 +5,7 @@
  "commit": "65aaafd776976aaf1143ec530874a2d3f208d038",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md",
  "title": "Frame-C 8-joint countermodel sensitivity theorem and single-point cusp-depth algebraic type constraint (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -53,6 +53,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-23T20:21:35Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at a831bd580: RETURNED: the returning verdict's point holds, by main's own derivation. The card's series y_1(z) = z^(1/2) (1 + (c_acc/32) z^2 + ...) does not solve its equation y'' + (1/4)(wp + c_acc) y = 0: with wp = 1/z^2 + O(z^2), the order z^(1/2) gives (15/4) a + (1/4) a + c_acc/4 = 0, so the coefficient is a = -c_acc/16, and the printed one leaves the residual (3/8) c_acc z^(1/2). With the right basis every number of the card comes out, as both seats found. A wrong formula in the construction of an object the whole card uses is returned with what would make it hold (K11; as Q0128 and Q0187): refile with -c_acc/16."
   }
  ],
  "claim_sha256": "8aaa0bab96a3d090316bd97b6dc0017ab9f6612b6d2bb0b9b67adfed00324d0d"

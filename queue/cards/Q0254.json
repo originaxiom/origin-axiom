@@ -5,7 +5,7 @@
  "commit": "1bab4c87fa22afe1e8d2fb0c8642c2f71056c374",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md",
  "title": "SL_2(GF(5)) perfection and exterior Fock Ext^even(Weil_5) unify up and down/lepton Yukawa contractions (ranks [3, 3, 2] vs 0/1000 on linear 5+5*) and force minimal level N = 30 = 2 x 3 x 5 (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-23T20:21:35Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at a831bd580: RETURNED: the returning verdict's point holds (K9), and the accepting verdict states its ground itself: the up and down contractions are invariant under every matrix of determinant 1 (all of SL(5)), so they test neither Weil_5 nor the object, and B1953 and B1955 already carry that reading with its correction of 2026-11-17 (generic, conditional on the Fock-space reading, which is not derived). The effect line's 'resolves' and its rows A02, A03, S01, S02 and P-589 claim more than the card proves; the Fock-space reading is used and not named as a hypothesis; and N = 30 is the least common multiple of the card's own three conditions, not a level the object forces (K7). Every number reproduces. Refile with an effect that conditions only what is proved, the Fock-space reading named, and N = 30 stated as what it is."
   }
  ],
  "claim_sha256": "8f7cbb1ddb5e6bf03cf31fa7409040949653b387dabd78fc25babfeab55b78e0"
