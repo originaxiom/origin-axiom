@@ -1,0 +1,6 @@
+  report K0: residues 1.7e-40 contraction 2.8e-41 norms 5.5e-40 Serre 9.6e-20
+DECISIVE: K0 holds: True | coupling, residues, norms and Serre triplets against the card's own definitions
+  report N_s below 0, set to 0 as the card says: baseline False, by countermodel (Ford height, no a_0 term) []
+DECISIVE: K1 holds: False | live ends pass False; invariance under T and S to 1e-10: {'base': True, 'C02': True, 'C03': True, 'C04': True, 'C05': True, 'C05b': True, 'C06': True, 'C07': True, 'C08': True}
+DECISIVE: K2 holds: True | shifts above 1e-3: {'C01': True, 'C02': True, 'C03': True, 'C04': True, 'C05': True, 'C05b': True, 'C06': True, 'C07': True, 'C08': True}; C03 and C07 at the card's size: [True, True]
+  report K2: the least shift is above 1e-2: False

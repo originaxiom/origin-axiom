@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-23_peer_q0248/q0248_check.py", line 536, in <module>
+    sys.exit(main("--control" in sys.argv))
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-23_peer_q0248/q0248_check.py", line 509, in main
+    L, o = end(t)
+           ~~~^^^
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-23_peer_q0248/q0248_check.py", line 144, in end
+    d = mp.lu_solve(J, mp.matrix(f))
+  File "/usr/local/lib/python3.13/site-packages/mpmath/matrices/linalg.py", line 224, in lu_solve
+    A, p = ctx.LU_decomp(A)
+           ~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/matrices/linalg.py", line 142, in LU_decomp
+    raise ZeroDivisionError('matrix is numerically singular')
+ZeroDivisionError: matrix is numerically singular

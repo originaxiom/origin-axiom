@@ -8,7 +8,7 @@ the banking seats' was read or run. Data-free. It prints True or False and ratio
 
 METHOD (not the card's). The end: y'' = -(wp/4 + c) y (c is a quarter of the card's c_acc) carried by Taylor series from the
 puncture's Frobenius basis; the metric is the invariant form [[C, -1/2], [-1/2, 0]] and L_2 = pi - C; no developing map, no
-table; c is found from Im tr = 0 on both periods, by Newton from (pi^2/12) (E_2(tau) - 3/(pi Im tau)). The channel norms:
+table; c is found from Im tr = 0 on both periods and their product, by Newton from (pi^2/12) (E_2(tau) - 3/(pi Im tau)). The channel norms:
 the regularised integral of |f_s|^2 over the torus by a sum over cylinders, so N_s = 2 pi L_2 + c_s - pi |a_0|^2 e^(-2 L_2), checked
 against an Ewald sum. The coupling: Y = u s^T + s u^T - (s.u) 1 + u_1 [s]. The Serre triplets in closed form.
 
@@ -40,6 +40,10 @@ not said, so both readings are run and both must pass. (c) max(0, N_s) as the ca
 baseline is reported. (d) K3 reads "s_2/s_0" as the average over the 12 rays; whether every ray passes is reported.
 (e) C04 is the baseline with the conjugation moved from C_1 to C_2.
 BEFORE THE RUN. Debugged at tau = 17/100 + 29i/20 only, on K0 and on the invariance of v (its value was not printed), and at Im tau = 40 for speed.
+AFTER THE FIRST RUN (kept as *_first_run.txt; it stopped at K3, with K0 and K2 passed and K1 failing only on H's invariance, 1.3e-16
+where 1e-20 was asked). Two faults of this seat's end, not of the card, were mended before the second run, no condition
+changed: the Taylor step was too long near the puncture of the torus -1/tau_A; and on a rectangular torus Im tr vanishes
+on both periods for every real c, so the product's trace was added to the equations.
 Not blind to the mass ratios (W-L1); nothing here uses them. The rounding locks are the card's; its hidden decimals were not read.
 """
 import itertools
@@ -91,7 +95,7 @@ class Torus:
         return s.memo[key]
 
     def carry(s, a, b, c):
-        M, n = mp.eye(2), int(mp.ceil(abs(b - a) / R("0.125")))
+        M, n = mp.eye(2), int(mp.ceil(abs(b - a) / (R("0.1") * min(R(1), abs(s.tau)))))
         d = (b - a) / n
         for k in range(n):
             p, cols = s.series(a + k * d), []
@@ -135,13 +139,13 @@ def end(tau):
 
     def F(x, y):
         A, B = T.periods(mp.mpc(x, y))
-        return [mp.im(tr(A)), mp.im(tr(B))]
-    x = mp.matrix([g.real, g.imag])                                          # Newton with a difference Jacobian
+        return [mp.im(tr(M)) for M in (A, B, A * B)]
+    x = mp.matrix([g.real, g.imag])                                          # Gauss-Newton: on a rectangular torus only the third is not empty
     for _ in range(12):
         f, h = F(x[0], x[1]), R(10) ** -14
         fx, fy = F(x[0] + h, x[1]), F(x[0], x[1] + h)
-        J = mp.matrix([[(fx[0] - f[0]) / h, (fy[0] - f[0]) / h], [(fx[1] - f[1]) / h, (fy[1] - f[1]) / h]])
-        d = mp.lu_solve(J, mp.matrix(f))
+        J = mp.matrix([[(fx[i] - f[i]) / h, (fy[i] - f[i]) / h] for i in range(3)])
+        d = mp.lu_solve(J.T * J, J.T * mp.matrix(f))
         x -= d
         if abs(d[0]) + abs(d[1]) < R(10) ** -26:
             break
