@@ -1,0 +1,8 @@
+66 cusps: geometry residuals below 1e-30 True; product identity below 1e-25 True; locked 53, saddles 13: ['m003', 'm010', 'm029', 'm116', 'm118', 'm119', 'm141', 'm160', 'm170', 'm180', 'm185', 's772', 's779']
+saddles with |Re tau| below 0.4499: {'m141': '0.413978', 'm170': '0.394545', 'm185': '0.350753'}; locked cusps with |Re tau| >= 0.4499: ['m015', 'm035', 'm038']; smallest |top eigenvalue| of the log D Hessian 0.0003755
+14 manifolds: relators and J d_0 zero below 1e-30 True; SL(2, C) lifts {'m003': 2, 'm004': 2, 'm006': 2, 'm007': 2, 'm009': 4, 'm010': 4, 'm011': 2, 'm015': 2, 'm016': 2, 'm017': 2, 'm019': 2, 's447': 2, 's772': 4, 's779': 4}, total 36; smallest singular value of d_0 and [d_0, J^H] over the lifts 0.0865
+DECISIVE: on all 66 cusps D(1/2, 0) D(0, 1/2) D(1/2, 1/2) = 4; the best 2-torsion point is a strict maximum on 53, m004 and s447 among them, and a saddle on exactly the 13 listed: True
+DECISIVE: ten of the 13 have |Re tau| >= 4499/10000, and m141, m170, m185 lie below it at 0.413978, 0.394545, 0.350753; the locked cusps above it are m015, m035, m038: True
+DECISIVE: the maximum is global at 2-torsion on the 53 and off it on the 13, sqrt 3 at 3-torsion on m003 and 2.01466533 on s772: True
+DECISIVE: on the 14 manifolds J d_0 = 0, Ad^3 has right nullity 4 and b_1 = 1, and none of the 36 SL(2, C) lifts has a harmonic 0- or 1-cochain (singular values above 1e-4): True
+RESULT: ACCEPT: the counts, the lists, the maxima and the cochains reproduce as filed
