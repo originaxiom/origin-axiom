@@ -1,0 +1,9 @@
+the Gaussian mean of a kernel on r = t gives k_s(r): True; D kills the interior part cosh^-2(r/2) times transport: True (cosh^-1 it does not: True); two ray directions span the spinors: True
+so(16) + 128 with explicit matrices satisfies Jacobi (e8): True; one copy s (x) x has no charge or current, two have 2 Im(s* t)[x, y] and 2 Im(s* sigma t)[x, y]: True; the quadratic identity of section 7 as printed: True
+U(1)^5 = 1 and no lower power is scalar: True; Z = -1 on the 128: True; joined fifth power is j, with <[x, Hx], b> = |x|^2 for every x: True; peripheral fixed space of dimension 8, silent under all peripheral transports: True; a non-zero weight has 12 images under the torus
+11414 group elements: least |c| off the cusp group is 1; half-loops off the cusp at depth D = 1, 2, 3, 4 lie in [D, D + 1.5]; the shortest peripheral half-loop is asinh(e^-D/2), mu: True
+DECISIVE: the massless spinor propagates sharply on R x H^3 (cos(tD) on r = t, the interior part killed by D), and two ray directions give any two-spinor: True
+DECISIVE: in explicit e8 brackets a single real polarization has no charge or current, and two transported copies have 2 Im(s* t)[x, y] and 2 Im(s* sigma t)[x, y]: True
+DECISIVE: mu^5 acts by 1 on the geometric and by j on the joined register, with <[x, jx], b> = |x|^2; the geometric peripheral group has an 8-dimensional silent space, and Z = -1 with twelve weights in one orbit rules out permanent silence: True
+DECISIVE: at depth D loops off the cusp are at least 2D long and some are 2D + O(1), and the nearest peripheral return is the meridian's: True
+RESULT: ACCEPT: every computable step reproduces; the onset theorem holds by hand
