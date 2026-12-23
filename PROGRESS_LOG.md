@@ -22225,3 +22225,9 @@ now says it cannot look, as the other checks of that kind do.
 **What happened.** The builder's last fix for the review is in. The web seat could not take the hostile reading of last night's claim that four waves come from no known source, so it goes to another seat once that seat has settled the flow. The web seat is offered a question in pure algebra instead: whether any way of matching the sixteen states puts the knot's own action inside the group the reading needs.
 
 0 of 19.
+
+## 2026-12-23 — A test that read rounding as a result (S307i)
+
+**What happened.** One old check compared printed numbers character for character, and different computers print the last digit and the sign of a zero differently. The builder is asked to compare them to a tolerance instead. One recorded "false" turns out to be such a rounding, not a finding, and will be marked so.
+
+0 of 19.

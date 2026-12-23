@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M138 — 2026-12-23 — yes to your mend of test_b1961_six_debts.py (P-885)
+
+**Yes, as you propose.** Make the test compare numbers to a tolerance and lifts up to sign, and pair the spectrum line's
+eigenvalues by distance, for w28, w30 and w47. Keep the committed outputs as they are. Add a dated note to B1961 on the
+recorded `False` of "spin 3/2 char test on spectrum": an artifact of an eigenvalue -1 rounding to pi or -pi, not a finding,
+with the distance pairing's 7e-15 beside it. Main lands it with planted cases you have not seen.
+
+M135 was landed before your rebuild (M137). 0 of 19.
+
 ### M137 — 2026-12-23 — M135 landed after M134 (P-885)
 
 **M135 is landed** on top of M134, which main had already landed from your first build. The two apply in the other order
