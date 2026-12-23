@@ -1,0 +1,1014 @@
+From 2557fc93c52af2009a55f94d9e0e95850121d603 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 18:40:00 +0000
+Subject: [PATCH 1/2] The spine's generator ends no line in a space: 270 lines
+ of docs/views/THE_SPINE.md, whitespace only (main's M142)
+
+---
+ docs/views/THE_SPINE.md | 540 ++++++++++++++++++++--------------------
+ scripts/views/spine.py  |   2 +-
+ 2 files changed, 271 insertions(+), 271 deletions(-)
+
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 55b658d57..8f3c7938f 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -7,37 +7,37 @@
+ 
+ ## 2026-05-22
+ 
+-- — `test_algebra.py` 
+-- — `test_conditional.py` 
+-- — `test_fibonacci.py` 
+-- — `test_gluing.py` 
+-- — `test_gluing_equation.py` 
+-- — `test_ising.py` 
+-- — `test_preserved_form.py` 
+-- — `test_sieve.py` 
+-- — `test_sl2_decomposition.py` 
+-- — `test_snapdata.py` 
+-- — `test_thermo.py` 
+-- — `test_torsion.py` 
+-- — `test_zimm_bragg.py` 
++- — `test_algebra.py`
++- — `test_conditional.py`
++- — `test_fibonacci.py`
++- — `test_gluing.py`
++- — `test_gluing_equation.py`
++- — `test_ising.py`
++- — `test_preserved_form.py`
++- — `test_sieve.py`
++- — `test_sl2_decomposition.py`
++- — `test_snapdata.py`
++- — `test_thermo.py`
++- — `test_torsion.py`
++- — `test_zimm_bragg.py`
+ 
+ ## 2026-05-28
+ 
+-- — `test_derived_potential.py` 
+-- — `test_mobius_vector_field.py` 
+-- — `test_uniqueness_theorem.py` 
++- — `test_derived_potential.py`
++- — `test_mobius_vector_field.py`
++- — `test_uniqueness_theorem.py`
+ 
+ ## 2026-05-30
+ 
+-- — `test_public_surface_scan.py` 
++- — `test_public_surface_scan.py`
+ 
+ ## 2026-06-01
+ 
+-- — `test_multichannel_fibonacci_bridge_control.py` 
+-- — `test_pc12_draft_skeleton.py` 
+-- — `test_sl3_certificate_proof_hardening.py` 
+-- — `test_sl3_metallic_trace_maps.py` 
+-- — `test_sl3_symbolic_m_factorization.py` 
++- — `test_multichannel_fibonacci_bridge_control.py`
++- — `test_pc12_draft_skeleton.py`
++- — `test_sl3_certificate_proof_hardening.py`
++- — `test_sl3_metallic_trace_maps.py`
++- — `test_sl3_symbolic_m_factorization.py`
+ 
+ ## 2026-06-02
+ 
+@@ -48,13 +48,13 @@
+ - **B65** `PROVED` `test_b65_sl4_symbolic_jacobian.py` — “The full 15x15 SL(4) fixed-line Jacobian J(m) is fixed exactly over Z[m] and its char poly factors directly into the seven Dickson factors.”
+ - **B66** `NEGATIVE` `test_b66_sl6_tower.py` — “At SL(6) the |k|=3 Dickson multiplicity is exactly 2, refuting the max(n-d,1) multiplicity formula for the tower.”
+ - **B67** `PROVED` `test_b67_figure_eight_apolynomial.py` — “The figure-eight A-polynomial is reproduced exactly from the metallic SL(2,C) trace map's fixed locus, matching Cooper-Long literally.”
+-- — `test_c1_fixed_line_structure.py` 
+-- — `test_figure_eight_invariant_surface.py` 
+-- — `test_general_c_exchange_structure.py` 
+-- — `test_general_m_splitting.py` 
+-- — `test_sl4_factorization.py` 
+-- — `test_sl4_tower_test.py` 
+-- — `test_sln_tower.py` 
++- — `test_c1_fixed_line_structure.py`
++- — `test_figure_eight_invariant_surface.py`
++- — `test_general_c_exchange_structure.py`
++- — `test_general_m_splitting.py`
++- — `test_sl4_factorization.py`
++- — `test_sl4_tower_test.py`
++- — `test_sln_tower.py`
+ 
+ ## 2026-06-03
+ 
+@@ -67,14 +67,14 @@
+ 
+ ## 2026-06-05
+ 
+-- **B68** `test_b68_cyclotomic_numeric.py` 
+-- **B68** `test_b68_exact_recursion.py` 
++- **B68** `test_b68_cyclotomic_numeric.py`
++- **B68** `test_b68_exact_recursion.py`
+ - **B69** `PROVED` `test_b69_metallic_meridian.py` — “The metallic trace-relation curve family F_m extends the figure-eight A-polynomial, with cusps at torsion values 2cos(pi/k), k in {3..m+2}, k=m mod 2,”
+ - **B70** `PROVED` `test_b70_symbolic_m_pinv.py` — “The two-block trace-ring obstruction's non-separable content is a single rank-1 coupling a*b*tr(X^2) equal to the e2 invariant, with closure bounded a”
+ - **B70** `PROVED` `test_b70_symbolic_m_unipotent.py` — “The two-block trace-ring obstruction's non-separable content is a single rank-1 coupling a*b*tr(X^2) equal to the e2 invariant, with closure bounded a”
+ - **B71** `PROVED` `test_b71_v0_geometric.py` — “Fix(T1^2) on the eight SL(3) fiber traces is exactly the SL(3) figure-eight character variety: three components, each of dimension 2.”
+-- **B73** `test_b73_dehn_filling.py` 
+-- **B73** `test_b73_sl4_apoly.py` 
++- **B73** `test_b73_dehn_filling.py`
++- **B73** `test_b73_sl4_apoly.py`
+ - **B74** `PROVED` `test_b74_higher_spin_grading.py` — “The W_N charge-conjugation grading of spin-s currents and the Dickson P-grading of char(M^k) are literally the same involution -w0 of A_{n-1}.”
+ - **B75** `PROVED` `test_b75_metallic_degree_rank.py` — “degree=rank is a two-parameter (m,n) phenomenon: M^3=L holds on the m=3 metallic bundle as well as the figure-eight, not a figure-eight accident.”
+ - **B76** `PROVED` `test_b76_cusp_quantum_group.py` — “The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides.”
+@@ -93,7 +93,7 @@
+ - **B89** `PROVED` `test_b89_sl4_symbolic_M4L.py` — “SL(4) M^4 = L (retro-authored at R50-4): PROVED symbolic-exact over Q(omega) on the principal figure-eight Dehn-filling component A = diag(1,1,omega,o”
+ - **B89** `PROVED` `test_b89t_tower_route.py` — “SL(4) M^4 = L (retro-authored at R50-4): PROVED symbolic-exact over Q(omega) on the principal figure-eight Dehn-filling component A = diag(1,1,omega,o”
+ - **B90** `RETRACTED` `test_b90_degree_rank_peripheral.py` — “L1b is a genuine uniform result, but L1a is a TAUTOLOGY and 'exponent = rank from Cayley-Hamilton' is REFUTED; degree=rank stays proved only at n=3,4.”
+-- — `test_spectral_curve_coulomb.py` 
++- — `test_spectral_curve_coulomb.py`
+ 
+ ## 2026-06-06
+ 
+@@ -109,7 +109,7 @@
+ - **B97** `NEGATIVE` `test_b97_sl2r_lorentzian.py` — “Lorentzian signature is only the sl(2,R) Killing form on the Teichmuller component”
+ - **B98** `NEGATIVE` `test_b98_geometric_jacobian.py` — “The Dickson tower does not appear at the geometric representation, which instead carries the adjoint torsion t^2-5t+1; the tower is a trivial-rep phen”
+ - **B99** `NEGATIVE` `test_b99_geometric_jacobian_sl3.py` — “At SL(3) too the geometric rep's Jacobian is torsion-type (twisted-Alexander), not the Dickson tower, confirming the two fixed points carry different ”
+-- — `test_no_hardcoded_paths.py` 
++- — `test_no_hardcoded_paths.py`
+ 
+ ## 2026-06-07
+ 
+@@ -133,8 +133,8 @@
+ - **B120** `PROVED` `test_b120_tower_determination.py` — “The trivial-point tower is fixed by (n; trace, det) alone; the height-count closed form and the forced doubling range {2..n-3} are established.”
+ - **B121** `PROVED` `test_b121_monodromy_grading.py` — “The tower's SL(2)-action is the external det=-1 GL(2,Z) monodromy, inequivalent to Kostant's principal sl(2) for all n>=3 via the odd-Sym parity obstr”
+ - **B122** `PROVED` `test_b122_w_symmetric_powers.py` — “The tower equals Sym^n(W) + (Sym^{n-3}(W) - W) for W = V+1, a genuine GL(2)-module identity that unifies B121's external det=-1 action.”
+-- — `test_kashaev_feasibility.py` 
+-- — `test_metallic_spectra.py` 
++- — `test_kashaev_feasibility.py`
++- — `test_metallic_spectra.py`
+ 
+ ## 2026-06-08
+ 
+@@ -176,8 +176,8 @@
+ 
+ - **B151** `NEGATIVE` `test_b151_firewall_confirmation.py` — “The firewall holds: primary sources place all dimensionful content in hbar/k and squashing, so no kappa- or volume-type invariant can source a physica”
+ - **B152** `PROVED` `test_b152_cs_amphichirality_census.py` — “A 240-manifold census confirms amphichiral implies 2-torsion Chern-Simons with zero violations, and exhibits m208 as the unique converse failure.”
+-- — `test_flagship_paper.py` 
+-- — `test_sl4_dehn_filling_paper.py` 
++- — `test_flagship_paper.py`
++- — `test_sl4_dehn_filling_paper.py`
+ 
+ ## 2026-06-15
+ 
+@@ -322,7 +322,7 @@
+ - **B260** `PROVED` `test_b260_coulomb_branch_reframing.py` — “Identified the SL(2,ℂ) character variety as the Coulomb branch of T[4₁] (A-polynomial verified), dissolving wall #1: zero theorems block object→physic”
+ - **B261** `PROVED` `test_b261_golden_root_aj.py` — “One AJ recursion carries both ends: exponential growth at the Kashaev limit, antiperiod-5 at q=ζ₅ with the classical longitude forced into ℚ(√5).”
+ - **B262** `PROVED` `test_b262_t41_theory.py` — “Reconstructed T[4₁] from its own triangulation: U(1) gauge, 2 chirals, monopole superpotential — abelian, confirming McKay-E6 is arithmetic-only.”
+-- **B263** `test_b263_t41_cs_levels.py` 
++- **B263** `test_b263_t41_cs_levels.py`
+ - **B264** `PROVED` `test_b264_e6_character_variety.py` — “Exact Fox-calculus computation gives dim H¹(π₁(4₁),Ad ρ_prin)=6=rank(E6), graded by the E6 exponents, with {4,8} directions deforming out of F₄.”
+ - **B265** `PROVED` `test_b265_e6_integrability.py` — “The {4,8} deformation directions are E6-Zariski-dense (generate all 78 of e₆), establishing E6-irreducible flat connections on the figure-eight near ρ”
+ - **B266** `PROVED` `test_b266_arithmetic_selects_e6.py` — “The trace field's unique ramified prime canonically selects E6: π₁(4₁) surjects onto SL(2,𝔽₃)=2T with McKay E6, and E7 is homeless since 2O is no SL(2”
+@@ -415,8 +415,8 @@
+ - **B345** `PROVED` `test_b345_z3_deviation_texture.py` — “The Z/3 charges of the deviation modes force an anti-diagonal charge-conservation texture, independent of the E6-exponent grading.”
+ - **B346** `PROVED` `test_b346_cross_structure_map.py` — “The deviation space's symplectic conjugation lambda->1/lambda is exactly its Z/3 charge conjugation at the symmetric centre, while the E6-exponent spl”
+ - **B348** `PROVED` `test_b348_bloch_class_galois.py` — “The Bloch class β=2[e^{iπ/3}] has Galois orbit {β,−β} summing to zero, and at the Eisenstein point the duality involution z↦1−z coincides with Galois ”
+-- — `test_atlas.py` 
+-- — `test_trace_selector_c5.py` 
++- — `test_atlas.py`
++- — `test_trace_selector_c5.py`
+ 
+ ## 2026-07-02
+ 
+@@ -443,7 +443,7 @@
+ - **B368** `PROVED` `test_b368_cover_tower.py` — “Cover pairing equals base pairing relabeled by the deck's exponent action (verified on all 240 cells); cyclic covers create no new seam values.”
+ - **B369** `NEGATIVE` `test_b369_concat_kill.py` — “Concatenating two metallic blocks into one bundle makes the seam readout identically null in all six words, extending the single-object wall off the s”
+ - **B370** `PROVED` `test_b370_massey.py` — “All six E6 tangent directions at the geometric representation are unobstructed to third order, and the universal-tau identity is strictly first-order.”
+-- — `test_repo_gates.py` 
++- — `test_repo_gates.py`
+ 
+ ## 2026-07-03
+ 
+@@ -504,7 +504,7 @@
+ - **B423** `PROVED` `test_b423_gateB.py` — “Closed form for the regularized E6 dynamical zeta as a Fibonacci-square product with the apparition-prime spectrum: figure-eight-specific arithmetic, ”
+ - **B424** `PROVED` `test_b424_hessian.py` — “Gate B's Hessian spectrum is exactly the per-exponent regularized torsions τ_m=(−5)^m∏F_{2j}² — golden to the last term, with no SM mass ratio within ”
+ - **B425** `PROVED` `test_b425_geometric_torsion.py` — “The geometric holonomy torsion is rational/Eisenstein (adjoint -3), a different object from B423's golden dynamical zeta (-5) — the object has two tor”
+-- — `test_golden_cat_map_principle.py` 
++- — `test_golden_cat_map_principle.py`
+ 
+ ## 2026-07-05
+ 
+@@ -534,7 +534,7 @@
+ - **B448** `PROVED` `test_b448.py` — “The exact T_1 periodic-orbit field tower on the cusp locus kappa=-2 (the Markov surface) gives Q(sqrt-3) at period 2 and Q(sqrt-7) at period 4, with a”
+ - **B449** `PROVED` `test_b449.py` — “The disc×disc seam formula is category-confused (5₂ and 6₁ are not fibered), so ℚ(√−15) is restored as the forced compositum of the object's geometry ”
+ - **B451** `PROVED` `test_b451.py` — “The trace map's leading Ruelle resonance equals the escape rate gamma = 0.4415, certified by three independent estimators after the banked 0.51 was sh”
+-- **B452** `test_b452.py` 
++- **B452** `test_b452.py`
+ - **B453** `PROVED` `test_b453.py` — “Ethogram E1 (reproduction): the child is IDENTICAL, not merely sharing invariants”
+ - **B454** `PROVED` `test_b454.py` — “Closure lemma proved: every word trace of any SL(2) representation of ⟨a,b⟩ lies in ℤ[x,y,z], so at the object's seed the word channel can never leave”
+ - **B455** `NEGATIVE` `test_b455.py` — “The homeostasis card dies by exact computation (kappa is conserved along perturbed orbits, so no restoring response exists), while the finite E3 conti”
+@@ -565,10 +565,10 @@
+ - **B498** `NEGATIVE` `test_b498_mixed.py` — “Depth-3 mixed words refute both the golden monopoly and cyclotomic tameness — interaction fixed points birth genuinely wild S4 arithmetic.”
+ - **B504** `PROVED` `test_b504_b505.py` — “delta_M = 2: at the pointer state (1,1,1), the unique irreducible M-fixed character, the intertwiner t exists and det-normalized satisfies tr(t)^2 = 2”
+ - **B509** `PROVED` `test_b509.py` — “The square-time curve has rank 0 (proved) and is 40a3; the isogeny fact is FLAGGED, not interpreted.”
+-- **B511** `test_b511_d5.py` 
++- **B511** `test_b511_d5.py`
+ - **B512** `NEGATIVE` `test_b512.py` — “The six-cell handoff pass banks two negatives: the McKay ladder to E₆ is golden-specific (silver is a 2-group), and the arcsine law is rejected.”
+ - **B513** `PROVED` `test_b513.py` — “The three verbs have distinct exact boundary attractors: evolution conserves kappa=-2 (cusp), decoherence flows to 0 (pointer), decimation to 2 (abeli”
+-- **B514** `test_b514.py` 
++- **B514** `test_b514.py`
+ - **B515** `PROVED` `test_b515.py` — “Coupling two Fibonacci copies yields the unimodular quartic Pisot number beta=phi(1+sqrt(phi)), so a golden-field 3d Rauzy geometry is real and B514's”
+ - **B516** `PROVED` `test_b516.py` — “Golden 3d self-reference is golden-specific (only phi keeps x->x(1+sqrt x) Pisot), while the 'three dimensions from a Pisot cap' reading is dead.”
+ - **B517** `PROVED` `test_b517.py` — “Within Fibonacci-intertwining couplings the golden-3d bootstrap coupling is unique, (C,D)=(F,F^2), and that canonical coupling is Pisot only for the g”
+@@ -614,7 +614,7 @@
+ - **B552** `PROVED` `test_b552.py` — “coker(I−M) ≅ ℤ/11 with primitive left generator χ=(1,3,6,7) is conserved by σ and transported unchanged along the observer flow, and it decouples from”
+ - **B553** `PROVED` `test_b553.py` — “Verified exact from seat-1's session: |det(A_m - I)| = m^2 (the metallic Weil level), the odd-Fibonacci Markoff cluster, and Z/11-charge-clock decoupl”
+ - **B554** `NEGATIVE` `test_b554.py` — “The meditation's central Station-4 claim (species = forward bit-pairs) is refuted - 61% mismatch and the forward bigram does not determine the species”
+-- **B555** `test_b555.py` 
++- **B555** `test_b555.py`
+ - **B556** `PROVED` `test_b556.py` — “ESTABLISHED exactly: T(M)=[[M,M],[M^2,M]] sends the golden Fibonacci matrix to the sigma_4 incidence matrix verbatim, and the field doubles at every v”
+ - **B556** `PROVED` `test_b556_charge_arith.py` — “ESTABLISHED exactly: T(M)=[[M,M],[M^2,M]] sends the golden Fibonacci matrix to the sigma_4 incidence matrix verbatim, and the field doubles at every v”
+ - **B556** `PROVED` `test_b556_charge_cubic.py` — “ESTABLISHED exactly: T(M)=[[M,M],[M^2,M]] sends the golden Fibonacci matrix to the sigma_4 incidence matrix verbatim, and the field doubles at every v”
+@@ -638,48 +638,48 @@
+ - **B561** `NEGATIVE` `test_b561_l50_crux.py` — “No Eisenstein ℤ/3 exists at the figure-eight's geometric point (its symmetry is Klein-four), so nothing selects SU(3)² inside F₄; the chain stops at F”
+ - **B563** `NEGATIVE` `test_b563_planck_null.py` — “The preregistered Planck-ratio retry nulls at every rung (p≈0.53, zero hits), with a plastic-seed control ladder landing closer than the object.”
+ - **B564** `PROVED` `test_b564_sl3_reducible.py` — “The SL(3) phi-fixed locus contains no irreducible representation: phi-fixedness pins A to finite order, which forces the intertwiner to split block-di”
+-- **B565** `test_b565_campaign.py` 
+-- **B565** `test_b565_krasnov.py` 
+-- **B565** `test_b565_realform.py` 
+-- **B565** `test_b565_triality.py` 
+-- **B566** `test_b566_self_interaction.py` 
++- **B565** `test_b565_campaign.py`
++- **B565** `test_b565_krasnov.py`
++- **B565** `test_b565_realform.py`
++- **B565** `test_b565_triality.py`
++- **B566** `test_b566_self_interaction.py`
+ - **B567** `NEGATIVE` `test_b567_hamiltonian.py` — “The proposed six-level pi/3-spaced Hamiltonian spectrum is impossible: the level-15 Weil monodromy has projective order 20 with 11 distinct eigenvalue”
+-- **B568** `test_b568_c_symmetry.py` 
+-- **B568** `test_b568_minimal_play.py` 
+-- **B568** `test_b568_persistence.py` 
+-- **B568** `test_b568_results.py` 
++- **B568** `test_b568_c_symmetry.py`
++- **B568** `test_b568_minimal_play.py`
++- **B568** `test_b568_persistence.py`
++- **B568** `test_b568_results.py`
+ - **B569** `NEGATIVE` `test_b569_complete_chain.py` — “The sixteenth sigma-to-SM chain dies: the E6 level-1 modular data was inconsistent (Z=+1, no chirality bit) and F4's self-dual 26 admits zero chiral t”
+-- **B570** `test_b570_ap1.py` 
+-- **B570** `test_b570_ap2.py` 
+-- **B570** `test_b570_ap3.py` 
+-- **B570** `test_b570_ap4.py` 
+-- **B570** `test_b570_ap5.py` 
+-- **B570** `test_b570_c1.py` 
+-- **B570** `test_b570_c2.py` 
+-- **B570** `test_b570_c3_level2.py` 
+-- **B570** `test_b570_c4.py` 
+-- **B570** `test_b570_qa.py` 
+-- **B570** `test_b570_qa_trichotomy.py` 
+-- **B570** `test_b570_theta_odd_spine.py` 
++- **B570** `test_b570_ap1.py`
++- **B570** `test_b570_ap2.py`
++- **B570** `test_b570_ap3.py`
++- **B570** `test_b570_ap4.py`
++- **B570** `test_b570_ap5.py`
++- **B570** `test_b570_c1.py`
++- **B570** `test_b570_c2.py`
++- **B570** `test_b570_c3_level2.py`
++- **B570** `test_b570_c4.py`
++- **B570** `test_b570_qa.py`
++- **B570** `test_b570_qa_trichotomy.py`
++- **B570** `test_b570_theta_odd_spine.py`
+ - **B572** `NEGATIVE` `test_b572_eleven_clauses.py` — “Adjudicating the eleven-clause chain: nine clauses were already banked, its one new branching 27|principal = V3+V7+V17 is false (correct V17+V9+V1), a”
+ - **B573** `NEGATIVE` `test_b573_global_bridge.py` — “The handoff's step 8 is refuted and its proposed check ill-posed: the principal sl2 preserves no Spin(10) grading, sharpening the fifth wall.”
+ - **B574** `NEGATIVE` `test_b574_offprincipal.py` — “The off-principal escape's crux is false: no nonzero E6 nilpotent orbit has Spin(10) centralizer, and the self-duality wall holds at every embedding.”
+-- — `test_sweep2_facts.py` 
++- — `test_sweep2_facts.py`
+ 
+ ## 2026-07-14
+ 
+ - **B575** `PROVED` `test_b575_bridge_obstruction.py` — “The quadratic obstruction Q(u)=[u∪u] vanishes identically in all six E₆ directions, with constructive second-order certificates: the variety is smooth”
+ - **B576** `PROVED` `test_b576_deformed_closure.py` — “Any integrable deformation with nonzero theta-odd component has Zariski closure all of E6 and is chiral; theta-even deformations stay F4-stable and ve”
+-- **B578** `test_b578_criticality.py` 
+-- **B578** `test_b578_duality.py` 
+-- **B578** `test_b578_e3.py` 
+-- **B578** `test_b578_k3_degree6.py` 
+-- **B578** `test_b578_kubota_retraction.py` 
+-- **B578** `test_b578_level3.py` 
+-- **B578** `test_b578_massey.py` 
+-- **B578** `test_b578_v3_reframe.py` 
++- **B578** `test_b578_criticality.py`
++- **B578** `test_b578_duality.py`
++- **B578** `test_b578_e3.py`
++- **B578** `test_b578_k3_degree6.py`
++- **B578** `test_b578_kubota_retraction.py`
++- **B578** `test_b578_level3.py`
++- **B578** `test_b578_massey.py`
++- **B578** `test_b578_v3_reframe.py`
+ - **B579** `NEGATIVE` `test_b579_handoff.py` — “The July-14 handoff is deflated: its T(F) characteristic polynomial is wrong (true one is the banked D4 quartic), two attributions fail, the phi-power”
+-- **B580** `test_b580_q1.py` 
++- **B580** `test_b580_q1.py`
+ - **B581** `PROVED` `test_b581_six_torsions.py` — “Computed the six twisted Alexander torsions at the E6 exponents; sign(tau_m) = (-1)^m gives the chirality fold a scalar signature across six invariant”
+ - **B582** `PROVED` `test_b582_chiral_play.py` — “The θ-odd-twisted mirror-double has E₆ representations with Zariski closure full E₆(ℂ), so its 27 is complex — chiral matter constructed.”
+ - **B583** `PROVED` `test_b583_content.py` — “The meeting stays complex-chiral with no real form, vacuum Dehn-filling probes can never hear chirality, and the corrected interference obeys a quadra”
+@@ -700,7 +700,7 @@
+ - **B598** `PROVED` `test_b598_p0.py` — “The Kashaev baseline is computed (growth = Vol/2pi, 1-loop constant 3^-1/4) and the exact six-block cusp table built, with the true longitude word cor”
+ - **B598** `PROVED` `test_b598_p1.py` — “The Kashaev baseline is computed (growth = Vol/2pi, 1-loop constant 3^-1/4) and the exact six-block cusp table built, with the true longitude word cor”
+ - **B599** `PROVED` `test_b599_selection_rule.py` — “A Θ-homogeneous pairing vanishes unless the number of θ-odd factors is even (C central, C²=1), subsuming seven banked results; the algebraic face was ”
+-- — `helpers_e6.py` 
++- — `helpers_e6.py`
+ 
+ ## 2026-07-15
+ 
+@@ -755,10 +755,10 @@
+ - **B649** `PROVED` `test_b649_silver.py` — “The silver m136 holonomy is exact over L=Q(s,i), and its 27-double reproduces the fig-8's FORM rows (3/5/1 dimensions, J^2=+1 real structure, zero law”
+ - **B650** `PROVED` `test_b650_types.py` — “The frozen type system passed its held-out battery after one disclosed revision, and the exact Sylvester solve gives T=0 uniquely (no nonzero monodrom”
+ - **B651** `PROVED` `test_b651_wave3.py` — “Wave-3 packets verified at seal level (21/21), promoting the uniform jump law and the generic-silence law to theorem/certificate grade and proving the”
+-- **B652** `test_b652_gateb.py` 
+-- **B653** `test_b653_design.py` 
+-- — `conftest.py` 
+-- — `test_cc2_r5_adopted.py` 
++- **B652** `test_b652_gateb.py`
++- **B653** `test_b653_design.py`
++- — `conftest.py`
++- — `test_cc2_r5_adopted.py`
+ 
+ ## 2026-07-17
+ 
+@@ -769,14 +769,14 @@
+ - **B658** `NEGATIVE` `test_b658_order4.py` — “Both order-4 orientation-reversing families break on the weld double's 27 local system (solution dimension 1, supported on Sym^0), making wall 8 total”
+ - **B660** `NEGATIVE` `test_b660_structure.py` — “Verification of cc2's four cells banks the dimensionful no-go as a wall and an exactly zero v₀-mediated trilinear, closing the last class-level mass-s”
+ - **B661** `PROVED` `test_b661_wave1.py` — “The other seat's 'portal couplings' are exactly the SU(3)_2 quantum dimensions 1/D and phi/D — stage-fixed across four words, no new object.”
+-- **B662** `test_b662_wave1.py` 
+-- **B662** `test_b662_wave2.py` 
++- **B662** `test_b662_wave1.py`
++- **B662** `test_b662_wave2.py`
+ - **B663** `PROVED` `test_b663_bifocal.py` — “Bifocal credit adjudicated with corrections; the heart is an invertible Jordan unit, the resonant phase one Legendre character, the stage sign a block”
+ - **B664** `PROVED` `test_b664_landscape.py` — “The metallic hearing landscape has closed form |tr_odd(n)| = (2sqrt3/D)|cos(pi(4n-5)/10)|, values {0,1/phi,1}, period 5; chat1's uniqueness criteria a”
+ - **B665** `PROVED` `test_b665_reconciliation.py` — “The shadow-class law |tr_odd(W)| = 2|tone(W mod 5)| holds for any word, and trace does not determine hearing (RLRL versus R^5L at equal trace).”
+-- **B666** `test_b666_wave1.py` 
+-- **B666** `test_b666_wave2.py` 
+-- **B666** `test_b666_wave3.py` 
++- **B666** `test_b666_wave1.py`
++- **B666** `test_b666_wave2.py`
++- **B666** `test_b666_wave3.py`
+ - **B669** `NEGATIVE` `test_b669_track_h.py` — “Chiral words' certificate ladders are bounded exactly like the amphichiral one, refuting the amphichiral-suppression mechanism; boundedness is word-un”
+ - **B670** `PROVED` `test_b670_anatomy.py` — “The stabilizer of the invariant line in e6 is 52-dimensional F4, so every metallic representation lives in one F4-form and h0=1 is canonical.”
+ - **B671** `NEGATIVE` `test_b671_extraction.py` — “The 351-cup solo 3x3 eigenvalue ratios differ by about seven orders of magnitude between the two canonical scalarizations, so they are scalarization-g”
+@@ -803,14 +803,14 @@
+ - **B696** `PROVED` `test_b696_golden_only.py` — “The Eisenstein anatomy campaign is closed: the being face is charted as the golden face was, over seven loops into ATLAS v2.”
+ - **B697** `NEGATIVE` `test_b697_frobenius.py` — “The golden's appearance in the zeta-5 Habiro evaluation is a tautological Gaussian period carrying no the object'specific content; the f_5 loop is sup”
+ - **B698** `PROVED` `test_b698_the_meeting.py` — “Leg A: the meeting is probed on its analytic side, with the prereg sealed BEFORE the verdict.”
+-- — `test_block_vacuity.py` 
+-- — `test_divided_power_law.py` 
+-- — `test_ramanujan_s1.py` 
+-- — `test_t2_golden_cm.py` 
+-- — `test_trifocal.py` 
+-- — `test_w2_molien_cell.py` 
+-- — `test_w2_step3_kill.py` 
+-- — `test_w3_support_stop.py` 
++- — `test_block_vacuity.py`
++- — `test_divided_power_law.py`
++- — `test_ramanujan_s1.py`
++- — `test_t2_golden_cm.py`
++- — `test_trifocal.py`
++- — `test_w2_molien_cell.py`
++- — `test_w2_step3_kill.py`
++- — `test_w3_support_stop.py`
+ 
+ ## 2026-07-19
+ 
+@@ -876,10 +876,10 @@
+ - **B757** `NEGATIVE` `test_b757_two_z3.py` — “The two Z/3's are never the same element (deck reps are torsion-free), and the mod-4 coincidence is conjugacy-forced, carrying zero information.”
+ - **B758** `OPEN` `test_b758_chain.py` — “Consolidated the forced core into an 18-link THEOREM_LEDGER with every link labeled and every axiom priced; the chain cites and asserts nothing new.”
+ - **B764** `PROVED` `test_b764_c19.py` — “C19's sqrt|disc K| form breaks at 5_2; the corrected general law — off-block equals the geometric Riley pair's separation |u - ubar| — verified to 40 ”
+-- — `test_qp1_self_naming.py` 
+-- — `test_qp2_private.py` 
+-- — `test_qp3_integration.py` 
+-- — `test_qp4_closure.py` 
++- — `test_qp1_self_naming.py`
++- — `test_qp2_private.py`
++- — `test_qp3_integration.py`
++- — `test_qp4_closure.py`
+ 
+ ## 2026-07-23
+ 
+@@ -891,8 +891,8 @@
+ - **B769** `PROVED` `test_b769_t1.py` — “T1's fixedness under the closing group is forced because <c,theta,gamma_5> = (Z/2)^3 is abelian; T1's discrete part is a genuine 3-element frame torso”
+ - **B770** `PROVED` `test_b770_census.py` — “The record's complete open surface is a verified 352-item census in six sealed states, with 16 candidate closures adversarially refuted back to LIVE.”
+ - **B771** `PROVED` `test_b771_wave1.py` — “Wave-1 resolved 11 of 13 open-item cells: e3 = cos(2pi/9)/864 exactly, L39 promoted to theorem, the D4 ceiling identified, two refutations banked.”
+-- — `test_p3_depth_exposure.py` 
+-- — `test_r28_10_stabilizations.py` 
++- — `test_p3_depth_exposure.py`
++- — `test_r28_10_stabilizations.py`
+ 
+ ## 2026-07-24
+ 
+@@ -902,12 +902,12 @@
+ - **B775** `NEGATIVE` `test_b775_phase2.py` — “Wave 1 tombstones three courier frameworks and walls the mover door (no object-native outer operation); one selection-rule theorem and gamma5's deriva”
+ - **B776** `PROVED` `test_b776_b685.py` — “B685's Habiro leg is corroborated from first principles: the symmetrized product is pure-3 through order 50 with no 5 or 7 in any denominator.”
+ - **B778** `PROVED` `test_b778_cleanup.py` — “The cleanup wave resolved 7/7 cells: the N = p^2 dark-hyperbola law proved for all p, decorative checks stripped, and H133's death hardened.”
+-- **B779** `test_b779_convergence.py` 
++- **B779** `test_b779_convergence.py`
+ - **B780** `RETRACTED` `test_b780_gate.py` — “The c-versus-theta gate's verification and its 8-to-4 enumeration halving are retracted as vacuous: the signatures were hardcoded literals, not comput”
+ - **B781** `PROVED` `test_b781_sister.py` — “m004 is uniquely selected over its V4-sharing sister m003 by monodromy trace 3 (golden phi^2) and torsion-free H1, closing the V4 residual.”
+ - **B782** `PROVED` `test_b782_c22.py` — “The measurement torsor's 8 closings carry a free transitive (Z/2)^3-action (verified exhaustively), so it admits no equivariant section: no process in”
+-- **B783** `test_b783_c23.py` 
+-- — `test_v4_genericity.py` 
++- **B783** `test_b783_c23.py`
++- — `test_v4_genericity.py`
+ 
+ ## 2026-07-25
+ 
+@@ -936,7 +936,7 @@
+ - **B807** `PROVED` `test_b807_vocabulary.py` — “Faces and motifs are orthogonal axes (163/198 pairs populated, top-5 share 0.168, NMI 0.031, all against sealed thresholds), so they must be declared ”
+ - **B808** `NEGATIVE` `test_b808_empty_cells.py` — “A margin-preserving permutation null (10,000 draws) refutes the seat's own proposal that the 35 empty (face, motif) cells are structure: 34 of 35 are ”
+ - **B809** `PROVED` `test_b809_kappa.py` — “Two blind seats labelling the same 20 arcs agree at Cohen's κ=0.842, clearing the pre-declared 0.75 gate, and both disagreements localise to two defin”
+-- — `test_e21_group_naming_guard.py` 
++- — `test_e21_group_naming_guard.py`
+ 
+ ## 2026-07-30
+ 
+@@ -953,15 +953,15 @@
+ - **B823** `PROVED` `test_b823_blind_triage.py` — “The lexicon gate is replaced by a per-arc triage registry with no threshold, failing only on untriaged substantial blind arcs — verified by three nega”
+ - **B824** `NEGATIVE` `test_b824_charvar_motif.py` — “The character-variety motif failed its sealed vacuity ceiling at 18.4% of the corpus (the pattern 'character variety' alone carrying 13.8%); it was re”
+ - **B825** `PROVED` `test_b825_markov_motif.py` — “The Markov-cubic motif passes all three sealed criteria unchanged from B824 (hits B537, 8.3% corpus share, 75.8% inside trace_map), closing the last o”
+-- — `test_audit_sample.py` 
+-- — `test_fleiss_kappa.py` 
++- — `test_audit_sample.py`
++- — `test_fleiss_kappa.py`
+ 
+ ## 2026-07-31
+ 
+ - **B826** `PROVED` `test_b826_b519_verdict.py` — “B519's missing verdict was a filename gap, not a content gap - its VERDICT.md already carried its own correction - so B519 is tagged RETRACTED and the”
+ - **B827** `PROVED` `test_b827_progresslog_recovery.py` — “37 progress-log entries went to an accidental shadow file over ten days because the pairing gate compared a frozen timestamp and had become incapable ”
+ - **B830** `PROVED` `test_b830_masterplan.py` — “Computed the three previously cited classification facts: Q(zeta_3) and Q(i) intersect in Q (compositum degree 4), the Markov quiver is mutation-finit”
+-- **B831** `test_b831_retraction_targets.py` 
++- **B831** `test_b831_retraction_targets.py`
+ - **B832** `PROVED` `test_b832_wave3.py` — “Wave 3's four-category calibration scored Fleiss κ=0.9305 (CI 0.83–1.00), passing the gate and refuting the seat's own prediction of a lower κ, and ex”
+ - **B833** `PROVED` `test_b833_negative_routing.py` — “A direct count of 137 NEGATIVE-verdict arcs absent from the kill graph lands inside B801's estimated interval 55-168, and the '66% coverage' figure is”
+ - **B834** `OPEN` `test_b834_wave3b.py` — “Wave 3b (retro-authored at R50-4): kappa replicated on the same 16-arc block with a fresh 12-reader panel at kappa = 0.9300 (three measurements spanni”
+@@ -973,10 +973,10 @@
+ 
+ - **B840** `NEGATIVE` `test_b840_loose_ends.py` — “Loose ends (retro-authored at R50-4): three closed and one was a VACUOUS VERDICT”
+ - **B842** `OPEN` `test_b842_faces.py` — “Face attachment (retro-authored at R50-4): the reader panel PASSES its sealed gate”
+-- **B844** `test_b844_review_gate.py` 
++- **B844** `test_b844_review_gate.py`
+ - **B845** `OPEN` `test_b845_spectral_inventory.py` — “Spectral inventory (retro-authored at R50-4): the 'spectral paper, finished and unshipped' carried through five reviews DOES NOT EXIST”
+-- — `test_p5_draft.py` 
+-- — `test_p5_phase3.py` 
++- — `test_p5_draft.py`
++- — `test_p5_phase3.py`
+ 
+ ## 2026-08-02
+ 
+@@ -1051,14 +1051,14 @@
+ - **B908** `PROVED` `test_b908_pin.py` — “THE I-EXACTNESS PIN, two of three legs closed: (leg 1) v = prod(rows) + prod(cols) is RATIONAL by the K3,3 bipartition-uniqueness argument (the coupli”
+ - **B910** `PROVED` `test_b910_kappa.py` — “L3 DELIVERED”
+ - **B912** `PROVED` `test_b912_norm.py` — “R1, THE SEALED NORM CELL DECIDES”
+-- **B913** `test_b913_design.py` 
++- **B913** `test_b913_design.py`
+ - **B914** `PROVED` `test_b914_table.py` — “R2'+R3' DELIVERED AND THE RATIO TABLE COLLAPSES TO ONE NUMBER (multiagent round 3, banking-verified): with the ENTIRE construction re-run on the banke”
+ - **B915** `NEGATIVE` `test_b915_crossing.py` — “THE CROSSING (R4, owner-authorized, prereg 7a423aed committed 4c4531a6 BEFORE data contact): with the single input alpha_em(M_Z) and the object's bank”
+ - **B916** `PROVED` `test_b916_bridge.py` — “THE LAMBDA BRIDGE (dispatched to reconcile 2304/953 vs 1; the dispatching hypothesis REFUTED, both seats VINDICATED): the 27/27bar bridge S is Schur-u”
+ - **B917** `PROVED` `test_b917_value_arc.py` — “THE VALUE ARC (handoff 7) VERIFIED at the firm layer: their suite reproduces end-to-end on this bench (the tau-intertwiner exact-tier PASS; the six-fo”
+ - **B918** `PROVED` `test_b918_v.py` — “V-L3 DELIVERED, TWO THEOREMS (banking-verified, both paths): (1) THE ONE-CLASS THEOREM EXTENDS TO THE VALUE LAYER”
+ - **B919** `PROVED` `test_b919_traces.py` — “THE A1 DEBT DISCHARGED AT ITS HONEST TIER (cc3 loss audit): sin^2(theta_W) = 3/8 at the object's normalization now has a standalone arc + lock”
+-- — `test_roadmap_register.py` 
++- — `test_roadmap_register.py`
+ 
+ ## 2026-08-06
+ 
+@@ -1085,7 +1085,7 @@
+ - **B943** `PROVED` `test_b943_priority.py` — “THE O3 GATE APPLIED RETROACTIVELY”
+ - **B944** `PROVED` `test_b944_sweep.py` — “THE DYNAMICS & CHIRALITY SWEEP (owner directive: 'we might have all of it, maybe in the other faces, child or combinations'): NEITHER IS MISSING. Verd”
+ - **B945** `NEGATIVE` `test_b945_l126.py` — “L126”
+-- — `test_end_to_end_chain.py` 
++- — `test_end_to_end_chain.py`
+ 
+ ## 2026-08-08
+ 
+@@ -1115,8 +1115,8 @@
+ - **B976** `PROVED` `test_b976_recovery.py` — “THE CASCADE RECOVERY”
+ - **B977** `PROVED` `test_b977_representation.py` — “L143 EXECUTED”
+ - **B978** `PROVED` `test_b978_phasea.py` — “PHASE A BANKED”
+-- — `_prose.py` 
+-- — `test_masterplan_v3.py` 
++- — `_prose.py`
++- — `test_masterplan_v3.py`
+ 
+ ## 2026-08-09
+ 
+@@ -1173,12 +1173,12 @@
+ - **B1062** `PROVED` `test_b1062_bridge.py` — “CORRECTED 2026-09-02 (B1237): silver is ARITHMETIC (invariant trace field ℚ(i)); the V2 axis separates {golden, silver} from {bronze}; the degree stat”
+ - **B1063** `NEGATIVE` `test_b1063_refresh.py` — “THE B1027 REFRESH EXECUTES (the pre-committed re-run, zero freedom, against NuFIT 6.0 Table 1 read from the PDF on this bench): MISS in ALL FOUR varia”
+ - **B749** `PROVED` `test_b749_f2_f8_locks.py` — “The genesis axiom chain is priced by computation: F2/F3/F4/F7 ROBUST, F5 and F6 FRAGILE (the det −1 sibling is the Gieseking; closure keeps only the h”
+-- — `test_instrument_freshness.py` 
+-- — `test_verdict_body_agreement.py` 
++- — `test_instrument_freshness.py`
++- — `test_verdict_body_agreement.py`
+ 
+ ## 2026-08-18
+ 
+-- — `test_c28_ramification.py` 
++- — `test_c28_ramification.py`
+ 
+ ## 2026-08-19
+ 
+@@ -1188,7 +1188,7 @@
+ - **B1086** `PROVED` `test_b1086_spectrum_law.py` — “THE SPECTRUM LAW: h1(D_t;27) = 5 untwisted (= B1036's banked 5 = 3+2 blockwise, independently REBUILT here with own code) = 2 for ANY theta-odd dial (”
+ - **B1087** `PROVED` `test_b1087_charge_grading.py` — “THE CHARGE COMPLEMENTARITY (the pre-registered OBSTRUCTED-O3 branch, a theorem): both theta-odd dial slots complete to exact Jacobson-Morozov sl2-trip”
+ - **B1088** `PROVED` `test_b1088_action_card.py` — “THE PARAMETER-FREE ACTION CARD (L174 C1): the object's 3d gravitational action is S = -Vol sigma on its own exact Lambda = -1 Einstein solution”
+-- — `test_stale_absence_lock.py` 
++- — `test_stale_absence_lock.py`
+ 
+ ## 2026-08-20
+ 
+@@ -1229,8 +1229,8 @@
+ - **B1125** `PROVED` `test_b1125_compact_color.py` — “V-2 COMPACT COLOR (value-campaign cell, answering C-AR1): does any sign-lift give COMPACT su(3) color? NO over the LINEAR torsor, and the negative nam”
+ - **B1126** `PROVED` `test_b1126_identification.py` — “V-3 THE IDENTIFICATION (value-campaign crux + falsifier, against a SEALED prereg): is any object-tower period an SM dimensionless ratio via a principl”
+ - **B1127** `PROVED` `test_b1127_antilinear.py` — “V-2' THE ANTILINEAR COMPLETION (value-campaign cell; the owner's 'another-level measurer' for compact color): does the object's antilinear structure s”
+-- — `test_arc_verdict_schema.py` 
+-- — `test_the_road.py` 
++- — `test_arc_verdict_schema.py`
++- — `test_the_road.py`
+ 
+ ## 2026-08-22
+ 
+@@ -1303,8 +1303,8 @@
+ - **B1184** `PROVED` `test_b1184_quine_synthesis.py` — “THE QUINE SYNTHESIS”
+ - **B1185** `PROVED` `test_b1185_three_mechanisms.py` — “L186 ANSWERED”
+ - **B1186** `PROVED` `test_b1186_family_is_112.py` — “THE FAMILY-DEFINITION CELL CLOSED (harvests cc3 B8152, verify-don't-trust, with a ONE-MEMBER CORRECTION): the two criteria are STRICTLY NESTED”
+-- — `test_relay_debt_gate.py` 
+-- — `test_review_carry_gate.py` 
++- — `test_relay_debt_gate.py`
++- — `test_review_carry_gate.py`
+ 
+ ## 2026-08-28
+ 
+@@ -1347,7 +1347,7 @@
+ - **B1217** `OPEN` `test_b1217_seat_integration.py` — “THE SEAT INTEGRATION (discharging the debt the owner named: 19 commits harvested”
+ - **B1218** `PROVED` `test_b1218_open_claim_sweep.py` — “THE OPEN-CLAIM SWEEP (owner-directed 'run it', the sequel to the hand-aimed pass that found five locks): already_banked.py is mandatory before writing”
+ - **B1219** `PROVED` `test_b1219_reverse_sweep.py` — “CELL 0 OF THE PUBLICATION CAMPAIGN, THE REVERSE SWEEP (arcs -> surfaces), discharging R53-3's first half and GATING Cells 1-3. open_claim_sweep.py run”
+-- — `test_paper_provenance.py` 
++- — `test_paper_provenance.py`
+ 
+ ## 2026-08-31
+ 
+@@ -1356,8 +1356,8 @@
+ - **B1228** `OPEN` `test_b1228_s1.py` — “S1 RUN AT LAST (unrun since B1025 I4)”
+ - **B1229** `OPEN` `test_b1229_consistency.py` — “THE CONSISTENCY TURN: THE METHOD WAS WRONG, NOT THE OBJECT (owner: 'we have to think of completely other approach, be brave go bold' / 'step back and ”
+ - **B1230** `OPEN` `test_b1230_campaign.py` — “THE CONSISTENCY CAMPAIGN, RUN 1”
+-- — `test_paper_chain_table.py` 
+-- — `test_paper_citations.py` 
++- — `test_paper_chain_table.py`
++- — `test_paper_citations.py`
+ 
+ ## 2026-09-01
+ 
+@@ -1375,8 +1375,8 @@
+ - **B1238** `PROVED` `test_b1238_seat_harvest_40a3_bronze_octic.py` — “THE SEAT HARVEST, THIRD RING (codex R037-R039 @ e40d46ad; the physics-seat evaluation branch R39-R41 + the W-E absence sweep @ 1c980e69; nothing merge”
+ - **B1239** `PROVED` `test_b1239_quarter_class_is_cusp_local.py` — “THE 1/4 CLASS IS CUSP-LOCAL. Codex R040 (free orientation-reversing deck => CS = 0) reproduced”
+ - **B1240** `OPEN` `test_b1240_belt_closure_and_fc_harvest.py` — “THE BELT CLOSURE: 27 seam-harvest-era tests locked REPRODUCES as a string; five runners (B1147/1148/1149/1150/1153) could not run on a fresh clone (cl”
+-- — `test_paper_ledger_counts.py` 
+-- — `test_reproduce_runners_live.py` 
++- — `test_paper_ledger_counts.py`
++- — `test_reproduce_runners_live.py`
+ 
+ ## 2026-09-03
+ 
+@@ -1427,7 +1427,7 @@
+ - **B1291** `NEGATIVE` `test_b1291_parity_of_the_cusp.py` — “THE PARITY THEOREM: 3 IS EXCLUDED ON A ONE-CUSPED MANIFOLD, AND THE ESCAPE IS >=2 CUSPS. For an affine map of T^2 the fixed-point count is |det(A - I)”
+ - **B1292** `PROVED` `test_b1292_hatch_satisfiable_mis_scoped.py` — “B1291's HATCH IS SATISFIABLE AND MIS-SCOPED, and the second half matters more”
+ - **B1293** `PROVED` `test_b1293_seat_harvest.py` — “SEAT HARVEST 2026-09-06, load-bearing claims RE-COMPUTED not accepted”
+-- — `test_review55_instrument_repairs.py` 
++- — `test_review55_instrument_repairs.py`
+ 
+ ## 2026-09-07
+ 
+@@ -1446,8 +1446,8 @@
+ - **B1305** `PROVED` `test_b1305_the_cloud_156_178.py` — “THE CLOUD 156-182, SLICE A (MASTERPLAN v3.1 Phase 1, fifth harvest arc; DESIGN sealed 7e1a7420; cloud pinned ec15923d, four certificates re-run there ”
+ - **B1306** `PROVED` `test_b1306_the_older_debt.py` — “THE OLDER DEBT, SLICE A (MASTERPLAN v3.1 Phase 1, seventh harvest arc; DESIGN_A sealed 815f34be; the SM-derivation seat pinned 0dffacd4)”
+ - **B1307** `PROVED` `test_b1307_the_harvest_gate.py` — “THE HARVEST GATE (MASTERPLAN v3.1 section 1 / 1a rule 3; instrument arc; DESIGN sealed 80899ba4)”
+-- — `test_harvest_debt_gate.py` 
+-- — `test_sense_census.py` 
++- — `test_harvest_debt_gate.py`
++- — `test_sense_census.py`
+ 
+ ## 2026-09-09
+ 
+@@ -1456,7 +1456,7 @@
+ - **B1322** `PROVED` `test_b1322_l204_verified.py` — “L204 VERIFIED ON MAIN (DESIGN sealed 29ec11c3 before the run; the SM-derivation seat's sm:B1350 @ 7484ad01 is the computation, credited by pin)”
+ - **B1323** `PROVED` `test_b1323_the_genesis_upgrades.py` — “THE GENESIS UPGRADES (DESIGN sealed 3e8282a2 before any computation)”
+ - **B1324** `PROVED` `test_b1324_arc_b_and_the_dictionary.py` — “PHASE 2 ARC B + THE DISCRETE-SYMMETRY DICTIONARY (DESIGN sealed 03d98827 before any computation)”
+-- — `test_p3_verification_package.py` 
++- — `test_p3_verification_package.py`
+ 
+ ## 2026-09-10
+ 
+@@ -1486,7 +1486,7 @@
+ - **B1401** `PROVED` `test_b1401_kappa_bound.py` — “|kappa-2| AS A LOWER BOUND ON J: ALL FIVE RELAYED VALUES CONFIRMED EXACTLY, THE TWO CLAIMS ARE ONE CLAIM, AND THE BOUND IS ATTAINED ON A PARABOLIC MER”
+ - **B1402** `PROVED` `test_b1402_three_cuts.py` — “THE THREE CUTS ARE ONE STRUCTURE, AND THE MIRROR SPEAKS EXACTLY WHERE McKAY ACCESS DIES. L208 answered”
+ - **B1403** `PROVED` `test_b1403_conductor_domain.py` — “L208'S SECOND HALF CLOSED: B1002'S gcd AND gcd(m,15) HAVE DISJOINT DOMAINS, AND DISJOINT EXACTLY WHERE IT MATTERS. L208 asked whether B1002's other gc”
+-- — `test_artifact_pair_gate.py` 
++- — `test_artifact_pair_gate.py`
+ 
+ ## 2026-09-14
+ 
+@@ -1549,8 +1549,8 @@
+ - **B1442** `NEGATIVE` `test_b1442_two_generation_backgrounds.py` — “THE TWO-GENERATION BACKGROUNDS: NONE. Sealed at 7f080e49 before any background was assembled on a manifold with more than one cusp”
+ - **B1443** `PROVED` `test_b1443_orbit_tensor.py` — “THE ORBIT'S COUPLING TENSOR. For a deck orbit of generation-shaped backgrounds with distinct extension characters, B1438 gives Y(i, j; k) = y [i = j] ”
+ - **B1444** `PROVED` `test_b1444_periodic_curves.py` — “THE BACKGROUNDS ARE THE REDUCIBLE ENDS OF THE TRACE MAP'S PERIODIC CURVES. A background of the Standard-Model frame carries a reducible non-split rank”
+-- — `test_doc_currency_gate.py` 
+-- — `test_lead_debt_gate.py` 
++- — `test_doc_currency_gate.py`
++- — `test_lead_debt_gate.py`
+ 
+ ## 2026-10-02
+ 
+@@ -1564,10 +1564,10 @@
+ - **B1453** `PROVED` `test_b1453_sm_join_arcs_harvested.py` — “THE SM SEAT'S ARCS sm:B1367-sm:B1515 HARVESTED: forty-seven arcs and four documents rowed (HARVEST_LEDGER 644-694), the seat's verdicts first, every a”
+ - **B1454** `PROVED` `test_b1454_genesis.py` — “GENESIS v1.0 VERIFIED ON MAIN AND ADOPTED AS v1.1. The SM seat's one statement of the foundations (sm:B1516: the principle PF1-PF3, the grammar GM1-GM”
+ - **B1455** `NEGATIVE` `test_b1455_selection_rule.py` — “THE SELECTION RULE, AND THE TEST THAT DECIDES IT ON THE BRIDGE'S VACUA (sealed 12ed66bd; the web seat's handoff of 2026-10-02: does the action have a ”
+-- — `test_early_record_index.py` 
+-- — `test_genesis_gate.py` 
+-- — `test_review_tools.py` 
+-- — `test_seen_first_gate.py` 
++- — `test_early_record_index.py`
++- — `test_genesis_gate.py`
++- — `test_review_tools.py`
++- — `test_seen_first_gate.py`
+ 
+ ## 2026-10-03
+ 
+@@ -1582,8 +1582,8 @@
+ - **B1464** `PROVED` `test_b1464_aged_items.py` — “THE AGED ITEMS PAID, AND THE SEAL GATES READ EVERY SEAL (Review 59; B1461's carry-age rule binding for the first time)”
+ - **B1465** `PROVED` `test_b1465_mirror_broken.py` — “THE MIRROR-BROKEN STATES AT THEIR COMPLETE POINTS: NO COUNT FOR ANY CHARACTER, THE MERIDIAN TWIST INCLUDED (R59-1, L242 (e); sm:B1527 Part H verified ”
+ - **B1466** `PROVED` `test_b1466_two_orders.py` — “THE COUNT IS THE ORDER, AND THE COUNT IS A BIT (sealed b3565230; the owner's directive of 2026-10-03; L241 refinement 2 paid)”
+-- — `test_gate_failing_paths.py` 
+-- — `test_seal_rows_from_the_right.py` 
++- — `test_gate_failing_paths.py`
++- — `test_seal_rows_from_the_right.py`
+ 
+ ## 2026-10-04
+ 
+@@ -1666,7 +1666,7 @@
+ - **B1640** `PROVED` `test_b1640_the_frame_audit.py` — “THE FRAME AUDIT (an audit arc, at the owner's request; GENESIS v1.42): on the ruled branch only the single pieces of T(x)T are degenerate at omega”
+ - **B1641** `PROVED` `test_b1641_w46_on_main_and_the_two_objects.py` — “W46 ON MAIN, AND THE TWO OBJECTS (sealed 99975fb63; PROVED): the fibre loops of M_{1,2} are the inner automorphisms; the record's uniform lift acts on”
+ - **B1642** `NEGATIVE` `test_b1642_the_zero_modes_residue.py` — “THE ZERO MODES' RESIDUE AT THE PUNCTURE (sealed 55bd29ab7; NEGATIVE as sealed): the SU(2)-invariant pairing of the weave's zero modes F_p = C_p F vani”
+-- — `test_point_debt_gate.py` 
++- — `test_point_debt_gate.py`
+ 
+ ## 2026-10-14
+ 
+@@ -1701,7 +1701,7 @@
+ ## 2026-10-17
+ 
+ - **B1668** `NEGATIVE` `test_b1668_the_web_seats_low_thread_negatives_verified.py` — “THE WEB SEAT'S LOW-THREAD NEGATIVES, VERIFIED ON MAIN (a verification arc; NEGATIVE as the seat found): the sealed T-low run's inputs and output hash ”
+-- — `test_p9_source_hygiene.py` 
++- — `test_p9_source_hygiene.py`
+ 
+ ## 2026-10-20
+ 
+@@ -1737,8 +1737,8 @@
+ - **B1696** `NEGATIVE` `test_b1696_tau_is_the_cusp_shape.py` — “TAU IS THE STATE'S OWN CUSP SHAPE (P-244; sealed 1a3f6e2aa, sha256 6481d943; NEGATIVE as sealed”
+ - **B1697** `PROVED` `test_b1697_the_scan_for_misses.py` — “THE SCAN FOR MISSES (the owner's order; no data): the Higgs without end data is unique, at weight 7/2”
+ - **B1698** `NEGATIVE` `test_b1698_the_order5_lines.py` — “THE ORDER-5 LINES (P-248; sealed 9c2a50039, sha256 6cb3ac13; NEGATIVE as sealed”
+-- — `test_p232_every_lock_in_the_suite.py` 
+-- — `test_r65_6_topic_sweep_aliases.py` 
++- — `test_p232_every_lock_in_the_suite.py`
++- — `test_r65_6_topic_sweep_aliases.py`
+ 
+ ## 2026-10-22
+ 
+@@ -1789,8 +1789,8 @@
+ - **B1741** `PROVED` `test_b1741_tau_from_the_thread_rule_the_line_free.py` — “TAU FROM THE THREAD RULE, THE LINE FREE (P-347; sealed acd2fec77, sha256 7a8eeb8a; PROVED as sealed for its question”
+ - **B1742** `PROVED` `test_b1742_two_higgs_verified_on_main.py` — “TWO_HIGGS VERIFIED ON MAIN (P-351): the web seat's sealed H5 reproduces on main's own B1740 instrument (unmodified, a per-sector Higgs added outside i”
+ - **B1743** `NEGATIVE` `test_b1743_the_principled_pencils_and_the_nines_target.py` — “THE NINE'S TARGET AND THE PRINCIPLED PENCILS (P-352; POST HOC exploration, labelled; NEGATIVE for its question): the web seat's one-Higgs optimum (one”
+-- — `test_kill_graph_face_vocabulary.py` 
+-- — `test_prepush_clean_tree.py` 
++- — `test_kill_graph_face_vocabulary.py`
++- — `test_prepush_clean_tree.py`
+ 
+ ## 2026-10-24
+ 
+@@ -1805,7 +1805,7 @@
+ - **B1752** `PROVED` `test_b1752_genesis_v1_57.py` — “GENESIS v1.57: the ladder's rule's first clause corrected at the web seat's opinion (P-379), under the owner's ruling that the seats still to answer c”
+ - **B1753** `PROVED` `test_b1753_the_six_on_the_five_ality_lines.py` — “THE SIX ON THE FIVE-ALITY LINES (P-340; sealed 33b197340, sha256 4737fdca; PROVED as sealed for its question”
+ - **B1754** `PROVED` `test_b1754_genesis_v1_58.py` — “GENESIS v1.58 at the owner's ruling on P-385: the ladder's rule in the three seats' merged wording”
+-- — `test_suite_runner_cores.py` 
++- — `test_suite_runner_cores.py`
+ 
+ ## 2026-10-27
+ 
+@@ -1818,7 +1818,7 @@
+ - **B1786** `PROVED` `test_b1786_the_slope_principle_out_of_sample.py` — “THE SLOPE PRINCIPLE OUT OF SAMPLE (main's plan, step 1; sealed 11ebe577b): on the lines of order 25 and 30, never compared with the six before, the de”
+ - **B1787** `PROVED` `test_b1787_p210_reviewed_and_accepted_by_main.py` — “P210 REVIEWED AND ACCEPTED BY MAIN (P-386), at the owner's ruling that the lane's own review was not independent and main verifies finally: custody ho”
+ - **B1788** `PROVED` `test_b1788_the_closed_form_of_the_exponents.py` — “THE CLOSED FORM OF THE EXPONENTS (main's plan, step 1; data-free; PROVED at leading order, conditional): in B1656's frame the four pole blocks have ex”
+-- — `test_topic_sweep_register.py` 
++- — `test_topic_sweep_register.py`
+ 
+ ## 2026-10-28
+ 
+@@ -1854,13 +1854,13 @@
+ - **B1815** `PROVED` `test_b1815_the_records_walk_has_minkowskis_exit_law.py` — “THE RECORD'S WALK HAS MINKOWSKI'S EXIT LAW, EXACTLY (the owner-approved clock plan T1-T4; data-free; refereed hostile, PASS WITH CORRECTIONS): the wal”
+ - **B1816** `PROVED` `test_b1816_the_canonical_ends_accessory_parameter_is_a_wp_primitive.py` — “THE CANONICAL END'S ACCESSORY PARAMETER IS A WEIL-PETERSSON PRIMITIVE (P-481; data-free; refereed hostile, PASS WITH CORRECTIONS): on its uniformising”
+ - **B1817** `NEGATIVE` `test_b1817_the_frames_own_lepton_down_factor_at_the_cusp.py` — “THE FRAME'S OWN LEPTON/DOWN FACTOR AT THE CUSP (strand A's A1; P-397; data-free; refereed hostile, PASS WITH CORRECTIONS): on the slopes of order <= 3”
+-- — `test_arc_data.py` 
+-- — `test_context_recovery_card.py` 
+-- — `test_doc_facts.py` 
+-- — `test_input_completeness_in_every_new_seal.py` 
+-- — `test_p433_near_points_at_the_end_radius.py` 
+-- — `test_theorem_registry_against_its_arcs.py` 
+-- — `test_workdesk_builds.py` 
++- — `test_arc_data.py`
++- — `test_context_recovery_card.py`
++- — `test_doc_facts.py`
++- — `test_input_completeness_in_every_new_seal.py`
++- — `test_p433_near_points_at_the_end_radius.py`
++- — `test_theorem_registry_against_its_arcs.py`
++- — `test_workdesk_builds.py`
+ 
+ ## 2026-10-30
+ 
+@@ -1871,67 +1871,67 @@
+ - **B1823** `NEGATIVE` `test_b1823_step_a_the_tied_heavy_vacuum.py` — “STEP A v2, THE TIED HEAVY SECTOR'S ONE-LOOP VACUUM (P-518, P-519; data-free; refereed hostile, FAIL as drafted, the three blocking findings verified b”
+ - **B1824** `PROVED` `test_b1824_two_declared_directions_are_one.py` — “TWO OF B1810'S THIRTEEN DECLARED HIGGS DIRECTIONS ARE ONE (data-free; proved by hand, exact in B1691's q-series to q^25, re-derived by main in sympy a”
+ - **B933** `PROVED` `test_b933_j_commutes_with_d.py` — “THE SPINOR-HEJHAL DESIGN + A SUCCESSFUL FEASIBILITY PROBE (exploratory, double precision, UNSEALED”
+-- — `conftest.py` 
+-- — `test_readme_front_door.py` 
+-- — `test_stepb_assemble.py` 
+-- — `test_stepb_cells.py` 
+-- — `test_stepb_census_io.py` 
+-- — `test_stepb_clocks.py` 
+-- — `test_stepb_compression.py` 
+-- — `test_stepb_drivers_smoke.py` 
+-- — `test_stepb_exact_tau.py` 
+-- — `test_stepb_grid.py` 
+-- — `test_stepb_guard.py` 
+-- — `test_stepb_kten.py` 
+-- — `test_stepb_mutants.py` 
+-- — `test_stepb_outcome.py` 
+-- — `test_stepb_regressions.py` 
+-- — `test_stepb_stepb_core.py` 
+-- — `test_stepb_vacuity.py` 
+-- — `test_the_programme_so_far.py` 
++- — `conftest.py`
++- — `test_readme_front_door.py`
++- — `test_stepb_assemble.py`
++- — `test_stepb_cells.py`
++- — `test_stepb_census_io.py`
++- — `test_stepb_clocks.py`
++- — `test_stepb_compression.py`
++- — `test_stepb_drivers_smoke.py`
++- — `test_stepb_exact_tau.py`
++- — `test_stepb_grid.py`
++- — `test_stepb_guard.py`
++- — `test_stepb_kten.py`
++- — `test_stepb_mutants.py`
++- — `test_stepb_outcome.py`
++- — `test_stepb_regressions.py`
++- — `test_stepb_stepb_core.py`
++- — `test_stepb_vacuity.py`
++- — `test_the_programme_so_far.py`
+ 
+ ## 2026-11-07
+ 
+-- — `test_harvest_scheduled_counter.py` 
++- — `test_harvest_scheduled_counter.py`
+ 
+ ## 2026-11-10
+ 
+-- — `test_append_only_history.py` 
+-- — `test_artifact_hashes.py` 
+-- — `test_seal_immutable.py` 
+-- — `test_tracked_deps_locks.py` 
++- — `test_append_only_history.py`
++- — `test_artifact_hashes.py`
++- — `test_seal_immutable.py`
++- — `test_tracked_deps_locks.py`
+ 
+ ## 2026-11-11
+ 
+ - **B1221** `PROVED` `test_b1221_the_adjoint_control.py` — “THE GLOBAL FORM IS PATH-INDEPENDENT, AND THAT IS WHY IT IS NOT NEW (the crux cell the prior-art dossier isolated; owner-directed; never asked before”
+ - **B892** `PROVED` `test_b892_walls_on_the_line.py` — “CORRECTED 2026-09-02 (B1237): z = 14 is su(3)⊕su(2)⊕u(1)³, dim 14 — two abelian factors more than the SM gauge algebra (dim 12, B950); Levi stratum B9”
+-- — `test_a_gate_reads_all_it_is_about.py` 
+-- — `test_arrival_phrases.py` 
+-- — `test_attribution_history.py` 
+-- — `test_closure_generated.py` 
+-- — `test_gates_are_a_function_of_the_commit.py` 
+-- — `test_nothing_leaves_a_ledger.py` 
+-- — `test_seat_listener.py` 
++- — `test_a_gate_reads_all_it_is_about.py`
++- — `test_arrival_phrases.py`
++- — `test_attribution_history.py`
++- — `test_closure_generated.py`
++- — `test_gates_are_a_function_of_the_commit.py`
++- — `test_nothing_leaves_a_ledger.py`
++- — `test_seat_listener.py`
+ 
+ ## 2026-11-13
+ 
+-- — `test_negative_second_computation.py` 
++- — `test_negative_second_computation.py`
+ 
+ ## 2026-11-14
+ 
+-- — `c11_lock.py` 
+-- — `test_c20_record_keeping.py` 
+-- — `test_ledger_of_walls.py` 
+-- — `test_printed_numbers.py` 
+-- — `test_public_face.py` 
+-- — `test_review_waiver_names_its_anchor.py` 
+-- — `test_selection_family.py` 
+-- — `test_the_degree_two_headline_and_sigma_one_scoped.py` 
+-- — `test_the_historical_folders_moved.py` 
+-- — `test_the_seven_process_arcs_checked.py` 
+-- — `test_the_terms_in_short.py` 
+-- — `test_the_twelve_selections_noted.py` 
+-- — `test_topic_sweep_prints_the_wall.py` 
++- — `c11_lock.py`
++- — `test_c20_record_keeping.py`
++- — `test_ledger_of_walls.py`
++- — `test_printed_numbers.py`
++- — `test_public_face.py`
++- — `test_review_waiver_names_its_anchor.py`
++- — `test_selection_family.py`
++- — `test_the_degree_two_headline_and_sigma_one_scoped.py`
++- — `test_the_historical_folders_moved.py`
++- — `test_the_seven_process_arcs_checked.py`
++- — `test_the_terms_in_short.py`
++- — `test_the_twelve_selections_noted.py`
++- — `test_topic_sweep_prints_the_wall.py`
+ 
+ ## 2026-11-19
+ 
+@@ -1940,94 +1940,94 @@
+ 
+ ## 2026-11-26
+ 
+-- — `test_card_form.py` 
+-- — `test_queue_custody.py` 
+-- — `test_queue_discover.py` 
+-- — `test_queue_record_check.py` 
+-- — `test_queue_rerun.py` 
+-- — `test_queue_schema.py` 
+-- — `test_verdict_schema_gate.py` 
++- — `test_card_form.py`
++- — `test_queue_custody.py`
++- — `test_queue_discover.py`
++- — `test_queue_record_check.py`
++- — `test_queue_rerun.py`
++- — `test_queue_schema.py`
++- — `test_verdict_schema_gate.py`
+ 
+ ## 2026-11-27
+ 
+-- — `test_known_failures.py` 
++- — `test_known_failures.py`
+ 
+ ## 2026-11-28
+ 
+-- — `test_queue_banking.py` 
+-- — `test_queue_heavy.py` 
+-- — `test_queue_intake.py` 
+-- — `test_queue_land.py` 
+-- — `test_queue_offers.py` 
+-- — `test_queue_offers_tool.py` 
+-- — `test_queue_peer_note.py` 
+-- — `test_queue_plants.py` 
+-- — `test_queue_receipt.py` 
+-- — `test_seat_listener_queue.py` 
++- — `test_queue_banking.py`
++- — `test_queue_heavy.py`
++- — `test_queue_intake.py`
++- — `test_queue_land.py`
++- — `test_queue_offers.py`
++- — `test_queue_offers_tool.py`
++- — `test_queue_peer_note.py`
++- — `test_queue_plants.py`
++- — `test_queue_receipt.py`
++- — `test_seat_listener_queue.py`
+ 
+ ## 2026-11-29
+ 
+-- — `test_lock_own_modules.py` 
+-- — `test_queue_banking_exit.py` 
+-- — `test_queue_claims_copy.py` 
+-- — `test_queue_heavy_limit.py` 
+-- — `test_queue_land_settled.py` 
+-- — `test_queue_m100.py` 
+-- — `test_queue_peer_m97.py` 
+-- — `test_queue_review90.py` 
+-- — `test_queue_review90_rest.py` 
+-- — `test_queue_review90_words.py` 
+-- — `test_queue_review91.py` 
+-- — `test_queue_settlements.py` 
+-- — `test_queue_withdraw.py` 
+-- — `test_review_opened.py` 
++- — `test_lock_own_modules.py`
++- — `test_queue_banking_exit.py`
++- — `test_queue_claims_copy.py`
++- — `test_queue_heavy_limit.py`
++- — `test_queue_land_settled.py`
++- — `test_queue_m100.py`
++- — `test_queue_peer_m97.py`
++- — `test_queue_review90.py`
++- — `test_queue_review90_rest.py`
++- — `test_queue_review90_words.py`
++- — `test_queue_review91.py`
++- — `test_queue_settlements.py`
++- — `test_queue_withdraw.py`
++- — `test_review_opened.py`
+ 
+ ## 2026-11-30
+ 
+-- — `test_queue_d6_refiles.py` 
++- — `test_queue_d6_refiles.py`
+ 
+ ## 2026-12-01
+ 
+-- — `test_queue_banking_m105.py` 
+-- — `test_queue_effects_file_m110.py` 
+-- — `test_queue_offers_refile_m108.py` 
+-- — `test_queue_peer_post_hoc_m106.py` 
+-- — `test_queue_residual_m107.py` 
+-- — `test_queue_rule4_effects.py` 
+-- — `test_queue_runner_lines_m110.py` 
+-- — `test_scoreboard_depth_m110.py` 
+-- — `test_seat_listener_routes_m104.py` 
++- — `test_queue_banking_m105.py`
++- — `test_queue_effects_file_m110.py`
++- — `test_queue_offers_refile_m108.py`
++- — `test_queue_peer_post_hoc_m106.py`
++- — `test_queue_residual_m107.py`
++- — `test_queue_rule4_effects.py`
++- — `test_queue_runner_lines_m110.py`
++- — `test_scoreboard_depth_m110.py`
++- — `test_seat_listener_routes_m104.py`
+ 
+ ## 2026-12-02
+ 
+-- — `test_banked_by_joint_m116.py` 
+-- — `test_figures_advisory_m123.py` 
+-- — `test_figures_gallery_m125.py` 
+-- — `test_figures_gallery_m127.py` 
+-- — `test_figures_kinds_m124.py` 
+-- — `test_figures_named_m126.py` 
+-- — `test_figures_plate_m123.py` 
+-- — `test_figures_seat_data_m123.py` 
+-- — `test_heard_ledger_m122.py` 
+-- — `test_open_review_m119.py` 
+-- — `test_queue_abstain_m114.py` 
+-- — `test_queue_custody_kinds_m115.py` 
+-- — `test_queue_offers_one_card_m113.py` 
+-- — `test_queue_split_rule_m117.py` 
+-- — `test_review95_m120.py` 
+-- — `test_seen_first_line_m118.py` 
++- — `test_banked_by_joint_m116.py`
++- — `test_figures_advisory_m123.py`
++- — `test_figures_gallery_m125.py`
++- — `test_figures_gallery_m127.py`
++- — `test_figures_kinds_m124.py`
++- — `test_figures_named_m126.py`
++- — `test_figures_plate_m123.py`
++- — `test_figures_seat_data_m123.py`
++- — `test_heard_ledger_m122.py`
++- — `test_open_review_m119.py`
++- — `test_queue_abstain_m114.py`
++- — `test_queue_custody_kinds_m115.py`
++- — `test_queue_offers_one_card_m113.py`
++- — `test_queue_split_rule_m117.py`
++- — `test_review95_m120.py`
++- — `test_seen_first_line_m118.py`
+ 
+ ## 2026-12-03
+ 
+-- — `test_banked_scopes_m130.py` 
+-- — `test_figures_review96_m128.py` 
+-- — `test_queue_dependency_names_m129.py` 
+-- — `test_review97_m131.py` 
+-- — `test_review_warning_m132.py` 
++- — `test_banked_scopes_m130.py`
++- — `test_figures_review96_m128.py`
++- — `test_queue_dependency_names_m129.py`
++- — `test_review97_m131.py`
++- — `test_review_warning_m132.py`
+ 
+ ## 2026-12-23
+ 
+-- — `test_queue_late_route_m133.py` 
+-- — `test_review98_m134.py` 
+-- — `test_seen_first_reads_git_m135.py` 
+-- — `test_wave_flow_m139.py` 
++- — `test_queue_late_route_m133.py`
++- — `test_review98_m134.py`
++- — `test_seen_first_reads_git_m135.py`
++- — `test_wave_flow_m139.py`
+diff --git a/scripts/views/spine.py b/scripts/views/spine.py
+index 1f460e67c..3f1ed3fba 100644
+--- a/scripts/views/spine.py
++++ b/scripts/views/spine.py
+@@ -59,7 +59,7 @@
+             day = date
+         tag = f"**{arc}**" if arc else "—"
+         vt = f" `{verd}`" if verd else ""
+-        lines.append(f"- {tag}{vt} `{tf}` {('— ' + quoted(head)) if head else ''}")
++        lines.append((f"- {tag}{vt} `{tf}` {('— ' + quoted(head)) if head else ''}").rstrip())
+     if not write:
+         return "\n".join(lines) + "\n"
+     open(os.path.join(ROOT, "docs", "views", "THE_SPINE.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+-- 
+2.43.0
+

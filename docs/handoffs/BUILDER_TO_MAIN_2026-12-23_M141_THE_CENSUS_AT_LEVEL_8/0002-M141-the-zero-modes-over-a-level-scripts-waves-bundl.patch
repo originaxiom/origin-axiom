@@ -1,82 +1,88 @@
-From 4cb9158467e80e6ea3c7d34d424a8c57c1ced40c Mon Sep 17 00:00:00 2001
+From 1ba95e61307a2ebd9e95d95251c135b6a45e53ed Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
-Subject: [PATCH] M141: the zero modes over a level: scripts/waves/bundles.py
- lists the flat bundles through the image in SL(2, O/N) by character theory,
- zero_modes.py finds their waves, flows, turns and walls; level 8's 1148
- bundles in a quarter of an hour, B2041's 140 to 5e-10 (P-885, P-891)
+Subject: [PATCH 2/2] M141: the zero modes over a level:
+ scripts/waves/bundles.py lists the flat bundles through the image in SL(2,
+ O/N) by character theory, zero_modes.py finds their waves, flows, turns and
+ walls; level 8's 1148 bundles in a quarter of an hour, B2041's 140 to 5e-10
+ (P-885, P-891)
 
 ---
- CHANGELOG.md                   |  10 ++
- PROGRESS_LOG.md                |   8 +
+ CHANGELOG.md                   |  14 ++
+ PROGRESS_LOG.md                |   9 +
  docs/views/CONTEXT_RECOVERY.md |   2 +-
  docs/views/THE_SPINE.md        |   3 +-
- scripts/waves/bundles.py       | 290 +++++++++++++++++++++++++++++++++
- scripts/waves/zero_modes.py    | 278 +++++++++++++++++++++++++++++++
- tests/test_wave_census_m141.py | 173 ++++++++++++++++++++
- 7 files changed, 762 insertions(+), 2 deletions(-)
+ scripts/waves/bundles.py       | 314 +++++++++++++++++++++++++++++++++
+ scripts/waves/zero_modes.py    | 294 ++++++++++++++++++++++++++++++
+ tests/test_wave_census_m141.py | 218 +++++++++++++++++++++++
+ 7 files changed, 852 insertions(+), 2 deletions(-)
  create mode 100644 scripts/waves/bundles.py
  create mode 100644 scripts/waves/zero_modes.py
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 52a7a3ccc..c06965e37 100644
+index 07075e9ec..2ab9e3fe6 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,15 @@
+@@ -1,5 +1,19 @@
  # Changelog
  
-+## S307n THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141) (2026-12-23)
++## S307o THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
 +  meridian and its signs at the cusp, the walls, and the bundles that are one another turned.
 +- **`scripts/waves/zero_modes.py`:** B2035's problem at eigenvalue zero, solved line by line of the cusp, so that rank 60 is
 +  within reach, and the census over a level with its flows, turns and walls. It gives B2041's 140 bundles to 5e-10.
-+- **The census at level 8** is in the hand-over, not here: its reading is main's. The expectations were committed first.
-+- **Tests:** `tests/test_wave_census_m141.py`, eleven; level 8's census itself is not run there.
++- **Main's M142, two faults mended:** the class operator is now solved as a hermitian matrix, and a representation is refused by
++  the knot's relation, its character and irreducibility, not by a level for rounding; the census starts its processes afresh
++  ("spawn"), and none for one job. Level 8's values on 22 bundles are unchanged to 6e-10.
++- **The spine's page** no longer ends a line without a headline in a space (its generator; 270 lines, in the patch before).
++- **The census at level 8** is B2046's. The expectations were committed first.
++- **Tests:** `tests/test_wave_census_m141.py`, fourteen; level 8's census itself is not run there.
 +
- ## S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)
+ ## S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026-12-23)
  
- - **The ledger opened** at the author's word: `queue/plants/ROUND_1.json`, byte for byte the ledger sealed in `1927c9005` (SHA-256 3b0c6b64...9110); `plants.py --check` ok. **The measure** on the queue's branch at `bc94281b1`: V1 and V2 each 2 of 3 (P1, Q0032, and P2, Q0009, caught; P3, Q0010, K10, accepted by both); the peer stage 1 of 1 (agy on Q0009); P4 (Q0031) returned at intake for its own decisive lines' hash, so K7 is untested; K2, K4, K6 and K9 never planted; none sealed late, none opened early. The record: `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`.
+ - **B2046** (PROVED for its checks; data-free): the builder's census at level 8 (M141: 1148 bundles, 24 protected waves in 8 families) and main's recomputation of its deciding part: 17 of the 18 waves in bundles new at level 8 (rank 4 to 20) stay at eigenvalue 0 under every turn by the record's solver, on bundles main tested (unitary to 6e-15, the knot's relation AbaBa = bAbaB to 2e-8, irreducible, new at level 8 by the kernel of reduction to level 4); both controls leave (1 x 47 linearly, 2 x 98 as x^2); the census's 34 lone flows cancel with their conjugate bundles' to 1.6e-13. The count is at least 23. How level 16 is read is fixed in its verification folder before any level-16 bundle is solved.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index f142db767..9e44750cf 100644
+index 46df15a44..3870643ac 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22281,3 +22281,11 @@
- **Why it matters.** It is the record's first measure of how well its checks catch a fault no one told them about, and the miss shows where to look: a true statement is the easiest fault to pass.
+@@ -22289,3 +22289,12 @@
+ **Why it matters.** By the rule fixed before any of this was computed, the reading of the waves as particles now has one test left: if the next level adds even one, it falls. How that level will be read was written down before anyone computes it.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307n)
++## 2026-12-23 — A tool to hear the next level (S307o)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
-+a quarter of an hour, and wrote down what it expected before listening. The answer is handed to main to check and to read.
++a quarter of an hour, and wrote down what it expected before listening. Main checked the answer
++and banked it (B2046), but the tool itself failed on main's machine in two places. Both are mended here.
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 36f9c285c..e37a4c3a4 100644
+index 7a74ec090..a4acd059f 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -112,6 +112,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307n THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141) (2026-12-23)”
++- “S307o THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
+ - “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
  - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
  - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
- - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
 @@ -119,7 +120,6 @@
+ - “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
  - “S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)”
  - “S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
- - “S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)”
--- “S307i THE BUILDER'S ANSWER ON B1961'S FLOATS; ITS MEND APPROVED (P-885) (2026-12-23)”
+-- “S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
-index 55b658d57..99234717f 100644
+index 8f3c7938f..2ccf4e103 100644
 --- a/docs/views/THE_SPINE.md
 +++ b/docs/views/THE_SPINE.md
 @@ -2,7 +2,7 @@
@@ -89,17 +95,17 @@ index 55b658d57..99234717f 100644
  
  ## 2026-05-22
 @@ -2030,4 +2030,5 @@
- - — `test_queue_late_route_m133.py` 
- - — `test_review98_m134.py` 
- - — `test_seen_first_reads_git_m135.py` 
-+- — `test_wave_census_m141.py` 
- - — `test_wave_flow_m139.py` 
+ - — `test_queue_late_route_m133.py`
+ - — `test_review98_m134.py`
+ - — `test_seen_first_reads_git_m135.py`
++- — `test_wave_census_m141.py`
+ - — `test_wave_flow_m139.py`
 diff --git a/scripts/waves/bundles.py b/scripts/waves/bundles.py
 new file mode 100644
-index 000000000..de23698a3
+index 000000000..23c25c655
 --- /dev/null
 +++ b/scripts/waves/bundles.py
-@@ -0,0 +1,290 @@
+@@ -0,0 +1,314 @@
 +#!/usr/bin/env python3
 +"""The flat bundles of the figure-eight through its finite quotients, by character theory (main's M141; register row P-885).
 +
@@ -128,6 +134,7 @@ index 000000000..de23698a3
 +import flow as F  # noqa: E402
 +
 +LETTERS = "abAB"
++RELATION = ("aBAba", "baBAb")                       # the figure-eight's one relation, in these generators
 +
 +
 +def images(r):
@@ -207,13 +214,22 @@ index 000000000..de23698a3
 +        self.reps = self.el[reps]
 +
 +    def _characters(self):
++        """the common eigenvectors of convolution by class functions. The weight is taken with w(1/g) = conj(w(g)), so that in the
++        basis 1_C / sqrt|C| the operator is hermitian and its eigenvectors orthonormal [2026-12-23, main's M142: it was a general
++        matrix, whose eigenvectors carried 1e-8 on main's machine]"""
 +        m = len(self.sizes)
 +        rng = np.random.default_rng(1)
-+        weight = (rng.normal(size=m) + 1j * rng.normal(size=m))[self.cls]
-+        inv, table = self.inverse(self.el), np.zeros((m, m), complex)
++        w = rng.normal(size=m) + 1j * rng.normal(size=m)
++        w = w + w[self.cls[self.index(self.inverse(self.reps))]].conj()
++        weight, inv, table = w[self.cls], self.inverse(self.el), np.zeros((m, m), complex)
 +        for k in range(m):
 +            np.add.at(table[:, k], self.cls[self.index(self.times(inv, self.reps[k]))], weight)
-+        _, v = np.linalg.eig(table.T)
++        root = np.sqrt(self.sizes)
++        h = table.T * root[:, None] / root[None]
++        if abs(h - h.conj().T).max() > 1e-9 * abs(h).max():
++            raise ArithmeticError("the class operator is not hermitian")
++        _, v = np.linalg.eigh(h)
++        v = v / root[:, None]
 +        one = self.cls[self.index(self.one)]
 +        x = (v / v[one]).T                                                  # chi(g) / chi(1), on the classes
 +        d = np.sqrt(self.order / ((abs(x) ** 2) @ self.sizes))
@@ -262,7 +278,7 @@ index 000000000..de23698a3
 +        g = self.el[rng.integers(self.order, size=6 * rank + 20)]
 +        inner = lambda s: phi[self.index(self.times(self.inverse(g)[:, None], (g if s is None else self.times(s, g))[None]))]
 +        u, s, _ = np.linalg.svd(inner(None))
-+        if s[rank - 1] < 1e-6 * s[0] or s[rank] > 1e-9 * s[0]:
++        if s[rank - 1] < 1e-6 * s[0] or s[rank] > 1e-3 * s[rank - 1]:       # a gap, not a level (main's M142)
 +            raise ArithmeticError("the state's vectors span %s, not %d" % (s[rank - 1:rank + 1], rank))
 +        t = u[:, :rank] / np.sqrt(s[:rank])
 +        r = {c: t.conj().T @ inner(e) @ t for c, e in (("a", self.a), ("b", self.b))}
@@ -282,7 +298,21 @@ index 000000000..de23698a3
 +            if abs(p @ q - m).max() > 1e-7:
 +                raise ArithmeticError("representation %d is not unitary" % i)
 +            out[c] = p @ q
++        self._check(i, out)
 +        return out
++
++    def _check(self, i, r):
++        """what decides: the matrices keep the knot's relation and the meridian's order, and have the i-th character, which is
++        irreducible, on fixed words"""
++        words = ("a", "b", "ab", "aab", "aB", "abAB", "aabAb", "abaBAbb")
++        m, chi = images(r), self.chi[i]
++        relation = abs(F.word(RELATION[0], m) - F.word(RELATION[1], m)).max()
++        character = abs(np.array([np.trace(F.word(w, m)) for w in words]) - self.character(i, words)).max()
++        norm = abs((abs(chi) ** 2 @ self.sizes) / self.order - 1)
++        missed = ["%s by %.1e" % (name, v) for name, v in (
++            ("the relation", relation), ("its character", character), ("irreducibility", norm)) if not v < 1e-5]
++        if missed:
++            raise ArithmeticError("representation %d misses %s" % (i, ", ".join(missed)))
 +
 +
 +def families():
@@ -392,10 +422,10 @@ index 000000000..de23698a3
 +    return (0.0, 0.0) if at[0] == 0 else (at[-1] - 1, at[0])
 diff --git a/scripts/waves/zero_modes.py b/scripts/waves/zero_modes.py
 new file mode 100644
-index 000000000..099e32d58
+index 000000000..78abf1bc2
 --- /dev/null
 +++ b/scripts/waves/zero_modes.py
-@@ -0,0 +1,278 @@
+@@ -0,0 +1,294 @@
 +#!/usr/bin/env python3
 +"""The zero modes of the Dirac operator on the figure-eight in a flat bundle, and the census over a level (main's M141; P-885).
 +
@@ -419,6 +449,7 @@ index 000000000..099e32d58
 +
 +A value below FLOOR counts as a zero mode, as in B2041. That is a numerical statement at one setting. No data."""
 +import argparse
++import contextlib
 +import json
 +import math
 +import multiprocessing
@@ -612,24 +643,39 @@ index 000000000..099e32d58
 +    return out
 +
 +
++def _receive(irreps, names):
++    _IRREPS[:] = irreps
++    _FAMILIES.clear()
++    _FAMILIES.update(names)
++
++
++@contextlib.contextmanager
++def _workers(jobs):
++    """a map over the bundles: in this process for one job, else over processes started afresh and handed the representations
++    [2026-12-23, main's M142: they were forked after numpy had run, which hangs where its library keeps threads]"""
++    if jobs < 2:
++        yield map
++        return
++    with multiprocessing.get_context("spawn").Pool(jobs, _receive, (list(_IRREPS), dict(_FAMILIES))) as pool:
++        yield pool.imap_unordered
++
++
 +def census(level, jobs=1, only=None, say=lambda *a: None):
 +    """(the quotient, the rows of every bundle, the rows of those with zero modes)"""
 +    q = B.Quotient(level)
-+    _IRREPS[:] = [q.irrep(i) for i in range(len(q.dims))]
-+    _FAMILIES.clear()
-+    _FAMILIES.update(B.families())
++    _receive([q.irrep(i) for i in range(len(q.dims))], B.families())
 +    todo = only or [(f, i) for f in _FAMILIES for i in range(len(_IRREPS))]
 +    todo = sorted(todo, key=lambda b: -len(_FAMILIES[b[0]]["a"]) * int(q.dims[b[1]]))
 +    start = time.time()
-+    with multiprocessing.get_context("fork").Pool(jobs) as pool:
++    with _workers(jobs) as run:
 +        rows = []
-+        for row in pool.imap_unordered(_count, todo):
++        for row in run(_count, todo):
 +            rows.append(row)
 +            if len(rows) % 100 == 0:
 +                say("%d of %d bundles, %.0f s" % (len(rows), len(todo), time.time() - start))
 +        kept = [(r["family"], r["number"], r["waves"]) for r in rows if r["waves"]]
 +        say("%d bundles with zero modes; each again, with its flows, turns and walls" % len(kept))
-+        close = list(pool.imap_unordered(_wave, sorted(kept, key=lambda b: -int(q.dims[b[1]]))))
++        close = list(run(_wave, sorted(kept, key=lambda b: -int(q.dims[b[1]]))))
 +    signs = B.mirror_signs(q, _FAMILIES, _IRREPS)
 +    for r in rows + close:
 +        s = signs.get((r["family"], r["number"]))
@@ -676,10 +722,10 @@ index 000000000..099e32d58
 +    sys.exit(main(sys.argv[1:]))
 diff --git a/tests/test_wave_census_m141.py b/tests/test_wave_census_m141.py
 new file mode 100644
-index 000000000..86077ae10
+index 000000000..c2b4932b7
 --- /dev/null
 +++ b/tests/test_wave_census_m141.py
-@@ -0,0 +1,173 @@
+@@ -0,0 +1,218 @@
 +"""2026-12-23 (main's M141; register row P-885): scripts/waves/bundles.py and zero_modes.py, the bundles of the figure-eight's
 +finite quotients by character theory, and their zero modes.
 +
@@ -738,6 +784,48 @@ index 000000000..86077ae10
 +        m = B.images(r)
 +        assert max(abs(g @ g.conj().T - np.eye(len(g))).max() for g in m.values()) < 1e-12
 +        assert abs(np.array([np.trace(F.word(w, m)) for w in words]) - q.character(i, words)).max() < 1e-9, i
++
++
++def test_a_representation_that_is_not_what_it_should_be_is_refused(level):
++    """main's M142: the checks that decide are the relation, the character and irreducibility, not a level for rounding"""
++    q, irreps = level(8)
++    q._check(19, irreps[19])                                                      # the one that main's machine refused
++    r = irreps[19]
++    for wrong, words in (({"a": r["a"], "b": r["a"] @ r["b"]}, "relation"), ({"a": -r["a"], "b": -r["b"]}, "character")):
++        with pytest.raises(ArithmeticError, match=words):
++            q._check(19, wrong)
++    chi = q.chi[19].copy()
++    q.chi[19] = q.chi[19] + q.chi[18]
++    try:
++        with pytest.raises(ArithmeticError, match="irreducibility"):
++            q._check(19, r)
++    finally:
++        q.chi[19] = chi
++    q.dims[19] -= 1                                                               # a rank that is not where the gap is
++    try:
++        with pytest.raises(ArithmeticError, match="vectors span"):
++            q.irrep(19)
++    finally:
++        q.dims[19] += 1
++
++
++def test_one_job_starts_no_pool(monkeypatch):
++    def none(*a):
++        raise AssertionError("a pool was asked for")
++    monkeypatch.setattr(Z.multiprocessing, "get_context", none)
++    with Z._workers(1) as run:
++        assert list(run(len, ["ab", "c"])) == [2, 1]
++    with pytest.raises(AssertionError, match="a pool was asked for"), Z._workers(2):
++        pass
++
++
++def test_the_characters_are_good_to_a_billionth(level):
++    """main's M142: the class operator is hermitian, so what is left is rounding over the gap between two eigenvalues (1.5e-10
++    here); it was 1e-8 on main's machine. The rows are orthonormal to rounding whatever the gap"""
++    q, _ = level(8)
++    assert abs(q.chi[:, q.cls[q.index(q.one)]] - q.dims).max() < 1e-9
++    gram = (q.chi * q.sizes) @ q.chi.conj().T / q.order
++    assert abs(gram - np.eye(len(q.dims))).max() < 1e-11
 +
 +
 +def test_the_families_of_2t_have_the_record_s_names(names):
@@ -842,8 +930,11 @@ index 000000000..86077ae10
 +
 +def test_the_command_writes_what_it_found(tmp_path):
 +    r = subprocess.run([sys.executable, "-B", str(TOOL), "--level", "4", "--out", str(tmp_path), "--jobs", "2", "--only", "2:0",
-+                        "1:1", "1:0"], capture_output=True, text=True)
++                        "1:1", "1:0"], capture_output=True, text=True, timeout=300)
 +    assert r.returncode == 0, r.stderr[-500:]
++    alone = subprocess.run([sys.executable, "-B", str(TOOL), "--level", "4", "--out", str(tmp_path / "one"), "--jobs", "1", "--only",
++                            "2:0", "1:1", "1:0"], capture_output=True, text=True, timeout=300)
++    assert alone.stdout == r.stdout                                               # with no pool, the same
 +    assert "level 4: 3 bundles; by the number of zero modes: {0: 1, 1: 1, 2: 1}; held under a turn: 1, on 1 circles" in r.stdout
 +    rows = json.loads((tmp_path / "census.json").read_text())["bundles"]
 +    assert [(x["family"], x["number"], x["waves"]) for x in rows] == [("1", 0, 0), ("1", 1, 2), ("2", 0, 1)]

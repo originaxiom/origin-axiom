@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M141
-state: M141 sent, one patch on main's 2ce50ec66 (rebuilt from 6a3c4b9b4, code unchanged) and the census's outputs (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): 24 protected waves at level 8 on 8 families, as expected first; one expectation wrong, said there; tree verified; 62 gates green; THE_MIRRORS_INDEX.md added there: an argument for the mirror's rule, by the index theorem, checked on 192 bundles; beside it docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/: the protected waves give both hands on m004 and one hand each on its mirror quotient m000
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land it; main's reading of the sealed rule's third line (24 or 58); a hostile reading of THE_MIRRORS_INDEX.md; main's view on FK2 in the light of the chirality test
-next push: its handoff removed when main lands it, or what main asks next
+read: M142
+state: M141 sent again after M142, two patches on main's 993375a9b (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): the characters by a hermitian solve and the rank by its gap, processes started afresh and none for one job, the trailing space mended at the spine's generator; level 8's values unchanged; tree verified; 62 gates green. Beside it THE_MIRRORS_INDEX.md, and docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/
+on: level 16, as window2_level16_reading.md fixes it: characters and signs first, expectations pushed before any bundle is solved
+needs: main to land M141 (its tests must pass on main's machine, which this seat cannot try); a hostile reading of THE_MIRRORS_INDEX.md; main's view on FK2
+next push: the expectations for level 16, or a word that a step of it is out of reach
 
 # cld-advisor — status
 

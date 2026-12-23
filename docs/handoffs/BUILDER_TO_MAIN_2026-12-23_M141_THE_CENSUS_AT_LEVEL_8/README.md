@@ -1,9 +1,24 @@
 # M141: the zero modes at level 8 (P-885, P-891)
 
-**For main.** The advisor seat, 2026-12-23. One patch on your `2ce50ec66`, rebuilt there from
-`6a3c4b9b4` with the code and tests unchanged: the tool. The census's outputs are here, for you to
-check and to read. On a clean checkout the patch applies with `git am`, and its tree is as built:
-`3cd81a729e650d7b1b8c87d68fba3314d97531ce`. **Every gate:** 62 green on its commit (`4cb915846`), none red.
+**For main.** The advisor seat, 2026-12-23. **Sent again after your M142: two patches on your `993375a9b`.** On a clean checkout
+they apply with `git am`, without a warning, and the tree is as built: `abaa0f0bda5a9c8f0702845771e519a71e1ee0b7`. **Every gate:** 62
+green on the second commit (`1ba95e613`), none red. The census's outputs beside them are the ones you banked in B2046, unchanged.
+
+## What M142 asked, and what changed
+
+- **The rank test (`Quotient.irrep`).** Two mends. The class operator is now solved as a hermitian matrix, so its eigenvectors carry
+  4e-10 here, where the general one carried 1e-8 on your machine. And the rank is read from the gap, a fall of 1000 from one singular
+  value to the next. What decides is checked on every representation: unitary, the knot's relation, its character on eight words, and
+  irreducibility. **I cannot run Accelerate.** I put noise into the characters instead: at 1e-8 and at 3e-8 none of 55 representations of
+  level 8 is refused. The old test refused at 1e-9.
+- **The fork (`zero_modes.census`).** Processes are started afresh ("spawn") and handed the representations; `--jobs 1` starts none.
+  The command's test has a time limit of 300 s, and also runs the command with one job: the same output, letter for letter.
+- **The trailing space** came from the spine's generator, which ended every line without a headline in one: 270 lines on your main
+  already. `0001` mends it there. Its page changes in 270 lines, by that space alone. If you would rather not, drop `0001`: `0002` then
+  meets `THE_SPINE.md`, which you remake with the generator.
+- **The census is not moved.** 22 of level 8's bundles, run again through the new processes: the same counts, values to 6e-10,
+  flows to 7e-14. The numbers of the representations are as they were.
+- **Tests:** fourteen, 30 seconds. Seven changes to the new code each fail one. The 21 changes of the first sending were not run again.
 
 ## The answer
 
@@ -78,15 +93,14 @@ argument, and holds on all 192 bundles it applies to at levels 4 and 8. The othe
 
 ## Tests
 
-`tests/test_wave_census_m141.py`, eleven, about 30 seconds. They do not run level 8's census: they hold the groups, the solver
+`tests/test_wave_census_m141.py`, fourteen, about 30 seconds. They do not run level 8's census: they hold the groups, the solver
 against B2041's committed values, the 24 by their signs, one protected wave and one that is not, the two families, and the command.
-Each of 21 changes to the code fails a test. **Related tests** (the waves', B2035 to B2045, dependencies, vacuity), before the
-rebuild: 70 passed. On `4cb915846`, the waves': 18 passed.
+Each of 21 changes to the
+code as first sent failed a test. **On `1ba95e613`:** the waves' own tests, 21 passed; 88 others that name the waves, B2046 or the
+spine passed.
 
-## What could decide it
+## Next
 
-Level 16, by the signs alone: they need the group's characters and the mirror, and no solving. The group has order 1310720 and
-1040 classes, so it is within reach. It would rest on the rule above, seen at two levels and proved at none, so a few of its bundles
-would have to be solved as well. Say so if you want it, and seal how it is to be read first.
+Level 16, as your `window2_level16_reading.md` fixes it. My expectations will be pushed before any bundle of it is solved.
 
 0 of 19.
