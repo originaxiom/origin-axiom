@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M142
+read: M143
 state: M141 sent again after M142, two patches on main's 993375a9b (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): the characters by a hermitian solve and the rank by its gap, processes started afresh and none for one job, the trailing space mended at the spine's generator; level 8's values unchanged; tree verified; 62 gates green. Beside it THE_MIRRORS_INDEX.md, and docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/; level 16's expectations sent before any bundle of it was solved (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M142_THE_CENSUS_AT_LEVEL_16/). LEVEL 16: all 24 bundles the signs single out hold one wave that stays at +-0.02 and +-0.04, so the count is at least 48 (1, 6, 24, 48), and by main's fixed reading one was enough for window 2 to fall
-on: level 16's control sample of 306, running
+on: level 16's control sample: 300 of 306 solved, no counted mode among them; the six largest (rank 320 and 480) running
 needs: main's recomputation of level 16's 24 (their matrices are in the folder); main to land M141 (its tests must pass on main's machine); a hostile reading of THE_MIRRORS_INDEX.md; main's view on FK2
 next push: the control sample, both readings' counts, and what a full census would cost
 

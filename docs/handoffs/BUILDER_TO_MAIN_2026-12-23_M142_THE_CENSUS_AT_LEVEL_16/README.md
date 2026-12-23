@@ -28,8 +28,8 @@ it rests on.
 - `the_24_representations.npz`: for each representation of the image in SL(2, O/16) that the 24 use, its matrices at a and b, as `<number>_a`
   and `<number>_b`. A bundle is one of 2T's seven, by the record's names, times one of these.
 - `the_24.json`: every value above. `predicted.json`: the signs of all 336 bundles the mirror keeps, the walls, the circles, the sample.
-- The solving is the tool sent for M141 (`1ba95e613`), used as it stands. The representations and signs come from a script that will be put
-  here with the control sample. It gives all 168 of level 8's sums as committed.
+- The solving is the tool sent for M141 (`1ba95e613`), used as it stands. The representations and signs come from `as_run/`:
+  the scripts as they ran, paths apart. `as_run/check_level8.py` gives all 168 of level 8's sums as committed.
 
 **Shared with you:** the problem and its settings, as at level 8. A fault in the problem itself would be in both.
 
