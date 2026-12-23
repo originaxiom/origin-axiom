@@ -1,0 +1,12 @@
+1. z^2 coefficient over c_acc: -0.0625 ; -1/16 = -0.0625, 1/32 = 0.03125
+2. tau = i, c_acc =  0: |Im tr M_1|, |Im tr M_2| below 1e-25: True ; |Im tr M_1 M_2| below 1e-25: True
+2. tau = i, c_acc =  1: |Im tr M_1|, |Im tr M_2| below 1e-25: True ; |Im tr M_1 M_2| below 1e-25: False
+2. tau = i, c_acc =  2: |Im tr M_1|, |Im tr M_2| below 1e-25: True ; |Im tr M_1 M_2| below 1e-25: False
+2. tau = i, c_acc = -3: |Im tr M_1|, |Im tr M_2| below 1e-25: True ; |Im tr M_1 M_2| below 1e-25: False
+3. N_1 = N_i to 1e-40: rays with a = 0 False, the others True ; N_j = N_k: True, False
+4. paired         (2, 2, 5, 5): the least exponents are the card's: [True, True, True, True]
+4. 1 and i split  (1, 2, 5, 5): the least exponents are the card's: [True, True, False, True]
+4. j and k split  (2, 2, 3, 5): the least exponents are the card's: [False, True, False, False]
+4. j and k split  (7, 7, 3, 4): the least exponents are the card's: [False, True, False, False]
+5. K4 at 2/11 with L_2 moved by +-0.1: [True, True]
+   K6 with L_2 moved by +-0.1, W_- and W_+: [True, True, True, True]
