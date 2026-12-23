@@ -1,0 +1,13 @@
+cusp shapes allowing a mirror: 41 of 1199; amphicheiral: ['m003', 'm004', 'm135', 'm136', 'm206', 'm207', 's463', 's464', 's725', 's726', 's881', 's882', 's891', 's892', 's911', 's912', 's955', 's957', 's960', 's961']
+strictly convex as given: 18 of the 20; no orientation-reversing automorphism: ['s725']
+signed volumes at the concave faces: {'s725': [-11.74206, -11.74206], 's726': [-11.74206, -11.74206]}; all four congruent: True; Minkowski-normalised values over the choice of v_0: [0.07205, 0.11, 0.12085]
+s725 after 4 flips: 10 tetrahedra, 20 faces, 0 flat, 4 orientation-reversing automorphisms, all shapes positive True
+s726 after 4 flips: 10 tetrahedra, 20 faces, 0 flat, 4 orientation-reversing automorphisms, all shapes positive True
+Delta by the card's recipe equals the signed volume and does not depend on v_base: True; concave faces, times 10^6: {'s725': [-11742058, -11742058], 's726': [-11742058, -11742058]}; smallest over the other 18: 5.196152; smallest after canonicalization: {'s725': '2.429249', 's726': '2.429249'}
+the card's criterion with its counts, two moves, length at most 45: 112 of 112 monic, 0 of 45 non-monic; the counts are those of the leading Fox terms: True
+three generators: 158; b_1 = 2: ['s789']; non-monic 45, monic 112; depth by which both ends collapse {0: 101, 1: 5, 2: 6, 3: 0, None: 0}; not collapsed []; non-monic ones passing within two moves []
+DECISIVE: exactly the card's 20 of the 1,199 are amphicheiral, at 2, 4, 6 tetrahedra in numbers 2, 4, 14: True
+DECISIVE: 18 of the 20 triangulations are strictly convex; s725 and s726 have two concave faces each and only s725 lacks an orientation-reversing automorphism; four flips, not one, bring either to its canonical decomposition of 10 tetrahedra with 4 such automorphisms: True
+DECISIVE: the concave faces of s725 and s726 are all congruent, each with 10^6 Delta = -11742058 whatever v_base; the other 18 have Delta at least 5.196, and the canonical minimum is 2.429249: True
+DECISIVE: of 158 three-generator presentations one has b_1 = 2, 45 are non-monic, 112 monic, and all 112 satisfy the card's criterion at both ends within two Nielsen moves, no non-monic one does: True
+RESULT: ACCEPT: the mirrors, the determinants, the canonical decompositions and the fibring criterion reproduce as filed

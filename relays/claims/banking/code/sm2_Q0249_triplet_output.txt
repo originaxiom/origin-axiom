@@ -1,0 +1,7 @@
+exact: covariance True, p.p = 9 a^2 b^2 c^2 True, squares in x True, r = 1 at x = 1/2 and exp(i pi/3) True; numerics at six points within 1e-42 True
+space: orders +1/8 and -1/8, simple zero at (1+i)/2, valence 3/8, law on delta in [0, 10] in steps 1/40: True; table [1, 1, 2, 3, 4, 5, 7, 10]; determinant True
+the dimension is 1 for every delta in [0, 1/2) (steps 1/400) and 2 at 1/2: True
+DECISIVE: the T and S covariance matrices, p.p = 9 a^2 b^2 c^2 and the closed formula for r hold: True
+DECISIVE: dim V_delta = 1 + floor(delta + 1/4) + floor(2 delta), and the determinant is as printed: True
+DECISIVE: the uniqueness survives every relaxation delta < 1/2, and fails at 1/2 (dimension 2), so it needs q-exponents above -5/8 and no more; t(-1/tau) ~ 4096 q^(1/2): True
+RESULT: ACCEPT: every statement reproduces, with the threshold delta = 1/2 as filed
