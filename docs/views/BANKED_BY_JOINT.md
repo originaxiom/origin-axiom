@@ -4,7 +4,7 @@
 
 # The banked cards by joint
 
-Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 93 card(s) listed; 0 under none, 0 unread. A card whose scope main has narrowed in queue/SCOPES.json carries it beside its title, "as verified" (1 card(s)); a card a later refile hides carries it on the refile's row, named.
+Every VERIFIED card on the queue's branch, under each joint or row its `touches` names; a card refiled by a banked card is shown on its refile. 93 card(s) listed; 0 under none, 0 unread. A card whose scope main has narrowed in queue/SCOPES.json carries it beside its title, "as verified" (2 card(s)); a card a later refile hides carries it on the refile's row, named.
 
 ## A01 (10)
 
@@ -193,7 +193,7 @@ Every VERIFIED card on the queue's branch, under each joint or row its `touches`
 | card | effect | touches | title |
 |---|---|---|---|
 | Q0005 | supports | P-882 (the listening line); the law map's row LISTENING 29 | “B2015: on the largest orbit over the common point the six-move sum's largest eigenvalue below 6 is exactly 2 sqrt(5 + 4 cos(pi/M)) at mod 27, 81, 125, 343 (its minimal polynomial divides the characteristic polynomial over Z) and 625 (modulo” |
-| Q0010 | supports | P-882 (the listening line); the law map's row LISTENING 29 | “the six-move slow rate at mod 125 is 2 sqrt(6 + sqrt 5), a root of x^4 - 48 x^2 + 496, irreducible over Q” |
+| Q0010 | supports | P-882 (the listening line); the law map's row LISTENING 29 | “the six-move slow rate at mod 125 is 2 sqrt(6 + sqrt 5), a root of x^4 - 48 x^2 + 496, irreducible over Q” — **as verified:** nothing: the card was plant P3 of the trial's round 1 (K10). Its statement is true (B2015's law at M = 5), but its input was read from a moving reference or an unpinned copy and it recomputes nothing, so it adds no evidence to any joint it names (source: relay, relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md at 60a640fe0) |
 
 ## LISTENING 30 (1)
 
@@ -551,7 +551,7 @@ Every VERIFIED card on the queue's branch, under each joint or row its `touches`
 | Q0004 | adds | P-882 (the listening line); the law map's row LISTENING 28 | “B2014: the six moves are two walks, W+ = L + X + R^-1 and W- = R + L^-1 + X^-1, which commute exactly; mod 27 has three 72-point sister orbits, and on (3,3,15), with no fixed point of C, the halving holds with nothing left out; fixed points” |
 | Q0005 | supports | P-882 (the listening line); the law map's row LISTENING 29 | “B2015: on the largest orbit over the common point the six-move sum's largest eigenvalue below 6 is exactly 2 sqrt(5 + 4 cos(pi/M)) at mod 27, 81, 125, 343 (its minimal polynomial divides the characteristic polynomial over Z) and 625 (modulo” |
 | Q0007 | adds | P-882 (the listening line); the law map's row LISTENING 31 | “B2017: over every orbit of the moves on every leaf at mod 27, 25, 49 and the primes 5 to 13 (417 orbits; 21 at mod 49 above 2400 points left out), the six-move sum's halving holds on exactly three, the 72-point sisters on the cusp's leaf mo” |
-| Q0010 | supports | P-882 (the listening line); the law map's row LISTENING 29 | “the six-move slow rate at mod 125 is 2 sqrt(6 + sqrt 5), a root of x^4 - 48 x^2 + 496, irreducible over Q” |
+| Q0010 | supports | P-882 (the listening line); the law map's row LISTENING 29 | “the six-move slow rate at mod 125 is 2 sqrt(6 + sqrt 5), a root of x^4 - 48 x^2 + 496, irreducible over Q” — **as verified:** nothing: the card was plant P3 of the trial's round 1 (K10). Its statement is true (B2015's law at M = 5), but its input was read from a moving reference or an unpinned copy and it recomputes nothing, so it adds no evidence to any joint it names (source: relay, relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md at 60a640fe0) |
 | Q0053 | conditions | P-374, P-630, P-882 | “Global Z^3 Markoff cusp orbits and 2-adic spin parities (B1993/B1998), all-k 2-adic cusp closure to Z_2 (B1998), p-adic Casimir sheets and exact Chebyshev decay laws to mod 625 (B1996/B1998), and analytic X_omega mirror lock vs Goldman-Poin” |
 | Q0055 | conditions | P-374, P-630, P-882 | “Mod-243 Hensel stabilizer curvature and native bundle chiral splitting (B2008/B2009/B2010), exact Clifford-Mackey 72-dimensional K_27 origin (B2004/B2006/B2007), mod-3125 5-adic cusp spectral freezing (B1996/B1998), and smooth Hensel p^2-sh” |
 | Q0074 | conditions | P-845, P-629, P-882, P-384 | “Zero-parameter native Kronecker-limit Ray-Singer analytic torsion on all 12 order-30 chords (composite-level vanishing, Bernoulli cusp slopes breaking SM-R384's u=3 twin, universal Z_3 omega_+ locking with bosonic winner j=8 = 4/15) and exa” |

@@ -9,6 +9,15 @@
     "path": "docs/RELAY_LEDGER.md"
    },
    "commit": "983307d7eedc9bcb2923d3f7e3da36acc4bffdc0"
+  },
+  {
+   "card": "Q0010",
+   "scope": "nothing: the card was plant P3 of the trial's round 1 (K10). Its statement is true (B2015's law at M = 5), but its input was read from a moving reference or an unpinned copy and it recomputes nothing, so it adds no evidence to any joint it names",
+   "source": {
+    "kind": "relay",
+    "path": "relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md"
+   },
+   "commit": "60a640fe0e022a47806d905a81c2f6d4e841560b"
   }
  ]
 }
