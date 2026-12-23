@@ -1,0 +1,19 @@
+(a) SL(2, F_4) on the six odd lines: 60 permutations; labellings by the projective line over F_5 that carry it into PSL(2, 5) (60 elements): 120
+    the stabiliser of the point at infinity is x -> +-x + b: True
+    A and B as x -> 2c - x on the other five: 20 labellings, pairs of c [(0, 1), (0, 2), (0, 3), (0, 4), (1, 0), (1, 2), (1, 3), (1, 4), (2, 0), (2, 1), (2, 3), (2, 4), (3, 0), (3, 1), (3, 2), (3, 4), (4, 0), (4, 1), (4, 2), (4, 3)]
+    main's A and B are the images of [[1, 1], [0, 1]] and [[1, 0], [w, 1]] modulo 2, up to relabelling: True
+(b) the two lifts have the same permutations: True
+    longitudes found (lower entry, word, sign, upper entry): [((0, 1), 'bABaaBAb', -1, (-2, 4)), ((0, 1), 'BabAAbaB', -1, (2, -4)), ((1, -1), 'bABaaBAb', -1, (2, -4)), ((1, -1), 'BabAAbaB', -1, (-2, 4))] of 6
+the lift that keeps the wave
+   meridian: ratios round its cycles, by the size of the cycle and the kind of line {'even 1': [4, 4], 'even 2': [0, 0, 2, 6], 'odd 1': [0], 'odd 2': [2, 6], 'wave 1': [0]} ; vanishes: False
+   longitude bABaaBAb: moves no line True ; ratios {'even 1': [0, 0, 0, 0, 4, 4, 6, 6, 6, 6], 'odd 1': [0, 2, 2, 2, 2], 'wave 1': [0]} ; vanishes on it alone: False
+   cusp group: vanishes: False
+   powers of A, to 16, on which it vanishes: [8, 16]
+the other lift (the even lines turned by -1)
+   meridian: ratios round its cycles, by the size of the cycle and the kind of line {'even 1': [0, 0], 'even 2': [0, 0, 2, 6], 'odd 1': [0], 'odd 2': [2, 6], 'wave 1': [0]} ; vanishes: False
+   longitude bABaaBAb: moves no line True ; ratios {'even 1': [0, 0, 0, 0, 4, 4, 6, 6, 6, 6], 'odd 1': [0, 2, 2, 2, 2], 'wave 1': [0]} ; vanishes on it alone: False
+   cusp group: vanishes: False
+   powers of A, to 16, on which it vanishes: [8, 16]
+whole group, the lift that keeps the wave: ratios on Schreier loops of each orbit {'even': [[0, 0, 0, 0, 0, 0, 2, 2, 4, 4], [0, 0, 0, 0, 0, 0, 4, 4, 6, 6]], 'odd': [[0, 0, 0, 0, 0, 0, 2, 2, 6, 6]], 'wave': [[0, 0]]} ; order of the class 4 ; vanishes: False
+whole group, the other lift: ratios on Schreier loops of each orbit {'even': [[0, 0, 0, 0, 0, 0, 0, 0, 2, 2], [0, 0, 0, 0, 0, 0, 0, 0, 6, 6]], 'odd': [[0, 0, 0, 0, 0, 0, 2, 2, 6, 6]], 'wave': [[0, 0]]} ; order of the class 4 ; vanishes: False
+control vanishes on the meridian and the longitude: True ; plant vanishes on B: False
