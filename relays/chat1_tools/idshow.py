@@ -1,13 +1,15 @@
 """The seat's digit mask, rebuilt 2026-12-22 after the workspace was replaced (the original was never committed).
-usage: idshow.py [--hot] <file> [lo hi [regex]]
+usage: idshow.py [--hot | --card] <file> [lo hi [regex]]
 Default (strict): every digit is hidden on every line, except inside identifiers (M119, Q0241, P-885, B1788, H52, A130,
 CH-V3d, S306m, R1, W-L1, dates, times, commit hashes, file paths' identifiers) and the fixed phrase "0 of 19".
 --hot: digits are hidden only on hot lines (trigger words, tables, code blocks) and on their neighbours, 2 either side.
+--card: for the card of a peer check: whole numbers, simple fractions and powers of ten are shown; every decimal and
+every percentage is hidden, on every line, so no output value of a frame is printed.
 Superscript, subscript and fraction digits are hidden as digits are."""
 import re, sys
 a = sys.argv[1:]
-hotmode = '--hot' in a
-a = [x for x in a if x != '--hot']
+hotmode, cardmode = '--hot' in a, '--card' in a
+a = [x for x in a if x not in ('--hot', '--card')]
 L = open(a[0], encoding='utf-8', errors='replace').read().split('\n')
 lo, hi = (int(a[1]), int(a[2])) if len(a) >= 3 else (1, len(L))
 rx = re.compile(a[3], re.I) if len(a) >= 4 else None
@@ -20,7 +22,9 @@ ID = re.compile(r'0 of 19\b|\b20\d\d-\d\d-\d\d(?:[T ]\d\d:\d\d)?|\b\d\d:\d\d(?::
                 r'\b[QMBAHSPCKRVLWEDF]\d+[a-z]?\d?\b(?!\.\d)|\bP-\d+[a-z]?\b|\b[A-Z]{1,4}-[A-Z]*\d+[a-z]?\b|\bfam\d-v\d-unset-\d\d\b|'
                 r'\bchat\d\b|\bweb-st\d+-\d+\b|\bweb\d\b|\bagy-?\d+\b|\bReview \d+\b|\bPR ?#\d+\b')
 DIG = re.compile(r'[0-9⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]+(?:[.,][0-9]+)*')
+DEC = re.compile(r'\d*\.\d+(?:\.\.\.)?(?:\s*(?:x|\*)\s*10\^?-?\d+)?|~?\d+(?:\.\d+)?\s*(?:%|percent)')
 def mask(s):
+    if cardmode: return DEC.sub('#', s)
     out, i = [], 0
     for m in ID.finditer(s):
         out += [DIG.sub('#', s[i:m.start()]), m.group(0)]; i = m.end()
