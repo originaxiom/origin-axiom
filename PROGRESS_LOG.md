@@ -22297,3 +22297,11 @@ check those flows by two routes.
 **Why it matters.** The waves of the figure-eight are not only geometry: some of them are arithmetic of a classical kind, and two independent routes agree on which.
 
 0 of 19.
+
+## 2026-12-23 — A comparison with data is fixed before it is made (S307q)
+
+**What happened.** At the author's word, the first comparison of the record's relations with measured numbers comes forward. Its rule was written without reading any measured number, leaves the numbers held back for later tests untouched, and is sealed by a hash before anyone looks.
+
+**Why it matters.** A comparison whose rule is chosen after the numbers are seen can be made to say anything; this one cannot.
+
+0 of 19.

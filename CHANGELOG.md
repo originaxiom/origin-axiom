@@ -1,5 +1,9 @@
 # Changelog
 
+## S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)
+
+- At the author's word of 2026-12-23 the comparison step of P-862 is brought forward. Its rule, for B1949's relations at orders 10 and 15 (order 5 a control, already decided by B1698), written without reading any measured number and reading no held-out target, is accepted at his word and sealed, SHA-256 `ad47f180715cd4c133f8d4e8b94611077743c0d4dde93a34b55efbf10aaad0d2`. The text is published in the next landing, before the look.
+
 ## S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-23)
 
 - **B2047** (PROVED for its checks; numerical; data-free): Shimura's two-value law (c(m pi^2)/c(m) = u (A + B (m/pi)), B = +-1) at every prime tested; of all rational weight-2 newforms at levels 2^a 3^b <= 2000 only 24a's twist class fits; Waldspurger over Q (the ratio 64 to 1e-8) and over Q(sqrt-3) with the bundle's own norm (integers; 72 = 8 x 9 at 4N = 127); the central values sqrt(p) L(E_K x pi, 1) = 4.1977371588 at p = 7, 19, 31, 43, and 9 times that at 127, a Tate-Shafarevich group of order 9; the doublets' waves lift the curve, the triplet's pair its twists by sqrt-3. **The sealed answer** (SHA-256 370dca01...9179, committed in S307j) is published byte for byte in its folder; **agy-002's blind M104 found the same** (harvest row 2124), with one label off (an isogenous model) and first on the triplet.
