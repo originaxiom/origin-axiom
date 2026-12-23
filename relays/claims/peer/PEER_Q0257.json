@@ -1,0 +1,21 @@
+{
+ "card": "Q0257",
+ "card_commit": "1ca8e6709dbc6813518e75a1c3a0156d9ee32521",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0257/q0257_check.py",
+  "sha256": "1cb87d1caba21a8a",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0257/q0257_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0257/q0257_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "7257426143ec84ed"
+ },
+ "note": "Extended: the card holds where checked, in own code from this seat's own SnapPy import (main's census file not opened); nothing of the producer's read or run. Method: horospheres as spinors, so a 2-3 flip is a choice of five spinors and no shape is solved again; the mirror as a combinatorial automorphism that reverses the orientation. E1: the card's 20 amphicheiral manifolds, on 2, 4, 6 tetrahedra as 2, 4, 14; each is proved so by such an automorphism. Of the other 1179, the cusp's shape alone shows 1158 chiral; for the last 21 SnapPy's answer is taken (the referee confirmed them). E2: 18 stored triangulations strictly convex, each with a mirror; s725 and s726 with two concave faces each, both at -11742058; no mirror on s725's, one on s726's. E3: Delta the same for five base vertices, from both sides and under a boost, to 1e-31 (the condition said 1e-35, the card 1e-38; the referee finds 2e-48). E4: four flips on both, 10 tetrahedra, 20 faces, least value 2429249, 4 mirrors each, all positively oriented. E5: 158 presentations: s789 with b_1 = 2, 45 non-monic, 112 monic. E6: the collapse criterion succeeds upward and downward on all 112, on none of the 45; both are reached with no move on 61, one on 37, two on 14. By hand: the criterion is sound (the terms of a Fox column sit one fixed shift below the extreme height), and a non-monic polynomial excludes it. So for the 157 with b_1 = 1 fibring and monic agree. A remark: the 45 are not a test of the method, since a success would contradict the theorem. Not checked: the 42-digit conjugacies in SL(2, C); the producer's code, control, referee and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

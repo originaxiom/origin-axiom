@@ -1,0 +1,21 @@
+{
+ "card": "Q0255",
+ "card_commit": "62dac5c6e1a4695be13c0218cafbf9df32716390",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0255/q0255_check.py",
+  "sha256": "dc0d4d3ec5978342",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0255/q0255_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0255/q0255_check.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "18dcdd4086177802"
+ },
+ "note": "Fault, narrow: a step in the printed argument for all k is false; every number tested holds. THE FAULT (a cold referee's, confirmed in q0255_posthoc.py): the card says every nontrivial character of L_m is moved by C. At (3, 3, 3) L_m acts through the plane d_0 + d_1 + d_2 = 0 in F_3^3, C permutes the coordinates, and (1, 1, 1) lies in the plane, so 2 of its 8 nontrivial characters are fixed. At m = 4, 5, 6 the trace of C on their parts is still 0, so the even split survives there, by another mechanism; for all m it needs a new reason. The cube step has a gap too: g^3 moves a point by three times g's displacement to leading order only (y = L^4 R^4 at the first cube shows it), and the commutator with y needs one digit more. What holds, in own code: F1 orbit sizes for k = 3 to 7. F2 ranks 2, 2, 3, 7, 7, 7, 12, |G_9| = 24 * 3^40, by a closure 3000 random words confirm; this settles k = 7 to 9, open in this seat's Q0123 note. F3 constant and affine fields as printed; the 2 directions left at k = 9 are of degree 2. F4 K_6 on all 52,488 points of O_729; all 40 kept elements agree there in two representations. F5 the map onto S_3 x Z_3, hence Z/6. F6 3 fixed points, 17498 and 17495, W_6 = 0 on 2 x omega. F7 the two commutators span at every m = 4 to 12, and lie in K_m to m = 9. F8 J_k commutes with V^2. Not checked: the split beyond m = 6; ranks for k > 9; the producer's code, control, referee and seals. Nothing of the producer's was read or run. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

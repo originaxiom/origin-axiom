@@ -1,0 +1,4 @@
+m = 4: K_m has rank 2; the displacements at (1, 1, 1) are the plane: True; nontrivial characters 8, fixed by C 2; traces of C on their parts are 0: True
+m = 5: K_m has rank 3; the displacements at (1, 1, 1) are the plane: True; nontrivial characters 8, fixed by C 2; traces of C on their parts are 0: True
+m = 6: K_m has rank 7; the displacements at (1, 1, 1) are the plane: True; nontrivial characters 8, fixed by C 2; traces of C on their parts are 0: True
+y at (1, 1, 1) modulo 81: moves by [66, 12, 57], three times that [36, 36, 9], its cube moves by [9, 9, 63], difference [27, 27, 27]
