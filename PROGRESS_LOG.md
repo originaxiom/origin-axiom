@@ -22246,3 +22246,9 @@ changes.
 **What happened.** The web seat proved that no way of matching the sixteen states puts the knot's own action inside the group that the reading of them as one generation needs; main recomputed it and agrees. Main also tried the knot's loop alone, the most the proof leaves open: what commutes with it has no SU(3). The blind seat found its own error in the flow, and the flow stands by a third route. Its hostile reading of last night's claim about four waves found real faults, now flagged on that page while main checks them. Main holds its own answer about those four waves, sealed SHA-256 `370dca01af5a7f67fd7df3bf6f4ca2cf884f62577d977be294430ea21b1a9179`, until the blind seat has looked.
 
 0 of 19.
+
+## 2026-12-23 — A test fixed before its answer (S307k)
+
+**What happened.** The rule for which of the object's waves count as its particles, and what would make that reading stand or fall, is written down before the computation that decides it: sealed, SHA-256 `26726533d3ffb3b8bbd8e3f78e01c5b977c9ef7299171c3366e3f7413ea9a0ea`.
+
+0 of 19.

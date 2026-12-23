@@ -1,5 +1,9 @@
 # Changelog
 
+## S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)
+
+- The rule and its stand-or-fall criteria, proposed to the author before the level-4 flows were read and locked at his word, sealed, SHA-256 `26726533d3ffb3b8bbd8e3f78e01c5b977c9ef7299171c3366e3f7413ea9a0ea`. The text lands with the result.
+
 ## S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)
 
 - **A139 (the web seat, card W-G1) VERIFIED** on main from main's own code: no matching puts the knot's action on the sixteen into Spin(10) x U(1). Main adds that the meridian alone, where it fits, leaves U(2) x U(1)^3 in U(5): no SU(3).
