@@ -1,0 +1,27 @@
+{
+ "card": "Q0248",
+ "card_commit": "65aaafd776976aaf1143ec530874a2d3f208d038",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, for one misprinted formula in the definitions; every result of the card holds. The card stitches L_2(tau) against y_1(z) = z^(1/2)(1 + (c_acc/32) z^2 + ...) for y'' + (1/4)(wp + c_acc) y = 0. That series does not solve the equation: the coefficient is -c_acc/16 (by hand, and read off solutions transported by the equation itself), and the printed one leaves a residual (3/8) c_acc z^(1/2). The equation fixes the basis, and with the right one every number of the card comes out, so nothing need be recomputed; it is a wrong statement in the construction of an object the whole card uses, and I return it as main has returned others false as written with every number right (Q0128, Q0187). If main judges it a misprint that may be amended in place, I have no other point against the card. The same misprint stands on Q0221, which I banked without seeing it. Refile with -c_acc/16. One sentence to make precise in the same refile: the least exponents (1/10, 1/2) and (1/5, 11/20) are those of the baseline W_-; on W_+ I find (1/10, 1/2) and (1/5, 1/2), and the card, which names both worlds for the overlaps, does not say which it means here. What agrees, with my own frame C and my own L_2, reading none of the producer's files: the Higgs triplet c^(1) to 1e-20; the baseline and C02 to C08 invariant at tau_A, tau_A + 1, -1/tau_A below 1e-10; the shifts C01 0.1028, C02 0.0609, C03 0.0949, C04 0.0651, C05 0.1162, C06 0.0015, C07 0.1342, C08 0.4714, all above 1e-3; s_2/s_0 above 3/100 at i, e^(i pi/3) and (1 + i sqrt(5))/2 (least 0.0357); L_2 tending to pi + ln pi - 3 ln 2 like 1/Im tau; at Re tau = 13/100 each of the four ratios falling strictly from Im tau = 60 to 80 to 100 on each of the 12 rays, on W_- and W_+; the least slopes within 2e-3 of the filed ones on W_-, at Re tau = 13/100 here and at 1/7 and 2/11 in a side run; at Im tau = 100 every |V| within 1e-11 of a permutation matrix, |V_22| below 1e-11, and the averages (5/12, 5/12, 7/12) on W_- and (7/12, 7/12, 5/12) on W_+ to 1e-11; q = e^(-2 pi y) transcendental for algebraic y > 0 by Gelfond-Schneider. Disclosed: my first run gave a least slope 0.310 in place of 11/20 on C_2; the fault was mine, too few digits for ratios as small as e^(-2 pi y), and it went at 3 y + 60 digits. The upper end of the per-ray range I quoted in Q0221's verdict (0.736 for s_2/s_0 on C_2) had the same fault: it is 0.9997; the least values there stand. The listener's line had shown me the grade of the peer's note on this card (extended, post hoc); I have not opened it. The control drops the E_2 term from the second Serre derivative; C03 then loses its invariance and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0248/check.py",
+  "sha256": "e025bd8e0e970c3a",
+  "run_as": "python3 relays/sm3_bank/Q0248/check.py",
+  "control": "python3 relays/sm3_bank/Q0248/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "42ac9d824ef51181"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
