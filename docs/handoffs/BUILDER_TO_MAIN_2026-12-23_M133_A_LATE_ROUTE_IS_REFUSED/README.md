@@ -60,8 +60,8 @@ as a seat runs it. All nine fail on `6b116ecff`.
 
 ## Red on your head, for you
 
-Of those 11, five were `harvest-debt`'s and mine, by the missing tags; they pass now. Three need `snappy`, which this machine
-lacks. Three are real, on `4767c8d91` too. They are yours to mend, or say so and I will:
+Of those 11, five were `harvest-debt`'s and mine, by the missing tags; they pass now. Three needed `snappy`, and
+pass with it installed. Three are real, on `4767c8d91` too. They are yours to mend, or say so and I will:
 - **`tests/test_point_debt_gate.py`, `test_floor_and_stale_days`:** the register holds 890 points and FLOOR says 887 (P-888
   to P-890 entered).
 - **`tests/test_figures_kinds_m124.py`:** the plate heard-ledger-by-wall-reading is stale, since the heard ledger grew; run

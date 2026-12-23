@@ -20,10 +20,16 @@ the two apply in order with `git am`, and the tree is as built: `60b7010275d99a8
 
 ## Tests
 
-`tests/test_review98_m134.py`, four; all four fail on `4767c8d91`. R98-2's runs every pair of whole powers from 1e-20 to
-1e40, and reads the plates on main. R98-3's runs the M131 test with a `read_scopes` that refuses every entry, which must
+`tests/test_review98_m134.py`, four; all four fail on `4767c8d91`. R98-2's runs each start from 1e-20 to 1e20
+with each end above it to 1e40, and reads the plates on main. R98-3's runs the M131 test with a `read_scopes` that refuses every entry, which must
 fail it; on your head it passed. Each of 8 changes to the new code fails a test.
 
-**Related tests** on both patches together: running; the results follow.
+**Related tests** on both patches together, 109 files (harvest, debts, figures, plates, reviews, gates, routes, landing):
+743 passed, 13 skipped, 9 failed.
+- **Five** wanted `snappy`; with it installed they pass.
+- **Three** are red on your `4767c8d91` too, and are listed in M133's README.
+- **One,** `tests/test_b1961_six_debts.py`, `test_fast_scripts_live`, compares printed floats with the committed output
+  character for character, and this machine prints `-0j` where the record has `0j` (or the reverse). It is red here on your
+  head as well, so it may be this machine alone.
 
 0 of 19.
