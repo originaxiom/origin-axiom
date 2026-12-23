@@ -1,0 +1,21 @@
+{
+ "id": "Q0253",
+ "seat_code": "fam3-v1-high-03",
+ "branch": "agy-002/verify",
+ "commit": "2eb3e4fbc003d9ffbe0dc7a63ea19c2e5e1e0f11",
+ "card_path": "relays/claims/CLAIM_2026-12-23_a2_v2_markoff_3adic_automorphism_theorem.md",
+ "title": "3-adic Fermat-quotient (p-derivation) and linearized O_16 covering automorphisms explain the Listening 37 (>1200) cross-leaf equivalence classes and k = 2 mod 9 splitting (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-23T00:51:18Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  }
+ ],
+ "claim_sha256": "e0e8d6630201250d070ef0f033bc383d6595dff6646aa44e37a301dc37085cfa"
+}

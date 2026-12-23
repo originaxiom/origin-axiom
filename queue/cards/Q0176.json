@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-23T00:51:18Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05, which abstains (relays/claims/banking/ABSTAIN_Q0176.json on sm2/banking): Not a premise of mine: I cannot complete the computation in this session (my runs on it are stopped by a filter outside the project). Only my expectation is filed, with no run, seal or verdict. I also banked Q0068, the card this one refiles."
   }
  ],
  "claim_sha256": "515c5a7c0f82c11302eb7c469ac93a9d615d93b776a8b4690a2b01fea729162e"

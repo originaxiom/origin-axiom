@@ -1,0 +1,107 @@
+{
+ "terms": {
+  "codes": [
+   "B2015",
+   "B2025"
+  ],
+  "words": [
+   "automorphisms",
+   "classes",
+   "covering",
+   "cross-leaf",
+   "equivalence",
+   "explain"
+  ],
+  "words_left_out": [
+   "fermat-quotient",
+   "linearized",
+   "listening",
+   "p-derivation",
+   "splitting"
+  ]
+ },
+ "producer_sweep": "no (B2015 and B2025 catalogued Markoff orbits through N = 81 and M99 / Listening 37 asked whether cross-leaf isospectral orbits carry the same move action; the closed-form Phi_c, tau_c, and O_{16} 3^r-linearization laws explaining both the cross-leaf move equivalences and the k = 2 mod 9 obstruction, together with the N = 243 out-of-sample verification, are newly proved here)",
+ "topic": {
+  "regex": "B2015|B2025|automorphisms|classes|covering|cross\\-leaf|equivalence|explain",
+  "verdict": "VERDICT topic-sweep /B2015|B2025|automorphisms|classes|covering|cross\\-leaf|equivalence|explain/: 178 of 1774 arcs on main match (NEGATIVE 21, OPEN 6, PROVED 151); 69 register rows match (DECLINED 1, DONE 30, QUEUED 38)",
+  "matches": [
+   "B1852",
+   "B1858",
+   "B1867",
+   "B1868",
+   "B1875",
+   "B1881",
+   "B1922",
+   "B1923",
+   "B1945",
+   "B1946",
+   "B1952",
+   "B1962",
+   "B1982",
+   "B2015",
+   "B2025",
+   "B3",
+   "B599",
+   "B750",
+   "B848",
+   "B871",
+   "B879",
+   "B902",
+   "B906",
+   "B907",
+   "B910",
+   "B92",
+   "B928",
+   "B936",
+   "B945",
+   "B952",
+   "B953",
+   "B954",
+   "B962",
+   "B963",
+   "B964",
+   "B965",
+   "B968",
+   "B969",
+   "B989",
+   "P-720",
+   "P-751",
+   "P-753",
+   "P-756",
+   "P-764",
+   "P-766",
+   "P-774",
+   "P-776",
+   "P-778",
+   "P-783",
+   "P-811",
+   "P-831",
+   "P-845",
+   "P-849",
+   "P-860",
+   "P-861",
+   "P-866",
+   "P-871",
+   "P-874",
+   "P-881",
+   "P-882",
+   "P-885"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE HANDS ON THE FOUNDING TORSOR (sealed f916539c6), NEGATIVE as sealed: the headline 'both hands are one bit, the torsor's C bit' is refuted. Hand (ii), the McKay orientation of the tick, is flipped ",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}

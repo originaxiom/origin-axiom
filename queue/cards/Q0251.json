@@ -1,0 +1,35 @@
+{
+ "id": "Q0251",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "card_path": "relays/claims/CLAIM_2026-12-08_markoff_3adic_psl3_f3_jet_lie_algebra_and_frobenius_lift.md",
+ "title": "Characteristic-3 Markoff local commutator Lie algebra psl_3(F_3) and Frobenius-central 7-to-63 current-algebra lift theorem (0 of 19)",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0215"
+ ],
+ "history": [
+  {
+   "at": "2026-12-23T00:51:18Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0215"
+  },
+  {
+   "at": "2026-12-23T00:51:18Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 3 decisive lines, hash 44e2fbcb36802239; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]"
+  },
+  {
+   "at": "2026-12-23T00:51:18Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "642f71e875d663fe0ca11f044b46ab3505d7962fa461dcbd18f9f2d73faad981"
+}

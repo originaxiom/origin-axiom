@@ -77,13 +77,12 @@
    "banked": {
     "conditions": 18,
     "refutes": 1,
-    "supports": 1
+    "supports": 2
    },
    "bear_on_a_joint_or_row": 37,
    "cards": 37,
    "effects": {
-    "conditions": 31,
-    "irreducible": 2,
+    "conditions": 33,
     "refutes": 1,
     "supports": 3
    },
@@ -96,10 +95,11 @@
     "supports": 9
    },
    "bear_on_a_joint_or_row": 32,
-   "cards": 32,
+   "cards": 33,
    "effects": {
     "conditions": 17,
     "irreducible": 4,
+    "none": 1,
     "supports": 11
    },
    "unread": []
@@ -111,14 +111,14 @@
    "conditions": 69,
    "irreducible": 1,
    "refutes": 1,
-   "supports": 15
+   "supports": 16
   },
-  "cards": 170,
+  "cards": 171,
   "effects": {
    "adds": 8,
-   "conditions": 109,
-   "irreducible": 6,
-   "none": 23,
+   "conditions": 111,
+   "irreducible": 4,
+   "none": 24,
    "refutes": 2,
    "supports": 22
   },

@@ -1,0 +1,129 @@
+{
+ "terms": {
+  "codes": [
+   "P-887",
+   "S01"
+  ],
+  "words": [
+   "bifurcation",
+   "cusp-torus",
+   "hessian",
+   "kronecker-ray-singer",
+   "manifold",
+   "maxima"
+  ],
+  "words_left_out": [
+   "off-z",
+   "pitchfork",
+   "rigidity",
+   "spin-lift",
+   "z-locked"
+  ]
+ },
+ "producer_sweep": "refiles Q0223 replacing the over-broad |Re(tau_M)| >= 4499/10000 clause on F-reduced moduli with the exact 10-of-13 breakdown (naming m141 at 0.413978, m170 at 0.394545, and m185 at 0.350753 below 4499/10000, and locked m015, m035, m038 above it) and citing Lin-Wang (2010) for analytical globality of the 53 Z/2Z-locked and 13 bifurcated maxima",
+ "topic": {
+  "regex": "P\\-887|S01|bifurcation|cusp\\-torus|hessian|kronecker\\-ray\\-singer|manifold|maxima",
+  "verdict": "VERDICT topic-sweep /P\\-887|S01|bifurcation|cusp\\-torus|hessian|kronecker\\-ray\\-singer|manifold|maxima/: 167 of 1774 arcs on main match (NEGATIVE 34, OPEN 10, PROVED 123); 32 register rows match (DECLINED 1, DONE 15, QUEUED 16)",
+  "matches": [
+   "B1656",
+   "B1667",
+   "B1801",
+   "B1804",
+   "B1839",
+   "B1868",
+   "B1887",
+   "B1892",
+   "B1922",
+   "B1923",
+   "B869",
+   "B884",
+   "B944",
+   "B945",
+   "B952",
+   "B955",
+   "B956",
+   "B959",
+   "B96",
+   "B968",
+   "B978",
+   "B980",
+   "B981",
+   "B983",
+   "B985",
+   "B987",
+   "B990",
+   "B991",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "P-323",
+   "P-365",
+   "P-402",
+   "P-403",
+   "P-405",
+   "P-410",
+   "P-419",
+   "P-421",
+   "P-425",
+   "P-437",
+   "P-438",
+   "P-439",
+   "P-581",
+   "P-588",
+   "P-589",
+   "P-651",
+   "P-694",
+   "P-720",
+   "P-755",
+   "P-756",
+   "P-776",
+   "P-803",
+   "P-813",
+   "P-845",
+   "P-846",
+   "P-854",
+   "P-872",
+   "P-873"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE RANK WALL GOES TWO-ROUTE (L167): B955's structural proof (H1 = Z cyclic => abelian holonomy centralizer contains a maximal torus) and B1079's exhaustive census (15,624 five-torsion elements, nine ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 5.4,
+  "output_sha256": "74f9808f87510a4d",
+  "decisive": {
+   "lines": 2,
+   "sha256": "7a0518e056624de7"
+  },
+  "control_exit": 1
+ }
+}
