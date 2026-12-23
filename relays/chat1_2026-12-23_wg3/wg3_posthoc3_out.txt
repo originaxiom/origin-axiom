@@ -1,0 +1,34 @@
+7. members strictly inside each arc, all twelve turns, starting from the arc round 0
+   1  x  8, size 12 (each bundle stands at 1 turns): (-1/4, 1/4): 5, (1/4, 3/4): 5
+   1  x  9, size 12 (each bundle stands at 1 turns): (-1/4, 1/4): 5, (1/4, 3/4): 5
+   1  x 10, size 12 (each bundle stands at 1 turns): (-1/4, 1/4): 5, (1/4, 3/4): 5
+   2  x  0, size 12 (each bundle stands at 1 turns): (-1/6, 1/6): 3, (1/6, 5/6): 7
+   2  x  4, size  6 (each bundle stands at 2 turns): (-1/6, 1/6): 3, (1/6, 1/3): 1, (1/3, 2/3): 3, (2/3, 5/6): 1
+   2  x  5, size  6 (each bundle stands at 2 turns): (-1/6, 1/6): 3, (1/6, 1/3): 1, (1/3, 2/3): 3, (2/3, 5/6): 1
+   2  x  8, size 12 (each bundle stands at 1 turns): (-1/6, 1/6): 3, (1/6, 1/3): 1, (1/3, 2/3): 3, (2/3, 5/6): 1
+   2  x  9, size 12 (each bundle stands at 1 turns): (-1/6, 1/6): 3, (1/6, 5/6): 7
+   2  x 10, size 12 (each bundle stands at 1 turns): (-1/6, 1/6): 3, (1/6, 1/3): 1, (1/3, 2/3): 3, (2/3, 5/6): 1
+   3  x  8, size  4 (each bundle stands at 3 turns): (-1/12, 1/12): 1, (1/12, 1/4): 1, (1/4, 5/12): 1, (5/12, 7/12): 1, (7/12, 3/4): 1, (3/4, 11/12): 1
+   3  x  9, size  4 (each bundle stands at 3 turns): (-1/12, 1/12): 1, (1/12, 1/4): 1, (1/4, 5/12): 1, (5/12, 7/12): 1, (7/12, 3/4): 1, (3/4, 11/12): 1
+   3  x 10, size  4 (each bundle stands at 3 turns): (-1/12, 1/12): 1, (1/12, 1/4): 1, (1/4, 5/12): 1, (5/12, 7/12): 1, (7/12, 3/4): 1, (3/4, 11/12): 1
+
+8. all 140 bundles: exactly two walls, strictly inside the strictly shorter arc: [('2', 0), ('2', 9), ("2'", 3), ("2'", 18), ("2''", 2), ("2''", 15)] | the six single waves: True
+
+9. characters psi of the translations by Z + 4w Z (all that the cusp has), psi(1) = e(t), psi(4w) = e(r); counted: 2t + r = 0 or 1/2;
+   carried by diag(u, 1/u), u = +-1 mod 4 and a unit at the other primes; is 12 t whole whenever all counted parts of the orbit have one t?
+   modulus  4:    4 squares, fixed t: 0 1/4 1/2 3/4 | twelfths: True
+   modulus  8:   16 squares, fixed t: 0 1/4 1/2 3/4 | twelfths: True
+   modulus 16:   64 squares, fixed t: 0 1/4 1/2 3/4 | twelfths: True
+   modulus 32:  256 squares, fixed t: 0 1/4 1/2 3/4 | twelfths: True
+   modulus  3:    3 squares, fixed t: 0 1/3 2/3 | twelfths: True
+   modulus  9:   27 squares, fixed t: 0 1/3 2/3 | twelfths: True
+   modulus 27:  243 squares, fixed t: 0 1/3 2/3 | twelfths: True
+   modulus  5:   12 squares, fixed t: 0 | twelfths: True
+   modulus  7:    9 squares, fixed t: 0 | twelfths: True
+   modulus 11:   60 squares, fixed t: 0 | twelfths: True
+   modulus 13:   36 squares, fixed t: 0 | twelfths: True
+   modulus 12:   12 squares, fixed t: 0 1/12 1/6 1/4 1/3 5/12 1/2 7/12 2/3 3/4 5/6 11/12 | twelfths: True
+   modulus 24:   48 squares, fixed t: 0 1/12 1/6 1/4 1/3 5/12 1/2 7/12 2/3 3/4 5/6 11/12 | twelfths: True
+   modulus 48:  192 squares, fixed t: 0 1/12 1/6 1/4 1/3 5/12 1/2 7/12 2/3 3/4 5/6 11/12 | twelfths: True
+
+0 moduli against the lemma

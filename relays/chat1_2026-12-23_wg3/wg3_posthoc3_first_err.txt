@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "wg3_posthoc3.py", line 41, in <module>
+    assert (2*t2+r2) % N == s*N//2 % N; orb.add(t2)                 # the part stays counted
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
