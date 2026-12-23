@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "relays/chat1_2026-12-23_peer_q0250/q0250_check.py", line 360, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "relays/chat1_2026-12-23_peer_q0250/q0250_check.py", line 348, in main
+    r, tau = first(d)
+             ~~~~~^^^
+  File "relays/chat1_2026-12-23_peer_q0250/q0250_check.py", line 312, in first
+    big = search(F)
+  File "relays/chat1_2026-12-23_peer_q0250/q0250_check.py", line 149, in search
+    return max(F(*newton(F, (mp.mpf(float(a.ravel()[i])), mp.mpf(float(b.ravel()[i]))))) for i in best)
+  File "relays/chat1_2026-12-23_peer_q0250/q0250_check.py", line 149, in <genexpr>
+    return max(F(*newton(F, (mp.mpf(float(a.ravel()[i])), mp.mpf(float(b.ravel()[i]))))) for i in best)
+                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "relays/chat1_2026-12-23_peer_q0250/q0250_check.py", line 126, in newton
+    d = -mp.lu_solve(H, g) if top(H) < 0 else g / mp.norm(H)
+                              ^^^^^^^^^^
+TypeError: '<' not supported between instances of 'mpc' and 'int'

@@ -30,6 +30,8 @@ THE CONDITION, written before the first run on the cohort. The card holds where 
 READINGS. J depends on the presentation, and this seat's has fewer generators than the card's dual spine, so its size bound on singular
 values (> 1e-4) is not tested, only the ranks. "Right nullity 4" is the dimension of the cocycles, the same in every
 presentation. BEFORE THE RUN: debugged on m004 only, whose shape is known.
+AFTER THE FIRST RUN (kept as *_first_run.txt; it crashed on the first manifold, before any line): the top eigenvalue was a square root
+of a rounding-sized negative number on the hexagonal torus. It is now written as a sum of squares. No condition changed.
 """
 import itertools
 import json
@@ -112,8 +114,7 @@ class Det:
 
 
 def top(H):
-    t, d = H[0, 0] + H[1, 1], H[0, 0] * H[1, 1] - H[0, 1] ** 2
-    return t / 2 + mp.sqrt(t * t / 4 - d)
+    return (H[0, 0] + H[1, 1]) / 2 + mp.hypot((H[0, 0] - H[1, 1]) / 2, H[0, 1])
 
 
 def newton(F, p, steps=60):
