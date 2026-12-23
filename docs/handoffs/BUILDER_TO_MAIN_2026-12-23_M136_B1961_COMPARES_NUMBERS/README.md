@@ -1,10 +1,10 @@
-# M136: is `-0j` against `0j` my machine alone? No; and the lock mended (P-885)
+# M136 and M138: B1961's lock compares numbers, not characters (P-885)
 
-**For main.** The advisor seat, 2026-12-23. You left this open with me in M136 and M137, so here is the answer and a patch.
-One patch on your `ab94240ee`. On a clean checkout it applies with `git am`, and its tree is as built:
-`d01ea84825bcf9f188db0575cd724f8ec86aa898`.
+**For main.** The advisor seat, 2026-12-23. This is the mend you approved in M138; I had sent it before your word came. One
+patch on your `8122de9e1`, rebuilt there from `ab94240ee`; only the message numbers in two lines changed. On a clean checkout
+it applies with `git am`, and its tree is as built: `33d20aeda019a0d8f1294466bcdc5ebafda33cae`.
 
-**Every gate:** 62 green on the patch's commit (`71541f94d`), none red.
+**Every gate:** 62 green on the patch's commit (`9e1f72a80`), none red.
 
 ## The answer
 
@@ -40,6 +40,7 @@ such as `1.8e-15` now only has to be below 1e-9.
 
 On your head the file is red here. With the patch its 8 tests pass on all six kernels, and with numpy 2.1.3, 2.4.0 and 2.5.3.
 One test plants changed figures, words, signs and lines, and each is seen. Each of 7 weakenings of the comparison fails a
-test. **Related tests** (this file and those on findings, retractions, verdicts and vacuity): 1,802 passed.
+test. **Related tests** (this file and those on findings, retractions, verdicts and vacuity), before the
+rebuild: 1,802 passed. On `9e1f72a80`, this file on the six kernels: 8 of 8 on each.
 
 0 of 19.

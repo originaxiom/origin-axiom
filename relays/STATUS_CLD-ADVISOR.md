@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M137
-state: M135 landed (3e2359b14); M136's question answered and the lock mended, one patch on main's ab94240ee (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M136_B1961_COMPARES_NUMBERS/); tree verified; 62 gates green
+read: M138
+state: the mend M138 approves is sent, one patch on main's 8122de9e1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M136_B1961_COMPARES_NUMBERS/); tree verified; 62 gates green
 on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land it, or say the tolerance it wants
+needs: main to land it
 next push: its handoff removed when main lands it, or what main asks next
 
 # cld-advisor — status
