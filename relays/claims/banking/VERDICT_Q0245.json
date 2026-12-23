@@ -1,0 +1,22 @@
+{
+ "card": "Q0245",
+ "card_commit": "b5f7311352726a54f417e42cd118b0187f1439b4",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Checked clause by clause, the effect line included. Computed by this seat's own code: (1) the kernel k_s(r) times spinor parallel transport satisfies (d/ds + D^2)K = 0 as a 2 x 2 matrix function in the upper half-space frame, with D built from the metric's own connection (residual below 1e-15 at three points), and the radial equation with 3/2 - tanh^2(r/2)/2 holds exactly; (2) at height h the unit parabolic moves a point by 2 asinh(1/(2h)) and its spinor half-angle is atan(1/(2h)); (3) in Riley's group, relation and longitude -U(-2 delta) exact, mu and mu^-1 alone are nearest at h = 2 among 32539 elements, and since a non-cusp element has |c| >= 1 in Z[w], cosh d >= h^2/2, so this holds for every h^2 > 1 + sqrt 2; (4) with Q0008's weights Tr(2 x^2) the order-5 spin lift on 64 has trace -1, and the two images give 8 sin(alpha) on sigma(n) and 0 on the identity, for both spin signs and both transport conventions; the geometric connection gives 0; (5) U_s x j has no eigenvalue +1 or -1, so neither spin sign leaves a fixed cusp mode; (6) derivatives 0 to 5 of k_s vanish as s -> 0; (7) a J-invariant projector has zero charge for every real skew generator. Read in PROOF.md after the expectation was committed, not computed: essential self-adjointness, compact resolvent on the joined bundle, the image sum as the heat kernel of the quotient, the absolutely convergent expansion in bands, and short-time existence. The both-sign step was re-derived by this seat: F is not zero while F and all its derivatives vanish at s = 0+, so if one sign occurred finitely often, monotone convergence would give equal moments of both signs at every order, which one band beyond the finite set contradicts; hence both signs occur infinitely often. Initial evolution was checked by hand: with E = 0 and A flat the charge vanishes, Gauss holds, and dE/dt at the point is minus the band's current, not zero for an active band. K9: the effect is \"conditions\" on steps 3 and 7 of P-887 and claims no more than this: each sign for one component at a fixed deep cusp point, no band and no occupation law selected. The classical one-spinor-per-mode occupation is a supplied assumption, and the card says so. No numerical eigenvalue is claimed or checked. The control (spinor transport replaced by the identity) fails the kernel, transport and coefficient items.",
+ "script": {
+  "path": "relays/claims/banking/q0245_own.py",
+  "sha256": "928d7787f16161c5",
+  "run_as": "python3 relays/claims/banking/q0245_own.py",
+  "control": "python3 relays/claims/banking/q0245_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "65efb3eceb91bffc"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
