@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "wg4_walls.py", line 89, in <module>
+    TW = [[twist(k, v) for v in range(4)] for k in range(len(IR))]
+           ~~~~~^^^^^^
+  File "wg4_walls.py", line 88, in twist
+    def twist(k, v): c = FPS[k]*1j**(v*EXPO); d = np.abs(FPS-c).max(1); j = int(d.argmin()); assert d[j] < 1e-5 and np.partition(d, 1)[1] > 1e-3; return j
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

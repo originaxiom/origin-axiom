@@ -52,7 +52,7 @@ PER = np.array([mul(x, y) for x in apow for y in lpow]); rng = np.random.default
 CH4 = np.zeros(n4, int); [CH4.__setitem__(idx(mul(LIFT[h], s)), (CH4[h]+1) % 4) for h in range(n4) for s in (a, b)]                        # the exponent sum modulo 4, a character of G4
 assert CH4[0] == 0 and all((CH4[idx(mul(LIFT, s))] == (CH4+1) % 4).all() for s in (a, b))
 def gam(v): X = np.array([v[0], v[1], v[2], v[3], v[4], v[5], -v[0], -v[1]]); return (ONE+4*X) % 16
-RND = [gam(v) for v in rng.integers(0, 4, (200, 6))]+[mul(LIFT[rng.integers(n4)], gam(rng.integers(0, 4, 6))) for _ in range(500)]          # (second version: the first took the words alone, and some characters agree on all of them)
+RND = [gam(v) for v in rng.integers(0, 4, (200, 6))]+[mul(NEG, gam(v)) for v in rng.integers(0, 4, (200, 6))]+[mul(LIFT[rng.integers(n4)], gam(rng.integers(0, 4, 6))) for _ in range(500)]          # (third version: the first took the words alone; the second left out -1 times Gamma(4), where the characters of dimension 160 differ)
 WD = np.concatenate([np.array([word(w) for w in WORDS]), np.array(RND)]); EXPO = CH4[idx(WD)]; TEST = np.concatenate([PER, NEG[None], WD]); nP = len(PER)
 IR = []; tot = 0; tau4 = 1j**np.arange(4); planted = False
 for oi, (psi, pts, first, S) in enumerate(ORB):
