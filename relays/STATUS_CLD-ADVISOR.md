@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M141
-state: M139 landed (39699170b); M141 taken: expectations for the census at level 8 committed before any level-8 bundle is solved (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/EXPECTATIONS.md)
-on: M141, the census of 1148 bundles, then the flows, turns and walls, and the tool under scripts/waves/
-needs: nothing
-next push: the census's outputs and the patch
+state: M141 sent, one patch on main's 6a3c4b9b4 and the census's outputs (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): 24 protected waves at level 8 on 8 families, as expected first; one expectation wrong, said there; tree verified; 62 gates green
+on: nothing; watching docs/seats/cld-advisor.md on main
+needs: main to land it; main's reading of the sealed rule's third line (24 or 58)
+next push: its handoff removed when main lands it, or what main asks next
 
 # cld-advisor — status
 

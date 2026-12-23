@@ -1,0 +1,13 @@
+100 of 1148 bundles, 497 s
+200 of 1148 bundles, 623 s
+300 of 1148 bundles, 656 s
+400 of 1148 bundles, 689 s
+500 of 1148 bundles, 710 s
+600 of 1148 bundles, 718 s
+700 of 1148 bundles, 727 s
+800 of 1148 bundles, 736 s
+900 of 1148 bundles, 742 s
+1000 of 1148 bundles, 747 s
+1100 of 1148 bundles, 751 s
+70 bundles with zero modes; each again, with its flows, turns and walls
+level 8: 1148 bundles; by the number of zero modes: {0: 1078, 1: 68, 2: 2}; held under a turn: 24, on 8 circles
