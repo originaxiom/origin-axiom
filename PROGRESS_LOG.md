@@ -22252,3 +22252,12 @@ changes.
 **What happened.** The rule for which of the object's waves count as its particles, and what would make that reading stand or fall, is written down before the computation that decides it: sealed, SHA-256 `26726533d3ffb3b8bbd8e3f78e01c5b977c9ef7299171c3366e3f7413ea9a0ea`.
 
 0 of 19.
+
+## 2026-12-23 — The flow measured a second way (S307l, the builder's M139)
+
+**What happened.** Main had found that a wave on the figure-eight's space carries a definite flow round the knot, with an
+exact value. The builder wrote a tool that measures such a flow another way, by cutting the space differently, without
+looking at main's method. It gives the same value to twelve digits. It works for the newer waves too, and main can now
+check those flows by two routes.
+
+0 of 19.

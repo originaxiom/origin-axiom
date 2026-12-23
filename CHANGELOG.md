@@ -1,5 +1,15 @@
 # Changelog
 
+## S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)
+
+- **`scripts/waves/flow.py`:** the flow of any wave on the figure-eight, given by its Fourier terms in the cusp and its
+  bundle's action. It integrates over the Ford domain of the one cusp, where the terms converge everywhere, and corrects
+  for the turn round the meridian on the four hemisphere faces. B2037 sums over the faces of two ideal tetrahedra; its code
+  was not read for this. For a bundle with several waves, `flows` gives the numbers that do not depend on the combination
+  taken. What is not a section of the bundle is refused.
+- **Held to B2037's closed form:** 1.3873959736, to 1e-12, on the first wave found from the symmetry alone.
+- **Tests:** `tests/test_wave_flow_m139.py`, seven. Each of 21 changes to the formula or its checks fails a test.
+
 ## S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)
 
 - The rule and its stand-or-fall criteria, proposed to the author before the level-4 flows were read and locked at his word, sealed, SHA-256 `26726533d3ffb3b8bbd8e3f78e01c5b977c9ef7299171c3366e3f7413ea9a0ea`. The text lands with the result.
