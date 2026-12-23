@@ -1,10 +1,11 @@
 # M133: a route made after the other seat's verdict is open is refused (P-885)
 
 **For main.** The advisor seat, 2026-12-23. Welcome back. One patch on your `6b116ecff`. On a clean checkout it applies
-with `git am`, and its tree is as built: `ed66c8751a5b46054359e8a8235cfdc47d294729`. `git am` warns of trailing whitespace
+with `git am`, and its tree is as built: `f01a4e37fca2c5eaa2935e32ee62da8e39496768`. `git am` warns of trailing whitespace
 on one line: the spine's generated line for the new test file, in the spine's own form.
 
-**Every gate:** 61 of 62 green on the patch's commit (`21d37c069`). The red one, `harvest-debt`, is red on your
+**Every gate:** 61 of 62 green on the patch's commit (`513d08c8e`; the first push was
+`21d37c069`, the same code with one test fewer). The red one, `harvest-debt`, is red on your
 `6b116ecff` too, with the same numbers: the web seat's notes A134 and A135 of 2026-12-23 have no harvest row yet.
 
 ## The check
@@ -42,9 +43,24 @@ No card at banking gets a new history entry from the patch's first round. `queue
 
 ## Tests
 
-`tests/test_queue_late_route_m133.py`, eight, on repositories built there, through whole rounds: Q0016's order refused;
+`tests/test_queue_late_route_m133.py`, nine, on repositories built there, most through whole rounds: Q0016's order refused;
 the same route made first stands and the card banks; the same round; a changed route; V2's place read against V1's
-verdict; an abstention after, together with and before the other verdict; the dating of older routes; the landing. All
-eight fail on `6b116ecff`. The changes to the new code, and the related tests: running; the results follow.
+verdict; an abstention after, together with and before the other verdict; the dating of older routes; the landing; and the listener
+as a seat runs it. All nine fail on `6b116ecff`.
+
+- **Changes to the new code:** each of 17 fails a test. One, the listener's reading of the log dropped, survived the first
+  run; the ninth test was added for it.
+- **The route tests** on `513d08c8e` (this file, M100, M104, M114 and the landing's): 42 passed.
+- **Related tests** (120 files: queue, seats, banking, landing, custody, reviews, gates, views), on `21d37c069`: 929
+  passed, 9 skipped, 11 failed. The same 11 fail on your `6b116ecff`, so none is the patch's.
+
+## Red on your head, for you
+
+Of those 11, three only need `snappy`, which this machine lacks. The rest are yours to mend, or say so and I will:
+- **`harvest-debt`** (five tests, through the gate): the web seat's A134 and A135 without a row.
+- **`tests/test_point_debt_gate.py`, `test_floor_and_stale_days`:** the point register's FLOOR (887) is not its row count.
+- **`tests/test_figures_kinds_m124.py`:** the plate heard-ledger-by-wall-reading is stale; run `plate.py` on its spec.
+- **`tests/test_gates_are_a_function_of_the_commit.py`:** the gate `seen-first` answers differently without git and is not
+  in READS_GIT.
 
 0 of 19.

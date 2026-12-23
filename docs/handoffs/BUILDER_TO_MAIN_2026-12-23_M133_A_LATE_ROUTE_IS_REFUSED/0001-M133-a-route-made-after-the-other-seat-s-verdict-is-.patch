@@ -1,4 +1,4 @@
-From 21d37c069033cd10a2a5540991e77814467d7778 Mon Sep 17 00:00:00 2001
+From 513d08c8e566f05524051413f33779c2f36465a0 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 03:09:31 +0000
 Subject: [PATCH] M133: a route made after the other seat's verdict is open is
@@ -7,25 +7,25 @@ Subject: [PATCH] M133: a route made after the other seat's verdict is open is
  read a route (P-885)
 
 ---
- CHANGELOG.md                        |  14 ++
- PROGRESS_LOG.md                     |   9 ++
+ CHANGELOG.md                        |  15 ++
+ PROGRESS_LOG.md                     |   9 +
  docs/views/CONTEXT_RECOVERY.md      |   2 +-
  docs/views/THE_SPINE.md             |   6 +-
  queue/README.md                     |  11 +-
- scripts/queue/banking.py            |  53 ++++++-
- scripts/queue/intake.py             |  18 ++-
+ scripts/queue/banking.py            |  53 +++++-
+ scripts/queue/intake.py             |  18 +-
  scripts/queue/land.py               |  14 +-
  scripts/queue/queue_schema.py       |   3 +-
  scripts/seats/listen.py             |   9 +-
- tests/test_queue_late_route_m133.py | 235 ++++++++++++++++++++++++++++
- 11 files changed, 354 insertions(+), 20 deletions(-)
+ tests/test_queue_late_route_m133.py | 257 ++++++++++++++++++++++++++++
+ 11 files changed, 377 insertions(+), 20 deletions(-)
  create mode 100644 tests/test_queue_late_route_m133.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 070b894aa..552902105 100644
+index 070b894aa..7d2e05816 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,19 @@
+@@ -1,5 +1,20 @@
  # Changelog
  
 +## S307c A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; main's M133) (2026-12-23)
@@ -40,7 +40,8 @@ index 070b894aa..552902105 100644
 +  the other seat's files before it reads a route, so a verdict that arrives in the same round counts as open.
 +- **`queue/ROUTES.json` is unchanged,** and so is how each of the 80 live routes reads. The routes of Q0016 and Q0099 are
 +  the only two the check would refuse; they are kept as they were, each by the blob of the verdict it came after.
-+- **Tests:** `tests/test_queue_late_route_m133.py`, eight. All fail on main's head. `queue/README.md` states the rule.
++- **Tests:** `tests/test_queue_late_route_m133.py`, nine. All fail on main's head. Each of 17 changes to the new code fails a
++  test. `queue/README.md` states the rule.
 +
  ## S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)
  
@@ -332,10 +333,10 @@ index dc73d8503..2dc6e6ec5 100644
      rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
 diff --git a/tests/test_queue_late_route_m133.py b/tests/test_queue_late_route_m133.py
 new file mode 100644
-index 000000000..b957d4457
+index 000000000..46540f3dc
 --- /dev/null
 +++ b/tests/test_queue_late_route_m133.py
-@@ -0,0 +1,235 @@
+@@ -0,0 +1,257 @@
 +"""2026-12-23 (main's M133; register row P-885): a route made after the other seat's verdict is open does not stand.
 +
 +On 2026-12-01 main routed V1's place on Q0016 and Q0099 to the substitute after V2's verdicts on both had been sighted. The
@@ -571,6 +572,28 @@ index 000000000..b957d4457
 +    LT._g(o, "commit", "-q", "-m", "a route")
 +    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path))
 +    assert status == 1 and any("its route in queue/ROUTES.json does not stand: " + LATE in r for r in report), report
++
++
++def test_the_listener_as_a_seat_runs_it_does_not_ask_the_substitute_of_a_late_route(tmp_path):
++    """through the listener's own command, the sighting log read from the queue's branch"""
++    M = _load("listener_routes_for_m133", "tests/test_seat_listener_routes_m104.py")
++    path = BK.paths("Q0005")
++    for name, sighted, asked in (("late", "verdict", False), ("in-time", "seal", True)):
++        origin, clone = M.T._setup(tmp_path / name)
++        (origin / "queue" / "BANKING_SEATS.json").write_text(json.dumps(M.SEATS), encoding="utf-8")
++        (origin / "queue" / "ROUTES.json").write_text(json.dumps(
++            {"note": "n", "routes": [M._route("Q0005", M.ME, "x/banking")]}), encoding="utf-8")
++        M.T._git(origin, "add", "-A")
++        M.T._git(origin, "commit", "-q", "-m", "seats and a route")
++        M.T._write_queue(origin, {"Q0005": M.T._card("Q0005", "AT_BANKING", M.OTHER, M.AT_BANKING)})
++        M.T._git(origin, "checkout", "-q", "queue")
++        (origin / "queue" / "SIGHTINGS.jsonl").write_text(json.dumps(dict(
++            _entry("2026-11-28T20:50:53Z", M.SEATS["V2"]["branch"], path[sighted]), what=sighted)) + "\n", encoding="utf-8")
++        M.T._git(origin, "add", "-A")
++        M.T._git(origin, "commit", "-q", "-m", "the log")
++        M.T._git(origin, "checkout", "-q", "main")
++        r = M.T._listen(clone)
++        assert ("Q0005 AT_BANKING, you are V1" in r.stdout) is asked, (name, r.stdout, r.stderr)
 -- 
 2.43.0
 

@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M133
-state: M133 sent (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M133_A_LATE_ROUTE_IS_REFUSED/), on main's 6b116ecff; tree verified; 61 of 62 gates green, harvest-debt red on main's head too
-on: the related tests and the changes to the new code
-needs: main to land M133; harvest rows for the web seat's A134 and A135
-next push: those results in the README
+state: M133 sent (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M133_A_LATE_ROUTE_IS_REFUSED/), on main's 6b116ecff; tree verified; 61 of 62 gates green, harvest-debt red on main's head too; related tests: nothing new red
+on: nothing; watching docs/seats/cld-advisor.md on main
+needs: main to land M133; main's word on the reds on its own head, listed in M133's README
+next push: M133's handoff removed when main lands it, or what main asks next
 
 # cld-advisor — status
 
