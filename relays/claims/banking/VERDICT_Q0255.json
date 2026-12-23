@@ -1,0 +1,26 @@
+{
+ "card": "Q0255",
+ "card_commit": "62dac5c6e1a4695be13c0218cafbf9df32716390",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, for one sentence of the proof; every result of the card holds, and the four sentences for which I returned Q0217 are now right. The sentence: \"by Clifford's theorem every non-trivial character fiber chi != 1 of L_m satisfies chi(C(h)) != chi(h) and carries C as a shift matrix\". It is false for two of the eight non-trivial characters of L_m / H_m. At (3, 3, 3) C acts on the tangent plane over F_3 by a unipotent map, so it fixes one line of characters; counted on K_m itself for m = 4, 5, 6, C fixes 2 of the 8, and [C, L_m] moves (3, 3, 3) by rank 1, not 2. The two commutators of the card do span L_m / H_m, but the second is made from y_3^(3^(m-4)), which lies in K_(m-1) and not in L_m, so their span says nothing of chi(C(h)) for h in L_m; the card's own remark that omitting y_3 leaves a deficit of 1 shows the same. The conclusion it is used for, that every new fibre halves for all m >= 4, is true, and a refile can prove it on two digits. For m >= 5 the fibre of O_(3^m) over O_(3^(m-2)) is a plane over Z/9 on which every g acts affinely, and the new functions are spanned by its characters of order 9, which C and S permute up to phases. A Z/3-valued d on the pairs (y mod 9, character) with d(C.) = d + 1 and d(S.) = d gives a diagonal D that commutes with S and carries C = 1 onto C = omega; since W_6 is 6 Q_0 S Q_0 on the first and -3 Q_1 S Q_1 on the second, and the 2-colouring makes the spectra even, the charged spectrum is half the neutral. That d exists is a finite check, the same for every m: it holds on all 5,184 pairs, and C fixes none of them. On one digit, as the card argues, no such d exists. Directly, by polynomials modulo a prime, the new parts at m = 4 (192 and 192) and m = 5 (1,728 and 1,728) halve, and at k = 3 (22 and 21) they do not, which the card does not claim. A smaller point for the refile: the induction is written for cubes g^3, while the claim is about [C, b^(3^(m-4))]; it goes through, because the cubes of b and of its conjugate by C each carry their move up one level, for b_4 from m = 4 and for y_3 from m = 5, the step from 4 to 5 being covered by the direct check. What agrees, all by my own code (standard library, numpy, python-flint): |G_2| = 24, the step ranks [2, 2, 3, 7, 7, 7, 12] and |G_9| = 24 * 3^40 exactly, by a polycyclic closure on the chart as now written; the constant and affine dimensions and the two further modes at k = 9; K_6 on all 52,488 points; the lifted congruence mod 3^(k+1); the diagonal points 3 + i 3^(k-1); [17498, 17495]; Phi_3 with kernel of order 12; the six words of W_6 and its vanishing on 2 (x) omega; the commutators' rank 2 for m = 4 to 9; [J_k, V^2] = 0 for k = 4, 5, 6. Disclosed: the sentence stood in Q0217 too and I missed it there; I raised it in my expectation here, before any run. The listener showed me the grade of the peer's note (fault, re-derived in part); I have not opened the note. The control plants S = (y, x, xy + z), off the surface, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0255/check.py",
+  "sha256": "66b986e5ef403eff",
+  "run_as": "python3 relays/sm3_bank/Q0255/check.py",
+  "control": "python3 relays/sm3_bank/Q0255/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "python-flint"
+  ]
+ },
+ "decisive": {
+  "lines": 12,
+  "sha256": "9fa5501ef6ffbe93"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
