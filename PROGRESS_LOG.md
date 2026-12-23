@@ -22329,3 +22329,19 @@ check those flows by two routes.
 **Why it matters.** The work runs in parallel instead of in line.
 
 0 of 19.
+
+## 2026-12-23 — The first comparison with measured numbers is made, and fails as foreseen (S307u)
+
+**What happened.** The rule sealed this evening was applied by a checker who had not written it, after writing down what it already knew. From the current Review of particle data, the combination of electron, muon, down and strange masses comes out near one tenth; the old frame's relations predicted numbers between about two thirds and eight or more. All miss by a wide margin, as the record expected.
+
+**Why it matters.** One old route is closed cleanly, by a procedure that could not be bent after the numbers were seen, and the numbers kept back for later tests are still untouched.
+
+0 of 19.
+
+## 2026-12-23 — The law that finds the steady waves is proved (S307u)
+
+**What happened.** The rule that had said, before any computation, where the steady waves would be at each level is now a theorem: the waves are counted by a reflection of the knot's space, read at its one cusp, through a classical index theorem. It was written out by one checker, attacked by another, who found five gaps, and closed; the step that carries its sign was checked independently to forty digits.
+
+**Why it matters.** The record now knows why the waves are where they are, not only that they are there.
+
+0 of 19.

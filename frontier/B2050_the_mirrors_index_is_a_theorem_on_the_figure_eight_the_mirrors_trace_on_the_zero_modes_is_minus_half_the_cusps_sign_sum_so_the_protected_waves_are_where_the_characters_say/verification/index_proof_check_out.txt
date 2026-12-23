@@ -1,0 +1,5 @@
+1. T T = a; T a T^-1 = a; T b T^-1 = b a b^-1; the longitude's matrix is [[-1, 2*sqrt(3)*I], [0, -1]] and T inverts it
+2. U(T g T^-1, T P) sigma_y = sigma_y U(g, P), for every g in SL(2, C)
+3. A = -k_x sigma_y + k_y sigma_x: hermitian, A A = |k|^2, sigma_t reverses it, and sigma_y carries A(k) to A(conj k)
+7. the alternating sum is 1 at s = 0 for every alpha in (0, 1)
+6. on m = +1 the line's eigenvalue of A is  - sign (-1)^n (k): checked on 200 made-up cusps

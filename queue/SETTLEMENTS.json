@@ -304,6 +304,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds, by main's own derivation. The card's series y_1(z) = z^(1/2) (1 + (c_acc/32) z^2 + ...) does not solve its equation y'' + (1/4)(wp + c_acc) y = 0: with wp = 1/z^2 + O(z^2), the order z^(1/2) gives (15/4) a + (1/4) a + c_acc/4 = 0, so the coefficient is a = -c_acc/16, and the printed one leaves the residual (3/8) c_acc z^(1/2). With the right basis every number of the card comes out, as both seats found. A wrong formula in the construction of an object the whole card uses is returned with what would make it hold (K11; as Q0128 and Q0187): refile with -c_acc/16."
+  },
+  {
+   "card": "Q0256",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds (K9), as on Q0257. The mathematics stands in both seats' own code, and the ground of Q0176's return is mended. The effect conditions A01 (the modulus on the strip, a fitted input), A03 (the line class's offset, a chosen one) and P-374 (a recount of typed data), and the card, with no frame and no identification, has no sentence connecting its golden kernels, its orbit census or its mod-243 ceiling with any of them. Refile with an effect that names only what the card bears on, or none; nothing else needs to change."
   }
  ]
 }

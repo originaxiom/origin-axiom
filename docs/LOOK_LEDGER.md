@@ -37,6 +37,7 @@ sector is listed with its target.
 | B1743 | post hoc | the nine with a free Higgs (the target) | NEGATIVE for its question |
 | B1744 | post hoc | the nine with the Higgs's own twist | NEGATIVE |
 | B1746 | post hoc | the nine with Γ₄'s forms | NEGATIVE |
+| B2049 | sealed (S307q, before the look; the look by sm3) | B1949's lepton-down relations at orders 10 and 15 (order 5 a control) through X = (m_e/m_d)/(m_mu/m_s), no held-out target read | NEGATIVE (both fail) |
 | S212–S214 | post hoc | the nine: two doublets, the form route, the energy extremum | P-357 (audit room) |
 | B1748 | sealed | the heavy four, null Higgs | NEGATIVE (1.54%) |
 | B1749 | sealed | the six at fresh apexes | PROVED (0.02%; the frame's strip) |

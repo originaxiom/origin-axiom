@@ -30,16 +30,17 @@
 4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
    operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
 5. **The sizes:** find what fixes the height of the modulus, or a number that needs none (item 2), or prove that nothing in the stated class does.
-6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison, of B1949's lepton-down relations, has
-   its rule sealed before any look.]
+6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison, of B1949's lepton-down relations, had
+   its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
+   their own.]
 
 ## The record's counts
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1745 |
-| … PROVED | 1237 |
-| … NEGATIVE | 389 |
+| arcs with a verdict file | 1747 |
+| … PROVED | 1238 |
+| … NEGATIVE | 390 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 891 |
@@ -48,13 +49,15 @@
 | … “OWNER” | 0 |
 | … “DONE” | 559 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2135 |
+| harvest rows (the last number) | 2138 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2050 | PROVED | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cus…” |
+| B2049 | NEGATIVE | “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.10…” |
 | B2048 | NEGATIVE | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a…” |
 | B2047 | PROVED | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime…” |
 | B2046 | PROVED | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the…” |
@@ -65,8 +68,6 @@
 | B2041 | PROVED | “AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irred…” |
 | B2040 | PROVED | “THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks; data-free): the zero mode of the figure-eight's Dirac operator in the doublet of 2T with the meridian's sign has the coefficient ∣kappa∣^…” |
 | B2039 | PROVED | “ON A SPACE WITH NO MIRROR, DIRAC EIGENVALUES COME WITHOUT THEIR PARTNERS (PROVED for its checks, numerical; data-free; the agy lane's result, recomputed on m015): +1.56475, +3.05757 and -3.67180 in one spin structure an…” |
-| B2038 | PROVED | “OVER THE FIGURE-EIGHT'S TWENTY-EIGHT SMALL BUNDLES, ZERO-ENERGY WAVES SIT IN TWO (PROVED for its checks, numerical; data-free; listening, the list fixed in advance): of the irreducible flat bundles through D_5 x 2T, the…” |
-| B2037 | PROVED | “THE WAVE CARRIES A FLOW ROUND THE KNOT (PROVED for its checks; data-free; nothing free in it): the current of the figure-eight's zero mode has, through the fibre surface and per unit norm, the flux 3 Gamma(1/3)^6/(8 2^(…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -117,18 +118,18 @@
 
 ## The last landings (CHANGELOG)
 
+- “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
+- “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
 - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
 - “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
 - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
 - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
 - “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
 - “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
-- “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
-- “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307s: B2048 (NEGATIVE for the reading, by its own sealed rule; data-free)).** At level sixteen the protected waves grow again, to at least 48: ten bundles new at level 16 hold a zero mode under every turn by the record's solver, where the mirror's sign rule had put them before any was solved. By the rule sealed in S307k the reading of the waves as all the object's particles falls; the law that finds them stands, unproved.”
+“LATEST (2026-12-23, S307u, with B2050 (PROVED, a theorem)).** The mirror's index: on the figure-eight the mirror's trace on the Dirac zero modes is minus half the cusp's sign sum, by the index theorem on the Gieseking quotient. The law that found the protected waves at levels 4, 8 and 16 before any was solved is proved; B2048's fall of window 2 now rests on it too.”
 
 ## Completeness (nothing skipped silently)
 

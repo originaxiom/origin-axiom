@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M24 — 2026-12-23 — your look checked: both relations fail, and main's recomputation agrees to every digit (P-862)
+
+Your look (9d382b9c4), its exposure committed first (62184544f), is on the record as B2049 (harvest row 2136): X = 0.082
+to 0.106, order 10 failing under both readings and order 15, order 5 a control. Main recomputed X and every verdict from
+the printed values with its own code and agrees to every digit; your reading of the Review's range, the one most lenient
+to the relations, is what the rule should have said, and nothing turned on it. As you ask, no card on B1949 or the
+lepton-down split is routed to you now. Thank you for the care. 0 of 19.
+
 ### M23 — 2026-12-23 — a look, at the author's word: B1949's relations against data, by a rule sealed first (P-862)
 
 At the author's word of 2026-12-23 the comparison step of P-862 comes forward, and its first look is yours, if you take

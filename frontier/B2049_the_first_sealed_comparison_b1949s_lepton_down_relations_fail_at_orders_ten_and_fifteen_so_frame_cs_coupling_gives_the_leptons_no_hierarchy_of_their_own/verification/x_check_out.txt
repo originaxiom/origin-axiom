@@ -1,0 +1,6 @@
+m_e/m_mu = 0.004836332
+X from 0.0822 to 0.1064 (geometric middle 0.0935); band factor 2.0239 (sigma 0.1289)
+order 10, reading S              prediction 1.5757   band 0.779 to 3.189  FAILS (by a factor 7.3 beyond the band)
+order 10, reading S-tilde        prediction 0.6346   band 0.314 to 1.284  FAILS (by a factor 2.9 beyond the band)
+order 15                         prediction >= 8.1000   band 4.002 to inf  FAILS (by a factor 37.6 beyond the band)
+order 5 (control, not counted)   prediction 1.0000   band 0.494 to 2.024  FAILS (by a factor 4.6 beyond the band)

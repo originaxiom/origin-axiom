@@ -28,8 +28,9 @@ no step of `docs/THE_ROADMAP_2026-12-01.md`, which only the author changes; it s
 4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
    operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
 5. **The sizes:** find what fixes the height of the modulus, or a number that needs none (item 2), or prove that nothing in the stated class does.
-6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison, of B1949's lepton-down relations, has
-   its rule sealed before any look.]
+6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison, of B1949's lepton-down relations, had
+   its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
+   their own.]
 <!-- PATH:END -->
 
 ## The questions

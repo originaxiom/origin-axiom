@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1745 of 1745 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1747 of 1747 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1237)
+## PROVED (1238)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1249,8 +1249,9 @@
 | `B2045` | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two routes) leave zero at once, while every single wave (the family doublets, the second wave's kind, the theta of x^2) has flow 0 and stays at eigenvalue 0 for every turn up to 0.04 and beyond, then leaves at a wall; the walls, where a part's cusp frequency reaches zero, are predicted from the cusp phases and found (ten of ten), and the six singles are two continuous zero modes each meeting the level's bundles in the three doublets of 2T; so, by the rule sealed before the run, the reading of the waves as the object's particles stands at level 4 (one protected wave at level 2, six at level 4) and now needs level 8. 0 of 19.” |  | 0 |
 | `B2046` | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the count is at least 23 (24 by the builder's census, in 8 families); by the rule sealed first, the reading of the waves as particles now stands only if level 16 adds none” |  | 0 |
 | `B2047` | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime tested and Waldspurger's identity with 24a's central L-values (L(E/K, 1) = 0.5247171448501, a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's pair of its twists by sqrt-3; main's answer sealed before agy-002's blind card, which found the same” |  | 0 |
+| `B2050` | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cusp's signs, by the index theorem on the Gieseking quotient; so the protected waves are where the characters say, at least 24 at level 8 and 48 at level 16 with no solver” |  | 0 |
 
-## NEGATIVE (389)
+## NEGATIVE (390)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1643,6 +1644,7 @@
 | `B1962` | “FRAME D1'S CUSP MIXING IS DERANGED FOR EVERY HIGGS READING AND BOTH SIGNS OF c, AND ITS LEPTONS COPY THE DOWN SECTOR TRANSPOSED (NEGATIVE as sealed, final: its second computation is the web seat's W-B3; P-861; data-free): run on frame C's own code at identity E's shifted charges, with a frame-C control that reproduces B1946 exactly, no reading pair is aligned at height 30 under c = +2 or c = -2 (smallest diagonal |V| 3e-5 or less; at height 6 three pairs deranged and one partial), so frame D1 loses the alignment frame C had with (S, S), whichever reading rule is used; the leptons' coupling matches the transposed down coupling to 1e-37 with equal spectra; the Higgs's own twist does not repair the mixing; identity E at the norms holds exactly under the twist's flat unitary metric (W-B3, checked by hand on main). 0 of 19. [Review 86, 2026-11-24: the 'identity E assumed' section is stale (closed by P-861 outside this arc); 'deranged for every reading' means at some of the 24 points; two numbers corrected]” |  | 0 |
 | `B1981` | “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set” |  | 0 |
 | `B2048` | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a zero mode at eigenvalue 0 under every turn by the record's solver, where the mirror's sign rule had put them before any was solved; the count goes 1, 6, 24, 48 and does not stop” |  | 0 |
+| `B2049` | “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons have no hierarchy of their own at levels 5 to 30” |  | 0 |
 
 ## OPEN (106)
 

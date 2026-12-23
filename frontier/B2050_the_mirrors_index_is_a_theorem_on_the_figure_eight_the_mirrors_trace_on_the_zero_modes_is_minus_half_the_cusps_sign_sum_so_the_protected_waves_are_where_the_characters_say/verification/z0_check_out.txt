@@ -1,0 +1,6 @@
+alpha 0.1: z(0) = 1.0   |Hurwitz - direct| at s = 2: 0.0
+alpha 0.3: z(0) = 1.0   |Hurwitz - direct| at s = 2: 1.84e-40
+alpha 0.5: z(0) = 1.0   |Hurwitz - direct| at s = 2: 9.18e-41
+alpha 0.77: z(0) = 1.0   |Hurwitz - direct| at s = 2: 0.0
+alpha 0.95: z(0) = 1.0   |Hurwitz - direct| at s = 2: 5.88e-39
+largest |z(0) - 1| = 0; largest disagreement at s = 2 = 5.88e-39

@@ -19564,6 +19564,20 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2049": {
+   "slug": "the first sealed comparison b1949s lepton down relations fail at orders ten and fifteen so frame cs coupling gives the leptons no hierarchy of their own",
+   "motifs": [
+    "measurement",
+    "coupling",
+    "z3_generation",
+    "firewall"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "dynamics"
+  },
   "B204": {
    "slug": "metallic wrt period",
    "motifs": [
@@ -19588,6 +19602,19 @@
    "obstacle_conf": 2,
    "status": "open",
    "domain": "arithmetic"
+  },
+  "B2050": {
+   "slug": "the mirrors index is a theorem on the figure eight the mirrors trace on the zero modes is minus half the cusps sign sum so the protected waves are where the characters say",
+   "motifs": [
+    "figure_eight",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "topology"
   },
   "B205": {
    "slug": "metallic quantum trace map",

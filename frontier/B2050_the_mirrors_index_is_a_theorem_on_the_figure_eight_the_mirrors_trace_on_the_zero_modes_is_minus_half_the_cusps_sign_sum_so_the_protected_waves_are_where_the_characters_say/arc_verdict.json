@@ -1,0 +1,29 @@
+{
+ "id": "B2050",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B2045",
+  "B2046",
+  "B2048"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the builder's proof (M141's THE_MIRRORS_INDEX.md, version 2 in M145, harvest rows 2126 and 2138): the theorem and its seven steps, with its machine checks",
+  "agy-002's hostile reading (M107, harvest row 2133), with its own code and representations: the formula true at levels 4 and 8, the five gaps named that version 2 closes"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the Dirac operator on the figure-eight complement in a flat unitary bundle the mirror keeps, with a lift, and the Gieseking quotient by the mirror",
+  "object": "the trace of the mirror's operator on the square-integrable zero modes, against the sum of the cusp's signs",
+  "reach": "single",
+  "hypotheses": "a lift X with X X = R(a); no eigenvalue 1 of R(a) where the longitude acts as -1 (no wall); the index theorem of Atiyah, Patodi and Singer (I, Theorem 3.10) for an operator between two bundles, cited from memory"
+ },
+ "claim_one_line": "THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cusp's signs, by the index theorem on the Gieseking quotient; so the protected waves are where the characters say, at least 24 at level 8 and 48 at level 16 with no solver",
+ "weave_or_thread": "thread (m004)"
+}
