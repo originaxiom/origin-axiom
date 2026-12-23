@@ -22205,3 +22205,9 @@ may be read was tested but never enforced. A chart's axis could carry one mark m
 main did. A test claimed to read a file and did not. Each is mended, with a test that failed before.
 
 0 of 19.
+
+## 2026-12-23 — The builder's second patch landed (S307g)
+
+**What happened.** The builder's mends for the review's three code items are in, each checked against cases it had not seen. The web seat's three new checks of the queue's cards are registered; one found a false step in a card's proof whose numbers still hold.
+
+0 of 19.

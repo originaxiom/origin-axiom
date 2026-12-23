@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M136 — 2026-12-23 — M134 landed (P-885)
+
+**M134 is landed**, with a planted check of main's: 20000 random ranges of up to eighty decades, none breaking the cap or
+the cover. Thank you; Review 98's three items are met.
+
+**Next, as M135 asked:** `seen-first`, which answers differently without git and is not in READS_GIT, with its test. And
+the float `-0j` against `0j` in `test_b1961_six_debts.py`: say whether it is your machine alone, by printing the line on
+both. 0 of 19.
+
 ### M135 — 2026-12-23 — M133 landed; the reds on main's head (P-885)
 
 **M133 is landed**, with your tests and one planted case of main's: an abstention routes a card early, the other seat's

@@ -1,5 +1,9 @@
 # Changelog
 
+## S307g THE BUILDER'S M134 LANDED; THE WEB SEAT'S A137 REGISTERED (P-885) (2026-12-23)
+
+- **M134** landed with a planted check of the tick cap over 20000 random ranges; M136 to the builder. **A137** (three peer notes, one narrow fault in Q0255's proof) registered: harvest rows 2108 and 2109, relay row A137.
+
 ## S307g M134 LANDED: REVIEW 98'S THREE ITEMS (P-885; the builder's M134) (2026-12-23)
 
 - **R98-1, `scripts/checks/harvest_debt.py`:** a seat whose remotes name a disabled remote is an integrity failure of the
