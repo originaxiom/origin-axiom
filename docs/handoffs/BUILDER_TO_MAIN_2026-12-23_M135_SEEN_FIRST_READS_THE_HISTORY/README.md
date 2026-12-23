@@ -26,6 +26,9 @@ the reason, a shallow clone that hides an unread line, and holds on both. Unlist
 that read the tracked files only, fails the first. `tests/test_gates_are_a_function_of_the_commit.py`, one red on your
 head, is green, 17 of 17.
 
-**Related tests** on this patch and M134 together: running; the results follow.
+**Related tests** on this patch and M134 together (`5f20ad0f1`), 99 files (gates, seen first, heard, harvest, figures,
+plates, reviews, debts, views): 671 passed, 6 skipped, 1 failed. The one is `tests/test_b1961_six_debts.py`,
+`test_fast_scripts_live`, which compares printed floats character for character; this machine signs some zeros otherwise
+(`-0j`, `0j`), and it is red here on your `932348538` too.
 
 0 of 19.
