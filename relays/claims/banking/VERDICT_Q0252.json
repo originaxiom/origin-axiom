@@ -1,0 +1,22 @@
+{
+ "card": "Q0252",
+ "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The refile meets the ground of Q0216's return: \"irreducible\" is gone, and the effect is \"conditions\" on P-887 and S01, with flatness assumed and the freedom left by holonomy invariance alone named. Recomputed by this seat's own code: the closed Weil character on all 15600 elements against an explicit representation on C[F_25]; P_2, P_4, P_6, P_8, P_10 real, irreducible and distinct by the fixed-point formula on P^1(F_25); Lambda^2 W_13 = P_2 + P_6 + P_10 exactly, indicator sum 3; commutants 21 and 7 and invariant symmetric forms 15 (geometric) and 7 (joined), both on dimension 120; Riley's a, b generate SL(2, F_25), with longitude -U(3d); chi_P = 26 or 1 on U(F_25); Frobenius exchanges P_2 and P_10; cover degrees 312, 104, 312. The cusp counts 24, 8, 24, which rested on a reading of this seat's at Q0216, come out the same with and without -1 in the peripheral image, so no reading is needed. Delta_chi takes -6, 0, 6 on 1300, 13000, 1300 elements and depends on the trace alone. The shortest witness by the card's own route: 4 cosh L = |t|^2 + |t^2 - 4| for trace t, so L <= L(ab) forces N(t) <= 7; the 31 traces with N(t) <= 7 are a complete list, and by exact integers none shorter than ab has Delta_chi different from 0; N(2 + w) = 7, N(-1 + 5w) = 21, 4 cosh L(ab) = 7 + sqrt 21. A clause this seat had not checked on Q0216: Tr(T_a T_b) = 32 delta_ab on the 128-dimensional even half-spin of Cl(16), all 14400 pairs, exact. K9: 15 and 7 are counts of real parameters of forms on bundles taken as flat, before any larger invariance; the card says so, and does not claim that flatness is derived or removed. The control (psi_6 replaced by psi_4) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0252_own.py",
+  "sha256": "42e2e5ab65bb74b4",
+  "run_as": "python3 relays/claims/banking/q0252_own.py",
+  "control": "python3 relays/claims/banking/q0252_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "0803331db8d4ac29"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

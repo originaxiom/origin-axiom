@@ -1,0 +1,22 @@
+{
+ "card": "Q0254",
+ "card_commit": "1bab4c87fa22afe1e8d2fb0c8642c2f71056c374",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: the arithmetic reproduces, but the effect claims more than the card proves, and its two named premises say so (K9). What holds, in this seat's own code: SL_2(F_5) is perfect; Weil_5(r) has 120 elements of determinant 1 for r = 1, 2; the hypercharges, Tr = Tr^3 = 0 and 0 of 1000 linear trilinears; C_up and C_down are invariant, with ranks [3, 3, 2], also when the third slot is left whole, so no reading of this seat's is needed; the levels 30, 60, 90, 120 and the order 17280. What does not hold as filed: (1) \"resolves B1953/B1955's up-sector obstruction\" and \"no arc proves\" it. Both arcs already state the top-wedge up coupling, two fields of degree 2 and the Higgs of degree 1, invariant because the determinant is 1. Both then carry a correction of 2026-11-17: this is generic, conditional on the Fock-space reading, which is not derived, and not a gain; the up sector's specification stays open. This seat's run confirms it: C_up and C_down are invariant under random matrices of SU(5), so they are invariant for every determinant 1 representation of dimension 5 and test neither Weil_5 nor the object. The card does not name the Fock-space reading as a hypothesis. (2) \"force minimal level N = 30\" (K7): the three conditions are 2 | N, 3 | N and 5 | N, so 30 is their least common multiple; dropping each in turn gives 15, 10, 6. The level is what the conditions put in, and B1976 says that nothing derives that the object picks level 30. (3) The effect names A02 (the line's slope), A03 (its offset), S01 (the flat bundle on the fibre), S02 (the orientation) and P-589 (a class of corrections that did not reach the synthesis surfaces). The card says nothing about any of them. What would make it hold: file it as \"supports\" on B1955's level-5 closure, with the Fock-space reading as a hypothesis; say that the invariance is that of SU(5); state level 30 as the least level meeting three chosen conditions; drop A02, A03, S01, S02 and P-589 and the word \"resolves\"; correct the answer to \"already on main?\". Disclosed (K1): this seat accepted the same text as Q0099 without testing the effect line, and that was a miss; it had also read the verdicts sm2 and sm3 opened on Q0099, both ACCEPT, before this one. The control (P replaced by rho(T)) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0254_own.py",
+  "sha256": "aec11896fb65dcdb",
+  "run_as": "python3 relays/claims/banking/q0254_own.py",
+  "control": "python3 relays/claims/banking/q0254_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "ec803336f0cda3ae"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

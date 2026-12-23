@@ -1,0 +1,22 @@
+{
+ "card": "Q0250",
+ "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: one displayed identity is false as written; every number reproduces. The card says \"By SL(2, Z)-covariance D((a, b) M | M^-1 . tau) = D(a, b | tau)\". With its own z = b - a tau this holds for M = S = [[0, -1], [1, 0]] but fails for M = T = [[1, 1], [0, 1]], for TS and for TST (this seat's run, 40 digits, tau = 0.2 + 1.3i). For T: (a, a + b) at tau - 1 gives z = 2a + b - a tau, not b - a tau. What would make it hold: replace M^-1 by its conjugate by diag(1, -1), that is, for M = [[p, q], [r, s]] use tau' = (s tau + q)/(r tau + p); in that form it holds for all four. The conclusion drawn from it, that the 2-torsion values, the Hessian's inertia and the maximum do not depend on the peripheral basis, is true. The same line stood on Q0223, and this seat did not test it there. The ground of Q0223's return is mended: |Re tau_M| >= 0.4499 on ten of the 13, and it is 0.413978, 0.394545 and 0.350753 on m141, m170 and m185; the locked cusps above the bound are exactly m015, m035 and m038. The rest recomputed by this seat's own code from main's frozen census: Jacobi's product on 66 cusps; 53 negative definite and 13 indefinite, the card's list; maxima sqrt(3) on m003 and 201466533e-8 on s772; on the 14 manifolds J d_0 = 0, Ad nullity 4, dim H^1(Ad) = 1, 36 spin lifts, none with a harmonic mode. Globality: given Lin and Wang's bound of 5 critical points (read, not checked), this seat finds all three 2-torsion points nondegenerate on all 66 cusps, one maximum and two saddles on each locked cusp and three saddles on each other; by the index sum an extra pair is then not a pair of maxima on the 53, and is one on the 13, so the card's conclusion holds. The card would do well to state this count, since the bound alone does not say which points are the maxima. The effect line now claims no more than the numbers carry. The control (all 66 asserted locked) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0250_own.py",
+  "sha256": "deec3aca5ed34c58",
+  "run_as": "python3 relays/claims/banking/q0250_own.py",
+  "control": "python3 relays/claims/banking/q0250_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "44bc28f02d1fc4c4"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

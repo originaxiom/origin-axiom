@@ -1,0 +1,22 @@
+{
+ "card": "Q0249",
+ "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The refile meets the ground of Q0214's return: S01, C04 and P-847 are gone, the effect is \"conditions\" on I-37 and A04, and the threshold is stated. Recomputed by this seat's own code: p(ia, c, b) = M_T p and p(c, b, a) = M_S p exactly modulo b^2 = a^2 + c^2, with the card's phases at six points below 1e-30; M_T^2 = diag(-1, 1, 1) and the three T-eigenvalues; p.p = 9 a^2 b^2 c^2; the closed r(tau), equal to 1 at x = 1/2 and exp(pi i/3); t = 256 (1 - x)/x^2 with its invariance and three sheets; the orders +1/8 and -1/8 of component 0, t ~ q^-1 at infinity and t(-1/tau) ~ 4096 exp(pi i tau) at cusp 0, the simple zero at (1 + i)/2 and the valence 3/8; the determinant. New clauses: counting the admissible powers of t at all 2521 deltas n/840 in [0, 3] gives 1 + floor(delta + 1/4) + floor(2 delta) each time, 1 for every delta below 1/2 and first 2 at delta = 1/2, which is the exponent bound -5/8; between grid points the count is constant, since both floors change only at multiples of 1/4. The element [[1, -1], [2, -1]] of Gamma_0(2) fixes (1 + i)/2 and squares to -I, so an invariant quotient has even order there and f_0/c_0 has no pole: the step is right as the card gives it. The evaluation at a generic tau is the determinant times three components that are not zero, so it is onto C^3. That f_0/c_0 is a Laurent polynomial in t is read, not computed: it is holomorphic on the quotient of H and meromorphic at the two cusps of a genus 0 curve on which t has its pole and zero exactly at the cusps. K9: B1974's FINDINGS name exactly two open items, the exact H3 and the space under a looser P3, and the card closes both; its uniqueness stays conditional on P1 and P2, as B1974 states, and the card claims no more. The control (M_S with its last entry +1) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0249_own.py",
+  "sha256": "23cf19eef580f934",
+  "run_as": "python3 relays/claims/banking/q0249_own.py",
+  "control": "python3 relays/claims/banking/q0249_own.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "df398c0a4eb5b277"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
