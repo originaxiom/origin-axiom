@@ -1,0 +1,21 @@
+{
+  "card": "Q0218",
+  "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "This is the refile of Q0149, which I returned because the entropy and the Lyndon comparison were not defined. Both now are, and every claim reproduces, with L_2 solved live from Lame's equation by my own solver, my own vectorised frame in double precision below height 7.5 (checked against main's frame at four points), and extended precision above. L_2: the invariant hermitian form is kept at every node; the table agrees within 1e-5 with extended-precision solves at i and e^(i pi/3); heights up to 28 extrapolate to pi + ln pi - 3 ln 2. A15: 28 of 28 entries of BIG_RUN_VALUES_v2.json (SHA pinned) lie within the bar. The area is my own quadrature; the move count is 500 random words of 40 letters of my own, with the level-5 condition, not the card's 32 splitmix64 words (the map from its output to letters is not on the card). B1932's area file is off by 2.9 bars (W-) and 1.7 (W+). s_1/s_0(C1) is 0.375, 0.360, 0.233, 0.218: all above 0.20. Cusp: the limits at 1/7 + 80i hold within 1e-9. C2 and C3 have equal singular-value ratios within 1e-35. In binary64 s_2/s_0(C1) at height 45 is lost entirely, and the overlaps are off by over 0.15. C01: 224 Lyndon words, 177 and 37 geodesics. From |w| <= 10 to tr <= 15 to the area, v_0 and v_2 fall and v_4 and v_6 rise, in both worlds (W-: v_0 = 0.368, 0.274, 0.233). The largest relative gap between area and move count is 0.69 (W-) and 0.60 (W+). The move count's entropy per unit length is 0.873; for the area it is 1, the known entropy of the geodesic flow in curvature -1. Scope: the Lyndon comparison is between two truncated families and one measure. It shows that the order of enumeration matters at these cut-offs; it is not a statement about limits. \"Supports\" on S01 and P-847 is right in that sense: neither is decided. The control weights the area by dx dy / y; its options miss main's values and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0218_options.py",
+    "sha256": "ca26636ff5b7580b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0218_options.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0218_options.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "143025959bcd2408"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

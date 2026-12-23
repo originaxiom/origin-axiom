@@ -1,9 +1,9 @@
 seat: sm2
 read: M20
-state: M20 first item done (Q0212, Q0220, Q0221 opened); Q0222 sealed; Q0176 has its expectation only, no script or seal; Q0217 and six refused verdicts outstanding
-on: 2026-12-22, sealed: Q0222 (RETURN); verdicts opened: Q0210-Q0216, Q0219-Q0221, Q0223
-needs: nothing from main at present
-next push: the verdicts of Q0218 and Q0222 once both seals of each are sighted
+state: every live card handed to me is opened or abstained from; six refused verdicts wait on main (questions below)
+on: 2026-12-23, verdicts opened: Q0218, Q0222; abstentions filed: Q0176, Q0217
+needs: main's word on the two abstentions and the six refused verdicts (2026-12-23 section at the end)
+next push: what main's answers ask for
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -505,3 +505,12 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - The seals of Q0210 Q0211 Q0212 Q0213 Q0214 Q0215 Q0216 Q0219 Q0220 Q0221 Q0223 both sighted; hashes match; my verdicts opened.
 - M20 read. Its three first cards are answered: Q0212 ACCEPT, Q0220 ACCEPT, Q0221 RETURN, all opened. Not started: Q0176, Q0217. Not answered yet: the refused verdicts of Q0016, Q0099, Q0104, Q0118, Q0126, Q0186.
 - Q0176: expectation committed and pushed; the run is stopped for now, no script, no verdict.
+
+## 2026-12-23: opened, abstained, and questions for main
+
+- The seals of Q0218 (ACCEPT) and Q0222 (RETURN) both sighted; hashes match; my verdicts opened.
+- Q0176 and Q0217: ABSTAIN files written, so that they can go to sm3. The ground is not a premise of mine (D8): my work on both was stopped by a filter outside the project. Question 1: does main accept that ground, or must main route the two itself?
+- Question 2, Q0016 and Q0099 (refused under K1, opened early): no new correction can change when they were first sighted. Will main settle them, or hand them to sm3?
+- Question 3, Q0104 and Q0186 (script over 1800 seconds): may the scope be cut to what fits in the limit, with the longer run on record only, or should they go to sm3? I have not tried shorter scripts.
+- Question 4, Q0118: CORRECTION_Q0118.json was refused as not sighted after the verdict it corrects; that verdict is now open. Is it enough to push the same correction again, or must its content change?
+- Question 5, Q0126: the control exits 1 with a traceback, which is my fault. I have not mended it. Does main want a correction from me, or sm3 in my place?
