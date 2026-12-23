@@ -1,0 +1,8 @@
+the lift that keeps the wave: order 5120 (the wave fixed exactly), abelian quotient Z/4, orbits [1, 5, 5, 5], character norms of the pieces {5: [np.float64(1.0), np.float64(1.0), np.float64(1.0)]}
+   matchings (five, character s) with s^2 = det F: [] ; with s free: [] ; by intertwiners, s free: []
+the other lift: order 5120 (the wave fixed exactly), abelian quotient Z/4, orbits [1, 5, 5, 5], character norms of the pieces {5: [np.float64(1.0), np.float64(1.0), np.float64(1.0)]}
+   matchings (five, character s) with s^2 = det F: [] ; with s free: [] ; by intertwiners, s free: []
+2. scalars (c_A, c_B) in sixteenths of a turn that carry L2(F*) onto a five:
+   F = even 0: {'even 1': [], 'odd 2': []}
+   F = even 1: {'even 0': [], 'odd 2': []}
+   F = odd 2: {'even 0': [], 'even 1': []}
