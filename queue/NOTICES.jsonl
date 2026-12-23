@@ -2419,3 +2419,7 @@
 {"at": "2026-12-23T16:25:54Z", "branch": null, "card": "Q0257", "text": "Q0257 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-23T16:25:54Z", "branch": null, "card": "Q0257", "text": "Q0257: by the author's rule the round returns it from 2026-12-23T22:25:54Z, 6 hours after its split, unless main settles it first"}
 {"at": "2026-12-23T16:58:16Z", "branch": null, "card": "Q0244", "text": "Q0244 at banking: V2: no verdict opened yet"}
+{"at": "2026-12-23T17:22:06Z", "branch": null, "card": "Q0255", "text": "Q0255 at banking: V2 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-23T17:22:06Z", "branch": null, "card": "Q0255", "text": "Q0255 at banking: both seals first sighted by 2026-12-23T17:22:06Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-23T17:22:06Z", "branch": null, "card": "Q0256", "text": "Q0256 at banking: V2 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-23T17:22:06Z", "branch": null, "card": "Q0256", "text": "Q0256 at banking: both seals first sighted by 2026-12-23T17:22:06Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
