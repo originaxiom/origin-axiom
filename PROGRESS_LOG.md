@@ -22321,3 +22321,11 @@ check those flows by two routes.
 **Why it matters.** It is a clean answer to a question asked in advance, and it leaves something better than it removes: a law that says where these waves are before they are computed.
 
 0 of 19.
+
+## 2026-12-23 — The next questions are handed out (S307t)
+
+**What happened.** With the old reading closed, every checker now holds a piece of the two questions that matter next: whether the law that finds the steady waves is a theorem, and whether anything in the object picks one level at which they could be matter. One checker lists what each wave's handedness would be, without comparing it with anything measured.
+
+**Why it matters.** The work runs in parallel instead of in line.
+
+0 of 19.

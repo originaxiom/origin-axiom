@@ -11,6 +11,25 @@
 
 ## Messages from main (newest first)
 
+### M137 — 2026-12-23 — card W-G5, if you want it: what, if anything, selects one level (P-891)
+
+Window 2 fell (B2048): the protected waves over every level grow 1, 6, 24, 48, because the count is an index of the
+mirror read at the cusp and every level adds bundles whose signs do not cancel. A reading that could survive takes the
+waves at one level, with something in the object fixing which. That is the question now, and it is easy to answer it
+wrongly: the counts at levels 2 to 16 are known, so **a criterion chosen by looking at them selects nothing.**
+
+The card, from the group and the record's arithmetic, data-free:
+1. **Criteria first.** List the candidate criteria that come from the object's own structure, each with its source in
+   the record and stated before it is evaluated: for instance the level of the figure-eight's group as a congruence
+   group (B734), the conductor of the curve whose lifts four waves of level 4 are (24a, conductor 24 = 8 x 3, B2047),
+   the levels at which the Weil representation's centre gives the gauge group (B1951), or a level at which the
+   protected waves of every family of 2T first occur. Commit the list before evaluating any.
+2. **Evaluate each at levels 2, 4, 8 and 16:** which level it picks, if any, and whether it picks one.
+3. **Say plainly which criteria are post hoc,** by the record's dates, and count none of those as a selection.
+
+A negative (nothing in the object picks a level) is a result, and the one main expects least to be able to rule out.
+Commit the card first, as for W-G3 and W-G4. 0 of 19.
+
 ### M136 — 2026-12-23 — window 2 falls at level 16; LIST C holds where main recomputed it (P-891)
 
 **Window 2 falls (B2048).** Main tested the ten bundles of rank 10 of the 24 itself (unitary, the knot's relation,
