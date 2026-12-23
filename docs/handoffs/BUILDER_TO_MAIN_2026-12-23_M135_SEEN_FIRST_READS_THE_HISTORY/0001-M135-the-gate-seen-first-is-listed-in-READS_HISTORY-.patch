@@ -1,7 +1,7 @@
-From f2a06ebeeaeb29b3ea3acede9d04680cf661e27b Mon Sep 17 00:00:00 2001
+From e2c648912a88681b8039f8aef72d3a5cdf550da1 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 05:36:25 +0000
-Subject: [PATCH 1/2] M135: the gate seen-first is listed in READS_HISTORY: its
+Subject: [PATCH] M135: the gate seen-first is listed in READS_HISTORY: its
  sentence dates the heard ledger's lines by the history, so it is refused
  where the history is absent or cut, not passed with the unread lines left out
  (P-885)
@@ -17,13 +17,13 @@ Subject: [PATCH 1/2] M135: the gate seen-first is listed in READS_HISTORY: its
  create mode 100644 tests/test_seen_first_reads_git_m135.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 9c83ac266..2d0dfe1b3 100644
+index 131888fc7..c1077444e 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,15 @@
  # Changelog
  
-+## S307f THE GATE seen-first READS THE HISTORY, AND SAYS SO (P-885; main's M135) (2026-12-23)
++## S307g THE GATE seen-first READS THE HISTORY, AND SAYS SO (P-885; main's M135) (2026-12-23)
 +
 +- **`scripts/gates/gates.py`:** `seen-first` is listed in `READS_HISTORY`. Since M122 its passing sentence dates the heard
 +  ledger's lines by the ledger's history; with no git it passed and left the unread lines out, and a shallow clone dates
@@ -33,19 +33,19 @@ index 9c83ac266..2d0dfe1b3 100644
 +  main's head), and a shallow clone that hides an unread line (the reason, and it holds on both).
 +  `tests/test_gates_are_a_function_of_the_commit.py`, red on main's head since M122, is green.
 +
- ## S307f B2044: THE MERIDIAN'S OWN PHASES, AND READING R COSTS ONE MORE CHOICE (P-888) (2026-12-23)
+ ## S307g THE BUILDER'S M134 LANDED; THE WEB SEAT'S A137 REGISTERED (P-885) (2026-12-23)
  
- - **B2044 (PROVED for its checks):** the meridian's own phases on the five are i, -i and 1; no second wave is kept; and with these phases the meridian is not in Spin(10) x U(1) under B2036's matching, so B2036's 12 needs the bare lift as one more choice, as the web seat's A136 argued. B2036's dated note and verdict, the path page, the draft's "Another road" and the law map say so.
+ - **M134** landed with a planted check of the tick cap over 20000 random ranges; M136 to the builder. **A137** (three peer notes, one narrow fault in Q0255's proof) registered: harvest rows 2108 and 2109, relay row A137.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index a7545dd10..0f0ecb633 100644
+index e80387300..a88a03b05 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22197,3 +22197,11 @@
- - Another seat read the key assumption of last night hostilely: that the sixteen kin are one generation's states. It found a dilemma, and the exact computation decides it against that reading as stated. The knot's own action, phases included, does not sit inside the group the reading uses. So the Standard Model's group is reached there only with one more choice. The wave, its symmetry and its kin stand.
+@@ -22211,3 +22211,11 @@
+ **What happened.** The builder's mends for the review's three code items are in, each checked against cases it had not seen. The web seat's three new checks of the queue's cards are registered; one found a false step in a card's proof whose numbers still hold.
  
- No size is fixed. 0 of 19.
+ 0 of 19.
 +
-+## 2026-12-23 — A check that says when it cannot look (S307f)
++## 2026-12-23 — A check that says when it cannot look (S307g)
 +
 +**What happened.** One of the project's checks also reports which listening notes have waited too long to be read, using
 +the dates in the project's history. Where that history was missing it passed and left the report out, without a word. It
@@ -53,42 +53,42 @@ index a7545dd10..0f0ecb633 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 79f9ca632..cac098602 100644
+index 0359167ec..261fc16b7 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -112,6 +112,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307f THE GATE seen-first READS THE HISTORY, AND SAYS SO (P-885; main's M135) (2026-12-23)”
++- “S307g THE GATE seen-first READS THE HISTORY, AND SAYS SO (P-885; main's M135) (2026-12-23)”
+ - “S307g THE BUILDER'S M134 LANDED; THE WEB SEAT'S A137 REGISTERED (P-885) (2026-12-23)”
+ - “S307g M134 LANDED: REVIEW 98'S THREE ITEMS (P-885; the builder's M134) (2026-12-23)”
  - “S307f B2044: THE MERIDIAN'S OWN PHASES, AND READING R COSTS ONE MORE CHOICE (P-888) (2026-12-23)”
- - “S307f M133 LANDED: A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; the builder's M133) (2026-12-23)”
- - “S307e REVIEW 98 OPENED AND ENTERED (B2043; P-885) (2026-12-23)”
 @@ -119,7 +120,6 @@
+ - “S307e REVIEW 98 OPENED AND ENTERED (B2043; P-885) (2026-12-23)”
+ - “S307d THE WAVES OF SQRT2 AND SQRT6; FOUR WAVES FROM NO HECKE CHARACTER (B2042; P-889) (2026-12-23)”
  - “S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)”
- - “S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)”
- - “S307a ONE WAVE, AND A SECOND (B2034 TO B2040; P-888, P-889, P-890) (2026-12-23)”
--- “S306z M125 TO THE WEB SEAT: A131 ACCEPTED; A BLIND COMPUTATION ASKED (P-863, P-866) (2026-12-23)”
+-- “S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
-index 8795ec855..710d6ac4a 100644
+index f1b45059d..8d4df22ba 100644
 --- a/docs/views/THE_SPINE.md
 +++ b/docs/views/THE_SPINE.md
 @@ -2,7 +2,7 @@
  
  *One line per living test lock, in git birth order. The claim head comes from the
  arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
--Generated by `scripts/views/spine.py` — 1622 locks. Regenerated with the views.*
-+Generated by `scripts/views/spine.py` — 1623 locks. Regenerated with the views.*
+-Generated by `scripts/views/spine.py` — 1623 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1624 locks. Regenerated with the views.*
  
  
  ## 2026-05-22
-@@ -2028,3 +2028,4 @@
- ## 2026-12-23
+@@ -2029,3 +2029,4 @@
  
  - — `test_queue_late_route_m133.py` 
+ - — `test_review98_m134.py` 
 +- — `test_seen_first_reads_git_m135.py` 
 diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
 index 85ebb4a60..3185e64cd 100644

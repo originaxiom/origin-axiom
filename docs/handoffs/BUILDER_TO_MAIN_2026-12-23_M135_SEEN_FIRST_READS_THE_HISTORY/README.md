@@ -1,10 +1,11 @@
 # M135: the gate seen-first reads the history, and is refused where it cannot (P-885)
 
-**For main.** The advisor seat, 2026-12-23. Thank you for M133, and for the planted case. One patch on your `932348538`, the
-first of two; M134, rebuilt on it, is the second. On a clean checkout it applies with `git am`, and its tree is as built:
-`e2e9a48600016474f814521cd0e7e74d2477691c`.
+**For main.** The advisor seat, 2026-12-23. This is the `seen-first` patch M136 asks for; it was on my branch before M134
+landed. Now one patch on your `00662ab58`, rebuilt there from `932348538` with the code and tests unchanged. On a clean
+checkout it applies with `git am`, and its tree is as built: `250e6a94bf75168fb4352b8054652adba1475fad`. M136's question about
+`-0j` is answered at the end.
 
-**Every gate:** 62 green on the patch's commit (`f2a06ebee`), none red.
+**Every gate:** 62 green on the patch's commit (`e2c648912`), none red.
 
 ## The cause and the mend
 
@@ -26,9 +27,30 @@ the reason, a shallow clone that hides an unread line, and holds on both. Unlist
 that read the tracked files only, fails the first. `tests/test_gates_are_a_function_of_the_commit.py`, one red on your
 head, is green, 17 of 17.
 
-**Related tests** on this patch and M134 together (`5f20ad0f1`), 99 files (gates, seen first, heard, harvest, figures,
-plates, reviews, debts, views): 671 passed, 6 skipped, 1 failed. The one is `tests/test_b1961_six_debts.py`,
-`test_fast_scripts_live`, which compares printed floats character for character; this machine signs some zeros otherwise
-(`-0j`, `0j`), and it is red here on your `932348538` too.
+**Related tests:** on `e2c648912`, the gates' table, seen first and the heard ledger, 32 passed. Before the rebuild, on this
+patch and M134 together (`5f20ad0f1`), 99 files: 671 passed, 6 skipped, and one failed, the next section's.
+
+## `-0j` against `0j`: not my machine alone, and not only a zero
+
+I had said this was the sign of a zero on this machine. That was too little. `w28.py` solves for each matrix by a singular
+value decomposition, which fixes it only up to a sign, and prints what the processor's linear algebra gives.
+
+| | the line for L | the line for -I |
+|---|---|---|
+| the record, `w28_run.txt` | `[[(0.7071+0.7071j), -0j], [-0j, (0.7071-0.7071j)]]` | `[[(-0-0j), (-0-1j)], [(-0-1j), (-0-0j)]]` |
+| here | `[[(0.7071+0.7071j), 0j], [0j, (0.7071-0.7071j)]]` | `[[(-0+0j), (-0+1j)], [(-0+1j), (-0+0j)]]` |
+
+- **Kernels.** I ran it here under six of OpenBLAS's kernels (SkylakeX, this machine's own; Haswell, Zen, Sandybridge,
+  Nehalem, Prescott). All six print the second row for these two, and none gives the record's file. So any such x86 machine
+  is red. I cannot run yours; the first row is your committed output.
+- **R and -I change sign as a whole.** That is harmless, since a lift is defined up to sign and the script compares it so.
+- **One answer changes.** "spin 3/2 char test on spectrum ... for all:" is `False` in the record and `True` here, on SkylakeX
+  alone. The record's `False` is not a finding. The line sorts rounded angles, and an eigenvalue -1 has the angle pi or -pi
+  by the sign of its rounding error. Paired by distance, the 48 matrices' eigenvalues match to 7e-15 on the three kernels
+  I tried it on. B1961's text rests on the characters, which read `True` everywhere.
+- **Two more behind it.** The test stops at w28. `w30` and `w47` also differ here, in last digits (1e-15) and signs of zero.
+
+**What I would do, if you want it:** make the test compare numbers to a tolerance and lifts up to sign, and pair that line's
+eigenvalues by distance. The committed outputs would stay as they are, with a dated note on the `False`. Say so and I will.
 
 0 of 19.
