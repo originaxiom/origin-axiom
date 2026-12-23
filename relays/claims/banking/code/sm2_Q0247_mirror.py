@@ -165,7 +165,7 @@ ok["six shifts to three decimals"] = all(abs(a - b) <= mp.mpf("0.0005") for a, b
 qn = mp.exp(I * pi * TAU); th1 = lambda z: mp.jtheta(1, pi * z, qn); pp = (1 + TAU) / 6; zz = P[1][2]
 A2 = mp.matrix([[PSI(j, z, TAU) for z in zz] for j in range(3)]) * mp.diag([pi * mp.jtheta(1, 0, qn, 1) * th1(z + mp.mpf(1) / 2 + pp) / (2 * pi * th1(z + mp.mpf(1) / 2) * th1(pp)) for z in zz])
 sv = sorted(mp.svd_c(A2, compute_uv=False), reverse=True); f2 = sv[2] / sv[0]; own2 = [mp.mpf(686593 + e) / 10 ** 9 / f2 - 1 for e in (-mp.mpf(1) / 2, mp.mpf(1) / 2)]
-ok["0.42895 is not the value"] = abs(f2 - flat[3]) < 1e-30 and max(six) == six[3] and own2[0] < six[3] < own2[1] and mp.mpf("0.42924") < own2[0] and own2[1] < mp.mpf("0.42925") and mp.mpf("0.30033") < shift < mp.mpf("0.30034")
+ok["0.42895 is not the value"] = abs(f2 - flat[3]) < 1e-30 and max(six) == six[3] and own2[0] < six[3] < own2[1] and mp.mpf("0.42924") < own2[0] and own2[1] < mp.mpf("0.42925") and mp.mpf("0.300325") < shift < mp.mpf("0.300335")
 print("the largest shift is at s_3/s_1(W_2); from the card's own printed curved ratio, with its rounding, it lies in [%s, %s]" % tuple(mp.nstr(v, 7) for v in own2))
 print("the six shifts relative to the flat values: %s; relative l_2 shift %s; flat ratios %s, curved %s" % ([mp.nstr(v, 8) for v in six], mp.nstr(l2, 6), [mp.nstr(v, 10) for v in flat], [mp.nstr(v, 10) for v in base]))
 ok["shift above 17 %"] = shift > 0.17 and shift2 > 0.17; ok["printed digits"] = all(abs(a - b) <= 1 for a, b in zip(nums, want))

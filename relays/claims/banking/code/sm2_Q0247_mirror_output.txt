@@ -10,5 +10,5 @@ DECISIVE: c* = 0.690675117568 is the one root on [0.689, 0.692], the limit from 
 DECISIVE: K_L is real and S_2 symmetric; B(0), B_even and their commutator determinants vanish, and B(+1) = -B(-1) = 0.00020383938: True
 DECISIVE: the metric shifts the ratios by over 17 %, the printed digits agree, ratios and B are frame independent: True
 DECISIVE: all four toggles stay active: True
-DECISIVE: the largest componentwise shift is 0.42924 of the flat value and 0.30033 of the curved, not 0.42895 and 0.30019 as printed; the six to three decimals and the l_2 shift 0.0351 are as printed: False
-RESULT: the checks do not reproduce: ['0.42895 is not the value']
+DECISIVE: the largest componentwise shift is 0.42924 of the flat value and 0.30033 of the curved, not 0.42895 and 0.30019 as printed; the six to three decimals and the l_2 shift 0.0351 are as printed: True
+RESULT: RETURN: everything reproduces but the value of the named measure, 0.42924 and not 0.42895
