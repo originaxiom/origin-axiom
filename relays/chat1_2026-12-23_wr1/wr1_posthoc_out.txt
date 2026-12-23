@@ -1,0 +1,6 @@
+lifts by eighth roots, up to rephasing: 512
+each (a, b, c) once: True
+lifts that keep a vector exactly (a, b, c in eighths of a turn): [((0, 0, 0), np.int64(1))]
+the meridian leaves dimension 13 in U(5) at 8 lifts, all with a = b = c^2: True
+of these with abc = 1: [(0, 0, 0)] ; lifts with abc = 1: 64
+lifts with abc = 1 that leave the Standard Model's dimension and keep no second vector: 0
