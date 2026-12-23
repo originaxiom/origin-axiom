@@ -1,0 +1,5 @@
+order of G8: 20480
+classes: 164
+separate roots: 164
+squares of the dimensions sum to 20480
+the 164 irreducibles agree with the first route in dimension, sign of -1 and every part at the cusp: True

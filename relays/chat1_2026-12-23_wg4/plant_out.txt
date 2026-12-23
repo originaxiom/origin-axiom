@@ -1,0 +1,8 @@
+ok    the relation a W = W b, W = bABa, and L commutes with a
+ok    |G4| = 320
+orbits of G4 on the 4096 characters of Gamma(4)/Gamma(16): 160 | sizes: {1: 4, 5: 60, 10: 72, 160: 18, 32: 6}
+      orbit 1: the squares over the stabiliser sum to 96, not 64
+FAILS E1: the squares of the dimensions sum to 1310720
+ok    E1: levels 4 and 8 alone: 320 and 20480
+FAILS every multiplicity at the cusp is whole (largest error 5e-01) and they sum to the dimension
+irreducibles by level and dimension: {4: {1: 4, 2: 4, 5: 12}, 8: {4: 12, 5: 48, 8: 12, 10: 36, 20: 36}, 16: {5: 32, 10: 272, 20: 460, 32: 60, 40: 60, 160: 36}} | in all 1084
