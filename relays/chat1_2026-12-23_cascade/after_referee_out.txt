@@ -1,0 +1,24 @@
+1. |H| on the twelve characters (R1)
+   rule trivial max |H| 4.0000 at k = [(0, '+4.0000'), (6, '-4.0000')]
+   rule B       max |H| 3.8637 at k = [(0, '+3.8637'), (5, '-3.8637'), (6, '-3.8637'), (11, '+3.8637')]
+2. rules that are strictly their own mirror image, a and b in {0, 180}, and strictly symmetric under L <-> R, a = b (R4); class (a + b, 12 a)
+   strict mirror: {(0, 0): (0, 0), (0, 180): (180, 0), (180, 0): (180, 0), (180, 180): (0, 0)}
+   equal phases among mirror-symmetric classes: {(0, 0): (0, 0), (90, 90): (180, 0), (180, 180): (0, 0), (270, 270): (180, 0)}
+3. the tops on the histories' space from the free sum F + (+-F)', upper edge = least value of K_F + K_F' - 1/g (R9)
+   rule trivial -1 -> +1: top 3.82843; point masses of F + G (weights over 1): {-2.0: 0.3333}
+   rule trivial -1 -> -1: top 3.33019; point masses of F + G (weights over 1): none
+   rule A       -1 -> +1: top 3.00000; point masses of F + G (weights over 1): {0.0: 0.3333}
+   rule A       -1 -> -1: top 3.33019; point masses of F + G (weights over 1): none
+   rule B       -1 -> +1: top 3.70147; point masses of F + G (weights over 1): none
+   rule B       -1 -> -1: top 3.70147; point masses of F + G (weights over 1): none
+   rule C       -1 -> +1: top 3.23420; point masses of F + G (weights over 1): none
+   rule C       -1 -> -1: top 3.23420; point masses of F + G (weights over 1): none
+   1 + 2 sqrt 2 = 3.82843; sqrt((11 + 5 sqrt 5)/2) = 3.33019
+4. the same histories read in two ways (R3): size over separate matrices, and ends counted as one when they agree modulo 4 (that is all rule A's doublet sees)
+   rule trivial growth of the size in move 12: separate ends 3.6153; ends modulo 4 3.9971
+   rule A       growth of the size in move 12: separate ends 3.1271; ends modulo 4 3.4447
+   rule B       growth of the size in move 12: separate ends 3.5352; ends modulo 4 3.8546
+   rule C       growth of the size in move 12: separate ends 3.0943; ends modulo 4 3.3207
+5. does the start get forgotten in both orders? (R11)
+   median distance between two starts after 400 moves: later moves first 4.12e-36, later moves last 3.28e-36
+6. rule B's phase against everything else at strength q: 2(1+q) cos 15 stays the maximum from q = 0.14 (R4a): taken from the referee's bounds, not recomputed here
