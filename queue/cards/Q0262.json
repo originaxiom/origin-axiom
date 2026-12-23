@@ -1,0 +1,23 @@
+{
+ "id": "Q0262",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md",
+ "title": "Frame-C 8-joint countermodel sensitivity theorem and single-point cusp-depth algebraic type constraint (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0248"
+ ],
+ "history": [
+  {
+   "at": "2026-12-23T20:24:43Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0248"
+  }
+ ],
+ "claim_sha256": "8fbcc484344c137c8fbace24be3f9a94248a7d44152615f7d5f2b475aa9acf0d"
+}

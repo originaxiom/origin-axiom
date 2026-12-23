@@ -2434,3 +2434,28 @@
 {"at": "2026-12-23T20:21:35Z", "branch": null, "card": "Q0250", "text": "Q0250 RETURNED (settled by main in queue/SETTLEMENTS.json at a831bd580)"}
 {"at": "2026-12-23T20:21:35Z", "branch": null, "card": "Q0254", "text": "Q0254 RETURNED (settled by main in queue/SETTLEMENTS.json at a831bd580)"}
 {"at": "2026-12-23T20:21:35Z", "branch": null, "card": "Q0257", "text": "Q0257 RETURNED (settled by main in queue/SETTLEMENTS.json at a831bd580)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0259", "text": "Q0259: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md (found on its branch; refiles Q0255, Q0217)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0255", "text": "Q0255 is refiled by Q0259, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0217", "text": "Q0217 is refiled by Q0259, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0260", "text": "Q0260: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md (found on its branch; refiles Q0254, Q0099)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0254", "text": "Q0254 is refiled by Q0260, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0099", "text": "Q0099 is refiled by Q0260, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0261", "text": "Q0261: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step5_curved_cusp_mirror_wall_and_joint_audit.md (found on its branch; refiles Q0247, Q0220)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0247", "text": "Q0247 is refiled by Q0261, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0220", "text": "Q0220 is refiled by Q0261, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0262", "text": "Q0262: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md (found on its branch; refiles Q0248)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0248", "text": "Q0248 is refiled by Q0262, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0263", "text": "Q0263: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md (found on its branch; refiles Q0257)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0257", "text": "Q0257 is refiled by Q0263, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0264", "text": "Q0264: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-12-08_cusp_ray_singer_pitchfork_bifurcation_and_ad3_spin_rigidity.md (found on its branch; refiles Q0250, Q0223)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0250", "text": "Q0250 is refiled by Q0264, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0223", "text": "Q0223 is refiled by Q0264, and is not taken further"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0259", "text": "Q0259 REPRODUCED (deciding: True)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0260", "text": "Q0260 REPRODUCED (deciding: True)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0261", "text": "Q0261 REPRODUCED (deciding: True)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0262", "text": "Q0262 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0263", "text": "Q0263 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0264", "text": "Q0264 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0259", "text": "Q0259 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0260", "text": "Q0260 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-23T20:24:43Z", "branch": null, "card": "Q0261", "text": "Q0261 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}

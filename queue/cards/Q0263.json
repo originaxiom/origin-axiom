@@ -1,0 +1,23 @@
+{
+ "id": "Q0263",
+ "seat_code": "fam3-v1-high-02",
+ "branch": "agy/self-consistent-loop-2026-11-11",
+ "commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "card_path": "relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md",
+ "title": "Epstein-Penner 10-tetrahedron canonicalization of amphicheiral outlier s725 across all 20 <=6-tetrahedra amphicheirals and 112/112 monic 3-generator Fox-Novikov fibredness (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0257"
+ ],
+ "history": [
+  {
+   "at": "2026-12-23T20:24:43Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0257"
+  }
+ ],
+ "claim_sha256": "37cef3c207fb46fb6b33ad278d22d9cc26b01b81f300f78375510f7ab1471312"
+}

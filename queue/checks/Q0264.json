@@ -1,0 +1,107 @@
+{
+ "terms": {
+  "codes": [
+   "P-887",
+   "S01"
+  ],
+  "words": [
+   "bifurcation",
+   "cusp-torus",
+   "hessian",
+   "kronecker-ray-singer",
+   "manifold",
+   "maxima"
+  ],
+  "words_left_out": [
+   "off-z",
+   "pitchfork",
+   "rigidity",
+   "spin-lift",
+   "z-locked"
+  ]
+ },
+ "producer_sweep": "refiles Q0250 (and Q0223) correcting the displayed SL(2, Z)-covariance identity for z = b - a tau to D((a, b) M | tau') = D(a, b | tau) with tau' = (s tau + q) / (r tau + p) for M = [[p, q], [r, s]] in SL(2, Z) per M86, retaining the exact 10-of-13 |Re(tau_M)| >= 4499/10000 breakdown and Lin-Wang (2010) globality proof",
+ "topic": {
+  "regex": "P\\-887|S01|bifurcation|cusp\\-torus|hessian|kronecker\\-ray\\-singer|manifold|maxima",
+  "verdict": "VERDICT topic-sweep /P\\-887|S01|bifurcation|cusp\\-torus|hessian|kronecker\\-ray\\-singer|manifold|maxima/: 168 of 1788 arcs on main match (NEGATIVE 34, OPEN 10, PROVED 124); 34 register rows match (DECLINED 1, DONE 15, QUEUED 18)",
+  "matches": [
+   "B1656",
+   "B1667",
+   "B1804",
+   "B1839",
+   "B1868",
+   "B1887",
+   "B1892",
+   "B1922",
+   "B1923",
+   "B2045",
+   "B869",
+   "B884",
+   "B944",
+   "B945",
+   "B952",
+   "B955",
+   "B956",
+   "B959",
+   "B96",
+   "B968",
+   "B978",
+   "B980",
+   "B981",
+   "B983",
+   "B985",
+   "B987",
+   "B990",
+   "B991",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "P-323",
+   "P-365",
+   "P-402",
+   "P-410",
+   "P-419",
+   "P-421",
+   "P-425",
+   "P-437",
+   "P-438",
+   "P-439",
+   "P-581",
+   "P-588",
+   "P-589",
+   "P-651",
+   "P-694",
+   "P-720",
+   "P-755",
+   "P-756",
+   "P-776",
+   "P-803",
+   "P-813",
+   "P-845",
+   "P-846",
+   "P-854",
+   "P-872",
+   "P-873",
+   "P-890",
+   "P-891"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": false,
+  "lines": [
+   "THE RANK WALL GOES TWO-ROUTE (L167): B955's structural proof (H1 = Z cyclic => abelian holonomy centralizer contains a maximal torus) and B1079's exhaustive census (15,624 five-torsion elements, nine ",
+   "",
+   "no settled arc matched -- a MISSING/OPEN claim is admissible (state the terms you searched)."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}
