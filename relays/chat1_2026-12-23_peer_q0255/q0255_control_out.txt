@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'a wrong generator': True, 'one rank less asked at k = 6': True, 'a kept element dropped': True, '(the halving lines hold, unplanted)': True}

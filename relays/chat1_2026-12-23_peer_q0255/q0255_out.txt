@@ -1,0 +1,11 @@
+  report: |G_2| = 24, ranks [2, 2, 3, 7, 7, 7, 12], cumulative [2, 4, 7, 14, 21, 28, 40], |G_9| = 291783971017366291224
+  report: constant, affine, degree <= 2: [(2, 2, 2), (2, 2, 2), (2, 3, 3), (4, 7, 7), (4, 7, 7), (4, 7, 7), (4, 10, 12)]
+DECISIVE: F1 holds: True
+DECISIVE: F2 holds: True
+DECISIVE: F3 holds: True
+DECISIVE: F4 holds: True
+DECISIVE: F5 holds: True
+DECISIVE: F6 holds: True
+DECISIVE: F7 holds: True
+DECISIVE: F8 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (F1 to F8): True
