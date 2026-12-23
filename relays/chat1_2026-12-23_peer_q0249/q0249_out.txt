@@ -1,0 +1,7 @@
+DECISIVE: V1 holds: True
+DECISIVE: V2 holds: True
+DECISIVE: V3 holds: True
+DECISIVE: V4 holds: True
+DECISIVE: V5 holds: True
+DECISIVE: V6 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (V1 to V6): True

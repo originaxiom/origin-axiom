@@ -1,0 +1,8 @@
+  report: dimensions (G, D, [D, D], stable) {6: (29, 28, 28, True), 9: (64, 63, 63, True)}; longest words {6: 3832, 12: 10928, 13: 26256}; the card's lifts True, this seat's True
+DECISIVE: M1 holds: True
+DECISIVE: M2 holds: True
+DECISIVE: M3 holds: True
+DECISIVE: M4 holds: True
+DECISIVE: M5 holds: True
+DECISIVE: M6 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (M1 to M6): True
