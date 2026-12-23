@@ -1,0 +1,200 @@
+{
+ "format": "plate-data/1",
+ "x": {
+  "label": "Absolute fundamental discriminant |D| (14 presented Bianchi rings)"
+ },
+ "y": {
+  "label": "Rank / cusp invariant of H^3 / Gamma_D"
+ },
+ "series": [
+  {
+   "name": "First Betti number b_1(Gamma_D)",
+   "points": [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     15,
+     5
+    ],
+    [
+     19,
+     3
+    ],
+    [
+     20,
+     15
+    ],
+    [
+     23,
+     7
+    ],
+    [
+     24,
+     16
+    ],
+    [
+     31,
+     7
+    ],
+    [
+     35,
+     7
+    ],
+    [
+     43,
+     5
+    ],
+    [
+     67,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Total cusp count c(Gamma_D)",
+   "points": [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     19,
+     3
+    ],
+    [
+     20,
+     12
+    ],
+    [
+     23,
+     6
+    ],
+    [
+     24,
+     8
+    ],
+    [
+     31,
+     6
+    ],
+    [
+     35,
+     6
+    ],
+    [
+     43,
+     3
+    ],
+    [
+     67,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Non-peripheral Betti excess b_1(Gamma_D) - c(Gamma_D)",
+   "points": [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     20,
+     3
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     24,
+     8
+    ],
+    [
+     31,
+     1
+    ],
+    [
+     35,
+     1
+    ],
+    [
+     43,
+     2
+    ],
+    [
+     67,
+     4
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/ax_v4_bianchi_theta_stabilizers/ax_v4_bianchi_rings.py",
+  "report": "relays/ax_v4_bianchi_theta_stabilizers/FINDINGS_AX_V4.md"
+ },
+ "note": "Comparison of first Betti number b_1(Gamma_D) and cusp count c(Gamma_D) across 5 Euclidean and 9 non-Euclidean Bianchi rings: b_1 == c at the five S^3 link complements |D| in {3, 4, 7, 11, 19}, and b_1 > c at |D| in {8, 15, 20, 23, 24, 31, 35, 43, 67}."
+}

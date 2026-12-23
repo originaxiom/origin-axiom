@@ -1,0 +1,4297 @@
+{
+ "discriminants_tested": [
+  -3,
+  -4,
+  -7,
+  -8,
+  -11,
+  -15,
+  -19,
+  -20,
+  -23,
+  -24,
+  -31,
+  -35,
+  -39,
+  -40,
+  -43,
+  -47,
+  -51,
+  -52,
+  -55,
+  -56,
+  -59,
+  -67,
+  -68,
+  -71,
+  -79,
+  -83,
+  -84,
+  -87,
+  -88,
+  -91,
+  -95,
+  -163
+ ],
+ "all_32_torsion_free": true,
+ "all_32_index_12_unramified_24_ramified": true,
+ "all_32_cusp_formula_verified": true,
+ "sl2_non_congruence_spin_lift_witnesses_d3": [
+  {
+   "congruence_modulus_L": 16,
+   "in_principal_congruence_Gamma_L": true,
+   "spinor_sign_on_v0": -1,
+   "in_projective_Gamma_D": true
+  },
+  {
+   "congruence_modulus_L": 240,
+   "in_principal_congruence_Gamma_L": true,
+   "spinor_sign_on_v0": -1,
+   "in_projective_Gamma_D": true
+  },
+  {
+   "congruence_modulus_L": 34320,
+   "in_principal_congruence_Gamma_L": true,
+   "spinor_sign_on_v0": -1,
+   "in_projective_Gamma_D": true
+  }
+ ],
+ "explicit_link_group_certificates_d7_d11": [
+  {
+   "D": -7,
+   "link_name": "8^2_14 (Hoste-Thistlethwaite L8a7; mirror on second odd orbit)",
+   "dt_code": [
+    [
+     6,
+     12
+    ],
+    [
+     10,
+     14,
+     2,
+     16,
+     8,
+     4
+    ]
+   ],
+   "components_and_linking": "2 unknotted components with linking number 2",
+   "cusp_moduli_exact": [
+    "(1 + sqrt(-7)) / 2",
+    "2 * sqrt(-7)"
+   ],
+   "generators_SL2_OK": {
+    "a": [
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "b": [
+     [
+      -1,
+      2
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "c": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   "all_det_eq_1": true,
+   "all_link_relators_pm_I2": true,
+   "fixed_projective_odd_waves": 4,
+   "psl2_index_of_Gamma_D": 12,
+   "subgroup_index_inside_Gamma_D": 1
+  },
+  {
+   "D": -11,
+   "link_name": "Hoste-Thistlethwaite L12a1751 (12-crossing alternating 3-component link)",
+   "dt_code": [
+    [
+     6,
+     12
+    ],
+    [
+     2,
+     18,
+     22,
+     4,
+     20,
+     10,
+     24,
+     14
+    ],
+    [
+     8,
+     16
+    ]
+   ],
+   "components_and_linking": "central figure-eight knot 4_1 linked (lk = 2) with two unlinked unknots (each 2-sublink with 4_1 is 8^2_9 = L8a3)",
+   "cusp_moduli_exact": [
+    "(6 + 2*sqrt(-11)) / 5",
+    "2 * sqrt(-11)",
+    "(-6 + 2*sqrt(-11)) / 5"
+   ],
+   "generators_SL2_OK": {
+    "a": [
+     [
+      -1,
+      0
+     ],
+     [
+      2,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      -1,
+      0
+     ]
+    ],
+    "b": [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "c": [
+     [
+      0,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "d": [
+     [
+      8,
+      -1
+     ],
+     [
+      -5,
+      6
+     ],
+     [
+      5,
+      -2
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   "all_det_eq_1": true,
+   "all_link_relators_pm_I2": true,
+   "fixed_projective_odd_waves": 4,
+   "psl2_index_of_Gamma_D": 12,
+   "subgroup_index_inside_Gamma_D": 1
+  }
+ ],
+ "bianchi_topology_and_link_gates_14_rings": [
+  {
+   "D": -3,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Swan_Euclidean",
+   "ford_faces_mod_OK": 1,
+   "ford_min_t2": "positive",
+   "psl2_b1": 0,
+   "psl2_h1_torsion": [
+    3
+   ],
+   "psl2_index": 12,
+   "b1": 1,
+   "h1_torsion": [],
+   "total_cusps": 1,
+   "betti_minus_cusps": 0,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 12,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 0,
+   "gate1_non_peripheral_h1_torsion": [],
+   "gate2_parabolic_normal_closure_order": 1,
+   "gate3_s3_meridian_fillings_count": 1,
+   "gate3_shortest_s3_fillings": [
+    {
+     "slopes_pq": [
+      [
+       0,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       0,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      0.2887
+     ]
+    }
+   ],
+   "s3_link_complement_proved": true
+  },
+  {
+   "D": -4,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Swan_Euclidean",
+   "ford_faces_mod_OK": 1,
+   "ford_min_t2": "positive",
+   "psl2_b1": 0,
+   "psl2_h1_torsion": [
+    2,
+    2
+   ],
+   "psl2_index": 24,
+   "b1": 3,
+   "h1_torsion": [],
+   "total_cusps": 3,
+   "betti_minus_cusps": 0,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 16,
+     "trans_lattice_index": 8,
+     "basis_tu": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "coset_rep": 10,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 2,
+     "basis_tu": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 14,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 2,
+     "basis_tu": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 0,
+   "gate1_non_peripheral_h1_torsion": [],
+   "gate2_parabolic_normal_closure_order": 1,
+   "gate3_s3_meridian_fillings_count": 19,
+   "gate3_shortest_s3_fillings": [
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       -2,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      0.5,
+      0.5,
+      2.5
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      0.5,
+      0.5,
+      2.5
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       2,
+       0
+      ],
+      [
+       -2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      0.5,
+      2.5,
+      0.5
+     ]
+    }
+   ],
+   "s3_link_complement_proved": true
+  },
+  {
+   "D": -7,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Swan_Euclidean",
+   "ford_faces_mod_OK": 1,
+   "ford_min_t2": "positive",
+   "psl2_b1": 1,
+   "psl2_h1_torsion": [
+    2
+   ],
+   "psl2_index": 12,
+   "b1": 2,
+   "h1_torsion": [],
+   "total_cusps": 2,
+   "betti_minus_cusps": 0,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 8,
+     "trans_lattice_index": 8,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "coset_rep": 6,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 0,
+   "gate1_non_peripheral_h1_torsion": [],
+   "gate2_parabolic_normal_closure_order": 1,
+   "gate3_s3_meridian_fillings_count": 4,
+   "gate3_shortest_s3_fillings": [
+    {
+     "slopes_pq": [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       -2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      0.7559,
+      0.189
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      1.5119,
+      0.189
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       -2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       -6,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      3.0237,
+      0.189
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       6,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      5.2915,
+      0.189
+     ]
+    }
+   ],
+   "s3_link_complement_proved": true
+  },
+  {
+   "D": -7,
+   "orbit_idx": 1,
+   "class_number": 1,
+   "presentation_method": "Swan_Euclidean",
+   "ford_faces_mod_OK": 1,
+   "ford_min_t2": "positive",
+   "psl2_b1": 1,
+   "psl2_h1_torsion": [
+    2
+   ],
+   "psl2_index": 12,
+   "b1": 2,
+   "h1_torsion": [],
+   "total_cusps": 2,
+   "betti_minus_cusps": 0,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "coset_rep": 1,
+     "p_inf_orbit_width": 8,
+     "trans_lattice_index": 8,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 0,
+   "gate1_non_peripheral_h1_torsion": [],
+   "gate2_parabolic_normal_closure_order": 1,
+   "gate3_s3_meridian_fillings_count": 4,
+   "gate3_shortest_s3_fillings": [
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "norm_len_sq": [
+      0.189,
+      0.7559
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       1,
+       0
+      ],
+      [
+       -4,
+       2
+      ]
+     ],
+     "norm_len_sq": [
+      0.189,
+      1.5119
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       1,
+       0
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     "norm_len_sq": [
+      0.189,
+      3.0237
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       1,
+       0
+      ],
+      [
+       -2,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       1,
+       0
+      ],
+      [
+       -8,
+       2
+      ]
+     ],
+     "norm_len_sq": [
+      0.189,
+      5.2915
+     ]
+    }
+   ],
+   "s3_link_complement_proved": true
+  },
+  {
+   "D": -8,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Swan_Euclidean",
+   "ford_faces_mod_OK": 1,
+   "ford_min_t2": "positive",
+   "psl2_b1": 1,
+   "psl2_h1_torsion": [
+    6
+   ],
+   "psl2_index": 24,
+   "b1": 6,
+   "h1_torsion": [],
+   "total_cusps": 4,
+   "betti_minus_cusps": 2,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "coset_rep": 1,
+     "p_inf_orbit_width": 8,
+     "trans_lattice_index": 8,
+     "basis_tu": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "coset_rep": 7,
+     "p_inf_orbit_width": 8,
+     "trans_lattice_index": 8,
+     "basis_tu": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "coset_rep": 13,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 2,
+   "gate1_non_peripheral_h1_torsion": [],
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -11,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Swan_Euclidean",
+   "ford_faces_mod_OK": 1,
+   "ford_min_t2": "positive",
+   "psl2_b1": 1,
+   "psl2_h1_torsion": [
+    3
+   ],
+   "psl2_index": 12,
+   "b1": 3,
+   "h1_torsion": [],
+   "total_cusps": 3,
+   "betti_minus_cusps": 0,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 4,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "coset_rep": 8,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 0,
+   "gate1_non_peripheral_h1_torsion": [],
+   "gate2_parabolic_normal_closure_order": 1,
+   "gate3_s3_meridian_fillings_count": 16,
+   "gate3_shortest_s3_fillings": [
+    {
+     "slopes_pq": [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       -2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      0.7538,
+      0.1508,
+      0.7538
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       -2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       -3,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      0.7538,
+      0.1508,
+      1.3568
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      1.3568,
+      0.1508,
+      0.7538
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "translations_z": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       -3,
+       1
+      ]
+     ],
+     "norm_len_sq": [
+      1.3568,
+      0.1508,
+      1.3568
+     ]
+    }
+   ],
+   "s3_link_complement_proved": true
+  },
+  {
+   "D": -15,
+   "orbit_idx": 0,
+   "class_number": 2,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 3,
+   "ford_min_t2": "0",
+   "psl2_b1": 2,
+   "psl2_h1_torsion": [
+    6
+   ],
+   "psl2_index": 12,
+   "b1": 5,
+   "h1_torsion": [],
+   "total_cusps": 4,
+   "betti_minus_cusps": 1,
+   "cusps_at_inf": [],
+   "gate1_non_peripheral_h1_rank": null,
+   "gate1_non_peripheral_h1_torsion": null,
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -19,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 3,
+   "ford_min_t2": "2/19",
+   "psl2_b1": 1,
+   "psl2_h1_torsion": [],
+   "psl2_index": 12,
+   "b1": 3,
+   "h1_torsion": [],
+   "total_cusps": 3,
+   "betti_minus_cusps": 0,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 4,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 5,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 0,
+   "gate1_non_peripheral_h1_torsion": [],
+   "gate2_parabolic_normal_closure_order": 1,
+   "gate3_s3_meridian_fillings_count": 13,
+   "gate3_shortest_s3_fillings": [
+    {
+     "slopes_pq": [
+      [
+       0,
+       1
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       0,
+       1
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      0.5735,
+      0.5735,
+      0.1147
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      0.5735,
+      1.95,
+      0.1147
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       -4,
+       1
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      1.95,
+      0.5735,
+      0.1147
+     ]
+    },
+    {
+     "slopes_pq": [
+      [
+       0,
+       1
+      ],
+      [
+       -2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "translations_z": [
+      [
+       0,
+       1
+      ],
+      [
+       -5,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "norm_len_sq": [
+      0.5735,
+      2.8677,
+      0.1147
+     ]
+    }
+   ],
+   "s3_link_complement_proved": true
+  },
+  {
+   "D": -20,
+   "orbit_idx": 0,
+   "class_number": 2,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 4,
+   "ford_min_t2": "0",
+   "psl2_b1": 2,
+   "psl2_h1_torsion": [
+    2,
+    6
+   ],
+   "psl2_index": 24,
+   "b1": 15,
+   "h1_torsion": [],
+   "total_cusps": 12,
+   "betti_minus_cusps": 3,
+   "cusps_at_inf": [],
+   "gate1_non_peripheral_h1_rank": null,
+   "gate1_non_peripheral_h1_torsion": null,
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -23,
+   "orbit_idx": 0,
+   "class_number": 3,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 11,
+   "ford_min_t2": "0",
+   "psl2_b1": 3,
+   "psl2_h1_torsion": [
+    2,
+    3
+   ],
+   "psl2_index": 12,
+   "b1": 7,
+   "h1_torsion": [
+    2
+   ],
+   "total_cusps": 6,
+   "betti_minus_cusps": 1,
+   "cusps_at_inf": [],
+   "gate1_non_peripheral_h1_rank": null,
+   "gate1_non_peripheral_h1_torsion": null,
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -24,
+   "orbit_idx": 0,
+   "class_number": 2,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 4,
+   "ford_min_t2": "0",
+   "psl2_b1": 2,
+   "psl2_h1_torsion": [
+    6
+   ],
+   "psl2_index": 24,
+   "b1": 16,
+   "h1_torsion": [],
+   "total_cusps": 8,
+   "betti_minus_cusps": 8,
+   "cusps_at_inf": [],
+   "gate1_non_peripheral_h1_rank": null,
+   "gate1_non_peripheral_h1_torsion": null,
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -31,
+   "orbit_idx": 0,
+   "class_number": 3,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 13,
+   "ford_min_t2": "0",
+   "psl2_b1": 3,
+   "psl2_h1_torsion": [
+    2
+   ],
+   "psl2_index": 12,
+   "b1": 7,
+   "h1_torsion": [
+    2
+   ],
+   "total_cusps": 6,
+   "betti_minus_cusps": 1,
+   "cusps_at_inf": [],
+   "gate1_non_peripheral_h1_rank": null,
+   "gate1_non_peripheral_h1_torsion": null,
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -35,
+   "orbit_idx": 0,
+   "class_number": 2,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 7,
+   "ford_min_t2": "0",
+   "psl2_b1": 3,
+   "psl2_h1_torsion": [
+    3
+   ],
+   "psl2_index": 12,
+   "b1": 7,
+   "h1_torsion": [],
+   "total_cusps": 6,
+   "betti_minus_cusps": 1,
+   "cusps_at_inf": [],
+   "gate1_non_peripheral_h1_rank": null,
+   "gate1_non_peripheral_h1_torsion": null,
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -43,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 9,
+   "ford_min_t2": "2/43",
+   "psl2_b1": 2,
+   "psl2_h1_torsion": [],
+   "psl2_index": 12,
+   "b1": 5,
+   "h1_torsion": [
+    2,
+    2
+   ],
+   "total_cusps": 3,
+   "betti_minus_cusps": 2,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 4,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 5,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 2,
+   "gate1_non_peripheral_h1_torsion": [
+    2,
+    2
+   ],
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  },
+  {
+   "D": -67,
+   "orbit_idx": 0,
+   "class_number": 1,
+   "presentation_method": "Bianchi_Ford_Poincare_exact_Fraction",
+   "ford_faces_mod_OK": 25,
+   "ford_min_t2": "2/67",
+   "psl2_b1": 3,
+   "psl2_h1_torsion": [],
+   "psl2_index": 12,
+   "b1": 7,
+   "h1_torsion": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "total_cusps": 3,
+   "betti_minus_cusps": 4,
+   "cusps_at_inf": [
+    {
+     "coset_rep": 0,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 4,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    },
+    {
+     "coset_rep": 5,
+     "p_inf_orbit_width": 4,
+     "trans_lattice_index": 4,
+     "basis_tu": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   ],
+   "gate1_non_peripheral_h1_rank": 4,
+   "gate1_non_peripheral_h1_torsion": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "gate2_parabolic_normal_closure_order": null,
+   "gate3_s3_meridian_fillings_count": 0,
+   "gate3_shortest_s3_fillings": [],
+   "s3_link_complement_proved": false
+  }
+ ],
+ "rings_weil_census": [
+  {
+   "D": -3,
+   "two_behavior": "inert",
+   "class_number": 1,
+   "unit_quotient_order": 3,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 1,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 1,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        1
+       ],
+       "cusps": 1,
+       "widths": [
+        12
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -4,
+   "two_behavior": "ramified_4",
+   "class_number": 1,
+   "unit_quotient_order": 2,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 3,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 3,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        1
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        16
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -7,
+   "two_behavior": "split",
+   "class_number": 1,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 2,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 2,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        2
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 2,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        2
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -8,
+   "two_behavior": "ramified_8",
+   "class_number": 1,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 4,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 4,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        2
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -11,
+   "two_behavior": "inert",
+   "class_number": 1,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 3,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 3,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        3
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -15,
+   "two_behavior": "split",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 4,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 4,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        2
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 4,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        2
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -19,
+   "two_behavior": "inert",
+   "class_number": 1,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 3,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 3,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        5
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -20,
+   "two_behavior": "ramified_4",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 12,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 12,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        5
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        2,
+        3
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -23,
+   "two_behavior": "split",
+   "class_number": 3,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 6,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 6,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        3
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        3
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 6,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        3
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        3
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -24,
+   "two_behavior": "ramified_8",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 8,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 8,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        6
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        0,
+        3
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -31,
+   "two_behavior": "split",
+   "class_number": 3,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 6,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 6,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 6,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -35,
+   "two_behavior": "inert",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 6,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 6,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        9
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        3
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -39,
+   "two_behavior": "split",
+   "class_number": 4,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 8,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 8,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        10
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        3,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 8,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        10
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        3,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -40,
+   "two_behavior": "ramified_8",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 8,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 8,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        10
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        0,
+        5
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -43,
+   "two_behavior": "inert",
+   "class_number": 1,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 3,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 3,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        11
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -47,
+   "two_behavior": "split",
+   "class_number": 5,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 10,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 10,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        12
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 10,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        12
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -51,
+   "two_behavior": "inert",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 6,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 6,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        13
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "form": [
+        3,
+        3,
+        5
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -52,
+   "two_behavior": "ramified_4",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 12,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 12,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        13
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        2,
+        7
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -55,
+   "two_behavior": "split",
+   "class_number": 4,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 8,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 8,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        14
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        7
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        7
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        3,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 8,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        14
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        7
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        7
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        3,
+        4
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -56,
+   "two_behavior": "ramified_8",
+   "class_number": 4,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 16,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 16,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        14
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        0,
+        7
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -2,
+        5
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        2,
+        5
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -59,
+   "two_behavior": "inert",
+   "class_number": 3,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 9,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 9,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        15
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        5
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        5
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -67,
+   "two_behavior": "inert",
+   "class_number": 1,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 3,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 3,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        17
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -68,
+   "two_behavior": "ramified_4",
+   "class_number": 4,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 24,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 24,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        17
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        2,
+        9
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -2,
+        6
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        2,
+        6
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -71,
+   "two_behavior": "split",
+   "class_number": 7,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 14,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 14,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        18
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        9
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        9
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -3,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        3,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 14,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        18
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        9
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        9
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -3,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        3,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -79,
+   "two_behavior": "split",
+   "class_number": 5,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 10,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 10,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        20
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        10
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        10
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 10,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        20
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        10
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        10
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        1,
+        5
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -83,
+   "two_behavior": "inert",
+   "class_number": 3,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 9,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 9,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        21
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        7
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        7
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -84,
+   "two_behavior": "ramified_4",
+   "class_number": 4,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 24,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 24,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        21
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        2,
+        11
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        0,
+        7
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        5,
+        4,
+        5
+       ],
+       "cusps": 6,
+       "widths": [
+        2,
+        2,
+        2,
+        2,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -87,
+   "two_behavior": "split",
+   "class_number": 6,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 12,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 12,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        22
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        11
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        11
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        3,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -3,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        3,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 12,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        22
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        11
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        11
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        3,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -3,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        3,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -88,
+   "two_behavior": "ramified_8",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 8,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 8,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 48,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 24,
+     "total_cusps": 8,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        0,
+        22
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        0,
+        11
+       ],
+       "cusps": 4,
+       "widths": [
+        4,
+        4,
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -91,
+   "two_behavior": "inert",
+   "class_number": 2,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 6,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 6,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        23
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "form": [
+        5,
+        3,
+        5
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -95,
+   "two_behavior": "split",
+   "class_number": 8,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 2,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 4,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 16,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 16,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        24
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        12
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        12
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        5,
+        5,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "n_odd_lines": 3,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 16,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        24
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        -1,
+        12
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        2,
+        1,
+        12
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        -1,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        3,
+        1,
+        8
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        -1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        4,
+        1,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      },
+      {
+       "form": [
+        5,
+        5,
+        6
+       ],
+       "cusps": 2,
+       "widths": [
+        4,
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "D": -163,
+   "two_behavior": "inert",
+   "class_number": 1,
+   "unit_quotient_order": 1,
+   "projective_homomorphism_verified": true,
+   "n_odd_orbits": 1,
+   "minus_I_flips_all_odd": true,
+   "ord3_mod2_elements": 20,
+   "ord3_fixed_odd_lines": 0,
+   "torsion_free": true,
+   "cusp_formula_value": 3,
+   "cusp_formula_matches": true,
+   "odd_orbits": [
+    {
+     "n_odd_lines": 6,
+     "sl2_images": 24,
+     "minus_v_in_sl2_orbit": true,
+     "psl2_index": 12,
+     "total_cusps": 3,
+     "cusps_by_ideal_class": [
+      {
+       "form": [
+        1,
+        1,
+        41
+       ],
+       "cusps": 3,
+       "widths": [
+        4,
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
