@@ -1,0 +1,22 @@
+{
+ "card": "Q0244",
+ "card_commit": "f848019e6364d0ff3a980aab44e47b58e0cd8275",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The card asks for a hand review of its theorem; this seat read PROOF.md after committing its expectation, followed every step of section 6, and recomputed what can be computed. Computed by this seat's own code, on the real 128 of so(16) built from real gamma matrices: a real direction x carries no charge or current, and two copies f_1 x + f_2 y carry 2 Im<f_1, S f_2> [x, y] for S = 1 and each sigma, so a pair is silent exactly when [x, y] = 0; on the joined register <b, [x, H(mu)^5 x]> is a definite form, so every real x sounds on some power of mu up to 5; on the geometric register the peripheral image fixes 8 real dimensions, silent on every peripheral return, and mu^5 acts as 1; the centraliser in V of a generic x has dimension 8 while the characters of U(F_25) move in orbits of 12, so no direction is silent for ever. Over 11332 elements outside the cusp group and heights 4 to 256 the least return lies between 2D and 2D + 0.2, and mu and mu^5 return at 2 asinh(m/(2h)). The spinor wave kernel on H^3 is the image of the Gaussian one under a local operator, so fronts are sharp by a route other than the proof's conformal one. Followed by hand and found closed: before tau - r only images with commuting directions overlap, so the free field on the fixed flat connection solves the full equations at any amplitude; at first contact the other fronts commute with both x and H(g)x, by minimality and the strict triangle inequality, so the projection on [x, H(g)x] is not disturbed, ties included; the form Im(s* u) depends on neither x nor H, so countably many dense open sets serve every x, both registers and both spin signs; if the energy stayed zero the actual spinor would be the free one, against Gauss; and D <= sup tau <= D + C on the geometric register against order exp(-D) on the joined. Read, not computed: local existence, uniqueness and finite speed for the coupled system. Section 7's identity |j|^2 = |rho|^2 + squares was checked; its static conclusion is not part of the claim. K9: \"conditions\" on steps 3 and 7 of P-887, in a theory whose action, matter, background and pulse are supplied; the card says so and selects nothing. \"Generic\" is Baire generic in the closed support space, as stated, not a statement of measure. The control (the sheet factor j dropped) makes the joined register silent and fails.",
+ "script": {
+  "path": "relays/claims/banking/q0244_own.py",
+  "sha256": "7c0a6cdccffe9d24",
+  "run_as": "python3 relays/claims/banking/q0244_own.py",
+  "control": "python3 relays/claims/banking/q0244_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "a9a003f7360cdd1d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
