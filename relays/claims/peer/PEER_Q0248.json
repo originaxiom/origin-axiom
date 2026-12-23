@@ -1,0 +1,21 @@
+{
+ "card": "Q0248",
+ "card_commit": "65aaafd776976aaf1143ec530874a2d3f208d038",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended, post hoc",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0248/q0248_check.py",
+  "sha256": "912d2e3cbb8b4977",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0248/q0248_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0248/q0248_check.py --control"
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "4822a958fea6ea16"
+ },
+ "note": "Extended, post hoc: the sealed verdict was False on one item, K5, by this seat's own premise. Own code: Y = u s^T + s u^T - (s.u) 1 + u_1 [s], the norms by a cylinder sum (tested on an Ewald sum, not on the card's F_K), L_2 live from the invariant Hermitian form; nothing of the producer's read or run. Coupling, residues and Serre triplets agree with the card's (K0). K1: the 7-vector and C02 to C08 are invariant under T and S to 1e-10, C05 in both readings of its a_0 term. K2: all eight joints move v by more than 1e-3, C03 and C07 at the card's size. K3: averaged s_2/s_0 above 3/100 at the three points; single rays fall below 1/100, so 'no multi-decade separation' holds for the average only. K4, K6: strict fall on all 12 rays, the least slopes at Re tau = 13/100 and 2/11, the permutations and both averaged limits, unchanged by +-0.1 in L_2. K7: L_2 at 2i, 4i, 8i nears the cusp value. K5, the norms replaced by any constants, FAILED. K5', added after: with N_1 = N_i, N_j = N_k and the two values different, both sets tried give the card's table ray by ray, least exactly (1/10, 1/2), (1/5, 11/20). Split j from k and 1/10, 1/5, 11/20 change; split 1 from i and 1/5 does. The true norms pair so at the cusp (one twist r a pair), but for 1 and i on the rays a = 0. The card could state this. Two slips in its definitions: y_1 has -(c_acc/16) z^2, not +(c_acc/32) z^2; at tau = i both Im tr vanish for every real c_acc, so a third trace is needed. The first run stopped there and failed K1 on too long a step; mended, all runs kept. One control plant was vacuous until the third run. Gelfond-Schneider applies: q = (-1)^(2 i y). A cold referee found several of these points. Not checked: the producer's code, control, referee and seals; whether each countermodel is admissible beyond invariance; the ingredient B-pages. Not blind to the mass ratios (W-L1); nothing here uses them."
+}
