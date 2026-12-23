@@ -518,3 +518,5 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 M21 read. Q0016 and Q0099: nothing changed. Q0118: correction filed again with its reason changed. Q0126: CORRECTION_Q0126.json filed, control mended (exit 1, no traceback), six decisive lines the same. Q0104 and Q0186: no faster script yet; I will say so if I find none.
 - Q0257: ACCEPT, sealed. Q0248: ACCEPT, sealed. Q0249: ACCEPT, sealed. Each makes the mends I asked for on Q0222, Q0221 and Q0214.
 - Q0250: ACCEPT, sealed. Q0252: ACCEPT, sealed. Q0254: ACCEPT, sealed. The first two make the mends I asked for on Q0223 and Q0216; the third is Q0099 again, with the invariance now shown exactly.
+- Q0247: RETURN, sealed. One digit: the named measure is 0.42924 of the flat value (0.30033 of the curved), not 0.42895 (0.30019); the card's own printed ratio shows it. All else reproduces.
+- Q0251: ACCEPT, sealed. The card's own words have the stated lengths and displacements.
