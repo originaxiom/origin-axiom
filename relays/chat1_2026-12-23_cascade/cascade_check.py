@@ -40,7 +40,11 @@ def program(a, b, extra=None, floor=None, w=None):
     ea, eb = np.exp(1j*math.radians(a)), np.exp(1j*math.radians(b)); obj = 2*cp.real(ea*G[ELS[L][0]]+eb*G[ELS[R][0]])
     if floor is not None: con.append(obj >= floor); goal = cp.Maximize(sum(cp.real(c*G[ELS[g][0]]) for g, c in w.items()))
     else: goal = cp.Maximize(obj)
-    pr = cp.Problem(goal, con); pr.solve(solver=cp.CLARABEL, tol_gap_abs=1e-11, tol_gap_rel=1e-11, tol_feas=1e-11); return pr.value, G.value
+    pr = cp.Problem(goal, con)
+    for t in (1e-11, 1e-9, 1e-7):                                          # run 1 stopped here: the uniqueness test has almost no interior, so the tolerance is loosened step by step
+        try: pr.solve(solver=cp.CLARABEL, tol_gap_abs=t, tol_gap_rel=t, tol_feas=t); return pr.value, G.value
+        except cp.error.SolverError: pass
+    raise SystemExit("no solution at any tolerance")
 def rep(d, sign, ks, ku, x):
     """a unitary representation with rho(-1) = sign, from the eigenspaces' sizes and a unitary"""
     s = np.array(sum([[v]*k for v, k in zip((1, -1) if sign > 0 else (1j, -1j), ks)], []), complex); u = np.array(sum([[v]*k for v, k in zip([np.exp(2j*np.pi*t/6) for t in ((0, 2, 4) if sign > 0 else (1, 3, 5))], ku)], []), complex)
@@ -62,7 +66,7 @@ OUT = {}
 for name, (a, b) in RULES.items():
     v, G = program(a, b); rank = int((np.linalg.eigvalsh(G) > 1e-5).sum()); rg = np.random.default_rng(7); width = 0.
     for _ in range(4):
-        w = {g: rg.normal()+1j*rg.normal() for g in ELS if g != E}; hi = program(a, b, floor=v-1e-8, w=w)[0]; lo = -program(a, b, floor=v-1e-8, w={g: -c for g, c in w.items()})[0]; width = max(width, hi-lo)
+        w = {g: rg.normal()+1j*rg.normal() for g in ELS if g != E}; hi = program(a, b, floor=v-1e-6, w=w)[0]; lo = -program(a, b, floor=v-1e-6, w={g: -c for g, c in w.items()})[0]; width = max(width, hi-lo)
     vals = {g: G[ELS[g][0]] for g in ELS}; m1 = vals[pw(S, 2)].real; best = {}
     for d in range(1, 5):
         for sign in (1, -1):

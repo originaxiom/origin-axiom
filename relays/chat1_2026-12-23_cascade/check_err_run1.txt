@@ -1,0 +1,19 @@
+cascade_check.py:43: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  pr = cp.Problem(goal, con); pr.solve(solver=cp.CLARABEL, tol_gap_abs=1e-11, tol_gap_rel=1e-11, tol_feas=1e-11); return pr.value, G.value
+Traceback (most recent call last):
+  File "cascade_check.py", line 65, in <module>
+    w = {g: rg.normal()+1j*rg.normal() for g in ELS if g != E}; hi = program(a, b, floor=v-1e-8, w=w)[0]; lo = -program(a, b, floor=v-1e-8, w={g: -c for g, c in w.items()})[0]; width = max(width, hi-lo)
+                                                                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cascade_check.py", line 43, in program
+    pr = cp.Problem(goal, con); pr.solve(solver=cp.CLARABEL, tol_gap_abs=1e-11, tol_gap_rel=1e-11, tol_feas=1e-11); return pr.value, G.value
+                                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "problem.py", line 697, in solve
+    return solve_func(self, *args, **kwargs)
+  File "problem.py", line 1155, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "problem.py", line 1462, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
