@@ -30,6 +30,8 @@ NEW FOR Q0265, written before its first run (the first three numbers of P5 were 
       12 distinct irreducible factors and 52 counted with multiplicity. Its roots, isolated in certified balls, lie in [321725642458145e-13, 36] twice and
       in [321725642458146e-13, 36] never.
   P6. For the 3 orbits at 27 and the 18 at 81 in the categories a and a', the division holds over the integers: h = x (x^2 - 9) S_1, or h = S_1.
+FIRST RUN stopped by hand after 9 minutes in P6 (output to there kept as *_first_run.txt; P1 to P5 were through): P6 tried every orbit with polynomials. It now
+takes only the 21 orbits that the census has put into a and a'. No condition changed.
 """
 import itertools
 import sys
@@ -188,6 +190,9 @@ def charpolys(W, c, q, two=2):
     return flint.nmod_poly(x2, q), flint.nmod_mat(B, q).charpoly() if d1 else None
 
 
+PASS = {}
+
+
 def census(N, plant=None):
     two = 1 if plant == "half" else 2                                        # the plant: neutral eigenvalues not halved
     (x, y, z), l, r, c = moves(N)
@@ -229,6 +234,7 @@ def census(N, plant=None):
         t = res[-1] if len(set(res)) == 1 else "c"
         cat[t] += 1
         if t in where:
+            PASS.setdefault(N, []).append(O)
             where[t] |= set(lev[O].tolist())
     return (cat["a"], cat["a'"], cat["b"], cat["c"]), {k: sorted(v) for k, v in where.items()}, m, full
 
@@ -368,24 +374,14 @@ def over_z(N, want):
     """P6: the a and a' orbits, with characteristic polynomials over Z"""
     (x, y, z), l, r, c = moves(N)
     n = N ** 3
-    G = sps.coo_matrix((np.ones(2 * n), (np.concatenate([np.arange(n)] * 2), np.concatenate([l, r]))), shape=(n, n))
-    m, lab = connected_components(G, directed=False)
-    order = np.argsort(lab, kind="stable")
-    cut = np.searchsorted(lab[order], np.arange(m + 1))
+    if N not in PASS:
+        census(N)
     loc, found, sizes = np.empty(n, int), {"a": 0, "a'": 0}, []
-    for k in range(m):
-        O = order[cut[k]:cut[k + 1]]
+    for O in {tuple(o.tolist()): o for o in PASS[N]}.values():
         loc[O] = np.arange(len(O))
         lo, ro, co = loc[l[O]], loc[r[O]], loc[c[O]]
         f = int((co == np.arange(len(O))).sum())
-        if (len(O) - f) // 3 == 0:
-            continue
         W, C, Ci = walks(lo, ro, co)
-        q = QS[0]
-        h, S1 = charpolys(W, co, q)
-        quo, rem = divmod(h, S1)
-        if any(int(v) for v in rem.coeffs()):
-            continue
         cls, reps = -np.ones(len(O), int), []
         for i in range(len(O)):
             if cls[i] < 0:

@@ -1,0 +1,4 @@
+the mirror on 2T (matrices over F_3, a = (1, 1; 0, 1), b = (1, 0; -1, 1)): b a B = A b a, so there it is conjugation by a^-1: True
+1' x 5.1, rank 12: relation and unitarity True; commutant of dimension 1; group elements met 15600; the lift X: error 8e-15; the meridian's phases where L = -1: [2, 8, 11, 14], none 0: True; signs [-1, -1, -1, 1], S = -2, so trace m = +1; character real: True
+1'' x 5.1, rank 12: relation and unitarity True; commutant of dimension 1; group elements met 15600; the lift X: error 8e-15; the meridian's phases where L = -1: [1, 4, 7, 13], none 0: True; signs [-1, -1, -1, 1], S = -2, so trace m = +1; character real: True
+phases above are in fifteenths of a turn

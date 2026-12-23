@@ -1,0 +1,13 @@
+  report: primes 53; sectors with a kernel (p, d, k at phi^2, k at phi^-2, characters of order d, chi(-1) = 1): [(5, 2, 2, 2, 1, True), (23, 1, 2, 2, 1, True), (31, 5, 0, 2, 4, True)]
+  report: least kept singular value 3.8e-05, largest dropped 6.2e-15
+  report: N = 5: 10 orbits, 0 needed polynomials, as the card says: True
+  report: N = 7: 15 orbits, 0 needed polynomials, as the card says: True
+  report: N = 9: 24 orbits, 0 needed polynomials, as the card says: True
+  report: N = 11: 26 orbits, 0 needed polynomials, as the card says: True
+  report: N = 13: 27 orbits, 0 needed polynomials, as the card says: True
+  report: N = 25: 72 orbits, 3 needed polynomials, as the card says: True
+  report: N = 27: 118 orbits, 12 needed polynomials, as the card says: True ; levels {'a': [0], "a'": [0]}
+  report: N = 49: 149 orbits, 27 needed polynomials, as the card says: True
+  report: N = 81: 489 orbits, 128 needed polynomials, as the card says: True ; levels {'a': [0, 54], "a'": [9, 27, 36, 63]}
+  report: {'cnt': [2, 0], 'near': 2, 'old_removed_to': '1e-13', 'resid': '9.2e-118'}
+  report: P5: {'degree': 864, 'distinct': 12, 'counted': 52, 'inside': 2, 'above': 0, 'blocks': [63, 45, 513, 459], 'factors': [(9, 2), (9, 2), (9, 6), (9, 6), (9, 12), (18, 2), (18, 2), (27, 4), (27, 4), (27, 4), (27, 4), (27, 4)]}
