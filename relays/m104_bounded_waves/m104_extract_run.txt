@@ -1,0 +1,12 @@
+=== M104 Independent High-Norm Coefficient Extraction ===
+  [2'' x no. 15] SetA (K=3.6, M=180, cols=1404): 28.8s | sv[-4:]=['2.19e-07', '9.53e-04', '1.03e-03', '1.04e-03'] | OOS=['5.61e-07']
+  [2'' x no. 15] SetB (K=3.6, M=180, cols=1404): 21.8s | sv[-4:]=['1.16e-07', '6.93e-04', '7.08e-04', '7.29e-04'] | OOS=['7.31e-07']
+  [2'' x no. 15] wave 0: 205/1404 certified (<1e-3 rel), max certified 4*norm = 543
+  [2' x no. 18] SetA (K=3.6, M=180, cols=1404): 16.7s | sv[-4:]=['2.19e-07', '9.53e-04', '1.03e-03', '1.04e-03'] | OOS=['5.61e-07']
+  [2' x no. 18] SetB (K=3.6, M=180, cols=1404): 21.4s | sv[-4:]=['1.16e-07', '6.93e-04', '7.08e-04', '7.29e-04'] | OOS=['7.31e-07']
+  [2' x no. 18] wave 0: 200/1404 certified (<1e-3 rel), max certified 4*norm = 511
+  [3 x no. 13] SetA (K=3.3, M=180, cols=1782): 48.6s | sv[-4:]=['1.13e-06', '1.13e-06', '2.43e-03', '2.43e-03'] | OOS=['2.20e-06', '2.20e-06']
+  [3 x no. 13] SetB (K=3.3, M=180, cols=1782): 49.1s | sv[-4:]=['6.40e-07', '6.40e-07', '1.68e-03', '1.68e-03'] | OOS=['3.07e-06', '3.07e-06']
+  [3 x no. 13] wave 0: 282/1781 certified (<1e-3 rel), max certified 4*norm = 381
+  [3 x no. 13] wave 1: 285/1781 certified (<1e-3 rel), max certified 4*norm = 441
+Done in 195.5s -> /Users/dri/.gemini/antigravity/scratch/origin-axiom-stage3-branch/relays/m104_bounded_waves/m104_coeffs.json
