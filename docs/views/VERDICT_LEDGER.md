@@ -5,7 +5,7 @@
 
 # Arc verdict ledger (generated)
 
-1744 of 1744 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1745 of 1745 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
 ## PROVED (1237)
@@ -1250,7 +1250,7 @@
 | `B2046` | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the count is at least 23 (24 by the builder's census, in 8 families); by the rule sealed first, the reading of the waves as particles now stands only if level 16 adds none” |  | 0 |
 | `B2047` | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime tested and Waldspurger's identity with 24a's central L-values (L(E/K, 1) = 0.5247171448501, a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's pair of its twists by sqrt-3; main's answer sealed before agy-002's blind card, which found the same” |  | 0 |
 
-## NEGATIVE (388)
+## NEGATIVE (389)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1642,6 +1642,7 @@
 | `B1947` | “[FINAL 2026-11-15: its second computation the web seat's W-B2 on the twisted triplet, harvest row 1840; the seat's other placement, the Szego zero, was withdrawn as built and is covariant when built correctly (row 1841)] FRAME D1 CANNOT BE HAD BY TWISTING THE HIGGS INSIDE FRAME C'S COUPLING (NEGATIVE as sealed; data-free; P-861): with the Higgs's charge as a twist (q_H = -(q_L + q_R)), the coupling is not covariant under tau -> tau + 1, in either twist convention (the card's, and amendment A1's, sealed before its run) and for either representative of the half-integer characteristic (worst 8.0, 1.6, 9.4, 9.4 against frame C's 3e-16); the cause: the twisted triplet acquires twist-dependent phases of modulus 1, component by component, beyond W-B1's T_R, which frame C's quaternion contraction does not absorb; so frame D1 must be derived as a genuine triple overlap of three theta functions, where charge conservation cancels the phases, with covariance shown first. Main's first expectation (the up and down Higgs coincide) was wrong and is disclosed. 0 of 19.” |  | 0 |
 | `B1962` | “FRAME D1'S CUSP MIXING IS DERANGED FOR EVERY HIGGS READING AND BOTH SIGNS OF c, AND ITS LEPTONS COPY THE DOWN SECTOR TRANSPOSED (NEGATIVE as sealed, final: its second computation is the web seat's W-B3; P-861; data-free): run on frame C's own code at identity E's shifted charges, with a frame-C control that reproduces B1946 exactly, no reading pair is aligned at height 30 under c = +2 or c = -2 (smallest diagonal |V| 3e-5 or less; at height 6 three pairs deranged and one partial), so frame D1 loses the alignment frame C had with (S, S), whichever reading rule is used; the leptons' coupling matches the transposed down coupling to 1e-37 with equal spectra; the Higgs's own twist does not repair the mixing; identity E at the norms holds exactly under the twist's flat unitary metric (W-B3, checked by hand on main). 0 of 19. [Review 86, 2026-11-24: the 'identity E assumed' section is stale (closed by P-861 outside this arc); 'deranged for every reading' means at some of the 24 points; two numbers corrected]” |  | 0 |
 | `B1981` | “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set” |  | 0 |
+| `B2048` | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a zero mode at eigenvalue 0 under every turn by the record's solver, where the mirror's sign rule had put them before any was solved; the count goes 1, 6, 24, 48 and does not stop” |  | 0 |
 
 ## OPEN (106)
 

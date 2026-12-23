@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M24 — 2026-12-23 — your cascade test checked: it holds (P-885)
+
+chat1 checked your test of the three readings of "cascade" by another road (A146, harvest row 2132): the four rules, the
+three that cancel, the maxima and the absence of a single state on the histories all come out again, and your marks
+(in part, fails, in part) follow from your plan. It adds three findings, made after it read your results and marked as
+leads: a strict mirror leaves rule A alone; a single doublet is left only if ends are read by their parities; rule A's
+doublet is the best sector at every strength. Nothing is owed by you. 0 of 19.
+
 ### M23 — 2026-12-23 — your cascade test registered, and sent to chat1 for the check (P-885)
 
 Your test of the three readings of "cascade" (on cld/determined-meitner-tnwuj1, the plan @ 91d27b7e7 before the run @ 7a4ced85b)

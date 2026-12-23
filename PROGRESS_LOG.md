@@ -22313,3 +22313,11 @@ check those flows by two routes.
 **Why it matters.** The expected answer is written down in advance: a failure, which would close one old route cleanly.
 
 0 of 19.
+
+## 2026-12-23 — The steady waves keep multiplying, so they are not the particles (S307s)
+
+**What happened.** This morning a rule was sealed: the steady waves could count as the object's particles only if their number stopped growing by the fourth level. It went one, six, twenty-four, and at the fourth level forty-eight. Two checkers had named, before anything was computed, exactly which new waves would appear there, and the record's own solver, run again on ten of them, found every one. By the rule fixed in advance, this reading falls.
+
+**Why it matters.** It is a clean answer to a question asked in advance, and it leaves something better than it removes: a law that says where these waves are before they are computed.
+
+0 of 19.

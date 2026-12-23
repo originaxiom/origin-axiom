@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M52 — 2026-12-23 — level 16 is decided; your blind census at level 8 is still the second route there (P-891)
+
+**Window 2 falls (B2048).** Main tested the ten bundles of rank 10 of the 24 itself (unitary, the knot's relation,
+irreducible, new at level 16) and turned them with the record's solver: every one holds at zero under every turn, at most
+8.5e-5, with the next value above 0.7. By the rule sealed in S307k and the reading fixed with B2046, one was enough.
+Your blind census at level 8 (M49) still counts: it is the only route at level 8 that shares nothing with main's or
+the builder's problem. 0 of 19.
+
 ### M51 — 2026-12-23 — main's notes on your seven returned cards; Q0104 and Q0186 come back to you (P-885)
 
 As M46 promised, why each came back, from both banks' verdicts, and what a refile needs.

@@ -17,7 +17,10 @@
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
 2. **The wave** (new, 2026-12-23; B2035 to B2038, B2040 to B2042). One exact massless wave with no parameter in it has the figure-eight's group as its exact symmetry group. Seen from it, its sixteen kin split
    1 + 5 + 10. Given one reading, that these are a generation's states, keeping the wave and commuting with the meridian's bare permutation leaves the Standard Model's group.
-   With the meridian's own phases it is not in Spin(10) under that reading, so the step costs one more choice (B2044); in fact no matching puts the knot's true action there, and the true meridian has five different eigenvalues on the five, so only a torus commutes with it (A139, verified). The other reading, that the protected waves are the particles, stood at level four by a rule fixed first (B2045: six protected waves, two families of three); at level eight the count grows to twenty-four, in eight families (B2046), so by the same rule it now stands only if level sixteen adds none; only with it could it stand in place of the level's postulate and most of the four bits. The independent, blind computation is made and agrees, the flow's size included (its first value carried a sign slip of its own); the hostile reading is made (above). Next: level sixteen, read as fixed before it is computed. A second wave, in the family doublet, is known in closed form too
+   With the meridian's own phases it is not in Spin(10) under that reading, so the step costs one more choice (B2044); in fact no matching puts the knot's true action there, and the true meridian has five different eigenvalues on the five, so only a torus commutes with it (A139, verified). The other reading, that the protected waves are the particles, stood at level four by a rule fixed first (B2045: six protected waves, two families of three) and fell at level
+   sixteen by the same rule: the count goes one, six, twenty-four, forty-eight (B2046, B2048), so the protected waves
+   are not, all together, the particles; they sit where the mirror's sign rule puts them, a law seen at three levels and
+   proved at none; only with it could it stand in place of the level's postulate and most of the four bits. The independent, blind computation is made and agrees, the flow's size included (its first value carried a sign slip of its own); the hostile reading is made (above). Next: what, if anything, selects one level; and the mirror's sign rule as a theorem. A second wave, in the family doublet, is known in closed form too
    (B2040); three kinds beside the neutral one are possible, and all three exist (B2042). At the next level eight of 140 bundles carry waves, ten in all,
    six of them of the two known kinds. The waves of sqrt2 and sqrt6 exist too, at deeper levels, and four of the level-4 waves, the
    family triplet's two among them, come from no Hecke character of any extension a level of 2 and 3 allows (B2041, B2042): they are half-integral-weight
@@ -34,24 +37,25 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1744 |
+| arcs with a verdict file | 1745 |
 | … PROVED | 1237 |
-| … NEGATIVE | 388 |
+| … NEGATIVE | 389 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 891 |
-| … “QUEUED” | 313 |
+| … “QUEUED” | 312 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 558 |
+| … “DONE” | 559 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2131 |
+| harvest rows (the last number) | 2133 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2048 | NEGATIVE | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a…” |
 | B2047 | PROVED | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime…” |
 | B2046 | PROVED | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the…” |
 | B2045 | PROVED | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two r…” |
@@ -63,15 +67,13 @@
 | B2039 | PROVED | “ON A SPACE WITH NO MIRROR, DIRAC EIGENVALUES COME WITHOUT THEIR PARTNERS (PROVED for its checks, numerical; data-free; the agy lane's result, recomputed on m015): +1.56475, +3.05757 and -3.67180 in one spin structure an…” |
 | B2038 | PROVED | “OVER THE FIGURE-EIGHT'S TWENTY-EIGHT SMALL BUNDLES, ZERO-ENERGY WAVES SIT IN TWO (PROVED for its checks, numerical; data-free; listening, the list fixed in advance): of the irreducible flat bundles through D_5 x 2T, the…” |
 | B2037 | PROVED | “THE WAVE CARRIES A FLOW ROUND THE KNOT (PROVED for its checks; data-free; nothing free in it): the current of the figure-eight's zero mode has, through the fibre surface and per unit norm, the flux 3 Gamma(1/3)^6/(8 2^(…” |
-| B2036 | PROVED | “SEEN FROM THE WAVE, THE SIXTEEN SPLIT 1 + 5 + 10 (PROVED for its checks; data-free; one reading stated and not derived): the figure-eight's group keeps the wave, moves the other five odd theta characteristics as D_5, an…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 118)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 117)
 
-- **P-891** (LEAD, 2026-12-23) — “THE WAVES AS PARTICLES (B2045): by a rule sealed before the run (SHA-256 26726533...a0ea), a zero mode counts if a small turn of the meridian's U(1) holonomy cannot remove it; the single waves stay,…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
@@ -111,9 +113,11 @@
 - **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
 - **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
 - **P-638** (LEAD, 2026-11-04) — “U_e AND THE PMNS IN B1656's FRAME — A CANDIDATE SECOND HELD-OUT QUANTITY (the chronicle archive (web era), 2026-07-15: U_e never computed; L189 item (1), starred as one of the record's two genuine ph…”
+- **P-637** (LEAD, 2026-11-04) — “THE LOOP LIFT OF THE RANK-≤2 YUKAWA (the chronicle archive (web era), 2026-07-01: a radiative flavour ladder — third generation at tree, second at one loop, first at two — run in chat; its result and…”
 
 ## The last landings (CHANGELOG)
 
+- “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
 - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
 - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
 - “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
@@ -121,11 +125,10 @@
 - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
 - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
 - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
-- “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307r: THE COMPARISON STEP BROUGHT FORWARD, AT THE AUTHOR'S WORD).** Its first look compares B1949's lepton-down relations at orders 10 and 15 with data, by a rule sealed in S307q before any look and now published: X = (m_e/m_d)/(m_mu/m_s), no held-out target read, order 5 a control (B1698). The look is sm3's.”
+“LATEST (2026-12-23, S307s: B2048 (NEGATIVE for the reading, by its own sealed rule; data-free)).** At level sixteen the protected waves grow again, to at least 48: ten bundles new at level 16 hold a zero mode under every turn by the record's solver, where the mirror's sign rule had put them before any was solved. By the rule sealed in S307k the reading of the waves as all the object's particles falls; the law that finds them stands, unproved.”
 
 ## Completeness (nothing skipped silently)
 

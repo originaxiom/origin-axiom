@@ -1,0 +1,30 @@
+{
+ "id": "B2048",
+ "verdict": "NEGATIVE",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B2038",
+  "B2045",
+  "B2046"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the builder's census at level 16 (M142, harvest row 2131): the 24 bundles the signs single out, the count of at least 48, and the 14 of rank 30 and 40, which main did not recompute",
+  "the web seat's LIST C (A145, harvest row 2130): the same 24, predicted by the mirror's sign rule before any bundle of level 16 was solved",
+  "the second computation: agy-002's hostile reading of the mirror's index (M107, harvest row 2133), with its own code and its own representations: the formula trace m = -S/2, which puts a protected zero mode in each of the 24 bundles from the characters alone, holds with no failure on 11 bundles of level 4 and 9 of level 8; its proof as written has five gaps"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the Dirac operator on the figure-eight complement twisted by the irreducible flat bundles through the image of its group in SL(2, Z[w]/16) crossed with 2T, with the meridian's U(1) holonomy turned by exp(2 pi i x)",
+  "object": "the reading under test since B2045, that the protected zero modes over all the finite quotients are the object's particles, by the rule sealed in S307k and its level-16 reading fixed with B2046",
+  "reach": "single",
+  "hypotheses": "B2035's collocation solver at B2045's settings; the builder's matrices for the level-16 representations, checked by main (unitary, the knot's relation, irreducible, new at level 16 by a^8); main's recomputation covers the ten of rank 10 of the 24; the count of 48 rests on the builder's census"
+ },
+ "claim_one_line": "AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a zero mode at eigenvalue 0 under every turn by the record's solver, where the mirror's sign rule had put them before any was solved; the count goes 1, 6, 24, 48 and does not stop",
+ "weave_or_thread": "thread (m004)"
+}

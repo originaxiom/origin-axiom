@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1744** |
-| words of findings prose | **1,611,489** |
+| research arcs with findings | **1745** |
+| words of findings prose | **1,612,456** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1744** (100.0 %) |
+| arcs carrying an authored verdict | **1745** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -34,7 +34,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 | verdict | arcs |
 |---|---|
 | PROVED | 1237 |
-| NEGATIVE | 388 |
+| NEGATIVE | 389 |
 | OPEN | 106 |
 | RETRACTED | 13 |
 
@@ -69,9 +69,9 @@ One of each disposition, so the ledger's vocabulary can be checked against real 
 “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime tested and Waldspurger's identity with 24a's central L-values (L(E/K, 1) = 0.5247171448501, a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's pair of its twists by sqrt-3; main's answer sealed before agy-002's blind card, which found the same”  
 `B2047_the_four_bounded_waves_of_level_four_are_half_integral_weight_lifts_of_the_elliptic_curve_24a_over_q_sqrt_3_found_by_main_sealed_and_found_again_blind/FINDINGS.md`
 
-**NEGATIVE — `B1981`** (945 words, 0 locks)  
-“THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  
-`B1981_the_canonical_order_6_shell_read_on_frame_c_at_order_30/FINDINGS.md`
+**NEGATIVE — `B2048`** (967 words, 0 locks)  
+“AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a zero mode at eigenvalue 0 under every turn by the record's solver, where the mirror's sign rule had put them before any was solved; the count goes 1, 6, 24, 48 and does not stop”  
+`B2048_at_level_sixteen_the_protected_waves_grow_again_to_forty_eight_so_by_the_rule_sealed_first_the_waves_as_all_the_objects_particles_fall/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  
 “[RETRACTED 2026-11-13, the same day, by main: the channel norm IS a Kronecker limit, of the shifted lattice at the kernel's shift (B1919); the conclusion below went beyond its fits and is withdrawn; the numbers stand] B1656'S CHANNEL NORM IS NOT THE L-FUNCTION'S KRONECKER COEFFICIENT (SM-C7 step 3, run by main): at three points of the golden geodesic the norm is not alpha log|theta[c](0)| + beta a^2 Im tau + gamma(tau) over 30 characteristics (residual 22-25 on a spread of about 100, while a planted exact relation is recovered to 5e-15), nor log|g| of the Siegel function at c, c+1/2, Jc or Jc+1/2; its geodesic average is not affine in the averaged log|g| (residual 29 on 177). Outcome D: B1917 stands; B1737 section 4's reading fails for the frame's norm; P-384 is not paid by this route. Lead: the analytic torsion of the twisted torus is the Kronecker function, so a determinant-defined channel weight would be supplied by the arithmetic. 0 of 19.”  

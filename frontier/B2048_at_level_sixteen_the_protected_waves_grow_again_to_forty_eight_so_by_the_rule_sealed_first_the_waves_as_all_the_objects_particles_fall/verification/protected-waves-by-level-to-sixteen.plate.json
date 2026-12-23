@@ -1,0 +1,67 @@
+{
+ "plate": "protected-waves-by-level-to-sixteen",
+ "title": "The protected waves by level: one, six, twenty-four, forty-eight",
+ "caption": "The number of Dirac zero modes that stay at eigenvalue 0 under every small turn of the meridian's holonomy, over the irreducible flat bundles through each level of the prime 2 crossed with 2T: by B2045 at levels two and four, at levels eight and sixteen by the builder's census and by main's own recomputation of the bundles it rests on. By the rule sealed before the first turn, a count that keeps growing makes the reading of these waves as the object's particles fall.",
+ "line": "the waves",
+ "data": {
+  "counts": "counts16.json"
+ },
+ "kind": "categories",
+ "categories": [
+  "level 2",
+  "level 4",
+  "level 8",
+  "level 16"
+ ],
+ "x": {
+  "label": "level of the prime 2"
+ },
+ "y": {
+  "label": "protected waves",
+  "scale": "linear"
+ },
+ "series": [
+  {
+   "name": "by B2045 and the census",
+   "values": [
+    {
+     "data": "counts",
+     "path": "census.0.count"
+    },
+    {
+     "data": "counts",
+     "path": "census.1.count"
+    },
+    {
+     "data": "counts",
+     "path": "census.2.count"
+    },
+    {
+     "data": "counts",
+     "path": "census.3.count"
+    }
+   ]
+  },
+  {
+   "name": "by main's own solver",
+   "values": [
+    {
+     "data": "counts",
+     "path": "main.0.count"
+    },
+    {
+     "data": "counts",
+     "path": "main.1.count"
+    },
+    {
+     "data": "counts",
+     "path": "main.2.count"
+    },
+    {
+     "data": "counts",
+     "path": "main.3.count"
+    }
+   ]
+  }
+ ]
+}

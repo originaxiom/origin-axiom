@@ -1,0 +1,39 @@
+{
+ "note": "protected waves by level: levels 2 and 4 by B2045 (main's own); level 8 by the builder's census (24) and main's recomputation (B2046: 6 + 17); level 16 by the builder's census (48) and main's recomputation (B2048: 23 + 10)",
+ "census": [
+  {
+   "level": 2,
+   "count": 1
+  },
+  {
+   "level": 4,
+   "count": 6
+  },
+  {
+   "level": 8,
+   "count": 24
+  },
+  {
+   "level": 16,
+   "count": 48
+  }
+ ],
+ "main": [
+  {
+   "level": 2,
+   "count": 1
+  },
+  {
+   "level": 4,
+   "count": 6
+  },
+  {
+   "level": 8,
+   "count": 23
+  },
+  {
+   "level": 16,
+   "count": 33
+  }
+ ]
+}
