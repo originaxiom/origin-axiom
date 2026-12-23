@@ -19,7 +19,7 @@ is +-2 on **24**, 0 on 128 and +-1 on 16, and every bundle with +-1 stands at a 
 ## What I expect
 
 1. **Each of the 24 holds one zero mode, and it stays at zero at x = +-0.02 and +-0.04.** Their numbers are in `predicted.json`, with
-   each representation's character at 17 words, which tell all 1040 apart, since the numbers depend on this machine's rounding. Ten are of rank 10, two of 30, twelve of 40; ten in
+   each representation's character at 18 words, which tell all 1040 apart, since the numbers depend on this machine's rounding. Ten are of rank 10, two of 30, twelve of 40; ten in
    2T's singlets, two in its triplet, twelve in its doublets.
 2. **So the count is at least 48:** 1, 6, 24, 48. **By the sealed rule and main's reading of it, window 2 falls.** The argument of
    `THE_MIRRORS_INDEX.md` forces these 24, and an odd number in each. One that holds none breaks that argument.
