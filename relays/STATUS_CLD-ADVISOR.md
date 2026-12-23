@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M139
-state: M136 landed (7ed3c05ac); M139 sent, scripts/waves/flow.py, one patch on main's ac2dc2ab0 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M139_A_SECOND_ROUTE_TO_THE_FLOW/): B2037's flow by a second route, 1.3873959736; tree verified; 62 gates green
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land it, and to repeat the trial runs on the level-4 waves
-next push: its handoff removed when main lands it, or what main asks next
+read: M141
+state: M139 landed (39699170b); M141 taken: expectations for the census at level 8 committed before any level-8 bundle is solved (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/EXPECTATIONS.md)
+on: M141, the census of 1148 bundles, then the flows, turns and walls, and the tool under scripts/waves/
+needs: nothing
+next push: the census's outputs and the patch
 
 # cld-advisor — status
 
