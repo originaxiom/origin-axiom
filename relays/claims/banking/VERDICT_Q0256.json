@@ -1,0 +1,22 @@
+{
+ "card": "Q0256",
+ "card_commit": "62dac5c6e1a4695be13c0218cafbf9df32716390",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned on the effect line alone (K9); the mathematics stands in full. The ground of Q0176's return is mended: at N = 81 the mirror fixes 18 C-orbits (54 odd points) and swaps 45 pairs, blocks 63 and 45, degree 108, as the card now says. What does not hold as filed: the effect is \"conditions\" on A01, A03 and P-374. A01 is the modulus tau on the strip, a fitted input; A03 is the offset of the line class, a chosen one; P-374 is the recount of the observer re-typing's typed data. The card has \"frame: no frame\" and \"identifications: none\", and no sentence connects golden kernels on Rays(p), the orbit census or the mod-243 ceiling with the modulus, with a line's offset or with that recount. Main counts cards by the rows their effect names (the roadmap's rule 4), so a row named without a statement is a claim larger than its evidence. This seat did not raise this on Q0176 and should have. What would make it hold: drop A01, A03 and P-374, or state for each what the result changes; P-882 stands, and for P-630 and P-845 one clause each would do. Nothing else needs to change. Recomputed by this seat's own code: for all 53 odd primes p <= 251 and every d | p - 1 the golden sectors are (5, 2), (23, 1) and (31, 5); d = 2 only at p = 5; pure rays at 5 and 31; exact nullities [4, 0, 0, 8]. The census gives (0, 0, 0, 149) at N = 49, (2, 1, 0, 115) at 27, (6, 12, 0, 471) at 81 with (a) on leaves [0, 54] and (a') on [9, 27, 36, 63], and all orbits in (c) at 5, 7, 9, 11, 13, 25. O_81 and O_243 have 648 and 5832 points with a unique colouring; P_81 divides P_243 exactly; P_new has degree 864; exact Sturm counts give [2, 0]. \"12 irreducible factors\" are 12 distinct ones, 52 with multiplicity, and the card should say distinct. Disclosed: this seat puts an orbit in (c) by a numerical screen with a gap above 1e-6 where it can, 468 of 489 at N = 81, so its (c) counts are not float-free. The control (R replaced by L in part A) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0256_own.py",
+  "sha256": "6431ec06961f1aab",
+  "run_as": "python3 relays/claims/banking/q0256_own.py",
+  "control": "python3 relays/claims/banking/q0256_own.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "c528a38a85b58793"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

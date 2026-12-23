@@ -1,0 +1,22 @@
+{
+ "card": "Q0255",
+ "card_commit": "62dac5c6e1a4695be13c0218cafbf9df32716390",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: one step of the proof is false as written, and the effect names two rows the card says nothing about. Everything computable reproduces, and the two grounds of Q0217's return are mended. (1) The false step: \"by Clifford's theorem every non-trivial character fiber chi != 1 of L_m satisfies chi(C(h)) != chi(h)\". L_m / H_m is F_3^2, H_m being the stabiliser of (3, 3, 3), which C fixes; C has order 3, so it fixes a non-zero vector of the dual. On displacements d with d_1 + d_2 + d_3 = 0 the characters omega^(+-(d_1 - d_2)) are fixed by C: 2 of the 8 non-trivial ones, checked at m = 4..9 on the card's own commutators. So C does not move every fibre. What the commutators do show, and this seat checked it, is that each non-trivial chi is not 1 on some [C, g] with g in the layer below; on a fibre that C fixes, such a g shifts C's eigenvalue by a cube root of unity, and fibres that C moves come in threes, so the three eigenvalues are equally frequent either way. The result is right: on the part of l^2 new at level k they have equal multiplicity for k = 4..8. The same sentence stood on Q0217, where this seat read it and did not test it. (2) The effect (K9): \"conditions\" on A01 (the modulus tau on the strip) and A03 (the offset of the line class), with \"frame: no frame\" and \"zero physical identifications\". Nothing on the card bears on either. What would make it hold: replace the sentence by the two-case argument above, and drop A01 and A03, keeping P-882. Recomputed by this seat's own code: step ranks [2, 2, 3, 7, 7, 7, 12], |G_9| = 24 * 3^40, G_k^ab = Z/6 for k >= 3; constant and affine jets [2, 2, 2, 4, 4, 4, 4] and [2, 2, 3, 7, 7, 7, 10] with the scaling the card now gives, 2 quadratic modes at k = 9; K_6 = F_3^7 on all 52488 points; |Fix(C)| = 3 at the points 3 + i 3^(k-1), split [17498, 17495]; Phi onto S_3 x Z_3; W_6, now defined, equal to its six moves, with pi(W_6) = 0 on 2 (x) omega^1 and Q_0 pi(S) Q_0 = 0 exactly; the Clifford displacements spanning F_3^2 for m = 4..9; [J_k, V^2] = 0. The step to all m >= 4 by cubing is read and is sound. The control (no Vieta product) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0255_own.py",
+  "sha256": "0b4dd807e6ff8a54",
+  "run_as": "python3 relays/claims/banking/q0255_own.py",
+  "control": "python3 relays/claims/banking/q0255_own.py --control"
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "3b0c0e891ebbedd8"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
