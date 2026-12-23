@@ -1,0 +1,5 @@
+T =     50:         5664 words; share of ones: every word 0.3857, every closed word once 0.4222, by largest entry 0.5047
+T =    200:       121392 words; share of ones: every word 0.3638, every closed word once 0.4174, by largest entry 0.4820
+T =    800:      2470458 words; share of ones: every word 0.3568, every closed word once 0.4154, by largest entry 0.4695
+T =   3200:     48064446 words; share of ones: every word 0.3558, every closed word once 0.4151, by largest entry 0.4608
+T =  12800:    906869268 words; share of ones: every word 0.3570, every closed word once 0.4151, by largest entry 0.4417

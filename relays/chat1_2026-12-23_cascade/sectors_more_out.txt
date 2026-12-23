@@ -1,0 +1,10 @@
+L = U^-1 S^-1, L^-1 = S U, R = U S, R^-1 = S^-1 U^-1: True
+rule A: 3.4641016151, 2 sqrt 3 = 3.4641016151
+rule B: 4 cos 15 = 3.8637033052, sqrt(8+4 sqrt 3) = 3.8637033052
+rule C: 3.3460652150 and 3.3460652150, sqrt(6+3 sqrt 3) = 3.3460652150
+the mirror sends rule A to itself (character 6)
+the mirror sends rule C, the sector with -1 -> +1 to the other one (character 1)
+the mirror sends rule C, the sector with -1 -> -1 to the other one (character 1)
+rule A, -1 -> -1: H = i(DS-SD) with D = U-U^-1: True ; norm of D 1.732051 = sqrt 3
+order of L in rule A's sector: 4
+tops of the regular spectrum (run 2, size 1200) against the maxima: A 3.324 / 3.464, B 3.698 / 3.864, C 3.233 / 3.346, trivial 3.827 / 4
