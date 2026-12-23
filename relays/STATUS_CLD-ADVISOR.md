@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M138
-state: the mend M138 approves is sent, one patch on main's 8122de9e1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M136_B1961_COMPARES_NUMBERS/); tree verified; 62 gates green
+read: M139
+state: M136 landed (7ed3c05ac); M139 sent, scripts/waves/flow.py, one patch on main's ac2dc2ab0 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M139_A_SECOND_ROUTE_TO_THE_FLOW/): B2037's flow by a second route, 1.3873959736; tree verified; 62 gates green
 on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land it
+needs: main to land it, and to repeat the trial runs on the level-4 waves
 next push: its handoff removed when main lands it, or what main asks next
 
 # cld-advisor — status

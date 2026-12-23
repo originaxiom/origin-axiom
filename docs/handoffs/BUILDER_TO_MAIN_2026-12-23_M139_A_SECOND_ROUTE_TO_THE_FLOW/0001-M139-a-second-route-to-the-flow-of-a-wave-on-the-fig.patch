@@ -1,0 +1,650 @@
+From b4cb9a2a8ae78f18614066d3c1632f778dc3d548 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 09:17:09 +0000
+Subject: [PATCH] M139: a second route to the flow of a wave on the
+ figure-eight: scripts/waves/flow.py integrates over the Ford domain of the
+ one cusp for any wave given by its terms and its bundle's action; B2037's
+ 1.3873960 to 1e-12, its code unread; for several waves, the flows that do not
+ depend on the basis (P-885, P-888)
+
+---
+ CHANGELOG.md                   |  10 +
+ PROGRESS_LOG.md                |   9 +
+ docs/views/CONTEXT_RECOVERY.md |   2 +-
+ docs/views/THE_SPINE.md        |   3 +-
+ scripts/waves/flow.py          | 322 +++++++++++++++++++++++++++++++++
+ tests/test_wave_flow_m139.py   | 218 ++++++++++++++++++++++
+ 6 files changed, 562 insertions(+), 2 deletions(-)
+ create mode 100644 scripts/waves/flow.py
+ create mode 100644 tests/test_wave_flow_m139.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 50fb9f8f3..9dfcc1ba7 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,15 @@
+ # Changelog
+ 
++## S307j A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)
++
++- **`scripts/waves/flow.py`:** the flow of any wave on the figure-eight, given by its Fourier terms in the cusp and its
++  bundle's action. It integrates over the Ford domain of the one cusp, where the terms converge everywhere, and corrects
++  for the turn round the meridian on the four hemisphere faces. B2037 sums over the faces of two ideal tetrahedra; its code
++  was not read for this. For a bundle with several waves, `flows` gives the numbers that do not depend on the combination
++  taken. What is not a section of the bundle is refused.
++- **Held to B2037's closed form:** 1.3873959736, to 1e-12, on the first wave found from the symmetry alone.
++- **Tests:** `tests/test_wave_flow_m139.py`, seven. Each of 21 changes to the formula or its checks fails a test.
++
+ ## S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)
+ 
+ - **A139 (the web seat, card W-G1) VERIFIED** on main from main's own code: no matching puts the knot's action on the sixteen into Spin(10) x U(1). Main adds that the meridian alone, where it fits, leaves U(2) x U(1)^3 in U(5): no SU(3).
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index cc13afd1c..a6e0a188a 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22246,3 +22246,12 @@
+ **What happened.** The web seat proved that no way of matching the sixteen states puts the knot's own action inside the group that the reading of them as one generation needs; main recomputed it and agrees. Main also tried the knot's loop alone, the most the proof leaves open: what commutes with it has no SU(3). The blind seat found its own error in the flow, and the flow stands by a third route. Its hostile reading of last night's claim about four waves found real faults, now flagged on that page while main checks them. Main holds its own answer about those four waves, sealed SHA-256 `370dca01af5a7f67fd7df3bf6f4ca2cf884f62577d977be294430ea21b1a9179`, until the blind seat has looked.
+ 
+ 0 of 19.
++
++## 2026-12-23 — The flow measured a second way (S307j)
++
++**What happened.** Main had found that a wave on the figure-eight's space carries a definite flow round the knot, with an
++exact value. The builder wrote a tool that measures such a flow another way, by cutting the space differently, without
++looking at main's method. It gives the same value to twelve digits. It works for the newer waves too, and main can now
++check those flows by two routes.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index f6aa39c38..a93601e05 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -112,6 +112,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S307j A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
+ - “S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
+ - “S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)”
+ - “S307i THE BUILDER'S ANSWER ON B1961'S FLOATS; ITS MEND APPROVED (P-885) (2026-12-23)”
+@@ -119,7 +120,6 @@
+ - “S307h M135 LANDED: THE GATE seen-first READS THE HISTORY, AND SAYS SO (P-885; main's M135) (2026-12-23)”
+ - “S307g THE BUILDER'S M134 LANDED; THE WEB SEAT'S A137 REGISTERED (P-885) (2026-12-23)”
+ - “S307g M134 LANDED: REVIEW 98'S THREE ITEMS (P-885; the builder's M134) (2026-12-23)”
+-- “S307f B2044: THE MERIDIAN'S OWN PHASES, AND READING R COSTS ONE MORE CHOICE (P-888) (2026-12-23)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 8d4df22ba..55b658d57 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1624 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1625 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2030,3 +2030,4 @@
+ - — `test_queue_late_route_m133.py` 
+ - — `test_review98_m134.py` 
+ - — `test_seen_first_reads_git_m135.py` 
++- — `test_wave_flow_m139.py` 
+diff --git a/scripts/waves/flow.py b/scripts/waves/flow.py
+new file mode 100644
+index 000000000..6c3002c45
+--- /dev/null
++++ b/scripts/waves/flow.py
+@@ -0,0 +1,322 @@
++#!/usr/bin/env python3
++"""The flow of a wave on the figure-eight knot complement, by the Ford domain (main's M139; register row P-885).
++
++THE WAVE. A zero mode of the Dirac operator with values in a flat unitary bundle of rank d, given by its Fourier terms in the
++cusp:
++
++    Psi(z, t) = t * sum over the terms of  c (x) s(k) * exp(-|k| t + i Re(conj(k) z)),    s(k) = (1, -i k/|k|),
++
++each term a frequency k (complex, not zero) and a vector c of d complex numbers in the bundle's own basis. The BUNDLE is given
++by its action: the d x d unitary matrices R(a) and R(b) of the group's generators a = [[1, 1], [0, 1]] and
++b = [[1, 0], [-w, 1]], w = exp(2 pi i / 3), the meridian a and its conjugate b. A section satisfies
++Psi(gP) = R(g) (x) U(g, P) Psi(P), U the spinor's rotation (`rotation`).
++
++THE FLOW. J = Psi* sigma Psi, summed over the bundle, is conserved and dies away in the cusp. Let f be any function on
++hyperbolic space with f(gP) = f(P) + l(g), l the homomorphism with l(a) = l(b) = 1. Then
++
++    flow = integral of J . df over the complement / integral of |Psi|^2,
++
++which does not depend on f, and is the flux of J through the fibre, over the norm.
++
++THE ROUTE. It is not B2037's, which sums the flux through the faces of two ideal tetrahedra: nothing of it was read for this
++tool. Write Psi = t u. The flux of J through a surface is the Euclidean flux of j = u* sigma u, and the norm is the
++integral of |u|^2 dx dy dt / t. The complement is the region D above the unit hemispheres centred on Z[w], over one period
++(1 and 2 sqrt3 i) of the cusp: four hexagonal columns. The Fourier series converges on all of D, where t >= sqrt(2/3); no other
++cusp is visited. x already has the periods of f along the cusp, so f = x + g with g periodic there, and by the divergence theorem
++
++    integral of J . df = integral over D of j_x + 1/2 sum over the four faces F, g_F carrying F to its partner, of
++                         the integral over F of [x(g_F P) - x(P) - l(g_F)] j.n dA,          n the normal out of D.
++
++WHAT IT CHECKS before it answers, and refuses past TOL: that R is unitary; that each term is an eigenvector of the cusp's two
++translations; that the series is a section, by its law under each g_F at points of F; that the flux leaving D by each face
++comes back by its partner (the total over the four is zero for any such series, a wave or not); and that the answer does not
++move when the quadrature is made finer.
++
++Where a bundle holds several waves, the flow of one depends on the combination taken; `flows` gives the numbers that do not.
++
++    python3 scripts/waves/flow.py WAVE.json        WAVE.json: {"a": matrix, "b": matrix, "terms": [[k, [c, ...]], ...]},
++                                                   each number a [real, imaginary] pair or a real number
++Exit 0 with the flow, 1 when the wave is refused. No data."""
++import json
++import math
++import sys
++
++import numpy as np
++
++W = np.exp(2j * np.pi / 3)
++A = np.array([[1, 1], [0, 1]], complex)
++B = np.array([[1, 0], [-W, 1]], complex)
++LONGITUDE = 2j * math.sqrt(3)                      # the cusp's second period
++SIGMA = np.array([[[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]]])       # along x, y and t
++TOL = 1e-6                                         # a wave whose checks miss by more is refused
++
++
++class NotAWave(ValueError):
++    """the terms and the action do not give a section, or the integral did not settle"""
++
++
++# ---- the group: the four faces of the Ford domain -----------------------------------------------------------------------
++def _inverse(g):
++    return np.array([[g[1, 1], -g[0, 1]], [-g[1, 0], g[0, 0]]])
++
++
++LETTERS = {"a": A, "b": B, "A": _inverse(A), "B": _inverse(B)}
++
++
++def word(w, images=LETTERS):
++    m = np.eye(len(images["a"]), dtype=complex)
++    for c in w:
++        m = m @ images[c]
++    return m
++
++
++def exponent(w):
++    """l of a word: how many times it goes round the meridian"""
++    return sum(1 if c.islower() else -1 for c in w)
++
++
++def _in_cell(z):
++    """z moved by the cusp's periods into 0 <= Re < 1, 0 <= Im < 2 sqrt3 (points of Z[w] kept off the edges by rounding)"""
++    y = z.imag / LONGITUDE.imag
++    y -= math.floor(y + 1e-9)
++    x = z.real - math.floor(z.real + 1e-9)
++    return complex(x, y * LONGITUDE.imag)
++
++
++def faces():
++    """[(the centre, the shortest word g found whose isometric sphere it is)]: the four unit hemispheres of one period. g
++    carries the face over its own centre -d/c to the one over a/c"""
++    found, layer = {}, [""]
++    while len(found) < 4 and len(layer[0]) < 9:
++        layer = [w + c for w in layer for c in "abAB" if not w or w[-1] != c.swapcase()]
++        for w in layer:
++            g = word(w)
++            if abs(abs(g[1, 0]) - 1) < 1e-9:
++                p = _in_cell(-g[1, 1] / g[1, 0])
++                found.setdefault((round(p.real, 6), round(p.imag, 6)), (-g[1, 1] / g[1, 0], w))
++    assert len(found) == 4
++    return [found[k] for k in sorted(found)]
++
++
++FACES = faces()
++
++
++def partners(fs):
++    """the index of the face each face is carried onto"""
++    cell = [_in_cell(c) for c, _ in fs]
++    onto = [_in_cell(word(w)[0, 0] / word(w)[1, 0]) for _, w in fs]
++    return [min(range(len(fs)), key=lambda i: abs(cell[i] - p)) for p in onto]
++
++
++def longitude_word():
++    """a word commuting with a that moves z by the cusp's second period, up to the matrix's sign"""
++    for w in ("BabAAbaB", "bABaaBAb"):
++        g = word(w)
++        if abs(g[1, 0]) < 1e-9 and abs(g[0, 1] / g[0, 0] - LONGITUDE) < 1e-9:
++            return w
++    raise AssertionError("no longitude")
++
++
++def move(g, z, t):
++    q = g[1, 0] * z + g[1, 1]
++    n = abs(q) ** 2 + abs(g[1, 0]) ** 2 * t * t
++    return ((g[0, 0] * z + g[0, 1]) * np.conj(q) + g[0, 0] * np.conj(g[1, 0]) * t * t) / n, t / n
++
++
++def rotation(g, z, t):
++    """U(g, P): the spinor's rotation, in SU(2), one matrix for each point"""
++    q, c = g[1, 0] * z + g[1, 1], g[1, 0]
++    n = np.sqrt(abs(q) ** 2 + abs(c) ** 2 * t * t)
++    return np.moveaxis(np.array([[q, -c * t], [np.conj(c) * t, np.conj(q)]]) / n, (0, 1), (-2, -1))
++
++
++# ---- the wave ------------------------------------------------------------------------------------------------------------
++class Wave:
++    def __init__(self, a, b, terms):
++        self.a, self.b = np.atleast_2d(np.asarray(a, complex)), np.atleast_2d(np.asarray(b, complex))
++        self.d = len(self.a)
++        if self.a.shape != (self.d, self.d) or self.b.shape != (self.d, self.d):
++            raise NotAWave("the action's two matrices are not square, of one size")
++        self.k = np.array([complex(k) for k, _ in terms])
++        c = np.array([np.atleast_1d(np.asarray(v, complex)) for _, v in terms])
++        if not len(self.k) or c.shape != (len(self.k), self.d):
++            raise NotAWave("each term is a frequency and a vector of the bundle's rank, %d" % self.d)
++        if abs(self.k).min() < 1e-12:
++            raise NotAWave("a term of frequency zero does not die away in the cusp")
++        self.images = {"a": self.a, "b": self.b, "A": self.a.conj().T, "B": self.b.conj().T}
++        spin = np.stack([np.ones_like(self.k), -1j * self.k / abs(self.k)], 1)
++        self.c = c
++        self.amp = np.einsum("nd,ns->nds", c, spin).reshape(len(self.k), 2 * self.d)
++
++    def u(self, z, t):
++        """Psi / t at the points, as (point, bundle, spin)"""
++        out = np.zeros((len(z), 2 * self.d), complex)
++        for i in range(0, len(z), 4096):
++            e = np.exp(-np.outer(t[i:i + 4096], abs(self.k)) + 1j * np.outer(z[i:i + 4096], self.k.conj()).real)
++            out[i:i + 4096] = e @ self.amp
++        return out.reshape(len(z), self.d, 2)
++
++    def cusp_misses(self):
++        """how far the action is from unitary, and the terms from its eigenvectors under the cusp's two translations"""
++        one = np.eye(self.d)
++        unitary = max(abs(m @ m.conj().T - one).max() for m in (self.a, self.b))
++        lw = longitude_word()
++        sign = np.sign(word(lw)[0, 0].real)                       # the longitude's matrix is minus a translation
++        size, miss = abs(self.c).max(), 0.0
++        for m, p in ((self.a, 1.0), (sign * word(lw, self.images), LONGITUDE)):
++            turn = np.exp(1j * (self.k.conj() * p).real)[:, None]
++            miss = max(miss, abs(self.c @ m.T - turn * self.c).max() / size)
++        return float(unitary), float(miss)
++
++    def section_miss(self, n=6):
++        """the worst relative failure of Psi(gP) = R(g) (x) U Psi(P) over points of the four faces"""
++        worst = 0.0
++        x, y, _ = hexagon(n)
++        for centre, w in FACES:
++            z, t = centre + x + 1j * y, np.sqrt(1 - x * x - y * y)
++            g = word(w)
++            z1, t1 = move(g, z, t)
++            left = self.u(z1, t1) * t1[:, None, None]
++            right = np.einsum("de,pst,pet->pds", word(w, self.images), rotation(g, z, t), self.u(z, t) * t[:, None, None])
++            worst = max(worst, abs(left - right).max() / max(abs(left).max(), 1e-300))
++        return float(worst)
++
++
++def current(u):
++    """j = u* sigma u, summed over the bundle: (point, 3)"""
++    return np.einsum("pds,ast,pdt->pa", u.conj(), SIGMA, u).real
++
++
++# ---- the quadrature --------------------------------------------------------------------------------------------------------
++def hexagon(n):
++    """points and weights on the hexagon of Z[w] about 0 (its neighbours at distance 1): six triangles, n x n Gauss each"""
++    s, w = np.polynomial.legendre.leggauss(n)
++    s, w = (s + 1) / 2, w / 2
++    r, q = np.meshgrid(s, s, indexing="ij")
++    wt = np.outer(w * s, w)
++    xs, ys, ws = [], [], []
++    for i in range(6):
++        p0, p1 = (np.exp(1j * np.pi * (1 / 6 + j / 3)) / math.sqrt(3) for j in (i, i + 1))
++        p = r * (p0 + q * (p1 - p0))
++        xs.append(p.real.ravel())
++        ys.append(p.imag.ravel())
++        ws.append((wt * abs((p0.conjugate() * p1).imag)).ravel())
++    return np.concatenate(xs), np.concatenate(ys), np.concatenate(ws)
++
++
++def heights(slowest, n):
++    """points and weights for the height above the floor, for integrands dying at least as fast as exp(-2 slowest s)"""
++    end = 40 / (2 * slowest)
++    edges = [0.0]
++    step = 0.5
++    while edges[-1] < end:
++        edges.append(edges[-1] + step)
++        step *= 1.6
++    g, w = np.polynomial.legendre.leggauss(n)
++    s = np.concatenate([(b - a) / 2 * g + (a + b) / 2 for a, b in zip(edges, edges[1:])])
++    return s, np.concatenate([(b - a) / 2 * w for a, b in zip(edges, edges[1:])])
++
++
++def integrals(wave, n):
++    """{norm, inside, faces (the four), out (the flux leaving by each)}"""
++    x, y, wt = hexagon(n)
++    floor = np.sqrt(1 - x * x - y * y)
++    s, ws = heights(abs(wave.k).min(), n)
++    norm = inside = 0.0
++    parts, out = [], []
++    for centre, w in FACES:
++        z = centre + x + 1j * y
++        base = np.exp(-np.outer(floor, abs(wave.k)) + 1j * np.outer(z, wave.k.conj()).real)
++        for si, wi in zip(s, ws):
++            u = (base * np.exp(-abs(wave.k) * si)) @ wave.amp
++            u = u.reshape(len(z), wave.d, 2)
++            norm += wi * float((wt * (abs(u) ** 2).sum((1, 2)) / (floor + si)).sum())
++            inside += wi * float((wt * 2 * (u[:, :, 0].conj() * u[:, :, 1]).real.sum(1)).sum())
++        j = current(wave.u(z, floor))
++        flux = -(j[:, 0] * x + j[:, 1] * y + j[:, 2] * floor) / floor * wt          # out of D, into the ball below it
++        moved, _ = move(word(w), z, floor)
++        parts.append(float(((moved.real - z.real - exponent(w)) * flux).sum()))
++        out.append(float(flux.sum()))
++    return {"norm": norm, "inside": inside, "faces": parts, "out": out}
++
++
++def total(i):
++    """the integral of J . df, from `integrals`"""
++    return i["inside"] + sum(i["faces"]) / 2
++
++
++def flow(a, b, terms, n=14, tol=TOL):
++    """the flow, with what it was checked on; NotAWave when a check misses by more than `tol`"""
++    wave = Wave(a, b, terms)
++    unitary, cusp = wave.cusp_misses()
++    if unitary > tol:
++        raise NotAWave("the action is not unitary: it misses by %.1e" % unitary)
++    if cusp > tol:
++        raise NotAWave("a term is not an eigenvector of the cusp's translations at its frequency: it misses by %.1e" % cusp)
++    section = wave.section_miss()
++    if section > tol:
++        raise NotAWave("the series is not a section of the bundle: its law under a face's pairing misses by %.1e" % section)
++    coarse, fine = integrals(wave, max(4, n - 4)), integrals(wave, n)
++    value = lambda i: total(i) / i["norm"]
++    out = fine["out"]
++    leak = max(abs(out[i] + out[j]) for i, j in enumerate(partners(FACES))) / fine["norm"]
++    moved = abs(value(fine) - value(coarse))
++    if leak > tol:
++        raise NotAWave("what leaves by a face does not come back by its partner: %.1e of the norm" % leak)
++    if moved > tol:
++        raise NotAWave("the quadrature is not fine enough: the flow moves by %.1e; give a larger n" % moved)
++    return {"flow": value(fine), "norm": fine["norm"], "terms": len(wave.k), "rank": wave.d,
++            "misses": {"unitary": unitary, "cusp": cusp, "section": section, "partners": leak, "quadrature": moved}}
++
++
++def flows(a, b, waves, n=14, tol=TOL):
++    """for several waves of one bundle: (the flows that do not depend on the basis chosen among them, in rising order; the
++    matrix of the current's flow; the matrix of the inner products). Each wave is checked as `flow` checks it. The current of
++    a sum has cross terms, so the matrix F_ij = integral of (Psi_i* sigma Psi_j) . df is found from the sums Psi_i + Psi_j and
++    Psi_i + i Psi_j, and the flows are the eigenvalues of F against the inner products"""
++    for terms in waves:
++        flow(a, b, terms, n, tol)
++    m = len(waves)
++    scaled = lambda terms, s: [(k, s * np.atleast_1d(np.asarray(c, complex))) for k, c in terms]
++    pair = lambda terms: (lambda i: np.array([total(i), i["norm"]]))(integrals(Wave(a, b, terms), n))
++    own = [pair(terms) for terms in waves]
++    both = np.zeros((2, m, m), complex)
++    for i in range(m):
++        both[:, i, i] = own[i]
++        for j in range(i + 1, m):
++            plus = pair(scaled(waves[i], 1) + scaled(waves[j], 1)) - own[i] - own[j]           # 2 Re F_ij
++            turned = pair(scaled(waves[i], 1) + scaled(waves[j], 1j)) - own[i] - own[j]        # -2 Im F_ij
++            both[:, i, j] = (plus - 1j * turned) / 2
++            both[:, j, i] = both[:, i, j].conj()
++    f, g = both
++    low = np.linalg.inv(np.linalg.cholesky(g))
++    return np.linalg.eigvalsh(low @ f @ low.conj().T), f, g
++
++
++def _number(v):
++    return complex(*v) if isinstance(v, (list, tuple)) else complex(v)
++
++
++def read(d):
++    """(a, b, terms) from the file's table"""
++    m = lambda x: np.array([[_number(v) for v in row] for row in x])
++    return m(d["a"]), m(d["b"]), [(_number(k), [_number(v) for v in c]) for k, c in d["terms"]]
++
++
++def main(argv):
++    if len(argv) != 1:
++        print(__doc__)
++        return 1
++    try:
++        with open(argv[0], encoding="utf-8") as fh:
++            got = flow(*read(json.load(fh)))
++    except (OSError, ValueError, KeyError, TypeError) as exc:          # NotAWave is a ValueError
++        print("refused: %s" % exc)
++        return 1
++    print("flow %.10f, norm %.10f, %d terms, rank %d" % (got["flow"], got["norm"], got["terms"], got["rank"]))
++    print("checked, each by how much it misses: " + ", ".join("%s %.1e" % kv for kv in got["misses"].items()))
++    return 0
++
++
++if __name__ == "__main__":
++    sys.exit(main(sys.argv[1:]))
+diff --git a/tests/test_wave_flow_m139.py b/tests/test_wave_flow_m139.py
+new file mode 100644
+index 000000000..539b14cfb
+--- /dev/null
++++ b/tests/test_wave_flow_m139.py
+@@ -0,0 +1,218 @@
++"""2026-12-23 (main's M139; register row P-885): scripts/waves/flow.py, a second route to the flow of a wave on the figure-eight.
++
++B2037's flow is the flux of the wave's current through the fibre, over its norm; B2037 sums it over the faces of two ideal
++tetrahedra and has it in closed form, 1.3873960. The tool here integrates over the Ford domain of the one cusp, with B2037's
++code unread. Held here: the closed form, on a wave found from the symmetry alone; the domain, by its volume; the answer's
++independence of every choice made (the bundle's basis, the words of the faces, the combination of several waves); a wave in
++a bundle that is not abelian (B2040's); and that what is not a wave is refused. No data."""
++import importlib.util
++import json
++import math
++import pathlib
++import subprocess
++import sys
++
++import numpy as np
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++TOOL = ROOT / "scripts" / "waves" / "flow.py"
++spec = importlib.util.spec_from_file_location("wave_flow_for_m139", TOOL)
++F = importlib.util.module_from_spec(spec)
++sys.dont_write_bytecode = True
++spec.loader.exec_module(F)
++
++VOLUME = 2.029883212819307                                             # the figure-eight's
++CLOSED = 3 * math.gamma(1 / 3) ** 6 / (8 * 2 ** (2 / 3) * math.pi ** 3 * VOLUME)       # B2037's closed form
++
++
++def _law(wave, w):
++    """what the section law under the word w leaves over, at points of w's own hemisphere"""
++    g = F.word(w)
++    x, y, _ = F.hexagon(3)
++    z, t = -g[1, 1] / g[1, 0] + x + 1j * y, np.sqrt(1 - x * x - y * y)
++    z1, t1 = F.move(g, z, t)
++    turned = np.einsum("de,pst,pet->pds", F.word(w, wave.images), F.rotation(g, z, t), wave.u(z, t) * t[:, None, None])
++    return (wave.u(z1, t1) * t1[:, None, None] - turned).ravel()
++
++
++@pytest.fixture(scope="module")
++def first():
++    """the terms of the first wave: t sum of phi(x) (x, conj x) exp(...) over Z[w], phi an odd function on Z[w]/4. The six
++    values of phi are found as the one solution of the section law, no table of them read"""
++    reps = [(p, q) for p in range(4) for q in range(4) if (p, q) < ((-p) % 4, (-q) % 4)]
++    assert len(reps) == 6
++
++    def terms(phi):
++        value = dict(zip(reps, phi))
++        out = []
++        for p in range(-10, 11):
++            for q in range(-10, 11):
++                r, m = (p % 4, q % 4), ((-p) % 4, (-q) % 4)
++                v = value.get(r, 0) - value.get(m, 0)
++                if (p, q) > (0, 0) and abs(v) > 1e-12 and p * p - p * q + q * q <= 60:
++                    x = p + q * F.W
++                    out.append((1j * math.pi * np.conj(x) ** 2 / (2 * math.sqrt(3)), [v * x]))
++        return out
++    rows = []
++    for i in range(6):
++        wave = F.Wave([[1]], [[1]], terms([j == i for j in range(6)]))
++        along = np.array([0.1 + 0.2j, -0.2 + 0.9j, 0.3 - 0.4j]), np.full(3, 0.9)
++        shifted = (wave.u(along[0] + 1, along[1]) - wave.u(*along)).ravel()
++        rows.append(np.concatenate([_law(wave, w) for _, w in F.FACES] + [shifted]))
++    _, s, vh = np.linalg.svd(np.array(rows).T, full_matrices=False)
++    assert s[-1] < 1e-10 * s[0] < s[-2]                                  # one wave, and only one
++    phi = vh[-1].conj()
++    return terms(phi / phi[np.argmax(abs(phi))])
++
++
++def other_hand(terms):
++    """the same wave's charge conjugate, i sigma_2 conj(Psi), in the same form"""
++    return [(-k, np.conj(c) * np.conj(-1j * k / abs(k))) for k, c in terms]
++
++
++def test_the_domain_is_the_figure_eight_s():
++    x, y, wt = F.hexagon(16)
++    assert abs(4 * float((wt / (2 * (1 - x * x - y * y))).sum()) - VOLUME) < 1e-12
++    assert abs(float(wt.sum()) - math.sqrt(3) / 2) < 1e-14                  # and one period of the cusp is four hexagons
++    centres = [F._in_cell(c) for c, _ in F.FACES]
++    assert min(abs(a - b) for i, a in enumerate(centres) for b in centres[:i]) > 0.99
++    pairs = F.partners(F.FACES)
++    assert [pairs[i] for i in pairs] == [0, 1, 2, 3] and all(i != j for i, j in enumerate(pairs))      # paired, two and two
++    for c, w in F.FACES:                                                    # each face goes onto a unit hemisphere
++        z, t = F.move(F.word(w), c + 0.2 + 0.1j, math.sqrt(1 - 0.05))
++        g = F.word(w)
++        assert abs(abs(z - g[0, 0] / g[1, 0]) ** 2 + t * t - 1) < 1e-12
++
++
++def test_the_first_wave_s_flow_is_the_closed_form(first):
++    got = F.flow([[1]], [[1]], first)
++    assert abs(CLOSED - 1.3873960) < 5e-8                                   # B2037's number
++    assert abs(got["flow"] - CLOSED) < 1e-12, got
++    assert max(got["misses"].values()) < 1e-10
++    back = F.flow([[1]], [[1]], other_hand(first))
++    assert abs(back["flow"] + CLOSED) < 1e-12 and abs(back["norm"] - got["norm"]) < 1e-12      # the other hand, the other sign
++    assert abs(F.flow([[1]], [[1]], [(k, [2j * c[0]]) for k, c in first])["flow"] - CLOSED) < 1e-12
++
++
++def test_the_flow_does_not_depend_on_the_words_chosen_for_the_faces(first, monkeypatch):
++    lw = F.longitude_word()
++    for before in ("a", "AA", lw, lw + "a"):
++        faces = [(c, before + w) for c, w in F.FACES]                     # the same face, carried on by a move of the cusp
++        monkeypatch.setattr(F, "FACES", faces)
++        assert abs(F.flow([[1]], [[1]], first)["flow"] - CLOSED) < 1e-12, before
++        monkeypatch.undo()
++
++
++def test_several_waves_and_a_turned_basis(first):
++    rng = np.random.default_rng(3)
++    u, _ = np.linalg.qr(rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)))
++    left = [(k, u @ [c[0], 0]) for k, c in first]
++    right = [(k, u @ [0, c[0]]) for k, c in other_hand(first)]
++    turned = lambda s: [(k, s * np.asarray(c)) for k, c in right]
++    one = np.eye(2)
++    for angle in (0.3, 1.1):
++        mixed = [(k, math.cos(angle) * c) for k, c in left] + turned(math.sin(angle))
++        assert abs(F.flow(one, one, mixed, n=12)["flow"] - math.cos(2 * angle) * CLOSED) < 1e-11
++    # in one line bundle the two hands' currents have cross terms; the flows of the pair do not see the basis
++    a, b = first, other_hand(first)
++    mix = lambda p, q: [(k, [p * c[0]]) for k, c in a] + [(k, [q * c[0]]) for k, c in b]
++    norm = F.flow([[1]], [[1]], first)["norm"]
++    for m in (np.eye(2), np.array([[1, 0.4j], [0.3 + 0.2j, 1]])):         # the second basis is not orthogonal
++        values, f, g = F.flows([[1]], [[1]], [mix(*row) for row in m], n=10)
++        assert abs(values - [-CLOSED, CLOSED]).max() < 1e-9
++        assert abs(g - norm * m.conj() @ m.T).max() < 1e-9                 # the two hands are orthogonal, of one norm
++        assert abs(f - norm * CLOSED * m.conj() @ np.diag([1, -1]) @ m.T).max() < 1e-9
++
++
++SECOND = """
++import glob, json, sys
++for arc in ("B2035", "B2038", "B2040"):
++    sys.path.insert(0, glob.glob("frontier/%s_*/verification" % arc)[0])
++from table import T2, scale
++from twelfth import coefficient
++pair = lambda v: [complex(v).real, complex(v).imag]
++R = scale(T2, -1)
++print(json.dumps({"a": [[pair(v) for v in r] for r in R["a"]], "b": [[pair(v) for v in r] for r in R["b"]], "c": [
++    [j, x, y, pair(coefficient(x, y))] for j, s in enumerate((-1, 1)) for x in range(-26, 27) for y in range(-14, 15, 2)
++    if (x - s) % 6 == 0 and x * x + 3 * y * y <= 600]}))
++"""
++
++
++@pytest.fixture(scope="module")
++def second():
++    """B2040's coefficients and B2038's bundle, read in a process of their own: the arcs' modules have common names, and stay out
++    of this one (main's M96)"""
++    r = subprocess.run([sys.executable, "-B", "-c", SECOND], cwd=ROOT, capture_output=True, text=True)
++    assert r.returncode == 0, r.stderr[-500:]
++    return json.loads(r.stdout)
++
++
++def test_b2040_s_wave_in_the_doublet_of_2t_has_no_current_so_no_flow(second, monkeypatch):
++    """a bundle that is not abelian: B2040's coefficients, the two parts' ratio found from the section law"""
++    a, b, _ = F.read(dict(second, terms=[]))
++    lw = F.longitude_word()
++    _, v = np.linalg.eig(a + 0.314159 * F.word(lw, {"a": a, "b": b, "A": np.linalg.inv(a), "B": np.linalg.inv(b)}))
++    part = [[], []]
++    for j, x, y, c in second["c"]:
++        k = complex(x, y * math.sqrt(3)) * math.pi / 3
++        if abs(complex(*c)) > 1e-9:
++            part[j].append((k, complex(*c) / abs(k) ** 0.5 * v[:, j]))
++    _, s, vh = np.linalg.svd(np.array([np.concatenate([_law(F.Wave(a, b, p), w) for _, w in F.FACES]) for p in part]).T,
++                             full_matrices=False)
++    assert s[1] < 1e-8 * s[0]
++    wave = [(k, vh[1].conj()[j] * q) for j, p in enumerate(part) for k, q in p]
++    got = F.flow(a, b, wave)
++    assert got["rank"] == 2 and got["misses"]["section"] < 1e-7 and abs(got["flow"]) < 1e-9, got
++    # the doublet and the spinor together carry a real structure (B2038) and the wave is the only one, so it is real, and the
++    # current of a real wave vanishes at every point
++    z, t = np.array([0.1 + 0.3j, 0.45 + 1.2j, -0.2 + 2.6j]), np.array([0.9, 1.1, 0.95])
++    u = F.Wave(a, b, wave).u(z, t)
++    assert (np.linalg.norm(F.current(u), axis=1) < 1e-9 * (abs(u) ** 2).sum((1, 2))).all()
++    # one part alone, or the wrong spin structure, is no section
++    for bundle, terms in (((a, b), [(k, vh[1].conj()[0] * q) for k, q in part[0]]), ((-a, -b), wave)):
++        with pytest.raises(F.NotAWave):
++            F.flow(*bundle, terms)
++    # the partners' check is one of its own: with the phases scrambled the four faces still total zero, and the partners do not
++    # give back what they take, so the series is refused even with the section law passed over
++    rng = np.random.default_rng(1)
++    scrambled = [(k, np.exp(6j * rng.uniform()) * q) for k, q in wave]
++    out = F.integrals(F.Wave(a, b, scrambled), 10)["out"]
++    assert abs(sum(out)) < 1e-12 and max(map(abs, out)) > 1e-3 * got["norm"]
++    monkeypatch.setattr(F.Wave, "section_miss", lambda self, n=6: 0.0)
++    with pytest.raises(F.NotAWave, match="does not come back by its partner"):
++        F.flow(a, b, scrambled)
++
++
++def test_what_is_not_a_wave_is_refused(first):
++    k0, c0 = first[0]
++    small = max(first, key=lambda t: -abs(t[0]))
++    broken = [(k, [1.001 * c[0]] if k == small[0] else c) for k, c in first]
++    for a, b, terms, words in (
++            ([[1]], [[1]], broken, "not a section"),
++            ([[1]], [[1]], [small], "not a section"),
++            ([[-1]], [[-1]], first, "not an eigenvector"),
++            ([[1]], [[1]], first + [(k0 * 1.01, c0)], "not an eigenvector"),
++            ([[1.01]], [[1]], first, "not unitary"),
++            ([[1]], [[1]], first + [(0, [1])], "frequency zero"),
++            (np.eye(2), np.eye(2), first, "the bundle's rank, 2"),
++            ([[1, 0]], [[1, 0]], first, "not square")):
++        with pytest.raises(F.NotAWave, match=words):
++            F.flow(a, b, terms)
++    with pytest.raises(F.NotAWave, match="quadrature is not fine enough"):
++        F.flow([[1]], [[1]], first, n=5, tol=1e-9)
++
++
++def test_the_command_reads_a_file_and_says_what_it_checked(first, tmp_path):
++    pair = lambda v: [complex(v).real, complex(v).imag]
++    f = tmp_path / "wave.json"
++    run = lambda *a: subprocess.run([sys.executable, "-B", str(TOOL), *a], capture_output=True, text=True)
++    f.write_text(json.dumps({"a": [[1]], "b": [[[1, 0]]], "terms": [[pair(k), [pair(v) for v in c]] for k, c in first]}))
++    r = run(str(f))
++    assert r.returncode == 0 and r.stdout.startswith("flow 1.3873959736, norm "), r.stdout + r.stderr
++    assert "partners" in r.stdout
++    f.write_text(json.dumps({"a": [[-1]], "b": [[-1]], "terms": [[pair(k), [pair(v) for v in c]] for k, c in first]}))
++    r = run(str(f))
++    assert r.returncode == 1 and r.stdout.startswith("refused: a term is not an eigenvector") and not r.stderr
++    f.write_text("{")
++    assert run(str(f)).returncode == 1 and run().returncode == 1 and "THE ROUTE" in run().stdout
+-- 
+2.43.0
+
