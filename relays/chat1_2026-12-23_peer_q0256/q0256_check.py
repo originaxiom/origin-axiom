@@ -25,6 +25,8 @@ THE CONDITION, written before the first run. The card holds where this seat chec
       in [321725642458145e-13, 36] and none in [321725642458146e-13, 36].
 Nothing in the card's fail clause but the producer's control is left out. Reported: which orders d give a kernel for each prime.
 BEFORE THE RUN: debugged at N = 5, 7 and p = 3, 5, 7 only.
+AFTER THE FIRST RUN (all lines passed; kept as *_first_run.txt): one plant of the control, the level with the wrong sign, could not fail,
+since z -> -z carries one level into the other. It is replaced; nothing else is changed.
 """
 import itertools
 import sys
@@ -126,10 +128,10 @@ def sums(W, C, Ci, m):
     return neu, ch
 
 
-def quotient_possible(neu, ch, f):
+def quotient_possible(neu, ch, f, two=2):
     """could the neutral eigenvalues, halved, be the charged ones and f more? the elementary functions beyond f must vanish"""
     from fractions import Fraction as F
-    s = [F(a, 2 ** (k + 1)) - b for k, (a, b) in enumerate(zip(neu, ch))]
+    s = [F(a, two ** (k + 1)) - b for k, (a, b) in enumerate(zip(neu, ch))]
     e = [F(1)]
     for k in range(1, len(s) + 1):
         e.append(sum((-1) ** (i - 1) * e[k - i] * s[i - 1] for i in range(1, k + 1)) / k)
@@ -149,7 +151,7 @@ def big_prime(skip):
 QS = [big_prime(0), big_prime(1)]
 
 
-def charpolys(W, c, q):
+def charpolys(W, c, q, two=2):
     """(h, S_1) modulo q: the neutral polynomial at 2x over 2^d_0, and the charged one"""
     w3 = next(x for x in (pow(a, (q - 1) // 3, q) for a in range(2, 50)) if x != 1)
     n = len(c)
@@ -179,11 +181,12 @@ def charpolys(W, c, q):
             if size[a] == 3 and size[b] == 3:
                 B[pos[a]][pos[b]] = (B[pos[a]][pos[b]] + v * wp[pw[j]]) % q
     p = flint.nmod_mat(A, q).charpoly()
-    x2 = [int(p[k]) * pow(2, k, q) * pow(pow(2, d0, q), -1, q) % q for k in range(d0 + 1)]
+    x2 = [int(p[k]) * pow(two, k, q) * pow(pow(two, d0, q), -1, q) % q for k in range(d0 + 1)]
     return flint.nmod_poly(x2, q), flint.nmod_mat(B, q).charpoly() if d1 else None
 
 
 def census(N, plant=None):
+    two = 1 if plant == "half" else 2                                        # the plant: neutral eigenvalues not halved
     (x, y, z), l, r, c = moves(N)
     n = N ** 3
     G = sps.coo_matrix((np.ones(2 * n), (np.concatenate([np.arange(n)] * 2), np.concatenate([l, r]))), shape=(n, n))
@@ -191,8 +194,6 @@ def census(N, plant=None):
     order = np.argsort(lab, kind="stable")
     cut = np.searchsorted(lab[order], np.arange(m + 1))
     lev = (x * x + y * y + z * z - x * y * z) % N
-    if plant == "level":
-        lev = (x * x + y * y + z * z + x * y * z) % N
     cat, where, full = {"a": 0, "a'": 0, "b": 0, "c": 0}, {"a": set(), "a'": set()}, 0
     loc = np.empty(n, int)
     for k in range(m):
@@ -209,13 +210,13 @@ def census(N, plant=None):
         if f <= 3:
             deg = f + 3
             neu, ch = sums(W, C, Ci, deg)
-            if not quotient_possible(neu, ch, f)[0]:
+            if not quotient_possible(neu, ch, f, two)[0]:
                 cat["c"] += 1
                 continue
         full += 1
         res = []
         for q in QS:
-            h, S = charpolys(W, co, q)
+            h, S = charpolys(W, co, q, two)
             quo, rem = divmod(h, S)
             if any(int(v) for v in rem.coeffs()):
                 res.append("c")
@@ -330,9 +331,8 @@ def main():
     if "--control" in sys.argv:
         h, _, _ = golden(31)
         got = {"golden primes 5 and 29 asked": not [p for p, d, *_, e in h if d > 1 and e] == [5, 29]}
-        cat, where, _, _ = census(27, plant="level")
         ref = census(27)
-        got["level with the wrong sign"] = where != ref[1]
+        got["neutral eigenvalues not halved"] = census(27, plant="half")[0] != ref[0]
         got["one (a) orbit fewer asked at 27"] = ref[0] != (1, 1, 0, 116)
         got["ceiling moved by 1e-13"] = not ceiling("sturm")[0]
         print("CONTROL: each planted fault fails its line:", all(got.values()), got)

@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: False {'golden primes 5 and 29 asked': True, 'level with the wrong sign': False, 'one (a) orbit fewer asked at 27': True, 'ceiling moved by 1e-13': True}
