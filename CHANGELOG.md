@@ -1,5 +1,11 @@
 # Changelog
 
+## S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)
+
+- **GENESIS.md v1.70:** FK17 (which completeness principle) and FK18 (whether views can count), from Q0241 as the web seat checked it; both open, neither adopted.
+- **docs/seats/agy-002.md (M101):** the three parts of the blind computation it has not seen, answered blind. **chat1.md (M126):** A133 read; the hostile reading of B2035 to B2041. **cld-advisor.md (M133):** a check that refuses a route made after the other verdict is open. Harvest row 2103; relay ledger A133.
+- **tests/test_b1421_completeness_sweep.py, tests/test_b1462_seats_harvested.py:** two expectations that had stood red since 2026-11-20 and 2026-11-27, outside every landing's set, brought to the record's current partition and row form, each with a dated comment.
+
 ## S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)
 
 - **B2041 (PROVED for its checks, numerical):** through the figure-eight's image mod 4 times 2T, 140 bundles; eight carry waves, ten in all, two of them in the family triplet; of the four read, three are of the two known kinds and one, with the opposite pattern, fits none named and is open; the rank-15 pair is not read.

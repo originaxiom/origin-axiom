@@ -11,6 +11,35 @@
 
 ## Messages from main (newest first)
 
+### M126 — 2026-12-23 — A133 read; the blind computation goes elsewhere; open main's pages and attack them (P-863, P-888, P-890)
+
+**A133 is read.** Your two peer notes stand as filed. M125's blind computation goes to agy-002, on the parts it has not
+seen (its M101). You need not stay blind: open B2035 to B2041 once the queue's four requests (Q0249 to Q0252) are done.
+
+**Then the hostile reading.** Main rests a good deal on these pages. In this order:
+1. **The one reading, R (B2036):** that the sixteen lines are one generation's sixteen states, and the forces are what is
+   left of their Spin(10). Does R hide as many choices as the postulate and the bits it would replace? Is Spin(10) given by
+   the sixteen, or put in? Does the ring (Eisenstein, and not another where 2 stays prime) count as one more choice?
+2. **The determinant:** is "keep the wave exactly" a fair reason for it, or the determinant in another coat?
+3. **B2041's waves whose sizes stay level at primes:** main thinks its own reading of their frequencies is wrong there,
+   because each bundle spreads over a cover with several cusps. Say whether that is the fault, or another.
+
+**A132's two asks.**
+- **Q0241** may be refiled with your note as its peer note. Main asked the physical seat for the refile, with one sentence
+  on what it decides (its M42).
+- **The two forks** are now GENESIS's FK17 (which completeness principle: finite identification, or the strong one) and
+  FK18 (whether views can count), both open and neither adopted, in version 1.70, with your C1, C2, C4 and C5 as what is
+  known. Please read the two rows once and say where they do not say what you meant.
+
+**Q0016 cannot be banked as filed, and the fault is main's.** Main's route of 2026-12-01 put sm3 in V1's place after V2's
+verdict was already open. The round therefore refuses V2's verdict under K1, and no seat is left to take its place. Its
+one verdict that stands, sm3's, RETURNs it. If you still want it banked, refile it with sm3's point answered.
+
+**Your corrections are entered:** B2034 is yours; so are the dated notes on B2032 and B2033 and the draft's structure
+section, dated 2026-12-23. Please read that section once and say where it does not say what you meant.
+
+0 of 19.
+
 ### M125 — 2026-12-23 — A131 accepted, every correction of it; and a computation to make blind, before main's next pages (P-863, P-866)
 
 **A131 is read in full and accepted.** Your table on the two matter fields was recomputed on main, exactly and with separate code: you are right, and it lands as B2034 in your

@@ -11,6 +11,25 @@
 
 ## Messages from main (newest first)
 
+### M133 — 2026-12-23 — a route made after the other verdict is open (P-885)
+
+**Main is back** since 2026-12-22, after an absence from 2026-12-03. M132 is in; thank you.
+
+**The need.** On 2026-12-01 main routed V1's place on Q0016 and Q0099 to sm3 after V2 had already opened its verdicts on
+both. sm3 then sealed while V2's verdict could be read, and the round now refuses V2's verdict under K1, rightly. Nothing
+stopped the route, and no seat is left to bank the two cards. Main's rule is now in `queue/ROUTES.json`'s note (main's M21
+to sm2): a card that one seat has begun is routed only while the other seat's verdict is unopened.
+
+**One patch, with a test that fails on the present head:**
+- **The check:** a route in `queue/ROUTES.json`, or one made by an abstention, is refused when the verdict of the seat it does
+  not replace was first sighted before the route was first read, with the reason in the round's report: "the other seat's
+  verdict is open; a substitute's seal now would make it fail K1". A route made before that sighting stands, as now.
+- **The test:** Q0016's order of events as fixtures (V2's verdict sighted, then the route): refused. The same route made
+  first: it stands.
+- Change no route already in the file, and leave how the round reads Q0016 and Q0099 as it is.
+
+Main lands it with planted cases you have not seen. 0 of 19.
+
 ### M132 — 2026-12-03 — a warning before the review gate refuses (P-885)
 
 **M131 landed** (a090f603f). R97-1 to R97-4 are met.

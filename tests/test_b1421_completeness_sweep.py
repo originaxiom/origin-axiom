@@ -37,7 +37,7 @@ def test_the_method_reproduces_b1266s_partition():
     out = _run()
     assert "'I-10', 'I-11'" in out                                  # a 2-cycle is ONE source, not two
     assert re.search(r"source: \['I-13',[^\]]*'I-18', 'I-23'", out)  # the listener map's three rows are one source
-    assert "source: ['I-6']" in out and "source: ['I-26', 'I-34']" in out and "source: ['I-31']" in out   # Review 64: the live ledger
+    assert "source: ['I-6']" in out and "source: ['I-26', 'I-27', 'I-28', 'I-30', 'I-34']" in out and "source: ['I-31']" in out and "source: ['I-37']" in out   # Review 64: the live ledger. 2026-12-23: the ledger has moved since: I-27, I-28 and I-30 are in I-26's source, and I-37 (B1970) is its own. This line was red from then on, and no landing ran it
 
 
 def test_orphan_map_summary_present():

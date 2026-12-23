@@ -22160,3 +22160,9 @@ No size of the Standard Model is fixed. 0 of 19.
 - The banking seat's five questions are answered. Two of its refusals were main's doing, a route made on 1 December, and are said so.
 
 No size is fixed. 0 of 19.
+
+## 2026-12-23 — Two forks named; the blind check passed on (S307c)
+
+**What happened.** The web seat could not make the blind computation asked of it, because a filter on its side stopped it. The parts another seat has not yet seen go to that seat, and the web seat turns to the hostile reading. The foundations page now names two open choices that the web seat found when checking the physical seat's card on a first distinction: which completeness principle, and whether views can count. Neither is adopted. The builder is asked for a check so that main's routing mistake of 1 December cannot recur.
+
+0 of 19.
