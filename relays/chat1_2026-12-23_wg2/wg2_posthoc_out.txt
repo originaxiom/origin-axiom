@@ -1,0 +1,4 @@
+1. relation abABaBAbaB ; homology of the index-5 subgroup: rank 3, torsion [] ; modulo A's 3 cycles: rank 0, torsion []
+2. pairs 5120 ; elements on whose cyclic group the class vanishes, by the order of the permutation: {1: 1, 5: 1024}
+   copies of D_5 on which it vanishes, through each of the first 4 elements of order 5: 0 generating pairs in all
+   A and its conjugates among the elements of permutation order 2 where it vanishes: False ; orders in the theta lift of those elements: []
