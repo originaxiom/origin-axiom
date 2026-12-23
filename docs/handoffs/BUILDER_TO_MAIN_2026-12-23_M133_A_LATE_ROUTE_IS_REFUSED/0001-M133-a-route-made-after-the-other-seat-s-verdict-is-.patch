@@ -1,0 +1,576 @@
+From 21d37c069033cd10a2a5540991e77814467d7778 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 03:09:31 +0000
+Subject: [PATCH] M133: a route made after the other seat's verdict is open is
+ refused, main's or an abstention's: a substitute's seal then would make that
+ verdict fail K1; one read before it stands; the round keeps when it first
+ read a route (P-885)
+
+---
+ CHANGELOG.md                        |  14 ++
+ PROGRESS_LOG.md                     |   9 ++
+ docs/views/CONTEXT_RECOVERY.md      |   2 +-
+ docs/views/THE_SPINE.md             |   6 +-
+ queue/README.md                     |  11 +-
+ scripts/queue/banking.py            |  53 ++++++-
+ scripts/queue/intake.py             |  18 ++-
+ scripts/queue/land.py               |  14 +-
+ scripts/queue/queue_schema.py       |   3 +-
+ scripts/seats/listen.py             |   9 +-
+ tests/test_queue_late_route_m133.py | 235 ++++++++++++++++++++++++++++
+ 11 files changed, 354 insertions(+), 20 deletions(-)
+ create mode 100644 tests/test_queue_late_route_m133.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 070b894aa..552902105 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,19 @@
+ # Changelog
+ 
++## S307c A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; main's M133) (2026-12-23)
++
++- **`scripts/queue/banking.py`:** `route_problems` takes the sighting log and refuses a route, main's or an abstention's,
++  when the verdict of the seat it does not replace was sighted before the round first read the route: "the other seat's
++  verdict is open; a substitute's seal now would make it fail K1", with both times. A route read before that sighting
++  stands. The round, the landing tool (`scripts/queue/land.py`) and the listener (`scripts/seats/listen.py`) all read it.
++- **When a route was first read:** `scripts/queue/intake.py` writes it in the card's history the first time it reads a
++  route of main's that stands ("routed by queue/ROUTES.json: ..."), as it has done for an abstention's since M114. A route
++  read before this patch is dated by the first file of the substitute's the round sighted on the card. The round sights
++  the other seat's files before it reads a route, so a verdict that arrives in the same round counts as open.
++- **`queue/ROUTES.json` is unchanged,** and so is how each of the 80 live routes reads. The routes of Q0016 and Q0099 are
++  the only two the check would refuse; they are kept as they were, each by the blob of the verdict it came after.
++- **Tests:** `tests/test_queue_late_route_m133.py`, eight. All fail on main's head. `queue/README.md` states the rule.
++
+ ## S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)
+ 
+ - **GENESIS.md v1.70:** FK17 (which completeness principle) and FK18 (whether views can count), from Q0241 as the web seat checked it; both open, neither adopted.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index f109d0e1f..65e4cb6e2 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22166,3 +22166,12 @@
+ **What happened.** The web seat could not make the blind computation asked of it, because a filter on its side stopped it. The parts another seat has not yet seen go to that seat, and the web seat turns to the hostile reading. The foundations page now names two open choices that the web seat found when checking the physical seat's card on a first distinction: which completeness principle, and whether views can count. Neither is adopted. The builder is asked for a check so that main's routing mistake of 1 December cannot recur.
+ 
+ 0 of 19.
++
++## 2026-12-23 — A stand-in is not named too late (S307c)
++
++**What happened.** Two checkers work on each result without seeing each other's answer. On 1 December main named a
++stand-in for one of them on two results after the other's answer was already open, so the two results could never be
++finished. The queue now refuses a stand-in named that late, and says why. One named in time stands as before. Nothing
++already named changes.
++
++0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index cc013e13b..3d71354a0 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -111,6 +111,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S307c A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; main's M133) (2026-12-23)”
+ - “S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)”
+ - “S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)”
+ - “S307a ONE WAVE, AND A SECOND (B2034 TO B2040; P-888, P-889, P-890) (2026-12-23)”
+@@ -118,7 +119,6 @@
+ - “S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)”
+ - “S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)”
+ - “S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)”
+-- “S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 08fceea6c..8795ec855 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1621 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1622 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2024,3 +2024,7 @@
+ - — `test_queue_dependency_names_m129.py` 
+ - — `test_review97_m131.py` 
+ - — `test_review_warning_m132.py` 
++
++## 2026-12-23
++
++- — `test_queue_late_route_m133.py` 
+diff --git a/queue/README.md b/queue/README.md
+index f66cfeaa3..b3d7f51a7 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -165,7 +165,14 @@
+ - produced the card;
+ - peered it (the card's PEERED entry names its branch);
+ - is named by the card as built on (its `premises on main` name the seat, or a card of the seat's);
+-- is the other banking seat.
++- is the other banking seat;
++- **[ADDED 2026-12-23 (main's M133):]** comes after the other seat's verdict is open: "the other seat's verdict is open; a
++  substitute's seal now would make it fail K1". The verdict of the seat the route does not replace was sighted before the
++  round first read the route, or in that round. A route read before that sighting stands. When the round first reads a
++  route of main's that stands, it writes so in the card's history ("routed by queue/ROUTES.json: V1 is <code> on <branch>
++  in place of <code>"), and that entry's time is the route's. For a route read before M133, its time is the first
++  sighting of a file of the substitute's on the card. The routes of Q0016 and Q0099, which gave the rule, are read as
++  they were.
+ 
+ A card routed twice is routed by neither. The landing tool derives a routed card with its substitute, and refuses a
+ route the round would refuse. The listener asks the substitute, and not the seat it replaces. [2026-12-01, Review 92;
+@@ -189,7 +196,7 @@
+     winning, so the substitute's listener asks it.
+ - **Else the report lists the abstention for main**, with the problem:
+   - no substitute is named;
+-  - the route is refused, for any of the four reasons above;
++  - the route is refused, for any of the five reasons above;
+   - the file's form is wrong (not JSON, another card, another seat, no reason);
+   - V1 and V2 both abstain, so neither seat banks the card;
+   - the other seat abstains after a route was made.**]**
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index 8d2ba6fef..8cb4729ff 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -348,9 +348,56 @@
+     return out, bad
+ 
+ 
+-def route_problems(rec, route, card_text, cards, the_seats):
++# ADDED 2026-12-23 (main's M133): a route made after the other seat's verdict is open does not stand. On 2026-12-01 main
++# routed V1's place on Q0016 and Q0099 to sm3 after V2's verdicts on both were sighted; sm3 then sealed while V2's verdict
++# could be read, and K1 refuses V2's verdict for ever. The time a route was first read is the round's own: the entry the
++# round writes in the card's history when it first reads the route and it stands (an abstention's route has had one since
++# M114), or, for a route read before M133, the first file of the substitute's the round sighted on the card, since it
++# looks at a substitute's branch only under a route.
++LATE = "the other seat's verdict is open; a substitute's seal now would make it fail K1"
++MAIN_ROUTED = re.compile(r"routed by queue/ROUTES\.json: (V1|V2) is (\S+) on (\S+) in place of (\S+)")
++# The two routes of 2026-12-01, by the blob of the verdict they came after: they are read as they were (main's M133).
++READ_BEFORE_M133 = {"Q0016": "2fb3e0c83883fce87dd2beb8c23c4a09307b8c83",
++                    "Q0099": "6a503b65c4d62ec60448922b7e225a3586e5d68a"}
++
++
++def main_routed_note(route, the_seats):
++    """the history's note of a route of main's the round reads for the first time, and that stands"""
++    return "routed by %s: %s is %s on %s in place of %s" % (
++        ROUTES_REL, route["replaces"], route["code"], route["branch"], the_seats[route["replaces"]]["code"])
++
++
++def route_read_at(rec, route, entries):
++    """when the round first read this route (the same place, code and branch), or None when it has not"""
++    at = [e["at"] for e in rec.get("history") or [] if e.get("status") == "AT_BANKING" and e.get("by") == "runner"
++          for m in [MAIN_ROUTED.match(str(e.get("note") or "")) or ABSTAINED.match(str(e.get("note") or ""))]
++          if m and m.group(1, 2, 3) == (route["replaces"], route["code"], route["branch"])]
++    files = set(paths(route["card"]).values())
++    at += [e["at"] for e in entries if e.get("branch") == route["branch"] and e.get("path") in files]
++    return min(at) if at else None
++
++
++def late_problems(rec, route, entries, the_seats):
++    """[the reason] when the verdict of the seat the route does not replace was first sighted before the route was first
++    read, else []. A route not read yet is late as soon as that verdict is sighted"""
++    v = "V2" if route["replaces"] == "V1" else "V1"
++    cid, branch = route["card"], (the_seats.get(v) or {}).get("branch")
++    opened = [e for e in entries if e.get("branch") == branch and e.get("path") == paths(cid)["verdict"]]
++    if not opened or READ_BEFORE_M133.get(cid) == opened[0].get("blob"):
++        return []
++    read = route_read_at(rec, route, entries)
++    if read is not None and read <= opened[0]["at"]:
++        return []
++    return ["%s (%s's verdict was first sighted at %s, and the route %s)" % (
++        LATE, v, opened[0]["at"], "was first read at %s" % read if read else "had not been read")]
++
++
++# CHANGED 2026-12-23 (main's M133): `entries`, the sighting log, for the late route. It read:
++# def route_problems(rec, route, card_text, cards, the_seats):
++def route_problems(rec, route, card_text, cards, the_seats, entries=None):
+     """why a route cannot stand for this card: its substitute produced the card, peered it, or is named by the card as
+-    built on (its premises on main name the seat, or a card of the seat's), or is the other banking seat"""
++    built on (its premises on main name the seat, or a card of the seat's), or is the other banking seat; or, read against
++    the sighting log `entries`, the other seat's verdict was open before the route was first read (late_problems)"""
+     bad = []
+     code, branch = route["code"], route["branch"]
+     if code == rec["seat_code"]:
+@@ -367,7 +414,7 @@
+     other = the_seats.get("V2" if route["replaces"] == "V1" else "V1") or {}
+     if code == other.get("code") or branch == other.get("branch"):
+         bad.append("its substitute is the other banking seat")
+-    return bad
++    return bad + (late_problems(rec, route, entries, the_seats) if entries is not None else [])
+ 
+ 
+ # ADDED 2026-12-02 (main's M114): a banking seat that abstains under D8 says so in a file of its own, on its banking
+diff --git a/scripts/queue/intake.py b/scripts/queue/intake.py
+index ba475339c..a2d7f3f03 100644
+--- a/scripts/queue/intake.py
++++ b/scripts/queue/intake.py
+@@ -948,7 +948,12 @@
+                 cid, v, " ".join(d["why"].split())))
+             continue
+         route = {"card": cid, "replaces": v, "code": sub["code"], "branch": sub["branch"], "why": d["why"]}
+-        why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
++        # ADDED 2026-12-23 (main's M133): the other seat's files are sighted before the route is read, so a verdict open by
++        # this round is seen to be open
++        for e in BK.sightings(root, entries, cid, {o: s for o, s in all_seats.items() if o != v}, at):
++            new_lines.append(e)
++            entries = entries + [e]
++        why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats, entries)
+         if why:
+             report.append("%s: %s abstains (%s), and its route to %s on %s is refused: %s: for main" % (
+                 cid, v, " ".join(d["why"].split()), sub["code"], sub["branch"], "; ".join(why)))
+@@ -968,10 +973,17 @@
+         the_seats = all_seats
+         route = routes.get(cid)
+         if route:
+-            why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
++            # ADDED 2026-12-23 (main's M133): as above, the other seat's files are sighted before the route is read
++            for e in BK.sightings(root, entries, cid, {o: s for o, s in all_seats.items() if o != route["replaces"]}, at):
++                new_lines.append(e)
++                entries = entries + [e]
++            why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats, entries)
+             if why:
+                 report.append("%s: its route in %s is refused: %s" % (cid, BK.ROUTES_REL, "; ".join(why)))
+             else:
++                # ADDED 2026-12-23 (main's M133): the round keeps when it first read a route of main's that stands
++                if BK.route_read_at(rec, route, entries) is None:
++                    _move(rec, "AT_BANKING", BK.main_routed_note(route, all_seats), at)
+                 the_seats = BK.seats_for(all_seats, route)
+                 report.append("%s at banking: %s is %s on %s in place of the seat of queue/BANKING_SEATS.json (%s)"
+                               % (cid, route["replaces"], route["code"], route["branch"], BK.ROUTES_REL))
+@@ -1046,7 +1058,7 @@
+             if _hours(since, at) >= SPLIT_HOURS:
+                 route = routes.get(cid)
+                 seats = BK.seats_for(all_seats, route) if route and all_seats and not BK.route_problems(
+-                    rec, route, _card_text(root, rec) or "", cards, all_seats) else all_seats
++                    rec, route, _card_text(root, rec) or "", cards, all_seats, entries) else all_seats
+                 got = returning_reason(root, cid, seats or {})
+                 quoted = ("%s's %s: %s" % got) if got else "the returning verdict could not be read on its branch"
+                 _move(rec, "RETURNED", ("%s: %d hours after the split of %s, %s names no settlement; %s" % (
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index 4732f7fa8..6898e16a6 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -304,12 +304,8 @@
+     all_cards = _queue_cards(clone, queue_dir)
+     route = BK.card_routes(BK.read_routes(pathlib.Path(clone, BK.ROUTES_REL))[0], {cid: rec},
+                            BK.named_in_routes(pathlib.Path(clone, BK.ROUTES_REL))).get(cid)
+-    if route:
+-        text0 = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"])) or ""
+-        why = BK.route_problems(rec, route, text0, all_cards, seats)
+-        if why:
+-            return ["its route in %s does not stand: %s" % (BK.ROUTES_REL, "; ".join(why))], None
+-        seats = BK.seats_for(seats, route)
++    # CHANGED 2026-12-23 (main's M133): the sighting log is read before the route, which is read against it; the route's
++    # check stood here
+     if queue_dir:
+         f = pathlib.Path(queue_dir, "SIGHTINGS.jsonl")
+         log = f.read_text(encoding="utf-8") if f.is_file() else None
+@@ -323,6 +319,12 @@
+     entries, bad = BK.CU.read_log(log)
+     if bad:
+         return ["the queue's sighting log does not hold its form"], None
++    if route:
++        text0 = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"])) or ""
++        why = BK.route_problems(rec, route, text0, all_cards, seats, entries)
++        if why:
++            return ["its route in %s does not stand: %s" % (BK.ROUTES_REL, "; ".join(why))], None
++        seats = BK.seats_for(seats, route)
+     text = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"]))
+     if text is None:
+         return ["the card cannot be read at its commit on the clone"], None
+diff --git a/scripts/queue/queue_schema.py b/scripts/queue/queue_schema.py
+index aa58be5e8..fc694f7a3 100644
+--- a/scripts/queue/queue_schema.py
++++ b/scripts/queue/queue_schema.py
+@@ -58,7 +58,8 @@
+     "REPRODUCED": ("OFFERED", "WITHDRAWN"),
+     "OFFERED": ("OFFERED", "PEERED", "AT_BANKING", "NOT_BANKED", "WITHDRAWN"),   # a re-offer; a note; the time out
+     "PEERED": ("AT_BANKING", "NOT_BANKED", "WITHDRAWN"),   # the peer's note is recorded and the card goes on
+-    # CHANGED 2026-12-02 (main's M114): AT_BANKING to AT_BANKING, the runner's note of a route an abstention made. It read:
++    # CHANGED 2026-12-02 (main's M114): AT_BANKING to AT_BANKING, the runner's note of a route an abstention made, or
++    # [2026-12-23, main's M133] of a route of main's when the round first reads it. It read:
+     # "AT_BANKING": ("VERIFIED", "RETURNED", "REFUSED", "SPLIT", "WITHDRAWN"),
+     "AT_BANKING": ("AT_BANKING", "VERIFIED", "RETURNED", "REFUSED", "SPLIT", "WITHDRAWN"),
+     "SPLIT": ("VERIFIED", "RETURNED", "REFUSED", "WITHDRAWN"),
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index dc73d8503..2dc6e6ec5 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -325,7 +325,9 @@
+     return m
+ 
+ 
+-def round_banking(seats_text, routes_text, cards, card_text):
++# CHANGED 2026-12-23 (main's M133): `entries`, the queue's sighting log, so that a route made after the other seat's
++# verdict is open asks no one, as the round refuses it. It read: def round_banking(seats_text, routes_text, cards, card_text):
++def round_banking(seats_text, routes_text, cards, card_text, entries=None):
+     """(main's M104 point 1) (banking seats, routes) as the round reads them: the seats by banking.seats, the routes by
+     banking.read_routes (a card routed twice is routed by neither), each route kept only where banking.route_problems
+     finds nothing, as the round keeps it; no route holds while the seats are not both named. `card_text(cid)` gives the
+@@ -339,7 +341,8 @@
+     held = {}
+     for cid, route in sorted(routes.items()):
+         rec = cards.get(cid)
+-        if the_seats and isinstance(rec, dict) and not BK.route_problems(rec, route, card_text(cid) or "", cards, the_seats):
++        if the_seats and isinstance(rec, dict) and not BK.route_problems(rec, route, card_text(cid) or "", cards, the_seats,
++                                                                         entries):
+             held[cid] = route
+     return the_seats, held
+ 
+@@ -437,7 +440,7 @@
+     def claim(cid):
+         rc3, text, _ = git("show", "%s:queue/claims/%s.md" % (ref, cid), cwd=cwd)
+         return text if rc3 == 0 else ""
+-    banking, routes = round_banking(bk if rc == 0 else None, rt if rc2 == 0 else None, cards, claim)
++    banking, routes = round_banking(bk if rc == 0 else None, rt if rc2 == 0 else None, cards, claim, entries)
+     asks = queue_asks(cards, entries, code, banking, routes)
+     # main's M87 D: the round's notices that concern the seat
+     rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)
+diff --git a/tests/test_queue_late_route_m133.py b/tests/test_queue_late_route_m133.py
+new file mode 100644
+index 000000000..b957d4457
+--- /dev/null
++++ b/tests/test_queue_late_route_m133.py
+@@ -0,0 +1,235 @@
++"""2026-12-23 (main's M133; register row P-885): a route made after the other seat's verdict is open does not stand.
++
++On 2026-12-01 main routed V1's place on Q0016 and Q0099 to the substitute after V2's verdicts on both had been sighted. The
++substitute then sealed while V2's verdict could be read, and the round refuses V2's verdict under K1 for ever, so no seat
++is left to bank the two cards. A route in queue/ROUTES.json, or one an abstention makes, is now refused when the verdict of
++the seat it does not replace was first sighted before the round first read the route; a route read before that sighting
++stands. The round keeps when it first read a route of main's in the card's history, as it does an abstention's (M114).
++The round, the landing tool and the listener read this through banking.route_problems."""
++import hashlib
++import importlib.util
++import json
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++BT = _load("banking_tests_for_m133", "tests/test_queue_banking.py")
++IN, BK, PT = BT.IN, BT.IN.BK, BT.PT
++LS = _load("listen_for_m133", "scripts/seats/listen.py")
++SEATS = BT.SEATS
++SUB = {"code": "fam6-v1-high-01", "branch": "seat/v3"}
++LATE = "the other seat's verdict is open; a substitute's seal now would make it fail K1"
++
++
++class Bank:
++    """a card at banking, and each step of its banking as main's M133 orders them, a round at a time"""
++
++    def __init__(self, tmp_path):
++        self.repo, self.q, self.cid, self.g, self.seats = BT._at_banking(tmp_path)
++        self.seats.write_text(json.dumps(dict(SEATS, substitute=SUB)), encoding="utf-8")
++        self.commit = IN.read_queue_dir(self.q)[0][self.cid]["commit"]
++        self.rf, self.files = tmp_path / "ROUTES.json", {}
++        self.route()
++
++    def route(self, *routes):
++        self.rf.write_text(json.dumps({"note": "n", "routes": [
++            dict({"card": self.cid, "replaces": "V1", "why": "V1 abstains under D8"}, **r) for r in routes]}))
++
++    def seal(self, *seats):
++        for s in seats:
++            data = self.files[s["branch"]] = BT._verdict(self.cid, self.commit, s["code"])
++            BT._put(self.repo, self.g, s["branch"], {
++                BK.paths(self.cid)["seal"]: hashlib.sha256(data).hexdigest() + "\n", "bank/own.py": BT.OWN,
++                BK.paths(self.cid)["expect"]: "I expect twelve classes.\n"})
++
++    def open(self, *seats):
++        for s in seats:
++            BT._put(self.repo, self.g, s["branch"], {BK.paths(self.cid)["verdict"]: self.files[s["branch"]]})
++
++    def abstain(self, v):
++        BT._put(self.repo, self.g, SEATS[v]["branch"], {BK.abstain_path(self.cid): json.dumps(
++            {"card": self.cid, "seat": SEATS[v]["code"], "why": "the card rests on a premise of my own"})})
++
++    def round(self, hour):
++        """the round at `hour`:00 -> (the card's record, the report)"""
++        refs = [("a", "origin/seat/a")] + [(s["branch"], "origin/" + s["branch"]) for s in list(SEATS.values()) + [SUB]]
++        out = IN.round_(self.q, root=self.repo, refs=refs, codes=PT.CODES, at="2026-11-26T%02d:00:00Z" % hour, limit=60,
++                        allow_static=True, seats_file=self.seats, routes_file=self.rf)
++        assert out[4] == 0, out[3]
++        IN.write(self.q, out[0], out[1], out[2])
++        self.log = [json.loads(ln) for ln in out[1].splitlines()]
++        return out[0][self.cid], out[3]
++
++    def listeners_route(self):
++        """the route the seats' listener keeps for the card, or None"""
++        cards = IN.read_queue_dir(self.q)[0]
++        return LS.round_banking(json.dumps(SEATS), self.rf.read_text(), cards, lambda c: "", self.log)[1].get(self.cid)
++
++
++def _refused(report, cid):
++    return [r for r in report if r.startswith("%s: its route in queue/ROUTES.json is refused: " % cid) and LATE in r]
++
++
++def _notes(rec):
++    return [(e["at"], e["note"]) for e in rec["history"] if e["note"].startswith("routed by")]
++
++
++def test_q0016_s_order_v2_s_verdict_sighted_then_the_route_is_refused(tmp_path):
++    b = Bank(tmp_path)
++    b.seal(SEATS["V1"], SEATS["V2"])
++    b.round(14)
++    b.open(SEATS["V2"])
++    b.round(15)
++    b.route(SUB)
++    rec, report = b.round(16)                                             # on main's head: the route stands
++    assert _refused(report, b.cid), report
++    assert "(V2's verdict was first sighted at 2026-11-26T15:00:00Z, and the route had not been read)" in _refused(
++        report, b.cid)[0]
++    assert not any("V1 is %s" % SUB["code"] in r for r in report) and _notes(rec) == []
++    assert b.listeners_route() is None                                    # and the substitute is not asked
++    # it stays refused, whatever the substitute seals, and V1, not replaced, may still bank the card
++    b.seal(SUB)
++    b.open(SEATS["V1"])
++    rec, report = b.round(17)
++    assert _refused(report, b.cid) and not any(e["branch"] == SUB["branch"] for e in b.log)
++    assert rec["status"] == "VERIFIED", report
++
++
++def test_the_same_route_made_first_stands_and_the_card_banks(tmp_path):
++    b = Bank(tmp_path)
++    b.route(SUB)
++    rec, report = b.round(14)
++    note = "routed by queue/ROUTES.json: V1 is %s on %s in place of %s" % (SUB["code"], SUB["branch"], SEATS["V1"]["code"])
++    assert _notes(rec) == [("2026-11-26T14:00:00Z", note)] and rec["history"][-1]["by"] == "runner"
++    assert IN.QS.queue_problems({b.cid: json.dumps(rec)}) == []
++    b.seal(SUB, SEATS["V2"])
++    rec, report = b.round(15)
++    assert len(_notes(rec)) == 1                                          # noted once
++    b.open(SUB, SEATS["V2"])
++    rec, report = b.round(16)
++    assert rec["status"] == "VERIFIED" and not _refused(report, b.cid), report
++
++
++def test_a_route_read_first_stands_though_v2_then_opens_before_the_substitute_begins(tmp_path):
++    b = Bank(tmp_path)
++    b.route(SUB)
++    b.round(14)
++    b.seal(SEATS["V2"])
++    b.open(SEATS["V2"])
++    for hour in (15, 16):
++        rec, report = b.round(hour)
++        assert not _refused(report, b.cid) and any("V1 is %s on" % SUB["code"] in r for r in report), report
++        assert b.listeners_route()["code"] == SUB["code"]
++
++
++def test_a_verdict_open_by_the_round_that_first_reads_the_route_refuses_it(tmp_path):
++    b = Bank(tmp_path)
++    b.seal(SEATS["V1"], SEATS["V2"])
++    b.round(14)
++    b.open(SEATS["V2"])
++    b.route(SUB)
++    rec, report = b.round(15)                     # both new to this round: the substitute's seal could only come after
++    assert _refused(report, b.cid) and _notes(rec) == [], report
++
++
++def test_a_changed_route_is_a_new_route_and_v2_s_place_is_read_against_v1_s_verdict(tmp_path):
++    b = Bank(tmp_path / "changed")
++    b.route(SUB)
++    b.round(14)
++    b.seal(SEATS["V2"])
++    b.open(SEATS["V2"])
++    b.round(15)
++    b.route({"code": "fam7-v1-high-01", "branch": "seat/v4"})
++    assert _refused(b.round(16)[1], b.cid)
++    b.route(SUB)                                                          # the first route, read in time, stands again
++    assert not _refused(b.round(17)[1], b.cid)
++    b = Bank(tmp_path / "v2")
++    b.seal(SEATS["V1"], SEATS["V2"])
++    b.round(14)
++    b.open(SEATS["V2"])
++    b.round(15)
++    b.route(dict(SUB, replaces="V2"))                                     # V2's own verdict is not the other seat's
++    assert not _refused(b.round(16)[1], b.cid)
++    b = Bank(tmp_path / "v1")
++    b.seal(SEATS["V1"], SEATS["V2"])
++    b.round(14)
++    b.open(SEATS["V1"])
++    b.round(15)
++    b.route(dict(SUB, replaces="V2"))
++    report = b.round(16)[1]
++    assert _refused(report, b.cid) and "V1's verdict was first sighted" in _refused(report, b.cid)[0]
++
++
++def test_an_abstention_after_the_other_verdict_is_open_routes_nothing_and_one_before_it_stands(tmp_path):
++    for name, together in (("after", False), ("together", True)):
++        b = Bank(tmp_path / name)
++        b.seal(SEATS["V1"], SEATS["V2"])
++        b.round(14)
++        b.open(SEATS["V2"])
++        if not together:
++            b.round(15)
++        b.abstain("V1")
++        rec, report = b.round(16)                                         # on main's head: routed
++        assert _notes(rec) == [] and any(
++            r.startswith("%s: V1 abstains (" % b.cid) and "is refused: " + LATE in r and r.endswith(": for main")
++            for r in report), (name, report)
++    b = Bank(tmp_path / "before")
++    b.abstain("V1")
++    rec, _ = b.round(14)
++    assert len(_notes(rec)) == 1
++    b.seal(SEATS["V2"])
++    b.open(SEATS["V2"])
++    b.round(15)
++    rec, report = b.round(16)
++    assert not any(LATE in r for r in report) and len(_notes(rec)) == 1, report
++    assert any("V1 is %s on" % SUB["code"] in r for r in report), report
++
++
++def _entry(at, branch, path, blob="b" * 40):
++    return {"at": at, "branch": branch, "commit": "c" * 40, "path": path, "blob": blob, "what": "verdict"}
++
++
++def test_a_route_read_before_m133_is_dated_by_the_substitute_s_first_file_and_main_s_two_are_read_as_they_were():
++    def why(cid, entries, history=()):
++        rec = {"id": cid, "seat_code": "fam2-v5-high-01", "history": list(history)}
++        route = dict(SUB, card=cid, replaces="V1", why="V1 abstains under D8")
++        return BK.route_problems(rec, route, "", {}, SEATS, entries)
++    verdict, expect = BK.paths("Q0033")["verdict"], BK.paths("Q0033")["expect"]
++    opened = _entry("2026-11-30T00:06:57Z", SEATS["V2"]["branch"], verdict)
++    assert why("Q0033", [_entry("2026-11-29T23:24:02Z", SUB["branch"], expect), opened]) == []
++    assert LATE in why("Q0033", [opened, _entry("2026-12-02T23:15:35Z", SUB["branch"], expect)])[0]
++    assert LATE in why("Q0033", [opened])[0]
++    # a file of the substitute's on another card, the replaced seat's verdict, and another hand's note date nothing
++    other = _entry("2026-11-29T23:24:02Z", SUB["branch"], BK.paths("Q0034")["expect"])
++    note = {"at": "2026-11-29T20:00:00Z", "status": "AT_BANKING", "note": BK.main_routed_note(
++        dict(SUB, card="Q0033", replaces="V1"), SEATS)}
++    assert LATE in why("Q0033", [other, opened], [dict(note, by="fam5-v1-high-01")])[0]
++    assert why("Q0033", [opened], [dict(note, by="runner")]) == []
++    assert why("Q0033", [_entry("2026-11-29T00:00:00Z", SEATS["V1"]["branch"], verdict)]) == []
++    # main's two routes of 2026-12-01: read as they were, for the verdict they came after and for no other
++    assert sorted(BK.READ_BEFORE_M133) == ["Q0016", "Q0099"]
++    for cid, blob in BK.READ_BEFORE_M133.items():
++        path = BK.paths(cid)["verdict"]
++        assert why(cid, [_entry("2026-11-28T20:50:53Z", SEATS["V2"]["branch"], path, blob)]) == []
++        assert LATE in why(cid, [_entry("2026-11-28T20:50:53Z", SEATS["V2"]["branch"], path)])[0]
++
++
++def test_the_landing_refuses_a_late_route(tmp_path, monkeypatch):
++    LT = _load("land_tests_for_m133", "tests/test_queue_land.py")
++    o = LT._origin(tmp_path, monkeypatch)
++    (o / "queue" / "ROUTES.json").write_text(json.dumps({"note": "n", "routes": [
++        dict(SUB, card="Q0001", replaces="V1", why="V1 abstains, after V2's verdict is open")]}))
++    LT._g(o, "add", "-A")
++    LT._g(o, "commit", "-q", "-m", "a route")
++    status, report, _ = LT._land(tmp_path, o, LT._landing(tmp_path))
++    assert status == 1 and any("its route in queue/ROUTES.json does not stand: " + LATE in r for r in report), report
+-- 
+2.43.0
+
