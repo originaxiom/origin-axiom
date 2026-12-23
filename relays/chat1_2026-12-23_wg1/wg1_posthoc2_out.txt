@@ -1,0 +1,5 @@
+1. the even five: mean |character|^2 of L2(F) 2.000000, of S2(F) 3.000000
+1. the even five: mean |character|^2 of L2(F) 2.000000, of S2(F) 3.000000
+1. the odd  five: mean |character|^2 of L2(F) 2.000000, of S2(F) 3.000000
+3. the meridian's eigenvalues in sixteenths of a turn: odd [0, 0, 2, 6, 10, 14] ; even [0, 0, 0, 0, 2, 6, 8, 8, 10, 14]
+2. relative factors (of 80) for which the meridian alone fits Spin(10) x U(1): [40] | the other lift, 40: True
