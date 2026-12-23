@@ -131,10 +131,13 @@ def second(U):
 
 def kernel(alg, conds):
     """real combinations of alg killed by every (linear) condition"""
-    R = np.array([np.concatenate([np.concatenate([c(X).ravel().real, c(X).ravel().imag]) for c in conds]) for X in alg]).T
-    _, s, vt = np.linalg.svd(R, full_matrices=True)
-    r = int((s > 1e-9).sum())
-    return [sum(c * X for c, X in zip(v, alg)) for v in vt[r:]]
+    # by the normal matrix (the first run's full SVD ran out of memory after test 3)
+    N = np.zeros((len(alg), len(alg)))
+    for c in conds:
+        R = np.array([np.concatenate([c(X).ravel().real, c(X).ravel().imag]) for X in alg])
+        N += R @ R.T
+    w, U = np.linalg.eigh(N)
+    return [sum(c * X for c, X in zip(U[:, i], alg)) for i in range(len(alg)) if w[i] < 1e-12]
 
 
 keep = lambda w: (lambda X: X @ w)
