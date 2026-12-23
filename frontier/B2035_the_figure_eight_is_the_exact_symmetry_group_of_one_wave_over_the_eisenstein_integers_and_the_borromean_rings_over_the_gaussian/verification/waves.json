@@ -1,0 +1,141 @@
+{
+ "-3": {
+  "odd lines": 6,
+  "even lines": 10,
+  "sign of S (power of zeta_8)": {
+   "-1": 4,
+   "1": 0
+  },
+  "orbits": [
+   {
+    "parity": "even",
+    "lines": 10,
+    "images": 40
+   },
+   {
+    "parity": "odd",
+    "lines": 6,
+    "images": 24
+   }
+  ]
+ },
+ "-4": {
+  "odd lines": 6,
+  "even lines": 10,
+  "sign of S (power of zeta_8)": {
+   "-1": 4,
+   "1": 0
+  },
+  "orbits": [
+   {
+    "parity": "even",
+    "lines": 4,
+    "images": 8
+   },
+   {
+    "parity": "even",
+    "lines": 6,
+    "images": 48
+   },
+   {
+    "parity": "odd",
+    "lines": 6,
+    "images": 48
+   }
+  ]
+ },
+ "-7": {
+  "odd lines": 6,
+  "even lines": 10,
+  "sign of S (power of zeta_8)": {
+   "-1": 4,
+   "1": 0
+  },
+  "orbits": [
+   {
+    "parity": "even",
+    "lines": 9,
+    "images": 72
+   },
+   {
+    "parity": "odd",
+    "lines": 3,
+    "images": 24
+   },
+   {
+    "parity": "even",
+    "lines": 1,
+    "images": 8
+   },
+   {
+    "parity": "odd",
+    "lines": 3,
+    "images": 24
+   }
+  ]
+ },
+ "-8": {
+  "odd lines": 6,
+  "even lines": 10,
+  "sign of S (power of zeta_8)": {
+   "-1": 4,
+   "1": 0
+  },
+  "orbits": [
+   {
+    "parity": "even",
+    "lines": 4,
+    "images": 16
+   },
+   {
+    "parity": "even",
+    "lines": 6,
+    "images": 48
+   },
+   {
+    "parity": "odd",
+    "lines": 6,
+    "images": 48
+   }
+  ]
+ },
+ "-11": {
+  "odd lines": 6,
+  "even lines": 10,
+  "sign of S (power of zeta_8)": {
+   "-1": 4,
+   "1": 0
+  },
+  "orbits": [
+   {
+    "parity": "even",
+    "lines": 10,
+    "images": 40
+   },
+   {
+    "parity": "odd",
+    "lines": 6,
+    "images": 24
+   }
+  ]
+ },
+ "figure-eight": {
+  "odd lines kept as vectors by both generators": [
+   11
+  ],
+  "the wave's label (support mod 2, sign)": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "images of the wave under SL(2, Z[w])": 24,
+  "index of the figure-eight group in SL(2, Z[w])": 24,
+  "even lines kept as vectors": 0,
+  "note": "over the other hand (the form with the opposite sign) the count is the same: the action is the complex conjugate"
+ }
+}

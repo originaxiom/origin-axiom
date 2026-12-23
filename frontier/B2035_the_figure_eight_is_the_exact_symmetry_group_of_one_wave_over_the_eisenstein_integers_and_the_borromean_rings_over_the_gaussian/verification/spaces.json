@@ -1,0 +1,197 @@
+{
+ "-3": {
+  "relators used": [
+   "aa",
+   "lll",
+   "alal",
+   "atatat",
+   "tuTU",
+   "Ltlu",
+   "LulTu",
+   "uaLuaLuaL"
+  ],
+  "groups": [
+   {
+    "index in PSL(2, O)": 12,
+    "volume": 2.029883213,
+    "H_1": "Z^1",
+    "cusps": 1,
+    "cusp indices": [
+     12
+    ],
+    "elements of finite order found, words to length 5": 0
+   }
+  ]
+ },
+ "-4": {
+  "relators used": [
+   "aa",
+   "ll",
+   "alal",
+   "tltl",
+   "ulul",
+   "atatat",
+   "tuTU",
+   "ualualual"
+  ],
+  "groups": [
+   {
+    "index in PSL(2, O)": 24,
+    "volume": 7.327724753,
+    "H_1": "Z^3",
+    "cusps": 3,
+    "cusp indices": [
+     4,
+     4,
+     16
+    ],
+    "elements of finite order found, words to length 5": 0
+   }
+  ]
+ },
+ "-7": {
+  "relators used": [
+   "aa",
+   "tatata",
+   "tuTU",
+   "atUauatUau"
+  ],
+  "groups": [
+   {
+    "index in PSL(2, O)": 12,
+    "volume": 10.666979134,
+    "H_1": "Z^2",
+    "cusps": 2,
+    "cusp indices": [
+     4,
+     8
+    ],
+    "elements of finite order found, words to length 5": 0
+   },
+   {
+    "index in PSL(2, O)": 12,
+    "volume": 10.666979134,
+    "H_1": "Z^2",
+    "cusps": 2,
+    "cusp indices": [
+     4,
+     8
+    ],
+    "elements of finite order found, words to length 5": 0
+   }
+  ]
+ },
+ "-8": {
+  "relators used": [
+   "aa",
+   "atatat",
+   "tuTU",
+   "aUauaUau"
+  ],
+  "groups": [
+   {
+    "index in PSL(2, O)": 24,
+    "volume": 24.09218408,
+    "H_1": "Z^6",
+    "cusps": 4,
+    "cusp indices": [
+     4,
+     4,
+     8,
+     8
+    ],
+    "elements of finite order found, words to length 5": 0
+   }
+  ]
+ },
+ "-11": {
+  "relators used": [
+   "aa",
+   "tatata",
+   "tuTU",
+   "atUauatUauatUau"
+  ],
+  "groups": [
+   {
+    "index in PSL(2, O)": 12,
+    "volume": 16.591299695,
+    "H_1": "Z^3",
+    "cusps": 3,
+    "cusp indices": [
+     4,
+     4,
+     4
+    ],
+    "elements of finite order found, words to length 5": 0
+   }
+  ]
+ },
+ "Borromean rings": {
+  "generators": [
+   [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     -2,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     -2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     -1
+    ]
+   ]
+  ],
+  "images of the wave": 48,
+  "images kept as vectors by all three": 16
+ },
+ "the sister m003": {
+  "phases (powers of zeta_8) by which elements reducing to the identity or a rotation of order 5 act on the wave's line, with a word for each": {
+   "0": "tt",
+   "2": "uu",
+   "4": "aa",
+   "6": "UU"
+  }
+ }
+}

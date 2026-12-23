@@ -19303,6 +19303,104 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2034": {
+   "slug": "acting on all the matter alike the coupling makes leptons and down quarks one matrix again whatever the weight",
+   "motifs": [
+    "coupling",
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "physics"
+  },
+  "B2035": {
+   "slug": "the figure eight is the exact symmetry group of one wave over the eisenstein integers and the borromean rings over the gaussian",
+   "motifs": [
+    "figure_eight",
+    "eisenstein",
+    "golden",
+    "amphichiral_cp",
+    "torsion"
+   ],
+   "refs": [
+    "B731",
+    "B732",
+    "B734",
+    "B794",
+    "B940",
+    "S02",
+    "S03"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2036": {
+   "slug": "seen from the wave its sixteen kin split one five ten and keeping it and the meridian in spin ten leaves the standard models group",
+   "motifs": [
+    "choice",
+    "figure_eight",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "S02"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 6,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2037": {
+   "slug": "the wave carries a flow round the knot with a closed form so one charge cannot rest on a flat background and a full generation can",
+   "motifs": [
+    "coupling",
+    "figure_eight",
+    "eisenstein",
+    "z3_generation"
+   ],
+   "refs": [
+    "S01"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 4,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2038": {
+   "slug": "over the figure eights twenty eight small bundles zero energy waves sit in two the neutral pair and one family doublet",
+   "motifs": [
+    "figure_eight",
+    "eisenstein",
+    "z3_generation"
+   ],
+   "refs": [
+    "B794"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2039": {
+   "slug": "on a space with no mirror the dirac eigenvalues come without their partners the agy lanes result recomputed on m015",
+   "motifs": [
+    "coupling",
+    "figure_eight",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B940"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B203": {
    "slug": "silver components classified",
    "motifs": [
@@ -19328,6 +19426,21 @@
    "obstacle_conf": 1,
    "status": "open",
    "domain": "topology"
+  },
+  "B2040": {
+   "slug": "the second wave is the wave of the twelfth roots of unity with every coefficient in closed form",
+   "motifs": [
+    "coupling",
+    "figure_eight",
+    "kappa",
+    "eisenstein",
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "units_scale",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B204": {
    "slug": "metallic wrt period",

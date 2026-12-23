@@ -22139,3 +22139,15 @@ No size is fixed. 0 of 19.
 
 **What happened.** The web seat checked yesterday's results with its own code. It confirmed most of them and found a real gap in one, which main recomputed and accepts. Main has new results on an exact wave found by the agy
 lane. Before they are published here, the web seat is asked the same questions blind. 0 of 19.
+
+## 2026-12-23 — One wave (S307a)
+
+**What happened.** The agy lane had found an exact wave on the figure-eight's space, with no free number in it. Main asked which motions leave it unchanged. They are exactly the figure-eight's own. Over the next simplest number system the same wave belongs to the
+Borromean rings. So the wave and the space determine each other, once the number system is chosen.
+- The wave is one of sixteen. Seen from it the others are five and ten, the pattern of one generation of matter. If the sixteen are read as that generation, two rules, keep the wave and commute with the knot's basic loop, leave exactly the Standard Model's group and
+  charges. That reading is not derived.
+- The wave carries a steady flow round the knot, a pure number near 1.387. Because of it a single charge cannot rest on a flat background, and a full generation can.
+- One more wave was found among the space's 28 smallest bundles, and the same night its exact formula. It belongs to the twelfth roots of unity, the number system that holds both the figure-eight's and the Borromean rings'.
+- The web seat found a real gap in yesterday's result on leptons and down quarks. It is entered in its name.
+
+No size of the Standard Model is fixed. 0 of 19.

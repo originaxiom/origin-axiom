@@ -48,28 +48,33 @@ own, and the frame named wherever a row's standing depends on it.]
 
 [Added 2026-12-22 by main, after a full read of the record. Until this day the draft counted choices and numbers and did not
 state what the structure is; neither did the roadmap, the scoreboard or GENESIS. Each line names what it stands on. For chat1's
-cold read with the rest.]
+cold read with the rest. Read cold by the web seat on 2026-12-22 (A131, section 7); its corrections are entered below and dated 2026-12-23.]
 
 | what holds | what it is given | what it still costs | evidence | computed by |
 |---|---|---|---|---|
 | the act fixes exactly one line of order 5, up to sign, and no other line of any order | the root's act LR (S03) | nothing further | B1943 (T-THE-ACTS-FIXED-LINE), B1884 | main; agy-002's Q0212 recomputes the order |
 | at level 5 the Weil space is five-dimensional and the centre splits it 3 + 2; no other prime gives 3 + 2 | the level is the act's own (SE3, a postulate; C02 on frame C) | one postulate | B1934, B1951 | the web seat and main |
-| the determinant-one symmetries that commute with that centre are (SU(3) x SU(2) x U(1))/Z_6, and the one traceless element is hypercharge | that the space's own symmetries are gauged | one bit | B1951 | the web seat and main |
-| the even exterior powers of the space are one generation with its hypercharges and a neutral singlet; the anomaly sums vanish | that matter's states are the modes' Fock space; that matter is the even half | two bits | B1951, B1952 | the web seat and main |
-| a doublet with the Higgs's hypercharge sits in the space itself | that the Higgs is a boson valued there | one bit | B1951, B1952 | the web seat and main |
-| the five-dimensional module and its parity come from the knot's own dihedral cover, which exists only at 5, its determinant | the root (S03) | nothing further; no flux is needed | B1955 | the web seat and main |
+| the determinant-one symmetries that commute with that centre are (SU(3) x SU(2) x U(1))/Z_6, and the one traceless element is hypercharge | that the space's own symmetries are gauged. [2026-12-23, A131: two things were printed here and not priced. **The determinant:** without that condition one more U(1) is left, and neither the anomalies nor the coupling remove it. **The centre and not the whole action:** the symmetries that commute with all of the Weil representation leave only hypercharge; the cover gives a reason, since it supplies the parity and not the act's operator (B1955)] | one bit; the determinant, one more | B1951 | the web seat and main |
+| the even exterior powers of the space are one generation with its hypercharges and a neutral singlet; the anomaly sums vanish | that matter's states are the modes' Fock space, the modes being fermions; that matter is one half and not both [2026-12-23, A131: which half is a convention, the odd one being the conjugate] | two bits | B1951, B1952 | the web seat and main |
+| a doublet with the Higgs's hypercharge sits in the space itself | that the Higgs is a boson valued there; that the colour triplet beside the doublet is dropped [2026-12-23, A131: not priced until now] | two bits | B1951, B1952 | the web seat and main |
+| the five-dimensional module and its parity come from the knot's own dihedral cover, which exists only at 5, its determinant | the root (S03) | nothing further; no flux is needed [2026-12-23, A131: the shifts and clocks live over the knot's double cover M_2, not over the complement] | B1955 | the web seat and main |
 | the families' structure lives at levels that are powers of 2, coprime to 5, so it does not collide with colour | that the generations are placed on it (I-31); that its count is the number of generations (I-34) | two identifications | B1952, B1606 | the web seat and main; the SM seat |
-| gauge invariance leaves the couplings on the 24 points one family matrix for the two blocks, in the ratio -2 to 3; the zero point's coupling separates them; the up sector sees the zero point alone | the lines above, and frame C's construction | one stated rule for the zero point's weight (-3/2, B2032; a free complex number without it), and frame C's other joints | B2029 to B2032 | main alone; the web seat is asked (M120, M121) |
+| gauge invariance leaves the couplings on the 24 points one family matrix for the two blocks, in the ratio -2 to 3; the zero point's coupling separates them; the up sector sees the zero point alone | the lines above, and frame C's construction | a free complex number, the zero point's weight; or a stated rule for it, which separates the blocks only if the operator acts on one matter field and not the other (B2034); and frame C's other joints | B2029 to B2034 | main; the web seat (A131) for B2029, B2030, B2033 and B2034, the reading of B2032 contested |
 
 **In one line:** the Standard Model's gauge group with its global form, and one generation with its hypercharges, follow from the
-root and the level given **one postulate and four counted bits**; three generations need two identifications more.
+root and the level given **one postulate and four counted bits**; three generations need two identifications more. [2026-12-23, A131: for that sentence the four are gauging, determinant one, a Fock space of fermions, and one half; the Higgs's place is not needed for it, and with the doublet two
+more are. If the cover is not accepted as the reason for the centre alone, the four are five.]
 
 **What is known and what is the object's.** That a 3 + 2 split of SU(5) gives this group, and that the even powers of five give one
-generation, is standard group theory. What the object supplies is the five, the split and the prime. The words "colour",
+generation, is standard group theory. What the object supplies is the number five and a reason to use that space [2026-12-23, A131: "the five, the split and the prime" was one fact counted three times; the parity splits p as (p + 1)/2 + (p - 1)/2 at every odd p]. The words "colour",
 "generation" and "hypercharge" are identifications (I-13, I-23, I-31, I-34, unearned), and the price table below counts them.
 
 **What it does not give.** The continuous colour group from the finite one: on the 3 the finite group acts through real matrices.
 Which of the two level-5 Weil classes holds: the object carries both (B1955). Any mass, angle or coupling.
+
+**Another road, found 2026-12-23 and not yet read by anyone but main (B2035, B2036).** Over the Eisenstein integers one odd theta wave is kept by exactly the figure-eight's group. Its sixteen kin split 1 + 5 + 10 around it. Given one reading, that they are
+a generation's states, the elements of Spin(10) that keep the wave and commute with the meridian are this group with these charges, the determinant included. If a hostile reading leaves it standing, one reading and the hand would replace the postulate and the four bits of
+the sentence above. The Higgs and the families are not in it. Nothing in this draft is changed on its account.
 
 **A second road to the same group.** The cascade from the root's quaternion quotient through E_6 ends at the same group with the same
 Z_6 (B862), under premises of its own. Both start from the root; neither has been shown to imply the other.

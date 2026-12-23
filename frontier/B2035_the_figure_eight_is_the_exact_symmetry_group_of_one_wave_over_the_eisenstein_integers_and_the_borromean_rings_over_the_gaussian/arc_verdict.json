@@ -1,0 +1,29 @@
+{
+ "id": "B2035",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B940",
+  "B794",
+  "B734",
+  "B731",
+  "B1955"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the agy lane's Gear-2 package of 2026-12-22 (harvest row 2096), its G2-1: the closed form of the harmonic spinor on the figure-eight; re-derived here from the finite Weil representation, its law checked component by component, and its place and stabiliser found on main"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "theta spinors with characteristics at the prime 2, of the form x^2, over the ring of integers of an imaginary quadratic field; the Dirac operator on the quotient of hyperbolic 3-space",
+  "object": "the group that keeps one odd wave exactly, for the five Euclidean rings; the zero modes of the figure-eight complement in its two spin structures",
+  "reach": "class",
+  "hypotheses": "the permutation action, the image counts and the invariances exact in integers; index 12 of the figure-eight's group from B794; the Borromean rings' generators from Matsumoto's slides and the equality there by equal volumes; first homology from the published presentations of the Bianchi groups; the count of zero modes numerical, two settings; computed once by main"
+ },
+ "claim_one_line": "THE FIGURE-EIGHT IS THE EXACT SYMMETRY GROUP OF ONE WAVE (PROVED for its checks; data-free; the wave's formula is the agy lane's): over the Eisenstein integers the odd theta spinor of the form x^2 with characteristic at the prime 2, a zero mode of the Dirac operator with no parameter in it, has 24 images under SL(2, Z[w]) and is kept, sign and phase, by exactly the figure-eight knot group, of index 24; its sister m003, of the same volume, does not keep it; over the Gaussian integers the same wave is kept by exactly the Borromean rings' group; the rings at -7, -8 and -11 give spaces with 2, 4 and 3 cusps; on the figure-eight a solver without theta series finds exactly two zero modes, one for each hand, in one of the two spin structures, which settles B940's O2; the ring is declared, so why this knot becomes why this ring. 0 of 19.",
+ "weave_or_thread": "thread (m004, with the same construction on four other arithmetic spaces; not a statement about the moves)"
+}

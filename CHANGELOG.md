@@ -1,5 +1,17 @@
 # Changelog
 
+## S307a ONE WAVE, AND A SECOND (B2034 TO B2040; P-888, P-889, P-890) (2026-12-23)
+
+- **B2035 (PROVED for its checks):** the figure-eight's group is exactly what keeps one odd theta wave over the Eisenstein integers, and the Borromean rings' over the Gaussian integers. The wave's closed form is the agy lane's. B940's open item O2 is settled.
+- **B2036 (PROVED for its checks; one reading not derived):** its sixteen kin split 1 + 5 + 10; keeping the wave and commuting with the meridian in Spin(10) leaves the Standard Model's group with one generation's charges.
+- **B2037 (PROVED for its checks):** the wave's flux round the knot, 1.3873960 in closed form; one charge cannot rest on a flat background, a balanced set can.
+- **B2038 (PROVED for its checks, numerical):** over 28 small bundles one more wave, in the family doublet; none in the family triplet.
+- **B2040 (PROVED for its checks):** that wave in closed form, by a character of the field of twelfth roots of unity; 76 coefficients, phases included.
+- **B2039 (PROVED for its checks, numerical):** the agy lane's one-sided Dirac eigenvalues confirmed on m015.
+- **B2034 (PROVED):** the web seat's correction to B2032: on all the matter alike, leptons and down quarks are one matrix again.
+- **docs/THE_PATH.md:** the wave is step 2; the older coupling line is on hold. **relays/THE_COUNT_2026-11-30_DRAFT.md:** the web seat's corrections to the structure section. Register rows P-888 to P-890; harvest rows 2095 to 2099;
+  M48 (agy), M83 (agy-exp), M42 (physical). The web seat's page waits until its blind answers to M125 are in.
+
 ## S306z M125 TO THE WEB SEAT: A131 ACCEPTED; A BLIND COMPUTATION ASKED (P-863, P-866) (2026-12-23)
 
 - **docs/seats/chat1.md (M125):** the web seat's A131 accepted with every correction; four questions on the agy lane's harmonic spinor, asked before main's own pages on it land, so that its answer is blind.

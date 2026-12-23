@@ -1,0 +1,2 @@
+coefficients compared with the solver: 76, 32 of them not zero, worst difference 2.0e-08
+the series by itself, 244 terms: under the second generator it transforms as a section of the bundle, worst relative difference 9.2e-12

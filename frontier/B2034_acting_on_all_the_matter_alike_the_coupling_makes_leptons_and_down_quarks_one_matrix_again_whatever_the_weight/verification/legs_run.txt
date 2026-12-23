@@ -1,0 +1,14 @@
+any traceless operator, the three legs sum to zero on all 250 components: True
+c = 5/2 the five-bar alone         down   3/2 A + ( -1/6) F | lepton   3/2 A + (  1/4) F | the same matrix: False
+c = 5/2 the ten alone              down  -1/2 A + (-1/12) F | lepton  -1/2 A + ( -1/2) F | the same matrix: False
+c = 5/2 both matter fields alike   down     1 A + ( -1/4) F | lepton     1 A + ( -1/4) F | the same matrix: True
+c = 5/2 the Higgs alone            down   3/2 A + (  1/4) F | lepton   3/2 A + (  1/4) F | the same matrix: True
+c = 0   the five-bar alone         down     4 A + ( -1/6) F | lepton     4 A + (  1/4) F | the same matrix: False
+c = 0   the ten alone              down     2 A + (-1/12) F | lepton     2 A + ( -1/2) F | the same matrix: False
+c = 0   both matter fields alike   down     6 A + ( -1/4) F | lepton     6 A + ( -1/4) F | the same matrix: True
+c = 0   the Higgs alone            down     4 A + (  1/4) F | lepton     4 A + (  1/4) F | the same matrix: True
+c = 5   the five-bar alone         down    -1 A + ( -1/6) F | lepton    -1 A + (  1/4) F | the same matrix: False
+c = 5   the ten alone              down    -3 A + (-1/12) F | lepton    -3 A + ( -1/2) F | the same matrix: False
+c = 5   both matter fields alike   down    -4 A + ( -1/4) F | lepton    -4 A + ( -1/4) F | the same matrix: True
+c = 5   the Higgs alone            down    -1 A + (  1/4) F | lepton    -1 A + (  1/4) F | the same matrix: True
+lepton minus down = (5/12)(b - a) F: True

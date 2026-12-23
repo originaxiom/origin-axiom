@@ -1,6 +1,6 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
-> **Currency (2026-12-22, through B2033):** the dictionary line is resumed (P-863, P-866). On the 24 points gauge invariance leaves one family matrix for the two blocks; the zero point separates them, its weight free (B2029); the up sector sees only the zero point (B2030); high in the cusp the two matrices become one, (B2031); the weight is -3/2 under a stated rule (B2032). Open: a second computation, a hostile reading of the rule, the coefficients; the powers are the generations' charges under tau + 1 (B2033). The order of work is `docs/THE_PATH.md`.
+> **Currency (2026-12-23, through B2040):** first the wave (P-888): an exact zero mode whose symmetry group is the figure-eight's (B2035), its sixteen kin and the Standard Model's group under one reading (B2036), its flow (B2037), one more wave in the family doublet (B2038), known in closed form (B2040; P-889). Open there: a blind check, a hostile reading, the two other kinds of wave that B2040 points to, the couplings between the waves. The dictionary line (P-863, P-866; B2029 to B2034) is on hold: what separates leptons from down quarks is open again (B2034). The order of work is `docs/THE_PATH.md`.
 
 > **Currency (2026-12-02, through B2025):** listening resumed at the author's word (silence is the exit). Up the 3-tower the halving spreads (3, 18, 87 orbits at mod 27, 81, 243) and B2009's criterion, read on every orbit, sorts every orbit classified (B2025). Open: the whole's form off omega's orbit; the large orbits; mod 729.
 

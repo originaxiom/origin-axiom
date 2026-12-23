@@ -1,0 +1,35 @@
+{
+ "id": "B2036",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [
+  {
+   "row": "I-13",
+   "what": "the reading R, that the sixteen theta characteristics at the prime 2 are the sixteen states of one generation and the forces what is left of their Spin(10): an instance of the listener map, stated and not derived, not adopted in the count"
+  }
+ ],
+ "depends_on": [
+  "B2035",
+  "B1951",
+  "B1952",
+  "B1955",
+  "B1606",
+  "B1866"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat's A131 (harvest row 2095), section 7: the determinant condition printed and not priced"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the sixteen theta characteristics at the prime 2 of the Eisenstein integers, with the figure-eight's wave as origin; Spin(10) on the even exterior powers of five modes, under the reading R",
+  "object": "the orbits of the figure-eight's group on the sixteen; the subgroup of Spin(10) that keeps the wave and commutes with the meridian, and its charges; the fibre's four spin structures",
+  "reach": "class",
+  "hypotheses": "permutations exact; the Lie algebra to 1e-9 on 32 states; the reading R is stated and not derived; the hand is one bit; the vacuum-energy test is computed once and only at the leading order in the cusp; computed once by main"
+ },
+ "claim_one_line": "SEEN FROM THE WAVE, THE SIXTEEN SPLIT 1 + 5 + 10 (PROVED for its checks; data-free; one reading stated and not derived): the figure-eight's group keeps the wave, moves the other five odd theta characteristics as D_5, and each of the ten even ones is the wave plus two of the five, so the sixteen are the even subsets of five, the weights of the 16 of Spin(10); given the reading that they are one generation's states, the elements of Spin(10) that keep the wave and commute with the meridian form SU(3) x SU(2) x U(1), dimension 12, with that generation's hypercharges, keeping the wave alone leaving SU(5) and the meridian alone SU(4) x SU(2) x SU(2); keeping only the wave's direction leaves one U(1) more; the split needs 2 to stay prime in the ring (-3 and -11 of five tried); on the fibre the same construction gives 1 + 3; the leading vacuum energy in the cusp does not choose the 3 + 2 split in any of 28 cases (PROVISIONAL, computed once). 0 of 19.",
+ "weave_or_thread": "thread (m004), with the fibre's four spin structures read under every move"
+}

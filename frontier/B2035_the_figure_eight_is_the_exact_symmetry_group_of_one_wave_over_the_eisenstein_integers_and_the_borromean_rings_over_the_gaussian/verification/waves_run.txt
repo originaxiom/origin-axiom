@@ -1,0 +1,6 @@
+D =  -3: 6 odd and 10 even lines | orbits under SL(2, O): even 10 lines, 40 images, odd 6 lines, 24 images
+D =  -4: 6 odd and 10 even lines | orbits under SL(2, O): even 4 lines, 8 images, even 6 lines, 48 images, odd 6 lines, 48 images
+D =  -7: 6 odd and 10 even lines | orbits under SL(2, O): even 9 lines, 72 images, odd 3 lines, 24 images, even 1 lines, 8 images, odd 3 lines, 24 images
+D =  -8: 6 odd and 10 even lines | orbits under SL(2, O): even 4 lines, 16 images, even 6 lines, 48 images, odd 6 lines, 48 images
+D = -11: 6 odd and 10 even lines | orbits under SL(2, O): even 10 lines, 40 images, odd 6 lines, 24 images
+the figure-eight group keeps, as a vector, 1 odd line and 0 even; that wave has 24 images under SL(2, Z[w]), and the group has index 24 there (12 in PSL, B794)

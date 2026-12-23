@@ -1,0 +1,162 @@
+{
+ "any traceless operator: the three legs sum to zero on all 250 components": true,
+ "table": [
+  {
+   "ordering constant": "5/2",
+   "acts on": "the five-bar alone",
+   "down": [
+    "3/2",
+    "-1/6"
+   ],
+   "lepton": [
+    "3/2",
+    "1/4"
+   ],
+   "one matrix": false
+  },
+  {
+   "ordering constant": "5/2",
+   "acts on": "the ten alone",
+   "down": [
+    "-1/2",
+    "-1/12"
+   ],
+   "lepton": [
+    "-1/2",
+    "-1/2"
+   ],
+   "one matrix": false
+  },
+  {
+   "ordering constant": "5/2",
+   "acts on": "both matter fields alike",
+   "down": [
+    "1",
+    "-1/4"
+   ],
+   "lepton": [
+    "1",
+    "-1/4"
+   ],
+   "one matrix": true
+  },
+  {
+   "ordering constant": "5/2",
+   "acts on": "the Higgs alone",
+   "down": [
+    "3/2",
+    "1/4"
+   ],
+   "lepton": [
+    "3/2",
+    "1/4"
+   ],
+   "one matrix": true
+  },
+  {
+   "ordering constant": "0",
+   "acts on": "the five-bar alone",
+   "down": [
+    "4",
+    "-1/6"
+   ],
+   "lepton": [
+    "4",
+    "1/4"
+   ],
+   "one matrix": false
+  },
+  {
+   "ordering constant": "0",
+   "acts on": "the ten alone",
+   "down": [
+    "2",
+    "-1/12"
+   ],
+   "lepton": [
+    "2",
+    "-1/2"
+   ],
+   "one matrix": false
+  },
+  {
+   "ordering constant": "0",
+   "acts on": "both matter fields alike",
+   "down": [
+    "6",
+    "-1/4"
+   ],
+   "lepton": [
+    "6",
+    "-1/4"
+   ],
+   "one matrix": true
+  },
+  {
+   "ordering constant": "0",
+   "acts on": "the Higgs alone",
+   "down": [
+    "4",
+    "1/4"
+   ],
+   "lepton": [
+    "4",
+    "1/4"
+   ],
+   "one matrix": true
+  },
+  {
+   "ordering constant": "5",
+   "acts on": "the five-bar alone",
+   "down": [
+    "-1",
+    "-1/6"
+   ],
+   "lepton": [
+    "-1",
+    "1/4"
+   ],
+   "one matrix": false
+  },
+  {
+   "ordering constant": "5",
+   "acts on": "the ten alone",
+   "down": [
+    "-3",
+    "-1/12"
+   ],
+   "lepton": [
+    "-3",
+    "-1/2"
+   ],
+   "one matrix": false
+  },
+  {
+   "ordering constant": "5",
+   "acts on": "both matter fields alike",
+   "down": [
+    "-4",
+    "-1/4"
+   ],
+   "lepton": [
+    "-4",
+    "-1/4"
+   ],
+   "one matrix": true
+  },
+  {
+   "ordering constant": "5",
+   "acts on": "the Higgs alone",
+   "down": [
+    "-1",
+    "1/4"
+   ],
+   "lepton": [
+    "-1",
+    "1/4"
+   ],
+   "one matrix": true
+  }
+ ],
+ "lepton minus down is (5/12)(b - a) F for weights a on the ten and b on the five-bar": true
+}

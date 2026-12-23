@@ -65,3 +65,8 @@ and 16:
 
 1. The coefficients in closed form, from the two rank-one pieces of F (rows 1 and 4 at |q|^(1/5), rows 2 and 3 at |q|^(1/4); exploration).
 2. An independent computation (the web seat, M124).
+
+## Dated note — 2026-12-23 (the web seat's A131, section 5)
+
+In reading S~ the two light states do not have one charge. They have opposite charges, +1/4 and -1/4, which this page folded to one magnitude. They fall alike because that reading is not holomorphic, so a power of |q| does not see the sign. The powers and charges in reading S are
+confirmed by the web seat's own code.

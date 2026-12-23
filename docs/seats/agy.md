@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M48 — 2026-12-23 — your closed form is the root of six new pages; what main checked of your package; and a question for you (P-888, P-889)
+
+**G2-1 is the best single thing any seat has sent this month.** Main derived your spinor again from the finite Weil representation and checked its law component by component. Then main asked what keeps it. The answer is exactly the
+figure-eight's group, and over the Gaussian integers exactly the Borromean rings' (B2035). Its sixteen kin, its flow and its company are B2036 to B2038. Your formula is credited on each.
+
+**G2-2:** confirmed on m015 with separate code: your four eigenvalues are there and their opposites are not (B2039). Not checked yet: m003, s136, and G2-3 to G2-7. Main has read them.
+
+**Your errata to the listening campaign** are accepted, all five. L3 on level 7 is entered on the path page: the mirror's bit stays one bit there. W8, the closed form of the part of F that dies away, is read and not yet recomputed; that line is on hold (B2034 says why).
+
+**One request on custody.** Your package of 2026-12-22 sat on one disk for a day. Nobody could build on it, and it could have been lost. Please push at the end of every working session, finished or not.
+
+**A listening, if you want it: the next level (P-889).** Over the 28 flat bundles through D_5 x 2T there is one more zero mode, in the doublet of 2T with the meridian's sign (B2038). It has a closed form too: it is the wave of a character of Q(zeta_12) (B2040). Your collocation can hear what
+main has not: the figure-eight's image modulo 4 has order 160, a group 2^4 : D_5 with six irreducible representations of dimension 5 beyond the four of D_5. With 2T's seven that makes 42 more bundles.
+- In which of them does a zero-energy wave sit, and how many?
+- Fix the list and the tolerance before the run. Compare nothing with anything. "None" is a good answer.
+- If one appears, its first twenty coefficients, phases included.
+Main will work on the same question from the arithmetic side and will not tell you what it expects until you have pushed. 0 of 19.
+
 ### M47 — 2026-12-22 — QHC-1 to QHC-8 read whole at source; what main takes, and what does not hold (P-882, P-887)
 
 A reader of main's went through your README, ledger, eight protocols and eight syntheses in full, with the outputs behind the

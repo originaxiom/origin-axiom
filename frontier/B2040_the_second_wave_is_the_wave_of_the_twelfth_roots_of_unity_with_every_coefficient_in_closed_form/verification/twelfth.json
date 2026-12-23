@@ -1,0 +1,1029 @@
+{
+ "coefficients compared": 76,
+ "of them not zero": 32,
+ "worst difference, phases included": 1.9996414657205173e-08,
+ "rows": [
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    0
+   ],
+   "norm": 1,
+   "closed form": [
+    1.0,
+    0.0
+   ],
+   "differs from the solver by": 0.0
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    0
+   ],
+   "norm": 1,
+   "closed form": [
+    1.0,
+    0.0
+   ],
+   "differs from the solver by": 1.1102230246251565e-16
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    -1
+   ],
+   "norm": 4,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 6.797161623479382e-16
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    1
+   ],
+   "norm": 4,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 5.22589391286818e-16
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    -1
+   ],
+   "norm": 4,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 4.514460426659964e-16
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    1
+   ],
+   "norm": 4,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 3.2393652462690388e-16
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    -2
+   ],
+   "norm": 13,
+   "closed form": [
+    -1.4320792852488158,
+    1.0771496979014656
+   ],
+   "differs from the solver by": 1.4426449294236345e-10
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    2
+   ],
+   "norm": 13,
+   "closed form": [
+    1.4320792852488162,
+    1.0771496979014654
+   ],
+   "differs from the solver by": 7.262471838123287e-11
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    -2
+   ],
+   "norm": 13,
+   "closed form": [
+    1.432079285248816,
+    1.0771496979014656
+   ],
+   "differs from the solver by": 7.262749250517517e-11
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    2
+   ],
+   "norm": 13,
+   "closed form": [
+    -1.4320792852488164,
+    1.0771496979014652
+   ],
+   "differs from the solver by": 1.4426205692293256e-10
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    0
+   ],
+   "norm": 25,
+   "closed form": [
+    -6.938199214766324e-16,
+    -4.242640687119285
+   ],
+   "differs from the solver by": 5.512382417321461e-10
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    0
+   ],
+   "norm": 25,
+   "closed form": [
+    9.120087295418988e-16,
+    -4.242640687119286
+   ],
+   "differs from the solver by": 5.512282487272276e-10
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    -3
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.3313254542904363e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    3
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.2833720175861612e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    -1
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.2321038853760032e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    1
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.0291310092043904e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    -1
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.2645682308966346e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    1
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 5.83265047822993e-15
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    -3
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 9.867419087540364e-15
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    3
+   ],
+   "norm": 28,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.488337456313833e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    -2
+   ],
+   "norm": 37,
+   "closed form": [
+    -1.1228390774155628,
+    3.592319232310097
+   ],
+   "differs from the solver by": 5.90019898608656e-10
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    2
+   ],
+   "norm": 37,
+   "closed form": [
+    -1.1228390774155634,
+    -3.592319232310096
+   ],
+   "differs from the solver by": 1.2465167558497193e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    -2
+   ],
+   "norm": 37,
+   "closed form": [
+    -1.1228390774155623,
+    -3.5923192323100968
+   ],
+   "differs from the solver by": 1.2465004936787508e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    2
+   ],
+   "norm": 37,
+   "closed form": [
+    -1.1228390774155637,
+    3.592319232310097
+   ],
+   "differs from the solver by": 5.899924093790279e-10
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    0
+   ],
+   "norm": 49,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.445138470103844e-09
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    -4
+   ],
+   "norm": 49,
+   "closed form": [
+    -2.0,
+    1.732050807568877
+   ],
+   "differs from the solver by": 1.5605381823658145e-09
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    4
+   ],
+   "norm": 49,
+   "closed form": [
+    -1.9999999999999998,
+    -1.732050807568877
+   ],
+   "differs from the solver by": 2.2863724276920446e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    -4
+   ],
+   "norm": 49,
+   "closed form": [
+    -1.9999999999999993,
+    -1.7320508075688772
+   ],
+   "differs from the solver by": 2.2863766248935517e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    4
+   ],
+   "norm": 49,
+   "closed form": [
+    -1.9999999999999996,
+    1.7320508075688772
+   ],
+   "differs from the solver by": 1.5605263249955382e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    0
+   ],
+   "norm": 49,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.445140411425035e-09
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    -1
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 3.4464175738365715e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    1
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.230878734285652e-13
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    -3
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 7.589834403470573e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    3
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 6.073697530740179e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    -3
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 5.927805695669846e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    3
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 4.1229875638802965e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    -1
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 4.8876573080730284e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    1
+   ],
+   "norm": 52,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.5825797388225388e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    -2
+   ],
+   "norm": 61,
+   "closed form": [
+    -2.308453785167746,
+    0.5399448801109362
+   ],
+   "differs from the solver by": 5.468857813449663e-10
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    2
+   ],
+   "norm": 61,
+   "closed form": [
+    -2.308453785167747,
+    -0.5399448801109363
+   ],
+   "differs from the solver by": 1.5465125026378784e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    -2
+   ],
+   "norm": 61,
+   "closed form": [
+    -2.308453785167746,
+    -0.5399448801109366
+   ],
+   "differs from the solver by": 1.5465144064190872e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    2
+   ],
+   "norm": 61,
+   "closed form": [
+    -2.308453785167746,
+    0.5399448801109361
+   ],
+   "differs from the solver by": 5.468754614813899e-10
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    -4
+   ],
+   "norm": 73,
+   "closed form": [
+    -0.4750259289373094,
+    0.9286322509326868
+   ],
+   "differs from the solver by": 4.383992508242754e-09
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    4
+   ],
+   "norm": 73,
+   "closed form": [
+    0.47502592893730994,
+    0.9286322509326864
+   ],
+   "differs from the solver by": 4.891930517560141e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    -4
+   ],
+   "norm": 73,
+   "closed form": [
+    0.47502592893730883,
+    0.9286322509326866
+   ],
+   "differs from the solver by": 4.891963140608299e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    4
+   ],
+   "norm": 73,
+   "closed form": [
+    -0.47502592893730966,
+    0.9286322509326868
+   ],
+   "differs from the solver by": 4.384028447065478e-09
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    -3
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.6773532145422806e-13
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    3
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 3.759897450097359e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    -5
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 9.828673210104485e-14
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    5
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.589753476837963e-13
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    -5
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 5.468754721579502e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    5
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.6916480949079514e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    -3
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 5.710679567633613e-14
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    3
+   ],
+   "norm": 76,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.492619995418144e-13
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    -4
+   ],
+   "norm": 97,
+   "closed form": [
+    4.8674250958972385,
+    -2.0014715934586658
+   ],
+   "differs from the solver by": 1.8232638524517416e-08
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    4
+   ],
+   "norm": 97,
+   "closed form": [
+    -4.867425095897238,
+    -2.0014715934586653
+   ],
+   "differs from the solver by": 1.851536244867807e-08
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    -4
+   ],
+   "norm": 97,
+   "closed form": [
+    -4.867425095897237,
+    -2.0014715934586667
+   ],
+   "differs from the solver by": 1.851531700072329e-08
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    4
+   ],
+   "norm": 97,
+   "closed form": [
+    4.8674250958972385,
+    -2.0014715934586658
+   ],
+   "differs from the solver by": 1.8232579268871845e-08
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    -5
+   ],
+   "norm": 100,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.737920244606486e-13
+  },
+  {
+   "part": 0,
+   "kappa": [
+    5,
+    5
+   ],
+   "norm": 100,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 4.958129562078135e-13
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    -5
+   ],
+   "norm": 100,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.425638113181791e-13
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -5,
+    5
+   ],
+   "norm": 100,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 2.8165054084498705e-13
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    -6
+   ],
+   "norm": 109,
+   "closed form": [
+    -4.732666562745753,
+    4.299125518485055
+   ],
+   "differs from the solver by": 1.7170536893135713e-08
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -1,
+    6
+   ],
+   "norm": 109,
+   "closed form": [
+    4.732666562745754,
+    4.299125518485054
+   ],
+   "differs from the solver by": 1.8575991828352597e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    -6
+   ],
+   "norm": 109,
+   "closed form": [
+    4.732666562745752,
+    4.299125518485057
+   ],
+   "differs from the solver by": 1.8576616635036605e-09
+  },
+  {
+   "part": 1,
+   "kappa": [
+    1,
+    6
+   ],
+   "norm": 109,
+   "closed form": [
+    -4.732666562745753,
+    4.299125518485054
+   ],
+   "differs from the solver by": 1.7170698583731295e-08
+  },
+  {
+   "part": 0,
+   "kappa": [
+    11,
+    0
+   ],
+   "norm": 121,
+   "closed form": [
+    2.9631741559589796e-31,
+    2.0219971575385815e-16
+   ],
+   "differs from the solver by": 1.9996414657205173e-08
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -11,
+    0
+   ],
+   "norm": 121,
+   "closed form": [
+    1.792458356291637e-31,
+    1.7938921745493663e-16
+   ],
+   "differs from the solver by": 1.9996120623212933e-08
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    -5
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 6.507748238327091e-13
+  },
+  {
+   "part": 0,
+   "kappa": [
+    -7,
+    5
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.5179897990483654e-12
+  },
+  {
+   "part": 0,
+   "kappa": [
+    11,
+    -1
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.4481066857647587e-12
+  },
+  {
+   "part": 0,
+   "kappa": [
+    11,
+    1
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 7.005902276570136e-13
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -11,
+    -1
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.2225945370661146e-12
+  },
+  {
+   "part": 1,
+   "kappa": [
+    -11,
+    1
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 5.784285461425135e-13
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    -5
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.0589756166187696e-12
+  },
+  {
+   "part": 1,
+   "kappa": [
+    7,
+    5
+   ],
+   "norm": 124,
+   "closed form": [
+    0.0,
+    0.0
+   ],
+   "differs from the solver by": 1.2874749586304095e-12
+  }
+ ],
+ "prime norms: size squared over the first = 2 sqrt(p) + 2a": [
+  [
+   13,
+   3.2111025509279782,
+   3.2111025509279787
+  ],
+  [
+   37,
+   14.165525060596439,
+   14.165525060596439
+  ],
+  [
+   61,
+   5.620499351813308,
+   5.620499351813307
+  ],
+  [
+   73,
+   1.0880074906350607,
+   1.0880074906350623
+  ],
+  [
+   97,
+   27.697715603592208,
+   27.697715603592208
+  ],
+  [
+   109,
+   40.880613017821105,
+   40.880613017821084
+  ]
+ ],
+ "terms used": 244,
+ "the series by itself under the second generator, worst relative difference": 9.230571606745237e-12
+}

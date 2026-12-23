@@ -13,61 +13,62 @@
 
 **Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
 
-1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. Q0220 and Q0221 came back the same day, their
-   numbers confirmed, for one sentence and one side section: two short refiles. The draft of the count (named below) now states
-   the structure: the gauge group and one generation, given one postulate and four counted bits. Next: the refiles; a cold read.
-2. **Join the couplings to that structure** (P-863, P-866; stopped 2026-11-17, resumed 2026-12-22). Level 5 leaves two family
-   matrices: the zero point's A for the up quarks (B2030), and a mix of A and the 24 points' F for the down quarks and the leptons
-   (B2029). High in the cusp F becomes 4A (B2031). The weight in the mix is -3/2 if the coupling is one operator on the matter states
-   with empty and full treated alike (B2032): a stated rule in place of a free number. The generations' charges
-   under tau + 1, 0, 1/4 and 1/2, set every power: each neighbouring angle goes as the root of a mass ratio (B2033). Next: a second
-   computation and a hostile reading of the rule; the coefficients.
-3. **The action** (roadmap step 3): solve the magnetic equation at second order around one charged stationary state. It
-   makes flatness (S01) an output or refutes it.
-4. **The sizes:** find what fixes the height of the modulus, or prove that nothing in the stated class does.
-5. **One sealed comparison,** only if 2 to 4 leave a reading with no fitted number, and only with the author's approval.
+1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
+   the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
+2. **The wave** (new, 2026-12-23; B2035 to B2038, B2040). One exact massless wave with no parameter in it has the figure-eight's group as its exact symmetry group. Seen from it, its sixteen kin split
+   1 + 5 + 10. Given one reading, that these are a generation's states, keeping the wave and commuting with the meridian leaves the Standard Model's group. That would stand in place of the level's
+   postulate and most of the four bits. Next, in this order: an independent, blind computation; a hostile reading of that one reading; the waves at the next level of the prime 2. A second wave, in the family doublet, is known in closed form too
+   (B2040); three kinds beside the neutral one are possible, two not yet computed. Then the couplings between the waves on the figure-eight itself, where no modulus enters.
+3. **The action** (roadmap step 3). In the one case solved exactly, the wave's, one charge cannot rest on a flat background and a balanced set, such as a full generation, can (B2037). Next: the magnetic
+   equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
+4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
+   operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
+5. **The sizes:** find what fixes the height of the modulus, or a number that needs none (item 2), or prove that nothing in the stated class does.
+6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval.
 
 ## The record's counts
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1730 |
-| … PROVED | 1223 |
+| arcs with a verdict file | 1737 |
+| … PROVED | 1230 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 887 |
-| … “QUEUED” | 309 |
+| register points | 890 |
+| … “QUEUED” | 312 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 558 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2094 |
+| harvest rows (the last number) | 2099 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2040 | PROVED | “THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks; data-free): the zero mode of the figure-eight's Dirac operator in the doublet of 2T with the meridian's sign has the coefficient ∣kappa∣^…” |
+| B2039 | PROVED | “ON A SPACE WITH NO MIRROR, DIRAC EIGENVALUES COME WITHOUT THEIR PARTNERS (PROVED for its checks, numerical; data-free; the agy lane's result, recomputed on m015): +1.56475, +3.05757 and -3.67180 in one spin structure an…” |
+| B2038 | PROVED | “OVER THE FIGURE-EIGHT'S TWENTY-EIGHT SMALL BUNDLES, ZERO-ENERGY WAVES SIT IN TWO (PROVED for its checks, numerical; data-free; listening, the list fixed in advance): of the irreducible flat bundles through D_5 x 2T, the…” |
+| B2037 | PROVED | “THE WAVE CARRIES A FLOW ROUND THE KNOT (PROVED for its checks; data-free; nothing free in it): the current of the figure-eight's zero mode has, through the fibre surface and per unit norm, the flux 3 Gamma(1/3)^6/(8 2^(…” |
+| B2036 | PROVED | “SEEN FROM THE WAVE, THE SIXTEEN SPLIT 1 + 5 + 10 (PROVED for its checks; data-free; one reading stated and not derived): the figure-eight's group keeps the wave, moves the other five odd theta characteristics as D_5, an…” |
+| B2035 | PROVED | “THE FIGURE-EIGHT IS THE EXACT SYMMETRY GROUP OF ONE WAVE (PROVED for its checks; data-free; the wave's formula is the agy lane's): over the Eisenstein integers the odd theta spinor of the form x^2 with characteristic at…” |
+| B2034 | PROVED | “ACTING ON ALL THE MATTER ALIKE, THE COUPLING MAKES LEPTONS AND DOWN QUARKS ONE MATRIX AGAIN (PROVED, exact; the web seat's finding, recomputed on main): inserted in 10 . 5bar . 5bar_H, B2029's operator gives down (3/2)A…” |
 | B2033 | PROVED | “THE MASSES AND ANGLES FALL BY THE GENERATIONS' CHARGES UNDER ONE SHIFT OF THE MODULUS (PROVED for its checks; data-free): the zero point's matrix and the 24 points' carry one pair of unitaries under tau -> tau + 1, with…” |
 | B2032 | PROVED | “WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators,…” |
 | B2031 | PROVED | “HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two…” |
 | B2030 | PROVED | “NO PLACEMENT OF THE HIGGS CLOSES THE UP SECTOR AT LEVEL 5 EXCEPT THE ONE WHERE IT SEES ONLY THE ZERO POINT (PROVED for its checks; data-free; the up half of P-866's join): with the Higgs's zero at c q_H w the phase of T…” |
 | B2029 | PROVED | “GAUGE INVARIANCE LEAVES THE 24 POINTS ONE FAMILY MATRIX, AND THE ZERO POINT SEPARATES THE TWO BLOCKS (PROVED for its checks; data-free; the join P-866 left open): under S(U(3) x U(2)), the centraliser of the Weil parity…” |
-| B2028 | PROVED | “REVIEW 97 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own overgeneralised congruence of isospectral classes, unexplained counts and loose wording in Listenings 34 and 37…” |
-| B2027 | PROVED | “REVIEW 96 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own plate captions that misread their data, overstated and stale lines in the heard ledger and the seats' pages, an…” |
-| B2026 | PROVED | “REVIEW 95 ENTERED (PROVED, a process arc): three cold readers caught nine of nine sealed plants; main's own B2025 miscount of failed predictions, its widened one-line scope and eleven relay escalations stating a coming…” |
-| B2025 | PROVED | “LISTENING 32, UP THE TOWER (PROVED for its checks; data-free): the halving holds on 3 orbits at mod 27, 18 at 81 and 87 at 243, in families that replay the level below at three times the scale; leaves k = 18 mod 27 neve…” |
-| B2024 | PROVED | “REVIEW 94 ENTERED (PROVED, a process arc): opened at the 29th merge since Review 93's anchor, before the gate; three cold readers caught nine of nine plants and found main's stale 'no value committed' sentence in the SM…” |
-| B2023 | PROVED | “REVIEW 93 ENTERED (PROVED, a process arc): opened at the 26th merge since Review 92's anchor, before the gate; three cold readers caught eight of nine plants, and the missed one shows the refile-offer test passing with…” |
-| B2022 | PROVED | “REVIEW 92 ENTERED (PROVED, a process arc): opened at the 34th merge since Review 91's anchor, when the review-opened gate refused a push; three cold readers caught nine of nine plants and found two real faults in the qu…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 116)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 118)
 
+- **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; it is the…”
+- **P-888** (LEAD, 2026-12-23) — “THE WAVE (B2035 to B2037, on the agy lane's closed form): one exact zero mode of the Dirac operator on the figure-eight complement, kept by exactly the figure-eight's group among SL(2, Z[w]); its six…”
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
@@ -106,11 +107,10 @@
 - **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
 - **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
 - **P-638** (LEAD, 2026-11-04) — “U_e AND THE PMNS IN B1656's FRAME — A CANDIDATE SECOND HELD-OUT QUANTITY (the chronicle archive (web era), 2026-07-15: U_e never computed; L189 item (1), starred as one of the record's two genuine ph…”
-- **P-637** (LEAD, 2026-11-04) — “THE LOOP LIFT OF THE RANK-≤2 YUKAWA (the chronicle archive (web era), 2026-07-01: a radiative flavour ladder — third generation at tree, second at one loop, first at two — run in chat; its result and…”
-- **P-636** (LEAD, 2026-11-04) — “DERIVING THE 3 — THE ROUTES NEVER RUN: (a) 3 as the minimal n at which self-reference is structurally stable, one criterion across arenas (the chronicle archive (web era), 2026-06-29; the owner asked…”
 
 ## The last landings (CHANGELOG)
 
+- “S307a ONE WAVE, AND A SECOND (B2034 TO B2040; P-888, P-889, P-890) (2026-12-23)”
 - “S306z M125 TO THE WEB SEAT: A131 ACCEPTED; A BLIND COMPUTATION ASKED (P-863, P-866) (2026-12-23)”
 - “S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)”
 - “S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)”
@@ -118,11 +118,10 @@
 - “S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)”
 - “S306u B2031: THE TWO FAMILY MATRICES BECOME ONE HIGH IN THE CUSP (P-866) (2026-12-22)”
 - “S306t B2030: THE UP SECTOR SEES ONLY THE ZERO POINT; P-871 NARROWED (P-866, P-871) (2026-12-22)”
-- “S306s B2029: ONE FAMILY MATRIX ON THE 24 POINTS, AND THE ZERO POINT THAT SEPARATES (P-863, P-866) (2026-12-22)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-22, S306y: B2033 (PROVED for its checks; a weave result; data-free)).** The powers on the level-5 structure are charges (P-866): under tau + 1 the generations carry 0, 1/4 and 1/2 in reading S, so neighbouring mass ratios go as |q|^(1/2), neighbouring angles as |q|^(1/4) and the far angle as |q|^(1/2), at every weight tried. Reading S~ gives its light pair one charge and cannot order it. Up and down carry the same powers, which is where the structure can be wrong. Open: the coefficients, and the independent computation (M120 to M124). 0 of 19.”
+“LATEST (2026-12-23, S307a: B2034 to B2040 (all PROVED for their checks; data-free)).** One wave. The agy lane's closed form for a zero mode of the Dirac operator on the figure-eight complement (its G2-1) is an odd theta wave at the prime 2 of the Eisenstein integers. The group that keeps it exactly is the figure-eight's; over the Gaussian integers it is the Borromean rings' (B2035). Its sixteen kin split 1 + 5 + 10 around it, and, given one reading that is not derived, keeping the wave and commuting with the meridian leaves SU(3) x SU(2) x U(1) with one generation's charges (B2036). Its current has a closed-form flux round the knot, 1.3873960, so one charge cannot rest on a flat background…”
 
 ## Completeness (nothing skipped silently)
 

@@ -290,3 +290,8 @@ locks `tests/test_b940_dirac.py`.
 **Verdict: OUTCOME A.** A certified Dirac eigenvalue on a cusped hyperbolic
 3-manifold, λ₁ = 2.974550580, carrying all three caveats verbatim, with the
 priority gate closed on a half-met standard and no priority sentence banked.
+
+## Dated note — 2026-12-23 (O2 settled; B2035)
+
+The kernel candidate of dimension 2 is real. The agy lane found its closed form on 2026-12-22, a theta series with no parameter. B2035 derives it from the finite Weil representation over the Eisenstein integers, checks its transformation law component by component, and
+finds two zero modes, one for each hand, with a solver that uses no theta series. The other spin structure has none.

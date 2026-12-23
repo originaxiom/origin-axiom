@@ -1,0 +1,21 @@
+{
+ "id": "B2034",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": ["B2029", "B2032", "B1951"],
+ "rests_on_seat": [],
+ "cites_seat": ["the web seat's A131 (harvest row 2095), sections 5 and 6: the finding, the general formula and the correction to B2033; recomputed on main with separate code before it was accepted"],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2029's invariant part of the coupling operator, read as a one-body operator on the states of the trilinear form 10 . 5bar . 5bar_H",
+  "object": "the family matrices of down quarks and leptons, by which of the three fields the operator acts on",
+  "reach": "general",
+  "hypotheses": "the coupling is that trilinear form with the Higgs a doublet inside a five-bar; exact for every pair of family matrices A and F and every ordering constant"
+ },
+ "claim_one_line": "ACTING ON ALL THE MATTER ALIKE, THE COUPLING MAKES LEPTONS AND DOWN QUARKS ONE MATRIX AGAIN (PROVED, exact; the web seat's finding, recomputed on main): inserted in 10 . 5bar . 5bar_H, B2029's operator gives down (3/2)A - F/6 and lepton (3/2)A + F/4 on the five-bar alone, -(1/2)A - F/12 and -(1/2)A - F/2 on the ten alone, and A - F/4 for both on both matter fields, at every ordering constant; lepton minus down is (5/12)(b - a)F for weights a on the ten and b on the five-bar; so B2032's weight -3/2 and its factor 3 need the operator to act on one matter field and not the other, a choice nothing on the record makes, and the lepton-down separation is open again. 0 of 19.",
+ "weave_or_thread": "the weave (an algebraic statement for any family matrices on the level-5 grid)"
+}

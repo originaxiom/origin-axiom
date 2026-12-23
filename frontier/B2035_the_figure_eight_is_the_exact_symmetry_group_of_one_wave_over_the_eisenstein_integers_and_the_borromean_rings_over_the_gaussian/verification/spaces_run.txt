@@ -1,0 +1,8 @@
+D =  -3: index 12, volume 2.029883213, H_1 = Z^1, 1 cusp(s) of index [12], finite-order elements found: 0
+D =  -4: index 24, volume 7.327724753, H_1 = Z^3, 3 cusp(s) of index [4, 4, 16], finite-order elements found: 0
+D =  -7: index 12, volume 10.666979134, H_1 = Z^2, 2 cusp(s) of index [4, 8], finite-order elements found: 0
+D =  -7: index 12, volume 10.666979134, H_1 = Z^2, 2 cusp(s) of index [4, 8], finite-order elements found: 0
+D =  -8: index 24, volume 24.092184080, H_1 = Z^6, 4 cusp(s) of index [4, 4, 8, 8], finite-order elements found: 0
+D = -11: index 12, volume 16.591299695, H_1 = Z^3, 3 cusp(s) of index [4, 4, 4], finite-order elements found: 0
+the Borromean rings' group (generators as published, conjugated by diag(i, 1)) keeps 16 of the 48 images of the wave over Z[i], as vectors
+the sister m003: ("phases (powers of zeta_8) by which elements reducing to the identity or a rotation of order 5 act on the wave's line, with a word for each", {'0': 'tt', '2': 'uu', '4': 'aa', '6': 'UU'})

@@ -1,0 +1,30 @@
+{
+ "plate": "wave-energy-by-turn",
+ "title": "The wave's energy as the field round the knot is turned",
+ "caption": "The lowest eigenvalue of the Dirac operator on the figure-eight complement as the holonomy round the meridian turns from the wave's spin structure (0) to the other (one half), computed by a solver that uses no theta series, beside the straight line whose slope is the wave's flow in closed form, 1.3873960 per unit angle.",
+ "line": "the wave",
+ "data": "turn.json",
+ "kind": "line",
+ "x": {
+  "label": "holonomy on the meridian, in full turns",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "lowest eigenvalue",
+  "scale": "linear"
+ },
+ "series": [
+  {
+   "name": "computed",
+   "list": "curve",
+   "x": "x",
+   "y": "eigenvalue"
+  },
+  {
+   "name": "the flow times the angle",
+   "list": "the wave's flow times the angle",
+   "x": "x",
+   "y": "value"
+  }
+ ]
+}

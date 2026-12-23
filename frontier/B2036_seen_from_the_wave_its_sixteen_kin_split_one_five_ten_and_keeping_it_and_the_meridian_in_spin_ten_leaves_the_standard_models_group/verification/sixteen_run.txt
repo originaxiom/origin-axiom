@@ -1,0 +1,15 @@
+orbits of the figure-eight group: [(1, 'odd'), (5, 'even'), (5, 'even'), (5, 'odd')]
+{'each even line is the wave plus two of the five, every pair once': True, 'the five sum to zero, so a pair and the other three agree': True, 'the group moves the pairs as it moves the five': True}
+meridian on the five: (1, 0, 2, 4, 3) | second generator: (2, 3, 0, 1, 4)
+keep the wave                                              dimension 24, ideals [24], centre 0
+commute with the meridian                                  dimension 21, ideals [3, 3, 15], centre 0
+keep the wave and commute with the meridian                dimension 12, ideals [1, 3, 8], centre 1, charges [(-4.0, 3), (-3.0, 2), (0.0, 1), (1.0, 6), (2.0, 3), (6.0, 1)]
+keep the wave's line only, and commute with the meridian   dimension 13, ideals [1, 1, 3, 8], centre 2
+keep the wave and commute with a rotation of the five      dimension  4, ideals [1, 1, 1, 1], centre 4
+keep the wave and commute with the whole group             dimension  2, ideals [1, 1], centre 2
+ring D = -3: [(1, 'odd'), (5, 'even'), (5, 'even'), (5, 'odd')]
+ring D = -4: [(1, 'even'), (1, 'odd'), (1, 'odd'), (1, 'even'), (2, 'even'), (2, 'even'), (2, 'even'), (2, 'even'), (2, 'odd'), (2, 'odd')]
+ring D = -7: [(1, 'odd'), (1, 'even'), (2, 'odd'), (3, 'even'), (3, 'odd'), (6, 'even')]
+ring D = -8: [(1, 'even'), (1, 'even'), (1, 'even'), (1, 'even'), (1, 'even'), (1, 'even'), (1, 'odd'), (1, 'odd'), (1, 'even'), (1, 'odd'), (1, 'even'), (1, 'odd'), (1, 'even'), (1, 'odd'), (1, 'odd'), (1, 'even')]
+ring D = -11: [(1, 'odd'), (5, 'even'), (5, 'even'), (5, 'odd')]
+the fibre's four: {'the moves L and R': [[(1, 1)], [(0, 0), (0, 1), (1, 0)]], 'the act LR': [[(1, 1)], [(0, 0), (0, 1), (1, 0)]]}

@@ -1,0 +1,26 @@
+{
+ "id": "B2037",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B2036"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the physical seat's Q0244 and Q0205 to Q0207: the magnetic equation and its condition, that the matter current be orthogonal to every flat deformation; answered here in another and simpler case"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the figure-eight complement with B2035's zero modes as sources of a gauge field on a flat background, static, without gravity",
+  "object": "the flux of the wave's current through the fibre, per unit norm; the static magnetic equation for one charge and for a full set of charges",
+  "reach": "single",
+  "hypotheses": "the closed form by unfolding, checked by direct integration to eleven digits and by a solver without theta series to seven; finite field energy required; that a generation's states each sit on this wave is B2036's reading; computed once by main"
+ },
+ "claim_one_line": "THE WAVE CARRIES A FLOW ROUND THE KNOT (PROVED for its checks; data-free; nothing free in it): the current of the figure-eight's zero mode has, through the fibre surface and per unit norm, the flux 3 Gamma(1/3)^6/(8 2^(2/3) pi^3 vol) = 1.3873960, with opposite signs for the two hands, by unfolding, by direct integration to eleven digits, and as the rate at which the zero eigenvalue opens when the meridian's holonomy turns, by a solver without theta series; so a single charge on one hand's wave has no static field of finite energy and cannot rest on a flat background, while the sixteen states of one generation, each on the same wave, give a current that vanishes at every point, since every generator's trace is zero; in this case flatness (S01) holds exactly when the charges balance; the lowest eigenvalue climbs from 0 to 3.927 over the half turn to the other spin structure; no hierarchy follows. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}

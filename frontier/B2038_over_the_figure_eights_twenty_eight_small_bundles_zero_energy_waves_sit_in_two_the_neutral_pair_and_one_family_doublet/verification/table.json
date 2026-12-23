@@ -1,0 +1,541 @@
+{
+ "relations checked": 52,
+ "bundles": [
+  {
+   "family side (2T)": "1",
+   "five side (D_5)": "1",
+   "rank": 1,
+   "cut": 18.0,
+   "smallest singular values": [
+    1.254663179759307e-07,
+    1.2546631806264739e-07,
+    0.8822611795972083,
+    0.8822611795972091
+   ],
+   "zero modes": 2
+  },
+  {
+   "family side (2T)": "1",
+   "five side (D_5)": "sign",
+   "rank": 1,
+   "cut": 18.0,
+   "smallest singular values": [
+    0.8507703348208383,
+    0.8507703348208383,
+    0.8516118213433315,
+    0.851611821343332
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1",
+   "five side (D_5)": "2a",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.830411956957159,
+    0.83041195695716,
+    0.8448708015968335,
+    0.8448708015968339
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1",
+   "five side (D_5)": "2b",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.8306242005767098,
+    0.8306242005767104,
+    0.8450707962619136,
+    0.8450707962619136
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1'",
+   "five side (D_5)": "1",
+   "rank": 1,
+   "cut": 18.0,
+   "smallest singular values": [
+    0.8216870760179786,
+    0.821954573575037,
+    0.8687218178119539,
+    0.8687647929712334
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1'",
+   "five side (D_5)": "sign",
+   "rank": 1,
+   "cut": 18.0,
+   "smallest singular values": [
+    0.6827062418462672,
+    0.682994883420829,
+    0.8797126070021424,
+    0.8797402376037808
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1'",
+   "five side (D_5)": "2a",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.7658855926206236,
+    0.8287105626100825,
+    0.8421580572432804,
+    0.8471059665918252
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1'",
+   "five side (D_5)": "2b",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.7663381723830366,
+    0.8291826451396576,
+    0.8415392520202575,
+    0.8472663570794797
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1''",
+   "five side (D_5)": "1",
+   "rank": 1,
+   "cut": 18.0,
+   "smallest singular values": [
+    0.8216870760179792,
+    0.8219545735750377,
+    0.8687218178119535,
+    0.8687647929712338
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1''",
+   "five side (D_5)": "sign",
+   "rank": 1,
+   "cut": 18.0,
+   "smallest singular values": [
+    0.6827062418462669,
+    0.6829948834208283,
+    0.8797126070021415,
+    0.8797402376037804
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1''",
+   "five side (D_5)": "2a",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.7658855926206234,
+    0.828710562610082,
+    0.8421580572432809,
+    0.8471059665918246
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "1''",
+   "five side (D_5)": "2b",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.7663381723830371,
+    0.8291826451396564,
+    0.8415392520202566,
+    0.84726635707948
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2",
+   "five side (D_5)": "1",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.8368000633577402,
+    0.8374913597996119,
+    0.8523229339088705,
+    0.8531748465670271
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2",
+   "five side (D_5)": "sign",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    4.3951777159524094e-07,
+    0.7838439222993514,
+    0.785042076640871,
+    0.8571625500125378
+   ],
+   "zero modes": 1
+  },
+  {
+   "family side (2T)": "2",
+   "five side (D_5)": "2a",
+   "rank": 4,
+   "cut": 13.0,
+   "smallest singular values": [
+    0.7502208862807878,
+    0.7885884968716531,
+    0.8099060744863118,
+    0.8108888407503763
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2",
+   "five side (D_5)": "2b",
+   "rank": 4,
+   "cut": 13.0,
+   "smallest singular values": [
+    0.7500112543252073,
+    0.7887600059348838,
+    0.80989146823159,
+    0.8104406453890743
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2'",
+   "five side (D_5)": "1",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.8054178102468532,
+    0.8064069078261946,
+    0.8529975904532207,
+    0.8542972102369442
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2'",
+   "five side (D_5)": "sign",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.8324151142292694,
+    0.8330192690156238,
+    0.8429975232627389,
+    0.8531320028809801
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2'",
+   "five side (D_5)": "2a",
+   "rank": 4,
+   "cut": 13.0,
+   "smallest singular values": [
+    0.6962353754302399,
+    0.8290950909021266,
+    0.8364811015547587,
+    0.839898032863801
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2'",
+   "five side (D_5)": "2b",
+   "rank": 4,
+   "cut": 13.0,
+   "smallest singular values": [
+    0.6963505311621027,
+    0.8285833398124457,
+    0.8360242198071218,
+    0.8402517902425051
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2''",
+   "five side (D_5)": "1",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.805417810246854,
+    0.8064069078261957,
+    0.8529975904532203,
+    0.8542972102369435
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2''",
+   "five side (D_5)": "sign",
+   "rank": 2,
+   "cut": 16.0,
+   "smallest singular values": [
+    0.8324151142292697,
+    0.8330192690156243,
+    0.8429975232627382,
+    0.8531320028809802
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2''",
+   "five side (D_5)": "2a",
+   "rank": 4,
+   "cut": 13.0,
+   "smallest singular values": [
+    0.696235375430239,
+    0.8290950909021256,
+    0.8364811015547584,
+    0.8398980328637993
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "2''",
+   "five side (D_5)": "2b",
+   "rank": 4,
+   "cut": 13.0,
+   "smallest singular values": [
+    0.6963505311621035,
+    0.828583339812445,
+    0.8360242198071228,
+    0.8402517902425048
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "3",
+   "five side (D_5)": "1",
+   "rank": 3,
+   "cut": 14.0,
+   "smallest singular values": [
+    0.8233023050112049,
+    0.8233023050112062,
+    0.8336296380274267,
+    0.8336296380274268
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "3",
+   "five side (D_5)": "sign",
+   "rank": 3,
+   "cut": 14.0,
+   "smallest singular values": [
+    0.8256272872937532,
+    0.8256272872937549,
+    0.8263935119637381,
+    0.8263935119637391
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "3",
+   "five side (D_5)": "2a",
+   "rank": 6,
+   "cut": 11.0,
+   "smallest singular values": [
+    0.6219796830422345,
+    0.6219796830422356,
+    0.8067976388955095,
+    0.806797638895512
+   ],
+   "zero modes": 0
+  },
+  {
+   "family side (2T)": "3",
+   "five side (D_5)": "2b",
+   "rank": 6,
+   "cut": 11.0,
+   "smallest singular values": [
+    0.6217899471664543,
+    0.621789947166455,
+    0.8070649636400865,
+    0.8070649636400872
+   ],
+   "zero modes": 0
+  }
+ ],
+ "again, finer": [
+  {
+   "family side (2T)": "1",
+   "five side (D_5)": "1",
+   "cut": 24.0,
+   "height": 0.7,
+   "smallest singular values": [
+    2.65077589191375e-10,
+    2.650776227904458e-10,
+    0.9070320972864658,
+    0.9070320972864668
+   ]
+  },
+  {
+   "family side (2T)": "1",
+   "five side (D_5)": "1",
+   "cut": 24.0,
+   "height": 0.78,
+   "smallest singular values": [
+    7.105138972362256e-11,
+    7.10514324028863e-11,
+    0.8575441170835998,
+    0.8575441170836003
+   ]
+  },
+  {
+   "family side (2T)": "2",
+   "five side (D_5)": "sign",
+   "cut": 24.0,
+   "height": 0.7,
+   "smallest singular values": [
+    1.735127513363327e-10,
+    0.775457204390176,
+    0.7767593053258168,
+    0.8596626192044011
+   ]
+  },
+  {
+   "family side (2T)": "2",
+   "five side (D_5)": "sign",
+   "cut": 24.0,
+   "height": 0.78,
+   "smallest singular values": [
+    1.818846005248706e-10,
+    0.7940999915231247,
+    0.7951329051263142,
+    0.8462193939727362
+   ]
+  }
+ ],
+ "the second wave's coefficients": [
+  {
+   "norm of k / (pi/3)": 1.0,
+   "k / (pi/3)": [
+    -1.0,
+    0.0
+   ],
+   "size squared over the first": 1.0
+  },
+  {
+   "norm of k / (pi/3)": 4.0,
+   "k / (pi/3)": [
+    -1.0,
+    -1.7321
+   ],
+   "size squared over the first": 0.0
+  },
+  {
+   "norm of k / (pi/3)": 4.0,
+   "k / (pi/3)": [
+    -1.0,
+    1.7321
+   ],
+   "size squared over the first": 0.0
+  },
+  {
+   "norm of k / (pi/3)": 13.0,
+   "k / (pi/3)": [
+    -1.0,
+    -3.4641
+   ],
+   "size squared over the first": 3.2111
+  },
+  {
+   "norm of k / (pi/3)": 13.0,
+   "k / (pi/3)": [
+    -1.0,
+    3.4641
+   ],
+   "size squared over the first": 3.2111
+  },
+  {
+   "norm of k / (pi/3)": 25.0,
+   "k / (pi/3)": [
+    5.0,
+    0.0
+   ],
+   "size squared over the first": 18.0
+  },
+  {
+   "norm of k / (pi/3)": 28.0,
+   "k / (pi/3)": [
+    -1.0,
+    -5.1962
+   ],
+   "size squared over the first": 0.0
+  },
+  {
+   "norm of k / (pi/3)": 28.0,
+   "k / (pi/3)": [
+    -1.0,
+    5.1962
+   ],
+   "size squared over the first": 0.0
+  },
+  {
+   "norm of k / (pi/3)": 28.0,
+   "k / (pi/3)": [
+    5.0,
+    -1.7321
+   ],
+   "size squared over the first": 0.0
+  },
+  {
+   "norm of k / (pi/3)": 28.0,
+   "k / (pi/3)": [
+    5.0,
+    1.7321
+   ],
+   "size squared over the first": 0.0
+  },
+  {
+   "norm of k / (pi/3)": 37.0,
+   "k / (pi/3)": [
+    5.0,
+    -3.4641
+   ],
+   "size squared over the first": 14.16553
+  },
+  {
+   "norm of k / (pi/3)": 37.0,
+   "k / (pi/3)": [
+    5.0,
+    3.4641
+   ],
+   "size squared over the first": 14.16553
+  },
+  {
+   "norm of k / (pi/3)": 49.0,
+   "k / (pi/3)": [
+    -7.0,
+    0.0
+   ],
+   "size squared over the first": 0.0
+  },
+  {
+   "norm of k / (pi/3)": 49.0,
+   "k / (pi/3)": [
+    -1.0,
+    -6.9282
+   ],
+   "size squared over the first": 7.0
+  },
+  {
+   "norm of k / (pi/3)": 49.0,
+   "k / (pi/3)": [
+    -1.0,
+    6.9282
+   ],
+   "size squared over the first": 7.0
+  }
+ ]
+}

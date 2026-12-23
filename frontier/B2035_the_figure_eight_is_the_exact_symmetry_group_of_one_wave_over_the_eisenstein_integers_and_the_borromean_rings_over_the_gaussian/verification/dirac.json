@@ -1,0 +1,79 @@
+{
+ "automorphy": {
+  "-3": 2.7755575615628914e-16,
+  "-4": 3.462251229493049e-16,
+  "-7": 4.806530285886081e-16,
+  "-8": 4.806530285886081e-16,
+  "-11": 5.627448370392666e-16,
+  "the wave under the figure-eight's generators, both hands": 3.885780586188048e-16,
+  "the wave over Z[i] under the Borromean rings' generators, both hands": 3.554447978966673e-16
+ },
+ "kernel": [
+  {
+   "spin structure": "the wave's spin structure",
+   "cut": 20.0,
+   "height": 0.74,
+   "smallest singular values": [
+    1.291201256903888e-08,
+    1.2912012612267625e-08,
+    0.8802876085939844,
+    0.8802876085939849
+   ]
+  },
+  {
+   "spin structure": "the wave's spin structure",
+   "cut": 24.0,
+   "height": 0.7,
+   "smallest singular values": [
+    2.6507758705679325e-10,
+    2.650776176969084e-10,
+    0.9070320972864664,
+    0.9070320972864667
+   ]
+  },
+  {
+   "spin structure": "the wave's spin structure",
+   "cut": 24.0,
+   "height": 0.78,
+   "smallest singular values": [
+    7.105139054779527e-11,
+    7.105142757536274e-11,
+    0.8575441170836001,
+    0.8575441170836045
+   ]
+  },
+  {
+   "spin structure": "the other",
+   "cut": 20.0,
+   "height": 0.74,
+   "smallest singular values": [
+    0.8498415786766007,
+    0.8498415786766013,
+    0.8506883274460795,
+    0.8506883274460796
+   ]
+  },
+  {
+   "spin structure": "the other",
+   "cut": 24.0,
+   "height": 0.7,
+   "smallest singular values": [
+    0.8632876500186518,
+    0.8632876500186523,
+    0.8640610143121715,
+    0.8640610143121719
+   ]
+  },
+  {
+   "spin structure": "the other",
+   "cut": 24.0,
+   "height": 0.78,
+   "smallest singular values": [
+    0.8441883954298057,
+    0.8441883954298058,
+    0.8450908401324445,
+    0.8450908401324445
+   ]
+  }
+ ]
+}

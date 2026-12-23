@@ -71,3 +71,8 @@ requires.
 
 1. The independent computation and a hostile reading of the rule (the web seat, M123).
 2. The part of F that dies away in the cusp, in closed form: it decides the light generations' factors.
+
+## Dated note — 2026-12-23 (B2034)
+
+The web seat (A131) found that this page's rule, taken as it is worded, does not separate the blocks. "Matter in the Fock space" is the ten and the five-bar. Acting on both alike, the operator gives leptons and down quarks one matrix again, at every ordering
+constant. The weight -3/2 and the factor 3 belong to the operator on the five-bar without the ten: one more choice. The arithmetic here stands, and so does W2, the reason for the ordering 5/2.

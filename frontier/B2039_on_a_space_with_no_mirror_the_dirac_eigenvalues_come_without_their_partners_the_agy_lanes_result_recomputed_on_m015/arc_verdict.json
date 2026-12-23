@@ -1,0 +1,26 @@
+{
+ "id": "B2039",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B940",
+  "B2035"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the agy lane's Gear-2 package of 2026-12-22 (harvest row 2096), its G2-2: four of its eigenvalues on m015 and their absence at the opposite sign, recomputed on main with separate code"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the massless Dirac operator on a cusped hyperbolic space without an orientation-reversing symmetry",
+  "object": "m015, four eigenvalues at both signs and in both spin structures, with m004 as the control",
+  "reach": "single",
+  "hypotheses": "numerical, separate code, the holonomy matrices from SnapPy; the axis not scanned; the lane's other spaces and items not recomputed"
+ },
+ "claim_one_line": "ON A SPACE WITH NO MIRROR, DIRAC EIGENVALUES COME WITHOUT THEIR PARTNERS (PROVED for its checks, numerical; data-free; the agy lane's result, recomputed on m015): +1.56475, +3.05757 and -3.67180 in one spin structure and -3.21759 in the other are eigenvalues, and their opposites are not, in either spin structure; on the figure-eight, which has a mirror, the pair at 2.97455 comes with both signs; so the evenness of every native structure under the mirror is a fact about the figure-eight, and choosing a space without a mirror is a choice. 0 of 19.",
+ "weave_or_thread": "thread (m015, outside the once-punctured-torus family, with m004 as control)"
+}

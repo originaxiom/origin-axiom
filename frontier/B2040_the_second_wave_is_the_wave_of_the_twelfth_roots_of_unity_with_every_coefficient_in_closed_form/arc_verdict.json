@@ -1,0 +1,24 @@
+{
+ "id": "B2040",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B2038"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the massless Dirac operator on the figure-eight complement with values in the doublet of 2T with the meridian's sign",
+  "object": "B2038's second zero mode: its coefficients in the cusp in closed form, by a Hecke character of Q(zeta_12)",
+  "reach": "single",
+  "hypotheses": "checked against 76 coefficients of a solver without theta series, phases included, to 2e-8, and by itself under the second generator to 9e-12; no written proof; the count of extensions is by the unit condition and is a lead; computed once by main"
+ },
+ "claim_one_line": "THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks; data-free): the zero mode of the figure-eight's Dirac operator in the doublet of 2T with the meridian's sign has the coefficient |kappa|^(1/2) times the sum of conj(chi(lam) lam/|lam|) over the lam = a + b i, a and b Eisenstein integers, with a^2 + b^2 = kappa modulo units, chi a character of order 8 modulo sqrt(-3) times a sign modulo 2; this matches 76 coefficients of an independent solver, phases included, and the series alone obeys the group's law to 9e-12; at a prime norm p = 1 mod 12 the squared size is 2 sqrt(p) + 2a with a^2 + b^2 = p; the extensions of Q(sqrt(-3)) unramified outside 2 and 3 that can carry such a wave are exactly three, this one among them, the other two not computed. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}

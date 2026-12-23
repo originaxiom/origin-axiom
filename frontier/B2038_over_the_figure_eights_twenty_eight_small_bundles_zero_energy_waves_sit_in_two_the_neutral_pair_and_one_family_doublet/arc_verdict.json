@@ -1,0 +1,26 @@
+{
+ "id": "B2038",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B1601",
+  "B1955",
+  "B794"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the massless Dirac operator on the figure-eight complement with values in flat bundles",
+  "object": "the zero modes in the 28 irreducible bundles that factor through D_5 x 2T, the reductions of the holonomy at the primes 2 and sqrt(-3)",
+  "reach": "single",
+  "hypotheses": "numerical: collocation without theta series, one setting for all and two finer settings for every hit; an exact zero is not proved; deeper levels and other primes not heard; computed once by main"
+ },
+ "claim_one_line": "OVER THE FIGURE-EIGHT'S TWENTY-EIGHT SMALL BUNDLES, ZERO-ENERGY WAVES SIT IN TWO (PROVED for its checks, numerical; data-free; listening, the list fixed in advance): of the irreducible flat bundles through D_5 x 2T, the holonomy's reductions at the primes 2 and sqrt(-3) with both spin structures among them, the trivial one carries two zero modes, one for each hand (B2035), and the doublet of 2T with the meridian's sign carries one; the other 26, the family triplet among them, carry none, their smallest singular values between 0.62 and 0.85; the second wave's coefficients are not on squares, so it is not a theta wave of B2035's kind; what it is, B2040 answers. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}

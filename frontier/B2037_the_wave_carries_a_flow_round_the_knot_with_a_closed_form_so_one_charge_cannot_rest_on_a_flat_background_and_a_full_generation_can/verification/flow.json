@@ -1,0 +1,15 @@
+{
+ "flux through the fibre, by hand": {
+  "1": 0.7763404960629299,
+  "-1": -0.7763404960629299
+ },
+ "largest net flux out of a tetrahedron": 3.3306690738754696e-16,
+ "norm, grid 36 x 124 and 72 x 248": [
+  0.5595191052351292,
+  0.5595534624013511
+ ],
+ "norm, closed form": 0.5595666347794536,
+ "flow x volume, direct": 2.8162517963764393,
+ "flow x volume, closed form": 2.81625179639932,
+ "flow, closed form": 1.3873959736273815
+}
