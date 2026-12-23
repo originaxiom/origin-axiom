@@ -1,0 +1,8 @@
+d_s K + D^2 K = 0 for K = k_s(r) times transport, relative residual below 1e-18 at three points: True (without the tanh term it fails: True); diagonal value agrees with the Plancherel density: True
+Riley's relation, longitude -U(-2 sqrt(-3)): True; holonomies of mu^+-1 are cos(alpha) +- i sin(alpha) sigma(n), n normal to the vertical plane, tan(alpha) = 1/(2h), r = 2 asinh(1/(2h)): True
+thirteen weights 0 once and 1, 2, 3, 4 three times each: True; tr U_s = -1: True; b -> r^k j solves the relation for 4 values of k, longitude to 1: True; tr T_b H(mu^+-1) = +-2i: False
+at h = 3/2, 2, 5: spatial images of mu and mu^-1 add to 8 sin(alpha): False; temporal ones cancel: True; every other image is farther by over 0.1: True; all of them together are below 1e-6 of k_s(r) at s = 1/2000 and fall faster than k_s: True
+DECISIVE: k_s(r) times spin transport solves the heat equation of D^2 on hyperbolic space, with the right diagonal value: True
+DECISIVE: the meridian's two holonomies are cos(alpha) +- i sin(alpha) sigma(n), and tr T_b H(mu^+-1) = +-2i on the joined register (tr U_s = -1, longitude to 1 in the sheet lift): False
+DECISIVE: the two nearest images add to 8 sin(alpha) for sigma(n) (x) T_b and cancel for 1 (x) T_b; all others are farther, so |F(s)|/k_s(r) tends to 8 sin(alpha): False
+RESULT: the checks do not reproduce: ['internal traces', 'images add']
