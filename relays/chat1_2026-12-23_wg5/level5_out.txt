@@ -1,0 +1,41 @@
+ok    the image modulo 5 is all of SL(2, F_25), of order 15600
+the longitude modulo 5: ((4, 0), (2, 4), (0, 0), (4, 0))
+ok    29 irreducibles, the squares of the dimensions sum to 15600: {1: 1, 12: 2, 13: 2, 24: 12, 25: 1, 26: 11}
+ok    each satisfies the knot's relation and is unitary to 1e-9
+
+the bundles kept by the mirror: E, dimension, sign of -1, F: walls x (sum of signs of parts), then 2I at x = 0, 1/3, 2/3
+  5.0   dim  1, -1 as +1, F = 1: no wall | [0, 0, 0]
+  5.0   dim  1, -1 as +1, F = 2: 2/3 (+1 of 1), 1/3 (-1 of 1) | [0, 'w', 'w']
+  5.0   dim  1, -1 as +1, F = 3: no wall | [0, 0, 0]
+  5.1   dim 12, -1 as -1, F = 1: 4/5 (-1 of 1), 3/5 (-1 of 1), 2/5 (+1 of 1), 1/5 (+1 of 1) | [0, -2, -2]
+  5.1   dim 12, -1 as -1, F = 2: no wall | [0, 0, 0]
+  5.1   dim 12, -1 as -1, F = 3: 14/15 (-1 of 1), 13/15 (-1 of 1), 4/5 (+1 of 1), 11/15 (+1 of 1), 3/5 (+1 of 1), 8/15 (+1 of 1), 7/15 (-1 of 1), 2/5 (-1 of 1), 4/15 (-1 of 1), 1/5 (-1 of 1), 2/15 (+1 of 1), 1/15 (+1 of 1) | [0, 0, 0]
+  5.2   dim 12, -1 as -1, F = 1: no wall | [0, 0, 0]
+  5.2   dim 12, -1 as -1, F = 2: no wall | [0, 0, 0]
+  5.2   dim 12, -1 as -1, F = 3: no wall | [0, 0, 0]
+  5.3   dim 13, -1 as +1, F = 1: no wall | [0, 0, 0]
+  5.3   dim 13, -1 as +1, F = 2: 14/15 (-1 of 1), 13/15 (+1 of 1), 11/15 (+1 of 1), 2/3 (-1 of 1), 8/15 (-1 of 1), 7/15 (+1 of 1), 1/3 (+1 of 1), 4/15 (-1 of 1), 2/15 (-1 of 1), 1/15 (+1 of 1) | [0, 'w', 'w']
+  5.3   dim 13, -1 as +1, F = 3: no wall | [0, 0, 0]
+  5.4   dim 13, -1 as +1, F = 1: no wall | [0, 0, 0]
+  5.4   dim 13, -1 as +1, F = 2: 2/3 (-1 of 1), 1/3 (+1 of 1) | [0, 'w', 'w']
+  5.4   dim 13, -1 as +1, F = 3: no wall | [0, 0, 0]
+  5.17  dim 25, -1 as +1, F = 1: no wall | [0, 0, 0]
+  5.17  dim 25, -1 as +1, F = 2: 14/15 (-1 of 1), 13/15 (+1 of 1), 11/15 (+1 of 1), 2/3 (-1 of 1), 8/15 (-1 of 1), 7/15 (+1 of 1), 1/3 (+1 of 1), 4/15 (-1 of 1), 2/15 (-1 of 1), 1/15 (+1 of 1) | [0, 'w', 'w']
+  5.17  dim 25, -1 as +1, F = 3: no wall | [0, 0, 0]
+  5.18  dim 26, -1 as +1, F = 1: no wall | [0, 0, 0]
+  5.18  dim 26, -1 as +1, F = 2: 14/15 (-1 of 1), 13/15 (+1 of 1), 11/15 (+1 of 1), 2/3 (-2 of 2), 8/15 (-1 of 1), 7/15 (+1 of 1), 1/3 (+2 of 2), 4/15 (-1 of 1), 2/15 (-1 of 1), 1/15 (+1 of 1) | [0, 'w', 'w']
+  5.18  dim 26, -1 as +1, F = 3: no wall | [0, 0, 0]
+  5.21  dim 26, -1 as +1, F = 1: no wall | [0, 0, 0]
+  5.21  dim 26, -1 as +1, F = 2: 14/15 (+1 of 1), 13/15 (-1 of 1), 11/15 (-1 of 1), 2/3 (+0 of 2), 8/15 (+1 of 1), 7/15 (-1 of 1), 1/3 (+0 of 2), 4/15 (+1 of 1), 2/15 (+1 of 1), 1/15 (-1 of 1) | [0, 'w', 'w']
+  5.21  dim 26, -1 as +1, F = 3: no wall | [0, 0, 0]
+  5.22  dim 26, -1 as +1, F = 1: no wall | [0, 0, 0]
+  5.22  dim 26, -1 as +1, F = 2: 14/15 (-1 of 1), 13/15 (+1 of 1), 11/15 (+1 of 1), 2/3 (+0 of 2), 8/15 (-1 of 1), 7/15 (+1 of 1), 1/3 (+0 of 2), 4/15 (-1 of 1), 2/15 (-1 of 1), 1/15 (+1 of 1) | [0, 'w', 'w']
+  5.22  dim 26, -1 as +1, F = 3: no wall | [0, 0, 0]
+ok    9 of 29 irreducibles are kept by the mirror
+ok    2I is even off the walls
+
+LIST D: 2 bundles new at level 5 with I not zero; |I|: {1: 2}; ranks: {12: 2}
+   1' x 5.1 (rank 12, I = -1), 1'' x 5.1 (rank 12, I = -1)
+   with E trivial (the bundles of 2T alone): []
+
+0 checks fail

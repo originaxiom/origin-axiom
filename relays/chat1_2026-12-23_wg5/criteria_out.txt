@@ -1,0 +1,13 @@
+orders of the images: {2: 10, 4: 320, 8: 20480, 16: 1310720} (16: from this seat's W-G4)
+K1. index of the image in SL(2, O/n): {2: 6.0, 4: 12.0, 8: 12.0, 16: 12.0} | the knot's group has index 12 in PSL(2, O), and holds -1 in SL(2, O/n) from n = 2 -> least n with the full index: 4
+K2. the same divided by all central units of square 1: (index, central units, of them in the image): {2: (6.0, 1, 1), 4: (6.0, 4, 2), 8: (12.0, 8, 8)} -> least n with 12: 8
+K3. the curve y^2 = x^3 - x^2 - 4x + 4 has the point counts of the newform eta(2)eta(4)eta(6)eta(12) of level 24: True | 24 = 8 x 3 -> its part at 2 is 8
+K4, K5. det(LR + 1) = 5, det(LR - 1) = -1, discriminant tr^2 - 4 = 5 -> 5
+K6. fields Q(sqrt 5) and Q(sqrt -3): conductors 5 and 3, product 15
+K7. lines that LR keeps as sets: at 2, 4, 8, 16: [0, 0, 0, 0] | exactly one at n = [5] (n to 40)
+K8. Weil representation of level n, even and odd parts:  {2: (2, 0), 4: (3, 1), 8: (5, 3), 16: (9, 7), 3: (2, 1), 5: (3, 2), 7: (4, 3)} -> (3, 2) only at [5]
+K9. least common multiple of 2, 3 and 5: 30
+K10. bundles with sum of signs not zero, new at each level (this seat's sign_rule.py): {'level 4': 6, 'level 8': 18, 'level 16': 24} | the F that occur: {'level 4': ['2', "2'", "2''"], 'level 8': ['1', "1'", "1''", '2', "2'", "2''", '3'], 'level 16': ['1', "1'", "1''", '2', "2'", "2''", '3']}
+K11. counts 1, 6, 24, 48 -> no stop
+K12. the longitude is plus or minus a power of the meridian at: [2, 4]
+K13. the mirror a -> a, b -> b a B is conjugation by an element of SL(2, O/n) at n = [] of 2, 3, 4, 5, 7, 8, 16; modulo the square root of -3 the traces of ab and of its mirror image agree
