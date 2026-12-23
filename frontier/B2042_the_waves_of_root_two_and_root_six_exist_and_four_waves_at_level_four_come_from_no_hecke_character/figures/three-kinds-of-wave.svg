@@ -50,8 +50,8 @@
 <text x="458" y="50" font-size="13">sqrt6</text>
 <text x="76" y="430" font-size="12">For each field, the best residual of a single theta series under each deep element, numbered 1 to 9 as</text>
 <text x="76" y="446" font-size="12">b^4, b^6, b^8, b^12, b^16, b^32, b^12 a^12, b^16 a^12, b^32 a^12. A pass is at the truncation's level,</text>
-<text x="76" y="462" font-size="12">near 1e-8; a failure is above 0.4. The twelfth roots pass from b^12 on, sqrt6 from b^16, sqrt2 from</text>
-<text x="76" y="478" font-size="12">b^32.</text>
+<text x="76" y="462" font-size="12">near 1e-8. A failure under b^4, b^8 and b^16 is above 0.4; under b^32 three of sqrt6's 47 lie between.</text>
+<text x="76" y="478" font-size="12">The twelfth roots pass from b^12 on, sqrt6 from b^16, sqrt2 from b^32.</text>
 <text x="76" y="494" font-size="10" class="m">B2042;</text>
 <text x="76" y="507" font-size="10" class="m">frontier/B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/verification/plate.json</text>
 <text x="76" y="520" font-size="10" class="m">SHA-256 b0010bb85747cd5fc9610f56aca6d18684b058b2cf7a8ff6c7a97dfc5ed61949</text>
