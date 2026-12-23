@@ -2357,3 +2357,15 @@
 {"at": "2026-12-23T03:16:05Z", "branch": null, "card": "Q0257", "text": "Q0257 REPRODUCED (deciding: True)"}
 {"at": "2026-12-23T03:16:05Z", "branch": null, "card": "Q0257", "text": "Q0257 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-23T03:16:05Z", "branch": null, "card": "Q0254", "text": "Q0254 at banking: seals sighted: V1 at 2026-12-23T03:16:05Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0255", "text": "Q0255 PEERED (fault, re-derived in part)"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0256", "text": "Q0256 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0257", "text": "Q0257 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0255", "text": "Q0255 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0255.md on the queue's branch"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0256", "text": "Q0256 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0256.md on the queue's branch"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0257", "text": "Q0257 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0257.md on the queue's branch"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0255", "text": "Q0255 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0255", "text": "Q0255 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0256", "text": "Q0256 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0256", "text": "Q0256 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0257", "text": "Q0257 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T05:18:44Z", "branch": null, "card": "Q0257", "text": "Q0257 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
