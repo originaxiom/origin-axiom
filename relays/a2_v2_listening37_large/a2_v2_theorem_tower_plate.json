@@ -1,0 +1,63 @@
+{
+ "format": "plate-data/1",
+ "x": {
+  "label": "3-adic level m (modulus N = 3^m)"
+ },
+ "y": {
+  "label": "Orbit size |O| under the 6 Markoff moves"
+ },
+ "series": [
+  {
+   "name": "O16 integral finite orbit (k = 2 mod 3^m)",
+   "points": [
+    [1, 16],
+    [2, 16],
+    [3, 16],
+    [4, 16],
+    [5, 16]
+   ]
+  },
+  {
+   "name": "O16 3^r-linearized unit-orbit family (size 16 * 3^{2(m-r)})",
+   "points": [
+    [1, 16],
+    [2, 144],
+    [3, 144],
+    [4, 1296],
+    [5, 1296]
+   ]
+  },
+  {
+   "name": "Main Phi_c-isomorphic k=5,8 mod 9 family",
+   "points": [
+    [1, 16],
+    [2, 144],
+    [3, 1296],
+    [4, 11664]
+   ]
+  },
+  {
+   "name": "128-descendant k=2 mod 9 complement (Phi_c-obstructed)",
+   "points": [
+    [2, 128],
+    [3, 1152],
+    [4, 10368]
+   ]
+  },
+  {
+   "name": "Two-zeros tau_c-isomorphic k=1 mod 3 family",
+   "points": [
+    [1, 6],
+    [2, 48],
+    [3, 432],
+    [4, 3888]
+   ]
+  }
+ ],
+ "source": {
+  "seat": "agy-002",
+  "script": "relays/a2_v2_listening37_large/a2_v2_theorem_decisive.py",
+  "report": "relays/a2_v2_listening37_large/REPORT_A2_V2_THEOREM.md"
+ },
+ "note": "Observed Markoff orbit sizes across N = 3^m (m=1..5); m=1..4 from census81/a2_v2_out and m=5 O16 from a2_v2_theorem_decisive.py (0 of 19)."
+}

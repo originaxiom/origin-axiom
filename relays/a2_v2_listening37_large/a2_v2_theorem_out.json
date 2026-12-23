@@ -1,0 +1,114 @@
+{
+ "elapsed_ms": 1805,
+ "exhaustive": {
+  "27": {
+   "k0_phi_comm_err": 0,
+   "k0_total": 729,
+   "k1_2z_phi_comm_err": 0,
+   "k1_2z_phi_dk_err": 0,
+   "k1_2z_tau_comm_err": 0,
+   "k1_2z_tau_dk_err": 0,
+   "k1_2z_total": 4374,
+   "k1_non2z_phi_comm_err": 2916,
+   "k1_non2z_total": 2916,
+   "k2_dk_law_err": 0,
+   "k2_phi_comm_err": 0,
+   "k2_total": 11664
+  },
+  "81": {
+   "k0_phi_comm_err": 0,
+   "k0_total": 19683,
+   "k1_2z_phi_comm_err": 0,
+   "k1_2z_phi_dk_err": 0,
+   "k1_2z_tau_comm_err": 0,
+   "k1_2z_tau_dk_err": 0,
+   "k1_2z_total": 118098,
+   "k1_non2z_phi_comm_err": 78732,
+   "k1_non2z_total": 78732,
+   "k2_dk_law_err": 0,
+   "k2_phi_comm_err": 0,
+   "k2_total": 314928
+  },
+  "9": {
+   "k0_phi_comm_err": 0,
+   "k0_total": 27,
+   "k1_2z_phi_comm_err": 0,
+   "k1_2z_phi_dk_err": 0,
+   "k1_2z_tau_comm_err": 0,
+   "k1_2z_tau_dk_err": 0,
+   "k1_2z_total": 162,
+   "k1_non2z_phi_comm_err": 108,
+   "k1_non2z_total": 108,
+   "k2_dk_law_err": 0,
+   "k2_phi_comm_err": 0,
+   "k2_total": 432
+  }
+ },
+ "n243_sampled_phi1_tau1": {
+  "err_2z": 0,
+  "err_k2": 0,
+  "n_2z_tested": 40000,
+  "n_k2_tested": 13333
+ },
+ "o16_tower": {
+  "N243": {
+   "all_labelled_iso": true,
+   "leaves": [
+    29,
+    56,
+    110,
+    137,
+    191,
+    218
+   ],
+   "m": 5,
+   "n_iso_leaves": 6,
+   "o16_invariant_size": 16,
+   "orbit_size": 1296,
+   "r": 3
+  },
+  "N27": {
+   "all_labelled_iso": true,
+   "leaves": [
+    11,
+    20
+   ],
+   "m": 3,
+   "n_iso_leaves": 2,
+   "o16_invariant_size": 16,
+   "orbit_size": 144,
+   "r": 2
+  },
+  "N81": {
+   "all_labelled_iso": true,
+   "leaves": [
+    11,
+    20,
+    38,
+    47,
+    65,
+    74
+   ],
+   "m": 4,
+   "n_iso_leaves": 6,
+   "o16_invariant_size": 16,
+   "orbit_size": 1296,
+   "r": 2
+  }
+ },
+ "orbits": {
+  "N81_10368_phi1_self_11": [
+   true,
+   11
+  ],
+  "N81_11664_phi1_5_32_59": [
+   true,
+   true
+  ],
+  "N81_3888_tau1_1_55_28": [
+   true,
+   true
+  ]
+ },
+ "theorem": "3-adic Markoff covering & automorphism theorem (A2-V2)"
+}
