@@ -225,18 +225,14 @@
    }
   },
   "V2": {
-   "ok": false,
+   "ok": true,
    "verdict": "RETURN",
-   "reasons": [
-    "the seat's own run: the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"
-   ],
+   "reasons": [],
    "rerun": {
-    "status": "RETURNED_AT_INTAKE",
-    "reasons": [
-     "the failing control is invalid: it exited 1 with a traceback; a control fails by exiting 1 with no traceback"
-    ],
-    "commit": "bddc5914386da10d529c198a27433f71f24bc63a",
-    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/var/crash\", \"/var/tmp\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/local/.ghcup\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/dev/mqueue\", \"/dev/shm\", \"/opt\"]",
+    "status": "REPRODUCED",
+    "reasons": [],
+    "commit": "a00224e040efab66f4a1d9d0df6ccfa5e18a1716",
+    "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
     "versions": {
      "python": "3.14.4",
      "mpmath": "1.3.0",
@@ -260,8 +256,18 @@
     "fe732f5010f031b9ff6faca14b8af9ede1c793b9",
     "2026-12-02T23:15:35Z",
     "sandbox",
-    null
-   ]
+    "30c4af1ff4720c1dc808d876b784d98329845399"
+   ],
+   "corrected": {
+    "commit": "a00224e040efab66f4a1d9d0df6ccfa5e18a1716",
+    "script": {
+     "path": "relays/claims/banking/code/sm2_Q0126_cover_v2.py",
+     "sha256": "bfd2ff4d3b15b73a",
+     "run_as": "python3 relays/claims/banking/code/sm2_Q0126_cover_v2.py",
+     "control": "python3 relays/claims/banking/code/sm2_Q0126_cover_v2.py --control"
+    },
+    "reason": "Only the control changed (main's M21, item 5). In the sealed script the control left no surjection onto tilde_G_3, and the step above it then read the first one of an empty list and stopped with a traceback. The new script records a zero row there and goes on, so the control exits 1 with its RESULT line and no traceback. The checks, their order and every test are the sealed script's; its six decisive lines are identical to the sealed run's."
+   }
   }
  }
 }

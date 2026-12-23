@@ -5,7 +5,7 @@
  "commit": "a751f6978bfaeb0a7274a9d633026f92ae0eecb0",
  "card_path": "relays/claims/CLAIM_2026-11-29_p589c_refiled_after_m94.md",
  "title": "P-589 (c): at B1838's exact horoball norms, B1701's degenerate spectrum (law-map row 315) holds on the nine lines read and B1729's coarser-line negative (row 324) stands on its sample; with the accessory parameter on its uniformising branch",
- "status": "AT_BANKING",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": true,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-23T07:25:03Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "the banking verdicts: RETURN and RETURN"
   }
  ],
  "claim_sha256": "73215fd8f17050cfe25f90e47f6ce327559f8b9248a60451ba2608bcfbe90e05"
