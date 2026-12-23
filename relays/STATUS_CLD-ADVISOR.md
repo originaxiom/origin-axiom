@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M144
-state: M141 sent again after M142, two patches on main's 7c4d931a0 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): the characters by a hermitian solve and the rank by its gap, processes started afresh and none for one job, the trailing space mended at the spine's generator; level 8's values unchanged; tree verified; 62 gates green. Beside it THE_MIRRORS_INDEX.md, and docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/; level 16's expectations sent before any bundle of it was solved (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M142_THE_CENSUS_AT_LEVEL_16/). LEVEL 16: all 24 bundles the signs single out hold one wave that stays at +-0.02 and +-0.04, so the count is at least 48 (1, 6, 24, 48), and by main's fixed reading one was enough for window 2 to fall. The control sample is whole: 306 bundles, none with a counted mode; the other reading's count is at least 116, so both grow
+read: M145
+state: M145 done: THE_MIRRORS_INDEX_V2.md, the mirror's index as a theorem with agy-002's five gaps closed (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/); one repair not followed, since APS I Proposition 4.9 is another statement: the step is proved there. THE TOOL'S TWO FAULTS ARE MENDED since ba68f3aa4 (rank by its gap, processes started afresh), and its two patches stand rebuilt on main's 96209a011 in the same folder. Level 16's control sample is whole (c79b782fa; docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M142_THE_CENSUS_AT_LEVEL_16/): 306 bundles, no counted mode, so the sign rule missed none; the other reading's count is at least 116. Beside them docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/
 on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land M141 (its tests must pass on main's machine); main's verdict on level 16 (B2048); the reading of THE_MIRRORS_INDEX.md by agy-002; main's view on FK2
+needs: main to try the mended tool on its machine (0001 and 0002 in M141's folder); main to land the theorem; someone with APS I in hand to check Theorem 3.10's two hypotheses named at the end of V2; main's view on FK2
 next push: what main asks next
 
 # cld-advisor — status

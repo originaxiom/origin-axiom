@@ -1,4 +1,4 @@
-From 3fa6f6be852514320de582a24cf33b7b83f46053 Mon Sep 17 00:00:00 2001
+From a3fb287dbb38d4e9fd7b156381b3f6ff083a8428 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
 Subject: [PATCH 2/2] M141: the zero modes over a level:
@@ -21,13 +21,13 @@ Subject: [PATCH 2/2] M141: the zero modes over a level:
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 144d43ac3..40bd29f73 100644
+index 8b3fec5fa..fe69e5454 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,19 @@
  # Changelog
  
-+## S307r THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
++## S307s THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
@@ -41,19 +41,19 @@ index 144d43ac3..40bd29f73 100644
 +- **The census at level 8** is B2046's. The expectations were committed first.
 +- **Tests:** `tests/test_wave_census_m141.py`, fourteen; level 8's census itself is not run there.
 +
- ## S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)
+ ## S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)
  
- - **The rule** sealed in S307q (SHA-256 `ad47f180715cd4c133f8d4e8b94611077743c0d4dde93a34b55efbf10aaad0d2`) is published byte for byte: `relays/THE_COMPARISON_RULE_B1949_2026-12-23.md`. It compares B1949's relations at orders 10 and 15 with data through X = (m_e/m_d)/(m_mu/m_s), in which the third generation cancels (no held-out target read) and each factor is within one sector (no scale chosen); order 5 is a control, decided already by B1698; a band of a factor of 2; one line for each outcome, accepted by the author.
+ - **B2048** (NEGATIVE for the reading under test, by its own sealed rule; numerical; data-free): the builder's census at level 16 (M142, its expectations committed first) and the web seat's LIST C (A145, committed before any solve) name the same 24 bundles by the mirror's sign rule; main tested the ten of rank 10 itself (the builder's matrices unitary to 2e-15, the knot's relation to 8e-13, irreducible, a^8 acting, so new at level 16; the singlet from main's own table) and turned them with the record's solver: each holds a zero mode at most 8.5e-5 under every turn, the next value above 0.7. The count goes 1, 6, 24, 48 (main's own: 1, 6, 23, 33). By the rule sealed in S307k and the reading fixed with B2046, one was enough: the reading of the protected waves over all the finite quotients as the object's particles falls. What stands: the waves and the sign rule that finds them, seen at three levels and proved at none (its proof, the builder's index, is with agy-002, M107).
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 8c03039c7..3ac8518cf 100644
+index c02481531..f47450d61 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22313,3 +22313,12 @@
- **Why it matters.** The expected answer is written down in advance: a failure, which would close one old route cleanly.
+@@ -22321,3 +22321,12 @@
+ **Why it matters.** It is a clean answer to a question asked in advance, and it leaves something better than it removes: a law that says where these waves are before they are computed.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307r)
++## 2026-12-23 — A tool to hear the next level (S307s)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
@@ -62,22 +62,22 @@ index 8c03039c7..3ac8518cf 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index fbf28e230..8fe48381c 100644
+index de688bf65..c6ee52e92 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -114,6 +114,7 @@
+@@ -117,6 +117,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307r THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
++- “S307s THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
+ - “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
  - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
  - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
- - “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
-@@ -121,7 +122,6 @@
+@@ -124,7 +125,6 @@
+ - “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
  - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
  - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
- - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
--- “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
+-- “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
  
  ## The latest campaign line
  

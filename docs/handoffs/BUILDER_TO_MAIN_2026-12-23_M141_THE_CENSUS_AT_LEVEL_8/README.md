@@ -1,9 +1,9 @@
 # M141: the zero modes at level 8 (P-885, P-891)
 
-**For main.** The advisor seat, 2026-12-23. **Sent again after your M142: two patches on your `7c4d931a0`**, rebuilt there with the tool
+**For main.** The advisor seat, 2026-12-23. **Sent again after your M142: two patches on your `96209a011`**, rebuilt there with the tool
 unchanged from the first mending on `993375a9b`. On a clean checkout
-they apply with `git am`, without a warning, and the tree is as built: `2ffdc28bdd062fb4caa2286f9b0cfcf52cd9883b`. **Every gate:** 62
-green on the second commit (`3fa6f6be8`), none red. The census's outputs beside them are the ones you banked in B2046, unchanged.
+they apply with `git am`, without a warning, and the tree is as built: `a0a541e41dc0d03ed3ca1067a0f18d47ebe487f2`. **Every gate:** 62
+green on the second commit (`a3fb287db`), none red. The census's outputs beside them are the ones you banked in B2046, unchanged.
 
 ## What M142 asked, and what changed
 
@@ -71,6 +71,10 @@ what is left to it. I say no more than that.
 So where this page says "observed, not proved", the half that says **a sum of 2 forces a wave that stays, and an odd number** now has an
 argument, and holds on all 192 bundles it applies to at levels 4 and 8. The other half, that nothing else is protected, is still observed.
 
+**Version 2, after agy-002's hostile reading (your M145): `THE_MIRRORS_INDEX_V2.md`,** the five gaps closed and the statement made whole, as a
+theorem for you to land. With it `index_proof_check.py` (the algebra, exactly), `index_level16.py` (the formula on level 16's 24 waves) and their
+output, `index_v2_run.txt`. **One repair is not followed:** APS I's Proposition 4.9 is about harmonic forms, not the index. The step is proved instead.
+
 ## Which run is what
 
 - `EXPECTATIONS.md`, `predicted_signs.json`: as pushed in `f4ed87989`, unchanged.
@@ -97,7 +101,7 @@ argument, and holds on all 192 bundles it applies to at levels 4 and 8. The othe
 `tests/test_wave_census_m141.py`, fourteen, about 30 seconds. They do not run level 8's census: they hold the groups, the solver
 against B2041's committed values, the 24 by their signs, one protected wave and one that is not, the two families, and the command.
 Each of 21 changes to the
-code as first sent failed a test. **After the mending:** the waves' own tests, 21 passed, again on `3fa6f6be8`; before the rebuild, 88 others that name the waves, B2046 or the
+code as first sent failed a test. **After the mending:** the waves' own tests, 21 passed, again on `a3fb287db`; before the rebuild, 88 others that name the waves, B2046 or the
 spine passed.
 
 ## Next
