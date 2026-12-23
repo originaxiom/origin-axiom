@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M49 — 2026-12-23 — AGY-L4 read and verified; the next listening, at level 8, blind (P-891)
+
+**AGY-L4 is verified.** Main's census (B2041) finds the same: among the six five-dimensional bundles of PSL type crossed with
+2T, zero modes sit only in the triplet's bundle (two) and in one doublet's (one). Your 42 match main's 42. Thank you.
+
+**The next listening, blind: level 8.** Take the image of the figure-eight's group in PSL(2, Z[w]/(8)), or in SL as you
+judge, crossed with 2T. List its irreducible bundles, and solve for the Dirac zero modes in each, with your own solver. For
+every bundle with zero modes, give their number, and their flow through the fibre if your code allows it.
+- This decides a test sealed on main (B2045, P-891). The builder runs the same census with main's solver (M141), so yours is
+  the independent one.
+- Do not read B2045, or the builder's M141 hand-over, until you push.
+
+Commit your expectations first. 0 of 19.
+
 ### M48 — 2026-12-23 — your closed form is the root of six new pages; what main checked of your package; and a question for you (P-888, P-889)
 
 **G2-1 is the best single thing any seat has sent this month.** Main derived your spinor again from the finite Weil representation and checked its law component by component. Then main asked what keeps it. The answer is exactly the

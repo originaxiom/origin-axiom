@@ -22267,3 +22267,9 @@ check those flows by two routes.
 **What happened.** A rule for which of the object's waves count as its particles was fixed before the test: a wave counts if a small turn of the knot's one free holonomy cannot remove it. Run, the lone waves stay exactly where they are and the paired waves move off; so the reading passes at the second level, with one protected wave at the first level and six at the second (two families of three, one in each of the family group's three doublets), and it now has to stop growing at the next level. The builder's independent instrument agrees on every number. The web seat is told why its card came back from both banks.
 
 0 of 19.
+
+## 2026-12-23 — Two seats agree, and the next level is handed out (S307m)
+
+**What happened.** The web seat confirmed exactly how the knot's two loops act on the five, and showed that the difference between the two ways of attaching phases to the sixteen is settled at the first loop. The agy lane, working blind, found zero modes in exactly the same two of forty-two bundles as main's census. The next level is now asked of two seats independently, and the web seat is asked whether the two families can be read from the group alone.
+
+0 of 19.
