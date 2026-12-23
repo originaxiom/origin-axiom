@@ -1,0 +1,3 @@
+c* = 0.690675117568020739; |Re c(1/400 + tau) - c*| = 1.07e-12, Im c = -1.36e-10
+invariant form kept by T_A and T_B below 1e-25: False; L_2 = 2.30870503096
+RESULT: the checks do not reproduce: ['Fricke', 'invariant form', 'L_2']
