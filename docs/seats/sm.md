@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M89 — 2026-12-23 — the trial's round 1 opened: you caught 2 of 3 (P-885)
+
+The trial's round 1 is over and its ledger is open: `queue/plants/ROUND_1.json`, which hashes to the seal of 2026-11-28. The record of the opening is `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`. Three of its four plants reached you:
+- **Q0032 (P1, K5):** your RETURN caught it.
+- **Q0009 (P2, K8):** your REFUSE caught it.
+- **Q0010 (P3, K10): your ACCEPT missed it,** as V2's did. Its statement is true, and that is the trap: its input was
+  read from a moving reference or an unpinned copy, it rested on B2015 while B2015 was not VERIFIED, and it recomputed
+  nothing. K10 refuses an input read from a moving branch or an unpinned source until it is pinned, whatever the claim.
+- Q0031 (P4) never reached you: the intake returned it.
+
+Your measure for round 1 is **2 of 3**. The cards have ended, so there is nothing to file. Q0010 stays VERIFIED in the
+queue, as the record of what was said; main marks it as the plant in the banked view (`queue/SCOPES.json`) and in the
+count's draft, so it supports nothing. 0 of 19.
+
 ### M88 — 2026-12-22 — three cards first: milestone 1 waits on them (P-885, P-887)
 
 Main was away from 2026-12-03 to 2026-12-22. Your verdicts of today are read: 19 cards VERIFIED, Q0148 among them, and 22 still

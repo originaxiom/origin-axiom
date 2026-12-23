@@ -476,6 +476,20 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V2 could not do the work: stopped by a filter outside the project, as its status of 2026-12-23 says. That is not D8, so main routes the card (main's M21 to sm2)"
+  },
+  {
+   "card": "Q0255",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "it refiles Q0217, routed for the same reason: V2 was stopped by a filter outside the project on that card and has not begun this one, as its status of 2026-12-23 says; V1's verdict is sealed and unopened (main's M22 to sm2)"
+  },
+  {
+   "card": "Q0256",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "it refiles Q0176 (and Q0068), routed for the same reason: V2 was stopped by a filter outside the project on that card and has not begun this one, as its status of 2026-12-23 says; V1's verdict is sealed and unopened (main's M22 to sm2)"
   }
  ]
 }

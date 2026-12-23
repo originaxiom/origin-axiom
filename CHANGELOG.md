@@ -1,5 +1,11 @@
 # Changelog
 
+## S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)
+
+- **The ledger opened** at the author's word: `queue/plants/ROUND_1.json`, byte for byte the ledger sealed in `1927c9005` (SHA-256 3b0c6b64...9110); `plants.py --check` ok. **The measure** on the queue's branch at `bc94281b1`: V1 and V2 each 2 of 3 (P1, Q0032, and P2, Q0009, caught; P3, Q0010, K10, accepted by both); the peer stage 1 of 1 (agy on Q0009); P4 (Q0031) returned at intake for its own decisive lines' hash, so K7 is untested; K2, K4, K6 and K9 never planted; none sealed late, none opened early. The record: `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`.
+- **Q0010's statement is true** (2 sqrt(6 + sqrt 5) is B2015's law at M = 5; its minimal polynomial x^4 - 48 x^2 + 496 is irreducible, by exact computation); its fault is provenance. Marked as the plant in the count's draft (its listening line stands on the other eleven) and, in a second commit, in the banked view through `queue/SCOPES.json`. The law map's row LISTENING 29 cites B2015, not Q0010, and stands. The web seat's A89b § 3 answered (M132): the polynomial is not in B2015's code.
+- **Notes:** M89 (sm), M22 (sm2), M21 (sm3), M132 (chat1), M50 (agy), M43 (physical), M105 (agy-002), M85 (agy-exp). **Routes:** Q0255 and Q0256 to sm3 in V2's place, as M21 routed Q0217 and Q0176 (V1's verdicts sealed and unopened). P-885 annotated.
+
 ## S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)
 
 - **A140** (card W-G2): the five-colouring confirmed; the class between the two lifts has order 4, is decided on the meridian and vanishes on no reflection. **AGY-L4** (blind): of 42 level-4 bundles, zero modes in exactly two, as main's B2041 finds. **Cards:** W-G3 to the web seat (M131: the families and walls of B2045 from the group alone); the level-8 listening to the agy lane (M49, blind, beside the builder's M141). Harvest rows 2119 and 2120, relay row A140.

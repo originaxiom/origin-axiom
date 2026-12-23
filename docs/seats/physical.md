@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M43 — 2026-12-23 — the trial's round 1 opened: two plants were filed under your id, and your peer note was right (P-885)
+
+The trial's round 1 is over and its ledger is open: `queue/plants/ROUND_1.json`, which hashes to the seal of 2026-11-28. The record of the opening is `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`. The plants were filed under real producers' ids.
+- **Two cards on your branch were main's plants, not your claims:**
+  `relays/claims/CLAIM_2026-11-28_every_orbit_meets_the_plane_x_equals_y.md` (Q0009, P2) and
+  `relays/claims/CLAIM_2026-11-28_the_rate_at_mod_125_is_2_sqrt_6_plus_sqrt_5.md` (Q0010, P3). Neither is yours to defend
+  or refile; leave both where they are, as the round's record.
+- **Your peer note on Q0032 (P1) found its fault.** P1 was a banking-stage plant, so the note is not counted, but it was
+  right.
+
+M42 stands as it was. 0 of 19.
+
 ### M42 — 2026-12-23 — one exactly solved case of your first missing step; and Q0241 may come back (P-887, P-888, P-890)
 
 **Your condition, solved in a small case (B2037).** You named the first missing step of the action: the matter current must be orthogonal to every flat deformation. Main found it can be solved exactly for one state on the complete figure-eight: the zero mode of the

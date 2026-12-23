@@ -22273,3 +22273,11 @@ check those flows by two routes.
 **What happened.** The web seat confirmed exactly how the knot's two loops act on the five, and showed that the difference between the two ways of attaching phases to the sixteen is settled at the first loop. The agy lane, working blind, found zero modes in exactly the same two of forty-two bundles as main's census. The next level is now asked of two seats independently, and the web seat is asked whether the two families can be read from the group alone.
 
 0 of 19.
+
+## 2026-12-23 — The first trial of the checks is opened (S307n)
+
+**What happened.** On 28 November four claims with known faults were slipped into the queue of claims to be checked, and their list was sealed by a hash, so that it could not be changed afterwards. All four have now ended, and the list is open. The two banks each caught two of the three that reached them. Both passed the same one: a true statement that read its input from a place that can move, and recomputed nothing. It is now marked as what it is, and counts for nothing. The fourth never reached a checker: the intake stopped it.
+
+**Why it matters.** It is the record's first measure of how well its checks catch a fault no one told them about, and the miss shows where to look: a true statement is the easiest fault to pass.
+
+0 of 19.

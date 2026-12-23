@@ -110,7 +110,8 @@ Z_6 (B862), under premises of its own. Both start from the root; neither has bee
   (Q0033). None moves a row of the nineteen. They move the choices: one entry fewer tracked apart (Q0076), two bits
   identified as one (Q0088), and a floor of at least five independent bits on one ledger (Q0090).
 - **Banked and not yet in this draft:** seventeen banked on 2026-12-01, and Q0001, Q0010 and Q0034, banked 2026-11-28
-  to 2026-11-30, which this draft missed until now.
+  to 2026-11-30, which this draft missed until now. [CHANGED 2026-12-23: Q0010 was a plant of the trial's round 1, and
+  counts for nothing; see the listening line below.]
   - The dimension gate (Q0159): an obstruction over the warped class, added to the choices above. The 3D to 4D gate
     is not crossed by the object; it is priced.
   - FL-08's price covers the lines only (Q0034). The cusp's end condition is placed above, inside S01 (main's reading).
@@ -121,7 +122,10 @@ Z_6 (B862), under premises of its own. Both start from the root; neither has bee
     level-30 alignment (Q0085), the Dirac-systole commutation law (Q0091), the discriminant -15 Weil-theta duality
     (Q0112), and the all-odd-N chiral index (Q0117).
   - The listening line (P-882), with no row or joint: Q0001, Q0010, Q0053, Q0055, Q0086, Q0108, Q0113, Q0114, Q0150,
-    Q0151, Q0152 and Q0156.
+    Q0151, Q0152 and Q0156. [CHANGED 2026-12-23, the trial's round 1 opened: **Q0010 was the trial's plant P3 (K10)**,
+    accepted by both banks. Its statement is true (the rate at mod 125 is B2015's law at M = 5), but its input was read
+    unpinned and it recomputes nothing, so it adds no evidence and is not counted here; the line stands on the other
+    eleven. `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`.]
   - Banked after this update: Q0074 (agy-002's spectral chord action) and Q0166 (B2016's null control on the coset
     spaces: the halving holds on 4 of 45 and 8 of 100, so it is a property of the whole's own orbit; the listening line).
     With Q0166 banked, Q0007 (B2017's census of the halving) is free to move.

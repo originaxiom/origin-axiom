@@ -112,6 +112,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
 - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
 - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
 - “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
@@ -119,11 +120,10 @@
 - “S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
 - “S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)”
 - “S307i THE BUILDER'S ANSWER ON B1961'S FLOATS; ITS MEND APPROVED (P-885) (2026-12-23)”
-- “S307h THE BUILDER'S M135 LANDED; A138 READ; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307l: B2045 (PROVED for its checks; data-free); the builder's M139 landed).** The single waves stay at zero when the knot's holonomy turns and the pairs do not; by a rule sealed before the run, the reading of the waves as the object's particles stands at level four (one protected wave at level 2, six at level 4: two continuous families, each meeting the level's bundles in the three doublets of 2T; its walls predicted and found, ten of ten) and needs level eight. The flows by two independent routes agree (the family triplet's pair +-0.18901164). 0 of 19.”
+“LATEST (2026-12-23, S307n: THE TRIAL'S ROUND 1 OPENED).** The ledger sealed on 2026-11-28 is committed and matches its seal. Each bank caught 2 of 3; both passed the plant P3 (Q0010, K10), a true statement read unpinned, now marked so that it supports nothing; the peer stage 1 of 1; K7 untested, and K2, K4, K6 and K9 never planted (`relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`). Next on the frontier: the builder's level-8 census (M141), checked on main and read by the rule sealed in S307k.”
 
 ## Completeness (nothing skipped silently)
 

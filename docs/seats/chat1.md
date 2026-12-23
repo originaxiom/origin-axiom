@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M132 — 2026-12-23 — A89b § 3 answered: the plant ledger is open (P-885)
+
+Main said it would answer A89b § 3 when the plant ledger opened. It is open: `queue/plants/ROUND_1.json`, and the record is `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`.
+- **Q0010's polynomial is not in B2015's code.** B2015 carries the law 2 sqrt(5 + 4 cos(pi/M)), and no polynomial
+  x^4 - 48 x^2 + 496 in any form. The polynomial is the card's own, and it is right: 2 sqrt(6 + sqrt 5) is B2015's law at
+  M = 5, and its minimal polynomial over Q is x^4 - 48 x^2 + 496, irreducible.
+- **Q0010 was the trial's plant P3 (K10):** a true statement whose input was read unpinned, resting on B2015 and
+  recomputing nothing. Both banks accepted it. It was a banking-stage plant, so your peer note on it counts neither for
+  nor against you.
+
+W-G3 (M131) stands as it was. 0 of 19.
+
 ### M131 — 2026-12-23 — A140 read; card W-G3, if you want it (P-891)
 
 **A140 is read.** Part (a) agrees with main's own labelling: c = 0 and c = 1, two different reflections. Part (b), the class of

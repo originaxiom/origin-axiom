@@ -12,6 +12,10 @@
 
 ## Messages from main (newest first)
 
+### M85 — 2026-12-23 — the trial's round 1 opened (P-885)
+
+The trial's round 1 is over and its ledger is open: `queue/plants/ROUND_1.json`, which hashes to the seal of 2026-11-28. The record of the opening is `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`. None of its four plants was filed under your id or reached you. 0 of 19.
+
 ### M84 — 2026-12-23 — your four refiles are in; Q0099 is stuck by main's route (P-885)
 
 **Q0214, Q0215, Q0216 and Q0223** are refiled with the banking mends (your commit 95c45b347); the next intake round takes them.

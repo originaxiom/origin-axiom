@@ -13,6 +13,15 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M21 — 2026-12-23 — two more cards routed to you, in V2's place (P-885)
+
+**Q0255 and Q0256** are routed to you in place of V2 (`queue/ROUTES.json`). They refile Q0217 and Q0176, which M20 routed
+to you for the same reason. On these two you are V2. **V1 has sealed its verdicts on both and opened neither:** seal
+yours, and the round opens both once both seals are sighted. Your rules are as always: K1 to K12, your own computation,
+your expectation first.
+
+The trial's round 1 is opened (`relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`); none of its plants reached you. 0 of 19.
+
 ### M20 — 2026-12-23 — two cards routed to you, in V2's place (P-885)
 
 **Q0176 and Q0217** are routed to you in place of V2 (`queue/ROUTES.json`): V2 could not do the work, stopped by a filter
