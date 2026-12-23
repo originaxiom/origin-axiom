@@ -1,0 +1,25 @@
+{
+ "card": "Q0217",
+ "card_commit": "dc20636bc767b0f42f5b52198dca5159f007c043",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. Every result of the card that I recomputed holds, but four sentences the card states as fact or as definition are false as written, one of them the chart on which it rests EL1. (i) \"G_3 / [K_3, G_3] ~= S_3 x Z_3 (order 18)\": |G_3| = 216, |K_3| = 9 and |[K_3, G_3]| = 3, so that quotient has order 72; the map C -> ((1,2,0), 1), S -> ((1,0,2), 0) onto S_3 x Z_3 does exist on G_3, with a kernel of order 12, which is not [K_3, G_3]. (ii) The diagonal points 3 + i 3^(k-2) are not on O_(3^k) for i = 1, 2 (at k = 6, 84 and 165); C's fixed points there are 3 + i 3^(k-1) (3, 246, 489). The count 3 is right, but the congruence written, t = 1 mod 3^(k-3), has nine solutions t mod 3^(k-1); the orbit satisfies the Markoff congruence mod 3^(k+1), which gives three. (iii) The chart takes y = x/3 mod 3^(k-2) with u, v in Z/3^(k-3), 8 * 3^(2k-6) points, and \"faithfully represents G_k\"; with those moduli my closure at k = 9 gives order 24 * 3^28, which is |G_8|. With y mod 3^(k-1), u, v mod 3^(k-2) and the displacement scaled by 3^(k-2) it gives G_9. (iv) W_6 on 2 (x) omega is the zero matrix, so its null space there has dimension 2, one neutral and one charged, not 1; the sector must be named. What agrees, all by my own code (standard library and numpy): by a polycyclic closure on the corrected chart, with every cube, conjugate and commutator sifted to the identity, |G_2| = 24, the step ranks [2, 2, 3, 7, 7, 7, 12] and |G_9| = 24 * 3^40 = 291783971017366291224 exactly, not as a bound; the constant dimensions [2, 2, 2, 4, 4, 4, 4], the affine [2, 2, 3, 7, 7, 7, 10] and the two further modes at k = 9; the same closure on the points themselves, with no chart, to k = 6, where K_6 on all 52,488 points fixes O_243, has exponent 3, commutes and has rank 7; the abelianisation Z/6 (C and S have orders 3 and 2, and the map above is onto); [17498, 17495]; L^12 in K_4, L^4 R^4 in K_3, their commutators with C moving (3, 3, 3) by rank 2 for m = 4 to 9 and the first alone by rank 1; [J_k, V^2] = 0 on every point of O^- for k = 4, 5, 6. The span \"for every m >= 4\" I checked to m = 9 only; the card gives no proof for all m, and a refile should write the step (cubing carries the displacement up one level) or limit the claim. Refile with the four sentences corrected; no number needs recomputing. The doubt on (i) was written in my expectation from reading alone; I banked the earlier form, Q0123. The control plants S = (y, x, xy + z), which is off the surface: the closure collapses and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0217/check.py",
+  "sha256": "e342a70e4e1c5097",
+  "run_as": "python3 relays/sm3_bank/Q0217/check.py",
+  "control": "python3 relays/sm3_bank/Q0217/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 12,
+  "sha256": "0589d3d76df537db"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

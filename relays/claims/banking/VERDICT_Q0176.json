@@ -1,0 +1,26 @@
+{
+ "card": "Q0176",
+ "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, for one sentence of the definitions; every result of the card holds. The card defines the mod-81 base polynomial through M_+^(81) of size 81 x 81 and M_-^(81) of size 27 x 27, from \"54 tau-fixed + 27 swapped C-orbit pairs\". By my walk of the orbit, and by a separate count of the triples from the congruence with no walk, the mirror (x, y, z) -> (y, x, z) fixes 18 of the 108 C-orbits of O_81^- and swaps 45 pairs, so the blocks are 63 x 63 and 45 x 45; matrices of the sizes written do not exist. (54 fixed is the count at N = 243, where 54 + 459, 513 and 459 are right.) This is the object main asked to have written when it returned Q0068, so it must be right; the degree 108 and the product P_81 do not depend on the split, and no result changes. Refile with 18, 45, 63 and 45; nothing need be recomputed. What agrees, all by my own code (standard library, numpy, python-flint). A: over all 53 odd primes to 251 and all 437 pairs (p, d), a zero kernel modulo a prime proves a zero kernel in characteristic 0; the only sectors left are (5, d = 2), (23, d = 1) and (31, d = 5), so d = 2 occurs only at p = 5 and the pure ray covers only at p = 5 and 31; the exact nullities over Q on the rays beyond the lines at p = 5, 7, 23, 31 are [4, 0, 0, 8]. B: all <L, R>-orbits at the nine levels, none skipped; an orbit is refused by a power-sum contradiction or by non-division modulo a prime, each a proof over Z, and accepted on exact polynomials over Z: [0, 0, 0, 149] at 49, [6, 12, 0, 471] at 81 with (a) on the leaves 0 and 54 and (a') on 9, 27, 36 and 63; also [2, 1, 0, 115] at 27, and every orbit in (c) at 5, 7, 9, 11, 13 and 25, which the card does not list. C: P_81 divides P_243 exactly, the quotient has degree 864 and 12 irreducible factors, and Sturm chains over Z count, with multiplicity, 2 roots in [321725642458145 / 10^13, 36] and 0 in [321725642458146 / 10^13, 36], all 864 lying in [0, 36]. Disclosed: I knew part C's value in advance, having computed the mod-243 ceiling 5.67208641029 (its square root) for Q0123. The control plants L = (x, z, xz + y) and C = LR: the nullities become 0 and the 2-colouring fails, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0176/check.py",
+  "sha256": "f200623b7c2d8480",
+  "run_as": "python3 relays/sm3_bank/Q0176/check.py",
+  "control": "python3 relays/sm3_bank/Q0176/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "python-flint"
+  ]
+ },
+ "decisive": {
+  "lines": 18,
+  "sha256": "a8c3edae223ccc04"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
