@@ -22240,3 +22240,9 @@ the old printout that said "False" was found to be a rounding accident; checked 
 changes.
 
 0 of 19.
+
+## 2026-12-23 — The sixteen have no home in the group the reading needs (S307j)
+
+**What happened.** The web seat proved that no way of matching the sixteen states puts the knot's own action inside the group that the reading of them as one generation needs; main recomputed it and agrees. Main also tried the knot's loop alone, the most the proof leaves open: what commutes with it has no SU(3). The blind seat found its own error in the flow, and the flow stands by a third route. Its hostile reading of last night's claim about four waves found real faults, now flagged on that page while main checks them. Main holds its own answer about those four waves, sealed SHA-256 `370dca01af5a7f67fd7df3bf6f4ca2cf884f62577d977be294430ea21b1a9179`, until the blind seat has looked.
+
+0 of 19.

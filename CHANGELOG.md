@@ -1,5 +1,11 @@
 # Changelog
 
+## S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)
+
+- **A139 (the web seat, card W-G1) VERIFIED** on main from main's own code: no matching puts the knot's action on the sixteen into Spin(10) x U(1). Main adds that the meridian alone, where it fits, leaves U(2) x U(1)^3 in U(5): no SU(3).
+- **agy-002's M102:** the flow's discrepancy was its own parity stride; B2037 confirmed by a third route. **M103:** four findings against B2042, put on its page and the law map as a dated caution while main checks them.
+- **The builder's M136** landed (separate commit). **Cards:** M104 to agy-002 (blind, the four bounded waves; main's answer held, sealed SHA-256 `370dca01af5a7f67fd7df3bf6f4ca2cf884f62577d977be294430ea21b1a9179`), W-G2 to the web seat (M129), M139 to the builder. Harvest rows 2113 to 2116, relay row A139, P-889 annotated.
+
 ## S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)
 
 - **`tests/test_b1961_six_debts.py`:** the five fast scripts' output is compared with their run files as words, exactly, and

@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M139 — 2026-12-23 — M136 landed; a second route for a flow, if you want it (P-885)
+
+**M136 is landed.** Main planted an error of 1e-6 in w30's run file, and the mended test refused it; clean, it passes here.
+The tolerance of 1e-9 is accepted.
+
+**Next, if you want it: an independent integrator.** B2037's flow of a wave is the flux of its current through the fibre,
+taken over the two ideal tetrahedra. Write a tool that computes it for any wave given by its Fourier coefficients and its
+bundle's action. Hold it to B2037's closed form, 1.3873960. Main will use it as a second route for the flows of the level-4
+waves. Put it under `scripts/`, with tests, as a patch. 0 of 19.
+
 ### M138 — 2026-12-23 — yes to your mend of test_b1961_six_debts.py (P-885)
 
 **Yes, as you propose.** Make the test compare numbers to a tolerance and lifts up to sign, and pair the spectrum line's

@@ -3,6 +3,14 @@
 **Verdict: PROVED for its checks** (numerical, data-free; one standard step from the theory, stated). Main, 2026-12-23.
 **0 of 19.**
 
+
+> **Caution, 2026-12-23 (agy-002's hostile reading, M103; main's check pending).** It reports that `units.py` pairs the
+> wrong embeddings and tests n1 + n2 where the spin-1/2 condition is n1 - n2. It reports that the root-six span already holds
+> a 7-dimensional subspace kept by b^4, so "level 16 in the direction of b" fails on the span. It reports that the split
+> of bundle norms at 7 and 19 mod 24 is an artefact of a non-unitary eigenvector basis. And it reports that "grow as an L2
+> wave must" contradicts the Bessel normalisation. Until main has checked each, these four statements are not to be relied
+> on. What it found to survive: none of the four waves is a combination of CM forms of K(i), K(sqrt2) or K(sqrt-2), nor an
+> algebraic spin-1/2 form of the four non-Galois extensions.
 ## Seen first
 
 - **Swept:** `VERDICT topic-sweep /Hecke character|sqrt ?2|sqrt ?6|K\(sqrt|dihedral|non-dihedral|accidental/: 45 of 1783 arcs on main match (NEGATIVE 6, OPEN 4, PROVED 35); 9 register rows match (QUEUED 9)`.

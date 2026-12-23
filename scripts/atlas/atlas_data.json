@@ -19457,6 +19457,7 @@
   "B2042": {
    "slug": "the waves of root two and root six exist and four waves at level four come from no hecke character",
    "motifs": [
+    "monoid",
     "figure_eight",
     "eisenstein",
     "z3_generation",
@@ -19467,8 +19468,8 @@
     "L2"
    ],
    "obstacle": "units_scale",
-   "obstacle_conf": 9,
-   "status": "banked",
+   "obstacle_conf": 10,
+   "status": "dead",
    "domain": "arithmetic"
   },
   "B2043": {
