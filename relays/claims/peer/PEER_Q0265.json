@@ -1,0 +1,24 @@
+{
+ "card": "Q0265",
+ "card_commit": "d9c4ff37158a9eb72aeff8aa25072b9d5e1133d6",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0265/q0265_check.py",
+  "sha256": "dd71fe2e331e06a0",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0265/q0265_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0265/q0265_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "facd67dffe1277e7"
+ },
+ "note": "Extended: the card holds where checked, in own code; nothing of the producer's read or run. What the refile changes is right: A01, A03 and P-374 are gone from touches, effect and premises, and P-630, P-845 and P-882 each have a clause. NEW IN THIS SEAT'S CODE, exact over the integers. P5: the characteristic polynomials of the four mirror blocks (63, 45, 513, 459) give P_81 and P_243; P_81 divides P_243; P_new has degree 864, 12 distinct irreducible factors and 52 with multiplicity, as printed (this seat finds degrees and multiplicities 9^2, 9^2, 9^6, 9^6, 9^12, 18^2, 18^2, 27^4 five times). All its roots are real, isolated in certified balls: two in [321725642458145e-13, 36], none in [321725642458146e-13, 36]. So the ceiling no longer rests on a double-precision spectrum here. P6: for the 3 orbits at 27 and the 18 at 81 in the categories a and a', h = x(x^2 - 9) S_1 or h = S_1 holds over the integers; on Q0256 this seat had it only modulo two primes. RUN AGAIN from Q0256: the principal series for the 53 odd primes to 251 (order 2 golden only at 5; pure rays only at 5 and 31), by singular values with a wide gap; nullities 4, 0, 0, 8; the census at all nine moduli with the printed categories and levels. REMARKS. 'Unique' and 'pure rays' hold for p to 251, as the scope says. P1 and P2 are numerical here (least kept singular value 3.8e-5, largest dropped 6e-15); a referee found both exactly. The title's 'census through mod 81' is nine moduli. The levels [0, 54] and [9, 27, 36, 63] are of x^2 + y^2 + z^2 - xyz, which the card does not say. HISTORY: the first run was stopped by hand in P6, which tried every orbit; it now takes the 21 that the census finds. P5's numbers and root count and P6's division had been found by the referee of this seat's Q0256 note, so both lines confirm and do not predict. Not checked: whether the three clauses state what the rows need; the producer's code, control, referee and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}
