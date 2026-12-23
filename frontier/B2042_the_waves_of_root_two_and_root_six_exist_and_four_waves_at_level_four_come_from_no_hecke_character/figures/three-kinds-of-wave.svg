@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 538" width="100%" role="img" aria-label="The waves of the three fields under deep elements of the figure-eight's group">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="538" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">The waves of the three fields under deep elements of the figure-eight's group</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">1e-8</text>
+<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">1e-6</text>
+<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">0.0001</text>
+<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">0.01</text>
+<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">1</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">100</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">0</text>
+<line x1="200.00" x2="200.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="200.00" y="388" font-size="12" text-anchor="middle" class="m">2</text>
+<line x1="324.00" x2="324.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="324.00" y="388" font-size="12" text-anchor="middle" class="m">4</text>
+<line x1="448.00" x2="448.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="448.00" y="388" font-size="12" text-anchor="middle" class="m">6</text>
+<line x1="572.00" x2="572.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="572.00" y="388" font-size="12" text-anchor="middle" class="m">8</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">10</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">deep element (1 = b^4, 2 = b^6, 3 = b^8, 4 = b^12, 5 = b^16, 6 = b^32, 7 to 9 loxodromic)</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">best residual of a single series</text>
+<circle cx="200.00" cy="122.39" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="365.59" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="510.00" cy="360.99" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="138.00" cy="135.94" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="262.00" cy="128.25" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="123.54" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="365.59" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="634.00" cy="360.24" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="138.00" cy="134.22" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="262.00" cy="127.10" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="364.54" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="358.20" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="366.74" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">twelfth roots (the validation)</text>
+<rect x="358" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="376" y="50" font-size="13">sqrt2</text>
+<rect x="440" y="40" width="12" height="12" rx="2" fill="var(--s2)"/>
+<text x="458" y="50" font-size="13">sqrt6</text>
+<text x="76" y="430" font-size="12">For each field, the best residual of a single theta series under each deep element, numbered 1 to 9 as</text>
+<text x="76" y="446" font-size="12">b^4, b^6, b^8, b^12, b^16, b^32, b^12 a^12, b^16 a^12, b^32 a^12. A pass is at the truncation's level,</text>
+<text x="76" y="462" font-size="12">near 1e-8; a failure is above 0.4. The twelfth roots pass from b^12 on, sqrt6 from b^16, sqrt2 from</text>
+<text x="76" y="478" font-size="12">b^32.</text>
+<text x="76" y="494" font-size="10" class="m">B2042;</text>
+<text x="76" y="507" font-size="10" class="m">frontier/B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/verification/plate.json</text>
+<text x="76" y="520" font-size="10" class="m">SHA-256 b0010bb85747cd5fc9610f56aca6d18684b058b2cf7a8ff6c7a97dfc5ed61949</text>
+<text x="76" y="533" font-size="10" class="m">commit 3f750a9f855a. Nothing compared with data.</text>
+</svg>

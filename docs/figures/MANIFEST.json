@@ -276,6 +276,21 @@
    "title": "Zero modes at the next level of the prime 2"
   },
   {
+   "data": "frontier/B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/figures/three-kinds-of-wave.data.json",
+   "heard": [],
+   "line": "the wave",
+   "owner": "B2042",
+   "plate": "three-kinds-of-wave",
+   "source": {
+    "commit": "3f750a9f855a77b6b12d6c9b6198f2512f63765c",
+    "file": "frontier/B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/verification/plate.json",
+    "sha256": "b0010bb85747cd5fc9610f56aca6d18684b058b2cf7a8ff6c7a97dfc5ed61949"
+   },
+   "spec": "frontier/B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/verification/kinds.plate.json",
+   "svg": "frontier/B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/figures/three-kinds-of-wave.svg",
+   "title": "The waves of the three fields under deep elements of the figure-eight's group"
+  },
+  {
    "data": "frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/figures/wave-energy-by-turn.data.json",
    "heard": [],
    "line": "the wave",

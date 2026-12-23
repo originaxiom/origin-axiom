@@ -1,0 +1,90 @@
+{
+ "caption": "For each field, the best residual of a single theta series under each deep element, numbered 1 to 9 as b^4, b^6, b^8, b^12, b^16, b^32, b^12 a^12, b^16 a^12, b^32 a^12. A pass is at the truncation's level, near 1e-8; a failure is above 0.4. The twelfth roots pass from b^12 on, sqrt6 from b^16, sqrt2 from b^32.",
+ "kind": "scatter",
+ "owner": "B2042",
+ "plate": "three-kinds-of-wave",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "twelfth roots (the validation)",
+   "points": [
+    [
+     2.0,
+     1.2
+    ],
+    [
+     4.0,
+     1.2e-08
+    ],
+    [
+     7.0,
+     1.7e-08
+    ]
+   ]
+  },
+  {
+   "name": "sqrt2",
+   "points": [
+    [
+     1.0,
+     0.43
+    ],
+    [
+     3.0,
+     0.77
+    ],
+    [
+     5.0,
+     1.1
+    ],
+    [
+     6.0,
+     1.2e-08
+    ],
+    [
+     9.0,
+     1.8e-08
+    ]
+   ]
+  },
+  {
+   "name": "sqrt6",
+   "points": [
+    [
+     1.0,
+     0.49
+    ],
+    [
+     3.0,
+     0.84
+    ],
+    [
+     5.0,
+     1.3e-08
+    ],
+    [
+     6.0,
+     2.1e-08
+    ],
+    [
+     8.0,
+     1.1e-08
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "3f750a9f855a77b6b12d6c9b6198f2512f63765c",
+  "file": "frontier/B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/verification/plate.json",
+  "sha256": "b0010bb85747cd5fc9610f56aca6d18684b058b2cf7a8ff6c7a97dfc5ed61949"
+ },
+ "title": "The waves of the three fields under deep elements of the figure-eight's group",
+ "x": {
+  "label": "deep element (1 = b^4, 2 = b^6, 3 = b^8, 4 = b^12, 5 = b^16, 6 = b^32, 7 to 9 loxodromic)",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "best residual of a single series",
+  "scale": "log"
+ }
+}
