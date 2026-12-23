@@ -1,0 +1,38 @@
+============================================================================
+M107 PART 1: INDEPENDENT ALGEBRAIC & ANALYTIC AUDIT OF STEPS 1-5
+============================================================================
+[Step 1a] Riley relation err: 2.48e-16
+[Step 1b] ||T^2 - A|| = 0.00e+00
+[Step 1c] ||T A T^-1 - A|| = 0.00e+00
+[Step 1d] ||T B T^-1 - B A B^-1|| = 2.47e-16
+[Step 1e] Longitude L1: diag=(-1.0, -1.0), offdiag=0.000000-3.464102j (2*sqrt(-3)=0.000000+3.464102j)
+[Step 1f] SU(2) intertwiner on A: ||U(TgT^-1,TP) sy - sy U(g,P)|| = 0.00e+00 (minus: 2.00e+00)
+[Step 1f] SU(2) intertwiner on B: ||U(TgT^-1,TP) sy - sy U(g,P)|| = 2.78e-17 (minus: 1.72e+00)
+[Step 1g] ||A_out - A_out^H|| = 0.00e+00
+[Step 1h] ||sz A_out + A_out sz|| = 0.00e+00
+[Step 1i] ||m D + D m|| = 0.00e+00, ||m A_out - A_out m|| = 0.00e+00
+
+[Step 5a] Eigenvalues of A_out(kx, 0) = -kx * sy vs sigma_y:
+    sgn(k)=+1, A_out=-1.0: sigma_y = +1.0  (pred: +1.0)
+    sgn(k)=+1, A_out=+1.0: sigma_y = -1.0  (pred: -1.0)
+    sgn(k)=-1, A_out=-1.0: sigma_y = -1.0  (pred: -1.0)
+    sgn(k)=-1, A_out=+1.0: sigma_y = +1.0  (pred: +1.0)
+
+[Step 5b] High-precision (50-dps) analytic continuation of eta_alt(alpha, 0):
+    alpha=0.0001: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.00000000001)
+    alpha=   0.1: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.0)
+    alpha=  0.25: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.0)
+    alpha=   1/3: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.0)
+    alpha=   0.5: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.0)
+    alpha=   2/3: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.0)
+    alpha=  0.75: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.0)
+    alpha=   0.9: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.0)
+    alpha=0.9999: eta_alt(alpha, 0) = 1.0  (at s=1e-12: 1.00000000001)
+
+[Step 5c] Direct alternating sum (mp.nsum) vs Hurwitz formula at alpha=0.3:
+    s=1.0: direct=3.88322207745093315, analytic=nan, diff=nan
+    s=0.5: direct=2.07220948387429552, analytic=2.07220948387429552, diff=0.0
+    s=0.1: direct=1.17248407347154687, analytic=1.17248407347154687, diff=0.0
+
+[Step 5d] Anti-periodicity check: shifting alpha -> alpha + 1 flips (-1)^n -> -(-1)^n, giving -1.
+    And at alpha = 0 (wall): sum_{n != 0} (-1)^n sign(n) |n|^-s = 0 identically (odd summand in n)!

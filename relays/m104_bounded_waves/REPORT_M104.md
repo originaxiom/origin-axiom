@@ -12,9 +12,9 @@
 ### The Object
 All four bounded level-4 Dirac zero modes (`2'' x no. 15`, `2' x no. 18`, and the `3 x no. 13` pair) are **Shimura–Waldspurger half-integral-weight lifts** pointing to **one single rational elliptic curve** base-changed to $K = \mathbb{Q}(\sqrt{-3})$ — and its conjugate pair of quadratic twists by $\pm\sqrt{-3}$:
 
-- **Rational elliptic curve:** Cremona **`24a1`** (LMFDB `24.a1`),
-  $$E:\quad y^2 = x^3 - x^2 + x, \qquad j(E) = \frac{2048}{3}, \qquad N_{\mathbb{Q}}(E) = 24,$$
-  with $\mathbb{Q}$-Hecke eigenvalues $a_5 = -2,\; a_7 = 0,\; a_{11} = 4,\; a_{13} = -2,\; a_{19} = -4,\; a_{23} = -8,\; a_{31} = 8,\; a_{37} = 6,\; a_{43} = 4$.
+- **Rational elliptic curve (isogeny class `24a`, Cremona `24a4` — corrected label note per M107):**
+  $$E:\quad y^2 = x^3 - x^2 + x, \qquad [0, -1, 0, 1, 0], \qquad j(E) = \frac{2048}{3}, \qquad N_{\mathbb{Q}}(E) = 24,$$
+  which is isogenous to Cremona `24a1` (`[0, -1, 0, -4, 4]`, $j = 35152/9$) and shares the exact same $L$-function and $\mathbb{Q}$-Hecke eigenvalues $a_5 = -2,\; a_7 = 0,\; a_{11} = 4,\; a_{13} = -2,\; a_{19} = -4,\; a_{23} = -8,\; a_{31} = 8,\; a_{37} = 6,\; a_{43} = 4$.
 - **Base change to $K = \mathbb{Q}(\sqrt{-3})$:** $E/K$ has conductor ideal `[24, 16; 0, 8]` (norm $192$), with split-prime eigenvalues $a_{\pi}(E/K) = a_p(E)$ ($a_{\pi_7} = 0$, $a_{\pi_{13}} = -2$, $a_{\pi_{19}} = -4$) and inert-prime eigenvalues $a_{(p)}(E/K) = a_p(E)^2 - 2p$ ($a_{(5)} = (-2)^2 - 10 = -6$). Over $K$, `24a1` and its $-3$-quadratic twist `48a1` ($y^2 = x^3 + x^2 + x$) become isomorphic because $-3 = (\sqrt{-3})^2$ is a square in $K$.
 - **Exact assignment of all four bounded waves:**
   1. **`2'' x no. 15`** (1 wave): Shimura–Waldspurger lift of $E / K = 24a1/K$ ($\delta = +1$, base frequency $2\kappa_0 = +1$).

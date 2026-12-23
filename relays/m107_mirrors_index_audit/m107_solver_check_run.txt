@@ -1,0 +1,40 @@
+====================================================================================
+M107 PART 2: INDEPENDENT LEVEL-4 AND LEVEL-8 SOLVER CHECK (LONG_WORD=bABaaBAb)
+====================================================================================
+
+[Level 4] Mirror-invariant irreps: 7/7 in 2T, 8/20 in H_4 -> 56 kept bundles
+          No-zero-freq: 48 (6 with S!=0, 42 with S==0); Wall (n_zero>0): 8
+
+--- Running independent solver on 13 Level-4 bundles (ALL 6 S!=0 + 4 S==0 + 2 walls) ---
+  L4(2T[1]d2 x H4[7]d5)      rk=10 n0=0 S= +2 pred= -1.0 | dim=1 tr(m)=-1.000 m_pres=2.9e-04 m2=2.8e-05 OOS=2.1e-05 -> PASS
+  L4(2T[1]d2 x H4[19]d1)     rk= 2 n0=0 S= -2 pred= +1.0 | dim=1 tr(m)=+1.000 m_pres=1.5e-04 m2=2.7e-05 OOS=1.1e-05 -> PASS
+  L4(2T[2]d2 x H4[15]d5)     rk=10 n0=0 S= -2 pred= +1.0 | dim=1 tr(m)=+1.000 m_pres=2.1e-04 m2=4.5e-05 OOS=1.7e-05 -> PASS
+  L4(2T[2]d2 x H4[17]d1)     rk= 2 n0=0 S= -2 pred= +1.0 | dim=1 tr(m)=+1.000 m_pres=2.0e-04 m2=5.5e-05 OOS=1.8e-05 -> PASS
+  L4(2T[3]d2 x H4[4]d5)      rk=10 n0=0 S= +2 pred= -1.0 | dim=1 tr(m)=-1.000 m_pres=2.9e-04 m2=2.8e-05 OOS=2.1e-05 -> PASS
+  L4(2T[3]d2 x H4[11]d1)     rk= 2 n0=0 S= +2 pred= -1.0 | dim=1 tr(m)=-1.000 m_pres=1.5e-04 m2=2.7e-05 OOS=1.1e-05 -> PASS
+  L4(2T[4]d3 x H4[8]d5)      rk=15 n0=0 S= +0 pred= +0.0 | dim=2 tr(m)=-0.000 m_pres=3.0e-04 m2=2.4e-05 OOS=2.1e-05 -> PASS
+  L4(2T[4]d3 x H4[15]d5)     rk=15 n0=0 S= +0 pred= +0.0 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> PASS
+  L4(2T[0]d1 x H4[4]d5)      rk= 5 n0=0 S= +0 pred= +0.0 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> PASS
+  L4(2T[0]d1 x H4[7]d5)      rk= 5 n0=0 S= +0 pred= +0.0 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> PASS
+  L4(2T[0]d1 x H4[8]d5)      rk= 5 n0=0 S= +0 pred= +0.0 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> PASS
+  L4(2T[1]d2 x H4[8]d5)      rk=10 n0=1 S= +1 pred= -0.5 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> WALL(excluded)
+  L4(2T[1]d2 x H4[18]d1)     rk= 2 n0=1 S= -1 pred= +0.5 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> WALL(excluded)
+
+[Level 8] Building genuine non-abelian H_8/ker(chi_v) irreps (order-640 quotients)...
+          Found 7/12 mirror-invariant genuine level-8 irreps in order-640 quotients
+          Non-abelian L8 open bundles: 6 with S!=0, 41 with S==0
+
+--- Running independent solver on 9 genuine Level-8 bundles ---
+  L8(2T[1]d2 x H8o0_4(d=5))          rk=10 S= +2 pred= -1.0 | dim=1 tr(m)=-1.000 m_pres=2.8e-04 m2=3.3e-05 OOS=1.9e-05 -> PASS
+  L8(2T[2]d2 x H8o0_5(d=5))          rk=10 S= +2 pred= -1.0 | dim=1 tr(m)=-1.000 m_pres=6.4e-04 m2=6.8e-05 OOS=3.8e-05 -> PASS
+  L8(2T[3]d2 x H8o0_13(d=5))         rk=10 S= -2 pred= +1.0 | dim=1 tr(m)=+1.000 m_pres=7.2e-04 m2=1.1e-04 OOS=3.6e-05 -> PASS
+  L8(2T[0]d1 x H8o0_4(d=5))          rk= 5 S= +0 pred= +0.0 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> PASS
+  L8(2T[0]d1 x H8o0_5(d=5))          rk= 5 S= +0 pred= +0.0 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> PASS
+  L8(2T[0]d1 x H8o0_13(d=5))         rk= 5 S= +0 pred= +0.0 | dim=0 tr(m)=+0.000 m_pres=0.0e+00 m2=0.0e+00 OOS=0.0e+00 -> PASS
+  L8-turn(L4(2T[1]d2 x H4[7]d5))     rk=10 S= +2 pred= -1.0 | dim=1 tr(m)=-1.000 m_pres=4.9e-04 m2=1.1e-04 OOS=2.7e-05 -> PASS
+  L8-turn(L4(2T[1]d2 x H4[19]d1))    rk= 2 S= -2 pred= +1.0 | dim=1 tr(m)=+1.000 m_pres=3.9e-04 m2=1.0e-04 OOS=2.4e-05 -> PASS
+  L8-turn(L4(2T[2]d2 x H4[15]d5))    rk=10 S= -2 pred= +1.0 | dim=1 tr(m)=+1.000 m_pres=7.5e-04 m2=3.8e-05 OOS=4.8e-05 -> PASS
+
+====================================================================================
+SUMMARY: Level-4 open failures = 0, Level-8 open failures = 0 (elapsed 48.8s)
+====================================================================================
