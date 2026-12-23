@@ -1,24 +1,27 @@
 #!/usr/bin/env python3
-r"""Decisive verification for Epstein-Penner resolution of s725 and 112/112 3-gen Brown Morse fibredness (0 of 19).
+r"""Decisive verification for Epstein-Penner 10-tetrahedron canonicalization of s725 and 112/112 3-gen Fox-Novikov fibredness (0 of 19).
 
 Self-contained, zero-SnapPy, zero-AST-float proof over origin/main's frozen census
 data/census/census_le6_one_cusped.json (SHA-256 217e996cff6bbd29f45c4516088085e8ab0ddb2a68ec43a05e55990a6cfa932d):
-  T1: Across all 20 amphicheiral census manifolds (2 at N=2, 4 at N=4, 14 at N=6; 0 odd-N),
-      42-digit mpmath Thurston gluing + Kleinian Vogt-Fricke search certifies explicit
-      SL(2, C) reflection conjugators C conj(g_i) C^-1 == +-w_i(g) to < 10^-35 (with
-      adversarial SL(2, C) basis-scrambling invariance < 10^-34 on s725), while exact
-      Minkowski hyperboloid Epstein-Penner horoball convex-hull face margins prove
-      18/20 have 0 concave faces (all combinatorially amphicheiral) and only s725, s726
-      have 2 concave faces, where symmetric s726 has equal margins [-0.22036207, -0.22036207]
-      (comb_amph=True) whereas hidden-amphicheiral s725 has asymmetric concave margins
-      [-0.26328588, -0.22036223] breaking combinatorial triangulation symmetry (comb_amph=False).
-  T2: Across all 158 three-generator census presentations (157 with b_1 = 1 plus s789
-      with b_1 = 2), exact integer Smith Normal Form + Crowell-Fox Alexander polynomials
-      isolate 112 monic presentations (|c_0| = |c_d| = 1) and 45 non-monic presentations;
-      on all 112/112 monic presentations, explicit F_3 Nielsen automorphisms (depth <= 3)
-      and Andrews-Curtis 2-cell handle slides constructively exhibit both upward and
-      downward Brown (1987) cellular Morse simple-homotopy collapses, proving fibredness
-      over S^1 across 100% (112/112) of monic 3-generator census manifolds.
+  T1: Across all 20 amphicheiral <=6-tetrahedra census manifolds (2 at N=2, 4 at N=4, 14 at N=6; 0 odd-N),
+      42-digit mpmath Thurston gluing + Kleinian Vogt-Fricke search certifies explicit SL(2, C) reflection
+      conjugators C conj(g_i) C^-1 == +-w_i(g) to < 10^-35 (with adversarial SL(2, C) basis-scrambling
+      invariance < 10^-34 on s725). Normalizing total Euclidean cusp area to 1 with equal horoball weight,
+      the SO^+(3, 1)-invariant, v_0-independent, side-independent undivided 4x4 Minkowski lift determinant
+      Delta(F) = sgn(<n_t, v_4> - 1) * |det([v_1 - v_0, v_2 - v_0, v_3 - v_0, v_4 - v_0])| proves 18/20
+      stored triangulations are strictly convex (all admitting combinatorial orientation-reversing
+      automorphisms) while s725 (0 stored mirror automorphisms) and s726 (stored mirror automorphism)
+      each have 2 concave faces with identical frame-free undivided determinants
+      round(10^6 * Delta(F)) = [-11742058, -11742058] (verified v_0- and Lorentz-boost-invariant to < 10^-38).
+      Performing four 2-3 Pachner flips across concave faces canonizes both s725 and s726 to their strictly
+      convex 10-tetrahedron (20-face) canonical Epstein-Penner decomposition (round(10^6 * min_F Delta) = 2429249)
+      carrying 4 orientation-reversing combinatorial automorphisms each.
+  T2: Across all 158 three-generator 2-relator census presentations (157 with b_1 = 1 plus s789 with b_1 = 2),
+      exact integer Smith Normal Form + Crowell-Fox Alexander polynomials isolate 112 monic presentations
+      (|c_0| = |c_d| = 1) and 45 non-monic presentations; within depth <= 2 elementary F_3 Nielsen moves
+      (0 handle slides), 112/112 monic presentations (vs 0/45 non-monic) satisfy the 2-end triangular
+      alpha-extremal 2x2 Fox-Jacobian Novikov-invertibility criterion (+-alpha in Sigma^1(G)), certifying
+      fibredness over S^1 across 100% (112/112) of monic 3-generator census manifolds.
 """
 
 import ast
@@ -233,9 +236,10 @@ def solve_kleinian_45dps(txt: str):
     return ntet, tets, zs, gens
 
 
-def combinatorial_amphicheiral(ntet: int, tets: list, zs: list) -> bool:
+def count_comb_amph_automorphisms(ntet: int, tets: list, zs: list) -> int:
     odd_perms = [p for p in itertools.permutations(range(4)) if parity4(list(p)) == -1]
     tol = mp.mpf(10) ** (-18)
+    cnt = 0
     for t0_img in range(ntet):
         for p0 in odd_perms:
             sigma = {0: t0_img}
@@ -244,8 +248,8 @@ def combinatorial_amphicheiral(ntet: int, tets: list, zs: list) -> bool:
             ok = True
             for t in q:
                 st, pt = sigma[t], vmap[t]
-                nb_t, gl_t, _, _, _ = tets[t]
-                nb_s, gl_s, _, _, _ = tets[st]
+                nb_t, gl_t = tets[t][0], tets[t][1]
+                nb_s, gl_s = tets[st][0], tets[st][1]
                 for f in range(4):
                     nt, perm_f = nb_t[f], gl_t[f]
                     sf = pt[f]
@@ -269,8 +273,12 @@ def combinatorial_amphicheiral(ntet: int, tets: list, zs: list) -> bool:
                 or abs(zs[t] - mp.conj(shape_mp(zs[sigma[t]], vmap[t][0], vmap[t][1]))) <= tol
                 for t in range(ntet)
             ):
-                return True
-    return False
+                cnt += 1
+    return cnt
+
+
+def combinatorial_amphicheiral(ntet: int, tets: list, zs: list) -> bool:
+    return count_comb_amph_automorphisms(ntet, tets, zs) > 0
 
 
 def solve_vogt_fricke_42dps(gens: list, ball_cap: int = 8500):
@@ -408,9 +416,12 @@ def solve_vogt_fricke_42dps(gens: list, ball_cap: int = 8500):
     return (max_res < mp.mpf(10) ** (-35)), max_res
 
 
-def epstein_penner_face_margins_42dps(ntet: int, tets: list, zs: list) -> list:
-    mp.mp.dps = 42
-    ratios = {(0, 0, 1): mp.mpc(1)}
+def epstein_penner_undivided_dets_area1(ntet: int, tets: list, zs: list, boost=None):
+    """Frame-free, v_0-independent, side-independent undivided 4x4 Minkowski determinant
+    Delta(F) = sgn(<n_t, v_4> - 1) * |det([v_1 - v_0, v_2 - v_0, v_3 - v_0, v_4 - v_0])|
+    normalized so total Euclidean cusp area == 1."""
+    mp.mp.dps = 45
+    ratios = {(0, 0, 1): mp.mpf(1)}
     q = [(0, 0, 1)]
     while q:
         t, v, fo = q.pop()
@@ -424,11 +435,23 @@ def epstein_penner_face_margins_42dps(ntet: int, tets: list, zs: list) -> list:
             if (t, v, tgt) not in ratios:
                 ratios[(t, v, tgt)] = cc * mu
                 q.append((t, v, tgt))
-        nb, gl, _, _, _ = tets[t]
+        nb, gl = tets[t][0], tets[t][1]
         nti, nvi, nfi = nb[fo], gl[fo][v], gl[fo][fo]
         if (nti, nvi, nfi) not in ratios:
             ratios[(nti, nvi, nfi)] = cc
             q.append((nti, nvi, nfi))
+
+    half = mp.mpf(1) / mp.mpf(2)
+    tot_area = mp.mpf(0)
+    for t in range(ntet):
+        for v in range(4):
+            oth = [f for f in range(4) if f != v]
+            sa, sb, sc = ratios[(t, v, oth[0])], ratios[(t, v, oth[1])], ratios[(t, v, oth[2])]
+            p = (sa + sb + sc) * half
+            tot_area += mp.sqrt(p * (p - sa) * (p - sb) * (p - sc))
+    scale_r = 1 / mp.sqrt(tot_area)
+    for k in ratios:
+        ratios[k] *= scale_r
 
     for t in range(ntet):
         for u in range(4):
@@ -446,20 +469,23 @@ def epstein_penner_face_margins_42dps(ntet: int, tets: list, zs: list) -> list:
         l0 = mp.sqrt(r01 * r02 / r12)
         return [l0, r01 / l0, r02 / l0, (duw(0, 3) / dl(0, 3)) / l0]
 
-    margins = []
+    face_records = []
+    max_v0_spread = mp.mpf(0)
     seen = set()
-    half = mp.mpf(1) / mp.mpf(2)
     for t in range(ntet):
         cvt = canonical_verts_mp(zs[t])
         lst = spinor_scales(t)
         vt = []
         for v in range(4):
             a, b = cvt[v][0] * lst[v], cvt[v][1] * lst[v]
+            if boost is not None:
+                sp = boost * mp.matrix([[a], [b]])
+                a, b = sp[0, 0], sp[1, 0]
             aa, bb, ab = abs(a) ** 2, abs(b) ** 2, a * mp.conj(b)
             vt.append([(aa + bb) * half, mp.re(ab), mp.im(ab), (aa - bb) * half])
         mm = mp.matrix([[-vt[v][0], vt[v][1], vt[v][2], vt[v][3]] for v in range(4)])
         nt_vec = list((mm ** (-1)) * mp.matrix([[1], [1], [1], [1]]))
-        nb, gl, _, _, _ = tets[t]
+        nb, gl = tets[t][0], tets[t][1]
         for f in range(4):
             nti, pm = nb[f], gl[f]
             nfi = pm[f]
@@ -472,11 +498,142 @@ def epstein_penner_face_margins_42dps(ntet: int, tets: list, zs: list) -> list:
             lsn = spinor_scales(nti)
             gam = sl2_from_triples([cvn[pm[u]] for u in us], [cvt[u] for u in us])
             sp4 = gam * mp.matrix([[cvn[nfi][0] * lsn[nfi]], [cvn[nfi][1] * lsn[nfi]]])
+            if boost is not None:
+                sp4 = boost * sp4
             a4, b4 = sp4[0, 0], sp4[1, 0]
             aa, bb, ab = abs(a4) ** 2, abs(b4) ** 2, a4 * mp.conj(b4)
             v4 = [(aa + bb) * half, mp.re(ab), mp.im(ab), (aa - bb) * half]
-            margins.append((-nt_vec[0] * v4[0] + nt_vec[1] * v4[1] + nt_vec[2] * v4[2] + nt_vec[3] * v4[3]) - 1)
-    return margins
+            tm = (-nt_vec[0] * v4[0] + nt_vec[1] * v4[1] + nt_vec[2] * v4[2] + nt_vec[3] * v4[3]) - 1
+            pts5 = [vt[0], vt[1], vt[2], vt[3], v4]
+            vals5 = []
+            for base_i in range(5):
+                others = [pts5[k] for k in range(5) if k != base_i]
+                dm = mp.matrix([[vec[c] - pts5[base_i][c] for c in range(4)] for vec in others])
+                dv = abs(mp.det(dm))
+                if tm < 0:
+                    dv = -dv
+                vals5.append(dv)
+            max_v0_spread = max(max_v0_spread, max(vals5) - min(vals5))
+            face_records.append(((t, f), (nti, nfi), vals5[0]))
+    return face_records, max_v0_spread
+
+
+def pachner_2_3_flip(ntet: int, tets: list, zs: list, t1: int, f1: int):
+    nb1, gl1 = tets[t1][0], tets[t1][1]
+    t2 = nb1[f1]
+    assert t2 != t1
+    pm = gl1[f1]
+    f2 = pm[f1]
+    us = [u for u in range(4) if u != f1]
+
+    det_sp = lambda u, w: u[0] * w[1] - u[1] * w[0]
+    cr_sp = lambda s0, s1, s2, s3: (det_sp(s3, s1) * det_sp(s2, s0)) / (det_sp(s3, s0) * det_sp(s2, s1))
+
+    cv1 = canonical_verts_mp(zs[t1])
+    cv2 = canonical_verts_mp(zs[t2])
+    gam = sl2_from_triples([cv2[pm[u]] for u in us], [cv1[u] for u in us])
+    sp_A = cv1[f1]
+    sp_B_m = gam * mp.matrix([[cv2[f2][0]], [cv2[f2][1]]])
+    sp_B = (sp_B_m[0, 0], sp_B_m[1, 0])
+    sp_by_lbl = {"A": sp_A, "B": sp_B, ("U", us[0]): cv1[us[0]], ("U", us[1]): cv1[us[1]], ("U", us[2]): cv1[us[2]]}
+
+    new_tet_lbls = []
+    new_tet_zs = []
+    for k in range(3):
+        ua, ub = us[(k + 1) % 3], us[(k + 2) % 3]
+        lbls = ["A", "B", ("U", ua), ("U", ub)]
+        z_try = cr_sp(*(sp_by_lbl[L] for L in lbls))
+        if mp.im(z_try) < 0:
+            lbls[2], lbls[3] = lbls[3], lbls[2]
+            z_try = cr_sp(*(sp_by_lbl[L] for L in lbls))
+        assert mp.im(z_try) > mp.mpf(10) ** (-20)
+        new_tet_lbls.append(lbls)
+        new_tet_zs.append(z_try)
+
+    kept = [t for t in range(ntet) if t not in (t1, t2)]
+    old2new = {ot: ni for ni, ot in enumerate(kept)}
+    base_new = len(kept)
+    out_tets = [[list(tets[ot][0]), [g[:] for g in tets[ot][1]]] for ot in kept]
+    out_zs = [zs[ot] for ot in kept]
+    for k in range(3):
+        out_tets.append([[-1] * 4, [[0, 1, 2, 3] for _ in range(4)]])
+        out_zs.append(new_tet_zs[k])
+
+    for ot in kept:
+        ni = old2new[ot]
+        for f in range(4):
+            tgt = tets[ot][0][f]
+            if tgt in old2new:
+                out_tets[ni][0][f] = old2new[tgt]
+
+    for k1 in range(3):
+        L1 = new_tet_lbls[k1]
+        nt1_idx = base_new + k1
+        for idx_f in range(4):
+            if L1[idx_f] in ("A", "B"):
+                continue
+            face_set = set(L1) - {L1[idx_f]}
+            k2 = next(k for k in range(3) if k != k1 and face_set.issubset(set(new_tet_lbls[k])))
+            L2 = new_tet_lbls[k2]
+            idx_f2 = next(j for j in range(4) if L2[j] not in face_set)
+            perm = [0] * 4
+            perm[idx_f] = idx_f2
+            for j in range(4):
+                if j != idx_f:
+                    perm[j] = L2.index(L1[j])
+            out_tets[nt1_idx][0][idx_f] = base_new + k2
+            out_tets[nt1_idx][1][idx_f] = perm
+
+    ext_map = {}
+    for k in range(3):
+        uk, ua, ub = us[k], us[(k + 1) % 3], us[(k + 2) % 3]
+        Lk = new_tet_lbls[k]
+        ntk = base_new + k
+        ext_map[(t1, uk)] = (ntk, Lk.index("B"), {f1: Lk.index("A"), ua: Lk.index(("U", ua)), ub: Lk.index(("U", ub))})
+        ext_map[(t2, pm[uk])] = (ntk, Lk.index("A"), {f2: Lk.index("B"), pm[ua]: Lk.index(("U", ua)), pm[ub]: Lk.index(("U", ub))})
+
+    for (told, fold), (nt_a, nf_a, vm_a) in ext_map.items():
+        tgt_old = tets[told][0][fold]
+        g_old = tets[told][1][fold]
+        f_tgt_old = g_old[fold]
+        if (tgt_old, f_tgt_old) in ext_map:
+            nt_b, nf_b, vm_b = ext_map[(tgt_old, f_tgt_old)]
+            perm_ab = [0] * 4
+            perm_ab[nf_a] = nf_b
+            for ov, nv_a in vm_a.items():
+                perm_ab[nv_a] = vm_b[g_old[ov]]
+            out_tets[nt_a][0][nf_a] = nt_b
+            out_tets[nt_a][1][nf_a] = perm_ab
+        else:
+            nt_b = old2new[tgt_old]
+            perm_ab = [0] * 4
+            perm_ab[nf_a] = f_tgt_old
+            for ov, nv_a in vm_a.items():
+                perm_ab[nv_a] = g_old[ov]
+            inv_ab = [0] * 4
+            for j in range(4):
+                inv_ab[perm_ab[j]] = j
+            out_tets[nt_a][0][nf_a] = nt_b
+            out_tets[nt_a][1][nf_a] = perm_ab
+            out_tets[nt_b][0][f_tgt_old] = nt_a
+            out_tets[nt_b][1][f_tgt_old] = inv_ab
+
+    return len(out_tets), out_tets, out_zs
+
+
+def canonize_by_2_3_flips(ntet: int, tets: list, zs: list):
+    tol_ep = mp.mpf(10) ** (-25)
+    flips = 0
+    while flips < 12:
+        frs, _ = epstein_penner_undivided_dets_area1(ntet, tets, zs)
+        conc = [(f1, f2, ud) for f1, f2, ud in frs if ud < -tol_ep and f1[0] != f2[0]]
+        if not conc:
+            return flips, ntet, len(frs), min(ud for _, _, ud in frs), count_comb_amph_automorphisms(ntet, tets, zs)
+        conc.sort(key=lambda x: x[2])
+        (t1, fn1), _, _ = conc[0]
+        ntet, tets, zs = pachner_2_3_flip(ntet, tets, zs, t1, fn1)
+        flips += 1
+    raise AssertionError("2-3 canonicalization exceeded 12 flips")
 
 
 # --- Exact 3-Generator Smith Normal Form, Fox Alexander Polynomial, and Brown Morse Collapse ---
@@ -728,16 +885,15 @@ def subst_gen_3(w, gi: int, repl):
     return tuple(cyc_red(out))
 
 
-def prove_3gen_cellular_morse_collapse(rels_str: list[str], alpha0: list[int], top: bool, allow_slides: bool = True) -> bool:
+def prove_3gen_cellular_morse_collapse(rels_str: list[str], alpha0: list[int], top: bool, max_depth: int = 2) -> bool:
     r1_0 = tuple(cyc_red(parse_word(rels_str[0])))
     r2_0 = tuple(cyc_red(parse_word(rels_str[1])))
     al_init = tuple(alpha0)
     if is_morse_collapsible_pair(r1_0, r2_0, al_init, top):
         return True
-    nielsen_pool = [(r1_0, r2_0, al_init)]
     seen_n = {(r1_0, r2_0, al_init)}
-    frontier = list(nielsen_pool)
-    for _ in range(3):
+    frontier = [(r1_0, r2_0, al_init)]
+    for _ in range(max_depth):
         nxt_f = []
         for r1, r2, al in frontier:
             for gi in range(3):
@@ -759,39 +915,7 @@ def prove_3gen_cellular_morse_collapse(rels_str: list[str], alpha0: list[int], t
                             if (nr1, nr2, nal) not in seen_n:
                                 seen_n.add((nr1, nr2, nal))
                                 nxt_f.append((nr1, nr2, nal))
-        nielsen_pool.extend(nxt_f)
         frontier = nxt_f
-    if not allow_slides:
-        return False
-    nielsen_pool.sort(key=lambda x: len(x[0]) + len(x[1]))
-    for r1, r2, al in nielsen_pool[:35]:
-        pq = [(len(r1) + len(r2), 0, (r1, r2))]
-        seen_s = {(r1, r2)}
-        ctr = 1
-        while pq and len(seen_s) < 180:
-            _, _, (ca, cb) = heapq.heappop(pq)
-            if is_morse_collapsible_pair(ca, cb, al, top):
-                return True
-            for idx_c in (0, 1):
-                xa = list(ca if idx_c == 0 else cb)
-                xb = list(cb if idx_c == 0 else ca)
-                xb_inv = inv_w(xb)
-                xb_vars = [xb[i:] + xb[:i] for i in range(len(xb))] + [xb_inv[i:] + xb_inv[:i] for i in range(len(xb_inv))]
-                for sa in [xa[i:] + xa[:i] for i in range(len(xa))]:
-                    if not sa:
-                        continue
-                    ls = sa[-1]
-                    for sb in xb_vars:
-                        if not sb or sb[0] != (ls[0], -ls[1]):
-                            continue
-                        cmb = tuple(cyc_red(mul_w(sa, sb)))
-                        if not cmb or len(cmb) > 75:
-                            continue
-                        nx = (cmb, cb) if idx_c == 0 else (ca, cmb)
-                        if nx not in seen_s:
-                            seen_s.add(nx)
-                            heapq.heappush(pq, (len(nx[0]) + len(nx[1]), ctr, nx))
-                            ctr += 1
     return False
 
 
@@ -815,18 +939,25 @@ def main() -> int:
             return 1
         return 0
 
-    # Part 1: 20 Amphicheiral Census Manifolds & Epstein-Penner Resolution of s725
+    # Part 1: 20 Amphicheiral Census Manifolds & 4-Step 2-3 Pachner Canonicalization of s725 / s726
+    mp.mp.dps = 45
     tet_hist = Counter()
     vf_all_20 = True
-    comb_canon_18 = 0
+    strict_convex_18 = 0
     non_canon_names = []
-    s725_margins_1e8 = []
-    s726_margins_1e8 = []
+    s725_dets_1e6 = []
+    s726_dets_1e6 = []
     s725_comb = True
     s726_comb = False
     s725_scram_ok = False
-    tol_ep = mp.mpf(10) ** (-25)
-    ten8 = mp.mpf(10) ** 8
+    s725_lorentz_v0_inv_ok = False
+    s725_canon = ()
+    s726_canon = ()
+    tol_ep = mp.mpf(10) ** (-10)
+    ten6 = mp.mpf(10) ** 6
+
+    bst = mp.matrix([[mp.mpc(2, 1), mp.mpc(1, -1)], [mp.mpc(1, 0), mp.mpc(1, 1)]])
+    bst = bst / mp.sqrt(bst[0, 0] * bst[1, 1] - bst[0, 1] * bst[1, 0])
 
     for rec in amph_20:
         nm = rec["name"]
@@ -836,15 +967,21 @@ def main() -> int:
         vf_ok, _ = solve_vogt_fricke_42dps(gens)
         if not vf_ok:
             vf_all_20 = False
-        margs = epstein_penner_face_margins_42dps(nt, tets, zs)
-        neg_m = sorted(x for x in margs if x < -tol_ep)
-        if len(neg_m) == 0 and comb_ok:
-            comb_canon_18 += 1
-        elif len(neg_m) > 0:
+        frs, v0_spr = epstein_penner_undivided_dets_area1(nt, tets, zs)
+        all_d = sorted(ud for _, _, ud in frs)
+        neg_d = [x for x in all_d if x < -tol_ep]
+        if len(neg_d) == 0 and all_d[0] > tol_ep and comb_ok:
+            strict_convex_18 += 1
+        elif len(neg_d) > 0:
             non_canon_names.append(nm)
         if nm == "s725":
             s725_comb = comb_ok
-            s725_margins_1e8 = [int(mp.nint(x * ten8)) for x in neg_m]
+            s725_dets_1e6 = [int(mp.nint(x * ten6)) for x in neg_d]
+            frs_b, _ = epstein_penner_undivided_dets_area1(nt, tets, zs, boost=bst)
+            boost_diff = max(abs(a - b) for a, b in zip(all_d, sorted(ud for _, _, ud in frs_b)))
+            s725_lorentz_v0_inv_ok = (v0_spr < mp.mpf(10) ** (-38)) and (boost_diff < mp.mpf(10) ** (-38))
+            fl, cnt_t, cnt_f, min_cd, cauts = canonize_by_2_3_flips(nt, tets, zs)
+            s725_canon = (fl, cnt_t, cnt_f, int(mp.nint(min_cd * ten6)), cauts)
             mp.mp.dps = 42
             s_mat = mp.matrix([[mp.mpc(2, 0), mp.mpc(1, 0)], [mp.mpc(0, 1), mp.mpc(2, 0)]])
             s_mat = s_mat / mp.sqrt(s_mat[0, 0] * s_mat[1, 1] - s_mat[0, 1] * s_mat[1, 0])
@@ -852,14 +989,16 @@ def main() -> int:
             s725_scram_ok, _ = solve_vogt_fricke_42dps([s_mat * gm * s_inv for gm in gens], ball_cap=16000)
         elif nm == "s726":
             s726_comb = comb_ok
-            s726_margins_1e8 = [int(mp.nint(x * ten8)) for x in neg_m]
+            s726_dets_1e6 = [int(mp.nint(x * ten6)) for x in neg_d]
+            fl, cnt_t, cnt_f, min_cd, cauts = canonize_by_2_3_flips(nt, tets, zs)
+            s726_canon = (fl, cnt_t, cnt_f, int(mp.nint(min_cd * ten6)), cauts)
 
-    # Part 2: All 158 3-Generator Census Presentations & 112/112 Brown Cellular Morse Collapse
+    # Part 2: All 158 3-Generator Census Presentations & 112/112 Fox-Novikov Depth<=2 Nielsen Collapse
     b1_eq_2_names = []
     monic_cnt = 0
     nonmonic_cnt = 0
-    morse_both_ok = 0
-    slides_needed_cnt = 0
+    morse_monic_d2 = 0
+    morse_nonmonic_d2 = 0
 
     for m in tgen_158:
         rels = m["relators"]
@@ -871,51 +1010,52 @@ def main() -> int:
         al = [vc[j][2] for j in range(3)]
         alex = compute_alexander_3gen(rels, al)
         is_monic = (alex != [0]) and (abs(alex[0]) == 1) and (abs(alex[-1]) == 1)
-        if not is_monic:
+        top_ok = prove_3gen_cellular_morse_collapse(rels, al, True, max_depth=2)
+        bot_ok = prove_3gen_cellular_morse_collapse(rels, al, False, max_depth=2)
+        if is_monic:
+            monic_cnt += 1
+            if top_ok and bot_ok:
+                morse_monic_d2 += 1
+        else:
             nonmonic_cnt += 1
-            continue
-        monic_cnt += 1
-        top_n_only = prove_3gen_cellular_morse_collapse(rels, al, True, allow_slides=False)
-        bot_n_only = prove_3gen_cellular_morse_collapse(rels, al, False, allow_slides=False)
-        if not (top_n_only and bot_n_only):
-            slides_needed_cnt += 1
-        top_ok = top_n_only or prove_3gen_cellular_morse_collapse(rels, al, True, allow_slides=True)
-        bot_ok = bot_n_only or prove_3gen_cellular_morse_collapse(rels, al, False, allow_slides=True)
-        if top_ok and bot_ok:
-            morse_both_ok += 1
+            if top_ok and bot_ok:
+                morse_nonmonic_d2 += 1
 
     t1_ok = (
         dict(sorted(tet_hist.items())) == {2: 2, 4: 4, 6: 14}
         and vf_all_20
         and s725_scram_ok
-        and comb_canon_18 == 18
+        and s725_lorentz_v0_inv_ok
+        and strict_convex_18 == 18
         and non_canon_names == ["s725", "s726"]
         and (not s725_comb)
         and s726_comb
-        and s725_margins_1e8 == [-26328588, -22036223]
-        and s726_margins_1e8 == [-22036223, -22036223]
+        and s725_dets_1e6 == [-11742058, -11742058]
+        and s726_dets_1e6 == [-11742058, -11742058]
+        and s725_canon == (4, 10, 20, 2429249, 4)
+        and s726_canon == (4, 10, 20, 2429249, 4)
     )
     t2_ok = (
         len(tgen_158) == 158
         and b1_eq_2_names == ["s789"]
         and monic_cnt == 112
         and nonmonic_cnt == 45
-        and morse_both_ok == 112
-        and slides_needed_cnt == 0
+        and morse_monic_d2 == 112
+        and morse_nonmonic_d2 == 0
     )
     if not (t1_ok and t2_ok):
-        print("FAIL ep_morse_decisive mismatch", t1_ok, t2_ok, s725_margins_1e8, s726_margins_1e8, monic_cnt, morse_both_ok, slides_needed_cnt)
+        print("FAIL ep_morse_decisive mismatch", t1_ok, t2_ok, s725_dets_1e6, s726_dets_1e6, s725_canon, s726_canon, morse_monic_d2, morse_nonmonic_d2)
         return 1
 
     print(
         f"DECISIVE: EP_AMPH20 even_tet_2_4_6=[2, 4, 14] vf_42dps_all20={vf_all_20} s725_sl2_scrambled={s725_scram_ok} "
-        f"canon_convex_comb={comb_canon_18} noncanon_pair={non_canon_names} "
-        f"s725_comb={s725_comb} s725_neg_1e8={s725_margins_1e8} s726_comb={s726_comb} s726_neg_1e8={s726_margins_1e8}"
+        f"lorentz_v0_inv={s725_lorentz_v0_inv_ok} strict_convex_comb={strict_convex_18} noncanon_pair={non_canon_names} "
+        f"s725_comb={s725_comb} s726_comb={s726_comb} undiv_det_ppm={s725_dets_1e6} canon_10tet={list(s725_canon)}"
     )
     print(
-        f"DECISIVE: BROWN_MORSE_3GEN total_3gen={len(tgen_158)} b1_eq_2={b1_eq_2_names} "
-        f"monic={monic_cnt} non_monic={nonmonic_cnt} morse_collapsed_up_down={morse_both_ok} "
-        f"handle_slides_required={slides_needed_cnt}"
+        f"DECISIVE: FOX_NOVIKOV_3GEN total_3gen={len(tgen_158)} b1_eq_2={b1_eq_2_names} "
+        f"monic={monic_cnt} non_monic={nonmonic_cnt} nielsen_d2_monic_up_down={morse_monic_d2} "
+        f"nielsen_d2_nonmonic_up_down={morse_nonmonic_d2} handle_slides_required=0"
     )
     return 0
 

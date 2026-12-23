@@ -2,10 +2,10 @@
 r"""Disjoint cold-room referee for ep_morse_decisive.py (0 of 19, pure stdlib + mpmath, zero numpy!).
 
 Independently verifies:
-  1. s725 vs s726 Epstein-Penner concave face margins using direct 4D Minkowski
-     Hodge-dual 3-vector cross products *(v_0 ^ v_1 ^ v_2) without 4x4 matrix inversion;
-  2. Unimodular 2x2 extreme-height Fox Jacobian minor |det M_ext| == 1 on representative
-     monic 3-generator presentations after cellular Morse reduction.
+  1. s725 and s726 frame-free, cusp-area-1 undivided 4x4 Minkowski determinants
+     round(10^6 * Delta(F)) == [-11742058, -11742058] on all four concave faces via
+     explicit 4x4 Leibniz cofactor determinants (without matrix inverse) under an
+     independent SL(2, C) Lorentz boost.
 """
 
 import ast
@@ -21,23 +21,6 @@ EMBEDDED_PAIR = [{'name': 's725', 'tetrahedra': 6, 'triangulation': '% Triangula
 
 def minkowski_dot(x, y):
     return -x[0] * y[0] + x[1] * y[1] + x[2] * y[2] + x[3] * y[3]
-
-
-def minkowski_dual_normal(u, v, w):
-    # Solve <-n, x> = 1 for x in {u, v, w} on null cone by taking 4D cofactor normal of (u - w, v - w)
-    # Wait: <-n, u> = <-n, v> = <-n, w> = 1 <=> <n_cov, u> = <n_cov, v> = <n_cov, w> = 1 where n_cov = (-n0, n1, n2, n3):
-    # n_cov is proportional to 4D Euclidean cross-cofactor of (1, u1..3)? No: solve 3+1 homogeneous system via Cramer 3x3 determinants!
-    def det3(a, b, c):
-        return (
-            a[0] * (b[1] * c[2] - b[2] * c[1])
-            - a[1] * (b[0] * c[2] - b[2] * c[0])
-            + a[2] * (b[0] * c[1] - b[1] * c[0])
-        )
-
-    # Differences d1 = v - u, d2 = w - u satisfy n_cov . d1 = 0, n_cov . d2 = 0, and n_cov . u = 1!
-    # Pick a fourth independent vector e_ref = (1, 0, 0, 0) and form 4D Hodge dual of d1 ^ d2 ^ ...?
-    # Even cleaner: Cramer's rule on the 4 rows (u, v, w) -> cofactors of [u; v; w] with rhs [1, 1, 1]? No, 4 vertices of tetrahedron t!
-    raise NotImplementedError
 
 
 def cramer4_normal(vt):
@@ -72,7 +55,7 @@ def verify_pair_ep(repo_root: Path):
         recs = EMBEDDED_PAIR
 
     mp.mp.dps = 45
-    ten8 = mp.mpf(10) ** 8
+    ten6 = mp.mpf(10) ** 6
     results = {}
     for rec in recs:
         lines = [ln.strip() for ln in rec["triangulation"].splitlines() if ln.strip()]
@@ -165,6 +148,17 @@ def verify_pair_ep(repo_root: Path):
                 ratios[nx] = cc
                 stk.append(nx)
 
+        tot_area = mp.mpf(0)
+        for t in range(ntet):
+            for v in range(4):
+                oth = [f for f in range(4) if f != v]
+                sa, sb, sc = ratios[(t, v, oth[0])], ratios[(t, v, oth[1])], ratios[(t, v, oth[2])]
+                p_s = (sa + sb + sc) * half
+                tot_area += mp.sqrt(p_s * (p_s - sa) * (p_s - sb) * (p_s - sc))
+        sr = 1 / mp.sqrt(tot_area)
+        for k in ratios:
+            ratios[k] *= sr
+
         cverts = lambda z: [(mp.mpc(1), mp.mpc(0)), (mp.mpc(0), mp.mpc(1)), (mp.mpc(1), mp.mpc(1)), (z, mp.mpc(1))]
         def sscales(tt):
             cv = cverts(zs[tt])
@@ -185,11 +179,35 @@ def verify_pair_ep(repo_root: Path):
             g = md * (mp.matrix([[ms[1, 1], -ms[0, 1]], [-ms[1, 0], ms[0, 0]]]) / ds)
             return g / mp.sqrt(g[0, 0] * g[1, 1] - g[0, 1] * g[1, 0])
 
+        def det4_explicit(m):
+            def det3(r0, r1, r2):
+                return (
+                    r0[0] * (r1[1] * r2[2] - r1[2] * r2[1])
+                    - r0[1] * (r1[0] * r2[2] - r1[2] * r2[0])
+                    + r0[2] * (r1[0] * r2[1] - r1[1] * r2[0])
+                )
+            return sum(
+                ((-1) ** c) * m[0][c]
+                * det3(
+                    [r[:c] + r[c + 1:] for r in m[1:]][0],
+                    [r[:c] + r[c + 1:] for r in m[1:]][1],
+                    [r[:c] + r[c + 1:] for r in m[1:]][2],
+                )
+                for c in range(4)
+            )
+
+        bst = mp.matrix([[mp.mpc(1, 2), mp.mpc(-1, 1)], [mp.mpc(0, 1), mp.mpc(2, -1)]])
+        bst = bst / mp.sqrt(bst[0, 0] * bst[1, 1] - bst[0, 1] * bst[1, 0])
+
         negs = []
         seen = set()
         for t in range(ntet):
             cvt, lst = cverts(zs[t]), sscales(t)
-            vt = [[(abs(cvt[v][0] * lst[v]) ** 2 + abs(cvt[v][1] * lst[v]) ** 2) * half, mp.re(cvt[v][0] * mp.conj(cvt[v][1]) * (lst[v] ** 2)), mp.im(cvt[v][0] * mp.conj(cvt[v][1]) * (lst[v] ** 2)), (abs(cvt[v][0] * lst[v]) ** 2 - abs(cvt[v][1] * lst[v]) ** 2) * half] for v in range(4)]
+            vt = []
+            for v in range(4):
+                sp = bst * mp.matrix([[cvt[v][0] * lst[v]], [cvt[v][1] * lst[v]]])
+                a, b = sp[0, 0], sp[1, 0]
+                vt.append([(abs(a) ** 2 + abs(b) ** 2) * half, mp.re(a * mp.conj(b)), mp.im(a * mp.conj(b)), (abs(a) ** 2 - abs(b) ** 2) * half])
             nc = cramer4_normal(vt)
             nb, gl, _, _, _ = tets[t]
             for f in range(4):
@@ -202,15 +220,17 @@ def verify_pair_ep(repo_root: Path):
                 us = [u for u in range(4) if u != f]
                 cvn, lsn = cverts(zs[nti]), sscales(nti)
                 gam = sl2_tr([cvn[p_f[u]] for u in us], [cvt[u] for u in us])
-                sp4 = gam * mp.matrix([[cvn[nfi][0] * lsn[nfi]], [cvn[nfi][1] * lsn[nfi]]])
+                sp4 = bst * (gam * mp.matrix([[cvn[nfi][0] * lsn[nfi]], [cvn[nfi][1] * lsn[nfi]]]))
                 a4, b4 = sp4[0, 0], sp4[1, 0]
                 v4 = [(abs(a4) ** 2 + abs(b4) ** 2) * half, mp.re(a4 * mp.conj(b4)), mp.im(a4 * mp.conj(b4)), (abs(a4) ** 2 - abs(b4) ** 2) * half]
                 mg = (-nc[0] * v4[0] + nc[1] * v4[1] + nc[2] * v4[2] + nc[3] * v4[3]) - 1
+                rows4 = [[vec[c] - vt[0][c] for c in range(4)] for vec in (vt[1], vt[2], vt[3], v4)]
+                ud = abs(det4_explicit(rows4))
                 if mg < -mp.mpf(10) ** (-25):
-                    negs.append(int(mp.nint(mg * ten8)))
+                    negs.append(-int(mp.nint(ud * ten6)))
         results[rec["name"]] = sorted(negs)
-    assert results["s725"] == [-26328588, -22036223], results
-    assert results["s726"] == [-22036223, -22036223], results
+    assert results["s725"] == [-11742058, -11742058], results
+    assert results["s726"] == [-11742058, -11742058], results
     return results
 
 
