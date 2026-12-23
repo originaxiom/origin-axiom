@@ -48,6 +48,12 @@ level 8. The expectations were pushed first, in `f4ed87989`, before any new leve
 **So by the rule's letter:** level 8 is past level 4's count, so the reading does not stand at level 8, and "stops by level 16" is
 what is left to it. I say no more than that.
 
+## Added later the same day: the rule has a proof, to be read as an enemy would
+
+`THE_MIRRORS_INDEX.md`: the mirror's operator on the zero modes has trace minus half the sum of the signs, by the index theorem.
+So where this page says "observed, not proved", the half that says **a sum of 2 forces a wave that stays, and an odd number** now has an
+argument, and holds on all 192 bundles it applies to at levels 4 and 8. The other half, that nothing else is protected, is still observed.
+
 ## Which run is what
 
 - `EXPECTATIONS.md`, `predicted_signs.json`: as pushed in `f4ed87989`, unchanged.

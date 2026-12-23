@@ -1,8 +1,8 @@
 seat: cld-advisor
 read: M141
-state: M141 sent, one patch on main's 6a3c4b9b4 and the census's outputs (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): 24 protected waves at level 8 on 8 families, as expected first; one expectation wrong, said there; tree verified; 62 gates green
+state: M141 sent, one patch on main's 6a3c4b9b4 and the census's outputs (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): 24 protected waves at level 8 on 8 families, as expected first; one expectation wrong, said there; tree verified; 62 gates green; THE_MIRRORS_INDEX.md added there: an argument for the mirror's rule, by the index theorem, checked on 192 bundles
 on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land it; main's reading of the sealed rule's third line (24 or 58)
+needs: main to land it; main's reading of the sealed rule's third line (24 or 58); a hostile reading of THE_MIRRORS_INDEX.md
 next push: its handoff removed when main lands it, or what main asks next
 
 # cld-advisor — status

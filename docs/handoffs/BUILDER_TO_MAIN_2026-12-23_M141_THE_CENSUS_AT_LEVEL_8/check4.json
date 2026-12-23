@@ -1,0 +1,501 @@
+{
+ "level": 4,
+ "bundles": [
+  {
+   "family": "1",
+   "number": 0,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1",
+   "number": 1,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 2,
+   "trace": [
+    1.061650767297806e-15,
+    -3.5643499359073166e-17
+   ],
+   "M psi is a zero mode, missing by": 1.1642020715713267e-10,
+   "M M = 1 missing by": 4.53291150074624e-15
+  },
+  {
+   "family": "1",
+   "number": 2,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1",
+   "number": 3,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1",
+   "number": 9,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1",
+   "number": 12,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1",
+   "number": 16,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 2,
+   "waves": 0
+  },
+  {
+   "family": "1",
+   "number": 19,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 2,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 0,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 1,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 2,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 3,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 9,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 12,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 16,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1'",
+   "number": 19,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 0,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 1,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 2,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 3,
+   "rank": 1,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 9,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 12,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 16,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "1''",
+   "number": 19,
+   "rank": 5,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2",
+   "number": 0,
+   "rank": 2,
+   "signs": 2,
+   "lines at zero frequency": 0,
+   "waves": 1,
+   "trace": [
+    -0.9999999999999994,
+    7.797992529221724e-16
+   ],
+   "M psi is a zero mode, missing by": 2.5676565694017003e-09,
+   "M M = 1 missing by": 1.914403997028773e-15
+  },
+  {
+   "family": "2",
+   "number": 1,
+   "rank": 2,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2",
+   "number": 2,
+   "rank": 2,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2",
+   "number": 3,
+   "rank": 2,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2",
+   "number": 9,
+   "rank": 10,
+   "signs": -2,
+   "lines at zero frequency": 0,
+   "waves": 1,
+   "trace": [
+    0.9999999999999674,
+    -2.284298578644743e-16
+   ],
+   "M psi is a zero mode, missing by": 2.289469194365486e-07,
+   "M M = 1 missing by": 6.528271245919601e-14
+  },
+  {
+   "family": "2",
+   "number": 12,
+   "rank": 10,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2",
+   "number": 16,
+   "rank": 10,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2",
+   "number": 19,
+   "rank": 10,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2'",
+   "number": 0,
+   "rank": 2,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2'",
+   "number": 1,
+   "rank": 2,
+   "signs": -1,
+   "lines at zero frequency": 1,
+   "waves": 0
+  },
+  {
+   "family": "2'",
+   "number": 2,
+   "rank": 2,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2'",
+   "number": 3,
+   "rank": 2,
+   "signs": -2,
+   "lines at zero frequency": 0,
+   "waves": 1,
+   "trace": [
+    0.9999999999999999,
+    -1.1178131181084517e-15
+   ],
+   "M psi is a zero mode, missing by": 1.056950540793199e-09,
+   "M M = 1 missing by": 2.24662602019955e-15
+  },
+  {
+   "family": "2'",
+   "number": 9,
+   "rank": 10,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2'",
+   "number": 12,
+   "rank": 10,
+   "signs": 1,
+   "lines at zero frequency": 1,
+   "waves": 0
+  },
+  {
+   "family": "2'",
+   "number": 16,
+   "rank": 10,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2'",
+   "number": 19,
+   "rank": 10,
+   "signs": -2,
+   "lines at zero frequency": 0,
+   "waves": 1,
+   "trace": [
+    0.99999999999999,
+    1.304428515740909e-16
+   ],
+   "M psi is a zero mode, missing by": 7.814174980348902e-08,
+   "M M = 1 missing by": 1.9985717265543518e-14
+  },
+  {
+   "family": "2''",
+   "number": 0,
+   "rank": 2,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2''",
+   "number": 1,
+   "rank": 2,
+   "signs": -1,
+   "lines at zero frequency": 1,
+   "waves": 0
+  },
+  {
+   "family": "2''",
+   "number": 2,
+   "rank": 2,
+   "signs": -2,
+   "lines at zero frequency": 0,
+   "waves": 1,
+   "trace": [
+    0.9999999999999998,
+    2.0869339951317214e-16
+   ],
+   "M psi is a zero mode, missing by": 1.0569508658308074e-09,
+   "M M = 1 missing by": 6.094480833563355e-16
+  },
+  {
+   "family": "2''",
+   "number": 3,
+   "rank": 2,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2''",
+   "number": 9,
+   "rank": 10,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "2''",
+   "number": 12,
+   "rank": 10,
+   "signs": 1,
+   "lines at zero frequency": 1,
+   "waves": 0
+  },
+  {
+   "family": "2''",
+   "number": 16,
+   "rank": 10,
+   "signs": 2,
+   "lines at zero frequency": 0,
+   "waves": 1,
+   "trace": [
+    -0.9999999999999896,
+    5.470890448152946e-16
+   ],
+   "M psi is a zero mode, missing by": 7.101239562641618e-08,
+   "M M = 1 missing by": 2.0900853106993778e-14
+  },
+  {
+   "family": "2''",
+   "number": 19,
+   "rank": 10,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "3",
+   "number": 0,
+   "rank": 3,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "3",
+   "number": 1,
+   "rank": 3,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "3",
+   "number": 2,
+   "rank": 3,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "3",
+   "number": 3,
+   "rank": 3,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "3",
+   "number": 9,
+   "rank": 15,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 0
+  },
+  {
+   "family": "3",
+   "number": 12,
+   "rank": 15,
+   "signs": 0,
+   "lines at zero frequency": 0,
+   "waves": 2,
+   "trace": [
+    -4.163336342344337e-16,
+    -1.279558817058819e-15
+   ],
+   "M psi is a zero mode, missing by": 6.869508694541343e-08,
+   "M M = 1 missing by": 2.1768363018109346e-14
+  },
+  {
+   "family": "3",
+   "number": 16,
+   "rank": 15,
+   "signs": 0,
+   "lines at zero frequency": 2,
+   "waves": 0
+  },
+  {
+   "family": "3",
+   "number": 19,
+   "rank": 15,
+   "signs": 0,
+   "lines at zero frequency": 2,
+   "waves": 0
+  }
+ ]
+}
