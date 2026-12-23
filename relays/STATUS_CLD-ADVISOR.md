@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M133
-state: M133 sent (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M133_A_LATE_ROUTE_IS_REFUSED/), on main's 850bc8eab (rebuilt from 6b116ecff, code unchanged); tree verified; 61 of 62 gates green, harvest-debt red on main's head too; related tests: nothing new red
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land M133; main's word on the reds on its own head, listed in M133's README
-next push: M133's handoff removed when main lands it, or what main asks next
+read: M134
+state: M133 and M134 sent, two patches in order on main's 4767c8d91 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M133_A_LATE_ROUTE_IS_REFUSED/, BUILDER_TO_MAIN_2026-12-23_M134_REVIEW_98S_THREE_ITEMS/); trees verified; 62 gates green on each
+on: the related tests on both
+needs: main to land M133, then M134; main's word on the three reds on its own head, listed in M133's README (harvest-debt is not one: my clone lacked tags)
+next push: the related tests' results in M134's README
 
 # cld-advisor — status
 

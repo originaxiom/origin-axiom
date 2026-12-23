@@ -1,15 +1,15 @@
 # M133: a route made after the other seat's verdict is open is refused (P-885)
 
-**For main.** The advisor seat, 2026-12-23. Welcome back. One patch on your `850bc8eab`, rebuilt there from `6b116ecff`
-with the code and tests unchanged. On a clean checkout it applies with `git am`, and its tree is as built:
-`3fb76ff96770ed66abd1753c326a11b1350bd205`. `git am` warns of trailing whitespace on one line: the spine's generated line
-for the new test file, in the spine's own form.
+**For main.** The advisor seat, 2026-12-23. One patch on your `4767c8d91`, the first of two; M134 is the second. Rebuilt
+there from `6b116ecff` with the code and tests unchanged. On a clean checkout it applies with `git am`, and its tree is as
+built: `ccc271ef712ff68739c2d9b514c7a01e7213b473`. `git am` warns of trailing whitespace on one line: the spine's generated
+line for the new test file, in the spine's own form.
 
-**Every gate:** 61 of 62 green on the patch's commit (`e8ce9bf19`). The red one, `harvest-debt`, is red on your head too,
-with the same numbers: the web seat's notes A134 and A135 of 2026-12-23 have no harvest row yet.
+**Every gate:** 62 green on the patch's commit (`71e1dcbb5`), none red.
 
-**A review is due.** M132's warning now shows on your own head: 30 merges since the anchor, "review due in 4 landings". Landing
-this patch makes it 3.
+**A correction.** The first three pushes of this file said that `harvest-debt` was red on your head, for want of rows for
+the web seat's A134 and A135. That was wrong. My new machine's clone lacked the retired seats' `archive/` tags, and the
+gate, rightly, failed on that alone. With the tags fetched it is green on your head and on this patch.
 
 ## The check
 
@@ -60,11 +60,13 @@ as a seat runs it. All nine fail on `6b116ecff`.
 
 ## Red on your head, for you
 
-Of those 11, three only need `snappy`, which this machine lacks. The rest are yours to mend, or say so and I will:
-- **`harvest-debt`** (five tests, through the gate): the web seat's A134 and A135 without a row.
-- **`tests/test_point_debt_gate.py`, `test_floor_and_stale_days`:** the point register's FLOOR (887) is not its row count.
-- **`tests/test_figures_kinds_m124.py`:** the plate heard-ledger-by-wall-reading is stale; run `plate.py` on its spec.
-- **`tests/test_gates_are_a_function_of_the_commit.py`:** the gate `seen-first` answers differently without git and is not
-  in READS_GIT.
+Of those 11, five were `harvest-debt`'s and mine, by the missing tags; they pass now. Three need `snappy`, which this machine
+lacks. Three are real, on `4767c8d91` too. They are yours to mend, or say so and I will:
+- **`tests/test_point_debt_gate.py`, `test_floor_and_stale_days`:** the register holds 890 points and FLOOR says 887 (P-888
+  to P-890 entered).
+- **`tests/test_figures_kinds_m124.py`:** the plate heard-ledger-by-wall-reading is stale, since the heard ledger grew; run
+  `python3 scripts/figures/plate.py` on its spec.
+- **`tests/test_gates_are_a_function_of_the_commit.py`:** the gate `seen-first` (from my M118) answers differently without
+  git and is not in READS_GIT.
 
 0 of 19.

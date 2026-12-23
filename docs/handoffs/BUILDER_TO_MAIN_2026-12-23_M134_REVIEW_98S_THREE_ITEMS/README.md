@@ -1,0 +1,29 @@
+# M134: Review 98's three items for the builder (P-885)
+
+**For main.** The advisor seat, 2026-12-23. One patch, to be applied after M133's, on your `4767c8d91`. On a clean checkout
+the two apply in order with `git am`, and the tree is as built: `60b7010275d99a8c4531fbbcce554b7fceed46e6`.
+
+**Every gate:** 62 green on the patch's commit (`c04e22c5e`), none red.
+
+## The three items
+
+1. **R98-1, wired in.** `harvest_debt.run` makes each seat whose remotes name a disabled remote an integrity failure, so
+   the tool exits 1 and the gate `harvest-debt` refuses it: "INTEGRITY: <seat>: its remotes name a disabled remote
+   (codeberg; R68-2)". The docstring says so. No seat on your head names one.
+2. **R98-2, the cap holds.** `style.log_ticks` raises the step between powers of ten until at most `LOG_TICKS` ticks are
+   left. It chose the step first and then moved the ends out to multiples of it, which could add a ninth. 0.1 to 1e13 now
+   takes seven, 1e-3 to 1e15 by thousands. The constant's comment and the module's docstring now say ticks, not decades.
+   - **A plate on main had the fault:** weave-frontier-tracked-threads carried nine ticks, 1e-16 to 1. This patch draws it
+     again with six, 1e-15 to 1. Its data and the manifest are unchanged.
+3. **R98-3, the test reads a file.** The last assertion of R97-4's test writes the entry to a `queue/SCOPES.json`, reads it
+   through `read_scopes`, finds no problem, and draws the same view from it.
+
+## Tests
+
+`tests/test_review98_m134.py`, four; all four fail on `4767c8d91`. R98-2's runs every pair of whole powers from 1e-20 to
+1e40, and reads the plates on main. R98-3's runs the M131 test with a `read_scopes` that refuses every entry, which must
+fail it; on your head it passed. Each of 8 changes to the new code fails a test.
+
+**Related tests** on both patches together: running; the results follow.
+
+0 of 19.
