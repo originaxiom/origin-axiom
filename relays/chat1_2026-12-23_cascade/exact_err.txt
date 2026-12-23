@@ -1,0 +1,4 @@
+exact_and_controls.py:32: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  pr = cp.Problem(cp.Maximize(2*cp.real(ea*G[ELS[L][0]]+eb*G[ELS[R][0]])), con); pr.solve(solver=cp.CLARABEL, tol_gap_abs=1e-10, tol_gap_rel=1e-10, tol_feas=1e-10); bd = {}
+exact_and_controls.py:32: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  pr = cp.Problem(cp.Maximize(2*cp.real(ea*G[ELS[L][0]]+eb*G[ELS[R][0]])), con); pr.solve(solver=cp.CLARABEL, tol_gap_abs=1e-10, tol_gap_rel=1e-10, tol_feas=1e-10); bd = {}

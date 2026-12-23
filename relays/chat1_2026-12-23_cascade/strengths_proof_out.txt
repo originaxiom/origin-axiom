@@ -1,0 +1,5 @@
+the two forms of H, and H below the bound, in 20 random cases of size 12: True
+-1 as -1: |M|^2 at 60, 180, 300 degrees: [p**2 + p*q + q**2, (p - q)**2, p**2 + p*q + q**2] -> the largest is p^2+pq+q^2
+-1 as +1, s = 1: |N + ic|^2 at 0 degrees: m**2 ; at 120 and 240 minus m^2: 3*m*(m - 1) (negative for m < 1, that is for p, q > 0)
+the vector: T v = Mv/|M| with M = |M| diag(e^{i phi}, e^{-i phi}) and v = (x, y) > 0 forces x = y and T with zero diagonal: from z = (e^{i phi}-t0) x/y = (e^{i phi}+t0) y/x,
+   imaginary part: sin(phi) (x/y - y/x) = 0, so x = y; then t0 = 0. T exchanges U's two eigenvectors: the permutations of three things, for every p and q.

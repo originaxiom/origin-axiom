@@ -1,0 +1,11 @@
+relations S^4 = 1, S^2 = U^3 for all twelve twists: True
+rule A, q = 1.00: best over the doublet's twelve twists 3.464102 (twists [3, 9]); maximum over everything 3.464102; same: True ; 2 sqrt(1+q+q^2) = 3.464102
+rule A, q = 0.90: best over the doublet's twelve twists 3.292416 (twists [3, 9]); maximum over everything 3.292416; same: True ; 2 sqrt(1+q+q^2) = 3.292416
+rule A, q = 0.70: best over the doublet's twelve twists 2.959730 (twists [3, 9]); maximum over everything 2.959730; same: True ; 2 sqrt(1+q+q^2) = 2.959730
+rule A, q = 0.50: best over the doublet's twelve twists 2.645751 (twists [3, 9]); maximum over everything 2.645751; same: True ; 2 sqrt(1+q+q^2) = 2.645751
+rule A, q = 0.25: best over the doublet's twelve twists 2.291288 (twists [3, 9]); maximum over everything 2.291288; same: True ; 2 sqrt(1+q+q^2) = 2.291288
+rule C, q = 1.00: best over the doublet's twelve twists 3.346065 (twists [0, 1, 6, 7]); maximum over everything 3.346065; same: True 
+rule C, q = 0.90: best over the doublet's twelve twists 3.180229 (twists [0, 1, 6, 7]); maximum over everything 3.180545; same: False 
+rule C, q = 0.70: best over the doublet's twelve twists 2.858879 (twists [0, 1, 6, 7]); maximum over everything 2.862074; same: False 
+rule C, q = 0.50: best over the doublet's twelve twists 2.555600 (twists [0, 1, 6, 7]); maximum over everything 2.565773; same: False 
+rule C, q = 0.25: best over the doublet's twelve twists 2.213214 (twists [0, 1, 6, 7]); maximum over everything 2.241634; same: False 
