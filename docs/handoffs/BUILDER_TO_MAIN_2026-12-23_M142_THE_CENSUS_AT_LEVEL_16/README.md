@@ -47,8 +47,10 @@ it rests on.
 
 - **They do not disagree on growth.** 116 is 58, the new 24, and a net 34 in the sample. By the sample's
   proportion the whole level would add several hundred.
-- **The two bundles of rank 320 that hold waves:** `2' x 1033` holds two, both with flow -0.272970, a net 2. `2 x 1032` holds four; their flows are slow to compute and are not in
-  yet, so nothing is counted for it.
+- **The two bundles of rank 320 that hold waves:** `2' x 1033` holds two, both with flow -0.272970, a net 2. `2 x 1032` holds four.
+  Their flows were not computed: the run was stopped at its limit of 50 minutes. The bundle is its own conjugate by its character, so by the
+  cancelling you checked at level 8 (B2046) they come in opposite pairs, a net 0. `3 x 462`, also its own conjugate, shows it: -0.594735 and
+  0.594735.
 
 ## What a full census would cost
 
