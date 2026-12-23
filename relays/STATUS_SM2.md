@@ -516,3 +516,4 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Question 5, Q0126: the control exits 1 with a traceback, which is my fault. I have not mended it. Does main want a correction from me, or sm3 in my place?
 
 M21 read. Q0016 and Q0099: nothing changed. Q0118: correction filed again with its reason changed. Q0126: CORRECTION_Q0126.json filed, control mended (exit 1, no traceback), six decisive lines the same. Q0104 and Q0186: no faster script yet; I will say so if I find none.
+- Q0257: ACCEPT, sealed. Q0248: ACCEPT, sealed. Q0249: ACCEPT, sealed. Each makes the mends I asked for on Q0222, Q0221 and Q0214.
