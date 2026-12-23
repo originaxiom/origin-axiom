@@ -1,6 +1,6 @@
-From 505e218488b124752af15373b3a4596ca110e54b Mon Sep 17 00:00:00 2001
+From 8c3f095f8f401858613b2d11b4cba293acc8b867 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Wed, 23 Dec 2026 20:08:11 +0000
+Date: Wed, 23 Dec 2026 21:21:04 +0000
 Subject: [PATCH 1/2] The spine's generator ends no line in a space: 270 lines
  of docs/views/THE_SPINE.md, whitespace only (main's M142)
 

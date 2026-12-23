@@ -1,4 +1,4 @@
-From 8e19445e489e3ed1524f91f1a7102d5a18f83601 Mon Sep 17 00:00:00 2001
+From 3fa6f6be852514320de582a24cf33b7b83f46053 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
 Subject: [PATCH 2/2] M141: the zero modes over a level:
@@ -21,13 +21,13 @@ Subject: [PATCH 2/2] M141: the zero modes over a level:
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index f0bd6f492..00aca0db9 100644
+index 144d43ac3..40bd29f73 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,19 @@
  # Changelog
  
-+## S307p THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
++## S307r THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
@@ -41,19 +41,19 @@ index f0bd6f492..00aca0db9 100644
 +- **The census at level 8** is B2046's. The expectations were committed first.
 +- **Tests:** `tests/test_wave_census_m141.py`, fourteen; level 8's census itself is not run there.
 +
- ## S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-23)
+ ## S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)
  
- - **B2047** (PROVED for its checks; numerical; data-free): Shimura's two-value law (c(m pi^2)/c(m) = u (A + B (m/pi)), B = +-1) at every prime tested; of all rational weight-2 newforms at levels 2^a 3^b <= 2000 only 24a's twist class fits; Waldspurger over Q (the ratio 64 to 1e-8) and over Q(sqrt-3) with the bundle's own norm (integers; 72 = 8 x 9 at 4N = 127); the central values sqrt(p) L(E_K x pi, 1) = 4.1977371588 at p = 7, 19, 31, 43, and 9 times that at 127, a Tate-Shafarevich group of order 9; the doublets' waves lift the curve, the triplet's pair its twists by sqrt-3. **The sealed answer** (SHA-256 370dca01...9179, committed in S307j) is published byte for byte in its folder; **agy-002's blind M104 found the same** (harvest row 2124), with one label off (an isogenous model) and first on the triplet.
+ - **The rule** sealed in S307q (SHA-256 `ad47f180715cd4c133f8d4e8b94611077743c0d4dde93a34b55efbf10aaad0d2`) is published byte for byte: `relays/THE_COMPARISON_RULE_B1949_2026-12-23.md`. It compares B1949's relations at orders 10 and 15 with data through X = (m_e/m_d)/(m_mu/m_s), in which the third generation cancels (no held-out target read) and each factor is within one sector (no scale chosen); order 5 is a control, decided already by B1698; a band of a factor of 2; one line for each outcome, accepted by the author.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index fa6c5ff39..07d9be655 100644
+index 8c03039c7..3ac8518cf 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22297,3 +22297,12 @@
- **Why it matters.** The waves of the figure-eight are not only geometry: some of them are arithmetic of a classical kind, and two independent routes agree on which.
+@@ -22313,3 +22313,12 @@
+ **Why it matters.** The expected answer is written down in advance: a failure, which would close one old route cleanly.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307p)
++## 2026-12-23 — A tool to hear the next level (S307r)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
@@ -62,22 +62,22 @@ index fa6c5ff39..07d9be655 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 23b21a512..470c78dde 100644
+index fbf28e230..8fe48381c 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -113,6 +113,7 @@
+@@ -114,6 +114,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307p THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
++- “S307r THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
+ - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
+ - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
  - “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
- - “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
+@@ -121,7 +122,6 @@
  - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
-@@ -120,7 +121,6 @@
+ - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
  - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
- - “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
- - “S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)”
--- “S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
+-- “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
  
  ## The latest campaign line
  

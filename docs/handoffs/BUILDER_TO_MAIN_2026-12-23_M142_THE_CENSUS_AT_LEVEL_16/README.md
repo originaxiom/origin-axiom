@@ -43,12 +43,12 @@ it rests on.
 |---|---|---|
 | 4 | 6 | 6 |
 | 8 | 24 | 58 |
-| 16 | **48,** if the sign rule misses none; at least 48 in any case | **at least 114** |
+| 16 | **48,** if the sign rule misses none; at least 48 in any case | **at least 116** |
 
-- **They do not disagree on growth.** 114 is 58, the new 24, and a net 32 in the sample from the bundles up to rank 160. By the sample's
+- **They do not disagree on growth.** 116 is 58, the new 24, and a net 34 in the sample. By the sample's
   proportion the whole level would add several hundred.
-- **Not in it:** the two bundles of rank 320 that hold waves, `2 x 1032` with four and `2' x 1033` with two. Their waves all leave zero; their flows
-  are slow to compute and are not in yet.
+- **The two bundles of rank 320 that hold waves:** `2' x 1033` holds two, both with flow -0.272970, a net 2. `2 x 1032` holds four; their flows are slow to compute and are not in
+  yet, so nothing is counted for it.
 
 ## What a full census would cost
 
