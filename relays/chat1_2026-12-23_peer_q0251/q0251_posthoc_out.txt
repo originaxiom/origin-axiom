@@ -1,0 +1,4 @@
+coordinates (0, 9) of the seven h_r: [(0, 0), (0, 0), (0, 2), (0, 0), (1, 1), (0, 0), (0, 0)]
+depth  6: the general point is on the surface True and stays on it True; all 18 coordinates equal h_r: [True, True, True, True, True, True, True]; the plant passes: False
+depth 12: the general point is on the surface True and stays on it True; all 18 coordinates equal h_r: [True, True, True, True, True, True, True]; the plant passes: False
+depth 13: the general point is on the surface True and stays on it True; all 18 coordinates equal h_r: [True, True, True, True, True, True, True]; the plant passes: False
