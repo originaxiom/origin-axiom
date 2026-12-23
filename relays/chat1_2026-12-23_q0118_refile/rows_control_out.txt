@@ -1,0 +1,2 @@
+control: c moved by 1e-3 at 3.1i: largest imaginary part of the traces 1.1e-02, spread of beta 2.9e-03
+DECISIVE: the traces are real at 3.1i: False
