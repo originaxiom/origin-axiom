@@ -2292,3 +2292,6 @@
 {"at": "2026-12-23T00:51:18Z", "branch": null, "card": "Q0217", "text": "Q0217 at banking: V2 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
 {"at": "2026-12-23T00:51:18Z", "branch": null, "card": "Q0218", "text": "Q0218 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-23T00:51:18Z", "branch": null, "card": "Q0222", "text": "Q0222 RETURNED (the banking verdicts: RETURN and RETURN)"}
+{"at": "2026-12-23T00:58:59Z", "branch": null, "card": "Q0252", "text": "Q0252 REPRODUCED (deciding: True)"}
+{"at": "2026-12-23T00:58:59Z", "branch": null, "card": "Q0253", "text": "Q0253 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-23T00:58:59Z", "branch": null, "card": "Q0252", "text": "Q0252 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}

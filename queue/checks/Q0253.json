@@ -103,5 +103,32 @@
  "deciding": false,
  "waits_on": [],
  "premises_refiled": [],
- "firewall": []
+ "firewall": [],
+ "rerun": {
+  "status": "RETURNED_AT_INTAKE",
+  "reasons": [
+   "the decisive lines are 2 with hash b0be7d5200db7e89; the card says 2 with c8fc1a5b6b602248"
+  ],
+  "commit": "2eb3e4fbc003d9ffbe0dc7a63ea19c2e5e1e0f11",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 1.5,
+  "output_sha256": "b0be7d5200db7e89",
+  "decisive": {
+   "lines": 2,
+   "sha256": "b0be7d5200db7e89"
+  },
+  "decisive_lines": [
+   "DECISIVE: N=9,27,81 exhaustive Phi_1/tau_1 errors=0/0 across all 470097 admissible triples; non2z_k1_fails=[108, 2916, 78732]; N81 orbits 11664/10368/3888={'N81_11664_phi1_5_32_59': [True, True], 'N81_10368_phi1_self_11': [True, 11], 'N81_3888_tau1_1_55_28': [True, True]}; out_sha=452beae8baf0ceeb",
+   "DECISIVE: O16_tower N27=144x2 N81=1296x6 N243=1296x6 all_iso=True; N243_sample_k2_err=0/13333, 2z_err=0/40000"
+  ]
+ }
 }
