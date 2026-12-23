@@ -1,4 +1,4 @@
-From a3fb287dbb38d4e9fd7b156381b3f6ff083a8428 Mon Sep 17 00:00:00 2001
+From bdea4e3c4e4a805abf8dfe0ca581c3419fac786b Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
 Subject: [PATCH 2/2] M141: the zero modes over a level:
@@ -21,13 +21,13 @@ Subject: [PATCH 2/2] M141: the zero modes over a level:
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 8b3fec5fa..fe69e5454 100644
+index b47a2f745..e8722ffd2 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,19 @@
  # Changelog
  
-+## S307s THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
++## S307u THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
@@ -41,19 +41,19 @@ index 8b3fec5fa..fe69e5454 100644
 +- **The census at level 8** is B2046's. The expectations were committed first.
 +- **Tests:** `tests/test_wave_census_m141.py`, fourteen; level 8's census itself is not run there.
 +
- ## S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)
+ ## S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)
  
- - **B2048** (NEGATIVE for the reading under test, by its own sealed rule; numerical; data-free): the builder's census at level 16 (M142, its expectations committed first) and the web seat's LIST C (A145, committed before any solve) name the same 24 bundles by the mirror's sign rule; main tested the ten of rank 10 itself (the builder's matrices unitary to 2e-15, the knot's relation to 8e-13, irreducible, a^8 acting, so new at level 16; the singlet from main's own table) and turned them with the record's solver: each holds a zero mode at most 8.5e-5 under every turn, the next value above 0.7. The count goes 1, 6, 24, 48 (main's own: 1, 6, 23, 33). By the rule sealed in S307k and the reading fixed with B2046, one was enough: the reading of the protected waves over all the finite quotients as the object's particles falls. What stands: the waves and the sign rule that finds them, seen at three levels and proved at none (its proof, the builder's index, is with agy-002, M107).
+ - **B2050** (PROVED, a theorem; data-free): for a flat unitary bundle the mirror keeps, with a lift and no wall, trace m = -S/2 on the square-integrable Dirac zero modes, by the index theorem of Atiyah, Patodi and Singer on the Gieseking quotient. The builder's proof (version 2, its five gaps, named by agy-002's M107, closed); checked by the builder's `index_proof_check.py` run on main, by main's own check of the sum that carries the sign (z(0) = 1 to 40 digits), and on the waves by the builder (192 bundles) and agy-002's own code (20). From the characters alone: at least 24 protected waves at level 8 and 48 at level 16. The registry's row T-MIRRORS-INDEX; the law map's row; B2042's law-map note brought up to date by B2047. Notes M147 (the builder), M111 (agy-002).
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index c02481531..f47450d61 100644
+index c28efeed6..590ab687b 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22321,3 +22321,12 @@
- **Why it matters.** It is a clean answer to a question asked in advance, and it leaves something better than it removes: a law that says where these waves are before they are computed.
+@@ -22345,3 +22345,12 @@
+ **Why it matters.** The record now knows why the waves are where they are, not only that they are there.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307s)
++## 2026-12-23 — A tool to hear the next level (S307u)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
@@ -62,22 +62,22 @@ index c02481531..f47450d61 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index de688bf65..c6ee52e92 100644
+index dd7cbec44..e06e11946 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -117,6 +117,7 @@
+@@ -118,6 +118,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307s THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
- - “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
++- “S307u THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
+ - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
+ - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
+ - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
+@@ -125,7 +126,6 @@
  - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
  - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
-@@ -124,7 +125,6 @@
- - “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
- - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
- - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
--- “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
+ - “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
+-- “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
  
  ## The latest campaign line
  

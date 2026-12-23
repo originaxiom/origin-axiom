@@ -27,27 +27,30 @@ def slash(p):
     return sum(ETA[i, i] * p[i] * G[i] for i in range(4))
 
 
-def toy(left, right, lift):
-    """a finite stand-in for D3 and m: `left` and `right` zero modes with m = +1 and -1, and `lift` pairs at +-lambda that m swaps"""
+def toy(plus, minus, lift):
+    """a finite stand-in for D3 and m: `plus` and `minus` zero modes with m = +1 and -1, and `lift` pairs at +-lambda that m swaps
+    [2026-12-23, after agy-002's M108: the two were called left and right, which on M/T is the wrong way round]"""
     lam = rng.uniform(0.5, 2, lift)
-    d3 = np.diag(np.concatenate([np.zeros(left + right), lam, -lam])).astype(complex)
+    d3 = np.diag(np.concatenate([np.zeros(plus + minus), lam, -lam])).astype(complex)
     m = np.zeros_like(d3)
-    m[:left, :left], m[left:left + right, left:left + right] = np.eye(left), -np.eye(right)
-    a, b = left + right, left + right + lift
+    m[:plus, :plus], m[plus:plus + minus, plus:plus + minus] = np.eye(plus), -np.eye(minus)
+    a, b = plus + minus, plus + minus + lift
     m[a:b, b:], m[b:, a:b] = np.eye(lift), np.eye(lift)
     u, _ = np.linalg.qr(rng.normal(size=d3.shape) + 1j * rng.normal(size=d3.shape))
     return u @ d3 @ u.conj().T, u @ m @ u.conj().T
 
 
-def massless(d3, m=None):
-    """(left, right): the solutions at a light-like momentum with D3 = 0, by the sign of g5; with m, only those kept by g5 (x) m"""
+def solutions(d3, p, m=None):
+    """(left, right): the solutions at the momentum p by the sign of g5, for a light-like p; at rest, (all of them, 0). With m, only
+    those kept by g5 (x) m"""
     n = len(d3)
-    p = np.array([1.0, *(lambda v: v / np.linalg.norm(v))(rng.normal(size=3))])
     op = np.kron(slash(p), np.eye(n)) + np.kron(G5, 1j * d3)                         # i D3: hermitian D3, in this signature
     if m is not None:
         op = np.vstack([op, np.eye(4 * n) - np.kron(G5, m)])
     _, s, vh = np.linalg.svd(op)
     ker = vh[s.size - (s < 1e-9).sum():].conj().T if len(op) == 4 * n else vh[(s > 1e-9).sum():].conj().T
+    if abs(p[1:]).max() == 0:
+        return ker.shape[1], 0
     hands = np.linalg.eigvalsh(ker.conj().T @ np.kron(G5, np.eye(n)) @ ker) if ker.shape[1] else np.array([])
     return int((hands < 0).sum()), int((hands > 0).sum())
 
@@ -63,9 +66,14 @@ def main():
         kernel = np.kron(G[0], np.eye(n)) @ (np.kron(slash(p), np.eye(n)) + np.kron(G5, 1j * d3))
         s = np.kron(G5, m)
         assert np.allclose(s.conj().T @ kernel @ s, kernel)
-        whole, half = massless(d3), massless(d3, m)
+        light = np.array([1.0, *(lambda v: v / np.linalg.norm(v))(rng.normal(size=3))])
+        whole, half = solutions(d3, light), solutions(d3, light, m)
         assert whole[0] == whole[1] == l + r and half == (r, l)
         print("   zero modes %d + %d: on M left %d, right %d; on M/T left %d, right %d" % (l, r, *whole, *half))
+        for lam in np.linalg.eigvalsh(d3)[len(d3) - k:]:            # a pair at +-lambda, at rest: four states on M, two on M/T
+            rest = np.array([lam, 0, 0, 0])
+            assert solutions(d3, rest) == (4, 0) and solutions(d3, rest, m) == (2, 0)
+    print("   and each pair at +-lambda, at rest: 4 states on M, two massive particles; 2 on M/T, one massive particle with both hands")
     print("2. the census's waves: on M every wave gives both hands; on M/T the hand is m's sign, and right - left is m's trace")
     for f in sys.argv[2:4]:
         d = json.loads(pathlib.Path(f).read_text(encoding="utf-8"))

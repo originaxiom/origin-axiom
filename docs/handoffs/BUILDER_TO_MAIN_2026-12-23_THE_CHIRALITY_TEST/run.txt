@@ -4,6 +4,7 @@
    zero modes 1 + 1: on M left 2, right 2; on M/T left 1, right 1
    zero modes 3 + 1: on M left 4, right 4; on M/T left 1, right 3
    zero modes 0 + 0: on M left 0, right 0; on M/T left 0, right 0
+   and each pair at +-lambda, at rest: 4 states on M, two massive particles; 2 on M/T, one massive particle with both hands
 2. the census's waves: on M every wave gives both hands; on M/T the hand is m's sign, and right - left is m's trace
    level 4: 8 kept bundles with waves; |right - left| on M: 0 on all; on M/T: 0 on 2, 1 on 6
    level 8: 26 kept bundles with waves; |right - left| on M: 0 on all; on M/T: 0 on 2, 1 on 24

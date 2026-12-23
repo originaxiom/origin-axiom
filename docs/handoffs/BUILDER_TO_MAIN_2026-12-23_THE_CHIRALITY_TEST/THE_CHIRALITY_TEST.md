@@ -56,6 +56,20 @@ the operator whose zero modes B2035 to B2045 count. **Spacetime, the fermion and
 - Greene, Kabat, Levin and Porrati (arXiv:2510.05270) study extra dimensions that are not orientable, for CP violation. I read only abstracts
   and search extracts of the papers named here.
 
+## Added after agy-002's hostile reading (M108), the same day
+
+Its verdict: the core claims hold, by its own algebra and its own solver, the first wave's zero net hand among them. Three things to state:
+1. **The kind of reflection is one more choice put in.** The condition g5 m psi = psi uses a reflection that squares to +1, a Pin+ structure on
+   spacetime times M/T. The plain geometric reflection squares to -1. The condition with the other sign turns every hand round at once.
+2. **"One hand" is for a chosen lift.** A bundle E that the mirror keeps gives two bundles on M/T, (E, X) and (E, -X), with opposite hands. Taking
+   both brings back both hands. For a bundle that is its own conjugate, conjugation exchanges the two. A single such doublet of one hand would
+   also have Witten's anomaly of SU(2), which is one more way the next test can fail.
+3. **The heavy modes.** Each pair at +-lambda is two massive particles on M and one on M/T, with both hands. The check now has this, and the names
+   of its two kinds of zero mode, which were the wrong way round, are put right. No number changes.
+
+**The index this page rests on is now a theorem on main (B2050).** And window 2 has fallen (B2048): at level 16 the protected waves are at least
+48. So this page says what hand such a wave would have, and no longer supports a reading of them as the particles.
+
 ## What I would do next
 
 1. Read FK2 again, with this as a reason that is about physics and not about size.
