@@ -1,0 +1,5 @@
+1. patterns of eighth-root spectra of Spin(10) x U(1), up to rotation: 113
+2. the lift that keeps the wave: A A B has multiplicities (3, 3, 2, 1, 1, 3, 2, 1), on the list: False ; |tr|^2 of g, g^2, g^4: (4, 16, 0) ; patterns on the list with these: [(1, 2, 2, 2, 1, 2, 4, 2)]
+3.    of 5120 elements: 3072 with eighth-root spectra, of which 2080 fail; A itself has one: True
+2. the other lift: A A B has multiplicities (2, 3, 1, 1, 2, 3, 3, 1), on the list: False ; |tr|^2 of g, g^2, g^4: (4, 16, 0) ; patterns on the list with these: [(1, 2, 2, 2, 1, 2, 4, 2)]
+3.    of 5120 elements: 3072 with eighth-root spectra, of which 2080 fail; A itself has one: True
