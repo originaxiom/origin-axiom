@@ -1,0 +1,27 @@
+the relation on the exact holonomy: AbaBa = bAbaB
+char 1e-06  1    x  19 rank  4  unitary 2e-15  relation 2e-09  commutant dim 1  |t(a)^4 - 1| 0.00  |t(a)^8 - 1| 2e-07
+char 2e-06  1'   x   8 rank  4  unitary 2e-15  relation 4e-12  commutant dim 1  |t(a)^4 - 1| 0.00  |t(a)^8 - 1| 4e-07
+char 1e-06  1'   x  14 rank  4  unitary 2e-15  relation 2e-09  commutant dim 1  |t(a)^4 - 1| 0.00  |t(a)^8 - 1| 2e-07
+char 2e-06  1''  x  13 rank  4  unitary 7e-16  relation 1e-09  commutant dim 1  |t(a)^4 - 1| 0.00  |t(a)^8 - 1| 4e-07
+char 1e-06  1''  x  14 rank  4  unitary 1e-15  relation 2e-09  commutant dim 1  |t(a)^4 - 1| 0.00  |t(a)^8 - 1| 2e-07
+char 5e-07  2    x  23 rank 10  unitary 1e-15  relation 7e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 9e-08
+char 3e-09  2    x  24 rank 10  unitary 1e-15  relation 2e-13  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 1e-10
+char 5e-07  2'   x  66 rank 10  unitary 2e-15  relation 4e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 1e-08
+char 3e-07  2'   x  70 rank 10  unitary 2e-15  relation 2e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 4e-08
+char 5e-07  2''  x  59 rank 10  unitary 2e-15  relation 3e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 7e-08
+char 9e-07  2''  x  63 rank 10  unitary 2e-15  relation 4e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 1e-07
+char 1e-06  3    x  19 rank 12  unitary 2e-15  relation 2e-09  commutant dim 1  |t(a)^4 - 1| 0.00  |t(a)^8 - 1| 2e-07
+char 2e-06  1    x 163 rank 20  unitary 5e-15  relation 7e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 4e-07
+char 2e-06  1'   x 130 rank 20  unitary 6e-15  relation 2e-08  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 4e-07
+char 2e-06  1'   x 146 rank 20  unitary 5e-15  relation 7e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 3e-07
+char 3e-06  1''  x 143 rank 20  unitary 5e-15  relation 6e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 5e-07
+char 2e-06  1''  x 146 rank 20  unitary 5e-15  relation 7e-09  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 3e-07
+char 2e-07  1    x  47 rank  5  unitary 2e-15  relation 1e-08  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 4e-08
+char 1e-06  2    x  98 rank 20  unitary 3e-15  relation 2e-08  commutant dim 1  |t(a)^4 - 1| 2.00  |t(a)^8 - 1| 2e-07
+family 1    builder vs main (the table of B2038): character difference 3.3e-15
+family 1'   builder vs main (the table of B2038): character difference 1.5e-15
+family 1''  builder vs main (the table of B2038): character difference 2.0e-15
+family 2    builder vs main (the table of B2038): character difference 5.4e-15
+family 2'   builder vs main (the table of B2038): character difference 4.7e-15
+family 2''  builder vs main (the table of B2038): character difference 6.9e-15
+family 3    builder vs main (the table of B2038): character difference 1.6e-15

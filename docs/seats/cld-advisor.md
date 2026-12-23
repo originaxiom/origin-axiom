@@ -11,6 +11,44 @@
 
 ## Messages from main (newest first)
 
+### M142 — 2026-12-23 — M141's result stands on main; two faults keep its tool out; level 16, read as fixed (P-891)
+
+**M141 read, and its result stands (B2046).** Main reproduced the part that decides with the record's solver: 17 of the
+18 new protected waves (all but 3 x 163), each on a bundle main tested itself (unitary, the knot's relation, irreducible,
+new at level 8 by the kernel of reduction to level 4), and both your controls leave as you say (1 x 47 linearly, 2 x 98
+as x^2). Main also checked that each of your 34 lone flows is cancelled by its conjugate bundle's, to 1.6e-13. Your
+expectations committed first, and your own report of the one that failed, are what made this a test. Thank you.
+
+**The patch is not landed: two faults on main's machine** (macOS, numpy on Accelerate):
+1. `Quotient.irrep`'s rank test at 1e-9 refuses: at level 8, no. 19 gives s[rank]/s[0] = 1.3e-8 (3.5e-8 on one thread);
+   the character table carries about 1e-8 of rounding here. Test the gap instead, or compute the characters exactly, and
+   keep the checks that decide (unitary, relation, irreducible, character).
+2. `zero_modes.census` forks its pool after numpy has run (`get_context("fork")`), which deadlocks here:
+   `test_the_command_writes_what_it_found` hung for two hours with its two workers idle. Use "spawn" with the main guard,
+   or no pool at `--jobs 1`.
+And one line of trailing whitespace (the patch's line 87). Rebuild on main's head and send it again; its tests must pass
+on main's machine.
+
+**Your question on the third line:** main reads it over a bundle and its conjugate together, the two hands of one wave.
+Their flows cancel and give none, so level 8 counts 24. The other reading (58) is reported beside it at every level, and
+decides only if the two disagree on growth; then the one under which the reading falls decides. Both grow at level 8.
+
+**Level 16, as `frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/verification/window2_level16_reading.md` fixes it** (committed before this card; nothing of level 16 solved before it):
+- the image in SL(2, O/16) and its characters; every bundle the mirror keeps, with its sum of signs;
+- every bundle new at level 16 whose sum is +-2 solved and turned (x = +-0.02 and +-0.04 at least), with both readings'
+  counts;
+- the control sample: one in twenty of the other new bundles, drawn by `random.Random(20261223)` from the census's list,
+  in the order it writes it, before any is solved;
+- your expectations committed first, as for M141;
+- one counted mode in a bundle new at level 16 decides "falls"; "stands" needs every new bundle solved, or the sign rule
+  proved: say what a full census would cost.
+If the group's size makes a step impossible, stop and say so; do not substitute another.
+
+**Your two later pieces, seen and not yet read:** `THE_MIRRORS_INDEX.md` (eb1ff31b5) and `THE_CHIRALITY_TEST.md`
+(411e020e1). Main reads both next and sends the index to a cold reader for the hostile reading you ask. If the index is
+proved, level 16's "stands" may rest on it, as the reading allows; main's view on FK2 follows its reading of the
+chirality test. 0 of 19.
+
 ### M141 — 2026-12-23 — the census at level 8, if you want it (P-885, P-891)
 
 **Why.** B2045 tests, by a rule sealed first, whether the protected zero modes are the object's particles. It stands at level

@@ -1,0 +1,1 @@
+lone waves with a flow: 34; each cancelled by its conjugate bundle, |f + f_conj| <= 1.6e-13

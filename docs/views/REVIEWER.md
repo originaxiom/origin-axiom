@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1742** |
-| words of findings prose | **1,608,834** |
+| research arcs with findings | **1743** |
+| words of findings prose | **1,610,294** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1742** (100.0 %) |
+| arcs carrying an authored verdict | **1743** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1235 |
+| PROVED | 1236 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2045`** (1452 words, 0 locks)  
-“THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two routes) leave zero at once, while every single wave (the family doublets, the second wave's kind, the theta of x^2) has flow 0 and stays at eigenvalue 0 for every turn up to 0.04 and beyond, then leaves at a wall; the walls, where a part's cusp frequency reaches zero, are predicted from the cusp phases and found (ten of ten), and the six singles are two continuous zero modes each meeting the level's bundles in the three doublets of 2T; so, by the rule sealed before the run, the reading of the waves as the object's particles stands at level 4 (one protected wave at level 2, six at level 4) and now needs level 8. 0 of 19.”  
-`B2045_the_single_waves_stay_at_zero_when_the_knots_holonomy_turns_and_the_pairs_do_not_so_by_the_rule_fixed_first_the_waves_as_particles_stand_at_level_four/FINDINGS.md`
+**PROVED — `B2046`** (1460 words, 0 locks)  
+“AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the count is at least 23 (24 by the builder's census, in 8 families); by the rule sealed first, the reading of the waves as particles now stands only if level 16 adds none”  
+`B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

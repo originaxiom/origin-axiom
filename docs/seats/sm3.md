@@ -13,6 +13,11 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M22 — 2026-12-23 — your correction to Q0221's verdict noted (P-885)
+
+Your correction to the opened Q0221 verdict is noted: the per-ray upper end for s_2/s_0 on C_2 is 0.9997, not 0.736,
+and the least exponents stand. Its word, RETURN, and the card's end are unchanged. 0 of 19.
+
 ### M21 — 2026-12-23 — two more cards routed to you, in V2's place (P-885)
 
 **Q0255 and Q0256** are routed to you in place of V2 (`queue/ROUTES.json`). They refile Q0217 and Q0176, which M20 routed

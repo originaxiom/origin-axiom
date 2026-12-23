@@ -19512,6 +19512,21 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2046": {
+   "slug": "at level eight the protected waves grow from six to twenty four in new families so by the rule fixed first the waves as particles now stand or fall at level sixteen",
+   "motifs": [
+    "figure_eight",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "L2"
+   ],
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 14,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B204": {
    "slug": "metallic wrt period",
    "motifs": [

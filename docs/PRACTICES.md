@@ -1633,3 +1633,20 @@ not yet planted.
 longer needs its own plants. A catch rate is only worth what the ledger is: a ledger written after the verdicts could be
 fitted to them. Sealed first and opened after, it cannot, and a round with no plant is sealed all the same, so the seals
 do not say which rounds had plants.
+
+## A reading is fixed before the computation it governs, and a result may land before its tool — MANUAL (adopted 2026-12-23, B2045 and B2046)
+
+**The rule:** a rule that decides whether a reading stands is fixed before the run that decides it. When the run is main's
+own, the rule is sealed by its SHA-256 in a commit of its own and published with the arc (B2045: the rule for which waves
+count as particles, sealed in S307k before the first turn). When a seat computes, the reading may instead be committed
+in plain words before the card that asks for the computation, so that the seat reads how its answer will be read
+(B2046: how level 16 is to be read, committed with B2046 before M142). Either way the record says what was seen before
+the rule was fixed, and a later ambiguity is closed by the reading under which the claim falls.
+
+**A seat's result and its tool land apart when they must.** A result may land on main's own recomputation of its deciding
+part, with the seat's outputs copied beside it and hashed, while the seat's tool waits for a fault to be mended: a tool
+lands only when its tests pass on main's machine (B2046: the builder's census of level 8 landed on 17 of its 18 deciding
+bundles recomputed by the record's solver; its tool's rank test and its forked pool failed here, M142).
+
+**Why it exists.** A reading chosen after the numbers can be fitted to them, and a tool that passes only where it was
+written is not yet a tool of the record's.

@@ -17,7 +17,7 @@
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
 2. **The wave** (new, 2026-12-23; B2035 to B2038, B2040 to B2042). One exact massless wave with no parameter in it has the figure-eight's group as its exact symmetry group. Seen from it, its sixteen kin split
    1 + 5 + 10. Given one reading, that these are a generation's states, keeping the wave and commuting with the meridian's bare permutation leaves the Standard Model's group.
-   With the meridian's own phases it is not in Spin(10) under that reading, so the step costs one more choice (B2044); in fact no matching puts the knot's true action there, and the true meridian has five different eigenvalues on the five, so only a torus commutes with it (A139, verified). The other reading, that the protected waves are the particles, stands at level four by a rule fixed first (B2045: six protected waves, two families of three) and needs level eight; only with it could it stand in place of the level's postulate and most of the four bits. The independent, blind computation is made and agrees, but for the flow's size, still to be reconciled; the hostile reading is made (above). Next: the waves at the next level of the prime 2. A second wave, in the family doublet, is known in closed form too
+   With the meridian's own phases it is not in Spin(10) under that reading, so the step costs one more choice (B2044); in fact no matching puts the knot's true action there, and the true meridian has five different eigenvalues on the five, so only a torus commutes with it (A139, verified). The other reading, that the protected waves are the particles, stood at level four by a rule fixed first (B2045: six protected waves, two families of three); at level eight the count grows to twenty-four, in eight families (B2046), so by the same rule it now stands only if level sixteen adds none; only with it could it stand in place of the level's postulate and most of the four bits. The independent, blind computation is made and agrees, the flow's size included (its first value carried a sign slip of its own); the hostile reading is made (above). Next: level sixteen, read as fixed before it is computed. A second wave, in the family doublet, is known in closed form too
    (B2040); three kinds beside the neutral one are possible, and all three exist (B2042). At the next level eight of 140 bundles carry waves, ten in all,
    six of them of the two known kinds. The waves of sqrt2 and sqrt6 exist too, at deeper levels, and four of the level-4 waves, the
    family triplet's two among them, come from no Hecke character of any extension a level of 2 and 3 allows (B2041, B2042). Then the couplings between the waves on the figure-eight itself, where no modulus enters.
@@ -32,8 +32,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1742 |
-| … PROVED | 1235 |
+| arcs with a verdict file | 1743 |
+| … PROVED | 1236 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -43,13 +43,14 @@
 | … “OWNER” | 0 |
 | … “DONE” | 558 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2120 |
+| harvest rows (the last number) | 2123 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2046 | PROVED | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the…” |
 | B2045 | PROVED | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two r…” |
 | B2044 | PROVED | “THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase…” |
 | B2043 | PROVED | “REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own…” |
@@ -61,7 +62,6 @@
 | B2037 | PROVED | “THE WAVE CARRIES A FLOW ROUND THE KNOT (PROVED for its checks; data-free; nothing free in it): the current of the figure-eight's zero mode has, through the fibre surface and per unit norm, the flux 3 Gamma(1/3)^6/(8 2^(…” |
 | B2036 | PROVED | “SEEN FROM THE WAVE, THE SIXTEEN SPLIT 1 + 5 + 10 (PROVED for its checks; data-free; one reading stated and not derived): the figure-eight's group keeps the wave, moves the other five odd theta characteristics as D_5, an…” |
 | B2035 | PROVED | “THE FIGURE-EIGHT IS THE EXACT SYMMETRY GROUP OF ONE WAVE (PROVED for its checks; data-free; the wave's formula is the agy lane's): over the Eisenstein integers the odd theta spinor of the form x^2 with characteristic at…” |
-| B2034 | PROVED | “ACTING ON ALL THE MATTER ALIKE, THE COUPLING MAKES LEPTONS AND DOWN QUARKS ONE MATRIX AGAIN (PROVED, exact; the web seat's finding, recomputed on main): inserted in 10 . 5bar . 5bar_H, B2029's operator gives down (3/2)A…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -112,6 +112,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
 - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
 - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
 - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
@@ -119,11 +120,10 @@
 - “S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)”
 - “S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
 - “S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)”
-- “S307i THE BUILDER'S ANSWER ON B1961'S FLOATS; ITS MEND APPROVED (P-885) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307n: THE TRIAL'S ROUND 1 OPENED).** The ledger sealed on 2026-11-28 is committed and matches its seal. Each bank caught 2 of 3; both passed the plant P3 (Q0010, K10), a true statement read unpinned, now marked so that it supports nothing; the peer stage 1 of 1; K7 untested, and K2, K4, K6 and K9 never planted (`relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`). Next on the frontier: the builder's level-8 census (M141), checked on main and read by the rule sealed in S307k.”
+“LATEST (2026-12-23, S307o: B2046 (PROVED for its checks; data-free)).** At level eight the protected waves grow from six to twenty-four, in new families: main's recomputation by the record's solver gives 17 of the 18 new ones, so the count is at least 23. By the rule sealed in S307k the reading of the waves as particles now stands only if level sixteen adds none; how level sixteen is read is fixed before it is computed. The builder's tool waits on two fixes (M142).”
 
 ## Completeness (nothing skipped silently)
 

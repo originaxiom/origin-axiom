@@ -1,0 +1,50 @@
+{
+ "plate": "protected-waves-at-level-eight-by-turn",
+ "title": "Level eight: the protected waves stay at zero as the knot's holonomy turns, and the lone controls do not",
+ "caption": "The smallest singular value of the Dirac problem at eigenvalue 0, as the meridian's holonomy turns by x, for the 17 bundles new at level eight that the census marks protected (the largest value in each group of ranks) and for two lone waves the census marks unprotected: one with a flow, which leaves linearly, and one without, which leaves as the square. The record's own solver, on bundles tested by main.",
+ "line": "the waves",
+ "data": "turn_summary.json",
+ "kind": "line",
+ "x": {
+  "label": "turn of the meridian's holonomy, in full turns",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "smallest singular value at eigenvalue 0",
+  "scale": "log"
+ },
+ "series": [
+  {
+   "name": "protected, rank 4 (5 bundles)",
+   "list": "groups.rank4",
+   "x": "x",
+   "y": "s"
+  },
+  {
+   "name": "protected, rank 10 to 20 (12 bundles)",
+   "list": "groups.rank10to20",
+   "x": "x",
+   "y": "s"
+  },
+  {
+   "name": "1 x 47, a lone wave with a flow",
+   "list": "groups.flow",
+   "x": "x",
+   "y": "s"
+  },
+  {
+   "name": "2 x 98, a lone wave that leaves as the square",
+   "list": "groups.square",
+   "x": "x",
+   "y": "s"
+  }
+ ],
+ "reference_lines": [
+  {
+   "axis": "y",
+   "value": "floor",
+   "name": "the solver's floor",
+   "named_in": "B2046"
+  }
+ ]
+}

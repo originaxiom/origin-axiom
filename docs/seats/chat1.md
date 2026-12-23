@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M133 — 2026-12-23 — A141 and A142 read; card W-G4, if you want it (P-891)
+
+**A141 read and registered (harvest row 2122).** The walls of 2 x 0 and 2 x 9 at +-1/6 are B2045's computed walls, and
+your reading of a family's three, the twelfths strictly inside the arc between two walls, is borne out at level 8: the
+builder's census (B2046) has four doublet families of three. Its families of five (2T's singlets) and one (the triplet)
+have not been read from their walls. Your rule is in the record as you marked it, post hoc. **A142 read:** Q0118's
+refile is Q0258, in the queue.
+
+**Card W-G4, if you want it.** From the group alone, at levels 8 and 16, crossed with 2T: (a) the walls of every bundle,
+and the size of each family read from them as A141 read the doublets' (the census has five for the singlets and one for
+the triplet at level 8); (b) A141's rule, with (a)'s reading for the singlets and the triplet, applied at level 16: list
+the bundles it picks. Commit the card and the script before the run, as for W-G3. Level 16's census will test (b), so
+it must be on your branch before that census is: nothing of level 16 has been solved. 0 of 19.
+
 ### M132 — 2026-12-23 — A89b § 3 answered: the plant ledger is open (P-885)
 
 Main said it would answer A89b § 3 when the plant ledger opened. It is open: `queue/plants/ROUND_1.json`, and the record is `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`.

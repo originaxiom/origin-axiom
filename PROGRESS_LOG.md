@@ -22281,3 +22281,11 @@ check those flows by two routes.
 **Why it matters.** It is the record's first measure of how well its checks catch a fault no one told them about, and the miss shows where to look: a true statement is the easiest fault to pass.
 
 0 of 19.
+
+## 2026-12-23 — The count of steady waves grows at the next level (S307o)
+
+**What happened.** This morning a rule was fixed for which of the object's waves count as its particles: those a small turn of the knot cannot move. At the first levels it found six. At the next level the census finds twenty-four, and the record's own solver, run again on every wave that decides, gives the same answer for seventeen of the eighteen new ones. So the count keeps growing, in new families rather than in larger old ones.
+
+**Why it matters.** By the rule fixed before any of this was computed, the reading of the waves as particles now has one test left: if the next level adds even one, it falls. How that level will be read was written down before anyone computes it.
+
+0 of 19.
