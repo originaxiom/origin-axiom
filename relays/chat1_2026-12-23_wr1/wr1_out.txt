@@ -1,0 +1,12 @@
+1. forms: 6 odd, 10 even; SL(2, F_4): 60 elements, orbits on the odd [6], on the even [10]
+   stabiliser of each odd one (order, involutions, orbits): {'(10, 5, [1, 5], [5, 5])'}
+   PLANT, an even origin: order 6, singular vectors 9 (five are needed)
+2. labels put the odd ones on the empty set and the 4-subsets: True; of the 60 permutations, in W(D_5): 10; these are the stabiliser: True; the object's own share of W(D_5): 10 of 1920
+   the meridian on the five axes: 1 fixed, determinant 1
+   what is left of Spin(10): keep the wave 24, commute with the meridian 21, both 12 (B2036: 24, 21, 12)
+3. inside SU(5), commuting with the meridian, nothing kept: 12; inside SU(16), the wave kept and the meridian: 112
+4. centre 1-dimensional, 6Y on the sixteen {-4: 3, -3: 2, 0: 1, 1: 6, 2: 3, 6: 1}; lines with a definite charge: 4 of 16, of sizes [0, 2, 2, 4]
+5. inside SU(5): permutation lift 12, a = b = -1: 8, generic 4; eighth-root phases: dimension -> how many of 64 {4: 42, 6: 14, 8: 7, 12: 1}; of 576 lifts by 24th roots, 12 at 1, all with a = b = c^2: True; PLANT a = -1, b = 1: 6
+6. keep the wave and commute with the whole image D_5: 2; is it abelian: True
+7. keep the wave's line only: 25; on it the wave's phase is minus half the trace, to 0e+00
+8. the image has 10 elements and keeps 2 independent vectors of the sixteen exactly, outside the wave on the subsets of sizes [4]; keeping them all and commuting with the meridian leaves 7
