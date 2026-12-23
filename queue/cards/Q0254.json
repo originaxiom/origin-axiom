@@ -5,7 +5,7 @@
  "commit": "1bab4c87fa22afe1e8d2fb0c8642c2f71056c374",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md",
  "title": "SL_2(GF(5)) perfection and exterior Fock Ext^even(Weil_5) unify up and down/lepton Yukawa contractions (ranks [3, 3, 2] vs 0/1000 on linear 5+5*) and force minimal level N = 30 = 2 x 3 x 5 (0 of 19)",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-23T16:25:54Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "8f7cbb1ddb5e6bf03cf31fa7409040949653b387dabd78fc25babfeab55b78e0"

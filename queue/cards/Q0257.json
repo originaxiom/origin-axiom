@@ -5,7 +5,7 @@
  "commit": "1ca8e6709dbc6813518e75a1c3a0156d9ee32521",
  "card_path": "relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md",
  "title": "Epstein-Penner 10-tetrahedron canonicalization of amphicheiral outlier s725 across all 20 <=6-tetrahedra amphicheirals and 112/112 monic 3-generator Fox-Novikov fibredness (0 of 19)",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-23T16:25:54Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "0fb8f2ce05a1c6a073e57f48cb49bfe1244a9e53191b426f5fc5457906451543"

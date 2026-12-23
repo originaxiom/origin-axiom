@@ -5,7 +5,7 @@
  "commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
  "card_path": "relays/claims/CLAIM_2026-12-08_b1974_h3_exact_and_p3_x02_cusp_growth_irreducibility.md",
  "title": "Exact B1974 H3 modular covariance proof, X_0(2) P3 cusp-growth dimension law with delta = 1/2 uniqueness threshold, and closed-form modular lambda reality formula (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-23T16:25:54Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "350d47c5508b104d9b514c2340dafbc738d7de2ee3237bb2af70276914075875"

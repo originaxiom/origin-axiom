@@ -5,7 +5,7 @@
  "commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
  "card_path": "relays/claims/CLAIM_2026-12-08_q0008_so16_kinetic_freedom_and_p2_p6_p10_global_separation.md",
  "title": "Q0008 SL(2, F_25) invariant symmetric-form freedom (15 geometric, 7 joined) and peripheral-equal vs globally separated P_2, P_6, P_10 principal-series sectors on m004 (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-23T16:25:54Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "79b0962b4f0624b3797af6717012eae28fca1a235f40b1b8f7148a41624ae2c6"
