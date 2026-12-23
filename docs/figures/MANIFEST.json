@@ -261,6 +261,21 @@
    "title": "The quantized object at (0,0,0): every odd layer splits in two"
   },
   {
+   "data": "frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/figures/wave-energy-by-turn.data.json",
+   "heard": [],
+   "line": "the wave",
+   "owner": "B2037",
+   "plate": "wave-energy-by-turn",
+   "source": {
+    "commit": "4d176eb49217754b733d921c66e7c951343aa042",
+    "file": "frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/verification/turn.json",
+    "sha256": "166c47a858c4a1eca32a87a139715fec3694a82fda6d517f9c773e65f3345f04"
+   },
+   "spec": "frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/verification/wave-energy-by-turn.plate.json",
+   "svg": "frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/figures/wave-energy-by-turn.svg",
+   "title": "The wave's energy as the field round the knot is turned"
+  },
+  {
    "data": "docs/figures/weave-frontier-gap.data.json",
    "heard": [
     "H36"

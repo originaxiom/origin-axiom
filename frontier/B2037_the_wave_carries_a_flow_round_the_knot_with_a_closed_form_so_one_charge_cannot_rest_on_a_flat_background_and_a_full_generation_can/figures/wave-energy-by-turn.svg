@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 538" width="100%" role="img" aria-label="The wave's energy as the field round the knot is turned">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="538" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">The wave's energy as the field round the knot is turned</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0</text>
+<line x1="76" x2="696" y1="292.00" y2="292.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="296.00" font-size="12" text-anchor="end" class="m">1</text>
+<line x1="76" x2="696" y1="216.00" y2="216.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="220.00" font-size="12" text-anchor="end" class="m">2</text>
+<line x1="76" x2="696" y1="140.00" y2="140.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="144.00" font-size="12" text-anchor="end" class="m">3</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">4</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">0</text>
+<line x1="200.00" x2="200.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="200.00" y="388" font-size="12" text-anchor="middle" class="m">0.1</text>
+<line x1="324.00" x2="324.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="324.00" y="388" font-size="12" text-anchor="middle" class="m">0.2</text>
+<line x1="448.00" x2="448.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="448.00" y="388" font-size="12" text-anchor="middle" class="m">0.3</text>
+<line x1="572.00" x2="572.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="572.00" y="388" font-size="12" text-anchor="middle" class="m">0.4</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">0.5</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">holonomy on the meridian, in full turns</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">lowest eigenvalue</text>
+<path d="M76.00 368.00 L107.00 351.45 L138.00 335.00 L169.00 318.72 L200.00 302.65 L231.00 286.81 L262.00 271.19 L293.00 255.80 L324.00 240.60 L355.00 225.59 L386.00 210.74 L417.00 196.04 L448.00 181.49 L479.00 167.05 L510.00 152.75 L541.00 138.55 L572.00 124.48 L603.00 110.52 L634.00 96.70 L665.00 83.02 L696.00 69.52" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="368.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="107.00" cy="351.45" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="138.00" cy="335.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="169.00" cy="318.72" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="302.65" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="286.81" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="262.00" cy="271.19" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="293.00" cy="255.80" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="240.60" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="355.00" cy="225.59" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="210.74" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="417.00" cy="196.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="181.49" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="479.00" cy="167.05" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="510.00" cy="152.75" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="138.55" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="572.00" cy="124.48" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="603.00" cy="110.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="634.00" cy="96.70" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="665.00" cy="83.02" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="69.52" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M76.00 368.00 L107.00 351.44 L138.00 334.87 L169.00 318.31 L200.00 301.75 L231.00 285.19 L262.00 268.62 L293.00 252.06 L324.00 235.50 L355.00 218.93 L386.00 202.37 L417.00 185.81 L448.00 169.25" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="368.00" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="107.00" cy="351.44" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="138.00" cy="334.87" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="169.00" cy="318.31" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="200.00" cy="301.75" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="285.19" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="262.00" cy="268.62" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="293.00" cy="252.06" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="324.00" cy="235.50" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="355.00" cy="218.93" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="202.37" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="417.00" cy="185.81" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="448.00" cy="169.25" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">computed</text>
+<rect x="182" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="200" y="50" font-size="13">the flow times the angle</text>
+<text x="76" y="430" font-size="12">The lowest eigenvalue of the Dirac operator on the figure-eight complement as the holonomy round the</text>
+<text x="76" y="446" font-size="12">meridian turns from the wave's spin structure (0) to the other (one half), computed by a solver that</text>
+<text x="76" y="462" font-size="12">uses no theta series, beside the straight line whose slope is the wave's flow in closed form, 1.3873960</text>
+<text x="76" y="478" font-size="12">per unit angle.</text>
+<text x="76" y="494" font-size="10" class="m">B2037;</text>
+<text x="76" y="507" font-size="10" class="m">frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/verification/turn.json</text>
+<text x="76" y="520" font-size="10" class="m">SHA-256 166c47a858c4a1eca32a87a139715fec3694a82fda6d517f9c773e65f3345f04</text>
+<text x="76" y="533" font-size="10" class="m">commit 4d176eb49217. Nothing compared with data.</text>
+</svg>
