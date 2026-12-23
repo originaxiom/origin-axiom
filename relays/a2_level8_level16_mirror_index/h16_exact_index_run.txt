@@ -1,0 +1,33 @@
+
+====================================================================
+LEVEL N = 4: |H_N| = 320, ord(l) = 2, total irreps = 20, mirror-invariant = 8 (kept bundles = 56)
+  2T[  1]: sum S^2 =    0.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  0.00
+  2T[ 1']: sum S^2 =    0.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  0.00
+  2T[1'']: sum S^2 =    0.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  0.00
+  2T[  2]: sum S^2 =    8.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  2.00
+  2T[ 2']: sum S^2 =   10.00 | sum W^2 =   2.00 | sum S*W =   +2.00 | open S^2/4 (est) =  2.00
+  2T[2'']: sum S^2 =   10.00 | sum W^2 =   2.00 | sum S*W =   -2.00 | open S^2/4 (est) =  2.00
+  2T[  3]: sum S^2 =    0.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  0.00
+  TOTAL across all 7 2T families: sum S^2 = 28.00, sum W^2 = 4.00, (sum S^2 - sum|S*W|)/4 = 7.00
+
+====================================================================
+LEVEL N = 8: |H_N| = 20480, ord(l) = 4, total irreps = 164, mirror-invariant = 24 (kept bundles = 168)
+  2T[  1]: sum S^2 =   12.00 | sum W^2 =   4.00 | sum S*W =   -0.00 | open S^2/4 (est) =  3.00
+  2T[ 1']: sum S^2 =   16.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  4.00
+  2T[1'']: sum S^2 =   16.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  4.00
+  2T[  2]: sum S^2 =   16.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  4.00
+  2T[ 2']: sum S^2 =   20.00 | sum W^2 =   4.00 | sum S*W =   +4.00 | open S^2/4 (est) =  4.00
+  2T[2'']: sum S^2 =   20.00 | sum W^2 =   4.00 | sum S*W =   -4.00 | open S^2/4 (est) =  4.00
+  2T[  3]: sum S^2 =   12.00 | sum W^2 =   4.00 | sum S*W =   +0.00 | open S^2/4 (est) =  3.00
+  TOTAL across all 7 2T families: sum S^2 = 112.00, sum W^2 = 16.00, (sum S^2 - sum|S*W|)/4 = 28.00
+
+====================================================================
+LEVEL N = 16: |H_N| = 1310720, ord(l) = 8, total irreps = 1040, mirror-invariant = 48 (kept bundles = 336)
+  2T[  1]: sum S^2 =   24.00 | sum W^2 =   8.00 | sum S*W =   -0.00 | open S^2/4 (est) =  6.00
+  2T[ 1']: sum S^2 =   32.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  8.00
+  2T[1'']: sum S^2 =   32.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  8.00
+  2T[  2]: sum S^2 =   32.00 | sum W^2 =   0.00 | sum S*W =   +0.00 | open S^2/4 (est) =  8.00
+  2T[ 2']: sum S^2 =   40.00 | sum W^2 =   8.00 | sum S*W =   +8.00 | open S^2/4 (est) =  8.00
+  2T[2'']: sum S^2 =   40.00 | sum W^2 =   8.00 | sum S*W =   -8.00 | open S^2/4 (est) =  8.00
+  2T[  3]: sum S^2 =   24.00 | sum W^2 =   8.00 | sum S*W =   -0.00 | open S^2/4 (est) =  6.00
+  TOTAL across all 7 2T families: sum S^2 = 224.00, sum W^2 = 32.00, (sum S^2 - sum|S*W|)/4 = 56.00

@@ -1,0 +1,15 @@
+================================================================================
+COMPLETE EXACT LEVEL-8 IRREP & MIRROR-INDEX CENSUS (|H_8| = 20,480)
+================================================================================
+Total H_8 irreps: 164 (sum d^2 = 20480 == 20480)
+H_8 dimension spectrum: {1: 4, 2: 4, 4: 12, 5: 60, 8: 12, 10: 36, 20: 36}
+Mirror-invariant H_8 irreps: 24/164 (dims: {1: 4, 4: 4, 5: 12, 20: 4})
+Total mirror-invariant bundles in 2T x H_8: 7 x 24 = 168
+
+Open bundles (n_zero == 0): 144 | Wall bundles (n_zero > 0): 24
+Protected bundles (S != 0): 24 total (6 from L<=4, 18 NEW at L=8)
+Total protected zero modes sum(|S|/2): 24 (6 from L<=4, 18 NEW at L=8)
+By 2T family (all L<=8): {'1': 2, "1'": 4, "1''": 4, '2': 4, "2'": 4, "2''": 4, '3': 2}
+By H_8 dim (all L<=8):   {1: 3, 4: 6, 5: 9, 20: 6}
+Distribution of |S|/2:   {1: 24}
+Elapsed: 118.25s
