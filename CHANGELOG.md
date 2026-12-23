@@ -1,5 +1,9 @@
 # Changelog
 
+## S307d THE WAVES OF SQRT2 AND SQRT6; FOUR WAVES FROM NO HECKE CHARACTER (B2042; P-889) (2026-12-23)
+
+- **B2042 (PROVED for its checks, numerical):** theta series of Hecke characters of K(sqrt2) and K(sqrt-2) obey the figure-eight group's law under deep elements, as the twelfth roots' do, so all three kinds B2040 named are present; B2041's opposite-pattern wave and its triplet pair carry weight where no form induced from them can, and the four non-Galois extensions carry no character of the type: they come from no Hecke character a level of 2 and 3 allows. What they are is open.
+
 ## S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)
 
 - **GENESIS.md v1.70:** FK17 (which completeness principle) and FK18 (whether views can count), from Q0241 as the web seat checked it; both open, neither adopted.

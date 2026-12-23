@@ -19454,6 +19454,23 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2042": {
+   "slug": "the waves of root two and root six exist and four waves at level four come from no hecke character",
+   "motifs": [
+    "figure_eight",
+    "eisenstein",
+    "z3_generation",
+    "torsion",
+    "firewall"
+   ],
+   "refs": [
+    "L2"
+   ],
+   "obstacle": "units_scale",
+   "obstacle_conf": 9,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B204": {
    "slug": "metallic wrt period",
    "motifs": [

@@ -1,0 +1,5 @@
+family 3 x level-4 no. 13, rank 15: two waves
+  cut 12.0 Y 0.70: 342 s, singular values 2.8e-05 2.8e-05 7.6e-01
+  cut 12.0 Y 0.76: 281 s, singular values 2.9e-05 2.9e-05 7.8e-01
+wave 0 (1 at (7, Fraction(3, 2), Fraction(1, 1)), 0 at (12, Fraction(-3, 2), Fraction(-1, 1))): worst difference between heights below norm 30: 1.3e-05
+wave 1 (1 at (12, Fraction(-3, 2), Fraction(-1, 1)), 0 at (7, Fraction(3, 2), Fraction(1, 1))): worst difference between heights below norm 30: 1.3e-05

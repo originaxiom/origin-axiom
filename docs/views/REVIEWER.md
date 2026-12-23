@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1738** |
-| words of findings prose | **1,604,409** |
+| research arcs with findings | **1739** |
+| words of findings prose | **1,605,409** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1738** (100.0 %) |
+| arcs carrying an authored verdict | **1739** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1231 |
+| PROVED | 1232 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2041`** (1079 words, 0 locks)  
-“AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irreducible representations, and with 2T's seven these give 140 irreducible flat bundles; the Dirac operator's matching problem has a singular value below 8e-5 in exactly eight of them, ten in all, each shrinking at a second setting while the next value stays above 0.56, and none below 0.306 in the other 132; the family triplet, empty at level 2, carries two; of the new waves the rank-2 pair is of the first wave's kind (coefficients on squares) and one rank-10 wave of the second's (weight at the norms 1 mod 12 and at 49, none at the prime norms 7 mod 12); another rank-10 wave has the opposite pattern (weight at the prime norms 7 mod 12, none at 1 mod 12, sizes that do not grow), which on the simplest reading fits none of the three kinds B2040 names, and is open; the two rank-15 waves are not read. 0 of 19.”  
-`B2041_at_the_next_level_of_the_prime_two_eight_of_140_bundles_carry_waves_ten_in_all/FINDINGS.md`
+**PROVED — `B2042`** (1000 words, 0 locks)  
+“THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey the figure-eight group's law under deep parabolic and loxodromic elements to 2e-8 (all 47 for sqrt2 under b^32 and b^32 a^12; 24 of 47 for sqrt6 under b^16 and b^16 a^12), the method validated on the twelfth roots (12 of 12), so all three kinds B2040 named are present; B2041's opposite-pattern wave and its triplet pair carry weight at frequencies whose prime-to-6 part is 91 = 7 x 13 or 133 = 7 x 19, where no form induced from K(i), K(sqrt2) or K(sqrt-2) can (the control in a bundle of the same kind has 4e-12 there), and the two non-Galois extensions carry no character of the wave's type (their units' phases), so these waves come from no Hecke character a level of 2 and 3 allows; what they are is open. 0 of 19.”  
+`B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

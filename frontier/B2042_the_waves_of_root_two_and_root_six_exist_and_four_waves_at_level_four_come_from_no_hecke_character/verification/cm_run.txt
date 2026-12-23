@@ -1,0 +1,30 @@
+## the validation: the twelfth roots, m = 2 sqrt-3 (cm_waves.py -1 1 1 1 6,12)
+d -1, m = 2^1 (sqrt-3)^1, scale 1: 96 unit classes, 12 characters meet the unit conditions
+  b^6 a^0: 152736 terms; residuals, smallest first: 1.2e+00 1.2e+00 1.3e+00 1.3e+00 1.5e+00 1.5e+00 1.5e+00 1.5e+00 | passing (< 1e-6): 0 of 12; failing by more than 0.1: 12
+  b^12 a^0: 612480 terms; residuals, smallest first: 1.2e-08 1.2e-08 1.2e-08 1.4e-08 1.7e-08 1.7e-08 1.9e-08 2.1e-08 | passing (< 1e-6): 12 of 12; failing by more than 0.1: 0
+
+## the validation, loxodromic (cm_waves.py -1 1 1 1 12 12)
+d -1, m = 2^1 (sqrt-3)^1, scale 1: 96 unit classes, 12 characters meet the unit conditions
+  b^12 a^12: 612480 terms; residuals, smallest first: 1.7e-08 1.7e-08 1.9e-08 1.9e-08 1.9e-08 1.9e-08 1.9e-08 2.2e-08 | passing (< 1e-6): 12 of 12; failing by more than 0.1: 0
+
+## sqrt2 (d = 2), m = 4 (cm_waves.py 2 2 0 1 4,8,16,32)
+d 2, m = 2^2 (sqrt-3)^0, scale 1: 192 unit classes, 47 characters meet the unit conditions
+  b^4 a^0: 51144 terms; residuals, smallest first: 4.3e-01 4.3e-01 4.3e-01 4.3e-01 4.7e-01 4.7e-01 5.0e-01 5.0e-01 | passing (< 1e-6): 0 of 47; failing by more than 0.1: 47
+  b^8 a^0: 203388 terms; residuals, smallest first: 7.7e-01 7.7e-01 8.0e-01 8.0e-01 8.7e-01 8.7e-01 9.8e-01 9.8e-01 | passing (< 1e-6): 0 of 47; failing by more than 0.1: 47
+  b^16 a^0: 817656 terms; residuals, smallest first: 1.1e+00 1.1e+00 1.2e+00 1.2e+00 1.2e+00 1.2e+00 1.2e+00 1.2e+00 | passing (< 1e-6): 0 of 47; failing by more than 0.1: 47
+  b^32 a^0: 3277056 terms; residuals, smallest first: 1.2e-08 1.5e-08 1.7e-08 1.7e-08 1.7e-08 1.7e-08 1.7e-08 1.7e-08 | passing (< 1e-6): 47 of 47; failing by more than 0.1: 0
+
+## sqrt2, loxodromic (cm_waves.py 2 2 0 1 32 12)
+d 2, m = 2^2 (sqrt-3)^0, scale 1: 192 unit classes, 47 characters meet the unit conditions
+  b^32 a^12: 3277056 terms; residuals, smallest first: 1.8e-08 2.0e-08 2.1e-08 2.1e-08 2.2e-08 2.3e-08 2.4e-08 2.4e-08 | passing (< 1e-6): 47 of 47; failing by more than 0.1: 0
+
+## sqrt6 (d = -2), m = 4 (cm_waves.py -2 2 0 1 4,8,16,32)
+d -2, m = 2^2 (sqrt-3)^0, scale 1: 192 unit classes, 47 characters meet the unit conditions
+  b^4 a^0: 66432 terms; residuals, smallest first: 4.9e-01 4.9e-01 5.0e-01 5.0e-01 7.2e-01 7.2e-01 7.5e-01 7.5e-01 | passing (< 1e-6): 0 of 47; failing by more than 0.1: 47
+  b^8 a^0: 266700 terms; residuals, smallest first: 8.4e-01 8.6e-01 8.6e-01 1.0e+00 1.0e+00 1.0e+00 1.0e+00 1.0e+00 | passing (< 1e-6): 0 of 47; failing by more than 0.1: 47
+  b^16 a^0: 1063896 terms; residuals, smallest first: 1.3e-08 1.4e-08 1.5e-08 1.5e-08 1.8e-08 1.8e-08 1.8e-08 1.9e-08 | passing (< 1e-6): 24 of 47; failing by more than 0.1: 23
+  b^32 a^0: 4256736 terms; residuals, smallest first: 2.1e-08 2.1e-08 2.2e-08 2.3e-08 2.5e-08 2.5e-08 2.5e-08 2.9e-08 | passing (< 1e-6): 44 of 47; failing by more than 0.1: 0
+
+## sqrt6, loxodromic (cm_waves.py -2 2 0 1 16 12)
+d -2, m = 2^2 (sqrt-3)^0, scale 1: 192 unit classes, 47 characters meet the unit conditions
+  b^16 a^12: 1063896 terms; residuals, smallest first: 1.1e-08 1.1e-08 1.7e-08 1.8e-08 1.9e-08 1.9e-08 2.0e-08 3.0e-08 | passing (< 1e-6): 24 of 47; failing by more than 0.1: 23

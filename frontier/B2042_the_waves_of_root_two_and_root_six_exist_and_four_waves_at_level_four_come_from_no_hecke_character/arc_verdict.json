@@ -1,0 +1,25 @@
+{
+ "id": "B2042",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B2040",
+  "B2041"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the massless Dirac operator on the figure-eight complement with values in flat bundles",
+  "object": "theta series of Hecke characters of the quadratic extensions of Q(sqrt(-3)) unramified outside 2 and 3, and B2041's waves at level 4",
+  "reach": "single",
+  "hypotheses": "numerical: each series tested against single deep elements (parabolic and loxodromic) at ten points to 2e-8, the method validated on the twelfth roots; the support step uses the standard fact that a form induced from L has no weight at an ideal prime to its level that is not a norm from L; the non-Galois extensions' units from PARI/GP; computed once by main"
+ },
+ "claim_one_line": "THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey the figure-eight group's law under deep parabolic and loxodromic elements to 2e-8 (all 47 for sqrt2 under b^32 and b^32 a^12; 24 of 47 for sqrt6 under b^16 and b^16 a^12), the method validated on the twelfth roots (12 of 12), so all three kinds B2040 named are present; B2041's opposite-pattern wave and its triplet pair carry weight at frequencies whose prime-to-6 part is 91 = 7 x 13 or 133 = 7 x 19, where no form induced from K(i), K(sqrt2) or K(sqrt-2) can (the control in a bundle of the same kind has 4e-12 there), and the two non-Galois extensions carry no character of the wave's type (their units' phases), so these waves come from no Hecke character a level of 2 and 3 allows; what they are is open. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}

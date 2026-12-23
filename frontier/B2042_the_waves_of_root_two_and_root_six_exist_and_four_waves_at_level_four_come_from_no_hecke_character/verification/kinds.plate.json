@@ -1,0 +1,15 @@
+{
+ "plate": "three-kinds-of-wave",
+ "title": "The waves of the three fields under deep elements of the figure-eight's group",
+ "caption": "For each field, the best residual of a single theta series under each deep element, numbered 1 to 9 as b^4, b^6, b^8, b^12, b^16, b^32, b^12 a^12, b^16 a^12, b^32 a^12. A pass is at the truncation's level, near 1e-8; a failure is above 0.4. The twelfth roots pass from b^12 on, sqrt6 from b^16, sqrt2 from b^32.",
+ "line": "the wave",
+ "data": "plate.json",
+ "kind": "scatter",
+ "x": {"label": "deep element (1 = b^4, 2 = b^6, 3 = b^8, 4 = b^12, 5 = b^16, 6 = b^32, 7 to 9 loxodromic)", "scale": "linear"},
+ "y": {"label": "best residual of a single series", "scale": "log"},
+ "series": [
+  {"name": "twelfth roots (the validation)", "list": "twelfth roots (the validation)", "x": "element", "y": "best residual"},
+  {"name": "sqrt2", "list": "sqrt2", "x": "element", "y": "best residual"},
+  {"name": "sqrt6", "list": "sqrt6", "x": "element", "y": "best residual"}
+ ]
+}

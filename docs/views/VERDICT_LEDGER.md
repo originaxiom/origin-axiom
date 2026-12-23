@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1738 of 1738 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1739 of 1739 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1231)
+## PROVED (1232)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1243,6 +1243,7 @@
 | `B2039` | “ON A SPACE WITH NO MIRROR, DIRAC EIGENVALUES COME WITHOUT THEIR PARTNERS (PROVED for its checks, numerical; data-free; the agy lane's result, recomputed on m015): +1.56475, +3.05757 and -3.67180 in one spin structure and -3.21759 in the other are eigenvalues, and their opposites are not, in either spin structure; on the figure-eight, which has a mirror, the pair at 2.97455 comes with both signs; so the evenness of every native structure under the mirror is a fact about the figure-eight, and choosing a space without a mirror is a choice. 0 of 19.” |  | 0 |
 | `B2040` | “THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks; data-free): the zero mode of the figure-eight's Dirac operator in the doublet of 2T with the meridian's sign has the coefficient |kappa|^(1/2) times the sum of conj(chi(lam) lam/|lam|) over the lam = a + b i, a and b Eisenstein integers, with a^2 + b^2 = kappa modulo units, chi a character of order 8 modulo sqrt(-3) times a sign modulo 2; this matches 76 coefficients of an independent solver, phases included, and the series alone obeys the group's law to 9e-12; at a prime norm p = 1 mod 12 the squared size is 2 sqrt(p) + 2a with a^2 + b^2 = p; the extensions of Q(sqrt(-3)) unramified outside 2 and 3 that can carry such a wave are exactly three, this one among them, the other two not computed. 0 of 19.” |  | 0 |
 | `B2041` | “AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irreducible representations, and with 2T's seven these give 140 irreducible flat bundles; the Dirac operator's matching problem has a singular value below 8e-5 in exactly eight of them, ten in all, each shrinking at a second setting while the next value stays above 0.56, and none below 0.306 in the other 132; the family triplet, empty at level 2, carries two; of the new waves the rank-2 pair is of the first wave's kind (coefficients on squares) and one rank-10 wave of the second's (weight at the norms 1 mod 12 and at 49, none at the prime norms 7 mod 12); another rank-10 wave has the opposite pattern (weight at the prime norms 7 mod 12, none at 1 mod 12, sizes that do not grow), which on the simplest reading fits none of the three kinds B2040 names, and is open; the two rank-15 waves are not read. 0 of 19.” |  | 0 |
+| `B2042` | “THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey the figure-eight group's law under deep parabolic and loxodromic elements to 2e-8 (all 47 for sqrt2 under b^32 and b^32 a^12; 24 of 47 for sqrt6 under b^16 and b^16 a^12), the method validated on the twelfth roots (12 of 12), so all three kinds B2040 named are present; B2041's opposite-pattern wave and its triplet pair carry weight at frequencies whose prime-to-6 part is 91 = 7 x 13 or 133 = 7 x 19, where no form induced from K(i), K(sqrt2) or K(sqrt-2) can (the control in a bundle of the same kind has 4e-12 there), and the two non-Galois extensions carry no character of the wave's type (their units' phases), so these waves come from no Hecke character a level of 2 and 3 allows; what they are is open. 0 of 19.” |  | 0 |
 
 ## NEGATIVE (388)
 

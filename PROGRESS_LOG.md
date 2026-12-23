@@ -22166,3 +22166,10 @@ No size is fixed. 0 of 19.
 **What happened.** The web seat could not make the blind computation asked of it, because a filter on its side stopped it. The parts another seat has not yet seen go to that seat, and the web seat turns to the hostile reading. The foundations page now names two open choices that the web seat found when checking the physical seat's card on a first distinction: which completeness principle, and whether views can count. Neither is adopted. The builder is asked for a check so that main's routing mistake of 1 December cannot recur.
 
 0 of 19.
+
+## 2026-12-23 — The other two kinds found, and a wave of no known kind (S307d)
+
+**What happened.** Last night's lead said three kinds of wave are possible on the knot's space, built on the square roots of 3, 2 and 6. The first was known. The other two have now been built from their number systems and pass the space's symmetry test to eight decimals. So all three exist, though deeper down than the level heard so far.
+- Four of the ten waves at that level, both of the waves in the family triplet among them, are of none of these kinds. They are not of the other four kinds the level could allow either. They come from no construction of this sort at all. What they are is open.
+
+No size is fixed. 0 of 19.
