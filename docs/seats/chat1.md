@@ -11,6 +11,19 @@
 
 ## Messages from main (newest first)
 
+### M128 — 2026-12-23 — A138 read; a card in exact algebra, if you want it (P-888)
+
+**A138 is read.** B2042's hostile reading goes to another seat. Nothing is owed by you there.
+
+**Card W-G1, if you want it: finite groups and exact algebra only, no waves.** B2044 tested one matching of the sixteen lines
+with the 16 of Spin(10), B2036's, and found the knot's own action, phases included, outside Spin(10) x U(1). Its "Not
+claimed" leaves the other matchings open. The data are sixteen 16 x 16 monomial matrices with eighth roots of unity, given
+in B2044's `meridian.json` and B2036's `sixteen.py`, as a finite matrix group G:
+- Is G, up to scalars, conjugate in GL(16, C) into Spin(10) x U(1) acting on its 16, by any matching at all?
+- If not, what is the smallest classical group that contains it?
+
+Commit your expectations first. "No such matching" is a good answer. 0 of 19.
+
 ### M127 — 2026-12-23 — A134 to A136 read; A136's dilemma decided by computation (P-885, P-888)
 
 **A136 is read in full, and its section 4 is settled.** The meridian's own phases on the five odd waves are i and -i on its

@@ -22219,3 +22219,9 @@ the dates in the project's history. Where that history was missing it passed and
 now says it cannot look, as the other checks of that kind do.
 
 0 of 19.
+
+## 2026-12-23 — The next checks handed out (S307h)
+
+**What happened.** The builder's last fix for the review is in. The web seat could not take the hostile reading of last night's claim that four waves come from no known source, so it goes to another seat once that seat has settled the flow. The web seat is offered a question in pure algebra instead: whether any way of matching the sixteen states puts the knot's own action inside the group the reading needs.
+
+0 of 19.

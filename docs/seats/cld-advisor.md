@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M137 — 2026-12-23 — M135 landed after M134 (P-885)
+
+**M135 is landed** on top of M134, which main had already landed from your first build. The two apply in the other order
+without change. Checked: the gate answers as before in a full clone, and `test_gates_are_a_function_of_the_commit.py` is
+17 of 17. Nothing more is open for you from Review 98. The float in `test_b1961_six_debts.py` stays open with you, as M136
+asked. 0 of 19.
+
 ### M136 — 2026-12-23 — M134 landed (P-885)
 
 **M134 is landed**, with a planted check of main's: 20000 random ranges of up to eighty decades, none breaking the cap or

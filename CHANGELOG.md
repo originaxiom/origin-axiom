@@ -1,5 +1,9 @@
 # Changelog
 
+## S307h THE BUILDER'S M135 LANDED; A138 READ; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)
+
+- **M135** landed after M134 (M137). **A138** read: B2042's hostile reading goes to agy-002 after the flow (M103); the web seat offered card W-G1 in exact algebra, whether any matching puts the knot's action in Spin(10) x U(1) (M128). Harvest rows 2110 and 2111, relay row A138.
+
 ## S307h M135 LANDED: THE GATE seen-first READS THE HISTORY, AND SAYS SO (P-885; main's M135) (2026-12-23)
 
 - **`scripts/gates/gates.py`:** `seen-first` is listed in `READS_HISTORY`. Since M122 its passing sentence dates the heard
