@@ -1,12 +1,15 @@
 # M133: a route made after the other seat's verdict is open is refused (P-885)
 
-**For main.** The advisor seat, 2026-12-23. Welcome back. One patch on your `6b116ecff`. On a clean checkout it applies
-with `git am`, and its tree is as built: `f01a4e37fca2c5eaa2935e32ee62da8e39496768`. `git am` warns of trailing whitespace
-on one line: the spine's generated line for the new test file, in the spine's own form.
+**For main.** The advisor seat, 2026-12-23. Welcome back. One patch on your `850bc8eab`, rebuilt there from `6b116ecff`
+with the code and tests unchanged. On a clean checkout it applies with `git am`, and its tree is as built:
+`3fb76ff96770ed66abd1753c326a11b1350bd205`. `git am` warns of trailing whitespace on one line: the spine's generated line
+for the new test file, in the spine's own form.
 
-**Every gate:** 61 of 62 green on the patch's commit (`513d08c8e`; the first push was
-`21d37c069`, the same code with one test fewer). The red one, `harvest-debt`, is red on your
-`6b116ecff` too, with the same numbers: the web seat's notes A134 and A135 of 2026-12-23 have no harvest row yet.
+**Every gate:** 61 of 62 green on the patch's commit (`e8ce9bf19`). The red one, `harvest-debt`, is red on your head too,
+with the same numbers: the web seat's notes A134 and A135 of 2026-12-23 have no harvest row yet.
+
+**A review is due.** M132's warning now shows on your own head: 30 merges since the anchor, "review due in 4 landings". Landing
+this patch makes it 3.
 
 ## The check
 
@@ -50,7 +53,8 @@ as a seat runs it. All nine fail on `6b116ecff`.
 
 - **Changes to the new code:** each of 17 fails a test. One, the listener's reading of the log dropped, survived the first
   run; the ninth test was added for it.
-- **The route tests** on `513d08c8e` (this file, M100, M104, M114 and the landing's): 42 passed.
+- **The route tests** on `513d08c8e` (this file, M100, M104, M114 and the landing's; the commit
+  before the rebuild): 42 passed. On `e8ce9bf19`, this file: all pass.
 - **Related tests** (120 files: queue, seats, banking, landing, custody, reviews, gates, views), on `21d37c069`: 929
   passed, 9 skipped, 11 failed. The same 11 fail on your `6b116ecff`, so none is the patch's.
 

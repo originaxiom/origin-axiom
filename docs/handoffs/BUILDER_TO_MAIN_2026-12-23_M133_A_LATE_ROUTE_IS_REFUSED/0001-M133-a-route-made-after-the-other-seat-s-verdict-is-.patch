@@ -1,4 +1,4 @@
-From 513d08c8e566f05524051413f33779c2f36465a0 Mon Sep 17 00:00:00 2001
+From e8ce9bf19474dfd4b8e2b48380e68e9d26a682fa Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 03:09:31 +0000
 Subject: [PATCH] M133: a route made after the other seat's verdict is open is
@@ -22,7 +22,7 @@ Subject: [PATCH] M133: a route made after the other seat's verdict is open is
  create mode 100644 tests/test_queue_late_route_m133.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 070b894aa..7d2e05816 100644
+index bb508c2c3..12fb208b8 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,20 @@
@@ -43,17 +43,17 @@ index 070b894aa..7d2e05816 100644
 +- **Tests:** `tests/test_queue_late_route_m133.py`, nine. All fail on main's head. Each of 17 changes to the new code fails a
 +  test. `queue/README.md` states the rule.
 +
- ## S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)
+ ## S307d THE WAVES OF SQRT2 AND SQRT6; FOUR WAVES FROM NO HECKE CHARACTER (B2042; P-889) (2026-12-23)
  
- - **GENESIS.md v1.70:** FK17 (which completeness principle) and FK18 (whether views can count), from Q0241 as the web seat checked it; both open, neither adopted.
+ - **B2042 (PROVED for its checks, numerical):** theta series of Hecke characters of K(sqrt2) and K(sqrt-2) obey the figure-eight group's law under deep elements, as the twelfth roots' do, so all three kinds B2040 named are present; B2041's opposite-pattern wave and its triplet pair carry weight where no form induced from them can, and the four non-Galois extensions carry no character of the type: they come from no Hecke character a level of 2 and 3 allows. What they are is open.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index f109d0e1f..65e4cb6e2 100644
+index 63f39fc2b..cf51a54d6 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22166,3 +22166,12 @@
- **What happened.** The web seat could not make the blind computation asked of it, because a filter on its side stopped it. The parts another seat has not yet seen go to that seat, and the web seat turns to the hostile reading. The foundations page now names two open choices that the web seat found when checking the physical seat's card on a first distinction: which completeness principle, and whether views can count. Neither is adopted. The builder is asked for a check so that main's routing mistake of 1 December cannot recur.
+@@ -22173,3 +22173,12 @@
+ - Four of the ten waves at that level, both of the waves in the family triplet among them, are of none of these kinds. They are not of the other four kinds the level could allow either. They come from no construction of this sort at all. What they are is open.
  
- 0 of 19.
+ No size is fixed. 0 of 19.
 +
 +## 2026-12-23 — A stand-in is not named too late (S307c)
 +
@@ -64,22 +64,22 @@ index f109d0e1f..65e4cb6e2 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index cc013e13b..3d71354a0 100644
+index 98fa0edfe..0dd429734 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -111,6 +111,7 @@
+@@ -112,6 +112,7 @@
  
  ## The last landings (CHANGELOG)
  
 +- “S307c A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; main's M133) (2026-12-23)”
+ - “S307d THE WAVES OF SQRT2 AND SQRT6; FOUR WAVES FROM NO HECKE CHARACTER (B2042; P-889) (2026-12-23)”
  - “S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)”
  - “S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)”
- - “S307a ONE WAVE, AND A SECOND (B2034 TO B2040; P-888, P-889, P-890) (2026-12-23)”
-@@ -118,7 +119,6 @@
+@@ -119,7 +120,6 @@
+ - “S306z M125 TO THE WEB SEAT: A131 ACCEPTED; A BLIND COMPUTATION ASKED (P-863, P-866) (2026-12-23)”
  - “S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)”
  - “S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)”
- - “S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)”
--- “S306v Q0220 SETTLED RETURNED; THE TWO REFILES MILESTONE 1 NEEDS (P-885, P-887) (2026-12-22)”
+-- “S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)”
  
  ## The latest campaign line
  
