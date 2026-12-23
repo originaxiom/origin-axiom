@@ -27,7 +27,8 @@
 4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
    operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
 5. **The sizes:** find what fixes the height of the modulus, or a number that needs none (item 2), or prove that nothing in the stated class does.
-6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval.
+6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison, of B1949's lepton-down relations, has
+   its rule sealed before any look.]
 
 ## The record's counts
 
@@ -44,7 +45,7 @@
 | … “OWNER” | 0 |
 | … “DONE” | 558 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2129 |
+| harvest rows (the last number) | 2131 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -113,6 +114,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
 - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
 - “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
 - “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
@@ -120,11 +122,10 @@
 - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
 - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
 - “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
-- “S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307p: B2047 (PROVED for its checks; data-free)).** The four bounded waves of level four are half-integral-weight lifts of the elliptic curve 24a over Q(sqrt-3): Shimura's two-value law at every prime tested, Waldspurger's identity with 24a's central L-values (a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's of its twists. Main's answer was sealed before the blind card; agy-002 found the same.”
+“LATEST (2026-12-23, S307r: THE COMPARISON STEP BROUGHT FORWARD, AT THE AUTHOR'S WORD).** Its first look compares B1949's lepton-down relations at orders 10 and 15 with data, by a rule sealed in S307q before any look and now published: X = (m_e/m_d)/(m_mu/m_s), no held-out target read, order 5 a control (B1698). The look is sm3's.”
 
 ## Completeness (nothing skipped silently)
 

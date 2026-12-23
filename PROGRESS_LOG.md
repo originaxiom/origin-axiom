@@ -22305,3 +22305,11 @@ check those flows by two routes.
 **Why it matters.** A comparison whose rule is chosen after the numbers are seen can be made to say anything; this one cannot.
 
 0 of 19.
+
+## 2026-12-23 — The rule of the first comparison is published (S307r)
+
+**What happened.** The rule sealed this evening is now public, byte for byte. It compares one combination of the masses of the two lightest generations, chosen so that no number held back for a later test is read and no energy scale has to be chosen. The look itself is handed to a checker who did not write the rule.
+
+**Why it matters.** The expected answer is written down in advance: a failure, which would close one old route cleanly.
+
+0 of 19.

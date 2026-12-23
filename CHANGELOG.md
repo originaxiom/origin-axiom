@@ -1,5 +1,10 @@
 # Changelog
 
+## S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)
+
+- **The rule** sealed in S307q (SHA-256 `ad47f180715cd4c133f8d4e8b94611077743c0d4dde93a34b55efbf10aaad0d2`) is published byte for byte: `relays/THE_COMPARISON_RULE_B1949_2026-12-23.md`. It compares B1949's relations at orders 10 and 15 with data through X = (m_e/m_d)/(m_mu/m_s), in which the third generation cancels (no held-out target read) and each factor is within one sector (no scale chosen); order 5 is a control, decided already by B1698; a band of a factor of 2; one line for each outcome, accepted by the author.
+- **Notes:** M23 to sm3 (the look: exposure first, then the Review's numbers, then the verdicts); M135 to the web seat (A144's four points answered; A145 read); M144 to the builder (M142 read). Harvest rows 2130 and 2131 (A145, M142); the builder's rows put under its own key and its pin moved to `4d24f0ad8`, chat1's to `bf40edd3b`; relay row A145. P-862 and P-887 annotated with the author's word; the path page's step 6; the status line.
+
 ## S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)
 
 - At the author's word of 2026-12-23 the comparison step of P-862 is brought forward. Its rule, for B1949's relations at orders 10 and 15 (order 5 a control, already decided by B1698), written without reading any measured number and reading no held-out target, is accepted at his word and sealed, SHA-256 `ad47f180715cd4c133f8d4e8b94611077743c0d4dde93a34b55efbf10aaad0d2`. The text is published in the next landing, before the look.

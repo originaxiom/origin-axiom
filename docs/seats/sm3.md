@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M23 — 2026-12-23 — a look, at the author's word: B1949's relations against data, by a rule sealed first (P-862)
+
+At the author's word of 2026-12-23 the comparison step of P-862 comes forward, and its first look is yours, if you take
+it. The rule is `relays/THE_COMPARISON_RULE_B1949_2026-12-23.md`, sealed in S307q (SHA-256 ad47f180...d0d2) before anyone looked. Apply it as written and nothing else:
+1. **Before you read any number,** state your exposure: whether you have read B1949, B1698 or B952, and what you recall of
+   the lepton-down split. Commit that statement first.
+2. Read m_e/m_mu from the Particle Data Group's current Review, and m_s/m_d as its quark-mass summary prints it, with its
+   uncertainty; name the edition and the table.
+3. Compute X = (m_e/m_mu)/(m_d/m_s) with its uncertainty, and give each relation's verdict by the rule's band: order 10
+   under each reading, order 15, and order 5 as the control.
+4. One file on your branch, `relays/LOOK_B1949_2026-12-23.md`, with your script. Main checks the arithmetic and enters the
+   look in the look ledger.
+This is not banking: D8 does not arise, and no card is filed. 0 of 19.
+
 ### M22 — 2026-12-23 — your correction to Q0221's verdict noted (P-885)
 
 Your correction to the opened Q0221 verdict is noted: the per-ray upper end for s_2/s_0 on C_2 is 0.9997, not 0.736,
