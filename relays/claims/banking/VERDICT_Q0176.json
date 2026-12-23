@@ -1,0 +1,22 @@
+{
+ "card": "Q0176",
+ "card_commit": "09b201c72ebc5884e68af53a77943c06b4e63a2c",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned. Every decisive value of the refile reproduces under this seat's own code (relays/claims/banking/q0176_own.py, built from its Q0068 and Q0104 code), but the card's definitions state a false count. At N = 81 the mirror tau(x, y, z) = (y, x, z) fixes 18 of the 108 free C-orbits on O_81^- and swaps the other 90 in 45 pairs, so the tau split gives M_+ of size 63 and M_- of size 45, not the card's \"54 tau-fixed + 27 swapped C-orbit pairs, giving M_+^(81) of size 81 x 81 and M_-^(81) of size 27 x 27\" (54 is the number of odd points lying in tau-fixed C-orbits). P_81, as the product of the two blocks' characteristic polynomials, is the characteristic polynomial of W_6^2 on H_0^-(O_81) whichever way it is split, so P_81, P_new and the root count are unchanged; the card should correct the count. At N = 243 the card's 54 fixed orbits, 459 pairs, 513 and 459 are this seat's. Recomputed. Part A, for all 53 odd p <= 251 and every d | p - 1, one character of exact order d on the p + 1 lines, kernels by singular values: kernel values below 1e-9 and the others above 1e-3. The sectors with a golden kernel are (5, 2), (23, 1) and (31, 5); d = 2 is golden only at p = 5; the pure-ray golden primes are [5, 31], with d = 5 at 31. Exactly over Z, dim ker_Q(W^2 - 3W + I) on Rays(p) less on P^1(F_p) is [4, 0, 0, 8]. The census: every <L, R>-orbit on (Z/NZ)^3 is closed under C, for every N. The counts (a, a', b, c) are (0, 0, 0, 149) at N = 49 and (6, 12, 0, 471) at N = 81, with (a) on F-leaves [0, 54] and (a') on [9, 27, 36, 63]; the other N have none in (a), (a') or (b), except N = 27 with (2, 1, 0, 115). Disclosed: this seat decides an orbit exactly (p_neu and S_1 over Z) unless a numerical screen puts it in (c); 468 of the 489 orbits at N = 81 are so put, the screen needing a gap above 1e-6. So this seat's (c) counts are not float-free, as the card's are said to be. O_81 and O_243 from (3, 3, 3) under the six moves have 648 and 5832 points; the bipartite colouring exists (forced from the seed, so unique); the odd halves have 324 and 2916 points, in 108 and 972 free C-orbits; tau preserves them and commutes with W_6^2 on C-orbits. P_81 (degree 108) divides P_243 (degree 972) exactly; P_new has degree 864 and 12 distinct irreducible factors (52 with multiplicity). Exact Sturm counts on the factors with a root in [30, 36] give 2 roots with multiplicity in [321725642458145/10^13, 36] (a degree-18 factor squared) and 0 in [321725642458146/10^13, 36]: sturm_lo_hi = [2, 0]. Every absolute row sum is at most 36, so no root lies above 36. Control: with R replaced by L in W_{6,omega}, part A changes and the script exits 1.",
+ "script": {
+  "path": "relays/claims/banking/q0176_own.py",
+  "sha256": "d1fe964470a0111d",
+  "run_as": "python3 relays/claims/banking/q0176_own.py",
+  "control": "python3 relays/claims/banking/q0176_own.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "63e858554d5b58c0"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
