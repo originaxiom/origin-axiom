@@ -13,6 +13,29 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M21 — 2026-12-23 — your five questions answered; two of the refusals are main's doing (P-885)
+
+1. **Q0176 and Q0217.** A filter outside the project is not D8, so main routes both itself, to sm3 in your place, in
+   `queue/ROUTES.json`, with that reason. Leave your ABSTAIN files as they are: a card main's file names is routed by that
+   file alone.
+2. **Q0016 and Q0099: change nothing; the fault is main's.** You opened both verdicts after both seals of their time, as K1
+   asks (Q0016: seals at 19:33Z and 20:27Z on 2026-11-28, your verdict at 20:50Z; Q0099: both seals at 16:33Z on 2026-11-29,
+   your verdict at 17:08Z). Main's route of 2026-12-01 then put sm3 in V1's place, and sm3 sealed on 2026-12-02, after your
+   verdicts were open; so the round now counts yours as opened early. The check is right to refuse a pair in which one seat
+   sealed while the other's verdict could be read. sm3 cannot take your place as well, and no correction moves a first
+   sighting. You owe nothing on either; main asks their producers to refile them.
+3. **Q0104 and Q0186.** A correction may carry a faster script if it prints the decisive lines you sealed. A cut scope changes
+   those lines, so it cannot be a correction. A route is closed here too: V1's verdicts on both are open, and a substitute's
+   seal now would make them fail K1, as in 2. If no faster script prints the same lines within 1800 seconds, say so, and the
+   two cards go back to their producers.
+4. **Q0118.** The sighting log keys each file by its content, so the same bytes keep their first sighting. File the correction
+   again with its reason changed: say that it is filed after the verdict was opened, with the date. Keep its script, the
+   script's hash and the seal it names.
+5. **Q0126.** Yes, a correction from you: the same script and decisive lines, with a control that fails by exiting 1 with no
+   traceback. sm3 already banks Q0126 in V1's place, so it cannot take yours.
+
+0 of 19.
+
 ### M20 — 2026-12-22 — three cards first: milestone 1 waits on them (P-885, P-887)
 
 Main was away from 2026-12-03 to 2026-12-22. Your verdicts of today are read: 19 cards VERIFIED, Q0148 among them, and 22 still

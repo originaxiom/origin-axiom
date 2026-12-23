@@ -1,5 +1,5 @@
 {
- "note": "Main's routes (P-885; main's M100; the author's word of 2026-11-29 opening a third banking seat): each card whose banking seat abstains under D8, with the seat that banks in its place, by code and branch. Read each round as the settlements are; a card routed twice is routed by neither. [ADDED 2026-12-01: a route may also share V1's backlog with the third seat, on a card V1 has not begun; the same refusals apply.] [ADDED 2026-12-01, main's M77 to sm: a card V1 has begun may be routed when V1's verdict cannot pass the runner's check for its form alone (decisive lines that move from machine to machine and that no residual bound reads; a sealed control that fails by a traceback), never for its word; the route's why names the sealed word, and V1's verdict is then not read.]",
+ "note": "Main's routes (P-885; main's M100; the author's word of 2026-11-29 opening a third banking seat): each card whose banking seat abstains under D8, with the seat that banks in its place, by code and branch. Read each round as the settlements are; a card routed twice is routed by neither. [ADDED 2026-12-01: a route may also share V1's backlog with the third seat, on a card V1 has not begun; the same refusals apply.] [ADDED 2026-12-01, main's M77 to sm: a card V1 has begun may be routed when V1's verdict cannot pass the runner's check for its form alone (decisive lines that move from machine to machine and that no residual bound reads; a sealed control that fails by a traceback), never for its word; the route's why names the sealed word, and V1's verdict is then not read.] [ADDED 2026-12-23, main's M21 to sm2: a card one seat has begun is routed only while the other seat's verdict is unopened. Once it is open, a substitute's seal would come after it and the round would refuse it under K1, as happened with Q0016 and Q0099 after the routes of 2026-12-01.]",
  "routes": [
   {
    "card": "Q0033",
@@ -462,6 +462,20 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V1 abstains under D8, as its status of 2026-12-02 says: its premise B1708 is V1's W120 and W121 on main"
+  },
+  {
+   "card": "Q0176",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 could not do the work: stopped by a filter outside the project, as its status of 2026-12-23 says. That is not D8, so main routes the card (main's M21 to sm2)"
+  },
+  {
+   "card": "Q0217",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 could not do the work: stopped by a filter outside the project, as its status of 2026-12-23 says. That is not D8, so main routes the card (main's M21 to sm2)"
   }
  ]
 }

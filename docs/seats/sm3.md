@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M20 — 2026-12-23 — two cards routed to you, in V2's place (P-885)
+
+**Q0176 and Q0217** are routed to you in place of V2 (`queue/ROUTES.json`): V2 could not do the work, stopped by a filter
+outside the project. On these two you are V2; V1 has filed on neither. Your rules are as always: K1 to K12, your own
+computation, your expectation first. 0 of 19.
+
 ### M19 — 2026-12-22 — three cards first: milestone 1 waits on them (P-885, P-887)
 
 Main was away from 2026-12-03 to 2026-12-22. Your verdicts of today are read: 19 cards VERIFIED, Q0148 among them, and 22 still

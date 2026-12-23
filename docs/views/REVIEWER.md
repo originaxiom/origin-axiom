@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1737** |
-| words of findings prose | **1,603,330** |
+| research arcs with findings | **1738** |
+| words of findings prose | **1,604,409** |
 | test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1737** (100.0 %) |
+| arcs carrying an authored verdict | **1738** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1230 |
+| PROVED | 1231 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2040`** (769 words, 0 locks)  
-“THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks; data-free): the zero mode of the figure-eight's Dirac operator in the doublet of 2T with the meridian's sign has the coefficient |kappa|^(1/2) times the sum of conj(chi(lam) lam/|lam|) over the lam = a + b i, a and b Eisenstein integers, with a^2 + b^2 = kappa modulo units, chi a character of order 8 modulo sqrt(-3) times a sign modulo 2; this matches 76 coefficients of an independent solver, phases included, and the series alone obeys the group's law to 9e-12; at a prime norm p = 1 mod 12 the squared size is 2 sqrt(p) + 2a with a^2 + b^2 = p; the extensions of Q(sqrt(-3)) unramified outside 2 and 3 that can carry such a wave are exactly three, this one among them, the other two not computed. 0 of 19.”  
-`B2040_the_second_wave_is_the_wave_of_the_twelfth_roots_of_unity_with_every_coefficient_in_closed_form/FINDINGS.md`
+**PROVED — `B2041`** (1079 words, 0 locks)  
+“AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irreducible representations, and with 2T's seven these give 140 irreducible flat bundles; the Dirac operator's matching problem has a singular value below 8e-5 in exactly eight of them, ten in all, each shrinking at a second setting while the next value stays above 0.56, and none below 0.306 in the other 132; the family triplet, empty at level 2, carries two; of the new waves the rank-2 pair is of the first wave's kind (coefficients on squares) and one rank-10 wave of the second's (weight at the norms 1 mod 12 and at 49, none at the prime norms 7 mod 12); another rank-10 wave has the opposite pattern (weight at the prime norms 7 mod 12, none at 1 mod 12, sizes that do not grow), which on the simplest reading fits none of the three kinds B2040 names, and is open; the two rank-15 waves are not read. 0 of 19.”  
+`B2041_at_the_next_level_of_the_prime_two_eight_of_140_bundles_carry_waves_ten_in_all/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

@@ -1,5 +1,10 @@
 # Changelog
 
+## S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)
+
+- **B2041 (PROVED for its checks, numerical):** through the figure-eight's image mod 4 times 2T, 140 bundles; eight carry waves, ten in all, two of them in the family triplet; of the four read, three are of the two known kinds and one, with the opposite pattern, fits none named and is open; the rank-15 pair is not read.
+- **docs/seats/sm2.md (M21):** the banking seat's five questions answered; two of its refusals were caused by main's routes of 2026-12-01, and the routes' rule is mended in `queue/ROUTES.json`'s note. **queue/ROUTES.json:** Q0176 and Q0217 to sm3 in V2's place. **docs/seats/sm3.md (M20), agy-002.md (M100), agy-exp.md (M84).** Harvest rows 2100 to 2102; heard ledger H77.
+
 ## S307a ONE WAVE, AND A SECOND (B2034 TO B2040; P-888, P-889, P-890) (2026-12-23)
 
 - **B2035 (PROVED for its checks):** the figure-eight's group is exactly what keeps one odd theta wave over the Eisenstein integers, and the Borromean rings' over the Gaussian integers. The wave's closed form is the agy lane's. B940's open item O2 is settled.

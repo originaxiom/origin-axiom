@@ -1,0 +1,986 @@
+{
+ "bundles that carry waves": [
+  {
+   "bundle": 2,
+   "rank": 1,
+   "smallest": 4.7654422329890366e-07,
+   "waves": 2,
+   "name": "1 x no. 1"
+  },
+  {
+   "bundle": 25,
+   "rank": 2,
+   "smallest": 1.285677161248469e-06,
+   "waves": 1,
+   "name": "2 x no. 0"
+  },
+  {
+   "bundle": 32,
+   "rank": 2,
+   "smallest": 3.2614937514477496e-06,
+   "waves": 1,
+   "name": "2' x no. 3"
+  },
+  {
+   "bundle": 35,
+   "rank": 2,
+   "smallest": 3.2614937514745662e-06,
+   "waves": 1,
+   "name": "2'' x no. 2"
+  },
+  {
+   "bundle": 94,
+   "rank": 10,
+   "smallest": 4.403009439281024e-05,
+   "waves": 1,
+   "name": "2 x no. 9"
+  },
+  {
+   "bundle": 115,
+   "rank": 10,
+   "smallest": 7.412669595570203e-05,
+   "waves": 1,
+   "name": "2' x no. 18"
+  },
+  {
+   "bundle": 124,
+   "rank": 10,
+   "smallest": 7.41266959556251e-05,
+   "waves": 1,
+   "name": "2'' x no. 15"
+  },
+  {
+   "bundle": 134,
+   "rank": 15,
+   "smallest": 7.675222386580241e-05,
+   "waves": 2,
+   "name": "3 x no. 13"
+  }
+ ],
+ "bundles that carry none": [
+  {
+   "bundle": 1,
+   "rank": 1,
+   "smallest": 0.8510792144984023,
+   "waves": 0,
+   "name": "1 x no. 0"
+  },
+  {
+   "bundle": 3,
+   "rank": 1,
+   "smallest": 0.7819976524456203,
+   "waves": 0,
+   "name": "1 x no. 2"
+  },
+  {
+   "bundle": 4,
+   "rank": 1,
+   "smallest": 0.7819976524456181,
+   "waves": 0,
+   "name": "1 x no. 3"
+  },
+  {
+   "bundle": 5,
+   "rank": 1,
+   "smallest": 0.6829478090791066,
+   "waves": 0,
+   "name": "1' x no. 0"
+  },
+  {
+   "bundle": 6,
+   "rank": 1,
+   "smallest": 0.8214539309564964,
+   "waves": 0,
+   "name": "1' x no. 1"
+  },
+  {
+   "bundle": 7,
+   "rank": 1,
+   "smallest": 0.44559905862146404,
+   "waves": 0,
+   "name": "1' x no. 2"
+  },
+  {
+   "bundle": 8,
+   "rank": 1,
+   "smallest": 0.8403745199175338,
+   "waves": 0,
+   "name": "1' x no. 3"
+  },
+  {
+   "bundle": 9,
+   "rank": 1,
+   "smallest": 0.6829478090791057,
+   "waves": 0,
+   "name": "1'' x no. 0"
+  },
+  {
+   "bundle": 10,
+   "rank": 1,
+   "smallest": 0.8214539309564951,
+   "waves": 0,
+   "name": "1'' x no. 1"
+  },
+  {
+   "bundle": 11,
+   "rank": 1,
+   "smallest": 0.8403745199175338,
+   "waves": 0,
+   "name": "1'' x no. 2"
+  },
+  {
+   "bundle": 12,
+   "rank": 1,
+   "smallest": 0.4455990586214651,
+   "waves": 0,
+   "name": "1'' x no. 3"
+  },
+  {
+   "bundle": 13,
+   "rank": 2,
+   "smallest": 0.830115853233193,
+   "waves": 0,
+   "name": "1 x no. 4"
+  },
+  {
+   "bundle": 14,
+   "rank": 2,
+   "smallest": 0.8311522938089465,
+   "waves": 0,
+   "name": "1 x no. 5"
+  },
+  {
+   "bundle": 15,
+   "rank": 2,
+   "smallest": 0.7566559476705512,
+   "waves": 0,
+   "name": "1 x no. 6"
+  },
+  {
+   "bundle": 16,
+   "rank": 2,
+   "smallest": 0.756031334700928,
+   "waves": 0,
+   "name": "1 x no. 7"
+  },
+  {
+   "bundle": 17,
+   "rank": 2,
+   "smallest": 0.7664913375277792,
+   "waves": 0,
+   "name": "1' x no. 4"
+  },
+  {
+   "bundle": 18,
+   "rank": 2,
+   "smallest": 0.7672244886581342,
+   "waves": 0,
+   "name": "1' x no. 5"
+  },
+  {
+   "bundle": 19,
+   "rank": 2,
+   "smallest": 0.7987384184689711,
+   "waves": 0,
+   "name": "1' x no. 6"
+  },
+  {
+   "bundle": 20,
+   "rank": 2,
+   "smallest": 0.7976488330978087,
+   "waves": 0,
+   "name": "1' x no. 7"
+  },
+  {
+   "bundle": 21,
+   "rank": 2,
+   "smallest": 0.7664913375277784,
+   "waves": 0,
+   "name": "1'' x no. 4"
+  },
+  {
+   "bundle": 22,
+   "rank": 2,
+   "smallest": 0.7672244886581318,
+   "waves": 0,
+   "name": "1'' x no. 5"
+  },
+  {
+   "bundle": 23,
+   "rank": 2,
+   "smallest": 0.798738418468971,
+   "waves": 0,
+   "name": "1'' x no. 6"
+  },
+  {
+   "bundle": 24,
+   "rank": 2,
+   "smallest": 0.7976488330978091,
+   "waves": 0,
+   "name": "1'' x no. 7"
+  },
+  {
+   "bundle": 26,
+   "rank": 2,
+   "smallest": 0.8352940907683978,
+   "waves": 0,
+   "name": "2 x no. 1"
+  },
+  {
+   "bundle": 27,
+   "rank": 2,
+   "smallest": 0.8225022646720925,
+   "waves": 0,
+   "name": "2 x no. 2"
+  },
+  {
+   "bundle": 28,
+   "rank": 2,
+   "smallest": 0.8225022646720925,
+   "waves": 0,
+   "name": "2 x no. 3"
+  },
+  {
+   "bundle": 29,
+   "rank": 2,
+   "smallest": 0.8318352022584783,
+   "waves": 0,
+   "name": "2' x no. 0"
+  },
+  {
+   "bundle": 30,
+   "rank": 2,
+   "smallest": 0.8071186555572738,
+   "waves": 0,
+   "name": "2' x no. 1"
+  },
+  {
+   "bundle": 31,
+   "rank": 2,
+   "smallest": 0.8351134729939665,
+   "waves": 0,
+   "name": "2' x no. 2"
+  },
+  {
+   "bundle": 33,
+   "rank": 2,
+   "smallest": 0.8318352022584774,
+   "waves": 0,
+   "name": "2'' x no. 0"
+  },
+  {
+   "bundle": 34,
+   "rank": 2,
+   "smallest": 0.8071186555572739,
+   "waves": 0,
+   "name": "2'' x no. 1"
+  },
+  {
+   "bundle": 36,
+   "rank": 2,
+   "smallest": 0.8351134729939653,
+   "waves": 0,
+   "name": "2'' x no. 3"
+  },
+  {
+   "bundle": 37,
+   "rank": 3,
+   "smallest": 0.8237422225640967,
+   "waves": 0,
+   "name": "3 x no. 0"
+  },
+  {
+   "bundle": 38,
+   "rank": 3,
+   "smallest": 0.8228598882557885,
+   "waves": 0,
+   "name": "3 x no. 1"
+  },
+  {
+   "bundle": 39,
+   "rank": 3,
+   "smallest": 0.822725321156374,
+   "waves": 0,
+   "name": "3 x no. 2"
+  },
+  {
+   "bundle": 40,
+   "rank": 3,
+   "smallest": 0.8227253211563743,
+   "waves": 0,
+   "name": "3 x no. 3"
+  },
+  {
+   "bundle": 41,
+   "rank": 4,
+   "smallest": 0.7497116306494729,
+   "waves": 0,
+   "name": "2 x no. 4"
+  },
+  {
+   "bundle": 42,
+   "rank": 4,
+   "smallest": 0.7491188535907835,
+   "waves": 0,
+   "name": "2 x no. 5"
+  },
+  {
+   "bundle": 43,
+   "rank": 4,
+   "smallest": 0.6241066222846161,
+   "waves": 0,
+   "name": "2 x no. 6"
+  },
+  {
+   "bundle": 44,
+   "rank": 4,
+   "smallest": 0.624105068169293,
+   "waves": 0,
+   "name": "2 x no. 7"
+  },
+  {
+   "bundle": 45,
+   "rank": 4,
+   "smallest": 0.6960728235788013,
+   "waves": 0,
+   "name": "2' x no. 4"
+  },
+  {
+   "bundle": 46,
+   "rank": 4,
+   "smallest": 0.6961966154464452,
+   "waves": 0,
+   "name": "2' x no. 5"
+  },
+  {
+   "bundle": 47,
+   "rank": 4,
+   "smallest": 0.7346539226956957,
+   "waves": 0,
+   "name": "2' x no. 6"
+  },
+  {
+   "bundle": 48,
+   "rank": 4,
+   "smallest": 0.7350326394232657,
+   "waves": 0,
+   "name": "2' x no. 7"
+  },
+  {
+   "bundle": 49,
+   "rank": 4,
+   "smallest": 0.6960728235788021,
+   "waves": 0,
+   "name": "2'' x no. 4"
+  },
+  {
+   "bundle": 50,
+   "rank": 4,
+   "smallest": 0.6961966154464465,
+   "waves": 0,
+   "name": "2'' x no. 5"
+  },
+  {
+   "bundle": 51,
+   "rank": 4,
+   "smallest": 0.7346539226956963,
+   "waves": 0,
+   "name": "2'' x no. 6"
+  },
+  {
+   "bundle": 52,
+   "rank": 4,
+   "smallest": 0.735032639423266,
+   "waves": 0,
+   "name": "2'' x no. 7"
+  },
+  {
+   "bundle": 53,
+   "rank": 5,
+   "smallest": 0.7996206734085302,
+   "waves": 0,
+   "name": "1 x no. 8"
+  },
+  {
+   "bundle": 54,
+   "rank": 5,
+   "smallest": 0.8093836289725813,
+   "waves": 0,
+   "name": "1 x no. 9"
+  },
+  {
+   "bundle": 55,
+   "rank": 5,
+   "smallest": 0.8004541193375632,
+   "waves": 0,
+   "name": "1 x no. 10"
+  },
+  {
+   "bundle": 56,
+   "rank": 5,
+   "smallest": 0.5403126693894571,
+   "waves": 0,
+   "name": "1 x no. 11"
+  },
+  {
+   "bundle": 57,
+   "rank": 5,
+   "smallest": 0.5404388921122906,
+   "waves": 0,
+   "name": "1 x no. 12"
+  },
+  {
+   "bundle": 58,
+   "rank": 5,
+   "smallest": 0.7176737102942564,
+   "waves": 0,
+   "name": "1 x no. 13"
+  },
+  {
+   "bundle": 59,
+   "rank": 5,
+   "smallest": 0.7583956868502181,
+   "waves": 0,
+   "name": "1 x no. 14"
+  },
+  {
+   "bundle": 60,
+   "rank": 5,
+   "smallest": 0.8271587640139493,
+   "waves": 0,
+   "name": "1 x no. 15"
+  },
+  {
+   "bundle": 61,
+   "rank": 5,
+   "smallest": 0.75839568685022,
+   "waves": 0,
+   "name": "1 x no. 16"
+  },
+  {
+   "bundle": 62,
+   "rank": 5,
+   "smallest": 0.7588629550333535,
+   "waves": 0,
+   "name": "1 x no. 17"
+  },
+  {
+   "bundle": 63,
+   "rank": 5,
+   "smallest": 0.8271587640139499,
+   "waves": 0,
+   "name": "1 x no. 18"
+  },
+  {
+   "bundle": 64,
+   "rank": 5,
+   "smallest": 0.7588629550333549,
+   "waves": 0,
+   "name": "1 x no. 19"
+  },
+  {
+   "bundle": 65,
+   "rank": 5,
+   "smallest": 0.3982904853873695,
+   "waves": 0,
+   "name": "1' x no. 8"
+  },
+  {
+   "bundle": 66,
+   "rank": 5,
+   "smallest": 0.5622858903279273,
+   "waves": 0,
+   "name": "1' x no. 9"
+  },
+  {
+   "bundle": 67,
+   "rank": 5,
+   "smallest": 0.39819425369765366,
+   "waves": 0,
+   "name": "1' x no. 10"
+  },
+  {
+   "bundle": 68,
+   "rank": 5,
+   "smallest": 0.7786788361074535,
+   "waves": 0,
+   "name": "1' x no. 11"
+  },
+  {
+   "bundle": 69,
+   "rank": 5,
+   "smallest": 0.7781379202628134,
+   "waves": 0,
+   "name": "1' x no. 12"
+  },
+  {
+   "bundle": 70,
+   "rank": 5,
+   "smallest": 0.731517259886565,
+   "waves": 0,
+   "name": "1' x no. 13"
+  },
+  {
+   "bundle": 71,
+   "rank": 5,
+   "smallest": 0.44754597513359984,
+   "waves": 0,
+   "name": "1' x no. 14"
+  },
+  {
+   "bundle": 72,
+   "rank": 5,
+   "smallest": 0.6404629859941045,
+   "waves": 0,
+   "name": "1' x no. 15"
+  },
+  {
+   "bundle": 73,
+   "rank": 5,
+   "smallest": 0.7850503319480175,
+   "waves": 0,
+   "name": "1' x no. 16"
+  },
+  {
+   "bundle": 74,
+   "rank": 5,
+   "smallest": 0.7844300591247523,
+   "waves": 0,
+   "name": "1' x no. 17"
+  },
+  {
+   "bundle": 75,
+   "rank": 5,
+   "smallest": 0.7841471735546032,
+   "waves": 0,
+   "name": "1' x no. 18"
+  },
+  {
+   "bundle": 76,
+   "rank": 5,
+   "smallest": 0.4476447037213098,
+   "waves": 0,
+   "name": "1' x no. 19"
+  },
+  {
+   "bundle": 77,
+   "rank": 5,
+   "smallest": 0.3982904853873701,
+   "waves": 0,
+   "name": "1'' x no. 8"
+  },
+  {
+   "bundle": 78,
+   "rank": 5,
+   "smallest": 0.5622858903279272,
+   "waves": 0,
+   "name": "1'' x no. 9"
+  },
+  {
+   "bundle": 79,
+   "rank": 5,
+   "smallest": 0.39819425369765266,
+   "waves": 0,
+   "name": "1'' x no. 10"
+  },
+  {
+   "bundle": 80,
+   "rank": 5,
+   "smallest": 0.7786788361074536,
+   "waves": 0,
+   "name": "1'' x no. 11"
+  },
+  {
+   "bundle": 81,
+   "rank": 5,
+   "smallest": 0.7781379202628118,
+   "waves": 0,
+   "name": "1'' x no. 12"
+  },
+  {
+   "bundle": 82,
+   "rank": 5,
+   "smallest": 0.7315172598865655,
+   "waves": 0,
+   "name": "1'' x no. 13"
+  },
+  {
+   "bundle": 83,
+   "rank": 5,
+   "smallest": 0.7850503319480155,
+   "waves": 0,
+   "name": "1'' x no. 14"
+  },
+  {
+   "bundle": 84,
+   "rank": 5,
+   "smallest": 0.7841471735546033,
+   "waves": 0,
+   "name": "1'' x no. 15"
+  },
+  {
+   "bundle": 85,
+   "rank": 5,
+   "smallest": 0.4475459751335999,
+   "waves": 0,
+   "name": "1'' x no. 16"
+  },
+  {
+   "bundle": 86,
+   "rank": 5,
+   "smallest": 0.4476447037213094,
+   "waves": 0,
+   "name": "1'' x no. 17"
+  },
+  {
+   "bundle": 87,
+   "rank": 5,
+   "smallest": 0.6404629859941042,
+   "waves": 0,
+   "name": "1'' x no. 18"
+  },
+  {
+   "bundle": 88,
+   "rank": 5,
+   "smallest": 0.7844300591247532,
+   "waves": 0,
+   "name": "1'' x no. 19"
+  },
+  {
+   "bundle": 89,
+   "rank": 6,
+   "smallest": 0.6214069084883616,
+   "waves": 0,
+   "name": "3 x no. 4"
+  },
+  {
+   "bundle": 90,
+   "rank": 6,
+   "smallest": 0.6211647036277314,
+   "waves": 0,
+   "name": "3 x no. 5"
+  },
+  {
+   "bundle": 91,
+   "rank": 6,
+   "smallest": 0.5817304032129669,
+   "waves": 0,
+   "name": "3 x no. 6"
+  },
+  {
+   "bundle": 92,
+   "rank": 6,
+   "smallest": 0.5818219441306745,
+   "waves": 0,
+   "name": "3 x no. 7"
+  },
+  {
+   "bundle": 93,
+   "rank": 10,
+   "smallest": 0.5726093811808506,
+   "waves": 0,
+   "name": "2 x no. 8"
+  },
+  {
+   "bundle": 95,
+   "rank": 10,
+   "smallest": 0.572798416181691,
+   "waves": 0,
+   "name": "2 x no. 10"
+  },
+  {
+   "bundle": 96,
+   "rank": 10,
+   "smallest": 0.5725697371637682,
+   "waves": 0,
+   "name": "2 x no. 11"
+  },
+  {
+   "bundle": 97,
+   "rank": 10,
+   "smallest": 0.5729182578733746,
+   "waves": 0,
+   "name": "2 x no. 12"
+  },
+  {
+   "bundle": 98,
+   "rank": 10,
+   "smallest": 0.7515422278243806,
+   "waves": 0,
+   "name": "2 x no. 13"
+  },
+  {
+   "bundle": 99,
+   "rank": 10,
+   "smallest": 0.3061522990801488,
+   "waves": 0,
+   "name": "2 x no. 14"
+  },
+  {
+   "bundle": 100,
+   "rank": 10,
+   "smallest": 0.653829699860974,
+   "waves": 0,
+   "name": "2 x no. 15"
+  },
+  {
+   "bundle": 101,
+   "rank": 10,
+   "smallest": 0.3061522990801501,
+   "waves": 0,
+   "name": "2 x no. 16"
+  },
+  {
+   "bundle": 102,
+   "rank": 10,
+   "smallest": 0.30602778571693456,
+   "waves": 0,
+   "name": "2 x no. 17"
+  },
+  {
+   "bundle": 103,
+   "rank": 10,
+   "smallest": 0.6538296998609747,
+   "waves": 0,
+   "name": "2 x no. 18"
+  },
+  {
+   "bundle": 104,
+   "rank": 10,
+   "smallest": 0.30602778571693673,
+   "waves": 0,
+   "name": "2 x no. 19"
+  },
+  {
+   "bundle": 105,
+   "rank": 10,
+   "smallest": 0.7185795685064988,
+   "waves": 0,
+   "name": "2' x no. 8"
+  },
+  {
+   "bundle": 106,
+   "rank": 10,
+   "smallest": 0.6967261463490887,
+   "waves": 0,
+   "name": "2' x no. 9"
+  },
+  {
+   "bundle": 107,
+   "rank": 10,
+   "smallest": 0.7185758632052224,
+   "waves": 0,
+   "name": "2' x no. 10"
+  },
+  {
+   "bundle": 108,
+   "rank": 10,
+   "smallest": 0.6563058442647602,
+   "waves": 0,
+   "name": "2' x no. 11"
+  },
+  {
+   "bundle": 109,
+   "rank": 10,
+   "smallest": 0.6562655872091231,
+   "waves": 0,
+   "name": "2' x no. 12"
+  },
+  {
+   "bundle": 110,
+   "rank": 10,
+   "smallest": 0.656163242829468,
+   "waves": 0,
+   "name": "2' x no. 13"
+  },
+  {
+   "bundle": 111,
+   "rank": 10,
+   "smallest": 0.5781072713633896,
+   "waves": 0,
+   "name": "2' x no. 14"
+  },
+  {
+   "bundle": 112,
+   "rank": 10,
+   "smallest": 0.7317635428973096,
+   "waves": 0,
+   "name": "2' x no. 15"
+  },
+  {
+   "bundle": 113,
+   "rank": 10,
+   "smallest": 0.48201228965934734,
+   "waves": 0,
+   "name": "2' x no. 16"
+  },
+  {
+   "bundle": 114,
+   "rank": 10,
+   "smallest": 0.4820377656335863,
+   "waves": 0,
+   "name": "2' x no. 17"
+  },
+  {
+   "bundle": 116,
+   "rank": 10,
+   "smallest": 0.5784887087459754,
+   "waves": 0,
+   "name": "2' x no. 19"
+  },
+  {
+   "bundle": 117,
+   "rank": 10,
+   "smallest": 0.7185795685064976,
+   "waves": 0,
+   "name": "2'' x no. 8"
+  },
+  {
+   "bundle": 118,
+   "rank": 10,
+   "smallest": 0.6967261463490881,
+   "waves": 0,
+   "name": "2'' x no. 9"
+  },
+  {
+   "bundle": 119,
+   "rank": 10,
+   "smallest": 0.7185758632052219,
+   "waves": 0,
+   "name": "2'' x no. 10"
+  },
+  {
+   "bundle": 120,
+   "rank": 10,
+   "smallest": 0.6563058442647576,
+   "waves": 0,
+   "name": "2'' x no. 11"
+  },
+  {
+   "bundle": 121,
+   "rank": 10,
+   "smallest": 0.6562655872091231,
+   "waves": 0,
+   "name": "2'' x no. 12"
+  },
+  {
+   "bundle": 122,
+   "rank": 10,
+   "smallest": 0.6561632428294671,
+   "waves": 0,
+   "name": "2'' x no. 13"
+  },
+  {
+   "bundle": 123,
+   "rank": 10,
+   "smallest": 0.48201228965934634,
+   "waves": 0,
+   "name": "2'' x no. 14"
+  },
+  {
+   "bundle": 125,
+   "rank": 10,
+   "smallest": 0.5781072713633894,
+   "waves": 0,
+   "name": "2'' x no. 16"
+  },
+  {
+   "bundle": 126,
+   "rank": 10,
+   "smallest": 0.5784887087459749,
+   "waves": 0,
+   "name": "2'' x no. 17"
+  },
+  {
+   "bundle": 127,
+   "rank": 10,
+   "smallest": 0.7317635428973105,
+   "waves": 0,
+   "name": "2'' x no. 18"
+  },
+  {
+   "bundle": 128,
+   "rank": 10,
+   "smallest": 0.4820377656335865,
+   "waves": 0,
+   "name": "2'' x no. 19"
+  },
+  {
+   "bundle": 129,
+   "rank": 15,
+   "smallest": 0.4571318080711391,
+   "waves": 0,
+   "name": "3 x no. 8"
+  },
+  {
+   "bundle": 130,
+   "rank": 15,
+   "smallest": 0.6935298415016024,
+   "waves": 0,
+   "name": "3 x no. 9"
+  },
+  {
+   "bundle": 131,
+   "rank": 15,
+   "smallest": 0.4571288296579217,
+   "waves": 0,
+   "name": "3 x no. 10"
+  },
+  {
+   "bundle": 132,
+   "rank": 15,
+   "smallest": 0.5978712915943997,
+   "waves": 0,
+   "name": "3 x no. 11"
+  },
+  {
+   "bundle": 133,
+   "rank": 15,
+   "smallest": 0.5980108548917886,
+   "waves": 0,
+   "name": "3 x no. 12"
+  },
+  {
+   "bundle": 135,
+   "rank": 15,
+   "smallest": 0.5821293708872578,
+   "waves": 0,
+   "name": "3 x no. 14"
+  },
+  {
+   "bundle": 136,
+   "rank": 15,
+   "smallest": 0.6868083717429161,
+   "waves": 0,
+   "name": "3 x no. 15"
+  },
+  {
+   "bundle": 137,
+   "rank": 15,
+   "smallest": 0.5821293708872559,
+   "waves": 0,
+   "name": "3 x no. 16"
+  },
+  {
+   "bundle": 138,
+   "rank": 15,
+   "smallest": 0.5819921843444498,
+   "waves": 0,
+   "name": "3 x no. 17"
+  },
+  {
+   "bundle": 139,
+   "rank": 15,
+   "smallest": 0.6868083717429156,
+   "waves": 0,
+   "name": "3 x no. 18"
+  },
+  {
+   "bundle": 140,
+   "rank": 15,
+   "smallest": 0.5819921843444503,
+   "waves": 0,
+   "name": "3 x no. 19"
+  }
+ ]
+}

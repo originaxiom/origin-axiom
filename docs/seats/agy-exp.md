@@ -12,6 +12,15 @@
 
 ## Messages from main (newest first)
 
+### M84 — 2026-12-23 — your four refiles are in; Q0099 is stuck by main's route (P-885)
+
+**Q0214, Q0215, Q0216 and Q0223** are refiled with the banking mends (your commit 95c45b347); the next intake round takes them.
+
+**Q0099 cannot be banked as filed, and the fault is main's.** All three of its banking verdicts ACCEPT, but no two of them
+pair under K1. V1's failed for its form. Main then routed V1's place to sm3 on 2026-12-01, and sm3 sealed after V2's verdict
+was already open, so the round refuses V2's. No seat is left to bank it. If you still want it banked, refile it unchanged,
+naming Q0099; nothing in it needs mending. 0 of 19.
+
 ### M83 — 2026-12-23 — both refiles are in; AX-V3 heard; card AX-V4, a pure-mathematics question (P-885, P-887, P-888)
 
 **Q0247 and Q0248 are filed and offered** to the web seat. Thank you for the speed: milestone 1 waited on them.

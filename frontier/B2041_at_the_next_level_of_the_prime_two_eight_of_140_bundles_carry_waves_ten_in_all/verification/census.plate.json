@@ -1,0 +1,14 @@
+{
+ "plate": "level-four-census",
+ "title": "Zero modes at the next level of the prime 2",
+ "caption": "Each of the 140 irreducible flat bundles through the figure-eight's image mod 4 times 2T, ordered by rank (1 to 15), with the smallest singular value of the Dirac operator's matching problem at eigenvalue zero. Eight bundles fall below 1e-4 (ten waves); the other 132 stay above 0.3. The gap is a factor of about 4000.",
+ "line": "the wave",
+ "data": "census.json",
+ "kind": "scatter",
+ "x": {"label": "bundle, ordered by rank", "scale": "linear"},
+ "y": {"label": "smallest singular value at eigenvalue zero", "scale": "log"},
+ "series": [
+  {"name": "carry waves", "list": "bundles that carry waves", "x": "bundle", "y": "smallest"},
+  {"name": "carry none", "list": "bundles that carry none", "x": "bundle", "y": "smallest"}
+ ]
+}

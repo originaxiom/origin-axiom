@@ -22151,3 +22151,12 @@ Borromean rings. So the wave and the space determine each other, once the number
 - The web seat found a real gap in yesterday's result on leptons and down quarks. It is entered in its name.
 
 No size of the Standard Model is fixed. 0 of 19.
+
+## 2026-12-23 — The next level heard (S307b)
+
+**What happened.** Main listened one level deeper, in all 140 of the space's next-smallest bundles. Waves sit in eight of them, ten in all. Two are in the family triplet, which had none one level down.
+- Of the new waves whose kind was read, three are of the two kinds already known. One is not. Its pattern is the opposite of the second wave's, and on the simplest reading it fits none of the kinds expected. What it is, is open.
+- Two more, in the family triplet, are not read yet.
+- The banking seat's five questions are answered. Two of its refusals were main's doing, a route made on 1 December, and are said so.
+
+No size is fixed. 0 of 19.

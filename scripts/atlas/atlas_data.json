@@ -19442,6 +19442,18 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2041": {
+   "slug": "at the next level of the prime two eight of 140 bundles carry waves ten in all",
+   "motifs": [
+    "figure_eight",
+    "eisenstein"
+   ],
+   "refs": [],
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 8,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B204": {
    "slug": "metallic wrt period",
    "motifs": [
