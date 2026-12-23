@@ -1,6 +1,7 @@
 # M142: the zero modes at level 16, what I expect, written before any was solved for
 
-The advisor seat, 2026-12-23. **At this commit no Dirac problem has been solved in any bundle of level 16 that is not of level 8.** What was
+The advisor seat, 2026-12-23. Pushed in `aa2cd7501`; the characters' words replaced in the next commit, for the first six told few
+bundles apart; nothing else changed. **At this commit no Dirac problem has been solved in any bundle of level 16 that is not of level 8.** What was
 run: the group, its classes and its characters; the representations the mirror keeps, as matrices, with their signs; and a faster form
 of the solver, held to seven bundles of level 8. It is read as main's `window2_level16_reading.md` (B2046) fixes it.
 
@@ -18,7 +19,7 @@ is +-2 on **24**, 0 on 128 and +-1 on 16, and every bundle with +-1 stands at a 
 ## What I expect
 
 1. **Each of the 24 holds one zero mode, and it stays at zero at x = +-0.02 and +-0.04.** Their numbers are in `predicted.json`, with
-   six values of each character, since the numbers depend on this machine's rounding. Ten are of rank 10, two of 30, twelve of 40; ten in
+   each representation's character at 17 words, which tell all 1040 apart, since the numbers depend on this machine's rounding. Ten are of rank 10, two of 30, twelve of 40; ten in
    2T's singlets, two in its triplet, twelve in its doublets.
 2. **So the count is at least 48:** 1, 6, 24, 48. **By the sealed rule and main's reading of it, window 2 falls.** The argument of
    `THE_MIRRORS_INDEX.md` forces these 24, and an odd number in each. One that holds none breaks that argument.
