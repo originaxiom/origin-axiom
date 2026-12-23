@@ -5,7 +5,7 @@
  "commit": "62dac5c6e1a4695be13c0218cafbf9df32716390",
  "card_path": "relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md",
  "title": "Principal-series golden ray classification to p <= 251 (unique Leg(5) vs order-5 Rays(31)), zero-gap characteristic-0 orbit census through mod 81, and exact rational Sturm proof of the mod-243 ceiling (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -54,6 +54,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-23T23:17:02Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at c44f33ee8: RETURNED: the returning verdict's point holds (K9), as on Q0257. The mathematics stands in both seats' own code, and the ground of Q0176's return is mended. The effect conditions A01 (the modulus on the strip, a fitted input), A03 (the line class's offset, a chosen one) and P-374 (a recount of typed data), and the card, with no frame and no identification, has no sentence connecting its golden kernels, its orbit census or its mod-243 ceiling with any of them. Refile with an effect that names only what the card bears on, or none; nothing else needs to change."
   }
  ],
  "claim_sha256": "1cd7afb1971c77071f9e4a6528016b3db5ee890cc086a3aee4f400937e0e99d8"
