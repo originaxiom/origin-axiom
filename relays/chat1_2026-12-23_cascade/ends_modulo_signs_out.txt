@@ -1,0 +1,26 @@
+rule A as signs (0, 180), ends modulo  2:    6 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.6667; next |H| 0.0000
+rule A as signs (0, 180), ends modulo  3:   24 places; largest |H| 2.828427, multiplicity 3 at + and 3 at -; share of the start in it 0.2500; next |H| 2.4495
+rule A as signs (0, 180), ends modulo  4:   48 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0833; next |H| 2.8284
+rule A as signs (0, 180), ends modulo  5:  120 places; largest |H| 3.236068, multiplicity 3 at + and 3 at -; share of the start in it 0.0500; next |H| 2.8284
+rule A as signs (0, 180), ends modulo  6:  144 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0278; next |H| 3.0000
+rule A as signs (0, 180), ends modulo  7:  336 places; largest |H| 3.162278, multiplicity 8 at + and 8 at -; share of the start in it 0.0476; next |H| 3.0455
+rule A as signs (0, 180), ends modulo  8:  384 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0104; next |H| 3.0204
+rule A as signs (0, 180), ends modulo  9:  648 places; largest |H| 3.189398, multiplicity 12 at + and 12 at -; share of the start in it 0.0370; next |H| 3.1260
+rule A as signs (0, 180), ends modulo 10:  720 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0056; next |H| 3.2361
+rule A as signs (0, 180), ends modulo 12: 1152 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0035; next |H| 3.1463
+rule A as signs (180, 0), ends modulo  2:    6 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.6667; next |H| 0.0000
+rule A as signs (180, 0), ends modulo  3:   24 places; largest |H| 2.828427, multiplicity 3 at + and 3 at -; share of the start in it 0.2500; next |H| 2.4495
+rule A as signs (180, 0), ends modulo  4:   48 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0833; next |H| 2.8284
+rule A as signs (180, 0), ends modulo  5:  120 places; largest |H| 3.236068, multiplicity 3 at + and 3 at -; share of the start in it 0.0500; next |H| 2.8284
+rule A as signs (180, 0), ends modulo  6:  144 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0278; next |H| 3.0000
+rule A as signs (180, 0), ends modulo  7:  336 places; largest |H| 3.162278, multiplicity 8 at + and 8 at -; share of the start in it 0.0476; next |H| 3.0455
+rule A as signs (180, 0), ends modulo  8:  384 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0104; next |H| 3.0204
+rule A as signs (180, 0), ends modulo  9:  648 places; largest |H| 3.189398, multiplicity 12 at + and 12 at -; share of the start in it 0.0370; next |H| 3.1260
+rule A as signs (180, 0), ends modulo 10:  720 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0056; next |H| 3.2361
+rule A as signs (180, 0), ends modulo 12: 1152 places; largest |H| 3.464102, multiplicity 2 at + and 2 at -; share of the start in it 0.0035; next |H| 3.1463
+by hand, modulo 2: L and R are two of the three exchanges in the six permutations; H = 2 (L - R) is 0 on both characters and has H^2 = 12 on the doublet, so after one move only the doublet is left
+   eigenvalues on the six places: [-3.464102 -3.464102  0.        0.        3.464102  3.464102] ; A^3 = 12 A: True
+   amplitudes on the six places after 1 move(s): [0, -2, 2, 0, 0, 0]
+   amplitudes on the six places after 2 move(s): [8, 0, 0, -4, -4, 0]
+   amplitudes on the six places after 3 move(s): [0, -24, 24, 0, 0, 0]
+   amplitudes on the six places after 4 move(s): [96, 0, 0, -48, -48, 0]

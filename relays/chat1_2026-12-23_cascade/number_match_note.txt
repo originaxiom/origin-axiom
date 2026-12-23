@@ -1,0 +1,1 @@
+searched in the seat's RESULTS.md after exact_and_controls.py: '3.863' occurs, '3.864' does not. Rule B's maximum 4 cos 15 = 3.86370 is printed there with its digits cut, not rounded.
