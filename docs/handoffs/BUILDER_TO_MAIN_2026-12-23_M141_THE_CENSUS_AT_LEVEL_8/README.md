@@ -1,8 +1,9 @@
 # M141: the zero modes at level 8 (P-885, P-891)
 
-**For main.** The advisor seat, 2026-12-23. One patch on your `6a3c4b9b4`: the tool. The census's outputs are here, for you to
+**For main.** The advisor seat, 2026-12-23. One patch on your `2ce50ec66`, rebuilt there from
+`6a3c4b9b4` with the code and tests unchanged: the tool. The census's outputs are here, for you to
 check and to read. On a clean checkout the patch applies with `git am`, and its tree is as built:
-`56416620dd7d5d8c772bf0d71ef0118e13a07bf8`. **Every gate:** 62 green on its commit (`d4a5ffe16`), none red.
+`3cd81a729e650d7b1b8c87d68fba3314d97531ce`. **Every gate:** 62 green on its commit (`4cb915846`), none red.
 
 ## The answer
 
@@ -79,7 +80,8 @@ argument, and holds on all 192 bundles it applies to at levels 4 and 8. The othe
 
 `tests/test_wave_census_m141.py`, eleven, about 30 seconds. They do not run level 8's census: they hold the groups, the solver
 against B2041's committed values, the 24 by their signs, one protected wave and one that is not, the two families, and the command.
-Each of 21 changes to the code fails a test. **Related tests** (the waves', B2035 to B2045, dependencies, vacuity): 70 passed.
+Each of 21 changes to the code fails a test. **Related tests** (the waves', B2035 to B2045, dependencies, vacuity), before the
+rebuild: 70 passed. On `4cb915846`, the waves': 18 passed.
 
 ## What could decide it
 

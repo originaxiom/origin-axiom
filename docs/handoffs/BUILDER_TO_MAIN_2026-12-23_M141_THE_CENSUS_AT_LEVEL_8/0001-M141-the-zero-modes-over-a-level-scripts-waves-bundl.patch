@@ -1,4 +1,4 @@
-From d4a5ffe16676e8b447f4238ef5cc7bf9155b63c4 Mon Sep 17 00:00:00 2001
+From 4cb9158467e80e6ea3c7d34d424a8c57c1ced40c Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
 Subject: [PATCH] M141: the zero modes over a level: scripts/waves/bundles.py
@@ -20,13 +20,13 @@ Subject: [PATCH] M141: the zero modes over a level: scripts/waves/bundles.py
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index ae2fde889..e945c7112 100644
+index 52a7a3ccc..c06965e37 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,15 @@
  # Changelog
  
-+## S307m THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141) (2026-12-23)
++## S307n THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141) (2026-12-23)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
@@ -36,19 +36,19 @@ index ae2fde889..e945c7112 100644
 +- **The census at level 8** is in the hand-over, not here: its reading is main's. The expectations were committed first.
 +- **Tests:** `tests/test_wave_census_m141.py`, eleven; level 8's census itself is not run there.
 +
- ## S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)
+ ## S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)
  
- - **A140** (card W-G2): the five-colouring confirmed; the class between the two lifts has order 4, is decided on the meridian and vanishes on no reflection. **AGY-L4** (blind): of 42 level-4 bundles, zero modes in exactly two, as main's B2041 finds. **Cards:** W-G3 to the web seat (M131: the families and walls of B2045 from the group alone); the level-8 listening to the agy lane (M49, blind, beside the builder's M141). Harvest rows 2119 and 2120, relay row A140.
+ - **The ledger opened** at the author's word: `queue/plants/ROUND_1.json`, byte for byte the ledger sealed in `1927c9005` (SHA-256 3b0c6b64...9110); `plants.py --check` ok. **The measure** on the queue's branch at `bc94281b1`: V1 and V2 each 2 of 3 (P1, Q0032, and P2, Q0009, caught; P3, Q0010, K10, accepted by both); the peer stage 1 of 1 (agy on Q0009); P4 (Q0031) returned at intake for its own decisive lines' hash, so K7 is untested; K2, K4, K6 and K9 never planted; none sealed late, none opened early. The record: `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 6fcf4ff99..434e1444f 100644
+index f142db767..9e44750cf 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22273,3 +22273,11 @@
- **What happened.** The web seat confirmed exactly how the knot's two loops act on the five, and showed that the difference between the two ways of attaching phases to the sixteen is settled at the first loop. The agy lane, working blind, found zero modes in exactly the same two of forty-two bundles as main's census. The next level is now asked of two seats independently, and the web seat is asked whether the two families can be read from the group alone.
+@@ -22281,3 +22281,11 @@
+ **Why it matters.** It is the record's first measure of how well its checks catch a fault no one told them about, and the miss shows where to look: a true statement is the easiest fault to pass.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307m)
++## 2026-12-23 — A tool to hear the next level (S307n)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
@@ -56,22 +56,22 @@ index 6fcf4ff99..434e1444f 100644
 +
 +0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index b092b93bc..4e10dd68f 100644
+index 36f9c285c..e37a4c3a4 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -112,6 +112,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307m THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141) (2026-12-23)”
++- “S307n THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141) (2026-12-23)”
+ - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
  - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
  - “S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)”
- - “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
 @@ -119,7 +120,6 @@
+ - “S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)”
  - “S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
  - “S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)”
- - “S307i THE BUILDER'S ANSWER ON B1961'S FLOATS; ITS MEND APPROVED (P-885) (2026-12-23)”
--- “S307h THE BUILDER'S M135 LANDED; A138 READ; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
+-- “S307i THE BUILDER'S ANSWER ON B1961'S FLOATS; ITS MEND APPROVED (P-885) (2026-12-23)”
  
  ## The latest campaign line
  
