@@ -16,8 +16,8 @@
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
 2. **The wave** (new, 2026-12-23; B2035 to B2038, B2040 to B2042). One exact massless wave with no parameter in it has the figure-eight's group as its exact symmetry group. Seen from it, its sixteen kin split
-   1 + 5 + 10. Given one reading, that these are a generation's states, keeping the wave and commuting with the meridian leaves the Standard Model's group. That would stand in place of the level's
-   postulate and most of the four bits. Next, in this order: an independent, blind computation; a hostile reading of that one reading; the waves at the next level of the prime 2. A second wave, in the family doublet, is known in closed form too
+   1 + 5 + 10. Given one reading, that these are a generation's states, keeping the wave and commuting with the meridian's bare permutation leaves the Standard Model's group.
+   With the meridian's own phases it is not in Spin(10) under that reading, so the step costs one more choice (B2044); only with it could it stand in place of the level's postulate and most of the four bits. The independent, blind computation is made and agrees, but for the flow's size, still to be reconciled; the hostile reading is made (above). Next: the waves at the next level of the prime 2. A second wave, in the family doublet, is known in closed form too
    (B2040); three kinds beside the neutral one are possible, and all three exist (B2042). At the next level eight of 140 bundles carry waves, ten in all,
    six of them of the two known kinds. The waves of sqrt2 and sqrt6 exist too, at deeper levels, and four of the level-4 waves, the
    family triplet's two among them, come from no Hecke character of any extension a level of 2 and 3 allows (B2041, B2042). Then the couplings between the waves on the figure-eight itself, where no modulus enters.
@@ -32,8 +32,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1740 |
-| … PROVED | 1233 |
+| arcs with a verdict file | 1741 |
+| … PROVED | 1234 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -43,13 +43,14 @@
 | … “OWNER” | 0 |
 | … “DONE” | 558 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2103 |
+| harvest rows (the last number) | 2107 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2044 | PROVED | “THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase…” |
 | B2043 | PROVED | “REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own…” |
 | B2042 | PROVED | “THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey…” |
 | B2041 | PROVED | “AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irred…” |
@@ -61,16 +62,14 @@
 | B2035 | PROVED | “THE FIGURE-EIGHT IS THE EXACT SYMMETRY GROUP OF ONE WAVE (PROVED for its checks; data-free; the wave's formula is the agy lane's): over the Eisenstein integers the odd theta spinor of the form x^2 with characteristic at…” |
 | B2034 | PROVED | “ACTING ON ALL THE MATTER ALIKE, THE COUPLING MAKES LEPTONS AND DOWN QUARKS ONE MATRIX AGAIN (PROVED, exact; the web seat's finding, recomputed on main): inserted in 10 . 5bar . 5bar_H, B2029's operator gives down (3/2)A…” |
 | B2033 | PROVED | “THE MASSES AND ANGLES FALL BY THE GENERATIONS' CHARGES UNDER ONE SHIFT OF THE MODULUS (PROVED for its checks; data-free): the zero point's matrix and the 24 points' carry one pair of unitaries under tau -> tau + 1, with…” |
-| B2032 | PROVED | “WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators,…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 118)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 117)
 
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
-- **P-888** (LEAD, 2026-12-23) — “THE WAVE (B2035 to B2037, on the agy lane's closed form): one exact zero mode of the Dirac operator on the figure-eight complement, kept by exactly the figure-eight's group among SL(2, Z[w]); its six…”
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
@@ -109,21 +108,22 @@
 - **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
 - **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
 - **P-638** (LEAD, 2026-11-04) — “U_e AND THE PMNS IN B1656's FRAME — A CANDIDATE SECOND HELD-OUT QUANTITY (the chronicle archive (web era), 2026-07-15: U_e never computed; L189 item (1), starred as one of the record's two genuine ph…”
+- **P-637** (LEAD, 2026-11-04) — “THE LOOP LIFT OF THE RANK-≤2 YUKAWA (the chronicle archive (web era), 2026-07-01: a radiative flavour ladder — third generation at tree, second at one loop, first at two — run in chat; its result and…”
 
 ## The last landings (CHANGELOG)
 
+- “S307f B2044: THE MERIDIAN'S OWN PHASES, AND READING R COSTS ONE MORE CHOICE (P-888) (2026-12-23)”
+- “S307f M133 LANDED: A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; the builder's M133) (2026-12-23)”
 - “S307e REVIEW 98 OPENED AND ENTERED (B2043; P-885) (2026-12-23)”
 - “S307d THE WAVES OF SQRT2 AND SQRT6; FOUR WAVES FROM NO HECKE CHARACTER (B2042; P-889) (2026-12-23)”
 - “S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)”
 - “S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)”
 - “S307a ONE WAVE, AND A SECOND (B2034 TO B2040; P-888, P-889, P-890) (2026-12-23)”
 - “S306z M125 TO THE WEB SEAT: A131 ACCEPTED; A BLIND COMPUTATION ASKED (P-863, P-866) (2026-12-23)”
-- “S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)”
-- “S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307e: REVIEW 98 OPENED AND ENTERED (B2043, PROVED, a process arc)).** Three cold readers of the window from Review 97's anchor caught nine of nine planted faults and found twenty in main's own recent record, all corrected and dated; three items to the builder. 0 of 19.”
+“LATEST (2026-12-23, S307f: B2044 (PROVED for its checks; data-free); M133 landed).** The meridian's own phases on the five are i, -i and 1, and with them the knot's group does not act inside Spin(10) under the matching reading R uses: B2036's SU(3) x SU(2) x U(1) needs the bare lift as one more choice, as the web seat's hostile reading argued. The blind computation (agy-002) agrees with B2035, B2036, B2040 and B2041, but for the flow's size, still to be reconciled. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

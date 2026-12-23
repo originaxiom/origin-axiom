@@ -1,0 +1,97 @@
+{
+ "cycles of the true meridian, lines and the power of zeta_8": [
+  [
+   [
+    0,
+    2
+   ],
+   0
+  ],
+  [
+   [
+    1,
+    3
+   ],
+   0
+  ],
+  [
+   [
+    4,
+    7
+   ],
+   2
+  ],
+  [
+   [
+    5,
+    6
+   ],
+   2
+  ],
+  [
+   [
+    8
+   ],
+   0
+  ],
+  [
+   [
+    9
+   ],
+   0
+  ],
+  [
+   [
+    10
+   ],
+   0
+  ],
+  [
+   [
+    11
+   ],
+   0
+  ],
+  [
+   [
+    12,
+    13
+   ],
+   6
+  ],
+  [
+   [
+    14,
+    15
+   ],
+   6
+  ]
+ ],
+ "the five: fixed line, swaps, and the meridian squared on each swap": {
+  "fixed": [
+   9
+  ],
+  "on the fixed line, power of zeta_8": [
+   0
+  ],
+  "swaps": [
+   [
+    5,
+    6
+   ],
+   [
+    14,
+    15
+   ]
+  ],
+  "squared on each swap, power of zeta_8": [
+   2,
+   6
+  ]
+ },
+ "best fit, Spin(10) torus with an extra U(1), residual": 0.1666666666666659,
+ "best fit inside Spin(10), residual": 0.24999999999999922,
+ "the control: B2036's lift, same cycles": true,
+ "the control's fit residual": 5.217575330938348e-29,
+ "no combination of the five is kept: smallest singular value of [A - 1; B - 1]": 0.9472195895901645
+}

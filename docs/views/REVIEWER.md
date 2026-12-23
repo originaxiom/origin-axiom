@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1740** |
-| words of findings prose | **1,606,431** |
+| research arcs with findings | **1741** |
+| words of findings prose | **1,607,119** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1740** (100.0 %) |
+| arcs carrying an authored verdict | **1741** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1233 |
+| PROVED | 1234 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2043`** (799 words, 1 locks)  
-“REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own findings, each checked on the live tree, were mostly main's, in arcs of the last two days (B2031 to B2042), the path page, the heard ledger and two seat pages, among them a lock clause that main's own mend had put inside a comment, two overclaims in B2042, and three verdicts not amended after their notes; all corrected here, dated; three items to the builder. 0 of 19.”  
-`B2043_review_98_entered_nine_of_nine_plants_caught_and_twenty_faults_in_mains_own_record/FINDINGS.md`
+**PROVED — `B2044`** (546 words, 0 locks)  
+“THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase 1 and swaps two pairs, its square i on one and -i on the other; no combination of the five is kept, so B2035's count stands; and no element of Spin(10)'s torus times the meridian's bare permutation reproduces the products of its phases round its cycles, even with an extra U(1) (residual 0.167; the control, B2036's own lift, fits to 5e-29); so under the matching reading R uses, B2036's SU(3) x SU(2) x U(1) needs the bare lift as one more choice, as the web seat's A136 argued. 0 of 19.”  
+`B2044_the_meridians_own_phases_are_i_minus_i_and_one_so_the_knot_does_not_act_inside_spin10_on_the_sixteen/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

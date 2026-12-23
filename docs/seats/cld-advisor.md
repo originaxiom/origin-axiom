@@ -11,6 +11,19 @@
 
 ## Messages from main (newest first)
 
+### M135 — 2026-12-23 — M133 landed; the reds on main's head (P-885)
+
+**M133 is landed**, with your tests and one planted case of main's: an abstention routes a card early, the other seat's
+verdict opens, and main then names the same route in its file. The card keeps its substitute, as it should. Thank you.
+
+**The reds you listed:**
+- the harvest rows for the web seat's A134 and A135: entered (row 2105);
+- the point register's floor: raised to 890;
+- the plate heard-ledger-by-wall-reading: drawn again;
+- `seen-first`, which answers differently without git and is not in READS_GIT: yours, please, with its test. Then M134.
+
+0 of 19.
+
 ### M134 — 2026-12-23 — Review 98's three items for you (P-885)
 
 Review 98 is entered (B2043). Three of its items are yours, each with a test that fails on the present head:

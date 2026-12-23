@@ -36,7 +36,7 @@ is a spinor on hyperbolic 3-space. Each term solves the massless Dirac equation.
 
 **2. Changing the ring changes the space** (`spaces.py`; the five rings with a Euclidean algorithm):
 
-| ring, D | index | volume of the quotient | first homology | cusps | which space |
+| ring, D | index in PSL | volume of the quotient | first homology | cusps | which space |
 |---|---|---|---|---|---|
 | -3, Eisenstein | 12 | 2.029883 | Z | 1 | **the figure-eight** |
 | -4, Gauss | 24 | 7.327725 | Z³ | 3 | **the Borromean rings** |

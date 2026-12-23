@@ -4,7 +4,7 @@
 retracted the bare use of "VEV" and wrote a rule; one hour later the LAW_MAP audit found that
 exact error still live in a row written the same day. A retraction needs a **sweep**.*
 
-**Currency (verified 2026-11-26, through B2013, at Review 87).** The B1975–B2013 window retracted two correlations, B2003's and B2005's (B2011), registered below, and withdrew B1980's S-failure (B1982, registered as "through the one cusp"); Review 87 (B2013) struck the remaining instances of the last from B1980's verdict line and body. Its other mends were scopings, with no phrase owed a sweep.
+**Currency (verified 2026-12-23, through B2044, at Review 98 and S307f).** In the B2014–B2044 window no phrase is struck. B2032 withdrew B2031's lead, and B2034 left that withdrawal unestablished; Review 98's mends corrected numbers and scopes; B2044 narrows B2036's reading R by one choice, the meridian's lift. All are rows of `docs/RETRACTIONS.md`, and their scopes travel in the arcs' dated notes, their verdicts and the path page. **Earlier currency (verified 2026-11-26, through B2013, at Review 87).** The B1975–B2013 window retracted two correlations, B2003's and B2005's (B2011), registered below, and withdrew B1980's S-failure (B1982, registered as "through the one cusp"); Review 87 (B2013) struck the remaining instances of the last from B1980's verdict line and body. Its other mends were scopings, with no phrase owed a sweep.
 
 **How this works.** Each row is a phrase that must not appear as a **live claim** anywhere in
 the tracked corpus. It **may** appear inside a retraction record, a correction banner, a

@@ -22190,3 +22190,10 @@ finished. The queue now refuses a stand-in named that late, and says why. One na
 already named changes.
 
 0 of 19.
+
+## 2026-12-23 — The blind check agrees, and the hostile reading lands (S307f)
+
+**What happened.** A seat that had not seen the results recomputed them on its own. It agrees on the wave's symmetry, its sixteen kin, the census of the next level and the second wave's formula. It differs on one number, the size of the wave's flow, which is still to be reconciled.
+- Another seat read the key assumption of last night hostilely: that the sixteen kin are one generation's states. It found a dilemma, and the exact computation decides it against that reading as stated. The knot's own action, phases included, does not sit inside the group the reading uses. So the Standard Model's group is reached there only with one more choice. The wave, its symmetry and its kin stand.
+
+No size is fixed. 0 of 19.

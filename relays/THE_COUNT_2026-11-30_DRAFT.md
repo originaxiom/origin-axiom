@@ -72,7 +72,7 @@ generation, is standard group theory. What the object supplies is the number fiv
 **What it does not give.** The continuous colour group from the finite one: on the 3 the finite group acts through real matrices.
 Which of the two level-5 Weil classes holds: the object carries both (B1955). Any mass, angle or coupling.
 
-**Another road, found 2026-12-23 and not yet read by anyone but main (B2035, B2036).** Over the Eisenstein integers one odd theta wave is kept by exactly the figure-eight's group. Its sixteen kin split 1 + 5 + 10 around it. Given one reading, that they are
+**Another road, found 2026-12-23 and not yet read by anyone but main (B2035, B2036).** Over the Eisenstein integers one odd theta wave is kept by exactly the figure-eight's group. Its sixteen kin split 1 + 5 + 10 around it. Given one reading, that they are [2026-12-23, later: a hostile reading (the web seat's A136) and B2044. R is false as worded and true of the span. Its group rests on the meridian's bare permutation: the knot's own phases put the meridian outside Spin(10) under R's matching, so R costs one more choice. Gauging is not replaced.]
 a generation's states, the elements of Spin(10) that keep the wave and commute with the meridian are this group with these charges, the determinant included. If a hostile reading leaves it standing, one reading and the hand would replace the postulate and the four bits of
 the sentence above. The Higgs and the families are not in it. Nothing in this draft is changed on its account.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## S307f B2044: THE MERIDIAN'S OWN PHASES, AND READING R COSTS ONE MORE CHOICE (P-888) (2026-12-23)
+
+- **B2044 (PROVED for its checks):** the meridian's own phases on the five are i, -i and 1; no second wave is kept; and with these phases the meridian is not in Spin(10) x U(1) under B2036's matching, so B2036's 12 needs the bare lift as one more choice, as the web seat's A136 argued. B2036's dated note and verdict, the path page, the draft's "Another road" and the law map say so.
+- **docs/seats:** chat1 (M127), agy-002 (M102: the blind computation agrees, but for the flow's size, to reconcile), the builder (M135). Harvest rows 2104 to 2107; relay rows A134 to A136. The point register's floor raised to 890; the plate heard-ledger-by-wall-reading drawn again.
+
 ## S307f M133 LANDED: A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; the builder's M133) (2026-12-23)
 
 - **`scripts/queue/banking.py`:** `route_problems` takes the sighting log and refuses a route, main's or an abstention's,

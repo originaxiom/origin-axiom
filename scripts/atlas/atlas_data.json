@@ -19350,7 +19350,7 @@
     "S02"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 6,
+   "obstacle_conf": 7,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -19486,6 +19486,15 @@
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "meta"
+  },
+  "B2044": {
+   "slug": "the meridians own phases are i minus i and one so the knot does not act inside spin10 on the sixteen",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "dynamics"
   },
   "B204": {
    "slug": "metallic wrt period",

@@ -72,3 +72,9 @@ five-plet Higgs (28 cases), its lowest point is always at an unbroken group and 
 1. A hostile reading of R against the draft's one postulate and four bits (the web seat, M125).
 2. Where the Higgs sits: the ten weights of its vector are the five differences between lines at distance four, with a sign.
 3. The fibre's four with the whole's sixteen: 4 x 16 is a piece of E_8 under SU(4) x Spin(10) (B1866). Not pursued.
+
+## Dated note — 2026-12-23 (the web seat's A136; B2044)
+
+- **Reading R is false as worded and true of the span.** Four of the sixteen lines have a definite hypercharge, not sixteen (A136, section 3). The dimensions and charges above are statements about the sixteen-dimensional space.
+- **The 12 rests on the meridian's bare permutation.** The knot's own phases on the five are i and -i on its two swaps and 1 on the line it fixes, and with them the meridian is not in Spin(10) x U(1) under this page's matching (B2044). So the Standard Model's group is reached here only with the bare lift as one more choice.
+- **The waves' spins:** six of the sixteen are spinors and ten are scalars (B2035), which a reading of all sixteen as one generation's states must account for (A136).

@@ -1,0 +1,24 @@
+{
+ "id": "B2044",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B2036"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the sixteen theta characteristics of B2035 at the prime 2, read as the 16 of Spin(10) as in B2036",
+  "object": "the meridian's action on the sixteen lines, phases included, and whether it lies in Spin(10) x U(1) under B2036's matching",
+  "reach": "single",
+  "hypotheses": "the phases exact from B2035's Weil representation; the fit over the 5-dimensional torus and one extra phase by a numerical search with a control that fits to 5e-29; only B2036's matching tested; computed once by main"
+ },
+ "claim_one_line": "THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase 1 and swaps two pairs, its square i on one and -i on the other; no combination of the five is kept, so B2035's count stands; and no element of Spin(10)'s torus times the meridian's bare permutation reproduces the products of its phases round its cycles, even with an extra U(1) (residual 0.167; the control, B2036's own lift, fits to 5e-29); so under the matching reading R uses, B2036's SU(3) x SU(2) x U(1) needs the bare lift as one more choice, as the web seat's A136 argued. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}
