@@ -1,5 +1,16 @@
 # Changelog
 
+## S307g M134 LANDED: REVIEW 98'S THREE ITEMS (P-885; the builder's M134) (2026-12-23)
+
+- **R98-1, `scripts/checks/harvest_debt.py`:** a seat whose remotes name a disabled remote is an integrity failure of the
+  tool's own run, so the gate harvest-debt refuses it. Only the check's test ran it before.
+- **R98-2, `scripts/figures/style.py`:** a log axis carries at most `LOG_TICKS` ticks, whatever its ends; the step between
+  powers of ten is raised until they fit. 0.1 to 1e13 gave nine. So did a plate on main, weave-frontier-tracked-threads;
+  it is drawn again, with six, its data unchanged.
+- **R98-3, `tests/test_review97_m131.py`:** the last assertion of R97-4's test writes the entry to a `queue/SCOPES.json`,
+  reads it through `read_scopes` and draws the view from it, as its comment says.
+- **Tests:** `tests/test_review98_m134.py`, four. All fail on main's head. Each of 8 changes to the new code fails a test.
+
 ## S307f B2044: THE MERIDIAN'S OWN PHASES, AND READING R COSTS ONE MORE CHOICE (P-888) (2026-12-23)
 
 - **B2044 (PROVED for its checks):** the meridian's own phases on the five are i, -i and 1; no second wave is kept; and with these phases the meridian is not in Spin(10) x U(1) under B2036's matching, so B2036's 12 needs the bare lift as one more choice, as the web seat's A136 argued. B2036's dated note and verdict, the path page, the draft's "Another road" and the law map say so.

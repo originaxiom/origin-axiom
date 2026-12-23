@@ -127,7 +127,7 @@ def _scope(cid, words):
     return {"card": cid, "scope": words, "source": {"kind": "peer note", "path": "relays/n.md"}, "commit": "b" * 40}
 
 
-def test_r97_4_a_hidden_card_s_scope_is_shown_on_its_refile_s_row_naming_it():
+def test_r97_4_a_hidden_card_s_scope_is_shown_on_its_refile_s_row_naming_it(tmp_path):
     cards, texts = _cards()
     rows = BQ.entries(cards, texts)
     assert [(r["id"], r["chain"]) for r in rows] == [("Q0119", ["Q0110", "Q0045"])]
@@ -143,5 +143,11 @@ def test_r97_4_a_hidden_card_s_scope_is_shown_on_its_refile_s_row_naming_it():
     ln = [x for x in BQ.render("0" * 40, rows, both).splitlines() if x.startswith("| Q0119 ")][0]
     assert ln.index("**as verified:** the third card's") < ln.index("**as verified for Q0110:** the roster")
     assert "(1 card(s)); a card a later refile hides carries it on the refile's row, named." in text
-    # and read from the file, such an entry passes the schema, as a VERIFIED card's
-    assert BQ.read_scopes.__doc__ and BQ._scoped(rows[0], hidden) == ["Q0110"]
+    # and read from the file, such an entry passes the schema, as a VERIFIED card's, and is shown the same
+    # CHANGED 2026-12-23 (Review 98's R98-3; main's M134): this read no file. It was
+    # assert BQ.read_scopes.__doc__ and BQ._scoped(rows[0], hidden) == ["Q0110"]
+    f = tmp_path / BQ.SCOPES_REL
+    f.parent.mkdir(parents=True)
+    f.write_text(json.dumps({"note": "n", "scopes": [hidden["Q0110"]]}), encoding="utf-8")
+    read, bad = BQ.read_scopes(tmp_path, {c: r["status"] for c, r in cards.items()})
+    assert bad == [] and read == hidden and BQ.render("0" * 40, rows, read) == text

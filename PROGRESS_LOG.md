@@ -22197,3 +22197,11 @@ already named changes.
 - Another seat read the key assumption of last night hostilely: that the sixteen kin are one generation's states. It found a dilemma, and the exact computation decides it against that reading as stated. The knot's own action, phases included, does not sit inside the group the reading uses. So the Standard Model's group is reached there only with one more choice. The wave, its symmetry and its kin stand.
 
 No size is fixed. 0 of 19.
+
+## 2026-12-23 — Three small faults from the review mended (S307g, the builder's M134)
+
+**What happened.** The latest review found three faults in the builder's work. A rule about which copies of the record
+may be read was tested but never enforced. A chart's axis could carry one mark more than its limit, and one chart on
+main did. A test claimed to read a file and did not. Each is mended, with a test that failed before.
+
+0 of 19.

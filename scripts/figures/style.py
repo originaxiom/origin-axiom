@@ -11,8 +11,8 @@ bytes on any machine and any library version, so a plate regenerates exactly (th
                                   reference_lines [{axis (x | y), value, name}],
                                   categories [labels]   (kind categories: a point's x is its category's index)}
 
-A log axis holds positive values only, and over more than LOG_TICKS decades it ticks every few decades (main's M124: a
-weight share falling to 1e-15). A categories plate draws one bar per category and series, its count printed on it.
+A log axis holds positive values only, and carries at most LOG_TICKS ticks: where a tick at each power of ten would be more,
+it ticks every few decades (main's M124: a weight share falling to 1e-15). A categories plate draws one bar per category and series, its count printed on it.
 
 The dark palette is taken when the viewer prefers it (CSS prefers-color-scheme), from the same file. Series take the
 categorical colours in a fixed order, never cycled: a plate holds at most len(SERIES) series."""
@@ -30,7 +30,7 @@ INK = {"light": {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "grid":
        "dark": {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "grid": "#2e2e33", "axis": "#71717a",
                 "ref": "#d4d4d8"}}
 STROKE, MARKER = 2, 4
-LOG_TICKS = 8                                   # at most this many decades ticked on a log axis
+LOG_TICKS = 8                                   # at most this many ticks on a log axis
 HALO = 'paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round"'   # a label stays legible over a line
 
 
@@ -65,11 +65,14 @@ def nice_ticks(lo, hi, n=6):
 
 
 def log_ticks(lo, hi):
-    """powers of ten covering [lo, hi]; over more than LOG_TICKS decades, every k-th power (k the fewest that fits)"""
+    """powers of ten covering [lo, hi], at most LOG_TICKS of them: every k-th power, k the fewest that fits"""
     a, b = math.floor(math.log10(lo)), math.ceil(math.log10(hi))
-    k = max(1, math.ceil((b - a) / (LOG_TICKS - 1)))
-    a, b = math.floor(a / k) * k, math.ceil(b / k) * k
-    return [10.0 ** e for e in range(a, b + 1, k)]
+    # CHANGED 2026-12-23 (Review 98's R98-2; main's M134): k is raised until the ticks fit. It was
+    # max(1, math.ceil((b - a) / (LOG_TICKS - 1))) alone, and the ends, then moved out to multiples of k, could add a ninth
+    k = 1
+    while math.ceil(b / k) - math.floor(a / k) + 1 > LOG_TICKS:
+        k += 1
+    return [10.0 ** (e * k) for e in range(math.floor(a / k), math.ceil(b / k) + 1)]
 
 
 def _scale(axis, lo, hi, a, b):

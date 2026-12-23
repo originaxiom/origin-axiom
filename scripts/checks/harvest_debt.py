@@ -66,7 +66,8 @@ DISABLED_REMOTES = ("codeberg",)            # R68-2 (2026-10-24): disabled since
 
 
 def disabled_remotes_named(seats, disabled=DISABLED_REMOTES):
-    """the keys of the seats whose remotes name a disabled remote (R68-2's check; selftested on planted input)."""
+    """the keys of the seats whose remotes name a disabled remote (R68-2's check). `run` makes each an integrity failure, so
+    the gate harvest-debt refuses it [2026-12-23, Review 98's R98-1 (main's M134): only the test ran this before]."""
     return sorted(s["key"] for s in seats if any(r in disabled for r in s.get("remotes", ())))
 
 
@@ -714,6 +715,9 @@ def relays_answered(paths, show, on_head, places, branch):
 def run(fetch=False, strict=False):
     t0 = time.time()
     report = dict(today=str(_today()), seats={}, integrity=[], summary={})
+    # ADDED 2026-12-23 (Review 98's R98-1; main's M134): R68-2's check, in the gate's own run
+    report["integrity"] += [f"{k}: its remotes name a disabled remote ({', '.join(DISABLED_REMOTES)}; R68-2)"
+                            for k in disabled_remotes_named(SEATS)]
     if fetch:
         rc, out = _git("fetch", "--all", "--quiet", timeout=300)
         report["fetched"] = (rc == 0)
