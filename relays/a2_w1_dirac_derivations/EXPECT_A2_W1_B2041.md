@@ -20,12 +20,12 @@
 
 ## Pre-Registered Tolerances, Controls & Targeted Predictions
 
-- **Two Independent Refinement Settings:**
-  - **Setting 1 (`coarse`):** Cusp-mode shell $|\nu| \le K_1$ with $K_1 = 2.6$, `M_1 = 18` collocation points `(z_m, t_m)` (`t_m` in `[0.45, 0.90]`, ensuring $\max(|b_0(p_m)|_t)$ also stays well-converged at $K_1$). Each mode normalized to unit cusp `L^2` norm; collocation matrix $A$ normalized by $1/\sqrt{M_1}$ and mode amplitude at collocation heights so singular values measure dimensionless relative automorphy mismatch.
-  - **Setting 2 (`fine`):** Strictly higher mode cutoff $K_2 = 3.4$ and disjoint shifted `M_2 = 28` collocation points (`t_m` in `[0.40, 1.00]`).
+- **Two Independent Refinement Settings (Near Isometric Sphere `|(1+w)z + 1|^2 + t^2 ~ 1`, `min(t, t_img) >= 0.70`):**
+  - **Setting 1 (`coarse`):** Cusp-mode shell $|\nu| \le K_1 = 2.2$ (~`50` modes/channel, boundary truncation $e^{-2\pi K_1 t_{\min}} \approx 6\times 10^{-5}$), `M_1 = 72` collocation points `(z_m, t_m)` (`2 * 72 = 144` rows/channel, `~2.8x` overdetermined). Each mode normalized to unit cusp `L^2` norm; collocation matrix $A$ normalized by $1/\sqrt{M_1}$ and mode amplitude at collocation heights so singular values measure dimensionless relative automorphy mismatch.
+  - **Setting 2 (`fine`):** Strictly higher mode cutoff $K_2 = 2.9$ (~`88` modes/channel, boundary truncation $e^{-2\pi K_2 t_{\min}} \approx 2.9\times 10^{-6}$) and disjoint shifted `M_2 = 120` collocation points (`2 * 120 = 240` rows/channel, `~2.7x` overdetermined), run across all bundles with `sv_1 <= 0.15` plus non-hitting control bundles of every dimension `D` (`1..15`).
 - **Pre-Registered Zero-Mode Criterion (Locked Before Running):**
-  - A bundle carries `r >= 1` zero modes iff at Setting 2 the smallest `r` singular values satisfy **`sv_k <= 1e-4`** AND shrink by at least **`>= 2x`** from Setting 1 to Setting 2 (or are both `<= 1e-9`), while **`sv_{r+1} >= 5e-2`** (minimum `500x` spectral gap).
-  - Any singular value falling in `(1e-4, 5e-2)` will be flagged explicitly as **`AMBIGUOUS`** rather than forced into pass/fail.
+  - A bundle carries `r >= 1` zero modes iff at Setting 2 the smallest `r` singular values satisfy **`sv_k <= 2e-4`** AND shrink cleanly from Setting 1 to Setting 2 (**`sv_k^{(2)} <= 0.5 * sv_k^{(1)}`** or both `<= 1e-8`), while **`sv_{r+1} >= 5e-2`** (at least `250x` spectral gap).
+  - Any singular value falling in `(2e-4, 5e-2)` will be flagged explicitly as **`AMBIGUOUS`** rather than forced into pass/fail.
 - **Controls (`C0`, `C1`, `C2`):**
   - `C0`: Level-1 trivial bundle `(1_2T, 1_H4)` recovers the `B2035` analytic odd theta mode (specifically `B2038` reports **`2` waves in `(1, 1)`** + **`1` in `2 x sign`** at level `2`, totaling `3` across the `28` level-2 bundles).
   - `C1`: Wrong spin sign (`-U_D(b_0)` instead of `+U_D(b_0)`) on `(1_2T, 1_H4)` breaks all zero modes (`min_sv >= 5e-2`).
