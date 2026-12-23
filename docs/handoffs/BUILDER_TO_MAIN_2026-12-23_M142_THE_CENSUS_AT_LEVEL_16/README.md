@@ -65,7 +65,8 @@ the verdict:** one counted mode decides "falls", and there are 24. It would say 
   the scripts as they ran, paths apart. `as_run/check_level8.py` gives all 168 of level 8's sums as committed.
 
 - **The solver for large ranks** (`as_run/fastlow.py`, `tiles.py`) differs from M141's in the last step only: the smallest values come from a
-  Cholesky factor and inverse iteration. On nine bundles of level 8 the values near zero agree to 1e-6. The 24 did not use it.
+  Cholesky factor and inverse iteration. On nine bundles of level 8 the
+  least value, and every zero mode, agrees with the committed one to 3e-10, and the first six values to 6e-5. The 24 did not use it.
 - **One fault of mine on the way:** the choice of vectors that span a representation took their length to be one, and refused some
   representations that hold a cusp character twice. It is mended. Every representation is checked after it is built (the relation, its
   character, irreducibility), so what had been solved stands.
