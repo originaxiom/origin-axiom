@@ -1,0 +1,12 @@
+1. the algebra, on finite stand-ins for D3 (zero modes with m = +1, with m = -1; pairs off zero)
+   zero modes 1 + 0: on M left 1, right 1; on M/T left 0, right 1
+   zero modes 0 + 1: on M left 1, right 1; on M/T left 1, right 0
+   zero modes 1 + 1: on M left 2, right 2; on M/T left 1, right 1
+   zero modes 3 + 1: on M left 4, right 4; on M/T left 1, right 3
+   zero modes 0 + 0: on M left 0, right 0; on M/T left 0, right 0
+2. the census's waves: on M every wave gives both hands; on M/T the hand is m's sign, and right - left is m's trace
+   level 4: 8 kept bundles with waves; |right - left| on M: 0 on all; on M/T: 0 on 2, 1 on 6
+   level 8: 26 kept bundles with waves; |right - left| on M: 0 on all; on M/T: 0 on 2, 1 on 24
+3. the conjugate bundle, with the conjugate X, has the opposite sum: a left field in E is a right one in its conjugate
+   level 4: holds on all 56 kept bundles
+   level 8: holds on all 168 kept bundles
