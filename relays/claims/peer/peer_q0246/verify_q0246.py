@@ -227,8 +227,8 @@ def check_rational_sign_and_boxes():
     return {"box512": b512, "box1024": b1024}
 
 
-def check_all_twists_bernstein():
-    """Independently check ALL_TWISTS N=1024 remainder bounds + all 48 rational Bernstein
+def check_torus_bounds_bernstein():
+    """Independently check continuous torus N=1024 remainder bounds + all 48 rational Bernstein
     coefficients proving |G| > 0.240 or |S| > 0.033 everywhere on the torus."""
     SCALE = 10 ** 12
     # Rational upper bound for sqrt(5) - 2: check (237/1000 + 2)^2 = (2.237)^2 = 5.004169 > 5
@@ -337,7 +337,7 @@ def main():
     pde_ok = check_heat_kernel_pde()
     chi_res = check_f25_spin_character()
     boxes = check_rational_sign_and_boxes()
-    tw = check_all_twists_bernstein()
+    tw = check_torus_bounds_bernstein()
 
     # Exact float formatting from Fraction via decimal integer scaling (zero float inputs/arith!)
     def fmt_frac(fr, digits=6):
@@ -355,7 +355,7 @@ def main():
     print(f"DECISIVE: F25 64-sum exact Z[zeta_5] character matches {chi_res['residues']}/25 residues, values={chi_res['values']}")
     print(f"DECISIVE: Exact rational sign proof S < -11/180; box512 -2S in [{fmt_frac(b512[2])}, {fmt_frac(b512[3])}]")
     print(f"DECISIVE: Extended box1024 tightens -2S in [{fmt_frac(b1024[2])}, {fmt_frac(b1024[3])}]")
-    print(f"DECISIVE: ALL_TWISTS N=1024 rem_G < {fmt_frac(tw['rem_G'])} (G > {fmt_frac(tw['g_lower'])}), rem_S < {fmt_frac(tw['rem_S'])}")
+    print(f"DECISIVE: Torus bounds N=1024 rem_G < {fmt_frac(tw['rem_G'])} (G > {fmt_frac(tw['g_lower'])}), rem_S < {fmt_frac(tw['rem_S'])}")
     print(f"DECISIVE: Bernstein {tw['n_bern']}/48 coeffs > 0 => B(t)-(13/25)B(5t) > {fmt_frac(tw['b_diff_lo'])}, |S| > {fmt_frac(tw['s_lower'])}")
     return 0
 
