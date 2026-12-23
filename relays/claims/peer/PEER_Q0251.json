@@ -1,0 +1,21 @@
+{
+ "card": "Q0251",
+ "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0251/q0251_check.py",
+  "sha256": "0da219c4017364ef",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0251/q0251_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0251/q0251_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "aa06e0ae911828f9"
+ },
+ "note": "Extended: the card holds where checked, in own code, integers only; nothing of the producer's read or run. M1: L^4 and R^4 modulo 9 as polynomials, z(s, t), the two derivations. M2: dimensions 8, 7, 7 at N = 3, H spans D_3, the seven self-reproducing brackets. M3: all 21 brackets go over to sl_3(F_3) modulo scalars, exactly two needing a scalar. M4: both ideals have dimension 49. M5: (29, 28, 28) at N = 6 and (64, 63, 63) at N = 9, D stable under s^3 and t^3 at both. M6: the words' lengths 3832, 10928, 26256, and the shifts on the card's ten lifts and on nine more along another path. WHAT IS ADDED (q0251_posthoc.py, post hoc, committed before its run; not in the decisive lines). The card's test of its words is weak: at points congruent to (1, 1, 1) modulo 3 the shift shows only h_r at s = t = 0, two of the 18 coordinates, and for five of the seven words both are 0, so there the test asks only that the word do nothing. The full statement holds: each word, run on the general point (1 + s, 1 + t, z(s, t)) over (Z/3^(d+1))[s, t]/(s^3, t^3), moves it by 3^d h_r in all 18 coordinates, for all seven words at d = 6, 12 and 13; h_(r+1) in place of h_r fails. The card could use this beside its ten points; a cold referee's own code confirms it, also at the truncation s^(d+1), t^(d+1), which covers every point congruent to (1, 1, 1). Not checked: that D_9 is isomorphic to psl_3(F_3) tensored with the truncated ring, which the title's 'current-algebra lift' suggests and the effect does not claim (dimension, perfection and stability are checked); the producer's code, control, referee and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0249",
+ "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0249/q0249_check.py",
+  "sha256": "be3f4dc69f8d376d",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "sympy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0249/q0249_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0249/q0249_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "847e68894baa8630"
+ },
+ "note": "Extended: the card holds where checked, in own code; nothing of the producer's read or run. V1: the T and S matrices exactly as polynomial identities, and on the triplet itself (theta series, eta product) at six points of this seat's to 1e-50 (the card asks 1e-55); the three eigenvalues. V2: p.p = 9 a^2 b^2 c^2 modulo Jacobi's relation, and r's closed form exactly and at the six points; r = 1 at x = 1/2 and exp(i pi/3). V3: t = 256 (1 - x)/x^2, its invariance and its three values. V4: the four cusp orders and the constant 4096; the valence formula leaves room for exactly one simple zero of c_0, which sits at (1 + i)/2. V5: the dimension counted by Riemann-Roch on genus 0 equals the card's floor formula at every delta = n/48 from 0 to 5, and is 1 exactly for delta < 1/2 (that f is given by f_0, and that f_0/c_0 has no pole inside, by hand). V6: the 3 x 3 determinant; it vanishes only over tau equivalent to i or exp(i pi/3). A remark: the threshold is sharp because the allowed exponents are discrete (steps of 1/2 at the width-2 cusp, of 1 at infinity), so the first new solution is f_0 = c_0/t, which reaches -5/8 at the cusp 0. The surjectivity needs c_vec's three components nonzero as well, that is x not in {2, -1, 1/2}, which the determinant's factors already exclude: so it holds exactly when tau is not equivalent to i or exp(i pi/3). Not checked: that the two items were open on B1974; the producer's code, control, referee and seals. No value of the frame is printed. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

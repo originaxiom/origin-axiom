@@ -1,2 +1,2 @@
-/home/claude/origin-axiom/relays/chat1_2026-12-23_peer_q0250/q0250_check.py:251: RuntimeWarning: invalid value encountered in scalar divide
+relays/chat1_2026-12-23_peer_q0250/q0250_check.py:251: RuntimeWarning: invalid value encountered in scalar divide
   cut = [s[i] / max(s[i + 1], 1e-17 * s[0]) for i in range(len(s) - 1)]

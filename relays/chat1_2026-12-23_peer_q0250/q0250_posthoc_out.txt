@@ -1,0 +1,3 @@
+1. the unstable direction leads to the grid search's peak on all 13: True []; no value of the 240 x 240 grid is above it: True
+2. |Re| of the reduced shapes: {'m141': '0.4139784661', 'm170': '0.3945453587', 'm185': '0.3507533429'}
+3. M = [[1, 1], [0, 1]]: as printed, the two sides differ by 0.326; with M conjugated by diag(1, -1), by 1.34e-50

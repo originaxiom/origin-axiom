@@ -1,0 +1,22 @@
+{
+ "card": "Q0250",
+ "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0250/q0250_check.py",
+  "sha256": "cbe997d9fea417fe",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0250/q0250_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0250/q0250_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "4def86a2bd564524"
+ },
+ "note": "Fault, narrow: one identity of the definitions is false as printed; every result tested holds. D((a, b) M | M^-1 . tau) = D(a, b | tau) fails with the card's own argument b - a tau (M = [[1, 1], [0, 1]], tau = 0.31 + 1.2 i, (a, b) = (0.23, 0.41): the sides differ by 0.33); it holds with M replaced by diag(1, -1) M diag(1, -1). The invariance the card draws from it survives, as 2-torsion values do not see the sign. Own code, from this seat's SnapPy import (main's census file not opened), nothing of the producer's read or run. T1: 63 + 3 cusps, shapes to 1e-40, the cusp shape as a derivative of log holonomies, equal on the 14 to the holonomy's translation ratio. T2: the product 4 on all 66. T3: 53 against exactly the card's 13. T4: without Lin and Wang's theorem, a search of the whole torus finds nothing above the 2-torsion value on the 53; on the 13 the unstable direction leads to the search's peak (post hoc); sqrt 3 on m003, 201466533 on s772. T5: |Re| of m141, m170, m185 is 0.41397847, 0.39454536, 0.35075334 (the card's decimals were masked here). T6, T7: dimension 4 and b_1 = 1 for Ad on the 14; 36 lifts without H^0 or H^1. T6 and T7 are cases of known theorems (Weil, Garland; Menal-Ferrer and Porti), so they test code more than the claim. HISTORY: run 1 crashed and run 2 failed T4, both by this seat's code; run 3 takes the 13 peaks from the search, dropping one comparison, which the post hoc restores; one control plant was not caught in run 2 and was replaced. Not checked: the card's bound 1e-4 and its unitary scrambling (its own matrices); the producer's code, control, referee and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

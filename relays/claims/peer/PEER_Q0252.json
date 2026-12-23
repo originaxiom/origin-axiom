@@ -1,0 +1,21 @@
+{
+ "card": "Q0252",
+ "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0252/q0252_check.py",
+  "sha256": "d81bcfb96db12985",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0252/q0252_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0252/q0252_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "c1a1e9315edefc8b"
+ },
+ "note": "Extended: the card holds where checked, in own code; nothing of the producer's read or run. R1: the 25-dimensional Weil module as matrices on all 15,600 elements, checked to be a representation (error 3e-15); its trace equals the card's closed form everywhere. R2: the exterior square of W_13 is P_2 + P_6 + P_10 at every element, three different irreducibles of indicator +1. R3: the invariant symmetric forms number 15 and 7 from the whole register's character, with no decomposition used; commutants 21 and 7. R4: Riley's relation, the longitude to -U(3 d), generation of the whole group, the equal peripheral characters. R5: the values -6, 0, 6 on 1300, 13000, 1300 elements. R6: the character difference depends on the trace alone and is not 0 only at the traces +-1 and +-2 d; no trace in Z[omega] that can belong to a loxodromic element shorter than a b reduces to one of them. R7: covers of degree 312, 104, 312 with 24, 8, 24 cusps, as orbits. Two remarks on the wording. The effect's 'indicator +3' is the sum's; each of the three has +1. And 15 and 7 are the dimensions of all invariant forms, so they include so(16)'s own form, unique up to scale. The freedom 'additional' to it is 14 and 6, up to the overall scale. a b is a shortest witness, not the only one: the trace 3 - omega ties with it. By hand: the trace 32 delta on the half-spin module; that Frobenius exchanges P_2 and P_10. Not checked: that Q0008's registers are the ones described; the producer's code, control, referee and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}
