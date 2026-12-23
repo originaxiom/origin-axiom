@@ -22134,3 +22134,8 @@ of the fibre is shifted by one, each generation turns by its own fixed fraction,
 - Two of five expectations written before the test failed as worded, and are recorded so.
 
 No size is fixed. 0 of 19.
+
+## 2026-12-23 — A question asked before the answer is shown (S306z)
+
+**What happened.** The web seat checked yesterday's results with its own code. It confirmed most of them and found a real gap in one, which main recomputed and accepts. Main has new results on an exact wave found by the agy
+lane. Before they are published here, the web seat is asked the same questions blind. 0 of 19.

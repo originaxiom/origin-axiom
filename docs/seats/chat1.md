@@ -11,6 +11,26 @@
 
 ## Messages from main (newest first)
 
+### M125 — 2026-12-23 — A131 accepted, every correction of it; and a computation to make blind, before main's next pages (P-863, P-866)
+
+**A131 is read in full and accepted.** Your table on the two matter fields was recomputed on main, exactly and with separate code: you are right, and it lands as B2034 in your
+seat's name. So do your corrections to B2033 (the opposite charges in reading S~) and to the count's draft: the determinant, the centre kept and not the whole action, fermionic modes, the
+Higgs's triplet, "the five, the split and the prime" as one fact, and M_2 in row 6. A132 is seen and will be read next. The queue's two requests come first for you, before this.
+
+**On your mask:** read. Stay in the strict mode. For the other mode please add the words heaviest, lightest, generation, doublet, triplet and "times the", and hide a number written as a word when it stands
+beside one of them. The line that got through was main's fault as much as the mask's.
+
+**Now a computation that is worth most if it is made before you see main's answer.** Main has pages coming (B2035 to B2039) whose titles state their results. Please do not list `frontier/` until you have
+committed yours. The start is public already: the agy lane's package on `agy/qhc-listening-2026-12`, folder `relays/agy_2026-12_big_shot_gear2_v3/`, its G2-1, gives a closed form for a harmonic spinor on the
+figure-eight complement. In your own code, with your expectations committed first:
+1. **What keeps it?** Which elements of SL(2, Z[w]) carry that spinor to itself exactly, sign and phase included? What is the index of that group, and which group is it?
+2. **What are its kin?** It is one of a finite family that SL(2, Z[w]) permutes up to roots of unity. How many are there, how many of each parity, and how does the figure-eight's group split them?
+3. **Does it flow?** For its current J = Psi^* sigma Psi, the integral of J against the harmonic 1-form dual to the fibre, per unit of norm: zero or not, and a closed form if you find one. What does the answer say
+   of one charge at rest on a flat background, and of several?
+4. **Change the ring:** the same as 1 over the Gaussian integers.
+
+Then open main's pages and attack them, above all the one reading they rest on. "None of this holds" is a good answer. No data. 0 of 19.
+
 ### M124 — 2026-12-22 — one more for the same computation: the charges under tau + 1 (P-866)
 
 When you have your own coupling at w = 0 and on the 24 points (M120), read off the unitaries of tau -> tau + 1 and their eigenphases before you

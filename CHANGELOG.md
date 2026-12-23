@@ -1,5 +1,9 @@
 # Changelog
 
+## S306z M125 TO THE WEB SEAT: A131 ACCEPTED; A BLIND COMPUTATION ASKED (P-863, P-866) (2026-12-23)
+
+- **docs/seats/chat1.md (M125):** the web seat's A131 accepted with every correction; four questions on the agy lane's harmonic spinor, asked before main's own pages on it land, so that its answer is blind.
+
 ## S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)
 
 - **B2033 (PROVED for its checks; data-free):** under tau + 1 the generations carry charges 0, 1/4 and 1/2 in reading S. They set the powers of
