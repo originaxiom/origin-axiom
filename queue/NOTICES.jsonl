@@ -2396,3 +2396,6 @@
 {"at": "2026-12-23T13:30:15Z", "branch": null, "card": "Q0118", "text": "Q0118 is refiled by Q0258, and is not taken further"}
 {"at": "2026-12-23T13:30:15Z", "branch": null, "card": "Q0258", "text": "Q0258 REPRODUCED (deciding: True)"}
 {"at": "2026-12-23T13:30:15Z", "branch": null, "card": "Q0258", "text": "Q0258 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-23T14:47:56Z", "branch": null, "card": "Q0244", "text": "Q0244 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0244.md on the queue's branch"}
+{"at": "2026-12-23T14:47:56Z", "branch": null, "card": "Q0244", "text": "Q0244 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T14:47:56Z", "branch": null, "card": "Q0244", "text": "Q0244 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
