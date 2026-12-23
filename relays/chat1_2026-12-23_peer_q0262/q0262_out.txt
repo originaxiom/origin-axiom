@@ -1,0 +1,16 @@
+  report K0: residues 1.7e-40 contraction 2.8e-41 norms 5.5e-40 Serre 9.6e-20
+DECISIVE: K0 holds: True | coupling, residues, norms and Serre triplets against the card's own definitions
+  report N_s below 0, set to 0 as the card says: baseline False, by countermodel (Ford height, no a_0 term) []
+DECISIVE: K1 holds: True | live ends pass True; invariance under T and S to 1e-10: {'base': True, 'C02': True, 'C03': True, 'C04': True, 'C05': True, 'C05b': True, 'C06': True, 'C07': True, 'C08': True}
+DECISIVE: K2 holds: True | shifts above 1e-3: {'C01': True, 'C02': True, 'C03': True, 'C04': True, 'C05': True, 'C05b': True, 'C06': True, 'C07': True, 'C08': True}; C03 and C07 at the card's size: [True, True]
+  report K2: the least shift is above 1e-2: False
+DECISIVE: K3 holds: True | averaged s_2/s_0 above 3/100 at the three points, both pairs, both branches
+  report K3: every single ray is above 3/100: False ; above 1/100: False
+DECISIVE: K4 holds: True | falls and least slopes at Re tau = 13/100 True, at 2/11 True, with L_2 moved by +-0.1 [True, True]
+DECISIVE: K5' holds: True | exact exponents, least over the rays (1/10, 1/2), (1/5, 11/20); other constants give another table: [True, True, True]
+DECISIVE: K6 holds: True | permutations on every ray and the averaged limits on both branches
+DECISIVE: K7 holds: True | the end tends to pi + ln pi - 3 ln 2 at least as 1/y
+DECISIVE: K8 holds: True | the printed series solve the equation; residuals ['1.6e-12', '2.2e-11']
+  report the least slopes on W_+ are the card's fractions too, to 2e-3: [True, True, True, False]
+  report at tau = i, Im tr M_1 and Im tr M_2 vanish for c_acc = 0, 1, 2, -3: [True, True, True, True]
+DECISIVE: VERDICT: the card holds where this seat checks it (K0 to K4, K5', K6 to K8): True

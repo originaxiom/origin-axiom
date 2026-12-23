@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'product': True, 'list': True, 'covariance': True, 'flat': True, 'trivial': True}

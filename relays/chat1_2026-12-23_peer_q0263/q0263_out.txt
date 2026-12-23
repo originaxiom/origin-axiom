@@ -1,0 +1,13 @@
+  report: mirror automorphisms on the stored triangulations {'m003': 4, 'm004': 4, 'm135': 4, 'm136': 4, 'm206': 8, 'm207': 8, 's463': 4, 's464': 4, 's725': 0, 's726': 1, 's881': 4, 's882': 4, 's891': 2, 's892': 2, 's911': 4, 's912': 4, 's955': 4, 's957': 4, 's960': 12, 's961': 12}
+  report: ends of the flips (flips, tetrahedra, faces, least 1e6 Delta, mirrors, positive): {'s725': (4, 10, 20, 2429249, 4, True), 's726': (4, 10, 20, 2429249, 4, True)}
+  report: chiral by the cusp's shape alone: 1158 of the 1179 others; the rest by SnapPy's answer
+  report: {'two': ['s789'], 'monic': 112, 'not': 45} ; monic: collapse upward 112, downward 112, both reached at depth {0: 61, 1: 37, 2: 14} ; non-monic with either: 0
+  report: one presentation collapses at both ends on 103 of the monic
+DECISIVE: E1 holds: True
+DECISIVE: E2 holds: True
+DECISIVE: E3 holds: True
+DECISIVE: E4 holds: True
+DECISIVE: E5 holds: True
+DECISIVE: E6 holds: True
+DECISIVE: E7 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (E1 to E7): True

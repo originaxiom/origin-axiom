@@ -1,0 +1,13 @@
+  report: least |top eigenvalue| of ln D's Hessian 0.000375; locked with |Re| >= 0.4499: ['m015', 'm035', 'm038']
+  report: |Re| of m141, m170, m185: ['0.413978466', '0.394545359', '0.350753343']
+  report: least gap between kept and dropped singular values 1.0e+14
+DECISIVE: T1 holds: True
+DECISIVE: T2 holds: True
+DECISIVE: T3 holds: True
+DECISIVE: T4 holds: True
+DECISIVE: T5 holds: True
+DECISIVE: T6 holds: True
+DECISIVE: T7 holds: True
+DECISIVE: T8 holds: True
+DECISIVE: T9 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (T1 to T9): True

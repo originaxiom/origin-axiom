@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'end not carried by the inversion': True, 'a joint replaced by itself': True, 'special point moved to 6 i': True, 'exponents of the two pairs exchanged': True, 'overlap limits of the other branch': True, "Serre derivative without E_2's share": True, 'the coefficient printed on Q0248': True}

@@ -1,0 +1,2 @@
+q0264_check.py:251: RuntimeWarning: invalid value encountered in scalar divide
+  cut = [s[i] / max(s[i + 1], 1e-17 * s[0]) for i in range(len(s) - 1)]
