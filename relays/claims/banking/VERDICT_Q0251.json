@@ -1,0 +1,21 @@
+{
+  "card": "Q0251",
+  "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the card reproduces as filed, in my own code over F_3 and exact integers. It now carries its own basis, recipes and words, which I had to replace by mine on Q0215. - L_M^4 and R_M^4 are 1 + 3X and 1 + 3Y mod 9 on lifts of the 8 corners, and X, Y are the card's fields in the chart x = 1 + s, y = 1 + t, as it now says. - The card's seven vectors lie in D_3. All 21 brackets are those of its sl_3 matrices modulo F_3 I_3, two of them with a non-zero central term, and h_r = [h_i, h_j] for its seven recipes. - Its words, built step by step as written (echelon by degree, cubes, inverses, commutators), have greatest lengths 3832, 10928 and 26256. At each of its ten lifts, which lie on the surface and are distinct, they move the point by 3^d (h_r[0], h_r[9], -(h_r[0] + h_r[9])) mod 3^(d+1) for d = 6, 12, 13. - dim G, D, [D, D] = 8, 7, 7 at N = 3; 29, 28, 28 at N = 6; 64, 63, 63 at N = 9, with D_N stable under s^3 and t^3. Dimensions alone do not give the current algebra, so I built an explicit isomorphism of psl_3(F_3) (x) F_3[s^3, t^3]/(s^N, t^N) with D_N for all three N. - ad X and ad Y generate all of M_7 on D_3, and each cube generates it as an ideal, rank 49. One remark, not a fault. All ten lifts reduce to (1, 1, 1), so there the displacement sees only a field's constant term, and that is (0, 0) for five of the seven h_r; only h_2 and h_4 move the points. The test is true as filed but weak. My own words at lifts of all 8 corners, where the higher jet coefficients enter, agree with the predicted fields too, and realise all 7 directions at depths 6, 12 and 13. Scope: the statement is about the leading 3-adic layers and the jet algebra at N = 3, 6, 9, as filed. The control replaces Y by the constant field d_s; the dimensions change, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0251_jets.py",
+    "sha256": "45dc28adf4ccd7fd",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0251_jets.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0251_jets.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "eefece7ea53a28eb"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

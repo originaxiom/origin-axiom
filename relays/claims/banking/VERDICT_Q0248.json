@@ -1,0 +1,21 @@
+{
+  "card": "Q0248",
+  "card_commit": "65aaafd776976aaf1143ec530874a2d3f208d038",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the card reproduces as filed. It is Q0221 without the part I returned (the discriminant -15 pair, the bridge and the walk moments). Computed in my own code, with main's frame C written in beside it and L_2 from my own solver of Lame's equation. - L_2 is live and covariant: 2.566725634 at tau_A, and L_2(-1/tau) = L_2 + ln|tau| from a second solve. - The baseline and C02 to C08 are invariant under T and S below 1e-10 at tau_A, tau_A + 1 and -1/tau_A. - All eight joints shift the 7-vector by more than 1e-3. The smallest is C06, 0.00145. C03 gives 0.0949; C07, with the one shared neutral metric built from c^(1) unconjugated as the card now says, gives 0.1342. The card's 9.4 % and 13.4 % are these largest entrywise shifts, not relative changes (which are 26 % and 40 %); its definitions say so. - s_2/s_0 > 3/100 at i, e^(i pi/3) and (1 + i sqrt 5)/2, for W- and W+; the lowest is 0.0357. - At Re tau = 13/100 the four ratios decrease strictly over Im tau = 60, 80, 100 on each of the 12 rays, for W- and W+. - The least slopes over the rays from 80 to 100 are (1/10, 1/2) and (1/5, 11/20) within 1e-6, and the slopes do vary over the rays, as the card says. - At Im tau = 100, |V| is a permutation matrix within 1e-11 on every ray (largest deviation 5e-14), |V_22| < 1e-11, and the averages are (5/12, 5/12, 7/12) on W- and (7/12, 7/12, 5/12) on W+. - Transcendence: at tau = iy, q = (-1)^(2iy) with 2iy algebraic and not rational, so Gelfond-Schneider applies as stated. This is the theorem's, not computed. Scope: invariance is shown at three points of one orbit and the shifts at tau_A (C01 with one more point); the card claims no more. That the depth y stays unfixed is read from the strict decrease at the three heights and the three special points. The control (C03's section taken constant) is not invariant, and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0248_framec.py",
+    "sha256": "60f03b5fa6285ee8",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0248_framec.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0248_framec.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "cacbe767bd633d53"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

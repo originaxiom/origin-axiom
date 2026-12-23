@@ -1,0 +1,21 @@
+{
+  "card": "Q0254",
+  "card_commit": "1bab4c87fa22afe1e8d2fb0c8642c2f71056c374",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every number reproduces in my own code. The card is Q0099 word for word but for its id; I accepted that one, and it is refiled because the order of the seals failed K1. - SL_2(F_5) has order 120 and equals its commutator subgroup; SL_2(F_3) does not (24 against 8). - T_r and S_r generate 120 unitary matrices for r = 1 and 2, P = S^2 sends e_x to e_-x, and C^5 splits as 3 + 2. - det T_r = det S_r = 1 exactly, in Z[zeta_5]. C_up and C_down scale by det M and (det M)^2 (checked in integers on random matrices), so their invariance under Weil_5(1) and Weil_5(2) is exact. Numerically it also holds on all 240 elements. - With 6Y = (I - 5P)/2, the even exterior algebra carries 0 once, -4 thrice, 1 six times, 6 once, 2 thrice, -3 twice, and Tr 6Y = Tr (6Y)^3 = 0. None of the 1,000 linear trilinears conserves 6Y: the charges are +-2 mod 5, and three of these never sum to 0. - Ranks along u^c, d^c, L are 3, 3, 2, read from Q u^c H, Q d^c Hbar and e^c L Hbar in the P-eigenbasis (my reading of the multiplet Gramians). - Among 2 <= N <= 120 the three conditions select 30, 60, 90, 120, so N = 30 is the least; |SL_2(Z/30)| = 17280. Two remarks on scope, neither a fault. (1) The invariance uses only det = 1: C_up and C_down are invariant under all of SL(5), so the group SL_2(F_5) enters through its perfection alone. (2) N = 30 is minimal for the three conditions the card states; that a level must meet them is a premise of the card, not shown on it. \"Unify\" means that both contractions exist on one module; no size or ratio of couplings is derived. The control builds C_up from |eps_5|, loses the invariance, and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0254_weil5.py",
+    "sha256": "9a74aa8a262cee50",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0254_weil5.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0254_weil5.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "d7c7a4875d3c081d"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

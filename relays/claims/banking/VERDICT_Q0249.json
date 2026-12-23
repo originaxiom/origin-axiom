@@ -1,0 +1,21 @@
+{
+  "card": "Q0249",
+  "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every statement reproduces in my own code (sympy exactly, mpmath at 50 digits), and the effect line now claims no more than is shown. Q0214, which this refiles, I returned for its effect line only. - Exactly: p(ia, c, b) = M_T p, p(c, b, a) = M_S p, M_T^2 = diag(-1, 1, 1); p.p = 9 a^2 b^2 c^2 modulo b^2 = a^2 + c^2; the squares |p_j|^2 in x, hence the formula for r, equal to 1 at x = 1/2 and x = exp(i pi/3). - At six points within 1e-42: c_vec's two laws with the card's phases, the formula for r, and t = 256(1 - x)/x^2 with its values on the three sheets. - Orders of component 0: +1/8 at infinity and -1/8 at the cusp 0, in q = exp(2 pi i tau). Its zero at (1 + i)/2 is simple, and the valence sum 3/8 leaves no other. f_0 must vanish there too, since an invariant quotient has even order at an order-2 point, so f_0/c_vec_0 is a Laurent polynomial in t. - t(-1/tau) = 4096 q^(1/2) to leading order, so the refile's distinction between q and q^(1/2) at the cusp 0 is right. - dim V_delta = 1 + floor(delta + 1/4) + floor(2 delta) against a direct count on delta in [0, 10] in steps of 1/40, with the table [1, 1, 2, 3, 4, 5, 7, 10]. It is 1 on [0, 1/2) in steps of 1/400 and 2 at 1/2, so uniqueness needs q-exponents strictly above -5/8, and the threshold is exact. - The 3 x 3 determinant is as printed; it is not identically zero, which gives the generic pointwise surjectivity at delta = 3/4. The effect is \"conditions\" on I-37 and A04, B1974's own rows: the uniqueness of the section holds under the weaker cusp bound, and fails at delta = 1/2. S01, C04 and P-847 are dropped, as I asked. The control flips the sign of p's middle component; covariance fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0249_triplet.py",
+    "sha256": "d94214c793a804ee",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0249_triplet.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0249_triplet.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "e231fd77202b55e2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

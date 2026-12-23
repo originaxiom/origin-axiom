@@ -1,0 +1,21 @@
+{
+  "card": "Q0250",
+  "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the card reproduces as filed, in my own code (mpmath at 50 digits from main's frozen census). The clause I returned on Q0223 is now right. - 66 cusps: shapes by Newton, cusp tori developed from their 4N triangles, lattice area equal to the triangles' area. D(1/2,0) D(0,1/2) D(1/2,1/2) = 4 on all. - At the best 2-torsion point the Hessian is negative definite on 53, m004 (tau = 2 i sqrt 3) and s447 among them, and has a positive eigenvalue on exactly the 13 listed. The closest cases are m015 and m029 (top eigenvalues of the log D Hessian -0.00038 and +0.0015), far above the numerical error. - |Re tau| in F: ten of the 13 lie at or above 4499/10000; m141, m170 and m185 lie below it at 0.413978, 0.394545 and 0.350753. The locked cusps above it are exactly m015, m035 and m038. - All 13 have a strict maximum off 2-torsion: sqrt 3 at (1/3, 2/3) on m003, 2.01466533 on s772. - Globality follows as the card says from Lin and Wang: 3 or 5 critical points. log D has no local minimum and one pole, so saddles less maxima is 1; a strict maximum at the best 2-torsion point leaves no room for a further pair, and a saddle there forces one, which is the maximum. My values on a 60 x 60 grid agree. - 14 manifolds: relators and J d_0 vanish below 1e-30; Ad^3 has rank J = 3r - 4, right nullity 4 and b_1 = 1; the singular values of [d_0, J^H] are unchanged by a Cayley unitary. There are 36 SL(2, C) lifts, none with a harmonic 0- or 1-cochain; the smallest singular value of d_0 and [d_0, J^H] over the lifts is 0.0865. Scope: a class of 66 cusps and 14 manifolds, as filed; the bound 4499/10000 is a description of the list, not a criterion, and the card no longer says otherwise. The control (the Hessian without its -4 pi Im tau term) moves the split and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0250_cusps.py",
+    "sha256": "bfd19472712c3c64",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0250_cusps.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0250_cusps.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "50e51747ecc1455c"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

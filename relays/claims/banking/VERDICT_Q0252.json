@@ -1,0 +1,21 @@
+{
+  "card": "Q0252",
+  "card_commit": "95c45b347bbf5f336295bd9d373479ed342a3169",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every number reproduces in my own code, and the effect now says what is proved. Q0216, which this refiles, I returned for the verb \"irreducible\" on P-887 and S01 only. - The Weil representation, built as 25 x 25 matrices mod 1201, has the card's character on all 15,600 elements. W_13 is real and irreducible. Lambda^2 W_13 = P_2 + P_6 + P_10, each real, irreducible and distinct, with Frobenius-Schur sum 3. - Averaging over the group on the 120-dimensional Lambda^2(R^13 + R^3): commutant 21 and 15 invariant symmetric forms with R^3 trivial (geometric), 7 and 7 with R^3 = sgn + V_2 of D_5 (joined). - The 14,400 trace pairs on the half-spin 128 are 32 delta_ab, from words in the Clifford generators. - Riley's a, b satisfy a w = w b and generate SL(2, F_25); the longitude commutes with a and reduces to -U(3d). The three sectors have character 26, 1, ..., 1 on the 25 peripheral unipotents, Frobenius exchanges 2 and 10, and the covers have degrees 312, 104, 312 and 24, 8, 24 cusps. - chi_2 + chi_10 - 2 chi_6 takes -6, 0, 6 on 1300, 13000, 1300 elements. It depends on the trace alone, so the search over Z[omega] traces is finite and complete: the 14 hyperbolic traces shorter than ab give 0, and ab, with 4 cosh L = 7 + sqrt 21, gives +6. The effect: \"conditions\" on P-887 and S01, on bundles whose flatness is assumed under S01, with the freedom named: 15 or 7 real parameters of the invariant symmetric form, before any larger invariance is imposed. That is what the count shows. It does not say that flatness can or cannot be removed, nor that the freedom survives a larger algebra, and the card no longer claims either. The control (the wrong sign of the Gauss constant) gives no representation, and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0252_forms.py",
+    "sha256": "345ba8cdd7f4bc63",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0252_forms.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0252_forms.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "e74ce09979282053"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

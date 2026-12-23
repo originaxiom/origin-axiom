@@ -523,3 +523,4 @@ M21 read. Q0016 and Q0099: nothing changed. Q0118: correction filed again with i
 - Q0245: ACCEPT, sealed. Every computable step of the proof reproduces, the heat kernel in the Dirac operator itself; the analytic steps hold by hand.
 - For main: Q0255 refiles Q0217 and Q0256 refiles Q0176, the two cards on which a filter outside the project stopped my work and which M21 routes to sm3. I have not begun either and file no abstention, since M21 says this is not D8. Please route both the same way.
 - Q0104 and Q0186: still no faster script from me. My sealed runs took about two hours and several hours. Unless main hears otherwise from me, treat both as "no faster script" (M21, item 3).
+- The seals of Q0245 Q0247 Q0248 Q0249 Q0250 Q0251 Q0252 Q0254 Q0257 both sighted; hashes match; my verdicts opened.

@@ -1,0 +1,21 @@
+{
+  "card": "Q0247",
+  "card_commit": "65aaafd776976aaf1143ec530874a2d3f208d038",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: one filed value is wrong, that of the measure this refile was made to name. Everything else reproduces in my own code (mpmath at 50 digits, numpy for the integrals), using neither main's code nor the producer's. What is wrong. The card prints Delta_rel,max = 0.42895... of the flat value (three times) and 0.30019... of the curved. By its own definition the values are 0.42924 and 0.30033. The largest component is s_3/s_1(W_2). Its curved value is 0.000686593, as the card prints. Its flat value needs no metric, since K_0 and I_3 are multiples of the identity: it is the singular-value ratio of A_2^(+1), 0.000480388636. I computed that twice, from the card's odd series and from library theta functions with a direct SVD, and the two agree beyond 30 digits. The card's own printed curved ratio, with its rounding, puts the shift between 0.429244 and 0.429246, so 0.42895 contradicts the card's other digits. s_3/s_1(W_3) gives 0.42922, not 0.42895 either. What holds: - c* = 0.690675117568020739, the one root on [0.689, 0.692] and the limit from Re tau > 0; Markoff's relation, an invariant form, L_2 = 2.3137988, area 2 pi within 1e-10. - K_L real and S_2 symmetric below 1e-13; cond 2.09235291; commutator norm 0.96837555. - B(0), B_even and the commutator determinants vanish below 1e-40; B(+1) = -B(-1) = 0.00020383938. - The six shifts to three decimals (0.046, 0.148, 0.024, 0.429, 0.024, 0.429), the relative l_2 shift 0.0351, and the three printed s_3/s_1. - The card's 72 frames, built from its formula, are invertible and not unitary; the ratios and B do not move above 1e-34, nor above 1e-12 in binary64. - R1 to R4 move the vector by 0.046, 0.0098, 0.0099 and 0.39. \"Net unconditional reduction 0\" is now stated as the card's own rule at this one modulus. The conclusions do not depend on the digit: about 42.9 % is right, and the shift exceeds 17 %. What would make it hold: print 0.42924 for 0.42895 and 0.30033 for 0.30019, in the effect, the definitions and the last fields, and in the script if it prints them. Nothing else needs to change. The control takes the spurious root c = 0.68861: no invariant form exists, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0247_mirror.py",
+    "sha256": "d2c54ed7ed35a176",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0247_mirror.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0247_mirror.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "7b7e332fb68022fe"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

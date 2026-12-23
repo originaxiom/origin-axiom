@@ -1,0 +1,21 @@
+{
+  "card": "Q0245",
+  "card_commit": "b5f7311352726a54f417e42cd118b0187f1439b4",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: I read PROOF.md at the card's commit line by line and found no step that fails. What can be computed I computed in my own way; the producer's script checks algebra only. Computed: - The kernel. K = k_s(r) times spin transport, with transport from the unitary part of A_p^-1 A_q in SL(2, C), satisfies d_s K + D^2 K = 0 for the Dirac operator of upper half-space, by finite differences at 60 digits; without the s tanh(r/2) term it does not. Its diagonal value is that of the Plancherel density l^2 + 1/4. - The meridian's holonomies at height h are cos(alpha) +- i sin(alpha) sigma(n), n normal to its vertical plane, tan(alpha) = 1/(2h), r = 2 asinh(1/(2h)). - The thirteen's weights are 0 once and 1, 2, 3, 4 three times each, so tr U_s = -1. The sheet lift a -> j, b -> r^k j solves Riley's relation with longitude 1. Hence tr T_b H(mu^+-1) = +-2i. - The two images add to 8 sin(alpha) for sigma(n) (x) T_b and cancel for 1 (x) T_b. At h = 3/2, 2 and 5 every other image is farther by over 0.1, and a ball-packing bound on all of them falls faster than k_s(r). So |F(s)|/k_s(r) tends to 8 sin(alpha). By hand: - Domain and spectrum: the meridian's eigenvalues on the joined bundle are fifth roots times +-i times the spin sign, never 1, so the cusp has a gap and the resolvent is compact. This needs the joined register, as the proof says. - Temporal charge: i sigma_2 with conjugation commutes with D, preserves each eigenspace, negates T_b and keeps sigma(n) (x) T_b; so the temporal trace over a band vanishes for every even generator. - Both signs: the identity term is exactly 0, so F and all its derivatives vanish as s -> 0. Finitely many non-zero c_l would make F analytic and zero. If only finitely many were negative, the moments would balance by monotone convergence for every m, and one positive term above all the negative ones breaks that. The same with signs exchanged. - Initial evolution: with zero total charge and E = 0, dE/dt = -sum of currents, non-zero at p. Scope: the result is at a fixed deep cusp point, for one component and a transported vertex, with equal weights in a band assumed for the dynamical use. It selects no band and no occupation, as the card says; the effect \"conditions\" on P-887 fits. No eigenvalue is computed, and the images' size, about exp(-r^2/(4s)), is not a size of any one band. The control takes the geometric register (no sheet factor): the images give nothing, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0245_bands.py",
+    "sha256": "0bab87620420fa2a",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0245_bands.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0245_bands.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "a5dbf3c7160ccda6"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
