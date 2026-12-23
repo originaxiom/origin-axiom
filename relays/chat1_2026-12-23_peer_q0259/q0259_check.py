@@ -41,6 +41,8 @@ among them: how many are 1 on both commutators? If any, the card's sentence on C
 follows in any case from |Fix(C)| = 3 at every level (F6), since the trace of C on the new functions is then 0.
 Not checked: the producer's code, control, referee and seals.
 BEFORE THE RUN: F9 to F12 written with the tower cut at k = 6.
+AFTER THE FIRST RUN (kept as *_first_run.txt; F1 to F12 held): the control's new plant, a wrong sign in C's action on the characters, was not caught, since that
+action has a labelling too. It is replaced by one that must fail. No condition and no line of the check changed.
 """
 import itertools
 import random
@@ -438,8 +440,8 @@ def labels(report=False, plant=None):
     sp = lambda a: (a[1], a[0], (3 * a[0] * a[1] - a[2]) % 9)
     # the pushed character c' satisfies c'(dg t) = c(t): c = c' dg, so c' = c dg^-1
     cc = lambda a, c: (c[1], c[2], c[0])
-    if plant == "sign":
-        cc = lambda a, c: (c[1], c[2], -c[0] % 9)
+    if plant == "all":                                                       # with the characters of order 1 and 3 kept, C fixes pairs, so no labelling can exist
+        order9 = pairs
 
     def sc(a, c):                                                            # dS: s0 = t1, s1 = t0, s2 = 3 a1 t0 + 3 a0 t1 - t2, so t0 = s1, t1 = s0, t2 = 3 a1 s1 + 3 a0 s0 - s2
         return ((c[1] + 3 * a[0] * c[2]) % 9, (c[0] + 3 * a[1] * c[2]) % 9, -c[2] % 9)
@@ -580,7 +582,7 @@ def main():
         ok = {"F1": True}
         halving(ok)
         got["(the halving lines hold, unplanted)"] = all(bool(v) for v in ok.values())
-        got["a wrong sign in C on characters"] = not labels(plant="sign")
+        got["characters of order 1 and 3 let in"] = not labels(plant="all")
         got["(the labelling holds, unplanted)"] = labels()
         print("CONTROL: each planted fault fails its line:", all(got.values()), got)
         return 1 if all(got.values()) else 0

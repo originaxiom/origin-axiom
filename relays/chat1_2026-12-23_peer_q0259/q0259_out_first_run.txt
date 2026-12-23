@@ -1,0 +1,20 @@
+  report: |G_2| = 24, ranks [2, 2, 3, 7, 7, 7, 12], cumulative [2, 4, 7, 14, 21, 28, 40], |G_9| = 291783971017366291224
+  report: constant, affine, degree <= 2: [(2, 2, 2), (2, 2, 2), (2, 3, 3), (4, 7, 7), (4, 7, 7), (4, 7, 7), (4, 10, 12)]
+  report: cubes of kept elements of K_3 whose displacement is not carried up: 0 of 2
+  report: 72 points modulo 9, 5184 pairs, 0 of them fixed by C, 24 orbits, labelling exists: True
+  report: level 4: new functions by C's eigenvalue [192, 192, 192], largest gap to the half spectrum below 1e-9: True, symmetric: True, largest |W_6| 5.919044
+  report: level 5: new functions by C's eigenvalue [1728, 1728, 1728], largest gap to the half spectrum below 1e-9: True, symmetric: True, largest |W_6| 5.672086
+  report: (level, characters on the new functions, fixed by C, of these 1 on both commutators): [(4, 8, 2, 0), (5, 22, 4, 0), (6, 120, 6, 0), (7, 120, 6, 0), (8, 120, 6, 0), (9, 144, 6, 0)]
+DECISIVE: F1 holds: True
+DECISIVE: F2 holds: True
+DECISIVE: F3 holds: True
+DECISIVE: F4 holds: True
+DECISIVE: F5 holds: True
+DECISIVE: F6 holds: True
+DECISIVE: F7 holds: True
+DECISIVE: F8 holds: True
+DECISIVE: F9 holds: True
+DECISIVE: F10 holds: True
+DECISIVE: F11 holds: True
+DECISIVE: F12 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (F1 to F12): True
