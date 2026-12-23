@@ -1,0 +1,9 @@
+  report: representation error 2.8e-15; the traces where the difference is not 0 (a_0 + 5 a_1): {1: np.int64(-6), 4: np.int64(-6), 10: np.int64(6), 15: np.int64(6)}
+DECISIVE: R1 holds: True
+DECISIVE: R2 holds: True
+DECISIVE: R3 holds: True
+DECISIVE: R4 holds: True
+DECISIVE: R5 holds: True
+DECISIVE: R6 holds: True
+DECISIVE: R7 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (R1 to R7): True
