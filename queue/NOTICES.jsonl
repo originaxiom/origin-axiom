@@ -2335,3 +2335,20 @@
 {"at": "2026-12-23T02:03:57Z", "branch": null, "card": "Q0252", "text": "Q0252 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-23T02:03:57Z", "branch": null, "card": "Q0252", "text": "Q0252 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-23T02:22:19Z", "branch": null, "card": "Q0248", "text": "Q0248 at banking: seals sighted: V1 at 2026-12-23T02:22:19Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0255", "text": "Q0255: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md (found on its branch; refiles Q0217)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0217", "text": "Q0217 is refiled by Q0255, and is not taken further"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0256", "text": "Q0256: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-28_ul1_principal_series_golden_rays_exact_census_and_mod243_sturm_ceiling.md (found on its branch; refiles Q0176, Q0068)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0176", "text": "Q0176 is refiled by Q0256, and is not taken further"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0068", "text": "Q0068 is refiled by Q0256, and is not taken further"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0255", "text": "Q0255 REPRODUCED (deciding: True)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0256", "text": "Q0256 REPRODUCED (deciding: True)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0255", "text": "Q0255 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0256", "text": "Q0256 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0254", "text": "Q0254 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0254", "text": "Q0254 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0254.md on the queue's branch"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0249", "text": "Q0249 at banking: seals sighted: V1 at 2026-12-23T02:46:13Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0250", "text": "Q0250 at banking: seals sighted: V1 at 2026-12-23T02:46:13Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0251", "text": "Q0251 at banking: seals sighted: V1 at 2026-12-23T02:46:13Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0252", "text": "Q0252 at banking: seals sighted: V1 at 2026-12-23T02:46:13Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0254", "text": "Q0254 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T02:46:13Z", "branch": null, "card": "Q0254", "text": "Q0254 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
