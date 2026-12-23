@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: False {'product': True, 'list': True, 'transpose': False, 'trivial': True}
