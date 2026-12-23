@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 538" width="100%" role="img" aria-label="Level eight: the protected waves stay at zero as the knot's holonomy turns, and the lone controls do not">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="538" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">Level eight: the protected waves stay at zero as the knot's holonomy turns, and the lone controls do not</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">1e-6</text>
+<line x1="76" x2="696" y1="307.20" y2="307.20" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="311.20" font-size="12" text-anchor="end" class="m">1e-5</text>
+<line x1="76" x2="696" y1="246.40" y2="246.40" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="250.40" font-size="12" text-anchor="end" class="m">0.0001</text>
+<line x1="76" x2="696" y1="185.60" y2="185.60" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="189.60" font-size="12" text-anchor="end" class="m">0.001</text>
+<line x1="76" x2="696" y1="124.80" y2="124.80" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="128.80" font-size="12" text-anchor="end" class="m">0.01</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">0.1</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">-0.04</text>
+<line x1="231.00" x2="231.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="231.00" y="388" font-size="12" text-anchor="middle" class="m">-0.02</text>
+<line x1="386.00" x2="386.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="388" font-size="12" text-anchor="middle" class="m">0</text>
+<line x1="541.00" x2="541.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="541.00" y="388" font-size="12" text-anchor="middle" class="m">0.02</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">0.04</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">turn of the meridian's holonomy, in full turns</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">smallest singular value at eigenvalue 0</text>
+<line x1="76" x2="696" y1="228.10" y2="228.10" stroke="var(--ref)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="82" y="222.10" font-size="12" class="m" paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round">the solver's floor</text>
+<path d="M76.00 300.77 L231.00 301.11 L386.00 303.29 L541.00 301.11 L696.00 300.77" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="300.77" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="301.11" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="303.29" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="301.11" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="300.77" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M76.00 254.65 L231.00 254.92 L386.00 254.30 L541.00 254.92 L696.00 254.65" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="254.65" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="254.92" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="254.30" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="254.92" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="254.65" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M76.00 78.86 L231.00 100.12 L386.00 310.80 L541.00 100.12 L696.00 78.86" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="78.86" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="100.12" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="310.80" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="100.12" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="78.86" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<path d="M76.00 90.50 L231.00 124.73 L386.00 258.68 L541.00 124.73 L696.00 90.50" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="76.00" cy="90.50" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="124.73" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="386.00" cy="258.68" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="124.73" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="90.50" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">protected, rank 4 (5 bundles)</text>
+<rect x="350" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="368" y="50" font-size="13">protected, rank 10 to 20 (12 bundles)</text>
+<rect x="688" y="40" width="12" height="12" rx="2" fill="var(--s2)"/>
+<text x="706" y="50" font-size="13">1 x 47, a lone wave with a flow</text>
+<rect x="978" y="40" width="12" height="12" rx="2" fill="var(--s3)"/>
+<text x="996" y="50" font-size="13">2 x 98, a lone wave that leaves as the square</text>
+<text x="76" y="430" font-size="12">The smallest singular value of the Dirac problem at eigenvalue 0, as the meridian's holonomy turns by x,</text>
+<text x="76" y="446" font-size="12">for the 17 bundles new at level eight that the census marks protected (the largest value in each group</text>
+<text x="76" y="462" font-size="12">of ranks) and for two lone waves the census marks unprotected: one with a flow, which leaves linearly,</text>
+<text x="76" y="478" font-size="12">and one without, which leaves as the square. The record's own solver, on bundles tested by main.</text>
+<text x="76" y="494" font-size="10" class="m">B2046;</text>
+<text x="76" y="507" font-size="10" class="m">frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/verification/turn_summary.json</text>
+<text x="76" y="520" font-size="10" class="m">SHA-256 68cbeb4bdac63023ff09f7ff3a36c1cef39f58460bcc35920c1ca88a957e5465</text>
+<text x="76" y="533" font-size="10" class="m">commit 7d9c7f342a46. Nothing compared with data.</text>
+</svg>

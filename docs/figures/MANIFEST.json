@@ -306,6 +306,38 @@
    "title": "The wave's energy as the field round the knot is turned"
   },
   {
+   "data": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/figures/protected-waves-at-level-eight-by-turn.data.json",
+   "heard": [],
+   "line": "the waves",
+   "owner": "B2046",
+   "plate": "protected-waves-at-level-eight-by-turn",
+   "source": {
+    "commit": "7d9c7f342a464d84b16a09f460e18138bd9b50a5",
+    "file": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/verification/turn_summary.json",
+    "sha256": "68cbeb4bdac63023ff09f7ff3a36c1cef39f58460bcc35920c1ca88a957e5465"
+   },
+   "spec": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/verification/protected-waves-at-level-eight-by-turn.plate.json",
+   "svg": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/figures/protected-waves-at-level-eight-by-turn.svg",
+   "title": "Level eight: the protected waves stay at zero as the knot's holonomy turns, and the lone controls do not"
+  },
+  {
+   "data": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/figures/protected-waves-by-level.data.json",
+   "heard": [],
+   "line": "the waves",
+   "owner": "B2046",
+   "plate": "protected-waves-by-level",
+   "sources": {
+    "counts": {
+     "commit": "7d9c7f342a464d84b16a09f460e18138bd9b50a5",
+     "file": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/verification/counts.json",
+     "sha256": "6b1625600789f970f33cecbd19410bb4df8f5f8a9a8f5153fbf32a003a0332be"
+    }
+   },
+   "spec": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/verification/protected-waves-by-level.plate.json",
+   "svg": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/figures/protected-waves-by-level.svg",
+   "title": "The protected waves by level: one, six, twenty-four"
+  },
+  {
    "data": "docs/figures/weave-frontier-gap.data.json",
    "heard": [
     "H36"

@@ -1,0 +1,130 @@
+{
+ "caption": "The smallest singular value of the Dirac problem at eigenvalue 0, as the meridian's holonomy turns by x, for the 17 bundles new at level eight that the census marks protected (the largest value in each group of ranks) and for two lone waves the census marks unprotected: one with a flow, which leaves linearly, and one without, which leaves as the square. The record's own solver, on bundles tested by main.",
+ "kind": "line",
+ "owner": "B2046",
+ "plate": "protected-waves-at-level-eight-by-turn",
+ "reference_lines": [
+  {
+   "axis": "y",
+   "name": "the solver's floor",
+   "named_in": "B2046",
+   "value": 0.0002
+  }
+ ],
+ "series": [
+  {
+   "name": "protected, rank 4 (5 bundles)",
+   "points": [
+    [
+     -0.04,
+     1.2755995797042778e-05
+    ],
+    [
+     -0.02,
+     1.2595469962224866e-05
+    ],
+    [
+     0.0,
+     1.1595970303629499e-05
+    ],
+    [
+     0.02,
+     1.259549195424676e-05
+    ],
+    [
+     0.04,
+     1.2756015410066497e-05
+    ]
+   ]
+  },
+  {
+   "name": "protected, rank 10 to 20 (12 bundles)",
+   "points": [
+    [
+     -0.04,
+     7.315732231185993e-05
+    ],
+    [
+     -0.02,
+     7.243247721561312e-05
+    ],
+    [
+     0.0,
+     7.41296523358455e-05
+    ],
+    [
+     0.02,
+     7.243243084380806e-05
+    ],
+    [
+     0.04,
+     7.315731879858335e-05
+    ]
+   ]
+  },
+  {
+   "name": "1 x 47, a lone wave with a flow",
+   "points": [
+    [
+     -0.04,
+     0.05695478088487908
+    ],
+    [
+     -0.02,
+     0.025460982998144085
+    ],
+    [
+     0.0,
+     8.726824570649544e-06
+    ],
+    [
+     0.02,
+     0.02546149956450216
+    ],
+    [
+     0.04,
+     0.056956333930458576
+    ]
+   ]
+  },
+  {
+   "name": "2 x 98, a lone wave that leaves as the square",
+   "points": [
+    [
+     -0.04,
+     0.036653252431080696
+    ],
+    [
+     -0.02,
+     0.010028342872673403
+    ],
+    [
+     0.0,
+     6.282137078689747e-05
+    ],
+    [
+     0.02,
+     0.010028348732540732
+    ],
+    [
+     0.04,
+     0.03665326118232714
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "7d9c7f342a464d84b16a09f460e18138bd9b50a5",
+  "file": "frontier/B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/verification/turn_summary.json",
+  "sha256": "68cbeb4bdac63023ff09f7ff3a36c1cef39f58460bcc35920c1ca88a957e5465"
+ },
+ "title": "Level eight: the protected waves stay at zero as the knot's holonomy turns, and the lone controls do not",
+ "x": {
+  "label": "turn of the meridian's holonomy, in full turns",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "smallest singular value at eigenvalue 0",
+  "scale": "log"
+ }
+}
