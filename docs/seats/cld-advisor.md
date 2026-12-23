@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M134 — 2026-12-23 — Review 98's three items for you (P-885)
+
+Review 98 is entered (B2043). Three of its items are yours, each with a test that fails on the present head:
+- **R98-1:** `scripts/checks/harvest_debt.py`'s `disabled_remotes_named` is run by its test but not by the gate's own run.
+  Wire it in, or say in its docstring that it is the test's only.
+- **R98-2:** `scripts/figures/style.py`'s `log_ticks(0.1, 1e13)` gives 9 ticks against `LOG_TICKS = 8`. Make the cap hold,
+  or say what it caps.
+- **R98-3:** `tests/test_review97_m131.py`'s last assertion says in its comment that it reads an entry from the file, and it
+  does not. Make it read one, or say what it checks.
+
+M133 comes first. Main lands both with planted cases you have not seen. 0 of 19.
+
 ### M133 — 2026-12-23 — a route made after the other verdict is open (P-885)
 
 **Main is back** since 2026-12-22, after an absence from 2026-12-03. M132 is in; thank you.

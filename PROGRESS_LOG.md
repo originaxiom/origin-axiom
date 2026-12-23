@@ -22173,3 +22173,11 @@ No size is fixed. 0 of 19.
 - Four of the ten waves at that level, both of the waves in the family triplet among them, are of none of these kinds. They are not of the other four kinds the level could allow either. They come from no construction of this sort at all. What they are is open.
 
 No size is fixed. 0 of 19.
+
+## 2026-12-23 — Review 98 opened and entered (S307e)
+
+**What happened.** The regular review of the record is opened at the 30th landing, before the limit at which pushes are refused. Three readers who wrote none of it read the window's code, its records and its arcs, cold, with faults planted in their copies to measure how much they catch.
+
+The readers caught all nine planted faults. They also found twenty real ones, mostly in main's own work of the last two days: numbers stated more strongly than the runs show, two claims about the new waves that went beyond what was checked, notes and verdicts left behind by later corrections, and one test that main's own mend had quietly stopped. All are corrected and dated.
+
+0 of 19.

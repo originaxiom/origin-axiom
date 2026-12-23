@@ -30,7 +30,9 @@ figure-eight's group: is Theta(g P) = frame(g, P) Theta(P) at ten points near g'
 | sqrt2 (d = 2) | 4 | 47 | none | none | none | 47 pass | b^32 a^12: 47 pass |
 | sqrt6 (d = -2) | 4 | 47 | none | none | 24 pass | 44 pass | b^16 a^12: 24 pass |
 
-A pass means a residual of 2e-8 or less, the truncation's level. Every failure is above 0.4. For sqrt2 no smaller
+A pass means a residual below 1e-6. The passes are at 3e-8 or less,
+the truncation's level. Every failure under b^4, b^8 and b^16 is above 0.4. Under b^32, three of sqrt6's 47 neither pass nor fail by more
+than 0.1 [corrected 2026-12-23, Review 98]. For sqrt2 no smaller
 conductor at 2 is possible. At sqrt-3 the two unit conditions clash, and at 2 the prime above 2 squared cannot tell -1 from
 3 + 2 sqrt2.
 
@@ -49,11 +51,12 @@ from 2 and 3 alone, and in the direction of b those levels are 12, 32 and 16.
   Galois over Q, K(sqrt(+-sqrt-3)) and K(sqrt(+-2 sqrt-3)), are Q[x]/(x^4 + 3) and Q[x]/(x^4 + 12). For their fundamental
   units, PARI's, no infinity type of the wave's kind (a - b = +-1, |a| <= 40) makes the unit's phase a root of unity of
   order 48 or less. So they carry no character of the wave's type.
-- **Not of the first wave's kind:** their coefficients do not sit on squares (B2041).
+- **Not of the first wave's kind:** their coefficients do not sit on squares: each has weight at 91/4, and the triplet pair at 133/4
+  too (`support.py`; for the triplet pair B2041 had not read this) [corrected 2026-12-23, Review 98].
 
 **So the opposite-pattern wave and the triplet's two come from no Hecke character of any extension a level of 2 and 3
-allows.** The opposite-pattern wave's conjugate (2' x no. 18) was not read separately; the same is expected of it. They
-are not theta series of x^2 either. What they are is open.
+allows.** So is its conjugate (2' x no. 18), read for Review 98 with B2041's `digits.py`: it has weight 4.3 at 91/4 too
+[corrected 2026-12-23, Review 98: this said it was not read]. They are not theta series of x^2 either. What they are is open.
 
 ## What it means
 

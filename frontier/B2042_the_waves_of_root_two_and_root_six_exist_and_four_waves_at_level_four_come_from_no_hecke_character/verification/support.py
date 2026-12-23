@@ -13,6 +13,8 @@ def table():
     out["control, 2 x no. 9 (frequencies integral)"] = {str(n): weight(ctl, Fr(n)) for n in (13, 91, 133)}
     out["opposite pattern, 2'' x no. 15 (twice the frequency integral)"] = {str(n): weight(opp, Fr(n, 4)) for n in (13, 91, 133)}
     for m in (0, 1): out["triplet wave %d, 3 x no. 13" % m] = {str(n): weight(tri[m], Fr(n, 4)) for n in (13, 91, 133)}
+    conj = json.load(open(os.path.join(HERE, "digits_2p_18.json")))["rows"]                      # read for Review 98 with B2041's digits.py
+    out["its conjugate, 2' x no. 18"] = {str(n): weight(conj, Fr(n, 4)) for n in (13, 91, 133)}
     return out
 if __name__ == "__main__":
     for k, v in table().items(): print("%-62s" % k, "  ".join("norm %s: %.3g" % (n, w) for n, w in v.items()))

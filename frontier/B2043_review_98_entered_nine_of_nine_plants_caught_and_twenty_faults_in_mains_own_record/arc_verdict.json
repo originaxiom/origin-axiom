@@ -1,0 +1,23 @@
+{
+ "id": "B2043",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2042"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 9731bb07e..850bc8eab",
+  "object": "the window's code, queue files and tests, the heard ledger, the path page, GENESIS, the seats' pages, the count's draft, and B2029 to B2042, read by three cold readers with nine sealed plants",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; a first plant list was discarded before any reader reported; the rest of the window not read"
+ },
+ "claim_one_line": "REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own findings, each checked on the live tree, were mostly main's, in arcs of the last two days (B2031 to B2042), the path page, the heard ledger and two seat pages, among them a lock clause that main's own mend had put inside a comment, two overclaims in B2042, and three verdicts not amended after their notes; all corrected here, dated; three items to the builder. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}

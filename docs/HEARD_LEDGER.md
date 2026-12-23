@@ -285,7 +285,7 @@ those whose text is visible.
 ## What has not been heard yet (named so it is not forgotten)
 
 - **The rest of each orbit in main's census.** [Partly heard 2026-12-03, Listening 37 (H66 to H68): every orbit's full
-  spectrum at mod 27 and 81 up to 1200 points. Still unheard: mod 243, and the orbits above 1200 points.] About 4,000 orbits at mod 27, 81 and 243 were asked one yes/no question
+  spectrum at mod 27 and 81 up to 1200 points. Still unheard: full spectra at mod 243. The orbits above 1200 points at mod 27 and 81 are heard (H76); at mod 243 only cross-leaf pairs (H74) [corrected 2026-12-23, Review 98].] About 4,000 orbits at mod 27, 81 and 243 were asked one yes/no question
   (does the halving hold). Partly heard before: B1987 heard the two undamped modes on every orbit at mod 27, 81, 125
   and 343; B2001 the charge sectors' slowest modes on every leaf; B2015 the full spectrum of the largest orbit only.
   Unheard: each orbit's spectrum beyond those modes, and at 243 beyond the halving. [Narrowed 2026-12-02 after reading

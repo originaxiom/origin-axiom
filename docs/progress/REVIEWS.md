@@ -9894,3 +9894,63 @@ The plant ledger is not read.
 - R97-1 to R97-4 met: M131, landed at a090f603f (2026-12-03).
 
 **anchor-commit: `9731bb07e`**
+
+## Review 98 (opened 2026-12-23)
+
+- **held head:** `850bc8eab`
+- **plants, SHA-256:** `3b1da7f3082a6c211cf6d098bf88bd5b839da0bb592cf26b5e4921914f6f9e3f`
+
+Opened at the 30th landing since Review 97's anchor `9731bb07e`, before the gate's limit of 34. A first plant list was
+discarded before any reader reported: main's first briefs gave examples that resembled some of its plants. The readers
+were stopped, the folders built again from a new list, and the briefs made neutral.
+
+**The window holds:**
+- Review 97's entry (B2028), and its items landed by the builder (M131, M132);
+- main's return on 2026-12-22, with the harvest of the seats' work from 2026-12-03 to 2026-12-22;
+- B2029 to B2034, the dictionary line, now on hold;
+- B2035 to B2042, the wave: its symmetry group, its sixteen kin and their reading, its flow, the bundles at levels 2 and 4,
+  the second wave's closed form, the waves of sqrt2 and sqrt6, and four waves from no Hecke character;
+- GENESIS v1.70's two forks, FK17 and FK18;
+- the banking seats' five questions answered, two of their refusals main's doing, and the routes' rule mended;
+- two tests red since November brought to the record's present;
+- main's messages to the seats.
+
+**The readers.** Three cold readers read the held head in three folders built by the review-opening kit, with every
+plant checked before any was written:
+- A: the code, the queue files and the tests changed in the window;
+- B: the heard ledger, the path page, GENESIS, the seats' pages and the count's draft;
+- C: B2029 to B2042, the window's arcs, as the seeded sample.
+
+The plant ledger is not read.
+
+## Review 98 (entered 2026-12-23; B2043)
+
+- **held head:** `850bc8eab`
+- **plants, SHA-256:** `3b1da7f3082a6c211cf6d098bf88bd5b839da0bb592cf26b5e4921914f6f9e3f`
+
+## In one minute
+- **In time:** opened at the 30th landing since Review 97's anchor, before the gate's limit. A first plant list was
+  discarded before any reader reported (main's first briefs resembled some of its plants).
+- **The readers:** three sessions of main's own model family that wrote none of it read a git-archive copy of `850bc8eab`
+  in three folders, with nine planted faults. **Nine of nine were caught.** One clean part was reported (FK18, not a fault).
+- **Main's own, corrected (twenty):** a lock clause main's own mend had put inside a comment; the path page's stale and
+  overstated lines; the heard ledger's stale line; M48's count and M101's; B2039's swapped cells; B2041's overstated
+  agreement, incomplete list and dropped "prime"; B2042's misstated thresholds, a citation, a count of extensions and a
+  count of waves; B2033's height range and stale verdict; B2032's verdict and B2031's note after B2034; B2037's lock.
+- **To the builder (M134):** R98-1 to R98-3.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `9731bb07e` to the held head, 30 commits on the first-parent line;
+- arcs with a verdict: 15 (B2028 to B2042); the seeded sample, B2030, B2032, B2034, B2037 and B2040, read in full by reader C
+  among the fourteen it read;
+- 62 gates, each named by a test; three new word pairs not in TERMINOLOGY.md ("zero point's", "numerical data-free", "checks
+  numerical"), left as found.
+
+### Action items (Review 98)
+- [ ] R98-1: harvest_debt's check of disabled remotes is run by its test, not by the gate's own run: wire it in, or say it is the test's only (owner: the builder, then cc to land; source: B2043, reader A)
+- [ ] R98-2: style.log_ticks gives 9 ticks over 14 decades against LOG_TICKS = 8 (owner: the builder, then cc to land; source: B2043, reader A)
+- [ ] R98-3: test_review97_m131's last assertion's comment says it reads an entry from the file, and it does not (owner: the builder, then cc to land; source: B2043, reader A)
+- [x] R98-4: main's corrections to its own record, twenty, each dated (owner: cc; source: B2043, readers A, B and C)
+- [ ] R98-5: queue/SETTLEMENTS.json keeps an entry that names main as the settler of its own card Q0006, withdrawn at 0722beb49; it moves nothing and stays as found unless the file's rule says otherwise (owner: cc; source: B2043, reader A)
+
+**anchor-commit: `850bc8eab`**

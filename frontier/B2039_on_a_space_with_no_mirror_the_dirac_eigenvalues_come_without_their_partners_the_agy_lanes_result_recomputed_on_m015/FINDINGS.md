@@ -18,7 +18,7 @@ means an eigenvalue is there.
 | +1.56475 | 2e-7 | 0.79 | 0.68 |
 | +3.05757 | 1e-6 | 0.55 | 0.14 |
 | -3.67180 | 2e-6 | 0.44 | 0.11 |
-| -3.21759 | 1e-6 | 0.25 | 0.15 |
+| -3.21759 | 1e-6 | 0.15 | 0.25 |
 | **control: the figure-eight, ±2.97455** | 2e-6 | **2e-6** | 0.41 |
 
 So on m015 the two hands do not mirror each other, with no modulus and nothing chosen after the space. The control pairs, as its mirror requires.
@@ -37,3 +37,7 @@ So on m015 the two hands do not mirror each other, with no modulus and nothing c
 ## What it leaves
 
 The lane's s136, the one-sided cousin with the full E_8 lock (Q0210), on separate code.
+
+## Dated note — 2026-12-23 (Review 98)
+
+The row of -3.21759 had its last two cells swapped; `one_sided_run.txt` gives 0.15 at the opposite sign on the same structure and 0.25 on the other. Corrected in the table. Nothing else changes.

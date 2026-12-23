@@ -1,0 +1,56 @@
+[
+ {
+  "folder": "A",
+  "file": "scripts/figures/style.py",
+  "old": "return \"%se%d\" % (mant, int(exp))",
+  "new": "return \"%se%d\" % (mant, abs(int(exp)))"
+ },
+ {
+  "folder": "A",
+  "file": "scripts/checks/harvest_debt.py",
+  "old": "STALE_DAYS = 21",
+  "new": "STALE_DAYS = 12"
+ },
+ {
+  "folder": "A",
+  "file": "tests/test_review97_m131.py",
+  "old": "assert len(ids) == 4 and len(set(ids)) == 4, ids",
+  "new": "assert len(ids) == 4 and len(set(ids)) <= 4, ids"
+ },
+ {
+  "folder": "B",
+  "file": "docs/THE_PATH.md",
+  "old": "such as a full generation, can (B2037)",
+  "new": "such as a full generation, can (B2036)"
+ },
+ {
+  "folder": "B",
+  "file": "relays/THE_COUNT_2026-11-30_DRAFT.md",
+  "old": "one postulate and four counted bits",
+  "new": "one postulate and five counted bits"
+ },
+ {
+  "folder": "B",
+  "file": "docs/seats/chat1.md",
+  "old": "once the queue's four requests (Q0249 to Q0252) are done",
+  "new": "once the queue's four requests (Q0249 to Q0253) are done"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/FINDINGS.md",
+  "old": "1.3873960",
+  "new": "1.3837960"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2035_the_figure_eight_is_the_exact_symmetry_group_of_one_wave_over_the_eisenstein_integers_and_the_borromean_rings_over_the_gaussian/FINDINGS.md",
+  "old": "The figure-eight's group has index 24 there.",
+  "new": "The figure-eight's group has index 48 there."
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2038_over_the_figure_eights_twenty_eight_small_bundles_zero_energy_waves_sit_in_two_the_neutral_pair_and_one_family_doublet/verification/test_b2038_table.py",
+  "old": "assert s[n-1] < 1e-9 and s[n] > .7",
+  "new": "assert s[n-1] < 1e9 and s[n] > .7"
+ }
+]

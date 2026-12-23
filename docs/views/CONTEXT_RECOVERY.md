@@ -18,9 +18,9 @@
 2. **The wave** (new, 2026-12-23; B2035 to B2038, B2040 to B2042). One exact massless wave with no parameter in it has the figure-eight's group as its exact symmetry group. Seen from it, its sixteen kin split
    1 + 5 + 10. Given one reading, that these are a generation's states, keeping the wave and commuting with the meridian leaves the Standard Model's group. That would stand in place of the level's
    postulate and most of the four bits. Next, in this order: an independent, blind computation; a hostile reading of that one reading; the waves at the next level of the prime 2. A second wave, in the family doublet, is known in closed form too
-   (B2040); three kinds beside the neutral one are possible, two not yet computed. At the next level eight of 140 bundles carry waves, ten in all,
+   (B2040); three kinds beside the neutral one are possible, and all three exist (B2042). At the next level eight of 140 bundles carry waves, ten in all,
    six of them of the two known kinds. The waves of sqrt2 and sqrt6 exist too, at deeper levels, and four of the level-4 waves, the
-   family triplet's two among them, come from no Hecke character at all (B2041, B2042). Then the couplings between the waves on the figure-eight itself, where no modulus enters.
+   family triplet's two among them, come from no Hecke character of any extension a level of 2 and 3 allows (B2041, B2042). Then the couplings between the waves on the figure-eight itself, where no modulus enters.
 3. **The action** (roadmap step 3). In the one case solved exactly, the wave's, one charge cannot rest on a flat background and a balanced set, such as a full generation, can (B2037). Next: the magnetic
    equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
 4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
@@ -32,8 +32,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1739 |
-| … PROVED | 1232 |
+| arcs with a verdict file | 1740 |
+| … PROVED | 1233 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -50,6 +50,7 @@
 
 | arc | verdict | claim |
 |---|---|---|
+| B2043 | PROVED | “REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own…” |
 | B2042 | PROVED | “THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey…” |
 | B2041 | PROVED | “AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irred…” |
 | B2040 | PROVED | “THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks; data-free): the zero mode of the figure-eight's Dirac operator in the doublet of 2T with the meridian's sign has the coefficient ∣kappa∣^…” |
@@ -61,7 +62,6 @@
 | B2034 | PROVED | “ACTING ON ALL THE MATTER ALIKE, THE COUPLING MAKES LEPTONS AND DOWN QUARKS ONE MATRIX AGAIN (PROVED, exact; the web seat's finding, recomputed on main): inserted in 10 . 5bar . 5bar_H, B2029's operator gives down (3/2)A…” |
 | B2033 | PROVED | “THE MASSES AND ANGLES FALL BY THE GENERATIONS' CHARGES UNDER ONE SHIFT OF THE MODULUS (PROVED for its checks; data-free): the zero point's matrix and the 24 points' carry one pair of unitaries under tau -> tau + 1, with…” |
 | B2032 | PROVED | “WHAT COULD FIX THE ZERO POINT'S WEIGHT (PROVED for its checks; data-free): if the coupling is the transform of w -> Y(w) over all 25 points, the weight is set by what it acts on: 1 on W itself, 0 on traceless operators,…” |
-| B2031 | PROVED | “HIGH IN THE CUSP THE TWO FAMILY MATRICES BECOME ONE (PROVED for its checks; data-free): F, the phased sum over the 24 points, tends to 4A, A the zero point's coupling, carried by the four points of the row a = 0, on two…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -112,6 +112,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S307e REVIEW 98 OPENED AND ENTERED (B2043; P-885) (2026-12-23)”
 - “S307d THE WAVES OF SQRT2 AND SQRT6; FOUR WAVES FROM NO HECKE CHARACTER (B2042; P-889) (2026-12-23)”
 - “S307c TWO FORKS IN GENESIS; THE BLIND COMPUTATION PASSED ON (P-885, P-888, P-890) (2026-12-23)”
 - “S307b THE NEXT LEVEL HEARD (B2041; P-889); FIVE BANKING QUESTIONS ANSWERED (P-885) (2026-12-23)”
@@ -119,7 +120,6 @@
 - “S306z M125 TO THE WEB SEAT: A131 ACCEPTED; A BLIND COMPUTATION ASKED (P-863, P-866) (2026-12-23)”
 - “S306y B2033: THE POWERS ARE CHARGES (P-866) (2026-12-22)”
 - “S306x B2032: A RULE FOR THE ZERO POINT'S WEIGHT; B2031'S LEAD WITHDRAWN (P-866) (2026-12-22)”
-- “S306w MILESTONE 1'S DRAFT STATES THE STRUCTURE (P-863, P-887) (2026-12-22)”
 
 ## The latest campaign line
 

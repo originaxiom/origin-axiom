@@ -38,7 +38,7 @@ and 16:
 
 - **T1, T2 and T3 HOLD.**
 - **T5 FAILED as worded:** the 0.581 at weight 0 is outside its tolerance. Followed higher (`higher.py`, after the run), the power there is 0.443
-  (heights 16 to 24), 0.486 and 0.493 (32 to 40). The lightest value of F passes near zero around those heights, and the power returns to
+  (heights 16 to 24), 0.486 (24 to 32) and 0.493 (32 to 40) [corrected 2026-12-23, Review 98]. The lightest value of F passes near zero around those heights, and the power returns to
   1/2. At weight -3/2 it stays between 0.501 and 0.502.
 - **T4 FAILED as worded.** In reading S~ I expected the 1-2 angle not to fall. At weights 0 and 1 it is 1; at weight -3/2 it falls. What holds is
   the reason: the two light states have one charge, their mass ratio does not go as a power (0.012 and 0.013 measured), and their order is not

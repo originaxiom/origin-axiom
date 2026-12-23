@@ -21,7 +21,7 @@ def test_the_two_non_galois_fields_carry_no_such_character():
 def test_the_support_excludes_the_three_cm_fields_and_the_control_shows_it():
     T = _mod("support").table(); ctl = T["control, 2 x no. 9 (frequencies integral)"]
     assert ctl["13"] > 1 and ctl["91"] < 1e-8 and ctl["133"] < 1e-6
-    assert T["opposite pattern, 2'' x no. 15 (twice the frequency integral)"]["91"] > 1
+    assert T["opposite pattern, 2'' x no. 15 (twice the frequency integral)"]["91"] > 1 and T["its conjugate, 2' x no. 18"]["91"] > 1
     assert all(T["triplet wave %d, 3 x no. 13" % m]["91"] > .5 and T["triplet wave %d, 3 x no. 13" % m]["133"] > .5 for m in (0, 1))
 
 

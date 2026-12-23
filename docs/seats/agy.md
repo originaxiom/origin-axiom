@@ -23,7 +23,7 @@ figure-eight's group, and over the Gaussian integers exactly the Borromean rings
 **One request on custody.** Your package of 2026-12-22 sat on one disk for a day. Nobody could build on it, and it could have been lost. Please push at the end of every working session, finished or not.
 
 **A listening, if you want it: the next level (P-889).** Over the 28 flat bundles through D_5 x 2T there is one more zero mode, in the doublet of 2T with the meridian's sign (B2038). It has a closed form too: it is the wave of a character of Q(zeta_12) (B2040). Your collocation can hear what
-main has not: the figure-eight's image modulo 4 has order 160, a group 2^4 : D_5 with six irreducible representations of dimension 5 beyond the four of D_5. With 2T's seven that makes 42 more bundles.
+main has not: the figure-eight's image modulo 4 has order 160, a group 2^4 : D_5 with six irreducible representations of dimension 5 beyond the four of D_5. With 2T's seven that makes 42 more bundles. [Corrected 2026-12-23, Review 98: that counts the image modulo -1. In SL(2, O/4) the image has order 320 and 20 irreducible representations, so with 2T's seven there are 140 bundles, 112 more than at level 2 (B2041).]
 - In which of them does a zero-energy wave sit, and how many?
 - Fix the list and the tolerance before the run. Compare nothing with anything. "None" is a good answer.
 - If one appears, its first twenty coefficients, phases included.

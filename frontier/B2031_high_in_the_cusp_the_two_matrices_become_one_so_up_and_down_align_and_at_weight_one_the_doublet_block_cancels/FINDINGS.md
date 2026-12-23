@@ -60,3 +60,7 @@ the mixing survive high in the cusp? **0 of 19.**
 The lead of this page, weight 1, does not hold for the record's own dictionary. Read as an operator on matter in the Fock space, with empty and
 full treated alike, the zero point's weight on the d and L states is -3/2. Weight 1 belongs to the operator on W itself. The limits proved
 here stand.
+
+## Dated note — 2026-12-23 (Review 98)
+
+The note above of 2026-12-22 says that the zero point's weight on the d and L states is -3/2. B2034 shows that this holds only for the five-bar without the ten: acting on all the matter alike, the coupling gives one matrix at every ordering. So -3/2 needs one more choice, and the note's withdrawal of this arc's lead is not established either. The lead stands as stated in this arc, unproved and not withdrawn.

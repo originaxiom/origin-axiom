@@ -49,4 +49,4 @@ def test_genesis_v1_7_and_the_corrections():
     assert "P is the swap's class" in add
     h = open(os.path.join(ROOT, "docs", "HARVEST_LEDGER.md")).read()
     import re
-    assert re.search(r"\| sm \| `(?:<remote>|origin/<v>)/standard-model-derivation-0qt6ao` \| `[0-9a-f]{8,}` \|", h)   # 2026-12-23: the row reads origin/<v>/ and a nine-hex pin since 2026-11-27 (S306p); this line was red from then on, and no landing ran it and all(("| sm:B152%d |" % k) in h for k in range(1, 7))   # the pin moves at every harvest; B1462's was 48f6af3b
+    assert re.search(r"\| sm \| `(?:<remote>|origin/<v>)/standard-model-derivation-0qt6ao` \| `[0-9a-f]{8,}` \|", h) and all(("| sm:B152%d |" % k) in h for k in range(1, 7))   # the pin moves at every harvest; B1462's was 48f6af3b. 2026-12-23: the row reads origin/<v>/ and a nine-hex pin since 2026-11-27 (S306p), and this line was red from then on; no landing ran it. Review 98 (reader A) found that the first mend of that day put this comment before the clause on sm:B1521 to B1526, so the clause stopped running

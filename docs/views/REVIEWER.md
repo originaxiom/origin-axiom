@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1739** |
-| words of findings prose | **1,605,409** |
-| test lock files referenced | **950** |
-| arcs carrying an authored verdict | **1739** (100.0 %) |
+| research arcs with findings | **1740** |
+| words of findings prose | **1,606,431** |
+| test lock files referenced | **951** |
+| arcs carrying an authored verdict | **1740** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1232 |
+| PROVED | 1233 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2042`** (1000 words, 0 locks)  
-“THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey the figure-eight group's law under deep parabolic and loxodromic elements to 2e-8 (all 47 for sqrt2 under b^32 and b^32 a^12; 24 of 47 for sqrt6 under b^16 and b^16 a^12), the method validated on the twelfth roots (12 of 12), so all three kinds B2040 named are present; B2041's opposite-pattern wave and its triplet pair carry weight at frequencies whose prime-to-6 part is 91 = 7 x 13 or 133 = 7 x 19, where no form induced from K(i), K(sqrt2) or K(sqrt-2) can (the control in a bundle of the same kind has 4e-12 there), and the two non-Galois extensions carry no character of the wave's type (their units' phases), so these waves come from no Hecke character a level of 2 and 3 allows; what they are is open. 0 of 19.”  
-`B2042_the_waves_of_root_two_and_root_six_exist_and_four_waves_at_level_four_come_from_no_hecke_character/FINDINGS.md`
+**PROVED — `B2043`** (799 words, 1 locks)  
+“REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own findings, each checked on the live tree, were mostly main's, in arcs of the last two days (B2031 to B2042), the path page, the heard ledger and two seat pages, among them a lock clause that main's own mend had put inside a comment, two overclaims in B2042, and three verdicts not amended after their notes; all corrected here, dated; three items to the builder. 0 of 19.”  
+`B2043_review_98_entered_nine_of_nine_plants_caught_and_twenty_faults_in_mains_own_record/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

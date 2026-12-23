@@ -39,8 +39,8 @@ the list before any run. Each bundle was heard with B2035's solver at eigenvalue
 ## Which kind (`digits.py`: the coefficients in the cusp at two heights)
 
 - **The rank-2 pair is of the first wave's kind.** Its coefficients sit only on squares: twice the frequency is lambda^2 or
-  -3 lambda^2, with lambda in Z[sqrt-3] of norm 1, 7, 13, 19, 25, 31, 37 and 43. The squared size, |c|^2, is proportional to the
-  norm of lambda^2, with one constant on each part. The two heights agree to 1e-7 or better through norm 1849/4. So this is a
+  -3 lambda^2, with lambda in Z[sqrt-3] of norm 1, 7, 13, 19, 25, 31, 37 and 43 for lambda^2, and of norm 1, 3, 7, 9 and 13 for -3 lambda^2 [corrected 2026-12-23, Review 98]. The squared size, |c|^2, is proportional to the
+  norm of lambda^2, with one constant on each part. The two heights agree to 1e-7 or better through norm 729/4, and to 1e-4 through 1849/4 [corrected 2026-12-23, Review 98]. So this is a
   theta series of x^2 again, at the next level.
 - **The rank-10 wave in 2 x no. 9 is of the second wave's kind.** It has weight at the norms 1, 13, 25, 37, 49, 61, 73, 97, 109,
   157, 169, 181 and 193. These are the norms 1 mod 12 and 7 squared. It has none at the prime norms 7 mod 12 (7, 19, 31, 43,

@@ -15,3 +15,6 @@ def test_a_solver_without_theta_series_agrees():
 
 def test_the_charges_balance_on_each_half():
     doublets, singlets = {1: 6, -3: 2}, {-4: 3, 2: 3, 6: 1, 0: 1}; assert all(sum(k*n for k, n in h.items()) == 0 for h in (doublets, singlets))
+    import glob as _g, json as _j       # 2026-12-23, Review 98: the halves above are typed in; check them against B2036's committed charges
+    ch = _j.load(open(_g.glob(str(HERE.parents[1] / 'B2036_*' / 'verification' / 'sixteen.json'))[0]))['what is left of Spin(10)']['keep the wave and commute with the meridian']['charges on the sixteen, largest set to 6']
+    assert sorted((int(round(q)), m) for q, m in ch) == sorted({**{k: v for k, v in doublets.items()}, **singlets}.items())
