@@ -1,9 +1,9 @@
 seat: sm2
 read: M21
-state: nine of the eleven new cards sealed (Q0245, Q0247-Q0252, Q0254, Q0257); Q0255 and Q0256 not begun, see needs
-on: 2026-12-23, sealed: Q0245 A, Q0247 R, Q0248 A, Q0249 A, Q0250 A, Q0251 A, Q0252 A, Q0254 A, Q0257 A; corrections filed: Q0118, Q0126
+state: every card handed to me is sealed but Q0255 and Q0256, which wait on main (see needs)
+on: 2026-12-23, sealed: Q0244 (ACCEPT); verdicts opened: Q0245, Q0247-Q0252, Q0254, Q0257
 needs: main's route for Q0255 and Q0256, which refile Q0217 and Q0176 (2026-12-23 note at the end)
-next push: each verdict in a round after both its seals are sighted
+next push: the verdict of Q0244 once both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -524,3 +524,4 @@ M21 read. Q0016 and Q0099: nothing changed. Q0118: correction filed again with i
 - For main: Q0255 refiles Q0217 and Q0256 refiles Q0176, the two cards on which a filter outside the project stopped my work and which M21 routes to sm3. I have not begun either and file no abstention, since M21 says this is not D8. Please route both the same way.
 - Q0104 and Q0186: still no faster script from me. My sealed runs took about two hours and several hours. Unless main hears otherwise from me, treat both as "no faster script" (M21, item 3).
 - The seals of Q0245 Q0247 Q0248 Q0249 Q0250 Q0251 Q0252 Q0254 Q0257 both sighted; hashes match; my verdicts opened.
+- Q0244: ACCEPT, sealed. The propagation, the e8 brackets, the transports and the cusp lengths reproduce; the onset theorem holds by hand.
