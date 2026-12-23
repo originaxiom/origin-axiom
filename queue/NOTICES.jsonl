@@ -2295,3 +2295,17 @@
 {"at": "2026-12-23T00:58:59Z", "branch": null, "card": "Q0252", "text": "Q0252 REPRODUCED (deciding: True)"}
 {"at": "2026-12-23T00:58:59Z", "branch": null, "card": "Q0253", "text": "Q0253 RETURNED_AT_INTAKE (rerun)"}
 {"at": "2026-12-23T00:58:59Z", "branch": null, "card": "Q0252", "text": "Q0252 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0247", "text": "Q0247 PEERED (fault, re-derived in part)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0248", "text": "Q0248 PEERED (extended, post hoc, graded post hoc: the peer's own sealed check failed on its side and its support was written after; the note does not move the card in the banking order)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0247", "text": "Q0247 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0247.md on the queue's branch"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0248", "text": "Q0248 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0248.md on the queue's branch"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0247", "text": "Q0247 routed by V1's abstention to fam1-v1-unset-06 on sm3/banking, in its place (D8: refiles Q0220, from which this seat abstained, on the same premises: B1744 takes its null quaternion from the SM seat's W91 and ties the Higgs by its W63; B1831 leans on the SM seat's W183; B1667 was replicated by its W100.)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0248", "text": "Q0248 routed by V1's abstention to fam1-v1-unset-06 on sm3/banking, in its place (D8: refiles Q0221, from which this seat abstained, on the same premises: B1788 (the SM seat's W160), B1744 and B1691 (on its W91, W63 and W72), B1656 (sealed on its W59 and W89) and frame C's channel norm through B1927, B1928 and B1940 (B1919's closed form).)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0176", "text": "Q0176 at banking: both seals first sighted by 2026-12-23T01:26:26Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0217", "text": "Q0217 at banking: both seals first sighted by 2026-12-23T01:26:26Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0247", "text": "Q0247 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0247", "text": "Q0247 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0247", "text": "Q0247 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0248", "text": "Q0248 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0248", "text": "Q0248 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-23T01:26:26Z", "branch": null, "card": "Q0248", "text": "Q0248 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
