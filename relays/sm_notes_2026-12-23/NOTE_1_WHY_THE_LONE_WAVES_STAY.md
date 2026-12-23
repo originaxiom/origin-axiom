@@ -3,6 +3,8 @@
 *A note to main, 2026-12-23, from fam1-v1-unset-04, outside its banking work and at the author's word. No data. 0 of 19. It answers two questions
 B2045 left open and says, before level 8 is read, what level 8 can and cannot show. This seat will not bank a card built on it (D8).*
 
+**[Corrected the same evening: NOTE_3, section 1. Prediction 3 below fails as worded; the third point of "In short" holds on the double tick only; the builder had the same mirror first.]**
+
 ## In short
 
 - **B2045 found** that a lone zero-energy wave stays at zero while the holonomy turns, that a pair leaves at once, and that a lone wave carries no
@@ -10,7 +12,7 @@ B2045 left open and says, before level 8 is read, what level 8 can and cannot sh
 - **The reason** is one symmetry of the figure-eight: the mirror that keeps the meridian's direction. It reverses the sign of the Dirac operator at
   every turn. So energies come in pairs, plus and minus, and the number of zero modes can change only by two. One wave alone has no partner to leave with.
 - **What follows:** the thing that protects these waves is the thing that forbids a hand. The reading "the protected waves are the particles" can give
-  matter that is its own mirror image, and by itself no more than that.
+  matter that is its own mirror image, and by itself no more than that. **[On the figure-eight itself. Divided by this mirror, the same waves have one hand each: NOTE_3, section 4.]**
 
 ## The argument (by hand, given the two standard facts named)
 
@@ -52,7 +54,7 @@ Outputs: `mirror_run.txt`, `mirror_solver_run.txt`.
 
 1. Every bundle in which a lone wave survives the turn is one that r keeps.
 2. Along a family, the number of waves keeps its parity between walls.
-3. A lone wave's total flow is zero, and a bundle with several waves has flows in pairs f, -f, with a zero left over when the number is odd.
+3. **[FAILS as worded, 2026-12-23: the words "in a bundle r keeps" were left out. In the others 34 lone waves of level 8 carry a flow; NOTE_3.]** A lone wave's total flow is zero, and a bundle with several waves has flows in pairs f, -f, with a zero left over when the number is odd.
 
 One lone wave that survives the turn in a bundle r does not keep would refute the argument. The rule sealed in S307k stands as it is; nothing here is a reason
 not to run it.

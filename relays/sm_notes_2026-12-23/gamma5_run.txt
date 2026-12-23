@@ -1,0 +1,4 @@
+(gamma5 x sigma_n) D(p, k) = - D(p, k reflected in n) (gamma5 x sigma_n): worst entry over 200 random cases 2e-15
+the same without gamma5, with either sign: fails in every case: True
+the action is kept: True | a seven-dimensional mass term changes sign: True
+all as the note says: True

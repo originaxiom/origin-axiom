@@ -1,0 +1,22 @@
+main's census at level 8, the bundles the mirror keeps: (sum of signs, lines at a wall, waves): bundles
+   (0, 0, 0) : 118
+   (0, 0, 2) : 2
+   (0, 2, 0) : 8
+   (1, 1, 0) : 16
+   (2, 0, 1) : 24
+   the index theorem's two statements (at least half the sum, and the same parity) hold on all with no line at a wall: True
+   lone waves: 68 | in bundles the mirror keeps: 24
+level 8, built here: 144 new irreducibles, squares 20160 of 20160; new bundles the mirror keeps: 112; family, rank, sum and walls as in the census: True
+level 16: 876 new irreducibles, squares 1290240 of 1290240; new bundles the mirror keeps: 168
+   (sum of signs, a line at a wall): bundles {(0, False): 120, (0, True): 8, (1, True): 16, (2, False): 24}
+   new bundles with a nonzero sum and no line at a wall: 24; their nearest walls: [0.0833, 0.1667, 0.25]
+      family 1   rank 10, nearest wall at a turn of 0.2500 : 2
+      family 1'  rank 10, nearest wall at a turn of 0.0833 : 2
+      family 1'  rank 10, nearest wall at a turn of 0.1667 : 2
+      family 1'' rank 10, nearest wall at a turn of 0.0833 : 2
+      family 1'' rank 10, nearest wall at a turn of 0.1667 : 2
+      family 2   rank 40, nearest wall at a turn of 0.1667 : 4
+      family 2'  rank 40, nearest wall at a turn of 0.0833 : 4
+      family 2'' rank 40, nearest wall at a turn of 0.0833 : 4
+      family 3   rank 30, nearest wall at a turn of 0.0833 : 2
+all as the note says: True
