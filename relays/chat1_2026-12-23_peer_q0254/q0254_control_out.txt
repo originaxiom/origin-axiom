@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'gauss': True, 'charge': True, 'tensor': True}
