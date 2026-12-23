@@ -1,0 +1,35 @@
+{
+ "id": "Q0258",
+ "seat_code": "fam1-v1-unset-03",
+ "branch": "chat1/web-seat",
+ "commit": "5a3af2b3d514774c84cdaafc2ad5afc9cabd7ca9",
+ "card_path": "relays/claims/CLAIM_2026-12-23_p589c_every_line_own_code.md",
+ "title": "P-589 (c): the exact horoball norms change none of four rows of the law map. Row 324 (B1729's coarser line) stays negative, read on every line: with 3 | N the ratio R2 is not concentrated at 3; its median is 1.14, and its distribution is cl",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0118"
+ ],
+ "history": [
+  {
+   "at": "2026-12-23T13:30:15Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0118"
+  },
+  {
+   "at": "2026-12-23T13:30:15Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 14 decisive lines, hash c4dc8c0a7f67bdfe; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]"
+  },
+  {
+   "at": "2026-12-23T13:30:15Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "0fab29976d57674a010495f9a39a77b669ff9582059e5ee836a13d1bf3d0ce38"
+}
