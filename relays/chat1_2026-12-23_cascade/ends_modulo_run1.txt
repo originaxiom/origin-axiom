@@ -1,0 +1,1 @@
+run 1 stopped at rule A modulo 2: H is zero there, so there is no next value (max of an empty list).
