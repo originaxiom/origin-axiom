@@ -152,3 +152,12 @@ Data-free. 0 of 19.
 `<name>_run.txt` (main's run from this folder). The lock is `tests/test_b1961_six_debts.py`.
 
 0 of 19.
+
+## Dated note — 2026-12-23 (S307h, main's M136)
+
+`verification/w28_run.txt` reads `False` on the line "spin 3/2 char test on spectrum: 6x6 eigenvalues multiset
+{l,l*,l,l*,l^3,l*^3} for all:". That is a rounding artefact, not a finding. The line sorts rounded angles, and an eigenvalue
+−1 has the angle π or −π by the sign of its rounding error; on some machines the same script prints `True`. Paired by
+distance, the eigenvalues of all 48 matrices are that multiset, to 7 × 10⁻¹⁵. W28's entry above stands: it rests on the
+characters. The run file is kept as it was printed. The lock now compares the printed numbers to 10⁻⁹, each lift up to its
+sign, and pairs these eigenvalues by distance.

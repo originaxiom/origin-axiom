@@ -1,5 +1,15 @@
 # Changelog
 
+## S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)
+
+- **`tests/test_b1961_six_debts.py`:** the five fast scripts' output is compared with their run files as words, exactly, and
+  numbers, to 1e-9, each of w28's four lifts up to one sign. It compared characters, and the scripts print what the
+  processor's linear algebra gives: under six of OpenBLAS's kernels none reproduced the record's w28, and w30 and w47,
+  which the test never reached, differed in last digits. Each script is now a test of its own.
+- **w28's line on the spin 3/2 spectrum** reads `False` in the record and `True` on some machines: it sorts rounded angles,
+  and an eigenvalue −1 has the angle π or −π by its rounding error. The lock pairs the eigenvalues by distance instead; the
+  48 matrices hold. A dated note on B1961's FINDINGS says so. The run files are unchanged.
+
 ## S307i THE BUILDER'S ANSWER ON B1961'S FLOATS; ITS MEND APPROVED (P-885) (2026-12-23)
 
 - **docs/seats/cld-advisor.md (M138):** the test of B1961's six debts to compare to a tolerance, lifts up to sign and eigenvalues by distance; a dated note on a recorded `False` that is no finding. Harvest row 2112.

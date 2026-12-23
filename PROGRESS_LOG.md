@@ -22231,3 +22231,12 @@ now says it cannot look, as the other checks of that kind do.
 **What happened.** One old check compared printed numbers character for character, and different computers print the last digit and the sign of a zero differently. The builder is asked to compare them to a tolerance instead. One recorded "false" turns out to be such a rounding, not a finding, and will be marked so.
 
 0 of 19.
+
+## 2026-12-23 — A check that compares numbers as numbers (S307j, the builder's M136)
+
+**What happened.** One test compared a script's printed numbers with an old printout letter by letter, so it failed on
+machines whose processors round the last digit another way. It now compares the numbers themselves. On the way, one line of
+the old printout that said "False" was found to be a rounding accident; checked properly, the statement is true. No result
+changes.
+
+0 of 19.
