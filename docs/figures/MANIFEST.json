@@ -338,6 +338,23 @@
    "title": "The protected waves by level: one, six, twenty-four"
   },
   {
+   "data": "frontier/B2048_at_level_sixteen_the_protected_waves_grow_again_to_forty_eight_so_by_the_rule_sealed_first_the_waves_as_all_the_objects_particles_fall/figures/protected-waves-by-level-to-sixteen.data.json",
+   "heard": [],
+   "line": "the waves",
+   "owner": "B2048",
+   "plate": "protected-waves-by-level-to-sixteen",
+   "sources": {
+    "counts": {
+     "commit": "d0b57f11933a9deaa4c17e92a73bb6ec4053d55c",
+     "file": "frontier/B2048_at_level_sixteen_the_protected_waves_grow_again_to_forty_eight_so_by_the_rule_sealed_first_the_waves_as_all_the_objects_particles_fall/verification/counts16.json",
+     "sha256": "46e713e5262d80d22b4973ed4a48c99ebcdff933b2c7b700a25fe138b266e04e"
+    }
+   },
+   "spec": "frontier/B2048_at_level_sixteen_the_protected_waves_grow_again_to_forty_eight_so_by_the_rule_sealed_first_the_waves_as_all_the_objects_particles_fall/verification/protected-waves-by-level-to-sixteen.plate.json",
+   "svg": "frontier/B2048_at_level_sixteen_the_protected_waves_grow_again_to_forty_eight_so_by_the_rule_sealed_first_the_waves_as_all_the_objects_particles_fall/figures/protected-waves-by-level-to-sixteen.svg",
+   "title": "The protected waves by level: one, six, twenty-four, forty-eight"
+  },
+  {
    "data": "docs/figures/weave-frontier-gap.data.json",
    "heard": [
     "H36"

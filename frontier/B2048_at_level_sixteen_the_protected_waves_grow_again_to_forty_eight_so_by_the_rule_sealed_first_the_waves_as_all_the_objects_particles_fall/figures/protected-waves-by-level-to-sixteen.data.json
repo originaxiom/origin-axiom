@@ -1,0 +1,72 @@
+{
+ "caption": "The number of Dirac zero modes that stay at eigenvalue 0 under every small turn of the meridian's holonomy, over the irreducible flat bundles through each level of the prime 2 crossed with 2T: by B2045 at levels two and four, at levels eight and sixteen by the builder's census and by main's own recomputation of the bundles it rests on. By the rule sealed before the first turn, a count that keeps growing makes the reading of these waves as the object's particles fall.",
+ "categories": [
+  "level 2",
+  "level 4",
+  "level 8",
+  "level 16"
+ ],
+ "kind": "categories",
+ "owner": "B2048",
+ "plate": "protected-waves-by-level-to-sixteen",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "by B2045 and the census",
+   "points": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     6.0
+    ],
+    [
+     2.0,
+     24.0
+    ],
+    [
+     3.0,
+     48.0
+    ]
+   ]
+  },
+  {
+   "name": "by main's own solver",
+   "points": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     6.0
+    ],
+    [
+     2.0,
+     23.0
+    ],
+    [
+     3.0,
+     33.0
+    ]
+   ]
+  }
+ ],
+ "sources": {
+  "counts": {
+   "commit": "d0b57f11933a9deaa4c17e92a73bb6ec4053d55c",
+   "file": "frontier/B2048_at_level_sixteen_the_protected_waves_grow_again_to_forty_eight_so_by_the_rule_sealed_first_the_waves_as_all_the_objects_particles_fall/verification/counts16.json",
+   "sha256": "46e713e5262d80d22b4973ed4a48c99ebcdff933b2c7b700a25fe138b266e04e"
+  }
+ },
+ "title": "The protected waves by level: one, six, twenty-four, forty-eight",
+ "x": {
+  "label": "level of the prime 2"
+ },
+ "y": {
+  "label": "protected waves",
+  "scale": "linear"
+ }
+}
