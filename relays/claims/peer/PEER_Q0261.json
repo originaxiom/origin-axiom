@@ -1,0 +1,22 @@
+{
+ "card": "Q0261",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "fault",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0261/q0261_check.py",
+  "sha256": "341b7dd89fb05dc3",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0261/q0261_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0261/q0261_check.py --control"
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "d07f13fa890db5db"
+ },
+ "note": "Fault, narrow: two printed numbers are wrong in their last digit; no result depends on them. Both were listed in this seat's note on Q0247 and are printed again. (1) c_star, twice: printed 0.690675117568020738..., it is 0.690675117568020739422615 (40 digits carried; the metric form is invariant to 1e-27). (2) B(+1), in the effect line: printed 0.000203839384..., it is 0.0002038393832 (three quadratures within 6e-14; a referee's own method gives the same), and neither cutting nor rounding gives ...384. The card's own integer roundings of both are right. WHAT WOULD MAKE IT HOLD: ...739 and ...383; nothing else. No line of the card's fail clause is touched. What the refile corrected is right, in own code and method (nothing of the producer's read or run). D8: the largest componentwise relative shift from the flat baseline is 0.4292439, over the curved value 0.3003294, and it sits on s_3/s_1(W_2), as printed now. D9: with -c/4 in y_1 and +c/4 in y_2 the two series solve the card's equation, residuals 1.5e-12 and 2e-11 at z = 1e-6; the old coefficients fail. RUN AGAIN from Q0247, all holding: the root, the area 2 pi, L_2, K_L real and symmetric with its condition number, B(0), B_even and B(+1) + B(-1) zero, the commutator identity, the ratios and their gap, 72 frames below 1e-12, the four toggles R1 to R4 active. Two remarks stand: a second root near -0.44 also has real holonomy, so the interval and not the trace condition singles out c_star; and 'det(i[H_1, H_2]) below 1e-12' needs a scale in double precision. D10, the digits, was expected to fail and is the only line that does. Not checked: the bounds at 52 digits; the register rows; the producer's code, control, referee and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

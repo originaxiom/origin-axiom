@@ -1,0 +1,4 @@
+m = 4: h in K_3, moving (3, 3, 3) by [1, 1, 1] there; c in K_4, moving it by [2, 0, 1]; [C, h^3] = c^3 modulo K_6: True (they first differ at level 7)
+m = 5: h in K_4, moving (3, 3, 3) by [1, 1, 1] there; c in K_5, moving it by [2, 0, 1]; [C, h^3] = c^3 modulo K_7: True (they first differ at level 9)
+m = 6: h in K_5, moving (3, 3, 3) by [1, 1, 1] there; c in K_6, moving it by [2, 0, 1]; [C, h^3] = c^3 modulo K_8: True (they first differ at level above 9)
+m = 7: h in K_6, moving (3, 3, 3) by [1, 1, 1] there; c in K_7, moving it by [2, 0, 1]; [C, h^3] = c^3 modulo K_9: True (they first differ at level above 9)

@@ -1,0 +1,21 @@
+{
+ "card": "Q0259",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-23_peer_q0259/q0259_check.py",
+  "sha256": "37eaae32b419727c",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-23_peer_q0259/q0259_check.py",
+  "control": "python3 relays/chat1_2026-12-23_peer_q0259/q0259_check.py --control"
+ },
+ "decisive": {
+  "lines": 13,
+  "sha256": "c7bef412947fe024"
+ },
+ "note": "Extended: the card holds where checked, in own code; nothing of the producer's read or run. The false step of Q0255 is mended: the labelling proves the halving for every m >= 5. One printed reason is still short, its conclusion true: the cube step carries one digit, and [C, y^(3^(m-4))] needs the second, since h = y^(3^(m-4)) moves (3, 3, 3) by (1, 1, 1) first and C cancels that. What closes it: [C, h^3] = [C, h]^3 modulo K_(m+2) for m >= 5 (by hand; tested to m = 7, q0259_posthoc.py). Nothing else rests on it. NEW LINES. F9: for every kept element of K_4 to K_8 the cube carries the same displacement one level up. F10: the 5184 pairs (point modulo 9, character of order 9) form 24 orbits, C fixes none, and a labelling d with d(C p) = d(p) + 1, d(S p) = d(p) exists; every edge checked. By hand, from there to all m >= 5: since 2(m - 3) >= m - 1, C and S act affinely on the fibres over y modulo 3^(m-3), so monomially on the Fourier basis; W_6 is 6 Q_0 S Q_0 on C = 1 and -3 Q_1 S Q_1 on C = omega. F11: directly at m = 4 and 5, C's eigenvalues are equally many (192, 1728), and W_6 on C = omega has -1/2 times its spectrum on C = 1, symmetric under sign. F12: of the 8 characters of L_m / H_m C moves 6 and fixes 2, and none is 1 on both commutators (m = 4 to 9). A REMARK. The sentence on C's eigenvalues treats only those 8, seen from (3, 3, 3); from other base points come more (22 at m = 5, 144 at 9). None that C fixes is 1 on both commutators, to m = 9. For every m the equal split follows at once from the card's |Fix(C)| = 3: the trace of C on the new functions is 3 - 3 = 0. F1 to F8 (ranks, jets, K_6 on O_729, S_3 x Z_3, commutators to m = 12, J_k) as in this seat's Q0255 note, run again. One control plant was not caught in the first run and was replaced. Not checked: ranks beyond k = 9; the producer's code, control, referee and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}
