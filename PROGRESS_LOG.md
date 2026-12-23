@@ -22181,3 +22181,12 @@ No size is fixed. 0 of 19.
 The readers caught all nine planted faults. They also found twenty real ones, mostly in main's own work of the last two days: numbers stated more strongly than the runs show, two claims about the new waves that went beyond what was checked, notes and verdicts left behind by later corrections, and one test that main's own mend had quietly stopped. All are corrected and dated.
 
 0 of 19.
+
+## 2026-12-23 — A stand-in is not named too late (S307f, the builder's M133)
+
+**What happened.** Two checkers work on each result without seeing each other's answer. On 1 December main named a
+stand-in for one of them on two results after the other's answer was already open, so the two results could never be
+finished. The queue now refuses a stand-in named that late, and says why. One named in time stands as before. Nothing
+already named changes.
+
+0 of 19.

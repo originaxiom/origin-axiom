@@ -948,7 +948,12 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
                 cid, v, " ".join(d["why"].split())))
             continue
         route = {"card": cid, "replaces": v, "code": sub["code"], "branch": sub["branch"], "why": d["why"]}
-        why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
+        # ADDED 2026-12-23 (main's M133): the other seat's files are sighted before the route is read, so a verdict open by
+        # this round is seen to be open
+        for e in BK.sightings(root, entries, cid, {o: s for o, s in all_seats.items() if o != v}, at):
+            new_lines.append(e)
+            entries = entries + [e]
+        why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats, entries)
         if why:
             report.append("%s: %s abstains (%s), and its route to %s on %s is refused: %s: for main" % (
                 cid, v, " ".join(d["why"].split()), sub["code"], sub["branch"], "; ".join(why)))
@@ -968,10 +973,17 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
         the_seats = all_seats
         route = routes.get(cid)
         if route:
-            why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats)
+            # ADDED 2026-12-23 (main's M133): as above, the other seat's files are sighted before the route is read
+            for e in BK.sightings(root, entries, cid, {o: s for o, s in all_seats.items() if o != route["replaces"]}, at):
+                new_lines.append(e)
+                entries = entries + [e]
+            why = BK.route_problems(rec, route, _card_text(root, rec) or "", cards, all_seats, entries)
             if why:
                 report.append("%s: its route in %s is refused: %s" % (cid, BK.ROUTES_REL, "; ".join(why)))
             else:
+                # ADDED 2026-12-23 (main's M133): the round keeps when it first read a route of main's that stands
+                if BK.route_read_at(rec, route, entries) is None:
+                    _move(rec, "AT_BANKING", BK.main_routed_note(route, all_seats), at)
                 the_seats = BK.seats_for(all_seats, route)
                 report.append("%s at banking: %s is %s on %s in place of the seat of queue/BANKING_SEATS.json (%s)"
                               % (cid, route["replaces"], route["code"], route["branch"], BK.ROUTES_REL))
@@ -1046,7 +1058,7 @@ def round_(qdir, root=ROOT, record_root=ROOT, refs=None, at=None, limit=RR.TIME_
             if _hours(since, at) >= SPLIT_HOURS:
                 route = routes.get(cid)
                 seats = BK.seats_for(all_seats, route) if route and all_seats and not BK.route_problems(
-                    rec, route, _card_text(root, rec) or "", cards, all_seats) else all_seats
+                    rec, route, _card_text(root, rec) or "", cards, all_seats, entries) else all_seats
                 got = returning_reason(root, cid, seats or {})
                 quoted = ("%s's %s: %s" % got) if got else "the returning verdict could not be read on its branch"
                 _move(rec, "RETURNED", ("%s: %d hours after the split of %s, %s names no settlement; %s" % (

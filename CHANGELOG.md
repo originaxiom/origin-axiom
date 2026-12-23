@@ -1,5 +1,20 @@
 # Changelog
 
+## S307f M133 LANDED: A ROUTE MADE AFTER THE OTHER VERDICT IS OPEN DOES NOT STAND (P-885; the builder's M133) (2026-12-23)
+
+- **`scripts/queue/banking.py`:** `route_problems` takes the sighting log and refuses a route, main's or an abstention's,
+  when the verdict of the seat it does not replace was sighted before the round first read the route: "the other seat's
+  verdict is open; a substitute's seal now would make it fail K1", with both times. A route read before that sighting
+  stands. The round, the landing tool (`scripts/queue/land.py`) and the listener (`scripts/seats/listen.py`) all read it.
+- **When a route was first read:** `scripts/queue/intake.py` writes it in the card's history the first time it reads a
+  route of main's that stands ("routed by queue/ROUTES.json: ..."), as it has done for an abstention's since M114. A route
+  read before this patch is dated by the first file of the substitute's the round sighted on the card. The round sights
+  the other seat's files before it reads a route, so a verdict that arrives in the same round counts as open.
+- **`queue/ROUTES.json` is unchanged,** and so is how each of the 80 live routes reads. The routes of Q0016 and Q0099 are
+  the only two the check would refuse; they are kept as they were, each by the blob of the verdict it came after.
+- **Tests:** `tests/test_queue_late_route_m133.py`, nine. All fail on main's head. Each of 17 changes to the new code fails a
+  test. `queue/README.md` states the rule.
+
 ## S307e REVIEW 98 OPENED AND ENTERED (B2043; P-885) (2026-12-23)
 
 - **B2043 (PROVED):** Review 98 entered: nine of nine plants caught; twenty faults in main's own record found by the readers and corrected, dated (B2031 to B2033, B2037, B2039, B2041, B2042, the path page, the heard ledger, two seat pages, one lock); three items to the builder (M134).

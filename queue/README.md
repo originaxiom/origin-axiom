@@ -165,7 +165,14 @@ K3 hold for it as for any banking seat. A route is refused, said in the round's 
 - produced the card;
 - peered it (the card's PEERED entry names its branch);
 - is named by the card as built on (its `premises on main` name the seat, or a card of the seat's);
-- is the other banking seat.
+- is the other banking seat;
+- **[ADDED 2026-12-23 (main's M133):]** comes after the other seat's verdict is open: "the other seat's verdict is open; a
+  substitute's seal now would make it fail K1". The verdict of the seat the route does not replace was sighted before the
+  round first read the route, or in that round. A route read before that sighting stands. When the round first reads a
+  route of main's that stands, it writes so in the card's history ("routed by queue/ROUTES.json: V1 is <code> on <branch>
+  in place of <code>"), and that entry's time is the route's. For a route read before M133, its time is the first
+  sighting of a file of the substitute's on the card. The routes of Q0016 and Q0099, which gave the rule, are read as
+  they were.
 
 A card routed twice is routed by neither. The landing tool derives a routed card with its substitute, and refuses a
 route the round would refuse. The listener asks the substitute, and not the seat it replaces. [2026-12-01, Review 92;
@@ -189,7 +196,7 @@ Each round reads it, for a card at banking, on V1's and V2's branches, and logs 
     winning, so the substitute's listener asks it.
 - **Else the report lists the abstention for main**, with the problem:
   - no substitute is named;
-  - the route is refused, for any of the four reasons above;
+  - the route is refused, for any of the five reasons above;
   - the file's form is wrong (not JSON, another card, another seat, no reason);
   - V1 and V2 both abstain, so neither seat banks the card;
   - the other seat abstains after a route was made.**]**

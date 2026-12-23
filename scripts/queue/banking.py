@@ -348,9 +348,56 @@ def read_routes(path=ROUTES_FILE, text=None):
     return out, bad
 
 
-def route_problems(rec, route, card_text, cards, the_seats):
+# ADDED 2026-12-23 (main's M133): a route made after the other seat's verdict is open does not stand. On 2026-12-01 main
+# routed V1's place on Q0016 and Q0099 to sm3 after V2's verdicts on both were sighted; sm3 then sealed while V2's verdict
+# could be read, and K1 refuses V2's verdict for ever. The time a route was first read is the round's own: the entry the
+# round writes in the card's history when it first reads the route and it stands (an abstention's route has had one since
+# M114), or, for a route read before M133, the first file of the substitute's the round sighted on the card, since it
+# looks at a substitute's branch only under a route.
+LATE = "the other seat's verdict is open; a substitute's seal now would make it fail K1"
+MAIN_ROUTED = re.compile(r"routed by queue/ROUTES\.json: (V1|V2) is (\S+) on (\S+) in place of (\S+)")
+# The two routes of 2026-12-01, by the blob of the verdict they came after: they are read as they were (main's M133).
+READ_BEFORE_M133 = {"Q0016": "2fb3e0c83883fce87dd2beb8c23c4a09307b8c83",
+                    "Q0099": "6a503b65c4d62ec60448922b7e225a3586e5d68a"}
+
+
+def main_routed_note(route, the_seats):
+    """the history's note of a route of main's the round reads for the first time, and that stands"""
+    return "routed by %s: %s is %s on %s in place of %s" % (
+        ROUTES_REL, route["replaces"], route["code"], route["branch"], the_seats[route["replaces"]]["code"])
+
+
+def route_read_at(rec, route, entries):
+    """when the round first read this route (the same place, code and branch), or None when it has not"""
+    at = [e["at"] for e in rec.get("history") or [] if e.get("status") == "AT_BANKING" and e.get("by") == "runner"
+          for m in [MAIN_ROUTED.match(str(e.get("note") or "")) or ABSTAINED.match(str(e.get("note") or ""))]
+          if m and m.group(1, 2, 3) == (route["replaces"], route["code"], route["branch"])]
+    files = set(paths(route["card"]).values())
+    at += [e["at"] for e in entries if e.get("branch") == route["branch"] and e.get("path") in files]
+    return min(at) if at else None
+
+
+def late_problems(rec, route, entries, the_seats):
+    """[the reason] when the verdict of the seat the route does not replace was first sighted before the route was first
+    read, else []. A route not read yet is late as soon as that verdict is sighted"""
+    v = "V2" if route["replaces"] == "V1" else "V1"
+    cid, branch = route["card"], (the_seats.get(v) or {}).get("branch")
+    opened = [e for e in entries if e.get("branch") == branch and e.get("path") == paths(cid)["verdict"]]
+    if not opened or READ_BEFORE_M133.get(cid) == opened[0].get("blob"):
+        return []
+    read = route_read_at(rec, route, entries)
+    if read is not None and read <= opened[0]["at"]:
+        return []
+    return ["%s (%s's verdict was first sighted at %s, and the route %s)" % (
+        LATE, v, opened[0]["at"], "was first read at %s" % read if read else "had not been read")]
+
+
+# CHANGED 2026-12-23 (main's M133): `entries`, the sighting log, for the late route. It read:
+# def route_problems(rec, route, card_text, cards, the_seats):
+def route_problems(rec, route, card_text, cards, the_seats, entries=None):
     """why a route cannot stand for this card: its substitute produced the card, peered it, or is named by the card as
-    built on (its premises on main name the seat, or a card of the seat's), or is the other banking seat"""
+    built on (its premises on main name the seat, or a card of the seat's), or is the other banking seat; or, read against
+    the sighting log `entries`, the other seat's verdict was open before the route was first read (late_problems)"""
     bad = []
     code, branch = route["code"], route["branch"]
     if code == rec["seat_code"]:
@@ -367,7 +414,7 @@ def route_problems(rec, route, card_text, cards, the_seats):
     other = the_seats.get("V2" if route["replaces"] == "V1" else "V1") or {}
     if code == other.get("code") or branch == other.get("branch"):
         bad.append("its substitute is the other banking seat")
-    return bad
+    return bad + (late_problems(rec, route, entries, the_seats) if entries is not None else [])
 
 
 # ADDED 2026-12-02 (main's M114): a banking seat that abstains under D8 says so in a file of its own, on its banking

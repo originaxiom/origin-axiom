@@ -325,7 +325,9 @@ def _banking():
     return m
 
 
-def round_banking(seats_text, routes_text, cards, card_text):
+# CHANGED 2026-12-23 (main's M133): `entries`, the queue's sighting log, so that a route made after the other seat's
+# verdict is open asks no one, as the round refuses it. It read: def round_banking(seats_text, routes_text, cards, card_text):
+def round_banking(seats_text, routes_text, cards, card_text, entries=None):
     """(main's M104 point 1) (banking seats, routes) as the round reads them: the seats by banking.seats, the routes by
     banking.read_routes (a card routed twice is routed by neither), each route kept only where banking.route_problems
     finds nothing, as the round keeps it; no route holds while the seats are not both named. `card_text(cid)` gives the
@@ -339,7 +341,8 @@ def round_banking(seats_text, routes_text, cards, card_text):
     held = {}
     for cid, route in sorted(routes.items()):
         rec = cards.get(cid)
-        if the_seats and isinstance(rec, dict) and not BK.route_problems(rec, route, card_text(cid) or "", cards, the_seats):
+        if the_seats and isinstance(rec, dict) and not BK.route_problems(rec, route, card_text(cid) or "", cards, the_seats,
+                                                                         entries):
             held[cid] = route
     return the_seats, held
 
@@ -437,7 +440,7 @@ def look_queue(seat, cwd, remote, peek):
     def claim(cid):
         rc3, text, _ = git("show", "%s:queue/claims/%s.md" % (ref, cid), cwd=cwd)
         return text if rc3 == 0 else ""
-    banking, routes = round_banking(bk if rc == 0 else None, rt if rc2 == 0 else None, cards, claim)
+    banking, routes = round_banking(bk if rc == 0 else None, rt if rc2 == 0 else None, cards, claim, entries)
     asks = queue_asks(cards, entries, code, banking, routes)
     # main's M87 D: the round's notices that concern the seat
     rc, nt, _ = git("show", "%s:queue/NOTICES.jsonl" % ref, cwd=cwd)

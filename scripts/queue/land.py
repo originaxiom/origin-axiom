@@ -304,12 +304,8 @@ def derive(clone, rec, cid, queue_dir=None):
     all_cards = _queue_cards(clone, queue_dir)
     route = BK.card_routes(BK.read_routes(pathlib.Path(clone, BK.ROUTES_REL))[0], {cid: rec},
                            BK.named_in_routes(pathlib.Path(clone, BK.ROUTES_REL))).get(cid)
-    if route:
-        text0 = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"])) or ""
-        why = BK.route_problems(rec, route, text0, all_cards, seats)
-        if why:
-            return ["its route in %s does not stand: %s" % (BK.ROUTES_REL, "; ".join(why))], None
-        seats = BK.seats_for(seats, route)
+    # CHANGED 2026-12-23 (main's M133): the sighting log is read before the route, which is read against it; the route's
+    # check stood here
     if queue_dir:
         f = pathlib.Path(queue_dir, "SIGHTINGS.jsonl")
         log = f.read_text(encoding="utf-8") if f.is_file() else None
@@ -323,6 +319,12 @@ def derive(clone, rec, cid, queue_dir=None):
     entries, bad = BK.CU.read_log(log)
     if bad:
         return ["the queue's sighting log does not hold its form"], None
+    if route:
+        text0 = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"])) or ""
+        why = BK.route_problems(rec, route, text0, all_cards, seats, entries)
+        if why:
+            return ["its route in %s does not stand: %s" % (BK.ROUTES_REL, "; ".join(why))], None
+        seats = BK.seats_for(seats, route)
     text = _show(clone, "%s:%s" % (rec["commit"], rec["card_path"]))
     if text is None:
         return ["the card cannot be read at its commit on the clone"], None
