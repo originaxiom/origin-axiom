@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1743** |
-| words of findings prose | **1,610,294** |
+| research arcs with findings | **1744** |
+| words of findings prose | **1,611,489** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1743** (100.0 %) |
+| arcs carrying an authored verdict | **1744** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1236 |
+| PROVED | 1237 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2046`** (1460 words, 0 locks)  
-“AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the count is at least 23 (24 by the builder's census, in 8 families); by the rule sealed first, the reading of the waves as particles now stands only if level 16 adds none”  
-`B2046_at_level_eight_the_protected_waves_grow_from_six_to_twenty_four_in_new_families_so_by_the_rule_fixed_first_the_waves_as_particles_now_stand_or_fall_at_level_sixteen/FINDINGS.md`
+**PROVED — `B2047`** (1195 words, 0 locks)  
+“THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime tested and Waldspurger's identity with 24a's central L-values (L(E/K, 1) = 0.5247171448501, a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's pair of its twists by sqrt-3; main's answer sealed before agy-002's blind card, which found the same”  
+`B2047_the_four_bounded_waves_of_level_four_are_half_integral_weight_lifts_of_the_elliptic_curve_24a_over_q_sqrt_3_found_by_main_sealed_and_found_again_blind/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

@@ -1,0 +1,24 @@
+2'' x 15: 25 squarefree frequencies (N <= 100) | best alpha 1     zero mismatches 0, ratio spread 9.2e-07 over 25 nonzero | next 2 (12 mismatches, 6.0e-01)
+2' x 18: 25 squarefree frequencies (N <= 100) | best alpha -1    zero mismatches 0, ratio spread 9.2e-07 over 25 nonzero | next -2 (12 mismatches, 6.0e-01)
+3 x 13 wave 0: 37 squarefree frequencies (N <= 100) | best alpha -s3   zero mismatches 0, ratio spread 1.0e+00 over 37 nonzero | next s3 (18 mismatches, 3.1e-01)
+3 x 13 wave 1: 37 squarefree frequencies (N <= 100) | best alpha s3    zero mismatches 0, ratio spread 1.0e+00 over 37 nonzero | next -s3 (18 mismatches, 3.1e-01)
+triplet wave 0, alpha -s3: ratio / smallest, by (m mod 4O, m mod sqrt-3):
+    ((1, 0), 0) 1.0000 1.0000 1.0000 1.0000 1.0000
+    ((1, 0), 1) 1.0000 1.0000 1.0000 1.0000 2.6667 2.6667 2.6667
+    ((1, 0), 2) 1.0000 1.0000
+    ((3, 0), 0) 1.0000 1.0000 1.0000
+    ((3, 0), 1) 1.0000 1.0000 1.0000 1.0000 2.6667 2.6667 2.6667
+    ((3, 0), 2) 1.0000 1.0000 1.0000 1.0000
+    ((3, 2), 0) 1.0000 1.0000
+    ((3, 2), 1) 1.0000 1.0000 2.6667
+    ((3, 2), 2) 1.0000 1.0000 1.0000 1.0000
+triplet wave 1, alpha s3: ratio / smallest, by (m mod 4O, m mod sqrt-3):
+    ((1, 0), 0) 1.0000 1.0000 1.0000
+    ((1, 0), 1) 1.0000 1.0000 1.0000 1.0000
+    ((1, 0), 2) 1.0000 1.0000 1.0000 1.0000 2.6667 2.6667 2.6667
+    ((1, 2), 0) 1.0000 1.0000
+    ((1, 2), 1) 1.0000 1.0000 1.0000 1.0000
+    ((1, 2), 2) 1.0000 1.0000 2.6667
+    ((3, 0), 0) 1.0000 1.0000 1.0000 1.0000 1.0000
+    ((3, 0), 1) 1.0000 1.0000
+    ((3, 0), 2) 1.0000 1.0000 1.0000 1.0000 2.6667 2.6667 2.6667

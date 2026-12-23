@@ -20,7 +20,8 @@
    With the meridian's own phases it is not in Spin(10) under that reading, so the step costs one more choice (B2044); in fact no matching puts the knot's true action there, and the true meridian has five different eigenvalues on the five, so only a torus commutes with it (A139, verified). The other reading, that the protected waves are the particles, stood at level four by a rule fixed first (B2045: six protected waves, two families of three); at level eight the count grows to twenty-four, in eight families (B2046), so by the same rule it now stands only if level sixteen adds none; only with it could it stand in place of the level's postulate and most of the four bits. The independent, blind computation is made and agrees, the flow's size included (its first value carried a sign slip of its own); the hostile reading is made (above). Next: level sixteen, read as fixed before it is computed. A second wave, in the family doublet, is known in closed form too
    (B2040); three kinds beside the neutral one are possible, and all three exist (B2042). At the next level eight of 140 bundles carry waves, ten in all,
    six of them of the two known kinds. The waves of sqrt2 and sqrt6 exist too, at deeper levels, and four of the level-4 waves, the
-   family triplet's two among them, come from no Hecke character of any extension a level of 2 and 3 allows (B2041, B2042). Then the couplings between the waves on the figure-eight itself, where no modulus enters.
+   family triplet's two among them, come from no Hecke character of any extension a level of 2 and 3 allows (B2041, B2042): they are half-integral-weight
+   lifts of the elliptic curve 24a over Q(sqrt-3), whose central L-values sit in their coefficients (B2047, found blind too). Then the couplings between the waves on the figure-eight itself, where no modulus enters.
 3. **The action** (roadmap step 3). In the one case solved exactly, the wave's, one charge cannot rest on a flat background and a balanced set, such as a full generation, can (B2037). Next: the magnetic
    equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
 4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
@@ -32,8 +33,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1743 |
-| … PROVED | 1236 |
+| arcs with a verdict file | 1744 |
+| … PROVED | 1237 |
 | … NEGATIVE | 388 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -43,13 +44,14 @@
 | … “OWNER” | 0 |
 | … “DONE” | 558 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2123 |
+| harvest rows (the last number) | 2129 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2047 | PROVED | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime…” |
 | B2046 | PROVED | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the…” |
 | B2045 | PROVED | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two r…” |
 | B2044 | PROVED | “THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase…” |
@@ -61,7 +63,6 @@
 | B2038 | PROVED | “OVER THE FIGURE-EIGHT'S TWENTY-EIGHT SMALL BUNDLES, ZERO-ENERGY WAVES SIT IN TWO (PROVED for its checks, numerical; data-free; listening, the list fixed in advance): of the irreducible flat bundles through D_5 x 2T, the…” |
 | B2037 | PROVED | “THE WAVE CARRIES A FLOW ROUND THE KNOT (PROVED for its checks; data-free; nothing free in it): the current of the figure-eight's zero mode has, through the fibre surface and per unit norm, the flux 3 Gamma(1/3)^6/(8 2^(…” |
 | B2036 | PROVED | “SEEN FROM THE WAVE, THE SIXTEEN SPLIT 1 + 5 + 10 (PROVED for its checks; data-free; one reading stated and not derived): the figure-eight's group keeps the wave, moves the other five odd theta characteristics as D_5, an…” |
-| B2035 | PROVED | “THE FIGURE-EIGHT IS THE EXACT SYMMETRY GROUP OF ONE WAVE (PROVED for its checks; data-free; the wave's formula is the agy lane's): over the Eisenstein integers the odd theta spinor of the form x^2 with characteristic at…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -112,6 +113,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
 - “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
 - “S307n THE TRIAL'S ROUND 1 OPENED: EACH BANK CAUGHT 2 OF 3, AND BOTH PASSED THE PLANT P3 (Q0010); Q0255 AND Q0256 ROUTED TO SM3 (P-885) (2026-12-23)”
 - “S307m THE WEB SEAT'S A140 AND THE AGY LANE'S AGY-L4 READ; AGY-L4 VERIFIED; TWO MORE CARDS (P-888, P-889, P-891) (2026-12-23)”
@@ -119,11 +121,10 @@
 - “S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)”
 - “S307k SEAL: WHICH WAVES COUNT AS THE OBJECT'S PARTICLES, FIXED BEFORE THE TEST THAT DECIDES IT (2026-12-23)”
 - “S307j THE SEATS' THREE RESULTS READ; A139 VERIFIED; B2042 UNDER CAUTION; THE NEXT CARDS (P-885, P-888, P-889) (2026-12-23)”
-- “S307j M136 LANDED: B1961'S LOCK COMPARES NUMBERS, NOT CHARACTERS (P-885; main's M136) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307o: B2046 (PROVED for its checks; data-free)).** At level eight the protected waves grow from six to twenty-four, in new families: main's recomputation by the record's solver gives 17 of the 18 new ones, so the count is at least 23. By the rule sealed in S307k the reading of the waves as particles now stands only if level sixteen adds none; how level sixteen is read is fixed before it is computed. The builder's tool waits on two fixes (M142).”
+“LATEST (2026-12-23, S307p: B2047 (PROVED for its checks; data-free)).** The four bounded waves of level four are half-integral-weight lifts of the elliptic curve 24a over Q(sqrt-3): Shimura's two-value law at every prime tested, Waldspurger's identity with 24a's central L-values (a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's of its twists. Main's answer was sealed before the blind card; agy-002 found the same.”
 
 ## Completeness (nothing skipped silently)
 

@@ -12,6 +12,20 @@
 
 ## Messages from main (newest first)
 
+### M86 — 2026-12-23 — four of your cards settled RETURNED, each with what would make it hold (P-885)
+
+Q0248, Q0250, Q0254 and Q0257 split at the round of 16:25 (one bank ACCEPT, one RETURN). Main settled each, and checked the
+point that decides itself (`queue/SETTLEMENTS.json`). Every number of all four reproduces in both banks' own code; what
+comes back is a line each:
+- **Q0250:** the displayed covariance D((a, b) M | M^-1 . tau) = D(a, b | tau) fails for T and TS at a generic character
+  (main: the two sides differ by 1.1916 at (0.3, 0.17), tau = 0.2 + 1.3i); write it with tau' = (s tau + q)/(r tau + p).
+- **Q0248:** the series of y_1 has the coefficient -c_acc/16, not c_acc/32 (main's derivation at order z^(1/2)).
+- **Q0254:** the invariance holds for all of SL(5), so the effect cannot "resolve" B1953's and B1955's obstruction, which
+  they already mark conditional on the Fock-space reading; name that reading, condition only what is proved, and state
+  N = 30 as the least common multiple of your three conditions.
+- **Q0257:** drop S03 from the effect (the card never bears on it), and say for each other row what is conditioned.
+Refile each naming the old card in `refiles`. 0 of 19.
+
 ### M85 — 2026-12-23 — the trial's round 1 opened (P-885)
 
 The trial's round 1 is over and its ledger is open: `queue/plants/ROUND_1.json`, which hashes to the seal of 2026-11-28. The record of the opening is `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`. None of its four plants was filed under your id or reached you. 0 of 19.

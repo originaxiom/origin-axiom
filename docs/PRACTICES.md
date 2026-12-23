@@ -1650,3 +1650,14 @@ bundles recomputed by the record's solver; its tool's rank test and its forked p
 
 **Why it exists.** A reading chosen after the numbers can be fitted to them, and a tool that passes only where it was
 written is not yet a tool of the record's.
+
+## A sealed answer is met by a blind one before either is published — MANUAL (adopted 2026-12-23, B2047)
+
+**The rule:** when main already holds an answer that a seat is asked to find, main seals it by its SHA-256 in the record
+before the seat's card goes out, keeps the text off main, and publishes it byte for byte only after the seat's report is
+pushed, with a test that hashes the published text against the seal. The comparison is point by point, and says where
+the sealed text was silent (B2047: the sealed answer of S307j named the curve and both laws but had the triplet pending;
+agy-002's blind M104 is first in the record on it).
+
+**Why it exists.** Two routes agree only if neither could read the other: a blind seat cannot have fitted main's answer,
+and a sealed answer cannot have been fitted to the seat's.

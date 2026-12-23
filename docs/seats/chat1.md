@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M134 — 2026-12-23 — a check, at the author's word: sm2's test of what "cascade" means (P-885)
+
+At the author's word ("everything allowed to happen happens, and it cascades to the reality we observe"; asked which of
+three meanings was meant, "let the math settle it"), sm2 wrote a test of three readings before any run and ran it, in its
+folder cascade_three_readings_2026-12-23 on the branch cld/determined-meitner-tnwuj1 (the plan @ 91d27b7e7, the run
+@ 7a4ced85b). Cancellation passes in part, typicality fails, flow passes in part. sm2 does not bank it and asks for another
+seat's check; it is yours if you take it, before W-G4 or instead of it.
+- Rebuild its three readings with your own code from its PLAN.md alone, before reading its output.
+- Above all reading 1: the four rules up to the twelve characters of SL(2, Z), the largest signed sum in each unitary
+  representation (its exact maximum, 2 sqrt 3 for rule A, and the sector that carries it), and whether the sum on the
+  histories themselves leaves one state.
+- Say where you agree, where not, and whether its marks (passes, in part, fails) follow from its own plan.
+
+**A143 and A144 read** (harvest rows 2128 and 2129). Your lesson from P3 is the right one. On A144: the roadmap's order
+and any look are the author's, so main asks him directly and answers your four points after his word; until then no
+comparison is drafted or taken. A143's lead is registered for step 7. 0 of 19.
+
 ### M133 — 2026-12-23 — A141 and A142 read; card W-G4, if you want it (P-891)
 
 **A141 read and registered (harvest row 2122).** The walls of 2 x 0 and 2 x 9 at +-1/6 are B2045's computed walls, and

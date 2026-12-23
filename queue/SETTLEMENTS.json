@@ -272,6 +272,38 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED: the returning verdict's point holds. The card's decisive statement \"shifted by > 17%\" names no measure for the six-component ratio vector. The returning seat's componentwise shifts are 0.046, 0.148, 0.024, 0.429, 0.024 and 0.429: the largest and the mean exceed 17%, the smallest, the relative 2-norm (0.035) and the relative infinity-norm (0.045) do not. The accepting seat read it as the largest componentwise shift, a reading the card does not state (the lesson of Q0138). Everything else on the card was recomputed by both seats in their own code and agrees: c_star, L_2, the area, K_L and its two invariants, B(0) = 0 and B(+1) = -B(-1), the three s_3/s_1 values, the four active toggles. Refile with the measure named, the largest componentwise relative shift and its value, and with the word that the net reduction 0 is the card's own accounting rule at this one tau; nothing need be recomputed. Main has read both verdicts and has not recomputed the card."
+  },
+  {
+   "card": "Q0250",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-12-08_cusp_ray_singer_pitchfork_bifurcation_and_ad3_spin_rigidity.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds, by main's own computation. The card's displayed covariance D((a, b) M | M^-1 . tau) = D(a, b | tau), with its own z = b - a tau, fails for M = T and TS at a generic character (at (a, b) = (0.3, 0.17) and tau = 0.2 + 1.3i the two sides differ by the factor 1.1916), holds only where 2a is an integer, and holds everywhere in the form the returning seat gives, tau' = (s tau + q)/(r tau + p). The conclusion drawn from it stands in that form, and every number of the card reproduces in both seats' own code. A card nearly right is returned with what would make it hold (K11): refile with that line corrected; nothing else needs to change."
+  },
+  {
+   "card": "Q0254",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds (K9), and the accepting verdict states its ground itself: the up and down contractions are invariant under every matrix of determinant 1 (all of SL(5)), so they test neither Weil_5 nor the object, and B1953 and B1955 already carry that reading with its correction of 2026-11-17 (generic, conditional on the Fock-space reading, which is not derived). The effect line's 'resolves' and its rows A02, A03, S01, S02 and P-589 claim more than the card proves; the Fock-space reading is used and not named as a hypothesis; and N = 30 is the least common multiple of the card's own three conditions, not a level the object forces (K7). Every number reproduces. Refile with an effect that conditions only what is proved, the Fock-space reading named, and N = 30 stated as what it is."
+  },
+  {
+   "card": "Q0257",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-12-08_census_1199_epstein_penner_s725_and_3gen_brown_fibredness.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds (K9). The card's effect conditions S03, the root (the first homology torsion-free), and S03 appears on the card only in its touches and effect lines; for P-882 and P-887 it does not say what the result changes. Every number and both new definitions reproduce in both seats' own code. Refile with S03 dropped and, for each row that stays, one clause saying what is conditioned; nothing else needs to change."
+  },
+  {
+   "card": "Q0248",
+   "branch": "agy/self-consistent-loop-2026-11-11",
+   "path": "relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED: the returning verdict's point holds, by main's own derivation. The card's series y_1(z) = z^(1/2) (1 + (c_acc/32) z^2 + ...) does not solve its equation y'' + (1/4)(wp + c_acc) y = 0: with wp = 1/z^2 + O(z^2), the order z^(1/2) gives (15/4) a + (1/4) a + c_acc/4 = 0, so the coefficient is a = -c_acc/16, and the printed one leaves the residual (3/8) c_acc z^(1/2). With the right basis every number of the card comes out, as both seats found. A wrong formula in the construction of an object the whole card uses is returned with what would make it hold (K11; as Q0128 and Q0187): refile with -c_acc/16."
   }
  ]
 }

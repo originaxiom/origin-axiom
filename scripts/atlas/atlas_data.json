@@ -19527,6 +19527,30 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2047": {
+   "slug": "the four bounded waves of level four are half integral weight lifts of the elliptic curve 24a over q sqrt 3 found by main sealed and found again blind",
+   "motifs": [
+    "coupling",
+    "figure_eight",
+    "kappa",
+    "dickson_tower",
+    "eisenstein",
+    "torsion",
+    "wrt_quantum"
+   ],
+   "refs": [
+    "B327",
+    "B533",
+    "B535",
+    "B674",
+    "B734",
+    "B736"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B204": {
    "slug": "metallic wrt period",
    "motifs": [

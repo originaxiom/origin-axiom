@@ -1,0 +1,55 @@
+== level4_digits_2_9.json
+N(pi)   7 pi (-3, -2)  | (m/pi)=+1: n  5  r/u =  +2.6458 -6e-08i  (spread 8e-07) | (m/pi)=-1: n  5  r/u =  +2.6458 +6e-08i  (spread 8e-07)  => A +2.6458 B -0.0000
+N(pi)   7 pi (-1, 2)   | (m/pi)=+1: n  5  r/u =  +2.6458 -2e-08i  (spread 3e-07) | (m/pi)=-1: n  5  r/u =  +2.6458 +2e-08i  (spread 3e-07)  => A +2.6458 B -0.0000
+N(pi)  13 pi (-1, -4)  | (m/pi)=-1: n 10  r/u =  -0.3946 -1e-12i  (spread 2e-05)
+N(pi)  13 pi (3, 4)    | (m/pi)=-1: n 10  r/u =  -0.3946 -6e-13i  (spread 3e-05)
+== level4_digits_2pp_2.json
+N(pi)   7 pi (-3, -2)  | (m/pi)=+1: n  3  r/u =  +7.0000 +9e-07i  (spread 2e-06)
+N(pi)   7 pi (-1, 2)   | (m/pi)=+1: n  3  r/u =  -7.0000 -9e-07i  (spread 2e-06)
+N(pi)  13 pi (-1, -4)  | (m/pi)=+1: n  2  r/u = -13.0000 +7e-10i  (spread 6e-07)
+N(pi)  13 pi (3, 4)    | (m/pi)=+1: n  2  r/u = -13.0000 -1e-07i  (spread 4e-07)
+N(pi)  19 pi (3, -2)   | (m/pi)=+1: n  1  r/u = -19.0000 -9e-10i  (spread 0e+00)
+N(pi)  19 pi (5, 2)    | (m/pi)=+1: n  1  r/u = +19.0000 -3e-10i  (spread 0e+00)
+N(pi)  25 pi (-5, 0)   | (m/pi)=+1: n  1  r/u = -25.0000 -2e-10i  (spread 0e+00)
+N(pi)  31 pi (-5, -6)  | (m/pi)=+1: n  1  r/u = -31.0000 -3e-08i  (spread 0e+00)
+N(pi)  31 pi (1, 6)    | (m/pi)=+1: n  1  r/u = +31.0000 +8e-08i  (spread 0e+00)
+N(pi)  37 pi (-7, -4)  | (m/pi)=+1: n  1  r/u = +37.0000 -7e-07i  (spread 0e+00)
+N(pi)  37 pi (-3, 4)   | (m/pi)=+1: n  1  r/u = +37.0000 -1e-07i  (spread 0e+00)
+N(pi)  43 pi (1, -6)   | (m/pi)=+1: n  1  r/u = +43.0000 -6e-06i  (spread 0e+00)
+N(pi)  43 pi (7, 6)    | (m/pi)=+1: n  1  r/u = -43.0000 +5e-06i  (spread 0e+00)
+== level4_digits_2pp_15.json
+N(pi)   7 pi (-3, -2)  | (m/pi)=+1: n  6  r/u =  -1.0000 -2e-05i  (spread 8e-05) | (m/pi)=-1: n  6  r/u =  +1.0000 +3e-06i  (spread 3e-05)  => A -0.0000 B -1.0000
+N(pi)   7 pi (-1, 2)   | (m/pi)=+1: n  6  r/u =  +1.0000 +2e-05i  (spread 7e-05) | (m/pi)=-1: n  6  r/u =  -1.0000 -6e-06i  (spread 2e-05)  => A +0.0000 B +1.0000
+N(pi)  13 pi (-1, -4)  | (m/pi)=+1: n  3  r/u =  +3.0004 -5e-05i  (spread 4e-04) | (m/pi)=-1: n  6  r/u =  +0.9998 +4e-05i  (spread 4e-04)  => A +2.0001 B +1.0003
+N(pi)  13 pi (3, 4)    | (m/pi)=+1: n  3  r/u =  +3.0004 -1e-04i  (spread 5e-04) | (m/pi)=-1: n  6  r/u =  +0.9998 -5e-05i  (spread 5e-04)  => A +2.0001 B +1.0003
+N(pi)  19 pi (3, -2)   | (m/pi)=+1: n  3  r/u =  +5.0000 +2e-06i  (spread 4e-05) | (m/pi)=-1: n  2  r/u =  +2.9995 -4e-05i  (spread 5e-11)  => A +3.9998 B +1.0002
+N(pi)  19 pi (5, 2)    | (m/pi)=+1: n  3  r/u =  -4.9999 +9e-05i  (spread 1e-04) | (m/pi)=-1: n  2  r/u =  -2.9994 +1e-04i  (spread 4e-11)  => A -3.9997 B -1.0002
+N(pi)  25 pi (-5, 0)   | (m/pi)=+1: n  1  r/u =  +6.9998 +6e-05i  (spread 0e+00)
+N(pi)  31 pi (-5, -6)  | (m/pi)=+1: n  1  r/u =  -7.0001 +2e-05i  (spread 0e+00)
+N(pi)  31 pi (1, 6)    | (m/pi)=+1: n  1  r/u =  +6.9997 -9e-05i  (spread 0e+00)
+== level4_digits_2p_18.json
+N(pi)   7 pi (-3, -2)  | (m/pi)=+1: n  6  r/u =  +1.0000 -3e-06i  (spread 3e-05) | (m/pi)=-1: n  6  r/u =  -1.0000 +2e-05i  (spread 8e-05)  => A -0.0000 B +1.0000
+N(pi)   7 pi (-1, 2)   | (m/pi)=+1: n  6  r/u =  -1.0000 +6e-06i  (spread 2e-05) | (m/pi)=-1: n  6  r/u =  +1.0000 -2e-05i  (spread 7e-05)  => A +0.0000 B -1.0000
+N(pi)  13 pi (-1, -4)  | (m/pi)=+1: n  3  r/u =  +3.0004 +5e-05i  (spread 4e-04) | (m/pi)=-1: n  6  r/u =  +0.9998 -4e-05i  (spread 4e-04)  => A +2.0001 B +1.0003
+N(pi)  13 pi (3, 4)    | (m/pi)=+1: n  3  r/u =  +3.0004 +1e-04i  (spread 5e-04) | (m/pi)=-1: n  6  r/u =  +0.9998 +5e-05i  (spread 5e-04)  => A +2.0001 B +1.0003
+N(pi)  19 pi (3, -2)   | (m/pi)=+1: n  2  r/u =  +2.9995 +4e-05i  (spread 7e-11) | (m/pi)=-1: n  3  r/u =  +5.0000 -2e-06i  (spread 4e-05)  => A +3.9998 B -1.0002
+N(pi)  19 pi (5, 2)    | (m/pi)=+1: n  2  r/u =  -2.9994 -1e-04i  (spread 5e-11) | (m/pi)=-1: n  3  r/u =  -4.9999 -9e-05i  (spread 1e-04)  => A -3.9997 B +1.0002
+N(pi)  25 pi (-5, 0)   | (m/pi)=+1: n  1  r/u =  +6.9998 -6e-05i  (spread 0e+00)
+N(pi)  31 pi (-5, -6)  | (m/pi)=-1: n  1  r/u =  -7.0001 -2e-05i  (spread 0e+00)
+N(pi)  31 pi (1, 6)    | (m/pi)=-1: n  1  r/u =  +6.9997 +9e-05i  (spread 0e+00)
+== level4_digits2_3_13.json wave 0
+N(pi)   7 pi (-3, -2)  | (m/pi)=+1: n  9  r/u =  -1.0002 +1e-05i  (spread 3e-04) | (m/pi)=-1: n  8  r/u =  +1.0000 +2e-05i  (spread 2e-04)  => A -0.0001 B -1.0001
+N(pi)   7 pi (-1, 2)   | (m/pi)=+1: n  8  r/u =  -1.0000 -5e-05i  (spread 3e-04) | (m/pi)=-1: n  9  r/u =  +1.0002 +6e-05i  (spread 3e-04)  => A +0.0001 B -1.0001
+N(pi)  13 pi (-1, -4)  | (m/pi)=+1: n  4  r/u =  +1.0000 +4e-07i  (spread 6e-06) | (m/pi)=-1: n  1  r/u =  +2.9999 +8e-05i  (spread 0e+00)  => A +1.9999 B -1.0000
+N(pi)  13 pi (3, 4)    | (m/pi)=+1: n  4  r/u =  +1.0000 -1e-06i  (spread 3e-06) | (m/pi)=-1: n  1  r/u =  +2.9998 +9e-06i  (spread 0e+00)  => A +1.9999 B -0.9999
+N(pi)  19 pi (3, -2)   | (m/pi)=+1: n  2  r/u =  +3.0004 -4e-06i  (spread 2e-07) | (m/pi)=-1: n  2  r/u =  +4.9998 -1e-06i  (spread 2e-07)  => A +4.0001 B -0.9997
+N(pi)  19 pi (5, 2)    | (m/pi)=+1: n  2  r/u =  -4.9998 +1e-05i  (spread 2e-07) | (m/pi)=-1: n  2  r/u =  -3.0004 -7e-06i  (spread 2e-07)  => A -4.0001 B -0.9997
+N(pi)  25 pi (-5, 0)   | (m/pi)=+1: n  4  r/u =  +4.9995 -3e-05i  (spread 1e-04)
+== level4_digits2_3_13.json wave 1
+N(pi)   7 pi (-3, -2)  | (m/pi)=+1: n  8  r/u =  +1.0000 -2e-05i  (spread 2e-04) | (m/pi)=-1: n  9  r/u =  -1.0002 -1e-05i  (spread 3e-04)  => A -0.0001 B +1.0001
+N(pi)   7 pi (-1, 2)   | (m/pi)=+1: n  9  r/u =  +1.0002 -6e-05i  (spread 3e-04) | (m/pi)=-1: n  8  r/u =  -1.0000 +5e-05i  (spread 3e-04)  => A +0.0001 B +1.0001
+N(pi)  13 pi (-1, -4)  | (m/pi)=+1: n  4  r/u =  +1.0000 -4e-07i  (spread 6e-06) | (m/pi)=-1: n  1  r/u =  +2.9999 -8e-05i  (spread 0e+00)  => A +1.9999 B -1.0000
+N(pi)  13 pi (3, 4)    | (m/pi)=+1: n  4  r/u =  +1.0000 +1e-06i  (spread 3e-06) | (m/pi)=-1: n  1  r/u =  +2.9998 -9e-06i  (spread 0e+00)  => A +1.9999 B -0.9999
+N(pi)  19 pi (3, -2)   | (m/pi)=+1: n  2  r/u =  +4.9998 +1e-06i  (spread 3e-07) | (m/pi)=-1: n  2  r/u =  +3.0004 +4e-06i  (spread 3e-07)  => A +4.0001 B +0.9997
+N(pi)  19 pi (5, 2)    | (m/pi)=+1: n  2  r/u =  -3.0004 +7e-06i  (spread 3e-07) | (m/pi)=-1: n  2  r/u =  -4.9998 -1e-05i  (spread 3e-07)  => A -4.0001 B +0.9997
+N(pi)  25 pi (-5, 0)   | (m/pi)=+1: n  4  r/u =  +4.9995 +3e-05i  (spread 1e-04)

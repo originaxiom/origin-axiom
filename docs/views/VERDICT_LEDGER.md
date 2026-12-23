@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1743 of 1743 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1744 of 1744 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1236)
+## PROVED (1237)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1248,6 +1248,7 @@
 | `B2044` | “THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase 1 and swaps two pairs, its square i on one and -i on the other; no combination of the five is kept, so B2035's count stands; and no element of Spin(10)'s torus times the meridian's bare permutation reproduces the products of its phases round its cycles, even with an extra U(1) (residual 0.167; the control, B2036's own lift, fits to 5e-29); so under the matching reading R uses, B2036's SU(3) x SU(2) x U(1) needs the bare lift as one more choice, as the web seat's A136 argued. 0 of 19.” |  | 0 |
 | `B2045` | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two routes) leave zero at once, while every single wave (the family doublets, the second wave's kind, the theta of x^2) has flow 0 and stays at eigenvalue 0 for every turn up to 0.04 and beyond, then leaves at a wall; the walls, where a part's cusp frequency reaches zero, are predicted from the cusp phases and found (ten of ten), and the six singles are two continuous zero modes each meeting the level's bundles in the three doublets of 2T; so, by the rule sealed before the run, the reading of the waves as the object's particles stands at level 4 (one protected wave at level 2, six at level 4) and now needs level 8. 0 of 19.” |  | 0 |
 | `B2046` | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the count is at least 23 (24 by the builder's census, in 8 families); by the rule sealed first, the reading of the waves as particles now stands only if level 16 adds none” |  | 0 |
+| `B2047` | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime tested and Waldspurger's identity with 24a's central L-values (L(E/K, 1) = 0.5247171448501, a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's pair of its twists by sqrt-3; main's answer sealed before agy-002's blind card, which found the same” |  | 0 |
 
 ## NEGATIVE (388)
 

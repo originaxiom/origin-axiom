@@ -1,0 +1,29 @@
+{
+ "id": "B2047",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2035",
+  "B2038",
+  "B2041",
+  "B2042",
+  "B2045"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002's M104 (harvest row 2124), blind: the same curve's class, both laws, L(E/K, 1) and the Tate-Shafarevich jump, and first in the record on the triplet's twists; its equation's label corrected (an isogenous model, one L-function)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the Fourier coefficients at the cusp of the four bounded Dirac zero modes of B2041 (2'' x 15, 2' x 18 and the pair of 3 x 13) on the figure-eight complement, against the arithmetic of rational elliptic curves over Q(sqrt-3)",
+  "object": "the waves' coefficients as half-integral-weight lifts (Shimura's correspondence, Waldspurger's central values) of the elliptic curve 24a and its twists by sqrt-3",
+  "reach": "single",
+  "hypotheses": "the coefficients of B2041's waves at B2042's cutoffs, with the bundle's own norm on the cusp's eigenbasis; the identities read numerically at every frequency tested (squarefree, prime to 6, norm to 100 over Q(sqrt-3), 4N to 250 in the blind route); the curve found among the rational newforms of level 2^a 3^b <= 2000; no theta correspondence constructed"
+ },
+ "claim_one_line": "THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime tested and Waldspurger's identity with 24a's central L-values (L(E/K, 1) = 0.5247171448501, a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's pair of its twists by sqrt-3; main's answer sealed before agy-002's blind card, which found the same",
+ "weave_or_thread": "thread (m004)"
+}

@@ -1,0 +1,8 @@
+  ***   Warning: new stack size = 400000000 (381.470 Mbytes).
+p =   7  pi = -3 + -2 w :  sqrt(p) L(E_K x pi, 1) = 4.1977371588   sqrt(p) L(E_K x -pi, 1) = 0.0000000000
+p =  19  pi = -5 + -2 w :  sqrt(p) L(E_K x pi, 1) = 0.0000000000   sqrt(p) L(E_K x -pi, 1) = 4.1977371588
+p =  31  pi = -5 + -6 w :  sqrt(p) L(E_K x pi, 1) = 4.1977371588   sqrt(p) L(E_K x -pi, 1) = 0.0000000000
+p =  43  pi = -7 + -6 w :  sqrt(p) L(E_K x pi, 1) = 0.0000000000   sqrt(p) L(E_K x -pi, 1) = 4.1977371588
+p = 127  pi = -13 + -6 w :  sqrt(p) L(E_K x pi, 1) = 0.0000000000   sqrt(p) L(E_K x -pi, 1) = 37.7796344292
+p =  13  pi = -3 + -4 w :  sqrt(p) L(E_K x pi, 1) = 8.3954743176   sqrt(p) L(E_K x -pi, 1) = 0.0000000000
+p =  37  pi = -7 + -4 w :  sqrt(p) L(E_K x pi, 1) = 0.0000000000   sqrt(p) L(E_K x -pi, 1) = 16.7909486352

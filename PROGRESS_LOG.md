@@ -22289,3 +22289,11 @@ check those flows by two routes.
 **Why it matters.** By the rule fixed before any of this was computed, the reading of the waves as particles now has one test left: if the next level adds even one, it falls. How that level will be read was written down before anyone computes it.
 
 0 of 19.
+
+## 2026-12-23 — Four of the waves are an elliptic curve in disguise (S307p)
+
+**What happened.** Four of the object's waves at the second level had resisted every simple description. Their coefficients turn out to follow two classical laws of number theory, which hold for forms of half-integral weight, and those laws point to one well-known elliptic curve, the one of conductor 24. The waves even carry that curve's subtlest invariant, a group of order 9 that shows up at the prime 127. The answer was written down and sealed by a hash this morning, before another checker was asked, blind, to find the law on its own; it found the same curve.
+
+**Why it matters.** The waves of the figure-eight are not only geometry: some of them are arithmetic of a classical kind, and two independent routes agree on which.
+
+0 of 19.
