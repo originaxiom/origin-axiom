@@ -5,7 +5,7 @@
  "commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_frame_c_joint_irreducibility_depth_and_gamma3_pricing.md",
  "title": "Frame-C 8-joint countermodel sensitivity theorem and single-point cusp-depth algebraic type constraint (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,24 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-23T21:44:40Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 8c2e6233b: extended, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-23T21:44:40Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-23T21:44:40Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0262.json on sm/banking): D8: refiles Q0248 (and Q0221 before it), from both of which this seat abstained, on the same premises: B1788 (the SM seat's W160), B1744 and B1691 (on its W91, W63 and W72), B1656 (sealed on its W59 and W89), B1667 (replicated by its W100) and frame C's channel norm through B1927, B1928 and B1940 (B1919's closed form)."
   }
  ],
  "claim_sha256": "8fbcc484344c137c8fbace24be3f9a94248a7d44152615f7d5f2b475aa9acf0d"

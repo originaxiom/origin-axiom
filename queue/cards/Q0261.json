@@ -5,7 +5,7 @@
  "commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
  "card_path": "relays/claims/CLAIM_2026-12-01_rm_step5_curved_cusp_mirror_wall_and_joint_audit.md",
  "title": "Live curved-cusp B1831 mirror wall on Re tau = 0, one-bit Bargmann sign torsor, largest componentwise relative Rayleigh shift, and four-choice replacement audit at tau_c = 2 i sqrt(3) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -30,6 +30,24 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-23T21:44:40Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 8c2e6233b: fault, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-23T21:44:40Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-23T21:44:40Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0261.json on sm/banking): D8: refiles Q0247 (and Q0220 before it), from both of which this seat abstained, on the same premises: B1744 takes its null quaternion from the SM seat's W91 and ties the Higgs by its W63; B1831 leans on the SM seat's W183; B1667 was replicated by its W100."
   }
  ],
  "claim_sha256": "37d706807148ef241d2ce59531031a27a527714702b6a1e9948789563a6a989f"
