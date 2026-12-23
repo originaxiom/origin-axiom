@@ -1,0 +1,5 @@
+1. any scalars, L2(F*): 300 trials, intertwiners found 0
+1. any scalars, L2(F): 300 trials, intertwiners found 0
+3. control: 200 of 200 torus elements of Spin(10) x U(1) pass
+2. the meridian alone is, up to a scalar, an element of Spin(10) for some choice of basis: False
+   of the 5120 elements 2080 fail alone (10 of 27 spectra); among the 512 diagonal ones 0 fail
