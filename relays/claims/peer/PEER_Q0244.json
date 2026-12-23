@@ -1,0 +1,26 @@
+{
+  "card": "Q0244",
+  "card_commit": "f848019e6364d0ff3a980aab44e47b58e0cd8275",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0244/verify_q0244.py",
+    "sha256": "d05f393dcf9ca9fa",
+    "run_as": "python3 relays/claims/peer/peer_q0244/verify_q0244.py",
+    "control": "python3 relays/claims/peer/peer_q0244/verify_q0244.py --control",
+    "depends": [
+      "the standard library"
+    ]
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "d091b7165e1e167c"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "note": "Independent zero-shared-code re-derivation & extension of Q0244 in Python standard library only (no third-party imports, exit-1 zero-stderr --control removing spectator half-turn J so [x, x] == 0 across all 120 so(16) components). Explicitly constructs Cl(16,0) on R^256 via octonionic Cl(8,0) triality, projects to the 128-dim odd half-spin V_128, and builds all 120 skew-symmetric so(16) generators e_{ab} = G_a G_b / 2 on V_128. Directly verifies the full 120-component E8 Jacobi relation <[u,v],[w,z]> + <[v,w],[u,z]> - <[u,w],[v,z]> = 0 and the resulting exact Weyl current identity |j|^2 - |rho|^2 = 4(|[u,z]+[v,w]|^2 + |[u,w]-[v,z]|^2) = 3996596 (rho^2 = 1706936) on dense Z^128 spinors (not merely 3-vector toy checks). Independently enumerates all 64 spin half-sums over Q0008's 6 F_25 square planes, confirming exact 4 x 2 = 8 real dimensions fixed by the geometric peripheral subgroup <mu, lam>, whereas joined H_join(mu^5) = J = G_14 G_15 (J^2 = -I) satisfies <[x,Jx], b> = 1 across all 128 basis vectors (and 128 on dense {+-1}^128), proving c(x) >= 4/||b||^2 uniformly on S^127. Hand-reviewed PDE/geometric arguments (sections 2-3, 5-7): Gauss propagation, symmetric hyperbolic small-data estimates on compact collar neighborhoods, hyperbolic conformal weight -3/2 + retarded Weyl sphere trace rank |(sigma.n - sigma.n')|^2 = |n - n'|^2 I, Baire genericity on closed radius-r envelopes yielding onset tau - r, cusp delay dichotomy D <= T_geo <= D+C vs asinh(5 L e^{-D}/2), and static H^1 coercivity forcing ||a||_{H^1} = O(eps^2), ||j||_1 = O(eps^4) vs >= c eps^2. 0 of 19."
+}

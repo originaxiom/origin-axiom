@@ -1,0 +1,29 @@
+{
+  "card": "Q0246",
+  "card_commit": "911af8ef2b6c278bf3b64e7e2fa4945aeed3f956",
+  "peer_code": "fam3-v1-high-03",
+  "finding": "extended",
+  "script": {
+    "path": "relays/claims/peer/peer_q0246/verify_q0246.py",
+    "sha256": "7bf97d5f5cefdcc7e40a8d09bddb63ef",
+    "run_as": "python3 relays/claims/peer/peer_q0246/verify_q0246.py",
+    "control": "python3 relays/claims/peer/peer_q0246/verify_q0246.py --control",
+    "depends": [
+      "the standard library"
+    ]
+  },
+  "decisive": {
+    "lines": 7,
+    "sha256": "dc09bf623e86a678"
+  },
+  "covers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "note": "Independent zero-shared-code re-derivation & extension of Q0246 in Python standard library only (exact integers and Fractions, zero float arithmetic, exit-1 zero-stderr --control omitting the n=0 axis so off-axis upper bound jumps to +259/300 > 0). Verifies: (1) Riley SL(2, Z[t]/(t^2-t+1)) exact matrix algebra a*W = W*b0 and l = -U(-2*delta) with delta^2 = -3 and tr(l) = -2 excluding squares -> primitive peripheral basis; (2) exact rational polynomial identity r(y'+V)+s(Vy-y'') == 0 for the H^3 short-time spin heat kernel; (3) exact Z[zeta_5]/(Phi_5) 64-half-sum evaluation over all 25 F_25 residues confirming 25/25 agreement with {-1, 4, 64}; (4) exact Fraction sign proof S < -11/180 and integer 10^12 box512 enclosure 1.299728 < -2S < 1.700316 (confirming 1.29 < -2S < 1.71), extended independently to box1024 tightening -2S into [1.399936, 1.600232]; (5) independent N=1024 torus complement bounds rem_G < 0.259576 (|G| > 0.240423), rem_S < 0.423892, and 48/48 positive Bernstein coefficients on [1/3, 2/3] yielding B(theta)-(13/25)B(5*theta) > 0.457188 and |S| > 0.033295. Hand-reviewed sections 2, 4-5, 7 (CAR ground covariance off kernel, elliptic tail compact resolvent / no-gap uniform heat bound O(l^{-2}), dominated convergence for (l q)^3 limit, trace-class failure to cancel nonintegrable exp(z) end tail, and weak H^1-duality obstruction for L^2 static F_1). 0 of 19."
+}
