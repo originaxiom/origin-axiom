@@ -123,7 +123,7 @@
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307a: B2034 to B2040 (all PROVED for their checks; data-free)).** One wave. The agy lane's closed form for a zero mode of the Dirac operator on the figure-eight complement (its G2-1) is an odd theta wave at the prime 2 of the Eisenstein integers. The group that keeps it exactly is the figure-eight's; over the Gaussian integers it is the Borromean rings' (B2035). Its sixteen kin split 1 + 5 + 10 around it, and, given one reading that is not derived, keeping the wave and commuting with the meridian leaves SU(3) x SU(2) x U(1) with one generation's charges (B2036). Its current has a closed-form flux round the knot, 1.3873960, so one charge cannot rest on a flat background…”
+“LATEST (2026-12-23, S307e: REVIEW 98 OPENED AND ENTERED (B2043, PROVED, a process arc)).** Three cold readers of the window from Review 97's anchor caught nine of nine planted faults and found twenty in main's own recent record, all corrected and dated; three items to the builder. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

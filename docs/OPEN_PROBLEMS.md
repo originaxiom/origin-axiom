@@ -1233,3 +1233,19 @@ Touched at Review 97 (its anchor `9731bb07e`). **The window (`b74683c31` to `973
   that did not say what they left out, older ledger slips and an old miscount of E_8 roots are corrected.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-23 (Review 98)
+
+Touched at Review 98 (its anchor `850bc8eab`). **The window (`9731bb07e` to `850bc8eab`) holds:**
+- the return on 2026-12-22 after the absence from 2026-12-03, and the harvest of the work done in that time;
+- the dictionary line (B2029 to B2034), now on hold: the zero point's weight, the powers of masses and angles read as
+  charges, and the correction (B2034) that, acting on all the matter alike, leptons and down quarks are one matrix again;
+- the wave (B2035 to B2042): one exact zero mode of the Dirac operator on the figure-eight, kept by exactly the
+  figure-eight's group; its sixteen kin around it (1 + 5 + 5 + 5); its flow round the knot; the waves at levels 2 and 4;
+  the second wave in closed form from the twelfth roots of unity; the waves of sqrt2 and sqrt6; and four waves at level 4
+  from no Hecke character that a level of 2 and 3 allows;
+- GENESIS v1.70's two forks, and the banking questions answered, two of the refusals caused by a routing error;
+- **Review 98 (B2043):** three cold readers caught nine of nine planted faults and found twenty in the recent record,
+  all corrected and dated.
+
+Nothing is compared with data. 0 of 19.
