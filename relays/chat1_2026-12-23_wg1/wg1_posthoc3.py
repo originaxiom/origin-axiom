@@ -43,9 +43,10 @@ def scalars(a, b, n, m):
 
 
 table = {}
-for F in P.fives:
+FIVES = [tuple(F) for F in P.fives]
+for F in FIVES:
     L = [H.ext2(np.conj(H.mat(H.part(g, F)))) for g in P.gens]
-    for K in P.fives:
+    for K in FIVES:
         if K == F:
             continue
         R = [H.mat(H.part(g, K)) for g in P.gens]
@@ -57,8 +58,8 @@ for F in P.fives:
                 hits.append(tuple(round(np.angle(c) / (2 * np.pi) * 16, 6) % 16 for c in (ca, cb)))
         table[(F, K)] = hits
 print("2. scalars (c_A, c_B) in sixteenths of a turn that carry L2(F*) onto a five:")
-for i, F in enumerate(P.fives):
-    print("   F = %s %d:" % (kind(F), i), {"%s %d" % (kind(K), P.fives.index(K)): table[(F, K)] for K in P.fives if K != F})
+for i, F in enumerate(FIVES):
+    print("   F = %s %d:" % (kind(F), i), {"%s %d" % (kind(K), FIVES.index(K)): table[(F, K)] for K in FIVES if K != F})
 for r, name in ((r1, "first"), (r2, "other")):
     if not r["direct"]:
         continue

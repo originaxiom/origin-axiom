@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "relays/chat1_2026-12-23_wg1/wg1_posthoc3.py", line 58, in <module>
+    table[(F, K)] = hits
+    ~~~~~^^^^^^^^
+TypeError: unhashable type: 'list'
