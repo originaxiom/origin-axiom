@@ -1,0 +1,9 @@
+the lift that keeps the wave: image 5120, exponent sum modulo 4 well defined True
+   by the order of the permutation (elements, of which it vanishes): {1: (512, 1), 2: (2560, 0), 5: (2048, 1024)} ; the rule for rotations holds: True
+   groups of order 5: 256, one conjugacy class: True, a normal one: False
+   meridian, five by five: [('even', {'fixed': [4], 'swaps': [0, 2]}), ('even', {'fixed': [4], 'swaps': [0, 6]}), ('odd', {'fixed': [0], 'swaps': [2, 6]})]
+the other lift: image 5120, exponent sum modulo 4 well defined True
+   by the order of the permutation (elements, of which it vanishes): {1: (512, 1), 2: (2560, 0), 5: (2048, 1024)} ; the rule for rotations holds: True
+   groups of order 5: 256, one conjugacy class: True, a normal one: False
+   meridian, five by five: [('even', {'fixed': [0], 'swaps': [0, 2]}), ('even', {'fixed': [0], 'swaps': [0, 6]}), ('odd', {'fixed': [0], 'swaps': [2, 6]})]
+control on the whole group vanishes: True ; plant: False
