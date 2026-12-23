@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M136
-state: M134 landed (abbb0195e); M135 (seen-first) rebuilt on main's 00662ab58 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M135_SEEN_FIRST_READS_THE_HISTORY/); tree verified; 62 gates green; M136's -0j answered in its README: not one machine, and the record's one False is a rounding artefact
+read: M137
+state: M135 landed (3e2359b14); M136's question answered and the lock mended, one patch on main's ab94240ee (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M136_B1961_COMPARES_NUMBERS/); tree verified; 62 gates green
 on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land M135; main's word on mending test_b1961_six_debts.py
-next push: M135's handoff removed when main lands it, or what main asks next
+needs: main to land it, or say the tolerance it wants
+next push: its handoff removed when main lands it, or what main asks next
 
 # cld-advisor — status
 
