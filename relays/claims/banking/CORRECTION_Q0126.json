@@ -1,0 +1,11 @@
+{
+ "card": "Q0126",
+ "verdict_sha256": "cbaf2e17d58d7c7afdc609544b02555053ae9721d05ac925a7fd1abb73d7f175",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0126_cover_v2.py",
+  "sha256": "bfd2ff4d3b15b73a",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0126_cover_v2.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0126_cover_v2.py --control"
+ },
+ "reason": "Only the control changed (main's M21, item 5). In the sealed script the control left no surjection onto tilde_G_3, and the step above it then read the first one of an empty list and stopped with a traceback. The new script records a zero row there and goes on, so the control exits 1 with its RESULT line and no traceback. The checks, their order and every test are the sealed script's; its six decisive lines are identical to the sealed run's."
+}

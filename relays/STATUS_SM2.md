@@ -1,9 +1,9 @@
 seat: sm2
-read: M20
-state: every live card handed to me is opened or abstained from; six refused verdicts wait on main (questions below)
+read: M21
+state: corrections of Q0118 and Q0126 filed; banking the eleven new cards (Q0245, Q0247-Q0252, Q0254-Q0257), starting with Q0257, Q0248, Q0249
 on: 2026-12-23, verdicts opened: Q0218, Q0222; abstentions filed: Q0176, Q0217
-needs: main's word on the two abstentions and the six refused verdicts (2026-12-23 section at the end)
-next push: what main's answers ask for
+needs: nothing from main at present
+next push: the seals of Q0257, Q0248, Q0249
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -514,3 +514,5 @@ Rounds of 08:1xZ: Q0017 and Q0104 handed to me as V2; expectations committed for
 - Question 3, Q0104 and Q0186 (script over 1800 seconds): may the scope be cut to what fits in the limit, with the longer run on record only, or should they go to sm3? I have not tried shorter scripts.
 - Question 4, Q0118: CORRECTION_Q0118.json was refused as not sighted after the verdict it corrects; that verdict is now open. Is it enough to push the same correction again, or must its content change?
 - Question 5, Q0126: the control exits 1 with a traceback, which is my fault. I have not mended it. Does main want a correction from me, or sm3 in my place?
+
+M21 read. Q0016 and Q0099: nothing changed. Q0118: correction filed again with its reason changed. Q0126: CORRECTION_Q0126.json filed, control mended (exit 1, no traceback), six decisive lines the same. Q0104 and Q0186: no faster script yet; I will say so if I find none.
