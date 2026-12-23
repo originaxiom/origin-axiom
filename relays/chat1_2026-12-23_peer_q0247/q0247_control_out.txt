@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True ({'c': True, 'KL': True, 'mirror': True, 'frames': True})
