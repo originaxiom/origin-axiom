@@ -1,0 +1,27 @@
+{
+ "card": "Q0247",
+ "card_commit": "65aaafd776976aaf1143ec530874a2d3f208d038",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, on two printed statements; the claim itself holds. (1) The value of the named measure is not the one the card's definitions give. With r_flat = r(K_0, I_3), K_0 = (tr K_L / 3) I_3, the largest componentwise relative shift is 0.42924 of the flat value (0.429244 on s_3/s_1(W_2), 0.429225 on s_3/s_1(W_3)) and 0.30033 of the curved, where the card prints 0.42895... and 0.30019.... My curved ratios agree with the card's to nine places, so the difference sits in the flat baseline: mine is s_3/s_1 = 4.803886e-4 for W_2, and a second build from the card's theta and Szego formulas alone, at 50 digits, agrees with it to 1e-11; the card's figure would need 4.80487e-4. The shift is above 17% either way, and the relative 2-norm 0.0351... and the six rounded componentwise values agree; but this number is what the refile was asked to state, so it should be right. (2) The puncture's Frobenius basis is misprinted: y'' + ((1/4) wp + c) y = 0 gives y_1 = z^(1/2)(1 - (c/4) z^2 + ...) and y_2 = y_1 ln z + z^(1/2)(+(c/4) z^2 + ...), read here also off solutions transported by the equation, where the card writes +c/8 and -c/8; the printed y_1 does not solve the equation. The equation fixes the basis, and my L_2, built on the right one, is the card's. The same misprint stands on Q0220, which I banked without seeing it. Refile with 0.42924 and 0.30033 (or with the baseline that gives 0.42895 written out) and with -c/4 and +c/4. What agrees, by my own code, reading none of the producer's files: c_star within 1e-12, one root of Im tr(T_A T_B) on [0.689, 0.692], Markoff residual below 1e-10, the 2D root at 1/400 + 2 i sqrt(3) within 5e-6 of c_star; round(1e7 L_2) = 23137988; the area 2 pi to 1e-10; K_L real symmetric and S_2 invariant to 1e-14; round(1e8 cond) = 209235291, round(1e8 ||[K_L, J_3^(+1)]||_F) = 96837555; round(1e11 B(+1)) = 20383938, B(-1) = -B(+1), and B and the commutator determinant zero at s = 0 and on the mirror-even mean by structure (I test the determinant relative to the matrices' norms: the H_a are of size 1e3 to 1e6, and in absolute terms double precision does not show 1e-12 there); the identity for B^2 at 40 digits; round(1e9 s_3/s_1) = (222523, 686593, 713394), round(1e7 split) = 390349; the 72 quintuples by the card's formula, now given, drifting below 1e-12 in double precision and 1e-34 at 52 digits; the four toggles active (0.046, 0.0098, 0.0099, 0.39), net 0 under the card's own rule. Disclosed: the listener's line had shown me the grade of the peer's note on this card (fault); I have not opened the note. The control builds A_a^(+1) with J_3^(-1); B(+1) then fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0247/check.py",
+  "sha256": "fecc50683330834f",
+  "run_as": "python3 relays/sm3_bank/Q0247/check.py",
+  "control": "python3 relays/sm3_bank/Q0247/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "38261902d9f08273"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
