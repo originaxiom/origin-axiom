@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'golden primes 5 and 29 asked': True, 'neutral eigenvalues not halved': True, 'one (a) orbit fewer asked at 27': True, 'ceiling moved by 1e-13': True}
