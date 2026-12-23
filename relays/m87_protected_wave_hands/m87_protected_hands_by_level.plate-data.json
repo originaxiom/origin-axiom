@@ -1,0 +1,101 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m87_protected_wave_hands/m87_hands_table.py",
+  "report": "relays/m87_protected_wave_hands/FINDINGS_M87.md"
+ },
+ "x": {
+  "label": "Level N"
+ },
+ "y": {
+  "label": "Protected wave count"
+ },
+ "series": [
+  {
+   "name": "Total protected (group-fixed)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     8,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "In conjugate pairs (group-fixed, 1R+1L each)",
+   "points": [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "Self-conjugate (group-fixed count; +/-X free)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     8,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Builder right-handed (-S/2 = +1)",
+   "points": [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     8,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "Builder left-handed (-S/2 = -1)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     8,
+     12
+    ]
+   ]
+  }
+ ]
+}
