@@ -1,0 +1,9 @@
+level  4, F = 1:   2 circles with the pattern,  20 bundles; circles on which the sign rule gives a wave: 0; its bundles in the list: 0 of 0
+level  4, F = 2:   2 circles with the pattern,   6 bundles; circles on which the sign rule gives a wave: 2; its bundles in the list: 6 of 6
+level  4, F = 3:   2 circles with the pattern,   4 bundles; circles on which the sign rule gives a wave: 0; its bundles in the list: 0 of 0
+level  8, F = 1:  10 circles with the pattern,  60 bundles; circles on which the sign rule gives a wave: 2; its bundles in the list: 10 of 10
+level  8, F = 2:   6 circles with the pattern,  18 bundles; circles on which the sign rule gives a wave: 2; its bundles in the list: 6 of 6
+level  8, F = 3:  10 circles with the pattern,  12 bundles; circles on which the sign rule gives a wave: 2; its bundles in the list: 2 of 2
+level 16, F = 1:  24 circles with the pattern, 160 bundles; circles on which the sign rule gives a wave: 2; its bundles in the list: 10 of 10
+level 16, F = 2:  24 circles with the pattern,  72 bundles; circles on which the sign rule gives a wave: 0; its bundles in the list: 0 of 12
+level 16, F = 3:  24 circles with the pattern,  32 bundles; circles on which the sign rule gives a wave: 2; its bundles in the list: 2 of 2
