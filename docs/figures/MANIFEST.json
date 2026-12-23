@@ -261,6 +261,21 @@
    "title": "The quantized object at (0,0,0): every odd layer splits in two"
   },
   {
+   "data": "frontier/B2041_at_the_next_level_of_the_prime_two_eight_of_140_bundles_carry_waves_ten_in_all/figures/level-four-census.data.json",
+   "heard": [],
+   "line": "the wave",
+   "owner": "B2041",
+   "plate": "level-four-census",
+   "source": {
+    "commit": "2f2468953d20d7c16641323cdac8e08fef6fe1dc",
+    "file": "frontier/B2041_at_the_next_level_of_the_prime_two_eight_of_140_bundles_carry_waves_ten_in_all/verification/census.json",
+    "sha256": "b420eda61c87162f3ad0487eff105d4cb83da749d2770fa061b16bc2dde42f1c"
+   },
+   "spec": "frontier/B2041_at_the_next_level_of_the_prime_two_eight_of_140_bundles_carry_waves_ten_in_all/verification/census.plate.json",
+   "svg": "frontier/B2041_at_the_next_level_of_the_prime_two_eight_of_140_bundles_carry_waves_ten_in_all/figures/level-four-census.svg",
+   "title": "Zero modes at the next level of the prime 2"
+  },
+  {
    "data": "frontier/B2037_the_wave_carries_a_flow_round_the_knot_with_a_closed_form_so_one_charge_cannot_rest_on_a_flat_background_and_a_full_generation_can/figures/wave-energy-by-turn.data.json",
    "heard": [],
    "line": "the wave",
