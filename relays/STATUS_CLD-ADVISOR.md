@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M142
-state: M141 sent again after M142, two patches on main's 993375a9b (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): the characters by a hermitian solve and the rank by its gap, processes started afresh and none for one job, the trailing space mended at the spine's generator; level 8's values unchanged; tree verified; 62 gates green. Beside it THE_MIRRORS_INDEX.md, and docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/
-on: level 16, as window2_level16_reading.md fixes it: characters and signs first, expectations pushed before any bundle is solved
+state: M141 sent again after M142, two patches on main's 993375a9b (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/): the characters by a hermitian solve and the rank by its gap, processes started afresh and none for one job, the trailing space mended at the spine's generator; level 8's values unchanged; tree verified; 62 gates green. Beside it THE_MIRRORS_INDEX.md, and docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/; level 16's expectations sent before any bundle of it was solved (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M142_THE_CENSUS_AT_LEVEL_16/)
+on: level 16: the 24 bundles the signs single out, then the control sample of 306
 needs: main to land M141 (its tests must pass on main's machine, which this seat cannot try); a hostile reading of THE_MIRRORS_INDEX.md; main's view on FK2
-next push: the expectations for level 16, or a word that a step of it is out of reach
+next push: what level 16's 24 hold, then the control sample
 
 # cld-advisor — status
 
