@@ -1,0 +1,32 @@
+the card's script: 0 failures
+
+1. parts (meridian phase, longitude phase): multiplicity, for E of dimension 5
+  no.  8, -1 acts as +1:  (0, 0) x1  (1/4, 1/2) x1  (1/2, 0) x2  (3/4, 1/2) x1 | trace of a^2: 1.0
+  no.  9, -1 acts as +1:  (1/4, 1/2) x2  (1/2, 0) x1  (3/4, 1/2) x2 | trace of a^2: -3.0
+  no. 10, -1 acts as +1:  (0, 0) x1  (1/4, 1/2) x1  (1/2, 0) x2  (3/4, 1/2) x1 | trace of a^2: 1.0
+  no. 11, -1 acts as +1:  (0, 0) x2  (1/4, 1/2) x1  (1/2, 0) x1  (3/4, 1/2) x1 | trace of a^2: 1.0
+  no. 12, -1 acts as +1:  (0, 0) x2  (1/4, 1/2) x1  (1/2, 0) x1  (3/4, 1/2) x1 | trace of a^2: 1.0
+  no. 13, -1 acts as +1:  (0, 0) x1  (1/4, 1/2) x2  (3/4, 1/2) x2 | trace of a^2: -3.0
+  no. 14, -1 acts as -1:  (0, 1/2) x1  (1/4, 0) x1  (1/2, 1/2) x1  (3/4, 0) x2 | trace of a^2: -1.0
+  no. 15, -1 acts as -1:  (0, 1/2) x2  (1/2, 1/2) x2  (3/4, 0) x1 | trace of a^2: 3.0
+  no. 16, -1 acts as -1:  (0, 1/2) x1  (1/4, 0) x2  (1/2, 1/2) x1  (3/4, 0) x1 | trace of a^2: -1.0
+  no. 17, -1 acts as -1:  (0, 1/2) x1  (1/4, 0) x2  (1/2, 1/2) x1  (3/4, 0) x1 | trace of a^2: -1.0
+  no. 18, -1 acts as -1:  (0, 1/2) x2  (1/4, 0) x1  (1/2, 1/2) x2 | trace of a^2: 3.0
+  no. 19, -1 acts as -1:  (0, 1/2) x1  (1/4, 0) x1  (1/2, 1/2) x1  (3/4, 0) x2 | trace of a^2: -1.0
+
+2. are 8 and 10 exchanged by an automorphism of G4 that keeps a's class, or by conjugating the numbers?
+   automorphisms with a fixed and b sent into a's class: 16 | no. 8 goes to: {10: 8, 8: 8} | no. 9 stays in every case
+   no. 10 = the complex conjugate of 8: False | values of 8 not whole: [] | of 9: []
+
+3. the rule: F a doublet, exactly two walls, strictly inside the shorter arc
+   bundles found: [('2', 0), ("2''", 2), ("2'", 3), ('2', 9), ("2''", 15), ("2'", 18)]
+   B2041's bundles with one wave: [('2', 0), ("2''", 2), ("2'", 3), ('2', 9), ("2''", 15), ("2'", 18)] | equal: True
+   doublet orbits by number of walls: [(('2', 0), 2), (('2', 4), 4), (('2', 5), 4), (('2', 8), 4), (('2', 9), 2), (('2', 10), 4)]
+
+4. the level: the abelian quotient of the knot's image modulo m, and the characters strictly inside the short arc of the doublet times a character of value -1
+   level 2: order     10, abelian quotient 2, with 2T's three: Z/6, step 1/6, members strictly inside (-1/6, 1/6) about the value -1: 1
+   level 3: order    648, abelian quotient 3, with 2T's three: Z/3, step 1/3, members strictly inside (-1/6, 1/6) about the value -1: 0
+   level 4: order    320, abelian quotient 4, with 2T's three: Z/12, step 1/12, members strictly inside (-1/6, 1/6) about the value -1: 3
+   level 5: order  15600, abelian quotient 1, with 2T's three: Z/3, step 1/3, members strictly inside (-1/6, 1/6) about the value -1: 0
+   level 6: order   6480, abelian quotient 6, with 2T's three: Z/6, step 1/6, members strictly inside (-1/6, 1/6) about the value -1: 1
+   level 8: order  20480, abelian quotient 4, with 2T's three: Z/12, step 1/12, members strictly inside (-1/6, 1/6) about the value -1: 3

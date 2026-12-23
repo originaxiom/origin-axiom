@@ -1,0 +1,19 @@
+the relation found over Z[w]: a W = W b with W = bABa
+the longitude over Z[w], entries (p, q) for p + q w: ((1, -1), (0, 1), (1, 1), (0, 0))
+order of G4: 320
+ok    E1: |G4| = 320
+FAILS E4: L commutes with a in G4
+FAILS E4: L = -a^2 in G4
+ok    -1 is in G4
+pairs of different order-3 units with the relation: 24
+ok    each such pair generates a group of order 24
+FAILS E4: L = -1 in 2T for every such pair
+order of the image in G4 x 2T: 7680
+ok    E1: the image is the whole product, 7680
+classes: 20 | exponent: 20
+ok    the class sums separate all characters
+ok    every character has a whole degree and the squares sum to 320
+ok    the characters are orthonormal
+dimensions: {1: 4, 2: 4, 5: 12}
+ok    E1: dimensions 1 (four), 2 (four), 5 (twelve)
+ok    level4.py's 20 matrices match the 20 exact characters one to one

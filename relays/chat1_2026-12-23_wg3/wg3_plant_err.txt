@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "wg3_orbits.py", line 146, in <module>
+    E4 = [parts4(v) for v in CHI]
+          ~~~~~~^^^
+  File "wg3_orbits.py", line 143, in parts4
+    assert sum(out.values()) == v[idn]; return out
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

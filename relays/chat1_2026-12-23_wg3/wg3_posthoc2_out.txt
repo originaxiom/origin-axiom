@@ -1,0 +1,26 @@
+5. the abelian quotient, order(G) / order(normal closure of [a, b])
+   level  4: order      320 (expected      320), commutator subgroup      80, abelian quotient 4
+ok    order as expected at level 4
+   level  8: order    20480 (expected    20480), commutator subgroup    5120, abelian quotient 4
+ok    order as expected at level 8
+   level 16: order  1310720 (expected  1310720), commutator subgroup  327680, abelian quotient 4
+ok    order as expected at level 16
+   level  3: order      648 (expected      648), commutator subgroup     216, abelian quotient 3
+ok    order as expected at level 3
+   level  9: order   472392 (expected   472392), commutator subgroup  157464, abelian quotient 3
+ok    order as expected at level 9
+   level 12: order   207360 (expected   207360), commutator subgroup   17280, abelian quotient 12
+ok    order as expected at level 12
+ok    2-power levels 4, 8 and 16: Z/4 each
+ok    levels 3 and 9: Z/3 each
+ok    level 12: 12
+
+6. the primes of norm 7: E a representation of SL(2, 7) on functions on the projective line, minus the constants (Steinberg, dimension 7)
+   w = 2: order 336, parts of E {('0', '0'): 1, ('1/7', '4/7'): 1, ('2/7', '1/7'): 1, ('3/7', '5/7'): 1, ('4/7', '2/7'): 1, ('5/7', '6/7'): 1, ('6/7', '3/7'): 1}
+      2 x E x (value -1), rank 14: walls {'1/6': 1, '-1/6': 1}
+ok    order 336 and exactly two walls, +-1/6, once each
+   w = 4: order 336, parts of E {('0', '0'): 1, ('1/7', '3/7'): 1, ('2/7', '6/7'): 1, ('3/7', '2/7'): 1, ('4/7', '5/7'): 1, ('5/7', '1/7'): 1, ('6/7', '4/7'): 1}
+      2 x E x (value -1), rank 14: walls {'1/6': 1, '-1/6': 1}
+ok    order 336 and exactly two walls, +-1/6, once each
+
+0 checks fail
