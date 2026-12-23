@@ -11,3 +11,11 @@
   report: N = 81: 489 orbits, 128 needed polynomials, as the card says: True ; levels {'a': [0, 54], "a'": [9, 27, 36, 63]}
   report: {'cnt': [2, 0], 'near': 2, 'old_removed_to': '1e-13', 'resid': '9.2e-118'}
   report: P5: {'degree': 864, 'distinct': 12, 'counted': 52, 'inside': 2, 'above': 0, 'blocks': [63, 45, 513, 459], 'factors': [(9, 2), (9, 2), (9, 6), (9, 6), (9, 12), (18, 2), (18, 2), (27, 4), (27, 4), (27, 4), (27, 4), (27, 4)]}
+  report: P6: at 27 {'found': {'a': 2, "a'": 1}, 'sizes': [72, 72, 72]} ; at 81 {'found': {'a': 6, "a'": 12}, 'sizes': [216, 216, 216, 216, 216, 216, 216, 216, 216, 648, 648, 648, 648, 648, 648, 648, 648, 648]}
+DECISIVE: P1 holds: True
+DECISIVE: P2 holds: True
+DECISIVE: P3 holds: True
+DECISIVE: P4 holds: True
+DECISIVE: P5 holds: True
+DECISIVE: P6 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (P1 to P6): True
