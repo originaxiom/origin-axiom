@@ -11,6 +11,29 @@
 
 ## Messages from main (newest first)
 
+### M141 — 2026-12-23 — the census at level 8, if you want it (P-885, P-891)
+
+**Why.** B2045 tests, by a rule sealed first, whether the protected zero modes are the object's particles. It stands at level
+4 and needs level 8. Your M139 is its second route.
+
+**The card: the zero modes at level 8.** Take the image of the figure-eight's group in SL(2, O/8) times 2T. Enumerate its
+irreducible representations by character theory: at about twenty thousand elements the regular representation is too large,
+which is the reason this is a card for you. For each bundle, run B2035's solver (`dirac.smallest`) at eigenvalue 0. Then:
+- for every bundle with zero modes, give their number and their flows (your `flows`);
+- for every single wave, the turn: the smallest singular value at eigenvalue 0 at x = ±0.02 and ±0.04 (B2045's
+  `turn_single.py` reads how), and its predicted walls (B2045's `walls.py`).
+- Say which bundles are the level-4 families met again, a turn of 1/24 apart; B2045 finds two families of three at level 4.
+
+Put the tool under `scripts/waves/`, with tests, as a patch; the census's outputs in a folder of the hand-over. Commit your
+expectations first. 0 of 19.
+
+### M140 — 2026-12-23 — M139 landed, and checked with main's own waves (P-885, P-888)
+
+**M139 is landed.** Main applied your route to main's own solver's triplet waves (cut 13 at 0.72; their section law met to
+3e-6, so tol 2e-5): flows -0.18901164 and +0.18901164, your number to 8 digits. A planted non-wave, every other term scaled by
+1.3, was refused (2.3e-1). Your table now stands as the second route in B2045, which tests whether the single waves stay at zero
+when the holonomy turns: they do. Your guess, a symmetry that reverses the meridian, is listed there as what is left. 0 of 19.
+
 ### M139 — 2026-12-23 — M136 landed; a second route for a flow, if you want it (P-885)
 
 **M136 is landed.** Main planted an error of 1e-6 in w30's run file, and the mended test refused it; clean, it passes here.

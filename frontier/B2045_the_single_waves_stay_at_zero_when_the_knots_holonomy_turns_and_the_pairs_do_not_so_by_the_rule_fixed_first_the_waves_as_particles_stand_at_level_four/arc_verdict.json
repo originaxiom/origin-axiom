@@ -1,0 +1,21 @@
+{
+ "id": "B2045",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": ["B2035", "B2037", "B2038", "B2040", "B2041"],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the Dirac operator on the figure-eight complement twisted by the flat bundles of B2038 and B2041, with the meridian's U(1) holonomy turned by exp(2 pi i x)",
+  "object": "the flows of every level-4 zero mode, and which zero modes stay at eigenvalue 0 under the turn, under the rule sealed first (SHA-256 26726533...a0ea)",
+  "reach": "single",
+  "hypotheses": "B2035's collocation solver; the flows by two independent routes (faces of two ideal tetrahedra; the builder's Ford domain); the turn read by the smallest singular value at eigenvalue 0 against the solver's floor; 2' x no. 18's turn by conjugation; level 8 not computed"
+ },
+ "claim_one_line": "THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two routes) leave zero at once, while every single wave (the family doublets, the second wave's kind, the theta of x^2) has flow 0 and stays at eigenvalue 0 for every turn up to 0.04 and beyond, then leaves at a wall; the walls, where a part's cusp frequency reaches zero, are predicted from the cusp phases and found (ten of ten), and the six singles are two continuous zero modes each meeting the level's bundles in the three doublets of 2T; so, by the rule sealed before the run, the reading of the waves as the object's particles stands at level 4 (one protected wave at level 2, six at level 4) and now needs level 8. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}

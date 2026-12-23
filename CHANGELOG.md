@@ -1,5 +1,10 @@
 # Changelog
 
+## S307l B2045: THE SINGLE WAVES STAY AT ZERO WHEN THE HOLONOMY TURNS; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES STAND AT LEVEL FOUR (P-888, P-891) (2026-12-23)
+
+- **B2045** (PROVED for its checks; data-free): the flows of every level-4 zero mode by two independent routes (the family triplet's pair +-0.18901164; every single wave 0), and the turn: every single wave stays at eigenvalue 0 for turns up to 0.04 and beyond, the pairs leave. By the rule sealed in S307k (SHA-256 `26726533...a0ea`, its text now in the arc), the reading stands at level 4 (one protected wave at level 2, six at level 4: two families of three, each through the three doublets of 2T) and needs level 8. The walls where a single can leave zero are predicted from the cusp phases and found, ten of ten. P-891 entered; the floor raised to 891.
+- **The builder's M139** landed (separate commit), checked on main's own waves; **M140** to the builder; **M130** to the web seat (why Q0118 was returned, by both banking seats). Atlas and triage rows; the path page and the status line. Harvest rows 2117 and 2118.
+
 ## S307l M139 LANDED: A SECOND ROUTE TO A WAVE'S FLOW (P-885, P-888; main's M139) (2026-12-23)
 
 - **`scripts/waves/flow.py`:** the flow of any wave on the figure-eight, given by its Fourier terms in the cusp and its

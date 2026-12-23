@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1741 of 1741 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1742 of 1742 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1234)
+## PROVED (1235)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1246,6 +1246,7 @@
 | `B2042` | “THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey the figure-eight group's law under deep parabolic and loxodromic elements to 2e-8 (all 47 for sqrt2 under b^32 and b^32 a^12; 24 of 47 for sqrt6 under b^16 and b^16 a^12), the method validated on the twelfth roots (12 of 12), so all three kinds B2040 named are present; B2041's opposite-pattern wave, its conjugate and its triplet pair carry weight at frequencies whose prime-to-6 part is 91 = 7 x 13 or 133 = 7 x 19, where no form induced from K(i), K(sqrt2) or K(sqrt-2) can (the control in a bundle of the same kind has 4e-12 there), and the four non-Galois extensions, two quartic fields up to isomorphism, carry no character of the wave's type (their units' phases) [corrected 2026-12-23, Review 98], so these waves come from no Hecke character a level of 2 and 3 allows; what they are is open. 0 of 19.” |  | 0 |
 | `B2043` | “REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own findings, each checked on the live tree, were mostly main's, in arcs of the last two days (B2031 to B2042), the path page, the heard ledger and two seat pages, among them a lock clause that main's own mend had put inside a comment, two overclaims in B2042, and three verdicts not amended after their notes; all corrected here, dated; three items to the builder. 0 of 19.” |  | 1 |
 | `B2044` | “THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase 1 and swaps two pairs, its square i on one and -i on the other; no combination of the five is kept, so B2035's count stands; and no element of Spin(10)'s torus times the meridian's bare permutation reproduces the products of its phases round its cycles, even with an extra U(1) (residual 0.167; the control, B2036's own lift, fits to 5e-29); so under the matching reading R uses, B2036's SU(3) x SU(2) x U(1) needs the bare lift as one more choice, as the web seat's A136 argued. 0 of 19.” |  | 0 |
+| `B2045` | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two routes) leave zero at once, while every single wave (the family doublets, the second wave's kind, the theta of x^2) has flow 0 and stays at eigenvalue 0 for every turn up to 0.04 and beyond, then leaves at a wall; the walls, where a part's cusp frequency reaches zero, are predicted from the cusp phases and found (ten of ten), and the six singles are two continuous zero modes each meeting the level's bundles in the three doublets of 2T; so, by the rule sealed before the run, the reading of the waves as the object's particles stands at level 4 (one protected wave at level 2, six at level 4) and now needs level 8. 0 of 19.” |  | 0 |
 
 ## NEGATIVE (388)
 

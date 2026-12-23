@@ -1,0 +1,6 @@
+2'' x level-4 no. 15           s = 7.4e-05 6.2e-01 | flows -0.000000 | conservation 6.4e-11 | 432 s
+2' x level-4 no. 18            s = 7.4e-05 6.2e-01 | flows +0.000000 | conservation 6.4e-11 | 487 s
+3 x level-4 no. 13             s = 7.7e-05 7.7e-05 7.7e-01 | flows -0.189093 +0.189093 | conservation 2.4e-11 | 785 s
+2 x level-4 no. 9              s = 4.4e-05 5.7e-01 | flows +0.000000 | conservation 4.8e-19 | 228 s
+2'' x level-4 no. 2            s = 3.3e-06 7.9e-01 | flows -0.000000 | conservation 1.8e-10 | 57 s
+2' x level-4 no. 3             s = 3.3e-06 7.9e-01 | flows +0.000000 | conservation 1.8e-10 | 57 s

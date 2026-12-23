@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1741** |
-| words of findings prose | **1,607,382** |
+| research arcs with findings | **1742** |
+| words of findings prose | **1,608,834** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1741** (100.0 %) |
+| arcs carrying an authored verdict | **1742** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1234 |
+| PROVED | 1235 |
 | NEGATIVE | 388 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2044`** (546 words, 0 locks)  
-“THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase 1 and swaps two pairs, its square i on one and -i on the other; no combination of the five is kept, so B2035's count stands; and no element of Spin(10)'s torus times the meridian's bare permutation reproduces the products of its phases round its cycles, even with an extra U(1) (residual 0.167; the control, B2036's own lift, fits to 5e-29); so under the matching reading R uses, B2036's SU(3) x SU(2) x U(1) needs the bare lift as one more choice, as the web seat's A136 argued. 0 of 19.”  
-`B2044_the_meridians_own_phases_are_i_minus_i_and_one_so_the_knot_does_not_act_inside_spin10_on_the_sixteen/FINDINGS.md`
+**PROVED — `B2045`** (1452 words, 0 locks)  
+“THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two routes) leave zero at once, while every single wave (the family doublets, the second wave's kind, the theta of x^2) has flow 0 and stays at eigenvalue 0 for every turn up to 0.04 and beyond, then leaves at a wall; the walls, where a part's cusp frequency reaches zero, are predicted from the cusp phases and found (ten of ten), and the six singles are two continuous zero modes each meeting the level's bundles in the three doublets of 2T; so, by the rule sealed before the run, the reading of the waves as the object's particles stands at level 4 (one protected wave at level 2, six at level 4) and now needs level 8. 0 of 19.”  
+`B2045_the_single_waves_stay_at_zero_when_the_knots_holonomy_turns_and_the_pairs_do_not_so_by_the_rule_fixed_first_the_waves_as_particles_stand_at_level_four/FINDINGS.md`
 
 **NEGATIVE — `B1981`** (945 words, 0 locks)  
 “THE CANONICAL ORDER-6 SHELL READ ON FRAME C AT ORDER 30 PICKS NO CLASS (NEGATIVE as sealed, PROVISIONAL: no second computation yet; data-free): averaged over agy-exp's 24-point shell, frame C's rates fall off B1979's menu in both declared readings; the Gramian reading gives m2/m3 rate 0 and m1/m3 rate 1 in every sector (post hoc at higher precision), the linear reading loses the alignment (least diagonal 0.74-0.86), makes the 2-3 mixing order one and depends on the weight (1.6e-2); B1944's washing-out on a finite canonical set”  

@@ -1,0 +1,4 @@
+The builder's route (scripts/waves/flow.py, M139: the Ford domain of the one cusp and its four hemisphere faces), applied by main
+to main's own solver's triplet waves (B2035's collocation, cut 13 at height 0.72; the section law met to 3e-6, so tol 2e-5):
+  flows -0.18901164, +0.18901164   (the builder's own solve: +-0.1890116; main's faces-of-two-tetrahedra route, coarse: +-0.189093)
+A planted non-wave (every other term of the first wave scaled by 1.3) is refused: the section law misses by 2.3e-1.

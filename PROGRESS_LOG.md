@@ -22261,3 +22261,9 @@ looking at main's method. It gives the same value to twelve digits. It works for
 check those flows by two routes.
 
 0 of 19.
+
+## 2026-12-23 — Some waves stay put when the knot is turned (S307l)
+
+**What happened.** A rule for which of the object's waves count as its particles was fixed before the test: a wave counts if a small turn of the knot's one free holonomy cannot remove it. Run, the lone waves stay exactly where they are and the paired waves move off; so the reading passes at the second level, with one protected wave at the first level and six at the second (two families of three, one in each of the family group's three doublets), and it now has to stop growing at the next level. The builder's independent instrument agrees on every number. The web seat is told why its card came back from both banks.
+
+0 of 19.

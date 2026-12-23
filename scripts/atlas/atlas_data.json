@@ -19497,6 +19497,21 @@
    "status": "banked",
    "domain": "dynamics"
   },
+  "B2045": {
+   "slug": "the single waves stay at zero when the knots holonomy turns and the pairs do not so by the rule fixed first the waves as particles stand at level four",
+   "motifs": [
+    "coupling",
+    "figure_eight",
+    "eisenstein"
+   ],
+   "refs": [
+    "L2"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 4,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B204": {
    "slug": "metallic wrt period",
    "motifs": [

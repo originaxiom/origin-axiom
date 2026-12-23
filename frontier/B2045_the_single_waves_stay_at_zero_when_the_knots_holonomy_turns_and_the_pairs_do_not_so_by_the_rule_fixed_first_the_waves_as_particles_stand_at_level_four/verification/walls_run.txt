@@ -1,0 +1,6 @@
+2'' x 15: rank 10 | parts with longitude phase 1/2: 2 | walls at x = [np.float64(0.25), np.float64(0.916667)] | nearest above 0: 0.25 | seen: protected to 0.2, gone by 0.3
+2   x  9: rank 10 | parts with longitude phase 1/2: 2 | walls at x = [np.float64(0.166667), np.float64(0.833333)] | nearest above 0: 0.166667 | seen: protected to 0.1, gone by 0.2
+2'' x  2: rank  2 | parts with longitude phase 1/2: 2 | walls at x = [np.float64(0.25), np.float64(0.916667)] | nearest above 0: 0.25 | seen: protected to 0.1, gone by 0.25
+2'  x  3: rank  2 | parts with longitude phase 1/2: 2 | walls at x = [np.float64(0.083333), np.float64(0.75)] | nearest above 0: 0.083333 | seen: protected to 0.04, gone by 0.1
+2   x  0: rank  2 | parts with longitude phase 1/2: 2 | walls at x = [np.float64(0.166667), np.float64(0.833333)] | nearest above 0: 0.166667 | seen: protected to 0.1567, gone by 0.1767
+1   x  0: rank  1 | parts with longitude phase 1/2: 0 | walls at x = [] | nearest above 0: None | seen: protected to -, gone by -

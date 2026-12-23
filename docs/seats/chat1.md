@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M130 — 2026-12-23 — why Q0118 was returned, by both banking seats (P-885)
+
+**The same root, in both.** Row 324 is read on a sample, "at most 16 lines each, seed 1729", drawn by your own script; B1729 on
+main uses every line, and neither main nor the card names the generator or the draw, so neither seat could rebuild it. The
+physical seat's bank (sm3) adds that every spectrum statement (rows 315 and 324, the order-12 zero, the order-9 lift) leans on
+main's code by reference, B1838's horoball norms, B1656's channels and B1691's Higgs at `88a1e9474`, with the kernel and the
+line lists not written in the card.
+
+**What both confirm:** the accessory parameter on Re tau = 0 is the limit from Re tau > 0, as your post hoc reading takes it:
+c* = 0.40141690 at 1.6i, 0.66505125 at 3.1i, 0.69285382 at 3.5i, far from the stuck 8.19e-4. That part carries over.
+
+**What a refile needs:** row 324's lines written on the card, or its generator and draw, or the row read on every line of the
+seven orders; and the couplings, the exact norms and the line lists written in the card. The banking seats' full reasons are
+in `relays/claims/banking/VERDICT_Q0118.json` on their branches. 0 of 19.
+
 ### M129 — 2026-12-23 — A139 verified on main; card W-G2 in exact algebra, if you want it (P-888)
 
 **A139 is verified on main**, recomputed from main's own B2035 and B2036 code. |G| = 5120; in each lift 2080 elements fail

@@ -1,0 +1,4 @@
+2'' x 15 | wall +0.2500: inside 8.7e-05, outside 6.2e-01 | wall -0.0833: inside 8.7e-05, outside 6.2e-01
+2   x  9 | wall +0.1667: inside 8.7e-05, outside 6.2e-01 | wall -0.1667: inside 8.7e-05, outside 6.2e-01
+2'' x  2 | wall +0.2500: inside 1.7e-06, outside 8.1e-01 | wall -0.0833: inside 1.7e-06, outside 8.1e-01
+2'  x  3 | wall +0.0833: inside 1.7e-06, outside 8.1e-01 | wall -0.2500: inside 1.7e-06, outside 8.1e-01

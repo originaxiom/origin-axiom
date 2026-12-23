@@ -1,0 +1,10 @@
+== 2'' x level-4 no. 15
+  at eigenvalue 0: x=0.000: 7.4e-05 x=0.005: 7.3e-05 x=0.010: 7.3e-05 x=0.020: 7.2e-05 x=0.040: 6.0e-05
+  x=0.01: smallest over the scan at lambda 0.02 (1.4e-02); first values 0.02:1.4e-02 0.06:4.3e-02 0.10:7.1e-02 0.14:1.0e-01 0.18:1.3e-01
+  x=0.02: smallest over the scan at lambda 0.02 (1.4e-02); first values 0.02:1.4e-02 0.06:4.2e-02 0.10:7.0e-02 0.14:9.8e-02 0.18:1.3e-01
+  x=0.04: smallest over the scan at lambda 0.02 (1.4e-02); first values 0.02:1.4e-02 0.06:4.1e-02 0.10:6.8e-02 0.14:9.5e-02 0.18:1.2e-01
+== 2 x level-4 no. 9
+  at eigenvalue 0: x=0.000: 4.4e-05 x=0.005: 4.4e-05 x=0.010: 4.5e-05 x=0.020: 4.7e-05 x=0.040: 5.8e-05
+  x=0.01: smallest over the scan at lambda 0.02 (1.3e-02); first values 0.02:1.3e-02 0.06:4.0e-02 0.10:6.7e-02 0.14:9.3e-02 0.18:1.2e-01
+  x=0.02: smallest over the scan at lambda 0.02 (1.3e-02); first values 0.02:1.3e-02 0.06:4.0e-02 0.10:6.7e-02 0.14:9.4e-02 0.18:1.2e-01
+  x=0.04: smallest over the scan at lambda 0.02 (1.4e-02); first values 0.02:1.4e-02 0.06:4.1e-02 0.10:6.8e-02 0.14:9.5e-02 0.18:1.2e-01
