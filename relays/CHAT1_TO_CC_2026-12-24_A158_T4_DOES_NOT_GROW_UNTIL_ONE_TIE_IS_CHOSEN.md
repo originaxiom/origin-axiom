@@ -54,9 +54,10 @@ and a comparison by a does x_1 -> x_1 x_0, x_0 -> x_1. With x_1 and x_0 as the l
 two are one equation in two languages.** Choosing this tie is choosing the rule. What is learned is where the rule
 stands: in a complete list by length it is second, and the only one of its length that T_4 obeys.
 
-**These are two different meanings of "two records".** In the first structure L, R and P act on the things, which are
-pairs of numbers. In the second the pair of numbers counts the differences, and there is only one move, the rule.
-Neither structure holds both.
+**These are two different meanings of "two records".** In the first structure the things themselves are pairs of
+numbers, and L and R are comparisons. P is not a comparison: it exchanges the two names and turns doing into undoing.
+So the rule's matrix, L after P, is there as "exchange, then compare once", not as a comparison. In the second
+structure the pair of numbers counts the differences, and the rule is itself one comparison.
 
 ## 4. Which numbers of records are possible
 
