@@ -1,0 +1,21 @@
+{
+ "card": "Q0267",
+ "card_commit": "5374cca4cf316c311b6737cafb04e442c599b11b",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended, post hoc",
+ "script": {
+  "path": "relays/chat1_2026-12-24_peer_q0267/q0267_check.py",
+  "sha256": "175777c4f079d239",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-24_peer_q0267/q0267_check.py",
+  "control": "python3 relays/chat1_2026-12-24_peer_q0267/q0267_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "aa06e0ae911828f9"
+ },
+ "note": "Extended, post hoc (this seat's sealed script had a slip of its own; see RUNS): all four decisive parts hold in own code (numpy; exact, but for M6's sectors, rounded from ninth roots; tower.py beside the script, SHA-256 bdbaf9b5f628022f); nothing of the producer's read or run, no code of B2013 to B2017. Kernels are found by sifting through the layers modulo 3^j, closed under cubes and commutators, so each order is exact. M1: |O| = 8, 72, 5832, |G_3| = 216, |G_5| = 52488; K_p as the card writes it. M2: A_243 abelian of order 243, K_27 of order 27, normal, free, 216 orbits; K_p and L^12 generate the quotient of order 9; every relation modulo K_27. M3: the nine blocks of dimension 72, tested on 200 random words and two transversals; C's sectors [26, 23, 23] at (0, 0), (1, 2), (2, 1), else [24, 24, 24]. M4: the active block's traces, with -3^12 in all, +3^12 on (2, 1), 0 on the rest. M5: modulo 729, |H_6| = 2187, derived group 27, quotient [3, 3, 9]; [A, A] (order 3) lies in [C, Z(A)]; the 81 bundles split as 34992 + 17280 + 216. M6: the core's sectors, 27 characters of one type and 54 of the other, [74, 71, 71] for the trivial one. NEW: on every bundle C's trace, taken from its 3 fixed points on O_729, equals its trace on the core, so C's sectors are equal, 17424 each, on the other 52272 dimensions together, as C-freeness requires; its proof is M5. RUNS: the first was stopped (too slow); then M4 failed by this seat's own slip, W_+ and W_- summed over C twice; mended to the card's own definition, the condition unchanged, all hold. One plant that could not fail was replaced. REMARK, on the effect line: P-882's row speaks of the tower modulo 243 and P-630's of the flow on the 3-tower, but neither names these blocks; this card gives the definition that four other cards need. Not checked: the producer's code, control, countercheck, seals; the premises. Known before: O_243, K_27 and Q_216 (PEER_Q0173, Q0180). Not blind to the mass ratios (W-L1); nothing here uses them."
+}

@@ -1,0 +1,23 @@
+{
+ "card": "Q0270",
+ "card_commit": "56247d7688be052b27a6578bdd0d9f83bb4a7c3e",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-24_peer_q0270/q0270_check.py",
+  "sha256": "2d3b8bab8dd4211b",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "sympy",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-24_peer_q0270/q0270_check.py",
+  "control": "python3 relays/chat1_2026-12-24_peer_q0270/q0270_check.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "f6a6cd27bee66abf"
+ },
+ "note": "Extended: the card holds where checked, in own code (numpy, sympy, mpmath; tower.py beside the script, SHA-256 d9ebf966f4c58b44); nothing of the producer's read or run, no code of B2013 to B2017. H1: for k = 3 to 6 the four even sign changes are normalised by L and R, and each point is one sign change of exactly one of the 2 x 9^(k-2) points with a_1 = a_2 = 1 mod 3. BY HAND: K_k is trivial modulo 9, so it keeps a mod 3 and acts faithfully on the quotient. H2: the height's Taylor coefficients to degree 6; BY HAND to every degree, since a_3 needs only halves and the square root of a polynomial equal to 1 at the base point, the coefficient of b^alpha has valuation at least |alpha| - 1. H3: the arithmetic of 2 d + 1 - v_3(d!): 3, 5, 6, 8, 10, 11 (9 is missing too, beyond the card's cut). H4: ker(G_7 -> G_2), by sifting on all 472392 points, exact: ranks 2, 2, 3, 7, 7, |G_7| = 251048476872; cubing has rank 2 from layer 3 to 4 and 7 from 6 to 7. H5: d_1 - d_2 = 6 on the nine bundles (k = 3, 4, 5; N = 3, 9, 27), (72, 75, 69) and (118, 121, 121), 0 at r = 0; on O_27 (x) Weil(3), (5), (9), modulo a prime, W_+(L) commutes with W_-(R) and W_-(L^-1). H6, at 60 digits and not symbolically: tr J = 5 and 18; ln 2 (276 - 52 i) along RRLL's eigenvectors, and below 1e-45 along the normal form. On RL both vanish along the eigenvectors already, so only RRLL shows the cancellation. The card runs r = 2 without printing its index: here it is -6, so the 6's sign is a choice of r. RUNS: one, 95 s, all lines held. REMARK, on the effect line: it ties the normal form to P-775, but does not say which part bears on P-882, nor what bears on P-845, whose row names neither the groups G_k nor Weil bundles. Not checked: why degree d wakes at that level; the trace moments (no values on the card); the card's code, control, countercheck and seals; its premises. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

@@ -1,0 +1,23 @@
+{
+ "card": "Q0272",
+ "card_commit": "1aeefaa5cfeab616faaf2b166f3bb99244e68c36",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-24_peer_q0272/q0272_check.py",
+  "sha256": "c75110ae4f110044",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "sympy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-24_peer_q0272/q0272_check.py",
+  "control": "python3 relays/chat1_2026-12-24_peer_q0272/q0272_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "383d35cadf630a27"
+ },
+ "note": "Extended: both parts hold in own code (python-flint, numpy, sympy); nothing of the producer's read or run, no code of B2013 to B2017. P1: |G_3| = 216 with 270 subgroups in 45 classes, |G_4| = 1944 with 1810 in 100; C and sigma lie in both, rho is well defined; categories (a), (a'), strict (b), (c): 4, 10, 0, 31 and 8, 28, 0, 64. P2: class by class, H <= ker rho iff (a'); [<C>, M_6] iff (a), M_6 the only index-6 class over <C>; over <C>, 6 divides the index iff (a). Categories are decided modulo 2^61 - 1, which certifies every 'not'; the (a) classes, of index 6, 18, 24, 72 and 6, 18, 24, 54, 72, 162, 216, 648, are confirmed over Z. BY HAND, the reason for the card's intertwining on every finite quotient: the sums over C of L and of R agree on the neutral sector (L = R C) and the inverses of rho(L), rho(R) add to 1. So only the converse needs the lists. P3: M_ab = 3, 9, 9, 5, 25, 7 at N = 27, 81, 243, 125, 625, 343, with abelian quotients of 72, 648, 648, 120, 600, 1176 points; the cone itself is larger only at 243 (5832) and 625 (3000). P4: C_{625,ab} is bipartite, 300 + 300, and the minimal polynomial of 20 + 16 cos(pi/25), degree 10, divides det(u - W_6^2) in Z[u]; the gap series. RUNS: one, all lines held; three plants caught. Known before from PEER_Q0104: G_3's classes and the levels 125, 625, 343; G_4 and the levels 27, 81, 243 are new to this seat. REMARK, on the effect line: P-882's row already has 4 of 45 classes modulo 27 and 8 of 100 modulo 81 in the whole's form (B2016's control), so the class counts and category (a)'s are on main, though the card says B2016 did not classify them. New in the card are the split of the rest into (a') and (c) and the two criteria. Both rows hold the 3-tower's settled rate, on which M_ab = 9 at 81 and 243 bears; the effect line does not say so. Not checked: what the card says of B2016 and B2015's texts; its code, control, countercheck and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}
