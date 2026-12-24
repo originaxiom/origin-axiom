@@ -1,0 +1,31 @@
+{
+ "id": "B2053",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B1600",
+  "B1983",
+  "B1687",
+  "B1984",
+  "B2045",
+  "B2050"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the builder's M150 (harvest row 2150): T-MIRRORS-INDEX for every closed run, a proof, read step by step by main",
+  "agy-exp's M90 (harvest row 2149): the four shares, the parity rule and the counts, found blind; the same as main's sealed answer"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the common point's doublet, with a free phase, on the space of every closed run of the moves L, R and the swap with an odd number of swaps",
+  "object": "the net hand of the square-integrable Dirac zero modes on the space's oriented double cover",
+  "reach": "class",
+  "hypotheses": "the swap is a legal move (GM5c, open); no wall; the index theorem of Atiyah, Patodi and Singer"
+ },
+ "claim_one_line": "AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run, and a wave stands on all, half, a third or none of the circle of the one free phase as the run turns the cube by nothing, a quarter, a third or a half; odd sizes never give a quarter turn and even sizes only quarter and half turns; found blind by agy-exp, and the wave equation agrees at 96 of 96 turns on the six runs of sizes 1 to 4",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, nothing chosen)"
+}

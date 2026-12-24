@@ -144,3 +144,19 @@ with the same hand. Counted as the builder counts, one field to one bundle, it c
 
 A hostile reading and a second computation (agy-002, M113); the seven-dimensional question (the web seat, M139); the backgrounds
 in E8 not covered here; and what, if anything, on the object's side stands for the gauge group.
+
+## Added 2026-12-24: the hostile reading, and the seven-dimensional question
+
+**agy-002 read this arc hostilely and computed it again with its own code (M113, harvest row 2147).** The linking formula, the theorem on the classical groups and the
+table of exceptional groups all come out the same. Three qualifications, which this arc takes:
+1. **Section 2 speaks of the connected gauge group.** Where three or more self-dual pieces stand once each in SO(N), a discrete gauge element can give the right- and
+   the left-handed copies opposite signs. For an odd net count that is a discrete anomaly; for an even one it is allowed and forbids the mass. So "vector-like" in section 2 is meant under
+   the connected group.
+2. **"No wall" is a premise of section 2** and not only of the index theorem.
+3. **Three inputs were not counted** in the list of what is put in: no wall; gauge fields that vanish at the cusp's end; and a complex fermion in the adjoint, since
+   seven dimensions have no real one.
+
+**The web seat looked at the seven-dimensional theory itself (A150, harvest row 2152; not recomputed by main).** On general spaces it has two anomalies, one of them of gravity alone. On four
+dimensions times a closed three-space both vanish. The space of this arc has a cusp, and that case is open. Every repair it lists is one more input.
+
+**Nothing new is built on this arc** (P-893): a gauge group put in is a choice, and so is one thread.

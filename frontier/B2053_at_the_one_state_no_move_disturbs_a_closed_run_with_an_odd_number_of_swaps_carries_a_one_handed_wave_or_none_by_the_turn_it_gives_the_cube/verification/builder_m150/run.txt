@@ -1,0 +1,16 @@
+LP       trace 1, order 3 modulo 2: T keeps 1 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = -0.2887 i; ok
+RP       trace 1, order 3 modulo 2: T keeps 1 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = -0.2887 i; ok
+LLP      trace 2, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 0.5000 i; ok
+RRP      trace 2, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 0.5000 i; ok
+LRP      trace 2, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 0.5000 i; ok
+LLLP     trace 3, order 3 modulo 2: T keeps 1 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = -0.6018 i; ok
+LLRP     trace 3, order 3 modulo 2: T keeps 1 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = -0.6018 i; ok
+LRRP     trace 3, order 3 modulo 2: T keeps 1 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = -0.6018 i; ok
+LLLLP    trace 4, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = -0.6248 i; ok
+LLLRP    trace 4, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 0.6248 i; ok
+LLRRP    trace 4, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = -0.6248 i; ok
+LRLRP    trace 6, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 1.0263 i; ok
+LPLPLP   trace 4, order 1 modulo 2: T keeps 4 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 0.8660 i; ok
+LPLLPLP  trace 6, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 1.0263 i; ok
+LLPRPRP  trace 4, order 2 modulo 2: T keeps 2 of the 4 lifts, one with x, y, z of positive real part; tr l = -2.000, tr TT = +2.000, (TT)/l = 0.6248 i; ok
+15 runs, 0 fail

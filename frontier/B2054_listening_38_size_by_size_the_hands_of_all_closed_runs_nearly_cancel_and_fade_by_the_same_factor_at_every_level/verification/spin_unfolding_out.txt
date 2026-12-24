@@ -1,0 +1,14 @@
+mod    3:     1 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: ; the two sectors conjugate to 8e-16
+mod    9:     8 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214-1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.8660 0.8660 0.8660 0.5000; the two sectors conjugate to 2e-15
+mod   27:    72 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214-1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.8660 0.8660 0.8660 0.7071; the two sectors conjugate to 1e-08
+mod    5:    40 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.7893 0.7492 0.7482 0.7445; the two sectors conjugate to 7e-15
+mod    7:    28 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.8290 0.7551 0.6502 0.6005; the two sectors conjugate to 6e-06
+mod   11:    88 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.7758 0.7741 0.7719 0.7647; the two sectors conjugate to 7e-08
+mod   13:   208 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.7925 0.7890 0.7842 0.7732; the two sectors conjugate to 8e-08
+mod   17:   340 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.8187 0.7848 0.7688 0.7639; the two sectors conjugate to 5e-04
+mod   19:   304 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.7586 0.7559 0.7547 0.7473; the two sectors conjugate to 5e-06
+mod   23:   460 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.7768 0.7519 0.7478 0.7471; the two sectors conjugate to 2e-05
+mod   25:  1000 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414213+1.000000i|/2 = 0.866025, turn 35.264 deg; next |.|/2: 0.7893 0.7791 0.7492 0.7482; the two sectors conjugate to 6e-07
+mod   49:  1372 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |1.414214+1.000000i|/2 = 0.866026, turn 35.264 deg; next |.|/2: 0.8290 0.7836 0.7638 0.7594; the two sectors conjugate to 7e-07
+mod   81:   648 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |-1.414214+1.000000i|/2 = 0.866025, turn 144.736 deg; next |.|/2: 0.8660 0.8660 0.8660 0.8426; the two sectors conjugate to 1e-07
+mod  243:  5832 readings; commutes 4e-16, swap^2 = -1 off by 2e-16; leading rate |-1.414213-1.000000i|/2 = 0.866025, turn 144.736 deg; next |.|/2: 0.8660 0.8660 0.8660 0.8426; the two sectors conjugate to 2e-06

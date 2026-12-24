@@ -22369,3 +22369,11 @@ check those flows by two routes.
 **Why it matters.** A single knot cannot tell us how many of anything there are. Picking one was a choice, and this work is meant to have fewer choices, not more.
 
 0 of 19.
+
+## 2026-12-24 — The hand comes with the swap (S307y)
+
+**What happened.** We stopped looking at one knot and asked all closed runs of moves the same question. There is one state that no move disturbs. Seen from it, the moves are the turns of a cube. A run in which the two records change places an odd number of times can carry a wave with one hand, and whether it does depends only on how it turns the cube. This is proved, and a second seat found the same rule without seeing ours. Then we took all the runs together. Counted by size, the hands fade away. Counted each by its own length, they do not: a definite hand is left, and its size is the area of a triangle on a sphere.
+
+**Why it matters.** Matter in nature is one-handed, and until now we got a hand only from one knot that we had picked. Here none is picked. What is put in is short, and its weakest piece is known: that changing the records' places is an allowed move is still an open question.
+
+0 of 19.

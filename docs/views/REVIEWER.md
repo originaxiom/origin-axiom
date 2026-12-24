@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1749** |
-| words of findings prose | **1,617,450** |
+| research arcs with findings | **1752** |
+| words of findings prose | **1,622,126** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1749** (100.0 %) |
+| arcs carrying an authored verdict | **1752** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1240 |
+| PROVED | 1243 |
 | NEGATIVE | 390 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2052`** (958 words, 0 locks)  
-“THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the squares of the cusp's sign sums in the family 1' add to exactly 2N, so at every step along the powers of two a new protected wave appears and their number is infinite; one knot fixes no finite number of them, and only something put in, a fixed gauge group for one, ends the tower”  
-`B2052_on_the_figure_eight_the_protected_waves_have_no_last_level_along_the_powers_of_two_new_ones_come_at_every_step_so_one_knot_fixes_no_finite_number_of_them/FINDINGS.md`
+**PROVED — `B2055`** (1585 words, 0 locks)  
+“ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues is Omega/(2 pi), Omega the area of the spherical triangle of the three directions by which the mirrors act: 5/8 at the common point, 1/8 with the other sign of L; the web seat's theorem, its proof read by main, main's own sum over the runs agreeing at twelve angles”  
+`B2055_all_closed_runs_with_an_odd_number_of_swaps_together_each_by_its_own_length_have_a_hand_and_its_size_is_the_area_of_a_triangle_on_the_sphere/FINDINGS.md`
 
 **NEGATIVE — `B2049`** (727 words, 0 locks)  
 “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons have no hierarchy of their own at levels 5 to 30”  

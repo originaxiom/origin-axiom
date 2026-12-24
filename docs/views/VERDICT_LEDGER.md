@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1749 of 1749 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1752 of 1752 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1240)
+## PROVED (1243)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1252,6 +1252,9 @@
 | `B2050` | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cusp's signs, by the index theorem on the Gieseking quotient; so the protected waves are where the characters say, at least 24 at level 8 and 48 at level 16 with no solver” |  | 0 |
 | `B2051` | “THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none between them; for SU(N), SO(N) and Sp(N) of any rank, adjoint zero modes free of gauge and gauge-gravity anomalies are never one-handed; with the rank-4 wave of level 8 as an SU(4) background exactly one simple group gives matter that is one-handed and consistent, E8, leaving Spin(10) with a 16, where the figure-eight itself leaves Spin(11) with both hands; the first wave gives none in any simple group of rank up to 8; no family is identified and no number compared” |  | 0 |
 | `B2052` | “THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the squares of the cusp's sign sums in the family 1' add to exactly 2N, so at every step along the powers of two a new protected wave appears and their number is infinite; one knot fixes no finite number of them, and only something put in, a fixed gauge group for one, ends the tower” |  | 0 |
+| `B2053` | “AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run, and a wave stands on all, half, a third or none of the circle of the one free phase as the run turns the cube by nothing, a quarter, a third or a half; odd sizes never give a quarter turn and even sizes only quarter and half turns; found blind by agy-exp, and the wave equation agrees at 96 of 96 turns on the six runs of sizes 1 to 4” |  | 0 |
+| `B2054` | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(1/sqrt2); counted by the readings each run leaves in place it is a trace whose two halves are complex conjugate; and on the side where a full turn is -1 the unfolding's stretch has only the eigenvalues 0 and 3 on every orbit at every level, so the slowest rate is exactly sqrt3/2 everywhere” |  | 0 |
+| `B2055` | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues is Omega/(2 pi), Omega the area of the spherical triangle of the three directions by which the mirrors act: 5/8 at the common point, 1/8 with the other sign of L; the web seat's theorem, its proof read by main, main's own sum over the runs agreeing at twelve angles” |  | 0 |
 
 ## NEGATIVE (390)
 

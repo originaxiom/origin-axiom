@@ -1,0 +1,30 @@
+{
+ "id": "B2054",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2053",
+  "B1687",
+  "B1984",
+  "B1986",
+  "B1987",
+  "B1996",
+  "B2008",
+  "B2014"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "every closed run of one size with an odd number of swaps, counted once or by the readings it leaves in place",
+  "object": "the balance of the two hands at the common point",
+  "reach": "class",
+  "hypotheses": "the swap is a legal move (GM5c, open); runs counted by size"
+ },
+ "claim_one_line": "LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(1/sqrt2); counted by the readings each run leaves in place it is a trace whose two halves are complex conjugate; and on the side where a full turn is -1 the unfolding's stretch has only the eigenvalues 0 and 3 on every orbit at every level, so the slowest rate is exactly sqrt3/2 everywhere",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, nothing chosen)"
+}

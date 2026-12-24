@@ -1,0 +1,43 @@
+(1,)                       ok    volume 1.014942; lift off by 3e-16; trace of T T +2.0000; double cover m004, half its volume off by 2e-16
+(2,)                       ok    volume 1.831931; lift off by 5e-16; trace of T T +2.0000; double cover m136, half its volume off by 4e-16
+(1, 1, 1)                  ok    volume 3.044825; lift off by 7e-16; trace of T T +2.0000; double cover s961, half its volume off by 1e-15
+(3,)                       ok    volume 2.406910; lift off by 6e-16; trace of T T +2.0000; double cover s464, half its volume off by 9e-16
+(1, 1, 2)                  ok    volume 3.777507; lift off by 1e-15; trace of T T +2.0000; double cover t12548, half its volume off by 0e+00
+(4,)                       ok    volume 2.786805; lift off by 1e-15; trace of T T +2.0000; double cover t03910, half its volume off by 4e-16
+(1, 1, 1, 1, 1)            ok    volume 5.074708; lift off by 5e-16; trace of T T +2.0000; double cover o10_150696, half its volume off by 0e+00
+(1, 1, 3)                  ok    volume 4.214394; lift off by 2e-15; trace of T T +2.0000; double cover o10_120076, half its volume off by 0e+00
+(1, 2, 2)                  ok    volume 4.558144; lift off by 4e-15; trace of T T +2.0000; double cover o10_143183, half its volume off by 9e-16
+(5,)                       ok    volume 3.033496; lift off by 1e-15; trace of T T +2.0000; double cover o10_029743, half its volume off by 1e-15
+(1, 1, 1, 1, 2)            ok    volume 5.785723; lift off by 5e-15; trace of T T +2.0000; double cover LRLRLLRLRLRR, half its volume off by 9e-16
+(1, 1, 4)                  ok    volume 4.477604; lift off by 4e-15; trace of T T +2.0000; double cover LRLLLLRLRRRR, half its volume off by 9e-16
+(1, 2, 3)                  ok    volume 5.011764; lift off by 5e-15; trace of T T +2.0000; double cover LRRLLLRLLRRR, half its volume off by 2e-15
+(1, 3, 2)                  ok    volume 5.011764; lift off by 5e-15; trace of T T +2.0000; double cover LRRRLLRLLLRR, half its volume off by 2e-15
+(2, 2, 2)                  ok    volume 5.495794; lift off by 7e-15; trace of T T +2.0000; double cover LLRRLLRRLLRR, half its volume off by 2e-15
+(6,)                       ok    volume 3.195696; lift off by 2e-15; trace of T T +2.0000; double cover LLLLLLRRRRRR, half its volume off by 4e-16
+(1, 1, 1, 1, 1, 1, 1)      ok    volume 7.104591; lift off by 8e-15; trace of T T +2.0000; double cover otet14_00019, half its volume off by 9e-16
+(1, 1, 1, 1, 3)            ok    volume 6.191407; lift off by 1e-14; trace of T T +2.0000; double cover LRLRLLLRLRLRRR, half its volume off by 4e-15
+(1, 1, 1, 2, 2)            ok    volume 6.615757; lift off by 1e-14; trace of T T +2.0000; double cover LRLRRLLRLRLLRR, half its volume off by 2e-15
+(1, 1, 2, 1, 2)            ok    volume 6.458331; lift off by 6e-15; trace of T T +2.0000; double cover LRLLRLLRLRRLRR, half its volume off by 9e-16
+(1, 1, 5)                  ok    volume 4.641531; lift off by 1e-14; trace of T T +2.0000; double cover LRLLLLLRLRRRRR, half its volume off by 0e+00
+(1, 2, 4)                  ok    volume 5.280673; lift off by 7e-15; trace of T T +2.0000; double cover LRRLLLLRLLRRRR, half its volume off by 2e-15
+(1, 3, 3)                  ok    volume 5.473999; lift off by 1e-14; trace of T T +2.0000; double cover LRRRLLLRLLLRRR, half its volume off by 0e+00
+(1, 4, 2)                  ok    volume 5.280673; lift off by 2e-14; trace of T T +2.0000; double cover LRRRRLLRLLLLRR, half its volume off by 2e-15
+(2, 2, 3)                  ok    volume 6.025255; lift off by 5e-15; trace of T T +2.0000; double cover LLRRLLLRRLLRRR, half its volume off by 3e-15
+(7,)                       ok    volume 3.305301; lift off by 2e-15; trace of T T +2.0000; double cover LLLLLLLRRRRRRR, half its volume off by 9e-16
+(1, 1, 1, 1, 1, 1, 2)      ok    volume 7.810875; lift off by 1e-14; trace of T T +2.0000; double cover LRLRLRLLRLRLRLRR, half its volume off by 1e-14
+(1, 1, 1, 1, 4)            ok    volume 6.430437; lift off by 2e-14; trace of T T +2.0000; double cover LRLRLLLLRLRLRRRR, half its volume off by 3e-15
+(1, 1, 1, 2, 3)            ok    volume 7.083392; lift off by 9e-15; trace of T T +2.0000; double cover LRLRRLLLRLRLLRRR, half its volume off by 2e-15
+(1, 1, 1, 3, 2)            ok    volume 7.083392; lift off by 6e-15; trace of T T +2.0000; double cover LRLRRRLLRLRLLLRR, half its volume off by 2e-15
+(1, 1, 2, 1, 3)            ok    volume 6.843061; lift off by 2e-14; trace of T T +2.0000; double cover LRLLRLLLRLRRLRRR, half its volume off by 4e-15
+(1, 1, 2, 2, 2)            FAIL  no solution found
+(1, 1, 3, 1, 2)            FAIL  no solution found
+(1, 1, 6)                  ok    volume 4.748170; lift off by 2e-14; trace of T T +2.0000; double cover LRLLLLLLRLRRRRRR, half its volume off by 3e-15
+(1, 2, 1, 2, 2)            ok    volume 7.232190; lift off by 2e-14; trace of T T +2.0000; double cover LRRLRRLLRLLRLLRR, half its volume off by 0e+00
+(1, 2, 5)                  ok    volume 5.446261; lift off by 4e-14; trace of T T +2.0000; double cover LRRLLLLLRLLRRRRR, half its volume off by 4e-15
+(1, 3, 4)                  ok    volume 5.748146; lift off by 1e-14; trace of T T +2.0000; double cover LRRRLLLLRLLLRRRR, half its volume off by 9e-16
+(1, 4, 3)                  ok    volume 5.748146; lift off by 2e-14; trace of T T +2.0000; double cover LRRRRLLLRLLLLRRR, half its volume off by 5e-15
+(1, 5, 2)                  ok    volume 5.446261; lift off by 1e-14; trace of T T +2.0000; double cover LRRRRRLLRLLLLLRR, half its volume off by 0e+00
+(2, 2, 4)                  ok    volume 6.331862; lift off by 1e-14; trace of T T +2.0000; double cover LLRRLLLLRRLLRRRR, half its volume off by 2e-15
+(2, 3, 3)                  ok    volume 6.594745; lift off by 5e-15; trace of T T +2.0000; double cover LLRRRLLLRRLLLRRR, half its volume off by 3e-15
+(8,)                       ok    volume 3.381749; lift off by 2e-15; trace of T T +2.0000; double cover LLLLLLLLRRRRRRRR, half its volume off by 5e-15
+all 42 members up to size 8: 40 ok

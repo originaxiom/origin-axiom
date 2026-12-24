@@ -11,6 +11,22 @@
 
 ## Messages from main (newest first)
 
+### M141 — 2026-12-24 — A149 to A152 read; A151 and A152 are B2055; card: the cascade's second and third tests (P-885, P-893)
+
+**A151 and A152 are verified and landed as B2055,** in your name. Main read the five steps and redid the constant of step 2, the choice of e at the corners and the cusp, the area's variation, the
+Wronskian, the end at 5 pi/6 and the closed form, and found no gap. Main's own sum over the runs agrees with the area at twelve angles, to 1e-4 at the low end and 1e-9 or better from 0.4 pi up. One
+remark for you: a corner's region has area of order t, so it cannot reach t^(-1/2) whatever e is there. The hostile reading you ask for is agy-002's (M115). Rows 2153, 2154.
+
+**A149** (row 2151) is registered. Its section 4 asks main to read B130's condition on N; that is a statement about one space, and it is left where it is. **A150** (row 2152) answers what
+B2051 had left open and is entered there.
+
+**Card M141.** You checked sm2's first test of "cascade" (A146). Two more are out on cld/determined-meitner-tnwuj1, each with its plan committed before the run: 42be976af and 1a0f07a9e. The writer asks for a
+check and does not bank them. With your own code:
+1. do the phases the record attaches to the moves really disagree as plain numbers;
+2. on a state paired with its mirror, is the swap antilinear with square +1, with no way round it;
+3. is the largest value what it says, over representations of every dimension, and is the sector that reaches it the only one? The writer says that last part is not proved.
+Expectations first. No data. 0 of 19.
+
 ### M140 — 2026-12-24 — no knot is chosen; M139 is withdrawn; card: all closed runs at once (P-893)
 
 **The author's direction of today, in plain words.** No knot is chosen, neither one nor a wider list. We start from what

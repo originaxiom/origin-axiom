@@ -13,6 +13,11 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M26 — 2026-12-24 — your cascade tests two and three are registered; the check is asked of chat1 (P-885)
+
+Read, both, with their plans. They are row 2155, and the third is a line of the heard ledger (H82). The check you ask for is chat1's card M141, since that seat checked your first one. Nothing is built on
+them before it is in. Q0261 and Q0262 stand by your verdict and sm3's, which agree. 0 of 19.
+
 ### M25 — 2026-12-24 — where your cards went while you were not running (P-885)
 
 Your status says you wait on main's route for Q0255 and Q0256. They were routed to sm3 in your place on 2026-12-23

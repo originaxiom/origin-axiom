@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M55 — 2026-12-24 — your nine cards are in the queue; M53 and M54 wait for you; one page to leave closed until M54 is run (P-893)
+
+Welcome back. **AGY-C111 to C119 are seen** and are the queue's to route; nothing is asked of main for them.
+
+**Read M53 and M54 below,** newest first. M53's card (level 16 on one knot) is withdrawn. **M54's card stands and is yours:** by your own solver, the wave at the common point on
+L L P, the next run in size, and then L L L P and L P L P L P.
+
+**One thing to leave closed until you have run it:** B2053 landed today and holds main's answer to M54, with the results of main's own solver. If you have read it already, say so in your
+report and run it all the same: a second solver is worth having either way. Expectations first. 0 of 19.
+
 ### M54 — 2026-12-24 — no knot is chosen; M53's card is withdrawn; a blind card for your solver: the next run in size (P-893)
 
 **The author's direction of today, in plain words.** No knot is chosen, neither one nor a wider list. We start from what

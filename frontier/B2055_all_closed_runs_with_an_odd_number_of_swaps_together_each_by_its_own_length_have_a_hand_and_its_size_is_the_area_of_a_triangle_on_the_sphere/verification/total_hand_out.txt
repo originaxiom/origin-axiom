@@ -1,0 +1,13 @@
+A = 0.22 pi: from the runs +0.691085   from the area 0.691004   difference in size 8.1e-05   (103359 runs; beyond t = 2: +1.6e-01)
+A = 0.25 pi: from the runs +0.625011   from the area 0.625000   difference in size 1.1e-05   (103359 runs; beyond t = 2: +7.5e-02)
+A = 0.30 pi: from the runs +0.543659   from the area 0.543659   difference in size 4.6e-07   (103359 runs; beyond t = 2: +2.0e-02)
+A = 0.35 pi: from the runs +0.480167   from the area 0.480167   difference in size 2.2e-08   (103359 runs; beyond t = 2: +4.9e-03)
+A = 0.40 pi: from the runs +0.426208   from the area 0.426208   difference in size 1.1e-09   (103359 runs; beyond t = 2: +1.1e-03)
+A = 0.45 pi: from the runs +0.377963   from the area 0.377963   difference in size 3.0e-11   (103359 runs; beyond t = 2: +2.2e-04)
+A = 0.55 pi: from the runs +0.290999   from the area 0.290999   difference in size 1.3e-11   (103359 runs; beyond t = 2: +6.4e-06)
+A = 0.60 pi: from the runs +0.250000   from the area 0.250000   difference in size 4.4e-11   (103359 runs; beyond t = 2: +8.9e-07)
+A = 0.65 pi: from the runs +0.209479   from the area 0.209479   difference in size 7.3e-12   (103359 runs; beyond t = 2: +1.1e-07)
+A = 0.70 pi: from the runs +0.168412   from the area 0.168412   difference in size 1.7e-11   (103359 runs; beyond t = 2: +1.1e-08)
+A = 0.75 pi: from the runs +0.125000   from the area 0.125000   difference in size 6.0e-12   (103359 runs; beyond t = 2: +7.7e-10)
+A = 0.80 pi: from the runs +0.073792   from the area 0.073792   difference in size 1.0e-11   (103359 runs; beyond t = 2: +2.4e-11)
+largest difference in size, at 12 angles: 8.1e-05

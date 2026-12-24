@@ -19630,7 +19630,7 @@
    ],
    "refs": [],
    "obstacle": "gauge_dict",
-   "obstacle_conf": 20,
+   "obstacle_conf": 26,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -19647,6 +19647,48 @@
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "topology"
+  },
+  "B2053": {
+   "slug": "at the one state no move disturbs a closed run with an odd number of swaps carries a one handed wave or none by the turn it gives the cube",
+   "motifs": [
+    "choice",
+    "figure_eight",
+    "trace_map",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "S4"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2054": {
+   "slug": "listening 38 size by size the hands of all closed runs nearly cancel and fade by the same factor at every level",
+   "motifs": [
+    "metallic",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2055": {
+   "slug": "all closed runs with an odd number of swaps together each by its own length have a hand and its size is the area of a triangle on the sphere",
+   "motifs": [
+    "choice",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B205": {
    "slug": "metallic quantum trace map",

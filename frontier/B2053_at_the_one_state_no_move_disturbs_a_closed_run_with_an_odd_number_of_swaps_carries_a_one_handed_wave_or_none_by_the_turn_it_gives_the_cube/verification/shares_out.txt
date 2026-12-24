@@ -1,0 +1,13 @@
+size  1:    1 members; share of the circle: 1/3 on 1; mean 0.3333
+size  2:    1 members; share of the circle: 1/2 on 1; mean 0.5000
+size  3:    2 members; share of the circle: 1 on 1, 1/3 on 1; mean 0.6667
+size  4:    2 members; share of the circle: 1/2 on 1, 0 on 1; mean 0.2500
+size  5:    4 members; share of the circle: 1/3 on 3, 0 on 1; mean 0.2500
+size  6:    6 members; share of the circle: 1/2 on 3, 0 on 3; mean 0.2500
+size  7:   10 members; share of the circle: 1 on 1, 1/3 on 7, 0 on 2; mean 0.3333
+size  8:   16 members; share of the circle: 1/2 on 9, 0 on 7; mean 0.2812
+size  9:   30 members; share of the circle: 1 on 4, 1/3 on 19, 0 on 7; mean 0.3444
+size 10:   52 members; share of the circle: 1/2 on 25, 0 on 27; mean 0.2404
+size 11:   94 members; share of the circle: 1 on 7, 1/3 on 63, 0 on 24; mean 0.2979
+size 12:  172 members; share of the circle: 1/2 on 87, 0 on 85; mean 0.2529
+limits, uniform on the 12 rotations of one parity: odd sizes 1/12, 8/12, 3/12 for shares 1, 1/3, 0 (mean 11/36); even sizes 6/12, 6/12 for 1/2, 0 (mean 1/4)

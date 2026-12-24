@@ -1,0 +1,7 @@
+LP           share by the rule 0.333, found 0.375; alike 16 of 16; least angle inside <= 7e-06, outside >= 0.72; the second >= 0.77; 208 modes
+LLP          share by the rule 0.500, found 0.500; alike 16 of 16; least angle inside <= 4e-06, outside >= 0.67; the second >= 0.77; 386 modes
+LPLPLP       share by the rule 1.000, found 1.000; alike 16 of 16; least angle inside <= 1e-05, outside >= -; the second >= 0.79; 630 modes
+LLLP         share by the rule 0.333, found 0.375; alike 16 of 16; least angle inside <= 5e-06, outside >= 0.63; the second >= 0.70; 557 modes
+LPLPLLP      share by the rule 0.500, found 0.500; alike 16 of 16; least angle inside <= 6e-06, outside >= 0.59; the second >= 0.66; 838 modes
+LLLLP        share by the rule 0.000, found 0.000; alike 16 of 16; least angle inside <= -, outside >= 0.61; the second >= 0.64; 804 modes
+rule and solver alike at 96 of 96 turns; 6 runs solved of 6; 73 s

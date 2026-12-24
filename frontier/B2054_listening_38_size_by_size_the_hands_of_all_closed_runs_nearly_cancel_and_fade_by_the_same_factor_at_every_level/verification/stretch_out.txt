@@ -1,0 +1,10 @@
+mod  5, leaf  3:   40 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 4e-15, 3 on 54 of 80; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 3e-15
+mod  7, leaf  5:   28 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 4e-15, 3 on 38 of 56; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 1e-15
+mod  9, leaf  7:    8 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 2e-15, 3 on 12 of 16; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 9e-16
+mod 11, leaf  9:   88 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 5e-15, 3 on 118 of 176; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 4e-15
+mod 27, leaf 25:   72 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 6e-15, 3 on 98 of 144; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 3e-15
+mod  7, leaf  4:   64 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 6e-15, 3 on 86 of 128; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 3e-15
+mod  8, leaf  6:   48 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 4e-15, 3 on 64 of 96; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 3e-15
+mod 10, leaf  6:  144 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 7e-15, 3 on 192 of 288; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 4e-15
+mod 13, leaf  6:  196 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 9e-15, 3 on 262 of 392; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 4e-15
+mod 12, leaf  0:   48 readings; K^3 = -1 off by 5e-16; W*W in {0, 3} off by 4e-15, 3 on 64 of 96; spectral radius 1.732051; without the doublet W*W in {1, 4} off by 2e-15

@@ -1,0 +1,5 @@
+the moves generate 24 elements up to sign (the cube's 24 rotations: S4)
+lifts multiply: 0 of 400 fail; order kept on 4 of 4
+level of the action on the pair modulo sign: (4, 96)
+orders of L, R, P up to sign: [4, 4, 2] ; |traces|: [np.float64(1.4142), np.float64(1.4142), np.float64(0.0)]
+|traces| of (T, S, TS): the theta pair (np.float64(1.41421), np.float64(0.0), np.float64(1.0)) ; the common point with L, and the turn of the square made of L and R (np.float64(1.41421), np.float64(0.0), np.float64(1.0)) (np.float64(1.41421), np.float64(0.0), np.float64(1.0))

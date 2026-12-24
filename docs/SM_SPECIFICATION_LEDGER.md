@@ -894,3 +894,24 @@ draft (`relays/THE_COUNT_2026-11-30_DRAFT.md`), not here.*
 - **Reviews 87 to 93 (B2013, B2018–B2023).** These are process arcs. Main's own faults they found were corrected in place,
   B533's "all five matrices are conjugate" among them.
 - **What this does not supply.** Any of the nineteen, still.
+
+## Currency note — 2026-12-24, through B2055 (the dictionary line, the waves of one knot, the first sealed comparison, the swap's hand)
+
+*Added at S307y's landing (the doc-currency gate: this ledger lagged 32 arcs). The window is B2024–B2055, read by their one-line claims against this
+ledger's rows.*
+
+- **Still none of the nineteen, and one comparison made.** B1949's relations between leptons and down quarks were compared with data on 2026-12-23, by a rule
+  sealed before the look, and failed at both orders (B2049). So "none compared with data", which the notes above say, was true until that day.
+- **Leptons and down quarks.** Gauge invariance leaves the 24 points of order 5 one family matrix for the two blocks, in the ratio -2 to 3, and the zero point
+  separates them (B2029). Acting on all the matter alike, the two are one matrix again (B2034). What separates the lepton sector is still owed.
+- **The up sector** closes at level 5 only where it sees the zero point alone (B2030); high in the cusp the two family matrices become one (B2031); nothing on the
+  record fixes the zero point's weight (B2032). Masses and angles fall by the generations' charges under one shift of the modulus (B2033), with the modulus still an input.
+- **The waves of one knot (B2035–B2042, B2044–B2048, B2050, B2052).** One exact zero mode with no parameter has the figure-eight's group as its exact symmetry
+  group. Its sixteen kin read as a generation cost one more choice (B2036, B2044). The protected waves read as the particles fell (B2048), and their number has no last level
+  (B2052): no number of generations comes from them.
+- **Matter of one hand (table A2: every field a left-handed Weyl fermion).** This is the row the last arcs bear on. With a gauge group put in by hand, one-handed waves
+  of one knot stand free of anomalies in E8 alone (B2051, with three qualifications). With no knot picked, a closed run of moves with an odd number of swaps carries a one-handed wave
+  or none (B2053), and all runs together, each by its own length, have a hand (B2055), given that the swap is a legal move. None of these waves is shown to be matter. Whether that
+  hand can stand in for the choice of one half of the exterior algebra (B1952) is asked (P-894).
+- **Reviews 94 to 98 (B2024, B2026–B2028, B2043)** and the listening arc B2025 change no row.
+- **What this does not supply.** Any of the nineteen, still.

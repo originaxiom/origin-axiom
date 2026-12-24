@@ -1,5 +1,15 @@
 # Changelog
 
+## S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)
+
+- **B2053** (PROVED; no thread chosen): at the common point, a closed run with an odd number of swaps carries a one-handed wave or none, by the turn it gives the cube: on all, half, a third or none of the circle of the free phase for no turn, a quarter, a third, a half. The index theorem of B2050 for every such run is the builder's (M150); agy-exp found the shares blind (M90), the same as main's sealed answer; main's own solver of the wave equation agrees at 96 of 96 turns on the six runs of sizes 1 to 4.
+- **B2054** (PROVED; Listening 38): over all runs of one size the hands nearly cancel; the balance has a closed form and shrinks by sqrt3/2 at every move, the same at every level.
+- **B2055** (PROVED): each run weighed by its own length, all of them together have a hand; its size is the area of a triangle on the sphere over 2 pi, 5/8 at the common point and 1/8 with the other sign of L. The web seat's theorem (A151, A152), its proof read step by step by main; main's own sum over the runs agrees at twelve angles.
+- **P-894 opened**: whether that hand can stand in for the older road's "matter is one half and not both". Main's expectation is sealed before any code (SHA-256 24fd5c445a0d68c698177179c17577a9e5c4ee8a7a1117f251907d8f5c8043db) and the question is asked blind of agy-exp (M91).
+- **The harvest**: rows 2147 to 2155 (agy-002's M113, agy-exp's M89 and M90, the builder's M150, the web seat's A149 to A152, sm2's second and third cascade tests); pins moved; heard lines H79 to H82.
+- **B2051 qualified** by agy-002's hostile reading and by the web seat's look at the seven-dimensional theory; **B2050's** citation checked on the paper by the builder.
+- Notes M115 (agy-002), M91 (agy-exp), M55 (agy), M151 (the builder), M141 (the web seat), M26 (sm2).
+
 ## S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)
 
 - **P-893, the author's direction in plain words**: no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves, and listens to what they leave standing; every new line lowers the number of choices put in, and says the number. The path page carries it first; the floor raised. Of the arcs B2035 to B2051, 16 of 17 were on one thread.

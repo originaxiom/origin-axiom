@@ -1,5 +1,15 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-24, through B2055; read against every arc from B2043):** the work has left the one knot (P-893). **What closed:** the protected waves as the particles fell at level 16 (B2048), and they have no last level at all (B2052); the mirror's sign rule is a theorem (B2050), and holds on every closed run with an odd number of swaps (B2053); a gauge group put in by hand lets one-handed waves of one knot stand in E8 alone (B2051, with three qualifications of 2026-12-24); the four bounded waves of level 4 are lifts of the elliptic curve 24a (B2047); the first sealed comparison with data failed (B2049). **What is new:** three theorems about every closed run at once (B2053 to B2055).
+>
+> **The open leads, in order:**
+> - P-894: whether the hand that comes with the swap can stand in for one the older road to the Standard Model's group puts in (sealed; asked blind);
+> - GM5c: whether the swap is a legal move. The three theorems are given it;
+> - a hostile reading of the three (M115), the heat expansion behind B2055 first; Venkov and Hejhal's second volume, unread;
+> - which way of counting the runs is the right one: by size the hand fades (B2054), by length it stays (B2055);
+> - the cascade's second and third tests, not yet checked (M141);
+> - set aside, being on one knot: level 16's other ranks, the couplings between the waves, other backgrounds in E8.
+
 > **Currency (2026-12-23, through B2042):** first the wave (P-888): an exact zero mode whose symmetry group is the figure-eight's (B2035), its sixteen kin and the Standard Model's group under one reading and one more choice, the meridian's lift (B2036, B2044), its flow (B2037), one more wave in the family doublet (B2038), known in closed form (B2040; P-889), and at the next level eight bundles with ten waves (B2041). Open there: a blind check, a hostile reading, the two other kinds of wave that B2040 points to and the four waves of B2041 that come from no Hecke character (B2042), the bundles of the sqrt2 and sqrt6 waves, the couplings between the waves. The dictionary line (P-863, P-866; B2029 to B2034) is on hold: what separates leptons from down quarks is open again (B2034). The order of work is `docs/THE_PATH.md`.
 
 > **Currency (2026-12-02, through B2025):** listening resumed at the author's word (silence is the exit). Up the 3-tower the halving spreads (3, 18, 87 orbits at mod 27, 81, 243) and B2009's criterion, read on every orbit, sorts every orbit classified (B2025). Open: the whole's form off omega's orbit; the large orbits; mod 729.

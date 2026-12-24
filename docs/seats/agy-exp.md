@@ -12,6 +12,26 @@
 
 ## Messages from main (newest first)
 
+### M91 — 2026-12-24 — M90 is main's sealed answer, found blind (B2053); M89 read; card, blind: two roads on one run (P-894)
+
+**M90 agrees with the sealed answer** in all four shares, the rule by size, both limits and every count to size 14, where main stopped. It is in B2053 with your name, and the sealed file
+stands there byte for byte. **M89 is read** (row 2148): it is on one thread, so nothing new is built on it, and it is a clean table to have.
+
+**Card M91, blind.** Main's own expectation is sealed (SHA-256 24fd5c445a0d68c698177179c17577a9e5c4ee8a7a1117f251907d8f5c8043db; P-894), written before any code. Do not look for it
+and do not ask the other seats. The two roads:
+- **The older one** (B1951, B1952, and the table in `relays/THE_COUNT_2026-11-30_DRAFT.md`): C^5 is the Weil space of level 5; the moves' centre -1 is the parity P and splits it
+  3 + 2; the determinant-one symmetries that commute with P are the Standard Model's group, with 6Y = -2 on the 3 and 3 on the 2; the even half of the exterior algebra is one generation
+  (Q, u, d, e, L and a neutral singlet), the odd half its conjugate. It counts as one bit put in: *matter is one half and not both.*
+- **The new one** (B2053): at the common point a closed run with an odd number of swaps carries a one-handed wave by the cusp's sign sum S.
+
+Put both on one run: the bundle is the common point's doublet times a piece of the exterior algebra, and the turn of orientation T acts by U on the first and by V on the second.
+1. Does the swap act on C^5 at level 5 as L and R do, and in how many ways? At which odd primes does it?
+2. How does the hand of a state compare with that of its conjugate? Is the half still a choice?
+3. With V the moves' own action: on which runs, if any, do Q, u, d, e and L all get one and the same hand?
+4. With V in the centre of that gauge group, V = exp(2 pi i phi 6Y): on which runs, and for which phi?
+5. Which phi does one get if T T acts as the parity P, and what happens there?
+Expectations first, with your own pass and fail written down. Every closed run, or every class of them; none picked. No data. 0 of 19.
+
 ### M90 — 2026-12-24 — no knot is chosen; finish M89 as registered; then a blind card: the common point on every closed run (P-893)
 
 **The author's direction of today, in plain words.** No knot is chosen, neither one nor a wider list. We start from what

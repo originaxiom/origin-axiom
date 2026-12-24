@@ -15,7 +15,11 @@ no step of `docs/THE_ROADMAP_2026-12-01.md`, which only the author changes; it s
 what they leave standing. A knot is a closed run of moves: a history, not a thing to pick; a wider list of knots would be one more
 choice. Each new line says how many choices it puts in, and lowers the number. Items 2 and 3 were read on one thread. They stay as
 what that road gave and cost (its protected waves have no last level, B2052; charging them needs a group put in, B2051), and nothing
-new is built on them. First on the new line: the one state no move disturbs, asked of every closed run at once (P-893).
+new is built on them. **Answered first on the new line:** at the one state no move disturbs, every closed run with an odd number of swaps
+carries a one-handed wave or none, by the turn it gives a cube (B2053). Size by size their hands nearly cancel (B2054). Each weighed by its
+own length, all of them together have a hand, and its size is an area (B2055). Put in: that the swap is allowed, which is open; the state looked
+at; a wave with spin; two signs. **Next:** whether this hand can stand in for one that item 1's structure puts in by choice, that matter is one half and not
+both (P-894).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -52,6 +56,7 @@ new is built on them. First on the new line: the one state no move disturbs, ask
 | **7. The dynamics** (S01) | an explicit classical action exists on m004 (Q0244, unbanked); charged stationary states with the gauge field frozen (Q0205 to Q0207, VERIFIED 2026-12-22); no static slice with ordinary gravity (Q0193); for the wave of B2035 the condition is solved: one charge cannot rest on a flat background, balanced charges can (B2037) | minimising the classical energy to choose a vacuum; static charged states on an exactly flat joined connection; the leading vacuum energy in the cusp as what picks 3 + 2 (B2036, provisional) | the group, the matter, the metric, time | the magnetic equation: the current must be orthogonal to every flat deformation | the conditions fail on every state, which refutes S01 there |
 | **8. The fourth dimension** | the object supplies none; the cone over it is a flat vacuum (B1708); the extension is priced at four choices (Q0159) | signature from the holonomy as physical spacetime; dimension from untyped graph rules | four choices | priced for milestone 1; reopened only by row 7 | — |
 | **9. The unit** (C09) | the absolute unit is unobtainable (P-719); within-sector mass ratios run by at most 12 % in log (B1718) | a mass scale from the volume | the scale of comparison | bound the mixing's running the same way, then price C09 as a tolerance | the bound is not small |
+| **10. The hand that comes with the swap** (P-893, P-894) | at the common point, on every closed run with an odd number of swaps: a one-handed wave or none, by the run's turn of the cube (B2053); all of them together, each by its own length, have a hand whose size is an area (B2055) | the sum over all runs of one size as a source of a hand: it fades at every level (B2054); one knot as the source of a number of waves: it has no last level (B2052) | that the swap is a legal move (GM5c); the state looked at; a wave with spin; the signs of the two lifts | whether it stands in for "one half and not both" in question 2 (P-894, sealed and asked blind); a hostile reading of the three theorems | the hands cancel, or do not make a consistent set of matter; or the swap turns out not to be allowed |
 
 ## What the full read found that the record did not say
 

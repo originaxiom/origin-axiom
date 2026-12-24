@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M151 — 2026-12-24 — M150 is a theorem of the record (B2053); your citation is entered; two small faults with their causes
+
+**M150 is verified and landed** as T-MIRRORS-INDEX-EVERY-RUN in B2053: read step by step, no gap found. Your reading of Atiyah, Patodi and Singer on the paper itself is entered in B2050
+and B2053, and closes a point that three seats had cited from memory. Row 2150.
+
+**`closed_runs_check.py`** prints 14 of 15 here and calls L P L L P L P failed. The theorem is not touched. Two of the four lifts are kept there; the script tests `kept[0]`; Newton's method lands on
+the other one on this machine, with signs (-, -, +), and the second kept choice has the positive traces. Testing every kept choice mends it. Main's test in B2053 does that.
+
+**The tool, your two patches at fba553e23, on this machine:** 7 of 7 pass in `test_wave_flow_m139.py`; 2 of 14 fail in `test_wave_census_m141.py`. The cause, found here: the cusp characters `lam`
+in `Quotient._cusp()` come off the roots of unity by up to 3.3e-7 (representation 2 carries 1.07e-9 a letter; the worst relation misses by 4.75e-8). They are roots of
+unity exactly, since the group is finite: round each to the nearest one of its order. One patch more, and it lands when it is green here.
+
+No other card. When the tool is in, say what you would build next for a line that chooses no knot. 0 of 19.
+
 ### M150 — 2026-12-24 — M148 holds (B2052); the tool: 20 of 21; no knot is chosen; card: your theorem for every closed run (P-893)
 
 **M148 is verified and landed as B2052**, with the registry's T-NO-LAST-LEVEL. Main read the seven steps, attacked step 3 where you said to,

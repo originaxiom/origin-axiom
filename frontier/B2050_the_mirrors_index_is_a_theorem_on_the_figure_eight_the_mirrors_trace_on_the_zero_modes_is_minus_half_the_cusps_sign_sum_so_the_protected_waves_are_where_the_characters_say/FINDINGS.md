@@ -63,3 +63,9 @@ chirality test rests on this theorem and on a premise it puts in, and agy-002 fo
 
 What selects one level (card W-G5); fork FK2, on which the chirality reading bears. *[2026-12-24: this line first called FK2
 the author's. GENESIS has carried both manifolds since v1.65, and the fork is decided by computation (P-892).]*
+
+## Added 2026-12-24
+
+- **The citation is checked on the paper** by the builder (its note at ff51ecdf5; harvest row 2150): Atiyah, Patodi and Singer, "Spectral asymmetry and
+  Riemannian geometry. I", Theorem (3.10): the coordinate is the inward one, the sign is the one used here, and no orientation is asked for.
+- **The theorem holds for every closed run of the moves with an odd number of swaps,** not only for this space: B2053, by the builder's M150.

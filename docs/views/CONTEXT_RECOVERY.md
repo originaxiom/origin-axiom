@@ -17,7 +17,11 @@
 what they leave standing. A knot is a closed run of moves: a history, not a thing to pick; a wider list of knots would be one more
 choice. Each new line says how many choices it puts in, and lowers the number. Items 2 and 3 were read on one thread. They stay as
 what that road gave and cost (its protected waves have no last level, B2052; charging them needs a group put in, B2051), and nothing
-new is built on them. First on the new line: the one state no move disturbs, asked of every closed run at once (P-893).
+new is built on them. **Answered first on the new line:** at the one state no move disturbs, every closed run with an odd number of swaps
+carries a one-handed wave or none, by the turn it gives a cube (B2053). Size by size their hands nearly cancel (B2054). Each weighed by its
+own length, all of them together have a hand, and its size is an area (B2055). Put in: that the swap is allowed, which is open; the state looked
+at; a wave with spin; two signs. **Next:** whether this hand can stand in for one that item 1's structure puts in by choice, that matter is one half and not
+both (P-894).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -44,24 +48,27 @@ new is built on them. First on the new line: the one state no move disturbs, ask
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1749 |
-| … PROVED | 1240 |
+| arcs with a verdict file | 1752 |
+| … PROVED | 1243 |
 | … NEGATIVE | 390 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 893 |
-| … “QUEUED” | 314 |
+| register points | 894 |
+| … “QUEUED” | 315 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 559 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2146 |
+| harvest rows (the last number) | 2155 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
+| B2054 | PROVED | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(…” |
+| B2053 | PROVED | “AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run,…” |
 | B2052 | PROVED | “THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the squares of the cusp's sign sums in the family 1'…” |
 | B2051 | PROVED | “THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none…” |
 | B2050 | PROVED | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cus…” |
@@ -71,16 +78,14 @@ new is built on them. First on the new line: the one state no move disturbs, ask
 | B2046 | PROVED | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the…” |
 | B2045 | PROVED | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two r…” |
 | B2044 | PROVED | “THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase…” |
-| B2043 | PROVED | “REVIEW 98 ENTERED: NINE OF NINE PLANTS CAUGHT, AND TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 9731bb07e..850bc8eab caught all nine sealed plants and reported one clean part; their own…” |
-| B2042 | PROVED | “THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey…” |
-| B2041 | PROVED | “AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irred…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 119)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 120)
 
+- **P-894** (LEAD, 2026-12-24) — “DOES THE HAND THAT COMES WITH THE SWAP STAND IN FOR ONE THE OLDER ROAD PUTS IN? (main's proposal, taken by the author): the older road to the Standard Model's group (B1951, B1952) counts four bits, o…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
@@ -120,10 +125,10 @@ new is built on them. First on the new line: the one state no move disturbs, ask
 - **P-704** (LEAD, 2026-11-05) — “A LEAD FOR THE BANG PROGRAMME (P-694) FROM THE AGY EXPLORER's NARRATIVE, the one part with ground on record: B1813's two clocks — the discrete move clock (s = 0, avoiding the cusp) and the smooth geo…”
 - **P-694** (LEAD, 2026-11-05) — “THE BANG AS THE PROGRAMME'S OWN PROCESS (the owner, 2026-11-05: 'Id like to know how what we wrongly call "bigbank" emerges from our program … the dance of notnothing the core principle to our realit…”
 - **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
-- **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
 
 ## The last landings (CHANGELOG)
 
+- “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
 - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
 - “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
 - “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
@@ -131,11 +136,10 @@ new is built on them. First on the new line: the one state no move disturbs, ask
 - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
 - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
 - “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
-- “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S307x, with B2052 (PROVED, one thread)).** The author's direction: no knot is chosen, neither one nor a wider list; the work starts from the two records and the moves and listens to what they leave standing, and each new line lowers the number of choices put in (P-893). The protected waves of the figure-eight have no last level (B2052), which closes the one-knot road: it gives no finite number. First on the new line, asked blind of two seats: the common point's one-handed wave on every closed run at once.”
+“LATEST (2026-12-24, S307y, with B2053, B2054 and B2055 (PROVED, no thread chosen)).** Three theorems about every closed run of moves at once. At the one state no move disturbs, a run with an odd number of swaps carries a one-handed wave or none, by the turn it gives a cube (B2053; sealed, and found blind by a second seat). Size by size the hands nearly cancel, by the same factor at every level (B2054). Each weighed by its own length, all the runs together have a hand, and its size is an area (B2055, the web seat's theorem). Put in: the swap as a legal move, which is open; the state looked at; a wave with spin; two signs. Next, sealed and asked blind: whether that hand can stand in for one t…”
 
 ## Completeness (nothing skipped silently)
 
