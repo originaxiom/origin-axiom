@@ -1,0 +1,14 @@
+n =  1  finite factors [2, 2], free 0
+n =  2  finite factors [2, 2, 2], free 0
+n =  3  finite factors [2, 2], free 0
+n =  4  finite factors [2, 2, 2], free 0
+n =  5  finite factors [2, 2, 2, 2], free 0
+n =  6  finite factors [2, 2, 2, 2], free 0
+n =  7  finite factors [2, 2, 2, 2, 2, 2], free 0
+n =  8  finite factors [2, 2, 2, 2, 2, 2], free 0
+n =  9  finite factors [2, 2, 2, 2, 2, 2], free 1
+n = 10  finite factors [2, 2, 2, 2, 2, 2, 2, 2], free 0
+n = 11  finite factors [2, 2, 2, 2, 2, 2, 2, 2, 2, 2], free 1
+n = 12  finite factors [2, 2, 2, 2, 2, 2], free 2
+n = 13  finite factors [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], free 2
+swap twice: True | M kept by add and swap: True True | J kept by add, turned over by swap: True True | M J = - J M: True

@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M155
-state: M154 done, Review 99's eight items: one patch on main's 9cf1b53b4, 62 gates green, 478 tests passed, docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M154_REVIEW_99_EIGHT_ITEMS. THE HAND AT EVERY FINITE STATE (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_THE_HAND_AT_EVERY_STATE): expectations pushed before any code; every image of order up to 96, 60 orbits, 24 with waves and 36 silent; a theorem tells the silent ones; dimension 2 settled for every order; the common point is the only state that stands alone with room for a wave. M152 answered (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M152_THE_FINITE_PART): matter's finite part has the opposite sign to B2057's leading term. A thought on the wall of P-901 (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_A_THOUGHT_ON_THE_WALL): the ring's three is three times one, and leaving repeated runs out moves the wall and does not take it away
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land M154's patch and to read the two other hand-overs
-next push: what main asks next
+read: M156
+state: M154 landed, the hand at every finite state is B2062. A thought on M156's open question (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_TWO_LINES_AND_A_FREE_CIRCLE): the line of a silent state and the line the swap draws stand across each other; with exact moves a free circle is back on the orbits of order 9, 11, 12, 13 and on
+on: M156's patch for the harvest check: made, under its test run
+needs: nothing
+next push: M156's patch
 
 # cld-advisor — status
 
