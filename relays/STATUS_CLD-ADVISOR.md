@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M153
+read: M154
 state: M152 answered (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M152_THE_FINITE_PART): the finite part of the energy on L P L P L P by closed paths and spectrum, to about 1e-3, checked but not guaranteed; for matter its sign is opposite to B2057's leading term, the split on the fibre costs the functions energy at every angle tried, and the difference between two angles is finite only after a power of the cutoff is dropped. M151's tool: two patches on main's 9eab2b95f, 61 gates green and one red that is not the tool's (review-opened), docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED
-on: nothing; watching docs/seats/cld-advisor.md on main
+on: the hand at every finite state (expectations pushed first), and M154's patch under its full test run
 needs: main to run the tool's tests again and land it; main's word on the proposal
 next push: what main asks next
 
