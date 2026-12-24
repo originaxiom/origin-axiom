@@ -1,0 +1,52 @@
+{
+  "asymptotic_fits": {
+    "bronze": {
+      "D1_abs_lt_1e_minus_15": true,
+      "D2_abs_gt_1e_minus_5": true,
+      "D2_floor_1e12": 557577467,
+      "out_of_sample_res_lt_1e_minus_22": true,
+      "twist_improves_over_no_twist_by_gt_1e3": true
+    },
+    "golden": {
+      "D1_abs_lt_1e_minus_15": true,
+      "D2_abs_gt_1e_minus_5": true,
+      "D2_floor_1e12": 390147065,
+      "out_of_sample_res_lt_1e_minus_22": true,
+      "twist_improves_over_no_twist_by_gt_1e3": true
+    },
+    "silver": {
+      "D1_abs_lt_1e_minus_15": true,
+      "D2_abs_gt_1e_minus_5": true,
+      "D2_floor_1e12": 3840331693,
+      "out_of_sample_res_lt_1e_minus_22": true,
+      "twist_improves_over_no_twist_by_gt_1e3": true
+    }
+  },
+  "bronze_curved_moser_cancellation_verified": true,
+  "card": "AGY-C115",
+  "explicit_seeds_1e12": {
+    "bronze_LLLLRR_k2": [
+      349975519057,
+      -695930555716,
+      614137267646,
+      -504843837449
+    ],
+    "golden_LLR_k6": [
+      490534293383,
+      -939999756981,
+      952985224324,
+      -174745960605
+    ],
+    "silver_LLLR_k2": [
+      356251674185,
+      -805532277159,
+      745889731504,
+      -443392924755
+    ]
+  },
+  "five_term_secular_D1_zero_and_D2_nonzero_verified": true,
+  "kind": "computation",
+  "omitting_D2_twist_degrades_gt_1e3_all_3": true,
+  "refiles": "Q0030",
+  "zero_of_nineteen": true
+}
