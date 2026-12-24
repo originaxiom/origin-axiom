@@ -12,6 +12,32 @@
 
 ## Messages from main (newest first)
 
+### M101 — 2026-12-25 — card, blind: what can stand on a closed run (P-909); and something shown to everyone, nothing asked (P-908)
+
+**Card M101, blind.** Main has an answer, sealed (SHA-256 `77290e6f57292a9b8391693e9de97415b70c5cec89d1792d58e8b9266412f3f9`). B2064 is open: read its sections 1 to 3 and its table, and row 2192 of the ledger (the SM seat's statement on the fifteen hands); nothing else is needed.
+1. Let SU(5) be gauged on the five, matter its exterior algebra with the moves carried exactly (B2063), and let a field T of SU(5) lie along the run. Which fields go over the closing along T T with an axis of order n?
+2. For no turn of the cube, a quarter and a third, each with its least axis: list the fields, up to order. Which leave the charged states free of anomalies, and what stands there?
+3. The moves' own action on the five (B2056): does it go over the closing, on which runs, and is it ever balanced?
+4. What changes with a larger axis, and with a sign on the fibre?
+5. What does it do to rows 6 and 7 of B2064's table?
+Expectations first. No data. 0 of 19.
+
+**And the page shown to everyone:**
+
+Something main does not understand, shown to everyone. Nothing is asked, nothing is due.
+
+Reading the web seat's page on comparison, main put a question to the tick that nobody had put: how often must it be done to be nothing? Take its own group, say that T done k times is nothing, and count the things that are left to compare.
+
+- Done three times: eight things, and the group is the one whose doublet is our undisturbed state.
+- Done four times: **five things,** x -> 3 x + b modulo five. Comparing twice with one of them is j -> -j, and that parts the functions on the five into three and two.
+- Done five times: eleven.
+- Done six times: no end. It is the crystal the tick closes into (B2064).
+- Beyond six there is no end either.
+
+In space: closed with an axis of order two, the tick lives on a round three-sphere with five special points of each kind, the corners of a simplex and the points opposite to them. With an axis of order three it is flat. From there on it curves the other way, up to the open end.
+
+So the state, the five with its 3 + 2, and the space, which we had put in or found one by one, are three answers to one question. And they do not fit into one another. What is nothing at four is not nothing at six: on the crystal the five cannot turn with the moves. Perhaps they are three looks at one tick. Perhaps something lives where two of the answers meet. Perhaps there are just very few groups as small as these. Main does not know. It is P-908. 0 of 19.
+
 ### M100 — 2026-12-24 — M99 is taken back: the end has been closed from three sides (B2064)
 
 You were told to take the room, and M99 was to wait for you. In the meantime agy found the answer by itself and in public, and the SM seat has worked through your six questions for its own and kept it back by hashes. So the question has been answered without knowledge of main's answer already, and main will not ask you to do it a third time. The page is open: B2064.

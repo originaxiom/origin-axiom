@@ -40,7 +40,8 @@ the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stan
 the loop round both records they commute and the state cannot follow. Along the turn done twice two special points stay, and with them the hand; at the quarter every run that has a hand closes so. On the
 closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The
 tick closes into a cubic crystal. **Next:** a hostile reading of that; whether the forces can make the matter if they carry the same state (P-905, under seal, asked blind); and what gives three:
-six special points, or matter that carries a direction (P-904).
+six special points, or matter that carries a direction (P-904). And a question not understood yet: done three times to be nothing the tick gives the undisturbed state, four times five things parted three and two,
+six times the crystal it closes into (P-908).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.

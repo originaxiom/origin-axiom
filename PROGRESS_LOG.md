@@ -22487,3 +22487,13 @@ counted that is only a way of writing.
 **What is left.** Nothing in the list can be turned like a knob. That is true, and it is enough.
 
 0 of 19.
+
+## 2026-12-25 — How often must it be done to be nothing? (S309d)
+
+**A question to the tick.** Turning a thing right round is nothing. How often must our tick be done to be nothing? It does not say, so we asked what would be left if it were three times, or four, or five, or six.
+
+**The answers.** At three it leaves the quiet state we have worked with all along. At four it leaves five things, and if you compare twice with one of them, three stay on one side and two on the other. That is the five, and the three and two, that we had put in by hand. At six it leaves a crystal, the one we found last night when we closed the tick. After six it never ends.
+
+**What we do not understand.** These are three things we thought we had put in, or found, one by one. Now they are three answers to one question. But they do not fit into one another: what is nothing at four is not nothing at six. We have shown it to everyone, and asked nothing.
+
+0 of 19.

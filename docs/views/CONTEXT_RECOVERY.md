@@ -42,7 +42,8 @@ the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stan
 the loop round both records they commute and the state cannot follow. Along the turn done twice two special points stay, and with them the hand; at the quarter every run that has a hand closes so. On the
 closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The
 tick closes into a cubic crystal. **Next:** a hostile reading of that; whether the forces can make the matter if they carry the same state (P-905, under seal, asked blind); and what gives three:
-six special points, or matter that carries a direction (P-904).
+six special points, or matter that carries a direction (P-904). And a question not understood yet: done three times to be nothing the tick gives the undisturbed state, four times five things parted three and two,
+six times the crystal it closes into (P-908).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -74,8 +75,8 @@ six special points, or matter that carries a direction (P-904).
 | … NEGATIVE | 391 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 907 |
-| … “QUEUED” | 319 |
+| register points | 909 |
+| … “QUEUED” | 321 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 568 |
@@ -104,8 +105,10 @@ six special points, or matter that carries a direction (P-904).
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 123)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
 
+- **P-909** (LEAD, 2026-12-25) — “WHAT CAN STAND ON A CLOSED RUN? (main, after B2064 and the SM seat's row 2192): a field of the gauge group along a run goes over a closing only if it closes there itself. Which fields of SU(5) do, an…”
+- **P-908** (LEAD, 2026-12-25) — “HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (main, on reading the web seat's golden tie, A158): in the tick's own group put T^k = 1 and count the things that compare. At three there are eight, and…”
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
 - **P-905** (LEAD, 2026-12-24) — “THE FORCES AND THE SAME STATE (main, reading its own no again at the author's word to step back): B2059's theorem leaves the gauge group trivial along the two records, and says so under "Not claimed"…”
@@ -144,11 +147,10 @@ six special points, or matter that carries a direction (P-904).
 - **P-719** (LEAD, 2026-11-06) — “THE SCALE WALL TESTED (R75-7; the owner, 2026-11-06, choosing 'Test the wall' over restating the goal): main re-read B151 and B660 in full. (1) An ABSOLUTE energy cannot come from the object — topolo…”
 - **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
 - **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
-- **P-715** (LEAD, 2026-11-05) — “THE SCALE (wave 1, item 4; with P-574): which of the object's scales (B286's 2π/n, the horoball areas — E4's 4 — , Weil–Petersson's π²/12) fixes an energy scale and not only a ratio, under a rule wri…”
-- **P-714** (LEAD, 2026-11-05) — “WHAT PLACES τ (wave 1, item 3; the menu's largest cost, A01): candidate principles stated before computing (a thread selected by the action or the critical measure; a stationary point of an object-na…”
 
 ## The last landings (CHANGELOG)
 
+- “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
 - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
 - “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
 - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
@@ -156,11 +158,10 @@ six special points, or matter that carries a direction (P-904).
 - “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
 - “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
 - “S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)”
-- “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309c: B2064 has stood its hostile reading, and says less where it said too much).** agy-002, with its own construction: an odd history closes in two ways, the hand is kept at two special points and is an Euler number, the state is the space's own spin, the tick is a crystal; all of it stands. Mended: the premises of the line are nine headings with seventeen choices of yes or no under them, and three whole numbers, four, five and three; no continuous one. And there is one because the closed space has two special points; being in one piece is not enough.”
+“LATEST (2026-12-25, S309d: a question asked of the tick, not understood, and shown to every seat).** How often must the tick be done to be nothing? Three times: eight things and the group of the undisturbed state. Four times: five things, parted three and two when compared twice. Five times: eleven. Six times: the crystal it closes into. Beyond: no end. Three things the line had put in are three answers to one question, and they do not fit into one another (P-908). And what can stand on a closed run (P-909) is answered under seal and asked blind.”
 
 ## Completeness (nothing skipped silently)
 

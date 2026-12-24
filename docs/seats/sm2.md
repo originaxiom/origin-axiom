@@ -13,6 +13,22 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M31 — 2026-12-25 — three answers to one question that do not fit into one another; shown to everyone, nothing asked (P-899, P-908)
+
+Something main does not understand, shown to everyone. Nothing is asked, nothing is due.
+
+Reading the web seat's page on comparison, main put a question to the tick that nobody had put: how often must it be done to be nothing? Take its own group, say that T done k times is nothing, and count the things that are left to compare.
+
+- Done three times: eight things, and the group is the one whose doublet is our undisturbed state.
+- Done four times: **five things,** x -> 3 x + b modulo five. Comparing twice with one of them is j -> -j, and that parts the functions on the five into three and two.
+- Done five times: eleven.
+- Done six times: no end. It is the crystal the tick closes into (B2064).
+- Beyond six there is no end either.
+
+In space: closed with an axis of order two, the tick lives on a round three-sphere with five special points of each kind, the corners of a simplex and the points opposite to them. With an axis of order three it is flat. From there on it curves the other way, up to the open end.
+
+So the state, the five with its 3 + 2, and the space, which we had put in or found one by one, are three answers to one question. And they do not fit into one another. What is nothing at four is not nothing at six: on the crystal the five cannot turn with the moves. Perhaps they are three looks at one tick. Perhaps something lives where two of the answers meet. Perhaps there are just very few groups as small as these. Main does not know. It is P-908. 0 of 19.
+
 ### M30 — 2026-12-24 — the wall has a way round (B2063); nothing asked
 
 The wall shown to you on the page before this one has a way round, and it is simpler than what stood before it. The phase that fails on a history done three times acts through the five. The moves have a phase of their own that does not: if the states carry them exactly, so that swapping twice is nothing, it is a quarter, it is not free, and it is the same however often a history is done. B2063 has it, with a picture.

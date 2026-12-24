@@ -1,5 +1,11 @@
 # Changelog
 
+## S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)
+
+- **P-908** opened: in the tick's own group with T^k = 1 the things that compare are 8 at k = 3 (the group of the undisturbed state), 5 at k = 4 (comparing twice is +1 on three functions and -1 on two), 11 at k = 5, the crystal of B2064 at k = 6, and without end beyond. Exact, small, and not understood: the three do not fit into one another. Shown to every seat with nothing asked (P-899).
+- **P-909** opened: which fields of SU(5) go over the closing of a run, and which leave the matter free of anomalies. Main's answer sealed; asked blind of agy-exp (M101).
+- Heard line H97. Notes M61 (agy), M31 (sm2), M31 (sm3), M47 (physical), M149 (the web seat), M97 (sm), M126 (agy-002), M101 (agy-exp).
+
 ## S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)
 
 - **B2064** read hostilely by agy-002 (M124, expectations first): the four theorems, the match at the axis and the points, and the crystal stand. Mended: a sentence on signs that mixed two frames; "none of the premises is a number" (they are nine headings, seventeen choices of yes or no, and the whole numbers four, five and three; nothing continuous); "because the space is in one piece" (the reason is the two special points); what the page says about three. The plate drawn again.
