@@ -1,0 +1,34 @@
+== 1. the test on known groups: Thom spectra of cL - c over BO(1)
+   Pin+ (c = 3). Known: Z2, 0, Z2, Z2, Z16, 0, 0, 0, Z32 (+ Z2 from the next summand)
+      stem 0: classes at filtration {0: 1}; h0-links []
+      stem 1: classes at filtration {}; h0-links []
+      stem 2: classes at filtration {1: 1}; h0-links []
+      stem 3: classes at filtration {2: 1}; h0-links []
+      stem 4: classes at filtration {0: 1, 1: 1, 2: 1, 3: 1}; h0-links ['(0) -> (1)', '(1) -> (2)', '(2) -> (3)']
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {}; h0-links []
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {0: 1, 1: 1, 2: 1, 3: 1, 4: 1}; h0-links ['(0) -> (1)', '(1) -> (2)', '(2) -> (3)', '(3) -> (4)']
+   Pin- (c = 1). Known: Z2, Z2, Z8, 0, 0, 0, Z16, 0, Z2 (+ Z2 from the next summand)
+      stem 0: classes at filtration {0: 1}; h0-links []
+      stem 1: classes at filtration {1: 1}; h0-links []
+      stem 2: classes at filtration {0: 1, 1: 1, 2: 1}; h0-links ['(0) -> (1)', '(1) -> (2)']
+      stem 3: classes at filtration {}; h0-links []
+      stem 4: classes at filtration {}; h0-links []
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {0: 1, 1: 1, 2: 1, 3: 1}; h0-links ['(0) -> (1)', '(1) -> (2)', '(2) -> (3)']
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {4: 1}; h0-links []
+== 2. K(Z, 4) to degree 11
+   reduced Pin+ bordism of K(Z, 4)
+      stem 4: classes at filtration {0: 1}; h0-links []
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {0: 1}; h0-links []
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {0: 2, 1: 1}; h0-links ['(0) -> (1)']
+   reduced Pin- bordism of K(Z, 4), for comparison
+      stem 4: classes at filtration {0: 1}; h0-links []
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {0: 1}; h0-links []
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {0: 2, 1: 1}; h0-links []
