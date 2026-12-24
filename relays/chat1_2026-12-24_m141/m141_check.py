@@ -118,8 +118,16 @@ def certificate(g0, dps=50):
         M = np.zeros((N, N), complex)
         for r, (i, j, k) in enumerate(ix): M[i, j] += v[r]*(1j if k else 1)
         return M+np.triu(M, 1).conj().T
-    y, t = cp.Variable(len(null)), cp.Variable(); base = mat(sol)+np.outer(xi, xi.conj()); cols = [mat(v) for v in null]
-    cp.Problem(cp.Maximize(t), [base+sum(y[k]*cols[k] for k in range(len(null)))-t*np.eye(N) >> 0]).solve(solver="CLARABEL"); v0 = sol+null.T@y.value
+    base = mat(sol)+np.outer(xi, xi.conj()); cols = np.array([mat(v) for v in null]+[-np.eye(N)]); y = np.zeros(len(cols)); y[-1] = np.linalg.eigvalsh(base)[0]-1
+    for s_ in [10.**k for k in range(0, 9)]:                                    # a barrier method of this seat's own: maximise s t + log det(M(y) - t)
+        for _ in range(60):
+            G = np.linalg.inv(base+np.tensordot(y, cols, 1)); GC = G@cols; gr = np.real(np.einsum("kii->k", GC)); gr[-1] += s_; He = np.real(np.einsum("kij,lji->kl", GC, GC)); st = np.linalg.solve(He, gr); a = 1.
+            f = lambda q: s_*q[-1]+np.linalg.slogdet(base+np.tensordot(q, cols, 1))[1]
+            while np.linalg.eigvalsh(base+np.tensordot(y+a*st, cols, 1))[0] <= 0 or f(y+a*st) < f(y)-1e-9: a /= 2
+            y = y+a*st
+            if gr@st < 1e-9: break
+    margin = y[-1]; v0 = sol+null.T@y[:-1]
+    if margin <= 0: return None
     q = [mp.mpf(float(v)) for v in v0]; res = lambda r: rhs[r]-mp.fsum(v*q[k] for k, v in rows[r].items())
     M = mp.matrix(len(keep), len(keep))
     for a, r in enumerate(keep):
@@ -132,16 +140,17 @@ def certificate(g0, dps=50):
     for r, (i, j, k) in enumerate(ix):
         if i == j: QQ[i, i] = q[r]
         elif k == 0: QQ[i, j] = mp.mpc(q[r], q[pos[(i, j, 1)]]); QQ[j, i] = mp.conj(QQ[i, j])
-    delta = mp.mpf(float(t.value))/2; S = mp.matrix(N, N)
+    delta = mp.mpf(float(margin))/2; S = mp.matrix(N, N)
     for i in range(N):
         for j in range(N): S[i, j] = QQ[i, j]+xm[i]*mp.conj(xm[j])/N-(delta if i == j else 0)
     ok = True
     try: mp.cholesky(S)                                                        # Q + xi xi* - delta > 0
     except (ValueError, ZeroDivisionError): ok = False
     return len(keep), len(rows), worst, float(delta), ok
-for g0 in ("0.207", "0.208", "0.21", "0.25"):                                   # runs 1 and 2 found no starting point: the solver was given dependent conditions
-    try: k, m, worst, delta, ok = certificate(g0); print("   g0 = %s: %d independent of %d real conditions; largest residual of all after the projection: %s; Q is above %.1e off its kernel (Cholesky at 50 digits): %s" % (g0, k, m, mp.nstr(worst, 3), delta, ok), flush=True)
-    except cp.error.SolverError: print("   g0 = %s: the solver gave no starting point" % g0)
+for g0 in ("0.2", "0.207", "0.21", "0.25"):                                   # runs 1 to 3 found no starting point: the package's solver failed; this seat's own barrier method replaces it here
+    c_ = certificate(g0)
+    if c_ is None: print("   g0 = %s: none found" % g0)
+    else: print("   g0 = %s: %d independent of %d real conditions; largest residual of all after the projection: %s; Q is above %.1e off its kernel (Cholesky at 50 digits): %s" % (g0, c_[0], c_[1], mp.nstr(c_[2], 3), c_[3], c_[4]), flush=True)
 print("   so the bound holds in every representation at the least g0 that passed, hence at every g above it, where only the pair reaches it")
 print("== C6. P P = -1: 2 sqrt(1 + g^2) bounds every representation; the best M of dimension 1, 2, 3, 4")
 for g in (.25, .5, 1, 2, 4): print("   g = %-4s 2 sqrt(1 + g^2) = %.6f: %s" % (g, 2*math.sqrt(1+g*g), ["%.6f" % search(n, g, -1, 2 if n < 4 else 1)[0] for n in (1, 2, 3)+((4,) if g == 1 else ())]))
