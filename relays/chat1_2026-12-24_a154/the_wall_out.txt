@@ -1,0 +1,12 @@
+1. solutions of the anomaly conditions (Q, u, d, e, L): [[1, 1, 1, 1, 1]]
+2. nothing stands if consistent on both, for every M from 2 to 60: True | on the first run alone something can, for M = [5, 9, 10, 11, 13, 14] ...
+3. cosets: 24 | rank of the first homology: 3 | the tick three times: (1, 1, 1) | L four times: (0, 2, 0) | nine ticks: (3, 3, 3)
+   odd unturned runs L^a1 P L^a2 P ... to size 15 in three times the class of a shortest run:
+   9 [1, 1, 1, 1, 1, 1, 1, 1, 1] (3, 3, 3) repeats itself
+   13 [1, 1, 1, 2, 1, 2, 5] (3, 3, 3) does not repeat
+   13 [1, 1, 1, 5, 2, 1, 2] (3, 3, 3) does not repeat
+   15 [5, 5, 5] (3, 3, 3) repeats itself
+   15 [1, 4, 4, 1, 5] (3, 3, 3) does not repeat
+   15 [1, 1, 1, 1, 4, 3, 4] (3, 3, 3) does not repeat
+   15 [1, 2, 2, 1, 2, 2, 1, 2, 2] (3, -3, 3) repeats itself
+   15 [1, 1, 2, 1, 3, 1, 3, 1, 2] (3, 3, 3) does not repeat
