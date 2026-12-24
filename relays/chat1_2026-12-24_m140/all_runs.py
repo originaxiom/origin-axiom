@@ -26,10 +26,10 @@ print("   least weight of a holomorphic form for it, 6 (m1 + m2) - 1 =", 6*sum(F
 print("== 2. the elements that turn the orientation and have no length: determinant -1, trace 0. Two classes, the swap and diag(1, -1)")
 refl = [m for m in itertools.product(range(-6, 7), repeat=4) if m[0]+m[3] == 0 and m[0]*m[3]-m[1]*m[2] == -1]; tab = pairs(8, [GL, GR, GP]); print("   %d such matrices with entries to 6; largest |trace| of rho on them: %.1e" % (len(refl), max(abs(np.trace(tab[tuple(q % 8 for q in m)])) for m in refl)))
 print("== 3. one glide reflection of length l, by separation of variables: D_p = -i sigma_1 d/dr + sigma_2 p / cosh r, and the turn of the orientation is sigma_2 with r -> -r")
-def side(p, h, N=700, Rm=22.0):
-    r = (np.arange(N)-N//2)*(2*Rm/N); kk = 2*math.pi*np.fft.fftfreq(N, 2*Rm/N); kk[N//2] = 0; Fm = np.fft.fft(np.eye(N)); mom = np.fft.ifft(kk[:, None]*Fm, axis=0)          # -i d/dr
+def side(p, h, N=560, Rm=18.0):                                              # antiperiodic box: no momentum 0 and none at the edge (the first run had both, and an error of order 1/box)
+    r = (np.arange(N)-N/2+.5)*(2*Rm/N); kk = (np.arange(N)-N/2+.5)*math.pi/Rm; W = np.exp(1j*np.outer(r, kk))/math.sqrt(N); mom = (W*kk)@W.conj().T
     s1 = np.array([[0, 1], [1, 0]]); s2 = np.array([[0, -1j], [1j, 0]]); D = np.kron(s1, mom)+np.kron(s2, np.diag(p/np.cosh(r))); D = (D+D.conj().T)/2
-    w, V = np.linalg.eigh(D); Pi = np.zeros((N, N)); Pi[(-(np.arange(N)-N//2)+N//2) % N, np.arange(N)] = 1; return float(np.real(np.sum(h(w)*np.einsum("ij,ij->j", V.conj(), np.kron(s2, Pi)@V))))
+    w, V = np.linalg.eigh(D); Pi = np.eye(N)[::-1]; return float(np.real(np.sum(h(w)*np.einsum("ij,ij->j", V.conj(), np.kron(s2, Pi)@V))))
 h = lambda k: k*np.exp(-0.5*k*k); q = np.linspace(-14, 14, 56001); dq = q[1]-q[0]
 for p in (0.3, 1.0, 2.0): a = side(p, h); b = float(np.sum(h(q)/np.cosh(math.pi*(p-q)))*dq); print("   p = %.1f: trace of (turn) h(D_p) = %.8f; integral of h(k) / cosh(pi (p - k)) = %.8f" % (p, a, b))
 print("   so a run of length l, repeating one of length l_0, gives trace rho . l_0 / cosh(l/2) . (1/2 pi) integral of h(k) exp(i k l) dk, constant 1 (Fourier transform of 1/cosh(pi k) is 1/cosh(l/2))")
@@ -67,4 +67,27 @@ def Sfun(t, d): l, l0, c = d.T; return float(np.sum(c*l0/np.cosh(l/2)*l*np.exp(-
 def eta(d, tmax): u = np.linspace(-9, math.log(tmax), 4000); ts = np.exp(u); v = np.array([Sfun(t, d)*math.sqrt(t) for t in ts]); return float(np.sum((v[1:]+v[:-1])/2*np.diff(u)))/math.sqrt(math.pi)
 for t in (0.05, 0.1, 0.2, 0.4, 0.8, 1.2, 1.6, 2.0): print("   t = %.2f: S = %+.8f   (runs to length 12 only: %+.8f)" % (t, Sfun(t, data), Sfun(t, data[data[:, 0] < 12])))
 for tm in (0.8, 1.2, 1.6, 2.0): print("   the integral to t = %.1f: %+.7f   (to length 12 only: %+.7f)" % (tm, eta(data, tm), eta(data[data[:, 0] < 12], tm)))
-np.save("odd_runs.npy", data) if False else None
+print("== 6. the whole integral, and a control along a family of doublets")
+from math import erfc
+def whole(d, t0=2.0):
+    a, b = abs(Sfun(t0-.4, d)), abs(Sfun(t0, d)); lam2 = math.log(a/b)/.4; return eta(d, t0), lam2, b/(math.sqrt(lam2)*math.exp(-lam2*t0))
+e2, lam2, mult = whole(data); print("   for large t the sum behaves as one term lambda exp(-t lambda^2): lambda^2 = %.5f, with the factor %.4f in front; a multiplicity must be a whole number, which tests the constant in section 3" % (lam2, mult))
+print("   the integral to t = 2 and the tail of that term: %.5f + %.5f = %.5f" % (e2, math.copysign(erfc(math.sqrt(2*lam2)), e2), e2+math.copysign(erfc(math.sqrt(2*lam2)), e2)))
+print("   the family: L = cos A + n1 sin A, R^-1 = cos A + n2 sin A, the axes n1, n2 at the angle that the braid relation asks for; the swap turns n1 into -n2. The common point is A = pi/4; the other sign of L is A = 3 pi/4")
+def fam(A):
+    ct = 1-1/(2*math.sin(A)**2); n1 = I; n2 = ct*I-math.sqrt(1-ct*ct)*J; X = math.cos(A)*E+math.sin(A)*n1; Y = math.cos(A)*E+math.sin(A)*n2; assert np.allclose(X@Y@X, Y@X@Y) and np.allclose(X@Y@X@X@Y@X, -E)
+    u = (n1-n2)/math.sqrt(2-2*ct); assert np.allclose(u@X@Ai(u), Ai(Y)); return X, 1j*u
+base = [(w, t) for w, t in R if t <= int(2*math.sinh(6.0))]
+def total(A):
+    X, P = fam(A); pw = {}; out = []
+    for w, t in base:
+        M = E
+        for a in w:
+            if a not in pw: pw[a] = np.linalg.matrix_power(X, a)@P
+            M = M@pw[a]
+        n = len(w); per = next(d for d in range(1, n+1) if n % d == 0 and w == w[:d]*(n//d)); l = 2*math.asinh(t/2); out.append((l, l*per/n, np.trace(M).imag))
+    d = np.array(out); return d
+assert np.allclose(sorted(total(math.pi/4)[:, 2]), sorted(data[data[:, 0] <= 2*math.asinh(int(2*math.sinh(6.0))/2)+1e-9][:, 2]))
+for fr in (F(1, 5), F(1, 4), F(3, 10), F(1, 3), F(2, 5), F(1, 2), F(3, 5), F(2, 3), F(3, 4), F(4, 5)):
+    d = total(math.pi*float(fr)); vals = [eta(d, tm) for tm in (1.0, 2.0, 3.0)]; e, l2, mu = whole(d); tail = math.copysign(erfc(math.sqrt(2*l2)), Sfun(2.0, d)) if l2 > 0 else float("nan")
+    print("   A = %-5s pi: S(1) = %+.5f, S(2) = %+.5f, S(3) = %+.5f; integral to 2: %+.5f; last term: lambda^2 = %.4f, factor %.3f; with its tail %+.5f" % (fr, Sfun(1.0, d), Sfun(2.0, d), Sfun(3.0, d), e, l2, mu, e+tail))

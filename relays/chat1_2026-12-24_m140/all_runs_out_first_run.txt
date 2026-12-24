@@ -1,0 +1,36 @@
+== 1. the doublet at the common point
+   traces of L, R and of the swap's quaternion (i + j)/sqrt2: 1.414214 1.414214 0.0
+   L R^-1 L = R^-1 L R^-1 (the braid relation) and its square is -1, as for the matrices: True; swap^2 = 1: True
+   a representation of the matrices modulo 2: no
+   a representation of the matrices modulo 3: no
+   a representation of the matrices modulo 4: no
+   a representation of the matrices modulo 5: no
+   a representation of the matrices modulo 6: no
+   a representation of the matrices modulo 8: yes, 768 matrices, image of order 96; with determinant 1, image of order 48
+   eigenvalues of L: exp(2 pi i m), m = ['1/8', '7/8'] -> none is 1, so no constant term at the cusp: it is closed
+   least weight of a holomorphic form for it, 6 (m1 + m2) - 1 = 5 and the second generator two higher (the theorem for irreducible doublets)
+== 2. the elements that turn the orientation and have no length: determinant -1, trace 0. Two classes, the swap and diag(1, -1)
+   84 such matrices with entries to 6; largest |trace| of rho on them: 2.7e-15
+== 3. one glide reflection of length l, by separation of variables: D_p = -i sigma_1 d/dr + sigma_2 p / cosh r, and the turn of the orientation is sigma_2 with r -> -r
+   p = 0.3: trace of (turn) h(D_p) = 0.25781783; integral of h(k) / cosh(pi (p - k)) = 0.21498809
+   p = 1.0: trace of (turn) h(D_p) = 0.63232694; integral of h(k) / cosh(pi (p - k)) = 0.48990281
+   p = 2.0: trace of (turn) h(D_p) = 0.56655285; integral of h(k) / cosh(pi (p - k)) = 0.28394447
+   so a run of length l, repeating one of length l_0, gives trace rho . l_0 / cosh(l/2) . (1/2 pi) integral of h(k) exp(i k l) dk, constant 1 (Fourier transform of 1/cosh(pi k) is 1/cosh(l/2))
+== 4. the odd runs: cyclic words a_1 ... a_n, n odd, for the product of the L^a P
+   word (3,)           |trace| 3  length 2.389526  trace of rho = -1.0000 i
+   word (2,)           |trace| 2  length 1.762747  trace of rho = -1.4142 i
+   word (1,)           |trace| 1  length 0.962424  trace of rho = -1.0000 i
+   odd classes to length 13.0: 18660; the values of (trace rho)/i: {np.float64(-2.0): 405, np.float64(-1.4142): 2327, np.float64(-1.0): 3102, np.float64(0.0): 6963, np.float64(1.0): 3128, np.float64(1.4142): 2347, np.float64(2.0): 388}
+== 5. the sum over the runs, S(t) = sum over the eigenvalues of lambda exp(-t lambda^2), up to one overall sign, and its integral
+   t = 0.05: S = -0.10182890   (runs to length 12 only: -0.10182890)
+   t = 0.10: S = -0.37059939   (runs to length 12 only: -0.37059939)
+   t = 0.20: S = -0.51530589   (runs to length 12 only: -0.51530589)
+   t = 0.40: S = -0.56203009   (runs to length 12 only: -0.56203009)
+   t = 0.80: S = -0.46490625   (runs to length 12 only: -0.46490625)
+   t = 1.20: S = -0.34316664   (runs to length 12 only: -0.34316664)
+   t = 1.60: S = -0.25009418   (runs to length 12 only: -0.25009418)
+   t = 2.00: S = -0.18205561   (runs to length 12 only: -0.18205560)
+   the integral to t = 0.8: -0.3659505   (to length 12 only: -0.3659505)
+   the integral to t = 1.2: -0.4575989   (to length 12 only: -0.4575989)
+   the integral to t = 1.6: -0.5140792   (to length 12 only: -0.5140792)
+   the integral to t = 2.0: -0.5502857   (to length 12 only: -0.5502857)
