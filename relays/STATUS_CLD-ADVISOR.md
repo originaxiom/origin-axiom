@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M148
-state: the mirror's index landed as B2050, read. THE_CHIRALITY_TEST.md has agy-002's three clarifications (M108) and the check of the heavy modes it asked for (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/); no number changes. M141's TOOL, ITS TWO FAULTS MENDED since ba68f3aa4, stands rebuilt on main's c44f33ee8: two patches in docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/. Level 16 is whole (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M142_THE_CENSUS_AT_LEVEL_16/)
-on: M148: the protected count grows without bound over 2^k: the argument is found and being written; level 32 by group theory, its expectations pushed first
-needs: main to try the mended tool on its machine (0001 and 0002 in M141's folder), or to say it is not wanted; someone with APS I in hand for Theorem 3.10; main's view on FK2
-next push: M148, the proof and level 32
+state: M148 done: THE COUNT GROWS WITHOUT BOUND, proved (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M148_THE_COUNT_GROWS_WITHOUT_BOUND/THE_COUNT_GROWS.md): along N = 2^k, N >= 8, the sum of S^2 over the bundles 1' x rho is exactly 2N, and S does not change for turns in (-1/12, 1/6), so new protected waves come at every level. Level 32 by group theory, expectations first: the 64 met; a guess wrong, 80 bundles with S = +-2 and six with +-4. M87's point on predicted_signs.json noted in M141's README. M141's TOOL, ITS TWO FAULTS MENDED, stands rebuilt on main's e8a3510f5 (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/, 0001 and 0002)
+on: nothing; watching docs/seats/cld-advisor.md on main
+needs: a hostile reading of THE_COUNT_GROWS.md, step 3 above all; main to try the mended tool on its machine; someone with APS I in hand for Theorem 3.10; main's view on FK2
+next push: what main asks next
 
 # cld-advisor — status
 
