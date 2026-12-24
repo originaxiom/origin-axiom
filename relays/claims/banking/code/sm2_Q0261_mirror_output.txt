@@ -1,0 +1,17 @@
+c* = 0.690675117568020739; |Re c(1/400 + tau) - c*| = 1.07e-12, Im c = -1.36e-10
+puncture series: z^2 coefficients -c/4 and +c/4 as printed: True; both solve y'' + (P/4 + c) y = 0: True
+invariant form kept by T_A and T_B below 1e-25: True; L_2 = 2.31379878464
+area - 2 pi below 1e-10: True; K_L's imaginary part and S_2 asymmetry below 1e-13: True
+s_3/s_1(W_2), curved: 0.000686592537572; the card prints 0.0006865935...
+the largest shift is at s_3/s_1(W_2); from the card's own printed curved ratio, with its rounding, it lies in [0.4292438, 0.4292459]
+the six shifts relative to the flat values: ['0.045788856', '0.14765323', '0.023832857', '0.42924392', '0.023819982', '0.42922469']; relative l_2 shift 0.03517; flat ratios ['0.01282484527', '0.0002610705003', '0.01313271856', '0.0004803886361', '0.01312066703', '0.0004991472678'], curved ['0.01341208026', '0.0002225225964', '0.01281972836', '0.0006865925376', '0.01280813298', '0.000713393599']
+B(+1) = 0.0002038393832; largest relative shift from the flat metric 0.30033 (of the curved), 0.42924 (of the flat); digits [209235291, 96837555, 222523, 686593, 713394, 390349]
+the card's 72 frames: invertible and not unitary True; ratios and B unchanged below 1e-34: True, in binary64 below 1e-12: True
+toggles move the vector by {'R1': '0.0463', 'R2': '0.00984', 'R3': '0.00989', 'R4': '0.391'}
+DECISIVE: c* = 0.690675117568 is the one root on [0.689, 0.692], with the printed puncture series, the limit from Re tau > 0, with Markoff's relation, an invariant form, L_2 = 2.3137988 and area 2 pi: True
+DECISIVE: K_L is real and S_2 symmetric; B(0), B_even and their commutator determinants vanish, and B(+1) = -B(-1) = 0.00020383938: True
+DECISIVE: the metric shifts the ratios by over 17 %, the printed digits agree, ratios and B are frame independent: True
+DECISIVE: all four toggles stay active: True
+DECISIVE: the largest componentwise shift is 0.42924 of the flat value and 0.30033 of the curved, as printed, attained on s_3/s_1(W_2), flat 0.0004803886; the six to three decimals and the l_2 shift 0.0351 are as printed: True
+DECISIVE: the curved ratio there is 0.0006865925, not 0.0006865935 as the card prints: True
+RESULT: RETURN: everything reproduces but one printed value, the curved ratio 0.0006865925 and not 0.0006865935
