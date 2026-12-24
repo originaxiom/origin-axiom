@@ -1,0 +1,80 @@
+========================================================================
+M117 HOSTILE AUDIT — PART 1: B2057 ASSUMPTIONS
+========================================================================
+[1.0] V(phi=1/5) on fund 5: all 5 entries = exp(2pi i * 3/5), max_diff = 2.48e-16
+      Check (V)^5 = I_5: |z^5 - 1| = 6.66e-16  (EXACT Z(SU(5)) center)
+      All states in 5bar share phase exp(2pi i * 2/5); all states in 10 share exp(2pi i * 1/5).
+
+[1.1] Exact Klein-bottle heat-kernel energy (D=7, M=L=1):
+      phi=0   : E_tot= -156.8543 | E_mat=   8.0242 | E_XY_even= -16.0484 | E_XY_odd=-148.8301
+      phi=1/6 : E_tot=  -74.2847 | E_mat=   2.7920 | E_XY_even=  -2.9678 | E_XY_odd= -74.1088
+      phi=1/5 : E_tot= -163.0999 | E_mat=   1.7786 | E_XY_even= -16.0484 | E_XY_odd=-148.8301
+      phi=1/4 : E_tot=    4.6010 | E_mat=   3.4332 | E_XY_even=   1.1677 | E_XY_odd=  -0.0000
+      phi=3/10: E_tot=  134.5604 | E_mat=   1.7786 | E_XY_even= -16.0484 | E_XY_odd= 148.8301
+      phi=2/5 : E_tot= -161.5221 | E_mat=   3.3564 | E_XY_even= -16.0484 | E_XY_odd=-148.8301
+      phi=1/2 : E_tot=  140.8059 | E_mat=   8.0242 | E_XY_even= -16.0484 | E_XY_odd= 148.8301
+
+      Check sign at phi=1/5: E_tot(1/5) = -163.0999 (< 0 -> cusp integral diverges to -infinity!)
+      Splitting E_tot(3/10) - E_tot(1/5) = 297.6603 (> 0, driven solely by E_XY_odd!)
+      Check D=4 (tr_vec_odd=0): E_XY_odd(1/5)=0.0000e+00, E_tot(3/10)-E_tot(1/5)=3.5527e-15
+
+[1.2] Gapless neutral companion nu (6Y=0) check:
+      E(16) - E(15) across phi in [0, 0.4]: const = 0.534946, max variation = 2.84e-14
+
+[1.3] Finite-part perturbation test around phi = 1/5:
+      c'(1/5)  = 0.00e+00  (exact stationary point)
+      c''(1/5) = 188147.7942  (> 0, smooth interior minimum)
+      -> If V_core breaks SU(5) with slope s != 0 at 1/5, true min shifts by delta_phi = -s / (t_max^5 * c''(1/5)) != 0.
+      -> Even if V_core preserves SU(5) (V_core'(1/5) = 0), V_core can still have V_core''(1/5) < 0 or deeper min elsewhere.
+
+[1.4] Explicit matrix check of 7D reflection trace:
+      D=7 Feynman gauge: tr(R_vec_7) - tr(R_gh) = 5 - 2 = 3
+      D=4 Feynman gauge: tr(R_vec_4) - tr(R_gh) = 2 - 2 = 0
+      Curved hyperbolic cusp Ricci shift R_M^N = diag[np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(-2), np.int64(-2), np.int64(-2)] (non-zero on internal A_x,A_y,A_t; 0 on A_mu & ghosts!)
+      Inner lift A -> V A V^-1 gives tr_adj(I) = +24 (12 SM + 12 X,Y with 6Y=+-5).
+      Outer lift (geom CP) A -> -V A^T V^-1 flips Y -> -Y and gives tr_adj(C) = 10 - 14 = -4 at V=I.
+
+========================================================================
+M117 HOSTILE AUDIT — PART 2: THE P = L^-1 F PREMISE (B2053-B2057)
+========================================================================
+[2.1] Exact matrix identities:
+      L^-1 F = P  (VERIFIED)
+      R = P L P = L^-1 F^2  (VERIFIED)
+      Therefore <L, F> = <L, R, P> = GL(2, Z) as groups (exact).
+
+[2.2] Exhaustive check of B2054 word-set {L, R}^n P vs positive {L, F}^n (odd # of F's):
+      n=1: |{L,R}^n P| =   2, |{L,F}^n_odd| =   1 (ratio = 2.0)
+      n=2: |{L,R}^n P| =   4, |{L,F}^n_odd| =   2 (ratio = 2.0)
+      n=3: |{L,R}^n P| =   8, |{L,F}^n_odd| =   4 (ratio = 2.0)
+      n=4: |{L,R}^n P| =  16, |{L,F}^n_odd| =   8 (ratio = 2.0)
+      n=5: |{L,R}^n P| =  32, |{L,F}^n_odd| =  16 (ratio = 2.0)
+      n=6: |{L,R}^n P| =  64, |{L,F}^n_odd| =  32 (ratio = 2.0)
+      n=7: |{L,R}^n P| = 128, |{L,F}^n_odd| =  64 (ratio = 2.0)
+      n=8: |{L,R}^n P| = 256, |{L,F}^n_odd| = 128 (ratio = 2.0)
+
+[2.3] Compare trace multisets of {L, R}^n P vs 2 x {L, F}^n_odd:
+      n=1: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+      n=2: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+      n=3: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+      n=4: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+      n=5: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+      n=6: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+      n=7: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+      n=8: traces({L,R}^n P) == 2 * traces({L,F}^n_odd)? True
+
+[2.4] Check exact matrix identity: rewriting any w P (w in {L,R}^n) as a word in {L, F} or P {L, F}:
+      n=1: exact positive {L,F}^n =  1, needs leading P (conjugate to {L,F}^n) =  1
+      n=2: exact positive {L,F}^n =  2, needs leading P (conjugate to {L,F}^n) =  2
+      n=3: exact positive {L,F}^n =  4, needs leading P (conjugate to {L,F}^n) =  4
+      n=4: exact positive {L,F}^n =  8, needs leading P (conjugate to {L,F}^n) =  8
+      n=5: exact positive {L,F}^n = 16, needs leading P (conjugate to {L,F}^n) = 16
+      n=6: exact positive {L,F}^n = 32, needs leading P (conjugate to {L,F}^n) = 32
+      NOTE: Every w P with p=1 has M = P * u (u in {L,F}^n with EVEN # of F's)!
+      Check if P * u is conjugate to a positive word in {L, F}^n with ODD # of F's:
+      n=1: P-conjugation (L<->R) ALWAYS maps p=1 <-> p=0? True
+      n=2: P-conjugation (L<->R) ALWAYS maps p=1 <-> p=0? True
+      n=3: P-conjugation (L<->R) ALWAYS maps p=1 <-> p=0? True
+      n=4: P-conjugation (L<->R) ALWAYS maps p=1 <-> p=0? True
+      n=5: P-conjugation (L<->R) ALWAYS maps p=1 <-> p=0? True
+
+ALL M117 AUDIT CHECKS COMPLETED CLEANLY.
